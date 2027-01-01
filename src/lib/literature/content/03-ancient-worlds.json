@@ -341,7 +341,7 @@
      "id": "AW1-Q1",
      "question": "Why is Enkidu created?",
      "options": [
-      "To carry Gilgamesh across the waters",
+      "To carry Gilgamesh across the waters of death",
       "To replace Gilgamesh as king of Uruk",
       "To match Gilgamesh and check his excess",
       "To guard the Cedar Forest from Gilgamesh"
@@ -361,7 +361,7 @@
      "options": [
       "The cutting of the cedar trees",
       "The death of Enkidu after illness",
-      "The killing of the Bull of Heaven",
+      "Killing the Bull of Heaven",
       "The building of Uruk's city walls by Gilgamesh"
      ],
      "correct": 1,
@@ -396,7 +396,7 @@
      "question": "In the Old Babylonian version, Siduri's counsel to Gilgamesh urges:",
      "options": [
       "Mortal pleasures and family life",
-      "Building a boat against another flood",
+      "Building a boat against a second flood",
       "Appealing directly to the high gods",
       "Seeking fame through further conquest"
      ],
@@ -414,8 +414,8 @@
      "question": "The ending's focus on walls suggests:",
      "options": [
       "Eternal life was won on the journey to Utnapishtim",
-      "Uruk should be abandoned for the wild",
-      "Fame needs no witnesses or memory",
+      "Uruk should be abandoned for the wild steppe beyond",
+      "Fame needs no witnesses",
       "The city outlasts the individual hero"
      ],
      "correct": 3,
@@ -431,8 +431,8 @@
      "id": "AW1-Q6",
      "question": "A sound claim about this text must:",
      "options": [
-      "Assume Greek epic copied it directly",
-      "Treat broken tablets as fully preserved",
+      "Assume Greek epic copied it",
+      "Treat broken tablets as fully preserved texts",
       "Quote George as if he were the original",
       "Name the version and translator used"
      ],
@@ -827,7 +827,7 @@
      "options": [
       "Truth and right order, cosmic and social",
       "The title of a Middle Kingdom king of Egypt",
-      "A New Kingdom temple tax in grain",
+      "A New Kingdom temple tax paid in grain and labour",
       "A funerary spell for safe passage"
      ],
      "correct": 0,
@@ -864,7 +864,7 @@
       "Presenting a written royal decree",
       "Eloquent speech that compels attention",
       "Bribing officials with desert goods",
-      "Threatening armed revolt at court"
+      "Threatening revolt at court"
      ],
      "correct": 1,
      "explanation": "His speeches are both plea and performance.",
@@ -918,7 +918,7 @@
       "Exact marks preserved on the surviving manuscripts",
       "Later additions by tomb robbers",
       "Editorial lineation of parallel thought-units",
-      "Stage directions for temple singers"
+      "Stage directions for singers in temple ritual performance"
      ],
      "correct": 2,
      "explanation": "Modern lineation interprets parallelism for readers.",
@@ -1352,8 +1352,8 @@
      "question": "In Robert Lowth's classic model of Hebrew parallelism, the second line:",
      "options": [
       "Echoes, contrasts with, or extends the first line",
-      "Alternates between two named speakers in dialogue",
-      "Repeats one word with no change of sense",
+      "Alternates between two named speakers",
+      "Repeats one word with no change of sense or emphasis",
       "Rhymes with the first line at counted intervals of syllables"
      ],
      "correct": 0,
@@ -1376,7 +1376,7 @@
       "Exhaustive explanation of every character's motives",
       "Strict chronological annals style",
       "Repetition, dialogue, and reticence",
-      "Absence of any recognisable scenes"
+      "Absence of recognisable scenes or dialogue exchanges"
      ],
      "correct": 2,
      "explanation": "Artistry lies in patterned, spare narration.",
@@ -1410,7 +1410,7 @@
      "question": "Job's friends mainly defend:",
      "options": [
       "Silence as the fitting response to suffering",
-      "The view that suffering has no moral meaning",
+      "The view that suffering carries no moral meaning",
       "A tidy link between conduct and fortune",
       "Rebellion against the moral order of the world"
      ],
@@ -1428,9 +1428,9 @@
      "question": "Kugel's challenge to Lowth's model of parallelism is that the second line:",
      "options": [
       "Usually specifies or sharpens the first line",
-      "Restates the first line without adding sense",
+      "Restates the first line, adding nothing",
       "Breaks the pattern to signal a wholly new speaker",
-      "Supplies a rhyme that completes the metre"
+      "Supplies a rhyme that completes the metre of the couplet"
      ],
      "correct": 0,
      "explanation": "For Kugel, and Alter after him, paired lines move forward by specification rather than simple restatement.",
@@ -1445,8 +1445,8 @@
      "id": "AW3-Q6",
      "question": "Rashi's commentaries exemplify a Jewish interpretive tradition that:",
      "options": [
-      "Ignores the Hebrew wording for allegory",
-      "Reads wording and gaps closely, drawing on midrash",
+      "Ignores the Hebrew wording in favour of allegory alone",
+      "Reads wording closely, drawing on midrash",
       "Treats the books as a single author's memoir",
       "Rejects earlier rabbinic reading as irrelevant"
      ],
@@ -1854,7 +1854,7 @@
      "id": "AW4-Q1",
      "question": "The Iliad's main action covers:",
      "options": [
-      "A few weeks in the war's tenth year",
+      "A few weeks of year ten",
       "The founding of the city of Troy",
       "The whole ten years of the war",
       "Odysseus' voyage home from Troy"
@@ -1872,7 +1872,7 @@
      "id": "AW4-Q2",
      "question": "Kleos is best defined as:",
      "options": [
-      "A prize of armour or captives",
+      "A prize of armour, captives, or tripods",
       "A gift exchanged between guest-friends at feasts",
       "A ritual meal before battle",
       "Fame that survives after death in song"
@@ -1890,10 +1890,10 @@
      "id": "AW4-Q3",
      "question": "Parry and Lord explained formulas as:",
      "options": [
-      "Deliberate puzzles for readers",
-      "Scribal errors in late copies",
+      "Deliberate puzzles set for later readers of epic",
+      "Scribal errors introduced in late manuscript copies",
       "Translations made from a lost written original",
-      "Aids that enable oral composition in performance"
+      "Aids for oral composition in performance"
      ],
      "correct": 3,
      "explanation": "Formulas fit metre and memory.",
@@ -1926,7 +1926,7 @@
      "id": "AW4-Q5",
      "question": "Book 24 ends the poem with:",
      "options": [
-      "A marriage sealing Greek victory",
+      "Marriage sealing Greek victory",
       "The sack and burning of Troy",
       "Achilles sailing home in triumph",
       "Priam ransoming Hector's body"
@@ -1945,7 +1945,7 @@
      "question": "Hector's farewell in Book 6 shows:",
      "options": [
       "Domestic cost within heroic duty",
-      "Contempt for Andromache's fears",
+      "Contempt for Andromache's fears for their son",
       "Indifference to his family's fate",
       "A plan to flee Troy by night"
      ],
@@ -2340,9 +2340,9 @@
      "id": "AW5-Q1",
      "question": "Nostos refers to:",
      "options": [
-      "A song sung by the Sirens",
-      "A sea monster near Sicily",
-      "Homecoming after war and wandering",
+      "A song sung by the Sirens to passing sailors",
+      "A sea monster lurking near Sicily's strait",
+      "Homecoming after wandering",
       "A marriage bed built from a rooted olive tree"
      ],
      "correct": 2,
@@ -2377,9 +2377,9 @@
      "question": "Odysseus' adventures in Books 9-12 are:",
      "options": [
       "Written in a letter sent home to Penelope",
-      "Told by Athena to Telemachus",
-      "Sung by a suitor in the hall",
-      "Narrated by Odysseus to Phaeacians"
+      "Told by Athena to Telemachus at Pylos",
+      "Sung by a suitor in the great hall at Ithaca",
+      "Odysseus' own narration"
      ],
      "correct": 3,
      "explanation": "First-person narration raises reliability questions.",
@@ -2394,10 +2394,10 @@
      "id": "AW5-Q4",
      "question": "Shouting his name to Polyphemus shows:",
      "options": [
-      "Obedience to Athena's command",
-      "Fame-seeking endangering survival",
+      "Obedience to Athena's command to reveal himself",
+      "Fame-seeking that risks survival",
       "Complete rejection of heroic honour",
-      "A plan to gain guest-gifts"
+      "A plan to gain guest-gifts from the Phaeacians"
      ],
      "correct": 1,
      "explanation": "Kleos and craft pull against each other.",
@@ -2430,10 +2430,10 @@
      "id": "AW5-Q6",
      "question": "Penelope's weaving trick shows:",
      "options": [
-      "Passive waiting without strategy",
-      "Metis matching Odysseus' craft",
-      "A wish to remarry quickly",
-      "Ignorance of the suitors' aims"
+      "Passive waiting without strategy or deception",
+      "Metis matching his craft",
+      "A wish to remarry quickly once the shroud is done",
+      "Ignorance of the suitors' aims and pressure"
      ],
      "correct": 1,
      "explanation": "Delay is deliberate intelligence.",
@@ -2850,9 +2850,9 @@
      "id": "AW6-Q1",
      "question": "Hesiod's Theogony primarily:",
      "options": [
-      "Lists laws for Athenian courts",
-      "Orders the gods through genealogy and succession",
-      "Narrates Odysseus' return home",
+      "Lists laws for Athenian courts and assemblies",
+      "Orders gods by genealogy and succession",
+      "Narrates Odysseus' long voyage home from fallen Troy",
       "Praises winners at the Olympic games in odes"
      ],
      "correct": 1,
@@ -2868,10 +2868,10 @@
      "id": "AW6-Q2",
      "question": "Works and Days combines:",
      "options": [
-      "Farming advice, myth, and moral maxims",
+      "Farming advice, myth, maxims",
       "Catalogues of ships and reports of sea battles",
-      "Love letters between named rulers",
-      "Tragedy, comedy, and satyr play"
+      "Love letters exchanged between named foreign rulers",
+      "Tragedy, comedy, and satyr play in sequence"
      ],
      "correct": 0,
      "explanation": "Didactic verse teaches work and justice.",
@@ -2904,10 +2904,10 @@
      "id": "AW6-Q4",
      "question": "Clay reads Hesiod's poems as:",
      "options": [
-      "Translations of Egyptian hymns",
-      "Pure entertainment without teaching",
-      "A unified cosmos ordered by Zeus's justice",
-      "Unrelated works by different hands"
+      "Translations of Egyptian hymns into Greek verse",
+      "Pure entertainment without teaching or moral purpose",
+      "A cosmos ordered by Zeus's justice",
+      "Unrelated works by different hands and periods"
      ],
      "correct": 2,
      "explanation": "Divine order and farming life connect.",
@@ -2925,7 +2925,7 @@
       "Complete books copied intact",
       "Inscriptions preserved complete on temple walls",
       "Medieval romances retelling her life",
-      "Fragments quoted by later authors or on papyrus"
+      "Fragments quoted by later authors or preserved on papyrus"
      ],
      "correct": 3,
      "explanation": "Fr. 31 survives by quotation in Longinus; most Sappho is fragments on papyrus or quoted by later authors, so gaps are part of the evidence.",
@@ -2945,9 +2945,9 @@
      "question": "Pindaric ode typically serves:",
      "options": [
       "Instruction in seasonal farming for his brother",
-      "A lawcourt defence speech",
-      "Victory praise performed before a city",
-      "A funeral lament for a king"
+      "A lawcourt defence speech for a citizen",
+      "Victory praise before a city",
+      "A funeral lament for a fallen king"
      ],
      "correct": 2,
      "explanation": "Praise joins victor, city, and myth.",
@@ -3354,10 +3354,10 @@
      "id": "AW7-Q1",
      "question": "Greek tragedy was performed:",
      "options": [
-      "In Roman amphitheatres first",
+      "In Roman amphitheatres of the imperial age",
       "Privately for royal courts and their invited guests",
-      "At private symposia for aristocrats",
-      "At civic festivals honouring Dionysus in Athens"
+      "At private symposia for aristocratic drinkers",
+      "At Athenian festivals of Dionysus"
      ],
      "correct": 3,
      "explanation": "Festival performance was public and civic.",
@@ -3426,9 +3426,9 @@
      "id": "AW7-Q5",
      "question": "Goldhill emphasises:",
      "options": [
-      "Music notation surviving complete",
-      "Biography as the sole explanation",
-      "Language, staging, and audience role",
+      "Music notation surviving from antiquity",
+      "Biography as the sole explanation of tragedy",
+      "Language, staging, audience",
       "Tragedy as a coded editorial on current politics"
      ],
      "correct": 2,
@@ -3882,8 +3882,8 @@
      "options": [
       "Aeschylus and Euripides",
       "Aristophanes and Plato in the underworld",
-      "Sophocles and Menander",
-      "Homer and Hesiod"
+      "Sophocles and Menander in Athens",
+      "Homer and Hesiod in a singing contest"
      ],
      "correct": 0,
      "explanation": "Dionysus judges dead tragedians.",
@@ -3934,10 +3934,10 @@
      "id": "AW8-Q6",
      "question": "Comic licence was:",
      "options": [
-      "Real, but bounded by festival and law",
-      "A modern invention of editors",
+      "Real, but bounded by law",
+      "A modern invention of editors and translators",
       "Unlimited in festival and lawcourt alike",
-      "Granted to tragedians at the festival"
+      "Granted to tragedians at the same festival"
      ],
      "correct": 0,
      "explanation": "Festival presentation permitted and limited attack.",
@@ -4510,12 +4510,12 @@
     "sixtySeconds": "Alexandria turned poets into scholars of their own tradition. Callimachus prized the slender and polished, Theocritus crafted pastoral song, and Apollonius rewrote epic from inside. The library is both subject and condition of this literature."
    },
    "primary": {
-    "work": "Callimachus, Aetia prologue and epigrams; Theocritus, Idylls; Apollonius of Rhodes, Argonautica (excerpts)",
-    "edition": "Callimachus trans. A. W. Mair (Loeb, 1921, public domain); Theocritus trans. J. M. Edmonds (Loeb, 1912 — public domain in the United States, but Edmonds died in 1958, so life-plus-70 jurisdictions protect his translation through 2028); Apollonius trans. R. C. Seaton (Loeb, 1912, public domain)",
-    "translator": "A. W. Mair; J. M. Edmonds; R. C. Seaton",
+    "work": "Callimachus, Aetia prologue (Against the Telchines, fr. 1) and epigrams; Theocritus, Idylls 1 and 2; Apollonius of Rhodes, Argonautica (excerpts)",
+    "edition": "Callimachus, Aetia prologue trans. Frank Nisetich, The Poems of Callimachus (Oxford University Press, 2001, in copyright, assigned not reproduced); Callimachus epigrams trans. A. W. Mair (Loeb, 1921, public domain); Theocritus trans. J. M. Edmonds (Loeb, 1912 — public domain in the United States, but Edmonds died in 1958, so life-plus-70 jurisdictions protect his translation through 2028); Apollonius trans. R. C. Seaton (Loeb, 1912, public domain)",
+    "translator": "Frank Nisetich (Aetia prologue); A. W. Mair (epigrams); J. M. Edmonds; R. C. Seaton",
     "rights": "in-copyright-brief-quote",
     "excerpt": null,
-    "readingNote": "Read excerpt-first: Callimachus' Aetia prologue and epigrams, Theocritus Idylls 1 and 2, and Apollonius, Argonautica Book 3, the Medea episode. Keep a note of every allusion you can identify and every one you cannot."
+    "readingNote": "Read excerpt-first: Callimachus' Aetia prologue in Nisetich's translation and a selection of epigrams in Mair's, Theocritus Idylls 1 and 2, and Apollonius, Argonautica Book 3, the Medea episode. The prologue must be read in a modern edition: its substantial papyrus text (P.Oxy. 2079) was published in 1927, after Mair's 1921 Loeb volume, so that volume cannot supply it; Nisetich's translation is in copyright, is read through a library, and is quoted only briefly. Keep a note of every allusion you can identify and every one you cannot. Edmonds's Theocritus is public domain in the United States only; because Edmonds died in 1958, life-plus-70 jurisdictions protect that translation through 2028, so it should not be described as public domain everywhere."
    },
    "sections": [
     {
@@ -4556,20 +4556,20 @@
      "title": "Close reading",
      "bullets": [
       {
-       "text": "Callimachus' prologue stages Apollo advising a slender Muse and rejects the long road of imitation. Aesthetic smallness is also polemic against rivals.",
+       "text": "Callimachus' prologue, surviving fragmentarily on papyrus, answers the Telchines — maligning critics who demand one long continuous poem on kings and heroes — and stages Apollo telling the poet to keep his Muse slender — the sacrificial victim, by contrast, is to be fat — and to walk untrodden paths rather than drive his chariot on the broad, common road. Aesthetic smallness is also polemic against rivals.",
        "sourceRefs": [
         {
          "sourceId": "primary-hellenistic",
-         "locator": "Callimachus, Aetia prologue (fr. 1)"
+         "locator": "Callimachus, Aetia prologue (fr. 1), trans. Nisetich"
         }
        ]
       },
       {
-       "text": "Theocritus' herdsmen sing in polished hexameters and dialect: rusticity is artfully made for urban readers. Desire and contest structure the idylls.",
+       "text": "In Idyll 1, Theocritus' herdsmen sing in polished hexameters and crafted dialect: rusticity is artfully made for urban readers, and desire and contest structure the singing. Idyll 2 is a different thing — Simaetha's urban incantation, a mime of a city woman working a love spell, not a pastoral — and the contrast shows the range of the idyll collection.",
        "sourceRefs": [
         {
          "sourceId": "primary-hellenistic",
-         "locator": "Theocritus, Idylls 1 and 2"
+         "locator": "Theocritus, Idyll 1 (herdsman singing); Idyll 2 (Simaetha's urban mime)"
         }
        ]
       },
@@ -4607,11 +4607,11 @@
        ]
       },
       {
-       "text": "Genre mixing — epic with romance, pastoral with urban mime — is characteristic. Old forms survive by being recombined.",
+       "text": "Genre mixing and juxtaposition are characteristic: the idyll collection sets pastoral herdsman song (Idyll 1) beside urban mime (Idyll 2, Simaetha's incantation, which is not itself pastoral), and Apollonius mixes epic with romance. Old forms survive by being recombined and set against unlike neighbours.",
        "sourceRefs": [
         {
          "sourceId": "primary-hellenistic",
-         "locator": "Theocritus, Idyll 2 (urban mime in pastoral form); Apollonius, Argonautica Book 3"
+         "locator": "Theocritus, Idyll 1 (pastoral) and Idyll 2 (urban mime); Apollonius, Argonautica Book 3"
         }
        ]
       }
@@ -4640,7 +4640,7 @@
        ]
       },
       {
-       "text": "Peter Bing's book-centred reading and Kathryn Gutzwiller's anti-decline account frame the Callimachus–Apollonius rivalry debate: ancient anecdotes of feud may simplify a shared aesthetic field.",
+       "text": "The Callimachus–Apollonius “feud” has a named critic who must not be omitted: Alan Cameron argues that the supposed feud over monumental epic is largely a modern construction, and that the Aetia prologue's polemic is aimed at fellow elegists rather than at Apollonius. Read Bing's book-centred account and Gutzwiller's anti-decline account alongside Cameron's scepticism: ancient anecdotes of feud may simplify a shared aesthetic field, and the rivalry itself cannot be assumed.",
        "sourceRefs": [
         {
          "sourceId": "bing",
@@ -4649,6 +4649,10 @@
         {
          "sourceId": "gutzwiller",
          "locator": "introduction, on Hellenistic genres and against decline narratives"
+        },
+        {
+         "sourceId": "cameron-callimachus-critics",
+         "locator": "on the Aetia prologue, elegy, and the supposed feud with Apollonius"
         }
        ]
       }
@@ -4668,11 +4672,11 @@
        ]
       },
       {
-       "text": "Public-domain translations can flatten dialect, metre, and wordplay. Formal claims need notes or comparison.",
+       "text": "Translations differ in age and rights, and all can flatten dialect, metre, and wordplay: the Aetia prologue is read here in Nisetich's modern, in-copyright translation because the 1921 public-domain Loeb predates the prologue papyrus, while the epigrams (Mair) and Apollonius (Seaton) are read in public-domain Loeb versions and Theocritus in Edmonds's 1912 Loeb — public domain in the United States, but protected in life-plus-70 jurisdictions through 2028 (Edmonds died in 1958), so not public domain everywhere. Formal claims need notes or comparison across translations.",
        "sourceRefs": [
         {
          "sourceId": "primary-hellenistic",
-         "locator": "Callimachus trans. Mair (1921); Theocritus trans. Edmonds (1912); Apollonius trans. Seaton (1912)"
+         "locator": "Callimachus, Aetia prologue trans. Nisetich (2001), epigrams trans. Mair (1921); Theocritus trans. Edmonds (1912); Apollonius trans. Seaton (1912)"
         }
        ]
       }
@@ -4705,9 +4709,9 @@
    "sources": [
     {
      "id": "bing",
-     "title": "The Well-Read Muse",
+     "title": "The Well-Read Muse: Present and Past in Callimachus and the Hellenistic Poets",
      "author": "Peter Bing",
-     "publisher": "University of Michigan Press",
+     "publisher": "Vandenhoeck & Ruprecht (1988); reissued by Michigan Classical Press (2008)",
      "kind": "academic-book"
     },
     {
@@ -4726,10 +4730,17 @@
     },
     {
      "id": "primary-hellenistic",
-     "title": "Callimachus, trans. A. W. Mair (1921); Theocritus, trans. J. M. Edmonds (1912); Apollonius, Argonautica, trans. R. C. Seaton",
-     "author": "A. W. Mair; J. M. Edmonds; R. C. Seaton, trans.",
-     "publisher": "Loeb Classical Library (public-domain editions)",
+     "title": "Callimachus, Aetia prologue trans. Frank Nisetich (2001) and epigrams trans. A. W. Mair (1921); Theocritus, trans. J. M. Edmonds (1912); Apollonius, Argonautica, trans. R. C. Seaton (1912)",
+     "author": "Frank Nisetich; A. W. Mair; J. M. Edmonds; R. C. Seaton, trans.",
+     "publisher": "Oxford University Press (Nisetich, in copyright); Loeb Classical Library (Mair 1921 and Seaton 1912 public domain; Edmonds 1912 public domain in the United States, protected in life-plus-70 jurisdictions through 2028)",
      "kind": "primary-text"
+    },
+    {
+     "id": "cameron-callimachus-critics",
+     "title": "Callimachus and His Critics",
+     "author": "Alan Cameron",
+     "publisher": "Princeton University Press",
+     "kind": "academic-book"
     }
    ],
    "cards": [
@@ -4751,18 +4762,18 @@
      "sourceRefs": [
       {
        "sourceId": "primary-hellenistic",
-       "locator": "Callimachus, Aetia prologue (fr. 1)"
+       "locator": "Callimachus, Aetia prologue (fr. 1), trans. Nisetich"
       }
      ]
     },
     {
      "id": "AW10-C3",
      "front": "What is pastoral here?",
-     "back": "Crafted herdsman song for literate audiences.",
+     "back": "Crafted herdsman song for literate audiences (Idyll 1); Idyll 2, by contrast, is an urban mime, not pastoral.",
      "sourceRefs": [
       {
        "sourceId": "primary-hellenistic",
-       "locator": "Theocritus, Idylls 1 and 2"
+       "locator": "Theocritus, Idyll 1 (pastoral); Idyll 2 (urban mime)"
       }
      ]
     },
@@ -4833,7 +4844,7 @@
      "sourceRefs": [
       {
        "sourceId": "primary-hellenistic",
-       "locator": "Callimachus, Aetia prologue (fr. 1)"
+       "locator": "Callimachus, Aetia prologue (fr. 1), trans. Nisetich"
       }
      ]
     },
@@ -4851,7 +4862,7 @@
      "sourceRefs": [
       {
        "sourceId": "primary-hellenistic",
-       "locator": "Theocritus, Idylls 1 and 2"
+       "locator": "Theocritus, Idyll 1"
       }
      ]
     },
@@ -4862,7 +4873,7 @@
       "Inward hesitation and psychology",
       "Refusing magical help from her family",
       "Silence throughout the epic",
-      "Replacing Jason as narrator"
+      "Replacing Jason as the narrator"
      ],
      "correct": 0,
      "explanation": "Epic centre shifts inward.",
@@ -4913,7 +4924,7 @@
    "practice": {
     "id": "AW10-P1",
     "title": "Allusion audit",
-    "prompt": "Take Callimachus' Aetia prologue and list its allusions. What reader does the poem imagine?",
+    "prompt": "Take Callimachus' Aetia prologue (fr. 1, in Frank Nisetich's translation) and list its allusions, with the wording or image that carries each one. What reader does the poem imagine?",
     "answerSections": [
      {
       "id": "claim",
@@ -4952,14 +4963,18 @@
      }
     ],
     "modelAnswer": {
-     "claim": "Callimachus’ Aetia prologue imagines a library reader who enjoys recognition and judges craft against predecessors.",
-     "evidence": "Apollo advising a slender Muse, the rejection of the long road of imitation, and polemic against rival poets require readers who know Homeric epic and earlier elegy; missing those echoes changes, but does not erase, surface pleasure.",
-     "counter": "Bing's bookish reader still heard a voice: performance and occasion still matter, so bookishness should not erase voice, music, and court setting."
+     "claim": "Callimachus' Aetia prologue imagines a library reader who recognises named predecessors and stock epic expectations, and enjoys seeing them refused.",
+     "evidence": "Specific echoes do the work. The Telchines' demand for one long, continuous poem about kings and heroes invokes the Homeric epic model, which Callimachus declines in favour of rolling out a short tale like a child. He praises the shorter poems of Mimnermus and Philitas over their larger works, naming the elegiac predecessors his programme claims. Apollo's advice — keep the Muse slender, make the sacrifice fat, walk untrodden paths rather than the broad road — turns a divine commissioning scene into a rule about scale and originality. The closing images rank sounds: the cicada feeding on dew against the braying ass, and thunder, which belongs to Zeus, not to the poet — a direct demotion of epic loudness. The dream that follows the prologue, carrying the young poet to Helicon, reworks Hesiod's initiation by the Muses in the Theogony. A reader who catches none of this still gets a quarrel about length; a reader who catches it sees a canon being re-sorted.",
+     "counter": "Bing's bookish reader still heard a voice: the prologue is a staged quarrel with named critics and a god who speaks, so performance, polemic, and court occasion matter alongside allusion, and bookishness should not erase them. Alan Cameron's caution applies here too: the prologue's polemic should not be turned into a documented feud with Apollonius, whom Cameron argues it does not target."
     },
     "sourceRefs": [
      {
       "sourceId": "primary-hellenistic",
-      "locator": "Callimachus, Aetia prologue (fr. 1)"
+      "locator": "Callimachus, Aetia prologue (fr. 1), trans. Nisetich"
+     },
+     {
+      "sourceId": "cameron-callimachus-critics",
+      "locator": "on the Aetia prologue and the supposed Apollonius feud"
      }
     ]
    }
@@ -5395,7 +5410,7 @@
      "options": [
       "The Greek fleet at Troy",
       "Scenes from future Roman history",
-      "A map of the underworld",
+      "A map of the Roman underworld",
       "Dido's palace and gardens in the city of Carthage"
      ],
      "correct": 1,
@@ -5849,7 +5864,7 @@
      "id": "AW12-Q4",
      "question": "Wheeler emphasises continuity through:",
      "options": [
-      "Alphabetical order of myths",
+      "Alphabetical ordering of myths",
       "Prose summaries placed between the fifteen books",
       "Narrative transitions and tellers",
       "One narrator with no shifts"
@@ -5886,7 +5901,7 @@
      "question": "Later ages reused Ovid because:",
      "options": [
       "Other myth collections had been lost",
-      "It is written as a law code",
+      "Written as a law code",
       "The poem forbids adaptation",
       "Its episodes are vivid, portable, and detachable"
      ],
@@ -6363,7 +6378,7 @@
      "options": [
       "Poets avoided meeting their targets",
       "Readers ignored the jokes aimed directly at them",
-      "Ridicule needs the excess it attacks as material",
+      "Ridicule needs the excess it attacks as its material",
       "Law required annual satires"
      ],
      "correct": 2,
@@ -6751,7 +6766,7 @@
       "Genealogy, succession, kingship",
       "Prologue, parabasis, agon, and choral exodos",
       "Creation, flood, law, exile",
-      "Separation, trials, recognition, and reunion"
+      "Separation, trials, recognition, and eventual reunion"
      ],
      "correct": 3,
      "explanation": "Romance structure recurs with variation.",
@@ -6767,7 +6782,7 @@
      "question": "Daphnis and Chloe centres on:",
      "options": [
       "A poet exiled from Rome",
-      "Foundling lovers learning desire and identity",
+      "Foundling lovers learning desire and their identity",
       "A general conquering Persia",
       "A king investigating a murder in his own city"
      ],
@@ -6804,7 +6819,7 @@
      "options": [
       "A court verdict that frees him from service",
       "A marriage arranged by his former hosts",
-      "His own spell reversed by Fotis unaided",
+      "His own spell reversed by Fotis alone, unaided",
       "Rescue and initiation through Isis"
      ],
      "correct": 3,

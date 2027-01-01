@@ -392,7 +392,7 @@
             "Fame in song defeats death for hero and people",
             "Treasure, however splendid, cannot protect a people in the end",
             "Wealth buried with a king secures his kingdom for his heirs and kin",
-            "Loyalty is rewarded richly by grateful surviving kin"
+            "Loyalty is rewarded with land and treasure by grateful surviving kin"
           ],
           "correct": 1,
           "explanation": "The useless buried gold undercuts treasure as lasting security.",
@@ -410,7 +410,7 @@
             "Reject the surviving manuscript text as corrupt beyond use",
             "Date the poem precisely from its manuscript and language alone",
             "Treat it as a poem, structured around rise and fall of a hero",
-            "Read it as pure history of sixth-century Scandinavian kings"
+            "Read it as pure history of sixth-century Scandinavian kings and their wars"
           ],
           "correct": 2,
           "explanation": "Tolkien argued for literary reading over purely historical mining.",
@@ -867,7 +867,7 @@
             "Record tax obligations owed annually by Icelandic farmers",
             "Convert Christian Icelanders back to pagan worship of the old gods",
             "Explain pagan myth so poets could still use traditional imagery",
-            "Replace the eddic poems with a single prose summary of myth"
+            "Replace the eddic poems with a single prose summary of myth for school use"
           ],
           "correct": 2,
           "explanation": "Snorri explains mythic references so skaldic imagery remains intelligible.",
@@ -900,7 +900,7 @@
           "id": "MR2-Q4",
           "question": "Voluspa's overall arc moves from",
           "options": [
-            "Birth of a hero, to kingship, to death in battle abroad",
+            "Birth of Odin, to kingship over Asgard, to death in battle abroad",
             "Creation, through the gods’ doom at Ragnarok, to renewal",
             "Sin, to confession, to pardon granted by a Christian priest",
             "Exile from home, to return, to marriage and settlement"
@@ -937,7 +937,7 @@
           "question": "A careful reader treats saga events as",
           "options": [
             "Crafted literary memory of the past, neither transcript nor invention",
-            "Legal records of trials kept by the Icelandic commonwealth",
+            "Legal records of trials and settlements kept by the Icelandic commonwealth",
             "Exact transcripts of fact recorded by eyewitnesses at the time of events",
             "Pure invention with shallow roots in earlier tradition"
           ],
@@ -1389,7 +1389,7 @@
             "A marriage alliance refused by Conchobar to Queen Medb’s envoys from Connacht",
             "A wealth contest with Ailill, settled by raiding for the brown bull",
             "A dispute over church lands between Ulster and Connacht clergy",
-            "A Viking invasion of Ulster that Medb joins for plunder and slaves"
+            "A Viking invasion of Ulster that Medb joins for plunder, slaves, and cattle"
           ],
           "correct": 1,
           "explanation": "Medb raids to match Ailill's wealth by seizing the brown bull.",
@@ -1422,7 +1422,7 @@
           "id": "MR3-Q3",
           "question": "Irish and Welsh traditions are best described as",
           "options": [
-            "Similar in myth, form, and social world in most respects",
+            "Similar in myth, form, and social world in most respects that matter",
             "Invented by modern editors from fragments of folk tale",
             "Largely Latin in origin, translated by monks from chronicles and annals",
             "Related but distinct traditions in language, form, and concern"
@@ -1458,7 +1458,7 @@
           "id": "MR3-Q5",
           "question": "Place-name lore in these tales chiefly serves to",
           "options": [
-            "Prove the dates of Roman occupation in Ireland and Wales",
+            "Prove the dates of Roman occupation in Ireland and Wales from inscriptions",
             "Bind story to landscape, territory, and communal memory of place",
             "Fill space between battles while the hero rests, recovers, and feasts",
             "Replace genealogy as the organising form of tales"
@@ -1902,9 +1902,9 @@
           "id": "MR4-Q2",
           "question": "Bernart de Ventadorn's lark song chiefly links",
           "options": [
-            "Warfare in spring and the harvest imagery of Occitan farms",
-            "Hunting in the forest and royal feasting at a great court",
-            "Sailing from a safe harbour toward a distant pilgrim shrine",
+            "Warfare in spring and the harvest imagery of Occitan farms and vineyards",
+            "Hunting in the forest and royal feasting at a great court in spring",
+            "Sailing from a safe harbour toward a distant shrine",
             "The lark’s joyful flight and the lover’s envy and self-loss"
           ],
           "correct": 3,
@@ -1923,7 +1923,7 @@
             "Virtuoso rhyme, repetition, and difficult style, trobar clus",
             "Prose romance cycles about Arthur and his Round Table knights",
             "Latin theological treatises on love and marriage law",
-            "Plain narrative ballads sung for dancing in village squares"
+            "Plain narrative ballads sung for dancing in village squares at festivals"
           ],
           "correct": 0,
           "explanation": "His dense craft exemplifies trobar clus.",
@@ -1956,7 +1956,7 @@
           "id": "MR4-Q5",
           "question": "Andreas Capellanus's De amore is best read as",
           "options": [
-            "A church condemnation of love poetry and little more",
+            "A church condemnation of love poetry and little more than that",
             "A troubadour song collection with melodies preserved for cansos",
             "A codification of courtly love that may be playful or ironic",
             "A law code enforced at courts across southern France"
@@ -2387,7 +2387,7 @@
             "Refusing combat after his marriage to the lady Laudine",
             "Rejecting courtly love in favour of monastic life",
             "Betraying King Arthur openly before the whole court assembled",
-            "Breaking his promise to return to his wife within a year"
+            "Breaking his promise to return within a year"
           ],
           "correct": 3,
           "explanation": "He overstays at tournaments and loses his wife's favour.",
@@ -2421,7 +2421,7 @@
           "question": "Interlace in romance chiefly",
           "options": [
             "Tells one knight’s story without pause from start to finish of the romance",
-            "Weaves several knights’ threads so episodes comment mutually",
+            "Weaving knights' threads that comment on each other",
             "Alternates Latin and French passages for different audiences",
             "Lists genealogies in verse between the adventure episodes"
           ],
@@ -2459,7 +2459,7 @@
             "Monastic school readers studying Latin grammar, rhetoric, and theology",
             "Urban merchant guilds commissioning tales for feast days",
             "University theologians debating love in the schools",
-            "Aristocratic court audiences, including the court of Champagne"
+            "Aristocratic courts, including Champagne"
           ],
           "correct": 3,
           "explanation": "His romances address courtly patrons and listeners.",
@@ -2477,7 +2477,7 @@
             "An allegory of the church militant fighting heresy abroad in the east",
             "A historical soldier portrait drawn from crusader chronicles",
             "A purely comic figure mocked by the narrator throughout",
-            "Seeking self-realisation and self-knowledge through adventure"
+            "Seeking self-knowledge through adventure"
           ],
           "correct": 3,
           "explanation": "Adventure becomes the knight's path to self-knowledge.",
@@ -2926,7 +2926,7 @@
           "id": "MR6-Q2",
           "question": "Contrapasso means a soul's fate",
           "options": [
-            "Fits the love or sin the soul chose in life, made visible",
+            "Fitting the sin the soul chose in life",
             "Mirrors its birthplace, as a kind of local punishment",
             "Is assigned at random by demons tormenting the damned souls",
             "Depends on earthly wealth and rank the soul held in life"
@@ -2962,7 +2962,7 @@
           "id": "MR6-Q4",
           "question": "The poem's canto structure totals",
           "options": [
-            "One hundred cantos: thirty-three per realm plus an opening canto",
+            "100: 33 per realm plus an opening canto",
             "Ninety cantos exactly, thirty for each of the three realms",
             "One hundred and twenty cantos, forty for each realm of souls",
             "Thirty-three cantos in total, eleven for each realm of the afterlife"
@@ -2980,7 +2980,7 @@
           "id": "MR6-Q5",
           "question": "Ulysses in Inferno 26 is presented as",
           "options": [
-            "Daring and eloquent, yet condemned for fraudulent counsel given",
+            "Daring, eloquent, condemned for fraudulent counsel",
             "Admirable without fault, a hero Dante simply celebrates",
             "A guide replacing Virgil for the rest of the journey onward",
             "A penitent soul climbing the mountain of purgatory willingly with others"
@@ -3423,7 +3423,7 @@
           "question": "The Miller's Tale chiefly answers the Knight's by",
           "options": [
             "Repeating its romance plot with a miller instead of a knight",
-            "Offering bawdy comic trickery in a rival genre, the fabliau",
+            "Bawdy fabliau trickery answering romance",
             "Preaching a formal sermon on marriage and household order",
             "Telling a saint’s life story of patience under persecution"
           ],
@@ -3441,7 +3441,7 @@
           "question": "The Wife of Bath's prologue argues from",
           "options": [
             "Her husbands’ written wills and the property they left her",
-            "Experience against male clerical authority and its books",
+            "Experience against clerical book authority",
             "Church doctrine on marriage as taught by parish priests",
             "University authority alone, learned from Latin treatises"
           ],
@@ -3461,7 +3461,7 @@
             "Greed is not really the theme of the Pardoner’s preaching to pilgrims",
             "Sermons are fraudulent performances for money in Chaucer",
             "Corrupt speakers seldom speak truth in Chaucer’s world",
-            "True words against greed spoken by a corrupt, fraudulent speaker"
+            "True words from a corrupt speaker"
           ],
           "correct": 3,
           "explanation": "His sermon against greed is effective and self-condemning.",
@@ -3478,7 +3478,7 @@
           "options": [
             "Their pilgrimage speed on the road from London to Canterbury",
             "Their wealth alone, measured in land, coin, and household goods",
-            "The proper duties of their estate: clergy, nobility, labourers",
+            "Duties of clergy, nobility, and labourers",
             "Their tale-telling skill as judged by Harry Bailey the Host"
           ],
           "correct": 2,
@@ -3515,7 +3515,7 @@
             "Complete in a fixed order Chaucer himself approved",
             "Written in Latin for a clerical readership at court",
             "Lost except for the General Prologue and two complete tales by Chaucer",
-            "Unfinished, surviving in varying manuscript orders and groupings"
+            "Unfinished, in varying manuscript orders"
           ],
           "correct": 3,
           "explanation": "Manuscripts preserve an incomplete, variably ordered work.",
@@ -3939,7 +3939,7 @@
           "options": [
             "After the first line, once the beloved has been named aloud",
             "In the final couplet, as a surprise closing revelation",
-            "Between the octave and the sestet, where the argument turns",
+            "Between octave and sestet, at the turn",
             "In the title, before the fourteen lines begin"
           ],
           "correct": 2,
@@ -3956,7 +3956,7 @@
           "question": "Petrarch's speaker is best described as",
           "options": [
             "A comic narrator, mocking lovers and their suffering",
-            "Divided against himself, knowing desire wastes him yet persisting",
+            "Divided, knowing desire wastes him",
             "Serenely fulfilled in love and at peace with his own choices and fame",
             "Indifferent to Laura and to the fame his verses might win"
           ],
@@ -3991,7 +3991,7 @@
           "id": "MR8-Q4",
           "question": "The Canzoniere's arrangement chiefly creates",
           "options": [
-            "A lifetime arc of desire, loss, and attempted renunciation",
+            "A lifetime arc of desire and loss",
             "A chronicle of Italian wars between city-states and empire",
             "A legal argument in verse about property, inheritance, and marriage settlements",
             "A random anthology effect with little order or development"
@@ -4028,7 +4028,7 @@
           "question": "Nancy J. Vickers argues Laura is presented how?",
           "options": [
             "As a historical woman whose letters and speeches Petrarch quotes in the sequence",
-            "In scattered parts — hair, hand, foot, eyes — rather than a speaking whole",
+            "In scattered parts, not a speaking whole",
             "As an allegory of the church with little bodily description",
             "As a realised character with speeches of her own throughout"
           ],
@@ -4442,7 +4442,7 @@
           "question": "The Decameron's frame is set against",
           "options": [
             "A military siege of Rome by imperial and papal armies",
-            "The Black Death in Florence and the dissolution of social bonds",
+            "Plague in Florence dissolving social bonds",
             "A university disputation on fortune, virtue, and free will",
             "A royal wedding feast uniting two Florentine banking families"
           ],
@@ -4462,7 +4462,7 @@
             "Her father’s authority to choose her husband and punish disobedience",
             "Clerical celibacy rules that forbid love outside marriage",
             "The brigata’s daily theme, which she must obey as a teller",
-            "Her love and chosen lover, argued before her weeping father Tancredi"
+            "Her love, argued before her father Tancredi"
           ],
           "correct": 3,
           "explanation": "Ghismonda argues eloquently for her chosen love and for nobility of conduct over birth; Tancredi weeps as he listens.",
@@ -4477,7 +4477,7 @@
           "id": "MR9-Q3",
           "question": "The Decameron’s daily themes chiefly",
           "options": [
-            "Organise eight days’ variety for comparison, with Days 1 and 9 free and Dioneo exempt",
+            "Organising variety by theme, Days 1 and 9 free",
             "Replace the frame narrative with a continuous chronicle of Florence",
             "Exclude tragic stories from the ten days of storytelling",
             "Force a shared moral on every tale, whatever its teller intends"
@@ -4620,27 +4620,27 @@
       "hours": 6.0,
       "accelerated": false,
       "entry": {
-        "invitation": "A printed book could reach hundreds of readers in identical copies, and humanists were recovering Greek and Latin classics to correct corrupt texts. Authorship itself began to change.",
+        "invitation": "A printed book could reach hundreds of readers in near-identical copies, and humanists were recovering Greek and Latin classics to correct corrupt texts. Authorship itself began to change.",
         "whyItMatters": "Print and humanism together made the modern book, the edited classic, and the public intellectual. Erasmus, More, and Machiavelli show three uses of that new power: satire, utopia, and political counsel.",
-        "shortAnswer": "Humanism was a programme of returning to sources: learning Greek and Latin, editing classical and biblical texts, and imitating ancient style. Print multiplied its reach. A manuscript culture copied texts slowly with variation; print fixed wording across hundreds of copies and created title pages, editions, and a market of readers. Erasmus used that market for satire and scholarship, letting Folly praise herself to expose folly in church and court. Thomas More imagined Utopia, an island commonwealth, to criticise English enclosure, punishment, and pride by contrast. Machiavelli's Prince advised rulers from history and experience rather than ideal virtue. In each case the author becomes a public figure addressing strangers in print, and the text becomes an object that can be corrected, pirated, censored, and debated across Europe.",
+        "shortAnswer": "Humanism was a programme of returning to sources: learning Greek and Latin, editing classical and biblical texts, and imitating ancient style. Print multiplied its reach. A manuscript culture copied texts slowly with variation; print multiplied a largely shared wording across hundreds of copies and created title pages, editions, and a market of readers. Erasmus used that market for satire and scholarship, letting Folly praise herself to expose folly in church and court. Thomas More imagined Utopia, an island commonwealth, to criticise English enclosure (converting common or open land to private pasture, displacing tenants), punishment, and pride by contrast. Machiavelli's Prince advised rulers from history and experience rather than ideal virtue. In each case the author becomes a public figure addressing strangers in print, and the text becomes an object that can be corrected, pirated, censored, and debated across Europe.",
         "canSay": [
           "Humanism returned to Greek and Latin sources to correct texts.",
-          "Print fixed wording and created a market of stranger-readers.",
+          "Print multiplied near-identical copies and created a market of stranger-readers.",
           "Erasmus, More, and Machiavelli exploit print for satire, utopia, and counsel."
         ],
         "shouldNotClaim": [
           "Do not claim print instantly replaced manuscripts or made everyone literate.",
           "Do not treat Utopia as a straightforward blueprint More wanted built."
         ],
-        "sixtySeconds": "Humanists recovered classical sources and edited them; print multiplied identical copies for stranger-readers. Erasmus satirised folly, More imagined Utopia against English abuses, and Machiavelli advised princes from experience. The author became a public figure."
+        "sixtySeconds": "Humanists recovered classical sources and edited them; print multiplied near-identical copies for stranger-readers. Erasmus satirised folly, More imagined Utopia against English abuses, and Machiavelli advised princes from experience. The author became a public figure."
       },
       "primary": {
         "work": "Erasmus, In Praise of Folly; Thomas More, Utopia; Machiavelli, The Prince excerpts",
-        "edition": "Project Gutenberg / Standard Ebooks texts of the Wilson, Robinson, and Marriott translations",
-        "translator": "John Wilson (Erasmus); Ralph Robinson (More); W. K. Marriott (Machiavelli)",
+        "edition": "Project Gutenberg texts: Wilson's Erasmus (1668), Burnet's Utopia (1684, edited by Henry Morley), and Marriott's Machiavelli (1908)",
+        "translator": "John Wilson (Erasmus, 1668); Gilbert Burnet (More, 1684); W. K. Marriott (Machiavelli, 1908)",
         "rights": "public-domain",
         "excerpt": null,
-        "readingNote": "Read excerpts of all three in the named public-domain translations on Project Gutenberg or Standard Ebooks. Note where Robinson's Tudor English or Marriott's choices shape tone, and compare a passage with a modern translation in a library copy."
+        "readingNote": "Read excerpts of all three in the named public-domain translations on Project Gutenberg. Note where Wilson's Restoration English (1668), Burnet's late-seventeenth-century English (1684), or Marriott's choices shape tone, and compare a passage with a modern translation in a library copy."
       },
       "sections": [
         {
@@ -4648,11 +4648,15 @@
           "title": "Context and stakes",
           "bullets": [
             {
-              "text": "Printing with movable type spread from Mainz in the 1450s to major European cities within decades.",
+              "text": "Printing with movable type spread from Mainz in the 1450s to major European cities within decades — but movable type itself was far older in East Asia: Bi Sheng's clay type in Song China (c. 1040) and metal type in Korea, where the Jikji was printed in 1377.",
               "sourceRefs": [
                 {
                   "sourceId": "eisenstein-print",
-                  "locator": "Part I, “The Shift from Script to Print”"
+                  "locator": "Part One, “Introduction to an Elusive Transformation”, ch. 2, “Defining the initial shift; some features of print culture”"
+                },
+                {
+                  "sourceId": "tsien-paper-printing",
+                  "locator": "sections on Bi Sheng's movable type in Song China and on Korean metal type"
                 }
               ]
             },
@@ -4666,7 +4670,7 @@
               ]
             },
             {
-              "text": "Erasmus, More, and Machiavelli wrote amid Reformation controversy, Italian wars, and expanding state power.",
+              "text": "Erasmus's Folly (printed 1511), More's Utopia (1516), and Machiavelli's Prince (drafted 1513) all predate Luther's 1517 challenge, so they were not written amid Reformation controversy; their contexts were humanist reform, Italian wars, and expanding state power.",
               "sourceRefs": [
                 {
                   "sourceId": "cambridge-humanism",
@@ -4684,7 +4688,7 @@
               "text": "Folly's self-praise lets Erasmus attack theologians, monks, and courtiers while claiming only a fool is speaking.",
               "sourceRefs": [
                 {
-                  "sourceId": "erasmus-folly-wilson",
+                  "sourceId": "mr10-primary-texts",
                   "locator": "Folly’s self-praise"
                 }
               ]
@@ -4693,17 +4697,17 @@
               "text": "Utopia's traveller Raphael describes common property and religious toleration, measures by which England is judged.",
               "sourceRefs": [
                 {
-                  "sourceId": "more-utopia",
-                  "locator": "Book 2: Utopian commonwealth"
+                  "sourceId": "mr10-primary-texts",
+                  "locator": "Utopia, book 2: Utopian commonwealth"
                 }
               ]
             },
             {
-              "text": "Machiavelli advises a prince to learn how not to be good, separating political effectiveness from private virtue.",
+              "text": "Machiavelli advises a prince to “know how to do wrong” (Marriott's wording in chapter 15), separating political effectiveness from private virtue.",
               "sourceRefs": [
                 {
-                  "sourceId": "machiavelli-prince-marriott",
-                  "locator": "chapter 15: how not to be good"
+                  "sourceId": "mr10-primary-texts",
+                  "locator": "The Prince, chapter 15: “know how to do wrong”"
                 }
               ]
             }
@@ -4726,8 +4730,8 @@
               "text": "Utopia's frame, a conversation with a traveller, distances More from the island's proposals and invites argument.",
               "sourceRefs": [
                 {
-                  "sourceId": "more-utopia",
-                  "locator": "Book 1: dialogue frame"
+                  "sourceId": "mr10-primary-texts",
+                  "locator": "Utopia, book 1: dialogue frame"
                 }
               ]
             },
@@ -4736,7 +4740,7 @@
               "sourceRefs": [
                 {
                   "sourceId": "eisenstein-print",
-                  "locator": "Part I, “The Shift from Script to Print”"
+                  "locator": "Part One, “Introduction to an Elusive Transformation”, ch. 2, “Defining the initial shift; some features of print culture”"
                 }
               ]
             }
@@ -4747,11 +4751,15 @@
           "title": "How it has been read",
           "bullets": [
             {
-              "text": "Elizabeth Eisenstein argued print standardised texts and enabled cumulative scholarship, a thesis later qualified by historians of reading.",
+              "text": "Elizabeth Eisenstein argued print standardised texts enough to enable cumulative scholarship and shared reference. Adrian Johns, in The Nature of the Book (1998), disputed that typographical fixity: piracy, variants, and contested credit meant early printed books did not carry uniform authority, so standardisation was relative and socially made, not inherent in print.",
               "sourceRefs": [
                 {
                   "sourceId": "eisenstein-print",
-                  "locator": "Part I, “The Shift from Script to Print”"
+                  "locator": "Part One, “Introduction to an Elusive Transformation”, ch. 2, “Defining the initial shift; some features of print culture”"
+                },
+                {
+                  "sourceId": "johns-nature-of-the-book",
+                  "locator": "introduction and chapters on piracy, credit, and the instability of early printed books"
                 }
               ]
             },
@@ -4784,7 +4792,7 @@
               "sourceRefs": [
                 {
                   "sourceId": "eisenstein-print",
-                  "locator": "Part I, “The Shift from Script to Print”"
+                  "locator": "Part One, “Introduction to an Elusive Transformation”, ch. 2, “Defining the initial shift; some features of print culture”"
                 }
               ]
             },
@@ -4793,16 +4801,20 @@
               "sourceRefs": [
                 {
                   "sourceId": "eisenstein-print",
-                  "locator": "Part I, “The Shift from Script to Print”"
+                  "locator": "Part One, “Introduction to an Elusive Transformation”, ch. 2, “Defining the initial shift; some features of print culture”"
                 }
               ]
             },
             {
-              "text": "Older translations domesticate these texts; Wilson and Robinson add Tudor colour of their own.",
+              "text": "Older translations domesticate these texts; Wilson (1668, Restoration England) and Burnet (1684) add period colour of their own, decades after the Tudor dynasty ended in 1603.",
               "sourceRefs": [
                 {
-                  "sourceId": "erasmus-folly-wilson",
+                  "sourceId": "mr10-primary-texts",
                   "locator": "In Praise of Folly, Folly’s opening self-praise"
+                },
+                {
+                  "sourceId": "mr10-primary-texts",
+                  "locator": "Utopia, Book 1: dialogue frame (Burnet translation, 1684)"
                 }
               ]
             }
@@ -4852,31 +4864,31 @@
           "kind": "academic-book"
         },
         {
-          "id": "more-utopia",
-          "title": "Utopia, translated by Ralph Robinson",
-          "author": "Thomas More; trans. Ralph Robinson",
-          "publisher": "Project Gutenberg",
-          "kind": "primary-text"
-        },
-        {
-          "id": "erasmus-folly-wilson",
-          "title": "In Praise of Folly, translated by John Wilson (1668)",
-          "author": "Erasmus; trans. John Wilson",
-          "publisher": "Project Gutenberg",
-          "kind": "primary-text"
-        },
-        {
-          "id": "machiavelli-prince-marriott",
-          "title": "The Prince, translated by W. K. Marriott (1908)",
-          "author": "Niccolò Machiavelli; trans. W. K. Marriott",
-          "publisher": "Project Gutenberg",
-          "kind": "primary-text"
-        },
-        {
           "id": "baker-smith-mores-utopia",
           "title": "More’s Utopia",
           "author": "Dominic Baker-Smith",
           "publisher": "Allen & Unwin",
+          "kind": "academic-book"
+        },
+        {
+          "id": "mr10-primary-texts",
+          "title": "In Praise of Folly, trans. John Wilson (1668); Utopia, trans. Gilbert Burnet (1684), ed. Henry Morley; The Prince, trans. W. K. Marriott (1908)",
+          "author": "Erasmus; Thomas More; Niccolò Machiavelli",
+          "publisher": "Project Gutenberg",
+          "kind": "primary-text"
+        },
+        {
+          "id": "johns-nature-of-the-book",
+          "title": "The Nature of the Book: Print and Knowledge in the Making",
+          "author": "Adrian Johns",
+          "publisher": "University of Chicago Press",
+          "kind": "academic-book"
+        },
+        {
+          "id": "tsien-paper-printing",
+          "title": "Science and Civilisation in China, Vol. 5, Part 1: Paper and Printing",
+          "author": "Tsien Tsuen-hsuin",
+          "publisher": "Cambridge University Press",
           "kind": "academic-book"
         }
       ],
@@ -4895,11 +4907,11 @@
         {
           "id": "MR10-C2",
           "front": "How did print change a text's stability?",
-          "back": "Hundreds of identical copies fixed wording, enabling shared reference and cumulative correction.",
+          "back": "Hundreds of near-identical copies largely shared a wording, enabling shared reference and cumulative correction; stop-press changes and production variation meant copies could still differ.",
           "sourceRefs": [
             {
               "sourceId": "eisenstein-print",
-              "locator": "Part I, “The Shift from Script to Print”"
+              "locator": "Part One, “Introduction to an Elusive Transformation”, ch. 2, “Defining the initial shift; some features of print culture”"
             }
           ]
         },
@@ -4909,7 +4921,7 @@
           "back": "Folly herself speaks, so criticism is voiced by a fool praising folly.",
           "sourceRefs": [
             {
-              "sourceId": "erasmus-folly-wilson",
+              "sourceId": "mr10-primary-texts",
               "locator": "Folly’s self-praise"
             }
           ]
@@ -4920,19 +4932,19 @@
           "back": "Its common property and toleration measure English enclosure, punishment, and pride by contrast.",
           "sourceRefs": [
             {
-              "sourceId": "more-utopia",
-              "locator": "Book 2: Utopian commonwealth"
+              "sourceId": "mr10-primary-texts",
+              "locator": "Utopia, book 2: Utopian commonwealth"
             }
           ]
         },
         {
           "id": "MR10-C5",
           "front": "What separates Machiavelli's advice from ideal mirrors?",
-          "back": "He counsels from history and effectiveness, including learning how not to be good.",
+          "back": "He counsels from history and effectiveness, including learning “how to do wrong” (Marriott, chapter 15).",
           "sourceRefs": [
             {
-              "sourceId": "machiavelli-prince-marriott",
-              "locator": "The Prince, chapter 15: how not to be good"
+              "sourceId": "mr10-primary-texts",
+              "locator": "The Prince, chapter 15: “know how to do wrong”"
             }
           ]
         },
@@ -4943,7 +4955,7 @@
           "sourceRefs": [
             {
               "sourceId": "eisenstein-print",
-              "locator": "Part I, “The Shift from Script to Print”"
+              "locator": "Part One, “Introduction to an Elusive Transformation”, ch. 2, “Defining the initial shift; some features of print culture”"
             }
           ]
         }
@@ -4977,11 +4989,11 @@
             "Multiplying near-identical copies for readers across Europe"
           ],
           "correct": 3,
-          "explanation": "Fixity across copies enabled shared debate.",
+          "explanation": "Near-fixity across copies enabled shared debate, though individual copies could vary.",
           "sourceRefs": [
             {
               "sourceId": "eisenstein-print",
-              "locator": "Part I, “The Shift from Script to Print”"
+              "locator": "Part One, “Introduction to an Elusive Transformation”, ch. 2, “Defining the initial shift; some features of print culture”"
             }
           ]
         },
@@ -4998,7 +5010,7 @@
           "explanation": "The fool's voice licenses dangerous criticism.",
           "sourceRefs": [
             {
-              "sourceId": "erasmus-folly-wilson",
+              "sourceId": "mr10-primary-texts",
               "locator": "Folly’s self-praise"
             }
           ]
@@ -5016,8 +5028,8 @@
           "explanation": "Dialogue keeps proposals open to debate.",
           "sourceRefs": [
             {
-              "sourceId": "more-utopia",
-              "locator": "Book 1: dialogue frame"
+              "sourceId": "mr10-primary-texts",
+              "locator": "Utopia, book 1: dialogue frame"
             }
           ]
         },
@@ -5028,14 +5040,14 @@
             "Private virtue, whatever the cost to the state itself",
             "To disband armies altogether and rely on foreign mercenaries",
             "To rule by prophecy, ignoring history and experience",
-            "How not to be good, when effectiveness requires departing from virtue"
+            "How to do wrong, when effectiveness requires departing from virtue"
           ],
           "correct": 3,
           "explanation": "Effectiveness can require departing from virtue.",
           "sourceRefs": [
             {
-              "sourceId": "machiavelli-prince-marriott",
-              "locator": "The Prince, chapter 15: how not to be good"
+              "sourceId": "mr10-primary-texts",
+              "locator": "The Prince, chapter 15: “know how to do wrong”"
             }
           ]
         },
@@ -5049,11 +5061,11 @@
             "Manuscripts vanishing overnight once presses reached the cities"
           ],
           "correct": 0,
-          "explanation": "Later historians qualify, not erase, that claim.",
+          "explanation": "Standardisation is relative: copies could still vary in production.",
           "sourceRefs": [
             {
               "sourceId": "eisenstein-print",
-              "locator": "Part I, “The Shift from Script to Print”"
+              "locator": "Part One, “Introduction to an Elusive Transformation”, ch. 2, “Defining the initial shift; some features of print culture”"
             }
           ]
         }
@@ -5107,19 +5119,19 @@
         "sourceRefs": [
           {
             "sourceId": "eisenstein-print",
-            "locator": "Part I, “The Shift from Script to Print”"
+            "locator": "Part One, “Introduction to an Elusive Transformation”, ch. 2, “Defining the initial shift; some features of print culture”"
           },
           {
-            "sourceId": "erasmus-folly-wilson",
+            "sourceId": "mr10-primary-texts",
             "locator": "Folly’s self-praise"
           },
           {
-            "sourceId": "more-utopia",
-            "locator": "Book 1: dialogue frame; Book 2: Utopian commonwealth"
+            "sourceId": "mr10-primary-texts",
+            "locator": "Utopia, book 1: dialogue frame; Book 2: Utopian commonwealth"
           },
           {
-            "sourceId": "machiavelli-prince-marriott",
-            "locator": "The Prince, chapter 15: how not to be good"
+            "sourceId": "mr10-primary-texts",
+            "locator": "The Prince, chapter 15: “know how to do wrong”"
           }
         ]
       }

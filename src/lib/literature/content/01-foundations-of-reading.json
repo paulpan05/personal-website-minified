@@ -350,9 +350,9 @@
      "id": "LF1-Q1",
      "question": "Which of these is an observation rather than an inference?",
      "options": [
-      "Death is given the verb 'kindly stopped' in line two",
+      "Death is given the verb 'kindly stopped' for the carriage in line two",
       "The poem presents death as a courteous social call",
-      "The carriage ride symbolises a journey into eternity",
+      "The carriage ride symbolises a journey into eternity beyond life",
       "The speaker has accepted mortality with serene confidence"
      ],
      "correct": 0,
@@ -389,7 +389,7 @@
       "The fragment contains no images a reader could point to",
       "Greek lyric reached readers chiefly through silent private reading",
       "Wharton’s page marks every gap with modern square brackets",
-      "The surviving text is partial and Wharton renders it as prose"
+      "The surviving text is partial, and Wharton's rendering turns verse into prose"
      ],
      "correct": 3,
      "explanation": "Fragment 31 survives through quotation by Longinus and breaks off; Wharton (1885, before the major papyrus finds) prints a continuous rendering, so inferences rest on a partial text in prose dress.",
@@ -422,10 +422,10 @@
      "id": "LF1-Q5",
      "question": "Which evidence best supports a claim about a poem's pace?",
      "options": [
-      "Where sentences end relative to where lines end",
+      "Where sentences end relative to where the verse lines end",
       "Whether the poem is anthologised for students",
       "The poet's own later statement about intended speed",
-      "The poet's reputation among later generations"
+      "The poet's reputation among later generations of readers"
      ],
      "correct": 0,
      "explanation": "Enjambment and end-stopping are observable features that directly govern pace and emphasis.",
@@ -441,7 +441,7 @@
      "question": "Proportionality in close reading means a claim should rest on…",
      "options": [
       "The single most unusual word in the passage",
-      "Patterned or structurally placed textual evidence",
+      "Patterned or structurally placed evidence within the text",
       "Biographical facts about the author's private life",
       "The reading most readers happen to prefer"
      ],
@@ -861,7 +861,7 @@
      "question": "In Fowler's terms, the elegiac is best described as a…",
      "options": [
       "Translation practice for funerary inscriptions",
-      "Mode that can colour many different kinds",
+      "A mode that can colour many different kinds of writing",
       "Genre restricted to ancient Greek theatre",
       "Form defined by a fixed number of lines"
      ],
@@ -878,7 +878,7 @@
      "id": "LF2-Q2",
      "question": "Aristotle's definition of tragedy in chapter 6 centres on…",
      "options": [
-      "A sad ending for a virtuous protagonist",
+      "A sad ending for a virtuous and noble protagonist",
       "Instruction in civic virtue for the audience",
       "Imitation of a serious, complete action",
       "Choral singing between spoken episodes"
@@ -896,9 +896,9 @@
      "id": "LF2-Q3",
      "question": "Family resemblance implies that a genre member may…",
      "options": [
-      "Belong to no other genre at the same time",
-      "Lack some traits typical of other members",
-      "Be classified without any reader judgment",
+      "Belong to no other genre at once",
+      "Lack some traits typical of other genre members",
+      "Be classified without reader judgment",
       "Remain unchanged across literary history"
      ],
      "correct": 1,
@@ -917,7 +917,7 @@
       "Ancient definitions as permanent rules",
       "Metrical patterns as the sole generic signal in poetry",
       "Authorial intention as the final authority",
-      "Reading protocols enacted by readers and institutions"
+      "Reading protocols enacted by readers and literary institutions"
      ],
      "correct": 3,
      "explanation": "For Frow genre is a social practice structuring expectations, not only a property of texts.",
@@ -933,7 +933,7 @@
      "question": "Reading ghazal couplets as broken narrative continuity is an error because…",
      "options": [
       "Couplets are conventionally autonomous units",
-      "The ghazal forbids any image from recurring across couplets",
+      "The ghazal forbids images recurring across couplets",
       "Each couplet must advance one continuous plot",
       "Rhyme and refrain by themselves supply narrative continuity"
      ],
@@ -950,10 +950,10 @@
      "id": "LF2-Q6",
      "question": "Liu Xie's Wenxin diaolong demonstrates that…",
      "options": [
-      "Chinese writers borrowed genre theory from Aristotle",
+      "Chinese writers borrowed genre theory from Greece",
       "Systematic genre theory arose independently in China",
       "Chinese genre theory classified works by length alone",
-      "All traditions classify literary kinds by metre alone"
+      "All traditions classify kinds by metre and length alone"
      ],
      "correct": 1,
      "explanation": "Liu Xie (c. 500 CE) classifies kinds by origin, function, and style within the Chinese literary system.",
@@ -1404,7 +1404,7 @@
      "id": "LF3-Q1",
      "question": "A novel opens with an old woman's funeral, then narrates her childhood. This is primarily a change in…",
      "options": [
-      "Identity of the author",
+      "Identity of the named author",
       "Genre or kind of the work",
       "Order of presentation",
       "Frequency of narration"
@@ -1443,7 +1443,7 @@
       "Who speaks, as distinct from who sees?",
       "Which character the implied author most approves of?",
       "To whom is the narration addressed?",
-      "Whose perception filters what is presented?"
+      "Whose perception filters what the narration presents to readers"
      ],
      "correct": 3,
      "explanation": "Focalization is about seeing/knowing, distinct from the narrator's voice that speaks.",
@@ -1477,8 +1477,8 @@
      "question": "Peter Brooks's account of plot emphasises…",
      "options": [
       "Metrical regularity across narrative verse",
-      "Anticipation of an end organising the middle",
-      "Manuscript variants between early editions",
+      "Anticipation of an end organising the middle of a narrative",
+      "Manuscript variants between early editions of a work",
       "The economics of book production, sale, and distribution"
      ],
      "correct": 1,
@@ -1947,7 +1947,7 @@
      "id": "LF4-Q3",
      "question": "A reversed opening foot in iambic verse typically…",
      "options": [
-      "Signals a change of speaker within the poem",
+      "Signals a change of speaker within the dramatic poem",
       "Creates emphasis against metrical expectation",
       "Shows the line has departed from verse into prose rhythm",
       "Must be corrected by modern editors"
@@ -2002,7 +2002,7 @@
      "question": "Free verse is best described as…",
      "options": [
       "Pattern relocated to line, breath, and parallelism",
-      "Pattern supplied only by rhyme at the line ends",
+      "Pattern supplied only by end-rhyme closing each line",
       "A metre imported from classical Greek",
       "Verse whose lines follow no pattern a reader could describe"
      ],
@@ -2425,7 +2425,7 @@
      "options": [
       "The moral character of the protagonist matters most",
       "Effect arises from arrangement of incidents",
-      "Spectacle overwhelms spoken language",
+      "Spectacle overwhelming the spoken language of actors",
       "Choral song determines the ending"
      ],
      "correct": 1,
@@ -2442,9 +2442,9 @@
      "question": "A messenger speech in Greek tragedy primarily evidences…",
      "options": [
       "Events the staging convention kept offstage",
-      "Improvisation by the actor playing the role",
+      "Improvisation by actors in performance",
       "The playwright's personal political opinions",
-      "Stage machinery used in the original theatre"
+      "Stage machinery of the original Greek theatre"
      ],
      "correct": 0,
      "explanation": "Violence was reported rather than shown; the report's selection and imagery are the textual evidence.",
@@ -2460,9 +2460,9 @@
      "question": "Zeami's Fushikaden theorises drama chiefly from the standpoint of…",
      "options": [
       "The printer selling playtexts to a wider reading public",
-      "The performer cultivating the flower of performance",
-      "The censor reviewing scripts for the court",
-      "The philosopher classifying kinds of imitation"
+      "The performer cultivating performance's flower",
+      "The censor reviewing scripts for the shogun's court",
+      "The philosopher who classifies kinds of imitation"
      ],
      "correct": 1,
      "explanation": "Zeami writes as a practitioner: training and hana, the performer's cultivated freshness, are central.",
@@ -2496,9 +2496,9 @@
      "question": "Elinor Fuchs argues that much modern theatre…",
      "options": [
       "Restores Aristotelian plot as its unquestioned centre",
-      "Dissolves stable character into voice and presence",
-      "Eliminates dialogue in favour of narration",
-      "Returns to choral forms of Greek tragedy"
+      "Dissolves character into voice and presence",
+      "Eliminates dialogue for a narrator's account",
+      "Returns to the choral forms of classical Greek tragedy"
      ],
      "correct": 1,
      "explanation": "The Death of Character traces character's dissolution in modern and postmodern performance.",
@@ -2957,7 +2957,7 @@
       "Translators working without any source text",
       "Manuscripts lost before they could be copied",
       "Readers who refuse on principle to buy translated books",
-      "Fluency norms that hide the translator's labour"
+      "Fluency norms hiding translators' labour"
      ],
      "correct": 3,
      "explanation": "Invisibility is the effect of fluency: the translation reads as an original and the translator disappears.",
@@ -2994,10 +2994,10 @@
      "id": "LF6-Q3",
      "question": "A claim about Sappho's sound patterns based on an English version is flawed because…",
      "options": [
-      "Sound belongs largely to the translator's rebuilding",
+      "Sound is largely the translator's rebuilding",
       "Sappho’s poems reached readers chiefly as written texts",
-      "English cannot represent emotion in poetry",
-      "Greek has no patterned sound in verse"
+      "English cannot represent emotion in lyric poetry",
+      "Greek verse has no patterned sound in its forms"
      ],
      "correct": 0,
      "explanation": "Metre and phonetics are rebuilt, not transferred; sound evidence describes the translation.",
@@ -3013,7 +3013,7 @@
      "question": "Bassnett's account treats translation chiefly as…",
      "options": [
       "Recovery of the author's private intentions",
-      "Cultural negotiation judged by purpose and context",
+      "Cultural negotiation judged by context",
       "Word-for-word substitution between dictionaries",
       "A purely technical problem for machines and dictionaries"
      ],
@@ -3521,7 +3521,7 @@
       "Rank authors by sales in their lifetimes",
       "Replace all close reading of individual works",
       "Correct sampling bias by studying large corpora",
-      "Translate works automatically between languages"
+      "Translate works between languages"
      ],
      "correct": 2,
      "explanation": "The canon is a tiny fraction of production; scale reveals patterns close reading cannot.",
@@ -3537,7 +3537,7 @@
      "question": "Tagore's 1907 Visva-Sahitya lecture resists…",
      "options": [
       "Translating Bengali works for readers abroad",
-      "Reducing literature to narrow national categories",
+      "Reducing literature to national categories",
       "Comparing literatures across languages and regions",
       "Grounding literary value in a human horizon"
      ],
@@ -3555,7 +3555,7 @@
      "question": "Counting anthology entries across decades is useful because it…",
      "options": [
       "Proves which works are timelessly best",
-      "Turns canon change into checkable evidence",
+      "Turns canon change into evidence",
       "Eliminates the need for critical judgment",
       "Shows editors keep their criteria unchanged"
      ],
@@ -3572,10 +3572,10 @@
      "id": "LF7-Q6",
      "question": "A work missing from every syllabus is, on this module’s evidence, best explained first by checking…",
      "options": [
-      "Whether its author lacked literary talent",
-      "Whether readers agreed permanently about its quality",
+      "Whether its author lacked literary talent or ambition",
+      "Whether readers agreed permanently about its quality over time",
       "Whether the work was written before printing reached its region",
-      "Filters of preservation, translation, and curriculum"
+      "Preservation, translation, curriculum filters"
      ],
      "correct": 3,
      "explanation": "Absence can originate at any canon-formation stage, so preservation, translation, and curricular filters must be checked before aesthetic judgment is inferred.",
@@ -3659,7 +3659,7 @@
    "entry": {
     "invitation": "'Medieval', 'Renaissance', 'modern': period labels feel like facts. They are arguments about what changed, where, and for whom.",
     "whyItMatters": "Every literary history sorts works into periods. If the sorting is unexamined, it smuggles one region's timeline into every other region's past.",
-    "shortAnswer": "Periodization divides literary history into named spans — classical, medieval, Renaissance, modern — each implying a story about what defines an age. Fredric Jameson opens The Political Unconscious by urging readers to 'always historicize', treating period concepts as hypotheses to be tested against texts and social formations. Sheldon Pollock's work on Sanskrit and vernacular literatures shows literary cultures flourishing on timelines that European labels fit badly: calling twelfth-century Japan or West Africa 'medieval' imports a European feudal and Christian frame. The Ming dynasty and the Mughal empire were contemporary with the European Renaissance but were not undergoing the same transformations. A period label is therefore a claim: that certain changes cluster, in a place, for stated reasons. Good literary history states the claim, bounds it geographically, and lets non-aligned timelines stand side by side.",
+    "shortAnswer": "Periodization divides literary history into named spans — classical, medieval, Renaissance, modern — each implying a story about what defines an age. Fredric Jameson opens The Political Unconscious by urging readers to 'always historicize', treating period concepts as hypotheses to be tested against texts and the institutions and social arrangements around them. Sheldon Pollock's work on Sanskrit and vernacular literatures shows literary cultures flourishing on timelines that European labels fit badly: calling Heian Japan or Songhai-era Timbuktu 'medieval' without qualification can import a European feudal and Christian frame, even though specialists use 'medieval' (chūsei) for later Japan, from the Kamakura period onward, with locally defined boundaries. Ming China, with its commercial print market, and Mughal India, whose court literature remained largely manuscript-based, were contemporary with the European Renaissance but were not undergoing the same transformations. A period label is therefore a claim: that certain changes cluster, in a place, for stated reasons. Good literary history states the claim, bounds it geographically, and lets non-aligned timelines stand side by side.",
     "canSay": [
      "Period labels are hypotheses about clustered change, not neutral containers.",
      "Exporting European labels imports European assumptions into other regions' histories.",
@@ -3672,12 +3672,12 @@
     "sixtySeconds": "Periods are arguments, not containers. Jameson says always historicize; Pollock shows timelines European labels fit badly. State what changed, where, and for whom — and let regional timelines stay non-aligned."
    },
    "primary": {
-    "work": "Period-label case set: The Tale of Genji, opening chapter “Kiritsubo” (trans. Arthur Waley, public domain in the United States for early volumes) for Heian Japan; John Hunwick's account of Timbuktu's Arabic scholarship (assigned, in copyright); Romance of the Three Kingdoms excerpt (trans. C. H. Brewitt-Taylor, 1925, public domain) for Ming print culture",
-    "edition": "Waley's Genji (Allen & Unwin); Hunwick, Timbuktu and the Songhay Empire (Brill), assigned not reproduced; Brewitt-Taylor's Three Kingdoms (Kelly & Walsh, 1925)",
-    "translator": "Arthur Waley (Genji); C. H. Brewitt-Taylor (Three Kingdoms); Hunwick translates the Arabic chronicle material he discusses",
+    "work": "Period-label case set: The Tale of Genji, opening chapter “Kiritsubo” (trans. Arthur Waley, public domain in the United States for early volumes) for Heian Japan; the Sunjata epic as performed by Mande jeliw (hereditary oral historians) and John Hunwick's account of Timbuktu's Arabic scholarship for West Africa; Romance of the Three Kingdoms excerpt (trans. C. H. Brewitt-Taylor, 1925, public domain) for Ming print culture; Abu'l-Fazl, Ain-i Akbari excerpt (Persian court survey, trans. H. Blochmann, 1873, public domain) for the Mughal court",
+    "edition": "Waley's Genji (Allen & Unwin); Sundiata: An Epic of Old Mali, D. T. Niane's rendering of Mamadou Kouyaté's performance, trans. G. D. Pickett (Longman, in copyright); Hunwick, Timbuktu and the Songhay Empire (Brill), assigned not reproduced; Brewitt-Taylor's Three Kingdoms (Kelly & Walsh, 1925); Blochmann's Ain-i Akbari, vol. 1 (Asiatic Society of Bengal, 1873)",
+    "translator": "Arthur Waley (Genji); G. D. Pickett, from Niane's French rendering of Kouyaté (Sundiata); C. H. Brewitt-Taylor (Three Kingdoms); H. Blochmann (Ain-i Akbari); Hunwick translates the Arabic chronicle material he discusses",
     "rights": "in-copyright-brief-quote",
     "excerpt": null,
-    "readingNote": "Read the case excerpts in parallel columns, one region per column, and annotate what each period label would predict before checking what the texts show. Waley and Brewitt-Taylor are public-domain translations (Waley in the United States); Hunwick's book is in copyright and is read through a library, quoted only briefly. Freely readable online copies, where they exist, are not an open licence."
+    "readingNote": "Read the case excerpts in parallel columns, one region per column, and annotate what each period label would predict before checking what the texts show. Waley, Brewitt-Taylor, and Blochmann are public-domain translations (Waley in the United States); Niane/Pickett and Hunwick are in copyright and are read through a library, quoted only briefly. Note the dates of composition as well as the dates described: al-Sa'di's Tarikh al-Sudan, the chronicle Hunwick translates in part, was composed in the seventeenth century, after the Songhai empire's fall in 1591, so its account of Songhai is retrospective. Freely readable online copies, where they exist, are not an open licence."
    },
    "sections": [
     {
@@ -3718,29 +3718,41 @@
      "title": "Close reading",
      "bullets": [
       {
-       "text": "Heian Japan (794-1185) produced The Tale of Genji and court poetry anthologies under an aristocratic, manuscript culture; calling it 'medieval' predicts feudal fragmentation and Latin-Christian institutions that are not there, while obscuring what is: court rank, kana writing, and aesthetic competition.",
+       "text": "Heian Japan (794-1185) produced The Tale of Genji and court poetry anthologies under an aristocratic, manuscript culture. Calling Heian 'medieval' without qualification risks importing expectations of feudal fragmentation and Latin-Christian institutions that are not there, while obscuring what is: court rank, kana writing, and aesthetic competition. That is a warning about unexamined export, not a ban on the word: historians of Japan routinely call the Kamakura and Muromachi periods medieval (chūsei), with boundaries and institutions defined for Japan itself.",
        "sourceRefs": [
         {
          "sourceId": "waley-genji",
          "locator": "ch. 1, “Kiritsubo”"
+        },
+        {
+         "sourceId": "yamamura-medieval-japan",
+         "locator": "Introduction; chapters on the Kamakura and Muromachi bakufu (medieval/chūsei Japan, from the final decades of the twelfth century to the mid-sixteenth)"
         }
        ]
       },
       {
-       "text": "West African literary cultures include Arabic scholarship in Timbuktu, at its height under the Songhai empire in the fifteenth and sixteenth centuries, alongside older oral traditions in other languages and media; a single imported label flattens distinct media, languages, and institutions, on different timelines, into a European waiting room.",
+       "text": "West African literary cultures include Arabic scholarship in Timbuktu, at its height under the Songhai empire in the fifteenth and sixteenth centuries, alongside oral epic traditions such as the Sunjata epic, performed in Manding languages by jeliw, hereditary oral historians and praise-singers, and known here through Mamadou Kouyaté's performance as rendered by D. T. Niane. The written chronicle evidence needs its own dating: al-Sa'di composed the Tarikh al-Sudan in the seventeenth century, after the Moroccan conquest of 1591 ended Songhai rule, so his history of Songhai is a retrospective account, not a Songhai-era document. A single imported label flattens distinct media, languages, and institutions, on different timelines, into a European waiting room.",
        "sourceRefs": [
         {
          "sourceId": "hunwick-timbuktu",
-         "locator": "Introduction; al-Sadi, Tarikh al-Sudan (Songhai-era chronicle)"
+         "locator": "Introduction; al-Sa'di, Tarikh al-Sudan (seventeenth-century chronicle, retrospective on Songhai, translated in part by Hunwick)"
+        },
+        {
+         "sourceId": "niane-sundiata",
+         "locator": "Sundiata: An Epic of Old Mali (Kouyaté's performance as rendered by Niane, trans. Pickett)"
         }
        ]
       },
       {
-       "text": "Ming China and Mughal India sustained print, court patronage, and vernacular literatures contemporary with the European Renaissance; the comparison is illuminating precisely when neither side is treated as the other's stage.",
+       "text": "Ming China and Mughal India were contemporary with the European Renaissance, but their literary media differed sharply from each other as well as from Europe. Ming literary production was organised in part by a commercial woodblock print market selling novels, examination aids, and anthologies to a broad readership. Sixteenth-century Mughal court literature, by contrast, remained overwhelmingly manuscript-based: Persian histories and surveys such as Abu'l-Fazl's Ain-i Akbari were copied and illustrated in court ateliers, alongside flourishing vernacular literatures, and Portuguese missionary printing at Goa did not amount to a Mughal print culture. The comparison is illuminating precisely when neither side is treated as the other's stage.",
        "sourceRefs": [
         {
-         "sourceId": "brewer-taylor-three-kingdoms",
-         "locator": "ch. 1"
+         "sourceId": "chia-printing-for-profit",
+         "locator": "Printing for Profit, on Jianyang commercial publishers and the retail book market"
+        },
+        {
+         "sourceId": "abul-fazl-ain-i-akbari",
+         "locator": "Ain-i Akbari, trans. Blochmann, vol. 1 (Persian court survey of Akbar's empire)"
         },
         {
          "sourceId": "pollock-language-of-gods",
@@ -3792,7 +3804,7 @@
        "sourceRefs": [
         {
          "sourceId": "jameson-political-unconscious",
-         "locator": "Preface"
+         "locator": "ch. 1, “On Interpretation: Literature as a Socially Symbolic Act”"
         }
        ]
       },
@@ -3814,7 +3826,7 @@
         },
         {
          "sourceId": "jameson-political-unconscious",
-         "locator": "Preface"
+         "locator": "ch. 1, “On Interpretation: Literature as a Socially Symbolic Act”"
         }
        ]
       }
@@ -3825,8 +3837,12 @@
      "title": "Limits and open questions",
      "bullets": [
       {
-       "text": "Abandoning period labels entirely is not an option: teaching and comparison need spans. The discipline is to bound labels by place and institution and state what each boundary explains — the module's rule, not a quotation from Jameson.",
+       "text": "Whether to keep period labels at all is a live disciplinary debate: Susan Stanford Friedman, among others, argues for alternatives to linear periodization, since conventional periods can smuggle in a Eurocentric timeline. This module takes the other side of that argument as a teaching choice, not a settled fact: bounded labels, stated with place, institution, and reasons, remain useful for teaching and comparison, provided their boundaries are argued rather than inherited.",
        "sourceRefs": [
+        {
+         "sourceId": "friedman-alternatives-periodization",
+         "locator": "“Alternatives to Periodization,” Modern Language Quarterly 80.4 (2019)"
+        },
         {
          "sourceId": "le-goff-periods",
          "locator": "ch. 3, “History, Education, Periodization”"
@@ -3837,8 +3853,8 @@
        "text": "Comparative timelines can still mislead by visual alignment: columns side by side imply synchrony of significance. This is the module's caution about its own graphic, not Jameson's claim: captions and argument must do the work the visual cannot.",
        "sourceRefs": [
         {
-         "sourceId": "waley-genji",
-         "locator": "ch. 1, “Kiritsubo”"
+         "sourceId": "le-goff-periods",
+         "locator": "Conclusion, “Periodization and Globalization”"
         }
        ]
       },
@@ -3865,11 +3881,11 @@
      },
      {
       "label": "Japan",
-      "detail": "Heian court culture, then warrior governments: boundaries by court and writing system."
+      "detail": "Heian court culture, then chūsei (medieval) warrior governments: boundaries by court, warrior rule, and writing system."
      },
      {
       "label": "West Africa",
-      "detail": "Arabic scholarship and oral epic traditions on institutional timelines of their own."
+      "detail": "Timbuktu Arabic scholarship and the Sunjata oral epic, on institutional timelines of their own."
      },
      {
       "label": "Ming China",
@@ -3877,7 +3893,7 @@
      },
      {
       "label": "Mughal India",
-      "detail": "Persianate court and vernacular literatures; periodised by patronage and language."
+      "detail": "Persianate manuscript court culture and vernacular literatures; periodised by patronage and language, not print."
      }
     ]
    },
@@ -3897,7 +3913,7 @@
      "kind": "academic-book"
     },
     {
-     "id": "brewer-taylor-three-kingdoms",
+     "id": "brewitt-taylor-three-kingdoms",
      "title": "Romance of the Three Kingdoms",
      "author": "Luo Guanzhong, trans. C. H. Brewitt-Taylor (1925)",
      "publisher": "Kelly & Walsh",
@@ -3923,6 +3939,48 @@
      "author": "Jacques Le Goff",
      "publisher": "Columbia University Press",
      "kind": "academic-book"
+    },
+    {
+     "id": "niane-sundiata",
+     "title": "Sundiata: An Epic of Old Mali (from Mamadou Kouyaté's performance, rendered by D. T. Niane, trans. G. D. Pickett)",
+     "author": "Mamadou Kouyaté; D. T. Niane",
+     "publisher": "Longman",
+     "kind": "primary-text"
+    },
+    {
+     "id": "abul-fazl-ain-i-akbari",
+     "title": "The Ain-i Akbari, vol. 1, trans. H. Blochmann (1873)",
+     "author": "Abu'l-Fazl ibn Mubarak",
+     "publisher": "Asiatic Society of Bengal",
+     "kind": "primary-text"
+    },
+    {
+     "id": "chia-printing-for-profit",
+     "title": "Printing for Profit: The Commercial Publishers of Jianyang, Fujian (11th-17th Centuries)",
+     "author": "Lucille Chia",
+     "publisher": "Harvard University Asia Center",
+     "kind": "academic-book"
+    },
+    {
+     "id": "elman-civil-examinations",
+     "title": "A Cultural History of Civil Examinations in Late Imperial China",
+     "author": "Benjamin A. Elman",
+     "publisher": "University of California Press",
+     "kind": "academic-book"
+    },
+    {
+     "id": "friedman-alternatives-periodization",
+     "title": "“Alternatives to Periodization: Literary History, Modernism, and the ‘New’ Temporalities”",
+     "author": "Susan Stanford Friedman",
+     "publisher": "Modern Language Quarterly",
+     "kind": "paper"
+    },
+    {
+     "id": "yamamura-medieval-japan",
+     "title": "The Cambridge History of Japan, Vol. 3: Medieval Japan",
+     "author": "Kozo Yamamura, ed.",
+     "publisher": "Cambridge University Press",
+     "kind": "academic-book"
     }
    ],
    "cards": [
@@ -3944,7 +4002,7 @@
      "sourceRefs": [
       {
        "sourceId": "jameson-political-unconscious",
-       "locator": "Preface"
+       "locator": "Preface (“Always historicize!”)"
       }
      ]
     },
@@ -3961,23 +4019,27 @@
     },
     {
      "id": "LF8-C4",
-     "front": "Why does 'medieval Japan' mislead?",
-     "back": "It predicts feudal and Latin-Christian institutions absent in Heian court culture and obscures kana writing and court aesthetics.",
+     "front": "Why can 'medieval Japan' mislead, and when is it used carefully?",
+     "back": "Applied to Heian without qualification, it can import feudal and Latin-Christian expectations and obscure kana writing and court aesthetics; applied to Kamakura and Muromachi Japan with locally defined boundaries, 'medieval' (chūsei) is an established period term.",
      "sourceRefs": [
       {
        "sourceId": "waley-genji",
        "locator": "ch. 1, “Kiritsubo”"
+      },
+      {
+       "sourceId": "yamamura-medieval-japan",
+       "locator": "Introduction (medieval/chūsei Japan: Kamakura to Muromachi)"
       }
      ]
     },
     {
      "id": "LF8-C5",
-     "front": "What must a defensible period claim state?",
-     "back": "What changed, where, for whom, at what scale, and what continued unchanged across the boundary.",
+     "front": "By this module's own rule, what must a defensible period claim state?",
+     "back": "This module's rule (not a formulation taken from Jameson): state what changed, where, for whom, at what scale, and what continued unchanged across the boundary.",
      "sourceRefs": [
       {
-       "sourceId": "jameson-political-unconscious",
-       "locator": "ch. 1, “On Interpretation: Literature as a Socially Symbolic Act”"
+       "sourceId": "le-goff-periods",
+       "locator": "Prelude, “Periodization and the Past”"
       }
      ]
     },
@@ -3999,8 +4061,8 @@
      "question": "The term 'medieval' originally served to…",
      "options": [
       "Describe all cultures between the years 500 and 1500 CE",
-      "Name a style of church architecture and dress",
-      "Demote centuries between antiquity and the Renaissance",
+      "Name a style of church architecture and court dress",
+      "Demote the intervening centuries as a middle age",
       "Mark the centuries when Latin ceased to be written"
      ],
      "correct": 2,
@@ -4032,19 +4094,23 @@
     },
     {
      "id": "LF8-Q3",
-     "question": "Calling Heian Japan 'medieval' is problematic chiefly because it…",
+     "question": "Calling Heian Japan 'medieval' without qualification is problematic chiefly because it…",
      "options": [
-      "Imports feudal and Christian institutional assumptions",
+      "Risks importing feudal, Christian assumptions",
       "Dates the period by European reigns rather than Japanese ones",
       "Ignores that Japan had no written literature of its own",
       "Dates Genji several centuries too early"
      ],
      "correct": 0,
-     "explanation": "The label predicts institutions that were not there and hides court, kana, and aesthetic competition.",
+     "explanation": "Unexamined, the label can predict institutions that were not in Heian and hide court, kana, and aesthetic competition; 'medieval' (chūsei) for Kamakura/Muromachi Japan, with local boundaries, is a separate, established usage.",
      "sourceRefs": [
       {
        "sourceId": "waley-genji",
        "locator": "ch. 1, “Kiritsubo”"
+      },
+      {
+       "sourceId": "yamamura-medieval-japan",
+       "locator": "Introduction (medieval/chūsei Japan: Kamakura to Muromachi)"
       }
      ]
     },
@@ -4062,7 +4128,7 @@
      "sourceRefs": [
       {
        "sourceId": "jameson-political-unconscious",
-       "locator": "Preface"
+       "locator": "ch. 1, “On Interpretation: Literature as a Socially Symbolic Act”"
       }
      ]
     },
@@ -4076,17 +4142,25 @@
       "All three underwent the same transformations at the same pace"
      ],
      "correct": 0,
-     "explanation": "Same dates, different institutions and changes; comparison must not become stage theory.",
+     "explanation": "Same dates, different institutions and media — Ming commercial print, a largely manuscript Mughal court culture, Renaissance Europe; comparison must not become stage theory.",
      "sourceRefs": [
       {
-       "sourceId": "jameson-political-unconscious",
-       "locator": "ch. 1, “On Interpretation: Literature as a Socially Symbolic Act”"
+       "sourceId": "chia-printing-for-profit",
+       "locator": "Printing for Profit, on Jianyang commercial publishers and the retail book market"
+      },
+      {
+       "sourceId": "abul-fazl-ain-i-akbari",
+       "locator": "Ain-i Akbari, trans. Blochmann, vol. 1 (Persian court survey of Akbar's empire)"
+      },
+      {
+       "sourceId": "pollock-language-of-gods",
+       "locator": "ch. 10, “Vernacular Poetries and Polities in Southern Asia”"
       }
      ]
     },
     {
      "id": "LF8-Q6",
-     "question": "A period boundary is best defended by stating…",
+     "question": "By this module's own rule, a period boundary is best defended by stating…",
      "options": [
       "The label's familiarity to general readers everywhere",
       "Its agreement with neighbouring disciplines",
@@ -4094,11 +4168,11 @@
       "What changed, where, for whom, and at what scale"
      ],
      "correct": 3,
-     "explanation": "Bounded, specified change is what converts a label from inheritance into argument.",
+     "explanation": "Bounded, specified change is what converts a label from inheritance into argument. That checklist is this module's rule, in the spirit of Le Goff's insistence that periodization be argued rather than inherited — it is not a formulation taken from Jameson.",
      "sourceRefs": [
       {
-       "sourceId": "jameson-political-unconscious",
-       "locator": "ch. 1, “On Interpretation: Literature as a Socially Symbolic Act”"
+       "sourceId": "le-goff-periods",
+       "locator": "Prelude, “Periodization and the Past”"
       }
      ]
     }
@@ -4107,8 +4181,8 @@
     "title": "Relabel a century",
     "prompt": "Choose one century and three regions. For each region, propose a period label grounded in stated changes (language, institution, medium, genre), then argue what the conventional European label for that century would predict wrongly in at least two of your regions.",
     "modelAnswer": {
-     "claim": "For the sixteenth century, Europe's 'Renaissance' predicts rebirth of classical learning and a break with a benighted middle age; Ming China, Mughal India, and Songhai-era Timbuktu instead turn on print and examinations, Persianate court patronage, and Arabic scholarship respectively.",
-     "evidence": "Ming China: literary production is organised by a commercial print market and the examination system — the world that produced the printed Romance of the Three Kingdoms, read here in C. H. Brewitt-Taylor's translation, ch. 1 — not by recovery of a lost classical antiquity. Mughal India: a Persianate court culture alongside flourishing vernacular literatures, the locally driven pattern Pollock describes, with no feudal-Christian middle age behind it to be reborn from. Timbuktu under Songhai: Arabic scholarship and chronicle-writing, as John Hunwick presents al-Sadi's Tarikh al-Sudan, organised by trade-route institutions and scholarly lineages. 'Renaissance' predicts wrongly in all three: none is defined by classical rebirth, and each has rich periodisable change of its own on a non-European timeline.",
+     "claim": "For the sixteenth century, Europe's 'Renaissance' predicts rebirth of classical learning and a break with a benighted middle age; Ming China, Mughal India, and Songhai Timbuktu instead turn on commercial print and examinations, a Persianate manuscript court culture, and Arabic scholarship alongside Mande oral epic respectively.",
+     "evidence": "Ming China: literary production is organised in part by a commercial print market — Lucille Chia's Jianyang publishers sold novels, primers, and examination aids for profit — and by the civil examination system Benjamin Elman describes; the printed Romance of the Three Kingdoms, read here in C. H. Brewitt-Taylor's translation, ch. 1, belongs to that print world, not to a recovery of lost classical antiquity. Mughal India: a Persianate court culture of copied and illustrated manuscripts, exemplified by Abu'l-Fazl's Ain-i Akbari (trans. H. Blochmann), alongside flourishing vernacular literatures, the locally driven pattern Pollock describes, with no feudal-Christian middle age behind it to be reborn from and no Mughal print culture to mirror Europe's. Timbuktu under Songhai: Arabic scholarship organised by trade-route institutions and scholarly lineages, as John Hunwick presents it — remembering that al-Sa'di's Tarikh al-Sudan itself was composed in the seventeenth century, after Songhai's fall, and looks back on the empire retrospectively — while the Sunjata epic, performed by jeliw in Manding languages, carried Mande history in a different medium altogether. 'Renaissance' predicts wrongly in all three: none is defined by classical rebirth, and each has rich periodisable change of its own on a non-European timeline.",
      "counter": "A defender of 'Renaissance' can argue it now means merely a period of cultural flourishing, with no institutional content. But then it explains nothing, still centres Europe's plot of decline and rebirth, and should be replaced by the local labels and dates that do the explanatory work."
     },
     "id": "LF8-P1",
@@ -4156,15 +4230,31 @@
      },
      {
       "sourceId": "hunwick-timbuktu",
-      "locator": "Introduction; al-Sadi, Tarikh al-Sudan (Songhai-era chronicle)"
+      "locator": "Introduction; al-Sa'di, Tarikh al-Sudan (seventeenth-century chronicle, retrospective on Songhai)"
+     },
+     {
+      "sourceId": "niane-sundiata",
+      "locator": "Sundiata: An Epic of Old Mali (Kouyaté via Niane, trans. Pickett)"
      },
      {
       "sourceId": "jameson-political-unconscious",
       "locator": "ch. 1, “On Interpretation: Literature as a Socially Symbolic Act”"
      },
      {
-      "sourceId": "brewer-taylor-three-kingdoms",
+      "sourceId": "brewitt-taylor-three-kingdoms",
       "locator": "ch. 1"
+     },
+     {
+      "sourceId": "chia-printing-for-profit",
+      "locator": "Printing for Profit, on Jianyang commercial publishing"
+     },
+     {
+      "sourceId": "elman-civil-examinations",
+      "locator": "A Cultural History of Civil Examinations in Late Imperial China, on the examination system"
+     },
+     {
+      "sourceId": "abul-fazl-ain-i-akbari",
+      "locator": "Ain-i Akbari, trans. Blochmann, vol. 1"
      },
      {
       "sourceId": "pollock-language-of-gods",
@@ -4536,10 +4626,10 @@
      "id": "LF9-Q2",
      "question": "In Genette's terms, Joyce's Ulysses stands to the Odyssey as…",
      "options": [
-      "Architext to hypotext",
-      "Hypotext to hypertext",
-      "Hypertext to hypotext",
-      "Paratext to hypertext"
+      "Architext to its hypotext",
+      "Hypotext to a hypertext",
+      "Hypertext to hypotext, reworking it",
+      "Paratext framing a hypertext"
      ],
      "correct": 2,
      "explanation": "The later transforming text is the hypertext; the earlier model is the hypotext.",
@@ -5057,7 +5147,7 @@
      "id": "LF10-Q2",
      "question": "Sanders's appropriation differs from adaptation in that it…",
      "options": [
-      "Is restricted to stage productions of novels",
+      "Restricted to stage productions of novels",
       "Credits its source prominently in most cases",
       "May take material over with the source receding",
       "Requires permission from the source author"
@@ -5628,7 +5718,7 @@
      "options": [
       "Prevents any translation of the classics",
       "Formed part of how the work existed for readers",
-      "Exists chiefly in modern printed editions today",
+      "Exists chiefly in modern printed editions",
       "Was usually written by the original author himself"
      ],
      "correct": 1,
@@ -6064,7 +6154,7 @@
      "question": "A quotation is verifiable when a reader can…",
      "options": [
       "Guess which website it was copied from originally",
-      "Recognise it as a famous saying",
+      "Recognise it as a famous saying from school",
       "Find it repeated in many essays",
       "Locate it in a named edition by page or line"
      ],

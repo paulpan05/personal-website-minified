@@ -356,7 +356,7 @@
      "question": "Which pattern defines tanka?",
      "options": [
       "Three lines of 5, 7, 5 units",
-      "Four lines of 7, 7, 7, 5 units",
+      "Four lines of 7, 7, 7, and 5 sound units",
       "Five lines of 5, 7, 5, 7, 7 units",
       "Seven lines of five sound units each"
      ],
@@ -373,7 +373,7 @@
      "id": "JK1-Q4",
      "question": "Banka are poems of what kind?",
      "options": [
-      "Love exchanges between courtiers",
+      "Love exchanges between courtiers at the capital",
       "Travel poems naming famous places",
       "Comic poems about drinking parties and wit",
       "Elegies mourning and praising the dead"
@@ -860,7 +860,7 @@
      "question": "What work do exchanged poems do in Genji?",
      "options": [
       "They test, refuse, and remember feeling",
-      "They list court ranks and offices",
+      "They list court ranks, offices, and promotions",
       "They translate Chinese source texts",
       "They pause the story for decorative display"
      ],
@@ -1410,7 +1410,7 @@
      "question": "Zeami's Fūshikaden is best described as what?",
      "options": [
       "A treatise on Noh acting and beauty",
-      "A merchant tale of Edo city life",
+      "A merchant tale of Edo city life and money",
       "A war chronicle of the Genpei campaigns",
       "A list book of courtly judgements"
      ],
@@ -1913,7 +1913,7 @@
      "options": [
       "Cultural memory carried by famous places",
       "Translation into European languages and anthologies",
-      "Puppet construction and stage technique",
+      "Puppet construction, carving, and stage technique",
       "Printing prices in Edo bookshops"
      ],
      "correct": 0,
@@ -2348,10 +2348,10 @@
      "id": "JK5-Q3",
      "question": "Sensei's testament chiefly explains what?",
      "options": [
-      "How to write colloquial narration",
+      "How to write colloquial narration for newspapers",
       "His betrayal, K's death, and his guilt",
       "How the narrator should marry well and settle in Tokyo",
-      "Why he entered government service"
+      "Why he entered government service in the capital city"
      ],
      "correct": 1,
      "explanation": "The testament confesses the K episode and Sensei's self-condemnation.",
@@ -2868,7 +2868,7 @@
      "id": "JK6-Q4",
      "question": "Rashomon's servant finally does what?",
      "options": [
-      "Confesses to a travelling monk",
+      "Confesses his crime to a travelling monk",
       "Marries into a merchant house",
       "Writes a testament to his friend",
       "Robs the old woman and vanishes"
@@ -2905,9 +2905,9 @@
      "question": "Lippit's reading of modernism stresses what?",
      "options": [
       "City space, media, and new sensation",
-      "Frontier guards and eastern songs",
+      "Frontier guards and eastern songs of the border",
       "Classical Chinese learning and allusion",
-      "Hangul reform and print shops"
+      "Hangul reform and print shops in colonial Seoul city"
      ],
      "correct": 0,
      "explanation": "Modernism is mapped onto urban media and sensation.",
@@ -3381,7 +3381,7 @@
      "id": "JK7-Q5",
      "question": "Napier treats the fantastic in modern Japanese literature as what?",
      "options": [
-      "Proof of copying European models",
+      "Proof of copying European models without change",
       "A return to Heian court romance",
       "A catalogue of merchant prices and goods",
       "A response to modernity's dislocations"
@@ -3486,7 +3486,7 @@
    "entry": {
     "invitation": "Songs in a borrowed script, a three-line poem at a drinking party, one singer becoming every character: Korean forms persist by performance.",
     "whyItMatters": "Korean classical literature tests any simple centre-and-periphery story. Classical Chinese carried prestige, yet hyangga, sijo, and pansori kept Korean sound, social occasions, and storytelling alive.",
-    "shortAnswer": "For centuries, educated Koreans wrote much formal literature in classical Chinese, called hanmun, while Korean speech continued in song and story. Hyangga, native songs of the Silla and early Goryeo periods, survive in small numbers, recorded with Chinese characters used for Korean sound and meaning. Sijo became a major short form: three long lines, often divided into syllable groups totalling about forty-five, sung or recited at gatherings, turning from scene to reflection to a final twist. Hangul, the Korean alphabet promulgated in 1446, later widened who could write Korean, though Chinese learning kept prestige. Pansori is sung narrative by one singer, with a drummer, performing tales such as Chunhyangga for hours, shifting voice, gesture, and rhythm. Its mix of sung verse, spoken narration, humour, and pathos made story a public, bodily art.",
+    "shortAnswer": "For centuries, educated Koreans wrote much formal literature in classical Chinese, called hanmun, while Korean speech continued in song and story. Hyangga, native songs of the Silla and early Goryeo periods, survive in small numbers, recorded with Chinese characters used for Korean sound and meaning. Sijo became a major short form: three long lines, often divided into syllable groups totalling about forty-five, sung or recited at gatherings, turning from scene to reflection to a final twist. Hwang Chin-i's sijo about breaking the back of a long midwinter night shows the turn: she will fold the night double under her spring quilt and draw it out again if her love returns. Hangul, the Korean alphabet promulgated in 1446, later widened who could write Korean, though Chinese learning kept prestige. Pansori is sung narrative by one singer, with a drummer, performing tales such as Chunhyangga for hours, shifting voice, gesture, and rhythm. Its mix of sung verse, spoken narration, humour, and pathos made story a public, bodily art.",
     "canSay": [
      "Hyangga survive as native songs recorded through Chinese characters.",
      "Sijo uses three long lines with a reflective turn or twist.",
@@ -3499,12 +3499,12 @@
     "sixtySeconds": "Classical Chinese carried prestige, yet Korean song persisted in hyangga recorded through characters. Sijo compressed scene, reflection, and twist into three long lines. Pansori then made one singer and a drummer carry a whole tale in voice and body."
    },
    "primary": {
-    "work": "Hyangga selections from Samguk Yusa; sijo selections; Chunhyangga pansori excerpts",
-    "edition": "Peter H. Lee (ed. and trans.), Anthology of Korean Literature (University of Hawaii Press, 1981) for hyangga and sijo selections; Richard Rutt, The Bamboo Grove: An Introduction to Sijo (University of California Press, 1971) for sijo; Chunhyangga excerpts in Peter H. Lee's anthology; Korean texts in the anthology's notes",
-    "translator": "Peter H. Lee; Richard Rutt",
+    "work": "Hyangga selections from Samguk Yusa; Hwang Chin-i's midwinter-night sijo and other sijo selections; Chunhyangga pansori excerpts",
+    "edition": "Peter H. Lee (ed.), Anthology of Korean Literature (University of Hawaii Press, 1981) for hyangga and sijo selections, including Hwang Chin-i's 'I will break the back of this long, midwinter night' in David R. McCann's translation, p. 97, and for 'The Song of a Faithful Wife, Ch'unhyang' (Chunhyangga), translated by Richard Rutt, pp. 257-284; Richard Rutt, The Bamboo Grove: An Introduction to Sijo (University of California Press, 1971) for sijo; Korean texts in the anthology's notes",
+    "translator": "Peter H. Lee, editor and translator of selections; David R. McCann, translator of Hwang Chin-i's sijo; Richard Rutt, translator of Ch'unhyang and of sijo in The Bamboo Grove",
     "rights": "in-copyright-brief-quote",
     "excerpt": null,
-    "readingNote": "Read the assigned hyangga, sijo, and Chunhyangga excerpts in Lee's anthology and Rutt, noting that English line breaks are editorial. The translations are in copyright, so use library copies; no excerpt is quoted here."
+    "readingNote": "Read the assigned hyangga in Lee's anthology, Hwang Chin-i's midwinter-night sijo there in David R. McCann's translation (p. 97) alongside other sijo in Rutt's Bamboo Grove, and Chunhyangga in Richard Rutt's translation, 'The Song of a Faithful Wife, Ch'unhyang', in Lee's anthology at pp. 257-284, noting that English line breaks are editorial. The translations are in copyright, so use library copies; no excerpt is quoted here."
    },
    "sections": [
     {
@@ -3554,17 +3554,21 @@
        ]
       },
       {
-       "text": "Sijo often set a scene, reflect, then twist in the final line, so wit and resignation arrive together.",
+       "text": "Hwang Chin-i's sijo turns on a stored night: she will break the back of the long midwinter night, fold it double cold beneath her spring quilt, and draw it out only if her love returns — scene, reflection, and twist compressed into one conditional gesture.",
        "sourceRefs": [
         {
          "sourceId": "lee-anthology",
-         "locator": "the hyangga, sijo, and Chunhyangga selections, with notes"
+         "locator": "Hwang Chin-i's midwinter-night sijo, trans. David R. McCann, p. 97"
         }
        ]
       },
       {
        "text": "Chunhyangga joins love across status, a magistrate's abuse, and a singer's comic asides to the audience.",
        "sourceRefs": [
+        {
+         "sourceId": "lee-anthology",
+         "locator": "'The Song of a Faithful Wife, Ch'unhyang', trans. Richard Rutt, pp. 257-284"
+        },
         {
          "sourceId": "pihl-singer",
          "locator": "the discussion of Chunhyangga and pansori performance"
@@ -3611,11 +3615,11 @@
      "title": "How it has been read",
      "bullets": [
       {
-       "text": "Peter Lee's history balances hanmun and Korean-language writing as one literary system with divided labours.",
+       "text": "A History of Korean Literature, edited by Peter H. Lee, is a multi-author volume: Lee's hyangga and sijo chapters and Kim Hunggyu's pansori chapter together present hanmun and Korean-language writing as one literary system with divided labours.",
        "sourceRefs": [
         {
          "sourceId": "lee-history",
-         "locator": "the discussion of hanmun and Korean-language writing"
+         "locator": "ch. 3 'Hyangga', ch. 8 'Early Choson sijo', and ch. 10 'Late Choson sijo' (Lee); ch. 15 'P'ansori' (Kim Hunggyu)"
         }
        ]
       },
@@ -3691,14 +3695,14 @@
     {
      "id": "lee-anthology",
      "title": "Anthology of Korean Literature",
-     "author": "Peter H. Lee (editor and translator)",
+     "author": "Peter H. Lee (editor); David R. McCann, translator of Hwang Chin-i's sijo, p. 97; Richard Rutt, translator of 'The Song of a Faithful Wife, Ch'unhyang', pp. 257-284",
      "publisher": "University of Hawaii Press, 1981",
      "kind": "primary-text"
     },
     {
      "id": "lee-history",
      "title": "A History of Korean Literature",
-     "author": "Peter H. Lee",
+     "author": "Peter H. Lee (editor), with Ho-Min Sohn, Kim Hunggyu, Kwon Yongmin, Carolyn So, Kim Chongnan, and Ch'oe Yun",
      "publisher": "Cambridge University Press, 2003",
      "kind": "academic-book"
     },
@@ -3750,11 +3754,15 @@
     {
      "id": "JK8-C3",
      "front": "What is sijo form?",
-     "back": "Three long lines in syllable groups, often scene, reflection, then a final twist.",
+     "back": "Three long lines in syllable groups, often scene, reflection, then a final twist — as when Hwang Chin-i folds the midwinter night under her quilt until her love returns.",
      "sourceRefs": [
       {
        "sourceId": "mccann-form",
        "locator": "the discussion of sijo form and Korean poetic patterning"
+      },
+      {
+       "sourceId": "lee-anthology",
+       "locator": "Hwang Chin-i's midwinter-night sijo, trans. David R. McCann, p. 97"
       }
      ]
     },
@@ -3787,7 +3795,7 @@
      "sourceRefs": [
       {
        "sourceId": "lee-anthology",
-       "locator": "the hyangga, sijo, and Chunhyangga selections, with notes"
+       "locator": "'The Song of a Faithful Wife, Ch'unhyang', trans. Richard Rutt, pp. 257-284"
       }
      ]
     }
@@ -3797,10 +3805,10 @@
      "id": "JK8-Q1",
      "question": "Hyangga are best described how?",
      "options": [
-      "Novels written in modern hangul prose",
+      "Court histories written in classical Chinese",
       "Native Korean songs in characters",
-      "Puppet plays from Edo town theatres",
-      "Testimonies about a killing in a grove"
+      "Sijo sung by Joseon literati at gatherings",
+      "Pansori tales performed by a single singer"
      ],
      "correct": 1,
      "explanation": "Hyangga preserve Korean song through character-based recording.",
@@ -3815,9 +3823,9 @@
      "id": "JK8-Q2",
      "question": "Sijo normally has which shape?",
      "options": [
-      "Five lines of 5-7-5-7-7 sound units",
-      "Four acts and a short wedge scene",
-      "Manga panels read from right to left",
+      "Four long lines in syllable groups",
+      "Three short lines of five syllables",
+      "Long prose paragraphs without line groups",
       "Three long lines in syllable groups"
      ],
      "correct": 3,
@@ -3833,13 +3841,13 @@
      "id": "JK8-Q3",
      "question": "Hangul was promulgated in which year?",
      "options": [
-      "759, with the Man'yoshu anthology",
-      "1185, after the Genpei War ended",
+      "1392, with the founding of Joseon",
+      "1592, at the start of the Imjin War",
       "1446, under King Sejong of Joseon",
-      "1914, with Soseki's novel Kokoro"
+      "1894, with the Gabo reforms in Joseon"
      ],
      "correct": 2,
-     "explanation": "Hangul was promulgated in 1446.",
+     "explanation": "Hangul was promulgated in 1446 under King Sejong; the other dates mark Joseon's founding, the Imjin War, and the Gabo reforms.",
      "sourceRefs": [
       {
        "sourceId": "lee-history",
@@ -3869,17 +3877,17 @@
      "id": "JK8-Q5",
      "question": "Chunhyangga turns on what conflict?",
      "options": [
-      "A servant deciding whether to steal",
+      "A magistrate choosing a bride by examination",
       "Love and fidelity against corrupt power",
-      "A father facing a child's disability",
-      "A wife refusing meat at the family table"
+      "Mongryong failing the civil examination",
+      "A servant hiding Chunhyang in a temple"
      ],
      "correct": 1,
      "explanation": "Chunhyang resists a magistrate while awaiting her husband.",
      "sourceRefs": [
       {
        "sourceId": "lee-anthology",
-       "locator": "the hyangga, sijo, and Chunhyangga selections, with notes"
+       "locator": "'The Song of a Faithful Wife, Ch'unhyang', trans. Richard Rutt, pp. 257-284"
       }
      ]
     },
@@ -3905,7 +3913,7 @@
    "practice": {
     "id": "JK8-P1",
     "title": "Form that sings",
-    "prompt": "Compare one sijo with a Chunhyangga excerpt. Argue how brevity and long performance each create authority for Korean voice beside hanmun prestige.",
+    "prompt": "Compare Hwang Chin-i's midwinter-night sijo in David R. McCann's translation in Peter H. Lee's Anthology of Korean Literature (p. 97) with the Chunhyangga excerpt in Richard Rutt's translation in the same anthology (pp. 257-284). Argue how brevity and long performance each create authority for Korean voice beside hanmun prestige.",
     "answerSections": [
      {
       "id": "claim",
@@ -3920,7 +3928,7 @@
      {
       "id": "counter",
       "label": "Counter-reading",
-      "placeholder": "A reading that treats song as spontaneous folk expression without training or convention."
+      "placeholder": "The strongest rival: that sijo and pansori authority was mediated by elite recording, professional training, and yangban audiences, not an autonomous Korean voice."
      }
     ],
     "rubric": [
@@ -3945,13 +3953,17 @@
     ],
     "modelAnswer": {
      "claim": "Sijo authority comes from compression: a gathering hears scene turn to judgement in three lines. Pansori authority comes from endurance: one trained singer holds a crowd through love, abuse, and comedy.",
-     "evidence": "The assigned sijo in Richard Rutt's translation twists reflection into wit or resignation in its final line, while the Chunhyangga excerpt in Peter H. Lee's anthology alternates sori and aniri so narration and feeling answer each other.",
-     "counter": "Neither is untrained spontaneity: sijo pattern and pansori apprenticeship are exactly what let voice carry."
+     "evidence": "Hwang Chin-i's sijo in McCann's translation makes compression do the work: the speaker will break the back of the long midwinter night, fold it double cold beneath her spring quilt, and draw it out again only if her love returns, so desire governs time in a single conditional image. Chunhyangga in Rutt's translation in Lee's anthology (pp. 257-284) alternates sori and aniri so narration and feeling answer each other.",
+     "counter": "A serious rival notes mediation: sijo survive through literati recording and pansori was professionalised for audiences that included yangban patrons, so neither is an unmediated folk voice. That limits the claim rather than defeating it — authority here is negotiated inside hanmun prestige, through forms whose Korean sound and occasion elites had to accommodate."
     },
     "sourceRefs": [
      {
-      "sourceId": "rutt-sijo",
-      "locator": "the assigned sijo selections and introduction"
+      "sourceId": "lee-anthology",
+      "locator": "Hwang Chin-i's midwinter-night sijo, trans. David R. McCann, p. 97"
+     },
+     {
+      "sourceId": "lee-anthology",
+      "locator": "'The Song of a Faithful Wife, Ch'unhyang', trans. Richard Rutt, pp. 257-284"
      },
      {
       "sourceId": "pihl-singer",
@@ -4863,7 +4875,7 @@
      "id": "JK10-Q5",
      "question": "Ji-Eun Lee's critical lens concerns what?",
      "options": [
-      "Ghosts returning to Noh stages",
+      "Ghosts returning to Noh stages in masked dance",
       "Testimonies cancelling each other out",
       "Merchants cataloguing Edo goods and prices",
       "Women written against prepared scripts"

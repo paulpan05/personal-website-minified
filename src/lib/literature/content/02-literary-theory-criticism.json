@@ -357,7 +357,7 @@
      "question": "In Aristotle's Poetics, what organises a tragedy above all?",
      "options": [
       "Its spectacle, staged for the festival crowd",
-      "Its plot, the arrangement of incidents",
+      "Its plot, the arrangement of incidents into a whole",
       "Its verse metre, chosen for dignity",
       "Its chorus, singing between episodes"
      ],
@@ -395,7 +395,7 @@
       "The rules of court etiquette",
       "The biography of the author",
       "The market for books in cities",
-      "Pattern in nature and order"
+      "Pattern in nature and cosmic order"
      ],
      "correct": 3,
      "explanation": "Wen is pattern; Liu Xie derives writing from patterned heaven, earth, and human culture.",
@@ -412,7 +412,7 @@
      "options": [
       "Imitate and terrify together",
       "Praise rulers and blame rivals",
-      "Record and preserve together",
+      "Record events and preserve them",
       "Teach and delight together"
      ],
      "correct": 3,
@@ -452,7 +452,7 @@
      "options": [
       "It means spectators leave the theatre purified",
       "It names a genre of comic drama",
-      "Its meaning is disputed among scholars",
+      "Its meaning remains disputed among scholars of tragedy",
       "It was invented by Roman critics"
      ],
      "correct": 2,
@@ -893,7 +893,7 @@
      "id": "LT2-Q2",
      "question": "Brooks's heresy of paraphrase warns against what?",
      "options": [
-      "Comparing two poems together",
+      "Comparing two poems side by side",
       "Reading poems aloud in class",
       "Replacing poem with summary",
       "Studying a poem's metre closely"
@@ -930,9 +930,9 @@
      "question": "Russian Formalists sought a science of what?",
      "options": [
       "Theatre staging and acting",
-      "The social origins of authors",
+      "The social origins of poets",
       "Translation between languages",
-      "Literariness in verbal works"
+      "Literariness, what makes verbal works literary"
      ],
      "correct": 3,
      "explanation": "Literariness, what makes a work literature, was their defining object.",
@@ -966,7 +966,7 @@
      "question": "Tony Bennett's critique of formalism is that it does what?",
      "options": [
       "Rejects close reading wholly",
-      "Detaches technique from history",
+      "Detaches literary technique from its history",
       "Studies prose fiction rather than poetry",
       "Ignores devices in favour of paraphrase"
      ],
@@ -1378,7 +1378,7 @@
      "id": "LT3-Q1",
      "question": "For Saussure, the link between signifier and signified is what?",
      "options": [
-      "Arbitrary and conventional",
+      "Arbitrary, sustained by convention rather than nature",
       "Chosen afresh by each individual speaker",
       "Fixed by the nature of the thing named",
       "Natural and resembling"
@@ -1397,7 +1397,7 @@
      "question": "Propp's functions are defined chiefly by what?",
      "options": [
       "The identity of the character who performs it",
-      "Its significance for the course of the plot",
+      "Its significance for the course of the plot as a whole",
       "Its position as the tale’s opening or closing episode",
       "The length and elaboration of the episode"
      ],
@@ -1415,7 +1415,7 @@
      "question": "Langue refers to which of the following?",
      "options": [
       "An individual speech act",
-      "A regional spoken dialect",
+      "A regional dialect",
       "The shared language system",
       "A dead classical language"
      ],
@@ -1453,7 +1453,7 @@
       "The first author's biography",
       "Codes and reader expectations",
       "Sales figures by decade",
-      "The author's private letters"
+      "An author's private letters"
      ],
      "correct": 1,
      "explanation": "Genre is a code competent readers have internalised.",
@@ -1886,7 +1886,7 @@
      "id": "LT4-Q1",
      "question": "Deconstruction begins by identifying what in a text?",
      "options": [
-      "Its governing binary opposition",
+      "Its governing binary opposition and its hierarchy",
       "Its author’s stated intention",
       "Its genre and period conventions",
       "Its first publication and reception"
@@ -1904,8 +1904,8 @@
      "id": "LT4-Q2",
      "question": "Différance combines which two ideas?",
      "options": [
-      "Differing from other signs only",
-      "Deferring meaning to the author",
+      "Differing from other signs",
+      "Deferring meaning to authors",
       "Differing and deferring",
       "Defining each term once for all"
      ],
@@ -1925,7 +1925,7 @@
       "A harmless extra ornament",
       "Forbidden by Rousseau's editors",
       "Both addition and completion",
-      "A purely technical invention"
+      "A technical invention"
      ],
      "correct": 2,
      "explanation": "The supplement adds to speech and reveals speech's prior lack.",
@@ -1941,9 +1941,9 @@
      "question": "Barbara Johnson describes deconstruction as reading what?",
      "options": [
       "A genre's earliest examples",
-      "A text's difference from itself",
+      "A text's difference from itself, read closely",
       "An author's letters and diaries",
-      "A period's economic records"
+      "Economic records of a period"
      ],
      "correct": 1,
      "explanation": "It tracks what a text says against what its language performs.",
@@ -1958,10 +1958,10 @@
      "id": "LT4-Q5",
      "question": "Which objection to deconstruction is commonly made?",
      "options": [
-      "It brackets history and reference",
+      "It brackets history, reference, and authorial intention",
       "It requires statistical software",
       "It studies ancient texts rather than modern ones",
-      "It ignores wording in favour of free association"
+      "It ignores wording for free association"
      ],
      "correct": 0,
      "explanation": "Critics charge it with neglecting institutions and material context.",
@@ -1978,7 +1978,7 @@
      "options": [
       "That poems use metaphors and other figures",
       "That writing is a transparent record of speech",
-      "That structures have centres",
+      "That a structure needs a centre exempt from play",
       "That myths have variants"
      ],
      "correct": 2,
@@ -2466,7 +2466,7 @@
       "Translation between languages",
       "Close reading of poems",
       "The author's biography alone",
-      "Direct reflection of base"
+      "Direct reflection of economic base in culture"
      ],
      "correct": 3,
      "explanation": "Institutions and forms transmit and transform material pressures.",
@@ -2987,7 +2987,7 @@
      "id": "LT6-Q6",
      "question": "A defensible caution about psychoanalytic reading is that it may what?",
      "options": [
-      "Ignore repetition in texts",
+      "Ignore repetition",
       "Study ancient poetry rather than modern texts",
       "Mistake design for symptom",
       "Refuse to discuss desire"
@@ -3426,8 +3426,8 @@
      "question": "Showalter's gynocritics studies women primarily as what?",
      "options": [
       "Subjects of portrait painting",
-      "Readers of romance fiction",
-      "Characters in men's novels",
+      "Readers of romances",
+      "Figures in men's novels",
       "Writers with own tradition"
      ],
      "correct": 3,
@@ -3462,7 +3462,7 @@
      "question": "Archive attrition means women's writing was lost at what?",
      "options": [
       "The printing stage rather than earlier gates",
-      "One single historical moment",
+      "A single historical moment",
       "Translation into other tongues",
       "Successive gates of survival"
      ],
@@ -3480,7 +3480,7 @@
      "question": "Moi's Sexual/Textual Politics chiefly contrasts what?",
      "options": [
       "British and American publishing",
-      "Anglo-American and French approaches",
+      "Anglo-American and French feminist approaches",
       "Poetry and prose traditions together",
       "Ancient and modern feminism"
      ],
@@ -3499,7 +3499,7 @@
      "options": [
       "Reading women writers as a separate tradition",
       "Treating women as uniform",
-      "Analysing narrative voice",
+      "Analysing voice",
       "Studying publishing history"
      ],
      "correct": 1,
@@ -3939,7 +3939,7 @@
      "id": "LT8-Q2",
      "question": "Butler's performativity means gender is what?",
      "options": [
-      "Chosen freely each morning",
+      "Chosen freely every morning",
       "Produced by repeated acts",
       "Fixed by biology alone",
       "An inner essence expressed"
@@ -4449,7 +4449,7 @@
      "id": "LT9-Q1",
      "question": "Said's Orientalism is best described as what?",
      "options": [
-      "A defence of colonial rule",
+      "A defence of empire",
       "A travel guide to the East",
       "A discourse constructing the Orient",
       "A history of Arabic grammar"
@@ -4626,7 +4626,7 @@
    "entry": {
     "invitation": "New historicism reads literary texts inside the circulation of power among all the documents of their moment, not above them.",
     "whyItMatters": "It replaced background-and-text models with a two-way account: plays and poems both reflect and produce the power relations around them. Cultural materialism adds an explicit political commitment.",
-    "shortAnswer": "Stephen Greenblatt and other new historicists argued that literature does not stand outside history reflecting it, but circulates within it, exchanging what Greenblatt calls social energy — the power and meaning that move between texts and institutions — with institutions, rituals, and non-literary documents. An anecdote, a trial record, a colonial report, or a fashion for exorcism is read beside a play, each illuminating the other. Power, following Michel Foucault, is not only repression from above but productive: it makes subjects, desires, and even subversion it can contain. Greenblatt's 'Invisible Bullets' argues Shakespeare's Henry plays stage subversion that finally serves royal power. Alan Sinfield and British cultural materialists reply that texts also contain faultlines where dominant ideology cracks, usable by later readers. The method notices circulation and containment. It can be blind to long continuities and to aesthetic form as more than ideology.",
+    "shortAnswer": "Stephen Greenblatt and other new historicists argued that literature does not stand outside history reflecting it, but circulates within it, exchanging what Greenblatt calls social energy — the power and meaning that move between texts and institutions — with institutions, rituals, and non-literary documents. An anecdote, a trial record, a colonial report, or a fashion for exorcism is read beside a play, each illuminating the other. Power, following Michel Foucault, is not only repression from above but productive: it shapes who people take themselves to be (what theorists call subjects), what they desire, and even the forms of subversion available to them, which it may then contain. Greenblatt's 'Invisible Bullets' reads Thomas Harriot's 1588 Virginia report beside Shakespeare's Henry IV and Henry V — not beside The Tempest — and argues the Henry plays stage subversion that finally serves royal power. Alan Sinfield and British cultural materialists reply that texts also contain faultlines where dominant ideology cracks, usable by later readers. The method notices circulation and containment. It can be blind to long continuities and to aesthetic form as more than ideology.",
     "canSay": [
      "New historicism reads literary and non-literary documents in one circulation.",
      "Containment: staged subversion may finally serve the power it seems to challenge.",
@@ -4639,12 +4639,12 @@
     "sixtySeconds": "Greenblatt reads plays beside trial records and rituals, tracing social energy between them. Power produces subjects and may contain the subversion it stages. Cultural materialists answer that texts also crack ideology open for later use."
    },
    "primary": {
-    "work": "Stephen Greenblatt, “Invisible Bullets” (in copyright, assigned not reproduced); Shakespeare, Henry IV, Part 1 and The Tempest (Folger open editions) beside Thomas Harriot, A Briefe and True Report of the New Found Land of Virginia (1588, public domain)",
+    "work": "Stephen Greenblatt, “Invisible Bullets” (in copyright, assigned not reproduced); Shakespeare, Henry IV, Part 1, Henry IV, Part 2, Act 5, scene 5, and The Tempest (Folger open editions); Thomas Harriot, A Briefe and True Report of the New Found Land of Virginia (1588, public domain) — read by Greenblatt beside the Henry plays, and set beside The Tempest only in this module's own practice exercise",
     "edition": "Greenblatt in Shakespearean Negotiations (University of California Press), assigned not reproduced; Shakespeare in the Folger open editions; Harriot in a public-domain facsimile",
     "translator": "None: all assigned texts are in English",
     "rights": "in-copyright-brief-quote",
     "excerpt": null,
-    "readingNote": "No excerpt is reproduced: Greenblatt's essay is in copyright. Read it through a library, then read the Henry IV scenes openly through the Folger Shakespeare Library and set The Tempest beside Harriot's 1588 report, openly available in facsimile."
+    "readingNote": "No excerpt is reproduced: Greenblatt's essay is in copyright. Read it through a library, then read the Henry IV scenes openly through the Folger Shakespeare Library — including Falstaff's rejection in Henry IV, Part 2, Act 5, scene 5 — and set The Tempest beside Harriot's 1588 report, openly available in facsimile. Greenblatt's essay itself reads Harriot beside Henry IV and Henry V; it does not pair Harriot with The Tempest. That pairing, in this module's practice, is the module's own exercise in his method, and should not be attributed to Greenblatt."
    },
    "sections": [
     {
@@ -4685,11 +4685,11 @@
      "title": "Close reading",
      "bullets": [
       {
-       "text": "Test containment on Henry IV: Falstaff's wit subverts honour and kingship in the tavern; across Henry IV, Parts 1 and 2, and Henry V the plot finally expels him and crowns Hal; ask whether subversion is contained, or whether audiences remember Falstaff against the crown.",
+       "text": "Test containment on Henry IV: Falstaff's wit subverts honour and kingship in the tavern in Part 1; the newly crowned Henry V then rejects him outright in Part 2, Act 5, scene 5 (“I know thee not, old man”). Ask whether that rejection contains the subversion, or whether audiences remember Falstaff against the crown.",
        "sourceRefs": [
         {
          "sourceId": "folger-shakespeare",
-         "locator": "Henry IV, Part 1, Act 1, scene 2; Act 5, scene 1"
+         "locator": "Henry IV, Part 1, Act 1, scene 2; Act 5, scene 1; Henry IV, Part 2, Act 5, scene 5"
         },
         {
          "sourceId": "greenblatt-renaissance-self-fashioning",
@@ -4698,7 +4698,7 @@
        ]
       },
       {
-       "text": "Set a play beside a document: a colonial report describing wonder and possession beside The Tempest's island, and trace shared vocabulary of mastery, service, and spirits between them.",
+       "text": "Set a play beside a document, as this module's own exercise: a colonial report describing wonder and possession beside The Tempest's island, tracing shared vocabulary of mastery, service, and spirits between them. Keep the attribution straight — in “Invisible Bullets” Greenblatt reads Harriot's report beside Henry IV and Henry V to build his model of subversion and containment; he does not read Harriot beside The Tempest. Applying the method to a new pairing is this module's move, to be judged on its own evidence.",
        "sourceRefs": [
         {
          "sourceId": "folger-shakespeare",
@@ -4707,6 +4707,10 @@
         {
          "sourceId": "harriot-brief-true-report",
          "locator": "A Briefe and True Report of the New Found Land of Virginia"
+        },
+        {
+         "sourceId": "greenblatt-renaissance-self-fashioning",
+         "locator": "Shakespearean Negotiations, “Invisible Bullets” (Harriot read beside Henry IV and Henry V)"
         }
        ]
       },
@@ -4777,7 +4781,7 @@
        ]
       },
       {
-       "text": "Edward Pechter objects that containment can become unfalsifiable, every subversion reclassified as power's trick, and that form and long literary tradition get too little weight.",
+       "text": "Edward Pechter objects that containment can become unfalsifiable, every subversion reclassified as power's trick, and that a politicizing reading can turn monological, reducing history to power struggle. That — containment and the politics of the reading — is his confirmed target; the anecdote, form, and continuity worries in Limits are this module's assessment of the wider debate, not a summary of Pechter alone.",
        "sourceRefs": [
         {
          "sourceId": "pechter-new-historicism",
@@ -4792,29 +4796,37 @@
      "title": "Limits and open questions",
      "bullets": [
       {
-       "text": "The method notices circulation between text and institution; it can be blind to continuities across centuries and to readers outside the moment of production.",
+       "text": "This module's assessment: the method notices circulation between text and institution, so it can be blind to continuities across centuries and to readers outside the moment of production — the very readers cultural materialism wants to recruit.",
        "sourceRefs": [
         {
-         "sourceId": "pechter-new-historicism",
-         "locator": "“The New Historicism and Its Discontents”"
+         "sourceId": "gallagher-greenblatt-practicing",
+         "locator": "Introduction (the new historicism and its moment)"
+        },
+        {
+         "sourceId": "sinfield-faultlines",
+         "locator": "Introduction (dissident reading and present uses of past texts)"
         }
        ]
       },
       {
-       "text": "Anecdotal evidence risks vividness over representativeness: one trial or ritual may not bear the cultural weight placed on it.",
+       "text": "Anecdotal evidence risks vividness over representativeness: one trial or ritual may not bear the cultural weight placed on it. Gallagher and Greenblatt themselves take up this worry in defending the anecdote and counter-history, so the check is case by case — is this document typical, exceptional, or revealing precisely because it is exceptional?",
        "sourceRefs": [
         {
-         "sourceId": "pechter-new-historicism",
-         "locator": "“The New Historicism and Its Discontents”"
+         "sourceId": "gallagher-greenblatt-practicing",
+         "locator": "ch. 2, “Counterhistory and the Anecdote”"
         }
        ]
       },
       {
-       "text": "Form and aesthetic continuity can be underweighted: a play's verse, genre memory, and stagecraft connect it to decades of theatre, not only to the documents of one moment, and circulation alone does not explain why this text, in this form, survived.",
+       "text": "This module's assessment: form and aesthetic continuity can be underweighted. A play's verse, genre memory, and stagecraft connect it to decades of theatre, not only to the documents of one moment, and circulation alone does not explain why this text, in this form, survived.",
        "sourceRefs": [
         {
-         "sourceId": "pechter-new-historicism",
-         "locator": "“The New Historicism and Its Discontents”"
+         "sourceId": "greenblatt-renaissance-self-fashioning",
+         "locator": "Shakespearean Negotiations, Introduction, “The Circulation of Social Energy”"
+        },
+        {
+         "sourceId": "gallagher-greenblatt-practicing",
+         "locator": "ch. 1, “The Touch of the Real”"
         }
        ]
       }
@@ -4847,9 +4859,9 @@
    "sources": [
     {
      "id": "greenblatt-renaissance-self-fashioning",
-     "title": "Renaissance Self-Fashioning; Shakespearean Negotiations",
+     "title": "Renaissance Self-Fashioning (University of Chicago Press, 1980); Shakespearean Negotiations (University of California Press, 1988)",
      "author": "Stephen Greenblatt",
-     "publisher": "University of Chicago Press",
+     "publisher": "University of Chicago Press; University of California Press",
      "kind": "academic-book"
     },
     {
@@ -4868,7 +4880,7 @@
     },
     {
      "id": "folger-shakespeare",
-     "title": "Folger Shakespeare Editions: Henry IV, Part 1 and The Tempest (open)",
+     "title": "Folger Shakespeare Editions: Henry IV, Part 1, Henry IV, Part 2, and The Tempest (open)",
      "author": "William Shakespeare",
      "publisher": "Folger Shakespeare Library (open)",
      "kind": "primary-text"
@@ -4886,6 +4898,20 @@
      "author": "Edward Pechter",
      "publisher": "PMLA",
      "kind": "paper"
+    },
+    {
+     "id": "retamar-caliban",
+     "title": "“Caliban: Notes towards a Discussion of Culture in Our America” (1971)",
+     "author": "Roberto Fernández Retamar",
+     "publisher": "Casa de las Américas",
+     "kind": "paper"
+    },
+    {
+     "id": "cesaire-tempest",
+     "title": "Une tempête (A Tempest, 1969)",
+     "author": "Aimé Césaire",
+     "publisher": "Éditions du Seuil",
+     "kind": "primary-text"
     }
    ],
    "cards": [
@@ -4947,11 +4973,15 @@
     {
      "id": "LT10-C6",
      "front": "Standing objection?",
-     "back": "Containment unfalsifiable, and anecdotes vivid but unrepresentative.",
+     "back": "Pechter: containment can become unfalsifiable. Separately, anecdotes must be checked for representativeness.",
      "sourceRefs": [
       {
        "sourceId": "pechter-new-historicism",
        "locator": "“The New Historicism and Its Discontents”"
+      },
+      {
+       "sourceId": "gallagher-greenblatt-practicing",
+       "locator": "ch. 2, “Counterhistory and the Anecdote”"
       }
      ]
     }
@@ -5053,15 +5083,15 @@
      "options": [
       "Impossible to read closely",
       "Too statistical in nature",
-      "Vivid but unrepresentative",
+      "Vivid but often unrepresentative",
       "Written in Latin rather than the vernacular"
      ],
      "correct": 2,
-     "explanation": "One document may not bear the cultural weight placed on it.",
+     "explanation": "One document may not bear the cultural weight placed on it; Gallagher and Greenblatt take up that worry in defending the anecdote, so it is not Pechter's objection alone.",
      "sourceRefs": [
       {
-       "sourceId": "pechter-new-historicism",
-       "locator": "“The New Historicism and Its Discontents”"
+       "sourceId": "gallagher-greenblatt-practicing",
+       "locator": "ch. 2, “Counterhistory and the Anecdote”"
       }
      ]
     }
@@ -5069,7 +5099,7 @@
    "practice": {
     "id": "LT10-P1",
     "title": "Text beside document",
-    "prompt": "Set The Tempest, Act 1, scene 2 (Folger open text) beside Thomas Harriot’s A Briefe and True Report of the New Found Land of Virginia (1588). Trace shared vocabulary and institutions, then argue containment or faultline on the evidence.",
+    "prompt": "Set The Tempest, Act 1, scene 2 (Folger open text) beside Thomas Harriot’s A Briefe and True Report of the New Found Land of Virginia (1588). Trace shared vocabulary and institutions, then argue containment or faultline on the evidence. (This Tempest–Harriot pairing is this module's exercise; Greenblatt's “Invisible Bullets” reads Harriot beside the Henry plays, not beside The Tempest.)",
     "answerSections": [
      {
       "id": "claim",
@@ -5108,14 +5138,14 @@
      }
     ],
     "modelAnswer": {
-     "claim": "In The Tempest, Act 1, scene 2, Caliban’s subversion is contained by the scene’s structure — Prospero narrates, commands, and threatens, and the plot will restore him — yet the containment leaks: Caliban’s claim “This island’s mine, by Sycorax my mother, / Which thou takest from me” states a title the dominant story cannot answer, which is Sinfield’s faultline inside Greenblatt’s structure.",
-     "evidence": "Circulation, with a caution: no direct line from Harriot to Shakespeare is claimed; the two are read side by side as documents of one colonial discourse. Harriot’s 1588 report describes Virginia’s inhabitants, their towns, and their religion for English investors and colonists, in a vocabulary of wonder, civility, and profitable possession; Shakespeare’s scene moves that vocabulary into the playhouse — Prospero’s account of teaching Caliban language, Caliban’s “You taught me language; and my profit on’t / Is, I know how to curse”, and the master–servant institution that organises the island. Containment: Prospero controls the narration of the past, assigns the labour, and ends the scene with threats of cramps and pinches; Caliban’s resistance is staged inside a structure that will expel neither Prospero nor his order. Faultline: the same scene gives Caliban the play’s only first-person title to the island and its most quoted account of dispossession, so the dominant story contains a contradiction dissident readings — anticolonial ones above all — have worked on ever since.",
-     "counter": "Edward Pechter’s objection, that containment reclassifies every subversion as power’s trick, is the strongest rival. It is answered only by specifying evidence containment failed to control — here, the later anticolonial reception of Caliban’s speech — and without such evidence the claim should be weakened to a statement about the scene’s structure, not its effects."
+     "claim": "In The Tempest, Act 1, scene 2, Caliban's subversion is contained within his exchange with Prospero and Miranda — Prospero commands, threatens, and dismisses him — yet the containment leaks: Caliban's claim “This island’s mine by Sycorax, my mother, / Which thou tak’st from me” (Folger text) states a title the dominant story cannot answer, which is Sinfield's faultline inside Greenblatt's structure.",
+     "evidence": "Circulation, with a caution: no direct line from Harriot to Shakespeare is claimed; the two are read side by side as documents of one colonial discourse. Harriot's 1588 report describes Virginia's inhabitants, their towns, and their religion for English investors and colonists, in a vocabulary of wonder, civility, and profitable possession; Shakespeare's scene moves that vocabulary into the playhouse. Note who claims the teaching in the Folger text: it is Miranda, not Prospero, who says she “took pains to make thee speak, taught thee each hour / One thing or other”, and Caliban answers her: “You taught me language, and my profit on ’t / Is I know how to curse.” The master–servant institution that organises the island is thus also a language lesson, delivered by the coloniser's daughter. Containment, precisely located: Prospero threatens Caliban with cramps and pinches before and after that exchange, assigns his labour, and dismisses him — “So, slave, hence” — well before the scene ends; Ferdinand then enters, meets Miranda, and occupies the rest of the scene, so the Caliban episode is closed off inside a longer scene that moves on without him. Faultline: the same exchange gives Caliban an explicit hereditary title to the island — “This island’s mine by Sycorax, my mother, / Which thou tak’st from me” — and its most quoted account of dispossession. It is not the play's only first-person claim to the island: Prospero tells Ferdinand in this scene that he has come “to win it / From me, the lord on ’t”, and repeats in Act 5, scene 1 that he was landed on the shore “to be the lord on ’t”. Two incompatible titles, Caliban's by inheritance and Prospero's by landing and rule, are exactly the contradiction inside the dominant story that later readers have worked on.",
+     "counter": "Edward Pechter's objection, that containment reclassifies every subversion as power's trick, is the strongest rival. It is answered only by specifying evidence containment failed to control — here, named anticolonial reworkings: Aimé Césaire's Une tempête (1969), which rewrites the play with Caliban refusing Prospero's order, and Roberto Fernández Retamar's “Caliban” (1971), which takes Caliban's curse in the coloniser's language as a figure for Latin American culture. Without such evidence the claim should be weakened to a statement about the scene's structure, not its effects."
     },
     "sourceRefs": [
      {
       "sourceId": "folger-shakespeare",
-      "locator": "The Tempest, Act 1, scene 2"
+      "locator": "The Tempest, Act 1, scene 2; Act 5, scene 1 (“to be the lord on ’t”)"
      },
      {
       "sourceId": "greenblatt-renaissance-self-fashioning",
@@ -5128,6 +5158,14 @@
      {
       "sourceId": "harriot-brief-true-report",
       "locator": "A Briefe and True Report of the New Found Land of Virginia"
+     },
+     {
+      "sourceId": "cesaire-tempest",
+      "locator": "Une tempête (1969), Caliban's refusal of Prospero"
+     },
+     {
+      "sourceId": "retamar-caliban",
+      "locator": "“Caliban” (1971), on cursing in the coloniser's language"
      }
     ]
    }
@@ -5504,7 +5542,7 @@
      "id": "LT11-Q1",
      "question": "Focalization in Genette's terms answers which question?",
      "options": [
-      "Who speaks the narration?",
+      "Who is speaking?",
       "Who is the implied author behind the narrator?",
       "Who perceives the events?",
       "To whom is the narration addressed?"
@@ -5579,7 +5617,7 @@
       "Addresses the reader directly",
       "Quotes documents verbatim",
       "Adopts a character's idiom",
-      "Lists events without verbs"
+      "Lists events, no verbs"
      ],
      "correct": 2,
      "explanation": "Character-coloured narration without quotation marks or reporting clause.",
@@ -6044,7 +6082,7 @@
      "question": "Fish's interpretive communities produce what?",
      "options": [
       "Readings they claim found",
-      "The physical books themselves",
+      "The physical books and their bindings",
       "Universal agreement on meaning",
       "Authorial intentions directly"
      ],
@@ -6523,7 +6561,7 @@
      "options": [
       "More than a backdrop",
       "Described in scientific detail",
-      "Absent from the text",
+      "Absent altogether",
       "A symbol of feeling rather than a presence"
      ],
      "correct": 0,
@@ -6541,7 +6579,7 @@
      "options": [
       "Nature as a separate realm",
       "Seasons as a structure for nature writing",
-      "Poetry as a human activity",
+      "Poetry as human making",
       "Travel as a literary form"
      ],
      "correct": 0,
@@ -6557,7 +6595,7 @@
      "id": "LT13-Q3",
      "question": "Heise's Sense of Place and Sense of Planet joins what?",
      "options": [
-      "Ancient and modern pastoral",
+      "Old and new pastoral",
       "Local and global connection",
       "Poetry and prose traditions together",
       "City planning and farming"
@@ -6577,7 +6615,7 @@
      "options": [
       "Biographical confession rather than observation",
       "Season and poetic association",
-      "Raw encounter, without tradition or association",
+      "Raw encounter, without tradition",
       "Maps and measurements of the terrain crossed"
      ],
      "correct": 1,
@@ -7041,7 +7079,7 @@
      "id": "LT14-Q1",
      "question": "Narrative prosthesis names disability used as what?",
      "options": [
-      "A genre of autobiography",
+      "A kind of autobiography",
       "A metaphor for social difference only",
       "A device generating story",
       "A medical treatment plan"

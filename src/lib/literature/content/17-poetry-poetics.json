@@ -329,12 +329,12 @@
      "id": "PO1-Q1",
      "question": "The word 'lyric' originally refers to verse that was:",
      "options": [
-      "sung to the accompaniment of a lyre",
+      "printed for private circulation first",
       "composed for silent reading in books",
       "written chiefly about heroic warfare",
-      "printed for private circulation first"
+      "sung to the accompaniment of a lyre"
      ],
-     "correct": 0,
+     "correct": 3,
      "explanation": "Greek lyric was performed song to the lyre; the private-page sense came much later.",
      "sourceRefs": [
       {
@@ -421,7 +421,7 @@
      "options": [
       "complete books copied by scribes",
       "songs preserved with their melodies",
-      "fragments quoted or found on papyrus",
+      "fragments in quotation and papyrus",
       "translations made in her own lifetime"
      ],
      "correct": 2,
@@ -826,12 +826,12 @@
      "id": "PO2-Q2",
      "question": "Quantitative metre, as in classical Arabic, is built from:",
      "options": [
-      "long and short syllable patterns",
+      "syllables counted by number",
       "rhyming couplets at line ends",
       "stressed beats counted alone",
-      "syllables counted without length"
+      "long and short syllable patterns"
      ],
-     "correct": 0,
+     "correct": 3,
      "explanation": "Arabic 'arud and Greek metre pattern long against short syllables.",
      "sourceRefs": [
       {
@@ -862,7 +862,7 @@
      "id": "PO2-Q4",
      "question": "In Sonnet 18 line 3, 'Rough winds do shake' creates:",
      "options": [
-      "a stress clash enacting rough weather",
+      "a clash enacting rough weather",
       "a perfect run of five regular iambs",
       "a change into trochaic tetrameter lines",
       "a rhyme with the following line"
@@ -1307,7 +1307,7 @@
      "options": [
       "in a coda after the sestet closes",
       "between the first two lines of the octave",
-      "at the start of the sestet, line nine",
+      "at the start of the sestet, the ninth line",
       "in the final couplet, line thirteen"
      ],
      "correct": 2,
@@ -1341,12 +1341,12 @@
      "id": "PO3-Q3",
      "question": "Sonnet 116 defines love in its first two quatrains by:",
      "options": [
-      "exclusion first, then a positive image of constancy",
+      "narrating a wedding ceremony in church",
       "comparing love to a summer's day outside",
       "listing the beloved's physical beauties",
-      "narrating a wedding ceremony in church"
+      "exclusion first, then a positive image of constancy"
      ],
-     "correct": 0,
+     "correct": 3,
      "explanation": "Quatrain 1 excludes alteration ('Love is not love / Which alters'); quatrain 2 defines positively: love 'is an ever-fixed mark', a star to wandering barks.",
      "sourceRefs": [
       {
@@ -1784,7 +1784,7 @@
      "options": [
       "the poet's pen name in the closing couplet",
       "an exact refrain closing each couplet",
-      "the journey section of a long ode",
+      "the journey section of a classical qasida",
       "a metre counted chiefly by stresses"
      ],
      "correct": 1,
@@ -1800,12 +1800,12 @@
      "id": "PO4-Q2",
      "question": "Ghazal couplets are described as autonomous because:",
      "options": [
-      "each makes a complete point on its own",
+      "they must be read in strict story order",
       "each couplet addresses a different beloved",
       "couplets share rhyme but vary the refrain",
-      "they must be read in strict story order"
+      "each makes a complete point on its own"
      ],
-     "correct": 0,
+     "correct": 3,
      "explanation": "Each sher stands alone; unity comes from rhyme and refrain, not narrative.",
      "sourceRefs": [
       {
@@ -2326,12 +2326,12 @@
      "id": "PO5-Q4",
      "question": "Tanka differs from haiku by:",
      "options": [
-      "adding a 7-7 lower verse",
+      "using rhyme at each phrase ending",
       "having a looser phrase pattern",
       "counting stresses instead of morae",
-      "using rhyme at each phrase ending"
+      "adding a 7-7 lower verse"
      ],
-     "correct": 0,
+     "correct": 3,
      "explanation": "Tanka runs 5-7-5-7-7; the lower verse often turns to feeling.",
      "sourceRefs": [
       {
@@ -2771,7 +2771,7 @@
      "question": "The three parts of a Pindaric ode are:",
      "options": [
       "prelude, journey, and praise",
-      "strophe, antistrophe, and epode",
+      "strophe, antistrophe, and closing epode",
       "lament, refrain, and signature",
       "octave, sestet, and closing couplet"
      ],
@@ -2806,12 +2806,12 @@
      "id": "PO6-Q3",
      "question": "Keats's 'Beauty is truth' lines are debated chiefly because:",
      "options": [
-      "the urn may speak them, and editions differ on where its quoted speech ends",
+      "they were added by a later editor after Keats's death",
       "Keats drafted them first in Greek, then translated them",
       "they are prose, inserted between two verse stanzas",
-      "they were added by a later editor after Keats's death"
+      "the urn may speak them, and editions differ on where its quoted speech ends"
      ],
-     "correct": 0,
+     "correct": 3,
      "explanation": "The inner quotation marks matter: closing the speech after 'truth beauty' leaves 'that is all / Ye know on earth' to the poet, while running it to 'need to know' gives the whole claim to the urn. Brooks reads the lines as the urn's dramatically placed speech against Eliot's charge of a blemish.",
      "sourceRefs": [
       {
@@ -3272,7 +3272,7 @@
      "id": "PO7-Q1",
      "question": "The classic ballad stanza rhymes:",
      "options": [
-      "ABAB, alternating rhymes",
+      "ABAB, alternating rhyme",
       "AAAA, one rhyme through the whole stanza",
       "ABCB, lines two and four",
       "ABBA, enclosing the middle lines"
@@ -3290,7 +3290,7 @@
      "id": "PO7-Q2",
      "question": "Incremental repetition advances a ballad by:",
      "options": [
-      "lengthening lines at each return",
+      "lengthening every line at each return",
       "dropping the refrain after verse one",
       "changing one detail in each repeat",
       "adding a new narrator each stanza"
@@ -3363,11 +3363,11 @@
      "question": "Karin Barber’s account of Yoruba oriki stresses that they chiefly:",
      "options": [
       "report border news with greeting and farewell",
-      "accumulate praise-names and genealogy",
+      "tell one plotted story from start to finish",
       "follow the blues AAB stanza pattern",
-      "tell one plotted story from start to finish"
+      "accumulate praise-names and genealogy"
      ],
-     "correct": 1,
+     "correct": 3,
      "explanation": "Oriki store memory in names and epithets performed for a person or lineage; narrative plot is not their chief organising principle.",
      "sourceRefs": [
       {
@@ -3444,28 +3444,28 @@
    "entry": {
     "invitation": "Free verse drops regular metre, not organisation: the line break, the image, and the breath take over the beat's job.",
     "whyItMatters": "Whitman, the Imagists, and modernists in China, the Arab world, and Japan all broke inherited metres for related reasons: the old measure no longer matched modern speech or experience. What replaced it differs by language, which is the comparison that matters.",
-    "shortAnswer": "Free verse is poetry without a regular metre or rhyme scheme, organised instead by line breaks, image, syntax, and breath. Walt Whitman's Leaves of Grass (1855) built long lines from biblical parallelism and catalogues, lists that accumulate a democratic America. In London around 1913, Ezra Pound and H.D. promoted Imagism: direct treatment of the thing, no word that does not contribute, and rhythm composed by the musical phrase rather than the metronome. French vers libre and the prose rhythms of Baudelaire fed into that break. Beyond Europe, Chinese poets of the May Fourth era wrote baihua free verse in vernacular language against classical forms, Arabic poets developed shi'r hurr using a single repeated foot (taf'ila) with variable line lengths, and Japanese poets of the same decades loosened tanka and haiku counts into free-verse lines (named examples need a source beyond this module’s list). In each case the line break becomes the main instrument: enjambment, where syntax runs past the line end, creates suspense and double meaning.",
+    "shortAnswer": "Free verse is poetry without a regular metre or rhyme scheme, organised instead by line breaks, image, syntax, and breath. Walt Whitman's Leaves of Grass (1855) built long lines from biblical parallelism and catalogues, lists that accumulate a democratic America. The Imagist statements appeared in Poetry, the Chicago magazine, in March 1913 — F. S. Flint's 'Imagisme' and Ezra Pound's 'A Few Don'ts by an Imagiste' — though Pound, H.D., and their circle were centred in London: direct treatment of the thing, no word that does not contribute, and rhythm composed by the musical phrase rather than the metronome. French vers libre and the prose rhythms of Baudelaire fed into that break. Beyond Europe, Chinese poets of the May Fourth era wrote baihua free verse in vernacular language against classical forms, and Arabic poets developed shi'r hurr by repeating a single metrical foot — the repeating unit of classical Arabic metre, called a taf'ila — a variable number of times per line. In Japan the break had a longer prehistory: shintaishi (new-style poetry) experiments in translation loosened the inherited five-and-seven measures, and Kawaji Ryūkō's 'Four New Poems' (1907) were recognised as colloquial free verse. In each case the line break becomes the main instrument: enjambment, where syntax runs past the line end, creates suspense and double meaning.",
     "canSay": [
      "Free verse replaces metre with line break, image, syntax, and breath.",
      "Imagism (c.1913): direct treatment, economy, musical phrase over metronome.",
-     "Baihua, shi'r hurr, and loosened Japanese forms are parallel, not copies."
+     "Baihua, shi'r hurr, and Kawaji Ryūkō's 1907 colloquial free verse were local breaks, shaped partly by Western models their poets transformed rather than copied."
     ],
     "shouldNotClaim": [
      "Do not claim free verse has no form; its form is lineation and recurrence.",
-     "Do not claim modernist free verse spread only from Europe outward."
+     "Do not claim modernist free verse spread only from Europe outward, or that it arose elsewhere untouched by Western influence."
     ],
     "sixtySeconds": "Drop metre and the line break becomes the instrument. Whitman catalogued, Imagists compressed, Chinese and Arabic modernists broke classical measures their own way. Read the breaks and you read the poem's thinking."
    },
    "primary": {
-    "work": "Whitman, Leaves of Grass; early poems by Ezra Pound, H.D., and T. S. Eliot; Adunis in translation",
-    "edition": "Whitman via Project Gutenberg (public domain); Pound, H.D., and Eliot checked per poem (pre-1930 US publications largely public domain, later work in copyright); Adunis trans. Khaled Mattawa (Yale UP, in copyright, brief quotation)",
+    "work": "Whitman, Leaves of Grass; H.D., 'Sea Rose' (Sea Garden, 1916); early poems by Ezra Pound and T. S. Eliot; Adunis, 'Psalm' and 'King Mihyar' from Songs of Mihyar of Damascus (1961), in translation",
+    "edition": "Whitman excerpt from the 1891-92 deathbed edition of Leaves of Grass via Project Gutenberg (public domain; the 1855 opening line lacks 'and sing myself'); H.D., Sea Garden (1916) via Project Gutenberg (public domain in the US); Pound and Eliot checked per poem (US publications through 1931 entered the US public domain on 1 January 2027; later work, and rights in life-plus-70 jurisdictions, checked separately); Adunis trans. Khaled Mattawa (Yale UP, in copyright, brief quotation)",
     "translator": "Khaled Mattawa (Adunis)",
     "rights": "in-copyright-brief-quote",
     "excerpt": {
      "text": "I celebrate myself, and sing myself,\nAnd what I assume you shall assume,\nFor every atom belonging to me as good belongs to you.",
-     "attribution": "Walt Whitman, 'Song of Myself', opening lines (Leaves of Grass, public-domain text)"
+     "attribution": "Walt Whitman, 'Song of Myself', section 1, opening lines, 1891-92 deathbed edition of Leaves of Grass (the 1855 text begins 'I celebrate myself,' without the added 'and sing myself')"
     },
-    "readingNote": "Read the opening of 'Song of Myself' open at Project Gutenberg, marking where lines end against where sentences end. Then read one Imagist poem and, in a library copy, one Adunis poem in Mattawa's translation, brief quotation only."
+    "readingNote": "Read the opening of 'Song of Myself' in the 1891-92 text open at Project Gutenberg, marking where lines end against where sentences end, and compare the shorter 1855 opening line. Then read H.D.'s 'Sea Rose' (Sea Garden, 1916), lines 1-10, which the practice model re-lineates, and, in a library copy, Adunis's 'Psalm' and 'King Mihyar' from Songs of Mihyar of Damascus (1961) in Mattawa's translation, brief quotation only, and note how their short units are organised. For the Japanese example, read Scott Mehl on Kawaji Ryūkō (see sources)."
    },
    "sections": [
     {
@@ -3482,7 +3482,7 @@
        ]
       },
       {
-       "text": "Imagism was launched in London in 1913 with Pound's and F. S. Flint's statements; H.D.'s poems became its clearest examples of compression.",
+       "text": "Imagism's statements appeared not in London but in Poetry, Harriet Monroe's Chicago magazine, in March 1913: F. S. Flint's 'Imagisme' set out direct treatment, economy, and musical-phrase rhythm, and Pound's 'A Few Don'ts by an Imagiste' followed in the same issue. The poets themselves — Pound, H.D., Richard Aldington — were centred in London, and H.D.'s poems became the movement's clearest examples of compression.",
        "sourceRefs": [
         {
          "sourceId": "princeton-freeverse",
@@ -3491,7 +3491,7 @@
        ]
       },
       {
-       "text": "May Fourth-era Chinese poets (from 1917) promoted baihua vernacular free verse, a reform Michelle Yeh traces as a local language debate; Arabic shi’r hurr emerged in Iraq in the late 1940s with Nazik al-Mala’ika and Badr Shakir al-Sayyab, whose break with the classical line Salma Khadra Jayyusi documents.",
+       "text": "May Fourth-era Chinese poets (from 1917) promoted baihua vernacular free verse. Hu Shi, who had studied in the United States and knew the Imagist programme, adapted its discipline against ornament to the vernacular cause — a documented Western influence on the reform, though scholars debate how direct the debt was, and Michelle Yeh stresses the local language debate it entered. Arabic shi'r hurr emerged in Iraq in the late 1940s with Nazik al-Mala'ika and Badr Shakir al-Sayyab; al-Sayyab had read the English Romantics and T. S. Eliot, and reworked Eliot's mythic method and free-verse example with Iraqi material, as Salma Khadra Jayyusi documents — influence transformed, not copied. In Japan, Scott Mehl traces a longer prehistory: shintaishi translation experiments loosened inherited five-and-seven measures before Kawaji Ryūkō's 'Four New Poems' (1907) were recognised as colloquial free verse.",
        "sourceRefs": [
         {
          "sourceId": "yeh-chinese",
@@ -3500,6 +3500,10 @@
         {
          "sourceId": "jayyusi-arabic",
          "locator": "'Fundamental Changes After 1948'; 'The Achievements of the New Poetry'"
+        },
+        {
+         "sourceId": "mehl-japanese",
+         "locator": "Introduction; ch. 5, 'Kawaji Ryūkō and the New Poetry'"
         }
        ]
       }
@@ -3510,11 +3514,11 @@
      "title": "Close reading",
      "bullets": [
       {
-       "text": "Whitman's opening lines balance clause against clause ('I celebrate myself, and sing myself') so parallelism, not metre, makes the rhythm.",
+       "text": "Whitman's opening lines in the 1891-92 text balance clause against clause ('I celebrate myself, and sing myself' — the 1855 line stops at 'myself') so parallelism, not metre, makes the rhythm.",
        "sourceRefs": [
         {
          "sourceId": "primary-freeverse",
-         "locator": "'Song of Myself'"
+         "locator": "'Song of Myself', section 1, 1891-92 deathbed edition (1855 opening differs)"
         }
        ]
       },
@@ -3552,7 +3556,7 @@
        ]
       },
       {
-       "text": "Shi'r hurr keeps one classical foot (taf'ila) repeated a variable number of times per line: metre loosened, not abolished, a middle path between qasida and free verse.",
+       "text": "Shi'r hurr keeps one classical metrical foot — a taf'ila, the repeating unit from which classical Arabic metres are built — repeated a variable number of times per line: metre loosened, not abolished, a middle path between qasida and free verse.",
        "sourceRefs": [
         {
          "sourceId": "jayyusi-arabic",
@@ -3564,8 +3568,21 @@
        "text": "Lineation choices — where to break, how long a line, stanza or continuous block — replace stanza and metre as the visible form.",
        "sourceRefs": [
         {
-         "sourceId": "perloff-modernism",
-         "locator": "Introduction; ch. 5, 'Modernism at the Millennium'"
+         "sourceId": "perloff-poetry-page",
+         "locator": "'After Free Verse: The New Non-Linear Poetries', in Poetry On & Off the Page"
+        }
+       ]
+      },
+      {
+       "text": "Adunis, assigned here in Mattawa's translation, shows a further Arabic step. A co-founder of the Beirut magazine Shi'r (1957), he argued in his 1960 essay on the prose poem (qasidat al-nathr) that poetry is not defined by metre. In Songs of Mihyar of Damascus (1961), the prose 'Psalm' and the short lyric 'King Mihyar' organise themselves by image, address, and recurrence around the Mihyar persona, abandoning both the classical line and the retained taf'ila of shi'r hurr.",
+       "sourceRefs": [
+        {
+         "sourceId": "primary-freeverse",
+         "locator": "Adunis, 'Psalm' and 'King Mihyar', Songs of Mihyar of Damascus (1961), in Mattawa's Selected Poems, with the Introduction"
+        },
+        {
+         "sourceId": "jayyusi-arabic",
+         "locator": "'Fundamental Changes After 1948'; 'The Achievements of the New Poetry'"
         }
        ]
       }
@@ -3576,11 +3593,11 @@
      "title": "How it has been read",
      "bullets": [
       {
-       "text": "Marjorie Perloff argues modernist free verse is a new prosody of line, spacing, and citation, not the absence of prosody.",
+       "text": "Marjorie Perloff treats lineation as free verse's defining organisation and traces later 'postlinear' poetries in which spacing and visual layout do prosodic work: dropping metre does not drop prosody.",
        "sourceRefs": [
         {
-         "sourceId": "perloff-modernism",
-         "locator": "Introduction; ch. 5, 'Modernism at the Millennium'"
+         "sourceId": "perloff-poetry-page",
+         "locator": "'After Free Verse: The New Non-Linear Poetries', in Poetry On & Off the Page"
         }
        ]
       },
@@ -3594,7 +3611,7 @@
        ]
       },
       {
-       "text": "Michelle Yeh on Chinese modernism and Salma Khadra Jayyusi on Arabic modernism both stress local debates — vernacular against classical language, nation against tradition — rather than simple import from Europe.",
+       "text": "Michelle Yeh on Chinese modernism, Salma Khadra Jayyusi on Arabic modernism, and Scott Mehl on Japanese modernism all stress local debates — vernacular against classical language, nation against tradition, translation against inherited measure — while documenting the Western models, from Imagism for Hu Shi to Eliot for al-Sayyab, that local poets transformed rather than simply imported.",
        "sourceRefs": [
         {
          "sourceId": "jayyusi-arabic",
@@ -3603,6 +3620,10 @@
         {
          "sourceId": "yeh-chinese",
          "locator": "Introduction and discussion of May Fourth vernacular (baihua) poetry"
+        },
+        {
+         "sourceId": "mehl-japanese",
+         "locator": "Introduction; ch. 5, 'Kawaji Ryūkō and the New Poetry'"
         }
        ]
       }
@@ -3616,13 +3637,13 @@
        "text": "Free verse can become slack when line breaks do no work; test each break for suspense, emphasis, or double meaning.",
        "sourceRefs": [
         {
-         "sourceId": "perloff-modernism",
-         "locator": "Introduction; ch. 5, 'Modernism at the Millennium'"
+         "sourceId": "perloff-poetry-page",
+         "locator": "'After Free Verse: The New Non-Linear Poetries', in Poetry On & Off the Page"
         }
        ]
       },
       {
-       "text": "Rights vary per poem for Pound, H.D., and Eliot, and Adunis in Khaled Mattawa’s translation is in copyright; check publication date and jurisdiction before quoting at length.",
+       "text": "Rights vary per poem for Pound and Eliot: US publications through 1931 entered the US public domain on 1 January 2027, but later work remains in copyright and life-plus-70 jurisdictions differ; Adunis in Khaled Mattawa's translation is in copyright. The Whitman excerpt here is the 1891-92 text and H.D.'s 'Sea Rose' is from Sea Garden (1916). Check publication date and jurisdiction before quoting at length.",
        "sourceRefs": [
         {
          "sourceId": "primary-freeverse",
@@ -3652,16 +3673,16 @@
      },
      {
       "label": "Recurrence",
-      "detail": "Repeated words, phrases, or feet (taf'ila) as measure"
+      "detail": "Repeated words, phrases, or metrical feet (Arabic taf'ila) as measure"
      }
     ]
    },
    "sources": [
     {
-     "id": "perloff-modernism",
-     "title": "21st-Century Modernism",
+     "id": "perloff-poetry-page",
+     "title": "Poetry On & Off the Page: Essays for Emergent Occasions",
      "author": "Marjorie Perloff",
-     "publisher": "Blackwell",
+     "publisher": "Northwestern University Press, 1998",
      "kind": "academic-book"
     },
     {
@@ -3673,9 +3694,9 @@
     },
     {
      "id": "primary-freeverse",
-     "title": "Leaves of Grass (1855; 1891-92); Adunis, selected poems trans. Khaled Mattawa",
-     "author": "Walt Whitman; Adunis, trans. Khaled Mattawa",
-     "publisher": "Project Gutenberg (Whitman, public domain); Yale University Press (Adunis trans. Khaled Mattawa, in copyright, brief quotation)",
+     "title": "Leaves of Grass (1855; excerpt from 1891-92 deathbed edition); H.D., Sea Garden (1916); Adunis, selected poems trans. Khaled Mattawa",
+     "author": "Walt Whitman; H.D.; Adunis, trans. Khaled Mattawa",
+     "publisher": "Project Gutenberg (Whitman 1891-92 and H.D. 1916, public domain); Yale University Press (Adunis trans. Khaled Mattawa, in copyright, brief quotation)",
      "kind": "primary-text"
     },
     {
@@ -3697,6 +3718,13 @@
      "title": "Trends and Movements in Modern Arabic Poetry",
      "author": "Salma Khadra Jayyusi",
      "publisher": "Brill",
+     "kind": "academic-book"
+    },
+    {
+     "id": "mehl-japanese",
+     "title": "The Ends of Meter in Modern Japanese Poetry: Translation and Form",
+     "author": "Scott Mehl",
+     "publisher": "Cornell University Press (Cornell East Asia Series), 2021",
      "kind": "academic-book"
     }
    ],
@@ -3759,11 +3787,11 @@
     {
      "id": "PO8-C6",
      "front": "Perloff on free verse?",
-     "back": "It is a new prosody of line and spacing, not prosody's absence.",
+     "back": "Lineation and spacing organise it; dropping metre is not dropping prosody.",
      "sourceRefs": [
       {
-       "sourceId": "perloff-modernism",
-       "locator": "Introduction; ch. 5, 'Modernism at the Millennium'"
+       "sourceId": "perloff-poetry-page",
+       "locator": "'After Free Verse: The New Non-Linear Poetries', in Poetry On & Off the Page"
       }
      ]
     }
@@ -3809,7 +3837,7 @@
      "id": "PO8-Q3",
      "question": "Whitman's line rhythm chiefly relies on:",
      "options": [
-      "parallelism, catalogues, and long lines",
+      "parallelism, catalogues, and long breath lines",
       "iambic pentameter lines",
       "syllable counts of five and then seven",
       "a refrain repeated after each sung stanza"
@@ -3863,17 +3891,17 @@
      "id": "PO8-Q6",
      "question": "Perloff's claim about free verse is that it:",
      "options": [
-      "has a prosody of line and spacing",
+      "is prose divided by chosen line breaks",
       "set aside metre while keeping stanza form",
       "matters chiefly within American poetry",
-      "is prose divided by chosen line breaks"
+      "has a prosody of line and spacing"
      ],
-     "correct": 0,
+     "correct": 3,
      "explanation": "Free verse reorganises prosody rather than abandoning it.",
      "sourceRefs": [
       {
-       "sourceId": "perloff-modernism",
-       "locator": "Introduction; ch. 5, 'Modernism at the Millennium'"
+       "sourceId": "perloff-poetry-page",
+       "locator": "'After Free Verse: The New Non-Linear Poetries', in Poetry On & Off the Page"
       }
      ]
     }
@@ -3881,7 +3909,7 @@
    "practice": {
     "id": "PO8-P1",
     "title": "Break the line",
-    "prompt": "Take ten lines of Whitman or an Imagist poem. Re-lineate them two ways and argue what the original breaks do that yours do not.",
+    "prompt": "Take ten lines of Whitman or an Imagist poem. Show the original lineation, then re-lineate the same words two ways in full, and argue what the original breaks do that yours do not.",
     "answerSections": [
      {
       "id": "claim",
@@ -3920,14 +3948,22 @@
      }
     ],
     "modelAnswer": {
-     "claim": "The original breaks stage emphasis and suspense: enjambed lines pull syntax forward while end-stopped lines land as statements, a rhythm no re-lineation preserves.",
-     "evidence": "Whitman's opening 'Song of Myself' lines align parallel clauses with line ends for incantation, then a catalogue overruns the line to enact abundance. Re-lineating those ten lines as prose sentences loses the clause-by-clause drumbeat; re-lineating them as short Imagist lines gains local emphasis but breaks the catalogue's democratic accumulation. The original breaks do both jobs at once.",
-     "counter": "A rival says breaks are typographic decoration; but reading aloud, breath and emphasis shift with each break, which decoration would not cause."
+     "claim": "In H.D.'s 'Sea Rose' (Sea Garden, 1916), lines 1-10, the short original breaks make each defect land separately before the judgement 'more precious' reverses them; both of my re-lineations keep the words and lose that staging.",
+     "evidence": "Original lineation:\nRose, harsh rose,\nmarred and with stint of petals,\nmeagre flower, thin,\nsparse of leaf,\nmore precious\nthan a wet rose\nsingle on a stem—\nyou are caught in the drift.\nStunted, with small leaf,\nyou are flung on the sand,\nVersion A, as prose sentences:\nRose, harsh rose, marred and with stint of petals, meagre flower, thin, sparse of leaf, more precious than a wet rose single on a stem— you are caught in the drift. Stunted, with small leaf, you are flung on the sand,\nVersion B, paired into longer lines:\nRose, harsh rose, marred and with stint of petals,\nmeagre flower, thin, sparse of leaf,\nmore precious than a wet rose single on a stem—\nyou are caught in the drift.\nStunted, with small leaf, you are flung on the sand,\nIn the original, the break after 'more precious' suspends the comparison — precious than what? — until 'than a wet rose' arrives, and the break after 'single on a stem—' delays 'you are caught in the drift', so the verdict lands as a sentence of its own. Version A runs defects, comparison, and verdict into one descriptive flow: the rose is described, but nothing is staged, and 'more precious' no longer turns the poem. Version B keeps the syntax tidy, yet each line now bundles two observations, so 'meagre flower, thin' and 'sparse of leaf' stop registering as separate counts against the rose. Note that line 10 ends mid-sentence, on a comma: the original also withholds completion, which both re-lineations make easier to miss.",
+     "counter": "A rival reading says the short lines merely slow the reader down, a typographic mannerism any prose paragraph could match with punctuation. But Versions A and B use H.D.'s exact words and punctuation and still lose the suspended comparison and the defect-by-defect landing, so the effect belongs to the breaks, not the diction. The cost of the original is real, though: read cold, its fragmentation can feel mannered before the 'more precious' turn justifies it."
     },
     "sourceRefs": [
      {
-      "sourceId": "perloff-modernism",
-      "locator": "Introduction (Whitman himself is cited from the primary text)"
+      "sourceId": "primary-freeverse",
+      "locator": "H.D., 'Sea Rose', lines 1-10, Sea Garden (1916), Project Gutenberg text"
+     },
+     {
+      "sourceId": "princeton-freeverse",
+      "locator": "s.v. 'Imagism'"
+     },
+     {
+      "sourceId": "perloff-poetry-page",
+      "locator": "'After Free Verse: The New Non-Linear Poetries', in Poetry On & Off the Page"
      }
     ]
    }
@@ -4350,12 +4386,12 @@
      "id": "PO9-Q5",
      "question": "Documentary poetics raises, beyond genre, the question of:",
      "options": [
-      "consent and evidence in quoting",
+      "how many lines a poem should have",
       "whether poems should use rhyme",
       "whether translation can carry cadence",
-      "how many lines a poem should have"
+      "consent and evidence in quoting"
      ],
-     "correct": 0,
+     "correct": 3,
      "explanation": "Quoting testimony involves ethics and evidence, not only form.",
      "sourceRefs": [
       {
@@ -4822,7 +4858,7 @@
       "verse performed over reggae rhythms live",
       "couplets built on a repeated refrain line",
       "prose blocks without any line breaks",
-      "sonnets read aloud in a stage whisper"
+      "sonnets read aloud in a hushed stage whisper"
      ],
      "correct": 0,
      "explanation": "Dub performs political verse over reggae and dub backing.",
@@ -4855,12 +4891,12 @@
      "id": "PO10-Q6",
      "question": "Somers-Willett argues slam scoring is:",
      "options": [
-      "a politics of who gets heard",
-      "a neutral measure of poetic craft",
       "separate from the poems performed",
+      "a neutral measure of poetic craft",
+      "a politics of who gets heard",
       "borrowed from Olympic gymnastics judging"
      ],
-     "correct": 0,
+     "correct": 2,
      "explanation": "Who judges and who performs makes scoring political, in her account.",
      "sourceRefs": [
       {
@@ -5339,12 +5375,12 @@
      "id": "PO11-Q6",
      "question": "A literal crib prepared for study should be treated as:",
      "options": [
-      "a checking tool against dictionaries",
+      "a scholarly translation whenever it reads fluently",
       "equivalent to a named translator’s published work",
-      "a substitute for reading any published translation",
-      "a scholarly translation whenever it reads fluently"
+      "a checking tool against dictionaries",
+      "a substitute for reading any published translation"
      ],
-     "correct": 0,
+     "correct": 2,
      "explanation": "A crib audits published translations; it is not itself a scholarly translation and needs dictionary and commentary checks.",
      "sourceRefs": [
       {
@@ -5821,12 +5857,12 @@
      "id": "PO12-Q6",
      "question": "Imitating the ghazal responsibly means:",
      "options": [
-      "keeping radif and monorhyme or naming departure",
-      "using any couplets on a conventional love theme",
       "signing with another poet's pen name",
+      "using any couplets on a conventional love theme",
+      "keeping radif and monorhyme or naming departure",
       "translating a Persian poem quite loosely"
      ],
-     "correct": 0,
+     "correct": 2,
      "explanation": "Keep the system or declare the departure; the refrain is the form’s discipline, not decoration.",
      "sourceRefs": [
       {

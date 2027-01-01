@@ -409,7 +409,7 @@
      "question": "Which sequence best matches this module's own gate model of canon formation?",
      "options": [
       "Translation, publication, reviewing, prizes, syllabus",
-      "Childhood, schooling, travel, exile, return",
+      "Childhood, schooling, travel, exile, and eventual return home",
       "Manuscript, patronage, censorship, exile, posthumous fame",
       "Writing, printing, binding, shelving, lending"
      ],
@@ -444,7 +444,7 @@
      "id": "CW1-Q6",
      "question": "Young's history of postcolonialism emphasises which origin?",
      "options": [
-      "Postwar American area-studies programmes",
+      "Postwar American area-studies programmes in universities",
       "European university seminars after the war",
       "Anticolonial movements across several continents",
       "Nineteenth-century European travel writing and exploration"
@@ -894,7 +894,7 @@
      "id": "CW2-Q3",
      "question": "Padma's function in the narration is chiefly to do what?",
      "options": [
-      "Translate his story into another language",
+      "Translate his story into another language for Padma",
       "Confirm his dates against the official record",
       "Supply documents that correct his memory",
       "Doubt, interrupt, and demand plain telling"
@@ -931,7 +931,7 @@
      "question": "Rushdie's 1983 essay attacks which category?",
      "options": [
       "The family saga as a colonial form",
-      "Magical realism as a marketing invention",
+      "Magical realism as a marketing invention for export",
       "Commonwealth literature as a ghettoising label",
       "The historical novel as a European import to India"
      ],
@@ -1410,7 +1410,7 @@
      "question": "The historical figure behind Sethe's act is whom?",
      "options": [
       "Harriet Tubman, the Underground Railroad conductor",
-      "Phillis Wheatley, the early American poet",
+      "Phillis Wheatley, the early American poet of Boston",
       "Margaret Garner, who escaped slavery in 1856",
       "Sojourner Truth, the abolitionist speaker"
      ],
@@ -2449,7 +2449,7 @@
      "options": [
       "Inventing whole events that did not happen to them at all",
       "Confusing dates and places constantly",
-      "Addressing the reader with open contempt",
+      "Addressing the reader with open contempt throughout",
       "Repressing judgement, feeling, and implication"
      ],
      "correct": 3,
@@ -4623,8 +4623,8 @@
   {
    "code": "CW10",
    "slug": "speculative-world-literature",
-   "title": "Speculative Fiction as World Literature",
-   "question": "How do Le Guin and Butler use speculative premises to do the political and anthropological work realism claims — and why were they excluded from \"literature\"? (Cross-ref genre section.)",
+   "title": "Speculative Fiction: Le Guin & Butler",
+   "question": "How do Le Guin and Butler — two US writers in English, studied here as cases rather than as world coverage — use speculative premises to do political and anthropological work, and why was their genre excluded from \"literature\"? (Cross-ref genre section.)",
    "prereqs": [
     "CW1",
     "LT2"
@@ -4633,18 +4633,18 @@
    "accelerated": false,
    "entry": {
     "invitation": "On Gethen, people are neither male nor female except in a monthly phase; in Butler's California, a young woman feels others' pain as her own and writes a new scripture. Both premises do serious political work.",
-    "whyItMatters": "Speculative fiction was long shelved apart from literature, as if imagined worlds could not think. Le Guin and Butler show the opposite: change one premise and gender, power, empathy, and belief become visible as systems.",
-    "shortAnswer": "Speculative fiction builds a world differing from ours by a stated premise, then follows the consequences. Ursula K. Le Guin's The Left Hand of Darkness sends envoy Genly Ai to Gethen, a winter planet whose people are ambisexual, taking male or female form only during a monthly period called kemmer. His mission to bring Gethen into an interstellar federation, the Ekumen, forces him, and the reader, to notice how gender organises perception, politics, and trust. Octavia E. Butler's Parable of the Sower follows Lauren Olamina in a climate-stricken, violent California of the 2020s; her hyperempathy makes her share others' pain and pleasure, and she composes Earthseed verses toward a future among the stars. Carl Freedman and Istvan Csicsery-Ronay Jr. theorise such estrangement, and Gerry Canavan reads Butler's career whole.",
+    "whyItMatters": "Speculative fiction was long shelved apart from literature, as if imagined worlds could not think. Le Guin and Butler show the opposite: change one premise and gender, power, empathy, and belief become visible as systems. This module studies two US, English-language cases; it does not survey speculative production in other languages, which the translated-fiction module takes up separately.",
+    "shortAnswer": "Speculative fiction builds a world differing from ours by a stated premise, then follows the consequences. Ursula K. Le Guin's The Left Hand of Darkness sends envoy Genly Ai to Gethen, a winter planet whose people are ambisexual, taking male or female form only during a monthly period called kemmer. His mission to bring Gethen into an interstellar federation, the Ekumen, forces him, and the reader, to notice how gender organises perception, politics, and trust. Octavia E. Butler's Parable of the Sower follows Lauren Olamina in a climate-stricken, violent California of the 2020s; her hyperempathy makes her share others' pain and pleasure, and she composes Earthseed verses toward a future among the stars. Carl Freedman and Istvan Csicsery-Ronay Jr. theorise such estrangement, and Gerry Canavan reads Butler's career whole. Both cases are American and written in English, so claims here are about these novels and their genre institutions, not about speculative fiction worldwide.",
     "canSay": [
      "Le Guin's Gethen premise exposes gender as a system organising perception and politics.",
-     "Butler's hyperempathy turns empathy from virtue into bodily vulnerability and leadership.",
+     "Butler's hyperempathy makes empathy a bodily vulnerability Lauren must manage and conceal, even as she builds Earthseed.",
      "Both novels do anthropological and political analysis through imagined difference."
     ],
     "shouldNotClaim": [
      "Do not treat the premises as decoration or as simple allegories with one-to-one keys.",
      "Do not claim genre exclusion was only snobbery; markets, shelving, and reviewing also did the work."
     ],
-    "sixtySeconds": "Le Guin imagines a people without fixed sex and watches gender assumptions fail. Butler imagines a woman who feels others' pain and builds a faith for a ruined California. Speculative premises, followed rigorously, do the analytical work realism claims as its own."
+    "sixtySeconds": "Two US cases: Le Guin imagines a people without fixed sex and watches gender assumptions fail. Butler imagines a woman who feels others' pain and builds a faith for a ruined California. Speculative premises, followed rigorously, do the analytical work realism claims as its own."
    },
    "primary": {
     "work": "Ursula K. Le Guin, The Left Hand of Darkness (1969); Octavia E. Butler, Parable of the Sower (1993)",
@@ -4655,7 +4655,7 @@
      "text": "The king was pregnant.",
      "attribution": "Ursula K. Le Guin, The Left Hand of Darkness (1969)"
     },
-    "readingNote": "Read Genly Ai's reports, the kemmer passages and the inserted Gethenian myths in The Left Hand of Darkness, and the Earthseed verses and Lauren's narration in Parable of the Sower, from library copies. The works and any translations are in copyright; keep quotation brief and attributed, naming translators where they are named above. Quotation budget: at most about 60 words from any one in-copyright work in your own writing, always attributed, and never a whole short poem or scene."
+    "readingNote": "Read Genly Ai's reports, the kemmer passages and the inserted Gethenian myths in The Left Hand of Darkness, and the Earthseed verses and Lauren's narration in Parable of the Sower, from library copies. The works are in copyright; keep quotation brief and attributed. Quotation budget: at most about 60 words from any one in-copyright work in your own writing, always attributed, and never a whole short poem or scene."
    },
    "sections": [
     {
@@ -4666,8 +4666,8 @@
        "text": "The Left Hand of Darkness appeared in 1969, amid second-wave feminism, and was recognised within science fiction while literary institutions still shelved the genre apart.",
        "sourceRefs": [
         {
-         "sourceId": "leguin-left-hand",
-         "locator": "Genly Ai's opening report from Karhide, in the novel's 1969 publication context"
+         "sourceId": "freedman-critical-theory-sf",
+         "locator": "introduction, on science fiction's institutional separation from literary fiction"
         }
        ]
       },
@@ -4813,7 +4813,7 @@
        ]
       },
       {
-       "text": "Celebrating two canonised authors can hide the genre's wider, still-excluded production in many languages.",
+       "text": "Scope limit: both authors are American and write in English, so this module cannot by itself support claims about speculative fiction in other languages or production contexts; celebrating two canonised authors can hide that wider, still-excluded production.",
        "sourceRefs": [
         {
          "sourceId": "freedman-critical-theory-sf",
@@ -4843,7 +4843,7 @@
      },
      {
       "label": "Consequence: leadership",
-      "detail": "Vulnerability becomes the basis of Earthseed's ethic and community."
+      "detail": "One reading: shared vulnerability shapes Earthseed's ethic; hyperempathy is also a disability Lauren manages and conceals, so leadership is not simply empathy rewarded."
      },
      {
       "label": "Reader effect",
@@ -5004,13 +5004,13 @@
      "id": "CW10-Q3",
      "question": "Lauren Olamina's hyperempathy means she what?",
      "options": [
-      "Feels little pain of her own in the scene",
+      "Shares pain but never pleasure with others",
       "Shares others' pain and pleasure bodily",
       "Reads minds at a distance without effort",
       "Predicts earthquakes before they happen"
      ],
      "correct": 1,
-     "explanation": "Empathy becomes vulnerability and the basis of leadership.",
+     "explanation": "Hyperempathy is a bodily vulnerability she must manage and conceal, not simply a leadership gift.",
      "sourceRefs": [
       {
        "sourceId": "butler-parable",
@@ -5038,15 +5038,15 @@
     },
     {
      "id": "CW10-Q5",
-     "question": "Freedman's cognitive estrangement names what effect?",
+     "question": "Suvin's cognitive estrangement, as Freedman adapts it, names what effect?",
      "options": [
       "Translating science into popular language",
       "Removing emotion from the narration's surface",
       "Confusing readers with invented technical terms",
-      "Imagined worlds making our arrangements visible"
+      "Imagined worlds estranging our arrangements"
      ],
      "correct": 3,
-     "explanation": "Estrangement is the genre's critical method.",
+     "explanation": "Suvin's term, adapted by Freedman: estrangement is the genre's critical method.",
      "sourceRefs": [
       {
        "sourceId": "freedman-critical-theory-sf",

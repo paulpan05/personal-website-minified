@@ -63,6 +63,12 @@ test.describe('literature content gates', () => {
     // rate is asserted here so regressions surface in test output.
     expect(cue.longestCorrect / cue.total).toBeLessThan(0.4)
     for (const n of cue.positions) expect(n).toBeGreaterThan(0)
+    // Length-rank distribution: audit-6 found second-longest correct
+    // on 41.3% of the bank; every rank must stay near chance (25%).
+    for (const n of cue.lengthRanks) {
+      expect(n / cue.total).toBeGreaterThan(0.15)
+      expect(n / cue.total).toBeLessThan(0.35)
+    }
   })
 
   test('literature is an assessment section, not a Study section', () => {

@@ -387,7 +387,7 @@
      "question": "Las Casas and Sepúlveda debated at Valladolid mainly over what?",
      "options": [
       "Whether silver should be taxed by weight",
-      "The rationality and rights of Indigenous peoples",
+      "Indigenous rationality and rights",
       "Which order should run the universities",
       "The correct calendar for colonial festivals and markets"
      ],
@@ -422,7 +422,7 @@
      "id": "LA1-Q6",
      "question": "Why did genre matter so much under colonial rule?",
      "options": [
-      "Each genre carried different permission and risk",
+      "Genre set permission and risk",
       "Genres were assigned by lottery each year",
       "Poetry was the licensed form to criticise anyone",
       "Printers refused most prose in the colonies before 1700"
@@ -830,7 +830,7 @@
      "question": "Dom Casmurro is narrated by whom?",
      "options": [
       "Capitu, defending herself in her own memoir after Bento's death",
-      "Bento Santiago, recalling his marriage years later",
+      "Bento Santiago, years later",
       "Escobar, in letters found after his drowning",
       "An omniscient historian of Rio de Janeiro"
      ],
@@ -850,7 +850,7 @@
       "The novel proves she betrayed Bento with Escobar",
       "The novel proves Capitu innocent beyond doubt",
       "Ezequiel confesses the truth in the final chapter",
-      "Her guilt is never proved either way in the text"
+      "Guilt is never proved either way"
      ],
      "correct": 3,
      "explanation": "Machado withholds proof; the subject is Bento's suspicion, not a verdict.",
@@ -885,7 +885,7 @@
      "options": [
       "Isolating the pampas from foreign trade",
       "Abolishing cities in favour of isolated ranch life",
-      "European immigration, cities, and education",
+      "Immigration, cities, education",
       "Restoring the Spanish colonial viceroyalty"
      ],
      "correct": 2,
@@ -1380,7 +1380,7 @@
      "id": "LA3-Q4",
      "question": "Martí died in 1895 doing what?",
      "options": [
-      "Fighting for Cuban independence from Spain in the field",
+      "Fighting for Cuban independence",
       "Serving as Cuba's first elected president after independence",
       "Teaching literature at a Havana university",
       "Editing a newspaper for Cuban exiles in New York City"
@@ -1816,7 +1816,7 @@
      "id": "LA4-Q1",
      "question": "In The Library of Babel, the librarians' despair comes chiefly from what?",
      "options": [
-      "Totality: every book exists among nonsense",
+      "Every book exists amid nonsense",
       "A ban on reading imposed by the state",
       "The library shrinking by one gallery yearly",
       "A fire that destroyed the true catalogue"
@@ -1853,7 +1853,7 @@
      "question": "The Garden of Forking Paths is also, on its surface, what kind of story?",
      "options": [
       "A sea voyage to an uncharted island in the southern Pacific",
-      "A spy story set during the First World War",
+      "A First World War spy story",
       "A courtroom drama about a forged will",
       "A love story between two librarians"
      ],
@@ -1873,7 +1873,7 @@
       "Hidden acrostics spelling his own name",
       "Street-by-street maps of Buenos Aires and its suburbs",
       "Detailed recipes and household customs from Argentine cookbooks",
-      "References to Argentine politics and wartime European history"
+      "Politics in Argentina and wartime Europe"
      ],
      "correct": 3,
      "explanation": "Out of Context recovers historical reference inside the fictions.",
@@ -2358,7 +2358,7 @@
      "options": [
       "Neruda — Peru; Vallejo — Chile",
       "Neruda — Argentina; Vallejo — Mexico",
-      "Neruda — Chile; Vallejo — Peru",
+      "Neruda—Chile; Vallejo—Peru",
       "Neruda — Spain; Vallejo — Cuba"
      ],
      "correct": 2,
@@ -2377,7 +2377,7 @@
       "That they forgive the Spanish conquerors",
       "That they rebuild the ruined city in stone and timber",
       "That they abandon the mountain and its terraces forever",
-      "That they speak through the poet's voice to the living"
+      "Speak through the poet to the living"
      ],
      "correct": 3,
      "explanation": "The speaker asks the dead workers to rise and speak in him.",
@@ -2410,7 +2410,7 @@
      "id": "LA5-Q6",
      "question": "A fair caution about Neruda's politics is what?",
      "options": [
-      "His Stalin-era commitments need honest treatment",
+      "Stalin-era commitments need scrutiny",
       "He seldom wrote about politics in public",
       "He opposed the Spanish Republic in 1936",
       "He refused most public roles and prizes after 1950"
@@ -2906,7 +2906,7 @@
       "It was invented by García Márquez in 1967 solely to sell this one novel abroad in translation",
       "It describes most Latin American writing well, from colonial chronicles onward",
       "It has named a technique, a claim about American reality, and later a market shelf",
-      "It applies mainly to poetry and seldom to novels, stories, or family sagas"
+      "It applies mainly to poetry and seldom to novels, stories, or family sagas in Spanish"
      ],
      "correct": 2,
      "explanation": "The key keeps all three uses the module distinguishes: deadpan technique in the novel, Carpentier's reality-claim, and the later marketing shelf Slemon warns against.",
@@ -3346,7 +3346,7 @@
       "The Cuban Revolution's land reforms",
       "The fall of the Spanish colonial empire",
       "The Peruvian dictatorship of Odría",
-      "The betrayal of the Mexican Revolution"
+      "The betrayal of the Mexican Revolution by its own heirs"
      ],
      "correct": 3,
      "explanation": "Cruz's rise embodies the Revolution's promise turned to power and wealth.",
@@ -3501,9 +3501,9 @@
    "hours": 7.0,
    "accelerated": false,
    "entry": {
-    "invitation": "The family saga retold by its women, a doll that grows a prawn, and fiction written under dictatorship's eye.",
+    "invitation": "The family saga retold by its women, a wife whose eye sockets release prawns, and fiction written under dictatorship's eye.",
     "whyItMatters": "After the Boom, women writers did not simply join the canon; they rebuilt its central forms — the family saga, the house, the body — from the side that had been narrated about. This module reads that rebuilding.",
-    "shortAnswer": "The Boom's promoted canon was overwhelmingly male, and its family sagas and dictator novels often routed history through men. Isabel Allende's The House of the Spirits (1982) answers with a Chilean family saga carried by women: Clara, who writes in notebooks and speaks with spirits; Blanca; and Alba, who writes the story itself under dictatorship, after torture, refusing revenge. Rosario Ferré of Puerto Rico, in The Youngest Doll, tells of an aunt who raises a doll each year for her niece while a prawn grows in her own leg, until the final doll, probed by the doctor's son who married the niece for the family's sugar wealth, opens its eyes and shows the prawn's antennae. Luisa Valenzuela of Argentina wrote short fiction under and after the Dirty War, the 1976–83 military dictatorship's campaign of disappearance, where language, the body, and erotic power register state terror. Testimony, domestic space, gothic and romance plots, and the body become, in these writers, instruments of history rather than decoration.",
+    "shortAnswer": "The Boom's promoted canon was overwhelmingly male, and its family sagas and dictator novels often routed history through men. Isabel Allende's The House of the Spirits (1982) answers with a Chilean family saga carried by women: Clara, who writes in notebooks and speaks with spirits; Blanca; and Alba, who writes the story itself under dictatorship, after torture, refusing revenge. Rosario Ferré of Puerto Rico, in ‘The Youngest Doll’, tells of an aunt who makes a doll each year for each of her nine nieces while a prawn lives in her own leg. The doctor who keeps her uncured profits for years; his son marries the youngest niece into a declining sugar-aristocratic family for the prestige of the match, displays her as a status object, and pawns the diamond eyes of her wedding doll. At the end he examines his apparently ageless, unbreathing wife and the doll/wife lifts her eyelids as prawns emerge from the empty sockets — the story refuses to settle whether wife or doll is before him. Luisa Valenzuela of Argentina wrote short fiction under and after the Dirty War, the 1976–83 military dictatorship's campaign of disappearance, where language, the body, and erotic power register state terror. Testimony, domestic space, gothic and romance plots, and the body become, in these writers, instruments of history rather than decoration.",
     "canSay": [
      "Allende rebuilds the family saga around women's writing, memory, and survival under dictatorship.",
      "Ferré's doll story turns domestic craft and the body into an account of patriarchal sugar wealth.",
@@ -3513,15 +3513,15 @@
      "Do not call Allende merely an imitator of García Márquez; the saga's centre and politics differ.",
      "Do not treat domestic space as apolitical; these writers make the house a site of national history."
     ],
-    "sixtySeconds": "Post-Boom women writers rebuilt the forms the Boom had made famous. Allende gives the family saga to Clara, Blanca, and Alba, who writes after dictatorship; Ferré's doll and prawn expose a sugar patriarchy; Valenzuela writes terror through body and language. The house, the notebook, and the body become historical instruments."
+    "sixtySeconds": "Post-Boom women writers rebuilt the forms the Boom had made famous. Allende gives the family saga to Clara, Blanca, and Alba, who writes under the still-ruling dictatorship after imprisonment and torture; Ferré's doll/wife and prawns expose a sugar patriarchy; Valenzuela writes terror through body and language. The house, the notebook, and the body become historical instruments."
    },
    "primary": {
-    "work": "Isabel Allende, The House of the Spirits (1982), chapter 1 (‘Rosa the Beautiful’) and the epilogue; Rosario Ferré, ‘The Youngest Doll’ from Sweet Diamond Dust; Luisa Valenzuela, ‘The Censors’ from Strange Things Happen Here (Spanish original 1975; English translation 1979)",
-    "edition": "The House of the Spirits, trans. Magda Bogin (Knopf); Sweet Diamond Dust, trans. Rosario Ferré (Plume); Strange Things Happen Here, trans. Helen Lane (Harcourt Brace Jovanovich)",
-    "translator": "Magda Bogin (Allende); Rosario Ferré (Ferré); Helen Lane (Valenzuela)",
+    "work": "Isabel Allende, The House of the Spirits (1982), chapter 1 (‘Rosa the Beautiful’) and the epilogue; Rosario Ferré, ‘The Youngest Doll’ from The Youngest Doll (the English collection drawn from Papeles de Pandora); Luisa Valenzuela, ‘The Censors’ (‘Los censores’, from Donde viven las águilas, 1983), in David Unger's English translation",
+    "edition": "The House of the Spirits, trans. Magda Bogin (Knopf); The Youngest Doll, trans. Rosario Ferré with Diana Vélez for this story (University of Nebraska Press, 1991); ‘The Censors’, trans. David Unger, in Open Door (North Point Press, 1988), the English selection including the Donde viven las águilas stories as ‘Up Among the Eagles’",
+    "translator": "Magda Bogin (Allende); Rosario Ferré with Diana Vélez (Ferré story; Gregory Rabassa's earlier 1980 translation is not the assigned text); David Unger (Valenzuela story)",
     "rights": "in-copyright-brief-quote",
     "excerpt": null,
-    "readingNote": "Read Allende's chapter 1 and epilogue, Ferré's ‘The Youngest Doll’, and Valenzuela's ‘The Censors’ from library or purchased copies in the named translations. All are in copyright, so this module paraphrases; quote only briefly in your own work."
+    "readingNote": "Read Allende's chapter 1 and epilogue, Ferré's ‘The Youngest Doll’, and Valenzuela's ‘The Censors’ from library or purchased copies in the named translations, including Ferré's retranslation with Diana Vélez and David Unger's translation of ‘The Censors’. All are in copyright, so this module paraphrases; quote only briefly in your own work."
    },
    "sections": [
     {
@@ -3571,7 +3571,7 @@
        ]
       },
       {
-       "text": "Ferré's aunt, bitten by a prawn that lodges in her leg, makes ever finer dolls for her niece; the doctor profits from her condition and his son marries the niece for the family's sugar wealth, until the last doll reveals the prawn inside it.",
+       "text": "Ferré's aunt, bitten by a river prawn that lodges in her leg, makes ever finer dolls for her nine nieces; the doctor leaves her uncured and profits, and his son marries the youngest niece for the prestige of her declining sugar-aristocratic family, pawning the wedding doll's diamond eyes before the final examination collapses wife and doll.",
        "sourceRefs": [
         {
          "sourceId": "prim",
@@ -3595,7 +3595,7 @@
      "title": "Form and structure",
      "bullets": [
       {
-       "text": "Allende braids saga, romance, gothic haunting, and political testimony, using popular genres the Boom often treated as beneath serious fiction.",
+       "text": "Allende braids family saga with romance, gothic haunting, and political testimony, so popular-genre devices carry historical and feminist argument rather than ornament.",
        "sourceRefs": [
         {
          "sourceId": "prim",
@@ -3604,7 +3604,7 @@
        ]
       },
       {
-       "text": "Ferré's story works by substitution — doll for woman, prawn for hidden life — until the final doll opens its eyes with the prawn inside, reversing who is object and who is alive.",
+       "text": "Ferré's story works by substitution — doll for woman, prawn for hidden life — until the husband examines his apparently ageless, unbreathing wife and prawns emerge from the empty eye sockets, leaving wife and doll indistinguishable.",
        "sourceRefs": [
         {
          "sourceId": "prim",
@@ -3679,11 +3679,11 @@
        ]
       },
       {
-       "text": "Translation and selection shape this module: Ferré translating herself and Valenzuela in Helen Lane's translation are different kinds of mediation.",
+       "text": "Translation and selection shape this module in different ways: Ferré retranslated ‘The Youngest Doll’ with Diana Vélez after Gregory Rabassa's earlier version, so the author revises her own English text; Valenzuela's ‘Los censores’ reaches English readers through David Unger's translation inside Open Door, an English selection that repackages stories from Donde viven las águilas (1983) alongside earlier collections, so selection and anthologising, not only translation, decide which Valenzuela Anglophone readers meet.",
        "sourceRefs": [
         {
          "sourceId": "prim",
-         "locator": "‘The Youngest Doll’ in Ferré's own translation; ‘The Censors’ in Helen Lane's translation"
+         "locator": "‘The Youngest Doll’ in Ferré and Vélez's retranslation; ‘The Censors’ (‘Los censores’, Donde viven las águilas, 1983) in David Unger's translation in Open Door"
         }
        ]
       }
@@ -3705,7 +3705,7 @@
      },
      {
       "label": "Ferré's doll",
-      "detail": "Domestic craft exposes sugar wealth and the marriage market."
+      "detail": "Domestic craft exposes sugar-aristocratic prestige and the marriage market."
      },
      {
       "label": "Valenzuela's body",
@@ -3717,8 +3717,8 @@
     {
      "id": "prim",
      "title": "The House of the Spirits chapter 1 and epilogue; ‘The Youngest Doll’; ‘The Censors’",
-     "author": "Isabel Allende, trans. Magda Bogin; Rosario Ferré, trans. Rosario Ferré; Luisa Valenzuela, trans. Helen Lane",
-     "publisher": "Knopf; Plume; Harcourt Brace Jovanovich",
+     "author": "Isabel Allende, trans. Magda Bogin; Rosario Ferré, trans. Rosario Ferré with Diana Vélez; Luisa Valenzuela, trans. David Unger",
+     "publisher": "Knopf; University of Nebraska Press; North Point Press (Open Door)",
      "kind": "primary-text"
     },
     {
@@ -3761,7 +3761,7 @@
     {
      "id": "LA8-C1",
      "front": "Who writes The House of the Spirits, inside the novel?",
-     "back": "Alba, drawing on her grandmother Clara's notebooks, after surviving dictatorship and torture.",
+     "back": "Alba, after surviving imprisonment and torture while the military regime still rules, drawing on Clara's notebooks and on Esteban Trueba's own first-person pages: in the epilogue he prompts the writing, contributes his memories, and helps her restore the big house before he dies.",
      "sourceRefs": [
       {
        "sourceId": "prim",
@@ -3772,7 +3772,7 @@
     {
      "id": "LA8-C2",
      "front": "What grows in the aunt's leg in Ferré's story?",
-     "back": "A prawn from a river bite, which the doctor cultivates; his son marries the niece for the family's sugar wealth.",
+     "back": "A river prawn lodges in her calf and the doctor leaves it there, profiting for years; his son later marries the youngest of her nine nieces for the prestige of her declining sugar-aristocratic family.",
      "sourceRefs": [
       {
        "sourceId": "prim",
@@ -3830,7 +3830,7 @@
      "id": "LA8-Q1",
      "question": "Alba's writing in Allende's novel chiefly refuses what?",
      "options": [
-      "Revenge as the story's final word after the dictatorship",
+      "Revenge as the story's final word while the dictatorship still rules",
       "Any mention of the dictatorship",
       "The family house, its spirits, and its buried history",
       "Memory of her grandmother Clara and the notebooks"
@@ -3846,15 +3846,15 @@
     },
     {
      "id": "LA8-Q2",
-     "question": "Ferré's youngest doll finally does what?",
+     "question": "At the end of Ferré's story, the husband examining his wife sees what?",
      "options": [
       "Burns with the sugar plantation house and its records",
-      "Opens its eyes, revealing the prawn living inside it",
+      "Prawns emerge from her eye sockets",
       "Is sold to a museum in San Juan",
       "Speaks aloud at the wedding feast before the doctor"
      ],
      "correct": 1,
-     "explanation": "At the end the husband probes the doll and finds the prawn's antennae as the doll opens its eyes: doll, aunt, and hidden life have become one.",
+     "explanation": "Examining his apparently ageless, unbreathing wife, the husband hears water where a heartbeat should be; her eyelids lift and prawns emerge from the empty sockets, collapsing wife and doll.",
      "sourceRefs": [
       {
        "sourceId": "prim",
@@ -3977,8 +3977,8 @@
      }
     ],
     "modelAnswer": {
-     "claim": "Allende rewrites the family saga by moving its archive from patriarch to notebook: Clara writes, Alba rewrites, and survival replaces founding as the saga's climax.",
-     "evidence": "One scene carries it: Alba, after torture, takes up Clara's notebooks and writes the family history Esteban Trueba's violence tried to own. The house of spirits is literally rebuilt by women's memory after dictatorship empties it, and the epilogue refuses revenge as the story's final word.",
+     "claim": "Allende rewrites the family saga by re-centring its archive on women's writing without simply expelling the patriarch: Clara's notebooks and Alba's rewriting frame the saga, while Esteban Trueba's first-person sections remain inside it, and survival replaces founding as the climax.",
+     "evidence": "One scene carries it: Alba returns after imprisonment and torture under the still-ruling regime, and in the epilogue Esteban Trueba — who has narrated first-person sections throughout — prompts her to write, adds pages from his own memory, and helps restore the big house with her before dying. Alba assembles Clara's notebooks, letters, ledgers, and Esteban's pages into the family history and refuses revenge as its final word, so the counter-archive absorbs and judges the patriarch's voice rather than pretending he never held the pen.",
      "counter": "A counter-reading notes Allende keeps marvels, saga sweep, and a patriarch's charisma, so the break is partial. That partiality is the method: the familiar form is occupied and re-centred, which is why readers of the Boom feel both recognition and reversal."
     },
     "sourceRefs": [
@@ -4433,7 +4433,7 @@
       "Born in São Paulo, raised in Ukraine",
       "Born in Rio, raised in Lisbon",
       "Born in Recife, raised in Paris",
-      "Born in Ukraine, raised in Brazil"
+      "Born in Ukraine, raised in Brazil from infancy"
      ],
      "correct": 3,
      "explanation": "She was born to a Jewish family in Ukraine and grew up in Brazil.",

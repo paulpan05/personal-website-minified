@@ -343,7 +343,7 @@
      "id": "SA1-Q1",
      "question": "In Rigveda 10.129, the opening move is best described as:",
      "options": [
-      "Listing the gods in order of their seniority",
+      "Listing the gods in order of seniority and descent",
       "Giving instructions for building a fire altar",
       "Negating familiar categories for the beginning",
       "Narrating a battle between rival priestly clans"
@@ -398,7 +398,7 @@
      "question": "Jamison and Brereton emphasise that Rigvedic hymns are:",
      "options": [
       "Novels in verse about a single royal family",
-      "Crafted ritual poetry shaped for performance",
+      "Crafted ritual poetry composed for sacrificial performance",
       "Legal contracts between merchants and priests",
       "Private diary entries kept from recitation"
      ],
@@ -893,7 +893,7 @@
      "options": [
       "Printer's errors from the first edition",
       "Part of the epic's inquiry into dharma",
-      "Footnotes added by colonial officials",
+      "Footnotes added by colonial officials in Calcutta",
       "Stage directions for a modern theatre"
      ],
      "correct": 1,
@@ -928,7 +928,7 @@
      "question": "Calling a passage an interpolation means, strictly:",
      "options": [
       "Its transmission history appears layered",
-      "Its author is known by name and date",
+      "Its author is known by name, date, and lineage",
       "It must be worthless for interpretation",
       "It was written in a modern European tongue"
      ],
@@ -1373,7 +1373,7 @@
      "id": "SA3-Q3",
      "question": "Sita's response to Hanuman in Book 5 shows her:",
      "options": [
-      "Forgetting Rama during her captivity",
+      "Forgetting Rama entirely during her long captivity",
       "Asking to rule Lanka in Ravana's place",
       "Weighing honour, rescue, and Rama's duty",
       "Refusing to speak to the messenger Hanuman"
@@ -1412,7 +1412,7 @@
       "Manuscript stemmatics of the Sanskrit epic alone",
       "Botanical identifications in forest episodes",
       "Chronology of Ayodhya's kings",
-      "Gender, caste, and violence in beloved episodes"
+      "Gender, caste, and violence in beloved Ramayana episodes"
      ],
      "correct": 3,
      "explanation": "Beloved episodes are questioned from several scholarly standpoints.",
@@ -1840,8 +1840,8 @@
      "question": "Shakuntala's rejection scene gains force because:",
      "options": [
       "Spectators remember what the king cannot",
-      "The ring is displayed before she arrives",
-      "No character recognises anyone on stage",
+      "The ring is displayed to the court before she arrives",
+      "No character on stage recognises anyone else present",
       "The audience has forgotten the hermitage scenes"
      ],
      "correct": 0,
@@ -2345,7 +2345,7 @@
      "question": "Puram poetry chiefly treats:",
      "options": [
       "Interior love through landscape signs and seasons",
-      "Grammar rules for Tamil verb endings",
+      "Grammar rules for Tamil verb endings and cases",
       "Dream interpretation for royal courts",
       "War, kingship, praise, death, and fame"
      ],
@@ -2363,8 +2363,8 @@
      "question": "Bhakti poets remake love conventions by:",
      "options": [
       "Writing in Sanskrit court prose instead",
-      "Abandoning song for legal commentary",
-      "Refusing images drawn from nature",
+      "Abandoning song for legal commentary and disputation",
+      "Refusing images drawn from nature and the seasons",
       "Addressing God in the beloved's place"
      ],
      "correct": 3,
@@ -2878,8 +2878,8 @@
      "options": [
       "Mind and thought preceding action",
       "Inherited rank and family occupation",
-      "Ritual bathing at a sacred river",
-      "Obedience to a king's command"
+      "Ritual bathing at a sacred river before dawn",
+      "Obedience to a king's command in wartime"
      ],
      "correct": 0,
      "explanation": "Thought founds character and deed, in Muller's rendering quoted here and in Norman's modern translation.",
@@ -2921,7 +2921,7 @@
      "question": "Appleton's genre reading of Jatakas resists treating them as:",
      "options": [
       "Stories with any connection to the Buddha",
-      "Texts preserved by monastic communities",
+      "Texts preserved and copied by monastic communities",
       "Narratives that teach through character",
       "A miscellaneous heap without conventions"
      ],
@@ -3396,7 +3396,7 @@
      "id": "SA7-Q2",
      "question": "The radif in a ghazal is:",
      "options": [
-      "The name of the poet's home city",
+      "The name of the poet's home city and quarter",
       "The metre governing the couplets’ lines",
       "The beloved's family and lineage",
       "The repeated refrain after the rhyme"
@@ -3452,8 +3452,8 @@
      "options": [
       "Written first in English, then translated into Urdu",
       "Locally made within Indian literary culture",
-      "Invented by British colonial officials",
-      "A mere import unchanged from Persia"
+      "Invented by British colonial officials for schools",
+      "A mere import from Persia, unchanged in India"
      ],
      "correct": 1,
      "explanation": "Early Urdu culture adapted Persian forms to local speech and audience.",
@@ -3541,7 +3541,7 @@
    "code": "SA8",
    "slug": "bengali-tagore",
    "title": "Bengali Literature and Tagore",
-   "question": "How does a colonial-era Bengali renaissance produce a world author — and what is lost when Tagore translates himself into English?",
+   "question": "How does a colonial-era Bengali renaissance produce a world author — and what changes when Tagore rewrites his Bengali poems and songs in English?",
    "prereqs": [
     "LF5",
     "SA5"
@@ -3549,9 +3549,9 @@
    "hours": 4.5,
    "accelerated": false,
    "entry": {
-    "invitation": "Meet a Bengali poet who rewrote his own songs as English prose poems and won a Nobel Prize for the translation.",
+    "invitation": "Meet a Bengali poet who rewrote his own poems and songs as English prose poems; the 1913 Nobel citation praised verse 'expressed in his own English words'.",
     "whyItMatters": "Tagore's career shows colonial literature entering world circulation — and the cost of admission. Comparing Bengali originals with his English versions teaches translation as rewriting.",
-    "shortAnswer": "Nineteenth-century Bengal saw new print, schools, reform movements, and a literary renaissance in which Bankim Chandra Chatterjee's novels imagined history and nation. Rabindranath Tagore inherited that world and transformed Bengali song, poetry, fiction, and essay. His English Gitanjali of 1912 was not a literal translation: he selected, reshaped, and turned Bengali poems and songs into rhythmic English prose, dropping rhyme, metre, and many local references. W. B. Yeats praised the result, the Nobel Prize followed, and 'Tagore the sage' became a world image. Bengali readers often meet a more varied, musical, and argumentative writer. What is lost is not only sound but range: the English version presents a serene mystic, while the Bengali work also jokes, argues, narrates, and sings in forms English prose cannot carry.",
+    "shortAnswer": "Nineteenth-century Bengal saw new print, schools, reform movements, and a literary renaissance in which Bankim Chandra Chatterjee's novels imagined history and nation. Rabindranath Tagore inherited that world and transformed Bengali song, poetry, fiction, and essay. His English Gitanjali of 1912 was not a literal translation of one Bengali book: he selected from several collections — songs, ballad-like poems, and sonnets such as Naibedya no. 72, the source of English poem 35 — and reshaped them as rhythmic English prose, dropping rhyme, metre, and many local references. W. B. Yeats praised the result, and the 1913 Nobel Prize in Literature followed; its citation honoured his verse as expressed in his own English words, not translation as such. 'Tagore the sage' became a world image. Bengali readers often meet a more varied, musical, and argumentative writer. What is lost is not only sound but range: the English version presents a serene mystic, while the Bengali work also jokes, argues, narrates, and sings in forms English prose cannot carry.",
     "canSay": [
      "Tagore's English Gitanjali is self-translation as rewriting, not literal transfer.",
      "Bankim and the Bengal renaissance precede and enable Tagore.",
@@ -3561,18 +3561,18 @@
      "That the English Gitanjali transparently represents the Bengali poems.",
      "That Tagore's Nobel proves Bengali literature needed European validation."
     ],
-    "sixtySeconds": "Bankim's Bengal built a modern literary public. Tagore rewrote his Bengali songs as English prose poems for the world. Fame arrived, but music, humour, and range were thinned."
+    "sixtySeconds": "Bankim's Bengal built a modern literary public. Tagore rewrote Bengali poems and songs as English prose poems for the world. Fame arrived, but music, humour, and range were thinned."
    },
    "primary": {
-    "work": "Rabindranath Tagore, Gitanjali, author's English version (1912), with Bengali originals in modern translation; Bankim Chandra Chatterjee, Anandamath excerpts",
-    "edition": "Gitanjali English version (1912), public domain in most jurisdictions, excerpt below; Bengali poems trans. William Radice (Penguin); Anandamath trans. Julius J. Lipner (Oxford UP, 2005)",
+    "work": "Rabindranath Tagore, Gitanjali, author's English version (1912), read against William Radice's new translation; Bankim Chandra Chatterjee, Anandamath excerpts",
+    "edition": "Gitanjali English version (1912), excerpt below; William Radice, Gitanjali: Song Offerings, a new translation (Penguin, 2011), poem 35; Bengali poems trans. William Radice, Selected Poems (Penguin); Anandamath trans. Julius J. Lipner (Oxford UP, 2005)",
     "translator": "Rabindranath Tagore, self-translator; William Radice; Julius J. Lipner",
     "rights": "in-copyright-brief-quote",
     "excerpt": {
      "text": "Where the mind is without fear and the head is held high; Where knowledge is free;",
      "attribution": "Rabindranath Tagore, Gitanjali, author's English version (1912), public domain in most jurisdictions; a self-translation, not the Bengali original"
     },
-    "readingNote": "Read Gitanjali poem 35 (“Where the mind is without fear”) in Tagore's 1912 English version first, then paired Bengali and English poems in Radice, one short story in Radice's Selected Short Stories, and Anandamath excerpts in Lipner, from library copies. Verify local copyright term before extended quotation of the 1912 English text."
+    "readingNote": "Read Gitanjali poem 35 ('Where the mind is without fear') in Tagore's 1912 English version, then the same poem in William Radice's Gitanjali: Song Offerings (Penguin, 2011), noting that its Bengali source is the sonnet Naibedya no. 72, not a song. Then read paired poems in Radice's Selected Poems, one short story in his Selected Short Stories, and Anandamath excerpts in Lipner, from library copies."
    },
    "sections": [
     {
@@ -3613,7 +3613,7 @@
      "title": "Close reading",
      "bullets": [
       {
-       "text": "The 'mind without fear' poem imagines a free country through negations — fear, walls, habit — before naming heaven of freedom.",
+       "text": "The 'mind without fear' poem (English Gitanjali 35, from the Bengali sonnet Naibedya no. 72) imagines a free country through negations — fear, walls, habit — before naming a heaven of freedom.",
        "sourceRefs": [
         {
          "sourceId": "primary-gitanjali",
@@ -3622,20 +3622,20 @@
        ]
       },
       {
-       "text": "In Bengali, songs carry refrain and raga associations that English prose presentation cannot reproduce on the page.",
+       "text": "Many Bengali Gitanjali poems are songs carrying refrain and raga associations English prose cannot reproduce; poem 35 instead loses a sonnet's fourteen rhymed lines, so the loss differs by source poem.",
        "sourceRefs": [
         {
-         "sourceId": "radice-tagore",
-         "locator": "introduction, on Tagore's range, song, and the English sage image"
+         "sourceId": "radice-gitanjali",
+         "locator": "introduction, on song-like poems, Naibedya sonnets, and Kheya poems among the English Gitanjali's sources"
         }
        ]
       },
       {
-       "text": "Radice's translations restore concrete imagery and tonal variety that the 1912 selection smoothed toward serenity.",
+       "text": "Radice's 2011 translation of poem 35, made from the Bengali, restores verse shape and concrete phrasing that Tagore's 1912 prose version smoothed toward serenity.",
        "sourceRefs": [
         {
-         "sourceId": "radice-tagore",
-         "locator": "introduction, on Tagore's range, song, and the English sage image"
+         "sourceId": "radice-gitanjali",
+         "locator": "poem 35 in Radice's translation, alternating with Tagore's English text"
         }
        ]
       }
@@ -3712,29 +3712,29 @@
      "title": "Limits and open questions",
      "bullets": [
       {
-       "text": "Before quoting the 1912 English Gitanjali at length, verify the copyright term in your jurisdiction; brief quotation for study is the module's practice.",
+       "text": "The English Gitanjali draws on several Bengali collections, so poem 35's Naibedya sonnet source must not be generalised to its song sources, or the reverse.",
        "sourceRefs": [
         {
-         "sourceId": "primary-gitanjali",
-         "locator": "Poem 35"
+         "sourceId": "radice-gitanjali",
+         "locator": "introduction and appendix tables of source books for the English Gitanjali poems"
         }
        ]
       },
       {
-       "text": "Bankim's legacy is politically charged; literary analysis should show textual grounds, not only later uses.",
+       "text": "Bankim's Anandamath is controversial above all for its portrayal of Muslims: its Hindu santans fight Muslim rulers cast as foreign oppressors, and its 'Vande Mataram' hymn to a goddess-nation has been taken up by Hindu nationalism. Lipner argues Bankim distinguished foreign Muslim rulers from native Muslims, but that distinction has not settled Muslim readers' objections.",
        "sourceRefs": [
         {
          "sourceId": "lipner-anandamath",
-         "locator": "introduction, on Anandamath, Bankim, and imagining the nation"
+         "locator": "introduction, on the status of the Muslim in Anandamath, Vande Mataram, and imagining the nation"
         }
        ]
       },
       {
-       "text": "Bengali literature exceeds Tagore; women writers and Muslim Bengali voices require separate attention.",
+       "text": "Bengali literature exceeds Tagore: his sister Swarnakumari Devi wrote novels and edited the journal Bharati, while Muslim Bengali writer Begum Rokeya imagined women-run Ladyland in Sultana's Dream (1905). Both need reading in their own right, not as footnotes to him.",
        "sourceRefs": [
         {
          "sourceId": "das-history-indian",
-         "locator": "volumes 8-9, chapters on Bengali literature and Tagore in multilingual India"
+         "locator": "volumes 8-9, chapters on Bengali literature, including women writers and Muslim Bengali authors"
         }
        ]
       }
@@ -3744,11 +3744,11 @@
    "diagram": {
     "kind": "compare",
     "title": "Bengali poem, English self-translation",
-    "caption": "What changes when song becomes prose poem?",
+    "caption": "What changes when Bengali verse becomes an English prose poem?",
     "items": [
      {
       "label": "Form",
-      "detail": "Metred, rhymed song becomes rhythmic English prose"
+      "detail": "Sonnet and song forms become rhythmic English prose"
      },
      {
       "label": "Selection",
@@ -3770,6 +3770,13 @@
      "title": "Rabindranath Tagore: Selected Poems",
      "author": "William Radice, trans.",
      "publisher": "Penguin",
+     "kind": "primary-text"
+    },
+    {
+     "id": "radice-gitanjali",
+     "title": "Gitanjali: Song Offerings, a new translation by William Radice",
+     "author": "Rabindranath Tagore; William Radice, trans.",
+     "publisher": "Penguin, 2011",
      "kind": "primary-text"
     },
     {
@@ -3812,7 +3819,7 @@
     {
      "id": "SA8-C1",
      "front": "What is the English Gitanjali, exactly?",
-     "back": "Tagore's 1912 self-translation reshaping Bengali poems and songs as English prose.",
+     "back": "Tagore's 1912 self-translation reshaping Bengali poems and songs, from several collections, as English prose.",
      "sourceRefs": [
       {
        "sourceId": "primary-gitanjali",
@@ -3823,18 +3830,18 @@
     {
      "id": "SA8-C2",
      "front": "What did Bankim contribute before Tagore?",
-     "back": "Historical novels joining romance to imagining nation and public debate.",
+     "back": "Historical novels joining romance to imagining nation and public debate; Anandamath's portrayal of Muslims remains controversial.",
      "sourceRefs": [
       {
        "sourceId": "lipner-anandamath",
-       "locator": "introduction, on Anandamath, Bankim, and imagining the nation"
+       "locator": "introduction, on the status of the Muslim in Anandamath, Vande Mataram, and imagining the nation"
       }
      ]
     },
     {
      "id": "SA8-C3",
      "front": "What is lost in self-translation here?",
-     "back": "Rhyme, metre, song refrain, local reference, and much tonal range.",
+     "back": "Rhyme, metre, sonnet or song form, local reference, and much tonal range.",
      "sourceRefs": [
       {
        "sourceId": "radice-tagore",
@@ -3867,11 +3874,15 @@
     {
      "id": "SA8-C6",
      "front": "What anchors the Tagore comparison?",
-     "back": "Gitanjali poem 35 in Tagore's English version, read against Radice's translation from Bengali.",
+     "back": "English Gitanjali poem 35, from the Bengali sonnet Naibedya no. 72, read against Radice's 2011 translation of the same poem.",
      "sourceRefs": [
       {
        "sourceId": "primary-gitanjali",
-       "locator": "Poem 35"
+       "locator": "Poem 35 (1912 English version)"
+      },
+      {
+       "sourceId": "radice-gitanjali",
+       "locator": "poem 35 in Radice's translation (Penguin, 2011)"
       }
      ]
     }
@@ -3882,7 +3893,7 @@
      "question": "Tagore's English Gitanjali is best described as:",
      "options": [
       "A collection of essays on rural education",
-      "Self-translation reshaping songs as prose poems",
+      "Self-translation reshaping Bengali verse as prose",
       "A literal word-for-word translation from the Bengali",
       "A novel written first in English prose"
      ],
@@ -3951,11 +3962,11 @@
     },
     {
      "id": "SA8-Q5",
-     "question": "Song form in Bengali carries what English prose drops?",
+     "question": "Bengali song and sonnet forms carry what English prose drops?",
      "options": [
       "The Bengali place names in every poem",
       "The poet's name and date of birth",
-      "References to nature, season, and weather",
+      "A narrative plot connecting poem to poem",
       "Refrain, metre, and musical association"
      ],
      "correct": 3,
@@ -3974,7 +3985,7 @@
       "Within a multilingual Indian literary history",
       "Outside Indian literature altogether",
       "As a writer without predecessors",
-      "Within European modernist movements chiefly and mainly"
+      "Within European modernist movements alone"
      ],
      "correct": 0,
      "explanation": "Context resists the single-genius story.",
@@ -3989,7 +4000,7 @@
    "practice": {
     "id": "SA8-P1",
     "title": "Two Tagores",
-    "prompt": "Analyse Gitanjali poem 35 in Tagore's 1912 English version, then use William Radice's introduction to his Selected Poems to explain what Tagore's self-translation changed. What does the English version make the poem do?",
+    "prompt": "Analyse Gitanjali poem 35 in Tagore's 1912 English version against William Radice's translation of the same poem in Gitanjali: Song Offerings (Penguin, 2011), noting its Bengali source is the sonnet Naibedya no. 72. What does Tagore's self-translation make the poem do, and at what cost?",
     "answerSections": [
      {
       "id": "claim",
@@ -4028,9 +4039,9 @@
      }
     ],
     "modelAnswer": {
-     "claim": "Tagore's 1912 English Gitanjali 35 universalises toward serene public devotion, while Radice's account of the Bengali poems restores concrete image, tone, and song-like particularity that self-translation thinned.",
-     "evidence": "Gitanjali 35 builds a free country through prose negations — fear, walls, habit — in Tagore's self-translation; Radice's introduction argues for a fuller, more concrete and varied Tagore than the English sage image, with Tagore named as self-translator and Radice as translator of the Bengali selection.",
-     "counter": "A rival reading calls the English version simply the poem in English, which Radice's account resists; formal differences between song and prose poem show rewriting for a new audience."
+     "claim": "Tagore's 1912 English Gitanjali 35 universalises a Bengali sonnet toward serene public devotion, while Radice's 2011 translation restores verse shape and particularity that self-translation thinned.",
+     "evidence": "Gitanjali 35 builds a free country through prose negations — fear, walls, habit — in Tagore's self-translation of Naibedya no. 72; Radice's introduction distinguishes the Naibedya sonnets from the English book's song sources, and his poem 35 re-versifies what Tagore rendered as a single prose movement, with Tagore named as self-translator and Radice as translator from Bengali.",
+     "counter": "A stronger rival grants the English version real gains: its prose cadence made a new, portable prayer that won Tagore a world readership, and self-translation is authorship, not betrayal. The reply concedes the gain while keeping the cost in view — the fourteen-line sonnet's compression and the wider Bengali range were narrowed to produce that portability, so gain and loss must be argued together."
     },
     "sourceRefs": [
      {
@@ -4038,8 +4049,8 @@
       "locator": "Poem 35 (1912 English version)"
      },
      {
-      "sourceId": "radice-tagore",
-      "locator": "introduction, on Tagore's range, song, and the English sage image"
+      "sourceId": "radice-gitanjali",
+      "locator": "poem 35 in Radice's translation, with introduction on the Naibedya sonnets"
      }
     ]
    }
@@ -4483,7 +4494,7 @@
      "id": "SA9-Q5",
      "question": "Jalal reads Manto as refusing:",
      "options": [
-      "Communal consolation after Partition",
+      "Communal consolation after Partition's violence",
       "Short story form in favour of epic",
       "Urdu language for his later work",
       "Reference to Lahore or Bombay in stories"
@@ -4941,7 +4952,7 @@
      "id": "SA10-Q3",
      "question": "Valmiki's school episodes show education as:",
      "options": [
-      "Pure escape from caste, without cost",
+      "Pure escape from caste, achieved without personal cost",
       "Available on equal terms to village children",
       "Irrelevant to Dalit emancipation",
       "Both promise and site of caste violence"
@@ -5450,8 +5461,8 @@
      "question": "Sri Lanka's Sinhala Only Act of 1956:",
      "options": [
       "Marginalised Tamil speakers in public life",
-      "Applied to private schools in Colombo",
-      "Made Tamil the sole state language",
+      "Applied only to private schools in Colombo city",
+      "Made Tamil the sole state language of Ceylon",
       "Removed language tests from state jobs and schools"
      ],
      "correct": 0,

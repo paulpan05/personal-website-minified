@@ -348,7 +348,7 @@
           "options": [
             "Which nation and teller shared it, and who recorded and translated it?",
             "Which European genre — epic, romance, or folktale — does it resemble above all?",
-            "Which modern novel retells the same plot most faithfully today?",
+            "Which modern novel retells the same plot most faithfully for today's classroom readers?",
             "Which archetype of flood or trickster does it repeat most closely?"
           ],
           "correct": 0,
@@ -382,7 +382,7 @@
           "id": "IN1-Q3",
           "question": "UNDRIP article 31 chiefly concerns which right?",
           "options": [
-            "Rights to replace Indigenous languages with national tongues in schools",
+            "Rights to replace Indigenous languages with national tongues in state schools and courts",
             "Rights to publish restricted ceremonial material without custodian approval or consent",
             "Rights to maintain, control, and protect cultural heritage and traditional knowledge",
             "Rights to travel and trade across borders under state law alone"
@@ -437,7 +437,7 @@
           "question": "Smith's decolonising method chiefly changes research by doing what?",
           "options": [
             "Requiring readers to master several Indigenous languages before beginning study",
-            "Making Indigenous priorities, accountability, and self-determination the test",
+            "Indigenous priorities, accountability, self-determination",
             "Treating oral texts as less reliable than printed documents in general",
             "Discouraging comparison between different literary traditions in research"
           ],
@@ -1386,7 +1386,7 @@
           "id": "IN3-Q3",
           "question": "A khipu records information principally through what?",
           "options": [
-            "Carved stone stelae erected beside high mountain roads",
+            "Carved stone stelae erected beside high mountain roads and irrigation channels",
             "Knotted cords distinguished by position, knot type, and colour",
             "Woven alphabetic letters copied from Spanish primers by Andean scribes",
             "Painted glyphs arranged in columns on bark paper codices"
@@ -1425,7 +1425,7 @@
             "Removing Quechua words so Spanish narration flows more smoothly for readers",
             "Translating the novel himself into alphabetic Quechua instead",
             "Replacing Quechua song with rhymed English verse in the narration",
-            "Letting Quechua song, naming, and rhythm press against Spanish prose"
+            "Quechua song and rhythm pressing on Spanish prose"
           ],
           "correct": 3,
           "explanation": "Quechua rhythm and song reshape the Spanish narration.",
@@ -1880,10 +1880,10 @@
           "id": "IN4-Q2",
           "question": "Apess turns English autobiography chiefly toward which end?",
           "options": [
-            "Proving Pequot people had vanished from New England by then",
+            "Proving Pequot people had vanished from New England by the early nineteenth century",
             "Recording Ho-Chunk trickster episodes for anthropologists abroad",
             "Accusing settler Christians by their own professed standards",
-            "Teaching Dakota children English in federal boarding schools"
+            "Teaching Dakota children in boarding schools"
           ],
           "correct": 2,
           "explanation": "Apess uses Christian and autobiographical conventions as protest.",
@@ -1934,7 +1934,7 @@
           "id": "IN4-Q5",
           "question": "Mourning Dove’s Cogewea complicates authorship because of what?",
           "options": [
-            "Heavy editing by Lucullus Virgil McWhorter shaped the published novel",
+            "Heavy editing by McWhorter",
             "It was written by Paul Radin with little input from Mourning Dove herself",
             "It survives in a heavily cut magazine serial version",
             "It was first published under a pseudonym in a newspaper"
@@ -2033,7 +2033,7 @@
       "code": "IN5",
       "slug": "contemporary-native-american-novel-poetry",
       "title": "Contemporary Native American Novel and Poetry",
-      "question": "How do the Native American Renaissance and its successors reclaim narrative form — cyclical time, communal voice, land as relation — in the novel and poem?",
+      "question": "How do Momaday, Silko, Erdrich, Harjo and Orange each reshape novel and poem form from distinct tribal relations and places, without forming one shared Native style?",
       "prereqs": [
         "IN4",
         "LF3"
@@ -2041,19 +2041,19 @@
       "hours": 9,
       "accelerated": true,
       "entry": {
-        "invitation": "After 1968, Native novelists and poets rebuilt the novel and poem around tribal story, land, and communal voice.",
-        "whyItMatters": "These writers are not adding local colour to European forms. They are arguing, in structure itself, that healing, kinship, and land relations organise a story better than a lone hero's progress.",
-        "shortAnswer": "The Native American Renaissance names a flowering of Native writing from the late 1960s, often dated from N. Scott Momaday's House Made of Dawn, by a Kiowa author, winning the Pulitzer Prize in 1969. Leslie Marmon Silko, a Laguna Pueblo writer, interleaves prose and poem in Ceremony so that Tayo's healing follows Laguna story patterns rather than a straight recovery plot. Louise Erdrich, a Turtle Mountain Ojibwe writer, builds Love Medicine from interlocking family voices across generations. Joy Harjo, a Mvskoke poet, joins personal, tribal, and national memory in lyric address. Tommy Orange, a Cheyenne and Arapaho writer, sets There There among urban Native lives in Oakland, refusing any rule that Native literature belongs only to rural reservations. Form carries sovereignty: cyclical time, communal narration, and land as relation.",
+        "invitation": "After 1968, Native novelists and poets rebuilt the novel and poem around tribal story, land and community — each from a specific nation, place and history, not from a single template.",
+        "whyItMatters": "These writers are not adding local colour to European forms. In Silko, healing and land relations organise Ceremony; in Erdrich, kinship memory organises Love Medicine; Harjo's lyric address and Orange's urban gathering work differently again. Form itself carries the argument, but differently in each case.",
+        "shortAnswer": "The Native American Renaissance names a flowering of Native writing from the late 1960s, often dated from N. Scott Momaday's House Made of Dawn, by a Kiowa author, winning the Pulitzer Prize in 1969. Leslie Marmon Silko, a Laguna Pueblo writer, interleaves prose and poem in Ceremony so that Tayo's healing follows Laguna story patterns rather than a straight recovery plot. Louise Erdrich, a Turtle Mountain Ojibwe writer, builds Love Medicine from interlocking family voices across generations. Joy Harjo, a Mvskoke poet, joins personal, tribal, and national memory in lyric address. Tommy Orange, a Cheyenne and Arapaho writer, sets There There (2018) among urban Native lives in Oakland, refusing any rule that Native literature belongs only to rural reservations. Their forms differ as much as their affiliations: no single cluster of devices — cyclical time, communal narration, land as relation — describes all five writers, and each device belongs first to a particular text and nation.",
         "canSay": [
           "Momaday's House Made of Dawn anchors the Renaissance dating.",
           "Silko's Ceremony interleaves poem and prose as healing structure.",
-          "Erdrich, Harjo, and Orange extend communal and urban Native forms."
+          "Erdrich's kin voices, Harjo's lyric address and Orange's urban gathering are distinct formal choices, not one school."
         ],
         "shouldNotClaim": [
           "That Native writers after 1968 form one school with one politics or style.",
           "That urban Native writing is less Indigenous than reservation writing."
         ],
-        "sixtySeconds": "Momaday, Silko, Erdrich, Harjo, and Orange each rebuild form around tribal relations. Ceremony heals through story pattern, Love Medicine through interlocking kin voices, and There There through urban Native gathering. Land and community organise these books, not a lone hero alone."
+        "sixtySeconds": "Momaday, Silko, Erdrich, Harjo and Orange each rebuild form from distinct tribal relations: Ceremony heals through Laguna story pattern, Love Medicine through interlocking Ojibwe kin voices, Harjo through Mvskoke lyric address, and There There through urban Native gathering in Oakland. The devices are text- and nation-specific, not a shared pan-Indigenous template."
       },
       "primary": {
         "work": "N. Scott Momaday, House Made of Dawn; Leslie Marmon Silko, Ceremony; Louise Erdrich, Love Medicine; Joy Harjo, An American Sunrise and selected poems; Tommy Orange, There There",
@@ -2074,19 +2074,27 @@
                 {
                   "sourceId": "momaday-harjo",
                   "locator": "House Made of Dawn (1968); Pulitzer Prize, 1969"
-                },
-                {
-                  "sourceId": "weaver-nationalism",
-                  "locator": "Introduction, on American Indian literary nationalism"
                 }
               ]
             },
             {
-              "text": "Silko writes from Laguna Pueblo, Erdrich from Turtle Mountain Ojibwe kinship, Harjo as Mvskoke, and Orange as Cheyenne and Arapaho in an urban setting.",
+              "text": "Silko is Laguna Pueblo, Erdrich is Turtle Mountain Ojibwe, Harjo is Mvskoke, and Orange is Cheyenne and Arapaho, setting There There (2018) among urban Native lives in Oakland.",
               "sourceRefs": [
                 {
-                  "sourceId": "weaver-nationalism",
-                  "locator": "Introduction, on American Indian literary nationalism"
+                  "sourceId": "silko-ceremony",
+                  "locator": "Ceremony (Penguin edition), author identification"
+                },
+                {
+                  "sourceId": "erdrich-love-medicine",
+                  "locator": "Love Medicine (Harper Perennial, revised edition), author identification"
+                },
+                {
+                  "sourceId": "momaday-harjo",
+                  "locator": "Harjo, An American Sunrise (2019), author identification"
+                },
+                {
+                  "sourceId": "orange-there-there",
+                  "locator": "There There (2018), Prologue and powwow chapters; author identification in the Knopf edition"
                 }
               ]
             },
@@ -2139,7 +2147,7 @@
           "title": "Form and structure",
           "bullets": [
             {
-              "text": "Cyclical return replaces linear progress: episodes recur with changed meaning as relations are repaired.",
+              "text": "In Ceremony, cyclical return replaces linear progress: episodes recur with changed meaning as Tayo's relations at Laguna are repaired.",
               "sourceRefs": [
                 {
                   "sourceId": "silko-ceremony",
@@ -2148,20 +2156,28 @@
               ]
             },
             {
-              "text": "Communal and interlocking voices distribute authority across family and community instead of one narrator-hero.",
+              "text": "In Love Medicine, interlocking kin voices distribute authority across family and community; Orange's many urban narrators in There There do related work by a different route, converging on a powwow rather than retelling one family's past.",
               "sourceRefs": [
                 {
                   "sourceId": "erdrich-love-medicine",
                   "locator": "Love Medicine, “The World’s Greatest Fishermen” and “Saint Marie”"
+                },
+                {
+                  "sourceId": "orange-there-there",
+                  "locator": "There There, Prologue and powwow chapters"
                 }
               ]
             },
             {
-              "text": "Land appears as relation and participant — drought, place, and return shape plot — not as scenery behind human action.",
+              "text": "Land as relation is specific, not a shared slogan: drought, place and return shape Ceremony at Laguna, while Oakland itself — streets, stadium, gathering — shapes There There.",
               "sourceRefs": [
                 {
-                  "sourceId": "weaver-nationalism",
-                  "locator": "Introduction, on American Indian literary nationalism"
+                  "sourceId": "silko-ceremony",
+                  "locator": "Ceremony, opening poem and prose sections"
+                },
+                {
+                  "sourceId": "orange-there-there",
+                  "locator": "There There, Prologue and powwow chapters"
                 }
               ]
             }
@@ -2176,7 +2192,7 @@
               "sourceRefs": [
                 {
                   "sourceId": "weaver-nationalism",
-                  "locator": "Introduction, on American Indian literary nationalism"
+                  "locator": "Introduction, on the 'Native American Renaissance' label and the Native writing that preceded it"
                 }
               ]
             },
@@ -2185,7 +2201,7 @@
               "sourceRefs": [
                 {
                   "sourceId": "weaver-nationalism",
-                  "locator": "Introduction, on American Indian literary nationalism"
+                  "locator": "Introduction and the three chapters: Weaver, 'Splitting the Earth'; Womack, 'The Integrity of American Indian Claims'; Warrior, 'Native Critics in the World'"
                 }
               ]
             },
@@ -2209,7 +2225,7 @@
               "sourceRefs": [
                 {
                   "sourceId": "weaver-nationalism",
-                  "locator": "Introduction, on American Indian literary nationalism"
+                  "locator": "Introduction, on Native print and writing before the post-1968 'Renaissance' dating"
                 }
               ]
             },
@@ -2223,8 +2239,12 @@
               ]
             },
             {
-              "text": "Ceremonial knowledge in Silko's novel is presented as published literature; readers should not treat fiction as a manual for closed practice.",
+              "text": "Ceremonial knowledge in Silko's novel is contested, not simply available: Paula Gunn Allen, herself Laguna, argued in 'Special Problems in Teaching Leslie Marmon Silko's Ceremony' (1990) that Silko divulges Laguna clan and ceremonial stories that belong within the tribe, and that teaching the novel to outsiders risks treating entrusted knowledge as classroom material. Readers should therefore not treat the fiction as a manual for closed practice, and should meet Allen's objection as a Laguna critic's, not as a generic caution.",
               "sourceRefs": [
+                {
+                  "sourceId": "allen-special-problems",
+                  "locator": "'Special Problems in Teaching Leslie Marmon Silko's Ceremony' (1990), on divulging Laguna clan stories and teaching the novel to outsiders"
+                },
                 {
                   "sourceId": "silko-ceremony",
                   "locator": "Ceremony, opening poem and prose sections"
@@ -2303,6 +2323,13 @@
           "author": "Tommy Orange",
           "publisher": "Alfred A. Knopf",
           "kind": "primary-text"
+        },
+        {
+          "id": "allen-special-problems",
+          "title": "Special Problems in Teaching Leslie Marmon Silko's Ceremony",
+          "author": "Paula Gunn Allen",
+          "publisher": "American Indian Quarterly (1990); reprinted in Leslie Marmon Silko's Ceremony: A Casebook (Oxford University Press, 2002)",
+          "kind": "paper"
         }
       ],
       "cards": [
@@ -2368,7 +2395,7 @@
           "sourceRefs": [
             {
               "sourceId": "weaver-nationalism",
-              "locator": "Introduction, on American Indian literary nationalism"
+              "locator": "Introduction and the chapters by Weaver, Womack and Warrior"
             }
           ]
         }
@@ -2396,10 +2423,10 @@
           "id": "IN5-Q2",
           "question": "Ceremony interleaves prose chiefly with what?",
           "options": [
-            "Newspaper reports about an Oakland urban Native gathering",
-            "Poems and stories that frame Tayo's healing pattern at Laguna",
-            "Genealogical tables copied from boarding-school records kept",
-            "Court transcripts from federal termination hearings in Washington"
+            "Letters and diary entries written by Tayo during wartime service",
+            "Poems and Laguna stories framing Tayo's healing",
+            "Genealogies of Laguna families copied from mission registers",
+            "Court records from federal hearings on termination policy"
           ],
           "correct": 1,
           "explanation": "Poem and story guide the prose healing arc.",
@@ -2417,7 +2444,7 @@
             "A single narrator’s straight progress toward private success",
             "Letters between relatives separated by wartime service abroad",
             "A detective plot solved by one outside investigator from the city",
-            "Interlocking family voices retelling shared events across generations"
+            "Interlocking family voices across generations"
           ],
           "correct": 3,
           "explanation": "Kinship voices connect the novel across generations.",
@@ -2432,7 +2459,7 @@
           "id": "IN5-Q4",
           "question": "There There is set chiefly among which community?",
           "options": [
-            "Urban Native lives gathering in Oakland, California",
+            "Urban Native lives in Oakland",
             "Urban Native families gathering in Phoenix, Arizona",
             "Kiowa families gathering in Oklahoma for a powwow",
             "Laguna Pueblo families returning from wartime service abroad"
@@ -2452,7 +2479,7 @@
           "options": [
             "Removing sovereignty questions from literary criticism by design and method",
             "Tribal, Creek-centred attention against pan-Indian generalisation",
-            "Treating Native novels as European novels with local scenery",
+            "Treating Native novels as European novels with local scenery and tribal colour added",
             "Pan-Indian readings that set tribal literary contexts aside"
           ],
           "correct": 1,
@@ -2468,24 +2495,24 @@
           "id": "IN5-Q6",
           "question": "Why qualify the term Native American Renaissance?",
           "options": [
-            "Momaday rejected tribal affiliation in his published work",
+            "Momaday rejected tribal affiliation in his published work and interviews",
             "Few Native books appeared after the late nineteen sixties ended",
             "It applies chiefly to poetry rather than to Native novels",
-            "It can imply sudden rebirth and erase earlier Native print"
+            "Implies rebirth, erases earlier print"
           ],
           "correct": 3,
           "explanation": "Earlier writers such as Apess and Zitkala-Ša precede the label.",
           "sourceRefs": [
             {
               "sourceId": "weaver-nationalism",
-              "locator": "Introduction, on American Indian literary nationalism"
+              "locator": "Introduction, on the 'Native American Renaissance' label and earlier Native writing"
             }
           ]
         }
       ],
       "practice": {
         "id": "IN5-P1",
-        "title": "Form as sovereignty",
+        "title": "Form and tribal relation",
         "prompt": "Compare narrative structure in Ceremony and Love Medicine. Argue how form itself carries tribal relation in each novel.",
         "answerSections": [
           {
@@ -2526,13 +2553,13 @@
         ],
         "modelAnswer": {
           "claim": "Silko's poem-prose interleave makes healing follow Laguna story pattern, while Erdrich's interlocking kin voices make Ojibwe family memory the connective structure; in both, form enacts relation rather than decorating plot.",
-          "evidence": "In Ceremony, the returning story of the drought and Tayo’s wartime wounding is reframed each time the interleaved poems and older Laguna stories recur; in Love Medicine, the same family events are retold by different Kashpaw and Lamartine relatives with incompatible emphases, so kinship memory, not a single chronology, connects the chapters. Neither novel is treated here as a source for closed ceremonial practice.",
+          "evidence": "In Ceremony, the returning story of the drought and Tayo’s wartime wounding is reframed each time the interleaved poems and older Laguna stories recur; in Love Medicine, the same family events are retold by different Kashpaw and Lamartine relatives with incompatible emphases, so kinship memory, not a single chronology, connects the chapters. Neither novel is treated here as a source for closed ceremonial practice — the point Paula Gunn Allen pressed against Ceremony itself in 1990, arguing that Silko divulges Laguna stories that belong within the tribe.",
           "counter": "A rival view calls these devices postmodern fragmentation; that reading notices technique but misses tribal story and kinship as their organising logic."
         },
         "sourceRefs": [
           {
             "sourceId": "weaver-nationalism",
-            "locator": "Introduction, on American Indian literary nationalism"
+            "locator": "Introduction and Womack, 'The Integrity of American Indian Claims', on nation-specific reading"
           },
           {
             "sourceId": "silko-ceremony",
@@ -2974,7 +3001,7 @@
           "options": [
             "Nunavut, Nunavik, Nunatsiavut, and Kalaallit Nunaat in Greenland",
             "Inuvialuit, Nunavut, Nunavik, and Iñupiaq Alaska",
-            "Inuvialuit, Nunavut, Nunavik, and Nunatsiavut in Canada",
+            "Inuvialuit, Nunavut, Nunavik, Nunatsiavut",
             "Siberian Yupik, Chukchi, Iñupiaq, and Yup’ik homelands"
           ],
           "correct": 2,
@@ -3447,10 +3474,10 @@
           "id": "IN7-Q2",
           "question": "Te Tiriti o Waitangi was signed in which year?",
           "options": [
-            "1860, when war in Taranaki tested the Treaty’s promises",
+            "1860, when war in Taranaki tested the Treaty's promises on land",
             "1835, when northern chiefs declared independence at Waitangi",
             "1840, promising Māori tino rangatiratanga, full authority",
-            "1987, when te reo Māori gained official language status"
+            "1987, when te reo Māori gained official language status in law"
           ],
           "correct": 2,
           "explanation": "Te Tiriti dates to 1840; 1987 marks official te reo.",
@@ -4004,7 +4031,7 @@
           "id": "IN8-Q5",
           "question": "Heiss's Dhuuluu-Yala chiefly concerns what?",
           "options": [
-            "Aboriginal control over editing and publishing Indigenous literature",
+            "Aboriginal control of editing and publishing",
             "Sally Morgan’s life writing and family history research",
             "Alexis Wright’s fiction and its Gulf Country settings",
             "Songline ownership across Aboriginal communities in desert Australia today"
@@ -4530,7 +4557,7 @@
           "id": "IN9-Q6",
           "question": "Which claim about Pacific church life is careful?",
           "options": [
-            "Church is both colonial inheritance and Pacific-owned institution",
+            "Both colonial inheritance and Pacific-owned",
             "Mission churches left Pacific languages and rank untouched",
             "Church is a colonial import with little Pacific ownership",
             "Pacific writers seldom criticise church discipline, rank, or chiefly power"
