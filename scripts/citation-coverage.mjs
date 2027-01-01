@@ -47,7 +47,10 @@ const { citationGroups } = await import(
   pathToFileURL(join(ROOT, 'src/lib/study/citation-groups.ts')).href
 )
 
-const report = citationReport(citationGroups())
+const { loadAllHistoryUnits } = await import(
+  pathToFileURL(join(ROOT, 'src/lib/history/unit-data.ts')).href
+)
+const report = citationReport(citationGroups(await loadAllHistoryUnits()))
 console.log(formatCitationReport(report))
 
 const { APOLOGETICS_UNITS } = await import(

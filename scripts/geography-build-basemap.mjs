@@ -5,8 +5,12 @@
  *   node scripts/geography-build-basemap.mjs [--from <geojson>]
  * Without --from, fetches the GeoJSON from the Natural Earth
  * vector repository. Simplifies rings (Douglas-Peucker, closed-
- * ring aware) and rounds coordinates, writing
- * src/lib/geography/basemap.json with attribution metadata.
+ * ring aware) and rounds coordinates, writing the `basemap`
+ * key of public/geography-content/map-data.json (the
+ * externalized map pool object) with attribution metadata.
+ * Regenerate the registry afterwards
+ * (node scripts/generate-geography-registry.mjs) so the
+ * content pin matches.
  * The renderer (MapFigure) projects this with the Natural Earth
  * projection; no tiles or keyed providers anywhere.
  */
@@ -109,8 +113,10 @@ const out = {
   simplification: 'Douglas-Peucker 0.05 degrees, coordinates rounded to 2dp',
   countries,
 }
-const dest = join(ROOT, 'src/lib/geography/basemap.json')
-writeFileSync(dest, JSON.stringify(out))
+const dest = join(ROOT, 'public/geography-content/map-data.json')
+const mapData = JSON.parse(readFileSync(dest, 'utf8'))
+mapData.basemap = out
+writeFileSync(dest, JSON.stringify(mapData) + '\n')
 console.log(
   `basemap: ${countries.length} countries, ${JSON.stringify(out).length} bytes -> ${dest}`,
 )
