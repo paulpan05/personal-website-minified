@@ -1,7 +1,6 @@
 'use client'
 
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
-import { LIBRARY_CARDS, LIBRARY_QUIZ } from '../../../content/study/library-assessment'
 import type { AssessmentSection } from '@/lib/study/sections'
 import type { Flashcard, QuizQuestion } from '@/lib/study/types'
 import {
@@ -37,15 +36,15 @@ interface PracticeSession {
 export default function LibraryAssessment({
   familyId,
   section = 'library',
-  allCards = LIBRARY_CARDS,
-  allQuiz = LIBRARY_QUIZ,
+  allCards,
+  allQuiz,
   scopeLabel = 'library',
   practiceScope = '',
 }: {
   familyId: string
   section?: AssessmentSection
-  allCards?: Flashcard[]
-  allQuiz?: QuizQuestion[]
+  allCards: Flashcard[]
+  allQuiz: QuizQuestion[]
   scopeLabel?: string
   /** Language/platform the practice is scoped to (state isolation). */
   practiceScope?: string

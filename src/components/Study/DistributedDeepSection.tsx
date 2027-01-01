@@ -11,20 +11,18 @@ import {
   RubricProblemPage,
   RubricPromptList,
 } from '@/components/Study/RubricPractice'
-import {
-  CARDS,
-  DISTRIBUTED_EXERCISES,
-  DISTRIBUTED_SOURCES,
-  PRACTICE,
-  QUIZ,
-  UNITS,
-} from '../../../content/study/distributed-deep/content'
 import { nextDistributedPractice } from '@/lib/study/distributed-deep/next-practice'
-import { DISTRIBUTED_RUBRICS } from '../../../content/study/distributed-deep/rubrics'
+
+import type { StudySectionContent } from '@/lib/study/types'
 
 const SECTION = 'distributed-deep' as const
 
-export default function DistributedDeepSection() {
+export default function DistributedDeepSection({
+  content,
+}: {
+  content: StudySectionContent
+}) {
+  const { units: UNITS, cards: CARDS, quiz: QUIZ, practice: PRACTICE, sourcesByKey: DISTRIBUTED_SOURCES, exercises: DISTRIBUTED_EXERCISES } = content
   return (
     <StudySection
       section={SECTION}
@@ -78,17 +76,24 @@ export default function DistributedDeepSection() {
       practiceTab={{
         id: 'practice',
         label: 'Practice',
-        render: (ctx) => <Practice ctx={ctx} />,
+        render: (ctx) => <Practice ctx={ctx} content={content} />,
       }}
       extraTabs={[
-        { id: 'reference', label: 'Reference', render: () => <Reference /> },
+        { id: 'reference', label: 'Reference', render: () => <Reference content={content} /> },
       ]}
       footerNote="Exercises and rubrics are original problems traceable to the cited papers; scenario figures are hypothetical exercise assumptions. EPaxos is taught with its OPODIS 2025 correctness caveat; no LevelDB/RocksDB paper is cited because none peer-reviewed exists."
     />
   )
 }
 
-function Practice({ ctx }: { ctx: SectionContext }) {
+function Practice({
+  ctx,
+  content,
+}: {
+  ctx: SectionContext
+  content: StudySectionContent
+}) {
+  const { units: UNITS, practice: PRACTICE, exercises: DISTRIBUTED_EXERCISES } = content
   return (
     <section className="study-section">
       <h2>
@@ -157,7 +162,14 @@ function Practice({ ctx }: { ctx: SectionContext }) {
 }
 
 /** Standalone practice page body (/distributed-deep/practice/[itemId]): dispatches by kind. */
-export function DistributedDeepProblem({ itemId }: { itemId: string }) {
+export function DistributedDeepProblem({
+  itemId,
+  content,
+}: {
+  itemId: string
+  content: StudySectionContent
+}) {
+  const { exercises: DISTRIBUTED_EXERCISES, practice: PRACTICE } = content
   if (DISTRIBUTED_EXERCISES.some((e) => e.id === itemId)) {
     return (
       <CodeProblemPage
@@ -171,7 +183,7 @@ export function DistributedDeepProblem({ itemId }: { itemId: string }) {
   }
   return (
     <RubricProblemPage
-      rubrics={DISTRIBUTED_RUBRICS}
+      rubrics={content.rubrics}
       section={SECTION}
       prompts={PRACTICE}
       promptId={itemId}
@@ -181,7 +193,8 @@ export function DistributedDeepProblem({ itemId }: { itemId: string }) {
   )
 }
 
-function Reference() {
+function Reference({ content }: { content: StudySectionContent }) {
+  const { units: UNITS, sourcesByKey: DISTRIBUTED_SOURCES } = content
   return (
     <section className="study-section study-reference">
       <h2>Reference — model &amp; assumption table</h2>

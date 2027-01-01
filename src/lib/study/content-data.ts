@@ -2,24 +2,10 @@ import { loadContentObject } from '../content-store'
 import { STUDY_CONTENT_PIN } from './content-meta'
 import type { StudySection } from './sections'
 import type {
-  ChecklistItem,
-  LeadershipReferenceEntry,
-  ExercisePublic,
-  Flashcard,
-  PracticePrompt,
-  PromptRubric,
-  QuizQuestion,
-  SourceLink,
-  StudyUnit,
+  GpuPlatformsContent,
+  LibraryContent,
+  StudySectionContent,
 } from './types'
-import type {
-  LibraryLanguage,
-  LibraryReferenceTable,
-} from './library'
-import type {
-  GpuPlatform,
-  GpuPlatformReferenceTable,
-} from './gpu/platforms'
 
 /**
  * Full Study + DSA section content, loaded server-side one
@@ -45,41 +31,9 @@ import type {
  * model answers) are public self-judging curriculum and ship
  * here, as they already did as client props.
  *
- * Never import this from a client component.
+ * Never import this from a client component (payload types live
+ * in ./types for props).
  */
-export interface StudySectionContent {
-  sectionId: StudySection
-  units: StudyUnit[]
-  cards: Flashcard[]
-  quiz: QuizQuestion[]
-  practice: PracticePrompt[]
-  rubrics: PromptRubric[]
-  exercises: ExercisePublic[]
-  sources: SourceLink[]
-  sourcesByKey: Record<string, SourceLink>
-  checklist: ChecklistItem[]
-  reference: Record<string, LeadershipReferenceEntry>
-}
-
-export interface LibraryContent {
-  sectionId: 'library'
-  tables: Record<
-    string,
-    Partial<Record<LibraryLanguage, LibraryReferenceTable>>
-  >
-  cards: Flashcard[]
-  quiz: QuizQuestion[]
-}
-
-export interface GpuPlatformsContent {
-  sectionId: 'gpu-platforms'
-  tables: Record<
-    string,
-    Partial<Record<GpuPlatform, GpuPlatformReferenceTable>>
-  >
-  cards: Flashcard[]
-  quiz: QuizQuestion[]
-}
 
 export function loadStudySection(
   section: StudySection,

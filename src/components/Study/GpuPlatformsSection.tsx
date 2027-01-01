@@ -23,18 +23,10 @@ import {
   type GpuPlatformReferenceTable,
   type GpuPlatformTableRow,
 } from '@/lib/study/gpu/platforms'
-import { GPU_PLATFORM_TABLES } from '../../../content/study/gpu/platform-tables'
-import {
-  GPU_PLATFORM_CARDS,
-  GPU_PLATFORM_QUIZ,
-} from '../../../content/study/gpu/platform-assessment'
-import { UNITS as GPU_UNITS } from '../../../content/study/gpu/content'
+import type { GpuPlatformsContent } from '@/lib/study/types'
 import LibraryAssessment from '@/components/Study/LibraryAssessment'
 import ReferenceSources from '@/components/Study/ReferenceSources'
 
-function unitTitle(unitId: string): string {
-  return GPU_UNITS.find((u) => u.id === unitId)?.title ?? unitId
-}
 
 function GuaranteeBadge({ guarantee }: { guarantee: string }) {
   return (
@@ -127,7 +119,20 @@ function ReferenceTable({ table }: { table: GpuPlatformReferenceTable }) {
  * and renders the bundled reference table plus per-family×platform
  * cards/quiz.
  */
-export default function GpuPlatformsSection() {
+export default function GpuPlatformsSection({
+  content,
+  unitTitles,
+}: {
+  content: GpuPlatformsContent
+  /** GPU unit titles for related-unit links (hub metadata). */
+  unitTitles: Record<string, string>
+}) {
+  const {
+    tables: GPU_PLATFORM_TABLES,
+    cards: GPU_PLATFORM_CARDS,
+    quiz: GPU_PLATFORM_QUIZ,
+  } = content
+  const unitTitle = (unitId: string): string => unitTitles[unitId] ?? unitId
   const router = useRouter()
   const searchParams = useSearchParams()
   const platforms = GPU_PLATFORMS

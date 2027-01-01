@@ -11,19 +11,18 @@ import {
   RubricPromptList,
 } from '@/components/Study/RubricPractice'
 import { useEstimatorFields as useFields } from '@/lib/study/use-estimator-fields'
-import {
-  CARDS,
-  PRACTICE,
-  QUIZ,
-  RELIABILITY_SOURCES,
-  UNITS,
-} from '../../../content/study/reliability/content'
 import { practiceRoute } from '@/lib/study/sections'
-import { RELIABILITY_RUBRICS } from '../../../content/study/reliability/rubrics'
+
+import type { StudySectionContent } from '@/lib/study/types'
 
 const SECTION = 'reliability' as const
 
-export default function ReliabilitySection() {
+export default function ReliabilitySection({
+  content,
+}: {
+  content: StudySectionContent
+}) {
+  const { units: UNITS, cards: CARDS, quiz: QUIZ, practice: PRACTICE, sourcesByKey: RELIABILITY_SOURCES } = content
   return (
     <StudySection
       section={SECTION}
@@ -79,17 +78,24 @@ export default function ReliabilitySection() {
       practiceTab={{
         id: 'practice',
         label: 'Practice',
-        render: (ctx) => <Practice ctx={ctx} />,
+        render: (ctx) => <Practice ctx={ctx} content={content} />,
       }}
       extraTabs={[
-        { id: 'reference', label: 'Reference', render: () => <Reference /> },
+        { id: 'reference', label: 'Reference', render: () => <Reference content={content} /> },
       ]}
       footerNote="Rubrics and model answers are original synthesis traceable to the cited sources; scenario figures are hypothetical exercise assumptions. Vendor-adjacent sources are labeled and paired; Accelerate findings are survey correlations, not causal proof."
     />
   )
 }
 
-function Practice({ ctx }: { ctx: SectionContext }) {
+function Practice({
+  ctx,
+  content,
+}: {
+  ctx: SectionContext
+  content: StudySectionContent
+}) {
+  const { units: UNITS, practice: PRACTICE } = content
   return (
     <RubricPromptList
       section={SECTION}
@@ -115,10 +121,17 @@ function Practice({ ctx }: { ctx: SectionContext }) {
 }
 
 /** Standalone per-prompt page body (/reliability/practice/[promptId]). */
-export function ReliabilityProblem({ promptId }: { promptId: string }) {
+export function ReliabilityProblem({
+  promptId,
+  content,
+}: {
+  promptId: string
+  content: StudySectionContent
+}) {
+  const { practice: PRACTICE } = content
   return (
     <RubricProblemPage
-      rubrics={RELIABILITY_RUBRICS}
+      rubrics={content.rubrics}
       section={SECTION}
       prompts={PRACTICE}
       promptId={promptId}
@@ -160,7 +173,8 @@ function FieldInputs({
   )
 }
 
-function Reference() {
+function Reference({ content }: { content: StudySectionContent }) {
+  const { units: UNITS, sourcesByKey: RELIABILITY_SOURCES } = content
   const slo = useFields('reliability-slo', [
     ['SLO target (%)', '99.9', { min: 0, max: 100, exclusiveMin: true, exclusiveMax: true }],
     ['Window (days)', '30', { min: 0, exclusiveMin: true }],

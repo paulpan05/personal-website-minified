@@ -11,13 +11,17 @@ import {
   RubricPromptList,
 } from '@/components/Study/RubricPractice'
 import { useEstimatorFields } from '@/lib/study/use-estimator-fields'
-import { CARDS, CHECKLIST, PRACTICE, QUIZ, UNITS } from '../../../content/study/system-design/content'
 import { practiceRoute } from '@/lib/study/sections'
-import { SYSTEM_DESIGN_RUBRICS } from '../../../content/study/system-design/rubrics'
+import type { StudySectionContent } from '@/lib/study/types'
 
 const SECTION = 'system-design' as const
 
-export default function SystemDesignSection() {
+export default function SystemDesignSection({
+  content,
+}: {
+  content: StudySectionContent
+}) {
+  const { units: UNITS, cards: CARDS, quiz: QUIZ, practice: PRACTICE } = content
   return (
     <StudySection
       section={SECTION}
@@ -45,14 +49,14 @@ export default function SystemDesignSection() {
       practiceTab={{
         id: 'practice',
         label: 'Practice',
-        render: (ctx) => <Practice ctx={ctx} />,
+        render: (ctx) => <Practice ctx={ctx} content={content} />,
       }}
       extraTabs={[
-        { id: 'reference', label: 'Reference', render: () => <Reference /> },
+        { id: 'reference', label: 'Reference', render: () => <Reference content={content} /> },
         {
           id: 'checklist',
           label: 'Primer checklist',
-          render: (ctx) => <Checklist ctx={ctx} />,
+          render: (ctx) => <Checklist ctx={ctx} content={content} />,
         },
       ]}
       footerNote="Which points come from the main sources versus the Primer checklist is labeled throughout. Practice rubrics and model answers are original synthesis traceable to cited sources; scale figures are hypothetical estimates unless sourced."
@@ -60,7 +64,14 @@ export default function SystemDesignSection() {
   )
 }
 
-function Checklist({ ctx }: { ctx: SectionContext }) {
+function Checklist({
+  ctx,
+  content,
+}: {
+  ctx: SectionContext
+  content: StudySectionContent
+}) {
+  const { units: UNITS, checklist: CHECKLIST } = content
   // Optimistic overrides keyed by topic; persisted value lives in
   // settings under `checklist.<topic>` ('1' = checked).
   const [overrides, setOverrides] = useState<Record<string, boolean>>({})
@@ -132,7 +143,14 @@ function Checklist({ ctx }: { ctx: SectionContext }) {
   )
 }
 
-function Practice({ ctx }: { ctx: SectionContext }) {
+function Practice({
+  ctx,
+  content,
+}: {
+  ctx: SectionContext
+  content: StudySectionContent
+}) {
+  const { practice: PRACTICE } = content
   return (
     <RubricPromptList
       section={SECTION}
@@ -157,19 +175,26 @@ function Practice({ ctx }: { ctx: SectionContext }) {
 }
 
 /** Standalone per-problem page body (/system-design/practice/[promptId]). */
-export function SystemDesignProblem({ promptId }: { promptId: string }) {
+export function SystemDesignProblem({
+  promptId,
+  content,
+}: {
+  promptId: string
+  content: StudySectionContent
+}) {
   return (
     <RubricProblemPage
-      rubrics={SYSTEM_DESIGN_RUBRICS}
+      rubrics={content.rubrics}
       section={SECTION}
-      prompts={PRACTICE}
+      prompts={content.practice}
       promptId={promptId}
       backHref="/system-design?tab=practice"
     />
   )
 }
 
-function Reference() {
+function Reference({ content }: { content: StudySectionContent }) {
+  const { units: UNITS } = content
   const estimator = useEstimatorFields('system-design-envelope', [
     ['DAU', '1000000', { min: 0, exclusiveMin: true }],
     ['Requests/user/day', '20', { min: 0, exclusiveMin: true }],

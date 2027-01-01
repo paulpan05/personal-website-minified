@@ -13,25 +13,23 @@ import {
   RubricPromptList,
 } from '@/components/Study/RubricPractice'
 import { useEstimatorFields as useFields } from '@/lib/study/use-estimator-fields'
-import {
-  CARDS,
-  GPU_EXERCISES,
-  GPU_SOURCES,
-  PRACTICE,
-  QUIZ,
-  UNITS,
-} from '../../../content/study/gpu/content'
 import { nextGpuPractice } from '@/lib/study/gpu/next-practice'
 import {
   GPU_PLATFORMS,
   GPU_PLATFORM_FAMILIES,
   GPU_PLATFORM_LABELS,
 } from '@/lib/study/gpu/platforms'
-import { GPU_RUBRICS } from '../../../content/study/gpu/rubrics'
+
+import type { StudySectionContent } from '@/lib/study/types'
 
 const SECTION = 'gpu' as const
 
-export default function GpuSection() {
+export default function GpuSection({
+  content,
+}: {
+  content: StudySectionContent
+}) {
+  const { units: UNITS, cards: CARDS, quiz: QUIZ, practice: PRACTICE, sourcesByKey: GPU_SOURCES, exercises: GPU_EXERCISES } = content
   return (
     <StudySection
       section={SECTION}
@@ -79,18 +77,25 @@ export default function GpuSection() {
       practiceTab={{
         id: 'practice',
         label: 'Practice',
-        render: (ctx) => <Practice ctx={ctx} />,
+        render: (ctx) => <Practice ctx={ctx} content={content} />,
       }}
       extraTabs={[
         { id: 'platforms', label: 'Platforms', render: () => <Platforms /> },
-        { id: 'reference', label: 'Reference', render: () => <Reference /> },
+        { id: 'reference', label: 'Reference', render: () => <Reference content={content} /> },
       ]}
       footerNote="Exercises and rubrics are original problems traceable to the cited sources; scenario figures are hypothetical exercise assumptions. Vendor names in this section are labeled examples only; per-generation specifications in the Reference appendix (NVIDIA example) are dated Dec 24, 2026 and will stale."
     />
   )
 }
 
-function Practice({ ctx }: { ctx: SectionContext }) {
+function Practice({
+  ctx,
+  content,
+}: {
+  ctx: SectionContext
+  content: StudySectionContent
+}) {
+  const { units: UNITS, practice: PRACTICE, exercises: GPU_EXERCISES } = content
   return (
     <section className="study-section">
       <h2>
@@ -149,7 +154,14 @@ function Practice({ ctx }: { ctx: SectionContext }) {
 }
 
 /** Standalone practice page body (/gpu/practice/[itemId]): dispatches by kind. */
-export function GpuProblem({ itemId }: { itemId: string }) {
+export function GpuProblem({
+  itemId,
+  content,
+}: {
+  itemId: string
+  content: StudySectionContent
+}) {
+  const { exercises: GPU_EXERCISES, practice: PRACTICE } = content
   if (GPU_EXERCISES.some((e) => e.id === itemId)) {
     return (
       <CodeProblemPage
@@ -163,7 +175,7 @@ export function GpuProblem({ itemId }: { itemId: string }) {
   }
   return (
     <RubricProblemPage
-      rubrics={GPU_RUBRICS}
+      rubrics={content.rubrics}
       section={SECTION}
       prompts={PRACTICE}
       promptId={itemId}
@@ -234,7 +246,8 @@ function Platforms() {
   )
 }
 
-function Reference() {
+function Reference({ content }: { content: StudySectionContent }) {
+  const { units: UNITS, sourcesByKey: GPU_SOURCES } = content
   const roof = useFields('gpu-roofline', [
     ['Peak TFLOPS (named precision, dense)', '989', { min: 0, exclusiveMin: true }],
     ['Device-memory bandwidth GB/s', '3350', { min: 0, exclusiveMin: true }],
