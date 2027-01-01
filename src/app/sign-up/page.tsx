@@ -7,7 +7,18 @@ import { getAuthEnv } from '@/lib/study/auth'
 import { authAppName, authSurface, safeNextPath } from '@/lib/study/auth-surface'
 import { googleCredentialsForHost } from '@/lib/study/google-credentials'
 import { assertAuthHost } from '@/lib/study/host-guard'
-import { apologeticsHomeHref, etchHomeHref, physicsHomeHref } from '@/lib/study/hosts'
+import {
+  apologeticsHomeHref,
+  biologyBaseHref,
+  etchHomeHref,
+  geographyHomeHref,
+  historyHomeHref,
+  artHomeHref,
+  faithtechHomeHref,
+  literatureHomeHref,
+  physicsHomeHref,
+  mathHomeHref,
+} from '@/lib/study/hosts'
 
 export const dynamic = 'force-dynamic'
 
@@ -47,9 +58,23 @@ export default async function Page({
           ? etchHomeHref(host)
           : surface === 'apologetics'
             ? apologeticsHomeHref(host)
-            : surface === 'physics'
-              ? physicsHomeHref(host)
-              : '/'
+            : surface === 'geography'
+              ? geographyHomeHref(host)
+              : surface === 'history'
+                ? historyHomeHref(host)
+                : surface === 'math'
+                  ? mathHomeHref(host)
+                  : surface === 'biology'
+                    ? biologyBaseHref(host)
+                    : surface === 'art'
+                      ? artHomeHref(host)
+                      : surface === 'faithtech'
+                        ? faithtechHomeHref(host)
+                        : surface === 'literature'
+                          ? literatureHomeHref(host)
+                          : surface === 'physics'
+                            ? physicsHomeHref(host)
+                            : '/'
       }
       backLabel={
         cooking
@@ -58,9 +83,23 @@ export default async function Page({
             ? 'Etch'
             : surface === 'apologetics'
               ? 'Apologetics'
-              : surface === 'physics'
-                ? 'Physics'
-                : 'Study'
+              : surface === 'geography'
+                ? 'Geography'
+                : surface === 'history'
+                  ? 'History'
+                  : surface === 'math'
+                    ? 'Math'
+                    : surface === 'biology'
+                      ? 'Biology'
+                      : surface === 'art'
+                        ? 'Art'
+                        : surface === 'faithtech'
+                          ? 'Faith Tech'
+                          : surface === 'literature'
+                            ? 'Literature'
+                            : surface === 'physics'
+                              ? 'Physics'
+                              : 'Study'
       }
       mergePrompt={!cooking}
     >
@@ -68,17 +107,42 @@ export default async function Page({
         <SignUpForm
           turnstileSiteKey={env.TURNSTILE_SITE_KEY ?? null}
           googleEnabled={
-            surface === 'apologetics'
+            surface === 'biology'
+              ? Boolean(
+                  env.BIOLOGY_GOOGLE_CLIENT_ID &&
+                    env.BIOLOGY_GOOGLE_CLIENT_SECRET,
+                )
+              : surface === 'apologetics'
               ? Boolean(
                   env.APOLOGETICS_GOOGLE_CLIENT_ID &&
                     env.APOLOGETICS_GOOGLE_CLIENT_SECRET,
                 )
-              : surface === 'physics'
+              : surface === 'geography'
                 ? Boolean(
-                    env.PHYSICS_GOOGLE_CLIENT_ID &&
-                      env.PHYSICS_GOOGLE_CLIENT_SECRET,
+                    env.GEOGRAPHY_GOOGLE_CLIENT_ID &&
+                      env.GEOGRAPHY_GOOGLE_CLIENT_SECRET,
                   )
-                : googleCredentialsForHost(host, env) !== null
+                : surface === 'history'
+                  ? Boolean(
+                      env.HISTORY_GOOGLE_CLIENT_ID &&
+                        env.HISTORY_GOOGLE_CLIENT_SECRET,
+                    )
+                  : surface === 'math'
+                    ? Boolean(
+                        env.MATH_GOOGLE_CLIENT_ID &&
+                          env.MATH_GOOGLE_CLIENT_SECRET,
+                      )
+                    : surface === 'art'
+                      ? Boolean(
+                          env.ART_GOOGLE_CLIENT_ID &&
+                            env.ART_GOOGLE_CLIENT_SECRET,
+                        )
+                      : surface === 'physics'
+                        ? Boolean(
+                            env.PHYSICS_GOOGLE_CLIENT_ID &&
+                              env.PHYSICS_GOOGLE_CLIENT_SECRET,
+                          )
+                        : googleCredentialsForHost(host, env) !== null
           }
           surface={surface}
           next={next}

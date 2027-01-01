@@ -1,8 +1,15 @@
 import { handleStateGet, handleStatePost } from '@/lib/study/state-handler'
 import {
   isApologeticsServingHost,
+  isBiologyServingHost,
+  isArtServingHost,
   isEtchServingHost,
+  isGeographyServingHost,
+  isHistoryServingHost,
+  isFaithTechServingHost,
   isPhysicsServingHost,
+  isMathServingHost,
+  isLiteratureServingHost,
   isStudyServingHost,
 } from '@/lib/study/hosts'
 
@@ -11,8 +18,9 @@ export const dynamic = 'force-dynamic'
 /**
  * Progress state serves study hosts (study sections), etch hosts
  * (big-ideas key only), apologetics hosts (apologetics key
- * only), and physics hosts (physics key only), scoped in the
- * handler; main/cooking hosts 404.
+ * only), geography hosts (geography key only), history hosts
+ * (history key only), and art hosts (art key only), scoped in
+ * the handler; main/cooking hosts 404.
  * Localhost/previews serve all, per existing convention.
  */
 function hostBlock(request: Request): Response | null {
@@ -20,6 +28,13 @@ function hostBlock(request: Request): Response | null {
   return isStudyServingHost(host) ||
     isEtchServingHost(host) ||
     isApologeticsServingHost(host) ||
+    isGeographyServingHost(host) ||
+    isHistoryServingHost(host) ||
+    isMathServingHost(host) ||
+    isBiologyServingHost(host) ||
+    isLiteratureServingHost(host) ||
+    isArtServingHost(host) ||
+    isFaithTechServingHost(host) ||
     isPhysicsServingHost(host)
     ? null
     : Response.json({ error: 'not found' }, { status: 404 })

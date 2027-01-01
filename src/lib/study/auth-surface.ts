@@ -1,7 +1,19 @@
 import { headers } from 'next/headers'
 import { surfaceForHost } from './hosts'
 
-export type AuthSurface = 'study' | 'cooking' | 'etch' | 'apologetics' | 'physics'
+export type AuthSurface =
+  | 'study'
+  | 'cooking'
+  | 'etch'
+  | 'apologetics'
+  | 'geography'
+  | 'history'
+  | 'math'
+  | 'biology'
+  | 'literature'
+  | 'art'
+  | 'faithtech'
+  | 'physics'
 
 /**
  * Which app an auth page is serving, for host-aware copy/titles.
@@ -18,6 +30,27 @@ export async function authSurface(next?: string | null): Promise<AuthSurface> {
   }
   if (next && (next === '/apologetics' || next.startsWith('/apologetics/'))) {
     return 'apologetics'
+  }
+  if (next && (next === '/geography' || next.startsWith('/geography/'))) {
+    return 'geography'
+  }
+  if (next && (next === '/history' || next.startsWith('/history/'))) {
+    return 'history'
+  }
+  if (next && (next === '/math' || next.startsWith('/math/'))) {
+    return 'math'
+  }
+  if (next && (next === '/biology' || next.startsWith('/biology/'))) {
+    return 'biology'
+  }
+  if (next && (next === '/literature' || next.startsWith('/literature/'))) {
+    return 'literature'
+  }
+  if (next && (next === '/art' || next.startsWith('/art/'))) {
+    return 'art'
+  }
+  if (next && (next === '/faithtech' || next.startsWith('/faithtech/'))) {
+    return 'faithtech'
   }
   if (next && (next === '/physics' || next.startsWith('/physics/'))) {
     return 'physics'
@@ -39,6 +72,20 @@ export async function authSurface(next?: string | null): Promise<AuthSurface> {
         'library',
         'recipes',
         'apologetics',
+        'geography',
+        'history',
+        'math',
+        'foundations',
+        'algebra-functions',
+        'calculus-1',
+        'calculus-2',
+        'linear-algebra',
+        'discrete',
+        'probability',
+        'biology',
+        'literature',
+        'art',
+        'faithtech',
         'physics',
       ].includes(
         twoSegment[1],
@@ -58,9 +105,23 @@ export function authAppName(surface: AuthSurface): string {
       ? 'Etch'
       : surface === 'apologetics'
         ? 'Apologetics'
-        : surface === 'physics'
-          ? 'Physics'
-          : 'Study Hub'
+        : surface === 'geography'
+          ? 'Geography'
+        : surface === 'history'
+          ? 'History'
+        : surface === 'math'
+          ? 'Math'
+        : surface === 'biology'
+          ? 'Biology'
+        : surface === 'literature'
+          ? 'Literature'
+        : surface === 'art'
+          ? 'Art'
+          : surface === 'faithtech'
+            ? 'Faith Tech'
+            : surface === 'physics'
+              ? 'Physics'
+              : 'Study Hub'
 }
 
 export { safeNextPath } from './next-path'

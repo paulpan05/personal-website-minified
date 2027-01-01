@@ -2,8 +2,15 @@ import type { MetadataRoute } from 'next'
 import { headers } from 'next/headers'
 import {
   isApologeticsHost,
+  isArtHost,
   isCookingHost,
   isEtchHost,
+  isGeographyHost,
+  isHistoryHost,
+  isMathHost,
+  isBiologyHost,
+  isLiteratureHost,
+  isFaithTechHost,
   isPhysicsHost,
   isStudyHost,
   isTravelHost,
@@ -26,9 +33,23 @@ export default async function manifest(): Promise<MetadataRoute.Manifest> {
         ? 'Etch'
         : isApologeticsHost(host)
           ? 'Apologetics'
-          : isPhysicsHost(host)
-            ? 'Physics'
-            : isStudyHost(host)
+            : isArtHost(host)
+              ? 'Art'
+              : isGeographyHost(host)
+                ? 'Geography'
+                : isHistoryHost(host)
+                  ? 'History'
+                  : isMathHost(host)
+                    ? 'Math'
+                    : isBiologyHost(host)
+                      ? 'Biology'
+                      : isLiteratureHost(host)
+                        ? 'Literature'
+                        : isFaithTechHost(host)
+                          ? 'Faith Tech'
+                          : isPhysicsHost(host)
+                            ? 'Physics'
+                            : isStudyHost(host)
             ? 'Study Hub'
             : isTravelHost(host)
               ? 'Travel'

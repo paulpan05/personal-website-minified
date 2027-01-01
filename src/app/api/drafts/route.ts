@@ -1,17 +1,19 @@
 import { handleDraftGet, handleDraftPost } from '@/lib/study/drafts-handler'
 import {
   isApologeticsServingHost,
+  isHistoryServingHost,
+  isFaithTechServingHost,
   isPhysicsServingHost,
+  isMathServingHost,
   isStudyServingHost,
 } from '@/lib/study/hosts'
 
 export const dynamic = 'force-dynamic'
 
 /**
- * Draft autosave serves study hosts, apologetics hosts
- * (apologetics-rubric drafts), and physics hosts
- * (physics-rubric/-code + lecture-progress drafts); other hosts
- * 404. Kind validation
+ * Draft autosave serves study, apologetics, history, math,
+ * faithtech, and physics hosts (physics-rubric/-code +
+ * lecture-progress drafts); other hosts 404. Kind validation
  * and identity scoping live in the handler.
  */
 function hostBlock(request: Request): Response | null {
@@ -19,6 +21,9 @@ function hostBlock(request: Request): Response | null {
   return (
     isStudyServingHost(host) ||
     isApologeticsServingHost(host) ||
+    isHistoryServingHost(host) ||
+    isMathServingHost(host) ||
+    isFaithTechServingHost(host) ||
     isPhysicsServingHost(host)
   )
     ? null

@@ -392,3 +392,174 @@ Workers via OpenNext. Canonical origin:
   research via cloud browser, owner logs in himself if auth
   blocks; no paid keys, no signups by Muse. Full detail:
   `docs/travel.md`.
+## Geography
+
+- Geography at geography.paulpan.net + geography.panpaul.com
+  root (hub `/`, sections `/geography/<section>`, units
+  `/geography/<section>/<unit>` on every serving host, preview
+  home `/geography` on dev/preview hosts only); every other real
+  host 404s those paths, geography hosts 404 other apps' paths.
+  Public signed-out, noindex, sign-in only for progress.
+  Progress reuses section-keyed state under key `geography`
+  (assessment section only — never in Study nav/hub/registry);
+  `/api/state` is surface-scoped. Content is section JSON synced
+  from the writers' directory by
+  `scripts/geography-sync-content.mjs` into
+  `src/lib/geography/content/` (registry index generated; a
+  one-unit fixture ships until the first clean sync; sync
+  refuses on gate errors and writes nothing). Gates:
+  `scripts/geography-gates.mjs --self-test` (schema/counts,
+  citations, readability, quiz cueing, example-geography
+  balance, map manifest/license/highlight resolution, lecture
+  fingerprint, absence of review-status disclosure / banned
+  boundary dataset / main-nav entry; mutation-proven). Maps are
+  static SVG from the committed Natural Earth 110m basemap
+  (`src/lib/geography/basemap.json`, public domain; renderer
+  implements the spec projection — Equal Earth/Natural Earth/
+  Albers/polar azimuthal/transverse Mercator, schematic specs
+  as a labelled locator inset — spec vs rendered stated per
+  figure) — no tiles/keys/paid providers; every map spec
+  states dataset, license, attribution, projection,
+  normalization, class breaks, claim; pointMarkers/
+  displayNames/altText/boundaryNote/accessibility render with
+  the figure, small states as labelled point markers plus a
+  true enlarged inset, an unresolvable highlight/pointMarker
+  fails gates + render. Boundary policy A overlay
+  (`src/lib/geography/contested.json`): de facto 110m geometry
+  presented following UN cartographic presentation — contested
+  polygons dashed+hatched (Somaliland/N. Cyprus highlight
+  follows Somalia/Cyprus), dashed schematic Kashmir/Crimea/
+  Donbas claim lines, Antarctic sectors not drawn, caption
+  states drawn-vs-not, gates fail on a dashed-claim override
+  with no registry entry. Thematic shading/flow arcs/
+  proportional symbols render only from joinable spec values;
+  data-absent specs stay locator-only with a caption stating
+  so and gate stats counting rendered vs absent by kind.
+  Lectures: manifest `src/lib/geography/lecture-manifest.json`
+  (empty until the pipeline renders from audited source; sha256
+  unit fingerprint per tier), R2 `geography/<unit>/short|deep.*`
+  via `/api/geography-lecture/...` signed token (unsigned 403).
+  Shared auth serves on geography hosts; Google SSO per-surface
+  (`GEOGRAPHY_GOOGLE_*` — client ID var empty in wrangler.jsonc,
+  secret dashboard-only; inert until the owner creates the
+  Geography Google project; never add geography URIs to another
+  surface's client). Sites Hub + footer listing domain-paired,
+  not main nav. Full detail: `docs/geography.md`.
+
+## History
+
+- History at history.paulpan.net + history.panpaul.com root
+  (home `/`, units `/history/<unit>` with cards/quiz/practice,
+  review `/history/review`; preview home `/history` on
+  dev/preview hosts only); other real hosts 404 those paths,
+  history hosts 404 other apps' paths. Public signed-out,
+  noindex, Sites Hub + footer domain-paired, not main nav.
+  Progress key `history` (assessment section only, distinct from
+  the Study attempt-history log / Language Library); `/api/state`
+  surface-scoped. Typed data in `src/lib/history/` (section
+  registry holds the planned curriculum, counts derived, per-item
+  citations, coverage-derived quiz, gates in `gates.ts` +
+  `tests/history-surface.spec.ts`). Shared auth serves on history hosts;
+  Google SSO per-surface (`HISTORY_GOOGLE_*`, inert until both
+  set, own project/consent, never another surface's URIs).
+  Lectures: R2 `history/<unit>/` short+deep, sidecar
+  metadata.json manifest-last + fingerprint gate, honest absence
+  state until a complete pair publishes.
+  Full detail: `docs/history.md`.
+
+## Math
+
+- Math at math.paulpan.net + math.panpaul.com root (hub `/`,
+  sections `/<section>`, units `/<section>/<unit>`; previews
+  `/math`, `/math/<section>`, `/math/<section>/<unit>`); other
+  hosts 404 those paths, math hosts 404 other apps' paths.
+  Public signed-out, noindex, sign-in only for progress
+  (assessment key `math`, surface-scoped `/api/state`). Content
+  is JSON in `src/lib/math/content/` merged by
+  `src/lib/math/registry.ts` (counts/plans/paths derived);
+  `$...$`/`$$...$$` TeX renders server-side via KaTeX strict
+  htmlAndMathml (unsupported command = gate failure, never raw
+  TeX); diagrams computed from data (plot/geometry/tree/table/
+  flow, unknown shape fails `tests/math.spec.ts` gates:
+  citations, quiz cueing, KaTeX strict, absence). Lectures:
+  R2 `math/<section>/<unit>/` short+deep, token scope
+  `math:<section>:<unit>`, `/api/math-lecture/...`, metadata
+  sidecars aggregated on math hosts; player only when metadata
+  exists. Shared auth serves on math hosts; Google SSO own
+  project (`MATH_GOOGLE_*`, inert until both set). Sites Hub +
+  footer domain-paired, no main-nav entry. Detail:
+  `docs/math.md`.
+
+## Biology
+
+- Biology at biology.paulpan.net + biology.panpaul.com root (hub
+  `/`, section `/<section>`, unit `/<section>/<unit>` dispatched
+  by host in the `[topic]/[lesson]` segment; previews
+  `/biology...` on dev hosts); other hosts 404 those paths,
+  biology hosts 404 other apps' paths. Public signed-out, noindex,
+  sign-in only for progress; Sites Hub + footer listing
+  domain-paired, never main nav. Content is unit JSON outside the
+  repo consumed by `scripts/generate-biology-registry.mjs` into
+  generated `src/lib/biology/data.ts` + `lecture.ts` (sample
+  fixture when zero content); counts/plans/paths derive in
+  `registry.ts`. Gates: `scripts/biology-gates.mjs` (+
+  `--self-test`). Progress key `biology`, surface-scoped
+  `/api/state`; lectures private R2 `biology/<section>/<unit>/`
+  short+deep via `/api/biology-lecture/...` signed token. Google
+  SSO own project `BIOLOGY_GOOGLE_*` inert until console setup.
+  Full detail: `docs/biology.md`.
+## Literature
+
+- Literature at literature.paulpan.net + literature.panpaul.com
+  root (home `/`, sections `/literature/<section>`, modules
+  `/literature/<section>/<slug>` with Read/Cards/Quiz/Practice/
+  Lecture tabs; preview home `/literature` on dev hosts); other
+  hosts 404 those paths, literature hosts 404 other apps' paths.
+  Public signed-out, noindex, sign-in only for progress. Separate
+  Study-form college site (224 modules, 18 sections, owner-approved
+  plan Dec 31, 2026), NOT a Study section: progress under
+  assessment key `literature`, absent from Study nav/hub; joins
+  Sites Hub listing domain-paired, not main nav. Content typed
+  JSON per section in `src/lib/literature/content/` with per-item
+  citations into each module's source list, excerpt rights budget
+  (PD/open ≤180 words, in-copyright ≤60, translator named),
+  interpretations attributed, no claim-status labels/verdict
+  stamps, no needs-review disclosure wording in any layer
+  (absence-gated in `tests/literature.spec.ts`). Short + deep
+  lectures in private R2 `literature-v1/<slug>/` via
+  `/api/literature-lecture/...`, fingerprint-gated manifest.
+  Google SSO own project (`LITERATURE_GOOGLE_*`, inert until
+  console setup; never add literature URIs to another project).
+  Full detail: `docs/literature.md`.
+## Art (visual-art college survey)
+
+- Art at art.paulpan.net + art.panpaul.com root (hub `/`,
+  sections `/art/<section>`, units `/art/<section>/<unit>`;
+  preview hub `/art` on dev/preview hosts); main, study, cooking,
+  etch, writing, and apologetics hosts 404 those paths, art hosts
+  404 other apps' paths. Public signed-out, noindex, sign-in only
+  for progress. 184 units / 13 sections, Normal + Accelerated
+  plans, four paths; entry + cited study layers, visuals,
+  cards/quiz/rubric practice, short+deep lecture beats. Content
+  packs import via `scripts/import-art-content.mjs` into generated
+  typed data (`src/lib/art/`: metadata index split from per-section
+  full units, deduped sources, rubrics); counts derived from the
+  index, never hardcoded. Progress reuses section-keyed state
+  under key `art` (assessment section only — never in Study
+  nav/hub/registry); `/api/state` is surface-scoped. Google SSO
+  per-surface (`ART_GOOGLE_*`, own Google project, inert until
+  console setup; never add art URIs to another surface's project).
+  Images are rights-record-gated (`src/lib/art/images.ts`:
+  CC0/PDM/CC BY allowlist, flag evidence, verbatim attribution,
+  alt + long description, six protocol screens; flagged screen
+  needs a recorded resolution, describe-and-link hosts nothing),
+  derivatives in private R2 `art/images/<id>/` via
+  `/api/art-image`, graceful fallback before upload; no hotlinks,
+  no stand-in imagery for in-copyright works. Lectures: manifest
+  + source fingerprint in `src/lib/art/lecture.ts` (extends to
+  image records), `/api/art-lecture` token-gated like Study;
+  no manifest entry = explicit outline slot, never a placeholder
+  player. Gates in `tests/art.spec.ts` (counts, citation XOR,
+  quiz cue, disclosure absence, image rights, alt, host guards,
+  noindex; rights + disclosure mutation-proven). Full detail:
+  `docs/art.md`.
