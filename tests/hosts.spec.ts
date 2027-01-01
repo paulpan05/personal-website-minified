@@ -279,7 +279,7 @@ test("study subdomains serve the hub natively at the root", async ({
 	}
 });
 
-test("main-site nav and footer link Etch paired to the serving domain", async ({
+test("homepage links Etch paired to the serving domain, nav/footer do not", async ({
 	request,
 }) => {
 	for (const [host, etchHref] of [
@@ -289,9 +289,9 @@ test("main-site nav and footer link Etch paired to the serving domain", async ({
 		const home = await (
 			await request.get(`${ORIGIN}/`, { headers: { host } })
 		).text();
-		// Nav + footer both carry the Etch tab, paired to this domain.
+		// Homepage surfaces section carries Etch, paired; footer/nav do not.
 		const etchLinks = home.split(`href="${etchHref}"`).length - 1;
-		expect(etchLinks, host).toBeGreaterThanOrEqual(2);
+		expect(etchLinks, host).toBeGreaterThanOrEqual(1);
 		expect(home, host).toContain(">Etch<");
 		const other =
 			etchHref === "https://etch.paulpan.net"
@@ -301,7 +301,7 @@ test("main-site nav and footer link Etch paired to the serving domain", async ({
 	}
 });
 
-test("main-site nav and footer link Writing paired to the serving domain", async ({
+test("homepage links Writing paired to the serving domain, nav/footer do not", async ({
 	request,
 }) => {
 	for (const [host, writingHref] of [
@@ -311,9 +311,9 @@ test("main-site nav and footer link Writing paired to the serving domain", async
 		const home = await (
 			await request.get(`${ORIGIN}/`, { headers: { host } })
 		).text();
-		// Nav + footer both carry the Writing tab, paired to this domain.
+		// Homepage surfaces section carries Writing, paired; footer/nav do not.
 		const writingLinks = home.split(`href="${writingHref}"`).length - 1;
-		expect(writingLinks, host).toBeGreaterThanOrEqual(2);
+		expect(writingLinks, host).toBeGreaterThanOrEqual(1);
 		expect(home, host).toContain(">Writing<");
 		const other =
 			writingHref === "https://writing.paulpan.net"
@@ -323,7 +323,7 @@ test("main-site nav and footer link Writing paired to the serving domain", async
 	}
 });
 
-test("main-site nav and footer link Apologetics paired to the serving domain", async ({
+test("homepage links Apologetics paired to the serving domain, nav/footer do not", async ({
 	request,
 }) => {
 	for (const [host, apologeticsHref] of [
@@ -333,9 +333,9 @@ test("main-site nav and footer link Apologetics paired to the serving domain", a
 		const home = await (
 			await request.get(`${ORIGIN}/`, { headers: { host } })
 		).text();
-		// Nav + footer both carry the Apologetics tab, paired to this domain.
+		// Homepage surfaces section carries Apologetics, paired; footer/nav do not.
 		const links = home.split(`href="${apologeticsHref}"`).length - 1;
-		expect(links, host).toBeGreaterThanOrEqual(2);
+		expect(links, host).toBeGreaterThanOrEqual(1);
 		expect(home, host).toContain(">Apologetics<");
 		const other =
 			apologeticsHref === "https://apologetics.paulpan.net"
@@ -1062,10 +1062,10 @@ test("sites hub lists public surfaces domain-paired, hides Travel, subdomain bac
 	}
 });
 
-test("main nav has Sites Hub only, no individual surfaces; footer keeps them", async ({
+test("main nav and footer have five links only, no individual surfaces; hub lists them", async ({
 	request,
 }) => {
-	const surfaces = ["study", "cooking", "etch", "writing", "geography", "apologetics"];
+	const surfaces = ["study","cooking","etch","writing","geography","history","math","biology","literature","art","faithtech","earth-astronomy","physics","economics","apologetics"];
 	const labels = ["Study", "Cooking", "Etch", "Writing", "Geography", "Apologetics"];
 	function navFailures(html: string, domain: string): string[] {
 		const failures: string[] = [];
@@ -1091,15 +1091,32 @@ test("main nav has Sites Hub only, no individual surfaces; footer keeps them", a
 			expect(res.status(), `${domain}${path}`).toBe(200);
 			const html = await res.text();
 			expect(navFailures(html, domain), `${domain}${path}`).toEqual([]);
-			// Footer keeps individual links for returning visitors.
+			// Footer: five main links only, no individual surfaces
+			// (owner Jan 1, 2027); surfaces live once in Sites Hub.
 			const footer =
 				html.match(/<footer class="site-footer"[\s\S]*?<\/footer>/)?.[0] ??
 				"";
+			const footerNav =
+				footer.match(/<nav class="site-links" aria-label="Footer">[\s\S]*?<\/nav>/)?.[0] ?? "";
+			const footerLinks = [...footerNav.matchAll(/href="([^"]+)"/g)].map((m) => m[1]);
+			expect(footerLinks, `${domain}${path} footer links`).toEqual([
+				"/#about", "/#experience", "/#projects", "/sites", "/#contact",
+			]);
 			for (const surface of surfaces) {
-				expect(footer, `${domain}${path} footer ${surface}`).toContain(
+				expect(footer, `${domain}${path} footer ${surface}`).not.toContain(
 					`href="https://${surface}.${domain}"`,
 				);
 			}
+			if (path === "/sites") {
+				for (const surface of surfaces) {
+					const n = html.split(`href="https://${surface}.${domain}"`).length - 1;
+					expect(n, `${domain} hub ${surface} once`).toBe(1);
+				}
+			}
+			// Known-bad mutation: re-adding a surface to footer must fail.
+			const badFooter = footerNav.replace('href="/sites"', `href="https://study.${domain}"`);
+			expect(badFooter).not.toEqual(footerNav);
+			expect([...badFooter.matchAll(/href="([^"]+)"/g)].map((m) => m[1])).not.toEqual(footerLinks);
 			// Known-bad mutation: re-adding a Study link to the main nav
 			// must fail this gate.
 			const mutated = html.replace(

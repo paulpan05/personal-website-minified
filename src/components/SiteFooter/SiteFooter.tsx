@@ -3,93 +3,25 @@ import Link from 'next/link'
 import { repoLink } from '@/data/paragraphs'
 import { ProfileIconLinks, NewEmail } from '@/data/infos'
 
-// Relative anchors stay on the served main domain; surface links
-// are host-derived (domain-paired) and mirror the Sites Hub
-// registry (src/lib/surfaces.ts) — a new surface joins the footer
-// by joining that registry and passing its paired href here. The
-// main nav carries Sites Hub only; the footer keeps the
-// individual surfaces.
-function sectionLinks(
-  studyHref: string,
-  cookingHref: string,
-  etchHref: string,
-  writingHref: string,
-  apologeticsHref: string,
-  earthAstronomyHref: string,
-  geographyHref: string,
-  historyHref: string,
-  mathHref: string,
-  biologyHref: string,
-  artHref: string,
-  faithtechHref: string,
-  literatureHref: string,
-  physicsHref: string,
-  economicsHref: string,
-) {
-  return [
-    { label: 'About', href: '/#about' },
-    { label: 'Experience', href: '/#experience' },
-    { label: 'Projects', href: '/#projects' },
-    { label: 'Sites Hub', href: '/sites' },
-    { label: 'History', href: historyHref },
-    { label: 'Study', href: studyHref },
-    { label: 'Cooking', href: cookingHref },
-    { label: 'Etch', href: etchHref },
-    { label: 'Writing', href: writingHref },
-    { label: 'Geography', href: geographyHref },
-    { label: 'Apologetics', href: apologeticsHref },
-    { label: 'Earth & Astronomy', href: earthAstronomyHref },
-    { label: 'Math', href: mathHref },
-    { label: 'Biology', href: biologyHref },
-    { label: 'Art', href: artHref },
-    { label: 'Faith Tech', href: faithtechHref },
-    { label: 'Literature', href: literatureHref },
-    { label: 'Physics', href: physicsHref },
-    { label: 'Economics & Finance', href: economicsHref },
-    { label: 'Contact', href: '/#contact' },
-  ]
-}
+// Footer carries the five main links only (owner, Jan 1, 2027):
+// individual surfaces live once in the Sites Hub (/sites, registry
+// src/lib/surfaces.ts), not duplicated in footer or main nav.
+const SECTION_LINKS = [
+  { label: 'About', href: '/#about' },
+  { label: 'Experience', href: '/#experience' },
+  { label: 'Projects', href: '/#projects' },
+  { label: 'Sites Hub', href: '/sites' },
+  { label: 'Contact', href: '/#contact' },
+]
 
-export default function SiteFooter({
-  studyHref,
-  cookingHref,
-  etchHref,
-  writingHref,
-  apologeticsHref,
-  earthAstronomyHref,
-  geographyHref,
-  historyHref,
-  mathHref,
-  biologyHref,
-  artHref,
-  faithtechHref,
-  literatureHref,
-  physicsHref,
-  economicsHref,
-}: {
-  studyHref: string
-  cookingHref: string
-  etchHref: string
-  writingHref: string
-  apologeticsHref: string
-  earthAstronomyHref: string
-  geographyHref: string
-  historyHref: string
-  mathHref: string
-  biologyHref: string
-  artHref: string
-  faithtechHref: string
-  literatureHref: string
-  physicsHref: string
-  economicsHref: string
-}) {
+export default function SiteFooter() {
   return (
     <footer className="site-footer">
       <Link href="/" className="site-wordmark" aria-label="Home">
         ~/paulpan
       </Link>
       <nav className="site-links" aria-label="Footer">
-        {sectionLinks(studyHref, cookingHref, etchHref, writingHref, apologeticsHref, earthAstronomyHref, geographyHref, historyHref, mathHref, biologyHref, artHref, faithtechHref, literatureHref, physicsHref, economicsHref).map((link) => (
+        {SECTION_LINKS.map((link) => (
           <Link key={link.href} href={link.href}>
             {link.label}
           </Link>

@@ -243,7 +243,7 @@ test("host matrix: economics hosts serve hub/sections, cross-host 404", async ({
 	}
 });
 
-test("hub/footer pairing: main hosts link economics on their own domain", async ({
+test("hub pairing: main hosts link economics on their own domain, footer does not", async ({
 	request,
 }) => {
 	for (const [host, href] of [
@@ -253,8 +253,8 @@ test("hub/footer pairing: main hosts link economics on their own domain", async 
 		const home = await (
 			await request.get(`${ORIGIN}/`, { headers: { host } })
 		).text();
-		// Homepage surfaces section + footer, domain-paired.
-		expect(home.split(`href="${href}"`).length - 1, host).toBeGreaterThanOrEqual(2);
+		// Homepage surfaces section, domain-paired; footer excluded.
+		expect(home.split(`href="${href}"`).length - 1, host).toBeGreaterThanOrEqual(1);
 		const other =
 			href === "https://economics.paulpan.net"
 				? "https://economics.panpaul.com"

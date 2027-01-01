@@ -60,7 +60,7 @@ surface's project. Email/password works meanwhile.
 
 ## Launch
 
-Sites Hub listing + footer via the surface registry
+Sites Hub listing via the surface registry
 (`src/lib/surfaces.ts`), domain-paired; not main nav. Custom domains
 added via Cloudflare API after deploy. Homepage/sitemap checked:
 literature hosts serve an empty sitemap and allow+noindex robots

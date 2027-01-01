@@ -1,7 +1,7 @@
 import { mainSiteForHost } from "@/lib/study/hosts";
 
 /**
- * Single registry of public surfaces, in nav/footer/hub order.
+ * Single registry of public surfaces, in Sites Hub order.
  * Travel is owner-only and deliberately absent (hidden by design).
  * Hrefs are derived from the serving host so paulpan.net links to
  * *.paulpan.net and panpaul.com to *.panpaul.com.

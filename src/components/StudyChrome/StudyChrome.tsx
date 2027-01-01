@@ -802,10 +802,6 @@ function ApologeticsFooter({
       <nav className="site-links" aria-label="Apologetics footer">
         <Link href={homeHref}>Tracks</Link>
         <Link href="/privacy">Privacy</Link>
-        <a href={mainSite.studyHref}>Study</a>
-        <a href={mainSite.etchHref}>Etch</a>
-        <a href={mainSite.cookingHref}>Cooking</a>
-        <a href={mainSite.physicsHref}>Physics</a>
         <a href={parentSite.href}>
           {parentSite.hubLabel} <span aria-hidden="true">↗</span>
         </a>
@@ -917,9 +913,6 @@ function GeographyFooter({
       <nav className="site-links" aria-label="Geography footer">
         <Link href={homeHref}>Hub</Link>
         <Link href="/privacy">Privacy</Link>
-        <a href={mainSite.studyHref}>Study</a>
-        <a href={mainSite.apologeticsHref}>Apologetics</a>
-        <a href={mainSite.etchHref}>Etch</a>
         <a href={parentSite.href}>
           {parentSite.hubLabel} <span aria-hidden="true">↗</span>
         </a>
@@ -1012,8 +1005,6 @@ function HistoryFooter({
       <nav className="site-links" aria-label="History footer">
         <Link href={homeHref}>Sections</Link>
         <Link href="/privacy">Privacy</Link>
-        <a href={mainSite.studyHref}>Study</a>
-        <a href={mainSite.apologeticsHref}>Apologetics</a>
         <a href={parentSite.href}>
           {parentSite.hubLabel} <span aria-hidden="true">↗</span>
         </a>
@@ -1111,9 +1102,6 @@ function ArtFooter({
       <nav className="site-links" aria-label="Art footer">
         <Link href={homeHref}>Sections</Link>
         <Link href="/privacy">Privacy</Link>
-        <a href={mainSite.studyHref}>Study</a>
-        <a href={mainSite.etchHref}>Etch</a>
-        <a href={mainSite.cookingHref}>Cooking</a>
         <a href={parentSite.href}>
           {parentSite.hubLabel} <span aria-hidden="true">↗</span>
         </a>
@@ -1227,9 +1215,6 @@ function MathFooter({
       <nav className="site-links" aria-label="Math footer">
         <Link href={homeHref}>Sections</Link>
         <Link href="/privacy">Privacy</Link>
-        <a href={mainSite.studyHref}>Study</a>
-        <a href={mainSite.apologeticsHref}>Apologetics</a>
-        <a href={mainSite.etchHref}>Etch</a>
         <a href={parentSite.href}>
           {parentSite.hubLabel} <span aria-hidden="true">↗</span>
         </a>
@@ -1330,10 +1315,6 @@ function EconomicsFooter({
       <nav className="site-links" aria-label="Economics & Finance footer">
         <Link href={homeHref}>Sections</Link>
         <Link href="/privacy">Privacy</Link>
-        <a href={mainSite.studyHref}>Study</a>
-        <a href={mainSite.apologeticsHref}>Apologetics</a>
-        <a href={mainSite.etchHref}>Etch</a>
-        <a href={mainSite.cookingHref}>Cooking</a>
         <a href={parentSite.href}>
           {parentSite.hubLabel} <span aria-hidden="true">↗</span>
         </a>
@@ -1427,8 +1408,6 @@ function LiteratureFooter({
       <nav className="site-links" aria-label="Literature footer">
         <Link href={homeHref}>Sections</Link>
         <Link href="/privacy">Privacy</Link>
-        <a href={mainSite.studyHref}>Study</a>
-        <a href={mainSite.apologeticsHref}>Apologetics</a>
         <a href={parentSite.href}>
           {parentSite.hubLabel} <span aria-hidden="true">↗</span>
         </a>
@@ -1447,8 +1426,6 @@ function FaithTechFooter({ parentSite, homeHref, mainSite }: { parentSite: Paren
         <Link href="/faithtech/glossary">Glossary</Link>
         <Link href="/faithtech/sources">Sources</Link>
         <Link href="/privacy">Privacy</Link>
-        <a href={mainSite.apologeticsHref}>Apologetics</a>
-        <a href={mainSite.studyHref}>Study</a>
         <a href={parentSite.href}>{parentSite.hubLabel} <span aria-hidden="true">↗</span></a>
       </nav>
     </footer>
@@ -1646,9 +1623,6 @@ function PhysicsFooter({
         <Link href="/physics/constants">Constants</Link>
         <Link href="/physics/sources">Sources</Link>
         <Link href="/privacy">Privacy</Link>
-        <a href={mainSite.studyHref}>Study</a>
-        <a href={mainSite.etchHref}>Etch</a>
-        <a href={mainSite.apologeticsHref}>Apologetics</a>
         <a href={parentSite.href}>
           {parentSite.hubLabel} <span aria-hidden="true">↗</span>
         </a>
@@ -1812,8 +1786,6 @@ function BiologyFooter({
       <nav className="site-links" aria-label="Biology footer">
         <Link href={homeHref}>Sections</Link>
         <Link href="/privacy">Privacy</Link>
-        <a href={mainSite.studyHref}>Study</a>
-        <a href={mainSite.apologeticsHref}>Apologetics</a>
         <a href={parentSite.href}>
           {parentSite.hubLabel} <span aria-hidden="true">↗</span>
         </a>
@@ -2131,23 +2103,7 @@ export default function SiteChrome({
       ) : study ? (
         <StudyFooter parentSite={parentSite} />
       ) : (
-        <SiteFooter
-          studyHref={mainSite.studyHref}
-          cookingHref={mainSite.cookingHref}
-          etchHref={mainSite.etchHref}
-          writingHref={mainSite.writingHref}
-          apologeticsHref={mainSite.apologeticsHref}
-          earthAstronomyHref={mainSite.earthAstronomyHref}
-          geographyHref={mainSite.geographyHref}
-          historyHref={mainSite.historyHref}
-          mathHref={mainSite.mathHref}
-          biologyHref={mainSite.biologyHref}
-          artHref={mainSite.artHref}
-          faithtechHref={mainSite.faithtechHref}
-          literatureHref={mainSite.literatureHref}
-          physicsHref={mainSite.physicsHref}
-          economicsHref={mainSite.economicsHref}
-        />
+        <SiteFooter />
       )}
     </>
   )

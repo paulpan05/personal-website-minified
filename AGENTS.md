@@ -79,9 +79,9 @@ Workers via OpenNext. Canonical origin:
   from the registry/content at render — never hardcode a set number
   or grid size; new sections must flow in without copy edits.
 - New surface/subdomain launch checklist: it joins the Sites Hub
-  listing (`/sites`, registry `src/lib/surfaces.ts`) and footer
-  (`SiteFooter`) at launch — not the main nav, whose single surface
-  tab is Sites Hub (owner, Dec 30, 2026) — paired to
+  listing (`/sites`, registry `src/lib/surfaces.ts`) at launch —
+  not the main nav or footer, whose single surface tab is Sites Hub
+  (owner, Dec 30, 2026; footer five links only, Jan 1, 2027) — paired to
   the serving domain (`paulpan.net` -> `<surface>.paulpan.net`,
   `panpaul.com` -> `<surface>.panpaul.com`, via `mainSiteForHost`
   in `src/lib/study/hosts.ts`), and other section listings
@@ -324,7 +324,7 @@ Workers via OpenNext. Canonical origin:
   other hosts 404 those paths, physics hosts 404 other apps'
   paths. Public signed-out, noindex, sign-in only for progress
   (assessment section key `physics` — never in Study nav/hub/
-  registry); Sites Hub + footer listing domain-paired, not main
+  registry); Sites Hub only (not nav/footer) listing domain-paired, not main
   nav. Corpus `public/physics-content/` loaded at runtime via
   the ASSETS binding (never imported — bundle limit; manifest +
   meta summaries only in `src/lib/physics/`); counts/
@@ -448,7 +448,7 @@ Workers via OpenNext. Canonical origin:
   (`GEOGRAPHY_GOOGLE_*` — client ID var empty in wrangler.jsonc,
   secret dashboard-only; inert until the owner creates the
   Geography Google project; never add geography URIs to another
-  surface's client). Sites Hub + footer listing domain-paired,
+  surface's client). Sites Hub only (not nav/footer) listing domain-paired,
   not main nav. Full detail: `docs/geography.md`.
 
 ## History
@@ -458,7 +458,7 @@ Workers via OpenNext. Canonical origin:
   review `/history/review`; preview home `/history` on
   dev/preview hosts only); other real hosts 404 those paths,
   history hosts 404 other apps' paths. Public signed-out,
-  noindex, Sites Hub + footer domain-paired, not main nav.
+  noindex, Sites Hub only (not nav/footer) domain-paired, not main nav.
   Progress key `history` (assessment section only, distinct from
   the Study attempt-history log / Language Library); `/api/state`
   surface-scoped. Typed data in `src/lib/history/` (section
@@ -502,7 +502,7 @@ Workers via OpenNext. Canonical origin:
   by host in the `[topic]/[lesson]` segment; previews
   `/biology...` on dev hosts); other hosts 404 those paths,
   biology hosts 404 other apps' paths. Public signed-out, noindex,
-  sign-in only for progress; Sites Hub + footer listing
+  sign-in only for progress; Sites Hub only (not nav/footer) listing
   domain-paired, never main nav. Content is unit JSON outside the
   repo consumed by `scripts/generate-biology-registry.mjs` into
   generated `public/biology-content/<section>.json` (static
@@ -600,7 +600,7 @@ Workers via OpenNext. Canonical origin:
   like apologetics. Shared auth serves on earth-astronomy hosts;
   Google SSO own project (`EARTH_ASTRONOMY_GOOGLE_*` — client ID plain
   var in `wrangler.jsonc`, empty placeholder until console setup,
-  secret dashboard-only; inert until both set). Sites Hub + footer
+  secret dashboard-only; inert until both set). Sites Hub only (not nav/footer)
   domain-paired, not main nav. Full detail: `docs/earth-astronomy.md`.
 
 ## Economics & Finance

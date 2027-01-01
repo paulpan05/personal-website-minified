@@ -17,7 +17,7 @@ Same Worker, same repo, same Better Auth account and D1 as Study
   `/practice`, `/practice/<itemId>` under each unit.
 - Reference: `/physics/constants` (constants registry) and
   `/physics/sources` (vetted source pool).
-- Listed in the Sites Hub and footer, domain-paired
+- Listed in the Sites Hub only, domain-paired
   (`physics.paulpan.net` from paulpan.net, `physics.panpaul.com`
   from panpaul.com); never in the main nav.
 - Sitemap empty on physics hosts; robots allows crawling so the

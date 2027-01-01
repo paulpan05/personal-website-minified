@@ -4,7 +4,7 @@ Study-form college biology on biology.paulpan.net +
 biology.panpaul.com (hub `/`, section `/<section>`, unit
 `/<section>/<unit>`; previews `/biology...` on dev hosts). Public
 signed-out, noindex, sign-in only for progress. Not in the main
-nav; listed in the Sites Hub and footer, domain-paired.
+nav; listed in the Sites Hub only, domain-paired.
 
 ## Content pipeline
 

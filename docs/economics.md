@@ -48,7 +48,7 @@ economics URIs to another surface's project.
 
 ## Launch checklist state
 
-Sites Hub listing + footer domain-paired via `src/lib/surfaces.ts` /
+Sites Hub listing only, domain-paired via `src/lib/surfaces.ts` /
 `mainSiteForHost`; not in main nav. Homepage surfaces section derives
 from the same registry. Sitemap empty on economics hosts, robots
 allow + per-page noindex. Custom domains added at rollout

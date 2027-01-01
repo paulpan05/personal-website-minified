@@ -18,7 +18,7 @@ Study-form surface (not a Study section, not a Sciences conglomerate).
 - Public browse signed-out, `noindex` (per-page metadata; sitemap
   empty and no sitemap advertised in robots, like Etch/Cooking).
   Sign-in only saves/syncs progress. Listed in the Sites Hub
-  (`src/lib/surfaces.ts`) and the main footer, domain-paired; not in
+  (`src/lib/surfaces.ts`) only, domain-paired; not in nav/footer,
   the main nav.
 
 ## Content

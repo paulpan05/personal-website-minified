@@ -19,7 +19,7 @@ first with a one-unit fixture, content waves sync in behind it.
   404s geography paths. Host logic: `src/lib/study/hosts.ts`
   (`GEOGRAPHY_HOSTS`, `isGeographyServingHost`,
   `geographyHomeHref`), guards in `src/lib/study/host-guard.ts`.
-- Sites Hub listing + footer via `src/lib/surfaces.ts`
+- Sites Hub listing via `src/lib/surfaces.ts`
   (domain-paired); deliberately not in the main nav. Noindex:
   excluded from sitemaps, robots allows crawling so the per-page
   noindex is seen (Etch/Cooking pattern).

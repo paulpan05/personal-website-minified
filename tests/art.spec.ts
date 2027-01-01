@@ -493,8 +493,7 @@ test("host guards both ways, noindex, sitemap/robots, manifest", async ({
 			expect(res.status(), `${host}${path}`).toBe(404);
 		}
 	}
-	// Main-site footer links Art paired to the serving domain;
-	// main nav does not carry it individually.
+	// Sites Hub/homepage link Art paired; footer/nav do not carry it.
 	for (const [host, href] of [
 		["paulpan.net", "https://art.paulpan.net"],
 		["panpaul.com", "https://art.panpaul.com"],
@@ -504,7 +503,7 @@ test("host guards both ways, noindex, sitemap/robots, manifest", async ({
 		).text();
 		const footer =
 			home.match(/<footer class="site-footer"[\s\S]*?<\/footer>/)?.[0] ?? "";
-		expect(footer, `${host} footer art`).toContain(`href="${href}"`);
+		expect(footer, `${host} footer art`).not.toContain(`href="${href}"`);
 		const nav = home.match(/<nav class="site-nav"[\s\S]*?<\/nav>/)?.[0] ?? "";
 		expect(nav, `${host} nav art`).not.toContain(`href="${href}"`);
 	}

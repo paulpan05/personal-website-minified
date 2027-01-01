@@ -7,7 +7,7 @@ Public signed-out, noindex, sign-in only for progress. Other
 hosts 404 Art paths; Art hosts 404 other apps' paths (host guards
 in `src/lib/study/host-guard.ts`, pairing in
 `src/lib/study/hosts.ts`). Art joins the Sites Hub registry
-(`src/lib/surfaces.ts`) and the main footer, domain-paired, not
+(`src/lib/surfaces.ts`) only, domain-paired, not nav/footer,
 the main nav.
 
 ## Content
