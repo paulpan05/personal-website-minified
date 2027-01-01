@@ -25,9 +25,22 @@ Same Worker, same repo, same Better Auth account and D1 as Study
 
 ## Content
 
-- Corpus: `src/lib/physics/content/section-*.json` +
-  `manifest.json` (section titles/order, accelerated flags),
-  read through `src/lib/physics/registry.ts`. Every count and
+- Corpus: `public/physics-content/section-*.json`, loaded at
+  runtime through the Workers static-assets binding (filesystem
+  fallback under `next start`/tests) so the ~3.5 MB corpus stays
+  out of the Worker bundle — importing it (statically or via
+  dynamic per-section imports) bundles it into the upload and
+  broke the 65,536 KiB Workers limit. `run_worker_first` in
+  wrangler.jsonc plus the scoped `src/middleware.ts` matcher
+  (and the `/physics-content/[...path]` route) keep the raw JSON
+  from being served publicly. The manifest
+  (`src/lib/physics/content/manifest.json`: section titles/order,
+  accelerated flags) and generated summaries
+  (`src/lib/physics/meta-data.json`, via
+  `scripts/generate-physics-meta.mjs`) are the only imported
+  content; summaries read synchronously through
+  `src/lib/physics/registry.ts`, full units through
+  `src/lib/physics/unit-data.ts`. Every count and
   hour estimate in the UI is derived at render — never
   hard-coded.
 - Each unit: entry, study blocks with display equations, an

@@ -2,14 +2,15 @@
 /** Generate src/lib/physics/meta-data.json: section/unit summaries
  * (entry, counts, estMinutes, flags) derived from manifest +
  * per-section content. Registry imports only this; full units load
- * lazy per section (unit-data.ts) so the corpus is not duplicated
- * across SSR/server chunks of the single Worker (bundle dedupe
- * Dec 31, 2026). Re-run after any physics content change. */
+ * at runtime from public/physics-content/ via the ASSETS binding
+ * (unit-data.ts) so the corpus stays out of the Worker bundle
+ * entirely. Re-run after any physics content change. */
 import { readFileSync, writeFileSync } from 'node:fs'
 import { dirname, join } from 'node:path'
 import { fileURLToPath } from 'node:url'
 const root = join(dirname(fileURLToPath(import.meta.url)), '..')
 const dir = join(root, 'src/lib/physics/content')
+const sectionDir = join(root, 'public/physics-content')
 const manifest = JSON.parse(readFileSync(join(dir, 'manifest.json'), 'utf8'))
 const wordCount = (t) => t.split(/\s+/).filter(Boolean).length
 function estimateMinutes(u) {
@@ -18,7 +19,7 @@ function estimateMinutes(u) {
   return Math.max(10, Math.round(minutes / 5) * 5)
 }
 const sections = manifest.sections.map((section) => {
-  const file = JSON.parse(readFileSync(join(dir, `section-${section.index}.json`), 'utf8'))
+  const file = JSON.parse(readFileSync(join(sectionDir, `section-${section.index}.json`), 'utf8'))
   const byId = new Map(file.units.map((u) => [u.id, u]))
   return {
     id: section.id, index: section.index, title: section.title, wave: section.wave,
