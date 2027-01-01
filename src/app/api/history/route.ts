@@ -1,6 +1,7 @@
 import { handleHistoryGet } from '@/lib/study/history-handler'
 import {
   isApologeticsServingHost,
+  isHistoryServingHost,
   isPhysicsServingHost,
   isStudyServingHost,
 } from '@/lib/study/hosts'
@@ -8,7 +9,7 @@ import {
 export const dynamic = 'force-dynamic'
 
 /**
- * History detail serves study hosts, apologetics hosts, and
+ * History detail serves study, apologetics, history, and
  * physics hosts (rubric attempts); other hosts 404.
  */
 function hostBlock(request: Request): Response | null {
@@ -16,6 +17,7 @@ function hostBlock(request: Request): Response | null {
   return (
     isStudyServingHost(host) ||
     isApologeticsServingHost(host) ||
+    isHistoryServingHost(host) ||
     isPhysicsServingHost(host)
   )
     ? null

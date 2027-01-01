@@ -276,15 +276,127 @@ export const APOLOGETICS_DEF = {
 } as const
 
 /**
- * Physics: college physics curriculum on physics.* hosts with
- * Study format (entry + study layers, diagrams, cards, quiz,
- * practice, lectures, Normal/Accelerated plans), NOT a Study-hub
- * section — so, like Etch/Apologetics, it is not a StudySection
- * and is deliberately absent from NAV_ENTRIES and the hub.
- * Assessment membership below is what lets it reuse /api/state
- * topics/cards/quiz/rubric attempts, settings, activity, and
- * local merge under the stable key `physics`.
+ * Geography: own product on geography.* hosts with Study format,
+ * NOT a Study-hub section — like Etch/Apologetics it is absent
+ * from NAV_ENTRIES and the hub. Assessment membership below lets
+ * it reuse /api/state topics/cards/quiz/settings/activity and
+ * local merge under the stable key `geography`.
  */
+export const GEOGRAPHY_DEF = {
+  id: 'geography',
+  label: 'Geography',
+  navLabel: 'Geography',
+  // Geography home is the geography.* root; section/unit routes
+  // live under /geography/* on serving hosts. No study-host route.
+  route: '/',
+  navGroup: 'Geography',
+  blurb:
+    'College geography: physical, human, and regional geography plus GIS, cartography, remote sensing, and methods, with maps as core evidence.',
+} as const
+
+
+/**
+ * Biology (Dec 31, 2026): separate Study-form college site on
+ * biology.* hosts, NOT a Study-hub section — like Etch/Apologetics
+ * it is absent from NAV_ENTRIES and the hub. Assessment membership
+ * lets it reuse /api/state topics/cards/quiz/practice, settings,
+ * activity, and local merge under the stable key `biology`.
+ */
+export const BIOLOGY_DEF = {
+  id: 'biology',
+  label: 'Biology',
+  navLabel: 'Biology',
+  // Biology hub is the biology.* root; sections/units live at
+  // /<section>[/<unit>] there, /biology/... on previews.
+  route: '/',
+  navGroup: 'Biology',
+  blurb:
+    'College biology from molecules to ecosystems: mechanism-first units with diagrams, flashcards, quiz, practice, and lectures.',
+} as const
+
+/**
+ * History (Dec 31, 2026): college-level world history on history.* hosts with Study format, NOT a Study-hub
+ * section (and distinct from the Study attempt-history log and Language Library, key
+ * `library`). Assessment membership below reuses /api/state topics/
+ * cards/quiz/rubric attempts, settings, activity, and local merge
+ * under the stable key `history`.
+ */
+export const HISTORY_DEF = {
+  id: 'history',
+  label: 'History',
+  navLabel: 'History',
+  route: '/',
+  navGroup: 'History',
+  blurb:
+    'College-level world history, c. 15,000 BCE to 2000: every region, cited study layers, maps, timelines, flashcards, quiz, and source-criticism practice.',
+} as const
+
+/** Literature: separate Study-form college site on literature.*
+ * hosts (owner-approved plan Dec 31 2026), NOT a Study section and
+ * absent from Study nav/hub. Assessment membership reuses
+ * /api/state under the stable key `literature`.
+ */
+export const LITERATURE_DEF = {
+  id: 'literature',
+  label: 'Literature',
+  navLabel: 'Literature',
+  route: '/',
+  navGroup: 'Literature',
+  blurb:
+    'College-level literature across the world\'s traditions: close reading, form, theory, and criticism, with excerpt-first reading in named editions and translations, flashcards, quiz, practice, and lectures.',
+} as const
+
+
+export const FAITHTECH_DEF = {
+  id: 'faithtech',
+  label: 'Faith Tech',
+  navLabel: 'Faith Tech',
+  route: '/',
+  navGroup: 'Faith Tech',
+  blurb:
+    'Technology in service of the church: theology, Bible software, AI ethics, media, missions, discipleship, privacy, and tentmaking.',
+} as const
+
+/** Sections with card/quiz progress in /api/state (library has no units/plans). */
+/** Math (Wave A, Dec 31 2026): own product on math.* hosts, NOT a
+ * Study-hub section; assessment membership reuses /api/state
+ * topics/cards/quiz/practice/settings and local merge under the
+ * stable key `math`. */
+export const MATH_DEF = {
+  id: 'math',
+  label: 'Math',
+  navLabel: 'Math',
+  route: '/',
+  navGroup: 'Math',
+  blurb:
+    'University mathematics with plans, flashcards, quiz, and self-judged practice from vetted textbooks.',
+} as const
+
+/** Sections with card/quiz progress in /api/state (library has no units/plans). */
+/**
+ * Art (Dec 31, 2026): visual-art college survey on art.* hosts,
+ * Study format, own surface like Apologetics — absent from Study
+ * nav/hub/registry. Assessment membership reuses /api/state
+ * topics/cards/quiz/rubric attempts, settings, activity, and local
+ * merge under the stable key `art`.
+ */
+export const ART_DEF = {
+  id: 'art',
+  label: 'Art',
+  navLabel: 'Art',
+  // Art home is the art.* root; section/unit routes under /art/*.
+  route: '/',
+  navGroup: 'Art',
+  blurb:
+    'Visual art as a college survey: seeing, materials, global history, architecture, design and film, studio practice, theory, and museums, with cited study layers, cards, quiz, rubric practice, and lectures.',
+} as const
+
+/** Physics: college physics on physics.* hosts with Study
+ * format, NOT a Study-hub section — like Etch/Apologetics it is
+ * absent from NAV_ENTRIES and the hub. Assessment membership
+ * below reuses /api/state topics/cards/quiz/rubric attempts,
+ * settings, activity, and local merge under the stable key
+ * `physics`. */
 export const PHYSICS_DEF = {
   id: 'physics',
   label: 'Physics',
@@ -297,13 +409,19 @@ export const PHYSICS_DEF = {
     'College physics from foundations to advanced theory: plain-English entry, derivations with regimes of validity, computed diagrams, flashcards, quiz, practice, and lectures.',
 } as const
 
-/** Sections with card/quiz progress in /api/state (library has no units/plans). */
 export type AssessmentSection =
   | StudySection
   | typeof LIBRARY_DEF.id
   | typeof GPU_PLATFORMS_DEF.id
   | typeof BIG_IDEAS_DEF.id
   | typeof APOLOGETICS_DEF.id
+  | typeof GEOGRAPHY_DEF.id
+  | typeof HISTORY_DEF.id
+  | typeof MATH_DEF.id
+  | typeof BIOLOGY_DEF.id
+  | typeof LITERATURE_DEF.id
+  | typeof ART_DEF.id
+  | typeof FAITHTECH_DEF.id
   | typeof PHYSICS_DEF.id
 
 export const ASSESSMENT_SECTIONS: AssessmentSection[] = [
@@ -312,6 +430,13 @@ export const ASSESSMENT_SECTIONS: AssessmentSection[] = [
   GPU_PLATFORMS_DEF.id,
   BIG_IDEAS_DEF.id,
   APOLOGETICS_DEF.id,
+  GEOGRAPHY_DEF.id,
+  HISTORY_DEF.id,
+  MATH_DEF.id,
+  BIOLOGY_DEF.id,
+  LITERATURE_DEF.id,
+  ART_DEF.id,
+  FAITHTECH_DEF.id,
   PHYSICS_DEF.id,
 ]
 
@@ -324,6 +449,13 @@ export function isAssessmentSection(
     value === GPU_PLATFORMS_DEF.id ||
     value === BIG_IDEAS_DEF.id ||
     value === APOLOGETICS_DEF.id ||
+    value === GEOGRAPHY_DEF.id ||
+    value === HISTORY_DEF.id ||
+    value === MATH_DEF.id ||
+    value === BIOLOGY_DEF.id ||
+    value === LITERATURE_DEF.id ||
+    value === ART_DEF.id ||
+    value === FAITHTECH_DEF.id ||
     value === PHYSICS_DEF.id
   )
 }

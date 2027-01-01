@@ -47,9 +47,8 @@ export function LecturePlayer({
   progressItemId,
   mediaScope,
 }: {
-  /** Study section id, or another surface's key (e.g. 'physics')
-   * when fileUrl/mediaScope/progressItemId overrides are given. */
-  section: StudySection | 'physics'
+  /** Section id; math/physics units pass their section id with fileUrl/mediaScope overrides. */
+  section: string
   unitId: string
   /** Proper unit/track name, for the video's accessible label. */
   title: string
@@ -62,7 +61,8 @@ export function LecturePlayer({
   mediaScope?: string
 }) {
   const baseUrlFor =
-    fileUrl ?? ((file: string) => lectureFileUrl(section, unitId, file))
+    fileUrl ??
+    ((file: string) => lectureFileUrl(section as StudySection, unitId, file))
   const scope = mediaScope ?? `lecture:${section}:${unitId}`
   const progressId = progressItemId ?? `${section}:${unitId}`
   // Token is bound to its scope: switching language/platform/unit

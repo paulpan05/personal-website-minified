@@ -36,8 +36,7 @@ import { parentSiteForHost, surfaceForHost } from './hosts'
  * - Optional per-surface Google SSO. Each surface has its OWN
  *   Google Cloud project (owner decision Dec 24, 2026) so the
  *   consent screen shows that surface's name — Study Hub, Cooking,
- *   Etch, Apologetics, Physics — instead of one shared project.
- *   Naming must match scope:
+ *   Etch, Apologetics — instead of one shared project. Naming must match scope:
  *   each project, consent screen, and OAuth client is named for
  *   its surface only and serves only that surface's hosts (the
  *   Cooking project is cooking hosts only — never add another
@@ -51,8 +50,25 @@ import { parentSiteForHost, surfaceForHost } from './hosts'
  *     etch hosts    ETCH_GOOGLE_CLIENT_ID + ETCH_GOOGLE_CLIENT_SECRET
  *     apologetics   APOLOGETICS_GOOGLE_CLIENT_ID +
  *                   APOLOGETICS_GOOGLE_CLIENT_SECRET
+ *     biology       BIOLOGY_GOOGLE_CLIENT_ID +
+ *                   BIOLOGY_GOOGLE_CLIENT_SECRET (own project;
+ *                   redirect URIs biology.paulpan.net and
+ *                   biology.panpaul.com /api/auth/callback/google;
+ *     art           ART_GOOGLE_CLIENT_ID + ART_GOOGLE_CLIENT_SECRET
+ *                   (own Art project; redirect URIs
+ *                   https://art.paulpan.net/api/auth/callback/google
+ *                   and https://art.panpaul.com/api/auth/callback/google;
+ *                   inert until that console setup exists)
+ *     faithtech     FAITHTECH_GOOGLE_CLIENT_ID +
+ *                   FAITHTECH_GOOGLE_CLIENT_SECRET (own project;
+ *                   redirect URIs on both faithtech hosts under /api/auth/callback/google;
+ *                   inert until console setup)
  *     physics       PHYSICS_GOOGLE_CLIENT_ID +
- *                   PHYSICS_GOOGLE_CLIENT_SECRET
+ *                   PHYSICS_GOOGLE_CLIENT_SECRET (own project;
+ *                   redirect URIs https://physics.paulpan.net/api/auth/callback/google
+ *                   and https://physics.panpaul.com/api/auth/callback/google,
+ *                   never another surface's client; inert until
+ *                   that console setup exists)
  *   (dev-serving hosts — localhost, Workers previews — use the
  *   study GOOGLE_* pair, as before.) Until BOTH of a surface's
  *   secrets are set, that surface's provider and button stay off
@@ -84,12 +100,6 @@ import { parentSiteForHost, surfaceForHost } from './hosts'
  *   https://etch.paulpan.net/api/auth/callback/google, and
  *   https://etch.panpaul.com/api/auth/callback/google are added
  *   in Google Cloud Console and the host gate below is removed.
- *   Physics hosts likewise get NO Google provider until
- *   https://physics.paulpan.net/api/auth/callback/google and
- *   https://physics.panpaul.com/api/auth/callback/google are
- *   registered in Physics' own Google Cloud project (never the
- *   Study client, never another surface's project). Inert until
- *   that console setup exists; email/password works meanwhile.
  *   Apologetics hosts likewise get NO Google provider until
  *   https://apologetics.paulpan.net/api/auth/callback/google and
  *   https://apologetics.panpaul.com/api/auth/callback/google are
@@ -149,6 +159,30 @@ export function getAuthEnv(): AuthEnv {
     APOLOGETICS_GOOGLE_CLIENT_SECRET: clean(
       process.env.APOLOGETICS_GOOGLE_CLIENT_SECRET,
     ),
+    GEOGRAPHY_GOOGLE_CLIENT_ID: clean(process.env.GEOGRAPHY_GOOGLE_CLIENT_ID),
+    GEOGRAPHY_GOOGLE_CLIENT_SECRET: clean(
+      process.env.GEOGRAPHY_GOOGLE_CLIENT_SECRET,
+    ),
+    HISTORY_GOOGLE_CLIENT_ID: clean(process.env.HISTORY_GOOGLE_CLIENT_ID),
+    HISTORY_GOOGLE_CLIENT_SECRET: clean(
+      process.env.HISTORY_GOOGLE_CLIENT_SECRET,
+    ),
+    MATH_GOOGLE_CLIENT_ID: clean(process.env.MATH_GOOGLE_CLIENT_ID),
+    MATH_GOOGLE_CLIENT_SECRET: clean(process.env.MATH_GOOGLE_CLIENT_SECRET),
+    BIOLOGY_GOOGLE_CLIENT_ID: clean(process.env.BIOLOGY_GOOGLE_CLIENT_ID),
+    BIOLOGY_GOOGLE_CLIENT_SECRET: clean(
+      process.env.BIOLOGY_GOOGLE_CLIENT_SECRET,
+    ),
+    LITERATURE_GOOGLE_CLIENT_ID: clean(process.env.LITERATURE_GOOGLE_CLIENT_ID),
+    LITERATURE_GOOGLE_CLIENT_SECRET: clean(
+      process.env.LITERATURE_GOOGLE_CLIENT_SECRET,
+    ),
+    ART_GOOGLE_CLIENT_ID: clean(process.env.ART_GOOGLE_CLIENT_ID),
+    ART_GOOGLE_CLIENT_SECRET: clean(process.env.ART_GOOGLE_CLIENT_SECRET),
+    FAITHTECH_GOOGLE_CLIENT_ID: clean(process.env.FAITHTECH_GOOGLE_CLIENT_ID),
+    FAITHTECH_GOOGLE_CLIENT_SECRET: clean(
+      process.env.FAITHTECH_GOOGLE_CLIENT_SECRET,
+    ),
     PHYSICS_GOOGLE_CLIENT_ID: clean(process.env.PHYSICS_GOOGLE_CLIENT_ID),
     PHYSICS_GOOGLE_CLIENT_SECRET: clean(
       process.env.PHYSICS_GOOGLE_CLIENT_SECRET,
@@ -184,6 +218,46 @@ export function getAuthEnv(): AuthEnv {
       APOLOGETICS_GOOGLE_CLIENT_SECRET:
         clean(cf.APOLOGETICS_GOOGLE_CLIENT_SECRET) ??
         fromProcess.APOLOGETICS_GOOGLE_CLIENT_SECRET,
+      GEOGRAPHY_GOOGLE_CLIENT_ID:
+        clean(cf.GEOGRAPHY_GOOGLE_CLIENT_ID) ??
+        fromProcess.GEOGRAPHY_GOOGLE_CLIENT_ID,
+      GEOGRAPHY_GOOGLE_CLIENT_SECRET:
+        clean(cf.GEOGRAPHY_GOOGLE_CLIENT_SECRET) ??
+        fromProcess.GEOGRAPHY_GOOGLE_CLIENT_SECRET,
+      HISTORY_GOOGLE_CLIENT_ID:
+        clean(cf.HISTORY_GOOGLE_CLIENT_ID) ??
+        fromProcess.HISTORY_GOOGLE_CLIENT_ID,
+      HISTORY_GOOGLE_CLIENT_SECRET:
+        clean(cf.HISTORY_GOOGLE_CLIENT_SECRET) ??
+        fromProcess.HISTORY_GOOGLE_CLIENT_SECRET,
+      MATH_GOOGLE_CLIENT_ID:
+        clean(cf.MATH_GOOGLE_CLIENT_ID) ?? fromProcess.MATH_GOOGLE_CLIENT_ID,
+      MATH_GOOGLE_CLIENT_SECRET:
+        clean(cf.MATH_GOOGLE_CLIENT_SECRET) ??
+        fromProcess.MATH_GOOGLE_CLIENT_SECRET,
+      BIOLOGY_GOOGLE_CLIENT_ID:
+        clean(cf.BIOLOGY_GOOGLE_CLIENT_ID) ??
+        fromProcess.BIOLOGY_GOOGLE_CLIENT_ID,
+      BIOLOGY_GOOGLE_CLIENT_SECRET:
+        clean(cf.BIOLOGY_GOOGLE_CLIENT_SECRET) ??
+        fromProcess.BIOLOGY_GOOGLE_CLIENT_SECRET,
+      LITERATURE_GOOGLE_CLIENT_ID:
+        clean(cf.LITERATURE_GOOGLE_CLIENT_ID) ??
+        fromProcess.LITERATURE_GOOGLE_CLIENT_ID,
+      LITERATURE_GOOGLE_CLIENT_SECRET:
+        clean(cf.LITERATURE_GOOGLE_CLIENT_SECRET) ??
+        fromProcess.LITERATURE_GOOGLE_CLIENT_SECRET,
+      ART_GOOGLE_CLIENT_ID:
+        clean(cf.ART_GOOGLE_CLIENT_ID) ?? fromProcess.ART_GOOGLE_CLIENT_ID,
+      ART_GOOGLE_CLIENT_SECRET:
+        clean(cf.ART_GOOGLE_CLIENT_SECRET) ??
+        fromProcess.ART_GOOGLE_CLIENT_SECRET,
+      FAITHTECH_GOOGLE_CLIENT_ID:
+        clean(cf.FAITHTECH_GOOGLE_CLIENT_ID) ??
+        fromProcess.FAITHTECH_GOOGLE_CLIENT_ID,
+      FAITHTECH_GOOGLE_CLIENT_SECRET:
+        clean(cf.FAITHTECH_GOOGLE_CLIENT_SECRET) ??
+        fromProcess.FAITHTECH_GOOGLE_CLIENT_SECRET,
       PHYSICS_GOOGLE_CLIENT_ID:
         clean(cf.PHYSICS_GOOGLE_CLIENT_ID) ??
         fromProcess.PHYSICS_GOOGLE_CLIENT_ID,
@@ -204,9 +278,23 @@ function appNameForHost(host: string): string {
       ? 'Etch'
       : surface === 'apologetics'
         ? 'Apologetics'
-        : surface === 'physics'
-          ? 'Physics'
-          : 'Study Hub'
+        : surface === 'geography'
+          ? 'Geography'
+        : surface === 'history'
+          ? 'History'
+        : surface === 'math'
+          ? 'Math'
+        : surface === 'biology'
+          ? 'Biology'
+        : surface === 'literature'
+          ? 'Literature'
+        : surface === 'art'
+          ? 'Art'
+          : surface === 'faithtech'
+            ? 'Faith Tech'
+            : surface === 'physics'
+              ? 'Physics'
+              : 'Study Hub'
 }
 
 function originForHost(host: string): string {
@@ -220,6 +308,20 @@ function originForHost(host: string): string {
     h === 'etch.panpaul.com' ||
     h === 'apologetics.paulpan.net' ||
     h === 'apologetics.panpaul.com' ||
+    h === 'geography.paulpan.net' ||
+    h === 'geography.panpaul.com' ||
+    h === 'history.paulpan.net' ||
+    h === 'history.panpaul.com' ||
+    h === 'math.paulpan.net' ||
+    h === 'math.panpaul.com' ||
+    h === 'biology.paulpan.net' ||
+    h === 'biology.panpaul.com' ||
+    h === 'literature.paulpan.net' ||
+    h === 'literature.panpaul.com' ||
+    h === 'art.paulpan.net' ||
+    h === 'art.panpaul.com' ||
+    h === 'faithtech.paulpan.net' ||
+    h === 'faithtech.panpaul.com' ||
     h === 'physics.paulpan.net' ||
     h === 'physics.panpaul.com'
   ) {
@@ -317,6 +419,20 @@ export function createAuth(requestHeaders: Headers) {
       'https://etch.panpaul.com',
       'https://apologetics.paulpan.net',
       'https://apologetics.panpaul.com',
+      'https://geography.paulpan.net',
+      'https://geography.panpaul.com',
+      'https://history.paulpan.net',
+      'https://history.panpaul.com',
+      'https://math.paulpan.net',
+      'https://math.panpaul.com',
+      'https://biology.paulpan.net',
+      'https://biology.panpaul.com',
+      'https://literature.paulpan.net',
+      'https://literature.panpaul.com',
+      'https://art.paulpan.net',
+      'https://art.panpaul.com',
+      'https://faithtech.paulpan.net',
+      'https://faithtech.panpaul.com',
       'https://physics.paulpan.net',
       'https://physics.panpaul.com',
       originForHost(host),

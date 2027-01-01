@@ -2,9 +2,17 @@ import { headers } from 'next/headers'
 import { notFound } from 'next/navigation'
 import {
   isApologeticsServingHost,
+  isArtServingHost,
   isAuthServingHost,
+  isBiologyServingHost,
   isCookingServingHost,
+  isDevServingHost,
   isEtchServingHost,
+  isGeographyServingHost,
+  isHistoryServingHost,
+  isMathServingHost,
+  isLiteratureServingHost,
+  isFaithTechServingHost,
   isPhysicsServingHost,
   isStudyServingHost,
   isTravelServingHost,
@@ -52,10 +60,94 @@ export async function assertApologeticsHost(): Promise<void> {
 }
 
 /** 404 response for apologetics APIs on other hosts, else null. */
+export function mathApiHostBlock(request: Request): Response | null {
+  return apiHostBlock(request, isMathServingHost)
+}
+
+/** 404 Math pages on non-math hosts. */
+export async function assertMathHost(): Promise<void> {
+  if (!isMathServingHost(await requestHost())) notFound()
+}
+
+/**
+ * 404 the /math/* preview routes except on dev/preview hosts:
+ * math hosts serve the hub at `/` and sections at `/<section>`,
+ * so /math/* there would duplicate every page.
+ */
+export async function assertMathPreviewHost(): Promise<void> {
+  if (!isDevServingHost(await requestHost())) notFound()
+}
+
 export function apologeticsApiHostBlock(
   request: Request,
 ): Response | null {
   return apiHostBlock(request, isApologeticsServingHost)
+}
+
+/** 404 geography pages on non-geography hosts. */
+export async function assertGeographyHost(): Promise<void> {
+  if (!isGeographyServingHost(await requestHost())) notFound()
+}
+
+/** 404 response for geography APIs on other hosts, else null. */
+export function geographyApiHostBlock(
+  request: Request,
+): Response | null {
+  return apiHostBlock(request, isGeographyServingHost)
+}
+
+/** 404 biology pages on non-biology hosts. */
+export async function assertBiologyHost(): Promise<void> {
+  if (!isBiologyServingHost(await requestHost())) notFound()
+}
+
+/** 404 response for biology APIs on other hosts, else null. */
+export function biologyApiHostBlock(
+  request: Request,
+): Response | null {
+  return apiHostBlock(request, isBiologyServingHost)
+}
+
+/** 404 history pages on non-history hosts. */
+export async function assertHistoryHost(): Promise<void> {
+  if (!isHistoryServingHost(await requestHost())) notFound()
+}
+
+/** 404 response for history APIs on other hosts, else null. */
+export function historyApiHostBlock(
+  request: Request,
+): Response | null {
+  return apiHostBlock(request, isHistoryServingHost)
+}
+
+/** 404 literature pages on non-literature hosts. */
+export async function assertLiteratureHost(): Promise<void> {
+  if (!isLiteratureServingHost(await requestHost())) notFound()
+}
+
+/** 404 response for literature APIs on other hosts, else null. */
+export function literatureApiHostBlock(
+  request: Request,
+): Response | null {
+  return apiHostBlock(request, isLiteratureServingHost)
+}
+
+/** 404 Art pages on non-art hosts. */
+export async function assertArtHost(): Promise<void> {
+  if (!isArtServingHost(await requestHost())) notFound()
+}
+
+/** 404 response for Art APIs on other hosts, else null. */
+export function artApiHostBlock(request: Request): Response | null {
+  return apiHostBlock(request, isArtServingHost)
+}
+
+/** 404 faithtech pages on non-faithtech hosts. */
+export async function assertFaithTechHost(): Promise<void> {
+  if (!isFaithTechServingHost(await requestHost())) notFound()
+}
+export function faithtechApiHostBlock(request: Request): Response | null {
+  return apiHostBlock(request, isFaithTechServingHost)
 }
 
 /** 404 Physics pages on non-physics hosts. */
