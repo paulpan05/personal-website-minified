@@ -2,6 +2,7 @@ import type { Metadata } from 'next'
 import { headers } from 'next/headers'
 import { notFound } from 'next/navigation'
 import { HistoryHome } from '@/components/History/HistoryApp'
+import { historyHomeData } from '@/lib/history/view'
 import {
   HISTORY_PREVIEW_HOME_ROUTE,
   isDevServingHost,
@@ -24,5 +25,5 @@ export const metadata: Metadata = {
 export default async function Page() {
   const host = (await headers()).get('host') ?? ''
   if (!isDevServingHost(host)) notFound()
-  return <HistoryHome homeHref={HISTORY_PREVIEW_HOME_ROUTE} />
+  return <HistoryHome homeHref={HISTORY_PREVIEW_HOME_ROUTE} data={historyHomeData()} />
 }

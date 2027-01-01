@@ -3,6 +3,7 @@ import { headers } from 'next/headers'
 import { notFound } from 'next/navigation'
 import { HistoryModulePage } from '@/components/History/HistoryApp'
 import { historyModule } from '@/lib/history/content'
+import { historyUnitNav } from '@/lib/history/view'
 import { assertHistoryHost } from '@/lib/study/host-guard'
 import { historyHomeHref } from '@/lib/study/hosts'
 
@@ -32,6 +33,7 @@ export default async function Page({
   return (
     <HistoryModulePage
       module={mod}
+      nav={historyUnitNav(mod)}
       homeHref={historyHomeHref((await headers()).get('host') ?? '')}
     />
   )

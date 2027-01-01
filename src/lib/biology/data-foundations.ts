@@ -8,7 +8,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
   "sectionId": "foundations",
   "title": "Atoms, bonds & weak interactions: why biology runs on reversible forces",
   "question": "Why can cells build stable structures from interactions that individually break easily?",
-  "summary": "Covalent bonds give molecules durable backbones, while hydrogen bonds, ionic interactions, van der Waals contacts, and hydrophobic effects act reversibly in water. Because weak interactions add up across many contacts, they can hold specific shapes and assemblies yet still allow rearrangement, binding, and release at cellular temperatures.",
   "entry": {
    "invitation": "A cell is warm, wet, and crowded, yet its molecules find partners, hold shapes, and let go again on cue.",
    "whyItMatters": "Understanding which forces are permanent and which are reversible explains solubility, molecular recognition, membrane assembly, and why small temperature or salt changes can reshape biological behavior.",
@@ -30,9 +29,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "campbell13",
         "locator": "Ch. 2"
        }
-      ],
-      "claimIds": [
-       "C01"
       ]
      },
      {
@@ -43,9 +39,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "campbell13",
         "locator": "Ch. 2-3"
        }
-      ],
-      "claimIds": [
-       "C02"
       ]
      },
      {
@@ -56,9 +49,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "alberts-mbc7",
         "locator": "Ch. 2"
        }
-      ],
-      "claimIds": [
-       "C03"
       ]
      },
      {
@@ -69,9 +59,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "berg-biochemistry10",
         "locator": "Ch. 1-2"
        }
-      ],
-      "claimIds": [
-       "C04"
       ]
      }
     ]
@@ -88,9 +75,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "lehninger8",
         "locator": "Ch. 1"
        }
-      ],
-      "claimIds": [
-       "C05"
       ]
      },
      {
@@ -101,9 +85,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "alberts-mbc7",
         "locator": "Ch. 2-3"
        }
-      ],
-      "claimIds": [
-       "C06"
       ]
      },
      {
@@ -114,9 +95,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "campbell13",
         "locator": "Ch. 3, 7"
        }
-      ],
-      "claimIds": [
-       "C07"
       ]
      }
     ]
@@ -133,9 +111,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "berg-biochemistry10",
         "locator": "Ch. 1"
        }
-      ],
-      "claimIds": [
-       "C08"
       ]
      },
      {
@@ -146,9 +121,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "phillips-physical-biology2",
         "locator": "Ch. 6-7"
        }
-      ],
-      "claimIds": [
-       "C09"
       ]
      },
      {
@@ -159,9 +131,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "alberts-mbc7",
         "locator": "Ch. 3"
        }
-      ],
-      "claimIds": [
-       "C10"
       ]
      }
     ]
@@ -178,9 +147,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "campbell13",
         "locator": "Ch. 2"
        }
-      ],
-      "claimIds": [
-       "C11"
       ]
      },
      {
@@ -191,9 +157,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "lehninger8",
         "locator": "Ch. 2"
        }
-      ],
-      "claimIds": [
-       "C12"
       ]
      },
      {
@@ -204,9 +167,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "openstax-chemistry2e",
         "locator": "Ch. 7"
        }
-      ],
-      "claimIds": [
-       "C13"
       ]
      }
     ]
@@ -317,9 +277,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "campbell13",
       "locator": "Ch. 2"
      }
-    ],
-    "claimIds": [
-     "C01"
     ]
    },
    {
@@ -331,9 +288,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "campbell13",
       "locator": "Ch. 2-3"
      }
-    ],
-    "claimIds": [
-     "C02"
     ]
    },
    {
@@ -345,9 +299,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "alberts-mbc7",
       "locator": "Ch. 2"
      }
-    ],
-    "claimIds": [
-     "C03"
     ]
    },
    {
@@ -359,9 +310,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "berg-biochemistry10",
       "locator": "Ch. 1-2"
      }
-    ],
-    "claimIds": [
-     "C04"
     ]
    },
    {
@@ -373,9 +321,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "alberts-mbc7",
       "locator": "Ch. 2-3"
      }
-    ],
-    "claimIds": [
-     "C05"
     ]
    },
    {
@@ -387,9 +332,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "lehninger8",
       "locator": "Ch. 1"
      }
-    ],
-    "claimIds": [
-     "C06"
     ]
    },
    {
@@ -401,9 +343,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "campbell13",
       "locator": "Ch. 3, 7"
      }
-    ],
-    "claimIds": [
-     "C07"
     ]
    },
    {
@@ -415,9 +354,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "openstax-chemistry2e",
       "locator": "Ch. 7"
      }
-    ],
-    "claimIds": [
-     "C08"
     ]
    },
    {
@@ -429,9 +365,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "berg-biochemistry10",
       "locator": "Ch. 2"
      }
-    ],
-    "claimIds": [
-     "C09"
     ]
    }
   ],
@@ -452,9 +385,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "alberts-mbc7",
       "locator": "Ch. 2-3"
      }
-    ],
-    "claimIds": [
-     "C01"
     ]
    },
    {
@@ -473,9 +403,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "campbell13",
       "locator": "Ch. 3"
      }
-    ],
-    "claimIds": [
-     "C02"
     ]
    },
    {
@@ -494,9 +421,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "berg-biochemistry10",
       "locator": "Ch. 1-2"
      }
-    ],
-    "claimIds": [
-     "C03"
     ]
    },
    {
@@ -515,9 +439,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "alberts-mbc7",
       "locator": "Ch. 2"
      }
-    ],
-    "claimIds": [
-     "C04"
     ]
    },
    {
@@ -536,9 +457,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "alberts-mbc7",
       "locator": "Ch. 2"
      }
-    ],
-    "claimIds": [
-     "C05"
     ]
    },
    {
@@ -557,9 +475,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "lehninger8",
       "locator": "Ch. 1"
      }
-    ],
-    "claimIds": [
-     "C06"
     ]
    },
    {
@@ -578,9 +493,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "alberts-mbc7",
       "locator": "Ch. 3"
      }
-    ],
-    "claimIds": [
-     "C07"
     ]
    }
   ],
@@ -640,424 +552,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
     "note": "Quantitative limits of simple interaction rankings."
    }
   ],
-  "lecture": {
-   "short": {
-    "slides": [
-     {
-      "chapter": "Opening",
-      "title": "Atoms, bonds & weak interactions: why biology runs on reversible forces",
-      "items": [
-       [
-        "Why can cells build stable structures from interactions that individually break easily?",
-        "Atoms join by sharing electrons in covalent bonds, which are strong enough to define a molecule's backbone."
-       ],
-       [
-        "Why it matters",
-        "Understanding which forces are permanent and which are reversible explains solubility, molecular recognition, membrane assembly, and why small temperature or salt changes can reshape biological behavior."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "A cell is warm, wet, and crowded, yet its molecules find partners, hold shapes, and let go again on cue. Atoms join by sharing electrons in covalent bonds, which are strong enough to define a molecule's backbone. Weaker attractions act between molecules or between parts of one molecule: hydrogen bonds, attractions between opposite charges, fleeting van der Waals contacts, and the tendency of nonpolar surfaces to avoid water. Each weak contact is modest, but many contacts acting together can be specific and strong in total. Because they break and reform with thermal motion, cells can assemble, test, and remodel structures without destroying the molecules themselves. That balance of stability and reversibility is a central design feature of living chemistry. In practical terms, covalent bonds give molecules durable backbones, while hydrogen bonds, ionic interactions, van der Waals contacts, and hydrophobic effects act reversibly in water. Because weak interactions add up across many contacts, they can hold specific shapes and assemblies yet still allow rearrangement, binding, and release at cellular temperatures."
-     },
-     {
-      "chapter": "How it works",
-      "title": "Covalent backbones",
-      "items": [
-       [
-        "Covalent backbones",
-        "A covalent bond forms when two atoms share a pair of electrons, and in biology carbon, hydrogen, oxygen, nitrogen, phosphorus, and sulfur dominate these linkages."
-       ],
-       [
-        "How it works",
-        "Single bonds allow rotation, double bonds restrict geometry, and polar covalent bonds share electrons unevenly, creating partial charges."
-       ],
-       [
-        "Interaction energy scale",
-        "Approximate energies compared with thermal energy RT at body temperature."
-       ]
-      ],
-      "diagramId": "d1",
-      "narration": "A covalent bond forms when two atoms share a pair of electrons, and in biology carbon, hydrogen, oxygen, nitrogen, phosphorus, and sulfur dominate these linkages. Single bonds allow rotation, double bonds restrict geometry, and polar covalent bonds share electrons unevenly, creating partial charges. Breaking a typical covalent bond requires far more energy than thermal motion supplies, so covalent structure persists while weaker contacts rearrange around it during ordinary cellular activity. Approximate energies compared with thermal energy RT at body temperature. The diagram runs from Covalent (backbone) to Hydrogen bond (reversible) to van der Waals (short range) to RT (thermal scale)."
-     },
-     {
-      "chapter": "Quantitative reasoning",
-      "title": "Energy scale",
-      "items": [
-       [
-        "Energy scale",
-        "Typical covalent bonds store roughly 150 to 450 kilojoules per mole, hydrogen bonds in water contribute only a few to about 20, and thermal energy RT near body temperature is about 2.6 kilojoules per mole."
-       ],
-       [
-        "Quantitative reasoning",
-        "Comparing numbers on one scale predicts behavior: covalent frameworks survive, while individual weak contacts flicker."
-       ],
-       [
-        "Many weak contacts, one specific interface",
-        "Complementary surfaces accumulate contacts; a clash or missing group reduces binding."
-       ]
-      ],
-      "diagramId": "d2",
-      "narration": "Typical covalent bonds store roughly 150 to 450 kilojoules per mole, hydrogen bonds in water contribute only a few to about 20, and thermal energy RT near body temperature is about 2.6 kilojoules per mole. Comparing numbers on one scale predicts behavior: covalent frameworks survive, while individual weak contacts flicker. A binding interface with ten good weak contacts can nevertheless reach an affinity comparable to a strong chemical linkage. Complementary surfaces accumulate contacts; a clash or missing group reduces binding. The diagram runs from Partner A (polar + nonpolar patches) to Partner B (matching patches) to Bound complex (many contacts) to Mismatch (clash, weaker binding)."
-     },
-     {
-      "chapter": "Evidence and limits",
-      "title": "Evidence from disruption",
-      "items": [
-       [
-        "Evidence from disruption",
-        "The weak-interaction picture is supported by experiments that perturb one force at a time: raising salt screens ionic contacts, heating disrupts hydrogen-bonded structures cooperatively, and nonpolar solvents weaken hydrophobic clustering."
-       ],
-       [
-        "Evidence and limits",
-        "Structural methods then show the predicted rearrangements."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "The weak-interaction picture is supported by experiments that perturb one force at a time: raising salt screens ionic contacts, heating disrupts hydrogen-bonded structures cooperatively, and nonpolar solvents weaken hydrophobic clustering. Structural methods then show the predicted rearrangements. No single experiment isolates a force perfectly in a cell, so conclusions rest on converging perturbations, structures, and measured binding energies rather than on any one dramatic demonstration."
-     },
-     {
-      "chapter": "Common errors",
-      "title": "Weak does not mean unimportant",
-      "items": [
-       [
-        "Weak does not mean unimportant",
-        "Calling hydrogen bonds weak misleads if it suggests they are negligible."
-       ],
-       [
-        "Common errors",
-        "One contact is weak; a hundred aligned contacts define the shape of a protein or the pairing of a genome."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Calling hydrogen bonds weak misleads if it suggests they are negligible. One contact is weak; a hundred aligned contacts define the shape of a protein or the pairing of a genome. The correct comparison is per contact against thermal energy, then multiplied by the number of contacts that a structure makes simultaneously. Biology's specificity largely comes from that multiplication."
-     },
-     {
-      "chapter": "Worked reasoning",
-      "title": "Counting contacts in a binding interface",
-      "items": [
-       [
-        "Counting contacts in a binding interface",
-        "Put numbers on additivity with a simple interface."
-       ],
-       [
-        "In this unit",
-        "Suppose two protein surfaces meet so that six hydrogen bonds can form at once, each contributing a net benefit of roughly one to two times RT after water competition is accounted for."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Put numbers on additivity with a simple interface. Suppose two protein surfaces meet so that six hydrogen bonds can form at once, each contributing a net benefit of roughly one to two times RT after water competition is accounted for. Together they can hold the complex together for seconds to minutes, even though any one bond breaks and reforms on a far faster timescale. Now introduce a single amino-acid change that removes one donor and also pushes the surfaces slightly apart, so two neighboring contacts no longer align. The loss is not one sixth of the binding strength in any simple sense, because dissociation now only has to break a weakened set, and the off-rate can rise by orders of magnitude. This is why specificity is often sharper than affinity: a near-match that loses several contacts at once is rejected far more strongly than the energy of one contact would suggest. The same counting explains why raising salt weakens binding that depends on exposed charge pairs, while a buried hydrophobic patch is comparatively insensitive to salt but very sensitive to a mutation that places a charged group inside it. When you read a claim about a molecular interaction, ask how many contacts act together, whether water can reach them, and what a single change would remove. Those three questions usually predict the direction of the effect before any detailed structure is known."
-     },
-     {
-      "chapter": "Practice",
-      "title": "Apply it",
-      "items": [
-       [
-        "Rank and predict from structure",
-        "Synthetic structures: (A) CH3-(CH2)10-CH3, (B) HO-CH2-CH(OH)-CH2-OH, (C) a molecule with a charged head and two long hydrocarbon tails, (D) two protein surfaces matching in shape with six hydrogen-bond pairs."
-       ],
-       [
-        "What to produce",
-        "A worked answer that shows its method, states its assumptions, and gives units where quantities are involved."
-       ]
-      ],
-      "diagramId": "d2",
-      "narration": "Synthetic structures: (A) CH3-(CH2)10-CH3, (B) HO-CH2-CH(OH)-CH2-OH, (C) a molecule with a charged head and two long hydrocarbon tails, (D) two protein surfaces matching in shape with six hydrogen-bond pairs. Rank A and B for water solubility, predict C's assembly in water, and explain D's specificity using contact counting. Give rough energy comparisons against RT."
-     },
-     {
-      "chapter": "Close",
-      "title": "What to carry forward",
-      "items": [
-       [
-        "What to carry forward",
-        "Covalent bonds give molecules durable backbones, while hydrogen bonds, ionic interactions, van der Waals contacts, and hydrophobic effects act reversibly in water."
-       ],
-       [
-        "In one line",
-        "Because weak interactions add up across many contacts, they can hold specific shapes and assemblies yet still allow rearrangement, binding, and release at cellular temperatures."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Covalent bonds give molecules durable backbones, while hydrogen bonds, ionic interactions, van der Waals contacts, and hydrophobic effects act reversibly in water. Because weak interactions add up across many contacts, they can hold specific shapes and assemblies yet still allow rearrangement, binding, and release at cellular temperatures."
-     }
-    ]
-   },
-   "deep": {
-    "slides": [
-     {
-      "chapter": "Opening",
-      "title": "Atoms, bonds & weak interactions: why biology runs on reversible forces",
-      "items": [
-       [
-        "Atoms, bonds & weak interactions: why biology runs on reversible forces",
-        "A cell is warm, wet, and crowded, yet its molecules find partners, hold shapes, and let go again on cue."
-       ],
-       [
-        "Opening",
-        "Understanding which forces are permanent and which are reversible explains solubility, molecular recognition, membrane assembly, and why small temperature or salt changes can reshape biological behavior."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "A cell is warm, wet, and crowded, yet its molecules find partners, hold shapes, and let go again on cue. Understanding which forces are permanent and which are reversible explains solubility, molecular recognition, membrane assembly, and why small temperature or salt changes can reshape biological behavior. Atoms join by sharing electrons in covalent bonds, which are strong enough to define a molecule's backbone. Weaker attractions act between molecules or between parts of one molecule: hydrogen bonds, attractions between opposite charges, fleeting van der Waals contacts, and the tendency of nonpolar surfaces to avoid water. Each weak contact is modest, but many contacts acting together can be specific and strong in total. Because they break and reform with thermal motion, cells can assemble, test, and remodel structures without destroying the molecules themselves. That balance of stability and reversibility is a central design feature of living chemistry. In practical terms, covalent bonds give molecules durable backbones, while hydrogen bonds, ionic interactions, van der Waals contacts, and hydrophobic effects act reversibly in water. Because weak interactions add up across many contacts, they can hold specific shapes and assemblies yet still allow rearrangement, binding, and release at cellular temperatures. A cell is warm, wet, and crowded, yet its molecules find partners, hold shapes, and let go again on cue. Understanding which forces are permanent and which are reversible explains solubility, molecular recognition, membrane assembly, and why small temperature or salt changes can reshape biological behavior. Atoms join by sharing electrons in covalent bonds, which are strong enough to define a molecule's backbone. Weaker attractions act between molecules or between parts of one molecule: hydrogen bonds, attractions between opposite charges, fleeting van der Waals contacts, and the tendency of nonpolar surfaces to avoid water. Each weak contact is modest, but many contacts acting together can be specific and strong in total."
-     },
-     {
-      "chapter": "Part 1",
-      "title": "Covalent backbones",
-      "items": [
-       [
-        "Covalent backbones",
-        "A covalent bond forms when two atoms share a pair of electrons, and in biology carbon, hydrogen, oxygen, nitrogen, phosphorus, and sulfur dominate these linkages."
-       ],
-       [
-        "Part 1",
-        "Single bonds allow rotation, double bonds restrict geometry, and polar covalent bonds share electrons unevenly, creating partial charges."
-       ],
-       [
-        "Interaction energy scale",
-        "Approximate energies compared with thermal energy RT at body temperature."
-       ]
-      ],
-      "diagramId": "d1",
-      "narration": "A covalent bond forms when two atoms share a pair of electrons, and in biology carbon, hydrogen, oxygen, nitrogen, phosphorus, and sulfur dominate these linkages. Single bonds allow rotation, double bonds restrict geometry, and polar covalent bonds share electrons unevenly, creating partial charges. Breaking a typical covalent bond requires far more energy than thermal motion supplies, so covalent structure persists while weaker contacts rearrange around it during ordinary cellular activity. Approximate energies compared with thermal energy RT at body temperature. The diagram runs from Covalent (backbone) to Hydrogen bond (reversible) to van der Waals (short range) to RT (thermal scale)."
-     },
-     {
-      "chapter": "Part 1",
-      "title": "Hydrogen bonds",
-      "items": [
-       [
-        "Hydrogen bonds",
-        "A hydrogen bond forms when a hydrogen attached to oxygen or nitrogen, carrying a partial positive charge, is attracted to a lone pair on another oxygen or nitrogen."
-       ],
-       [
-        "Part 1",
-        "Individually it is much weaker than a covalent bond and constantly breaks in liquid water, yet aligned arrays stabilize DNA base pairing and protein secondary structure."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "A hydrogen bond forms when a hydrogen attached to oxygen or nitrogen, carrying a partial positive charge, is attracted to a lone pair on another oxygen or nitrogen. Individually it is much weaker than a covalent bond and constantly breaks in liquid water, yet aligned arrays stabilize DNA base pairing and protein secondary structure. Directionality matters: geometry, not just distance, determines whether a hydrogen bond contributes usefully."
-     },
-     {
-      "chapter": "Part 1",
-      "title": "Ionic and van der Waals contacts",
-      "items": [
-       [
-        "Ionic and van der Waals contacts",
-        "Ionic interactions attract full opposite charges, but water screens them strongly, so a salt bridge exposed to solvent contributes less than its vacuum strength suggests."
-       ],
-       [
-        "Part 1",
-        "Van der Waals attractions arise from transient dipoles and act only at very short range; they reward close, complementary packing and turn repulsive when atoms overlap."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Ionic interactions attract full opposite charges, but water screens them strongly, so a salt bridge exposed to solvent contributes less than its vacuum strength suggests. Van der Waals attractions arise from transient dipoles and act only at very short range; they reward close, complementary packing and turn repulsive when atoms overlap. Together these effects explain why molecular surfaces that fit snugly can bind specifically without any covalent change."
-     },
-     {
-      "chapter": "Part 2",
-      "title": "Hydrophobic effect",
-      "items": [
-       [
-        "Hydrophobic effect",
-        "Nonpolar groups cannot hydrogen-bond with water, so water around them becomes more ordered."
-       ],
-       [
-        "Part 2",
-        "Clustering nonpolar surfaces together reduces that ordered interface and increases the entropy of the water, which drives membrane bilayer formation and protein core packing."
-       ],
-       [
-        "Many weak contacts, one specific interface",
-        "Complementary surfaces accumulate contacts; a clash or missing group reduces binding."
-       ]
-      ],
-      "diagramId": "d2",
-      "narration": "Nonpolar groups cannot hydrogen-bond with water, so water around them becomes more ordered. Clustering nonpolar surfaces together reduces that ordered interface and increases the entropy of the water, which drives membrane bilayer formation and protein core packing. The hydrophobic effect is therefore not a direct attraction between nonpolar groups; it is a solvent-mediated consequence of water seeking a more disordered, lower-free-energy arrangement. Complementary surfaces accumulate contacts; a clash or missing group reduces binding. The diagram runs from Partner A (polar + nonpolar patches) to Partner B (matching patches) to Bound complex (many contacts) to Mismatch (clash, weaker binding)."
-     },
-     {
-      "chapter": "Part 2",
-      "title": "Energy scale",
-      "items": [
-       [
-        "Energy scale",
-        "Typical covalent bonds store roughly 150 to 450 kilojoules per mole, hydrogen bonds in water contribute only a few to about 20, and thermal energy RT near body temperature is about 2.6 kilojoules per mole."
-       ],
-       [
-        "Part 2",
-        "Comparing numbers on one scale predicts behavior: covalent frameworks survive, while individual weak contacts flicker."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Typical covalent bonds store roughly 150 to 450 kilojoules per mole, hydrogen bonds in water contribute only a few to about 20, and thermal energy RT near body temperature is about 2.6 kilojoules per mole. Comparing numbers on one scale predicts behavior: covalent frameworks survive, while individual weak contacts flicker. A binding interface with ten good weak contacts can nevertheless reach an affinity comparable to a strong chemical linkage."
-     },
-     {
-      "chapter": "Part 2",
-      "title": "Additivity and specificity",
-      "items": [
-       [
-        "Additivity and specificity",
-        "Weak interactions are approximately additive when geometry allows several contacts at once, so specificity grows rapidly with interface size."
-       ],
-       [
-        "Part 2",
-        "One extra hydrogen bond might change binding several-fold, while a steric clash can erase many favorable contacts."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Weak interactions are approximately additive when geometry allows several contacts at once, so specificity grows rapidly with interface size. One extra hydrogen bond might change binding several-fold, while a steric clash can erase many favorable contacts. This is why enzymes and receptors discriminate between similar molecules: small structural differences alter the count and quality of simultaneous contacts across a complementary surface."
-     },
-     {
-      "chapter": "Part 3",
-      "title": "Polarity predicts solubility",
-      "items": [
-       [
-        "Polarity predicts solubility",
-        "Molecules with many polar or charged groups interact favorably with water and tend to dissolve, whereas hydrocarbon-rich molecules partition into membranes or droplets."
-       ],
-       [
-        "Part 3",
-        "The prediction is comparative rather than absolute because shape matters: a molecule with a polar head and nonpolar tail, such as a phospholipid, does both at once and therefore self-assembles into bilayers with heads facing water and tails hidden inside."
-       ],
-       [
-        "Why are covalent bonds suited to molecular backbones?",
-        "They are far stronger than thermal energy, so molecular identity persists while weaker contacts rearrange."
-       ]
-      ],
-      "diagramId": "d1",
-      "narration": "Molecules with many polar or charged groups interact favorably with water and tend to dissolve, whereas hydrocarbon-rich molecules partition into membranes or droplets. The prediction is comparative rather than absolute because shape matters: a molecule with a polar head and nonpolar tail, such as a phospholipid, does both at once and therefore self-assembles into bilayers with heads facing water and tails hidden inside. Approximate energies compared with thermal energy RT at body temperature. The diagram runs from Covalent (backbone) to Hydrogen bond (reversible) to van der Waals (short range) to RT (thermal scale)."
-     },
-     {
-      "chapter": "Part 3",
-      "title": "Evidence from disruption",
-      "items": [
-       [
-        "Evidence from disruption",
-        "The weak-interaction picture is supported by experiments that perturb one force at a time: raising salt screens ionic contacts, heating disrupts hydrogen-bonded structures cooperatively, and nonpolar solvents weaken hydrophobic clustering."
-       ],
-       [
-        "Part 3",
-        "Structural methods then show the predicted rearrangements."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "The weak-interaction picture is supported by experiments that perturb one force at a time: raising salt screens ionic contacts, heating disrupts hydrogen-bonded structures cooperatively, and nonpolar solvents weaken hydrophobic clustering. Structural methods then show the predicted rearrangements. No single experiment isolates a force perfectly in a cell, so conclusions rest on converging perturbations, structures, and measured binding energies rather than on any one dramatic demonstration."
-     },
-     {
-      "chapter": "Part 3",
-      "title": "Limits of simple rankings",
-      "items": [
-       [
-        "Limits of simple rankings",
-        "Ranking interactions by a single textbook energy is only a starting point because environment changes everything: a hydrogen bond buried away from water differs from one competing with water, and entropy changes can dominate enthalpy."
-       ],
-       [
-        "Part 3",
-        "Quantitative prediction for a real interface usually requires measurement or simulation."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Ranking interactions by a single textbook energy is only a starting point because environment changes everything: a hydrogen bond buried away from water differs from one competing with water, and entropy changes can dominate enthalpy. Quantitative prediction for a real interface usually requires measurement or simulation. The ranking still earns its keep by predicting direction and rough magnitude before detailed data are available."
-     },
-     {
-      "chapter": "Part 4",
-      "title": "Reversibility as evidence",
-      "items": [
-       [
-        "Reversibility as evidence",
-        "Cells exploit reversibility in signaling, transport, and assembly, and the observed rapid exchange of many molecular partners fits weak-contact binding rather than covalent attachment."
-       ],
-       [
-        "Part 4",
-        "When a process instead needs permanence, biology typically spends energy to form covalent bonds or cross-links."
-       ],
-       [
-        "What makes a hydrogen bond directional?",
-        "It is strongest when donor, hydrogen, and acceptor align, so geometry matters as well as distance."
-       ]
-      ],
-      "diagramId": "d2",
-      "narration": "Cells exploit reversibility in signaling, transport, and assembly, and the observed rapid exchange of many molecular partners fits weak-contact binding rather than covalent attachment. When a process instead needs permanence, biology typically spends energy to form covalent bonds or cross-links. Matching the observed lifetime of a complex to the interaction type is a useful first inference, checked against measured association and dissociation rates. Complementary surfaces accumulate contacts; a clash or missing group reduces binding. The diagram runs from Partner A (polar + nonpolar patches) to Partner B (matching patches) to Bound complex (many contacts) to Mismatch (clash, weaker binding)."
-     },
-     {
-      "chapter": "Part 4",
-      "title": "Weak does not mean unimportant",
-      "items": [
-       [
-        "Weak does not mean unimportant",
-        "Calling hydrogen bonds weak misleads if it suggests they are negligible."
-       ],
-       [
-        "Part 4",
-        "One contact is weak; a hundred aligned contacts define the shape of a protein or the pairing of a genome."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Calling hydrogen bonds weak misleads if it suggests they are negligible. One contact is weak; a hundred aligned contacts define the shape of a protein or the pairing of a genome. The correct comparison is per contact against thermal energy, then multiplied by the number of contacts that a structure makes simultaneously. Biology's specificity largely comes from that multiplication."
-     },
-     {
-      "chapter": "Part 4",
-      "title": "Hydrophobic is not a bond",
-      "items": [
-       [
-        "Hydrophobic is not a bond",
-        "Students often draw hydrophobic groups attracting each other like magnets."
-       ],
-       [
-        "Part 4",
-        "Keeping the solvent in the picture also explains why detergents, which offer nonpolar tails a friendlier environment, can dismantle membranes without breaking covalent bonds."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Students often draw hydrophobic groups attracting each other like magnets. Keeping the solvent in the picture also explains why detergents, which offer nonpolar tails a friendlier environment, can dismantle membranes without breaking covalent bonds."
-     },
-     {
-      "chapter": "Worked reasoning",
-      "title": "Counting contacts in a binding interface",
-      "items": [
-       [
-        "Counting contacts in a binding interface",
-        "Put numbers on additivity with a simple interface."
-       ],
-       [
-        "In this unit",
-        "Suppose two protein surfaces meet so that six hydrogen bonds can form at once, each contributing a net benefit of roughly one to two times RT after water competition is accounted for."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Put numbers on additivity with a simple interface. Suppose two protein surfaces meet so that six hydrogen bonds can form at once, each contributing a net benefit of roughly one to two times RT after water competition is accounted for. Together they can hold the complex together for seconds to minutes, even though any one bond breaks and reforms on a far faster timescale. Now introduce a single amino-acid change that removes one donor and also pushes the surfaces slightly apart, so two neighboring contacts no longer align. The loss is not one sixth of the binding strength in any simple sense, because dissociation now only has to break a weakened set, and the off-rate can rise by orders of magnitude. This is why specificity is often sharper than affinity: a near-match that loses several contacts at once is rejected far more strongly than the energy of one contact would suggest. The same counting explains why raising salt weakens binding that depends on exposed charge pairs, while a buried hydrophobic patch is comparatively insensitive to salt but very sensitive to a mutation that places a charged group inside it. When you read a claim about a molecular interaction, ask how many contacts act together, whether water can reach them, and what a single change would remove. Those three questions usually predict the direction of the effect before any detailed structure is known."
-     },
-     {
-      "chapter": "Worked reasoning",
-      "title": "Why water is a participant, not a backdrop",
-      "items": [
-       [
-        "Why water is a participant, not a backdrop",
-        "Water competes for every polar group, and that competition sets the real strength of weak interactions inside a cell."
-       ],
-       [
-        "In this unit",
-        "A hydrogen bond between two solutes replaces hydrogen bonds each solute was making with water, so the net gain is modest; a hydrogen bond buried away from water, where no competing partner exists, matters much more."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Water competes for every polar group, and that competition sets the real strength of weak interactions inside a cell. A hydrogen bond between two solutes replaces hydrogen bonds each solute was making with water, so the net gain is modest; a hydrogen bond buried away from water, where no competing partner exists, matters much more. This is why the interior of a folded protein is unforgiving about unsatisfied polar atoms: a buried donor or acceptor with no partner pays a steep penalty, while the same group on the surface is content to bond with solvent. The hydrophobic effect has the same origin. Nonpolar surfaces do not attract each other strongly; rather, water next to them is constrained, and clustering those surfaces releases water into the bulk where it has more arrangements available. Temperature, salt, and cosolvents shift these balances in predictable directions, which is why a complex that is stable in one buffer can fall apart in another without any covalent change. For practical reading, treat every weak interaction as an exchange with solvent, not as a bond formed in empty space. Rankings of interaction strength that ignore the solvent will mislead you exactly where biology operates, in warm salty water crowded with competing molecules. Synthetic structures: (A) CH3-(CH2)10-CH3, (B) HO-CH2-CH(OH)-CH2-OH, (C) a molecule with a charged head and two long hydrocarbon tails, (D) two protein surfaces matching in shape with six hydrogen-bond pairs. Rank A and B for water solubility, predict C's assembly in water, and explain D's specificity using contact counting. Give rough energy comparisons against RT."
-     },
-     {
-      "chapter": "Synthesis",
-      "title": "Putting the pieces together",
-      "items": [
-       [
-        "Putting the pieces together",
-        "Covalent bonds give molecules durable backbones, while hydrogen bonds, ionic interactions, van der Waals contacts, and hydrophobic effects act reversibly in water."
-       ],
-       [
-        "In one line",
-        "Because weak interactions add up across many contacts, they can hold specific shapes and assemblies yet still allow rearrangement, binding, and release at cellular temperatures."
-       ]
-      ],
-      "diagramId": "d2",
-      "narration": "Covalent bonds give molecules durable backbones, while hydrogen bonds, ionic interactions, van der Waals contacts, and hydrophobic effects act reversibly in water. Because weak interactions add up across many contacts, they can hold specific shapes and assemblies yet still allow rearrangement, binding, and release at cellular temperatures. Why are covalent bonds suited to molecular backbones? They are far stronger than thermal energy, so molecular identity persists while weaker contacts rearrange. What makes a hydrogen bond directional? It is strongest when donor, hydrogen, and acceptor align, so geometry matters as well as distance. Why does water weaken ionic interactions? Water's polarity screens charges and hydrates ions, reducing their mutual attraction. What drives the hydrophobic effect? Clustering nonpolar surfaces frees ordered water, increasing solvent entropy. How can weak contacts give strong binding? Many simultaneous contacts add up across a complementary interface. What does RT near body temperature represent? The thermal energy scale, about 2.6 kJ/mol, against which interaction energies are compared. Why do phospholipids form bilayers? Their polar heads face water while nonpolar tails cluster away from it. Polar versus charged: what is the difference? Polar means partial charges from uneven electron sharing; charged means a full net charge. Why does heating unfold many proteins cooperatively? Many weak contacts hold the fold; once some break, the rest lose alignment and follow."
-     }
-    ]
-   }
-  },
   "fingerprint": "0d35efe3364f36cc29b56ec5d1e060ef367e4169c16072881f3a31d6c6f6e7fd"
  },
  {
@@ -1065,7 +559,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
   "sectionId": "foundations",
   "title": "Carbon skeletons, functional groups & isomers",
   "question": "How does one element, carbon, generate the diversity of molecules life uses?",
-  "summary": "Carbon forms four covalent bonds, building chains, branches, and rings whose properties are set by attached functional groups. Hydroxyl, carbonyl, carboxyl, amino, sulfhydryl, phosphate, and methyl groups confer polarity, charge, and reactivity, while isomers show that arrangement, not just composition, determines biological behavior.",
   "entry": {
    "invitation": "Life's molecules look endlessly varied, yet most are carbon frameworks decorated with a short list of chemical groups.",
    "whyItMatters": "Recognizing functional groups lets you predict solubility, charge at cellular pH, and reactivity from a structure, which is the reading skill every later track assumes.",
@@ -1089,9 +582,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "campbell13",
         "locator": "Ch. 4"
        }
-      ],
-      "claimIds": [
-       "C01"
       ]
      },
      {
@@ -1102,9 +592,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "campbell13",
         "locator": "Ch. 4"
        }
-      ],
-      "claimIds": [
-       "C02"
       ]
      },
      {
@@ -1115,9 +602,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "berg-biochemistry10",
         "locator": "Ch. 1-2"
        }
-      ],
-      "claimIds": [
-       "C03"
       ]
      },
      {
@@ -1128,9 +612,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "campbell13",
         "locator": "Ch. 4-5"
        }
-      ],
-      "claimIds": [
-       "C04"
       ]
      }
     ]
@@ -1147,9 +628,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "openstax-chemistry2e",
         "locator": "Ch. 20"
        }
-      ],
-      "claimIds": [
-       "C05"
       ]
      },
      {
@@ -1160,9 +638,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "lehninger8",
         "locator": "Ch. 3"
        }
-      ],
-      "claimIds": [
-       "C06"
       ]
      },
      {
@@ -1173,9 +648,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "campbell13",
         "locator": "Ch. 5"
        }
-      ],
-      "claimIds": [
-       "C07"
       ]
      }
     ]
@@ -1192,9 +664,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "campbell13",
         "locator": "Ch. 4"
        }
-      ],
-      "claimIds": [
-       "C08"
       ]
      },
      {
@@ -1205,9 +674,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "berg-biochemistry10",
         "locator": "Ch. 1"
        }
-      ],
-      "claimIds": [
-       "C09"
       ]
      },
      {
@@ -1218,9 +684,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "alberts-mbc7",
         "locator": "Ch. 2"
        }
-      ],
-      "claimIds": [
-       "C10"
       ]
      }
     ]
@@ -1237,9 +700,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "campbell13",
         "locator": "Ch. 4"
        }
-      ],
-      "claimIds": [
-       "C11"
       ]
      },
      {
@@ -1250,9 +710,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "openstax-chemistry2e",
         "locator": "Ch. 20"
        }
-      ],
-      "claimIds": [
-       "C12"
       ]
      },
      {
@@ -1263,9 +720,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "openstax-chemistry2e",
         "locator": "Ch. 20"
        }
-      ],
-      "claimIds": [
-       "C13"
       ]
      }
     ]
@@ -1353,9 +807,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "campbell13",
       "locator": "Ch. 4"
      }
-    ],
-    "claimIds": [
-     "C01"
     ]
    },
    {
@@ -1367,9 +818,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "campbell13",
       "locator": "Ch. 4"
      }
-    ],
-    "claimIds": [
-     "C02"
     ]
    },
    {
@@ -1381,9 +829,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "berg-biochemistry10",
       "locator": "Ch. 1-2"
      }
-    ],
-    "claimIds": [
-     "C03"
     ]
    },
    {
@@ -1395,9 +840,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "campbell13",
       "locator": "Ch. 4"
      }
-    ],
-    "claimIds": [
-     "C04"
     ]
    },
    {
@@ -1409,9 +851,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "campbell13",
       "locator": "Ch. 4"
      }
-    ],
-    "claimIds": [
-     "C05"
     ]
    },
    {
@@ -1423,9 +862,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "campbell13",
       "locator": "Ch. 5"
      }
-    ],
-    "claimIds": [
-     "C06"
     ]
    },
    {
@@ -1437,9 +873,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "lehninger8",
       "locator": "Ch. 3"
      }
-    ],
-    "claimIds": [
-     "C07"
     ]
    },
    {
@@ -1451,9 +884,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "openstax-chemistry2e",
       "locator": "Ch. 20"
      }
-    ],
-    "claimIds": [
-     "C08"
     ]
    },
    {
@@ -1465,9 +895,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "openstax-chemistry2e",
       "locator": "Ch. 20"
      }
-    ],
-    "claimIds": [
-     "C09"
     ]
    }
   ],
@@ -1488,9 +915,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "campbell13",
       "locator": "Ch. 4"
      }
-    ],
-    "claimIds": [
-     "C01"
     ]
    },
    {
@@ -1509,9 +933,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "lehninger8",
       "locator": "Ch. 3"
      }
-    ],
-    "claimIds": [
-     "C02"
     ]
    },
    {
@@ -1530,9 +951,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "campbell13",
       "locator": "Ch. 4"
      }
-    ],
-    "claimIds": [
-     "C03"
     ]
    },
    {
@@ -1551,9 +969,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "campbell13",
       "locator": "Ch. 5"
      }
-    ],
-    "claimIds": [
-     "C04"
     ]
    },
    {
@@ -1572,9 +987,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "campbell13",
       "locator": "Ch. 4"
      }
-    ],
-    "claimIds": [
-     "C05"
     ]
    },
    {
@@ -1593,9 +1005,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "campbell13",
       "locator": "Ch. 4"
      }
-    ],
-    "claimIds": [
-     "C06"
     ]
    },
    {
@@ -1614,9 +1023,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "openstax-chemistry2e",
       "locator": "Ch. 20"
      }
-    ],
-    "claimIds": [
-     "C07"
     ]
    }
   ],
@@ -1669,424 +1075,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
     "note": "Organic nomenclature and unsaturation; cite and link only."
    }
   ],
-  "lecture": {
-   "short": {
-    "slides": [
-     {
-      "chapter": "Opening",
-      "title": "Carbon skeletons, functional groups & isomers",
-      "items": [
-       [
-        "How does one element, carbon, generate the diversity of molecules life uses?",
-        "Carbon has four valence electrons and forms four covalent bonds, so it can build long chains, branches, and rings, including double and triple bonds that fix geometry."
-       ],
-       [
-        "Why it matters",
-        "Recognizing functional groups lets you predict solubility, charge at cellular pH, and reactivity from a structure, which is the reading skill every later track assumes."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Life's molecules look endlessly varied, yet most are carbon frameworks decorated with a short list of chemical groups. Carbon has four valence electrons and forms four covalent bonds, so it can build long chains, branches, and rings, including double and triple bonds that fix geometry. Attached functional groups give each region of a molecule its character: hydroxyl and carbonyl groups are polar, carboxyl groups are acidic, amino groups are basic, sulfhydryl groups can cross-link, phosphate groups carry charge and transfer energy, and methyl groups are nonpolar. Molecules with the same formula but different arrangements are isomers, and cells often distinguish them sharply. Reading a structure therefore means reading skeleton plus groups plus three-dimensional arrangement. In practical terms, carbon forms four covalent bonds, building chains, branches, and rings whose properties are set by attached functional groups. Hydroxyl, carbonyl, carboxyl, amino, sulfhydryl, phosphate, and methyl groups confer polarity, charge, and reactivity, while isomers show that arrangement, not just composition, determines biological behavior."
-     },
-     {
-      "chapter": "How it works",
-      "title": "Why carbon",
-      "items": [
-       [
-        "Why carbon",
-        "Carbon's four bonds and moderate electronegativity let it bond stably to itself and to hydrogen, oxygen, nitrogen, and sulfur, forming frameworks of almost unlimited size and shape."
-       ],
-       [
-        "How it works",
-        "Carbon-carbon single bonds rotate, double bonds are planar and rigid, and rings constrain angles."
-       ],
-       [
-        "Functional groups at a glance",
-        "Group identity predicts polarity, charge, and reactivity."
-       ]
-      ],
-      "diagramId": "d1",
-      "narration": "Carbon's four bonds and moderate electronegativity let it bond stably to itself and to hydrogen, oxygen, nitrogen, and sulfur, forming frameworks of almost unlimited size and shape. Carbon-carbon single bonds rotate, double bonds are planar and rigid, and rings constrain angles. This combination of stability and variety is why carbon, rather than a more reactive or more inert element, underlies biological molecules on Earth. Group identity predicts polarity, charge, and reactivity. The diagram runs from Hydroxyl -OH (polar, soluble) to Carboxyl -COOH (acidic, negative at pH 7) to Amino -NH2 (basic, positive at pH 7) to Methyl -CH3 (nonpolar, hydrophobic) to Phosphate (charged, energy transfer)."
-     },
-     {
-      "chapter": "Quantitative reasoning",
-      "title": "Counting and formulas",
-      "items": [
-       [
-        "Counting and formulas",
-        "Molecular formulas count atoms but hide arrangement; structural formulas show connections."
-       ],
-       [
-        "Quantitative reasoning",
-        "Degree of unsaturation, computed from formula, tells how many rings plus pi bonds a molecule contains, constraining possible structures."
-       ],
-       [
-        "Isomers: same formula, different molecule",
-        "Arrangement changes recognition and behavior."
-       ]
-      ],
-      "diagramId": "d2",
-      "narration": "Molecular formulas count atoms but hide arrangement; structural formulas show connections. Degree of unsaturation, computed from formula, tells how many rings plus pi bonds a molecule contains, constraining possible structures. For example C6H12O6 has one unsaturation, consistent with either a carbonyl or a ring, which is exactly the aldehyde-versus-ring choice sugars make in solution. Arrangement changes recognition and behavior. The diagram runs from Glucose (aldehyde sugar) to Fructose (ketone sugar) to Enantiomer pair (mirror images) to Enzyme (selects one form)."
-     },
-     {
-      "chapter": "Evidence and limits",
-      "title": "Isomers as evidence",
-      "items": [
-       [
-        "Isomers as evidence",
-        "Structural isomers share a formula but differ in connections; geometric isomers differ around double bonds; enantiomers are mirror images that enzymes often distinguish completely, using one form and ignoring the other."
-       ],
-       [
-        "Evidence and limits",
-        "The existence of enantiomer-specific enzymes is strong evidence that molecular recognition reads three-dimensional shape, not just chemical composition, a principle that recurs in receptors, transporters, and drug action."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Structural isomers share a formula but differ in connections; geometric isomers differ around double bonds; enantiomers are mirror images that enzymes often distinguish completely, using one form and ignoring the other. The existence of enantiomer-specific enzymes is strong evidence that molecular recognition reads three-dimensional shape, not just chemical composition, a principle that recurs in receptors, transporters, and drug action."
-     },
-     {
-      "chapter": "Common errors",
-      "title": "Same formula, same molecule",
-      "items": [
-       [
-        "Same formula, same molecule",
-        "Assuming identical formulas mean identical substances fails for isomers: glucose, fructose, and galactose share C6H12O6 yet differ in sweetness, metabolism, and recognition."
-       ],
-       [
-        "Common errors",
-        "Always ask about arrangement, especially around double bonds and chiral centers, before predicting biological behavior from composition."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Assuming identical formulas mean identical substances fails for isomers: glucose, fructose, and galactose share C6H12O6 yet differ in sweetness, metabolism, and recognition. Always ask about arrangement, especially around double bonds and chiral centers, before predicting biological behavior from composition. Formula is a constraint on structure, never a complete description of it."
-     },
-     {
-      "chapter": "Worked reasoning",
-      "title": "Reading a structure by its groups",
-      "items": [
-       [
-        "Reading a structure by its groups",
-        "Work through an unfamiliar molecule in a fixed order."
-       ],
-       [
-        "In this unit",
-        "First find the carbon skeleton and ask whether it is mostly hydrocarbon, because long unbranched chains behave like oils whatever small group sits at one end."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Work through an unfamiliar molecule in a fixed order. First find the carbon skeleton and ask whether it is mostly hydrocarbon, because long unbranched chains behave like oils whatever small group sits at one end. Next mark every heteroatom: oxygens and nitrogens bring polarity, and their exact arrangement decides whether the group donates hydrogen bonds, accepts them, or does both. Then assign charges at the pH of interest, remembering that a carboxylic acid is usually deprotonated and negative near neutrality while an amine is usually protonated and positive, so an amino acid carries both charges at once. Only after that should you predict solubility or membrane partitioning, because the balance between the hydrocarbon portion and the polar or charged portion, not either alone, sets the behavior. A fatty acid illustrates the tension: its carboxylate head is comfortable in water, yet a fourteen-carbon tail dominates and drives it into membranes or micelles. Shorten the tail to two carbons and the same head group gives a freely soluble molecule. The lesson generalizes: functional groups name the chemistry, but proportions decide the physics. Two molecules can share every group and still partition differently because one carries more hydrocarbon surface per polar group."
-     },
-     {
-      "chapter": "Practice",
-      "title": "Apply it",
-      "items": [
-       [
-        "Predict from drawn structures",
-        "Synthetic structures described in words: (A) HO-CH2-CH(OH)-CH(OH)-CH2-OH; (B) CH3-(CH2)14-COOH; (C) H2N-CH2-COOH at pH 7; (D) a six-carbon ring with five -OH groups and one -CH2OH."
-       ],
-       [
-        "What to produce",
-        "A worked answer that shows its method, states its assumptions, and gives units where quantities are involved."
-       ]
-      ],
-      "diagramId": "d2",
-      "narration": "Synthetic structures described in words: (A) HO-CH2-CH(OH)-CH(OH)-CH2-OH; (B) CH3-(CH2)14-COOH; (C) H2N-CH2-COOH at pH 7; (D) a six-carbon ring with five -OH groups and one -CH2OH. For each: name the functional groups, predict water solubility or membrane partitioning, and give net charge at pH 7. Explain one case where arrangement, not formula, decides behavior."
-     },
-     {
-      "chapter": "Close",
-      "title": "What to carry forward",
-      "items": [
-       [
-        "What to carry forward",
-        "Carbon forms four covalent bonds, building chains, branches, and rings whose properties are set by attached functional groups."
-       ],
-       [
-        "In one line",
-        "Hydroxyl, carbonyl, carboxyl, amino, sulfhydryl, phosphate, and methyl groups confer polarity, charge, and reactivity, while isomers show that arrangement, not just composition, determines biological behavior."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Carbon forms four covalent bonds, building chains, branches, and rings whose properties are set by attached functional groups. Hydroxyl, carbonyl, carboxyl, amino, sulfhydryl, phosphate, and methyl groups confer polarity, charge, and reactivity, while isomers show that arrangement, not just composition, determines biological behavior. Recognizing functional groups lets you predict solubility, charge at cellular pH, and reactivity from a structure, which is the reading skill every later track assumes."
-     }
-    ]
-   },
-   "deep": {
-    "slides": [
-     {
-      "chapter": "Opening",
-      "title": "Carbon skeletons, functional groups & isomers",
-      "items": [
-       [
-        "Carbon skeletons, functional groups & isomers",
-        "Life's molecules look endlessly varied, yet most are carbon frameworks decorated with a short list of chemical groups."
-       ],
-       [
-        "Opening",
-        "Recognizing functional groups lets you predict solubility, charge at cellular pH, and reactivity from a structure, which is the reading skill every later track assumes."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Life's molecules look endlessly varied, yet most are carbon frameworks decorated with a short list of chemical groups. Recognizing functional groups lets you predict solubility, charge at cellular pH, and reactivity from a structure, which is the reading skill every later track assumes. Carbon has four valence electrons and forms four covalent bonds, so it can build long chains, branches, and rings, including double and triple bonds that fix geometry. Attached functional groups give each region of a molecule its character: hydroxyl and carbonyl groups are polar, carboxyl groups are acidic, amino groups are basic, sulfhydryl groups can cross-link, phosphate groups carry charge and transfer energy, and methyl groups are nonpolar. Molecules with the same formula but different arrangements are isomers, and cells often distinguish them sharply. Reading a structure therefore means reading skeleton plus groups plus three-dimensional arrangement. In practical terms, carbon forms four covalent bonds, building chains, branches, and rings whose properties are set by attached functional groups. Hydroxyl, carbonyl, carboxyl, amino, sulfhydryl, phosphate, and methyl groups confer polarity, charge, and reactivity, while isomers show that arrangement, not just composition, determines biological behavior. Life's molecules look endlessly varied, yet most are carbon frameworks decorated with a short list of chemical groups. Recognizing functional groups lets you predict solubility, charge at cellular pH, and reactivity from a structure, which is the reading skill every later track assumes. Carbon has four valence electrons and forms four covalent bonds, so it can build long chains, branches, and rings, including double and triple bonds that fix geometry. Attached functional groups give each region of a molecule its character: hydroxyl and carbonyl groups are polar, carboxyl groups are acidic, amino groups are basic, sulfhydryl groups can cross-link, phosphate groups carry charge and transfer energy, and methyl groups are nonpolar."
-     },
-     {
-      "chapter": "Part 1",
-      "title": "Why carbon",
-      "items": [
-       [
-        "Why carbon",
-        "Carbon's four bonds and moderate electronegativity let it bond stably to itself and to hydrogen, oxygen, nitrogen, and sulfur, forming frameworks of almost unlimited size and shape."
-       ],
-       [
-        "Part 1",
-        "Carbon-carbon single bonds rotate, double bonds are planar and rigid, and rings constrain angles."
-       ],
-       [
-        "Functional groups at a glance",
-        "Group identity predicts polarity, charge, and reactivity."
-       ]
-      ],
-      "diagramId": "d1",
-      "narration": "Carbon's four bonds and moderate electronegativity let it bond stably to itself and to hydrogen, oxygen, nitrogen, and sulfur, forming frameworks of almost unlimited size and shape. Carbon-carbon single bonds rotate, double bonds are planar and rigid, and rings constrain angles. This combination of stability and variety is why carbon, rather than a more reactive or more inert element, underlies biological molecules on Earth. Group identity predicts polarity, charge, and reactivity. The diagram runs from Hydroxyl -OH (polar, soluble) to Carboxyl -COOH (acidic, negative at pH 7) to Amino -NH2 (basic, positive at pH 7) to Methyl -CH3 (nonpolar, hydrophobic) to Phosphate (charged, energy transfer)."
-     },
-     {
-      "chapter": "Part 1",
-      "title": "Polar groups",
-      "items": [
-       [
-        "Polar groups",
-        "Hydroxyl groups (-OH) hydrogen-bond with water and raise solubility, as in sugars and alcohols."
-       ],
-       [
-        "Part 1",
-        "Carbonyl groups (C=O) are polar; at a chain end they make an aldehyde, inside the chain a ketone, a distinction that separates glucose from fructose."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Hydroxyl groups (-OH) hydrogen-bond with water and raise solubility, as in sugars and alcohols. Carbonyl groups (C=O) are polar; at a chain end they make an aldehyde, inside the chain a ketone, a distinction that separates glucose from fructose. Ethers and esters link carbons through oxygen with lower polarity. Polarity placement predicts where a molecule interacts with water, membranes, and protein surfaces."
-     },
-     {
-      "chapter": "Part 1",
-      "title": "Charged and reactive groups",
-      "items": [
-       [
-        "Charged and reactive groups",
-        "Carboxyl groups (-COOH) lose a proton near cellular pH, becoming negatively charged carboxylates; amino groups (-NH2) gain one, becoming positive."
-       ],
-       [
-        "Part 1",
-        "Sulfhydryl groups (-SH) can oxidize into disulfide cross-links that stabilize protein structure."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Carboxyl groups (-COOH) lose a proton near cellular pH, becoming negatively charged carboxylates; amino groups (-NH2) gain one, becoming positive. Sulfhydryl groups (-SH) can oxidize into disulfide cross-links that stabilize protein structure. Phosphate groups are negatively charged and central to energy transfer and nucleic-acid backbones. A molecule's net charge at a given pH follows from these groups and their pKa values."
-     },
-     {
-      "chapter": "Part 2",
-      "title": "Hydrocarbon regions",
-      "items": [
-       [
-        "Hydrocarbon regions",
-        "Methyl groups and hydrocarbon chains are nonpolar and hydrophobic, partitioning into membranes and protein cores."
-       ],
-       [
-        "Part 2",
-        "The balance between hydrocarbon bulk and polar or charged groups sets overall behavior: fatty acids pair a charged head with a long tail, while steroids use a fused-ring hydrocarbon core with a few polar decorations."
-       ],
-       [
-        "Isomers: same formula, different molecule",
-        "Arrangement changes recognition and behavior."
-       ]
-      ],
-      "diagramId": "d2",
-      "narration": "Methyl groups and hydrocarbon chains are nonpolar and hydrophobic, partitioning into membranes and protein cores. The balance between hydrocarbon bulk and polar or charged groups sets overall behavior: fatty acids pair a charged head with a long tail, while steroids use a fused-ring hydrocarbon core with a few polar decorations. Reading that balance is the fastest route to predicting where a molecule will go in a cell. Arrangement changes recognition and behavior. The diagram runs from Glucose (aldehyde sugar) to Fructose (ketone sugar) to Enantiomer pair (mirror images) to Enzyme (selects one form)."
-     },
-     {
-      "chapter": "Part 2",
-      "title": "Counting and formulas",
-      "items": [
-       [
-        "Counting and formulas",
-        "Molecular formulas count atoms but hide arrangement; structural formulas show connections."
-       ],
-       [
-        "Part 2",
-        "Degree of unsaturation, computed from formula, tells how many rings plus pi bonds a molecule contains, constraining possible structures."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Molecular formulas count atoms but hide arrangement; structural formulas show connections. Degree of unsaturation, computed from formula, tells how many rings plus pi bonds a molecule contains, constraining possible structures. For example C6H12O6 has one unsaturation, consistent with either a carbonyl or a ring, which is exactly the aldehyde-versus-ring choice sugars make in solution."
-     },
-     {
-      "chapter": "Part 2",
-      "title": "Charge bookkeeping",
-      "items": [
-       [
-        "Charge bookkeeping",
-        "Predicting charge requires comparing each ionizable group's pKa with ambient pH."
-       ],
-       [
-        "Part 2",
-        "A carboxyl group with pKa near 4 is negative at pH 7, an amino group with pKa near 10 is positive, and a molecule carrying both, like an amino acid, is a zwitterion with separated charges but zero net charge."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Predicting charge requires comparing each ionizable group's pKa with ambient pH. A carboxyl group with pKa near 4 is negative at pH 7, an amino group with pKa near 10 is positive, and a molecule carrying both, like an amino acid, is a zwitterion with separated charges but zero net charge. Systematic bookkeeping prevents the common error of assigning charge from group identity alone."
-     },
-     {
-      "chapter": "Part 3",
-      "title": "Size and surface",
-      "items": [
-       [
-        "Size and surface",
-        "Adding carbons to a hydrocarbon chain raises melting point and lowers water solubility in a roughly predictable progression, because van der Waals contacts grow with surface area."
-       ],
-       [
-        "Part 3",
-        "Branching or introducing a cis double bond disrupts packing and lowers melting point, which is why unsaturated fats are liquid oils."
-       ],
-       [
-        "Why is carbon the backbone element of life?",
-        "Four covalent bonds, stable self-linking, and varied geometry enable huge structural diversity."
-       ]
-      ],
-      "diagramId": "d1",
-      "narration": "Adding carbons to a hydrocarbon chain raises melting point and lowers water solubility in a roughly predictable progression, because van der Waals contacts grow with surface area. Branching or introducing a cis double bond disrupts packing and lowers melting point, which is why unsaturated fats are liquid oils. Quantitative trends like these let structure predict physical behavior before any measurement is made. Group identity predicts polarity, charge, and reactivity. The diagram runs from Hydroxyl -OH (polar, soluble) to Carboxyl -COOH (acidic, negative at pH 7) to Amino -NH2 (basic, positive at pH 7) to Methyl -CH3 (nonpolar, hydrophobic) to Phosphate (charged, energy transfer)."
-     },
-     {
-      "chapter": "Part 3",
-      "title": "Isomers as evidence",
-      "items": [
-       [
-        "Isomers as evidence",
-        "Structural isomers share a formula but differ in connections; geometric isomers differ around double bonds; enantiomers are mirror images that enzymes often distinguish completely, using one form and ignoring the other."
-       ],
-       [
-        "Part 3",
-        "The existence of enantiomer-specific enzymes is strong evidence that molecular recognition reads three-dimensional shape, not just chemical composition, a principle that recurs in receptors, transporters, and drug action."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Structural isomers share a formula but differ in connections; geometric isomers differ around double bonds; enantiomers are mirror images that enzymes often distinguish completely, using one form and ignoring the other. The existence of enantiomer-specific enzymes is strong evidence that molecular recognition reads three-dimensional shape, not just chemical composition, a principle that recurs in receptors, transporters, and drug action."
-     },
-     {
-      "chapter": "Part 3",
-      "title": "Spectroscopy and structure",
-      "items": [
-       [
-        "Spectroscopy and structure",
-        "Structures are established by converging methods: mass spectrometry gives formula and fragments, NMR reports atom environments and connections, and crystallography or cryo-electron microscopy gives three-dimensional arrangement."
-       ],
-       [
-        "Part 3",
-        "Each method has blind spots, such as mass spectrometry struggling to distinguish isomers, so confident assignment combines orthogonal evidence."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Structures are established by converging methods: mass spectrometry gives formula and fragments, NMR reports atom environments and connections, and crystallography or cryo-electron microscopy gives three-dimensional arrangement. Each method has blind spots, such as mass spectrometry struggling to distinguish isomers, so confident assignment combines orthogonal evidence. Knowing what a method cannot distinguish is part of reading structural claims critically."
-     },
-     {
-      "chapter": "Part 4",
-      "title": "Limits of group-based prediction",
-      "items": [
-       [
-        "Limits of group-based prediction",
-        "Functional groups predict tendencies, not certainties, because neighbors alter pKa and reactivity, and three-dimensional folding can bury a polar group away from water."
-       ],
-       [
-        "Part 4",
-        "A hydroxyl inside a protein core behaves differently from one on the surface."
-       ],
-       [
-        "Aldehyde versus ketone?",
-        "Carbonyl at a chain end is an aldehyde; inside the chain it is a ketone."
-       ]
-      ],
-      "diagramId": "d2",
-      "narration": "Functional groups predict tendencies, not certainties, because neighbors alter pKa and reactivity, and three-dimensional folding can bury a polar group away from water. A hydroxyl inside a protein core behaves differently from one on the surface. Group reading is therefore a first hypothesis about behavior, refined by context, conformation, and measurement in the actual environment. Arrangement changes recognition and behavior. The diagram runs from Glucose (aldehyde sugar) to Fructose (ketone sugar) to Enantiomer pair (mirror images) to Enzyme (selects one form)."
-     },
-     {
-      "chapter": "Part 4",
-      "title": "Same formula, same molecule",
-      "items": [
-       [
-        "Same formula, same molecule",
-        "Assuming identical formulas mean identical substances fails for isomers: glucose, fructose, and galactose share C6H12O6 yet differ in sweetness, metabolism, and recognition."
-       ],
-       [
-        "Part 4",
-        "Always ask about arrangement, especially around double bonds and chiral centers, before predicting biological behavior from composition."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Assuming identical formulas mean identical substances fails for isomers: glucose, fructose, and galactose share C6H12O6 yet differ in sweetness, metabolism, and recognition. Always ask about arrangement, especially around double bonds and chiral centers, before predicting biological behavior from composition. Formula is a constraint on structure, never a complete description of it."
-     },
-     {
-      "chapter": "Part 4",
-      "title": "Organic does not mean harmless or natural",
-      "items": [
-       [
-        "Organic does not mean harmless or natural",
-        "In chemistry, organic simply means carbon-based; it carries no implication about safety, origin, or health effects."
-       ],
-       [
-        "Part 4",
-        "Synthetic and naturally produced molecules with identical structure are chemically identical."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "In chemistry, organic simply means carbon-based; it carries no implication about safety, origin, or health effects. Synthetic and naturally produced molecules with identical structure are chemically identical. Keeping the technical meaning separate from marketing usage prevents category errors when evaluating claims about foods, supplements, or materials later in the course."
-     },
-     {
-      "chapter": "Worked reasoning",
-      "title": "Reading a structure by its groups",
-      "items": [
-       [
-        "Reading a structure by its groups",
-        "Work through an unfamiliar molecule in a fixed order."
-       ],
-       [
-        "In this unit",
-        "First find the carbon skeleton and ask whether it is mostly hydrocarbon, because long unbranched chains behave like oils whatever small group sits at one end."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Work through an unfamiliar molecule in a fixed order. First find the carbon skeleton and ask whether it is mostly hydrocarbon, because long unbranched chains behave like oils whatever small group sits at one end. Next mark every heteroatom: oxygens and nitrogens bring polarity, and their exact arrangement decides whether the group donates hydrogen bonds, accepts them, or does both. Then assign charges at the pH of interest, remembering that a carboxylic acid is usually deprotonated and negative near neutrality while an amine is usually protonated and positive, so an amino acid carries both charges at once. Only after that should you predict solubility or membrane partitioning, because the balance between the hydrocarbon portion and the polar or charged portion, not either alone, sets the behavior. A fatty acid illustrates the tension: its carboxylate head is comfortable in water, yet a fourteen-carbon tail dominates and drives it into membranes or micelles. Shorten the tail to two carbons and the same head group gives a freely soluble molecule. The lesson generalizes: functional groups name the chemistry, but proportions decide the physics. Two molecules can share every group and still partition differently because one carries more hydrocarbon surface per polar group."
-     },
-     {
-      "chapter": "Worked reasoning",
-      "title": "Isomers: same formula, different molecule",
-      "items": [
-       [
-        "Isomers: same formula, different molecule",
-        "A molecular formula is an inventory, not an identity."
-       ],
-       [
-        "In this unit",
-        "Glucose and fructose share the formula C6H12O6, yet one is an aldehyde sugar and the other a ketone sugar, they are handled by different enzymes, and they taste and react differently."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "A molecular formula is an inventory, not an identity. Glucose and fructose share the formula C6H12O6, yet one is an aldehyde sugar and the other a ketone sugar, they are handled by different enzymes, and they taste and react differently. Mirror-image isomers make the point even more sharply: an enzyme active site is itself asymmetric, so it can bind one handedness tightly and ignore the other, even though the two have identical formulas, identical bond energies, and identical behavior in an achiral solvent. This is why drawing conventions matter. A line-angle structure that hides hydrogens still encodes connectivity and, with wedge and dash bonds, handedness; flattening that information away loses the very feature a protein recognizes. When a problem gives only a formula, the honest answer is often a family of possibilities, and counting degrees of unsaturation narrows that family by telling you how many rings and pi bonds the formula permits. Structure determination methods exist precisely because formula plus group inventory underdetermines the molecule. In biology the stakes are concrete: a single inverted center in a sugar or amino acid can convert a nutrient into a molecule the cell cannot use, with no change in composition at all. Synthetic structures described in words: (A) HO-CH2-CH(OH)-CH(OH)-CH2-OH; (B) CH3-(CH2)14-COOH; (C) H2N-CH2-COOH at pH 7; (D) a six-carbon ring with five -OH groups and one -CH2OH. For each: name the functional groups, predict water solubility or membrane partitioning, and give net charge at pH 7. Explain one case where arrangement, not formula, decides behavior."
-     },
-     {
-      "chapter": "Synthesis",
-      "title": "Putting the pieces together",
-      "items": [
-       [
-        "Putting the pieces together",
-        "Carbon forms four covalent bonds, building chains, branches, and rings whose properties are set by attached functional groups."
-       ],
-       [
-        "In one line",
-        "Hydroxyl, carbonyl, carboxyl, amino, sulfhydryl, phosphate, and methyl groups confer polarity, charge, and reactivity, while isomers show that arrangement, not just composition, determines biological behavior."
-       ]
-      ],
-      "diagramId": "d2",
-      "narration": "Carbon forms four covalent bonds, building chains, branches, and rings whose properties are set by attached functional groups. Hydroxyl, carbonyl, carboxyl, amino, sulfhydryl, phosphate, and methyl groups confer polarity, charge, and reactivity, while isomers show that arrangement, not just composition, determines biological behavior. Why is carbon the backbone element of life? Four covalent bonds, stable self-linking, and varied geometry enable huge structural diversity. Aldehyde versus ketone? Carbonyl at a chain end is an aldehyde; inside the chain it is a ketone. Charge of a carboxyl group at pH 7? Negative: it has lost its proton to become a carboxylate. What does a sulfhydryl group enable? Oxidation to a disulfide cross-link stabilizing protein structure. What is an enantiomer? A non-superimposable mirror image; enzymes often use only one form. Why are unsaturated fats liquid? Cis double bonds kink chains, disrupting packing and lowering melting point. What is a zwitterion? A molecule with both positive and negative groups but zero net charge. What does degree of unsaturation count? Rings plus pi bonds implied by a molecular formula. Why do line-angle drawings mislead beginners? Carbons and hydrogens are implied; valence counting recovers them."
-     }
-    ]
-   }
-  },
   "fingerprint": "d989f39b7cfc405386f7d29e0bb61b150114bdd8859c442208b428e1f840a171"
  },
  {
@@ -2094,7 +1082,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
   "sectionId": "foundations",
   "title": "Diffusion, osmosis & electrochemical gradients: transport without motors",
   "question": "How do molecules and water move when no motor pushes them, and why does distance change everything?",
-  "summary": "Diffusion spreads molecules down concentration gradients through random motion, with times growing as distance squared. Osmosis moves water toward higher solute concentration, and combined chemical plus electrical gradients set the driving force on ions across membranes.",
   "entry": {
    "invitation": "Inside a cell, molecules constantly jiggle and wander, and that random motion alone does a surprising amount of transport work.",
    "whyItMatters": "Diffusion and osmosis explain why cells are small, why membranes need channels, and how ion gradients store energy that later units spend on signaling and ATP synthesis.",
@@ -2119,9 +1106,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "phillips-physical-biology2",
         "locator": "Ch. 13"
        }
-      ],
-      "claimIds": [
-       "C01"
       ]
      },
      {
@@ -2132,9 +1116,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "alberts-mbc7",
         "locator": "Ch. 11"
        }
-      ],
-      "claimIds": [
-       "C02"
       ]
      },
      {
@@ -2145,9 +1126,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "campbell13",
         "locator": "Ch. 7"
        }
-      ],
-      "claimIds": [
-       "C03"
       ]
      },
      {
@@ -2158,9 +1136,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "alberts-mbc7",
         "locator": "Ch. 11-12"
        }
-      ],
-      "claimIds": [
-       "C04"
       ]
      }
     ]
@@ -2177,9 +1152,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "milo-phillips-numbers",
         "locator": "Ch. on diffusion"
        }
-      ],
-      "claimIds": [
-       "C05"
       ]
      },
      {
@@ -2190,9 +1162,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "phillips-physical-biology2",
         "locator": "Ch. 13"
        }
-      ],
-      "claimIds": [
-       "C06"
       ]
      },
      {
@@ -2203,9 +1172,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "alberts-mbc7",
         "locator": "Ch. 12"
        }
-      ],
-      "claimIds": [
-       "C07"
       ]
      }
     ]
@@ -2222,9 +1188,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "phillips-physical-biology2",
         "locator": "Ch. 13"
        }
-      ],
-      "claimIds": [
-       "C08"
       ]
      },
      {
@@ -2235,9 +1198,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "campbell13",
         "locator": "Ch. 7"
        }
-      ],
-      "claimIds": [
-       "C09"
       ]
      },
      {
@@ -2248,9 +1208,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "alberts-mbc7",
         "locator": "Ch. 11-12"
        }
-      ],
-      "claimIds": [
-       "C10"
       ]
      }
     ]
@@ -2267,9 +1224,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "campbell13",
         "locator": "Ch. 7"
        }
-      ],
-      "claimIds": [
-       "C11"
       ]
      },
      {
@@ -2280,9 +1234,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "campbell13",
         "locator": "Ch. 7"
        }
-      ],
-      "claimIds": [
-       "C12"
       ]
      },
      {
@@ -2293,9 +1244,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "alberts-mbc7",
         "locator": "Ch. 12"
        }
-      ],
-      "claimIds": [
-       "C13"
       ]
      }
     ]
@@ -2401,9 +1349,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "phillips-physical-biology2",
       "locator": "Ch. 13"
      }
-    ],
-    "claimIds": [
-     "C01"
     ]
    },
    {
@@ -2415,9 +1360,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "milo-phillips-numbers",
       "locator": "Ch. on diffusion"
      }
-    ],
-    "claimIds": [
-     "C02"
     ]
    },
    {
@@ -2429,9 +1371,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "campbell13",
       "locator": "Ch. 7"
      }
-    ],
-    "claimIds": [
-     "C03"
     ]
    },
    {
@@ -2443,9 +1382,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "alberts-mbc7",
       "locator": "Ch. 12"
      }
-    ],
-    "claimIds": [
-     "C04"
     ]
    },
    {
@@ -2457,9 +1393,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "alberts-mbc7",
       "locator": "Ch. 12"
      }
-    ],
-    "claimIds": [
-     "C05"
     ]
    },
    {
@@ -2471,9 +1404,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "alberts-mbc7",
       "locator": "Ch. 11"
      }
-    ],
-    "claimIds": [
-     "C06"
     ]
    },
    {
@@ -2485,9 +1415,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "phillips-physical-biology2",
       "locator": "Ch. 13"
      }
-    ],
-    "claimIds": [
-     "C07"
     ]
    },
    {
@@ -2499,9 +1426,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "campbell13",
       "locator": "Ch. 7"
      }
-    ],
-    "claimIds": [
-     "C08"
     ]
    },
    {
@@ -2513,9 +1437,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "alberts-mbc7",
       "locator": "Ch. 12"
      }
-    ],
-    "claimIds": [
-     "C09"
     ]
    }
   ],
@@ -2536,9 +1457,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "milo-phillips-numbers",
       "locator": "Ch. on diffusion"
      }
-    ],
-    "claimIds": [
-     "C01"
     ]
    },
    {
@@ -2557,9 +1475,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "campbell13",
       "locator": "Ch. 7"
      }
-    ],
-    "claimIds": [
-     "C02"
     ]
    },
    {
@@ -2578,9 +1493,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "alberts-mbc7",
       "locator": "Ch. 12"
      }
-    ],
-    "claimIds": [
-     "C03"
     ]
    },
    {
@@ -2599,9 +1511,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "phillips-physical-biology2",
       "locator": "Ch. 13"
      }
-    ],
-    "claimIds": [
-     "C04"
     ]
    },
    {
@@ -2620,9 +1529,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "campbell13",
       "locator": "Ch. 7"
      }
-    ],
-    "claimIds": [
-     "C05"
     ]
    },
    {
@@ -2641,9 +1547,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "milo-phillips-numbers",
       "locator": "Ch. on diffusion"
      }
-    ],
-    "claimIds": [
-     "C06"
     ]
    },
    {
@@ -2662,9 +1565,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "alberts-mbc7",
       "locator": "Ch. 12"
      }
-    ],
-    "claimIds": [
-     "C07"
     ]
    }
   ],
@@ -2712,424 +1612,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
     "note": "Diffusion time anchors across scales."
    }
   ],
-  "lecture": {
-   "short": {
-    "slides": [
-     {
-      "chapter": "Opening",
-      "title": "Diffusion, osmosis & electrochemical gradients: transport without motors",
-      "items": [
-       [
-        "How do molecules and water move when no motor pushes them, and why does distance change everything?",
-        "Molecules in solution move randomly from thermal motion, and where concentration is higher, more molecules wander away than return, producing net diffusion down the gradient without any motor."
-       ],
-       [
-        "Why it matters",
-        "Diffusion and osmosis explain why cells are small, why membranes need channels, and how ion gradients store energy that later units spend on signaling and ATP synthesis."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Inside a cell, molecules constantly jiggle and wander, and that random motion alone does a surprising amount of transport work. Molecules in solution move randomly from thermal motion, and where concentration is higher, more molecules wander away than return, producing net diffusion down the gradient without any motor. The time to diffuse grows with the square of distance, so diffusion is fast across a cell but hopeless across a body. Water crosses membranes toward higher solute concentration in osmosis, generating pressure when volume is constrained. For ions, electrical attraction adds to the concentration drive, giving an electrochemical gradient whose balance point is an equilibrium potential. Cells build and exploit these gradients with pumps and channels, but the gradients themselves are physics, available without further energy input once established. In practical terms, diffusion spreads molecules down concentration gradients through random motion, with times growing as distance squared. Osmosis moves water toward higher solute concentration, and combined chemical plus electrical gradients set the driving force on ions across membranes."
-     },
-     {
-      "chapter": "How it works",
-      "title": "Random motion, net flow",
-      "items": [
-       [
-        "Random motion, net flow",
-        "Each molecule moves randomly, yet a concentration difference produces net flux because more molecules start on the crowded side."
-       ],
-       [
-        "How it works",
-        "Fick's law states flux is proportional to the concentration gradient and to a diffusion coefficient that falls with molecular size and solvent viscosity."
-       ],
-       [
-        "Diffusion time versus distance",
-        "Time grows with distance squared: fast in cells, slow across tissues."
-       ]
-      ],
-      "diagramId": "d1",
-      "narration": "Each molecule moves randomly, yet a concentration difference produces net flux because more molecules start on the crowded side. Fick's law states flux is proportional to the concentration gradient and to a diffusion coefficient that falls with molecular size and solvent viscosity. No energy is consumed by diffusion itself; the gradient, built earlier by other processes, is what dissipates as molecules spread. Time grows with distance squared: fast in cells, slow across tissues. The diagram runs from Cell scale (micrometers, fast) to Tissue scale (millimeters, slow) to Body scale (circulation needed)."
-     },
-     {
-      "chapter": "Quantitative reasoning",
-      "title": "Time scales as distance squared",
-      "items": [
-       [
-        "Time scales as distance squared",
-        "Mean squared displacement grows linearly with time, so diffusion time scales as distance squared divided by diffusion coefficient."
-       ],
-       [
-        "Quantitative reasoning",
-        "A small molecule with D near 500 square micrometers per second crosses 10 micrometers in about a tenth of a second, but 1 millimeter takes roughly a thousand seconds."
-       ],
-       [
-        "Osmosis across a membrane",
-        "Water moves toward higher solute concentration until pressure balances."
-       ]
-      ],
-      "diagramId": "d2",
-      "narration": "Mean squared displacement grows linearly with time, so diffusion time scales as distance squared divided by diffusion coefficient. A small molecule with D near 500 square micrometers per second crosses 10 micrometers in about a tenth of a second, but 1 millimeter takes roughly a thousand seconds. That quadratic penalty is why large organisms need circulation and why cells keep distances short. Water moves toward higher solute concentration until pressure balances. The diagram runs from Dilute side (more water) to Concentrated side (more solute) to Membrane (water passes, solute blocked) to Pressure (balances drive)."
-     },
-     {
-      "chapter": "Evidence and limits",
-      "title": "Evidence from tracking",
-      "items": [
-       [
-        "Evidence from tracking",
-        "Single-molecule tracking and fluorescence recovery after photobleaching measure diffusion coefficients inside living cells directly, confirming random-walk statistics while revealing crowding and binding that slow effective motion."
-       ],
-       [
-        "Evidence and limits",
-        "Agreement with distance-squared scaling across scales supports the model; systematic deviations identify barriers, corrals, or active transport that pure diffusion cannot explain, directing the next mechanistic question."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Single-molecule tracking and fluorescence recovery after photobleaching measure diffusion coefficients inside living cells directly, confirming random-walk statistics while revealing crowding and binding that slow effective motion. Agreement with distance-squared scaling across scales supports the model; systematic deviations identify barriers, corrals, or active transport that pure diffusion cannot explain, directing the next mechanistic question."
-     },
-     {
-      "chapter": "Common errors",
-      "title": "Diffusion is not directed travel",
-      "items": [
-       [
-        "Diffusion is not directed travel",
-        "Individual molecules do not aim for low concentration; net flow emerges statistically from random motion."
-       ],
-       [
-        "Common errors",
-        "Saying molecules want to spread invites errors, such as expecting diffusion to stop when concentrations equalize at the molecular level."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Individual molecules do not aim for low concentration; net flow emerges statistically from random motion. Saying molecules want to spread invites errors, such as expecting diffusion to stop when concentrations equalize at the molecular level. Motion continues at equilibrium; only net flux vanishes, exactly as with reversible reactions reaching equilibrium."
-     },
-     {
-      "chapter": "Worked reasoning",
-      "title": "The distance-squared rule in practice",
-      "items": [
-       [
-        "The distance-squared rule in practice",
-        "Diffusion is superb over micrometres and hopeless over millimetres, and the square law is the whole story."
-       ],
-       [
-        "In this unit",
-        "With a diffusion coefficient of about 400 square micrometres per second for a small molecule in water, crossing one micrometre takes roughly a millisecond, crossing ten micrometres takes about a tenth of a second, and crossing one hundred micrometres takes more than ten seconds."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Diffusion is superb over micrometres and hopeless over millimetres, and the square law is the whole story. With a diffusion coefficient of about 400 square micrometres per second for a small molecule in water, crossing one micrometre takes roughly a millisecond, crossing ten micrometres takes about a tenth of a second, and crossing one hundred micrometres takes more than ten seconds. Each tenfold increase in distance costs a hundredfold increase in time. A bacterium a micrometre long can therefore rely on diffusion to distribute metabolites, while a large animal cell must use cytoplasmic streaming, motor-driven transport, or internal membrane systems to move materials across tens of micrometres in reasonable time. Multicellular organisms add circulation for the same reason: no amount of waiting lets diffusion supply oxygen across centimetres of tissue. The rule also explains why signaling by a released molecule works over short ranges and blurs over long ones, since arrival times spread out as distance grows. Whenever a mechanism invokes diffusion, check the distance first and square it. If the implied time is longer than the biological process it is supposed to serve, the mechanism needs help from flow, motors, or a shorter path, and the interesting biology usually lies in that help."
-     },
-     {
-      "chapter": "Practice",
-      "title": "Apply it",
-      "items": [
-       [
-        "Diffusion times and osmotic direction",
-        "Synthetic values: small-molecule D = 400 um^2/s; use t approx x^2/(2D)."
-       ],
-       [
-        "What to produce",
-        "A worked answer that shows its method, states its assumptions, and gives units where quantities are involved."
-       ]
-      ],
-      "diagramId": "d2",
-      "narration": "Synthetic values: small-molecule D = 400 um^2/s; use t approx x^2/(2D). (a) Times for x = 1, 10, 100, 1000 um. (b) A cell (internal solute 300 mOsm) sits in 150 mOsm, then 600 mOsm solution: water direction and volume change each time. (c) Code: random-walk simulation in 1D, verify mean squared displacement grows linearly with steps. (d) Potassium ratio inside:outside 30:1; estimate equilibrium potential sign and rough magnitude."
-     },
-     {
-      "chapter": "Close",
-      "title": "What to carry forward",
-      "items": [
-       [
-        "What to carry forward",
-        "Diffusion spreads molecules down concentration gradients through random motion, with times growing as distance squared."
-       ],
-       [
-        "In one line",
-        "Osmosis moves water toward higher solute concentration, and combined chemical plus electrical gradients set the driving force on ions across membranes."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Diffusion spreads molecules down concentration gradients through random motion, with times growing as distance squared. Osmosis moves water toward higher solute concentration, and combined chemical plus electrical gradients set the driving force on ions across membranes. Diffusion and osmosis explain why cells are small, why membranes need channels, and how ion gradients store energy that later units spend on signaling and ATP synthesis."
-     }
-    ]
-   },
-   "deep": {
-    "slides": [
-     {
-      "chapter": "Opening",
-      "title": "Diffusion, osmosis & electrochemical gradients: transport without motors",
-      "items": [
-       [
-        "Diffusion, osmosis & electrochemical gradients: transport without motors",
-        "Inside a cell, molecules constantly jiggle and wander, and that random motion alone does a surprising amount of transport work."
-       ],
-       [
-        "Opening",
-        "Diffusion and osmosis explain why cells are small, why membranes need channels, and how ion gradients store energy that later units spend on signaling and ATP synthesis."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Inside a cell, molecules constantly jiggle and wander, and that random motion alone does a surprising amount of transport work. Diffusion and osmosis explain why cells are small, why membranes need channels, and how ion gradients store energy that later units spend on signaling and ATP synthesis. Molecules in solution move randomly from thermal motion, and where concentration is higher, more molecules wander away than return, producing net diffusion down the gradient without any motor. The time to diffuse grows with the square of distance, so diffusion is fast across a cell but hopeless across a body. Water crosses membranes toward higher solute concentration in osmosis, generating pressure when volume is constrained. For ions, electrical attraction adds to the concentration drive, giving an electrochemical gradient whose balance point is an equilibrium potential. Cells build and exploit these gradients with pumps and channels, but the gradients themselves are physics, available without further energy input once established. In practical terms, diffusion spreads molecules down concentration gradients through random motion, with times growing as distance squared. Osmosis moves water toward higher solute concentration, and combined chemical plus electrical gradients set the driving force on ions across membranes. Inside a cell, molecules constantly jiggle and wander, and that random motion alone does a surprising amount of transport work. Diffusion and osmosis explain why cells are small, why membranes need channels, and how ion gradients store energy that later units spend on signaling and ATP synthesis. Molecules in solution move randomly from thermal motion, and where concentration is higher, more molecules wander away than return, producing net diffusion down the gradient without any motor. The time to diffuse grows with the square of distance, so diffusion is fast across a cell but hopeless across a body. Water crosses membranes toward higher solute concentration in osmosis, generating pressure when volume is constrained."
-     },
-     {
-      "chapter": "Part 1",
-      "title": "Random motion, net flow",
-      "items": [
-       [
-        "Random motion, net flow",
-        "Each molecule moves randomly, yet a concentration difference produces net flux because more molecules start on the crowded side."
-       ],
-       [
-        "Part 1",
-        "Fick's law states flux is proportional to the concentration gradient and to a diffusion coefficient that falls with molecular size and solvent viscosity."
-       ],
-       [
-        "Diffusion time versus distance",
-        "Time grows with distance squared: fast in cells, slow across tissues."
-       ]
-      ],
-      "diagramId": "d1",
-      "narration": "Each molecule moves randomly, yet a concentration difference produces net flux because more molecules start on the crowded side. Fick's law states flux is proportional to the concentration gradient and to a diffusion coefficient that falls with molecular size and solvent viscosity. No energy is consumed by diffusion itself; the gradient, built earlier by other processes, is what dissipates as molecules spread. Time grows with distance squared: fast in cells, slow across tissues. The diagram runs from Cell scale (micrometers, fast) to Tissue scale (millimeters, slow) to Body scale (circulation needed)."
-     },
-     {
-      "chapter": "Part 1",
-      "title": "Membranes as barriers",
-      "items": [
-       [
-        "Membranes as barriers",
-        "Lipid bilayers pass small nonpolar molecules readily, slow polar molecules, and nearly block ions, whose charge makes entering the oily core costly."
-       ],
-       [
-        "Part 1",
-        "Channels and transporters therefore decide which gradients dissipate quickly and which persist."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Lipid bilayers pass small nonpolar molecules readily, slow polar molecules, and nearly block ions, whose charge makes entering the oily core costly. Channels and transporters therefore decide which gradients dissipate quickly and which persist. Membrane permeability, area, and gradient together set flux, so regulating channel opening regulates transport without changing the underlying physics of diffusion."
-     },
-     {
-      "chapter": "Part 1",
-      "title": "Osmosis and water potential",
-      "items": [
-       [
-        "Osmosis and water potential",
-        "Water moves across a selectively permeable membrane toward the side with higher solute concentration, diluting it, until pressure or equal concentration balances the drive."
-       ],
-       [
-        "Part 1",
-        "Plant cells use turgor pressure against their walls; animal cells must pump solutes to avoid swelling in dilute surroundings."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Water moves across a selectively permeable membrane toward the side with higher solute concentration, diluting it, until pressure or equal concentration balances the drive. Plant cells use turgor pressure against their walls; animal cells must pump solutes to avoid swelling in dilute surroundings. Osmotic pressure for dilute solutions follows a gas-like law, proportional to solute concentration and temperature."
-     },
-     {
-      "chapter": "Part 2",
-      "title": "Electrochemical gradients",
-      "items": [
-       [
-        "Electrochemical gradients",
-        "An ion feels both a concentration drive and an electrical drive from membrane potential, typically inside negative."
-       ],
-       [
-        "Part 2",
-        "Its equilibrium potential is where the two cancel, given by the Nernst relation from the concentration ratio."
-       ],
-       [
-        "Osmosis across a membrane",
-        "Water moves toward higher solute concentration until pressure balances."
-       ]
-      ],
-      "diagramId": "d2",
-      "narration": "An ion feels both a concentration drive and an electrical drive from membrane potential, typically inside negative. Its equilibrium potential is where the two cancel, given by the Nernst relation from the concentration ratio. When membrane potential differs from an ion's equilibrium potential, opening channels lets that ion flow, changing voltage, which is the physical basis of electrical signaling. Water moves toward higher solute concentration until pressure balances. The diagram runs from Dilute side (more water) to Concentrated side (more solute) to Membrane (water passes, solute blocked) to Pressure (balances drive)."
-     },
-     {
-      "chapter": "Part 2",
-      "title": "Time scales as distance squared",
-      "items": [
-       [
-        "Time scales as distance squared",
-        "Mean squared displacement grows linearly with time, so diffusion time scales as distance squared divided by diffusion coefficient."
-       ],
-       [
-        "Part 2",
-        "A small molecule with D near 500 square micrometers per second crosses 10 micrometers in about a tenth of a second, but 1 millimeter takes roughly a thousand seconds."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Mean squared displacement grows linearly with time, so diffusion time scales as distance squared divided by diffusion coefficient. A small molecule with D near 500 square micrometers per second crosses 10 micrometers in about a tenth of a second, but 1 millimeter takes roughly a thousand seconds. That quadratic penalty is why large organisms need circulation and why cells keep distances short."
-     },
-     {
-      "chapter": "Part 2",
-      "title": "Flux arithmetic",
-      "items": [
-       [
-        "Flux arithmetic",
-        "Flux equals permeability times area times concentration difference for membrane transport in simple cases, so doubling area or gradient doubles flow."
-       ],
-       [
-        "Part 2",
-        "Comparing terms identifies the bottleneck: a steep gradient across a tiny, low-permeability membrane still yields small total transport."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Flux equals permeability times area times concentration difference for membrane transport in simple cases, so doubling area or gradient doubles flow. Comparing terms identifies the bottleneck: a steep gradient across a tiny, low-permeability membrane still yields small total transport. Quantitative comparison of gradient, area, and permeability replaces vague claims that a substance simply diffuses in or out."
-     },
-     {
-      "chapter": "Part 3",
-      "title": "Nernst numbers",
-      "items": [
-       [
-        "Nernst numbers",
-        "At 37 degrees Celsius, a tenfold concentration ratio for a singly charged ion gives an equilibrium potential near 61 millivolts, sign depending on direction and charge."
-       ],
-       [
-        "Part 3",
-        "Potassium, concentrated inside cells, has an equilibrium potential near minus 90 millivolts; sodium, concentrated outside, near plus 60."
-       ],
-       [
-        "State Fick's law in words.",
-        "Flux is proportional to diffusion coefficient and concentration gradient."
-       ]
-      ],
-      "diagramId": "d1",
-      "narration": "At 37 degrees Celsius, a tenfold concentration ratio for a singly charged ion gives an equilibrium potential near 61 millivolts, sign depending on direction and charge. Potassium, concentrated inside cells, has an equilibrium potential near minus 90 millivolts; sodium, concentrated outside, near plus 60. These numbers, computed from ratios alone, frame resting potential and action-potential reasoning in later units. Time grows with distance squared: fast in cells, slow across tissues. The diagram runs from Cell scale (micrometers, fast) to Tissue scale (millimeters, slow) to Body scale (circulation needed)."
-     },
-     {
-      "chapter": "Part 3",
-      "title": "Evidence from tracking",
-      "items": [
-       [
-        "Evidence from tracking",
-        "Single-molecule tracking and fluorescence recovery after photobleaching measure diffusion coefficients inside living cells directly, confirming random-walk statistics while revealing crowding and binding that slow effective motion."
-       ],
-       [
-        "Part 3",
-        "Agreement with distance-squared scaling across scales supports the model; systematic deviations identify barriers, corrals, or active transport that pure diffusion cannot explain, directing the next mechanistic question."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Single-molecule tracking and fluorescence recovery after photobleaching measure diffusion coefficients inside living cells directly, confirming random-walk statistics while revealing crowding and binding that slow effective motion. Agreement with distance-squared scaling across scales supports the model; systematic deviations identify barriers, corrals, or active transport that pure diffusion cannot explain, directing the next mechanistic question."
-     },
-     {
-      "chapter": "Part 3",
-      "title": "Osmosis in practice",
-      "items": [
-       [
-        "Osmosis in practice",
-        "Red blood cells swell and burst in dilute solution and shrink in concentrated solution, classic evidence that water, not solute, crosses fastest and that membranes are selectively permeable."
-       ],
-       [
-        "Part 3",
-        "Plant wilting and turgor recovery show the same physics against a wall."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Red blood cells swell and burst in dilute solution and shrink in concentrated solution, classic evidence that water, not solute, crosses fastest and that membranes are selectively permeable. Plant wilting and turgor recovery show the same physics against a wall. Quantitative osmotic measurements historically yielded solute molecular weights, an early triumph of colligative-property reasoning in biology."
-     },
-     {
-      "chapter": "Part 4",
-      "title": "Limits of gradient reasoning",
-      "items": [
-       [
-        "Limits of gradient reasoning",
-        "Gradients alone do not specify rates without permeabilities, nor do equilibrium potentials describe cells where several ions move simultaneously through competing conductances."
-       ],
-       [
-        "Part 4",
-        "Crowding, binding, and unstirred layers further separate textbook values from cellular reality."
-       ],
-       [
-        "How does diffusion time scale with distance?",
-        "With distance squared; ten times farther takes about a hundred times longer."
-       ]
-      ],
-      "diagramId": "d2",
-      "narration": "Gradients alone do not specify rates without permeabilities, nor do equilibrium potentials describe cells where several ions move simultaneously through competing conductances. Crowding, binding, and unstirred layers further separate textbook values from cellular reality. Gradient reasoning gives direction and driving force; measured conductances and fluxes are needed for quantitative prediction of actual transport. Water moves toward higher solute concentration until pressure balances. The diagram runs from Dilute side (more water) to Concentrated side (more solute) to Membrane (water passes, solute blocked) to Pressure (balances drive)."
-     },
-     {
-      "chapter": "Part 4",
-      "title": "Diffusion is not directed travel",
-      "items": [
-       [
-        "Diffusion is not directed travel",
-        "Individual molecules do not aim for low concentration; net flow emerges statistically from random motion."
-       ],
-       [
-        "Part 4",
-        "Saying molecules want to spread invites errors, such as expecting diffusion to stop when concentrations equalize at the molecular level."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Individual molecules do not aim for low concentration; net flow emerges statistically from random motion. Saying molecules want to spread invites errors, such as expecting diffusion to stop when concentrations equalize at the molecular level. Motion continues at equilibrium; only net flux vanishes, exactly as with reversible reactions reaching equilibrium."
-     },
-     {
-      "chapter": "Part 4",
-      "title": "Osmosis direction errors",
-      "items": [
-       [
-        "Osmosis direction errors",
-        "Water moves toward higher solute concentration, equivalently toward lower water concentration; reversing this is the classic error."
-       ],
-       [
-        "Part 4",
-        "Anchoring on solute, salt draws water, prevents the flip."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Water moves toward higher solute concentration, equivalently toward lower water concentration; reversing this is the classic error. Anchoring on solute, salt draws water, prevents the flip. In tonicity language, a hypertonic surroundings draws water out of a cell, while hypotonic surroundings drives water in, regardless of which specific solute creates the difference."
-     },
-     {
-      "chapter": "Worked reasoning",
-      "title": "The distance-squared rule in practice",
-      "items": [
-       [
-        "The distance-squared rule in practice",
-        "Diffusion is superb over micrometres and hopeless over millimetres, and the square law is the whole story."
-       ],
-       [
-        "In this unit",
-        "With a diffusion coefficient of about 400 square micrometres per second for a small molecule in water, crossing one micrometre takes roughly a millisecond, crossing ten micrometres takes about a tenth of a second, and crossing one hundred micrometres takes more than ten seconds."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Diffusion is superb over micrometres and hopeless over millimetres, and the square law is the whole story. With a diffusion coefficient of about 400 square micrometres per second for a small molecule in water, crossing one micrometre takes roughly a millisecond, crossing ten micrometres takes about a tenth of a second, and crossing one hundred micrometres takes more than ten seconds. Each tenfold increase in distance costs a hundredfold increase in time. A bacterium a micrometre long can therefore rely on diffusion to distribute metabolites, while a large animal cell must use cytoplasmic streaming, motor-driven transport, or internal membrane systems to move materials across tens of micrometres in reasonable time. Multicellular organisms add circulation for the same reason: no amount of waiting lets diffusion supply oxygen across centimetres of tissue. The rule also explains why signaling by a released molecule works over short ranges and blurs over long ones, since arrival times spread out as distance grows. Whenever a mechanism invokes diffusion, check the distance first and square it. If the implied time is longer than the biological process it is supposed to serve, the mechanism needs help from flow, motors, or a shorter path, and the interesting biology usually lies in that help."
-     },
-     {
-      "chapter": "Worked reasoning",
-      "title": "Water follows solute, and voltage follows ions",
-      "items": [
-       [
-        "Water follows solute, and voltage follows ions",
-        "Osmosis is often stated backward, so anchor it to water potential."
-       ],
-       [
-        "In this unit",
-        "Water moves toward the side where its own potential is lower, which is the side with more dissolved solute, assuming pressure is equal."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Osmosis is often stated backward, so anchor it to water potential. Water moves toward the side where its own potential is lower, which is the side with more dissolved solute, assuming pressure is equal. A cell with 300 milliosmoles inside placed in a 150 milliosmole solution therefore gains water and swells; placed in 600 milliosmoles it loses water and shrinks. Animal cells, lacking a rigid wall, must regulate volume actively or burst and shrivel with their surroundings, whereas plant cells use wall pressure to stop influx and generate turgor. Ions add an electrical term to the same logic. Potassium is concentrated inside most cells, so it tends to leak out down its concentration gradient, leaving the interior negative until the electrical pull back balances the chemical push out. That balance point, the equilibrium potential, is near minus ninety millivolts for a thirty-to-one potassium ratio at body temperature. Real membrane potentials sit close to the potassium value because resting membranes are most permeable to potassium. Change the outside potassium concentration and the voltage shifts predictably, which is why extracellular potassium is so tightly controlled in animals: a few millimolar of change moves every excitable cell's resting voltage at once. Synthetic values: small-molecule D = 400 um^2/s; use t approx x^2/(2D). (a) Times for x = 1, 10, 100, 1000 um. (b) A cell (internal solute 300 mOsm) sits in 150 mOsm, then 600 mOsm solution: water direction and volume change each time. (c) Code: random-walk simulation in 1D, verify mean squared displacement grows linearly with steps. (d) Potassium ratio inside:outside 30:1; estimate equilibrium potential sign and rough magnitude."
-     },
-     {
-      "chapter": "Synthesis",
-      "title": "Putting the pieces together",
-      "items": [
-       [
-        "Putting the pieces together",
-        "Diffusion spreads molecules down concentration gradients through random motion, with times growing as distance squared."
-       ],
-       [
-        "In one line",
-        "Osmosis moves water toward higher solute concentration, and combined chemical plus electrical gradients set the driving force on ions across membranes."
-       ]
-      ],
-      "diagramId": "d2",
-      "narration": "Diffusion spreads molecules down concentration gradients through random motion, with times growing as distance squared. Osmosis moves water toward higher solute concentration, and combined chemical plus electrical gradients set the driving force on ions across membranes. State Fick's law in words. Flux is proportional to diffusion coefficient and concentration gradient. How does diffusion time scale with distance? With distance squared; ten times farther takes about a hundred times longer. Which way does water move in osmosis? Toward higher solute concentration, diluting that side. What is an equilibrium potential? The voltage where electrical and concentration drives on an ion cancel. Nernst value for tenfold ratio at 37 C? About 61 millivolts for a singly charged ion. Why do ions need channels to cross membranes? The oily bilayer core nearly blocks charged particles. Does diffusion consume energy directly? No; it dissipates a gradient built by earlier processes. Hypertonic surroundings do what to a cell? Draw water out, so the cell shrinks. Driving force versus conductance? Gradient sets drive; open pathways set how much actually flows."
-     }
-    ]
-   }
-  },
   "fingerprint": "c61c74ff5e81237cd8995a3ef2a893d946e67f079d612f9fe0534e3fa9237aac"
  },
  {
@@ -3137,7 +1619,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
   "sectionId": "foundations",
   "title": "Experimental design: hypotheses, controls, randomization & blocking",
   "question": "What makes an experiment capable of answering its question, rather than merely producing numbers?",
-  "summary": "Design is where causal evidence is created or lost. Controls define the comparison, randomization breaks confounding in expectation, blocking removes known nuisance variation, and factorial layouts estimate interactions; no analysis can rescue a design that confounds treatment with everything else.",
   "entry": {
    "invitation": "A treatment group grows faster than last year's untreated group. Almost nothing follows, and design explains why.",
    "whyItMatters": "Every later track's claims rest on experiments someone designed. Readers who can spot a missing control, a confounded comparison, or an unrandomized allocation can judge evidence before reaching the statistics. Designers who internalize these principles produce studies whose results survive scrutiny instead of requiring apology.",
@@ -3161,9 +1642,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "whitlock3",
         "locator": "experimental design chapters"
        }
-      ],
-      "claimIds": [
-       "C01"
       ]
      },
      {
@@ -3174,9 +1652,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "nih-rigor",
         "locator": "rigor and reproducibility guidance"
        }
-      ],
-      "claimIds": [
-       "C02"
       ]
      },
      {
@@ -3187,9 +1662,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "whitlock3",
         "locator": "experimental design chapters"
        }
-      ],
-      "claimIds": [
-       "C03"
       ]
      },
      {
@@ -3200,9 +1672,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "whitlock3",
         "locator": "blocking and factorial design chapters"
        }
-      ],
-      "claimIds": [
-       "C04"
       ]
      }
     ]
@@ -3219,9 +1688,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "whitlock3",
         "locator": "factorial design chapters"
        }
-      ],
-      "claimIds": [
-       "C05"
       ]
      },
      {
@@ -3232,9 +1698,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "whitlock3",
         "locator": "replication and design chapters"
        }
-      ],
-      "claimIds": [
-       "C06"
       ]
      },
      {
@@ -3245,9 +1708,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "nih-rigor",
         "locator": "biological variables section"
        }
-      ],
-      "claimIds": [
-       "C07"
       ]
      },
      {
@@ -3258,9 +1718,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "nih-rigor",
         "locator": "rigor and reproducibility guidance"
        }
-      ],
-      "claimIds": [
-       "C08"
       ]
      }
     ]
@@ -3277,9 +1734,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "whitlock3",
         "locator": "blinding discussions"
        }
-      ],
-      "claimIds": [
-       "C09"
       ]
      },
      {
@@ -3290,9 +1744,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "nih-rigor",
         "locator": "rigor and reproducibility guidance"
        }
-      ],
-      "claimIds": [
-       "C10"
       ]
      },
      {
@@ -3303,9 +1754,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "whitlock3",
         "locator": "design tradeoffs discussions"
        }
-      ],
-      "claimIds": [
-       "C11"
       ]
      }
     ]
@@ -3322,9 +1770,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "whitlock3",
         "locator": "experimental design chapters"
        }
-      ],
-      "claimIds": [
-       "C12"
       ]
      },
      {
@@ -3335,9 +1780,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "nih-rigor",
         "locator": "rigor and reproducibility guidance"
        }
-      ],
-      "claimIds": [
-       "C13"
       ]
      },
      {
@@ -3348,9 +1790,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "nih-rigor",
         "locator": "rigor and reproducibility guidance"
        }
-      ],
-      "claimIds": [
-       "C14"
       ]
      }
     ]
@@ -3449,9 +1888,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "nih-rigor",
       "locator": "rigor guidance"
      }
-    ],
-    "claimIds": [
-     "C01"
     ]
    },
    {
@@ -3463,9 +1899,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "whitlock3",
       "locator": "design chapters"
      }
-    ],
-    "claimIds": [
-     "C02"
     ]
    },
    {
@@ -3477,9 +1910,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "whitlock3",
       "locator": "blocking chapters"
      }
-    ],
-    "claimIds": [
-     "C03"
     ]
    },
    {
@@ -3491,9 +1921,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "whitlock3",
       "locator": "factorial chapters"
      }
-    ],
-    "claimIds": [
-     "C04"
     ]
    },
    {
@@ -3505,9 +1932,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "whitlock3",
       "locator": "blinding discussions"
      }
-    ],
-    "claimIds": [
-     "C05"
     ]
    },
    {
@@ -3519,9 +1943,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "nih-rigor",
       "locator": "rigor guidance"
      }
-    ],
-    "claimIds": [
-     "C06"
     ]
    },
    {
@@ -3533,9 +1954,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "whitlock3",
       "locator": "design chapters"
      }
-    ],
-    "claimIds": [
-     "C07"
     ]
    },
    {
@@ -3547,9 +1965,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "whitlock3",
       "locator": "design tradeoffs"
      }
-    ],
-    "claimIds": [
-     "C08"
     ]
    },
    {
@@ -3561,9 +1976,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "whitlock3",
       "locator": "design chapters"
      }
-    ],
-    "claimIds": [
-     "C09"
     ]
    }
   ],
@@ -3584,9 +1996,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "whitlock3",
       "locator": "design chapters"
      }
-    ],
-    "claimIds": [
-     "C01"
     ]
    },
    {
@@ -3605,9 +2014,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "whitlock3",
       "locator": "design chapters"
      }
-    ],
-    "claimIds": [
-     "C03"
     ]
    },
    {
@@ -3626,9 +2032,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "whitlock3",
       "locator": "blocking chapters"
      }
-    ],
-    "claimIds": [
-     "C05"
     ]
    },
    {
@@ -3647,9 +2050,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "whitlock3",
       "locator": "factorial chapters"
      }
-    ],
-    "claimIds": [
-     "C07"
     ]
    },
    {
@@ -3668,9 +2068,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "whitlock3",
       "locator": "blinding discussions"
      }
-    ],
-    "claimIds": [
-     "C09"
     ]
    },
    {
@@ -3689,9 +2086,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "nih-rigor",
       "locator": "rigor guidance"
      }
-    ],
-    "claimIds": [
-     "C11"
     ]
    },
    {
@@ -3710,9 +2104,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "nih-rigor",
       "locator": "rigor guidance"
      }
-    ],
-    "claimIds": [
-     "C13"
     ]
    }
   ],
@@ -3750,424 +2141,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
     "note": "official guidance on design, biological variables, and authentication"
    }
   ],
-  "lecture": {
-   "short": {
-    "slides": [
-     {
-      "chapter": "The question",
-      "title": "Experimental design: hypotheses, controls, randomization & blocking",
-      "items": [
-       [
-        "Experimental design: hypotheses, controls, randomization & blocking",
-        "A treatment group grows faster than last year's untreated group."
-       ],
-       [
-        "The question",
-        "Almost nothing follows, and design explains why."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "A treatment group grows faster than last year's untreated group. Almost nothing follows, and design explains why. Every later track's claims rest on experiments someone designed. Readers who can spot a missing control, a confounded comparison, or an unrandomized allocation can judge evidence before reaching the statistics. Designers who internalize these principles produce studies whose results survive scrutiny instead of requiring apology. A treatment group grows faster than last year's untreated group. Almost nothing follows, and design explains why. An experiment compares outcomes under different conditions while holding everything else as equal as possible. A control group provides the counterfactual: what would have happened without treatment, under the same conditions and at the same time. Random assignment of units to treatments breaks the link between treatment and confounders, known and unknown, in expectation. Blocking groups similar units together and randomizes within blocks, removing known nuisance variation such as bench position or litter. Factorial designs vary two or more factors together to estimate interactions. The NIH rigor guidance organizes these concerns into scientific premise, rigorous design, biological variables, and authentication of resources."
-     },
-     {
-      "chapter": "Core mechanism",
-      "title": "Controls supply the counterfactual",
-      "items": [
-       [
-        "Controls supply the counterfactual",
-        "The control group estimates what treated units would have done without treatment, contemporaneously and under identical handling."
-       ],
-       [
-        "Core mechanism",
-        "Historical controls fail because conditions drift; untreated-but-unhandled controls fail when handling itself affects outcomes, which is why sham and vehicle controls exist conceptually."
-       ],
-       [
-        "Randomized block layout",
-        "Treatments are randomized within each block of similar units, so comparisons are made within homogeneous groups and block differences leave the error term."
-       ]
-      ],
-      "diagramId": "d1",
-      "narration": "The control group estimates what treated units would have done without treatment, contemporaneously and under identical handling. Historical controls fail because conditions drift; untreated-but-unhandled controls fail when handling itself affects outcomes, which is why sham and vehicle controls exist conceptually. Every control choice defines the exact question answered: treatment versus nothing, versus vehicle, or versus standard practice are different claims. Naming the comparison explicitly prevents conclusions from drifting beyond the design. Treatments are randomized within each block of similar units, so comparisons are made within homogeneous groups and block differences leave the error term. The diagram runs from Block 1 (units similar; treatments shuffled) to Block 2 (units similar; treatments shuffled) to Block 3 (units similar; treatments shuffled) to Analysis (within-block comparisons pooled)."
-     },
-     {
-      "chapter": "A second mechanism",
-      "title": "Factorial designs estimate interactions efficiently",
-      "items": [
-       [
-        "Factorial designs estimate interactions efficiently",
-        "Varying two factors together in a factorial layout estimates each main effect and their interaction, whether one factor's effect depends on the other's level, using every unit for every question."
-       ],
-       [
-        "A second mechanism",
-        "One-factor-at-a-time designs cannot detect interactions and use units less efficiently."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Varying two factors together in a factorial layout estimates each main effect and their interaction, whether one factor's effect depends on the other's level, using every unit for every question. One-factor-at-a-time designs cannot detect interactions and use units less efficiently. In biology interactions are the rule, since temperature, genotype, and nutrition modify each other's effects. Factorial structure is therefore not sophistication for its own sake but alignment with how systems behave."
-     },
-     {
-      "chapter": "The quantitative picture",
-      "title": "Replication at the right level powers the comparison",
-      "items": [
-       [
-        "Replication at the right level powers the comparison",
-        "Replication means independent units receiving each treatment, providing the variation against which effects are judged."
-       ],
-       [
-        "The quantitative picture",
-        "The next unit dissects what counts as a unit; here the design point is that replication must be planned at the level treatment is applied."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Replication means independent units receiving each treatment, providing the variation against which effects are judged. The next unit dissects what counts as a unit; here the design point is that replication must be planned at the level treatment is applied. Power calculations from the previous unit set how many such units are needed. Technical repeats of measurement on the same unit improve measurement precision but do not substitute for independent units."
-     },
-     {
-      "chapter": "Working with quantities",
-      "title": "Blinding protects measurement from expectation",
-      "items": [
-       [
-        "Blinding protects measurement from expectation",
-        "When outcome assessment involves judgment, knowledge of treatment assignment can shift measurements subtly and systematically."
-       ],
-       [
-        "Working with quantities",
-        "Blinding assessors, and where feasible those handling units, removes this channel; automated measurement removes it further."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "When outcome assessment involves judgment, knowledge of treatment assignment can shift measurements subtly and systematically. Blinding assessors, and where feasible those handling units, removes this channel; automated measurement removes it further. Blinding is distinct from randomization: randomization protects allocation, blinding protects measurement and handling after allocation. Designs should state who was blinded to what, since the unqualified word blinded hides crucial variation."
-     },
-     {
-      "chapter": "Evidence and limits",
-      "title": "Error: treatment confounded with place or time",
-      "items": [
-       [
-        "Error: treatment confounded with place or time",
-        "Running all treated units on one bench, in one incubator, or in one week confounds treatment with every property of that bench, incubator, or week."
-       ],
-       [
-        "Evidence and limits",
-        "No statistical adjustment can separate perfectly confounded factors after the fact."
-       ],
-       [
-        "Factorial design estimates interaction",
-        "Synthetic means: treatment effect is small at low temperature and large at high temperature, an interaction a one-factor-at-a-time design would miss."
-       ]
-      ],
-      "diagramId": "d2",
-      "narration": "Running all treated units on one bench, in one incubator, or in one week confounds treatment with every property of that bench, incubator, or week. No statistical adjustment can separate perfectly confounded factors after the fact. Interleaving treatments across positions and times, with randomization, is the only cure, and it must happen during design. This single flaw invalidates more otherwise careful experiments than any statistical subtlety. Synthetic means: treatment effect is small at low temperature and large at high temperature, an interaction a one-factor-at-a-time design would miss."
-     },
-     {
-      "chapter": "Takeaway",
-      "title": "Error: changing the outcome after seeing data",
-      "items": [
-       [
-        "Error: changing the outcome after seeing data",
-        "Measuring many outcomes and reporting the one that reached significance converts a confirmatory design into exploratory dredging while keeping confirmatory language."
-       ],
-       [
-        "Takeaway",
-        "The multiplicity arithmetic from earlier applies with full force."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Measuring many outcomes and reporting the one that reached significance converts a confirmatory design into exploratory dredging while keeping confirmatory language. The multiplicity arithmetic from earlier applies with full force. Pre-specified primary outcomes, complete reporting of measured outcomes, and exploratory labeling of the rest keep claims priced correctly. Journals and registries increasingly enforce what good design always required. The registry entry or dated plan is what separates an honest change of mind from silent selection."
-     },
-     {
-      "chapter": "Takeaway",
-      "title": "Designing the counterfactual",
-      "items": [
-       [
-        "Designing the counterfactual",
-        "Every experiment is an attempt to observe what would have happened without the treatment, and design is the craft of making that unobservable comparison fair."
-       ],
-       [
-        "In this unit",
-        "A control group supplies the counterfactual only if it experiences everything except the treatment itself: same handling, same timing, same measurement, same environment."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Every experiment is an attempt to observe what would have happened without the treatment, and design is the craft of making that unobservable comparison fair. A control group supplies the counterfactual only if it experiences everything except the treatment itself: same handling, same timing, same measurement, same environment. Randomization then protects the comparison against confounders you did not think of, because in expectation it balances both measured and unmeasured variables between groups, though any single randomization can still leave an imbalance worth checking. Blocking handles the confounders you do know about: if benches differ in light, randomize within each bench so bench effects cancel rather than contaminate the treatment estimate. Blinding protects the measurement step, where expectation can shift borderline judgments, and pre-specification protects the analysis step, where choosing outcomes after seeing data quietly multiplies false positives. Notice that none of these devices fixes a design in which treatment is perfectly confounded with place or time; no statistical adjustment can separate two variables that never vary independently. The practical test of a design is to name the alternative explanations it rules out. If a skeptic can still tell a plausible story in which the treatment did nothing and the result appears anyway, the design, not the analysis, is where the repair belongs. Design is where causal evidence is created or lost. Controls define the comparison, randomization breaks confounding in expectation, blocking removes known nuisance variation, and factorial layouts estimate interactions; no analysis can rescue a design that confounds treatment with everything else."
-     }
-    ]
-   },
-   "deep": {
-    "slides": [
-     {
-      "chapter": "How it works",
-      "title": "A hypothesis must risk being wrong",
-      "items": [
-       [
-        "A hypothesis must risk being wrong",
-        "A useful hypothesis predicts an outcome pattern that rival explanations do not, so an experiment can discriminate among them."
-       ],
-       [
-        "How it works",
-        "Vague hypotheses compatible with any result cannot be supported either, because no outcome counts against them."
-       ],
-       [
-        "Randomized block layout",
-        "Treatments are randomized within each block of similar units, so comparisons are made within homogeneous groups and block differences leave the error term."
-       ]
-      ],
-      "diagramId": "d1",
-      "narration": "A treatment group grows faster than last year's untreated group. Almost nothing follows, and design explains why. Every later track's claims rest on experiments someone designed. Readers who can spot a missing control, a confounded comparison, or an unrandomized allocation can judge evidence before reaching the statistics. Designers who internalize these principles produce studies whose results survive scrutiny instead of requiring apology. An experiment compares outcomes under different conditions while holding everything else as equal as possible. A control group provides the counterfactual: what would have happened without treatment, under the same conditions and at the same time. Random assignment of units to treatments breaks the link between treatment and confounders, known and unknown, in expectation. Blocking groups similar units together and randomizes within blocks, removing known nuisance variation such as bench position or litter. Factorial designs vary two or more factors together to estimate interactions. The NIH rigor guidance organizes these concerns into scientific premise, rigorous design, biological variables, and authentication of resources. Notice that none of these principles requires advanced mathematics. They require deciding, before data exist, what comparison would change your mind, what rival explanations must be excluded, and how units will be allocated and measured. Experiments fail most often at that planning stage, long before any statistical test is chosen or run. A useful hypothesis predicts an outcome pattern that rival explanations do not, so an experiment can discriminate among them. Vague hypotheses compatible with any result cannot be supported either, because no outcome counts against them. Design begins by naming the claim, the rival explanations, and the observations that separate them. Whitlock and Schluter frame design as arranging comparisons so that alternative explanations are eliminated by structure rather than argued away afterward. Treatments are randomized within each block of similar units, so comparisons are made within homogeneous groups and block differences leave the error term. The diagram runs from Block 1 (units similar; treatments shuffled) to Block 2 (units similar; treatments shuffled) to Block 3 (units similar; treatments shuffled) to Analysis (within-block comparisons pooled)."
-     },
-     {
-      "chapter": "How it works",
-      "title": "Controls supply the counterfactual",
-      "items": [
-       [
-        "Controls supply the counterfactual",
-        "The control group estimates what treated units would have done without treatment, contemporaneously and under identical handling."
-       ],
-       [
-        "How it works",
-        "Historical controls fail because conditions drift; untreated-but-unhandled controls fail when handling itself affects outcomes, which is why sham and vehicle controls exist conceptually."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "The control group estimates what treated units would have done without treatment, contemporaneously and under identical handling. Historical controls fail because conditions drift; untreated-but-unhandled controls fail when handling itself affects outcomes, which is why sham and vehicle controls exist conceptually. Every control choice defines the exact question answered: treatment versus nothing, versus vehicle, or versus standard practice are different claims. Naming the comparison explicitly prevents conclusions from drifting beyond the design."
-     },
-     {
-      "chapter": "How it works",
-      "title": "Randomization breaks confounding in expectation",
-      "items": [
-       [
-        "Randomization breaks confounding in expectation",
-        "Random assignment makes treatment independent of unit characteristics, measured and unmeasured, in expectation over assignments."
-       ],
-       [
-        "How it works",
-        "It does not guarantee balance in any single experiment, especially a small one, but it licenses probability calculations and removes systematic allocation bias such as assigning vigorous organisms to treatment."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Random assignment makes treatment independent of unit characteristics, measured and unmeasured, in expectation over assignments. It does not guarantee balance in any single experiment, especially a small one, but it licenses probability calculations and removes systematic allocation bias such as assigning vigorous organisms to treatment. Randomization must be actual, using a chance mechanism, not haphazard alternation that correlates with time or position. It is the single strongest design tool for causal inference."
-     },
-     {
-      "chapter": "How it works",
-      "title": "Blocking removes known nuisance variation",
-      "items": [
-       [
-        "Blocking removes known nuisance variation",
-        "When units differ in known ways, such as litter, bench, day, or initial size, blocking groups similar units and randomizes treatments within each block."
-       ],
-       [
-        "How it works",
-        "Comparisons then occur within homogeneous groups, shrinking residual variation and increasing power without more units."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "When units differ in known ways, such as litter, bench, day, or initial size, blocking groups similar units and randomizes treatments within each block. Comparisons then occur within homogeneous groups, shrinking residual variation and increasing power without more units. Blocking on a variable that does not affect outcome wastes little; failing to block on one that does leaves its variation in the error term. The analysis must respect the blocks the design created."
-     },
-     {
-      "chapter": "The quantitative picture",
-      "title": "Factorial designs estimate interactions efficiently",
-      "items": [
-       [
-        "Factorial designs estimate interactions efficiently",
-        "Varying two factors together in a factorial layout estimates each main effect and their interaction, whether one factor's effect depends on the other's level, using every unit for every question."
-       ],
-       [
-        "The quantitative picture",
-        "One-factor-at-a-time designs cannot detect interactions and use units less efficiently."
-       ],
-       [
-        "What does a control group provide?",
-        "The counterfactual: outcomes without treatment under the same conditions, handling, and timing."
-       ]
-      ],
-      "diagramId": "d1",
-      "narration": "Varying two factors together in a factorial layout estimates each main effect and their interaction, whether one factor's effect depends on the other's level, using every unit for every question. One-factor-at-a-time designs cannot detect interactions and use units less efficiently. In biology interactions are the rule, since temperature, genotype, and nutrition modify each other's effects. Factorial structure is therefore not sophistication for its own sake but alignment with how systems behave. Treatments are randomized within each block of similar units, so comparisons are made within homogeneous groups and block differences leave the error term. The diagram runs from Block 1 (units similar; treatments shuffled) to Block 2 (units similar; treatments shuffled) to Block 3 (units similar; treatments shuffled) to Analysis (within-block comparisons pooled)."
-     },
-     {
-      "chapter": "The quantitative picture",
-      "title": "Replication at the right level powers the comparison",
-      "items": [
-       [
-        "Replication at the right level powers the comparison",
-        "Replication means independent units receiving each treatment, providing the variation against which effects are judged."
-       ],
-       [
-        "The quantitative picture",
-        "The next unit dissects what counts as a unit; here the design point is that replication must be planned at the level treatment is applied."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Replication means independent units receiving each treatment, providing the variation against which effects are judged. The next unit dissects what counts as a unit; here the design point is that replication must be planned at the level treatment is applied. Power calculations from the previous unit set how many such units are needed. Technical repeats of measurement on the same unit improve measurement precision but do not substitute for independent units."
-     },
-     {
-      "chapter": "The quantitative picture",
-      "title": "Biological variables are design factors, not afterthoughts",
-      "items": [
-       [
-        "Biological variables are design factors, not afterthoughts",
-        "Sex, age, strain, and developmental stage can modify effects, and studying one level while claiming generality is a design limitation to state."
-       ],
-       [
-        "The quantitative picture",
-        "The NIH rigor guidance asks investigators to consider relevant biological variables in design and analysis, or justify exclusion."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Sex, age, strain, and developmental stage can modify effects, and studying one level while claiming generality is a design limitation to state. The NIH rigor guidance asks investigators to consider relevant biological variables in design and analysis, or justify exclusion. Including both sexes with adequate replication can reveal interactions; pooling without checking can hide opposite effects. Generality claims must match the variables actually varied or sampled."
-     },
-     {
-      "chapter": "The quantitative picture",
-      "title": "Authentication and premise are part of rigor",
-      "items": [
-       [
-        "Authentication and premise are part of rigor",
-        "Results depend on resources being what they are claimed to be: cell identity, reagent validity, instrument calibration."
-       ],
-       [
-        "The quantitative picture",
-        "The NIH guidance's authentication area and attention to prior-research rigor recognize that a flawless design applied to misidentified material yields flawless nonsense."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Results depend on resources being what they are claimed to be: cell identity, reagent validity, instrument calibration. The NIH guidance's authentication area and attention to prior-research rigor recognize that a flawless design applied to misidentified material yields flawless nonsense. Checking premises, including whether cited prior findings were themselves rigorous, is design work. Provenance of materials belongs in methods with the same care as sample sizes."
-     },
-     {
-      "chapter": "Evidence and limits",
-      "title": "Blinding protects measurement from expectation",
-      "items": [
-       [
-        "Blinding protects measurement from expectation",
-        "When outcome assessment involves judgment, knowledge of treatment assignment can shift measurements subtly and systematically."
-       ],
-       [
-        "Evidence and limits",
-        "Blinding assessors, and where feasible those handling units, removes this channel; automated measurement removes it further."
-       ],
-       [
-        "Factorial design estimates interaction",
-        "Synthetic means: treatment effect is small at low temperature and large at high temperature, an interaction a one-factor-at-a-time design would miss."
-       ]
-      ],
-      "diagramId": "d2",
-      "narration": "When outcome assessment involves judgment, knowledge of treatment assignment can shift measurements subtly and systematically. Blinding assessors, and where feasible those handling units, removes this channel; automated measurement removes it further. Blinding is distinct from randomization: randomization protects allocation, blinding protects measurement and handling after allocation. Designs should state who was blinded to what, since the unqualified word blinded hides crucial variation. Synthetic means: treatment effect is small at low temperature and large at high temperature, an interaction a one-factor-at-a-time design would miss."
-     },
-     {
-      "chapter": "Evidence and limits",
-      "title": "Pre-specification separates confirmation from exploration",
-      "items": [
-       [
-        "Pre-specification separates confirmation from exploration",
-        "Declaring hypotheses, primary outcomes, and analysis plans before seeing data fixes the multiplicity family and prevents outcome switching."
-       ],
-       [
-        "Evidence and limits",
-        "Exploratory analysis remains valuable for generating hypotheses, but its findings carry exploratory error rates."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Declaring hypotheses, primary outcomes, and analysis plans before seeing data fixes the multiplicity family and prevents outcome switching. Exploratory analysis remains valuable for generating hypotheses, but its findings carry exploratory error rates. The same dataset cannot both suggest a hypothesis and confirm it at nominal thresholds. Design documents, registrations, and dated analysis plans make the distinction auditable rather than a matter of memory or trust."
-     },
-     {
-      "chapter": "Evidence and limits",
-      "title": "Tradeoffs: internal validity, generality, feasibility",
-      "items": [
-       [
-        "Tradeoffs: internal validity, generality, feasibility",
-        "Tight control increases internal validity, confidence that treatment caused the observed difference in this setting, while potentially narrowing generality to other settings, genotypes, or conditions."
-       ],
-       [
-        "Evidence and limits",
-        "Field realism buys generality at the price of noise and confounding risk."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Tight control increases internal validity, confidence that treatment caused the observed difference in this setting, while potentially narrowing generality to other settings, genotypes, or conditions. Field realism buys generality at the price of noise and confounding risk. Neither extreme is universally correct; the question decides. Honest reporting states the setting's limits so readers can judge transportability instead of assuming it."
-     },
-     {
-      "chapter": "Worked reasoning",
-      "title": "Designing the counterfactual",
-      "items": [
-       [
-        "Designing the counterfactual",
-        "Every experiment is an attempt to observe what would have happened without the treatment, and design is the craft of making that unobservable comparison fair."
-       ],
-       [
-        "In this unit",
-        "A control group supplies the counterfactual only if it experiences everything except the treatment itself: same handling, same timing, same measurement, same environment."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Every experiment is an attempt to observe what would have happened without the treatment, and design is the craft of making that unobservable comparison fair. A control group supplies the counterfactual only if it experiences everything except the treatment itself: same handling, same timing, same measurement, same environment. Randomization then protects the comparison against confounders you did not think of, because in expectation it balances both measured and unmeasured variables between groups, though any single randomization can still leave an imbalance worth checking. Blocking handles the confounders you do know about: if benches differ in light, randomize within each bench so bench effects cancel rather than contaminate the treatment estimate. Blinding protects the measurement step, where expectation can shift borderline judgments, and pre-specification protects the analysis step, where choosing outcomes after seeing data quietly multiplies false positives. Notice that none of these devices fixes a design in which treatment is perfectly confounded with place or time; no statistical adjustment can separate two variables that never vary independently. The practical test of a design is to name the alternative explanations it rules out. If a skeptic can still tell a plausible story in which the treatment did nothing and the result appears anyway, the design, not the analysis, is where the repair belongs."
-     },
-     {
-      "chapter": "Worked reasoning",
-      "title": "Replication, units, and honest sample size",
-      "items": [
-       [
-        "Replication, units, and honest sample size",
-        "The most common design failure in biology is counting the wrong thing as a replicate."
-       ],
-       [
-        "In this unit",
-        "If fertilizer is applied to six plots and thirty plants are measured in each, the experimental unit is the plot, because plants within a plot share the treatment application, the soil, and the microclimate."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "The most common design failure in biology is counting the wrong thing as a replicate. If fertilizer is applied to six plots and thirty plants are measured in each, the experimental unit is the plot, because plants within a plot share the treatment application, the soil, and the microclimate. Treating 180 plants as 180 independent replicates manufactures confidence the design never earned, and the resulting p-values are far too small. The same structure recurs with litters, cultures, tanks, and repeated measurements on one animal. Genuine replication means independent units to which treatment could have been assigned differently. Sample size then follows from the smallest effect worth detecting and the variability between true units, not from convention or from how many subsamples are cheap to measure. Subsampling still helps, because averaging within a unit reduces measurement noise, but it cannot substitute for more units when unit-to-unit variation dominates. A useful habit is to draw the design as a hierarchy before collecting anything: what is randomized, what is nested inside what, and where does the treatment actually vary. If the diagram shows treatment varying at a higher level than the measurements, the analysis must respect that structure or the conclusions will overstate what was shown. Synthetic flawed design: a researcher tests whether a supplement improves seedling growth. Twenty supplemented seedlings grow on a sunny bench in week 1; twenty unsupplemented seedlings grow on a shaded bench in week 2. Growth is scored by the researcher, who knows the groups, choosing the best-looking measurement day for each group. Identify at least four distinct flaws, name the principle each violates, and rewrite the design so the supplement claim is testable, specifying controls, randomization, blocking, blinding, replication unit, and the pre-specified primary outcome."
-     },
-     {
-      "chapter": "Common errors",
-      "title": "Error: treatment confounded with place or time",
-      "items": [
-       [
-        "Error: treatment confounded with place or time",
-        "Running all treated units on one bench, in one incubator, or in one week confounds treatment with every property of that bench, incubator, or week."
-       ],
-       [
-        "Common errors",
-        "No statistical adjustment can separate perfectly confounded factors after the fact."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Running all treated units on one bench, in one incubator, or in one week confounds treatment with every property of that bench, incubator, or week. No statistical adjustment can separate perfectly confounded factors after the fact. Interleaving treatments across positions and times, with randomization, is the only cure, and it must happen during design. This single flaw invalidates more otherwise careful experiments than any statistical subtlety."
-     },
-     {
-      "chapter": "Common errors",
-      "title": "Error: no control, or the wrong control",
-      "items": [
-       [
-        "Error: no control, or the wrong control",
-        "Comparing treated units only with their own baseline confounds treatment with time, growth, and regression to the mean."
-       ],
-       [
-        "Common errors",
-        "Comparing against an unhandled group when handling matters attributes handling effects to treatment."
-       ],
-       [
-        "What does randomization accomplish?",
-        "It makes treatment independent of unit characteristics in expectation, breaking confounding by design."
-       ]
-      ],
-      "diagramId": "d2",
-      "narration": "Comparing treated units only with their own baseline confounds treatment with time, growth, and regression to the mean. Comparing against an unhandled group when handling matters attributes handling effects to treatment. The control defines the claim, so a mismatch between control and conclusion is a logical error, not a technicality. Readers should always ask: compared with what, handled how, measured when? Synthetic means: treatment effect is small at low temperature and large at high temperature, an interaction a one-factor-at-a-time design would miss."
-     },
-     {
-      "chapter": "Common errors",
-      "title": "Error: changing the outcome after seeing data",
-      "items": [
-       [
-        "Error: changing the outcome after seeing data",
-        "Measuring many outcomes and reporting the one that reached significance converts a confirmatory design into exploratory dredging while keeping confirmatory language."
-       ],
-       [
-        "Common errors",
-        "The multiplicity arithmetic from earlier applies with full force."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Measuring many outcomes and reporting the one that reached significance converts a confirmatory design into exploratory dredging while keeping confirmatory language. The multiplicity arithmetic from earlier applies with full force. Pre-specified primary outcomes, complete reporting of measured outcomes, and exploratory labeling of the rest keep claims priced correctly. Journals and registries increasingly enforce what good design always required. The registry entry or dated plan is what separates an honest change of mind from silent selection. What does a control group provide? The counterfactual: outcomes without treatment under the same conditions, handling, and timing. What does randomization accomplish? It makes treatment independent of unit characteristics in expectation, breaking confounding by design. Why block? Randomizing within similar groups removes known nuisance variation and increases power. What do factorial designs add? Estimates of interactions: whether one factor's effect depends on another factor's level. Randomization versus blinding? Randomization protects allocation; blinding protects handling and measurement from expectation. Name the NIH rigor areas. Prior-research rigor, experimental design, biological variables, and resource authentication. Why are historical controls weak? Conditions drift over time, so differences confound treatment with everything else that changed. Internal validity versus generality? Tight control supports causal claims in the setting studied; broader settings need evidence of transportability. Perfect confounding can be fixed by analysis? No. Perfectly confounded factors cannot be separated after the fact; only design prevents it."
-     }
-    ]
-   }
-  },
   "fingerprint": "d79114c522011c2177f0c57cdb977fe1b31de1b782eaf8b239d778853a84dbfc"
  },
  {
@@ -4175,7 +2148,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
   "sectionId": "foundations",
   "title": "Graphs, functions & models: reading relationships and residuals",
   "question": "How do you tell which mathematical relationship actually describes biological data?",
-  "summary": "Linear, exponential, saturating, and sigmoidal functions capture distinct biological mechanisms. Fitting models, inspecting residuals, and comparing predictions, rather than admiring curve shape, decide which relationship the evidence supports and where it breaks.",
   "entry": {
    "invitation": "Every biological figure claims a relationship, and the shape of that relationship is itself a mechanistic statement.",
    "whyItMatters": "Model literacy lets you read dose-response, growth, and saturation curves critically and choose analyses that match mechanism instead of habit.",
@@ -4199,9 +2171,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "whitlock-schluter3",
         "locator": "Ch. on regression"
        }
-      ],
-      "claimIds": [
-       "C01"
       ]
      },
      {
@@ -4212,9 +2181,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "motulsky4",
         "locator": "Ch. on curve fitting"
        }
-      ],
-      "claimIds": [
-       "C02"
       ]
      },
      {
@@ -4225,9 +2191,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "whitlock-schluter3",
         "locator": "Ch. on regression"
        }
-      ],
-      "claimIds": [
-       "C03"
       ]
      },
      {
@@ -4238,9 +2201,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "whitlock-schluter3",
         "locator": "Ch. on graphing"
        }
-      ],
-      "claimIds": [
-       "C04"
       ]
      }
     ]
@@ -4257,9 +2217,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "motulsky4",
         "locator": "Ch. on curve fitting"
        }
-      ],
-      "claimIds": [
-       "C05"
       ]
      },
      {
@@ -4270,9 +2227,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "whitlock-schluter3",
         "locator": "Ch. on model selection"
        }
-      ],
-      "claimIds": [
-       "C06"
       ]
      },
      {
@@ -4283,9 +2237,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "motulsky4",
         "locator": "Ch. on curve fitting"
        }
-      ],
-      "claimIds": [
-       "C07"
       ]
      }
     ]
@@ -4302,9 +2253,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "berg-biochemistry10",
         "locator": "Ch. 8"
        }
-      ],
-      "claimIds": [
-       "C08"
       ]
      },
      {
@@ -4315,9 +2263,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "whitlock-schluter3",
         "locator": "Ch. on experimental design"
        }
-      ],
-      "claimIds": [
-       "C09"
       ]
      },
      {
@@ -4328,9 +2273,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "whitlock-schluter3",
         "locator": "Ch. on regression"
        }
-      ],
-      "claimIds": [
-       "C10"
       ]
      }
     ]
@@ -4347,9 +2289,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "whitlock-schluter3",
         "locator": "Ch. on graphing"
        }
-      ],
-      "claimIds": [
-       "C11"
       ]
      },
      {
@@ -4360,9 +2299,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "whitlock-schluter3",
         "locator": "Ch. on correlation"
        }
-      ],
-      "claimIds": [
-       "C12"
       ]
      },
      {
@@ -4373,9 +2309,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "motulsky4",
         "locator": "Ch. on curve fitting"
        }
-      ],
-      "claimIds": [
-       "C13"
       ]
      }
     ]
@@ -4531,9 +2464,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "berg-biochemistry10",
       "locator": "Ch. 8"
      }
-    ],
-    "claimIds": [
-     "C01"
     ]
    },
    {
@@ -4545,9 +2475,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "motulsky4",
       "locator": "Ch. on curve fitting"
      }
-    ],
-    "claimIds": [
-     "C02"
     ]
    },
    {
@@ -4559,9 +2486,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "whitlock-schluter3",
       "locator": "Ch. on regression"
      }
-    ],
-    "claimIds": [
-     "C03"
     ]
    },
    {
@@ -4573,9 +2497,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "whitlock-schluter3",
       "locator": "Ch. on regression"
      }
-    ],
-    "claimIds": [
-     "C04"
     ]
    },
    {
@@ -4587,9 +2508,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "whitlock-schluter3",
       "locator": "Ch. on model selection"
      }
-    ],
-    "claimIds": [
-     "C05"
     ]
    },
    {
@@ -4601,9 +2519,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "motulsky4",
       "locator": "Ch. on curve fitting"
      }
-    ],
-    "claimIds": [
-     "C06"
     ]
    },
    {
@@ -4615,9 +2530,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "whitlock-schluter3",
       "locator": "Ch. on correlation"
      }
-    ],
-    "claimIds": [
-     "C07"
     ]
    },
    {
@@ -4629,9 +2541,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "whitlock-schluter3",
       "locator": "Ch. on experimental design"
      }
-    ],
-    "claimIds": [
-     "C08"
     ]
    },
    {
@@ -4643,9 +2552,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "motulsky4",
       "locator": "Ch. on curve fitting"
      }
-    ],
-    "claimIds": [
-     "C09"
     ]
    }
   ],
@@ -4666,9 +2572,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "whitlock-schluter3",
       "locator": "Ch. on regression"
      }
-    ],
-    "claimIds": [
-     "C01"
     ]
    },
    {
@@ -4687,9 +2590,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "berg-biochemistry10",
       "locator": "Ch. 8"
      }
-    ],
-    "claimIds": [
-     "C02"
     ]
    },
    {
@@ -4708,9 +2608,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "whitlock-schluter3",
       "locator": "Ch. on model selection"
      }
-    ],
-    "claimIds": [
-     "C03"
     ]
    },
    {
@@ -4729,9 +2626,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "motulsky4",
       "locator": "Ch. on curve fitting"
      }
-    ],
-    "claimIds": [
-     "C04"
     ]
    },
    {
@@ -4750,9 +2644,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "whitlock-schluter3",
       "locator": "Ch. on correlation"
      }
-    ],
-    "claimIds": [
-     "C05"
     ]
    },
    {
@@ -4771,9 +2662,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "motulsky4",
       "locator": "Ch. on curve fitting"
      }
-    ],
-    "claimIds": [
-     "C06"
     ]
    },
    {
@@ -4792,9 +2680,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "motulsky4",
       "locator": "Ch. on curve fitting"
      }
-    ],
-    "claimIds": [
-     "C07"
     ]
    }
   ],
@@ -4836,424 +2721,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
     "note": "Saturation kinetics as mechanistic model exemplar."
    }
   ],
-  "lecture": {
-   "short": {
-    "slides": [
-     {
-      "chapter": "Opening",
-      "title": "Graphs, functions & models: reading relationships and residuals",
-      "items": [
-       [
-        "How do you tell which mathematical relationship actually describes biological data?",
-        "Functions map inputs to outputs, and biology reuses a small family: linear for proportional responses, exponential for multiplicative growth, hyperbolic saturation for binding and enzyme rates, sigmoidal for cooperative or threshold responses, and periodic for rhythms."
-       ],
-       [
-        "Why it matters",
-        "Model literacy lets you read dose-response, growth, and saturation curves critically and choose analyses that match mechanism instead of habit."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Every biological figure claims a relationship, and the shape of that relationship is itself a mechanistic statement. Functions map inputs to outputs, and biology reuses a small family: linear for proportional responses, exponential for multiplicative growth, hyperbolic saturation for binding and enzyme rates, sigmoidal for cooperative or threshold responses, and periodic for rhythms. A model adds assumptions and parameters to a function, generating predictions that data can support or refute. Fitting estimates parameters; residuals, the gaps between data and prediction, reveal systematic misfit that summary statistics hide. Comparing candidate models by residual patterns, predictive accuracy, and mechanistic plausibility, while penalizing needless complexity, is how relationships are established rather than asserted. Axes, scales, and transformations are part of the model and must be read as such. In practical terms, linear, exponential, saturating, and sigmoidal functions capture distinct biological mechanisms. Fitting models, inspecting residuals, and comparing predictions, rather than admiring curve shape, decide which relationship the evidence supports and where it breaks."
-     },
-     {
-      "chapter": "How it works",
-      "title": "Function families",
-      "items": [
-       [
-        "Function families",
-        "Linear functions change by constant amounts, exponentials by constant factors, saturating hyperbolas approach a maximum as binding sites fill, and sigmoids switch between low and high states around a threshold."
-       ],
-       [
-        "How it works",
-        "Each shape implies mechanism: proportionality, multiplication, finite capacity, or cooperativity."
-       ],
-       [
-        "Function family gallery",
-        "Linear, saturating, and sigmoidal shapes imply different mechanisms."
-       ]
-      ],
-      "diagramId": "d1",
-      "narration": "Linear functions change by constant amounts, exponentials by constant factors, saturating hyperbolas approach a maximum as binding sites fill, and sigmoids switch between low and high states around a threshold. Each shape implies mechanism: proportionality, multiplication, finite capacity, or cooperativity. Naming the family from shape is a hypothesis about process, to be tested against data and perturbation, not a conclusion from appearance alone. Linear, saturating, and sigmoidal shapes imply different mechanisms. The diagram runs from Linear (proportional) to Saturating (finite capacity) to Sigmoidal (threshold/cooperative)."
-     },
-     {
-      "chapter": "Quantitative reasoning",
-      "title": "Fitting by least squares",
-      "items": [
-       [
-        "Fitting by least squares",
-        "Least-squares fitting chooses parameters minimizing squared residuals, appropriate when errors are roughly normal with constant variance on the scale fitted."
-       ],
-       [
-        "Quantitative reasoning",
-        "Outliers exert outsized influence because errors are squared, motivating robust methods or investigation of influential points."
-       ],
-       [
-        "Residual patterns",
-        "Random scatter supports a model; structure indicts it."
-       ]
-      ],
-      "diagramId": "d2",
-      "narration": "Least-squares fitting chooses parameters minimizing squared residuals, appropriate when errors are roughly normal with constant variance on the scale fitted. Outliers exert outsized influence because errors are squared, motivating robust methods or investigation of influential points. Reporting fit method, weighting, and software-independent parameter estimates with intervals makes results checkable by others. Random scatter supports a model; structure indicts it. The diagram runs from Random residuals (model adequate) to Curved residuals (wrong shape) to Funnel residuals (variance changes) to Outlier (investigate point)."
-     },
-     {
-      "chapter": "Evidence and limits",
-      "title": "Evidence for mechanism",
-      "items": [
-       [
-        "Evidence for mechanism",
-        "Shape alone weakly identifies mechanism because different processes generate similar curves; discriminating evidence comes from perturbations predicted differently by rival models, such as inhibitor patterns distinguishing binding schemes."
-       ],
-       [
-        "Evidence and limits",
-        "Strong modeling cycles between fitting, prediction, and targeted experiment."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Shape alone weakly identifies mechanism because different processes generate similar curves; discriminating evidence comes from perturbations predicted differently by rival models, such as inhibitor patterns distinguishing binding schemes. Strong modeling cycles between fitting, prediction, and targeted experiment. A model that only redescribes the data it was fitted on has demonstrated little beyond flexibility."
-     },
-     {
-      "chapter": "Common errors",
-      "title": "Connecting the dots",
-      "items": [
-       [
-        "Connecting the dots",
-        "Joining data points with line segments implies measured values between inputs and hides uncertainty, especially with few points."
-       ],
-       [
-        "Common errors",
-        "Fitted model curves with data points and uncertainty shown communicate both evidence and interpretation distinctly."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Joining data points with line segments implies measured values between inputs and hides uncertainty, especially with few points. Fitted model curves with data points and uncertainty shown communicate both evidence and interpretation distinctly. When reading figures, ask whether lines are data, model, or decoration, because each warrants different trust."
-     },
-     {
-      "chapter": "Worked reasoning",
-      "title": "Residuals tell you what the curve cannot",
-      "items": [
-       [
-        "Residuals tell you what the curve cannot",
-        "A fitted curve is a claim about shape, and residuals are where that claim is tested."
-       ],
-       [
-        "In this unit",
-        "Plot the difference between each observation and the model prediction against the input variable: if the model family is right, residuals scatter without pattern; if the true relationship saturates while you fitted a line, residuals bow systematically, positive in the middle and negative at the ends, or the reverse."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "A fitted curve is a claim about shape, and residuals are where that claim is tested. Plot the difference between each observation and the model prediction against the input variable: if the model family is right, residuals scatter without pattern; if the true relationship saturates while you fitted a line, residuals bow systematically, positive in the middle and negative at the ends, or the reverse. That pattern is information no single summary statistic carries. R-squared can look impressive for a wrong model, especially when the input range is wide, because most variance is explained by the overall trend while the systematic misfit hides in the remaining few percent. Comparing models therefore means comparing residual structure and predictive performance, not just chasing the highest R-squared, and adding parameters always improves fit on the data in hand while often harming prediction elsewhere. Replicates at the same input give pure error, an estimate of noise independent of model shape, which lets you ask whether misfit exceeds what noise alone would produce. The discipline is simple to state and easy to skip: never report a fit without looking at its residuals, and never trust a parameter whose meaning you cannot state in words, because a parameter without a mechanism is just a knob that turned until the curve matched."
-     },
-     {
-      "chapter": "Practice",
-      "title": "Apply it",
-      "items": [
-       [
-        "Choose and justify a model",
-        "Synthetic data, input x [0,1,2,4,8,16], response y [2,26,41,58,71,79]."
-       ],
-       [
-        "What to produce",
-        "A worked answer that shows its method, states its assumptions, and gives units where quantities are involved."
-       ]
-      ],
-      "diagramId": "d2",
-      "narration": "Synthetic data, input x [0,1,2,4,8,16], response y [2,26,41,58,71,79]. (a) Plot or describe shape and name the likely function family with mechanism. (b) Code: fit linear and saturating (y = a*x/(b+x)+c) models by least squares; compare residual patterns. (c) Predict y at x=3 (interpolation) and x=100 (extrapolation) from the saturating fit, with caveats. (d) What extra data would best test the model?"
-     },
-     {
-      "chapter": "Close",
-      "title": "What to carry forward",
-      "items": [
-       [
-        "What to carry forward",
-        "Linear, exponential, saturating, and sigmoidal functions capture distinct biological mechanisms."
-       ],
-       [
-        "In one line",
-        "Fitting models, inspecting residuals, and comparing predictions, rather than admiring curve shape, decide which relationship the evidence supports and where it breaks."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Linear, exponential, saturating, and sigmoidal functions capture distinct biological mechanisms. Fitting models, inspecting residuals, and comparing predictions, rather than admiring curve shape, decide which relationship the evidence supports and where it breaks. Model literacy lets you read dose-response, growth, and saturation curves critically and choose analyses that match mechanism instead of habit."
-     }
-    ]
-   },
-   "deep": {
-    "slides": [
-     {
-      "chapter": "Opening",
-      "title": "Graphs, functions & models: reading relationships and residuals",
-      "items": [
-       [
-        "Graphs, functions & models: reading relationships and residuals",
-        "Every biological figure claims a relationship, and the shape of that relationship is itself a mechanistic statement."
-       ],
-       [
-        "Opening",
-        "Model literacy lets you read dose-response, growth, and saturation curves critically and choose analyses that match mechanism instead of habit."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Every biological figure claims a relationship, and the shape of that relationship is itself a mechanistic statement. Model literacy lets you read dose-response, growth, and saturation curves critically and choose analyses that match mechanism instead of habit. Functions map inputs to outputs, and biology reuses a small family: linear for proportional responses, exponential for multiplicative growth, hyperbolic saturation for binding and enzyme rates, sigmoidal for cooperative or threshold responses, and periodic for rhythms. A model adds assumptions and parameters to a function, generating predictions that data can support or refute. Fitting estimates parameters; residuals, the gaps between data and prediction, reveal systematic misfit that summary statistics hide. Comparing candidate models by residual patterns, predictive accuracy, and mechanistic plausibility, while penalizing needless complexity, is how relationships are established rather than asserted. Axes, scales, and transformations are part of the model and must be read as such. In practical terms, linear, exponential, saturating, and sigmoidal functions capture distinct biological mechanisms. Fitting models, inspecting residuals, and comparing predictions, rather than admiring curve shape, decide which relationship the evidence supports and where it breaks. Every biological figure claims a relationship, and the shape of that relationship is itself a mechanistic statement. Model literacy lets you read dose-response, growth, and saturation curves critically and choose analyses that match mechanism instead of habit. Functions map inputs to outputs, and biology reuses a small family: linear for proportional responses, exponential for multiplicative growth, hyperbolic saturation for binding and enzyme rates, sigmoidal for cooperative or threshold responses, and periodic for rhythms. A model adds assumptions and parameters to a function, generating predictions that data can support or refute. Fitting estimates parameters; residuals, the gaps between data and prediction, reveal systematic misfit that summary statistics hide."
-     },
-     {
-      "chapter": "Part 1",
-      "title": "Function families",
-      "items": [
-       [
-        "Function families",
-        "Linear functions change by constant amounts, exponentials by constant factors, saturating hyperbolas approach a maximum as binding sites fill, and sigmoids switch between low and high states around a threshold."
-       ],
-       [
-        "Part 1",
-        "Each shape implies mechanism: proportionality, multiplication, finite capacity, or cooperativity."
-       ],
-       [
-        "Function family gallery",
-        "Linear, saturating, and sigmoidal shapes imply different mechanisms."
-       ]
-      ],
-      "diagramId": "d1",
-      "narration": "Linear functions change by constant amounts, exponentials by constant factors, saturating hyperbolas approach a maximum as binding sites fill, and sigmoids switch between low and high states around a threshold. Each shape implies mechanism: proportionality, multiplication, finite capacity, or cooperativity. Naming the family from shape is a hypothesis about process, to be tested against data and perturbation, not a conclusion from appearance alone. Linear, saturating, and sigmoidal shapes imply different mechanisms. The diagram runs from Linear (proportional) to Saturating (finite capacity) to Sigmoidal (threshold/cooperative)."
-     },
-     {
-      "chapter": "Part 1",
-      "title": "Parameters mean things",
-      "items": [
-       [
-        "Parameters mean things",
-        "Model parameters carry biological meaning: slope is sensitivity, asymptote is capacity, midpoint is the input giving half-maximal response, and rate constants set timescales."
-       ],
-       [
-        "Part 1",
-        "Estimating them with uncertainty, and asking whether values are physically plausible, connects curve fitting to mechanism."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Model parameters carry biological meaning: slope is sensitivity, asymptote is capacity, midpoint is the input giving half-maximal response, and rate constants set timescales. Estimating them with uncertainty, and asking whether values are physically plausible, connects curve fitting to mechanism. A fit with impossible parameters, such as negative capacity, signals model or data problems however good it looks."
-     },
-     {
-      "chapter": "Part 1",
-      "title": "Residuals diagnose fit",
-      "items": [
-       [
-        "Residuals diagnose fit",
-        "Residuals plot data minus prediction against input or fitted value; random scatter around zero supports the model, while curves, funnels, or trends expose wrong shape or changing variance."
-       ],
-       [
-        "Part 1",
-        "A high R-squared can coexist with systematic residual structure, especially over wide input ranges."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Residuals plot data minus prediction against input or fitted value; random scatter around zero supports the model, while curves, funnels, or trends expose wrong shape or changing variance. A high R-squared can coexist with systematic residual structure, especially over wide input ranges. Inspecting residuals is therefore mandatory before accepting any fitted relationship in biological data."
-     },
-     {
-      "chapter": "Part 2",
-      "title": "Transformations and axes",
-      "items": [
-       [
-        "Transformations and axes",
-        "Log, reciprocal, and other transformations linearize some relationships and stabilize variance, but they change error weighting and parameter meaning."
-       ],
-       [
-        "Part 2",
-        "Axis choices, including truncated ranges and dual axes, can exaggerate or hide effects."
-       ],
-       [
-        "Residual patterns",
-        "Random scatter supports a model; structure indicts it."
-       ]
-      ],
-      "diagramId": "d2",
-      "narration": "Log, reciprocal, and other transformations linearize some relationships and stabilize variance, but they change error weighting and parameter meaning. Axis choices, including truncated ranges and dual axes, can exaggerate or hide effects. Reading a graph means checking scales, units, transformations, and what each point represents before interpreting shape or steepness. Random scatter supports a model; structure indicts it. The diagram runs from Random residuals (model adequate) to Curved residuals (wrong shape) to Funnel residuals (variance changes) to Outlier (investigate point)."
-     },
-     {
-      "chapter": "Part 2",
-      "title": "Fitting by least squares",
-      "items": [
-       [
-        "Fitting by least squares",
-        "Least-squares fitting chooses parameters minimizing squared residuals, appropriate when errors are roughly normal with constant variance on the scale fitted."
-       ],
-       [
-        "Part 2",
-        "Outliers exert outsized influence because errors are squared, motivating robust methods or investigation of influential points."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Least-squares fitting chooses parameters minimizing squared residuals, appropriate when errors are roughly normal with constant variance on the scale fitted. Outliers exert outsized influence because errors are squared, motivating robust methods or investigation of influential points. Reporting fit method, weighting, and software-independent parameter estimates with intervals makes results checkable by others."
-     },
-     {
-      "chapter": "Part 2",
-      "title": "Comparing models",
-      "items": [
-       [
-        "Comparing models",
-        "Candidate models are compared by predictive performance and parsimony: extra parameters must earn their keep by improving fit beyond chance, judged by information criteria, cross-validation, or nested-model tests."
-       ],
-       [
-        "Part 2",
-        "The best model is the simplest that captures systematic structure, because overfitted models memorize noise and predict new data poorly."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Candidate models are compared by predictive performance and parsimony: extra parameters must earn their keep by improving fit beyond chance, judged by information criteria, cross-validation, or nested-model tests. The best model is the simplest that captures systematic structure, because overfitted models memorize noise and predict new data poorly. Mechanistic plausibility breaks ties that statistics alone cannot."
-     },
-     {
-      "chapter": "Part 3",
-      "title": "Interpolation versus extrapolation",
-      "items": [
-       [
-        "Interpolation versus extrapolation",
-        "Models interpolate reliably between measured inputs but extrapolate at their peril, where unmodeled mechanisms, saturation, or toxicity may dominate."
-       ],
-       [
-        "Part 3",
-        "A linear fit through low-dose data says nothing safe about high doses."
-       ],
-       [
-        "What does a saturating curve imply?",
-        "Finite capacity, such as binding sites or enzyme amount filling up."
-       ]
-      ],
-      "diagramId": "d1",
-      "narration": "Models interpolate reliably between measured inputs but extrapolate at their peril, where unmodeled mechanisms, saturation, or toxicity may dominate. A linear fit through low-dose data says nothing safe about high doses. Stating the measured range and refusing silent extrapolation beyond it is a basic honesty requirement in quantitative biology. Linear, saturating, and sigmoidal shapes imply different mechanisms. The diagram runs from Linear (proportional) to Saturating (finite capacity) to Sigmoidal (threshold/cooperative)."
-     },
-     {
-      "chapter": "Part 3",
-      "title": "Evidence for mechanism",
-      "items": [
-       [
-        "Evidence for mechanism",
-        "Shape alone weakly identifies mechanism because different processes generate similar curves; discriminating evidence comes from perturbations predicted differently by rival models, such as inhibitor patterns distinguishing binding schemes."
-       ],
-       [
-        "Part 3",
-        "Strong modeling cycles between fitting, prediction, and targeted experiment."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Shape alone weakly identifies mechanism because different processes generate similar curves; discriminating evidence comes from perturbations predicted differently by rival models, such as inhibitor patterns distinguishing binding schemes. Strong modeling cycles between fitting, prediction, and targeted experiment. A model that only redescribes the data it was fitted on has demonstrated little beyond flexibility."
-     },
-     {
-      "chapter": "Part 3",
-      "title": "Replicates and pure error",
-      "items": [
-       [
-        "Replicates and pure error",
-        "Replicate measurements at the same input estimate pure measurement and biological error, letting lack-of-fit be tested against it."
-       ],
-       [
-        "Part 3",
-        "Without replicates, model misfit and noise are entangled, and goodness-of-fit claims weaken."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Replicate measurements at the same input estimate pure measurement and biological error, letting lack-of-fit be tested against it. Without replicates, model misfit and noise are entangled, and goodness-of-fit claims weaken. Designing inputs with replication at key values, especially near midpoints and asymptotes, strengthens every later modeling conclusion drawn from the data."
-     },
-     {
-      "chapter": "Part 4",
-      "title": "Limits of R-squared",
-      "items": [
-       [
-        "Limits of R-squared",
-        "R-squared measures variance explained on the fitted scale and rises with input range and added parameters, so it cannot compare models across transformations or certify correctness."
-       ],
-       [
-        "Part 4",
-        "Residual patterns, parameter plausibility, and out-of-sample prediction carry the real evidence."
-       ],
-       [
-        "What does a sigmoidal curve suggest?",
-        "Threshold or cooperative behavior switching between states."
-       ]
-      ],
-      "diagramId": "d2",
-      "narration": "R-squared measures variance explained on the fitted scale and rises with input range and added parameters, so it cannot compare models across transformations or certify correctness. Residual patterns, parameter plausibility, and out-of-sample prediction carry the real evidence. Quoting R-squared alone as proof of a relationship is a recognized reporting weakness in biological literature. Random scatter supports a model; structure indicts it. The diagram runs from Random residuals (model adequate) to Curved residuals (wrong shape) to Funnel residuals (variance changes) to Outlier (investigate point)."
-     },
-     {
-      "chapter": "Part 4",
-      "title": "Connecting the dots",
-      "items": [
-       [
-        "Connecting the dots",
-        "Joining data points with line segments implies measured values between inputs and hides uncertainty, especially with few points."
-       ],
-       [
-        "Part 4",
-        "Fitted model curves with data points and uncertainty shown communicate both evidence and interpretation distinctly."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Joining data points with line segments implies measured values between inputs and hides uncertainty, especially with few points. Fitted model curves with data points and uncertainty shown communicate both evidence and interpretation distinctly. When reading figures, ask whether lines are data, model, or decoration, because each warrants different trust."
-     },
-     {
-      "chapter": "Part 4",
-      "title": "Correlation shape blindness",
-      "items": [
-       [
-        "Correlation shape blindness",
-        "A single correlation coefficient summarizes linear association and can be near zero for strong curved relationships, or high for spurious ones driven by outliers or grouping."
-       ],
-       [
-        "Part 4",
-        "Plotting data before computing summaries is the safeguard; famous same-statistics datasets with wildly different shapes make the point."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "A single correlation coefficient summarizes linear association and can be near zero for strong curved relationships, or high for spurious ones driven by outliers or grouping. Plotting data before computing summaries is the safeguard; famous same-statistics datasets with wildly different shapes make the point. Never report a relationship you have not looked at."
-     },
-     {
-      "chapter": "Worked reasoning",
-      "title": "Residuals tell you what the curve cannot",
-      "items": [
-       [
-        "Residuals tell you what the curve cannot",
-        "A fitted curve is a claim about shape, and residuals are where that claim is tested."
-       ],
-       [
-        "In this unit",
-        "Plot the difference between each observation and the model prediction against the input variable: if the model family is right, residuals scatter without pattern; if the true relationship saturates while you fitted a line, residuals bow systematically, positive in the middle and negative at the ends, or the reverse."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "A fitted curve is a claim about shape, and residuals are where that claim is tested. Plot the difference between each observation and the model prediction against the input variable: if the model family is right, residuals scatter without pattern; if the true relationship saturates while you fitted a line, residuals bow systematically, positive in the middle and negative at the ends, or the reverse. That pattern is information no single summary statistic carries. R-squared can look impressive for a wrong model, especially when the input range is wide, because most variance is explained by the overall trend while the systematic misfit hides in the remaining few percent. Comparing models therefore means comparing residual structure and predictive performance, not just chasing the highest R-squared, and adding parameters always improves fit on the data in hand while often harming prediction elsewhere. Replicates at the same input give pure error, an estimate of noise independent of model shape, which lets you ask whether misfit exceeds what noise alone would produce. The discipline is simple to state and easy to skip: never report a fit without looking at its residuals, and never trust a parameter whose meaning you cannot state in words, because a parameter without a mechanism is just a knob that turned until the curve matched."
-     },
-     {
-      "chapter": "Worked reasoning",
-      "title": "Interpolation is borrowing; extrapolation is betting",
-      "items": [
-       [
-        "Interpolation is borrowing; extrapolation is betting",
-        "Within the range of measured inputs, a smooth model interpolates between neighboring observations and errors stay modest."
-       ],
-       [
-        "In this unit",
-        "Outside that range, the model asserts that the same mechanism continues where nothing has checked it, and biology is full of thresholds, saturations, and new processes that break such assertions."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Within the range of measured inputs, a smooth model interpolates between neighboring observations and errors stay modest. Outside that range, the model asserts that the same mechanism continues where nothing has checked it, and biology is full of thresholds, saturations, and new processes that break such assertions. A saturating response fitted up to an input of sixteen may predict a plateau near ninety, and that prediction is reasonable as a hypothesis; treating it as a measurement at an input of one hundred is not, because toxicity, solubility limits, or a second binding site could intervene. Transformations complicate the picture further: fitting on a logarithmic scale weights small values differently and changes what the residuals mean, so a model that looks excellent in log space can be mediocre in the original units where decisions are made. Axes deserve the same skepticism, since a truncated axis can make a trivial change look dramatic and a logarithmic axis can make exponential growth look tame. The remedy is not to avoid models but to label their reach. State the range over which the relationship was observed, mark predictions beyond it as extrapolations, and design the next measurement where competing models disagree most, which is usually at the extremes rather than in the comfortable middle. Synthetic data, input x [0,1,2,4,8,16], response y [2,26,41,58,71,79]. (a) Plot or describe shape and name the likely function family with mechanism. (b) Code: fit linear and saturating (y = a*x/(b+x)+c) models by least squares; compare residual patterns. (c) Predict y at x=3 (interpolation) and x=100 (extrapolation) from the saturating fit, with caveats. (d) What extra data would best test the model?"
-     },
-     {
-      "chapter": "Synthesis",
-      "title": "Putting the pieces together",
-      "items": [
-       [
-        "Putting the pieces together",
-        "Linear, exponential, saturating, and sigmoidal functions capture distinct biological mechanisms."
-       ],
-       [
-        "In one line",
-        "Fitting models, inspecting residuals, and comparing predictions, rather than admiring curve shape, decide which relationship the evidence supports and where it breaks."
-       ]
-      ],
-      "diagramId": "d2",
-      "narration": "Linear, exponential, saturating, and sigmoidal functions capture distinct biological mechanisms. Fitting models, inspecting residuals, and comparing predictions, rather than admiring curve shape, decide which relationship the evidence supports and where it breaks. What does a saturating curve imply? Finite capacity, such as binding sites or enzyme amount filling up. What does a sigmoidal curve suggest? Threshold or cooperative behavior switching between states. What are residuals? Data minus model prediction; their pattern diagnoses fit quality. Why is R-squared insufficient alone? It rises with range and parameters and hides systematic misfit. What must extra parameters earn? Improved prediction beyond chance, judged against parsimony. Interpolation versus extrapolation? Between measured inputs is safer; beyond them unmodeled mechanisms may dominate. Why plot before summarizing correlation? Curved or outlier-driven relationships hide from single coefficients. What do replicates at one input estimate? Pure error, against which lack-of-fit can be tested. Parameter midpoint meaning? Input giving half-maximal response, such as Km or EC50."
-     }
-    ]
-   }
-  },
   "fingerprint": "f12dffdbee4db3b5da51dfa8e534143682bf0d1e1af3bf9c54d27c940b1848d9"
  },
  {
@@ -5261,7 +2728,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
   "sectionId": "foundations",
   "title": "Hypothesis tests, effect sizes & power: what \"significant\" does and does not say",
   "question": "A result is statistically significant. What has actually been established, and what remains completely open?",
-  "summary": "A hypothesis test measures compatibility between data and a null model, summarized by a p-value. Effect sizes say how big a difference is, and power says how likely a study was to detect an effect of a stated size; significance alone answers neither question.",
   "entry": {
    "invitation": "Two papers study the same treatment. One finds a significant effect, the other does not. They may not disagree at all.",
    "whyItMatters": "Significance language dominates how biological results are reported, funded, and argued about, and it is routinely read as saying far more than it does. Separating the p-value from effect size and power is the difference between reading literature critically and being steered by its headlines. This unit builds that separation quantitatively.",
@@ -5285,9 +2751,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "whitlock3",
         "locator": "hypothesis testing chapters"
        }
-      ],
-      "claimIds": [
-       "C01"
       ]
      },
      {
@@ -5298,9 +2761,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "motulsky4",
         "locator": "p-value interpretation chapters"
        }
-      ],
-      "claimIds": [
-       "C02"
       ]
      },
      {
@@ -5311,9 +2771,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "motulsky4",
         "locator": "significance chapters"
        }
-      ],
-      "claimIds": [
-       "C03"
       ]
      },
      {
@@ -5324,9 +2781,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "whitlock3",
         "locator": "effect size discussions"
        }
-      ],
-      "claimIds": [
-       "C04"
       ]
      }
     ]
@@ -5343,9 +2797,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "openstax-stats2e",
         "locator": "Ch. 9, Hypothesis Testing with One Sample"
        }
-      ],
-      "claimIds": [
-       "C05"
       ]
      },
      {
@@ -5356,9 +2807,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "motulsky4",
         "locator": "power and sample size chapters"
        }
-      ],
-      "claimIds": [
-       "C06"
       ]
      },
      {
@@ -5369,9 +2817,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "whitlock3",
         "locator": "power and design chapters"
        }
-      ],
-      "claimIds": [
-       "C07"
       ]
      },
      {
@@ -5382,9 +2827,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "motulsky4",
         "locator": "interpreting nonsignificant results"
        }
-      ],
-      "claimIds": [
-       "C08"
       ]
      }
     ]
@@ -5401,9 +2843,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "whitlock3",
         "locator": "power and publication discussions"
        }
-      ],
-      "claimIds": [
-       "C09"
       ]
      },
      {
@@ -5414,9 +2853,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "whitlock3",
         "locator": "assumptions and design chapters"
        }
-      ],
-      "claimIds": [
-       "C10"
       ]
      },
      {
@@ -5427,9 +2863,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "motulsky4",
         "locator": "multiple comparisons chapters"
        }
-      ],
-      "claimIds": [
-       "C11"
       ]
      }
     ]
@@ -5446,9 +2879,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "motulsky4",
         "locator": "p-value interpretation chapters"
        }
-      ],
-      "claimIds": [
-       "C12"
       ]
      },
      {
@@ -5459,9 +2889,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "whitlock3",
         "locator": "comparing studies discussions"
        }
-      ],
-      "claimIds": [
-       "C13"
       ]
      },
      {
@@ -5472,9 +2899,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "motulsky4",
         "locator": "power chapters"
        }
-      ],
-      "claimIds": [
-       "C14"
       ]
      }
     ]
@@ -5597,9 +3021,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "motulsky4",
       "locator": "p-value chapters"
      }
-    ],
-    "claimIds": [
-     "C01"
     ]
    },
    {
@@ -5611,9 +3032,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "motulsky4",
       "locator": "p-value chapters"
      }
-    ],
-    "claimIds": [
-     "C02"
     ]
    },
    {
@@ -5625,9 +3043,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "openstax-stats2e",
       "locator": "Ch. 9"
      }
-    ],
-    "claimIds": [
-     "C03"
     ]
    },
    {
@@ -5639,9 +3054,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "motulsky4",
       "locator": "power chapters"
      }
-    ],
-    "claimIds": [
-     "C04"
     ]
    },
    {
@@ -5653,9 +3065,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "whitlock3",
       "locator": "effect size discussions"
      }
-    ],
-    "claimIds": [
-     "C05"
     ]
    },
    {
@@ -5667,9 +3076,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "whitlock3",
       "locator": "power discussions"
      }
-    ],
-    "claimIds": [
-     "C06"
     ]
    },
    {
@@ -5681,9 +3087,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "whitlock3",
       "locator": "design chapters"
      }
-    ],
-    "claimIds": [
-     "C07"
     ]
    },
    {
@@ -5695,9 +3098,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "motulsky4",
       "locator": "power chapters"
      }
-    ],
-    "claimIds": [
-     "C08"
     ]
    },
    {
@@ -5709,9 +3109,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "whitlock3",
       "locator": "comparing studies"
      }
-    ],
-    "claimIds": [
-     "C09"
     ]
    }
   ],
@@ -5732,9 +3129,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "motulsky4",
       "locator": "p-value chapters"
      }
-    ],
-    "claimIds": [
-     "C01"
     ]
    },
    {
@@ -5753,9 +3147,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "whitlock3",
       "locator": "effect size discussions"
      }
-    ],
-    "claimIds": [
-     "C03"
     ]
    },
    {
@@ -5774,9 +3165,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "motulsky4",
       "locator": "power chapters"
      }
-    ],
-    "claimIds": [
-     "C05"
     ]
    },
    {
@@ -5795,9 +3183,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "motulsky4",
       "locator": "nonsignificant results"
      }
-    ],
-    "claimIds": [
-     "C07"
     ]
    },
    {
@@ -5816,9 +3201,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "whitlock3",
       "locator": "power discussions"
      }
-    ],
-    "claimIds": [
-     "C09"
     ]
    },
    {
@@ -5837,9 +3219,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "openstax-stats2e",
       "locator": "Ch. 9"
      }
-    ],
-    "claimIds": [
-     "C11"
     ]
    },
    {
@@ -5858,9 +3237,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "whitlock3",
       "locator": "design chapters"
      }
-    ],
-    "claimIds": [
-     "C13"
     ]
    }
   ],
@@ -5903,424 +3279,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
     "note": "free parallel text, cited and linked only"
    }
   ],
-  "lecture": {
-   "short": {
-    "slides": [
-     {
-      "chapter": "The question",
-      "title": "Hypothesis tests, effect sizes & power: what \"significant\" does and does not say",
-      "items": [
-       [
-        "Hypothesis tests, effect sizes & power: what \"significant\" does and does not say",
-        "Two papers study the same treatment."
-       ],
-       [
-        "The question",
-        "They may not disagree at all."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Two papers study the same treatment. One finds a significant effect, the other does not. They may not disagree at all. Significance language dominates how biological results are reported, funded, and argued about, and it is routinely read as saying far more than it does. Separating the p-value from effect size and power is the difference between reading literature critically and being steered by its headlines. This unit builds that separation quantitatively. Two papers study the same treatment. They may not disagree at all. A hypothesis test starts with a null model, usually no effect, and asks how surprising the data would be if that model were true. The p-value is the probability, under the null model, of results at least as extreme as those observed. A small p-value says the data are unusual under the null; it does not give the probability the null is true, and it says nothing about effect size. Effect size measures magnitude in meaningful units. Power is the probability a study detects an effect of a specified size if it exists, and it rises with sample size, effect size, and measurement precision."
-     },
-     {
-      "chapter": "Core mechanism",
-      "title": "The p-value conditions on the null being true",
-      "items": [
-       [
-        "The p-value conditions on the null being true",
-        "The p-value is the probability of data at least as extreme as observed, computed as if the null model were true."
-       ],
-       [
-        "Core mechanism",
-        "It is not the probability that the null is true given the data; that reversal requires prior probabilities and is the subject of the Bayesian unit."
-       ],
-       [
-        "Null and alternative distributions, errors, and power",
-        "The threshold splits outcomes: area under the null beyond it is the Type I rate; area under the alternative beyond it is power against that effect."
-       ]
-      ],
-      "diagramId": "d1",
-      "narration": "The p-value is the probability of data at least as extreme as observed, computed as if the null model were true. It is not the probability that the null is true given the data; that reversal requires prior probabilities and is the subject of the Bayesian unit. Motulsky emphasizes this conditioning because nearly every popular misreading of significance swaps the conditional. Keeping the direction straight, probability of data given model, prevents most downstream errors. The threshold splits outcomes: area under the null beyond it is the Type I rate; area under the alternative beyond it is power against that effect. The diagram runs from Null distribution (centered at no effect) to Alternative distribution (centered at stated effect) to Threshold (significance cutoff) to Type I error (null tail beyond threshold) to Power (alternative beyond threshold)."
-     },
-     {
-      "chapter": "A second mechanism",
-      "title": "Type I and Type II errors trade off",
-      "items": [
-       [
-        "Type I and Type II errors trade off",
-        "A Type I error rejects a true null; a Type II error fails to reject a false null."
-       ],
-       [
-        "A second mechanism",
-        "Tightening the significance threshold reduces Type I errors while increasing Type II errors at fixed sample size, so the threshold encodes a judgment about which mistake costs more."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "A Type I error rejects a true null; a Type II error fails to reject a false null. Tightening the significance threshold reduces Type I errors while increasing Type II errors at fixed sample size, so the threshold encodes a judgment about which mistake costs more. Screening contexts and confirmatory contexts rationally choose different tradeoffs. Naming the costs explicitly, rather than inheriting 0.05 silently, is part of competent design."
-     },
-     {
-      "chapter": "The quantitative picture",
-      "title": "Power is a property of a study and an effect size",
-      "items": [
-       [
-        "Power is a property of a study and an effect size",
-        "Power is the probability that a study will reject the null when an effect of a specified size truly exists."
-       ],
-       [
-        "The quantitative picture",
-        "It depends on sample size, variability, threshold, and the effect size one cares about, so a study has no single power, only power against each candidate effect."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Power is the probability that a study will reject the null when an effect of a specified size truly exists. It depends on sample size, variability, threshold, and the effect size one cares about, so a study has no single power, only power against each candidate effect. Conventional 80 percent power means accepting a one-in-five chance of missing the stated effect. Power calculations belong before data collection, when they can still change the design."
-     },
-     {
-      "chapter": "Working with quantities",
-      "title": "Significant results from low-power studies exaggerate effects",
-      "items": [
-       [
-        "Significant results from low-power studies exaggerate effects",
-        "When power is low, only unusually large observed effects cross the significance threshold, so published significant estimates from small studies systematically overstate the true effect, a selection effect sometimes called the winner's curse."
-       ],
-       [
-        "Working with quantities",
-        "Replication studies powered on the inflated estimate then appear to fail even when the effect is real but smaller."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "When power is low, only unusually large observed effects cross the significance threshold, so published significant estimates from small studies systematically overstate the true effect, a selection effect sometimes called the winner's curse. Replication studies powered on the inflated estimate then appear to fail even when the effect is real but smaller. This mechanism, not fraud, explains a large share of shrinkage between initial reports and replications across experimental biology."
-     },
-     {
-      "chapter": "Evidence and limits",
-      "title": "Error: p-value as probability the hypothesis is true",
-      "items": [
-       [
-        "Error: p-value as probability the hypothesis is true",
-        "Reading p = 0.03 as a 97 percent chance the effect is real reverses the conditional and ignores how plausible the effect was beforehand."
-       ],
-       [
-        "Evidence and limits",
-        "Implausible hypotheses with small p-values usually reflect assumption failures, multiplicity, or luck among many attempts."
-       ],
-       [
-        "Power rises with sample size",
-        "Computed normal-approximation power for a standardized effect of 0.5 at threshold 0.05, two-sided: power passes 80 percent near n = 64 per group."
-       ]
-      ],
-      "diagramId": "d2",
-      "narration": "Reading p = 0.03 as a 97 percent chance the effect is real reverses the conditional and ignores how plausible the effect was beforehand. Implausible hypotheses with small p-values usually reflect assumption failures, multiplicity, or luck among many attempts. The Bayesian unit shows what extra ingredients a probability-of-hypothesis statement requires. Until then, the safe sentence is narrow: data this extreme would occur about 3 percent of the time under the null model. Computed normal-approximation power for a standardized effect of 0.5 at threshold 0.05, two-sided: power passes 80 percent near n = 64 per group."
-     },
-     {
-      "chapter": "Takeaway",
-      "title": "Error: post hoc power from the observed effect",
-      "items": [
-       [
-        "Error: post hoc power from the observed effect",
-        "Computing power using the observed effect size after a nonsignificant result adds no information: it is a monotone restatement of the p-value, always low when p is large."
-       ],
-       [
-        "Takeaway",
-        "The informative quantities are the interval, which shows which effects remain compatible, and a prospective calculation against effects worth detecting."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Computing power using the observed effect size after a nonsignificant result adds no information: it is a monotone restatement of the p-value, always low when p is large. The informative quantities are the interval, which shows which effects remain compatible, and a prospective calculation against effects worth detecting. Post hoc power persists because it sounds like an explanation; arithmetically it is an echo."
-     },
-     {
-      "chapter": "Takeaway",
-      "title": "What a p-value conditions on",
-      "items": [
-       [
-        "What a p-value conditions on",
-        "A p-value answers a narrow question: if the null model were true and the design assumptions held, how often would data at least this extreme arise."
-       ],
-       [
-        "In this unit",
-        "It is not the probability that the null is true, not the probability the result is a fluke in the everyday sense, and not a measure of effect size."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "A p-value answers a narrow question: if the null model were true and the design assumptions held, how often would data at least this extreme arise. It is not the probability that the null is true, not the probability the result is a fluke in the everyday sense, and not a measure of effect size. With a large enough sample, a trivially small effect becomes statistically significant; with a small sample, a large and important effect can fail to reach significance. That is why reporting the effect estimate with its interval matters more than the threshold crossing: the interval shows which effect sizes remain compatible with the data, including whether worthwhile effects are still on the table. Comparing significance across studies is a related trap. One study finding p equals 0.04 and another p equals 0.06 have not thereby disagreed; their effect estimates may be nearly identical, and the correct comparison is between estimates, not between verdicts. Thresholds such as 0.05 are conventions for decision-making under uncertainty, useful when a decision must be made and misleading when treated as a boundary in nature. Read every significant result by asking three questions: how big is the effect, how precisely is it estimated, and would an effect of that size matter for the claim being made. A hypothesis test measures compatibility between data and a null model, summarized by a p-value. Effect sizes say how big a difference is, and power says how likely a study was to detect an effect of a stated size; significance alone answers neither question."
-     }
-    ]
-   },
-   "deep": {
-    "slides": [
-     {
-      "chapter": "How it works",
-      "title": "The null model is the thing being tested",
-      "items": [
-       [
-        "The null model is the thing being tested",
-        "A test evaluates a fully specified null model: no effect, plus the sampling, independence, and measurement assumptions used to compute probabilities."
-       ],
-       [
-        "How it works",
-        "Data incompatible with that package produce a small p-value, but the incompatibility could come from any part of the package."
-       ],
-       [
-        "Null and alternative distributions, errors, and power",
-        "The threshold splits outcomes: area under the null beyond it is the Type I rate; area under the alternative beyond it is power against that effect."
-       ]
-      ],
-      "diagramId": "d1",
-      "narration": "Two papers study the same treatment. One finds a significant effect, the other does not. They may not disagree at all. Significance language dominates how biological results are reported, funded, and argued about, and it is routinely read as saying far more than it does. Separating the p-value from effect size and power is the difference between reading literature critically and being steered by its headlines. This unit builds that separation quantitatively. A hypothesis test starts with a null model, usually no effect, and asks how surprising the data would be if that model were true. The p-value is the probability, under the null model, of results at least as extreme as those observed. A small p-value says the data are unusual under the null; it does not give the probability the null is true, and it says nothing about effect size. Effect size measures magnitude in meaningful units. Power is the probability a study detects an effect of a specified size if it exists, and it rises with sample size, effect size, and measurement precision. A nonsignificant result from a low-power study is weak evidence, not evidence of absence. When reading a result, therefore, demand three numbers rather than one: the effect estimate, its interval, and the power or precision the design had against effects worth caring about. A significant result with a trivial effect, and a nonsignificant result from an imprecise study, are both common, and neither means what headline language suggests. A test evaluates a fully specified null model: no effect, plus the sampling, independence, and measurement assumptions used to compute probabilities. Data incompatible with that package produce a small p-value, but the incompatibility could come from any part of the package. This is why design quality and assumption checks are not bureaucratic preliminaries; they determine what a small p-value is evidence against. Whitlock and Schluter present testing as model comparison for exactly this reason. The threshold splits outcomes: area under the null beyond it is the Type I rate; area under the alternative beyond it is power against that effect. The diagram runs from Null distribution (centered at no effect) to Alternative distribution (centered at stated effect) to Threshold (significance cutoff) to Type I error (null tail beyond threshold) to Power (alternative beyond threshold)."
-     },
-     {
-      "chapter": "How it works",
-      "title": "The p-value conditions on the null being true",
-      "items": [
-       [
-        "The p-value conditions on the null being true",
-        "The p-value is the probability of data at least as extreme as observed, computed as if the null model were true."
-       ],
-       [
-        "How it works",
-        "It is not the probability that the null is true given the data; that reversal requires prior probabilities and is the subject of the Bayesian unit."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "The p-value is the probability of data at least as extreme as observed, computed as if the null model were true. It is not the probability that the null is true given the data; that reversal requires prior probabilities and is the subject of the Bayesian unit. Motulsky emphasizes this conditioning because nearly every popular misreading of significance swaps the conditional. Keeping the direction straight, probability of data given model, prevents most downstream errors."
-     },
-     {
-      "chapter": "How it works",
-      "title": "Significance thresholds are conventions, not nature's joints",
-      "items": [
-       [
-        "Significance thresholds are conventions, not nature's joints",
-        "The 0.05 threshold is a historical convention for flagging results worth attention, not a boundary in nature between real and unreal effects."
-       ],
-       [
-        "How it works",
-        "A p-value of 0.049 and one of 0.051 carry nearly identical evidence, yet threshold language treats them as opposites."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "The 0.05 threshold is a historical convention for flagging results worth attention, not a boundary in nature between real and unreal effects. A p-value of 0.049 and one of 0.051 carry nearly identical evidence, yet threshold language treats them as opposites. Reporting the actual p-value, the effect size, and its interval preserves the gradation that dichotomous language destroys."
-     },
-     {
-      "chapter": "How it works",
-      "title": "Effect size answers the question p-values cannot",
-      "items": [
-       [
-        "Effect size answers the question p-values cannot",
-        "Effect size measures magnitude: a difference in grams, a ratio of rates, a standardized difference."
-       ],
-       [
-        "How it works",
-        "A tiny effect can be highly significant in a huge sample, and a large effect can be nonsignificant in a small one, so significance and importance vary independently."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Effect size measures magnitude: a difference in grams, a ratio of rates, a standardized difference. A tiny effect can be highly significant in a huge sample, and a large effect can be nonsignificant in a small one, so significance and importance vary independently. Biological importance is judged against mechanism, cost, and context, none of which a p-value knows. Every test result should therefore travel with its effect estimate and interval."
-     },
-     {
-      "chapter": "The quantitative picture",
-      "title": "Type I and Type II errors trade off",
-      "items": [
-       [
-        "Type I and Type II errors trade off",
-        "A Type I error rejects a true null; a Type II error fails to reject a false null."
-       ],
-       [
-        "The quantitative picture",
-        "Tightening the significance threshold reduces Type I errors while increasing Type II errors at fixed sample size, so the threshold encodes a judgment about which mistake costs more."
-       ],
-       [
-        "Define p-value precisely.",
-        "Probability, under the null model, of results at least as extreme as those observed."
-       ]
-      ],
-      "diagramId": "d1",
-      "narration": "A Type I error rejects a true null; a Type II error fails to reject a false null. Tightening the significance threshold reduces Type I errors while increasing Type II errors at fixed sample size, so the threshold encodes a judgment about which mistake costs more. Screening contexts and confirmatory contexts rationally choose different tradeoffs. Naming the costs explicitly, rather than inheriting 0.05 silently, is part of competent design. The threshold splits outcomes: area under the null beyond it is the Type I rate; area under the alternative beyond it is power against that effect. The diagram runs from Null distribution (centered at no effect) to Alternative distribution (centered at stated effect) to Threshold (significance cutoff) to Type I error (null tail beyond threshold) to Power (alternative beyond threshold)."
-     },
-     {
-      "chapter": "The quantitative picture",
-      "title": "Power is a property of a study and an effect size",
-      "items": [
-       [
-        "Power is a property of a study and an effect size",
-        "Power is the probability that a study will reject the null when an effect of a specified size truly exists."
-       ],
-       [
-        "The quantitative picture",
-        "It depends on sample size, variability, threshold, and the effect size one cares about, so a study has no single power, only power against each candidate effect."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Power is the probability that a study will reject the null when an effect of a specified size truly exists. It depends on sample size, variability, threshold, and the effect size one cares about, so a study has no single power, only power against each candidate effect. Conventional 80 percent power means accepting a one-in-five chance of missing the stated effect. Power calculations belong before data collection, when they can still change the design."
-     },
-     {
-      "chapter": "The quantitative picture",
-      "title": "Sample size follows from the smallest effect worth detecting",
-      "items": [
-       [
-        "Sample size follows from the smallest effect worth detecting",
-        "Design begins by naming the smallest effect that would matter biologically, then solving for the sample size that detects it with acceptable power given expected variability."
-       ],
-       [
-        "The quantitative picture",
-        "This order matters: starting from an available sample size and computing power afterward invites rationalization."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Design begins by naming the smallest effect that would matter biologically, then solving for the sample size that detects it with acceptable power given expected variability. This order matters: starting from an available sample size and computing power afterward invites rationalization. Pilot data can supply variability estimates, but pilot effect estimates are noisy and often inflated, so powering on them systematically under-sizes confirmatory studies. Variance from pilots, effect size from importance, is the safer recipe."
-     },
-     {
-      "chapter": "The quantitative picture",
-      "title": "Nonsignificance in a low-power study says little",
-      "items": [
-       [
-        "Nonsignificance in a low-power study says little",
-        "When power against plausible effects is low, failing to reject the null is the expected outcome whether or not an effect exists, so the result barely discriminates between hypotheses."
-       ],
-       [
-        "The quantitative picture",
-        "The interval shows this honestly by spanning both zero and important effects."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "When power against plausible effects is low, failing to reject the null is the expected outcome whether or not an effect exists, so the result barely discriminates between hypotheses. The interval shows this honestly by spanning both zero and important effects. Treating such results as evidence of no effect has misled fields wherever small studies are common. The remedy is reporting what effect sizes the study could and could not rule out."
-     },
-     {
-      "chapter": "Evidence and limits",
-      "title": "Significant results from low-power studies exaggerate effects",
-      "items": [
-       [
-        "Significant results from low-power studies exaggerate effects",
-        "When power is low, only unusually large observed effects cross the significance threshold, so published significant estimates from small studies systematically overstate the true effect, a selection effect sometimes called the winner's curse."
-       ],
-       [
-        "Evidence and limits",
-        "Replication studies powered on the inflated estimate then appear to fail even when the effect is real but smaller."
-       ],
-       [
-        "Power rises with sample size",
-        "Computed normal-approximation power for a standardized effect of 0.5 at threshold 0.05, two-sided: power passes 80 percent near n = 64 per group."
-       ]
-      ],
-      "diagramId": "d2",
-      "narration": "When power is low, only unusually large observed effects cross the significance threshold, so published significant estimates from small studies systematically overstate the true effect, a selection effect sometimes called the winner's curse. Replication studies powered on the inflated estimate then appear to fail even when the effect is real but smaller. This mechanism, not fraud, explains a large share of shrinkage between initial reports and replications across experimental biology. Computed normal-approximation power for a standardized effect of 0.5 at threshold 0.05, two-sided: power passes 80 percent near n = 64 per group."
-     },
-     {
-      "chapter": "Evidence and limits",
-      "title": "Tests assume the design they were derived for",
-      "items": [
-       [
-        "Tests assume the design they were derived for",
-        "Standard tests assume independent observations, appropriate distributions, and comparisons specified without peeking at outcomes."
-       ],
-       [
-        "Evidence and limits",
-        "Violating independence through pseudoreplication, choosing comparisons after seeing data, or stopping when results look good all inflate false positives beyond the nominal rate."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Standard tests assume independent observations, appropriate distributions, and comparisons specified without peeking at outcomes. Violating independence through pseudoreplication, choosing comparisons after seeing data, or stopping when results look good all inflate false positives beyond the nominal rate. The arithmetic of the test cannot detect these violations; only the design record can. This is why methods sections, not p-values, carry the evidential weight in careful reading."
-     },
-     {
-      "chapter": "Evidence and limits",
-      "title": "One test, one question: multiplicity preview",
-      "items": [
-       [
-        "One test, one question: multiplicity preview",
-        "Each test at threshold 0.05 carries a five percent false-positive risk under its null, so running many tests guarantees false alarms among them."
-       ],
-       [
-        "Evidence and limits",
-        "The next unit quantifies this multiplicity problem and its corrections."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Each test at threshold 0.05 carries a five percent false-positive risk under its null, so running many tests guarantees false alarms among them. The next unit quantifies this multiplicity problem and its corrections. Here the point is scope: a p-value's meaning is tied to the single pre-specified question it answers. Quietly expanding the set of questions while reporting only the smallest p-value breaks that meaning entirely."
-     },
-     {
-      "chapter": "Worked reasoning",
-      "title": "What a p-value conditions on",
-      "items": [
-       [
-        "What a p-value conditions on",
-        "A p-value answers a narrow question: if the null model were true and the design assumptions held, how often would data at least this extreme arise."
-       ],
-       [
-        "In this unit",
-        "It is not the probability that the null is true, not the probability the result is a fluke in the everyday sense, and not a measure of effect size."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "A p-value answers a narrow question: if the null model were true and the design assumptions held, how often would data at least this extreme arise. It is not the probability that the null is true, not the probability the result is a fluke in the everyday sense, and not a measure of effect size. With a large enough sample, a trivially small effect becomes statistically significant; with a small sample, a large and important effect can fail to reach significance. That is why reporting the effect estimate with its interval matters more than the threshold crossing: the interval shows which effect sizes remain compatible with the data, including whether worthwhile effects are still on the table. Comparing significance across studies is a related trap. One study finding p equals 0.04 and another p equals 0.06 have not thereby disagreed; their effect estimates may be nearly identical, and the correct comparison is between estimates, not between verdicts. Thresholds such as 0.05 are conventions for decision-making under uncertainty, useful when a decision must be made and misleading when treated as a boundary in nature. Read every significant result by asking three questions: how big is the effect, how precisely is it estimated, and would an effect of that size matter for the claim being made."
-     },
-     {
-      "chapter": "Worked reasoning",
-      "title": "Power, and why small studies exaggerate",
-      "items": [
-       [
-        "Power, and why small studies exaggerate",
-        "Power is the probability that a study will detect an effect of a stated size if it exists, and it depends jointly on effect size, variability, sample size, and threshold."
-       ],
-       [
-        "In this unit",
-        "For a standardized effect of one half, about sixty-four subjects per group are needed for eighty percent power in a two-group comparison; eight per group gives power near seventeen percent, so a nonsignificant result from such a study is weak evidence about anything."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Power is the probability that a study will detect an effect of a stated size if it exists, and it depends jointly on effect size, variability, sample size, and threshold. For a standardized effect of one half, about sixty-four subjects per group are needed for eighty percent power in a two-group comparison; eight per group gives power near seventeen percent, so a nonsignificant result from such a study is weak evidence about anything. Less appreciated is the distortion among the results that do reach significance in low-power studies. When power is low, only lucky overestimates cross the threshold, so published effects from small studies are systematically inflated, sometimes severalfold. This winner's curse explains a familiar pattern in which an exciting initial finding shrinks in larger replications without anyone having made an arithmetic error. Post hoc power computed from the observed effect adds nothing, because it merely restates the p-value in different units. The constructive approach is prospective: decide the smallest effect worth detecting, estimate variability from pilot data or prior work, and size the study so that both a positive and a negative result would be informative. A study that can only produce ambiguity is not a cheaper version of a good study; it is a different and much less useful object. Synthetic scenario: a treatment is expected to change growth by at least 1.0 g to matter; pilot data give a standard deviation of 2.0 g within groups. (a) Using a two-group comparison at threshold 0.05, estimate the per-group n for about 80 percent power, by simulation or formula, and show your method. (b) A rival study with n = 8 per group reports p = 0.40 and concludes the treatment does nothing. Critique that conclusion quantitatively using power or an interval argument."
-     },
-     {
-      "chapter": "Common errors",
-      "title": "Error: p-value as probability the hypothesis is true",
-      "items": [
-       [
-        "Error: p-value as probability the hypothesis is true",
-        "Reading p = 0.03 as a 97 percent chance the effect is real reverses the conditional and ignores how plausible the effect was beforehand."
-       ],
-       [
-        "Common errors",
-        "Implausible hypotheses with small p-values usually reflect assumption failures, multiplicity, or luck among many attempts."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Reading p = 0.03 as a 97 percent chance the effect is real reverses the conditional and ignores how plausible the effect was beforehand. Implausible hypotheses with small p-values usually reflect assumption failures, multiplicity, or luck among many attempts. The Bayesian unit shows what extra ingredients a probability-of-hypothesis statement requires. Until then, the safe sentence is narrow: data this extreme would occur about 3 percent of the time under the null model."
-     },
-     {
-      "chapter": "Common errors",
-      "title": "Error: comparing significance across studies",
-      "items": [
-       [
-        "Error: comparing significance across studies",
-        "One study significant and another not is not itself evidence that their effects differ; the difference between significant and not significant is frequently not significant."
-       ],
-       [
-        "Common errors",
-        "Studies must be compared through their effect estimates and intervals, ideally in a combined analysis."
-       ],
-       [
-        "What does a small p-value not give?",
-        "The probability the null is true, or the size or importance of the effect."
-       ]
-      ],
-      "diagramId": "d2",
-      "narration": "One study significant and another not is not itself evidence that their effects differ; the difference between significant and not significant is frequently not significant. Studies must be compared through their effect estimates and intervals, ideally in a combined analysis. Vote-counting significant results across a literature compounds the error, because it weights tiny and huge studies equally and ignores effect magnitude entirely. Computed normal-approximation power for a standardized effect of 0.5 at threshold 0.05, two-sided: power passes 80 percent near n = 64 per group."
-     },
-     {
-      "chapter": "Common errors",
-      "title": "Error: post hoc power from the observed effect",
-      "items": [
-       [
-        "Error: post hoc power from the observed effect",
-        "Computing power using the observed effect size after a nonsignificant result adds no information: it is a monotone restatement of the p-value, always low when p is large."
-       ],
-       [
-        "Common errors",
-        "The informative quantities are the interval, which shows which effects remain compatible, and a prospective calculation against effects worth detecting."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Computing power using the observed effect size after a nonsignificant result adds no information: it is a monotone restatement of the p-value, always low when p is large. The informative quantities are the interval, which shows which effects remain compatible, and a prospective calculation against effects worth detecting. Post hoc power persists because it sounds like an explanation; arithmetically it is an echo. Define p-value precisely. Probability, under the null model, of results at least as extreme as those observed. What does a small p-value not give? The probability the null is true, or the size or importance of the effect. Type I versus Type II error? Type I rejects a true null; Type II fails to reject a false null. Define statistical power. Probability a study rejects the null when an effect of a specified size truly exists. Why can tiny effects be significant? Huge samples shrink standard error, so even trivial differences become incompatible with the null. What is the winner's curse here? Low-power significant results must overestimate the effect to cross the threshold, so they shrink on replication. Power a study on which effect size? The smallest effect worth detecting, with variability estimated from pilot or prior data. Why is post hoc power useless? Computed from the observed effect, it merely restates the p-value and adds no information. Significant versus not across studies proves what? Nothing by itself; compare effect estimates and intervals, not significance categories."
-     }
-    ]
-   }
-  },
   "fingerprint": "df0bb41b253fb62c8716ce80143048ea14d45c7d5a043b37dfd331be64a582bf"
  },
  {
@@ -6328,7 +3286,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
   "sectionId": "foundations",
   "title": "Kinetics & catalysis: rates, activation energy & what enzymes change",
   "question": "If thermodynamics says a reaction can run, what decides how fast it actually goes?",
-  "summary": "Reaction rates depend on activation energy, concentrations, and temperature. Catalysts, including enzymes, lower the activation barrier and speed approach to equilibrium without changing free energy or equilibrium position. Saturation kinetics reveal binding steps and let rates be measured, compared, and regulated.",
   "entry": {
    "invitation": "A favorable reaction can still take centuries, and cells cannot wait.",
    "whyItMatters": "Kinetics explains enzyme action, drug inhibition, and why heating, concentration, and catalysts change speed while leaving equilibrium untouched.",
@@ -6353,9 +3310,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "campbell13",
         "locator": "Ch. 8"
        }
-      ],
-      "claimIds": [
-       "C01"
       ]
      },
      {
@@ -6366,9 +3320,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "berg-biochemistry10",
         "locator": "Ch. 8"
        }
-      ],
-      "claimIds": [
-       "C02"
       ]
      },
      {
@@ -6379,9 +3330,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "alberts-mbc7",
         "locator": "Ch. 3"
        }
-      ],
-      "claimIds": [
-       "C03"
       ]
      },
      {
@@ -6392,9 +3340,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "berg-biochemistry10",
         "locator": "Ch. 8"
        }
-      ],
-      "claimIds": [
-       "C04"
       ]
      }
     ]
@@ -6411,9 +3356,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "openstax-chemistry2e",
         "locator": "Ch. 12"
        }
-      ],
-      "claimIds": [
-       "C05"
       ]
      },
      {
@@ -6424,9 +3366,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "lehninger8",
         "locator": "Ch. 6"
        }
-      ],
-      "claimIds": [
-       "C06"
       ]
      },
      {
@@ -6437,9 +3376,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "phillips-physical-biology2",
         "locator": "Ch. 8"
        }
-      ],
-      "claimIds": [
-       "C07"
       ]
      }
     ]
@@ -6456,9 +3392,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "lehninger8",
         "locator": "Ch. 6"
        }
-      ],
-      "claimIds": [
-       "C08"
       ]
      },
      {
@@ -6469,9 +3402,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "campbell13",
         "locator": "Ch. 8"
        }
-      ],
-      "claimIds": [
-       "C09"
       ]
      },
      {
@@ -6482,9 +3412,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "berg-biochemistry10",
         "locator": "Ch. 8, 10"
        }
-      ],
-      "claimIds": [
-       "C10"
       ]
      }
     ]
@@ -6501,9 +3428,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "campbell13",
         "locator": "Ch. 8"
        }
-      ],
-      "claimIds": [
-       "C11"
       ]
      },
      {
@@ -6514,9 +3438,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "lehninger8",
         "locator": "Ch. 6"
        }
-      ],
-      "claimIds": [
-       "C12"
       ]
      },
      {
@@ -6527,9 +3448,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "berg-biochemistry10",
         "locator": "Ch. 8"
        }
-      ],
-      "claimIds": [
-       "C13"
       ]
      }
     ]
@@ -6664,9 +3582,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "berg-biochemistry10",
       "locator": "Ch. 8"
      }
-    ],
-    "claimIds": [
-     "C01"
     ]
    },
    {
@@ -6678,9 +3593,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "campbell13",
       "locator": "Ch. 8"
      }
-    ],
-    "claimIds": [
-     "C02"
     ]
    },
    {
@@ -6692,9 +3604,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "berg-biochemistry10",
       "locator": "Ch. 8"
      }
-    ],
-    "claimIds": [
-     "C03"
     ]
    },
    {
@@ -6706,9 +3615,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "lehninger8",
       "locator": "Ch. 6"
      }
-    ],
-    "claimIds": [
-     "C04"
     ]
    },
    {
@@ -6720,9 +3626,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "lehninger8",
       "locator": "Ch. 6"
      }
-    ],
-    "claimIds": [
-     "C05"
     ]
    },
    {
@@ -6734,9 +3637,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "lehninger8",
       "locator": "Ch. 6"
      }
-    ],
-    "claimIds": [
-     "C06"
     ]
    },
    {
@@ -6748,9 +3648,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "campbell13",
       "locator": "Ch. 8"
      }
-    ],
-    "claimIds": [
-     "C07"
     ]
    },
    {
@@ -6762,9 +3659,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "phillips-physical-biology2",
       "locator": "Ch. 8"
      }
-    ],
-    "claimIds": [
-     "C08"
     ]
    },
    {
@@ -6776,9 +3670,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "lehninger8",
       "locator": "Ch. 6"
      }
-    ],
-    "claimIds": [
-     "C09"
     ]
    }
   ],
@@ -6799,9 +3690,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "berg-biochemistry10",
       "locator": "Ch. 8"
      }
-    ],
-    "claimIds": [
-     "C01"
     ]
    },
    {
@@ -6820,9 +3708,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "lehninger8",
       "locator": "Ch. 6"
      }
-    ],
-    "claimIds": [
-     "C02"
     ]
    },
    {
@@ -6841,9 +3726,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "lehninger8",
       "locator": "Ch. 6"
      }
-    ],
-    "claimIds": [
-     "C03"
     ]
    },
    {
@@ -6862,9 +3744,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "lehninger8",
       "locator": "Ch. 6"
      }
-    ],
-    "claimIds": [
-     "C04"
     ]
    },
    {
@@ -6883,9 +3762,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "berg-biochemistry10",
       "locator": "Ch. 8"
      }
-    ],
-    "claimIds": [
-     "C05"
     ]
    },
    {
@@ -6904,9 +3780,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "campbell13",
       "locator": "Ch. 8"
      }
-    ],
-    "claimIds": [
-     "C06"
     ]
    },
    {
@@ -6925,9 +3798,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "phillips-physical-biology2",
       "locator": "Ch. 8"
      }
-    ],
-    "claimIds": [
-     "C07"
     ]
    }
   ],
@@ -6986,424 +3856,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
     "note": "Relaxation to equilibrium."
    }
   ],
-  "lecture": {
-   "short": {
-    "slides": [
-     {
-      "chapter": "Opening",
-      "title": "Kinetics & catalysis: rates, activation energy & what enzymes change",
-      "items": [
-       [
-        "If thermodynamics says a reaction can run, what decides how fast it actually goes?",
-        "Molecules must cross an activation-energy barrier to react, so rate depends on how many collisions or fluctuations reach the transition state."
-       ],
-       [
-        "Why it matters",
-        "Kinetics explains enzyme action, drug inhibition, and why heating, concentration, and catalysts change speed while leaving equilibrium untouched."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "A favorable reaction can still take centuries, and cells cannot wait. Molecules must cross an activation-energy barrier to react, so rate depends on how many collisions or fluctuations reach the transition state. Raising temperature or concentration increases rate; a catalyst provides an alternative path with a lower barrier, speeding both forward and reverse reactions equally and leaving the equilibrium constant unchanged. Enzymes are catalysts that bind substrates specifically, stabilize the transition state, and release products, often showing saturation: at high substrate concentration every enzyme is busy and rate plateaus at a maximum set by enzyme amount and turnover number. Measuring how rate varies with substrate, temperature, and inhibitors therefore reveals mechanism and points of regulation. In practical terms, reaction rates depend on activation energy, concentrations, and temperature. Catalysts, including enzymes, lower the activation barrier and speed approach to equilibrium without changing free energy or equilibrium position. Saturation kinetics reveal binding steps and let rates be measured, compared, and regulated."
-     },
-     {
-      "chapter": "How it works",
-      "title": "Activation energy",
-      "items": [
-       [
-        "Activation energy",
-        "Reactants must reach a high-energy transition state before bonds rearrange, and the height of that barrier, the activation energy, sets the fraction of molecular encounters that succeed."
-       ],
-       [
-        "How it works",
-        "Rates therefore rise steeply with temperature, roughly doubling per ten degrees for many reactions, until proteins denature."
-       ],
-       [
-        "Activation barrier with and without catalyst",
-        "Catalyst lowers the peak; reactant and product energies are unchanged."
-       ]
-      ],
-      "diagramId": "d1",
-      "narration": "Reactants must reach a high-energy transition state before bonds rearrange, and the height of that barrier, the activation energy, sets the fraction of molecular encounters that succeed. Rates therefore rise steeply with temperature, roughly doubling per ten degrees for many reactions, until proteins denature. The barrier explains why exergonic reactions can be indefinitely slow without a catalyst present. Keeping this mechanism in view prevents later material from collapsing into memorized labels without explanatory power. Catalyst lowers the peak; reactant and product energies are unchanged. The diagram runs from Reactants (start) to Barrier (activation energy) to Products (end)."
-     },
-     {
-      "chapter": "Quantitative reasoning",
-      "title": "Rate laws",
-      "items": [
-       [
-        "Rate laws",
-        "For an elementary step, rate is proportional to reactant concentrations raised to powers given by molecularity, so doubling a first-order reactant doubles rate while doubling a second-order reactant quadruples it."
-       ],
-       [
-        "Quantitative reasoning",
-        "Overall reactions with multiple steps have rate laws determined experimentally, dominated by the slowest, rate-limiting step."
-       ],
-       [
-        "Saturation curve",
-        "Rate approaches Vmax; Km is the substrate concentration at half Vmax."
-       ]
-      ],
-      "diagramId": "d2",
-      "narration": "For an elementary step, rate is proportional to reactant concentrations raised to powers given by molecularity, so doubling a first-order reactant doubles rate while doubling a second-order reactant quadruples it. Overall reactions with multiple steps have rate laws determined experimentally, dominated by the slowest, rate-limiting step. Writing a rate law from a balanced equation without mechanism is therefore unjustified for multi-step processes. Rate approaches Vmax; Km is the substrate concentration at half Vmax. The diagram runs from Low substrate (rate rises steeply) to Km (half Vmax) to Vmax (enzyme saturated)."
-     },
-     {
-      "chapter": "Evidence and limits",
-      "title": "Evidence from inhibition",
-      "items": [
-       [
-        "Evidence from inhibition",
-        "Competitive inhibitors raise apparent Km without changing Vmax, because substrate can outcompete them; noncompetitive inhibitors lower Vmax by reducing effective enzyme."
-       ],
-       [
-        "Evidence and limits",
-        "These diagnostic patterns, measured across substrate concentrations, test binding-site models."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Competitive inhibitors raise apparent Km without changing Vmax, because substrate can outcompete them; noncompetitive inhibitors lower Vmax by reducing effective enzyme. These diagnostic patterns, measured across substrate concentrations, test binding-site models. A single rate measurement at one substrate concentration cannot distinguish mechanisms, which is why kinetic claims require full curves rather than isolated points."
-     },
-     {
-      "chapter": "Common errors",
-      "title": "Enzymes do not change equilibrium",
-      "items": [
-       [
-        "Enzymes do not change equilibrium",
-        "The most persistent kinetics error is crediting enzymes with shifting equilibrium or supplying energy."
-       ],
-       [
-        "Common errors",
-        "They change only how fast equilibrium is approached."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "The most persistent kinetics error is crediting enzymes with shifting equilibrium or supplying energy. They change only how fast equilibrium is approached. If a pathway runs forward in a cell, thermodynamics and coupling explain direction; the enzyme explains speed and specificity. Keeping those ledgers separate is essential for every metabolism unit that follows this one."
-     },
-     {
-      "chapter": "Worked reasoning",
-      "title": "Reading saturation without fooling yourself",
-      "items": [
-       [
-        "Reading saturation without fooling yourself",
-        "Initial-rate data that rise and then level off are telling you that something finite is being used up, and in enzyme kinetics that something is free enzyme."
-       ],
-       [
-        "In this unit",
-        "At low substrate, most enzyme is unoccupied and rate grows almost proportionally with substrate; at high substrate, nearly every enzyme molecule is busy and rate approaches a ceiling set by enzyme amount and turnover number."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Initial-rate data that rise and then level off are telling you that something finite is being used up, and in enzyme kinetics that something is free enzyme. At low substrate, most enzyme is unoccupied and rate grows almost proportionally with substrate; at high substrate, nearly every enzyme molecule is busy and rate approaches a ceiling set by enzyme amount and turnover number. The substrate concentration at half the ceiling, Km, is an operational constant of the assay conditions, not a pure binding affinity, because it folds together binding, catalysis, and product release. Doubling enzyme doubles the ceiling and leaves Km unchanged, a prediction that cleanly separates amount effects from affinity-like effects in data. Estimating these constants from a handful of points deserves care: points near the midpoint constrain Km most, points near saturation constrain the ceiling, and a fit through points that never approach saturation can trade the two parameters off against each other almost freely. Synthetic data with rates of twenty, thirty-three, fifty, sixty-seven, and eighty at substrate levels doubling from half a millimolar point to a ceiling near one hundred and a Km near two millimolar, because the rate is fifty, half the ceiling, at two millimolar. Always sanity-check a fitted pair against such landmarks in the raw numbers before trusting software output."
-     },
-     {
-      "chapter": "Practice",
-      "title": "Apply it",
-      "items": [
-       [
-        "Fit and distinguish rate versus equilibrium",
-        "Synthetic initial rates: substrate mM [0.5,1,2,4,8], rate units [20,33,50,67,80]."
-       ],
-       [
-        "What to produce",
-        "A worked answer that shows its method, states its assumptions, and gives units where quantities are involved."
-       ]
-      ],
-      "diagramId": "d2",
-      "narration": "Synthetic initial rates: substrate mM [0.5,1,2,4,8], rate units [20,33,50,67,80]. (a) Estimate Vmax and Km. (b) Predict rate at 18 mM. (c) A second dataset with double enzyme: state new Vmax and Km. (d) Code task: simulate A<->B relaxation with kf=0.3, kr=0.1, then with both tripled; report equilibrium ratio and which reaches it faster."
-     },
-     {
-      "chapter": "Close",
-      "title": "What to carry forward",
-      "items": [
-       [
-        "What to carry forward",
-        "Reaction rates depend on activation energy, concentrations, and temperature."
-       ],
-       [
-        "In one line",
-        "Catalysts, including enzymes, lower the activation barrier and speed approach to equilibrium without changing free energy or equilibrium position."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Reaction rates depend on activation energy, concentrations, and temperature. Catalysts, including enzymes, lower the activation barrier and speed approach to equilibrium without changing free energy or equilibrium position. Saturation kinetics reveal binding steps and let rates be measured, compared, and regulated. Kinetics explains enzyme action, drug inhibition, and why heating, concentration, and catalysts change speed while leaving equilibrium untouched."
-     }
-    ]
-   },
-   "deep": {
-    "slides": [
-     {
-      "chapter": "Opening",
-      "title": "Kinetics & catalysis: rates, activation energy & what enzymes change",
-      "items": [
-       [
-        "Kinetics & catalysis: rates, activation energy & what enzymes change",
-        "A favorable reaction can still take centuries, and cells cannot wait."
-       ],
-       [
-        "Opening",
-        "Kinetics explains enzyme action, drug inhibition, and why heating, concentration, and catalysts change speed while leaving equilibrium untouched."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "A favorable reaction can still take centuries, and cells cannot wait. Kinetics explains enzyme action, drug inhibition, and why heating, concentration, and catalysts change speed while leaving equilibrium untouched. Molecules must cross an activation-energy barrier to react, so rate depends on how many collisions or fluctuations reach the transition state. Raising temperature or concentration increases rate; a catalyst provides an alternative path with a lower barrier, speeding both forward and reverse reactions equally and leaving the equilibrium constant unchanged. Enzymes are catalysts that bind substrates specifically, stabilize the transition state, and release products, often showing saturation: at high substrate concentration every enzyme is busy and rate plateaus at a maximum set by enzyme amount and turnover number. Measuring how rate varies with substrate, temperature, and inhibitors therefore reveals mechanism and points of regulation. In practical terms, reaction rates depend on activation energy, concentrations, and temperature. Catalysts, including enzymes, lower the activation barrier and speed approach to equilibrium without changing free energy or equilibrium position. Saturation kinetics reveal binding steps and let rates be measured, compared, and regulated. A favorable reaction can still take centuries, and cells cannot wait. Kinetics explains enzyme action, drug inhibition, and why heating, concentration, and catalysts change speed while leaving equilibrium untouched. Molecules must cross an activation-energy barrier to react, so rate depends on how many collisions or fluctuations reach the transition state. Raising temperature or concentration increases rate; a catalyst provides an alternative path with a lower barrier, speeding both forward and reverse reactions equally and leaving the equilibrium constant unchanged. Enzymes are catalysts that bind substrates specifically, stabilize the transition state, and release products, often showing saturation: at high substrate concentration every enzyme is busy and rate plateaus at a maximum set by enzyme amount and turnover number."
-     },
-     {
-      "chapter": "Part 1",
-      "title": "Activation energy",
-      "items": [
-       [
-        "Activation energy",
-        "Reactants must reach a high-energy transition state before bonds rearrange, and the height of that barrier, the activation energy, sets the fraction of molecular encounters that succeed."
-       ],
-       [
-        "Part 1",
-        "Rates therefore rise steeply with temperature, roughly doubling per ten degrees for many reactions, until proteins denature."
-       ],
-       [
-        "Activation barrier with and without catalyst",
-        "Catalyst lowers the peak; reactant and product energies are unchanged."
-       ]
-      ],
-      "diagramId": "d1",
-      "narration": "Reactants must reach a high-energy transition state before bonds rearrange, and the height of that barrier, the activation energy, sets the fraction of molecular encounters that succeed. Rates therefore rise steeply with temperature, roughly doubling per ten degrees for many reactions, until proteins denature. The barrier explains why exergonic reactions can be indefinitely slow without a catalyst present. Keeping this mechanism in view prevents later material from collapsing into memorized labels without explanatory power. Catalyst lowers the peak; reactant and product energies are unchanged. The diagram runs from Reactants (start) to Barrier (activation energy) to Products (end)."
-     },
-     {
-      "chapter": "Part 1",
-      "title": "What catalysts do",
-      "items": [
-       [
-        "What catalysts do",
-        "A catalyst lowers activation energy by offering an alternative reaction path, is regenerated at the end, and accelerates forward and reverse reactions by the same factor."
-       ],
-       [
-        "Part 1",
-        "It cannot make an endergonic reaction favorable, change delta G, or shift equilibrium."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "A catalyst lowers activation energy by offering an alternative reaction path, is regenerated at the end, and accelerates forward and reverse reactions by the same factor. It cannot make an endergonic reaction favorable, change delta G, or shift equilibrium. Any claim that an enzyme drives a reaction uphill by itself confuses rate enhancement with thermodynamic coupling, which requires an energy source."
-     },
-     {
-      "chapter": "Part 1",
-      "title": "Enzyme mechanism",
-      "items": [
-       [
-        "Enzyme mechanism",
-        "Enzymes bind substrate in an active site whose shape and chemistry stabilize the transition state more than the substrate, sometimes through induced fit as the protein adjusts conformation."
-       ],
-       [
-        "Part 1",
-        "Catalytic groups donate or accept protons, form temporary covalent intermediates, or position reactants precisely."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Enzymes bind substrate in an active site whose shape and chemistry stabilize the transition state more than the substrate, sometimes through induced fit as the protein adjusts conformation. Catalytic groups donate or accept protons, form temporary covalent intermediates, or position reactants precisely. Product release resets the enzyme, allowing one molecule to process many substrates per second, its turnover number."
-     },
-     {
-      "chapter": "Part 2",
-      "title": "Saturation kinetics",
-      "items": [
-       [
-        "Saturation kinetics",
-        "At low substrate concentration, rate rises almost linearly because most enzyme is free; at high concentration, enzyme saturates and rate approaches a maximum, Vmax, proportional to total enzyme."
-       ],
-       [
-        "Part 2",
-        "The substrate concentration at half Vmax, Km, reports the concentration range over which the enzyme responds, reflecting binding and catalytic steps together rather than binding affinity alone."
-       ],
-       [
-        "Saturation curve",
-        "Rate approaches Vmax; Km is the substrate concentration at half Vmax."
-       ]
-      ],
-      "diagramId": "d2",
-      "narration": "At low substrate concentration, rate rises almost linearly because most enzyme is free; at high concentration, enzyme saturates and rate approaches a maximum, Vmax, proportional to total enzyme. The substrate concentration at half Vmax, Km, reports the concentration range over which the enzyme responds, reflecting binding and catalytic steps together rather than binding affinity alone. This hyperbolic pattern is the Michaelis-Menten model. Rate approaches Vmax; Km is the substrate concentration at half Vmax. The diagram runs from Low substrate (rate rises steeply) to Km (half Vmax) to Vmax (enzyme saturated)."
-     },
-     {
-      "chapter": "Part 2",
-      "title": "Rate laws",
-      "items": [
-       [
-        "Rate laws",
-        "For an elementary step, rate is proportional to reactant concentrations raised to powers given by molecularity, so doubling a first-order reactant doubles rate while doubling a second-order reactant quadruples it."
-       ],
-       [
-        "Part 2",
-        "Overall reactions with multiple steps have rate laws determined experimentally, dominated by the slowest, rate-limiting step."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "For an elementary step, rate is proportional to reactant concentrations raised to powers given by molecularity, so doubling a first-order reactant doubles rate while doubling a second-order reactant quadruples it. Overall reactions with multiple steps have rate laws determined experimentally, dominated by the slowest, rate-limiting step. Writing a rate law from a balanced equation without mechanism is therefore unjustified for multi-step processes."
-     },
-     {
-      "chapter": "Part 2",
-      "title": "Michaelis-Menten arithmetic",
-      "items": [
-       [
-        "Michaelis-Menten arithmetic",
-        "Rate equals Vmax times substrate concentration divided by Km plus substrate concentration."
-       ],
-       [
-        "Part 2",
-        "When substrate equals Km, rate is half Vmax; at nine times Km, rate is ninety percent of Vmax, showing diminishing returns."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Rate equals Vmax times substrate concentration divided by Km plus substrate concentration. When substrate equals Km, rate is half Vmax; at nine times Km, rate is ninety percent of Vmax, showing diminishing returns. Doubling enzyme doubles Vmax but leaves Km unchanged, a distinction that separates amount effects from affinity or mechanism effects in experimental data."
-     },
-     {
-      "chapter": "Part 3",
-      "title": "Approach to equilibrium",
-      "items": [
-       [
-        "Approach to equilibrium",
-        "For a reversible first-order reaction, concentrations relax exponentially toward equilibrium with a time constant set by the sum of forward and reverse rate constants."
-       ],
-       [
-        "Part 3",
-        "Catalysts increase both constants, shortening relaxation time without moving the endpoint."
-       ],
-       [
-        "What does a catalyst change?",
-        "Activation energy and rate in both directions; not delta G or equilibrium."
-       ]
-      ],
-      "diagramId": "d1",
-      "narration": "For a reversible first-order reaction, concentrations relax exponentially toward equilibrium with a time constant set by the sum of forward and reverse rate constants. Catalysts increase both constants, shortening relaxation time without moving the endpoint. Simulating this relaxation makes the rate-versus-equilibrium distinction concrete: curves with different speeds converge on the same final ratio. Catalyst lowers the peak; reactant and product energies are unchanged. The diagram runs from Reactants (start) to Barrier (activation energy) to Products (end)."
-     },
-     {
-      "chapter": "Part 3",
-      "title": "Evidence from inhibition",
-      "items": [
-       [
-        "Evidence from inhibition",
-        "Competitive inhibitors raise apparent Km without changing Vmax, because substrate can outcompete them; noncompetitive inhibitors lower Vmax by reducing effective enzyme."
-       ],
-       [
-        "Part 3",
-        "These diagnostic patterns, measured across substrate concentrations, test binding-site models."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Competitive inhibitors raise apparent Km without changing Vmax, because substrate can outcompete them; noncompetitive inhibitors lower Vmax by reducing effective enzyme. These diagnostic patterns, measured across substrate concentrations, test binding-site models. A single rate measurement at one substrate concentration cannot distinguish mechanisms, which is why kinetic claims require full curves rather than isolated points."
-     },
-     {
-      "chapter": "Part 3",
-      "title": "Temperature and denaturation",
-      "items": [
-       [
-        "Temperature and denaturation",
-        "Rate increases with temperature through activation-energy statistics, then falls sharply when enzyme structure denatures, producing an apparent optimum that reflects stability, not a thermodynamic preference."
-       ],
-       [
-        "Part 3",
-        "Organisms adapted to heat use more stable proteins, shifting the curve."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Rate increases with temperature through activation-energy statistics, then falls sharply when enzyme structure denatures, producing an apparent optimum that reflects stability, not a thermodynamic preference. Organisms adapted to heat use more stable proteins, shifting the curve. Interpreting a temperature optimum without separating catalysis from denaturation misattributes a structural property to reaction chemistry."
-     },
-     {
-      "chapter": "Part 4",
-      "title": "Limits of simple kinetics",
-      "items": [
-       [
-        "Limits of simple kinetics",
-        "Michaelis-Menten assumptions, including steady state and substrate excess, fail in crowded cells, for multi-substrate reactions, and when enzymes are regulated allosterically into sigmoidal responses."
-       ],
-       [
-        "Part 4",
-        "In-vitro Km values may differ from cellular behavior where concentrations fluctuate and metabolites channel between enzymes."
-       ],
-       [
-        "What is activation energy?",
-        "The barrier to the transition state that reactants must cross to react."
-       ]
-      ],
-      "diagramId": "d2",
-      "narration": "Michaelis-Menten assumptions, including steady state and substrate excess, fail in crowded cells, for multi-substrate reactions, and when enzymes are regulated allosterically into sigmoidal responses. In-vitro Km values may differ from cellular behavior where concentrations fluctuate and metabolites channel between enzymes. The model is a reference frame; deviations from it are data about regulation, not experimental failure. Rate approaches Vmax; Km is the substrate concentration at half Vmax. The diagram runs from Low substrate (rate rises steeply) to Km (half Vmax) to Vmax (enzyme saturated)."
-     },
-     {
-      "chapter": "Part 4",
-      "title": "Enzymes do not change equilibrium",
-      "items": [
-       [
-        "Enzymes do not change equilibrium",
-        "The most persistent kinetics error is crediting enzymes with shifting equilibrium or supplying energy."
-       ],
-       [
-        "Part 4",
-        "They change only how fast equilibrium is approached."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "The most persistent kinetics error is crediting enzymes with shifting equilibrium or supplying energy. They change only how fast equilibrium is approached. If a pathway runs forward in a cell, thermodynamics and coupling explain direction; the enzyme explains speed and specificity. Keeping those ledgers separate is essential for every metabolism unit that follows this one."
-     },
-     {
-      "chapter": "Part 4",
-      "title": "Km is not simply affinity",
-      "items": [
-       [
-        "Km is not simply affinity",
-        "Km combines binding, dissociation, and catalytic rate constants, so a low Km does not always mean tight binding, and comparing Km values across enzymes with different mechanisms needs care."
-       ],
-       [
-        "Part 4",
-        "It reliably marks the substrate range of responsiveness, which is often the biologically relevant quantity."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Km combines binding, dissociation, and catalytic rate constants, so a low Km does not always mean tight binding, and comparing Km values across enzymes with different mechanisms needs care. It reliably marks the substrate range of responsiveness, which is often the biologically relevant quantity. Report what Km measures operationally before interpreting it mechanistically in an answer."
-     },
-     {
-      "chapter": "Worked reasoning",
-      "title": "Reading saturation without fooling yourself",
-      "items": [
-       [
-        "Reading saturation without fooling yourself",
-        "Initial-rate data that rise and then level off are telling you that something finite is being used up, and in enzyme kinetics that something is free enzyme."
-       ],
-       [
-        "In this unit",
-        "At low substrate, most enzyme is unoccupied and rate grows almost proportionally with substrate; at high substrate, nearly every enzyme molecule is busy and rate approaches a ceiling set by enzyme amount and turnover number."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Initial-rate data that rise and then level off are telling you that something finite is being used up, and in enzyme kinetics that something is free enzyme. At low substrate, most enzyme is unoccupied and rate grows almost proportionally with substrate; at high substrate, nearly every enzyme molecule is busy and rate approaches a ceiling set by enzyme amount and turnover number. The substrate concentration at half the ceiling, Km, is an operational constant of the assay conditions, not a pure binding affinity, because it folds together binding, catalysis, and product release. Doubling enzyme doubles the ceiling and leaves Km unchanged, a prediction that cleanly separates amount effects from affinity-like effects in data. Estimating these constants from a handful of points deserves care: points near the midpoint constrain Km most, points near saturation constrain the ceiling, and a fit through points that never approach saturation can trade the two parameters off against each other almost freely. Synthetic data with rates of twenty, thirty-three, fifty, sixty-seven, and eighty at substrate levels doubling from half a millimolar point to a ceiling near one hundred and a Km near two millimolar, because the rate is fifty, half the ceiling, at two millimolar. Always sanity-check a fitted pair against such landmarks in the raw numbers before trusting software output."
-     },
-     {
-      "chapter": "Worked reasoning",
-      "title": "Barriers decide speed; free energy decides direction",
-      "items": [
-       [
-        "Barriers decide speed; free energy decides direction",
-        "Thermodynamics and kinetics answer different questions, and confusing them produces a family of persistent errors."
-       ],
-       [
-        "In this unit",
-        "The free-energy difference between reactants and products decides which direction is favorable and where equilibrium lies; the activation barrier decides how fast the system gets there."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Thermodynamics and kinetics answer different questions, and confusing them produces a family of persistent errors. The free-energy difference between reactants and products decides which direction is favorable and where equilibrium lies; the activation barrier decides how fast the system gets there. A reaction can be strongly favorable and effectively never happen on a biological timescale because almost no molecular encounters reach the transition state. A catalyst works by offering a lower-barrier path, typically by stabilizing the transition state more than the ground state, and it accelerates forward and reverse reactions alike, leaving equilibrium untouched. That symmetry is the test of understanding: an enzyme that sped only the forward direction would violate thermodynamics and could be used to build a perpetual-motion cycle. Temperature acts on the same barrier logic, since warming increases the fraction of encounters with enough energy to cross, roughly doubling many rates per ten degrees until protein structure itself fails and denaturation reverses the gain. In cells, most reactions sit far from equilibrium because pathways keep supplying reactants and removing products, so rates are governed by enzyme amounts, saturation, and regulation rather than by equilibrium constants. When you meet a claim that an enzyme drives a reaction forward, translate it precisely: the enzyme makes a favorable direction fast, or couples the step to a favorable one; it never repeals the energy ledger. Synthetic initial rates: substrate mM [0.5,1,2,4,8], rate units [20,33,50,67,80]. (a) Estimate Vmax and Km. (b) Predict rate at 18 mM. (c) A second dataset with double enzyme: state new Vmax and Km. (d) Code task: simulate A<->B relaxation with kf=0.3, kr=0.1, then with both tripled; report equilibrium ratio and which reaches it faster."
-     },
-     {
-      "chapter": "Synthesis",
-      "title": "Putting the pieces together",
-      "items": [
-       [
-        "Putting the pieces together",
-        "Reaction rates depend on activation energy, concentrations, and temperature."
-       ],
-       [
-        "In one line",
-        "Catalysts, including enzymes, lower the activation barrier and speed approach to equilibrium without changing free energy or equilibrium position."
-       ]
-      ],
-      "diagramId": "d2",
-      "narration": "Reaction rates depend on activation energy, concentrations, and temperature. Catalysts, including enzymes, lower the activation barrier and speed approach to equilibrium without changing free energy or equilibrium position. Saturation kinetics reveal binding steps and let rates be measured, compared, and regulated. What does a catalyst change? Activation energy and rate in both directions; not delta G or equilibrium. What is activation energy? The barrier to the transition state that reactants must cross to react. Define Vmax and Km operationally. Vmax is the saturating rate; Km is substrate concentration at half Vmax. Effect of doubling enzyme on Vmax and Km? Vmax doubles; Km is unchanged. Competitive inhibitor pattern? Apparent Km rises, Vmax unchanged; substrate outcompetes it. Noncompetitive inhibitor pattern? Vmax falls because effective enzyme is reduced. Why do rates rise with temperature? More molecular encounters reach the transition state. What sets relaxation time to equilibrium? The sum of forward and reverse rate constants. Why is Km not pure affinity? It combines binding, dissociation, and catalytic constants."
-     }
-    ]
-   }
-  },
   "fingerprint": "310d1d28c02060105c480877db0fe6d33a56d128addc1d86c9025fa6071f6a6b"
  },
  {
@@ -7411,7 +3863,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
   "sectionId": "foundations",
   "title": "Logarithms & exponentials in biology: pH, growth, dilution & fold-change",
   "question": "Why does biology keep multiplying where intuition expects adding?",
-  "summary": "Exponential growth and decay, logarithmic scales, and fold-changes describe populations, dilutions, pH, and signal amplification. Reading log axes, converting between fold-change and log units, and computing doubling times are core quantitative skills across every track.",
   "entry": {
    "invitation": "Bacteria double, drugs clear by halves, and pH shifts by tens, all following the same multiplicative mathematics.",
    "whyItMatters": "Logarithmic fluency prevents order-of-magnitude misreadings of figures and turns growth, dilution, and dose-response data into straight lines that are easy to compare.",
@@ -7435,9 +3886,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "campbell13",
         "locator": "Ch. 53"
        }
-      ],
-      "claimIds": [
-       "C01"
       ]
      },
      {
@@ -7448,9 +3896,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "openstax-chemistry2e",
         "locator": "Ch. 12"
        }
-      ],
-      "claimIds": [
-       "C02"
       ]
      },
      {
@@ -7461,9 +3906,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "whitlock-schluter3",
         "locator": "Ch. on transformations"
        }
-      ],
-      "claimIds": [
-       "C03"
       ]
      },
      {
@@ -7474,9 +3916,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "berg-biochemistry10",
         "locator": "Ch. 2"
        }
-      ],
-      "claimIds": [
-       "C04"
       ]
      }
     ]
@@ -7493,9 +3932,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "campbell13",
         "locator": "Ch. 53"
        }
-      ],
-      "claimIds": [
-       "C05"
       ]
      },
      {
@@ -7506,9 +3942,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "whitlock-schluter3",
         "locator": "Ch. on transformations"
        }
-      ],
-      "claimIds": [
-       "C06"
       ]
      },
      {
@@ -7519,9 +3952,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "whitlock-schluter3",
         "locator": "Ch. on graphing"
        }
-      ],
-      "claimIds": [
-       "C07"
       ]
      }
     ]
@@ -7538,9 +3968,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "whitlock-schluter3",
         "locator": "Ch. on transformations"
        }
-      ],
-      "claimIds": [
-       "C08"
       ]
      },
      {
@@ -7551,9 +3978,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "campbell13",
         "locator": "Ch. 53"
        }
-      ],
-      "claimIds": [
-       "C09"
       ]
      },
      {
@@ -7564,9 +3988,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "whitlock-schluter3",
         "locator": "Ch. on transformations"
        }
-      ],
-      "claimIds": [
-       "C10"
       ]
      }
     ]
@@ -7583,9 +4004,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "whitlock-schluter3",
         "locator": "Ch. on graphing"
        }
-      ],
-      "claimIds": [
-       "C11"
       ]
      },
      {
@@ -7596,9 +4014,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "whitlock-schluter3",
         "locator": "Ch. on transformations"
        }
-      ],
-      "claimIds": [
-       "C12"
       ]
      },
      {
@@ -7609,9 +4024,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "campbell13",
         "locator": "Ch. 53"
        }
-      ],
-      "claimIds": [
-       "C13"
       ]
      }
     ]
@@ -7766,9 +4178,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "campbell13",
       "locator": "Ch. 53"
      }
-    ],
-    "claimIds": [
-     "C01"
     ]
    },
    {
@@ -7780,9 +4189,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "openstax-chemistry2e",
       "locator": "Ch. 12"
      }
-    ],
-    "claimIds": [
-     "C02"
     ]
    },
    {
@@ -7794,9 +4200,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "whitlock-schluter3",
       "locator": "Ch. on transformations"
      }
-    ],
-    "claimIds": [
-     "C03"
     ]
    },
    {
@@ -7808,9 +4211,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "whitlock-schluter3",
       "locator": "Ch. on graphing"
      }
-    ],
-    "claimIds": [
-     "C04"
     ]
    },
    {
@@ -7822,9 +4222,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "whitlock-schluter3",
       "locator": "Ch. on transformations"
      }
-    ],
-    "claimIds": [
-     "C05"
     ]
    },
    {
@@ -7836,9 +4233,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "whitlock-schluter3",
       "locator": "Ch. on transformations"
      }
-    ],
-    "claimIds": [
-     "C06"
     ]
    },
    {
@@ -7850,9 +4244,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "whitlock-schluter3",
       "locator": "Ch. on transformations"
      }
-    ],
-    "claimIds": [
-     "C07"
     ]
    },
    {
@@ -7864,9 +4255,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "whitlock-schluter3",
       "locator": "Ch. on transformations"
      }
-    ],
-    "claimIds": [
-     "C08"
     ]
    },
    {
@@ -7878,9 +4266,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "campbell13",
       "locator": "Ch. 53"
      }
-    ],
-    "claimIds": [
-     "C09"
     ]
    }
   ],
@@ -7901,9 +4286,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "campbell13",
       "locator": "Ch. 53"
      }
-    ],
-    "claimIds": [
-     "C01"
     ]
    },
    {
@@ -7922,9 +4304,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "whitlock-schluter3",
       "locator": "Ch. on transformations"
      }
-    ],
-    "claimIds": [
-     "C02"
     ]
    },
    {
@@ -7943,9 +4322,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "openstax-chemistry2e",
       "locator": "Ch. 12"
      }
-    ],
-    "claimIds": [
-     "C03"
     ]
    },
    {
@@ -7964,9 +4340,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "whitlock-schluter3",
       "locator": "Ch. on graphing"
      }
-    ],
-    "claimIds": [
-     "C04"
     ]
    },
    {
@@ -7985,9 +4358,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "whitlock-schluter3",
       "locator": "Ch. on transformations"
      }
-    ],
-    "claimIds": [
-     "C05"
     ]
    },
    {
@@ -8006,9 +4376,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "whitlock-schluter3",
       "locator": "Ch. on transformations"
      }
-    ],
-    "claimIds": [
-     "C06"
     ]
    },
    {
@@ -8027,9 +4394,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "berg-biochemistry10",
       "locator": "Ch. 2"
      }
-    ],
-    "claimIds": [
-     "C07"
     ]
    }
   ],
@@ -8076,424 +4440,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
     "note": "Log scales including pH and dilutions."
    }
   ],
-  "lecture": {
-   "short": {
-    "slides": [
-     {
-      "chapter": "Opening",
-      "title": "Logarithms & exponentials in biology: pH, growth, dilution & fold-change",
-      "items": [
-       [
-        "Why does biology keep multiplying where intuition expects adding?",
-        "Exponential processes change by a constant factor per unit time: populations double, radioactive and drug concentrations halve, and serial dilutions step down by tens."
-       ],
-       [
-        "Why it matters",
-        "Logarithmic fluency prevents order-of-magnitude misreadings of figures and turns growth, dilution, and dose-response data into straight lines that are easy to compare."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Bacteria double, drugs clear by halves, and pH shifts by tens, all following the same multiplicative mathematics. Exponential processes change by a constant factor per unit time: populations double, radioactive and drug concentrations halve, and serial dilutions step down by tens. Logarithms invert exponentials, converting multiplication into addition, which is why pH, decibel-like scales, and log-transformed axes compress huge ranges into readable figures. On a logarithmic axis equal distances mean equal ratios, so straight lines indicate exponential change and slopes give growth or decay rates. Fold-change and log2 fold-change report the same comparison in additive-friendly form. Mastering conversion among factors, logarithms, and doubling times makes growth curves, dilution series, and omics-style results legible instead of misleading. In practical terms, exponential growth and decay, logarithmic scales, and fold-changes describe populations, dilutions, pH, and signal amplification. Reading log axes, converting between fold-change and log units, and computing doubling times are core quantitative skills across every track."
-     },
-     {
-      "chapter": "How it works",
-      "title": "Exponential growth",
-      "items": [
-       [
-        "Exponential growth",
-        "When each individual produces more individuals, population grows by a constant factor per generation, giving exponential increase described by an initial value times e raised to rate times time."
-       ],
-       [
-        "How it works",
-        "Doubling time is ln 2 divided by the growth rate, independent of population size."
-       ],
-       [
-        "Linear versus log view of growth",
-        "Exponential growth curves upward on linear axes and straightens on log axes."
-       ]
-      ],
-      "diagramId": "d1",
-      "narration": "When each individual produces more individuals, population grows by a constant factor per generation, giving exponential increase described by an initial value times e raised to rate times time. Doubling time is ln 2 divided by the growth rate, independent of population size. Real growth eventually meets resource limits and bends toward a carrying capacity, the logistic pattern, but early phases and microbial cultures are well described exponentially. Exponential growth curves upward on linear axes and straightens on log axes. The diagram runs from Linear axes (curve bends up) to Semi-log axes (straight line) to Slope (growth rate)."
-     },
-     {
-      "chapter": "Quantitative reasoning",
-      "title": "Doubling-time arithmetic",
-      "items": [
-       [
-        "Doubling-time arithmetic",
-        "From counts at two times, growth rate equals ln of the ratio divided by elapsed time, and doubling time equals ln 2 over that rate."
-       ],
-       [
-        "Quantitative reasoning",
-        "A culture rising from 10^6 to 10^8 in ten hours grew a hundredfold, about 6.64 doublings, so doubling time is near 1.5 hours."
-       ],
-       [
-        "Half-life staircase",
-        "Each half-life removes half of what remains."
-       ]
-      ],
-      "diagramId": "d2",
-      "narration": "From counts at two times, growth rate equals ln of the ratio divided by elapsed time, and doubling time equals ln 2 over that rate. A culture rising from 10^6 to 10^8 in ten hours grew a hundredfold, about 6.64 doublings, so doubling time is near 1.5 hours. Working in logs turns such problems into division rather than guesswork. Each half-life removes half of what remains. The diagram runs from Start (100 percent) to 1 half-life (50 percent) to 2 half-lives (25 percent) to 5 half-lives (about 3 percent)."
-     },
-     {
-      "chapter": "Evidence and limits",
-      "title": "Evidence from straight lines",
-      "items": [
-       [
-        "Evidence from straight lines",
-        "Exponential claims are tested by log-transforming data: a straight line on a semi-log plot supports constant fractional growth or decay, and its slope measures the rate."
-       ],
-       [
-        "Evidence and limits",
-        "Systematic curvature signals changing rates, resource limitation, or multiple subpopulations."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Exponential claims are tested by log-transforming data: a straight line on a semi-log plot supports constant fractional growth or decay, and its slope measures the rate. Systematic curvature signals changing rates, resource limitation, or multiple subpopulations. The transformation thus serves as both visualization and model check, provided error structure is considered rather than ignored."
-     },
-     {
-      "chapter": "Common errors",
-      "title": "Linear intuition on log plots",
-      "items": [
-       [
-        "Linear intuition on log plots",
-        "Judging a log-scale curve by linear instincts understates late growth and overstates early differences."
-       ],
-       [
-        "Common errors",
-        "A straight line on semi-log axes is accelerating growth in absolute terms."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Judging a log-scale curve by linear instincts understates late growth and overstates early differences. A straight line on semi-log axes is accelerating growth in absolute terms. Before interpreting any figure, identify axis scales; the same data can look explosive or tame depending on transformation, and authors' choices deserve scrutiny."
-     },
-     {
-      "chapter": "Worked reasoning",
-      "title": "Fold-changes add on a log scale",
-      "items": [
-       [
-        "Fold-changes add on a log scale",
-        "Exponential processes multiply, and logarithms turn that multiplication into addition, which is why log scales appear wherever biology spans orders of magnitude."
-       ],
-       [
-        "In this unit",
-        "A culture that quadruples every two hours doubles every hour; over six hours it grows sixty-fourfold, which is six doublings, or a log-two fold-change of six."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Exponential processes multiply, and logarithms turn that multiplication into addition, which is why log scales appear wherever biology spans orders of magnitude. A culture that quadruples every two hours doubles every hour; over six hours it grows sixty-fourfold, which is six doublings, or a log-two fold-change of six. Stating growth as doublings makes comparisons honest across different starting amounts, while raw differences mislead because the same absolute increase means something entirely different at low and high abundance. Half-life is the same idea running backward: a substance with a four-hour half-life falls to one eighth in twelve hours, whatever the starting amount, because three halvings compound. On a logarithmic axis, equal distances mean equal ratios, so a point three quarters of the way from one thousand to ten thousand sits near fifty-six hundred, not near seventy-seven hundred as linear intuition suggests. Reading such axes fluently matters because pH, decibels, viral loads, and gene-expression fold-changes all live on them. The recurring error is to average or subtract on the wrong scale: the mean of pH values is not the pH of the mean concentration, and a change from pH seven to pH six is a tenfold change in hydrogen ions, not a modest step of one unit in any chemical sense."
-     },
-     {
-      "chapter": "Practice",
-      "title": "Apply it",
-      "items": [
-       [
-        "Fold-change, doubling, and axis reading",
-        "Synthetic data: culture counts per mL at hours 0,2,4,6 are 2e5, 8e5, 3.2e6, 1.28e7."
-       ],
-       [
-        "What to produce",
-        "A worked answer that shows its method, states its assumptions, and gives units where quantities are involved."
-       ]
-      ],
-      "diagramId": "d2",
-      "narration": "Synthetic data: culture counts per mL at hours 0,2,4,6 are 2e5, 8e5, 3.2e6, 1.28e7. (a) Fold-change per 2 hours and doubling time. (b) Log2 fold-change from hour 0 to 6. (c) A drug with 4-hour half-life starts at 80 units: value after 12 hours. (d) On a log10 axis between 10^3 and 10^4, estimate the value three-quarters of the way up the decade."
-     },
-     {
-      "chapter": "Close",
-      "title": "What to carry forward",
-      "items": [
-       [
-        "What to carry forward",
-        "Exponential growth and decay, logarithmic scales, and fold-changes describe populations, dilutions, pH, and signal amplification."
-       ],
-       [
-        "In one line",
-        "Reading log axes, converting between fold-change and log units, and computing doubling times are core quantitative skills across every track."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Exponential growth and decay, logarithmic scales, and fold-changes describe populations, dilutions, pH, and signal amplification. Reading log axes, converting between fold-change and log units, and computing doubling times are core quantitative skills across every track. Logarithmic fluency prevents order-of-magnitude misreadings of figures and turns growth, dilution, and dose-response data into straight lines that are easy to compare."
-     }
-    ]
-   },
-   "deep": {
-    "slides": [
-     {
-      "chapter": "Opening",
-      "title": "Logarithms & exponentials in biology: pH, growth, dilution & fold-change",
-      "items": [
-       [
-        "Logarithms & exponentials in biology: pH, growth, dilution & fold-change",
-        "Bacteria double, drugs clear by halves, and pH shifts by tens, all following the same multiplicative mathematics."
-       ],
-       [
-        "Opening",
-        "Logarithmic fluency prevents order-of-magnitude misreadings of figures and turns growth, dilution, and dose-response data into straight lines that are easy to compare."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Bacteria double, drugs clear by halves, and pH shifts by tens, all following the same multiplicative mathematics. Logarithmic fluency prevents order-of-magnitude misreadings of figures and turns growth, dilution, and dose-response data into straight lines that are easy to compare. Exponential processes change by a constant factor per unit time: populations double, radioactive and drug concentrations halve, and serial dilutions step down by tens. Logarithms invert exponentials, converting multiplication into addition, which is why pH, decibel-like scales, and log-transformed axes compress huge ranges into readable figures. On a logarithmic axis equal distances mean equal ratios, so straight lines indicate exponential change and slopes give growth or decay rates. Fold-change and log2 fold-change report the same comparison in additive-friendly form. Mastering conversion among factors, logarithms, and doubling times makes growth curves, dilution series, and omics-style results legible instead of misleading. In practical terms, exponential growth and decay, logarithmic scales, and fold-changes describe populations, dilutions, pH, and signal amplification. Reading log axes, converting between fold-change and log units, and computing doubling times are core quantitative skills across every track. Bacteria double, drugs clear by halves, and pH shifts by tens, all following the same multiplicative mathematics. Logarithmic fluency prevents order-of-magnitude misreadings of figures and turns growth, dilution, and dose-response data into straight lines that are easy to compare. Exponential processes change by a constant factor per unit time: populations double, radioactive and drug concentrations halve, and serial dilutions step down by tens. Logarithms invert exponentials, converting multiplication into addition, which is why pH, decibel-like scales, and log-transformed axes compress huge ranges into readable figures. On a logarithmic axis equal distances mean equal ratios, so straight lines indicate exponential change and slopes give growth or decay rates. Fold-change and log2 fold-change report the same comparison in additive-friendly form."
-     },
-     {
-      "chapter": "Part 1",
-      "title": "Exponential growth",
-      "items": [
-       [
-        "Exponential growth",
-        "When each individual produces more individuals, population grows by a constant factor per generation, giving exponential increase described by an initial value times e raised to rate times time."
-       ],
-       [
-        "Part 1",
-        "Doubling time is ln 2 divided by the growth rate, independent of population size."
-       ],
-       [
-        "Linear versus log view of growth",
-        "Exponential growth curves upward on linear axes and straightens on log axes."
-       ]
-      ],
-      "diagramId": "d1",
-      "narration": "When each individual produces more individuals, population grows by a constant factor per generation, giving exponential increase described by an initial value times e raised to rate times time. Doubling time is ln 2 divided by the growth rate, independent of population size. Real growth eventually meets resource limits and bends toward a carrying capacity, the logistic pattern, but early phases and microbial cultures are well described exponentially. Exponential growth curves upward on linear axes and straightens on log axes. The diagram runs from Linear axes (curve bends up) to Semi-log axes (straight line) to Slope (growth rate)."
-     },
-     {
-      "chapter": "Part 1",
-      "title": "Exponential decay and half-life",
-      "items": [
-       [
-        "Exponential decay and half-life",
-        "Decay processes remove a constant fraction per unit time, so concentration halves every half-life regardless of starting amount."
-       ],
-       [
-        "Part 1",
-        "Drug clearance, labeled-molecule turnover, and dilution washout follow this pattern."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Decay processes remove a constant fraction per unit time, so concentration halves every half-life regardless of starting amount. Drug clearance, labeled-molecule turnover, and dilution washout follow this pattern. After n half-lives, a fraction one-half to the n remains, so five half-lives leave about three percent, a rule used across pharmacology-style reasoning and tracer experiments conceptually."
-     },
-     {
-      "chapter": "Part 1",
-      "title": "Logarithms as inverse",
-      "items": [
-       [
-        "Logarithms as inverse",
-        "The logarithm answers: to what power must the base be raised to give this number?"
-       ],
-       [
-        "Part 1",
-        "Base ten suits orders of magnitude, base two suits doubling and fold-change, and base e suits continuous rates."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "The logarithm answers: to what power must the base be raised to give this number? Base ten suits orders of magnitude, base two suits doubling and fold-change, and base e suits continuous rates. Log rules convert products to sums and powers to products, which is why log-transformed multiplicative data become additive and easier to model with linear methods."
-     },
-     {
-      "chapter": "Part 2",
-      "title": "Log scales in biology",
-      "items": [
-       [
-        "Log scales in biology",
-        "pH is a negative log10 scale, absorbance and dilution series use log10, and gene-expression changes use log2 fold-change."
-       ],
-       [
-        "Part 2",
-        "Each scale compresses wide ranges and makes ratios visible as distances."
-       ],
-       [
-        "Half-life staircase",
-        "Each half-life removes half of what remains."
-       ]
-      ],
-      "diagramId": "d2",
-      "narration": "pH is a negative log10 scale, absorbance and dilution series use log10, and gene-expression changes use log2 fold-change. Each scale compresses wide ranges and makes ratios visible as distances. The cost is intuition: equal visual steps are multiplicative, small absolute changes near zero can look dramatic, and zero or negative values cannot be plotted directly. Each half-life removes half of what remains. The diagram runs from Start (100 percent) to 1 half-life (50 percent) to 2 half-lives (25 percent) to 5 half-lives (about 3 percent)."
-     },
-     {
-      "chapter": "Part 2",
-      "title": "Doubling-time arithmetic",
-      "items": [
-       [
-        "Doubling-time arithmetic",
-        "From counts at two times, growth rate equals ln of the ratio divided by elapsed time, and doubling time equals ln 2 over that rate."
-       ],
-       [
-        "Part 2",
-        "A culture rising from 10^6 to 10^8 in ten hours grew a hundredfold, about 6.64 doublings, so doubling time is near 1.5 hours."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "From counts at two times, growth rate equals ln of the ratio divided by elapsed time, and doubling time equals ln 2 over that rate. A culture rising from 10^6 to 10^8 in ten hours grew a hundredfold, about 6.64 doublings, so doubling time is near 1.5 hours. Working in logs turns such problems into division rather than guesswork."
-     },
-     {
-      "chapter": "Part 2",
-      "title": "Fold-change conversions",
-      "items": [
-       [
-        "Fold-change conversions",
-        "Log2 fold-change of 1, 2, and 3 means 2-fold, 4-fold, and 8-fold increases; negative values mean decreases by the same factors, symmetrically, which raw ratios cannot do."
-       ],
-       [
-        "Part 2",
-        "A change from 100 to 25 is log2 fold-change minus 2."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Log2 fold-change of 1, 2, and 3 means 2-fold, 4-fold, and 8-fold increases; negative values mean decreases by the same factors, symmetrically, which raw ratios cannot do. A change from 100 to 25 is log2 fold-change minus 2. Reporting both fold-change and absolute values keeps multiplicative and additive meanings simultaneously visible to readers."
-     },
-     {
-      "chapter": "Part 3",
-      "title": "Reading log axes",
-      "items": [
-       [
-        "Reading log axes",
-        "On a log10 axis, the midpoint between 10 and 100 is about 32, not 55, because positions encode exponents."
-       ],
-       [
-        "Part 3",
-        "Gridlines at 2, 3, 4 times a power of ten crowd toward the top of each decade."
-       ],
-       [
-        "Doubling time from growth rate?",
-        "ln 2 divided by the exponential growth rate."
-       ]
-      ],
-      "diagramId": "d1",
-      "narration": "On a log10 axis, the midpoint between 10 and 100 is about 32, not 55, because positions encode exponents. Gridlines at 2, 3, 4 times a power of ten crowd toward the top of each decade. Misreading these positions is a leading source of figure errors, so estimating values by exponent first, then mantissa, is the reliable reading order. Exponential growth curves upward on linear axes and straightens on log axes. The diagram runs from Linear axes (curve bends up) to Semi-log axes (straight line) to Slope (growth rate)."
-     },
-     {
-      "chapter": "Part 3",
-      "title": "Evidence from straight lines",
-      "items": [
-       [
-        "Evidence from straight lines",
-        "Exponential claims are tested by log-transforming data: a straight line on a semi-log plot supports constant fractional growth or decay, and its slope measures the rate."
-       ],
-       [
-        "Part 3",
-        "Systematic curvature signals changing rates, resource limitation, or multiple subpopulations."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Exponential claims are tested by log-transforming data: a straight line on a semi-log plot supports constant fractional growth or decay, and its slope measures the rate. Systematic curvature signals changing rates, resource limitation, or multiple subpopulations. The transformation thus serves as both visualization and model check, provided error structure is considered rather than ignored."
-     },
-     {
-      "chapter": "Part 3",
-      "title": "Limits of exponential models",
-      "items": [
-       [
-        "Limits of exponential models",
-        "No population grows exponentially forever; nutrients, space, waste, and predation impose limits, and stochastic effects dominate at small numbers where individuals are discrete."
-       ],
-       [
-        "Part 3",
-        "Half-life models similarly fail when clearance saturates or compartments exchange slowly."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "No population grows exponentially forever; nutrients, space, waste, and predation impose limits, and stochastic effects dominate at small numbers where individuals are discrete. Half-life models similarly fail when clearance saturates or compartments exchange slowly. Naming the regime where the exponential approximation holds, and the mechanism that ends it, is part of stating the model honestly."
-     },
-     {
-      "chapter": "Part 4",
-      "title": "Transforming data and error",
-      "items": [
-       [
-        "Transforming data and error",
-        "Log transformation stabilizes variance when errors are multiplicative, common in counts and concentrations, but distorts additive error and complicates back-transformation of means."
-       ],
-       [
-        "Part 4",
-        "Geometric means, not arithmetic, summarize log-scale data naturally."
-       ],
-       [
-        "What remains after 5 half-lives?",
-        "One thirty-second, about 3 percent of the start."
-       ]
-      ],
-      "diagramId": "d2",
-      "narration": "Log transformation stabilizes variance when errors are multiplicative, common in counts and concentrations, but distorts additive error and complicates back-transformation of means. Geometric means, not arithmetic, summarize log-scale data naturally. Choosing a transformation is a modeling decision with consequences, justified by error structure rather than by which plot looks straighter. Each half-life removes half of what remains. The diagram runs from Start (100 percent) to 1 half-life (50 percent) to 2 half-lives (25 percent) to 5 half-lives (about 3 percent)."
-     },
-     {
-      "chapter": "Part 4",
-      "title": "Linear intuition on log plots",
-      "items": [
-       [
-        "Linear intuition on log plots",
-        "Judging a log-scale curve by linear instincts understates late growth and overstates early differences."
-       ],
-       [
-        "Part 4",
-        "A straight line on semi-log axes is accelerating growth in absolute terms."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Judging a log-scale curve by linear instincts understates late growth and overstates early differences. A straight line on semi-log axes is accelerating growth in absolute terms. Before interpreting any figure, identify axis scales; the same data can look explosive or tame depending on transformation, and authors' choices deserve scrutiny."
-     },
-     {
-      "chapter": "Part 4",
-      "title": "Percent and fold confusion",
-      "items": [
-       [
-        "Percent and fold confusion",
-        "A 50 percent decrease followed by a 50 percent increase does not restore the original value; it leaves 75 percent."
-       ],
-       [
-        "Part 4",
-        "Multiplicative changes compose by multiplication, not addition."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "A 50 percent decrease followed by a 50 percent increase does not restore the original value; it leaves 75 percent. Multiplicative changes compose by multiplication, not addition. Similarly, percent change is asymmetric for increases versus decreases, while log fold-change is symmetric, which is why quantitative fields prefer it for comparisons."
-     },
-     {
-      "chapter": "Worked reasoning",
-      "title": "Fold-changes add on a log scale",
-      "items": [
-       [
-        "Fold-changes add on a log scale",
-        "Exponential processes multiply, and logarithms turn that multiplication into addition, which is why log scales appear wherever biology spans orders of magnitude."
-       ],
-       [
-        "In this unit",
-        "A culture that quadruples every two hours doubles every hour; over six hours it grows sixty-fourfold, which is six doublings, or a log-two fold-change of six."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Exponential processes multiply, and logarithms turn that multiplication into addition, which is why log scales appear wherever biology spans orders of magnitude. A culture that quadruples every two hours doubles every hour; over six hours it grows sixty-fourfold, which is six doublings, or a log-two fold-change of six. Stating growth as doublings makes comparisons honest across different starting amounts, while raw differences mislead because the same absolute increase means something entirely different at low and high abundance. Half-life is the same idea running backward: a substance with a four-hour half-life falls to one eighth in twelve hours, whatever the starting amount, because three halvings compound. On a logarithmic axis, equal distances mean equal ratios, so a point three quarters of the way from one thousand to ten thousand sits near fifty-six hundred, not near seventy-seven hundred as linear intuition suggests. Reading such axes fluently matters because pH, decibels, viral loads, and gene-expression fold-changes all live on them. The recurring error is to average or subtract on the wrong scale: the mean of pH values is not the pH of the mean concentration, and a change from pH seven to pH six is a tenfold change in hydrogen ions, not a modest step of one unit in any chemical sense."
-     },
-     {
-      "chapter": "Worked reasoning",
-      "title": "Choosing the scale that matches the mechanism",
-      "items": [
-       [
-        "Choosing the scale that matches the mechanism",
-        "Whether data belong on a linear or logarithmic scale depends on how the underlying process combines effects."
-       ],
-       [
-        "In this unit",
-        "If influences multiply, as in growth, dilution series, and dose-response over wide ranges, logarithms linearize the relationship and stabilize variance, because equal relative errors become equal distances."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Whether data belong on a linear or logarithmic scale depends on how the underlying process combines effects. If influences multiply, as in growth, dilution series, and dose-response over wide ranges, logarithms linearize the relationship and stabilize variance, because equal relative errors become equal distances. If influences add, as in mass balance or counts of independent events, the linear scale is the honest one and logging distorts differences that matter. Exponential decay and growth also impose a discipline on extrapolation: a doubling time measured over a few generations cannot continue indefinitely, since nutrients, space, and waste intervene, and the interesting question is where the exponential phase ends. The same caution applies to decay, where a fast early phase and slow late phase often reflect two pools rather than one half-life. When fitting, remember that errors transform with the scale; least squares on logged values penalizes relative error, which is right when measurement noise is proportional and wrong when it is absolute. A practical check is to state every logarithmic claim back in fold-change language and ask whether the fold-change is plausible for the mechanism proposed. Numbers that sound small in log units, such as a log-ten difference of two, are hundredfold differences in the world, and keeping that translation automatic prevents a whole class of understatements. Synthetic data: culture counts per mL at hours 0,2,4,6 are 2e5, 8e5, 3.2e6, 1.28e7. (a) Fold-change per 2 hours and doubling time. (b) Log2 fold-change from hour 0 to 6. (c) A drug with 4-hour half-life starts at 80 units: value after 12 hours. (d) On a log10 axis between 10^3 and 10^4, estimate the value three-quarters of the way up the decade."
-     },
-     {
-      "chapter": "Synthesis",
-      "title": "Putting the pieces together",
-      "items": [
-       [
-        "Putting the pieces together",
-        "Exponential growth and decay, logarithmic scales, and fold-changes describe populations, dilutions, pH, and signal amplification."
-       ],
-       [
-        "In one line",
-        "Reading log axes, converting between fold-change and log units, and computing doubling times are core quantitative skills across every track."
-       ]
-      ],
-      "diagramId": "d2",
-      "narration": "Exponential growth and decay, logarithmic scales, and fold-changes describe populations, dilutions, pH, and signal amplification. Reading log axes, converting between fold-change and log units, and computing doubling times are core quantitative skills across every track. Doubling time from growth rate? ln 2 divided by the exponential growth rate. What remains after 5 half-lives? One thirty-second, about 3 percent of the start. Log2 fold-change of 3 means? An 8-fold increase; minus 3 means 8-fold decrease. Midpoint between 10 and 100 on log axis? About 32, the geometric mean, not 55. Straight line on semi-log plot means? Constant fractional growth or decay; slope gives rate. Why prefer log fold-change symmetry? Equal up and down factors have equal magnitude, opposite sign. 50 percent down then 50 percent up leaves? 75 percent of the original value. Which mean suits log-scale data? The geometric mean, matching multiplicative structure. When does exponential growth fail? When resources, space, or waste limit further increase."
-     }
-    ]
-   }
-  },
   "fingerprint": "4f852ba3bc2384ee864d43cd03f8cc40b1392ccbea1142d41018bf809e55079a"
  },
  {
@@ -8501,7 +4447,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
   "sectionId": "foundations",
   "title": "Macromolecules: polymerization, hydrolysis & the four molecular classes",
   "question": "How do cells build huge, information-rich molecules from a small set of building blocks?",
-  "summary": "Carbohydrates, lipids, proteins, and nucleic acids are assembled from monomers, mostly by dehydration synthesis and broken down by hydrolysis. Sequence and linkage geometry create diversity far beyond monomer counts, while lipids, though not true polymers, self-assemble through hydrophobic effects into membranes and stores.",
   "entry": {
    "invitation": "A cell contains molecules thousands of atoms long, yet it builds them from a few dozen kinds of parts.",
    "whyItMatters": "Polymer logic explains digestion, energy storage, genetic information, and why sequence matters more than composition in proteins and nucleic acids.",
@@ -8526,9 +4471,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "campbell13",
         "locator": "Ch. 5"
        }
-      ],
-      "claimIds": [
-       "C01"
       ]
      },
      {
@@ -8539,9 +4481,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "campbell13",
         "locator": "Ch. 5"
        }
-      ],
-      "claimIds": [
-       "C02"
       ]
      },
      {
@@ -8552,9 +4491,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "berg-biochemistry10",
         "locator": "Ch. 3-4"
        }
-      ],
-      "claimIds": [
-       "C03"
       ]
      },
      {
@@ -8565,9 +4501,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "campbell13",
         "locator": "Ch. 5"
        }
-      ],
-      "claimIds": [
-       "C04"
       ]
      }
     ]
@@ -8584,9 +4517,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "lehninger8",
         "locator": "Ch. 7"
        }
-      ],
-      "claimIds": [
-       "C05"
       ]
      },
      {
@@ -8597,9 +4527,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "campbell13",
         "locator": "Ch. 5"
        }
-      ],
-      "claimIds": [
-       "C06"
       ]
      },
      {
@@ -8610,9 +4537,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "lehninger8",
         "locator": "Ch. 10"
        }
-      ],
-      "claimIds": [
-       "C07"
       ]
      }
     ]
@@ -8629,9 +4553,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "berg-biochemistry10",
         "locator": "Ch. 3"
        }
-      ],
-      "claimIds": [
-       "C08"
       ]
      },
      {
@@ -8642,9 +4563,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "alberts-mbc7",
         "locator": "Ch. 3"
        }
-      ],
-      "claimIds": [
-       "C09"
       ]
      },
      {
@@ -8655,9 +4573,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "alberts-mbc7",
         "locator": "Ch. 2-3"
        }
-      ],
-      "claimIds": [
-       "C10"
       ]
      }
     ]
@@ -8674,9 +4589,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "campbell13",
         "locator": "Ch. 5"
        }
-      ],
-      "claimIds": [
-       "C11"
       ]
      },
      {
@@ -8687,9 +4599,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "berg-biochemistry10",
         "locator": "Ch. 8"
        }
-      ],
-      "claimIds": [
-       "C12"
       ]
      },
      {
@@ -8700,9 +4609,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "campbell13",
         "locator": "Ch. 5, 7"
        }
-      ],
-      "claimIds": [
-       "C13"
       ]
      }
     ]
@@ -8791,9 +4697,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "campbell13",
       "locator": "Ch. 5"
      }
-    ],
-    "claimIds": [
-     "C01"
     ]
    },
    {
@@ -8805,9 +4708,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "campbell13",
       "locator": "Ch. 5"
      }
-    ],
-    "claimIds": [
-     "C02"
     ]
    },
    {
@@ -8819,9 +4719,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "campbell13",
       "locator": "Ch. 5"
      }
-    ],
-    "claimIds": [
-     "C03"
     ]
    },
    {
@@ -8833,9 +4730,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "campbell13",
       "locator": "Ch. 5"
      }
-    ],
-    "claimIds": [
-     "C04"
     ]
    },
    {
@@ -8847,9 +4741,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "lehninger8",
       "locator": "Ch. 7"
      }
-    ],
-    "claimIds": [
-     "C05"
     ]
    },
    {
@@ -8861,9 +4752,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "campbell13",
       "locator": "Ch. 5"
      }
-    ],
-    "claimIds": [
-     "C06"
     ]
    },
    {
@@ -8875,9 +4763,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "lehninger8",
       "locator": "Ch. 10"
      }
-    ],
-    "claimIds": [
-     "C07"
     ]
    },
    {
@@ -8889,9 +4774,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "berg-biochemistry10",
       "locator": "Ch. 3-4"
      }
-    ],
-    "claimIds": [
-     "C08"
     ]
    },
    {
@@ -8903,9 +4785,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "berg-biochemistry10",
       "locator": "Ch. 8"
      }
-    ],
-    "claimIds": [
-     "C09"
     ]
    }
   ],
@@ -8926,9 +4805,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "campbell13",
       "locator": "Ch. 5"
      }
-    ],
-    "claimIds": [
-     "C01"
     ]
    },
    {
@@ -8947,9 +4823,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "campbell13",
       "locator": "Ch. 5"
      }
-    ],
-    "claimIds": [
-     "C02"
     ]
    },
    {
@@ -8968,9 +4841,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "berg-biochemistry10",
       "locator": "Ch. 4"
      }
-    ],
-    "claimIds": [
-     "C03"
     ]
    },
    {
@@ -8989,9 +4859,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "lehninger8",
       "locator": "Ch. 7"
      }
-    ],
-    "claimIds": [
-     "C04"
     ]
    },
    {
@@ -9010,9 +4877,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "lehninger8",
       "locator": "Ch. 10"
      }
-    ],
-    "claimIds": [
-     "C05"
     ]
    },
    {
@@ -9031,9 +4895,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "alberts-mbc7",
       "locator": "Ch. 3"
      }
-    ],
-    "claimIds": [
-     "C06"
     ]
    },
    {
@@ -9052,9 +4913,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "campbell13",
       "locator": "Ch. 7"
      }
-    ],
-    "claimIds": [
-     "C07"
     ]
    }
   ],
@@ -9101,424 +4959,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
     "note": "Assemblies, hybrids, and limits of the class scheme."
    }
   ],
-  "lecture": {
-   "short": {
-    "slides": [
-     {
-      "chapter": "Opening",
-      "title": "Macromolecules: polymerization, hydrolysis & the four molecular classes",
-      "items": [
-       [
-        "How do cells build huge, information-rich molecules from a small set of building blocks?",
-        "Most biological macromolecules are polymers: chains of similar building blocks called monomers, joined when a water molecule is removed and split when water is added back."
-       ],
-       [
-        "Why it matters",
-        "Polymer logic explains digestion, energy storage, genetic information, and why sequence matters more than composition in proteins and nucleic acids."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "A cell contains molecules thousands of atoms long, yet it builds them from a few dozen kinds of parts. Most biological macromolecules are polymers: chains of similar building blocks called monomers, joined when a water molecule is removed and split when water is added back. Sugars join into carbohydrates, amino acids into proteins, and nucleotides into nucleic acids, each with linkages whose geometry shapes the product. Lipids are the exception, assembled from glycerol and fatty acids or built as rings, and they organize by avoiding water rather than by forming long chains. Because monomer order can vary, a modest alphabet generates astronomical diversity: twenty amino acids in a chain of one hundred positions yield more possible proteins than atoms in the observable universe, so sequence, not mere composition, carries function and information. In practical terms, carbohydrates, lipids, proteins, and nucleic acids are assembled from monomers, mostly by dehydration synthesis and broken down by hydrolysis. Sequence and linkage geometry create diversity far beyond monomer counts, while lipids, though not true polymers, self-assemble through hydrophobic effects into membranes and stores."
-     },
-     {
-      "chapter": "How it works",
-      "title": "Dehydration and hydrolysis",
-      "items": [
-       [
-        "Dehydration and hydrolysis",
-        "Joining two monomers typically removes a hydroxyl from one and a hydrogen from the other, releasing water and forming a covalent linkage such as a glycosidic, peptide, or phosphodiester bond."
-       ],
-       [
-        "How it works",
-        "Hydrolysis reverses the process, adding water across the bond."
-       ],
-       [
-        "Condensation and hydrolysis",
-        "Building removes water; breaking adds it. Cells couple synthesis to energy input."
-       ]
-      ],
-      "diagramId": "d1",
-      "narration": "Joining two monomers typically removes a hydroxyl from one and a hydrogen from the other, releasing water and forming a covalent linkage such as a glycosidic, peptide, or phosphodiester bond. Hydrolysis reverses the process, adding water across the bond. In cells these reactions are enzyme-catalyzed and coupled to energy currency, because building polymers in an aqueous environment is thermodynamically uphill without coupling. Building removes water; breaking adds it. Cells couple synthesis to energy input. The diagram runs from Monomers (building blocks) to Polymer (chain) to Water out (condensation) to Water in (hydrolysis)."
-     },
-     {
-      "chapter": "Quantitative reasoning",
-      "title": "Mass accounting",
-      "items": [
-       [
-        "Mass accounting",
-        "Each condensation removes one water molecule, about 18 daltons, so a polymer's mass equals the sum of monomer masses minus 18 times the number of linkages."
-       ],
-       [
-        "Quantitative reasoning",
-        "A chain of 100 glucose units (180 Da each) therefore masses about 16,218 Da, not 18,000."
-       ],
-       [
-        "Four classes compared",
-        "Monomers, linkages, and organizing logic differ by class."
-       ]
-      ],
-      "diagramId": "d2",
-      "narration": "Each condensation removes one water molecule, about 18 daltons, so a polymer's mass equals the sum of monomer masses minus 18 times the number of linkages. A chain of 100 glucose units (180 Da each) therefore masses about 16,218 Da, not 18,000. The same bookkeeping in reverse predicts mass gained on complete hydrolysis, a check used when analyzing digestion or sequencing yields quantitatively. Monomers, linkages, and organizing logic differ by class. The diagram runs from Carbohydrates (sugars, glycosidic) to Proteins (amino acids, peptide) to Nucleic acids (nucleotides, phosphodiester) to Lipids (hydrophobic assembly)."
-     },
-     {
-      "chapter": "Evidence and limits",
-      "title": "Evidence from digestion and synthesis",
-      "items": [
-       [
-        "Evidence from digestion and synthesis",
-        "Enzymes that hydrolyze specific linkages, such as amylases for alpha glycosidic bonds and proteases for peptide bonds, demonstrate both linkage specificity and polymer structure experimentally."
-       ],
-       [
-        "Evidence and limits",
-        "Sequencing methods that read monomer order directly, and synthesis that rebuilds activity from sequence, confirm that order carries function."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Enzymes that hydrolyze specific linkages, such as amylases for alpha glycosidic bonds and proteases for peptide bonds, demonstrate both linkage specificity and polymer structure experimentally. Sequencing methods that read monomer order directly, and synthesis that rebuilds activity from sequence, confirm that order carries function. Failure of human enzymes to hydrolyze cellulose is everyday evidence that linkage geometry, not glucose content, controls digestibility."
-     },
-     {
-      "chapter": "Common errors",
-      "title": "Polymers are not just big monomers",
-      "items": [
-       [
-        "Polymers are not just big monomers",
-        "Properties emerge at polymer scale: cellulose fibers, protein folds, and DNA duplexes do things no monomer does."
-       ],
-       [
-        "Common errors",
-        "Predicting polymer behavior from monomer identity alone, without linkage, sequence, and folding, fails systematically."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Properties emerge at polymer scale: cellulose fibers, protein folds, and DNA duplexes do things no monomer does. Predicting polymer behavior from monomer identity alone, without linkage, sequence, and folding, fails systematically. Always specify all four levels, monomer, linkage, sequence, and conformation, when explaining a macromolecule's biological role in an answer."
-     },
-     {
-      "chapter": "Worked reasoning",
-      "title": "Water out, water in: polymerization accounting",
-      "items": [
-       [
-        "Water out, water in: polymerization accounting",
-        "Building a polymer from monomers by condensation releases one water per bond formed, and hydrolysis consumes one water per bond broken, so mass accounting must include the water."
-       ],
-       [
-        "In this unit",
-        "Two hundred glucose units at 180 daltons each do not make a 36,000-dalton starch fragment; forming 199 bonds expels 199 waters, leaving about 32,418 daltons, and complete hydrolysis adds those waters back to reach 36,000."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Building a polymer from monomers by condensation releases one water per bond formed, and hydrolysis consumes one water per bond broken, so mass accounting must include the water. Two hundred glucose units at 180 daltons each do not make a 36,000-dalton starch fragment; forming 199 bonds expels 199 waters, leaving about 32,418 daltons, and complete hydrolysis adds those waters back to reach 36,000. The same bookkeeping applies to proteins and nucleic acids, where average residue masses are quoted after water loss for exactly this reason. Direction matters biologically as well. Cells spend energy to polymerize, typically by activating monomers with nucleotide triphosphates, because condensation in an aqueous environment is thermodynamically uphill; hydrolysis, by contrast, is favorable and must be controlled so that polymers persist until enzymes choose to dismantle them. Sequence space is the other piece of accounting: twenty amino acids in an eight-residue peptide already allow about twenty-five billion distinct sequences, which is why even short peptides can be specific binders and why searching sequence space blindly is hopeless. Polymer biology is thus a story of paying to build, protecting what was built, and exploiting combinatorial variety, and every quantitative claim about macromolecules should be checked against water balance and sequence counting before it is believed."
-     },
-     {
-      "chapter": "Practice",
-      "title": "Apply it",
-      "items": [
-       [
-        "Polymer mass and energy accounting",
-        "Synthetic data: glucose monomer 180 Da; a starch fragment has 200 glucose units."
-       ],
-       [
-        "What to produce",
-        "A worked answer that shows its method, states its assumptions, and gives units where quantities are involved."
-       ]
-      ],
-      "diagramId": "d2",
-      "narration": "Synthetic data: glucose monomer 180 Da; a starch fragment has 200 glucose units. (a) Mass of the fragment? (b) Mass after complete hydrolysis, and why the increase? (c) An organism stores 100 g as fat versus 100 g as dry glycogen: approximate stored energy each, and one reason glycogen is still used. (d) How many distinct 8-residue peptides exist from 20 amino acids?"
-     },
-     {
-      "chapter": "Close",
-      "title": "What to carry forward",
-      "items": [
-       [
-        "What to carry forward",
-        "Carbohydrates, lipids, proteins, and nucleic acids are assembled from monomers, mostly by dehydration synthesis and broken down by hydrolysis."
-       ],
-       [
-        "In one line",
-        "Sequence and linkage geometry create diversity far beyond monomer counts, while lipids, though not true polymers, self-assemble through hydrophobic effects into membranes and stores."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Carbohydrates, lipids, proteins, and nucleic acids are assembled from monomers, mostly by dehydration synthesis and broken down by hydrolysis. Sequence and linkage geometry create diversity far beyond monomer counts, while lipids, though not true polymers, self-assemble through hydrophobic effects into membranes and stores. Polymer logic explains digestion, energy storage, genetic information, and why sequence matters more than composition in proteins and nucleic acids."
-     }
-    ]
-   },
-   "deep": {
-    "slides": [
-     {
-      "chapter": "Opening",
-      "title": "Macromolecules: polymerization, hydrolysis & the four molecular classes",
-      "items": [
-       [
-        "Macromolecules: polymerization, hydrolysis & the four molecular classes",
-        "A cell contains molecules thousands of atoms long, yet it builds them from a few dozen kinds of parts."
-       ],
-       [
-        "Opening",
-        "Polymer logic explains digestion, energy storage, genetic information, and why sequence matters more than composition in proteins and nucleic acids."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "A cell contains molecules thousands of atoms long, yet it builds them from a few dozen kinds of parts. Polymer logic explains digestion, energy storage, genetic information, and why sequence matters more than composition in proteins and nucleic acids. Most biological macromolecules are polymers: chains of similar building blocks called monomers, joined when a water molecule is removed and split when water is added back. Sugars join into carbohydrates, amino acids into proteins, and nucleotides into nucleic acids, each with linkages whose geometry shapes the product. Lipids are the exception, assembled from glycerol and fatty acids or built as rings, and they organize by avoiding water rather than by forming long chains. Because monomer order can vary, a modest alphabet generates astronomical diversity: twenty amino acids in a chain of one hundred positions yield more possible proteins than atoms in the observable universe, so sequence, not mere composition, carries function and information. In practical terms, carbohydrates, lipids, proteins, and nucleic acids are assembled from monomers, mostly by dehydration synthesis and broken down by hydrolysis. Sequence and linkage geometry create diversity far beyond monomer counts, while lipids, though not true polymers, self-assemble through hydrophobic effects into membranes and stores. A cell contains molecules thousands of atoms long, yet it builds them from a few dozen kinds of parts. Polymer logic explains digestion, energy storage, genetic information, and why sequence matters more than composition in proteins and nucleic acids. Most biological macromolecules are polymers: chains of similar building blocks called monomers, joined when a water molecule is removed and split when water is added back. Sugars join into carbohydrates, amino acids into proteins, and nucleotides into nucleic acids, each with linkages whose geometry shapes the product. Lipids are the exception, assembled from glycerol and fatty acids or built as rings, and they organize by avoiding water rather than by forming long chains."
-     },
-     {
-      "chapter": "Part 1",
-      "title": "Dehydration and hydrolysis",
-      "items": [
-       [
-        "Dehydration and hydrolysis",
-        "Joining two monomers typically removes a hydroxyl from one and a hydrogen from the other, releasing water and forming a covalent linkage such as a glycosidic, peptide, or phosphodiester bond."
-       ],
-       [
-        "Part 1",
-        "Hydrolysis reverses the process, adding water across the bond."
-       ],
-       [
-        "Condensation and hydrolysis",
-        "Building removes water; breaking adds it. Cells couple synthesis to energy input."
-       ]
-      ],
-      "diagramId": "d1",
-      "narration": "Joining two monomers typically removes a hydroxyl from one and a hydrogen from the other, releasing water and forming a covalent linkage such as a glycosidic, peptide, or phosphodiester bond. Hydrolysis reverses the process, adding water across the bond. In cells these reactions are enzyme-catalyzed and coupled to energy currency, because building polymers in an aqueous environment is thermodynamically uphill without coupling. Building removes water; breaking adds it. Cells couple synthesis to energy input. The diagram runs from Monomers (building blocks) to Polymer (chain) to Water out (condensation) to Water in (hydrolysis)."
-     },
-     {
-      "chapter": "Part 1",
-      "title": "Carbohydrates",
-      "items": [
-       [
-        "Carbohydrates",
-        "Monosaccharides such as glucose join through glycosidic linkages whose alpha or beta geometry decides function: alpha-linked starch and glycogen are digestible energy stores with helical shapes, while beta-linked cellulose forms straight, hydrogen-bonded fibers that most animals cannot digest."
-       ],
-       [
-        "Part 1",
-        "Chitin extends the same logic to arthropod exoskeletons."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Monosaccharides such as glucose join through glycosidic linkages whose alpha or beta geometry decides function: alpha-linked starch and glycogen are digestible energy stores with helical shapes, while beta-linked cellulose forms straight, hydrogen-bonded fibers that most animals cannot digest. Chitin extends the same logic to arthropod exoskeletons. Small linkage differences thus separate food from fiber at the molecular level."
-     },
-     {
-      "chapter": "Part 1",
-      "title": "Proteins and nucleic acids",
-      "items": [
-       [
-        "Proteins and nucleic acids",
-        "Amino acids join by peptide bonds into polypeptides whose sequence determines folding and function; twenty monomer types with varied side chains give unmatched chemical versatility."
-       ],
-       [
-        "Part 1",
-        "Nucleotides join by phosphodiester bonds into DNA and RNA, whose base sequence stores information and whose sugar-phosphate backbone is uniform and charged."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Amino acids join by peptide bonds into polypeptides whose sequence determines folding and function; twenty monomer types with varied side chains give unmatched chemical versatility. Nucleotides join by phosphodiester bonds into DNA and RNA, whose base sequence stores information and whose sugar-phosphate backbone is uniform and charged. Both are directional polymers with distinct ends, a fact that matters for synthesis and reading."
-     },
-     {
-      "chapter": "Part 2",
-      "title": "Lipids are different",
-      "items": [
-       [
-        "Lipids are different",
-        "Lipids are defined by hydrophobicity rather than polymer structure."
-       ],
-       [
-        "Part 2",
-        "Fats join glycerol to three fatty acids for energy storage; phospholipids replace one tail with a phosphate head, creating amphipathic molecules that self-assemble into bilayers; steroids use fused rings as hormones and membrane components."
-       ],
-       [
-        "Four classes compared",
-        "Monomers, linkages, and organizing logic differ by class."
-       ]
-      ],
-      "diagramId": "d2",
-      "narration": "Lipids are defined by hydrophobicity rather than polymer structure. Fats join glycerol to three fatty acids for energy storage; phospholipids replace one tail with a phosphate head, creating amphipathic molecules that self-assemble into bilayers; steroids use fused rings as hormones and membrane components. Their organization is driven by water avoidance, not by monomer sequence, which is why they have no informational polymer logic. Monomers, linkages, and organizing logic differ by class. The diagram runs from Carbohydrates (sugars, glycosidic) to Proteins (amino acids, peptide) to Nucleic acids (nucleotides, phosphodiester) to Lipids (hydrophobic assembly)."
-     },
-     {
-      "chapter": "Part 2",
-      "title": "Mass accounting",
-      "items": [
-       [
-        "Mass accounting",
-        "Each condensation removes one water molecule, about 18 daltons, so a polymer's mass equals the sum of monomer masses minus 18 times the number of linkages."
-       ],
-       [
-        "Part 2",
-        "A chain of 100 glucose units (180 Da each) therefore masses about 16,218 Da, not 18,000."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Each condensation removes one water molecule, about 18 daltons, so a polymer's mass equals the sum of monomer masses minus 18 times the number of linkages. A chain of 100 glucose units (180 Da each) therefore masses about 16,218 Da, not 18,000. The same bookkeeping in reverse predicts mass gained on complete hydrolysis, a check used when analyzing digestion or sequencing yields quantitatively."
-     },
-     {
-      "chapter": "Part 2",
-      "title": "Combinatorial diversity",
-      "items": [
-       [
-        "Combinatorial diversity",
-        "Sequence diversity grows exponentially: with 20 amino acids, a 10-residue peptide already has 20^10, about ten trillion, possible sequences, and a 100-residue protein has 20^100."
-       ],
-       [
-        "Part 2",
-        "Four nucleotide types give 4^100 possible 100-base sequences."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Sequence diversity grows exponentially: with 20 amino acids, a 10-residue peptide already has 20^10, about ten trillion, possible sequences, and a 100-residue protein has 20^100. Four nucleotide types give 4^100 possible 100-base sequences. These numbers explain how polymers store information and evolve new functions by small sequence changes, and why composition alone says almost nothing about a specific protein."
-     },
-     {
-      "chapter": "Part 3",
-      "title": "Energy density",
-      "items": [
-       [
-        "Energy density",
-        "Fats store roughly twice the energy per gram of carbohydrates or proteins, about 9 versus 4 kilocalories per gram, because their carbons are more reduced and they are stored without associated water."
-       ],
-       [
-        "Part 3",
-        "Glycogen, by contrast, binds several grams of water per gram, suiting it to rapid mobilization rather than compact long-term storage."
-       ],
-       [
-        "What reaction joins monomers?",
-        "Dehydration synthesis: a water molecule is removed as the linkage forms."
-       ]
-      ],
-      "diagramId": "d1",
-      "narration": "Fats store roughly twice the energy per gram of carbohydrates or proteins, about 9 versus 4 kilocalories per gram, because their carbons are more reduced and they are stored without associated water. Glycogen, by contrast, binds several grams of water per gram, suiting it to rapid mobilization rather than compact long-term storage. Organisms match store chemistry to timescale and mobility needs. Building removes water; breaking adds it. Cells couple synthesis to energy input. The diagram runs from Monomers (building blocks) to Polymer (chain) to Water out (condensation) to Water in (hydrolysis)."
-     },
-     {
-      "chapter": "Part 3",
-      "title": "Evidence from digestion and synthesis",
-      "items": [
-       [
-        "Evidence from digestion and synthesis",
-        "Enzymes that hydrolyze specific linkages, such as amylases for alpha glycosidic bonds and proteases for peptide bonds, demonstrate both linkage specificity and polymer structure experimentally."
-       ],
-       [
-        "Part 3",
-        "Sequencing methods that read monomer order directly, and synthesis that rebuilds activity from sequence, confirm that order carries function."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Enzymes that hydrolyze specific linkages, such as amylases for alpha glycosidic bonds and proteases for peptide bonds, demonstrate both linkage specificity and polymer structure experimentally. Sequencing methods that read monomer order directly, and synthesis that rebuilds activity from sequence, confirm that order carries function. Failure of human enzymes to hydrolyze cellulose is everyday evidence that linkage geometry, not glucose content, controls digestibility."
-     },
-     {
-      "chapter": "Part 3",
-      "title": "Structure-function convergence",
-      "items": [
-       [
-        "Structure-function convergence",
-        "Independent methods converge on the same picture: diffraction and microscopy show cellulose fibers and membrane bilayers, calorimetry measures energy densities, and genetics shows single sequence changes altering protein function."
-       ],
-       [
-        "Part 3",
-        "Where methods disagree, for example on disordered protein regions, the disagreement itself is informative about flexibility."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Independent methods converge on the same picture: diffraction and microscopy show cellulose fibers and membrane bilayers, calorimetry measures energy densities, and genetics shows single sequence changes altering protein function. Where methods disagree, for example on disordered protein regions, the disagreement itself is informative about flexibility. Macromolecular claims are strongest when chemistry, structure, and genetics point the same way."
-     },
-     {
-      "chapter": "Part 4",
-      "title": "Limits of the four-class scheme",
-      "items": [
-       [
-        "Limits of the four-class scheme",
-        "The four classes are a teaching scaffold, not a law: glycoproteins, lipoproteins, and modified nucleotides cross boundaries, and many functional molecules are small metabolites outside all four."
-       ],
-       [
-        "Part 4",
-        "Cells also use non-polymer assemblies, such as membranes and condensates, whose organization is physical rather than sequential."
-       ],
-       [
-        "What reaction breaks polymers down?",
-        "Hydrolysis: water is added across the linkage bond."
-       ]
-      ],
-      "diagramId": "d2",
-      "narration": "The four classes are a teaching scaffold, not a law: glycoproteins, lipoproteins, and modified nucleotides cross boundaries, and many functional molecules are small metabolites outside all four. Cells also use non-polymer assemblies, such as membranes and condensates, whose organization is physical rather than sequential. The scheme organizes first learning; later units deliberately complicate it with hybrids and assemblies. Monomers, linkages, and organizing logic differ by class. The diagram runs from Carbohydrates (sugars, glycosidic) to Proteins (amino acids, peptide) to Nucleic acids (nucleotides, phosphodiester) to Lipids (hydrophobic assembly)."
-     },
-     {
-      "chapter": "Part 4",
-      "title": "Polymers are not just big monomers",
-      "items": [
-       [
-        "Polymers are not just big monomers",
-        "Properties emerge at polymer scale: cellulose fibers, protein folds, and DNA duplexes do things no monomer does."
-       ],
-       [
-        "Part 4",
-        "Predicting polymer behavior from monomer identity alone, without linkage, sequence, and folding, fails systematically."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Properties emerge at polymer scale: cellulose fibers, protein folds, and DNA duplexes do things no monomer does. Predicting polymer behavior from monomer identity alone, without linkage, sequence, and folding, fails systematically. Always specify all four levels, monomer, linkage, sequence, and conformation, when explaining a macromolecule's biological role in an answer."
-     },
-     {
-      "chapter": "Part 4",
-      "title": "Dehydration in water is not spontaneous",
-      "items": [
-       [
-        "Dehydration in water is not spontaneous",
-        "Drawing condensation as simply removing water hides the energetics: in an aqueous cell, hydrolysis is favored, so synthesis requires activated monomers and energy coupling, typically through ATP or nucleotide carriers."
-       ],
-       [
-        "Part 4",
-        "Cells build polymers by spending energy, and digestion recovers monomers by the reverse, favorable direction."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Drawing condensation as simply removing water hides the energetics: in an aqueous cell, hydrolysis is favored, so synthesis requires activated monomers and energy coupling, typically through ATP or nucleotide carriers. Cells build polymers by spending energy, and digestion recovers monomers by the reverse, favorable direction. The arrow in a textbook diagram is not a free-energy statement."
-     },
-     {
-      "chapter": "Worked reasoning",
-      "title": "Water out, water in: polymerization accounting",
-      "items": [
-       [
-        "Water out, water in: polymerization accounting",
-        "Building a polymer from monomers by condensation releases one water per bond formed, and hydrolysis consumes one water per bond broken, so mass accounting must include the water."
-       ],
-       [
-        "In this unit",
-        "Two hundred glucose units at 180 daltons each do not make a 36,000-dalton starch fragment; forming 199 bonds expels 199 waters, leaving about 32,418 daltons, and complete hydrolysis adds those waters back to reach 36,000."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Building a polymer from monomers by condensation releases one water per bond formed, and hydrolysis consumes one water per bond broken, so mass accounting must include the water. Two hundred glucose units at 180 daltons each do not make a 36,000-dalton starch fragment; forming 199 bonds expels 199 waters, leaving about 32,418 daltons, and complete hydrolysis adds those waters back to reach 36,000. The same bookkeeping applies to proteins and nucleic acids, where average residue masses are quoted after water loss for exactly this reason. Direction matters biologically as well. Cells spend energy to polymerize, typically by activating monomers with nucleotide triphosphates, because condensation in an aqueous environment is thermodynamically uphill; hydrolysis, by contrast, is favorable and must be controlled so that polymers persist until enzymes choose to dismantle them. Sequence space is the other piece of accounting: twenty amino acids in an eight-residue peptide already allow about twenty-five billion distinct sequences, which is why even short peptides can be specific binders and why searching sequence space blindly is hopeless. Polymer biology is thus a story of paying to build, protecting what was built, and exploiting combinatorial variety, and every quantitative claim about macromolecules should be checked against water balance and sequence counting before it is believed."
-     },
-     {
-      "chapter": "Worked reasoning",
-      "title": "Why cells keep both fat and glycogen",
-      "items": [
-       [
-        "Why cells keep both fat and glycogen",
-        "Fat stores about nine kilocalories per gram and glycogen about four, yet animals keep both, because storage is not only about density."
-       ],
-       [
-        "In this unit",
-        "Glycogen is stored hydrated, which makes its effective energy density even lower, but it can be mobilized within seconds to release glucose units directly into glycolysis, including in tissues and moments where oxygen is scarce."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Fat stores about nine kilocalories per gram and glycogen about four, yet animals keep both, because storage is not only about density. Glycogen is stored hydrated, which makes its effective energy density even lower, but it can be mobilized within seconds to release glucose units directly into glycolysis, including in tissues and moments where oxygen is scarce. Fat mobilization is slower, requires oxygen for full oxidation, and cannot net-produce glucose in animals. The division of labor is therefore speed and versatility against compactness: glycogen is the ready cash, fat the savings account. Plants make the analogous choice with starch, and seeds often store oils where a compact, energy-dense reserve matters for a seedling that must grow before it can photosynthesize. Protein is generally not a storage polymer at all, since burning it destroys functional machinery, which is why starvation consumes muscle only after other reserves dwindle. When comparing storage strategies across organisms, ask about mobilization rate, water burden, oxygen dependence, and what the stored units can become, not only kilocalories per gram. A reserve that cannot be spent at the required rate or in the required currency fails the organism just as surely as an empty one, and evolution has repeatedly kept the less dense option for exactly those reasons. Synthetic data: glucose monomer 180 Da; a starch fragment has 200 glucose units. (a) Mass of the fragment? (b) Mass after complete hydrolysis, and why the increase? (c) An organism stores 100 g as fat versus 100 g as dry glycogen: approximate stored energy each, and one reason glycogen is still used. (d) How many distinct 8-residue peptides exist from 20 amino acids?"
-     },
-     {
-      "chapter": "Synthesis",
-      "title": "Putting the pieces together",
-      "items": [
-       [
-        "Putting the pieces together",
-        "Carbohydrates, lipids, proteins, and nucleic acids are assembled from monomers, mostly by dehydration synthesis and broken down by hydrolysis."
-       ],
-       [
-        "In one line",
-        "Sequence and linkage geometry create diversity far beyond monomer counts, while lipids, though not true polymers, self-assemble through hydrophobic effects into membranes and stores."
-       ]
-      ],
-      "diagramId": "d2",
-      "narration": "Carbohydrates, lipids, proteins, and nucleic acids are assembled from monomers, mostly by dehydration synthesis and broken down by hydrolysis. Sequence and linkage geometry create diversity far beyond monomer counts, while lipids, though not true polymers, self-assemble through hydrophobic effects into membranes and stores. What reaction joins monomers? Dehydration synthesis: a water molecule is removed as the linkage forms. What reaction breaks polymers down? Hydrolysis: water is added across the linkage bond. Why is cellulose indigestible for humans? Its beta glycosidic linkages resist human digestive enzymes, unlike alpha-linked starch. Why are lipids not true polymers? They are defined by hydrophobicity and self-assemble; they lack repeating monomer sequences. Mass lost per condensation linkage? One water molecule, about 18 daltons per linkage formed. How many sequences for a 10-residue peptide? 20^10, about ten trillion possible sequences. Why do fats store more energy per gram? More reduced carbons and no associated water: about 9 versus 4 kcal/g. What makes proteins and nucleic acids directional? Distinct ends (amino/carboxyl; 5'/3') define a reading and synthesis direction. Why does polymer synthesis need energy coupling? Hydrolysis is favored in water; synthesis is uphill without activated monomers."
-     }
-    ]
-   }
-  },
   "fingerprint": "be1a7ef0f7ce48a1402a991e291134578225eeed01e1304f490c11457dbc759e"
  },
  {
@@ -9526,7 +4966,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
   "sectionId": "foundations",
   "title": "Measurement & assays: calibration, detection limits, sensitivity & specificity",
   "question": "An instrument reports a number. What chain of reasoning connects that number to the quantity you care about?",
-  "summary": "Measurement converts a physical signal into an estimate of a quantity through calibration against standards. Detection limits, dynamic range, sensitivity, and specificity describe where that conversion works, where it saturates, and how threshold choices trade false positives against false negatives.",
   "entry": {
    "invitation": "Two assays report different concentrations for the same sample. At most one calibration chain is right, and both could be wrong.",
    "whyItMatters": "Biology's quantities, concentrations, expression levels, cell counts, arrive through instruments and assays whose readouts are proxies. Judging a result requires knowing how signal was converted to quantity, over what range that conversion holds, and what happens near its limits. This unit teaches that judgment conceptually, without bench protocols.",
@@ -9551,9 +4990,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "bipm9",
         "locator": "measurement and calibration concepts"
        }
-      ],
-      "claimIds": [
-       "C01"
       ]
      },
      {
@@ -9564,9 +5000,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "whitlock3",
         "locator": "measurement and regression discussions"
        }
-      ],
-      "claimIds": [
-       "C02"
       ]
      },
      {
@@ -9577,9 +5010,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "motulsky4",
         "locator": "assay and detection discussions"
        }
-      ],
-      "claimIds": [
-       "C03"
       ]
      },
      {
@@ -9590,9 +5020,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "motulsky4",
         "locator": "detection limit discussions"
        }
-      ],
-      "claimIds": [
-       "C04"
       ]
      }
     ]
@@ -9609,9 +5036,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "whitlock3",
         "locator": "measurement discussions"
        }
-      ],
-      "claimIds": [
-       "C05"
       ]
      },
      {
@@ -9622,9 +5046,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "bipm9",
         "locator": "measurement uncertainty concepts"
        }
-      ],
-      "claimIds": [
-       "C06"
       ]
      },
      {
@@ -9635,9 +5056,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "motulsky4",
         "locator": "sensitivity and specificity chapters"
        }
-      ],
-      "claimIds": [
-       "C07"
       ]
      },
      {
@@ -9648,9 +5066,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "motulsky4",
         "locator": "ROC curve discussions"
        }
-      ],
-      "claimIds": [
-       "C08"
       ]
      }
     ]
@@ -9667,9 +5082,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "nih-rigor",
         "locator": "rigor and reproducibility guidance"
        }
-      ],
-      "claimIds": [
-       "C09"
       ]
      },
      {
@@ -9680,9 +5092,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "nih-rigor",
         "locator": "resource authentication guidance"
        }
-      ],
-      "claimIds": [
-       "C10"
       ]
      },
      {
@@ -9693,9 +5102,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "bipm9",
         "locator": "SI units and prefixes"
        }
-      ],
-      "claimIds": [
-       "C11"
       ]
      }
     ]
@@ -9712,9 +5118,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "motulsky4",
         "locator": "detection and censoring discussions"
        }
-      ],
-      "claimIds": [
-       "C12"
       ]
      },
      {
@@ -9725,9 +5128,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "whitlock3",
         "locator": "measurement discussions"
        }
-      ],
-      "claimIds": [
-       "C13"
       ]
      },
      {
@@ -9738,9 +5138,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "motulsky4",
         "locator": "predictive value chapters"
        }
-      ],
-      "claimIds": [
-       "C14"
       ]
      }
     ]
@@ -9890,9 +5287,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "bipm9",
       "locator": "calibration concepts"
      }
-    ],
-    "claimIds": [
-     "C01"
     ]
    },
    {
@@ -9904,9 +5298,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "motulsky4",
       "locator": "detection discussions"
      }
-    ],
-    "claimIds": [
-     "C02"
     ]
    },
    {
@@ -9918,9 +5309,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "whitlock3",
       "locator": "measurement discussions"
      }
-    ],
-    "claimIds": [
-     "C03"
     ]
    },
    {
@@ -9932,9 +5320,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "bipm9",
       "locator": "uncertainty concepts"
      }
-    ],
-    "claimIds": [
-     "C04"
     ]
    },
    {
@@ -9946,9 +5331,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "motulsky4",
       "locator": "sensitivity chapters"
      }
-    ],
-    "claimIds": [
-     "C05"
     ]
    },
    {
@@ -9960,9 +5342,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "motulsky4",
       "locator": "ROC discussions"
      }
-    ],
-    "claimIds": [
-     "C06"
     ]
    },
    {
@@ -9974,9 +5353,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "nih-rigor",
       "locator": "rigor guidance"
      }
-    ],
-    "claimIds": [
-     "C07"
     ]
    },
    {
@@ -9988,9 +5364,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "motulsky4",
       "locator": "censoring discussions"
      }
-    ],
-    "claimIds": [
-     "C08"
     ]
    },
    {
@@ -10002,9 +5375,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "whitlock3",
       "locator": "measurement discussions"
      }
-    ],
-    "claimIds": [
-     "C09"
     ]
    }
   ],
@@ -10025,9 +5395,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "motulsky4",
       "locator": "detection discussions"
      }
-    ],
-    "claimIds": [
-     "C01"
     ]
    },
    {
@@ -10046,9 +5413,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "bipm9",
       "locator": "uncertainty concepts"
      }
-    ],
-    "claimIds": [
-     "C03"
     ]
    },
    {
@@ -10067,9 +5431,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "motulsky4",
       "locator": "ROC discussions"
      }
-    ],
-    "claimIds": [
-     "C05"
     ]
    },
    {
@@ -10088,9 +5449,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "whitlock3",
       "locator": "measurement discussions"
      }
-    ],
-    "claimIds": [
-     "C07"
     ]
    },
    {
@@ -10109,9 +5467,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "motulsky4",
       "locator": "sensitivity chapters"
      }
-    ],
-    "claimIds": [
-     "C09"
     ]
    },
    {
@@ -10130,9 +5485,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "nih-rigor",
       "locator": "rigor guidance"
      }
-    ],
-    "claimIds": [
-     "C11"
     ]
    },
    {
@@ -10151,9 +5503,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "motulsky4",
       "locator": "censoring discussions"
      }
-    ],
-    "claimIds": [
-     "C13"
     ]
    }
   ],
@@ -10202,424 +5551,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
     "note": "official guidance on design, biological variables, and authentication"
    }
   ],
-  "lecture": {
-   "short": {
-    "slides": [
-     {
-      "chapter": "The question",
-      "title": "Measurement & assays: calibration, detection limits, sensitivity & specificity",
-      "items": [
-       [
-        "Measurement & assays: calibration, detection limits, sensitivity & specificity",
-        "Two assays report different concentrations for the same sample."
-       ],
-       [
-        "The question",
-        "At most one calibration chain is right, and both could be wrong."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Two assays report different concentrations for the same sample. At most one calibration chain is right, and both could be wrong. Biology's quantities, concentrations, expression levels, cell counts, arrive through instruments and assays whose readouts are proxies. Judging a result requires knowing how signal was converted to quantity, over what range that conversion holds, and what happens near its limits. This unit teaches that judgment conceptually, without bench protocols. Two assays report different concentrations for the same sample. At most one calibration chain is right, and both could be wrong. An assay produces a signal, such as light intensity or counts, that must be mapped to the quantity of interest through calibration: measuring standards of known quantity and fitting the signal-versus-quantity relationship. That relationship holds over a dynamic range; below the detection limit, signal cannot be distinguished from background noise, and above saturation, signal stops increasing with quantity. For classification assays, sensitivity is the fraction of true positives detected and specificity the fraction of true negatives correctly cleared. Moving the decision threshold trades one against the other, a tradeoff summarized by ROC curves. Calibration quality, range, and threshold choice together determine what a readout can prove."
-     },
-     {
-      "chapter": "Core mechanism",
-      "title": "Calibration curves have shape, and shape has consequences",
-      "items": [
-       [
-        "Calibration curves have shape, and shape has consequences",
-        "Signal often rises linearly with quantity over some range, then bends toward saturation as binding sites, detector capacity, or chemistry limits response."
-       ],
-       [
-        "Core mechanism",
-        "Fitting a line through a curved relationship biases estimates systematically, worst at the extremes."
-       ],
-       [
-        "Calibration curve, floor, range, saturation",
-        "Synthetic calibration: signal rises with quantity through the dynamic range, then saturates; near the blank floor, signal cannot be distinguished from background."
-       ]
-      ],
-      "diagramId": "d1",
-      "narration": "Signal often rises linearly with quantity over some range, then bends toward saturation as binding sites, detector capacity, or chemistry limits response. Fitting a line through a curved relationship biases estimates systematically, worst at the extremes. Reading a calibration curve means checking residuals, range, and where samples fall relative to standards. Samples outside the standard range should be diluted, concentrated conceptually, or reported as out of range, not extrapolated silently. Synthetic calibration: signal rises with quantity through the dynamic range, then saturates; near the blank floor, signal cannot be distinguished from background."
-     },
-     {
-      "chapter": "A second mechanism",
-      "title": "Dynamic range is where the assay tells the truth",
-      "items": [
-       [
-        "Dynamic range is where the assay tells the truth",
-        "Dynamic range spans quantities between quantification limit and saturation where signal responds proportionally and precisely."
-       ],
-       [
-        "A second mechanism",
-        "Outside it, differences compress: doubling quantity may barely change signal near saturation, and small differences drown in noise near the floor."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Dynamic range spans quantities between quantification limit and saturation where signal responds proportionally and precisely. Outside it, differences compress: doubling quantity may barely change signal near saturation, and small differences drown in noise near the floor. Comparing samples requires both to lie within range, ideally bracketed by standards. Fold-changes computed from saturated or floor-level signals are artifacts of the instrument, not properties of the samples."
-     },
-     {
-      "chapter": "The quantitative picture",
-      "title": "Precision, accuracy, and bias are separate virtues",
-      "items": [
-       [
-        "Precision, accuracy, and bias are separate virtues",
-        "Precision is repeatability: repeated measurements agree."
-       ],
-       [
-        "The quantitative picture",
-        "Accuracy is closeness to the true quantity, requiring unbiased calibration."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Precision is repeatability: repeated measurements agree. Accuracy is closeness to the true quantity, requiring unbiased calibration. An assay can be precise and wrong, tightly clustered around a biased value, when calibration standards are off or matrix effects shift response. Replication improves precision estimates but cannot reveal calibration bias; only independent standards or methods can. Error bars from replicates alone therefore bound only part of total uncertainty."
-     },
-     {
-      "chapter": "Working with quantities",
-      "title": "Validation must use independent samples",
-      "items": [
-       [
-        "Validation must use independent samples",
-        "Performance estimated on the samples used to build or tune an assay is optimistically biased, because thresholds and models adapt to those samples' quirks."
-       ],
-       [
-        "Working with quantities",
-        "Independent validation samples, ideally from the population and conditions of intended use, give honest sensitivity and specificity."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Performance estimated on the samples used to build or tune an assay is optimistically biased, because thresholds and models adapt to those samples' quirks. Independent validation samples, ideally from the population and conditions of intended use, give honest sensitivity and specificity. Spectrum matters: validation on extreme cases and healthy controls overstates performance in the ambiguous middle where assays actually earn their keep. Provenance of validation samples belongs in every performance claim."
-     },
-     {
-      "chapter": "Evidence and limits",
-      "title": "Error: treating below-limit values as numbers",
-      "items": [
-       [
-        "Error: treating below-limit values as numbers",
-        "Substituting zero, the detection limit, or half the limit for censored values biases means and comparisons, especially when many values are censored or censoring differs between groups."
-       ],
-       [
-        "Evidence and limits",
-        "The honest data are inequalities: quantity below a stated bound."
-       ],
-       [
-        "ROC tradeoff across thresholds",
-        "Synthetic ROC curve: each threshold trades sensitivity against false-positive rate; the diagonal is chance discrimination."
-       ]
-      ],
-      "diagramId": "d2",
-      "narration": "Substituting zero, the detection limit, or half the limit for censored values biases means and comparisons, especially when many values are censored or censoring differs between groups. The honest data are inequalities: quantity below a stated bound. Statistical methods for censored data use exactly that information. At minimum, report the fraction censored per group so readers can judge how much of the result is imputation. Synthetic ROC curve: each threshold trades sensitivity against false-positive rate; the diagonal is chance discrimination."
-     },
-     {
-      "chapter": "Takeaway",
-      "title": "Error: accuracy claims without prevalence",
-      "items": [
-       [
-        "Error: accuracy claims without prevalence",
-        "Advertising sensitivity and specificity as if they were the probability a result is correct repeats the base-rate fallacy in assay clothing."
-       ],
-       [
-        "Takeaway",
-        "In low-prevalence settings most positives can be false despite excellent sensitivity and specificity, as computed earlier."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Advertising sensitivity and specificity as if they were the probability a result is correct repeats the base-rate fallacy in assay clothing. In low-prevalence settings most positives can be false despite excellent sensitivity and specificity, as computed earlier. Performance claims should state the population, prevalence context, threshold, and validation design. A single accuracy percentage, pooling both error types at unstated prevalence, conveys almost nothing."
-     },
-     {
-      "chapter": "Takeaway",
-      "title": "Calibration curves define what a number means",
-      "items": [
-       [
-        "Calibration curves define what a number means",
-        "An assay signal is not a quantity until a calibration curve converts it, and that conversion is only trustworthy inside the range where standards were measured."
-       ],
-       [
-        "In this unit",
-        "Consider standards of quantity zero to sixteen giving signals that rise steeply then bend toward a plateau near 1.18."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "An assay signal is not a quantity until a calibration curve converts it, and that conversion is only trustworthy inside the range where standards were measured. Consider standards of quantity zero to sixteen giving signals that rise steeply then bend toward a plateau near 1.18. A sample signal of 0.50 interpolates to about three units, comfortably inside the responsive range. A signal of 0.07, against blanks averaging 0.05 with standard deviation 0.02, cannot be distinguished from blank and should be reported as not detected rather than as a small precise quantity. A signal of 1.16 sits on the plateau, where a large change in quantity produces almost no change in signal, so the honest report is that the sample exceeds the reliable range and needs dilution, not a point estimate with false precision. Detection limit, quantification limit, and saturation are therefore properties of the whole measurement system, not of the sample. Precision and accuracy separate here too: replicates can agree beautifully on a plateau while all being wrong about quantity. Whenever you read a reported concentration, ask where it fell on the calibration curve, what the blanks did, and whether the value was interpolated or extrapolated. Those questions catch more assay errors than any scrutiny of the final digits. Measurement converts a physical signal into an estimate of a quantity through calibration against standards. Detection limits, dynamic range, sensitivity, and specificity describe where that conversion works, where it saturates, and how threshold choices trade false positives against false negatives."
-     }
-    ]
-   },
-   "deep": {
-    "slides": [
-     {
-      "chapter": "How it works",
-      "title": "Signal is not quantity: calibration is the bridge",
-      "items": [
-       [
-        "Signal is not quantity: calibration is the bridge",
-        "Instruments respond to physical proxies, photons, current, color, counts, and calibration maps proxy signal to quantity using standards of known value."
-       ],
-       [
-        "How it works",
-        "The mapping is an empirical model with its own uncertainty, valid where it was established."
-       ],
-       [
-        "Calibration curve, floor, range, saturation",
-        "Synthetic calibration: signal rises with quantity through the dynamic range, then saturates; near the blank floor, signal cannot be distinguished from background."
-       ]
-      ],
-      "diagramId": "d1",
-      "narration": "Two assays report different concentrations for the same sample. At most one calibration chain is right, and both could be wrong. Biology's quantities, concentrations, expression levels, cell counts, arrive through instruments and assays whose readouts are proxies. Judging a result requires knowing how signal was converted to quantity, over what range that conversion holds, and what happens near its limits. This unit teaches that judgment conceptually, without bench protocols. An assay produces a signal, such as light intensity or counts, that must be mapped to the quantity of interest through calibration: measuring standards of known quantity and fitting the signal-versus-quantity relationship. That relationship holds over a dynamic range; below the detection limit, signal cannot be distinguished from background noise, and above saturation, signal stops increasing with quantity. For classification assays, sensitivity is the fraction of true positives detected and specificity the fraction of true negatives correctly cleared. Moving the decision threshold trades one against the other, a tradeoff summarized by ROC curves. Calibration quality, range, and threshold choice together determine what a readout can prove. For any reported measurement, then, ask where samples fell relative to calibration standards, what the detection and quantification limits were, and, for classification, what threshold was chosen and on what validation samples performance was estimated. Those details, usually present in methods and supplements, decide whether numbers can be compared across groups, studies, or time. Instruments respond to physical proxies, photons, current, color, counts, and calibration maps proxy signal to quantity using standards of known value. The mapping is an empirical model with its own uncertainty, valid where it was established. Extrapolating beyond calibrated standards assumes the relationship continues unchecked. Every reported quantity therefore carries calibration uncertainty in addition to sample variation, a component often omitted from error bars. Synthetic calibration: signal rises with quantity through the dynamic range, then saturates; near the blank floor, signal cannot be distinguished from background."
-     },
-     {
-      "chapter": "How it works",
-      "title": "Calibration curves have shape, and shape has consequences",
-      "items": [
-       [
-        "Calibration curves have shape, and shape has consequences",
-        "Signal often rises linearly with quantity over some range, then bends toward saturation as binding sites, detector capacity, or chemistry limits response."
-       ],
-       [
-        "How it works",
-        "Fitting a line through a curved relationship biases estimates systematically, worst at the extremes."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Signal often rises linearly with quantity over some range, then bends toward saturation as binding sites, detector capacity, or chemistry limits response. Fitting a line through a curved relationship biases estimates systematically, worst at the extremes. Reading a calibration curve means checking residuals, range, and where samples fall relative to standards. Samples outside the standard range should be diluted, concentrated conceptually, or reported as out of range, not extrapolated silently."
-     },
-     {
-      "chapter": "How it works",
-      "title": "Background and blanks define the floor",
-      "items": [
-       [
-        "Background and blanks define the floor",
-        "Even with no analyte present, assays produce background signal from noise, contamination, and nonspecific response."
-       ],
-       [
-        "How it works",
-        "Blank measurements characterize that floor and its variation."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Even with no analyte present, assays produce background signal from noise, contamination, and nonspecific response. Blank measurements characterize that floor and its variation. Detection decisions compare sample signal against the blank distribution, not against zero. A signal barely above mean background, within blank variation, is not a detection however the software rounds it. Background subtraction without background variation understates uncertainty at low quantities."
-     },
-     {
-      "chapter": "How it works",
-      "title": "Detection limit and quantification limit differ",
-      "items": [
-       [
-        "Detection limit and quantification limit differ",
-        "The limit of detection is the smallest quantity distinguishable from background with stated confidence; the limit of quantification is higher, the smallest quantity measurable with acceptable precision."
-       ],
-       [
-        "How it works",
-        "Between them, presence may be detectable while the amount remains poorly estimated."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "The limit of detection is the smallest quantity distinguishable from background with stated confidence; the limit of quantification is higher, the smallest quantity measurable with acceptable precision. Between them, presence may be detectable while the amount remains poorly estimated. Reporting precise-looking numbers below the quantification limit manufactures accuracy. Censoring, reporting values as below limit, preserves honesty and can be handled statistically rather than replaced by invented numbers."
-     },
-     {
-      "chapter": "The quantitative picture",
-      "title": "Dynamic range is where the assay tells the truth",
-      "items": [
-       [
-        "Dynamic range is where the assay tells the truth",
-        "Dynamic range spans quantities between quantification limit and saturation where signal responds proportionally and precisely."
-       ],
-       [
-        "The quantitative picture",
-        "Outside it, differences compress: doubling quantity may barely change signal near saturation, and small differences drown in noise near the floor."
-       ],
-       [
-        "What is calibration?",
-        "Mapping instrument signal to quantity using standards of known value, valid over the established range."
-       ]
-      ],
-      "diagramId": "d1",
-      "narration": "Dynamic range spans quantities between quantification limit and saturation where signal responds proportionally and precisely. Outside it, differences compress: doubling quantity may barely change signal near saturation, and small differences drown in noise near the floor. Comparing samples requires both to lie within range, ideally bracketed by standards. Fold-changes computed from saturated or floor-level signals are artifacts of the instrument, not properties of the samples. Synthetic calibration: signal rises with quantity through the dynamic range, then saturates; near the blank floor, signal cannot be distinguished from background."
-     },
-     {
-      "chapter": "The quantitative picture",
-      "title": "Precision, accuracy, and bias are separate virtues",
-      "items": [
-       [
-        "Precision, accuracy, and bias are separate virtues",
-        "Precision is repeatability: repeated measurements agree."
-       ],
-       [
-        "The quantitative picture",
-        "Accuracy is closeness to the true quantity, requiring unbiased calibration."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Precision is repeatability: repeated measurements agree. Accuracy is closeness to the true quantity, requiring unbiased calibration. An assay can be precise and wrong, tightly clustered around a biased value, when calibration standards are off or matrix effects shift response. Replication improves precision estimates but cannot reveal calibration bias; only independent standards or methods can. Error bars from replicates alone therefore bound only part of total uncertainty."
-     },
-     {
-      "chapter": "The quantitative picture",
-      "title": "Sensitivity and specificity describe classification",
-      "items": [
-       [
-        "Sensitivity and specificity describe classification",
-        "For assays that classify samples as positive or negative, sensitivity is the fraction of truly positive samples detected, and specificity the fraction of truly negative samples cleared."
-       ],
-       [
-        "The quantitative picture",
-        "Both are properties of the assay at a chosen threshold, estimated on validation samples with known status."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "For assays that classify samples as positive or negative, sensitivity is the fraction of truly positive samples detected, and specificity the fraction of truly negative samples cleared. Both are properties of the assay at a chosen threshold, estimated on validation samples with known status. They do not directly give the probability that a positive sample is truly positive; that predictive value needs prevalence, as the base-rate unit showed. Confusing these conditionals is the standard misreading."
-     },
-     {
-      "chapter": "The quantitative picture",
-      "title": "Thresholds trade false positives against false negatives",
-      "items": [
-       [
-        "Thresholds trade false positives against false negatives",
-        "Lowering a positivity threshold raises sensitivity and lowers specificity; raising it does the reverse."
-       ],
-       [
-        "The quantitative picture",
-        "The ROC curve plots this tradeoff across all thresholds, and the area under it summarizes discrimination across thresholds."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Lowering a positivity threshold raises sensitivity and lowers specificity; raising it does the reverse. The ROC curve plots this tradeoff across all thresholds, and the area under it summarizes discrimination across thresholds. Choosing an operating point is a decision weighing costs of each error type in context, not a statistical given. Reporting sensitivity and specificity without the threshold, or choosing the threshold on the same data used to evaluate it, overstates performance."
-     },
-     {
-      "chapter": "Evidence and limits",
-      "title": "Validation must use independent samples",
-      "items": [
-       [
-        "Validation must use independent samples",
-        "Performance estimated on the samples used to build or tune an assay is optimistically biased, because thresholds and models adapt to those samples' quirks."
-       ],
-       [
-        "Evidence and limits",
-        "Independent validation samples, ideally from the population and conditions of intended use, give honest sensitivity and specificity."
-       ],
-       [
-        "ROC tradeoff across thresholds",
-        "Synthetic ROC curve: each threshold trades sensitivity against false-positive rate; the diagonal is chance discrimination."
-       ]
-      ],
-      "diagramId": "d2",
-      "narration": "Performance estimated on the samples used to build or tune an assay is optimistically biased, because thresholds and models adapt to those samples' quirks. Independent validation samples, ideally from the population and conditions of intended use, give honest sensitivity and specificity. Spectrum matters: validation on extreme cases and healthy controls overstates performance in the ambiguous middle where assays actually earn their keep. Provenance of validation samples belongs in every performance claim. Synthetic ROC curve: each threshold trades sensitivity against false-positive rate; the diagonal is chance discrimination."
-     },
-     {
-      "chapter": "Evidence and limits",
-      "title": "Matrix and context shift assay behavior",
-      "items": [
-       [
-        "Matrix and context shift assay behavior",
-        "The sample environment, other molecules, temperature, storage, can alter signal for the same quantity, an effect class called matrix interference."
-       ],
-       [
-        "Evidence and limits",
-        "Calibration in clean standards may not transfer to complex samples."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "The sample environment, other molecules, temperature, storage, can alter signal for the same quantity, an effect class called matrix interference. Calibration in clean standards may not transfer to complex samples. Controls that travel through the same context as samples, and spike-recovery style checks conceptually, test transfer. When context differs between groups being compared, assay bias can masquerade as biological difference, confounding at the measurement level."
-     },
-     {
-      "chapter": "Evidence and limits",
-      "title": "Units and traceability anchor quantities",
-      "items": [
-       [
-        "Units and traceability anchor quantities",
-        "Reported quantities should carry SI-consistent units and a traceability chain to standards, so values are comparable across laboratories and time."
-       ],
-       [
-        "Evidence and limits",
-        "The SI Brochure defines the units and prefixes that prevent factor-of-thousand errors between, for example, micrograms and milligrams."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Reported quantities should carry SI-consistent units and a traceability chain to standards, so values are comparable across laboratories and time. The SI Brochure defines the units and prefixes that prevent factor-of-thousand errors between, for example, micrograms and milligrams. Arbitrary units are sometimes unavoidable for relative assays, but then comparisons are valid only within the calibrated system. Unit discipline is measurement hygiene, not formatting pedantry."
-     },
-     {
-      "chapter": "Worked reasoning",
-      "title": "Calibration curves define what a number means",
-      "items": [
-       [
-        "Calibration curves define what a number means",
-        "An assay signal is not a quantity until a calibration curve converts it, and that conversion is only trustworthy inside the range where standards were measured."
-       ],
-       [
-        "In this unit",
-        "Consider standards of quantity zero to sixteen giving signals that rise steeply then bend toward a plateau near 1.18."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "An assay signal is not a quantity until a calibration curve converts it, and that conversion is only trustworthy inside the range where standards were measured. Consider standards of quantity zero to sixteen giving signals that rise steeply then bend toward a plateau near 1.18. A sample signal of 0.50 interpolates to about three units, comfortably inside the responsive range. A signal of 0.07, against blanks averaging 0.05 with standard deviation 0.02, cannot be distinguished from blank and should be reported as not detected rather than as a small precise quantity. A signal of 1.16 sits on the plateau, where a large change in quantity produces almost no change in signal, so the honest report is that the sample exceeds the reliable range and needs dilution, not a point estimate with false precision. Detection limit, quantification limit, and saturation are therefore properties of the whole measurement system, not of the sample. Precision and accuracy separate here too: replicates can agree beautifully on a plateau while all being wrong about quantity. Whenever you read a reported concentration, ask where it fell on the calibration curve, what the blanks did, and whether the value was interpolated or extrapolated. Those questions catch more assay errors than any scrutiny of the final digits."
-     },
-     {
-      "chapter": "Worked reasoning",
-      "title": "Thresholds trade two kinds of error",
-      "items": [
-       [
-        "Thresholds trade two kinds of error",
-        "Turning a continuous signal into a yes-or-no call requires a threshold, and every threshold trades sensitivity against specificity."
-       ],
-       [
-        "In this unit",
-        "Lower the cutoff and you catch more true positives while admitting more false alarms; raise it and the reverse happens."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Turning a continuous signal into a yes-or-no call requires a threshold, and every threshold trades sensitivity against specificity. Lower the cutoff and you catch more true positives while admitting more false alarms; raise it and the reverse happens. There is no universally correct point on that trade-off, only a correct point for a stated cost structure. Where missing a true case is far costlier than a false alarm, as in screening for a dangerous but treatable condition, a threshold with sensitivity near 0.99 and specificity near 0.80 can be the right choice, accepting many false positives that follow-up testing will sort out. Where a false alarm triggers expensive or harmful action, specificity near 0.99 is worth sacrificing sensitivity. The prevalence of the condition matters as much as the assay: even an excellent test produces mostly false positives when true cases are rare, which is why screening programs are designed around base rates and confirmatory pathways rather than test accuracy alone. A defensible threshold choice therefore states the costs, the prevalence, and what happens after each kind of error. Reporting sensitivity and specificity without that context invites the reader to assume the balanced middle threshold is natural, when in fact the middle is simply one more value judgment wearing a lab coat. Synthetic calibration data: standards of quantity 0, 1, 2, 4, 8, 16 give signals 0.05, 0.16, 0.34, 0.66, 1.05, 1.18. Blank replicates vary with SD 0.02 around 0.05. Samples A, B, C give signals 0.07, 0.50, 1.16. (a) Estimate quantities for A, B, C by interpolation, flagging any that fall below detection or near saturation, and state what should be reported instead of a number. (b) A classifier version has sensitivity/specificity pairs at three thresholds: (0.99, 0.80), (0.95, 0.95), (0.85, 0.99). Choose and defend a threshold for a setting where missing a true positive is far costlier than a false alarm, and for the reverse setting."
-     },
-     {
-      "chapter": "Common errors",
-      "title": "Error: treating below-limit values as numbers",
-      "items": [
-       [
-        "Error: treating below-limit values as numbers",
-        "Substituting zero, the detection limit, or half the limit for censored values biases means and comparisons, especially when many values are censored or censoring differs between groups."
-       ],
-       [
-        "Common errors",
-        "The honest data are inequalities: quantity below a stated bound."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Substituting zero, the detection limit, or half the limit for censored values biases means and comparisons, especially when many values are censored or censoring differs between groups. The honest data are inequalities: quantity below a stated bound. Statistical methods for censored data use exactly that information. At minimum, report the fraction censored per group so readers can judge how much of the result is imputation."
-     },
-     {
-      "chapter": "Common errors",
-      "title": "Error: fold-change from saturated signals",
-      "items": [
-       [
-        "Error: fold-change from saturated signals",
-        "When both samples saturate the assay, their signals match however different the quantities, and computed fold-change collapses toward one."
-       ],
-       [
-        "Common errors",
-        "When one saturates and the other does not, fold-change is understated by an unknown amount."
-       ],
-       [
-        "Detection versus quantification limit?",
-        "Detection is distinguishing from background; quantification, higher, is measuring with acceptable precision."
-       ]
-      ],
-      "diagramId": "d2",
-      "narration": "When both samples saturate the assay, their signals match however different the quantities, and computed fold-change collapses toward one. When one saturates and the other does not, fold-change is understated by an unknown amount. Saturation is invisible in final numbers unless raw signals and calibration range are reported. Checking where samples fall on the calibration curve is therefore part of reading any quantitative assay result. Synthetic ROC curve: each threshold trades sensitivity against false-positive rate; the diagonal is chance discrimination."
-     },
-     {
-      "chapter": "Common errors",
-      "title": "Error: accuracy claims without prevalence",
-      "items": [
-       [
-        "Error: accuracy claims without prevalence",
-        "Advertising sensitivity and specificity as if they were the probability a result is correct repeats the base-rate fallacy in assay clothing."
-       ],
-       [
-        "Common errors",
-        "In low-prevalence settings most positives can be false despite excellent sensitivity and specificity, as computed earlier."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Advertising sensitivity and specificity as if they were the probability a result is correct repeats the base-rate fallacy in assay clothing. In low-prevalence settings most positives can be false despite excellent sensitivity and specificity, as computed earlier. Performance claims should state the population, prevalence context, threshold, and validation design. A single accuracy percentage, pooling both error types at unstated prevalence, conveys almost nothing. What is calibration? Mapping instrument signal to quantity using standards of known value, valid over the established range. Detection versus quantification limit? Detection is distinguishing from background; quantification, higher, is measuring with acceptable precision. What is dynamic range? Quantities between quantification limit and saturation where signal responds proportionally and precisely. Precision versus accuracy? Precision is repeatability; accuracy is closeness to truth, requiring unbiased calibration. Sensitivity and specificity defined? Fraction of true positives detected, and fraction of true negatives correctly cleared, at a chosen threshold. What does an ROC curve show? Sensitivity against false-positive rate across all thresholds; area summarizes discrimination. Why validate on independent samples? Performance on tuning samples is optimistic; independent samples give honest error rates. Why are below-limit substitutions biased? Invented numbers replace inequalities, distorting means especially when censoring differs by group. What breaks fold-change at saturation? Signals stop rising with quantity, so ratios collapse toward one regardless of true differences."
-     }
-    ]
-   }
-  },
   "fingerprint": "e9593113f17ba9da9fb85287b4f1a4d98f6592d60c4c26c4c2316568d910c8db"
  },
  {
@@ -10627,7 +5558,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
   "sectionId": "foundations",
   "title": "Microscopy & imaging concepts: resolution, contrast & what an image proves",
   "question": "A micrograph shows two bright spots. When are they two objects, and when are they one object blurred?",
-  "summary": "Images are measurements with spatial uncertainty. Diffraction sets a resolution limit from wavelength and numerical aperture, contrast determines visibility, and sampling and processing choices shape what can be claimed. Super-resolution methods push past the classical limit by localizing or structuring light, with dated capability claims.",
   "entry": {
    "invitation": "Every microscope image is a blurred, sampled, contrast-adjusted shadow of the specimen, not the specimen itself.",
    "whyItMatters": "Cell biology argues from images: colocalization, counts, sizes, dynamics. Each claim inherits the optics: resolution limits separation, the point-spread function spreads every point, and processing can create or erase structure. Reading images as measurements, with uncertainty, is as essential as reading numbers that way.",
@@ -10652,9 +5582,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "alberts7",
         "locator": "microscopy chapters"
        }
-      ],
-      "claimIds": [
-       "C01"
       ]
      },
      {
@@ -10665,9 +5592,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "alberts7",
         "locator": "microscopy chapters"
        }
-      ],
-      "claimIds": [
-       "C02"
       ]
      },
      {
@@ -10678,9 +5602,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "campbell13",
         "locator": "microscopy discussions"
        }
-      ],
-      "claimIds": [
-       "C03"
       ]
      },
      {
@@ -10691,9 +5612,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "alberts7",
         "locator": "microscopy chapters"
        }
-      ],
-      "claimIds": [
-       "C04"
       ]
      }
     ]
@@ -10710,9 +5628,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "phillips2",
         "locator": "imaging and measurement discussions"
        }
-      ],
-      "claimIds": [
-       "C05"
       ]
      },
      {
@@ -10723,9 +5638,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "milo-phillips",
         "locator": "quantitative imaging anchors"
        }
-      ],
-      "claimIds": [
-       "C06"
       ]
      },
      {
@@ -10736,9 +5648,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "alberts7",
         "locator": "microscopy chapters"
        }
-      ],
-      "claimIds": [
-       "C07"
       ]
      },
      {
@@ -10749,9 +5658,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "alberts7",
         "locator": "fluorescence microscopy discussions"
        }
-      ],
-      "claimIds": [
-       "C08"
       ]
      }
     ]
@@ -10768,9 +5674,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "jbc-seeing2021",
         "locator": "super-resolution guide"
        }
-      ],
-      "claimIds": [
-       "C09"
       ]
      },
      {
@@ -10781,9 +5684,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "jbc-seeing2021",
         "locator": "super-resolution guide"
        }
-      ],
-      "claimIds": [
-       "C10"
       ]
      },
      {
@@ -10794,9 +5694,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "nih-rigor",
         "locator": "rigor and reproducibility guidance"
        }
-      ],
-      "claimIds": [
-       "C11"
       ]
      }
     ]
@@ -10813,9 +5710,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "alberts7",
         "locator": "microscopy chapters"
        }
-      ],
-      "claimIds": [
-       "C12"
       ]
      },
      {
@@ -10826,9 +5720,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "arrive2020",
         "locator": "reporting guidelines"
        }
-      ],
-      "claimIds": [
-       "C13"
       ]
      },
      {
@@ -10839,9 +5730,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "campbell13",
         "locator": "microscopy discussions"
        }
-      ],
-      "claimIds": [
-       "C14"
       ]
      }
     ]
@@ -10938,9 +5826,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "alberts7",
       "locator": "microscopy chapters"
      }
-    ],
-    "claimIds": [
-     "C01"
     ]
    },
    {
@@ -10952,9 +5837,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "alberts7",
       "locator": "microscopy chapters"
      }
-    ],
-    "claimIds": [
-     "C02"
     ]
    },
    {
@@ -10966,9 +5848,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "campbell13",
       "locator": "microscopy discussions"
      }
-    ],
-    "claimIds": [
-     "C03"
     ]
    },
    {
@@ -10980,9 +5859,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "alberts7",
       "locator": "microscopy chapters"
      }
-    ],
-    "claimIds": [
-     "C04"
     ]
    },
    {
@@ -10994,9 +5870,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "phillips2",
       "locator": "imaging discussions"
      }
-    ],
-    "claimIds": [
-     "C05"
     ]
    },
    {
@@ -11008,9 +5881,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "alberts7",
       "locator": "fluorescence discussions"
      }
-    ],
-    "claimIds": [
-     "C06"
     ]
    },
    {
@@ -11022,9 +5892,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "jbc-seeing2021",
       "locator": "super-resolution guide"
      }
-    ],
-    "claimIds": [
-     "C07"
     ]
    },
    {
@@ -11036,9 +5903,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "alberts7",
       "locator": "microscopy chapters"
      }
-    ],
-    "claimIds": [
-     "C08"
     ]
    },
    {
@@ -11050,9 +5914,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "alberts7",
       "locator": "microscopy chapters"
      }
-    ],
-    "claimIds": [
-     "C09"
     ]
    }
   ],
@@ -11073,9 +5934,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "alberts7",
       "locator": "microscopy chapters"
      }
-    ],
-    "claimIds": [
-     "C01"
     ]
    },
    {
@@ -11094,9 +5952,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "alberts7",
       "locator": "microscopy chapters"
      }
-    ],
-    "claimIds": [
-     "C03"
     ]
    },
    {
@@ -11115,9 +5970,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "campbell13",
       "locator": "microscopy discussions"
      }
-    ],
-    "claimIds": [
-     "C05"
     ]
    },
    {
@@ -11136,9 +5988,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "alberts7",
       "locator": "fluorescence discussions"
      }
-    ],
-    "claimIds": [
-     "C07"
     ]
    },
    {
@@ -11157,9 +6006,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "jbc-seeing2021",
       "locator": "super-resolution guide"
      }
-    ],
-    "claimIds": [
-     "C09"
     ]
    },
    {
@@ -11178,9 +6024,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "alberts7",
       "locator": "microscopy chapters"
      }
-    ],
-    "claimIds": [
-     "C11"
     ]
    },
    {
@@ -11199,9 +6042,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "arrive2020",
       "locator": "reporting guidelines"
      }
-    ],
-    "claimIds": [
-     "C13"
     ]
    }
   ],
@@ -11268,424 +6108,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
     "note": "reporting checklist exemplar"
    }
   ],
-  "lecture": {
-   "short": {
-    "slides": [
-     {
-      "chapter": "The question",
-      "title": "Microscopy & imaging concepts: resolution, contrast & what an image proves",
-      "items": [
-       [
-        "Microscopy & imaging concepts: resolution, contrast & what an image proves",
-        "Every microscope image is a blurred, sampled, contrast-adjusted shadow of the specimen, not the specimen itself."
-       ],
-       [
-        "The question",
-        "A microscope cannot form a perfectly sharp image of a point; diffraction spreads it into a blur called the point-spread function."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Every microscope image is a blurred, sampled, contrast-adjusted shadow of the specimen, not the specimen itself. Cell biology argues from images: colocalization, counts, sizes, dynamics. Each claim inherits the optics: resolution limits separation, the point-spread function spreads every point, and processing can create or erase structure. Reading images as measurements, with uncertainty, is as essential as reading numbers that way. Every microscope image is a blurred, sampled, contrast-adjusted shadow of the specimen, not the specimen itself. A microscope cannot form a perfectly sharp image of a point; diffraction spreads it into a blur called the point-spread function. Two objects closer than roughly the wavelength of light divided by twice the numerical aperture merge into one spot, the classical resolution limit, around 200 nanometers for visible light. Numerical aperture measures how much of the light cone the objective collects; higher is sharper. Contrast, the signal difference against background, decides whether resolved structure is visible. Detector sampling must be fine enough to capture the blur."
-     },
-     {
-      "chapter": "Core mechanism",
-      "title": "Resolution: wavelength over numerical aperture",
-      "items": [
-       [
-        "Resolution: wavelength over numerical aperture",
-        "The classical Rayleigh criterion puts resolvable separation near 0.61 times wavelength divided by numerical aperture."
-       ],
-       [
-        "Core mechanism",
-        "For green light near 550 nanometers and a high numerical aperture of 1.4, this gives roughly 240 nanometers."
-       ],
-       [
-        "Point-spread blur merges close objects",
-        "Two points closer than the resolution limit produce overlapping blurs that merge into one spot; separation beyond the limit yields two distinguishable peaks."
-       ]
-      ],
-      "diagramId": "d1",
-      "narration": "The classical Rayleigh criterion puts resolvable separation near 0.61 times wavelength divided by numerical aperture. For green light near 550 nanometers and a high numerical aperture of 1.4, this gives roughly 240 nanometers. Shorter wavelengths and larger apertures improve resolution, which is why oil immersion and blue excitation help modestly, not dramatically. Claims of separate structures well below this scale from conventional images exceed what the optics delivered. Two points closer than the resolution limit produce overlapping blurs that merge into one spot; separation beyond the limit yields two distinguishable peaks. The diagram runs from Two points, close (separation below limit) to Overlapping blurs (single merged spot) to Two points, separated (separation above limit) to Distinct peaks (resolved as two)."
-     },
-     {
-      "chapter": "A second mechanism",
-      "title": "Sampling must match the blur",
-      "items": [
-       [
-        "Sampling must match the blur",
-        "Detector pixels must sample finely enough to capture the point-spread function, roughly two to three pixels across its width by Nyquist reasoning."
-       ],
-       [
-        "A second mechanism",
-        "Coarser sampling discards resolution the optics achieved; much finer sampling adds no detail, only larger files and more noise per pixel."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Detector pixels must sample finely enough to capture the point-spread function, roughly two to three pixels across its width by Nyquist reasoning. Coarser sampling discards resolution the optics achieved; much finer sampling adds no detail, only larger files and more noise per pixel. The same logic governs time sampling for dynamics and z-spacing for volumes. Reported pixel size in physical units, traceable to calibration, is part of any size claim."
-     },
-     {
-      "chapter": "The quantitative picture",
-      "title": "Signal, noise, and the photon budget",
-      "items": [
-       [
-        "Signal, noise, and the photon budget",
-        "Fluorescence images are built from counted photons, so Poisson counting noise from the probability unit applies: dim structures have noisy images, and apparent texture may be shot noise."
-       ],
-       [
-        "The quantitative picture",
-        "Longer exposure and brighter illumination collect more photons but risk photobleaching and photodamage, trading specimen integrity for image quality."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Fluorescence images are built from counted photons, so Poisson counting noise from the probability unit applies: dim structures have noisy images, and apparent texture may be shot noise. Longer exposure and brighter illumination collect more photons but risk photobleaching and photodamage, trading specimen integrity for image quality. Live-cell imaging balances these against dynamics. A beautiful image of a dying cell proves little about living behavior."
-     },
-     {
-      "chapter": "Working with quantities",
-      "title": "Super-resolution: localization and structured illumination",
-      "items": [
-       [
-        "Super-resolution: localization and structured illumination",
-        "Localization microscopy activates sparse subsets of emitters, fits each isolated blur's center precisely, and builds an image from many localizations, reaching tens of nanometers when labeling is dense and photons plentiful."
-       ],
-       [
-        "Working with quantities",
-        "Structured illumination and stimulated emission depletion approaches pattern light to extract finer detail by other routes."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Localization microscopy activates sparse subsets of emitters, fits each isolated blur's center precisely, and builds an image from many localizations, reaching tens of nanometers when labeling is dense and photons plentiful. Structured illumination and stimulated emission depletion approaches pattern light to extract finer detail by other routes. The Journal of Biological Chemistry guide frames choice among them by resolution, speed, and sample compatibility. Capability figures are dated because the frontier moves, as recent Nature Photonics coverage emphasizes."
-     },
-     {
-      "chapter": "Evidence and limits",
-      "title": "Error: measuring sizes below the resolution limit",
-      "items": [
-       [
-        "Error: measuring sizes below the resolution limit",
-        "A fluorescent spot's width reflects the point-spread function more than the object's size when the object is smaller than the resolution limit."
-       ],
-       [
-        "Evidence and limits",
-        "Reporting such widths as object diameters overstates size and invents differences between conditions that differ only in brightness."
-       ],
-       [
-        "Resolution versus numerical aperture",
-        "Computed Rayleigh resolution at 550 nm wavelength: higher numerical aperture sharpens the limit, with diminishing returns."
-       ]
-      ],
-      "diagramId": "d2",
-      "narration": "A fluorescent spot's width reflects the point-spread function more than the object's size when the object is smaller than the resolution limit. Reporting such widths as object diameters overstates size and invents differences between conditions that differ only in brightness. Size claims below the limit need localization-based or electron-microscopy evidence. The blur width is a property of the microscope first and the specimen second. Computed Rayleigh resolution at 550 nm wavelength: higher numerical aperture sharpens the limit, with diminishing returns."
-     },
-     {
-      "chapter": "Takeaway",
-      "title": "Error: magnification as a proxy for resolution",
-      "items": [
-       [
-        "Error: magnification as a proxy for resolution",
-        "Stating magnification, such as 100x, says how large the image appears, not how much detail it contains; numerical aperture and wavelength set detail, and camera sampling preserves or discards it."
-       ],
-       [
-        "Takeaway",
-        "Digital zoom enlarges pixels without adding information."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Stating magnification, such as 100x, says how large the image appears, not how much detail it contains; numerical aperture and wavelength set detail, and camera sampling preserves or discards it. Digital zoom enlarges pixels without adding information. Methods that report objective numerical aperture, wavelength, pixel size, and processing allow resolution to be checked; magnification alone allows nothing to be checked."
-     },
-     {
-      "chapter": "Takeaway",
-      "title": "Resolution is a budget, not a magnification",
-      "items": [
-       [
-        "Resolution is a budget, not a magnification",
-        "Magnifying an image beyond the resolution limit produces a larger blur, not more detail."
-       ],
-       [
-        "In this unit",
-        "The Rayleigh criterion puts the smallest resolvable separation near 0.61 times wavelength divided by numerical aperture, so green light at 550 nanometres with a high-end objective of numerical aperture 1.4 resolves about 240 nanometres, while a modest objective at 0.5 resolves only about 670 nanometres."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Magnifying an image beyond the resolution limit produces a larger blur, not more detail. The Rayleigh criterion puts the smallest resolvable separation near 0.61 times wavelength divided by numerical aperture, so green light at 550 nanometres with a high-end objective of numerical aperture 1.4 resolves about 240 nanometres, while a modest objective at 0.5 resolves only about 670 nanometres. Two structures 120 nanometres apart therefore cannot be claimed as separate objects in a conventional image, however crisp the picture looks; they merge into one spot whose shape may hint at multiplicity but cannot prove it. Spot width carries the same warning: a sub-resolution particle appears as a blur set by the optics, so widths of 260 versus 300 nanometres may reflect brightness, focus, or labeling density rather than object size. Super-resolution methods genuinely beat the diffraction limit, but each does so with assumptions, labeling requirements, and artifacts that must be stated alongside the claim. Contrast is a separate budget again, since a structure can be resolvable in principle yet invisible against background. Reading a micrograph critically means asking what separation the optics could support, what the label actually marks, and whether the claimed feature is larger than the blur that produced it. Images persuade faster than numbers, which is exactly why their limits need stating first. Images are measurements with spatial uncertainty. Diffraction sets a resolution limit from wavelength and numerical aperture, contrast determines visibility, and sampling and processing choices shape what can be claimed. Super-resolution methods push past the classical limit by localizing or structuring light, with dated capability claims."
-     }
-    ]
-   },
-   "deep": {
-    "slides": [
-     {
-      "chapter": "How it works",
-      "title": "Diffraction spreads every point into a blur",
-      "items": [
-       [
-        "Diffraction spreads every point into a blur",
-        "Light waves passing through a finite aperture spread, so a point source images as a disk with rings, the Airy pattern, whose width sets the point-spread function."
-       ],
-       [
-        "How it works",
-        "The image is the specimen convolved with this blur: every structure is widened, nearby structures merge, and sharp edges soften."
-       ],
-       [
-        "Point-spread blur merges close objects",
-        "Two points closer than the resolution limit produce overlapping blurs that merge into one spot; separation beyond the limit yields two distinguishable peaks."
-       ]
-      ],
-      "diagramId": "d1",
-      "narration": "Every microscope image is a blurred, sampled, contrast-adjusted shadow of the specimen, not the specimen itself. Cell biology argues from images: colocalization, counts, sizes, dynamics. Each claim inherits the optics: resolution limits separation, the point-spread function spreads every point, and processing can create or erase structure. Reading images as measurements, with uncertainty, is as essential as reading numbers that way. A microscope cannot form a perfectly sharp image of a point; diffraction spreads it into a blur called the point-spread function. Two objects closer than roughly the wavelength of light divided by twice the numerical aperture merge into one spot, the classical resolution limit, around 200 nanometers for visible light. Numerical aperture measures how much of the light cone the objective collects; higher is sharper. Contrast, the signal difference against background, decides whether resolved structure is visible. Detector sampling must be fine enough to capture the blur. Super-resolution techniques circumvent the classical limit by localizing sparse emitters or patterning illumination, reaching tens of nanometers under favorable conditions, with capabilities that keep moving and must be dated. So an image should be read like a graph: check scale, resolution, contrast, sampling, and processing before accepting the biological story. Structures near the resolution limit, overlaps between colors, and selected representative fields all require the same quantitative skepticism that numbers receive elsewhere in this track, applied to pixels instead of digits. Light waves passing through a finite aperture spread, so a point source images as a disk with rings, the Airy pattern, whose width sets the point-spread function. The image is the specimen convolved with this blur: every structure is widened, nearby structures merge, and sharp edges soften. Alberts and colleagues introduce microscopy through this limit because it governs what cellular structures light microscopy can and cannot distinguish. Deconvolution can partially reverse known blur but cannot invent frequencies the optics never transmitted. Two points closer than the resolution limit produce overlapping blurs that merge into one spot; separation beyond the limit yields two distinguishable peaks. The diagram runs from Two points, close (separation below limit) to Overlapping blurs (single merged spot) to Two points, separated (separation above limit) to Distinct peaks (resolved as two)."
-     },
-     {
-      "chapter": "How it works",
-      "title": "Resolution: wavelength over numerical aperture",
-      "items": [
-       [
-        "Resolution: wavelength over numerical aperture",
-        "The classical Rayleigh criterion puts resolvable separation near 0.61 times wavelength divided by numerical aperture."
-       ],
-       [
-        "How it works",
-        "For green light near 550 nanometers and a high numerical aperture of 1.4, this gives roughly 240 nanometers."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "The classical Rayleigh criterion puts resolvable separation near 0.61 times wavelength divided by numerical aperture. For green light near 550 nanometers and a high numerical aperture of 1.4, this gives roughly 240 nanometers. Shorter wavelengths and larger apertures improve resolution, which is why oil immersion and blue excitation help modestly, not dramatically. Claims of separate structures well below this scale from conventional images exceed what the optics delivered."
-     },
-     {
-      "chapter": "How it works",
-      "title": "Numerical aperture measures light collection",
-      "items": [
-       [
-        "Numerical aperture measures light collection",
-        "Numerical aperture combines the refractive index of the medium between specimen and lens with the half-angle of collected light."
-       ],
-       [
-        "How it works",
-        "Higher numerical aperture collects a wider cone, sharpening resolution and brightening the image."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Numerical aperture combines the refractive index of the medium between specimen and lens with the half-angle of collected light. Higher numerical aperture collects a wider cone, sharpening resolution and brightening the image. It is printed on objectives and belongs in methods, because resolution claims cannot be evaluated without it. Magnification without numerical aperture is empty: enlarging a blur shows a bigger blur, no new detail."
-     },
-     {
-      "chapter": "How it works",
-      "title": "Contrast decides visibility, resolution decides separability",
-      "items": [
-       [
-        "Contrast decides visibility, resolution decides separability",
-        "A structure can be resolvable in principle yet invisible if it barely differs from background in brightness, color, or phase."
-       ],
-       [
-        "How it works",
-        "Staining, fluorescence labeling, and phase contrast exist to create contrast, each with artifacts: labels can perturb, aggregate, or report location imperfectly."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "A structure can be resolvable in principle yet invisible if it barely differs from background in brightness, color, or phase. Staining, fluorescence labeling, and phase contrast exist to create contrast, each with artifacts: labels can perturb, aggregate, or report location imperfectly. Conversely, high contrast cannot separate objects below the resolution limit. Image interpretation must ask both questions: could the optics separate this, and does the signal stand out from background noise?"
-     },
-     {
-      "chapter": "The quantitative picture",
-      "title": "Sampling must match the blur",
-      "items": [
-       [
-        "Sampling must match the blur",
-        "Detector pixels must sample finely enough to capture the point-spread function, roughly two to three pixels across its width by Nyquist reasoning."
-       ],
-       [
-        "The quantitative picture",
-        "Coarser sampling discards resolution the optics achieved; much finer sampling adds no detail, only larger files and more noise per pixel."
-       ],
-       [
-        "What is the point-spread function?",
-        "The blurred image of a point source; the specimen image is the specimen convolved with this blur."
-       ]
-      ],
-      "diagramId": "d1",
-      "narration": "Detector pixels must sample finely enough to capture the point-spread function, roughly two to three pixels across its width by Nyquist reasoning. Coarser sampling discards resolution the optics achieved; much finer sampling adds no detail, only larger files and more noise per pixel. The same logic governs time sampling for dynamics and z-spacing for volumes. Reported pixel size in physical units, traceable to calibration, is part of any size claim. Two points closer than the resolution limit produce overlapping blurs that merge into one spot; separation beyond the limit yields two distinguishable peaks. The diagram runs from Two points, close (separation below limit) to Overlapping blurs (single merged spot) to Two points, separated (separation above limit) to Distinct peaks (resolved as two)."
-     },
-     {
-      "chapter": "The quantitative picture",
-      "title": "Signal, noise, and the photon budget",
-      "items": [
-       [
-        "Signal, noise, and the photon budget",
-        "Fluorescence images are built from counted photons, so Poisson counting noise from the probability unit applies: dim structures have noisy images, and apparent texture may be shot noise."
-       ],
-       [
-        "The quantitative picture",
-        "Longer exposure and brighter illumination collect more photons but risk photobleaching and photodamage, trading specimen integrity for image quality."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Fluorescence images are built from counted photons, so Poisson counting noise from the probability unit applies: dim structures have noisy images, and apparent texture may be shot noise. Longer exposure and brighter illumination collect more photons but risk photobleaching and photodamage, trading specimen integrity for image quality. Live-cell imaging balances these against dynamics. A beautiful image of a dying cell proves little about living behavior."
-     },
-     {
-      "chapter": "The quantitative picture",
-      "title": "Optical sectioning and three-dimensional claims",
-      "items": [
-       [
-        "Optical sectioning and three-dimensional claims",
-        "Widefield images superimpose fluorescence from the whole specimen depth, so apparent overlap may be projection, not colocalization."
-       ],
-       [
-        "The quantitative picture",
-        "Confocal microscopy rejects out-of-focus light with a pinhole, producing optical sections; spinning-disk and light-sheet variants trade speed, dose, and resolution differently."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Widefield images superimpose fluorescence from the whole specimen depth, so apparent overlap may be projection, not colocalization. Confocal microscopy rejects out-of-focus light with a pinhole, producing optical sections; spinning-disk and light-sheet variants trade speed, dose, and resolution differently. Axial resolution is worse than lateral, typically several-fold, so volumes are anisotropic blurs. Three-dimensional claims need the sectioning method and axial sampling stated."
-     },
-     {
-      "chapter": "The quantitative picture",
-      "title": "Colocalization is limited by resolution",
-      "items": [
-       [
-        "Colocalization is limited by resolution",
-        "Two colors overlapping in one pixel show that emitters lie within a resolution-sized volume, hundreds of nanometers across, not that molecules interact."
-       ],
-       [
-        "The quantitative picture",
-        "Interaction claims need methods with molecular-scale readouts or careful distance analysis against randomized controls."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Two colors overlapping in one pixel show that emitters lie within a resolution-sized volume, hundreds of nanometers across, not that molecules interact. Interaction claims need methods with molecular-scale readouts or careful distance analysis against randomized controls. Apparent colocalization also arises from bleed-through between channels and from dense labeling. The honest claim from overlap alone is co-occurrence within optical resolution, and papers should say exactly that."
-     },
-     {
-      "chapter": "Evidence and limits",
-      "title": "Super-resolution: localization and structured illumination",
-      "items": [
-       [
-        "Super-resolution: localization and structured illumination",
-        "Localization microscopy activates sparse subsets of emitters, fits each isolated blur's center precisely, and builds an image from many localizations, reaching tens of nanometers when labeling is dense and photons plentiful."
-       ],
-       [
-        "Evidence and limits",
-        "Structured illumination and stimulated emission depletion approaches pattern light to extract finer detail by other routes."
-       ],
-       [
-        "Resolution versus numerical aperture",
-        "Computed Rayleigh resolution at 550 nm wavelength: higher numerical aperture sharpens the limit, with diminishing returns."
-       ]
-      ],
-      "diagramId": "d2",
-      "narration": "Localization microscopy activates sparse subsets of emitters, fits each isolated blur's center precisely, and builds an image from many localizations, reaching tens of nanometers when labeling is dense and photons plentiful. Structured illumination and stimulated emission depletion approaches pattern light to extract finer detail by other routes. The Journal of Biological Chemistry guide frames choice among them by resolution, speed, and sample compatibility. Capability figures are dated because the frontier moves, as recent Nature Photonics coverage emphasizes. Computed Rayleigh resolution at 550 nm wavelength: higher numerical aperture sharpens the limit, with diminishing returns."
-     },
-     {
-      "chapter": "Evidence and limits",
-      "title": "Labels are part of the measurement",
-      "items": [
-       [
-        "Labels are part of the measurement",
-        "Fluorescent tags add size, can alter protein behavior, and report their own location, offset from the target by linker and tag dimensions that matter at super-resolution scales."
-       ],
-       [
-        "Evidence and limits",
-        "Antibody labeling adds further offset and valency artifacts."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Fluorescent tags add size, can alter protein behavior, and report their own location, offset from the target by linker and tag dimensions that matter at super-resolution scales. Antibody labeling adds further offset and valency artifacts. Controls comparing tagged and untagged behavior, and label-density checks, bound these errors. At tens of nanometers, the label is not a transparent window but a component of the measured structure."
-     },
-     {
-      "chapter": "Evidence and limits",
-      "title": "Processing can create and erase structure",
-      "items": [
-       [
-        "Processing can create and erase structure",
-        "Background subtraction, thresholding, deconvolution, and display scaling all shape the final image."
-       ],
-       [
-        "Evidence and limits",
-        "Aggressive thresholding fragments dim structures; nonlinear display hides faint signal or exaggerates noise into texture."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Background subtraction, thresholding, deconvolution, and display scaling all shape the final image. Aggressive thresholding fragments dim structures; nonlinear display hides faint signal or exaggerates noise into texture. Quantitative claims should come from minimally processed data with stated parameters, and figures should show scale bars and intensity scaling. Raw data availability lets readers test whether conclusions survive different processing choices. Figure legends that omit processing steps ask readers to trust an invisible transformation."
-     },
-     {
-      "chapter": "Worked reasoning",
-      "title": "Resolution is a budget, not a magnification",
-      "items": [
-       [
-        "Resolution is a budget, not a magnification",
-        "Magnifying an image beyond the resolution limit produces a larger blur, not more detail."
-       ],
-       [
-        "In this unit",
-        "The Rayleigh criterion puts the smallest resolvable separation near 0.61 times wavelength divided by numerical aperture, so green light at 550 nanometres with a high-end objective of numerical aperture 1.4 resolves about 240 nanometres, while a modest objective at 0.5 resolves only about 670 nanometres."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Magnifying an image beyond the resolution limit produces a larger blur, not more detail. The Rayleigh criterion puts the smallest resolvable separation near 0.61 times wavelength divided by numerical aperture, so green light at 550 nanometres with a high-end objective of numerical aperture 1.4 resolves about 240 nanometres, while a modest objective at 0.5 resolves only about 670 nanometres. Two structures 120 nanometres apart therefore cannot be claimed as separate objects in a conventional image, however crisp the picture looks; they merge into one spot whose shape may hint at multiplicity but cannot prove it. Spot width carries the same warning: a sub-resolution particle appears as a blur set by the optics, so widths of 260 versus 300 nanometres may reflect brightness, focus, or labeling density rather than object size. Super-resolution methods genuinely beat the diffraction limit, but each does so with assumptions, labeling requirements, and artifacts that must be stated alongside the claim. Contrast is a separate budget again, since a structure can be resolvable in principle yet invisible against background. Reading a micrograph critically means asking what separation the optics could support, what the label actually marks, and whether the claimed feature is larger than the blur that produced it. Images persuade faster than numbers, which is exactly why their limits need stating first."
-     },
-     {
-      "chapter": "Worked reasoning",
-      "title": "Overlap is not interaction",
-      "items": [
-       [
-        "Overlap is not interaction",
-        "Two colors overlapping in a fluorescence image show that two labeled species occupy the same few hundred nanometres, which is a neighborhood, not a molecular handshake."
-       ],
-       [
-        "In this unit",
-        "Direct interaction happens at nanometre scale, an order of magnitude below conventional resolution, so colocalization alone cannot establish binding."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Two colors overlapping in a fluorescence image show that two labeled species occupy the same few hundred nanometres, which is a neighborhood, not a molecular handshake. Direct interaction happens at nanometre scale, an order of magnitude below conventional resolution, so colocalization alone cannot establish binding. Stronger evidence comes from methods sensitive at that scale, such as FRET between suitably placed fluorophores with proper controls, or from biochemical and genetic tests that perturb the proposed interface and show the predicted effect. Each method has its own failure modes: FRET depends on orientation and labeling stoichiometry, pull-downs can create associations after lysis that never existed in the cell, and overexpression can force encounters that endogenous levels never produce. Live-cell imaging adds a time budget to the spatial one, because illumination damages cells and bleaches fluorophores, so faster or longer movies trade against viability and signal. The pattern to internalize is that every imaging claim sits at a specific scale, and evidence must match that scale. Co-occurrence supports co-occurrence; proximity methods support proximity; only perturbation of the interface itself supports a claim about binding. Keeping those levels distinct prevents a beautiful two-color image from carrying a conclusion it cannot hold. Code: compute Rayleigh resolution for wavelengths 450, 550, 650 nm at numerical apertures 0.5, 0.9, 1.4, and print a table. Then critique three synthetic claims: (1) conventional image, NA 1.4, green emission, two structures claimed separate at 120 nm spacing; (2) spot widths of 260 versus 300 nm claimed as object size difference for sub-resolution particles; (3) two-color overlap claimed as direct molecular binding. For each, state what the image can and cannot support and what evidence would strengthen it."
-     },
-     {
-      "chapter": "Common errors",
-      "title": "Error: measuring sizes below the resolution limit",
-      "items": [
-       [
-        "Error: measuring sizes below the resolution limit",
-        "A fluorescent spot's width reflects the point-spread function more than the object's size when the object is smaller than the resolution limit."
-       ],
-       [
-        "Common errors",
-        "Reporting such widths as object diameters overstates size and invents differences between conditions that differ only in brightness."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "A fluorescent spot's width reflects the point-spread function more than the object's size when the object is smaller than the resolution limit. Reporting such widths as object diameters overstates size and invents differences between conditions that differ only in brightness. Size claims below the limit need localization-based or electron-microscopy evidence. The blur width is a property of the microscope first and the specimen second."
-     },
-     {
-      "chapter": "Common errors",
-      "title": "Error: representative images without quantification",
-      "items": [
-       [
-        "Error: representative images without quantification",
-        "A single striking field can be selected from hundreds, consciously or not, and proves existence at most, not typicality or effect size."
-       ],
-       [
-        "Common errors",
-        "Quantitative image analysis across many fields, with blinded or automated scoring and unit-level replication from the previous unit, converts pictures into evidence."
-       ],
-       [
-        "Rayleigh resolution formula?",
-        "About 0.61 times wavelength divided by numerical aperture; roughly 240 nm for green light at NA 1.4."
-       ]
-      ],
-      "diagramId": "d2",
-      "narration": "A single striking field can be selected from hundreds, consciously or not, and proves existence at most, not typicality or effect size. Quantitative image analysis across many fields, with blinded or automated scoring and unit-level replication from the previous unit, converts pictures into evidence. Fields within one culture are subsamples; cultures are replicates. Image figures should report how many independent units and fields underlie each claim. Computed Rayleigh resolution at 550 nm wavelength: higher numerical aperture sharpens the limit, with diminishing returns."
-     },
-     {
-      "chapter": "Common errors",
-      "title": "Error: magnification as a proxy for resolution",
-      "items": [
-       [
-        "Error: magnification as a proxy for resolution",
-        "Stating magnification, such as 100x, says how large the image appears, not how much detail it contains; numerical aperture and wavelength set detail, and camera sampling preserves or discards it."
-       ],
-       [
-        "Common errors",
-        "Digital zoom enlarges pixels without adding information."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Stating magnification, such as 100x, says how large the image appears, not how much detail it contains; numerical aperture and wavelength set detail, and camera sampling preserves or discards it. Digital zoom enlarges pixels without adding information. Methods that report objective numerical aperture, wavelength, pixel size, and processing allow resolution to be checked; magnification alone allows nothing to be checked. What is the point-spread function? The blurred image of a point source; the specimen image is the specimen convolved with this blur. Rayleigh resolution formula? About 0.61 times wavelength divided by numerical aperture; roughly 240 nm for green light at NA 1.4. What does numerical aperture measure? Light-collection cone and medium index; higher NA sharpens resolution and brightens the image. Contrast versus resolution? Contrast is signal against background deciding visibility; resolution decides whether nearby objects separate. Nyquist sampling for images? About two to three pixels across the point-spread width to preserve optical resolution. What does pixel overlap of two colors prove? Co-occurrence within a resolution-sized volume, not molecular interaction. How does localization microscopy beat the limit? It fits centers of sparse isolated emitters precisely and builds the image from many localizations. Why is axial resolution worse? The point-spread function elongates along the optical axis, so volumes blur more in z than in plane. Spot width below the limit measures what? Mostly the point-spread function, not the object's true diameter."
-     }
-    ]
-   }
-  },
   "fingerprint": "efcbbc9d6a77d313416ae1b2cc1c315c8d4552def315509cc025ff9c03b3ba8f"
  },
  {
@@ -11693,7 +6115,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
   "sectionId": "foundations",
   "title": "Multiplicity, base rates & Bayesian reasoning: many tests and prior odds",
   "question": "A test is 99 percent accurate and comes back positive. Why might the condition still probably be absent?",
-  "summary": "Running many tests manufactures false positives at a calculable rate, and interpreting any single positive result requires the base rate. Bayesian reasoning in odds form combines prior probability with evidence strength, and multiplicity corrections keep error rates honest across families of tests.",
   "entry": {
    "invitation": "Test a thousand hypotheses and about fifty will look significant by pure chance. Test for a rare condition and most positives will be false alarms.",
    "whyItMatters": "Modern biology tests thousands of genes, variants, and outcomes at once, and screens populations where most people are unaffected. Both settings punish naive reading of p-values and positive results. Multiplicity corrections and base-rate arithmetic are the quantitative defenses, and they are simple enough to do by hand.",
@@ -11717,9 +6138,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "motulsky4",
         "locator": "multiple comparisons chapters"
        }
-      ],
-      "claimIds": [
-       "C01"
       ]
      },
      {
@@ -11730,9 +6148,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "nih-rigor",
         "locator": "rigor and reproducibility guidance"
        }
-      ],
-      "claimIds": [
-       "C02"
       ]
      },
      {
@@ -11743,9 +6158,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "motulsky4",
         "locator": "multiple comparisons chapters"
        }
-      ],
-      "claimIds": [
-       "C03"
       ]
      },
      {
@@ -11756,9 +6168,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "whitlock3",
         "locator": "multiple testing discussions"
        }
-      ],
-      "claimIds": [
-       "C04"
       ]
      }
     ]
@@ -11775,9 +6184,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "motulsky4",
         "locator": "sensitivity, specificity, and predictive value chapters"
        }
-      ],
-      "claimIds": [
-       "C05"
       ]
      },
      {
@@ -11788,9 +6194,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "motulsky4",
         "locator": "predictive value chapters"
        }
-      ],
-      "claimIds": [
-       "C06"
       ]
      },
      {
@@ -11801,9 +6204,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "motulsky4",
         "locator": "Bayesian interpretation chapters"
        }
-      ],
-      "claimIds": [
-       "C07"
       ]
      },
      {
@@ -11814,9 +6214,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "motulsky4",
         "locator": "Bayesian interpretation chapters"
        }
-      ],
-      "claimIds": [
-       "C08"
       ]
      }
     ]
@@ -11833,9 +6230,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "motulsky4",
         "locator": "p-value and Bayesian chapters"
        }
-      ],
-      "claimIds": [
-       "C09"
       ]
      },
      {
@@ -11846,9 +6240,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "nih-rigor",
         "locator": "rigor and reproducibility guidance"
        }
-      ],
-      "claimIds": [
-       "C10"
       ]
      },
      {
@@ -11859,9 +6250,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "whitlock3",
         "locator": "replication and multiple testing discussions"
        }
-      ],
-      "claimIds": [
-       "C11"
       ]
      }
     ]
@@ -11878,9 +6266,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "motulsky4",
         "locator": "predictive value chapters"
        }
-      ],
-      "claimIds": [
-       "C12"
       ]
      },
      {
@@ -11891,9 +6276,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "nih-rigor",
         "locator": "rigor and reproducibility guidance"
        }
-      ],
-      "claimIds": [
-       "C13"
       ]
      },
      {
@@ -11904,9 +6286,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "whitlock3",
         "locator": "multiple testing discussions"
        }
-      ],
-      "claimIds": [
-       "C14"
       ]
      }
     ]
@@ -12021,9 +6400,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "motulsky4",
       "locator": "multiple comparisons chapters"
      }
-    ],
-    "claimIds": [
-     "C01"
     ]
    },
    {
@@ -12035,9 +6411,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "motulsky4",
       "locator": "multiple comparisons chapters"
      }
-    ],
-    "claimIds": [
-     "C02"
     ]
    },
    {
@@ -12049,9 +6422,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "whitlock3",
       "locator": "multiple testing discussions"
      }
-    ],
-    "claimIds": [
-     "C03"
     ]
    },
    {
@@ -12063,9 +6433,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "motulsky4",
       "locator": "predictive value chapters"
      }
-    ],
-    "claimIds": [
-     "C04"
     ]
    },
    {
@@ -12077,9 +6444,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "motulsky4",
       "locator": "Bayesian chapters"
      }
-    ],
-    "claimIds": [
-     "C05"
     ]
    },
    {
@@ -12091,9 +6455,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "motulsky4",
       "locator": "Bayesian chapters"
      }
-    ],
-    "claimIds": [
-     "C06"
     ]
    },
    {
@@ -12105,9 +6466,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "motulsky4",
       "locator": "Bayesian chapters"
      }
-    ],
-    "claimIds": [
-     "C07"
     ]
    },
    {
@@ -12119,9 +6477,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "nih-rigor",
       "locator": "rigor guidance"
      }
-    ],
-    "claimIds": [
-     "C08"
     ]
    },
    {
@@ -12133,9 +6488,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "whitlock3",
       "locator": "replication discussions"
      }
-    ],
-    "claimIds": [
-     "C09"
     ]
    }
   ],
@@ -12156,9 +6508,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "motulsky4",
       "locator": "multiple comparisons chapters"
      }
-    ],
-    "claimIds": [
-     "C01"
     ]
    },
    {
@@ -12177,9 +6526,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "motulsky4",
       "locator": "multiple comparisons chapters"
      }
-    ],
-    "claimIds": [
-     "C03"
     ]
    },
    {
@@ -12198,9 +6544,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "motulsky4",
       "locator": "predictive value chapters"
      }
-    ],
-    "claimIds": [
-     "C05"
     ]
    },
    {
@@ -12219,9 +6562,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "motulsky4",
       "locator": "Bayesian chapters"
      }
-    ],
-    "claimIds": [
-     "C07"
     ]
    },
    {
@@ -12240,9 +6580,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "whitlock3",
       "locator": "multiple testing discussions"
      }
-    ],
-    "claimIds": [
-     "C09"
     ]
    },
    {
@@ -12261,9 +6598,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "nih-rigor",
       "locator": "rigor guidance"
      }
-    ],
-    "claimIds": [
-     "C11"
     ]
    },
    {
@@ -12282,9 +6616,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "motulsky4",
       "locator": "Bayesian chapters"
      }
-    ],
-    "claimIds": [
-     "C13"
     ]
    }
   ],
@@ -12327,424 +6658,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
     "note": "primary methods authority for this track"
    }
   ],
-  "lecture": {
-   "short": {
-    "slides": [
-     {
-      "chapter": "The question",
-      "title": "Multiplicity, base rates & Bayesian reasoning: many tests and prior odds",
-      "items": [
-       [
-        "Multiplicity, base rates & Bayesian reasoning: many tests and prior odds",
-        "Test a thousand hypotheses and about fifty will look significant by pure chance."
-       ],
-       [
-        "The question",
-        "Test for a rare condition and most positives will be false alarms."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Test a thousand hypotheses and about fifty will look significant by pure chance. Test for a rare condition and most positives will be false alarms. Modern biology tests thousands of genes, variants, and outcomes at once, and screens populations where most people are unaffected. Both settings punish naive reading of p-values and positive results. Multiplicity corrections and base-rate arithmetic are the quantitative defenses, and they are simple enough to do by hand. Test a thousand hypotheses and about fifty will look significant by pure chance. Test for a rare condition and most positives will be false alarms. Each test run at a 0.05 threshold has a five percent false-positive risk when its null is true, so a thousand such tests yield about fifty false positives in expectation. Corrections such as Bonferroni control the chance of any false positive, while false-discovery-rate methods control the expected proportion of false claims among discoveries. Separately, the meaning of a positive result depends on the base rate: how common the condition was before testing. Bayes' rule combines that prior probability with the evidence."
-     },
-     {
-      "chapter": "Core mechanism",
-      "title": "The family of tests defines the error rate",
-      "items": [
-       [
-        "The family of tests defines the error rate",
-        "Multiplicity corrections require declaring the family: the set of tests over which error control is promised."
-       ],
-       [
-        "Core mechanism",
-        "A family might be all genes assayed, all outcomes in a trial, or all comparisons in a figure."
-       ],
-       [
-        "Base-rate tree for a rare condition",
-        "Counting expected outcomes in 100,000 people: true positives are outnumbered by false positives when prevalence is 1 in 1,000, even with a strong test."
-       ]
-      ],
-      "diagramId": "d1",
-      "narration": "Multiplicity corrections require declaring the family: the set of tests over which error control is promised. A family might be all genes assayed, all outcomes in a trial, or all comparisons in a figure. Defining the family after seeing results, shrinking it to the tests that worked, voids the correction. Pre-specification of outcomes and analysis plans, central to the NIH rigor guidance, exists largely to make families honest. Counting expected outcomes in 100,000 people: true positives are outnumbered by false positives when prevalence is 1 in 1,000, even with a strong test. The diagram runs from 100,000 tested (prevalence 1 in 1,000) to 100 affected (99 test positive) to 99,900 unaffected (about 999 false-alarm) to 1,098 positives (about 9 percent truly affected)."
-     },
-     {
-      "chapter": "A second mechanism",
-      "title": "Base rates condition the meaning of a positive",
-      "items": [
-       [
-        "Base rates condition the meaning of a positive",
-        "Sensitivity and specificity describe a test's behavior within affected and unaffected groups, but the question a positive result raises is reversed: given a positive, how likely is the condition?"
-       ],
-       [
-        "A second mechanism",
-        "That depends on prevalence, the base rate."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Sensitivity and specificity describe a test's behavior within affected and unaffected groups, but the question a positive result raises is reversed: given a positive, how likely is the condition? That depends on prevalence, the base rate. When the condition is rare, the unaffected group is so large that even a small false-positive rate produces more false positives than true ones. This is arithmetic, not pessimism, and it governs screening-style reasoning conceptually throughout biology."
-     },
-     {
-      "chapter": "The quantitative picture",
-      "title": "A worked screening calculation",
-      "items": [
-       [
-        "A worked screening calculation",
-        "Suppose, purely as arithmetic, a condition affects 1 in 1,000, and a test detects 99 percent of cases while false-alarming on 1 percent of unaffected individuals."
-       ],
-       [
-        "The quantitative picture",
-        "Among 100,000 tested, about 100 have the condition and 99 test positive; about 99,900 do not, and roughly 999 of them false-alarm."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Suppose, purely as arithmetic, a condition affects 1 in 1,000, and a test detects 99 percent of cases while false-alarming on 1 percent of unaffected individuals. Among 100,000 tested, about 100 have the condition and 99 test positive; about 99,900 do not, and roughly 999 of them false-alarm. Positives therefore total about 1,098, of whom only 99, near 9 percent, have the condition. The test did not change; the base rate decided what a positive means. Individual clinical guidance is out of scope here; the numbers teach the reasoning."
-     },
-     {
-      "chapter": "Working with quantities",
-      "title": "P-values and posterior probabilities answer different questions",
-      "items": [
-       [
-        "P-values and posterior probabilities answer different questions",
-        "A p-value measures data extremeness under a null; a posterior probability measures hypothesis plausibility given data and prior."
-       ],
-       [
-        "Working with quantities",
-        "Converting one to the other without priors and alternative models is impossible, which is why small p-values for implausible claims, such as effects with no conceivable mechanism, usually disappoint."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "A p-value measures data extremeness under a null; a posterior probability measures hypothesis plausibility given data and prior. Converting one to the other without priors and alternative models is impossible, which is why small p-values for implausible claims, such as effects with no conceivable mechanism, usually disappoint. The two frameworks agree when effects are large, priors moderate, and designs clean; they diverge exactly in the borderline, many-tests, low-base-rate settings this unit covers."
-     },
-     {
-      "chapter": "Evidence and limits",
-      "title": "Error: ignoring the base rate",
-      "items": [
-       [
-        "Error: ignoring the base rate",
-        "Judging a positive result by test accuracy alone, without prevalence, is the base-rate fallacy."
-       ],
-       [
-        "Evidence and limits",
-        "The tree-diagram habit, counting expected true and false positives in a fixed population, prevents the error mechanically."
-       ],
-       [
-        "Posterior probability versus prior, likelihood ratio 100",
-        "Computed from Bayes' rule in odds form: evidence with likelihood ratio 100 lifts a 1 percent prior to about 50 percent, but a 0.1 percent prior only to about 9 percent."
-       ]
-      ],
-      "diagramId": "d2",
-      "narration": "Judging a positive result by test accuracy alone, without prevalence, is the base-rate fallacy. The tree-diagram habit, counting expected true and false positives in a fixed population, prevents the error mechanically. Whenever a positive result is quoted, ask: positive out of how many, drawn from what base rate? Computed from Bayes' rule in odds form: evidence with likelihood ratio 100 lifts a 1 percent prior to about 50 percent, but a 0.1 percent prior only to about 9 percent."
-     },
-     {
-      "chapter": "Takeaway",
-      "title": "Error: treating FDR as per-result probability",
-      "items": [
-       [
-        "Error: treating FDR as per-result probability",
-        "A q-value or FDR threshold does not give the probability that a particular discovery is false in the simple way readers assume; the guarantee concerns the expected proportion across the declared list under stated conditions."
-       ],
-       [
-        "Takeaway",
-        "Individual entries still need effect sizes, plausibility, and validation."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "A q-value or FDR threshold does not give the probability that a particular discovery is false in the simple way readers assume; the guarantee concerns the expected proportion across the declared list under stated conditions. Individual entries still need effect sizes, plausibility, and validation. Reading list-level control as item-level certainty repeats, in new vocabulary, the same overclaim that multiplicity correction was meant to prevent."
-     },
-     {
-      "chapter": "Takeaway",
-      "title": "Many tests manufacture false positives",
-      "items": [
-       [
-        "Many tests manufacture false positives",
-        "Test five thousand features at a threshold of 0.01 and, if 4,900 of them are truly null, about forty-nine false positives are expected by arithmetic alone."
-       ],
-       [
-        "In this unit",
-        "Nothing has gone wrong with any individual test; the multiplicity itself guarantees apparent discoveries."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Test five thousand features at a threshold of 0.01 and, if 4,900 of them are truly null, about forty-nine false positives are expected by arithmetic alone. Nothing has gone wrong with any individual test; the multiplicity itself guarantees apparent discoveries. Corrections respond to different goals. Bonferroni control, dividing the family level by the number of tests to get a per-test threshold of one in one hundred thousand for a family level of 0.05, bounds the chance of even one false positive and suits settings where any false claim is costly. False-discovery-rate methods instead bound the expected proportion of false claims among those declared, which suits screens where follow-up will filter candidates and some false leads are acceptable. Choosing between them is choosing what error you are willing to live with, and reporting neither while highlighting the smallest p-values from a large screen is not a third option. Selection effects compound the problem, because the most extreme results among thousands are biased upward in magnitude as well as in significance. A disciplined screen therefore pre-specifies its error criterion, reports how many tests were run, and treats hits as candidates for confirmation in fresh data rather than as findings. The number of questions asked is part of the evidence, whether or not it appears in the abstract. Running many tests manufactures false positives at a calculable rate, and interpreting any single positive result requires the base rate. Bayesian reasoning in odds form combines prior probability with evidence strength, and multiplicity corrections keep error rates honest across families of tests."
-     }
-    ]
-   },
-   "deep": {
-    "slides": [
-     {
-      "chapter": "How it works",
-      "title": "Many tests guarantee false positives",
-      "items": [
-       [
-        "Many tests guarantee false positives",
-        "A single test at threshold 0.05 false-alarms five percent of the time under its null."
-       ],
-       [
-        "How it works",
-        "Run a thousand independent null tests and the expected number of false positives is fifty, with at least one false positive essentially guaranteed."
-       ],
-       [
-        "Base-rate tree for a rare condition",
-        "Counting expected outcomes in 100,000 people: true positives are outnumbered by false positives when prevalence is 1 in 1,000, even with a strong test."
-       ]
-      ],
-      "diagramId": "d1",
-      "narration": "Test a thousand hypotheses and about fifty will look significant by pure chance. Test for a rare condition and most positives will be false alarms. Modern biology tests thousands of genes, variants, and outcomes at once, and screens populations where most people are unaffected. Both settings punish naive reading of p-values and positive results. Multiplicity corrections and base-rate arithmetic are the quantitative defenses, and they are simple enough to do by hand. Each test run at a 0.05 threshold has a five percent false-positive risk when its null is true, so a thousand such tests yield about fifty false positives in expectation. Corrections such as Bonferroni control the chance of any false positive, while false-discovery-rate methods control the expected proportion of false claims among discoveries. Separately, the meaning of a positive result depends on the base rate: how common the condition was before testing. Bayes' rule combines that prior probability with the evidence. In odds form it is simple multiplication: posterior odds equal prior odds times the likelihood ratio, the factor by which the evidence favors one hypothesis over another. The combined lesson is that evidence never speaks in isolation. How many questions were asked, and how plausible the claim was before the data arrived, are part of the result. Stating both, and doing the small amount of arithmetic they require, prevents the two most reliable ways of being misled by modern high-throughput and screening-style data. A single test at threshold 0.05 false-alarms five percent of the time under its null. Run a thousand independent null tests and the expected number of false positives is fifty, with at least one false positive essentially guaranteed. This arithmetic, not carelessness, is why genome-wide and transcriptome-wide studies need stricter thresholds than single-hypothesis studies. The number of questions asked is part of the evidence for any one answer. Counting expected outcomes in 100,000 people: true positives are outnumbered by false positives when prevalence is 1 in 1,000, even with a strong test. The diagram runs from 100,000 tested (prevalence 1 in 1,000) to 100 affected (99 test positive) to 99,900 unaffected (about 999 false-alarm) to 1,098 positives (about 9 percent truly affected)."
-     },
-     {
-      "chapter": "How it works",
-      "title": "The family of tests defines the error rate",
-      "items": [
-       [
-        "The family of tests defines the error rate",
-        "Multiplicity corrections require declaring the family: the set of tests over which error control is promised."
-       ],
-       [
-        "How it works",
-        "A family might be all genes assayed, all outcomes in a trial, or all comparisons in a figure."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Multiplicity corrections require declaring the family: the set of tests over which error control is promised. A family might be all genes assayed, all outcomes in a trial, or all comparisons in a figure. Defining the family after seeing results, shrinking it to the tests that worked, voids the correction. Pre-specification of outcomes and analysis plans, central to the NIH rigor guidance, exists largely to make families honest."
-     },
-     {
-      "chapter": "How it works",
-      "title": "Bonferroni controls any false positive, conservatively",
-      "items": [
-       [
-        "Bonferroni controls any false positive, conservatively",
-        "The Bonferroni correction divides the threshold by the number of tests, guaranteeing that the probability of even one false positive across the family stays below the stated level."
-       ],
-       [
-        "How it works",
-        "It is simple and valid under any dependence among tests, but conservative when tests are correlated or numerous, sacrificing power."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "The Bonferroni correction divides the threshold by the number of tests, guaranteeing that the probability of even one false positive across the family stays below the stated level. It is simple and valid under any dependence among tests, but conservative when tests are correlated or numerous, sacrificing power. For a thousand tests the per-test threshold becomes 0.00005, which surprises newcomers until they recall the fifty expected false alarms it prevents."
-     },
-     {
-      "chapter": "How it works",
-      "title": "False discovery rate controls the proportion of false claims",
-      "items": [
-       [
-        "False discovery rate controls the proportion of false claims",
-        "False-discovery-rate methods, such as the Benjamini-Hochberg procedure, control the expected proportion of false positives among results declared discoveries."
-       ],
-       [
-        "How it works",
-        "Allowing a controlled fraction of false claims buys much more power than Bonferroni when many real effects exist, as in expression studies."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "False-discovery-rate methods, such as the Benjamini-Hochberg procedure, control the expected proportion of false positives among results declared discoveries. Allowing a controlled fraction of false claims buys much more power than Bonferroni when many real effects exist, as in expression studies. The guarantee is about the list, not any single entry: a five percent FDR list may still contain particular false entries, and follow-up validation remains necessary."
-     },
-     {
-      "chapter": "The quantitative picture",
-      "title": "Base rates condition the meaning of a positive",
-      "items": [
-       [
-        "Base rates condition the meaning of a positive",
-        "Sensitivity and specificity describe a test's behavior within affected and unaffected groups, but the question a positive result raises is reversed: given a positive, how likely is the condition?"
-       ],
-       [
-        "The quantitative picture",
-        "That depends on prevalence, the base rate."
-       ],
-       [
-        "Expected false positives in 1,000 null tests at 0.05?",
-        "About fifty, since each test false-alarms five percent of the time under its null."
-       ]
-      ],
-      "diagramId": "d1",
-      "narration": "Sensitivity and specificity describe a test's behavior within affected and unaffected groups, but the question a positive result raises is reversed: given a positive, how likely is the condition? That depends on prevalence, the base rate. When the condition is rare, the unaffected group is so large that even a small false-positive rate produces more false positives than true ones. This is arithmetic, not pessimism, and it governs screening-style reasoning conceptually throughout biology. Counting expected outcomes in 100,000 people: true positives are outnumbered by false positives when prevalence is 1 in 1,000, even with a strong test. The diagram runs from 100,000 tested (prevalence 1 in 1,000) to 100 affected (99 test positive) to 99,900 unaffected (about 999 false-alarm) to 1,098 positives (about 9 percent truly affected)."
-     },
-     {
-      "chapter": "The quantitative picture",
-      "title": "A worked screening calculation",
-      "items": [
-       [
-        "A worked screening calculation",
-        "Suppose, purely as arithmetic, a condition affects 1 in 1,000, and a test detects 99 percent of cases while false-alarming on 1 percent of unaffected individuals."
-       ],
-       [
-        "The quantitative picture",
-        "Among 100,000 tested, about 100 have the condition and 99 test positive; about 99,900 do not, and roughly 999 of them false-alarm."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Suppose, purely as arithmetic, a condition affects 1 in 1,000, and a test detects 99 percent of cases while false-alarming on 1 percent of unaffected individuals. Among 100,000 tested, about 100 have the condition and 99 test positive; about 99,900 do not, and roughly 999 of them false-alarm. Positives therefore total about 1,098, of whom only 99, near 9 percent, have the condition. The test did not change; the base rate decided what a positive means. Individual clinical guidance is out of scope here; the numbers teach the reasoning."
-     },
-     {
-      "chapter": "The quantitative picture",
-      "title": "Bayes' rule in odds form is multiplication",
-      "items": [
-       [
-        "Bayes' rule in odds form is multiplication",
-        "Bayesian updating is cleanest in odds."
-       ],
-       [
-        "The quantitative picture",
-        "Prior odds express belief before the new evidence, the likelihood ratio expresses how much more probable the evidence is under one hypothesis than another, and posterior odds are their product."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Bayesian updating is cleanest in odds. Prior odds express belief before the new evidence, the likelihood ratio expresses how much more probable the evidence is under one hypothesis than another, and posterior odds are their product. A likelihood ratio of 100 converts prior odds of 1 to 1,000 into posterior odds of 1 to 10, still against. This framing separates what the evidence contributes from what was believed beforehand, so disagreements can be located precisely."
-     },
-     {
-      "chapter": "The quantitative picture",
-      "title": "Priors should be stated, sourced, and stress-tested",
-      "items": [
-       [
-        "Priors should be stated, sourced, and stress-tested",
-        "A prior probability is not a guess to hide; it summarizes previous evidence, mechanism plausibility, and base rates, and it should be stated so readers can substitute their own."
-       ],
-       [
-        "The quantitative picture",
-        "Sensitivity analysis, recomputing conclusions across a range of priors, shows whether the data or the prior is doing the work."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "A prior probability is not a guess to hide; it summarizes previous evidence, mechanism plausibility, and base rates, and it should be stated so readers can substitute their own. Sensitivity analysis, recomputing conclusions across a range of priors, shows whether the data or the prior is doing the work. Strong data overwhelm reasonable priors; weak data leave conclusions prior-dependent, which is itself the honest finding. Unstated priors do not disappear; they become unexaminable."
-     },
-     {
-      "chapter": "Evidence and limits",
-      "title": "P-values and posterior probabilities answer different questions",
-      "items": [
-       [
-        "P-values and posterior probabilities answer different questions",
-        "A p-value measures data extremeness under a null; a posterior probability measures hypothesis plausibility given data and prior."
-       ],
-       [
-        "Evidence and limits",
-        "Converting one to the other without priors and alternative models is impossible, which is why small p-values for implausible claims, such as effects with no conceivable mechanism, usually disappoint."
-       ],
-       [
-        "Posterior probability versus prior, likelihood ratio 100",
-        "Computed from Bayes' rule in odds form: evidence with likelihood ratio 100 lifts a 1 percent prior to about 50 percent, but a 0.1 percent prior only to about 9 percent."
-       ]
-      ],
-      "diagramId": "d2",
-      "narration": "A p-value measures data extremeness under a null; a posterior probability measures hypothesis plausibility given data and prior. Converting one to the other without priors and alternative models is impossible, which is why small p-values for implausible claims, such as effects with no conceivable mechanism, usually disappoint. The two frameworks agree when effects are large, priors moderate, and designs clean; they diverge exactly in the borderline, many-tests, low-base-rate settings this unit covers. Computed from Bayes' rule in odds form: evidence with likelihood ratio 100 lifts a 1 percent prior to about 50 percent, but a 0.1 percent prior only to about 9 percent."
-     },
-     {
-      "chapter": "Evidence and limits",
-      "title": "Selective reporting is hidden multiplicity",
-      "items": [
-       [
-        "Selective reporting is hidden multiplicity",
-        "Multiplicity also hides in choices: outcomes measured but not reported, subgroups explored, time points selected, models tried until one worked."
-       ],
-       [
-        "Evidence and limits",
-        "Each undisclosed choice expands the effective family while the reported threshold pretends otherwise."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Multiplicity also hides in choices: outcomes measured but not reported, subgroups explored, time points selected, models tried until one worked. Each undisclosed choice expands the effective family while the reported threshold pretends otherwise. This garden of forking paths inflates false positives without any single decision looking dishonest. Pre-registration and complete reporting, discussed in the reproducibility unit, are the structural remedies because they fix the family in advance."
-     },
-     {
-      "chapter": "Evidence and limits",
-      "title": "Replication resets the multiplicity ledger",
-      "items": [
-       [
-        "Replication resets the multiplicity ledger",
-        "An independent replication of a specific claim is a single pre-specified test, so its threshold need not carry the original study's multiplicity burden."
-       ],
-       [
-        "Evidence and limits",
-        "This is why a modest p-value in a targeted replication can outweigh a smaller p-value dredged from a thousand exploratory tests."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "An independent replication of a specific claim is a single pre-specified test, so its threshold need not carry the original study's multiplicity burden. This is why a modest p-value in a targeted replication can outweigh a smaller p-value dredged from a thousand exploratory tests. Mature fields label which mode a result comes from and price its evidence accordingly."
-     },
-     {
-      "chapter": "Worked reasoning",
-      "title": "Many tests manufacture false positives",
-      "items": [
-       [
-        "Many tests manufacture false positives",
-        "Test five thousand features at a threshold of 0.01 and, if 4,900 of them are truly null, about forty-nine false positives are expected by arithmetic alone."
-       ],
-       [
-        "In this unit",
-        "Nothing has gone wrong with any individual test; the multiplicity itself guarantees apparent discoveries."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Test five thousand features at a threshold of 0.01 and, if 4,900 of them are truly null, about forty-nine false positives are expected by arithmetic alone. Nothing has gone wrong with any individual test; the multiplicity itself guarantees apparent discoveries. Corrections respond to different goals. Bonferroni control, dividing the family level by the number of tests to get a per-test threshold of one in one hundred thousand for a family level of 0.05, bounds the chance of even one false positive and suits settings where any false claim is costly. False-discovery-rate methods instead bound the expected proportion of false claims among those declared, which suits screens where follow-up will filter candidates and some false leads are acceptable. Choosing between them is choosing what error you are willing to live with, and reporting neither while highlighting the smallest p-values from a large screen is not a third option. Selection effects compound the problem, because the most extreme results among thousands are biased upward in magnitude as well as in significance. A disciplined screen therefore pre-specifies its error criterion, reports how many tests were run, and treats hits as candidates for confirmation in fresh data rather than as findings. The number of questions asked is part of the evidence, whether or not it appears in the abstract."
-     },
-     {
-      "chapter": "Worked reasoning",
-      "title": "Prior odds are part of the evidence",
-      "items": [
-       [
-        "Prior odds are part of the evidence",
-        "Bayesian updating is cleanest in odds form: posterior odds equal prior odds multiplied by the likelihood ratio of the evidence."
-       ],
-       [
-        "In this unit",
-        "Evidence with a likelihood ratio of fifty sounds decisive, yet applied to prior odds of one to two hundred it yields posterior odds of one to four, a twenty percent probability."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Bayesian updating is cleanest in odds form: posterior odds equal prior odds multiplied by the likelihood ratio of the evidence. Evidence with a likelihood ratio of fifty sounds decisive, yet applied to prior odds of one to two hundred it yields posterior odds of one to four, a twenty percent probability. The same evidence in a setting where the hypothesis was already plausible can carry it past ninety percent. This is not a quirk of formalism; it is why a positive result on a rare-condition screen usually still means probably not, and why extraordinary claims require evidence whose likelihood ratio overwhelms a skeptical prior. Base rates are where this bites in practice. A test applied where prevalence is low generates false positives from the large healthy majority that can outnumber true positives from the small affected minority, even with high sensitivity and specificity. Stating priors explicitly also exposes disagreement to inspection: two readers who reach different conclusions from the same data often differ in prior odds, and naming that difference is more productive than arguing about the data. The habit to build is to ask, for any striking result, how plausible the claim was before this evidence and how much more likely the evidence is under the claim than under its rivals. Significance alone answers neither question. Synthetic scenario, conceptual only: (a) A screen tests 5,000 features, of which 4,900 are truly null, each at threshold 0.01. Compute the expected number of false positives and the Bonferroni per-test threshold for family level 0.05. (b) A separate marker has prior odds 1 to 200 for a stated hypothesis, and observed evidence has likelihood ratio 50. Compute posterior odds and posterior probability. State in one sentence why the same evidence would convince you more in a high-base-rate setting."
-     },
-     {
-      "chapter": "Common errors",
-      "title": "Error: ignoring the base rate",
-      "items": [
-       [
-        "Error: ignoring the base rate",
-        "Judging a positive result by test accuracy alone, without prevalence, is the base-rate fallacy."
-       ],
-       [
-        "Common errors",
-        "The tree-diagram habit, counting expected true and false positives in a fixed population, prevents the error mechanically."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Judging a positive result by test accuracy alone, without prevalence, is the base-rate fallacy. The tree-diagram habit, counting expected true and false positives in a fixed population, prevents the error mechanically. Whenever a positive result is quoted, ask: positive out of how many, drawn from what base rate?"
-     },
-     {
-      "chapter": "Common errors",
-      "title": "Error: correcting for tests you admit to only",
-      "items": [
-       [
-        "Error: correcting for tests you admit to only",
-        "Applying Bonferroni to the three reported comparisons while silently running thirty is correction theater."
-       ],
-       [
-        "Common errors",
-        "The family includes every test whose result could have been reported had it looked good, including unreported outcomes and subgroup analyses."
-       ],
-       [
-        "What does Bonferroni guarantee?",
-        "The probability of even one false positive across the declared family stays below the stated level."
-       ]
-      ],
-      "diagramId": "d2",
-      "narration": "Applying Bonferroni to the three reported comparisons while silently running thirty is correction theater. The family includes every test whose result could have been reported had it looked good, including unreported outcomes and subgroup analyses. Honest families are defined by the analysis plan and the full set of measurements, not by the final table. Readers should ask what else was measured; the answer bounds how much the correction can be trusted. Computed from Bayes' rule in odds form: evidence with likelihood ratio 100 lifts a 1 percent prior to about 50 percent, but a 0.1 percent prior only to about 9 percent."
-     },
-     {
-      "chapter": "Common errors",
-      "title": "Error: treating FDR as per-result probability",
-      "items": [
-       [
-        "Error: treating FDR as per-result probability",
-        "A q-value or FDR threshold does not give the probability that a particular discovery is false in the simple way readers assume; the guarantee concerns the expected proportion across the declared list under stated conditions."
-       ],
-       [
-        "Common errors",
-        "Individual entries still need effect sizes, plausibility, and validation."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "A q-value or FDR threshold does not give the probability that a particular discovery is false in the simple way readers assume; the guarantee concerns the expected proportion across the declared list under stated conditions. Individual entries still need effect sizes, plausibility, and validation. Reading list-level control as item-level certainty repeats, in new vocabulary, the same overclaim that multiplicity correction was meant to prevent. Expected false positives in 1,000 null tests at 0.05? About fifty, since each test false-alarms five percent of the time under its null. What does Bonferroni guarantee? The probability of even one false positive across the declared family stays below the stated level. What does false discovery rate control? The expected proportion of false claims among results declared discoveries, a list-level guarantee. Sensitivity versus predictive value? Sensitivity is detection rate among affected; predictive value is the chance a positive is truly affected, and needs prevalence. Bayes' rule in odds form? Posterior odds equal prior odds multiplied by the likelihood ratio of the evidence. What is a likelihood ratio? How much more probable the evidence is under one hypothesis than under another. Why state priors explicitly? So readers can see and substitute them; sensitivity analysis shows whether data or prior drives the conclusion. What is hidden multiplicity? Unreported outcomes, subgroups, and model choices that expand the effective family of tests invisibly. Why does replication reset multiplicity? A targeted replication is one pre-specified test, not one winner selected from many exploratory tests."
-     }
-    ]
-   }
-  },
   "fingerprint": "53f8a18addbc2ee08f845f2a7da25e33a6ed16f9b5d67f6f35a4ffcaba42f366"
  },
  {
@@ -12752,7 +6665,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
   "sectionId": "foundations",
   "title": "Probability & distributions: chance in genetics, counting & noise",
   "question": "When is a surprising count actually surprising, and when is it just chance doing its ordinary work?",
-  "summary": "Probability turns vague surprise into a number: a model of chance predicts how often each outcome should occur, so observed counts can be compared against that prediction. Binomial, Poisson, and normal distributions cover most counting, rare-event, and measurement situations in biology.",
   "entry": {
    "invitation": "Flip a coin ten times and get eight heads. Is the coin biased, or is that ordinary luck?",
    "whyItMatters": "Genetics ratios, cell counts, mutation tallies, and measurement noise all arrive as numbers that wobble even when nothing interesting is happening. Without a chance model, every wobble looks like a discovery and every real effect can be dismissed as luck. Distributions give the wobble a shape you can calculate with.",
@@ -12774,9 +6686,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "whitlock3",
         "locator": "probability chapters"
        }
-      ],
-      "claimIds": [
-       "C01"
       ]
      },
      {
@@ -12787,9 +6696,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "whitlock3",
         "locator": "probability and study design chapters"
        }
-      ],
-      "claimIds": [
-       "C02"
       ]
      },
      {
@@ -12800,9 +6706,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "openstax-stats2e",
         "locator": "Ch. 4, Discrete Random Variables"
        }
-      ],
-      "claimIds": [
-       "C03"
       ]
      },
      {
@@ -12813,9 +6716,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "openstax-stats2e",
         "locator": "Ch. 4, Discrete Random Variables"
        }
-      ],
-      "claimIds": [
-       "C04"
       ]
      }
     ]
@@ -12832,9 +6732,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "openstax-stats2e",
         "locator": "Ch. 4, Discrete Random Variables"
        }
-      ],
-      "claimIds": [
-       "C05"
       ]
      },
      {
@@ -12845,9 +6742,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "openstax-stats2e",
         "locator": "Ch. 6, The Normal Distribution"
        }
-      ],
-      "claimIds": [
-       "C06"
       ]
      },
      {
@@ -12858,9 +6752,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "motulsky4",
         "locator": "probability and interpretation chapters"
        }
-      ],
-      "claimIds": [
-       "C07"
       ]
      },
      {
@@ -12871,9 +6762,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "whitlock3",
         "locator": "probability and simulation discussions"
        }
-      ],
-      "claimIds": [
-       "C08"
       ]
      }
     ]
@@ -12890,9 +6778,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "whitlock3",
         "locator": "hypothesis testing chapters"
        }
-      ],
-      "claimIds": [
-       "C09"
       ]
      },
      {
@@ -12903,9 +6788,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "campbell13",
         "locator": "Mendelian inheritance chapters"
        }
-      ],
-      "claimIds": [
-       "C10"
       ]
      },
      {
@@ -12916,9 +6798,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "whitlock3",
         "locator": "count data and generalized model discussions"
        }
-      ],
-      "claimIds": [
-       "C11"
       ]
      }
     ]
@@ -12935,9 +6814,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "motulsky4",
         "locator": "Bayesian interpretation chapters"
        }
-      ],
-      "claimIds": [
-       "C12"
       ]
      },
      {
@@ -12948,9 +6824,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "openstax-stats2e",
         "locator": "Ch. 4, Discrete Random Variables"
        }
-      ],
-      "claimIds": [
-       "C13"
       ]
      },
      {
@@ -12961,9 +6834,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "whitlock3",
         "locator": "probability and study design chapters"
        }
-      ],
-      "claimIds": [
-       "C14"
       ]
      }
     ]
@@ -13089,9 +6959,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "whitlock3",
       "locator": "probability chapters"
      }
-    ],
-    "claimIds": [
-     "C01"
     ]
    },
    {
@@ -13103,9 +6970,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "whitlock3",
       "locator": "probability chapters"
      }
-    ],
-    "claimIds": [
-     "C02"
     ]
    },
    {
@@ -13117,9 +6981,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "openstax-stats2e",
       "locator": "Ch. 4"
      }
-    ],
-    "claimIds": [
-     "C03"
     ]
    },
    {
@@ -13131,9 +6992,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "openstax-stats2e",
       "locator": "Ch. 4"
      }
-    ],
-    "claimIds": [
-     "C04"
     ]
    },
    {
@@ -13145,9 +7003,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "openstax-stats2e",
       "locator": "Ch. 7, The Central Limit Theorem"
      }
-    ],
-    "claimIds": [
-     "C05"
     ]
    },
    {
@@ -13159,9 +7014,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "whitlock3",
       "locator": "count data discussions"
      }
-    ],
-    "claimIds": [
-     "C06"
     ]
    },
    {
@@ -13173,9 +7025,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "whitlock3",
       "locator": "hypothesis testing chapters"
      }
-    ],
-    "claimIds": [
-     "C07"
     ]
    },
    {
@@ -13187,9 +7036,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "openstax-stats2e",
       "locator": "Ch. 6"
      }
-    ],
-    "claimIds": [
-     "C08"
     ]
    },
    {
@@ -13201,9 +7047,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "whitlock3",
       "locator": "simulation discussions"
      }
-    ],
-    "claimIds": [
-     "C09"
     ]
    }
   ],
@@ -13224,9 +7067,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "openstax-stats2e",
       "locator": "Ch. 4"
      }
-    ],
-    "claimIds": [
-     "C01"
     ]
    },
    {
@@ -13245,9 +7085,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "openstax-stats2e",
       "locator": "Ch. 4"
      }
-    ],
-    "claimIds": [
-     "C03"
     ]
    },
    {
@@ -13266,9 +7103,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "whitlock3",
       "locator": "probability chapters"
      }
-    ],
-    "claimIds": [
-     "C05"
     ]
    },
    {
@@ -13287,9 +7121,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "whitlock3",
       "locator": "count data discussions"
      }
-    ],
-    "claimIds": [
-     "C07"
     ]
    },
    {
@@ -13308,9 +7139,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "openstax-stats2e",
       "locator": "Ch. 6"
      }
-    ],
-    "claimIds": [
-     "C09"
     ]
    },
    {
@@ -13329,9 +7157,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "whitlock3",
       "locator": "simulation discussions"
      }
-    ],
-    "claimIds": [
-     "C11"
     ]
    },
    {
@@ -13350,9 +7175,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "whitlock3",
       "locator": "hypothesis testing chapters"
      }
-    ],
-    "claimIds": [
-     "C13"
     ]
    }
   ],
@@ -13401,424 +7223,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
     "note": "entry-level scope and sequence spine"
    }
   ],
-  "lecture": {
-   "short": {
-    "slides": [
-     {
-      "chapter": "The question",
-      "title": "Probability & distributions: chance in genetics, counting & noise",
-      "items": [
-       [
-        "Probability & distributions: chance in genetics, counting & noise",
-        "Flip a coin ten times and get eight heads."
-       ],
-       [
-        "The question",
-        "Is the coin biased, or is that ordinary luck?"
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Flip a coin ten times and get eight heads. Is the coin biased, or is that ordinary luck? Genetics ratios, cell counts, mutation tallies, and measurement noise all arrive as numbers that wobble even when nothing interesting is happening. Without a chance model, every wobble looks like a discovery and every real effect can be dismissed as luck. Distributions give the wobble a shape you can calculate with. Flip a coin ten times and get eight heads. Is the coin biased, or is that ordinary luck? Probability is a disciplined way of saying how often something would happen if a stated chance process ran many times. A distribution lists the possible outcomes and the probability of each. If each trial succeeds independently with the same probability, counts follow the binomial distribution. If rare events occur at a steady average rate, counts follow the Poisson distribution, where the variance equals the mean. Averages of many small independent contributions tend toward the bell-shaped normal distribution. The practical move is always the same: state the chance model, compute what counts it predicts, and only then judge whether the observed count is unusual."
-     },
-     {
-      "chapter": "Core mechanism",
-      "title": "Independence is an assumption you must defend",
-      "items": [
-       [
-        "Independence is an assumption you must defend",
-        "Two events are independent when knowing one outcome does not change the probability of the other."
-       ],
-       [
-        "Core mechanism",
-        "Independence is what lets probabilities multiply, and it is also where biological models most often break: siblings share parents, cells in one dish share medium, and repeated measures on one animal share that animal."
-       ],
-       [
-        "Three distributions, three generating processes",
-        "The shape follows from the process: fixed trials give binomial counts, rare events at a steady rate give Poisson counts, and many small contributions give a normal curve."
-       ]
-      ],
-      "diagramId": "d1",
-      "narration": "Two events are independent when knowing one outcome does not change the probability of the other. Independence is what lets probabilities multiply, and it is also where biological models most often break: siblings share parents, cells in one dish share medium, and repeated measures on one animal share that animal. Treating dependent observations as independent understates uncertainty and manufactures confidence. The question to ask of any dataset is what, physically, could make its observations resemble each other. The shape follows from the process: fixed trials give binomial counts, rare events at a steady rate give Poisson counts, and many small contributions give a normal curve. The diagram runs from Binomial (n trials, probability p; mean np) to Poisson (rate per interval; variance = mean) to Normal (many small contributions; mean and SD)."
-     },
-     {
-      "chapter": "A second mechanism",
-      "title": "Expected value and variance summarize a distribution",
-      "items": [
-       [
-        "Expected value and variance summarize a distribution",
-        "The expected value is the probability-weighted average outcome, and the variance is the probability-weighted average squared distance from that average."
-       ],
-       [
-        "A second mechanism",
-        "Together they locate a distribution and measure its spread in the units of the data, with the standard deviation returning spread to the original scale."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "The expected value is the probability-weighted average outcome, and the variance is the probability-weighted average squared distance from that average. Together they locate a distribution and measure its spread in the units of the data, with the standard deviation returning spread to the original scale. For sums of independent quantities, expected values add and variances add, which is why averaging many measurements shrinks noise predictably. These two summaries, plus the shape, are usually enough to reason quantitatively about a chance process."
-     },
-     {
-      "chapter": "The quantitative picture",
-      "title": "The normal distribution arises from many small contributions",
-      "items": [
-       [
-        "The normal distribution arises from many small contributions",
-        "The bell-shaped normal distribution describes quantities built from many small, roughly independent contributions, none dominating."
-       ],
-       [
-        "The quantitative picture",
-        "Measurement error, body sizes within a cohort, and averages of samples often approximate it for this reason, a pattern the central limit theorem makes precise for averages."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "The bell-shaped normal distribution describes quantities built from many small, roughly independent contributions, none dominating. Measurement error, body sizes within a cohort, and averages of samples often approximate it for this reason, a pattern the central limit theorem makes precise for averages. Two parameters, mean and standard deviation, fix the whole curve, and about 95 percent of probability lies within two standard deviations of the mean. That interval is a property of the curve, not a promise about any particular dataset."
-     },
-     {
-      "chapter": "Working with quantities",
-      "title": "A null distribution is a claim about the world",
-      "items": [
-       [
-        "A null distribution is a claim about the world",
-        "A null distribution encodes a specific claim, such as no effect, no association, or a stated Mendelian ratio, together with the sampling process."
-       ],
-       [
-        "Working with quantities",
-        "Data are then located within that distribution to judge compatibility."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "A null distribution encodes a specific claim, such as no effect, no association, or a stated Mendelian ratio, together with the sampling process. Data are then located within that distribution to judge compatibility. Rejecting the null rejects the whole package, including its assumptions about independence and measurement, not just the headline claim. Keeping the package visible prevents the common slide from 'incompatible with this model' to 'therefore my preferred mechanism is true,' which no tail probability can support by itself."
-     },
-     {
-      "chapter": "Evidence and limits",
-      "title": "Base probabilities condition every update",
-      "items": [
-       [
-        "Base probabilities condition every update",
-        "The probability of an outcome given evidence depends on how probable it was before the evidence arrived."
-       ],
-       [
-        "Evidence and limits",
-        "Rare outcomes remain unlikely after moderately strong evidence, while common outcomes need little evidence to become probable."
-       ],
-       [
-        "Binomial counts for n = 20, p = 0.25",
-        "Computed binomial probabilities: the mean count is 5 and the standard deviation about 1.9, so counts from 2 to 9 are all ordinary draws."
-       ]
-      ],
-      "diagramId": "d2",
-      "narration": "The probability of an outcome given evidence depends on how probable it was before the evidence arrived. Rare outcomes remain unlikely after moderately strong evidence, while common outcomes need little evidence to become probable. This conditioning logic, formalized by Bayes' rule, is developed later in this track; here the point is that distributions supply the priors and likelihoods it needs. Ignoring the starting probability is the single most reliable way to be misled by a striking result. Computed binomial probabilities: the mean count is 5 and the standard deviation about 1.9, so counts from 2 to 9 are all ordinary draws."
-     },
-     {
-      "chapter": "Takeaway",
-      "title": "Error: multiplying probabilities without independence",
-      "items": [
-       [
-        "Error: multiplying probabilities without independence",
-        "Multiplying probabilities is valid only for independent events, yet biological data are riddled with shared causes: one incubator, one parent pair, one sequencing run, one observer."
-       ],
-       [
-        "Takeaway",
-        "Each shared cause correlates outcomes and widens the true distribution beyond the independent calculation."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Multiplying probabilities is valid only for independent events, yet biological data are riddled with shared causes: one incubator, one parent pair, one sequencing run, one observer. Each shared cause correlates outcomes and widens the true distribution beyond the independent calculation. The resulting tail probabilities are far too small, so weak patterns look decisive. Before multiplying, name the physical process generating each observation and ask what it shares with its neighbors; that answer decides whether multiplication is licensed."
-     },
-     {
-      "chapter": "Takeaway",
-      "title": "Locating an observation in its distribution",
-      "items": [
-       [
-        "Locating an observation in its distribution",
-        "A count means little until it is located in the distribution the model predicts."
-       ],
-       [
-        "In this unit",
-        "If recessive offspring occur with probability one quarter, families of forty have an expected count of ten with standard deviation near 2.7, so observing sixteen is about two standard deviations high."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "A count means little until it is located in the distribution the model predicts. If recessive offspring occur with probability one quarter, families of forty have an expected count of ten with standard deviation near 2.7, so observing sixteen is about two standard deviations high. Simulation makes the tail concrete: in twenty thousand simulated families, roughly two to three percent reach sixteen or more. That is unusual enough to notice and common enough that it will happen regularly across many families, which is precisely the calibration intuition lacks. The binomial model rests on independence and constant probability, and those assumptions deserve as much attention as the tail probability, because clustered outcomes or varying probabilities widen the distribution and make extremes less surprising. Distributions also discipline language about averages: the mean of a skewed distribution can sit far from the typical value, and reporting a mean without spread hides whether most observations cluster or sprawl. Choosing a distribution is choosing a story about how the data were generated, counts suggesting binomial or Poisson structure, waiting times suggesting exponential structure, and sums of many small effects suggesting approximate normality. When data refuse the chosen distribution, the misfit often points at the biology, such as heterogeneity between individuals that the simple model assumed away. Probability turns vague surprise into a number: a model of chance predicts how often each outcome should occur, so observed counts can be compared against that prediction. Binomial, Poisson, and normal distributions cover most counting, rare-event, and measurement situations in biology."
-     }
-    ]
-   },
-   "deep": {
-    "slides": [
-     {
-      "chapter": "How it works",
-      "title": "Probability is a long-run frequency under a stated model",
-      "items": [
-       [
-        "Probability is a long-run frequency under a stated model",
-        "A probability is not a property of a single event but of a process repeated under stated conditions."
-       ],
-       [
-        "How it works",
-        "Saying a fair coin lands heads with probability one half predicts that about half of a long run of flips are heads, while saying almost nothing about the next flip."
-       ],
-       [
-        "Three distributions, three generating processes",
-        "The shape follows from the process: fixed trials give binomial counts, rare events at a steady rate give Poisson counts, and many small contributions give a normal curve."
-       ]
-      ],
-      "diagramId": "d1",
-      "narration": "Flip a coin ten times and get eight heads. Is the coin biased, or is that ordinary luck? Genetics ratios, cell counts, mutation tallies, and measurement noise all arrive as numbers that wobble even when nothing interesting is happening. Without a chance model, every wobble looks like a discovery and every real effect can be dismissed as luck. Distributions give the wobble a shape you can calculate with. Probability is a disciplined way of saying how often something would happen if a stated chance process ran many times. A distribution lists the possible outcomes and the probability of each. If each trial succeeds independently with the same probability, counts follow the binomial distribution. If rare events occur at a steady average rate, counts follow the Poisson distribution, where the variance equals the mean. Averages of many small independent contributions tend toward the bell-shaped normal distribution. The practical move is always the same: state the chance model, compute what counts it predicts, and only then judge whether the observed count is unusual. The habit to build is mechanical: name the trials, state the probability or rate, check independence, and compute the spread before reacting to the count. Most apparent anomalies shrink under that treatment, and the ones that survive it deserve attention precisely because ordinary chance has been given its full opportunity to explain them first. A probability is not a property of a single event but of a process repeated under stated conditions. Saying a fair coin lands heads with probability one half predicts that about half of a long run of flips are heads, while saying almost nothing about the next flip. Whitlock and Schluter build biological inference on exactly this move: state the process, derive what it predicts, then compare data with the prediction. Every later unit in this track inherits that discipline. The shape follows from the process: fixed trials give binomial counts, rare events at a steady rate give Poisson counts, and many small contributions give a normal curve. The diagram runs from Binomial (n trials, probability p; mean np) to Poisson (rate per interval; variance = mean) to Normal (many small contributions; mean and SD)."
-     },
-     {
-      "chapter": "How it works",
-      "title": "Independence is an assumption you must defend",
-      "items": [
-       [
-        "Independence is an assumption you must defend",
-        "Two events are independent when knowing one outcome does not change the probability of the other."
-       ],
-       [
-        "How it works",
-        "Independence is what lets probabilities multiply, and it is also where biological models most often break: siblings share parents, cells in one dish share medium, and repeated measures on one animal share that animal."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Two events are independent when knowing one outcome does not change the probability of the other. Independence is what lets probabilities multiply, and it is also where biological models most often break: siblings share parents, cells in one dish share medium, and repeated measures on one animal share that animal. Treating dependent observations as independent understates uncertainty and manufactures confidence. The question to ask of any dataset is what, physically, could make its observations resemble each other."
-     },
-     {
-      "chapter": "How it works",
-      "title": "The binomial distribution counts successes in fixed trials",
-      "items": [
-       [
-        "The binomial distribution counts successes in fixed trials",
-        "When a fixed number of independent trials each succeed with the same probability p, the count of successes follows the binomial distribution, with mean np and variance np(1-p)."
-       ],
-       [
-        "How it works",
-        "Mendelian crosses are the classic biological case: each offspring is a trial, and a recessive phenotype with probability one quarter predicts both the expected count and its spread."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "When a fixed number of independent trials each succeed with the same probability p, the count of successes follows the binomial distribution, with mean np and variance np(1-p). Mendelian crosses are the classic biological case: each offspring is a trial, and a recessive phenotype with probability one quarter predicts both the expected count and its spread. The variance term matters as much as the mean, because it tells you how far from expectation ordinary luck routinely strays."
-     },
-     {
-      "chapter": "How it works",
-      "title": "The Poisson distribution counts rare events in an interval",
-      "items": [
-       [
-        "The Poisson distribution counts rare events in an interval",
-        "When events occur independently at a steady average rate, the count in a fixed interval of time, area, or volume follows the Poisson distribution."
-       ],
-       [
-        "How it works",
-        "Its defining feature is that the variance equals the mean, so a mean count of 100 carries a standard deviation of 10 from counting alone."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "When events occur independently at a steady average rate, the count in a fixed interval of time, area, or volume follows the Poisson distribution. Its defining feature is that the variance equals the mean, so a mean count of 100 carries a standard deviation of 10 from counting alone. This is the baseline noise for counting cells, colonies, mutations, or photons. Variation well beyond the Poisson prediction signals clustering, heterogeneity, or a changing rate rather than pure counting noise."
-     },
-     {
-      "chapter": "The quantitative picture",
-      "title": "Expected value and variance summarize a distribution",
-      "items": [
-       [
-        "Expected value and variance summarize a distribution",
-        "The expected value is the probability-weighted average outcome, and the variance is the probability-weighted average squared distance from that average."
-       ],
-       [
-        "The quantitative picture",
-        "Together they locate a distribution and measure its spread in the units of the data, with the standard deviation returning spread to the original scale."
-       ],
-       [
-        "What does a probability of 0.25 predict?",
-        "About a quarter of outcomes in a long run under the stated process; it does not schedule any single outcome."
-       ]
-      ],
-      "diagramId": "d1",
-      "narration": "The expected value is the probability-weighted average outcome, and the variance is the probability-weighted average squared distance from that average. Together they locate a distribution and measure its spread in the units of the data, with the standard deviation returning spread to the original scale. For sums of independent quantities, expected values add and variances add, which is why averaging many measurements shrinks noise predictably. These two summaries, plus the shape, are usually enough to reason quantitatively about a chance process. The shape follows from the process: fixed trials give binomial counts, rare events at a steady rate give Poisson counts, and many small contributions give a normal curve. The diagram runs from Binomial (n trials, probability p; mean np) to Poisson (rate per interval; variance = mean) to Normal (many small contributions; mean and SD)."
-     },
-     {
-      "chapter": "The quantitative picture",
-      "title": "The normal distribution arises from many small contributions",
-      "items": [
-       [
-        "The normal distribution arises from many small contributions",
-        "The bell-shaped normal distribution describes quantities built from many small, roughly independent contributions, none dominating."
-       ],
-       [
-        "The quantitative picture",
-        "Measurement error, body sizes within a cohort, and averages of samples often approximate it for this reason, a pattern the central limit theorem makes precise for averages."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "The bell-shaped normal distribution describes quantities built from many small, roughly independent contributions, none dominating. Measurement error, body sizes within a cohort, and averages of samples often approximate it for this reason, a pattern the central limit theorem makes precise for averages. Two parameters, mean and standard deviation, fix the whole curve, and about 95 percent of probability lies within two standard deviations of the mean. That interval is a property of the curve, not a promise about any particular dataset."
-     },
-     {
-      "chapter": "The quantitative picture",
-      "title": "Tails are where biological claims usually live",
-      "items": [
-       [
-        "Tails are where biological claims usually live",
-        "Most interesting claims concern outcomes in the tail of a distribution: counts too extreme, differences too large, events too clustered to be ordinary."
-       ],
-       [
-        "The quantitative picture",
-        "Tail probabilities are exquisitely sensitive to model assumptions, especially independence and constant probability, because small violations inflate extreme outcomes far more than typical ones."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Most interesting claims concern outcomes in the tail of a distribution: counts too extreme, differences too large, events too clustered to be ordinary. Tail probabilities are exquisitely sensitive to model assumptions, especially independence and constant probability, because small violations inflate extreme outcomes far more than typical ones. A tail probability computed from a wrong model is precise and wrong at once. Checking the model's assumptions is therefore part of computing the number, not an optional courtesy afterward."
-     },
-     {
-      "chapter": "The quantitative picture",
-      "title": "Simulation makes distributions concrete",
-      "items": [
-       [
-        "Simulation makes distributions concrete",
-        "When algebra is awkward, simulation builds a distribution empirically: repeat the chance process in code thousands of times and tabulate the outcomes."
-       ],
-       [
-        "The quantitative picture",
-        "Coin flips, offspring genotypes, and Poisson counts all yield histograms that converge to the theoretical curves as repetitions grow."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "When algebra is awkward, simulation builds a distribution empirically: repeat the chance process in code thousands of times and tabulate the outcomes. Coin flips, offspring genotypes, and Poisson counts all yield histograms that converge to the theoretical curves as repetitions grow. Simulation also handles processes with no tidy formula, provided the process can be stated explicitly. Its honesty requirement is the same as algebra's: the simulated process must match the biological one, assumptions included."
-     },
-     {
-      "chapter": "Evidence and limits",
-      "title": "A null distribution is a claim about the world",
-      "items": [
-       [
-        "A null distribution is a claim about the world",
-        "A null distribution encodes a specific claim, such as no effect, no association, or a stated Mendelian ratio, together with the sampling process."
-       ],
-       [
-        "Evidence and limits",
-        "Data are then located within that distribution to judge compatibility."
-       ],
-       [
-        "Binomial counts for n = 20, p = 0.25",
-        "Computed binomial probabilities: the mean count is 5 and the standard deviation about 1.9, so counts from 2 to 9 are all ordinary draws."
-       ]
-      ],
-      "diagramId": "d2",
-      "narration": "A null distribution encodes a specific claim, such as no effect, no association, or a stated Mendelian ratio, together with the sampling process. Data are then located within that distribution to judge compatibility. Rejecting the null rejects the whole package, including its assumptions about independence and measurement, not just the headline claim. Keeping the package visible prevents the common slide from 'incompatible with this model' to 'therefore my preferred mechanism is true,' which no tail probability can support by itself. Computed binomial probabilities: the mean count is 5 and the standard deviation about 1.9, so counts from 2 to 9 are all ordinary draws."
-     },
-     {
-      "chapter": "Evidence and limits",
-      "title": "Distributions describe populations, not individual fates",
-      "items": [
-       [
-        "Distributions describe populations, not individual fates",
-        "A distribution over offspring genotypes does not make any individual offspring partly recessive; each one is one genotype, drawn from the distribution."
-       ],
-       [
-        "Evidence and limits",
-        "Likewise a survival distribution does not schedule a particular organism's death."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "A distribution over offspring genotypes does not make any individual offspring partly recessive; each one is one genotype, drawn from the distribution. Likewise a survival distribution does not schedule a particular organism's death. Confusing the population curve with an individual destiny produces errors in both directions, from expecting every family to match a ratio exactly to treating a typical value as guaranteed. Small samples deviate from ratios precisely because individuals are discrete draws, not fractions of the mean."
-     },
-     {
-      "chapter": "Evidence and limits",
-      "title": "Overdispersion is information, not just noise",
-      "items": [
-       [
-        "Overdispersion is information, not just noise",
-        "When counts vary more than the binomial or Poisson model predicts, the excess variation, called overdispersion, points to structure the model omitted: varying probabilities among groups, clustering in space or time, or unmeasured covariates."
-       ],
-       [
-        "Evidence and limits",
-        "Rather than a nuisance to be averaged away, overdispersion is often the first quantitative hint of biology worth pursuing."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "When counts vary more than the binomial or Poisson model predicts, the excess variation, called overdispersion, points to structure the model omitted: varying probabilities among groups, clustering in space or time, or unmeasured covariates. Rather than a nuisance to be averaged away, overdispersion is often the first quantitative hint of biology worth pursuing. The correct response is to model the extra variation or redesign the sampling, not to keep the tidy model and report its too-small uncertainty."
-     },
-     {
-      "chapter": "Worked reasoning",
-      "title": "Locating an observation in its distribution",
-      "items": [
-       [
-        "Locating an observation in its distribution",
-        "A count means little until it is located in the distribution the model predicts."
-       ],
-       [
-        "In this unit",
-        "If recessive offspring occur with probability one quarter, families of forty have an expected count of ten with standard deviation near 2.7, so observing sixteen is about two standard deviations high."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "A count means little until it is located in the distribution the model predicts. If recessive offspring occur with probability one quarter, families of forty have an expected count of ten with standard deviation near 2.7, so observing sixteen is about two standard deviations high. Simulation makes the tail concrete: in twenty thousand simulated families, roughly two to three percent reach sixteen or more. That is unusual enough to notice and common enough that it will happen regularly across many families, which is precisely the calibration intuition lacks. The binomial model rests on independence and constant probability, and those assumptions deserve as much attention as the tail probability, because clustered outcomes or varying probabilities widen the distribution and make extremes less surprising. Distributions also discipline language about averages: the mean of a skewed distribution can sit far from the typical value, and reporting a mean without spread hides whether most observations cluster or sprawl. Choosing a distribution is choosing a story about how the data were generated, counts suggesting binomial or Poisson structure, waiting times suggesting exponential structure, and sums of many small effects suggesting approximate normality. When data refuse the chosen distribution, the misfit often points at the biology, such as heterogeneity between individuals that the simple model assumed away."
-     },
-     {
-      "chapter": "Worked reasoning",
-      "title": "Simulation as a check on formulas",
-      "items": [
-       [
-        "Simulation as a check on formulas",
-        "Simulating a model you can also solve analytically is not redundancy; it is verification."
-       ],
-       [
-        "In this unit",
-        "The simulated mean and standard deviation should match the formulas, and if they do not, one of the two implementations is wrong and the disagreement localizes the error."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Simulating a model you can also solve analytically is not redundancy; it is verification. The simulated mean and standard deviation should match the formulas, and if they do not, one of the two implementations is wrong and the disagreement localizes the error. Simulation then earns its keep where formulas run out, such as nested designs, sequential decisions, or statistics whose sampling distribution has no closed form. The seed matters for reproducibility: fixing it lets others rerun the identical stream of random numbers and confirm the result, while varying it shows how much Monte Carlo error remains in the estimate. Tail fractions need enough replicates to be stable, since estimating a two percent tail from a few hundred simulations leaves the count of extreme cases in single digits. A sound simulation report therefore states the model, the number of replicates, the seed, and the Monte Carlo uncertainty alongside the headline fraction. There is also a conceptual payoff: watching thousands of simulated families produce occasional extremes by chance alone recalibrates the instinct that an unusual observation demands a special cause. Sometimes it does, but the distribution tells you how often chance suffices, and that frequency is the baseline every special explanation must beat. Synthetic data: a cross is expected to produce recessive offspring with probability 0.25. One family of 40 offspring contains 16 recessive individuals. Write code that simulates 20,000 families of 40 under the binomial model, reports the simulated mean and standard deviation, and the fraction of families with 16 or more recessive offspring. State in two sentences whether 16 is surprising and what assumption your answer depends on most."
-     },
-     {
-      "chapter": "Common errors",
-      "title": "Base probabilities condition every update",
-      "items": [
-       [
-        "Base probabilities condition every update",
-        "The probability of an outcome given evidence depends on how probable it was before the evidence arrived."
-       ],
-       [
-        "Common errors",
-        "Rare outcomes remain unlikely after moderately strong evidence, while common outcomes need little evidence to become probable."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "The probability of an outcome given evidence depends on how probable it was before the evidence arrived. Rare outcomes remain unlikely after moderately strong evidence, while common outcomes need little evidence to become probable. This conditioning logic, formalized by Bayes' rule, is developed later in this track; here the point is that distributions supply the priors and likelihoods it needs. Ignoring the starting probability is the single most reliable way to be misled by a striking result."
-     },
-     {
-      "chapter": "Common errors",
-      "title": "Error: treating 'expected' as 'required'",
-      "items": [
-       [
-        "Error: treating 'expected' as 'required'",
-        "Expecting exactly 25 recessive offspring among 100 is a category error: 25 is the mean of a distribution whose standard deviation is about 4.3, so counts from the high teens to low thirties are unremarkable."
-       ],
-       [
-        "Common errors",
-        "Textbooks report ratios because means are compact, but experiments produce draws."
-       ],
-       [
-        "When may probabilities be multiplied?",
-        "Only for independent events, where one outcome does not change the other's probability."
-       ]
-      ],
-      "diagramId": "d2",
-      "narration": "Expecting exactly 25 recessive offspring among 100 is a category error: 25 is the mean of a distribution whose standard deviation is about 4.3, so counts from the high teens to low thirties are unremarkable. Textbooks report ratios because means are compact, but experiments produce draws. Judging a result by its distance from the mean without scaling by the predicted spread flags ordinary luck as anomaly and, symmetrically, can wave through genuinely odd results in large samples where the spread is relatively small. Computed binomial probabilities: the mean count is 5 and the standard deviation about 1.9, so counts from 2 to 9 are all ordinary draws."
-     },
-     {
-      "chapter": "Common errors",
-      "title": "Error: multiplying probabilities without independence",
-      "items": [
-       [
-        "Error: multiplying probabilities without independence",
-        "Multiplying probabilities is valid only for independent events, yet biological data are riddled with shared causes: one incubator, one parent pair, one sequencing run, one observer."
-       ],
-       [
-        "Common errors",
-        "Each shared cause correlates outcomes and widens the true distribution beyond the independent calculation."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Multiplying probabilities is valid only for independent events, yet biological data are riddled with shared causes: one incubator, one parent pair, one sequencing run, one observer. Each shared cause correlates outcomes and widens the true distribution beyond the independent calculation. The resulting tail probabilities are far too small, so weak patterns look decisive. Before multiplying, name the physical process generating each observation and ask what it shares with its neighbors; that answer decides whether multiplication is licensed. What does a probability of 0.25 predict? About a quarter of outcomes in a long run under the stated process; it does not schedule any single outcome. When may probabilities be multiplied? Only for independent events, where one outcome does not change the other's probability. Binomial mean and variance? Mean np and variance np(1-p) for n independent trials with success probability p. What is special about Poisson variance? It equals the mean, so counting noise alone gives a standard deviation of the square root of the mean. Why do averages look normal? Averages sum many small independent contributions; the central limit theorem makes their distribution approach normal. What does overdispersion signal? More variation than the count model predicts, pointing to clustering, heterogeneity, or omitted structure. What does rejecting a null distribution reject? The whole package: the headline claim plus assumptions about independence, sampling, and measurement. 95 percent within two standard deviations means what? For a normal curve, about 95 percent of its probability lies within two standard deviations of the mean. Why simulate a distribution? Repeated simulation tabulates outcomes when algebra is awkward, provided the simulated process matches the real one."
-     }
-    ]
-   }
-  },
   "fingerprint": "7fcba901a3a814f392569b93cafd1b8588e75fd0e3fded87e257c385ea37de47"
  },
  {
@@ -13826,7 +7230,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
   "sectionId": "foundations",
   "title": "Reading primary literature: figures, methods & the claim-evidence gap",
   "question": "A paper's abstract claims a breakthrough. How do you check whether its figures actually carry that claim?",
-  "summary": "Primary papers are arguments built from figures, methods, and statistics. Structured reading, figures first, methods against claims, effect sizes over significance, funding and provenance noted, exposes the gap between what was shown and what was claimed.",
   "entry": {
    "invitation": "Read the abstract last. The figures and methods contain the evidence; the abstract contains the advertisement.",
    "whyItMatters": "Biologists learn fields through papers whose conclusions vary in how well evidence supports them. A repeatable reading protocol, applied before believing or citing, protects against spin, selective reporting, and design flaws that peer review missed. It also teaches how to write papers whose claims match their evidence.",
@@ -13851,9 +7254,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "campbell13",
         "locator": "scientific inquiry chapters"
        }
-      ],
-      "claimIds": [
-       "C01"
       ]
      },
      {
@@ -13864,9 +7264,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "whitlock3",
         "locator": "data presentation chapters"
        }
-      ],
-      "claimIds": [
-       "C02"
       ]
      },
      {
@@ -13877,9 +7274,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "nih-rigor",
         "locator": "rigor and reproducibility guidance"
        }
-      ],
-      "claimIds": [
-       "C03"
       ]
      },
      {
@@ -13890,9 +7284,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "motulsky4",
         "locator": "effect size and interval chapters"
        }
-      ],
-      "claimIds": [
-       "C04"
       ]
      }
     ]
@@ -13909,9 +7300,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "nih-rigor",
         "locator": "rigor and reproducibility guidance"
        }
-      ],
-      "claimIds": [
-       "C05"
       ]
      },
      {
@@ -13922,9 +7310,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "motulsky4",
         "locator": "multiple comparisons chapters"
        }
-      ],
-      "claimIds": [
-       "C06"
       ]
      },
      {
@@ -13935,9 +7320,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "arrive2020",
         "locator": "ARRIVE guidelines 2.0"
        }
-      ],
-      "claimIds": [
-       "C07"
       ]
      },
      {
@@ -13948,9 +7330,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "nih-rigor",
         "locator": "rigor and reproducibility guidance"
        }
-      ],
-      "claimIds": [
-       "C08"
       ]
      }
     ]
@@ -13967,9 +7346,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "baker2016",
         "locator": "Nature 533, 452-454"
        }
-      ],
-      "claimIds": [
-       "C09"
       ]
      },
      {
@@ -13980,9 +7356,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "whitlock3",
         "locator": "scientific literature discussions"
        }
-      ],
-      "claimIds": [
-       "C10"
       ]
      },
      {
@@ -13993,9 +7366,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "whitlock3",
         "locator": "experimental design chapters"
        }
-      ],
-      "claimIds": [
-       "C11"
       ]
      }
     ]
@@ -14012,9 +7382,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "nih-rigor",
         "locator": "rigor and reproducibility guidance"
        }
-      ],
-      "claimIds": [
-       "C12"
       ]
      },
      {
@@ -14025,9 +7392,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "motulsky4",
         "locator": "Bayesian interpretation chapters"
        }
-      ],
-      "claimIds": [
-       "C13"
       ]
      },
      {
@@ -14038,9 +7402,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "arrive2020",
         "locator": "reporting guidelines"
        }
-      ],
-      "claimIds": [
-       "C14"
       ]
      }
     ]
@@ -14144,9 +7505,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "campbell13",
       "locator": "scientific inquiry chapters"
      }
-    ],
-    "claimIds": [
-     "C01"
     ]
    },
    {
@@ -14158,9 +7516,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "whitlock3",
       "locator": "data presentation chapters"
      }
-    ],
-    "claimIds": [
-     "C02"
     ]
    },
    {
@@ -14172,9 +7527,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "nih-rigor",
       "locator": "rigor guidance"
      }
-    ],
-    "claimIds": [
-     "C03"
     ]
    },
    {
@@ -14186,9 +7538,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "motulsky4",
       "locator": "effect size chapters"
      }
-    ],
-    "claimIds": [
-     "C04"
     ]
    },
    {
@@ -14200,9 +7549,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "nih-rigor",
       "locator": "rigor guidance"
      }
-    ],
-    "claimIds": [
-     "C05"
     ]
    },
    {
@@ -14214,9 +7560,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "baker2016",
       "locator": "Nature 533"
      }
-    ],
-    "claimIds": [
-     "C06"
     ]
    },
    {
@@ -14228,9 +7571,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "nih-rigor",
       "locator": "rigor guidance"
      }
-    ],
-    "claimIds": [
-     "C07"
     ]
    },
    {
@@ -14242,9 +7582,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "whitlock3",
       "locator": "design chapters"
      }
-    ],
-    "claimIds": [
-     "C08"
     ]
    },
    {
@@ -14256,9 +7593,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "motulsky4",
       "locator": "Bayesian chapters"
      }
-    ],
-    "claimIds": [
-     "C09"
     ]
    }
   ],
@@ -14279,9 +7613,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "motulsky4",
       "locator": "effect size chapters"
      }
-    ],
-    "claimIds": [
-     "C01"
     ]
    },
    {
@@ -14300,9 +7631,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "arrive2020",
       "locator": "ARRIVE 2.0"
      }
-    ],
-    "claimIds": [
-     "C03"
     ]
    },
    {
@@ -14321,9 +7649,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "nih-rigor",
       "locator": "rigor guidance"
      }
-    ],
-    "claimIds": [
-     "C05"
     ]
    },
    {
@@ -14342,9 +7667,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "campbell13",
       "locator": "scientific inquiry chapters"
      }
-    ],
-    "claimIds": [
-     "C07"
     ]
    },
    {
@@ -14363,9 +7685,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "motulsky4",
       "locator": "multiple comparisons chapters"
      }
-    ],
-    "claimIds": [
-     "C09"
     ]
    },
    {
@@ -14384,9 +7703,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "nih-rigor",
       "locator": "rigor guidance"
      }
-    ],
-    "claimIds": [
-     "C11"
     ]
    },
    {
@@ -14405,9 +7721,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "whitlock3",
       "locator": "literature discussions"
      }
-    ],
-    "claimIds": [
-     "C13"
     ]
    }
   ],
@@ -14469,424 +7782,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
     "note": "journal-run survey of 1,576 researchers; attitudes and self-report, not a measured rate"
    }
   ],
-  "lecture": {
-   "short": {
-    "slides": [
-     {
-      "chapter": "The question",
-      "title": "Reading primary literature: figures, methods & the claim-evidence gap",
-      "items": [
-       [
-        "Reading primary literature: figures, methods & the claim-evidence gap",
-        "Read the abstract last."
-       ],
-       [
-        "The question",
-        "The figures and methods contain the evidence; the abstract contains the advertisement."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Read the abstract last. The figures and methods contain the evidence; the abstract contains the advertisement. Biologists learn fields through papers whose conclusions vary in how well evidence supports them. A repeatable reading protocol, applied before believing or citing, protects against spin, selective reporting, and design flaws that peer review missed. It also teaches how to write papers whose claims match their evidence. Read the abstract last. The figures and methods contain the evidence; the abstract contains the advertisement. A primary paper makes claims and presents evidence, usually figures, meant to support them. Structured reading starts with the question and figures: what was compared, what is plotted, what are the units, error bars, and sample sizes, and does the pattern match the claim. Methods then reveal design quality: controls, randomization, blinding, replication unit, and pre-specification. Statistics are checked for effect sizes, intervals, multiplicity, and assumption fit. Funding, conflicts, and data availability bear on trust. The claim-evidence gap, where conclusions outrun figures, is the central object of critical reading, and naming it precisely is more useful than global praise or dismissal."
-     },
-     {
-      "chapter": "Core mechanism",
-      "title": "Anatomy of a figure: axes, units, n, error",
-      "items": [
-       [
-        "Anatomy of a figure: axes, units, n, error",
-        "Every quantitative figure should answer: what is plotted on each axis with units, what does each point represent, how many independent units underlie it, and what do error bars mean."
-       ],
-       [
-        "Core mechanism",
-        "Missing or ambiguous answers are findings, not inconveniences."
-       ],
-       [
-        "Structured reading pass",
-        "Figures first, then methods against claims, then statistics and provenance; the abstract is read last and checked against the evidence."
-       ]
-      ],
-      "diagramId": "d1",
-      "narration": "Every quantitative figure should answer: what is plotted on each axis with units, what does each point represent, how many independent units underlie it, and what do error bars mean. Missing or ambiguous answers are findings, not inconveniences. Log axes, truncated axes, and dual axes change visual impression without changing data. The graphs unit's habits, checking scale, residuals, and transformations, apply directly to published figures. Figures first, then methods against claims, then statistics and provenance; the abstract is read last and checked against the evidence. The diagram runs from Question and figures (axes, units, n, error bars) to Methods (controls, randomization, unit) to Statistics (effect, interval, multiplicity) to Provenance (funding, data, conflicts) to Claim-evidence gap (named precisely)."
-     },
-     {
-      "chapter": "A second mechanism",
-      "title": "The claim-evidence gap has recurring shapes",
-      "items": [
-       [
-        "The claim-evidence gap has recurring shapes",
-        "Conclusions outrun evidence in recognizable ways: causal verbs from observational designs, generality from one cell line or strain, mechanism from correlation, clinical promise from model systems, and subgroup findings presented as primary."
-       ],
-       [
-        "A second mechanism",
-        "Naming the specific gap, with the figure that should have filled it, turns skepticism into analysis."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Conclusions outrun evidence in recognizable ways: causal verbs from observational designs, generality from one cell line or strain, mechanism from correlation, clinical promise from model systems, and subgroup findings presented as primary. Naming the specific gap, with the figure that should have filled it, turns skepticism into analysis. Authors sometimes acknowledge gaps in limitations; check whether the abstract and title honor those acknowledgments."
-     },
-     {
-      "chapter": "The quantitative picture",
-      "title": "Multiplicity hides in papers too",
-      "items": [
-       [
-        "Multiplicity hides in papers too",
-        "Many outcomes, time points, subgroups, and models create multiplicity whether or not corrections appear."
-       ],
-       [
-        "The quantitative picture",
-        "Readers should count comparisons the design afforded, not only those reported, and ask whether primary outcomes were pre-specified in a registry or protocol."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Many outcomes, time points, subgroups, and models create multiplicity whether or not corrections appear. Readers should count comparisons the design afforded, not only those reported, and ask whether primary outcomes were pre-specified in a registry or protocol. Exploratory findings are legitimate hypothesis generators; the error is pricing them as confirmations. The multiplicity unit's arithmetic lets you estimate how many false positives a paper's design would produce by chance."
-     },
-     {
-      "chapter": "Working with quantities",
-      "title": "Peer review is a filter, not a certification",
-      "items": [
-       [
-        "Peer review is a filter, not a certification",
-        "Publication means editors and reviewers found the work plausible and interesting enough to print, under time constraints and without repeating experiments."
-       ],
-       [
-        "Working with quantities",
-        "Errors, including consequential ones, survive routinely and are corrected by subsequent literature."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Publication means editors and reviewers found the work plausible and interesting enough to print, under time constraints and without repeating experiments. Errors, including consequential ones, survive routinely and are corrected by subsequent literature. Reading published work critically is therefore normal scientific practice, not disrespect. The reproducibility unit examines how correction mechanisms, replication, and open practices strengthen this filter over time."
-     },
-     {
-      "chapter": "Evidence and limits",
-      "title": "Error: abstract-only reading",
-      "items": [
-       [
-        "Error: abstract-only reading",
-        "Abstracts compress, select, and sometimes spin; limitations, exact n, and effect sizes often live only in full text."
-       ],
-       [
-        "Evidence and limits",
-        "Citing from abstracts propagates claims their own papers qualify."
-       ],
-       [
-        "Claim strength versus evidence strength",
-        "Calibrated papers keep claim strength at or below evidence strength; the gap between them is the object of critical reading."
-       ]
-      ],
-      "diagramId": "d2",
-      "narration": "Abstracts compress, select, and sometimes spin; limitations, exact n, and effect sizes often live only in full text. Citing from abstracts propagates claims their own papers qualify. The cost of full reading is real, so triage by importance: skim many, read load-bearing papers completely. Any claim you will build on, teach, or fund deserves figure-and-methods reading at minimum. Calibrated papers keep claim strength at or below evidence strength; the gap between them is the object of critical reading. The diagram runs from Strong claim, strong evidence (causal, replicated, pre-specified) to Strong claim, weak evidence (causal verbs, one small study) to Modest claim, strong evidence (under-claiming; rare and safe) to Modest claim, weak evidence (exploratory, honestly priced)."
-     },
-     {
-      "chapter": "Takeaway",
-      "title": "Error: treating limitations sections as boilerplate",
-      "items": [
-       [
-        "Error: treating limitations sections as boilerplate",
-        "Limitations paragraphs often contain the most honest sentences in a paper, naming confounders, narrow populations, and unvalidated assays."
-       ],
-       [
-        "Takeaway",
-        "Reading them against the abstract reveals whether conclusions respect those bounds."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Limitations paragraphs often contain the most honest sentences in a paper, naming confounders, narrow populations, and unvalidated assays. Reading them against the abstract reveals whether conclusions respect those bounds. Conversely, perfunctory limitations that omit obvious design weaknesses signal either oversight or spin. Either way, the section is evidence about the authors' calibration and belongs in your assessment. Authors who name real weaknesses accurately have usually thought harder about the rest as well."
-     },
-     {
-      "chapter": "Takeaway",
-      "title": "Anatomy of a figure before its caption",
-      "items": [
-       [
-        "Anatomy of a figure before its caption",
-        "Read a figure by its construction before its conclusion."
-       ],
-       [
-        "In this unit",
-        "Identify what each axis measures, whether error bars show standard deviation, standard error, or interval, and whether that choice is even stated, because unlabeled bars can make variability look half its real size."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Read a figure by its construction before its conclusion. Identify what each axis measures, whether error bars show standard deviation, standard error, or interval, and whether that choice is even stated, because unlabeled bars can make variability look half its real size. Check the sample size per group and what counted as one observation, since six animals and six hundred cells from two animals support very different generality. Look at whether individual points are shown or hidden behind bars, because bars conceal skew, outliers, and bimodality that points reveal at a glance. Then compare the claim in the title with the comparison actually plotted: a study of one strength measure in young male mice of one strain has shown something about that measure in those mice, and every step beyond that, to aging, to muscle generally, to other sexes and strains and species, is extrapolation the figure does not contain. Multiplicity hides here too, since fourteen measured outcomes with one reported at p equals 0.04 is a selection story until proven otherwise. Funding and provenance belong in the reading as well, not as an accusation but as context for how much independent confirmation the claim needs. A calibrated restatement, naming exactly what was measured in whom and how strongly, is the product of a good critique. Primary papers are arguments built from figures, methods, and statistics. Structured reading, figures first, methods against claims, effect sizes over significance, funding and provenance noted, exposes the gap between what was shown and what was claimed."
-     }
-    ]
-   },
-   "deep": {
-    "slides": [
-     {
-      "chapter": "How it works",
-      "title": "Figures are the evidence; text is commentary",
-      "items": [
-       [
-        "Figures are the evidence; text is commentary",
-        "In experimental papers the figures and tables carry the primary evidence, while text interprets them."
-       ],
-       [
-        "How it works",
-        "Reading figures first, before the authors' interpretation anchors yours, lets you form an independent impression of pattern, magnitude, and uncertainty."
-       ],
-       [
-        "Structured reading pass",
-        "Figures first, then methods against claims, then statistics and provenance; the abstract is read last and checked against the evidence."
-       ]
-      ],
-      "diagramId": "d1",
-      "narration": "Read the abstract last. The figures and methods contain the evidence; the abstract contains the advertisement. Biologists learn fields through papers whose conclusions vary in how well evidence supports them. A repeatable reading protocol, applied before believing or citing, protects against spin, selective reporting, and design flaws that peer review missed. It also teaches how to write papers whose claims match their evidence. A primary paper makes claims and presents evidence, usually figures, meant to support them. Structured reading starts with the question and figures: what was compared, what is plotted, what are the units, error bars, and sample sizes, and does the pattern match the claim. Methods then reveal design quality: controls, randomization, blinding, replication unit, and pre-specification. Statistics are checked for effect sizes, intervals, multiplicity, and assumption fit. Funding, conflicts, and data availability bear on trust. The claim-evidence gap, where conclusions outrun figures, is the central object of critical reading, and naming it precisely is more useful than global praise or dismissal. This protocol takes longer than abstract reading for the first papers and then becomes fast, because the same checks recur: axes, units, n, error bars, controls, effect size, multiplicity, provenance. Applied consistently, it converts a literature from a pile of claims into a graded body of evidence whose strength varies in ways you can articulate. In experimental papers the figures and tables carry the primary evidence, while text interprets them. Reading figures first, before the authors' interpretation anchors yours, lets you form an independent impression of pattern, magnitude, and uncertainty. Campbell-level training rarely teaches this order, yet it is how experienced readers actually work. Discrepancies between your figure reading and the text's are exactly where critical attention belongs. Figures first, then methods against claims, then statistics and provenance; the abstract is read last and checked against the evidence. The diagram runs from Question and figures (axes, units, n, error bars) to Methods (controls, randomization, unit) to Statistics (effect, interval, multiplicity) to Provenance (funding, data, conflicts) to Claim-evidence gap (named precisely)."
-     },
-     {
-      "chapter": "How it works",
-      "title": "Anatomy of a figure: axes, units, n, error",
-      "items": [
-       [
-        "Anatomy of a figure: axes, units, n, error",
-        "Every quantitative figure should answer: what is plotted on each axis with units, what does each point represent, how many independent units underlie it, and what do error bars mean."
-       ],
-       [
-        "How it works",
-        "Missing or ambiguous answers are findings, not inconveniences."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Every quantitative figure should answer: what is plotted on each axis with units, what does each point represent, how many independent units underlie it, and what do error bars mean. Missing or ambiguous answers are findings, not inconveniences. Log axes, truncated axes, and dual axes change visual impression without changing data. The graphs unit's habits, checking scale, residuals, and transformations, apply directly to published figures."
-     },
-     {
-      "chapter": "How it works",
-      "title": "Methods decide what figures can mean",
-      "items": [
-       [
-        "Methods decide what figures can mean",
-        "Controls, randomization, blinding, replication unit, and exclusion rules determine whether a figure pattern supports a causal claim, an association, or very little."
-       ],
-       [
-        "How it works",
-        "Methods sections therefore deserve reading proportional to claim strength, not skimming."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Controls, randomization, blinding, replication unit, and exclusion rules determine whether a figure pattern supports a causal claim, an association, or very little. Methods sections therefore deserve reading proportional to claim strength, not skimming. Vague methods, missing unit counts, or unreported exclusions cap the evidential value regardless of figure beauty. The design and replication units supply the checklist; this unit applies it under time pressure."
-     },
-     {
-      "chapter": "How it works",
-      "title": "Effect sizes and intervals over significance stars",
-      "items": [
-       [
-        "Effect sizes and intervals over significance stars",
-        "Stars compress evidence into thresholds and hide magnitude."
-       ],
-       [
-        "How it works",
-        "A figure showing a tiny effect with three stars and one showing a large effect with one star support opposite practical conclusions from their star counts."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Stars compress evidence into thresholds and hide magnitude. A figure showing a tiny effect with three stars and one showing a large effect with one star support opposite practical conclusions from their star counts. Extract the effect estimate and interval from text, tables, or the figure itself, and judge importance against mechanism and context. Papers reporting only p-values force readers to guess the quantity that matters most."
-     },
-     {
-      "chapter": "The quantitative picture",
-      "title": "The claim-evidence gap has recurring shapes",
-      "items": [
-       [
-        "The claim-evidence gap has recurring shapes",
-        "Conclusions outrun evidence in recognizable ways: causal verbs from observational designs, generality from one cell line or strain, mechanism from correlation, clinical promise from model systems, and subgroup findings presented as primary."
-       ],
-       [
-        "The quantitative picture",
-        "Naming the specific gap, with the figure that should have filled it, turns skepticism into analysis."
-       ],
-       [
-        "Why read figures before the abstract?",
-        "Figures carry evidence; reading them first prevents the authors' interpretation from anchoring yours."
-       ]
-      ],
-      "diagramId": "d1",
-      "narration": "Conclusions outrun evidence in recognizable ways: causal verbs from observational designs, generality from one cell line or strain, mechanism from correlation, clinical promise from model systems, and subgroup findings presented as primary. Naming the specific gap, with the figure that should have filled it, turns skepticism into analysis. Authors sometimes acknowledge gaps in limitations; check whether the abstract and title honor those acknowledgments. Figures first, then methods against claims, then statistics and provenance; the abstract is read last and checked against the evidence. The diagram runs from Question and figures (axes, units, n, error bars) to Methods (controls, randomization, unit) to Statistics (effect, interval, multiplicity) to Provenance (funding, data, conflicts) to Claim-evidence gap (named precisely)."
-     },
-     {
-      "chapter": "The quantitative picture",
-      "title": "Multiplicity hides in papers too",
-      "items": [
-       [
-        "Multiplicity hides in papers too",
-        "Many outcomes, time points, subgroups, and models create multiplicity whether or not corrections appear."
-       ],
-       [
-        "The quantitative picture",
-        "Readers should count comparisons the design afforded, not only those reported, and ask whether primary outcomes were pre-specified in a registry or protocol."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Many outcomes, time points, subgroups, and models create multiplicity whether or not corrections appear. Readers should count comparisons the design afforded, not only those reported, and ask whether primary outcomes were pre-specified in a registry or protocol. Exploratory findings are legitimate hypothesis generators; the error is pricing them as confirmations. The multiplicity unit's arithmetic lets you estimate how many false positives a paper's design would produce by chance."
-     },
-     {
-      "chapter": "The quantitative picture",
-      "title": "Replication structure must be reconstructable",
-      "items": [
-       [
-        "Replication structure must be reconstructable",
-        "From methods and legends, reconstruct the experimental unit and true n, applying the replication unit's analysis."
-       ],
-       [
-        "The quantitative picture",
-        "Points representing subsamples, pooled material, or technical repeats change what error bars and p-values mean."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "From methods and legends, reconstruct the experimental unit and true n, applying the replication unit's analysis. Points representing subsamples, pooled material, or technical repeats change what error bars and p-values mean. Reporting checklists such as ARRIVE exist because this reconstruction was often impossible. If you cannot determine n, downgrade confidence and say why; that is a substantive critique, not pedantry."
-     },
-     {
-      "chapter": "The quantitative picture",
-      "title": "Provenance: funding, conflicts, and data access",
-      "items": [
-       [
-        "Provenance: funding, conflicts, and data access",
-        "Who funded the work, what interests authors hold, and whether data and code are available bear on how much independent checking is possible."
-       ],
-       [
-        "The quantitative picture",
-        "Industry funding does not invalidate results, and public funding does not guarantee them; provenance adjusts scrutiny and is attributed in prose when it could bias claims."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Who funded the work, what interests authors hold, and whether data and code are available bear on how much independent checking is possible. Industry funding does not invalidate results, and public funding does not guarantee them; provenance adjusts scrutiny and is attributed in prose when it could bias claims. Data availability enables reanalysis, the strongest form of reading. NCBI Bookshelf and PubMed Central provide access routes for much primary literature and its supplements."
-     },
-     {
-      "chapter": "Evidence and limits",
-      "title": "Peer review is a filter, not a certification",
-      "items": [
-       [
-        "Peer review is a filter, not a certification",
-        "Publication means editors and reviewers found the work plausible and interesting enough to print, under time constraints and without repeating experiments."
-       ],
-       [
-        "Evidence and limits",
-        "Errors, including consequential ones, survive routinely and are corrected by subsequent literature."
-       ],
-       [
-        "Claim strength versus evidence strength",
-        "Calibrated papers keep claim strength at or below evidence strength; the gap between them is the object of critical reading."
-       ]
-      ],
-      "diagramId": "d2",
-      "narration": "Publication means editors and reviewers found the work plausible and interesting enough to print, under time constraints and without repeating experiments. Errors, including consequential ones, survive routinely and are corrected by subsequent literature. Reading published work critically is therefore normal scientific practice, not disrespect. The reproducibility unit examines how correction mechanisms, replication, and open practices strengthen this filter over time. Calibrated papers keep claim strength at or below evidence strength; the gap between them is the object of critical reading. The diagram runs from Strong claim, strong evidence (causal, replicated, pre-specified) to Strong claim, weak evidence (causal verbs, one small study) to Modest claim, strong evidence (under-claiming; rare and safe) to Modest claim, weak evidence (exploratory, honestly priced)."
-     },
-     {
-      "chapter": "Evidence and limits",
-      "title": "Citations can be checked, and sometimes fail",
-      "items": [
-       [
-        "Citations can be checked, and sometimes fail",
-        "Claims attributed to references occasionally misrepresent them: cited work may be preliminary, contradictory, or about a different system."
-       ],
-       [
-        "Evidence and limits",
-        "Spot-checking load-bearing citations, especially for surprising claims, is high-yield reading."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Claims attributed to references occasionally misrepresent them: cited work may be preliminary, contradictory, or about a different system. Spot-checking load-bearing citations, especially for surprising claims, is high-yield reading. Citation counts measure attention, not correctness, and highly cited papers include famous errors. Trust should track evidence quality and replication, not citation volume or journal prestige alone. Checking two or three such references per paper calibrates how carefully the rest was assembled."
-     },
-     {
-      "chapter": "Evidence and limits",
-      "title": "Reading against the grain: rival explanations",
-      "items": [
-       [
-        "Reading against the grain: rival explanations",
-        "For each main figure, generate at least one rival explanation the design did not eliminate: confounding, batch effects, selection, measurement artifact, regression to the mean."
-       ],
-       [
-        "Evidence and limits",
-        "If rivals are plausible and unaddressed, the claim is underdetermined however clean the statistics."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "For each main figure, generate at least one rival explanation the design did not eliminate: confounding, batch effects, selection, measurement artifact, regression to the mean. If rivals are plausible and unaddressed, the claim is underdetermined however clean the statistics. This habit mirrors the design unit's hypothesis discipline from the reader's side. Strong papers anticipate rivals in design or discussion; their absence is informative."
-     },
-     {
-      "chapter": "Worked reasoning",
-      "title": "Anatomy of a figure before its caption",
-      "items": [
-       [
-        "Anatomy of a figure before its caption",
-        "Read a figure by its construction before its conclusion."
-       ],
-       [
-        "In this unit",
-        "Identify what each axis measures, whether error bars show standard deviation, standard error, or interval, and whether that choice is even stated, because unlabeled bars can make variability look half its real size."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Read a figure by its construction before its conclusion. Identify what each axis measures, whether error bars show standard deviation, standard error, or interval, and whether that choice is even stated, because unlabeled bars can make variability look half its real size. Check the sample size per group and what counted as one observation, since six animals and six hundred cells from two animals support very different generality. Look at whether individual points are shown or hidden behind bars, because bars conceal skew, outliers, and bimodality that points reveal at a glance. Then compare the claim in the title with the comparison actually plotted: a study of one strength measure in young male mice of one strain has shown something about that measure in those mice, and every step beyond that, to aging, to muscle generally, to other sexes and strains and species, is extrapolation the figure does not contain. Multiplicity hides here too, since fourteen measured outcomes with one reported at p equals 0.04 is a selection story until proven otherwise. Funding and provenance belong in the reading as well, not as an accusation but as context for how much independent confirmation the claim needs. A calibrated restatement, naming exactly what was measured in whom and how strongly, is the product of a good critique."
-     },
-     {
-      "chapter": "Worked reasoning",
-      "title": "What would change your mind",
-      "items": [
-       [
-        "What would change your mind",
-        "A critique that only lists flaws is half finished; the other half states what evidence would support the claim."
-       ],
-       [
-        "In this unit",
-        "For a title asserting reversal of aging in muscle, that would include pre-specified primary outcomes, randomized and blinded assessment, both sexes and more than one strain, aged animals rather than young ones, effect sizes large enough to matter functionally, and replication by an independent group with data available for inspection."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "A critique that only lists flaws is half finished; the other half states what evidence would support the claim. For a title asserting reversal of aging in muscle, that would include pre-specified primary outcomes, randomized and blinded assessment, both sexes and more than one strain, aged animals rather than young ones, effect sizes large enough to matter functionally, and replication by an independent group with data available for inspection. Notice how each requirement answers a specific weakness, which is what makes the list a research program rather than a complaint. The same structure applies to your own reading of any paper: separate what was shown, what was suggested, and what was merely asserted, and assign each sentence of the discussion to one of those bins. Abstracts deserve particular suspicion because they compress away the qualifiers, and reading the abstract last, after methods and figures, prevents the authors' framing from anchoring your judgment. Citation counts and journal prestige are weak substitutes for this work, since they measure attention rather than correctness. Over time the skill compounds: papers become faster to read because the failure modes repeat, and the questions about units, multiplicity, blinding, and generality transfer to every field that publishes bar charts. Synthetic paper summary: Title claims 'Compound X reverses aging in muscle.' Figure 1: bar chart, treated versus control, n = 6 mice per group, error bars unlabeled, p = 0.04, effect about 8 percent on one strength measure. Methods: no randomization or blinding stated; 14 outcomes measured, one reported; mice all young males of one strain; funding by the compound's manufacturer, disclosed; no data availability statement. Write a structured critique: figure anatomy, methods against claim, statistics and multiplicity, provenance, and a calibrated restatement of what was actually shown. Name the additional evidence that would support the title claim."
-     },
-     {
-      "chapter": "Common errors",
-      "title": "Error: abstract-only reading",
-      "items": [
-       [
-        "Error: abstract-only reading",
-        "Abstracts compress, select, and sometimes spin; limitations, exact n, and effect sizes often live only in full text."
-       ],
-       [
-        "Common errors",
-        "Citing from abstracts propagates claims their own papers qualify."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Abstracts compress, select, and sometimes spin; limitations, exact n, and effect sizes often live only in full text. Citing from abstracts propagates claims their own papers qualify. The cost of full reading is real, so triage by importance: skim many, read load-bearing papers completely. Any claim you will build on, teach, or fund deserves figure-and-methods reading at minimum."
-     },
-     {
-      "chapter": "Common errors",
-      "title": "Error: prestige and novelty as evidence",
-      "items": [
-       [
-        "Error: prestige and novelty as evidence",
-        "Journal brand, author fame, and surprisingness are weak evidence about correctness, and surprising claims have lower prior probability by the Bayesian unit's logic."
-       ],
-       [
-        "Common errors",
-        "Extraordinary claims require proportionally strong design and replication."
-       ],
-       [
-        "Four questions for every figure?",
-        "Axes and units, what points represent, independent n, and what error bars mean."
-       ]
-      ],
-      "diagramId": "d2",
-      "narration": "Journal brand, author fame, and surprisingness are weak evidence about correctness, and surprising claims have lower prior probability by the Bayesian unit's logic. Extraordinary claims require proportionally strong design and replication. Prestige venues also select for novelty, which correlates with the winner's-curse inflation described earlier. Evaluate the figures; let venue affect only how quickly you read, not how much you believe. Calibrated papers keep claim strength at or below evidence strength; the gap between them is the object of critical reading. The diagram runs from Strong claim, strong evidence (causal, replicated, pre-specified) to Strong claim, weak evidence (causal verbs, one small study) to Modest claim, strong evidence (under-claiming; rare and safe) to Modest claim, weak evidence (exploratory, honestly priced)."
-     },
-     {
-      "chapter": "Common errors",
-      "title": "Error: treating limitations sections as boilerplate",
-      "items": [
-       [
-        "Error: treating limitations sections as boilerplate",
-        "Limitations paragraphs often contain the most honest sentences in a paper, naming confounders, narrow populations, and unvalidated assays."
-       ],
-       [
-        "Common errors",
-        "Reading them against the abstract reveals whether conclusions respect those bounds."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Limitations paragraphs often contain the most honest sentences in a paper, naming confounders, narrow populations, and unvalidated assays. Reading them against the abstract reveals whether conclusions respect those bounds. Conversely, perfunctory limitations that omit obvious design weaknesses signal either oversight or spin. Either way, the section is evidence about the authors' calibration and belongs in your assessment. Authors who name real weaknesses accurately have usually thought harder about the rest as well. Why read figures before the abstract? Figures carry evidence; reading them first prevents the authors' interpretation from anchoring yours. Four questions for every figure? Axes and units, what points represent, independent n, and what error bars mean. What caps a figure's evidential value? Design quality in methods: controls, randomization, blinding, replication unit, exclusions. Why distrust significance stars alone? They hide effect magnitude; tiny effects can earn many stars in large samples. Name common claim-evidence gaps. Causal verbs from observation, generality from one system, mechanism from correlation, subgroup as primary. What does peer review certify? Plausibility and interest sufficient to publish, not correctness; errors survive and are corrected later. Why check funding and data access? Provenance adjusts scrutiny; available data and code enable reanalysis, the strongest reading. Rival-explanation habit? For each figure, name an uneliminated alternative: confounding, batch, selection, artifact, regression to mean. Surprising claims deserve what? Proportionally stronger design and replication, because their prior probability is lower."
-     }
-    ]
-   }
-  },
   "fingerprint": "a6852ee5ac79332eed85e4aefd2f0cb13ebf45f1e1a22212080b77b6a6bc5193"
  },
  {
@@ -14894,7 +7789,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
   "sectionId": "foundations",
   "title": "Regression, correlation & confounding: adjustment, colliders & causal diagrams",
   "question": "Two variables move together. When does adjusting for a third variable clarify the relationship, and when does it corrupt it?",
-  "summary": "Regression estimates how an outcome changes with a predictor, but causal interpretation depends on what else is in the model. Confounders must be adjusted for, mediators usually must not, and colliders must never be conditioned on; causal diagrams make these choices explicit before fitting.",
   "entry": {
    "invitation": "Ice cream sales and drowning deaths rise together every summer. Neither causes the other, and the reason has a name.",
    "whyItMatters": "Observational biology runs on regression: gene expression against phenotype, exposure against disease, temperature against phenology. The same software command can estimate a causal effect, a biased association, or nonsense, depending on variable choice. Causal diagrams turn that choice from folklore into reasoning that can be checked.",
@@ -14919,9 +7813,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "whitlock3",
         "locator": "correlation chapters"
        }
-      ],
-      "claimIds": [
-       "C01"
       ]
      },
      {
@@ -14932,9 +7823,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "openstax-stats2e",
         "locator": "Ch. 12, Linear Regression and Correlation"
        }
-      ],
-      "claimIds": [
-       "C02"
       ]
      },
      {
@@ -14945,9 +7833,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "whitlock3",
         "locator": "regression and confounding discussions"
        }
-      ],
-      "claimIds": [
-       "C03"
       ]
      },
      {
@@ -14958,9 +7843,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "motulsky4",
         "locator": "regression chapters"
        }
-      ],
-      "claimIds": [
-       "C04"
       ]
      }
     ]
@@ -14977,9 +7859,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "whitlock3",
         "locator": "causal reasoning discussions"
        }
-      ],
-      "claimIds": [
-       "C05"
       ]
      },
      {
@@ -14990,9 +7869,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "whitlock3",
         "locator": "causal reasoning discussions"
        }
-      ],
-      "claimIds": [
-       "C06"
       ]
      },
      {
@@ -15003,9 +7879,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "whitlock3",
         "locator": "causal diagram discussions"
        }
-      ],
-      "claimIds": [
-       "C07"
       ]
      },
      {
@@ -15016,9 +7889,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "motulsky4",
         "locator": "regression and confounding chapters"
        }
-      ],
-      "claimIds": [
-       "C08"
       ]
      }
     ]
@@ -15035,9 +7905,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "whitlock3",
         "locator": "model selection discussions"
        }
-      ],
-      "claimIds": [
-       "C09"
       ]
      },
      {
@@ -15048,9 +7915,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "whitlock3",
         "locator": "regression discussions"
        }
-      ],
-      "claimIds": [
-       "C10"
       ]
      },
      {
@@ -15061,9 +7925,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "openstax-stats2e",
         "locator": "Ch. 12, Linear Regression and Correlation"
        }
-      ],
-      "claimIds": [
-       "C11"
       ]
      }
     ]
@@ -15080,9 +7941,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "whitlock3",
         "locator": "causal reasoning discussions"
        }
-      ],
-      "claimIds": [
-       "C12"
       ]
      },
      {
@@ -15093,9 +7951,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "motulsky4",
         "locator": "regression interpretation chapters"
        }
-      ],
-      "claimIds": [
-       "C13"
       ]
      },
      {
@@ -15106,9 +7961,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "whitlock3",
         "locator": "correlation chapters"
        }
-      ],
-      "claimIds": [
-       "C14"
       ]
      }
     ]
@@ -15223,9 +8075,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "whitlock3",
       "locator": "correlation chapters"
      }
-    ],
-    "claimIds": [
-     "C01"
     ]
    },
    {
@@ -15237,9 +8086,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "whitlock3",
       "locator": "confounding discussions"
      }
-    ],
-    "claimIds": [
-     "C02"
     ]
    },
    {
@@ -15251,9 +8097,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "whitlock3",
       "locator": "causal reasoning discussions"
      }
-    ],
-    "claimIds": [
-     "C03"
     ]
    },
    {
@@ -15265,9 +8108,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "whitlock3",
       "locator": "causal reasoning discussions"
      }
-    ],
-    "claimIds": [
-     "C04"
     ]
    },
    {
@@ -15279,9 +8119,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "whitlock3",
       "locator": "causal diagram discussions"
      }
-    ],
-    "claimIds": [
-     "C05"
     ]
    },
    {
@@ -15293,9 +8130,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "motulsky4",
       "locator": "confounding chapters"
      }
-    ],
-    "claimIds": [
-     "C06"
     ]
    },
    {
@@ -15307,9 +8141,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "whitlock3",
       "locator": "regression discussions"
      }
-    ],
-    "claimIds": [
-     "C07"
     ]
    },
    {
@@ -15321,9 +8152,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "openstax-stats2e",
       "locator": "Ch. 12"
      }
-    ],
-    "claimIds": [
-     "C08"
     ]
    },
    {
@@ -15335,9 +8163,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "whitlock3",
       "locator": "causal reasoning discussions"
      }
-    ],
-    "claimIds": [
-     "C09"
     ]
    }
   ],
@@ -15358,9 +8183,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "whitlock3",
       "locator": "confounding discussions"
      }
-    ],
-    "claimIds": [
-     "C01"
     ]
    },
    {
@@ -15379,9 +8201,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "whitlock3",
       "locator": "causal reasoning discussions"
      }
-    ],
-    "claimIds": [
-     "C03"
     ]
    },
    {
@@ -15400,9 +8219,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "whitlock3",
       "locator": "causal reasoning discussions"
      }
-    ],
-    "claimIds": [
-     "C05"
     ]
    },
    {
@@ -15421,9 +8237,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "motulsky4",
       "locator": "confounding chapters"
      }
-    ],
-    "claimIds": [
-     "C07"
     ]
    },
    {
@@ -15442,9 +8255,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "whitlock3",
       "locator": "causal diagram discussions"
      }
-    ],
-    "claimIds": [
-     "C09"
     ]
    },
    {
@@ -15463,9 +8273,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "whitlock3",
       "locator": "regression discussions"
      }
-    ],
-    "claimIds": [
-     "C11"
     ]
    },
    {
@@ -15484,9 +8291,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "openstax-stats2e",
       "locator": "Ch. 12"
      }
-    ],
-    "claimIds": [
-     "C13"
     ]
    }
   ],
@@ -15529,424 +8333,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
     "note": "interpretation-first cross-check; author founded GraphPad Software, so workflow advice is attributed"
    }
   ],
-  "lecture": {
-   "short": {
-    "slides": [
-     {
-      "chapter": "The question",
-      "title": "Regression, correlation & confounding: adjustment, colliders & causal diagrams",
-      "items": [
-       [
-        "Regression, correlation & confounding: adjustment, colliders & causal diagrams",
-        "Ice cream sales and drowning deaths rise together every summer."
-       ],
-       [
-        "The question",
-        "Neither causes the other, and the reason has a name."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Ice cream sales and drowning deaths rise together every summer. Neither causes the other, and the reason has a name. Observational biology runs on regression: gene expression against phenotype, exposure against disease, temperature against phenology. The same software command can estimate a causal effect, a biased association, or nonsense, depending on variable choice. Causal diagrams turn that choice from folklore into reasoning that can be checked. Ice cream sales and drowning deaths rise together every summer. Neither causes the other, and the reason has a name. Correlation measures how strongly two variables move together; regression models an outcome as a function of predictors and estimates slopes with uncertainty. Neither, by itself, establishes causation, because a third variable may drive both. Such a confounder creates a spurious association that adjustment, including the confounder in the model, can remove. But adjustment is not automatically virtuous. Adjusting for a mediator, a variable on the causal path, removes part of the real effect. Adjusting for a collider, a common effect of two variables, creates spurious association where none existed. A causal diagram, drawn from subject-matter knowledge before analysis, shows which variables to adjust for and which to leave alone."
-     },
-     {
-      "chapter": "Core mechanism",
-      "title": "Regression estimates conditional means and slopes",
-      "items": [
-       [
-        "Regression estimates conditional means and slopes",
-        "Linear regression models the mean outcome at each predictor value as a line; the slope estimates the average outcome change per unit predictor change, with a standard error and interval."
-       ],
-       [
-        "Core mechanism",
-        "Residuals, the gaps between data and line, should show no pattern if the model form fits."
-       ],
-       [
-        "Confounder, mediator, collider",
-        "Three roles for a third variable Z: adjust for a confounder, do not adjust away a mediator when estimating total effect, never condition on a collider."
-       ]
-      ],
-      "diagramId": "d1",
-      "narration": "Linear regression models the mean outcome at each predictor value as a line; the slope estimates the average outcome change per unit predictor change, with a standard error and interval. Residuals, the gaps between data and line, should show no pattern if the model form fits. Extrapolation beyond observed predictor values assumes the line continues where no data check it, an assumption biology frequently violates through saturation and thresholds. The fitted line is a summary within the data range first. Three roles for a third variable Z: adjust for a confounder, do not adjust away a mediator when estimating total effect, never condition on a collider. The diagram runs from Confounder Z (causes X and Y: adjust) to Mediator Z (X causes Z causes Y: leave for total effect) to Collider Z (X and Y cause Z: never condition)."
-     },
-     {
-      "chapter": "A second mechanism",
-      "title": "Mediators lie on the causal path: do not adjust them away",
-      "items": [
-       [
-        "Mediators lie on the causal path: do not adjust them away",
-        "A mediator transmits part of the effect: treatment changes mediator, mediator changes outcome."
-       ],
-       [
-        "A second mechanism",
-        "Adjusting for it blocks that path and estimates only the direct effect bypassing the mediator, which may be near zero even when the total effect is large."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "A mediator transmits part of the effect: treatment changes mediator, mediator changes outcome. Adjusting for it blocks that path and estimates only the direct effect bypassing the mediator, which may be near zero even when the total effect is large. Whether that is desired depends on the question; reporting the mediator-adjusted estimate as the effect is an error. Mediation analysis makes the decomposition explicit instead of hiding it in a covariate list."
-     },
-     {
-      "chapter": "The quantitative picture",
-      "title": "Colliders create association when conditioned on",
-      "items": [
-       [
-        "Colliders create association when conditioned on",
-        "A collider is a common effect of two variables; conditioning on it, by adjustment, selection, or stratification, induces association between its causes."
-       ],
-       [
-        "The quantitative picture",
-        "Studying only hospitalized patients, only published results, or only surviving organisms conditions on colliders and can reverse associations."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "A collider is a common effect of two variables; conditioning on it, by adjustment, selection, or stratification, induces association between its causes. Studying only hospitalized patients, only published results, or only surviving organisms conditions on colliders and can reverse associations. Berkson's paradox in hospital samples is the classic case. The rule is sharp: never condition on a collider or its descendants when estimating effects between its causes."
-     },
-     {
-      "chapter": "Working with quantities",
-      "title": "Model choice is part of the result",
-      "items": [
-       [
-        "Model choice is part of the result",
-        "Functional form, transformations, interactions, and covariate sets all change estimates, sometimes decisively."
-       ],
-       [
-        "Working with quantities",
-        "Trying many specifications and reporting the one with a pleasing p-value is multiplicity in regression clothing."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Functional form, transformations, interactions, and covariate sets all change estimates, sometimes decisively. Trying many specifications and reporting the one with a pleasing p-value is multiplicity in regression clothing. Pre-specifying the model from the causal diagram and reporting sensitivity to reasonable alternatives keeps the analysis honest. Residual diagnostics check fit; they cannot check whether the right variables were included, which is a design and knowledge question."
-     },
-     {
-      "chapter": "Evidence and limits",
-      "title": "Error: adjusting for everything measured",
-      "items": [
-       [
-        "Error: adjusting for everything measured",
-        "Throwing all available covariates into a model adjusts for mediators and colliders along with confounders, biasing estimates in unpredictable directions."
-       ],
-       [
-        "Evidence and limits",
-        "More covariates is not more rigor."
-       ],
-       [
-        "Confounding can reverse a slope",
-        "Synthetic pattern: within each group the slope is positive, but pooling groups with different baselines produces a negative overall trend, Simpson's paradox."
-       ]
-      ],
-      "diagramId": "d2",
-      "narration": "Throwing all available covariates into a model adjusts for mediators and colliders along with confounders, biasing estimates in unpredictable directions. More covariates is not more rigor. The adjustment set should be derived from the causal diagram: enough to block confounding, nothing that blocks causal paths or opens collider paths. A short, justified covariate list beats a long, indiscriminate one every time. Synthetic pattern: within each group the slope is positive, but pooling groups with different baselines produces a negative overall trend, Simpson's paradox."
-     },
-     {
-      "chapter": "Takeaway",
-      "title": "Error: correlation strength as importance",
-      "items": [
-       [
-        "Error: correlation strength as importance",
-        "A correlation of 0.9 between two noisy proxies may matter less than a correlation of 0.2 for a decisive outcome, and correlation magnitude depends on the range sampled."
-       ],
-       [
-        "Takeaway",
-        "Restricting range shrinks correlations without changing underlying relationships."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "A correlation of 0.9 between two noisy proxies may matter less than a correlation of 0.2 for a decisive outcome, and correlation magnitude depends on the range sampled. Restricting range shrinks correlations without changing underlying relationships. Importance lives in effect size on the outcome scale, mechanism, and decision context. Ranking variables by correlation or p-value alone is a category error this track has now met in several costumes."
-     },
-     {
-      "chapter": "Takeaway",
-      "title": "Adjustment is a causal claim, not a courtesy",
-      "items": [
-       [
-        "Adjustment is a causal claim, not a courtesy",
-        "Adding a variable to a regression is not a neutral act of thoroughness; it asserts a causal structure."
-       ],
-       [
-        "In this unit",
-        "When a third variable is a common cause of predictor and outcome, adjusting for it removes spurious association and recovers something closer to the causal effect."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Adding a variable to a regression is not a neutral act of thoroughness; it asserts a causal structure. When a third variable is a common cause of predictor and outcome, adjusting for it removes spurious association and recovers something closer to the causal effect. In the synthetic example where the true effect is 0.5 and the confounder drives both variables, the unadjusted slope comes out near 1.45, inflated by the back-door path, while adjusting returns a slope near the true value. But the same mechanical adjustment harms in other structures. If the third variable is a mediator on the causal path, adjusting for it blocks part of the very effect you want to measure and biases the estimate toward zero. If it is a collider, a common effect of predictor and outcome, conditioning on it creates association where none existed, the mechanism behind many paradoxical findings in selected samples. The data alone cannot tell you which structure holds, because the same correlations arise from different diagrams; subject-matter knowledge must supply the arrows before the model is fit. Drawing the diagram explicitly, with arrows among treatment, outcome, and every candidate covariate, forces those assumptions into the open where they can be argued with. More covariates is not more rigor. The right covariates, chosen by structure, are rigor; the rest is decoration that can actively mislead. Regression estimates how an outcome changes with a predictor, but causal interpretation depends on what else is in the model. Confounders must be adjusted for, mediators usually must not, and colliders must never be conditioned on; causal diagrams make these choices explicit before fitting."
-     }
-    ]
-   },
-   "deep": {
-    "slides": [
-     {
-      "chapter": "How it works",
-      "title": "Correlation summarizes co-movement, nothing more",
-      "items": [
-       [
-        "Correlation summarizes co-movement, nothing more",
-        "The correlation coefficient measures linear association on a scale from minus one to one, symmetric in the two variables and silent about mechanism."
-       ],
-       [
-        "How it works",
-        "It is sensitive to outliers, range restriction, and nonlinearity: a strong curved relationship can correlate near zero, and a single extreme point can manufacture a large coefficient."
-       ],
-       [
-        "Confounder, mediator, collider",
-        "Three roles for a third variable Z: adjust for a confounder, do not adjust away a mediator when estimating total effect, never condition on a collider."
-       ]
-      ],
-      "diagramId": "d1",
-      "narration": "Ice cream sales and drowning deaths rise together every summer. Neither causes the other, and the reason has a name. Observational biology runs on regression: gene expression against phenotype, exposure against disease, temperature against phenology. The same software command can estimate a causal effect, a biased association, or nonsense, depending on variable choice. Causal diagrams turn that choice from folklore into reasoning that can be checked. Correlation measures how strongly two variables move together; regression models an outcome as a function of predictors and estimates slopes with uncertainty. Neither, by itself, establishes causation, because a third variable may drive both. Such a confounder creates a spurious association that adjustment, including the confounder in the model, can remove. But adjustment is not automatically virtuous. Adjusting for a mediator, a variable on the causal path, removes part of the real effect. Adjusting for a collider, a common effect of two variables, creates spurious association where none existed. A causal diagram, drawn from subject-matter knowledge before analysis, shows which variables to adjust for and which to leave alone. The practical sequence is therefore: draw the assumed causal structure, choose the adjustment set from the diagram, fit the model, and check residuals and sensitivity. Reversing that order, fitting first and rationalizing covariates afterward, is how mediators and colliders slip into models and quietly convert careful measurement into biased estimates with impressive precision. The correlation coefficient measures linear association on a scale from minus one to one, symmetric in the two variables and silent about mechanism. It is sensitive to outliers, range restriction, and nonlinearity: a strong curved relationship can correlate near zero, and a single extreme point can manufacture a large coefficient. Whitlock and Schluter treat correlation as description, useful for prediction and exploration, whose causal reading requires design and argument supplied from outside the coefficient. Three roles for a third variable Z: adjust for a confounder, do not adjust away a mediator when estimating total effect, never condition on a collider. The diagram runs from Confounder Z (causes X and Y: adjust) to Mediator Z (X causes Z causes Y: leave for total effect) to Collider Z (X and Y cause Z: never condition)."
-     },
-     {
-      "chapter": "How it works",
-      "title": "Regression estimates conditional means and slopes",
-      "items": [
-       [
-        "Regression estimates conditional means and slopes",
-        "Linear regression models the mean outcome at each predictor value as a line; the slope estimates the average outcome change per unit predictor change, with a standard error and interval."
-       ],
-       [
-        "How it works",
-        "Residuals, the gaps between data and line, should show no pattern if the model form fits."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Linear regression models the mean outcome at each predictor value as a line; the slope estimates the average outcome change per unit predictor change, with a standard error and interval. Residuals, the gaps between data and line, should show no pattern if the model form fits. Extrapolation beyond observed predictor values assumes the line continues where no data check it, an assumption biology frequently violates through saturation and thresholds. The fitted line is a summary within the data range first."
-     },
-     {
-      "chapter": "How it works",
-      "title": "Confounding: a common cause creates association",
-      "items": [
-       [
-        "Confounding: a common cause creates association",
-        "A confounder influences both predictor and outcome, generating association between them even with no causal effect."
-       ],
-       [
-        "How it works",
-        "Summer heat drives both ice cream sales and swimming exposure, hence drownings."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "A confounder influences both predictor and outcome, generating association between them even with no causal effect. Summer heat drives both ice cream sales and swimming exposure, hence drownings. In biology, age, batch, ancestry, and environment confound constantly. Randomization breaks confounding by design; observational studies must identify confounders from subject-matter knowledge and adjust for them by modeling, matching, or stratification. Unmeasured confounding remains the standing weakness of observational causal claims."
-     },
-     {
-      "chapter": "How it works",
-      "title": "Adjustment works by comparing within confounder levels",
-      "items": [
-       [
-        "Adjustment works by comparing within confounder levels",
-        "Including a confounder in a regression compares predictor and outcome among observations with similar confounder values, then pools those within-level comparisons."
-       ],
-       [
-        "How it works",
-        "When the confounder is measured well and modeled adequately, the adjusted slope estimates the predictor's effect with that back-door path blocked."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Including a confounder in a regression compares predictor and outcome among observations with similar confounder values, then pools those within-level comparisons. When the confounder is measured well and modeled adequately, the adjusted slope estimates the predictor's effect with that back-door path blocked. Measurement error in the confounder leaves residual confounding, so adjustment quality is bounded by measurement quality. Adjustment is therefore a measurement claim as much as a statistical one."
-     },
-     {
-      "chapter": "The quantitative picture",
-      "title": "Mediators lie on the causal path: do not adjust them away",
-      "items": [
-       [
-        "Mediators lie on the causal path: do not adjust them away",
-        "A mediator transmits part of the effect: treatment changes mediator, mediator changes outcome."
-       ],
-       [
-        "The quantitative picture",
-        "Adjusting for it blocks that path and estimates only the direct effect bypassing the mediator, which may be near zero even when the total effect is large."
-       ],
-       [
-        "What does correlation measure?",
-        "Strength and direction of linear co-movement, symmetric and silent about mechanism."
-       ]
-      ],
-      "diagramId": "d1",
-      "narration": "A mediator transmits part of the effect: treatment changes mediator, mediator changes outcome. Adjusting for it blocks that path and estimates only the direct effect bypassing the mediator, which may be near zero even when the total effect is large. Whether that is desired depends on the question; reporting the mediator-adjusted estimate as the effect is an error. Mediation analysis makes the decomposition explicit instead of hiding it in a covariate list. Three roles for a third variable Z: adjust for a confounder, do not adjust away a mediator when estimating total effect, never condition on a collider. The diagram runs from Confounder Z (causes X and Y: adjust) to Mediator Z (X causes Z causes Y: leave for total effect) to Collider Z (X and Y cause Z: never condition)."
-     },
-     {
-      "chapter": "The quantitative picture",
-      "title": "Colliders create association when conditioned on",
-      "items": [
-       [
-        "Colliders create association when conditioned on",
-        "A collider is a common effect of two variables; conditioning on it, by adjustment, selection, or stratification, induces association between its causes."
-       ],
-       [
-        "The quantitative picture",
-        "Studying only hospitalized patients, only published results, or only surviving organisms conditions on colliders and can reverse associations."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "A collider is a common effect of two variables; conditioning on it, by adjustment, selection, or stratification, induces association between its causes. Studying only hospitalized patients, only published results, or only surviving organisms conditions on colliders and can reverse associations. Berkson's paradox in hospital samples is the classic case. The rule is sharp: never condition on a collider or its descendants when estimating effects between its causes."
-     },
-     {
-      "chapter": "The quantitative picture",
-      "title": "Causal diagrams make assumptions inspectable",
-      "items": [
-       [
-        "Causal diagrams make assumptions inspectable",
-        "A directed acyclic graph draws variables as nodes and assumed causal influences as arrows, encoding subject-matter knowledge before any model is fit."
-       ],
-       [
-        "The quantitative picture",
-        "From the graph, rules determine which adjustment sets block confounding paths without opening collider paths."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "A directed acyclic graph draws variables as nodes and assumed causal influences as arrows, encoding subject-matter knowledge before any model is fit. From the graph, rules determine which adjustment sets block confounding paths without opening collider paths. The graph does not prove the assumptions; it makes them explicit so critics can attack the right target. A regression without a stated causal structure still assumes one, just invisibly."
-     },
-     {
-      "chapter": "The quantitative picture",
-      "title": "Simpson's paradox: pooled and within-group trends disagree",
-      "items": [
-       [
-        "Simpson's paradox: pooled and within-group trends disagree",
-        "When group membership confounds, the pooled association can reverse sign within every group."
-       ],
-       [
-        "The quantitative picture",
-        "A treatment can look harmful overall while helping within each severity stratum, because sicker patients receive it more often."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "When group membership confounds, the pooled association can reverse sign within every group. A treatment can look harmful overall while helping within each severity stratum, because sicker patients receive it more often. The paradox is confounding made vivid, and it warns against both naive pooling and naive stratification without a causal story. Which estimate answers the question depends on whether group membership is a confounder, mediator, or collider, which the diagram decides."
-     },
-     {
-      "chapter": "Evidence and limits",
-      "title": "Model choice is part of the result",
-      "items": [
-       [
-        "Model choice is part of the result",
-        "Functional form, transformations, interactions, and covariate sets all change estimates, sometimes decisively."
-       ],
-       [
-        "Evidence and limits",
-        "Trying many specifications and reporting the one with a pleasing p-value is multiplicity in regression clothing."
-       ],
-       [
-        "Confounding can reverse a slope",
-        "Synthetic pattern: within each group the slope is positive, but pooling groups with different baselines produces a negative overall trend, Simpson's paradox."
-       ]
-      ],
-      "diagramId": "d2",
-      "narration": "Functional form, transformations, interactions, and covariate sets all change estimates, sometimes decisively. Trying many specifications and reporting the one with a pleasing p-value is multiplicity in regression clothing. Pre-specifying the model from the causal diagram and reporting sensitivity to reasonable alternatives keeps the analysis honest. Residual diagnostics check fit; they cannot check whether the right variables were included, which is a design and knowledge question. Synthetic pattern: within each group the slope is positive, but pooling groups with different baselines produces a negative overall trend, Simpson's paradox."
-     },
-     {
-      "chapter": "Evidence and limits",
-      "title": "Prediction and causal estimation are different goals",
-      "items": [
-       [
-        "Prediction and causal estimation are different goals",
-        "A model can predict outcomes superbly using colliders, mediators, and proxies while estimating no causal effect correctly."
-       ],
-       [
-        "Evidence and limits",
-        "Conversely a correct causal model may predict modestly because outcomes are intrinsically noisy."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "A model can predict outcomes superbly using colliders, mediators, and proxies while estimating no causal effect correctly. Conversely a correct causal model may predict modestly because outcomes are intrinsically noisy. Variable selection criteria differ accordingly: prediction welcomes any correlate, causal estimation admits only variables the diagram licenses. Confusing the goals produces models that are simultaneously impressive and misleading, a common failure when machine-learning tools meet causal questions."
-     },
-     {
-      "chapter": "Evidence and limits",
-      "title": "Uncertainty in slopes needs the same care as means",
-      "items": [
-       [
-        "Uncertainty in slopes needs the same care as means",
-        "A slope estimate carries a standard error and interval, and its p-value tests the null of zero slope under model assumptions including independent, well-behaved residuals."
-       ],
-       [
-        "Evidence and limits",
-        "Clustered data, repeated measures, and heteroscedasticity break naive standard errors just as they break other tests."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "A slope estimate carries a standard error and interval, and its p-value tests the null of zero slope under model assumptions including independent, well-behaved residuals. Clustered data, repeated measures, and heteroscedasticity break naive standard errors just as they break other tests. Reporting the slope in meaningful units with its interval, rather than significance alone, follows the same discipline as effect-size reporting elsewhere in this track."
-     },
-     {
-      "chapter": "Worked reasoning",
-      "title": "Adjustment is a causal claim, not a courtesy",
-      "items": [
-       [
-        "Adjustment is a causal claim, not a courtesy",
-        "Adding a variable to a regression is not a neutral act of thoroughness; it asserts a causal structure."
-       ],
-       [
-        "In this unit",
-        "When a third variable is a common cause of predictor and outcome, adjusting for it removes spurious association and recovers something closer to the causal effect."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Adding a variable to a regression is not a neutral act of thoroughness; it asserts a causal structure. When a third variable is a common cause of predictor and outcome, adjusting for it removes spurious association and recovers something closer to the causal effect. In the synthetic example where the true effect is 0.5 and the confounder drives both variables, the unadjusted slope comes out near 1.45, inflated by the back-door path, while adjusting returns a slope near the true value. But the same mechanical adjustment harms in other structures. If the third variable is a mediator on the causal path, adjusting for it blocks part of the very effect you want to measure and biases the estimate toward zero. If it is a collider, a common effect of predictor and outcome, conditioning on it creates association where none existed, the mechanism behind many paradoxical findings in selected samples. The data alone cannot tell you which structure holds, because the same correlations arise from different diagrams; subject-matter knowledge must supply the arrows before the model is fit. Drawing the diagram explicitly, with arrows among treatment, outcome, and every candidate covariate, forces those assumptions into the open where they can be argued with. More covariates is not more rigor. The right covariates, chosen by structure, are rigor; the rest is decoration that can actively mislead."
-     },
-     {
-      "chapter": "Worked reasoning",
-      "title": "Reading a slope with its assumptions attached",
-      "items": [
-       [
-        "Reading a slope with its assumptions attached",
-        "A regression slope estimates the average outcome difference per unit predictor difference among observations alike on the adjusted variables, under assumptions that deserve naming."
-       ],
-       [
-        "In this unit",
-        "Linearity asserts the relationship is straight across the observed range; residuals plotted against fitted values reveal curvature, funnel shapes from unequal variance, and influential points that lever the slope."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "A regression slope estimates the average outcome difference per unit predictor difference among observations alike on the adjusted variables, under assumptions that deserve naming. Linearity asserts the relationship is straight across the observed range; residuals plotted against fitted values reveal curvature, funnel shapes from unequal variance, and influential points that lever the slope. Extrapolation beyond the data range assumes the line continues into unobserved territory, where saturation and thresholds routinely break it. Measurement error in the predictor attenuates slopes toward zero, while error in a confounder leaves residual confounding that adjustment only partly removes. Correlation, the symmetric summary, answers none of these questions and is silent about mechanism, which is why a strong correlation can reflect causation in either direction, a common cause, or selection. Prediction and causal estimation also part company here: a model can predict well using colliders and mediators while estimating causal effects badly, and a causally correct model can predict modestly. Stating which goal a regression serves, and showing residuals and the adjustment diagram alongside the slope, converts a number into an argument a reader can evaluate. Without those companions, a slope is just a line through points, compatible with many stories including the opposite of the one being told. Synthetic data in code below: treatment X, outcome Y, and a third variable Z that is a common cause of X and Y. Fit Y on X alone and Y on X plus Z; report both slopes. Then draw, in text, the causal diagram (arrows among X, Y, Z) that justifies adjusting for Z, and state what would change if Z were instead a mediator or a collider."
-     },
-     {
-      "chapter": "Common errors",
-      "title": "Error: adjusting for everything measured",
-      "items": [
-       [
-        "Error: adjusting for everything measured",
-        "Throwing all available covariates into a model adjusts for mediators and colliders along with confounders, biasing estimates in unpredictable directions."
-       ],
-       [
-        "Common errors",
-        "More covariates is not more rigor."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Throwing all available covariates into a model adjusts for mediators and colliders along with confounders, biasing estimates in unpredictable directions. More covariates is not more rigor. The adjustment set should be derived from the causal diagram: enough to block confounding, nothing that blocks causal paths or opens collider paths. A short, justified covariate list beats a long, indiscriminate one every time."
-     },
-     {
-      "chapter": "Common errors",
-      "title": "Error: causal language from observational slopes",
-      "items": [
-       [
-        "Error: causal language from observational slopes",
-        "Words like drives, boosts, and prevents claim causation that an observational regression alone cannot deliver, however small the p-value."
-       ],
-       [
-        "Common errors",
-        "Honest language reports association and states the confounding assumptions under which a causal reading would follow."
-       ],
-       [
-        "Define a confounder.",
-        "A common cause of predictor and outcome that creates association without a causal effect between them."
-       ]
-      ],
-      "diagramId": "d2",
-      "narration": "Words like drives, boosts, and prevents claim causation that an observational regression alone cannot deliver, however small the p-value. Honest language reports association and states the confounding assumptions under which a causal reading would follow. The gap is not pedantry: interventions based on confounded associations fail, sometimes expensively. Randomized or otherwise well-identified designs earn causal verbs; adjusted associations borrow them at the reader's risk. Synthetic pattern: within each group the slope is positive, but pooling groups with different baselines produces a negative overall trend, Simpson's paradox."
-     },
-     {
-      "chapter": "Common errors",
-      "title": "Error: correlation strength as importance",
-      "items": [
-       [
-        "Error: correlation strength as importance",
-        "A correlation of 0.9 between two noisy proxies may matter less than a correlation of 0.2 for a decisive outcome, and correlation magnitude depends on the range sampled."
-       ],
-       [
-        "Common errors",
-        "Restricting range shrinks correlations without changing underlying relationships."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "A correlation of 0.9 between two noisy proxies may matter less than a correlation of 0.2 for a decisive outcome, and correlation magnitude depends on the range sampled. Restricting range shrinks correlations without changing underlying relationships. Importance lives in effect size on the outcome scale, mechanism, and decision context. Ranking variables by correlation or p-value alone is a category error this track has now met in several costumes. What does correlation measure? Strength and direction of linear co-movement, symmetric and silent about mechanism. Define a confounder. A common cause of predictor and outcome that creates association without a causal effect between them. Why not adjust for a mediator? It lies on the causal path; adjusting removes part of the total effect being estimated. What does conditioning on a collider do? It induces spurious association between the collider's causes, potentially reversing relationships. What is a causal diagram for? Making assumed causal structure explicit so the correct adjustment set can be derived and criticized. State Simpson's paradox. Pooled association reverses sign within every subgroup because group membership confounds. Prediction versus causal estimation? Prediction welcomes any correlate; causal estimation admits only variables the diagram licenses. Residual pattern in regression signals what? Model form misfit: the line is missing curvature, groups, or structure in the data. Why is adjusting for everything wrong? It adjusts mediators and colliders along with confounders, biasing estimates unpredictably."
-     }
-    ]
-   }
-  },
   "fingerprint": "9380808426b29f716045b0835f781f7f9083f8bae305f3af478c9992409ef4e5"
  },
  {
@@ -15954,7 +8340,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
   "sectionId": "foundations",
   "title": "Replication, pseudoreplication & blinding: what counts as n",
   "question": "A study reports n = 200. When is the true sample size actually 4?",
-  "summary": "The unit of replication is the smallest entity independently assigned to treatment, and counting subsamples as replicates, pseudoreplication, understates uncertainty and inflates false positives. Hurlbert's 1984 analysis named the problem; blinding and nested design complete the picture.",
   "entry": {
    "invitation": "Four tanks, fifty fish each, two tanks treated. The experiment has two replicates per treatment, not one hundred.",
    "whyItMatters": "Pseudoreplication is among the most common and consequential design errors in biology, turning tank effects, litter effects, and batch effects into apparently decisive treatment effects. Recognizing the true n is a prerequisite for believing any p-value, and designing genuine replication is a prerequisite for producing believable ones.",
@@ -15978,9 +8363,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "hurlbert1984",
         "locator": "pp. 187-211"
        }
-      ],
-      "claimIds": [
-       "C01"
       ]
      },
      {
@@ -15991,9 +8373,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "hurlbert1984",
         "locator": "pp. 187-211"
        }
-      ],
-      "claimIds": [
-       "C02"
       ]
      },
      {
@@ -16004,9 +8383,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "hurlbert1984",
         "locator": "pp. 187-211"
        }
-      ],
-      "claimIds": [
-       "C03"
       ]
      },
      {
@@ -16017,9 +8393,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "whitlock3",
         "locator": "nested design discussions"
        }
-      ],
-      "claimIds": [
-       "C04"
       ]
      }
     ]
@@ -16036,9 +8409,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "whitlock3",
         "locator": "nested and mixed model discussions"
        }
-      ],
-      "claimIds": [
-       "C05"
       ]
      },
      {
@@ -16049,9 +8419,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "nih-rigor",
         "locator": "rigor and reproducibility guidance"
        }
-      ],
-      "claimIds": [
-       "C06"
       ]
      },
      {
@@ -16062,9 +8429,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "whitlock3",
         "locator": "blinding discussions"
        }
-      ],
-      "claimIds": [
-       "C07"
       ]
      },
      {
@@ -16075,9 +8439,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "nih-rigor",
         "locator": "rigor and reproducibility guidance"
        }
-      ],
-      "claimIds": [
-       "C08"
       ]
      }
     ]
@@ -16094,9 +8455,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "whitlock3",
         "locator": "power and nested design discussions"
        }
-      ],
-      "claimIds": [
-       "C09"
       ]
      },
      {
@@ -16107,9 +8465,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "whitlock3",
         "locator": "simulation and design discussions"
        }
-      ],
-      "claimIds": [
-       "C10"
       ]
      },
      {
@@ -16120,9 +8475,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "arrive2020",
         "locator": "ARRIVE guidelines 2.0"
        }
-      ],
-      "claimIds": [
-       "C11"
       ]
      }
     ]
@@ -16139,9 +8491,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "hurlbert1984",
         "locator": "pp. 187-211"
        }
-      ],
-      "claimIds": [
-       "C12"
       ]
      },
      {
@@ -16152,9 +8501,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "hurlbert1984",
         "locator": "pp. 187-211"
        }
-      ],
-      "claimIds": [
-       "C13"
       ]
      },
      {
@@ -16165,9 +8511,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "whitlock3",
         "locator": "nested design discussions"
        }
-      ],
-      "claimIds": [
-       "C14"
       ]
      }
     ]
@@ -16290,9 +8633,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "hurlbert1984",
       "locator": "pp. 187-211"
      }
-    ],
-    "claimIds": [
-     "C01"
     ]
    },
    {
@@ -16304,9 +8644,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "hurlbert1984",
       "locator": "pp. 187-211"
      }
-    ],
-    "claimIds": [
-     "C02"
     ]
    },
    {
@@ -16318,9 +8655,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "hurlbert1984",
       "locator": "pp. 187-211"
      }
-    ],
-    "claimIds": [
-     "C03"
     ]
    },
    {
@@ -16332,9 +8666,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "nih-rigor",
       "locator": "rigor guidance"
      }
-    ],
-    "claimIds": [
-     "C04"
     ]
    },
    {
@@ -16346,9 +8677,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "whitlock3",
       "locator": "nested design discussions"
      }
-    ],
-    "claimIds": [
-     "C05"
     ]
    },
    {
@@ -16360,9 +8688,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "whitlock3",
       "locator": "nested design discussions"
      }
-    ],
-    "claimIds": [
-     "C06"
     ]
    },
    {
@@ -16374,9 +8699,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "hurlbert1984",
       "locator": "pp. 187-211"
      }
-    ],
-    "claimIds": [
-     "C07"
     ]
    },
    {
@@ -16388,9 +8710,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "whitlock3",
       "locator": "blinding discussions"
      }
-    ],
-    "claimIds": [
-     "C08"
     ]
    },
    {
@@ -16402,9 +8721,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "arrive2020",
       "locator": "ARRIVE 2.0"
      }
-    ],
-    "claimIds": [
-     "C09"
     ]
    }
   ],
@@ -16425,9 +8741,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "hurlbert1984",
       "locator": "pp. 187-211"
      }
-    ],
-    "claimIds": [
-     "C01"
     ]
    },
    {
@@ -16446,9 +8759,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "hurlbert1984",
       "locator": "pp. 187-211"
      }
-    ],
-    "claimIds": [
-     "C03"
     ]
    },
    {
@@ -16467,9 +8777,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "hurlbert1984",
       "locator": "pp. 187-211"
      }
-    ],
-    "claimIds": [
-     "C05"
     ]
    },
    {
@@ -16488,9 +8795,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "whitlock3",
       "locator": "nested design discussions"
      }
-    ],
-    "claimIds": [
-     "C07"
     ]
    },
    {
@@ -16509,9 +8813,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "nih-rigor",
       "locator": "rigor guidance"
      }
-    ],
-    "claimIds": [
-     "C09"
     ]
    },
    {
@@ -16530,9 +8831,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "whitlock3",
       "locator": "nested design discussions"
      }
-    ],
-    "claimIds": [
-     "C11"
     ]
    },
    {
@@ -16551,9 +8849,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "whitlock3",
       "locator": "blinding discussions"
      }
-    ],
-    "claimIds": [
-     "C13"
     ]
    }
   ],
@@ -16602,424 +8897,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
     "note": "reporting checklist exemplar"
    }
   ],
-  "lecture": {
-   "short": {
-    "slides": [
-     {
-      "chapter": "The question",
-      "title": "Replication, pseudoreplication & blinding: what counts as n",
-      "items": [
-       [
-        "Replication, pseudoreplication & blinding: what counts as n",
-        "Four tanks, fifty fish each, two tanks treated."
-       ],
-       [
-        "The question",
-        "The experiment has two replicates per treatment, not one hundred."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Four tanks, fifty fish each, two tanks treated. The experiment has two replicates per treatment, not one hundred. Pseudoreplication is among the most common and consequential design errors in biology, turning tank effects, litter effects, and batch effects into apparently decisive treatment effects. Recognizing the true n is a prerequisite for believing any p-value, and designing genuine replication is a prerequisite for producing believable ones. Four tanks, fifty fish each, two tanks treated. The experiment has two replicates per treatment, not one hundred. Replication means independent units assigned to each treatment. The experimental unit is the smallest entity that could independently receive a treatment: a tank if treatment is applied to tank water, a litter if treatment is given to the mother, a plot if fertilizer is spread on plots. Measuring many fish per tank improves the estimate for that tank but does not create new replicates, because fish within a tank share everything about the tank. Treating subsamples as replicates is pseudoreplication; it understates standard errors and manufactures significance. Blinding complements replication by keeping measurement honest. Correct analysis either summarizes to the unit level or models the nesting explicitly."
-     },
-     {
-      "chapter": "Core mechanism",
-      "title": "Subsamples measure a unit; they do not replicate it",
-      "items": [
-       [
-        "Subsamples measure a unit; they do not replicate it",
-        "Repeated measurements within a unit, many fish per tank or many cells per culture, estimate that unit's value more precisely."
-       ],
-       [
-        "Core mechanism",
-        "They share the unit's environment, history, and treatment realization, so they cannot estimate how treatment effects vary across independent units."
-       ],
-       [
-        "Units, subsamples, and the true n",
-        "Treatment applied to tanks makes tanks the experimental units; fish within tanks are subsamples that measure each tank."
-       ]
-      ],
-      "diagramId": "d1",
-      "narration": "Repeated measurements within a unit, many fish per tank or many cells per culture, estimate that unit's value more precisely. They share the unit's environment, history, and treatment realization, so they cannot estimate how treatment effects vary across independent units. Averaging subsamples to one value per unit is the simplest correct analysis. Subsampling is worthwhile for precision; the error is only in counting subsamples as replicates in inference. Treatment applied to tanks makes tanks the experimental units; fish within tanks are subsamples that measure each tank. The diagram runs from Treatment (applied to tank water) to Tanks (2 per treatment: true n) to Fish per tank (50 subsamples each) to Analysis (test against tank variation)."
-     },
-     {
-      "chapter": "A second mechanism",
-      "title": "Nested designs analyze variation at each level",
-      "items": [
-       [
-        "Nested designs analyze variation at each level",
-        "Proper analysis of nested data partitions variation among levels: treatments, units within treatments, subsamples within units."
-       ],
-       [
-        "A second mechanism",
-        "Treatment effects are tested against unit-level variation, because that is the level at which treatment was replicated."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Proper analysis of nested data partitions variation among levels: treatments, units within treatments, subsamples within units. Treatment effects are tested against unit-level variation, because that is the level at which treatment was replicated. Mixed models implement this partitioning generally, while unit-level averaging achieves it simply. Either way, degrees of freedom for the treatment test come from units, not subsamples, and honest reporting says so."
-     },
-     {
-      "chapter": "The quantitative picture",
-      "title": "Replication across time and batch matters too",
-      "items": [
-       [
-        "Replication across time and batch matters too",
-        "Repeating an experiment on different days, with different batches or cohorts, replicates at a level single-run designs miss."
-       ],
-       [
-        "The quantitative picture",
-        "Effects that exist only within one batch may reflect batch idiosyncrasy rather than treatment."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Repeating an experiment on different days, with different batches or cohorts, replicates at a level single-run designs miss. Effects that exist only within one batch may reflect batch idiosyncrasy rather than treatment. Blocking by day or batch and repeating across them, as the design unit described, converts batch from confounder to measured variation. A result replicated across independent runs carries qualitatively stronger evidence than one large single run."
-     },
-     {
-      "chapter": "Working with quantities",
-      "title": "Power lives at the unit level",
-      "items": [
-       [
-        "Power lives at the unit level",
-        "Adding subsamples improves unit estimates with diminishing returns, while adding units directly increases replication and power for treatment comparisons."
-       ],
-       [
-        "Working with quantities",
-        "Budget allocation follows: once subsampling measures units adequately, spend on more units, more tanks, litters, or plots."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Adding subsamples improves unit estimates with diminishing returns, while adding units directly increases replication and power for treatment comparisons. Budget allocation follows: once subsampling measures units adequately, spend on more units, more tanks, litters, or plots. Power calculations must use unit-level variation and unit counts. A design with two units per treatment cannot be rescued by measuring each unit exhaustively."
-     },
-     {
-      "chapter": "Evidence and limits",
-      "title": "Error: n equals number of measurements",
-      "items": [
-       [
-        "Error: n equals number of measurements",
-        "Counting cells, images, reads, or repeated assays as n when treatment was applied to cultures, animals, or plots is the canonical pseudoreplication error."
-       ],
-       [
-        "Evidence and limits",
-        "The tell is a huge n with tiny p-values from a study whose methods mention few independent units."
-       ],
-       [
-        "Pseudoreplication inflates false positives",
-        "Simulated pattern: with no true effect and unit variation present, subsample-level analysis rejects far above the nominal 5 percent, while unit-level analysis stays calibrated."
-       ]
-      ],
-      "diagramId": "d2",
-      "narration": "Counting cells, images, reads, or repeated assays as n when treatment was applied to cultures, animals, or plots is the canonical pseudoreplication error. The tell is a huge n with tiny p-values from a study whose methods mention few independent units. Readers should recompute the unit count from the methods before trusting any inferential claim. Authors should report both numbers with their levels named. Simulated pattern: with no true effect and unit variation present, subsample-level analysis rejects far above the nominal 5 percent, while unit-level analysis stays calibrated."
-     },
-     {
-      "chapter": "Takeaway",
-      "title": "Error: pooling subsamples to hide unit variation",
-      "items": [
-       [
-        "Error: pooling subsamples to hide unit variation",
-        "Pooling material from several units before measurement destroys unit-level variation, leaving one pooled value per treatment and no basis for uncertainty."
-       ],
-       [
-        "Takeaway",
-        "Pooling can be economical for screening, but inferential claims need unpooled replication or multiple independent pools treated as units."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Pooling material from several units before measurement destroys unit-level variation, leaving one pooled value per treatment and no basis for uncertainty. Pooling can be economical for screening, but inferential claims need unpooled replication or multiple independent pools treated as units. When pooling is necessary, replicate the pools. Otherwise the experiment measures a difference without any way to judge its reliability."
-     },
-     {
-      "chapter": "Takeaway",
-      "title": "The unit is where treatment varies",
-      "items": [
-       [
-        "The unit is where treatment varies",
-        "Pseudoreplication is the error of counting subsamples as independent replicates, and it is rampant because subsamples are cheap and units are expensive."
-       ],
-       [
-        "In this unit",
-        "Fertilizer spread on six plots per treatment with thirty plants measured per plot gives six true replicates, not 180, because plants within a plot share soil, application, and microclimate and cannot respond independently."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Pseudoreplication is the error of counting subsamples as independent replicates, and it is rampant because subsamples are cheap and units are expensive. Fertilizer spread on six plots per treatment with thirty plants measured per plot gives six true replicates, not 180, because plants within a plot share soil, application, and microclimate and cannot respond independently. Treatment given to ten mothers with eight pups measured per litter gives ten replicates; five cultures with two hundred cells imaged each gives five. Simulation shows the cost of getting this wrong: with no true effect but real unit-to-unit variation, analyzing subsamples as independent rejects the null forty to sixty percent of the time at a nominal five percent level, while analyzing unit means stays near five percent. The inflated analysis does not merely bend a rule; it manufactures discoveries. Subsampling is still valuable for reducing measurement noise within units, and hierarchical models can use subsample data properly by modeling the nesting. The design question to ask first is always where treatment was independently assigned, because that level sets the true sample size and the degrees of freedom any honest analysis can claim. If a paper reports hundreds of observations from a handful of animals, tanks, or cultures, the effective evidence is the handful, whatever the p-value says. The unit of replication is the smallest entity independently assigned to treatment, and counting subsamples as replicates, pseudoreplication, understates uncertainty and inflates false positives. Hurlbert's 1984 analysis named the problem; blinding and nested design complete the picture."
-     }
-    ]
-   },
-   "deep": {
-    "slides": [
-     {
-      "chapter": "How it works",
-      "title": "The experimental unit is defined by treatment application",
-      "items": [
-       [
-        "The experimental unit is defined by treatment application",
-        "Whatever entity is independently assigned to treatment is the experimental unit, and the count of such units is the true n."
-       ],
-       [
-        "How it works",
-        "If treatment is applied to a tank, dish, plot, or mother, that container or parent is the unit, however many individuals are measured inside it."
-       ],
-       [
-        "Units, subsamples, and the true n",
-        "Treatment applied to tanks makes tanks the experimental units; fish within tanks are subsamples that measure each tank."
-       ]
-      ],
-      "diagramId": "d1",
-      "narration": "Four tanks, fifty fish each, two tanks treated. The experiment has two replicates per treatment, not one hundred. Pseudoreplication is among the most common and consequential design errors in biology, turning tank effects, litter effects, and batch effects into apparently decisive treatment effects. Recognizing the true n is a prerequisite for believing any p-value, and designing genuine replication is a prerequisite for producing believable ones. Replication means independent units assigned to each treatment. The experimental unit is the smallest entity that could independently receive a treatment: a tank if treatment is applied to tank water, a litter if treatment is given to the mother, a plot if fertilizer is spread on plots. Measuring many fish per tank improves the estimate for that tank but does not create new replicates, because fish within a tank share everything about the tank. Treating subsamples as replicates is pseudoreplication; it understates standard errors and manufactures significance. Blinding complements replication by keeping measurement honest. Correct analysis either summarizes to the unit level or models the nesting explicitly. The reader's version of the same discipline is to reconstruct the unit count from every methods section before looking at p-values. If the independent units are few, however many subsamples were measured, the evidence is correspondingly thin, and conclusions should be priced that way regardless of how many stars the figure displays. Whatever entity is independently assigned to treatment is the experimental unit, and the count of such units is the true n. If treatment is applied to a tank, dish, plot, or mother, that container or parent is the unit, however many individuals are measured inside it. Hurlbert's 1984 analysis formalized this for ecological field experiments, and the logic transfers to every bench and clinical setting. Design and analysis both start by naming the unit. Treatment applied to tanks makes tanks the experimental units; fish within tanks are subsamples that measure each tank. The diagram runs from Treatment (applied to tank water) to Tanks (2 per treatment: true n) to Fish per tank (50 subsamples each) to Analysis (test against tank variation)."
-     },
-     {
-      "chapter": "How it works",
-      "title": "Subsamples measure a unit; they do not replicate it",
-      "items": [
-       [
-        "Subsamples measure a unit; they do not replicate it",
-        "Repeated measurements within a unit, many fish per tank or many cells per culture, estimate that unit's value more precisely."
-       ],
-       [
-        "How it works",
-        "They share the unit's environment, history, and treatment realization, so they cannot estimate how treatment effects vary across independent units."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Repeated measurements within a unit, many fish per tank or many cells per culture, estimate that unit's value more precisely. They share the unit's environment, history, and treatment realization, so they cannot estimate how treatment effects vary across independent units. Averaging subsamples to one value per unit is the simplest correct analysis. Subsampling is worthwhile for precision; the error is only in counting subsamples as replicates in inference."
-     },
-     {
-      "chapter": "How it works",
-      "title": "Pseudoreplication understates uncertainty mechanically",
-      "items": [
-       [
-        "Pseudoreplication understates uncertainty mechanically",
-        "Treating correlated subsamples as independent divides by too large an n in the standard error, shrinking intervals and p-values without adding information about treatment."
-       ],
-       [
-        "How it works",
-        "The inflation can be dramatic: fifty fish in each of two tanks analyzed as n = 100 per group can make a pure tank difference look overwhelmingly significant."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Treating correlated subsamples as independent divides by too large an n in the standard error, shrinking intervals and p-values without adding information about treatment. The inflation can be dramatic: fifty fish in each of two tanks analyzed as n = 100 per group can make a pure tank difference look overwhelmingly significant. Hurlbert documented the practice's prevalence in his 1960s-80s ecological sample; the mechanism, not the historical rate, is the transferable lesson."
-     },
-     {
-      "chapter": "How it works",
-      "title": "Intraclass correlation quantifies subsample resemblance",
-      "items": [
-       [
-        "Intraclass correlation quantifies subsample resemblance",
-        "Subsamples within a unit resemble each other to a degree measured by intraclass correlation."
-       ],
-       [
-        "How it works",
-        "Even modest correlation sharply reduces effective sample size: with fifty subsamples per unit and correlation 0.1, the effective count is far below fifty."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Subsamples within a unit resemble each other to a degree measured by intraclass correlation. Even modest correlation sharply reduces effective sample size: with fifty subsamples per unit and correlation 0.1, the effective count is far below fifty. Design calculations that ignore clustering overstate power and understate required units. Estimating this correlation from pilot data is part of competent planning for nested studies."
-     },
-     {
-      "chapter": "The quantitative picture",
-      "title": "Nested designs analyze variation at each level",
-      "items": [
-       [
-        "Nested designs analyze variation at each level",
-        "Proper analysis of nested data partitions variation among levels: treatments, units within treatments, subsamples within units."
-       ],
-       [
-        "The quantitative picture",
-        "Treatment effects are tested against unit-level variation, because that is the level at which treatment was replicated."
-       ],
-       [
-        "Define experimental unit.",
-        "The smallest entity independently assigned to treatment; its count is the true n."
-       ]
-      ],
-      "diagramId": "d1",
-      "narration": "Proper analysis of nested data partitions variation among levels: treatments, units within treatments, subsamples within units. Treatment effects are tested against unit-level variation, because that is the level at which treatment was replicated. Mixed models implement this partitioning generally, while unit-level averaging achieves it simply. Either way, degrees of freedom for the treatment test come from units, not subsamples, and honest reporting says so. Treatment applied to tanks makes tanks the experimental units; fish within tanks are subsamples that measure each tank. The diagram runs from Treatment (applied to tank water) to Tanks (2 per treatment: true n) to Fish per tank (50 subsamples each) to Analysis (test against tank variation)."
-     },
-     {
-      "chapter": "The quantitative picture",
-      "title": "Replication across time and batch matters too",
-      "items": [
-       [
-        "Replication across time and batch matters too",
-        "Repeating an experiment on different days, with different batches or cohorts, replicates at a level single-run designs miss."
-       ],
-       [
-        "The quantitative picture",
-        "Effects that exist only within one batch may reflect batch idiosyncrasy rather than treatment."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Repeating an experiment on different days, with different batches or cohorts, replicates at a level single-run designs miss. Effects that exist only within one batch may reflect batch idiosyncrasy rather than treatment. Blocking by day or batch and repeating across them, as the design unit described, converts batch from confounder to measured variation. A result replicated across independent runs carries qualitatively stronger evidence than one large single run."
-     },
-     {
-      "chapter": "The quantitative picture",
-      "title": "Blinding: who knew what, and when",
-      "items": [
-       [
-        "Blinding: who knew what, and when",
-        "Blinding keeps treatment knowledge from influencing handling, measurement, and analysis choices."
-       ],
-       [
-        "The quantitative picture",
-        "The informative report specifies who was blinded, assessors, handlers, analysts, and until when, because partial blinding leaves specific channels open."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Blinding keeps treatment knowledge from influencing handling, measurement, and analysis choices. The informative report specifies who was blinded, assessors, handlers, analysts, and until when, because partial blinding leaves specific channels open. Where blinding is impossible, automated or objective measurement and pre-specified analysis reduce the same risks. Unblinded subjective scoring combined with pseudoreplication is a reliably significance-generating machine. Analyst blinding, using coded group identities until the primary analysis is fixed, closes the last of these channels."
-     },
-     {
-      "chapter": "The quantitative picture",
-      "title": "Technical versus biological replication",
-      "items": [
-       [
-        "Technical versus biological replication",
-        "Technical replicates repeat measurement on the same material, estimating assay noise."
-       ],
-       [
-        "The quantitative picture",
-        "Biological replicates are independent units, estimating biological variation."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Technical replicates repeat measurement on the same material, estimating assay noise. Biological replicates are independent units, estimating biological variation. Both are useful; they answer different questions and enter analysis at different levels. Reporting n without saying which kind invites the pseudoreplication error in readers even when authors analyzed correctly. Figure legends should state the unit, the number of units, and what each point represents."
-     },
-     {
-      "chapter": "Evidence and limits",
-      "title": "Power lives at the unit level",
-      "items": [
-       [
-        "Power lives at the unit level",
-        "Adding subsamples improves unit estimates with diminishing returns, while adding units directly increases replication and power for treatment comparisons."
-       ],
-       [
-        "Evidence and limits",
-        "Budget allocation follows: once subsampling measures units adequately, spend on more units, more tanks, litters, or plots."
-       ],
-       [
-        "Pseudoreplication inflates false positives",
-        "Simulated pattern: with no true effect and unit variation present, subsample-level analysis rejects far above the nominal 5 percent, while unit-level analysis stays calibrated."
-       ]
-      ],
-      "diagramId": "d2",
-      "narration": "Adding subsamples improves unit estimates with diminishing returns, while adding units directly increases replication and power for treatment comparisons. Budget allocation follows: once subsampling measures units adequately, spend on more units, more tanks, litters, or plots. Power calculations must use unit-level variation and unit counts. A design with two units per treatment cannot be rescued by measuring each unit exhaustively. Simulated pattern: with no true effect and unit variation present, subsample-level analysis rejects far above the nominal 5 percent, while unit-level analysis stays calibrated."
-     },
-     {
-      "chapter": "Evidence and limits",
-      "title": "Simulation exposes the inferential cost",
-      "items": [
-       [
-        "Simulation exposes the inferential cost",
-        "Simulating data with no treatment effect but real unit-to-unit variation shows pseudoreplicated analysis rejecting the null far above its nominal rate, while unit-level analysis keeps the advertised rate."
-       ],
-       [
-        "Evidence and limits",
-        "The practice exercise builds exactly this demonstration."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Simulating data with no treatment effect but real unit-to-unit variation shows pseudoreplicated analysis rejecting the null far above its nominal rate, while unit-level analysis keeps the advertised rate. The practice exercise builds exactly this demonstration. Simulation is persuasive here because the mechanism is arithmetic: correlated subsamples counted as independent shrink standard errors below their true sampling variability, so ordinary unit differences cross significance thresholds."
-     },
-     {
-      "chapter": "Evidence and limits",
-      "title": "Reporting standards make n auditable",
-      "items": [
-       [
-        "Reporting standards make n auditable",
-        "The ARRIVE guidelines for animal research exemplify reporting that exposes replication structure: exact numbers of units, how they were allocated, blinding, and exclusions."
-       ],
-       [
-        "Evidence and limits",
-        "Such checklists generalize beyond animal work as a habit: state the unit, counts at each level, randomization, blinding, and pre-specified outcomes."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "The ARRIVE guidelines for animal research exemplify reporting that exposes replication structure: exact numbers of units, how they were allocated, blinding, and exclusions. Such checklists generalize beyond animal work as a habit: state the unit, counts at each level, randomization, blinding, and pre-specified outcomes. A reader who cannot reconstruct the true n from the report cannot evaluate the evidence, whatever the p-values say."
-     },
-     {
-      "chapter": "Worked reasoning",
-      "title": "The unit is where treatment varies",
-      "items": [
-       [
-        "The unit is where treatment varies",
-        "Pseudoreplication is the error of counting subsamples as independent replicates, and it is rampant because subsamples are cheap and units are expensive."
-       ],
-       [
-        "In this unit",
-        "Fertilizer spread on six plots per treatment with thirty plants measured per plot gives six true replicates, not 180, because plants within a plot share soil, application, and microclimate and cannot respond independently."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Pseudoreplication is the error of counting subsamples as independent replicates, and it is rampant because subsamples are cheap and units are expensive. Fertilizer spread on six plots per treatment with thirty plants measured per plot gives six true replicates, not 180, because plants within a plot share soil, application, and microclimate and cannot respond independently. Treatment given to ten mothers with eight pups measured per litter gives ten replicates; five cultures with two hundred cells imaged each gives five. Simulation shows the cost of getting this wrong: with no true effect but real unit-to-unit variation, analyzing subsamples as independent rejects the null forty to sixty percent of the time at a nominal five percent level, while analyzing unit means stays near five percent. The inflated analysis does not merely bend a rule; it manufactures discoveries. Subsampling is still valuable for reducing measurement noise within units, and hierarchical models can use subsample data properly by modeling the nesting. The design question to ask first is always where treatment was independently assigned, because that level sets the true sample size and the degrees of freedom any honest analysis can claim. If a paper reports hundreds of observations from a handful of animals, tanks, or cultures, the effective evidence is the handful, whatever the p-value says."
-     },
-     {
-      "chapter": "Worked reasoning",
-      "title": "Replication of findings versus replication within studies",
-      "items": [
-       [
-        "Replication of findings versus replication within studies",
-        "Two different ideas share the word replication."
-       ],
-       [
-        "In this unit",
-        "Within a study, replication means independent experimental units, and it is what licenses statistical inference about the treatment."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Two different ideas share the word replication. Within a study, replication means independent experimental units, and it is what licenses statistical inference about the treatment. Across studies, replication means an independent group repeating the experiment and obtaining a compatible result, and it is what licenses confidence that a finding is real rather than a product of one laboratory's materials, habits, or luck. Confusing them produces claims that a result was replicated because many cells were measured, when no independent repetition occurred at any level. Technical replicates, repeated measurements of the same sample, estimate measurement precision and nothing more; biological replicates, independently prepared samples, estimate the variation the conclusion must survive. The distinction decides how to read methods sections: ask what was independently repeated, from the level of the organism or culture down to the assay well, and match the claim's generality to the highest level actually replicated. A result in one cell line, however many wells, is a result about that line until other lines, donors, or systems confirm it. Building this audit into reading habits is unglamorous and decisive, because pseudoreplication and unreplicated generality together account for a large share of findings that evaporate when someone else tries them. Part A: state the experimental unit and true n per group for: (1) fertilizer spread on 6 plots per treatment, 30 plants measured per plot; (2) treatment given to 10 mothers per group, 8 pups measured per litter; (3) 5 independent cultures per group, 200 cells imaged per culture. Part B: write code simulating no treatment effect with unit variation: 4 units per group, 25 subsamples per unit, unit means varying with SD 1, subsamples SD 1 around unit means. Across 2,000 simulations, compare false-positive rates at 0.05 for subsample-level versus unit-mean analysis."
-     },
-     {
-      "chapter": "Common errors",
-      "title": "Error: n equals number of measurements",
-      "items": [
-       [
-        "Error: n equals number of measurements",
-        "Counting cells, images, reads, or repeated assays as n when treatment was applied to cultures, animals, or plots is the canonical pseudoreplication error."
-       ],
-       [
-        "Common errors",
-        "The tell is a huge n with tiny p-values from a study whose methods mention few independent units."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Counting cells, images, reads, or repeated assays as n when treatment was applied to cultures, animals, or plots is the canonical pseudoreplication error. The tell is a huge n with tiny p-values from a study whose methods mention few independent units. Readers should recompute the unit count from the methods before trusting any inferential claim. Authors should report both numbers with their levels named."
-     },
-     {
-      "chapter": "Common errors",
-      "title": "Error: one unit per treatment, many subsamples",
-      "items": [
-       [
-        "Error: one unit per treatment, many subsamples",
-        "With a single tank, plot, or culture per treatment, treatment is perfectly confounded with unit identity, and no analysis can separate them."
-       ],
-       [
-        "Common errors",
-        "Subsampling such a design produces precise estimates of two units' difference and zero evidence about treatment generally."
-       ],
-       [
-        "Subsamples versus replicates?",
-        "Subsamples measure one unit precisely; replicates are independent units that estimate treatment variation."
-       ]
-      ],
-      "diagramId": "d2",
-      "narration": "With a single tank, plot, or culture per treatment, treatment is perfectly confounded with unit identity, and no analysis can separate them. Subsampling such a design produces precise estimates of two units' difference and zero evidence about treatment generally. Hurlbert called such designs pseudoreplicated in the strong sense. The only remedy is replicating units; the study as run is a pilot or demonstration, not a test. Simulated pattern: with no true effect and unit variation present, subsample-level analysis rejects far above the nominal 5 percent, while unit-level analysis stays calibrated."
-     },
-     {
-      "chapter": "Common errors",
-      "title": "Error: pooling subsamples to hide unit variation",
-      "items": [
-       [
-        "Error: pooling subsamples to hide unit variation",
-        "Pooling material from several units before measurement destroys unit-level variation, leaving one pooled value per treatment and no basis for uncertainty."
-       ],
-       [
-        "Common errors",
-        "Pooling can be economical for screening, but inferential claims need unpooled replication or multiple independent pools treated as units."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Pooling material from several units before measurement destroys unit-level variation, leaving one pooled value per treatment and no basis for uncertainty. Pooling can be economical for screening, but inferential claims need unpooled replication or multiple independent pools treated as units. When pooling is necessary, replicate the pools. Otherwise the experiment measures a difference without any way to judge its reliability. Define experimental unit. The smallest entity independently assigned to treatment; its count is the true n. Subsamples versus replicates? Subsamples measure one unit precisely; replicates are independent units that estimate treatment variation. What does pseudoreplication do to p-values? It understates standard errors by counting correlated subsamples as independent, manufacturing significance. Technical versus biological replicates? Technical repeats estimate assay noise on same material; biological replicates are independent units. Where does power come from in nested designs? Mainly the number of independent units; subsampling has diminishing returns once units are measured well. What is intraclass correlation? The resemblance among subsamples within a unit, which reduces effective sample size. One tank per treatment, 100 fish each: n? One per treatment; treatment is confounded with tank and no test is possible. What should blinding reports specify? Who was blinded, to what, and until when; partial blinding leaves specific bias channels open. What do reporting checklists like ARRIVE expose? Unit counts, allocation, blinding, and exclusions, making the true n auditable."
-     }
-    ]
-   }
-  },
   "fingerprint": "37abf46d573fc1799419217ffeb7804a8b1ea9f76727eded71e966161f96fa35"
  },
  {
@@ -17027,7 +8904,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
   "sectionId": "foundations",
   "title": "Reproducibility & inference in biology: history, incentives & open practices",
   "question": "Why do published findings sometimes fail to replicate, and what practices actually improve the odds?",
-  "summary": "Inference standards in biology were built historically: controls against contamination, randomization and replication formalized by Fisher, and modern open practices responding to documented replication failures. Incentives shape error rates as surely as statistics do; preregistration, reporting checklists, and data sharing are structural countermeasures.",
   "entry": {
    "invitation": "A finding that cannot be reproduced was, evidentially, never quite a finding. The field has learned this repeatedly, at cost.",
    "whyItMatters": "Every track of this site cites literature whose reliability varies. Understanding why replication fails, low power, flexibility, incentives, and which reforms have evidence behind them, turns vague skepticism into calibrated trust. It also prepares learners to produce work others can build on.",
@@ -17052,9 +8928,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "campbell13",
         "locator": "scientific inquiry chapters"
        }
-      ],
-      "claimIds": [
-       "C01"
       ]
      },
      {
@@ -17065,9 +8938,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "whitlock3",
         "locator": "experimental design chapters"
        }
-      ],
-      "claimIds": [
-       "C02"
       ]
      },
      {
@@ -17078,9 +8948,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "nih-rigor",
         "locator": "resource authentication guidance"
        }
-      ],
-      "claimIds": [
-       "C03"
       ]
      },
      {
@@ -17091,9 +8958,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "motulsky4",
         "locator": "power and publication chapters"
        }
-      ],
-      "claimIds": [
-       "C04"
       ]
      }
     ]
@@ -17110,9 +8974,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "baker2016",
         "locator": "Nature 533, 452-454"
        }
-      ],
-      "claimIds": [
-       "C05"
       ]
      },
      {
@@ -17123,9 +8984,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "nih-rigor",
         "locator": "rigor and reproducibility guidance"
        }
-      ],
-      "claimIds": [
-       "C06"
       ]
      },
      {
@@ -17136,9 +8994,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "arrive2020",
         "locator": "ARRIVE guidelines 2.0"
        }
-      ],
-      "claimIds": [
-       "C07"
       ]
      },
      {
@@ -17149,9 +9004,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "nih-rigor",
         "locator": "rigor and reproducibility guidance"
        }
-      ],
-      "claimIds": [
-       "C08"
       ]
      }
     ]
@@ -17168,9 +9020,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "whitlock3",
         "locator": "replication discussions"
        }
-      ],
-      "claimIds": [
-       "C09"
       ]
      },
      {
@@ -17181,9 +9030,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "motulsky4",
         "locator": "meta-analysis discussions"
        }
-      ],
-      "claimIds": [
-       "C10"
       ]
      },
      {
@@ -17194,9 +9040,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "nih-rigor",
         "locator": "rigor and reproducibility guidance"
        }
-      ],
-      "claimIds": [
-       "C11"
       ]
      }
     ]
@@ -17213,9 +9056,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "motulsky4",
         "locator": "power and replication chapters"
        }
-      ],
-      "claimIds": [
-       "C12"
       ]
      },
      {
@@ -17226,9 +9066,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "whitlock3",
         "locator": "design and inference discussions"
        }
-      ],
-      "claimIds": [
-       "C13"
       ]
      },
      {
@@ -17239,9 +9076,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "baker2016",
         "locator": "Nature 533, 452-454"
        }
-      ],
-      "claimIds": [
-       "C14"
       ]
      }
     ]
@@ -17350,9 +9184,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "campbell13",
       "locator": "scientific inquiry chapters"
      }
-    ],
-    "claimIds": [
-     "C01"
     ]
    },
    {
@@ -17364,9 +9195,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "whitlock3",
       "locator": "design chapters"
      }
-    ],
-    "claimIds": [
-     "C02"
     ]
    },
    {
@@ -17378,9 +9206,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "nih-rigor",
       "locator": "authentication guidance"
      }
-    ],
-    "claimIds": [
-     "C03"
     ]
    },
    {
@@ -17392,9 +9217,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "motulsky4",
       "locator": "power chapters"
      }
-    ],
-    "claimIds": [
-     "C04"
     ]
    },
    {
@@ -17406,9 +9228,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "baker2016",
       "locator": "Nature 533"
      }
-    ],
-    "claimIds": [
-     "C05"
     ]
    },
    {
@@ -17420,9 +9239,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "nih-rigor",
       "locator": "rigor guidance"
      }
-    ],
-    "claimIds": [
-     "C06"
     ]
    },
    {
@@ -17434,9 +9250,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "arrive2020",
       "locator": "ARRIVE 2.0"
      }
-    ],
-    "claimIds": [
-     "C07"
     ]
    },
    {
@@ -17448,9 +9261,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "whitlock3",
       "locator": "replication discussions"
      }
-    ],
-    "claimIds": [
-     "C08"
     ]
    },
    {
@@ -17462,9 +9272,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "whitlock3",
       "locator": "inference discussions"
      }
-    ],
-    "claimIds": [
-     "C09"
     ]
    }
   ],
@@ -17485,9 +9292,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "baker2016",
       "locator": "Nature 533"
      }
-    ],
-    "claimIds": [
-     "C01"
     ]
    },
    {
@@ -17506,9 +9310,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "motulsky4",
       "locator": "power chapters"
      }
-    ],
-    "claimIds": [
-     "C03"
     ]
    },
    {
@@ -17527,9 +9328,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "nih-rigor",
       "locator": "rigor guidance"
      }
-    ],
-    "claimIds": [
-     "C05"
     ]
    },
    {
@@ -17548,9 +9346,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "whitlock3",
       "locator": "inference discussions"
      }
-    ],
-    "claimIds": [
-     "C07"
     ]
    },
    {
@@ -17569,9 +9364,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "nih-rigor",
       "locator": "rigor guidance"
      }
-    ],
-    "claimIds": [
-     "C09"
     ]
    },
    {
@@ -17590,9 +9382,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "motulsky4",
       "locator": "meta-analysis discussions"
      }
-    ],
-    "claimIds": [
-     "C11"
     ]
    },
    {
@@ -17611,9 +9400,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "motulsky4",
       "locator": "replication chapters"
      }
-    ],
-    "claimIds": [
-     "C13"
     ]
    }
   ],
@@ -17675,424 +9461,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
     "note": "reporting checklist exemplar"
    }
   ],
-  "lecture": {
-   "short": {
-    "slides": [
-     {
-      "chapter": "The question",
-      "title": "Reproducibility & inference in biology: history, incentives & open practices",
-      "items": [
-       [
-        "Reproducibility & inference in biology: history, incentives & open practices",
-        "A finding that cannot be reproduced was, evidentially, never quite a finding."
-       ],
-       [
-        "The question",
-        "The field has learned this repeatedly, at cost."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "A finding that cannot be reproduced was, evidentially, never quite a finding. The field has learned this repeatedly, at cost. Every track of this site cites literature whose reliability varies. Understanding why replication fails, low power, flexibility, incentives, and which reforms have evidence behind them, turns vague skepticism into calibrated trust. It also prepares learners to produce work others can build on. A finding that cannot be reproduced was, evidentially, never quite a finding. The field has learned this repeatedly, at cost. Biological inference hardened through episodes: germ-theory work required controls excluding contamination; Fisher formalized randomization, replication, and blocking for field experiments; molecular biology added authentication of materials. Recent decades documented that many published effects shrink or vanish on replication, driven by low power, analytic flexibility, selective reporting, and incentives rewarding novelty over correctness. A 2016 Nature survey of 1,576 researchers reported widespread experience of failed reproduction, as self-report rather than a measured rate. Countermeasures include preregistration of hypotheses and analyses, reporting checklists such as ARRIVE, data and code sharing, and replication studies themselves. None is magic; together they change incentives and make errors findable."
-     },
-     {
-      "chapter": "Core mechanism",
-      "title": "Fisher formalized design for noisy field experiments",
-      "items": [
-       [
-        "Fisher formalized design for noisy field experiments",
-        "Fisher's work on agricultural experiments in the 1920s and 1930s formalized randomization, replication, and blocking, with analysis of variance to partition variation among sources."
-       ],
-       [
-        "Core mechanism",
-        "Randomization's justification, breaking confounding and licensing probability statements, remains the foundation taught in the design unit."
-       ],
-       [
-        "Inference standards accumulated by failure",
-        "Each era's standards answer its characteristic failure: contamination, confounding in field plots, misidentified materials, and flexible analysis under novelty incentives."
-       ]
-      ],
-      "diagramId": "d1",
-      "narration": "Fisher's work on agricultural experiments in the 1920s and 1930s formalized randomization, replication, and blocking, with analysis of variance to partition variation among sources. Randomization's justification, breaking confounding and licensing probability statements, remains the foundation taught in the design unit. Whitlock and Schluter's treatment of design descends directly from this framework. Modern extensions, mixed models and causal diagrams, refine rather than replace it. Each era's standards answer its characteristic failure: contamination, confounding in field plots, misidentified materials, and flexible analysis under novelty incentives. The diagram runs from Germ-theory controls (exclude contamination rivals) to Fisherian design (randomize, replicate, block) to Authentication (materials are what is claimed) to Open practices (preregister, report, share)."
-     },
-     {
-      "chapter": "A second mechanism",
-      "title": "Incentives select for novelty over correctness",
-      "items": [
-       [
-        "Incentives select for novelty over correctness",
-        "Careers, funding, and journal prestige reward novel, positive, clean stories over replication, null results, and messy robustness checks."
-       ],
-       [
-        "A second mechanism",
-        "Rational researchers responding to these incentives produce a literature biased toward striking claims."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Careers, funding, and journal prestige reward novel, positive, clean stories over replication, null results, and messy robustness checks. Rational researchers responding to these incentives produce a literature biased toward striking claims. Baker's 2016 Nature survey of 1,576 researchers documented widespread self-reported experience of irreproducibility and perceived causes including selective reporting and pressure to publish; as a journal-run survey it measures attitudes and experience, not a field's replication rate. Incentive diagnosis points to structural, not merely educational, remedies."
-     },
-     {
-      "chapter": "The quantitative picture",
-      "title": "Preregistration fixes hypotheses before data",
-      "items": [
-       [
-        "Preregistration fixes hypotheses before data",
-        "Registering hypotheses, primary outcomes, and analysis plans before data collection, or before unblinding, separates confirmation from exploration and makes outcome switching visible."
-       ],
-       [
-        "The quantitative picture",
-        "Registered Reports extend this: journals review and accept designs before results exist, removing the novelty filter at the publication decision."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Registering hypotheses, primary outcomes, and analysis plans before data collection, or before unblinding, separates confirmation from exploration and makes outcome switching visible. Registered Reports extend this: journals review and accept designs before results exist, removing the novelty filter at the publication decision. Preregistration does not forbid exploration; it prices exploratory findings honestly. Its value is commitment made auditable by timestamp."
-     },
-     {
-      "chapter": "Working with quantities",
-      "title": "Replication studies are evidence, not insults",
-      "items": [
-       [
-        "Replication studies are evidence, not insults",
-        "Direct replication, repeating a study's methods as closely as possible, tests whether an effect survives independent execution; conceptual replication tests the claim by different methods."
-       ],
-       [
-        "Working with quantities",
-        "Both are normal science, and their results update confidence by Bayesian logic: strong original evidence plus successful replication is far stronger than either alone."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Direct replication, repeating a study's methods as closely as possible, tests whether an effect survives independent execution; conceptual replication tests the claim by different methods. Both are normal science, and their results update confidence by Bayesian logic: strong original evidence plus successful replication is far stronger than either alone. Failed replication does not automatically convict the original, since contexts differ, but it reprices the claim until the discrepancy is explained."
-     },
-     {
-      "chapter": "Evidence and limits",
-      "title": "Error: one failed replication refutes a field",
-      "items": [
-       [
-        "Error: one failed replication refutes a field",
-        "Single replications have their own power, fidelity, and context limits; a failed replication of a real effect is expected at rate one minus power."
-       ],
-       [
-        "Evidence and limits",
-        "Judging by one attempt repeats the significance-dichotomy error at field scale."
-       ],
-       [
-        "Preregistration workflow",
-        "Hypotheses, outcomes, and analysis are timestamped before data; deviations are reported as exploratory, keeping error rates priced correctly."
-       ]
-      ],
-      "diagramId": "d2",
-      "narration": "Single replications have their own power, fidelity, and context limits; a failed replication of a real effect is expected at rate one minus power. Judging by one attempt repeats the significance-dichotomy error at field scale. Evidence accumulates across original, replications, and syntheses, weighted by quality. Headlines announcing that a finding or field is dead usually outrun this arithmetic in both directions. Hypotheses, outcomes, and analysis are timestamped before data; deviations are reported as exploratory, keeping error rates priced correctly. The diagram runs from Hypothesis and design (primary outcome named) to Registration (timestamped plan) to Data collection (plan followed) to Analysis (confirmatory as planned) to Exploration (labeled exploratory)."
-     },
-     {
-      "chapter": "Takeaway",
-      "title": "Error: survey percentages as measured rates",
-      "items": [
-       [
-        "Error: survey percentages as measured rates",
-        "Quoting survey figures, such as shares of researchers reporting failed reproduction, as if they were measured replication rates for a field confuses self-report with audit."
-       ],
-       [
-        "Takeaway",
-        "Baker's Nature survey is evidence about experience and perceived causes among its 1,576 respondents."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Quoting survey figures, such as shares of researchers reporting failed reproduction, as if they were measured replication rates for a field confuses self-report with audit. Baker's Nature survey is evidence about experience and perceived causes among its 1,576 respondents. Measured rates require defined samples of studies and actual replication attempts. Keeping evidence types straight is the same discipline this track applies to every other number."
-     },
-     {
-      "chapter": "Takeaway",
-      "title": "Preregistration separates prediction from storytelling",
-      "items": [
-       [
-        "Preregistration separates prediction from storytelling",
-        "A preregistration-style plan fixes, before data collection, the primary outcome and its timing, the experimental unit and sample size with a power rationale, randomization and blinding procedures, exclusion rules, and the primary analysis, while labeling everything else exploratory."
-       ],
-       [
-        "In this unit",
-        "The point is not bureaucracy; it is that human analysts, however honest, find patterns in noise and then remember the pattern as the hypothesis."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "A preregistration-style plan fixes, before data collection, the primary outcome and its timing, the experimental unit and sample size with a power rationale, randomization and blinding procedures, exclusion rules, and the primary analysis, while labeling everything else exploratory. The point is not bureaucracy; it is that human analysts, however honest, find patterns in noise and then remember the pattern as the hypothesis. Pre-specification breaks that loop by making the confirmatory test identifiable in advance, so its error rate means what it claims. Deviations are not forbidden, but they are reported as deviations, and results from unplanned analyses are presented as hypothesis-generating rather than hypothesis-confirming. This discipline also improves design itself, because writing the analysis plan in advance exposes underpowered comparisons, ambiguous outcomes, and unmeasurable endpoints while they can still be fixed cheaply. Registries and timestamped plans make the commitment verifiable rather than a matter of memory. The historical lesson behind these practices is that flexibility in analysis, multiplied across a literature that preferentially publishes positive results, inflates the apparent evidence for effects that later shrink or vanish. Preregistration does not guarantee truth; it guarantees that the test performed is the test whose error rates were advertised, which is the minimum a reader needs to weigh a claim. Inference standards in biology were built historically: controls against contamination, randomization and replication formalized by Fisher, and modern open practices responding to documented replication failures. Incentives shape error rates as surely as statistics do; preregistration, reporting checklists, and data sharing are structural countermeasures."
-     }
-    ]
-   },
-   "deep": {
-    "slides": [
-     {
-      "chapter": "How it works",
-      "title": "Controls were learned from contamination and rival causes",
-      "items": [
-       [
-        "Controls were learned from contamination and rival causes",
-        "Nineteenth-century germ-theory disputes turned on excluding rival explanations: spontaneous generation claims collapsed when sterilization and sealed controls removed contamination routes."
-       ],
-       [
-        "How it works",
-        "The lesson generalizes: an effect is only as convincing as the alternatives the design excludes."
-       ],
-       [
-        "Inference standards accumulated by failure",
-        "Each era's standards answer its characteristic failure: contamination, confounding in field plots, misidentified materials, and flexible analysis under novelty incentives."
-       ]
-      ],
-      "diagramId": "d1",
-      "narration": "A finding that cannot be reproduced was, evidentially, never quite a finding. The field has learned this repeatedly, at cost. Every track of this site cites literature whose reliability varies. Understanding why replication fails, low power, flexibility, incentives, and which reforms have evidence behind them, turns vague skepticism into calibrated trust. It also prepares learners to produce work others can build on. Biological inference hardened through episodes: germ-theory work required controls excluding contamination; Fisher formalized randomization, replication, and blocking for field experiments; molecular biology added authentication of materials. Recent decades documented that many published effects shrink or vanish on replication, driven by low power, analytic flexibility, selective reporting, and incentives rewarding novelty over correctness. A 2016 Nature survey of 1,576 researchers reported widespread experience of failed reproduction, as self-report rather than a measured rate. Countermeasures include preregistration of hypotheses and analyses, reporting checklists such as ARRIVE, data and code sharing, and replication studies themselves. None is magic; together they change incentives and make errors findable. For your own work, the actionable version is short: design for power at the true unit level, preregister confirmatory plans, and report methods completely enough to reconstruct. Share data and code, and treat replication, yours and others', as part of the result rather than a threat to it. Trust accumulates where these habits are visible. Nineteenth-century germ-theory disputes turned on excluding rival explanations: spontaneous generation claims collapsed when sterilization and sealed controls removed contamination routes. The lesson generalizes: an effect is only as convincing as the alternatives the design excludes. Campbell's history of scientific inquiry uses such episodes because the logic, control the rival cause or concede ambiguity, is identical in modern dress. Design standards are accumulated scar tissue from specific failures. Each era's standards answer its characteristic failure: contamination, confounding in field plots, misidentified materials, and flexible analysis under novelty incentives. The diagram runs from Germ-theory controls (exclude contamination rivals) to Fisherian design (randomize, replicate, block) to Authentication (materials are what is claimed) to Open practices (preregister, report, share)."
-     },
-     {
-      "chapter": "How it works",
-      "title": "Fisher formalized design for noisy field experiments",
-      "items": [
-       [
-        "Fisher formalized design for noisy field experiments",
-        "Fisher's work on agricultural experiments in the 1920s and 1930s formalized randomization, replication, and blocking, with analysis of variance to partition variation among sources."
-       ],
-       [
-        "How it works",
-        "Randomization's justification, breaking confounding and licensing probability statements, remains the foundation taught in the design unit."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Fisher's work on agricultural experiments in the 1920s and 1930s formalized randomization, replication, and blocking, with analysis of variance to partition variation among sources. Randomization's justification, breaking confounding and licensing probability statements, remains the foundation taught in the design unit. Whitlock and Schluter's treatment of design descends directly from this framework. Modern extensions, mixed models and causal diagrams, refine rather than replace it."
-     },
-     {
-      "chapter": "How it works",
-      "title": "Molecular era added authentication failures",
-      "items": [
-       [
-        "Molecular era added authentication failures",
-        "Cell-line misidentification, reagent variability, and antibody nonspecificity created a class of irreproducibility invisible to classical design: the materials were not what papers claimed."
-       ],
-       [
-        "How it works",
-        "The NIH rigor guidance's authentication area responds directly, requiring identity and validity checks for key resources."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Cell-line misidentification, reagent variability, and antibody nonspecificity created a class of irreproducibility invisible to classical design: the materials were not what papers claimed. The NIH rigor guidance's authentication area responds directly, requiring identity and validity checks for key resources. A perfectly randomized experiment on misidentified cells replicates the error faithfully. Provenance of materials is thus an inference issue, not housekeeping."
-     },
-     {
-      "chapter": "How it works",
-      "title": "Replication failures have statistical causes",
-      "items": [
-       [
-        "Replication failures have statistical causes",
-        "Low power plus significance filtering guarantees inflated published effects and frequent replication disappointment, by the winner's-curse mechanism from the power unit, without any misconduct."
-       ],
-       [
-        "How it works",
-        "Analytic flexibility, many defensible choices made after seeing data, inflates false positives further."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Low power plus significance filtering guarantees inflated published effects and frequent replication disappointment, by the winner's-curse mechanism from the power unit, without any misconduct. Analytic flexibility, many defensible choices made after seeing data, inflates false positives further. Selective reporting of outcomes and studies completes the statistical account. These mechanisms predict exactly the observed pattern: initial effects larger than replication effects, especially in small-study fields."
-     },
-     {
-      "chapter": "The quantitative picture",
-      "title": "Incentives select for novelty over correctness",
-      "items": [
-       [
-        "Incentives select for novelty over correctness",
-        "Careers, funding, and journal prestige reward novel, positive, clean stories over replication, null results, and messy robustness checks."
-       ],
-       [
-        "The quantitative picture",
-        "Rational researchers responding to these incentives produce a literature biased toward striking claims."
-       ],
-       [
-        "What did germ-theory controls teach?",
-        "Effects convince only when rival causes, such as contamination, are excluded by design."
-       ]
-      ],
-      "diagramId": "d1",
-      "narration": "Careers, funding, and journal prestige reward novel, positive, clean stories over replication, null results, and messy robustness checks. Rational researchers responding to these incentives produce a literature biased toward striking claims. Baker's 2016 Nature survey of 1,576 researchers documented widespread self-reported experience of irreproducibility and perceived causes including selective reporting and pressure to publish; as a journal-run survey it measures attitudes and experience, not a field's replication rate. Incentive diagnosis points to structural, not merely educational, remedies. Each era's standards answer its characteristic failure: contamination, confounding in field plots, misidentified materials, and flexible analysis under novelty incentives. The diagram runs from Germ-theory controls (exclude contamination rivals) to Fisherian design (randomize, replicate, block) to Authentication (materials are what is claimed) to Open practices (preregister, report, share)."
-     },
-     {
-      "chapter": "The quantitative picture",
-      "title": "Preregistration fixes hypotheses before data",
-      "items": [
-       [
-        "Preregistration fixes hypotheses before data",
-        "Registering hypotheses, primary outcomes, and analysis plans before data collection, or before unblinding, separates confirmation from exploration and makes outcome switching visible."
-       ],
-       [
-        "The quantitative picture",
-        "Registered Reports extend this: journals review and accept designs before results exist, removing the novelty filter at the publication decision."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Registering hypotheses, primary outcomes, and analysis plans before data collection, or before unblinding, separates confirmation from exploration and makes outcome switching visible. Registered Reports extend this: journals review and accept designs before results exist, removing the novelty filter at the publication decision. Preregistration does not forbid exploration; it prices exploratory findings honestly. Its value is commitment made auditable by timestamp."
-     },
-     {
-      "chapter": "The quantitative picture",
-      "title": "Reporting checklists make methods reconstructable",
-      "items": [
-       [
-        "Reporting checklists make methods reconstructable",
-        "ARRIVE 2.0 for animal research and similar guidelines specify reporting of design, sample size rationale, randomization, blinding, exclusions, and exact n."
-       ],
-       [
-        "The quantitative picture",
-        "Checklists attack the reconstructability failure: readers cannot evaluate what papers omit."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "ARRIVE 2.0 for animal research and similar guidelines specify reporting of design, sample size rationale, randomization, blinding, exclusions, and exact n. Checklists attack the reconstructability failure: readers cannot evaluate what papers omit. Compliance is imperfect and checklists cannot fix flawed designs, but complete reporting lets flaws be seen and meta-analyzed. The replication unit's audit habit depends on exactly this information being present."
-     },
-     {
-      "chapter": "The quantitative picture",
-      "title": "Data and code sharing enable verification",
-      "items": [
-       [
-        "Data and code sharing enable verification",
-        "Shared raw data and analysis code allow reanalysis, error detection, and reuse, converting trust-me claims into checkable ones."
-       ],
-       [
-        "The quantitative picture",
-        "Sharing also preserves the record against loss and enables synthesis across studies."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Shared raw data and analysis code allow reanalysis, error detection, and reuse, converting trust-me claims into checkable ones. Sharing also preserves the record against loss and enables synthesis across studies. Standards for metadata and identifiers determine whether shared material is actually usable. Funders and journals increasingly require sharing; the scientific argument is older than the mandates: evidence others cannot inspect is weaker evidence."
-     },
-     {
-      "chapter": "Evidence and limits",
-      "title": "Replication studies are evidence, not insults",
-      "items": [
-       [
-        "Replication studies are evidence, not insults",
-        "Direct replication, repeating a study's methods as closely as possible, tests whether an effect survives independent execution; conceptual replication tests the claim by different methods."
-       ],
-       [
-        "Evidence and limits",
-        "Both are normal science, and their results update confidence by Bayesian logic: strong original evidence plus successful replication is far stronger than either alone."
-       ],
-       [
-        "Preregistration workflow",
-        "Hypotheses, outcomes, and analysis are timestamped before data; deviations are reported as exploratory, keeping error rates priced correctly."
-       ]
-      ],
-      "diagramId": "d2",
-      "narration": "Direct replication, repeating a study's methods as closely as possible, tests whether an effect survives independent execution; conceptual replication tests the claim by different methods. Both are normal science, and their results update confidence by Bayesian logic: strong original evidence plus successful replication is far stronger than either alone. Failed replication does not automatically convict the original, since contexts differ, but it reprices the claim until the discrepancy is explained. Hypotheses, outcomes, and analysis are timestamped before data; deviations are reported as exploratory, keeping error rates priced correctly. The diagram runs from Hypothesis and design (primary outcome named) to Registration (timestamped plan) to Data collection (plan followed) to Analysis (confirmatory as planned) to Exploration (labeled exploratory)."
-     },
-     {
-      "chapter": "Evidence and limits",
-      "title": "Meta-analysis pools evidence with its biases",
-      "items": [
-       [
-        "Meta-analysis pools evidence with its biases",
-        "Combining studies quantitatively estimates average effects and heterogeneity across settings, weighting by precision."
-       ],
-       [
-        "Evidence and limits",
-        "Meta-analysis inherits publication bias: if null studies are missing, the pooled estimate is inflated, and funnel-plot and selection-model diagnostics probe this."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Combining studies quantitatively estimates average effects and heterogeneity across settings, weighting by precision. Meta-analysis inherits publication bias: if null studies are missing, the pooled estimate is inflated, and funnel-plot and selection-model diagnostics probe this. Heterogeneity is information about when effects vary, not merely noise. Done with pre-specified inclusion and bias checks, synthesis is the strongest summary a literature affords; done naively, it averages biases precisely."
-     },
-     {
-      "chapter": "Evidence and limits",
-      "title": "Open practices have evidence and limits",
-      "items": [
-       [
-        "Open practices have evidence and limits",
-        "Preregistration, Registered Reports, checklists, and sharing each target specific failure mechanisms and show measurable effects on reporting completeness and effect-size inflation in studied fields."
-       ],
-       [
-        "Evidence and limits",
-        "None guarantees truth: preregistered studies can be underpowered, shared data can be wrong, checklists can be gamed."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Preregistration, Registered Reports, checklists, and sharing each target specific failure mechanisms and show measurable effects on reporting completeness and effect-size inflation in studied fields. None guarantees truth: preregistered studies can be underpowered, shared data can be wrong, checklists can be gamed. The portfolio logic matters, multiple independent safeguards, each making different errors visible. Calibration means trusting work more when safeguards are present, not absolutely."
-     },
-     {
-      "chapter": "Worked reasoning",
-      "title": "Preregistration separates prediction from storytelling",
-      "items": [
-       [
-        "Preregistration separates prediction from storytelling",
-        "A preregistration-style plan fixes, before data collection, the primary outcome and its timing, the experimental unit and sample size with a power rationale, randomization and blinding procedures, exclusion rules, and the primary analysis, while labeling everything else exploratory."
-       ],
-       [
-        "In this unit",
-        "The point is not bureaucracy; it is that human analysts, however honest, find patterns in noise and then remember the pattern as the hypothesis."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "A preregistration-style plan fixes, before data collection, the primary outcome and its timing, the experimental unit and sample size with a power rationale, randomization and blinding procedures, exclusion rules, and the primary analysis, while labeling everything else exploratory. The point is not bureaucracy; it is that human analysts, however honest, find patterns in noise and then remember the pattern as the hypothesis. Pre-specification breaks that loop by making the confirmatory test identifiable in advance, so its error rate means what it claims. Deviations are not forbidden, but they are reported as deviations, and results from unplanned analyses are presented as hypothesis-generating rather than hypothesis-confirming. This discipline also improves design itself, because writing the analysis plan in advance exposes underpowered comparisons, ambiguous outcomes, and unmeasurable endpoints while they can still be fixed cheaply. Registries and timestamped plans make the commitment verifiable rather than a matter of memory. The historical lesson behind these practices is that flexibility in analysis, multiplied across a literature that preferentially publishes positive results, inflates the apparent evidence for effects that later shrink or vanish. Preregistration does not guarantee truth; it guarantees that the test performed is the test whose error rates were advertised, which is the minimum a reader needs to weigh a claim."
-     },
-     {
-      "chapter": "Worked reasoning",
-      "title": "What surveys of irreproducibility actually measure",
-      "items": [
-       [
-        "What surveys of irreproducibility actually measure",
-        "A headline claiming that most of biology cannot be reproduced, based on a survey in which eighty percent of respondents reported having failed to reproduce someone else's result at some point, commits a category error."
-       ],
-       [
-        "In this unit",
-        "The survey measures lifetime experience among self-selected respondents: over a career, encountering at least one failure is compatible with almost any underlying replication rate, including a high one."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "A headline claiming that most of biology cannot be reproduced, based on a survey in which eighty percent of respondents reported having failed to reproduce someone else's result at some point, commits a category error. The survey measures lifetime experience among self-selected respondents: over a career, encountering at least one failure is compatible with almost any underlying replication rate, including a high one. It does not measure the proportion of findings that are false, the proportion of replication attempts that fail, or the state of any particular field. Estimating an actual replication rate requires a defined sample of findings, pre-specified replication protocols with adequate power, and a stated criterion for success, which is why organized replication projects report rates for specific literatures under specific conditions rather than a single number for science. Those projects have found genuinely worrying rates in some areas and better ones in others, and the variation itself is informative about where methods, incentives, and effect sizes make findings fragile. Reading such claims critically means asking what was sampled, what counted as failure, and whether the denominator is attempts, findings, or careers. The reproducibility debate is important precisely because real fragility exists; inflating it with misread surveys makes the problem harder to locate and fix. Part A: For the hypothesis 'a stated supplement increases seedling growth rate under stated conditions,' draft a preregistration-style plan: primary outcome and measurement timing, experimental unit and n with power rationale, randomization and blinding, exclusion rules, primary analysis, and what will be labeled exploratory. Part B: A headline claims '80 percent of biology cannot be reproduced,' citing a survey in which 80 percent of respondents reported having failed to reproduce someone else's result at some point. Appraise the claim: what the survey measures, why the headline overstates it, and what evidence would measure an actual replication rate."
-     },
-     {
-      "chapter": "Common errors",
-      "title": "Error: one failed replication refutes a field",
-      "items": [
-       [
-        "Error: one failed replication refutes a field",
-        "Single replications have their own power, fidelity, and context limits; a failed replication of a real effect is expected at rate one minus power."
-       ],
-       [
-        "Common errors",
-        "Judging by one attempt repeats the significance-dichotomy error at field scale."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Single replications have their own power, fidelity, and context limits; a failed replication of a real effect is expected at rate one minus power. Judging by one attempt repeats the significance-dichotomy error at field scale. Evidence accumulates across original, replications, and syntheses, weighted by quality. Headlines announcing that a finding or field is dead usually outrun this arithmetic in both directions."
-     },
-     {
-      "chapter": "Common errors",
-      "title": "Error: reproducibility as a synonym for truth",
-      "items": [
-       [
-        "Error: reproducibility as a synonym for truth",
-        "A result can reproduce reliably and still be wrong about mechanism or generality: the same confounded design replicates its bias faithfully."
-       ],
-       [
-        "Common errors",
-        "Conversely, a true but context-sensitive effect may replicate inconsistently until moderators are understood."
-       ],
-       [
-        "Fisher's design contributions?",
-        "Randomization, replication, blocking, and analysis of variance for noisy experiments."
-       ]
-      ],
-      "diagramId": "d2",
-      "narration": "A result can reproduce reliably and still be wrong about mechanism or generality: the same confounded design replicates its bias faithfully. Conversely, a true but context-sensitive effect may replicate inconsistently until moderators are understood. Reproducibility is necessary infrastructure for cumulative science, not a truth certificate. Validity, design quality, and theory must be judged alongside repeatability. Both directions of the confusion appear in commentary, and both distort how evidence should accumulate. Hypotheses, outcomes, and analysis are timestamped before data; deviations are reported as exploratory, keeping error rates priced correctly. The diagram runs from Hypothesis and design (primary outcome named) to Registration (timestamped plan) to Data collection (plan followed) to Analysis (confirmatory as planned) to Exploration (labeled exploratory)."
-     },
-     {
-      "chapter": "Common errors",
-      "title": "Error: survey percentages as measured rates",
-      "items": [
-       [
-        "Error: survey percentages as measured rates",
-        "Quoting survey figures, such as shares of researchers reporting failed reproduction, as if they were measured replication rates for a field confuses self-report with audit."
-       ],
-       [
-        "Common errors",
-        "Baker's Nature survey is evidence about experience and perceived causes among its 1,576 respondents."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Quoting survey figures, such as shares of researchers reporting failed reproduction, as if they were measured replication rates for a field confuses self-report with audit. Baker's Nature survey is evidence about experience and perceived causes among its 1,576 respondents. Measured rates require defined samples of studies and actual replication attempts. Keeping evidence types straight is the same discipline this track applies to every other number. What did germ-theory controls teach? Effects convince only when rival causes, such as contamination, are excluded by design. Fisher's design contributions? Randomization, replication, blocking, and analysis of variance for noisy experiments. Why authentication in NIH rigor guidance? Misidentified cells and invalid reagents make flawless designs answer the wrong question. Statistical causes of replication failure? Low power with significance filtering, analytic flexibility, and selective reporting inflate published effects. What did Baker's 2016 survey measure? Self-reported experience and perceived causes among 1,576 researchers, not a measured replication rate. What does preregistration fix? Hypotheses, outcomes, and analysis before data, making outcome switching visible and pricing exploration honestly. What do reporting checklists attack? Non-reconstructable methods: missing n, randomization, blinding, and exclusion information. Direct versus conceptual replication? Direct repeats methods closely; conceptual tests the claim by different methods. Reproducible but wrong: how? The same confounded design replicates its bias faithfully; repeatability is not validity."
-     }
-    ]
-   }
-  },
   "fingerprint": "e687c926d2b478e3bb0265127de2bda61a0d3f468300a553b2b1fad582446a89"
  },
  {
@@ -18100,7 +9468,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
   "sectionId": "foundations",
   "title": "Sampling & estimation: populations, samples, standard error & confidence intervals",
   "question": "You measured thirty organisms. What, exactly, does that tell you about the population you did not measure?",
-  "summary": "Estimation connects a sample to a population through the sampling distribution: how much an estimate would wobble across repeated samples. Standard error measures that wobble, and confidence intervals turn it into a range of population values compatible with the data.",
   "entry": {
    "invitation": "You weigh thirty seedlings and average 4.2 grams. The population mean is not 4.2 grams, so what have you actually learned?",
    "whyItMatters": "Almost every biological number is an estimate from a sample: a mean growth rate, a prevalence, a fold-change. Readers who cannot separate the estimate from its uncertainty cannot judge whether two studies disagree, whether an effect is worth pursuing, or how much more data would help. Estimation is where probability becomes practical.",
@@ -18124,9 +9491,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "whitlock3",
         "locator": "sampling and estimation chapters"
        }
-      ],
-      "claimIds": [
-       "C01"
       ]
      },
      {
@@ -18137,9 +9501,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "whitlock3",
         "locator": "sampling chapters"
        }
-      ],
-      "claimIds": [
-       "C02"
       ]
      },
      {
@@ -18150,9 +9511,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "openstax-stats2e",
         "locator": "Ch. 7, The Central Limit Theorem"
        }
-      ],
-      "claimIds": [
-       "C03"
       ]
      },
      {
@@ -18163,9 +9521,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "motulsky4",
         "locator": "error bars and standard error chapters"
        }
-      ],
-      "claimIds": [
-       "C04"
       ]
      }
     ]
@@ -18182,9 +9537,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "openstax-stats2e",
         "locator": "Ch. 8, Confidence Intervals"
        }
-      ],
-      "claimIds": [
-       "C05"
       ]
      },
      {
@@ -18195,9 +9547,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "motulsky4",
         "locator": "confidence interval chapters"
        }
-      ],
-      "claimIds": [
-       "C06"
       ]
      },
      {
@@ -18208,9 +9557,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "openstax-stats2e",
         "locator": "Ch. 8, Confidence Intervals"
        }
-      ],
-      "claimIds": [
-       "C07"
       ]
      },
      {
@@ -18221,9 +9567,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "whitlock3",
         "locator": "bootstrap and resampling discussions"
        }
-      ],
-      "claimIds": [
-       "C08"
       ]
      }
     ]
@@ -18240,9 +9583,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "whitlock3",
         "locator": "estimation and design chapters"
        }
-      ],
-      "claimIds": [
-       "C09"
       ]
      },
      {
@@ -18253,9 +9593,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "nih-rigor",
         "locator": "rigor and reproducibility guidance"
        }
-      ],
-      "claimIds": [
-       "C10"
       ]
      },
      {
@@ -18266,9 +9603,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "motulsky4",
         "locator": "interpreting confidence intervals"
        }
-      ],
-      "claimIds": [
-       "C11"
       ]
      }
     ]
@@ -18285,9 +9619,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "motulsky4",
         "locator": "comparing groups chapters"
        }
-      ],
-      "claimIds": [
-       "C12"
       ]
      },
      {
@@ -18298,9 +9629,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "whitlock3",
         "locator": "data presentation chapters"
        }
-      ],
-      "claimIds": [
-       "C13"
       ]
      },
      {
@@ -18311,9 +9639,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "whitlock3",
         "locator": "sampling chapters"
        }
-      ],
-      "claimIds": [
-       "C14"
       ]
      }
     ]
@@ -18436,9 +9761,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "openstax-stats2e",
       "locator": "Ch. 8"
      }
-    ],
-    "claimIds": [
-     "C01"
     ]
    },
    {
@@ -18450,9 +9772,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "openstax-stats2e",
       "locator": "Ch. 7"
      }
-    ],
-    "claimIds": [
-     "C02"
     ]
    },
    {
@@ -18464,9 +9783,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "motulsky4",
       "locator": "standard error chapters"
      }
-    ],
-    "claimIds": [
-     "C03"
     ]
    },
    {
@@ -18478,9 +9794,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "motulsky4",
       "locator": "error bars chapters"
      }
-    ],
-    "claimIds": [
-     "C04"
     ]
    },
    {
@@ -18492,9 +9805,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "openstax-stats2e",
       "locator": "Ch. 8"
      }
-    ],
-    "claimIds": [
-     "C05"
     ]
    },
    {
@@ -18506,9 +9816,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "openstax-stats2e",
       "locator": "Ch. 8"
      }
-    ],
-    "claimIds": [
-     "C06"
     ]
    },
    {
@@ -18520,9 +9827,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "whitlock3",
       "locator": "bootstrap discussions"
      }
-    ],
-    "claimIds": [
-     "C07"
     ]
    },
    {
@@ -18534,9 +9838,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "whitlock3",
       "locator": "estimation chapters"
      }
-    ],
-    "claimIds": [
-     "C08"
     ]
    },
    {
@@ -18548,9 +9849,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "motulsky4",
       "locator": "confidence interval chapters"
      }
-    ],
-    "claimIds": [
-     "C09"
     ]
    }
   ],
@@ -18571,9 +9869,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "motulsky4",
       "locator": "standard error chapters"
      }
-    ],
-    "claimIds": [
-     "C01"
     ]
    },
    {
@@ -18592,9 +9887,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "openstax-stats2e",
       "locator": "Ch. 8"
      }
-    ],
-    "claimIds": [
-     "C03"
     ]
    },
    {
@@ -18613,9 +9905,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "motulsky4",
       "locator": "confidence interval chapters"
      }
-    ],
-    "claimIds": [
-     "C05"
     ]
    },
    {
@@ -18634,9 +9923,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "motulsky4",
       "locator": "comparing groups chapters"
      }
-    ],
-    "claimIds": [
-     "C07"
     ]
    },
    {
@@ -18655,9 +9941,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "whitlock3",
       "locator": "sampling chapters"
      }
-    ],
-    "claimIds": [
-     "C09"
     ]
    },
    {
@@ -18676,9 +9959,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "whitlock3",
       "locator": "bootstrap discussions"
      }
-    ],
-    "claimIds": [
-     "C11"
     ]
    },
    {
@@ -18697,9 +9977,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "motulsky4",
       "locator": "interpreting confidence intervals"
      }
-    ],
-    "claimIds": [
-     "C13"
     ]
    }
   ],
@@ -18748,424 +10025,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
     "note": "official guidance on design, biological variables, and authentication"
    }
   ],
-  "lecture": {
-   "short": {
-    "slides": [
-     {
-      "chapter": "The question",
-      "title": "Sampling & estimation: populations, samples, standard error & confidence intervals",
-      "items": [
-       [
-        "Sampling & estimation: populations, samples, standard error & confidence intervals",
-        "You weigh thirty seedlings and average 4.2 grams."
-       ],
-       [
-        "The question",
-        "The population mean is not 4.2 grams, so what have you actually learned?"
-       ]
-      ],
-      "diagramId": null,
-      "narration": "You weigh thirty seedlings and average 4.2 grams. The population mean is not 4.2 grams, so what have you actually learned? Almost every biological number is an estimate from a sample: a mean growth rate, a prevalence, a fold-change. Readers who cannot separate the estimate from its uncertainty cannot judge whether two studies disagree, whether an effect is worth pursuing, or how much more data would help. Estimation is where probability becomes practical. You weigh thirty seedlings and average 4.2 grams. The population mean is not 4.2 grams, so what have you actually learned? A sample is the set you measured; the population is the larger set you want to describe, and a parameter is a population quantity such as its true mean. Because a different sample would give a different estimate, estimates themselves have a distribution, called the sampling distribution. Its standard deviation is the standard error, which shrinks with the square root of sample size. A confidence interval uses the estimate and its standard error to give a range of parameter values reasonably compatible with the data."
-     },
-     {
-      "chapter": "Core mechanism",
-      "title": "Random sampling is what licenses generalization",
-      "items": [
-       [
-        "Random sampling is what licenses generalization",
-        "Inference from sample to population rests on how the sample was drawn."
-       ],
-       [
-        "Core mechanism",
-        "Random sampling, where every population member has a known chance of inclusion, makes the sample representative in expectation and makes sampling error calculable."
-       ],
-       [
-        "From population to estimate",
-        "Random sampling links the population parameter to the sample estimate; the sampling distribution quantifies how far apart they typically fall."
-       ]
-      ],
-      "diagramId": "d1",
-      "narration": "Inference from sample to population rests on how the sample was drawn. Random sampling, where every population member has a known chance of inclusion, makes the sample representative in expectation and makes sampling error calculable. Convenience samples, such as organisms nearest the path or patients at one clinic, may differ systematically in ways no sample size can repair. Larger biased samples estimate the wrong quantity more precisely, which is worse, not better, for decision-making. Random sampling links the population parameter to the sample estimate; the sampling distribution quantifies how far apart they typically fall. The diagram runs from Population (parameter, e.g. true mean) to Random sample (n measured individuals) to Estimate (sample mean) to Sampling distribution (estimates across repeats) to Interval (compatible parameter values)."
-     },
-     {
-      "chapter": "A second mechanism",
-      "title": "Precision grows with the square root of n",
-      "items": [
-       [
-        "Precision grows with the square root of n",
-        "Because standard error divides by the square root of sample size, quadrupling n only halves the uncertainty, and halving it again costs another factor of four."
-       ],
-       [
-        "A second mechanism",
-        "This diminishing return governs study design economics: beyond a point, better measurement or a better design beats more of the same observations."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Because standard error divides by the square root of sample size, quadrupling n only halves the uncertainty, and halving it again costs another factor of four. This diminishing return governs study design economics: beyond a point, better measurement or a better design beats more of the same observations. It also explains why small pilot studies estimate effects so poorly and why their point estimates should not anchor expectations for larger confirmatory work."
-     },
-     {
-      "chapter": "The quantitative picture",
-      "title": "Confidence intervals are ranges of compatible values",
-      "items": [
-       [
-        "Confidence intervals are ranges of compatible values",
-        "A confidence interval combines an estimate with its standard error to produce a range of parameter values that the data do not rule out at the stated level."
-       ],
-       [
-        "The quantitative picture",
-        "Reading intervals this way, as compatibility ranges, is more useful than treating them as pass-fail gates around a single value such as zero."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "A confidence interval combines an estimate with its standard error to produce a range of parameter values that the data do not rule out at the stated level. Reading intervals this way, as compatibility ranges, is more useful than treating them as pass-fail gates around a single value such as zero. Width is information: a wide interval honestly reports that the data say little."
-     },
-     {
-      "chapter": "Working with quantities",
-      "title": "Bias and variance are different failure modes",
-      "items": [
-       [
-        "Bias and variance are different failure modes",
-        "An estimator can be biased, systematically off target, or imprecise, scattered widely around the target, or both."
-       ],
-       [
-        "Working with quantities",
-        "Reporting a narrow interval around a biased estimate is the most dangerous combination in applied biology because it looks rigorous."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "An estimator can be biased, systematically off target, or imprecise, scattered widely around the target, or both. Reporting a narrow interval around a biased estimate is the most dangerous combination in applied biology because it looks rigorous. Design effort should therefore attack bias first and buy precision second."
-     },
-     {
-      "chapter": "Evidence and limits",
-      "title": "Error: overlapping intervals as a significance test",
-      "items": [
-       [
-        "Error: overlapping intervals as a significance test",
-        "Checking whether two 95 percent intervals overlap is a conservative substitute for testing their difference: intervals can overlap while the difference is still clearly distinguishable, because the standard error of a difference is smaller than the sum of separate margins."
-       ],
-       [
-        "Evidence and limits",
-        "The correct object is an interval for the difference itself."
-       ],
-       [
-        "Standard error shrinks as 1/sqrt(n)",
-        "Computed standard error for a standard deviation of 10: quadrupling sample size halves uncertainty, the diminishing return that shapes design budgets."
-       ]
-      ],
-      "diagramId": "d2",
-      "narration": "Checking whether two 95 percent intervals overlap is a conservative substitute for testing their difference: intervals can overlap while the difference is still clearly distinguishable, because the standard error of a difference is smaller than the sum of separate margins. The correct object is an interval for the difference itself. Eyeballing overlap systematically under-detects real differences and is especially misleading when sample sizes differ between groups. Computed standard error for a standard deviation of 10: quadrupling sample size halves uncertainty, the diminishing return that shapes design budgets."
-     },
-     {
-      "chapter": "Takeaway",
-      "title": "Error: treating a convenience sample as a population",
-      "items": [
-       [
-        "Error: treating a convenience sample as a population",
-        "Organisms collected where access was easy, sequences already in a database, and volunteers who answered an advertisement are all convenience samples."
-       ],
-       [
-        "Takeaway",
-        "Estimates from them describe, at best, the subpopulation that the convenience mechanism selects."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Organisms collected where access was easy, sequences already in a database, and volunteers who answered an advertisement are all convenience samples. Estimates from them describe, at best, the subpopulation that the convenience mechanism selects. Generalizing beyond it requires an argument that selection is unrelated to the quantity measured, an argument that must be made explicitly and defended with evidence. Sample size is silent on this question; only the sampling mechanism speaks to it."
-     },
-     {
-      "chapter": "Takeaway",
-      "title": "Intervals describe compatibility, not certainty",
-      "items": [
-       [
-        "Intervals describe compatibility, not certainty",
-        "A sample of twenty seedling masses averaging 4.06 grams with standard deviation near 0.97 gives a standard error near 0.22 grams, and a bootstrap percentile interval for the mean of roughly 3.65 to 4.50 grams."
-       ],
-       [
-        "In this unit",
-        "The interval claims that population means inside that range are reasonably compatible with the observed data under the sampling model, while means far outside are not."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "A sample of twenty seedling masses averaging 4.06 grams with standard deviation near 0.97 gives a standard error near 0.22 grams, and a bootstrap percentile interval for the mean of roughly 3.65 to 4.50 grams. The interval claims that population means inside that range are reasonably compatible with the observed data under the sampling model, while means far outside are not. It does not claim that ninety-five percent of seedlings fall in that range, which confuses the precision of the mean with the spread of individuals, nor that there is a ninety-five percent probability the true mean is inside this particular interval in the frequentist sense, since the mean is fixed and the interval is the random object. The bootstrap earns its place by approximating the sampling distribution from the data themselves, resampling with replacement to mimic drawing new samples, and it works well when the sample represents the population and observations are independent. It cannot repair biased sampling, clustered observations treated as independent, or a sample too small to contain the population's variety. Standard error shrinks with the square root of sample size, so quadrupling n halves the interval width, a diminishing return that should inform how much sampling a question deserves. Report the estimate, the interval, the sample size, and the sampling scheme together; any one alone invites misreading. Estimation connects a sample to a population through the sampling distribution: how much an estimate would wobble across repeated samples. Standard error measures that wobble, and confidence intervals turn it into a range of population values compatible with the data."
-     }
-    ]
-   },
-   "deep": {
-    "slides": [
-     {
-      "chapter": "How it works",
-      "title": "Population, sample, parameter, estimate: four different things",
-      "items": [
-       [
-        "Population, sample, parameter, estimate: four different things",
-        "The population is the collection the claim is about, the sample is the part actually measured, a parameter is a fixed population quantity, and an estimate is the sample-based guess at it."
-       ],
-       [
-        "How it works",
-        "Keeping the four apart prevents most estimation confusion: the sample mean is known exactly, the population mean is not, and the gap between them is sampling error."
-       ],
-       [
-        "From population to estimate",
-        "Random sampling links the population parameter to the sample estimate; the sampling distribution quantifies how far apart they typically fall."
-       ]
-      ],
-      "diagramId": "d1",
-      "narration": "You weigh thirty seedlings and average 4.2 grams. The population mean is not 4.2 grams, so what have you actually learned? Almost every biological number is an estimate from a sample: a mean growth rate, a prevalence, a fold-change. Readers who cannot separate the estimate from its uncertainty cannot judge whether two studies disagree, whether an effect is worth pursuing, or how much more data would help. Estimation is where probability becomes practical. A sample is the set you measured; the population is the larger set you want to describe, and a parameter is a population quantity such as its true mean. Because a different sample would give a different estimate, estimates themselves have a distribution, called the sampling distribution. Its standard deviation is the standard error, which shrinks with the square root of sample size. A confidence interval uses the estimate and its standard error to give a range of parameter values reasonably compatible with the data. A 95 percent interval comes from a procedure that captures the true parameter in 95 percent of repeated samples; it is not a 95 percent probability statement about this one interval. In practice, always ask three questions of any reported average: from what population was the sample drawn, how was it selected, and how large is the standard error? Those answers determine whether the number can be compared with other studies, combined with them, or used to plan the next round of measurement with any confidence. The population is the collection the claim is about, the sample is the part actually measured, a parameter is a fixed population quantity, and an estimate is the sample-based guess at it. Keeping the four apart prevents most estimation confusion: the sample mean is known exactly, the population mean is not, and the gap between them is sampling error. Whitlock and Schluter stress that the population must be defined by the scientific question, not retrofitted to whatever was convenient to measure. Random sampling links the population parameter to the sample estimate; the sampling distribution quantifies how far apart they typically fall. The diagram runs from Population (parameter, e.g. true mean) to Random sample (n measured individuals) to Estimate (sample mean) to Sampling distribution (estimates across repeats) to Interval (compatible parameter values)."
-     },
-     {
-      "chapter": "How it works",
-      "title": "Random sampling is what licenses generalization",
-      "items": [
-       [
-        "Random sampling is what licenses generalization",
-        "Inference from sample to population rests on how the sample was drawn."
-       ],
-       [
-        "How it works",
-        "Random sampling, where every population member has a known chance of inclusion, makes the sample representative in expectation and makes sampling error calculable."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Inference from sample to population rests on how the sample was drawn. Random sampling, where every population member has a known chance of inclusion, makes the sample representative in expectation and makes sampling error calculable. Convenience samples, such as organisms nearest the path or patients at one clinic, may differ systematically in ways no sample size can repair. Larger biased samples estimate the wrong quantity more precisely, which is worse, not better, for decision-making."
-     },
-     {
-      "chapter": "How it works",
-      "title": "The sampling distribution is the engine of estimation",
-      "items": [
-       [
-        "The sampling distribution is the engine of estimation",
-        "Imagine repeating the study many times, drawing a fresh sample each time and computing the estimate."
-       ],
-       [
-        "How it works",
-        "The distribution of those estimates is the sampling distribution, and its spread is the uncertainty of any single estimate."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Imagine repeating the study many times, drawing a fresh sample each time and computing the estimate. The distribution of those estimates is the sampling distribution, and its spread is the uncertainty of any single estimate. This imagined repetition is not a fiction for its own sake: it is how standard errors and intervals get their meaning. Every inferential statement in this track can be translated back into a claim about this distribution."
-     },
-     {
-      "chapter": "How it works",
-      "title": "Standard error measures estimate wobble, not data spread",
-      "items": [
-       [
-        "Standard error measures estimate wobble, not data spread",
-        "The standard deviation describes how individual observations scatter; the standard error describes how the estimate, usually a mean, would scatter across repeated samples."
-       ],
-       [
-        "How it works",
-        "For a mean, standard error equals the standard deviation divided by the square root of sample size."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "The standard deviation describes how individual observations scatter; the standard error describes how the estimate, usually a mean, would scatter across repeated samples. For a mean, standard error equals the standard deviation divided by the square root of sample size. Error bars that mix the two quantities mislead in opposite directions, so a figure must say which one it shows."
-     },
-     {
-      "chapter": "The quantitative picture",
-      "title": "Precision grows with the square root of n",
-      "items": [
-       [
-        "Precision grows with the square root of n",
-        "Because standard error divides by the square root of sample size, quadrupling n only halves the uncertainty, and halving it again costs another factor of four."
-       ],
-       [
-        "The quantitative picture",
-        "This diminishing return governs study design economics: beyond a point, better measurement or a better design beats more of the same observations."
-       ],
-       [
-        "Parameter versus estimate?",
-        "A parameter is the fixed population quantity; an estimate is the sample-based guess, which varies across samples."
-       ]
-      ],
-      "diagramId": "d1",
-      "narration": "Because standard error divides by the square root of sample size, quadrupling n only halves the uncertainty, and halving it again costs another factor of four. This diminishing return governs study design economics: beyond a point, better measurement or a better design beats more of the same observations. It also explains why small pilot studies estimate effects so poorly and why their point estimates should not anchor expectations for larger confirmatory work. Random sampling links the population parameter to the sample estimate; the sampling distribution quantifies how far apart they typically fall. The diagram runs from Population (parameter, e.g. true mean) to Random sample (n measured individuals) to Estimate (sample mean) to Sampling distribution (estimates across repeats) to Interval (compatible parameter values)."
-     },
-     {
-      "chapter": "The quantitative picture",
-      "title": "Confidence intervals are ranges of compatible values",
-      "items": [
-       [
-        "Confidence intervals are ranges of compatible values",
-        "A confidence interval combines an estimate with its standard error to produce a range of parameter values that the data do not rule out at the stated level."
-       ],
-       [
-        "The quantitative picture",
-        "Reading intervals this way, as compatibility ranges, is more useful than treating them as pass-fail gates around a single value such as zero."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "A confidence interval combines an estimate with its standard error to produce a range of parameter values that the data do not rule out at the stated level. Reading intervals this way, as compatibility ranges, is more useful than treating them as pass-fail gates around a single value such as zero. Width is information: a wide interval honestly reports that the data say little."
-     },
-     {
-      "chapter": "The quantitative picture",
-      "title": "The 95 percent belongs to the procedure",
-      "items": [
-       [
-        "The 95 percent belongs to the procedure",
-        "A 95 percent confidence interval is produced by a procedure that would capture the true parameter in 95 percent of repeated samples."
-       ],
-       [
-        "The quantitative picture",
-        "For the one interval in hand, the parameter is either inside or outside; frequentist theory assigns no probability to that single case."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "A 95 percent confidence interval is produced by a procedure that would capture the true parameter in 95 percent of repeated samples. For the one interval in hand, the parameter is either inside or outside; frequentist theory assigns no probability to that single case. The practical reading is calibration: intervals built this way are right at the advertised rate across many studies, so a single interval deserves trust proportional to that track record and to the design behind it."
-     },
-     {
-      "chapter": "The quantitative picture",
-      "title": "Bootstrap resampling estimates uncertainty from the data",
-      "items": [
-       [
-        "Bootstrap resampling estimates uncertainty from the data",
-        "The bootstrap approximates the sampling distribution by resampling the observed data with replacement, recomputing the estimate thousands of times, and measuring the spread of those recomputations."
-       ],
-       [
-        "The quantitative picture",
-        "It works for medians, ratios, and other quantities without tidy formulas, and it makes the sampling-distribution idea tangible."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "The bootstrap approximates the sampling distribution by resampling the observed data with replacement, recomputing the estimate thousands of times, and measuring the spread of those recomputations. It works for medians, ratios, and other quantities without tidy formulas, and it makes the sampling-distribution idea tangible. Its limit is fundamental: resampling cannot invent population members the original sample missed, so a biased or tiny sample yields a confidently wrong bootstrap distribution."
-     },
-     {
-      "chapter": "Evidence and limits",
-      "title": "Bias and variance are different failure modes",
-      "items": [
-       [
-        "Bias and variance are different failure modes",
-        "An estimator can be biased, systematically off target, or imprecise, scattered widely around the target, or both."
-       ],
-       [
-        "Evidence and limits",
-        "Reporting a narrow interval around a biased estimate is the most dangerous combination in applied biology because it looks rigorous."
-       ],
-       [
-        "Standard error shrinks as 1/sqrt(n)",
-        "Computed standard error for a standard deviation of 10: quadrupling sample size halves uncertainty, the diminishing return that shapes design budgets."
-       ]
-      ],
-      "diagramId": "d2",
-      "narration": "An estimator can be biased, systematically off target, or imprecise, scattered widely around the target, or both. Reporting a narrow interval around a biased estimate is the most dangerous combination in applied biology because it looks rigorous. Design effort should therefore attack bias first and buy precision second. Computed standard error for a standard deviation of 10: quadrupling sample size halves uncertainty, the diminishing return that shapes design budgets."
-     },
-     {
-      "chapter": "Evidence and limits",
-      "title": "Estimates need their uncertainty to be usable",
-      "items": [
-       [
-        "Estimates need their uncertainty to be usable",
-        "A point estimate without an interval cannot be compared across studies, combined in a synthesis, or used to plan the next experiment, because its weight is unknown."
-       ],
-       [
-        "Evidence and limits",
-        "Two studies with identical means and very different intervals support very different conclusions."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "A point estimate without an interval cannot be compared across studies, combined in a synthesis, or used to plan the next experiment, because its weight is unknown. Two studies with identical means and very different intervals support very different conclusions. Journals and funders increasingly require interval reporting for this reason, and the NIH rigor guidance treats transparent reporting of design and analysis as part of the evidence itself. The estimate and its uncertainty are one result, not a result plus decoration."
-     },
-     {
-      "chapter": "Evidence and limits",
-      "title": "What the interval does not claim",
-      "items": [
-       [
-        "What the interval does not claim",
-        "An interval for a mean does not describe where individual organisms fall, does not guarantee the next sample mean lands inside it, and does not by itself establish biological importance."
-       ],
-       [
-        "Evidence and limits",
-        "A narrow interval around a trivial effect is precise evidence of triviality."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "An interval for a mean does not describe where individual organisms fall, does not guarantee the next sample mean lands inside it, and does not by itself establish biological importance. A narrow interval around a trivial effect is precise evidence of triviality. Conversely a wide interval spanning zero also spans large effects, so it is weak evidence about everything, not evidence of no effect. Each misreading substitutes a simpler story for the compatibility statement the interval actually makes."
-     },
-     {
-      "chapter": "Worked reasoning",
-      "title": "Intervals describe compatibility, not certainty",
-      "items": [
-       [
-        "Intervals describe compatibility, not certainty",
-        "A sample of twenty seedling masses averaging 4.06 grams with standard deviation near 0.97 gives a standard error near 0.22 grams, and a bootstrap percentile interval for the mean of roughly 3.65 to 4.50 grams."
-       ],
-       [
-        "In this unit",
-        "The interval claims that population means inside that range are reasonably compatible with the observed data under the sampling model, while means far outside are not."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "A sample of twenty seedling masses averaging 4.06 grams with standard deviation near 0.97 gives a standard error near 0.22 grams, and a bootstrap percentile interval for the mean of roughly 3.65 to 4.50 grams. The interval claims that population means inside that range are reasonably compatible with the observed data under the sampling model, while means far outside are not. It does not claim that ninety-five percent of seedlings fall in that range, which confuses the precision of the mean with the spread of individuals, nor that there is a ninety-five percent probability the true mean is inside this particular interval in the frequentist sense, since the mean is fixed and the interval is the random object. The bootstrap earns its place by approximating the sampling distribution from the data themselves, resampling with replacement to mimic drawing new samples, and it works well when the sample represents the population and observations are independent. It cannot repair biased sampling, clustered observations treated as independent, or a sample too small to contain the population's variety. Standard error shrinks with the square root of sample size, so quadrupling n halves the interval width, a diminishing return that should inform how much sampling a question deserves. Report the estimate, the interval, the sample size, and the sampling scheme together; any one alone invites misreading."
-     },
-     {
-      "chapter": "Worked reasoning",
-      "title": "Bias does not shrink with sample size",
-      "items": [
-       [
-        "Bias does not shrink with sample size",
-        "Random sampling error shrinks as samples grow, but selection bias, measurement bias, and confounding do not, which is why a huge biased sample is precisely wrong rather than approximately right."
-       ],
-       [
-        "In this unit",
-        "If seedlings were measured only where they were easy to reach, or only survivors were weighed, the mean estimates that selected subpopulation no matter how many are measured, and the interval narrows around the wrong target."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Random sampling error shrinks as samples grow, but selection bias, measurement bias, and confounding do not, which is why a huge biased sample is precisely wrong rather than approximately right. If seedlings were measured only where they were easy to reach, or only survivors were weighed, the mean estimates that selected subpopulation no matter how many are measured, and the interval narrows around the wrong target. The same logic governs surveys, convenience samples of patients, and cell lines standing in for tissues. Precision is therefore a property of the estimator, while validity is a property of the design, and conflating them is the central sampling error in published work. Stratification and random sampling from a defined frame are design tools against selection bias; calibration and blinding address measurement bias; neither is replaced by n. When reading an estimate, ask who or what could enter the sample, who was excluded or lost, and whether the target population matches the sampled one. A modest random sample with a wide interval often supports a conclusion better than an enormous convenience sample with a narrow one, because the wide interval honestly represents uncertainty while the narrow one conceals a bias of unknown size. Estimation begins before arithmetic, at the moment the sampling frame is chosen. Synthetic data, seedling mass in grams: [3.1, 4.8, 2.9, 5.2, 4.0, 3.7, 6.1, 3.3, 4.4, 2.6, 5.0, 3.9, 4.6, 3.0, 5.5, 4.1, 3.8, 2.8, 4.9, 3.5]. Write code to compute the mean, standard deviation, and standard error; bootstrap 10,000 resamples for a 95 percent percentile interval for the mean; and report the interval. Then write two sentences: one stating what the interval claims, one stating something it does not claim."
-     },
-     {
-      "chapter": "Common errors",
-      "title": "Error: overlapping intervals as a significance test",
-      "items": [
-       [
-        "Error: overlapping intervals as a significance test",
-        "Checking whether two 95 percent intervals overlap is a conservative substitute for testing their difference: intervals can overlap while the difference is still clearly distinguishable, because the standard error of a difference is smaller than the sum of separate margins."
-       ],
-       [
-        "Common errors",
-        "The correct object is an interval for the difference itself."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Checking whether two 95 percent intervals overlap is a conservative substitute for testing their difference: intervals can overlap while the difference is still clearly distinguishable, because the standard error of a difference is smaller than the sum of separate margins. The correct object is an interval for the difference itself. Eyeballing overlap systematically under-detects real differences and is especially misleading when sample sizes differ between groups."
-     },
-     {
-      "chapter": "Common errors",
-      "title": "Error: standard error bars that flatter the data",
-      "items": [
-       [
-        "Error: standard error bars that flatter the data",
-        "Both errors are common because the bars look identical."
-       ],
-       [
-        "Common errors",
-        "The fix is choosing the quantity that matches the claim and naming it in the figure."
-       ],
-       [
-        "What is a sampling distribution?",
-        "The distribution of an estimate across hypothetical repeated samples drawn the same way."
-       ]
-      ],
-      "diagramId": "d2",
-      "narration": "Both errors are common because the bars look identical. The fix is choosing the quantity that matches the claim and naming it in the figure. A reader should never have to guess which uncertainty a bar represents. Computed standard error for a standard deviation of 10: quadrupling sample size halves uncertainty, the diminishing return that shapes design budgets."
-     },
-     {
-      "chapter": "Common errors",
-      "title": "Error: treating a convenience sample as a population",
-      "items": [
-       [
-        "Error: treating a convenience sample as a population",
-        "Organisms collected where access was easy, sequences already in a database, and volunteers who answered an advertisement are all convenience samples."
-       ],
-       [
-        "Common errors",
-        "Estimates from them describe, at best, the subpopulation that the convenience mechanism selects."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Organisms collected where access was easy, sequences already in a database, and volunteers who answered an advertisement are all convenience samples. Estimates from them describe, at best, the subpopulation that the convenience mechanism selects. Generalizing beyond it requires an argument that selection is unrelated to the quantity measured, an argument that must be made explicitly and defended with evidence. Sample size is silent on this question; only the sampling mechanism speaks to it. Parameter versus estimate? A parameter is the fixed population quantity; an estimate is the sample-based guess, which varies across samples. What is a sampling distribution? The distribution of an estimate across hypothetical repeated samples drawn the same way. Standard error of a mean equals what? The standard deviation divided by the square root of sample size. Standard deviation versus standard error? Standard deviation describes individual scatter; standard error describes how much the estimate wobbles. What does 95 percent confidence mean? The procedure captures the true parameter in 95 percent of repeated samples; no probability attaches to one interval. How much more data halves standard error? Four times as much, because precision grows with the square root of sample size. What can the bootstrap not fix? A biased or unrepresentative sample; resampling cannot invent population members never observed. Bias versus imprecision? Bias is systematic error that sample size cannot shrink; imprecision is scatter that shrinks with n. Why is interval width information? A wide interval honestly reports that the data are compatible with many parameter values, including large effects."
-     }
-    ]
-   }
-  },
   "fingerprint": "ce285387248c61f53c03e698d12de79de98c714421de0e76b5df84025067a925"
  },
  {
@@ -19173,7 +10032,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
   "sectionId": "foundations",
   "title": "Scaling: surface-to-volume, allometry & order-of-magnitude biology",
   "question": "Why does size change what an organism or cell can do, even with identical chemistry?",
-  "summary": "Surface area grows with length squared while volume grows with length cubed, so larger systems have relatively less exchange surface per unit volume. Allometric scaling describes how metabolic rate, lifespan, and other traits vary with mass, and order-of-magnitude estimation keeps biological claims honest across scales.",
   "entry": {
    "invitation": "A mouse and an elephant run similar chemistry, yet almost everything about their lives differs with size.",
    "whyItMatters": "Scaling explains cell size limits, why large animals need lungs and circulation, and how to sanity-check biological numbers before trusting them.",
@@ -19198,9 +10056,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "campbell13",
         "locator": "Ch. 6, 40"
        }
-      ],
-      "claimIds": [
-       "C01"
       ]
      },
      {
@@ -19211,9 +10066,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "alberts-mbc7",
         "locator": "Ch. 1"
        }
-      ],
-      "claimIds": [
-       "C02"
       ]
      },
      {
@@ -19224,9 +10076,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "phillips-physical-biology2",
         "locator": "Ch. 2"
        }
-      ],
-      "claimIds": [
-       "C03"
       ]
      },
      {
@@ -19237,9 +10086,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "campbell13",
         "locator": "Ch. 40-42"
        }
-      ],
-      "claimIds": [
-       "C04"
       ]
      }
     ]
@@ -19256,9 +10102,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "whitlock-schluter3",
         "locator": "Ch. on regression"
        }
-      ],
-      "claimIds": [
-       "C05"
       ]
      },
      {
@@ -19269,9 +10112,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "milo-phillips-numbers",
         "locator": "Ch. on metabolic scaling"
        }
-      ],
-      "claimIds": [
-       "C06"
       ]
      },
      {
@@ -19282,9 +10122,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "milo-phillips-numbers",
         "locator": "Ch. on estimation"
        }
-      ],
-      "claimIds": [
-       "C07"
       ]
      }
     ]
@@ -19301,9 +10138,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "phillips-physical-biology2",
         "locator": "Ch. 2"
        }
-      ],
-      "claimIds": [
-       "C08"
       ]
      },
      {
@@ -19314,9 +10148,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "whitlock-schluter3",
         "locator": "Ch. on regression"
        }
-      ],
-      "claimIds": [
-       "C09"
       ]
      },
      {
@@ -19327,9 +10158,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "phillips-physical-biology2",
         "locator": "Ch. 2"
        }
-      ],
-      "claimIds": [
-       "C10"
       ]
      }
     ]
@@ -19346,9 +10174,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "campbell13",
         "locator": "Ch. 40"
        }
-      ],
-      "claimIds": [
-       "C11"
       ]
      },
      {
@@ -19359,9 +10184,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "whitlock-schluter3",
         "locator": "Ch. on regression"
        }
-      ],
-      "claimIds": [
-       "C12"
       ]
      },
      {
@@ -19372,9 +10194,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "milo-phillips-numbers",
         "locator": "Ch. on estimation"
        }
-      ],
-      "claimIds": [
-       "C13"
       ]
      }
     ]
@@ -19521,9 +10340,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "campbell13",
       "locator": "Ch. 40"
      }
-    ],
-    "claimIds": [
-     "C01"
     ]
    },
    {
@@ -19535,9 +10351,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "alberts-mbc7",
       "locator": "Ch. 1"
      }
-    ],
-    "claimIds": [
-     "C02"
     ]
    },
    {
@@ -19549,9 +10362,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "phillips-physical-biology2",
       "locator": "Ch. 2"
      }
-    ],
-    "claimIds": [
-     "C03"
     ]
    },
    {
@@ -19563,9 +10373,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "whitlock-schluter3",
       "locator": "Ch. on regression"
      }
-    ],
-    "claimIds": [
-     "C04"
     ]
    },
    {
@@ -19577,9 +10384,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "milo-phillips-numbers",
       "locator": "Ch. on metabolic scaling"
      }
-    ],
-    "claimIds": [
-     "C05"
     ]
    },
    {
@@ -19591,9 +10395,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "campbell13",
       "locator": "Ch. 40-42"
      }
-    ],
-    "claimIds": [
-     "C06"
     ]
    },
    {
@@ -19605,9 +10406,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "whitlock-schluter3",
       "locator": "Ch. on regression"
      }
-    ],
-    "claimIds": [
-     "C07"
     ]
    },
    {
@@ -19619,9 +10417,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "milo-phillips-numbers",
       "locator": "Ch. on estimation"
      }
-    ],
-    "claimIds": [
-     "C08"
     ]
    },
    {
@@ -19633,9 +10428,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "phillips-physical-biology2",
       "locator": "Ch. 2"
      }
-    ],
-    "claimIds": [
-     "C09"
     ]
    }
   ],
@@ -19656,9 +10448,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "campbell13",
       "locator": "Ch. 6"
      }
-    ],
-    "claimIds": [
-     "C01"
     ]
    },
    {
@@ -19677,9 +10466,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "milo-phillips-numbers",
       "locator": "Ch. on metabolic scaling"
      }
-    ],
-    "claimIds": [
-     "C02"
     ]
    },
    {
@@ -19698,9 +10484,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "whitlock-schluter3",
       "locator": "Ch. on regression"
      }
-    ],
-    "claimIds": [
-     "C03"
     ]
    },
    {
@@ -19719,9 +10502,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "campbell13",
       "locator": "Ch. 40-42"
      }
-    ],
-    "claimIds": [
-     "C04"
     ]
    },
    {
@@ -19740,9 +10520,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "milo-phillips-numbers",
       "locator": "Ch. on estimation"
      }
-    ],
-    "claimIds": [
-     "C05"
     ]
    },
    {
@@ -19761,9 +10538,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "whitlock-schluter3",
       "locator": "Ch. on regression"
      }
-    ],
-    "claimIds": [
-     "C06"
     ]
    },
    {
@@ -19782,9 +10556,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "alberts-mbc7",
       "locator": "Ch. 1"
      }
-    ],
-    "claimIds": [
-     "C07"
     ]
    }
   ],
@@ -19837,424 +10608,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
     "note": "Log-log slopes, residuals, correlation limits."
    }
   ],
-  "lecture": {
-   "short": {
-    "slides": [
-     {
-      "chapter": "Opening",
-      "title": "Scaling: surface-to-volume, allometry & order-of-magnitude biology",
-      "items": [
-       [
-        "Why does size change what an organism or cell can do, even with identical chemistry?",
-        "When a shape grows, its surface area increases with the square of length while volume increases with the cube, so the surface-to-volume ratio falls."
-       ],
-       [
-        "Why it matters",
-        "Scaling explains cell size limits, why large animals need lungs and circulation, and how to sanity-check biological numbers before trusting them."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "A mouse and an elephant run similar chemistry, yet almost everything about their lives differs with size. When a shape grows, its surface area increases with the square of length while volume increases with the cube, so the surface-to-volume ratio falls. Cells exchange materials across their surface but consume throughout their volume, which caps cell size unless shape changes or internal membranes add area. Across organisms, many traits follow power laws with body mass, called allometry: metabolic rate scales roughly with mass to the three-quarter power, so small animals burn far more energy per gram than large ones. Order-of-magnitude estimation, rounding to powers of ten and multiplying, tests whether a claim is even plausible before precise measurement. Together these tools turn size from background detail into a predictive variable. In practical terms, surface area grows with length squared while volume grows with length cubed, so larger systems have relatively less exchange surface per unit volume. Allometric scaling describes how metabolic rate, lifespan, and other traits vary with mass, and order-of-magnitude estimation keeps biological claims honest across scales."
-     },
-     {
-      "chapter": "How it works",
-      "title": "Square-cube law",
-      "items": [
-       [
-        "Square-cube law",
-        "Doubling a cube's side multiplies surface area by four and volume by eight, halving surface per volume."
-       ],
-       [
-        "How it works",
-        "Diffusion, membrane transport, and heat loss scale with area, while metabolic demand and heat production scale closer to volume."
-       ],
-       [
-        "Surface-to-volume as size grows",
-        "Ratio falls as 1/radius for a sphere."
-       ]
-      ],
-      "diagramId": "d1",
-      "narration": "Doubling a cube's side multiplies surface area by four and volume by eight, halving surface per volume. Diffusion, membrane transport, and heat loss scale with area, while metabolic demand and heat production scale closer to volume. This mismatch drives adaptations: flattened or folded shapes, internal membranes, circulatory systems, and insulation all compensate for unfavorable geometry at large size. Keeping this mechanism in view prevents later material from collapsing into memorized labels without explanatory power. Ratio falls as 1/radius for a sphere. The diagram runs from Small cell (high ratio) to Large cell (low ratio) to Folded surface (area restored)."
-     },
-     {
-      "chapter": "Quantitative reasoning",
-      "title": "Log-log slopes",
-      "items": [
-       [
-        "Log-log slopes",
-        "On log-log axes, a power law y proportional to x^b becomes a straight line with slope b."
-       ],
-       [
-        "Quantitative reasoning",
-        "Estimating slope from two well-separated points, rise over run in log units, gives the exponent; doubling mass with exponent 0.75 raises metabolic rate by 2^0.75, about 1.68-fold, not twofold."
-       ],
-       [
-        "Allometric line on log-log axes",
-        "Slope is the scaling exponent; scatter around the line is biologically meaningful."
-       ]
-      ],
-      "diagramId": "d2",
-      "narration": "On log-log axes, a power law y proportional to x^b becomes a straight line with slope b. Estimating slope from two well-separated points, rise over run in log units, gives the exponent; doubling mass with exponent 0.75 raises metabolic rate by 2^0.75, about 1.68-fold, not twofold. Reading slopes correctly is the quantitative core of allometric reasoning. Slope is the scaling exponent; scatter around the line is biologically meaningful. The diagram runs from Slope 0.75 (metabolic rate) to Residual (adaptation signal) to Mass range (evidence limits)."
-     },
-     {
-      "chapter": "Evidence and limits",
-      "title": "Evidence and debate",
-      "items": [
-       [
-        "Evidence and debate",
-        "Metabolic scaling near three-quarters power is supported across many taxa, yet its mechanistic basis, network geometry versus other constraints, remains debated, and exponents vary by group and conditions."
-       ],
-       [
-        "Evidence and limits",
-        "Honest treatment reports the empirical pattern, its scatter, and competing explanations with discriminating predictions, rather than presenting 0.75 as a physical constant."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Metabolic scaling near three-quarters power is supported across many taxa, yet its mechanistic basis, network geometry versus other constraints, remains debated, and exponents vary by group and conditions. Honest treatment reports the empirical pattern, its scatter, and competing explanations with discriminating predictions, rather than presenting 0.75 as a physical constant. Scaling laws are summaries of data, not exemptions from evidence."
-     },
-     {
-      "chapter": "Common errors",
-      "title": "Bigger is not simply more",
-      "items": [
-       [
-        "Bigger is not simply more",
-        "Assuming traits scale linearly with size fails whenever area, volume, or network constraints intervene."
-       ],
-       [
-        "Common errors",
-        "Doubling length does not double strength per weight or exchange per volume."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Assuming traits scale linearly with size fails whenever area, volume, or network constraints intervene. Doubling length does not double strength per weight or exchange per volume. Before extrapolating any biological quantity across sizes, ask which geometric or physical quantity it actually tracks, then apply that exponent instead of proportionality."
-     },
-     {
-      "chapter": "Worked reasoning",
-      "title": "Exponents are hypotheses about mechanism",
-      "items": [
-       [
-        "Exponents are hypotheses about mechanism",
-        "A scaling exponent summarizes how a quantity changes with size, and its value hints at mechanism."
-       ],
-       [
-        "In this unit",
-        "Surface area grows with the square of length while volume grows with the cube, so surface-to-volume ratio falls as organisms enlarge, constraining exchange across surfaces and favoring internal transport systems, folded membranes, and flattened or branching shapes."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "A scaling exponent summarizes how a quantity changes with size, and its value hints at mechanism. Surface area grows with the square of length while volume grows with the cube, so surface-to-volume ratio falls as organisms enlarge, constraining exchange across surfaces and favoring internal transport systems, folded membranes, and flattened or branching shapes. Metabolic rate scaling with mass to roughly the three-quarter power, as in synthetic log-log data with slope near 0.76, means a hundredfold increase in mass raises metabolic rate about thirty-threefold, so larger animals burn less energy per gram. That pattern is robust across many groups while its explanation, whether network geometry, surface constraints, or something else, remains argued over, which is a useful reminder that a fitted exponent can be reliable as description while contested as theory. Residuals from the line are where individual biology lives: a point six tenths of a log unit above the line burns about four times the expected rate for its size, inviting questions about activity, temperature regulation, or measurement conditions rather than dismissal as noise. Estimating exponents from endpoints alone is fragile, since two points carry all the error; fitting all points and reporting uncertainty in the slope is the minimum honest practice. Extrapolation beyond the measured size range bets that the same constraints govern, a bet that fails when mechanisms change, as they do between single cells and animals."
-     },
-     {
-      "chapter": "Practice",
-      "title": "Apply it",
-      "items": [
-       [
-        "Estimate an exponent and defend it",
-        "Synthetic log10 data (mass g, metabolic rate arbitrary units): (0,0.0),(1,0.8),(2,1.5),(3,2.3),(4,3.0),(5,3.8)."
-       ],
-       [
-        "What to produce",
-        "A worked answer that shows its method, states its assumptions, and gives units where quantities are involved."
-       ]
-      ],
-      "diagramId": "d2",
-      "narration": "Synthetic log10 data (mass g, metabolic rate arbitrary units): (0,0.0),(1,0.8),(2,1.5),(3,2.3),(4,3.0),(5,3.8). (a) Estimate the scaling exponent from endpoints and from a fitted line (code allowed). (b) Predict rate increase when mass rises 100-fold. (c) A point at (3, 2.9) is added: interpret its residual. (d) State two limits on extrapolating this law beyond the data range."
-     },
-     {
-      "chapter": "Close",
-      "title": "What to carry forward",
-      "items": [
-       [
-        "What to carry forward",
-        "Surface area grows with length squared while volume grows with length cubed, so larger systems have relatively less exchange surface per unit volume."
-       ],
-       [
-        "In one line",
-        "Allometric scaling describes how metabolic rate, lifespan, and other traits vary with mass, and order-of-magnitude estimation keeps biological claims honest across scales."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Surface area grows with length squared while volume grows with length cubed, so larger systems have relatively less exchange surface per unit volume. Allometric scaling describes how metabolic rate, lifespan, and other traits vary with mass, and order-of-magnitude estimation keeps biological claims honest across scales. Scaling explains cell size limits, why large animals need lungs and circulation, and how to sanity-check biological numbers before trusting them."
-     }
-    ]
-   },
-   "deep": {
-    "slides": [
-     {
-      "chapter": "Opening",
-      "title": "Scaling: surface-to-volume, allometry & order-of-magnitude biology",
-      "items": [
-       [
-        "Scaling: surface-to-volume, allometry & order-of-magnitude biology",
-        "A mouse and an elephant run similar chemistry, yet almost everything about their lives differs with size."
-       ],
-       [
-        "Opening",
-        "Scaling explains cell size limits, why large animals need lungs and circulation, and how to sanity-check biological numbers before trusting them."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "A mouse and an elephant run similar chemistry, yet almost everything about their lives differs with size. Scaling explains cell size limits, why large animals need lungs and circulation, and how to sanity-check biological numbers before trusting them. When a shape grows, its surface area increases with the square of length while volume increases with the cube, so the surface-to-volume ratio falls. Cells exchange materials across their surface but consume throughout their volume, which caps cell size unless shape changes or internal membranes add area. Across organisms, many traits follow power laws with body mass, called allometry: metabolic rate scales roughly with mass to the three-quarter power, so small animals burn far more energy per gram than large ones. Order-of-magnitude estimation, rounding to powers of ten and multiplying, tests whether a claim is even plausible before precise measurement. Together these tools turn size from background detail into a predictive variable. In practical terms, surface area grows with length squared while volume grows with length cubed, so larger systems have relatively less exchange surface per unit volume. Allometric scaling describes how metabolic rate, lifespan, and other traits vary with mass, and order-of-magnitude estimation keeps biological claims honest across scales. A mouse and an elephant run similar chemistry, yet almost everything about their lives differs with size. Scaling explains cell size limits, why large animals need lungs and circulation, and how to sanity-check biological numbers before trusting them. When a shape grows, its surface area increases with the square of length while volume increases with the cube, so the surface-to-volume ratio falls. Cells exchange materials across their surface but consume throughout their volume, which caps cell size unless shape changes or internal membranes add area. Across organisms, many traits follow power laws with body mass, called allometry: metabolic rate scales roughly with mass to the three-quarter power, so small animals burn far more energy per gram than large ones."
-     },
-     {
-      "chapter": "Part 1",
-      "title": "Square-cube law",
-      "items": [
-       [
-        "Square-cube law",
-        "Doubling a cube's side multiplies surface area by four and volume by eight, halving surface per volume."
-       ],
-       [
-        "Part 1",
-        "Diffusion, membrane transport, and heat loss scale with area, while metabolic demand and heat production scale closer to volume."
-       ],
-       [
-        "Surface-to-volume as size grows",
-        "Ratio falls as 1/radius for a sphere."
-       ]
-      ],
-      "diagramId": "d1",
-      "narration": "Doubling a cube's side multiplies surface area by four and volume by eight, halving surface per volume. Diffusion, membrane transport, and heat loss scale with area, while metabolic demand and heat production scale closer to volume. This mismatch drives adaptations: flattened or folded shapes, internal membranes, circulatory systems, and insulation all compensate for unfavorable geometry at large size. Keeping this mechanism in view prevents later material from collapsing into memorized labels without explanatory power. Ratio falls as 1/radius for a sphere. The diagram runs from Small cell (high ratio) to Large cell (low ratio) to Folded surface (area restored)."
-     },
-     {
-      "chapter": "Part 1",
-      "title": "Cell size limits",
-      "items": [
-       [
-        "Cell size limits",
-        "A spherical cell relying on surface exchange faces falling supply per volume as radius grows, and diffusion times lengthen with distance squared."
-       ],
-       [
-        "Part 1",
-        "Most cells stay in the micrometer range, while large cells cheat geometry: neurons use long thin processes, eggs store provisions, and plant cells use a central vacuole to keep living cytoplasm as a thin layer."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "A spherical cell relying on surface exchange faces falling supply per volume as radius grows, and diffusion times lengthen with distance squared. Most cells stay in the micrometer range, while large cells cheat geometry: neurons use long thin processes, eggs store provisions, and plant cells use a central vacuole to keep living cytoplasm as a thin layer. Exceptions confirm the constraint by the workarounds they require."
-     },
-     {
-      "chapter": "Part 1",
-      "title": "Allometry",
-      "items": [
-       [
-        "Allometry",
-        "Across species, trait values often follow power laws in body mass, appearing as straight lines on log-log plots whose slope is the scaling exponent."
-       ],
-       [
-        "Part 1",
-        "Metabolic rate scales near mass^0.75, heart rate near mass^-0.25, and lifespan increases with mass."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Across species, trait values often follow power laws in body mass, appearing as straight lines on log-log plots whose slope is the scaling exponent. Metabolic rate scales near mass^0.75, heart rate near mass^-0.25, and lifespan increases with mass. Exponents summarize many mechanisms at once, so they predict broadly while inviting mechanistic explanation rather than replacing it."
-     },
-     {
-      "chapter": "Part 2",
-      "title": "Internal surfaces",
-      "items": [
-       [
-        "Internal surfaces",
-        "Folding multiplies exchange area without enlarging outer dimensions: intestinal villi, lung alveoli, gill lamellae, and mitochondrial inner membranes all pack vast surfaces into small volumes."
-       ],
-       [
-        "Part 2",
-        "Quantifying total area, such as alveolar surface comparable to a tennis court, converts an anatomical observation into a functional explanation."
-       ],
-       [
-        "Allometric line on log-log axes",
-        "Slope is the scaling exponent; scatter around the line is biologically meaningful."
-       ]
-      ],
-      "diagramId": "d2",
-      "narration": "Folding multiplies exchange area without enlarging outer dimensions: intestinal villi, lung alveoli, gill lamellae, and mitochondrial inner membranes all pack vast surfaces into small volumes. Quantifying total area, such as alveolar surface comparable to a tennis court, converts an anatomical observation into a functional explanation. When area is limiting, evolution repeatedly invents folds. Slope is the scaling exponent; scatter around the line is biologically meaningful. The diagram runs from Slope 0.75 (metabolic rate) to Residual (adaptation signal) to Mass range (evidence limits)."
-     },
-     {
-      "chapter": "Part 2",
-      "title": "Log-log slopes",
-      "items": [
-       [
-        "Log-log slopes",
-        "On log-log axes, a power law y proportional to x^b becomes a straight line with slope b."
-       ],
-       [
-        "Part 2",
-        "Estimating slope from two well-separated points, rise over run in log units, gives the exponent; doubling mass with exponent 0.75 raises metabolic rate by 2^0.75, about 1.68-fold, not twofold."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "On log-log axes, a power law y proportional to x^b becomes a straight line with slope b. Estimating slope from two well-separated points, rise over run in log units, gives the exponent; doubling mass with exponent 0.75 raises metabolic rate by 2^0.75, about 1.68-fold, not twofold. Reading slopes correctly is the quantitative core of allometric reasoning."
-     },
-     {
-      "chapter": "Part 2",
-      "title": "Per-gram comparisons",
-      "items": [
-       [
-        "Per-gram comparisons",
-        "Dividing metabolic rate by mass reverses intuition: a mouse uses far more energy per gram than an elephant, eats a larger fraction of its body weight daily, and has a much faster heart rate."
-       ],
-       [
-        "Part 2",
-        "Absolute and mass-specific rates answer different questions, and mixing them produces false paradoxes."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Dividing metabolic rate by mass reverses intuition: a mouse uses far more energy per gram than an elephant, eats a larger fraction of its body weight daily, and has a much faster heart rate. Absolute and mass-specific rates answer different questions, and mixing them produces false paradoxes. Always state which normalization a comparison uses before drawing conclusions."
-     },
-     {
-      "chapter": "Part 3",
-      "title": "Order-of-magnitude estimation",
-      "items": [
-       [
-        "Order-of-magnitude estimation",
-        "Rounding inputs to powers of ten and tracking exponents yields estimates usually within a factor of a few, enough to reject impossible claims."
-       ],
-       [
-        "Part 3",
-        "Estimating cells in a human body from body volume and cell volume, or proteins per cell from concentration and volume, practices the method."
-       ],
-       [
-        "Square-cube law in one line?",
-        "Area scales with length squared, volume with length cubed, so surface per volume falls with size."
-       ]
-      ],
-      "diagramId": "d1",
-      "narration": "Rounding inputs to powers of ten and tracking exponents yields estimates usually within a factor of a few, enough to reject impossible claims. Estimating cells in a human body from body volume and cell volume, or proteins per cell from concentration and volume, practices the method. The discipline is stating assumptions so errors can be located when better numbers arrive. Ratio falls as 1/radius for a sphere. The diagram runs from Small cell (high ratio) to Large cell (low ratio) to Folded surface (area restored)."
-     },
-     {
-      "chapter": "Part 3",
-      "title": "Evidence and debate",
-      "items": [
-       [
-        "Evidence and debate",
-        "Metabolic scaling near three-quarters power is supported across many taxa, yet its mechanistic basis, network geometry versus other constraints, remains debated, and exponents vary by group and conditions."
-       ],
-       [
-        "Part 3",
-        "Honest treatment reports the empirical pattern, its scatter, and competing explanations with discriminating predictions, rather than presenting 0.75 as a physical constant."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Metabolic scaling near three-quarters power is supported across many taxa, yet its mechanistic basis, network geometry versus other constraints, remains debated, and exponents vary by group and conditions. Honest treatment reports the empirical pattern, its scatter, and competing explanations with discriminating predictions, rather than presenting 0.75 as a physical constant. Scaling laws are summaries of data, not exemptions from evidence."
-     },
-     {
-      "chapter": "Part 3",
-      "title": "Scatter matters",
-      "items": [
-       [
-        "Scatter matters",
-        "Points around an allometric line are not noise to hide; residuals encode adaptation, such as flying animals' elevated metabolism or torpor's reduction."
-       ],
-       [
-        "Part 3",
-        "A scaling claim that ignores scatter and sample composition, which taxa and conditions were measured, overstates what the fitted exponent establishes."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Points around an allometric line are not noise to hide; residuals encode adaptation, such as flying animals' elevated metabolism or torpor's reduction. A scaling claim that ignores scatter and sample composition, which taxa and conditions were measured, overstates what the fitted exponent establishes."
-     },
-     {
-      "chapter": "Part 4",
-      "title": "Limits across scales",
-      "items": [
-       [
-        "Limits across scales",
-        "Scaling relations fitted across species need not hold within a species, during growth, or at cellular scales where different constraints dominate."
-       ],
-       [
-        "Part 4",
-        "Extrapolating a power law far beyond measured masses compounds error."
-       ],
-       [
-        "Why are most cells small?",
-        "Surface exchange and diffusion cannot supply a large volume efficiently."
-       ]
-      ],
-      "diagramId": "d2",
-      "narration": "Scaling relations fitted across species need not hold within a species, during growth, or at cellular scales where different constraints dominate. Extrapolating a power law far beyond measured masses compounds error. Stating the range of data behind an exponent, and checking mechanism at the target scale, keeps scaling arguments inside their evidence. Slope is the scaling exponent; scatter around the line is biologically meaningful. The diagram runs from Slope 0.75 (metabolic rate) to Residual (adaptation signal) to Mass range (evidence limits)."
-     },
-     {
-      "chapter": "Part 4",
-      "title": "Bigger is not simply more",
-      "items": [
-       [
-        "Bigger is not simply more",
-        "Assuming traits scale linearly with size fails whenever area, volume, or network constraints intervene."
-       ],
-       [
-        "Part 4",
-        "Doubling length does not double strength per weight or exchange per volume."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Assuming traits scale linearly with size fails whenever area, volume, or network constraints intervene. Doubling length does not double strength per weight or exchange per volume. Before extrapolating any biological quantity across sizes, ask which geometric or physical quantity it actually tracks, then apply that exponent instead of proportionality."
-     },
-     {
-      "chapter": "Part 4",
-      "title": "Correlation across species is not mechanism",
-      "items": [
-       [
-        "Correlation across species is not mechanism",
-        "An allometric exponent describes pattern, not cause, and shared ancestry can inflate apparent relationships when related species resemble each other."
-       ],
-       [
-        "Part 4",
-        "Mechanistic claims need additional evidence, such as within-species manipulation or physical modeling."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "An allometric exponent describes pattern, not cause, and shared ancestry can inflate apparent relationships when related species resemble each other. Mechanistic claims need additional evidence, such as within-species manipulation or physical modeling. Reporting the exponent as if it explained itself repeats the correlation-causation error at organismal scale."
-     },
-     {
-      "chapter": "Worked reasoning",
-      "title": "Exponents are hypotheses about mechanism",
-      "items": [
-       [
-        "Exponents are hypotheses about mechanism",
-        "A scaling exponent summarizes how a quantity changes with size, and its value hints at mechanism."
-       ],
-       [
-        "In this unit",
-        "Surface area grows with the square of length while volume grows with the cube, so surface-to-volume ratio falls as organisms enlarge, constraining exchange across surfaces and favoring internal transport systems, folded membranes, and flattened or branching shapes."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "A scaling exponent summarizes how a quantity changes with size, and its value hints at mechanism. Surface area grows with the square of length while volume grows with the cube, so surface-to-volume ratio falls as organisms enlarge, constraining exchange across surfaces and favoring internal transport systems, folded membranes, and flattened or branching shapes. Metabolic rate scaling with mass to roughly the three-quarter power, as in synthetic log-log data with slope near 0.76, means a hundredfold increase in mass raises metabolic rate about thirty-threefold, so larger animals burn less energy per gram. That pattern is robust across many groups while its explanation, whether network geometry, surface constraints, or something else, remains argued over, which is a useful reminder that a fitted exponent can be reliable as description while contested as theory. Residuals from the line are where individual biology lives: a point six tenths of a log unit above the line burns about four times the expected rate for its size, inviting questions about activity, temperature regulation, or measurement conditions rather than dismissal as noise. Estimating exponents from endpoints alone is fragile, since two points carry all the error; fitting all points and reporting uncertainty in the slope is the minimum honest practice. Extrapolation beyond the measured size range bets that the same constraints govern, a bet that fails when mechanisms change, as they do between single cells and animals."
-     },
-     {
-      "chapter": "Worked reasoning",
-      "title": "Small is a different physical regime",
-      "items": [
-       [
-        "Small is a different physical regime",
-        "At micrometre scales, surface forces dominate volume forces, viscosity overwhelms inertia, and diffusion outruns motors, so a bacterium lives in a world where stopping is instant and coasting is impossible."
-       ],
-       [
-        "In this unit",
-        "At metre scales, gravity, inertia, and transport distances dominate instead."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "At micrometre scales, surface forces dominate volume forces, viscosity overwhelms inertia, and diffusion outruns motors, so a bacterium lives in a world where stopping is instant and coasting is impossible. At metre scales, gravity, inertia, and transport distances dominate instead. Scaling reasoning connects these regimes quantitatively: doubling a cell's radius multiplies volume eightfold but surface only fourfold, so nutrient import per unit volume halves unless transporters, folds, or internal circulation compensate. This is one reason cells stay small and organisms grow by adding cells rather than inflating them, and why large single-celled organisms that do exist tend to be flat, vacuolated, or multinucleate workarounds. Heat balance scales similarly, since heat production follows volume while loss follows surface, favoring insulation and low mass-specific metabolism in large cold-climate animals and rapid heat loss problems in small ones. Whenever a structure is proposed, scaling asks whether its surface can service its volume at the required rate, and many beautiful mechanisms fail that arithmetic. The habit transfers across the site: membranes, lungs, guts, roots, and capillary beds are all surface-maximizing solutions to volume-driven demand. Reading any size claim, convert it to areas and volumes and check which grows faster; the mismatch, if any, is where the interesting adaptation or the fatal flaw will be found. Synthetic log10 data (mass g, metabolic rate arbitrary units): (0,0.0),(1,0.8),(2,1.5),(3,2.3),(4,3.0),(5,3.8). (a) Estimate the scaling exponent from endpoints and from a fitted line (code allowed). (b) Predict rate increase when mass rises 100-fold. (c) A point at (3, 2.9) is added: interpret its residual. (d) State two limits on extrapolating this law beyond the data range."
-     },
-     {
-      "chapter": "Synthesis",
-      "title": "Putting the pieces together",
-      "items": [
-       [
-        "Putting the pieces together",
-        "Surface area grows with length squared while volume grows with length cubed, so larger systems have relatively less exchange surface per unit volume."
-       ],
-       [
-        "In one line",
-        "Allometric scaling describes how metabolic rate, lifespan, and other traits vary with mass, and order-of-magnitude estimation keeps biological claims honest across scales."
-       ]
-      ],
-      "diagramId": "d2",
-      "narration": "Surface area grows with length squared while volume grows with length cubed, so larger systems have relatively less exchange surface per unit volume. Allometric scaling describes how metabolic rate, lifespan, and other traits vary with mass, and order-of-magnitude estimation keeps biological claims honest across scales. Square-cube law in one line? Area scales with length squared, volume with length cubed, so surface per volume falls with size. Why are most cells small? Surface exchange and diffusion cannot supply a large volume efficiently. Metabolic rate scaling exponent? Roughly mass^0.75 across many taxa, with scatter and debate about mechanism. How do you read an exponent from a log-log plot? The slope of the straight line is the power-law exponent. Mouse versus elephant per gram? The mouse uses far more energy per gram and has a faster heart rate. Why fold exchange surfaces? Folding packs large area into small volume, restoring surface-to-volume ratio. What do residuals from an allometric line mean? How unusual a species is relative to size prediction, often reflecting adaptation. Purpose of order-of-magnitude estimation? Test plausibility and locate assumptions before precise measurement. Doubling mass with exponent 0.75 raises rate by? 2^0.75, about 1.68-fold, not twofold."
-     }
-    ]
-   }
-  },
   "fingerprint": "66caeb924fed9e31418b35133658fdcd90a940faa7278c5bd0eb87b73ccc5e03"
  },
  {
@@ -20262,7 +10615,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
   "sectionId": "foundations",
   "title": "Thermodynamics & equilibrium in cells: free energy, coupling & redox",
   "question": "What decides whether a cellular reaction can run, and in which direction?",
-  "summary": "Free-energy change, not heat or speed, decides reaction direction at constant temperature and pressure. Cells couple unfavorable reactions to favorable ones, hold pathways away from equilibrium, and move electrons down redox gradients to capture energy in ATP and ion gradients.",
   "entry": {
    "invitation": "Cells constantly build ordered molecules in a universe that favors disorder, and they pay for it with energy.",
    "whyItMatters": "Free-energy reasoning predicts reaction direction, explains why ATP works as currency, and prevents the common error of calling a reaction impossible merely because it is slow or endothermic.",
@@ -20287,9 +10639,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "campbell13",
         "locator": "Ch. 8"
        }
-      ],
-      "claimIds": [
-       "C01"
       ]
      },
      {
@@ -20300,9 +10649,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "lehninger8",
         "locator": "Ch. 13"
        }
-      ],
-      "claimIds": [
-       "C02"
       ]
      },
      {
@@ -20313,9 +10659,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "berg-biochemistry10",
         "locator": "Ch. 8"
        }
-      ],
-      "claimIds": [
-       "C03"
       ]
      },
      {
@@ -20326,9 +10669,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "lehninger8",
         "locator": "Ch. 13"
        }
-      ],
-      "claimIds": [
-       "C04"
       ]
      }
     ]
@@ -20345,9 +10685,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "berg-biochemistry10",
         "locator": "Ch. 8"
        }
-      ],
-      "claimIds": [
-       "C05"
       ]
      },
      {
@@ -20358,9 +10695,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "lehninger8",
         "locator": "Ch. 13"
        }
-      ],
-      "claimIds": [
-       "C06"
       ]
      },
      {
@@ -20371,9 +10705,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "milo-phillips-numbers",
         "locator": "Ch. on ATP energetics"
        }
-      ],
-      "claimIds": [
-       "C07"
       ]
      }
     ]
@@ -20390,9 +10721,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "berg-biochemistry10",
         "locator": "Ch. 8"
        }
-      ],
-      "claimIds": [
-       "C08"
       ]
      },
      {
@@ -20403,9 +10731,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "lehninger8",
         "locator": "Ch. 13"
        }
-      ],
-      "claimIds": [
-       "C09"
       ]
      },
      {
@@ -20416,9 +10741,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "phillips-physical-biology2",
         "locator": "Ch. 8"
        }
-      ],
-      "claimIds": [
-       "C10"
       ]
      }
     ]
@@ -20435,9 +10757,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "campbell13",
         "locator": "Ch. 8"
        }
-      ],
-      "claimIds": [
-       "C11"
       ]
      },
      {
@@ -20448,9 +10767,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "berg-biochemistry10",
         "locator": "Ch. 8"
        }
-      ],
-      "claimIds": [
-       "C12"
       ]
      },
      {
@@ -20461,9 +10777,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "phillips-physical-biology2",
         "locator": "Ch. 6"
        }
-      ],
-      "claimIds": [
-       "C13"
       ]
      }
     ]
@@ -20583,9 +10896,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "campbell13",
       "locator": "Ch. 8"
      }
-    ],
-    "claimIds": [
-     "C01"
     ]
    },
    {
@@ -20597,9 +10907,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "campbell13",
       "locator": "Ch. 8"
      }
-    ],
-    "claimIds": [
-     "C02"
     ]
    },
    {
@@ -20611,9 +10918,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "lehninger8",
       "locator": "Ch. 13"
      }
-    ],
-    "claimIds": [
-     "C03"
     ]
    },
    {
@@ -20625,9 +10929,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "berg-biochemistry10",
       "locator": "Ch. 8"
      }
-    ],
-    "claimIds": [
-     "C04"
     ]
    },
    {
@@ -20639,9 +10940,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "lehninger8",
       "locator": "Ch. 13"
      }
-    ],
-    "claimIds": [
-     "C05"
     ]
    },
    {
@@ -20653,9 +10951,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "milo-phillips-numbers",
       "locator": "Ch. on ATP energetics"
      }
-    ],
-    "claimIds": [
-     "C06"
     ]
    },
    {
@@ -20667,9 +10962,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "lehninger8",
       "locator": "Ch. 13"
      }
-    ],
-    "claimIds": [
-     "C07"
     ]
    },
    {
@@ -20681,9 +10973,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "campbell13",
       "locator": "Ch. 8"
      }
-    ],
-    "claimIds": [
-     "C08"
     ]
    },
    {
@@ -20695,9 +10984,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "berg-biochemistry10",
       "locator": "Ch. 8"
      }
-    ],
-    "claimIds": [
-     "C09"
     ]
    }
   ],
@@ -20718,9 +11004,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "campbell13",
       "locator": "Ch. 8"
      }
-    ],
-    "claimIds": [
-     "C01"
     ]
    },
    {
@@ -20739,9 +11022,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "berg-biochemistry10",
       "locator": "Ch. 8"
      }
-    ],
-    "claimIds": [
-     "C02"
     ]
    },
    {
@@ -20760,9 +11040,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "lehninger8",
       "locator": "Ch. 13"
      }
-    ],
-    "claimIds": [
-     "C03"
     ]
    },
    {
@@ -20781,9 +11058,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "lehninger8",
       "locator": "Ch. 13"
      }
-    ],
-    "claimIds": [
-     "C04"
     ]
    },
    {
@@ -20802,9 +11076,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "campbell13",
       "locator": "Ch. 8"
      }
-    ],
-    "claimIds": [
-     "C05"
     ]
    },
    {
@@ -20823,9 +11094,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "lehninger8",
       "locator": "Ch. 13"
      }
-    ],
-    "claimIds": [
-     "C06"
     ]
    },
    {
@@ -20844,9 +11112,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "lehninger8",
       "locator": "Ch. 13"
      }
-    ],
-    "claimIds": [
-     "C07"
     ]
    }
   ],
@@ -20899,424 +11164,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
     "note": "Entropy counting and non-equilibrium framing."
    }
   ],
-  "lecture": {
-   "short": {
-    "slides": [
-     {
-      "chapter": "Opening",
-      "title": "Thermodynamics & equilibrium in cells: free energy, coupling & redox",
-      "items": [
-       [
-        "What decides whether a cellular reaction can run, and in which direction?",
-        "At constant temperature and pressure, the sign of the free-energy change, delta G, decides whether a reaction can proceed: negative means favorable in the forward direction, positive means favorable in reverse, and zero means equilibrium."
-       ],
-       [
-        "Why it matters",
-        "Free-energy reasoning predicts reaction direction, explains why ATP works as currency, and prevents the common error of calling a reaction impossible merely because it is slow or endothermic."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Cells constantly build ordered molecules in a universe that favors disorder, and they pay for it with energy. At constant temperature and pressure, the sign of the free-energy change, delta G, decides whether a reaction can proceed: negative means favorable in the forward direction, positive means favorable in reverse, and zero means equilibrium. Delta G combines enthalpy, the heat content change, with entropy, the disorder change, weighted by temperature. Actual delta G also depends on concentrations, so a reaction unfavorable under standard conditions may run forward when products are scarce. Cells exploit this by coupling reactions through shared intermediates, keeping pathways far from equilibrium, and transferring electrons from donors to acceptors down a redox ladder, capturing part of the released energy as ATP or ion gradients rather than losing it all as heat. In practical terms, free-energy change, not heat or speed, decides reaction direction at constant temperature and pressure. Cells couple unfavorable reactions to favorable ones, hold pathways away from equilibrium, and move electrons down redox gradients to capture energy in ATP and ion gradients."
-     },
-     {
-      "chapter": "How it works",
-      "title": "Free energy and direction",
-      "items": [
-       [
-        "Free energy and direction",
-        "Delta G equals delta H minus T delta S at constant temperature and pressure."
-       ],
-       [
-        "How it works",
-        "A reaction with negative delta G is exergonic and can do work; positive delta G is endergonic and requires input."
-       ],
-       [
-        "Free-energy diagram",
-        "Reactants to products: delta G is the height difference; the peak is kinetics, next unit."
-       ]
-      ],
-      "diagramId": "d1",
-      "narration": "Delta G equals delta H minus T delta S at constant temperature and pressure. A reaction with negative delta G is exergonic and can do work; positive delta G is endergonic and requires input. Entropy increases in the universe overall, but local order can rise when coupled to a larger entropy increase elsewhere, which is how cells build structures while releasing heat and waste products. Reactants to products: delta G is the height difference; the peak is kinetics, next unit. The diagram runs from Reactants (starting state) to Transition state (rate barrier) to Products (ending state)."
-     },
-     {
-      "chapter": "Quantitative reasoning",
-      "title": "Concentration term",
-      "items": [
-       [
-        "Concentration term",
-        "Actual delta G equals standard delta G prime plus RT ln Q, where Q is the product-to-reactant concentration ratio."
-       ],
-       [
-        "Quantitative reasoning",
-        "At 37 degrees Celsius, each tenfold change in Q shifts delta G by about 5.9 kilojoules per mole."
-       ],
-       [
-        "Coupling two reactions",
-        "A shared intermediate links an unfavorable step to a favorable one."
-       ]
-      ],
-      "diagramId": "d2",
-      "narration": "Actual delta G equals standard delta G prime plus RT ln Q, where Q is the product-to-reactant concentration ratio. At 37 degrees Celsius, each tenfold change in Q shifts delta G by about 5.9 kilojoules per mole. This term explains how removing products or supplying reactants drives reactions, and why standard values alone cannot predict direction inside a cell. A shared intermediate links an unfavorable step to a favorable one. The diagram runs from Endergonic step (+15 kJ/mol) to ATP hydrolysis (-50 kJ/mol in cell) to Coupled total (-35 kJ/mol, proceeds) to Shared intermediate (group transfer)."
-     },
-     {
-      "chapter": "Evidence and limits",
-      "title": "Evidence from measured ratios",
-      "items": [
-       [
-        "Evidence from measured ratios",
-        "Metabolite measurements show many cellular reactions operating near equilibrium, with small delta G, while a few regulated steps sit far from equilibrium with large negative delta G."
-       ],
-       [
-        "Evidence and limits",
-        "That pattern, found by comparing measured mass-action ratios with equilibrium constants, identifies control points and confirms the thermodynamic model quantitatively rather than as a qualitative slogan about energy."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Metabolite measurements show many cellular reactions operating near equilibrium, with small delta G, while a few regulated steps sit far from equilibrium with large negative delta G. That pattern, found by comparing measured mass-action ratios with equilibrium constants, identifies control points and confirms the thermodynamic model quantitatively rather than as a qualitative slogan about energy."
-     },
-     {
-      "chapter": "Common errors",
-      "title": "Exergonic does not mean fast",
-      "items": [
-       [
-        "Exergonic does not mean fast",
-        "Delta G says nothing about rate: a favorable reaction may be immeasurably slow without a catalyst, as with glucose oxidation in air at room temperature."
-       ],
-       [
-        "Common errors",
-        "Thermodynamics decides direction and maximum work; kinetics, the next unit, decides speed."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Delta G says nothing about rate: a favorable reaction may be immeasurably slow without a catalyst, as with glucose oxidation in air at room temperature. Thermodynamics decides direction and maximum work; kinetics, the next unit, decides speed. Conflating them produces errors like assuming ATP hydrolysis must be instantaneous or that a stable molecule cannot be energy-rich."
-     },
-     {
-      "chapter": "Worked reasoning",
-      "title": "Direction is decided at actual concentrations",
-      "items": [
-       [
-        "Direction is decided at actual concentrations",
-        "Standard free energies describe a reference state that cells rarely visit; actual direction depends on the mass-action ratio Q relative to the equilibrium constant."
-       ],
-       [
-        "In this unit",
-        "With RT ln ten near 5.9 kilojoules per mole at body temperature, each tenfold change in Q shifts actual free energy by that amount."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Standard free energies describe a reference state that cells rarely visit; actual direction depends on the mass-action ratio Q relative to the equilibrium constant. With RT ln ten near 5.9 kilojoules per mole at body temperature, each tenfold change in Q shifts actual free energy by that amount. A reaction with standard free energy of plus eighteen kilojoules per mole at Q of 0.01 has actual free energy near plus 6.2 and runs in reverse, while one at minus twenty-five with Q of one hundred sits near minus 13.2 and runs forward despite products already accumulating. Equilibrium for the first reaction requires Q near 0.00088, the ratio at which forward and reverse rates balance and net change stops, though molecular exchange continues. Coupling changes the ledger only when reactions share an intermediate so their free energies genuinely add; placing an unfavorable and a favorable reaction in the same compartment without mechanical linkage accomplishes nothing. A catalyst added to either reaction changes only how fast equilibrium is approached. Cells exploit concentration control relentlessly, holding reactants high and draining products to keep Q small and pull unfavorable steps forward, which is why pathway direction can reverse when metabolite levels shift. Quoting a standard value to judge cellular direction without the concentration term is the foundational error this unit exists to prevent."
-     },
-     {
-      "chapter": "Practice",
-      "title": "Apply it",
-      "items": [
-       [
-        "Direction and coupling feasibility",
-        "Synthetic values at 37 C (RT ln10 = 5.9 kJ/mol): Reaction A delta G prime = +18 kJ/mol with Q = 0.01."
-       ],
-       [
-        "What to produce",
-        "A worked answer that shows its method, states its assumptions, and gives units where quantities are involved."
-       ]
-      ],
-      "diagramId": "d2",
-      "narration": "Synthetic values at 37 C (RT ln10 = 5.9 kJ/mol): Reaction A delta G prime = +18 kJ/mol with Q = 0.01. Reaction B delta G prime = -25 kJ/mol with Q = 100. (a) Actual delta G and direction for each. (b) Can B drive A if coupled 1:1 through a shared intermediate? (c) What Q would make A exactly equilibrium? (d) A catalyst is added to A alone: what changes?"
-     },
-     {
-      "chapter": "Close",
-      "title": "What to carry forward",
-      "items": [
-       [
-        "What to carry forward",
-        "Free-energy change, not heat or speed, decides reaction direction at constant temperature and pressure."
-       ],
-       [
-        "In one line",
-        "Cells couple unfavorable reactions to favorable ones, hold pathways away from equilibrium, and move electrons down redox gradients to capture energy in ATP and ion gradients."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Free-energy change, not heat or speed, decides reaction direction at constant temperature and pressure. Cells couple unfavorable reactions to favorable ones, hold pathways away from equilibrium, and move electrons down redox gradients to capture energy in ATP and ion gradients."
-     }
-    ]
-   },
-   "deep": {
-    "slides": [
-     {
-      "chapter": "Opening",
-      "title": "Thermodynamics & equilibrium in cells: free energy, coupling & redox",
-      "items": [
-       [
-        "Thermodynamics & equilibrium in cells: free energy, coupling & redox",
-        "Cells constantly build ordered molecules in a universe that favors disorder, and they pay for it with energy."
-       ],
-       [
-        "Opening",
-        "Free-energy reasoning predicts reaction direction, explains why ATP works as currency, and prevents the common error of calling a reaction impossible merely because it is slow or endothermic."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Cells constantly build ordered molecules in a universe that favors disorder, and they pay for it with energy. Free-energy reasoning predicts reaction direction, explains why ATP works as currency, and prevents the common error of calling a reaction impossible merely because it is slow or endothermic. At constant temperature and pressure, the sign of the free-energy change, delta G, decides whether a reaction can proceed: negative means favorable in the forward direction, positive means favorable in reverse, and zero means equilibrium. Delta G combines enthalpy, the heat content change, with entropy, the disorder change, weighted by temperature. Actual delta G also depends on concentrations, so a reaction unfavorable under standard conditions may run forward when products are scarce. Cells exploit this by coupling reactions through shared intermediates, keeping pathways far from equilibrium, and transferring electrons from donors to acceptors down a redox ladder, capturing part of the released energy as ATP or ion gradients rather than losing it all as heat. In practical terms, free-energy change, not heat or speed, decides reaction direction at constant temperature and pressure. Cells couple unfavorable reactions to favorable ones, hold pathways away from equilibrium, and move electrons down redox gradients to capture energy in ATP and ion gradients. Cells constantly build ordered molecules in a universe that favors disorder, and they pay for it with energy. Free-energy reasoning predicts reaction direction, explains why ATP works as currency, and prevents the common error of calling a reaction impossible merely because it is slow or endothermic. At constant temperature and pressure, the sign of the free-energy change, delta G, decides whether a reaction can proceed: negative means favorable in the forward direction, positive means favorable in reverse, and zero means equilibrium. Delta G combines enthalpy, the heat content change, with entropy, the disorder change, weighted by temperature. Actual delta G also depends on concentrations, so a reaction unfavorable under standard conditions may run forward when products are scarce."
-     },
-     {
-      "chapter": "Part 1",
-      "title": "Free energy and direction",
-      "items": [
-       [
-        "Free energy and direction",
-        "Delta G equals delta H minus T delta S at constant temperature and pressure."
-       ],
-       [
-        "Part 1",
-        "A reaction with negative delta G is exergonic and can do work; positive delta G is endergonic and requires input."
-       ],
-       [
-        "Free-energy diagram",
-        "Reactants to products: delta G is the height difference; the peak is kinetics, next unit."
-       ]
-      ],
-      "diagramId": "d1",
-      "narration": "Delta G equals delta H minus T delta S at constant temperature and pressure. A reaction with negative delta G is exergonic and can do work; positive delta G is endergonic and requires input. Entropy increases in the universe overall, but local order can rise when coupled to a larger entropy increase elsewhere, which is how cells build structures while releasing heat and waste products. Reactants to products: delta G is the height difference; the peak is kinetics, next unit. The diagram runs from Reactants (starting state) to Transition state (rate barrier) to Products (ending state)."
-     },
-     {
-      "chapter": "Part 1",
-      "title": "Equilibrium versus steady state",
-      "items": [
-       [
-        "Equilibrium versus steady state",
-        "At equilibrium, forward and reverse rates are equal, delta G is zero, and no net work can be extracted."
-       ],
-       [
-        "Part 1",
-        "Living cells are not at equilibrium; they maintain steady states with continuous throughput of matter and energy, holding metabolite concentrations far from equilibrium ratios."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "At equilibrium, forward and reverse rates are equal, delta G is zero, and no net work can be extracted. Living cells are not at equilibrium; they maintain steady states with continuous throughput of matter and energy, holding metabolite concentrations far from equilibrium ratios. Death, thermodynamically, is equilibration with the environment. Confusing steady state with equilibrium hides the energy cost of staying alive."
-     },
-     {
-      "chapter": "Part 1",
-      "title": "Coupling through intermediates",
-      "items": [
-       [
-        "Coupling through intermediates",
-        "An endergonic step can proceed when mechanically linked to an exergonic one so the summed delta G is negative, usually through a shared intermediate or an enzyme that transfers a chemical group."
-       ],
-       [
-        "Part 1",
-        "ATP hydrolysis often provides the favorable half, not because its bonds are magical, but because hydrolysis products are stabilized and cellular ATP-to-ADP ratios are held far from equilibrium by metabolism."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "An endergonic step can proceed when mechanically linked to an exergonic one so the summed delta G is negative, usually through a shared intermediate or an enzyme that transfers a chemical group. ATP hydrolysis often provides the favorable half, not because its bonds are magical, but because hydrolysis products are stabilized and cellular ATP-to-ADP ratios are held far from equilibrium by metabolism."
-     },
-     {
-      "chapter": "Part 2",
-      "title": "Redox and electron flow",
-      "items": [
-       [
-        "Redox and electron flow",
-        "Oxidation loses electrons and reduction gains them; electrons flow spontaneously from weaker to stronger electron acceptors, described by reduction potentials."
-       ],
-       [
-        "Part 2",
-        "Cells arrange carriers in chains, such as respiratory complexes, so electron flow releases energy in steps that pump protons."
-       ],
-       [
-        "Coupling two reactions",
-        "A shared intermediate links an unfavorable step to a favorable one."
-       ]
-      ],
-      "diagramId": "d2",
-      "narration": "Oxidation loses electrons and reduction gains them; electrons flow spontaneously from weaker to stronger electron acceptors, described by reduction potentials. Cells arrange carriers in chains, such as respiratory complexes, so electron flow releases energy in steps that pump protons. Oxygen sits near the bottom of the biological ladder as a strong acceptor, which is why aerobic respiration extracts so much energy from food. A shared intermediate links an unfavorable step to a favorable one. The diagram runs from Endergonic step (+15 kJ/mol) to ATP hydrolysis (-50 kJ/mol in cell) to Coupled total (-35 kJ/mol, proceeds) to Shared intermediate (group transfer)."
-     },
-     {
-      "chapter": "Part 2",
-      "title": "Concentration term",
-      "items": [
-       [
-        "Concentration term",
-        "Actual delta G equals standard delta G prime plus RT ln Q, where Q is the product-to-reactant concentration ratio."
-       ],
-       [
-        "Part 2",
-        "At 37 degrees Celsius, each tenfold change in Q shifts delta G by about 5.9 kilojoules per mole."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Actual delta G equals standard delta G prime plus RT ln Q, where Q is the product-to-reactant concentration ratio. At 37 degrees Celsius, each tenfold change in Q shifts delta G by about 5.9 kilojoules per mole. This term explains how removing products or supplying reactants drives reactions, and why standard values alone cannot predict direction inside a cell."
-     },
-     {
-      "chapter": "Part 2",
-      "title": "Equilibrium constants",
-      "items": [
-       [
-        "Equilibrium constants",
-        "Standard free energy and equilibrium constant are linked: delta G prime equals minus RT ln K prime."
-       ],
-       [
-        "Part 2",
-        "A delta G prime of about minus 5.9 kilojoules per mole corresponds to K near 10 at body temperature; minus 30 corresponds to K around 10^5."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Standard free energy and equilibrium constant are linked: delta G prime equals minus RT ln K prime. A delta G prime of about minus 5.9 kilojoules per mole corresponds to K near 10 at body temperature; minus 30 corresponds to K around 10^5. Converting between the two languages, energy and ratio, is a core quantitative skill for every later metabolism unit."
-     },
-     {
-      "chapter": "Part 3",
-      "title": "ATP under cellular conditions",
-      "items": [
-       [
-        "ATP under cellular conditions",
-        "ATP hydrolysis has a standard delta G prime near minus 30.5 kilojoules per mole, but cellular ratios of ATP to ADP and phosphate make the actual value roughly minus 50 or more."
-       ],
-       [
-        "Part 3",
-        "The difference is the concentration term at work."
-       ],
-       [
-        "What does negative delta G mean?",
-        "The forward reaction is favorable and can do work at constant T and P."
-       ]
-      ],
-      "diagramId": "d1",
-      "narration": "ATP hydrolysis has a standard delta G prime near minus 30.5 kilojoules per mole, but cellular ratios of ATP to ADP and phosphate make the actual value roughly minus 50 or more. The difference is the concentration term at work. Quoting the standard number as the energy a cell obtains understates it and misses why maintaining the ratio, not merely having ATP present, is what matters. Reactants to products: delta G is the height difference; the peak is kinetics, next unit. The diagram runs from Reactants (starting state) to Transition state (rate barrier) to Products (ending state)."
-     },
-     {
-      "chapter": "Part 3",
-      "title": "Evidence from measured ratios",
-      "items": [
-       [
-        "Evidence from measured ratios",
-        "Metabolite measurements show many cellular reactions operating near equilibrium, with small delta G, while a few regulated steps sit far from equilibrium with large negative delta G."
-       ],
-       [
-        "Part 3",
-        "That pattern, found by comparing measured mass-action ratios with equilibrium constants, identifies control points and confirms the thermodynamic model quantitatively rather than as a qualitative slogan about energy."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Metabolite measurements show many cellular reactions operating near equilibrium, with small delta G, while a few regulated steps sit far from equilibrium with large negative delta G. That pattern, found by comparing measured mass-action ratios with equilibrium constants, identifies control points and confirms the thermodynamic model quantitatively rather than as a qualitative slogan about energy."
-     },
-     {
-      "chapter": "Part 3",
-      "title": "Calorimetry and its limits",
-      "items": [
-       [
-        "Calorimetry and its limits",
-        "Direct calorimetry measures heat, which equals enthalpy change only under defined conditions and says nothing alone about entropy or direction."
-       ],
-       [
-        "Part 3",
-        "Combining calorimetry with equilibrium measurements separates enthalpy and entropy contributions."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Direct calorimetry measures heat, which equals enthalpy change only under defined conditions and says nothing alone about entropy or direction. Combining calorimetry with equilibrium measurements separates enthalpy and entropy contributions. Claims that a process is impossible because it absorbs heat, or inevitable because it releases heat, fail this evidence standard and should be replaced by free-energy accounting."
-     },
-     {
-      "chapter": "Part 4",
-      "title": "Open questions in energetics",
-      "items": [
-       [
-        "Open questions in energetics",
-        "How cells allocate free energy among competing demands, and how far-from-equilibrium organization is maintained in crowded, fluctuating interiors, remain active research areas using single-cell measurements and non-equilibrium theory."
-       ],
-       [
-        "Part 4",
-        "The equilibrium framework itself is well established; its extension to living steady states is where discriminating experiments, such as measuring fluxes and ratios simultaneously, are still refining the picture."
-       ],
-       [
-        "Delta G equation in terms of H and S?",
-        "Delta G = delta H - T delta S."
-       ]
-      ],
-      "diagramId": "d2",
-      "narration": "How cells allocate free energy among competing demands, and how far-from-equilibrium organization is maintained in crowded, fluctuating interiors, remain active research areas using single-cell measurements and non-equilibrium theory. The equilibrium framework itself is well established; its extension to living steady states is where discriminating experiments, such as measuring fluxes and ratios simultaneously, are still refining the picture. A shared intermediate links an unfavorable step to a favorable one. The diagram runs from Endergonic step (+15 kJ/mol) to ATP hydrolysis (-50 kJ/mol in cell) to Coupled total (-35 kJ/mol, proceeds) to Shared intermediate (group transfer)."
-     },
-     {
-      "chapter": "Part 4",
-      "title": "Exergonic does not mean fast",
-      "items": [
-       [
-        "Exergonic does not mean fast",
-        "Delta G says nothing about rate: a favorable reaction may be immeasurably slow without a catalyst, as with glucose oxidation in air at room temperature."
-       ],
-       [
-        "Part 4",
-        "Thermodynamics decides direction and maximum work; kinetics, the next unit, decides speed."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Delta G says nothing about rate: a favorable reaction may be immeasurably slow without a catalyst, as with glucose oxidation in air at room temperature. Thermodynamics decides direction and maximum work; kinetics, the next unit, decides speed. Conflating them produces errors like assuming ATP hydrolysis must be instantaneous or that a stable molecule cannot be energy-rich."
-     },
-     {
-      "chapter": "Part 4",
-      "title": "High-energy bond language",
-      "items": [
-       [
-        "High-energy bond language",
-        "Calling ATP's terminal phosphate bond high-energy misleads: breaking any bond costs energy, and hydrolysis is favorable because products are more stable and better solvated, plus concentrations are far from equilibrium."
-       ],
-       [
-        "Part 4",
-        "The useful statement is about the reaction under cellular conditions, not about energy stored inside a single bond waiting to be released like a spring."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Calling ATP's terminal phosphate bond high-energy misleads: breaking any bond costs energy, and hydrolysis is favorable because products are more stable and better solvated, plus concentrations are far from equilibrium. The useful statement is about the reaction under cellular conditions, not about energy stored inside a single bond waiting to be released like a spring."
-     },
-     {
-      "chapter": "Worked reasoning",
-      "title": "Direction is decided at actual concentrations",
-      "items": [
-       [
-        "Direction is decided at actual concentrations",
-        "Standard free energies describe a reference state that cells rarely visit; actual direction depends on the mass-action ratio Q relative to the equilibrium constant."
-       ],
-       [
-        "In this unit",
-        "With RT ln ten near 5.9 kilojoules per mole at body temperature, each tenfold change in Q shifts actual free energy by that amount."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Standard free energies describe a reference state that cells rarely visit; actual direction depends on the mass-action ratio Q relative to the equilibrium constant. With RT ln ten near 5.9 kilojoules per mole at body temperature, each tenfold change in Q shifts actual free energy by that amount. A reaction with standard free energy of plus eighteen kilojoules per mole at Q of 0.01 has actual free energy near plus 6.2 and runs in reverse, while one at minus twenty-five with Q of one hundred sits near minus 13.2 and runs forward despite products already accumulating. Equilibrium for the first reaction requires Q near 0.00088, the ratio at which forward and reverse rates balance and net change stops, though molecular exchange continues. Coupling changes the ledger only when reactions share an intermediate so their free energies genuinely add; placing an unfavorable and a favorable reaction in the same compartment without mechanical linkage accomplishes nothing. A catalyst added to either reaction changes only how fast equilibrium is approached. Cells exploit concentration control relentlessly, holding reactants high and draining products to keep Q small and pull unfavorable steps forward, which is why pathway direction can reverse when metabolite levels shift. Quoting a standard value to judge cellular direction without the concentration term is the foundational error this unit exists to prevent."
-     },
-     {
-      "chapter": "Worked reasoning",
-      "title": "Equilibrium is a balance of rates, not a stopping point",
-      "items": [
-       [
-        "Equilibrium is a balance of rates, not a stopping point",
-        "At equilibrium, forward and reverse reactions continue at equal rates, and the composition is constant because the fluxes cancel, not because chemistry has halted."
-       ],
-       [
-        "In this unit",
-        "Isotope exchange experiments reveal this hidden traffic: labeled molecules swap between reactant and product pools even while bulk concentrations never change."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "At equilibrium, forward and reverse reactions continue at equal rates, and the composition is constant because the fluxes cancel, not because chemistry has halted. Isotope exchange experiments reveal this hidden traffic: labeled molecules swap between reactant and product pools even while bulk concentrations never change. Living cells, by contrast, are open systems held far from equilibrium by continuous throughput of nutrients and waste, and that displacement is what makes sustained work possible; a cell at equilibrium with its surroundings is dead by definition. Near-equilibrium steps in pathways are readily reversible and transmit changes in either direction, while far-from-equilibrium steps act as control points where regulation can commit flux. Recognizing which kind of step you are looking at predicts where enzymes will be regulated and where mutations will matter. Free energy also sets the maximum useful work obtainable, with real processes always capturing less, the remainder dissipating as heat, so efficiency claims can be audited against the energy ledger. The second law is not an obstacle biology evades but the accounting rule it exploits, exporting entropy to the environment to maintain internal order. Every mechanism in later units, from ATP coupling to ion gradients, is a way of spending a maintained disequilibrium before it runs down. Synthetic values at 37 C (RT ln10 = 5.9 kJ/mol): Reaction A delta G prime = +18 kJ/mol with Q = 0.01. Reaction B delta G prime = -25 kJ/mol with Q = 100. (a) Actual delta G and direction for each. (b) Can B drive A if coupled 1:1 through a shared intermediate? (c) What Q would make A exactly equilibrium? (d) A catalyst is added to A alone: what changes?"
-     },
-     {
-      "chapter": "Synthesis",
-      "title": "Putting the pieces together",
-      "items": [
-       [
-        "Putting the pieces together",
-        "Free-energy change, not heat or speed, decides reaction direction at constant temperature and pressure."
-       ],
-       [
-        "In one line",
-        "Cells couple unfavorable reactions to favorable ones, hold pathways away from equilibrium, and move electrons down redox gradients to capture energy in ATP and ion gradients."
-       ]
-      ],
-      "diagramId": "d2",
-      "narration": "Free-energy change, not heat or speed, decides reaction direction at constant temperature and pressure. Cells couple unfavorable reactions to favorable ones, hold pathways away from equilibrium, and move electrons down redox gradients to capture energy in ATP and ion gradients. What does negative delta G mean? The forward reaction is favorable and can do work at constant T and P. Delta G equation in terms of H and S? Delta G = delta H - T delta S. Equilibrium versus steady state? Equilibrium has zero net flux and delta G zero; steady state maintains flux and gradients with energy input. How does concentration affect delta G? Delta G = delta G prime + RT ln Q; tenfold Q change shifts about 5.9 kJ/mol at 37 C. Relation of delta G prime to K? Delta G prime = -RT ln K prime. Why is cellular ATP hydrolysis more favorable than standard? ATP/ADP/phosphate ratios are held far from equilibrium, adding a large concentration term. What is oxidation and reduction? Oxidation loses electrons; reduction gains them. Electrons flow to stronger acceptors. Does exergonic mean fast? No. Delta G governs direction and work, not rate; catalysts govern speed. Why is high-energy bond language misleading? Bond breaking costs energy; hydrolysis favorability comes from product stability and concentrations."
-     }
-    ]
-   }
-  },
   "fingerprint": "0536003594da28ed171aa4b2f2888e20e074b6a490d45e01055efb09679daf16"
  },
  {
@@ -21324,7 +11171,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
   "sectionId": "foundations",
   "title": "Units, dimensions & uncertainty: numbers that mean something",
   "question": "How do you know a biological number is meaningful, comparable, and not quietly wrong by a thousandfold?",
-  "summary": "SI units and dimensional analysis catch errors before calculation begins, while uncertainty, significant figures, and error bars state how much a measurement can be trusted. Prefix fluency from nano to kilo, conversion discipline, and propagation rules make quantitative biology reproducible.",
   "entry": {
    "invitation": "A number without a unit is a rumor, and a measurement without uncertainty is only half a result.",
    "whyItMatters": "Unit and uncertainty discipline prevents thousandfold errors in concentrations and doses of reasoning, and lets readers judge whether a difference between measurements means anything.",
@@ -21346,9 +11192,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "bipm-si9",
         "locator": "Ch. 2-3"
        }
-      ],
-      "claimIds": [
-       "C01"
       ]
      },
      {
@@ -21359,9 +11202,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "bipm-si9",
         "locator": "Ch. 3"
        }
-      ],
-      "claimIds": [
-       "C02"
       ]
      },
      {
@@ -21372,9 +11212,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "openstax-chemistry2e",
         "locator": "Ch. 3"
        }
-      ],
-      "claimIds": [
-       "C03"
       ]
      },
      {
@@ -21385,9 +11222,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "whitlock-schluter3",
         "locator": "Ch. on measurement and variation"
        }
-      ],
-      "claimIds": [
-       "C04"
       ]
      }
     ]
@@ -21404,9 +11238,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "openstax-chemistry2e",
         "locator": "Ch. 1"
        }
-      ],
-      "claimIds": [
-       "C05"
       ]
      },
      {
@@ -21417,9 +11248,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "openstax-chemistry2e",
         "locator": "Ch. 1"
        }
-      ],
-      "claimIds": [
-       "C06"
       ]
      },
      {
@@ -21430,9 +11258,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "whitlock-schluter3",
         "locator": "Ch. on measurement and variation"
        }
-      ],
-      "claimIds": [
-       "C07"
       ]
      }
     ]
@@ -21449,9 +11274,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "whitlock-schluter3",
         "locator": "Ch. on describing variation"
        }
-      ],
-      "claimIds": [
-       "C08"
       ]
      },
      {
@@ -21462,9 +11284,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "bipm-si9",
         "locator": "Ch. 1"
        }
-      ],
-      "claimIds": [
-       "C09"
       ]
      },
      {
@@ -21475,9 +11294,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "whitlock-schluter3",
         "locator": "Ch. on measurement and variation"
        }
-      ],
-      "claimIds": [
-       "C10"
       ]
      }
     ]
@@ -21494,9 +11310,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "whitlock-schluter3",
         "locator": "Ch. on describing variation"
        }
-      ],
-      "claimIds": [
-       "C11"
       ]
      },
      {
@@ -21507,9 +11320,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "bipm-si9",
         "locator": "Ch. 3"
        }
-      ],
-      "claimIds": [
-       "C12"
       ]
      },
      {
@@ -21520,9 +11330,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "whitlock-schluter3",
         "locator": "Ch. on measurement and variation"
        }
-      ],
-      "claimIds": [
-       "C13"
       ]
      }
     ]
@@ -21610,9 +11417,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "bipm-si9",
       "locator": "Ch. 2-3"
      }
-    ],
-    "claimIds": [
-     "C01"
     ]
    },
    {
@@ -21624,9 +11428,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "bipm-si9",
       "locator": "Ch. 3"
      }
-    ],
-    "claimIds": [
-     "C02"
     ]
    },
    {
@@ -21638,9 +11439,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "openstax-chemistry2e",
       "locator": "Ch. 3"
      }
-    ],
-    "claimIds": [
-     "C03"
     ]
    },
    {
@@ -21652,9 +11450,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "whitlock-schluter3",
       "locator": "Ch. on measurement and variation"
      }
-    ],
-    "claimIds": [
-     "C04"
     ]
    },
    {
@@ -21666,9 +11461,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "openstax-chemistry2e",
       "locator": "Ch. 1"
      }
-    ],
-    "claimIds": [
-     "C05"
     ]
    },
    {
@@ -21680,9 +11472,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "whitlock-schluter3",
       "locator": "Ch. on measurement and variation"
      }
-    ],
-    "claimIds": [
-     "C06"
     ]
    },
    {
@@ -21694,9 +11483,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "whitlock-schluter3",
       "locator": "Ch. on describing variation"
      }
-    ],
-    "claimIds": [
-     "C07"
     ]
    },
    {
@@ -21708,9 +11494,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "whitlock-schluter3",
       "locator": "Ch. on measurement and variation"
      }
-    ],
-    "claimIds": [
-     "C08"
     ]
    },
    {
@@ -21722,9 +11505,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "whitlock-schluter3",
       "locator": "Ch. on describing variation"
      }
-    ],
-    "claimIds": [
-     "C09"
     ]
    }
   ],
@@ -21745,9 +11525,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "bipm-si9",
       "locator": "Ch. 3"
      }
-    ],
-    "claimIds": [
-     "C01"
     ]
    },
    {
@@ -21766,9 +11543,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "openstax-chemistry2e",
       "locator": "Ch. 1"
      }
-    ],
-    "claimIds": [
-     "C02"
     ]
    },
    {
@@ -21787,9 +11561,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "whitlock-schluter3",
       "locator": "Ch. on measurement and variation"
      }
-    ],
-    "claimIds": [
-     "C03"
     ]
    },
    {
@@ -21808,9 +11579,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "whitlock-schluter3",
       "locator": "Ch. on describing variation"
      }
-    ],
-    "claimIds": [
-     "C04"
     ]
    },
    {
@@ -21829,9 +11597,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "openstax-chemistry2e",
       "locator": "Ch. 1"
      }
-    ],
-    "claimIds": [
-     "C05"
     ]
    },
    {
@@ -21850,9 +11615,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "bipm-si9",
       "locator": "Ch. 3"
      }
-    ],
-    "claimIds": [
-     "C06"
     ]
    },
    {
@@ -21871,9 +11633,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "whitlock-schluter3",
       "locator": "Ch. on measurement and variation"
      }
-    ],
-    "claimIds": [
-     "C07"
     ]
    }
   ],
@@ -21914,424 +11673,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
     "note": "Uncertainty, error bars, precision versus accuracy."
    }
   ],
-  "lecture": {
-   "short": {
-    "slides": [
-     {
-      "chapter": "Opening",
-      "title": "Units, dimensions & uncertainty: numbers that mean something",
-      "items": [
-       [
-        "How do you know a biological number is meaningful, comparable, and not quietly wrong by a thousandfold?",
-        "Physical quantities carry dimensions, such as length, mass, time, and amount of substance, and equations must balance dimensionally on both sides."
-       ],
-       [
-        "Why it matters",
-        "Unit and uncertainty discipline prevents thousandfold errors in concentrations and doses of reasoning, and lets readers judge whether a difference between measurements means anything."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "A number without a unit is a rumor, and a measurement without uncertainty is only half a result. Physical quantities carry dimensions, such as length, mass, time, and amount of substance, and equations must balance dimensionally on both sides. The SI system gives each quantity a base or derived unit with prefixes spanning nano to kilo, so micrometers, millimolar, and nanograms convert by powers of ten. Every measurement also carries uncertainty from instrument limits and variability; significant figures, standard deviation, and error bars communicate it, and propagation rules combine uncertainties through calculations. Checking dimensions first, converting explicitly, and reporting uncertainty with every result are habits that make numbers comparable across papers, instruments, and scales from molecules to organisms. In practical terms, sI units and dimensional analysis catch errors before calculation begins, while uncertainty, significant figures, and error bars state how much a measurement can be trusted. Prefix fluency from nano to kilo, conversion discipline, and propagation rules make quantitative biology reproducible."
-     },
-     {
-      "chapter": "How it works",
-      "title": "Dimensions and SI",
-      "items": [
-       [
-        "Dimensions and SI",
-        "Length, mass, time, temperature, and amount of substance are base dimensions; derived quantities combine them, as concentration is amount per volume and rate is amount per time."
-       ],
-       [
-        "How it works",
-        "SI units, meter, kilogram, second, kelvin, and mole, anchor definitions now tied to physical constants."
-       ],
-       [
-        "SI prefix ladder",
-        "Each step is a factor of a thousand between milli, micro, and nano."
-       ]
-      ],
-      "diagramId": "d1",
-      "narration": "Length, mass, time, temperature, and amount of substance are base dimensions; derived quantities combine them, as concentration is amount per volume and rate is amount per time. SI units, meter, kilogram, second, kelvin, and mole, anchor definitions now tied to physical constants. A result whose units do not match the quantity claimed is wrong regardless of its digits, which makes dimensional checking the cheapest error detector available. Each step is a factor of a thousand between milli, micro, and nano. The diagram runs from kilo 10^3 (kilogram) to unit 10^0 (meter, mole) to milli 10^-3 (millimolar) to micro 10^-6 (micrometer) to nano 10^-9 (nanometer)."
-     },
-     {
-      "chapter": "Quantitative reasoning",
-      "title": "Dimensional analysis",
-      "items": [
-       [
-        "Dimensional analysis",
-        "Treating units as algebraic symbols that cancel converts quantities reliably: multiply by conversion factors equal to one, arranged so unwanted units cancel."
-       ],
-       [
-        "Quantitative reasoning",
-        "Checking that final units match the target catches inverted ratios and missing factors."
-       ],
-       [
-        "Anatomy of an error bar",
-        "What the bar represents must be stated: spread or precision of the mean."
-       ]
-      ],
-      "diagramId": "d2",
-      "narration": "Treating units as algebraic symbols that cancel converts quantities reliably: multiply by conversion factors equal to one, arranged so unwanted units cancel. Checking that final units match the target catches inverted ratios and missing factors. In multi-step dilution chains, writing every unit at every step is slower once and faster overall, because errors surface immediately instead of at the final implausible answer. What the bar represents must be stated: spread or precision of the mean. The diagram runs from Mean (central value) to Standard deviation (spread of data) to Standard error (precision of mean) to Caption (must define bar)."
-     },
-     {
-      "chapter": "Evidence and limits",
-      "title": "Error bars and what they show",
-      "items": [
-       [
-        "Error bars and what they show",
-        "Error bars may show standard deviation, describing spread among observations, or standard error or confidence interval, describing precision of the mean; figures must state which."
-       ],
-       [
-        "Evidence and limits",
-        "Overlapping bars do not by themselves prove no difference, and non-overlap is a conservative signal."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Error bars may show standard deviation, describing spread among observations, or standard error or confidence interval, describing precision of the mean; figures must state which. Overlapping bars do not by themselves prove no difference, and non-overlap is a conservative signal. Reading a figure without knowing its error-bar definition is reading it without knowing what its uncertainty claims mean."
-     },
-     {
-      "chapter": "Common errors",
-      "title": "Unitless numbers in biology",
-      "items": [
-       [
-        "Unitless numbers in biology",
-        "Fold-changes, ratios, and percentages are dimensionless and must name their reference: twice what, percent of what."
-       ],
-       [
-        "Common errors",
-        "A doubling from a tiny baseline and from a large one have identical fold-change and utterly different absolute meaning."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Fold-changes, ratios, and percentages are dimensionless and must name their reference: twice what, percent of what. A doubling from a tiny baseline and from a large one have identical fold-change and utterly different absolute meaning. Reporting absolute values alongside ratios prevents the most common quantitative misreading in biological papers and press summaries alike."
-     },
-     {
-      "chapter": "Worked reasoning",
-      "title": "Dilution chains multiply both concentration and error",
-      "items": [
-       [
-        "Dilution chains multiply both concentration and error",
-        "Serial dilution is multiplication in disguise."
-       ],
-       [
-        "In this unit",
-        "Diluting ten microlitres into 990 gives a hundredfold reduction; repeating it gives ten-thousandfold, taking a 2.0 millimolar stock to 0.20 micromolar, or 200 nanomolar."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Serial dilution is multiplication in disguise. Diluting ten microlitres into 990 gives a hundredfold reduction; repeating it gives ten-thousandfold, taking a 2.0 millimolar stock to 0.20 micromolar, or 200 nanomolar. Unit fluency is what keeps such chains honest, since milli, micro, and nano differ by factors of a thousand that are easy to drop and disastrous to drop, as when ten millilitres substituted for ten microlitres introduces a thousandfold error that no downstream care can undo. Uncertainty compounds along the chain as well. Independent relative uncertainties add in quadrature: a stock known to two percent and four volume steps at one percent each combine to the square root of eight, about 2.8 percent, so the final value is honestly reported as 200 plus or minus six nanomolar rather than a string of decimal places. Significant figures are the visible residue of this accounting, and reporting more digits than the uncertainty supports is a claim of knowledge nobody has. Systematic errors, such as a miscalibrated pipette used at every step, do not average away and can dominate the budget, which is why varying equipment or checking against a standard matters. Before trusting any concentration, trace its chain of dilutions and conversions; most order-of-magnitude mistakes in biology are unit slips wearing the costume of surprising results."
-     },
-     {
-      "chapter": "Practice",
-      "title": "Apply it",
-      "items": [
-       [
-        "Conversion and uncertainty chain",
-        "Synthetic chain: stock 2.0 mM (relative uncertainty 2 percent); dilute 10 microliters into 990 microliters (each volume 1 percent relative uncertainty), then repeat the same dilution."
-       ],
-       [
-        "What to produce",
-        "A worked answer that shows its method, states its assumptions, and gives units where quantities are involved."
-       ]
-      ],
-      "diagramId": "d2",
-      "narration": "Synthetic chain: stock 2.0 mM (relative uncertainty 2 percent); dilute 10 microliters into 990 microliters (each volume 1 percent relative uncertainty), then repeat the same dilution. (a) Final concentration in micromolar and nanomolar. (b) Combined relative uncertainty, assuming independent errors. (c) Report final value with sensible significant figures and uncertainty. (d) One step used 10 milliliters instead of microliters: what error factor results?"
-     },
-     {
-      "chapter": "Close",
-      "title": "What to carry forward",
-      "items": [
-       [
-        "What to carry forward",
-        "SI units and dimensional analysis catch errors before calculation begins, while uncertainty, significant figures, and error bars state how much a measurement can be trusted."
-       ],
-       [
-        "In one line",
-        "Prefix fluency from nano to kilo, conversion discipline, and propagation rules make quantitative biology reproducible."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "SI units and dimensional analysis catch errors before calculation begins, while uncertainty, significant figures, and error bars state how much a measurement can be trusted. Prefix fluency from nano to kilo, conversion discipline, and propagation rules make quantitative biology reproducible. Unit and uncertainty discipline prevents thousandfold errors in concentrations and doses of reasoning, and lets readers judge whether a difference between measurements means anything."
-     }
-    ]
-   },
-   "deep": {
-    "slides": [
-     {
-      "chapter": "Opening",
-      "title": "Units, dimensions & uncertainty: numbers that mean something",
-      "items": [
-       [
-        "Units, dimensions & uncertainty: numbers that mean something",
-        "A number without a unit is a rumor, and a measurement without uncertainty is only half a result."
-       ],
-       [
-        "Opening",
-        "Unit and uncertainty discipline prevents thousandfold errors in concentrations and doses of reasoning, and lets readers judge whether a difference between measurements means anything."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "A number without a unit is a rumor, and a measurement without uncertainty is only half a result. Unit and uncertainty discipline prevents thousandfold errors in concentrations and doses of reasoning, and lets readers judge whether a difference between measurements means anything. Physical quantities carry dimensions, such as length, mass, time, and amount of substance, and equations must balance dimensionally on both sides. The SI system gives each quantity a base or derived unit with prefixes spanning nano to kilo, so micrometers, millimolar, and nanograms convert by powers of ten. Every measurement also carries uncertainty from instrument limits and variability; significant figures, standard deviation, and error bars communicate it, and propagation rules combine uncertainties through calculations. Checking dimensions first, converting explicitly, and reporting uncertainty with every result are habits that make numbers comparable across papers, instruments, and scales from molecules to organisms. In practical terms, sI units and dimensional analysis catch errors before calculation begins, while uncertainty, significant figures, and error bars state how much a measurement can be trusted. Prefix fluency from nano to kilo, conversion discipline, and propagation rules make quantitative biology reproducible. A number without a unit is a rumor, and a measurement without uncertainty is only half a result. Unit and uncertainty discipline prevents thousandfold errors in concentrations and doses of reasoning, and lets readers judge whether a difference between measurements means anything. Physical quantities carry dimensions, such as length, mass, time, and amount of substance, and equations must balance dimensionally on both sides. The SI system gives each quantity a base or derived unit with prefixes spanning nano to kilo, so micrometers, millimolar, and nanograms convert by powers of ten. Every measurement also carries uncertainty from instrument limits and variability; significant figures, standard deviation, and error bars communicate it, and propagation rules combine uncertainties through calculations."
-     },
-     {
-      "chapter": "Part 1",
-      "title": "Dimensions and SI",
-      "items": [
-       [
-        "Dimensions and SI",
-        "Length, mass, time, temperature, and amount of substance are base dimensions; derived quantities combine them, as concentration is amount per volume and rate is amount per time."
-       ],
-       [
-        "Part 1",
-        "SI units, meter, kilogram, second, kelvin, and mole, anchor definitions now tied to physical constants."
-       ],
-       [
-        "SI prefix ladder",
-        "Each step is a factor of a thousand between milli, micro, and nano."
-       ]
-      ],
-      "diagramId": "d1",
-      "narration": "Length, mass, time, temperature, and amount of substance are base dimensions; derived quantities combine them, as concentration is amount per volume and rate is amount per time. SI units, meter, kilogram, second, kelvin, and mole, anchor definitions now tied to physical constants. A result whose units do not match the quantity claimed is wrong regardless of its digits, which makes dimensional checking the cheapest error detector available. Each step is a factor of a thousand between milli, micro, and nano. The diagram runs from kilo 10^3 (kilogram) to unit 10^0 (meter, mole) to milli 10^-3 (millimolar) to micro 10^-6 (micrometer) to nano 10^-9 (nanometer)."
-     },
-     {
-      "chapter": "Part 1",
-      "title": "Prefixes and scale",
-      "items": [
-       [
-        "Prefixes and scale",
-        "Prefixes shift by powers of ten: milli 10^-3, micro 10^-6, nano 10^-9, kilo 10^3."
-       ],
-       [
-        "Part 1",
-        "Biology spans nanometers for molecules, micrometers for cells, and meters for organisms, with concentrations from nanomolar signals to molar metabolites."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Prefixes shift by powers of ten: milli 10^-3, micro 10^-6, nano 10^-9, kilo 10^3. Biology spans nanometers for molecules, micrometers for cells, and meters for organisms, with concentrations from nanomolar signals to molar metabolites. Fluency means converting without hesitation and sensing when a value sits at the wrong scale, such as a cell reported as 10 millimeters wide."
-     },
-     {
-      "chapter": "Part 1",
-      "title": "Moles and concentration",
-      "items": [
-       [
-        "Moles and concentration",
-        "One mole contains Avogadro's number, about 6.022 x 10^23, of entities, linking molecular counts to weighable masses through molar mass."
-       ],
-       [
-        "Part 1",
-        "Molarity is moles per liter; a micromolar solution contains about 6 x 10^17 molecules per liter, still astronomically many."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "One mole contains Avogadro's number, about 6.022 x 10^23, of entities, linking molecular counts to weighable masses through molar mass. Molarity is moles per liter; a micromolar solution contains about 6 x 10^17 molecules per liter, still astronomically many. Converting among mass, moles, molecules, and concentration is the arithmetic backbone of biochemistry and cell biology."
-     },
-     {
-      "chapter": "Part 2",
-      "title": "Uncertainty sources",
-      "items": [
-       [
-        "Uncertainty sources",
-        "Uncertainty comes from instrument resolution, calibration, environmental variation, and genuine biological variability among individuals or cells."
-       ],
-       [
-        "Part 2",
-        "Repeated measurements estimate random variation; systematic error, such as a miscalibrated balance, shifts all values together and hides from replication alone."
-       ],
-       [
-        "Anatomy of an error bar",
-        "What the bar represents must be stated: spread or precision of the mean."
-       ]
-      ],
-      "diagramId": "d2",
-      "narration": "Uncertainty comes from instrument resolution, calibration, environmental variation, and genuine biological variability among individuals or cells. Repeated measurements estimate random variation; systematic error, such as a miscalibrated balance, shifts all values together and hides from replication alone. Distinguishing these sources decides whether more replicates, better instruments, or redesigned controls will improve a result. What the bar represents must be stated: spread or precision of the mean. The diagram runs from Mean (central value) to Standard deviation (spread of data) to Standard error (precision of mean) to Caption (must define bar)."
-     },
-     {
-      "chapter": "Part 2",
-      "title": "Dimensional analysis",
-      "items": [
-       [
-        "Dimensional analysis",
-        "Treating units as algebraic symbols that cancel converts quantities reliably: multiply by conversion factors equal to one, arranged so unwanted units cancel."
-       ],
-       [
-        "Part 2",
-        "Checking that final units match the target catches inverted ratios and missing factors."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Treating units as algebraic symbols that cancel converts quantities reliably: multiply by conversion factors equal to one, arranged so unwanted units cancel. Checking that final units match the target catches inverted ratios and missing factors. In multi-step dilution chains, writing every unit at every step is slower once and faster overall, because errors surface immediately instead of at the final implausible answer."
-     },
-     {
-      "chapter": "Part 2",
-      "title": "Significant figures",
-      "items": [
-       [
-        "Significant figures",
-        "In multiplication and division, results keep the fewest significant figures among inputs; in addition and subtraction, the fewest decimal places."
-       ],
-       [
-        "Part 2",
-        "Exact counts and defined conversions have unlimited figures."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "In multiplication and division, results keep the fewest significant figures among inputs; in addition and subtraction, the fewest decimal places. Exact counts and defined conversions have unlimited figures. Over-reporting digits manufactures precision the measurement never had."
-     },
-     {
-      "chapter": "Part 3",
-      "title": "Propagating uncertainty",
-      "items": [
-       [
-        "Propagating uncertainty",
-        "For sums and differences, absolute uncertainties add in quadrature for independent random errors; for products and quotients, relative uncertainties combine similarly."
-       ],
-       [
-        "Part 3",
-        "A dilution chain therefore accumulates relative error at each step, so many-step protocols need care at every transfer."
-       ],
-       [
-        "Why check dimensions first?",
-        "Mismatched units prove an error regardless of the digits produced."
-       ]
-      ],
-      "diagramId": "d1",
-      "narration": "For sums and differences, absolute uncertainties add in quadrature for independent random errors; for products and quotients, relative uncertainties combine similarly. A dilution chain therefore accumulates relative error at each step, so many-step protocols need care at every transfer. Reporting a final value with its combined uncertainty, not just the central number, is what makes the calculation scientifically complete. Each step is a factor of a thousand between milli, micro, and nano. The diagram runs from kilo 10^3 (kilogram) to unit 10^0 (meter, mole) to milli 10^-3 (millimolar) to micro 10^-6 (micrometer) to nano 10^-9 (nanometer)."
-     },
-     {
-      "chapter": "Part 3",
-      "title": "Error bars and what they show",
-      "items": [
-       [
-        "Error bars and what they show",
-        "Error bars may show standard deviation, describing spread among observations, or standard error or confidence interval, describing precision of the mean; figures must state which."
-       ],
-       [
-        "Part 3",
-        "Overlapping bars do not by themselves prove no difference, and non-overlap is a conservative signal."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Error bars may show standard deviation, describing spread among observations, or standard error or confidence interval, describing precision of the mean; figures must state which. Overlapping bars do not by themselves prove no difference, and non-overlap is a conservative signal. Reading a figure without knowing its error-bar definition is reading it without knowing what its uncertainty claims mean."
-     },
-     {
-      "chapter": "Part 3",
-      "title": "Calibration and traceability",
-      "items": [
-       [
-        "Calibration and traceability",
-        "Measurements gain authority from calibration against standards traceable to SI definitions, so results from different laboratories refer to the same quantities."
-       ],
-       [
-        "Part 3",
-        "Uncalibrated instruments can be precise yet biased, agreeing with themselves while disagreeing with reality."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Measurements gain authority from calibration against standards traceable to SI definitions, so results from different laboratories refer to the same quantities. Uncalibrated instruments can be precise yet biased, agreeing with themselves while disagreeing with reality. Methods sections that omit calibration leave a genuine gap in the evidence, especially when small differences carry the conclusion."
-     },
-     {
-      "chapter": "Part 4",
-      "title": "Limits of precision",
-      "items": [
-       [
-        "Limits of precision",
-        "Biological variability often dominates instrument precision: cells and organisms differ genuinely, so ultra-precise measurement of one individual says little about a population."
-       ],
-       [
-        "Part 4",
-        "Matching precision effort to the dominant uncertainty source is rational design."
-       ],
-       [
-        "Micro versus milli: factor?",
-        "A thousand: micro is 10^-6, milli is 10^-3."
-       ]
-      ],
-      "diagramId": "d2",
-      "narration": "Biological variability often dominates instrument precision: cells and organisms differ genuinely, so ultra-precise measurement of one individual says little about a population. Matching precision effort to the dominant uncertainty source is rational design. Conversely, averaging many noisy measurements cannot remove systematic bias, a limit no sample size overcomes. What the bar represents must be stated: spread or precision of the mean. The diagram runs from Mean (central value) to Standard deviation (spread of data) to Standard error (precision of mean) to Caption (must define bar)."
-     },
-     {
-      "chapter": "Part 4",
-      "title": "Unitless numbers in biology",
-      "items": [
-       [
-        "Unitless numbers in biology",
-        "Fold-changes, ratios, and percentages are dimensionless and must name their reference: twice what, percent of what."
-       ],
-       [
-        "Part 4",
-        "A doubling from a tiny baseline and from a large one have identical fold-change and utterly different absolute meaning."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Fold-changes, ratios, and percentages are dimensionless and must name their reference: twice what, percent of what. A doubling from a tiny baseline and from a large one have identical fold-change and utterly different absolute meaning. Reporting absolute values alongside ratios prevents the most common quantitative misreading in biological papers and press summaries alike."
-     },
-     {
-      "chapter": "Part 4",
-      "title": "Prefix slips",
-      "items": [
-       [
-        "Prefix slips",
-        "Confusing micro and milli, or nanograms and micrograms, introduces thousandfold errors that dimensional checks and scale sense should catch."
-       ],
-       [
-        "Part 4",
-        "A protein concentration of 5 mg per microliter is implausible on its face."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Confusing micro and milli, or nanograms and micrograms, introduces thousandfold errors that dimensional checks and scale sense should catch. A protein concentration of 5 mg per microliter is implausible on its face. Building the habit of asking whether a magnitude is physically sensible, before using it, catches slips that arithmetic alone never will."
-     },
-     {
-      "chapter": "Worked reasoning",
-      "title": "Dilution chains multiply both concentration and error",
-      "items": [
-       [
-        "Dilution chains multiply both concentration and error",
-        "Serial dilution is multiplication in disguise."
-       ],
-       [
-        "In this unit",
-        "Diluting ten microlitres into 990 gives a hundredfold reduction; repeating it gives ten-thousandfold, taking a 2.0 millimolar stock to 0.20 micromolar, or 200 nanomolar."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Serial dilution is multiplication in disguise. Diluting ten microlitres into 990 gives a hundredfold reduction; repeating it gives ten-thousandfold, taking a 2.0 millimolar stock to 0.20 micromolar, or 200 nanomolar. Unit fluency is what keeps such chains honest, since milli, micro, and nano differ by factors of a thousand that are easy to drop and disastrous to drop, as when ten millilitres substituted for ten microlitres introduces a thousandfold error that no downstream care can undo. Uncertainty compounds along the chain as well. Independent relative uncertainties add in quadrature: a stock known to two percent and four volume steps at one percent each combine to the square root of eight, about 2.8 percent, so the final value is honestly reported as 200 plus or minus six nanomolar rather than a string of decimal places. Significant figures are the visible residue of this accounting, and reporting more digits than the uncertainty supports is a claim of knowledge nobody has. Systematic errors, such as a miscalibrated pipette used at every step, do not average away and can dominate the budget, which is why varying equipment or checking against a standard matters. Before trusting any concentration, trace its chain of dilutions and conversions; most order-of-magnitude mistakes in biology are unit slips wearing the costume of surprising results."
-     },
-     {
-      "chapter": "Worked reasoning",
-      "title": "Orders of magnitude as a first language",
-      "items": [
-       [
-        "Orders of magnitude as a first language",
-        "Biology spans from nanometres to metres and from picomolar signals to molar metabolites, so order-of-magnitude fluency is a prerequisite for noticing when a number cannot be right."
-       ],
-       [
-        "In this unit",
-        "A protein at 100 nanomolar in a two-femtolitre bacterium amounts to about 120 copies, where Poisson noise is near nine percent; the same concentration in a two-picolitre animal cell is about 120,000 copies."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Biology spans from nanometres to metres and from picomolar signals to molar metabolites, so order-of-magnitude fluency is a prerequisite for noticing when a number cannot be right. A protein at 100 nanomolar in a two-femtolitre bacterium amounts to about 120 copies, where Poisson noise is near nine percent; the same concentration in a two-picolitre animal cell is about 120,000 copies. Concentration alone therefore does not tell you whether a species is abundant in the sense that matters for noise or binding. Converting between copies, concentration, and volume with Avogadro's number should become automatic, as should sanity checks such as whether a claimed intracellular concentration implies more molecules than the cell could physically contain. Uncertainty language deserves the same fluency: relative and absolute uncertainty, standard deviation versus standard error, and error bars whose meaning must be stated rather than assumed. Dimensional analysis catches a further class of errors, since any equation whose units do not balance is wrong regardless of its numerical output. The deeper habit is estimation before calculation, predicting the rough size of an answer so that a misplaced factor of a thousand announces itself. Precise-looking numbers imply accurate knowledge only when the measurement chain earns it, and in much of biology the honest answer is a range with stated assumptions. Synthetic chain: stock 2.0 mM (relative uncertainty 2 percent); dilute 10 microliters into 990 microliters (each volume 1 percent relative uncertainty), then repeat the same dilution. (a) Final concentration in micromolar and nanomolar. (b) Combined relative uncertainty, assuming independent errors. (c) Report final value with sensible significant figures and uncertainty. (d) One step used 10 milliliters instead of microliters: what error factor results?"
-     },
-     {
-      "chapter": "Synthesis",
-      "title": "Putting the pieces together",
-      "items": [
-       [
-        "Putting the pieces together",
-        "SI units and dimensional analysis catch errors before calculation begins, while uncertainty, significant figures, and error bars state how much a measurement can be trusted."
-       ],
-       [
-        "In one line",
-        "Prefix fluency from nano to kilo, conversion discipline, and propagation rules make quantitative biology reproducible."
-       ]
-      ],
-      "diagramId": "d2",
-      "narration": "SI units and dimensional analysis catch errors before calculation begins, while uncertainty, significant figures, and error bars state how much a measurement can be trusted. Prefix fluency from nano to kilo, conversion discipline, and propagation rules make quantitative biology reproducible. Why check dimensions first? Mismatched units prove an error regardless of the digits produced. Micro versus milli: factor? A thousand: micro is 10^-6, milli is 10^-3. What is a mole? About 6.022 x 10^23 entities, linking counts to molar mass. Random versus systematic error? Random varies between repeats; systematic shifts all values together. Significant figures in multiplication? Keep the fewest significant figures among the inputs. How do relative uncertainties combine? In quadrature for products and quotients of independent measurements. Standard deviation versus standard error? SD describes data spread; SE describes precision of the mean. Precision versus accuracy? Precision is tight scatter; accuracy is closeness to the true value. Why report absolute values with fold-change? Identical ratios can hide utterly different absolute magnitudes."
-     }
-    ]
-   }
-  },
   "fingerprint": "11d6cfe4f5852e7b1756c9069fc5f067f1a437457fa3fba8bc9be7ed97b46933"
  },
  {
@@ -22339,7 +11680,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
   "sectionId": "foundations",
   "title": "Water, solutions, acids & bases: pH, buffers, and the aqueous cell",
   "question": "How does water's chemistry set the stage on which every cellular reaction runs?",
-  "summary": "Water is a polar, hydrogen-bonding solvent whose ionization defines pH. Acids donate protons, bases accept them, and buffers resist pH change near their pKa. Because protonation controls charge, solubility, and catalysis, cells regulate pH tightly and use buffers plus transport to defend it.",
   "entry": {
    "invitation": "Almost everything in a cell happens dissolved in water, and the acidity of that water quietly controls molecular charge.",
    "whyItMatters": "pH and buffers explain why enzymes have pH optima, why blood and cytosol resist acid loads, and how small proton shifts can switch proteins between active and inactive forms.",
@@ -22363,9 +11703,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "campbell13",
         "locator": "Ch. 3"
        }
-      ],
-      "claimIds": [
-       "C01"
       ]
      },
      {
@@ -22376,9 +11713,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "lehninger8",
         "locator": "Ch. 2"
        }
-      ],
-      "claimIds": [
-       "C02"
       ]
      },
      {
@@ -22389,9 +11723,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "berg-biochemistry10",
         "locator": "Ch. 2"
        }
-      ],
-      "claimIds": [
-       "C03"
       ]
      },
      {
@@ -22402,9 +11733,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "campbell13",
         "locator": "Ch. 3"
        }
-      ],
-      "claimIds": [
-       "C04"
       ]
      }
     ]
@@ -22421,9 +11749,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "lehninger8",
         "locator": "Ch. 2"
        }
-      ],
-      "claimIds": [
-       "C05"
       ]
      },
      {
@@ -22434,9 +11759,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "berg-biochemistry10",
         "locator": "Ch. 2"
        }
-      ],
-      "claimIds": [
-       "C06"
       ]
      },
      {
@@ -22447,9 +11769,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "openstax-chemistry2e",
         "locator": "Ch. 14"
        }
-      ],
-      "claimIds": [
-       "C07"
       ]
      }
     ]
@@ -22466,9 +11785,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "openstax-chemistry2e",
         "locator": "Ch. 14"
        }
-      ],
-      "claimIds": [
-       "C08"
       ]
      },
      {
@@ -22479,9 +11795,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "alberts-mbc7",
         "locator": "Ch. 11-12"
        }
-      ],
-      "claimIds": [
-       "C09"
       ]
      },
      {
@@ -22492,9 +11805,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "lehninger8",
         "locator": "Ch. 2"
        }
-      ],
-      "claimIds": [
-       "C10"
       ]
      }
     ]
@@ -22511,9 +11821,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "campbell13",
         "locator": "Ch. 3"
        }
-      ],
-      "claimIds": [
-       "C11"
       ]
      },
      {
@@ -22524,9 +11831,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "berg-biochemistry10",
         "locator": "Ch. 2"
        }
-      ],
-      "claimIds": [
-       "C12"
       ]
      },
      {
@@ -22537,9 +11841,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
         "id": "openstax-chemistry2e",
         "locator": "Ch. 14"
        }
-      ],
-      "claimIds": [
-       "C13"
       ]
      }
     ]
@@ -22684,9 +11985,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "lehninger8",
       "locator": "Ch. 2"
      }
-    ],
-    "claimIds": [
-     "C01"
     ]
    },
    {
@@ -22698,9 +11996,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "berg-biochemistry10",
       "locator": "Ch. 2"
      }
-    ],
-    "claimIds": [
-     "C02"
     ]
    },
    {
@@ -22712,9 +12007,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "lehninger8",
       "locator": "Ch. 2"
      }
-    ],
-    "claimIds": [
-     "C03"
     ]
    },
    {
@@ -22726,9 +12018,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "berg-biochemistry10",
       "locator": "Ch. 2"
      }
-    ],
-    "claimIds": [
-     "C04"
     ]
    },
    {
@@ -22740,9 +12029,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "campbell13",
       "locator": "Ch. 3"
      }
-    ],
-    "claimIds": [
-     "C05"
     ]
    },
    {
@@ -22754,9 +12040,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "alberts-mbc7",
       "locator": "Ch. 11-12"
      }
-    ],
-    "claimIds": [
-     "C06"
     ]
    },
    {
@@ -22768,9 +12051,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "openstax-chemistry2e",
       "locator": "Ch. 14"
      }
-    ],
-    "claimIds": [
-     "C07"
     ]
    },
    {
@@ -22782,9 +12062,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "openstax-chemistry2e",
       "locator": "Ch. 14"
      }
-    ],
-    "claimIds": [
-     "C08"
     ]
    },
    {
@@ -22796,9 +12073,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "berg-biochemistry10",
       "locator": "Ch. 2"
      }
-    ],
-    "claimIds": [
-     "C09"
     ]
    }
   ],
@@ -22819,9 +12093,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "lehninger8",
       "locator": "Ch. 2"
      }
-    ],
-    "claimIds": [
-     "C01"
     ]
    },
    {
@@ -22840,9 +12111,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "campbell13",
       "locator": "Ch. 3"
      }
-    ],
-    "claimIds": [
-     "C02"
     ]
    },
    {
@@ -22861,9 +12129,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "berg-biochemistry10",
       "locator": "Ch. 2"
      }
-    ],
-    "claimIds": [
-     "C03"
     ]
    },
    {
@@ -22882,9 +12147,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "campbell13",
       "locator": "Ch. 3"
      }
-    ],
-    "claimIds": [
-     "C04"
     ]
    },
    {
@@ -22903,9 +12165,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "berg-biochemistry10",
       "locator": "Ch. 2"
      }
-    ],
-    "claimIds": [
-     "C05"
     ]
    },
    {
@@ -22924,9 +12183,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "alberts-mbc7",
       "locator": "Ch. 11-12"
      }
-    ],
-    "claimIds": [
-     "C06"
     ]
    },
    {
@@ -22945,9 +12201,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
       "id": "openstax-chemistry2e",
       "locator": "Ch. 14"
      }
-    ],
-    "claimIds": [
-     "C07"
     ]
    }
   ],
@@ -23000,424 +12253,6 @@ export const BIOLOGY_UNITS_FOUNDATIONS: BiologyUnitRecord[] = [
     "note": "Titration and acid-base arithmetic; cite and link only."
    }
   ],
-  "lecture": {
-   "short": {
-    "slides": [
-     {
-      "chapter": "Opening",
-      "title": "Water, solutions, acids & bases: pH, buffers, and the aqueous cell",
-      "items": [
-       [
-        "How does water's chemistry set the stage on which every cellular reaction runs?",
-        "Water molecules are polar and hydrogen-bond to each other, making water an excellent solvent for charged and polar substances."
-       ],
-       [
-        "Why it matters",
-        "pH and buffers explain why enzymes have pH optima, why blood and cytosol resist acid loads, and how small proton shifts can switch proteins between active and inactive forms."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Almost everything in a cell happens dissolved in water, and the acidity of that water quietly controls molecular charge. Water molecules are polar and hydrogen-bond to each other, making water an excellent solvent for charged and polar substances. A tiny fraction of water ionizes into hydrogen ions and hydroxide ions, and pH measures hydrogen-ion concentration on a logarithmic scale. Acids release protons, bases take them up, and a buffer, a weak acid together with its conjugate base, absorbs added protons or hydroxide with only a small pH change. Each buffer works best near its pKa, the pH where half its molecules are protonated. Cells combine buffers with membrane transport to keep internal pH in a narrow, functional range. In practical terms, water is a polar, hydrogen-bonding solvent whose ionization defines pH. Acids donate protons, bases accept them, and buffers resist pH change near their pKa. Because protonation controls charge, solubility, and catalysis, cells regulate pH tightly and use buffers plus transport to defend it."
-     },
-     {
-      "chapter": "How it works",
-      "title": "Water as solvent",
-      "items": [
-       [
-        "Water as solvent",
-        "Water's bent geometry and polar bonds give each molecule partial positive and negative regions, so it surrounds ions and polar groups with oriented hydration shells."
-       ],
-       [
-        "How it works",
-        "This screening weakens ionic attractions and lets salts dissolve, while nonpolar substances are excluded."
-       ],
-       [
-        "Buffer titration curve",
-        "PH changes slowly near pKa (here 7) and rapidly when buffer forms are exhausted."
-       ]
-      ],
-      "diagramId": "d1",
-      "narration": "Water's bent geometry and polar bonds give each molecule partial positive and negative regions, so it surrounds ions and polar groups with oriented hydration shells. This screening weakens ionic attractions and lets salts dissolve, while nonpolar substances are excluded. Water also participates directly in reactions, donating or accepting protons and being split or formed in hydrolysis and condensation, so it is a reactant as well as a medium. PH changes slowly near pKa (here 7) and rapidly when buffer forms are exhausted. The diagram runs from Acid form (protonated) to Base form (deprotonated) to pKa (halfway point)."
-     },
-     {
-      "chapter": "Quantitative reasoning",
-      "title": "Henderson-Hasselbalch",
-      "items": [
-       [
-        "Henderson-Hasselbalch",
-        "The Henderson-Hasselbalch equation, pH equals pKa plus the logarithm of base over acid concentration, converts ratios into pH."
-       ],
-       [
-        "Quantitative reasoning",
-        "A ten-to-one base-to-acid ratio puts pH one unit above pKa; a one-to-ten ratio puts it one unit below."
-       ],
-       [
-        "How a buffer absorbs a load",
-        "Each buffer form neutralizes one direction of challenge."
-       ]
-      ],
-      "diagramId": "d2",
-      "narration": "The Henderson-Hasselbalch equation, pH equals pKa plus the logarithm of base over acid concentration, converts ratios into pH. A ten-to-one base-to-acid ratio puts pH one unit above pKa; a one-to-ten ratio puts it one unit below. The equation assumes concentrations approximate activities, which is adequate for dilute biological solutions and for the estimation tasks in this unit. Each buffer form neutralizes one direction of challenge. The diagram runs from Added H+ (acid load) to Base form (captures H+) to Added OH- (base load) to Acid form (donates H+) to pH (small change)."
-     },
-     {
-      "chapter": "Evidence and limits",
-      "title": "Evidence from titration",
-      "items": [
-       [
-        "Evidence from titration",
-        "Titration curves show buffering directly: pH changes slowly near the pKa and rapidly once the buffer is exhausted, exactly as the equilibrium model predicts."
-       ],
-       [
-        "Evidence and limits",
-        "The midpoint of the plateau, where acid and base forms are equal, reads off the pKa."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Titration curves show buffering directly: pH changes slowly near the pKa and rapidly once the buffer is exhausted, exactly as the equilibrium model predicts. The midpoint of the plateau, where acid and base forms are equal, reads off the pKa. Agreement between measured curves and the Henderson-Hasselbalch prediction across many weak acids is the core evidence for the model."
-     },
-     {
-      "chapter": "Common errors",
-      "title": "pH is not a linear scale",
-      "items": [
-       [
-        "pH is not a linear scale",
-        "Treating pH differences as ordinary differences understates changes by orders of magnitude."
-       ],
-       [
-        "Common errors",
-        "A solution at pH 4 has a thousand times the hydrogen-ion concentration of one at pH 7."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Treating pH differences as ordinary differences understates changes by orders of magnitude. A solution at pH 4 has a thousand times the hydrogen-ion concentration of one at pH 7. Whenever a problem asks how much more acidic one solution is, convert through powers of ten rather than subtracting the pH numbers and reporting the difference as a fold-change."
-     },
-     {
-      "chapter": "Worked reasoning",
-      "title": "Buffers resist pH change by absorbing the blow",
-      "items": [
-       [
-        "Buffers resist pH change by absorbing the blow",
-        "A buffer works because its acid and base forms interconvert, soaking up added hydrogen ions or hydroxide with only a modest shift in their ratio."
-       ],
-       [
-        "In this unit",
-        "Start with equal forms at pH equal to the pKa of 6.8 and add 0.010 moles of hydrogen ions to a litre of 0.10 molar buffer: base falls to 0.040 and acid rises to 0.060, the ratio becomes two thirds, and pH moves only to about 6.62."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "A buffer works because its acid and base forms interconvert, soaking up added hydrogen ions or hydroxide with only a modest shift in their ratio. Start with equal forms at pH equal to the pKa of 6.8 and add 0.010 moles of hydrogen ions to a litre of 0.10 molar buffer: base falls to 0.040 and acid rises to 0.060, the ratio becomes two thirds, and pH moves only to about 6.62. The same acid load in unbuffered water initially at pH 6.8 drives pH to 2.0, a swing of nearly five units. Capacity is greatest near the pKa, where both forms are abundant, and grows with total concentration, so doubling buffer concentration defends a target pH better than shifting the pKa away from that target, which leaves one form scarce exactly where it is needed. Cells layer buffers with transport, moving hydrogen ions across membranes to defend cytosolic pH while compartments such as lysosomes are held acidic for their enzymes. Bicarbonate in blood adds an open-system twist, since exhaled carbon dioxide removes acid from the body entirely. When a protocol specifies a buffer, it is specifying pKa relative to working pH, concentration relative to expected acid load, and compatibility with the chemistry involved; changing any of the three can silently change the experiment."
-     },
-     {
-      "chapter": "Practice",
-      "title": "Apply it",
-      "items": [
-       [
-        "Buffer pH and capacity",
-        "Synthetic buffer: pKa 6.8, total concentration 0.10 M, initially equal acid and base forms in 1.0 L."
-       ],
-       [
-        "What to produce",
-        "A worked answer that shows its method, states its assumptions, and gives units where quantities are involved."
-       ]
-      ],
-      "diagramId": "d2",
-      "narration": "Synthetic buffer: pKa 6.8, total concentration 0.10 M, initially equal acid and base forms in 1.0 L. (a) Initial pH? (b) Add 0.010 mol H+ (ignore volume change): new ratio and pH? (c) Repeat (b) for unbuffered water initially at pH 6.8 and compare. (d) Which change, doubling concentration or shifting pKa to 7.8, better defends pH 6.8, and why?"
-     },
-     {
-      "chapter": "Close",
-      "title": "What to carry forward",
-      "items": [
-       [
-        "What to carry forward",
-        "Water is a polar, hydrogen-bonding solvent whose ionization defines pH."
-       ],
-       [
-        "In one line",
-        "Acids donate protons, bases accept them, and buffers resist pH change near their pKa."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Water is a polar, hydrogen-bonding solvent whose ionization defines pH. Acids donate protons, bases accept them, and buffers resist pH change near their pKa. Because protonation controls charge, solubility, and catalysis, cells regulate pH tightly and use buffers plus transport to defend it. pH and buffers explain why enzymes have pH optima, why blood and cytosol resist acid loads, and how small proton shifts can switch proteins between active and inactive forms."
-     }
-    ]
-   },
-   "deep": {
-    "slides": [
-     {
-      "chapter": "Opening",
-      "title": "Water, solutions, acids & bases: pH, buffers, and the aqueous cell",
-      "items": [
-       [
-        "Water, solutions, acids & bases: pH, buffers, and the aqueous cell",
-        "Almost everything in a cell happens dissolved in water, and the acidity of that water quietly controls molecular charge. pH and buffers explain why enzymes have pH optima, why blood and cytosol resist acid loads, and how small proton shifts can switch proteins between active and inactive forms."
-       ],
-       [
-        "Opening",
-        "Water molecules are polar and hydrogen-bond to each other, making water an excellent solvent for charged and polar substances."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Almost everything in a cell happens dissolved in water, and the acidity of that water quietly controls molecular charge. pH and buffers explain why enzymes have pH optima, why blood and cytosol resist acid loads, and how small proton shifts can switch proteins between active and inactive forms. Water molecules are polar and hydrogen-bond to each other, making water an excellent solvent for charged and polar substances. A tiny fraction of water ionizes into hydrogen ions and hydroxide ions, and pH measures hydrogen-ion concentration on a logarithmic scale. Acids release protons, bases take them up, and a buffer, a weak acid together with its conjugate base, absorbs added protons or hydroxide with only a small pH change. Each buffer works best near its pKa, the pH where half its molecules are protonated. Cells combine buffers with membrane transport to keep internal pH in a narrow, functional range. In practical terms, water is a polar, hydrogen-bonding solvent whose ionization defines pH. Acids donate protons, bases accept them, and buffers resist pH change near their pKa. Because protonation controls charge, solubility, and catalysis, cells regulate pH tightly and use buffers plus transport to defend it. Almost everything in a cell happens dissolved in water, and the acidity of that water quietly controls molecular charge. pH and buffers explain why enzymes have pH optima, why blood and cytosol resist acid loads, and how small proton shifts can switch proteins between active and inactive forms. Water molecules are polar and hydrogen-bond to each other, making water an excellent solvent for charged and polar substances. A tiny fraction of water ionizes into hydrogen ions and hydroxide ions, and pH measures hydrogen-ion concentration on a logarithmic scale. Acids release protons, bases take them up, and a buffer, a weak acid together with its conjugate base, absorbs added protons or hydroxide with only a small pH change."
-     },
-     {
-      "chapter": "Part 1",
-      "title": "Water as solvent",
-      "items": [
-       [
-        "Water as solvent",
-        "Water's bent geometry and polar bonds give each molecule partial positive and negative regions, so it surrounds ions and polar groups with oriented hydration shells."
-       ],
-       [
-        "Part 1",
-        "This screening weakens ionic attractions and lets salts dissolve, while nonpolar substances are excluded."
-       ],
-       [
-        "Buffer titration curve",
-        "PH changes slowly near pKa (here 7) and rapidly when buffer forms are exhausted."
-       ]
-      ],
-      "diagramId": "d1",
-      "narration": "Water's bent geometry and polar bonds give each molecule partial positive and negative regions, so it surrounds ions and polar groups with oriented hydration shells. This screening weakens ionic attractions and lets salts dissolve, while nonpolar substances are excluded. Water also participates directly in reactions, donating or accepting protons and being split or formed in hydrolysis and condensation, so it is a reactant as well as a medium. PH changes slowly near pKa (here 7) and rapidly when buffer forms are exhausted. The diagram runs from Acid form (protonated) to Base form (deprotonated) to pKa (halfway point)."
-     },
-     {
-      "chapter": "Part 1",
-      "title": "Ionization and pH",
-      "items": [
-       [
-        "Ionization and pH",
-        "Pure water ionizes slightly: two water molecules exchange a proton to form hydronium and hydroxide ions, with a product of concentrations fixed at a given temperature. pH is the negative base-ten logarithm of hydrogen-ion concentration, so each pH unit means a tenfold change."
-       ],
-       [
-        "Part 1",
-        "Neutral water at 25 degrees Celsius has pH 7, but neutrality means equal hydrogen and hydroxide ions, which shifts slightly with temperature."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Pure water ionizes slightly: two water molecules exchange a proton to form hydronium and hydroxide ions, with a product of concentrations fixed at a given temperature. pH is the negative base-ten logarithm of hydrogen-ion concentration, so each pH unit means a tenfold change. Neutral water at 25 degrees Celsius has pH 7, but neutrality means equal hydrogen and hydroxide ions, which shifts slightly with temperature."
-     },
-     {
-      "chapter": "Part 1",
-      "title": "Acids, bases, and pKa",
-      "items": [
-       [
-        "Acids, bases, and pKa",
-        "An acid donates a proton and a base accepts one; strong acids dissociate essentially completely, while weak acids reach equilibrium described by Ka, or pKa on a log scale."
-       ],
-       [
-        "Part 1",
-        "A group is mostly protonated below its pKa and mostly deprotonated above it, with equal amounts at pH equal to pKa."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "An acid donates a proton and a base accepts one; strong acids dissociate essentially completely, while weak acids reach equilibrium described by Ka, or pKa on a log scale. A group is mostly protonated below its pKa and mostly deprotonated above it, with equal amounts at pH equal to pKa. Because protonation changes charge, pKa values predict how amino-acid side chains and metabolites behave at cellular pH."
-     },
-     {
-      "chapter": "Part 2",
-      "title": "Buffers resist change",
-      "items": [
-       [
-        "Buffers resist change",
-        "A buffer pairs a weak acid with its conjugate base."
-       ],
-       [
-        "Part 2",
-        "Added protons are captured by the base form and added hydroxide is neutralized by the acid form, so pH moves far less than it would in unbuffered water."
-       ],
-       [
-        "How a buffer absorbs a load",
-        "Each buffer form neutralizes one direction of challenge."
-       ]
-      ],
-      "diagramId": "d2",
-      "narration": "A buffer pairs a weak acid with its conjugate base. Added protons are captured by the base form and added hydroxide is neutralized by the acid form, so pH moves far less than it would in unbuffered water. Buffering is strongest near the pKa and when total buffer concentration is high; far from the pKa, one form is nearly exhausted and protection collapses. Each buffer form neutralizes one direction of challenge. The diagram runs from Added H+ (acid load) to Base form (captures H+) to Added OH- (base load) to Acid form (donates H+) to pH (small change)."
-     },
-     {
-      "chapter": "Part 2",
-      "title": "Henderson-Hasselbalch",
-      "items": [
-       [
-        "Henderson-Hasselbalch",
-        "The Henderson-Hasselbalch equation, pH equals pKa plus the logarithm of base over acid concentration, converts ratios into pH."
-       ],
-       [
-        "Part 2",
-        "A ten-to-one base-to-acid ratio puts pH one unit above pKa; a one-to-ten ratio puts it one unit below."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "The Henderson-Hasselbalch equation, pH equals pKa plus the logarithm of base over acid concentration, converts ratios into pH. A ten-to-one base-to-acid ratio puts pH one unit above pKa; a one-to-ten ratio puts it one unit below. The equation assumes concentrations approximate activities, which is adequate for dilute biological solutions and for the estimation tasks in this unit."
-     },
-     {
-      "chapter": "Part 2",
-      "title": "Buffer capacity",
-      "items": [
-       [
-        "Buffer capacity",
-        "Capacity, the amount of acid or base a buffer can absorb per pH unit, peaks at the pKa and scales with total concentration."
-       ],
-       [
-        "Part 2",
-        "Doubling buffer concentration roughly doubles capacity at the same ratio, while moving one pH unit from the pKa cuts capacity substantially."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Capacity, the amount of acid or base a buffer can absorb per pH unit, peaks at the pKa and scales with total concentration. Doubling buffer concentration roughly doubles capacity at the same ratio, while moving one pH unit from the pKa cuts capacity substantially. Cells therefore deploy concentrated buffer systems, such as phosphate and bicarbonate in different compartments, matched to the pH each compartment must defend."
-     },
-     {
-      "chapter": "Part 3",
-      "title": "Log scale arithmetic",
-      "items": [
-       [
-        "Log scale arithmetic",
-        "Because pH is logarithmic, a drop from pH 7 to pH 5 is a hundredfold rise in hydrogen-ion concentration, not a two-unit nudge."
-       ],
-       [
-        "Part 3",
-        "Similarly, mixing equal volumes of pH 3 and pH 5 strong-acid solutions gives a pH near 3.3, dominated by the more concentrated solution."
-       ],
-       [
-        "What does pH measure?",
-        "The negative base-ten logarithm of hydrogen-ion concentration; one unit is a tenfold change."
-       ]
-      ],
-      "diagramId": "d1",
-      "narration": "Because pH is logarithmic, a drop from pH 7 to pH 5 is a hundredfold rise in hydrogen-ion concentration, not a two-unit nudge. Similarly, mixing equal volumes of pH 3 and pH 5 strong-acid solutions gives a pH near 3.3, dominated by the more concentrated solution. Averaging pH values directly is always wrong; convert to concentrations, combine, then convert back. PH changes slowly near pKa (here 7) and rapidly when buffer forms are exhausted. The diagram runs from Acid form (protonated) to Base form (deprotonated) to pKa (halfway point)."
-     },
-     {
-      "chapter": "Part 3",
-      "title": "Evidence from titration",
-      "items": [
-       [
-        "Evidence from titration",
-        "Titration curves show buffering directly: pH changes slowly near the pKa and rapidly once the buffer is exhausted, exactly as the equilibrium model predicts."
-       ],
-       [
-        "Part 3",
-        "The midpoint of the plateau, where acid and base forms are equal, reads off the pKa."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Titration curves show buffering directly: pH changes slowly near the pKa and rapidly once the buffer is exhausted, exactly as the equilibrium model predicts. The midpoint of the plateau, where acid and base forms are equal, reads off the pKa. Agreement between measured curves and the Henderson-Hasselbalch prediction across many weak acids is the core evidence for the model."
-     },
-     {
-      "chapter": "Part 3",
-      "title": "Cellular pH control",
-      "items": [
-       [
-        "Cellular pH control",
-        "Measurements with pH-sensitive dyes and electrodes show cytosol held near pH 7.2 while some organelles are markedly acidic, maintained by proton pumps and exchangers working against leaks."
-       ],
-       [
-        "Part 3",
-        "Buffers alone cannot hold pH indefinitely against a continuous acid load; they buy time while transport restores balance."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Measurements with pH-sensitive dyes and electrodes show cytosol held near pH 7.2 while some organelles are markedly acidic, maintained by proton pumps and exchangers working against leaks. Buffers alone cannot hold pH indefinitely against a continuous acid load; they buy time while transport restores balance. This division of labor, buffering plus transport, is the evidence-based picture of cellular pH homeostasis."
-     },
-     {
-      "chapter": "Part 4",
-      "title": "Limits of the simple model",
-      "items": [
-       [
-        "Limits of the simple model",
-        "Real solutions deviate from ideal equations at high ionic strength, inside crowded cells, and near charged surfaces where local pH differs from bulk pH. pKa values also shift when a group is buried in a protein interior."
-       ],
-       [
-        "Part 4",
-        "The simple model predicts direction and approximate magnitude; precise values in a specific compartment require measurement under matching conditions."
-       ],
-       [
-        "When is a group half protonated?",
-        "When pH equals its pKa, acid and conjugate base are present in equal amounts."
-       ]
-      ],
-      "diagramId": "d2",
-      "narration": "Real solutions deviate from ideal equations at high ionic strength, inside crowded cells, and near charged surfaces where local pH differs from bulk pH. pKa values also shift when a group is buried in a protein interior. The simple model predicts direction and approximate magnitude; precise values in a specific compartment require measurement under matching conditions. Each buffer form neutralizes one direction of challenge. The diagram runs from Added H+ (acid load) to Base form (captures H+) to Added OH- (base load) to Acid form (donates H+) to pH (small change)."
-     },
-     {
-      "chapter": "Part 4",
-      "title": "pH is not a linear scale",
-      "items": [
-       [
-        "pH is not a linear scale",
-        "Treating pH differences as ordinary differences understates changes by orders of magnitude."
-       ],
-       [
-        "Part 4",
-        "A solution at pH 4 has a thousand times the hydrogen-ion concentration of one at pH 7."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Treating pH differences as ordinary differences understates changes by orders of magnitude. A solution at pH 4 has a thousand times the hydrogen-ion concentration of one at pH 7. Whenever a problem asks how much more acidic one solution is, convert through powers of ten rather than subtracting the pH numbers and reporting the difference as a fold-change."
-     },
-     {
-      "chapter": "Part 4",
-      "title": "Buffers do not fix pH forever",
-      "items": [
-       [
-        "Buffers do not fix pH forever",
-        "A buffer resists change; it does not lock pH or restore it after a large load."
-       ],
-       [
-        "Part 4",
-        "Once the minority form is consumed, pH moves rapidly, which is why titration curves have steep regions."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "A buffer resists change; it does not lock pH or restore it after a large load. Once the minority form is consumed, pH moves rapidly, which is why titration curves have steep regions. In cells, sustained pH control additionally requires energy-consuming transport, so crediting buffers alone for homeostasis misses half the mechanism."
-     },
-     {
-      "chapter": "Worked reasoning",
-      "title": "Buffers resist pH change by absorbing the blow",
-      "items": [
-       [
-        "Buffers resist pH change by absorbing the blow",
-        "A buffer works because its acid and base forms interconvert, soaking up added hydrogen ions or hydroxide with only a modest shift in their ratio."
-       ],
-       [
-        "In this unit",
-        "Start with equal forms at pH equal to the pKa of 6.8 and add 0.010 moles of hydrogen ions to a litre of 0.10 molar buffer: base falls to 0.040 and acid rises to 0.060, the ratio becomes two thirds, and pH moves only to about 6.62."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "A buffer works because its acid and base forms interconvert, soaking up added hydrogen ions or hydroxide with only a modest shift in their ratio. Start with equal forms at pH equal to the pKa of 6.8 and add 0.010 moles of hydrogen ions to a litre of 0.10 molar buffer: base falls to 0.040 and acid rises to 0.060, the ratio becomes two thirds, and pH moves only to about 6.62. The same acid load in unbuffered water initially at pH 6.8 drives pH to 2.0, a swing of nearly five units. Capacity is greatest near the pKa, where both forms are abundant, and grows with total concentration, so doubling buffer concentration defends a target pH better than shifting the pKa away from that target, which leaves one form scarce exactly where it is needed. Cells layer buffers with transport, moving hydrogen ions across membranes to defend cytosolic pH while compartments such as lysosomes are held acidic for their enzymes. Bicarbonate in blood adds an open-system twist, since exhaled carbon dioxide removes acid from the body entirely. When a protocol specifies a buffer, it is specifying pKa relative to working pH, concentration relative to expected acid load, and compatibility with the chemistry involved; changing any of the three can silently change the experiment."
-     },
-     {
-      "chapter": "Worked reasoning",
-      "title": "pH is a logarithm with chemical consequences",
-      "items": [
-       [
-        "pH is a logarithm with chemical consequences",
-        "Because pH is logarithmic, one unit means tenfold in hydrogen-ion concentration, and small pH shifts can flip the charge state of groups whose pKa lies nearby."
-       ],
-       [
-        "In this unit",
-        "A histidine side chain with pKa near six is mostly protonated and positive at pH five and mostly neutral at pH seven, so proteins can use histidines as pH sensors that change conformation or binding across physiological ranges."
-       ]
-      ],
-      "diagramId": null,
-      "narration": "Because pH is logarithmic, one unit means tenfold in hydrogen-ion concentration, and small pH shifts can flip the charge state of groups whose pKa lies nearby. A histidine side chain with pKa near six is mostly protonated and positive at pH five and mostly neutral at pH seven, so proteins can use histidines as pH sensors that change conformation or binding across physiological ranges. Enzyme activity profiles against pH reflect such ionizations in active sites and substrates, rising and falling as key groups gain or lose protons, which is why assay pH is a reported condition rather than a detail. Water itself is the solvent, reactant, and product in much of this chemistry, autoionizing slightly and participating directly in hydrolysis and condensation. Polarity and hydrogen bonding make water an excellent solvent for charged and polar species and a hostile one for hydrocarbons, organizing membranes and protein folds around that hostility. Acids and bases in biology are therefore not a separate topic from structure; protonation states decide charges, charges decide interactions, and interactions decide function. Reading any molecular claim, ask at what pH it was measured and whether the relevant groups would carry the same charges inside a cell. Many in-vitro results shift meaning when that question is answered honestly. Synthetic buffer: pKa 6.8, total concentration 0.10 M, initially equal acid and base forms in 1.0 L. (a) Initial pH? (b) Add 0.010 mol H+ (ignore volume change): new ratio and pH? (c) Repeat (b) for unbuffered water initially at pH 6.8 and compare. (d) Which change, doubling concentration or shifting pKa to 7.8, better defends pH 6.8, and why?"
-     },
-     {
-      "chapter": "Synthesis",
-      "title": "Putting the pieces together",
-      "items": [
-       [
-        "Putting the pieces together",
-        "Water is a polar, hydrogen-bonding solvent whose ionization defines pH."
-       ],
-       [
-        "In one line",
-        "Acids donate protons, bases accept them, and buffers resist pH change near their pKa."
-       ]
-      ],
-      "diagramId": "d2",
-      "narration": "Water is a polar, hydrogen-bonding solvent whose ionization defines pH. Acids donate protons, bases accept them, and buffers resist pH change near their pKa. Because protonation controls charge, solubility, and catalysis, cells regulate pH tightly and use buffers plus transport to defend it. What does pH measure? The negative base-ten logarithm of hydrogen-ion concentration; one unit is a tenfold change. When is a group half protonated? When pH equals its pKa, acid and conjugate base are present in equal amounts. State the Henderson-Hasselbalch equation. pH = pKa + log10([base]/[acid]). Where is buffer capacity greatest? Near the pKa, and it increases with total buffer concentration. Why is water a good solvent for ions? Its polarity lets it hydrate and screen charges, weakening ionic attractions. How do cells hold pH long-term? Buffers absorb transients while proton pumps and exchangers restore balance. pH 5 versus pH 7: how many times more H+? One hundred times: two log units mean 10 squared. Strong acid versus concentrated acid? Strength is fraction dissociated; concentration is amount present. They are independent. Why does protonation matter for proteins? It changes side-chain charge, altering folding, binding, and catalysis."
-     }
-    ]
-   }
-  },
   "fingerprint": "5126f5cf04492a4704942ecb2c8c04b9967add659aff71b8389697f9ca65c28e"
  }
 ]

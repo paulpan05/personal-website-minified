@@ -5,12 +5,13 @@ import ReferenceCoverage from '@/components/Study/ReferenceCoverage'
 import StudySection, { type SectionContext } from '@/components/Study/StudySection'
 import { RubricProblemPage, RubricPromptList } from '@/components/Study/RubricPractice'
 import { useEstimatorFields as useFields } from '@/lib/study/use-estimator-fields'
-import { AGENTIC_RUBRICS, AGENTIC_SOURCES, CARDS, PRACTICE, QUIZ, UNITS } from '@/lib/study/agentic-engineering/content'
+import type { SectionContentProps } from '@/lib/study/types'
 import { practiceRoute } from '@/lib/study/sections'
 
 const SECTION = 'agentic-engineering' as const
 
-export default function AgenticEngineeringSection() {
+export default function AgenticEngineeringSection(props: SectionContentProps) {
+  const { units: UNITS, cards: CARDS, quiz: QUIZ, practice: PRACTICE, rubrics: AGENTIC_RUBRICS, sources: AGENTIC_SOURCES } = props
   return (
     <StudySection
       section={SECTION}
@@ -78,14 +79,14 @@ export default function AgenticEngineeringSection() {
           ? { label: `${attempted.has(next.id) ? 'Revisit prompt' : 'Next prompt'}: ${next.title}`, href: practiceRoute(SECTION, next.id) }
           : null
       }}
-      practiceTab={{ id: 'practice', label: 'Practice', render: (ctx) => <Practice ctx={ctx} /> }}
-      extraTabs={[{ id: 'reference', label: 'Reference', render: () => <Reference /> }]}
+      practiceTab={{ id: 'practice', label: 'Practice', render: (ctx) => <Practice ctx={ctx} practice={PRACTICE} /> }}
+      extraTabs={[{ id: 'reference', label: 'Reference', render: () => <Reference units={UNITS} sources={AGENTIC_SOURCES} /> }]}
       footerNote="AI-drafted from the cited sources and owner-approved December 31, 2026. Rubrics and model answers are original synthesis traceable to the cited sources; scenario figures are hypothetical exercise assumptions. Evidence labels state design strength; vendor-authored evidence is labelled, never neutral proof."
     />
   )
 }
 
-function Practice({ ctx }: { ctx: SectionContext }) {
+function Practice({ ctx, practice: PRACTICE }: { ctx: SectionContext; practice: SectionContentProps['practice'] }) {
   return (
     <RubricPromptList
       section={SECTION}
@@ -108,7 +109,7 @@ function Practice({ ctx }: { ctx: SectionContext }) {
   )
 }
 
-export function AgenticProblem({ promptId }: { promptId: string }) {
+export function AgenticProblem({ promptId, practice: PRACTICE, rubrics: AGENTIC_RUBRICS }: { promptId: string; practice: SectionContentProps['practice']; rubrics: SectionContentProps['rubrics'] }) {
   return (
     <RubricProblemPage
       rubrics={AGENTIC_RUBRICS}
@@ -140,7 +141,7 @@ function FieldInputs({ fields, errors }: { fields: Array<{ label: string; value:
   )
 }
 
-function Reference() {
+function Reference({ units: UNITS, sources }: { units: SectionContentProps['units']; sources: SectionContentProps['sources'] }) {
   const calc = useFields('agentic-cost', [
     ['Attempts per task (mean)', '2', { min: 0, exclusiveMin: true }],
     ['Model/tool cost per attempt ($)', '0.40', { min: 0 }],
@@ -155,7 +156,7 @@ function Reference() {
   const reworkCost = (1 - successPct / 100) * (reworkMin / 60) * hourly
   const perTask = modelCost + humanCost + reworkCost
   const perSolved = perTask / (successPct / 100)
-  const sources = Object.values(AGENTIC_SOURCES)
+  
   return (
     <section className="study-section study-reference">
       <h2>Reference — evidence labels, cost per solved task, fast-staling register</h2>

@@ -2,7 +2,7 @@ import type { Metadata } from 'next'
 import { notFound } from 'next/navigation'
 import StudyGate from '@/components/Study/StudyGate'
 import { PlatformsProblem } from '@/components/Study/AgenticPlatformsSection'
-import { PRACTICE, UNITS } from '@/lib/study/agentic-platforms/content'
+import { PLATFORM_RUBRICS, PRACTICE, UNITS } from '@/lib/study/agentic-platforms/content'
 import { assertStudyHost } from '@/lib/study/host-guard'
 import { studyMetadata } from '@/lib/study/page-meta'
 
@@ -31,7 +31,7 @@ export default async function PlatformsProblemPage({ params }: { params: Promise
       title={prompt.title}
       intro={<p>Agentic Platforms practice prompt, judged by you against a scoring rubric. Answers autosave as a draft while you write.{unit ? ` · ${unit.title}` : ''}</p>}
     >
-      <PlatformsProblem promptId={itemId} />
+      <PlatformsProblem promptId={itemId} practice={PRACTICE} rubrics={PLATFORM_RUBRICS} />
     </StudyGate>
   )
 }

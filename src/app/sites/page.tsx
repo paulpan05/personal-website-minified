@@ -6,6 +6,9 @@ import { SITE_OG_IMAGE } from '@/lib/site'
 import {
   isApologeticsHost,
   isArtHost,
+  isBiologyHost,
+  isGeographyHost,
+  isLiteratureHost,
   isCookingHost,
   isEarthAstronomyHost,
   isEtchHost,
@@ -58,6 +61,9 @@ export default async function SitesHubPage() {
     isMathHost(host) ||
     isArtHost(host) ||
     isFaithTechHost(host) ||
+    isGeographyHost(host) ||
+    isBiologyHost(host) ||
+    isLiteratureHost(host) ||
     isEarthAstronomyHost(host) ||
     isTravelHost(host)
   ) {

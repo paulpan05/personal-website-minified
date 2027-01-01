@@ -210,7 +210,8 @@ export default async function Home() {
   if (isApologeticsHost(host)) {
     const { ApologeticsHome } =
       await import('@/components/Apologetics/ApologeticsApp')
-    return <ApologeticsHome homeHref="/" />
+    const { apologeticsHomeData } = await import('@/lib/apologetics/view')
+    return <ApologeticsHome homeHref="/" data={apologeticsHomeData()} />
   }
   if (isEarthAstronomyHost(host)) {
     const { EarthAstronomyHub } =
@@ -230,17 +231,20 @@ export default async function Home() {
   }
   if (isBiologyHost(host)) {
     const { BiologyHome } = await import('@/components/Biology/BiologyApp')
-    return <BiologyHome base="/" />
+    const { biologyHomeData } = await import('@/lib/biology/registry')
+    return <BiologyHome base="/" data={biologyHomeData()} />
   }
   if (isHistoryHost(host)) {
     const { HistoryHome } =
       await import('@/components/History/HistoryApp')
-    return <HistoryHome homeHref="/" />
+    const { historyHomeData } = await import('@/lib/history/view')
+    return <HistoryHome homeHref="/" data={historyHomeData()} />
   }
   if (isLiteratureHost(host)) {
     const { LiteratureHome } =
       await import('@/components/Literature/LiteratureApp')
-    return <LiteratureHome homeHref="/" />
+    const { literatureHomeData } = await import('@/lib/literature/view')
+    return <LiteratureHome homeHref="/" data={literatureHomeData()} />
   }
   if (isArtHost(host)) {
     const { ArtHub } = await import('@/components/Art/ArtHub')

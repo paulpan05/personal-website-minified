@@ -4,7 +4,8 @@ import {
   PhysicsCodePage,
   PhysicsPracticeItemPage,
 } from '@/components/Physics/PhysicsPages'
-import { physicsSection, physicsUnit } from '@/lib/physics/registry'
+import { physicsSection, physicsUnitSummary } from '@/lib/physics/registry'
+import { loadPhysicsUnit } from '@/lib/physics/unit-data'
 import { physicsCodeId, physicsPracticeId } from '@/lib/physics/types'
 import { assertPhysicsHost } from '@/lib/study/host-guard'
 
@@ -14,9 +15,9 @@ type Params = {
   params: Promise<{ section: string; unit: string; itemId: string }>
 }
 
-function resolve(sectionId: string, unitId: string, itemId: string) {
+async function resolve(sectionId: string, unitId: string, itemId: string) {
   const section = physicsSection(sectionId)
-  const unit = physicsUnit(sectionId, unitId)
+  const unit = await loadPhysicsUnit(sectionId, unitId)
   if (!section || !unit) return null
   if (itemId === physicsCodeId(unit.id)) {
     return unit.codeExercise
@@ -32,7 +33,7 @@ function resolve(sectionId: string, unitId: string, itemId: string) {
 
 export async function generateMetadata({ params }: Params): Promise<Metadata> {
   const { section: sectionId, unit: unitId, itemId } = await params
-  const found = resolve(sectionId, unitId, itemId)
+  const found = await resolve(sectionId, unitId, itemId)
   const itemTitle = found
     ? found.kind === 'code'
       ? found.unit.codeExercise?.title
@@ -47,7 +48,7 @@ export async function generateMetadata({ params }: Params): Promise<Metadata> {
 export default async function Page({ params }: Params) {
   await assertPhysicsHost()
   const { section: sectionId, unit: unitId, itemId } = await params
-  const found = resolve(sectionId, unitId, itemId)
+  const found = await resolve(sectionId, unitId, itemId)
   if (!found) notFound()
   return found.kind === 'code' ? (
     <PhysicsCodePage section={found.section} unit={found.unit} />

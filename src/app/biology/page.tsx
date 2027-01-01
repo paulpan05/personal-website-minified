@@ -2,6 +2,7 @@ import type { Metadata } from 'next'
 import { headers } from 'next/headers'
 import { notFound } from 'next/navigation'
 import { BiologyHome } from '@/components/Biology/BiologyApp'
+import { biologyHomeData } from '@/lib/biology/registry'
 import { isDevServingHost } from '@/lib/study/hosts'
 
 export const dynamic = 'force-dynamic'
@@ -21,5 +22,5 @@ export const metadata: Metadata = {
 export default async function Page() {
   const host = (await headers()).get('host') ?? ''
   if (!isDevServingHost(host)) notFound()
-  return <BiologyHome base="/biology" />
+  return <BiologyHome base="/biology" data={biologyHomeData()} />
 }

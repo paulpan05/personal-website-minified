@@ -1,6 +1,7 @@
 import type { Metadata } from 'next'
 import { headers } from 'next/headers'
 import { ApologeticsObjectionFinder } from '@/components/Apologetics/ApologeticsApp'
+import { apologeticsObjectionData } from '@/lib/apologetics/view'
 import { assertApologeticsHost } from '@/lib/study/host-guard'
 import { apologeticsHomeHref } from '@/lib/study/hosts'
 
@@ -24,6 +25,7 @@ export default async function Page() {
   return (
     <ApologeticsObjectionFinder
       homeHref={apologeticsHomeHref((await headers()).get('host') ?? '')}
+      {...apologeticsObjectionData()}
     />
   )
 }

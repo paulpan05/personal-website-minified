@@ -3,7 +3,7 @@ import { headers } from 'next/headers'
 import { notFound } from 'next/navigation'
 import { BiologySectionPage } from '@/components/Biology/BiologyApp'
 import { EtchTrack } from '@/components/Etch/EtchApp'
-import { biologySection } from '@/lib/biology/registry'
+import { biologySection, biologySectionData } from '@/lib/biology/registry'
 import { WritingArticle } from '@/components/Writing/WritingApp'
 import { findTrack } from '@/lib/big-ideas/tracks'
 import { findRenderablePiece } from '@/lib/writing/series'
@@ -117,7 +117,7 @@ export default async function Page({
     // Biology section index at /<section> on biology hosts.
     const section = biologySection(slug)
     if (!section || section.units.length === 0) notFound()
-    return <BiologySectionPage base="/" section={section} />
+    return <BiologySectionPage base="/" section={biologySectionData(section)} />
   }
   if (isEarthAstronomyHost(host)) {
     const { sectionById } = await import('@/lib/earth-astronomy/content')
