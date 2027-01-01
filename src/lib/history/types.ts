@@ -82,6 +82,18 @@ export interface HistoryHomeData {
   sections: Array<HistorySection & { units: HistoryUnitSummary[] }>
 }
 
+/** Generated metadata projection of a unit (meta.ts): summary
+ * fields plus everything hub/path/nav rendering derives from,
+ * without the full payload. Full units load server-side per
+ * section (unit-data.ts); only this metadata stays bundled. */
+export interface HistoryUnitMeta extends HistoryUnitSummary {
+  periodPrimary: string
+  prerequisites: string[]
+  cards: number
+  quiz: number
+  prompts: number
+}
+
 export interface HistoryUnitNav {
   sectionTitle: string
   prerequisites: Array<{ id: string; title: string }>

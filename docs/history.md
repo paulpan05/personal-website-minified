@@ -22,16 +22,24 @@ criticism and evidence argument.
 
 ## Writer plug-in contract
 
-Content is typed data in `src/lib/history/`. A writer lands one
-section file `src/lib/history/units/<section-slug>.ts` exporting
-`<SECTION>_UNITS: HistoryUnit[]` built with `makeUnit`, `B`, `R`
-from `@/lib/history/build` (exact export names are listed as stub
-comments in `src/lib/history/units/index.ts`). To plug in: import
-the array in `units/index.ts` and replace that section's `stub()`
-with it, in registry order. Nothing else changes: counts, paths,
-scheduling, coverage matrix, citation groups, rubrics and gates
-all derive from `HISTORY_UNIT_GROUPS`. Partial sections are
-tolerated; completeness gates bind only complete sections.
+Content is one JSON file per section in
+`public/history-content/<section-id>.json` (`{sectionId, units}`,
+unit shape = `HistoryUnit` in `src/lib/history/types.ts`),
+shipped as static assets and loaded server-side via the Workers
+ASSETS binding through `src/lib/content-store.ts` — never
+imported (Worker bundle limit; Physics PR #206 / Biology
+PR #215 pattern). The raw corpus is never served publicly
+(`run_worker_first` + middleware + `/history-content/[...path]`
+404 it). After editing a section file, regenerate the metadata
+registry + content pin (`src/lib/history/meta.ts`) with
+`node scripts/generate-history-registry.mjs`; section
+order/titles/planned counts live in
+`src/lib/history/sections.ts`. Counts, paths, scheduling,
+coverage matrix, citation groups, rubrics and gates all derive
+from the metadata registry + loaded corpus. Partial sections
+are tolerated; completeness gates bind only complete sections.
+`src/lib/history/build.ts` (`makeUnit`, `B`, `R`) remains as the
+fixture builder for gate tests.
 
 Unit shape (content-spec): entry (shortAnswer 150-250 words),
 hours, accelerated, period {primary, secondary?, dateRange},
@@ -49,7 +57,7 @@ events. Source ids are slugs into the shared registry
 `src/lib/study/sources.ts` (registry track owns that file; list
 every sourceId with full citation in a header comment for
 reconciliation). OpenStax is cite/link only, never adapted.
-Coverage is derived from items' claimIds by `makeUnit`.
+Coverage rows are stored per unit, derived from items' claimIds.
 
 Paths are chronological / regional / thematic; Normal = all
 published units, Accelerated = flagged subset with prerequisite

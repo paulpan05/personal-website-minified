@@ -10,7 +10,7 @@ import { DISTRIBUTED_RUBRICS } from "../src/lib/study/distributed-deep/rubrics";
 import { AGENTIC_RUBRICS } from "../src/lib/study/agentic-engineering/content";
 import { PLATFORM_RUBRICS } from "../src/lib/study/agentic-platforms/content";
 import { APOLOGETICS_RUBRICS } from "../src/lib/apologetics/content";
-import { HISTORY_RUBRICS } from "../src/lib/history/content";
+import { loadHistoryRubrics } from "../src/lib/history/rubrics";
 import { LITERATURE_RUBRICS } from "../src/lib/literature/content";
 import { ART_RUBRICS } from "../src/lib/art/rubrics";
 import { loadPhysicsRubrics } from "../src/lib/physics/rubrics";
@@ -39,7 +39,7 @@ const FULL: Record<string, PromptRubric[] | (() => Promise<PromptRubric[]>)> = {
   "agentic-engineering": AGENTIC_RUBRICS,
   "agentic-platforms": PLATFORM_RUBRICS,
   apologetics: APOLOGETICS_RUBRICS,
-  history: HISTORY_RUBRICS,
+  history: loadHistoryRubrics,
   literature: LITERATURE_RUBRICS,
   art: ART_RUBRICS,
   physics: loadPhysicsRubrics,

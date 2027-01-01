@@ -81,7 +81,7 @@ const SOURCES = {
   'agentic-engineering': ['study/agentic-engineering/content.ts', 'AGENTIC_RUBRICS'],
   'agentic-platforms': ['study/agentic-platforms/content.ts', 'PLATFORM_RUBRICS'],
   apologetics: ['apologetics/content.ts', 'APOLOGETICS_RUBRICS'],
-  history: ['history/content.ts', 'HISTORY_RUBRICS'],
+  history: ['history/rubrics.ts', 'loadHistoryRubrics'],
   literature: ['literature/content.ts', 'LITERATURE_RUBRICS'],
   art: ['art/rubrics.ts', 'ART_RUBRICS'],
   physics: ['physics/rubrics.ts', 'loadPhysicsRubrics'],

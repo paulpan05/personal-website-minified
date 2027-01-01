@@ -22,7 +22,7 @@ import {
 	validateRegistry,
 } from "../src/lib/study/citations";
 import { citationGroups } from "../src/lib/study/citation-groups";
-import { HISTORY_QUIZ } from "../src/lib/history/content";
+import { loadAllHistoryUnits } from "../src/lib/history/unit-data";
 import {
 	CARDS as LEADERSHIP_CARDS,
 	PRACTICE as LEADERSHIP_PRACTICE,
@@ -357,8 +357,8 @@ test("library assessment integrity", () => {
 	}
 });
 
-test("citation check: every bullet/card/quiz/exercise/prompt is cited or labeled synthesis", () => {
-	const report = citationReport(citationGroups());
+test("citation check: every bullet/card/quiz/exercise/prompt is cited or labeled synthesis", async () => {
+	const report = citationReport(citationGroups(await loadAllHistoryUnits()));
 	// Coverage report in test output: cited vs synthesis per group.
 	console.log(formatCitationReport(report));
 	expect(report.errors, report.errors.join("\n")).toEqual([]);
@@ -1091,7 +1091,7 @@ test("agentic platforms content integrity: 34 units, plans, disclosure, absence 
 	expect(allText).toMatch(/specification for its own system only/i);
 });
 
-test("quiz banks carry no length/wording answer cue (F-38/F-39)", () => {
+test("quiz banks carry no length/wording answer cue (F-38/F-39)", async () => {
 	// Dec 30, 2026 external audits: correct option uniquely longest
 	// in 713/876 items whole-set. Every bank must stay under the
 	// cue limits in quiz-cue-logic.ts, and explanations must not
@@ -1109,7 +1109,7 @@ test("quiz banks carry no length/wording answer cue (F-38/F-39)", () => {
 		"agentic-platforms": PLATFORM_QUIZ,
 		library: LIBRARY_QUIZ,
 		"gpu-platforms": GPU_PLATFORM_QUIZ,
-		history: HISTORY_QUIZ,
+		history: (await loadAllHistoryUnits()).flatMap((u) => u.quiz),
 	};
 	const errors = Object.entries(banks).flatMap(([name, bank]) => [
 		...quizCueErrors(name, bank),

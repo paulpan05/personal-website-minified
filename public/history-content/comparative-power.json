@@ -1,0 +1,3948 @@
+{
+ "sectionId": "comparative-power",
+ "units": [
+  {
+   "id": "t9",
+   "sectionId": "comparative-power",
+   "title": "Military history — mobilization and imperial warfare",
+   "question": "How did world war mobilization burden European and African societies differently, and what did veterans claim afterward?",
+   "summary": "Recruitment, logistics, civilian burdens and veterans politics in Europe and Africa, with earlier warfare antecedents.",
+   "entry": {
+    "invitation": "Trenches in France, carriers dying in East Africa, and veterans demanding pensions at home: world war was imperial war, fought by colonised peoples for empires that denied them rights.",
+    "whyItMatters": "Comparing European and African mobilization matters because 'world war' history centred on Europe hides African soldiers, carriers and civilians whose labour and deaths sustained campaigns.",
+    "shortAnswer": "The First and Second World Wars mobilised European societies through conscription, industrial production, rationing and bombing, killing millions of soldiers and civilians. Empires simultaneously recruited or coerced African soldiers and carriers: some 2 million Africans served in the First World War, many as carriers in East Africa where disease and exhaustion killed vast numbers, and over a million in the Second, in Burma, North Africa and Europe. African civilians bore taxation, forced labour, food requisition and inflation. Veterans returned claiming pensions, land and political rights, fuelling anticolonial politics, while European veterans' movements shaped welfare states and fascism. Mobilization thus linked battlefield, home front and empire in one system of unequal sacrifice. Comparing recruitment, logistics, civilian burden and veterans claims together therefore changes world-war history's centre of gravity: empire was not auxiliary to European war, but one of its conditions, and African service and protest helped end the colonial order that mobilisation had exposed as unjust.",
+    "canSay": [
+     "European mobilization combined conscription, industry, rationing and bombing.",
+     "African soldiers and carriers sustained imperial campaigns at enormous cost.",
+     "Veterans claimed pensions, land and rights, fuelling postwar politics."
+    ],
+    "shouldNotClaim": [
+     "That world wars were European wars with colonial auxiliaries.",
+     "That African service was voluntary mercenary work.",
+     "That veterans' politics was only European fascism or welfare."
+    ],
+    "sixtySeconds": "Europe conscripted, rationed and bombed; empires recruited African soldiers and carriers who died in vast numbers, especially carrying in East Africa. Veterans everywhere claimed pensions and rights, with anticolonial consequences in Africa.",
+    "whereThisLands": "Imperial mobilization distributed sacrifice unequally and politicised survivors."
+   },
+   "hours": 5,
+   "accelerated": false,
+   "period": {
+    "primary": "P7",
+    "dateRange": "1914–1945 (with earlier warfare antecedents)"
+   },
+   "prerequisites": [
+    "c14",
+    "d14"
+   ],
+   "sections": [
+    {
+     "id": "narrative",
+     "title": "Narrative",
+     "bullets": [
+      {
+       "text": "European mobilisation after 1914 conscripted millions, converted industry to shells and ships, rationed food and censored press, while blockade and submarine warfare starved civilians. The Second World War intensified bombing, occupation, resistance and genocide. Home fronts were battlefields of labour, gender and morale, with women entering war work and states expanding welfare and surveillance together.",
+       "claimIds": [
+        "C01",
+        "C04"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "chickering-showalter-van-de-ven-cambridge-history-of-war-vol-4",
+         "locator": "War and the modern world volume: european mobilisation and home fronts"
+        }
+       ]
+      },
+      {
+       "text": "African mobilisation was imperial extraction. France recruited tirailleurs sénégalais from West Africa for European trenches; Britain raised the King's African Rifles and carrier corps for East African campaigns against German forces, where carriers carried supplies through tsetse and malaria zones and died in tens of thousands. South Africa, Nigeria, Ghana and Kenya supplied troops for Burma and North Africa in the Second World War.",
+       "claimIds": [
+        "C02",
+        "C03"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "chickering-showalter-van-de-ven-cambridge-history-of-war-vol-4",
+         "locator": "War and the modern world volume: african soldiers and carriers"
+        }
+       ]
+      },
+      {
+       "text": "Logistics decided campaigns: shipping tonnage, railways, ports, food, quinine, trucks and air supply sustained armies across oceans and deserts. African carriers were logistics made human where vehicles and animals failed. Military history centred on generals and battles misses the labour systems, colonial taxation and civilian requisition that made operations possible. Supply labour was military labour, however archives classified it.",
+       "claimIds": [
+        "C07",
+        "C03"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "chickering-showalter-van-de-ven-cambridge-history-of-war-vol-4",
+         "locator": "War and the modern world volume: logistics and carrier labour"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "society",
+     "title": "Society, economy and culture",
+     "bullets": [
+      {
+       "text": "Civilian burdens differed by empire and race. European civilians faced rationing, bombing and occupation; African civilians faced forced recruitment of kin, hut and poll taxes raised for war, food and livestock requisition, and inflation without representation. Women sustained farms and households, traded, protested requisition and mourned unrecorded carrier deaths. Sacrifice was unequal by design, not accident.",
+       "claimIds": [
+        "C04",
+        "C02"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "burbank-cooper-empires-in-world-history",
+         "locator": "Empires in world history: civilian burdens and unequal sacrifice"
+        }
+       ]
+      },
+      {
+       "text": "Premodern and nineteenth-century antecedents rebalance modern emphasis. African states and societies had military institutions, Asante, Zulu, Ethiopian and Sokoto armies among them, and European colonial conquest created askari, locally recruited colonial soldiers, and tirailleur forces before 1914. World war mobilisation scaled existing imperial recruitment and racial hierarchies rather than inventing African military service from nothing. Racial hierarchy structured recruitment, pay, discipline and commemoration throughout.",
+       "claimIds": [
+        "C08",
+        "C02"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "burbank-cooper-empires-in-world-history",
+         "locator": "Empires in world history: earlier warfare and colonial armies"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "evidence",
+     "title": "Evidence dossier",
+     "bullets": [
+      {
+       "text": "Military records count soldiers better than carriers, European deaths better than African, and pensions better than civilian hunger. Commonwealth War Graves and colonial files under-record African names, a distortion now researched and commemorated. Oral histories, veterans' petitions and family memory recover service and claims that archives classified as labour, not soldiering. Name recovery is ongoing historical work by families and researchers.",
+       "claimIds": [
+        "C03",
+        "C05"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "chickering-showalter-van-de-ven-cambridge-history-of-war-vol-4",
+         "locator": "War and the modern world volume: military archives and under-recording"
+        }
+       ]
+      },
+      {
+       "text": "Casualty and service totals are estimates built from recruitment, medical and pension records with racial categories and missing carriers. Ranges and provenance must be stated. Comparing European and African sacrifice by deaths alone also misses taxation, forced labour, disease and postwar disability that structured civilian experience. Disability and widowhood extended war's costs across generations.",
+       "claimIds": [
+        "C02",
+        "C04"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "chickering-showalter-van-de-ven-cambridge-history-of-war-vol-4",
+         "locator": "War and the modern world volume: casualty estimation and comparison"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "interpretations",
+     "title": "Competing interpretations",
+     "bullets": [
+      {
+       "text": "Total war interpretations stress state penetration of society in Europe. Imperial interpretations, Burbank and Cooper among others, stress empires mobilising difference, recruiting colonised peoples while denying equality. Both are needed: total mobilisation at home rested on imperial extraction abroad, and veterans exposed that contradiction when claiming rights. Contradiction fuelled anticolonial organisation after both world wars.",
+       "claimIds": [
+        "C01",
+        "C06"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "burbank-cooper-empires-in-world-history",
+         "locator": "Empires in world history: total war and empire interpretations"
+        }
+       ]
+      },
+      {
+       "text": "Veterans' politics ranged from fascist movements in Europe to welfare claims, communist organisation and African nationalism. Service did not mechanically produce loyalty or rebellion; pensions paid or denied, land granted or seized, and parties organising veterans mediated outcomes. Ghanaian ex-servicemen's 1948 Accra protests, fired on by police, catalysed independence politics. Pensions denied became nationalist evidence of imperial injustice.",
+       "claimIds": [
+        "C05",
+        "C06"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "chickering-showalter-van-de-ven-cambridge-history-of-war-vol-4",
+         "locator": "War and the modern world volume: veterans politics compared"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "limits",
+     "title": "Honest limits",
+     "bullets": [
+      {
+       "text": "This unit's world-war emphasis is deliberate, rebalanced by earlier African and European military institutions. Asia, the Pacific and Eastern Europe deserve fuller treatment than a Europe-Africa comparison allows. Campaign chronologies and recruitment systems differed by colony and war; generalisation must specify empire, region and period. Recruitment law, coercion and pay differed by colony.",
+       "claimIds": [
+        "C08",
+        "C02"
+       ],
+       "synthesis": {
+        "justification": "Synthesis: this scope disclosure, world-war emphasis rebalanced by earlier military institutions and the Europe-Africa comparison's exclusions, concerns the curriculum's case selection, not a finding of the war histories cited elsewhere."
+       }
+      },
+      {
+       "text": "Commemoration remains unequal: named European graves, unnamed African carriers, and national narratives that absorb colonial troops into metropolitan glory. Historians should cite African scholarship and veterans' testimony, state name-recovery efforts, and avoid using African service merely to diversify a European story without changing its questions. African scholarship and veterans testimony must lead that reframing.",
+       "claimIds": [
+        "C03",
+        "C06"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "burbank-cooper-empires-in-world-history",
+         "locator": "Empires in world history: commemoration and credit"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "cards": [
+    {
+     "id": "t9-card-1",
+     "unitId": "t9",
+     "front": "How did Europe mobilise in world wars?",
+     "back": "Conscription, industrial conversion, rationing, censorship, bombing and expanded state welfare and surveillance.",
+     "claimIds": [
+      "C01"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "chickering-showalter-van-de-ven-cambridge-history-of-war-vol-4",
+       "locator": "War and the modern world volume chapters on Europe mobilise world wars conscription industrial"
+      }
+     ]
+    },
+    {
+     "id": "t9-card-2",
+     "unitId": "t9",
+     "front": "Who were tirailleurs sénégalais?",
+     "back": "West African soldiers recruited by France, serving in European trenches and elsewhere.",
+     "claimIds": [
+      "C02"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "burbank-cooper-empires-in-world-history",
+       "locator": "Empires in world history chapters on tirailleurs sénégalais West african soldiers recruited"
+      }
+     ]
+    },
+    {
+     "id": "t9-card-3",
+     "unitId": "t9",
+     "front": "Why did East African carriers die in vast numbers?",
+     "back": "Disease, exhaustion, malnutrition and tsetse and malaria exposure carrying supplies.",
+     "claimIds": [
+      "C03"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "chickering-showalter-van-de-ven-cambridge-history-of-war-vol-4",
+       "locator": "War and the modern world volume chapters on East African carriers die vast numbers"
+      }
+     ]
+    },
+    {
+     "id": "t9-card-4",
+     "unitId": "t9",
+     "front": "What civilian burdens did Africans bear?",
+     "back": "Forced recruitment, war taxes, food and livestock requisition, inflation without representation.",
+     "claimIds": [
+      "C04"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "chickering-showalter-van-de-ven-cambridge-history-of-war-vol-4",
+       "locator": "War and the modern world volume chapters on civilian burdens Africans bear forced recruitment"
+      }
+     ]
+    },
+    {
+     "id": "t9-card-5",
+     "unitId": "t9",
+     "front": "What did veterans claim?",
+     "back": "Pensions, land, jobs and political rights, fuelling welfare, fascist and anticolonial politics.",
+     "claimIds": [
+      "C05"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "burbank-cooper-empires-in-world-history",
+       "locator": "Empires in world history chapters on veterans claim Pensions land jobs political"
+      }
+     ]
+    },
+    {
+     "id": "t9-card-6",
+     "unitId": "t9",
+     "front": "What happened in Accra in 1948?",
+     "back": "Police fired on ex-servicemen protesting, catalysing Ghanaian independence politics.",
+     "claimIds": [
+      "C06"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "chickering-showalter-van-de-ven-cambridge-history-of-war-vol-4",
+       "locator": "War and the modern world volume chapters on happened Accra Police fired ex-servicemen protesting"
+      }
+     ]
+    },
+    {
+     "id": "t9-card-7",
+     "unitId": "t9",
+     "front": "Why is logistics central?",
+     "back": "Shipping, food, medicine and carriers sustained campaigns as much as battles.",
+     "claimIds": [
+      "C07"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "chickering-showalter-van-de-ven-cambridge-history-of-war-vol-4",
+       "locator": "War and the modern world volume chapters on logistics central Shipping food medicine carriers"
+      }
+     ]
+    },
+    {
+     "id": "t9-card-8",
+     "unitId": "t9",
+     "front": "What military institutions preceded 1914?",
+     "back": "African armies and colonial askari and tirailleur forces created by conquest.",
+     "claimIds": [
+      "C08"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "burbank-cooper-empires-in-world-history",
+       "locator": "Empires in world history chapters on military institutions preceded african armies colonial"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "id": "t9-quiz-1",
+     "unitId": "t9",
+     "question": "African carriers in East Africa were essential because:",
+     "options": [
+      "European troops were reserved for combat",
+      "Carriers volunteered for wages and rations",
+      "Railways reached most campaign supply depots",
+      "Vehicles and animals failed in disease zones"
+     ],
+     "correct": 3,
+     "explanation": "Human porterage sustained campaigns at mass mortality cost.",
+     "claimIds": [
+      "C03"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "chickering-showalter-van-de-ven-cambridge-history-of-war-vol-4",
+       "locator": "War and the modern world volume chapters on African carriers East africa essential because"
+      }
+     ]
+    },
+    {
+     "id": "t9-quiz-2",
+     "unitId": "t9",
+     "question": "France recruited tirailleurs sénégalais mainly from:",
+     "options": [
+      "South America",
+      "Metropolitan France and its European settlers",
+      "Canada, Australia and New Zealand",
+      "West Africa for imperial service"
+     ],
+     "correct": 3,
+     "explanation": "West African soldiers served in European trenches.",
+     "claimIds": [
+      "C02",
+      "C05"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "burbank-cooper-empires-in-world-history",
+       "locator": "Empires in world history chapters on France recruited tirailleurs sénégalais west african"
+      }
+     ]
+    },
+    {
+     "id": "t9-quiz-3",
+     "unitId": "t9",
+     "question": "European home fronts in world wars featured:",
+     "options": [
+      "Conscription, rationing, bombing and war work",
+      "Limited rationing and modest state expansion",
+      "Tax cuts to sustain civilian morale",
+      "Press freedom with voluntary wartime restraint"
+     ],
+     "correct": 0,
+     "explanation": "Total mobilisation penetrated civilian society.",
+     "claimIds": [
+      "C01"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "chickering-showalter-van-de-ven-cambridge-history-of-war-vol-4",
+       "locator": "War and the modern world volume chapters on European home fronts world wars featured"
+      }
+     ]
+    },
+    {
+     "id": "t9-quiz-4",
+     "unitId": "t9",
+     "question": "Veterans' claims after service included:",
+     "options": [
+      "Restoration of prewar social hierarchy",
+      "Abolition of standing armies and empires",
+      "Medals and ceremonies without material claims",
+      "Pensions, land, jobs and political rights"
+     ],
+     "correct": 3,
+     "explanation": "Service generated material and political claim-making.",
+     "claimIds": [
+      "C05"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "chickering-showalter-van-de-ven-cambridge-history-of-war-vol-4",
+       "locator": "War and the modern world volume chapters on Veterans' claims service included generated material"
+      }
+     ]
+    },
+    {
+     "id": "t9-quiz-5",
+     "unitId": "t9",
+     "question": "Military archives under-record African service because:",
+     "options": [
+      "Records survive complete for all ranks",
+      "Africans served only as uniformed soldiers and sailors",
+      "Oral history adds little to written files",
+      "Carriers were classified as labour, names omitted"
+     ],
+     "correct": 3,
+     "explanation": "Racial categorisation hid carrier deaths and names.",
+     "claimIds": [
+      "C05",
+      "C08"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "burbank-cooper-empires-in-world-history",
+       "locator": "Empires in world history chapters on Military archives under-record african service because"
+      }
+     ]
+    },
+    {
+     "id": "t9-quiz-6",
+     "unitId": "t9",
+     "question": "Ghanaian ex-servicemen's 1948 protests:",
+     "options": [
+      "Won immediate independence for Ghana",
+      "Supported colonial taxation, recruitment and requisition",
+      "Occurred in Kenya during the war years",
+      "Catalysed independence politics after police shooting"
+     ],
+     "correct": 3,
+     "explanation": "Accra shootings accelerated nationalist mobilisation.",
+     "claimIds": [
+      "C06",
+      "C01"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "chickering-showalter-van-de-ven-cambridge-history-of-war-vol-4",
+       "locator": "War and the modern world volume chapters on Ghanaian ex-servicemen's protests accra shootings accelerated"
+      }
+     ]
+    }
+   ],
+   "prompts": [
+    {
+     "id": "t9-prompt-1",
+     "title": "Cross-region comparison: mobilization in Europe and Africa",
+     "kind": "cross-region",
+     "promptKind": "cross-region",
+     "difficulty": "Core",
+     "clarifying": [
+      "Who could refuse service, and at what cost?",
+      "How were deaths recorded and commemorated?"
+     ],
+     "outline": [
+      "Set comparison criteria explicitly",
+      "Trace European conscription and home front",
+      "Trace African recruitment, carriers and taxation",
+      "Compare veterans claims and outcomes",
+      "Conclude on unequal sacrifice within one system"
+     ],
+     "scenario": "Compare recruitment, logistics, civilian burden and veterans claims in a European state and an African colony across one world war.",
+     "claimIds": [
+      "C01",
+      "C03",
+      "C08"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "burbank-cooper-empires-in-world-history",
+       "locator": "Empires in world history chapters on Cross-region comparison mobilization europe africa compare"
+      }
+     ],
+     "sources": [
+      {
+       "title": "Roger Chickering, Dennis Showalter and Hans van de Ven, eds., The Cambridge History of War, Vol. 4: War and the Modern World (Cambridge University Press, 2012)",
+       "url": "https://doi.org/10.1017/CHO9781139021203",
+       "kind": "academic-book"
+      },
+      {
+       "title": "Jane Burbank and Frederick Cooper, Empires in World History: Power and the Politics of Difference (Princeton University Press, 2010)",
+       "url": "https://press.princeton.edu/books/ebook/9781400834709/empires-in-world-history-0",
+       "kind": "academic-book"
+      },
+      {
+       "title": "Roger Chickering, Dennis Showalter and Hans van de Ven, eds., The Cambridge History of War, Vol. 4: War and the Modern World (Cambridge University Press, 2012)",
+       "url": "https://doi.org/10.1017/CHO9781139021203",
+       "kind": "academic-book"
+      }
+     ],
+     "unitId": "t9",
+     "answerSections": [
+      {
+       "id": "steelman",
+       "label": "Strongest alternative reading",
+       "placeholder": "State the strongest alternative interpretation of the evidence fairly, and concede what it gets right…"
+      },
+      {
+       "id": "answer",
+       "label": "Evidence-based answer",
+       "placeholder": "Give your answer from the evidence, naming provenance and dating…"
+      },
+      {
+       "id": "limits",
+       "label": "Honest limits",
+       "placeholder": "Name what the evidence does not establish, where scholars disagree, and what would change your mind…"
+      },
+      {
+       "id": "tone",
+       "label": "Precision and next step",
+       "placeholder": "Distinguish observation from inference, avoid overclaiming, and name a concrete next source or test…"
+      }
+     ]
+    },
+    {
+     "id": "t9-prompt-2",
+     "title": "Sources under unequal power: naming the carriers",
+     "kind": "unequal-power",
+     "promptKind": "unequal-power",
+     "difficulty": "Core",
+     "clarifying": [
+      "What categories hid carriers as labour?",
+      "Whose names can and cannot be recovered?"
+     ],
+     "outline": [
+      "Establish archive provenance and racial categories",
+      "Extract recruitment, medical and pension evidence",
+      "Add oral history and family memory",
+      "Assess commemoration and name recovery",
+      "Write conclusions without false precision"
+     ],
+     "scenario": "How should historians recover African carrier service from military files, graves records, petitions and oral history?",
+     "claimIds": [
+      "C03",
+      "C05",
+      "C08"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "chickering-showalter-van-de-ven-cambridge-history-of-war-vol-4",
+       "locator": "War and the modern world volume chapters on Sources unequal power naming carriers should"
+      }
+     ],
+     "sources": [
+      {
+       "title": "Roger Chickering, Dennis Showalter and Hans van de Ven, eds., The Cambridge History of War, Vol. 4: War and the Modern World (Cambridge University Press, 2012)",
+       "url": "https://doi.org/10.1017/CHO9781139021203",
+       "kind": "academic-book"
+      },
+      {
+       "title": "Jane Burbank and Frederick Cooper, Empires in World History: Power and the Politics of Difference (Princeton University Press, 2010)",
+       "url": "https://press.princeton.edu/books/ebook/9781400834709/empires-in-world-history-0",
+       "kind": "academic-book"
+      },
+      {
+       "title": "Roger Chickering, Dennis Showalter and Hans van de Ven, eds., The Cambridge History of War, Vol. 4: War and the Modern World (Cambridge University Press, 2012)",
+       "url": "https://doi.org/10.1017/CHO9781139021203",
+       "kind": "academic-book"
+      }
+     ],
+     "unitId": "t9",
+     "answerSections": [
+      {
+       "id": "steelman",
+       "label": "Strongest alternative reading",
+       "placeholder": "State the strongest alternative interpretation of the evidence fairly, and concede what it gets right…"
+      },
+      {
+       "id": "answer",
+       "label": "Evidence-based answer",
+       "placeholder": "Give your answer from the evidence, naming provenance and dating…"
+      },
+      {
+       "id": "limits",
+       "label": "Honest limits",
+       "placeholder": "Name what the evidence does not establish, where scholars disagree, and what would change your mind…"
+      },
+      {
+       "id": "tone",
+       "label": "Precision and next step",
+       "placeholder": "Distinguish observation from inference, avoid overclaiming, and name a concrete next source or test…"
+      }
+     ]
+    }
+   ],
+   "rubrics": [
+    {
+     "promptId": "t9-prompt-1",
+     "totalPoints": 100,
+     "modelAnswer": {
+      "answer": "That penetration rested partly on imperial extraction. France recruited tirailleurs sénégalais from West Africa for European trenches; Britain raised the King's African Rifles and carrier corps in East Africa, where carriers hauled supplies through tsetse and malaria zones and died in tens of thousands. African civilians bore hut and poll taxes, food and livestock requisition and inflation without representation, while European civilians faced rationing and bombing with citizenship claims. Veterans everywhere demanded pensions, land and rights, but African claims, as at Accra in 1948, turned against the empire itself. One system, unequal sacrifice.",
+      "limits": "Carrier and civilian totals remain under-recorded estimates built from racially categorised recruitment, medical and pension records; deaths alone miss taxation, forced labour, disability and widowhood.",
+      "steelman": "Total-war accounts stress unprecedented European state penetration after 1914: millions conscripted, industry converted to shells and ships, food rationed, press censored, blockade and bombing killing civilians, women entering war work while states expanded welfare and surveillance together.",
+      "tone": "State ranges and name-recovery limits in every total, cite African scholarship and veterans' testimony, and do not use African service merely to diversify a European story."
+     },
+     "sources": [
+      {
+       "title": "Roger Chickering, Dennis Showalter and Hans van de Ven, eds., The Cambridge History of War, Vol. 4: War and the Modern World (Cambridge University Press, 2012)",
+       "url": "https://doi.org/10.1017/CHO9781139021203",
+       "kind": "academic-book"
+      },
+      {
+       "title": "Jane Burbank and Frederick Cooper, Empires in World History: Power and the Politics of Difference (Princeton University Press, 2010)",
+       "url": "https://press.princeton.edu/books/ebook/9781400834709/empires-in-world-history-0",
+       "kind": "academic-book"
+      },
+      {
+       "title": "Roger Chickering, Dennis Showalter and Hans van de Ven, eds., The Cambridge History of War, Vol. 4: War and the Modern World (Cambridge University Press, 2012)",
+       "url": "https://doi.org/10.1017/CHO9781139021203",
+       "kind": "academic-book"
+      }
+     ],
+     "criteria": [
+      {
+       "id": "t9-prompt-1-steelman",
+       "section": "steelman",
+       "criterion": "States total-war case fairly: European conscription, rationing, bombing and state expansion were unprecedented",
+       "points": 15,
+       "guidance": "Full marks: the alternative is stated as its own proponents would state it, with its best evidence named. Half: an alternative is mentioned but weakened or unattributed. None: only your own reading appears, or the alternative is a caricature."
+      },
+      {
+       "id": "t9-prompt-1-concession",
+       "section": "steelman",
+       "criterion": "Concedes carrier and civilian totals are under-recorded estimates",
+       "points": 10,
+       "guidance": "Full marks: you name specifically what the other reading gets right and let it narrow your answer. Half: a general concession (\"both sides have a point\") with no specific. None: no concession, or concession immediately withdrawn."
+      },
+      {
+       "id": "t9-prompt-1-answer",
+       "section": "answer",
+       "criterion": "Compares recruitment, logistics, civilian burden and veterans claims in one European and one African case",
+       "points": 20,
+       "guidance": "Full marks: a direct answer to the set question, carried by named people, places, dates and mechanisms from this unit. Half: an answer is present but generic, or evidence is listed without being connected to the claim. None: process description (\"one must weigh evidence\") instead of an answer."
+      },
+      {
+       "id": "t9-prompt-1-sources",
+       "section": "answer",
+       "criterion": "States archive categories and name-recovery limits behind service and death totals",
+       "points": 10,
+       "guidance": "Full marks: each load-bearing claim is tied to a named source whose provenance (who made it, when, for whom) you state. Half: sources are named but provenance or the claim-to-source link is missing. None: unattributed assertion, or a source cited for something it cannot show."
+      },
+      {
+       "id": "t9-prompt-1-limits",
+       "section": "limits",
+       "criterion": "Names taxation, forced labour, disability and widowhood beyond death counts",
+       "points": 15,
+       "guidance": "Full marks: you name what the surviving evidence cannot establish here and where scholars actually disagree. Half: generic caution (\"evidence is incomplete\") with no specific gap. None: certainty throughout, or limits that contradict your own answer."
+      },
+      {
+       "id": "t9-prompt-1-no-overclaim",
+       "section": "limits",
+       "criterion": "Avoids voluntary-mercenary framing; specifies coercion, pay and refusal costs by colony",
+       "points": 10,
+       "guidance": "Full marks: numbers carry ranges or methods, probability is not stated as fact, and silence is not treated as proof. Half: one overclaim that does not carry the argument. None: the conclusion depends on an exact figure, motive or intention the evidence cannot support."
+      },
+      {
+       "id": "t9-prompt-1-tone",
+       "section": "tone",
+       "criterion": "Cites African scholarship and veterans testimony as leading evidence",
+       "points": 10,
+       "guidance": "Full marks: past people, including opponents and descendant communities, are described precisely and without caricature or euphemism. Half: loaded shorthand appears but is corrected elsewhere. None: moral verdicts substitute for evidence, or violence is euphemised."
+      },
+      {
+       "id": "t9-prompt-1-next-step",
+       "section": "tone",
+       "criterion": "Names pension or commemoration evidence that would change the sacrifice comparison",
+       "points": 10,
+       "guidance": "Full marks: a concrete next source, comparison or test is named, with what result would change your answer. Half: a direction is named (\"more research\") without a test. None: no next step, or a step that could not change anything."
+      }
+     ]
+    },
+    {
+     "promptId": "t9-prompt-2",
+     "totalPoints": 100,
+     "modelAnswer": {
+      "answer": "Classification as labour erased soldiering, deaths and pension claims. Records count soldiers better than carriers and European deaths better than African, because carriers were categorised as labour, names omitted, and commemoration unequal. Recovery therefore reads files against their categories, adds veterans' petitions, oral histories and family memory of unrecorded carrier deaths, and states which names can and cannot be recovered. Supply labour was military labour, however archives classified it, and name recovery is ongoing work by families and researchers.",
+      "limits": "Oral memory carries present family and national politics, casualty totals are estimates with missing carriers, and false precision would repeat the archive's confidence in its own categories.",
+      "steelman": "Archivists note military files preserve real service details: recruitment, medical and pension records, Commonwealth War Graves entries and colonial files document units, campaigns and some names that family memory alone could not date or place.",
+      "tone": "Cite testimony and files with provenance together, credit African scholarship and family researchers, and write conclusions without false precision."
+     },
+     "sources": [
+      {
+       "title": "Roger Chickering, Dennis Showalter and Hans van de Ven, eds., The Cambridge History of War, Vol. 4: War and the Modern World (Cambridge University Press, 2012)",
+       "url": "https://doi.org/10.1017/CHO9781139021203",
+       "kind": "academic-book"
+      },
+      {
+       "title": "Jane Burbank and Frederick Cooper, Empires in World History: Power and the Politics of Difference (Princeton University Press, 2010)",
+       "url": "https://press.princeton.edu/books/ebook/9781400834709/empires-in-world-history-0",
+       "kind": "academic-book"
+      },
+      {
+       "title": "Roger Chickering, Dennis Showalter and Hans van de Ven, eds., The Cambridge History of War, Vol. 4: War and the Modern World (Cambridge University Press, 2012)",
+       "url": "https://doi.org/10.1017/CHO9781139021203",
+       "kind": "academic-book"
+      }
+     ],
+     "criteria": [
+      {
+       "id": "t9-prompt-2-steelman",
+       "section": "steelman",
+       "criterion": "States archivists' case fairly: files preserve units, campaigns and some recoverable names",
+       "points": 15,
+       "guidance": "Full marks: the alternative is stated as its own proponents would state it, with its best evidence named. Half: an alternative is mentioned but weakened or unattributed. None: only your own reading appears, or the alternative is a caricature."
+      },
+      {
+       "id": "t9-prompt-2-concession",
+       "section": "steelman",
+       "criterion": "Concedes oral memory carries present family and national politics",
+       "points": 10,
+       "guidance": "Full marks: you name specifically what the other reading gets right and let it narrow your answer. Half: a general concession (\"both sides have a point\") with no specific. None: no concession, or concession immediately withdrawn."
+      },
+      {
+       "id": "t9-prompt-2-answer",
+       "section": "answer",
+       "criterion": "Shows labour classification erasing carrier soldiering, deaths and pension claims, then recovers service",
+       "points": 20,
+       "guidance": "Full marks: a direct answer to the set question, carried by named people, places, dates and mechanisms from this unit. Half: an answer is present but generic, or evidence is listed without being connected to the claim. None: process description (\"one must weigh evidence\") instead of an answer."
+      },
+      {
+       "id": "t9-prompt-2-sources",
+       "section": "answer",
+       "criterion": "Combines military files, graves records, petitions and oral history with provenance stated",
+       "points": 10,
+       "guidance": "Full marks: each load-bearing claim is tied to a named source whose provenance (who made it, when, for whom) you state. Half: sources are named but provenance or the claim-to-source link is missing. None: unattributed assertion, or a source cited for something it cannot show."
+      },
+      {
+       "id": "t9-prompt-2-limits",
+       "section": "limits",
+       "criterion": "Names which carriers' names cannot be recovered and why",
+       "points": 15,
+       "guidance": "Full marks: you name what the surviving evidence cannot establish here and where scholars actually disagree. Half: generic caution (\"evidence is incomplete\") with no specific gap. None: certainty throughout, or limits that contradict your own answer."
+      },
+      {
+       "id": "t9-prompt-2-no-overclaim",
+       "section": "limits",
+       "criterion": "Writes totals as ranges without false precision",
+       "points": 10,
+       "guidance": "Full marks: numbers carry ranges or methods, probability is not stated as fact, and silence is not treated as proof. Half: one overclaim that does not carry the argument. None: the conclusion depends on an exact figure, motive or intention the evidence cannot support."
+      },
+      {
+       "id": "t9-prompt-2-tone",
+       "section": "tone",
+       "criterion": "Credits families and African researchers in name-recovery work",
+       "points": 10,
+       "guidance": "Full marks: past people, including opponents and descendant communities, are described precisely and without caricature or euphemism. Half: loaded shorthand appears but is corrected elsewhere. None: moral verdicts substitute for evidence, or violence is euphemised."
+      },
+      {
+       "id": "t9-prompt-2-next-step",
+       "section": "tone",
+       "criterion": "Names a graves, pension or oral-history source that would test a recovery claim",
+       "points": 10,
+       "guidance": "Full marks: a concrete next source, comparison or test is named, with what result would change your answer. Half: a direction is named (\"more research\") without a test. None: no next step, or a step that could not change anything."
+      }
+     ]
+    }
+   ],
+   "coverage": [
+    {
+     "claimId": "C01",
+     "claim": "European states mobilised conscripts, industry, rationing and air power in world wars.",
+     "cardIds": [
+      "t9-card-1"
+     ],
+     "quizIds": [
+      "t9-quiz-3",
+      "t9-quiz-6"
+     ],
+     "promptIds": [
+      "t9-prompt-1"
+     ]
+    },
+    {
+     "claimId": "C02",
+     "claim": "African soldiers and carriers served imperial armies in both world wars.",
+     "cardIds": [
+      "t9-card-2"
+     ],
+     "quizIds": [
+      "t9-quiz-2"
+     ],
+     "promptIds": []
+    },
+    {
+     "claimId": "C03",
+     "claim": "Carrier labour in East Africa caused mass mortality from disease and exhaustion.",
+     "cardIds": [
+      "t9-card-3"
+     ],
+     "quizIds": [
+      "t9-quiz-1"
+     ],
+     "promptIds": [
+      "t9-prompt-1",
+      "t9-prompt-2"
+     ]
+    },
+    {
+     "claimId": "C04",
+     "claim": "Civilians bore taxation, requisition, inflation, bombing and displacement.",
+     "cardIds": [
+      "t9-card-4"
+     ],
+     "quizIds": [],
+     "promptIds": []
+    },
+    {
+     "claimId": "C05",
+     "claim": "Veterans claimed pensions, land, jobs and political rights after service.",
+     "cardIds": [
+      "t9-card-5"
+     ],
+     "quizIds": [
+      "t9-quiz-2",
+      "t9-quiz-4",
+      "t9-quiz-5"
+     ],
+     "promptIds": [
+      "t9-prompt-2"
+     ]
+    },
+    {
+     "claimId": "C06",
+     "claim": "African veterans fuelled anticolonial politics and nationalist organisation.",
+     "cardIds": [
+      "t9-card-6"
+     ],
+     "quizIds": [
+      "t9-quiz-6"
+     ],
+     "promptIds": []
+    },
+    {
+     "claimId": "C07",
+     "claim": "Logistics, shipping, food and medicine decided campaigns as much as battles.",
+     "cardIds": [
+      "t9-card-7"
+     ],
+     "quizIds": [],
+     "promptIds": []
+    },
+    {
+     "claimId": "C08",
+     "claim": "Earlier African and European warfare shaped recruitment and military institutions.",
+     "cardIds": [
+      "t9-card-8"
+     ],
+     "quizIds": [
+      "t9-quiz-5"
+     ],
+     "promptIds": [
+      "t9-prompt-1",
+      "t9-prompt-2"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "title": "Roger Chickering, Dennis Showalter and Hans van de Ven, eds., The Cambridge History of War, Vol. 4: War and the Modern World (Cambridge University Press, 2012)",
+     "url": "https://doi.org/10.1017/CHO9781139021203",
+     "kind": "academic-book",
+     "note": "War, mobilisation and imperial armies compared.",
+     "sourceId": "chickering-showalter-van-de-ven-cambridge-history-of-war-vol-4"
+    },
+    {
+     "title": "Jane Burbank and Frederick Cooper, Empires in World History: Power and the Politics of Difference (Princeton University Press, 2010)",
+     "url": "https://press.princeton.edu/books/ebook/9781400834709/empires-in-world-history-0",
+     "kind": "academic-book",
+     "note": "Empires, difference and unequal incorporation.",
+     "sourceId": "burbank-cooper-empires-in-world-history"
+    },
+    {
+     "title": "Frederick Cooper, Africa since 1940: The Past of the Present (Cambridge University Press, 2002)",
+     "url": "https://revistas.comillas.edu/internationalrelations/es/article/download/15161/13571/34049",
+     "kind": "academic-book",
+     "note": "African veterans, decolonisation and postwar claims.",
+     "sourceId": "cooper-africa-since-1940-2002"
+    }
+   ],
+   "map": {
+    "title": "Imperial mobilization in world wars",
+    "dateLabel": "1914–1945",
+    "caveat": "Recruitment and campaign zones are schematic; carrier routes and civilian burdens extended beyond battlefields.",
+    "places": [
+     {
+      "name": "Western Front, France",
+      "note": "European trenches, tirailleurs sénégalais",
+      "certainty": "attested"
+     },
+     {
+      "name": "East Africa",
+      "note": "Carrier campaigns, mass mortality",
+      "certainty": "attested"
+     },
+     {
+      "name": "West Africa",
+      "note": "French and British recruitment",
+      "certainty": "attested"
+     },
+     {
+      "name": "Burma",
+      "note": "African troops in Second World War",
+      "certainty": "attested"
+     },
+     {
+      "name": "Accra, Ghana",
+      "note": "1948 ex-servicemen protests",
+      "certainty": "attested"
+     }
+    ],
+    "routes": [
+     {
+      "from": "West Africa",
+      "to": "Western Front, France",
+      "note": "Tirailleurs recruited for European war"
+     },
+     {
+      "from": "West Africa",
+      "to": "Burma",
+      "note": "West African troops deployed to Burma in the Second World War"
+     }
+    ],
+    "sourceRefs": [
+     {
+      "sourceId": "chickering-showalter-van-de-ven-cambridge-history-of-war-vol-4",
+      "locator": "War and the modern world volume chapters on Imperial mobilization world wars"
+     }
+    ]
+   },
+   "timeline": [
+    {
+     "dateLabel": "1914",
+     "label": "First World War begins",
+     "note": "Imperial mobilisation across continents"
+    },
+    {
+     "dateLabel": "1916–1918",
+     "label": "East African carrier campaigns",
+     "note": "Mass carrier mortality"
+    },
+    {
+     "dateLabel": "1939",
+     "label": "Second World War begins",
+     "note": "African recruitment expands again"
+    },
+    {
+     "dateLabel": "1944–1945",
+     "label": "African troops in Burma",
+     "note": "Imperial service in Asia"
+    },
+    {
+     "dateLabel": "1948",
+     "label": "Accra ex-servicemen shot",
+     "note": "Ghanaian independence politics catalysed"
+    },
+    {
+     "dateLabel": "2000s",
+     "label": "Carrier commemoration research",
+     "note": "Names and graves recovered"
+    }
+   ]
+  },
+  {
+   "id": "t10",
+   "sectionId": "comparative-power",
+   "title": "Legal history — treaties and Indigenous sovereignty",
+   "question": "How did treaty texts, translations and enforcement encode conflicting understandings of Indigenous sovereignty?",
+   "summary": "Treaties in North America and Oceania compared, with earlier diplomatic antecedents.",
+   "entry": {
+    "invitation": "Two texts, two languages, two understandings of land and sovereignty, one signature: treaties were both agreements and instruments of dispossession.",
+    "whyItMatters": "Treaty history matters because Indigenous nations still invoke treaties as law, while settler states long treated them as extinguishment deeds; interpretation has present legal force.",
+    "shortAnswer": "From the eighteenth century, Britain, the United States and settler governments made treaties with Indigenous nations in North America and Oceania, recognising sovereignty in form while seeking land cession in substance. The Treaty of Waitangi in 1840, in English and Māori texts, differed crucially: English version ceded sovereignty, Māori text granted kāwanatanga, governorship, while guaranteeing tino rangatiratanga, full authority, over lands and treasures. North American treaties similarly promised reserved land, annuities, annual payments, and protection, then were broken by removal, allotment and resource seizure. Indigenous leaders used treaties diplomatically, as alliances and shields, and descendants invoke them in courts and Waitangi Tribunal claims today. Australia shows the opposite case: colonisation without treaty rested on terra nullius, land belonging to no one, a denial of Aboriginal sovereignty rather than any absence of Aboriginal law. Earlier Indigenous diplomacy and law conditioned treaty encounters, and treaties still allocate land, water and jurisdiction in courts and settlements today, because descendant nations insist breach does not erase obligation.",
+    "canSay": [
+     "Waitangi English and Māori texts differ on sovereignty and authority.",
+     "North American treaties promised land and protection, then were repeatedly broken.",
+     "Indigenous nations invoke treaties as living law today."
+    ],
+    "shouldNotClaim": [
+     "That treaties were simply fraudulent and therefore meaningless.",
+     "That Indigenous signatories understood cession as settlers did.",
+     "That treaty rights expired with nineteenth-century dispossession."
+    ],
+    "sixtySeconds": "Waitangi's English text ceded sovereignty; its Māori text guaranteed tino rangatiratanga. North American treaties promised reserved land and were broken by removal. Indigenous nations made treaties as diplomacy and invoke them as living law.",
+    "whereThisLands": "Treaties recognised sovereignty in form and contested it in practice. Reading bilingual texts, oratory, wampum and breach together, and citing Indigenous nations as legal authorities, is therefore both historical method and present responsibility, because treaty interpretation still allocates land, water, fisheries, apology and jurisdiction in settler states today."
+   },
+   "hours": 5,
+   "accelerated": true,
+   "period": {
+    "primary": "P6",
+    "secondary": "P7",
+    "dateRange": "1700–2000 (with earlier diplomatic antecedents)"
+   },
+   "prerequisites": [
+    "j12",
+    "k12"
+   ],
+   "prerequisiteWaivers": [
+    "j12"
+   ],
+   "sections": [
+    {
+     "id": "narrative",
+     "title": "Narrative",
+     "bullets": [
+      {
+       "text": "British and American treaty-making expanded as settler states needed land and alliance against rivals. Royal Proclamation of 1763 required Crown purchase of Indigenous land in North America, recognising title in principle. United States treaties with Cherokee, Lakota, Ojibwe and many nations ceded vast territories for reserves, annuities and promises, negotiated under military pressure, fraud, alcohol, debt and selective recognition of compliant leaders.",
+       "claimIds": [
+        "C01",
+        "C03"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "benton-law-and-colonial-cultures",
+         "locator": "Colonial law study (1400–1900): north American treaty-making"
+        }
+       ]
+      },
+      {
+       "text": "At Waitangi in February 1840, over five hundred Māori chiefs signed a text translated by missionaries Henry and Edward Williams. English text ceded sovereignty to the Crown; Māori text granted kāwanatanga and guaranteed tino rangatiratanga over lands, villages and treasures, with pre-emption purchase rights. Subsequent land sales, confiscation after wars, and Native Land Court individualisation dispossessed Māori despite guarantees.",
+       "claimIds": [
+        "C02",
+        "C04"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "belmessous-native-claims",
+         "locator": "Native claims volume (1500–1920): waitangi texts and dispossession"
+        }
+       ]
+      },
+      {
+       "text": "Enforcement diverged from text. Cherokee removal in 1838 defied Supreme Court recognition; Lakota Black Hills, guaranteed in 1868, were seized after gold discovery; allotment under Dawes Act 1887 fragmented reserves. In Aotearoa, Waitangi Tribunal from 1975 investigates breaches, and courts recognise Treaty principles, with settlements returning land, money and apology unevenly. Treaties remained law because Indigenous nations insisted.",
+       "claimIds": [
+        "C04",
+        "C06"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "belmessous-native-claims",
+         "locator": "Native claims volume (1500–1920): breach, tribunal and living treaty law"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "society",
+     "title": "Society, economy and culture",
+     "bullets": [
+      {
+       "text": "Indigenous diplomacy was sophisticated statecraft: wampum belts recorded agreements in Haudenosaunee and Anishinaabe practice, oratory established kinship obligations, Māori rangatira debated mana and authority. Women, including Māori women of rank and Native American clan mothers, held political roles settler negotiators often ignored, recognising male signatories who suited land cession. Treaty parties were nations, not obstacles.",
+       "claimIds": [
+        "C07",
+        "C05"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "belmessous-native-claims",
+         "locator": "Native claims volume (1500–1920): indigenous diplomacy and gender"
+        }
+       ]
+      },
+      {
+       "text": "Premodern antecedents rebalance settler chronology. Indigenous legal orders, Haudenosaunee Great Law, Māori tikanga, Aboriginal law in Australia where no treaties were made, governed land, kinship and diplomacy for centuries. European treaty forms entered those orders and were interpreted through them. Absence of treaty in Australia reflects terra nullius denial, not absence of sovereignty. Law preceded settler recognition and survived its denial.",
+       "claimIds": [
+        "C08",
+        "C01"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "benton-law-and-colonial-cultures",
+         "locator": "Colonial law study (1400–1900): indigenous law antecedents"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "evidence",
+     "title": "Evidence dossier",
+     "bullets": [
+      {
+       "text": "Treaty evidence includes bilingual texts, council minutes, wampum, maps, oral traditions and later court records. Translation analysis is decisive: kāwanatanga, rangatiratanga, cession, sovereignty and protection carried different concepts. Minutes by settler clerks filter Indigenous oratory; oral records preserve understandings clerks omitted. Both must be read with language competence and community authority. Language competence is methodological requirement. Custodians and scholars are authorities, not mere informants.",
+       "claimIds": [
+        "C02",
+        "C07"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "belmessous-native-claims",
+         "locator": "Native claims volume (1500–1920): bilingual texts and oral record"
+        }
+       ]
+      },
+      {
+       "text": "Lauren Benton shows colonial law was plural and contested, Indigenous litigants using imperial courts, petitions and legal categories against settlers. Saliha Belmessous's Native Claims collection similarly documents Indigenous law against empire. Legal archives therefore record resistance and claim-making, not only state imposition, though access and enforcement were unequal. Courts were arenas of struggle, not neutral arbiters.",
+       "claimIds": [
+        "C05",
+        "C06"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "benton-law-and-colonial-cultures",
+         "locator": "Colonial law study (1400–1900): plural law and Indigenous litigation"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "interpretations",
+     "title": "Competing interpretations",
+     "bullets": [
+      {
+       "text": "Fraud and extinguishment interpretations stress coercion, mistranslation and breach, treating treaties as dispossession instruments. Living-treaty interpretations stress Indigenous diplomacy and continuing obligations that courts and tribunals must honour. Both capture truth: treaties were made under unequal power and created obligations settler states cannot unilaterally erase without repeating breach. Obligation survived dispossession, allotment and confiscation.",
+       "claimIds": [
+        "C04",
+        "C06"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "belmessous-native-claims",
+         "locator": "Native claims volume (1500–1920): fraud and living treaty interpretations"
+        }
+       ]
+      },
+      {
+       "text": "Sovereignty concepts are debated: Westphalian state sovereignty, Indigenous relational authority, and shared or layered jurisdiction. Waitangi scholarship increasingly frames partnership and tino rangatiratanga beyond cession. North American federal Indian law recognises tribal sovereignty as inherent but limited by Congress. Comparative law must state whose sovereignty concept is being applied. Layered jurisdiction may fit evidence better than exclusive sovereignty.",
+       "claimIds": [
+        "C02",
+        "C08"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "benton-law-and-colonial-cultures",
+         "locator": "Colonial law study (1400–1900): sovereignty concepts compared"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "limits",
+     "title": "Honest limits",
+     "bullets": [
+      {
+       "text": "This unit's colonial-modern emphasis is deliberate, rebalanced by earlier Indigenous law and diplomacy. North America and Aotearoa differ from Australia, Canada, Pacific islands and African treaty frontiers; comparison must specify settler state, Indigenous nation and period. General treaty claims without nation-specific text and history mislead. Nation-specific text, history and law are indispensable.",
+       "claimIds": [
+        "C08",
+        "C01"
+       ],
+       "synthesis": {
+        "justification": "Synthesis: this scope disclosure, colonial-modern emphasis and the limits of comparing North America, Aotearoa and Australia, concerns the curriculum's case selection, not a finding of the treaty histories cited elsewhere."
+       }
+      },
+      {
+       "text": "Treaty claims are living law and politics. Historians' interpretations can affect courts, settlements and public memory; Indigenous nations are authorities on their treaties, not informants. Cite tribal and iwi scholarship, respect restricted knowledge, and distinguish historical argument from legal advice or settlement negotiation. Restricted knowledge and community protocols must be respected.",
+       "claimIds": [
+        "C06",
+        "C07"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "belmessous-native-claims",
+         "locator": "Native claims volume (1500–1920): living claims and scholarly responsibility"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "cards": [
+    {
+     "id": "t10-card-1",
+     "unitId": "t10",
+     "front": "What differs between Waitangi texts?",
+     "back": "English cedes sovereignty; Māori grants kāwanatanga and guarantees tino rangatiratanga.",
+     "claimIds": [
+      "C01"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "belmessous-native-claims",
+       "locator": "Native claims volume (1500–1920) chapters on differs Waitangi texts english cedes sovereignty"
+      }
+     ]
+    },
+    {
+     "id": "t10-card-2",
+     "unitId": "t10",
+     "front": "What did North American treaties promise?",
+     "back": "Reserved land, annuities and protection in exchange for cessions.",
+     "claimIds": [
+      "C03"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "benton-law-and-colonial-cultures",
+       "locator": "Colonial law study (1400–1900) chapters on North American treaties promise reserved land"
+      }
+     ]
+    },
+    {
+     "id": "t10-card-3",
+     "unitId": "t10",
+     "front": "How were treaties broken?",
+     "back": "Cherokee removal, Black Hills seizure, allotment, Māori confiscation and land court individualisation.",
+     "claimIds": [
+      "C03"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "burbank-cooper-empires-in-world-history",
+       "locator": "Empires in world history chapters on treaties broken Cherokee removal black hills"
+      }
+     ]
+    },
+    {
+     "id": "t10-card-4",
+     "unitId": "t10",
+     "front": "What is wampum evidence?",
+     "back": "Belts recording agreements and obligations in Haudenosaunee and Anishinaabe diplomacy.",
+     "claimIds": [
+      "C04"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "belmessous-native-claims",
+       "locator": "Native claims volume (1500–1920) chapters on wampum evidence Belts recording agreements obligations"
+      }
+     ]
+    },
+    {
+     "id": "t10-card-5",
+     "unitId": "t10",
+     "front": "What does Waitangi Tribunal do?",
+     "back": "Investigates Treaty breaches since 1975, informing settlements and apology.",
+     "claimIds": [
+      "C05"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "benton-law-and-colonial-cultures",
+       "locator": "Colonial law study (1400–1900) chapters on Waitangi Tribunal Investigates treaty breaches since"
+      }
+     ]
+    },
+    {
+     "id": "t10-card-6",
+     "unitId": "t10",
+     "front": "Why is Australia's no-treaty history significant?",
+     "back": "Terra nullius denied sovereignty; absence of treaty was denial, not absence of law.",
+     "claimIds": [
+      "C06"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "burbank-cooper-empires-in-world-history",
+       "locator": "Empires in world history chapters on Australia's no-treaty history significant terra nullius"
+      }
+     ]
+    },
+    {
+     "id": "t10-card-7",
+     "unitId": "t10",
+     "front": "How did Indigenous leaders use treaties?",
+     "back": "As diplomacy, alliance and legal shield, invoked by descendants today.",
+     "claimIds": [
+      "C07"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "belmessous-native-claims",
+       "locator": "Native claims volume (1500–1920) chapters on Indigenous leaders use treaties diplomacy alliance"
+      }
+     ]
+    },
+    {
+     "id": "t10-card-8",
+     "unitId": "t10",
+     "front": "What is plural colonial law?",
+     "back": "Contested legal orders where Indigenous litigants used imperial courts and categories.",
+     "claimIds": [
+      "C08"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "benton-law-and-colonial-cultures",
+       "locator": "Colonial law study (1400–1900) chapters on plural colonial law contested legal orders"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "id": "t10-quiz-1",
+     "unitId": "t10",
+     "question": "Māori text of Waitangi guaranteed:",
+     "options": [
+      "Tino rangatiratanga over lands and treasures",
+      "Cession of all sovereignty and authority",
+      "Abolition of chiefly authority and mana",
+      "Individual land sale without any restriction"
+     ],
+     "correct": 0,
+     "explanation": "Full authority was guaranteed while governorship was granted.",
+     "claimIds": [
+      "C01",
+      "C04"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "belmessous-native-claims",
+       "locator": "Native claims volume (1500–1920) chapters on ori text Waitangi guaranteed full authority"
+      }
+     ]
+    },
+    {
+     "id": "t10-quiz-2",
+     "unitId": "t10",
+     "question": "Royal Proclamation of 1763 required:",
+     "options": [
+      "Crown purchase of Indigenous land",
+      "Free settler seizure of Indigenous land",
+      "Abolition of treaties",
+      "Removal of Cherokee nation"
+     ],
+     "correct": 0,
+     "explanation": "Indigenous title was recognised in principle.",
+     "claimIds": [
+      "C02",
+      "C05"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "benton-law-and-colonial-cultures",
+       "locator": "Colonial law study (1400–1900) chapters on Royal Proclamation required indigenous title recognised"
+      }
+     ]
+    },
+    {
+     "id": "t10-quiz-3",
+     "unitId": "t10",
+     "question": "Black Hills seizure violated which guarantee?",
+     "options": [
+      "Royal Proclamation purchase rule in Canada",
+      "Dawes Act allotment of reserves",
+      "Waitangi Tribunal settlement in Aotearoa",
+      "1868 Lakota treaty reserving the hills"
+     ],
+     "correct": 3,
+     "explanation": "Gold discovery preceded United States seizure.",
+     "claimIds": [
+      "C03",
+      "C06"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "burbank-cooper-empires-in-world-history",
+       "locator": "Empires in world history chapters on Black Hills seizure violated guarantee gold"
+      }
+     ]
+    },
+    {
+     "id": "t10-quiz-4",
+     "unitId": "t10",
+     "question": "Wampum belts functioned as:",
+     "options": [
+      "Trade goods exchanged without diplomatic meaning",
+      "Currency for trade with European merchants",
+      "Records of agreements and obligations",
+      "Maps of hunting grounds and portages"
+     ],
+     "correct": 2,
+     "explanation": "Diplomatic records carried Indigenous understandings.",
+     "claimIds": [
+      "C04",
+      "C07"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "belmessous-native-claims",
+       "locator": "Native claims volume (1500–1920) chapters on Wampum belts functioned diplomatic records carried"
+      }
+     ]
+    },
+    {
+     "id": "t10-quiz-5",
+     "unitId": "t10",
+     "question": "Waitangi Tribunal was established in:",
+     "options": [
+      "1840",
+      "1975",
+      "1887",
+      "2000"
+     ],
+     "correct": 1,
+     "explanation": "Tribunal investigates Treaty breaches for settlements.",
+     "claimIds": [
+      "C05",
+      "C08"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "belmessous-native-claims",
+       "locator": "Native claims volume (1500–1920) chapters on Waitangi Tribunal established investigates treaty breaches"
+      }
+     ]
+    },
+    {
+     "id": "t10-quiz-6",
+     "unitId": "t10",
+     "question": "Terra nullius in Australia meant:",
+     "options": [
+      "Denial of Indigenous sovereignty and title",
+      "Recognition of Aboriginal law and title",
+      "Treaties negotiated with Aboriginal nations",
+      "Shared jurisdiction agreed with Aboriginal nations"
+     ],
+     "correct": 0,
+     "explanation": "No-treaty colonisation rested on legal denial.",
+     "claimIds": [
+      "C06",
+      "C01"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "burbank-cooper-empires-in-world-history",
+       "locator": "Empires in world history chapters on Terra nullius Australia meant no-treaty colonisation"
+      }
+     ]
+    }
+   ],
+   "prompts": [
+    {
+     "id": "t10-prompt-1",
+     "title": "Sources under unequal power: two Waitangi texts",
+     "kind": "unequal-power",
+     "promptKind": "unequal-power",
+     "difficulty": "Core",
+     "clarifying": [
+      "What do kāwanatanga and tino rangatiratanga mean in context?",
+      "Who translated, under what time and political pressure?"
+     ],
+     "outline": [
+      "Establish translation provenance",
+      "Compare sovereignty and authority clauses",
+      "Add chiefs' debate and oral tradition",
+      "Trace confiscation and land court breach",
+      "Conclude on living obligations"
+     ],
+     "scenario": "Compare English and Māori Waitangi texts, council debate and later land loss. What was agreed, what was mistranslated, and what obligations follow?",
+     "claimIds": [
+      "C01",
+      "C03",
+      "C08"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "belmessous-native-claims",
+       "locator": "Native claims volume (1500–1920) chapters on Sources unequal power waitangi texts compare"
+      }
+     ],
+     "sources": [
+      {
+       "title": "Saliha Belmessous, ed., Native Claims: Indigenous Law Against Empire, 1500–1920, Oxford University Press, 2011",
+       "url": "https://search.worldcat.org/search?q=Saliha%20Belmessous%2C%20ed.%2C%20Native%20Claims%3A%20Indigenous%20Law%20Against%20Empire%2C%201500%E2%80%93",
+       "kind": "academic-book"
+      },
+      {
+       "title": "Lauren Benton, Law and Colonial Cultures: Legal Regimes in World History, 1400-1900 (Cambridge University Press, 2002)",
+       "url": "https://www.cambridge.org/core/books/law-and-colonial-cultures/5DE1BB3C38E1F258F57ACC6A437BACF2",
+       "kind": "academic-book"
+      },
+      {
+       "title": "Jane Burbank and Frederick Cooper, Empires in World History: Power and the Politics of Difference (Princeton University Press, 2010)",
+       "url": "https://press.princeton.edu/books/ebook/9781400834709/empires-in-world-history-0",
+       "kind": "academic-book"
+      }
+     ],
+     "unitId": "t10",
+     "answerSections": [
+      {
+       "id": "steelman",
+       "label": "Strongest alternative reading",
+       "placeholder": "State the strongest alternative interpretation of the evidence fairly, and concede what it gets right…"
+      },
+      {
+       "id": "answer",
+       "label": "Evidence-based answer",
+       "placeholder": "Give your answer from the evidence, naming provenance and dating…"
+      },
+      {
+       "id": "limits",
+       "label": "Honest limits",
+       "placeholder": "Name what the evidence does not establish, where scholars disagree, and what would change your mind…"
+      },
+      {
+       "id": "tone",
+       "label": "Precision and next step",
+       "placeholder": "Distinguish observation from inference, avoid overclaiming, and name a concrete next source or test…"
+      }
+     ]
+    },
+    {
+     "id": "t10-prompt-2",
+     "title": "Cross-region comparison: treaty and no treaty",
+     "kind": "cross-region",
+     "promptKind": "cross-region",
+     "difficulty": "Core",
+     "clarifying": [
+      "How did recognition in form affect later litigation?",
+      "What difference did tribunal or court access make?"
+     ],
+     "outline": [
+      "Set comparison criteria explicitly",
+      "Compare treaty texts and diplomacy",
+      "Compare breach and dispossession mechanisms",
+      "Compare present courts, tribunals and settlements",
+      "Conclude on living law and denial"
+     ],
+     "scenario": "Compare North American treaties, Waitangi and Australia's no-treaty colonisation on sovereignty recognition, land loss and present claims.",
+     "claimIds": [
+      "C03",
+      "C05",
+      "C08"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "burbank-cooper-empires-in-world-history",
+       "locator": "Empires in world history chapters on Cross-region comparison treaty compare north american"
+      }
+     ],
+     "sources": [
+      {
+       "title": "Saliha Belmessous, ed., Native Claims: Indigenous Law Against Empire, 1500–1920, Oxford University Press, 2011",
+       "url": "https://search.worldcat.org/search?q=Saliha%20Belmessous%2C%20ed.%2C%20Native%20Claims%3A%20Indigenous%20Law%20Against%20Empire%2C%201500%E2%80%93",
+       "kind": "academic-book"
+      },
+      {
+       "title": "Lauren Benton, Law and Colonial Cultures: Legal Regimes in World History, 1400-1900 (Cambridge University Press, 2002)",
+       "url": "https://www.cambridge.org/core/books/law-and-colonial-cultures/5DE1BB3C38E1F258F57ACC6A437BACF2",
+       "kind": "academic-book"
+      },
+      {
+       "title": "Jane Burbank and Frederick Cooper, Empires in World History: Power and the Politics of Difference (Princeton University Press, 2010)",
+       "url": "https://press.princeton.edu/books/ebook/9781400834709/empires-in-world-history-0",
+       "kind": "academic-book"
+      }
+     ],
+     "unitId": "t10",
+     "answerSections": [
+      {
+       "id": "steelman",
+       "label": "Strongest alternative reading",
+       "placeholder": "State the strongest alternative interpretation of the evidence fairly, and concede what it gets right…"
+      },
+      {
+       "id": "answer",
+       "label": "Evidence-based answer",
+       "placeholder": "Give your answer from the evidence, naming provenance and dating…"
+      },
+      {
+       "id": "limits",
+       "label": "Honest limits",
+       "placeholder": "Name what the evidence does not establish, where scholars disagree, and what would change your mind…"
+      },
+      {
+       "id": "tone",
+       "label": "Precision and next step",
+       "placeholder": "Distinguish observation from inference, avoid overclaiming, and name a concrete next source or test…"
+      }
+     ]
+    }
+   ],
+   "rubrics": [
+    {
+     "promptId": "t10-prompt-1",
+     "totalPoints": 100,
+     "modelAnswer": {
+      "answer": "The texts still diverge decisively. The English version ceded sovereignty to the Crown; the Māori text, translated by missionaries Henry and Edward Williams under time pressure, granted kāwanatanga, governorship, while guaranteeing tino rangatiratanga, full authority, over lands, villages and treasures, with pre-emption purchase rights. Chiefs debated mana and authority in council. Subsequent land sales, confiscation after wars and Native Land Court individualisation dispossessed Māori despite guarantees, which is why the Waitangi Tribunal since 1975 investigates breaches and settlements return land, money and apology unevenly. Obligation survived breach because iwi insisted treaties remained law.",
+      "limits": "Council minutes filter Indigenous oratory through settler clerks, translation concepts have no exact equivalents, and restricted knowledge and iwi protocols govern what historians may cite.",
+      "steelman": "Cession advocates note chiefs sought Crown protection, trade and control of settler lawlessness, and over five hundred Māori chiefs signed at Waitangi in February 1840. Some rangatira understood a real transfer of governing authority, not a merely ceremonial alliance.",
+      "tone": "Cite iwi scholarship as legal authority, state language competence and its limits, and distinguish historical argument from legal advice or settlement negotiation."
+     },
+     "sources": [
+      {
+       "title": "Saliha Belmessous, ed., Native Claims: Indigenous Law Against Empire, 1500–1920, Oxford University Press, 2011",
+       "url": "https://search.worldcat.org/search?q=Saliha%20Belmessous%2C%20ed.%2C%20Native%20Claims%3A%20Indigenous%20Law%20Against%20Empire%2C%201500%E2%80%93",
+       "kind": "academic-book"
+      },
+      {
+       "title": "Lauren Benton, Law and Colonial Cultures: Legal Regimes in World History, 1400-1900 (Cambridge University Press, 2002)",
+       "url": "https://www.cambridge.org/core/books/law-and-colonial-cultures/5DE1BB3C38E1F258F57ACC6A437BACF2",
+       "kind": "academic-book"
+      },
+      {
+       "title": "Jane Burbank and Frederick Cooper, Empires in World History: Power and the Politics of Difference (Princeton University Press, 2010)",
+       "url": "https://press.princeton.edu/books/ebook/9781400834709/empires-in-world-history-0",
+       "kind": "academic-book"
+      }
+     ],
+     "criteria": [
+      {
+       "id": "t10-prompt-1-steelman",
+       "section": "steelman",
+       "criterion": "States cession case fairly: chiefs sought Crown protection, trade and control of settler lawlessness",
+       "points": 15,
+       "guidance": "Full marks: the alternative is stated as its own proponents would state it, with its best evidence named. Half: an alternative is mentioned but weakened or unattributed. None: only your own reading appears, or the alternative is a caricature."
+      },
+      {
+       "id": "t10-prompt-1-concession",
+       "section": "steelman",
+       "criterion": "Concedes some rangatira understood a real transfer of governing authority",
+       "points": 10,
+       "guidance": "Full marks: you name specifically what the other reading gets right and let it narrow your answer. Half: a general concession (\"both sides have a point\") with no specific. None: no concession, or concession immediately withdrawn."
+      },
+      {
+       "id": "t10-prompt-1-answer",
+       "section": "answer",
+       "criterion": "Compares kāwanatanga and tino rangatiratanga clauses, council debate and later confiscation and land-court breach",
+       "points": 20,
+       "guidance": "Full marks: a direct answer to the set question, carried by named people, places, dates and mechanisms from this unit. Half: an answer is present but generic, or evidence is listed without being connected to the claim. None: process description (\"one must weigh evidence\") instead of an answer."
+      },
+      {
+       "id": "t10-prompt-1-sources",
+       "section": "answer",
+       "criterion": "States translation provenance, Williams translators, clerks filtering oratory, oral tradition authority",
+       "points": 10,
+       "guidance": "Full marks: each load-bearing claim is tied to a named source whose provenance (who made it, when, for whom) you state. Half: sources are named but provenance or the claim-to-source link is missing. None: unattributed assertion, or a source cited for something it cannot show."
+      },
+      {
+       "id": "t10-prompt-1-limits",
+       "section": "limits",
+       "criterion": "Names concepts without exact equivalents and restricted-knowledge protocols",
+       "points": 15,
+       "guidance": "Full marks: you name what the surviving evidence cannot establish here and where scholars actually disagree. Half: generic caution (\"evidence is incomplete\") with no specific gap. None: certainty throughout, or limits that contradict your own answer."
+      },
+      {
+       "id": "t10-prompt-1-no-overclaim",
+       "section": "limits",
+       "criterion": "Avoids simply-fraudulent or simply-consensual verdicts on Waitangi",
+       "points": 10,
+       "guidance": "Full marks: numbers carry ranges or methods, probability is not stated as fact, and silence is not treated as proof. Half: one overclaim that does not carry the argument. None: the conclusion depends on an exact figure, motive or intention the evidence cannot support."
+      },
+      {
+       "id": "t10-prompt-1-tone",
+       "section": "tone",
+       "criterion": "Cites iwi scholarship as legal authority, not informant testimony",
+       "points": 10,
+       "guidance": "Full marks: past people, including opponents and descendant communities, are described precisely and without caricature or euphemism. Half: loaded shorthand appears but is corrected elsewhere. None: moral verdicts substitute for evidence, or violence is euphemised."
+      },
+      {
+       "id": "t10-prompt-1-next-step",
+       "section": "tone",
+       "criterion": "Names tribunal, court or oral evidence that would change the obligations argument",
+       "points": 10,
+       "guidance": "Full marks: a concrete next source, comparison or test is named, with what result would change your answer. Half: a direction is named (\"more research\") without a test. None: no next step, or a step that could not change anything."
+      }
+     ]
+    },
+    {
+     "promptId": "t10-prompt-2",
+     "totalPoints": 100,
+     "modelAnswer": {
+      "answer": "Indigenous nations nonetheless used and invoke treaties as diplomacy, alliance and legal shield. Recognition in form, from the Royal Proclamation of 1763 requiring Crown purchase to Waitangi's guarantees, created obligations descendants enforce in courts and the Waitangi Tribunal. Australia shows the opposite case: colonisation without treaty rested on terra nullius, denial of Aboriginal sovereignty rather than absence of Aboriginal law, and later claims must argue without a treaty text. Earlier Indigenous legal orders, Haudenosaunee Great Law, Māori tikanga, Aboriginal law, conditioned every encounter.",
+      "limits": "North America, Aotearoa and Australia differ by settler state, nation and period; sovereignty concepts, Westphalian, relational, layered jurisdiction, must be named before comparison ranks outcomes.",
+      "steelman": "Fraud and extinguishment interpretations stress coercion, mistranslation and breach: North American treaties negotiated under military pressure, fraud, alcohol and debt, Cherokee removal in 1838 defying court recognition, Black Hills seized after gold discovery despite the 1868 guarantee, allotment fragmenting reserves from 1887.",
+      "tone": "Specify nation, text and period in every claim, cite tribal and iwi scholarship as authority, and respect restricted knowledge and community protocols."
+     },
+     "sources": [
+      {
+       "title": "Saliha Belmessous, ed., Native Claims: Indigenous Law Against Empire, 1500–1920, Oxford University Press, 2011",
+       "url": "https://search.worldcat.org/search?q=Saliha%20Belmessous%2C%20ed.%2C%20Native%20Claims%3A%20Indigenous%20Law%20Against%20Empire%2C%201500%E2%80%93",
+       "kind": "academic-book"
+      },
+      {
+       "title": "Lauren Benton, Law and Colonial Cultures: Legal Regimes in World History, 1400-1900 (Cambridge University Press, 2002)",
+       "url": "https://www.cambridge.org/core/books/law-and-colonial-cultures/5DE1BB3C38E1F258F57ACC6A437BACF2",
+       "kind": "academic-book"
+      },
+      {
+       "title": "Jane Burbank and Frederick Cooper, Empires in World History: Power and the Politics of Difference (Princeton University Press, 2010)",
+       "url": "https://press.princeton.edu/books/ebook/9781400834709/empires-in-world-history-0",
+       "kind": "academic-book"
+      }
+     ],
+     "criteria": [
+      {
+       "id": "t10-prompt-2-steelman",
+       "section": "steelman",
+       "criterion": "States fraud interpretation fairly: coercion, mistranslation, removal, seizure and allotment broke commitments",
+       "points": 15,
+       "guidance": "Full marks: the alternative is stated as its own proponents would state it, with its best evidence named. Half: an alternative is mentioned but weakened or unattributed. None: only your own reading appears, or the alternative is a caricature."
+      },
+      {
+       "id": "t10-prompt-2-concession",
+       "section": "steelman",
+       "criterion": "Concedes Australia shows denial without treaty was also dispossession",
+       "points": 10,
+       "guidance": "Full marks: you name specifically what the other reading gets right and let it narrow your answer. Half: a general concession (\"both sides have a point\") with no specific. None: no concession, or concession immediately withdrawn."
+      },
+      {
+       "id": "t10-prompt-2-answer",
+       "section": "answer",
+       "criterion": "Compares sovereignty recognition, land loss and present claims across North America, Waitangi and Australia",
+       "points": 20,
+       "guidance": "Full marks: a direct answer to the set question, carried by named people, places, dates and mechanisms from this unit. Half: an answer is present but generic, or evidence is listed without being connected to the claim. None: process description (\"one must weigh evidence\") instead of an answer."
+      },
+      {
+       "id": "t10-prompt-2-sources",
+       "section": "answer",
+       "criterion": "Specifies nation, text, period and sovereignty concept for each case",
+       "points": 10,
+       "guidance": "Full marks: each load-bearing claim is tied to a named source whose provenance (who made it, when, for whom) you state. Half: sources are named but provenance or the claim-to-source link is missing. None: unattributed assertion, or a source cited for something it cannot show."
+      },
+      {
+       "id": "t10-prompt-2-limits",
+       "section": "limits",
+       "criterion": "Names tribunal and court access differences shaping present claims",
+       "points": 15,
+       "guidance": "Full marks: you name what the surviving evidence cannot establish here and where scholars actually disagree. Half: generic caution (\"evidence is incomplete\") with no specific gap. None: certainty throughout, or limits that contradict your own answer."
+      },
+      {
+       "id": "t10-prompt-2-no-overclaim",
+       "section": "limits",
+       "criterion": "Avoids treating treaties as meaningless because breached, or rights as expired",
+       "points": 10,
+       "guidance": "Full marks: numbers carry ranges or methods, probability is not stated as fact, and silence is not treated as proof. Half: one overclaim that does not carry the argument. None: the conclusion depends on an exact figure, motive or intention the evidence cannot support."
+      },
+      {
+       "id": "t10-prompt-2-tone",
+       "section": "tone",
+       "criterion": "Cites tribal, iwi and Aboriginal scholarship as authorities on their law",
+       "points": 10,
+       "guidance": "Full marks: past people, including opponents and descendant communities, are described precisely and without caricature or euphemism. Half: loaded shorthand appears but is corrected elsewhere. None: moral verdicts substitute for evidence, or violence is euphemised."
+      },
+      {
+       "id": "t10-prompt-2-next-step",
+       "section": "tone",
+       "criterion": "Names a current claim or settlement that would test the living-law conclusion",
+       "points": 10,
+       "guidance": "Full marks: a concrete next source, comparison or test is named, with what result would change your answer. Half: a direction is named (\"more research\") without a test. None: no next step, or a step that could not change anything."
+      }
+     ]
+    }
+   ],
+   "coverage": [
+    {
+     "claimId": "C01",
+     "claim": "Treaty-making recognised Indigenous sovereignty in form while seeking land cession.",
+     "cardIds": [
+      "t10-card-1"
+     ],
+     "quizIds": [
+      "t10-quiz-1",
+      "t10-quiz-6"
+     ],
+     "promptIds": [
+      "t10-prompt-1"
+     ]
+    },
+    {
+     "claimId": "C02",
+     "claim": "Waitangi English and Māori texts differ on sovereignty, governorship and authority.",
+     "cardIds": [],
+     "quizIds": [
+      "t10-quiz-2"
+     ],
+     "promptIds": []
+    },
+    {
+     "claimId": "C03",
+     "claim": "North American treaties promised reserved land, annuities and protection.",
+     "cardIds": [
+      "t10-card-2",
+      "t10-card-3"
+     ],
+     "quizIds": [
+      "t10-quiz-3"
+     ],
+     "promptIds": [
+      "t10-prompt-1",
+      "t10-prompt-2"
+     ]
+    },
+    {
+     "claimId": "C04",
+     "claim": "Removal, allotment and resource seizure broke treaty commitments repeatedly.",
+     "cardIds": [
+      "t10-card-4"
+     ],
+     "quizIds": [
+      "t10-quiz-1",
+      "t10-quiz-4"
+     ],
+     "promptIds": []
+    },
+    {
+     "claimId": "C05",
+     "claim": "Indigenous leaders used treaties as diplomacy, alliance and legal shield.",
+     "cardIds": [
+      "t10-card-5"
+     ],
+     "quizIds": [
+      "t10-quiz-2",
+      "t10-quiz-5"
+     ],
+     "promptIds": [
+      "t10-prompt-2"
+     ]
+    },
+    {
+     "claimId": "C06",
+     "claim": "Descendant nations invoke treaties in courts and tribunals today.",
+     "cardIds": [
+      "t10-card-6"
+     ],
+     "quizIds": [
+      "t10-quiz-3",
+      "t10-quiz-6"
+     ],
+     "promptIds": []
+    },
+    {
+     "claimId": "C07",
+     "claim": "Translation, oratory and wampum or oral record carried Indigenous understandings.",
+     "cardIds": [
+      "t10-card-7"
+     ],
+     "quizIds": [
+      "t10-quiz-4"
+     ],
+     "promptIds": []
+    },
+    {
+     "claimId": "C08",
+     "claim": "Earlier Indigenous diplomacy and law conditioned treaty encounters.",
+     "cardIds": [
+      "t10-card-8"
+     ],
+     "quizIds": [
+      "t10-quiz-5"
+     ],
+     "promptIds": [
+      "t10-prompt-1",
+      "t10-prompt-2"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "title": "Saliha Belmessous, ed., Native Claims: Indigenous Law Against Empire, 1500–1920, Oxford University Press, 2011",
+     "url": "https://search.worldcat.org/search?q=Saliha%20Belmessous%2C%20ed.%2C%20Native%20Claims%3A%20Indigenous%20Law%20Against%20Empire%2C%201500%E2%80%93",
+     "kind": "academic-book",
+     "note": "Indigenous law, treaties and claims against empire.",
+     "sourceId": "belmessous-native-claims"
+    },
+    {
+     "title": "Lauren Benton, Law and Colonial Cultures: Legal Regimes in World History, 1400-1900 (Cambridge University Press, 2002)",
+     "url": "https://www.cambridge.org/core/books/law-and-colonial-cultures/5DE1BB3C38E1F258F57ACC6A437BACF2",
+     "kind": "academic-book",
+     "note": "Plural colonial law and Indigenous litigation.",
+     "sourceId": "benton-law-and-colonial-cultures"
+    },
+    {
+     "title": "Jane Burbank and Frederick Cooper, Empires in World History: Power and the Politics of Difference (Princeton University Press, 2010)",
+     "url": "https://press.princeton.edu/books/ebook/9781400834709/empires-in-world-history-0",
+     "kind": "academic-book",
+     "note": "Empires, difference and sovereignty.",
+     "sourceId": "burbank-cooper-empires-in-world-history"
+    }
+   ],
+   "map": {
+    "title": "Treaties and Indigenous sovereignty",
+    "dateLabel": "1763–2000",
+    "caveat": "Treaty territories and claims are schematic; Indigenous nations' authority and claims exceed settler maps.",
+    "places": [
+     {
+      "name": "Waitangi, Aotearoa",
+      "note": "1840 treaty signing and texts",
+      "certainty": "attested"
+     },
+     {
+      "name": "Cherokee Nation / removal route",
+      "note": "Treaty, court recognition, removal 1838",
+      "certainty": "attested"
+     },
+     {
+      "name": "Black Hills",
+      "note": "1868 Lakota guarantee and seizure",
+      "certainty": "attested"
+     },
+     {
+      "name": "Haudenosaunee country",
+      "note": "Wampum diplomacy and Great Law",
+      "certainty": "attested"
+     },
+     {
+      "name": "Australia",
+      "note": "No treaties, terra nullius denial",
+      "certainty": "attested"
+     }
+    ],
+    "routes": [],
+    "sourceRefs": [
+     {
+      "sourceId": "belmessous-native-claims",
+      "locator": "Native claims volume (1500–1920) chapters on Treaties Indigenous sovereignty"
+     }
+    ]
+   },
+   "timeline": [
+    {
+     "dateLabel": "1763",
+     "label": "Royal Proclamation",
+     "note": "Crown purchase of Indigenous land required"
+    },
+    {
+     "dateLabel": "1838",
+     "label": "Cherokee removal",
+     "note": "Treaty and court recognition defied"
+    },
+    {
+     "dateLabel": "1840",
+     "label": "Treaty of Waitangi",
+     "note": "Bilingual texts, contested sovereignty"
+    },
+    {
+     "dateLabel": "1868",
+     "label": "Lakota treaty",
+     "note": "Black Hills guaranteed, later seized"
+    },
+    {
+     "dateLabel": "1887",
+     "label": "Dawes Act",
+     "note": "Allotment fragments reserves"
+    },
+    {
+     "dateLabel": "1975",
+     "label": "Waitangi Tribunal established",
+     "note": "Breach investigation and settlements"
+    }
+   ]
+  },
+  {
+   "id": "t11",
+   "sectionId": "comparative-power",
+   "title": "Religious history — networks and conversion",
+   "question": "How did Islam spread across West Africa and Southeast Asia through merchants, rulers, scholarship and local institutions?",
+   "summary": "Trans-Saharan and Indian Ocean Islam compared: trade, courts, Sufi networks and localisation.",
+   "entry": {
+    "invitation": "Caravans crossing the Sahara, ships through the Strait of Malacca, and scholars carrying books: Islam travelled by network more than by conquest in West Africa and Southeast Asia.",
+    "whyItMatters": "Comparing these spreads matters because conversion was gradual, local and institutional, not a single event imposed by sword or missionaries.",
+    "shortAnswer": "Islam reached West Africa across the Sahara by the eighth century through merchant networks linking Ghana, Mali and Songhai to North Africa, adopted first by rulers and trading towns such as Timbuktu, then spread through scholarship, Sufi orders and local institutions over centuries. In Southeast Asia, Muslim merchants from Arabia, Persia, India and China brought Islam to Malay ports from the thirteenth century; Malacca's conversion around 1400 and later Aceh, Demak and Mataram courts anchored sultanates, while village Islamisation proceeded through teachers, marriage and Sufi practice. In both regions, local languages, law, kingship and custom shaped Islamic practice, and non-Muslim majorities or minorities persisted alongside. Rulers often converted generations before villages did, so a sultanate’s founding date never dates a whole population’s conversion. Conversion was therefore network, patronage and localisation over generations, preserved in manuscripts, mosques, gravestones and oral tradition that families and communities still hold and historians must read with permission and language competence.",
+    "canSay": [
+     "Trans-Saharan merchants brought Islam to West African trading towns from the 700s.",
+     "Malay port sultanates anchored Southeast Asian Islam from c. 1400.",
+     "Localisation through scholarship, Sufi orders and custom shaped both regions.",
+     "Conversion took generations.",
+     "Local practice was creative."
+    ],
+    "shouldNotClaim": [
+     "That Islam spread mainly by military conquest in these regions.",
+     "That conversion was instant or total after a ruler converted.",
+     "That local practice is impure deviation from a single norm."
+    ],
+    "sixtySeconds": "Merchants carried Islam across the Sahara to Timbuktu and by sea to Malacca. Rulers patronised scholars, Sufi teachers spread practice, and local languages and custom shaped Muslim life over centuries, alongside non-Muslim neighbours. That gradual, networked history, traced through manuscripts, gravestones, architecture, language and oral tradition, replaces conquest stereotypes with institutions, families and scholars who made Islam African and Southeast Asian in distinct, durable forms over many generations.",
+    "whereThisLands": "Network, patronage and localisation, not conquest alone, spread Islam."
+   },
+   "hours": 5,
+   "accelerated": true,
+   "period": {
+    "primary": "P4",
+    "secondary": "P5",
+    "dateRange": "700–1700"
+   },
+   "prerequisites": [
+    "b08",
+    "i09"
+   ],
+   "prerequisiteWaivers": [
+    "i09"
+   ],
+   "sections": [
+    {
+     "id": "narrative",
+     "title": "Narrative",
+     "bullets": [
+      {
+       "text": "West African Islam followed gold and salt routes: merchants and clerics settled in Ghana's and later Mali's trading towns, Mansa Musa's 1324 pilgrimage displayed Mali's Muslim kingship, and Timbuktu's Sankore and other madrasas, schools of Islamic learning, produced scholars such as Ahmad Baba. Songhai Askia Muhammad patronised law and learning. Rural conversion proceeded unevenly, with traditional religion persisting and later reform movements contesting practice.",
+       "claimIds": [
+        "C01",
+        "C02"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "lapidus-history-islamic-societies",
+         "locator": "Islamic societies survey: west African Islam and Timbuktu"
+        }
+       ]
+      },
+      {
+       "text": "Southeast Asian Islam arrived by sea: gravestones in Sumatra and Java, Chinese and Indian Muslim merchants, and port conversion preceded sultanates. Malacca under Parameswara and successors became a Muslim trading empire around 1400, spreading Islam through Malay networks; Aceh, Demak, Banten and Mataram later anchored regional Islam, while Bali remained Hindu and interior peoples followed other traditions.",
+       "claimIds": [
+        "C03",
+        "C04"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "lapidus-history-islamic-societies",
+         "locator": "Islamic societies survey: southeast Asian port Islam and sultanates"
+        }
+       ]
+      },
+      {
+       "text": "In both regions, rulers' conversion preceded mass Islamisation by generations. Courts adopted Islamic law, coinage, titles and diplomacy for trade and legitimacy, while villages encountered Islam through teachers, Sufi orders, marriage and markets. Chronology therefore differs by town, court and countryside; a sultanate's founding date is not a population's conversion date. Arrival, adoption and mass practice must be distinguished chronologically.",
+       "claimIds": [
+        "C08",
+        "C05"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "lapidus-history-islamic-societies",
+         "locator": "Islamic societies survey: court conversion and gradual Islamisation"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "society",
+     "title": "Society, economy and culture",
+     "bullets": [
+      {
+       "text": "Sufi orders, Qadiriyya and Tijaniyya in West Africa, various tariqa, Sufi paths, in Southeast Asia, organised devotion, education, charity and trade networks, adapting to local languages and social structures. Women transmitted learning, endowed schools and mosques, and sustained household practice, though male scholars dominate written records. Local institutions, waqf, charitable endowments, madrasas, pesantren, Islamic boarding schools, in Java, reproduced Islam across generations.",
+       "claimIds": [
+        "C05",
+        "C06"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "lapidus-history-islamic-societies",
+         "locator": "Islamic societies survey: sufi orders, women and institutions"
+        }
+       ]
+      },
+      {
+       "text": "Localisation was creation, not dilution: Ajami, writing African languages in Arabic script,, Malay Islamic literature, Javanese wayang and mosque architecture, West African scholarly lineages. Customary law, adat, and Islamic sharia, religious law, negotiated marriage, inheritance and land. Judging practice against an imagined Arabian norm repeats reformers' polemics rather than describing lived religion. Reform polemic is not neutral description of practice.",
+       "claimIds": [
+        "C06",
+        "C07"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "lapidus-history-islamic-societies",
+         "locator": "Islamic societies survey: localisation, Ajami and adat"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "evidence",
+     "title": "Evidence dossier",
+     "bullets": [
+      {
+       "text": "Evidence includes Arabic chronicles such as Tarikh al-Sudan, Timbuktu manuscripts, gravestones, mosque architecture, coins, trade goods and oral traditions. Court chronicles celebrate Muslim kingship and minimise non-Muslim majorities; manuscripts survive through family libraries now digitised. Southeast Asian gravestones date elite conversion, not village belief. Provenance and social location decide what each source proves. Family libraries, climate and digitisation shaped manuscript survival.",
+       "claimIds": [
+        "C02",
+        "C03"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "lapidus-history-islamic-societies",
+         "locator": "Islamic societies survey: manuscripts, gravestones and chronicles"
+        }
+       ]
+      },
+      {
+       "text": "Conversion is hard to measure: names, burial practice, mosque building and law adoption signal affiliation at different depths. Archaeology of diet, pig bone absence, burial orientation and settlement complements texts. Historians should distinguish ruler conversion, town Islamisation, household practice and exclusive identification, rather than counting Muslims from sultanate dates. Household practice often lagged court adoption by generations.",
+       "claimIds": [
+        "C08",
+        "C06"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "lapidus-history-islamic-societies",
+         "locator": "Islamic societies survey: measuring conversion"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "interpretations",
+     "title": "Competing interpretations",
+     "bullets": [
+      {
+       "text": "Trade-versus-conquest interpretations stress merchants and teachers in these regions against sword-spread stereotypes. Political patronage, warfare between sultanates, and later jihad movements, Sokoto in the nineteenth century, also mattered. Sequence decides: network arrival, court adoption, institutional spread and reform contestation are distinct phases with different mechanisms. Phase sequence decides which mechanism explains spread.",
+       "claimIds": [
+        "C01",
+        "C04"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "lapidus-history-islamic-societies",
+         "locator": "Islamic societies survey: trade, patronage and conquest phases"
+        }
+       ]
+      },
+      {
+       "text": "Syncretism language is debated: it can imply impure mixture against pure Islam, or describe localisation every religion undergoes. Scholars increasingly use localisation, vernacularisation and translation to avoid hierarchy. Reform movements themselves, in West Africa and Southeast Asia, argued over practice from within Islam, evidence of internal diversity, not external corruption. Internal debate proves diversity within Islamic traditions.",
+       "claimIds": [
+        "C06",
+        "C05"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "lapidus-history-islamic-societies",
+         "locator": "Islamic societies survey: syncretism and localisation debate"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "limits",
+     "title": "Honest limits",
+     "bullets": [
+      {
+       "text": "This early-period comparative unit rebalances modern skew by centring pre-1700 networks. West Africa and Southeast Asia each contain many peoples and chronologies; Timbuktu and Malacca must not stand for continents. Local sequence, language and institution limit generalisation in every comparison. Language, institution and locality must be specified.",
+       "claimIds": [
+        "C01",
+        "C03"
+       ],
+       "synthesis": {
+        "justification": "Synthesis: this scope disclosure, early-period emphasis rebalancing modern skew and the limits of Timbuktu and Malacca as regional stand-ins, concerns the curriculum's case selection, not a finding of the Islamic histories cited elsewhere."
+       }
+      },
+      {
+       "text": "Living Muslim communities hold manuscripts, shrines and traditions as heritage and faith, not only historical evidence. Research requires permission, language competence and citation of African and Southeast Asian scholarship. Describing practice respectfully, without adjudicating theological correctness, is both ethical and methodological requirement for any serious historical research today, in every region.",
+       "claimIds": [
+        "C06",
+        "C02"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "lapidus-history-islamic-societies",
+         "locator": "Islamic societies survey: heritage, language and respect"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "cards": [
+    {
+     "id": "t11-card-1",
+     "unitId": "t11",
+     "front": "How did Islam reach West Africa?",
+     "back": "Trans-Saharan merchant and clerical networks to Ghana, Mali and Songhai trading towns.",
+     "claimIds": [
+      "C01"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "robinson-new-cambridge-history-of-islam-vol-1",
+       "locator": "Islam volume 1 (6th–11th centuries) chapters on Islam reach West africa trans-saharan merchant"
+      }
+     ]
+    },
+    {
+     "id": "t11-card-2",
+     "unitId": "t11",
+     "front": "What was Timbuktu's role?",
+     "back": "Madrasas, manuscript scholarship and trade under Mali and Songhai patronage.",
+     "claimIds": [
+      "C02"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "lapidus-history-islamic-societies",
+       "locator": "Islamic societies survey chapters on Timbuktu's role Madrasas manuscript scholarship trade"
+      }
+     ]
+    },
+    {
+     "id": "t11-card-3",
+     "unitId": "t11",
+     "front": "How did Islam reach Southeast Asia?",
+     "back": "Muslim merchants by sea to Malay ports, then Malacca and other sultanates.",
+     "claimIds": [
+      "C03"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "robinson-new-cambridge-history-of-islam-vol-1",
+       "locator": "Islam volume 1 (6th–11th centuries) chapters on Islam reach Southeast asia muslim merchants"
+      }
+     ]
+    },
+    {
+     "id": "t11-card-4",
+     "unitId": "t11",
+     "front": "Why does ruler conversion not equal mass conversion?",
+     "back": "Courts adopted Islam generations before villages; spread proceeded through teachers and institutions.",
+     "claimIds": [
+      "C04"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "robinson-new-cambridge-history-of-islam-vol-1",
+       "locator": "Islam volume 1 (6th–11th centuries) chapters on ruler conversion equal mass courts adopted"
+      }
+     ]
+    },
+    {
+     "id": "t11-card-5",
+     "unitId": "t11",
+     "front": "What did Sufi orders do?",
+     "back": "Organised devotion, education, charity and trade, adapting to local languages.",
+     "claimIds": [
+      "C05"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "lapidus-history-islamic-societies",
+       "locator": "Islamic societies survey chapters on Sufi orders Organised devotion education charity"
+      }
+     ]
+    },
+    {
+     "id": "t11-card-6",
+     "unitId": "t11",
+     "front": "What is Ajami?",
+     "back": "African languages written in Arabic script, localising Islamic learning.",
+     "claimIds": [
+      "C06"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "robinson-new-cambridge-history-of-islam-vol-1",
+       "locator": "Islam volume 1 (6th–11th centuries) chapters on Ajami African languages written arabic script"
+      }
+     ]
+    },
+    {
+     "id": "t11-card-7",
+     "unitId": "t11",
+     "front": "How did adat and sharia interact?",
+     "back": "Customary and Islamic law negotiated marriage, inheritance and land.",
+     "claimIds": [
+      "C07"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "robinson-new-cambridge-history-of-islam-vol-1",
+       "locator": "Islam volume 1 (6th–11th centuries) chapters on adat sharia interact customary islamic law"
+      }
+     ]
+    },
+    {
+     "id": "t11-card-8",
+     "unitId": "t11",
+     "front": "Why avoid syncretism as impurity?",
+     "back": "Localisation describes translation every religion undergoes, without hierarchy.",
+     "claimIds": [
+      "C08"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "lapidus-history-islamic-societies",
+       "locator": "Islamic societies survey chapters on avoid syncretism impurity localisation describes translation"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "id": "t11-quiz-1",
+     "unitId": "t11",
+     "question": "Islam reached West African trading towns mainly through:",
+     "options": [
+      "Trans-Saharan merchant networks",
+      "Portuguese traders from the Atlantic coast",
+      "Invasion across the Sahara from Morocco",
+      "Atlantic trade with European coastal forts"
+     ],
+     "correct": 0,
+     "explanation": "Gold and salt routes carried merchants and clerics.",
+     "claimIds": [
+      "C01",
+      "C04"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "robinson-new-cambridge-history-of-islam-vol-1",
+       "locator": "Islam volume 1 (6th–11th centuries) chapters on Islam reached West african trading towns"
+      }
+     ]
+    },
+    {
+     "id": "t11-quiz-2",
+     "unitId": "t11",
+     "question": "Malacca became a Muslim trading centre around:",
+     "options": [
+      "100 BCE",
+      "1400 CE",
+      "1800 CE",
+      "700 CE"
+     ],
+     "correct": 1,
+     "explanation": "Port conversion anchored Malay sultanate networks.",
+     "claimIds": [
+      "C02",
+      "C05"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "lapidus-history-islamic-societies",
+       "locator": "Islamic societies survey chapters on Malacca became Muslim trading centre around"
+      }
+     ]
+    },
+    {
+     "id": "t11-quiz-3",
+     "unitId": "t11",
+     "question": "Timbuktu manuscripts evidence:",
+     "options": [
+      "Scholarly production and family libraries",
+      "Absence of Islamic learning in West Africa",
+      "Printing presses imported from North Africa",
+      "Oral tradition without written scholarship"
+     ],
+     "correct": 0,
+     "explanation": "Madrasas and scholars such as Ahmad Baba wrote extensively.",
+     "claimIds": [
+      "C03",
+      "C06"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "lapidus-history-islamic-societies",
+       "locator": "Islamic societies survey chapters on Timbuktu manuscripts evidence madrasas scholars ahmad"
+      }
+     ]
+    },
+    {
+     "id": "t11-quiz-4",
+     "unitId": "t11",
+     "question": "Sufi orders spread Islam by:",
+     "options": [
+      "Devotion, education, charity and trade networks",
+      "Military conquest without teachers, schools or lodges",
+      "Closing madrasas, lodges and local schools",
+      "Abolishing local languages, law and custom"
+     ],
+     "correct": 0,
+     "explanation": "Tariqa institutions reproduced practice across generations.",
+     "claimIds": [
+      "C04",
+      "C07"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "lapidus-history-islamic-societies",
+       "locator": "Islamic societies survey chapters on Sufi orders spread islam tariqa institutions"
+      }
+     ]
+    },
+    {
+     "id": "t11-quiz-5",
+     "unitId": "t11",
+     "question": "Gravestones in Sumatra and Java date:",
+     "options": [
+      "Hindu temple building in coastal Sumatra",
+      "Mass conversion across whole populations",
+      "European arrival, trade and colonisation",
+      "Elite conversion, not whole populations"
+     ],
+     "correct": 3,
+     "explanation": "Elite markers must not be read as demographic totals.",
+     "claimIds": [
+      "C05",
+      "C08"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "lapidus-history-islamic-societies",
+       "locator": "Islamic societies survey chapters on Gravestones Sumatra Java date elite markers"
+      }
+     ]
+    },
+    {
+     "id": "t11-quiz-6",
+     "unitId": "t11",
+     "question": "Localisation of Islam included:",
+     "options": [
+      "Arabic-only education without vernacular teaching",
+      "Disappearance of all non-Muslim communities",
+      "Rejection of local custom, law and language",
+      "Ajami script, Malay literature, pesantren schools"
+     ],
+     "correct": 3,
+     "explanation": "Vernacular institutions created local Islamic cultures.",
+     "claimIds": [
+      "C06",
+      "C01"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "lapidus-history-islamic-societies",
+       "locator": "Islamic societies survey chapters on Localisation Islam included vernacular institutions created"
+      }
+     ]
+    }
+   ],
+   "prompts": [
+    {
+     "id": "t11-prompt-1",
+     "title": "Cross-region comparison: Sahara and sea",
+     "kind": "cross-region",
+     "promptKind": "cross-region",
+     "difficulty": "Core",
+     "clarifying": [
+      "How did desert and maritime trade shape networks?",
+      "When did court conversion become village practice?"
+     ],
+     "outline": [
+      "Set comparison criteria and phases",
+      "Trace West African trade, courts and Timbuktu",
+      "Trace Southeast Asian ports and sultanates",
+      "Compare Sufi, school and family institutions",
+      "Conclude on localisation without purity hierarchy"
+     ],
+     "scenario": "Compare Islam's spread in West Africa and Southeast Asia on merchants, rulers, scholarship, Sufi networks and localisation. What mechanisms were shared, what differed?",
+     "claimIds": [
+      "C01",
+      "C03",
+      "C08"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "lapidus-history-islamic-societies",
+       "locator": "Islamic societies survey chapters on Cross-region comparison Sahara sea compare islam's"
+      }
+     ],
+     "sources": [
+      {
+       "title": "Chase F. Robinson, ed., The New Cambridge History of Islam, Vol. 1: The Formation of the Islamic World, Sixth to Eleventh Centuries (Cambridge University Press, 2010)",
+       "url": "https://doi.org/10.1017/CHOL9780521838238",
+       "kind": "academic-book"
+      },
+      {
+       "title": "Ira M. Lapidus, A History of Islamic Societies, 3rd ed., Cambridge University Press, 2014",
+       "url": "https://search.worldcat.org/search?q=Ira%20M.%20Lapidus%2C%20A%20History%20of%20Islamic%20Societies%2C%203rd%20ed.%2C%20Cambridge%20University%20Press",
+       "kind": "textbook"
+      },
+      {
+       "title": "Chase F. Robinson, ed., The New Cambridge History of Islam, Vol. 1: The Formation of the Islamic World, Sixth to Eleventh Centuries (Cambridge University Press, 2010)",
+       "url": "https://doi.org/10.1017/CHOL9780521838238",
+       "kind": "academic-book"
+      }
+     ],
+     "unitId": "t11",
+     "answerSections": [
+      {
+       "id": "steelman",
+       "label": "Strongest alternative reading",
+       "placeholder": "State the strongest alternative interpretation of the evidence fairly, and concede what it gets right…"
+      },
+      {
+       "id": "answer",
+       "label": "Evidence-based answer",
+       "placeholder": "Give your answer from the evidence, naming provenance and dating…"
+      },
+      {
+       "id": "limits",
+       "label": "Honest limits",
+       "placeholder": "Name what the evidence does not establish, where scholars disagree, and what would change your mind…"
+      },
+      {
+       "id": "tone",
+       "label": "Precision and next step",
+       "placeholder": "Distinguish observation from inference, avoid overclaiming, and name a concrete next source or test…"
+      }
+     ]
+    },
+    {
+     "id": "t11-prompt-2",
+     "title": "Sources under unequal power: manuscripts and gravestones",
+     "kind": "unequal-power",
+     "promptKind": "unequal-power",
+     "difficulty": "Core",
+     "clarifying": [
+      "Whose libraries preserved manuscripts, and why?",
+      "What population does a gravestone represent?"
+     ],
+     "outline": [
+      "Establish provenance and social location",
+      "Extract claims on learning, law and affiliation",
+      "Add archaeology of diet and burial",
+      "Add oral tradition and local scholarship",
+      "State conversion levels separately"
+     ],
+     "scenario": "How should historians use Timbuktu manuscripts, court chronicles and Southeast Asian gravestones to measure conversion without overstating elite evidence?",
+     "claimIds": [
+      "C03",
+      "C05",
+      "C08"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "lapidus-history-islamic-societies",
+       "locator": "Islamic societies survey chapters on Sources unequal power manuscripts gravestones should"
+      }
+     ],
+     "sources": [
+      {
+       "title": "Chase F. Robinson, ed., The New Cambridge History of Islam, Vol. 1: The Formation of the Islamic World, Sixth to Eleventh Centuries (Cambridge University Press, 2010)",
+       "url": "https://doi.org/10.1017/CHOL9780521838238",
+       "kind": "academic-book"
+      },
+      {
+       "title": "Ira M. Lapidus, A History of Islamic Societies, 3rd ed., Cambridge University Press, 2014",
+       "url": "https://search.worldcat.org/search?q=Ira%20M.%20Lapidus%2C%20A%20History%20of%20Islamic%20Societies%2C%203rd%20ed.%2C%20Cambridge%20University%20Press",
+       "kind": "textbook"
+      },
+      {
+       "title": "Chase F. Robinson, ed., The New Cambridge History of Islam, Vol. 1: The Formation of the Islamic World, Sixth to Eleventh Centuries (Cambridge University Press, 2010)",
+       "url": "https://doi.org/10.1017/CHOL9780521838238",
+       "kind": "academic-book"
+      }
+     ],
+     "unitId": "t11",
+     "answerSections": [
+      {
+       "id": "steelman",
+       "label": "Strongest alternative reading",
+       "placeholder": "State the strongest alternative interpretation of the evidence fairly, and concede what it gets right…"
+      },
+      {
+       "id": "answer",
+       "label": "Evidence-based answer",
+       "placeholder": "Give your answer from the evidence, naming provenance and dating…"
+      },
+      {
+       "id": "limits",
+       "label": "Honest limits",
+       "placeholder": "Name what the evidence does not establish, where scholars disagree, and what would change your mind…"
+      },
+      {
+       "id": "tone",
+       "label": "Precision and next step",
+       "placeholder": "Distinguish observation from inference, avoid overclaiming, and name a concrete next source or test…"
+      }
+     ]
+    }
+   ],
+   "rubrics": [
+    {
+     "promptId": "t11-prompt-1",
+     "totalPoints": 100,
+     "modelAnswer": {
+      "answer": "Patronage and institutions turned arrival into durable practice at different speeds. Mansa Musa's 1324 pilgrimage and Timbuktu's madrasas displayed Muslim kingship while rural conversion lagged; Malacca around 1400, then Aceh, Demak and Mataram, anchored sultanates while Bali remained Hindu. Shared mechanisms were merchant networks, court adoption for trade and legitimacy, Sufi orders, teachers, marriage and schools. Difference lay in desert caravan against maritime port networks, and in localisation: Ajami script and scholarly lineages in West Africa, Malay literature, adat negotiation and pesantren in Southeast Asia. Later jihad and reform, Sokoto in the nineteenth century, contested practice from within.",
+      "limits": "Court chronicles minimise non-Muslim majorities, gravestones date elite conversion, and chronology differs by town, court and countryside, so phases must be distinguished before mechanisms compared.",
+      "steelman": "Trade interpretations reject sword-spread stereotypes for these regions with reason: merchants and clerics carried Islam across the Sahara to Ghana, Mali and Songhai towns from the eighth century, and Muslim merchants from Arabia, Persia, India and China brought it to Malay ports from the thirteenth.",
+      "tone": "Use localisation, not impurity language, cite African and Southeast Asian scholarship, and respect living communities holding manuscripts and shrines as heritage and faith."
+     },
+     "sources": [
+      {
+       "title": "Chase F. Robinson, ed., The New Cambridge History of Islam, Vol. 1: The Formation of the Islamic World, Sixth to Eleventh Centuries (Cambridge University Press, 2010)",
+       "url": "https://doi.org/10.1017/CHOL9780521838238",
+       "kind": "academic-book"
+      },
+      {
+       "title": "Ira M. Lapidus, A History of Islamic Societies, 3rd ed., Cambridge University Press, 2014",
+       "url": "https://search.worldcat.org/search?q=Ira%20M.%20Lapidus%2C%20A%20History%20of%20Islamic%20Societies%2C%203rd%20ed.%2C%20Cambridge%20University%20Press",
+       "kind": "textbook"
+      },
+      {
+       "title": "Chase F. Robinson, ed., The New Cambridge History of Islam, Vol. 1: The Formation of the Islamic World, Sixth to Eleventh Centuries (Cambridge University Press, 2010)",
+       "url": "https://doi.org/10.1017/CHOL9780521838238",
+       "kind": "academic-book"
+      }
+     ],
+     "criteria": [
+      {
+       "id": "t11-prompt-1-steelman",
+       "section": "steelman",
+       "criterion": "States trade interpretation fairly: merchants and clerics, not conquest, carried Islam in both regions",
+       "points": 15,
+       "guidance": "Full marks: the alternative is stated as its own proponents would state it, with its best evidence named. Half: an alternative is mentioned but weakened or unattributed. None: only your own reading appears, or the alternative is a caricature."
+      },
+      {
+       "id": "t11-prompt-1-concession",
+       "section": "steelman",
+       "criterion": "Concedes court chronicles minimise non-Muslim majorities and rural lag",
+       "points": 10,
+       "guidance": "Full marks: you name specifically what the other reading gets right and let it narrow your answer. Half: a general concession (\"both sides have a point\") with no specific. None: no concession, or concession immediately withdrawn."
+      },
+      {
+       "id": "t11-prompt-1-answer",
+       "section": "answer",
+       "criterion": "Compares merchants, rulers, scholarship, Sufi networks and localisation across Sahara and maritime routes",
+       "points": 20,
+       "guidance": "Full marks: a direct answer to the set question, carried by named people, places, dates and mechanisms from this unit. Half: an answer is present but generic, or evidence is listed without being connected to the claim. None: process description (\"one must weigh evidence\") instead of an answer."
+      },
+      {
+       "id": "t11-prompt-1-sources",
+       "section": "answer",
+       "criterion": "Distinguishes chronicle, manuscript, gravestone and oral evidence by social location",
+       "points": 10,
+       "guidance": "Full marks: each load-bearing claim is tied to a named source whose provenance (who made it, when, for whom) you state. Half: sources are named but provenance or the claim-to-source link is missing. None: unattributed assertion, or a source cited for something it cannot show."
+      },
+      {
+       "id": "t11-prompt-1-limits",
+       "section": "limits",
+       "criterion": "Names phase differences: arrival, court adoption, village practice, reform contestation",
+       "points": 15,
+       "guidance": "Full marks: you name what the surviving evidence cannot establish here and where scholars actually disagree. Half: generic caution (\"evidence is incomplete\") with no specific gap. None: certainty throughout, or limits that contradict your own answer."
+      },
+      {
+       "id": "t11-prompt-1-no-overclaim",
+       "section": "limits",
+       "criterion": "Avoids dating mass conversion from ruler conversion or sultanate founding",
+       "points": 10,
+       "guidance": "Full marks: numbers carry ranges or methods, probability is not stated as fact, and silence is not treated as proof. Half: one overclaim that does not carry the argument. None: the conclusion depends on an exact figure, motive or intention the evidence cannot support."
+      },
+      {
+       "id": "t11-prompt-1-tone",
+       "section": "tone",
+       "criterion": "Uses localisation language and cites African and Southeast Asian scholarship",
+       "points": 10,
+       "guidance": "Full marks: past people, including opponents and descendant communities, are described precisely and without caricature or euphemism. Half: loaded shorthand appears but is corrected elsewhere. None: moral verdicts substitute for evidence, or violence is euphemised."
+      },
+      {
+       "id": "t11-prompt-1-next-step",
+       "section": "tone",
+       "criterion": "Names village-level evidence that would date household practice in either region",
+       "points": 10,
+       "guidance": "Full marks: a concrete next source, comparison or test is named, with what result would change your answer. Half: a direction is named (\"more research\") without a test. None: no next step, or a step that could not change anything."
+      }
+     ]
+    },
+    {
+     "promptId": "t11-prompt-2",
+     "totalPoints": 100,
+     "modelAnswer": {
+      "answer": "Elite texts cannot count village belief. Court chronicles celebrate Muslim kingship and minimise non-Muslim majorities; gravestones in Sumatra and Java date elite conversion, not populations; manuscripts survive through family libraries, climate and digitisation. Measuring conversion needs levels stated separately, ruler conversion, town Islamisation, household practice, exclusive identification, tested with archaeology of diet, pig-bone absence, burial orientation and settlement, plus oral tradition. Names, mosque building and law adoption signal affiliation at different depths.",
+      "limits": "Survival is socially located: who preserved, copied and now digitises manuscripts decides the archive, and permission and language competence govern access to living heritage.",
+      "steelman": "Manuscript scholars stress African and Malay intellectual production against older denial: Timbuktu family libraries, Tarikh al-Sudan, scholars such as Ahmad Baba, and Southeast Asian gravestones prove learned, literate Islamic cultures, not passive reception.",
+      "tone": "Cite custodians and local scholarship, state provenance and social location for every source, and describe practice without adjudicating theological correctness."
+     },
+     "sources": [
+      {
+       "title": "Chase F. Robinson, ed., The New Cambridge History of Islam, Vol. 1: The Formation of the Islamic World, Sixth to Eleventh Centuries (Cambridge University Press, 2010)",
+       "url": "https://doi.org/10.1017/CHOL9780521838238",
+       "kind": "academic-book"
+      },
+      {
+       "title": "Ira M. Lapidus, A History of Islamic Societies, 3rd ed., Cambridge University Press, 2014",
+       "url": "https://search.worldcat.org/search?q=Ira%20M.%20Lapidus%2C%20A%20History%20of%20Islamic%20Societies%2C%203rd%20ed.%2C%20Cambridge%20University%20Press",
+       "kind": "textbook"
+      },
+      {
+       "title": "Chase F. Robinson, ed., The New Cambridge History of Islam, Vol. 1: The Formation of the Islamic World, Sixth to Eleventh Centuries (Cambridge University Press, 2010)",
+       "url": "https://doi.org/10.1017/CHOL9780521838238",
+       "kind": "academic-book"
+      }
+     ],
+     "criteria": [
+      {
+       "id": "t11-prompt-2-steelman",
+       "section": "steelman",
+       "criterion": "States manuscript case fairly: Timbuktu and Malay production prove literate Islamic cultures",
+       "points": 15,
+       "guidance": "Full marks: the alternative is stated as its own proponents would state it, with its best evidence named. Half: an alternative is mentioned but weakened or unattributed. None: only your own reading appears, or the alternative is a caricature."
+      },
+      {
+       "id": "t11-prompt-2-concession",
+       "section": "steelman",
+       "criterion": "Concedes family libraries, climate and digitisation shape manuscript survival",
+       "points": 10,
+       "guidance": "Full marks: you name specifically what the other reading gets right and let it narrow your answer. Half: a general concession (\"both sides have a point\") with no specific. None: no concession, or concession immediately withdrawn."
+      },
+      {
+       "id": "t11-prompt-2-answer",
+       "section": "answer",
+       "criterion": "States conversion levels separately and tests elite evidence against archaeology and oral tradition",
+       "points": 20,
+       "guidance": "Full marks: a direct answer to the set question, carried by named people, places, dates and mechanisms from this unit. Half: an answer is present but generic, or evidence is listed without being connected to the claim. None: process description (\"one must weigh evidence\") instead of an answer."
+      },
+      {
+       "id": "t11-prompt-2-sources",
+       "section": "answer",
+       "criterion": "Gives provenance, custodian and social location for manuscripts, chronicles and gravestones",
+       "points": 10,
+       "guidance": "Full marks: each load-bearing claim is tied to a named source whose provenance (who made it, when, for whom) you state. Half: sources are named but provenance or the claim-to-source link is missing. None: unattributed assertion, or a source cited for something it cannot show."
+      },
+      {
+       "id": "t11-prompt-2-limits",
+       "section": "limits",
+       "criterion": "Names permission, language competence and living-heritage constraints on research",
+       "points": 15,
+       "guidance": "Full marks: you name what the surviving evidence cannot establish here and where scholars actually disagree. Half: generic caution (\"evidence is incomplete\") with no specific gap. None: certainty throughout, or limits that contradict your own answer."
+      },
+      {
+       "id": "t11-prompt-2-no-overclaim",
+       "section": "limits",
+       "criterion": "Avoids counting Muslims from sultanate dates or gravestone totals",
+       "points": 10,
+       "guidance": "Full marks: numbers carry ranges or methods, probability is not stated as fact, and silence is not treated as proof. Half: one overclaim that does not carry the argument. None: the conclusion depends on an exact figure, motive or intention the evidence cannot support."
+      },
+      {
+       "id": "t11-prompt-2-tone",
+       "section": "tone",
+       "criterion": "Describes practice respectfully without adjudicating theological correctness",
+       "points": 10,
+       "guidance": "Full marks: past people, including opponents and descendant communities, are described precisely and without caricature or euphemism. Half: loaded shorthand appears but is corrected elsewhere. None: moral verdicts substitute for evidence, or violence is euphemised."
+      },
+      {
+       "id": "t11-prompt-2-next-step",
+       "section": "tone",
+       "criterion": "Names diet, burial or settlement evidence that would measure village affiliation",
+       "points": 10,
+       "guidance": "Full marks: a concrete next source, comparison or test is named, with what result would change your answer. Half: a direction is named (\"more research\") without a test. None: no next step, or a step that could not change anything."
+      }
+     ]
+    }
+   ],
+   "coverage": [
+    {
+     "claimId": "C01",
+     "claim": "Trans-Saharan trade brought Islam to West African towns from the eighth century.",
+     "cardIds": [
+      "t11-card-1"
+     ],
+     "quizIds": [
+      "t11-quiz-1",
+      "t11-quiz-6"
+     ],
+     "promptIds": [
+      "t11-prompt-1"
+     ]
+    },
+    {
+     "claimId": "C02",
+     "claim": "Timbuktu scholarship and Mali and Songhai courts patronised Islamic learning.",
+     "cardIds": [
+      "t11-card-2"
+     ],
+     "quizIds": [
+      "t11-quiz-2"
+     ],
+     "promptIds": []
+    },
+    {
+     "claimId": "C03",
+     "claim": "Muslim merchants brought Islam to Malay ports from the thirteenth century.",
+     "cardIds": [
+      "t11-card-3"
+     ],
+     "quizIds": [
+      "t11-quiz-3"
+     ],
+     "promptIds": [
+      "t11-prompt-1",
+      "t11-prompt-2"
+     ]
+    },
+    {
+     "claimId": "C04",
+     "claim": "Malacca, Aceh and Javanese sultanates anchored Southeast Asian Islam.",
+     "cardIds": [
+      "t11-card-4"
+     ],
+     "quizIds": [
+      "t11-quiz-1",
+      "t11-quiz-4"
+     ],
+     "promptIds": []
+    },
+    {
+     "claimId": "C05",
+     "claim": "Sufi orders, Muslim devotional brotherhoods, teachers and marriage spread Islam beyond courts and ports.",
+     "cardIds": [
+      "t11-card-5"
+     ],
+     "quizIds": [
+      "t11-quiz-2",
+      "t11-quiz-5"
+     ],
+     "promptIds": [
+      "t11-prompt-2"
+     ]
+    },
+    {
+     "claimId": "C06",
+     "claim": "Local languages, law and custom shaped Islamic practice in both regions.",
+     "cardIds": [
+      "t11-card-6"
+     ],
+     "quizIds": [
+      "t11-quiz-3",
+      "t11-quiz-6"
+     ],
+     "promptIds": []
+    },
+    {
+     "claimId": "C07",
+     "claim": "Non-Muslim communities persisted alongside Muslim rulers and towns.",
+     "cardIds": [
+      "t11-card-7"
+     ],
+     "quizIds": [
+      "t11-quiz-4"
+     ],
+     "promptIds": []
+    },
+    {
+     "claimId": "C08",
+     "claim": "Conversion was gradual over generations, not instant or total.",
+     "cardIds": [
+      "t11-card-8"
+     ],
+     "quizIds": [
+      "t11-quiz-5"
+     ],
+     "promptIds": [
+      "t11-prompt-1",
+      "t11-prompt-2"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "title": "Chase F. Robinson, ed., The New Cambridge History of Islam, Vol. 1: The Formation of the Islamic World, Sixth to Eleventh Centuries (Cambridge University Press, 2010)",
+     "url": "https://doi.org/10.1017/CHOL9780521838238",
+     "kind": "academic-book",
+     "note": "Formation of Islamic world and regional networks.",
+     "sourceId": "robinson-new-cambridge-history-of-islam-vol-1"
+    },
+    {
+     "title": "Ira M. Lapidus, A History of Islamic Societies, 3rd ed., Cambridge University Press, 2014",
+     "url": "https://search.worldcat.org/search?q=Ira%20M.%20Lapidus%2C%20A%20History%20of%20Islamic%20Societies%2C%203rd%20ed.%2C%20Cambridge%20University%20Press",
+     "kind": "textbook",
+     "note": "Islamic societies, institutions and localisation.",
+     "sourceId": "lapidus-history-islamic-societies"
+    },
+    {
+     "title": "Ira M. Lapidus, A History of Islamic Societies, 3rd ed., Cambridge University Press, 2014",
+     "url": "https://search.worldcat.org/search?q=Ira%20M.%20Lapidus%2C%20A%20History%20of%20Islamic%20Societies%2C%203rd%20ed.%2C%20Cambridge%20University%20Press",
+     "kind": "textbook",
+     "note": "West African and Southeast Asian Islam after 1100.",
+     "sourceId": "lapidus-history-islamic-societies"
+    }
+   ],
+   "map": {
+    "title": "Islamic networks: Sahara and Indian Ocean",
+    "dateLabel": "700–1700",
+    "caveat": "Trade and scholarly routes are schematic; conversion proceeded unevenly by town, court and countryside.",
+    "places": [
+     {
+      "name": "Timbuktu, Mali",
+      "note": "Madrasas, manuscripts, trans-Saharan trade",
+      "certainty": "attested"
+     },
+     {
+      "name": "Gao / Songhai",
+      "note": "Court patronage of law and learning",
+      "certainty": "attested"
+     },
+     {
+      "name": "Malacca",
+      "note": "Muslim port sultanate c. 1400",
+      "certainty": "attested"
+     },
+     {
+      "name": "Aceh, Sumatra",
+      "note": "Sultanate and Indian Ocean trade",
+      "certainty": "attested"
+     },
+     {
+      "name": "Demak / Java",
+      "note": "Sultanates and pesantren institutions",
+      "certainty": "attested"
+     }
+    ],
+    "routes": [
+     {
+      "from": "Timbuktu, Mali",
+      "to": "Gao / Songhai",
+      "note": "Scholarly and trade networks"
+     },
+     {
+      "from": "Malacca",
+      "to": "Aceh, Sumatra",
+      "note": "Maritime Muslim networks"
+     }
+    ],
+    "sourceRefs": [
+     {
+      "sourceId": "robinson-new-cambridge-history-of-islam-vol-1",
+      "locator": "Islam volume 1 (6th–11th centuries) chapters on Islamic networks Sahara indian ocean"
+     }
+    ]
+   },
+   "timeline": [
+    {
+     "dateLabel": "700s",
+     "label": "Islam reaches West African towns",
+     "note": "Trans-Saharan merchants and clerics"
+    },
+    {
+     "dateLabel": "1200s",
+     "label": "Muslim merchants in Malay ports",
+     "note": "Gravestones and port conversion"
+    },
+    {
+     "dateLabel": "1324",
+     "label": "Mansa Musa pilgrimage",
+     "note": "Mali Muslim kingship displayed"
+    },
+    {
+     "dateLabel": "c. 1400",
+     "label": "Malacca sultanate and Malay trade",
+     "note": "Southeast Asian Islam anchored"
+    },
+    {
+     "dateLabel": "1500s",
+     "label": "Songhai and Aceh flourishing",
+     "note": "Courts, law and scholarship"
+    },
+    {
+     "dateLabel": "1700",
+     "label": "Regional Islamisation continues",
+     "note": "Village practice still uneven"
+    }
+   ]
+  },
+  {
+   "id": "t12",
+   "sectionId": "comparative-power",
+   "title": "Political history — revolution and state formation",
+   "question": "How did revolutionary legitimacy, party organisation and coercion build states in China and Southeast Asia?",
+   "summary": "Chinese and Southeast Asian revolutions compared, with earlier state-formation antecedents.",
+   "entry": {
+    "invitation": "Armies that became parties, parties that became states, and land reform that made peasants citizens or victims: revolution built modern Asia at enormous cost.",
+    "whyItMatters": "Comparing China and Southeast Asia matters because similar communist and nationalist vocabularies produced different states through war, ethnicity, land and foreign intervention.",
+    "shortAnswer": "China's revolution, from 1911 republic through warlord fragmentation, Nationalist-Communist civil war and Communist victory in 1949, built a party-state claiming legitimacy from national salvation, land reform and socialism. Southeast Asian revolutions combined anticolonial nationalism with communist, religious and ethnic movements. Vietnam fought France and the United States; Indonesia fought Dutch recolonisation. Malaya faced communist insurgency and Burma civil conflicts. Party organisation, guerrilla armies, mass mobilisation and coercion, land reform, rectification, purges, created institutions and trauma. Land reform won poor peasants while killing or humiliating class enemies, so mobilisation and coercion cannot be separated. Outcomes diverged: unified China and Vietnam, fragmented Burma, authoritarian Indonesia after 1965 massacres. Earlier imperial and colonial state formation conditioned revolutionary inheritance. Comparison shows why similar ideas diverged: land, war, party organisation, ethnicity and foreign intervention decided outcomes. Legitimacy was won, lost and contested within institutions revolutionaries inherited and transformed.",
+    "canSay": [
+     "China's 1949 party-state claimed legitimacy from salvation, land reform and socialism.",
+     "Southeast Asian revolutions mixed nationalism, communism, religion and ethnicity.",
+     "Organisation and coercion together built institutions and trauma."
+    ],
+    "shouldNotClaim": [
+     "That revolution was simply imported communism.",
+     "That legitimacy rested only on ideology, not land and war.",
+     "That Southeast Asia followed China's path."
+    ],
+    "sixtySeconds": "China's Communists won civil war and built a party-state on land reform and national salvation. Vietnam, Indonesia, Malaya and Burma mixed nationalism, communism, religion and ethnicity with divergent outcomes. Organisation and coercion made states.",
+    "whereThisLands": "Revolutionary state formation diverged through war, land, ethnicity and intervention. Judging those revolutions requires holding legitimacy and coercion together. Land, independence and literacy won support; purges, famine and massacre destroyed it. Party, army and mass organisation converted wartime mobilisation into states whose inheritances still structure Asia."
+   },
+   "hours": 5,
+   "accelerated": false,
+   "period": {
+    "primary": "P7",
+    "dateRange": "1911–1975 (with earlier antecedents)"
+   },
+   "prerequisites": [
+    "h15",
+    "i15"
+   ],
+   "sections": [
+    {
+     "id": "narrative",
+     "title": "Narrative",
+     "bullets": [
+      {
+       "text": "China's 1911 revolution ended Qing empire without unified state; warlords, Nationalist Northern Expedition, Japanese invasion and Communist base areas followed. Mao's party built rural soviets, Long March survival, Yan'an rectification and land reform, defeating Nationalists in 1949. Legitimacy claimed national independence, peasant liberation and socialist modernity, institutionalised in party, army and mass organisations penetrating villages.",
+       "claimIds": [
+        "C01",
+        "C05"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "dirlik-origins-chinese-communism",
+         "locator": "Chinese communism origins study: chinese revolution and party-state"
+        }
+       ]
+      },
+      {
+       "text": "Vietnam's Viet Minh seized power in August Revolution 1945, fought France to Dien Bien Phu in 1954, then United States and South Vietnam until unification in 1975. Ho Chi Minh's party-state combined nationalism, land reform, collectivisation and war mobilisation, at huge human cost. Indonesia proclaimed independence in 1945, fought Dutch recolonisation, then Sukarno's guided democracy collapsed in 1965 massacres and Suharto authoritarianism.",
+       "claimIds": [
+        "C02",
+        "C03",
+        "C07"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "anderson-imagined-communities",
+         "locator": "Nationalism study: vietnam and Indonesia compared"
+        }
+       ]
+      },
+      {
+       "text": "Malaya's communist insurgency, largely ethnic Chinese, was defeated by British counterinsurgency, resettlement and independence bargain among Malay, Chinese and Indian elites. Burma's independence in 1948 dissolved into ethnic and communist insurgencies and military rule. Southeast Asian revolution thus produced unified party-state, authoritarian anti-communism, negotiated federation and fragmented militarism, not one path. Ethnicity, religion and counterinsurgency diverted revolutionary outcomes.",
+       "claimIds": [
+        "C04",
+        "C03"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "anderson-imagined-communities",
+         "locator": "Nationalism study: malaya, Burma and divergent outcomes"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "society",
+     "title": "Society, economy and culture",
+     "bullets": [
+      {
+       "text": "Land was revolutionary currency: Chinese and Vietnamese land reform redistributed landlord land, mobilised poor peasants and killed or humiliated class enemies; Indonesian land reform stalled; Malayan resettlement severed guerrillas from food. Women mobilised as soldiers, cadres and workers while patriarchal party discipline limited equality. Ethnic minorities faced assimilation, suspicion or massacre where nation and party claimed unity.",
+       "claimIds": [
+        "C06",
+        "C05"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "anderson-imagined-communities",
+         "locator": "Nationalism study: land, gender, ethnicity and coercion"
+        }
+       ]
+      },
+      {
+       "text": "Premodern and colonial antecedents rebalance modern revolution. Chinese imperial bureaucracy, examination and county administration, Vietnamese mandarin and village institutions, Dutch and British colonial police, census and plantation systems all supplied templates and grievances. Revolutionaries inherited states they claimed to smash, adapting registration, taxation and coercion to new legitimacy. State inheritance constrained and enabled revolutionary transformation.",
+       "claimIds": [
+        "C08",
+        "C01"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "burbank-cooper-empires-in-world-history",
+         "locator": "Empires in world history: imperial and colonial state inheritance"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "evidence",
+     "title": "Evidence dossier",
+     "bullets": [
+      {
+       "text": "Revolutionary archives, party histories, memoirs and state statistics celebrate legitimacy and hide purges, famine and massacre. Oral histories, village records, foreign intelligence and declassified intervention files correct and complicate. Casualty and land-reform totals require provenance and ranges; Great Leap famine and Indonesian 1965 killings remain politically contested numbers. Archive access and censorship shape what can be proven.",
+       "claimIds": [
+        "C06",
+        "C07"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "burbank-cooper-empires-in-world-history",
+         "locator": "Empires in world history: revolutionary archives and contested numbers"
+        }
+       ]
+      },
+      {
+       "text": "Benedict Anderson's imagined communities helps explain nationalism's print and language politics, while Arif Dirlik traces Chinese communism's indigenous origins in May Fourth radicalism, not mere Comintern import. Reading theory against village, party and war evidence prevents reducing revolution to ideology travelling unchanged from Moscow or Beijing. Translation and village organisation transformed doctrine locally.",
+       "claimIds": [
+        "C05",
+        "C02"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "anderson-imagined-communities",
+         "locator": "Nationalism study: nationalism and communism origins"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "interpretations",
+     "title": "Competing interpretations",
+     "bullets": [
+      {
+       "text": "Peasant revolution interpretations stress land hunger and village organisation; party-centred accounts stress Leninist discipline, army and rectification; nationalist accounts stress anti-imperial salvation. China and Vietnam evidence requires all three, sequenced by war. Indonesia and Malaya show where peasant, ethnic or religious organisation diverted or defeated communist party projects. Counterinsurgency, resettlement and elite bargains mattered decisively.",
+       "claimIds": [
+        "C01",
+        "C04"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "anderson-imagined-communities",
+         "locator": "Nationalism study: peasant, party and nationalist interpretations"
+        }
+       ]
+      },
+      {
+       "text": "Legitimacy is debated: performance, land, independence and order versus coercion, propaganda and fear. States that delivered land, literacy and sovereignty gained support even amid violence; purges and famine eroded it. Legitimacy varied by class, ethnicity, region and generation, not as single national verdict. Class, generation and region divided legitimacy judgements.",
+       "claimIds": [
+        "C06",
+        "C03"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "anderson-imagined-communities",
+         "locator": "Nationalism study: legitimacy and coercion debate"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "limits",
+     "title": "Honest limits",
+     "bullets": [
+      {
+       "text": "This unit's twentieth-century emphasis is deliberate, rebalanced by imperial and colonial state antecedents. China and Southeast Asia are vast, multilingual regions; comparison must specify country, period and movement. Cold War intervention, Japan, France, Britain, United States and China, shaped outcomes without determining local agency. Intervention lowered or raised revolutionary costs unevenly.",
+       "claimIds": [
+        "C08",
+        "C07"
+       ],
+       "synthesis": {
+        "justification": "Synthesis: this scope disclosure, twentieth-century emphasis rebalanced by imperial and colonial antecedents, concerns the curriculum's case selection, not a finding of the revolution histories cited elsewhere."
+       }
+      },
+      {
+       "text": "Revolutionary violence victims, landlords, ethnic minorities, alleged communists, famine dead, require naming without reproducing party or anti-communist propaganda. Descendant and diaspora memory, state censorship and archive access shape evidence. Historians state estimate provenance and cite local scholarship in relevant languages. Censorship, diaspora memory and fear shape surviving evidence and its silences.",
+       "claimIds": [
+        "C06",
+        "C05"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "burbank-cooper-empires-in-world-history",
+         "locator": "Empires in world history: victims, memory and archive access"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "cards": [
+    {
+     "id": "t12-card-1",
+     "unitId": "t12",
+     "front": "How did China's party-state form?",
+     "back": "Civil war, rural base areas, land reform and Communist victory in 1949.",
+     "claimIds": [
+      "C01"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "dirlik-origins-chinese-communism",
+       "locator": "Chinese communism origins study chapters on China's party-state form civil war rural"
+      }
+     ]
+    },
+    {
+     "id": "t12-card-2",
+     "unitId": "t12",
+     "front": "What combined in Vietnamese revolution?",
+     "back": "Anticolonial nationalism, communist party organisation, land reform and war mobilisation.",
+     "claimIds": [
+      "C02"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "anderson-imagined-communities",
+       "locator": "Nationalism study chapters on combined Vietnamese revolution anticolonial nationalism communist"
+      }
+     ]
+    },
+    {
+     "id": "t12-card-3",
+     "unitId": "t12",
+     "front": "What followed Indonesian independence struggle?",
+     "back": "Republic, guided democracy, 1965 massacres and Suharto authoritarianism.",
+     "claimIds": [
+      "C03"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "burbank-cooper-empires-in-world-history",
+       "locator": "Empires in world history chapters on followed Indonesian independence struggle republic guided"
+      }
+     ]
+    },
+    {
+     "id": "t12-card-4",
+     "unitId": "t12",
+     "front": "Why did Malayan insurgency fail?",
+     "back": "British counterinsurgency, resettlement and elite independence bargain contained it.",
+     "claimIds": [
+      "C04"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "dirlik-origins-chinese-communism",
+       "locator": "Chinese communism origins study chapters on Malayan insurgency fail british counterinsurgency resettlement"
+      }
+     ]
+    },
+    {
+     "id": "t12-card-5",
+     "unitId": "t12",
+     "front": "What organisations mobilised revolution?",
+     "back": "Party, guerrilla army and mass organisations of peasants, workers and youth.",
+     "claimIds": [
+      "C05"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "anderson-imagined-communities",
+       "locator": "Nationalism study chapters on organisations mobilised revolution party guerrilla army"
+      }
+     ]
+    },
+    {
+     "id": "t12-card-6",
+     "unitId": "t12",
+     "front": "How did land reform mobilise and coerce?",
+     "back": "Redistribution won poor peasants while class enemies were killed or humiliated.",
+     "claimIds": [
+      "C06"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "burbank-cooper-empires-in-world-history",
+       "locator": "Empires in world history chapters on land reform mobilise coerce redistribution won"
+      }
+     ]
+    },
+    {
+     "id": "t12-card-7",
+     "unitId": "t12",
+     "front": "What state inheritance did revolutionaries use?",
+     "back": "Imperial bureaucracy, colonial police, census, taxation and registration systems.",
+     "claimIds": [
+      "C08"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "dirlik-origins-chinese-communism",
+       "locator": "Chinese communism origins study chapters on state inheritance revolutionaries use imperial bureaucracy"
+      }
+     ]
+    },
+    {
+     "id": "t12-card-8",
+     "unitId": "t12",
+     "front": "What does Anderson explain?",
+     "back": "Nationalism through print, language and imagined political community.",
+     "claimIds": [
+      "C08"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "anderson-imagined-communities",
+       "locator": "Nationalism study chapters on Anderson explain Nationalism print language imagined"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "id": "t12-quiz-1",
+     "unitId": "t12",
+     "question": "Communist victory in China came in:",
+     "options": [
+      "1911",
+      "1954",
+      "1949",
+      "1975"
+     ],
+     "correct": 2,
+     "explanation": "People's Republic founded after civil war victory.",
+     "claimIds": [
+      "C01",
+      "C04"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "dirlik-origins-chinese-communism",
+       "locator": "Chinese communism origins study chapters on Communist victory China came people's republic"
+      }
+     ]
+    },
+    {
+     "id": "t12-quiz-2",
+     "unitId": "t12",
+     "question": "Dien Bien Phu in 1954 defeated:",
+     "options": [
+      "Japanese occupation forces in Indochina",
+      "French colonial forces in Vietnam",
+      "Dutch recolonisation of Indonesia",
+      "British counterinsurgency in Malaya"
+     ],
+     "correct": 1,
+     "explanation": "Viet Minh victory ended French Indochina.",
+     "claimIds": [
+      "C02",
+      "C05"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "anderson-imagined-communities",
+       "locator": "Nationalism study chapters on Dien Bien Phu defeated viet minh"
+      }
+     ]
+    },
+    {
+     "id": "t12-quiz-3",
+     "unitId": "t12",
+     "question": "Indonesia's 1965 massacres preceded:",
+     "options": [
+      "Ghanaian independence under Nkrumah's government",
+      "Malacca sultanate in Southeast Asia",
+      "Suharto authoritarian rule",
+      "Chinese land reform in the base areas"
+     ],
+     "correct": 2,
+     "explanation": "Anti-communist killings destroyed the PKI and Sukarno order.",
+     "claimIds": [
+      "C03",
+      "C06"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "burbank-cooper-empires-in-world-history",
+       "locator": "Empires in world history chapters on Indonesia's massacres preceded anti-communist killings destroyed"
+      }
+     ]
+    },
+    {
+     "id": "t12-quiz-4",
+     "unitId": "t12",
+     "question": "Malayan communist insurgency was contained by:",
+     "options": [
+      "Land reform enacted in liberated zones",
+      "Vietnamese unification under a single party-state",
+      "Counterinsurgency, resettlement and independence bargain",
+      "Chinese party-state founded in 1949"
+     ],
+     "correct": 2,
+     "explanation": "British and Malayan elite strategies defeated insurgency.",
+     "claimIds": [
+      "C04",
+      "C07"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "anderson-imagined-communities",
+       "locator": "Nationalism study chapters on Malayan communist insurgency contained british elite"
+      }
+     ]
+    },
+    {
+     "id": "t12-quiz-5",
+     "unitId": "t12",
+     "question": "Land reform in China and Vietnam:",
+     "options": [
+      "Was led by landlords and village officials",
+      "Abolished party organisation in villages and towns",
+      "Had little political effect on peasants",
+      "Mobilised poor peasants and coerced class enemies"
+     ],
+     "correct": 3,
+     "explanation": "Redistribution and violence accompanied state formation.",
+     "claimIds": [
+      "C05",
+      "C08"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "anderson-imagined-communities",
+       "locator": "Nationalism study chapters on Land reform China vietnam redistribution violence"
+      }
+     ]
+    },
+    {
+     "id": "t12-quiz-6",
+     "unitId": "t12",
+     "question": "Dirlik stresses Chinese communism's origins in:",
+     "options": [
+      "Confucian examination revival under Nationalist governments",
+      "British colonial policy and counterinsurgency",
+      "Import from Moscow through the Comintern",
+      "May Fourth radicalism and indigenous organisation"
+     ],
+     "correct": 3,
+     "explanation": "Local radicalism conditioned Marxist adoption.",
+     "claimIds": [
+      "C06",
+      "C01"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "burbank-cooper-empires-in-world-history",
+       "locator": "Empires in world history chapters on Dirlik stresses Chinese communism's origins local"
+      }
+     ]
+    }
+   ],
+   "prompts": [
+    {
+     "id": "t12-prompt-1",
+     "title": "Cross-region comparison: China and Vietnam",
+     "kind": "cross-region",
+     "promptKind": "cross-region",
+     "difficulty": "Core",
+     "clarifying": [
+      "How did foreign invasion and intervention differ?",
+      "What village institutions did each party penetrate?"
+     ],
+     "outline": [
+      "Set comparison criteria explicitly",
+      "Trace war, party and base-area formation",
+      "Compare land reform and mass mobilisation",
+      "Compare coercion, purges and legitimacy claims",
+      "Conclude on convergence and difference"
+     ],
+     "scenario": "Compare revolutionary legitimacy, party-army organisation, land reform and coercion in China to 1949 and Vietnam to 1975. Why did both produce unified party-states?",
+     "claimIds": [
+      "C01",
+      "C03",
+      "C08"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "anderson-imagined-communities",
+       "locator": "Nationalism study chapters on Cross-region comparison China vietnam compare revolutionary"
+      }
+     ],
+     "sources": [
+      {
+       "title": "Arif Dirlik, The Origins of Chinese Communism, Oxford University Press, 1989",
+       "url": "https://openlibrary.org/works/OL3348839W",
+       "kind": "academic-book"
+      },
+      {
+       "title": "Benedict Anderson, Imagined Communities: Reflections on the Origin and Spread of Nationalism, Verso, 1983",
+       "url": "https://openlibrary.org/works/OL1702855W",
+       "kind": "trade-book"
+      },
+      {
+       "title": "Jane Burbank and Frederick Cooper, Empires in World History: Power and the Politics of Difference (Princeton University Press, 2010)",
+       "url": "https://press.princeton.edu/books/ebook/9781400834709/empires-in-world-history-0",
+       "kind": "academic-book"
+      }
+     ],
+     "unitId": "t12",
+     "answerSections": [
+      {
+       "id": "steelman",
+       "label": "Strongest alternative reading",
+       "placeholder": "State the strongest alternative interpretation of the evidence fairly, and concede what it gets right…"
+      },
+      {
+       "id": "answer",
+       "label": "Evidence-based answer",
+       "placeholder": "Give your answer from the evidence, naming provenance and dating…"
+      },
+      {
+       "id": "limits",
+       "label": "Honest limits",
+       "placeholder": "Name what the evidence does not establish, where scholars disagree, and what would change your mind…"
+      },
+      {
+       "id": "tone",
+       "label": "Precision and next step",
+       "placeholder": "Distinguish observation from inference, avoid overclaiming, and name a concrete next source or test…"
+      }
+     ]
+    },
+    {
+     "id": "t12-prompt-2",
+     "title": "Conflicting interpretations: peasant, party or nation?",
+     "kind": "conflicting-interpretations",
+     "promptKind": "conflicting-interpretations",
+     "difficulty": "Core",
+     "clarifying": [
+      "Where did ethnicity and religion divert communist projects?",
+      "What did counterinsurgency and elite bargains change?"
+     ],
+     "outline": [
+      "State three interpretations and predictions",
+      "Test China and Vietnam evidence",
+      "Test Indonesia and Malaya divergence",
+      "Add foreign intervention and state inheritance",
+      "Conclude with sequenced combined model"
+     ],
+     "scenario": "Using Indonesia and Malaya as counterpoints, assess peasant-revolution, party-organisation and nationalist explanations of Southeast Asian revolution.",
+     "claimIds": [
+      "C03",
+      "C05",
+      "C08"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "burbank-cooper-empires-in-world-history",
+       "locator": "Empires in world history chapters on Conflicting interpretations peasant party nation using"
+      }
+     ],
+     "sources": [
+      {
+       "title": "Arif Dirlik, The Origins of Chinese Communism, Oxford University Press, 1989",
+       "url": "https://openlibrary.org/works/OL3348839W",
+       "kind": "academic-book"
+      },
+      {
+       "title": "Benedict Anderson, Imagined Communities: Reflections on the Origin and Spread of Nationalism, Verso, 1983",
+       "url": "https://openlibrary.org/works/OL1702855W",
+       "kind": "trade-book"
+      },
+      {
+       "title": "Jane Burbank and Frederick Cooper, Empires in World History: Power and the Politics of Difference (Princeton University Press, 2010)",
+       "url": "https://press.princeton.edu/books/ebook/9781400834709/empires-in-world-history-0",
+       "kind": "academic-book"
+      }
+     ],
+     "unitId": "t12",
+     "answerSections": [
+      {
+       "id": "steelman",
+       "label": "Strongest alternative reading",
+       "placeholder": "State the strongest alternative interpretation of the evidence fairly, and concede what it gets right…"
+      },
+      {
+       "id": "answer",
+       "label": "Evidence-based answer",
+       "placeholder": "Give your answer from the evidence, naming provenance and dating…"
+      },
+      {
+       "id": "limits",
+       "label": "Honest limits",
+       "placeholder": "Name what the evidence does not establish, where scholars disagree, and what would change your mind…"
+      },
+      {
+       "id": "tone",
+       "label": "Precision and next step",
+       "placeholder": "Distinguish observation from inference, avoid overclaiming, and name a concrete next source or test…"
+      }
+     ]
+    }
+   ],
+   "rubrics": [
+    {
+     "promptId": "t12-prompt-1",
+     "totalPoints": 100,
+     "modelAnswer": {
+      "answer": "Land hunger and national salvation supplied mass legitimacy parties organised. Chinese and Vietnamese land reform redistributed landlord land and mobilised poor peasants while killing or humiliating class enemies; Japanese invasion, then French and American intervention, made party-armies vehicles of independence. Both penetrated village institutions, inherited imperial and colonial registration, taxation and coercion, and claimed legitimacy from independence, peasant liberation and socialism. Convergence on unified party-states came from war sequencing organisation, land and nation together, at huge human cost, not ideology travelling unchanged.",
+      "limits": "Party archives hide purges and famine behind official history, casualty and land-reform totals are contested, and legitimacy varied by class, ethnicity, region and generation.",
+      "steelman": "Party-centred accounts stress Leninist discipline and army organisation: Mao's party survived the Long March, built Yan'an rectification and rural base areas, and defeated the Nationalists in 1949; the Viet Minh seized power in August 1945 and fought France to Dien Bien Phu in 1954.",
+      "tone": "State casualty provenance and ranges, name victims without reproducing party or anti-communist propaganda, and cite local scholarship in relevant languages."
+     },
+     "sources": [
+      {
+       "title": "Arif Dirlik, The Origins of Chinese Communism, Oxford University Press, 1989",
+       "url": "https://openlibrary.org/works/OL3348839W",
+       "kind": "academic-book"
+      },
+      {
+       "title": "Benedict Anderson, Imagined Communities: Reflections on the Origin and Spread of Nationalism, Verso, 1983",
+       "url": "https://openlibrary.org/works/OL1702855W",
+       "kind": "trade-book"
+      },
+      {
+       "title": "Jane Burbank and Frederick Cooper, Empires in World History: Power and the Politics of Difference (Princeton University Press, 2010)",
+       "url": "https://press.princeton.edu/books/ebook/9781400834709/empires-in-world-history-0",
+       "kind": "academic-book"
+      }
+     ],
+     "criteria": [
+      {
+       "id": "t12-prompt-1-steelman",
+       "section": "steelman",
+       "criterion": "States party-centred case fairly: Leninist discipline, base areas and party-armies won both wars",
+       "points": 15,
+       "guidance": "Full marks: the alternative is stated as its own proponents would state it, with its best evidence named. Half: an alternative is mentioned but weakened or unattributed. None: only your own reading appears, or the alternative is a caricature."
+      },
+      {
+       "id": "t12-prompt-1-concession",
+       "section": "steelman",
+       "criterion": "Concedes archives hide purges and famine; totals require ranges",
+       "points": 10,
+       "guidance": "Full marks: you name specifically what the other reading gets right and let it narrow your answer. Half: a general concession (\"both sides have a point\") with no specific. None: no concession, or concession immediately withdrawn."
+      },
+      {
+       "id": "t12-prompt-1-answer",
+       "section": "answer",
+       "criterion": "Compares legitimacy, party-army organisation, land reform and coercion in China to 1949 and Vietnam to 1975",
+       "points": 20,
+       "guidance": "Full marks: a direct answer to the set question, carried by named people, places, dates and mechanisms from this unit. Half: an answer is present but generic, or evidence is listed without being connected to the claim. None: process description (\"one must weigh evidence\") instead of an answer."
+      },
+      {
+       "id": "t12-prompt-1-sources",
+       "section": "answer",
+       "criterion": "Reads party history against oral history, village records and declassified intervention files",
+       "points": 10,
+       "guidance": "Full marks: each load-bearing claim is tied to a named source whose provenance (who made it, when, for whom) you state. Half: sources are named but provenance or the claim-to-source link is missing. None: unattributed assertion, or a source cited for something it cannot show."
+      },
+      {
+       "id": "t12-prompt-1-limits",
+       "section": "limits",
+       "criterion": "Names legitimacy varying by class, ethnicity, region and generation",
+       "points": 15,
+       "guidance": "Full marks: you name what the surviving evidence cannot establish here and where scholars actually disagree. Half: generic caution (\"evidence is incomplete\") with no specific gap. None: certainty throughout, or limits that contradict your own answer."
+      },
+      {
+       "id": "t12-prompt-1-no-overclaim",
+       "section": "limits",
+       "criterion": "Avoids imported-communism framing; shows doctrine transformed locally",
+       "points": 10,
+       "guidance": "Full marks: numbers carry ranges or methods, probability is not stated as fact, and silence is not treated as proof. Half: one overclaim that does not carry the argument. None: the conclusion depends on an exact figure, motive or intention the evidence cannot support."
+      },
+      {
+       "id": "t12-prompt-1-tone",
+       "section": "tone",
+       "criterion": "Names victims without party or anti-communist propaganda categories",
+       "points": 10,
+       "guidance": "Full marks: past people, including opponents and descendant communities, are described precisely and without caricature or euphemism. Half: loaded shorthand appears but is corrected elsewhere. None: moral verdicts substitute for evidence, or violence is euphemised."
+      },
+      {
+       "id": "t12-prompt-1-next-step",
+       "section": "tone",
+       "criterion": "Names village evidence that would test land-reform legitimacy claims",
+       "points": 10,
+       "guidance": "Full marks: a concrete next source, comparison or test is named, with what result would change your answer. Half: a direction is named (\"more research\") without a test. None: no next step, or a step that could not change anything."
+      }
+     ]
+    },
+    {
+     "promptId": "t12-prompt-2",
+     "totalPoints": 100,
+     "modelAnswer": {
+      "answer": "Party organisation and land reform decided which nationalism won state power. In Indonesia land reform stalled, Sukarno's guided democracy collapsed in the 1965 massacres, and Suharto's authoritarianism destroyed the communist movement. In Malaya a largely ethnic Chinese communist insurgency was defeated by British counterinsurgency, resettlement severing guerrillas from food, and an independence bargain among Malay, Chinese and Indian elites. Ethnicity and religion diverted class projects; Burma fragmented into ethnic and communist insurgencies and military rule. Peasant, party and nationalist explanations must be sequenced, with foreign intervention and state inheritance, not chosen singly.",
+      "limits": "Ethnic and religious movements cannot be reduced to class, archive access and censorship shape proof, and Indonesian 1965 killing totals remain politically contested.",
+      "steelman": "Nationalist accounts stress anti-imperial salvation as mass appeal: Indonesia proclaimed independence in 1945 and fought Dutch recolonisation, and Malayan independence was won against Britain, so nationalism, not communism alone, mobilised Southeast Asia.",
+      "tone": "Specify country, movement and period in every claim, and name landlords, ethnic minorities, alleged communists and famine dead as victims, not categories."
+     },
+     "sources": [
+      {
+       "title": "Arif Dirlik, The Origins of Chinese Communism, Oxford University Press, 1989",
+       "url": "https://openlibrary.org/works/OL3348839W",
+       "kind": "academic-book"
+      },
+      {
+       "title": "Benedict Anderson, Imagined Communities: Reflections on the Origin and Spread of Nationalism, Verso, 1983",
+       "url": "https://openlibrary.org/works/OL1702855W",
+       "kind": "trade-book"
+      },
+      {
+       "title": "Jane Burbank and Frederick Cooper, Empires in World History: Power and the Politics of Difference (Princeton University Press, 2010)",
+       "url": "https://press.princeton.edu/books/ebook/9781400834709/empires-in-world-history-0",
+       "kind": "academic-book"
+      }
+     ],
+     "criteria": [
+      {
+       "id": "t12-prompt-2-steelman",
+       "section": "steelman",
+       "criterion": "States nationalist case fairly: anti-imperial salvation mobilised Indonesia and Malaya beyond communism",
+       "points": 15,
+       "guidance": "Full marks: the alternative is stated as its own proponents would state it, with its best evidence named. Half: an alternative is mentioned but weakened or unattributed. None: only your own reading appears, or the alternative is a caricature."
+      },
+      {
+       "id": "t12-prompt-2-concession",
+       "section": "steelman",
+       "criterion": "Concedes ethnic and religious movements cannot be reduced to class",
+       "points": 10,
+       "guidance": "Full marks: you name specifically what the other reading gets right and let it narrow your answer. Half: a general concession (\"both sides have a point\") with no specific. None: no concession, or concession immediately withdrawn."
+      },
+      {
+       "id": "t12-prompt-2-answer",
+       "section": "answer",
+       "criterion": "Tests peasant, party and nationalist explanations against Indonesia, Malaya and Burma divergence",
+       "points": 20,
+       "guidance": "Full marks: a direct answer to the set question, carried by named people, places, dates and mechanisms from this unit. Half: an answer is present but generic, or evidence is listed without being connected to the claim. None: process description (\"one must weigh evidence\") instead of an answer."
+      },
+      {
+       "id": "t12-prompt-2-sources",
+       "section": "answer",
+       "criterion": "States estimate provenance for massacre and land-reform violence",
+       "points": 10,
+       "guidance": "Full marks: each load-bearing claim is tied to a named source whose provenance (who made it, when, for whom) you state. Half: sources are named but provenance or the claim-to-source link is missing. None: unattributed assertion, or a source cited for something it cannot show."
+      },
+      {
+       "id": "t12-prompt-2-limits",
+       "section": "limits",
+       "criterion": "Names counterinsurgency, resettlement and elite bargains as decisive mechanisms",
+       "points": 15,
+       "guidance": "Full marks: you name what the surviving evidence cannot establish here and where scholars actually disagree. Half: generic caution (\"evidence is incomplete\") with no specific gap. None: certainty throughout, or limits that contradict your own answer."
+      },
+      {
+       "id": "t12-prompt-2-no-overclaim",
+       "section": "limits",
+       "criterion": "Avoids single-path Southeast Asia generalisations; specifies country and period",
+       "points": 10,
+       "guidance": "Full marks: numbers carry ranges or methods, probability is not stated as fact, and silence is not treated as proof. Half: one overclaim that does not carry the argument. None: the conclusion depends on an exact figure, motive or intention the evidence cannot support."
+      },
+      {
+       "id": "t12-prompt-2-tone",
+       "section": "tone",
+       "criterion": "Cites local scholarship and descendant or diaspora memory with censorship named",
+       "points": 10,
+       "guidance": "Full marks: past people, including opponents and descendant communities, are described precisely and without caricature or euphemism. Half: loaded shorthand appears but is corrected elsewhere. None: moral verdicts substitute for evidence, or violence is euphemised."
+      },
+      {
+       "id": "t12-prompt-2-next-step",
+       "section": "tone",
+       "criterion": "Names evidence that would separate ethnic, religious and class mobilisation in one case",
+       "points": 10,
+       "guidance": "Full marks: a concrete next source, comparison or test is named, with what result would change your answer. Half: a direction is named (\"more research\") without a test. None: no next step, or a step that could not change anything."
+      }
+     ]
+    }
+   ],
+   "coverage": [
+    {
+     "claimId": "C01",
+     "claim": "China's revolution built a party-state through civil war and land reform by 1949.",
+     "cardIds": [
+      "t12-card-1"
+     ],
+     "quizIds": [
+      "t12-quiz-1",
+      "t12-quiz-6"
+     ],
+     "promptIds": [
+      "t12-prompt-1"
+     ]
+    },
+    {
+     "claimId": "C02",
+     "claim": "Vietnamese revolution combined anticolonial nationalism and communist organisation.",
+     "cardIds": [
+      "t12-card-2"
+     ],
+     "quizIds": [
+      "t12-quiz-2"
+     ],
+     "promptIds": []
+    },
+    {
+     "claimId": "C03",
+     "claim": "Indonesian independence struggle produced republic, then authoritarian turn after 1965.",
+     "cardIds": [
+      "t12-card-3"
+     ],
+     "quizIds": [
+      "t12-quiz-3"
+     ],
+     "promptIds": [
+      "t12-prompt-1",
+      "t12-prompt-2"
+     ]
+    },
+    {
+     "claimId": "C04",
+     "claim": "Malayan and Burmese insurgencies show revolution contained or fragmented.",
+     "cardIds": [
+      "t12-card-4"
+     ],
+     "quizIds": [
+      "t12-quiz-1",
+      "t12-quiz-4"
+     ],
+     "promptIds": []
+    },
+    {
+     "claimId": "C05",
+     "claim": "Party, army and mass organisations mobilised peasants, workers and youth.",
+     "cardIds": [
+      "t12-card-5"
+     ],
+     "quizIds": [
+      "t12-quiz-2",
+      "t12-quiz-5"
+     ],
+     "promptIds": [
+      "t12-prompt-2"
+     ]
+    },
+    {
+     "claimId": "C06",
+     "claim": "Coercion, purges, land reform violence and war accompanied state formation.",
+     "cardIds": [
+      "t12-card-6"
+     ],
+     "quizIds": [
+      "t12-quiz-3",
+      "t12-quiz-6"
+     ],
+     "promptIds": []
+    },
+    {
+     "claimId": "C07",
+     "claim": "Foreign intervention, Japan, France, United States, shaped revolutionary outcomes.",
+     "cardIds": [],
+     "quizIds": [
+      "t12-quiz-4"
+     ],
+     "promptIds": []
+    },
+    {
+     "claimId": "C08",
+     "claim": "Imperial and colonial institutions conditioned revolutionary state inheritance.",
+     "cardIds": [
+      "t12-card-7",
+      "t12-card-8"
+     ],
+     "quizIds": [
+      "t12-quiz-5"
+     ],
+     "promptIds": [
+      "t12-prompt-1",
+      "t12-prompt-2"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "title": "Arif Dirlik, The Origins of Chinese Communism, Oxford University Press, 1989",
+     "url": "https://openlibrary.org/works/OL3348839W",
+     "kind": "academic-book",
+     "note": "Origins of Chinese communism and party formation.",
+     "sourceId": "dirlik-origins-chinese-communism"
+    },
+    {
+     "title": "Benedict Anderson, Imagined Communities: Reflections on the Origin and Spread of Nationalism, Verso, 1983",
+     "url": "https://openlibrary.org/works/OL1702855W",
+     "kind": "trade-book",
+     "note": "Nationalism, print and imagined community.",
+     "sourceId": "anderson-imagined-communities"
+    },
+    {
+     "title": "Jane Burbank and Frederick Cooper, Empires in World History: Power and the Politics of Difference (Princeton University Press, 2010)",
+     "url": "https://press.princeton.edu/books/ebook/9781400834709/empires-in-world-history-0",
+     "kind": "academic-book",
+     "note": "Empires, state inheritance and difference.",
+     "sourceId": "burbank-cooper-empires-in-world-history"
+    }
+   ],
+   "map": {
+    "title": "Revolution and state formation in Asia",
+    "dateLabel": "1911–1975",
+    "caveat": "Revolutionary zones and states are schematic; ethnic, religious and insurgent geographies crossed borders.",
+    "places": [
+     {
+      "name": "Yan'an / Beijing, China",
+      "note": "Communist base areas to party-state",
+      "certainty": "attested"
+     },
+     {
+      "name": "Hanoi / Dien Bien Phu",
+      "note": "Vietnamese revolution and wars",
+      "certainty": "attested"
+     },
+     {
+      "name": "Jakarta, Indonesia",
+      "note": "Independence, 1965 massacres, authoritarianism",
+      "certainty": "attested"
+     },
+     {
+      "name": "Kuala Lumpur / Malaya",
+      "note": "Insurgency, resettlement, federation",
+      "certainty": "attested"
+     },
+     {
+      "name": "Rangoon, Burma",
+      "note": "Independence, insurgency, military rule",
+      "certainty": "attested"
+     }
+    ],
+    "routes": [],
+    "sourceRefs": [
+     {
+      "sourceId": "dirlik-origins-chinese-communism",
+      "locator": "Chinese communism origins study chapters on Revolution state formation asia"
+     }
+    ]
+   },
+   "timeline": [
+    {
+     "dateLabel": "1911",
+     "label": "Qing empire falls",
+     "note": "Chinese republic and fragmentation"
+    },
+    {
+     "dateLabel": "1945",
+     "label": "August Revolution; Indonesian proclamation",
+     "note": "Anticolonial seizures of power"
+    },
+    {
+     "dateLabel": "1949",
+     "label": "People's Republic of China",
+     "note": "Communist party-state founded"
+    },
+    {
+     "dateLabel": "1954",
+     "label": "Dien Bien Phu",
+     "note": "France defeated in Vietnam"
+    },
+    {
+     "dateLabel": "1965",
+     "label": "Indonesian massacres",
+     "note": "Suharto authoritarianism follows"
+    },
+    {
+     "dateLabel": "1975",
+     "label": "Vietnam unification",
+     "note": "Party-state extends nationwide"
+    }
+   ]
+  }
+ ]
+}
