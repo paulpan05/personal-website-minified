@@ -15,7 +15,7 @@
  "entry": {
   "invitation": "A plate does not slide in one direction everywhere; it rotates on a sphere. One pole and one angular rate describe motion at every point.",
   "whyItMatters": "Euler-pole models predict boundary rates, earthquake slip budgets and past continent positions. Reconstruction errors propagate into paleoclimate, resource and tectonic interpretations.",
-  "shortAnswer": "Motion of a rigid plate on a spherical Earth is a rotation about an axis through Earth's centre, specified by an Euler pole latitude and longitude and an angular velocity in degrees per million years. Surface velocity at any point is the cross product of angular velocity and position vector, zero at the pole and maximum ninety degrees away, directed along small circles, circles of constant angular distance, about the pole. Fracture zones follow those small circles \u2014 their bends can preserve the traces of changing historical Euler poles \u2014 and magnetic anomaly spacing on one flank gives half-spreading rates; transform fault azimuths (directions) are tangent to the small circles, so the great circles perpendicular to those azimuths intersect at the pole, together solving for poles. GPS now measures velocities directly in a global reference frame, while paleomagnetism, the record of ancient field direction frozen into rocks, gives paleolatitude and orientation but not paleolongitude. Finite rotations, single pole-plus-angle rotations, reconstruct past positions, while stage poles describe motion over the interval between dated magnetic anomalies. Uncertainties grow backward in time, especially before ocean floor records exist, where paleomagnetism, geology and hotspot tracks must substitute for the missing ocean record, with correspondingly larger stated uncertainties in every reconstructed position.",
+  "shortAnswer": "Motion of a rigid plate on a spherical Earth is a rotation about an axis through Earth's centre, specified by an Euler pole latitude and longitude and an angular velocity in degrees per million years. Surface velocity at any point is the cross product of angular velocity and position vector, zero at the pole and maximum ninety degrees away, directed along small circles, circles of constant angular distance, about the pole. Fracture zones follow those small circles \u2014 their bends can preserve the traces of changing historical Euler poles \u2014 and magnetic anomaly spacing on one flank gives half-spreading rates; transform fault azimuths (directions) are tangent to the small circles, so the great circles perpendicular to those azimuths intersect at the pole, together solving for poles. GPS now measures velocities directly in a global reference frame, while paleomagnetism, the record of ancient field direction frozen into rocks, gives paleolatitude and orientation but not paleolongitude. Finite rotations, single pole-plus-angle rotations, reconstruct past positions, while stage poles describe motion over the interval between dated magnetic anomalies. Uncertainties grow backward in time, especially before ocean floor records exist, where paleomagnetism and geological correlations carry the reconstruction in place of the missing ocean record, with hotspot tracks contributing only where they are preserved, and correspondingly larger stated uncertainties in every reconstructed position.",
   "canSay": [
    "Euler pole plus angular velocity specifies rigid plate motion everywhere.",
    "Velocity magnitude varies with angular distance from the pole.",
@@ -138,11 +138,15 @@
    "title": "Measuring present and recent motion",
    "bullets": [
     {
-     "text": "GPS station velocities, precise to fractions of a millimetre per year over decade records, define present-day poles when stations on stable plate interiors are fit by rigid rotation. Residuals reveal intraplate deformation, glacial rebound, and local fault locking that must be modelled out.",
+     "text": "GPS station velocities \u2014 horizontal components at long-lived, stable stations with decade-scale records reach formal precisions of fractions of a millimetre per year in global solutions such as ITRF2020, whose rigid plate-motion model represents the velocity field to about 0.25 mm/yr WRMS, while vertical components and short or noisy records are far less precise \u2014 define present-day poles when stations on stable plate interiors are fit by rigid rotation. Residuals reveal intraplate deformation, glacial rebound, and local fault locking that must be modelled out.",
      "claimIds": [
       "C05"
      ],
      "sourceRefs": [
+      {
+       "sourceId": "altamimi-itrf2020-pmm-2023",
+       "locator": "GRL 50, e2023GL106373: ITRF2020 horizontal velocity field, rigid plate-motion model precision 0.25 mm/yr WRMS (518 sites)"
+      },
       {
        "sourceId": "earthscope-iris",
        "locator": "GNSS velocity fields and plate models"
@@ -595,7 +599,7 @@
   },
   {
    "id": "q6",
-   "question": "GPS residuals on a plate may reveal:",
+   "question": "GPS residuals show a broad regional strain gradient across a plate interior, far from former ice sheets and active faults. This pattern most directly indicates:",
    "options": [
     "Rigid rotation with no residual strain",
     "Glacial rebound with no tectonic strain",
@@ -603,7 +607,7 @@
     "Intraplate deformation of the plate"
    ],
    "answerIndex": 3,
-   "explanation": "Misfit from rigid model maps strain.",
+   "explanation": "A broad interior strain gradient is intraplate deformation; glacial rebound is centred on formerly ice-loaded regions and decays away from them, so the stated pattern separates the two.",
    "claimIds": [
     "C12",
     "C05"
@@ -781,13 +785,17 @@
   {
    "sourceId": "marshak-earth-7e",
    "note": "Apparent polar wander"
+  },
+  {
+   "sourceId": "altamimi-itrf2020-pmm-2023",
+   "note": "ITRF2020 velocity field and plate-motion model precision (2023)"
   }
  ],
  "datedFacts": [
   {
-   "fact": "Decadal GNSS station velocities in EarthScope/IRIS velocity fields and plate models are precise to fractions of a millimetre per year",
-   "asOf": "2026",
-   "sourceId": "earthscope-iris"
+   "fact": "ITRF2020 horizontal station velocities at long-lived stable sites carry formal errors of fractions of a millimetre per year; its rigid plate-motion model fits the field to about 0.25 mm/yr WRMS",
+   "asOf": "ITRF2020 solution (Altamimi et al. 2023)",
+   "sourceId": "altamimi-itrf2020-pmm-2023"
   }
  ],
  "code": {

@@ -24,9 +24,16 @@ import { unitSettingKey } from './progress'
 export function EarthAstronomyLecturePlayer({
   unitId,
   ctx,
+  outline = [],
 }: {
   unitId: string
   ctx: SectionContext | null
+  /** Server-rendered lecture outline (unit section titles), shown in
+   * the static fallback before/without JS so the server-rendered
+   * page states what the lectures cover instead of an unresolved
+   * checking placeholder. Durations/chapters live in the R2 sidecar
+   * and are only claimed once fetched. */
+  outline?: string[]
 }) {
   const [token, setToken] = useState<string | null>(null)
   const [metadata, setMetadata] = useState<LectureMetadata | null>(null)
@@ -90,10 +97,36 @@ export function EarthAstronomyLecturePlayer({
   }
 
   if (!checked) {
+    // Server-rendered / no-JS state: an honest static fallback, not
+    // an unresolved checking placeholder. It states the lecture
+    // form and outline from server data; tier durations and chapter
+    // timestamps come from the media sidecar and appear once it
+    // loads in the browser (Study parity: metadata is never
+    // invented client-side).
     return (
       <section className="ea-card" aria-label="Lecture">
         <h2>Lecture</h2>
-        <p className="ea-meta">Checking for lecture media…</p>
+        <p className="ea-meta">
+          Short and deep narrated slide lectures with captions, chapter
+          seek, and a transcript load in your browser.
+        </p>
+        {outline.length > 0 && (
+          <>
+            <p className="ea-meta">Lecture outline:</p>
+            <ol className="ea-chapters">
+              {outline.map((title) => (
+                <li key={title}>{title}</li>
+              ))}
+            </ol>
+          </>
+        )}
+        <noscript>
+          <p className="ea-meta">
+            Lecture playback needs JavaScript; the reading, diagrams,
+            practice, cards, and quiz on this page cover the same
+            material without it.
+          </p>
+        </noscript>
       </section>
     )
   }

@@ -119,7 +119,7 @@
      ]
     },
     {
-     "text": "An isochrone is built by taking stellar models of many masses at one age and composition and plotting their predicted colours and magnitudes. Fitting means shifting that curve in magnitude for distance, in colour for reddening, and choosing age and metallicity until the model threads the observed sequences.",
+     "text": "An isochrone is built by taking stellar models of many masses at one age and composition and plotting their predicted colours and magnitudes. Fitting means shifting that curve in magnitude for distance (the distance modulus), in both colour and magnitude for dust \u2014 reddening moves it redward while extinction dims it, together the reddening vector, equivalently an apparent distance modulus that incorporates extinction \u2014 and choosing age and metallicity until the model threads the observed sequences.",
      "claimIds": [
       "C03"
      ],
@@ -476,15 +476,15 @@
  "quiz": [
   {
    "id": "q1",
-   "question": "A cluster with turnoff mass 3 solar masses is roughly:",
+   "question": "A cluster with turnoff mass 2 solar masses is roughly:",
    "options": [
-    "about 0.6 billion years old",
+    "about 1.8 billion years old",
     "about 6 billion years old",
-    "about 30 billion years old",
-    "about 1.9 billion years old"
+    "about 0.2 billion years old",
+    "about 20 billion years old"
    ],
    "answerIndex": 0,
-   "explanation": "t = 10 x 3^-2.5 Gyr = 10/15.6, about 0.64 Gyr. Dropping the exponent sign or using t proportional to 1/M gives the larger distractors.",
+   "explanation": "t = 10 x 2^-2.5 Gyr = 10/5.66, about 1.8 Gyr. Using t proportional to 1/M or dropping the exponent gives the larger distractors.",
    "claimIds": [
     "C02"
    ],

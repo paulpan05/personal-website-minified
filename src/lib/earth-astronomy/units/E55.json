@@ -14,8 +14,8 @@
  "summary": "Snowpack accumulates as snow water equivalent, ripens as it warms to zero degrees, and melts under an energy balance dominated by radiation and turbulent fluxes. Melt timing, rain-on-snow, and elevation bands control spring runoff and water supply.",
  "entry": {
   "invitation": "Winter storms bank water on mountains as snow, and spring spends it. The timing of that spending, early or late, gradual or in a flood, shapes rivers far downstream.",
-  "whyItMatters": "Snowmelt timing governs reservoir refill, irrigation supply, hydropower, and spring flood risk across western North America, the Alps, and High Mountain Asia. Warming shifts precipitation from snow to rain and melt earlier, compressing the runoff season.",
-  "shortAnswer": "Snowpack is measured as snow water equivalent, the depth of water obtained by melting it, because density varies from under 100 kilograms per cubic metre for fresh snow to over 400 for ripe spring pack. Accumulation through winter stores precipitation that would otherwise run off immediately. In spring the pack ripens in bulk: energy warms it toward zero degrees and fills its liquid-water holding capacity, after which additional energy produces meltwater that drains to streams — though preferential flow paths can deliver water through still-cold snow well before the whole pack is ripe. Melt energy comes mainly from net solar and longwave radiation, with sensible and latent heat fluxes dominating during warm storms, when rain-on-snow can release stored water plus rainfall in major floods. Elevation organizes everything: temperature falls about 6.5 degrees per kilometre, so melt begins low and migrates upslope over weeks, stretching the runoff season. Aspect, canopy shading, and dust or soot darkening the surface modify local melt rates severalfold. The centre timing — defined here as the date by which half the water-year runoff volume has passed a gauge (a half-volume date, distinct from the discharge-weighted centroid date, though the two are correlated) — has shifted earlier by days to weeks in many snow-dominated basins under warming, by one to four weeks in parts of western North America on this same half-volume statistic, with direct consequences for summer water availability.",
+  "whyItMatters": "Snowmelt timing governs reservoir refill, irrigation supply, hydropower, and spring flood risk across western North America, the Alps, and High Mountain Asia. Warming shifts precipitation from snow to rain and melt earlier; whether the runoff season shortens or stretches depends on the basin, since more winter rainfall and extended low-rate melting can redistribute discharge over a longer period even as timing shifts earlier.",
+  "shortAnswer": "Snowpack is measured as snow water equivalent, the depth of water obtained by melting it, because density varies from under 100 kilograms per cubic metre for fresh snow to over 400 for ripe spring pack. Accumulation through winter stores precipitation that would otherwise run off immediately. In spring the pack ripens in bulk: energy warms it toward zero degrees and fills its liquid-water holding capacity, after which additional energy produces meltwater that drains to streams — though preferential flow paths can deliver water through still-cold snow well before the whole pack is ripe. Melt energy comes mainly from net solar and longwave radiation, with sensible and latent heat fluxes dominating during warm storms, when rain-on-snow can release stored water plus rainfall in major floods. Elevation organizes everything: temperature falls about 6.5 degrees per kilometre, so melt begins low and migrates upslope over weeks, stretching the runoff season. Aspect, canopy shading, and dust or soot darkening the surface modify local melt rates severalfold. The centre timing — the discharge-weighted centroid date of water-year runoff, the centre-of-mass date Σt·Q/ΣQ (distinct from the half-volume date by which half the runoff volume has passed, though the two are correlated, and quoted shifts must name which statistic they use) — has shifted earlier by days to weeks in many snow-dominated basins under warming, by one to four weeks across much of western North America on this centroid statistic (Stewart, Cayan & Dettinger 2005), with direct consequences for summer water availability.",
   "canSay": [
    "Snow water equivalent, not snow depth, measures stored water.",
    "Bulk ripening toward an isothermal pack precedes free drainage in the simple model; preferential flow can route water through cold snow earlier.",
@@ -159,7 +159,7 @@
      ]
     },
     {
-     "text": "Rain-on-snow floods occur when warm storms deliver rain onto a ripe pack: rainfall adds water, condensation and sensible heat melt snow rapidly, and stored liquid water drains at once. Some of the largest floods in the Pacific Northwest and Alps are rain-on-snow events. Frozen or shallow packs behave differently, and the elevation band where rain replaces snow during the storm sets the contributing area.",
+     "text": "Rain-on-snow floods occur when warm storms deliver rain onto a ripe pack: rainfall adds water, condensation and sensible heat melt snow rapidly, and stored liquid water drains at once. Some of the largest floods in the Pacific Northwest are rain-on-snow events, and rain-on-snow has likewise caused severe floods in the Swiss Alps. Frozen or shallow packs behave differently, and the elevation band where rain replaces snow during the storm sets the contributing area.",
      "claimIds": [
       "C07"
      ],
@@ -167,6 +167,10 @@
       {
        "sourceId": "musselman-rainonsnow-2018",
        "locator": "Nature Climate Change 8, 808–812 (2018): rain-on-snow flood risk and mechanisms"
+      },
+      {
+       "sourceId": "wurzer-rainonsnow-2016",
+       "locator": "J. Hydrometeorol. 17, 1801–1815: >1000 historical rain-on-snow events at 116 Swiss Alps locations, severe-flood context"
       }
      ]
     },
@@ -201,14 +205,14 @@
      ]
     },
     {
-     "text": "Centre timing, defined here as the half-volume date by which half the water-year runoff volume passes a gauge, integrates accumulation and melt shifts into one comparable statistic; it is not identical to the discharge-weighted centroid (centre-of-mass) date, and quoted shifts must name which statistic they use. Gauge observations across western North America show earlier centre timing, by one to four weeks in many basins on the half-volume statistic, and IPCC assessments report earlier timing by days to weeks in many snow-dominated regions as warming raises the rain-snow transition elevation. Earlier runoff with unchanged annual volume still stresses summer supply because reservoirs must hold water longer.",
+     "text": "Centre timing, the discharge-weighted centroid (centre-of-mass) date Σt·Q/ΣQ of water-year runoff, integrates accumulation and melt shifts into one comparable statistic; it is not identical to the half-volume date by which half the runoff volume passes a gauge, and quoted shifts must name which statistic they use. Gauge observations across western North America show earlier centre timing, by one to four weeks in many basins on this centroid statistic (Stewart, Cayan & Dettinger 2005), and IPCC assessments report earlier timing by days to weeks in many snow-dominated regions as warming raises the rain-snow transition elevation. Earlier runoff with unchanged annual volume still stresses summer supply because reservoirs must hold water longer.",
      "claimIds": [
       "C10"
      ],
      "sourceRefs": [
       {
        "sourceId": "stewart-streamflow-2005",
-       "locator": "J. Climate 18, 1136–1155: centre timing, 1–4 week earlier shifts"
+       "locator": "J. Climate 18, 1136–1155: centre-of-mass (centroid) timing and fractional flows, 1–4 week earlier shifts, western North America"
       },
       {
        "sourceId": "ipcc-ar6",
@@ -289,8 +293,8 @@
      ],
      "sourceRefs": [
       {
-       "sourceId": "stewart-streamflow-2005",
-       "locator": "J. Climate 18, 1136–1155 (2005): centre-timing shifts and runoff timing uncertainty"
+       "sourceId": "dingman-hydrology-3e",
+       "locator": "snowmelt runoff forecasting: accumulation-based volume forecasts and timing uncertainty"
       }
      ]
     }
@@ -455,7 +459,7 @@
   {
    "id": "k9",
    "front": "What is centre timing and how is it shifting?",
-   "back": "Half-volume date of water-year runoff (distinct from the discharge-weighted centroid date); shifting earlier by days to weeks in many snow basins, one to four weeks in parts of western North America on this statistic.",
+   "back": "Discharge-weighted centroid (centre-of-mass) date Σt·Q/ΣQ of water-year runoff, distinct from the half-volume date; shifting earlier by days to weeks in many snow basins, one to four weeks in parts of western North America on this centroid statistic (Stewart et al. 2005).",
    "claimIds": [
     "C10"
    ],
@@ -484,15 +488,15 @@
  "quiz": [
   {
    "id": "q1",
-   "question": "One metre of snow at density 300 kg/m³ stores water equivalent of:",
+   "question": "A snowpack 0.8 metres deep at density 350 kg/m³ stores water equivalent of:",
    "options": [
-    "30 millimetres of water",
-    "300 millimetres of water",
-    "100 millimetres of water",
-    "1000 millimetres of water"
+    "35 millimetres of water",
+    "280 millimetres of water",
+    "140 millimetres of water",
+    "800 millimetres of water"
    ],
    "answerIndex": 1,
-   "explanation": "Depth times density ratio gives 0.3 m of water.",
+   "explanation": "Depth times density ratio: 0.8 m × 350/1000 = 0.28 m of water, 280 millimetres.",
    "claimIds": [
     "C01"
    ],
@@ -507,10 +511,10 @@
    "id": "q2",
    "question": "In the bulk ripening model, before meltwater drains freely a cold snowpack first:",
    "options": [
-    "Refreeze at the surface layer",
-    "Warm to zero and retain liquid",
-    "Lose its surface albedo fully",
-    "Compact to glacier ice density"
+    "refreezes at the surface layer",
+    "warms to zero and retains liquid",
+    "loses its surface albedo fully",
+    "compacts to glacier-ice density"
    ],
    "answerIndex": 1,
    "explanation": "Bulk ripening removes cold content and fills holding capacity; preferential flow can bypass cold snow, so this is a model average, not a universal gate.",
@@ -778,11 +782,15 @@
   {
    "sourceId": "mote-snowpack-2018",
    "note": "Observed western US snowpack declines (2018)"
+  },
+  {
+   "sourceId": "wurzer-rainonsnow-2016",
+   "note": "Rain-on-snow runoff formation and severe floods in the Swiss Alps (2016)"
   }
  ],
  "datedFacts": [
   {
-   "fact": "Centre timing (half-volume date) of runoff has shifted earlier by days to weeks in many snow-dominated regions, and by one to four weeks in parts of western North America on the same half-volume statistic",
+   "fact": "Centre timing (discharge-weighted centroid date) of runoff has shifted earlier by days to weeks in many snow-dominated regions, and by one to four weeks in parts of western North America on that centroid statistic",
    "asOf": "Stewart et al. (2005) gauge analysis; assessed in IPCC AR6 WG1 (2021), ch. 9",
    "sourceId": "stewart-streamflow-2005"
   }
