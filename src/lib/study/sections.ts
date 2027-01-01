@@ -347,6 +347,16 @@ export const LITERATURE_DEF = {
 } as const
 
 
+export const FAITHTECH_DEF = {
+  id: 'faithtech',
+  label: 'Faith Tech',
+  navLabel: 'Faith Tech',
+  route: '/',
+  navGroup: 'Faith Tech',
+  blurb:
+    'Technology in service of the church: theology, Bible software, AI ethics, media, missions, discipleship, privacy, and tentmaking.',
+} as const
+
 /** Sections with card/quiz progress in /api/state (library has no units/plans). */
 /** Math (Wave A, Dec 31 2026): own product on math.* hosts, NOT a
  * Study-hub section; assessment membership reuses /api/state
@@ -393,6 +403,7 @@ export type AssessmentSection =
   | typeof BIOLOGY_DEF.id
   | typeof LITERATURE_DEF.id
   | typeof ART_DEF.id
+  | typeof FAITHTECH_DEF.id
 
 export const ASSESSMENT_SECTIONS: AssessmentSection[] = [
   ...STUDY_SECTIONS,
@@ -406,6 +417,7 @@ export const ASSESSMENT_SECTIONS: AssessmentSection[] = [
   BIOLOGY_DEF.id,
   LITERATURE_DEF.id,
   ART_DEF.id,
+  FAITHTECH_DEF.id,
 ]
 
 export function isAssessmentSection(
@@ -422,7 +434,8 @@ export function isAssessmentSection(
     value === MATH_DEF.id ||
     value === BIOLOGY_DEF.id ||
     value === LITERATURE_DEF.id ||
-    value === ART_DEF.id
+    value === ART_DEF.id ||
+    value === FAITHTECH_DEF.id
   )
 }
 

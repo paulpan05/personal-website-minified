@@ -2,6 +2,7 @@ import { handleDraftGet, handleDraftPost } from '@/lib/study/drafts-handler'
 import {
   isApologeticsServingHost,
   isHistoryServingHost,
+  isFaithTechServingHost,
   isMathServingHost,
   isStudyServingHost,
 } from '@/lib/study/hosts'
@@ -19,7 +20,8 @@ function hostBlock(request: Request): Response | null {
     isStudyServingHost(host) ||
     isApologeticsServingHost(host) ||
     isHistoryServingHost(host) ||
-    isMathServingHost(host)
+    isMathServingHost(host) ||
+    isFaithTechServingHost(host)
   )
     ? null
     : Response.json({ error: 'not found' }, { status: 404 })

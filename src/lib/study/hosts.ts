@@ -40,6 +40,10 @@ export const LITERATURE_HOSTS = [
 	"literature.panpaul.com",
 ] as const;
 export const ART_HOSTS = ["art.paulpan.net", "art.panpaul.com"] as const;
+export const FAITHTECH_HOSTS = [
+	"faithtech.paulpan.net",
+	"faithtech.panpaul.com",
+] as const;
 export const TRAVEL_HOSTS = [
 	"travel.paulpan.net",
 	"travel.panpaul.com",
@@ -61,6 +65,7 @@ export const CANONICAL_MATH_ORIGIN = "https://math.paulpan.net";
 export const CANONICAL_BIOLOGY_ORIGIN = "https://biology.paulpan.net";
 export const CANONICAL_LITERATURE_ORIGIN = "https://literature.paulpan.net";
 export const CANONICAL_ART_ORIGIN = "https://art.paulpan.net";
+export const CANONICAL_FAITHTECH_ORIGIN = "https://faithtech.paulpan.net";
 
 /** Bare hostname: lowercase, port stripped. */
 function bareHost(host: string): string {
@@ -175,6 +180,16 @@ export function cookingHostForMainHost(host: string): string | null {
 	return null;
 }
 
+/** Faith Tech subdomain paired with a main host. */
+export function faithtechHostForMainHost(host: string): string | null {
+	const h = bareHost(host);
+	if (h === "paulpan.net" || h === "www.paulpan.net")
+		return "faithtech.paulpan.net";
+	if (h === "panpaul.com" || h === "www.panpaul.com")
+		return "faithtech.panpaul.com";
+	return null;
+}
+
 export interface MainSite {
 	/** Bare main domain for this host, e.g. "panpaul.com". */
 	domain: string;
@@ -200,6 +215,8 @@ export interface MainSite {
 	literatureHref: string;
 	/** Art origin paired with that domain. */
 	artHref: string;
+	/** Faith Tech origin paired with that domain. */
+	faithtechHref: string;
 	/** Sites Hub URL paired with that domain. */
 	sitesHubHref: string;
 }
@@ -227,7 +244,8 @@ export function mainSiteForHost(host: string): MainSite {
 		h === "travel.panpaul.com" ||
 		h === "math.panpaul.com" ||
 		h === "literature.panpaul.com" ||
-		h === "art.panpaul.com"
+		h === "art.panpaul.com" ||
+		h === "faithtech.panpaul.com"
 			? "panpaul.com"
 			: "paulpan.net";
 	return {
@@ -243,6 +261,7 @@ export function mainSiteForHost(host: string): MainSite {
 		biologyHref: `https://biology.${domain}`,
 		literatureHref: `https://literature.${domain}`,
 		artHref: `https://art.${domain}`,
+		faithtechHref: `https://faithtech.${domain}`,
 		sitesHubHref: `https://${domain}${SITES_HUB_ROUTE}`,
 	};
 }
@@ -284,6 +303,10 @@ export function isLiteratureHost(host: string): boolean {
 
 export function isArtHost(host: string): boolean {
 	return (ART_HOSTS as readonly string[]).includes(bareHost(host));
+}
+
+export function isFaithTechHost(host: string): boolean {
+	return (FAITHTECH_HOSTS as readonly string[]).includes(bareHost(host));
 }
 
 export function isTravelHost(host: string): boolean {
@@ -460,14 +483,21 @@ export function isAuthServingHost(host: string): boolean {
 		isBiologyHost(h) ||
 		isLiteratureHost(h) ||
 		isArtHost(h) ||
+		isFaithTechHost(h) ||
 		isDevServingHost(h)
 	);
+}
+
+/** Hosts allowed to serve faithtech pages/APIs. */
+export function isFaithTechServingHost(host: string): boolean {
+	const h = bareHost(host);
+	return isFaithTechHost(h) || isDevServingHost(h);
 }
 
 /** Which app a host belongs to, for host-aware copy/metadata. */
 export function surfaceForHost(
 	host: string,
-): "study" | "cooking" | "etch" | "apologetics" | "geography" | "history" | "math" | "biology" | "literature" | "art" | null {
+): "study" | "cooking" | "etch" | "apologetics" | "geography" | "history" | "math" | "biology" | "literature" | "art" | "faithtech" | null {
 	if (isMathHost(host)) return "math";
 	if (isCookingHost(host)) return "cooking";
 	if (isEtchHost(host)) return "etch";
@@ -477,6 +507,7 @@ export function surfaceForHost(
 	if (isHistoryHost(host)) return "history";
 	if (isLiteratureHost(host)) return "literature";
 	if (isArtHost(host)) return "art";
+	if (isFaithTechHost(host)) return "faithtech";
 	if (isStudyHost(host)) return "study";
 	return null;
 }
@@ -659,6 +690,12 @@ export function mathUnitHref(
 	unitId: string,
 ): string {
 	return `${mathSectionHref(host, sectionId)}/${unitId}`;
+}
+
+/** Faith Tech home on dev/preview hosts; real hosts serve it at `/`. */
+export const FAITHTECH_PREVIEW_HOME_ROUTE = "/faithtech";
+export function faithtechHomeHref(host: string): string {
+	return isFaithTechHost(host) ? "/" : FAITHTECH_PREVIEW_HOME_ROUTE;
 }
 
 /**

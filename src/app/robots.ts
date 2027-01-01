@@ -9,6 +9,7 @@ import {
   isHistoryHost,
   isMathHost,
   isLiteratureHost,
+  isFaithTechHost,
   isTravelHost,
   mainSiteForHost,
 } from '@/lib/study/hosts'
@@ -42,7 +43,8 @@ export default async function robots(): Promise<MetadataRoute.Robots> {
     isMathHost(host) ||
     isBiologyHost(host) ||
     isLiteratureHost(host) ||
-    isArtHost(host)
+    isArtHost(host) ||
+    isFaithTechHost(host)
   ) {
     // Public-but-noindex surfaces: crawling allowed so the
     // per-page noindex is seen; no sitemap advertised.

@@ -1,4 +1,5 @@
 import { parseApologeticsLectureKey } from '@/lib/apologetics/lecture'
+import { parseFaithtechLectureKey } from '@/lib/faithtech/lecture'
 import { parseGeographyLectureKey } from '@/lib/geography/lecture'
 import { parseBiologyLectureKey } from '@/lib/biology/lecture'
 import { parseLiteratureLectureKey } from '@/lib/literature/lecture'
@@ -12,6 +13,7 @@ import {
   historyApiHostBlock,
   literatureApiHostBlock,
   artApiHostBlock,
+  faithtechApiHostBlock,
   mathApiHostBlock,
   studyApiHostBlock,
 } from '@/lib/study/host-guard'
@@ -92,6 +94,11 @@ function scopeDir(scope: string): string | null {
       ? parsed.key.slice(0, parsed.key.lastIndexOf('/'))
       : null
   }
+  if (parts[0] === 'faithtech') {
+    if (parts.length !== 3) return null
+    const parsed = parseFaithtechLectureKey(parts[1], parts[2], 'lecture.mp4')
+    return parsed ? parsed.key.slice(0, parsed.key.lastIndexOf('/')) : null
+  }
   if (parts.length !== 3) return null
   const [kind, a, b] = parts
   if (kind === 'biology') {
@@ -134,6 +141,8 @@ export async function GET(request: Request): Promise<Response> {
               ? literatureApiHostBlock(request)
               : scope.startsWith('art:')
                 ? artApiHostBlock(request)
+                : scope.startsWith('faithtech:')
+                  ? faithtechApiHostBlock(request)
                 : studyApiHostBlock(request)
   if (block) return block
   if (rateLimited(request)) {

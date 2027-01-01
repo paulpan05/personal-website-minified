@@ -50,6 +50,7 @@ function isEtchRoute(pathname: string): boolean {
     'biology',
     'literature',
     'art',
+    'faithtech',
     'destinations',
     'knowledge',
     'source-packs',
@@ -94,6 +95,10 @@ function isLiteratureRoute(pathname: string): boolean {
 /** Routes that only exist on art-serving hosts. */
 function isArtRoute(pathname: string): boolean {
   return pathname === '/art' || pathname.startsWith('/art/')
+}
+
+function isFaithTechRoute(pathname: string): boolean {
+  return pathname === '/faithtech' || pathname.startsWith('/faithtech/')
 }
 
 /** Routes that only exist on travel hosts (+ localhost dev). */
@@ -1152,6 +1157,30 @@ function MathNav({
   )
 }
 
+function FaithTechNav({ parentSite, homeHref }: { parentSite: ParentSite; homeHref: string }) {
+  const pathname = usePathname()
+  const [menuOpen, setMenuOpen] = useState(false)
+  const [menuPathname, setMenuPathname] = useState(pathname)
+  if (pathname !== menuPathname) { setMenuPathname(pathname); setMenuOpen(false) }
+  const homeActive = pathname === homeHref
+  return (
+    <nav className="site-nav study-nav faithtech-nav" aria-label="Faith Tech"
+      onKeyDown={(e) => { if (e.key === 'Escape') setMenuOpen(false) }}>
+      <Link href={homeHref} className={`site-wordmark${homeActive ? ' active' : ''}`} aria-current={homeActive ? 'page' : undefined}>Faith Tech</Link>
+      <span id="faithtech-nav-menu" className={`site-links${menuOpen ? ' open' : ''}`} onClick={() => setMenuOpen(false)}>
+        <Link href={homeHref} aria-current={homeActive ? 'page' : undefined} className={[homeActive ? 'active' : '', 'collapsible'].join(' ').trim()}>Sections</Link>
+        <Link href="/faithtech/glossary" className="collapsible">Glossary</Link>
+        <Link href="/faithtech/sources" className="collapsible">Sources</Link>
+        <AccountLink />
+        <a className="study-external collapsible" href={parentSite.href}>{parentSite.hubLabel} <span aria-hidden="true">↗</span></a>
+      </span>
+      <button type="button" className="nav-toggle" aria-expanded={menuOpen} aria-controls="faithtech-nav-menu" onClick={() => setMenuOpen((o) => !o)}>
+        Menu <span aria-hidden="true">▾</span>
+      </button>
+    </nav>
+  )
+}
+
 function MathFooter({
   parentSite,
   homeHref,
@@ -1276,6 +1305,23 @@ function LiteratureFooter({
   )
 }
 
+
+function FaithTechFooter({ parentSite, homeHref, mainSite }: { parentSite: ParentSite; homeHref: string; mainSite: MainSite }) {
+  return (
+    <footer className="site-footer study-footer faithtech-footer">
+      <Link href={homeHref} className="site-wordmark" aria-label="Faith Tech home">Faith Tech</Link>
+      <nav className="site-links" aria-label="Faith Tech footer">
+        <Link href={homeHref}>Sections</Link>
+        <Link href="/faithtech/glossary">Glossary</Link>
+        <Link href="/faithtech/sources">Sources</Link>
+        <Link href="/privacy">Privacy</Link>
+        <a href={mainSite.apologeticsHref}>Apologetics</a>
+        <a href={mainSite.studyHref}>Study</a>
+        <a href={parentSite.href}>{parentSite.hubLabel} <span aria-hidden="true">↗</span></a>
+      </nav>
+    </footer>
+  )
+}
 
 function TravelNav({ parentSite }: { parentSite: ParentSite }) {
   const pathname = usePathname()
@@ -1463,6 +1509,8 @@ export default function SiteChrome({
   literatureHomeHref,
   artHost,
   artHomeHref,
+  faithtechHost,
+  faithtechHomeHref,
   travelHost,
   parentSite,
   mainSite,
@@ -1497,6 +1545,8 @@ export default function SiteChrome({
   artHost: boolean
   /** Art home: `/` on its hosts, `/art` on previews. */
   artHomeHref: string
+  faithtechHost: boolean
+  faithtechHomeHref: string
   /** Travel portal host: private chrome, no main-site listing. */
   travelHost: boolean
   parentSite: ParentSite
@@ -1507,22 +1557,27 @@ export default function SiteChrome({
   const travel = travelHost || isTravelRoute(pathname)
   const cooking = !travel && (cookingHost || isCookingRoute(pathname))
   const writing = !cooking && (writingHost || isWritingRoute(pathname))
+  const faithtech =
+    !cooking && !writing && (faithtechHost || isFaithTechRoute(pathname))
   const apologetics =
-    !cooking && !writing && (apologeticsHost || isApologeticsRoute(pathname))
+    !cooking && !writing && !faithtech && (apologeticsHost || isApologeticsRoute(pathname))
   const geography =
     !cooking &&
     !writing &&
+    !faithtech &&
     !apologetics &&
     (geographyHost || isGeographyRoute(pathname))
   const history =
     !cooking &&
     !writing &&
+    !faithtech &&
     !apologetics &&
     !geography &&
     (historyHost || isHistoryRoute(pathname))
   const math =
     !cooking &&
     !writing &&
+    !faithtech &&
     !apologetics &&
     !geography &&
     !history &&
@@ -1530,6 +1585,7 @@ export default function SiteChrome({
   const biology =
     !cooking &&
     !writing &&
+    !faithtech &&
     !apologetics &&
     !geography &&
     !history &&
@@ -1537,6 +1593,7 @@ export default function SiteChrome({
   const literature =
     !cooking &&
     !writing &&
+    !faithtech &&
     !apologetics &&
     !geography &&
     !history &&
@@ -1545,6 +1602,7 @@ export default function SiteChrome({
   const art =
     !cooking &&
     !writing &&
+    !faithtech &&
     !apologetics &&
     !geography &&
     !history &&
@@ -1554,6 +1612,7 @@ export default function SiteChrome({
   const etch =
     !cooking &&
     !writing &&
+    !faithtech &&
     !apologetics &&
     !geography &&
     !history &&
@@ -1565,6 +1624,7 @@ export default function SiteChrome({
   const study =
     !cooking &&
     !writing &&
+    !faithtech &&
     !apologetics &&
     !geography &&
     !history &&
@@ -1582,6 +1642,8 @@ export default function SiteChrome({
         <CookingNav parentSite={parentSite} />
       ) : writing ? (
         <WritingNav parentSite={parentSite} homeHref={writingHomeHref} />
+      ) : faithtech ? (
+        <FaithTechNav parentSite={parentSite} homeHref={faithtechHomeHref} />
       ) : apologetics ? (
         <ApologeticsNav parentSite={parentSite} homeHref={apologeticsHomeHref} />
       ) : geography ? (
@@ -1610,6 +1672,8 @@ export default function SiteChrome({
         <CookingFooter parentSite={parentSite} />
       ) : writing ? (
         <WritingFooter parentSite={parentSite} homeHref={writingHomeHref} />
+      ) : faithtech ? (
+        <FaithTechFooter parentSite={parentSite} homeHref={faithtechHomeHref} mainSite={mainSite} />
       ) : apologetics ? (
         <ApologeticsFooter
           parentSite={parentSite}
@@ -1668,6 +1732,7 @@ export default function SiteChrome({
           mathHref={mainSite.mathHref}
           biologyHref={mainSite.biologyHref}
           artHref={mainSite.artHref}
+          faithtechHref={mainSite.faithtechHref}
         />
       )}
     </>

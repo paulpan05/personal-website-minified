@@ -12,6 +12,7 @@ import {
   isHistoryServingHost,
   isMathServingHost,
   isLiteratureServingHost,
+  isFaithTechServingHost,
   isStudyServingHost,
   isTravelServingHost,
   isWritingHost,
@@ -138,6 +139,14 @@ export async function assertArtHost(): Promise<void> {
 /** 404 response for Art APIs on other hosts, else null. */
 export function artApiHostBlock(request: Request): Response | null {
   return apiHostBlock(request, isArtServingHost)
+}
+
+/** 404 faithtech pages on non-faithtech hosts. */
+export async function assertFaithTechHost(): Promise<void> {
+  if (!isFaithTechServingHost(await requestHost())) notFound()
+}
+export function faithtechApiHostBlock(request: Request): Response | null {
+  return apiHostBlock(request, isFaithTechServingHost)
 }
 
 /** 404 cooking pages on non-cooking hosts (main/study unaffected). */
