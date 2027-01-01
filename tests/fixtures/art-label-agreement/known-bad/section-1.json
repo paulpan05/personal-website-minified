@@ -1,0 +1,270 @@
+{
+ "section": 1,
+ "title": "Fixture Section 1",
+ "units": [
+  {
+   "id": "bronze-casting",
+   "section": 1,
+   "title": "Bronze Casting: Lost Wax",
+   "outcome": "Explain stained glass and glass.",
+   "entry": "Stained Glass: Light and Lead studies stained glass. Chartres Cathedral exemplifies stained glass: glass lead came cathedral window grisaille. The glass and lead define how stained glass works in practice, and Chartres Cathedral shows came clearly. Stained Glass: Light and Lead studies stained glass. Chartres Cathedral exemplifies stained glass: glass lead came cathedral window grisaille. The glass and lead define how stained glass works in practice, and Chartres Cathedral shows came clearly. Stained Glass: Light and Lead studies stained glass. Chartres Cathedral exemplifies stained glass: glass lead came cathedral window grisaille. The glass and lead define how stained glass works in practice, and Chartres Cathedral shows came clearly. ",
+   "study": [
+    {
+     "heading": "Stained Glass basics",
+     "bullets": [
+      {
+       "text": "Stained Glass: Light and Lead studies stained glass. Chartres Cathedral exemplifies stained glass: glass lead came cathedral window grisaille. The glass and lead define how stained glass works in practice, and Chartres Cathedral shows came clearly. Stained Glass: Light and Lead studies stained glass. Chartres Cathedral exemplifies stained glass: glass lead came cathedral window grisaille. The glass and lead define how stained glass works in practice, and Chartres Cathedral shows came clearly. Stained Glass: Light and Lead studies stained glass. Chartres Cathedral exemplifies stained glass: glass lead came cathedral window grisaille. The glass and lead define how stained glass works in practice, and Chartres Cathedral shows came clearly. "
+      }
+     ]
+    }
+   ],
+   "cards": [
+    {
+     "front": "What defines stained glass?",
+     "back": "glass and lead, as in Chartres Cathedral."
+    }
+   ],
+   "quiz": [
+    {
+     "question": "Which belongs to stained glass?",
+     "options": [
+      "glass",
+      "unrelated",
+      "other",
+      "none"
+     ],
+     "answerIndex": 0,
+     "explanation": "glass defines stained glass."
+    }
+   ],
+   "practice": {
+    "prompt": "Analyse stained glass via glass.",
+    "materials": "Chartres Cathedral",
+    "rubric": [
+     "Names glass"
+    ],
+    "modelAnswer": "Chartres Cathedral shows glass lead came cathedral window grisaille."
+   },
+   "lecture": {
+    "shortBeats": [],
+    "deepBeats": [],
+    "shortScript": [
+     {
+      "beat": "Slide: stained glass glass; explain lead.",
+      "narration": "stained glass centres on glass and lead. Chartres Cathedral demonstrates glass lead came cathedral window grisaille.",
+      "slideTitle": "Stained Glass Glass",
+      "slideBullets": [
+       "glass in stained glass"
+      ]
+     },
+     {
+      "beat": "Slide: stained glass lead; explain came.",
+      "narration": "stained glass centres on lead and came. Chartres Cathedral demonstrates glass lead came cathedral window grisaille.",
+      "slideTitle": "Stained Glass Lead",
+      "slideBullets": [
+       "lead in stained glass"
+      ]
+     },
+     {
+      "beat": "Slide: stained glass came; explain cathedral.",
+      "narration": "stained glass centres on came and cathedral. Chartres Cathedral demonstrates glass lead came cathedral window grisaille.",
+      "slideTitle": "Stained Glass Came",
+      "slideBullets": [
+       "came in stained glass"
+      ]
+     },
+     {
+      "beat": "Slide: stained glass cathedral; explain window.",
+      "narration": "stained glass centres on cathedral and window. Chartres Cathedral demonstrates glass lead came cathedral window grisaille.",
+      "slideTitle": "Stained Glass Cathedral",
+      "slideBullets": [
+       "cathedral in stained glass"
+      ]
+     }
+    ],
+    "deepScript": [
+     {
+      "beat": "Slide: stained glass glass; explain lead.",
+      "narration": "stained glass centres on glass and lead. Chartres Cathedral demonstrates glass lead came cathedral window grisaille.",
+      "slideTitle": "Stained Glass Glass",
+      "slideBullets": [
+       "glass in stained glass"
+      ]
+     },
+     {
+      "beat": "Slide: stained glass lead; explain came.",
+      "narration": "stained glass centres on lead and came. Chartres Cathedral demonstrates glass lead came cathedral window grisaille.",
+      "slideTitle": "Stained Glass Lead",
+      "slideBullets": [
+       "lead in stained glass"
+      ]
+     },
+     {
+      "beat": "Slide: stained glass came; explain cathedral.",
+      "narration": "stained glass centres on came and cathedral. Chartres Cathedral demonstrates glass lead came cathedral window grisaille.",
+      "slideTitle": "Stained Glass Came",
+      "slideBullets": [
+       "came in stained glass"
+      ]
+     },
+     {
+      "beat": "Slide: stained glass cathedral; explain window.",
+      "narration": "stained glass centres on cathedral and window. Chartres Cathedral demonstrates glass lead came cathedral window grisaille.",
+      "slideTitle": "Stained Glass Cathedral",
+      "slideBullets": [
+       "cathedral in stained glass"
+      ]
+     },
+     {
+      "beat": "Slide: stained glass window; explain grisaille.",
+      "narration": "stained glass centres on window and grisaille. Chartres Cathedral demonstrates glass lead came cathedral window grisaille.",
+      "slideTitle": "Stained Glass Window",
+      "slideBullets": [
+       "window in stained glass"
+      ]
+     },
+     {
+      "beat": "Slide: stained glass grisaille; explain glass.",
+      "narration": "stained glass centres on grisaille and glass. Chartres Cathedral demonstrates glass lead came cathedral window grisaille.",
+      "slideTitle": "Stained Glass Grisaille",
+      "slideBullets": [
+       "grisaille in stained glass"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "woodcut-print-copy",
+   "section": 1,
+   "title": "Woodcut Print: Block and Gouge",
+   "outcome": "Explain ink landscape and ink.",
+   "entry": "Ink Landscape: Brush and Wash studies ink landscape. Fan Kuan exemplifies ink landscape: ink brush wash scroll mountain mist. The ink and brush define how ink landscape works in practice, and Fan Kuan shows wash clearly. Ink Landscape: Brush and Wash studies ink landscape. Fan Kuan exemplifies ink landscape: ink brush wash scroll mountain mist. The ink and brush define how ink landscape works in practice, and Fan Kuan shows wash clearly. Ink Landscape: Brush and Wash studies ink landscape. Fan Kuan exemplifies ink landscape: ink brush wash scroll mountain mist. The ink and brush define how ink landscape works in practice, and Fan Kuan shows wash clearly. ",
+   "study": [
+    {
+     "heading": "Ink Landscape basics",
+     "bullets": [
+      {
+       "text": "Ink Landscape: Brush and Wash studies ink landscape. Fan Kuan exemplifies ink landscape: ink brush wash scroll mountain mist. The ink and brush define how ink landscape works in practice, and Fan Kuan shows wash clearly. Ink Landscape: Brush and Wash studies ink landscape. Fan Kuan exemplifies ink landscape: ink brush wash scroll mountain mist. The ink and brush define how ink landscape works in practice, and Fan Kuan shows wash clearly. Ink Landscape: Brush and Wash studies ink landscape. Fan Kuan exemplifies ink landscape: ink brush wash scroll mountain mist. The ink and brush define how ink landscape works in practice, and Fan Kuan shows wash clearly. "
+      }
+     ]
+    }
+   ],
+   "cards": [
+    {
+     "front": "What defines ink landscape?",
+     "back": "ink and brush, as in Fan Kuan."
+    }
+   ],
+   "quiz": [
+    {
+     "question": "Which belongs to ink landscape?",
+     "options": [
+      "ink",
+      "unrelated",
+      "other",
+      "none"
+     ],
+     "answerIndex": 0,
+     "explanation": "ink defines ink landscape."
+    }
+   ],
+   "practice": {
+    "prompt": "Analyse ink landscape via ink.",
+    "materials": "Fan Kuan",
+    "rubric": [
+     "Names ink"
+    ],
+    "modelAnswer": "Fan Kuan shows ink brush wash scroll mountain mist."
+   },
+   "lecture": {
+    "shortBeats": [],
+    "deepBeats": [],
+    "shortScript": [
+     {
+      "beat": "Slide: ink landscape ink; explain brush.",
+      "narration": "ink landscape centres on ink and brush. Fan Kuan demonstrates ink brush wash scroll mountain mist.",
+      "slideTitle": "Ink Landscape Ink",
+      "slideBullets": [
+       "ink in ink landscape"
+      ]
+     },
+     {
+      "beat": "Slide: ink landscape brush; explain wash.",
+      "narration": "ink landscape centres on brush and wash. Fan Kuan demonstrates ink brush wash scroll mountain mist.",
+      "slideTitle": "Ink Landscape Brush",
+      "slideBullets": [
+       "brush in ink landscape"
+      ]
+     },
+     {
+      "beat": "Slide: ink landscape wash; explain scroll.",
+      "narration": "ink landscape centres on wash and scroll. Fan Kuan demonstrates ink brush wash scroll mountain mist.",
+      "slideTitle": "Ink Landscape Wash",
+      "slideBullets": [
+       "wash in ink landscape"
+      ]
+     },
+     {
+      "beat": "Slide: ink landscape scroll; explain mountain.",
+      "narration": "ink landscape centres on scroll and mountain. Fan Kuan demonstrates ink brush wash scroll mountain mist.",
+      "slideTitle": "Ink Landscape Scroll",
+      "slideBullets": [
+       "scroll in ink landscape"
+      ]
+     }
+    ],
+    "deepScript": [
+     {
+      "beat": "Slide: ink landscape ink; explain brush.",
+      "narration": "ink landscape centres on ink and brush. Fan Kuan demonstrates ink brush wash scroll mountain mist.",
+      "slideTitle": "Ink Landscape Ink",
+      "slideBullets": [
+       "ink in ink landscape"
+      ]
+     },
+     {
+      "beat": "Slide: ink landscape brush; explain wash.",
+      "narration": "ink landscape centres on brush and wash. Fan Kuan demonstrates ink brush wash scroll mountain mist.",
+      "slideTitle": "Ink Landscape Brush",
+      "slideBullets": [
+       "brush in ink landscape"
+      ]
+     },
+     {
+      "beat": "Slide: ink landscape wash; explain scroll.",
+      "narration": "ink landscape centres on wash and scroll. Fan Kuan demonstrates ink brush wash scroll mountain mist.",
+      "slideTitle": "Ink Landscape Wash",
+      "slideBullets": [
+       "wash in ink landscape"
+      ]
+     },
+     {
+      "beat": "Slide: ink landscape scroll; explain mountain.",
+      "narration": "ink landscape centres on scroll and mountain. Fan Kuan demonstrates ink brush wash scroll mountain mist.",
+      "slideTitle": "Ink Landscape Scroll",
+      "slideBullets": [
+       "scroll in ink landscape"
+      ]
+     },
+     {
+      "beat": "Slide: ink landscape mountain; explain mist.",
+      "narration": "ink landscape centres on mountain and mist. Fan Kuan demonstrates ink brush wash scroll mountain mist.",
+      "slideTitle": "Ink Landscape Mountain",
+      "slideBullets": [
+       "mountain in ink landscape"
+      ]
+     },
+     {
+      "beat": "Slide: ink landscape mist; explain ink.",
+      "narration": "ink landscape centres on mist and ink. Fan Kuan demonstrates ink brush wash scroll mountain mist.",
+      "slideTitle": "Ink Landscape Mist",
+      "slideBullets": [
+       "mist in ink landscape"
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}
