@@ -10,6 +10,7 @@ import { DISTRIBUTED_RUBRICS } from '@/lib/study/distributed-deep/rubrics'
 import { AGENTIC_RUBRICS } from '@/lib/study/agentic-engineering/content'
 import { PLATFORM_RUBRICS } from '@/lib/study/agentic-platforms/content'
 import { APOLOGETICS_RUBRICS } from '@/lib/apologetics/content'
+import { HISTORY_RUBRICS } from '@/lib/history/content'
 import { LITERATURE_RUBRICS } from '@/lib/literature/content'
 
 /**
@@ -23,6 +24,7 @@ import { LITERATURE_RUBRICS } from '@/lib/literature/content'
  */
 export const RUBRICS_BY_SECTION: Record<StudySection, PromptRubric[]> & {
   apologetics: PromptRubric[]
+  history: PromptRubric[]
   literature: PromptRubric[]
 } = {
   'system-design': SYSTEM_DESIGN_RUBRICS,
@@ -36,6 +38,7 @@ export const RUBRICS_BY_SECTION: Record<StudySection, PromptRubric[]> & {
   'agentic-engineering': AGENTIC_RUBRICS,
   'agentic-platforms': PLATFORM_RUBRICS,
   apologetics: APOLOGETICS_RUBRICS,
+  history: HISTORY_RUBRICS,
   literature: LITERATURE_RUBRICS,
 }
 

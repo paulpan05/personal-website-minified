@@ -20,6 +20,7 @@ import {
 import {
   isApologeticsHost,
   isEtchHost,
+  isHistoryHost,
   isMathHost,
   isLiteratureHost,
   isStudyHost,
@@ -53,12 +54,14 @@ function surfaceSectionAllowed(
   const host = request.headers.get('host') ?? ''
   if (isEtchHost(host)) return section === 'big-ideas'
   if (isApologeticsHost(host)) return section === 'apologetics'
+  if (isHistoryHost(host)) return section === 'history'
   if (isMathHost(host)) return section === 'math'
   if (isLiteratureHost(host)) return section === 'literature'
   if (isStudyHost(host)) {
     return (
       section !== 'big-ideas' &&
       section !== 'apologetics' &&
+      section !== 'history' &&
       section !== 'math' &&
       section !== 'literature'
     )
@@ -74,7 +77,9 @@ function rubricEnabled(section: AssessmentSection): boolean {
   return (
     (isStudySection(section) &&
       sectionDef(section).practiceKinds.includes('rubric')) ||
-    ((section === 'apologetics' || section === 'literature') &&
+    ((section === 'apologetics' ||
+      section === 'history' ||
+      section === 'literature') &&
       sectionHasRubrics(section))
   )
 }

@@ -372,6 +372,26 @@ Workers via OpenNext. Canonical origin:
   research via cloud browser, owner logs in himself if auth
   blocks; no paid keys, no signups by Muse. Full detail:
   `docs/travel.md`.
+## History
+
+- History at history.paulpan.net + history.panpaul.com root
+  (home `/`, units `/history/<unit>` with cards/quiz/practice,
+  review `/history/review`; preview home `/history` on
+  dev/preview hosts only); other real hosts 404 those paths,
+  history hosts 404 other apps' paths. Public signed-out,
+  noindex, Sites Hub + footer domain-paired, not main nav.
+  Progress key `history` (assessment section only, distinct from
+  the Study attempt-history log / Language Library); `/api/state`
+  surface-scoped. Typed data in `src/lib/history/` (section
+  registry holds the planned curriculum, counts derived, per-item
+  citations, coverage-derived quiz, gates in `gates.ts` +
+  `tests/history-surface.spec.ts`). Shared auth serves on history hosts;
+  Google SSO per-surface (`HISTORY_GOOGLE_*`, inert until both
+  set, own project/consent, never another surface's URIs).
+  Lectures: R2 `history/<unit>/` short+deep, sidecar
+  metadata.json manifest-last + fingerprint gate, honest absence
+  state until a complete pair publishes.
+  Full detail: `docs/history.md`.
 
 ## Math
 

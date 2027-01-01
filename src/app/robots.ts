@@ -3,6 +3,7 @@ import { headers } from 'next/headers'
 import {
   isCookingHost,
   isEtchHost,
+  isHistoryHost,
   isMathHost,
   isLiteratureHost,
   isTravelHost,
@@ -33,6 +34,7 @@ export default async function robots(): Promise<MetadataRoute.Robots> {
   if (
     isEtchHost(host) ||
     isCookingHost(host) ||
+    isHistoryHost(host) ||
     isMathHost(host) ||
     isLiteratureHost(host)
   ) {

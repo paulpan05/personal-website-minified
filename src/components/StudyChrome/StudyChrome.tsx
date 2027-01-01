@@ -44,6 +44,7 @@ function isEtchRoute(pathname: string): boolean {
     'recipes',
     'writing',
     'apologetics',
+    'history',
     'math',
     'literature',
     'destinations',
@@ -65,6 +66,11 @@ function isWritingRoute(pathname: string): boolean {
 /** Routes that only exist on apologetics-serving hosts. */
 function isApologeticsRoute(pathname: string): boolean {
   return pathname === '/apologetics' || pathname.startsWith('/apologetics/')
+}
+
+/** Routes that only exist on history-serving hosts. */
+function isHistoryRoute(pathname: string): boolean {
+  return pathname === '/history' || pathname.startsWith('/history/')
 }
 
 /** Routes that only exist on literature-serving hosts. */
@@ -768,6 +774,101 @@ function ApologeticsFooter({
  */
 
 
+
+function HistoryNav({
+  parentSite,
+  homeHref,
+}: {
+  parentSite: ParentSite
+  homeHref: string
+}) {
+  const pathname = usePathname()
+  const [menuOpen, setMenuOpen] = useState(false)
+  const [menuPathname, setMenuPathname] = useState(pathname)
+  if (pathname !== menuPathname) {
+    setMenuPathname(pathname)
+    setMenuOpen(false)
+  }
+  const homeActive = pathname === homeHref
+  const unitsActive = pathname.startsWith('/history/')
+  return (
+    <nav
+      className="site-nav study-nav history-nav"
+      aria-label="History"
+      onKeyDown={(event) => {
+        if (event.key === 'Escape') setMenuOpen(false)
+      }}
+    >
+      <Link
+        href={homeHref}
+        className={`site-wordmark${homeActive ? ' active' : ''}`}
+        aria-current={homeActive ? 'page' : undefined}
+      >
+        History
+      </Link>
+      <span
+        id="history-nav-menu"
+        className={`site-links${menuOpen ? ' open' : ''}`}
+        onClick={() => setMenuOpen(false)}
+      >
+        <Link
+          href={homeHref}
+          aria-current={homeActive ? 'page' : undefined}
+          className={[homeActive ? 'active' : '', 'collapsible'].join(' ').trim()}
+        >
+          Sections
+        </Link>
+        <Link
+          href="/history/review"
+          className="collapsible"
+        >
+          Review
+        </Link>
+        <AccountLink />
+        <a className="study-external collapsible" href={parentSite.href}>
+          {parentSite.hubLabel} <span aria-hidden="true">↗</span>
+        </a>
+      </span>
+      <button
+        type="button"
+        className="nav-toggle"
+        aria-expanded={menuOpen}
+        aria-controls="history-nav-menu"
+        onClick={() => setMenuOpen((open) => !open)}
+      >
+        Menu <span aria-hidden="true">▾</span>
+      </button>
+    </nav>
+  )
+}
+
+function HistoryFooter({
+  parentSite,
+  homeHref,
+  mainSite,
+}: {
+  parentSite: ParentSite
+  homeHref: string
+  mainSite: MainSite
+}) {
+  return (
+    <footer className="site-footer study-footer history-footer">
+      <Link href={homeHref} className="site-wordmark" aria-label="History home">
+        History
+      </Link>
+      <nav className="site-links" aria-label="History footer">
+        <Link href={homeHref}>Sections</Link>
+        <Link href="/privacy">Privacy</Link>
+        <a href={mainSite.studyHref}>Study</a>
+        <a href={mainSite.apologeticsHref}>Apologetics</a>
+        <a href={parentSite.href}>
+          {parentSite.hubLabel} <span aria-hidden="true">↗</span>
+        </a>
+      </nav>
+    </footer>
+  )
+}
+
 function MathNav({
   parentSite,
   homeHref,
@@ -1044,6 +1145,8 @@ export default function SiteChrome({
   writingHomeHref,
   apologeticsHost,
   apologeticsHomeHref,
+  historyHost,
+  historyHomeHref,
   mathHost,
   mathHomeHref,
   literatureHost,
@@ -1064,6 +1167,9 @@ export default function SiteChrome({
   apologeticsHost: boolean
   /** Apologetics home: `/` on its hosts, `/apologetics` on previews. */
   apologeticsHomeHref: string
+  historyHost: boolean
+  /** History home: `/` on its hosts, `/history` on previews. */
+  historyHomeHref: string
   mathHost: boolean
   /** Math home: `/` on its hosts, `/math` on previews. */
   mathHomeHref: string
@@ -1082,17 +1188,29 @@ export default function SiteChrome({
   const writing = !cooking && (writingHost || isWritingRoute(pathname))
   const apologetics =
     !cooking && !writing && (apologeticsHost || isApologeticsRoute(pathname))
+  const history =
+    !cooking &&
+    !writing &&
+    !apologetics &&
+    (historyHost || isHistoryRoute(pathname))
   const math =
-    !cooking && !writing && !apologetics && (mathHost || isMathRoute(pathname))
+    !cooking &&
+    !writing &&
+    !apologetics &&
+    !history &&
+    (mathHost || isMathRoute(pathname))
   const literature =
     !cooking &&
     !writing &&
     !apologetics &&
+    !history &&
+    !math &&
     (literatureHost || isLiteratureRoute(pathname))
   const etch =
     !cooking &&
     !writing &&
     !apologetics &&
+    !history &&
     !math &&
     !literature &&
     (etchHost || isEtchRoute(pathname))
@@ -1100,6 +1218,7 @@ export default function SiteChrome({
     !cooking &&
     !writing &&
     !apologetics &&
+    !history &&
     !math &&
     !literature &&
     !etch &&
@@ -1114,6 +1233,8 @@ export default function SiteChrome({
         <WritingNav parentSite={parentSite} homeHref={writingHomeHref} />
       ) : apologetics ? (
         <ApologeticsNav parentSite={parentSite} homeHref={apologeticsHomeHref} />
+      ) : history ? (
+        <HistoryNav parentSite={parentSite} homeHref={historyHomeHref} />
       ) : math ? (
         <MathNav parentSite={parentSite} homeHref={mathHomeHref} />
       ) : literature ? (
@@ -1136,6 +1257,12 @@ export default function SiteChrome({
         <ApologeticsFooter
           parentSite={parentSite}
           homeHref={apologeticsHomeHref}
+          mainSite={mainSite}
+        />
+      ) : history ? (
+        <HistoryFooter
+          parentSite={parentSite}
+          homeHref={historyHomeHref}
           mainSite={mainSite}
         />
       ) : math ? (
@@ -1161,6 +1288,7 @@ export default function SiteChrome({
           etchHref={mainSite.etchHref}
           writingHref={mainSite.writingHref}
           apologeticsHref={mainSite.apologeticsHref}
+          historyHref={mainSite.historyHref}
           mathHref={mainSite.mathHref}
         />
       )}

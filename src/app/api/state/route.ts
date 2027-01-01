@@ -2,6 +2,7 @@ import { handleStateGet, handleStatePost } from '@/lib/study/state-handler'
 import {
   isApologeticsServingHost,
   isEtchServingHost,
+  isHistoryServingHost,
   isMathServingHost,
   isLiteratureServingHost,
   isStudyServingHost,
@@ -20,6 +21,7 @@ function hostBlock(request: Request): Response | null {
   return isStudyServingHost(host) ||
     isEtchServingHost(host) ||
     isApologeticsServingHost(host) ||
+    isHistoryServingHost(host) ||
     isMathServingHost(host) ||
     isLiteratureServingHost(host)
     ? null

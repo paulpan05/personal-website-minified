@@ -244,6 +244,7 @@ export function SignInForm({
     | 'cooking'
     | 'etch'
     | 'apologetics'
+    | 'history'
     | 'math'
     | 'literature'
   /** Same-site path to land on after sign-in (validated server-side). */
@@ -402,6 +403,7 @@ export function SignUpForm({
     | 'cooking'
     | 'etch'
     | 'apologetics'
+    | 'history'
     | 'math'
     | 'literature'
   next?: string
@@ -698,6 +700,7 @@ export function AccountPanel({
     | 'cooking'
     | 'etch'
     | 'apologetics'
+    | 'history'
     | 'math'
     | 'literature'
 } = {}) {

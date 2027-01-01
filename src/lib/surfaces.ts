@@ -44,6 +44,13 @@ export function publicSurfacesForHost(host: string): PublicSurface[] {
 			audience: "For people building with AI agents.",
 		},
 		{
+			label: "History",
+			href: site.historyHref,
+			blurb:
+				"College-level world history, c. 15,000 BCE to 2000: every region, cited study layers, maps, timelines, flashcards, quiz, and source-criticism practice.",
+			audience: "For anyone studying history itself, in depth.",
+		},
+		{
 			label: "Math",
 			href: site.mathHref,
 			blurb:

@@ -1,8 +1,10 @@
 import { parseApologeticsLectureKey } from '@/lib/apologetics/lecture'
-import { parseLiteratureLectureKey } from '@/lib/literature/lecture'
+import { parseHistoryLectureKey } from '@/lib/history/lecture'
 import { parseMathLectureKey } from '@/lib/math/lecture'
+import { parseLiteratureLectureKey } from '@/lib/literature/lecture'
 import {
   apologeticsApiHostBlock,
+  historyApiHostBlock,
   literatureApiHostBlock,
   mathApiHostBlock,
   studyApiHostBlock,
@@ -22,6 +24,7 @@ export const dynamic = 'force-dynamic'
  * GET /api/media-token?scope=library:<family>:<language>
  * GET /api/media-token?scope=gpu-platform:<family>:<platform>
  * GET /api/media-token?scope=apologetics:<unit>  (apologetics hosts)
+ * GET /api/media-token?scope=history:<unit>  (history hosts)
  * GET /api/media-token?scope=math:<section>:<unit>  (math hosts)
  *
  * Not auth-gated: signed-out users consume content; the token only
@@ -50,6 +53,13 @@ function rateLimited(request: Request): boolean {
 
 function scopeDir(scope: string): string | null {
   const parts = scope.split(':')
+  if (parts[0] === 'history') {
+    if (parts.length !== 2) return null
+    const parsed = parseHistoryLectureKey(parts[1], 'short.mp4')
+    return parsed
+      ? parsed.key.slice(0, parsed.key.lastIndexOf('/'))
+      : null
+  }
   if (parts[0] === 'literature') {
     if (parts.length !== 2) return null
     const parsed = parseLiteratureLectureKey(parts[1], 'short.mp4')
@@ -86,6 +96,8 @@ export async function GET(request: Request): Promise<Response> {
   // study media tokens only on study hosts. Dev/preview serves both.
   const block = scope.startsWith('apologetics:')
     ? apologeticsApiHostBlock(request)
+    : scope.startsWith('history:')
+      ? historyApiHostBlock(request)
     : scope.startsWith('math:')
       ? mathApiHostBlock(request)
     : scope.startsWith('literature:')
