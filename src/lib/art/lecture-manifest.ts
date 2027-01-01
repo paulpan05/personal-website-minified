@@ -1,16 +1,20 @@
 // GENERATED from the Wave A lecture manifest
-// (~/workspace/art-site/lecture/lecture-manifest.json) and the
+// (~/workspace/art-site/lecture/lecture-manifest.json), the
 // sections 5-7 lecture manifest
-// (~/workspace/art-site/lecture/lecture-manifest-567.json) — do
-// not edit by hand. 120 units in sections 1, 2, 3, 4, 5, 6, 7,
-// 10 (Wave A: 72 in sections 1, 2, 3, 4, 10; sections 5-7: 48),
-// short+deep tiers rendered and uploaded to private R2 under
-// art/<section-slug>/<unit-id>/ (objects size-verified before
-// this landed: 504/504 Wave A, 336/336 sections 5-7, manifest
-// last). sourceHash is the repo artLectureSourceFingerprint
-// recomputed over current content + image records at
-// integration; tests/art.spec.ts recomputes it and fails on
-// drift.
+// (~/workspace/art-site/lecture/lecture-manifest-567.json), and
+// the deep-tier rerender manifest
+// (~/workspace/art-site/lecture/lecture-manifest-deep-rerender.json)
+// — do not edit by hand. 120 units in sections 1, 2, 3, 4, 5, 6,
+// 7, 10 (Wave A: 72 in sections 1, 2, 3, 4, 10; sections 5-7:
+// 48), short+deep tiers rendered and uploaded to private R2
+// under art/<section-slug>/<unit-id>/ (objects size-verified
+// before this landed: 504/504 Wave A, 336/336 sections 5-7, and
+// 480/480 deep-rerender overwrites, manifest last; short tier
+// unchanged by the deep rerender). Deep durations 15.15-18.78
+// min (mean 16.86). sourceHash is the repo
+// artLectureSourceFingerprint recomputed over current content +
+// image records at integration; tests/art.spec.ts recomputes it
+// and fails on drift.
 
 import type { ArtLectureEntry } from './lecture'
 
@@ -65,10 +69,10 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
     ]
    },
    "deep": {
-    "durationSec": 768,
-    "bytes": 16801404,
-    "slides": 16,
-    "words": 1632,
+    "durationSec": 996,
+    "bytes": 21704281,
+    "slides": 21,
+    "words": 2214,
     "chapters": [
      {
       "title": "Title and outcome",
@@ -76,7 +80,7 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
      },
      {
       "title": "Worksheet",
-      "startSec": 11
+      "startSec": 12
      },
      {
       "title": "Gist Diagram",
@@ -84,7 +88,7 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
      },
      {
       "title": "Gombrich Summary Panel",
-      "startSec": 120
+      "startSec": 121
      },
      {
       "title": "Inventory Pass on Practice Image",
@@ -92,7 +96,7 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
      },
      {
       "title": "Relational Pass",
-      "startSec": 227
+      "startSec": 228
      },
      {
       "title": "Question Pass",
@@ -100,15 +104,15 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
      },
      {
       "title": "Handscroll Sequence",
-      "startSec": 332
+      "startSec": 333
      },
      {
       "title": "Yoruba Carving",
-      "startSec": 383
+      "startSec": 384
      },
      {
       "title": "Byzantine Icon",
-      "startSec": 436
+      "startSec": 437
      },
      {
       "title": "Andean Textile",
@@ -116,23 +120,43 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
      },
      {
       "title": "Reproduction Comparison",
-      "startSec": 538
+      "startSec": 539
      },
      {
       "title": "Protocol Screen Panel",
-      "startSec": 591
+      "startSec": 592
      },
      {
       "title": "Worked Three-column Example",
-      "startSec": 643
+      "startSec": 644
+     },
+     {
+      "title": "Starting at the Borders",
+      "startSec": 699
+     },
+     {
+      "title": "Sentences on the Borderline",
+      "startSec": 744
+     },
+     {
+      "title": "Writing a Verdict With a Yardstick",
+      "startSec": 787
+     },
+     {
+      "title": "What Each Reading Can Settle",
+      "startSec": 835
+     },
+     {
+      "title": "Mapping Where Your Eye Went",
+      "startSec": 882
      },
      {
       "title": "Practice Brief and Rubric for Slow Looking",
-      "startSec": 698
+      "startSec": 926
      },
      {
       "title": "Credits and practice",
-      "startSec": 754
+      "startSec": 983
      }
     ]
    }
@@ -188,10 +212,10 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
     ]
    },
    "deep": {
-    "durationSec": 755,
-    "bytes": 16163316,
-    "slides": 16,
-    "words": 1617,
+    "durationSec": 994,
+    "bytes": 21231269,
+    "slides": 21,
+    "words": 2214,
     "chapters": [
      {
       "title": "Title and outcome",
@@ -203,7 +227,7 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
      },
      {
       "title": "Hatching Detail",
-      "startSec": 64
+      "startSec": 65
      },
      {
       "title": "Engraving Cross-section",
@@ -215,7 +239,7 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
      },
      {
       "title": "Xie He Summary",
-      "startSec": 211
+      "startSec": 212
      },
      {
       "title": "Calligraphy Panel",
@@ -223,7 +247,7 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
      },
      {
       "title": "Maya Glyph",
-      "startSec": 325
+      "startSec": 326
      },
      {
       "title": "Egyptian Figure",
@@ -243,19 +267,39 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
      },
      {
       "title": "Gesture Drawing",
-      "startSec": 585
+      "startSec": 586
      },
      {
       "title": "Descriptor Workshop",
       "startSec": 640
      },
      {
-      "title": "Practice Brief for Line, Mark, Contour, Gesture",
+      "title": "Where the Darkness Comes From",
       "startSec": 691
      },
      {
+      "title": "Stripes or Hatching?",
+      "startSec": 737
+     },
+     {
+      "title": "Planning the Carved Post Analysis",
+      "startSec": 783
+     },
+     {
+      "title": "Matching Claims to Readings",
+      "startSec": 837
+     },
+     {
+      "title": "Facing a Script You Can't Read",
+      "startSec": 886
+     },
+     {
+      "title": "Practice Brief for Line, Mark, Contour, Gesture",
+      "startSec": 929
+     },
+     {
       "title": "Credits and practice",
-      "startSec": 742
+      "startSec": 981
      }
     ]
    }
@@ -311,10 +355,10 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
     ]
    },
    "deep": {
-    "durationSec": 788,
-    "bytes": 17038514,
-    "slides": 16,
-    "words": 1681,
+    "durationSec": 999,
+    "bytes": 21593077,
+    "slides": 21,
+    "words": 2223,
     "chapters": [
      {
       "title": "Title and outcome",
@@ -366,19 +410,39 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
      },
      {
       "title": "Architecture Interior",
-      "startSec": 605
+      "startSec": 604
      },
      {
       "title": "Method Sequence",
-      "startSec": 661
+      "startSec": 660
      },
      {
-      "title": "Practice Brief and Rubric for Shape, Form, Volume,…",
+      "title": "Same Outline, Different Object",
       "startSec": 717
      },
      {
+      "title": "Flip or No Figure?",
+      "startSec": 760
+     },
+     {
+      "title": "Work A: Begin With Gold",
+      "startSec": 803
+     },
+     {
+      "title": "Works B and C Compared",
+      "startSec": 846
+     },
+     {
+      "title": "What Each Locator Can Settle",
+      "startSec": 888
+     },
+     {
+      "title": "Practice Brief and Rubric for Shape, Form, Volume,\u2026",
+      "startSec": 928
+     },
+     {
       "title": "Credits and practice",
-      "startSec": 776
+      "startSec": 987
      }
     ]
    }
@@ -434,10 +498,10 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
     ]
    },
    "deep": {
-    "durationSec": 799,
-    "bytes": 16966536,
-    "slides": 16,
-    "words": 1668,
+    "durationSec": 1024,
+    "bytes": 21799284,
+    "slides": 21,
+    "words": 2214,
     "chapters": [
      {
       "title": "Title and outcome",
@@ -445,63 +509,83 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
      },
      {
       "title": "Value Defined",
-      "startSec": 9
+      "startSec": 11
      },
      {
       "title": "Squint Test",
-      "startSec": 66
+      "startSec": 67
      },
      {
       "title": "Chiaroscuro Detail",
-      "startSec": 123
+      "startSec": 124
      },
      {
       "title": "Tenebrism",
-      "startSec": 177
+      "startSec": 178
      },
      {
       "title": "Gombrich Schema Point",
-      "startSec": 231
+      "startSec": 232
      },
      {
       "title": "Woodblock Flat Value",
-      "startSec": 286
+      "startSec": 287
      },
      {
       "title": "Miniature Even Light",
-      "startSec": 342
+      "startSec": 343
      },
      {
       "title": "Gold Ground",
-      "startSec": 396
+      "startSec": 397
      },
      {
       "title": "Bronze Surface",
-      "startSec": 455
+      "startSec": 456
      },
      {
       "title": "Value Accent Heuristic",
-      "startSec": 509
+      "startSec": 510
      },
      {
       "title": "Luminance Claims Attributed",
-      "startSec": 567
+      "startSec": 568
      },
      {
       "title": "Reproduction Contrast Trap",
-      "startSec": 623
+      "startSec": 624
      },
      {
       "title": "Mapping Method Step By Step",
-      "startSec": 671
+      "startSec": 672
+     },
+     {
+      "title": "One Drawing, Three Lightings",
+      "startSec": 730
+     },
+     {
+      "title": "Dim Is Not Tenebrist",
+      "startSec": 772
+     },
+     {
+      "title": "Work A: Unequal Thirds",
+      "startSec": 819
+     },
+     {
+      "title": "Works B and C Diverge",
+      "startSec": 860
+     },
+     {
+      "title": "Which Reading Answers Which Question",
+      "startSec": 908
      },
      {
       "title": "Practice Brief and Rubric for Value and Light",
-      "startSec": 729
+      "startSec": 954
      },
      {
       "title": "Credits and practice",
-      "startSec": 786
+      "startSec": 1011
      }
     ]
    }
@@ -557,10 +641,10 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
     ]
    },
    "deep": {
-    "durationSec": 838,
-    "bytes": 17972789,
-    "slides": 16,
-    "words": 1659,
+    "durationSec": 1068,
+    "bytes": 22828873,
+    "slides": 21,
+    "words": 2224,
     "chapters": [
      {
       "title": "Title and outcome",
@@ -568,63 +652,83 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
      },
      {
       "title": "Loose Color Words",
-      "startSec": 12
+      "startSec": 13
      },
      {
       "title": "Hue, Value, Chroma Defined With Swatches",
-      "startSec": 71
+      "startSec": 72
      },
      {
       "title": "Grayscale Test",
-      "startSec": 127
+      "startSec": 128
      },
      {
       "title": "Munsell Notation Anatomy",
-      "startSec": 182
+      "startSec": 183
      },
      {
       "title": "Solid Irregularity and Gamut Limits",
-      "startSec": 233
+      "startSec": 234
      },
      {
       "title": "CIE Colorimetry and Standard Observer",
-      "startSec": 297
+      "startSec": 298
      },
      {
       "title": "CIELAB Uniformity Aim",
-      "startSec": 362
+      "startSec": 363
      },
      {
       "title": "Metamerism Demonstration Pair",
-      "startSec": 424
+      "startSec": 425
      },
      {
       "title": "RYB Wheel History",
-      "startSec": 482
+      "startSec": 483
      },
      {
       "title": "Seven Contrasts As Vocabulary, Not Laws",
-      "startSec": 536
+      "startSec": 537
      },
      {
       "title": "Additive versus Subtractive Mixing",
-      "startSec": 594
+      "startSec": 595
      },
      {
       "title": "Pigment Histories Across Regions",
-      "startSec": 651
+      "startSec": 652
      },
      {
       "title": "Symbolic Color Conventions Kept Separate",
-      "startSec": 712
+      "startSec": 713
+     },
+     {
+      "title": "One Move at a Time",
+      "startSec": 772
+     },
+     {
+      "title": "Ask What Was Mixed",
+      "startSec": 817
+     },
+     {
+      "title": "Recorded Blue, Unidentified Red-Orange",
+      "startSec": 860
+     },
+     {
+      "title": "Describe One Patch Three Times",
+      "startSec": 908
+     },
+     {
+      "title": "What Would Break a Match",
+      "startSec": 954
      },
      {
       "title": "Practice Brief and Rubric for Color I",
-      "startSec": 771
+      "startSec": 1001
      },
      {
       "title": "Credits and practice",
-      "startSec": 825
+      "startSec": 1054
      }
     ]
    }
@@ -680,10 +784,10 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
     ]
    },
    "deep": {
-    "durationSec": 815,
-    "bytes": 17929209,
-    "slides": 16,
-    "words": 1638,
+    "durationSec": 1053,
+    "bytes": 22997154,
+    "slides": 21,
+    "words": 2217,
     "chapters": [
      {
       "title": "Title and outcome",
@@ -691,7 +795,7 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
      },
      {
       "title": "Albers Method",
-      "startSec": 12
+      "startSec": 11
      },
      {
       "title": "Relativity Demonstration, Identical Samples",
@@ -715,15 +819,15 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
      },
      {
       "title": "Analogous Unity and Its Limits",
-      "startSec": 342
+      "startSec": 341
      },
      {
       "title": "Extension and Proportion",
-      "startSec": 402
+      "startSec": 401
      },
      {
       "title": "Five-color, Tile, Kente Conventions",
-      "startSec": 461
+      "startSec": 460
      },
      {
       "title": "Academic Harmony As Historical Taste",
@@ -742,12 +846,32 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
       "startSec": 688
      },
      {
+      "title": "Reading Three Surfaces in Order",
+      "startSec": 743
+     },
+     {
+      "title": "Same Stripes, Two Distances",
+      "startSec": 793
+     },
+     {
+      "title": "Predictions That Can Fail",
+      "startSec": 843
+     },
+     {
+      "title": "Three Claims, Three Checks",
+      "startSec": 885
+     },
+     {
+      "title": "Comparing Two Colors on a Laptop",
+      "startSec": 937
+     },
+     {
       "title": "Reproduction Limits and Practice Brief",
-      "startSec": 744
+      "startSec": 982
      },
      {
       "title": "Credits and practice",
-      "startSec": 802
+      "startSec": 1040
      }
     ]
    }
@@ -803,10 +927,10 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
     ]
    },
    "deep": {
-    "durationSec": 831,
-    "bytes": 17850684,
-    "slides": 16,
-    "words": 1619,
+    "durationSec": 1070,
+    "bytes": 22964143,
+    "slides": 21,
+    "words": 2214,
     "chapters": [
      {
       "title": "Title and outcome",
@@ -814,63 +938,83 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
      },
      {
       "title": "Texture Defined",
-      "startSec": 11
+      "startSec": 12
      },
      {
       "title": "Impasto versus Smooth Finish",
-      "startSec": 72
+      "startSec": 73
      },
      {
       "title": "Cun Texture Strokes in Ink Landscape",
-      "startSec": 126
+      "startSec": 127
      },
      {
       "title": "Carved Relief and Protocol Note",
-      "startSec": 180
+      "startSec": 181
      },
      {
       "title": "Motif Unit and Repeat Operations",
-      "startSec": 237
+      "startSec": 238
      },
      {
       "title": "Islamic Geometric Construction",
-      "startSec": 292
+      "startSec": 293
      },
      {
       "title": "Edge and Corner Solutions",
-      "startSec": 351
+      "startSec": 352
      },
      {
       "title": "Loom-constrained Pattern",
-      "startSec": 411
+      "startSec": 412
      },
      {
       "title": "Taotie Repetition on Bronze",
-      "startSec": 472
+      "startSec": 473
      },
      {
       "title": "Ornament As Thought, Gonzalez",
-      "startSec": 531
+      "startSec": 532
      },
      {
       "title": "Modernist Anti-ornament As Period Taste",
-      "startSec": 582
+      "startSec": 583
      },
      {
       "title": "Pattern, Identity, Proverb",
-      "startSec": 638
+      "startSec": 639
      },
      {
       "title": "Rhythm and Hand Irregularity",
-      "startSec": 694
+      "startSec": 695
      },
      {
-      "title": "Practice Brief and Rubric for Texture, Pattern, Ornament,…",
-      "startSec": 755
+      "title": "What Low Light Reveals",
+      "startSec": 756
+     },
+     {
+      "title": "Marks That Answer Twice",
+      "startSec": 807
+     },
+     {
+      "title": "What a Scroll Can Settle",
+      "startSec": 856
+     },
+     {
+      "title": "Three Works, Same Columns",
+      "startSec": 908
+     },
+     {
+      "title": "How Much a Function Claim Costs",
+      "startSec": 957
+     },
+     {
+      "title": "Practice Brief and Rubric for Texture, Pattern, Ornament,\u2026",
+      "startSec": 994
      },
      {
       "title": "Credits and practice",
-      "startSec": 817
+      "startSec": 1056
      }
     ]
    }
@@ -926,10 +1070,10 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
     ]
    },
    "deep": {
-    "durationSec": 814,
-    "bytes": 17623295,
-    "slides": 16,
-    "words": 1648,
+    "durationSec": 1040,
+    "bytes": 22470369,
+    "slides": 21,
+    "words": 2211,
     "chapters": [
      {
       "title": "Title and outcome",
@@ -937,63 +1081,83 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
      },
      {
       "title": "Composition Defined",
-      "startSec": 10
+      "startSec": 12
      },
      {
       "title": "Visual Weight Factors",
-      "startSec": 65
+      "startSec": 67
      },
      {
       "title": "Symmetrical Balance Across Regions",
-      "startSec": 121
+      "startSec": 123
      },
      {
       "title": "Asymmetrical Balance and Emptiness",
-      "startSec": 170
+      "startSec": 172
      },
      {
       "title": "Rhythm in Architecture",
-      "startSec": 221
+      "startSec": 222
      },
      {
       "title": "Processional Rhythm in Relief",
-      "startSec": 270
+      "startSec": 272
      },
      {
       "title": "Reading Paths and Salience",
-      "startSec": 334
+      "startSec": 336
      },
      {
       "title": "Hierarchical Scale Examples",
-      "startSec": 391
+      "startSec": 393
      },
      {
       "title": "Monumental Scale and the Body",
-      "startSec": 448
+      "startSec": 450
      },
      {
       "title": "Miniature Scale and Private Looking",
-      "startSec": 508
+      "startSec": 510
      },
      {
       "title": "Proportion Canons: Grid, Canon, Tala",
-      "startSec": 563
+      "startSec": 565
      },
      {
       "title": "Measuring Proportion Claims",
-      "startSec": 629
+      "startSec": 631
      },
      {
       "title": "Armature Diagramming Method",
-      "startSec": 682
+      "startSec": 684
+     },
+     {
+      "title": "Fold It, Then Fade It",
+      "startSec": 741
+     },
+     {
+      "title": "Repetition Without a March",
+      "startSec": 786
+     },
+     {
+      "title": "Putting a Ratio on Trial",
+      "startSec": 830
+     },
+     {
+      "title": "Tracing the Enthroned Relief",
+      "startSec": 877
+     },
+     {
+      "title": "Screen Path, Then Comparison",
+      "startSec": 924
      },
      {
       "title": "Practice Brief and Rubric for Composition",
-      "startSec": 739
+      "startSec": 966
      },
      {
       "title": "Credits and practice",
-      "startSec": 802
+      "startSec": 1029
      }
     ]
    }
@@ -1049,10 +1213,10 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
     ]
    },
    "deep": {
-    "durationSec": 842,
-    "bytes": 18141288,
-    "slides": 16,
-    "words": 1629,
+    "durationSec": 1095,
+    "bytes": 23564637,
+    "slides": 21,
+    "words": 2243,
     "chapters": [
      {
       "title": "Title and outcome",
@@ -1060,15 +1224,15 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
      },
      {
       "title": "Space As Decision, Not Default",
-      "startSec": 13
+      "startSec": 14
      },
      {
       "title": "Linear Perspective Construction",
-      "startSec": 72
+      "startSec": 73
      },
      {
       "title": "Perspective As Convention, Gombrich",
-      "startSec": 133
+      "startSec": 134
      },
      {
       "title": "Panofsky Symbolic Form, Attributed and Debated",
@@ -1092,11 +1256,11 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
      },
      {
       "title": "Tilted Ground Planes Compared",
-      "startSec": 482
+      "startSec": 483
      },
      {
       "title": "Handscroll Sequential Space",
-      "startSec": 542
+      "startSec": 543
      },
      {
       "title": "Emaki Sequence",
@@ -1104,19 +1268,39 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
      },
      {
       "title": "Multiple Viewpoint As Critique",
-      "startSec": 658
+      "startSec": 659
      },
      {
       "title": "Cosmological Space Caution",
-      "startSec": 713
+      "startSec": 714
+     },
+     {
+      "title": "Four Tests for One Town",
+      "startSec": 770
+     },
+     {
+      "title": "Small Figure: Far Away or Lesser?",
+      "startSec": 820
+     },
+     {
+      "title": "Diagramming the Mountain Scroll",
+      "startSec": 872
+     },
+     {
+      "title": "What Each Citation Can Settle",
+      "startSec": 925
+     },
+     {
+      "title": "Removing \"Not Yet\" from Comparisons",
+      "startSec": 976
      },
      {
       "title": "Practice Brief and Rubric for Pictorial Space",
-      "startSec": 769
+      "startSec": 1022
      },
      {
       "title": "Credits and practice",
-      "startSec": 827
+      "startSec": 1079
      }
     ]
    }
@@ -1172,10 +1356,10 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
     ]
    },
    "deep": {
-    "durationSec": 848,
-    "bytes": 18327773,
-    "slides": 16,
-    "words": 1636,
+    "durationSec": 1105,
+    "bytes": 23788875,
+    "slides": 21,
+    "words": 2251,
     "chapters": [
      {
       "title": "Title and outcome",
@@ -1183,63 +1367,83 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
      },
      {
       "title": "Why Figures Capture Attention First",
-      "startSec": 10
+      "startSec": 11
      },
      {
       "title": "Frontal versus Profile Pose Meanings",
-      "startSec": 68
+      "startSec": 70
      },
      {
       "title": "Contrapposto As Convention",
-      "startSec": 131
+      "startSec": 132
      },
      {
       "title": "Meditation Pose and Mudra Evidence",
-      "startSec": 194
+      "startSec": 195
      },
      {
       "title": "Bodies in Performance and Motion",
-      "startSec": 250
+      "startSec": 251
      },
      {
       "title": "Roman Verism and Imperial Idealization",
-      "startSec": 306
+      "startSec": 307
      },
      {
       "title": "Royal Idealization and Regalia Identity",
-      "startSec": 362
+      "startSec": 363
      },
      {
       "title": "Ancestor Portraiture and Ritual Use",
-      "startSec": 418
+      "startSec": 419
      },
      {
       "title": "Berger on Portraiture and Possession, Attributed",
-      "startSec": 473
+      "startSec": 474
      },
      {
       "title": "Demand and Offer Gaze",
-      "startSec": 535
+      "startSec": 537
      },
      {
       "title": "Male-gaze Framework, Attributed and Debated",
-      "startSec": 585
+      "startSec": 587
      },
      {
       "title": "Colonial Looking and Specimens",
-      "startSec": 645
+      "startSec": 646
      },
      {
       "title": "Body Conventions and Aniconism Variation",
-      "startSec": 708
+      "startSec": 710
      },
      {
-      "title": "Practice Brief and Rubric for Figure, Portrait, Body,…",
-      "startSec": 771
+      "title": "Two Frontal Figures, Different Work",
+      "startSec": 772
+     },
+     {
+      "title": "Wrinkles Are Not Automatic Truth",
+      "startSec": 822
+     },
+     {
+      "title": "Arrows First, Then the Misreading",
+      "startSec": 874
+     },
+     {
+      "title": "How Far a Framework Reaches",
+      "startSec": 922
+     },
+     {
+      "title": "When a Still Image Falls Short",
+      "startSec": 970
+     },
+     {
+      "title": "Practice Brief and Rubric for Figure, Portrait, Body,\u2026",
+      "startSec": 1027
      },
      {
       "title": "Credits and practice",
-      "startSec": 835
+      "startSec": 1091
      }
     ]
    }
@@ -1295,10 +1499,10 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
     ]
    },
    "deep": {
-    "durationSec": 839,
-    "bytes": 17931581,
-    "slides": 16,
-    "words": 1641,
+    "durationSec": 1062,
+    "bytes": 22752796,
+    "slides": 21,
+    "words": 2204,
     "chapters": [
      {
       "title": "Title and outcome",
@@ -1306,63 +1510,83 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
      },
      {
       "title": "Why Images Do Not Label Themselves",
-      "startSec": 10
+      "startSec": 12
      },
      {
       "title": "Level 1 Description Discipline",
-      "startSec": 71
+      "startSec": 73
      },
      {
       "title": "Level 2 Identification and Attributes",
-      "startSec": 133
+      "startSec": 135
      },
      {
       "title": "Level 3 Iconology and Its Risks",
-      "startSec": 198
+      "startSec": 199
      },
      {
       "title": "Attributes Compared Across Traditions",
-      "startSec": 257
+      "startSec": 259
      },
      {
       "title": "Identification Without Attributes",
-      "startSec": 316
+      "startSec": 318
      },
      {
       "title": "Glyphs As Writing, Not Decoration",
-      "startSec": 370
+      "startSec": 371
      },
      {
       "title": "Calligraphy As Text Layer",
-      "startSec": 427
+      "startSec": 428
      },
      {
       "title": "Lotus Meanings By Region",
-      "startSec": 479
+      "startSec": 481
      },
      {
       "title": "Dragon Valences Reversed",
-      "startSec": 534
+      "startSec": 536
      },
      {
       "title": "Motifs Moving With Trade",
-      "startSec": 598
+      "startSec": 600
      },
      {
       "title": "Pregnant Moment and Sympathy",
-      "startSec": 655
+      "startSec": 657
      },
      {
       "title": "Continuous Narrative and Allegory Codes",
-      "startSec": 706
+      "startSec": 708
      },
      {
-      "title": "Practice Brief and Rubric for Narrative, Symbol, Iconography,…",
-      "startSec": 764
+      "title": "Three Figures, Three Codes",
+      "startSec": 765
+     },
+     {
+      "title": "When a Wheel Stands Alone",
+      "startSec": 812
+     },
+     {
+      "title": "Working Through the Crowned Woman",
+      "startSec": 858
+     },
+     {
+      "title": "Matching Each Source to Its Question",
+      "startSec": 904
+     },
+     {
+      "title": "Is There a Moment Here?",
+      "startSec": 951
+     },
+     {
+      "title": "Practice Brief and Rubric for Narrative, Symbol, Iconography,\u2026",
+      "startSec": 987
      },
      {
       "title": "Credits and practice",
-      "startSec": 826
+      "startSec": 1049
      }
     ]
    }
@@ -1418,10 +1642,10 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
     ]
    },
    "deep": {
-    "durationSec": 793,
-    "bytes": 17220874,
-    "slides": 16,
-    "words": 1638,
+    "durationSec": 1033,
+    "bytes": 22432107,
+    "slides": 21,
+    "words": 2214,
     "chapters": [
      {
       "title": "Title and outcome",
@@ -1429,15 +1653,15 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
      },
      {
       "title": "Section Recap As One Toolkit",
-      "startSec": 10
+      "startSec": 11
      },
      {
       "title": "Formal Analysis As Argument",
-      "startSec": 68
+      "startSec": 69
      },
      {
       "title": "Rose Compositional Interpretation Frame",
-      "startSec": 123
+      "startSec": 124
      },
      {
       "title": "Style As Pattern of Choices",
@@ -1445,19 +1669,19 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
      },
      {
       "title": "Gombrich Schema and Correction",
-      "startSec": 228
+      "startSec": 229
      },
      {
       "title": "Medium Constrains Form",
-      "startSec": 286
+      "startSec": 287
      },
      {
       "title": "Reproduction Medium Cautions",
-      "startSec": 341
+      "startSec": 342
      },
      {
       "title": "Function and Original Setting",
-      "startSec": 397
+      "startSec": 398
      },
      {
       "title": "Provenance and Displacement",
@@ -1465,27 +1689,47 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
      },
      {
       "title": "Practices of Looking and Power",
-      "startSec": 509
+      "startSec": 510
      },
      {
       "title": "Comparison Matrix Walkthrough",
-      "startSec": 560
+      "startSec": 561
      },
      {
       "title": "Explanation Order: Medium, Function, Convention",
-      "startSec": 615
+      "startSec": 616
      },
      {
       "title": "Judgment By Own Aims First",
-      "startSec": 673
+      "startSec": 674
+     },
+     {
+      "title": "Following Space Through Both Works",
+      "startSec": 728
+     },
+     {
+      "title": "Repairing a Claim About Skill",
+      "startSec": 773
+     },
+     {
+      "title": "Planning the Essay Before Drafting",
+      "startSec": 821
+     },
+     {
+      "title": "Giving Every Citation a Job",
+      "startSec": 872
+     },
+     {
+      "title": "Revising Style Words and Deficit Verbs",
+      "startSec": 922
      },
      {
       "title": "Capstone Brief, Rubric, Citation Discipline",
-      "startSec": 727
+      "startSec": 967
      },
      {
       "title": "Credits and practice",
-      "startSec": 781
+      "startSec": 1022
      }
     ]
    }
@@ -1541,10 +1785,10 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
     ]
    },
    "deep": {
-    "durationSec": 772,
-    "bytes": 16738152,
-    "slides": 18,
-    "words": 1678,
+    "durationSec": 973,
+    "bytes": 21123979,
+    "slides": 23,
+    "words": 2202,
     "chapters": [
      {
       "title": "Title and outcome",
@@ -1611,12 +1855,32 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
       "startSec": 663
      },
      {
-      "title": "Varnish and Surface",
+      "title": "How Deep Does the Break Go?",
       "startSec": 710
      },
      {
+      "title": "Panel Cracks Versus Canvas Tents",
+      "startSec": 753
+     },
+     {
+      "title": "What the Frame Edge Reveals",
+      "startSec": 803
+     },
+     {
+      "title": "Testing a Humidity Explanation",
+      "startSec": 842
+     },
+     {
+      "title": "False Alarms on the Surface",
+      "startSec": 880
+     },
+     {
+      "title": "Varnish and Surface",
+      "startSec": 911
+     },
+     {
       "title": "Credits and practice",
-      "startSec": 761
+      "startSec": 962
      }
     ]
    }
@@ -1672,10 +1936,10 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
     ]
    },
    "deep": {
-    "durationSec": 814,
-    "bytes": 17841275,
-    "slides": 18,
-    "words": 1714,
+    "durationSec": 1018,
+    "bytes": 22291033,
+    "slides": 23,
+    "words": 2217,
     "chapters": [
      {
       "title": "Title and outcome",
@@ -1707,7 +1971,7 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
      },
      {
       "title": "Dyes and Lakes",
-      "startSec": 294
+      "startSec": 295
      },
      {
       "title": "Dyes and Lakes",
@@ -1742,12 +2006,32 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
       "startSec": 699
      },
      {
-      "title": "Toxicity and Handling",
+      "title": "Grain, Stain, or Lake",
       "startSec": 749
      },
      {
+      "title": "The One-Way Dating Test",
+      "startSec": 788
+     },
+     {
+      "title": "Three Passes Through the Table",
+      "startSec": 833
+     },
+     {
+      "title": "Contracts, Pliny, and the Sample",
+      "startSec": 880
+     },
+     {
+      "title": "Before You Trust Today's Color",
+      "startSec": 919
+     },
+     {
+      "title": "Toxicity and Handling",
+      "startSec": 954
+     },
+     {
       "title": "Credits and practice",
-      "startSec": 800
+      "startSec": 1005
      }
     ]
    }
@@ -1799,10 +2083,10 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
     ]
    },
    "deep": {
-    "durationSec": 782,
-    "bytes": 16848707,
-    "slides": 18,
-    "words": 1676,
+    "durationSec": 1012,
+    "bytes": 21775747,
+    "slides": 23,
+    "words": 2223,
     "chapters": [
      {
       "title": "Title and outcome",
@@ -1810,71 +2094,91 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
      },
      {
       "title": "Drawing Media and Paper",
-      "startSec": 10
+      "startSec": 11
      },
      {
       "title": "Dry Media",
-      "startSec": 58
+      "startSec": 60
      },
      {
       "title": "Dry Media",
-      "startSec": 102
+      "startSec": 104
      },
      {
       "title": "Dry Media",
-      "startSec": 148
+      "startSec": 150
      },
      {
       "title": "Dry Media",
-      "startSec": 192
+      "startSec": 194
      },
      {
       "title": "Inks",
-      "startSec": 243
+      "startSec": 245
      },
      {
       "title": "Inks",
-      "startSec": 291
+      "startSec": 292
      },
      {
       "title": "Inks",
-      "startSec": 337
+      "startSec": 339
      },
      {
       "title": "Inks",
-      "startSec": 384
+      "startSec": 386
      },
      {
       "title": "Paper Structure",
-      "startSec": 431
+      "startSec": 433
      },
      {
       "title": "Paper Structure",
-      "startSec": 485
+      "startSec": 487
      },
      {
       "title": "Paper Structure",
-      "startSec": 534
+      "startSec": 535
      },
      {
       "title": "Paper Structure",
-      "startSec": 578
+      "startSec": 580
      },
      {
       "title": "Aging and Care",
-      "startSec": 625
+      "startSec": 627
      },
      {
       "title": "Aging and Care",
-      "startSec": 674
+      "startSec": 675
+     },
+     {
+      "title": "An Order for Reading an Unlabeled Sheet",
+      "startSec": 720
+     },
+     {
+      "title": "When Brown Lines and Soft Edges Mislead",
+      "startSec": 764
+     },
+     {
+      "title": "Two Fine Gray Lines, Two Tools",
+      "startSec": 806
+     },
+     {
+      "title": "Building Answers for the Four Details",
+      "startSec": 852
+     },
+     {
+      "title": "What Each Reference Can Settle",
+      "startSec": 904
      },
      {
       "title": "Aging and Care",
-      "startSec": 718
+      "startSec": 949
      },
      {
       "title": "Credits and practice",
-      "startSec": 767
+      "startSec": 998
      }
     ]
    }
@@ -1930,10 +2234,10 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
     ]
    },
    "deep": {
-    "durationSec": 792,
-    "bytes": 17182317,
-    "slides": 18,
-    "words": 1685,
+    "durationSec": 1030,
+    "bytes": 22320737,
+    "slides": 23,
+    "words": 2211,
     "chapters": [
      {
       "title": "Title and outcome",
@@ -1941,71 +2245,91 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
      },
      {
       "title": "Painting Media Compared",
-      "startSec": 11
+      "startSec": 13
      },
      {
       "title": "Wall and Wax: Fresco and Encaustic",
-      "startSec": 59
+      "startSec": 61
      },
      {
       "title": "Wall and Wax: Fresco and Encaustic",
-      "startSec": 106
+      "startSec": 108
      },
      {
       "title": "Wall and Wax: Fresco and Encaustic",
-      "startSec": 168
+      "startSec": 170
      },
      {
       "title": "Wall and Wax: Fresco and Encaustic",
-      "startSec": 211
+      "startSec": 213
      },
      {
       "title": "Tempera",
-      "startSec": 274
+      "startSec": 276
      },
      {
       "title": "Tempera",
-      "startSec": 317
+      "startSec": 319
      },
      {
       "title": "Tempera",
-      "startSec": 365
+      "startSec": 367
      },
      {
       "title": "Tempera",
-      "startSec": 409
+      "startSec": 411
      },
      {
       "title": "Oil",
-      "startSec": 454
+      "startSec": 456
      },
      {
       "title": "Oil",
-      "startSec": 505
+      "startSec": 507
      },
      {
       "title": "Oil",
-      "startSec": 554
+      "startSec": 556
      },
      {
       "title": "Oil",
-      "startSec": 598
+      "startSec": 600
      },
      {
       "title": "Watercolor and Gouache",
-      "startSec": 646
+      "startSec": 648
      },
      {
       "title": "Watercolor and Gouache",
-      "startSec": 691
+      "startSec": 692
+     },
+     {
+      "title": "Three Questions Across Six Media",
+      "startSec": 738
+     },
+     {
+      "title": "Four Ways to Look Matte",
+      "startSec": 786
+     },
+     {
+      "title": "Two Different Kinds of Glow",
+      "startSec": 829
+     },
+     {
+      "title": "Handling the Six Passages",
+      "startSec": 876
+     },
+     {
+      "title": "Recipes, Studies, and Their Limits",
+      "startSec": 927
      },
      {
       "title": "Watercolor and Gouache",
-      "startSec": 736
+      "startSec": 974
      },
      {
       "title": "Credits and practice",
-      "startSec": 781
+      "startSec": 1020
      }
     ]
    }
@@ -2057,10 +2381,10 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
     ]
    },
    "deep": {
-    "durationSec": 776,
-    "bytes": 16556746,
-    "slides": 18,
-    "words": 1670,
+    "durationSec": 997,
+    "bytes": 21324820,
+    "slides": 23,
+    "words": 2225,
     "chapters": [
      {
       "title": "Title and outcome",
@@ -2068,71 +2392,91 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
      },
      {
       "title": "Print and Paper Processes",
-      "startSec": 10
+      "startSec": 11
      },
      {
       "title": "Relief",
-      "startSec": 58
+      "startSec": 60
      },
      {
       "title": "Relief",
-      "startSec": 103
+      "startSec": 105
      },
      {
       "title": "Relief",
-      "startSec": 154
+      "startSec": 156
      },
      {
       "title": "Relief",
-      "startSec": 199
+      "startSec": 201
      },
      {
       "title": "Intaglio",
-      "startSec": 240
+      "startSec": 241
      },
      {
       "title": "Intaglio",
-      "startSec": 292
+      "startSec": 294
      },
      {
       "title": "Intaglio",
-      "startSec": 340
+      "startSec": 342
      },
      {
       "title": "Intaglio",
-      "startSec": 379
+      "startSec": 381
      },
      {
       "title": "Planographic and Stencil",
-      "startSec": 425
+      "startSec": 427
      },
      {
       "title": "Planographic and Stencil",
-      "startSec": 473
+      "startSec": 475
      },
      {
       "title": "Planographic and Stencil",
-      "startSec": 516
+      "startSec": 518
      },
      {
       "title": "Planographic and Stencil",
-      "startSec": 565
+      "startSec": 566
      },
      {
       "title": "Photographic and Digital Prints",
-      "startSec": 613
+      "startSec": 615
      },
      {
       "title": "Photographic and Digital Prints",
-      "startSec": 662
+      "startSec": 664
+     },
+     {
+      "title": "Margin, Line, Then Tone",
+      "startSec": 712
+     },
+     {
+      "title": "When Flat Color Misleads",
+      "startSec": 753
+     },
+     {
+      "title": "Rivals for Impressions A to E",
+      "startSec": 795
+     },
+     {
+      "title": "Checking an Etching Caption",
+      "startSec": 842
+     },
+     {
+      "title": "Wear or a New State?",
+      "startSec": 888
      },
      {
       "title": "Photographic and Digital Prints",
-      "startSec": 711
+      "startSec": 931
      },
      {
       "title": "Credits and practice",
-      "startSec": 764
+      "startSec": 984
      }
     ]
    }
@@ -2184,10 +2528,10 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
     ]
    },
    "deep": {
-    "durationSec": 794,
-    "bytes": 17402649,
-    "slides": 18,
-    "words": 1662,
+    "durationSec": 1020,
+    "bytes": 22207385,
+    "slides": 23,
+    "words": 2221,
     "chapters": [
      {
       "title": "Title and outcome",
@@ -2195,71 +2539,91 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
      },
      {
       "title": "Sculpture Materials",
-      "startSec": 11
+      "startSec": 12
      },
      {
       "title": "Subtractive: Stone and Wood",
-      "startSec": 59
+      "startSec": 60
      },
      {
       "title": "Subtractive: Stone and Wood",
-      "startSec": 107
+      "startSec": 108
      },
      {
       "title": "Subtractive: Stone and Wood",
-      "startSec": 148
+      "startSec": 150
      },
      {
       "title": "Subtractive: Stone and Wood",
-      "startSec": 194
+      "startSec": 196
      },
      {
       "title": "Additive: Clay and Wax",
-      "startSec": 244
+      "startSec": 245
      },
      {
       "title": "Additive: Clay and Wax",
-      "startSec": 303
+      "startSec": 304
      },
      {
       "title": "Additive: Clay and Wax",
-      "startSec": 343
+      "startSec": 344
      },
      {
       "title": "Additive: Clay and Wax",
-      "startSec": 385
+      "startSec": 387
      },
      {
       "title": "Casting Metal",
-      "startSec": 431
+      "startSec": 433
      },
      {
       "title": "Casting Metal",
-      "startSec": 477
+      "startSec": 478
      },
      {
       "title": "Casting Metal",
-      "startSec": 527
+      "startSec": 528
      },
      {
       "title": "Casting Metal",
-      "startSec": 573
+      "startSec": 574
      },
      {
       "title": "Metal Surface and Patina",
-      "startSec": 627
+      "startSec": 628
      },
      {
       "title": "Metal Surface and Patina",
-      "startSec": 676
+      "startSec": 677
+     },
+     {
+      "title": "Through the Bronze Wall",
+      "startSec": 728
+     },
+     {
+      "title": "Seam, Join, or Crack?",
+      "startSec": 773
+     },
+     {
+      "title": "Telling Each Making Story Forward",
+      "startSec": 814
+     },
+     {
+      "title": "Testing a Bronze Disease Claim",
+      "startSec": 861
+     },
+     {
+      "title": "After the Hands Stop",
+      "startSec": 913
      },
      {
       "title": "Metal Surface and Patina",
-      "startSec": 726
+      "startSec": 953
      },
      {
       "title": "Credits and practice",
-      "startSec": 781
+      "startSec": 1007
      }
     ]
    }
@@ -2311,10 +2675,10 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
     ]
    },
    "deep": {
-    "durationSec": 814,
-    "bytes": 17650055,
-    "slides": 18,
-    "words": 1701,
+    "durationSec": 1028,
+    "bytes": 22300874,
+    "slides": 23,
+    "words": 2228,
     "chapters": [
      {
       "title": "Title and outcome",
@@ -2322,11 +2686,11 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
      },
      {
       "title": "Textile, Ceramic, Glass, Enamel, Mosaic",
-      "startSec": 10
+      "startSec": 11
      },
      {
       "title": "Fiber and Weave",
-      "startSec": 66
+      "startSec": 67
      },
      {
       "title": "Fiber and Weave",
@@ -2334,59 +2698,79 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
      },
      {
       "title": "Fiber and Weave",
-      "startSec": 157
+      "startSec": 158
      },
      {
       "title": "Fiber and Weave",
-      "startSec": 206
+      "startSec": 207
      },
      {
       "title": "Ceramic Bodies and Glaze",
-      "startSec": 261
+      "startSec": 262
      },
      {
       "title": "Ceramic Bodies and Glaze",
-      "startSec": 314
+      "startSec": 315
      },
      {
       "title": "Ceramic Bodies and Glaze",
-      "startSec": 363
+      "startSec": 364
      },
      {
       "title": "Ceramic Bodies and Glaze",
-      "startSec": 408
+      "startSec": 409
      },
      {
       "title": "Glass and Enamel",
-      "startSec": 459
+      "startSec": 460
      },
      {
       "title": "Glass and Enamel",
-      "startSec": 511
+      "startSec": 512
      },
      {
       "title": "Glass and Enamel",
-      "startSec": 561
+      "startSec": 562
      },
      {
       "title": "Glass and Enamel",
-      "startSec": 606
+      "startSec": 607
      },
      {
       "title": "Mosaic",
-      "startSec": 657
+      "startSec": 658
      },
      {
       "title": "Mosaic",
-      "startSec": 702
+      "startSec": 703
      },
      {
-      "title": "Mosaic",
+      "title": "How Deep Does the Picture Go?",
       "startSec": 752
      },
      {
+      "title": "Three Kinds of Broken Surface",
+      "startSec": 797
+     },
+     {
+      "title": "Same Shine, Different Support",
+      "startSec": 840
+     },
+     {
+      "title": "Structure, Risk, Test: Three Objects",
+      "startSec": 882
+     },
+     {
+      "title": "What a Dye Reference Settles",
+      "startSec": 924
+     },
+     {
+      "title": "Mosaic",
+      "startSec": 966
+     },
+     {
       "title": "Credits and practice",
-      "startSec": 803
+      "startSec": 1018
      }
     ]
    }
@@ -2438,10 +2822,10 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
     ]
    },
    "deep": {
-    "durationSec": 865,
-    "bytes": 18592217,
-    "slides": 18,
-    "words": 1718,
+    "durationSec": 1080,
+    "bytes": 23269060,
+    "slides": 23,
+    "words": 2237,
     "chapters": [
      {
       "title": "Title and outcome",
@@ -2449,7 +2833,7 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
      },
      {
       "title": "Photography and Time-Based Media",
-      "startSec": 12
+      "startSec": 13
      },
      {
       "title": "Photographic Carriers",
@@ -2469,15 +2853,15 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
      },
      {
       "title": "Film Bases and Decay",
-      "startSec": 270
+      "startSec": 271
      },
      {
       "title": "Film Bases and Decay",
-      "startSec": 326
+      "startSec": 327
      },
      {
       "title": "Film Bases and Decay",
-      "startSec": 376
+      "startSec": 377
      },
      {
       "title": "Film Bases and Decay",
@@ -2489,15 +2873,15 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
      },
      {
       "title": "Digital Carriers and Formats",
-      "startSec": 528
+      "startSec": 529
      },
      {
       "title": "Digital Carriers and Formats",
-      "startSec": 584
+      "startSec": 585
      },
      {
       "title": "Digital Carriers and Formats",
-      "startSec": 634
+      "startSec": 635
      },
      {
       "title": "Deciding What to Preserve",
@@ -2505,15 +2889,35 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
      },
      {
       "title": "Deciding What to Preserve",
-      "startSec": 738
+      "startSec": 739
      },
      {
-      "title": "Deciding What to Preserve",
+      "title": "Read Downward From the Image",
       "startSec": 796
      },
      {
+      "title": "A Loop Versus a Cliff",
+      "startSec": 841
+     },
+     {
+      "title": "Defending Your Ranking",
+      "startSec": 884
+     },
+     {
+      "title": "Questions for the Living Artist",
+      "startSec": 929
+     },
+     {
+      "title": "General Findings, Particular Reels",
+      "startSec": 970
+     },
+     {
+      "title": "Deciding What to Preserve",
+      "startSec": 1011
+     },
+     {
       "title": "Credits and practice",
-      "startSec": 851
+      "startSec": 1066
      }
     ]
    }
@@ -2569,10 +2973,10 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
     ]
    },
    "deep": {
-    "durationSec": 884,
-    "bytes": 19102436,
-    "slides": 18,
-    "words": 1681,
+    "durationSec": 1127,
+    "bytes": 24263644,
+    "slides": 23,
+    "words": 2245,
     "chapters": [
      {
       "title": "Title and outcome",
@@ -2580,71 +2984,91 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
      },
      {
       "title": "Deterioration and Preventive Conservation",
-      "startSec": 11
+      "startSec": 12
      },
      {
       "title": "The Ten Agents",
-      "startSec": 80
+      "startSec": 81
      },
      {
       "title": "The Ten Agents",
-      "startSec": 137
+      "startSec": 138
      },
      {
       "title": "The Ten Agents",
-      "startSec": 187
+      "startSec": 188
      },
      {
       "title": "The Ten Agents",
-      "startSec": 235
+      "startSec": 236
      },
      {
       "title": "Climate: Temperature and Humidity",
-      "startSec": 283
+      "startSec": 284
      },
      {
       "title": "Climate: Temperature and Humidity",
-      "startSec": 338
+      "startSec": 339
      },
      {
       "title": "Climate: Temperature and Humidity",
-      "startSec": 392
+      "startSec": 393
      },
      {
       "title": "Climate: Temperature and Humidity",
-      "startSec": 445
+      "startSec": 446
      },
      {
       "title": "Light and Pollutants",
-      "startSec": 497
+      "startSec": 498
      },
      {
       "title": "Light and Pollutants",
-      "startSec": 550
+      "startSec": 551
      },
      {
       "title": "Light and Pollutants",
-      "startSec": 605
+      "startSec": 606
      },
      {
       "title": "Light and Pollutants",
-      "startSec": 656
+      "startSec": 657
      },
      {
       "title": "Pests, Forces, Water, Fire, Security",
-      "startSec": 714
+      "startSec": 715
      },
      {
       "title": "Pests, Forces, Water, Fire, Security",
-      "startSec": 767
+      "startSec": 768
+     },
+     {
+      "title": "A Walk Through the Basement",
+      "startSec": 821
+     },
+     {
+      "title": "The Oak Cabinet Trap",
+      "startSec": 866
+     },
+     {
+      "title": "Making the Top Three Defensible",
+      "startSec": 916
+     },
+     {
+      "title": "Labeling Each Proposed Action",
+      "startSec": 965
+     },
+     {
+      "title": "What References Can and Cannot Settle",
+      "startSec": 1017
      },
      {
       "title": "Pests, Forces, Water, Fire, Security",
-      "startSec": 820
+      "startSec": 1063
      },
      {
       "title": "Credits and practice",
-      "startSec": 870
+      "startSec": 1113
      }
     ]
    }
@@ -2696,10 +3120,10 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
     ]
    },
    "deep": {
-    "durationSec": 870,
-    "bytes": 18932213,
-    "slides": 18,
-    "words": 1670,
+    "durationSec": 1116,
+    "bytes": 24112096,
+    "slides": 23,
+    "words": 2250,
     "chapters": [
      {
       "title": "Title and outcome",
@@ -2707,71 +3131,91 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
      },
      {
       "title": "Examination",
-      "startSec": 12
+      "startSec": 13
      },
      {
       "title": "Surface Light Methods",
-      "startSec": 71
+      "startSec": 72
      },
      {
       "title": "Surface Light Methods",
-      "startSec": 130
+      "startSec": 131
      },
      {
       "title": "Surface Light Methods",
-      "startSec": 182
+      "startSec": 183
      },
      {
       "title": "Surface Light Methods",
-      "startSec": 229
+      "startSec": 230
      },
      {
       "title": "Infrared and X-radiography",
-      "startSec": 280
+      "startSec": 281
      },
      {
       "title": "Infrared and X-radiography",
-      "startSec": 336
+      "startSec": 337
      },
      {
       "title": "Infrared and X-radiography",
-      "startSec": 385
+      "startSec": 387
      },
      {
       "title": "Infrared and X-radiography",
-      "startSec": 439
+      "startSec": 440
      },
      {
       "title": "Sampling and Analysis",
-      "startSec": 488
+      "startSec": 489
      },
      {
       "title": "Sampling and Analysis",
-      "startSec": 546
+      "startSec": 547
      },
      {
       "title": "Sampling and Analysis",
-      "startSec": 602
+      "startSec": 603
      },
      {
       "title": "Sampling and Analysis",
-      "startSec": 652
+      "startSec": 653
      },
      {
       "title": "Choosing and Reporting",
-      "startSec": 704
+      "startSec": 705
      },
      {
       "title": "Choosing and Reporting",
-      "startSec": 757
+      "startSec": 758
+     },
+     {
+      "title": "What Creates the Contrast",
+      "startSec": 806
+     },
+     {
+      "title": "One Bright Patch, Several Causes",
+      "startSec": 854
+     },
+     {
+      "title": "Drafting the Disappointing Results",
+      "startSec": 902
+     },
+     {
+      "title": "Earning the Right to Sample",
+      "startSec": 950
+     },
+     {
+      "title": "Auditing an Examination Claim",
+      "startSec": 999
      },
      {
       "title": "Choosing and Reporting",
-      "startSec": 804
+      "startSec": 1050
      },
      {
       "title": "Credits and practice",
-      "startSec": 856
+      "startSec": 1101
      }
     ]
    }
@@ -2823,10 +3267,10 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
     ]
    },
    "deep": {
-    "durationSec": 851,
-    "bytes": 18543196,
-    "slides": 18,
-    "words": 1654,
+    "durationSec": 1085,
+    "bytes": 23583678,
+    "slides": 23,
+    "words": 2214,
     "chapters": [
      {
       "title": "Title and outcome",
@@ -2834,71 +3278,91 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
      },
      {
       "title": "Conservation Ethics and Treatment",
-      "startSec": 10
+      "startSec": 11
      },
      {
       "title": "Principles",
-      "startSec": 69
+      "startSec": 70
      },
      {
       "title": "Principles",
-      "startSec": 117
+      "startSec": 118
      },
      {
       "title": "Principles",
-      "startSec": 172
+      "startSec": 173
      },
      {
       "title": "Principles",
-      "startSec": 219
+      "startSec": 220
      },
      {
       "title": "Cleaning Decisions",
-      "startSec": 272
+      "startSec": 273
      },
      {
       "title": "Cleaning Decisions",
-      "startSec": 323
+      "startSec": 324
      },
      {
       "title": "Cleaning Decisions",
-      "startSec": 376
+      "startSec": 377
      },
      {
       "title": "Cleaning Decisions",
-      "startSec": 425
+      "startSec": 426
      },
      {
       "title": "Retouching and Reintegration",
-      "startSec": 481
+      "startSec": 482
      },
      {
       "title": "Retouching and Reintegration",
-      "startSec": 535
+      "startSec": 536
      },
      {
       "title": "Retouching and Reintegration",
-      "startSec": 588
+      "startSec": 589
      },
      {
       "title": "Retouching and Reintegration",
-      "startSec": 635
+      "startSec": 636
      },
      {
       "title": "Whose Values, Which History",
-      "startSec": 685
+      "startSec": 686
      },
      {
       "title": "Whose Values, Which History",
-      "startSec": 738
+      "startSec": 739
+     },
+     {
+      "title": "Sorting the Church Painting by Layer",
+      "startSec": 794
+     },
+     {
+      "title": "When Stopping Is the Decision",
+      "startSec": 841
+     },
+     {
+      "title": "Three Ways to Fill a Corner",
+      "startSec": 888
+     },
+     {
+      "title": "Turning Requests into Treatment Goals",
+      "startSec": 932
+     },
+     {
+      "title": "Which Evidence Tests Which Claim",
+      "startSec": 979
      },
      {
       "title": "Whose Values, Which History",
-      "startSec": 793
+      "startSec": 1027
      },
      {
       "title": "Credits and practice",
-      "startSec": 837
+      "startSec": 1071
      }
     ]
    }
@@ -2950,10 +3414,10 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
     ]
    },
    "deep": {
-    "durationSec": 868,
-    "bytes": 18930353,
-    "slides": 18,
-    "words": 1687,
+    "durationSec": 1108,
+    "bytes": 24022155,
+    "slides": 23,
+    "words": 2247,
     "chapters": [
      {
       "title": "Title and outcome",
@@ -2961,71 +3425,91 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
      },
      {
       "title": "Copies, Replicas, Forgeries, Authentication",
-      "startSec": 9
+      "startSec": 11
      },
      {
       "title": "Copy, Replica, Forgery",
-      "startSec": 73
+      "startSec": 75
      },
      {
       "title": "Copy, Replica, Forgery",
-      "startSec": 129
+      "startSec": 130
      },
      {
       "title": "Copy, Replica, Forgery",
-      "startSec": 175
+      "startSec": 176
      },
      {
       "title": "Material Evidence",
-      "startSec": 226
+      "startSec": 228
      },
      {
       "title": "Material Evidence",
-      "startSec": 283
+      "startSec": 285
      },
      {
       "title": "Material Evidence",
-      "startSec": 331
+      "startSec": 333
      },
      {
       "title": "Material Evidence",
-      "startSec": 379
+      "startSec": 380
      },
      {
       "title": "Provenance and Connoisseurship",
-      "startSec": 429
+      "startSec": 431
      },
      {
       "title": "Provenance and Connoisseurship",
-      "startSec": 484
+      "startSec": 485
      },
      {
       "title": "Provenance and Connoisseurship",
-      "startSec": 540
+      "startSec": 542
      },
      {
       "title": "Provenance and Connoisseurship",
-      "startSec": 596
+      "startSec": 597
      },
      {
       "title": "Condition Reporting",
-      "startSec": 653
+      "startSec": 655
      },
      {
       "title": "Condition Reporting",
-      "startSec": 706
+      "startSec": 707
      },
      {
       "title": "Condition Reporting",
-      "startSec": 759
+      "startSec": 761
+     },
+     {
+      "title": "Numbering the Oak Panel",
+      "startSec": 810
+     },
+     {
+      "title": "The Crack That Crosses the Repair",
+      "startSec": 859
+     },
+     {
+      "title": "Flat Paint Is Not Proof",
+      "startSec": 905
+     },
+     {
+      "title": "Testing Each Ownership Link",
+      "startSec": 952
+     },
+     {
+      "title": "Wording a Bounded Conclusion",
+      "startSec": 1002
      },
      {
       "title": "Condition Reporting",
-      "startSec": 809
+      "startSec": 1049
      },
      {
       "title": "Credits and practice",
-      "startSec": 857
+      "startSec": 1097
      }
     ]
    }
@@ -3081,10 +3565,10 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
     ]
    },
    "deep": {
-    "durationSec": 748,
-    "bytes": 16181073,
-    "slides": 16,
-    "words": 1568,
+    "durationSec": 1016,
+    "bytes": 21784165,
+    "slides": 21,
+    "words": 2224,
     "chapters": [
      {
       "title": "Title and outcome",
@@ -3092,63 +3576,83 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
      },
      {
       "title": "Evidence before meaning",
-      "startSec": 12
+      "startSec": 13
      },
      {
       "title": "Evidence before meaning",
-      "startSec": 67
+      "startSec": 68
      },
      {
       "title": "Evidence before meaning",
-      "startSec": 117
+      "startSec": 118
      },
      {
       "title": "Africa, Europe, Asia: no single origin story",
-      "startSec": 161
+      "startSec": 162
      },
      {
       "title": "Africa, Europe, Asia: no single origin story",
-      "startSec": 207
+      "startSec": 208
      },
      {
       "title": "Africa, Europe, Asia: no single origin story",
-      "startSec": 255
+      "startSec": 257
      },
      {
       "title": "Interpretation and its limits",
-      "startSec": 312
+      "startSec": 313
      },
      {
       "title": "Interpretation and its limits",
-      "startSec": 370
+      "startSec": 371
      },
      {
       "title": "Interpretation and its limits",
-      "startSec": 417
+      "startSec": 418
      },
      {
       "title": "Living traditions and protocol",
-      "startSec": 474
+      "startSec": 475
      },
      {
       "title": "Living traditions and protocol",
-      "startSec": 525
+      "startSec": 526
      },
      {
       "title": "Living traditions and protocol",
-      "startSec": 581
+      "startSec": 582
      },
      {
       "title": "Evidence before meaning",
-      "startSec": 632
+      "startSec": 634
+     },
+     {
+      "title": "Reading a stencil from the outside in",
+      "startSec": 686
+     },
+     {
+      "title": "What 'at least' is doing",
+      "startSec": 738
+     },
+     {
+      "title": "Three headings, no leaks",
+      "startSec": 788
+     },
+     {
+      "title": "Tracing a hunting-magic claim",
+      "startSec": 845
+     },
+     {
+      "title": "A map without arrows",
+      "startSec": 898
      },
      {
       "title": "Synthesis: what the evidence can show",
-      "startSec": 684
+      "startSec": 951
      },
      {
       "title": "Credits and practice",
-      "startSec": 735
+      "startSec": 1002
      }
     ]
    }
@@ -3204,10 +3708,10 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
     ]
    },
    "deep": {
-    "durationSec": 740,
-    "bytes": 16023973,
-    "slides": 16,
-    "words": 1565,
+    "durationSec": 1017,
+    "bytes": 21953183,
+    "slides": 21,
+    "words": 2249,
     "chapters": [
      {
       "title": "Title and outcome",
@@ -3215,63 +3719,83 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
      },
      {
       "title": "Many beginnings, not one ladder",
-      "startSec": 11
+      "startSec": 12
      },
      {
       "title": "Many beginnings, not one ladder",
-      "startSec": 63
+      "startSec": 64
      },
      {
       "title": "Many beginnings, not one ladder",
-      "startSec": 111
+      "startSec": 112
      },
      {
       "title": "Settlements, shrines, and the dead",
-      "startSec": 162
+      "startSec": 163
      },
      {
       "title": "Settlements, shrines, and the dead",
-      "startSec": 218
+      "startSec": 219
      },
      {
       "title": "Settlements, shrines, and the dead",
-      "startSec": 264
+      "startSec": 265
      },
      {
       "title": "Ceramics and jade as evidence",
-      "startSec": 311
+      "startSec": 312
      },
      {
       "title": "Ceramics and jade as evidence",
-      "startSec": 361
+      "startSec": 362
      },
      {
       "title": "Ceramics and jade as evidence",
-      "startSec": 411
+      "startSec": 412
      },
      {
       "title": "Scale, labour, alignment",
-      "startSec": 458
+      "startSec": 459
      },
      {
       "title": "Scale, labour, alignment",
-      "startSec": 507
+      "startSec": 509
      },
      {
       "title": "Scale, labour, alignment",
-      "startSec": 566
+      "startSec": 567
      },
      {
       "title": "Many beginnings, not one ladder",
-      "startSec": 614
+      "startSec": 615
+     },
+     {
+      "title": "Building the plan phase by phase",
+      "startSec": 672
+     },
+     {
+      "title": "Two witnesses, different strengths",
+      "startSec": 726
+     },
+     {
+      "title": "Setting up the tomb-and-pot essay",
+      "startSec": 777
+     },
+     {
+      "title": "Does the caution survive the summary?",
+      "startSec": 836
+     },
+     {
+      "title": "Sorting finds from readings",
+      "startSec": 890
      },
      {
       "title": "Synthesis: what the evidence can show",
-      "startSec": 671
+      "startSec": 948
      },
      {
       "title": "Credits and practice",
-      "startSec": 726
+      "startSec": 1003
      }
     ]
    }
@@ -3327,10 +3851,10 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
     ]
    },
    "deep": {
-    "durationSec": 760,
-    "bytes": 16337961,
-    "slides": 16,
-    "words": 1573,
+    "durationSec": 1025,
+    "bytes": 22031164,
+    "slides": 21,
+    "words": 2220,
     "chapters": [
      {
       "title": "Title and outcome",
@@ -3338,7 +3862,7 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
      },
      {
       "title": "Seals: image as signature",
-      "startSec": 12
+      "startSec": 13
      },
      {
       "title": "Seals: image as signature",
@@ -3350,7 +3874,7 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
      },
      {
       "title": "Stelae and public claims",
-      "startSec": 165
+      "startSec": 166
      },
      {
       "title": "Stelae and public claims",
@@ -3362,11 +3886,11 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
      },
      {
       "title": "Palace relief and glazed brick",
-      "startSec": 321
+      "startSec": 322
      },
      {
       "title": "Palace relief and glazed brick",
-      "startSec": 377
+      "startSec": 378
      },
      {
       "title": "Palace relief and glazed brick",
@@ -3378,23 +3902,43 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
      },
      {
       "title": "Temple, ziggurat, city",
-      "startSec": 535
+      "startSec": 536
      },
      {
       "title": "Temple, ziggurat, city",
-      "startSec": 595
+      "startSec": 596
      },
      {
       "title": "Seals: image as signature",
-      "startSec": 646
+      "startSec": 647
      },
      {
-      "title": "Synthesis: what the evidence can show",
+      "title": "From curved stone to flat scene",
       "startSec": 694
      },
      {
+      "title": "Four distances between image and viewer",
+      "startSec": 741
+     },
+     {
+      "title": "Changing the verb from shows to claims",
+      "startSec": 790
+     },
+     {
+      "title": "Planning the seal and relief comparison",
+      "startSec": 849
+     },
+     {
+      "title": "Matching each claim to its check",
+      "startSec": 906
+     },
+     {
+      "title": "Synthesis: what the evidence can show",
+      "startSec": 959
+     },
+     {
       "title": "Credits and practice",
-      "startSec": 747
+      "startSec": 1012
      }
     ]
    }
@@ -3450,10 +3994,10 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
     ]
    },
    "deep": {
-    "durationSec": 746,
-    "bytes": 16236546,
-    "slides": 16,
-    "words": 1592,
+    "durationSec": 1014,
+    "bytes": 21925282,
+    "slides": 21,
+    "words": 2245,
     "chapters": [
      {
       "title": "Title and outcome",
@@ -3461,23 +4005,23 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
      },
      {
       "title": "Canon and workshop practice",
-      "startSec": 12
+      "startSec": 13
      },
      {
       "title": "Canon and workshop practice",
-      "startSec": 60
+      "startSec": 61
      },
      {
       "title": "Canon and workshop practice",
-      "startSec": 109
+      "startSec": 110
      },
      {
       "title": "Tomb programmes",
-      "startSec": 163
+      "startSec": 164
      },
      {
       "title": "Tomb programmes",
-      "startSec": 211
+      "startSec": 212
      },
      {
       "title": "Tomb programmes",
@@ -3485,39 +4029,59 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
      },
      {
       "title": "Temple programmes",
-      "startSec": 324
+      "startSec": 325
      },
      {
       "title": "Temple programmes",
-      "startSec": 378
+      "startSec": 379
      },
      {
       "title": "Temple programmes",
-      "startSec": 425
+      "startSec": 426
      },
      {
       "title": "Nubia and Kush as peer",
-      "startSec": 474
+      "startSec": 475
      },
      {
       "title": "Nubia and Kush as peer",
-      "startSec": 528
+      "startSec": 529
      },
      {
       "title": "Nubia and Kush as peer",
-      "startSec": 587
+      "startSec": 588
      },
      {
       "title": "Canon and workshop practice",
-      "startSec": 638
+      "startSec": 639
+     },
+     {
+      "title": "Walking a grid across the registers",
+      "startSec": 688
+     },
+     {
+      "title": "Three reasons a figure may surprise you",
+      "startSec": 742
+     },
+     {
+      "title": "Who stood where, and saw what",
+      "startSec": 795
+     },
+     {
+      "title": "Building the Egypt and Kush pairing",
+      "startSec": 845
+     },
+     {
+      "title": "Deciding what would prove you wrong",
+      "startSec": 903
      },
      {
       "title": "Synthesis: what the evidence can show",
-      "startSec": 687
+      "startSec": 954
      },
      {
       "title": "Credits and practice",
-      "startSec": 733
+      "startSec": 1000
      }
     ]
    }
@@ -3573,10 +4137,10 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
     ]
    },
    "deep": {
-    "durationSec": 793,
-    "bytes": 17170701,
-    "slides": 16,
-    "words": 1560,
+    "durationSec": 1066,
+    "bytes": 22948005,
+    "slides": 21,
+    "words": 2213,
     "chapters": [
      {
       "title": "Title and outcome",
@@ -3584,7 +4148,7 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
      },
      {
       "title": "Contact is not a direction",
-      "startSec": 13
+      "startSec": 14
      },
      {
       "title": "Contact is not a direction",
@@ -3600,7 +4164,7 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
      },
      {
       "title": "Hittite and Phoenician makers",
-      "startSec": 226
+      "startSec": 227
      },
      {
       "title": "Hittite and Phoenician makers",
@@ -3635,12 +4199,32 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
       "startSec": 667
      },
      {
-      "title": "Synthesis: what the evidence can show",
+      "title": "Reading an ivory in four passes",
       "startSec": 721
      },
      {
+      "title": "A full cargo, an open question",
+      "startSec": 771
+     },
+     {
+      "title": "Gaps, names, and tidy labels",
+      "startSec": 826
+     },
+     {
+      "title": "Drafting the transfer argument",
+      "startSec": 878
+     },
+     {
+      "title": "Which reference answers which part",
+      "startSec": 938
+     },
+     {
+      "title": "Synthesis: what the evidence can show",
+      "startSec": 994
+     },
+     {
       "title": "Credits and practice",
-      "startSec": 779
+      "startSec": 1052
      }
     ]
    }
@@ -3696,10 +4280,10 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
     ]
    },
    "deep": {
-    "durationSec": 772,
-    "bytes": 16489316,
-    "slides": 16,
-    "words": 1582,
+    "durationSec": 1026,
+    "bytes": 21962919,
+    "slides": 21,
+    "words": 2225,
     "chapters": [
      {
       "title": "Title and outcome",
@@ -3711,11 +4295,11 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
      },
      {
       "title": "Indus cities and seals",
-      "startSec": 60
+      "startSec": 61
      },
      {
       "title": "Indus cities and seals",
-      "startSec": 113
+      "startSec": 114
      },
      {
       "title": "Ashoka and imperial media",
@@ -3727,7 +4311,7 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
      },
      {
       "title": "Ashoka and imperial media",
-      "startSec": 274
+      "startSec": 275
      },
      {
       "title": "Stupa sculpture and story",
@@ -3735,19 +4319,19 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
      },
      {
       "title": "Stupa sculpture and story",
-      "startSec": 379
+      "startSec": 380
      },
      {
       "title": "Stupa sculpture and story",
-      "startSec": 436
+      "startSec": 437
      },
      {
       "title": "Yakshas, temples, shared workshops",
-      "startSec": 485
+      "startSec": 486
      },
      {
       "title": "Yakshas, temples, shared workshops",
-      "startSec": 548
+      "startSec": 549
      },
      {
       "title": "Yakshas, temples, shared workshops",
@@ -3755,15 +4339,35 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
      },
      {
       "title": "Indus cities and seals",
-      "startSec": 649
+      "startSec": 650
+     },
+     {
+      "title": "Three distances from a seal",
+      "startSec": 706
+     },
+     {
+      "title": "Not found versus deliberately marked",
+      "startSec": 757
+     },
+     {
+      "title": "Arguing from a walking path",
+      "startSec": 812
+     },
+     {
+      "title": "Pairing each dispute with a test",
+      "startSec": 852
+     },
+     {
+      "title": "Testing a claim about the pillars",
+      "startSec": 902
      },
      {
       "title": "Synthesis: what the evidence can show",
-      "startSec": 705
+      "startSec": 959
      },
      {
       "title": "Credits and practice",
-      "startSec": 760
+      "startSec": 1014
      }
     ]
    }
@@ -3819,10 +4423,10 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
     ]
    },
    "deep": {
-    "durationSec": 782,
-    "bytes": 16738070,
-    "slides": 16,
-    "words": 1628,
+    "durationSec": 1026,
+    "bytes": 21903554,
+    "slides": 21,
+    "words": 2231,
     "chapters": [
      {
       "title": "Title and outcome",
@@ -3830,7 +4434,7 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
      },
      {
       "title": "Jade and Neolithic value",
-      "startSec": 13
+      "startSec": 14
      },
      {
       "title": "Jade and Neolithic value",
@@ -3838,55 +4442,75 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
      },
      {
       "title": "Jade and Neolithic value",
-      "startSec": 115
+      "startSec": 116
      },
      {
       "title": "Bronze, inscription, ancestors",
-      "startSec": 170
+      "startSec": 171
      },
      {
       "title": "Bronze, inscription, ancestors",
-      "startSec": 229
+      "startSec": 230
      },
      {
       "title": "Bronze, inscription, ancestors",
-      "startSec": 287
+      "startSec": 288
      },
      {
       "title": "Tomb as provision and statement",
-      "startSec": 340
+      "startSec": 341
      },
      {
       "title": "Tomb as provision and statement",
-      "startSec": 391
+      "startSec": 392
      },
      {
       "title": "Tomb as provision and statement",
-      "startSec": 441
+      "startSec": 442
      },
      {
       "title": "Lacquer, silk, and exchange",
-      "startSec": 492
+      "startSec": 493
      },
      {
       "title": "Lacquer, silk, and exchange",
-      "startSec": 550
+      "startSec": 551
      },
      {
       "title": "Lacquer, silk, and exchange",
-      "startSec": 605
+      "startSec": 606
      },
      {
       "title": "Jade and Neolithic value",
-      "startSec": 657
+      "startSec": 658
      },
      {
-      "title": "Synthesis: what the evidence can show",
+      "title": "Counting decisions in a cast vessel",
       "startSec": 712
      },
      {
+      "title": "When two jade shapes match",
+      "startSec": 763
+     },
+     {
+      "title": "What position adds in a tomb",
+      "startSec": 814
+     },
+     {
+      "title": "One question for both objects",
+      "startSec": 867
+     },
+     {
+      "title": "How far an inscription reaches",
+      "startSec": 914
+     },
+     {
+      "title": "Synthesis: what the evidence can show",
+      "startSec": 956
+     },
+     {
       "title": "Credits and practice",
-      "startSec": 768
+      "startSec": 1012
      }
     ]
    }
@@ -3908,7 +4532,7 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
       "startSec": 0
      },
      {
-      "title": "Jōmon and Yayoi Japan",
+      "title": "J\u014dmon and Yayoi Japan",
       "startSec": 16
      },
      {
@@ -3924,7 +4548,7 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
       "startSec": 193
      },
      {
-      "title": "Jōmon and Yayoi Japan",
+      "title": "J\u014dmon and Yayoi Japan",
       "startSec": 247
      },
      {
@@ -3942,74 +4566,94 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
     ]
    },
    "deep": {
-    "durationSec": 785,
-    "bytes": 16920209,
-    "slides": 16,
-    "words": 1564,
+    "durationSec": 1069,
+    "bytes": 22900364,
+    "slides": 21,
+    "words": 2240,
     "chapters": [
      {
       "title": "Title and outcome",
       "startSec": 0
      },
      {
-      "title": "Jōmon and Yayoi Japan",
-      "startSec": 17
+      "title": "J\u014dmon and Yayoi Japan",
+      "startSec": 18
      },
      {
-      "title": "Jōmon and Yayoi Japan",
-      "startSec": 70
+      "title": "J\u014dmon and Yayoi Japan",
+      "startSec": 71
      },
      {
-      "title": "Jōmon and Yayoi Japan",
-      "startSec": 123
-     },
-     {
-      "title": "Three Kingdoms Korea",
-      "startSec": 175
+      "title": "J\u014dmon and Yayoi Japan",
+      "startSec": 124
      },
      {
       "title": "Three Kingdoms Korea",
-      "startSec": 229
+      "startSec": 176
      },
      {
       "title": "Three Kingdoms Korea",
-      "startSec": 282
+      "startSec": 230
+     },
+     {
+      "title": "Three Kingdoms Korea",
+      "startSec": 284
      },
      {
       "title": "Kofun Japan",
-      "startSec": 344
+      "startSec": 346
      },
      {
       "title": "Kofun Japan",
-      "startSec": 393
+      "startSec": 394
      },
      {
       "title": "Kofun Japan",
-      "startSec": 446
+      "startSec": 447
      },
      {
       "title": "Across the strait",
-      "startSec": 492
+      "startSec": 494
      },
      {
       "title": "Across the strait",
-      "startSec": 544
+      "startSec": 545
      },
      {
       "title": "Across the strait",
-      "startSec": 604
+      "startSec": 606
      },
      {
-      "title": "Jōmon and Yayoi Japan",
-      "startSec": 655
+      "title": "J\u014dmon and Yayoi Japan",
+      "startSec": 656
+     },
+     {
+      "title": "Two clay objects, two worlds",
+      "startSec": 711
+     },
+     {
+      "title": "Proof for each route",
+      "startSec": 772
+     },
+     {
+      "title": "Painted wall, buried crown",
+      "startSec": 834
+     },
+     {
+      "title": "Choosing claims worth rejecting",
+      "startSec": 894
+     },
+     {
+      "title": "Does a mirror mean submission?",
+      "startSec": 948
      },
      {
       "title": "Synthesis: what the evidence can show",
-      "startSec": 710
+      "startSec": 994
      },
      {
       "title": "Credits and practice",
-      "startSec": 768
+      "startSec": 1053
      }
     ]
    }
@@ -4065,10 +4709,10 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
     ]
    },
    "deep": {
-    "durationSec": 750,
-    "bytes": 16242323,
-    "slides": 16,
-    "words": 1554,
+    "durationSec": 1028,
+    "bytes": 22194819,
+    "slides": 21,
+    "words": 2245,
     "chapters": [
      {
       "title": "Title and outcome",
@@ -4076,63 +4720,83 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
      },
      {
       "title": "Dating the figure",
-      "startSec": 11
+      "startSec": 13
      },
      {
       "title": "Dating the figure",
-      "startSec": 64
+      "startSec": 67
      },
      {
       "title": "Dating the figure",
-      "startSec": 118
+      "startSec": 120
      },
      {
       "title": "Temple as painted, used building",
-      "startSec": 169
+      "startSec": 171
      },
      {
       "title": "Temple as painted, used building",
-      "startSec": 224
+      "startSec": 226
      },
      {
       "title": "Temple as painted, used building",
-      "startSec": 268
+      "startSec": 270
      },
      {
       "title": "Vase painting and use",
-      "startSec": 319
+      "startSec": 321
      },
      {
       "title": "Vase painting and use",
-      "startSec": 371
+      "startSec": 373
      },
      {
       "title": "Vase painting and use",
-      "startSec": 419
+      "startSec": 421
      },
      {
       "title": "Critiquing the classical ideal",
-      "startSec": 469
+      "startSec": 471
      },
      {
       "title": "Critiquing the classical ideal",
-      "startSec": 521
+      "startSec": 523
      },
      {
       "title": "Critiquing the classical ideal",
-      "startSec": 580
+      "startSec": 582
      },
      {
       "title": "Dating the figure",
-      "startSec": 633
+      "startSec": 635
+     },
+     {
+      "title": "Three observations before one date",
+      "startSec": 687
+     },
+     {
+      "title": "When two techniques share the same years",
+      "startSec": 744
+     },
+     {
+      "title": "Building your answer around one pot",
+      "startSec": 802
+     },
+     {
+      "title": "How far a pigment trace reaches",
+      "startSec": 861
+     },
+     {
+      "title": "Which object are you actually seeing?",
+      "startSec": 915
      },
      {
       "title": "Synthesis: what the evidence can show",
-      "startSec": 685
+      "startSec": 964
      },
      {
       "title": "Credits and practice",
-      "startSec": 736
+      "startSec": 1015
      }
     ]
    }
@@ -4188,10 +4852,10 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
     ]
    },
    "deep": {
-    "durationSec": 761,
-    "bytes": 16481894,
-    "slides": 16,
-    "words": 1563,
+    "durationSec": 1030,
+    "bytes": 22200426,
+    "slides": 21,
+    "words": 2241,
     "chapters": [
      {
       "title": "Title and outcome",
@@ -4199,63 +4863,83 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
      },
      {
       "title": "Hellenistic cities, local continuities",
-      "startSec": 12
+      "startSec": 14
      },
      {
       "title": "Hellenistic cities, local continuities",
-      "startSec": 66
+      "startSec": 68
      },
      {
       "title": "Hellenistic cities, local continuities",
-      "startSec": 116
+      "startSec": 118
      },
      {
       "title": "Bactria and coins as bilingual objects",
-      "startSec": 167
+      "startSec": 169
      },
      {
       "title": "Bactria and coins as bilingual objects",
-      "startSec": 219
+      "startSec": 220
      },
      {
       "title": "Bactria and coins as bilingual objects",
-      "startSec": 269
+      "startSec": 271
      },
      {
       "title": "Gandharan Buddhist sculpture",
-      "startSec": 338
+      "startSec": 339
      },
      {
       "title": "Gandharan Buddhist sculpture",
-      "startSec": 387
+      "startSec": 388
      },
      {
       "title": "Gandharan Buddhist sculpture",
-      "startSec": 436
+      "startSec": 437
      },
      {
       "title": "Routes without a single road",
-      "startSec": 489
+      "startSec": 490
      },
      {
       "title": "Routes without a single road",
-      "startSec": 539
+      "startSec": 540
      },
      {
       "title": "Routes without a single road",
-      "startSec": 595
+      "startSec": 597
      },
      {
       "title": "Hellenistic cities, local continuities",
-      "startSec": 643
+      "startSec": 645
+     },
+     {
+      "title": "Who is shown, and how cloth falls",
+      "startSec": 696
+     },
+     {
+      "title": "Resemblance, pairing and findspot weighed",
+      "startSec": 747
+     },
+     {
+      "title": "A coin, strand by strand",
+      "startSec": 803
+     },
+     {
+      "title": "What would settle Gandhara versus Mathura?",
+      "startSec": 860
+     },
+     {
+      "title": "The neighbours a looted panel loses",
+      "startSec": 916
      },
      {
       "title": "Synthesis: what the evidence can show",
-      "startSec": 695
+      "startSec": 963
      },
      {
       "title": "Credits and practice",
-      "startSec": 747
+      "startSec": 1015
      }
     ]
    }
@@ -4311,10 +4995,10 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
     ]
    },
    "deep": {
-    "durationSec": 789,
-    "bytes": 16936756,
-    "slides": 16,
-    "words": 1563,
+    "durationSec": 1092,
+    "bytes": 23304248,
+    "slides": 21,
+    "words": 2291,
     "chapters": [
      {
       "title": "Title and outcome",
@@ -4322,63 +5006,83 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
      },
      {
       "title": "Portrait as social claim",
-      "startSec": 11
+      "startSec": 14
      },
      {
       "title": "Portrait as social claim",
-      "startSec": 70
+      "startSec": 72
      },
      {
       "title": "Portrait as social claim",
-      "startSec": 126
+      "startSec": 128
      },
      {
       "title": "Historical relief and official story",
-      "startSec": 180
+      "startSec": 182
      },
      {
       "title": "Historical relief and official story",
-      "startSec": 233
+      "startSec": 235
      },
      {
       "title": "Historical relief and official story",
-      "startSec": 287
+      "startSec": 289
      },
      {
       "title": "Wall painting and the house",
-      "startSec": 343
+      "startSec": 345
      },
      {
       "title": "Wall painting and the house",
-      "startSec": 396
+      "startSec": 398
      },
      {
       "title": "Wall painting and the house",
-      "startSec": 451
+      "startSec": 453
      },
      {
       "title": "City across provinces",
-      "startSec": 500
+      "startSec": 503
      },
      {
       "title": "City across provinces",
-      "startSec": 562
+      "startSec": 564
      },
      {
       "title": "City across provinces",
-      "startSec": 614
+      "startSec": 616
      },
      {
       "title": "Portrait as social claim",
-      "startSec": 667
+      "startSec": 670
+     },
+     {
+      "title": "Reading a face in stages",
+      "startSec": 723
+     },
+     {
+      "title": "A column is not a diary",
+      "startSec": 784
+     },
+     {
+      "title": "When the dating clues disagree",
+      "startSec": 847
+     },
+     {
+      "title": "Planning the two-object comparison",
+      "startSec": 904
+     },
+     {
+      "title": "Was this always its place?",
+      "startSec": 966
      },
      {
       "title": "Synthesis: what the evidence can show",
-      "startSec": 721
+      "startSec": 1023
      },
      {
       "title": "Credits and practice",
-      "startSec": 775
+      "startSec": 1078
      }
     ]
    }
@@ -4434,10 +5138,10 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
     ]
    },
    "deep": {
-    "durationSec": 775,
-    "bytes": 16441380,
-    "slides": 16,
-    "words": 1562,
+    "durationSec": 1082,
+    "bytes": 22965772,
+    "slides": 21,
+    "words": 2290,
     "chapters": [
      {
       "title": "Title and outcome",
@@ -4445,63 +5149,83 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
      },
      {
       "title": "Nok terracotta and lost context",
-      "startSec": 14
+      "startSec": 15
      },
      {
       "title": "Nok terracotta and lost context",
-      "startSec": 66
+      "startSec": 67
      },
      {
       "title": "Nok terracotta and lost context",
-      "startSec": 120
+      "startSec": 121
      },
      {
       "title": "Aksum: stelae, coins, inscriptions",
-      "startSec": 175
+      "startSec": 176
      },
      {
       "title": "Aksum: stelae, coins, inscriptions",
-      "startSec": 226
+      "startSec": 227
      },
      {
       "title": "Aksum: stelae, coins, inscriptions",
-      "startSec": 275
+      "startSec": 276
      },
      {
       "title": "Southern African rock painting",
-      "startSec": 330
+      "startSec": 331
      },
      {
       "title": "Southern African rock painting",
-      "startSec": 384
+      "startSec": 385
      },
      {
       "title": "Southern African rock painting",
-      "startSec": 444
+      "startSec": 445
      },
      {
       "title": "No single African style",
-      "startSec": 499
+      "startSec": 500
      },
      {
       "title": "No single African style",
-      "startSec": 543
+      "startSec": 544
      },
      {
       "title": "No single African style",
-      "startSec": 598
+      "startSec": 599
      },
      {
       "title": "Nok terracotta and lost context",
-      "startSec": 652
+      "startSec": 653
+     },
+     {
+      "title": "From towering shaft to pocket coin",
+      "startSec": 709
+     },
+     {
+      "title": "What a looted head still shows",
+      "startSec": 765
+     },
+     {
+      "title": "Trying to break a claim",
+      "startSec": 827
+     },
+     {
+      "title": "One claim you refuse to make",
+      "startSec": 890
+     },
+     {
+      "title": "Gaps and open edges on timelines",
+      "startSec": 955
      },
      {
       "title": "Synthesis: what the evidence can show",
-      "startSec": 708
+      "startSec": 1015
      },
      {
       "title": "Credits and practice",
-      "startSec": 761
+      "startSec": 1068
      }
     ]
    }
@@ -4527,7 +5251,7 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
       "startSec": 11
      },
      {
-      "title": "Norte Chico and Chavín",
+      "title": "Norte Chico and Chav\u00edn",
       "startSec": 71
      },
      {
@@ -4543,7 +5267,7 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
       "startSec": 245
      },
      {
-      "title": "Norte Chico and Chavín",
+      "title": "Norte Chico and Chav\u00edn",
       "startSec": 311
      },
      {
@@ -4557,10 +5281,10 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
     ]
    },
    "deep": {
-    "durationSec": 770,
-    "bytes": 16470295,
-    "slides": 16,
-    "words": 1557,
+    "durationSec": 1063,
+    "bytes": 22629825,
+    "slides": 21,
+    "words": 2236,
     "chapters": [
      {
       "title": "Title and outcome",
@@ -4568,63 +5292,83 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
      },
      {
       "title": "Olmec centres and colossal heads",
-      "startSec": 11
+      "startSec": 12
      },
      {
       "title": "Olmec centres and colossal heads",
-      "startSec": 61
+      "startSec": 63
      },
      {
       "title": "Olmec centres and colossal heads",
-      "startSec": 116
+      "startSec": 118
      },
      {
-      "title": "Norte Chico and Chavín",
-      "startSec": 166
+      "title": "Norte Chico and Chav\u00edn",
+      "startSec": 168
      },
      {
-      "title": "Norte Chico and Chavín",
-      "startSec": 220
+      "title": "Norte Chico and Chav\u00edn",
+      "startSec": 222
      },
      {
-      "title": "Norte Chico and Chavín",
-      "startSec": 273
-     },
-     {
-      "title": "Against single-origin labels",
-      "startSec": 325
+      "title": "Norte Chico and Chav\u00edn",
+      "startSec": 275
      },
      {
       "title": "Against single-origin labels",
-      "startSec": 377
+      "startSec": 327
      },
      {
       "title": "Against single-origin labels",
-      "startSec": 439
+      "startSec": 379
+     },
+     {
+      "title": "Against single-origin labels",
+      "startSec": 441
      },
      {
       "title": "Ceramics, stone, fibre",
-      "startSec": 494
+      "startSec": 496
      },
      {
       "title": "Ceramics, stone, fibre",
-      "startSec": 546
+      "startSec": 548
      },
      {
       "title": "Ceramics, stone, fibre",
-      "startSec": 601
+      "startSec": 602
      },
      {
       "title": "Olmec centres and colossal heads",
-      "startSec": 650
+      "startSec": 652
+     },
+     {
+      "title": "From quarry block to carved face",
+      "startSec": 707
+     },
+     {
+      "title": "Standing inside two plans",
+      "startSec": 762
+     },
+     {
+      "title": "When two fanged beings look alike",
+      "startSec": 823
+     },
+     {
+      "title": "Building the 350-word comparison",
+      "startSec": 885
+     },
+     {
+      "title": "What a reading can settle",
+      "startSec": 944
      },
      {
       "title": "Synthesis: what the evidence can show",
-      "startSec": 705
+      "startSec": 997
      },
      {
       "title": "Credits and practice",
-      "startSec": 757
+      "startSec": 1050
      }
     ]
    }
@@ -4680,10 +5424,10 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
     ]
    },
    "deep": {
-    "durationSec": 812,
-    "bytes": 17426173,
-    "slides": 16,
-    "words": 1611,
+    "durationSec": 1086,
+    "bytes": 23241648,
+    "slides": 21,
+    "words": 2257,
     "chapters": [
      {
       "title": "Title and outcome",
@@ -4699,7 +5443,7 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
      },
      {
       "title": "Maya stelae: image and writing",
-      "startSec": 128
+      "startSec": 129
      },
      {
       "title": "Teotihuacan: plan without portraits",
@@ -4719,11 +5463,11 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
      },
      {
       "title": "Moche vessels and pyramids",
-      "startSec": 425
+      "startSec": 426
      },
      {
       "title": "Moche vessels and pyramids",
-      "startSec": 476
+      "startSec": 477
      },
      {
       "title": "Nazca geoglyphs and caution",
@@ -4742,12 +5486,32 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
       "startSec": 687
      },
      {
-      "title": "Synthesis: what the evidence can show",
+      "title": "Pulling figure and glyphs apart",
       "startSec": 738
      },
      {
+      "title": "Missing portraits are not missing rulers",
+      "startSec": 785
+     },
+     {
+      "title": "Writing up stela against vessel",
+      "startSec": 843
+     },
+     {
+      "title": "A drawing made by removal",
+      "startSec": 897
+     },
+     {
+      "title": "Testing an empire claim",
+      "startSec": 952
+     },
+     {
+      "title": "Synthesis: what the evidence can show",
+      "startSec": 1011
+     },
+     {
       "title": "Credits and practice",
-      "startSec": 797
+      "startSec": 1070
      }
     ]
    }
@@ -4803,10 +5567,10 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
     ]
    },
    "deep": {
-    "durationSec": 773,
-    "bytes": 16778850,
-    "slides": 16,
-    "words": 1529,
+    "durationSec": 1085,
+    "bytes": 23456114,
+    "slides": 21,
+    "words": 2269,
     "chapters": [
      {
       "title": "Title and outcome",
@@ -4814,63 +5578,83 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
      },
      {
       "title": "Earthworks as designed landscape",
-      "startSec": 12
+      "startSec": 15
      },
      {
       "title": "Earthworks as designed landscape",
-      "startSec": 63
+      "startSec": 66
      },
      {
       "title": "Earthworks as designed landscape",
-      "startSec": 122
+      "startSec": 125
      },
      {
       "title": "Hopewell exchange and making",
-      "startSec": 175
+      "startSec": 177
      },
      {
       "title": "Hopewell exchange and making",
-      "startSec": 231
+      "startSec": 233
      },
      {
       "title": "Hopewell exchange and making",
-      "startSec": 283
+      "startSec": 285
      },
      {
       "title": "Ancestral Pueblo great houses",
-      "startSec": 336
+      "startSec": 339
      },
      {
       "title": "Ancestral Pueblo great houses",
-      "startSec": 389
+      "startSec": 392
      },
      {
       "title": "Ancestral Pueblo great houses",
-      "startSec": 442
+      "startSec": 445
      },
      {
       "title": "Descendant communities and repatriation",
-      "startSec": 491
+      "startSec": 493
      },
      {
       "title": "Descendant communities and repatriation",
-      "startSec": 547
+      "startSec": 550
      },
      {
       "title": "Descendant communities and repatriation",
-      "startSec": 603
+      "startSec": 606
      },
      {
       "title": "Earthworks as designed landscape",
-      "startSec": 652
+      "startSec": 655
+     },
+     {
+      "title": "Walking the circle, avenue, and square",
+      "startSec": 705
+     },
+     {
+      "title": "Three date ranges, no single family tree",
+      "startSec": 762
+     },
+     {
+      "title": "Matching questions across your two sites",
+      "startSec": 832
+     },
+     {
+      "title": "What each kind of evidence settles",
+      "startSec": 895
+     },
+     {
+      "title": "Reading a painted pot and copper edge",
+      "startSec": 957
      },
      {
       "title": "Synthesis: what the evidence can show",
-      "startSec": 703
+      "startSec": 1014
      },
      {
       "title": "Credits and practice",
-      "startSec": 760
+      "startSec": 1072
      }
     ]
    }
@@ -4926,10 +5710,10 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
     ]
    },
    "deep": {
-    "durationSec": 801,
-    "bytes": 17246337,
-    "slides": 16,
-    "words": 1555,
+    "durationSec": 1092,
+    "bytes": 23333618,
+    "slides": 21,
+    "words": 2259,
     "chapters": [
      {
       "title": "Title and outcome",
@@ -4988,12 +5772,32 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
       "startSec": 672
      },
      {
-      "title": "Synthesis: what the evidence can show",
+      "title": "Reading pressure marks in stamped clay",
       "startSec": 727
      },
      {
+      "title": "Related but not identical across islands",
+      "startSec": 780
+     },
+     {
+      "title": "Pairing pots with mats, fairly",
+      "startSec": 837
+     },
+     {
+      "title": "Openwork curves and unproven decodings",
+      "startSec": 897
+     },
+     {
+      "title": "Who can actually grant permission",
+      "startSec": 956
+     },
+     {
+      "title": "Synthesis: what the evidence can show",
+      "startSec": 1017
+     },
+     {
       "title": "Credits and practice",
-      "startSec": 787
+      "startSec": 1077
      }
     ]
    }
@@ -5049,10 +5853,10 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
     ]
    },
    "deep": {
-    "durationSec": 794,
-    "bytes": 17203378,
-    "slides": 17,
-    "words": 1643,
+    "durationSec": 1030,
+    "bytes": 22229235,
+    "slides": 22,
+    "words": 2230,
     "chapters": [
      {
       "title": "Title and outcome",
@@ -5060,11 +5864,11 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
      },
      {
       "title": "A shared visual language, different claims",
-      "startSec": 13
+      "startSec": 14
      },
      {
       "title": "A shared visual language, different claims",
-      "startSec": 60
+      "startSec": 61
      },
      {
       "title": "A shared visual language, different claims",
@@ -5072,19 +5876,19 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
      },
      {
       "title": "Burial and memory",
-      "startSec": 165
+      "startSec": 166
      },
      {
       "title": "Burial and memory",
-      "startSec": 217
+      "startSec": 218
      },
      {
       "title": "Burial and memory",
-      "startSec": 268
+      "startSec": 269
      },
      {
       "title": "Synagogue, church, and public image",
-      "startSec": 319
+      "startSec": 320
      },
      {
       "title": "Synagogue, church, and public image",
@@ -5096,31 +5900,51 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
      },
      {
       "title": "Sasanian Iran and the east",
-      "startSec": 477
+      "startSec": 478
      },
      {
       "title": "Sasanian Iran and the east",
-      "startSec": 529
+      "startSec": 530
      },
      {
       "title": "Sasanian Iran and the east",
-      "startSec": 584
+      "startSec": 585
      },
      {
       "title": "Reading evidence honestly",
-      "startSec": 628
+      "startSec": 629
      },
      {
       "title": "Reading evidence honestly",
-      "startSec": 680
+      "startSec": 681
+     },
+     {
+      "title": "Reading a sarcophagus in order",
+      "startSec": 732
+     },
+     {
+      "title": "One shepherd, several possible meanings",
+      "startSec": 780
+     },
+     {
+      "title": "Two shortcuts: zodiac and hunt",
+      "startSec": 830
+     },
+     {
+      "title": "Writing up the hunting plate",
+      "startSec": 871
+     },
+     {
+      "title": "Matching claims to their proof",
+      "startSec": 921
      },
      {
       "title": "Synthesis: what the evidence can show",
-      "startSec": 731
+      "startSec": 966
      },
      {
       "title": "Credits and practice",
-      "startSec": 781
+      "startSec": 1016
      }
     ]
    }
@@ -5176,10 +6000,10 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
     ]
    },
    "deep": {
-    "durationSec": 784,
-    "bytes": 16994968,
-    "slides": 17,
-    "words": 1658,
+    "durationSec": 1020,
+    "bytes": 22100346,
+    "slides": 22,
+    "words": 2230,
     "chapters": [
      {
       "title": "Title and outcome",
@@ -5187,67 +6011,87 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
      },
      {
       "title": "Icon, presence, and prayer",
-      "startSec": 13
+      "startSec": 14
      },
      {
       "title": "Icon, presence, and prayer",
-      "startSec": 65
+      "startSec": 67
      },
      {
       "title": "Icon, presence, and prayer",
-      "startSec": 122
+      "startSec": 124
      },
      {
       "title": "Iconoclasm and restoration",
-      "startSec": 171
+      "startSec": 172
      },
      {
       "title": "Iconoclasm and restoration",
-      "startSec": 217
+      "startSec": 219
      },
      {
       "title": "Iconoclasm and restoration",
-      "startSec": 269
+      "startSec": 271
      },
      {
       "title": "Mosaic programmes and architecture",
-      "startSec": 316
+      "startSec": 317
      },
      {
       "title": "Mosaic programmes and architecture",
-      "startSec": 366
+      "startSec": 367
      },
      {
       "title": "Mosaic programmes and architecture",
-      "startSec": 417
+      "startSec": 418
      },
      {
       "title": "Manuscripts, enamel, and metalwork",
-      "startSec": 463
+      "startSec": 464
      },
      {
       "title": "Manuscripts, enamel, and metalwork",
-      "startSec": 515
+      "startSec": 517
      },
      {
       "title": "Manuscripts, enamel, and metalwork",
-      "startSec": 570
+      "startSec": 572
      },
      {
       "title": "Rus', Balkan, and wider Orthodox worlds",
-      "startSec": 621
+      "startSec": 622
      },
      {
       "title": "Rus', Balkan, and wider Orthodox worlds",
-      "startSec": 673
+      "startSec": 674
+     },
+     {
+      "title": "From gaze to worn surface",
+      "startSec": 720
+     },
+     {
+      "title": "Walking the programme from dome down",
+      "startSec": 770
+     },
+     {
+      "title": "What the icon quarrel was about",
+      "startSec": 814
+     },
+     {
+      "title": "Pairing icon and church on paper",
+      "startSec": 865
+     },
+     {
+      "title": "Is fresco a lesser mosaic?",
+      "startSec": 914
      },
      {
       "title": "Synthesis: what the evidence can show",
-      "startSec": 719
+      "startSec": 954
      },
      {
       "title": "Credits and practice",
-      "startSec": 771
+      "startSec": 1006
      }
     ]
    }
@@ -5303,10 +6147,10 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
     ]
    },
    "deep": {
-    "durationSec": 819,
-    "bytes": 17854427,
-    "slides": 17,
-    "words": 1669,
+    "durationSec": 1040,
+    "bytes": 22548042,
+    "slides": 22,
+    "words": 2203,
     "chapters": [
      {
       "title": "Title and outcome",
@@ -5314,67 +6158,87 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
      },
      {
       "title": "Calligraphy as image and authority",
-      "startSec": 14
+      "startSec": 15
      },
      {
       "title": "Calligraphy as image and authority",
-      "startSec": 61
+      "startSec": 62
      },
      {
       "title": "Calligraphy as image and authority",
-      "startSec": 115
+      "startSec": 116
      },
      {
       "title": "Mosque, palace, and city",
-      "startSec": 168
+      "startSec": 169
      },
      {
       "title": "Mosque, palace, and city",
-      "startSec": 225
+      "startSec": 226
      },
      {
       "title": "Mosque, palace, and city",
-      "startSec": 278
+      "startSec": 280
      },
      {
       "title": "Pattern, geometry, and figural art",
-      "startSec": 321
+      "startSec": 322
      },
      {
       "title": "Pattern, geometry, and figural art",
-      "startSec": 377
+      "startSec": 379
      },
      {
       "title": "Pattern, geometry, and figural art",
-      "startSec": 430
+      "startSec": 431
      },
      {
       "title": "Ceramics, glass, textiles, and trade",
-      "startSec": 480
+      "startSec": 481
      },
      {
       "title": "Ceramics, glass, textiles, and trade",
-      "startSec": 535
+      "startSec": 536
      },
      {
       "title": "Ceramics, glass, textiles, and trade",
-      "startSec": 593
+      "startSec": 594
      },
      {
       "title": "Terms and evidence",
-      "startSec": 646
+      "startSec": 648
      },
      {
       "title": "Terms and evidence",
-      "startSec": 699
+      "startSec": 701
+     },
+     {
+      "title": "Reading one folio in layers",
+      "startSec": 754
+     },
+     {
+      "title": "Two opposite errors about figures",
+      "startSec": 796
+     },
+     {
+      "title": "What a metallic sheen cannot tell you",
+      "startSec": 843
+     },
+     {
+      "title": "Building your 300-word object study",
+      "startSec": 885
+     },
+     {
+      "title": "Putting a one-style claim on trial",
+      "startSec": 928
      },
      {
       "title": "Synthesis: what the evidence can show",
-      "startSec": 753
+      "startSec": 974
      },
      {
       "title": "Credits and practice",
-      "startSec": 806
+      "startSec": 1027
      }
     ]
    }
@@ -5430,10 +6294,10 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
     ]
    },
    "deep": {
-    "durationSec": 854,
-    "bytes": 18537512,
-    "slides": 17,
-    "words": 1678,
+    "durationSec": 1074,
+    "bytes": 23300326,
+    "slides": 22,
+    "words": 2215,
     "chapters": [
      {
       "title": "Title and outcome",
@@ -5445,7 +6309,7 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
      },
      {
       "title": "Al-Andalus and the western Mediterranean",
-      "startSec": 66
+      "startSec": 67
      },
      {
       "title": "Al-Andalus and the western Mediterranean",
@@ -5496,12 +6360,32 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
       "startSec": 729
      },
      {
-      "title": "Synthesis: what the evidence can show",
+      "title": "One casket, two audiences",
       "startSec": 786
      },
      {
+      "title": "Behind a shared lotus",
+      "startSec": 831
+     },
+     {
+      "title": "Comparing two courts through one object",
+      "startSec": 878
+     },
+     {
+      "title": "Which phase does a feature belong to?",
+      "startSec": 920
+     },
+     {
+      "title": "Hidden hands and lost materials",
+      "startSec": 966
+     },
+     {
+      "title": "Synthesis: what the evidence can show",
+      "startSec": 1006
+     },
+     {
       "title": "Credits and practice",
-      "startSec": 841
+      "startSec": 1061
      }
     ]
    }
@@ -5557,10 +6441,10 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
     ]
    },
    "deep": {
-    "durationSec": 793,
-    "bytes": 17179616,
-    "slides": 17,
-    "words": 1658,
+    "durationSec": 1024,
+    "bytes": 22096431,
+    "slides": 22,
+    "words": 2222,
     "chapters": [
      {
       "title": "Title and outcome",
@@ -5568,67 +6452,87 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
      },
      {
       "title": "Temple form: Nagara and Dravida",
-      "startSec": 10
+      "startSec": 11
      },
      {
       "title": "Temple form: Nagara and Dravida",
-      "startSec": 65
+      "startSec": 66
      },
      {
       "title": "Temple form: Nagara and Dravida",
-      "startSec": 114
+      "startSec": 115
      },
      {
       "title": "Darshan, procession, and use",
-      "startSec": 161
+      "startSec": 162
      },
      {
       "title": "Darshan, procession, and use",
-      "startSec": 218
+      "startSec": 219
      },
      {
       "title": "Darshan, procession, and use",
-      "startSec": 266
+      "startSec": 268
      },
      {
       "title": "Lost-wax bronze casting",
-      "startSec": 321
+      "startSec": 322
      },
      {
       "title": "Lost-wax bronze casting",
-      "startSec": 369
+      "startSec": 370
      },
      {
       "title": "Lost-wax bronze casting",
-      "startSec": 416
+      "startSec": 417
      },
      {
       "title": "Manuscripts: Jain, Buddhist, Hindu",
-      "startSec": 469
+      "startSec": 470
      },
      {
       "title": "Manuscripts: Jain, Buddhist, Hindu",
-      "startSec": 521
+      "startSec": 522
      },
      {
       "title": "Manuscripts: Jain, Buddhist, Hindu",
-      "startSec": 576
+      "startSec": 578
      },
      {
       "title": "Patronage and region",
-      "startSec": 624
+      "startSec": 625
      },
      {
       "title": "Patronage and region",
-      "startSec": 671
+      "startSec": 673
+     },
+     {
+      "title": "Walking the sightline to the sanctum",
+      "startSec": 729
+     },
+     {
+      "title": "What the bare bronze leaves out",
+      "startSec": 773
+     },
+     {
+      "title": "One question for all three works",
+      "startSec": 813
+     },
+     {
+      "title": "From general practice to one image",
+      "startSec": 860
+     },
+     {
+      "title": "Reading a folio at arm's length",
+      "startSec": 909
      },
      {
       "title": "Synthesis: what the evidence can show",
-      "startSec": 728
+      "startSec": 958
      },
      {
       "title": "Credits and practice",
-      "startSec": 780
+      "startSec": 1011
      }
     ]
    }
@@ -5684,10 +6588,10 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
     ]
    },
    "deep": {
-    "durationSec": 831,
-    "bytes": 18091197,
-    "slides": 17,
-    "words": 1656,
+    "durationSec": 1077,
+    "bytes": 23348988,
+    "slides": 22,
+    "words": 2236,
     "chapters": [
      {
       "title": "Title and outcome",
@@ -5695,67 +6599,87 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
      },
      {
       "title": "Arrival and localisation",
-      "startSec": 11
+      "startSec": 12
      },
      {
       "title": "Arrival and localisation",
-      "startSec": 60
+      "startSec": 61
      },
      {
       "title": "Arrival and localisation",
-      "startSec": 113
+      "startSec": 114
      },
      {
       "title": "Khmer Angkor and temple-mountain",
-      "startSec": 168
+      "startSec": 169
      },
      {
       "title": "Khmer Angkor and temple-mountain",
-      "startSec": 221
+      "startSec": 223
      },
      {
       "title": "Khmer Angkor and temple-mountain",
-      "startSec": 276
+      "startSec": 277
      },
      {
       "title": "Champa, Srivijaya, and maritime worlds",
-      "startSec": 331
+      "startSec": 333
      },
      {
       "title": "Champa, Srivijaya, and maritime worlds",
-      "startSec": 390
+      "startSec": 391
      },
      {
       "title": "Champa, Srivijaya, and maritime worlds",
-      "startSec": 449
+      "startSec": 450
      },
      {
       "title": "Bagan and merit-making",
-      "startSec": 501
+      "startSec": 503
      },
      {
       "title": "Bagan and merit-making",
-      "startSec": 551
+      "startSec": 553
      },
      {
       "title": "Bagan and merit-making",
-      "startSec": 605
+      "startSec": 607
      },
      {
       "title": "Majapahit and synthesis",
-      "startSec": 664
+      "startSec": 665
      },
      {
       "title": "Majapahit and synthesis",
-      "startSec": 716
+      "startSec": 717
+     },
+     {
+      "title": "Angkor Wat from the outside in",
+      "startSec": 770
+     },
+     {
+      "title": "A findspot is not a border",
+      "startSec": 819
+     },
+     {
+      "title": "Building a Bagan answer",
+      "startSec": 867
+     },
+     {
+      "title": "How sure can a face be?",
+      "startSec": 917
+     },
+     {
+      "title": "What did not survive",
+      "startSec": 964
      },
      {
       "title": "Synthesis: what the evidence can show",
-      "startSec": 768
+      "startSec": 1014
      },
      {
       "title": "Credits and practice",
-      "startSec": 820
+      "startSec": 1066
      }
     ]
    }
@@ -5811,10 +6735,10 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
     ]
    },
    "deep": {
-    "durationSec": 829,
-    "bytes": 17985768,
-    "slides": 17,
-    "words": 1674,
+    "durationSec": 1052,
+    "bytes": 22803519,
+    "slides": 22,
+    "words": 2228,
     "chapters": [
      {
       "title": "Title and outcome",
@@ -5830,7 +6754,7 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
      },
      {
       "title": "Tang court and cosmopolitan capital",
-      "startSec": 122
+      "startSec": 121
      },
      {
       "title": "Song landscape and literati values",
@@ -5846,7 +6770,7 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
      },
      {
       "title": "Chan, court academy, and other audiences",
-      "startSec": 347
+      "startSec": 346
      },
      {
       "title": "Chan, court academy, and other audiences",
@@ -5854,35 +6778,55 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
      },
      {
       "title": "Chan, court academy, and other audiences",
-      "startSec": 455
+      "startSec": 454
      },
      {
       "title": "Ceramics, kilns, and export",
-      "startSec": 506
+      "startSec": 505
      },
      {
       "title": "Ceramics, kilns, and export",
-      "startSec": 560
+      "startSec": 559
      },
      {
       "title": "Ceramics, kilns, and export",
-      "startSec": 604
+      "startSec": 603
      },
      {
       "title": "Print and Yuan withdrawal",
-      "startSec": 660
+      "startSec": 659
      },
      {
       "title": "Print and Yuan withdrawal",
-      "startSec": 708
+      "startSec": 707
+     },
+     {
+      "title": "Walking the eye up a mountain scroll",
+      "startSec": 759
+     },
+     {
+      "title": "A bright figure made for the dead",
+      "startSec": 801
+     },
+     {
+      "title": "Two kinds of spareness",
+      "startSec": 842
+     },
+     {
+      "title": "What a shipwreck cargo can settle",
+      "startSec": 888
+     },
+     {
+      "title": "Planning the three-object comparison",
+      "startSec": 936
      },
      {
       "title": "Synthesis: what the evidence can show",
-      "startSec": 760
+      "startSec": 983
      },
      {
       "title": "Credits and practice",
-      "startSec": 817
+      "startSec": 1040
      }
     ]
    }
@@ -5938,10 +6882,10 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
     ]
    },
    "deep": {
-    "durationSec": 827,
-    "bytes": 17919673,
-    "slides": 17,
-    "words": 1664,
+    "durationSec": 1054,
+    "bytes": 22859030,
+    "slides": 22,
+    "words": 2232,
     "chapters": [
      {
       "title": "Title and outcome",
@@ -5949,67 +6893,87 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
      },
      {
       "title": "Goryeo celadon and sanggam inlay",
-      "startSec": 12
+      "startSec": 14
      },
      {
       "title": "Goryeo celadon and sanggam inlay",
-      "startSec": 70
+      "startSec": 72
      },
      {
       "title": "Goryeo celadon and sanggam inlay",
-      "startSec": 125
+      "startSec": 127
      },
      {
       "title": "Goryeo Buddhist art and court",
-      "startSec": 175
+      "startSec": 177
      },
      {
       "title": "Goryeo Buddhist art and court",
-      "startSec": 231
+      "startSec": 233
      },
      {
       "title": "Goryeo Buddhist art and court",
-      "startSec": 280
+      "startSec": 282
      },
      {
       "title": "Heian court and emaki",
-      "startSec": 336
+      "startSec": 337
      },
      {
       "title": "Heian court and emaki",
-      "startSec": 392
+      "startSec": 394
      },
      {
       "title": "Heian court and emaki",
-      "startSec": 442
+      "startSec": 443
      },
      {
       "title": "Kamakura sculpture and Muromachi ink",
-      "startSec": 498
+      "startSec": 500
      },
      {
       "title": "Kamakura sculpture and Muromachi ink",
-      "startSec": 553
+      "startSec": 555
      },
      {
       "title": "Kamakura sculpture and Muromachi ink",
-      "startSec": 600
+      "startSec": 601
      },
      {
       "title": "Lacquer, exchange, and comparison",
-      "startSec": 648
+      "startSec": 650
      },
      {
       "title": "Lacquer, exchange, and comparison",
-      "startSec": 703
+      "startSec": 704
+     },
+     {
+      "title": "Reading a crane from clay to glaze",
+      "startSec": 763
+     },
+     {
+      "title": "Why the roofs are gone",
+      "startSec": 806
+     },
+     {
+      "title": "Carving presence, adapting ink",
+      "startSec": 848
+     },
+     {
+      "title": "How did this icon cross the sea?",
+      "startSec": 895
+     },
+     {
+      "title": "Let the verbs sort your essay",
+      "startSec": 942
      },
      {
       "title": "Synthesis: what the evidence can show",
-      "startSec": 762
+      "startSec": 989
      },
      {
       "title": "Credits and practice",
-      "startSec": 813
+      "startSec": 1040
      }
     ]
    }
@@ -6065,10 +7029,10 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
     ]
    },
    "deep": {
-    "durationSec": 843,
-    "bytes": 18248360,
-    "slides": 17,
-    "words": 1654,
+    "durationSec": 1093,
+    "bytes": 23670156,
+    "slides": 22,
+    "words": 2263,
     "chapters": [
      {
       "title": "Title and outcome",
@@ -6076,67 +7040,87 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
      },
      {
       "title": "Sogdian cities and merchants",
-      "startSec": 10
+      "startSec": 12
      },
      {
       "title": "Sogdian cities and merchants",
-      "startSec": 63
+      "startSec": 65
      },
      {
       "title": "Sogdian cities and merchants",
-      "startSec": 116
+      "startSec": 117
      },
      {
       "title": "Uyghur oasis cultures",
-      "startSec": 172
+      "startSec": 173
      },
      {
       "title": "Uyghur oasis cultures",
-      "startSec": 229
+      "startSec": 231
      },
      {
       "title": "Uyghur oasis cultures",
-      "startSec": 284
+      "startSec": 285
      },
      {
       "title": "Tibetan thangka and lineage",
-      "startSec": 337
+      "startSec": 339
      },
      {
       "title": "Tibetan thangka and lineage",
-      "startSec": 394
+      "startSec": 395
      },
      {
       "title": "Tibetan thangka and lineage",
-      "startSec": 453
+      "startSec": 454
      },
      {
       "title": "Mongol khanates and makers",
-      "startSec": 505
+      "startSec": 506
      },
      {
       "title": "Mongol khanates and makers",
-      "startSec": 562
+      "startSec": 563
      },
      {
       "title": "Mongol khanates and makers",
-      "startSec": 618
+      "startSec": 620
      },
      {
       "title": "Mechanisms and evidence",
-      "startSec": 672
+      "startSec": 674
      },
      {
       "title": "Mechanisms and evidence",
-      "startSec": 723
+      "startSec": 724
+     },
+     {
+      "title": "Reading a scroll from centre to back",
+      "startSec": 783
+     },
+     {
+      "title": "When two patterns look alike",
+      "startSec": 826
+     },
+     {
+      "title": "Writing the gold brocade trace",
+      "startSec": 874
+     },
+     {
+      "title": "What Jackson can settle",
+      "startSec": 927
+     },
+     {
+      "title": "The wall around the fragment",
+      "startSec": 980
      },
      {
       "title": "Synthesis: what the evidence can show",
-      "startSec": 781
+      "startSec": 1031
      },
      {
       "title": "Credits and practice",
-      "startSec": 831
+      "startSec": 1081
      }
     ]
    }
@@ -6192,10 +7176,10 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
     ]
    },
    "deep": {
-    "durationSec": 827,
-    "bytes": 17832623,
-    "slides": 17,
-    "words": 1630,
+    "durationSec": 1093,
+    "bytes": 23476058,
+    "slides": 22,
+    "words": 2264,
     "chapters": [
      {
       "title": "Title and outcome",
@@ -6203,67 +7187,87 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
      },
      {
       "title": "Ife casting and naturalism",
-      "startSec": 14
+      "startSec": 16
      },
      {
       "title": "Ife casting and naturalism",
-      "startSec": 66
+      "startSec": 68
      },
      {
       "title": "Ife casting and naturalism",
-      "startSec": 119
+      "startSec": 120
      },
      {
       "title": "Benin beginnings",
-      "startSec": 172
+      "startSec": 173
      },
      {
       "title": "Benin beginnings",
-      "startSec": 223
+      "startSec": 224
      },
      {
       "title": "Benin beginnings",
-      "startSec": 278
+      "startSec": 279
      },
      {
       "title": "Great Zimbabwe and stone building",
-      "startSec": 328
+      "startSec": 329
      },
      {
       "title": "Great Zimbabwe and stone building",
-      "startSec": 380
+      "startSec": 381
      },
      {
       "title": "Great Zimbabwe and stone building",
-      "startSec": 438
+      "startSec": 439
      },
      {
       "title": "Swahili coast towns",
-      "startSec": 491
+      "startSec": 492
      },
      {
       "title": "Swahili coast towns",
-      "startSec": 545
+      "startSec": 546
      },
      {
       "title": "Swahili coast towns",
-      "startSec": 594
+      "startSec": 596
      },
      {
       "title": "Ethiopia: Lalibela and manuscripts",
-      "startSec": 644
+      "startSec": 645
      },
      {
       "title": "Ethiopia: Lalibela and manuscripts",
-      "startSec": 701
+      "startSec": 702
+     },
+     {
+      "title": "An Ife head in four passes",
+      "startSec": 758
+     },
+     {
+      "title": "A tradition and a date disagree",
+      "startSec": 812
+     },
+     {
+      "title": "Drafting the Great Zimbabwe answer",
+      "startSec": 863
+     },
+     {
+      "title": "What a porcelain sherd can prove",
+      "startSec": 918
+     },
+     {
+      "title": "Looted works and living churches",
+      "startSec": 972
      },
      {
       "title": "Synthesis: what the evidence can show",
-      "startSec": 757
+      "startSec": 1023
      },
      {
       "title": "Credits and practice",
-      "startSec": 813
+      "startSec": 1080
      }
     ]
    }
@@ -6293,7 +7297,7 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
       "startSec": 70
      },
      {
-      "title": "Chimú Chan Chan and coastal production",
+      "title": "Chim\u00fa Chan Chan and coastal production",
       "startSec": 130
      },
      {
@@ -6301,7 +7305,7 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
       "startSec": 190
      },
      {
-      "title": "Chimú Chan Chan and coastal production",
+      "title": "Chim\u00fa Chan Chan and coastal production",
       "startSec": 250
      },
      {
@@ -6319,10 +7323,10 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
     ]
    },
    "deep": {
-    "durationSec": 840,
-    "bytes": 18185568,
-    "slides": 17,
-    "words": 1647,
+    "durationSec": 1095,
+    "bytes": 23671742,
+    "slides": 22,
+    "words": 2261,
     "chapters": [
      {
       "title": "Title and outcome",
@@ -6338,35 +7342,35 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
      },
      {
       "title": "Mexica Tenochtitlan and state stone",
-      "startSec": 119
+      "startSec": 120
      },
      {
       "title": "Mixtec codices and goldwork",
-      "startSec": 175
+      "startSec": 176
      },
      {
       "title": "Mixtec codices and goldwork",
-      "startSec": 228
+      "startSec": 229
      },
      {
       "title": "Mixtec codices and goldwork",
-      "startSec": 280
+      "startSec": 281
      },
      {
-      "title": "Chimú Chan Chan and coastal production",
-      "startSec": 335
+      "title": "Chim\u00fa Chan Chan and coastal production",
+      "startSec": 336
      },
      {
-      "title": "Chimú Chan Chan and coastal production",
-      "startSec": 398
+      "title": "Chim\u00fa Chan Chan and coastal production",
+      "startSec": 399
      },
      {
-      "title": "Chimú Chan Chan and coastal production",
+      "title": "Chim\u00fa Chan Chan and coastal production",
       "startSec": 454
      },
      {
       "title": "Inca stone, cloth, and roads",
-      "startSec": 505
+      "startSec": 506
      },
      {
       "title": "Inca stone, cloth, and roads",
@@ -6374,23 +7378,43 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
      },
      {
       "title": "Inca stone, cloth, and roads",
-      "startSec": 607
+      "startSec": 608
      },
      {
       "title": "Conquest and survival",
-      "startSec": 667
+      "startSec": 668
      },
      {
       "title": "Conquest and survival",
       "startSec": 721
      },
      {
-      "title": "Synthesis: what the evidence can show",
+      "title": "Reading a mosaic backward",
       "startSec": 775
      },
      {
+      "title": "When a picture is a sentence",
+      "startSec": 825
+     },
+     {
+      "title": "Three media, three different questions",
+      "startSec": 879
+     },
+     {
+      "title": "Building a fair two-object comparison",
+      "startSec": 931
+     },
+     {
+      "title": "How destruction skews the sample",
+      "startSec": 981
+     },
+     {
+      "title": "Synthesis: what the evidence can show",
+      "startSec": 1030
+     },
+     {
       "title": "Credits and practice",
-      "startSec": 828
+      "startSec": 1083
      }
     ]
    }
@@ -6446,10 +7470,10 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
     ]
    },
    "deep": {
-    "durationSec": 850,
-    "bytes": 18508223,
-    "slides": 17,
-    "words": 1663,
+    "durationSec": 1102,
+    "bytes": 23922631,
+    "slides": 22,
+    "words": 2264,
     "chapters": [
      {
       "title": "Title and outcome",
@@ -6469,19 +7493,19 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
      },
      {
       "title": "Moko, tapa, and fibre arts",
-      "startSec": 184
+      "startSec": 185
      },
      {
       "title": "Moko, tapa, and fibre arts",
-      "startSec": 238
+      "startSec": 239
      },
      {
       "title": "Moko, tapa, and fibre arts",
-      "startSec": 293
+      "startSec": 294
      },
      {
       "title": "Rapa Nui moai and ahu",
-      "startSec": 344
+      "startSec": 345
      },
      {
       "title": "Rapa Nui moai and ahu",
@@ -6489,7 +7513,7 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
      },
      {
       "title": "Rapa Nui moai and ahu",
-      "startSec": 459
+      "startSec": 460
      },
      {
       "title": "Melanesian exchange",
@@ -6512,12 +7536,32 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
       "startSec": 730
      },
      {
-      "title": "Synthesis: what the evidence can show",
+      "title": "What the spiral can't tell you",
       "startSec": 785
      },
      {
+      "title": "One figure, many moments",
+      "startSec": 835
+     },
+     {
+      "title": "Valuables that were meant to move",
+      "startSec": 884
+     },
+     {
+      "title": "Writing about a piece of tapa",
+      "startSec": 936
+     },
+     {
+      "title": "A licence is not consent",
+      "startSec": 989
+     },
+     {
+      "title": "Synthesis: what the evidence can show",
+      "startSec": 1038
+     },
+     {
       "title": "Credits and practice",
-      "startSec": 837
+      "startSec": 1090
      }
     ]
    }
@@ -6573,10 +7617,10 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
     ]
    },
    "deep": {
-    "durationSec": 853,
-    "bytes": 18415409,
-    "slides": 17,
-    "words": 1658,
+    "durationSec": 1098,
+    "bytes": 23655162,
+    "slides": 22,
+    "words": 2228,
     "chapters": [
      {
       "title": "Title and outcome",
@@ -6584,67 +7628,87 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
      },
      {
       "title": "Insular manuscripts and metalwork",
-      "startSec": 11
+      "startSec": 12
      },
      {
       "title": "Insular manuscripts and metalwork",
-      "startSec": 63
+      "startSec": 64
      },
      {
       "title": "Insular manuscripts and metalwork",
-      "startSec": 119
+      "startSec": 120
      },
      {
       "title": "Carolingian and Ottonian courts",
-      "startSec": 179
+      "startSec": 180
      },
      {
       "title": "Carolingian and Ottonian courts",
-      "startSec": 231
+      "startSec": 232
      },
      {
       "title": "Carolingian and Ottonian courts",
-      "startSec": 287
+      "startSec": 288
      },
      {
       "title": "Viking art and diaspora",
-      "startSec": 345
+      "startSec": 346
      },
      {
       "title": "Viking art and diaspora",
-      "startSec": 404
+      "startSec": 405
      },
      {
       "title": "Viking art and diaspora",
-      "startSec": 458
+      "startSec": 459
      },
      {
       "title": "Romanesque churches and pilgrimage",
-      "startSec": 515
+      "startSec": 516
      },
      {
       "title": "Romanesque churches and pilgrimage",
-      "startSec": 571
+      "startSec": 572
      },
      {
       "title": "Romanesque churches and pilgrimage",
-      "startSec": 627
+      "startSec": 628
      },
      {
       "title": "Reliquaries and portable holiness",
-      "startSec": 677
+      "startSec": 678
      },
      {
       "title": "Reliquaries and portable holiness",
-      "startSec": 728
+      "startSec": 729
+     },
+     {
+      "title": "Following one strand across a carpet page",
+      "startSec": 789
+     },
+     {
+      "title": "Insular or Viking? When ornament overlaps",
+      "startSec": 839
+     },
+     {
+      "title": "Putting the court-and-monastery argument on trial",
+      "startSec": 895
+     },
+     {
+      "title": "Writing the comparison around three verbs",
+      "startSec": 948
+     },
+     {
+      "title": "Walking from portal to ambulatory",
+      "startSec": 998
      },
      {
       "title": "Synthesis: what the evidence can show",
-      "startSec": 788
+      "startSec": 1033
      },
      {
       "title": "Credits and practice",
-      "startSec": 842
+      "startSec": 1087
      }
     ]
    }
@@ -6700,10 +7764,10 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
     ]
    },
    "deep": {
-    "durationSec": 809,
-    "bytes": 17541268,
-    "slides": 17,
-    "words": 1651,
+    "durationSec": 1045,
+    "bytes": 22672872,
+    "slides": 22,
+    "words": 2228,
     "chapters": [
      {
       "title": "Title and outcome",
@@ -6711,67 +7775,87 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
      },
      {
       "title": "Structure: arch, vault, buttress",
-      "startSec": 12
+      "startSec": 13
      },
      {
       "title": "Structure: arch, vault, buttress",
-      "startSec": 60
+      "startSec": 62
      },
      {
       "title": "Structure: arch, vault, buttress",
-      "startSec": 116
+      "startSec": 118
      },
      {
       "title": "Stained glass and light",
-      "startSec": 167
+      "startSec": 168
      },
      {
       "title": "Stained glass and light",
-      "startSec": 222
+      "startSec": 223
      },
      {
       "title": "Stained glass and light",
-      "startSec": 271
+      "startSec": 273
      },
      {
       "title": "Sculpture, tomb, and civic identity",
-      "startSec": 327
+      "startSec": 328
      },
      {
       "title": "Sculpture, tomb, and civic identity",
-      "startSec": 378
+      "startSec": 379
      },
      {
       "title": "Sculpture, tomb, and civic identity",
-      "startSec": 428
+      "startSec": 429
      },
      {
       "title": "Panel, altarpiece, and Books of Hours",
-      "startSec": 478
+      "startSec": 479
      },
      {
       "title": "Panel, altarpiece, and Books of Hours",
-      "startSec": 525
+      "startSec": 526
      },
      {
       "title": "Panel, altarpiece, and Books of Hours",
-      "startSec": 576
+      "startSec": 577
      },
      {
       "title": "Regional Gothic and limits",
-      "startSec": 633
+      "startSec": 634
      },
      {
       "title": "Regional Gothic and limits",
-      "startSec": 687
+      "startSec": 688
+     },
+     {
+      "title": "Following the thrust, arrow by arrow",
+      "startSec": 744
+     },
+     {
+      "title": "Why the pointed-arch shortcut fails",
+      "startSec": 793
+     },
+     {
+      "title": "Two date ranges, one cathedral question",
+      "startSec": 845
+     },
+     {
+      "title": "Pairing a window with a prayer book",
+      "startSec": 893
+     },
+     {
+      "title": "The crowded nave and the reader at home",
+      "startSec": 939
      },
      {
       "title": "Synthesis: what the evidence can show",
-      "startSec": 743
+      "startSec": 979
      },
      {
       "title": "Credits and practice",
-      "startSec": 796
+      "startSec": 1032
      }
     ]
    }
@@ -6827,10 +7911,10 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
     ]
    },
    "deep": {
-    "durationSec": 819,
-    "bytes": 17640467,
-    "slides": 17,
-    "words": 1639,
+    "durationSec": 1066,
+    "bytes": 22901360,
+    "slides": 22,
+    "words": 2222,
     "chapters": [
      {
       "title": "Title and outcome",
@@ -6838,7 +7922,7 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
      },
      {
       "title": "Norman Sicily and court mixture",
-      "startSec": 13
+      "startSec": 14
      },
      {
       "title": "Norman Sicily and court mixture",
@@ -6850,11 +7934,11 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
      },
      {
       "title": "Iberia: conversion and coexistence",
-      "startSec": 170
+      "startSec": 171
      },
      {
       "title": "Iberia: conversion and coexistence",
-      "startSec": 225
+      "startSec": 226
      },
      {
       "title": "Iberia: conversion and coexistence",
@@ -6874,7 +7958,7 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
      },
      {
       "title": "Crusader states and Levantine workshops",
-      "startSec": 483
+      "startSec": 484
      },
      {
       "title": "Crusader states and Levantine workshops",
@@ -6886,19 +7970,39 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
      },
      {
       "title": "Portability and method",
-      "startSec": 642
+      "startSec": 643
      },
      {
       "title": "Portability and method",
-      "startSec": 694
+      "startSec": 695
+     },
+     {
+      "title": "Three crafts under one roof",
+      "startSec": 753
+     },
+     {
+      "title": "Hired, converted, or left behind",
+      "startSec": 800
+     },
+     {
+      "title": "Working the horses of St Mark's",
+      "startSec": 846
+     },
+     {
+      "title": "Opportunity is not borrowing",
+      "startSec": 898
+     },
+     {
+      "title": "Contact without harmony",
+      "startSec": 946
      },
      {
       "title": "Synthesis: what the evidence can show",
-      "startSec": 752
+      "startSec": 999
      },
      {
       "title": "Credits and practice",
-      "startSec": 806
+      "startSec": 1052
      }
     ]
    }
@@ -6954,10 +8058,10 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
     ]
    },
    "deep": {
-    "durationSec": 876,
-    "bytes": 18913186,
-    "slides": 17,
-    "words": 1669,
+    "durationSec": 1106,
+    "bytes": 23809358,
+    "slides": 22,
+    "words": 2226,
     "chapters": [
      {
       "title": "Title and outcome",
@@ -6981,7 +8085,7 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
      },
      {
       "title": "Evidence at each step",
-      "startSec": 239
+      "startSec": 238
      },
      {
       "title": "Evidence at each step",
@@ -7001,7 +8105,7 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
      },
      {
       "title": "Comparison and transformation",
-      "startSec": 515
+      "startSec": 514
      },
      {
       "title": "Comparison and transformation",
@@ -7020,12 +8124,32 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
       "startSec": 741
      },
      {
+      "title": "One dish, several moments",
+      "startSec": 807
+     },
+     {
+      "title": "Look-alikes versus later mounts",
+      "startSec": 846
+     },
+     {
+      "title": "Drafting the ivory's four hundred words",
+      "startSec": 894
+     },
+     {
+      "title": "Splitting a claim to test it",
+      "startSec": 943
+     },
+     {
+      "title": "From what happened to what now",
+      "startSec": 989
+     },
+     {
       "title": "Synthesis: what the evidence can show",
-      "startSec": 808
+      "startSec": 1037
      },
      {
       "title": "Credits and practice",
-      "startSec": 863
+      "startSec": 1093
      }
     ]
    }
@@ -7081,10 +8205,10 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
     ]
    },
    "deep": {
-    "durationSec": 735,
-    "bytes": 15833929,
-    "slides": 17,
-    "words": 1689,
+    "durationSec": 951,
+    "bytes": 20508371,
+    "slides": 22,
+    "words": 2237,
     "chapters": [
      {
       "title": "Title and outcome",
@@ -7092,47 +8216,47 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
      },
      {
       "title": "Studio setup, safety & learning to see",
-      "startSec": 11
+      "startSec": 12
      },
      {
       "title": "A safe home workspace",
-      "startSec": 83
+      "startSec": 84
      },
      {
       "title": "A safe home workspace",
-      "startSec": 127
+      "startSec": 128
      },
      {
       "title": "A safe home workspace",
-      "startSec": 183
+      "startSec": 184
      },
      {
       "title": "A safe home workspace",
-      "startSec": 259
+      "startSec": 260
      },
      {
       "title": "A safe home workspace",
-      "startSec": 302
+      "startSec": 303
      },
      {
       "title": "Reading labels and safety data",
-      "startSec": 362
+      "startSec": 363
      },
      {
       "title": "Reading labels and safety data",
-      "startSec": 402
+      "startSec": 403
      },
      {
       "title": "Observation versus symbol",
-      "startSec": 466
+      "startSec": 467
      },
      {
       "title": "Observation versus symbol",
-      "startSec": 520
+      "startSec": 521
      },
      {
       "title": "Observation versus symbol",
-      "startSec": 562
+      "startSec": 563
      },
      {
       "title": "Looking exercises that retrain the eye",
@@ -7140,19 +8264,39 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
      },
      {
       "title": "Looking exercises that retrain the eye",
-      "startSec": 635
+      "startSec": 636
      },
      {
       "title": "Looking exercises that retrain the eye",
-      "startSec": 659
+      "startSec": 660
+     },
+     {
+      "title": "One edge, one gap",
+      "startSec": 696
+     },
+     {
+      "title": "What the conformance line leaves open",
+      "startSec": 738
+     },
+     {
+      "title": "Making the three drawings count",
+      "startSec": 780
+     },
+     {
+      "title": "How far each source reaches",
+      "startSec": 822
+     },
+     {
+      "title": "When the symbol keeps winning",
+      "startSec": 871
      },
      {
       "title": "Practice and judgement",
-      "startSec": 695
+      "startSec": 911
      },
      {
       "title": "Credits and practice",
-      "startSec": 721
+      "startSec": 937
      }
     ]
    }
@@ -7208,10 +8352,10 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
     ]
    },
    "deep": {
-    "durationSec": 664,
-    "bytes": 14261004,
-    "slides": 17,
-    "words": 1559,
+    "durationSec": 913,
+    "bytes": 19565513,
+    "slides": 22,
+    "words": 2211,
     "chapters": [
      {
       "title": "Title and outcome",
@@ -7219,67 +8363,87 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
      },
      {
       "title": "Line",
-      "startSec": 9
+      "startSec": 10
      },
      {
       "title": "Contour: following an edge",
-      "startSec": 81
+      "startSec": 83
      },
      {
       "title": "Contour: following an edge",
-      "startSec": 125
+      "startSec": 127
      },
      {
       "title": "Contour: following an edge",
-      "startSec": 175
+      "startSec": 176
      },
      {
       "title": "Gesture: movement before detail",
-      "startSec": 235
+      "startSec": 236
      },
      {
       "title": "Gesture: movement before detail",
-      "startSec": 273
+      "startSec": 275
      },
      {
       "title": "Gesture: movement before detail",
-      "startSec": 333
+      "startSec": 334
      },
      {
       "title": "Mark: pressure, speed, angle",
-      "startSec": 368
+      "startSec": 370
      },
      {
       "title": "Mark: pressure, speed, angle",
-      "startSec": 426
+      "startSec": 427
      },
      {
       "title": "Mark: pressure, speed, angle",
-      "startSec": 475
+      "startSec": 476
      },
      {
       "title": "Choosing line for the subject",
-      "startSec": 499
+      "startSec": 500
      },
      {
       "title": "Choosing line for the subject",
-      "startSec": 522
+      "startSec": 523
      },
      {
       "title": "Choosing line for the subject",
-      "startSec": 568
+      "startSec": 570
      },
      {
       "title": "Choosing line for the subject",
-      "startSec": 594
+      "startSec": 596
+     },
+     {
+      "title": "Reading one hand three ways",
+      "startSec": 614
+     },
+     {
+      "title": "Searching or just scratching?",
+      "startSec": 667
+     },
+     {
+      "title": "Order of work against the clock",
+      "startSec": 720
+     },
+     {
+      "title": "What the reading can settle",
+      "startSec": 768
+     },
+     {
+      "title": "Annotations someone could verify",
+      "startSec": 814
      },
      {
       "title": "Practice and judgement",
-      "startSec": 612
+      "startSec": 862
      },
      {
       "title": "Credits and practice",
-      "startSec": 652
+      "startSec": 902
      }
     ]
    }
@@ -7335,10 +8499,10 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
     ]
    },
    "deep": {
-    "durationSec": 713,
-    "bytes": 15328579,
-    "slides": 17,
-    "words": 1677,
+    "durationSec": 926,
+    "bytes": 19915921,
+    "slides": 22,
+    "words": 2210,
     "chapters": [
      {
       "title": "Title and outcome",
@@ -7346,67 +8510,87 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
      },
      {
       "title": "Proportion & measurement",
-      "startSec": 8
+      "startSec": 10
      },
      {
       "title": "Sight-measuring with a pencil",
-      "startSec": 82
+      "startSec": 84
      },
      {
       "title": "Sight-measuring with a pencil",
-      "startSec": 130
+      "startSec": 132
      },
      {
       "title": "Sight-measuring with a pencil",
-      "startSec": 178
+      "startSec": 180
      },
      {
       "title": "Ratios and a unit system",
-      "startSec": 230
+      "startSec": 232
      },
      {
       "title": "Ratios and a unit system",
-      "startSec": 265
+      "startSec": 266
      },
      {
       "title": "Ratios and a unit system",
-      "startSec": 318
+      "startSec": 320
      },
      {
       "title": "Angles and alignments",
-      "startSec": 354
+      "startSec": 356
      },
      {
       "title": "Angles and alignments",
-      "startSec": 425
+      "startSec": 426
      },
      {
       "title": "Angles and alignments",
-      "startSec": 468
+      "startSec": 470
      },
      {
       "title": "Checking against a tolerance",
-      "startSec": 500
+      "startSec": 502
      },
      {
       "title": "Checking against a tolerance",
-      "startSec": 524
+      "startSec": 526
      },
      {
       "title": "Checking against a tolerance",
-      "startSec": 569
+      "startSec": 571
      },
      {
       "title": "Checking against a tolerance",
-      "startSec": 593
+      "startSec": 595
+     },
+     {
+      "title": "Stepping a width down the mug",
+      "startSec": 606
+     },
+     {
+      "title": "Slipped hand or shifted eye?",
+      "startSec": 650
+     },
+     {
+      "title": "Building the chair and its table",
+      "startSec": 692
+     },
+     {
+      "title": "Matching each claim to evidence",
+      "startSec": 740
+     },
+     {
+      "title": "A second opinion from empty space",
+      "startSec": 787
      },
      {
       "title": "Practice and judgement",
-      "startSec": 604
+      "startSec": 817
      },
      {
       "title": "Credits and practice",
-      "startSec": 700
+      "startSec": 913
      }
     ]
    }
@@ -7462,10 +8646,10 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
     ]
    },
    "deep": {
-    "durationSec": 724,
-    "bytes": 15438968,
-    "slides": 17,
-    "words": 1696,
+    "durationSec": 930,
+    "bytes": 19920893,
+    "slides": 22,
+    "words": 2227,
     "chapters": [
      {
       "title": "Title and outcome",
@@ -7473,67 +8657,87 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
      },
      {
       "title": "Value, light & form",
-      "startSec": 9
+      "startSec": 10
      },
      {
       "title": "Value apart from color",
-      "startSec": 91
+      "startSec": 92
      },
      {
       "title": "Value apart from color",
-      "startSec": 125
+      "startSec": 126
      },
      {
       "title": "Value apart from color",
-      "startSec": 171
+      "startSec": 172
      },
      {
       "title": "The nine-step scale",
-      "startSec": 235
+      "startSec": 237
      },
      {
       "title": "The nine-step scale",
-      "startSec": 272
+      "startSec": 273
      },
      {
       "title": "The nine-step scale",
-      "startSec": 317
+      "startSec": 318
      },
      {
       "title": "How sphere, cube, and cylinder turn",
-      "startSec": 351
+      "startSec": 352
      },
      {
       "title": "How sphere, cube, and cylinder turn",
-      "startSec": 412
+      "startSec": 413
      },
      {
       "title": "How sphere, cube, and cylinder turn",
-      "startSec": 459
+      "startSec": 460
      },
      {
       "title": "Light, shadow, and reflected light",
-      "startSec": 495
+      "startSec": 496
      },
      {
       "title": "Light, shadow, and reflected light",
-      "startSec": 515
+      "startSec": 516
      },
      {
       "title": "Light, shadow, and reflected light",
-      "startSec": 561
+      "startSec": 562
      },
      {
       "title": "Light, shadow, and reflected light",
-      "startSec": 586
+      "startSec": 587
+     },
+     {
+      "title": "Tracing a path across three forms",
+      "startSec": 600
+     },
+     {
+      "title": "When the bounce light gets too bright",
+      "startSec": 643
+     },
+     {
+      "title": "Building the strip from its ends",
+      "startSec": 682
+     },
+     {
+      "title": "What the cast shadows reveal",
+      "startSec": 725
+     },
+     {
+      "title": "Checking the reflected-light rule",
+      "startSec": 768
      },
      {
       "title": "Practice and judgement",
-      "startSec": 599
+      "startSec": 805
      },
      {
       "title": "Credits and practice",
-      "startSec": 711
+      "startSec": 917
      }
     ]
    }
@@ -7589,10 +8793,10 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
     ]
    },
    "deep": {
-    "durationSec": 730,
-    "bytes": 15560821,
-    "slides": 17,
-    "words": 1681,
+    "durationSec": 942,
+    "bytes": 20127433,
+    "slides": 22,
+    "words": 2214,
     "chapters": [
      {
       "title": "Title and outcome",
@@ -7600,67 +8804,87 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
      },
      {
       "title": "Perspective & space I",
-      "startSec": 7
+      "startSec": 9
      },
      {
       "title": "Eye level and the horizon",
-      "startSec": 87
+      "startSec": 88
      },
      {
       "title": "Eye level and the horizon",
-      "startSec": 126
+      "startSec": 127
      },
      {
       "title": "Eye level and the horizon",
-      "startSec": 174
+      "startSec": 175
      },
      {
       "title": "One-point construction",
-      "startSec": 230
+      "startSec": 231
      },
      {
       "title": "One-point construction",
-      "startSec": 267
+      "startSec": 268
      },
      {
       "title": "One-point construction",
-      "startSec": 321
+      "startSec": 322
      },
      {
       "title": "Two-point construction",
-      "startSec": 355
+      "startSec": 356
      },
      {
       "title": "Two-point construction",
-      "startSec": 415
+      "startSec": 416
      },
      {
       "title": "Two-point construction",
-      "startSec": 462
+      "startSec": 463
      },
      {
       "title": "Placing objects in constructed space",
-      "startSec": 494
+      "startSec": 495
      },
      {
       "title": "Placing objects in constructed space",
-      "startSec": 516
+      "startSec": 517
      },
      {
       "title": "Placing objects in constructed space",
-      "startSec": 563
+      "startSec": 564
      },
      {
       "title": "Placing objects in constructed space",
-      "startSec": 586
+      "startSec": 587
+     },
+     {
+      "title": "Which point owns each line?",
+      "startSec": 608
+     },
+     {
+      "title": "Turning the box changes the method",
+      "startSec": 648
+     },
+     {
+      "title": "From plan to heights and floor",
+      "startSec": 690
+     },
+     {
+      "title": "Reading a missed line",
+      "startSec": 732
+     },
+     {
+      "title": "What the construction can claim",
+      "startSec": 780
      },
      {
       "title": "Practice and judgement",
-      "startSec": 607
+      "startSec": 820
      },
      {
       "title": "Credits and practice",
-      "startSec": 718
+      "startSec": 931
      }
     ]
    }
@@ -7716,10 +8940,10 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
     ]
    },
    "deep": {
-    "durationSec": 736,
-    "bytes": 15516765,
-    "slides": 17,
-    "words": 1680,
+    "durationSec": 944,
+    "bytes": 19947492,
+    "slides": 22,
+    "words": 2219,
     "chapters": [
      {
       "title": "Title and outcome",
@@ -7727,67 +8951,87 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
      },
      {
       "title": "Perspective & space II",
-      "startSec": 9
+      "startSec": 10
      },
      {
       "title": "Ellipses and cylinders in space",
-      "startSec": 88
+      "startSec": 89
      },
      {
       "title": "Ellipses and cylinders in space",
-      "startSec": 139
+      "startSec": 140
      },
      {
       "title": "Ellipses and cylinders in space",
-      "startSec": 189
+      "startSec": 190
      },
      {
       "title": "Inclined planes",
-      "startSec": 240
+      "startSec": 241
      },
      {
       "title": "Inclined planes",
-      "startSec": 276
+      "startSec": 277
      },
      {
       "title": "Inclined planes",
-      "startSec": 347
+      "startSec": 349
      },
      {
       "title": "Atmospheric depth",
-      "startSec": 384
+      "startSec": 385
      },
      {
       "title": "Atmospheric depth",
-      "startSec": 439
+      "startSec": 440
      },
      {
       "title": "Atmospheric depth",
-      "startSec": 487
+      "startSec": 488
      },
      {
       "title": "Combining constructions outdoors",
-      "startSec": 518
+      "startSec": 519
      },
      {
       "title": "Combining constructions outdoors",
-      "startSec": 538
+      "startSec": 539
      },
      {
       "title": "Combining constructions outdoors",
-      "startSec": 572
+      "startSec": 573
      },
      {
       "title": "Combining constructions outdoors",
-      "startSec": 596
+      "startSec": 597
+     },
+     {
+      "title": "Reading a cup from eye level outward",
+      "startSec": 619
+     },
+     {
+      "title": "Lookalike faults, different cures",
+      "startSec": 661
+     },
+     {
+      "title": "Proving each still-life stage",
+      "startSec": 709
+     },
+     {
+      "title": "The hand-over-the-foreground test",
+      "startSec": 750
+     },
+     {
+      "title": "Where to take a doubt",
+      "startSec": 791
      },
      {
       "title": "Practice and judgement",
-      "startSec": 618
+      "startSec": 825
      },
      {
       "title": "Credits and practice",
-      "startSec": 724
+      "startSec": 931
      }
     ]
    }
@@ -7843,10 +9087,10 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
     ]
    },
    "deep": {
-    "durationSec": 702,
-    "bytes": 14969565,
-    "slides": 17,
-    "words": 1615,
+    "durationSec": 956,
+    "bytes": 20361651,
+    "slides": 22,
+    "words": 2225,
     "chapters": [
      {
       "title": "Title and outcome",
@@ -7854,15 +9098,15 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
      },
      {
       "title": "Composition & design in drawing",
-      "startSec": 10
+      "startSec": 11
      },
      {
       "title": "Thumbnails and cropping",
-      "startSec": 93
+      "startSec": 94
      },
      {
       "title": "Thumbnails and cropping",
-      "startSec": 132
+      "startSec": 133
      },
      {
       "title": "Thumbnails and cropping",
@@ -7870,7 +9114,7 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
      },
      {
       "title": "Balance and visual weight",
-      "startSec": 230
+      "startSec": 231
      },
      {
       "title": "Balance and visual weight",
@@ -7878,11 +9122,11 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
      },
      {
       "title": "Balance and visual weight",
-      "startSec": 319
+      "startSec": 320
      },
      {
       "title": "Focal order",
-      "startSec": 352
+      "startSec": 353
      },
      {
       "title": "Focal order",
@@ -7890,11 +9134,11 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
      },
      {
       "title": "Focal order",
-      "startSec": 461
+      "startSec": 462
      },
      {
       "title": "Edges and value grouping",
-      "startSec": 491
+      "startSec": 492
      },
      {
       "title": "Edges and value grouping",
@@ -7902,19 +9146,39 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
      },
      {
       "title": "Edges and value grouping",
-      "startSec": 557
+      "startSec": 558
      },
      {
       "title": "Edges and value grouping",
-      "startSec": 581
+      "startSec": 582
+     },
+     {
+      "title": "Three questions for six crops",
+      "startSec": 592
+     },
+     {
+      "title": "When off-center still fails",
+      "startSec": 643
+     },
+     {
+      "title": "Score first, then enlarge",
+      "startSec": 697
+     },
+     {
+      "title": "An audit that ignores the subject",
+      "startSec": 747
+     },
+     {
+      "title": "What Alberti can and cannot settle",
+      "startSec": 797
      },
      {
       "title": "Practice and judgement",
-      "startSec": 591
+      "startSec": 845
      },
      {
       "title": "Credits and practice",
-      "startSec": 690
+      "startSec": 944
      }
     ]
    }
@@ -7970,10 +9234,10 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
     ]
    },
    "deep": {
-    "durationSec": 734,
-    "bytes": 15785175,
-    "slides": 17,
-    "words": 1667,
+    "durationSec": 950,
+    "bytes": 20427196,
+    "slides": 22,
+    "words": 2203,
     "chapters": [
      {
       "title": "Title and outcome",
@@ -7981,7 +9245,7 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
      },
      {
       "title": "Still life",
-      "startSec": 8
+      "startSec": 9
      },
      {
       "title": "Arranging the setup",
@@ -7989,59 +9253,79 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
      },
      {
       "title": "Arranging the setup",
-      "startSec": 136
+      "startSec": 137
      },
      {
       "title": "Arranging the setup",
-      "startSec": 183
+      "startSec": 184
      },
      {
       "title": "Scaffold and block-in",
-      "startSec": 245
+      "startSec": 246
      },
      {
       "title": "Scaffold and block-in",
-      "startSec": 280
+      "startSec": 281
      },
      {
       "title": "Scaffold and block-in",
-      "startSec": 336
+      "startSec": 337
      },
      {
       "title": "Surfaces and edges",
-      "startSec": 372
+      "startSec": 373
      },
      {
       "title": "Surfaces and edges",
-      "startSec": 433
+      "startSec": 434
      },
      {
       "title": "Surfaces and edges",
-      "startSec": 481
+      "startSec": 482
      },
      {
       "title": "Sustaining work across sessions",
-      "startSec": 502
+      "startSec": 503
      },
      {
       "title": "Sustaining work across sessions",
-      "startSec": 525
+      "startSec": 526
      },
      {
       "title": "Sustaining work across sessions",
-      "startSec": 570
+      "startSec": 571
      },
      {
       "title": "Sustaining work across sessions",
-      "startSec": 593
+      "startSec": 594
+     },
+     {
+      "title": "Reading the exemplar in order",
+      "startSec": 612
+     },
+     {
+      "title": "The impressive drawing that misleads",
+      "startSec": 656
+     },
+     {
+      "title": "Building proof as you go",
+      "startSec": 703
+     },
+     {
+      "title": "What each reference can settle",
+      "startSec": 751
+     },
+     {
+      "title": "The first minutes back",
+      "startSec": 792
      },
      {
       "title": "Practice and judgement",
-      "startSec": 611
+      "startSec": 827
      },
      {
       "title": "Credits and practice",
-      "startSec": 723
+      "startSec": 939
      }
     ]
    }
@@ -8097,10 +9381,10 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
     ]
    },
    "deep": {
-    "durationSec": 723,
-    "bytes": 15382961,
-    "slides": 17,
-    "words": 1694,
+    "durationSec": 939,
+    "bytes": 20030210,
+    "slides": 22,
+    "words": 2241,
     "chapters": [
      {
       "title": "Title and outcome",
@@ -8108,67 +9392,87 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
      },
      {
       "title": "Portrait & head construction",
-      "startSec": 10
+      "startSec": 11
      },
      {
       "title": "The head as planes",
-      "startSec": 80
+      "startSec": 81
      },
      {
       "title": "The head as planes",
-      "startSec": 123
+      "startSec": 124
      },
      {
       "title": "The head as planes",
-      "startSec": 171
+      "startSec": 172
      },
      {
       "title": "Feature placement by measurement",
-      "startSec": 238
+      "startSec": 240
      },
      {
       "title": "Feature placement by measurement",
-      "startSec": 275
+      "startSec": 277
      },
      {
       "title": "Feature placement by measurement",
-      "startSec": 336
+      "startSec": 337
      },
      {
       "title": "Modeling light on the head",
-      "startSec": 371
+      "startSec": 373
      },
      {
       "title": "Modeling light on the head",
-      "startSec": 431
+      "startSec": 432
      },
      {
       "title": "Modeling light on the head",
-      "startSec": 477
+      "startSec": 478
      },
      {
       "title": "Likeness as measured ratios",
-      "startSec": 510
+      "startSec": 511
      },
      {
       "title": "Likeness as measured ratios",
-      "startSec": 533
+      "startSec": 534
      },
      {
       "title": "Likeness as measured ratios",
-      "startSec": 577
+      "startSec": 578
      },
      {
       "title": "Likeness as measured ratios",
-      "startSec": 600
+      "startSec": 601
+     },
+     {
+      "title": "Questions for a bare scaffold",
+      "startSec": 623
+     },
+     {
+      "title": "When the average takes over",
+      "startSec": 668
+     },
+     {
+      "title": "A table that directs corrections",
+      "startSec": 713
+     },
+     {
+      "title": "Guide on paper, ear in mirror",
+      "startSec": 757
+     },
+     {
+      "title": "One reference, one pose",
+      "startSec": 799
      },
      {
       "title": "Practice and judgement",
-      "startSec": 622
+      "startSec": 838
      },
      {
       "title": "Credits and practice",
-      "startSec": 710
+      "startSec": 926
      }
     ]
    }
@@ -8224,10 +9528,10 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
     ]
    },
    "deep": {
-    "durationSec": 729,
-    "bytes": 15539802,
-    "slides": 17,
-    "words": 1693,
+    "durationSec": 932,
+    "bytes": 19934636,
+    "slides": 22,
+    "words": 2231,
     "chapters": [
      {
       "title": "Title and outcome",
@@ -8235,67 +9539,87 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
      },
      {
       "title": "Figure",
-      "startSec": 13
+      "startSec": 14
      },
      {
       "title": "Landmarks you can see",
-      "startSec": 97
+      "startSec": 98
      },
      {
       "title": "Landmarks you can see",
-      "startSec": 148
+      "startSec": 149
      },
      {
       "title": "Landmarks you can see",
-      "startSec": 195
+      "startSec": 196
      },
      {
       "title": "Ribcage, pelvis, and balance",
-      "startSec": 256
+      "startSec": 257
      },
      {
       "title": "Ribcage, pelvis, and balance",
-      "startSec": 289
+      "startSec": 290
      },
      {
       "title": "Ribcage, pelvis, and balance",
-      "startSec": 347
+      "startSec": 348
      },
      {
       "title": "Limbs as hinged masses",
-      "startSec": 383
+      "startSec": 384
      },
      {
       "title": "Limbs as hinged masses",
-      "startSec": 426
+      "startSec": 427
      },
      {
       "title": "Limbs as hinged masses",
-      "startSec": 475
+      "startSec": 476
      },
      {
       "title": "Proportion in head-units",
-      "startSec": 505
+      "startSec": 507
      },
      {
       "title": "Proportion in head-units",
-      "startSec": 529
+      "startSec": 530
      },
      {
       "title": "Proportion in head-units",
-      "startSec": 563
+      "startSec": 565
      },
      {
       "title": "Proportion in head-units",
-      "startSec": 590
+      "startSec": 591
+     },
+     {
+      "title": "Reading contrapposto from the neck down",
+      "startSec": 611
+     },
+     {
+      "title": "When the line misses the feet",
+      "startSec": 651
+     },
+     {
+      "title": "Seating the figure, pelvis first",
+      "startSec": 695
+     },
+     {
+      "title": "What an average can settle",
+      "startSec": 731
+     },
+     {
+      "title": "Putting each landmark to work",
+      "startSec": 773
      },
      {
       "title": "Practice and judgement",
-      "startSec": 610
+      "startSec": 813
      },
      {
       "title": "Credits and practice",
-      "startSec": 713
+      "startSec": 916
      }
     ]
    }
@@ -8351,10 +9675,10 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
     ]
    },
    "deep": {
-    "durationSec": 720,
-    "bytes": 15472921,
-    "slides": 17,
-    "words": 1702,
+    "durationSec": 909,
+    "bytes": 19558873,
+    "slides": 22,
+    "words": 2215,
     "chapters": [
      {
       "title": "Title and outcome",
@@ -8362,67 +9686,87 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
      },
      {
       "title": "Figure in motion, drapery & animals",
-      "startSec": 9
+      "startSec": 10
      },
      {
       "title": "Gesture and weight shift",
-      "startSec": 91
+      "startSec": 92
      },
      {
       "title": "Gesture and weight shift",
-      "startSec": 127
+      "startSec": 128
      },
      {
       "title": "Gesture and weight shift",
-      "startSec": 175
+      "startSec": 176
      },
      {
       "title": "Fold types and the body beneath",
-      "startSec": 239
+      "startSec": 240
      },
      {
       "title": "Fold types and the body beneath",
-      "startSec": 272
+      "startSec": 273
      },
      {
       "title": "Fold types and the body beneath",
-      "startSec": 323
+      "startSec": 324
      },
      {
       "title": "Animal construction",
-      "startSec": 359
+      "startSec": 360
      },
      {
       "title": "Animal construction",
-      "startSec": 423
+      "startSec": 425
      },
      {
       "title": "Animal construction",
-      "startSec": 466
+      "startSec": 467
      },
      {
       "title": "Sequences and selection",
-      "startSec": 497
+      "startSec": 498
      },
      {
       "title": "Sequences and selection",
-      "startSec": 518
+      "startSec": 519
      },
      {
       "title": "Sequences and selection",
-      "startSec": 558
+      "startSec": 559
      },
      {
       "title": "Sequences and selection",
-      "startSec": 581
+      "startSec": 583
+     },
+     {
+      "title": "Auditing six frames before choosing",
+      "startSec": 604
+     },
+     {
+      "title": "One sleeve, three causes",
+      "startSec": 638
+     },
+     {
+      "title": "Building the animal, hind leg included",
+      "startSec": 676
+     },
+     {
+      "title": "Testing a fold label",
+      "startSec": 714
+     },
+     {
+      "title": "Neck angle as part of the pose",
+      "startSec": 753
      },
      {
       "title": "Practice and judgement",
-      "startSec": 603
+      "startSec": 792
      },
      {
       "title": "Credits and practice",
-      "startSec": 708
+      "startSec": 896
      }
     ]
    }
@@ -8478,10 +9822,10 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
     ]
    },
    "deep": {
-    "durationSec": 718,
-    "bytes": 15484707,
-    "slides": 17,
-    "words": 1684,
+    "durationSec": 928,
+    "bytes": 20005179,
+    "slides": 22,
+    "words": 2225,
     "chapters": [
      {
       "title": "Title and outcome",
@@ -8493,7 +9837,7 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
      },
      {
       "title": "Choosing and thumbnailing a view",
-      "startSec": 91
+      "startSec": 92
      },
      {
       "title": "Choosing and thumbnailing a view",
@@ -8501,7 +9845,7 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
      },
      {
       "title": "Choosing and thumbnailing a view",
-      "startSec": 181
+      "startSec": 182
      },
      {
       "title": "Value plan under changing light",
@@ -8513,15 +9857,15 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
      },
      {
       "title": "Value plan under changing light",
-      "startSec": 334
+      "startSec": 335
      },
      {
       "title": "Space cues in the field",
-      "startSec": 369
+      "startSec": 370
      },
      {
       "title": "Space cues in the field",
-      "startSec": 425
+      "startSec": 426
      },
      {
       "title": "Space cues in the field",
@@ -8529,27 +9873,47 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
      },
      {
       "title": "Working in passes on site",
-      "startSec": 501
+      "startSec": 502
      },
      {
       "title": "Working in passes on site",
-      "startSec": 524
+      "startSec": 525
      },
      {
       "title": "Working in passes on site",
-      "startSec": 565
+      "startSec": 566
      },
      {
       "title": "Working in passes on site",
       "startSec": 588
      },
      {
-      "title": "Practice and judgement",
+      "title": "One view, three states",
       "startSec": 611
      },
      {
+      "title": "When the clouds move",
+      "startSec": 655
+     },
+     {
+      "title": "Leaving a trail as you draw",
+      "startSec": 695
+     },
+     {
+      "title": "The room as a landscape",
+      "startSec": 736
+     },
+     {
+      "title": "What each reference can settle",
+      "startSec": 779
+     },
+     {
+      "title": "Practice and judgement",
+      "startSec": 821
+     },
+     {
       "title": "Credits and practice",
-      "startSec": 705
+      "startSec": 915
      }
     ]
    }
@@ -8605,10 +9969,10 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
     ]
    },
    "deep": {
-    "durationSec": 756,
-    "bytes": 16129416,
-    "slides": 17,
-    "words": 1708,
+    "durationSec": 954,
+    "bytes": 20402505,
+    "slides": 22,
+    "words": 2213,
     "chapters": [
      {
       "title": "Title and outcome",
@@ -8616,67 +9980,87 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
      },
      {
       "title": "Color",
-      "startSec": 10
+      "startSec": 12
      },
      {
       "title": "Pigment mixing from a limited palette",
-      "startSec": 95
+      "startSec": 96
      },
      {
       "title": "Pigment mixing from a limited palette",
-      "startSec": 142
+      "startSec": 143
      },
      {
       "title": "Pigment mixing from a limited palette",
-      "startSec": 192
+      "startSec": 193
      },
      {
       "title": "Value inside color",
-      "startSec": 250
+      "startSec": 251
      },
      {
       "title": "Value inside color",
-      "startSec": 287
+      "startSec": 288
      },
      {
       "title": "Value inside color",
-      "startSec": 350
+      "startSec": 352
      },
      {
       "title": "Simultaneous contrast",
-      "startSec": 388
+      "startSec": 390
      },
      {
       "title": "Simultaneous contrast",
-      "startSec": 446
+      "startSec": 447
      },
      {
       "title": "Simultaneous contrast",
-      "startSec": 495
+      "startSec": 496
      },
      {
       "title": "Palette safety and substitutes",
-      "startSec": 530
+      "startSec": 531
      },
      {
       "title": "Palette safety and substitutes",
-      "startSec": 553
+      "startSec": 554
      },
      {
       "title": "Palette safety and substitutes",
-      "startSec": 596
+      "startSec": 597
      },
      {
       "title": "Palette safety and substitutes",
-      "startSec": 620
+      "startSec": 621
+     },
+     {
+      "title": "Reading the three surrounds",
+      "startSec": 643
+     },
+     {
+      "title": "Diagnosing a mix that missed",
+      "startSec": 683
+     },
+     {
+      "title": "Running an honest match test",
+      "startSec": 723
+     },
+     {
+      "title": "Two cards, opposite problems",
+      "startSec": 763
+     },
+     {
+      "title": "What a hue label leaves open",
+      "startSec": 800
      },
      {
       "title": "Practice and judgement",
-      "startSec": 642
+      "startSec": 839
      },
      {
       "title": "Credits and practice",
-      "startSec": 744
+      "startSec": 941
      }
     ]
    }
@@ -8732,10 +10116,10 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
     ]
    },
    "deep": {
-    "durationSec": 726,
-    "bytes": 15619590,
-    "slides": 17,
-    "words": 1641,
+    "durationSec": 948,
+    "bytes": 20456219,
+    "slides": 22,
+    "words": 2214,
     "chapters": [
      {
       "title": "Title and outcome",
@@ -8743,67 +10127,87 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
      },
      {
       "title": "Watercolor & gouache",
-      "startSec": 7
+      "startSec": 9
      },
      {
       "title": "Transparency and reserved lights",
-      "startSec": 92
+      "startSec": 94
      },
      {
       "title": "Transparency and reserved lights",
-      "startSec": 141
+      "startSec": 142
      },
      {
       "title": "Transparency and reserved lights",
-      "startSec": 186
+      "startSec": 187
      },
      {
       "title": "Wash control",
-      "startSec": 247
+      "startSec": 248
      },
      {
       "title": "Wash control",
-      "startSec": 281
+      "startSec": 282
      },
      {
       "title": "Wash control",
-      "startSec": 336
+      "startSec": 337
      },
      {
       "title": "Wet-in-wet and texture",
-      "startSec": 370
+      "startSec": 372
      },
      {
       "title": "Wet-in-wet and texture",
-      "startSec": 424
+      "startSec": 425
      },
      {
       "title": "Wet-in-wet and texture",
-      "startSec": 468
+      "startSec": 469
      },
      {
       "title": "Gouache and opaque correction",
-      "startSec": 499
+      "startSec": 501
      },
      {
       "title": "Gouache and opaque correction",
-      "startSec": 524
+      "startSec": 525
      },
      {
       "title": "Gouache and opaque correction",
-      "startSec": 566
+      "startSec": 567
      },
      {
       "title": "Gouache and opaque correction",
-      "startSec": 589
+      "startSec": 590
+     },
+     {
+      "title": "Protected lights versus painted lights",
+      "startSec": 603
+     },
+     {
+      "title": "Paper, timing, or pigment?",
+      "startSec": 650
+     },
+     {
+      "title": "A strip that reads without labels",
+      "startSec": 696
+     },
+     {
+      "title": "Testing the staining claim yourself",
+      "startSec": 741
+     },
+     {
+      "title": "When gouache becomes a rescue",
+      "startSec": 778
      },
      {
       "title": "Practice and judgement",
-      "startSec": 602
+      "startSec": 825
      },
      {
       "title": "Credits and practice",
-      "startSec": 714
+      "startSec": 937
      }
     ]
    }
@@ -8859,10 +10263,10 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
     ]
    },
    "deep": {
-    "durationSec": 760,
-    "bytes": 16130978,
-    "slides": 17,
-    "words": 1694,
+    "durationSec": 966,
+    "bytes": 20570620,
+    "slides": 22,
+    "words": 2224,
     "chapters": [
      {
       "title": "Title and outcome",
@@ -8870,67 +10274,87 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
      },
      {
       "title": "Acrylic & oil painting (solvent-free default)",
-      "startSec": 14
+      "startSec": 15
      },
      {
       "title": "Acrylic versus oil: time and handling",
-      "startSec": 97
+      "startSec": 98
      },
      {
       "title": "Acrylic versus oil: time and handling",
-      "startSec": 155
+      "startSec": 157
      },
      {
       "title": "Acrylic versus oil: time and handling",
-      "startSec": 206
+      "startSec": 207
      },
      {
       "title": "Solvent-free oil method",
-      "startSec": 276
+      "startSec": 278
      },
      {
       "title": "Solvent-free oil method",
-      "startSec": 315
+      "startSec": 316
      },
      {
       "title": "Solvent-free oil method",
-      "startSec": 376
+      "startSec": 378
      },
      {
       "title": "Underpainting and palette discipline",
-      "startSec": 411
+      "startSec": 412
      },
      {
       "title": "Underpainting and palette discipline",
-      "startSec": 466
+      "startSec": 467
      },
      {
       "title": "Underpainting and palette discipline",
-      "startSec": 519
+      "startSec": 521
      },
      {
       "title": "Cleanup and waste without solvents",
-      "startSec": 552
+      "startSec": 553
      },
      {
       "title": "Cleanup and waste without solvents",
-      "startSec": 578
+      "startSec": 579
      },
      {
       "title": "Cleanup and waste without solvents",
-      "startSec": 622
+      "startSec": 624
      },
      {
       "title": "Cleanup and waste without solvents",
-      "startSec": 645
+      "startSec": 647
+     },
+     {
+      "title": "Reading the layer underneath",
+      "startSec": 658
+     },
+     {
+      "title": "Habits that don't transfer",
+      "startSec": 704
+     },
+     {
+      "title": "Opening the second session",
+      "startSec": 742
+     },
+     {
+      "title": "Auditing your rag record",
+      "startSec": 780
+     },
+     {
+      "title": "Building cleanup into the setup",
+      "startSec": 819
      },
      {
       "title": "Practice and judgement",
-      "startSec": 656
+      "startSec": 862
      },
      {
       "title": "Credits and practice",
-      "startSec": 743
+      "startSec": 949
      }
     ]
    }
@@ -8986,10 +10410,10 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
     ]
    },
    "deep": {
-    "durationSec": 774,
-    "bytes": 16652518,
-    "slides": 17,
-    "words": 1706,
+    "durationSec": 982,
+    "bytes": 21217320,
+    "slides": 22,
+    "words": 2230,
     "chapters": [
      {
       "title": "Title and outcome",
@@ -8997,67 +10421,87 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
      },
      {
       "title": "Independent painting project & portfolio critique",
-      "startSec": 10
+      "startSec": 11
      },
      {
       "title": "Writing a workable brief",
-      "startSec": 103
+      "startSec": 104
      },
      {
       "title": "Writing a workable brief",
-      "startSec": 152
+      "startSec": 154
      },
      {
       "title": "Writing a workable brief",
-      "startSec": 204
+      "startSec": 206
      },
      {
       "title": "Planning: thumbnails, studies, value plan",
-      "startSec": 272
+      "startSec": 273
      },
      {
       "title": "Planning: thumbnails, studies, value plan",
-      "startSec": 309
+      "startSec": 311
      },
      {
       "title": "Planning: thumbnails, studies, value plan",
-      "startSec": 368
+      "startSec": 369
      },
      {
       "title": "Execution with stage records",
-      "startSec": 405
+      "startSec": 406
      },
      {
       "title": "Execution with stage records",
-      "startSec": 453
+      "startSec": 454
      },
      {
       "title": "Execution with stage records",
-      "startSec": 501
+      "startSec": 503
      },
      {
       "title": "Critique against brief and rubric",
-      "startSec": 530
+      "startSec": 532
      },
      {
       "title": "Critique against brief and rubric",
-      "startSec": 554
+      "startSec": 555
      },
      {
       "title": "Critique against brief and rubric",
-      "startSec": 589
+      "startSec": 590
      },
      {
       "title": "Critique against brief and rubric",
-      "startSec": 613
+      "startSec": 614
+     },
+     {
+      "title": "What the study handed to the finish",
+      "startSec": 624
+     },
+     {
+      "title": "From a mood to something checkable",
+      "startSec": 664
+     },
+     {
+      "title": "Writing the critique line by line",
+      "startSec": 708
+     },
+     {
+      "title": "What reading can and cannot verify",
+      "startSec": 752
+     },
+     {
+      "title": "Reading patterns across your spread",
+      "startSec": 788
      },
      {
       "title": "Practice and judgement",
-      "startSec": 623
+      "startSec": 832
      },
      {
       "title": "Credits and practice",
-      "startSec": 762
+      "startSec": 970
      }
     ]
    }
@@ -9113,10 +10557,10 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
     ]
    },
    "deep": {
-    "durationSec": 820,
-    "bytes": 17589658,
-    "slides": 19,
-    "words": 1938,
+    "durationSec": 945,
+    "bytes": 20302839,
+    "slides": 22,
+    "words": 2239,
     "chapters": [
      {
       "title": "Title and outcome",
@@ -9124,43 +10568,43 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
      },
      {
       "title": "A bowl far from home",
-      "startSec": 11
+      "startSec": 12
      },
      {
       "title": "New ships, older networks",
-      "startSec": 57
+      "startSec": 58
      },
      {
       "title": "The Pacific link and paper routes",
-      "startSec": 106
+      "startSec": 107
      },
      {
       "title": "Four things that can move",
-      "startSec": 153
+      "startSec": 154
      },
      {
       "title": "Skills in hands, images on paper",
-      "startSec": 200
+      "startSec": 201
      },
      {
       "title": "Conquest reshaped making",
-      "startSec": 249
+      "startSec": 250
      },
      {
       "title": "Forced migration, removal, and gifts",
-      "startSec": 293
+      "startSec": 294
      },
      {
       "title": "Anchors: marks, records, materials",
-      "startSec": 346
+      "startSec": 347
      },
      {
       "title": "Chains show direction",
-      "startSec": 392
+      "startSec": 393
      },
      {
       "title": "Many courts, active choices",
-      "startSec": 437
+      "startSec": 438
      },
      {
       "title": "Continuity beside change",
@@ -9168,31 +10612,43 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
      },
      {
       "title": "One ivory, several histories",
-      "startSec": 533
+      "startSec": 534
      },
      {
       "title": "Compare layers, respect limits",
-      "startSec": 582
+      "startSec": 583
      },
      {
       "title": "Reading one page as two histories",
-      "startSec": 631
+      "startSec": 632
      },
      {
       "title": "Tracing an export bowl, leg by leg",
-      "startSec": 675
+      "startSec": 676
      },
      {
       "title": "Matching evidence to the right layer",
-      "startSec": 717
+      "startSec": 718
+     },
+     {
+      "title": "Two columns for one figure",
+      "startSec": 764
+     },
+     {
+      "title": "Following a composition backward",
+      "startSec": 801
+     },
+     {
+      "title": "General pattern, specific painting",
+      "startSec": 839
      },
      {
       "title": "Looking exercise: three places",
-      "startSec": 763
+      "startSec": 887
      },
      {
       "title": "Credits and practice",
-      "startSec": 809
+      "startSec": 934
      }
     ]
    }
@@ -9248,10 +10704,10 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
     ]
    },
    "deep": {
-    "durationSec": 836,
-    "bytes": 17909242,
-    "slides": 19,
-    "words": 1955,
+    "durationSec": 951,
+    "bytes": 20414630,
+    "slides": 22,
+    "words": 2229,
     "chapters": [
      {
       "title": "Title and outcome",
@@ -9259,75 +10715,87 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
      },
      {
       "title": "Rebirth as a system",
-      "startSec": 11
+      "startSec": 13
      },
      {
       "title": "Different cities, different patrons",
-      "startSec": 58
+      "startSec": 60
      },
      {
       "title": "The workshop as business",
-      "startSec": 104
+      "startSec": 106
      },
      {
       "title": "Brunelleschi, Alberti, and method",
-      "startSec": 152
+      "startSec": 154
      },
      {
       "title": "Constructed space, sacred presence",
-      "startSec": 202
+      "startSec": 204
      },
      {
       "title": "Humanists and ancient forms",
-      "startSec": 250
+      "startSec": 252
      },
      {
       "title": "Transmission and setting",
-      "startSec": 300
+      "startSec": 302
      },
      {
       "title": "Lapis, gold, and budgets",
-      "startSec": 349
+      "startSec": 351
      },
      {
       "title": "The connected workshop",
-      "startSec": 393
+      "startSec": 394
      },
      {
       "title": "Testing Vasari's story",
-      "startSec": 442
+      "startSec": 444
      },
      {
       "title": "Placement and audience",
-      "startSec": 490
+      "startSec": 492
      },
      {
       "title": "Reading the whole system",
-      "startSec": 537
+      "startSec": 539
      },
      {
       "title": "Comparison and limits",
-      "startSec": 582
+      "startSec": 584
      },
      {
       "title": "Following the floor lines home",
-      "startSec": 631
+      "startSec": 633
      },
      {
       "title": "An old pose in a new place",
-      "startSec": 680
+      "startSec": 681
      },
      {
       "title": "Explaining a blue robe without genius",
-      "startSec": 730
+      "startSec": 732
+     },
+     {
+      "title": "Gold sky, tiled floor",
+      "startSec": 778
+     },
+     {
+      "title": "Whose hand painted the face?",
+      "startSec": 816
+     },
+     {
+      "title": "Writing about a town-hall wall",
+      "startSec": 854
      },
      {
       "title": "Looking exercise: patron to perspective",
-      "startSec": 776
+      "startSec": 891
      },
      {
       "title": "Credits and practice",
-      "startSec": 824
+      "startSec": 938
      }
     ]
    }
@@ -9383,10 +10851,10 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
     ]
    },
    "deep": {
-    "durationSec": 835,
-    "bytes": 18007031,
-    "slides": 19,
-    "words": 1942,
+    "durationSec": 950,
+    "bytes": 20509825,
+    "slides": 22,
+    "words": 2225,
     "chapters": [
      {
       "title": "Title and outcome",
@@ -9394,75 +10862,87 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
      },
      {
       "title": "Who could own a picture?",
-      "startSec": 9
+      "startSec": 11
      },
      {
       "title": "Oil paint in layers",
-      "startSec": 57
+      "startSec": 58
      },
      {
       "title": "Living with painted images",
-      "startSec": 104
+      "startSec": 106
      },
      {
       "title": "Relief versus engraved printing",
-      "startSec": 154
+      "startSec": 156
      },
      {
       "title": "The business of printed images",
-      "startSec": 202
+      "startSec": 203
      },
      {
       "title": "One sheet, several makers",
-      "startSec": 250
+      "startSec": 251
      },
      {
-      "title": "Dürer's monogram as brand",
-      "startSec": 296
+      "title": "D\u00fcrer's monogram as brand",
+      "startSec": 298
      },
      {
       "title": "Devotion at home",
-      "startSec": 344
+      "startSec": 346
      },
      {
       "title": "Argument, censorship, and privilege",
-      "startSec": 393
+      "startSec": 395
      },
      {
       "title": "Trade between north and south",
-      "startSec": 441
+      "startSec": 443
      },
      {
       "title": "Traveling artists and compositions",
-      "startSec": 489
+      "startSec": 490
      },
      {
       "title": "Price, multiplicity, and survival",
-      "startSec": 539
+      "startSec": 541
      },
      {
       "title": "A spectrum, not two camps",
-      "startSec": 583
+      "startSec": 585
      },
      {
       "title": "When is a mirror a symbol?",
-      "startSec": 632
+      "startSec": 634
      },
      {
       "title": "What the marks can and cannot prove",
-      "startSec": 676
+      "startSec": 678
      },
      {
       "title": "Comparing two saints, question by question",
-      "startSec": 721
+      "startSec": 723
+     },
+     {
+      "title": "Reading labour in a line",
+      "startSec": 773
+     },
+     {
+      "title": "One survivor, how many owners?",
+      "startSec": 809
+     },
+     {
+      "title": "What the press left alone",
+      "startSec": 846
      },
      {
       "title": "Look twice: surface and numbers",
-      "startSec": 771
+      "startSec": 886
      },
      {
       "title": "Credits and practice",
-      "startSec": 823
+      "startSec": 939
      }
     ]
    }
@@ -9518,10 +10998,10 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
     ]
    },
    "deep": {
-    "durationSec": 868,
-    "bytes": 18715603,
-    "slides": 19,
-    "words": 1943,
+    "durationSec": 980,
+    "bytes": 21159202,
+    "slides": 22,
+    "words": 2216,
     "chapters": [
      {
       "title": "Title and outcome",
@@ -9533,7 +11013,7 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
      },
      {
       "title": "The imperial atelier",
-      "startSec": 61
+      "startSec": 62
      },
      {
       "title": "The nakkashane and its reach",
@@ -9541,11 +11021,11 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
      },
      {
       "title": "The status of calligraphy",
-      "startSec": 166
+      "startSec": 167
      },
      {
       "title": "Tughra and inscription",
-      "startSec": 214
+      "startSec": 215
      },
      {
       "title": "Iznik underglaze tiles",
@@ -9561,7 +11041,7 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
      },
      {
       "title": "Social and ceremonial space",
-      "startSec": 417
+      "startSec": 418
      },
      {
       "title": "Painting the dynasty's history",
@@ -9569,7 +11049,7 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
      },
      {
       "title": "Albums and gathered sources",
-      "startSec": 519
+      "startSec": 520
      },
      {
       "title": "One language, many materials",
@@ -9577,11 +11057,11 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
      },
      {
       "title": "Limits of court unity",
-      "startSec": 620
+      "startSec": 621
      },
      {
       "title": "One flower, tile to silk",
-      "startSec": 671
+      "startSec": 672
      },
      {
       "title": "What would the writing take with it?",
@@ -9589,15 +11069,27 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
      },
      {
       "title": "How far can a miniature testify?",
-      "startSec": 760
+      "startSec": 761
      },
      {
-      "title": "Find writing, follow motifs",
+      "title": "A neighbour's route through the complex",
       "startSec": 806
      },
      {
+      "title": "Testing a one-studio claim",
+      "startSec": 842
+     },
+     {
+      "title": "Pinning down what changed",
+      "startSec": 883
+     },
+     {
+      "title": "Find writing, follow motifs",
+      "startSec": 918
+     },
+     {
       "title": "Credits and practice",
-      "startSec": 857
+      "startSec": 969
      }
     ]
    }
@@ -9653,10 +11145,10 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
     ]
    },
    "deep": {
-    "durationSec": 844,
-    "bytes": 18416101,
-    "slides": 19,
-    "words": 1922,
+    "durationSec": 968,
+    "bytes": 21091445,
+    "slides": 22,
+    "words": 2228,
     "chapters": [
      {
       "title": "Title and outcome",
@@ -9664,75 +11156,87 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
      },
      {
       "title": "Small Pages, Large Authority",
-      "startSec": 11
+      "startSec": 12
      },
      {
       "title": "The Safavid Royal Manuscript",
-      "startSec": 60
+      "startSec": 61
      },
      {
       "title": "Inside the Kitabkhana",
-      "startSec": 111
+      "startSec": 113
      },
      {
       "title": "Single Pages Under Shah Abbas",
-      "startSec": 160
+      "startSec": 161
      },
      {
       "title": "Painters Cross Borders",
-      "startSec": 212
+      "startSec": 214
      },
      {
       "title": "A Shared Mughal Workshop",
-      "startSec": 264
+      "startSec": 265
      },
      {
       "title": "Likeness and Close Observation",
-      "startSec": 315
+      "startSec": 316
      },
      {
       "title": "European Engravings at Court",
-      "startSec": 369
+      "startSec": 370
      },
      {
       "title": "Chinese Motifs and Two-Way Exchange",
-      "startSec": 421
+      "startSec": 423
      },
      {
       "title": "The Muraqqa and Its Borders",
-      "startSec": 476
+      "startSec": 477
      },
      {
       "title": "Inscriptions, Remounting, and Provenance",
-      "startSec": 526
+      "startSec": 528
      },
      {
       "title": "Capitals in Tile and Stone",
-      "startSec": 573
+      "startSec": 575
      },
      {
       "title": "Comparing the Two Ateliers",
-      "startSec": 628
+      "startSec": 630
      },
      {
       "title": "Beyond Books Versus Albums",
-      "startSec": 682
+      "startSec": 684
      },
      {
       "title": "Following One Globe",
-      "startSec": 714
+      "startSec": 716
      },
      {
       "title": "Three Witnesses on One Page",
-      "startSec": 749
+      "startSec": 750
+     },
+     {
+      "title": "Battle and text on one leaf",
+      "startSec": 786
+     },
+     {
+      "title": "Was this bird painted for Jahangir?",
+      "startSec": 823
+     },
+     {
+      "title": "Describe how each page was seen",
+      "startSec": 868
      },
      {
       "title": "Look Slowly, Compare Carefully",
-      "startSec": 784
+      "startSec": 908
      },
      {
       "title": "Credits and practice",
-      "startSec": 832
+      "startSec": 956
      }
     ]
    }
@@ -9788,10 +11292,10 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
     ]
    },
    "deep": {
-    "durationSec": 856,
-    "bytes": 18541840,
-    "slides": 19,
-    "words": 1956,
+    "durationSec": 966,
+    "bytes": 20978153,
+    "slides": 22,
+    "words": 2219,
     "chapters": [
      {
       "title": "Title and outcome",
@@ -9799,7 +11303,7 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
      },
      {
       "title": "Several Art Worlds at Once",
-      "startSec": 10
+      "startSec": 11
      },
      {
       "title": "Painting for the Palace",
@@ -9811,11 +11315,11 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
      },
      {
       "title": "The Literati Ideal",
-      "startSec": 171
+      "startSec": 172
      },
      {
       "title": "Shen Zhou and Wen Zhengming",
-      "startSec": 220
+      "startSec": 221
      },
      {
       "title": "Copying, Lineage, and Dong Qichang",
@@ -9823,51 +11327,63 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
      },
      {
       "title": "Jingdezhen at Industrial Scale",
-      "startSec": 316
+      "startSec": 317
      },
      {
       "title": "Export Wares and Reign Marks",
-      "startSec": 370
+      "startSec": 371
      },
      {
       "title": "Books for Urban Readers",
-      "startSec": 419
+      "startSec": 420
      },
      {
       "title": "Painting Manuals and Their Reach",
-      "startSec": 470
+      "startSec": 471
      },
      {
       "title": "The Suzhou Garden",
-      "startSec": 524
+      "startSec": 525
      },
      {
       "title": "Collecting Shapes What Survives",
-      "startSec": 575
+      "startSec": 576
      },
      {
       "title": "Three Worlds, Porous Borders",
-      "startSec": 626
+      "startSec": 627
      },
      {
       "title": "Two Meanings of Copying",
-      "startSec": 678
+      "startSec": 679
      },
      {
       "title": "A Mountain in Two Media",
-      "startSec": 715
+      "startSec": 716
      },
      {
       "title": "When the Label Says Jingdezhen",
-      "startSec": 756
+      "startSec": 757
+     },
+     {
+      "title": "Where Does a Painting Manual Sit?",
+      "startSec": 798
+     },
+     {
+      "title": "The Scholar Who Sells a Scroll",
+      "startSec": 834
+     },
+     {
+      "title": "Proving a Jar Followed the Palace",
+      "startSec": 871
      },
      {
       "title": "Three Objects, Three Audiences",
-      "startSec": 797
+      "startSec": 907
      },
      {
       "title": "Credits and practice",
-      "startSec": 846
+      "startSec": 956
      }
     ]
    }
@@ -9923,10 +11439,10 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
     ]
    },
    "deep": {
-    "durationSec": 876,
-    "bytes": 19089573,
-    "slides": 19,
-    "words": 1956,
+    "durationSec": 994,
+    "bytes": 21647881,
+    "slides": 22,
+    "words": 2226,
     "chapters": [
      {
       "title": "Title and outcome",
@@ -9938,7 +11454,7 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
      },
      {
       "title": "Joseon white porcelain and Confucian values",
-      "startSec": 59
+      "startSec": 60
      },
      {
       "title": "Painters for court, scholar, and home",
@@ -9946,10 +11462,10 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
      },
      {
       "title": "Zen temples as patrons",
-      "startSec": 176
+      "startSec": 177
      },
      {
-      "title": "Sesshū and Chinese models",
+      "title": "Sessh\u016b and Chinese models",
       "startSec": 226
      },
      {
@@ -9958,7 +11474,7 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
      },
      {
       "title": "Foreign bowls, new meanings",
-      "startSec": 328
+      "startSec": 329
      },
      {
       "title": "Gold screens in castle halls",
@@ -9966,7 +11482,7 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
      },
      {
       "title": "Kano workshops and foreign spectacle",
-      "startSec": 427
+      "startSec": 428
      },
      {
       "title": "Potters taken in the 1590s",
@@ -9974,7 +11490,7 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
      },
      {
       "title": "Gateways, routes, and evidence",
-      "startSec": 534
+      "startSec": 535
      },
      {
       "title": "Two ink traditions compared",
@@ -9990,19 +11506,31 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
      },
      {
       "title": "Pairing a Scroll with a Jar",
-      "startSec": 732
+      "startSec": 733
      },
      {
       "title": "Korea Beyond the White Jar",
       "startSec": 777
      },
      {
-      "title": "Looking exercise: room before nation",
+      "title": "Observed Scenery and an Inherited Brush",
       "startSec": 818
      },
      {
+      "title": "Ships on a Screen",
+      "startSec": 857
+     },
+     {
+      "title": "Checking a Caption About Kyushu",
+      "startSec": 897
+     },
+     {
+      "title": "Looking exercise: room before nation",
+      "startSec": 935
+     },
+     {
       "title": "Credits and practice",
-      "startSec": 865
+      "startSec": 982
      }
     ]
    }
@@ -10058,10 +11586,10 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
     ]
    },
    "deep": {
-    "durationSec": 886,
-    "bytes": 19193229,
-    "slides": 19,
-    "words": 1944,
+    "durationSec": 999,
+    "bytes": 21641519,
+    "slides": 22,
+    "words": 2214,
     "chapters": [
      {
       "title": "Title and outcome",
@@ -10069,15 +11597,15 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
      },
      {
       "title": "Temples, courts, cloth, and ports",
-      "startSec": 9
+      "startSec": 10
      },
      {
       "title": "Vijayanagara's temple city",
-      "startSec": 62
+      "startSec": 63
      },
      {
       "title": "Carving, endowments, and afterlife",
-      "startSec": 113
+      "startSec": 114
      },
      {
       "title": "Deccan sultanate courts",
@@ -10093,7 +11621,7 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
      },
      {
       "title": "Many courts, uneven survival",
-      "startSec": 334
+      "startSec": 335
      },
      {
       "title": "Indian cottons across the seas",
@@ -10105,11 +11633,11 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
      },
      {
       "title": "Cloth as treasure and tax",
-      "startSec": 493
+      "startSec": 494
      },
      {
       "title": "Plural ports and skilled makers",
-      "startSec": 543
+      "startSec": 544
      },
      {
       "title": "Europeans enter Asian networks",
@@ -10129,15 +11657,27 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
      },
      {
       "title": "What an Import Can Prove",
-      "startSec": 786
+      "startSec": 787
      },
      {
-      "title": "Looking exercise: follow the materials",
+      "title": "Answering With a Rajput Miniature",
       "startSec": 824
      },
      {
+      "title": "After 1565: Ending or Moving On?",
+      "startSec": 858
+     },
+     {
+      "title": "Four Uses, Four Kinds of Proof",
+      "startSec": 897
+     },
+     {
+      "title": "Looking exercise: follow the materials",
+      "startSec": 936
+     },
+     {
       "title": "Credits and practice",
-      "startSec": 875
+      "startSec": 987
      }
     ]
    }
@@ -10193,10 +11733,10 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
     ]
    },
    "deep": {
-    "durationSec": 866,
-    "bytes": 18509316,
-    "slides": 19,
-    "words": 1946,
+    "durationSec": 982,
+    "bytes": 21041502,
+    "slides": 22,
+    "words": 2228,
     "chapters": [
      {
       "title": "Title and outcome",
@@ -10212,7 +11752,7 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
      },
      {
       "title": "The Igun Eronmwon casting guild",
-      "startSec": 113
+      "startSec": 112
      },
      {
       "title": "Portuguese seen from Benin",
@@ -10228,7 +11768,7 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
      },
      {
       "title": "Ethiopia's long Christian tradition",
-      "startSec": 311
+      "startSec": 310
      },
      {
       "title": "Swahili towns and ocean trade",
@@ -10267,12 +11807,24 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
       "startSec": 758
      },
      {
+      "title": "Not a Poor Copy",
+      "startSec": 802
+     },
+     {
+      "title": "Saying Enough About a Small Weight",
+      "startSec": 841
+     },
+     {
+      "title": "Request, Recommendation, or Return?",
+      "startSec": 879
+     },
+     {
       "title": "Look, trace, and name provenance",
-      "startSec": 803
+      "startSec": 919
      },
      {
       "title": "Credits and practice",
-      "startSec": 854
+      "startSec": 970
      }
     ]
    }
@@ -10328,10 +11880,10 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
     ]
    },
    "deep": {
-    "durationSec": 905,
-    "bytes": 19246428,
-    "slides": 19,
-    "words": 1927,
+    "durationSec": 1028,
+    "bytes": 21892116,
+    "slides": 22,
+    "words": 2223,
     "chapters": [
      {
       "title": "Title and outcome",
@@ -10339,75 +11891,87 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
      },
      {
       "title": "Did conquest end Indigenous art?",
-      "startSec": 10
+      "startSec": 12
      },
      {
       "title": "Destruction and survival",
-      "startSec": 61
+      "startSec": 62
      },
      {
       "title": "The Florentine Codex",
-      "startSec": 114
+      "startSec": 116
      },
      {
       "title": "Older skills, new subjects",
-      "startSec": 165
+      "startSec": 166
      },
      {
       "title": "Who built the mission church?",
-      "startSec": 218
+      "startSec": 219
      },
      {
       "title": "Tequitqui and outdoor instruction",
-      "startSec": 265
+      "startSec": 267
      },
      {
       "title": "Workshops and unequal opportunity",
-      "startSec": 321
+      "startSec": 323
      },
      {
       "title": "Cusco school: models transformed",
-      "startSec": 375
+      "startSec": 376
      },
      {
       "title": "Sacred geography and lineage",
-      "startSec": 426
+      "startSec": 427
      },
      {
       "title": "Casta painting orders families",
-      "startSec": 479
+      "startSec": 480
      },
      {
       "title": "Labels versus lived identity",
-      "startSec": 533
+      "startSec": 534
      },
      {
       "title": "Textiles and living communities",
-      "startSec": 582
+      "startSec": 584
      },
      {
       "title": "Comparison and limits",
-      "startSec": 636
+      "startSec": 637
      },
      {
       "title": "Reading a carved facade carefully",
-      "startSec": 688
+      "startSec": 690
      },
      {
       "title": "Who is naming the ancestry?",
-      "startSec": 739
+      "startSec": 741
      },
      {
       "title": "Building a Cusco painting answer",
-      "startSec": 790
+      "startSec": 792
+     },
+     {
+      "title": "What a feather surface can tell",
+      "startSec": 843
+     },
+     {
+      "title": "Writing past the inscription",
+      "startSec": 880
+     },
+     {
+      "title": "Two ways to misdescribe a codex",
+      "startSec": 923
      },
      {
       "title": "Find continuity and adaptation",
-      "startSec": 841
+      "startSec": 964
      },
      {
       "title": "Credits and practice",
-      "startSec": 893
+      "startSec": 1016
      }
     ]
    }
@@ -10463,10 +12027,10 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
     ]
    },
    "deep": {
-    "durationSec": 829,
-    "bytes": 17815862,
-    "slides": 19,
-    "words": 1930,
+    "durationSec": 951,
+    "bytes": 20475836,
+    "slides": 22,
+    "words": 2216,
     "chapters": [
      {
       "title": "Title and outcome",
@@ -10474,75 +12038,87 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
      },
      {
       "title": "A connected ocean",
-      "startSec": 10
+      "startSec": 12
      },
      {
       "title": "Reading stars, swells, and birds",
-      "startSec": 61
+      "startSec": 62
      },
      {
       "title": "Canoes, genealogy, and rights",
-      "startSec": 107
+      "startSec": 108
      },
      {
       "title": "Hawaiian cloaks and chiefly rank",
-      "startSec": 158
+      "startSec": 159
      },
      {
       "title": "Net, bundles, and kahili standards",
-      "startSec": 205
+      "startSec": 206
      },
      {
       "title": "Gifts, captains, and return",
-      "startSec": 253
+      "startSec": 255
      },
      {
       "title": "Barkcloth: beaten, painted, exchanged",
-      "startSec": 301
+      "startSec": 302
      },
      {
       "title": "Women makers and cloth wealth",
-      "startSec": 351
+      "startSec": 352
      },
      {
       "title": "The wharenui as ancestral body",
-      "startSec": 401
+      "startSec": 402
      },
      {
       "title": "Melanesian houses and removed carvings",
-      "startSec": 452
+      "startSec": 453
      },
      {
       "title": "Contact, disruption, and collecting",
-      "startSec": 507
+      "startSec": 508
      },
      {
       "title": "Continuity and living practice",
-      "startSec": 558
+      "startSec": 559
      },
      {
       "title": "Comparing three forms and their limits",
-      "startSec": 601
+      "startSec": 602
      },
      {
       "title": "What a navigation diagram omits",
-      "startSec": 647
+      "startSec": 648
      },
      {
       "title": "When a label is too broad",
-      "startSec": 687
+      "startSec": 689
      },
      {
       "title": "Writing about one barkcloth",
-      "startSec": 730
+      "startSec": 732
+     },
+     {
+      "title": "From one feather to a chief",
+      "startSec": 770
+     },
+     {
+      "title": "Answering with a carved post",
+      "startSec": 806
+     },
+     {
+      "title": "Stolen or given? Check the record",
+      "startSec": 846
      },
      {
       "title": "Looking exercise: material, then function",
-      "startSec": 769
+      "startSec": 891
      },
      {
       "title": "Credits and practice",
-      "startSec": 817
+      "startSec": 939
      }
     ]
    }
@@ -10598,10 +12174,10 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
     ]
    },
    "deep": {
-    "durationSec": 843,
-    "bytes": 18184635,
-    "slides": 19,
-    "words": 1929,
+    "durationSec": 966,
+    "bytes": 20874075,
+    "slides": 22,
+    "words": 2226,
     "chapters": [
      {
       "title": "Title and outcome",
@@ -10609,31 +12185,31 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
      },
      {
       "title": "One altarpiece, competing theologies",
-      "startSec": 9
+      "startSec": 10
      },
      {
       "title": "Luther: teaching, not veneration",
-      "startSec": 56
+      "startSec": 57
      },
      {
       "title": "Zurich, Geneva, and removal",
-      "startSec": 102
+      "startSec": 103
      },
      {
       "title": "Iconoclasm took different forms",
-      "startSec": 153
+      "startSec": 154
      },
      {
       "title": "Trent affirms and regulates images",
-      "startSec": 203
+      "startSec": 204
      },
      {
       "title": "Clarity, emotion, and decorum",
-      "startSec": 250
+      "startSec": 251
      },
      {
       "title": "Jesuits and broad Catholic patronage",
-      "startSec": 299
+      "startSec": 300
      },
      {
       "title": "The plain Calvinist interior",
@@ -10641,43 +12217,55 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
      },
      {
       "title": "Homes, books, and painted interiors",
-      "startSec": 402
+      "startSec": 403
      },
      {
       "title": "Broadsheets argue in public",
-      "startSec": 451
+      "startSec": 452
      },
      {
       "title": "Shared insults and controlled presses",
-      "startSec": 499
+      "startSec": 500
      },
      {
       "title": "A spectrum, locally enforced",
-      "startSec": 549
+      "startSec": 550
      },
      {
       "title": "Three positions, with limits",
-      "startSec": 597
+      "startSec": 598
      },
      {
       "title": "Testing a Lutheran altarpiece",
-      "startSec": 650
+      "startSec": 651
      },
      {
       "title": "Limits of a whitewashed view",
-      "startSec": 692
+      "startSec": 693
      },
      {
       "title": "Pairing altarpiece and household portrait",
-      "startSec": 732
+      "startSec": 733
+     },
+     {
+      "title": "Who is the monster here?",
+      "startSec": 781
+     },
+     {
+      "title": "Did Calvin clear Geneva's churches?",
+      "startSec": 822
+     },
+     {
+      "title": "When subject cannot decide sides",
+      "startSec": 864
      },
      {
       "title": "Looking exercise: setting and function",
-      "startSec": 780
+      "startSec": 903
      },
      {
       "title": "Credits and practice",
-      "startSec": 832
+      "startSec": 955
      }
     ]
    }
@@ -10733,10 +12321,10 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
     ]
    },
    "deep": {
-    "durationSec": 854,
-    "bytes": 18568596,
-    "slides": 19,
-    "words": 1916,
+    "durationSec": 980,
+    "bytes": 21305335,
+    "slides": 22,
+    "words": 2214,
     "chapters": [
      {
       "title": "Title and outcome",
@@ -10744,75 +12332,87 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
      },
      {
       "title": "Where Is the Baroque?",
-      "startSec": 7
+      "startSec": 8
      },
      {
       "title": "Rome After Trent",
-      "startSec": 53
+      "startSec": 54
      },
      {
       "title": "Ensembles, Shadow, and Patrons",
-      "startSec": 102
+      "startSec": 104
      },
      {
       "title": "Versailles as Staged Monarchy",
-      "startSec": 150
+      "startSec": 151
      },
      {
       "title": "Courts, Workshops, and Gifts",
-      "startSec": 201
+      "startSec": 202
      },
      {
       "title": "Colonial Baroque in the Americas",
-      "startSec": 254
+      "startSec": 255
      },
      {
       "title": "Silver, Coercion, and Terms",
-      "startSec": 309
+      "startSec": 310
      },
      {
       "title": "Goa, the Philippines, the Missions",
-      "startSec": 354
+      "startSec": 355
      },
      {
       "title": "Trade Routes and Local Patrons",
-      "startSec": 402
+      "startSec": 404
      },
      {
       "title": "Prints That Traveled",
-      "startSec": 450
+      "startSec": 451
      },
      {
       "title": "One Model, Many Results",
-      "startSec": 497
+      "startSec": 499
      },
      {
       "title": "Ceremony Completes the Interior",
-      "startSec": 544
+      "startSec": 545
      },
      {
       "title": "Comparing Cusco and Rome",
-      "startSec": 588
+      "startSec": 589
      },
      {
       "title": "Three Objects, One Order of Looking",
-      "startSec": 634
+      "startSec": 636
      },
      {
       "title": "Neither Copy Nor Equal Blend",
-      "startSec": 690
+      "startSec": 692
      },
      {
       "title": "Building a Fair Two-Work Comparison",
-      "startSec": 747
+      "startSec": 748
+     },
+     {
+      "title": "Follow the silver, then the paper",
+      "startSec": 797
+     },
+     {
+      "title": "Astonishment aimed at different ends",
+      "startSec": 839
+     },
+     {
+      "title": "A pattern is not a receipt",
+      "startSec": 881
      },
      {
       "title": "Your Looking Exercise",
-      "startSec": 796
+      "startSec": 921
      },
      {
       "title": "Credits and practice",
-      "startSec": 843
+      "startSec": 968
      }
     ]
    }
@@ -10868,10 +12468,10 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
     ]
    },
    "deep": {
-    "durationSec": 828,
-    "bytes": 18190647,
-    "slides": 19,
-    "words": 1919,
+    "durationSec": 954,
+    "bytes": 20946300,
+    "slides": 22,
+    "words": 2228,
     "chapters": [
      {
       "title": "Title and outcome",
@@ -10879,75 +12479,87 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
      },
      {
       "title": "A Picture for Your Wall",
-      "startSec": 10
+      "startSec": 11
      },
      {
       "title": "Painting Before the Buyer",
-      "startSec": 52
+      "startSec": 53
      },
      {
       "title": "Specialists, Prices, and Risk",
-      "startSec": 101
+      "startSec": 102
      },
      {
       "title": "Daily Life and Home Ground",
-      "startSec": 152
+      "startSec": 153
      },
      {
       "title": "Makers and Quiet Interiors",
-      "startSec": 200
+      "startSec": 201
      },
      {
       "title": "Still Life and Trade Goods",
-      "startSec": 246
+      "startSec": 247
      },
      {
       "title": "Vanitas and Tulips",
-      "startSec": 292
+      "startSec": 293
      },
      {
       "title": "Labor Behind the Tabletop",
-      "startSec": 338
+      "startSec": 339
      },
      {
       "title": "Group Portraits of a Republic",
-      "startSec": 384
+      "startSec": 385
      },
      {
       "title": "Faces, Families, and Prints",
-      "startSec": 428
+      "startSec": 429
      },
      {
-      "title": "Companies and the Entrepôt",
-      "startSec": 472
+      "title": "Companies and the Entrep\u00f4t",
+      "startSec": 473
      },
      {
       "title": "Reconstructing the Room",
-      "startSec": 521
+      "startSec": 522
      },
      {
       "title": "Market Versus Patronage",
-      "startSec": 566
+      "startSec": 567
      },
      {
       "title": "Walking Through One Tabletop",
-      "startSec": 615
+      "startSec": 616
      },
      {
       "title": "Where Open Sale Stops Explaining",
-      "startSec": 667
+      "startSec": 668
      },
      {
       "title": "Drafting the Vanitas Response",
-      "startSec": 723
+      "startSec": 724
+     },
+     {
+      "title": "When Your Choice Is a Militia",
+      "startSec": 771
+     },
+     {
+      "title": "Measuring Sky Against Ground",
+      "startSec": 816
+     },
+     {
+      "title": "Cheap Panels and Actual Owners",
+      "startSec": 858
      },
      {
       "title": "Your Looking Exercise",
-      "startSec": 770
+      "startSec": 896
      },
      {
       "title": "Credits and practice",
-      "startSec": 817
+      "startSec": 943
      }
     ]
    }
@@ -11003,10 +12615,10 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
     ]
    },
    "deep": {
-    "durationSec": 856,
-    "bytes": 18581619,
-    "slides": 19,
-    "words": 1905,
+    "durationSec": 994,
+    "bytes": 21581054,
+    "slides": 22,
+    "words": 2222,
     "chapters": [
      {
       "title": "Title and outcome",
@@ -11014,75 +12626,87 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
      },
      {
       "title": "Who is the picture for?",
-      "startSec": 11
+      "startSec": 12
      },
      {
       "title": "Prints for the Edo market",
-      "startSec": 62
+      "startSec": 63
      },
      {
       "title": "Four roles, one print",
-      "startSec": 111
+      "startSec": 112
      },
      {
       "title": "Famous places in series",
-      "startSec": 156
+      "startSec": 157
      },
      {
       "title": "Negotiating state control",
-      "startSec": 209
+      "startSec": 211
      },
      {
       "title": "Jesuit painters at court",
-      "startSec": 257
+      "startSec": 258
      },
      {
       "title": "Workshops and imperial image",
-      "startSec": 307
+      "startSec": 308
      },
      {
       "title": "Literati brush and lineage",
-      "startSec": 363
+      "startSec": 364
      },
      {
       "title": "Porcelain made to order",
-      "startSec": 416
+      "startSec": 417
      },
      {
       "title": "Influence flows both ways",
-      "startSec": 466
+      "startSec": 467
      },
      {
       "title": "Narrow doors, real exchange",
-      "startSec": 519
+      "startSec": 520
      },
      {
       "title": "Selective openness, different borrowing",
-      "startSec": 573
+      "startSec": 574
      },
      {
       "title": "Comparison and its limits",
-      "startSec": 627
+      "startSec": 628
      },
      {
       "title": "What Is Depth Doing?",
-      "startSec": 679
+      "startSec": 680
      },
      {
       "title": "Whose Object Is the Armorial Plate?",
-      "startSec": 721
+      "startSec": 723
      },
      {
       "title": "Writing the Paired Comparison",
-      "startSec": 760
+      "startSec": 762
+     },
+     {
+      "title": "Where Pressure Enters the Workshop",
+      "startSec": 800
+     },
+     {
+      "title": "The Myth of the Sealed Country",
+      "startSec": 846
+     },
+     {
+      "title": "Proving a Borrowed Technique",
+      "startSec": 898
      },
      {
       "title": "Three objects, four questions",
-      "startSec": 799
+      "startSec": 938
      },
      {
       "title": "Credits and practice",
-      "startSec": 844
+      "startSec": 983
      }
     ]
    }
@@ -11138,10 +12762,10 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
     ]
    },
    "deep": {
-    "durationSec": 867,
-    "bytes": 18830309,
-    "slides": 19,
-    "words": 1910,
+    "durationSec": 996,
+    "bytes": 21605539,
+    "slides": 22,
+    "words": 2232,
     "chapters": [
      {
       "title": "Title and outcome",
@@ -11161,7 +12785,7 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
      },
      {
       "title": "Salon and public criticism",
-      "startSec": 159
+      "startSec": 158
      },
      {
       "title": "Antiquity and the new clarity",
@@ -11177,7 +12801,7 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
      },
      {
       "title": "Labels with material consequences",
-      "startSec": 364
+      "startSec": 363
      },
      {
       "title": "Napoleon and seized art",
@@ -11185,7 +12809,7 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
      },
      {
       "title": "Elgin and colonial collecting",
-      "startSec": 462
+      "startSec": 461
      },
      {
       "title": "Restitution and museum response",
@@ -11193,7 +12817,7 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
      },
      {
       "title": "Remaking the canon",
-      "startSec": 567
+      "startSec": 566
      },
      {
       "title": "Connections and limits",
@@ -11201,7 +12825,7 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
      },
      {
       "title": "Rearranging a Room",
-      "startSec": 667
+      "startSec": 666
      },
      {
       "title": "Exact Verbs for Object Journeys",
@@ -11209,15 +12833,27 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
      },
      {
       "title": "Two Objects, One Focused Analysis",
-      "startSec": 761
+      "startSec": 760
      },
      {
-      "title": "Read a gallery as argument",
+      "title": "A Canon Learned by Hand",
       "startSec": 807
      },
      {
+      "title": "Open Doors, Chosen Story",
+      "startSec": 848
+     },
+     {
+      "title": "What a Citation Cannot Decide",
+      "startSec": 892
+     },
+     {
+      "title": "Read a gallery as argument",
+      "startSec": 937
+     },
+     {
       "title": "Credits and practice",
-      "startSec": 855
+      "startSec": 984
      }
     ]
    }
@@ -11273,10 +12909,10 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
     ]
    },
    "deep": {
-    "durationSec": 844,
-    "bytes": 17987885,
-    "slides": 19,
-    "words": 1941,
+    "durationSec": 965,
+    "bytes": 20623313,
+    "slides": 22,
+    "words": 2244,
     "chapters": [
      {
       "title": "Title and outcome",
@@ -11288,39 +12924,39 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
      },
      {
       "title": "Sublime versus picturesque",
-      "startSec": 54
+      "startSec": 55
      },
      {
       "title": "Friedrich and Turner compared",
-      "startSec": 108
+      "startSec": 109
      },
      {
-      "title": "Géricault turns scandal into history",
+      "title": "G\u00e9ricault turns scandal into history",
       "startSec": 157
      },
      {
       "title": "Delacroix and Goya on violence",
-      "startSec": 209
+      "startSec": 210
      },
      {
       "title": "Grand landscape and American expansion",
-      "startSec": 265
+      "startSec": 266
      },
      {
       "title": "Observation, absence, and national science",
-      "startSec": 317
+      "startSec": 318
      },
      {
       "title": "Record mixed with imperial fantasy",
-      "startSec": 375
+      "startSec": 376
      },
      {
       "title": "Conventions reused, contexts changed",
-      "startSec": 429
+      "startSec": 430
      },
      {
       "title": "Facts before mood",
-      "startSec": 478
+      "startSec": 479
      },
      {
       "title": "Composed views and hidden labor",
@@ -11332,7 +12968,7 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
      },
      {
       "title": "Comparing regions, marking limits",
-      "startSec": 628
+      "startSec": 629
      },
      {
       "title": "What the eye meets first",
@@ -11344,15 +12980,27 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
      },
      {
       "title": "Building your 350-word reading",
-      "startSec": 749
+      "startSec": 750
+     },
+     {
+      "title": "How Far the Fog Takes You",
+      "startSec": 783
+     },
+     {
+      "title": "When Precision Persuades Too Well",
+      "startSec": 823
+     },
+     {
+      "title": "Testing Absence Canvas by Canvas",
+      "startSec": 869
      },
      {
       "title": "Looking exercise: mood meets power",
-      "startSec": 782
+      "startSec": 903
      },
      {
       "title": "Credits and practice",
-      "startSec": 830
+      "startSec": 951
      }
     ]
    }
@@ -11408,10 +13056,10 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
     ]
    },
    "deep": {
-    "durationSec": 848,
-    "bytes": 18135390,
-    "slides": 19,
-    "words": 1931,
+    "durationSec": 967,
+    "bytes": 20716709,
+    "slides": 22,
+    "words": 2228,
     "chapters": [
      {
       "title": "Title and outcome",
@@ -11427,27 +13075,27 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
      },
      {
       "title": "From chemistry to studio craft",
-      "startSec": 115
+      "startSec": 116
      },
      {
       "title": "Borrowing the painted portrait's language",
-      "startSec": 166
+      "startSec": 167
      },
      {
       "title": "Cards, color, and circulation",
-      "startSec": 214
+      "startSec": 215
      },
      {
       "title": "West African self-fashioning",
-      "startSec": 266
+      "startSec": 267
      },
      {
       "title": "Commissioned portrait or colonial postcard",
-      "startSec": 317
+      "startSec": 318
      },
      {
       "title": "India: courts, clients, and albums",
-      "startSec": 369
+      "startSec": 370
      },
      {
       "title": "Yokohama, China, and Southeast Asia",
@@ -11459,15 +13107,15 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
      },
      {
       "title": "Presence against erasure and exclusion",
-      "startSec": 521
+      "startSec": 522
      },
      {
       "title": "Survival, consent, and kinds of object",
-      "startSec": 571
+      "startSec": 572
      },
      {
       "title": "Shared tools, different meanings",
-      "startSec": 622
+      "startSec": 623
      },
      {
       "title": "One likeness, two households",
@@ -11475,19 +13123,31 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
      },
      {
       "title": "Can you trust the colour?",
-      "startSec": 708
+      "startSec": 709
      },
      {
       "title": "Choosing a revealing pair",
-      "startSec": 745
+      "startSec": 746
      },
      {
-      "title": "Looking exercise: read in layers",
+      "title": "Turning the card over",
       "startSec": 783
      },
      {
+      "title": "The Yokohama portrait without a buyer",
+      "startSec": 819
+     },
+     {
+      "title": "Is it only a borrowed style?",
+      "startSec": 861
+     },
+     {
+      "title": "Looking exercise: read in layers",
+      "startSec": 902
+     },
+     {
       "title": "Credits and practice",
-      "startSec": 832
+      "startSec": 951
      }
     ]
    }
@@ -11543,10 +13203,10 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
     ]
    },
    "deep": {
-    "durationSec": 861,
-    "bytes": 18502729,
-    "slides": 19,
-    "words": 1940,
+    "durationSec": 982,
+    "bytes": 21116110,
+    "slides": 22,
+    "words": 2227,
     "chapters": [
      {
       "title": "Title and outcome",
@@ -11554,75 +13214,87 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
      },
      {
       "title": "Is plainness simply copying?",
-      "startSec": 13
+      "startSec": 15
      },
      {
       "title": "Courbet's Burial at Ornans",
-      "startSec": 59
+      "startSec": 60
      },
      {
       "title": "Millet's monumental gleaners",
-      "startSec": 109
+      "startSec": 111
      },
      {
       "title": "Realism as a programme",
-      "startSec": 160
+      "startSec": 162
      },
      {
       "title": "The Wanderers take painting outward",
-      "startSec": 211
+      "startSec": 213
      },
      {
       "title": "Repin's Barge Haulers",
-      "startSec": 263
+      "startSec": 264
      },
      {
       "title": "Censorship, detail, and patronage",
-      "startSec": 308
+      "startSec": 309
      },
      {
       "title": "Britain and the illustrated press",
-      "startSec": 359
+      "startSec": 360
      },
      {
       "title": "Menzel, industry, and photography",
-      "startSec": 409
+      "startSec": 410
      },
      {
       "title": "India and Japan: different realisms",
-      "startSec": 461
+      "startSec": 462
      },
      {
       "title": "Sentiment or dignity?",
-      "startSec": 518
+      "startSec": 519
      },
      {
       "title": "Gender and the politics of subjects",
-      "startSec": 567
+      "startSec": 568
      },
      {
       "title": "Comparing realisms, with limits",
-      "startSec": 615
+      "startSec": 616
      },
      {
       "title": "One worker, three viewpoints",
-      "startSec": 663
+      "startSec": 665
      },
      {
       "title": "What did the reader actually see?",
-      "startSec": 706
+      "startSec": 707
      },
      {
       "title": "Courbet and Repin, question by question",
-      "startSec": 750
+      "startSec": 751
+     },
+     {
+      "title": "When careful detail is not protest",
+      "startSec": 800
+     },
+     {
+      "title": "How do we know critics reacted?",
+      "startSec": 840
+     },
+     {
+      "title": "Give the audience its own paragraph",
+      "startSec": 880
      },
      {
       "title": "Looking exercise: who sees whom",
-      "startSec": 799
+      "startSec": 920
      },
      {
       "title": "Credits and practice",
-      "startSec": 846
+      "startSec": 966
      }
     ]
    }
@@ -11678,10 +13350,10 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
     ]
    },
    "deep": {
-    "durationSec": 874,
-    "bytes": 18786792,
-    "slides": 19,
-    "words": 1934,
+    "durationSec": 1000,
+    "bytes": 21500848,
+    "slides": 22,
+    "words": 2233,
     "chapters": [
      {
       "title": "Title and outcome",
@@ -11689,75 +13361,87 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
      },
      {
       "title": "Two questions: light and layout",
-      "startSec": 13
+      "startSec": 14
      },
      {
       "title": "Plein air, pigment, broken touch",
-      "startSec": 58
+      "startSec": 59
      },
      {
       "title": "Monet and the series",
-      "startSec": 106
+      "startSec": 108
      },
      {
       "title": "Modern Paris and new markets",
-      "startSec": 152
+      "startSec": 153
      },
      {
       "title": "Gender, class, and access",
-      "startSec": 204
+      "startSec": 205
      },
      {
       "title": "How Japanese prints reached Paris",
-      "startSec": 253
+      "startSec": 254
      },
      {
       "title": "Cropping, height, and flat color",
-      "startSec": 299
+      "startSec": 300
      },
      {
       "title": "Van Gogh and a taste system",
-      "startSec": 348
+      "startSec": 349
      },
      {
       "title": "Two-way and unequal",
-      "startSec": 400
+      "startSec": 401
      },
      {
       "title": "Structure and optical order",
-      "startSec": 452
+      "startSec": 453
      },
      {
       "title": "Expression, symbol, and power",
-      "startSec": 505
+      "startSec": 507
      },
      {
       "title": "Testing a claim of influence",
-      "startSec": 555
+      "startSec": 556
      },
      {
       "title": "Connections and their limits",
-      "startSec": 602
+      "startSec": 603
      },
      {
       "title": "Reading a sunrise twice",
-      "startSec": 655
+      "startSec": 656
      },
      {
       "title": "What is each mark doing?",
-      "startSec": 702
+      "startSec": 704
      },
      {
       "title": "Writing up the copied print",
-      "startSec": 751
+      "startSec": 752
+     },
+     {
+      "title": "An interior, asked two ways",
+      "startSec": 812
+     },
+     {
+      "title": "Did this artist see this sheet?",
+      "startSec": 853
+     },
+     {
+      "title": "Flat does not always mean Japanese",
+      "startSec": 895
      },
      {
       "title": "Looking exercise: separate the debts",
-      "startSec": 811
+      "startSec": 937
      },
      {
       "title": "Credits and practice",
-      "startSec": 859
+      "startSec": 985
      }
     ]
    }
@@ -11813,10 +13497,10 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
     ]
    },
    "deep": {
-    "durationSec": 866,
-    "bytes": 18689246,
-    "slides": 19,
-    "words": 1945,
+    "durationSec": 980,
+    "bytes": 21137830,
+    "slides": 22,
+    "words": 2230,
     "chapters": [
      {
       "title": "Title and outcome",
@@ -11824,75 +13508,87 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
      },
      {
       "title": "Objects that argue",
-      "startSec": 11
+      "startSec": 13
      },
      {
       "title": "Ruskin, Morris, and divided labor",
-      "startSec": 58
+      "startSec": 60
      },
      {
       "title": "What honesty looked like",
-      "startSec": 103
+      "startSec": 105
      },
      {
       "title": "The price paradox",
-      "startSec": 154
+      "startSec": 156
      },
      {
       "title": "Who gets the credit",
-      "startSec": 205
+      "startSec": 207
      },
      {
       "title": "Organic line enters the city",
-      "startSec": 256
+      "startSec": 258
      },
      {
       "title": "Advertising, luxury, and Catalan identity",
-      "startSec": 309
+      "startSec": 311
      },
      {
       "title": "Glasgow thins the line",
-      "startSec": 359
+      "startSec": 360
      },
      {
       "title": "Vienna and total design",
-      "startSec": 406
+      "startSec": 407
      },
      {
       "title": "Swadeshi and mingei",
-      "startSec": 454
+      "startSec": 456
      },
      {
       "title": "Catalogues and colonial displays",
-      "startSec": 507
+      "startSec": 508
      },
      {
       "title": "Testing a reform object",
-      "startSec": 555
+      "startSec": 557
      },
      {
       "title": "Branching lineages, real limits",
-      "startSec": 603
+      "startSec": 605
      },
      {
       "title": "Three lines, three publics",
-      "startSec": 654
+      "startSec": 656
      },
      {
       "title": "Honest material, unfinished verdict",
-      "startSec": 700
+      "startSec": 702
      },
      {
       "title": "Writing a verdict on one chair",
-      "startSec": 756
+      "startSec": 758
+     },
+     {
+      "title": "Stems made of cast iron",
+      "startSec": 809
+     },
+     {
+      "title": "Squares are not automatically fairer",
+      "startSec": 845
+     },
+     {
+      "title": "From general paradox to single object",
+      "startSec": 881
      },
      {
       "title": "Looking exercise: trace one chair",
-      "startSec": 807
+      "startSec": 920
      },
      {
       "title": "Credits and practice",
-      "startSec": 852
+      "startSec": 965
      }
     ]
    }
@@ -11922,7 +13618,7 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
       "startSec": 70
      },
      {
-      "title": "Expressionism: Die Brücke and Der Blaue Reiter",
+      "title": "Expressionism: Die Br\u00fccke and Der Blaue Reiter",
       "startSec": 129
      },
      {
@@ -11948,10 +13644,10 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
     ]
    },
    "deep": {
-    "durationSec": 888,
-    "bytes": 19009448,
-    "slides": 19,
-    "words": 1964,
+    "durationSec": 1004,
+    "bytes": 21506378,
+    "slides": 22,
+    "words": 2241,
     "chapters": [
      {
       "title": "Title and outcome",
@@ -11959,75 +13655,87 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
      },
      {
       "title": "Looking in two directions",
-      "startSec": 14
+      "startSec": 16
      },
      {
       "title": "Symbolism: suggestion over description",
-      "startSec": 65
+      "startSec": 66
      },
      {
       "title": "The Scream and Symbolism's reach",
-      "startSec": 111
+      "startSec": 113
      },
      {
-      "title": "Die Brücke in Dresden",
-      "startSec": 161
+      "title": "Die Br\u00fccke in Dresden",
+      "startSec": 163
      },
      {
       "title": "Blue Rider, Kollwitz, and backlash",
-      "startSec": 211
+      "startSec": 213
      },
      {
       "title": "Routes, conquest, and Benin City",
-      "startSec": 262
+      "startSec": 263
      },
      {
       "title": "Specimens, dealers, and provenance",
-      "startSec": 312
+      "startSec": 314
      },
      {
       "title": "Picasso's Demoiselles, 1907",
-      "startSec": 367
+      "startSec": 368
      },
      {
       "title": "Borrowed form, missing knowledge",
-      "startSec": 413
+      "startSec": 415
      },
      {
       "title": "The problem of primitivism",
-      "startSec": 463
+      "startSec": 465
      },
      {
       "title": "Scholarship and museum debate",
-      "startSec": 516
+      "startSec": 517
      },
      {
       "title": "Modern artists beyond Europe",
-      "startSec": 567
+      "startSec": 568
      },
      {
       "title": "Comparing distortion, testing influence",
-      "startSec": 616
+      "startSec": 617
      },
      {
       "title": "When distortion is not borrowing",
-      "startSec": 665
+      "startSec": 666
      },
      {
       "title": "Testing a route link by link",
-      "startSec": 718
+      "startSec": 719
      },
      {
       "title": "Working through Les Demoiselles",
-      "startSec": 766
+      "startSec": 768
+     },
+     {
+      "title": "Stopping at every handover",
+      "startSec": 828
+     },
+     {
+      "title": "What exactly was recognised?",
+      "startSec": 864
+     },
+     {
+      "title": "Matching evidence to the claim",
+      "startSec": 905
      },
      {
       "title": "Looking exercise: two captions",
-      "startSec": 826
+      "startSec": 943
      },
      {
       "title": "Credits and practice",
-      "startSec": 872
+      "startSec": 989
      }
     ]
    }
@@ -12083,10 +13791,10 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
     ]
    },
    "deep": {
-    "durationSec": 864,
-    "bytes": 18757994,
-    "slides": 19,
-    "words": 1925,
+    "durationSec": 992,
+    "bytes": 21524393,
+    "slides": 22,
+    "words": 2231,
     "chapters": [
      {
       "title": "Title and outcome",
@@ -12094,11 +13802,11 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
      },
      {
       "title": "When artists announce themselves",
-      "startSec": 13
+      "startSec": 14
      },
      {
       "title": "Salon d'Automne 1905: the wild beasts",
-      "startSec": 65
+      "startSec": 66
      },
      {
       "title": "Color as structure in Matisse",
@@ -12122,7 +13830,7 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
      },
      {
       "title": "Marinetti's manifesto, 1909",
-      "startSec": 362
+      "startSec": 363
      },
      {
       "title": "Painting motion, staging publicity",
@@ -12138,7 +13846,7 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
      },
      {
       "title": "Variants beyond Paris and Milan",
-      "startSec": 576
+      "startSec": 577
      },
      {
       "title": "Shared tactics, different programmes",
@@ -12150,19 +13858,31 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
      },
      {
       "title": "What paint cannot prove alone",
-      "startSec": 717
+      "startSec": 718
      },
      {
       "title": "Planning a Cubism and Futurism essay",
-      "startSec": 756
+      "startSec": 757
+     },
+     {
+      "title": "Following one edge through the still life",
+      "startSec": 802
+     },
+     {
+      "title": "When your movement lacks a manifesto",
+      "startSec": 843
+     },
+     {
+      "title": "Two Futurist claims, two proofs",
+      "startSec": 890
      },
      {
       "title": "Looking exercise: claim versus canvas",
-      "startSec": 801
+      "startSec": 929
      },
      {
       "title": "Credits and practice",
-      "startSec": 850
+      "startSec": 977
      }
     ]
    }
@@ -12218,10 +13938,10 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
     ]
    },
    "deep": {
-    "durationSec": 890,
-    "bytes": 19128483,
-    "slides": 19,
-    "words": 1946,
+    "durationSec": 1010,
+    "bytes": 21725910,
+    "slides": 22,
+    "words": 2235,
     "chapters": [
      {
       "title": "Title and outcome",
@@ -12229,75 +13949,87 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
      },
      {
       "title": "Who was first? A risky question",
-      "startSec": 14
+      "startSec": 15
      },
      {
       "title": "Kandinsky: color acting like music",
-      "startSec": 67
+      "startSec": 68
      },
      {
       "title": "From landscape motifs to teaching",
-      "startSec": 116
+      "startSec": 118
      },
      {
       "title": "Mondrian: reduction to relations",
-      "startSec": 176
+      "startSec": 177
      },
      {
       "title": "De Stijl and the handmade grid",
-      "startSec": 224
+      "startSec": 225
      },
      {
       "title": "Malevich: Black Square as icon",
-      "startSec": 274
+      "startSec": 275
      },
      {
       "title": "Sources and schools behind zero",
-      "startSec": 324
+      "startSec": 326
      },
      {
       "title": "The Delaunays: light and contrast",
-      "startSec": 375
+      "startSec": 377
      },
      {
       "title": "Hilma af Klint in Stockholm",
-      "startSec": 425
+      "startSec": 427
      },
      {
       "title": "Making, showing, and canonising",
-      "startSec": 471
+      "startSec": 473
      },
      {
       "title": "Shared sources, uneven circulation",
-      "startSec": 520
+      "startSec": 521
      },
      {
       "title": "Who got written into history",
-      "startSec": 574
+      "startSec": 576
      },
      {
       "title": "Five systems, four questions",
-      "startSec": 620
+      "startSec": 621
      },
      {
       "title": "Three dates, three different events",
-      "startSec": 674
+      "startSec": 675
      },
      {
       "title": "Alike in shape, unlike in rule",
-      "startSec": 722
+      "startSec": 723
      },
      {
       "title": "Pairing Kandinsky with af Klint",
-      "startSec": 774
+      "startSec": 776
+     },
+     {
+      "title": "Where Mondrian's lines meet the edge",
+      "startSec": 828
+     },
+     {
+      "title": "What the corner can prove",
+      "startSec": 863
+     },
+     {
+      "title": "Delaunay beside Mondrian on paper",
+      "startSec": 906
      },
      {
       "title": "Looking exercise: describe without objects",
-      "startSec": 827
+      "startSec": 947
      },
      {
       "title": "Credits and practice",
-      "startSec": 873
+      "startSec": 993
      }
     ]
    }
@@ -12353,10 +14085,10 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
     ]
    },
    "deep": {
-    "durationSec": 891,
-    "bytes": 18826415,
-    "slides": 19,
-    "words": 1943,
+    "durationSec": 1010,
+    "bytes": 21386794,
+    "slides": 22,
+    "words": 2226,
     "chapters": [
      {
       "title": "Title and outcome",
@@ -12364,75 +14096,87 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
      },
      {
       "title": "Three objects, three broken rules",
-      "startSec": 12
+      "startSec": 15
      },
      {
       "title": "Zurich 1916: Cabaret Voltaire",
-      "startSec": 59
+      "startSec": 62
      },
      {
       "title": "Chance, print, and anti-art's paradox",
-      "startSec": 111
+      "startSec": 113
      },
      {
       "title": "Fountain and the open exhibition",
-      "startSec": 163
+      "startSec": 165
      },
      {
       "title": "Who counts as an author?",
-      "startSec": 212
+      "startSec": 215
      },
      {
       "title": "Berlin Dada turns to scissors",
-      "startSec": 266
+      "startSec": 269
      },
      {
-      "title": "Höch's knife and Heartfield's readers",
-      "startSec": 319
+      "title": "H\u00f6ch's knife and Heartfield's readers",
+      "startSec": 321
      },
      {
       "title": "1924: Breton's manifesto",
-      "startSec": 370
+      "startSec": 372
      },
      {
       "title": "Many methods, not one style",
-      "startSec": 418
+      "startSec": 421
      },
      {
       "title": "Women rework Surrealist desire",
-      "startSec": 471
+      "startSec": 473
      },
      {
       "title": "Exile and Cairo's Art and Liberty",
-      "startSec": 521
+      "startSec": 523
      },
      {
       "title": "Anti-colonial thought and primitivist taking",
-      "startSec": 570
+      "startSec": 572
      },
      {
       "title": "Comparing methods and their limits",
-      "startSec": 623
+      "startSec": 625
      },
      {
       "title": "Rubbing first, deciding second",
-      "startSec": 673
+      "startSec": 675
      },
      {
       "title": "Same scissors, different jobs",
-      "startSec": 722
+      "startSec": 725
      },
      {
       "title": "Drafting a Fountain analysis",
-      "startSec": 776
+      "startSec": 778
+     },
+     {
+      "title": "Dreamlike is not always automatic",
+      "startSec": 833
+     },
+     {
+      "title": "Two collisions from H\u00f6ch's collage",
+      "startSec": 875
+     },
+     {
+      "title": "Splitting the Fountain story in two",
+      "startSec": 915
      },
      {
       "title": "Look: method, rule, address",
-      "startSec": 831
+      "startSec": 950
      },
      {
       "title": "Credits and practice",
-      "startSec": 877
+      "startSec": 995
      }
     ]
    }
@@ -12488,10 +14232,10 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
     ]
    },
    "deep": {
-    "durationSec": 900,
-    "bytes": 19221165,
-    "slides": 19,
-    "words": 1948,
+    "durationSec": 1028,
+    "bytes": 21968191,
+    "slides": 22,
+    "words": 2236,
     "chapters": [
      {
       "title": "Title and outcome",
@@ -12499,75 +14243,87 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
      },
      {
       "title": "Can form remake society?",
-      "startSec": 13
+      "startSec": 14
      },
      {
       "title": "A school under public pressure",
-      "startSec": 61
+      "startSec": 62
      },
      {
       "title": "Course, workshop, prototype",
-      "startSec": 110
+      "startSec": 111
      },
      {
       "title": "Weaving: restriction and invention",
-      "startSec": 166
+      "startSec": 167
      },
      {
       "title": "De Stijl: harmony through reduction",
-      "startSec": 216
+      "startSec": 217
      },
      {
       "title": "Rietveld, the diagonal, and luxury",
-      "startSec": 266
+      "startSec": 267
      },
      {
       "title": "From composition to construction",
-      "startSec": 318
+      "startSec": 319
      },
      {
       "title": "Red Wedge and Workers' Club",
-      "startSec": 374
+      "startSec": 375
      },
      {
       "title": "Stage and New Typography",
-      "startSec": 425
+      "startSec": 426
      },
      {
       "title": "Moholy-Nagy and light as material",
-      "startSec": 475
+      "startSec": 476
      },
      {
       "title": "Three patrons, three vulnerabilities",
-      "startSec": 523
+      "startSec": 524
      },
      {
       "title": "Closure, doctrine, market, exile",
-      "startSec": 575
+      "startSec": 576
      },
      {
       "title": "Compare claims with outcomes",
-      "startSec": 632
+      "startSec": 633
      },
      {
       "title": "Two diagonals, two arguments",
-      "startSec": 683
+      "startSec": 684
      },
      {
       "title": "Grading the social promise",
-      "startSec": 731
+      "startSec": 732
      },
      {
       "title": "Two chairs, four questions",
-      "startSec": 785
+      "startSec": 786
      },
      {
-      "title": "Look past the clean lines",
+      "title": "What survives of a performance",
       "startSec": 840
      },
      {
+      "title": "Pairing a chair with a poster",
+      "startSec": 880
+     },
+     {
+      "title": "Did politics end all three?",
+      "startSec": 924
+     },
+     {
+      "title": "Look past the clean lines",
+      "startSec": 968
+     },
+     {
       "title": "Credits and practice",
-      "startSec": 886
+      "startSec": 1014
      }
     ]
    }
@@ -12597,7 +14353,7 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
       "startSec": 65
      },
      {
-      "title": "Japan: yōga, nihonga, and the state exhibition",
+      "title": "Japan: y\u014dga, nihonga, and the state exhibition",
       "startSec": 123
      },
      {
@@ -12623,10 +14379,10 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
     ]
    },
    "deep": {
-    "durationSec": 915,
-    "bytes": 19504085,
-    "slides": 19,
-    "words": 1961,
+    "durationSec": 1034,
+    "bytes": 22048337,
+    "slides": 22,
+    "words": 2243,
     "chapters": [
      {
       "title": "Title and outcome",
@@ -12634,75 +14390,87 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
      },
      {
       "title": "Was Asian modernism Europe arriving late?",
-      "startSec": 12
+      "startSec": 13
      },
      {
       "title": "Colonial art schools and the reply",
-      "startSec": 62
+      "startSec": 63
      },
      {
       "title": "Bharat Mata: a nation in wash",
-      "startSec": 115
+      "startSec": 116
      },
      {
       "title": "Amrita Sher-Gil after Paris",
-      "startSec": 164
+      "startSec": 165
      },
      {
-      "title": "Japan: yōga and nihonga",
-      "startSec": 217
+      "title": "Japan: y\u014dga and nihonga",
+      "startSec": 218
      },
      {
       "title": "Kuroda, Okakura, and the Bunten",
-      "startSec": 272
+      "startSec": 273
      },
      {
       "title": "Mavo and the Japanese avant-garde",
-      "startSec": 322
+      "startSec": 324
      },
      {
       "title": "Xu Beihong and national renewal",
-      "startSec": 379
+      "startSec": 380
      },
      {
       "title": "Lin Fengmian, Shanghai, and guohua",
-      "startSec": 429
+      "startSec": 430
      },
      {
       "title": "Korea: training under colonial rule",
-      "startSec": 481
+      "startSec": 482
      },
      {
       "title": "The Joseon Art Exhibition",
-      "startSec": 536
+      "startSec": 538
      },
      {
       "title": "Media, nation, and gender",
-      "startSec": 591
+      "startSec": 592
      },
      {
       "title": "Comparing four scenes, with limits",
-      "startSec": 646
+      "startSec": 648
      },
      {
       "title": "Reading the horse twice",
-      "startSec": 703
+      "startSec": 705
      },
      {
       "title": "Medium is not a verdict",
-      "startSec": 752
+      "startSec": 754
      },
      {
       "title": "Wash figure against ink horse",
-      "startSec": 799
+      "startSec": 800
+     },
+     {
+      "title": "Three girls, one flat ground",
+      "startSec": 850
+     },
+     {
+      "title": "Proving a double meaning",
+      "startSec": 888
+     },
+     {
+      "title": "Don't call every frame colonial",
+      "startSec": 928
      },
      {
       "title": "Looking exercise: map, then judge",
-      "startSec": 849
+      "startSec": 967
      },
      {
       "title": "Credits and practice",
-      "startSec": 899
+      "startSec": 1017
      }
     ]
    }
@@ -12732,7 +14500,7 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
       "startSec": 66
      },
      {
-      "title": "Négritude and Paris",
+      "title": "N\u00e9gritude and Paris",
       "startSec": 121
      },
      {
@@ -12758,10 +14526,10 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
     ]
    },
    "deep": {
-    "durationSec": 915,
-    "bytes": 19369955,
-    "slides": 19,
-    "words": 1947,
+    "durationSec": 1033,
+    "bytes": 21940364,
+    "slides": 22,
+    "words": 2226,
     "chapters": [
      {
       "title": "Title and outcome",
@@ -12769,75 +14537,87 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
      },
      {
       "title": "Four places, shared questions",
-      "startSec": 13
+      "startSec": 14
      },
      {
       "title": "Harlem: art meets publishing",
-      "startSec": 64
+      "startSec": 66
      },
      {
       "title": "Locke's program and Aaron Douglas",
-      "startSec": 112
+      "startSec": 114
      },
      {
       "title": "Mural, sculpture, and public address",
-      "startSec": 161
+      "startSec": 162
      },
      {
-      "title": "Négritude in 1930s Paris",
-      "startSec": 209
+      "title": "N\u00e9gritude in 1930s Paris",
+      "startSec": 210
      },
      {
       "title": "Wifredo Lam and debates",
-      "startSec": 263
+      "startSec": 264
      },
      {
       "title": "Mokhtar's Egypt's Awakening",
-      "startSec": 315
+      "startSec": 316
      },
      {
       "title": "Egypt's layered inheritances",
-      "startSec": 365
+      "startSec": 366
      },
      {
       "title": "Sekoto and township life",
-      "startSec": 419
+      "startSec": 421
      },
      {
       "title": "Later art centers and printmaking",
-      "startSec": 469
+      "startSec": 470
      },
      {
       "title": "Heritage versus primitivist borrowing",
-      "startSec": 527
+      "startSec": 529
      },
      {
       "title": "Women and the work of institutions",
-      "startSec": 583
+      "startSec": 584
      },
      {
       "title": "One frame, four kinds of address",
-      "startSec": 637
+      "startSec": 638
      },
      {
       "title": "Could that centre have taught him?",
-      "startSec": 689
+      "startSec": 690
      },
      {
       "title": "An idea is not a key",
-      "startSec": 739
+      "startSec": 741
      },
      {
       "title": "Library mural meets granite monument",
-      "startSec": 791
+      "startSec": 793
+     },
+     {
+      "title": "Reading a journal cover whole",
+      "startSec": 847
+     },
+     {
+      "title": "Sphinx and woman as a pair",
+      "startSec": 885
+     },
+     {
+      "title": "Canvas and journal, separate constraints",
+      "startSec": 925
      },
      {
       "title": "Looking exercise: compare address",
-      "startSec": 845
+      "startSec": 964
      },
      {
       "title": "Credits and practice",
-      "startSec": 898
+      "startSec": 1017
      }
     ]
    }
@@ -12893,10 +14673,10 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
     ]
    },
    "deep": {
-    "durationSec": 874,
-    "bytes": 18740678,
-    "slides": 19,
-    "words": 1945,
+    "durationSec": 992,
+    "bytes": 21282097,
+    "slides": 22,
+    "words": 2227,
     "chapters": [
      {
       "title": "Title and outcome",
@@ -12904,75 +14684,87 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
      },
      {
       "title": "Who put history on the wall?",
-      "startSec": 15
+      "startSec": 16
      },
      {
       "title": "The state commissions, from 1921",
-      "startSec": 58
+      "startSec": 59
      },
      {
       "title": "Rivera: history in crowded bands",
-      "startSec": 109
+      "startSec": 111
      },
      {
       "title": "Orozco: doubt on a public wall",
-      "startSec": 158
+      "startSec": 160
      },
      {
       "title": "Siqueiros: politics and new means",
-      "startSec": 211
+      "startSec": 213
      },
      {
       "title": "Ancestors praised, communities assimilated",
-      "startSec": 261
+      "startSec": 263
      },
      {
       "title": "Indigenismo and Lima's exhibition public",
-      "startSec": 313
+      "startSec": 314
      },
      {
-      "title": "São Paulo, Modern Art Week, 1922",
-      "startSec": 364
+      "title": "S\u00e3o Paulo, Modern Art Week, 1922",
+      "startSec": 366
      },
      {
       "title": "Tarsila, Abaporu, and anthropophagy",
-      "startSec": 415
+      "startSec": 417
      },
      {
       "title": "Andes, Caribbean, and Southern Cone",
-      "startSec": 469
+      "startSec": 470
      },
      {
       "title": "Women, teams, and mural labor",
-      "startSec": 525
+      "startSec": 526
      },
      {
       "title": "Contested walls, traveling prints",
-      "startSec": 573
+      "startSec": 575
      },
      {
       "title": "Compare conditions before comparing symbols",
-      "startSec": 621
+      "startSec": 623
      },
      {
       "title": "Climbing versus looking up",
-      "startSec": 674
+      "startSec": 675
      },
      {
       "title": "Devouring is not refusing",
-      "startSec": 713
+      "startSec": 715
      },
      {
       "title": "Pairing Rivera with Tarsila",
-      "startSec": 758
+      "startSec": 759
+     },
+     {
+      "title": "The hands behind one signature",
+      "startSec": 809
+     },
+     {
+      "title": "Layers in the Rockefeller case",
+      "startSec": 846
+     },
+     {
+      "title": "Mexico beside the Andes",
+      "startSec": 885
      },
      {
       "title": "Stand where the first public stood",
-      "startSec": 808
+      "startSec": 925
      },
      {
       "title": "Credits and practice",
-      "startSec": 859
+      "startSec": 976
      }
     ]
    }
@@ -13006,7 +14798,7 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
       "startSec": 130
      },
      {
-      "title": "Māori art: wharenui, carving, art school",
+      "title": "M\u0101ori art: wharenui, carving, art school",
       "startSec": 181
      },
      {
@@ -13028,10 +14820,10 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
     ]
    },
    "deep": {
-    "durationSec": 908,
-    "bytes": 19418013,
-    "slides": 19,
-    "words": 1979,
+    "durationSec": 1016,
+    "bytes": 21727876,
+    "slides": 22,
+    "words": 2226,
     "chapters": [
      {
       "title": "Title and outcome",
@@ -13050,7 +14842,7 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
       "startSec": 117
      },
      {
-      "title": "Peña, Herrera, and Howe negotiate",
+      "title": "Pe\u00f1a, Herrera, and Howe negotiate",
       "startSec": 168
      },
      {
@@ -13102,12 +14894,24 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
       "startSec": 782
      },
      {
-      "title": "Three columns, one protocol",
+      "title": "When you see only pattern",
       "startSec": 841
      },
      {
+      "title": "What the dates can settle",
+      "startSec": 877
+     },
+     {
+      "title": "Cleared is not permitted",
+      "startSec": 914
+     },
+     {
+      "title": "Three columns, one protocol",
+      "startSec": 950
+     },
+     {
       "title": "Credits and practice",
-      "startSec": 891
+      "startSec": 1000
      }
     ]
    }
@@ -13163,10 +14967,10 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
     ]
    },
    "deep": {
-    "durationSec": 884,
-    "bytes": 19095292,
-    "slides": 19,
-    "words": 1960,
+    "durationSec": 995,
+    "bytes": 21519177,
+    "slides": 22,
+    "words": 2226,
     "chapters": [
      {
       "title": "Title and outcome",
@@ -13174,75 +14978,87 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
      },
      {
       "title": "When a page argues",
-      "startSec": 15
+      "startSec": 16
      },
      {
       "title": "Heartfield and the workers' magazine",
-      "startSec": 64
+      "startSec": 65
      },
      {
       "title": "Coins in the throat",
-      "startSec": 120
+      "startSec": 121
      },
      {
       "title": "Rodchenko's new vision",
-      "startSec": 171
+      "startSec": 172
      },
      {
       "title": "Posters, literacy, and factography",
-      "startSec": 222
+      "startSec": 223
      },
      {
       "title": "Experiment under pressure",
-      "startSec": 275
+      "startSec": 276
      },
      {
       "title": "The government's photographic file",
-      "startSec": 329
+      "startSec": 330
      },
      {
       "title": "Migrant Mother becomes an icon",
-      "startSec": 382
+      "startSec": 383
      },
      {
       "title": "Collision, set, and shadow",
-      "startSec": 434
+      "startSec": 435
      },
      {
       "title": "Newsreel publics",
-      "startSec": 488
+      "startSec": 489
      },
      {
       "title": "Separate the editorial stages",
-      "startSec": 535
+      "startSec": 536
      },
      {
       "title": "Who enters the file",
-      "startSec": 581
+      "startSec": 582
      },
      {
       "title": "Three image politics compared",
-      "startSec": 631
+      "startSec": 633
      },
      {
       "title": "One surface or two shots",
-      "startSec": 685
+      "startSec": 686
      },
      {
       "title": "Free to use, still edited",
-      "startSec": 730
+      "startSec": 732
      },
      {
       "title": "Drafting the Migrant Mother case",
-      "startSec": 770
+      "startSec": 772
+     },
+     {
+      "title": "One montage, three encounters",
+      "startSec": 824
+     },
+     {
+      "title": "Plain light, chosen subject",
+      "startSec": 860
+     },
+     {
+      "title": "Matching records to claims",
+      "startSec": 895
      },
      {
       "title": "Your rival-caption exercise",
-      "startSec": 822
+      "startSec": 933
      },
      {
       "title": "Credits and practice",
-      "startSec": 868
+      "startSec": 979
      }
     ]
    }
@@ -13298,10 +15114,10 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
     ]
    },
    "deep": {
-    "durationSec": 916,
-    "bytes": 19771083,
-    "slides": 19,
-    "words": 1944,
+    "durationSec": 1030,
+    "bytes": 22260156,
+    "slides": 22,
+    "words": 2214,
     "chapters": [
      {
       "title": "Title and outcome",
@@ -13372,12 +15188,24 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
       "startSec": 793
      },
      {
-      "title": "Write a responsible label",
+      "title": "Reading the wall first",
       "startSec": 847
      },
      {
+      "title": "Compliance is not a confession",
+      "startSec": 884
+     },
+     {
+      "title": "The six-year gap",
+      "startSec": 923
+     },
+     {
+      "title": "Write a responsible label",
+      "startSec": 961
+     },
+     {
       "title": "Credits and practice",
-      "startSec": 900
+      "startSec": 1015
      }
     ]
    }
@@ -13433,10 +15261,10 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
     ]
    },
    "deep": {
-    "durationSec": 850,
-    "bytes": 18322582,
-    "slides": 19,
-    "words": 1930,
+    "durationSec": 970,
+    "bytes": 20958264,
+    "slides": 22,
+    "words": 2224,
     "chapters": [
      {
       "title": "Title and outcome",
@@ -13444,7 +15272,7 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
      },
      {
       "title": "Abstraction without a single center",
-      "startSec": 13
+      "startSec": 14
      },
      {
       "title": "Action or flatness in New York",
@@ -13460,7 +15288,7 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
      },
      {
       "title": "Surfaces as evidence",
-      "startSec": 215
+      "startSec": 216
      },
      {
       "title": "Yoshihara: let matter live",
@@ -13476,7 +15304,7 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
      },
      {
       "title": "How abstraction traveled",
-      "startSec": 409
+      "startSec": 410
      },
      {
       "title": "Questioning the New York center",
@@ -13488,11 +15316,11 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
      },
      {
       "title": "Describe before you name",
-      "startSec": 563
+      "startSec": 564
      },
      {
       "title": "Same questions, different answers",
-      "startSec": 612
+      "startSec": 613
      },
      {
       "title": "Reading one mark backward",
@@ -13507,12 +15335,24 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
       "startSec": 739
      },
      {
-      "title": "Looking exercise and takeaway",
+      "title": "From the bench and up close",
       "startSec": 784
      },
      {
+      "title": "Two lenses, one patch",
+      "startSec": 823
+     },
+     {
+      "title": "What each date can carry",
+      "startSec": 862
+     },
+     {
+      "title": "Looking exercise and takeaway",
+      "startSec": 905
+     },
+     {
       "title": "Credits and practice",
-      "startSec": 835
+      "startSec": 956
      }
     ]
    }
@@ -13534,7 +15374,7 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
       "startSec": 0
      },
      {
-      "title": "Pop and Nouveau Réalisme: The Consumer Image Worldwide",
+      "title": "Pop and Nouveau R\u00e9alisme: The Consumer Image Worldwide",
       "startSec": 12
      },
      {
@@ -13568,10 +15408,10 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
     ]
    },
    "deep": {
-    "durationSec": 860,
-    "bytes": 18510056,
-    "slides": 19,
-    "words": 1945,
+    "durationSec": 984,
+    "bytes": 21182355,
+    "slides": 22,
+    "words": 2239,
     "chapters": [
      {
       "title": "Title and outcome",
@@ -13579,75 +15419,87 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
      },
      {
       "title": "When shop goods entered galleries",
-      "startSec": 12
+      "startSec": 14
      },
      {
       "title": "Britain and the Independent Group",
-      "startSec": 60
+      "startSec": 62
      },
      {
       "title": "Celebration or critique?",
-      "startSec": 109
+      "startSec": 111
      },
      {
-      "title": "Nouveau Réalisme in Paris",
-      "startSec": 159
+      "title": "Nouveau R\u00e9alisme in Paris",
+      "startSec": 161
      },
      {
-      "title": "César's compressed metal",
-      "startSec": 212
+      "title": "C\u00e9sar's compressed metal",
+      "startSec": 214
      },
      {
       "title": "Repetition and small differences",
-      "startSec": 259
+      "startSec": 260
      },
      {
       "title": "Appropriation and the grid",
-      "startSec": 306
+      "startSec": 308
      },
      {
       "title": "Japan: goods, manga, imports",
-      "startSec": 355
+      "startSec": 357
      },
      {
       "title": "Brazil: media and dictatorship",
-      "startSec": 406
+      "startSec": 408
      },
      {
       "title": "Argentina and international visibility",
-      "startSec": 453
+      "startSec": 455
      },
      {
       "title": "Rights within rights",
-      "startSec": 503
+      "startSec": 505
      },
      {
       "title": "Trace the source",
-      "startSec": 547
+      "startSec": 549
      },
      {
       "title": "Comparing across markets",
-      "startSec": 594
+      "startSec": 596
      },
      {
       "title": "Hand-painted, though it looks printed",
-      "startSec": 645
+      "startSec": 647
      },
      {
       "title": "What happened to the object?",
-      "startSec": 694
+      "startSec": 696
      },
      {
       "title": "From soup label to scrap metal",
-      "startSec": 746
+      "startSec": 747
+     },
+     {
+      "title": "Where the five-step chain breaks",
+      "startSec": 802
+     },
+     {
+      "title": "What a critic's name can settle",
+      "startSec": 842
+     },
+     {
+      "title": "Matching citations and rights layers",
+      "startSec": 878
      },
      {
       "title": "Looking exercise and takeaway",
-      "startSec": 800
+      "startSec": 923
      },
      {
       "title": "Credits and practice",
-      "startSec": 847
+      "startSec": 971
      }
     ]
    }
@@ -13703,10 +15555,10 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
     ]
    },
    "deep": {
-    "durationSec": 846,
-    "bytes": 18250588,
-    "slides": 19,
-    "words": 1934,
+    "durationSec": 973,
+    "bytes": 21020643,
+    "slides": 22,
+    "words": 2231,
     "chapters": [
      {
       "title": "Title and outcome",
@@ -13714,75 +15566,87 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
      },
      {
       "title": "When the Gallery Looks Empty",
-      "startSec": 11
+      "startSec": 12
      },
      {
       "title": "Judd and Specific Objects",
-      "startSec": 57
+      "startSec": 58
      },
      {
       "title": "Judd's 1967 Stack",
-      "startSec": 105
+      "startSec": 106
      },
      {
       "title": "The Charge of Theatricality",
-      "startSec": 151
+      "startSec": 152
      },
      {
       "title": "Who Made the Boxes?",
-      "startSec": 197
+      "startSec": 198
      },
      {
       "title": "The Idea as Machine",
-      "startSec": 246
+      "startSec": 247
      },
      {
       "title": "Wall Drawing 46",
-      "startSec": 294
+      "startSec": 295
      },
      {
       "title": "Language and Dematerialization",
-      "startSec": 335
+      "startSec": 336
      },
      {
       "title": "No Object, Still a Market",
-      "startSec": 388
+      "startSec": 389
      },
      {
       "title": "The Museum Is Not Neutral",
-      "startSec": 438
+      "startSec": 439
      },
      {
       "title": "Kwon's Three Sites",
-      "startSec": 493
+      "startSec": 494
      },
      {
       "title": "Can Museums Absorb Critique?",
-      "startSec": 538
+      "startSec": 539
      },
      {
       "title": "Comparing Where Decisions Happen",
-      "startSec": 587
+      "startSec": 588
      },
      {
       "title": "Take one part away",
-      "startSec": 635
+      "startSec": 636
      },
      {
       "title": "The owner's mistake",
-      "startSec": 686
+      "startSec": 688
      },
      {
       "title": "Judging Judd against LeWitt",
-      "startSec": 735
+      "startSec": 736
+     },
+     {
+      "title": "Two diagrams, two kinds of question",
+      "startSec": 791
+     },
+     {
+      "title": "Essays came before these works",
+      "startSec": 833
+     },
+     {
+      "title": "Label, instruction, or the work itself?",
+      "startSec": 874
      },
      {
       "title": "Looking Exercise: Find the System",
-      "startSec": 790
+      "startSec": 916
      },
      {
       "title": "Credits and practice",
-      "startSec": 834
+      "startSec": 960
      }
     ]
    }
@@ -13838,10 +15702,10 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
     ]
    },
    "deep": {
-    "durationSec": 854,
-    "bytes": 18476535,
-    "slides": 19,
-    "words": 1931,
+    "durationSec": 974,
+    "bytes": 21060768,
+    "slides": 22,
+    "words": 2236,
     "chapters": [
      {
       "title": "Title and outcome",
@@ -13849,75 +15713,87 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
      },
      {
       "title": "Bodies, Institutions, and Evidence",
-      "startSec": 11
+      "startSec": 13
      },
      {
       "title": "Nochlin's Institutional Question",
-      "startSec": 59
+      "startSec": 61
      },
      {
       "title": "Pollock: Change the Canon",
-      "startSec": 108
+      "startSec": 110
      },
      {
       "title": "Organizing Around the Museum",
-      "startSec": 157
+      "startSec": 159
      },
      {
       "title": "When Artist and Artwork Coincide",
-      "startSec": 207
+      "startSec": 209
      },
      {
-      "title": "Abramović, Rhythm 0",
-      "startSec": 254
+      "title": "Abramovi\u0107, Rhythm 0",
+      "startSec": 256
      },
      {
       "title": "What Remains After the Event",
-      "startSec": 300
+      "startSec": 302
      },
      {
       "title": "The Photograph Is Made",
-      "startSec": 348
+      "startSec": 350
      },
      {
       "title": "Ukeles and Maintenance Art",
-      "startSec": 392
+      "startSec": 394
      },
      {
       "title": "Private Experience, Public Form",
-      "startSec": 441
+      "startSec": 443
      },
      {
       "title": "Chicago, The Dinner Party",
-      "startSec": 490
+      "startSec": 492
      },
      {
       "title": "Six Hours and Five Years",
-      "startSec": 542
+      "startSec": 544
      },
      {
       "title": "Limits of the Record",
-      "startSec": 591
+      "startSec": 593
      },
      {
       "title": "More names, or new categories?",
-      "startSec": 637
+      "startSec": 639
      },
      {
       "title": "Which evidence can say that?",
-      "startSec": 688
+      "startSec": 690
      },
      {
       "title": "Writing your 350-word critique",
-      "startSec": 733
+      "startSec": 735
+     },
+     {
+      "title": "Four positions, four questions",
+      "startSec": 793
+     },
+     {
+      "title": "Looking later, from elsewhere",
+      "startSec": 831
+     },
+     {
+      "title": "What could a 1971 essay know?",
+      "startSec": 870
      },
      {
       "title": "Looking Exercise: Event and Remainder",
-      "startSec": 791
+      "startSec": 911
      },
      {
       "title": "Credits and practice",
-      "startSec": 841
+      "startSec": 960
      }
     ]
    }
@@ -13973,10 +15849,10 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
     ]
    },
    "deep": {
-    "durationSec": 840,
-    "bytes": 18055306,
-    "slides": 19,
-    "words": 1950,
+    "durationSec": 962,
+    "bytes": 20656827,
+    "slides": 22,
+    "words": 2243,
     "chapters": [
      {
       "title": "Title and outcome",
@@ -13984,75 +15860,87 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
      },
      {
       "title": "When sculpture will not stay still",
-      "startSec": 14
+      "startSec": 15
      },
      {
       "title": "Smithson: site and nonsite",
-      "startSec": 62
+      "startSec": 64
      },
      {
       "title": "Remote works, dependent systems",
-      "startSec": 114
+      "startSec": 116
      },
      {
       "title": "Spiral Jetty at body scale",
-      "startSec": 159
+      "startSec": 161
      },
      {
       "title": "Arte Povera: what poor means",
-      "startSec": 207
+      "startSec": 209
      },
      {
       "title": "Pistoletto: Venus and discard",
-      "startSec": 258
+      "startSec": 260
      },
      {
       "title": "Energy, matter, and transformation",
-      "startSec": 310
+      "startSec": 312
      },
      {
       "title": "Mono-ha: things in relation",
-      "startSec": 361
+      "startSec": 363
      },
      {
       "title": "Contact, interval, and the room",
-      "startSec": 409
+      "startSec": 411
      },
      {
       "title": "Restore, document, decay, or remake",
-      "startSec": 455
+      "startSec": 457
      },
      {
       "title": "Testing ecological claims",
-      "startSec": 503
+      "startSec": 505
      },
      {
       "title": "Photographs are authored too",
-      "startSec": 551
+      "startSec": 553
      },
      {
       "title": "Comparing three settings, with limits",
-      "startSec": 592
+      "startSec": 594
      },
      {
       "title": "Reading the water lines",
-      "startSec": 644
+      "startSec": 646
      },
      {
       "title": "Testing a plate on cotton",
-      "startSec": 690
+      "startSec": 692
      },
      {
       "title": "Same questions, uneven answers",
-      "startSec": 736
+      "startSec": 738
+     },
+     {
+      "title": "Rough material is not one category",
+      "startSec": 783
+     },
+     {
+      "title": "Can you say how it looks today?",
+      "startSec": 825
+     },
+     {
+      "title": "Two works, two care decisions",
+      "startSec": 864
      },
      {
       "title": "Looking exercise: behavior over time",
-      "startSec": 781
+      "startSec": 903
      },
      {
       "title": "Credits and practice",
-      "startSec": 826
+      "startSec": 947
      }
     ]
    }
@@ -14108,10 +15996,10 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
     ]
    },
    "deep": {
-    "durationSec": 844,
-    "bytes": 18190872,
-    "slides": 19,
-    "words": 1928,
+    "durationSec": 977,
+    "bytes": 21057117,
+    "slides": 22,
+    "words": 2242,
     "chapters": [
      {
       "title": "Title and outcome",
@@ -14119,39 +16007,39 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
      },
      {
       "title": "Art within organizing",
-      "startSec": 12
+      "startSec": 13
      },
      {
       "title": "Building institutions as practice",
-      "startSec": 59
+      "startSec": 60
      },
      {
       "title": "Against one reading of form",
-      "startSec": 111
+      "startSec": 112
      },
      {
       "title": "Ringgold's Die: history painting",
-      "startSec": 159
+      "startSec": 160
      },
      {
       "title": "Rasquachismo and hemispheric links",
-      "startSec": 208
+      "startSec": 209
      },
      {
       "title": "Distinct histories, distinct addresses",
-      "startSec": 258
+      "startSec": 259
      },
      {
       "title": "The wall as public address",
-      "startSec": 310
+      "startSec": 311
      },
      {
       "title": "Great Wall: collective public history",
-      "startSec": 356
+      "startSec": 357
      },
      {
       "title": "Posters and prints in motion",
-      "startSec": 401
+      "startSec": 402
      },
      {
       "title": "Institutions built and contested",
@@ -14159,11 +16047,11 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
      },
      {
       "title": "Who holds the rights",
-      "startSec": 497
+      "startSec": 498
      },
      {
       "title": "Reading across three distances",
-      "startSec": 547
+      "startSec": 548
      },
      {
       "title": "Comparison and its limits",
@@ -14175,19 +16063,31 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
      },
      {
       "title": "The Great Wall, point by point",
-      "startSec": 693
+      "startSec": 694
      },
      {
       "title": "What the archived poster knows",
-      "startSec": 740
+      "startSec": 741
+     },
+     {
+      "title": "What a scholar's warning can settle",
+      "startSec": 787
+     },
+     {
+      "title": "Is every cheap poster rasquache?",
+      "startSec": 828
+     },
+     {
+      "title": "Ending on stewardship, not good wishes",
+      "startSec": 877
      },
      {
       "title": "Looking exercise: address and audience",
-      "startSec": 786
+      "startSec": 919
      },
      {
       "title": "Credits and practice",
-      "startSec": 831
+      "startSec": 964
      }
     ]
    }
@@ -14243,10 +16143,10 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
     ]
    },
    "deep": {
-    "durationSec": 884,
-    "bytes": 19012692,
-    "slides": 19,
-    "words": 1949,
+    "durationSec": 1014,
+    "bytes": 21734363,
+    "slides": 22,
+    "words": 2240,
     "chapters": [
      {
       "title": "Title and outcome",
@@ -14254,75 +16154,87 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
      },
      {
       "title": "Modern and ours: a double demand",
-      "startSec": 14
+      "startSec": 17
      },
      {
       "title": "Bombay, 1947",
-      "startSec": 62
+      "startSec": 65
      },
      {
       "title": "Souza's Crucifixion, 1959",
-      "startSec": 117
+      "startSec": 119
      },
      {
       "title": "Zaria and natural synthesis",
-      "startSec": 170
+      "startSec": 172
      },
      {
       "title": "Okeke's Ana Mmuo, 1961",
-      "startSec": 221
+      "startSec": 223
      },
      {
       "title": "Nsukka: a second moment",
-      "startSec": 275
+      "startSec": 278
      },
      {
       "title": "Saqqakhaneh in 1960s Tehran",
-      "startSec": 323
+      "startSec": 325
      },
      {
       "title": "Script, patronage, and survival",
-      "startSec": 374
+      "startSec": 376
      },
      {
       "title": "Arab modernism, not timeless art",
-      "startSec": 423
+      "startSec": 426
      },
      {
       "title": "Voices from Baghdad and Cairo",
-      "startSec": 478
+      "startSec": 480
      },
      {
       "title": "Two columns: source and transformation",
-      "startSec": 525
+      "startSec": 527
      },
      {
       "title": "Where modern was judged",
-      "startSec": 575
+      "startSec": 578
      },
      {
       "title": "Comparison and its limits",
-      "startSec": 624
+      "startSec": 627
      },
      {
       "title": "Souza and Okeke, reworked inheritances",
-      "startSec": 680
+      "startSec": 682
      },
      {
       "title": "Same script, different arguments",
-      "startSec": 727
+      "startSec": 729
      },
      {
       "title": "Present holder, first audience",
-      "startSec": 774
+      "startSec": 776
+     },
+     {
+      "title": "Line first, body first",
+      "startSec": 820
+     },
+     {
+      "title": "Auditing the 1947 starting line",
+      "startSec": 861
+     },
+     {
+      "title": "Verbs that show transformation",
+      "startSec": 904
      },
      {
       "title": "Looking exercise: four facts first",
-      "startSec": 817
+      "startSec": 948
      },
      {
       "title": "Credits and practice",
-      "startSec": 870
+      "startSec": 1000
      }
     ]
    }
@@ -14378,10 +16290,10 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
     ]
    },
    "deep": {
-    "durationSec": 875,
-    "bytes": 18726317,
-    "slides": 19,
-    "words": 1911,
+    "durationSec": 1002,
+    "bytes": 21498533,
+    "slides": 22,
+    "words": 2224,
     "chapters": [
      {
       "title": "Title and outcome",
@@ -14389,75 +16301,87 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
      },
      {
       "title": "From grid to act",
-      "startSec": 13
+      "startSec": 15
      },
      {
       "title": "Brazilian concretism",
-      "startSec": 66
+      "startSec": 68
      },
      {
       "title": "Neoconcretism and Clark's Bichos",
-      "startSec": 119
+      "startSec": 121
      },
      {
       "title": "Specify the viewer's contract",
-      "startSec": 165
+      "startSec": 167
      },
      {
       "title": "Kinetic art and Soto",
-      "startSec": 216
+      "startSec": 218
      },
      {
       "title": "Duration, institutions, materials",
-      "startSec": 266
+      "startSec": 268
      },
      {
       "title": "Conceptualism's other genealogy",
-      "startSec": 319
+      "startSec": 321
      },
      {
       "title": "Art under dictatorship",
-      "startSec": 370
+      "startSec": 372
      },
      {
       "title": "Code as strategy",
-      "startSec": 420
+      "startSec": 422
      },
      {
       "title": "Documents are not the action",
-      "startSec": 471
+      "startSec": 473
      },
      {
       "title": "Circulation, archives, and rights",
-      "startSec": 522
+      "startSec": 524
      },
      {
       "title": "A three-step looking method",
-      "startSec": 569
+      "startSec": 571
      },
      {
       "title": "Comparison without a straight line",
-      "startSec": 620
+      "startSec": 622
      },
      {
       "title": "Writing about a hinged creature",
-      "startSec": 678
+      "startSec": 680
      },
      {
       "title": "Hands versus whole body",
-      "startSec": 727
+      "startSec": 729
      },
      {
       "title": "What one photocopy proves",
-      "startSec": 773
+      "startSec": 775
+     },
+     {
+      "title": "Soto, box by box",
+      "startSec": 820
+     },
+     {
+      "title": "Broad argument, single sheet",
+      "startSec": 862
+     },
+     {
+      "title": "Leaving room for circulation",
+      "startSec": 903
      },
      {
       "title": "Draw the route",
-      "startSec": 818
+      "startSec": 945
      },
      {
       "title": "Credits and practice",
-      "startSec": 863
+      "startSec": 990
      }
     ]
    }
@@ -14513,10 +16437,10 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
     ]
    },
    "deep": {
-    "durationSec": 876,
-    "bytes": 18883036,
-    "slides": 19,
-    "words": 1916,
+    "durationSec": 998,
+    "bytes": 21512289,
+    "slides": 22,
+    "words": 2218,
     "chapters": [
      {
       "title": "Title and outcome",
@@ -14524,75 +16448,87 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
      },
      {
       "title": "One region, several conditions",
-      "startSec": 12
+      "startSec": 13
      },
      {
       "title": "China: a longer avant-garde",
-      "startSec": 64
+      "startSec": 65
      },
      {
       "title": "Unofficial shows, then global circuits",
-      "startSec": 117
+      "startSec": 118
      },
      {
       "title": "Great Criticism: Coca-Cola",
-      "startSec": 171
+      "startSec": 172
      },
      {
       "title": "Critique, mourning, or commodity?",
-      "startSec": 217
+      "startSec": 218
      },
      {
       "title": "Dansaekhwa: painting as process",
-      "startSec": 268
+      "startSec": 269
      },
      {
       "title": "Networks made an international face",
-      "startSec": 324
+      "startSec": 325
      },
      {
       "title": "Minjung: art for democratization",
-      "startSec": 374
+      "startSec": 375
      },
      {
       "title": "Indonesia: soul, spirit, mountain",
-      "startSec": 425
+      "startSec": 426
      },
      {
       "title": "Thailand and Vietnam: institutions matter",
-      "startSec": 475
+      "startSec": 477
      },
      {
       "title": "Who becomes visible abroad",
-      "startSec": 527
+      "startSec": 529
      },
      {
       "title": "Rights and scene maps",
-      "startSec": 575
+      "startSec": 576
      },
      {
       "title": "Compare without merging",
-      "startSec": 623
+      "startSec": 624
      },
      {
       "title": "Following a banner through the filters",
-      "startSec": 674
+      "startSec": 675
      },
      {
       "title": "Three places, three sets of questions",
-      "startSec": 722
+      "startSec": 723
      },
      {
       "title": "Budgeting the 400-word comparison",
-      "startSec": 770
+      "startSec": 771
+     },
+     {
+      "title": "Collision versus repetition",
+      "startSec": 812
+     },
+     {
+      "title": "What a sale cannot tell you",
+      "startSec": 852
+     },
+     {
+      "title": "Two Korean claims, two standards",
+      "startSec": 896
      },
      {
       "title": "Looking exercise: scene before region",
-      "startSec": 811
+      "startSec": 933
      },
      {
       "title": "Credits and practice",
-      "startSec": 860
+      "startSec": 983
      }
     ]
    }
@@ -14648,10 +16584,10 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
     ]
    },
    "deep": {
-    "durationSec": 860,
-    "bytes": 18556532,
-    "slides": 19,
-    "words": 1918,
+    "durationSec": 996,
+    "bytes": 21449484,
+    "slides": 22,
+    "words": 2233,
     "chapters": [
      {
       "title": "Title and outcome",
@@ -14659,47 +16595,47 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
      },
      {
       "title": "No single African contemporary art",
-      "startSec": 11
+      "startSec": 12
      },
      {
       "title": "Plural practices, specific labels",
-      "startSec": 58
+      "startSec": 59
      },
      {
       "title": "Liberation histories and diaspora",
-      "startSec": 109
+      "startSec": 110
      },
      {
       "title": "The studio stages identity",
       "startSec": 166
      },
      {
-      "title": "Keïta, Woman Seated on Chair",
-      "startSec": 219
+      "title": "Ke\u00efta, Woman Seated on Chair",
+      "startSec": 220
      },
      {
       "title": "Consent, ownership, and rights",
-      "startSec": 267
+      "startSec": 268
      },
      {
       "title": "Senegal: negotiating state patronage",
-      "startSec": 313
+      "startSec": 314
      },
      {
       "title": "Local patrons beyond export circuits",
-      "startSec": 366
+      "startSec": 367
      },
      {
       "title": "El Anatsui, Dusasa II",
-      "startSec": 416
+      "startSec": 417
      },
      {
       "title": "Scale and biennale visibility",
-      "startSec": 465
+      "startSec": 466
      },
      {
       "title": "Dakar: platform and mediation",
-      "startSec": 516
+      "startSec": 517
      },
      {
       "title": "Museums, provenance, representation",
@@ -14707,27 +16643,39 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
      },
      {
       "title": "Same museum, different lives",
-      "startSec": 610
+      "startSec": 611
      },
      {
       "title": "Three objects, three publics",
-      "startSec": 658
+      "startSec": 659
      },
      {
       "title": "What a studio plan can't prove",
-      "startSec": 705
+      "startSec": 706
      },
      {
-      "title": "Planning the Keïta and Anatsui comparison",
-      "startSec": 753
+      "title": "Planning the Ke\u00efta and Anatsui comparison",
+      "startSec": 754
+     },
+     {
+      "title": "How far can staging evidence go?",
+      "startSec": 799
+     },
+     {
+      "title": "Walking two works around the circuit",
+      "startSec": 845
+     },
+     {
+      "title": "Two half-readings of diaspora",
+      "startSec": 893
      },
      {
       "title": "Looking exercise: circuit and address",
-      "startSec": 798
+      "startSec": 935
      },
      {
       "title": "Credits and practice",
-      "startSec": 847
+      "startSec": 983
      }
     ]
    }
@@ -14783,10 +16731,10 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
     ]
    },
    "deep": {
-    "durationSec": 830,
-    "bytes": 18101570,
-    "slides": 19,
-    "words": 1925,
+    "durationSec": 949,
+    "bytes": 20710278,
+    "slides": 22,
+    "words": 2220,
     "chapters": [
      {
       "title": "Title and outcome",
@@ -14794,7 +16742,7 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
      },
      {
       "title": "What can art do with history?",
-      "startSec": 13
+      "startSec": 12
      },
      {
       "title": "Calligraphy inside modernity",
@@ -14857,12 +16805,24 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
       "startSec": 726
      },
      {
-      "title": "Looking exercise: language and evidence",
+      "title": "Letting the fold set the pace",
       "startSec": 769
      },
      {
+      "title": "Who says these are the engines?",
+      "startSec": 809
+     },
+     {
+      "title": "When the banner reads the work",
+      "startSec": 852
+     },
+     {
+      "title": "Looking exercise: language and evidence",
+      "startSec": 888
+     },
+     {
       "title": "Credits and practice",
-      "startSec": 818
+      "startSec": 936
      }
     ]
    }
@@ -14918,10 +16878,10 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
     ]
    },
    "deep": {
-    "durationSec": 838,
-    "bytes": 18101005,
-    "slides": 19,
-    "words": 1937,
+    "durationSec": 958,
+    "bytes": 20724399,
+    "slides": 22,
+    "words": 2218,
     "chapters": [
      {
       "title": "Title and outcome",
@@ -14929,75 +16889,87 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
      },
      {
       "title": "Who has the right to show?",
-      "startSec": 11
+      "startSec": 12
      },
      {
       "title": "Continuing tribal nations",
-      "startSec": 57
+      "startSec": 58
      },
      {
       "title": "Law, kinship, and country",
-      "startSec": 106
+      "startSec": 108
      },
      {
       "title": "Exchange, genealogy, and restriction",
-      "startSec": 157
+      "startSec": 158
      },
      {
       "title": "Income and distortion together",
-      "startSec": 210
+      "startSec": 212
      },
      {
       "title": "Attribution and contested categories",
-      "startSec": 255
+      "startSec": 257
      },
      {
       "title": "Kngwarray, Untitled (awely), 1994",
-      "startSec": 305
+      "startSec": 307
      },
      {
       "title": "New media, continuing law",
-      "startSec": 349
+      "startSec": 350
      },
      {
       "title": "Reihana's panorama of encounter",
-      "startSec": 398
+      "startSec": 399
      },
      {
       "title": "Custom, city, and return",
-      "startSec": 449
+      "startSec": 450
      },
      {
       "title": "Open access and consent",
-      "startSec": 501
+      "startSec": 503
      },
      {
       "title": "Teaching structure without taking",
-      "startSec": 551
+      "startSec": 552
      },
      {
       "title": "Shared claim, local protocols",
-      "startSec": 600
+      "startSec": 602
      },
      {
       "title": "Sorting a wall text into zones",
-      "startSec": 646
+      "startSec": 648
      },
      {
       "title": "Where context falls off",
-      "startSec": 692
+      "startSec": 694
      },
      {
       "title": "Drafting your single-work response",
-      "startSec": 735
+      "startSec": 737
+     },
+     {
+      "title": "Two lines through one chain",
+      "startSec": 781
+     },
+     {
+      "title": "What general scholarship cannot unlock",
+      "startSec": 824
+     },
+     {
+      "title": "The merchandise test",
+      "startSec": 869
      },
      {
       "title": "Looking exercise: permission first",
-      "startSec": 779
+      "startSec": 899
      },
      {
       "title": "Credits and practice",
-      "startSec": 825
+      "startSec": 945
      }
     ]
    }
@@ -15053,10 +17025,10 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
     ]
    },
    "deep": {
-    "durationSec": 828,
-    "bytes": 17877934,
-    "slides": 19,
-    "words": 1930,
+    "durationSec": 945,
+    "bytes": 20453460,
+    "slides": 22,
+    "words": 2214,
     "chapters": [
      {
       "title": "Title and outcome",
@@ -15064,7 +17036,7 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
      },
      {
       "title": "New formats, new viewing jobs",
-      "startSec": 13
+      "startSec": 14
      },
      {
       "title": "Staged versus documentary",
@@ -15072,7 +17044,7 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
      },
      {
       "title": "Sherman, Untitled Film Still #21",
-      "startSec": 103
+      "startSec": 104
      },
      {
       "title": "Photography claims the wall",
@@ -15080,7 +17052,7 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
      },
      {
       "title": "Pop questions, new stakes",
-      "startSec": 197
+      "startSec": 198
      },
      {
       "title": "Time enters the object museum",
@@ -15092,27 +17064,27 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
      },
      {
       "title": "The room is the work",
-      "startSec": 340
+      "startSec": 341
      },
      {
       "title": "Relational aesthetics",
-      "startSec": 388
+      "startSec": 389
      },
      {
       "title": "Bishop and Kester",
-      "startSec": 436
+      "startSec": 437
      },
      {
       "title": "What survives the exhibition",
-      "startSec": 489
+      "startSec": 490
      },
      {
       "title": "Copyright and participant claims",
-      "startSec": 533
+      "startSec": 534
      },
      {
       "title": "Three formats compared",
-      "startSec": 580
+      "startSec": 581
      },
      {
       "title": "Mapping a dark room",
@@ -15120,19 +17092,31 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
      },
      {
       "title": "A meal as a hard case",
-      "startSec": 673
+      "startSec": 674
      },
      {
-      "title": "Writing the Sherman–Viola comparison",
+      "title": "Writing the Sherman\u2013Viola comparison",
       "startSec": 725
      },
      {
-      "title": "Looking exercise: format and duration",
+      "title": "Thinking like Sherman's film crew",
       "startSec": 767
      },
      {
+      "title": "A critic is not a witness",
+      "startSec": 807
+     },
+     {
+      "title": "Rebuilt: still the same work?",
+      "startSec": 850
+     },
+     {
+      "title": "Looking exercise: format and duration",
+      "startSec": 883
+     },
+     {
       "title": "Credits and practice",
-      "startSec": 815
+      "startSec": 932
      }
     ]
    }
@@ -15188,10 +17172,10 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
     ]
    },
    "deep": {
-    "durationSec": 885,
-    "bytes": 19029568,
-    "slides": 19,
-    "words": 1925,
+    "durationSec": 1012,
+    "bytes": 21784320,
+    "slides": 22,
+    "words": 2220,
     "chapters": [
      {
       "title": "Title and outcome",
@@ -15199,7 +17183,7 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
      },
      {
       "title": "Who decides what is remembered",
-      "startSec": 11
+      "startSec": 12
      },
      {
       "title": "Before the Wall fell",
@@ -15207,7 +17191,7 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
      },
      {
       "title": "Remove, alter, or retain",
-      "startSec": 110
+      "startSec": 111
      },
      {
       "title": "Memory in democratic South Africa",
@@ -15215,7 +17199,7 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
      },
      {
       "title": "Testimony becomes public",
-      "startSec": 211
+      "startSec": 212
      },
      {
       "title": "Constitution Hill, Johannesburg",
@@ -15223,7 +17207,7 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
      },
      {
       "title": "The counter-monument",
-      "startSec": 309
+      "startSec": 310
      },
      {
       "title": "Gerz and Shalev-Gerz's vanishing column",
@@ -15239,7 +17223,7 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
      },
      {
       "title": "Photographs are authored too",
-      "startSec": 516
+      "startSec": 517
      },
      {
       "title": "Sites keep happening",
@@ -15247,27 +17231,39 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
      },
      {
       "title": "Comparing without merging histories",
-      "startSec": 614
+      "startSec": 615
      },
      {
       "title": "The column, stage by stage",
-      "startSec": 665
+      "startSec": 666
      },
      {
       "title": "When kept is not honored",
-      "startSec": 716
+      "startSec": 717
      },
      {
       "title": "Writing about Constitution Hill",
-      "startSec": 766
+      "startSec": 767
+     },
+     {
+      "title": "Four positions on an empty plan",
+      "startSec": 825
+     },
+     {
+      "title": "Matching each claim to its book",
+      "startSec": 867
+     },
+     {
+      "title": "Answering on the vanished column",
+      "startSec": 908
      },
      {
       "title": "Looking exercise: form, names, use",
-      "startSec": 824
+      "startSec": 951
      },
      {
       "title": "Credits and practice",
-      "startSec": 873
+      "startSec": 999
      }
     ]
    }
@@ -15323,10 +17319,10 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
     ]
    },
    "deep": {
-    "durationSec": 832,
-    "bytes": 18187751,
-    "slides": 19,
-    "words": 1919,
+    "durationSec": 956,
+    "bytes": 20888304,
+    "slides": 22,
+    "words": 2230,
     "chapters": [
      {
       "title": "Title and outcome",
@@ -15334,75 +17330,87 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
      },
      {
       "title": "Why these works and not others?",
-      "startSec": 12
+      "startSec": 13
      },
      {
       "title": "Circuits rather than national schools",
-      "startSec": 59
+      "startSec": 60
      },
      {
       "title": "The practical gates",
-      "startSec": 112
+      "startSec": 114
      },
      {
       "title": "Sponsorship sets conditions",
-      "startSec": 154
+      "startSec": 156
      },
      {
       "title": "What a price can tell you",
-      "startSec": 202
+      "startSec": 204
      },
      {
       "title": "The career ladder",
-      "startSec": 254
+      "startSec": 256
      },
      {
       "title": "Museums and the Benin Bronzes",
-      "startSec": 306
+      "startSec": 308
      },
      {
       "title": "Restitution frameworks and positions",
-      "startSec": 358
+      "startSec": 360
      },
      {
       "title": "Reading provenance labels",
-      "startSec": 412
+      "startSec": 413
      },
      {
       "title": "Rights shape what courses show",
-      "startSec": 460
+      "startSec": 462
      },
      {
       "title": "Beyond copyright: protocol and consent",
-      "startSec": 506
+      "startSec": 507
      },
      {
       "title": "Audit one exhibition page",
-      "startSec": 558
+      "startSec": 559
      },
      {
       "title": "Filters, differences, and limits",
-      "startSec": 603
+      "startSec": 604
      },
      {
       "title": "Where the plaque's story starts",
-      "startSec": 654
+      "startSec": 656
      },
      {
       "title": "Object, image, and claim",
-      "startSec": 691
+      "startSec": 693
      },
      {
       "title": "Who holds which position",
-      "startSec": 728
+      "startSec": 729
+     },
+     {
+      "title": "Walking the national pavilions",
+      "startSec": 771
+     },
+     {
+      "title": "Patterns are not case evidence",
+      "startSec": 811
+     },
+     {
+      "title": "Auditing a single object",
+      "startSec": 855
      },
      {
       "title": "Looking exercise and takeaway",
-      "startSec": 770
+      "startSec": 894
      },
      {
       "title": "Credits and practice",
-      "startSec": 818
+      "startSec": 942
      }
     ]
    }
@@ -15458,10 +17466,10 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
     ]
    },
    "deep": {
-    "durationSec": 842,
-    "bytes": 18307019,
-    "slides": 19,
-    "words": 1939,
+    "durationSec": 973,
+    "bytes": 21122840,
+    "slides": 22,
+    "words": 2246,
     "chapters": [
      {
       "title": "Title and outcome",
@@ -15469,75 +17477,87 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
      },
      {
       "title": "What system, at what cost?",
-      "startSec": 13
+      "startSec": 15
      },
      {
       "title": "Database, interface, software",
-      "startSec": 64
+      "startSec": 66
      },
      {
       "title": "Systems history and preservation",
-      "startSec": 113
+      "startSec": 115
      },
      {
       "title": "Questions for Pulse Room",
-      "startSec": 167
+      "startSec": 168
      },
      {
       "title": "Working with learning systems",
-      "startSec": 214
+      "startSec": 216
      },
      {
       "title": "Questions for Unsupervised",
-      "startSec": 266
+      "startSec": 268
      },
      {
       "title": "Costs and distributed authorship",
-      "startSec": 314
+      "startSec": 316
      },
      {
       "title": "What an NFT transfers",
-      "startSec": 368
+      "startSec": 370
      },
      {
       "title": "The boom and crash as history",
-      "startSec": 414
+      "startSec": 416
      },
      {
       "title": "Ecology and colonial history",
-      "startSec": 464
+      "startSec": 466
      },
      {
       "title": "Plastic as material and history",
-      "startSec": 513
+      "startSec": 514
      },
      {
       "title": "Draw the system diagram",
-      "startSec": 565
+      "startSec": 567
      },
      {
       "title": "Comparison and its limits",
-      "startSec": 612
+      "startSec": 614
      },
      {
       "title": "Pulse Room, link by link",
-      "startSec": 666
+      "startSec": 667
      },
      {
       "title": "Testing a wetland claim",
-      "startSec": 702
+      "startSec": 704
      },
      {
       "title": "Matching nodes for two systems",
-      "startSec": 739
+      "startSec": 741
+     },
+     {
+      "title": "Breaking the chain of ownership",
+      "startSec": 779
+     },
+     {
+      "title": "Restless output, different origins",
+      "startSec": 823
+     },
+     {
+      "title": "Evidence sized to the claim",
+      "startSec": 864
      },
      {
       "title": "Looking exercise and takeaway",
-      "startSec": 778
+      "startSec": 908
      },
      {
       "title": "Credits and practice",
-      "startSec": 827
+      "startSec": 958
      }
     ]
    }
