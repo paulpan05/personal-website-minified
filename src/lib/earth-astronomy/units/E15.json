@@ -1,0 +1,792 @@
+{
+ "id": "E15",
+ "slug": "sediment-production-transport-deposition",
+ "title": "Sediment: production, transport, deposition",
+ "half": "earth",
+ "sectionId": "earth-b",
+ "sectionTitle": "B. Minerals, rocks, petrology",
+ "prereqs": [
+  "E10"
+ ],
+ "accelerated": false,
+ "hours": 3,
+ "question": "How are grains made, moved, sorted, and finally deposited?",
+ "summary": "Weathering produces sediment whose size, shape and mineralogy record source and transport. Fluid competence, settling velocity and bed shear stress decide whether grains roll, saltate, or travel in suspension.",
+ "entry": {
+  "invitation": "A sand grain on a beach may have travelled from a mountain through rivers, wind and waves. Its size and rounding are a travel diary.",
+  "whyItMatters": "Sediment transport shapes rivers, coasts, reservoirs and habitats, and its deposits become the sedimentary record. Quantitative thresholds separate what a flow can move from what it must leave behind.",
+  "shortAnswer": "Sediment begins when weathering breaks rock physically and chemically, producing grains whose mineralogy reflects source rock and climate. Rivers, wind, ice and waves then sort those grains because moving a particle requires fluid forces to overcome its weight and cohesion. Coarse grains roll and saltate, meaning bounce along the bed in short hops, fine grains travel in suspension, and dissolved load moves invisibly. Settling velocity rises with grain size and density, so when flow slows, gravel drops first, then sand, then mud, producing graded bedding and downstream fining. The Shields criterion compares bed shear stress, the fluid drag force per unit bed area, with submerged grain weight to predict the threshold of motion. Deposition occurs wherever competence, the largest grain a flow can move, or capacity, the total load it can carry, falls: channel bars, floodplains, deltas, beaches and deep-sea fans. Texture therefore records process, but recycling of older sediment and mixing of sources can blur any single signal. Measuring grain size, composition and structures together therefore gives a far stronger process interpretation than any one texture considered in isolation from its setting.",
+  "canSay": [
+   "Grain size, sorting and rounding record transport energy and distance, imperfectly.",
+   "Threshold of motion is a force balance captured by the Shields number.",
+   "Deposition happens where flow competence or capacity declines."
+  ],
+  "shouldNotClaim": [
+   "Well-rounded grains always travelled far in one trip.",
+   "Mud means deep water in every setting.",
+   "Grain size alone identifies the depositional environment."
+  ],
+  "whereThisLands": "Sedimentology is applied fluid mechanics plus provenance: forces sort grains, and deposits preserve the sorting."
+ },
+ "claims": [
+  {
+   "id": "C01",
+   "claim": "Physical and chemical weathering produce sediment whose mineralogy reflects source and climate."
+  },
+  {
+   "id": "C02",
+   "claim": "Grain size on the phi scale and settling velocity, which increases with grain diameter and density contrast following Stokes law for fine grains, govern sorting."
+  },
+  {
+   "id": "C03",
+   "claim": "Bedload moves by rolling, sliding and saltation; suspended load is supported by turbulence."
+  },
+  {
+   "id": "C04",
+   "claim": "Shields number compares fluid shear stress to submerged grain weight at threshold of motion."
+  },
+  {
+   "id": "C05",
+   "claim": "Competence is the largest grain a flow can move; capacity is total load it can carry."
+  },
+  {
+   "id": "C06",
+   "claim": "Sorting improves with selective transport and deposition; poor sorting signals rapid dumping or mixed sources."
+  },
+  {
+   "id": "C07",
+   "claim": "Downstream fining results from selective deposition and abrasion along transport paths."
+  },
+  {
+   "id": "C08",
+   "claim": "Cohesion makes clay hard to erode despite tiny grain size, producing a U-shaped Hjulstrom curve."
+  },
+  {
+   "id": "C09",
+   "claim": "Wind moves sand by saltation and dust in suspension, with lower density requiring higher velocities."
+  },
+  {
+   "id": "C10",
+   "claim": "Glaciers transport unsorted debris of all sizes and deposit till."
+  },
+  {
+   "id": "C11",
+   "claim": "Depositional sites occur where energy falls: bars, floodplains, deltas, fans and basins."
+  },
+  {
+   "id": "C12",
+   "claim": "Provenance uses mineralogy and detrital ages, complicated by recycling."
+  }
+ ],
+ "sections": [
+  {
+   "id": "mechanism",
+   "title": "Production: weathering makes grains",
+   "bullets": [
+    {
+     "text": "Physical weathering by frost wedging, thermal stress and unloading fractures rock into angular fragments, while chemical weathering hydrolyses feldspar to clay and dissolves carbonate. Warm, wet climates therefore yield quartz- and clay-rich sediment, whereas cold or arid climates preserve feldspar and rock fragments closer to source composition.",
+     "claimIds": [
+      "C01"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "earle-physical-geology-2e",
+       "locator": "chapter on weathering and sediment production"
+      }
+     ]
+    },
+    {
+     "text": "Quartz survives because it is hard, lacks cleavage, and resists hydrolysis at surface conditions, so mature sands become quartz-rich even from feldspar-rich granite. Olivine and pyroxene weather fastest in the Goldich dissolution series, roughly reversing Bowen's crystallization order, and rarely survive long transport in humid climates.",
+     "claimIds": [
+      "C01"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "marshak-earth-7e",
+       "locator": "chapter on weathering and sedimentary rocks"
+      }
+     ]
+    },
+    {
+     "text": "Grain size uses the phi scale, phi equals negative log base two of diameter in millimetres, so 1 millimetre sand is 0 phi and 0.0625 millimetre silt is 4 phi. Each phi step halves diameter, matching the logarithmic way transport processes sort particles across orders of magnitude.",
+     "claimIds": [
+      "C02"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "earle-physical-geology-2e",
+       "locator": "chapter on sedimentary textures and grain size"
+      }
+     ]
+    },
+    {
+     "text": "Soil and regolith store sediment for thousands to millions of years before erosion exports it, decoupling production from deposition in time. A river's load today may record past climates and stored hillslope material as much as present bedrock weathering rates.",
+     "claimIds": [
+      "C01",
+      "C12"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "marshak-earth-7e",
+       "locator": "chapter on weathering, soils and erosion"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "evidence",
+   "title": "Transport mechanics",
+   "bullets": [
+    {
+     "text": "For fine grains, Stokes settling velocity equals two ninths times density contrast times gravity times radius squared, divided by fluid viscosity. A 0.02 millimetre silt grain settles near 0.3 millimetres per second in water, taking hours to fall one metre, while 0.2 millimetre sand settles near 2 centimetres per second.",
+     "claimIds": [
+      "C02"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "earle-physical-geology-2e",
+       "locator": "chapter on sediment transport and settling"
+      }
+     ]
+    },
+    {
+     "text": "The Shields number, tau divided by density contrast times gravity times diameter, reaches roughly 0.03 to 0.06 at threshold of motion for sand and gravel. Doubling grain diameter therefore roughly doubles the bed shear stress, and hence flow depth-slope product, needed to move it.",
+     "claimIds": [
+      "C04"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "marshak-earth-7e",
+       "locator": "chapter on rivers and sediment transport"
+      }
+     ]
+    },
+    {
+     "text": "Bedload grains roll, slide and saltate within a few grain diameters of the bed, moving intermittently at a fraction of flow speed. Suspended load is held up when turbulent upward velocities rival settling velocity, quantified by the Rouse number, so silt and clay can travel hundreds of kilometres in one flood.",
+     "claimIds": [
+      "C03"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "earle-physical-geology-2e",
+       "locator": "chapter on fluvial transport processes"
+      }
+     ]
+    },
+    {
+     "text": "Competence and capacity differ: a steep, clear mountain stream may move boulders, showing high competence, yet carry little total load, while a large lowland river moves only sand but millions of tonnes per year. Confusing the two misreads both modern rivers and ancient conglomerates.",
+     "claimIds": [
+      "C05"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "marshak-earth-7e",
+       "locator": "chapter on stream competence and capacity"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "quantitative",
+   "title": "Sorting, fining and special fluids",
+   "bullets": [
+    {
+     "text": "Sorting measures spread of grain sizes: beach and dune sands are well sorted because waves and wind repeatedly winnow fines, while debris-flow and glacial deposits are poorly sorted because the transporting medium supports all sizes at once and dumps them together when it stops.",
+     "claimIds": [
+      "C06"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "earle-physical-geology-2e",
+       "locator": "chapter on sedimentary textures and sorting"
+      }
+     ]
+    },
+    {
+     "text": "Rivers fine downstream because the coarsest fraction deposits first as slope and competence decline, and abrasion chips grains en route. Grain size commonly halves over kilometres to tens of kilometres downstream, but tributary inputs can reset the trend by injecting coarse local sediment.",
+     "claimIds": [
+      "C07"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "marshak-earth-7e",
+       "locator": "chapter on fluvial systems and downstream fining"
+      }
+     ]
+    },
+    {
+     "text": "Clay is hard to erode despite tiny size because electrochemical cohesion and consolidation bind particles, so the Hjulstrom curve rises again below about 0.05 millimetres. Once suspended, however, clay settles extremely slowly and deposits only in quiet water or by flocculation in estuaries.",
+     "claimIds": [
+      "C08"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "earle-physical-geology-2e",
+       "locator": "chapter on erosion thresholds and mud deposition"
+      }
+     ]
+    },
+    {
+     "text": "Air is about 800 times less dense than water, so wind needs velocities near 5 metres per second to saltate 0.2 millimetre sand, yet dust finer than 0.02 millimetres can cross oceans in suspension. Ice, by contrast, carries boulders and clay together and deposits unsorted till with striated clasts.",
+     "claimIds": [
+      "C09",
+      "C10"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "marshak-earth-7e",
+       "locator": "chapter on wind and glacial transport"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "limits",
+   "title": "Deposition and reading deposits",
+   "bullets": [
+    {
+     "text": "Deposition occurs where competence or capacity falls: point bars on inner bends, levees and floodplains during overbank flow, deltas where rivers meet standing water, and submarine fans where turbidity currents decelerate. Each site pairs a grain-size trend with structures such as cross-bedding or grading.",
+     "claimIds": [
+      "C11"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "earle-physical-geology-2e",
+       "locator": "chapter on depositional environments"
+      }
+     ]
+    },
+    {
+     "text": "Graded bedding, coarse at base fining upward, records waning flow from a single event such as a turbidity current or flood. Reverse grading suggests waxing flow or grain-flow sieving, so grading direction is process evidence, not merely a size description.",
+     "claimIds": [
+      "C11"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "marshak-earth-7e",
+       "locator": "chapter on sedimentary structures"
+      }
+     ]
+    },
+    {
+     "text": "Provenance analysis combines heavy minerals, feldspar content, rock fragments and detrital zircon age spectra to fingerprint source terranes. Recycling complicates it: a quartz arenite may record several sedimentary cycles, and its zircons date ultimate crystallization, not the last mountain range eroded.",
+     "claimIds": [
+      "C12"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "earle-physical-geology-2e",
+       "locator": "chapter on sediment provenance"
+      }
+     ]
+    },
+    {
+     "text": "Human activity now moves sediment at geologic scale: dams trap roughly a fifth to a third of global river sediment flux, starving deltas, while agriculture and construction accelerate erosion. Modern budgets must separate natural transport from this managed redistribution when interpreting coastal change.",
+     "claimIds": [
+      "C11",
+      "C05"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "marshak-earth-7e",
+       "locator": "chapter on humans and sediment budgets"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "diagrams": [
+  {
+   "id": "d1",
+   "title": "Hjulstrom diagram",
+   "kind": "plot",
+   "spec": "x: grain diameter mm log scale 0.001-100 (log declared); y: mean flow velocity cm/s log scale 0.1-1000; erosion-threshold curve through approximate points (diameter mm, velocity cm/s): (0.001, 100), (0.01, 60), (0.1, 25), (1, 30), (10, 100), (100, 300), minimum near 0.1-1 mm; deposition-threshold curve below it through (0.001, 0.1), (0.01, 0.5), (0.1, 5), (1, 20), (10, 80); fields erosion/transport/deposition; curves schematic after Hjulstrom",
+   "alt": "Sand moves easiest; clay resists erosion through cohesion but settles slowest."
+  },
+  {
+   "id": "d2",
+   "title": "Settling velocity curve",
+   "kind": "plot",
+   "spec": "x: diameter mm log 0.001-10; y: settling velocity m/s log 1e-6 to 1; Stokes line v = (2/9)(2650-1000)(9.81) r^2 / 0.001 for fine grains, slope 2 on log-log axes, bending below that line in the drag regime for sand and gravel; mark silt 0.02 mm near 0.00036 m/s, sand 0.2 mm near 0.02 m/s observed",
+   "alt": "Settling speed spans orders of magnitude, driving sorting and graded bedding."
+  }
+ ],
+ "practice": {
+  "title": "Can this flow move the gravel?",
+  "prompt": "A stream has bed shear stress 12 Pa. Quartz gravel diameter 40 mm, densities 2650 and 1000 kg/m3, Shields threshold 0.045. Compute critical stress and state whether gravel moves; then give settling implication for 0.02 mm silt using Stokes result from code.",
+  "checker": {
+   "type": "numeric",
+   "expected": 29.1,
+   "tolerance": 2.0,
+   "unit": "Pa"
+  },
+  "rubric": [
+   "Computes critical stress near 29 Pa",
+   "Concludes 12 Pa cannot move 40 mm gravel",
+   "Notes silt settles slowly and travels in suspension",
+   "States threshold uncertainty"
+  ],
+  "solution": "tau_c=0.045*1650*9.81*0.04=29 Pa > 12 Pa, so gravel stays. Silt Stokes velocity about 0.00036 m/s, so turbulence keeps it suspended far downstream. Threshold varies with packing and shape, roughly 0.03-0.06."
+ },
+ "cards": [
+  {
+   "id": "k1",
+   "front": "Phi scale definition?",
+   "back": "phi = -log2(diameter in mm); each step halves diameter.",
+   "claimIds": [
+    "C02"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "earle-physical-geology-2e",
+     "locator": "section on grain size, the phi scale and settling velocity"
+    }
+   ]
+  },
+  {
+   "id": "k2",
+   "front": "Stokes settling depends on?",
+   "back": "Radius squared, density contrast, gravity, inverse viscosity.",
+   "claimIds": [
+    "C02"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "earle-physical-geology-2e",
+     "locator": "section on grain size, the phi scale and settling velocity"
+    }
+   ]
+  },
+  {
+   "id": "k3",
+   "front": "Shields number meaning?",
+   "back": "Bed shear stress normalized by submerged grain weight; threshold ~0.03-0.06.",
+   "claimIds": [
+    "C04"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "marshak-earth-7e",
+     "locator": "section on the Shields criterion and threshold of motion"
+    }
+   ]
+  },
+  {
+   "id": "k4",
+   "front": "Competence vs capacity?",
+   "back": "Largest movable grain vs total load carried.",
+   "claimIds": [
+    "C05"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "marshak-earth-7e",
+     "locator": "section on stream competence and capacity"
+    }
+   ]
+  },
+  {
+   "id": "k5",
+   "front": "Why is clay hard to erode?",
+   "back": "Cohesion and consolidation bind fine particles despite small size.",
+   "claimIds": [
+    "C08"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "earle-physical-geology-2e",
+     "locator": "section on clay cohesion and the Hjulstrom curve"
+    }
+   ]
+  },
+  {
+   "id": "k6",
+   "front": "Well-sorted deposit implies?",
+   "back": "Selective winnowing by waves/wind or repeated reworking.",
+   "claimIds": [
+    "C06"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "earle-physical-geology-2e",
+     "locator": "section on sorting of sediment"
+    }
+   ]
+  },
+  {
+   "id": "k7",
+   "front": "Poorly sorted deposit implies?",
+   "back": "Rapid dumping by ice or debris flow supporting all sizes.",
+   "claimIds": [
+    "C06",
+    "C10"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "earle-physical-geology-2e",
+     "locator": "section on sorting of sediment"
+    }
+   ]
+  },
+  {
+   "id": "k8",
+   "front": "Downstream fining causes?",
+   "back": "Selective deposition of coarse grains plus abrasion; tributaries can reset it.",
+   "claimIds": [
+    "C07"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "marshak-earth-7e",
+     "locator": "section on downstream fining in rivers"
+    }
+   ]
+  },
+  {
+   "id": "k9",
+   "front": "Graded bedding records?",
+   "back": "Waning flow of a single event, coarse base to fine top.",
+   "claimIds": [
+    "C11"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "earle-physical-geology-2e",
+     "locator": "section on depositional environments"
+    }
+   ]
+  },
+  {
+   "id": "k10",
+   "front": "Recycling complicates provenance how?",
+   "back": "Grains and zircon ages may record older sedimentary cycles, not immediate source.",
+   "claimIds": [
+    "C12"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "earle-physical-geology-2e",
+     "locator": "section on sediment provenance and recycling"
+    }
+   ]
+  },
+  {
+   "id": "k11",
+   "front": "How does wind move sand and dust?",
+   "back": "Sand saltates in bouncing hops near the ground; dust finer than about 0.02 mm travels in suspension and can cross oceans.",
+   "claimIds": [
+    "C09"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "marshak-earth-7e",
+     "locator": "section on wind transport of sand and dust"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "q1",
+   "question": "A 0.25 mm grain has phi value of:",
+   "options": [
+    "Plus two phi",
+    "Minus two phi",
+    "Zero phi units",
+    "Plus four phi"
+   ],
+   "answerIndex": 0,
+   "explanation": "-log2(0.25)=2.",
+   "claimIds": [
+    "C02"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "earle-physical-geology-2e",
+     "locator": "section on grain size, the phi scale and settling velocity"
+    }
+   ]
+  },
+  {
+   "id": "q2",
+   "question": "Critical Shields stress doubles when:",
+   "options": [
+    "Viscosity doubles",
+    "Depth halves",
+    "Diameter doubles",
+    "Slope is zero"
+   ],
+   "answerIndex": 2,
+   "explanation": "tau_c scales linearly with grain diameter.",
+   "claimIds": [
+    "C04"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "marshak-earth-7e",
+     "locator": "section on the Shields criterion and threshold of motion"
+    }
+   ]
+  },
+  {
+   "id": "q3",
+   "question": "Silt travels far in rivers mainly because:",
+   "options": [
+    "It is very dense",
+    "It rolls on bed",
+    "Cohesion pushes it",
+    "Settling is slow"
+   ],
+   "answerIndex": 3,
+   "explanation": "Turbulence easily exceeds its tiny settling velocity.",
+   "claimIds": [
+    "C02",
+    "C03"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "earle-physical-geology-2e",
+     "locator": "section on grain size, the phi scale and settling velocity"
+    }
+   ]
+  },
+  {
+   "id": "q4",
+   "question": "Poorly sorted till indicates transport by:",
+   "options": [
+    "Wind saltation",
+    "Glacier ice",
+    "Beach swash",
+    "Clear stream"
+   ],
+   "answerIndex": 1,
+   "explanation": "Ice supports all sizes and dumps them together.",
+   "claimIds": [
+    "C10"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "marshak-earth-7e",
+     "locator": "section on glacial transport and till"
+    }
+   ]
+  },
+  {
+   "id": "q5",
+   "question": "Quartz dominates mature sand because it:",
+   "options": [
+    "Dissolves quickly",
+    "Resists weathering",
+    "Forms from clay",
+    "Is very soluble"
+   ],
+   "answerIndex": 1,
+   "explanation": "Hardness, no cleavage and chemical resistance aid survival.",
+   "claimIds": [
+    "C01"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "earle-physical-geology-2e",
+     "locator": "section on weathering and sediment production"
+    }
+   ]
+  },
+  {
+   "id": "q6",
+   "question": "Competence describes:",
+   "options": [
+    "Total annual sediment load",
+    "Water discharge",
+    "Largest movable grain",
+    "Sediment colour"
+   ],
+   "answerIndex": 2,
+   "explanation": "Competence is maximum grain size moved.",
+   "claimIds": [
+    "C05"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "marshak-earth-7e",
+     "locator": "section on stream competence and capacity"
+    }
+   ]
+  },
+  {
+   "id": "q7",
+   "question": "Reverse grading most likely records:",
+   "options": [
+    "Waning flow only",
+    "Deep burial",
+    "Waxing flow energy",
+    "Wind erosion"
+   ],
+   "answerIndex": 2,
+   "explanation": "Increasing energy deposits coarser grains upward.",
+   "claimIds": [
+    "C11"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "earle-physical-geology-2e",
+     "locator": "section on depositional environments"
+    }
+   ]
+  },
+  {
+   "id": "q8",
+   "question": "Dams affect deltas mainly by:",
+   "options": [
+    "Trapping sediment",
+    "Adding sediment",
+    "Raising sea level",
+    "Making sand coarser"
+   ],
+   "answerIndex": 0,
+   "explanation": "Reservoir trapping starves downstream deltas.",
+   "claimIds": [
+    "C11",
+    "C05"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "usgs",
+     "locator": "sediment transport and reservoir sedimentation data"
+    }
+   ]
+  }
+ ],
+ "coverage": [
+  {
+   "claimId": "C01",
+   "cardIds": [],
+   "quizIds": [
+    "q5"
+   ]
+  },
+  {
+   "claimId": "C02",
+   "cardIds": [
+    "k1",
+    "k2"
+   ],
+   "quizIds": [
+    "q1",
+    "q3"
+   ]
+  },
+  {
+   "claimId": "C03",
+   "cardIds": [],
+   "quizIds": [
+    "q3"
+   ]
+  },
+  {
+   "claimId": "C04",
+   "cardIds": [
+    "k3"
+   ],
+   "quizIds": [
+    "q2"
+   ]
+  },
+  {
+   "claimId": "C05",
+   "cardIds": [
+    "k4"
+   ],
+   "quizIds": [
+    "q6",
+    "q8"
+   ]
+  },
+  {
+   "claimId": "C06",
+   "cardIds": [
+    "k6",
+    "k7"
+   ],
+   "quizIds": []
+  },
+  {
+   "claimId": "C07",
+   "cardIds": [
+    "k8"
+   ],
+   "quizIds": []
+  },
+  {
+   "claimId": "C08",
+   "cardIds": [
+    "k5"
+   ],
+   "quizIds": []
+  },
+  {
+   "claimId": "C09",
+   "cardIds": [
+    "k11"
+   ],
+   "quizIds": []
+  },
+  {
+   "claimId": "C10",
+   "cardIds": [
+    "k7"
+   ],
+   "quizIds": [
+    "q4"
+   ]
+  },
+  {
+   "claimId": "C11",
+   "cardIds": [
+    "k9"
+   ],
+   "quizIds": [
+    "q7",
+    "q8"
+   ]
+  },
+  {
+   "claimId": "C12",
+   "cardIds": [
+    "k10"
+   ],
+   "quizIds": []
+  }
+ ],
+ "sources": [
+  {
+   "sourceId": "earle-physical-geology-2e",
+   "note": "Weathering, transport, textures"
+  },
+  {
+   "sourceId": "marshak-earth-7e",
+   "note": "Fluvial, wind and glacial transport"
+  },
+  {
+   "sourceId": "usgs",
+   "note": "Stream gauges and sediment data context"
+  }
+ ],
+ "datedFacts": [
+  {
+   "fact": "Dams trap roughly a fifth to a third of global river sediment flux, as assessed in Marshak 7e",
+   "asOf": "2022",
+   "sourceId": "marshak-earth-7e"
+  }
+ ],
+ "code": {
+  "language": "python",
+  "title": "Stokes settling and Shields threshold",
+  "code": "import numpy as np\ng=9.81; rho_s=2650; rho=1000; mu=1e-3\nfor d_mm in [0.005,0.02,0.05,0.2]:\n    r=d_mm*1e-3/2\n    v=2/9*(rho_s-rho)*g*r**2/mu\n    tau_c=0.045*(rho_s-rho)*g*d_mm*1e-3\n    print(d_mm,'mm  Stokes v=',round(v,5),'m/s  tau_c=',round(tau_c,3),'Pa')",
+  "explanation": "Stokes law is accurate for the fine grains listed; at 0.2 mm it already overpredicts, giving about 0.036 m/s against an observed settling speed near 0.02 m/s, because drag is no longer purely viscous."
+ }
+}

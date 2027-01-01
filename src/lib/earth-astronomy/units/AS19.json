@@ -1,0 +1,761 @@
+{
+ "id": "AS19",
+ "slug": "giant-planets-structure-weather-magnetospheres",
+ "title": "Giant planets: structure, weather, magnetospheres",
+ "half": "astronomy",
+ "sectionId": "astronomy-b",
+ "sectionTitle": "Solar system and planetary",
+ "prereqs": [
+  "AS14"
+ ],
+ "accelerated": true,
+ "hours": 3.5,
+ "question": "How do hydrogen-helium giants organise their interiors, storms, and magnetic fields, and why do Jupiter and Saturn radiate more heat than they receive?",
+ "summary": "Giant planets are mostly hydrogen and helium compressed to metallic states at depth, with weather driven by internal heat and rapid rotation. Their magnetospheres, powered by dynamos in conducting interiors, dwarf terrestrial ones.",
+ "entry": {
+  "invitation": "Jupiter is more than 300 times Earth's mass, yet it is mostly the lightest elements, hydrogen and helium, squeezed by their own weight.",
+  "whyItMatters": "Inside, hydrogen becomes a metal. Outside, storms larger than Earth rage for centuries. Both trace back to internal heat escaping through a rapidly rotating fluid planet.",
+  "shortAnswer": "Jupiter and Saturn are hydrogen-helium giants: gravity compresses hydrogen through molecular fluid into metallic hydrogen, an electrically conducting state that hosts the dynamo generating Jupiter's magnetic field, about 20,000 times Earth's dipole moment. Both planets emit more infrared energy than they absorb from sunlight; Jupiter radiates about 1.6 times absorbed power, Saturn about 1.9 times, powered by slow contraction and, in Saturn, helium rain sinking through hydrogen. Rapid rotation, under 11 hours, organises weather into bands and long-lived vortices such as the Great Red Spot, a storm wider than Earth persisting for centuries. Winds reach hundreds of metres per second, driven by internal heat flux and Coriolis forces rather than sunlight alone. Vast magnetospheres trap charged particles in intense radiation belts, and volcanic Io feeds Jupiter's magnetosphere with plasma. Spacecraft gravity, magnetic, and microwave measurements keep revising giant-planet interiors, so the picture is quantitative but not finished: each new orbiter measurement narrows how much heavy material the giants contain and where it sits.",
+  "canSay": [
+   "Metallic hydrogen at depth conducts electricity and hosts the dynamo.",
+   "Jupiter and Saturn emit more energy than they absorb from the Sun.",
+   "Rapid rotation organises weather into bands and long-lived vortices.",
+   "Internal heat, not sunlight, drives much of giant-planet weather."
+  ],
+  "shouldNotClaim": [
+   "That giant planets have solid surfaces beneath their clouds.",
+   "That the Great Red Spot is a permanent, unchanging feature.",
+   "That magnetosphere size alone determines radiation hazard."
+  ],
+  "whereThisLands": "Giants are fluid, self-heating worlds where pressure creates new states of matter and rotation sculpts the weather."
+ },
+ "claims": [
+  {
+   "id": "C01",
+   "claim": "Hydrogen becomes metallic at megabar pressures inside Jupiter and Saturn, enabling dynamo action."
+  },
+  {
+   "id": "C02",
+   "claim": "Jupiter emits about 1.6 times and Saturn about 1.9 times the solar power they absorb."
+  },
+  {
+   "id": "C03",
+   "claim": "Helium rain in Saturn releases gravitational energy and depletes atmospheric helium."
+  },
+  {
+   "id": "C04",
+   "claim": "Rapid rotation and internal heat flux organise banded jets and long-lived vortices."
+  },
+  {
+   "id": "C05",
+   "claim": "Great Red Spot longevity reflects vortex dynamics in a deep, weakly damped atmosphere."
+  },
+  {
+   "id": "C06",
+   "claim": "Giant-planet winds reach hundreds of metres per second, measured by cloud tracking and gravity data."
+  },
+  {
+   "id": "C07",
+   "claim": "Jupiter's magnetic dipole moment is roughly 20,000 times Earth's, tilted about 10 degrees from spin axis."
+  },
+  {
+   "id": "C08",
+   "claim": "Io's volcanic plasma loading drives Jupiter's magnetospheric dynamics and aurorae."
+  },
+  {
+   "id": "C09",
+   "claim": "Gravity harmonics from Juno and Cassini constrain interior density distribution and core dilution."
+  },
+  {
+   "id": "C10",
+   "claim": "Zonal wind depth differs between Jupiter and Saturn, inferred from gravity signatures."
+  }
+ ],
+ "sections": [
+  {
+   "id": "mechanism",
+   "title": "Interiors: hydrogen under pressure",
+   "bullets": [
+    {
+     "text": "Jupiter's interior reaches pressures of tens of megabars and temperatures near 20,000 kelvin at the centre. Hydrogen transitions from molecular gas to liquid, then to metallic hydrogen where electrons move freely; this conducting fluid, convecting under internal heat, generates the magnetic field through dynamo action analogous to Earth's core but vastly larger.",
+     "claimIds": [
+      "C01"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "depater-lissauer-2e",
+       "locator": "ch. on metallic hydrogen and giant-planet interiors"
+      }
+     ]
+    },
+    {
+     "text": "Saturn, at 95 Earth masses versus Jupiter's 318, is less compressed, with mean density only 0.69 grams per cubic centimetre, lower than water. Its metallic hydrogen region is smaller, and its magnetic field is weaker and almost perfectly aligned with the spin axis, an alignment dynamo theory struggles to reproduce because axisymmetric fields cannot be sustained by simple dynamos.",
+     "claimIds": [
+      "C01"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "depater-lissauer-2e",
+       "locator": "ch. on metallic hydrogen and giant-planet interiors"
+      }
+     ]
+    },
+    {
+     "text": "Both giants contain heavy elements amounting to perhaps 10 to 40 Earth masses, distributed as dilute cores and enriched envelopes rather than a neat rocky centre. Juno gravity harmonics reported from the prime mission require heavy elements spread through much of Jupiter's interior, revising simple core-plus-envelope models.",
+     "claimIds": [
+      "C09"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "lissauer-depater-2019",
+       "locator": "ch. on Juno and Cassini gravity results"
+      }
+     ]
+    },
+    {
+     "text": "Uranus and Neptune, treated next unit, differ: water, ammonia, and methane ices dominate over hydrogen-helium, so the giant-planet family splits into gas giants and ice giants with different interior physics, heat flow, and magnetic geometry. That split in recipe drives the next unit, where ice giants get their own treatment.",
+     "claimIds": [
+      "C01"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "depater-lissauer-2e",
+       "locator": "ch. on metallic hydrogen and giant-planet interiors"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "evidence",
+   "title": "Internal heat and weather",
+   "bullets": [
+    {
+     "text": "Energy balance proves internal heat: Jupiter emits about 1.6 times and Saturn about 1.9 times the solar power they absorb, an excess of several watts per square metre. For Jupiter the source is mainly slow gravitational contraction and cooling; for Saturn, helium droplets raining through hydrogen toward the centre release additional gravitational energy.",
+     "claimIds": [
+      "C02"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "depater-lissauer-2e",
+       "locator": "ch. on giant-planet energy balance"
+      }
+     ]
+    },
+    {
+     "text": "Atmospheric helium abundance supports helium rain: Saturn's atmosphere is depleted in helium relative to protosolar composition, consistent with helium separating and sinking, while Jupiter shows milder depletion because its interior is hotter. Neon depletion in Jupiter's atmosphere fits neon dissolving into helium droplets and being carried down.",
+     "claimIds": [
+      "C03"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "lissauer-depater-2019",
+       "locator": "ch. on helium rain in Saturn"
+      }
+     ]
+    },
+    {
+     "text": "Weather is banded by rapid rotation: Jupiter spins in 9.9 hours and Saturn in 10.7 hours, so Coriolis forces organise convection into alternating jets with wind speeds up to about 150 metres per second on Jupiter and 400 metres per second on Saturn. Cloud colours trace ammonia, ammonium hydrosulphide, and water cloud decks at different depths.",
+     "claimIds": [
+      "C04"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "depater-lissauer-2e",
+       "locator": "ch. on giant-planet weather and jets"
+      }
+     ]
+    },
+    {
+     "text": "The Great Red Spot, an anticyclonic vortex wider than Earth, has been observed continuously since 1831 and probably longer, though it is shrinking. Its longevity reflects the absence of a solid surface to dissipate energy and the depth of the circulation; Juno microwave data show the storm extends hundreds of kilometres down.",
+     "claimIds": [
+      "C05"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "depater-lissauer-2e",
+       "locator": "ch. on Great Red Spot"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "quantitative",
+   "title": "Magnetospheres and plasma",
+   "bullets": [
+    {
+     "text": "Jupiter's magnetic dipole moment is about 20,000 times Earth's, tilted roughly 10 degrees from the rotation axis, and its magnetosphere extends millions of kilometres sunward and far down the solar-wind tail. Charged particles trapped in its radiation belts reach energies hazardous to spacecraft, requiring Juno's polar orbit and shielded electronics vault.",
+     "claimIds": [
+      "C07"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "depater-lissauer-2e",
+       "locator": "ch. on Jupiter magnetic field"
+      }
+     ]
+    },
+    {
+     "text": "Io orbits inside Jupiter's magnetosphere and loses about a tonne per second of volcanic sulphur and oxygen plasma, which ionises and forms a torus, then spreads outward, driving magnetospheric dynamics. The interaction powers aurorae brighter than Earth's and a radio emission detectable from ground-based telescopes.",
+     "claimIds": [
+      "C08"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "lissauer-depater-2019",
+       "locator": "ch. on Io plasma torus and magnetosphere"
+      }
+     ]
+    },
+    {
+     "text": "Saturn's magnetosphere is smaller and driven more by Enceladus water-group plasma and solar wind, with a nearly axisymmetric field. Ring particles and moons absorb radiation-belt particles, carving gaps, so magnetosphere structure records the whole satellite system, not just the planet's dynamo.",
+     "claimIds": [
+      "C07"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "depater-lissauer-2e",
+       "locator": "ch. on Jupiter magnetic field"
+      }
+     ]
+    },
+    {
+     "text": "Wind depth is measurable through gravity: Juno found Jupiter's zonal winds extend about 3,000 kilometres deep before decaying, while Cassini's Grand Finale orbits in 2017 showed Saturn's winds reach roughly 9,000 kilometres. Deep winds imply interior dynamics, not a thin weather layer, organise the visible bands.",
+     "claimIds": [
+      "C06",
+      "C10"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "lissauer-depater-2019",
+       "locator": "ch. on giant-planet wind speeds and depths"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "limits",
+   "title": "Uncertainties in giant interiors",
+   "bullets": [
+    {
+     "text": "Equations of state for hydrogen-helium mixtures at megabar pressures and thousands of kelvin rely on laboratory shock experiments and theory extrapolation; uncertainties there map directly into inferred heavy-element masses, which is why Jupiter's core mass estimates span tens of Earth masses.",
+     "claimIds": [
+      "C09"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "lissauer-depater-2019",
+       "locator": "ch. on Juno and Cassini gravity results"
+      }
+     ]
+    },
+    {
+     "text": "Formation location and migration history remain entangled with interior composition: envelope metallicity several times solar suggests accretion of icy planetesimals, but where and when that enrichment happened depends on disk chemistry and migration path, neither directly observable now. Population statistics, not single planets, are what break these degeneracies.",
+     "claimIds": [
+      "C09"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "lissauer-depater-2019",
+       "locator": "ch. on Juno and Cassini gravity results"
+      }
+     ]
+    },
+    {
+     "text": "Weather prediction on giants is statistical, not deterministic: storm lifetimes, jet stability, and Saturn's decades-long seasonal changes, including its north polar hexagon, are described by fluid dynamics but not forecast in detail. Long baselines from orbiters are still short compared with seasonal cycles of 12 to 30 Earth years.",
+     "claimIds": [
+      "C04",
+      "C05"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "depater-lissauer-2e",
+       "locator": "ch. on giant-planet weather and jets"
+      }
+     ]
+    },
+    {
+     "text": "Magnetosphere models couple dynamo, plasma sources, and solar wind in ways that are sensitive to poorly measured plasma transport rates. Radiation environments for future missions therefore carry wide error bars, especially at Uranus and Neptune, visited only by Voyager 2 flybys in the 1980s.",
+     "claimIds": [
+      "C07"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "depater-lissauer-2e",
+       "locator": "ch. on Jupiter magnetic field"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "diagrams": [
+  {
+   "id": "d1",
+   "title": "Giant planet energy balance",
+   "kind": "budget",
+   "spec": "Grouped bars for Jupiter and Saturn: absorbed solar power versus emitted infrared power in W/m^2 (Jupiter about 8.2 absorbed, 13.6 emitted; Saturn about 2.4 absorbed, 4.6 emitted), ratio labels 1.6 and 1.9; annotate internal heat flux as difference.",
+   "alt": "Both giants radiate substantially more than they absorb, proving internal heat sources."
+  },
+  {
+   "id": "d2",
+   "title": "Interior structure of Jupiter and Saturn",
+   "kind": "cross-section",
+   "spec": "Side-by-side cross-sections to scale: molecular hydrogen envelope, metallic hydrogen region, dilute heavy-element core; annotate pressure in megabars and temperature in kelvin at centre, magnetic field lines tilted 10 degrees for Jupiter and near-aligned for Saturn.",
+   "alt": "Metallic hydrogen hosts the dynamo; heavy elements are dilute, not a compact core."
+  }
+ ],
+ "practice": {
+  "title": "Internal heat from energy balance",
+  "prompt": "Given: Jupiter absorbs 8.2 W/m^2 of sunlight averaged over its surface and emits 13.6 W/m^2 in infrared; radius 69,900 km. Saturn absorbs 2.4 W/m^2 and emits 4.6 W/m^2; radius 58,200 km. (a) Compute internal heat flux for each planet in W/m^2. (b) Compute Jupiter's total internal power in watts using surface area 4πr^2. (c) State two physical sources of internal heat and which planet each favours.",
+  "checker": {
+   "type": "numeric",
+   "expected": 5.4,
+   "tolerance": 0.3,
+   "unit": "W/m^2 internal heat flux of Jupiter"
+  },
+  "rubric": [
+   "Internal flux computed as emitted minus absorbed for both planets",
+   "Total power computed with correct area and unit conversion",
+   "Contraction/cooling and helium rain identified",
+   "Saturn helium rain linked to atmospheric helium depletion"
+  ],
+  "solution": "(a) Jupiter internal flux is 13.6 − 8.2 = 5.4 W/m^2; Saturn is 4.6 − 2.4 = 2.2 W/m^2. (b) Jupiter area is 4π(6.99×10^7 m)^2 ≈ 6.1×10^16 m^2, so internal power ≈ 5.4 × 6.1×10^16 ≈ 3.3×10^17 W. (c) Slow gravitational contraction and cooling power Jupiter; helium rain, droplets of helium sinking through hydrogen and releasing gravitational energy, is especially important for Saturn, whose atmosphere is helium-depleted relative to protosolar composition."
+ },
+ "cards": [
+  {
+   "id": "k1",
+   "front": "What is metallic hydrogen and why does it matter?",
+   "back": "Hydrogen compressed to megabar pressures where electrons move freely; the conducting fluid hosts Jupiter's dynamo.",
+   "claimIds": [
+    "C01"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "openstax-astronomy-2e",
+     "locator": "ch. on metallic hydrogen and giant-planet interiors"
+    }
+   ]
+  },
+  {
+   "id": "k2",
+   "front": "How much more energy do Jupiter and Saturn emit than absorb?",
+   "back": "Jupiter about 1.6 times, Saturn about 1.9 times absorbed solar power.",
+   "claimIds": [
+    "C02"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "openstax-astronomy-2e",
+     "locator": "ch. on giant-planet energy balance"
+    }
+   ]
+  },
+  {
+   "id": "k3",
+   "front": "What is helium rain?",
+   "back": "Helium droplets separating and sinking through hydrogen in Saturn, releasing gravitational energy and depleting atmospheric helium.",
+   "claimIds": [
+    "C03"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "lissauer-depater-2019",
+     "locator": "ch. on helium rain in Saturn"
+    }
+   ]
+  },
+  {
+   "id": "k4",
+   "front": "Why is giant-planet weather banded?",
+   "back": "Rapid rotation (under 11 hours) plus internal heat flux organises convection into alternating zonal jets.",
+   "claimIds": [
+    "C04"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "openstax-astronomy-2e",
+     "locator": "ch. on giant-planet weather and jets"
+    }
+   ]
+  },
+  {
+   "id": "k5",
+   "front": "How long has the Great Red Spot persisted?",
+   "back": "Observed continuously since 1831; it is a deep anticyclonic vortex wider than Earth, currently shrinking.",
+   "claimIds": [
+    "C05"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "openstax-astronomy-2e",
+     "locator": "ch. on Great Red Spot"
+    }
+   ]
+  },
+  {
+   "id": "k6",
+   "front": "How strong is Jupiter's magnetic field versus Earth's?",
+   "back": "Dipole moment roughly 20,000 times Earth's, tilted about 10 degrees from the spin axis.",
+   "claimIds": [
+    "C07"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "openstax-astronomy-2e",
+     "locator": "ch. on Jupiter magnetic field"
+    }
+   ]
+  },
+  {
+   "id": "k7",
+   "front": "What feeds Jupiter's magnetosphere with plasma?",
+   "back": "Volcanic Io, losing about a tonne per second of sulphur and oxygen that ionises into a torus.",
+   "claimIds": [
+    "C08"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "lissauer-depater-2019",
+     "locator": "ch. on Io plasma torus and magnetosphere"
+    }
+   ]
+  },
+  {
+   "id": "k8",
+   "front": "What did Juno gravity data reveal about Jupiter's core?",
+   "back": "Heavy elements are dilute and spread through much of the interior, not a compact rocky core.",
+   "claimIds": [
+    "C09"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "lissauer-depater-2019",
+     "locator": "ch. on Juno and Cassini gravity results"
+    }
+   ]
+  },
+  {
+   "id": "k9",
+   "front": "How deep do Jupiter's and Saturn's zonal winds extend?",
+   "back": "About 3,000 km on Jupiter and roughly 9,000 km on Saturn, from gravity harmonics.",
+   "claimIds": [
+    "C10",
+    "C06"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "lissauer-depater-2019",
+     "locator": "ch. on zonal wind depth"
+    }
+   ]
+  },
+  {
+   "id": "k10",
+   "front": "Why is Saturn's aligned magnetic field puzzling?",
+   "back": "Near-perfect axisymmetry is hard to sustain in dynamo theory, which generally requires non-axisymmetric components.",
+   "claimIds": [
+    "C07"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "openstax-astronomy-2e",
+     "locator": "ch. on Jupiter magnetic field"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "q1",
+   "question": "Jupiter emitting 1.6 times the solar power it absorbs implies:",
+   "options": [
+    "Measurement error in solar flux",
+    "Reflection counted as emission",
+    "A large internal heat source",
+    "Heat stored from formation day only"
+   ],
+   "answerIndex": 2,
+   "explanation": "Excess infrared emission requires internal energy release.",
+   "claimIds": [
+    "C02"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "carroll-ostlie-2e",
+     "locator": "ch. on giant-planet energy balance"
+    }
+   ]
+  },
+  {
+   "id": "q2",
+   "question": "Metallic hydrogen inside Jupiter is important because it:",
+   "options": [
+    "Forms a solid surface beneath the visible storms",
+    "Reflects sunlight to space",
+    "Prevents helium from sinking",
+    "Conducts electricity and hosts the dynamo"
+   ],
+   "answerIndex": 3,
+   "explanation": "Convecting conducting fluid generates the magnetic field.",
+   "claimIds": [
+    "C01"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "carroll-ostlie-2e",
+     "locator": "ch. on metallic hydrogen and giant-planet interiors"
+    }
+   ]
+  },
+  {
+   "id": "q3",
+   "question": "Saturn's atmospheric helium depletion is evidence for:",
+   "options": [
+    "Escape of helium to space",
+    "Helium rain sinking toward the centre",
+    "Primordial helium-poor formation gas from the disk",
+    "Chemical reaction with ammonia"
+   ],
+   "answerIndex": 1,
+   "explanation": "Separated helium droplets sink, depleting the observable atmosphere.",
+   "claimIds": [
+    "C03"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "lissauer-depater-2019",
+     "locator": "ch. on helium rain in Saturn"
+    }
+   ]
+  },
+  {
+   "id": "q4",
+   "question": "Banded jets on giant planets are organised primarily by:",
+   "options": [
+    "Ocean currents beneath clouds",
+    "Tidal forces from large moons",
+    "Rapid rotation and internal heat flux",
+    "Magnetic field lines guiding the visible clouds"
+   ],
+   "answerIndex": 2,
+   "explanation": "Coriolis forces on a fast-rotating fluid planet produce zonal bands.",
+   "claimIds": [
+    "C04"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "carroll-ostlie-2e",
+     "locator": "ch. on giant-planet weather and jets"
+    }
+   ]
+  },
+  {
+   "id": "q5",
+   "question": "The Great Red Spot persists for centuries partly because:",
+   "options": [
+    "Io's plasma continuously drives it",
+    "It is anchored to a mountain range",
+    "Solar heating recreates it daily",
+    "There is no solid surface to dissipate its energy"
+   ],
+   "answerIndex": 3,
+   "explanation": "Deep circulation without surface friction decays very slowly.",
+   "claimIds": [
+    "C05"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "carroll-ostlie-2e",
+     "locator": "ch. on Great Red Spot"
+    }
+   ]
+  },
+  {
+   "id": "q6",
+   "question": "Io's main role in Jupiter's magnetosphere is:",
+   "options": [
+    "Shielding Jupiter from solar wind",
+    "Supplying volcanic plasma that drives dynamics",
+    "Generating Jupiter's magnetic field",
+    "Absorbing all radiation-belt particles near Io"
+   ],
+   "answerIndex": 1,
+   "explanation": "About a tonne per second of sulphur and oxygen plasma loads the magnetosphere.",
+   "claimIds": [
+    "C08"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "lissauer-depater-2019",
+     "locator": "ch. on Io plasma torus and magnetosphere"
+    }
+   ]
+  },
+  {
+   "id": "q7",
+   "question": "Juno gravity harmonics require Jupiter's heavy elements to be:",
+   "options": [
+    "Absent entirely from the interior",
+    "Concentrated in a tiny compact rocky core alone",
+    "Only in the visible cloud layer",
+    "Dilute and spread through much of the planet"
+   ],
+   "answerIndex": 3,
+   "explanation": "Interior models need an extended dilute core.",
+   "claimIds": [
+    "C09"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "lissauer-depater-2019",
+     "locator": "ch. on Juno and Cassini gravity results"
+    }
+   ]
+  },
+  {
+   "id": "q8",
+   "question": "Saturn's zonal winds extending about 9,000 km deep were inferred from:",
+   "options": [
+    "Cassini gravity measurements during Grand Finale orbits",
+    "Cloud tracking alone over one rotation",
+    "Radio occultations of the rings",
+    "Auroral brightness variations"
+   ],
+   "answerIndex": 0,
+   "explanation": "Gravity harmonics sense deep mass anomalies from winds.",
+   "claimIds": [
+    "C06"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "lissauer-depater-2019",
+     "locator": "ch. on giant-planet wind speeds and depths"
+    }
+   ]
+  }
+ ],
+ "coverage": [
+  {
+   "claimId": "C01",
+   "cardIds": [
+    "k1"
+   ],
+   "quizIds": [
+    "q2"
+   ]
+  },
+  {
+   "claimId": "C02",
+   "cardIds": [
+    "k2"
+   ],
+   "quizIds": [
+    "q1"
+   ]
+  },
+  {
+   "claimId": "C03",
+   "cardIds": [
+    "k3"
+   ],
+   "quizIds": [
+    "q3"
+   ]
+  },
+  {
+   "claimId": "C04",
+   "cardIds": [
+    "k4"
+   ],
+   "quizIds": [
+    "q4"
+   ]
+  },
+  {
+   "claimId": "C05",
+   "cardIds": [
+    "k5"
+   ],
+   "quizIds": [
+    "q5"
+   ]
+  },
+  {
+   "claimId": "C06",
+   "cardIds": [
+    "k9"
+   ],
+   "quizIds": [
+    "q8"
+   ]
+  },
+  {
+   "claimId": "C07",
+   "cardIds": [
+    "k6",
+    "k10"
+   ],
+   "quizIds": []
+  },
+  {
+   "claimId": "C08",
+   "cardIds": [
+    "k7"
+   ],
+   "quizIds": [
+    "q6"
+   ]
+  },
+  {
+   "claimId": "C09",
+   "cardIds": [
+    "k8"
+   ],
+   "quizIds": [
+    "q7"
+   ]
+  },
+  {
+   "claimId": "C10",
+   "cardIds": [
+    "k9"
+   ],
+   "quizIds": []
+  }
+ ],
+ "sources": [
+  {
+   "sourceId": "depater-lissauer-2e",
+   "note": "Planetary interiors, surfaces, and small-body background"
+  },
+  {
+   "sourceId": "lissauer-depater-2019",
+   "note": "Advanced planetary-science treatment; supports post-2015 mission and dynamics results cited here"
+  },
+  {
+   "sourceId": "openstax-astronomy-2e",
+   "note": "Introductory Solar System background and basic quantities"
+  },
+  {
+   "sourceId": "carroll-ostlie-2e",
+   "note": "General astrophysics background for definitions and order-of-magnitude checks"
+  }
+ ],
+ "datedFacts": [
+  {
+   "fact": "Cassini Grand Finale gravity data from 2017 indicate Saturn zonal winds extend about 9,000 kilometres deep",
+   "asOf": "2019",
+   "sourceId": "lissauer-depater-2019"
+  },
+  {
+   "fact": "Juno gravity data indicate Jupiter zonal winds extend about 3,000 kilometres deep",
+   "asOf": "2019",
+   "sourceId": "lissauer-depater-2019"
+  }
+ ],
+ "code": null,
+ "codeNaReason": "Registry marks AS19 diagram-only (D); the practice is a hand internal-heat estimate with worked-calculation layout in place of runnable code."
+}

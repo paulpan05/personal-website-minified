@@ -1,0 +1,773 @@
+{
+ "id": "E74",
+ "slug": "general-circulation-jets-storm-tracks",
+ "title": "General circulation, jets, storm tracks",
+ "half": "earth",
+ "sectionId": "earth-h",
+ "sectionTitle": "H. Atmosphere and weather",
+ "prereqs": [
+  "E70",
+  "E71"
+ ],
+ "accelerated": true,
+ "hours": 3.5,
+ "question": "Why does air circulate in cells, jets, and storm tracks rather than flowing straight from equator to poles?",
+ "summary": "Unequal solar heating drives poleward energy transport, but rotation organises it into Hadley cells, eddy-driven midlatitude flow, subtropical and eddy-driven jets, and storm tracks. Thermal wind balance links temperature gradients to jet strength, and baroclinic eddies carry much of the midlatitude transport.",
+ "entry": {
+  "invitation": "The tropics receive far more solar energy than the poles, yet the poles do not freeze without limit and the tropics do not boil.",
+  "whyItMatters": "The circulation that redistributes this energy sets prevailing winds, rain belts, deserts, jet streams, and where storms travel. Understanding it is the foundation for weather patterns, climate zones, and how circulation may shift as climate warms.",
+  "shortAnswer": "Earth absorbs more solar energy in the tropics than it emits to space there, and the reverse holds near the poles, so the atmosphere and oceans must transport several petawatts of energy poleward. In the tropics this is done partly by the Hadley circulation: air rises near the equator, moves poleward aloft, sinks in the subtropics around 30 degrees latitude, and returns as trade winds. Earth rotation deflects this flow, producing strong eastward jets where angular momentum concentrates. In midlatitudes a simple overturning cell cannot do the job because rotation and temperature gradients make the flow unstable, so travelling cyclones and anticyclones, the storm tracks, carry heat and moisture poleward and maintain the eddy-driven jet. The thermal wind relation ties the vertical shear of these jets to horizontal temperature gradients, so jets sit above strong temperature contrasts. Seasonal shifts of heating move the rain belt, jets, and storm tracks, while land–ocean contrasts and mountains distort the zonal pattern into monsoons and stationary waves.",
+  "canSay": [
+   "Poleward energy transport peaks at several petawatts in midlatitudes.",
+   "Hadley cells rise near the equator and sink near 30 degrees, bounding tropical rain and subtropical deserts.",
+   "Thermal wind balance links jet shear to horizontal temperature gradients.",
+   "Midlatitude eddies, not a smooth Ferrel cell, do most poleward heat transport there."
+  ],
+  "shouldNotClaim": [
+   "That the Ferrel cell is a simple thermally direct overturning like the Hadley cell.",
+   "That jets are fixed rivers of air that never shift or split.",
+   "That surface winds blow directly from high to low pressure in midlatitudes."
+  ],
+  "whereThisLands": "Rotation turns differential heating into cells, jets, and storm tracks; their positions organise climate zones and the weather systems studied next."
+ },
+ "claims": [
+  {
+   "id": "C01",
+   "claim": "Differential solar heating creates a top-of-atmosphere energy surplus in tropics and deficit at high latitudes requiring poleward transport."
+  },
+  {
+   "id": "C02",
+   "claim": "Hadley circulation rises near the equator, sinks in the subtropics, and returns equatorward as trade winds."
+  },
+  {
+   "id": "C03",
+   "claim": "Angular momentum conservation and Coriolis deflection produce subtropical jets near Hadley cell edges."
+  },
+  {
+   "id": "C04",
+   "claim": "Thermal wind balance relates vertical shear of geostrophic wind to horizontal temperature gradient."
+  },
+  {
+   "id": "C05",
+   "claim": "Baroclinic eddies in storm tracks transport heat and moisture poleward in midlatitudes."
+  },
+  {
+   "id": "C06",
+   "claim": "The eddy-driven jet is maintained by momentum fluxes from synoptic eddies, distinct from the subtropical jet."
+  },
+  {
+   "id": "C07",
+   "claim": "The intertropical convergence zone shifts seasonally toward the warmer hemisphere, moving tropical rainfall."
+  },
+  {
+   "id": "C08",
+   "claim": "Stationary waves from mountains and land–ocean heating distort zonal flow into regional climate patterns."
+  },
+  {
+   "id": "C09",
+   "claim": "Monsoons arise from seasonal land–ocean thermal contrast reversing low-level winds and rainfall."
+  },
+  {
+   "id": "C10",
+   "claim": "Storm tracks sit downstream of strong temperature gradients and oceanic western boundary currents."
+  },
+  {
+   "id": "C11",
+   "claim": "Circulation shifts under warming, such as Hadley expansion and poleward storm-track movement, carry regional uncertainty."
+  }
+ ],
+ "sections": [
+  {
+   "id": "mechanism",
+   "title": "Mechanism: heating, rotation, and angular momentum",
+   "bullets": [
+    {
+     "text": "Annual-mean absorbed solar radiation exceeds outgoing infrared by up to about 60 watts per square metre in the tropics, with deficits at high latitudes. The combined atmosphere–ocean system must export this surplus poleward, with total transport peaking near 5 to 6 petawatts around 35 degrees latitude in each hemisphere.",
+     "claimIds": [
+      "C01"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "wallace-hobbs-2e",
+       "locator": "chapters on general circulation, Hadley circulation, and monsoons"
+      }
+     ]
+    },
+    {
+     "text": "In the Hadley circulation, moist air converges and rises in the intertropical convergence zone, flows poleward in the upper troposphere, and subsides around 25 to 35 degrees latitude. Subsidence warms and dries air, helping maintain subtropical high pressure, trade winds below, and many of the world's great deserts.",
+     "claimIds": [
+      "C02"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "wallace-hobbs-2e",
+       "locator": "chapters on general circulation, Hadley circulation, and monsoons"
+      }
+     ]
+    },
+    {
+     "text": "Poleward-moving upper air conserves angular momentum about Earth's axis, so its eastward speed relative to the surface grows with latitude. This concentrates a subtropical jet near 30 degrees at about 200 hectopascals, with core speeds commonly 30 to 50 metres per second in the winter hemisphere.",
+     "claimIds": [
+      "C03"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "holton-hakim-5e",
+       "locator": "chapters on general circulation, jets, and eddy dynamics"
+      }
+     ]
+    },
+    {
+     "text": "Thermal wind balance states that geostrophic wind shear with height is proportional to horizontal temperature gradient. Where temperature falls poleward, westerly winds strengthen with height through the troposphere, so jets overlie frontal zones and weaken above the tropopause where the gradient reverses in the stratosphere.",
+     "claimIds": [
+      "C04"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "holton-hakim-5e",
+       "locator": "chapters on general circulation, jets, and eddy dynamics"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "evidence",
+   "title": "Evidence: climatologies, reanalysis, energy budgets",
+   "bullets": [
+    {
+     "text": "Satellite radiation budgets directly measure the tropical surplus and polar deficit, while reanalyses such as ERA5 compute the implied transport from winds and temperatures. The two estimates agree on peak transport within roughly half a petawatt, a strong check on the circulation's energetic role.",
+     "claimIds": [
+      "C01"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "ecmwf-era5",
+       "locator": "ERA5 reanalysis climatologies of winds, jets, and storm tracks"
+      }
+     ]
+    },
+    {
+     "text": "Climatological wind maps show trade winds, subtropical highs, midlatitude westerlies, and storm-track maxima of eddy kinetic energy over the North Pacific and North Atlantic. These maxima sit downstream of sharp sea-surface temperature gradients near the Kuroshio and Gulf Stream, linking ocean fronts to atmospheric storminess.",
+     "claimIds": [
+      "C10",
+      "C05"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "ecmwf-era5",
+       "locator": "ERA5 reanalysis climatologies of winds, jets, and storm tracks"
+      }
+     ]
+    },
+    {
+     "text": "Rainfall climatologies trace the intertropical convergence zone as a narrow wet band that migrates seasonally, reaching far north over South Asia in boreal summer. Its movement, driven by hemispheric heating contrasts, explains wet and dry seasons across the tropics better than local temperature alone.",
+     "claimIds": [
+      "C07",
+      "C09"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "wallace-hobbs-2e",
+       "locator": "chapters on general circulation, Hadley circulation, and monsoons"
+      }
+     ]
+    },
+    {
+     "text": "Upper-air analyses distinguish two jets that sometimes merge: the subtropical jet tied to Hadley outflow and the eddy-driven jet near 45 to 55 degrees tied to storm tracks. Their separation or merging changes weather regimes, blocking frequency, and the path of travelling cyclones for weeks at a time.",
+     "claimIds": [
+      "C06",
+      "C03"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "holton-hakim-5e",
+       "locator": "chapters on general circulation, jets, and eddy dynamics"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "quantitative",
+   "title": "Quantitative treatment: thermal wind and eddy fluxes",
+   "bullets": [
+    {
+     "text": "A temperature drop of 30 kelvin over 3,000 kilometres at midlatitudes implies thermal wind shear of roughly 3.5 metres per second per kilometre in the lower troposphere. Integrated through the troposphere, with the gradient weakening aloft, this builds westerlies of order 25 to 35 metres per second at jet level from weak surface winds.",
+     "claimIds": [
+      "C04"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "holton-hakim-5e",
+       "locator": "chapters on general circulation, jets, and eddy dynamics"
+      }
+     ]
+    },
+    {
+     "text": "Baroclinic eddies transport sensible heat poleward because warm air moves poleward and cold air equatorward in travelling waves. Peak eddy heat flux near 50 degrees latitude corresponds to several petawatts when integrated around a latitude circle and through the troposphere depth.",
+     "claimIds": [
+      "C05"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "holton-hakim-5e",
+       "locator": "chapters on general circulation, jets, and eddy dynamics"
+      }
+     ]
+    },
+    {
+     "text": "Eddy momentum fluxes converge into the eddy-driven jet core, accelerating westerlies against surface friction. This is why the midlatitude jet persists despite drag: storms themselves pump momentum into it, a feedback that also lets the jet shift latitude as eddy activity moves.",
+     "claimIds": [
+      "C06",
+      "C05"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "holton-hakim-5e",
+       "locator": "chapters on general circulation, jets, and eddy dynamics"
+      }
+     ]
+    },
+    {
+     "text": "Angular momentum reasoning gives an upper bound on subtropical jet speed: air leaving the equator with Earth's rotation speed would reach about 130 metres per second relative wind at 30 degrees if undiluted. Observed jets are weaker because eddies and mixing exchange momentum with surrounding air.",
+     "claimIds": [
+      "C03"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "holton-hakim-5e",
+       "locator": "chapters on general circulation, jets, and eddy dynamics"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "limits",
+   "title": "Limits, variability, and change",
+   "bullets": [
+    {
+     "text": "The Ferrel cell in zonal-mean streamfunctions is a statistical residual of eddy fluxes, not a thermally direct overturning a parcel follows. Treating it like the Hadley cell misleads: midlatitude air parcels move mainly with travelling cyclones, fronts, and anticyclones rather than a smooth meridional loop.",
+     "claimIds": [
+      "C05",
+      "C06"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "wallace-hobbs-2e",
+       "locator": "chapters on general circulation, Hadley circulation, and monsoons"
+      }
+     ]
+    },
+    {
+     "text": "Mountains such as the Rockies and Tibetan Plateau, plus land–ocean heating contrasts, excite stationary Rossby waves that anchor troughs and ridges. These waves explain why winters differ between eastern North America and western Europe at similar latitudes, and why zonal-mean theory alone cannot predict regional climate.",
+     "claimIds": [
+      "C08"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "holton-hakim-5e",
+       "locator": "chapters on general circulation, jets, and eddy dynamics"
+      }
+     ]
+    },
+    {
+     "text": "Monsoons are the seasonal extreme of land–ocean contrast: summer heating of Asia draws moist ocean air inland, reversing winter outflow and delivering most annual rainfall in months. Their timing and intensity vary with ocean temperatures, land snow, and aerosols, complicating prediction beyond the basic thermal mechanism.",
+     "claimIds": [
+      "C09",
+      "C07"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "wallace-hobbs-2e",
+       "locator": "chapters on general circulation, Hadley circulation, and monsoons"
+      }
+     ]
+    },
+    {
+     "text": "As climate warms, the IPCC Sixth Assessment Report finds the Hadley circulation has likely widened and storm tracks have shifted poleward in the Southern Hemisphere, with larger uncertainty in northern regions. Such shifts move rain belts and dry zones, but magnitudes vary among models and seasons.",
+     "claimIds": [
+      "C11",
+      "C02"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "ipcc-ar6",
+       "locator": "WG1 Ch.2 (changing state of the climate system) and Ch.8 (water cycle changes), large-scale circulation"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "diagrams": [
+  {
+   "id": "d1",
+   "title": "Meridional circulation and jets",
+   "kind": "cross-section",
+   "spec": "Latitude-height section, x latitude -60 to 60 deg, y pressure 1000 to 100 hPa (log). Streamfunction-style arrows: Hadley cells rising at equator sinking at +/-30 deg; weaker Ferrel residuals 30-60 deg. Jet cores marked at (30 deg,200 hPa,40 m/s) and (50 deg,300 hPa,30 m/s); ITCZ rain band at equator.",
+   "alt": "Hadley cells and subtropical jets sit near 30 degrees, while eddy-driven jets and storm tracks occupy midlatitudes."
+  },
+  {
+   "id": "d2",
+   "title": "Poleward energy transport",
+   "kind": "plot",
+   "spec": "Line plot x latitude -70 to 70 deg, y transport PW, total transport peaking +5.5 PW at 35N and -5 PW at 35S, atmosphere about 4 PW and ocean about 1.5 PW components; zero at equator and poles. Formula: integral of net top-of-atmosphere radiation poleward of latitude.",
+   "alt": "Total poleward energy transport peaks at several petawatts in midlatitudes, mostly carried by the atmosphere."
+  }
+ ],
+ "code": {
+  "language": "python",
+  "title": "Thermal wind shear from a temperature gradient",
+  "code": "g=9.81; f=1.0e-4; T=280.0   # m/s2, 1/s, K\ndTdy=-30.0/3.0e6           # K/m, temperature falls poleward\nshear=-(g/(f*T))*dTdy      # 1/s, du/dz\nprint(f'shear = {shear*1000:.2f} m/s per km')\nprint(f'wind gain over 10 km = {shear*10000:.0f} m/s')",
+  "explanation": "Thermal wind: poleward temperature decrease implies westerly wind increasing with height; magnitude follows from gravity, Coriolis parameter, and temperature."
+ },
+ "practice": {
+  "title": "Thermal wind calculation",
+  "prompt": "Given: g=9.81 m/s2, Coriolis parameter f=1.2e-4 /s, mean temperature 260 K, temperature gradient dT/dy = -20 K over 2000 km. Compute du/dz in m/s per km using thermal wind balance and state the sign's meaning.",
+  "checker": {
+   "type": "numeric",
+   "expected": 3.14,
+   "tolerance": 0.15,
+   "unit": "m/s per km"
+  },
+  "rubric": [
+   "Converts gradient to K/m correctly",
+   "Applies du/dz = -(g/(fT)) dT/dy",
+   "Reports about 3.1 m/s per km",
+   "Explains westerlies strengthen with height"
+  ],
+  "solution": "dT/dy = -1.0e-5 K/m. du/dz = -(9.81/(1.2e-4 x 260)) x (-1.0e-5) = 3.14e-3 /s = 3.14 m/s per km. Positive shear means westerly wind increases with height above the poleward temperature drop."
+ },
+ "cards": [
+  {
+   "id": "k1",
+   "front": "Peak poleward energy transport magnitude?",
+   "back": "About 5–6 petawatts near 35 degrees latitude, atmosphere plus ocean.",
+   "claimIds": [
+    "C01"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "wallace-hobbs-2e",
+     "locator": "chapters on general circulation, Hadley circulation, and monsoons"
+    }
+   ]
+  },
+  {
+   "id": "k2",
+   "front": "Hadley cell structure?",
+   "back": "Rise near equator, poleward flow aloft, sink near 30 degrees, trade-wind return.",
+   "claimIds": [
+    "C02"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "wallace-hobbs-2e",
+     "locator": "chapters on general circulation, Hadley circulation, and monsoons"
+    }
+   ]
+  },
+  {
+   "id": "k3",
+   "front": "Why a subtropical jet near 30 degrees?",
+   "back": "Angular momentum conservation speeds poleward upper air eastward as latitude rises.",
+   "claimIds": [
+    "C03"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "holton-hakim-5e",
+     "locator": "chapters on general circulation, jets, and eddy dynamics"
+    }
+   ]
+  },
+  {
+   "id": "k4",
+   "front": "Thermal wind relation in words?",
+   "back": "Vertical shear of geostrophic wind is proportional to horizontal temperature gradient.",
+   "claimIds": [
+    "C04"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "holton-hakim-5e",
+     "locator": "chapters on general circulation, jets, and eddy dynamics"
+    }
+   ]
+  },
+  {
+   "id": "k5",
+   "front": "How do midlatitude eddies move heat poleward?",
+   "back": "Warm air travels poleward and cold air equatorward within baroclinic waves.",
+   "claimIds": [
+    "C05"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "holton-hakim-5e",
+     "locator": "chapters on general circulation, jets, and eddy dynamics"
+    }
+   ]
+  },
+  {
+   "id": "k6",
+   "front": "What maintains the eddy-driven jet?",
+   "back": "Momentum flux convergence from synoptic eddies balances surface friction.",
+   "claimIds": [
+    "C06"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "holton-hakim-5e",
+     "locator": "chapters on general circulation, jets, and eddy dynamics"
+    }
+   ]
+  },
+  {
+   "id": "k7",
+   "front": "Seasonal ITCZ movement follows what?",
+   "back": "The warmer hemisphere; rainfall band shifts toward summer hemisphere heating.",
+   "claimIds": [
+    "C07"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "wallace-hobbs-2e",
+     "locator": "chapters on general circulation, Hadley circulation, and monsoons"
+    }
+   ]
+  },
+  {
+   "id": "k8",
+   "front": "What excites stationary waves?",
+   "back": "Mountain ranges and land–ocean heating contrasts anchoring troughs and ridges.",
+   "claimIds": [
+    "C08"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "holton-hakim-5e",
+     "locator": "chapters on general circulation, jets, and eddy dynamics"
+    }
+   ]
+  },
+  {
+   "id": "k9",
+   "front": "Monsoon mechanism in one line?",
+   "back": "Seasonal land–ocean thermal contrast reverses low-level winds and rainfall.",
+   "claimIds": [
+    "C09"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "wallace-hobbs-2e",
+     "locator": "chapters on general circulation, Hadley circulation, and monsoons"
+    }
+   ]
+  },
+  {
+   "id": "k10",
+   "front": "Where are storm-track maxima and why?",
+   "back": "Downstream of Kuroshio and Gulf Stream fronts with strong temperature gradients.",
+   "claimIds": [
+    "C10"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "ecmwf-era5",
+     "locator": "ERA5 reanalysis climatologies of winds, jets, and storm tracks"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "q1",
+   "question": "Top-of-atmosphere radiation budgets show the tropics have:",
+   "options": [
+    "a net energy surplus exported poleward",
+    "a net energy deficit in every season",
+    "exact balance with no transport required",
+    "surplus only over the ocean surface areas"
+   ],
+   "answerIndex": 0,
+   "explanation": "Tropical surplus and polar deficit require several petawatts of poleward transport.",
+   "claimIds": [
+    "C01"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "wallace-hobbs-2e",
+     "locator": "chapters on general circulation, Hadley circulation, and monsoons"
+    }
+   ]
+  },
+  {
+   "id": "q2",
+   "question": "Subsiding air near 30 degrees latitude is associated with:",
+   "options": [
+    "persistent heavy rainfall and low pressure",
+    "polar easterlies and sea-ice formation zones",
+    "monsoon inflow from surrounding ocean areas",
+    "subtropical highs, trade winds, and deserts"
+   ],
+   "answerIndex": 3,
+   "explanation": "Hadley descent warms and dries air, maintaining highs and arid belts.",
+   "claimIds": [
+    "C02"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "wallace-hobbs-2e",
+     "locator": "chapters on general circulation, Hadley circulation, and monsoons"
+    }
+   ]
+  },
+  {
+   "id": "q3",
+   "question": "The subtropical jet strengthens mainly because poleward air:",
+   "options": [
+    "loses angular momentum to the ocean surface",
+    "conserves angular momentum, gaining eastward speed",
+    "is heated by friction with mountain ranges",
+    "follows surface pressure contours exactly always"
+   ],
+   "answerIndex": 1,
+   "explanation": "Conserving angular momentum about Earth's axis increases relative eastward wind with latitude.",
+   "claimIds": [
+    "C03"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "holton-hakim-5e",
+     "locator": "chapters on general circulation, jets, and eddy dynamics"
+    }
+   ]
+  },
+  {
+   "id": "q4",
+   "question": "Where temperature falls sharply toward the pole, thermal wind implies:",
+   "options": [
+    "westerlies strengthening with height in troposphere",
+    "easterlies strengthening rapidly with height",
+    "no vertical shear in the geostrophic wind",
+    "winds blowing straight across isobars aloft"
+   ],
+   "answerIndex": 0,
+   "explanation": "Poleward temperature gradient gives positive westerly shear through the troposphere.",
+   "claimIds": [
+    "C04"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "holton-hakim-5e",
+     "locator": "chapters on general circulation, jets, and eddy dynamics"
+    }
+   ]
+  },
+  {
+   "id": "q5",
+   "question": "Most midlatitude poleward heat transport is performed by:",
+   "options": [
+    "a smooth thermally direct Ferrel overturning",
+    "trade winds blowing toward the equator below",
+    "baroclinic eddies in travelling storm systems",
+    "stratospheric ozone absorbing solar radiation"
+   ],
+   "answerIndex": 2,
+   "explanation": "Cyclones and anticyclones carry warm air poleward and cold air equatorward.",
+   "claimIds": [
+    "C05"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "holton-hakim-5e",
+     "locator": "chapters on general circulation, jets, and eddy dynamics"
+    }
+   ]
+  },
+  {
+   "id": "q6",
+   "question": "The eddy-driven jet persists against surface friction because:",
+   "options": [
+    "the Hadley cell directly accelerates surface air",
+    "mountains block all momentum loss to ground",
+    "ocean currents drag the atmosphere eastward",
+    "eddies converge momentum into the jet core"
+   ],
+   "answerIndex": 3,
+   "explanation": "Storm momentum fluxes pump the jet, balancing frictional drag.",
+   "claimIds": [
+    "C06"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "holton-hakim-5e",
+     "locator": "chapters on general circulation, jets, and eddy dynamics"
+    }
+   ]
+  },
+  {
+   "id": "q7",
+   "question": "The ITCZ and tropical rain belt shift seasonally toward:",
+   "options": [
+    "the colder hemisphere with stronger subsidence",
+    "the warmer hemisphere with greater heating",
+    "whichever hemisphere has more ocean area",
+    "fixed latitude set by Earth's axial tilt"
+   ],
+   "answerIndex": 1,
+   "explanation": "Rainfall follows hemispheric heating contrasts, migrating into the summer hemisphere.",
+   "claimIds": [
+    "C07"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "wallace-hobbs-2e",
+     "locator": "chapters on general circulation, Hadley circulation, and monsoons"
+    }
+   ]
+  },
+  {
+   "id": "q8",
+   "question": "Under warming, circulation assessments find with larger uncertainty:",
+   "options": [
+    "existence of trade winds in the tropics",
+    "rotation-driven deflection of moving air masses",
+    "Hadley width and northern storm-track shifts",
+    "seasonal migration of the tropical rain belt"
+   ],
+   "answerIndex": 2,
+   "explanation": "IPCC AR6 reports likely Hadley widening and Southern Hemisphere storm-track shift, with larger northern uncertainty.",
+   "claimIds": [
+    "C11"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "ipcc-ar6",
+     "locator": "WG1 Ch.2 (changing state of the climate system) and Ch.8 (water cycle changes), large-scale circulation"
+    }
+   ]
+  }
+ ],
+ "coverage": [
+  {
+   "claimId": "C01",
+   "cardIds": [
+    "k1"
+   ],
+   "quizIds": [
+    "q1"
+   ]
+  },
+  {
+   "claimId": "C02",
+   "cardIds": [
+    "k2"
+   ],
+   "quizIds": [
+    "q2"
+   ]
+  },
+  {
+   "claimId": "C03",
+   "cardIds": [
+    "k3"
+   ],
+   "quizIds": [
+    "q3"
+   ]
+  },
+  {
+   "claimId": "C04",
+   "cardIds": [
+    "k4"
+   ],
+   "quizIds": [
+    "q4"
+   ]
+  },
+  {
+   "claimId": "C05",
+   "cardIds": [
+    "k5"
+   ],
+   "quizIds": [
+    "q5"
+   ]
+  },
+  {
+   "claimId": "C06",
+   "cardIds": [
+    "k6"
+   ],
+   "quizIds": [
+    "q6"
+   ]
+  },
+  {
+   "claimId": "C07",
+   "cardIds": [
+    "k7"
+   ],
+   "quizIds": [
+    "q7"
+   ]
+  },
+  {
+   "claimId": "C08",
+   "cardIds": [
+    "k8"
+   ],
+   "quizIds": []
+  },
+  {
+   "claimId": "C09",
+   "cardIds": [
+    "k9"
+   ],
+   "quizIds": []
+  },
+  {
+   "claimId": "C10",
+   "cardIds": [
+    "k10"
+   ],
+   "quizIds": []
+  },
+  {
+   "claimId": "C11",
+   "cardIds": [],
+   "quizIds": [
+    "q8"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "sourceId": "wallace-hobbs-2e",
+   "note": "General circulation, Hadley cells, monsoons, and climatological patterns."
+  },
+  {
+   "sourceId": "holton-hakim-5e",
+   "note": "Thermal wind, angular momentum, and eddy dynamics."
+  },
+  {
+   "sourceId": "ecmwf-era5",
+   "note": "Reanalysis climatologies of winds, jets, and storm tracks."
+  },
+  {
+   "sourceId": "ipcc-ar6",
+   "note": "Assessment of observed circulation changes; UN assessment of peer-reviewed literature, summaries government-approved."
+  }
+ ],
+ "datedFacts": [
+  {
+   "fact": "IPCC AR6 assessment of Hadley widening and Southern Hemisphere storm-track shift",
+   "asOf": "2021",
+   "sourceId": "ipcc-ar6"
+  }
+ ]
+}

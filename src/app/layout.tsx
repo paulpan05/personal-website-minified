@@ -12,6 +12,7 @@ import { headers } from 'next/headers'
 import SiteChrome from '@/components/StudyChrome/StudyChrome'
 import {
   apologeticsHomeHref,
+  earthAstronomyHomeHref,
   faithtechHomeHref,
   physicsHomeHref,
   biologyBaseHref,
@@ -23,6 +24,7 @@ import {
   artHomeHref,
   isArtHost,
   isCookingHost,
+  isEarthAstronomyHost,
   isEtchHost,
   isGeographyHost,
   isHistoryHost,
@@ -171,6 +173,26 @@ export async function generateMetadata(): Promise<Metadata> {
         type: 'website',
       },
       twitter: { card: 'summary', title: 'Apologetics' },
+    }
+  }
+  if (isEarthAstronomyHost(host)) {
+    const bare = host.split(':')[0]
+    return {
+      ...PERSONAL_METADATA,
+      metadataBase: new URL(`https://${bare}`),
+      alternates: { canonical: './' },
+      manifest: '/manifest.webmanifest',
+      title: 'Earth & Astronomy',
+      description:
+        'College-depth Earth-system science and astronomy/astrophysics: cited units with diagrams, practice, flashcards, quiz, and lectures.',
+      robots: { index: false, follow: false },
+      openGraph: {
+        title: 'Earth & Astronomy',
+        description:
+          'College-depth Earth-system science and astronomy/astrophysics: cited units with diagrams, practice, flashcards, quiz, and lectures.',
+        type: 'website',
+      },
+      twitter: { card: 'summary', title: 'Earth & Astronomy' },
     }
   }
   if (isGeographyHost(host)) {
@@ -396,6 +418,8 @@ export default async function RootLayout({
           writingHomeHref={writingHomeHref(host)}
           apologeticsHost={isApologeticsHost(host)}
           apologeticsHomeHref={apologeticsHomeHref(host)}
+          earthAstronomyHost={isEarthAstronomyHost(host)}
+          earthAstronomyHomeHref={earthAstronomyHomeHref(host)}
           geographyHost={isGeographyHost(host)}
           geographyHomeHref={geographyHomeHref(host)}
           historyHost={isHistoryHost(host)}

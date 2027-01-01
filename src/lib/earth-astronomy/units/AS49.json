@@ -1,0 +1,767 @@
+{
+ "id": "AS49",
+ "slug": "variable-stars-pulsation-cepheids-rr-lyrae-as-tools",
+ "title": "Variable stars: pulsation, Cepheids/RR Lyrae as tools",
+ "half": "astronomy",
+ "sectionId": "astro-d",
+ "sectionTitle": "D Stars & stellar evolution",
+ "prereqs": [
+  "AS12",
+  "AS46"
+ ],
+ "accelerated": false,
+ "hours": 3.5,
+ "question": "Why does a star's pulsation period reveal its luminosity, and how far can that inference be trusted?",
+ "summary": "Pulsating stars are self-excited oscillators whose periods measure mean density, while their location in the instability strip ties period to luminosity. Cepheids and RR Lyrae therefore calibrate distances, provided metallicity, blending, and calibration-chain errors are carried honestly.",
+ "entry": {
+  "invitation": "Some stars breathe: they swell and shrink on a clock so regular that timing the cycle tells you how bright the star truly is.",
+  "whyItMatters": "That clock turns a measured apparent brightness into a distance, which is why pulsating stars anchor the extragalactic distance ladder and measurements of the expansion rate. Errors here propagate into every rung built on top of them.",
+  "shortAnswer": "A pulsating star is a heat engine. In the outer layers of certain stars, partially ionised helium acts as a valve: when the star compresses, this layer becomes more opaque, traps radiation, and pressure builds until the layer is pushed outward; expansion then lets the trapped heat escape and gravity pulls the star back in. The period of this cycle is set mainly by the star's mean density, roughly the time sound takes to cross the star, so larger, more luminous stars pulsate more slowly. Classical Cepheids are young, massive supergiants with periods of days to tens of days and a tight period-luminosity relation; RR Lyrae stars are old, low-mass horizontal-branch stars with periods under a day and nearly constant luminosity. Measuring a period and an apparent magnitude, correcting for dust extinction, and applying a calibrated relation gives a distance modulus and hence a distance, with scatter from the relation's width, metallicity differences, and crowding by unresolved neighbours.",
+  "canSay": [
+   "Period measures mean density to order of magnitude through the period-density relation.",
+   "Cepheid period-luminosity relations give distances with a few percent precision per galaxy when systematics are controlled.",
+   "RR Lyrae stars trace old stellar populations and calibrate distances inside the Milky Way and nearby galaxies.",
+   "Every pulsator distance inherits the zero-point error of its calibrators, such as parallaxes or eclipsing binaries."
+  ],
+  "shouldNotClaim": [
+   "Do not treat a period-luminosity relation as exact; it has intrinsic width and depends on wavelength and composition.",
+   "Do not apply a classical Cepheid relation to Type II Cepheids or RR Lyrae stars, which are different populations.",
+   "Do not quote a pulsator distance without an extinction correction and a stated calibration chain."
+  ],
+  "whereThisLands": "Pulsators are clocks whose rate encodes size and luminosity; used with calibrated zero points and honest error budgets, they remain among the most reliable distance tools beyond the reach of parallax."
+ },
+ "claims": [
+  {
+   "id": "C01",
+   "claim": "Pulsation is driven by opacity changes in partial ionisation zones, the kappa mechanism, not by an external clock."
+  },
+  {
+   "id": "C02",
+   "claim": "The pulsation period scales inversely with the square root of mean density, so period measures stellar size for a given mass."
+  },
+  {
+   "id": "C03",
+   "claim": "Classical Cepheids obey a period-luminosity relation with slope near minus 2.7 magnitudes per decade of period in visual bands."
+  },
+  {
+   "id": "C04",
+   "claim": "RR Lyrae stars have periods of roughly 0.2 to 1 day and luminosities near 50 solar luminosities, with a metallicity dependence."
+  },
+  {
+   "id": "C05",
+   "claim": "The instability strip is the region of the Hertzsprung-Russell diagram where the kappa mechanism overcomes damping."
+  },
+  {
+   "id": "C06",
+   "claim": "Near-infrared period-luminosity relations have smaller scatter and less extinction sensitivity than visual relations."
+  },
+  {
+   "id": "C07",
+   "claim": "Metallicity shifts Cepheid luminosities at fixed period by roughly a few tenths of a magnitude per dex, with sign and size still debated."
+  },
+  {
+   "id": "C08",
+   "claim": "Crowding and blending in distant galaxies bias Cepheid photometry brightward unless artificial-star tests correct it."
+  },
+  {
+   "id": "C09",
+   "claim": "Gaia parallaxes, detached eclipsing binaries, and maser geometry provide independent zero points for the Cepheid scale."
+  },
+  {
+   "id": "C10",
+   "claim": "Type II Cepheids and anomalous Cepheids follow different relations and contaminate samples if misclassified."
+  },
+  {
+   "id": "C11",
+   "claim": "Period changes over decades measure evolutionary crossing of the instability strip and, in binaries, light-travel-time effects."
+  }
+ ],
+ "sections": [
+  {
+   "id": "mechanism",
+   "title": "Mechanism",
+   "bullets": [
+    {
+     "text": "A pulsating star oscillates because its envelope is a heat engine. Where helium is partially ionised, compression raises opacity instead of lowering it, so radiation is trapped, pressure grows, and the layer is driven outward. On expansion the layer recombines, turns transparent, releases heat, and falls back under gravity.",
+     "claimIds": [
+      "C01"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "kippenhahn-stellar-2e",
+       "locator": "ch. on stellar pulsation and the instability strip"
+      }
+     ]
+    },
+    {
+     "text": "This opacity valve is called the kappa mechanism, after the symbol for opacity. It works only where the ionisation zone sits at the right depth: too shallow and there is too little mass to move, too deep and the zone cannot exchange heat within one cycle. That depth condition defines the instability strip.",
+     "claimIds": [
+      "C01",
+      "C05"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "kippenhahn-stellar-2e",
+       "locator": "ch. on stellar pulsation and the instability strip"
+      }
+     ]
+    },
+    {
+     "text": "For a radial pulsation the period is comparable to the dynamical time, the time gravity needs to move material across the star. Quantitatively, period times the square root of mean density is roughly constant, about 0.04 days in solar units for fundamental-mode pulsators, so a period measurement is a density measurement.",
+     "claimIds": [
+      "C02"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "kippenhahn-stellar-2e",
+       "locator": "ch. on stellar pulsation and the instability strip"
+      }
+     ]
+    },
+    {
+     "text": "Because luminosity grows with radius and temperature, and the instability strip is narrow in temperature, longer-period Cepheids are systematically more luminous. A typical visual relation is absolute magnitude near minus 2.76 times log period in days, minus 1.40, so a 10-day Cepheid shines near magnitude minus 4.2.",
+     "claimIds": [
+      "C03"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "carroll-ostlie-2e",
+       "locator": "ch. on variable stars and stellar pulsation"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "evidence",
+   "title": "Evidence",
+   "bullets": [
+    {
+     "text": "Classical Cepheids are young supergiants of roughly 4 to 20 solar masses, crossing the instability strip while evolving toward or away from the red-giant branch. Their periods run from about 1 to 100 days, amplitudes reach a magnitude in visual light, and their youth ties them to spiral arms and star-forming galaxies.",
+     "claimIds": [
+      "C03",
+      "C05"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "carroll-ostlie-2e",
+       "locator": "ch. on variable stars and stellar pulsation"
+      }
+     ]
+    },
+    {
+     "text": "RR Lyrae stars are the opposite population: old, roughly 0.6 solar-mass horizontal-branch stars burning helium in their cores. Their periods cluster between 0.2 and 1 day, luminosities near 50 solar luminosities, and their presence marks ancient populations in globular clusters, the halo, and dwarf galaxies.",
+     "claimIds": [
+      "C04"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "openstax-astronomy-2e",
+       "locator": "ch. on variable stars"
+      }
+     ]
+    },
+    {
+     "text": "Light curves carry mode information. Fundamental-mode Cepheids show asymmetric sawtooth curves with fast rise and slow decline, while first-overtone pulsators are more sinusoidal and, at the same period, more luminous. Misidentifying the mode shifts a distance by tenths of a magnitude, so Fourier shape parameters are part of classification.",
+     "claimIds": [
+      "C03"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "carroll-ostlie-2e",
+       "locator": "ch. on variable stars and stellar pulsation"
+      }
+     ]
+    },
+    {
+     "text": "RR Lyrae split similarly into fundamental-mode RRab stars with large amplitudes and overtone RRc stars with smaller, rounder curves. Their period-amplitude diagram, the Bailey diagram, separates populations and metallicities, which is why a single mean magnitude without a period and type is an incomplete measurement.",
+     "claimIds": [
+      "C04"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "carroll-ostlie-2e",
+       "locator": "ch. on variable stars and stellar pulsation"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "quantitative-reading",
+   "title": "Quantitative reading",
+   "bullets": [
+    {
+     "text": "Applying a relation is arithmetic with an error budget. Distance modulus equals apparent magnitude minus absolute magnitude minus extinction; a 0.1 magnitude error anywhere becomes about 5 percent in distance. Averaging dozens of Cepheids in one galaxy beats down random scatter but leaves shared calibration and extinction errors untouched.",
+     "claimIds": [
+      "C03"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "carroll-ostlie-2e",
+       "locator": "ch. on variable stars and stellar pulsation"
+      }
+     ]
+    },
+    {
+     "text": "Near-infrared relations are preferred for distant work for two quantitative reasons: dust extinction at 1.6 micrometres is roughly a fifth of the visual value, and the intrinsic width of the relation shrinks because temperature variation across the strip matters less. Wesenheit magnitudes combine bands to cancel reddening by construction.",
+     "claimIds": [
+      "C06"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "carroll-ostlie-2e",
+       "locator": "ch. on variable stars and stellar pulsation"
+      }
+     ]
+    },
+    {
+     "text": "Metallicity is the stubborn systematic. Cepheids in metal-poor galaxies may be fainter or brighter at fixed period by a few tenths of a magnitude per dex in iron abundance; different calibrations still disagree on the coefficient, so careful work carries it as a systematic term rather than a correction treated as exact.",
+     "claimIds": [
+      "C07"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "carroll-ostlie-2e",
+       "locator": "ch. on variable stars and stellar pulsation"
+      }
+     ]
+    },
+    {
+     "text": "At tens of megaparsecs, Cepheid images blend with unresolved neighbours. Crowding adds flux, making stars look brighter and distances shorter; artificial-star tests, injecting fake stars of known brightness into the images, measure and correct this bias. Uncorrected blending was a leading error in early Hubble-constant work.",
+     "claimIds": [
+      "C08"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "carroll-ostlie-2e",
+       "locator": "ch. on variable stars and stellar pulsation"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "limits-and-frontier",
+   "title": "Limits and frontier",
+   "bullets": [
+    {
+     "text": "Zero points come from geometry. Gaia parallaxes of Galactic Cepheids, detached eclipsing binaries in the Large Magellanic Cloud good to about 1 percent, and water-maser orbital geometry in one galaxy give three largely independent anchors. Their agreement at the percent level is the real strength of the modern scale.",
+     "claimIds": [
+      "C09"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "esa-gaia-dr3",
+       "locator": "Gaia DR3 release documentation, astrometry"
+      }
+     ]
+    },
+    {
+     "text": "Contamination is a classification problem. Type II Cepheids are old low-mass stars about 1.5 magnitudes fainter than classical Cepheids of the same period; anomalous Cepheids sit between. In dwarf galaxies with mixed populations, period alone cannot separate them, and light-curve shape plus colour must do the work.",
+     "claimIds": [
+      "C10"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "carroll-ostlie-2e",
+       "locator": "ch. on variable stars and stellar pulsation"
+      }
+     ]
+    },
+    {
+     "text": "Periods are not perfectly constant. Evolutionary crossing of the instability strip changes a Cepheid period by seconds per year, and orbital motion in a binary shifts arrival times by minutes. Long-baseline timing therefore measures evolution and finds companions, but it also means a period is an epoch-stamped quantity.",
+     "claimIds": [
+      "C11"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "carroll-ostlie-2e",
+       "locator": "ch. on variable stars and stellar pulsation"
+      }
+     ]
+    },
+    {
+     "text": "Frontier work pushes pulsators further: Cepheids are now measured in galaxies out to roughly 40 megaparsecs with space telescopes, and RR Lyrae are traced through the outer halo. Each extension trades sample size against crowding and calibration risk, so the limiting factor is systematics, not photon counting.",
+     "claimIds": [
+      "C08",
+      "C09"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "carroll-ostlie-2e",
+       "locator": "ch. on variable stars and stellar pulsation"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "diagrams": [
+  {
+   "id": "d1",
+   "title": "Period-luminosity relations",
+   "kind": "plot",
+   "spec": "Scatter/line plot: x = log10(period in days) from -0.7 to 2.0, y = absolute visual magnitude from 1 to -7 (inverted). Series: classical Cepheid line M = -2.76 logP - 1.40 with shaded band of plus/minus 0.15 mag; RR Lyrae cluster near logP -0.3 to 0, M near 0.6 with 0.1 mag scatter; Type II Cepheid line offset 1.5 mag fainter. Mark a 10-day Cepheid at M = -4.16.",
+   "alt": "Longer period means brighter for Cepheids, while RR Lyrae cluster at one luminosity; the three families must not be mixed."
+  },
+  {
+   "id": "d2",
+   "title": "Instability strip on the HR diagram",
+   "kind": "hr",
+   "spec": "HR diagram: x = effective temperature 3000 to 10000 K decreasing rightward (log scale), y = luminosity 10 to 10^5 solar luminosities (log scale). Draw main sequence, red-giant branch, horizontal branch; shade instability strip as a near-vertical band near 5500-7500 K crossing both branches; annotate Cepheid and RR Lyrae locations.",
+   "alt": "Pulsators live where the helium ionisation zone sits at the right depth: one strip, two very different populations."
+  }
+ ],
+ "practice": {
+  "title": "Cepheid distance with extinction",
+  "prompt": "A classical Cepheid has period 10.0 days, mean apparent visual magnitude m = 15.00, and extinction A = 0.30 mag. Using M = -2.76 log10(P/days) - 1.40, compute its distance in kiloparsecs.",
+  "checker": {
+   "type": "numeric",
+   "expected": 59.2,
+   "tolerance": 1.5,
+   "unit": "kpc"
+  },
+  "rubric": [
+   "Computes M = -4.16 mag from the stated relation",
+   "Subtracts extinction before forming the distance modulus",
+   "Gets modulus near 18.86 mag",
+   "Converts modulus to about 59 kpc with units stated"
+  ],
+  "solution": "M = -2.76(1) - 1.40 = -4.16 mag. Modulus mu = m - M - A = 15.00 + 4.16 - 0.30 = 18.86 mag. Distance = 10^((mu+5)/5) pc = 10^4.772 pc, about 59 kpc. A 0.1 mag error in any input would move this by about 5 percent."
+ },
+ "cards": [
+  {
+   "id": "k1",
+   "front": "What drives stellar pulsation?",
+   "back": "The kappa mechanism: compression raises opacity in a partial ionisation zone, trapping heat that then drives expansion.",
+   "claimIds": [
+    "C01"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "kippenhahn-stellar-2e",
+     "locator": "ch. on stellar pulsation and the instability strip"
+    }
+   ]
+  },
+  {
+   "id": "k2",
+   "front": "Period-density relation, in words?",
+   "back": "Period times square root of mean density is roughly constant; longer period means lower density and larger star.",
+   "claimIds": [
+    "C02"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "kippenhahn-stellar-2e",
+     "locator": "ch. on stellar pulsation and the instability strip"
+    }
+   ]
+  },
+  {
+   "id": "k3",
+   "front": "Absolute magnitude of a 10-day Cepheid?",
+   "back": "About minus 4.2 in visual light, from M = -2.76 logP - 1.40.",
+   "claimIds": [
+    "C03"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "carroll-ostlie-2e",
+     "locator": "ch. on variable stars and stellar pulsation"
+    }
+   ]
+  },
+  {
+   "id": "k4",
+   "front": "RR Lyrae period and luminosity range?",
+   "back": "Periods 0.2 to 1 day, luminosity near 50 solar luminosities, absolute magnitude near 0.6.",
+   "claimIds": [
+    "C04"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "openstax-astronomy-2e",
+     "locator": "ch. on variable stars"
+    }
+   ]
+  },
+  {
+   "id": "k5",
+   "front": "Why prefer near-infrared Cepheid relations?",
+   "back": "Extinction is about five times smaller than visual and the intrinsic scatter of the relation is narrower.",
+   "claimIds": [
+    "C06"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "carroll-ostlie-2e",
+     "locator": "ch. on variable stars and stellar pulsation"
+    }
+   ]
+  },
+  {
+   "id": "k6",
+   "front": "What does crowding do to Cepheid distances?",
+   "back": "Blended neighbour flux makes Cepheids look brighter, biasing distances short unless artificial-star tests correct it.",
+   "claimIds": [
+    "C08"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "carroll-ostlie-2e",
+     "locator": "ch. on variable stars and stellar pulsation"
+    }
+   ]
+  },
+  {
+   "id": "k7",
+   "front": "Name three geometric zero-point anchors.",
+   "back": "Gaia parallaxes, detached eclipsing binaries in the LMC, and water-maser orbital geometry.",
+   "claimIds": [
+    "C09"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "esa-gaia-dr3",
+     "locator": "Gaia DR3 release documentation, astrometry"
+    }
+   ]
+  },
+  {
+   "id": "k8",
+   "front": "How do Type II Cepheids differ?",
+   "back": "Old low-mass stars, about 1.5 mag fainter than classical Cepheids at the same period.",
+   "claimIds": [
+    "C10"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "carroll-ostlie-2e",
+     "locator": "ch. on variable stars and stellar pulsation"
+    }
+   ]
+  },
+  {
+   "id": "k9",
+   "front": "Why do Cepheid periods change?",
+   "back": "Evolutionary crossing of the instability strip changes the period; binary orbital motion shifts pulse arrival times.",
+   "claimIds": [
+    "C11"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "carroll-ostlie-2e",
+     "locator": "ch. on variable stars and stellar pulsation"
+    }
+   ]
+  },
+  {
+   "id": "k10",
+   "front": "What defines the instability strip?",
+   "back": "Temperatures where the helium ionisation zone sits at a depth that can drive pulsation against damping.",
+   "claimIds": [
+    "C05"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "kippenhahn-stellar-2e",
+     "locator": "ch. on stellar pulsation and the instability strip"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "q1",
+   "question": "A Cepheid period doubles from 5 to 10 days. Its luminosity roughly:",
+   "options": [
+    "rises by about a factor of 2.1 in brightness",
+    "falls by about a factor of 2.1 in brightness",
+    "rises by exactly a factor of ten in brightness",
+    "stays the same because period is a clock only"
+   ],
+   "answerIndex": 0,
+   "explanation": "Slope minus 2.76 mag per decade gives 0.83 mag for a factor of two in period, a factor of about 2.1.",
+   "claimIds": [
+    "C03"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "carroll-ostlie-2e",
+     "locator": "ch. on variable stars and stellar pulsation"
+    }
+   ]
+  },
+  {
+   "id": "q2",
+   "question": "RR Lyrae stars are best used as tracers of:",
+   "options": [
+    "young spiral-arm star-forming regions",
+    "old halo and globular-cluster populations",
+    "massive stars about to explode as supernovae",
+    "planets transiting in front of bright stars"
+   ],
+   "answerIndex": 1,
+   "explanation": "They are low-mass horizontal-branch stars, so they mark ancient populations.",
+   "claimIds": [
+    "C04"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "openstax-astronomy-2e",
+     "locator": "ch. on variable stars"
+    }
+   ]
+  },
+  {
+   "id": "q3",
+   "question": "The kappa mechanism requires a layer where compression:",
+   "options": [
+    "raises opacity so radiation is trapped inside",
+    "lowers opacity so radiation escapes more easily",
+    "removes all gas pressure from the envelope",
+    "stops nuclear fusion in the stellar core"
+   ],
+   "answerIndex": 0,
+   "explanation": "Partial ionisation makes opacity rise on compression, trapping heat.",
+   "claimIds": [
+    "C01"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "kippenhahn-stellar-2e",
+     "locator": "ch. on stellar pulsation and the instability strip"
+    }
+   ]
+  },
+  {
+   "id": "q4",
+   "question": "Forgetting a 0.30 mag extinction correction makes a Cepheid distance:",
+   "options": [
+    "about 15 percent too small in distance",
+    "exactly correct because dust is grey",
+    "about 15 percent too large in distance",
+    "wrong by a factor of ten in distance"
+   ],
+   "answerIndex": 2,
+   "explanation": "Uncorrected dimming is read as greater distance: 10^(0.30/5) is about 1.15.",
+   "claimIds": [
+    "C06"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "carroll-ostlie-2e",
+     "locator": "ch. on variable stars and stellar pulsation"
+    }
+   ]
+  },
+  {
+   "id": "q5",
+   "question": "Which observation best separates overtone from fundamental Cepheids?",
+   "options": [
+    "The colour of the host galaxy as a whole",
+    "The star's exact position inside its host galaxy",
+    "Light-curve shape from Fourier decomposition",
+    "A single spectrum taken at maximum light"
+   ],
+   "answerIndex": 2,
+   "explanation": "Overtone curves are more sinusoidal; Fourier parameters classify the mode.",
+   "claimIds": [
+    "C03"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "carroll-ostlie-2e",
+     "locator": "ch. on variable stars and stellar pulsation"
+    }
+   ]
+  },
+  {
+   "id": "q6",
+   "question": "Averaging 100 Cepheids in one galaxy mainly reduces:",
+   "options": [
+    "random scatter from the relation's width",
+    "the shared zero-point calibration error term",
+    "the metallicity difference from calibrators",
+    "extinction caused by dust in our Galaxy"
+   ],
+   "answerIndex": 0,
+   "explanation": "Random scatter averages down; shared systematics do not.",
+   "claimIds": [
+    "C08"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "carroll-ostlie-2e",
+     "locator": "ch. on variable stars and stellar pulsation"
+    }
+   ]
+  },
+  {
+   "id": "q7",
+   "question": "A star with period 0.5 days and M near 0.6 is most likely:",
+   "options": [
+    "a classical Cepheid in a spiral arm",
+    "an RR Lyrae star in an old population",
+    "a Type II Cepheid in a globular cluster",
+    "a massive star on the main sequence"
+   ],
+   "answerIndex": 1,
+   "explanation": "Period under a day at that luminosity matches RR Lyrae.",
+   "claimIds": [
+    "C04"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "carroll-ostlie-2e",
+     "locator": "ch. on variable stars and stellar pulsation"
+    }
+   ]
+  },
+  {
+   "id": "q8",
+   "question": "Metallicity dependence of the Cepheid relation is best described as:",
+   "options": [
+    "zero in every modern calibration",
+    "several magnitudes per dex, settled",
+    "present only in visual bands, never infrared",
+    "a few tenths per dex, still debated"
+   ],
+   "answerIndex": 3,
+   "explanation": "The coefficient is small, systematic, and not yet agreed.",
+   "claimIds": [
+    "C07"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "carroll-ostlie-2e",
+     "locator": "ch. on variable stars and stellar pulsation"
+    }
+   ]
+  }
+ ],
+ "coverage": [
+  {
+   "claimId": "C01",
+   "cardIds": [
+    "k1"
+   ],
+   "quizIds": [
+    "q3"
+   ]
+  },
+  {
+   "claimId": "C02",
+   "cardIds": [
+    "k2"
+   ],
+   "quizIds": []
+  },
+  {
+   "claimId": "C03",
+   "cardIds": [
+    "k3"
+   ],
+   "quizIds": [
+    "q1",
+    "q5"
+   ]
+  },
+  {
+   "claimId": "C04",
+   "cardIds": [
+    "k4"
+   ],
+   "quizIds": [
+    "q2",
+    "q7"
+   ]
+  },
+  {
+   "claimId": "C05",
+   "cardIds": [
+    "k10"
+   ],
+   "quizIds": []
+  },
+  {
+   "claimId": "C06",
+   "cardIds": [
+    "k5"
+   ],
+   "quizIds": [
+    "q4"
+   ]
+  },
+  {
+   "claimId": "C07",
+   "cardIds": [],
+   "quizIds": [
+    "q8"
+   ]
+  },
+  {
+   "claimId": "C08",
+   "cardIds": [
+    "k6"
+   ],
+   "quizIds": [
+    "q6"
+   ]
+  },
+  {
+   "claimId": "C09",
+   "cardIds": [
+    "k7"
+   ],
+   "quizIds": []
+  },
+  {
+   "claimId": "C10",
+   "cardIds": [
+    "k8"
+   ],
+   "quizIds": []
+  },
+  {
+   "claimId": "C11",
+   "cardIds": [
+    "k9"
+   ],
+   "quizIds": []
+  }
+ ],
+ "sources": [
+  {
+   "sourceId": "carroll-ostlie-2e",
+   "note": "Primary undergraduate treatment of pulsation and Cepheid distances."
+  },
+  {
+   "sourceId": "kippenhahn-stellar-2e",
+   "note": "Deep-tier mechanism: kappa mechanism and period-density relation."
+  },
+  {
+   "sourceId": "openstax-astronomy-2e",
+   "note": "Plain-entry readability floor for Cepheids and RR Lyrae."
+  },
+  {
+   "sourceId": "esa-gaia-dr3",
+   "note": "Parallax zero-point calibration for Galactic pulsators."
+  }
+ ],
+ "datedFacts": [
+  {
+   "fact": "Gaia DR3 astrometry used as parallax zero-point source",
+   "asOf": "2026-12-31",
+   "sourceId": "esa-gaia-dr3"
+  }
+ ],
+ "code": {
+  "language": "python",
+  "title": "Fitting a period-luminosity relation with scatter",
+  "code": "import numpy as np\nrng=np.random.default_rng(7)\nlogP=rng.uniform(0.3,1.7,60)          # log10(period/days), synthetic Cepheids\nM_true=-2.76*logP-1.40\nM_obs=M_true+rng.normal(0,0.12,60)    # 0.12 mag intrinsic+measurement scatter\nslope,intercept=np.polyfit(logP,M_obs,1)\nresid=M_obs-(slope*logP+intercept)\nprint(f'fitted slope {slope:.2f} intercept {intercept:.2f}')\nprint(f'residual scatter {resid.std():.3f} mag -> {100*(10**(resid.std()/5)-1):.1f}% per star')\nprint(f'mean of 60 stars: {100*(10**(resid.std()/np.sqrt(60)/5)-1):.2f}% random distance error')",
+  "explanation": "Synthetic Cepheids show how per-star scatter averages down in a galaxy mean while shared calibration errors do not."
+ }
+}

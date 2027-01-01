@@ -1,0 +1,789 @@
+{
+ "id": "AS05",
+ "slug": "radiative-transfer-opacity-line-formation",
+ "title": "Radiation II: radiative transfer, opacity, line formation",
+ "half": "astronomy",
+ "sectionId": "astronomy-a",
+ "sectionTitle": "Foundations and observational astronomy",
+ "prereqs": [
+  "AS04"
+ ],
+ "accelerated": false,
+ "hours": 4.0,
+ "question": "How does light fight its way through matter, and why do spectral lines have the shapes they do?",
+ "summary": "The transfer equation balances emission and absorption along a ray. Optical depth decides what escapes; source function and opacity structure set continuum, line profiles, and limb darkening.",
+ "entry": {
+  "invitation": "Starlight does not come from a surface. It leaks out of a fog, from whatever depth the fog becomes transparent.",
+  "whyItMatters": "Radiative transfer is the engine inside stellar atmospheres, nebulae, accretion discs, and exoplanet spectra. Optical depth is the single concept that unifies them.",
+  "shortAnswer": "As light travels through matter it is absorbed and scattered, while matter emits new light along the same ray. The transfer equation tracks specific intensity, energy per area per time per solid angle per frequency, as it changes with optical depth, a dimensionless measure of how opaque the path is. Where optical depth is much less than 1, we see through; where much greater than 1, we see only the outer layers. The emergent intensity roughly equals the source function, emission divided by absorption, evaluated where optical depth is about 1. In thermal equilibrium the source function is the Planck function, so we see the temperature at that depth. Because opacity varies with wavelength, different colours escape from different depths and temperatures, which is why real spectra deviate from a single blackbody and why the Sun's limb looks darker than its centre. Spectral lines form where line opacity adds to continuum opacity, lifting the escape depth to cooler layers and carving absorption features whose shapes encode temperature, pressure, and motion.",
+  "canSay": [
+   "Optical depth near one marks where escaping light originates.",
+   "Source function is emission over absorption; in equilibrium it is Planck.",
+   "Higher opacity at a wavelength means escape from higher, cooler layers.",
+   "Line shapes encode temperature, pressure, and velocity fields."
+  ],
+  "shouldNotClaim": [
+   "Stars have a solid surface where all light originates.",
+   "High optical depth means we see deeper into the source.",
+   "Line depth directly equals element abundance with no other factors."
+  ],
+  "whereThisLands": "Transfer theory turns spectra into depth probes: each wavelength reports conditions near its own optical-depth-one layer."
+ },
+ "claims": [
+  {
+   "id": "C01",
+   "claim": "Transfer equation: dI/dtau = I - S along a ray, with tau optical depth and S source function."
+  },
+  {
+   "id": "C02",
+   "claim": "Formal solution weights source function by e^-tau; emergent intensity samples tau near unity."
+  },
+  {
+   "id": "C03",
+   "claim": "In LTE, S = B(T); departures from LTE require statistical equilibrium of level populations."
+  },
+  {
+   "id": "C04",
+   "claim": "Opacity kappa (cm2/g) combines absorption and scattering; mean free path is 1/(kappa rho)."
+  },
+  {
+   "id": "C05",
+   "claim": "Grey atmosphere: T^4 = (3/4) T_eff^4 (tau + 2/3), giving T = T_eff at tau = 2/3."
+  },
+  {
+   "id": "C06",
+   "claim": "Limb darkening occurs because slant rays reach tau=1 higher and cooler than disc-centre rays."
+  },
+  {
+   "id": "C07",
+   "claim": "Curve of growth: line equivalent width grows linearly, then as sqrt(ln N), then as sqrt(N) in damping wings."
+  },
+  {
+   "id": "C08",
+   "claim": "Voigt profile convolves Gaussian thermal core with Lorentzian damping wings."
+  },
+  {
+   "id": "C09",
+   "claim": "Scattering-dominated source functions decouple from local temperature and need global solution."
+  },
+  {
+   "id": "C10",
+   "claim": "Eddington-Barbier relation: emergent flux samples source function near tau = 2/3."
+  },
+  {
+   "id": "C11",
+   "claim": "Rosseland mean opacity weights transparent windows and controls radiative diffusion in interiors."
+  }
+ ],
+ "sections": [
+  {
+   "id": "mechanism",
+   "title": "Mechanism: intensity, opacity, source function",
+   "bullets": [
+    {
+     "text": "Specific intensity I_nu measures energy crossing unit area per unit time, frequency, and solid angle along a ray. Absorption and scattering remove intensity in proportion to itself and to opacity times density; emission adds a term independent of I. Dividing through defines optical depth tau and source function S, emission over absorption coefficient.",
+     "claimIds": [
+      "C01",
+      "C04"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "rybicki-lightman",
+       "locator": "radiative transfer, source function and line formation"
+      },
+      {
+       "sourceId": "carroll-ostlie-2e",
+       "locator": "stellar atmospheres, limb darkening and spectra"
+      }
+     ]
+    },
+    {
+     "text": "The transfer equation dI over dtau equals I minus S has a formal solution: emergent intensity is the source function integrated against e to the minus tau. Contributions from tau much above one are exponentially suppressed; from tau much below one there is too little emitting material. The visible layer for a ray is therefore tau near one (more precisely tau near mu for slant angle mu); the flux version, sampling tau = 2/3, is the Eddington–Barbier relation.",
+     "claimIds": [
+      "C02",
+      "C10"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "rybicki-lightman",
+       "locator": "radiative transfer, source function and line formation"
+      }
+     ]
+    },
+    {
+     "text": "In local thermodynamic equilibrium, collisions set level populations by Boltzmann and Saha relations at local temperature, and Kirchhoff's law makes S equal the Planck function B(T). Emergent intensity then reads the temperature where tau is near one. Where density is low, radiation field rather than collisions sets populations, LTE fails, and S must be solved with the radiation field self-consistently.",
+     "claimIds": [
+      "C03"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "rybicki-lightman",
+       "locator": "radiative transfer, source function and line formation"
+      }
+     ]
+    },
+    {
+     "text": "Opacity sources differ by regime: bound-free and free-free absorption in hot atmospheres, H-minus opacity in Sun-like stars, molecular bands in cool stars, electron scattering in very hot interiors. Because each has distinct wavelength dependence, the tau-equals-one surface corrugates with wavelength, imprinting spectral structure even before discrete lines are added.",
+     "claimIds": [
+      "C04"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "ryden-peterson",
+       "locator": "radiation and matter: transfer and non-LTE"
+      },
+      {
+       "sourceId": "rybicki-lightman",
+       "locator": "radiative transfer, source function and line formation"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "evidence",
+   "title": "Evidence: limb darkening and line profiles",
+   "bullets": [
+    {
+     "text": "In visible light the Sun's limb intensity is only roughly forty percent of the disc-centre intensity. Disc-centre rays go straight down to deeper, hotter layers before tau reaches one; limb rays slant through upper, cooler layers. Limb darkening is thus direct geometric evidence for a temperature gradient and for transfer theory over a solid-surface picture.",
+     "claimIds": [
+      "C06"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "rybicki-lightman",
+       "locator": "radiative transfer, source function and line formation"
+      }
+     ]
+    },
+    {
+     "text": "Absorption line profiles are Voigt profiles: thermal and small-scale turbulent Doppler broadening gives a Gaussian core, while natural and collisional damping give Lorentzian wings, and the observed shape is their convolution. Because line-centre opacity is largest, cores form higher than wings, so a strong line samples the temperature-minimum region in its core and the deep photosphere in its wings.",
+     "claimIds": [
+      "C02",
+      "C08"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "carroll-ostlie-2e",
+       "locator": "stellar atmospheres, limb darkening and spectra"
+      }
+     ]
+    },
+    {
+     "text": "Equivalent width, the wavelength-integrated line absorption, follows the curve of growth as absorber column increases. Weak lines grow linearly with column; saturated cores grow only logarithmically as sqrt(ln N); very strong lines grow as sqrt(N) through damping wings. Abundance analysis must place each line on the right regime or err by orders of magnitude.",
+     "claimIds": [
+      "C07"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "rybicki-lightman",
+       "locator": "radiative transfer, source function and line formation"
+      }
+     ]
+    },
+    {
+     "text": "Nebular forbidden lines demonstrate non-LTE transfer. Transitions with tiny Einstein A values radiate in low-density gas because collisions are rarer still, but are quenched in laboratories. Their ratios measure electron density and temperature precisely because level populations balance collisional excitation against radiative decay, a statistical-equilibrium calculation, not a Boltzmann ratio.",
+     "claimIds": [
+      "C03"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "ryden-peterson",
+       "locator": "radiation and matter: transfer and non-LTE"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "quantitative",
+   "title": "Quantitative reading: grey atmosphere and diffusion",
+   "bullets": [
+    {
+     "text": "The grey atmosphere, opacity independent of wavelength, is solvable and instructive: T to the fourth equals three-quarters T_eff to the fourth times (tau plus two-thirds). At tau equals two-thirds, T equals T_eff, matching Eddington-Barbier. At the top, tau zero, T is about zero point eight four T_eff, so the surface layers are cooler than effective temperature.",
+     "claimIds": [
+      "C05",
+      "C10"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "rybicki-lightman",
+       "locator": "radiative transfer, source function and line formation"
+      }
+     ]
+    },
+    {
+     "text": "Deep inside a star, photons random-walk: mean free path l equals one over kappa rho can be centimetres in the solar core, yet energy takes of order ten thousand to one hundred thousand years to diffuse out, depending on model details. Radiative diffusion flux is proportional to temperature gradient over Rosseland opacity, linking interior structure to opacity tables.",
+     "claimIds": [
+      "C04",
+      "C11"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "carroll-ostlie-2e",
+       "locator": "stellar atmospheres, limb darkening and spectra"
+      },
+      {
+       "sourceId": "kippenhahn-stellar-2e",
+       "locator": "opacity, Rosseland mean and radiative transport"
+      }
+     ]
+    },
+    {
+     "text": "Rosseland mean opacity is a harmonic mean weighted by temperature derivative of Planck function, so transparent spectral windows dominate energy transport. Small opacity errors in those windows shift stellar model radii and pulsation behaviour measurably; the solar abundance problem, where revised opacities worsened helioseismic agreement, shows transfer inputs are tested by independent data.",
+     "claimIds": [
+      "C11"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "kippenhahn-stellar-2e",
+       "locator": "opacity, Rosseland mean and radiative transport"
+      }
+     ]
+    },
+    {
+     "text": "Curve-of-growth numbers discipline intuition. Doubling iron abundance barely changes a saturated line's equivalent width, perhaps ten percent, while a weak line doubles. Precision abundances therefore prefer weak lines on the linear part, with microturbulence fitted from requiring strong and weak lines of one species to agree, an internal consistency check with stated uncertainty.",
+     "claimIds": [
+      "C07"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "ryden-peterson",
+       "locator": "radiation and matter: transfer and non-LTE"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "limits",
+   "title": "Limits: scattering, geometry, and time dependence",
+   "bullets": [
+    {
+     "text": "Pure scattering conserves photons but redirects them; the source function then depends on mean intensity over all directions, coupling every point to the whole atmosphere. Electron-scattering atmospheres of hot stars show shallow lines and polarized light. Treating scattering as absorption overestimates thermalization and biases temperatures, a classic modelling error.",
+     "claimIds": [
+      "C09"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "rybicki-lightman",
+       "locator": "radiative transfer, source function and line formation"
+      }
+     ]
+    },
+    {
+     "text": "Plane-parallel static atmospheres are approximations. Granulation, winds, rotation, and magnetic fields make real atmospheres three-dimensional and time-dependent. Solar line asymmetries and bisectors record convective velocity fields; one-dimensional models absorb these into fudge parameters like micro- and macroturbulence, whose fitted values should not be mistaken for physical velocities without that caveat.",
+     "claimIds": [
+      "C03"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "carroll-ostlie-2e",
+       "locator": "stellar atmospheres, limb darkening and spectra"
+      }
+     ]
+    },
+    {
+     "text": "Velocity gradients shift line opacity in frequency, letting photons escape more easily, the Sobolev effect exploited in stellar-wind P Cygni profiles. Static transfer applied to an expanding atmosphere misestimates mass-loss rates badly. Conversely, profile shape then measures the velocity law, turning a complication into a diagnostic when modelled honestly.",
+     "claimIds": [
+      "C01"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "carroll-ostlie-2e",
+       "locator": "stellar atmospheres, limb darkening and spectra"
+      }
+     ]
+    },
+    {
+     "text": "Frontier cases push all assumptions at once: exoplanet transmission spectra probe terminator geometry with clouds and refraction; accretion discs are irradiated, shearing, and magnetized. Discriminating evidence comes from comparing multiple lines, phases, and wavelengths against models with different assumptions, and reporting which conclusions survive the model spread rather than quoting one fit.",
+     "claimIds": [
+      "C03",
+      "C09"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "ryden-peterson",
+       "locator": "radiation and matter: transfer and non-LTE"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "diagrams": [
+  {
+   "id": "d1",
+   "title": "Optical depth and escape layer",
+   "kind": "profile",
+   "spec": "Cross-section: atmosphere layers temperature decreasing upward; vertical ray tau=1 deep, slant limb ray tau=1 high; annotate e^-tau weighting peaking near tau=1.",
+   "alt": "We see each wavelength from the depth where its optical depth is about one."
+  },
+  {
+   "id": "d2",
+   "title": "Curve of growth",
+   "kind": "plot",
+   "spec": "Log-log x column density N, y equivalent width; three regimes labelled linear, flat sqrt(ln N), damping sqrt(N) with slopes 1, shallow, 1/2.",
+   "alt": "Line strength saturates; regime determines how abundance is inferred."
+  }
+ ],
+ "practice": {
+  "title": "Grey-atmosphere temperature",
+  "prompt": "For a grey atmosphere with T_eff = 6000 K, use T^4 = (3/4) T_eff^4 (tau + 2/3). Compute T at tau = 0 in kelvin.",
+  "checker": {
+   "type": "numeric",
+   "expected": 5045,
+   "tolerance": 40,
+   "unit": "K"
+  },
+  "rubric": [
+   "Substitutes tau=0 giving factor (3/4)(2/3)=1/2",
+   "Takes fourth root of 0.5, about 0.841",
+   "Multiplies by 6000 K for about 5045 K",
+   "Notes surface layers are cooler than T_eff"
+  ],
+  "solution": "T = 6000 x (0.5)^(1/4) = 6000 x 0.841 = about 5045 K at the top of a grey atmosphere."
+ },
+ "cards": [
+  {
+   "id": "k1",
+   "front": "Transfer equation in tau form?",
+   "back": "dI/dtau = I - S; emergent I samples S near tau = 1 with e^-tau weighting.",
+   "claimIds": [
+    "C01",
+    "C02"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "rybicki-lightman",
+     "locator": "radiative transfer, source function and line formation"
+    }
+   ]
+  },
+  {
+   "id": "k2",
+   "front": "Source function in LTE?",
+   "back": "S = B(T), the Planck function at local temperature.",
+   "claimIds": [
+    "C03"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "carroll-ostlie-2e",
+     "locator": "stellar atmospheres, limb darkening and spectra"
+    }
+   ]
+  },
+  {
+   "id": "k3",
+   "front": "Grey atmosphere law?",
+   "back": "T^4 = (3/4) T_eff^4 (tau + 2/3); T=T_eff at tau=2/3.",
+   "claimIds": [
+    "C05",
+    "C10"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "rybicki-lightman",
+     "locator": "radiative transfer, source function and line formation"
+    }
+   ]
+  },
+  {
+   "id": "k4",
+   "front": "Why limb darkening?",
+   "back": "Slant rays reach tau=1 higher and cooler than disc-centre rays.",
+   "claimIds": [
+    "C06"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "carroll-ostlie-2e",
+     "locator": "stellar atmospheres, limb darkening and spectra"
+    }
+   ]
+  },
+  {
+   "id": "k5",
+   "front": "Curve of growth regimes?",
+   "back": "Linear in N, then flat sqrt(ln N) saturated, then sqrt(N) damping wings.",
+   "claimIds": [
+    "C07"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "rybicki-lightman",
+     "locator": "radiative transfer, source function and line formation"
+    }
+   ]
+  },
+  {
+   "id": "k6",
+   "front": "Voigt profile components?",
+   "back": "Gaussian thermal/turbulent core convolved with Lorentzian damping wings.",
+   "claimIds": [
+    "C08"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "carroll-ostlie-2e",
+     "locator": "stellar atmospheres, limb darkening and spectra"
+    }
+   ]
+  },
+  {
+   "id": "k7",
+   "front": "Rosseland mean opacity role?",
+   "back": "Harmonic, window-weighted mean controlling radiative diffusion in interiors.",
+   "claimIds": [
+    "C11"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "kippenhahn-stellar-2e",
+     "locator": "opacity, Rosseland mean and radiative transport"
+    }
+   ]
+  },
+  {
+   "id": "k8",
+   "front": "Mean free path formula?",
+   "back": "l = 1/(kappa rho), with kappa in cm2/g and rho in g/cm3.",
+   "claimIds": [
+    "C04"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "ryden-peterson",
+     "locator": "radiation and matter: transfer and non-LTE"
+    }
+   ]
+  },
+  {
+   "id": "k9",
+   "front": "Non-LTE meaning?",
+   "back": "Level populations set by radiation field plus collisions, not Boltzmann at local T.",
+   "claimIds": [
+    "C03"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "rybicki-lightman",
+     "locator": "radiative transfer, source function and line formation"
+    }
+   ]
+  },
+  {
+   "id": "k10",
+   "front": "Sobolev effect?",
+   "back": "Velocity gradients shift line opacity, easing photon escape in expanding atmospheres.",
+   "claimIds": [
+    "C01"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "carroll-ostlie-2e",
+     "locator": "stellar atmospheres, limb darkening and spectra"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "q1",
+   "question": "Emergent intensity mainly samples source function near:",
+   "options": [
+    "Optical depth near hundred",
+    "Optical depth near zero",
+    "Optical depth near unity",
+    "The stellar centre point"
+   ],
+   "answerIndex": 2,
+   "explanation": "e^-tau weighting peaks the contribution around tau of order one.",
+   "claimIds": [
+    "C02"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "carroll-ostlie-2e",
+     "locator": "stellar atmospheres, limb darkening and spectra"
+    }
+   ]
+  },
+  {
+   "id": "q2",
+   "question": "In LTE the source function equals:",
+   "options": [
+    "Planck function at local T",
+    "Opacity times density",
+    "Zero at all wavelengths",
+    "Mean intensity everywhere"
+   ],
+   "answerIndex": 0,
+   "explanation": "Kirchhoff's law under collisional equilibrium.",
+   "claimIds": [
+    "C03"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "carroll-ostlie-2e",
+     "locator": "stellar atmospheres, limb darkening and spectra"
+    }
+   ]
+  },
+  {
+   "id": "q3",
+   "question": "Limb darkening happens because limb rays escape from:",
+   "options": [
+    "The same depth everywhere",
+    "Higher cooler layer",
+    "Below the photosphere",
+    "Deeper hotter layers"
+   ],
+   "answerIndex": 1,
+   "explanation": "Slant geometry reaches tau=1 higher up.",
+   "claimIds": [
+    "C06"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "ryden-peterson",
+     "locator": "radiation and matter: transfer and non-LTE"
+    }
+   ]
+  },
+  {
+   "id": "q4",
+   "question": "A saturated line's equivalent width grows roughly as:",
+   "options": [
+    "Independent of physics",
+    "As N squared strongly",
+    "Linearly with column N",
+    "Square root of log N"
+   ],
+   "answerIndex": 3,
+   "explanation": "The flat part of the curve of growth.",
+   "claimIds": [
+    "C07"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "rybicki-lightman",
+     "locator": "radiative transfer, source function and line formation"
+    }
+   ]
+  },
+  {
+   "id": "q5",
+   "question": "At tau=2/3 in a grey atmosphere, T equals:",
+   "options": [
+    "Effective temperature value",
+    "Twice effective temperature",
+    "Half effective temperature",
+    "Zero kelvin exactly"
+   ],
+   "answerIndex": 0,
+   "explanation": "By construction of the grey solution.",
+   "claimIds": [
+    "C05",
+    "C10"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "carroll-ostlie-2e",
+     "locator": "stellar atmospheres, limb darkening and spectra"
+    }
+   ]
+  },
+  {
+   "id": "q6",
+   "question": "Rosseland opacity is dominated by:",
+   "options": [
+    "Only line cores",
+    "Most opaque wavelengths",
+    "Transparent windows",
+    "Scattering at radio bands"
+   ],
+   "answerIndex": 2,
+   "explanation": "Harmonic mean weights low-opacity windows.",
+   "claimIds": [
+    "C11"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "kippenhahn-stellar-2e",
+     "locator": "opacity, Rosseland mean and radiative transport"
+    }
+   ]
+  },
+  {
+   "id": "q7",
+   "question": "Forbidden nebular lines appear because:",
+   "options": [
+    "Density is extremely high",
+    "Collisions are rare enough",
+    "Gravity is absent there",
+    "Temperature is near zero"
+   ],
+   "answerIndex": 1,
+   "explanation": "Slow radiative decay wins when collisional quenching is rare.",
+   "claimIds": [
+    "C03"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "ryden-peterson",
+     "locator": "radiation and matter: transfer and non-LTE"
+    }
+   ]
+  },
+  {
+   "id": "q8",
+   "question": "Pure scattering source function depends on:",
+   "options": [
+    "Mean intensity over directions",
+    "Local temperature at each point",
+    "Density value only",
+    "Opacity value only"
+   ],
+   "answerIndex": 0,
+   "explanation": "Scattered photons couple points across the atmosphere.",
+   "claimIds": [
+    "C09"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "rybicki-lightman",
+     "locator": "radiative transfer, source function and line formation"
+    }
+   ]
+  }
+ ],
+ "coverage": [
+  {
+   "claimId": "C01",
+   "cardIds": [
+    "k1",
+    "k10"
+   ],
+   "quizIds": []
+  },
+  {
+   "claimId": "C02",
+   "cardIds": [
+    "k1"
+   ],
+   "quizIds": [
+    "q1"
+   ]
+  },
+  {
+   "claimId": "C03",
+   "cardIds": [
+    "k2",
+    "k9"
+   ],
+   "quizIds": [
+    "q2",
+    "q7"
+   ]
+  },
+  {
+   "claimId": "C04",
+   "cardIds": [
+    "k8"
+   ],
+   "quizIds": []
+  },
+  {
+   "claimId": "C05",
+   "cardIds": [
+    "k3"
+   ],
+   "quizIds": [
+    "q5"
+   ]
+  },
+  {
+   "claimId": "C06",
+   "cardIds": [
+    "k4"
+   ],
+   "quizIds": [
+    "q3"
+   ]
+  },
+  {
+   "claimId": "C07",
+   "cardIds": [
+    "k5"
+   ],
+   "quizIds": [
+    "q4"
+   ]
+  },
+  {
+   "claimId": "C08",
+   "cardIds": [
+    "k6"
+   ],
+   "quizIds": []
+  },
+  {
+   "claimId": "C09",
+   "cardIds": [],
+   "quizIds": [
+    "q8"
+   ]
+  },
+  {
+   "claimId": "C10",
+   "cardIds": [
+    "k3"
+   ],
+   "quizIds": [
+    "q5"
+   ]
+  },
+  {
+   "claimId": "C11",
+   "cardIds": [
+    "k7"
+   ],
+   "quizIds": [
+    "q6"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "sourceId": "rybicki-lightman",
+   "note": "Transfer equation and profiles in depth."
+  },
+  {
+   "sourceId": "carroll-ostlie-2e",
+   "note": "Undergraduate atmosphere treatment."
+  },
+  {
+   "sourceId": "kippenhahn-stellar-2e",
+   "note": "Interior transport and opacity means."
+  },
+  {
+   "sourceId": "ryden-peterson",
+   "note": "Cross-check on optical depth."
+  }
+ ],
+ "datedFacts": [
+  {
+   "fact": "Solar-abundance/opacity tension and 3D/non-LTE atmosphere modelling status as surveyed in Kippenhahn et al. 2e; frontier transmission-spectroscopy cases as of Ryden & Peterson",
+   "asOf": "2012 / 2020",
+   "sourceId": "kippenhahn-stellar-2e"
+  }
+ ],
+ "code": {
+  "language": "python",
+  "title": "Grey atmosphere and curve of growth",
+  "code": "import numpy as np\nTeff=5778.0\nfor tau in (0, 2/3, 1, 3, 10):\n    T=Teff*(0.75*(tau+2/3))**0.25\n    print(f'tau={tau:.2f} T={T:.0f} K')\n# Toy equivalent width: W = Wsat*(1-exp(-N/N0)) + wing*sqrt(N/N0) capped illustration\nN=np.logspace(-2,3,6)\nW=0.1*(1-np.exp(-N/1.0))+0.02*np.sqrt(N)\nfor n,w in zip(N,W): print(f'N={n:.2g} W={w:.3f} (arbitrary units)')",
+  "explanation": "Grey-atmosphere temperature law plus a toy saturating equivalent width showing linear then slow growth."
+ }
+}

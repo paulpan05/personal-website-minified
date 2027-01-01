@@ -1,0 +1,783 @@
+{
+ "id": "AS29",
+ "slug": "exoplanet-demographics-occurrence-rates",
+ "title": "Exoplanet demographics and occurrence rates",
+ "half": "astronomy",
+ "sectionId": "astronomy-c",
+ "sectionTitle": "Exoplanets",
+ "prereqs": [
+  "AS27",
+  "AS28"
+ ],
+ "accelerated": false,
+ "hours": 3.5,
+ "question": "How do detected planets become occurrence rates per star once geometry, sensitivity, and false positives are corrected?",
+ "summary": "Demographics inverts a detected sample through completeness: geometric probability, detection efficiency, and reliability. Occurrence rates state planets per star in a defined period-radius or mass-separation box, with uncertainties dominated by small numbers and stellar samples.",
+ "entry": {
+  "invitation": "Counting discovered planets tells you mostly about telescopes; demographics is the careful work of turning discoveries into how common planets actually are.",
+  "whyItMatters": "Formation theory predicts populations, not individual planets, so occurrence rates are the test. Every step, from injection-recovery completeness to false-positive reliability, changes the answer, and quoting a rate without its box and corrections is meaningless.",
+  "shortAnswer": "An occurrence rate answers a precise question: how many planets per star exist inside a stated box of period and radius, or mass and separation, around a stated type of star. Detected planets are a filtered subset. Transit geometry hides most inclinations, pipelines miss shallow or long-period signals, vetting removes some real planets and passes some false positives, and the target star sample itself is selected. Demography therefore measures completeness by injecting synthetic transits into real data and recovering them, estimates reliability from false-positive modelling, and weights each detection by the inverse of its total detection probability. Summing those weights over surveyed stars gives planets per star, with Poisson uncertainty from the small number of detections often dominating. Results consistently show small planets are common: sub-Neptunes and super-Earths on orbits under a few hundred days occur around a substantial fraction of Sun-like stars, while giant planets are rarer and depend strongly on host metallicity. Extrapolating beyond surveyed boxes, especially to Earth analogues at one year, multiplies model assumptions and must be labelled as extrapolation.",
+  "canSay": [
+   "Occurrence is planets per star inside a defined parameter box and stellar sample.",
+   "Completeness combines geometry, pipeline recovery, and vetting efficiency for real planets; reliability is a separate factor.",
+   "Injection-recovery tests measure detection efficiency on real noise.",
+   "Small planets are common; giants are rarer and metallicity-dependent."
+  ],
+  "shouldNotClaim": [
+   "That raw discovery counts compare populations across methods or surveys.",
+   "That an extrapolated Earth-analogue rate was directly measured.",
+   "That occurrence around Sun-like stars applies unchanged to all stellar types."
+  ],
+  "whereThisLands": "A demographic claim is only as good as its box, completeness model, reliability estimate, and uncertainty budget."
+ },
+ "claims": [
+  {
+   "id": "C01",
+   "claim": "Occurrence rate is planets per star within a stated period-radius or mass-separation box and stellar sample."
+  },
+  {
+   "id": "C02",
+   "claim": "Transit completeness is the product of geometric probability, pipeline detection efficiency, and vetting efficiency for real planets; candidate reliability is separate."
+  },
+  {
+   "id": "C03",
+   "claim": "Injection-recovery of synthetic signals into real data measures detection efficiency including noise and gaps."
+  },
+  {
+   "id": "C04",
+   "claim": "Inverse-detection-probability weighting converts detections to population estimates, amplifying rare hard detections."
+  },
+  {
+   "id": "C05",
+   "claim": "Poisson uncertainty from few detections often dominates occurrence error budgets in sparse boxes."
+  },
+  {
+   "id": "C06",
+   "claim": "Sub-Neptunes and super-Earths on short-to-moderate orbits are common around Sun-like stars."
+  },
+  {
+   "id": "C07",
+   "claim": "Giant-planet occurrence rises strongly with host-star metallicity, unlike small-planet occurrence."
+  },
+  {
+   "id": "C08",
+   "claim": "Occurrence depends on stellar type, with small-planet rates generally higher around lower-mass stars in surveyed boxes."
+  },
+  {
+   "id": "C09",
+   "claim": "False-positive reliability corrections matter most for small, long-period, low signal-to-noise candidates."
+  },
+  {
+   "id": "C10",
+   "claim": "Extrapolation to Earth analogues at one-year periods extends beyond direct completeness and is model-dependent."
+  },
+  {
+   "id": "C11",
+   "claim": "Multiplicity and architecture statistics require correcting for planets missed in known systems."
+  }
+ ],
+ "sections": [
+  {
+   "id": "mechanism",
+   "title": "From detections to occurrence",
+   "bullets": [
+    {
+     "text": "Define the box first: period range, radius or mass range, host spectral type, and metallicity range. A rate quoted without the box cannot be compared between surveys, because occurrence rises steeply toward small radii and longer periods in many regimes, so widening the box mechanically inflates the number.",
+     "claimIds": [
+      "C01"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "seager-exoplanets",
+       "locator": "topic: exoplanet demographics"
+      }
+     ]
+    },
+    {
+     "text": "For transits, total detection probability factorises approximately into geometric transit probability, pipeline efficiency at that depth and period, and vetting efficiency, the probability vetting passes a real planet; reliability, the probability a surviving candidate is real, enters separately in the weighting. Each factor can be far below one: geometry near half a percent at one year, pipeline efficiency falling for shallow signals, vetting losses for unusual shapes.",
+     "claimIds": [
+      "C02"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "carroll-ostlie-2e",
+       "locator": "topic: transit surveys and completeness"
+      }
+     ]
+    },
+    {
+     "text": "Injection-recovery inserts synthetic transits of known period, radius, and impact parameter into real pixel or light-curve data and runs the identical pipeline. Recovered fraction as a function of signal-to-noise and period measures efficiency including stellar noise, data gaps, and pipeline quirks that analytic noise models miss.",
+     "claimIds": [
+      "C03"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "seager-exoplanets",
+       "locator": "topic: completeness and injection tests"
+      }
+     ]
+    },
+    {
+     "text": "Weighting each detection by inverse detection probability and dividing by surveyed stars estimates planets per star. A single hard detection with probability 0.01 contributes weight 100, so a handful of such planets dominate both the estimate and its variance, which is why sparse-box rates carry large asymmetric uncertainties.",
+     "claimIds": [
+      "C04",
+      "C05"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "ryden-peterson",
+       "locator": "topic: occurrence rates and selection effects"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "evidence",
+   "title": "What populations look like",
+   "bullets": [
+    {
+     "text": "Transit demographics find super-Earths and sub-Neptunes, roughly 1 to 4 Earth radii on orbits under a few hundred days, occurring around a substantial fraction of Sun-like stars, of order tens of percent per star in combined boxes. The exact figure moves with box edges and completeness treatment, so comparisons must harmonise both.",
+     "claimIds": [
+      "C06"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "seager-exoplanets",
+       "locator": "topic: planet occurrence and populations"
+      }
+     ]
+    },
+    {
+     "text": "Giant planets show the opposite pattern: hot Jupiters occur around roughly one percent of Sun-like stars, longer-period giants around several to ten percent depending on box, and occurrence climbs steeply with host metallicity. That metallicity correlation supports core-accretion expectations that solid inventory limits giant formation.",
+     "claimIds": [
+      "C07"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "carroll-ostlie-2e",
+       "locator": "topic: giant planets and metallicity correlation"
+      }
+     ]
+    },
+    {
+     "text": "Small-planet occurrence in surveyed short-period boxes is generally higher around K and M dwarfs than Sun-like stars, while giant occurrence falls toward lower stellar mass. Stellar mass thus shapes both ends of the population, and occurrence must be quoted per stellar type rather than as a universal constant.",
+     "claimIds": [
+      "C08"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "openstax-astronomy-2e",
+       "locator": "topic: exoplanet populations"
+      }
+     ]
+    },
+    {
+     "text": "Radial-velocity and microlensing demographics extend the map: microlensing sensitivity peaks for cold Neptune-mass planets beyond the snow line, while imaging shows wide super-Jupiters are rare. Joining methods requires a common population model evaluated through each survey's selection function.",
+     "claimIds": [
+      "C01",
+      "C11"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "seager-exoplanets",
+       "locator": "topic: combining demographic surveys"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "quantitative",
+   "title": "Reliability, multiplicity, uncertainty",
+   "bullets": [
+    {
+     "text": "Reliability is the probability a candidate is a real planet rather than a false positive or false alarm. For small long-period candidates near detection threshold, reliability can fall well below one, and ignoring it inflates occurrence precisely where extrapolation to Earth analogues begins, so modern analyses model it jointly with completeness.",
+     "claimIds": [
+      "C09"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "carroll-ostlie-2e",
+       "locator": "topic: transit candidate reliability"
+      }
+     ]
+    },
+    {
+     "text": "Multi-planet systems complicate counting: once one planet transits, companions have correlated inclinations, so geometric probabilities are not independent. Architecture statistics, such as mutual inclination dispersion of a few degrees in compact multis, come from modelling missed planets in known systems, not from raw counts of singles versus multis.",
+     "claimIds": [
+      "C11"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "carroll-ostlie-2e",
+       "locator": "topic: planetary system architectures"
+      }
+     ]
+    },
+    {
+     "text": "Uncertainty budgets separate Poisson counting error, completeness-model error, stellar-parameter error, and reliability error. In well-populated boxes completeness systematics dominate at the ten-to-twenty percent level; in sparse boxes a single detection changes the rate by factors, and credible intervals must reflect that discreteness.",
+     "claimIds": [
+      "C05"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "ryden-peterson",
+       "locator": "topic: statistical uncertainties in demographics"
+      }
+     ]
+    },
+    {
+     "text": "Stellar sample definition is part of the measurement: magnitude limits, activity cuts, binary exclusion, and metallicity distribution of targets all bias occurrence if the underlying galaxy population differs. Reweighting to a volume-limited sample changes rates at levels comparable to quoted errors for some boxes.",
+     "claimIds": [
+      "C01",
+      "C08"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "seager-exoplanets",
+       "locator": "topic: target selection and demographics"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "limits",
+   "title": "Extrapolation and open questions",
+   "bullets": [
+    {
+     "text": "Earth-analogue occurrence, Earth-size planets in roughly one-year orbits around Sun-like stars, lies where transit geometry, pipeline efficiency, and reliability are all poor. Published estimates extrapolate period and radius distributions from better-measured boxes and differ by factors of several; they are model statements, not direct counts.",
+     "claimIds": [
+      "C10"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "carroll-ostlie-2e",
+       "locator": "topic: Earth analogues and occurrence extrapolation"
+      }
+     ]
+    },
+    {
+     "text": "Radius distributions show structure, including a dip near 1.5 to 2 Earth radii, whose location shifts with period and stellar type. Demographic precision in surveys summarised through 2022 tests formation and evolution models against such features, but stellar radius errors blur the dip if not propagated planet by planet.",
+     "claimIds": [
+      "C06"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "openstax-astronomy-2e",
+       "locator": "topic: exoplanet populations and radius distribution"
+      }
+     ]
+    },
+    {
+     "text": "Occurrence around evolved stars, in binaries, and in different galactic environments remains sparsely measured. Applying solar-neighbourhood rates to those populations assumes formation depends only on measured stellar properties, an assumption microlensing and cluster surveys are beginning to test rather than confirm.",
+     "claimIds": [
+      "C08",
+      "C11"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "openstax-astronomy-2e",
+       "locator": "topic: exoplanet populations and environments"
+      }
+     ]
+    },
+    {
+     "text": "Archive census totals change with each update and say nothing about occurrence without completeness. Demographic reasoning therefore works from defined samples and selection functions, which remain valid as catalogues grow.",
+     "claimIds": [
+      "C01",
+      "C02"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "nasa-exoplanet-archive",
+       "locator": "archive tables and completeness documentation"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "diagrams": [
+  {
+   "id": "d1",
+   "title": "Completeness versus period and radius",
+   "kind": "plot",
+   "spec": "Axes: x orbital period 1 to 1000 days, log scale; y planet radius 0.5 to 15 Earth radii, log scale. Computed total-completeness contours 0.001, 0.01, 0.1 (geometry alone caps completeness near 0.2 even at 1-day period) from geometric probability R_star/a, with a = (P/1 year)^(2/3) AU and R_star = 0.00465 AU, times pipeline efficiency 1/(1+exp(-(SNR-7.1))) where SNR = depth/100 ppm × sqrt(number of transits in a 4-year baseline) and depth = (Rp/109 Earth radii)^2 for a Sun-like star. Schematic noise model, not a named survey. Mark Earth analogue and hot Jupiter locations.",
+   "alt": "Completeness collapses toward small radius and long period, where extrapolation begins."
+  },
+  {
+   "id": "d2",
+   "title": "Occurrence weighting illustration",
+   "kind": "budget",
+   "spec": "Step budget for a defined box, each step labelled with its value: 40 detected candidates; × reliability 0.9 gives 36 expected real detections; ÷ mean completeness 0.08 gives 450 inferred planets in the surveyed sample; ÷ 2000 surveyed stars gives occurrence 0.225 planets per star. Poisson whisker on the final bar from sqrt(40)/40, about 16 percent, before completeness systematics.",
+   "alt": "Each correction multiplies the raw count; sparse detections dominate uncertainty."
+  }
+ ],
+ "code": {
+  "language": "python",
+  "title": "Completeness-corrected occurrence toy model",
+  "code": "import math\nstars=2000\ndetections=[(0.20,0.95),(0.05,0.90),(0.02,0.85),(0.10,0.98)]  # completeness, reliability\nweights=[r/c for c,r in detections]\nocc=sum(weights)/stars\nerr=math.sqrt(sum(w*w for w in weights))/stars\nprint(f'weights={[round(w,1) for w in weights]}')\nprint(f'occurrence={occ:.3f} +/- {err:.3f} planets per star in box')\n",
+  "explanation": "Weights detections by reliability over completeness and propagates weight variance to occurrence uncertainty."
+ },
+ "practice": {
+  "title": "Occurrence from a stated candidate list",
+  "prompt": "Given: 1500 surveyed stars; three detections with (completeness, reliability) = (0.10, 1.0), (0.04, 0.8), (0.02, 0.9). Compute occurrence in planets per star in the stated box using weight = reliability/completeness summed over detections divided by stars.",
+  "checker": {
+   "type": "numeric",
+   "expected": 0.05,
+   "tolerance": 0.004,
+   "unit": "planets per star"
+  },
+  "rubric": [
+   "Weights computed as reliability divided by completeness for each detection",
+   "Weights summed and divided by 1500 surveyed stars",
+   "Result near 0.05 planets per star with box and sample stated",
+   "Notes Poisson and completeness uncertainty dominate with three detections"
+  ],
+  "solution": "Weights: 1.0/0.10=10; 0.8/0.04=20; 0.9/0.02=45. Sum=75. Occurrence=75/1500=0.050 planets per star in the box. With three detections, counting uncertainty is large and asymmetric; the hardest detection contributes most weight and variance, so the credible interval spans factors rather than percent."
+ },
+ "cards": [
+  {
+   "id": "k1",
+   "front": "What must an occurrence rate always state?",
+   "back": "Parameter box, host stellar sample, and completeness and reliability corrections applied.",
+   "claimIds": [
+    "C01"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "seager-exoplanets",
+     "locator": "topic: occurrence rate definition"
+    }
+   ]
+  },
+  {
+   "id": "k2",
+   "front": "What three factors make transit completeness?",
+   "back": "Geometric probability, pipeline detection efficiency, and vetting efficiency for real planets; reliability is separate.",
+   "claimIds": [
+    "C02"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "carroll-ostlie-2e",
+     "locator": "topic: completeness factors and reliability"
+    }
+   ]
+  },
+  {
+   "id": "k3",
+   "front": "How is pipeline efficiency measured realistically?",
+   "back": "Injection-recovery: synthetic transits inserted into real data and run through the identical pipeline.",
+   "claimIds": [
+    "C03"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "ryden-peterson",
+     "locator": "topic: injection-recovery tests"
+    }
+   ]
+  },
+  {
+   "id": "k4",
+   "front": "Why do hard detections dominate occurrence variance?",
+   "back": "Inverse-probability weighting gives them huge weights; few such planets swing the estimate.",
+   "claimIds": [
+    "C04",
+    "C05"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "seager-exoplanets",
+     "locator": "topic: inverse-probability weighting"
+    }
+   ]
+  },
+  {
+   "id": "k5",
+   "front": "How common are sub-Neptunes and super-Earths?",
+   "back": "Common: tens of percent per Sun-like star in combined short-to-moderate period boxes.",
+   "claimIds": [
+    "C06"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "seager-exoplanets",
+     "locator": "topic: small-planet occurrence"
+    }
+   ]
+  },
+  {
+   "id": "k6",
+   "front": "How does giant occurrence depend on metallicity?",
+   "back": "It rises strongly with host metallicity, supporting solid-inventory limits in core accretion.",
+   "claimIds": [
+    "C07"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "carroll-ostlie-2e",
+     "locator": "topic: giant occurrence and metallicity"
+    }
+   ]
+  },
+  {
+   "id": "k7",
+   "front": "How does occurrence vary with stellar type?",
+   "back": "Small planets more frequent around lower-mass stars in surveyed boxes; giants rarer there.",
+   "claimIds": [
+    "C08"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "ryden-peterson",
+     "locator": "topic: occurrence versus stellar type"
+    }
+   ]
+  },
+  {
+   "id": "k8",
+   "front": "Where does reliability correction matter most?",
+   "back": "Small, long-period, low signal-to-noise candidates near detection threshold.",
+   "claimIds": [
+    "C09"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "seager-exoplanets",
+     "locator": "topic: reliability corrections"
+    }
+   ]
+  },
+  {
+   "id": "k9",
+   "front": "Why are Earth-analogue rates extrapolations?",
+   "back": "Geometry, efficiency, and reliability are all poor at Earth size and one-year period.",
+   "claimIds": [
+    "C10"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "seager-exoplanets",
+     "locator": "topic: Earth-analogue extrapolation"
+    }
+   ]
+  },
+  {
+   "id": "k10",
+   "front": "Why are multi-planet geometries correlated?",
+   "back": "Companions share near-common orbital planes, so transit probabilities are not independent.",
+   "claimIds": [
+    "C11"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "carroll-ostlie-2e",
+     "locator": "topic: multiplicity and architecture statistics"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "q1",
+   "question": "An occurrence rate is meaningless without stating:",
+   "options": [
+    "the parameter box and stellar sample",
+    "the telescope manufacturer's name",
+    "the discoverer's preferred formation model",
+    "the exact calendar date of discovery"
+   ],
+   "answerIndex": 0,
+   "explanation": "Rates depend on box edges and host sample; both define the quantity.",
+   "claimIds": [
+    "C01"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "seager-exoplanets",
+     "locator": "topic: occurrence rate definition"
+    }
+   ]
+  },
+  {
+   "id": "q2",
+   "question": "Injection-recovery tests measure:",
+   "options": [
+    "true mass of each candidate planet",
+    "pipeline efficiency on real noise and gaps",
+    "stellar metallicity distribution of targets",
+    "planet atmospheric escape rates directly"
+   ],
+   "answerIndex": 1,
+   "explanation": "Synthetic signals in real data reveal recovered fraction versus signal properties.",
+   "claimIds": [
+    "C03"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "carroll-ostlie-2e",
+     "locator": "topic: injection-recovery tests"
+    }
+   ]
+  },
+  {
+   "id": "q3",
+   "question": "A detection with completeness 0.01 and reliability 0.9 has weight:",
+   "options": [
+    "about 0.009 in the sum",
+    "about 0.9 in the sum",
+    "about 90 in the sum",
+    "about 900 in the sum"
+   ],
+   "answerIndex": 2,
+   "explanation": "Weight is reliability over completeness, 0.9/0.01 = 90.",
+   "claimIds": [
+    "C04"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "ryden-peterson",
+     "locator": "topic: inverse-probability weighting"
+    }
+   ]
+  },
+  {
+   "id": "q4",
+   "question": "Giant-planet occurrence versus host metallicity:",
+   "options": [
+    "rises strongly as metallicity rises",
+    "is independent of metallicity",
+    "peaks only at zero metallicity",
+    "falls steeply as metallicity rises"
+   ],
+   "answerIndex": 0,
+   "explanation": "Metal-rich stars host giants far more often, as core accretion expects.",
+   "claimIds": [
+    "C07"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "carroll-ostlie-2e",
+     "locator": "topic: giant occurrence and metallicity"
+    }
+   ]
+  },
+  {
+   "id": "q5",
+   "question": "Ignoring false-positive reliability most inflates occurrence for:",
+   "options": [
+    "bright stars with many transits",
+    "planets with radial-velocity masses",
+    "large short-period giant candidates",
+    "small long-period threshold candidates"
+   ],
+   "answerIndex": 3,
+   "explanation": "Reliability drops near threshold, exactly where small long-period candidates sit.",
+   "claimIds": [
+    "C09"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "seager-exoplanets",
+     "locator": "topic: reliability corrections"
+    }
+   ]
+  },
+  {
+   "id": "q6",
+   "question": "Earth-analogue occurrence estimates differ by factors mainly because:",
+   "options": [
+    "Earth's radius is too poorly measured to use",
+    "they extrapolate beyond direct completeness",
+    "transit geometry is unknown in principle",
+    "Sun-like stars cannot host small planets"
+   ],
+   "answerIndex": 1,
+   "explanation": "Different distribution extrapolations from better-measured boxes give different rates.",
+   "claimIds": [
+    "C10"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "carroll-ostlie-2e",
+     "locator": "topic: Earth-analogue extrapolation"
+    }
+   ]
+  },
+  {
+   "id": "q7",
+   "question": "Compact multi-planet systems imply mutual inclinations of:",
+   "options": [
+    "a few degrees typically inferred",
+    "exactly zero for every system",
+    "ninety degrees for most systems",
+    "tens of degrees typically observed"
+   ],
+   "answerIndex": 0,
+   "explanation": "Correlated transits require near-common planes within a few degrees.",
+   "claimIds": [
+    "C11"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "ryden-peterson",
+     "locator": "topic: multiplicity and architecture statistics"
+    }
+   ]
+  },
+  {
+   "id": "q8",
+   "question": "In a sparse box with two detections, occurrence uncertainty is dominated by:",
+   "options": [
+    "limb-darkening coefficient choice",
+    "stellar radius error propagated through density",
+    "Poisson counting and large weights",
+    "telescope pointing jitter"
+   ],
+   "answerIndex": 2,
+   "explanation": "Few detections with large inverse-probability weights give factor-level uncertainty.",
+   "claimIds": [
+    "C05"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "ryden-peterson",
+     "locator": "topic: Poisson uncertainty in sparse boxes"
+    }
+   ]
+  }
+ ],
+ "coverage": [
+  {
+   "claimId": "C01",
+   "cardIds": [
+    "k1"
+   ],
+   "quizIds": [
+    "q1"
+   ]
+  },
+  {
+   "claimId": "C02",
+   "cardIds": [
+    "k2"
+   ],
+   "quizIds": []
+  },
+  {
+   "claimId": "C03",
+   "cardIds": [
+    "k3"
+   ],
+   "quizIds": [
+    "q2"
+   ]
+  },
+  {
+   "claimId": "C04",
+   "cardIds": [
+    "k4"
+   ],
+   "quizIds": [
+    "q3"
+   ]
+  },
+  {
+   "claimId": "C05",
+   "cardIds": [
+    "k4"
+   ],
+   "quizIds": [
+    "q8"
+   ]
+  },
+  {
+   "claimId": "C06",
+   "cardIds": [
+    "k5"
+   ],
+   "quizIds": []
+  },
+  {
+   "claimId": "C07",
+   "cardIds": [
+    "k6"
+   ],
+   "quizIds": [
+    "q4"
+   ]
+  },
+  {
+   "claimId": "C08",
+   "cardIds": [
+    "k7"
+   ],
+   "quizIds": []
+  },
+  {
+   "claimId": "C09",
+   "cardIds": [
+    "k8"
+   ],
+   "quizIds": [
+    "q5"
+   ]
+  },
+  {
+   "claimId": "C10",
+   "cardIds": [
+    "k9"
+   ],
+   "quizIds": [
+    "q6"
+   ]
+  },
+  {
+   "claimId": "C11",
+   "cardIds": [
+    "k10"
+   ],
+   "quizIds": [
+    "q7"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "sourceId": "seager-exoplanets",
+   "note": "Demographics, completeness, reliability, architectures"
+  },
+  {
+   "sourceId": "carroll-ostlie-2e",
+   "note": "Transit surveys, giant occurrence, extrapolation"
+  },
+  {
+   "sourceId": "ryden-peterson",
+   "note": "Occurrence rates and selection effects"
+  },
+  {
+   "sourceId": "openstax-astronomy-2e",
+   "note": "Plain-entry overview and post-2017 population context"
+  },
+  {
+   "sourceId": "nasa-exoplanet-archive",
+   "note": "Archive tables and sample definitions; no census count quoted"
+  }
+ ],
+ "datedFacts": [
+  {
+   "fact": "Hot Jupiters around roughly one percent of Sun-like stars; longer-period giants around several to ten percent depending on box",
+   "asOf": "2017",
+   "sourceId": "carroll-ostlie-2e"
+  },
+  {
+   "fact": "Super-Earths and sub-Neptunes of 1 to 4 Earth radii under a few hundred days at tens of percent per Sun-like star in combined boxes",
+   "asOf": "2022",
+   "sourceId": "openstax-astronomy-2e"
+  }
+ ]
+}

@@ -1,0 +1,761 @@
+{
+ "id": "E28",
+ "slug": "seismic-waves-earth-interior-structure",
+ "title": "Seismic waves, Earth's interior structure",
+ "half": "earth",
+ "sectionId": "earth-c",
+ "sectionTitle": "C. Structure, tectonics, solid-Earth geophysics",
+ "prereqs": [
+  "E07"
+ ],
+ "accelerated": true,
+ "hours": 3.5,
+ "question": "How do earthquake waves reveal layers inside Earth that no drill can reach?",
+ "summary": "Seismic wave speeds, reflections, refractions, and shadow zones map Earth's interior: crust, mantle, liquid outer core, and solid inner core. Travel-time curves and normal modes constrain layer depths, densities, and elastic properties with quantified uncertainty.",
+ "entry": {
+  "invitation": "Tap one side of a melon and listen on the other; the sound tells you about the inside. Earthquakes tap the planet, and seismometers around the world listen.",
+  "whyItMatters": "Interior structure is the foundation for plate tectonics, geomagnetism, and planetary comparison. Every claim about mantle convection, core formation, or slab fate rests on seismic evidence for where layers are and what they are made of.",
+  "shortAnswer": "Earthquakes radiate compressional P waves, which travel through solids and liquids, and shear S waves, which need a rigid solid. Their speeds depend on elastic moduli and density, so they change at compositional and phase boundaries. Refraction at the Mohorovicic discontinuity, about 35 kilometres deep under continents, first showed crust over mantle. P waves refract strongly at the core-mantle boundary 2890 kilometres down, leaving a shadow zone between about 103 and 142 degrees of angular distance, while S waves vanish beyond about 103 degrees because the outer core is liquid and cannot transmit shear. Waves reflected from and transmitted through the inner core show it is solid, with radius near 1220 kilometres. The 410 and 660 kilometre discontinuities mark mineral phase transitions in olivine-rich mantle. Combining travel times, amplitudes, free oscillations of the whole planet, and Earth's mass and moment of inertia yields reference models such as PREM, with layer boundary depths known to kilometres and densities to about a percent in well-sampled regions.",
+  "canSay": [
+   "S waves do not traverse the outer core, which is therefore liquid.",
+   "Shadow zones locate the core-mantle boundary at about 2890 kilometres depth.",
+   "The 410 and 660 kilometre discontinuities are phase transitions, not composition changes alone."
+  ],
+  "shouldNotClaim": [
+   "That seismic speeds directly measure temperature without a mineral-physics model.",
+   "That the mantle is liquid because it flows over geological time.",
+   "That a reference model like PREM is exact everywhere; it is a spherical average."
+  ],
+  "whereThisLands": "Seismology turns arrival times into a layered planet, and every deeper claim about Earth must remain consistent with that layering."
+ },
+ "claims": [
+  {
+   "id": "C01",
+   "claim": "P waves travel through solids and liquids; S waves require shear rigidity and vanish in liquids."
+  },
+  {
+   "id": "C02",
+   "claim": "Wave speed depends on elastic moduli and density, changing at compositional and phase boundaries."
+  },
+  {
+   "id": "C03",
+   "claim": "The Moho separates crust from mantle at about 35 km under continents and 7 km under oceans."
+  },
+  {
+   "id": "C04",
+   "claim": "S-wave shadow beyond about 103 degrees shows the outer core is liquid."
+  },
+  {
+   "id": "C05",
+   "claim": "P-wave shadow and refracted phases locate the core-mantle boundary near 2890 km depth."
+  },
+  {
+   "id": "C06",
+   "claim": "Inner-core phases and normal modes show a solid inner core of radius about 1220 km."
+  },
+  {
+   "id": "C07",
+   "claim": "The 410 and 660 km discontinuities reflect olivine phase transitions in the mantle."
+  },
+  {
+   "id": "C08",
+   "claim": "Travel-time curves invert for velocity as a function of depth, with trade-offs between layers."
+  },
+  {
+   "id": "C09",
+   "claim": "Earth's mass and moment of inertia constrain density distribution jointly with seismic velocities."
+  },
+  {
+   "id": "C10",
+   "claim": "Reference models such as PREM are spherical averages; lateral heterogeneity is imaged by tomography."
+  },
+  {
+   "id": "C11",
+   "claim": "Attenuation and anisotropy record temperature, melt, and flow-aligned mineral fabric in the mantle."
+  }
+ ],
+ "sections": [
+  {
+   "id": "mechanism",
+   "title": "Mechanism: waves in a layered planet",
+   "bullets": [
+    {
+     "text": "P waves are compressional, with particle motion along propagation, and travel at about 6 kilometres per second in continental crust and 8 in uppermost mantle. S waves are shear, with motion across propagation, travel near 3.5 and 4.6 kilometres per second in the same materials, and cannot propagate where shear modulus is zero, namely in liquids.",
+     "claimIds": [
+      "C01"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "marshak-earth-7e",
+       "locator": "topic: seismic waves and Earth interior"
+      }
+     ]
+    },
+    {
+     "text": "Wave speeds follow from elastic moduli and density: P speed rises with bulk and shear modulus, S speed with shear modulus alone. A speed increase with depth usually reflects compression stiffening minerals, while a sharp jump marks a phase transition or composition change, and a drop suggests partial melt or higher temperature.",
+     "claimIds": [
+      "C02"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "turcotte-schubert-3e",
+       "locator": "topic: elastic moduli, density and wave speed"
+      }
+     ]
+    },
+    {
+     "text": "Rays bend continuously where speed increases with depth, following Snell's law in spherical geometry, and reflect or refract at sharp boundaries. Each named seismic phase, such as PcP reflected from the core-mantle boundary or PKIKP through the inner core, samples a specific path and constrains a specific boundary.",
+     "claimIds": [
+      "C08"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "earthscope-iris",
+       "locator": "topic: seismic phases and travel-time data"
+      }
+     ]
+    },
+    {
+     "text": "Attenuation, the loss of wave amplitude beyond geometric spreading, is stronger in hot or partially molten rock. The asthenosphere attenuates S waves markedly, supporting near-solidus temperatures there, while cold cratonic roots transmit waves efficiently, consistent with thick, depleted, and strong lithosphere beneath ancient continents.",
+     "claimIds": [
+      "C11"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "earthscope-iris",
+       "locator": "topic: attenuation and anisotropy observations"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "evidence",
+   "title": "Evidence: shadows, reflections, modes",
+   "bullets": [
+    {
+     "text": "Mohorovicic's 1909 observation that distant stations recorded faster arrivals revealed refraction along a boundary beneath the crust. Modern refraction and receiver-function studies place the Moho near 35 kilometres under continents, 60 to 75 under Tibet, and only about 7 kilometres beneath ocean floor, tracking crustal thickness globally.",
+     "claimIds": [
+      "C03"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "marshak-earth-7e",
+       "locator": "topic: Moho and crustal thickness"
+      }
+     ]
+    },
+    {
+     "text": "S waves disappear at angular distances beyond about 103 degrees from an earthquake, exactly as expected if a liquid layer blocks shear transmission. Direct P waves are absent between roughly 103 and 142 degrees, apart from weak diffracted and converted arrivals, then reappear refracted through the core, locating the core-mantle boundary at 2890 kilometres depth with kilometre-scale precision.",
+     "claimIds": [
+      "C04"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "marshak-earth-7e",
+       "locator": "topic: S-wave shadow zone and liquid outer core"
+      }
+     ]
+    },
+    {
+     "text": "Phases traversing the inner core arrive with speeds requiring a solid, denser region of radius about 1220 kilometres, and whole-Earth free oscillations, with periods from minutes to nearly an hour, independently require inner-core solidity and constrain density throughout the planet when combined with total mass.",
+     "claimIds": [
+      "C06"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "turcotte-schubert-3e",
+       "locator": "topic: inner core and normal modes"
+      }
+     ]
+    },
+    {
+     "text": "Receiver functions and reflected phases image discontinuities near 410 and 660 kilometres depth worldwide. Laboratory experiments on olivine show phase transitions to wadsleyite near 410 and to bridgmanite plus ferropericlase near 660 at mantle pressures, matching the seismic jumps without requiring composition change at those depths.",
+     "claimIds": [
+      "C07"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "turcotte-schubert-3e",
+       "locator": "topic: 410 and 660 km discontinuities"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "quantitative",
+   "title": "Quantitative: travel times and velocities",
+   "bullets": [
+    {
+     "text": "Travel-time inversion trades off velocity and layer thickness: a slightly faster layer can mimic a thinner one. Using many phases, amplitudes, and normal modes together, plus Earth's mass of 5.97 times ten to the twenty-fourth kilograms and moment of inertia, breaks much of this non-uniqueness in reference models.",
+     "claimIds": [
+      "C08"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "earthscope-iris",
+       "locator": "topic: seismic phases and travel-time data"
+      }
+     ]
+    },
+    {
+     "text": "Ray parameter, the derivative of travel time with respect to angular distance, equals horizontal slowness and identifies the turning depth of each ray. Plotting travel time against distance and differentiating the curve therefore maps velocity at the deepest point of each ray path, the basis of classical velocity-depth inversion.",
+     "claimIds": [
+      "C08"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "earthscope-iris",
+       "locator": "topic: seismic phases and travel-time data"
+      }
+     ]
+    },
+    {
+     "text": "Density follows from velocity only through empirical relations and equations of state, with uncertainty of order one percent in the mantle. That uncertainty matters: it is comparable to density anomalies invoked to drive mantle flow, so geodynamic models must state which density conversion they assumed.",
+     "claimIds": [
+      "C09"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "turcotte-schubert-3e",
+       "locator": "topic: Earth mass, moment of inertia and density"
+      }
+     ]
+    },
+    {
+     "text": "Anisotropy, direction-dependent wave speed of a few percent in the upper mantle, records lattice-preferred orientation of olivine aligned by flow. Shear-wave splitting delays of about one second are typical, and fast directions map present or fossil flow, with ambiguity between the two that other data must resolve.",
+     "claimIds": [
+      "C11"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "earthscope-iris",
+       "locator": "topic: attenuation and anisotropy observations"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "limits",
+   "title": "Limits and open questions",
+   "bullets": [
+    {
+     "text": "Reference models average over lateral heterogeneity that tomography later images as percent-level velocity anomalies. Quoting PREM velocities as local values beneath a specific volcano or craton misuses the model; local structure can differ by several percent, enough to change inferred temperature by hundreds of degrees.",
+     "claimIds": [
+      "C10"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "earthscope-iris",
+       "locator": "topic: reference models and tomography data"
+      }
+     ]
+    },
+    {
+     "text": "Ultra-low velocity zones, thin patches at the core-mantle boundary with 10 to 30 percent velocity drops, may be partial melt or iron-enriched material. Their composition and role in plume generation remain open, and their small size makes them hard to image consistently between studies.",
+     "claimIds": [
+      "C05"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "marshak-earth-7e",
+       "locator": "topic: P-wave shadow zone and core-mantle boundary"
+      }
+     ]
+    },
+    {
+     "text": "Inner-core anisotropy and possible super-rotation of the inner core relative to the mantle are inferred from small travel-time changes over decades. Estimates have been revised downward as data improved, illustrating how temporal claims require careful treatment of earthquake location error and mantle heterogeneity along the path.",
+     "claimIds": [
+      "C06"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "turcotte-schubert-3e",
+       "locator": "topic: inner core and normal modes"
+      }
+     ]
+    },
+    {
+     "text": "Seismic data alone cannot uniquely determine temperature and composition, because both affect velocity. Joint interpretation with mineral physics, geochemistry, and electromagnetic sounding narrows the options, and honest interior models report the range of temperature-composition pairs that fit, not a single preferred profile.",
+     "claimIds": [
+      "C02"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "turcotte-schubert-3e",
+       "locator": "topic: elastic moduli, density and wave speed"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "diagrams": [
+  {
+   "id": "d1",
+   "title": "Ray paths and shadow zones",
+   "kind": "profile",
+   "spec": "Circular Earth cross-section radius scaled to 6371 km, earthquake at top, concentric boundaries at 410, 660, 2890 km depth and inner core radius 1220 km. Draw P rays turning in mantle to 103 degrees, shadow band 103 to 142 degrees shaded, PKP rays through core beyond 142 degrees, S rays terminating at core-mantle boundary. Angular distance labels around circumference.",
+   "alt": "S waves stop at the liquid outer core and P waves refract through it, creating shadow zones that locate the core."
+  },
+  {
+   "id": "d2",
+   "title": "Velocity and density profile with depth",
+   "kind": "profile",
+   "spec": "Two-panel plot sharing y axis depth 0 to 6371 km increasing downward. Left panel x axis wave speed 0 to 14 km per second, P and S curves with jumps at 410, 660, drop of P and loss of S at 2890 km, rise in inner core. Right panel density 0 to 14 g per cubic centimetre rising stepwise to about 13 at centre. Boundary labels on right.",
+   "alt": "Velocity jumps and the loss of S waves at 2890 km define Earth's major layers."
+  }
+ ],
+ "code": {
+  "language": "python",
+  "title": "Shadow-zone geometry check",
+  "code": "import math\nR=6371.0; core_R=3480.0\n# ray tangent to core: sin of half-angle relation for straight-ray approximation\ntheta=2*math.degrees(math.acos(core_R/R))\nprint(f'straight-ray shadow onset approx {theta:.0f} degrees')\nprint('observed S shadow onset about 103 degrees; straight rays overestimate it because real rays bend')\nfor name,speed in [('crust P',6.0),('mantle P',8.0),('core P',8.1)]:\n    print(name, f'{1000/speed:.0f} s per 1000 km')",
+  "explanation": "A straight-ray estimate gives about 114 degrees, wider than the observed 103 degree onset, because real rays bend as wave speed increases with depth."
+ },
+ "practice": {
+  "title": "Depth from reflected phase timing",
+  "prompt": "A PcP phase reflects from the core-mantle boundary. For a simplified near-vertical path, the two-way travel time is 510 seconds and the average P speed along the path is 11.3 km per second, high because deep-mantle P speeds approach 13.7 km per second. Estimate the boundary depth in kilometres.",
+  "checker": {
+   "type": "numeric",
+   "expected": 2882,
+   "tolerance": 30,
+   "unit": "km"
+  },
+  "rubric": [
+   "Uses depth equals speed times two-way time divided by two.",
+   "Substitutes 11.3 km per second and 510 seconds.",
+   "Reports about 2880 km, near the accepted 2890 km.",
+   "Notes real rays are slanted and speed varies with depth."
+  ],
+  "solution": "Depth = 11.3 x 510 / 2 = 2882 km, matching the core-mantle boundary near 2890 km. Real PcP rays travel obliquely through depth-varying velocity, so this is a simplified estimate using a path-averaged speed."
+ },
+ "cards": [
+  {
+   "id": "k1",
+   "front": "Why do S waves not cross the outer core?",
+   "back": "S waves need shear rigidity; the outer core is liquid with zero shear modulus, so shear waves cannot propagate there.",
+   "claimIds": [
+    "C04",
+    "C01"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "marshak-earth-7e",
+     "locator": "topic: S-wave shadow zone and liquid outer core"
+    }
+   ]
+  },
+  {
+   "id": "k2",
+   "front": "What creates the P-wave shadow zone?",
+   "back": "Strong refraction at the core-mantle boundary bends P rays away from angular distances about 103 to 142 degrees.",
+   "claimIds": [
+    "C05"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "marshak-earth-7e",
+     "locator": "topic: P-wave shadow zone and core-mantle boundary"
+    }
+   ]
+  },
+  {
+   "id": "k3",
+   "front": "Depth of the core-mantle boundary?",
+   "back": "About 2890 kilometres, where mantle silicates give way to liquid iron alloy of the outer core.",
+   "claimIds": [
+    "C05"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "marshak-earth-7e",
+     "locator": "topic: P-wave shadow zone and core-mantle boundary"
+    }
+   ]
+  },
+  {
+   "id": "k4",
+   "front": "What are the 410 and 660 km discontinuities?",
+   "back": "Olivine phase transitions to denser mineral structures at mantle pressures, seen as seismic velocity jumps.",
+   "claimIds": [
+    "C07"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "turcotte-schubert-3e",
+     "locator": "topic: 410 and 660 km discontinuities"
+    }
+   ]
+  },
+  {
+   "id": "k5",
+   "front": "How is inner-core solidity established?",
+   "back": "Phases through the inner core and whole-Earth normal modes require shear rigidity in a region of radius about 1220 km.",
+   "claimIds": [
+    "C06"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "turcotte-schubert-3e",
+     "locator": "topic: inner core and normal modes"
+    }
+   ]
+  },
+  {
+   "id": "k6",
+   "front": "What does the Moho separate?",
+   "back": "Crust from mantle, near 35 km under continents and about 7 km under oceans.",
+   "claimIds": [
+    "C03"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "marshak-earth-7e",
+     "locator": "topic: Moho and crustal thickness"
+    }
+   ]
+  },
+  {
+   "id": "k7",
+   "front": "What is PREM?",
+   "back": "A spherically averaged reference model of velocity and density versus depth, not a local description everywhere.",
+   "claimIds": [
+    "C10"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "earthscope-iris",
+     "locator": "topic: reference models and tomography data"
+    }
+   ]
+  },
+  {
+   "id": "k8",
+   "front": "What does seismic attenuation indicate?",
+   "back": "Strong attenuation marks hot or partially molten rock, as in the asthenosphere; cold cratons attenuate weakly.",
+   "claimIds": [
+    "C11"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "earthscope-iris",
+     "locator": "topic: attenuation and anisotropy observations"
+    }
+   ]
+  },
+  {
+   "id": "k9",
+   "front": "What causes upper-mantle anisotropy?",
+   "back": "Flow-aligned olivine crystals make wave speed direction-dependent by a few percent, splitting shear waves.",
+   "claimIds": [
+    "C11"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "earthscope-iris",
+     "locator": "topic: attenuation and anisotropy observations"
+    }
+   ]
+  },
+  {
+   "id": "k10",
+   "front": "Why is density from velocity uncertain?",
+   "back": "Conversion uses empirical relations and equations of state, leaving roughly percent-level uncertainty in mantle density.",
+   "claimIds": [
+    "C09"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "turcotte-schubert-3e",
+     "locator": "topic: Earth mass, moment of inertia and density"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "q1",
+   "question": "S waves vanish beyond about 103 degrees because the outer core is what?",
+   "options": [
+    "Liquid, with no shear rigidity to transmit them",
+    "Too hot for seismometers to record any signal",
+    "Gas-filled, so waves scatter in all directions",
+    "Solid iron that absorbs all shear wave energy"
+   ],
+   "answerIndex": 0,
+   "explanation": "Liquids cannot support shear waves.",
+   "claimIds": [
+    "C04"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "marshak-earth-7e",
+     "locator": "topic: S-wave shadow zone and liquid outer core"
+    }
+   ]
+  },
+  {
+   "id": "q2",
+   "question": "The P-wave shadow zone lies at angular distances of roughly what range?",
+   "options": [
+    "Between about 103 and 142 degrees from source",
+    "At every distance beyond 90 degrees from source",
+    "Between about 10 and 30 degrees from source",
+    "Between about 160 and 180 degrees from source"
+   ],
+   "answerIndex": 0,
+   "explanation": "Refraction at the core boundary creates this gap.",
+   "claimIds": [
+    "C05"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "marshak-earth-7e",
+     "locator": "topic: P-wave shadow zone and core-mantle boundary"
+    }
+   ]
+  },
+  {
+   "id": "q3",
+   "question": "The 660 kilometre discontinuity is primarily caused by which process?",
+   "options": [
+    "The boundary between mantle and liquid core",
+    "A layer of liquid magma covering the mantle at that depth",
+    "A mineral phase transition in olivine-rich mantle",
+    "The base of the crust beneath mountain ranges in continental crust"
+   ],
+   "answerIndex": 2,
+   "explanation": "Laboratory phase transitions match the seismic jump.",
+   "claimIds": [
+    "C07"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "turcotte-schubert-3e",
+     "locator": "topic: 410 and 660 km discontinuities"
+    }
+   ]
+  },
+  {
+   "id": "q4",
+   "question": "Wave speed in rock increases with depth mainly because pressure does what?",
+   "options": [
+    "Removes density so waves travel without resistance",
+    "Stiffens minerals, raising their elastic moduli",
+    "Aligns crystals so all waves travel vertically in the mantle",
+    "Melts minerals, lowering their elastic moduli at that depth"
+   ],
+   "answerIndex": 1,
+   "explanation": "Compression raises moduli faster than density.",
+   "claimIds": [
+    "C02"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "turcotte-schubert-3e",
+     "locator": "topic: elastic moduli, density and wave speed"
+    }
+   ]
+  },
+  {
+   "id": "q5",
+   "question": "Normal modes of the whole Earth are most useful for constraining what?",
+   "options": [
+    "Composition of sediment on the ocean floor",
+    "Exact age of the oldest continental crust",
+    "Daily weather patterns in the upper atmosphere",
+    "Density distribution and inner-core solidity"
+   ],
+   "answerIndex": 3,
+   "explanation": "Free oscillation periods depend on density and elasticity.",
+   "claimIds": [
+    "C06"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "turcotte-schubert-3e",
+     "locator": "topic: inner core and normal modes"
+    }
+   ]
+  },
+  {
+   "id": "q6",
+   "question": "A reference model such as PREM should be treated as what kind of description?",
+   "options": [
+    "An exact profile valid beneath every location",
+    "A prediction of future earthquake locations",
+    "A spherical average, not local structure",
+    "A map of temperature at the Earth's surface"
+   ],
+   "answerIndex": 2,
+   "explanation": "Lateral heterogeneity of percent level exists around the average.",
+   "claimIds": [
+    "C10"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "earthscope-iris",
+     "locator": "topic: reference models and tomography data"
+    }
+   ]
+  },
+  {
+   "id": "q7",
+   "question": "Shear-wave splitting in the upper mantle most directly records what property?",
+   "options": [
+    "Water content of the overlying ocean basins above the mantle",
+    "Flow-aligned olivine crystal fabric in the rock",
+    "Age of the crust through which waves passed",
+    "Magnetic field strength at the core boundary in the deep Earth"
+   ],
+   "answerIndex": 1,
+   "explanation": "Anisotropic olivine splits shear waves into fast and slow.",
+   "claimIds": [
+    "C11"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "earthscope-iris",
+     "locator": "topic: attenuation and anisotropy observations"
+    }
+   ]
+  },
+  {
+   "id": "q8",
+   "question": "Travel-time inversion non-uniqueness means which trade-off must be managed?",
+   "options": [
+    "Faster layers can mimic thinner layers in fits along the ray path",
+    "Earthquakes can mimic volcanic eruptions in data",
+    "P waves can be mistaken for surface weather",
+    "Depth can be traded against earthquake magnitude"
+   ],
+   "answerIndex": 0,
+   "explanation": "Multiple data types are combined to break the trade-off.",
+   "claimIds": [
+    "C08"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "earthscope-iris",
+     "locator": "topic: seismic phases and travel-time data"
+    }
+   ]
+  }
+ ],
+ "coverage": [
+  {
+   "claimId": "C01",
+   "cardIds": [
+    "k1"
+   ],
+   "quizIds": []
+  },
+  {
+   "claimId": "C02",
+   "cardIds": [],
+   "quizIds": [
+    "q4"
+   ]
+  },
+  {
+   "claimId": "C03",
+   "cardIds": [
+    "k6"
+   ],
+   "quizIds": []
+  },
+  {
+   "claimId": "C04",
+   "cardIds": [
+    "k1"
+   ],
+   "quizIds": [
+    "q1"
+   ]
+  },
+  {
+   "claimId": "C05",
+   "cardIds": [
+    "k2",
+    "k3"
+   ],
+   "quizIds": [
+    "q2"
+   ]
+  },
+  {
+   "claimId": "C06",
+   "cardIds": [
+    "k5"
+   ],
+   "quizIds": [
+    "q5"
+   ]
+  },
+  {
+   "claimId": "C07",
+   "cardIds": [
+    "k4"
+   ],
+   "quizIds": [
+    "q3"
+   ]
+  },
+  {
+   "claimId": "C08",
+   "cardIds": [],
+   "quizIds": [
+    "q8"
+   ]
+  },
+  {
+   "claimId": "C09",
+   "cardIds": [
+    "k10"
+   ],
+   "quizIds": []
+  },
+  {
+   "claimId": "C10",
+   "cardIds": [
+    "k7"
+   ],
+   "quizIds": [
+    "q6"
+   ]
+  },
+  {
+   "claimId": "C11",
+   "cardIds": [
+    "k8",
+    "k9"
+   ],
+   "quizIds": [
+    "q7"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "sourceId": "marshak-earth-7e",
+   "note": "Seismic evidence for interior layers"
+  },
+  {
+   "sourceId": "turcotte-schubert-3e",
+   "note": "Interior structure in geodynamic context"
+  },
+  {
+   "sourceId": "earthscope-iris",
+   "note": "Seismic data and station networks"
+  }
+ ],
+ "datedFacts": [
+  {
+   "fact": "As of 2025, estimates of inner-core differential rotation from repeating earthquakes have been revised downward from early claims.",
+   "asOf": "2025",
+   "sourceId": "earthscope-iris"
+  }
+ ]
+}

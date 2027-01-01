@@ -4,6 +4,7 @@ import {
   isBiologyHost,
   isArtHost,
   isCookingHost,
+  isEarthAstronomyHost,
   isEtchHost,
   isGeographyHost,
   isHistoryHost,
@@ -38,6 +39,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     isLiteratureHost(host) ||
     isArtHost(host) ||
     isFaithTechHost(host) ||
+    isEarthAstronomyHost(host) ||
     isPhysicsHost(host)
   )
     return []

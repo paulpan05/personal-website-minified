@@ -1,0 +1,788 @@
+{
+ "id": "E68",
+ "slug": "ocean-carbon-carbonate-acidification",
+ "title": "Ocean carbon, carbonate system, acidification mechanism",
+ "half": "earth",
+ "sectionId": "earth-g",
+ "sectionTitle": "Oceanography",
+ "prereqs": [
+  "E18",
+  "E60"
+ ],
+ "accelerated": true,
+ "hours": 3.5,
+ "question": "How does the ocean absorb carbon dioxide, what does that do to seawater chemistry, and what limits further uptake?",
+ "summary": "Seawater carbonate chemistry buffers absorbed carbon dioxide by converting carbonate ion to bicarbonate, lowering pH and carbonate saturation. The ocean has taken up roughly a quarter to a third of human emissions, but buffering capacity declines as dissolved inorganic carbon accumulates.",
+ "entry": {
+  "invitation": "The ocean quietly absorbs a large share of the carbon dioxide humans emit. That service slows atmospheric warming, but it changes seawater chemistry in ways shell-building organisms feel directly.",
+  "whyItMatters": "Ocean carbon uptake is a planetary-scale buffer with chemical costs. Understanding the carbonate system explains acidification, why uptake efficiency falls over time, and how sediments and weathering restore balance over millennia.",
+  "shortAnswer": "Carbon dioxide dissolves in seawater and reacts with water to form carbonic acid, which dissociates to bicarbonate and hydrogen ions; most hydrogen ions then react with carbonate ions to form more bicarbonate. Net effect: adding carbon dioxide increases dissolved inorganic carbon and bicarbonate, decreases carbonate ion concentration, and lowers pH, a process called ocean acidification, meaning movement toward acidity even though seawater remains alkaline overall. Surface ocean pH has fallen about 0.1 units since preindustrial times, corresponding to roughly a 26 percent increase in hydrogen ion concentration, because pH is logarithmic. Buffering is quantified by the Revelle factor: surface waters with higher dissolved inorganic carbon relative to alkalinity resist further uptake, so each additional unit of atmospheric carbon dioxide is absorbed less efficiently, especially in cold high-latitude waters. Biology moves carbon too: photosynthesis fixes carbon in sunlit waters, sinking particles export it to depth as the biological pump, and calcifying organisms build calcium carbonate shells whose saturation state falls as carbonate ion declines. Over thousands of years, dissolution of carbonate sediments and silicate weathering alkalinity restore balance, far slower than current emissions.",
+  "canSay": [
+   "Absorbed CO2 converts carbonate to bicarbonate, lowering pH and saturation state.",
+   "pH drop of 0.1 means about 26 percent more hydrogen ions.",
+   "Revelle factor measures declining buffer capacity as DIC accumulates."
+  ],
+  "shouldNotClaim": [
+   "That ocean acidification means seawater has become acidic overall.",
+   "That the ocean can absorb unlimited CO2 without chemical change.",
+   "That pH changes are too small to matter because 0.1 sounds small."
+  ],
+  "whereThisLands": "Carbonate buffering lets the ocean absorb carbon, at the cost of lower pH, lower saturation, and diminishing future uptake efficiency."
+ },
+ "claims": [
+  {
+   "id": "C01",
+   "claim": "Dissolved CO2 reacts to form bicarbonate, consuming carbonate ion and releasing hydrogen ions net."
+  },
+  {
+   "id": "C02",
+   "claim": "Surface ocean pH has fallen about 0.1 units since preindustrial times, near 26 percent more hydrogen ions."
+  },
+  {
+   "id": "C03",
+   "claim": "The ocean has absorbed roughly a quarter to a third of cumulative human CO2 emissions."
+  },
+  {
+   "id": "C04",
+   "claim": "Dissolved inorganic carbon and total alkalinity together determine carbonate system state with temperature and salinity."
+  },
+  {
+   "id": "C05",
+   "claim": "Revelle factor quantifies buffer capacity; higher values mean less efficient CO2 uptake per atmospheric rise."
+  },
+  {
+   "id": "C06",
+   "claim": "Cold high-latitude waters have lower buffer capacity and acidify faster for given CO2 uptake."
+  },
+  {
+   "id": "C07",
+   "claim": "Calcium carbonate saturation state falls as carbonate ion concentration declines, affecting calcifiers."
+  },
+  {
+   "id": "C08",
+   "claim": "The biological pump exports organic carbon from surface to depth via sinking particles."
+  },
+  {
+   "id": "C09",
+   "claim": "Carbonate compensation depth shoals as deep water becomes more corrosive to carbonate sediments."
+  },
+  {
+   "id": "C10",
+   "claim": "Air-sea CO2 flux depends on partial pressure difference, wind-driven gas transfer, and solubility."
+  },
+  {
+   "id": "C11",
+   "claim": "Silicate weathering and carbonate sediment dissolution restore alkalinity over millennial timescales."
+  },
+  {
+   "id": "C12",
+   "claim": "Time-series stations and float sensors measure ocean carbon uptake and pH change directly."
+  }
+ ],
+ "sections": [
+  {
+   "id": "mechanism",
+   "title": "Carbonate chemistry in seawater",
+   "bullets": [
+    {
+     "text": "Four measurable quantities describe the carbonate system: dissolved inorganic carbon, total alkalinity, pH, and carbon dioxide partial pressure; any two, with temperature, salinity, and pressure, determine the rest through equilibrium constants. Typical surface values are DIC near 2,000 micromoles per kilogram and alkalinity near 2,300 microequivalents per kilogram.",
+     "claimIds": [
+      "C04"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "ipcc-ar6",
+       "locator": "WG1 Ch.5 (global carbon and other biogeochemical cycles; ocean acidification)"
+      }
+     ]
+    },
+    {
+     "text": "The key net reaction, carbon dioxide plus carbonate ion plus water yields two bicarbonate ions, shows why uptake consumes carbonate. At current surface conditions roughly 86 percent of DIC is bicarbonate, about 13 percent carbonate, and under one percent dissolved carbon dioxide, proportions shifting toward bicarbonate as emissions continue.",
+     "claimIds": [
+      "C01"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "ipcc-ar6",
+       "locator": "WG1 Ch.5 (global carbon and other biogeochemical cycles; ocean acidification)"
+      }
+     ]
+    },
+    {
+     "text": "Buffer capacity is expressed by the Revelle factor, fractional change in seawater pCO2 divided by fractional change in DIC. Values near 9 to 15 in surface waters mean a ten percent rise in atmospheric carbon dioxide raises equilibrium DIC by only about one percent, limiting how much the surface ocean alone can absorb.",
+     "claimIds": [
+      "C05"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "ipcc-ar6",
+       "locator": "WG1 Ch.5 (global carbon and other biogeochemical cycles; ocean acidification)"
+      }
+     ]
+    },
+    {
+     "text": "Gas exchange flux equals transfer velocity, increasing with wind speed, times solubility times air-sea pCO2 difference. Regions of upwelling deep carbon-rich water, notably the equatorial and Southern Oceans, naturally outgas carbon dioxide, while cooling high-latitude waters and biological drawdown create uptake regions, netting global ocean uptake.",
+     "claimIds": [
+      "C10"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "ipcc-ar6",
+       "locator": "WG1 Ch.5 (global carbon and other biogeochemical cycles; ocean acidification)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "evidence",
+   "title": "Observed uptake and acidification",
+   "bullets": [
+    {
+     "text": "IPCC AR6 reports the ocean absorbed about 26 percent of human carbon dioxide emissions over recent decades, with cumulative uptake over 1850-2019 of about 160 petagrams of carbon (about 170 petagrams since 1750). Multiple lines, atmospheric budgets, ocean interior inventories from repeat hydrography, and surface pCO2 mapping, converge on this magnitude within stated uncertainty.",
+     "claimIds": [
+      "C03"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "ipcc-ar6",
+       "locator": "WG1 Ch.5 (global carbon and other biogeochemical cycles; ocean acidification)"
+      }
+     ]
+    },
+    {
+     "text": "Long time-series at stations such as Hawaii Ocean Time-series and Bermuda show surface DIC rising and pH falling in step with atmospheric carbon dioxide, about 0.0017 pH units per year in recent decades. A 0.1-unit drop since preindustrial times equals roughly 26 percent higher hydrogen ion concentration.",
+     "claimIds": [
+      "C02",
+      "C12"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "ipcc-ar6",
+       "locator": "WG1 Ch.5 (global carbon and other biogeochemical cycles; ocean acidification)"
+      }
+     ]
+    },
+    {
+     "text": "Aragonite saturation state in surface waters has fallen from about 3.4 preindustrially to near 2.8 globally averaged, with polar waters approaching undersaturation seasonally. Calcifying organisms from corals to pteropods show reduced calcification or shell dissolution in experiments and some field observations at lower saturation states.",
+     "claimIds": [
+      "C07"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "ipcc-ar6",
+       "locator": "WG1 Ch.5 (global carbon and other biogeochemical cycles; ocean acidification)"
+      }
+     ]
+    },
+    {
+     "text": "Repeat hydrographic sections find anthropogenic carbon penetrating deepest in the North Atlantic and Southern Ocean, matching deep-water formation and mode-water ventilation pathways. Interior inventories thus independently confirm uptake and show where carbon is stored away from the atmosphere for centuries.",
+     "claimIds": [
+      "C03",
+      "C12"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "ipcc-ar6",
+       "locator": "WG1 Ch.5 (global carbon and other biogeochemical cycles; ocean acidification)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "quantitative",
+   "title": "Pumps, saturation, compensation",
+   "bullets": [
+    {
+     "text": "The biological pump exports roughly 5 to 10 petagrams of carbon per year from surface waters as sinking particles, most remineralised within the upper thousand metres. Only a small fraction reaches sediments, but the pump maintains the vertical DIC gradient that keeps surface pCO2 lower than it would otherwise be.",
+     "claimIds": [
+      "C08"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "langmuir-broecker-habitable",
+       "locator": "ch. on ocean carbon cycle and carbonate compensation"
+      }
+     ]
+    },
+    {
+     "text": "Carbonate compensation depth, where carbonate supply equals dissolution, lies near 4 to 5 kilometres in the Pacific and deeper in the Atlantic. As anthropogenic carbon makes deep water more corrosive, compensation depth shoals, dissolving seafloor carbonate and adding alkalinity that eventually buffers added carbon over millennia.",
+     "claimIds": [
+      "C09",
+      "C11"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "langmuir-broecker-habitable",
+       "locator": "ch. on ocean carbon cycle and carbonate compensation"
+      }
+     ]
+    },
+    {
+     "text": "Cold waters hold more dissolved gas but have higher Revelle factors, near 14 in polar surface waters versus about 9 in warm tropics, so their pH falls faster per unit carbon absorbed. Arctic surface waters, also freshened by melt, show some of the fastest observed acidification rates.",
+     "claimIds": [
+      "C06",
+      "C05"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "langmuir-broecker-habitable",
+       "locator": "ch. on ocean carbon cycle and carbonate compensation"
+      }
+     ]
+    },
+    {
+     "text": "Calcification itself releases carbon dioxide net, calcium plus two bicarbonate yields calcium carbonate plus carbon dioxide plus water, so shell building is a short-term carbon dioxide source even while burying carbonate carbon long term. This counterintuitive stoichiometry matters for proposed alkalinity-enhancement approaches and their accounting.",
+     "claimIds": [
+      "C07",
+      "C01"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "langmuir-broecker-habitable",
+       "locator": "ch. on ocean carbon cycle and carbonate compensation"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "limits",
+   "title": "Projections and intervention questions",
+   "bullets": [
+    {
+     "text": "Models project ocean uptake fraction declines as buffer capacity falls and warming stratifies surface waters, though absolute uptake can still grow while atmospheric carbon dioxide rises. Uncertainty in Southern Ocean winds and biological pump response dominates spread in projected uptake efficiency this century.",
+     "claimIds": [
+      "C05",
+      "C08"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "ipcc-ar6",
+       "locator": "WG1 ch. on carbon budgets and ocean change projections"
+      }
+     ]
+    },
+    {
+     "text": "Biological impacts vary: some calcifiers acclimate or adapt in experiments, others decline, and food-web and temperature interactions complicate extrapolation from single-species studies. Field attribution of observed shell thinning to acidification versus warming and food supply remains an active research area with regionally differing conclusions.",
+     "claimIds": [
+      "C07"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "ipcc-ar6",
+       "locator": "WG1 ch. on carbon budgets and ocean change projections"
+      }
+     ]
+    },
+    {
+     "text": "Ocean alkalinity enhancement and other carbon-removal proposals aim to raise buffering and uptake, but require large material inputs, monitoring of ecological effects, and rigorous accounting of net removal. Assessments treat these as unproven at scale, distinct from the established chemistry of natural uptake described here.",
+     "claimIds": [
+      "C11",
+      "C04"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "ipcc-ar6",
+       "locator": "AR6 Synthesis Report and WG3 assessment of carbon dioxide removal"
+      }
+     ]
+    },
+    {
+     "text": "Autonomous floats with pH sensors and biogeochemical Argo are expanding carbon observations beyond ship lines, but sensor drift and calibration against bottle samples limit accuracy. Sustained reference time-series remain essential anchors for detecting trends of thousandths of a pH unit per year.",
+     "claimIds": [
+      "C12"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "argo",
+       "locator": "biogeochemical Argo pH and carbon observations"
+      },
+      {
+       "sourceId": "ipcc-ar6",
+       "locator": "WG1 Ch.5 (global carbon and other biogeochemical cycles; ocean acidification)"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "diagrams": [
+  {
+   "id": "d1",
+   "title": "Carbonate speciation versus pH",
+   "kind": "plot",
+   "spec": "Computed plot: x-axis pH 7.4-8.6, y-axis fraction of DIC 0-1; curves for dissolved CO2, bicarbonate, carbonate from equilibrium constants pK1=5.85, pK2=8.92 at surface conditions; mark preindustrial pH 8.2 and current 8.1 vertical lines, annotate carbonate fraction falling. Linear axes.",
+   "alt": "As pH falls, carbonate ion fraction declines while bicarbonate dominates dissolved inorganic carbon."
+  },
+  {
+   "id": "d2",
+   "title": "Ocean carbon budget schematic",
+   "kind": "budget",
+   "spec": "Budget diagram boxes with fluxes in petagrams carbon per year, circa recent decades: atmosphere to ocean uptake about 2.5 net, gross air-sea exchange about 80 each way, biological pump export 5-10, deep storage inventory labelled cumulative about 160 Pg C over 1850-2019, sediment burial about 0.2; arrow widths schematic, not to scale (gross fluxes would dwarf net uptake); values labelled, circa recent decades per IPCC AR6.",
+   "alt": "Approximate budget, arrows not to scale: gross exchanges dwarf net uptake; the ocean stores a large cumulative share of human emissions."
+  }
+ ],
+ "code": {
+  "language": "python",
+  "title": "Hydrogen ion increase from pH drop",
+  "code": "import math\nfor dpH in [0.1,0.2,0.3]:\n    ratio=10**dpH\n    print(f'pH drop {dpH:.1f}: [H+] x{ratio:.2f} (+{(ratio-1)*100:.0f}%)')\n# speciation fractions\npH=8.1; pK1=5.85; pK2=8.92\nH=10**(-pH); K1=10**(-pK1); K2=10**(-pK2)\nden=H*H+K1*H+K1*K2\nprint('CO2 frac',round(H*H/den,4),'HCO3 frac',round(K1*H/den,3),'CO3 frac',round(K1*K2/den,3))",
+  "explanation": "Uses logarithmic pH definition and carbonate equilibrium constants to compute speciation."
+ },
+ "practice": {
+  "title": "pH change and hydrogen ions",
+  "prompt": "Surface ocean pH falls from 8.2 to 8.1. Calculate the ratio of hydrogen ion concentration after to before, and the percentage increase.",
+  "checker": {
+   "type": "numeric",
+   "expected": 26,
+   "tolerance": 3,
+   "unit": "percent"
+  },
+  "rubric": [
+   "Uses [H+] = 10^-pH logarithmic relation",
+   "Ratio = 10^0.1 about 1.26",
+   "Percentage increase about 26 percent",
+   "Notes seawater remains alkaline overall"
+  ],
+  "solution": "Ratio = 10^(8.2-8.1) = 10^0.1 = 1.26, a 26 percent increase in hydrogen ion concentration, even though pH 8.1 is still alkaline."
+ },
+ "cards": [
+  {
+   "id": "k1",
+   "front": "Net reaction when CO2 dissolves in seawater?",
+   "back": "CO2 plus carbonate plus water yields two bicarbonate ions; carbonate falls.",
+   "claimIds": [
+    "C01"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "ipcc-ar6",
+     "locator": "WG1 Ch.5 (global carbon and other biogeochemical cycles; ocean acidification)"
+    }
+   ]
+  },
+  {
+   "id": "k2",
+   "front": "Surface pH change since preindustrial?",
+   "back": "Down about 0.1 units, roughly 26 percent more hydrogen ions.",
+   "claimIds": [
+    "C02"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "ipcc-ar6",
+     "locator": "WG1 Ch.5 (global carbon and other biogeochemical cycles; ocean acidification)"
+    }
+   ]
+  },
+  {
+   "id": "k3",
+   "front": "Ocean share of human CO2 emissions absorbed?",
+   "back": "Roughly a quarter to a third; about 26 percent in recent decades.",
+   "claimIds": [
+    "C03"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "ipcc-ar6",
+     "locator": "WG1 Ch.5 (global carbon and other biogeochemical cycles; ocean acidification)"
+    }
+   ]
+  },
+  {
+   "id": "k4",
+   "front": "Which two measurements determine carbonate system?",
+   "back": "Any two of DIC, alkalinity, pH, pCO2, with T, S, pressure.",
+   "claimIds": [
+    "C04"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "ipcc-ar6",
+     "locator": "WG1 Ch.5 (global carbon and other biogeochemical cycles; ocean acidification)"
+    }
+   ]
+  },
+  {
+   "id": "k5",
+   "front": "What does Revelle factor measure?",
+   "back": "Buffer capacity; higher means less efficient uptake per atmospheric rise.",
+   "claimIds": [
+    "C05"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "ipcc-ar6",
+     "locator": "WG1 Ch.5 (global carbon and other biogeochemical cycles; ocean acidification)"
+    }
+   ]
+  },
+  {
+   "id": "k6",
+   "front": "Which waters acidify fastest per unit uptake?",
+   "back": "Cold high-latitude waters with high Revelle factors.",
+   "claimIds": [
+    "C06"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "ipcc-ar6",
+     "locator": "WG1 Ch.5 (global carbon and other biogeochemical cycles; ocean acidification)"
+    }
+   ]
+  },
+  {
+   "id": "k7",
+   "front": "Effect of falling carbonate ion on calcifiers?",
+   "back": "Saturation state falls, calcification harder, dissolution likelier.",
+   "claimIds": [
+    "C07"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "langmuir-broecker-habitable",
+     "locator": "ch. on ocean carbon cycle"
+    }
+   ]
+  },
+  {
+   "id": "k8",
+   "front": "What is the biological pump?",
+   "back": "Photosynthesis plus sinking particle export of carbon to depth.",
+   "claimIds": [
+    "C08"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "langmuir-broecker-habitable",
+     "locator": "ch. on ocean carbon cycle and biological pump"
+    }
+   ]
+  },
+  {
+   "id": "k9",
+   "front": "What is carbonate compensation depth?",
+   "back": "Depth where carbonate supply equals dissolution; it shoals as corrosiveness rises.",
+   "claimIds": [
+    "C09"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "ipcc-ar6",
+     "locator": "WG1 Ch.5 (global carbon and other biogeochemical cycles; ocean acidification)"
+    }
+   ]
+  },
+  {
+   "id": "k10",
+   "front": "Controls on air-sea CO2 flux?",
+   "back": "pCO2 difference, wind-driven transfer velocity, and solubility.",
+   "claimIds": [
+    "C10"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "ipcc-ar6",
+     "locator": "WG1 Ch.5 (global carbon and other biogeochemical cycles; ocean acidification)"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "q1",
+   "question": "What restores ocean alkalinity over millennia?",
+   "options": [
+    "Silicate weathering and carbonate dissolution",
+    "Photosynthesis in surface waters alone each year",
+    "Tidal mixing over shelves",
+    "Evaporation concentrating seawater"
+   ],
+   "answerIndex": 0,
+   "explanation": "Weathering and sediment dissolution restore alkalinity slowly.",
+   "claimIds": [
+    "C11"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "ipcc-ar6",
+     "locator": "WG1 Ch.5 (global carbon and other biogeochemical cycles; ocean acidification)"
+    }
+   ]
+  },
+  {
+   "id": "q2",
+   "question": "How are ocean carbon trends measured directly?",
+   "options": [
+    "Satellite colour alone, no in-situ calibration",
+    "Time-series stations and sensor floats",
+    "Tide gauges along coasts",
+    "Atmospheric measurements only"
+   ],
+   "answerIndex": 1,
+   "explanation": "Ship time-series and biogeochemical floats track DIC and pH.",
+   "claimIds": [
+    "C12"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "ipcc-ar6",
+     "locator": "WG1 Ch.5 (global carbon and other biogeochemical cycles; ocean acidification)"
+    }
+   ]
+  },
+  {
+   "id": "q3",
+   "question": "What are typical surface DIC and alkalinity values?",
+   "options": [
+    "About 200 and 230 micromoles per kg",
+    "Equal at exactly 1000 each",
+    "DIC 2000 µmol/kg, alkalinity 2300 µeq/kg",
+    "DIC far exceeds alkalinity always"
+   ],
+   "answerIndex": 2,
+   "explanation": "Surface DIC near 2000, alkalinity near 2300 microequivalents per kg.",
+   "claimIds": [
+    "C04"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "ipcc-ar6",
+     "locator": "WG1 Ch.5 (global carbon and other biogeochemical cycles; ocean acidification)"
+    }
+   ]
+  },
+  {
+   "id": "q4",
+   "question": "What uptake behaviour does a Revelle factor near 10 imply?",
+   "options": [
+    "DIC rises faster than atmospheric CO2",
+    "No CO2 uptake possible at any latitude",
+    "pH rises as CO2 is absorbed by seawater",
+    "10% atmospheric rise, about 1% DIC rise"
+   ],
+   "answerIndex": 3,
+   "explanation": "High Revelle factor means surface ocean resists further uptake.",
+   "claimIds": [
+    "C05"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "ipcc-ar6",
+     "locator": "WG1 Ch.5 (global carbon and other biogeochemical cycles; ocean acidification)"
+    }
+   ]
+  },
+  {
+   "id": "q5",
+   "question": "From about what value has global mean aragonite saturation fallen, and to what?",
+   "options": [
+    "10 to exactly 1.0 in the modern ocean",
+    "1.0 to 3.4, increasing since 1750",
+    "3.4 preindustrial to near 2.8 now",
+    "It has not changed measurably"
+   ],
+   "answerIndex": 2,
+   "explanation": "Global mean aragonite saturation fell from about 3.4 to 2.8.",
+   "claimIds": [
+    "C07"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "ipcc-ar6",
+     "locator": "WG1 Ch.5 (global carbon and other biogeochemical cycles; ocean acidification)"
+    }
+   ]
+  },
+  {
+   "id": "q6",
+   "question": "About how large is biological pump export?",
+   "options": [
+    "5 to 10 petagrams carbon per year",
+    "500 petagrams carbon per year",
+    "0.01 petagrams carbon per year",
+    "Exactly equal to fossil emissions"
+   ],
+   "answerIndex": 0,
+   "explanation": "Export is roughly 5-10 Pg C/yr, mostly remineralised shallow.",
+   "claimIds": [
+    "C08"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "langmuir-broecker-habitable",
+     "locator": "ch. on ocean carbon cycle"
+    }
+   ]
+  },
+  {
+   "id": "q7",
+   "question": "What is the short-term net effect of calcification on CO2?",
+   "options": [
+    "Absorbs two CO2 per shell built by calcifiers",
+    "No CO2 involvement at all",
+    "Converts CO2 to oxygen",
+    "Releases CO2 net while building shells"
+   ],
+   "answerIndex": 3,
+   "explanation": "Ca plus two bicarbonate yields CaCO3 plus CO2 plus water.",
+   "claimIds": [
+    "C01",
+    "C07"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "langmuir-broecker-habitable",
+     "locator": "ch. on ocean carbon cycle and carbonate compensation"
+    }
+   ]
+  },
+  {
+   "id": "q8",
+   "question": "What do upwelling regions such as the equatorial Pacific typically do to CO2?",
+   "options": [
+    "Absorb all atmospheric CO2 locally",
+    "Outgas CO2 from carbon-rich deep water",
+    "Have zero air-sea flux always",
+    "Freeze and block gas exchange"
+   ],
+   "answerIndex": 1,
+   "explanation": "Carbon-rich upwelled water releases CO2 to atmosphere.",
+   "claimIds": [
+    "C10"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "ipcc-ar6",
+     "locator": "WG1 Ch.5 (global carbon and other biogeochemical cycles; ocean acidification)"
+    }
+   ]
+  }
+ ],
+ "coverage": [
+  {
+   "claimId": "C01",
+   "cardIds": [
+    "k1"
+   ],
+   "quizIds": [
+    "q7"
+   ]
+  },
+  {
+   "claimId": "C02",
+   "cardIds": [
+    "k2"
+   ],
+   "quizIds": []
+  },
+  {
+   "claimId": "C03",
+   "cardIds": [
+    "k3"
+   ],
+   "quizIds": []
+  },
+  {
+   "claimId": "C04",
+   "cardIds": [
+    "k4"
+   ],
+   "quizIds": [
+    "q3"
+   ]
+  },
+  {
+   "claimId": "C05",
+   "cardIds": [
+    "k5"
+   ],
+   "quizIds": [
+    "q4"
+   ]
+  },
+  {
+   "claimId": "C06",
+   "cardIds": [
+    "k6"
+   ],
+   "quizIds": []
+  },
+  {
+   "claimId": "C07",
+   "cardIds": [
+    "k7"
+   ],
+   "quizIds": [
+    "q5",
+    "q7"
+   ]
+  },
+  {
+   "claimId": "C08",
+   "cardIds": [
+    "k8"
+   ],
+   "quizIds": [
+    "q6"
+   ]
+  },
+  {
+   "claimId": "C09",
+   "cardIds": [
+    "k9"
+   ],
+   "quizIds": []
+  },
+  {
+   "claimId": "C10",
+   "cardIds": [
+    "k10"
+   ],
+   "quizIds": [
+    "q8"
+   ]
+  },
+  {
+   "claimId": "C11",
+   "cardIds": [],
+   "quizIds": [
+    "q1"
+   ]
+  },
+  {
+   "claimId": "C12",
+   "cardIds": [],
+   "quizIds": [
+    "q2"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "sourceId": "ipcc-ar6",
+   "note": "Assessed uptake, acidification, projections"
+  },
+  {
+   "sourceId": "langmuir-broecker-habitable",
+   "note": "Carbon cycle and compensation synthesis"
+  },
+  {
+   "sourceId": "argo",
+   "note": "Biogeochemical float observations"
+  }
+ ],
+ "datedFacts": [
+  {
+   "fact": "Ocean absorbed about 26 percent of human CO2 emissions over recent decades; cumulative uptake about 160 Pg C over 1850-2019 (about 170 Pg C since 1750)",
+   "asOf": "IPCC AR6 WG1 assessment, 2021",
+   "sourceId": "ipcc-ar6"
+  },
+  {
+   "fact": "Surface ocean pH down about 0.1 units since preindustrial times; global mean aragonite saturation down from about 3.4 to near 2.8",
+   "asOf": "IPCC AR6 WG1 assessment, 2021",
+   "sourceId": "ipcc-ar6"
+  }
+ ]
+}

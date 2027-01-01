@@ -13,6 +13,7 @@ export type AuthSurface =
   | 'literature'
   | 'art'
   | 'faithtech'
+  | 'earth-astronomy'
   | 'physics'
 
 /**
@@ -52,6 +53,12 @@ export async function authSurface(next?: string | null): Promise<AuthSurface> {
   if (next && (next === '/faithtech' || next.startsWith('/faithtech/'))) {
     return 'faithtech'
   }
+  if (
+    next &&
+    (next === '/earth-astronomy' || next.startsWith('/earth-astronomy/'))
+  ) {
+    return 'earth-astronomy'
+  }
   if (next && (next === '/physics' || next.startsWith('/physics/'))) {
     return 'physics'
   }
@@ -86,6 +93,7 @@ export async function authSurface(next?: string | null): Promise<AuthSurface> {
         'literature',
         'art',
         'faithtech',
+        'earth-astronomy',
         'physics',
       ].includes(
         twoSegment[1],
@@ -119,6 +127,8 @@ export function authAppName(surface: AuthSurface): string {
           ? 'Art'
           : surface === 'faithtech'
             ? 'Faith Tech'
+            : surface === 'earth-astronomy'
+              ? 'Earth & Astronomy'
             : surface === 'physics'
               ? 'Physics'
               : 'Study Hub'

@@ -1,0 +1,770 @@
+{
+ "id": "E56",
+ "slug": "glacier-flow-deformation-sliding-surging",
+ "title": "Glacier flow: deformation, sliding, surging",
+ "half": "earth",
+ "sectionId": "earth-f",
+ "sectionTitle": "F. Hydrology, groundwater, cryosphere",
+ "prereqs": [
+  "E19"
+ ],
+ "accelerated": false,
+ "hours": 3.5,
+ "question": "How does solid ice flow downhill, sometimes slowly and sometimes in a surge?",
+ "summary": "Glaciers move by internal deformation under their own weight, described by Glen's flow law, plus basal sliding lubricated by meltwater and deformable sediment. Driving stress, thickness, temperature, and basal conditions set velocity from metres per year to kilometres per year in surges.",
+ "entry": {
+  "invitation": "A glacier looks like the definition of stillness, yet stakes planted in it travel downhill every year. Ice is a rock that creeps, and its bed decides how fast.",
+  "whyItMatters": "Glacier velocity controls how fast ice reaches the sea or melts, hence sea-level contribution and hazard from surging or collapsing termini. Flow mechanics links climate-driven mass change to dynamic response.",
+  "shortAnswer": "Ice deforms because its crystals creep under stress: strain rate rises with roughly the cube of stress, Glen's flow law, so thick, steep glaciers deform far faster than thin, gentle ones. Driving stress at the bed equals ice density times gravity times thickness times surface slope; for 200 metres of ice on a five-degree slope this is about 160 kilopascals. Deformation is concentrated near the bed where stress and often temperature are highest, giving a velocity profile that increases upward like a sheared deck of cards. Many glaciers also slide over their beds, separated by a water film or deforming wet sediment, and sliding can dominate motion, especially where meltwater reaches the bed and reduces friction. Temperate glaciers at the melting point slide readily; cold-based glaciers frozen to bedrock move only by deformation. Some glaciers surge: years of slow thickening alternate with months of flow ten to one hundred times faster as basal water pressure rises and friction collapses, then drainage reorganizes and the surge stops. Velocity fields measured by satellite feature tracking now map these behaviours globally.",
+  "canSay": [
+   "Internal deformation follows Glen's law, strain rate roughly proportional to stress cubed.",
+   "Driving stress scales with thickness and surface slope.",
+   "Basal sliding, controlled by water pressure and bed type, often dominates velocity.",
+   "Surging is a basal-friction instability alternating quiescence and rapid flow."
+  ],
+  "shouldNotClaim": [
+   "That glaciers flow like rivers of liquid water through a channel.",
+   "That surface velocity equals depth-averaged velocity.",
+   "That faster flow always means a healthier, growing glacier."
+  ],
+  "whereThisLands": "Ice creep plus basal sliding, modulated by water at the bed, explain glacier speeds from creeping ice caps to surging tongues."
+ },
+ "claims": [
+  {
+   "id": "C01",
+   "claim": "Driving stress equals ice density times gravity times thickness times surface slope sine."
+  },
+  {
+   "id": "C02",
+   "claim": "Glen's flow law gives strain rate proportional to stress to about the third power."
+  },
+  {
+   "id": "C03",
+   "claim": "Deformation velocity increases upward, concentrated in warm basal ice."
+  },
+  {
+   "id": "C04",
+   "claim": "Basal sliding depends on basal water pressure relative to ice overburden pressure."
+  },
+  {
+   "id": "C05",
+   "claim": "Effective pressure, overburden minus water pressure, controls basal friction and till strength."
+  },
+  {
+   "id": "C06",
+   "claim": "Temperate ice at pressure-melting point slides and deforms faster than cold ice."
+  },
+  {
+   "id": "C07",
+   "claim": "Longitudinal and lateral stresses redistribute driving stress in narrow or steep glaciers."
+  },
+  {
+   "id": "C08",
+   "claim": "Surging glaciers alternate quiescent thickening with rapid flow from basal decoupling."
+  },
+  {
+   "id": "C09",
+   "claim": "Crevasses open where tensile stresses exceed ice fracture strength near margins and icefalls."
+  },
+  {
+   "id": "C10",
+   "claim": "Velocity varies seasonally with meltwater input to the bed in many glaciers."
+  },
+  {
+   "id": "C11",
+   "claim": "Satellite feature tracking and interferometry map glacier velocity fields globally."
+  }
+ ],
+ "sections": [
+  {
+   "id": "mechanism",
+   "title": "Mechanism: creep and driving stress",
+   "bullets": [
+    {
+     "text": "Driving stress, the downslope component of ice weight per unit bed area, equals density times gravity times thickness times the sine of surface slope. Two hundred metres of ice on a 0.09 slope gives roughly 160 kilopascals, typical of valley glaciers. Where slope or thickness increases, stress rises and flow accelerates to evacuate ice, linking geometry to dynamics in a self-adjusting system.",
+     "claimIds": [
+      "C01"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "cuffey-paterson-glaciers-4e",
+       "locator": "ch. on glacier flow mechanics"
+      }
+     ]
+    },
+    {
+     "text": "Glen's flow law relates strain rate to stress raised to a power near three, with a temperature-dependent rate factor: warm ice near melting deforms orders of magnitude faster than ice at minus twenty degrees. The cubic dependence means modest thickening strongly increases deformation. Integrating shear through the column gives surface deformation velocity scaling with thickness to the fourth power at fixed slope.",
+     "claimIds": [
+      "C02"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "cuffey-paterson-glaciers-4e",
+       "locator": "ch. on Glen flow law"
+      }
+     ]
+    },
+    {
+     "text": "Shear strain concentrates near the bed where stress is greatest and ice warmest, so velocity increases upward in a curve steepest at depth, like a sheared deck of cards. Borehole inclinometry confirms this profile. Surface velocity therefore exceeds depth-averaged velocity, typically by a factor near 1.25 for deformation alone, a correction flux calculations must apply.",
+     "claimIds": [
+      "C03"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "cuffey-paterson-glaciers-4e",
+       "locator": "ch. on velocity profiles"
+      }
+     ]
+    },
+    {
+     "text": "Ice temperature is set by surface climate, geothermal heat, strain heating, and insulation by thickness. Temperate glaciers sit at the pressure-melting point throughout, with liquid water in veins between crystals. Cold glaciers retain subfreezing ice that is stiff and frozen to the bed, so polar ice caps deform slowly despite great thickness.",
+     "claimIds": [
+      "C06"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "cuffey-paterson-glaciers-4e",
+       "locator": "ch. on glacier thermal regime"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "evidence",
+   "title": "Evidence: sliding, water, and velocity fields",
+   "bullets": [
+    {
+     "text": "Basal sliding occurs where ice is at melting point and water or wet sediment lubricates the interface. Sliding laws relate velocity to basal shear stress and effective pressure, the difference between ice overburden and basal water pressure. As water pressure approaches overburden, friction collapses and sliding accelerates, sometimes lifting the glacier measurably during melt events.",
+     "claimIds": [
+      "C04"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "cuffey-paterson-glaciers-4e",
+       "locator": "ch. on basal sliding"
+      }
+     ]
+    },
+    {
+     "text": "Effective pressure also sets the strength of subglacial till: water-saturated sediment deforms like a viscous layer when pore pressure is high, carrying ice forward on a deforming bed. Ice streams in Antarctica and former Laurentide lobes flowed over such weak till at hundreds of metres per year. Bed type, hard rock versus sediment, is thus a first-order control on ice dynamics.",
+     "claimIds": [
+      "C05"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "cuffey-paterson-glaciers-4e",
+       "locator": "ch. on deformable beds"
+      }
+     ]
+    },
+    {
+     "text": "Seasonal velocity cycles reveal the water connection: many glaciers speed up in early melt season when surface meltwater first reaches the bed through crevasses and moulins, pressurizing a distributed drainage system, then slow as efficient channels form and pressure falls. Rain events cause short speed-ups. The pattern proves basal water pressure, not ice softness, modulates sliding on weekly timescales.",
+     "claimIds": [
+      "C10"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "nasa-earthdata",
+       "locator": "glacier velocity products, topic: seasonal velocity"
+      }
+     ]
+    },
+    {
+     "text": "Satellite feature tracking and radar interferometry now produce velocity maps for nearly all glaciers, resolving flow from metres to kilometres per year and detecting surges and accelerations. Repeat altimetry gives thickness change; together they close the mass budget dynamically. These observations, archived by NASA and partner agencies, replaced sparse stake networks as the global evidence base.",
+     "claimIds": [
+      "C11"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "nasa-earthdata",
+       "locator": "ITS_LIVE glacier velocity data"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "quantitative",
+   "title": "Quantitative reasoning",
+   "bullets": [
+    {
+     "text": "The shallow-ice approximation balances driving stress against vertical shear locally, valid where thickness is small compared with horizontal length and slopes are gentle. In narrow valley glaciers, lateral drag from valley walls and longitudinal stress gradients carry part of the load, so centreline flow exceeds margin flow and simple slab formulae overestimate velocity. Shape factors correct slab estimates for valley cross-section.",
+     "claimIds": [
+      "C07"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "cuffey-paterson-glaciers-4e",
+       "locator": "ch. on shallow-ice approximation"
+      }
+     ]
+    },
+    {
+     "text": "Crevasses open where tensile stress, from extending flow over bedrock steps or around bends, exceeds fracture strength, penetrating tens of metres before overburden pressure closes them. Crevasse patterns map the stress field and route surface meltwater to the bed. Water-filled crevasses can hydrofracture through the full thickness, a mechanism implicated in ice-shelf disintegration events.",
+     "claimIds": [
+      "C09"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "cuffey-paterson-glaciers-4e",
+       "locator": "ch. on crevassing and fracture"
+      }
+     ]
+    },
+    {
+     "text": "Flux through a glacier cross-section equals depth-averaged velocity times width times thickness, and must balance upstream accumulation minus melt in steady state. A glacier 500 metres wide, 200 metres thick, averaging 50 metres per year carries five million cubic metres of ice annually. Comparing measured flux with surface mass balance reveals whether the glacier is thickening, thinning, or dynamically drawing down.",
+     "claimIds": [
+      "C03"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "cuffey-paterson-glaciers-4e",
+       "locator": "ch. on ice flux and continuity"
+      }
+     ]
+    },
+    {
+     "text": "Deformation velocity sensitivity is extreme: at fixed slope, doubling thickness raises driving stress twofold and, through the cubic law and thicker shearing column, deformation velocity roughly sixteenfold. Thinning therefore slows deformation strongly, a negative feedback, unless sliding acceleration from terminus retreat overwhelms it. Marine-terminating glaciers often show the sliding-dominated opposite behaviour.",
+     "claimIds": [
+      "C02"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "cuffey-paterson-glaciers-4e",
+       "locator": "ch. on flow-law sensitivity"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "limits",
+   "title": "Limits and open questions",
+   "bullets": [
+    {
+     "text": "Surging glaciers cycle between quiescence, when ice thickens in a reservoir area at normal speeds, and active phases of ten to one hundred times faster flow lasting months to a few years, transferring mass downglacier. Proposed mechanisms centre on basal water storage and till failure thresholds. Predicting surge onset for a specific glacier remains unreliable despite the cycle being well documented.",
+     "claimIds": [
+      "C08"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "cuffey-paterson-glaciers-4e",
+       "locator": "ch. on surging glaciers"
+      }
+     ]
+    },
+    {
+     "text": "Subglacial hydrology is observed only indirectly through velocity, uplift, discharge, and boreholes, so drainage-system models are weakly constrained. Distributed linked-cavity systems store water and keep pressure high; channelized systems drain efficiently at low pressure. Switching between states explains speed-up and slow-down patterns but forecasting switches for individual glaciers is an open problem.",
+     "claimIds": [
+      "C04"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "cuffey-paterson-glaciers-4e",
+       "locator": "ch. on subglacial hydrology"
+      }
+     ]
+    },
+    {
+     "text": "Ice-shelf buttressing restrains grounded ice flow: shelves transmit back-stress that slows tributary glaciers, so shelf thinning or collapse accelerates discharge, as observed after Larsen B breakup. Flow laws for shelves involve membrane stresses rather than basal shear. Coupling shelf, grounding line, and bed topography is central to sea-level projection uncertainty in the next unit.",
+     "claimIds": [
+      "C07"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "ipcc-ar6",
+       "locator": "WG1 ch. 9, ice sheets, shelves and buttressing"
+      }
+     ]
+    },
+    {
+     "text": "Rate factors in Glen's law vary with impurity content, crystal fabric, and water content, so laboratory values transfer to field ice with factor-of-several uncertainty. Fabric development aligns crystals for easy shear in fast flow, softening ice streams. Models calibrate rate factors to observed velocity, which absorbs other errors and limits predictive independence.",
+     "claimIds": [
+      "C06"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "cuffey-paterson-glaciers-4e",
+       "locator": "ch. on ice rheology uncertainty"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "diagrams": [
+  {
+   "id": "d1",
+   "title": "Velocity profile through ice",
+   "kind": "profile",
+   "spec": "Depth 0-200 m vertical axis, velocity 0-60 m/yr horizontal: deformation-only curve u(z) rising from 0 at bed to 40 m/yr at surface, steepest near bed (Glen exponent 3 profile), depth-average 32 m/yr marked; sliding case offset by 20 m/yr at bed reaching 60 at surface, depth-average 52 m/yr marked.",
+   "alt": "Deformation shears most near the bed; sliding adds a uniform offset."
+  },
+  {
+   "id": "d2",
+   "title": "Seasonal velocity and melt input",
+   "kind": "plot",
+   "spec": "Schematic seasonal cycle, month 1-12 x-axis, velocity m/day left axis 0-2 and melt input mm/day right axis: velocity baseline 0.5, spring speed-up peak 1.8 as melt reaches bed, late-summer decline to 0.7 as channels form, small rain-event spikes. Schematic magnitudes for a temperate valley glacier, not a named glacier.",
+   "alt": "Schematic: basal water pressure, tracked by melt timing, modulates sliding seasonally."
+  }
+ ],
+ "code": {
+  "language": "python",
+  "title": "Driving stress and deformation scaling",
+  "code": "rho,g=917,9.81\nfor H,slope in [(100,0.05),(200,0.09),(400,0.09)]:\n    tau=rho*g*H*slope/1000\n    print(f'H={H} m slope={slope}: driving stress {tau:.0f} kPa')\nprint('doubling thickness at fixed slope: deformation velocity x',2**4)",
+  "explanation": "Computes driving stress for three geometries and the thickness sensitivity of deformation velocity."
+ },
+ "practice": {
+  "title": "Driving stress of a valley glacier",
+  "prompt": "Ice thickness is 250 m, surface slope is 0.08 (sine of slope angle), ice density 917 kg/m³, g = 9.81 m/s². Compute basal driving stress in kilopascals.",
+  "checker": {
+   "type": "numeric",
+   "expected": 179.9154,
+   "tolerance": 5,
+   "unit": "kPa"
+  },
+  "rubric": [
+   "Uses tau = rho g H sin(slope)",
+   "Substitutes density, thickness, and slope correctly",
+   "Converts pascals to kilopascals",
+   "Reports about 180 kPa, a typical glacier value"
+  ],
+  "solution": "τ = 917 × 9.81 × 250 × 0.08 = 179,900 Pa ≈ 180 kPa. This sits in the typical 50-200 kPa range for valley glaciers; much larger stresses would deform ice so fast that geometry adjusts by thinning and slope relaxation."
+ },
+ "cards": [
+  {
+   "id": "k1",
+   "front": "Write the driving-stress formula.",
+   "back": "τ = ρ g H sin α, ice density times gravity times thickness times surface slope sine.",
+   "claimIds": [
+    "C01"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "cuffey-paterson-glaciers-4e",
+     "locator": "ch. on glacier flow mechanics"
+    }
+   ]
+  },
+  {
+   "id": "k2",
+   "front": "State Glen's flow law and its exponent.",
+   "back": "Strain rate proportional to stress to about the third power, with temperature-dependent rate factor.",
+   "claimIds": [
+    "C02"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "cuffey-paterson-glaciers-4e",
+     "locator": "ch. on Glen flow law"
+    }
+   ]
+  },
+  {
+   "id": "k3",
+   "front": "Why is surface velocity higher than depth-averaged?",
+   "back": "Shear concentrates near the bed, so velocity increases upward; surface exceeds the mean by roughly a quarter for deformation.",
+   "claimIds": [
+    "C03"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "cuffey-paterson-glaciers-4e",
+     "locator": "ch. on velocity profiles"
+    }
+   ]
+  },
+  {
+   "id": "k4",
+   "front": "What controls basal sliding speed?",
+   "back": "Basal shear stress and effective pressure, overburden minus basal water pressure, plus bed type.",
+   "claimIds": [
+    "C04",
+    "C05"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "cuffey-paterson-glaciers-4e",
+     "locator": "ch. on basal sliding and effective pressure"
+    }
+   ]
+  },
+  {
+   "id": "k5",
+   "front": "Define effective pressure.",
+   "back": "Ice overburden pressure minus basal water pressure; low values mean weak friction and fast sliding or till deformation.",
+   "claimIds": [
+    "C05"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "cuffey-paterson-glaciers-4e",
+     "locator": "ch. on deformable beds"
+    }
+   ]
+  },
+  {
+   "id": "k6",
+   "front": "Temperate versus cold-based glaciers?",
+   "back": "At pressure-melting point with basal water and sliding, versus frozen to bed moving by deformation only.",
+   "claimIds": [
+    "C06"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "cuffey-paterson-glaciers-4e",
+     "locator": "ch. on glacier thermal regime"
+    }
+   ]
+  },
+  {
+   "id": "k7",
+   "front": "Why do glaciers speed up in early melt season?",
+   "back": "Meltwater reaches the bed, raises water pressure, and reduces friction before efficient channels form.",
+   "claimIds": [
+    "C10"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "nasa-earthdata",
+     "locator": "glacier velocity products, topic: seasonal velocity"
+    }
+   ]
+  },
+  {
+   "id": "k8",
+   "front": "Describe a surge cycle.",
+   "back": "Years of quiescent thickening, then months of flow ten to one hundred times faster from basal decoupling, then shutdown.",
+   "claimIds": [
+    "C08"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "cuffey-paterson-glaciers-4e",
+     "locator": "ch. on surging glaciers"
+    }
+   ]
+  },
+  {
+   "id": "k9",
+   "front": "What do crevasse patterns indicate?",
+   "back": "Tensile stress fields from extending flow; water-filled crevasses can hydrofracture through ice.",
+   "claimIds": [
+    "C09"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "cuffey-paterson-glaciers-4e",
+     "locator": "ch. on crevassing and fracture"
+    }
+   ]
+  },
+  {
+   "id": "k10",
+   "front": "How is glacier velocity mapped globally?",
+   "back": "Satellite feature tracking and radar interferometry, resolving metres to kilometres per year.",
+   "claimIds": [
+    "C11"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "nasa-earthdata",
+     "locator": "ITS_LIVE glacier velocity data"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "q1",
+   "question": "Driving stress increases with ice thickness and with:",
+   "options": [
+    "Age of the basal ice layer",
+    "Surface slope of the glacier",
+    "Width of the valley floor below",
+    "Albedo of the snow surface above"
+   ],
+   "answerIndex": 1,
+   "explanation": "Stress is density times gravity times thickness times slope.",
+   "claimIds": [
+    "C01"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "cuffey-paterson-glaciers-4e",
+     "locator": "ch. on glacier flow mechanics"
+    }
+   ]
+  },
+  {
+   "id": "q2",
+   "question": "Glen's flow law makes strain rate roughly proportional to stress to the:",
+   "options": [
+    "Third power, cubed",
+    "First power, linearly",
+    "Second power, squared",
+    "Tenth power, sharply"
+   ],
+   "answerIndex": 0,
+   "explanation": "The exponent n is about three for glacier ice.",
+   "claimIds": [
+    "C02"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "cuffey-paterson-glaciers-4e",
+     "locator": "ch. on Glen flow law"
+    }
+   ]
+  },
+  {
+   "id": "q3",
+   "question": "Basal sliding accelerates most when basal water pressure:",
+   "options": [
+    "Approaches ice overburden",
+    "Falls far below overburden",
+    "Equals atmospheric pressure",
+    "Drops during winter freeze"
+   ],
+   "answerIndex": 0,
+   "explanation": "Effective pressure collapses and friction falls.",
+   "claimIds": [
+    "C04",
+    "C05"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "cuffey-paterson-glaciers-4e",
+     "locator": "ch. on basal sliding"
+    }
+   ]
+  },
+  {
+   "id": "q4",
+   "question": "A cold-based glacier frozen to its bed moves mainly by:",
+   "options": [
+    "Basal sliding over water film",
+    "Deforming subglacial till",
+    "Hydrofracture of crevasses",
+    "Internal deformation of ice"
+   ],
+   "answerIndex": 3,
+   "explanation": "No basal water means no sliding.",
+   "claimIds": [
+    "C06"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "cuffey-paterson-glaciers-4e",
+     "locator": "ch. on glacier thermal regime"
+    }
+   ]
+  },
+  {
+   "id": "q5",
+   "question": "Early melt-season speed-up followed by slowdown reflects:",
+   "options": [
+    "Ice warming through the column",
+    "Terminus advance each spring",
+    "Drainage system reorganization",
+    "Snow loading on the surface"
+   ],
+   "answerIndex": 2,
+   "explanation": "Distributed drainage pressurizes, then channels drain efficiently.",
+   "claimIds": [
+    "C10"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "nasa-earthdata",
+     "locator": "glacier velocity products, topic: seasonal velocity"
+    }
+   ]
+  },
+  {
+   "id": "q6",
+   "question": "During a surge, glacier velocity typically rises by a factor of:",
+   "options": [
+    "About two at most",
+    "Ten to one hundred",
+    "Exactly one thousand",
+    "Less than ten percent"
+   ],
+   "answerIndex": 1,
+   "explanation": "Surges are order-of-magnitude accelerations.",
+   "claimIds": [
+    "C08"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "cuffey-paterson-glaciers-4e",
+     "locator": "ch. on surging glaciers"
+    }
+   ]
+  },
+  {
+   "id": "q7",
+   "question": "Doubling thickness at fixed slope raises deformation velocity roughly:",
+   "options": [
+    "Twofold, in simple proportion",
+    "Fourfold, by stress squared alone",
+    "Not at all if slope stays fixed",
+    "Sixteenfold, by the flow law"
+   ],
+   "answerIndex": 3,
+   "explanation": "Cubic law plus thicker column gives H to the fourth.",
+   "claimIds": [
+    "C02"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "cuffey-paterson-glaciers-4e",
+     "locator": "ch. on flow-law sensitivity"
+    }
+   ]
+  },
+  {
+   "id": "q8",
+   "question": "Ice-shelf collapse accelerates tributary glaciers because shelves provide:",
+   "options": [
+    "Surface meltwater storage on shelves",
+    "Buttressing back-stress on grounded ice",
+    "Basal lubrication water at the bed",
+    "Cold air drainage over the shelf"
+   ],
+   "answerIndex": 1,
+   "explanation": "Loss of back-stress reduces restraint on grounded ice.",
+   "claimIds": [
+    "C07"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "ipcc-ar6",
+     "locator": "WG1 ch. 9, ice sheets, shelves and buttressing"
+    }
+   ]
+  }
+ ],
+ "coverage": [
+  {
+   "claimId": "C01",
+   "cardIds": [
+    "k1"
+   ],
+   "quizIds": [
+    "q1"
+   ]
+  },
+  {
+   "claimId": "C02",
+   "cardIds": [
+    "k2"
+   ],
+   "quizIds": [
+    "q2",
+    "q7"
+   ]
+  },
+  {
+   "claimId": "C03",
+   "cardIds": [
+    "k3"
+   ],
+   "quizIds": []
+  },
+  {
+   "claimId": "C04",
+   "cardIds": [
+    "k4"
+   ],
+   "quizIds": [
+    "q3"
+   ]
+  },
+  {
+   "claimId": "C05",
+   "cardIds": [
+    "k4",
+    "k5"
+   ],
+   "quizIds": [
+    "q3"
+   ]
+  },
+  {
+   "claimId": "C06",
+   "cardIds": [
+    "k6"
+   ],
+   "quizIds": [
+    "q4"
+   ]
+  },
+  {
+   "claimId": "C07",
+   "cardIds": [],
+   "quizIds": [
+    "q8"
+   ]
+  },
+  {
+   "claimId": "C08",
+   "cardIds": [
+    "k8"
+   ],
+   "quizIds": [
+    "q6"
+   ]
+  },
+  {
+   "claimId": "C09",
+   "cardIds": [
+    "k9"
+   ],
+   "quizIds": []
+  },
+  {
+   "claimId": "C10",
+   "cardIds": [
+    "k7"
+   ],
+   "quizIds": [
+    "q5"
+   ]
+  },
+  {
+   "claimId": "C11",
+   "cardIds": [
+    "k10"
+   ],
+   "quizIds": []
+  }
+ ],
+ "sources": [
+  {
+   "sourceId": "cuffey-paterson-glaciers-4e",
+   "note": "Glacier mechanics, sliding, surging"
+  },
+  {
+   "sourceId": "nasa-earthdata",
+   "note": "Global velocity observations"
+  },
+  {
+   "sourceId": "ipcc-ar6",
+   "note": "Ice shelves and dynamic discharge"
+  }
+ ],
+ "datedFacts": [
+  {
+   "fact": "Satellite feature tracking and interferometry (for example NASA ITS_LIVE) map velocity for nearly all glaciers, resolving flow from metres to kilometres per year",
+   "asOf": "ITS_LIVE archive, accessed 2026",
+   "sourceId": "nasa-earthdata"
+  },
+  {
+   "fact": "Ice-shelf thinning and collapse, including Larsen B in 2002, accelerated tributary glacier discharge by removing buttressing",
+   "asOf": "assessed in IPCC AR6 WG1 (2021), ch. 9",
+   "sourceId": "ipcc-ar6"
+  }
+ ]
+}

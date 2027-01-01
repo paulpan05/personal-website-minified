@@ -6,6 +6,7 @@ import {
   isAuthServingHost,
   isBiologyServingHost,
   isCookingServingHost,
+  isEarthAstronomyServingHost,
   isDevServingHost,
   isEtchServingHost,
   isGeographyServingHost,
@@ -148,6 +149,18 @@ export async function assertFaithTechHost(): Promise<void> {
 }
 export function faithtechApiHostBlock(request: Request): Response | null {
   return apiHostBlock(request, isFaithTechServingHost)
+}
+
+/** 404 earth-astronomy pages on non-earth-astronomy hosts. */
+export async function assertEarthAstronomyHost(): Promise<void> {
+  if (!isEarthAstronomyServingHost(await requestHost())) notFound()
+}
+
+/** 404 response for earth-astronomy APIs on other hosts, else null. */
+export function earthAstronomyApiHostBlock(
+  request: Request,
+): Response | null {
+  return apiHostBlock(request, isEarthAstronomyServingHost)
 }
 
 /** 404 Physics pages on non-physics hosts. */

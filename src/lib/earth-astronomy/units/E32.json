@@ -1,0 +1,785 @@
+{
+ "id": "E32",
+ "slug": "earthquakes-fault-mechanics-seismic-hazard",
+ "title": "Earthquakes, fault mechanics, seismic hazard",
+ "half": "earth",
+ "sectionId": "earth-c",
+ "sectionTitle": "C. Structure, tectonics, solid-Earth geophysics",
+ "prereqs": [
+  "E20",
+  "E22"
+ ],
+ "accelerated": true,
+ "hours": 3.5,
+ "question": "Why do faults rupture suddenly, how big can earthquakes get, and how is hazard quantified honestly?",
+ "summary": "Elastic strain accumulates as plates move and is released in fault rupture governed by friction, stress, and fluids. Magnitude scales logarithmically with seismic moment, catalogs follow Gutenberg-Richter statistics, and hazard combines source, path, and site effects probabilistically.",
+ "entry": {
+  "invitation": "Bend a stick slowly and it stores energy, then snaps. Faults do the same over centuries, then release in seconds.",
+  "whyItMatters": "Earthquakes are among the deadliest natural hazards, and misunderstanding magnitude, recurrence, and probability leads to poor building and land-use decisions. Fault mechanics connects laboratory friction to the largest ruptures on Earth.",
+  "shortAnswer": "Tectonic motion loads faults at millimetres to centimetres per year while friction locks them, storing elastic strain in surrounding rock. When shear stress exceeds frictional strength, roughly friction coefficient times normal stress reduced by pore-fluid pressure, rupture nucleates and propagates at kilometres per second, slipping metres in large events. Seismic moment, rigidity times rupture area times average slip, measures size; moment magnitude grows as two thirds of the logarithm of moment, so each unit is about thirty-two times more energy. Catalogs obey the Gutenberg-Richter relation: roughly ten times fewer earthquakes per magnitude unit, with b-value near one. Hazard assessment combines fault slip rates, maximum magnitude, ground-motion models, and site amplification into probabilities of exceeding shaking levels in a stated time window. Prediction of individual earthquakes, exact time, place, and magnitude, is not currently possible; forecasting rates and scenarios is the defensible product. Aftershocks follow Omori decay and can themselves be damaging, so hazard remains elevated after a mainshock.",
+  "canSay": [
+   "Moment magnitude is logarithmic; one unit means about thirty-two times the energy.",
+   "Pore-fluid pressure weakens faults by reducing effective normal stress.",
+   "Hazard is a probability over a time window, not a prediction of a specific event."
+  ],
+  "shouldNotClaim": [
+   "That small earthquakes relieve strain enough to prevent large ones on the same fault.",
+   "That a fault is safe because it has been quiet within living memory.",
+   "That magnitude alone determines damage; depth, distance, and site soil matter greatly."
+  ],
+  "whereThisLands": "Earthquake science quantifies rates and shaking probabilities; it does not schedule ruptures, and decisions should be built on the former."
+ },
+ "claims": [
+  {
+   "id": "C01",
+   "claim": "Elastic rebound: strain accumulates during interseismic locking and releases in coseismic slip."
+  },
+  {
+   "id": "C02",
+   "claim": "Frictional strength follows effective stress, reduced by pore-fluid pressure on the fault."
+  },
+  {
+   "id": "C03",
+   "claim": "Rate-and-state friction explains nucleation, afterslip, and velocity-strengthening creep."
+  },
+  {
+   "id": "C04",
+   "claim": "Seismic moment equals rigidity times area times slip and defines moment magnitude."
+  },
+  {
+   "id": "C05",
+   "claim": "Each magnitude unit corresponds to about 32 times more radiated energy."
+  },
+  {
+   "id": "C06",
+   "claim": "Gutenberg-Richter statistics give roughly tenfold fewer events per magnitude unit, b near 1."
+  },
+  {
+   "id": "C07",
+   "claim": "Aftershock rates decay with time following Omori law and scale with mainshock size."
+  },
+  {
+   "id": "C08",
+   "claim": "Coulomb stress transfer can advance or delay rupture on neighbouring faults."
+  },
+  {
+   "id": "C09",
+   "claim": "Probabilistic hazard combines source rates, ground-motion models, and site response."
+  },
+  {
+   "id": "C10",
+   "claim": "Ground shaking depends on magnitude, distance, depth, path, and local soil amplification."
+  },
+  {
+   "id": "C11",
+   "claim": "Earthquake prediction of exact time and place is not currently achievable; forecasting is."
+  }
+ ],
+ "sections": [
+  {
+   "id": "mechanism",
+   "title": "Mechanism: friction, stress, rupture",
+   "bullets": [
+    {
+     "text": "Faults lock where friction is velocity-weakening, so plate motion at, for example, 30 millimetres per year across a locked fault accumulates slip deficit. Geodetic measurements show elastic strain building in a zone tens of kilometres wide, released in seconds to minutes when rupture slips metres, the elastic rebound cycle.",
+     "claimIds": [
+      "C01"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "marshak-earth-7e",
+       "locator": "topic: elastic rebound and earthquake cycle"
+      }
+     ]
+    },
+    {
+     "text": "Frictional strength is approximately friction coefficient, near 0.6 for many rocks, times effective normal stress, which is total normal stress minus pore-fluid pressure. Raising fluid pressure by injection or natural migration can therefore trigger slip without changing tectonic stress, as induced seismicity cases demonstrate.",
+     "claimIds": [
+      "C02"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "fossen-structural-2e",
+       "locator": "topic: fault friction and effective stress"
+      }
+     ]
+    },
+    {
+     "text": "Rate-and-state friction laws capture how strength depends on slip rate and contact age, explaining nucleation over a critical patch size, afterslip after mainshocks, and stable creep on velocity-strengthening fault sections. Laboratory parameters scaled to natural faults remain uncertain because temperature, fluids, and roughness differ.",
+     "claimIds": [
+      "C03"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "fossen-structural-2e",
+       "locator": "topic: rate-and-state friction"
+      }
+     ]
+    },
+    {
+     "text": "Rupture propagates at typically 2 to 3.5 kilometres per second, below S-wave speed, occasionally supershear. Slip is heterogeneous, with patches of metres beside patches of centimetres, and stopping phases from rupture edges radiate strong shaking, so average slip alone does not describe ground motion.",
+     "claimIds": [
+      "C01"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "marshak-earth-7e",
+       "locator": "topic: elastic rebound and earthquake cycle"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "evidence",
+   "title": "Evidence: catalogs, geodesy, paleoseismology",
+   "bullets": [
+    {
+     "text": "Instrumental catalogs since about 1900, and regional networks since the 1960s, record magnitudes and locations with completeness improving over time. Modern catalogs detect magnitude 1 events in well-instrumented regions, while global completeness is near magnitude 4.5, so rate comparisons must use common thresholds.",
+     "claimIds": [
+      "C06"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "usgs",
+       "locator": "topic: earthquake catalog and Gutenberg-Richter statistics"
+      }
+     ]
+    },
+    {
+     "text": "GNSS and InSAR measure interseismic strain, coseismic displacement, and postseismic relaxation, imaging locked patches and slip distributions. The 2011 Tohoku earthquake produced metres of coastal displacement measured geodetically, confirming megathrust slip of tens of metres offshore where seismology alone had limited resolution.",
+     "claimIds": [
+      "C01"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "earthscope-iris",
+       "locator": "topic: GNSS and InSAR fault geodesy"
+      }
+     ]
+    },
+    {
+     "text": "Paleoseismology trenches across faults expose offset layers and event horizons dated by radiocarbon, extending records thousands of years. Recurrence intervals on major faults, such as roughly 150 years for parts of the San Andreas, come from these records combined with slip-per-event estimates, each with dating uncertainty.",
+     "claimIds": [
+      "C09"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "usgs",
+       "locator": "topic: probabilistic seismic hazard models"
+      }
+     ]
+    },
+    {
+     "text": "Intensity and damage surveys show site effects: soft sediment amplifies shaking and liquefies, as in Mexico City in 1985 where lakebed resonance amplified distant subduction earthquake waves. Building vulnerability then converts shaking into loss, which is why similar magnitudes produce vastly different death tolls.",
+     "claimIds": [
+      "C10"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "marshak-earth-7e",
+       "locator": "topic: shaking intensity, site effects and damage"
+      }
+     ]
+    },
+    {
+     "text": "Aftershock rates are highest just after a mainshock and decay roughly as inverse time since the mainshock, the Omori law, while larger mainshocks produce more and larger aftershocks. Slip also redistributes Coulomb stress on neighbouring faults: patches brought closer to failure can rupture sooner, whereas stress shadows delay rupture, which is why aftershock and triggered-event hazard is spatially patterned rather than uniform.",
+     "claimIds": [
+      "C07",
+      "C08"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "usgs",
+       "locator": "topic: aftershocks, Omori law, and Coulomb stress transfer"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "quantitative",
+   "title": "Quantitative: moment, magnitude, recurrence",
+   "bullets": [
+    {
+     "text": "Seismic moment M0 equals rigidity, about 3 times ten to the tenth pascals, times rupture area times average slip. A rupture 100 kilometres long, 20 wide, slipping 3 metres gives moment near 1.8 times ten to the twentieth newton-metres, moment magnitude about 7.4 by the standard logarithmic formula, two thirds of (log base ten of moment minus 9.1). Each whole magnitude unit corresponds to about thirty-two times more radiated energy, so a magnitude 7 event radiates roughly one thousand times the energy of a magnitude 5.",
+     "claimIds": [
+      "C04",
+      "C05"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "usgs",
+       "locator": "topic: seismic moment and moment magnitude"
+      },
+      {
+       "sourceId": "usgs",
+       "locator": "topic: magnitude and radiated energy"
+      }
+     ]
+    },
+    {
+     "text": "Gutenberg-Richter relation log N equals a minus b times magnitude, with b near 1, implies magnitude 7 events are about 100 times rarer than magnitude 5 in the same region. Estimating b requires complete catalogs; mixing completeness thresholds biases b and therefore hazard extrapolations to large magnitudes.",
+     "claimIds": [
+      "C06"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "usgs",
+       "locator": "topic: earthquake catalog and Gutenberg-Richter statistics"
+      }
+     ]
+    },
+    {
+     "text": "Characteristic earthquake models, where a fault repeats similar large ruptures, compete with Gutenberg-Richter extrapolation for fault hazard. Slip-rate balance constrains both: a fault slipping 30 millimetres per year in 3 metre events must average one such event per century if all slip is seismic, less if creep releases part.",
+     "claimIds": [
+      "C09"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "usgs",
+       "locator": "topic: probabilistic seismic hazard models"
+      }
+     ]
+    },
+    {
+     "text": "Ground-motion models predict peak acceleration and spectral response from magnitude, distance, fault type, and site class, with natural-logarithmic standard deviation near 0.5 to 0.7 in natural-log units. That scatter is irreducible with current knowledge and dominates hazard at long return periods, so uncertainty bands belong on hazard curves.",
+     "claimIds": [
+      "C09"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "usgs",
+       "locator": "topic: probabilistic seismic hazard models"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "limits",
+   "title": "Limits and open questions",
+   "bullets": [
+    {
+     "text": "Whether large earthquakes are predictable in principle, through foreshocks, slow slip, or other precursors, remains unresolved; most large events lack clear, specific precursors identified in advance. Research continues, but operational practice relies on forecasting and early warning after rupture begins, giving seconds to tens of seconds.",
+     "claimIds": [
+      "C11"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "usgs",
+       "locator": "topic: earthquake forecasting and early warning"
+      }
+     ]
+    },
+    {
+     "text": "Earthquake early warning detects P waves and estimates magnitude before strong S shaking arrives, useful at distances where warning time exceeds a few seconds. It cannot help at the epicentre and magnitude estimates saturate for the largest events, limits that must be communicated to users.",
+     "claimIds": [
+      "C11"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "usgs",
+       "locator": "topic: earthquake forecasting and early warning"
+      }
+     ]
+    },
+    {
+     "text": "Induced seismicity from wastewater injection, geothermal operations, and reservoir impoundment shows human activity can trigger faults near failure. Managing injection rate, volume, and location reduces rates, but thresholds vary by geology, so monitoring-based traffic-light protocols are used rather than universal limits.",
+     "claimIds": [
+      "C02"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "fossen-structural-2e",
+       "locator": "topic: fault friction and effective stress"
+      }
+     ]
+    },
+    {
+     "text": "Hazard maps are frequently misread as predictions or safety guarantees. A two percent probability of exceeding a shaking level in fifty years is a design input, not a promise about next year, and areas of lower hazard still experience damaging earthquakes, as intraplate events repeatedly show.",
+     "claimIds": [
+      "C09"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "usgs",
+       "locator": "topic: probabilistic seismic hazard models"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "diagrams": [
+  {
+   "id": "d1",
+   "title": "Fault cycle: locking, strain, rupture",
+   "kind": "cross-section",
+   "spec": "Cross-section across a strike-slip fault, horizontal axis distance -50 to +50 km, surface displacement profile curves for interseismic locking showing arctangent shape with 30 mm/yr far-field, coseismic step of 3 m at fault, postseismic relaxation dashed. Depth to locking 15 km marked.",
+   "alt": "Strain accumulates across a locked fault and releases as a displacement step in rupture."
+  },
+  {
+   "id": "d2",
+   "title": "Gutenberg-Richter frequency-magnitude plot",
+   "kind": "plot",
+   "spec": "Plot x axis magnitude 3 to 8, y axis log10 cumulative number per year 3 to -2 decreasing. Straight line slope b=1 passing through 1000 events at M3 and 0.01 at M8, points below completeness threshold M4.5 greyed, extrapolation dashed beyond largest observed. Axes labelled with units.",
+   "alt": "Tenfold fewer earthquakes occur per magnitude unit, with completeness limits at small magnitudes."
+  }
+ ],
+ "code": {
+  "language": "python",
+  "title": "Moment magnitude and Gutenberg-Richter rates",
+  "code": "import math\nmu=3e10; area=100e3*20e3; slip=3.0\nM0=mu*area*slip\nMw=2/3*(math.log10(M0)-9.1)\nprint(f'moment {M0:.1e} N m, Mw {Mw:.1f}')\nfor mag in (5,6,7,8):\n    print(mag, f'relative rate {10**(-(mag-5)):.3g} vs M5')",
+  "explanation": "Computes moment magnitude for a large rupture and relative event rates."
+ },
+ "practice": {
+  "title": "Recurrence from slip rate",
+  "prompt": "A locked fault accumulates slip deficit at 24 mm per year and ruptures with average slip 3.6 m in characteristic events, releasing all accumulated slip seismically. Estimate mean recurrence interval in years.",
+  "checker": {
+   "type": "numeric",
+   "expected": 150,
+   "tolerance": 5,
+   "unit": "years"
+  },
+  "rubric": [
+   "Divides slip per event by slip rate with unit conversion.",
+   "Computes 3600 mm divided by 24 mm per year equals 150 years.",
+   "States this is a mean, not a schedule.",
+   "Notes aseismic creep would lengthen the seismic interval, while smaller slip per event (partial release) at the same slip rate would shorten it."
+  ],
+  "solution": "Recurrence = 3.6 m / 0.024 m per year = 150 years on average, if all slip deficit releases in such events. Individual intervals vary, and aseismic creep would lengthen the seismic recurrence."
+ },
+ "cards": [
+  {
+   "id": "k1",
+   "front": "State elastic rebound.",
+   "back": "Strain accumulates while a fault is locked and releases suddenly as coseismic slip during rupture.",
+   "claimIds": [
+    "C01"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "marshak-earth-7e",
+     "locator": "topic: elastic rebound and earthquake cycle"
+    }
+   ]
+  },
+  {
+   "id": "k2",
+   "front": "How does pore pressure affect fault strength?",
+   "back": "It reduces effective normal stress, so frictional strength falls and slip can trigger at lower shear stress.",
+   "claimIds": [
+    "C02"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "fossen-structural-2e",
+     "locator": "topic: fault friction and effective stress"
+    }
+   ]
+  },
+  {
+   "id": "k3",
+   "front": "Seismic moment formula?",
+   "back": "Rigidity times rupture area times average slip, in newton-metres.",
+   "claimIds": [
+    "C04"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "usgs",
+     "locator": "topic: seismic moment and moment magnitude"
+    }
+   ]
+  },
+  {
+   "id": "k4",
+   "front": "Energy increase per magnitude unit?",
+   "back": "About thirty-two times more radiated energy for each whole magnitude unit.",
+   "claimIds": [
+    "C05"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "usgs",
+     "locator": "topic: magnitude and radiated energy"
+    }
+   ]
+  },
+  {
+   "id": "k5",
+   "front": "Gutenberg-Richter b-value near 1 means what?",
+   "back": "Roughly ten times fewer earthquakes for each unit increase in magnitude.",
+   "claimIds": [
+    "C06"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "usgs",
+     "locator": "topic: earthquake catalog and Gutenberg-Richter statistics"
+    }
+   ]
+  },
+  {
+   "id": "k6",
+   "front": "What is Omori law?",
+   "back": "Aftershock rate decays approximately as inverse time since the mainshock.",
+   "claimIds": [
+    "C07"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "usgs",
+     "locator": "topic: aftershocks and Omori law"
+    }
+   ]
+  },
+  {
+   "id": "k7",
+   "front": "Why does soft soil increase damage?",
+   "back": "It amplifies shaking, can resonate, and may liquefy, increasing building response.",
+   "claimIds": [
+    "C10"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "marshak-earth-7e",
+     "locator": "topic: shaking intensity, site effects and damage"
+    }
+   ]
+  },
+  {
+   "id": "k8",
+   "front": "Hazard versus prediction?",
+   "back": "Hazard gives probability of shaking in a time window; prediction of exact event time and place is not achievable.",
+   "claimIds": [
+    "C09",
+    "C11"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "usgs",
+     "locator": "topic: probabilistic seismic hazard models"
+    }
+   ]
+  },
+  {
+   "id": "k9",
+   "front": "What does rate-and-state friction explain?",
+   "back": "How fault strength depends on slip rate and contact age, giving nucleation, afterslip, and stable creep on velocity-strengthening sections.",
+   "claimIds": [
+    "C03"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "fossen-structural-2e",
+     "locator": "topic: rate-and-state friction"
+    }
+   ]
+  },
+  {
+   "id": "k10",
+   "front": "What is Coulomb stress transfer?",
+   "back": "Slip on one fault changes stress on neighbours, advancing rupture where stress rises and delaying it in stress shadows.",
+   "claimIds": [
+    "C08"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "usgs",
+     "locator": "topic: Coulomb stress transfer and aftershock hazard"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "q1",
+   "question": "A magnitude 7 earthquake radiates roughly how much more energy than magnitude 5?",
+   "options": [
+    "About ten times more radiated energy",
+    "About one hundred thousand times more energy",
+    "About twice as much radiated energy",
+    "About one thousand times more radiated energy"
+   ],
+   "answerIndex": 3,
+   "explanation": "Each unit is about 32 times; two units about 1000.",
+   "claimIds": [
+    "C05"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "usgs",
+     "locator": "topic: magnitude and radiated energy"
+    }
+   ]
+  },
+  {
+   "id": "q2",
+   "question": "Injecting fluid into a fault zone can trigger earthquakes mainly by doing what?",
+   "options": [
+    "Cooling the fault below its brittle temperature at the site",
+    "Increasing friction coefficient of fault rocks",
+    "Removing tectonic stress from the whole region",
+    "Raising pore pressure and reducing effective stress"
+   ],
+   "answerIndex": 3,
+   "explanation": "Effective stress controls frictional strength.",
+   "claimIds": [
+    "C02"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "fossen-structural-2e",
+     "locator": "topic: fault friction and effective stress"
+    }
+   ]
+  },
+  {
+   "id": "q3",
+   "question": "With b-value near 1, magnitude 6 events compared with magnitude 5 are how frequent?",
+   "options": [
+    "About ten times less frequent in same region",
+    "About one thousand times less frequent in that region",
+    "About ten times more frequent",
+    "About equally frequent across the region"
+   ],
+   "answerIndex": 0,
+   "explanation": "Gutenberg-Richter slope gives tenfold per unit.",
+   "claimIds": [
+    "C06"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "usgs",
+     "locator": "topic: earthquake catalog and Gutenberg-Richter statistics"
+    }
+   ]
+  },
+  {
+   "id": "q4",
+   "question": "Geodetic strain accumulation across a locked fault indicates what process?",
+   "options": [
+    "Groundwater withdrawal causing surface subsidence near the fault",
+    "Permanent creep releasing all plate motion without earthquakes",
+    "Elastic loading that may release in future rupture",
+    "Thermal expansion of rocks near the surface in the region"
+   ],
+   "answerIndex": 2,
+   "explanation": "Locked faults store slip deficit elastically.",
+   "claimIds": [
+    "C01"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "marshak-earth-7e",
+     "locator": "topic: elastic rebound and earthquake cycle"
+    }
+   ]
+  },
+  {
+   "id": "q5",
+   "question": "Paleoseismic trenching extends earthquake records by identifying what evidence?",
+   "options": [
+    "Offset and buried layers dated in fault trenches",
+    "Written accounts from before instrumental networks",
+    "Tree rings recording shaking in distant forests",
+    "Magnetic stripes preserved in ocean floor crust"
+   ],
+   "answerIndex": 0,
+   "explanation": "Event horizons in trenches date prehistoric ruptures.",
+   "claimIds": [
+    "C09"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "usgs",
+     "locator": "topic: probabilistic seismic hazard models"
+    }
+   ]
+  },
+  {
+   "id": "q6",
+   "question": "Probabilistic hazard of 2 percent in 50 years means what for a site?",
+   "options": [
+    "Exactly one earthquake occurs every 50 years at that site",
+    "Shaking level has that exceedance chance in window",
+    "An earthquake will certainly occur within 50 years at the site",
+    "The site is safe for the next 50 years without shaking"
+   ],
+   "answerIndex": 1,
+   "explanation": "It is a probability statement, not a schedule.",
+   "claimIds": [
+    "C09"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "usgs",
+     "locator": "topic: probabilistic seismic hazard models"
+    }
+   ]
+  },
+  {
+   "id": "q7",
+   "question": "Aftershock hazard after a mainshock is elevated because aftershock rates do what?",
+   "options": [
+    "Stay constant forever after the mainshock ends",
+    "Start high and decay as inverse time",
+    "Occur only before the mainshock rupture begins",
+    "Rise steadily for decades after the mainshock"
+   ],
+   "answerIndex": 1,
+   "explanation": "Omori decay describes aftershock rate falloff.",
+   "claimIds": [
+    "C07"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "usgs",
+     "locator": "topic: aftershocks and Omori law"
+    }
+   ]
+  },
+  {
+   "id": "q8",
+   "question": "Damage differences between similar magnitude earthquakes arise largely from what factors?",
+   "options": [
+    "Magnitude scale chosen by reporting agencies for the event",
+    "Time of day at the nearest reporting seismic station",
+    "Regional climate and season in which the rupture occurred",
+    "Depth, distance, soil and building strength"
+   ],
+   "answerIndex": 3,
+   "explanation": "Shaking and exposure, not magnitude alone, set loss.",
+   "claimIds": [
+    "C10"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "marshak-earth-7e",
+     "locator": "topic: shaking intensity, site effects and damage"
+    }
+   ]
+  }
+ ],
+ "coverage": [
+  {
+   "claimId": "C01",
+   "cardIds": [
+    "k1"
+   ],
+   "quizIds": [
+    "q4"
+   ]
+  },
+  {
+   "claimId": "C02",
+   "cardIds": [
+    "k2"
+   ],
+   "quizIds": [
+    "q2"
+   ]
+  },
+  {
+   "claimId": "C03",
+   "cardIds": [
+    "k9"
+   ],
+   "quizIds": []
+  },
+  {
+   "claimId": "C04",
+   "cardIds": [
+    "k3"
+   ],
+   "quizIds": []
+  },
+  {
+   "claimId": "C05",
+   "cardIds": [
+    "k4"
+   ],
+   "quizIds": [
+    "q1"
+   ]
+  },
+  {
+   "claimId": "C06",
+   "cardIds": [
+    "k5"
+   ],
+   "quizIds": [
+    "q3"
+   ]
+  },
+  {
+   "claimId": "C07",
+   "cardIds": [
+    "k6"
+   ],
+   "quizIds": [
+    "q7"
+   ]
+  },
+  {
+   "claimId": "C08",
+   "cardIds": [
+    "k10"
+   ],
+   "quizIds": []
+  },
+  {
+   "claimId": "C09",
+   "cardIds": [
+    "k8"
+   ],
+   "quizIds": [
+    "q5",
+    "q6"
+   ]
+  },
+  {
+   "claimId": "C10",
+   "cardIds": [
+    "k7"
+   ],
+   "quizIds": [
+    "q8"
+   ]
+  },
+  {
+   "claimId": "C11",
+   "cardIds": [
+    "k8"
+   ],
+   "quizIds": []
+  }
+ ],
+ "sources": [
+  {
+   "sourceId": "marshak-earth-7e",
+   "note": "Earthquakes and fault mechanics treatment"
+  },
+  {
+   "sourceId": "fossen-structural-2e",
+   "note": "Fault mechanics and deformation structures"
+  },
+  {
+   "sourceId": "usgs",
+   "note": "Earthquake catalog, hazard models, and fault data"
+  },
+  {
+   "sourceId": "earthscope-iris",
+   "note": "Seismic and geodetic observations of faults"
+  }
+ ],
+ "datedFacts": [
+  {
+   "fact": "As of 2025, the global instrumental earthquake catalog is complete only near magnitude 4.5 and above; smaller events are recorded regionally.",
+   "asOf": "2025",
+   "sourceId": "usgs"
+  }
+ ]
+}

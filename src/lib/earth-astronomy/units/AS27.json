@@ -1,0 +1,784 @@
+{
+ "id": "AS27",
+ "slug": "transit-method-false-positives",
+ "title": "Transit method and false positives",
+ "half": "astronomy",
+ "sectionId": "astronomy-c",
+ "sectionTitle": "Exoplanets",
+ "prereqs": [
+  "AS02",
+  "AS09"
+ ],
+ "accelerated": true,
+ "hours": 3.5,
+ "question": "How does a periodic dip in starlight become a planet radius, an orbit, and a vetted detection rather than a false positive?",
+ "summary": "Transits measure planet-to-star radius ratio, orbital period, and geometry from depth, duration, and shape. Limb darkening, stellar variability, and blended eclipsing binaries set the vetting tests that separate planets from impostors.",
+ "entry": {
+  "invitation": "A planet crossing its star blocks a tiny, repeating fraction of light; the art lies in proving the dip is a planet and not a trick of stars or instruments.",
+  "whyItMatters": "Transit surveys supply most known exoplanet radii and the geometric probabilities behind occurrence rates. Understanding depth, duration, impact parameter, and false-positive tests is prerequisite to demographics, atmospheres, and any claim about a specific world.",
+  "shortAnswer": "When a planet transits, it blocks an area fraction equal to the square of planet radius over star radius, so an Earth crossing the Sun dims it by about 84 parts per million, while a Jupiter dims it by about one percent. The dip repeats every orbital period, and its duration and shape encode how centrally the planet crosses, the impact parameter, and the stellar density through Kepler's laws. Because the star's limb is darker than its centre, the light curve is rounded rather than box-shaped, and fitting that shape with limb-darkening coefficients returns the radius ratio and geometry. Only favourably inclined systems transit, with probability near star radius over orbital distance, under one percent for an Earth analogue, so surveys must monitor many stars. False positives mimic the signal: background eclipsing binaries blended in the pixel, grazing stellar eclipses, and instrumental or stellar variability. Vetting uses centroid motion, odd-even depth differences, secondary eclipses, colour dependence, and radial-velocity or imaging follow-up before a candidate earns the name planet.",
+  "canSay": [
+   "Transit depth gives radius ratio squared, not planet radius without the stellar radius.",
+   "Duration and shape constrain impact parameter and stellar density.",
+   "Geometric transit probability falls as star radius over orbital distance.",
+   "Vetting tests target blends, eclipsing binaries, and instrumental artefacts specifically."
+  ],
+  "shouldNotClaim": [
+   "That transit depth alone gives planet mass or composition.",
+   "That a single dip establishes a period or a planet.",
+   "That non-transiting systems are absent rather than geometrically hidden."
+  ],
+  "whereThisLands": "A transit is a geometric measurement: radius ratio and orbit from shape, credibility from vetting, population meaning only after completeness correction."
+ },
+ "claims": [
+  {
+   "id": "C01",
+   "claim": "Transit depth equals planet-to-star radius ratio squared for a uniformly bright star."
+  },
+  {
+   "id": "C02",
+   "claim": "Earth-Sun depth is about 84 parts per million; Jupiter-Sun depth is about one percent."
+  },
+  {
+   "id": "C03",
+   "claim": "Transit duration and ingress shape constrain impact parameter and scaled orbital distance."
+  },
+  {
+   "id": "C04",
+   "claim": "Stellar limb darkening rounds the light curve and must be fitted, not ignored."
+  },
+  {
+   "id": "C05",
+   "claim": "Geometric transit probability is approximately stellar radius over orbital semimajor axis."
+  },
+  {
+   "id": "C06",
+   "claim": "Period, epoch, and duration together yield stellar density through Kepler's third law."
+  },
+  {
+   "id": "C07",
+   "claim": "Blended background eclipsing binaries are a leading false-positive class for shallow transits."
+  },
+  {
+   "id": "C08",
+   "claim": "Centroid shifts, odd-even depth differences, and secondary eclipses vet candidates photometrically."
+  },
+  {
+   "id": "C09",
+   "claim": "Grazing transits give weaker radius constraints because depth and impact parameter degenerate."
+  },
+  {
+   "id": "C10",
+   "claim": "Stellar spots, granulation, and instrument systematics set a noise floor beyond photon counting."
+  },
+  {
+   "id": "C11",
+   "claim": "Transit timing variations reveal additional planets through gravitational perturbations of period."
+  }
+ ],
+ "sections": [
+  {
+   "id": "mechanism",
+   "title": "Geometry of a transit light curve",
+   "bullets": [
+    {
+     "text": "For a dark planet crossing a uniform stellar disc, fractional depth delta equals radius ratio squared. An Earth-Sun analogue gives (1/109) squared, about 84 parts per million, while Jupiter gives near one percent, which is why early surveys found giants and Earth-size planets required space photometry at parts-per-million precision.",
+     "claimIds": [
+      "C01",
+      "C02"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "seager-exoplanets",
+       "locator": "topic: transit photometry"
+      }
+     ]
+    },
+    {
+     "text": "Total duration scales with period and the chord length across the star: central transits last longest, grazing chords shortest. Ingress duration, while the planet disc crosses the limb, measures planet size relative to orbital speed, so the full trapezoid shape separates radius ratio from impact parameter except in grazing cases.",
+     "claimIds": [
+      "C03",
+      "C09"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "carroll-ostlie-2e",
+       "locator": "topic: exoplanet detection methods"
+      }
+     ]
+    },
+    {
+     "text": "Real stars are limb-darkened: specific intensity falls toward the edge because the line of sight samples cooler layers. A central transit therefore blocks brighter-than-average surface and deepens at mid-transit, rounding the bottom; fitting quadratic limb-darkening coefficients with priors from stellar models avoids biasing the radius ratio by several percent.",
+     "claimIds": [
+      "C04"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "heng-exoplanet-atmospheres",
+       "locator": "topic: transit geometry and limb darkening"
+      }
+     ]
+    },
+    {
+     "text": "Combining period, duration, and impact parameter yields scaled semimajor axis, and Kepler's third law converts that to mean stellar density independent of distance. Comparing photometric density with spectroscopic or asteroseismic density tests eccentricity and flags blends, because a blended binary rarely matches the target star's density.",
+     "claimIds": [
+      "C06"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "ryden-peterson",
+       "locator": "topic: exoplanets and transit method"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "evidence",
+   "title": "Probability, surveys, noise",
+   "bullets": [
+    {
+     "text": "Transit probability for random inclinations is about stellar radius over semimajor axis, roughly 0.5 percent for Earth-Sun geometry and near 10 percent for a three-day hot Jupiter. Surveys therefore trade field of view against precision: wide ground surveys find giants, while staring space missions find small planets around many stars.",
+     "claimIds": [
+      "C05"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "seager-exoplanets",
+       "locator": "topic: transit surveys and selection effects"
+      }
+     ]
+    },
+    {
+     "text": "Photon noise falls as the square root of collected photons, but stellar granulation, oscillations, spots, and pointing jitter add correlated noise on transit timescales. Realistic detection thresholds near signal-to-noise 7 to 10 over the folded transits, not single-transit depth alone, decide which candidates enter vetting.",
+     "claimIds": [
+      "C10"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "carroll-ostlie-2e",
+       "locator": "topic: photometry and exoplanet surveys"
+      }
+     ]
+    },
+    {
+     "text": "Folding many transits at the correct period stacks signal coherently while noise averages down, which is how depths of tens of parts per million emerge. Period searches must penalise aliases and harmonics, since folding at half or double the true period can still produce a plausible-looking dip from alternating events.",
+     "claimIds": [
+      "C10",
+      "C08"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "openstax-astronomy-2e",
+       "locator": "topic: exoplanets and transit detection"
+      }
+     ]
+    },
+    {
+     "text": "Transit timing variations, departures from strict periodicity of minutes to hours, arise when companion planets perturb the transiting planet's orbit. Near mean-motion resonances the signal amplifies, allowing mass estimates for non-transiting companions, but spot crossings and clock errors must be excluded before dynamical interpretation.",
+     "claimIds": [
+      "C11"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "seager-exoplanets",
+       "locator": "topic: transit timing variations"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "quantitative",
+   "title": "False positives and vetting",
+   "bullets": [
+    {
+     "text": "A background eclipsing binary whose light blends into the same pixel can dilute a deep stellar eclipse into a shallow planet-like dip. Because the blend need not be the target star, depth alone cannot exclude it; high-resolution imaging and centroid analysis test whether the dimming source coincides with the target position.",
+     "claimIds": [
+      "C07",
+      "C08"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "carroll-ostlie-2e",
+       "locator": "topic: false positives in transit surveys"
+      }
+     ]
+    },
+    {
+     "text": "Odd-even test: if alternate transits differ in depth beyond noise, the true period is likely double, with primary and secondary eclipses of a binary masquerading as one planet. A detectable secondary eclipse at phase one half, or ellipsoidal variation between transits, likewise points to a stellar companion.",
+     "claimIds": [
+      "C08"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "seager-exoplanets",
+       "locator": "topic: candidate vetting"
+      }
+     ]
+    },
+    {
+     "text": "Colour dependence separates planets from blends because a planet blocks nearly the same fraction at all wavelengths, apart from atmosphere effects, while a blended binary of different temperature changes depth with bandpass. Multi-colour follow-up photometry is therefore a cheap, powerful vetting step for ground candidates.",
+     "claimIds": [
+      "C07",
+      "C08"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "ryden-peterson",
+       "locator": "topic: exoplanet follow-up and validation"
+      }
+     ]
+    },
+    {
+     "text": "Statistical validation computes false-positive probability from population models of blends and binaries given the observed shape, centroid, and imaging constraints. Values below about one percent are commonly accepted as validated planets, but the threshold is a convention, and high-value targets still warrant radial-velocity mass measurement.",
+     "claimIds": [
+      "C07"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "seager-exoplanets",
+       "locator": "topic: planet validation"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "limits",
+   "title": "Degeneracies and what transits cannot say",
+   "bullets": [
+    {
+     "text": "Grazing geometry, impact parameter near one, produces V-shaped transits where larger planets on higher chords mimic smaller central ones. Radius uncertainties then balloon and can exceed tens of percent, so grazing candidates contribute weakly to radius demographics unless radial velocities or timing break the degeneracy.",
+     "claimIds": [
+      "C09"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "heng-exoplanet-atmospheres",
+       "locator": "topic: transit light-curve fitting"
+      }
+     ]
+    },
+    {
+     "text": "Eccentric orbits change transit duration relative to the circular expectation, degenerating with stellar density and impact parameter. A single transit duration therefore constrains a combination of eccentricity and argument of periastron, and assuming circularity for eccentric giants biases inferred density and, through it, planet radius.",
+     "claimIds": [
+      "C03",
+      "C06"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "carroll-ostlie-2e",
+       "locator": "topic: exoplanet orbits"
+      }
+     ]
+    },
+    {
+     "text": "Transits give radius, period, inclination, and, with secondary eclipse, dayside emission, but not mass. Composition claims require mass from radial velocity or timing plus radius, and even then interior models retain degeneracies between rock, water, and gas fractions that density alone cannot resolve.",
+     "claimIds": [
+      "C01"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "openstax-astronomy-2e",
+       "locator": "topic: exoplanet properties"
+      }
+     ]
+    },
+    {
+     "text": "Unocculted starspots make the star dimmer and the transit deeper than the true radius ratio, while spot crossings add bumps inside transit. For active stars these effects reach percent level in radius, comparable to atmosphere signals, so activity monitoring and spot-aware fitting are part of precision transit work.",
+     "claimIds": [
+      "C10",
+      "C04"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "heng-exoplanet-atmospheres",
+       "locator": "topic: stellar contamination in transits"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "diagrams": [
+  {
+   "id": "d1",
+   "title": "Transit light curves by planet size and chord",
+   "kind": "plot",
+   "spec": "Axes: x time from mid-transit in hours, -6 to 6; y relative flux, parts per million offset. Computed curves for period 10 days, scaled semimajor axis a/R_star = 20, quadratic limb darkening u1 = 0.3, u2 = 0.2, radius ratios 0.0092 (Earth-Sun, 84 ppm), 0.04 (Neptune-like, 1600 ppm), 0.1 (Jupiter-like, 10000 ppm, separate broken axis declared), each at impact parameters 0 and 0.8. Duration from T = (P/pi) arcsin[(R_star/a) sqrt((1+k)^2 - b^2)] (about 3.9 hours central for the smallest case); depth from k^2 with limb-darkening weighting, so the b = 0.8 chord is shorter and slightly shallower, not yet grazing. Noise band ±30 ppm per 30-minute bin.",
+   "alt": "Depth scales as radius ratio squared; higher impact parameter shortens the chord and, through limb darkening, slightly shallows the dip."
+  },
+  {
+   "id": "d2",
+   "title": "Transit probability versus orbital distance",
+   "kind": "plot",
+   "spec": "Axes: x semimajor axis 0.01 to 3 astronomical units, log scale; y transit probability percent, log scale. Computed line probability = R_star/a for Sun-like star, with band for stellar radius 0.5 to 1.5 solar radii. Mark 3-day, 100-day, and 1-year orbits.",
+   "alt": "Close-in planets transit often; Earth analogues almost never align, driving survey design."
+  }
+ ],
+ "code": {
+  "language": "python",
+  "title": "Simulate and recover a transit depth",
+  "code": "import math, random\nrandom.seed(7)\nrp_rs = 0.04\ndepth = rp_rs**2\nflux=[]\nfor i in range(400):\n    t = -10 + i*0.05\n    f = 1.0 - (depth if abs(t) < 2.0 else 0.0)\n    flux.append(f + random.gauss(0, 0.0004))\nin_tr=[f for i,f in enumerate(flux) if abs(-10+i*0.05)<1.5]\nout=[f for i,f in enumerate(flux) if abs(-10+i*0.05)>4]\nrec = sum(out)/len(out) - sum(in_tr)/len(in_tr)\nprint(f'true depth {depth*1e6:.0f} ppm recovered {rec*1e6:.0f} ppm radius ratio {math.sqrt(rec):.4f}')\n",
+  "explanation": "Generates a box transit with Gaussian noise, folds in- versus out-of-transit means, and recovers depth and radius ratio."
+ },
+ "practice": {
+  "title": "Radius from depth, probability from geometry",
+  "prompt": "Given: transit depth 640 parts per million, stellar radius 0.85 solar radii, solar radius 109 Earth radii, semimajor axis 0.35 astronomical units, stellar radius in astronomical units 0.00465 × 0.85. Compute planet radius in Earth radii. Then give transit probability in the rubric explanation.",
+  "checker": {
+   "type": "numeric",
+   "expected": 2.34,
+   "tolerance": 0.08,
+   "unit": "Earth radii"
+  },
+  "rubric": [
+   "Radius ratio is square root of depth in fractional units",
+   "Planet radius multiplies ratio by stellar radius in Earth radii",
+   "Transit probability computed as stellar radius over semimajor axis, near 1.1 percent",
+   "States mass and composition do not follow from depth alone"
+  ],
+  "solution": "Depth fraction 6.40×10⁻⁴, square root 0.0253. Stellar radius 0.85×109 = 92.7 Earth radii, so planet radius = 0.0253×92.7 ≈ 2.34 Earth radii. Transit probability ≈ (0.00395 AU)/(0.35 AU) ≈ 0.011, about 1.1 percent, before eccentricity corrections. Mass requires radial velocity or timing data."
+ },
+ "cards": [
+  {
+   "id": "k1",
+   "front": "What does transit depth measure directly?",
+   "back": "Radius ratio squared: planet radius over stellar radius, squared, for a uniform star.",
+   "claimIds": [
+    "C01"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "seager-exoplanets",
+     "locator": "topic: transit depth and radius ratio"
+    }
+   ]
+  },
+  {
+   "id": "k2",
+   "front": "How deep are Earth-Sun and Jupiter-Sun transits?",
+   "back": "About 84 parts per million for Earth and about one percent for Jupiter.",
+   "claimIds": [
+    "C02"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "carroll-ostlie-2e",
+     "locator": "topic: Earth and Jupiter transit depths"
+    }
+   ]
+  },
+  {
+   "id": "k3",
+   "front": "What do duration and ingress shape constrain?",
+   "back": "Impact parameter, scaled orbital distance, and planet size relative to orbital speed.",
+   "claimIds": [
+    "C03"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "heng-exoplanet-atmospheres",
+     "locator": "topic: duration, ingress and impact parameter"
+    }
+   ]
+  },
+  {
+   "id": "k4",
+   "front": "Why is the transit bottom rounded?",
+   "back": "Limb darkening: the planet blocks brighter central surface at mid-transit than near the limb.",
+   "claimIds": [
+    "C04"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "openstax-astronomy-2e",
+     "locator": "topic: limb darkening"
+    }
+   ]
+  },
+  {
+   "id": "k5",
+   "front": "What is geometric transit probability?",
+   "back": "Approximately stellar radius over semimajor axis for randomly inclined circular orbits.",
+   "claimIds": [
+    "C05"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "seager-exoplanets",
+     "locator": "topic: geometric transit probability"
+    }
+   ]
+  },
+  {
+   "id": "k6",
+   "front": "How do transits yield stellar density?",
+   "back": "Period, duration, and impact parameter give scaled distance; Kepler's law converts it to density.",
+   "claimIds": [
+    "C06"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "carroll-ostlie-2e",
+     "locator": "topic: transit stellar density"
+    }
+   ]
+  },
+  {
+   "id": "k7",
+   "front": "Why are blended eclipsing binaries dangerous false positives?",
+   "back": "Dilution in the pixel shrinks a deep stellar eclipse into a shallow planet-like dip.",
+   "claimIds": [
+    "C07"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "heng-exoplanet-atmospheres",
+     "locator": "topic: false positives from blended binaries"
+    }
+   ]
+  },
+  {
+   "id": "k8",
+   "front": "Name three photometric vetting tests.",
+   "back": "Centroid motion, odd-even depth comparison, and secondary-eclipse or phase-curve search.",
+   "claimIds": [
+    "C08"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "openstax-astronomy-2e",
+     "locator": "topic: centroid, odd-even and secondary-eclipse vetting"
+    }
+   ]
+  },
+  {
+   "id": "k9",
+   "front": "Why are grazing transit radii uncertain?",
+   "back": "Depth and impact parameter degenerate; larger grazing planets mimic smaller central ones.",
+   "claimIds": [
+    "C09"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "seager-exoplanets",
+     "locator": "topic: grazing transits"
+    }
+   ]
+  },
+  {
+   "id": "k10",
+   "front": "What do transit timing variations reveal?",
+   "back": "Gravitational perturbations from companion planets, amplified near mean-motion resonances.",
+   "claimIds": [
+    "C11"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "carroll-ostlie-2e",
+     "locator": "topic: transit timing variations"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "q1",
+   "question": "A depth of 2500 parts per million implies radius ratio near:",
+   "options": [
+    "0.05 of the stellar radius",
+    "0.0025 of the stellar radius",
+    "0.025 of the stellar radius",
+    "0.25 of the stellar radius"
+   ],
+   "answerIndex": 0,
+   "explanation": "Square root of 0.0025 is 0.05.",
+   "claimIds": [
+    "C01"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "seager-exoplanets",
+     "locator": "topic: transit depth and radius ratio"
+    }
+   ]
+  },
+  {
+   "id": "q2",
+   "question": "Transit probability for an Earth-Sun analogue is roughly:",
+   "options": [
+    "five percent for random inclinations",
+    "half a percent for random inclinations",
+    "five hundredths of one percent of systems",
+    "fifty percent for random inclinations"
+   ],
+   "answerIndex": 1,
+   "explanation": "Stellar radius over one astronomical unit is about 0.00465, near half a percent.",
+   "claimIds": [
+    "C05"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "carroll-ostlie-2e",
+     "locator": "topic: geometric transit probability"
+    }
+   ]
+  },
+  {
+   "id": "q3",
+   "question": "Alternate transits with clearly different depths suggest:",
+   "options": [
+    "an eclipsing binary at double period",
+    "a planet on a retrograde orbit",
+    "strong limb darkening on the star",
+    "a planet with a large moon"
+   ],
+   "answerIndex": 0,
+   "explanation": "Primary and secondary eclipses alternate when the true period is twice the folded one.",
+   "claimIds": [
+    "C08"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "heng-exoplanet-atmospheres",
+     "locator": "topic: centroid, odd-even and secondary-eclipse vetting"
+    }
+   ]
+  },
+  {
+   "id": "q4",
+   "question": "A V-shaped transit most often indicates:",
+   "options": [
+    "no limb darkening on the star",
+    "a central chord across the star",
+    "a grazing chord near the limb",
+    "a planet larger than the star"
+   ],
+   "answerIndex": 2,
+   "explanation": "Grazing geometry shortens the flat bottom and produces a V shape with degenerate radius.",
+   "claimIds": [
+    "C09"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "openstax-astronomy-2e",
+     "locator": "topic: grazing transits"
+    }
+   ]
+  },
+  {
+   "id": "q5",
+   "question": "Photometric stellar density from a transit mainly tests:",
+   "options": [
+    "the planet's bulk chemical composition",
+    "consistency with the target star",
+    "the age of the planetary system",
+    "the presence of a planetary ring"
+   ],
+   "answerIndex": 1,
+   "explanation": "Mismatch with spectroscopic density flags blends or eccentric orbits.",
+   "claimIds": [
+    "C06"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "seager-exoplanets",
+     "locator": "topic: transit stellar density"
+    }
+   ]
+  },
+  {
+   "id": "q6",
+   "question": "Centroid shift during transit points toward:",
+   "options": [
+    "a planet with a thick atmosphere",
+    "rapid stellar rotation of the target",
+    "a second transiting planet nearby",
+    "a blended source offset from target"
+   ],
+   "answerIndex": 3,
+   "explanation": "If dimming comes from an offset blend, the photocentre moves during eclipse.",
+   "claimIds": [
+    "C07",
+    "C08"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "carroll-ostlie-2e",
+     "locator": "topic: false positives from blended binaries"
+    }
+   ]
+  },
+  {
+   "id": "q7",
+   "question": "Unocculted starspots bias transit radius by making depth:",
+   "options": [
+    "independent of spot coverage",
+    "shallower than the true value",
+    "deeper than the true value",
+    "exactly correct on active stars"
+   ],
+   "answerIndex": 2,
+   "explanation": "Spots dim the out-of-transit star, so the blocked fraction appears larger.",
+   "claimIds": [
+    "C10"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "heng-exoplanet-atmospheres",
+     "locator": "topic: stellar and instrumental noise in transits"
+    }
+   ]
+  },
+  {
+   "id": "q8",
+   "question": "Transit timing variations of minutes, periodic and anti-correlated in a pair, indicate:",
+   "options": [
+    "companion planets perturbing orbits",
+    "stellar pulsation of both host stars",
+    "relativistic precession of one orbit",
+    "instrument clock drift in the survey"
+   ],
+   "answerIndex": 0,
+   "explanation": "Mutual perturbations, especially near resonance, shift transit times anti-correlated.",
+   "claimIds": [
+    "C11"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "openstax-astronomy-2e",
+     "locator": "topic: transit timing variations"
+    }
+   ]
+  }
+ ],
+ "coverage": [
+  {
+   "claimId": "C01",
+   "cardIds": [
+    "k1"
+   ],
+   "quizIds": [
+    "q1"
+   ]
+  },
+  {
+   "claimId": "C02",
+   "cardIds": [
+    "k2"
+   ],
+   "quizIds": []
+  },
+  {
+   "claimId": "C03",
+   "cardIds": [
+    "k3"
+   ],
+   "quizIds": []
+  },
+  {
+   "claimId": "C04",
+   "cardIds": [
+    "k4"
+   ],
+   "quizIds": []
+  },
+  {
+   "claimId": "C05",
+   "cardIds": [
+    "k5"
+   ],
+   "quizIds": [
+    "q2"
+   ]
+  },
+  {
+   "claimId": "C06",
+   "cardIds": [
+    "k6"
+   ],
+   "quizIds": [
+    "q5"
+   ]
+  },
+  {
+   "claimId": "C07",
+   "cardIds": [
+    "k7"
+   ],
+   "quizIds": [
+    "q6"
+   ]
+  },
+  {
+   "claimId": "C08",
+   "cardIds": [
+    "k8"
+   ],
+   "quizIds": [
+    "q3",
+    "q6"
+   ]
+  },
+  {
+   "claimId": "C09",
+   "cardIds": [
+    "k9"
+   ],
+   "quizIds": [
+    "q4"
+   ]
+  },
+  {
+   "claimId": "C10",
+   "cardIds": [],
+   "quizIds": [
+    "q7"
+   ]
+  },
+  {
+   "claimId": "C11",
+   "cardIds": [
+    "k10"
+   ],
+   "quizIds": [
+    "q8"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "sourceId": "seager-exoplanets",
+   "note": "Transit photometry, surveys, vetting, timing"
+  },
+  {
+   "sourceId": "carroll-ostlie-2e",
+   "note": "Exoplanet detection and false positives"
+  },
+  {
+   "sourceId": "heng-exoplanet-atmospheres",
+   "note": "Transit geometry, limb darkening, contamination"
+  },
+  {
+   "sourceId": "ryden-peterson",
+   "note": "Occurrence, populations, solar interior and activity context"
+  },
+  {
+   "sourceId": "openstax-astronomy-2e",
+   "note": "Plain-entry transit method overview"
+  }
+ ],
+ "datedFacts": [
+  {
+   "fact": "Statistical planet validation commonly accepts false-positive probability below about one percent, a convention rather than a physical threshold",
+   "asOf": "2011",
+   "sourceId": "seager-exoplanets"
+  },
+  {
+   "fact": "Detection thresholds near signal-to-noise 7 to 10 over folded transits in transit surveys",
+   "asOf": "2017",
+   "sourceId": "carroll-ostlie-2e"
+  }
+ ]
+}

@@ -63,6 +63,8 @@ import { parentSiteForHost, surfaceForHost } from './hosts'
  *                   FAITHTECH_GOOGLE_CLIENT_SECRET (own project;
  *                   redirect URIs on both faithtech hosts under /api/auth/callback/google;
  *                   inert until console setup)
+ *     earth-astronomy EARTH_ASTRONOMY_GOOGLE_CLIENT_ID +
+ *                   EARTH_ASTRONOMY_GOOGLE_CLIENT_SECRET
  *     physics       PHYSICS_GOOGLE_CLIENT_ID +
  *                   PHYSICS_GOOGLE_CLIENT_SECRET (own project;
  *                   redirect URIs https://physics.paulpan.net/api/auth/callback/google
@@ -183,6 +185,12 @@ export function getAuthEnv(): AuthEnv {
     FAITHTECH_GOOGLE_CLIENT_SECRET: clean(
       process.env.FAITHTECH_GOOGLE_CLIENT_SECRET,
     ),
+    EARTH_ASTRONOMY_GOOGLE_CLIENT_ID: clean(
+      process.env.EARTH_ASTRONOMY_GOOGLE_CLIENT_ID,
+    ),
+    EARTH_ASTRONOMY_GOOGLE_CLIENT_SECRET: clean(
+      process.env.EARTH_ASTRONOMY_GOOGLE_CLIENT_SECRET,
+    ),
     PHYSICS_GOOGLE_CLIENT_ID: clean(process.env.PHYSICS_GOOGLE_CLIENT_ID),
     PHYSICS_GOOGLE_CLIENT_SECRET: clean(
       process.env.PHYSICS_GOOGLE_CLIENT_SECRET,
@@ -258,6 +266,12 @@ export function getAuthEnv(): AuthEnv {
       FAITHTECH_GOOGLE_CLIENT_SECRET:
         clean(cf.FAITHTECH_GOOGLE_CLIENT_SECRET) ??
         fromProcess.FAITHTECH_GOOGLE_CLIENT_SECRET,
+      EARTH_ASTRONOMY_GOOGLE_CLIENT_ID:
+        clean(cf.EARTH_ASTRONOMY_GOOGLE_CLIENT_ID) ??
+        fromProcess.EARTH_ASTRONOMY_GOOGLE_CLIENT_ID,
+      EARTH_ASTRONOMY_GOOGLE_CLIENT_SECRET:
+        clean(cf.EARTH_ASTRONOMY_GOOGLE_CLIENT_SECRET) ??
+        fromProcess.EARTH_ASTRONOMY_GOOGLE_CLIENT_SECRET,
       PHYSICS_GOOGLE_CLIENT_ID:
         clean(cf.PHYSICS_GOOGLE_CLIENT_ID) ??
         fromProcess.PHYSICS_GOOGLE_CLIENT_ID,
@@ -292,6 +306,8 @@ function appNameForHost(host: string): string {
           ? 'Art'
           : surface === 'faithtech'
             ? 'Faith Tech'
+            : surface === 'earth-astronomy'
+              ? 'Earth & Astronomy'
             : surface === 'physics'
               ? 'Physics'
               : 'Study Hub'
@@ -322,6 +338,8 @@ function originForHost(host: string): string {
     h === 'art.panpaul.com' ||
     h === 'faithtech.paulpan.net' ||
     h === 'faithtech.panpaul.com' ||
+    h === 'earth-astronomy.paulpan.net' ||
+    h === 'earth-astronomy.panpaul.com' ||
     h === 'physics.paulpan.net' ||
     h === 'physics.panpaul.com'
   ) {
@@ -433,6 +451,8 @@ export function createAuth(requestHeaders: Headers) {
       'https://art.panpaul.com',
       'https://faithtech.paulpan.net',
       'https://faithtech.panpaul.com',
+      'https://earth-astronomy.paulpan.net',
+      'https://earth-astronomy.panpaul.com',
       'https://physics.paulpan.net',
       'https://physics.panpaul.com',
       originForHost(host),

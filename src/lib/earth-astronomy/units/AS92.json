@@ -1,0 +1,765 @@
+{
+ "id": "AS92",
+ "slug": "time-domain-astronomy",
+ "title": "Time-domain astronomy: transients, surveys, alerts",
+ "half": "astronomy",
+ "sectionId": "astronomy-i",
+ "sectionTitle": "Multi-messenger & data",
+ "prereqs": [
+  "AS07",
+  "AS52",
+  "AS57"
+ ],
+ "accelerated": false,
+ "hours": 3.5,
+ "question": "How do surveys discover, classify, and follow up transients fast enough that the classification is still useful?",
+ "summary": "Modern surveys image the sky repeatedly and stream alerts within minutes. Classification from light-curve shape, colour, and host context, under severe follow-up scarcity, is the core skill of time-domain astronomy.",
+ "entry": {
+  "invitation": "The sky is not static: stars explode, asteroids streak past, black holes flare. Surveys now photograph huge areas every few nights and announce anything that changed, millions of alerts at a time.",
+  "whyItMatters": "Transients are where much of discovery happens, from supernova cosmology to kilonovae. The challenge is triage: deciding within hours which alerts deserve scarce telescope time before they fade.",
+  "shortAnswer": "Time-domain astronomy rests on difference imaging: each new exposure is subtracted from a reference template, leaving only sources that changed. Detection pipelines measure position, brightness, and shape, filter artefacts and known asteroids, and issue alerts with light-curve history attached, ideally within minutes. The alert stream mixes everything: variable stars, supernovae of many types, gamma-ray burst afterglows, tidal disruption events where a star is shredded by a black hole, kilonovae, fast blue optical transients, and moving solar-system objects. Classification uses rise and decline rates in magnitudes per day, colour and its evolution, peak luminosity given a host redshift, and host-galaxy type and offset. Machine-learning classifiers trained on labelled samples output class probabilities, but training sets are biased toward bright, well-followed events, so probabilities need calibration and human vetting for rare classes. Spectroscopy remains the gold standard and the bottleneck: a single spectrum can settle what photometry argues about, but spectrographs can follow only a tiny fraction of alerts. Survey design trades area, depth, cadence, and filter choice against the science: cadence of days catches supernovae, hours catch kilonovae and afterglows, and colour information breaks degeneracies that a single band cannot.",
+  "canSay": [
+   "Difference imaging plus rapid alerts turn surveys into transient discovery machines.",
+   "Light-curve rate, colour, luminosity, and host context classify most transients.",
+   "Spectroscopic follow-up is the bottleneck; triage quality decides science yield."
+  ],
+  "shouldNotClaim": [
+   "Do not treat classifier probabilities as calibrated truth without checking.",
+   "Do not classify from one epoch or one band when colour evolution matters.",
+   "Do not ignore selection effects in transient rate estimates."
+  ],
+  "whereThisLands": "The field's skill is decision-making under fading light: extract maximum classification information per hour, and spend spectroscopy where it changes the conclusion."
+ },
+ "claims": [
+  {
+   "id": "C01",
+   "claim": "Difference imaging against reference templates isolates variable and transient sources for alert generation."
+  },
+  {
+   "id": "C02",
+   "claim": "Alert streams mix supernovae, kilonovae, afterglows, tidal disruption events, variable stars, and asteroids."
+  },
+  {
+   "id": "C03",
+   "claim": "Rise/decline rates, colour evolution, peak luminosity, and host properties are primary classification features."
+  },
+  {
+   "id": "C04",
+   "claim": "Type Ia supernovae decline about 0.1 mag/day after peak initially; kilonovae fade and redden much faster."
+  },
+  {
+   "id": "C05",
+   "claim": "Machine-learning classifiers inherit training-set biases toward bright, well-followed events."
+  },
+  {
+   "id": "C06",
+   "claim": "Spectroscopy is the classification gold standard and the follow-up bottleneck."
+  },
+  {
+   "id": "C07",
+   "claim": "Survey cadence, depth, area, and filter choice trade against each other for a given science goal."
+  },
+  {
+   "id": "C08",
+   "claim": "Selection effects—detection efficiency versus magnitude, cadence gaps, host extinction—must be modelled for rates."
+  },
+  {
+   "id": "C09",
+   "claim": "Fast transients evolving in hours require rapid-response follow-up, ideally within a night."
+  },
+  {
+   "id": "C10",
+   "claim": "Anomaly detection on alert streams is how genuinely new transient classes are found."
+  }
+ ],
+ "sections": [
+  {
+   "id": "mechanism",
+   "title": "From pixels to alerts",
+   "bullets": [
+    {
+     "text": "Difference imaging aligns and matches the point-spread function of a new exposure to a deep reference template, then subtracts, cancelling static stars and galaxies. Residual point sources are candidate transients or variables; their flux, position, and shape statistics, plus cross-matches to catalogues of known stars and asteroids, populate an alert packet within minutes.",
+     "claimIds": [
+      "C01"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "carroll-ostlie-2e",
+       "locator": "ch. on transient surveys"
+      }
+     ]
+    },
+    {
+     "text": "The transient zoo spans timescales: gamma-ray burst afterglows fade as power laws over hours to days, kilonovae peak in a day and redden within a week, supernovae evolve over weeks to months, and tidal disruption events glow for months near galaxy nuclei. Timescale alone separates many classes before any spectrum exists.",
+     "claimIds": [
+      "C02"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "longair-high-energy-3e",
+       "locator": "ch. on explosive transients"
+      }
+     ]
+    },
+    {
+     "text": "Colour is temperature and composition in disguise: a hot, blue, fast transient suggests shock cooling or a kilonova's early phase, while rapid reddening flags lanthanide-rich ejecta or dust. Two filters observed near-simultaneously are worth far more than one filter twice, because colour evolution breaks degeneracies single-band light curves cannot.",
+     "claimIds": [
+      "C03"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "ryden-peterson",
+       "locator": "ch. on supernovae and transients"
+      }
+     ]
+    },
+    {
+     "text": "Host context is a prior: a transient in a star-forming galaxy's disk is likely a core-collapse supernova, one offset in an elliptical's halo favours Type Ia or a kilonova, and a nuclear flare suggests tidal disruption or active-galaxy variability. Offsets and host type enter classifiers as features with real discriminating power.",
+     "claimIds": [
+      "C03"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "sparke-gallagher-2e",
+       "locator": "ch. on supernova hosts"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "evidence",
+   "title": "Classification in practice",
+   "bullets": [
+    {
+     "text": "Type Ia supernovae rise in about eighteen days and decline roughly a tenth of a magnitude per day after peak, with colour evolution standardised for cosmology. Core-collapse events show plateaus or slower declines and prefer star-forming hosts, while superluminous supernovae reach ten times typical peak luminosity with slow evolution.",
+     "claimIds": [
+      "C04"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "carroll-ostlie-2e",
+       "locator": "ch. on supernova classification"
+      }
+     ]
+    },
+    {
+     "text": "Kilonovae are the speed extreme among optical transients: peak within a day, fading near a magnitude per day and reddening from blue to infrared within a week. That signature, from AS91, is how gravitational-wave follow-up distinguishes a counterpart from the dozens of unrelated supernovae in the same localisation volume.",
+     "claimIds": [
+      "C04"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "dodelson-schmidt-3e",
+       "locator": "ch. on transients and classification"
+      }
+     ]
+    },
+    {
+     "text": "Machine-learning classifiers ingest light-curve features, colours, host properties, and sometimes image cutouts, returning class probabilities in seconds for millions of alerts. Their training sets over-represent bright nearby events with spectra, so performance degrades for faint, high-redshift, or rare classes exactly where discovery value is highest.",
+     "claimIds": [
+      "C05"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "dodelson-schmidt-3e",
+       "locator": "ch. on astrostatistics and classification"
+      }
+     ]
+    },
+    {
+     "text": "A single low-resolution spectrum identifies broad features, expansion velocities from line widths, and redshift, settling classes photometry leaves ambiguous. Because spectrograph time follows only a small fraction of alerts, target selection, often classifier probability plus brightness plus rarity, is itself a scientific decision with selection consequences.",
+     "claimIds": [
+      "C06"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "ryden-peterson",
+       "locator": "ch. on spectroscopy"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "quantitative",
+   "title": "Rates, cadence, completeness",
+   "bullets": [
+    {
+     "text": "Survey grasp, area times depth, sets discovery volume, while cadence sets which timescales are sampled: three-day cadence characterises supernovae but can miss a kilonova entirely. Filter allocation trades colour information against revisit rate, so survey strategy is an optimisation over competing science cases with quantified metrics, not a single best design.",
+     "claimIds": [
+      "C07"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "carroll-ostlie-2e",
+       "locator": "ch. on survey design"
+      }
+     ]
+    },
+    {
+     "text": "Volumetric rates require completeness corrections: detection efficiency falls near the limiting magnitude, cadence gaps lose fast events, and host-galaxy dust hides a fraction entirely. Injection of fake transients into real images measures recovery fraction as a function of magnitude and timescale, the same selection modelling as gravitational-wave populations in AS90.",
+     "claimIds": [
+      "C08"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "dodelson-schmidt-3e",
+       "locator": "ch. on selection effects"
+      }
+     ]
+    },
+    {
+     "text": "Decline rate arithmetic is the first classifier: fading from magnitude eighteen to twenty in two days is 1.0 magnitudes per day, far too fast for a normal Type Ia after peak and, with rapid reddening, kilonova-like. Rates must be computed in flux-aware ways when errors grow as sources fade toward detection limits.",
+     "claimIds": [
+      "C04"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "ryden-peterson",
+       "locator": "ch. on light curves"
+      }
+     ]
+    },
+    {
+     "text": "Alert latency matters quantitatively for fast transients: an afterglow fading as time to the minus one loses half its flux when response time doubles. Pipelines therefore budget minutes from shutter close to alert, and robotic telescopes slew on classifier triggers without waiting for human approval during the night.",
+     "claimIds": [
+      "C09"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "longair-high-energy-3e",
+       "locator": "ch. on gamma-ray burst afterglows"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "limits",
+   "title": "Bias, rarity, and the unknown",
+   "bullets": [
+    {
+     "text": "Classifier probabilities are only as calibrated as their validation on representative data; a quoted ninety percent Type Ia probability trained on bright events may be far lower at the survey limit. Reporting calibration curves by magnitude and class, and vetting high-value candidates with spectra, keeps triage honest under distribution shift.",
+     "claimIds": [
+      "C05"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "dodelson-schmidt-3e",
+       "locator": "ch. on classification calibration"
+      }
+     ]
+    },
+    {
+     "text": "Rare and new classes hide where classifiers are confident they are something else, so anomaly detection flags alerts poorly fit by every known class or lying in sparse feature space. Fast blue optical transients and other recent classes emerged this way; a pipeline that only ever confirms known classes cannot discover new ones.",
+     "claimIds": [
+      "C10"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "dodelson-schmidt-3e",
+       "locator": "ch. on transients and classification"
+      }
+     ]
+    },
+    {
+     "text": "Photometric classification without redshift confuses luminosity with distance: a faint nearby kilonova and a luminous distant supernova can share apparent magnitudes and timescales. Host-galaxy photometric redshifts, with stated uncertainties, are therefore part of the classification evidence, not an optional extra added afterward.",
+     "claimIds": [
+      "C03"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "sparke-gallagher-2e",
+       "locator": "ch. on galaxy distances"
+      }
+     ]
+    },
+    {
+     "text": "As survey alert rates grow toward millions per night, human inspection covers a vanishing fraction, shifting quality control to automated artefact rejection and statistical monitoring. The failure mode to guard is silent: a pipeline change that stops alerting on a real class looks, from inside, exactly like a quiet sky.",
+     "claimIds": [
+      "C01"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "dodelson-schmidt-3e",
+       "locator": "ch. on survey pipelines"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "diagrams": [
+  {
+   "id": "d1",
+   "title": "Transient light-curve zoo",
+   "kind": "plot",
+   "spec": "x: days since peak -20 to 100, symlog or broken axis declared; y: magnitude offset from peak 0 to 6 (fainter downward, labelled); curves: Type Ia (rise 18 d, decline 0.1 mag/d), core-collapse plateau, kilonova (peak 1 d, fade ~1 mag/d), GRB afterglow power-law, tidal disruption (slow, months); schematic templates labelled.",
+   "alt": "Timescale and decline rate separate transient classes before spectra exist."
+  },
+  {
+   "id": "d2",
+   "title": "Colour-magnitude evolution",
+   "kind": "plot",
+   "spec": "x: g-r colour -0.5 to 2.0 mag; y: absolute magnitude -22 to -12 (brighter up, labelled); tracks: Type Ia loop, kilonova fast redward dive, superluminous supernova bright blue, tidal disruption blue nuclear; arrows show time direction; schematic tracks labelled.",
+   "alt": "Colour evolution plus peak luminosity classify transients that single-band light curves confuse."
+  }
+ ],
+ "code": {
+  "language": "python",
+  "title": "Rule-based transient triage",
+  "code": "def classify(decline_mag_per_day, colour_change, host_offset_kpc, nuclear):\n    \"\"\"Toy triage from light-curve features; returns ranked guesses.\"\"\"\n    scores = {\"kilonova\": 0, \"type Ia\": 0, \"core-collapse\": 0, \"TDE\": 0}\n    if decline_mag_per_day > 0.5: scores[\"kilonova\"] += 2\n    if colour_change > 1.0: scores[\"kilonova\"] += 2      # rapid reddening\n    if 0.05 < decline_mag_per_day < 0.2: scores[\"type Ia\"] += 2\n    if decline_mag_per_day < 0.05 and not nuclear: scores[\"core-collapse\"] += 1\n    if nuclear and decline_mag_per_day < 0.05: scores[\"TDE\"] += 2\n    if host_offset_kpc > 10: scores[\"kilonova\"] += 1; scores[\"type Ia\"] += 1\n    return sorted(scores.items(), key=lambda kv: -kv[1])\n\nprint(classify(0.9, 1.5, 15, False))   # fast, reddening, offset\nprint(classify(0.1, 0.2, 5, False))    # classic Type Ia decline\nprint(classify(0.02, 0.0, 0, True))    # slow nuclear flare",
+  "explanation": "A transparent rule-based triage shows which features drive classification; production systems replace rules with trained classifiers but must audit the same features for bias."
+ },
+ "practice": {
+  "title": "Decline rate and classification",
+  "prompt": "A transient fades from magnitude 18.0 to 20.0 in 2 days after peak while reddening rapidly, offset from an elliptical host. Compute its decline rate in mag/day and give the most likely class with reasoning.",
+  "checker": {
+   "type": "numeric",
+   "expected": 1.0,
+   "tolerance": 0.1,
+   "unit": "mag/day"
+  },
+  "rubric": [
+   "Decline rate 2.0 mag / 2 d = 1.0 mag/day",
+   "Notes this is far faster than a normal Type Ia post-peak decline near 0.1 mag/day",
+   "Uses rapid reddening and elliptical offset as evidence",
+   "Favours kilonova-like fast transient, requests spectrum/colour follow-up"
+  ],
+  "solution": "Rate = (20.0-18.0)/2 = 1.0 mag/day, ten times a typical Type Ia post-peak decline and matching kilonova fading. With rapid reddening and an offset elliptical host, a kilonova-like fast transient is favoured over a normal supernova; urgent colour photometry and spectroscopy should confirm before it fades."
+ },
+ "cards": [
+  {
+   "id": "k1",
+   "front": "What is difference imaging?",
+   "back": "Subtracting a reference template from a new exposure to isolate changed sources.",
+   "claimIds": [
+    "C01"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "carroll-ostlie-2e",
+     "locator": "ch. on transient surveys"
+    }
+   ]
+  },
+  {
+   "id": "k2",
+   "front": "Name five alert-stream classes.",
+   "back": "Supernovae, kilonovae, GRB afterglows, TDEs, variable stars, asteroids.",
+   "claimIds": [
+    "C02"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "dodelson-schmidt-3e",
+     "locator": "ch. on transients and classification"
+    }
+   ]
+  },
+  {
+   "id": "k3",
+   "front": "Primary classification features?",
+   "back": "Decline rate, colour evolution, peak luminosity, host type and offset.",
+   "claimIds": [
+    "C03"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "ryden-peterson",
+     "locator": "ch. on supernovae and transients"
+    }
+   ]
+  },
+  {
+   "id": "k4",
+   "front": "Kilonova vs Type Ia decline?",
+   "back": "Kilonova ~1 mag/day with rapid reddening; Ia ~0.1 mag/day after peak.",
+   "claimIds": [
+    "C04"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "dodelson-schmidt-3e",
+     "locator": "ch. on transients and classification"
+    }
+   ]
+  },
+  {
+   "id": "k5",
+   "front": "Classifier training bias?",
+   "back": "Bright, well-followed events over-represented; faint/rare classes degrade.",
+   "claimIds": [
+    "C05"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "dodelson-schmidt-3e",
+     "locator": "ch. on astrostatistics and classification"
+    }
+   ]
+  },
+  {
+   "id": "k6",
+   "front": "Why is spectroscopy the bottleneck?",
+   "back": "It settles classification but can follow only a tiny alert fraction.",
+   "claimIds": [
+    "C06"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "ryden-peterson",
+     "locator": "ch. on spectroscopy"
+    }
+   ]
+  },
+  {
+   "id": "k7",
+   "front": "Survey design trade-offs?",
+   "back": "Area, depth, cadence, and filters compete for a given science goal.",
+   "claimIds": [
+    "C07"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "carroll-ostlie-2e",
+     "locator": "ch. on survey design"
+    }
+   ]
+  },
+  {
+   "id": "k8",
+   "front": "How are rates corrected?",
+   "back": "Inject fake transients to measure recovery versus magnitude/timescale.",
+   "claimIds": [
+    "C08"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "dodelson-schmidt-3e",
+     "locator": "ch. on selection effects"
+    }
+   ]
+  },
+  {
+   "id": "k9",
+   "front": "Why does alert latency matter?",
+   "back": "Fast afterglows fade as power laws; doubling delay halves flux.",
+   "claimIds": [
+    "C09"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "longair-high-energy-3e",
+     "locator": "ch. on gamma-ray burst afterglows"
+    }
+   ]
+  },
+  {
+   "id": "k10",
+   "front": "How are new classes found?",
+   "back": "Anomaly detection flagging alerts no known class fits.",
+   "claimIds": [
+    "C10"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "dodelson-schmidt-3e",
+     "locator": "ch. on classification calibration"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "q1",
+   "question": "Difference imaging isolates transients by:",
+   "options": [
+    "subtracting a reference template image",
+    "averaging all exposures into one deep image",
+    "removing every source with a catalogue match",
+    "filtering alerts by host-galaxy type alone"
+   ],
+   "answerIndex": 0,
+   "explanation": "Static sky cancels; changed sources remain.",
+   "claimIds": [
+    "C01"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "carroll-ostlie-2e",
+     "locator": "ch. on transient surveys"
+    }
+   ]
+  },
+  {
+   "id": "q2",
+   "question": "Rapid fading plus rapid reddening most suggests:",
+   "options": [
+    "a tidal disruption event flare",
+    "a kilonova-like fast transient",
+    "a variable star in the Milky Way",
+    "a normal Type Ia supernova"
+   ],
+   "answerIndex": 1,
+   "explanation": "Kilonovae fade ~1 mag/day and redden within a week.",
+   "claimIds": [
+    "C04"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "dodelson-schmidt-3e",
+     "locator": "ch. on transients and classification"
+    }
+   ]
+  },
+  {
+   "id": "q3",
+   "question": "Classifier probabilities need calibration because training sets are:",
+   "options": [
+    "identical to the live alert stream",
+    "drawn uniformly from all transients",
+    "labelled without any spectroscopy",
+    "biased to bright, followed events"
+   ],
+   "answerIndex": 3,
+   "explanation": "Distribution shift degrades faint/rare-class performance.",
+   "claimIds": [
+    "C05"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "dodelson-schmidt-3e",
+     "locator": "ch. on classification calibration"
+    }
+   ]
+  },
+  {
+   "id": "q4",
+   "question": "A nuclear, slow, blue flare most suggests:",
+   "options": [
+    "an offset kilonova counterpart",
+    "a core-collapse supernova plateau",
+    "a tidal disruption event",
+    "a moving solar-system asteroid"
+   ],
+   "answerIndex": 2,
+   "explanation": "Nuclear location plus slow evolution fits TDEs.",
+   "claimIds": [
+    "C03"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "ryden-peterson",
+     "locator": "ch. on supernovae and transients"
+    }
+   ]
+  },
+  {
+   "id": "q5",
+   "question": "Three-day cadence risks missing kilonovae because they:",
+   "options": [
+    "emit only in radio wavelengths",
+    "appear only inside galaxy nuclei",
+    "peak and fade within a week",
+    "evolve over several years slowly"
+   ],
+   "answerIndex": 2,
+   "explanation": "Fast evolution needs hour-to-day sampling.",
+   "claimIds": [
+    "C07"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "dodelson-schmidt-3e",
+     "locator": "ch. on transients and classification"
+    }
+   ]
+  },
+  {
+   "id": "q6",
+   "question": "Volumetric rates require completeness corrections measured by:",
+   "options": [
+    "using only spectroscopically confirmed events",
+    "counting alerts above a magnitude cut",
+    "assuming detection efficiency is unity",
+    "injecting fake transients into real images"
+   ],
+   "answerIndex": 3,
+   "explanation": "Recovery fraction versus magnitude/timescale is measured.",
+   "claimIds": [
+    "C08"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "dodelson-schmidt-3e",
+     "locator": "ch. on selection effects"
+    }
+   ]
+  },
+  {
+   "id": "q7",
+   "question": "Anomaly detection matters because new classes appear as:",
+   "options": [
+    "the brightest alerts in the stream",
+    "alerts poorly fit by every known class",
+    "events with perfect classifier scores",
+    "transients in elliptical host galaxies"
+   ],
+   "answerIndex": 1,
+   "explanation": "Known-class classifiers cannot discover new classes.",
+   "claimIds": [
+    "C10"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "dodelson-schmidt-3e",
+     "locator": "ch. on astrostatistics and classification"
+    }
+   ]
+  },
+  {
+   "id": "q8",
+   "question": "Without a redshift, classification confuses:",
+   "options": [
+    "luminosity confused with distance",
+    "host offset with nuclear position",
+    "alert latency with cadence",
+    "colour with decline rate"
+   ],
+   "answerIndex": 0,
+   "explanation": "Apparent magnitude mixes intrinsic power and distance.",
+   "claimIds": [
+    "C03"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "sparke-gallagher-2e",
+     "locator": "ch. on galaxy distances"
+    }
+   ]
+  }
+ ],
+ "coverage": [
+  {
+   "claimId": "C01",
+   "cardIds": [
+    "k1"
+   ],
+   "quizIds": [
+    "q1"
+   ]
+  },
+  {
+   "claimId": "C02",
+   "cardIds": [
+    "k2"
+   ],
+   "quizIds": []
+  },
+  {
+   "claimId": "C03",
+   "cardIds": [
+    "k3"
+   ],
+   "quizIds": [
+    "q4",
+    "q8"
+   ]
+  },
+  {
+   "claimId": "C04",
+   "cardIds": [
+    "k4"
+   ],
+   "quizIds": [
+    "q2"
+   ]
+  },
+  {
+   "claimId": "C05",
+   "cardIds": [
+    "k5"
+   ],
+   "quizIds": [
+    "q3"
+   ]
+  },
+  {
+   "claimId": "C06",
+   "cardIds": [
+    "k6"
+   ],
+   "quizIds": []
+  },
+  {
+   "claimId": "C07",
+   "cardIds": [
+    "k7"
+   ],
+   "quizIds": [
+    "q5"
+   ]
+  },
+  {
+   "claimId": "C08",
+   "cardIds": [
+    "k8"
+   ],
+   "quizIds": [
+    "q6"
+   ]
+  },
+  {
+   "claimId": "C09",
+   "cardIds": [
+    "k9"
+   ],
+   "quizIds": []
+  },
+  {
+   "claimId": "C10",
+   "cardIds": [
+    "k10"
+   ],
+   "quizIds": [
+    "q7"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "sourceId": "carroll-ostlie-2e",
+   "note": "Difference imaging and survey design."
+  },
+  {
+   "sourceId": "longair-high-energy-3e",
+   "note": "Gamma-ray burst afterglow fading."
+  },
+  {
+   "sourceId": "ryden-peterson",
+   "note": "Light curves, colour, and spectroscopy."
+  },
+  {
+   "sourceId": "sparke-gallagher-2e",
+   "note": "Host-galaxy context and distances."
+  },
+  {
+   "sourceId": "dodelson-schmidt-3e",
+   "note": "Classification, selection effects, and modern alert streams."
+  }
+ ],
+ "datedFacts": [
+  {
+   "fact": "Kilonova decline benchmark near 1 mag/day with rapid reddening from AT 2017gfo",
+   "asOf": "2017 event",
+   "sourceId": "dodelson-schmidt-3e"
+  },
+  {
+   "fact": "Survey alert rates growing toward millions per night in the Rubin era, with spectroscopy following only a small fraction",
+   "asOf": "mid-2020s",
+   "sourceId": "dodelson-schmidt-3e"
+  }
+ ]
+}

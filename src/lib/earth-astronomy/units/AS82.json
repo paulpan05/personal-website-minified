@@ -1,0 +1,781 @@
+{
+ "id": "AS82",
+ "slug": "cmb-polarisation-lensing-secondaries",
+ "title": "CMB II: polarisation, lensing, secondaries, foregrounds",
+ "half": "astronomy",
+ "sectionId": "astronomy-h",
+ "sectionTitle": "H Cosmology",
+ "prereqs": [
+  "AS81"
+ ],
+ "accelerated": false,
+ "hours": 3.5,
+ "question": "Beyond temperature, what do CMB polarisation, gravitational lensing of the CMB, and secondary effects measure, and what foregrounds stand in the way?",
+ "summary": "Polarisation splits into E and B modes with distinct origins: E from density perturbations and reionisation, B from gravitational waves or lensing. Lensing of the CMB maps intervening mass, while Sunyaev-Zel'dovich and integrated Sachs-Wolfe effects probe late-time structure, all extracted against galactic foregrounds.",
+ "entry": {
+  "invitation": "Microwave background light is slightly polarised, its electric fields preferentially aligned in patterns across the sky. Those patterns carry information temperature alone cannot: when the universe reionised, and whether primordial gravitational waves exist.",
+  "whyItMatters": "Polarisation and lensing are where CMB science is heading: the reionisation optical depth, neutrino mass through lensing smoothing, and the search for inflationary B modes all live here, each limited by foreground separation.",
+  "shortAnswer": "Thomson scattering polarises light when the incoming radiation has a quadrupole pattern, which acoustic oscillations provided at last scattering. The resulting polarisation field decomposes into E modes, curl-free patterns sourced by density perturbations, and B modes, swirly patterns that density perturbations cannot produce at first order. E modes are measured precisely and confirm acoustic physics through their correlation with temperature. B modes arise from two sources: gravitational lensing converts E into B on small scales, now measured and used to map mass, and primordial gravitational waves would imprint B modes on degree scales, not yet detected, with limits constraining inflation energy. Reionisation rescattered a few percent of CMB photons, generating large-angle E-mode polarisation whose amplitude measures optical depth tau near 0.054. Secondary effects add signals: hot cluster gas shifts CMB photons in energy, the Sunyaev-Zel'dovich effect, and evolving potentials imprint integrated Sachs-Wolfe temperature shifts. Galactic dust and synchrotron foregrounds, brighter than these signals in places, must be separated by their different frequency spectra.",
+  "canSay": [
+   "E modes come from density perturbations; primordial B modes would signal gravitational waves.",
+   "Lensing converts E to B and smooths acoustic peaks, mapping intervening mass.",
+   "Reionisation E modes measure optical depth tau near 0.054.",
+   "Foregrounds are separated by frequency spectrum, not by masking alone."
+  ],
+  "shouldNotClaim": [
+   "That a B-mode detection claim survives without dust foreground accounting.",
+   "That lensing B modes are primordial gravitational waves.",
+   "That tau alone gives reionisation history without a model for its duration."
+  ],
+  "whereThisLands": "Polarisation and lensing turn the CMB into a probe of reionisation, mass distribution, and possibly inflation, with foreground control the decisive skill."
+ },
+ "claims": [
+  {
+   "id": "C01",
+   "claim": "Thomson scattering of quadrupole anisotropy generates linear CMB polarisation."
+  },
+  {
+   "id": "C02",
+   "claim": "E modes are curl-free, sourced by scalar density perturbations at first order."
+  },
+  {
+   "id": "C03",
+   "claim": "Primordial B modes require tensor perturbations, i.e. gravitational waves, or lensing conversion."
+  },
+  {
+   "id": "C04",
+   "claim": "Tensor-to-scalar ratio r is bounded below about 0.04 as of mid-2020s analyses."
+  },
+  {
+   "id": "C05",
+   "claim": "Reionisation rescattering generates large-angle E modes measuring optical depth tau ≈ 0.054."
+  },
+  {
+   "id": "C06",
+   "claim": "CMB lensing remaps temperature and polarisation, smoothing peaks and creating B modes."
+  },
+  {
+   "id": "C07",
+   "claim": "Lensing reconstruction maps projected mass to z≈2, constraining matter and neutrino mass."
+  },
+  {
+   "id": "C08",
+   "claim": "Thermal Sunyaev-Zel'dovich effect distorts CMB spectrum toward clusters, measuring gas pressure."
+  },
+  {
+   "id": "C09",
+   "claim": "Integrated Sachs-Wolfe effect imprints temperature shifts from evolving potentials."
+  },
+  {
+   "id": "C10",
+   "claim": "Galactic dust (rising spectrum) and synchrotron (falling) are leading polarised foregrounds."
+  },
+  {
+   "id": "C11",
+   "claim": "Component separation exploits distinct frequency spectra across many bands."
+  },
+  {
+   "id": "C12",
+   "claim": "Delensing subtracts lensing B modes to sharpen primordial B-mode searches."
+  }
+ ],
+ "sections": [
+  {
+   "id": "mechanism",
+   "title": "Polarisation generation and E/B decomposition",
+   "bullets": [
+    {
+     "text": "Thomson scattering polarises light perpendicular to the scattering plane, with net polarisation only if incoming intensity has a quadrupole pattern. Acoustic velocity gradients at last scattering supplied that quadrupole, so polarisation peaks are offset in phase from temperature peaks, a distinctive prediction that observations confirm.",
+     "claimIds": [
+      "C01"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "dodelson-schmidt-3e",
+       "locator": "chapters on CMB polarisation and lensing"
+      }
+     ]
+    },
+    {
+     "text": "Any polarisation field on the sphere decomposes into E modes, gradient-like patterns with parity even, and B modes, curl-like with parity odd. Scalar density perturbations produce only E at first order because they have no handedness, so primordial B modes require tensor perturbations, gravitational waves; the only other source is later gravitational lensing converting E modes into B modes.",
+     "claimIds": [
+      "C02",
+      "C03"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "baumann-cosmology",
+       "locator": "chapters on CMB polarisation and inflation"
+      }
+     ]
+    },
+    {
+     "text": "After reionisation, free electrons rescattered about 5 percent of CMB photons, generating new polarisation on the large angular scales of the horizon at that epoch. The resulting low-multipole E-mode bump amplitude scales as tau squared, measuring optical depth independent of small-scale physics.",
+     "claimIds": [
+      "C05"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "ryden-cosmology-2e",
+       "locator": "chapters on CMB and reionisation"
+      }
+     ]
+    },
+    {
+     "text": "Gravitational lensing by structure between us and last scattering deflects CMB photons by arcminute-scale angles, remapping the primary patterns. Remapping smooths acoustic peaks, transfers power to small scales, and converts E modes into B modes peaking near multipole 1000.",
+     "claimIds": [
+      "C06"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "planck-2018-vi",
+       "locator": "polarisation and lensing results"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "evidence",
+   "title": "Measured E, lensing, and B-mode limits",
+   "bullets": [
+    {
+     "text": "E-mode power spectra and temperature-E correlation are measured with high signal-to-noise and match acoustic predictions, including the phase offset. This agreement independently confirms the plasma oscillation picture and constrains parameters complementary to temperature alone.",
+     "claimIds": [
+      "C02"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "baumann-cosmology",
+       "locator": "chapters on CMB polarisation and inflation"
+      }
+     ]
+    },
+    {
+     "text": "Lensing reconstruction, using statistical correlations lensing induces between otherwise independent modes, yields maps of projected mass weighted toward redshift 2. Cross-correlation with galaxy surveys confirms the signal, and lensing amplitude constrains the matter density-fluctuation combination and total neutrino mass.",
+     "claimIds": [
+      "C07"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "ryden-cosmology-2e",
+       "locator": "chapters on CMB and reionisation"
+      }
+     ]
+    },
+    {
+     "text": "Primordial B modes on degree scales remain undetected. A widely discussed 2014 claim was later attributed largely to galactic dust after higher-frequency data showed the signal's spectrum matched dust, the defining lesson in foreground control for this search.",
+     "claimIds": [
+      "C10"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "planck-2018-vi",
+       "locator": "polarisation and lensing results"
+      }
+     ]
+    },
+    {
+     "text": "The thermal Sunyaev-Zel'dovich effect, inverse Compton scattering off hot cluster electrons, decrements CMB intensity below 217 gigahertz and increments above, a spectral signature distinct from primary anisotropy. Surveys use it to find clusters independent of redshift and measure gas pressure.",
+     "claimIds": [
+      "C08"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "dodelson-schmidt-3e",
+       "locator": "chapters on CMB polarisation and lensing"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "quantitative",
+   "title": "Tau, r, and lensing amplitude",
+   "bullets": [
+    {
+     "text": "Optical depth tau near 0.054 plus or minus 0.007 implies, for instantaneous reionisation, midpoint redshift near 7 to 8. Extended histories shift that mapping, so tau constrains integral of ionisation, while other probes, quasar absorption and galaxy counts, resolve its timing.",
+     "claimIds": [
+      "C05"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "planck-2018-vi",
+       "locator": "polarisation and lensing results"
+      }
+     ]
+    },
+    {
+     "text": "Tensor-to-scalar ratio r, primordial gravitational wave power relative to density perturbations, is bounded below about 0.04 as of mid-2020s combined analyses. That limits the inflationary energy scale to below roughly 1.5 times 10¹⁶ gigaelectronvolts and excludes large-field models predicting larger r.",
+     "claimIds": [
+      "C04"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "dodelson-schmidt-3e",
+       "locator": "chapters on CMB polarisation and inflation"
+      }
+     ]
+    },
+    {
+     "text": "Lensing smoothing of peaks measures structure amplitude along the line of sight: more massive neutrinos free-stream and suppress small-scale structure, reducing lensing power. CMB lensing plus galaxy clustering and BAO bound summed neutrino mass below roughly 0.1 electronvolts in combined mid-2020s analyses, model-dependently.",
+     "claimIds": [
+      "C07"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "dodelson-schmidt-3e",
+       "locator": "chapters on CMB polarisation and lensing"
+      }
+     ]
+    },
+    {
+     "text": "Integrated Sachs-Wolfe signal, photons gaining net energy falling into decaying potential wells as Lambda dominates, adds large-angle temperature power correlated with galaxy density. Cross-correlation detections support accelerating expansion, though cosmic variance caps temperature-only significance.",
+     "claimIds": [
+      "C09"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "baumann-cosmology",
+       "locator": "chapters on CMB polarisation and inflation"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "limits",
+   "title": "Foregrounds and systematics",
+   "bullets": [
+    {
+     "text": "Galactic dust emission rises steeply with frequency and is polarised by aligned grains; synchrotron falls with frequency and is polarised by magnetic fields. At 150 gigahertz in clean sky regions both rival a primordial B-mode signal with r of 0.01, so multi-frequency data are mandatory.",
+     "claimIds": [
+      "C10"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "planck-2018-vi",
+       "locator": "polarisation and lensing results"
+      }
+     ]
+    },
+    {
+     "text": "Component separation fits each sky pixel or mode as sum of CMB, a blackbody in thermodynamic units at all frequencies, plus foreground templates with distinct spectra. Errors in assumed foreground spectral indices, which vary across sky, leak into CMB estimates and must be marginalised.",
+     "claimIds": [
+      "C11"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "dodelson-schmidt-3e",
+       "locator": "chapters on CMB polarisation and lensing"
+      }
+     ]
+    },
+    {
+     "text": "Delensing uses reconstructed lensing maps and measured E modes to predict and subtract lensing B modes, reducing their variance for primordial searches. Achievable delensing efficiency, limited by map noise, sets how far r sensitivity can push from the ground and space.",
+     "claimIds": [
+      "C12"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "baumann-cosmology",
+       "locator": "chapters on CMB polarisation and inflation"
+      }
+     ]
+    },
+    {
+     "text": "Instrumental systematics, polarisation angle calibration, beam mismatch, and gain drifts, can leak temperature into polarisation at levels above B-mode signals. Null tests splitting data by time, detector, and scan direction are the credibility backbone of every polarisation result.",
+     "claimIds": [
+      "C10"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "ryden-cosmology-2e",
+       "locator": "chapters on CMB and reionisation"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "diagrams": [
+  {
+   "id": "d1",
+   "title": "E and B mode power spectra",
+   "kind": "spectrum",
+   "spec": "Plot polarisation power l(l+1)C_l/2pi (microkelvin^2, log) versus l 2 to 2000: EE spectrum with reionisation bump at l<10, acoustic peaks offset from TT peaking at tens of microkelvin^2, roughly a hundred times below the TT peak; BB lensing curve peaking near l=1000 at 0.01; BB primordial curves for r=0.1, 0.01 with degree-scale bump near l=80.",
+   "alt": "E modes confirm acoustics; B modes split into lensing and possible primordial components."
+  },
+  {
+   "id": "d2",
+   "title": "Foreground versus CMB spectra",
+   "kind": "spectrum",
+   "spec": "Plot brightness temperature versus frequency 20 to 400 GHz (log-log): CMB constant in thermodynamic units, synchrotron falling roughly nu^-3, thermal dust rising roughly nu^1.5 above 100 GHz, minimum total foreground near 70-100 GHz marked as observing window.",
+   "alt": "Foreground spectra bracket the CMB, defining a cleanest frequency window."
+  }
+ ],
+ "code": null,
+ "practice": {
+  "title": "Foreground component separation (toy)",
+  "prompt": "At 100 GHz a pixel measures total polarised signal 10.0 microkelvin; at 353 GHz it measures 46.0 microkelvin. Model: signal = CMB (same at both frequencies) + dust, where dust at 353 GHz is 12 times dust at 100 GHz. Solve for CMB and dust at 100 GHz. State why a single-frequency B-mode claim would be unsafe and what a third frequency adds.",
+  "checker": {
+   "type": "numeric",
+   "expected": 6.7,
+   "tolerance": 0.5,
+   "unit": "microkelvin (CMB component)"
+  },
+  "rubric": [
+   "Sets up two equations: C + D = 10, C + 12D = 46",
+   "Solves D about 3.3 microkelvin, CMB about 6.7 microkelvin",
+   "Explains single frequency cannot separate CMB from dust with unknown amplitude",
+   "Third frequency tests spectral model and synchrotron contribution"
+  ],
+  "solution": "Subtract: 11D = 36, so dust at 100 GHz D = 3.27 microkelvin and CMB C = 10 - 3.27 = 6.73 microkelvin. A single frequency measures only the sum, so dust could masquerade as primordial B modes, as happened in the 2014 claim. A third frequency over-constrains the model, testing whether dust spectral index is as assumed and whether synchrotron, falling with frequency, also contributes."
+ },
+ "cards": [
+  {
+   "id": "k1",
+   "front": "What generates CMB polarisation?",
+   "back": "Thomson scattering of quadrupole anisotropy at last scattering and reionisation.",
+   "claimIds": [
+    "C01"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "dodelson-schmidt-3e",
+     "locator": "chapters on CMB polarisation and lensing"
+    }
+   ]
+  },
+  {
+   "id": "k2",
+   "front": "E versus B modes in one line?",
+   "back": "E is curl-free from scalars; B is curl-like, needing tensors or lensing.",
+   "claimIds": [
+    "C02"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "baumann-cosmology",
+     "locator": "chapters on CMB polarisation and inflation"
+    }
+   ]
+  },
+  {
+   "id": "k3",
+   "front": "Primordial B modes would prove what?",
+   "back": "A background of primordial gravitational waves from inflation-era tensors.",
+   "claimIds": [
+    "C03"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "ryden-cosmology-2e",
+     "locator": "chapters on CMB and reionisation"
+    }
+   ]
+  },
+  {
+   "id": "k4",
+   "front": "Current r bound scale?",
+   "back": "r below about 0.04 as of mid-2020s analyses.",
+   "claimIds": [
+    "C04"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "dodelson-schmidt-3e",
+     "locator": "chapters on CMB polarisation and inflation"
+    }
+   ]
+  },
+  {
+   "id": "k5",
+   "front": "Reionisation bump measures what?",
+   "back": "Optical depth tau near 0.054 via large-angle E modes.",
+   "claimIds": [
+    "C05"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "dodelson-schmidt-3e",
+     "locator": "chapters on CMB polarisation and lensing"
+    }
+   ]
+  },
+  {
+   "id": "k6",
+   "front": "CMB lensing effects on spectra?",
+   "back": "Peak smoothing, small-scale power transfer, E-to-B conversion.",
+   "claimIds": [
+    "C06"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "baumann-cosmology",
+     "locator": "chapters on CMB polarisation and inflation"
+    }
+   ]
+  },
+  {
+   "id": "k7",
+   "front": "Lensing reconstruction maps mass weighted to which epoch?",
+   "back": "Projected mass peaking near z of 2.",
+   "claimIds": [
+    "C07"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "ryden-cosmology-2e",
+     "locator": "chapters on CMB and reionisation"
+    }
+   ]
+  },
+  {
+   "id": "k8",
+   "front": "SZ effect spectral signature?",
+   "back": "Decrement below 217 GHz, increment above, from hot cluster electrons.",
+   "claimIds": [
+    "C08"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "dodelson-schmidt-3e",
+     "locator": "chapters on CMB polarisation and lensing"
+    }
+   ]
+  },
+  {
+   "id": "k9",
+   "front": "ISW effect cause?",
+   "back": "Photons gain net energy in decaying potentials as Lambda dominates.",
+   "claimIds": [
+    "C09"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "dodelson-schmidt-3e",
+     "locator": "chapters on CMB polarisation and lensing"
+    }
+   ]
+  },
+  {
+   "id": "k10",
+   "front": "Leading polarised foregrounds?",
+   "back": "Galactic dust rising with frequency, synchrotron falling.",
+   "claimIds": [
+    "C10"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "baumann-cosmology",
+     "locator": "chapters on CMB polarisation and inflation"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "q1",
+   "question": "Scalar perturbations at first order produce:",
+   "options": [
+    "Only B modes",
+    "Only E modes",
+    "Equal E and B",
+    "No polarisation"
+   ],
+   "answerIndex": 1,
+   "explanation": "No handedness means no curl component.",
+   "claimIds": [
+    "C02"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "baumann-cosmology",
+     "locator": "chapters on CMB polarisation and inflation"
+    }
+   ]
+  },
+  {
+   "id": "q2",
+   "question": "Lensing B modes peak near multipole:",
+   "options": [
+    "10000",
+    "10",
+    "80",
+    "1000"
+   ],
+   "answerIndex": 3,
+   "explanation": "Arcminute deflections convert E to B at small scales.",
+   "claimIds": [
+    "C06"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "ryden-cosmology-2e",
+     "locator": "chapters on CMB and reionisation"
+    }
+   ]
+  },
+  {
+   "id": "q3",
+   "question": "Tau near 0.054 implies reionisation midpoint near:",
+   "options": [
+    "z=1100",
+    "z=2",
+    "z=7-8",
+    "z=20"
+   ],
+   "answerIndex": 2,
+   "explanation": "For instantaneous reionisation, tau maps to z near 7-8.",
+   "claimIds": [
+    "C05"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "planck-2018-vi",
+     "locator": "polarisation and lensing results"
+    }
+   ]
+  },
+  {
+   "id": "q4",
+   "question": "The 2014 B-mode claim was undermined by:",
+   "options": [
+    "Galactic dust foreground",
+    "Wrong sky region",
+    "Solar interference",
+    "Detector failure"
+   ],
+   "answerIndex": 0,
+   "explanation": "Higher-frequency data matched dust spectrum.",
+   "claimIds": [
+    "C10"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "dodelson-schmidt-3e",
+     "locator": "chapters on CMB polarisation and lensing"
+    }
+   ]
+  },
+  {
+   "id": "q5",
+   "question": "Component separation relies on foregrounds having:",
+   "options": [
+    "No polarisation",
+    "Fixed amplitude everywhere",
+    "Identical spectra to CMB",
+    "Distinct frequency spectra"
+   ],
+   "answerIndex": 3,
+   "explanation": "Dust rises, synchrotron falls, CMB is blackbody.",
+   "claimIds": [
+    "C11"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "baumann-cosmology",
+     "locator": "chapters on CMB polarisation and inflation"
+    }
+   ]
+  },
+  {
+   "id": "q6",
+   "question": "Delensing aims to:",
+   "options": [
+    "Remove galactic dust",
+    "Subtract lensing B modes",
+    "Increase tau precision",
+    "Map cluster gas"
+   ],
+   "answerIndex": 1,
+   "explanation": "Predicted lensing B is subtracted to expose primordial signal.",
+   "claimIds": [
+    "C12"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "ryden-cosmology-2e",
+     "locator": "chapters on CMB and reionisation"
+    }
+   ]
+  },
+  {
+   "id": "q7",
+   "question": "SZ decrement below 217 GHz traces:",
+   "options": [
+    "Hot cluster gas pressure",
+    "Reionisation history",
+    "Primordial tensors",
+    "Cold dark matter directly"
+   ],
+   "answerIndex": 0,
+   "explanation": "Inverse Compton scattering off hot electrons.",
+   "claimIds": [
+    "C08"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "dodelson-schmidt-3e",
+     "locator": "chapters on CMB polarisation and lensing"
+    }
+   ]
+  },
+  {
+   "id": "q8",
+   "question": "Neutrino mass suppresses CMB lensing because neutrinos:",
+   "options": [
+    "Block lensing photons",
+    "Decay into photons",
+    "Free-stream out of small wells",
+    "Heat the CMB"
+   ],
+   "answerIndex": 2,
+   "explanation": "Free streaming erases small-scale structure.",
+   "claimIds": [
+    "C07"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "dodelson-schmidt-3e",
+     "locator": "chapters on CMB polarisation and lensing"
+    }
+   ]
+  }
+ ],
+ "coverage": [
+  {
+   "claimId": "C01",
+   "cardIds": [
+    "k1"
+   ],
+   "quizIds": []
+  },
+  {
+   "claimId": "C02",
+   "cardIds": [
+    "k2"
+   ],
+   "quizIds": [
+    "q1"
+   ]
+  },
+  {
+   "claimId": "C03",
+   "cardIds": [
+    "k3"
+   ],
+   "quizIds": []
+  },
+  {
+   "claimId": "C04",
+   "cardIds": [
+    "k4"
+   ],
+   "quizIds": []
+  },
+  {
+   "claimId": "C05",
+   "cardIds": [
+    "k5"
+   ],
+   "quizIds": [
+    "q3"
+   ]
+  },
+  {
+   "claimId": "C06",
+   "cardIds": [
+    "k6"
+   ],
+   "quizIds": [
+    "q2"
+   ]
+  },
+  {
+   "claimId": "C07",
+   "cardIds": [
+    "k7"
+   ],
+   "quizIds": [
+    "q8"
+   ]
+  },
+  {
+   "claimId": "C08",
+   "cardIds": [
+    "k8"
+   ],
+   "quizIds": [
+    "q7"
+   ]
+  },
+  {
+   "claimId": "C09",
+   "cardIds": [
+    "k9"
+   ],
+   "quizIds": []
+  },
+  {
+   "claimId": "C10",
+   "cardIds": [
+    "k10"
+   ],
+   "quizIds": [
+    "q4"
+   ]
+  },
+  {
+   "claimId": "C11",
+   "cardIds": [],
+   "quizIds": [
+    "q5"
+   ]
+  },
+  {
+   "claimId": "C12",
+   "cardIds": [],
+   "quizIds": [
+    "q6"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "sourceId": "dodelson-schmidt-3e",
+   "note": "E/B decomposition and secondaries."
+  },
+  {
+   "sourceId": "baumann-cosmology",
+   "note": "Tensor modes and r."
+  },
+  {
+   "sourceId": "ryden-cosmology-2e",
+   "note": "Entry polarisation treatment."
+  },
+  {
+   "sourceId": "planck-2018-vi",
+   "note": "Tau and lensing measurements."
+  }
+ ],
+ "datedFacts": [
+  {
+   "fact": "Planck 2018 optical depth tau = 0.054 +/- 0.007 under base LambdaCDM",
+   "asOf": "2020 (Planck 2018 results VI)",
+   "sourceId": "planck-2018-vi"
+  },
+  {
+   "fact": "Tensor-to-scalar ratio r bounded below about 0.04 in combined analyses",
+   "asOf": "mid-2020s",
+   "sourceId": "dodelson-schmidt-3e"
+  },
+  {
+   "fact": "Combined CMB lensing, clustering, and BAO analyses bound summed neutrino mass below roughly 0.1 eV, model-dependently",
+   "asOf": "mid-2020s, as summarised in Dodelson & Schmidt 3e (2025)",
+   "sourceId": "dodelson-schmidt-3e"
+  }
+ ],
+ "codeNaReason": "Diagram-only unit in the registry; practice is a toy foreground component-separation calculation worked in the solution."
+}

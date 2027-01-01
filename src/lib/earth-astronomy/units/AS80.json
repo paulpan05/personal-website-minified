@@ -1,0 +1,775 @@
+{
+ "id": "AS80",
+ "slug": "thermal-history-big-bang-nucleosynthesis",
+ "title": "Thermal history and Big Bang nucleosynthesis",
+ "half": "astronomy",
+ "sectionId": "astronomy-h",
+ "sectionTitle": "H Cosmology",
+ "prereqs": [
+  "AS79"
+ ],
+ "accelerated": true,
+ "hours": 3.5,
+ "question": "How did a hot, dense early universe cool through particle annihilations and nuclear reactions, and why do light-element abundances measure the baryon density?",
+ "summary": "As the universe expanded and cooled, equilibrium froze out species by species: neutrinos, then electron-positron pairs, then nuclear reactions. The surviving hydrogen, helium, and deuterium abundances are a quantitative fossil of conditions in the first minutes.",
+ "entry": {
+  "invitation": "In its first minutes the universe was a nuclear reactor cooling from billions of degrees. The helium in every star and the deuterium in interstellar gas were largely made then, in proportions we can still measure.",
+  "whyItMatters": "Big Bang nucleosynthesis is the earliest tested epoch of cosmology and an independent measure of the baryon density that agrees with the microwave background. It also explains why the universe is mostly hydrogen and helium with only traces of heavier elements.",
+  "shortAnswer": "Temperature falls inversely with scale factor, so the early universe was hot and dense with particles in thermal equilibrium. Near 1 second and 10 billion kelvin, weak reactions froze out, fixing the neutron-to-proton ratio near one sixth, after which free neutrons decayed. Electron-positron annihilation then heated photons relative to the already-decoupled neutrinos. Nuclear reactions were delayed by the deuterium bottleneck: although helium-4 is tightly bound, energetic photons destroyed fragile deuterium until about 3 minutes, when temperature fell near a billion kelvin. Then reactions ran quickly, converting nearly all neutrons into helium-4, about 25 percent of mass, leaving hydrogen near 75 percent and deuterium at only about 25 parts per million. That deuterium residue is exquisitely sensitive to baryon density: more baryons burn deuterium more completely. Measured deuterium in pristine quasar absorption systems and helium in metal-poor gas give a baryon density matching the microwave background value, a cross-check across 380,000 years of cosmic history.",
+  "canSay": [
+   "Neutron-proton freeze-out near 1 s set up the helium abundance.",
+   "The deuterium bottleneck delayed nucleosynthesis to about 3 minutes.",
+   "Helium-4 mass fraction near 0.25 is a robust prediction.",
+   "Deuterium abundance measures baryon density sensitively."
+  ],
+  "shouldNotClaim": [
+   "That BBN made significant carbon or heavier elements.",
+   "That helium abundance is sensitive mainly to baryon density rather than expansion rate.",
+   "That lithium-7 observations match predictions as cleanly as deuterium and helium."
+  ],
+  "whereThisLands": "Light-element abundances confirm the hot early universe quantitatively, with lithium-7 the remaining factor-of-three puzzle."
+ },
+ "claims": [
+  {
+   "id": "C01",
+   "claim": "Temperature scales as T ∝ 1/a; T ≈ 10¹⁰ K at about 1 second."
+  },
+  {
+   "id": "C02",
+   "claim": "Weak freeze-out near 1 s fixes neutron-to-proton ratio near 1/6, falling by neutron decay."
+  },
+  {
+   "id": "C03",
+   "claim": "Neutrino decoupling precedes e⁺e⁻ annihilation, leaving T_neutrino = (4/11)¹ᐟ³ T_photon."
+  },
+  {
+   "id": "C04",
+   "claim": "Deuterium bottleneck delays efficient nucleosynthesis until T ≈ 10⁹ K, about 3 minutes."
+  },
+  {
+   "id": "C05",
+   "claim": "Nearly all surviving neutrons end in helium-4, giving mass fraction Y ≈ 0.25."
+  },
+  {
+   "id": "C06",
+   "claim": "Deuterium residue D/H ≈ 2.5e-5 falls steeply with increasing baryon density."
+  },
+  {
+   "id": "C07",
+   "claim": "Baryon-to-photon ratio eta ≈ 6e-10, equivalently Omega_b h² ≈ 0.0224."
+  },
+  {
+   "id": "C08",
+   "claim": "Helium-4 abundance depends mainly on expansion rate and neutron lifetime, weakly on eta."
+  },
+  {
+   "id": "C09",
+   "claim": "Lithium-7 predicted abundance exceeds metal-poor star measurements by about a factor of 3."
+  },
+  {
+   "id": "C10",
+   "claim": "BBN produces negligible carbon and heavier elements due to mass-5 and mass-8 gaps."
+  },
+  {
+   "id": "C11",
+   "claim": "Extra relativistic species speed expansion, raising helium yield; BBN bounds N_eff."
+  },
+  {
+   "id": "C12",
+   "claim": "BBN and CMB baryon densities agree, testing consistency across epochs."
+  }
+ ],
+ "sections": [
+  {
+   "id": "mechanism",
+   "title": "Cooling, freeze-out, and the bottleneck",
+   "bullets": [
+    {
+     "text": "In radiation domination the Friedmann equation gives temperature falling as one over square root of time: about 10¹⁰ kelvin at 1 second, 10⁹ at 100 seconds. Reaction rates compete with expansion rate H near 1 over 2t; when a rate drops below H, that species freezes out of equilibrium.",
+     "claimIds": [
+      "C01"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "ryden-cosmology-2e",
+       "locator": "chapters on early universe and nucleosynthesis"
+      }
+     ]
+    },
+    {
+     "text": "Weak reactions interconverting neutrons and protons froze near 1 second when thermal energy fell below the neutron-proton mass difference of 1.3 megaelectronvolts, leaving neutron-to-proton ratio near one sixth. Free neutrons then decayed with 10-minute lifetime, reducing the ratio toward one seventh by nucleosynthesis.",
+     "claimIds": [
+      "C02"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "dodelson-schmidt-3e",
+       "locator": "chapters on BBN and recombination"
+      }
+     ]
+    },
+    {
+     "text": "Neutrinos decoupled near 1 second, before electron-positron annihilation at about 5 billion kelvin dumped entropy into photons alone. Photons were heated by factor (11/4) to the one-third relative to neutrinos, a ratio still embedded in today's background temperatures, 2.73 kelvin versus 1.95.",
+     "claimIds": [
+      "C03"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "baumann-cosmology",
+       "locator": "chapters on thermal history"
+      }
+     ]
+    },
+    {
+     "text": "Helium-4 binding energy is high, but building it requires deuterium first, bound by only 2.2 megaelectronvolts. With a billion photons per baryon, the high-energy tail destroyed deuterium as fast as it formed until temperature fell near 10⁹ kelvin at about 3 minutes: the deuterium bottleneck.",
+     "claimIds": [
+      "C04"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "ryden-cosmology-2e",
+       "locator": "chapters on early universe and nucleosynthesis"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "evidence",
+   "title": "Abundance measurements",
+   "bullets": [
+    {
+     "text": "Once deuterium survived, reactions cascaded within minutes: deuterium plus proton to helium-3, helium-3 plus neutron or deuterium to helium-4. Nearly every neutron ended locked in helium-4, giving mass fraction Y near 0.25, with hydrogen the remaining 0.75 by mass.",
+     "claimIds": [
+      "C05"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "dodelson-schmidt-3e",
+       "locator": "chapters on BBN and recombination"
+      }
+     ]
+    },
+    {
+     "text": "Helium abundance is measured in metal-poor ionised gas regions in dwarf galaxies, extrapolating to zero metallicity to remove stellar enrichment. Results cluster near Y of 0.245 with percent-level errors, matching prediction without adjustable parameters beyond measured nuclear rates and neutron lifetime.",
+     "claimIds": [
+      "C05"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "baumann-cosmology",
+       "locator": "chapters on thermal history"
+      }
+     ]
+    },
+    {
+     "text": "Deuterium is measured in pristine gas clouds absorbing quasar light, where D/H near 2.5 times 10⁻⁵ is found in the cleanest systems. Stars destroy deuterium, so these unprocessed absorbers, not local gas, carry the primordial value.",
+     "claimIds": [
+      "C06"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "dodelson-schmidt-3e",
+       "locator": "chapters on BBN and recombination"
+      }
+     ]
+    },
+    {
+     "text": "No stable nuclei exist at mass 5 or 8, blocking the path to carbon at BBN densities, which fall too fast for triple-alpha reactions. Carbon and beyond awaited stars, so BBN left a chemically simple universe: hydrogen, helium, and traces of deuterium, helium-3, and lithium-7.",
+     "claimIds": [
+      "C10"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "ryden-cosmology-2e",
+       "locator": "chapters on early universe and nucleosynthesis"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "quantitative",
+   "title": "Yields versus baryon density",
+   "bullets": [
+    {
+     "text": "Deuterium yield scales roughly as eta to the minus 1.6, where eta is baryon-to-photon ratio near 6 times 10⁻¹⁰. Measuring D/H to a few percent therefore fixes eta, equivalently Omega_b h squared near 0.0224, the same value the microwave background acoustic peaks give independently.",
+     "claimIds": [
+      "C07"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "baumann-cosmology",
+       "locator": "chapters on thermal history"
+      }
+     ]
+    },
+    {
+     "text": "Helium-4 abundance depends mainly on the neutron supply: faster expansion, from extra relativistic species, freezes weak reactions earlier at a higher neutron-to-proton ratio, and a longer neutron lifetime leaves more neutrons undecayed when nucleosynthesis begins, both raising Y. Each extra effective neutrino species adds about 0.013 to Y. Dependence on eta is weak, because nearly every surviving neutron ends in helium-4 regardless.",
+     "claimIds": [
+      "C11",
+      "C08"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "baumann-cosmology",
+       "locator": "chapters on thermal history"
+      }
+     ]
+    },
+    {
+     "text": "Reaction-network calculations integrate dozens of nuclear rates against expansion, with laboratory-measured cross sections. Theoretical yield uncertainties are now percent-level for helium and deuterium, so comparisons test cosmology and nuclear physics jointly, with error budgets stated per rate.",
+     "claimIds": [
+      "C06"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "ryden-cosmology-2e",
+       "locator": "chapters on early universe and nucleosynthesis"
+      }
+     ]
+    },
+    {
+     "text": "Entropy per baryon is the hidden lever: eta today equals eta during BBN only if no large entropy release occurred between. Agreement between BBN and microwave-background eta therefore limits exotic energy injection in between, a constraint used across early-universe model building.",
+     "claimIds": [
+      "C12"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "dodelson-schmidt-3e",
+       "locator": "chapters on BBN and recombination"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "limits",
+   "title": "Lithium and beyond-standard-model bounds",
+   "bullets": [
+    {
+     "text": "Lithium-7 is the outlier: predicted abundance near 5 times 10⁻¹⁰ exceeds the plateau measured in old metal-poor stars, near 1.6 times 10⁻¹⁰, by about a factor of three. Stellar depletion, nuclear-rate revisions, and new physics have all been proposed; none is established.",
+     "claimIds": [
+      "C09"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "dodelson-schmidt-3e",
+       "locator": "chapters on BBN and recombination"
+      }
+     ]
+    },
+    {
+     "text": "Inhomogeneous BBN, large lepton asymmetries, or decaying particles can shift yields in correlated ways. The power of the test is joint: any modification must keep deuterium and helium at observed values while fixing lithium, which most proposals fail to do.",
+     "claimIds": [
+      "C11"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "ryden-cosmology-2e",
+       "locator": "chapters on early universe and nucleosynthesis"
+      }
+     ]
+    },
+    {
+     "text": "Abundance measurements carry astrophysical systematics: helium from nebular lines depends on temperature structure and underlying stellar absorption; deuterium absorbers require clean velocity structure. Quoted errors that omit these are not credible, and progress has come from systematics control.",
+     "claimIds": [
+      "C06"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "dodelson-schmidt-3e",
+       "locator": "chapters on BBN and recombination"
+      }
+     ]
+    },
+    {
+     "text": "BBN tests physics at 1 megaelectronvolt energies and 1 second, the earliest directly probed epoch. Earlier eras, inflation and baryogenesis, are inferred from their relics rather than abundance fossils, and claims about them carry correspondingly larger model dependence.",
+     "claimIds": [
+      "C01"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "baumann-cosmology",
+       "locator": "chapters on thermal history"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "diagrams": [
+  {
+   "id": "d1",
+   "title": "Light-element yields versus baryon density",
+   "kind": "plot",
+   "spec": "Log-log plot versus Omega_b h^2 0.005 to 0.05, with helium-4 plotted as mass fraction (band near 0.24-0.26, flat) and deuterium/lithium as number ratios relative to H (label the mixed units on the axis): D/H falling steeply through 2.5e-5 at 0.0224, lithium-7 valley with minimum near 0.01 rising to 5e-10 at 0.0224. Vertical band at CMB value 0.0224, horizontal bands observed D/H and Y.",
+   "alt": "Deuterium pins the baryon density; helium is nearly flat; lithium sits above observations."
+  },
+  {
+   "id": "d2",
+   "title": "Thermal timeline of the first minutes",
+   "kind": "timeline",
+   "spec": "Log time axis 0.01 s to 1000 s with temperature 10^11 to 10^8 K secondary axis: mark neutrino decoupling and n/p freeze-out near 1 s, e+e- annihilation near 5 s, deuterium bottleneck breaking near 180 s, reactions ending by about 1000 s as density falls.",
+   "alt": "Freeze-outs and the deuterium bottleneck sequence the first minutes."
+  }
+ ],
+ "code": null,
+ "practice": {
+  "title": "Yield versus baryon density reading",
+  "prompt": "Pinned scalings: D/H = 2.5e-5 at Omega_b h^2 = 0.0224, scaling as (Omega_b h^2)^-1.6; Y = 0.247 at standard expansion, rising 0.013 per extra effective neutrino species. (a) Predict D/H if Omega_b h^2 were 0.0112 (half). (b) A model adds one extra species: predict Y and state whether D/H or Y better detects it. (c) Why does agreement with the CMB baryon density matter?",
+  "checker": {
+   "type": "numeric",
+   "expected": 7.6e-05,
+   "tolerance": 1.5e-05,
+   "unit": "D/H at half baryon density"
+  },
+  "rubric": [
+   "D/H scales by 2^1.6 about 3.0, giving about 7.6e-5",
+   "Y rises to about 0.260 with one extra species",
+   "Identifies Y as expansion-rate probe and D/H as baryon-density probe",
+   "States BBN-CMB agreement tests entropy history between 3 minutes and recombination"
+  ],
+  "solution": "(a) Halving Omega_b h^2 multiplies D/H by 2^1.6 = 3.03, so D/H becomes about 7.6e-5. (b) One extra species speeds expansion, freezing neutrons earlier, raising Y to about 0.247+0.013 = 0.260; Y detects expansion rate, while D/H primarily detects baryon density. (c) BBN at minutes and CMB at 380,000 years measure the same eta through unrelated physics; agreement limits entropy injection or exotic physics between the epochs."
+ },
+ "cards": [
+  {
+   "id": "k1",
+   "front": "Temperature-time relation in radiation era?",
+   "back": "T falls as 1/sqrt(t): 1e10 K at 1 s, 1e9 K at 100 s.",
+   "claimIds": [
+    "C01"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "ryden-cosmology-2e",
+     "locator": "chapters on early universe and nucleosynthesis"
+    }
+   ]
+  },
+  {
+   "id": "k2",
+   "front": "Neutron-proton ratio at freeze-out and after decay?",
+   "back": "Near 1/6 at 1 s, falling toward 1/7 by nucleosynthesis.",
+   "claimIds": [
+    "C02"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "dodelson-schmidt-3e",
+     "locator": "chapters on BBN and recombination"
+    }
+   ]
+  },
+  {
+   "id": "k3",
+   "front": "Neutrino versus photon temperature today?",
+   "back": "T_nu = (4/11)^(1/3) T_gamma: 1.95 K versus 2.73 K.",
+   "claimIds": [
+    "C03"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "baumann-cosmology",
+     "locator": "chapters on thermal history"
+    }
+   ]
+  },
+  {
+   "id": "k4",
+   "front": "What is the deuterium bottleneck?",
+   "back": "Photons destroy fragile deuterium until T near 1e9 K at about 3 minutes, delaying helium formation.",
+   "claimIds": [
+    "C04"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "ryden-cosmology-2e",
+     "locator": "chapters on early universe and nucleosynthesis"
+    }
+   ]
+  },
+  {
+   "id": "k5",
+   "front": "Predicted helium-4 mass fraction?",
+   "back": "Y near 0.25; nearly all neutrons end in helium-4.",
+   "claimIds": [
+    "C05"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "ryden-cosmology-2e",
+     "locator": "chapters on early universe and nucleosynthesis"
+    }
+   ]
+  },
+  {
+   "id": "k6",
+   "front": "Primordial D/H and its sensitivity?",
+   "back": "About 2.5e-5, scaling as eta^-1.6, pinning baryon density.",
+   "claimIds": [
+    "C06"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "dodelson-schmidt-3e",
+     "locator": "chapters on BBN and recombination"
+    }
+   ]
+  },
+  {
+   "id": "k7",
+   "front": "Baryon-to-photon ratio value?",
+   "back": "eta near 6e-10; Omega_b h^2 near 0.0224.",
+   "claimIds": [
+    "C07"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "baumann-cosmology",
+     "locator": "chapters on thermal history"
+    }
+   ]
+  },
+  {
+   "id": "k8",
+   "front": "What does Y mainly measure?",
+   "back": "Expansion rate and neutron lifetime; extra species raise Y by 0.013 each.",
+   "claimIds": [
+    "C08"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "baumann-cosmology",
+     "locator": "chapters on thermal history"
+    }
+   ]
+  },
+  {
+   "id": "k9",
+   "front": "Lithium problem in one line?",
+   "back": "Predicted Li-7 exceeds metal-poor star plateau by about a factor of 3.",
+   "claimIds": [
+    "C09"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "ryden-cosmology-2e",
+     "locator": "chapters on early universe and nucleosynthesis"
+    }
+   ]
+  },
+  {
+   "id": "k10",
+   "front": "Why no BBN carbon?",
+   "back": "No stable mass-5 or mass-8 nuclei; density falls before triple-alpha can run.",
+   "claimIds": [
+    "C10"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "dodelson-schmidt-3e",
+     "locator": "chapters on BBN and recombination"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "q1",
+   "question": "Nucleosynthesis waited until about 3 minutes because:",
+   "options": [
+    "Photons destroyed deuterium",
+    "Helium was not yet stable",
+    "Expansion had not started",
+    "Neutrons had not formed yet"
+   ],
+   "answerIndex": 0,
+   "explanation": "The deuterium bottleneck delayed the reaction cascade.",
+   "claimIds": [
+    "C04"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "dodelson-schmidt-3e",
+     "locator": "chapters on BBN and recombination"
+    }
+   ]
+  },
+  {
+   "id": "q2",
+   "question": "Helium mass fraction near 0.25 follows mainly from:",
+   "options": [
+    "Dust absorption effects",
+    "Baryon density value",
+    "Neutron-proton ratio at freeze-out",
+    "Stellar processing later in galaxies"
+   ],
+   "answerIndex": 2,
+   "explanation": "Nearly all neutrons end in helium-4.",
+   "claimIds": [
+    "C05"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "baumann-cosmology",
+     "locator": "chapters on thermal history"
+    }
+   ]
+  },
+  {
+   "id": "q3",
+   "question": "Halving baryon density changes D/H by about:",
+   "options": [
+    "Factor of 1.6 down",
+    "Factor of 3 up, roughly",
+    "No change at all",
+    "Factor of 100 up"
+   ],
+   "answerIndex": 1,
+   "explanation": "D/H scales as eta^-1.6; 2^1.6 is about 3.",
+   "claimIds": [
+    "C06"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "baumann-cosmology",
+     "locator": "chapters on thermal history"
+    }
+   ]
+  },
+  {
+   "id": "q4",
+   "question": "Extra relativistic species would:",
+   "options": [
+    "Destroy all deuterium",
+    "Stop expansion entirely",
+    "Lower helium yield",
+    "Raise helium yield"
+   ],
+   "answerIndex": 3,
+   "explanation": "Faster expansion freezes more neutrons.",
+   "claimIds": [
+    "C11"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "ryden-cosmology-2e",
+     "locator": "chapters on early universe and nucleosynthesis"
+    }
+   ]
+  },
+  {
+   "id": "q5",
+   "question": "Primordial deuterium is measured best in:",
+   "options": [
+    "Planetary nebulae",
+    "Local interstellar gas near the Sun",
+    "Pristine quasar absorbers",
+    "Stellar atmospheres"
+   ],
+   "answerIndex": 2,
+   "explanation": "Stars destroy deuterium; unprocessed absorbers preserve it.",
+   "claimIds": [
+    "C06"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "dodelson-schmidt-3e",
+     "locator": "chapters on BBN and recombination"
+    }
+   ]
+  },
+  {
+   "id": "q6",
+   "question": "Electron-positron annihilation heated:",
+   "options": [
+    "Photons above neutrinos in temperature",
+    "Baryons above both",
+    "Nothing; it cooled all",
+    "Neutrinos above photons"
+   ],
+   "answerIndex": 0,
+   "explanation": "Neutrinos had decoupled, so entropy went to photons.",
+   "claimIds": [
+    "C03"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "baumann-cosmology",
+     "locator": "chapters on thermal history"
+    }
+   ]
+  },
+  {
+   "id": "q7",
+   "question": "BBN made negligible carbon because:",
+   "options": [
+    "Temperature was too low at all times",
+    "Protons were absent then",
+    "Carbon is unstable always",
+    "Mass-5 and mass-8 gaps block it"
+   ],
+   "answerIndex": 3,
+   "explanation": "No stable bridge nuclei at BBN densities.",
+   "claimIds": [
+    "C10"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "ryden-cosmology-2e",
+     "locator": "chapters on early universe and nucleosynthesis"
+    }
+   ]
+  },
+  {
+   "id": "q8",
+   "question": "BBN-CMB eta agreement constrains:",
+   "options": [
+    "Local dark matter density",
+    "Entropy injection between epochs",
+    "Galaxy rotation speeds",
+    "Stellar initial mass function shape"
+   ],
+   "answerIndex": 1,
+   "explanation": "Same eta at minutes and 380,000 years limits intervening entropy release.",
+   "claimIds": [
+    "C12"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "ryden-cosmology-2e",
+     "locator": "chapters on early universe and nucleosynthesis"
+    }
+   ]
+  }
+ ],
+ "coverage": [
+  {
+   "claimId": "C01",
+   "cardIds": [
+    "k1"
+   ],
+   "quizIds": []
+  },
+  {
+   "claimId": "C02",
+   "cardIds": [
+    "k2"
+   ],
+   "quizIds": []
+  },
+  {
+   "claimId": "C03",
+   "cardIds": [
+    "k3"
+   ],
+   "quizIds": [
+    "q6"
+   ]
+  },
+  {
+   "claimId": "C04",
+   "cardIds": [
+    "k4"
+   ],
+   "quizIds": [
+    "q1"
+   ]
+  },
+  {
+   "claimId": "C05",
+   "cardIds": [
+    "k5"
+   ],
+   "quizIds": [
+    "q2"
+   ]
+  },
+  {
+   "claimId": "C06",
+   "cardIds": [
+    "k6"
+   ],
+   "quizIds": [
+    "q3",
+    "q5"
+   ]
+  },
+  {
+   "claimId": "C07",
+   "cardIds": [
+    "k7"
+   ],
+   "quizIds": []
+  },
+  {
+   "claimId": "C08",
+   "cardIds": [
+    "k8"
+   ],
+   "quizIds": []
+  },
+  {
+   "claimId": "C09",
+   "cardIds": [
+    "k9"
+   ],
+   "quizIds": []
+  },
+  {
+   "claimId": "C10",
+   "cardIds": [
+    "k10"
+   ],
+   "quizIds": [
+    "q7"
+   ]
+  },
+  {
+   "claimId": "C11",
+   "cardIds": [],
+   "quizIds": [
+    "q4"
+   ]
+  },
+  {
+   "claimId": "C12",
+   "cardIds": [],
+   "quizIds": [
+    "q8"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "sourceId": "ryden-cosmology-2e",
+   "note": "Thermal history and yields."
+  },
+  {
+   "sourceId": "dodelson-schmidt-3e",
+   "note": "Deep-tier freeze-out treatment."
+  },
+  {
+   "sourceId": "baumann-cosmology",
+   "note": "Component eras and abundances."
+  },
+  {
+   "sourceId": "planck-2018-vi",
+   "note": "CMB baryon density for comparison."
+  }
+ ],
+ "datedFacts": [
+  {
+   "fact": "Planck 2018 Omega_b h^2 = 0.0224 under base LambdaCDM",
+   "asOf": "2020 (Planck 2018 results VI)",
+   "sourceId": "planck-2018-vi"
+  },
+  {
+   "fact": "Primordial D/H near 2.5e-5 in pristine quasar absorbers and the lithium-7 discrepancy of about a factor of 3 remain the BBN abundance benchmarks",
+   "asOf": "as summarised in Dodelson & Schmidt 3e (2025)",
+   "sourceId": "dodelson-schmidt-3e"
+  }
+ ],
+ "codeNaReason": "Diagram-only unit in the registry; practice is a yield-versus-baryon-density reading worked quantitatively in the solution."
+}

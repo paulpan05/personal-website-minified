@@ -93,6 +93,8 @@ test("registry drives section identity", () => {
 		// Art progress key: same assessment-only pattern.
 		"art",
 		"faithtech",
+		// Earth/Astronomy progress key: same assessment-only pattern.
+		"earth-astronomy",
 		// Physics progress key: same assessment-only pattern.
 		"physics",
 	]);

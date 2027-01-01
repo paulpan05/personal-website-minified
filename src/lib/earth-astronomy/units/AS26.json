@@ -1,0 +1,789 @@
+{
+ "id": "AS26",
+ "slug": "planetary-magnetospheres-space-weather",
+ "title": "Planetary magnetospheres, space weather, Sun-planet interaction",
+ "half": "astronomy",
+ "sectionId": "astronomy-b",
+ "sectionTitle": "Solar system and planetary",
+ "prereqs": [
+  "AS19"
+ ],
+ "accelerated": false,
+ "hours": 3.5,
+ "question": "How does a planetary magnetic field carve out a cavity in the solar wind, and when does that interaction become space weather?",
+ "summary": "Magnetospheres form where planetary magnetic pressure balances solar-wind ram pressure. Field geometry, plasma sources, and reconnection then control aurorae, radiation belts, atmospheric escape, and the disturbances that reach technology at Earth.",
+ "entry": {
+  "invitation": "Earth's magnetic field is not a shield wall; it is a dynamic cavity whose boundary moves as the solar wind pushes on it.",
+  "whyItMatters": "The same pressure-balance and reconnection physics explains Jupiter's enormous magnetosphere, Mercury's small offset one, induced magnetospheres at Venus and Mars, and geomagnetic storms. Comparing planets by standoff distance and plasma source turns a catalogue of fields into one mechanism with different parameters.",
+  "shortAnswer": "A magnetosphere begins with pressure balance. The solar wind streams outward at a few hundred kilometres per second, carrying dynamic pressure of order one nanopascal at Earth. A planetary dipole field falls as distance cubed, so its magnetic pressure falls as distance to the sixth power, and the two meet at the magnetopause, about ten Earth radii sunward of Earth on a quiet day. Stronger fields or weaker wind push that boundary out; Jupiter's powerful field and rapid rotation inflate a magnetosphere tens of Jupiter radii across, fed by plasma from Io. Where magnetic reconnection (field lines breaking and rejoining with different partners) connects planetary field lines to the solar wind, energy and plasma enter, driving convection, aurorae, and radiation-belt changes. Planets without a global dynamo field, such as Venus and Mars, still deflect the wind through induced currents in their ionospheres, but the obstacle sits close to the atmosphere, with consequences for escape. Space weather is this coupling varying in time, especially when coronal mass ejections raise pressure and bring southward magnetic field that reconnects efficiently.",
+  "canSay": [
+   "Magnetopause distance follows from balancing magnetic pressure against solar-wind ram pressure.",
+   "Reconnection, not simple blocking, controls how much solar-wind energy enters.",
+   "Induced magnetospheres at Venus and Mars differ in kind from dynamo magnetospheres.",
+   "Jupiter's magnetosphere is rotation- and Io-plasma-driven, unlike Earth's wind-driven one."
+  ],
+  "shouldNotClaim": [
+   "That Earth's field simply blocks all solar-wind particles from reaching the atmosphere.",
+   "That a stronger field always means less atmospheric escape in every regime.",
+   "That geomagnetic storm strength follows solar-wind speed alone, ignoring field orientation."
+  ],
+  "whereThisLands": "Compare magnetospheres by pressure balance, plasma source, and reconnection geometry, and space weather becomes the time-varying version of the same coupling."
+ },
+ "claims": [
+  {
+   "id": "C01",
+   "claim": "Magnetopause standoff distance is set by balancing dipole magnetic pressure against solar-wind dynamic pressure."
+  },
+  {
+   "id": "C02",
+   "claim": "Dipole field strength falls as distance cubed, so magnetic pressure falls as distance to the sixth power."
+  },
+  {
+   "id": "C03",
+   "claim": "Earth's subsolar magnetopause sits near 10 Earth radii in quiet conditions and moves inward under high pressure."
+  },
+  {
+   "id": "C04",
+   "claim": "Jupiter's magnetosphere is inflated by rapid rotation and Io-derived plasma, reaching tens of Jupiter radii."
+  },
+  {
+   "id": "C05",
+   "claim": "Magnetic reconnection at the dayside magnetopause admits solar-wind energy and drives magnetospheric convection."
+  },
+  {
+   "id": "C06",
+   "claim": "Southward interplanetary magnetic field reconnects most efficiently with Earth's dayside field, intensifying storms."
+  },
+  {
+   "id": "C07",
+   "claim": "Aurorae trace precipitating particles guided along field lines into the upper atmosphere near magnetic poles."
+  },
+  {
+   "id": "C08",
+   "claim": "Radiation belts trap energetic charged particles bouncing and drifting in the dipole-like inner field."
+  },
+  {
+   "id": "C09",
+   "claim": "Venus and Mars have induced magnetospheres from ionospheric currents rather than a global dynamo field."
+  },
+  {
+   "id": "C10",
+   "claim": "Magnetospheres influence atmospheric escape through polar outflow, sputtering geometry, and shielding of the upper atmosphere."
+  },
+  {
+   "id": "C11",
+   "claim": "Coronal mass ejections drive the largest geomagnetic storms through enhanced pressure and sustained southward field."
+  }
+ ],
+ "sections": [
+  {
+   "id": "mechanism",
+   "title": "Pressure balance and cavity geometry",
+   "bullets": [
+    {
+     "text": "Solar-wind dynamic pressure is density times speed squared, typically near 1 nanopascal at 1 astronomical unit for 5 protons per cubic centimetre at 400 kilometres per second. A dipole's magnetic pressure, field squared over twice the permeability of free space, falls steeply outward, so equality defines a sharp boundary, the magnetopause.",
+     "claimIds": [
+      "C01",
+      "C02"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "depater-lissauer-2e",
+       "locator": "Planetary magnetospheres"
+      }
+     ]
+    },
+    {
+     "text": "Because dipole field falls as distance cubed, standoff distance depends only on the sixth root of field strength squared over wind pressure. Doubling a planet's surface field therefore moves the boundary out by only about 26 percent, which is why magnetospheres differ less in size than their fields might suggest.",
+     "claimIds": [
+      "C02"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "lissauer-depater-2019",
+       "locator": "Magnetospheres and solar wind interaction"
+      }
+     ]
+    },
+    {
+     "text": "Earth's subsolar magnetopause lies near 10 Earth radii, flaring to roughly 15 radii at the flanks and stretching into a magnetotail hundreds of radii long. Inside sit the plasmasphere (cold dense plasma corotating with Earth) and the radiation belts; outside, a bow shock slows the supersonic wind to subsonic flow that drapes around the cavity.",
+     "claimIds": [
+      "C03",
+      "C08"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "carroll-ostlie-2e",
+       "locator": "Earth and planetary magnetospheres"
+      }
+     ]
+    },
+    {
+     "text": "Jupiter breaks the Earth template: its equatorial field is roughly fourteen times stronger than Earth's, rotation takes under ten hours, and Io supplies about a tonne per second of sulphur and oxygen plasma. Centrifugal stress inflates the magnetosphere to 50 to 100 Jupiter radii, making rotation, not the wind, the main driver.",
+     "claimIds": [
+      "C04"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "depater-lissauer-2e",
+       "locator": "Giant planet magnetospheres"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "evidence",
+   "title": "Reconnection, aurorae, radiation belts",
+   "bullets": [
+    {
+     "text": "When the interplanetary magnetic field points southward, opposite Earth's dayside field, magnetic reconnection breaks and rejoins field lines so that planetary flux opens to the solar wind. The opened flux convects over the poles into the tail and reconnects there, completing a cycle that powers convection, substorms (brief releases of stored tail energy that brighten aurorae), and much auroral activity.",
+     "claimIds": [
+      "C05",
+      "C06"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "lissauer-depater-2019",
+       "locator": "Magnetospheric dynamics"
+      }
+     ]
+    },
+    {
+     "text": "Auroral ovals sit near 65 to 75 degrees magnetic latitude, where field lines map to the plasma sheet (the hot plasma layer in the magnetotail) and the magnetopause. Precipitating electrons of kiloelectronvolt energies excite oxygen and nitrogen, producing green 557.7 nm and red 630 nm emission whose altitude structure encodes particle energy and atmospheric density.",
+     "claimIds": [
+      "C07"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "carroll-ostlie-2e",
+       "locator": "Aurorae and magnetospheres"
+      }
+     ]
+    },
+    {
+     "text": "Radiation belts trap electrons and protons that bounce between mirror points and drift around the planet, inner belt protons reaching hundreds of megaelectronvolts. Storm-time injections and wave-particle scattering change belt intensity by orders of magnitude in hours, which is why satellite dose forecasts need the time history, not a static map.",
+     "claimIds": [
+      "C08"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "depater-lissauer-2e",
+       "locator": "Radiation belts"
+      }
+     ]
+    },
+    {
+     "text": "Mercury's field is about one percent of Earth's surface strength and offset northward by roughly a fifth of the planetary radius, so its subsolar magnetopause sits only about 1.4 Mercury radii from the centre, roughly 0.4 radii above the surface. Solar-wind plasma can then reach the surface directly during strong pressure events, driving sputtering and exosphere production.",
+     "claimIds": [
+      "C01",
+      "C10"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "openstax-astronomy-2e",
+       "locator": "Mercury and planetary magnetic fields"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "quantitative",
+   "title": "Induced magnetospheres and escape",
+   "bullets": [
+    {
+     "text": "Venus and Mars lack a present global dynamo field (a field generated by motion of conducting fluid in the core), so the solar wind induces currents in their conducting ionospheres that pile up and drape the interplanetary field around the planet. The obstacle, an ionopause (where ionospheric pressure balances the wind) or induced magnetosphere boundary, sits only a few hundred kilometres above the surface at Venus.",
+     "claimIds": [
+      "C09"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "depater-lissauer-2e",
+       "locator": "Venus and Mars upper atmospheres"
+      }
+     ]
+    },
+    {
+     "text": "Escape comparisons must specify mechanism: thermal Jeans escape, photochemical escape, sputtering by picked-up ions, and polar outflow along open field lines scale differently with field strength. A magnetosphere can shield low latitudes while funnelling ion escape through the polar cap, so stronger field does not map monotonically to retention.",
+     "claimIds": [
+      "C10"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "lissauer-depater-2019",
+       "locator": "Atmospheric escape"
+      }
+     ]
+    },
+    {
+     "text": "Earth loses roughly kilograms per second of ions through polar outflow. Spacecraft-era estimates reported in the 2019 treatment cited here put Mars oxygen-ion loss in the tens to hundreds of grams per second under typical conditions, rising during storms; these are variable, condition-dependent rates, not constants. Integrated over billions of years with an early stronger wind and radiation, such rates matter for Mars, but extrapolation carries large uncertainty.",
+     "claimIds": [
+      "C10"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "lissauer-depater-2019",
+       "locator": "Atmospheric escape"
+      }
+     ]
+    },
+    {
+     "text": "Saturn's magnetosphere mixes templates: a moderate dipole nearly aligned with rotation, plasma from Enceladus water vapour, and a magnetopause near 20 Saturn radii. Its aurorae respond both to internal rotation-driven currents and to solar-wind compression, showing that driver classification is a matter of relative power.",
+     "claimIds": [
+      "C01"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "depater-lissauer-2e",
+       "locator": "Saturn system and magnetosphere"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "limits",
+   "title": "Space weather and forecast limits",
+   "bullets": [
+    {
+     "text": "Coronal mass ejections (large eruptions of plasma and magnetic field from the Sun) arriving at 500 to 2000 km/s raise dynamic pressure several-fold and may carry sustained southward field for hours. The resulting geomagnetic storm, measured by indices such as Dst (an index of magnetic disturbance near the equator, in nanotesla) reaching -100 nT or below in intense storms and below -250 nT in great storms, drives ionospheric disturbance and induced currents in power grids.",
+     "claimIds": [
+      "C11",
+      "C06"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "lissauer-depater-2019",
+       "locator": "Space weather"
+      }
+     ]
+    },
+    {
+     "text": "Forecast skill is asymmetric: solar imaging sees eruptions days ahead, but the crucial north-south field orientation inside an ejection is measured reliably only by upstream monitors about 1.5 million kilometres sunward, giving tens of minutes of warning. Arrival time errors of several hours remain typical even for well-observed events.",
+     "claimIds": [
+      "C11"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "carroll-ostlie-2e",
+       "locator": "The Sun and space weather"
+      }
+     ]
+    },
+    {
+     "text": "Ground magnetic perturbation rate, not storm index alone, sets induced electric fields in conductors, so local geology and grid geometry convert the same storm into very different risk. Historical extremes are inferred from magnetometer records and auroral reports, and their return periods carry wide uncertainty from short records.",
+     "claimIds": [
+      "C11"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "openstax-astronomy-2e",
+       "locator": "Solar activity and Earth effects"
+      }
+     ]
+    },
+    {
+     "text": "Exoplanet magnetospheres are inferred indirectly, through radio emission, star-planet interaction signatures, or atmospheric escape modelling. As of the 2019 treatment cited here, no direct measurement of a rocky exoplanet's global magnetic field had been made. Scaling laws calibrated on solar-system planets therefore carry order-of-magnitude uncertainty when applied to close-in exoplanets under far stronger stellar winds.",
+     "claimIds": [
+      "C01",
+      "C10"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "lissauer-depater-2019",
+       "locator": "Exoplanet magnetospheres and escape"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "diagrams": [
+  {
+   "id": "d1",
+   "title": "Magnetopause standoff across planets",
+   "kind": "plot",
+   "spec": "Computed plot, log-log: x equatorial surface field 10^-7 to 10^-3 tesla, y subsolar standoff in planetary radii, 1 to 120. Curves R/Rp = (2 B0^2/(mu0 P))^(1/6) (boundary field twice the dipole value, as in the practice) drawn separately for each planet's stated wind pressure: Mercury 7, Earth 1, Jupiter 0.04 and Saturn 0.01 nanopascals, each curve labelled with its pressure. Markers show observed standoff, with an open symbol at the dipole-only prediction from the same inputs: Mercury B0 200 nT, predicted 1.45, observed about 1.4 radii; Earth 30 microtesla, predicted 10.6 at 1 nanopascal, observed about 10; Jupiter 430 microtesla, predicted 44, observed about 50-100 (drawn as a range bar); Saturn 21 microtesla, predicted 20.3, observed about 20. Annotate only Jupiter as lying outside its dipole-only prediction, inflated by internal Io plasma and rapid rotation; Saturn's observed standoff matches the dipole estimate despite Enceladus plasma. Wind pressure varies with time, so markers move along their pressure curves.",
+   "alt": "Standoff grows only as the sixth root of the pressure ratio; Jupiter alone sits well outside its dipole-only prediction, while Mercury, Earth and Saturn match theirs."
+  },
+  {
+   "id": "d2",
+   "title": "Magnetosphere cross-section",
+   "kind": "cross-section",
+   "spec": "Meridian-plane schematic, labelled as schematic. Inner field lines (inside about 6 Earth radii) computed from a centred dipole; outer field lines drawn schematically to show a compressed dayside and stretched tail, not computed dipole lines, and none crossing the magnetopause. Bow shock at 13 Earth radii, magnetopause at 10 radii subsolar flaring to 15 at the flanks, tail extending beyond 60 radii with a declared broken axis. Annotate auroral oval footpoints at 70 degrees magnetic latitude and radiation-belt peaks near 1.5 and 4 radii.",
+   "alt": "Geometry shows cavity, tail, belts, and auroral mapping in one pressure-balanced structure."
+  }
+ ],
+ "code": null,
+ "codeNaReason": "The standoff arithmetic uses stated inputs in the practice; the diagrams carry the scaling and geometry.",
+ "practice": {
+  "title": "Magnetopause standoff from pressure balance",
+  "prompt": "Given: equatorial surface field B0 = 3.0×10⁻⁵ tesla, solar-wind dynamic pressure P = 1.3 nanopascals, mu0 = 4π×10⁻⁷ in SI units, boundary field enhanced by factor 2 over the dipole value so magnetic pressure uses (2B)²/(2 mu0) with B = B0 (R_E/r)³. Compute standoff distance r in Earth radii.",
+  "checker": {
+   "type": "numeric",
+   "expected": 10.2,
+   "tolerance": 0.8,
+   "unit": "Earth radii"
+  },
+  "rubric": [
+   "Pressure balance written with magnetic pressure equalling wind dynamic pressure",
+   "Sixth-power distance dependence from dipole cubed field, squared",
+   "Enhancement factor applied consistently and stated",
+   "Result near ten Earth radii with sensitivity to pressure noted"
+  ],
+  "solution": "Set (2 B0 (R_E/r)³)²/(2 mu0) = P, so (r/R_E)^6 = 2 B0²/(mu0 P). Numerically 2×(3.0×10⁻⁵)²/(4π×10⁻⁷ × 1.3×10⁻⁹) = 1.10×10⁶, whose sixth root is about 10.2. So the subsolar magnetopause sits near ten Earth radii; a tenfold pressure rise compresses it by 10^(1/6), about 1.47, to near seven radii."
+ },
+ "cards": [
+  {
+   "id": "k1",
+   "front": "What sets magnetopause standoff distance?",
+   "back": "Balance between dipole magnetic pressure, falling as distance to the sixth power, and solar-wind ram pressure.",
+   "claimIds": [
+    "C01",
+    "C02"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "depater-lissauer-2e",
+     "locator": "Magnetopause pressure balance"
+    }
+   ]
+  },
+  {
+   "id": "k2",
+   "front": "Why does doubling surface field move the boundary only modestly?",
+   "back": "Standoff depends on the sixth root of field squared over pressure, giving about 26 percent growth.",
+   "claimIds": [
+    "C02"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "lissauer-depater-2019",
+     "locator": "Dipole field and magnetic pressure scaling"
+    }
+   ]
+  },
+  {
+   "id": "k3",
+   "front": "Where is Earth's quiet subsolar magnetopause?",
+   "back": "Near ten Earth radii, flaring at the flanks and stretching into a long magnetotail.",
+   "claimIds": [
+    "C03"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "carroll-ostlie-2e",
+     "locator": "Earth magnetopause and magnetotail"
+    }
+   ]
+  },
+  {
+   "id": "k4",
+   "front": "Why is Jupiter's magnetosphere rotation-driven?",
+   "back": "Fast rotation plus about a tonne per second of Io plasma inflates it to tens of Jupiter radii.",
+   "claimIds": [
+    "C04"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "openstax-astronomy-2e",
+     "locator": "Jupiter magnetosphere and Io plasma"
+    }
+   ]
+  },
+  {
+   "id": "k5",
+   "front": "What does dayside reconnection do?",
+   "back": "It merges interplanetary and planetary field lines, opening flux and driving convection and aurorae.",
+   "claimIds": [
+    "C05"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "depater-lissauer-2e",
+     "locator": "Dayside reconnection and convection"
+    }
+   ]
+  },
+  {
+   "id": "k6",
+   "front": "Which interplanetary field orientation drives storms most strongly?",
+   "back": "Sustained southward field, antiparallel to Earth's dayside field, reconnects most efficiently.",
+   "claimIds": [
+    "C06"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "lissauer-depater-2019",
+     "locator": "Southward interplanetary field and storms"
+    }
+   ]
+  },
+  {
+   "id": "k7",
+   "front": "Where do auroral ovals sit and why?",
+   "back": "Near 65-75 degrees magnetic latitude, where field lines map to plasma sheet and magnetopause.",
+   "claimIds": [
+    "C07"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "carroll-ostlie-2e",
+     "locator": "Aurorae and particle precipitation"
+    }
+   ]
+  },
+  {
+   "id": "k8",
+   "front": "What traps radiation-belt particles?",
+   "back": "Dipole-like field geometry: particles bounce between mirror points and drift around the planet.",
+   "claimIds": [
+    "C08"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "openstax-astronomy-2e",
+     "locator": "Radiation belts"
+    }
+   ]
+  },
+  {
+   "id": "k9",
+   "front": "How do Venus and Mars deflect the solar wind?",
+   "back": "Induced ionospheric currents pile up and drape the interplanetary field, forming an induced magnetosphere.",
+   "claimIds": [
+    "C09"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "depater-lissauer-2e",
+     "locator": "Induced magnetospheres at Venus and Mars"
+    }
+   ]
+  },
+  {
+   "id": "k10",
+   "front": "Why does a stronger field not guarantee less escape?",
+   "back": "Shielding low latitudes can coexist with polar-cap ion outflow along open field lines.",
+   "claimIds": [
+    "C10"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "lissauer-depater-2019",
+     "locator": "Magnetospheres and atmospheric escape"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "q1",
+   "question": "Solar-wind pressure rises tenfold. Earth's standoff distance shrinks by about:",
+   "options": [
+    "a factor near 1.5",
+    "a factor near ten",
+    "almost nothing",
+    "a factor near 3.2"
+   ],
+   "answerIndex": 0,
+   "explanation": "Distance scales as pressure to the minus one sixth, so tenfold pressure gives factor 10^(1/6) near 1.47.",
+   "claimIds": [
+    "C01",
+    "C02"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "depater-lissauer-2e",
+     "locator": "Magnetopause pressure balance"
+    }
+   ]
+  },
+  {
+   "id": "q2",
+   "question": "Jupiter's magnetosphere is mainly inflated by:",
+   "options": [
+    "Io plasma and rapid planetary rotation",
+    "Earth-like auroral precipitation only",
+    "a permanent bow shock at one radius",
+    "solar wind pressure alone at 5 AU from the Sun"
+   ],
+   "answerIndex": 0,
+   "explanation": "Io supplies plasma and fast rotation stresses field lines outward to tens of Jupiter radii.",
+   "claimIds": [
+    "C04"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "lissauer-depater-2019",
+     "locator": "Jupiter magnetosphere and Io plasma"
+    }
+   ]
+  },
+  {
+   "id": "q3",
+   "question": "Geomagnetic storms intensify most when interplanetary field is:",
+   "options": [
+    "exactly aligned with the wind flow",
+    "absent from the arriving plasma",
+    "northward for many consecutive hours",
+    "southward for many consecutive hours"
+   ],
+   "answerIndex": 3,
+   "explanation": "Southward field is antiparallel to Earth's dayside field and reconnects efficiently.",
+   "claimIds": [
+    "C06"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "carroll-ostlie-2e",
+     "locator": "Southward interplanetary field and storms"
+    }
+   ]
+  },
+  {
+   "id": "q4",
+   "question": "Venus deflects the solar wind chiefly through:",
+   "options": [
+    "a strong global dynamo dipole field",
+    "induced currents in its ionosphere",
+    "a dense ring system around the planet",
+    "permanent polar ice cap magnetism"
+   ],
+   "answerIndex": 1,
+   "explanation": "Without a global dynamo, ionospheric currents create an induced magnetosphere close to the atmosphere.",
+   "claimIds": [
+    "C09"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "openstax-astronomy-2e",
+     "locator": "Induced magnetospheres at Venus and Mars"
+    }
+   ]
+  },
+  {
+   "id": "q5",
+   "question": "Radiation-belt intensity can change by orders of magnitude in hours because:",
+   "options": [
+    "injection and wave scattering act quickly",
+    "the belts move inside the solid Earth",
+    "solar wind stops during geomagnetic storms",
+    "the dipole field reverses during storms"
+   ],
+   "answerIndex": 0,
+   "explanation": "Storm injections and wave-particle scattering rapidly populate or empty the belts.",
+   "claimIds": [
+    "C08"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "depater-lissauer-2e",
+     "locator": "Radiation belts"
+    }
+   ]
+  },
+  {
+   "id": "q6",
+   "question": "Mercury's small offset field means solar-wind plasma can:",
+   "options": [
+    "reverse Mercury's rotation over time",
+    "never approach the planetary surface",
+    "reach the surface during strong events",
+    "form a thick permanent atmosphere there"
+   ],
+   "answerIndex": 2,
+   "explanation": "A magnetopause only about 1.4 Mercury radii from the centre lets plasma reach the surface under high pressure.",
+   "claimIds": [
+    "C01",
+    "C10"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "lissauer-depater-2019",
+     "locator": "Magnetopause pressure balance"
+    }
+   ]
+  },
+  {
+   "id": "q7",
+   "question": "Upstream monitors give only tens of minutes of storm warning because:",
+   "options": [
+    "field orientation changes at the bow shock",
+    "they sit 1.5 million kilometres sunward",
+    "radio signals travel slower than plasma",
+    "ejections accelerate near Earth's orbit"
+   ],
+   "answerIndex": 1,
+   "explanation": "At typical wind speeds the plasma covers that distance in under an hour.",
+   "claimIds": [
+    "C11"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "carroll-ostlie-2e",
+     "locator": "Coronal mass ejections and geomagnetic storms"
+    }
+   ]
+  },
+  {
+   "id": "q8",
+   "question": "Auroral green emission at 557.7 nanometres comes from:",
+   "options": [
+    "thermal radiation from warm ocean water",
+    "scattered light from radiation belts",
+    "reflected sunlight off polar ice caps",
+    "excited atomic oxygen in upper air"
+   ],
+   "answerIndex": 3,
+   "explanation": "Precipitating electrons excite oxygen, which emits the characteristic green line.",
+   "claimIds": [
+    "C07"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "openstax-astronomy-2e",
+     "locator": "Aurorae and particle precipitation"
+    }
+   ]
+  }
+ ],
+ "coverage": [
+  {
+   "claimId": "C01",
+   "cardIds": [
+    "k1"
+   ],
+   "quizIds": [
+    "q1",
+    "q6"
+   ]
+  },
+  {
+   "claimId": "C02",
+   "cardIds": [
+    "k1",
+    "k2"
+   ],
+   "quizIds": [
+    "q1"
+   ]
+  },
+  {
+   "claimId": "C03",
+   "cardIds": [
+    "k3"
+   ],
+   "quizIds": []
+  },
+  {
+   "claimId": "C04",
+   "cardIds": [
+    "k4"
+   ],
+   "quizIds": [
+    "q2"
+   ]
+  },
+  {
+   "claimId": "C05",
+   "cardIds": [
+    "k5"
+   ],
+   "quizIds": []
+  },
+  {
+   "claimId": "C06",
+   "cardIds": [
+    "k6"
+   ],
+   "quizIds": [
+    "q3"
+   ]
+  },
+  {
+   "claimId": "C07",
+   "cardIds": [
+    "k7"
+   ],
+   "quizIds": [
+    "q8"
+   ]
+  },
+  {
+   "claimId": "C08",
+   "cardIds": [
+    "k8"
+   ],
+   "quizIds": [
+    "q5"
+   ]
+  },
+  {
+   "claimId": "C09",
+   "cardIds": [
+    "k9"
+   ],
+   "quizIds": [
+    "q4"
+   ]
+  },
+  {
+   "claimId": "C10",
+   "cardIds": [
+    "k10"
+   ],
+   "quizIds": [
+    "q6"
+   ]
+  },
+  {
+   "claimId": "C11",
+   "cardIds": [],
+   "quizIds": [
+    "q7"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "sourceId": "depater-lissauer-2e",
+   "note": "Magnetospheres, radiation belts and induced obstacles"
+  },
+  {
+   "sourceId": "lissauer-depater-2019",
+   "note": "Magnetospheric dynamics, escape and space weather"
+  },
+  {
+   "sourceId": "carroll-ostlie-2e",
+   "note": "Earth magnetosphere, aurorae and solar wind"
+  },
+  {
+   "sourceId": "openstax-astronomy-2e",
+   "note": "Planetary fields and solar activity"
+  }
+ ],
+ "datedFacts": [
+  {
+   "fact": "Upstream solar-wind monitors about 1.5 million kilometres sunward give tens of minutes of storm warning",
+   "asOf": "2019",
+   "sourceId": "lissauer-depater-2019"
+  },
+  {
+   "fact": "Mercury subsolar magnetopause about 1.4 Mercury radii from the centre, field offset northward by about a fifth of the radius",
+   "asOf": "2015",
+   "sourceId": "depater-lissauer-2e"
+  },
+  {
+   "fact": "Mars oxygen-ion escape estimated in the tens to hundreds of grams per second under typical conditions, rising during storms",
+   "asOf": "2019",
+   "sourceId": "lissauer-depater-2019"
+  },
+  {
+   "fact": "No direct measurement of a rocky exoplanet's global magnetic field had been made",
+   "asOf": "2019",
+   "sourceId": "lissauer-depater-2019"
+  }
+ ]
+}

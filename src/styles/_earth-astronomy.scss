@@ -1,0 +1,331 @@
+@use 'tokens' as *;
+
+// Earth/Astronomy (earth-astronomy.* hosts): hub, section index,
+// unit reading layer, diagrams, practice, flashcards, quiz, lecture.
+// Flat bordered cards and pill controls like the study hub; palette
+// and type only via tokens. The page itself is the centered column;
+// long citations/URLs/code wrap or scroll so nothing overflows at
+// phone widths.
+.ea-page {
+  width: min(100%, calc(64rem + 2 * #{$gutter}));
+  margin-inline: auto;
+  padding: $section-gap $gutter 3rem;
+  overflow-wrap: anywhere;
+
+  a {
+    overflow-wrap: anywhere;
+  }
+
+  button {
+    font: inherit;
+    cursor: pointer;
+  }
+
+  > * {
+    min-width: 0;
+    max-width: 100%;
+  }
+}
+
+.ea-header {
+  @include blueprint;
+  border: 1px solid $border;
+  border-radius: $radius;
+  padding: $card-pad;
+  margin-bottom: $section-gap;
+
+  h1 {
+    margin: 0.25rem 0 0.5rem;
+    font-size: clamp(1.75rem, 5vw, 2.75rem);
+  }
+
+  p {
+    margin: 0.25rem 0;
+    max-width: 72ch;
+  }
+}
+
+.ea-section-title {
+  margin: $section-gap 0;
+}
+
+.ea-eyebrow,
+.ea-meta {
+  font-family: $font-meta;
+  font-size: 0.8125rem;
+  color: $dim;
+  letter-spacing: 0.02em;
+}
+
+.ea-eyebrow {
+  text-transform: uppercase;
+  margin-block: 0;
+}
+
+.ea-alert {
+  background-color: $amber-bg;
+  color: $text;
+  border: 1px solid $amber;
+  border-radius: $radius-sm;
+  padding: 0.625rem 0.875rem;
+}
+
+.ea-card {
+  background-color: $surface;
+  border: 1px solid $border;
+  border-radius: $radius;
+  padding: $card-pad;
+  margin-bottom: $section-gap;
+  overflow-wrap: anywhere;
+
+  h2,
+  h3,
+  h4 {
+    margin: 0.375rem 0 0.5rem;
+  }
+
+  p {
+    max-width: 72ch;
+  }
+}
+
+.ea-question {
+  font-size: 1.125rem;
+  font-weight: 600;
+}
+
+.ea-invitation {
+  font-size: 1.125rem;
+}
+
+.ea-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  align-items: center;
+}
+
+.ea-button {
+  display: inline-block;
+  border: 1px solid $accent;
+  border-radius: $pill;
+  background-color: $accent;
+  color: $on-accent;
+  padding: 0.45rem 1rem;
+  text-decoration: none;
+  font-weight: 600;
+
+  &:disabled {
+    opacity: 0.55;
+    cursor: default;
+  }
+}
+
+.ea-button-ghost {
+  background-color: transparent;
+  color: $accent;
+}
+
+.ea-back {
+  font-family: $font-meta;
+  font-size: 0.875rem;
+}
+
+.ea-plans {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(16rem, 100%), 1fr));
+  gap: $section-gap;
+}
+
+.ea-search-controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  align-items: end;
+  margin-bottom: 0.75rem;
+}
+
+.ea-field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  flex: 1 1 16rem;
+  min-width: 0;
+
+  input {
+    font: inherit;
+    padding: 0.5rem 0.75rem;
+    border: 1px solid $border;
+    border-radius: $radius-sm;
+    background-color: $surface;
+    color: $text;
+    max-width: 100%;
+  }
+}
+
+.ea-check {
+  display: inline-flex;
+  gap: 0.4rem;
+  align-items: baseline;
+}
+
+.ea-unit-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+
+  li {
+    margin-bottom: 0.4rem;
+  }
+}
+
+.ea-unit-list-cards {
+  list-style: none;
+}
+
+.ea-bullets,
+.ea-sources,
+.ea-rubric {
+  margin: 0.5rem 0;
+  padding-left: 1.25rem;
+
+  li {
+    margin-bottom: 0.5rem;
+    max-width: 72ch;
+  }
+}
+
+.ea-rubric {
+  list-style: none;
+  padding-left: 0;
+}
+
+.ea-citation {
+  font-family: $font-meta;
+  font-size: 0.8125rem;
+  color: $dim;
+}
+
+.ea-diagram {
+  margin: 0 0 $section-gap;
+  border: 1px solid $border;
+  border-radius: $radius;
+  background-color: $surface;
+  padding: $card-pad;
+
+  figcaption {
+    margin-top: 0.75rem;
+    max-width: 72ch;
+  }
+}
+
+.ea-diagram-svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-width: 100%;
+}
+
+.ea-diagram-spec {
+  display: block;
+  margin-top: 0.5rem;
+  font-family: $font-meta;
+  font-size: 0.8125rem;
+  color: $dim;
+}
+
+.ea-code {
+  overflow-x: auto;
+  max-width: 100%;
+  background-color: $surface2;
+  border: 1px solid $border;
+  border-radius: $radius-sm;
+  padding: 1rem;
+  font-family: $font-meta;
+  font-size: 0.875rem;
+  line-height: 1.5;
+}
+
+.ea-video {
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  display: block;
+  margin-top: 0.5rem;
+  background-color: $surface2;
+}
+
+.ea-chapters {
+  margin: 0.75rem 0 0;
+  padding-left: 1.25rem;
+
+  li {
+    margin-bottom: 0.25rem;
+  }
+}
+
+.ea-chapter {
+  background: none;
+  border: none;
+  padding: 0;
+  color: $accent;
+  text-align: left;
+}
+
+.ea-flashcard {
+  border: 1px solid $border;
+  border-radius: $radius-sm;
+  background-color: $surface2;
+  padding: $card-pad;
+  margin-bottom: 0.75rem;
+}
+
+.ea-flashcard-text {
+  font-size: 1.125rem;
+  max-width: 72ch;
+}
+
+.ea-quiz-item {
+  border-top: 1px solid $border;
+  padding-top: 0.75rem;
+  margin-top: 0.75rem;
+}
+
+.ea-options {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  margin: 0.5rem 0;
+}
+
+.ea-option {
+  text-align: left;
+  border: 1px solid $border;
+  border-radius: $radius-sm;
+  background-color: $surface;
+  color: $text;
+  padding: 0.625rem 0.875rem;
+  max-width: 100%;
+  overflow-wrap: anywhere;
+}
+
+.ea-option-correct {
+  border-color: $teal;
+  background-color: $teal-bg;
+}
+
+.ea-option-wrong {
+  border-color: $red;
+  background-color: $red-bg;
+}
+
+.ea-explanation {
+  max-width: 72ch;
+}
+
+.ea-math {
+  .katex {
+    font-size: 1.05em;
+  }
+}

@@ -567,3 +567,30 @@ Workers via OpenNext. Canonical origin:
   quiz cue, disclosure absence, image rights, alt, host guards,
   noindex; rights + disclosure mutation-proven). Full detail:
   `docs/art.md`.
+
+## Earth & Astronomy
+
+- Earth/Astronomy at earth-astronomy.paulpan.net +
+  earth-astronomy.panpaul.com root (hub `/`, sections `/<section>`
+  earth-a…earth-j / astronomy-a…astronomy-i, units
+  `/<section>/<slug>` via the `[topic]`/`[topic]/[lesson]` host
+  dispatch; preview tree `/earth-astronomy/*` on dev/preview hosts
+  only); main/study/cooking/etch/writing/apologetics hosts 404 those
+  paths, earth-astronomy hosts 404 other apps' paths. Public
+  signed-out, noindex, sign-in only for progress. Progress reuses
+  section-keyed state under key `earth-astronomy` (assessment section
+  only — never in Study nav/hub/registry); `/api/state` is
+  surface-scoped. Content is typed JSON in
+  `src/lib/earth-astronomy/units/` + `sources.json` (generated index
+  via `scripts/gen-earth-astronomy-index.mjs`; sections/plans/counts/
+  hours derived, `astro-*` authoring ids normalized to
+  `astronomy-*`), server-rendered reading layer with KaTeX
+  htmlAndMathml strict for `$...$` spans, client islands for
+  search/progress/lecture/practice/cards/quiz. Lectures short/deep in
+  private R2 under `earth-astronomy/<unit>/` with `metadata.json`
+  sidecar, served via `/api/earth-astronomy-lecture/...` signed-token
+  like apologetics. Shared auth serves on earth-astronomy hosts;
+  Google SSO own project (`EARTH_ASTRONOMY_GOOGLE_*` — client ID plain
+  var in `wrangler.jsonc`, empty placeholder until console setup,
+  secret dashboard-only; inert until both set). Sites Hub + footer
+  domain-paired, not main nav. Full detail: `docs/earth-astronomy.md`.

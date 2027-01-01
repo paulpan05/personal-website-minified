@@ -9,6 +9,7 @@ import { googleCredentialsForHost } from '@/lib/study/google-credentials'
 import { assertAuthHost } from '@/lib/study/host-guard'
 import {
   apologeticsHomeHref,
+  earthAstronomyHomeHref,
   biologyBaseHref,
   etchHomeHref,
   geographyHomeHref,
@@ -74,7 +75,9 @@ export default async function Page({
                           ? literatureHomeHref(host)
                           : surface === 'physics'
                             ? physicsHomeHref(host)
-                            : '/'
+                            : surface === 'earth-astronomy'
+                              ? earthAstronomyHomeHref(host)
+                              : '/'
       }
       backLabel={
         cooking
@@ -99,7 +102,9 @@ export default async function Page({
                             ? 'Literature'
                             : surface === 'physics'
                               ? 'Physics'
-                              : 'Study'
+                              : surface === 'earth-astronomy'
+                                ? 'Earth & Astronomy'
+                                : 'Study'
       }
       mergePrompt={!cooking}
     >
@@ -137,12 +142,17 @@ export default async function Page({
                           env.ART_GOOGLE_CLIENT_ID &&
                             env.ART_GOOGLE_CLIENT_SECRET,
                         )
-                      : surface === 'physics'
+                      : surface === 'earth-astronomy'
                         ? Boolean(
-                            env.PHYSICS_GOOGLE_CLIENT_ID &&
-                              env.PHYSICS_GOOGLE_CLIENT_SECRET,
+                            env.EARTH_ASTRONOMY_GOOGLE_CLIENT_ID &&
+                              env.EARTH_ASTRONOMY_GOOGLE_CLIENT_SECRET,
                           )
-                        : googleCredentialsForHost(host, env) !== null
+                        : surface === 'physics'
+                          ? Boolean(
+                              env.PHYSICS_GOOGLE_CLIENT_ID &&
+                                env.PHYSICS_GOOGLE_CLIENT_SECRET,
+                            )
+                          : googleCredentialsForHost(host, env) !== null
           }
           surface={surface}
           next={next}

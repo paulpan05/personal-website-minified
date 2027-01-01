@@ -1,0 +1,781 @@
+{
+ "id": "AS74",
+ "slug": "galaxy-clusters-mass-estimators",
+ "title": "Galaxy clusters: virial/X-ray/lensing mass estimators",
+ "half": "astronomy",
+ "sectionId": "astronomy-g",
+ "sectionTitle": "G Galaxies & extragalactic",
+ "prereqs": [
+  "AS69"
+ ],
+ "accelerated": false,
+ "hours": 3.5,
+ "question": "How do we weigh a galaxy cluster, the largest gravitationally bound structures, and why do independent methods agree that most of the mass is not in galaxies or hot gas?",
+ "summary": "Clusters are weighed three ways: galaxy motions, hot X-ray gas in hydrostatic equilibrium, and gravitational lensing. Each estimator has distinct systematics, so their agreement on a large dark component is stronger than any single method.",
+ "entry": {
+  "invitation": "A rich galaxy cluster contains hundreds of galaxies moving at about a thousand kilometres per second, embedded in gas hot enough to glow in X-rays. Keeping that system bound requires far more gravity than the visible matter provides.",
+  "whyItMatters": "Clusters are the largest virialised objects and their mass function is a sensitive cosmological probe, but only if masses are calibrated. They also gave some of the earliest evidence for dark matter, from Zwicky's velocity dispersions in the 1930s to modern lensing maps.",
+  "shortAnswer": "Three estimators weigh the same potential well. Galaxy velocities give a virial mass, roughly three times sigma squared times radius divided by G, which for sigma of 1000 kilometres per second and radius 1 megaparsec is near 7 times 10 to the 14 solar masses. The hot intracluster gas, at 10 to the 7 to 10 to the 8 kelvin, sits in hydrostatic equilibrium, so its pressure gradient measures the enclosed mass directly from X-ray density and temperature profiles. Gravitational lensing measures projected mass with no equilibrium assumption at all, from the distortion or multiple imaging of background galaxies. All three agree within tens of percent for relaxed clusters, and all exceed the stellar mass by about a factor of fifty and the gas mass by about a factor of eight. The baryon fraction within the virial radius, near 15 percent, matches the cosmic value from the microwave background, which is itself a consistency check. Disagreements are diagnostic: merging clusters violate equilibrium, biasing virial and hydrostatic masses, while lensing sees all mass along the line of sight.",
+  "canSay": [
+   "Virial, hydrostatic, and lensing masses agree within tens of percent for relaxed clusters.",
+   "Hot gas outweighs stars in clusters by roughly a factor of five to ten.",
+   "The cluster baryon fraction near 15 percent matches the cosmic baryon fraction.",
+   "Lensing masses need no equilibrium assumption but measure projected mass."
+  ],
+  "shouldNotClaim": [
+   "That hydrostatic masses are unbiased for merging, unrelaxed clusters.",
+   "That lensing alone gives a three-dimensional mass without deprojection assumptions.",
+   "That cluster dark matter is inferred from one method with one systematic."
+  ],
+  "whereThisLands": "Clusters are dark-matter dominated by every independent estimator, and the remaining work is calibrating mass biases at the 10 percent level for cosmology."
+ },
+ "claims": [
+  {
+   "id": "C01",
+   "claim": "Virial mass scales as sigma squared times radius over G, reaching about 10¹⁵ solar masses for rich clusters."
+  },
+  {
+   "id": "C02",
+   "claim": "Intracluster gas at 10⁷-10⁸ K emits thermal bremsstrahlung X-rays and outweighs cluster stars severalfold."
+  },
+  {
+   "id": "C03",
+   "claim": "Hydrostatic equilibrium turns X-ray density and temperature gradients into an enclosed mass profile."
+  },
+  {
+   "id": "C04",
+   "claim": "Non-thermal pressure from turbulence and bulk motions biases hydrostatic masses low by typically 10-30 percent."
+  },
+  {
+   "id": "C05",
+   "claim": "Lensing measures projected surface density in units of the critical surface density for the lens geometry."
+  },
+  {
+   "id": "C06",
+   "claim": "Strong lensing arcs and multiple images pin the inner projected mass within the Einstein radius."
+  },
+  {
+   "id": "C07",
+   "claim": "Weak lensing shear averaged over many background galaxies maps mass to the virial radius and beyond."
+  },
+  {
+   "id": "C08",
+   "claim": "Cluster baryon fraction within r500 is about 0.15, close to the cosmic value."
+  },
+  {
+   "id": "C09",
+   "claim": "Galaxy velocity anisotropy and interloper contamination bias virial masses if unmodelled."
+  },
+  {
+   "id": "C10",
+   "claim": "Merging clusters show offsets between gas, galaxies, and lensing mass peaks."
+  },
+  {
+   "id": "C11",
+   "claim": "The cluster mass function depends exponentially on mass at the high end, making counts cosmology-sensitive."
+  },
+  {
+   "id": "C12",
+   "claim": "Mass calibration systematics, not counting statistics, limit cluster cosmology."
+  }
+ ],
+ "sections": [
+  {
+   "id": "mechanism",
+   "title": "Three ways to weigh a potential well",
+   "bullets": [
+    {
+     "text": "The virial theorem equates twice the kinetic energy to the magnitude of potential energy for a bound system in equilibrium. With galaxy velocity dispersion sigma and characteristic radius R, the mass is about 3 sigma squared R over G: sigma of 1000 kilometres per second and R of 1 megaparsec give roughly 7 times 10 to the 14 solar masses.",
+     "claimIds": [
+      "C01"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "sparke-gallagher-2e",
+       "locator": "chapters on galaxy clusters and intracluster medium"
+      }
+     ]
+    },
+    {
+     "text": "Intracluster gas is heated by infall shocks to 10 to the 7 to 10 to the 8 kelvin, 1 to 10 kiloelectronvolts, and radiates thermal bremsstrahlung with emissivity proportional to density squared. X-ray surface brightness therefore maps gas density, while the spectrum gives temperature, the two ingredients for a hydrostatic mass.",
+     "claimIds": [
+      "C02"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "mo-galaxy-formation",
+       "locator": "chapters on clusters and halo mass function"
+      }
+     ]
+    },
+    {
+     "text": "Hydrostatic equilibrium balances pressure gradient against gravity: dP/dr equals minus rho gas times G M(r) over r squared. For an ideal gas this becomes M(r) proportional to temperature times radius times the logarithmic slopes of density and temperature, measurable annulus by annulus from X-ray data.",
+     "claimIds": [
+      "C03"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "carroll-ostlie-2e",
+       "locator": "chapters on galaxies and clusters"
+      }
+     ]
+    },
+    {
+     "text": "Gravitational lensing deflects light by an angle set by projected mass, independent of whether the cluster is relaxed. The relevant scale is the critical surface density, c squared over 4 pi G times a ratio of angular-diameter distances, typically a few thousand solar masses per square parsec for cluster lenses.",
+     "claimIds": [
+      "C05"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "mo-galaxy-formation",
+       "locator": "chapters on clusters and gravitational lensing"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "evidence",
+   "title": "What the estimators find",
+   "bullets": [
+    {
+     "text": "Strong lensing produces arcs and multiple images of background galaxies within a few hundred kiloparsecs of cluster centres. The Einstein radius, where mean enclosed surface density equals the critical value, gives the projected mass inside it almost directly, often 10 to the 13 to a few times 10 to the 14 solar masses for the most massive clusters.",
+     "claimIds": [
+      "C06"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "mo-galaxy-formation",
+       "locator": "chapters on clusters and halo mass function"
+      }
+     ]
+    },
+    {
+     "text": "Weak lensing shear is only a few percent per background galaxy, so masses come from averaging shapes of thousands of galaxies in annuli. The resulting profiles extend past the virial radius and, stacked over many clusters, calibrate the mean mass of X-ray or optically selected samples.",
+     "claimIds": [
+      "C07"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "carroll-ostlie-2e",
+       "locator": "chapters on galaxies and clusters"
+      }
+     ]
+    },
+    {
+     "text": "Summing stars and gas inside r500, the radius enclosing mean density 500 times critical, gives a baryon fraction near 0.15, with gas contributing about 0.12 and stars about 0.02. That matches the cosmic baryon fraction inferred from the microwave background, as expected if clusters are fair samples.",
+     "claimIds": [
+      "C08"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "mo-galaxy-formation",
+       "locator": "chapters on clusters and halo mass function"
+      }
+     ]
+    },
+    {
+     "text": "In merging systems such as the Bullet Cluster, lensing mass peaks follow the galaxies while the X-ray gas lags behind, displaced by ram pressure during the collision. The offset shows the dominant mass component is collisionless, behaving like the galaxies rather than the gas.",
+     "claimIds": [
+      "C10"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "sparke-gallagher-2e",
+       "locator": "chapters on galaxy clusters and intracluster medium"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "quantitative",
+   "title": "Scales, radii, and error budgets",
+   "bullets": [
+    {
+     "text": "Cluster scales are conventionally quoted at overdensity radii: r500 near 1 megaparsec and r200 near 1.5 to 2 megaparsecs for a massive cluster, with masses M500 near 5 times 10 to the 14 and M200 near 10 to the 15 solar masses. Comparing masses at mismatched radii manufactures apparent disagreements.",
+     "claimIds": [
+      "C01"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "carroll-ostlie-2e",
+       "locator": "chapters on galaxies and clusters"
+      }
+     ]
+    },
+    {
+     "text": "Temperature and dispersion track mass through scaling relations: kT near 5 to 10 kiloelectronvolts and sigma near 800 to 1200 kilometres per second for rich clusters, with scatter of 10 to 20 percent at fixed mass. Self-similar gravity-only scaling predicts M proportional to T to the three-halves power, roughly obeyed with feedback-driven deviations at low mass.",
+     "claimIds": [
+      "C02"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "mo-galaxy-formation",
+       "locator": "chapters on clusters and scaling relations"
+      }
+     ]
+    },
+    {
+     "text": "Hydrostatic masses are biased low when turbulence, bulk flows, cosmic rays, or magnetic fields supply non-thermal pressure support, typically 10 to 30 percent in simulations, worse in mergers. Weak-lensing calibration of X-ray samples measures this bias statistically rather than assuming it away.",
+     "claimIds": [
+      "C04"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "sparke-gallagher-2e",
+       "locator": "chapters on galaxy clusters and intracluster medium"
+      }
+     ]
+    },
+    {
+     "text": "The high-mass end of the cluster mass function falls exponentially, so counts of the most massive clusters shift by factors of two for 10 percent changes in the fluctuation amplitude sigma8. That sensitivity is the cosmological prize, and why mass bias, not sample size, is the limiting error.",
+     "claimIds": [
+      "C11"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "mo-galaxy-formation",
+       "locator": "chapters on clusters and halo mass function"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "limits",
+   "title": "Biases and failure modes",
+   "bullets": [
+    {
+     "text": "Virial estimates suffer interloper galaxies projected into the cluster field, inflating sigma, and unknown orbital anisotropy, since only line-of-sight velocities are observed. Caustic methods using the escape-velocity envelope in projected phase space mitigate both, at the cost of modelling assumptions.",
+     "claimIds": [
+      "C09"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "binney-tremaine-2e",
+       "locator": "chapters on virial theorem and Jeans equations"
+      }
+     ]
+    },
+    {
+     "text": "Lensing measures all projected mass along the line of sight, so unrelated structures add noise and occasionally bias, and converting projected to three-dimensional mass assumes a profile shape such as NFW. Triaxial clusters viewed along their long axis appear overmassive to lensing and undermassive to hydrostatic methods.",
+     "claimIds": [
+      "C05"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "sparke-gallagher-2e",
+       "locator": "chapters on galaxy clusters and intracluster medium"
+      }
+     ]
+    },
+    {
+     "text": "Selection effects couple to every estimator: X-ray selection favours gas-rich, relaxed, cool-core systems, optical richness selection suffers projection, and Sunyaev-Zel'dovich selection is cleaner but still mass-proxy based. A mass function is only as good as its selection model.",
+     "claimIds": [
+      "C12"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "mo-galaxy-formation",
+       "locator": "chapters on clusters and halo mass function"
+      }
+     ]
+    },
+    {
+     "text": "None of these caveats rescues a baryons-only cluster: the shortfall is a factor of about seven relative to gas plus stars, while estimator biases are tens of percent and point in different directions for different methods. The dark component is required by the combination, not by any single measurement.",
+     "claimIds": [
+      "C08"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "carroll-ostlie-2e",
+       "locator": "chapters on galaxies and clusters"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "diagrams": [
+  {
+   "id": "d1",
+   "title": "Mass components within r500",
+   "kind": "budget",
+   "spec": "Stacked bar for a cluster with M500 = 5e14 solar masses: stars 1e13 (2 percent), hot gas 6e13 (12 percent), dark matter 4.3e14 (86 percent). Linear mass axis in solar masses with percentage labels; second bar shows cosmic baryon fraction 0.156 for comparison.",
+   "alt": "Gas outweighs stars severalfold, yet both together are only about 15 percent of cluster mass."
+  },
+  {
+   "id": "d2",
+   "title": "Hydrostatic mass profile from temperature and density slopes",
+   "kind": "profile",
+   "spec": "Plot radius 0.1 to 2 Mpc (log) versus enclosed mass 10^13 to 10^15 solar masses (log). Series computed from M(r) = -(kT r / G mu m_p)(d ln rho/d ln r + d ln T/d ln r) with kT = 8 keV falling to 5 keV, density slope -1 to -2.5; mark r500 and r200; shaded band plus/minus 20 percent for non-thermal pressure bias.",
+   "alt": "Enclosed mass grows with radius; hydrostatic estimates carry a systematic band from non-thermal pressure."
+  }
+ ],
+ "code": {
+  "language": "python",
+  "title": "Virial, hydrostatic, and Einstein-radius masses",
+  "code": "import numpy as np\nG=6.674e-11; Msun=1.989e30; Mpc=3.086e22; kpc=3.086e19; c=2.998e8\n# Virial mass\nsigma=1000e3; R=1.0*Mpc\nMvir=3*sigma**2*R/G/Msun\nprint(f'Virial mass = {Mvir:.2e} Msun')\n# Hydrostatic mass at r500: kT=8 keV, slopes sum -2.5\nkT=8*1.602e-16; mu=0.6; mp=1.673e-27; r=1.0*Mpc\nMh=-(kT*r/(G*mu*mp))*(-2.5)/Msun\nprint(f'Hydrostatic M(<1 Mpc) = {Mh:.2e} Msun')\n# Einstein radius mass: theta_E=30 arcsec, D_l=1 Gpc, D_s=2 Gpc, D_ls=1.2 Gpc (angular-diameter, approx)\ntheta=30/206265; Dl,Ds,Dls=1e3*Mpc,2e3*Mpc,1.2e3*Mpc\nSigma_crit=c**2/(4*np.pi*G)*Ds/(Dl*Dls)  # kg/m^2\nM_E=np.pi*(theta*Dl)**2*Sigma_crit/Msun\nprint(f'Sigma_crit = {Sigma_crit* (3.086e16)**2/Msun:.0f} Msun/pc^2')\nprint(f'M(<theta_E) = {M_E:.2e} Msun within {theta*Dl/kpc:.0f} kpc')",
+  "explanation": "Three independent estimators evaluated at cluster scales: virial from galaxy motions, hydrostatic from X-ray temperature and slopes, and projected lensing mass inside a 30 arcsecond Einstein radius."
+ },
+ "practice": {
+  "title": "Einstein-radius and lensing-mass calculation",
+  "prompt": "A cluster at angular-diameter distance D_l = 1.0 Gpc lenses a source at D_s = 2.0 Gpc with D_ls = 1.2 Gpc. The Einstein radius is 30 arcseconds. Compute the critical surface density in solar masses per square parsec and the projected mass enclosed within the Einstein radius, in solar masses. State the physical radius enclosed in kiloparsecs and one caveat in comparing this with a hydrostatic M500.",
+  "checker": {
+   "type": "numeric",
+   "expected": 184000000000000.0,
+   "tolerance": 30000000000000.0,
+   "unit": "solar masses"
+  },
+  "rubric": [
+   "Uses Sigma_crit = c^2/(4 pi G) x D_s/(D_l D_ls) with consistent units",
+   "Converts 30 arcseconds to radians and to a physical radius near 145 kpc",
+   "Computes enclosed projected mass pi (theta_E D_l)^2 Sigma_crit near 1.8e14 solar masses",
+   "Notes projected versus three-dimensional mass and mismatched radii as comparison caveats"
+  ],
+  "solution": "Sigma_crit = c^2/(4 pi G) x D_s/(D_l D_ls). With the given distances the distance factor is 2.0/(1.0 x 1.2) per Gpc, giving Sigma_crit near 2770 solar masses per square parsec. Theta_E = 30/206265 = 1.45e-4 rad, so the enclosed radius is theta_E D_l = 145 kpc. Enclosed projected mass = pi (145 kpc)^2 Sigma_crit, about 1.8e14 solar masses. Caveat: this is projected mass within 145 kpc, including line-of-sight structure, whereas hydrostatic M500 is a three-dimensional mass within roughly 1 Mpc; compare only after profile deprojection to a common radius."
+ },
+ "cards": [
+  {
+   "id": "k1",
+   "front": "Virial mass formula and typical rich-cluster value?",
+   "back": "M about 3 sigma^2 R/G; sigma 1000 km/s and R 1 Mpc give about 7e14 solar masses.",
+   "claimIds": [
+    "C01"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "sparke-gallagher-2e",
+     "locator": "chapters on galaxy clusters and intracluster medium"
+    }
+   ]
+  },
+  {
+   "id": "k2",
+   "front": "Why does X-ray brightness map gas density?",
+   "back": "Bremsstrahlung emissivity scales as density squared, so surface brightness traces density along the line of sight.",
+   "claimIds": [
+    "C02"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "mo-galaxy-formation",
+     "locator": "chapters on clusters and halo mass function"
+    }
+   ]
+  },
+  {
+   "id": "k3",
+   "front": "What two X-ray observables give a hydrostatic mass?",
+   "back": "Gas density profile from surface brightness and temperature profile from spectra, through their logarithmic slopes.",
+   "claimIds": [
+    "C03"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "carroll-ostlie-2e",
+     "locator": "chapters on galaxies and clusters"
+    }
+   ]
+  },
+  {
+   "id": "k4",
+   "front": "Why are hydrostatic masses biased low?",
+   "back": "Turbulence, bulk motions, and other non-thermal pressure support part of the weight, typically 10-30 percent.",
+   "claimIds": [
+    "C04"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "binney-tremaine-2e",
+     "locator": "chapters on virial theorem and Jeans equations"
+    }
+   ]
+  },
+  {
+   "id": "k5",
+   "front": "What is the critical surface density?",
+   "back": "Sigma_crit = c^2/(4 pi G) x D_s/(D_l D_ls), the surface density for strong lensing geometry.",
+   "claimIds": [
+    "C05"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "sparke-gallagher-2e",
+     "locator": "chapters on galaxy clusters and intracluster medium"
+    }
+   ]
+  },
+  {
+   "id": "k6",
+   "front": "What does the Einstein radius directly measure?",
+   "back": "Projected mass enclosed where mean surface density equals Sigma_crit.",
+   "claimIds": [
+    "C06"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "mo-galaxy-formation",
+     "locator": "chapters on clusters and halo mass function"
+    }
+   ]
+  },
+  {
+   "id": "k7",
+   "front": "How is weak lensing mass measured if shear per galaxy is tiny?",
+   "back": "Averaging shapes of thousands of background galaxies in annuli around the cluster.",
+   "claimIds": [
+    "C07"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "carroll-ostlie-2e",
+     "locator": "chapters on galaxies and clusters"
+    }
+   ]
+  },
+  {
+   "id": "k8",
+   "front": "What is the cluster baryon fraction and why does it matter?",
+   "back": "About 0.15 within r500, matching the cosmic value, so clusters are fair baryon samples.",
+   "claimIds": [
+    "C08"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "binney-tremaine-2e",
+     "locator": "chapters on virial theorem and Jeans equations"
+    }
+   ]
+  },
+  {
+   "id": "k9",
+   "front": "What biases virial masses from galaxy velocities?",
+   "back": "Interloper contamination inflating sigma and unknown orbital anisotropy.",
+   "claimIds": [
+    "C09"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "sparke-gallagher-2e",
+     "locator": "chapters on galaxy clusters and intracluster medium"
+    }
+   ]
+  },
+  {
+   "id": "k10",
+   "front": "What does the Bullet Cluster offset show?",
+   "back": "Lensing mass follows collisionless galaxies, not the ram-pressure-displaced gas.",
+   "claimIds": [
+    "C10"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "mo-galaxy-formation",
+     "locator": "chapters on clusters and halo mass function"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "q1",
+   "question": "Sigma of 1000 km/s and R of 1 Mpc give a virial mass near:",
+   "options": [
+    "7e13 solar masses",
+    "7e14 solar masses",
+    "7e15 solar masses",
+    "7e12 solar masses"
+   ],
+   "answerIndex": 1,
+   "explanation": "M = 3 sigma^2 R/G evaluates to about 7e14 solar masses.",
+   "claimIds": [
+    "C01"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "mo-galaxy-formation",
+     "locator": "chapters on clusters and halo mass function"
+    }
+   ]
+  },
+  {
+   "id": "q2",
+   "question": "Hydrostatic mass requires which pair of profiles?",
+   "options": [
+    "Colour and magnitude of galaxies",
+    "Shear and convergence maps",
+    "Radio flux and polarisation",
+    "Density and temperature of gas"
+   ],
+   "answerIndex": 3,
+   "explanation": "Pressure gradient needs density and temperature slopes.",
+   "claimIds": [
+    "C03"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "carroll-ostlie-2e",
+     "locator": "chapters on galaxies and clusters"
+    }
+   ]
+  },
+  {
+   "id": "q3",
+   "question": "Non-thermal pressure support makes hydrostatic masses:",
+   "options": [
+    "Independent of temperature",
+    "Biased high by a factor of six",
+    "Biased low by tens of percent",
+    "Exact for merging clusters"
+   ],
+   "answerIndex": 2,
+   "explanation": "Turbulence and bulk flows carry part of the support, so thermal-only masses underestimate.",
+   "claimIds": [
+    "C04"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "binney-tremaine-2e",
+     "locator": "chapters on virial theorem and Jeans equations"
+    }
+   ]
+  },
+  {
+   "id": "q4",
+   "question": "Within r500, the largest baryon component is:",
+   "options": [
+    "Hot intracluster gas",
+    "Cold molecular clouds",
+    "Cosmic-ray protons",
+    "Stars in galaxies"
+   ],
+   "answerIndex": 0,
+   "explanation": "Gas is about 12 percent of total mass versus about 2 percent in stars.",
+   "claimIds": [
+    "C08"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "sparke-gallagher-2e",
+     "locator": "chapters on galaxy clusters and intracluster medium"
+    }
+   ]
+  },
+  {
+   "id": "q5",
+   "question": "Lensing mass estimates assume equilibrium when:",
+   "options": [
+    "Always; gas must be relaxed",
+    "Only for weak lensing shear",
+    "Only inside the Einstein radius",
+    "Never; they measure projected mass"
+   ],
+   "answerIndex": 3,
+   "explanation": "Lensing needs no equilibrium, but deprojection assumes a profile.",
+   "claimIds": [
+    "C05"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "mo-galaxy-formation",
+     "locator": "chapters on clusters and halo mass function"
+    }
+   ]
+  },
+  {
+   "id": "q6",
+   "question": "Comparing M500 with mass inside a 145 kpc Einstein radius directly is wrong because:",
+   "options": [
+    "Lensing cannot measure mass",
+    "Radii and projection differ",
+    "X-rays do not trace gas",
+    "Clusters have no dark matter"
+   ],
+   "answerIndex": 1,
+   "explanation": "Projected inner mass and three-dimensional M500 are different quantities.",
+   "claimIds": [
+    "C06"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "carroll-ostlie-2e",
+     "locator": "chapters on galaxies and clusters"
+    }
+   ]
+  },
+  {
+   "id": "q7",
+   "question": "Cluster counts are cosmology-sensitive mainly because:",
+   "options": [
+    "The mass function falls exponentially",
+    "Clusters are easy to count exactly",
+    "Masses are known to 1 percent",
+    "Selection is perfectly complete"
+   ],
+   "answerIndex": 0,
+   "explanation": "Exponential tail amplifies small changes in fluctuation amplitude, so mass calibration systematics limit the probe.",
+   "claimIds": [
+    "C12",
+    "C11"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "mo-galaxy-formation",
+     "locator": "chapters on clusters and halo mass function"
+    }
+   ]
+  },
+  {
+   "id": "q8",
+   "question": "Interloper galaxies in a cluster field tend to:",
+   "options": [
+    "Reduce lensing shear to zero",
+    "Lower the measured dispersion",
+    "Raise the measured dispersion",
+    "Cool the intracluster gas"
+   ],
+   "answerIndex": 2,
+   "explanation": "Foreground and background galaxies broaden the velocity distribution.",
+   "claimIds": [
+    "C09"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "sparke-gallagher-2e",
+     "locator": "chapters on galaxy clusters and intracluster medium"
+    }
+   ]
+  }
+ ],
+ "coverage": [
+  {
+   "claimId": "C01",
+   "cardIds": [
+    "k1"
+   ],
+   "quizIds": [
+    "q1"
+   ]
+  },
+  {
+   "claimId": "C02",
+   "cardIds": [
+    "k2"
+   ],
+   "quizIds": []
+  },
+  {
+   "claimId": "C03",
+   "cardIds": [
+    "k3"
+   ],
+   "quizIds": [
+    "q2"
+   ]
+  },
+  {
+   "claimId": "C04",
+   "cardIds": [
+    "k4"
+   ],
+   "quizIds": [
+    "q3"
+   ]
+  },
+  {
+   "claimId": "C05",
+   "cardIds": [
+    "k5"
+   ],
+   "quizIds": [
+    "q5"
+   ]
+  },
+  {
+   "claimId": "C06",
+   "cardIds": [
+    "k6"
+   ],
+   "quizIds": [
+    "q6"
+   ]
+  },
+  {
+   "claimId": "C07",
+   "cardIds": [
+    "k7"
+   ],
+   "quizIds": []
+  },
+  {
+   "claimId": "C08",
+   "cardIds": [
+    "k8"
+   ],
+   "quizIds": [
+    "q4"
+   ]
+  },
+  {
+   "claimId": "C09",
+   "cardIds": [
+    "k9"
+   ],
+   "quizIds": [
+    "q8"
+   ]
+  },
+  {
+   "claimId": "C10",
+   "cardIds": [
+    "k10"
+   ],
+   "quizIds": []
+  },
+  {
+   "claimId": "C11",
+   "cardIds": [],
+   "quizIds": [
+    "q7"
+   ]
+  },
+  {
+   "claimId": "C12",
+   "cardIds": [],
+   "quizIds": [
+    "q7"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "sourceId": "sparke-gallagher-2e",
+   "note": "Cluster structure, gas, and mass estimators."
+  },
+  {
+   "sourceId": "mo-galaxy-formation",
+   "note": "Cluster cosmology and scaling relations."
+  },
+  {
+   "sourceId": "carroll-ostlie-2e",
+   "note": "Undergraduate virial and X-ray treatment."
+  },
+  {
+   "sourceId": "binney-tremaine-2e",
+   "note": "Dynamical estimator foundations."
+  },
+  {
+   "sourceId": "planck-2018-vi",
+   "note": "Cosmic baryon fraction for the fair-sample comparison."
+  }
+ ],
+ "datedFacts": [
+  {
+   "fact": "Planck 2018 cosmic baryon fraction Omega_b/Omega_m is about 0.156 under base LambdaCDM",
+   "asOf": "2020 (Planck 2018 results VI)",
+   "sourceId": "planck-2018-vi"
+  }
+ ]
+}

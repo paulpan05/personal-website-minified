@@ -4,6 +4,7 @@ import {
   isBiologyHost,
   isArtHost,
   isCookingHost,
+  isEarthAstronomyHost,
   isEtchHost,
   isGeographyHost,
   isHistoryHost,
@@ -46,6 +47,7 @@ export default async function robots(): Promise<MetadataRoute.Robots> {
     isLiteratureHost(host) ||
     isArtHost(host) ||
     isFaithTechHost(host) ||
+    isEarthAstronomyHost(host) ||
     isPhysicsHost(host)
   ) {
     // Public-but-noindex surfaces: crawling allowed so the

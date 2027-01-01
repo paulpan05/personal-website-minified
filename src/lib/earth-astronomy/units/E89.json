@@ -1,0 +1,790 @@
+{
+ "id": "E89",
+ "slug": "earth-resources-ore-fossil-fuel-geothermal",
+ "title": "Earth resources: ore, fossil-fuel, geothermal geology",
+ "half": "earth",
+ "sectionId": "earth-j",
+ "sectionTitle": "J. Geochemistry, resources, planetary interface, capstone",
+ "prereqs": [
+  "E14",
+  "E16",
+  "E27"
+ ],
+ "accelerated": false,
+ "hours": 3,
+ "question": "What geologic processes concentrate metals, hydrocarbons, and heat into deposits worth extracting, and how are their sizes estimated?",
+ "summary": "Ore deposits, oil and gas accumulations, coal seams, and geothermal fields are all products of concentration: fluids, heat, burial, and structure focusing dispersed material. Grade, tonnage, reserves, and resources are distinct quantities, and every estimate carries geologic uncertainty that drilling progressively reduces.",
+ "entry": {
+  "invitation": "Average crust contains a few parts per million of copper \u2014 useless. A porphyry deposit contains a billion tonnes at half a percent \u2014 a mine. This unit explains the concentrating machinery between those numbers.",
+  "whyItMatters": "Resource geology connects plate tectonics, sedimentation, and fluid flow to the material basis of industry and energy. It also teaches estimation discipline: the difference between a resource and a reserve is economic and legal, not just geologic, and confusing them misleads everyone.",
+  "shortAnswer": "Metals concentrate when hot fluids leach them from large rock volumes and precipitate them in small ones, as in porphyry copper systems above subduction zones, volcanogenic massive sulfides on the seafloor, and sediment-hosted lead-zinc deposits. Other deposits form by magmatic segregation, residual weathering, placer sorting, or chemical precipitation from seawater, as in banded iron formations. Oil and gas form when buried organic matter is heated into the oil and gas windows, migrates buoyantly through permeable rock, and is trapped beneath a seal in a structural or stratigraphic trap; coal forms from peat buried and progressively coalified. Geothermal resources tap heat conducted from depth or carried by magmatic systems, produced as steam or hot water. Deposit size is stated as grade and tonnage; reserves are the part demonstrably extractable under current conditions, resources the broader geologic inventory. Decline curves, material balance, and drilling density quantify uncertainty, which is largest exactly where decisions matter most \u2014 before production begins.",
+  "canSay": [
+   "Ore formation is a concentration process requiring source, transport fluid, trap, and precipitation trigger.",
+   "Reserves are an economic subset of resources, not a synonym for total geologic inventory.",
+   "Hydrocarbon accumulation requires source rock, maturation, migration, reservoir, seal, and trap timing.",
+   "Geothermal quality depends on temperature, permeability, and fluid recharge, not heat alone."
+  ],
+  "shouldNotClaim": [
+   "That a reported resource tonnage is guaranteed extractable or profitable.",
+   "That industry resource estimates are neutral science without commercial interest; provenance must be stated.",
+   "That finding a deposit type in one tectonic setting guarantees it in another."
+  ],
+  "whereThisLands": "Deposits are where Earth processes focused value; estimating them honestly means separating geologic inventory from economic reserve and stating uncertainty at every step."
+ },
+ "claims": [
+  {
+   "id": "C01",
+   "claim": "Ore deposits form by concentration processes combining a metal source, transport medium, depositional trap, and precipitation trigger."
+  },
+  {
+   "id": "C02",
+   "claim": "Porphyry copper systems form from magmatic-hydrothermal fluids above subduction zones and supply most of the world's copper."
+  },
+  {
+   "id": "C03",
+   "claim": "Volcanogenic massive sulfide and sediment-hosted deposits precipitate metals where hydrothermal fluids meet cold seawater or reactive sediments."
+  },
+  {
+   "id": "C04",
+   "claim": "Banded iron formations record chemical precipitation from ancient oceans and dominate global iron resources."
+  },
+  {
+   "id": "C05",
+   "claim": "Grade and tonnage describe a deposit; reserves are the economically extractable subset of the broader resource inventory."
+  },
+  {
+   "id": "C06",
+   "claim": "Oil and gas generation requires organic-rich source rock heated through the oil window, roughly 60\u2013150 \u00b0C, over geologic time."
+  },
+  {
+   "id": "C07",
+   "claim": "Hydrocarbon traps require reservoir rock, impermeable seal, and trap formation before or during migration."
+  },
+  {
+   "id": "C08",
+   "claim": "Coal rank increases with burial temperature and time, from peat through lignite and bituminous coal to anthracite."
+  },
+  {
+   "id": "C09",
+   "claim": "Unconventional shale resources hold hydrocarbons in the source rock itself and require hydraulic fracturing to produce."
+  },
+  {
+   "id": "C10",
+   "claim": "Geothermal resources combine heat, permeability, and fluid; high-enthalpy fields are tied to magmatic or rift settings."
+  },
+  {
+   "id": "C11",
+   "claim": "Production decline curves and material balance estimate recoverable volumes, with uncertainty shrinking as drilling and production data accumulate."
+  }
+ ],
+ "sections": [
+  {
+   "id": "mechanism",
+   "title": "How metals concentrate",
+   "bullets": [
+    {
+     "text": "Every hydrothermal ore system needs four ingredients: a metal source leached from magma or rock, a hot fluid to carry metals as chloride or sulfide complexes, a pathway of fractures or permeable beds, and a trigger \u2014 cooling, mixing, boiling, or reaction with wall rock \u2014 that precipitates sulfides or oxides. Missing any ingredient, the same fluids leave only alteration, not ore.",
+     "claimIds": [
+      "C01"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "robb-ore-2e",
+       "locator": "chapters on ore-forming processes and fluid flow"
+      }
+     ]
+    },
+    {
+     "text": "Porphyry copper deposits form when water-rich magma intrudes shallow crust above a subduction zone and exsolves metal-bearing fluid, veining and altering cubic kilometres of rock at grades near 0.3 to 1 percent copper, often with molybdenum and gold. Their huge tonnage at low grade, mined by open pit, supplies the majority of world copper production.",
+     "claimIds": [
+      "C02"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "robb-ore-2e",
+       "locator": "chapters on porphyry and magmatic-hydrothermal systems"
+      }
+     ]
+    },
+    {
+     "text": "At mid-ocean ridges and volcanic arcs, seawater circulated through hot crust returns as black-smoker fluid and precipitates copper, zinc, and lead sulfides on mixing with cold seawater, building volcanogenic massive sulfide mounds. In sedimentary basins, basinal brines precipitated lead-zinc ores where they met reduced sulfur, forming the large sediment-hosted deposits of several continents.",
+     "claimIds": [
+      "C03"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "robb-ore-2e",
+       "locator": "chapters on seafloor and sediment-hosted mineralisation"
+      }
+     ]
+    },
+    {
+     "text": "Banded iron formations, deposited mainly between about 2.5 and 1.8 billion years ago, precipitated iron oxides and silica from oceans that carried dissolved ferrous iron before and during oxygenation. Later enrichment upgraded some to ores above sixty percent iron. They remain the dominant iron resource and a direct product of early ocean chemistry.",
+     "claimIds": [
+      "C04"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "marshak-earth-7e",
+       "locator": "chapters on Earth history and resources"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "evidence",
+   "title": "Fossil fuels: generation, migration, trapping",
+   "bullets": [
+    {
+     "text": "Oil and gas begin as kerogen in organic-rich mudrocks. Burial heating cracks kerogen to oil mainly between about 60 and 150 \u00b0C \u2014 the oil window \u2014 and to gas at higher temperatures, with time substituting partly for temperature. Source rocks that never heated enough stay immature; those heated too far are spent, so basin thermal history controls prospectivity.",
+     "claimIds": [
+      "C06"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "earle-physical-geology-2e",
+       "locator": "chapters on fossil fuels and sedimentary basins"
+      }
+     ]
+    },
+    {
+     "text": "Generated hydrocarbons are less dense than formation water and migrate buoyantly through permeable carrier beds until stopped by an impermeable seal \u2014 shale, salt, or tight carbonate \u2014 in a structural trap such as an anticline or fault block, or a stratigraphic trap such as a pinch-out reef. Trap must exist before migration finishes, or the charge disperses.",
+     "claimIds": [
+      "C07"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "marshak-earth-7e",
+       "locator": "chapters on sedimentary basins and energy resources"
+      }
+     ]
+    },
+    {
+     "text": "Coal forms where peat accumulates faster than it decays in waterlogged lowlands, then burial drives off water and volatiles, raising carbon content from peat through lignite and bituminous coal to anthracite. Rank records maximum temperature experienced, so coal measures also serve as paleothermometers for basin burial history.",
+     "claimIds": [
+      "C08"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "earle-physical-geology-2e",
+       "locator": "chapters on coal and energy resources"
+      }
+     ]
+    },
+    {
+     "text": "Shale oil and gas remain in or near the source rock, held in nanopores and adsorbed on kerogen, with permeability so low that horizontal drilling and hydraulic fracturing are needed to produce them. The resource in place can be enormous while the recoverable fraction stays modest and well-dependent \u2014 a distinction estimates must keep explicit.",
+     "claimIds": [
+      "C09"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "usgs",
+       "locator": "energy resource assessments, unconventional oil and gas"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "quantitative",
+   "title": "Geothermal systems and estimation discipline",
+   "bullets": [
+    {
+     "text": "Geothermal resources require heat, permeability, and fluid recharge together. High-enthalpy fields above about 180 \u00b0C, tied to magmatic arcs and rifts, drive steam turbines; moderate-temperature resources serve binary plants and direct heating. A hot but impermeable rock mass is a heat resource only if fractures can be created and sustained, the premise of enhanced geothermal systems.",
+     "claimIds": [
+      "C10"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "usgs",
+       "locator": "geothermal resource assessments"
+      }
+     ]
+    },
+    {
+     "text": "Grade-tonnage reporting states average grade above a cutoff and the tonnage above it; raising the cutoff raises grade and lowers tonnage along a predictable curve. Reserves are that part of the resource demonstrated extractable under current prices, technology, and permits; resources include inferred and uneconomic material. The two numbers answer different questions and are not interchangeable.",
+     "claimIds": [
+      "C05"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "robb-ore-2e",
+       "locator": "chapters on mineral economics and reserve definition"
+      }
+     ]
+    },
+    {
+     "text": "Production from a well or field typically declines as pressure falls and water or gas breakthrough rises; Arps decline curves fit rate against time to estimate ultimate recovery. Early fits are notoriously optimistic when decline exponent is unconstrained, so assessed recoverable volumes widen or narrow with production history and drilling density.",
+     "claimIds": [
+      "C11"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "usgs",
+       "locator": "oil and gas resource assessment methodology"
+      }
+     ]
+    },
+    {
+     "text": "Exploration integrates geologic mapping, geochemistry, gravity, magnetics, seismic imaging, and drilling, each stage reducing uncertainty at rising cost. Because industry funds most resource data, provenance and commercial interest must be stated when estimates are cited, and public assessments by agencies such as the USGS provide the checkable baseline.",
+     "claimIds": [
+      "C05",
+      "C11"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "usgs",
+       "locator": "National Geologic Map Database and resource assessments"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "limits",
+   "title": "Limits, byproducts, and boundaries",
+   "bullets": [
+    {
+     "text": "Most metals arrive as byproducts or co-products \u2014 cobalt from nickel and copper ores, indium from zinc, rare earths from iron or phosphate \u2014 so supply responds to host-metal economics, not only to the element's own price. Critical-mineral analysis that ignores deposit geology overstates how fast supply can respond.",
+     "claimIds": [
+      "C01",
+      "C05"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "robb-ore-2e",
+       "locator": "chapters on ore deposit types and byproducts"
+      }
+     ]
+    },
+    {
+     "text": "Extraction leaves waste rock, tailings, and acid drainage where sulfides oxidise, and geothermal and hydrocarbon production can induce seismicity through fluid injection or withdrawal. These are physical consequences of the same fluid-rock systems that formed the deposits, and they belong in any complete resource account even though management choices sit elsewhere.",
+     "claimIds": [
+      "C01",
+      "C10"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "robb-ore-2e",
+       "locator": "chapters on ore deposits, waste, and tailings"
+      },
+      {
+       "sourceId": "usgs",
+       "locator": "earthquake and induced-seismicity resources"
+      }
+     ]
+    },
+    {
+     "text": "Depletion is grade decline more than absolute exhaustion for most metals: crustal abundance is vast, but energy and waste per unit metal rise as grade falls. For fossil fuels, the binding constraint assessed in climate science is cumulative emissions, not geologic scarcity of carbon in the ground.",
+     "claimIds": [
+      "C05"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "robb-ore-2e",
+       "locator": "chapters on mineral economics and grade decline"
+      },
+      {
+       "sourceId": "ipcc-ar6",
+       "locator": "AR6 WG1 ch. 5, fossil carbon reservoirs"
+      }
+     ]
+    },
+    {
+     "text": "This unit treats resource geology: how deposits form and how volumes are estimated. Market forecasting, energy-policy choice, and environmental regulation belong to economics and environment treatments. Keeping the geologic estimate separate from the policy argument is what makes the estimate usable by all sides.",
+     "claimIds": [
+      "C05",
+      "C11"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "robb-ore-2e",
+       "locator": "chapters on resources and society"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "diagrams": [
+  {
+   "id": "d1",
+   "title": "Porphyry copper system cross-section",
+   "kind": "cross-section",
+   "spec": "Cross-section 0-6 km wide, 0-4 km deep, north arrow and scale bar. Central porphyry intrusion stock, surrounding potassic alteration core with 0.5% Cu grade shell, phyllic halo, propylitic outer zone, stockwork veining density decreasing outward, volcanic edifice above, water table and supergene enrichment blanket near surface. Annotate fluid exsolution from magma and precipitation on cooling.",
+   "alt": "A shallow intrusion exsolves metal-bearing fluid that veins and alters a large rock volume, creating low-grade, high-tonnage copper ore."
+  },
+  {
+   "id": "d2",
+   "title": "Grade-tonnage and reserve-resource relation",
+   "kind": "plot",
+   "spec": "Dual plot: left, tonnage (Mt, log scale declared) versus cutoff grade (% Cu, 0.1-1.0) computed from a lognormal grade distribution with median 0.35% and total 2000 Mt; right, nested boxes showing resource inventory containing indicated and measured subsets and the smaller reserve subset after economic filters. Annotate that raising cutoff raises grade and lowers tonnage.",
+   "alt": "Higher cutoff grades mean higher average grade but lower tonnage, and reserves are the economically filtered subset of resources."
+  }
+ ],
+ "code": {
+  "language": "python",
+  "title": "Decline-curve recoverable volume estimate",
+  "code": "import math\n# Arps hyperbolic decline: q(t) = qi / (1 + b*Di*t)^(1/b)\nqi, Di, b = 1000.0, 0.08, 0.8   # barrels/day, per month, exponent\ndef rate(t): return qi / (1 + b*Di*t) ** (1/b)\nfor t in (0, 6, 12, 24, 60):\n    print(f'month {t:3d}: {rate(t):7.1f} bbl/day')\n# Cumulative production to economic limit 50 bbl/day, numeric integral\ndt, t, cum = 0.01, 0.0, 0.0\nwhile rate(t) > 50:\n    cum += rate(t) * 30.44 * dt\n    t += dt\nprint(f'Economic life {t:.0f} months, recoverable {cum/1e6:.2f} MMbbl')\n# Sensitivity to decline exponent\nfor bb in (0.5, 0.8, 1.2):\n    b = bb; t, cum = 0.0, 0.0\n    while rate(t) > 50:\n        cum += rate(t) * 30.44 * dt; t += dt\n    print(f'  b={bb}: life {t:.0f} months, {cum/1e6:.2f} MMbbl')",
+  "explanation": "Integrating the Arps decline curve to the 50 bbl/day economic limit gives a 156-month life and 0.86 MMbbl recoverable at b = 0.8. The exponent dominates the estimate: b = 0.5 gives 87 months and 0.59 MMbbl, while b = 1.2 gives 369 months and 1.56 MMbbl, which is why early estimates with unconstrained b are unreliable."
+ },
+ "practice": {
+  "title": "Reserve estimate from pinned deposit data",
+  "prompt": "Pinned data: an orebody contains 400 Mt at average grade 0.60% Cu above a 0.30% cutoff. Metallurgical recovery is 85%. Of the total resource, 60% is classified measured plus indicated, and economic filters (price, permits, costs) pass 75% of that classified portion as reserves. (a) Compute contained copper metal in Mt. (b) Compute recoverable copper if all resource were mined. (c) Compute reserve tonnage in Mt and its contained copper assuming the same grade. (d) State why reserve metal is far less than contained metal.",
+  "checker": {
+   "type": "numeric",
+   "expected": 180,
+   "tolerance": 2,
+   "unit": "Mt reserve tonnage"
+  },
+  "rubric": [
+   "Contained metal computed as 400 \u00d7 0.006 = 2.4 Mt Cu",
+   "Recoverable metal computed as 2.4 \u00d7 0.85 = 2.04 Mt Cu",
+   "Reserve tonnage computed as 400 \u00d7 0.60 \u00d7 0.75 = 180 Mt, containing 1.08 Mt Cu",
+   "Explanation separates geologic confidence and economic filters from total inventory"
+  ],
+  "solution": "(a) 400 Mt \u00d7 0.0060 = 2.4 Mt Cu. (b) 2.4 \u00d7 0.85 = 2.04 Mt recoverable if everything were mined. (c) Reserve tonnage = 400 \u00d7 0.60 \u00d7 0.75 = 180 Mt, containing 180 \u00d7 0.006 = 1.08 Mt Cu. (d) Reserves exclude inferred material lacking geologic confidence and material failing economic or permitting filters, so reserve metal is a subset of contained metal by design, not by geologic absence."
+ },
+ "cards": [
+  {
+   "id": "k1",
+   "front": "Four ingredients of a hydrothermal ore system?",
+   "back": "Metal source, hot transport fluid, permeable pathway, and a precipitation trigger such as cooling, mixing, boiling, or wall-rock reaction.",
+   "claimIds": [
+    "C01"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "robb-ore-2e",
+     "locator": "ore-forming processes"
+    }
+   ]
+  },
+  {
+   "id": "k2",
+   "front": "Where do porphyry copper deposits form and at what grade?",
+   "back": "Above subduction zones where shallow water-rich intrusions exsolve metal fluids; typically 0.3\u20131% Cu over huge tonnages.",
+   "claimIds": [
+    "C02"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "robb-ore-2e",
+     "locator": "porphyry systems"
+    }
+   ]
+  },
+  {
+   "id": "k3",
+   "front": "How do black-smoker sulfide deposits precipitate?",
+   "back": "Hot metal-bearing fluid mixes with cold seawater at vents, dropping sulfide solubility and building massive sulfide mounds.",
+   "claimIds": [
+    "C03"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "robb-ore-2e",
+     "locator": "seafloor mineralisation"
+    }
+   ]
+  },
+  {
+   "id": "k4",
+   "front": "When did banded iron formations mainly deposit, and why?",
+   "back": "About 2.5\u20131.8 billion years ago, as dissolved iron in oceans precipitated during progressive oxygenation.",
+   "claimIds": [
+    "C04"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "marshak-earth-7e",
+     "locator": "Earth history"
+    }
+   ]
+  },
+  {
+   "id": "k5",
+   "front": "Reserves versus resources: the distinction?",
+   "back": "Resources are the geologic inventory; reserves are the subset demonstrated extractable under current price, technology, and permits.",
+   "claimIds": [
+    "C05"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "robb-ore-2e",
+     "locator": "reserve definition"
+    }
+   ]
+  },
+  {
+   "id": "k6",
+   "front": "What temperature range defines the oil window?",
+   "back": "Roughly 60\u2013150 \u00b0C, where kerogen cracks to oil; hotter conditions generate gas, cooler conditions leave source rock immature.",
+   "claimIds": [
+    "C06"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "earle-physical-geology-2e",
+     "locator": "fossil fuels"
+    }
+   ]
+  },
+  {
+   "id": "k7",
+   "front": "Four requirements for a hydrocarbon accumulation?",
+   "back": "Organic-rich source rock, maturation heating, migration pathway, and a reservoir-seal trap formed before migration ends.",
+   "claimIds": [
+    "C06",
+    "C07"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "marshak-earth-7e",
+     "locator": "energy resources"
+    }
+   ]
+  },
+  {
+   "id": "k8",
+   "front": "What does coal rank record?",
+   "back": "Maximum burial temperature and time, progressing peat to lignite, bituminous coal, and anthracite with rising carbon content.",
+   "claimIds": [
+    "C08"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "earle-physical-geology-2e",
+     "locator": "coal"
+    }
+   ]
+  },
+  {
+   "id": "k9",
+   "front": "Why does shale production need fracturing?",
+   "back": "Hydrocarbons sit in nanopores of the source rock itself with extremely low permeability, so horizontal wells and fractures create flow paths.",
+   "claimIds": [
+    "C09"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "usgs",
+     "locator": "unconventional assessments"
+    }
+   ]
+  },
+  {
+   "id": "k10",
+   "front": "Three requirements for a geothermal resource?",
+   "back": "Heat, permeability, and fluid recharge together; hot impermeable rock alone is not yet a producible resource.",
+   "claimIds": [
+    "C10"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "usgs",
+     "locator": "geothermal assessments"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "q1",
+   "question": "Porphyry copper deposits are characteristically:",
+   "options": [
+    "Small, very high grade, in ancient shields",
+    "Huge tonnage, low grade, above subduction zones",
+    "Formed only on the deep ocean floor today",
+    "Precipitated from evaporating desert lakes"
+   ],
+   "answerIndex": 1,
+   "explanation": "Magmatic-hydrothermal systems above subduction zones make bulk low-grade ore.",
+   "claimIds": [
+    "C02"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "robb-ore-2e",
+     "locator": "porphyry"
+    }
+   ]
+  },
+  {
+   "id": "q2",
+   "question": "A reserve, as distinct from a resource, is material that is:",
+   "options": [
+    "Geologically present regardless of economics",
+    "Inferred from geophysics without drilling",
+    "Extractable under current economic conditions",
+    "Deeper than current mining technology reaches"
+   ],
+   "answerIndex": 2,
+   "explanation": "Reserves pass economic, technological, and permitting filters.",
+   "claimIds": [
+    "C05"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "robb-ore-2e",
+     "locator": "reserves"
+    }
+   ]
+  },
+  {
+   "id": "q3",
+   "question": "The oil window corresponds approximately to temperatures of:",
+   "options": [
+    "60\u2013150 \u00b0C during deeper burial stages",
+    "0\u201330 \u00b0C during shallow burial stages",
+    "300\u2013450 \u00b0C during metamorphic stages",
+    "600\u2013900 \u00b0C during magmatic stages"
+   ],
+   "answerIndex": 0,
+   "explanation": "Kerogen cracks to oil mainly in that range.",
+   "claimIds": [
+    "C06"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "earle-physical-geology-2e",
+     "locator": "fossil fuels"
+    }
+   ]
+  },
+  {
+   "id": "q4",
+   "question": "A hydrocarbon trap fails if which element is missing?",
+   "options": [
+    "A nearby volcanic arc supplying heat flow",
+    "Ocean water covering the basin surface",
+    "Metamorphic basement beneath the basin",
+    "An impermeable seal above the reservoir"
+   ],
+   "answerIndex": 3,
+   "explanation": "Without a seal, buoyant hydrocarbons escape.",
+   "claimIds": [
+    "C07"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "marshak-earth-7e",
+     "locator": "basins"
+    }
+   ]
+  },
+  {
+   "id": "q5",
+   "question": "Banded iron formations are primarily a product of:",
+   "options": [
+    "Magmatic segregation in layered intrusions",
+    "Placer sorting in high-energy rivers",
+    "Chemical precipitation from ancient oceans",
+    "Residual weathering of tropical soils"
+   ],
+   "answerIndex": 2,
+   "explanation": "Dissolved ocean iron precipitated during oxygenation.",
+   "claimIds": [
+    "C04"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "marshak-earth-7e",
+     "locator": "history"
+    }
+   ]
+  },
+  {
+   "id": "q6",
+   "question": "Coal rank increases mainly with:",
+   "options": [
+    "Burial temperature sustained over time",
+    "Exposure to sunlight at the surface",
+    "Distance transported by rivers to sea",
+    "Salt content of the depositional water"
+   ],
+   "answerIndex": 0,
+   "explanation": "Heat and time drive coalification.",
+   "claimIds": [
+    "C08"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "earle-physical-geology-2e",
+     "locator": "coal"
+    }
+   ]
+  },
+  {
+   "id": "q7",
+   "question": "A high-enthalpy geothermal field requires, besides heat:",
+   "options": [
+    "A thick coal seam above the reservoir",
+    "Complete absence of any groundwater",
+    "Temperatures below one hundred degrees",
+    "Permeability and fluid recharge together"
+   ],
+   "answerIndex": 3,
+   "explanation": "Heat alone without flow paths is not producible.",
+   "claimIds": [
+    "C10"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "usgs",
+     "locator": "geothermal"
+    }
+   ]
+  },
+  {
+   "id": "q8",
+   "question": "Early decline-curve recovery estimates are uncertain mainly because:",
+   "options": [
+    "Production rates cannot be measured at all",
+    "The decline exponent is poorly constrained",
+    "Oil density changes during production",
+    "Wells always produce at constant rate"
+   ],
+   "answerIndex": 1,
+   "explanation": "Exponent choice strongly changes ultimate recovery.",
+   "claimIds": [
+    "C11"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "usgs",
+     "locator": "assessment methodology"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "sourceId": "robb-ore-2e",
+   "note": "Ore-forming processes, deposit types, and reserve concepts."
+  },
+  {
+   "sourceId": "earle-physical-geology-2e",
+   "note": "Open textbook treatment of fossil fuels, coal, and basins."
+  },
+  {
+   "sourceId": "marshak-earth-7e",
+   "note": "Basins, traps, banded iron formations, and energy context."
+  },
+  {
+   "sourceId": "usgs",
+   "note": "Public resource assessments and estimation methodology baseline."
+  },
+  {
+   "sourceId": "ipcc-ar6",
+   "note": "Fossil carbon reservoir context for depletion discussion."
+  }
+ ],
+ "datedFacts": [
+  {
+   "fact": "Porphyry systems supply the majority of world copper production, at typical grades near 0.3-1% Cu",
+   "asOf": "2020 (Robb, 2nd ed.)",
+   "sourceId": "robb-ore-2e"
+  },
+  {
+   "fact": "Banded iron formations were deposited mainly about 2.5-1.8 billion years ago and remain the dominant iron resource",
+   "asOf": "2022 (Marshak, 7th ed.)",
+   "sourceId": "marshak-earth-7e"
+  }
+ ],
+ "coverage": [
+  {
+   "claimId": "C01",
+   "cardIds": [
+    "k1"
+   ],
+   "quizIds": []
+  },
+  {
+   "claimId": "C02",
+   "cardIds": [
+    "k2"
+   ],
+   "quizIds": [
+    "q1"
+   ]
+  },
+  {
+   "claimId": "C03",
+   "cardIds": [
+    "k3"
+   ],
+   "quizIds": []
+  },
+  {
+   "claimId": "C04",
+   "cardIds": [
+    "k4"
+   ],
+   "quizIds": [
+    "q5"
+   ]
+  },
+  {
+   "claimId": "C05",
+   "cardIds": [
+    "k5"
+   ],
+   "quizIds": [
+    "q2"
+   ]
+  },
+  {
+   "claimId": "C06",
+   "cardIds": [
+    "k6",
+    "k7"
+   ],
+   "quizIds": [
+    "q3"
+   ]
+  },
+  {
+   "claimId": "C07",
+   "cardIds": [
+    "k7"
+   ],
+   "quizIds": [
+    "q4"
+   ]
+  },
+  {
+   "claimId": "C08",
+   "cardIds": [
+    "k8"
+   ],
+   "quizIds": [
+    "q6"
+   ]
+  },
+  {
+   "claimId": "C09",
+   "cardIds": [
+    "k9"
+   ],
+   "quizIds": []
+  },
+  {
+   "claimId": "C10",
+   "cardIds": [
+    "k10"
+   ],
+   "quizIds": [
+    "q7"
+   ]
+  },
+  {
+   "claimId": "C11",
+   "cardIds": [],
+   "quizIds": [
+    "q8"
+   ]
+  }
+ ]
+}

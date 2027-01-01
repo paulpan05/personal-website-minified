@@ -7,6 +7,7 @@ import { assertAuthHost } from '@/lib/study/host-guard'
 import {
   apologeticsHomeHref,
   biologyBaseHref,
+  earthAstronomyHomeHref,
   etchHomeHref,
   geographyHomeHref,
   artHomeHref,
@@ -65,7 +66,9 @@ export default async function Page() {
                           ? literatureHomeHref(host)
                           : surface === 'physics'
                             ? physicsHomeHref(host)
-                            : '/'
+                            : surface === 'earth-astronomy'
+                              ? earthAstronomyHomeHref(host)
+                              : '/'
       }
       backLabel={
         cooking
@@ -90,7 +93,9 @@ export default async function Page() {
                             ? 'Literature'
                             : surface === 'physics'
                               ? 'Physics'
-                              : 'Study'
+                              : surface === 'earth-astronomy'
+                                ? 'Earth & Astronomy'
+                                : 'Study'
       }
       mergePrompt={!cooking}
     >

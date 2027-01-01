@@ -251,6 +251,7 @@ export function SignInForm({
     | 'art'
     | 'history'
     | 'faithtech'
+    | 'earth-astronomy'
     | 'physics'
   /** Same-site path to land on after sign-in (validated server-side). */
   next?: string
@@ -394,9 +395,11 @@ export function SignInForm({
                 ? 'No account needed to read literature — signing in only saves and syncs your progress.'
               : surface === 'art'
                 ? 'No account needed to study art — signing in only saves and syncs your progress.'
-                : surface === 'physics'
-                  ? 'No account needed to study physics — progress saves in this browser signed out; signing in syncs it across devices and hosts.'
-                  : 'No account needed to study — signing in only saves and syncs your progress.'}{' '}
+              : surface === 'earth-astronomy'
+                ? 'No account needed for Earth & Astronomy units — signing in only saves and syncs your progress.'
+              : surface === 'physics'
+                ? 'No account needed to study physics — progress saves in this browser signed out; signing in syncs it across devices and hosts.'
+                : 'No account needed to study — signing in only saves and syncs your progress.'}{' '}
         <Link href="/privacy">Privacy Policy</Link>
       </p>
     </form>
@@ -423,6 +426,7 @@ export function SignUpForm({
     | 'art'
     | 'history'
     | 'faithtech'
+    | 'earth-astronomy'
     | 'physics'
   next?: string
 }) {
@@ -727,6 +731,7 @@ export function AccountPanel({
     | 'art'
     | 'history'
     | 'faithtech'
+    | 'earth-astronomy'
     | 'physics'
 } = {}) {
   const router = useRouter()
@@ -766,9 +771,11 @@ export function AccountPanel({
                   ? 'You are signed out. Geography units work without an account; progress is kept in this browser until you sign in.'
                 : surface === 'literature'
                   ? 'You are signed out. Literature modules work without an account; progress is kept in this browser until you sign in.'
-                  : surface === 'physics'
-                    ? 'You are signed out. Physics units work without an account; progress is kept in this browser until you sign in.'
-                    : 'You are signed out. Studying works without an account; progress is kept in this browser until you sign in.'}
+                : surface === 'earth-astronomy'
+                  ? 'You are signed out. Earth & Astronomy units work without an account; progress is kept in this browser until you sign in.'
+                : surface === 'physics'
+                  ? 'You are signed out. Physics units work without an account; progress is kept in this browser until you sign in.'
+                  : 'You are signed out. Studying works without an account; progress is kept in this browser until you sign in.'}
         </p>
         <p className="study-unit-meta">
           <Link href="/sign-in">Sign in</Link> ·{' '}

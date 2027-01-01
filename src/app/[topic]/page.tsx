@@ -13,10 +13,12 @@ import {
   etchHomeHref,
   isBiologyHost,
   isEtchHost,
+  isEarthAstronomyHost,
   isEtchServingHost,
   isGeographyHost,
   isMathHost,
   isWritingHost,
+  parentSiteForHost,
 } from '@/lib/study/hosts'
 
 export const dynamic = 'force-dynamic'
@@ -44,6 +46,17 @@ export async function generateMetadata({
       robots: { index: false, follow: false },
     }
   }
+  if (isEarthAstronomyHost(host)) {
+    const { sectionById } = await import('@/lib/earth-astronomy/content')
+    const section = sectionById(slug)
+    return {
+      title: section
+        ? `${section.title} · Earth & Astronomy`
+        : 'Earth & Astronomy',
+      robots: { index: false, follow: false },
+      alternates: { canonical: `/${slug}` },
+    }
+  }
   if (isEtchServingHost(host)) {
     const track = findTrack(slug)
     const title = track ? `${track.title} · Etch` : 'Etch'
@@ -69,8 +82,13 @@ export async function generateMetadata({
 }
 
 /**
- * One dynamic segment, two surfaces (Next requires one slug name
- * per dynamic level, and Etch lessons live at /<track>/<lesson>):
+ * One dynamic segment, several surfaces (Next requires one slug
+ * name per dynamic level, and Etch lessons live at
+ * /<track>/<lesson>):
+ * - Earth/Astronomy subdomains: /<section> is the section index
+ *   (earth-a … astronomy-i), resolved from the content registry;
+ *   unknown sections 404. Dev/previews serve it under
+ *   /earth-astronomy/<section> instead.
  * - Etch hosts (and dev/preview hosts): /<track> is the Etch
  *   track index, resolved from the track registry; unknown
  *   tracks 404.
@@ -100,6 +118,20 @@ export default async function Page({
     const section = biologySection(slug)
     if (!section || section.units.length === 0) notFound()
     return <BiologySectionPage base="/" section={section} />
+  }
+  if (isEarthAstronomyHost(host)) {
+    const { sectionById } = await import('@/lib/earth-astronomy/content')
+    const section = sectionById(slug)
+    if (!section) notFound()
+    const { EarthAstronomySectionPage } =
+      await import('@/components/EarthAstronomy/EarthAstronomyApp')
+    return (
+      <EarthAstronomySectionPage
+        section={section}
+        basePath=""
+        sitesHubHref={parentSiteForHost(host).href}
+      />
+    )
   }
   if (isEtchServingHost(host)) {
     const track = findTrack(slug)

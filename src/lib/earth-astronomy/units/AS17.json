@@ -1,0 +1,766 @@
+{
+ "id": "AS17",
+ "slug": "terrestrial-atmospheres-venus-earth-mars-divergence",
+ "title": "Terrestrial atmospheres: Venus/Earth/Mars divergence",
+ "half": "astronomy",
+ "sectionId": "astronomy-b",
+ "sectionTitle": "Solar system and planetary",
+ "prereqs": [
+  "AS16"
+ ],
+ "accelerated": false,
+ "hours": 3.5,
+ "question": "Three rocky planets started with similar ingredients; why did one become a furnace, one stay temperate, and one freeze and dry out?",
+ "summary": "Atmospheric fate is set by greenhouse physics, water feedbacks, carbon cycling, and escape. Venus ran away to a hot CO2 state, Earth stabilised through the carbonate-silicate cycle, and Mars lost air and water as its interior and dynamo faded.",
+ "entry": {
+  "invitation": "Venus, Earth, and Mars sit at different distances from the Sun, but distance alone does not explain their climates.",
+  "whyItMatters": "Each planet's air evolved with its interior: gases outgassed, water condensed or escaped, and carbon moved between air, ocean, and rock. Small differences amplified into utterly different worlds.",
+  "shortAnswer": "All three planets outgassed water and carbon dioxide. On Earth, oceans condensed, carbon dioxide dissolved and reacted with silicate rocks, and plate tectonics recycled carbon, holding climate in a temperate range through the carbonate-silicate thermostat. Venus, receiving about twice Earth's sunlight per unit area, likely never condensed stable oceans, or lost them: water vapour, itself a greenhouse gas, warmed the surface, evaporated more water, and hydrogen escaped to space, leaving a massive carbon dioxide atmosphere near 92 bars and a surface near 737 kelvin. Mars, smaller and farther out, cooled quickly; its dynamo died, solar wind stripped air, water froze or escaped, and pressure fell to about 0.006 bar, too thin for stable surface liquid water today. The divergence is a lesson in feedbacks: the same physics, pushed past thresholds, locks planets into different climate states. Exoplanets near the inner edge of the habitable zone face exactly Venus's question, so understanding which feedbacks pushed Venus over the threshold, and which kept Earth stable, is practical guidance for judging which rocky worlds might stay temperate.",
+  "canSay": [
+   "Greenhouse warming depends on infrared opacity, not just distance from the Sun.",
+   "Water vapour feedback can run away when oceans evaporate into the sky.",
+   "Earth's carbonate-silicate cycle acts as a long-term climate thermostat.",
+   "Mars lost atmosphere through escape after its interior and dynamo faded."
+  ],
+  "shouldNotClaim": [
+   "That Venus was always as hot as it is today.",
+   "That Earth-like distance guarantees Earth-like climate.",
+   "That Mars never had liquid water on its surface."
+  ],
+  "whereThisLands": "Climate is a coupled interior-atmosphere system, and feedbacks decide which stable state a rocky planet occupies."
+ },
+ "claims": [
+  {
+   "id": "C01",
+   "claim": "Equilibrium temperature sets the baseline, but greenhouse opacity decides actual surface temperature."
+  },
+  {
+   "id": "C02",
+   "claim": "Venus's 92-bar CO2 atmosphere produces extreme greenhouse warming to about 737 K at the surface."
+  },
+  {
+   "id": "C03",
+   "claim": "Runaway greenhouse feedback occurs when water vapour opacity prevents outgoing radiation from balancing absorbed sunlight."
+  },
+  {
+   "id": "C04",
+   "claim": "Hydrogen escape after water photolysis can desiccate a planet, leaving oxygen to react with surface rocks."
+  },
+  {
+   "id": "C05",
+   "claim": "Earth's carbonate-silicate cycle stabilises climate by temperature-dependent weathering removing CO2."
+  },
+  {
+   "id": "C06",
+   "claim": "Plate tectonics returns buried carbon to the atmosphere through volcanism, closing Earth's carbon cycle."
+  },
+  {
+   "id": "C07",
+   "claim": "Mars's thin 0.006-bar atmosphere reflects escape and sequestration after early warmer, wetter conditions."
+  },
+  {
+   "id": "C08",
+   "claim": "Scale height H = kT/(mg) sets how extended an atmosphere is for a given temperature, composition, gravity."
+  },
+  {
+   "id": "C09",
+   "claim": "Isotopic enrichment, such as deuterium-to-hydrogen ratios, records preferential escape of light species."
+  },
+  {
+   "id": "C10",
+   "claim": "Clouds and albedo feed back on climate, with Venus's sulphuric-acid clouds reflecting most sunlight."
+  }
+ ],
+ "sections": [
+  {
+   "id": "mechanism",
+   "title": "Greenhouse physics and scale height",
+   "bullets": [
+    {
+     "text": "A planet absorbs sunlight set by its distance and albedo, then must radiate the same power to space in the infrared. The equilibrium temperature for Earth is about 255 kelvin, yet the surface averages 288 kelvin; the 33 kelvin difference is greenhouse warming by water vapour, carbon dioxide, and other infrared-absorbing gases.",
+     "claimIds": [
+      "C01"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "depater-lissauer-2e",
+       "locator": "ch. on equilibrium temperature and greenhouse warming"
+      }
+     ]
+    },
+    {
+     "text": "Venus absorbs less sunlight per unit area than Earth because its clouds reflect about 75 percent of incoming light, yet its surface reaches 737 kelvin under 92 bars of carbon dioxide. Pressure broadening makes carbon dioxide absorption bands enormously opaque, so infrared radiation escapes to space only from high, cold cloud tops while the surface bakes below.",
+     "claimIds": [
+      "C02"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "depater-lissauer-2e",
+       "locator": "ch. on Venus atmosphere"
+      }
+     ]
+    },
+    {
+     "text": "Atmospheric structure follows hydrostatic balance with scale height H equal to Boltzmann's constant times temperature divided by mean molecular mass times gravity. Earth's scale height is about 8 kilometres, Venus's roughly 15 kilometres in its hot carbon dioxide, and Mars's about 11 kilometres despite thin air, because low gravity compensates for cold temperatures.",
+     "claimIds": [
+      "C08"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "depater-lissauer-2e",
+       "locator": "ch. on atmospheric scale height"
+      }
+     ]
+    },
+    {
+     "text": "Water is the dangerous feedback gas: warmer air holds more vapour, vapour absorbs infrared, and warming accelerates. If absorbed sunlight exceeds the maximum infrared flux a saturated water atmosphere can emit, roughly 280 to 310 watts per square metre depending on assumptions, no stable ocean survives and a runaway greenhouse ensues.",
+     "claimIds": [
+      "C03"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "lissauer-depater-2019",
+       "locator": "ch. on runaway greenhouse"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "evidence",
+   "title": "Three divergent histories",
+   "bullets": [
+    {
+     "text": "Venus shows evidence of lost water: its deuterium-to-hydrogen ratio is enriched roughly 100-fold over Earth's oceans, the signature expected when sunlight split water vapour reaching the upper atmosphere by photolysis and light hydrogen escaped preferentially. Sustained hydrogen escape after photolysis can desiccate a planet, leaving the oxygen behind to oxidise and react with surface rocks rather than reform water.",
+     "claimIds": [
+      "C09",
+      "C04"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "lissauer-depater-2019",
+       "locator": "ch. on isotope evidence for escape"
+      }
+     ]
+    },
+    {
+     "text": "Earth's thermostat is the carbonate-silicate cycle: carbon dioxide dissolves in rain, weathers silicate rock, and is buried as carbonate sediment. Plate tectonics carries that buried carbon into subduction zones, and volcanism and metamorphism return it to the atmosphere, closing Earth's carbon cycle. Weathering speeds up when climate warms, drawing carbon dioxide down; it slows when cold, letting volcanic carbon dioxide rebuild over geological time.",
+     "claimIds": [
+      "C05",
+      "C06"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "depater-lissauer-2e",
+       "locator": "ch. on carbonate-silicate cycle"
+      }
+     ]
+    },
+    {
+     "text": "Mars preserves valley networks, lake sediments, and hydrated minerals from roughly 4 billion years ago, requiring warmer conditions and thicker air, yet today pressure averages about 0.006 bar and liquid water is unstable at the surface. Escape to space, measured directly by orbiters as ongoing ion and neutral loss, plus carbonate and polar sequestration, thinned the atmosphere.",
+     "claimIds": [
+      "C07"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "lissauer-depater-2019",
+       "locator": "ch. on Mars atmospheric evolution"
+      }
+     ]
+    },
+    {
+     "text": "Isotopes arbitrate these stories: Martian argon and nitrogen isotopes are enriched in heavy forms by escape, Venusian deuterium records water loss, and Earth's mantle and ocean isotope ratios constrain outgassing and recycling. Each planet's air carries a quantitative receipt of what left and what stayed.",
+     "claimIds": [
+      "C09"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "lissauer-depater-2019",
+       "locator": "ch. on isotope evidence for escape"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "quantitative",
+   "title": "Numbers that separate the planets",
+   "bullets": [
+    {
+     "text": "Solar flux at Venus is about 2,600 watts per square metre, at Earth 1,360, and at Mars 590, yet albedo reverses part of the ordering: Venus reflects roughly three quarters of its sunlight. Absorbed flux alone therefore predicts Venus should be cool; only the enormous infrared opacity of its atmosphere explains a surface hot enough to melt lead.",
+     "claimIds": [
+      "C01"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "depater-lissauer-2e",
+       "locator": "ch. on equilibrium temperature and greenhouse warming"
+      }
+     ]
+    },
+    {
+     "text": "Carbon inventories make the point sharply: Venus holds about 92 bars of carbon dioxide in its air, Earth holds most of its carbon in carbonate rocks with only about 0.0004 bar in air, and Mars has about 0.006 bar total. Similar total carbon, radically different partitioning between air and rock, is the core of the divergence.",
+     "claimIds": [
+      "C02"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "depater-lissauer-2e",
+       "locator": "ch. on Venus atmosphere"
+      }
+     ]
+    },
+    {
+     "text": "Escape rates measured at Mars today are of order 0.1 to 1 kilograms per second of ions and neutrals combined, varying with solar wind conditions; integrated over billions of years at higher early rates under a more active young Sun, they can remove a substantial fraction of an early atmosphere. Extrapolating present rates backward carries large uncertainty, which models state explicitly.",
+     "claimIds": [
+      "C07"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "lissauer-depater-2019",
+       "locator": "ch. on Mars atmospheric evolution"
+      }
+     ]
+    },
+    {
+     "text": "Climate sensitivity estimates for Earth, roughly 2.5 to 4 kelvin per doubling of carbon dioxide in assessed ranges, are small compared with Venusian warming but large enough that feedbacks, especially water vapour and clouds, dominate the uncertainty. The same feedback physics operates on all three planets, at different strengths and thresholds.",
+     "claimIds": [
+      "C01"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "depater-lissauer-2e",
+       "locator": "ch. on equilibrium temperature and greenhouse warming"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "limits",
+   "title": "Where the story is still open",
+   "bullets": [
+    {
+     "text": "Whether Venus ever had surface oceans is unresolved: some models condense oceans under slow rotation and extensive cloud cover, others keep Venus in a steam state from accretion onward. The answer matters for exoplanets, because it decides how close to a star a rocky planet can sit and still start temperate.",
+     "claimIds": [
+      "C03"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "lissauer-depater-2019",
+       "locator": "ch. on runaway greenhouse"
+      }
+     ]
+    },
+    {
+     "text": "Earth's thermostat needs liquid water, exposed silicate rock, and carbon return; whether plate tectonics is required, or stagnant-lid recycling suffices, is debated. A planet can therefore sit in the nominal habitable zone yet fail to stabilise climate if its interior or water inventory is wrong.",
+     "claimIds": [
+      "C05"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "depater-lissauer-2e",
+       "locator": "ch. on carbonate-silicate cycle"
+      }
+     ]
+    },
+    {
+     "text": "Mars's early warmth is quantitatively hard: even thick carbon dioxide atmospheres struggle to keep early Mars above freezing under a fainter young Sun in many models, prompting appeals to hydrogen or methane warming, impact heating, or episodic rather than sustained warm periods. Valley networks prove liquid water flowed, not that climate was continuously mild.",
+     "claimIds": [
+      "C07"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "lissauer-depater-2019",
+       "locator": "ch. on Mars atmospheric evolution"
+      }
+     ]
+    },
+    {
+     "text": "Cloud and albedo feedbacks carry the largest spread in climate models: Venusian sulphuric-acid clouds reflect most sunlight yet sit above an infrared-opaque atmosphere, while Earth cloud feedbacks dominate sensitivity uncertainty. Reconstructed pressure histories likewise carry factor-level uncertainty from escape, outgassing, and interior models, so past atmospheres should be quoted as ranges with stated assumptions, never as single curves.",
+     "claimIds": [
+      "C10"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "depater-lissauer-2e",
+       "locator": "ch. on clouds and albedo feedbacks"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "diagrams": [
+  {
+   "id": "d1",
+   "title": "Surface temperature versus equilibrium temperature",
+   "kind": "budget",
+   "spec": "Bar chart for Venus, Earth, Mars: equilibrium temperature (K) beside actual mean surface temperature (K): Venus 232 vs 737, Earth 255 vs 288, Mars 210 vs 215. Annotate greenhouse warming in K and surface pressure in bar above each pair; y axis 0-800 K.",
+   "alt": "Greenhouse opacity, not sunlight alone, separates the three climates; Venus warms by about 500 K."
+  },
+  {
+   "id": "d2",
+   "title": "Carbon partitioning among air and rock",
+   "kind": "budget",
+   "spec": "Stacked bars (log scale, bar-equivalent CO2): Venus atmosphere 92 bar; Earth atmosphere 0.0004 bar plus carbonate rock reservoir of order 60 bar-equivalent; Mars atmosphere 0.006 bar plus polar/sequestered component. Y axis log10 bar-equivalent from 10^-4 to 10^2.",
+   "alt": "Similar carbon inventories partition differently: Venus keeps carbon in air, Earth buries it in rock."
+  }
+ ],
+ "practice": {
+  "title": "Scale heights and greenhouse gaps",
+  "prompt": "Given: scale height H = 8.3 × T / (m × g) kilometres, with T in kelvin, m mean molecular mass in amu, g in m/s^2 (check Earth: T=288, m=29, g=9.8 gives about 8.4 km). Venus: T=737, m=44, g=8.9. Mars: T=215, m=44, g=3.7. Equilibrium and surface temperatures: Venus 232/737 K, Earth 255/288 K, Mars 210/215 K. (a) Compute H for Venus and Mars. (b) Compute greenhouse warming for each planet. (c) Explain in two sentences why Mars has a large scale height despite thin air, and why Venus is hot despite high albedo.",
+  "checker": {
+   "type": "numeric",
+   "expected": 15.6,
+   "tolerance": 1.0,
+   "unit": "km scale height of Venus"
+  },
+  "rubric": [
+   "Scale heights computed from stated formula with units",
+   "Greenhouse warming computed as surface minus equilibrium temperature",
+   "Mars scale height explained by low gravity",
+   "Venus heat explained by infrared opacity despite reflected sunlight"
+  ],
+  "solution": "(a) Venus: H = 8.3×737/(44×8.9) ≈ 15.6 km. Mars: H = 8.3×215/(44×3.7) ≈ 11.0 km. (b) Greenhouse warming: Venus 505 K, Earth 33 K, Mars 5 K. (c) Mars's low gravity (3.7 m/s^2) inflates scale height even though its air is cold and thin, because H depends on temperature over gravity, not pressure. Venus reflects most sunlight, but 92 bars of CO2 with pressure-broadened absorption trap infrared so effectively that the surface must reach 737 K before the planet can radiate absorbed energy to space from its cloud tops."
+ },
+ "cards": [
+  {
+   "id": "k1",
+   "front": "What is equilibrium temperature, and how does Earth differ?",
+   "back": "The radiating temperature balancing absorbed sunlight, about 255 K for Earth; the surface averages 288 K, a 33 K greenhouse warming.",
+   "claimIds": [
+    "C01"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "openstax-astronomy-2e",
+     "locator": "ch. on equilibrium temperature and greenhouse warming"
+    }
+   ]
+  },
+  {
+   "id": "k2",
+   "front": "Why is Venus's surface 737 K despite reflecting most sunlight?",
+   "back": "92 bars of CO2 with pressure-broadened bands make the atmosphere infrared-opaque; radiation escapes only from cold cloud tops.",
+   "claimIds": [
+    "C02",
+    "C10"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "openstax-astronomy-2e",
+     "locator": "ch. on Venus atmosphere"
+    }
+   ]
+  },
+  {
+   "id": "k3",
+   "front": "What triggers a runaway greenhouse?",
+   "back": "Absorbed sunlight exceeding the maximum infrared flux a saturated water atmosphere can emit, roughly 280-310 W/m^2, evaporating oceans.",
+   "claimIds": [
+    "C03"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "lissauer-depater-2019",
+     "locator": "ch. on runaway greenhouse"
+    }
+   ]
+  },
+  {
+   "id": "k4",
+   "front": "What records Venus's water loss?",
+   "back": "Deuterium-to-hydrogen enrichment about 100-fold over Earth, from preferential escape of light hydrogen.",
+   "claimIds": [
+    "C09",
+    "C04"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "lissauer-depater-2019",
+     "locator": "ch. on isotope evidence for escape"
+    }
+   ]
+  },
+  {
+   "id": "k5",
+   "front": "How does Earth's carbonate-silicate thermostat work?",
+   "back": "Warm climate speeds silicate weathering, drawing down CO2; cold slows it, letting volcanic CO2 rebuild.",
+   "claimIds": [
+    "C05"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "openstax-astronomy-2e",
+     "locator": "ch. on carbonate-silicate cycle"
+    }
+   ]
+  },
+  {
+   "id": "k6",
+   "front": "What is scale height and Earth's value?",
+   "back": "H = kT/(mg), the e-folding height of pressure; about 8 km for Earth.",
+   "claimIds": [
+    "C08"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "openstax-astronomy-2e",
+     "locator": "ch. on atmospheric scale height"
+    }
+   ]
+  },
+  {
+   "id": "k7",
+   "front": "Why is Mars's scale height large despite thin air?",
+   "back": "Low gravity (3.7 m/s^2) compensates for cold temperature in H = kT/(mg), giving about 11 km.",
+   "claimIds": [
+    "C08"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "openstax-astronomy-2e",
+     "locator": "ch. on atmospheric scale height"
+    }
+   ]
+  },
+  {
+   "id": "k8",
+   "front": "Where is most of Earth's carbon?",
+   "back": "In carbonate rocks, of order 60 bar-equivalent, versus about 0.0004 bar of CO2 in air.",
+   "claimIds": [
+    "C05",
+    "C06"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "openstax-astronomy-2e",
+     "locator": "ch. on carbonate-silicate cycle"
+    }
+   ]
+  },
+  {
+   "id": "k9",
+   "front": "What evidence shows early Mars had liquid water?",
+   "back": "Valley networks, lake sediments, and hydrated minerals from roughly 4 billion years ago.",
+   "claimIds": [
+    "C07"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "lissauer-depater-2019",
+     "locator": "ch. on Mars atmospheric evolution"
+    }
+   ]
+  },
+  {
+   "id": "k10",
+   "front": "Why is early Mars warmth quantitatively difficult?",
+   "back": "A fainter young Sun plus CO2 greenhouse struggles to reach freezing in many models, requiring extra warming or episodic warmth.",
+   "claimIds": [
+    "C07"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "lissauer-depater-2019",
+     "locator": "ch. on Mars atmospheric evolution"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "q1",
+   "question": "Venus absorbs less sunlight per unit area than Earth yet is far hotter because:",
+   "options": [
+    "Its surface is dark basalt everywhere",
+    "It rotates retrograde, trapping heat near the equator",
+    "Volcanoes supply most of its surface heat",
+    "Its thick CO2 atmosphere is extremely infrared-opaque"
+   ],
+   "answerIndex": 3,
+   "explanation": "Pressure-broadened CO2 absorption forces radiation to escape from cold cloud tops.",
+   "claimIds": [
+    "C02"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "carroll-ostlie-2e",
+     "locator": "ch. on Venus atmosphere"
+    }
+   ]
+  },
+  {
+   "id": "q2",
+   "question": "A runaway greenhouse begins when:",
+   "options": [
+    "Absorbed sunlight exceeds maximum outgoing infrared flux",
+    "CO2 exceeds one percent of the atmosphere",
+    "Oceans freeze and albedo rises sharply",
+    "Plate tectonics stops recycling carbon"
+   ],
+   "answerIndex": 0,
+   "explanation": "Beyond that flux limit, oceans evaporate and water vapour feedback accelerates.",
+   "claimIds": [
+    "C03"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "lissauer-depater-2019",
+     "locator": "ch. on runaway greenhouse"
+    }
+   ]
+  },
+  {
+   "id": "q3",
+   "question": "Earth's long-term climate stability is attributed mainly to:",
+   "options": [
+    "Constant solar luminosity over time",
+    "Earth's magnetic field deflecting incoming sunlight",
+    "The carbonate-silicate weathering thermostat",
+    "Ocean currents redistributing all heat"
+   ],
+   "answerIndex": 2,
+   "explanation": "Temperature-dependent weathering regulates CO2 over geological time.",
+   "claimIds": [
+    "C05"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "carroll-ostlie-2e",
+     "locator": "ch. on carbonate-silicate cycle"
+    }
+   ]
+  },
+  {
+   "id": "q4",
+   "question": "Venus's enriched deuterium-to-hydrogen ratio indicates:",
+   "options": [
+    "Venus formed from deuterium-rich material",
+    "Recent delivery of water by comets",
+    "Ongoing ocean evaporation today",
+    "Preferential escape of light hydrogen after water loss"
+   ],
+   "answerIndex": 3,
+   "explanation": "Light hydrogen escapes more easily, leaving deuterium enriched.",
+   "claimIds": [
+    "C09"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "lissauer-depater-2019",
+     "locator": "ch. on isotope evidence for escape"
+    }
+   ]
+  },
+  {
+   "id": "q5",
+   "question": "Mars's scale height of about 11 km, larger than Earth's, results from:",
+   "options": [
+    "Higher surface pressure than Earth has today",
+    "Low gravity offsetting cold temperature",
+    "A hydrogen-dominated atmosphere",
+    "Stronger solar heating at Mars"
+   ],
+   "answerIndex": 1,
+   "explanation": "H = kT/(mg); small g inflates H despite low T.",
+   "claimIds": [
+    "C08"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "carroll-ostlie-2e",
+     "locator": "ch. on atmospheric scale height"
+    }
+   ]
+  },
+  {
+   "id": "q6",
+   "question": "Most of Earth's carbon inventory resides in:",
+   "options": [
+    "The atmosphere as carbon dioxide",
+    "The oceans as dissolved gas only",
+    "Carbonate rock",
+    "The metallic core"
+   ],
+   "answerIndex": 2,
+   "explanation": "Roughly 60 bar-equivalent sits in carbonate rock versus 0.0004 bar in air.",
+   "claimIds": [
+    "C05",
+    "C06"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "carroll-ostlie-2e",
+     "locator": "ch. on carbonate-silicate cycle"
+    }
+   ]
+  },
+  {
+   "id": "q7",
+   "question": "Present-day Mars pressure near 0.006 bar implies surface liquid water is:",
+   "options": [
+    "Generally unstable, boiling or freezing",
+    "Stable in equatorial lakes year-round",
+    "Stable wherever temperatures exceed 273 K",
+    "Impossible even as transient brines"
+   ],
+   "answerIndex": 0,
+   "explanation": "Near the triple point of water, stable liquid cannot persist.",
+   "claimIds": [
+    "C07"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "lissauer-depater-2019",
+     "locator": "ch. on Mars atmospheric evolution"
+    }
+   ]
+  },
+  {
+   "id": "q8",
+   "question": "Early Mars valley networks prove that liquid water flowed, but not necessarily that:",
+   "options": [
+    "Mars ever had an atmosphere",
+    "Climate was continuously warm and mild",
+    "Water existed in any form anywhere on Mars",
+    "Impacts occurred on early Mars"
+   ],
+   "answerIndex": 1,
+   "explanation": "Flow could reflect episodic or impact-driven warmth under a cold mean climate.",
+   "claimIds": [
+    "C07"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "lissauer-depater-2019",
+     "locator": "ch. on Mars atmospheric evolution"
+    }
+   ]
+  }
+ ],
+ "coverage": [
+  {
+   "claimId": "C01",
+   "cardIds": [
+    "k1"
+   ],
+   "quizIds": []
+  },
+  {
+   "claimId": "C02",
+   "cardIds": [
+    "k2"
+   ],
+   "quizIds": [
+    "q1"
+   ]
+  },
+  {
+   "claimId": "C03",
+   "cardIds": [
+    "k3"
+   ],
+   "quizIds": [
+    "q2"
+   ]
+  },
+  {
+   "claimId": "C04",
+   "cardIds": [
+    "k4"
+   ],
+   "quizIds": []
+  },
+  {
+   "claimId": "C05",
+   "cardIds": [
+    "k5",
+    "k8"
+   ],
+   "quizIds": [
+    "q3",
+    "q6"
+   ]
+  },
+  {
+   "claimId": "C06",
+   "cardIds": [
+    "k8"
+   ],
+   "quizIds": [
+    "q6"
+   ]
+  },
+  {
+   "claimId": "C07",
+   "cardIds": [
+    "k9",
+    "k10"
+   ],
+   "quizIds": [
+    "q7",
+    "q8"
+   ]
+  },
+  {
+   "claimId": "C08",
+   "cardIds": [
+    "k6",
+    "k7"
+   ],
+   "quizIds": [
+    "q5"
+   ]
+  },
+  {
+   "claimId": "C09",
+   "cardIds": [
+    "k4"
+   ],
+   "quizIds": [
+    "q4"
+   ]
+  },
+  {
+   "claimId": "C10",
+   "cardIds": [
+    "k2"
+   ],
+   "quizIds": []
+  }
+ ],
+ "sources": [
+  {
+   "sourceId": "depater-lissauer-2e",
+   "note": "Planetary interiors, surfaces, and small-body background"
+  },
+  {
+   "sourceId": "lissauer-depater-2019",
+   "note": "Advanced planetary-science treatment; supports post-2015 mission and dynamics results cited here"
+  },
+  {
+   "sourceId": "openstax-astronomy-2e",
+   "note": "Introductory Solar System background and basic quantities"
+  },
+  {
+   "sourceId": "carroll-ostlie-2e",
+   "note": "General astrophysics background for definitions and order-of-magnitude checks"
+  }
+ ],
+ "datedFacts": [
+  {
+   "fact": "Earth atmospheric carbon dioxide is about 0.0004 bar, versus roughly 60 bar-equivalent in carbonate rocks",
+   "asOf": "2022",
+   "sourceId": "openstax-astronomy-2e"
+  },
+  {
+   "fact": "Present-day Mars atmospheric escape is measured by orbiters at of order 0.1-1 kilograms per second, varying with solar wind conditions",
+   "asOf": "2019",
+   "sourceId": "lissauer-depater-2019"
+  }
+ ],
+ "code": null,
+ "codeNaReason": "Registry marks AS17 diagram-only (D); the practice is a hand scale-height and greenhouse estimate with worked-calculation layout in place of runnable code."
+}

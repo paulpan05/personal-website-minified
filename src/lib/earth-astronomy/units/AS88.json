@@ -1,0 +1,781 @@
+{
+ "id": "AS88",
+ "slug": "reionisation-igm",
+ "title": "Reionisation and IGM: Lya forest, 21-cm cosmology",
+ "half": "astronomy",
+ "sectionId": "astronomy-h",
+ "sectionTitle": "Cosmology",
+ "prereqs": [
+  "AS61",
+  "AS78",
+  "AS80"
+ ],
+ "accelerated": false,
+ "hours": 3.5,
+ "question": "How and when did the first stars and galaxies ionise the intergalactic medium, and how do the Lyman-alpha forest and 21-cm line trace it?",
+ "summary": "After recombination the universe was neutral and dark; by redshift about six it was ionised again. Quasar absorption, microwave-background polarisation, and the 21-cm line bracket that transition and its photon budget.",
+ "entry": {
+  "invitation": "A few hundred thousand years after the Big Bang, the universe became transparent but neutral and dark. Hundreds of millions of years later, the first stars and galaxies tore the hydrogen atoms apart again, and we can watch that second ionisation in quasar spectra.",
+  "whyItMatters": "Reionisation links the first galaxies to the state of intergalactic gas today and sets the thermal history that shapes galaxy formation. Its timing and sources test whether early galaxies produced enough ultraviolet light.",
+  "shortAnswer": "Recombination at redshift about 1090 left neutral hydrogen that absorbed ultraviolet light efficiently. The first stars and galaxies then emitted ionising photons, carving growing ionised bubbles that eventually overlapped. Quasar spectra show the end of the process: by redshift about six, the Lyman-alpha forest of absorption lines still transmits some light, while at higher redshift troughs of near-zero transmission appear where neutral patches remain. The microwave background records the whole history in one number, the Thomson optical depth tau, measured by Planck as 0.054 plus or minus 0.007 under the standard model, corresponding to a midpoint of reionisation near redshift 7.7 if the transition were abrupt. Real reionisation was extended and patchy, driven mostly by galaxies whose ionising output, escape fraction, and the clumpiness of the gas set a photon budget of a few photons per hydrogen atom. The 21-centimetre line of neutral hydrogen promises direct maps of the process, but as of the mid-2020s detections of the cosmic signal remain unconfirmed and foregrounds dominate.",
+  "canSay": [
+   "Reionisation ran roughly from z≈10 to z≈6, patchily, driven mainly by galaxies.",
+   "Planck τ = 0.054 ± 0.007 implies a midpoint near z≈7.7 for an abrupt transition.",
+   "The Lyα forest and 21-cm line trace neutral gas in complementary ways."
+  ],
+  "shouldNotClaim": [
+   "Do not claim the 21-cm global signal has been confirmed.",
+   "Do not quote τ without its model and error bar.",
+   "Do not assume reionisation was instantaneous at one redshift."
+  ],
+  "whereThisLands": "Multiple probes bracket when reionisation happened; identifying exactly which sources supplied the photons, and mapping the bubbles, is the active frontier."
+ },
+ "claims": [
+  {
+   "id": "C01",
+   "claim": "After recombination the intergalactic medium was mostly neutral until ultraviolet sources reionised it, completing by about z≈6."
+  },
+  {
+   "id": "C02",
+   "claim": "Gunn-Peterson troughs in high-redshift quasar spectra show near-complete absorption where substantial neutral hydrogen remains."
+  },
+  {
+   "id": "C03",
+   "claim": "The Lyman-alpha forest at z≈2-6 traces density fluctuations in already-ionised gas through residual neutral fractions near 10⁻⁵."
+  },
+  {
+   "id": "C04",
+   "claim": "Planck measures Thomson optical depth τ = 0.054 ± 0.007, corresponding to reionisation midpoint near z≈7.7 if abrupt."
+  },
+  {
+   "id": "C05",
+   "claim": "Reionisation was extended and patchy: ionised bubbles around sources grew and overlapped over several hundred million years."
+  },
+  {
+   "id": "C06",
+   "claim": "The photon budget requires of order a few ionising photons per hydrogen atom, allowing for recombinations in clumped gas."
+  },
+  {
+   "id": "C07",
+   "claim": "Galaxy escape fraction of ionising photons, often assumed near 0.1-0.2, is a key uncertain factor in closing the budget."
+  },
+  {
+   "id": "C08",
+   "claim": "Quasar near-zones and damping-wing absorption constrain the neutral fraction near the end of reionisation."
+  },
+  {
+   "id": "C09",
+   "claim": "The 21-cm line traces neutral hydrogen directly; global-signal claims remain unconfirmed and power-spectrum limits are foreground-limited as of the mid-2020s."
+  },
+  {
+   "id": "C10",
+   "claim": "Helium's second reionisation, driven by quasars near z≈3, heated the IGM and is a separate, later transition."
+  }
+ ],
+ "sections": [
+  {
+   "id": "mechanism",
+   "title": "Bubbles, budgets, and balance",
+   "bullets": [
+    {
+     "text": "Ionising photons above 13.6 electronvolts from young massive stars create H two regions around galaxies; as sources multiply, bubbles expand, merge, and percolate until the intergalactic medium is ionised. The process is inside-out on large scales because overdense regions host sources first, though dense clumps inside bubbles recombine and resist ionisation longest.",
+     "claimIds": [
+      "C05"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "draine-ism",
+       "locator": "ch. on HII regions and reionisation"
+      }
+     ]
+    },
+    {
+     "text": "Each hydrogen atom must be ionised at least once, plus extra times for recombinations, whose rate scales with gas density squared and a clumping factor. Budgets therefore need of order two to three escaping ionising photons per atom integrated over the epoch, a concrete target that galaxy surveys can test against observed ultraviolet luminosities.",
+     "claimIds": [
+      "C06"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "mo-galaxy-formation",
+       "locator": "ch. on reionisation and the IGM"
+      }
+     ]
+    },
+    {
+     "text": "Only photons that escape their host galaxy count, and the escape fraction depends on geometry: ionised channels carved by feedback let radiation leak through a mostly opaque interstellar medium. Direct measurements at low redshift find typical values below a few percent with wide scatter, while high-redshift inferences often assume ten to twenty percent.",
+     "claimIds": [
+      "C07"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "sparke-gallagher-2e",
+       "locator": "ch. on galaxies and the intergalactic medium"
+      }
+     ]
+    },
+    {
+     "text": "Photoionisation heats gas to roughly ten thousand kelvin, setting a temperature-density relation in the ionised IGM that pressure-smooths small-scale structure. That thermal memory persists to low redshift and suppresses gas accretion onto the smallest dwarf galaxies, linking reionisation timing to the present-day galaxy population in observable ways.",
+     "claimIds": [
+      "C01"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "draine-ism",
+       "locator": "ch. on the intergalactic medium"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "evidence",
+   "title": "Quasars, polarisation, and the forest",
+   "bullets": [
+    {
+     "text": "Quasars at redshift above six show Gunn-Peterson troughs: extended stretches of essentially zero transmitted flux blueward of Lyman-alpha, requiring neutral fractions far above the ionised-era value. The sharp emergence of transmission near redshift six marks the end of reionisation, while damping-wing absorption in some spectra probes neutral gas before overlap completed.",
+     "claimIds": [
+      "C02"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "carroll-ostlie-2e",
+       "locator": "ch. on quasars and the intergalactic medium"
+      }
+     ]
+    },
+    {
+     "text": "At redshift two to six the Lyman-alpha forest is a thicket of discrete absorption lines from residual neutral hydrogen at the ten to the minus five level in ionised gas. Because that residual fraction tracks density, temperature, and the ultraviolet background, forest statistics measure IGM thermal state and small-scale matter clustering simultaneously.",
+     "claimIds": [
+      "C03"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "draine-ism",
+       "locator": "ch. on the Lyman-alpha forest"
+      }
+     ]
+    },
+    {
+     "text": "Thomson scattering of microwave-background photons off free electrons after reionisation regenerates large-angle polarisation, whose amplitude measures the integrated optical depth tau. Planck finds tau equals 0.054 plus or minus 0.007 under the standard model, ruling out very early complete reionisation and anchoring the midpoint near redshift eight.",
+     "claimIds": [
+      "C04"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "planck-2018-vi",
+       "locator": "reionisation optical depth constraints"
+      }
+     ]
+    },
+    {
+     "text": "Quasar near-zones, the transmitted region around a bright quasar's own ionising output, shrink at higher redshift as the surrounding medium becomes more neutral. Combined with Lyman-alpha emitter visibility, which drops where neutral patches scatter the line, these probes track the neutral fraction through the final stages of overlap.",
+     "claimIds": [
+      "C08"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "mo-galaxy-formation",
+       "locator": "ch. on reionisation probes"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "quantitative",
+   "title": "Counting photons and neutral fractions",
+   "bullets": [
+    {
+     "text": "A neutral fraction of only ten to the minus five already makes the Lyman-alpha optical depth far above unity over a Hubble length at redshift six, because the line cross-section is enormous. Gunn-Peterson troughs therefore prove substantial neutral gas but saturate quickly; damping wings and dark-pixel statistics are needed to measure the actual fraction.",
+     "claimIds": [
+      "C02"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "draine-ism",
+       "locator": "ch. on Gunn-Peterson absorption"
+      }
+     ]
+    },
+    {
+     "text": "Optical depth tau integrates electron density along the line of sight, so the same tau can come from early partial ionisation or later abrupt completion. Planck's 0.054 with an abrupt-transition assumption gives midpoint redshift about 7.7, but extended histories with early tails fit equally well unless galaxy and forest data break the degeneracy.",
+     "claimIds": [
+      "C04"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "planck-2018-vi",
+       "locator": "reionisation history constraints"
+      }
+     ]
+    },
+    {
+     "text": "Closing the budget: if galaxies intrinsically produce ten ionising photons per hydrogen atom over the epoch and recombinations raise the requirement to three per atom, the mean escape fraction must be about thirty percent. Lower intrinsic production or higher clumping pushes the requirement up, which is why faint galaxies' contribution is so contested.",
+     "claimIds": [
+      "C06"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "mo-galaxy-formation",
+       "locator": "ch. on the ionising photon budget"
+      }
+     ]
+    },
+    {
+     "text": "The 21-centimetre brightness temperature against the microwave background is of order ten millikelvin during reionisation, while Galactic foregrounds are hundreds of kelvin, a dynamic range near ten to the fifth. That ratio, plus ionospheric and instrument systematics, explains why power-spectrum experiments currently set limits rather than publish maps.",
+     "claimIds": [
+      "C09"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "condon-ransom-radio",
+       "locator": "ch. on 21-cm cosmology foregrounds"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "limits",
+   "title": "What is not yet known",
+   "bullets": [
+    {
+     "text": "A claimed global 21-centimetre absorption trough deeper than standard models predict was reported in 2018 and has not been independently confirmed; other experiments dispute its shape or depth. Until replicated with different instruments and foreground treatments, it should be treated as an unconfirmed report, not a measurement of early gas temperature.",
+     "claimIds": [
+      "C09"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "dodelson-schmidt-3e",
+       "locator": "ch. on 21-cm cosmology"
+      }
+     ]
+    },
+    {
+     "text": "Which galaxies dominated the photon budget is unresolved: abundant faint galaxies may supply most photons if their escape fractions are high, or rarer bright systems and active nuclei may contribute more than classic estimates. Deep surveys keep revising the faint-end luminosity function at redshift six to ten, moving the budget arithmetic with them.",
+     "claimIds": [
+      "C07"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "sparke-gallagher-2e",
+       "locator": "ch. on high-redshift galaxies"
+      }
+     ]
+    },
+    {
+     "text": "Patchiness matters beyond the mean history: bubble size distributions affect Lyman-alpha transmission, microwave-background secondary anisotropies, and future 21-centimetre power spectra. Models with the same tau and midpoint but different source clustering predict measurably different patchiness signals, which is how upcoming data will discriminate source populations rather than just timing.",
+     "claimIds": [
+      "C05"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "baumann-cosmology",
+       "locator": "ch. on reionisation"
+      }
+     ]
+    },
+    {
+     "text": "Helium reionisation near redshift three, when quasars supplied photons above 54.4 electronvolts to ionise He two, heated the IGM by several thousand kelvin and is measured through helium Lyman-alpha absorption. Confusing it with hydrogen reionisation misdates both; they are separate transitions driven by different sources a billion years apart.",
+     "claimIds": [
+      "C10"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "draine-ism",
+       "locator": "ch. on helium reionisation"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "diagrams": [
+  {
+   "id": "d1",
+   "title": "Neutral fraction versus redshift",
+   "kind": "plot",
+   "spec": "x: redshift 12 to 4 (decreasing rightward optional, labelled); y: volume-averaged neutral fraction x_HI 0 to 1; curve falling from near 1 at z=10 through 0.5 near z=7.7 to below 0.01 by z=5.5; shaded band for extended vs abrupt histories with same tau=0.054; annotate Gunn-Peterson era and forest era.",
+   "alt": "Reionisation was extended: many histories share the same optical depth but differ in timing and patchiness."
+  },
+  {
+   "id": "d2",
+   "title": "Photon budget balance",
+   "kind": "budget",
+   "spec": "Horizontal bars in photons per hydrogen atom: required 1 (first ionisation) + about 2 (recombinations, clumping-dependent) = 3; supplied scenarios: intrinsic production 10 x f_esc 0.1 = 1 (shortfall), 10 x 0.3 = 3 (closes), 20 x 0.15 = 3 (closes); label values illustrative.",
+   "alt": "Closing the budget needs a few escaping photons per atom; escape fraction and faint-galaxy output decide whether galaxies suffice."
+  }
+ ],
+ "code": null,
+ "practice": {
+  "title": "Escape fraction needed to close the budget",
+  "prompt": "Suppose galaxies intrinsically produce 10 ionising photons per hydrogen atom over the reionisation epoch, and recombinations raise the requirement to 3 escaping photons per atom. What mean escape fraction is required? Give a dimensionless fraction.",
+  "checker": {
+   "type": "numeric",
+   "expected": 0.3,
+   "tolerance": 0.02,
+   "unit": "dimensionless"
+  },
+  "rubric": [
+   "Sets escaping photons = production × escape fraction",
+   "Computes 3/10 = 0.30",
+   "Notes this exceeds many direct low-redshift measurements",
+   "Identifies clumping/recombinations as raising the requirement"
+  ],
+  "solution": "Escaping photons per atom = 10 × f_esc must equal 3, so f_esc = 0.30. That is higher than typical direct low-redshift measurements, which is why faint-galaxy production, clumping, and possible AGN contributions are debated."
+ },
+ "cards": [
+  {
+   "id": "k1",
+   "front": "When did hydrogen reionisation complete?",
+   "back": "By about z≈6, with midpoint near z≈7.7 for an abrupt history.",
+   "claimIds": [
+    "C01"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "planck-2018-vi",
+     "locator": "reionisation history constraints"
+    }
+   ]
+  },
+  {
+   "id": "k2",
+   "front": "What is a Gunn-Peterson trough?",
+   "back": "Near-zero transmitted flux in a quasar spectrum from neutral hydrogen absorption.",
+   "claimIds": [
+    "C02"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "draine-ism",
+     "locator": "ch. on Gunn-Peterson absorption"
+    }
+   ]
+  },
+  {
+   "id": "k3",
+   "front": "What does the Lyα forest trace at z≈3?",
+   "back": "Density fluctuations in ionised gas via residual neutral fraction ~10⁻⁵.",
+   "claimIds": [
+    "C03"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "draine-ism",
+     "locator": "ch. on the Lyman-alpha forest"
+    }
+   ]
+  },
+  {
+   "id": "k4",
+   "front": "Planck optical depth τ?",
+   "back": "0.054 ± 0.007 under the standard model.",
+   "claimIds": [
+    "C04"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "planck-2018-vi",
+     "locator": "reionisation optical depth constraints"
+    }
+   ]
+  },
+  {
+   "id": "k5",
+   "front": "Why was reionisation patchy?",
+   "back": "Ionised bubbles around sources grew and overlapped over hundreds of Myr.",
+   "claimIds": [
+    "C05"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "baumann-cosmology",
+     "locator": "ch. on reionisation"
+    }
+   ]
+  },
+  {
+   "id": "k6",
+   "front": "Photons needed per hydrogen atom?",
+   "back": "Of order a few, including recombinations in clumped gas.",
+   "claimIds": [
+    "C06"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "mo-galaxy-formation",
+     "locator": "ch. on the ionising photon budget"
+    }
+   ]
+  },
+  {
+   "id": "k7",
+   "front": "Why is escape fraction pivotal?",
+   "back": "Only escaping photons ionise the IGM; assumed values 0.1-0.2 are uncertain.",
+   "claimIds": [
+    "C07"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "sparke-gallagher-2e",
+     "locator": "ch. on galaxies and the intergalactic medium"
+    }
+   ]
+  },
+  {
+   "id": "k8",
+   "front": "What do quasar near-zones measure?",
+   "back": "Neutral fraction around bright quasars near the end of reionisation.",
+   "claimIds": [
+    "C08"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "mo-galaxy-formation",
+     "locator": "ch. on reionisation probes"
+    }
+   ]
+  },
+  {
+   "id": "k9",
+   "front": "Status of 21-cm global signal claims?",
+   "back": "Unconfirmed as of mid-2020s; foregrounds dominate power-spectrum limits.",
+   "claimIds": [
+    "C09"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "dodelson-schmidt-3e",
+     "locator": "ch. on 21-cm cosmology"
+    }
+   ]
+  },
+  {
+   "id": "k10",
+   "front": "When was helium reionised?",
+   "back": "Near z≈3, driven by quasars, separate from hydrogen reionisation.",
+   "claimIds": [
+    "C10"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "draine-ism",
+     "locator": "ch. on helium reionisation"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "q1",
+   "question": "Gunn-Peterson troughs indicate:",
+   "options": [
+    "much neutral hydrogen on the sightline",
+    "gravitational lensing of the quasar light",
+    "a fully ionised intergalactic medium",
+    "dust extinction inside the quasar host"
+   ],
+   "answerIndex": 0,
+   "explanation": "Near-zero transmission requires large neutral columns.",
+   "claimIds": [
+    "C02"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "draine-ism",
+     "locator": "ch. on Gunn-Peterson absorption"
+    }
+   ]
+  },
+  {
+   "id": "q2",
+   "question": "Planck τ = 0.054 ± 0.007 primarily constrains:",
+   "options": [
+    "the exact redshift of the first star formed",
+    "the escape fraction of individual galaxies",
+    "total integrated free-electron column",
+    "the temperature of neutral gas at z = 20"
+   ],
+   "answerIndex": 2,
+   "explanation": "τ integrates electron density; histories with equal τ are degenerate.",
+   "claimIds": [
+    "C04"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "planck-2018-vi",
+     "locator": "reionisation optical depth constraints"
+    }
+   ]
+  },
+  {
+   "id": "q3",
+   "question": "Recombinations raise the photon requirement because:",
+   "options": [
+    "galaxies absorb their own ionising output",
+    "dense clumps re-form neutral atoms repeatedly",
+    "quasars outshine galaxies at every redshift",
+    "photons lose energy to cosmic expansion only"
+   ],
+   "answerIndex": 1,
+   "explanation": "Recombination rate scales with density squared and clumping.",
+   "claimIds": [
+    "C06"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "mo-galaxy-formation",
+     "locator": "ch. on reionisation and the IGM"
+    }
+   ]
+  },
+  {
+   "id": "q4",
+   "question": "The Lyα forest at z≈3 arises from:",
+   "options": [
+    "microwave-background foreground emission",
+    "completely neutral intergalactic clouds",
+    "stellar absorption in the quasar host",
+    "residual neutral hydrogen in ionised gas"
+   ],
+   "answerIndex": 3,
+   "explanation": "A neutral fraction near 10⁻⁵ still absorbs strongly.",
+   "claimIds": [
+    "C03"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "draine-ism",
+     "locator": "ch. on the Lyman-alpha forest"
+    }
+   ]
+  },
+  {
+   "id": "q5",
+   "question": "The 21-cm signal is hard to measure mainly because:",
+   "options": [
+    "neutral hydrogen emits no 21-cm radiation",
+    "the line is absorbed by Earth's atmosphere",
+    "telescopes cannot reach its redshifted frequency",
+    "foregrounds exceed it by five orders of magnitude"
+   ],
+   "answerIndex": 3,
+   "explanation": "~10 mK signal against hundreds of kelvin foreground.",
+   "claimIds": [
+    "C09"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "condon-ransom-radio",
+     "locator": "ch. on 21-cm cosmology foregrounds"
+    }
+   ]
+  },
+  {
+   "id": "q6",
+   "question": "An escape fraction of 0.1 with production of 10 photons per atom supplies:",
+   "options": [
+    "10 escaping photons per atom, far exceeding need",
+    "1 escaping photon per atom, short of 3 needed",
+    "0.1 escaping photons per atom in total",
+    "3 escaping photons per atom, exactly closing it"
+   ],
+   "answerIndex": 1,
+   "explanation": "10 × 0.1 = 1, below the recombination-inclusive requirement.",
+   "claimIds": [
+    "C06",
+    "C07"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "mo-galaxy-formation",
+     "locator": "ch. on the ionising photon budget"
+    }
+   ]
+  },
+  {
+   "id": "q7",
+   "question": "Helium reionisation near z≈3 was driven mainly by:",
+   "options": [
+    "supernova shocks in galaxy clusters",
+    "the first stars at redshift twenty",
+    "quasars emitting photons above 54.4 eV",
+    "microwave-background photons scattering"
+   ],
+   "answerIndex": 2,
+   "explanation": "Hard quasar spectra ionise He II late.",
+   "claimIds": [
+    "C10"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "draine-ism",
+     "locator": "ch. on helium reionisation"
+    }
+   ]
+  },
+  {
+   "id": "q8",
+   "question": "Patchiness of reionisation can be probed by:",
+   "options": [
+    "bubble-size effects on Lyα transmission, 21-cm",
+    "the mean optical depth tau measured alone",
+    "the quasar luminosity function at z = 3",
+    "helium absorption near z = 3 alone"
+   ],
+   "answerIndex": 0,
+   "explanation": "Same τ, different clustering gives different patchiness signals.",
+   "claimIds": [
+    "C05"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "baumann-cosmology",
+     "locator": "ch. on reionisation"
+    }
+   ]
+  }
+ ],
+ "coverage": [
+  {
+   "claimId": "C01",
+   "cardIds": [
+    "k1"
+   ],
+   "quizIds": []
+  },
+  {
+   "claimId": "C02",
+   "cardIds": [
+    "k2"
+   ],
+   "quizIds": [
+    "q1"
+   ]
+  },
+  {
+   "claimId": "C03",
+   "cardIds": [
+    "k3"
+   ],
+   "quizIds": [
+    "q4"
+   ]
+  },
+  {
+   "claimId": "C04",
+   "cardIds": [
+    "k4"
+   ],
+   "quizIds": [
+    "q2"
+   ]
+  },
+  {
+   "claimId": "C05",
+   "cardIds": [
+    "k5"
+   ],
+   "quizIds": [
+    "q8"
+   ]
+  },
+  {
+   "claimId": "C06",
+   "cardIds": [
+    "k6"
+   ],
+   "quizIds": [
+    "q3",
+    "q6"
+   ]
+  },
+  {
+   "claimId": "C07",
+   "cardIds": [
+    "k7"
+   ],
+   "quizIds": [
+    "q6"
+   ]
+  },
+  {
+   "claimId": "C08",
+   "cardIds": [
+    "k8"
+   ],
+   "quizIds": []
+  },
+  {
+   "claimId": "C09",
+   "cardIds": [
+    "k9"
+   ],
+   "quizIds": [
+    "q5"
+   ]
+  },
+  {
+   "claimId": "C10",
+   "cardIds": [
+    "k10"
+   ],
+   "quizIds": [
+    "q7"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "sourceId": "draine-ism",
+   "note": "IGM physics, forest, and helium reionisation."
+  },
+  {
+   "sourceId": "mo-galaxy-formation",
+   "note": "Photon budget and source populations."
+  },
+  {
+   "sourceId": "sparke-gallagher-2e",
+   "note": "Galaxy sources and escape fraction."
+  },
+  {
+   "sourceId": "carroll-ostlie-2e",
+   "note": "Quasar spectra and the end of reionisation."
+  },
+  {
+   "sourceId": "planck-2018-vi",
+   "note": "Optical depth measurement quoted."
+  },
+  {
+   "sourceId": "condon-ransom-radio",
+   "note": "21-cm foreground challenge."
+  },
+  {
+   "sourceId": "dodelson-schmidt-3e",
+   "note": "21-cm global-signal status."
+  },
+  {
+   "sourceId": "baumann-cosmology",
+   "note": "Patchiness of reionisation."
+  }
+ ],
+ "datedFacts": [
+  {
+   "fact": "Planck tau = 0.054 ± 0.007",
+   "asOf": "2020 (Planck 2018 results VI)",
+   "sourceId": "planck-2018-vi"
+  },
+  {
+   "fact": "21-cm global-signal claim unconfirmed; power-spectrum results are limits",
+   "asOf": "mid-2020s",
+   "sourceId": "dodelson-schmidt-3e"
+  },
+  {
+   "fact": "Hydrogen reionisation complete by about z=6, from quasar Gunn-Peterson troughs giving way to transmitted forest flux",
+   "asOf": "established from quasar spectra; summary as of mid-2020s",
+   "sourceId": "carroll-ostlie-2e"
+  }
+ ],
+ "codeNaReason": "Registry marks AS88 diagram-only (D); the quantitative work is the photon-budget calculation in practice, and 21-cm/forest modelling requires simulation codes beyond a short exercise."
+}

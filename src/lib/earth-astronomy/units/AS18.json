@@ -1,0 +1,758 @@
+{
+ "id": "AS18",
+ "slug": "the-moon-formation-tides-and-lunar-geology-interface",
+ "title": "The Moon: formation, tides, lunar geology interface",
+ "half": "astronomy",
+ "sectionId": "astronomy-b",
+ "sectionTitle": "Solar system and planetary",
+ "prereqs": [
+  "AS03",
+  "AS16"
+ ],
+ "accelerated": false,
+ "hours": 3.0,
+ "question": "How did a giant impact make the Moon, and how has tidal exchange of angular momentum since reshaped both Earth and Moon?",
+ "summary": "The Moon most plausibly formed from debris of a Mars-sized impactor striking early Earth. Tides have since transferred angular momentum from Earth's spin to the Moon's orbit, lengthening the day and pushing the Moon outward.",
+ "entry": {
+  "invitation": "The Moon is unusually large for a planet Earth's size, and its rocks are strikingly similar to Earth's mantle.",
+  "whyItMatters": "A giant impact explains both facts at once. Ever since, tides have been slowing Earth's rotation and driving the Moon away, a process still measurable today.",
+  "shortAnswer": "About 4.5 billion years ago, a Mars-sized body, often called Theia, struck the proto-Earth. Debris from the impact, mostly silicate mantle material from both bodies, formed a disk around Earth that accreted into the Moon within years to millennia in many models, depending on disk state. This explains the Moon's small iron core, its volatile depletion, and isotopic similarities to Earth, though exact mixing remains debated. The young Moon orbited much closer, raising enormous tides. Tidal friction dissipates Earth's rotational energy as heat while conserving total angular momentum, so Earth's day lengthens and the Moon recedes, currently at 3.8 centimetres per year measured by lunar laser ranging. Fossil and sedimentary records show days near 22 hours several hundred million years ago. Lunar geology, from ancient highlands to basaltic maria, preserves early Solar System history that Earth's recycling erased. The Moon also remains the best-dated surface in the inner Solar System, so its impact history, tidal record, and magma-ocean crust anchor interpretations of Mars, Mercury, and asteroids whose samples we mostly do not have.",
+  "canSay": [
+   "A giant impact best explains the Moon's size, small core, and Earth-like isotopes.",
+   "Tidal friction transfers angular momentum from Earth's spin to the Moon's orbit.",
+   "The Moon currently recedes at 3.8 centimetres per year.",
+   "Lunar surfaces preserve early Solar System history lost on Earth."
+  ],
+  "shouldNotClaim": [
+   "That the impactor's exact mass and angle are known.",
+   "That tidal recession rate was constant through history.",
+   "That the Moon formed from Earth material alone with no impactor contribution."
+  ],
+  "whereThisLands": "The Moon is both impact debris and a tidal brake, and its geology is an archive of the early inner Solar System."
+ },
+ "claims": [
+  {
+   "id": "C01",
+   "claim": "Giant-impact models reproduce the Moon's mass, small iron core, and volatile depletion from mantle debris."
+  },
+  {
+   "id": "C02",
+   "claim": "Earth-Moon isotopic similarity constrains how thoroughly impactor and proto-Earth material mixed."
+  },
+  {
+   "id": "C03",
+   "claim": "Total Earth-Moon angular momentum is approximately conserved while tidal friction dissipates energy as heat."
+  },
+  {
+   "id": "C04",
+   "claim": "Lunar laser ranging measures present recession near 3.8 cm/yr; the tidal day-lengthening component is about 2.3 ms per century, with a smaller observed net rate."
+  },
+  {
+   "id": "C05",
+   "claim": "Tidal torque scales steeply with distance, so early recession and day-lengthening were much faster."
+  },
+  {
+   "id": "C06",
+   "claim": "Geological records such as tidal rhythmites constrain past day length and lunar distance."
+  },
+  {
+   "id": "C07",
+   "claim": "Lunar highlands are ancient anorthositic crust from a magma ocean; maria are younger basalt floods."
+  },
+  {
+   "id": "C08",
+   "claim": "Crater chronology calibrated by returned samples anchors absolute ages across the inner Solar System."
+  },
+  {
+   "id": "C09",
+   "claim": "The Moon's synchronous rotation results from tidal despinning of its initially faster spin."
+  },
+  {
+   "id": "C10",
+   "claim": "Long-term tidal evolution lengthens the day and lunar distance, while claims that the Moon stabilises Earth's obliquity are model-dependent."
+  }
+ ],
+ "sections": [
+  {
+   "id": "mechanism",
+   "title": "A giant impact origin",
+   "bullets": [
+    {
+     "text": "The Moon's mass is 1.2 percent of Earth's, enormous by satellite standards, yet its mean density of 3.34 grams per cubic centimetre shows it is iron-poor, with a core only a few percent of its mass. Any origin must deliver a large silicate satellite without a proportional iron core, which capture or co-accretion models struggle to do.",
+     "claimIds": [
+      "C01"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "depater-lissauer-2e",
+       "locator": "ch. on giant-impact origin of the Moon"
+      }
+     ]
+    },
+    {
+     "text": "In giant-impact models, a Mars-sized impactor strikes proto-Earth at a grazing angle near escape velocity, ejecting mantle material from both bodies into orbit. The debris disk, initially vaporised and molten, cools and accretes into the Moon beyond the Roche limit, where tides no longer tear aggregates apart, on timescales from years to millennia depending on disk state.",
+     "claimIds": [
+      "C01"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "depater-lissauer-2e",
+       "locator": "ch. on giant-impact origin of the Moon"
+      }
+     ]
+    },
+    {
+     "text": "Isotopes pose the sharpest test: lunar oxygen, titanium, and chromium isotope ratios match Earth's almost exactly, whereas Mars and meteorites differ measurably. Either the impactor coincidentally resembled Earth, or impact vapour mixed Earth and impactor material thoroughly before the Moon condensed; high-energy impact models with a synestia, a vaporised rotating structure, aim to achieve that mixing.",
+     "claimIds": [
+      "C02"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "lissauer-depater-2019",
+       "locator": "ch. on Earth-Moon isotopic similarity"
+      }
+     ]
+    },
+    {
+     "text": "Volatile depletion fits a hot origin: the Moon is poor in water and moderately volatile elements relative to Earth, with isotopic signatures of evaporative loss. Yet lunar samples and polar ice show some water survived or arrived later, so depletion was severe but not total, a nuance models must match quantitatively.",
+     "claimIds": [
+      "C01"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "depater-lissauer-2e",
+       "locator": "ch. on giant-impact origin of the Moon"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "evidence",
+   "title": "Tides: angular momentum bookkeeping",
+   "bullets": [
+    {
+     "text": "Tides arise because the Moon's gravity pulls Earth's near side more than its centre and centre more than far side, raising bulges. Earth's rotation drags the bulges ahead of the Earth-Moon line, and the Moon's gravity pulls back on the bulge, braking Earth's spin, while the bulge pulls the Moon forward in its orbit, raising it to a larger, slower orbit.",
+     "claimIds": [
+      "C03"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "depater-lissauer-2e",
+       "locator": "ch. on tidal angular-momentum transfer"
+      }
+     ]
+    },
+    {
+     "text": "Energy is dissipated as heat, mostly in shallow seas, but angular momentum is conserved in the Earth-Moon system apart from solar tides. As Earth loses spin angular momentum, the Moon gains orbital angular momentum: the tidal component lengthens the day by roughly 2.3 milliseconds per century, partly offset by other effects so the observed net rate is about 1.7 to 1.8 milliseconds per century, and the Moon recedes 3.8 centimetres per year, measured by laser ranging to Apollo retroreflectors.",
+     "claimIds": [
+      "C04"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "depater-lissauer-2e",
+       "locator": "ch. on lunar laser ranging and recession"
+      }
+     ]
+    },
+    {
+     "text": "Tidal torque depends steeply on distance, scaling roughly as the inverse sixth power of separation for the torque, so a Moon at half its present distance experienced torques dozens of times stronger. Early Earth days may have been near 5 to 6 hours with the Moon within about ten Earth radii, though ocean geometry makes past dissipation rates uncertain by large factors.",
+     "claimIds": [
+      "C05"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "lissauer-depater-2019",
+       "locator": "ch. on tidal torque and early Earth-Moon evolution"
+      }
+     ]
+    },
+    {
+     "text": "Geology checks the extrapolation: tidal rhythmites and fossil coral growth bands indicate about 400 days per year roughly 400 million years ago, implying days near 22 hours. Such records confirm the direction and rough magnitude of tidal evolution while showing the rate varied with continental configuration and ocean resonances.",
+     "claimIds": [
+      "C06"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "lissauer-depater-2019",
+       "locator": "ch. on geological day-length records"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "quantitative",
+   "title": "Lunar geology as archive",
+   "bullets": [
+    {
+     "text": "The bright highlands are anorthosite, plagioclase-rich rock floated to the surface of a global magma ocean as it crystallised about 4.4 billion years ago. The dark maria are basalt lava floods filling impact basins mostly between 3.9 and 3.1 billion years ago, with younger flows continuing to about 2 billion years ago, after the heavy bombardment waned, which is why maria are far less cratered.",
+     "claimIds": [
+      "C07"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "depater-lissauer-2e",
+       "locator": "ch. on lunar highlands and maria"
+      }
+     ]
+    },
+    {
+     "text": "Returned samples, about 382 kilograms from Apollo missions, tie crater densities to radiometric ages, anchoring the lunar chronology used to date surfaces on Mars, Mercury, and asteroids. That calibration is a cornerstone of inner Solar System history, and its uncertainties propagate into every crater-count age elsewhere.",
+     "claimIds": [
+      "C08"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "depater-lissauer-2e",
+       "locator": "ch. on lunar crater chronology"
+      }
+     ]
+    },
+    {
+     "text": "The Moon is tidally locked, rotating once per 27.3-day orbit, because Earth raised tides on the young Moon that dissipated its spin energy until the same face pointed Earthward. Libration, a slight apparent wobble from orbital eccentricity and axial tilt, lets observers see about 59 percent of the surface over time.",
+     "claimIds": [
+      "C09"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "depater-lissauer-2e",
+       "locator": "ch. on lunar synchronous rotation"
+      }
+     ]
+    },
+    {
+     "text": "Far-side terrain differs strikingly: thicker crust, fewer maria, and the giant South Pole-Aitken basin about 2,500 kilometres across. Why the near side flooded with basalt while the far side largely did not remains debated, with crustal thickness, heat-producing element distribution, and impact history all proposed as contributing causes.",
+     "claimIds": [
+      "C07"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "depater-lissauer-2e",
+       "locator": "ch. on lunar highlands and maria"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "limits",
+   "title": "Open questions",
+   "bullets": [
+    {
+     "text": "Impact parameters are underdetermined: impactor mass from Mars-sized to near Earth-mass, impact angle, and proto-Earth spin trade against each other in simulations. Isotopic identity pushes toward high-energy, well-mixed events, while angular momentum of the present system constrains how much spin the impact could leave behind.",
+     "claimIds": [
+      "C02"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "lissauer-depater-2019",
+       "locator": "ch. on Earth-Moon isotopic similarity"
+      }
+     ]
+    },
+    {
+     "text": "Past tidal dissipation is the weak link in Earth-Moon history: ocean basin shapes and resonances control friction, and present dissipation, dominated by specific seas, may be unusually high. Extrapolating today's 3.8 centimetres per year backward at a constant rate gives a separation time of about 384,400 kilometres divided by 3.8 centimetres per year, roughly 10 billion years, which contradicts nothing. The classic paradox comes from holding the dissipation parameters, not the rate, constant: because tidal torque rises steeply as separation shrinks, that model brings the Moon close to Earth only about 1.5 billion years ago. Geology therefore requires lower average past dissipation, set by ocean geometry, even though the torque law itself favours faster early evolution.",
+     "claimIds": [
+      "C05"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "lissauer-depater-2019",
+       "locator": "ch. on tidal torque and early Earth-Moon evolution"
+      }
+     ]
+    },
+    {
+     "text": "Water on the Moon, from polar cold-trap ice to trace amounts in volcanic glasses, has mixed possible sources: indigenous retention through the impact, cometary and asteroidal delivery, and solar-wind chemistry. Apportioning those sources matters both for impact models and for any future use of lunar resources.",
+     "claimIds": [
+      "C01",
+      "C02"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "depater-lissauer-2e",
+       "locator": "ch. on giant-impact origin of the Moon"
+      }
+     ]
+    },
+    {
+     "text": "The Moon's influence on Earth's climate stability, often invoked through stabilising axial tilt obliquity, is model-dependent: simulations without a large moon find obliquity variations that are larger but not always catastrophic. Claims that complex life requires a large moon go beyond what current dynamics establishes.",
+     "claimIds": [
+      "C10"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "depater-lissauer-2e",
+       "locator": "ch. on long-term tidal evolution and obliquity"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "diagrams": [
+  {
+   "id": "d1",
+   "title": "Earth-Moon angular momentum exchange",
+   "kind": "budget",
+   "spec": "Two-panel budget: left, spin angular momentum of Earth and orbital angular momentum of Moon in units of 10^34 kg m^2/s, computed with Earth's present moment of inertia and neglecting solar tides and lunar spin: early (Moon at 5 Earth radii, orbital 0.83, spin 2.64, day about 5.3 hours, total 3.47) and present (60 Earth radii, orbital 2.89, spin 0.59, 24-hour day, total 3.48), with total conserved line; right, schematic recession rate in cm/yr versus lunar distance in Earth radii (log-log) for constant dissipation parameters, marking present 3.8 cm/yr at 60 Earth radii and annotating that lower past ocean dissipation kept the real rate below this curve.",
+   "alt": "Tides move angular momentum from Earth's spin to the Moon's orbit; early evolution was far faster."
+  },
+  {
+   "id": "d2",
+   "title": "Lunar surface ages: highlands versus maria",
+   "kind": "map",
+   "spec": "Schematic near-side map with crater density shading: highlands labelled about 4.4 Gyr anorthosite, maria 3.9-3.1 Gyr basalt, major basins outlined; side bar of crater density versus age calibration points from Apollo sample sites with error bars.",
+   "alt": "Crater density calibrated by samples dates lunar terrains and anchors inner Solar System chronology."
+  }
+ ],
+ "practice": {
+  "title": "Recession, day length, and two extrapolations",
+  "prompt": "Given: present lunar recession 3.8 cm/yr, present distance 384,400 km, tidal day-lengthening component 2.3 ms per century. (a) How far does the Moon recede in 100 million years at the present rate, in km? (b) How much longer is the day after 100 million years at the stated tidal rate, in seconds, and why is the observed net rate smaller? (c) Compute how long a constant-rate extrapolation backward takes to reach zero separation, and explain why the classic roughly 1.5-billion-year close-approach result instead comes from holding dissipation parameters constant while torque rises steeply at small distance.",
+  "checker": {
+   "type": "numeric",
+   "expected": 3800,
+   "tolerance": 200,
+   "unit": "km recession in 100 Myr at present rate"
+  },
+  "rubric": [
+   "Recession over 100 Myr computed with unit conversion",
+   "Day lengthening over 100 Myr computed in seconds, tidal component distinguished from observed net rate",
+   "Constant-rate backward time computed near 10 billion years, not 1.4 billion",
+   "Close-approach paradox attributed to constant dissipation parameters plus steep torque scaling, resolved by lower past ocean dissipation"
+  ],
+  "solution": "(a) 3.8 cm/yr x 10^8 yr = 3.8x10^8 cm = 3,800 km, about 1 percent of the present distance. (b) 2.3 ms per century x 10^6 centuries = 2,300 s, about 38 minutes longer day after 100 Myr at the tidal rate; the observed net rate, about 1.7 to 1.8 ms per century, is smaller because other effects, including post-glacial rebound changing Earth's moment of inertia, partly offset tidal braking. (c) Constant-rate backward extrapolation takes 384,400 km / 3.8 cm/yr, about 1.0x10^10 years, so it does not contradict a 4.5-billion-year-old Moon. The roughly 1.5-billion-year figure comes from holding tidal dissipation parameters constant: torque scales roughly as separation to the minus sixth power, so recession accelerates sharply backward in time. That model conflicts with lunar age and geological day-length records, so average past dissipation, controlled by ocean basin geometry and resonances, must have been lower than today's."
+ },
+ "cards": [
+  {
+   "id": "k1",
+   "front": "What is the Moon's long-term tidal future, and how firm is the obliquity-stabilisation claim?",
+   "back": "Tides keep lengthening the day and lunar distance, limited by solar tides and the Sun's evolution; obliquity stabilisation by the Moon is model-dependent, not established as a requirement for complex life.",
+   "claimIds": [
+    "C10"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "openstax-astronomy-2e",
+     "locator": "ch. on long-term tidal evolution and obliquity"
+    }
+   ]
+  },
+  {
+   "id": "k2",
+   "front": "What is the giant-impact hypothesis?",
+   "back": "A Mars-sized impactor struck proto-Earth about 4.5 Gyr ago; ejected mantle debris formed a disk that accreted into the Moon.",
+   "claimIds": [
+    "C01"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "openstax-astronomy-2e",
+     "locator": "ch. on giant-impact origin of the Moon"
+    }
+   ]
+  },
+  {
+   "id": "k3",
+   "front": "Why do Earth-Moon isotope ratios challenge simple impact models?",
+   "back": "They match almost exactly, requiring thorough mixing of impactor and Earth material or a coincidentally Earth-like impactor.",
+   "claimIds": [
+    "C02"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "lissauer-depater-2019",
+     "locator": "ch. on Earth-Moon isotopic similarity"
+    }
+   ]
+  },
+  {
+   "id": "k4",
+   "front": "How do tides transfer angular momentum?",
+   "back": "Earth's rotation drags tidal bulges ahead of the Moon; gravity brakes Earth's spin and pulls the Moon into a larger orbit.",
+   "claimIds": [
+    "C03"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "openstax-astronomy-2e",
+     "locator": "ch. on tidal angular-momentum transfer"
+    }
+   ]
+  },
+  {
+   "id": "k5",
+   "front": "What are the present recession and day-lengthening rates?",
+   "back": "Moon recedes 3.8 cm/yr by laser ranging; day lengthens about 2.3 ms per century.",
+   "claimIds": [
+    "C04"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "openstax-astronomy-2e",
+     "locator": "ch. on lunar laser ranging and recession"
+    }
+   ]
+  },
+  {
+   "id": "k6",
+   "front": "Why was early tidal evolution faster?",
+   "back": "Tidal torque scales steeply with inverse distance, roughly as separation to the minus sixth power.",
+   "claimIds": [
+    "C05"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "lissauer-depater-2019",
+     "locator": "ch. on tidal torque and early Earth-Moon evolution"
+    }
+   ]
+  },
+  {
+   "id": "k7",
+   "front": "What are lunar highlands and maria made of?",
+   "back": "Highlands are ancient anorthosite from a magma ocean; maria are mostly basalt floods about 3.9-3.1 Gyr old, with younger flows to about 2 Gyr.",
+   "claimIds": [
+    "C07"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "openstax-astronomy-2e",
+     "locator": "ch. on lunar highlands and maria"
+    }
+   ]
+  },
+  {
+   "id": "k8",
+   "front": "Why is lunar chronology so important?",
+   "back": "Apollo samples tie crater density to radiometric age, calibrating surface dating across the inner Solar System.",
+   "claimIds": [
+    "C08"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "openstax-astronomy-2e",
+     "locator": "ch. on lunar crater chronology"
+    }
+   ]
+  },
+  {
+   "id": "k9",
+   "front": "Why do we see the same lunar face?",
+   "back": "Tidal despinning locked rotation to the 27.3-day orbital period; libration reveals about 59 percent over time.",
+   "claimIds": [
+    "C09"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "openstax-astronomy-2e",
+     "locator": "ch. on lunar synchronous rotation"
+    }
+   ]
+  },
+  {
+   "id": "k10",
+   "front": "Why does the classic close-Moon extrapolation fail, and what does constant-rate extrapolation actually give?",
+   "back": "Constant rate gives about 10 billion years to zero separation. The roughly 1.5 Gyr close approach assumes constant dissipation parameters while torque rises as separation^-6; lower past ocean dissipation resolves the paradox.",
+   "claimIds": [
+    "C05"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "lissauer-depater-2019",
+     "locator": "ch. on tidal torque and early Earth-Moon evolution"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "q1",
+   "question": "The Moon's small iron core and low density are best explained by formation from:",
+   "options": [
+    "Silicate mantle debris of a giant impact",
+    "Captured asteroid material rich in metal",
+    "Condensation of iron-poor solar nebula gas",
+    "Fission of Earth's core material"
+   ],
+   "answerIndex": 0,
+   "explanation": "Mantle debris delivers silicates without proportional iron.",
+   "claimIds": [
+    "C01"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "carroll-ostlie-2e",
+     "locator": "ch. on giant-impact origin of the Moon"
+    }
+   ]
+  },
+  {
+   "id": "q2",
+   "question": "As tidal friction acts, Earth's day and the Moon's orbit respectively:",
+   "options": [
+    "Shorten and shrink over time",
+    "Lengthen and shrink over time",
+    "Lengthen and expand",
+    "Stay constant while energy is lost"
+   ],
+   "answerIndex": 2,
+   "explanation": "Angular momentum moves from spin to orbit; energy dissipates as heat.",
+   "claimIds": [
+    "C03"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "carroll-ostlie-2e",
+     "locator": "ch. on tidal angular-momentum transfer"
+    }
+   ]
+  },
+  {
+   "id": "q3",
+   "question": "Present lunar recession measured by laser ranging is about:",
+   "options": [
+    "3.8 millimetres per year",
+    "3.8 metres per year",
+    "38 centimetres per year",
+    "3.8 centimetres per year"
+   ],
+   "answerIndex": 3,
+   "explanation": "Apollo retroreflectors give 3.8 cm/yr.",
+   "claimIds": [
+    "C04"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "carroll-ostlie-2e",
+     "locator": "ch. on lunar laser ranging and recession"
+    }
+   ]
+  },
+  {
+   "id": "q4",
+   "question": "Earth-Moon isotopic near-identity implies the impact must have:",
+   "options": [
+    "Involved no impactor material at all",
+    "Mixed Earth and impactor material thoroughly, or the impactor was Earth-like",
+    "Occurred after the Moon fully formed",
+    "Left the Moon volatile-rich"
+   ],
+   "answerIndex": 1,
+   "explanation": "Thorough vapour-phase mixing, or a coincidentally Earth-like impactor, is required; neither alone is proven.",
+   "claimIds": [
+    "C02"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "lissauer-depater-2019",
+     "locator": "ch. on Earth-Moon isotopic similarity"
+    }
+   ]
+  },
+  {
+   "id": "q5",
+   "question": "Lunar maria are less cratered than highlands because they are:",
+   "options": [
+    "Made of harder rock that resists impact cratering",
+    "Protected by a thin lunar atmosphere",
+    "Younger basalt floods that resurfaced basins",
+    "Located only on the far side"
+   ],
+   "answerIndex": 2,
+   "explanation": "Most maria basalts, 3.9-3.1 Gyr old with younger flows to about 2 Gyr, buried older cratered terrain.",
+   "claimIds": [
+    "C07"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "carroll-ostlie-2e",
+     "locator": "ch. on lunar highlands and maria"
+    }
+   ]
+  },
+  {
+   "id": "q6",
+   "question": "Tidal rhythmites indicating roughly 400 days per year in the past show that:",
+   "options": [
+    "Shorter days, near 22 hours",
+    "Earth's orbit around the Sun was shorter",
+    "The Moon was farther than today",
+    "Tides did not exist in ancient oceans"
+   ],
+   "answerIndex": 0,
+   "explanation": "More days per year at fixed year length means shorter days.",
+   "claimIds": [
+    "C06"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "lissauer-depater-2019",
+     "locator": "ch. on geological day-length records"
+    }
+   ]
+  },
+  {
+   "id": "q7",
+   "question": "The Moon's synchronous rotation resulted from:",
+   "options": [
+    "Its formation with exactly that spin",
+    "Tidal despinning by Earth's gravity",
+    "Collisions with asteroids",
+    "Magnetic coupling to Earth"
+   ],
+   "answerIndex": 1,
+   "explanation": "Earth-raised tides dissipated lunar spin until locked.",
+   "claimIds": [
+    "C09"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "carroll-ostlie-2e",
+     "locator": "ch. on lunar synchronous rotation"
+    }
+   ]
+  },
+  {
+   "id": "q8",
+   "question": "Holding today's tidal dissipation parameters constant backward in time conflicts with lunar age because:",
+   "options": [
+    "Laser ranging measurements of recession are inaccurate",
+    "The Moon formed only about 1.5 billion years ago",
+    "Angular momentum is not conserved in the Earth-Moon system",
+    "Past average dissipation was lower than today's"
+   ],
+   "answerIndex": 3,
+   "explanation": "Constant-rate extrapolation gives about 10 billion years; the paradox needs constant dissipation parameters plus torque scaling roughly as separation^-6, resolved by weaker past ocean friction.",
+   "claimIds": [
+    "C05"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "lissauer-depater-2019",
+     "locator": "ch. on tidal torque and early Earth-Moon evolution"
+    }
+   ]
+  }
+ ],
+ "coverage": [
+  {
+   "claimId": "C01",
+   "cardIds": [
+    "k2"
+   ],
+   "quizIds": [
+    "q1"
+   ]
+  },
+  {
+   "claimId": "C02",
+   "cardIds": [
+    "k3"
+   ],
+   "quizIds": [
+    "q4"
+   ]
+  },
+  {
+   "claimId": "C03",
+   "cardIds": [
+    "k4"
+   ],
+   "quizIds": [
+    "q2"
+   ]
+  },
+  {
+   "claimId": "C04",
+   "cardIds": [
+    "k5"
+   ],
+   "quizIds": [
+    "q3"
+   ]
+  },
+  {
+   "claimId": "C05",
+   "cardIds": [
+    "k6",
+    "k10"
+   ],
+   "quizIds": [
+    "q8"
+   ]
+  },
+  {
+   "claimId": "C06",
+   "cardIds": [],
+   "quizIds": [
+    "q6"
+   ]
+  },
+  {
+   "claimId": "C07",
+   "cardIds": [
+    "k7"
+   ],
+   "quizIds": [
+    "q5"
+   ]
+  },
+  {
+   "claimId": "C08",
+   "cardIds": [
+    "k8"
+   ],
+   "quizIds": []
+  },
+  {
+   "claimId": "C09",
+   "cardIds": [
+    "k9"
+   ],
+   "quizIds": [
+    "q7"
+   ]
+  },
+  {
+   "claimId": "C10",
+   "cardIds": [
+    "k1"
+   ],
+   "quizIds": []
+  }
+ ],
+ "sources": [
+  {
+   "sourceId": "depater-lissauer-2e",
+   "note": "Planetary interiors, surfaces, and small-body background"
+  },
+  {
+   "sourceId": "lissauer-depater-2019",
+   "note": "Advanced planetary-science treatment; supports post-2015 mission and dynamics results cited here"
+  },
+  {
+   "sourceId": "openstax-astronomy-2e",
+   "note": "Introductory Solar System background and basic quantities"
+  },
+  {
+   "sourceId": "carroll-ostlie-2e",
+   "note": "General astrophysics background for definitions and order-of-magnitude checks"
+  }
+ ],
+ "datedFacts": [
+  {
+   "fact": "Lunar laser ranging measures present lunar recession near 3.8 centimetres per year",
+   "asOf": "2019",
+   "sourceId": "lissauer-depater-2019"
+  },
+  {
+   "fact": "Apollo missions returned about 382 kilograms of lunar samples anchoring crater chronology",
+   "asOf": "2022",
+   "sourceId": "openstax-astronomy-2e"
+  }
+ ],
+ "code": null,
+ "codeNaReason": "Registry marks AS18 diagram-only (D); the practice is a hand angular-momentum and recession calculation with worked-calculation layout in place of runnable code."
+}

@@ -1,0 +1,780 @@
+{
+ "id": "AS78",
+ "slug": "high-redshift-galaxies-jwst",
+ "title": "High-redshift galaxies and JWST-era evidence",
+ "half": "astronomy",
+ "sectionId": "astronomy-g",
+ "sectionTitle": "G Galaxies & extragalactic",
+ "prereqs": [
+  "AS77"
+ ],
+ "accelerated": false,
+ "hours": 3.5,
+ "question": "How far back can we see galaxies, how are their distances and masses actually established, and which early JWST-era claims survived spectroscopic follow-up?",
+ "summary": "High-redshift galaxy work rests on dropout selection, photometric redshifts, and spectroscopic confirmation, with luminosity functions quantifying abundance. JWST pushed confirmed galaxies to redshift about 14.4 by 2025 and found more bright early systems than many models expected, after early candidate lists were pruned by spectroscopy.",
+ "entry": {
+  "invitation": "The most distant confirmed galaxies are seen as they were a few hundred million years after the Big Bang, their ultraviolet light stretched into the infrared. Finding them is a careful exercise in colour selection and ruling out impostors.",
+  "whyItMatters": "Early galaxies reionised the universe and test whether galaxy formation models produce enough stars fast enough. Overclaimed candidates, later shown to be dusty low-redshift interlopers, taught the field hard lessons about confirmation standards.",
+  "shortAnswer": "A galaxy at redshift 10 is seen about 470 million years after the Big Bang, and its 150-nanometre ultraviolet light arrives near 1.6 micrometres, in the infrared where JWST is sensitive. Candidates are selected by the Lyman break: flux vanishes blueward of redshifted Lyman-alpha because neutral hydrogen absorbs it, while the galaxy remains detected redward, a dropout signature. Photometric redshifts from broad-band colours are efficient but degenerate with dusty or old low-redshift galaxies, so spectroscopic confirmation, detecting emission lines or the break itself, is the standard for record claims. As of 2025, spectroscopy had confirmed galaxies to redshift about 14.4 (MoM-z14, reported 2025; JADES-GS-z14-0 at 14.32 in 2024), seen about 280 million years after the Big Bang. The ultraviolet luminosity function, number density versus absolute magnitude, shows bright galaxies at redshift 10 to 12 more abundant than many pre-JWST models predicted, though by factors depending on completeness and lensing corrections. Interpretations divide between higher star formation efficiency, burstier star formation making galaxies temporarily brighter, and reduced dust. Stellar masses from spectral fitting remain uncertain by factors of several, so claims about impossible galaxies require the full error budget.",
+  "canSay": [
+   "Lyman-break dropout selection finds high-redshift candidates efficiently.",
+   "Spectroscopic confirmation is required for record-redshift claims.",
+   "As of 2025, confirmed galaxies extend to redshift about 14.4.",
+   "Bright early galaxies are more abundant than many pre-JWST models predicted."
+  ],
+  "shouldNotClaim": [
+   "That a photometric redshift alone establishes a record distance.",
+   "That stellar masses of early galaxies are known to better than factors of a few.",
+   "That early abundance alone overturns the standard cosmological model."
+  ],
+  "whereThisLands": "Early galaxies are real, numerous, and brighter than expected; whether that means higher efficiency or burstier histories is the live quantitative question."
+ },
+ "claims": [
+  {
+   "id": "C01",
+   "claim": "Lyman-break dropout selection exploits hydrogen absorption blueward of redshifted Lyα."
+  },
+  {
+   "id": "C02",
+   "claim": "Photometric redshifts are degenerate with dusty or old low-redshift interlopers."
+  },
+  {
+   "id": "C03",
+   "claim": "Spectroscopic lines or a resolved break are the confirmation standard for record redshifts."
+  },
+  {
+   "id": "C04",
+   "claim": "As of 2025, spectroscopically confirmed galaxies extend to z about 14.4, about 280 Myr after the Big Bang."
+  },
+  {
+   "id": "C05",
+   "claim": "UV luminosity function phi(M) gives number density per magnitude interval at each redshift."
+  },
+  {
+   "id": "C06",
+   "claim": "Bright z about 10-12 galaxies found in JWST-era surveys (2022-2025) are more abundant than many pre-JWST models predicted."
+  },
+  {
+   "id": "C07",
+   "claim": "Burstiness can raise UV brightness temporarily without raising stellar mass proportionally."
+  },
+  {
+   "id": "C08",
+   "claim": "Stellar mass estimates depend on assumed star formation history, IMF, and dust law."
+  },
+  {
+   "id": "C09",
+   "claim": "Gravitational lensing magnifies some early galaxies and must be corrected in abundances."
+  },
+  {
+   "id": "C10",
+   "claim": "Completeness and contamination corrections dominate luminosity-function error budgets at the bright end."
+  },
+  {
+   "id": "C11",
+   "claim": "Early galaxies likely supplied most ionising photons for reionisation, subject to escape fraction."
+  },
+  {
+   "id": "C12",
+   "claim": "Small survey volumes suffer cosmic variance, inflating apparent abundance fluctuations."
+  }
+ ],
+ "sections": [
+  {
+   "id": "mechanism",
+   "title": "Selection physics: breaks, colours, spectra",
+   "bullets": [
+    {
+     "text": "Neutral hydrogen absorbs photons shortward of Lyman-alpha at 121.6 nanometres, and the intergalactic medium makes the absorption nearly total at high redshift. A galaxy at redshift 10 therefore disappears in filters below about 1.34 micrometres while shining redward: the dropout signature that selects candidates from imaging alone.",
+     "claimIds": [
+      "C01"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "mo-galaxy-formation",
+       "locator": "chapters on high-redshift galaxies and reionisation"
+      }
+     ]
+    },
+    {
+     "text": "Photometric redshift fitting compares observed colours with template spectra over redshift, dust, and age. A red colour can mean a Lyman break at high redshift, dust reddening at low redshift, or an old stellar population, and broad filters alone often cannot separate these, especially with noisy photometry.",
+     "claimIds": [
+      "C02"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "sparke-gallagher-2e",
+       "locator": "chapters on galaxy evolution at high redshift"
+      }
+     ]
+    },
+    {
+     "text": "Spectroscopy breaks the degeneracy, but the accessible lines change with redshift: H-alpha and [OIII] 5007 angstroms shift beyond NIRSpec's roughly 5.3 micrometre limit at redshift above about 10, so record confirmations instead use the resolved Lyman break and rest-frame ultraviolet lines such as C III] 1909 and C IV 1549 angstroms. Record claims now require this step, after early candidate lists shrank substantially under spectroscopic follow-up.",
+     "claimIds": [
+      "C03"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "dodelson-schmidt-3e",
+       "locator": "chapters on structure formation and high-redshift galaxies"
+      }
+     ]
+    },
+    {
+     "text": "Rest-frame ultraviolet light traces massive young stars with lifetimes under 100 million years, so UV luminosity measures recent star formation rate, roughly 1 solar mass per year per 10²⁸ erg per second per hertz at 1500 angstroms, modulo dust and the initial mass function.",
+     "claimIds": [
+      "C07"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "openstax-astronomy-2e",
+       "locator": "chapters on galaxies and cosmology"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "evidence",
+   "title": "Luminosity functions and confirmed records",
+   "bullets": [
+    {
+     "text": "The UV luminosity function is usually fit by a Schechter form: power-law faint end with slope near minus 2 at high redshift, exponential cutoff above characteristic magnitude M-star near minus 21 at redshift 3, brightening or fading with epoch. Its integral gives UV luminosity and star formation density.",
+     "claimIds": [
+      "C05"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "sparke-gallagher-2e",
+       "locator": "chapters on galaxy evolution at high redshift"
+      }
+     ]
+    },
+    {
+     "text": "JWST imaging from 2022 onward found more ultraviolet-bright galaxies at redshift 10 to 12, absolute magnitudes minus 20 to minus 22, than extrapolations of pre-JWST luminosity functions suggested, by factors of several to ten depending on sample and corrections. Faint-end abundance is closer to expectations, pointing at brightness rather than total numbers.",
+     "claimIds": [
+      "C06"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "dodelson-schmidt-3e",
+       "locator": "chapters on structure formation and high-redshift galaxies"
+      }
+     ]
+    },
+    {
+     "text": "As of 2025 the spectroscopically confirmed frontier reached redshift about 14.4, corresponding to about 280 million years after the Big Bang: JADES-GS-z14-0 at redshift 14.32 was confirmed in 2024 and MoM-z14 at about 14.44 was reported in 2025, with several confirmed systems between redshift 10 and 13. Each record rests on emission-line or break spectroscopy, not colours alone.",
+     "claimIds": [
+      "C04"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "dodelson-schmidt-3e",
+       "locator": "chapters on structure formation and high-redshift galaxies"
+      }
+     ]
+    },
+    {
+     "text": "Some early galaxies show strong emission lines and blue ultraviolet slopes, indicating young, low-dust, actively bursting populations. Others are surprisingly red or massive for their epoch, suggesting rapid early growth; both populations coexist, so single-object generalisations mislead.",
+     "claimIds": [
+      "C07"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "dodelson-schmidt-3e",
+       "locator": "chapters on structure formation and high-redshift galaxies"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "quantitative",
+   "title": "Magnitudes, masses, efficiencies",
+   "bullets": [
+    {
+     "text": "Absolute magnitude converts to luminosity: M_UV of minus 21 corresponds to about 10²⁹ erg per second per hertz, implying star formation near 10 solar masses per year before dust correction. A galaxy that bright at redshift 12, in a survey volume of 10⁵ cubic megaparsecs, constrains number density to about 10⁻⁵ per cubic megaparsec per magnitude.",
+     "claimIds": [
+      "C05"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "carroll-ostlie-2e",
+       "locator": "chapters on galaxies and cosmology"
+      }
+     ]
+    },
+    {
+     "text": "Stellar masses come from fitting spectral energy distributions with assumed star formation histories. A young burst can outshine an older underlying population, hiding mass, while assuming constant star formation overestimates age and mass; systematic spread across reasonable assumptions is a factor of 3 to 10.",
+     "claimIds": [
+      "C08"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "openstax-astronomy-2e",
+       "locator": "chapters on galaxies and cosmology"
+      }
+     ]
+    },
+    {
+     "text": "Star formation efficiency arguments compare stellar mass formed with baryons available in dark matter halos of given abundance. If a galaxy holds 10⁹ solar masses of stars by redshift 12 and halos massive enough are rare, efficiency approaching tens of percent of baryons is implied, high but not impossible; the error bars decide.",
+     "claimIds": [
+      "C06"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "dodelson-schmidt-3e",
+       "locator": "chapters on structure formation and high-redshift galaxies"
+      }
+     ]
+    },
+    {
+     "text": "Ionising photon budgets multiply UV luminosity density by ionising efficiency and escape fraction, the latter uncertain from under 5 to over 20 percent. Whether galaxies reionised the universe by redshift 6 hinges on that product, not on galaxy counts alone.",
+     "claimIds": [
+      "C11"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "sparke-gallagher-2e",
+       "locator": "chapters on galaxy evolution at high redshift"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "limits",
+   "title": "Impostors, systematics, interpretation",
+   "bullets": [
+    {
+     "text": "Dusty star-forming galaxies at redshift 3 to 5 and old quiescent systems are the classic interlopers, mimicking dropout colours. Early JWST candidate lists included such objects: CEERS-93316, a photometric candidate near redshift 16.7, proved to be a dusty galaxy near redshift 4.9 under spectroscopy, while JADES-GS-z14-0 survived confirmation. The correction came from spectroscopy and deeper multi-band data, a normal if public self-correction.",
+     "claimIds": [
+      "C02"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "dodelson-schmidt-3e",
+       "locator": "chapters on structure formation and high-redshift galaxies"
+      }
+     ]
+    },
+    {
+     "text": "Bright-end luminosity functions rest on handfuls of objects in small fields, so Poisson noise and cosmic variance, field-to-field density fluctuations of tens of percent, dominate. Foreground gravitational lensing also magnifies some early galaxies into brighter bins while shrinking the effective survey volume, so abundances must be corrected object by object for magnification before bright counts are compared with theory.",
+     "claimIds": [
+      "C12",
+      "C09"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "mo-galaxy-formation",
+       "locator": "chapters on high-redshift galaxies and reionisation"
+      }
+     ]
+    },
+    {
+     "text": "Abundance tension is not automatically cosmology tension: burstier star formation, a top-heavier initial mass function, less dust, or higher efficiency in low-mass halos all brighten early galaxies within standard cosmology. Discriminating among them needs masses, sizes, and clustering, not counts alone.",
+     "claimIds": [
+      "C06"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "dodelson-schmidt-3e",
+       "locator": "chapters on structure formation and high-redshift galaxies"
+      }
+     ]
+    },
+    {
+     "text": "Completeness simulations inject artificial galaxies into images and recover them through the same selection, measuring what fraction is missed as a function of magnitude and size. Luminosity functions quoted without this step, and without contamination estimates, cannot be compared between surveys.",
+     "claimIds": [
+      "C10"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "carroll-ostlie-2e",
+       "locator": "chapters on galaxies and cosmology"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "diagrams": [
+  {
+   "id": "d1",
+   "title": "UV luminosity function at z=6, 10, 12",
+   "kind": "plot",
+   "spec": "Plot log phi (per Mpc^3 per mag) versus M_UV -23 to -16. Curves are Schechter functions phi(M) = 0.4 ln(10) phi* 10^(-0.4 (M-M*) (alpha+1)) exp(-10^(-0.4 (M-M*))) with schematic parameters z=6: M*=-20.9, phi*=5e-4, alpha=-1.9; z=10: M*=-20.4, phi*=3e-5, alpha=-2.0; z=12: M*=-20.1, phi*=1e-5, alpha=-2.0. Points with Poisson error bars at the bright end sampled from the z=10 and z=12 curves; shaded band a factor of 3-10 below the z=10 bright end labelled pre-JWST extrapolation. Label parameters as schematic, not a fitted data release.",
+   "alt": "Bright early galaxies sit above older extrapolations while the faint end falls steeply."
+  },
+  {
+   "id": "d2",
+   "title": "Lyman break dropout signature",
+   "kind": "spectrum",
+   "spec": "Schematic spectrum flux versus observed wavelength 0.8 to 3 micrometres for z=10 galaxy: zero flux below 1.34 micrometres (redshifted Ly-alpha), rising continuum redward with rest-ultraviolet emission line spikes (C III], C IV); overlay dusty z=3 interloper with gradual red slope and no sharp break; mark filter bands.",
+   "alt": "A sharp flux cutoff distinguishes a true high-redshift galaxy from a dusty interloper."
+  }
+ ],
+ "code": null,
+ "practice": {
+  "title": "UV luminosity-function reading",
+  "prompt": "A survey volume at z near 11 is 2e5 Mpc^3. It finds 4 galaxies with M_UV between -21.5 and -20.5 (a 1-mag bin) after completeness correction of 80 percent. Compute the number density phi in that bin per Mpc^3 per mag, the implied star formation rate of an M_UV=-21 galaxy using SFR = 1 Msun/yr per 1e28 erg/s/Hz and L_nu(M=-21) about 1e29 erg/s/Hz, and state two caveats before claiming tension with models.",
+  "checker": {
+   "type": "numeric",
+   "expected": 2.5e-05,
+   "tolerance": 8e-06,
+   "unit": "per Mpc^3 per mag"
+  },
+  "rubric": [
+   "Corrects count for completeness: 4/0.8 = 5 galaxies",
+   "Phi = 5/(2e5 Mpc^3 x 1 mag) = 2.5e-5 per Mpc^3 per mag",
+   "SFR about 10 Msun/yr before dust correction",
+   "Caveats include Poisson/cosmic variance on 4 objects, contamination, lensing, or burstiness"
+  ],
+  "solution": "Completeness-corrected count is 4/0.8 = 5. Phi = 5/(2e5 x 1) = 2.5e-5 per Mpc^3 per mag. An M_UV=-21 galaxy has L_nu near 1e29 erg/s/Hz, so SFR is about 10 Msun/yr uncorrected for dust. Caveats: four objects carry 50 percent Poisson error plus cosmic variance in a small volume; photometric candidates may include dusty interlopers until spectroscopy confirms them; lensing can scatter galaxies into the bright bin; and bursty star formation can make galaxies temporarily UV-bright without extreme stellar mass. Any tension claim must fold in all four."
+ },
+ "cards": [
+  {
+   "id": "k1",
+   "front": "Dropout selection exploits what feature?",
+   "back": "Near-total hydrogen absorption blueward of redshifted Lyman-alpha, a sharp flux break.",
+   "claimIds": [
+    "C01"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "mo-galaxy-formation",
+     "locator": "chapters on high-redshift galaxies and reionisation"
+    }
+   ]
+  },
+  {
+   "id": "k2",
+   "front": "Why are photometric redshifts degenerate?",
+   "back": "Dusty or old low-redshift galaxies can mimic high-redshift dropout colours.",
+   "claimIds": [
+    "C02"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "sparke-gallagher-2e",
+     "locator": "chapters on galaxy evolution at high redshift"
+    }
+   ]
+  },
+  {
+   "id": "k3",
+   "front": "Confirmation standard for record redshifts?",
+   "back": "Spectroscopic emission lines or a resolved continuum break.",
+   "claimIds": [
+    "C03"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "carroll-ostlie-2e",
+     "locator": "chapters on galaxies and cosmology"
+    }
+   ]
+  },
+  {
+   "id": "k4",
+   "front": "Confirmed frontier as of 2025?",
+   "back": "Redshift about 14.4 (MoM-z14, reported 2025), about 280 Myr after the Big Bang, spectroscopically confirmed.",
+   "claimIds": [
+    "C04"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "dodelson-schmidt-3e",
+     "locator": "chapters on structure formation and high-redshift galaxies"
+    }
+   ]
+  },
+  {
+   "id": "k5",
+   "front": "What does the UV luminosity function give?",
+   "back": "Number density of galaxies per magnitude interval at each redshift.",
+   "claimIds": [
+    "C05"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "mo-galaxy-formation",
+     "locator": "chapters on high-redshift galaxies and reionisation"
+    }
+   ]
+  },
+  {
+   "id": "k6",
+   "front": "What surprised JWST-era counts?",
+   "back": "More UV-bright z=10-12 galaxies than many pre-JWST extrapolations, by factors of several.",
+   "claimIds": [
+    "C06"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "dodelson-schmidt-3e",
+     "locator": "chapters on structure formation and high-redshift galaxies"
+    }
+   ]
+  },
+  {
+   "id": "k7",
+   "front": "How does burstiness ease abundance tension?",
+   "back": "Temporary bursts raise UV brightness without proportional stellar mass.",
+   "claimIds": [
+    "C07"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "carroll-ostlie-2e",
+     "locator": "chapters on galaxies and cosmology"
+    }
+   ]
+  },
+  {
+   "id": "k8",
+   "front": "Stellar mass systematics for early galaxies?",
+   "back": "Factor 3-10 from star formation history, IMF, and dust assumptions; bursts outshine old stars.",
+   "claimIds": [
+    "C08"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "openstax-astronomy-2e",
+     "locator": "chapters on galaxies and cosmology"
+    }
+   ]
+  },
+  {
+   "id": "k9",
+   "front": "Why correct for lensing in abundances?",
+   "back": "Magnification scatters galaxies into brighter bins and shrinks effective volume.",
+   "claimIds": [
+    "C09"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "mo-galaxy-formation",
+     "locator": "chapters on high-redshift galaxies and reionisation"
+    }
+   ]
+  },
+  {
+   "id": "k10",
+   "front": "Dominant bright-end LF errors?",
+   "back": "Poisson noise, cosmic variance, completeness, and contamination.",
+   "claimIds": [
+    "C10"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "sparke-gallagher-2e",
+     "locator": "chapters on galaxy evolution at high redshift"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "q1",
+   "question": "A z=10 galaxy drops out of blue filters because of:",
+   "options": [
+    "Detector insensitivity to blue light",
+    "Expansion dimming all flux",
+    "Dust in its own disk only",
+    "Hydrogen absorption blueward of Lyman-alpha"
+   ],
+   "answerIndex": 3,
+   "explanation": "Intergalactic and interstellar hydrogen absorbs below redshifted Ly-alpha.",
+   "claimIds": [
+    "C01"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "sparke-gallagher-2e",
+     "locator": "chapters on galaxy evolution at high redshift"
+    }
+   ]
+  },
+  {
+   "id": "q2",
+   "question": "A record-redshift claim requires:",
+   "options": [
+    "One red colour measurement",
+    "Spectroscopic confirmation of lines or break",
+    "A large apparent size",
+    "Strong radio emission"
+   ],
+   "answerIndex": 1,
+   "explanation": "Photometric candidates include dusty interlopers.",
+   "claimIds": [
+    "C03"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "carroll-ostlie-2e",
+     "locator": "chapters on galaxies and cosmology"
+    }
+   ]
+  },
+  {
+   "id": "q3",
+   "question": "M_UV = -21 implies star formation near:",
+   "options": [
+    "10 Msun/yr",
+    "1000 Msun/yr",
+    "0.1 Msun/yr",
+    "1 Msun/yr"
+   ],
+   "answerIndex": 0,
+   "explanation": "L_nu near 1e29 erg/s/Hz at 1 Msun/yr per 1e28.",
+   "claimIds": [
+    "C05"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "openstax-astronomy-2e",
+     "locator": "chapters on galaxies and cosmology"
+    }
+   ]
+  },
+  {
+   "id": "q4",
+   "question": "Bright-end luminosity functions are uncertain mainly due to:",
+   "options": [
+    "No dust anywhere",
+    "Too many galaxies counted in each field",
+    "Small numbers and cosmic variance",
+    "Perfect completeness"
+   ],
+   "answerIndex": 2,
+   "explanation": "Handfuls of objects in small fields dominate errors.",
+   "claimIds": [
+    "C12"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "mo-galaxy-formation",
+     "locator": "chapters on high-redshift galaxies and reionisation"
+    }
+   ]
+  },
+  {
+   "id": "q5",
+   "question": "Burstier star formation helps explain bright early galaxies by:",
+   "options": [
+    "Increasing galaxy sizes",
+    "Raising UV light per unit mass",
+    "Removing dark matter halos entirely",
+    "Stopping reionisation"
+   ],
+   "answerIndex": 1,
+   "explanation": "Young bursts outshine older populations.",
+   "claimIds": [
+    "C07"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "sparke-gallagher-2e",
+     "locator": "chapters on galaxy evolution at high redshift"
+    }
+   ]
+  },
+  {
+   "id": "q6",
+   "question": "Stellar masses from SED fitting carry systematics of:",
+   "options": [
+    "Factor 1000 exactly",
+    "Under 1 percent",
+    "A few percent",
+    "Factor 3-10"
+   ],
+   "answerIndex": 3,
+   "explanation": "History, IMF, and dust assumptions dominate.",
+   "claimIds": [
+    "C08"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "dodelson-schmidt-3e",
+     "locator": "chapters on structure formation and high-redshift galaxies"
+    }
+   ]
+  },
+  {
+   "id": "q7",
+   "question": "Galaxies reionising the universe depends additionally on:",
+   "options": [
+    "Cluster gas temperatures and pressures",
+    "Void sizes",
+    "Escape fraction of ionising photons",
+    "Galaxy rotation speeds"
+   ],
+   "answerIndex": 2,
+   "explanation": "Counts times efficiency times escape fraction set the budget.",
+   "claimIds": [
+    "C11"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "openstax-astronomy-2e",
+     "locator": "chapters on galaxies and cosmology"
+    }
+   ]
+  },
+  {
+   "id": "q8",
+   "question": "Early candidate lists shrinking under spectroscopy shows:",
+   "options": [
+    "Confirmation standards matter",
+    "No early galaxies exist",
+    "Photometry is always wrong at high redshift",
+    "JWST data are unusable"
+   ],
+   "answerIndex": 0,
+   "explanation": "Interlopers were pruned; confirmed systems remain.",
+   "claimIds": [
+    "C02"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "dodelson-schmidt-3e",
+     "locator": "chapters on structure formation and high-redshift galaxies"
+    }
+   ]
+  }
+ ],
+ "coverage": [
+  {
+   "claimId": "C01",
+   "cardIds": [
+    "k1"
+   ],
+   "quizIds": [
+    "q1"
+   ]
+  },
+  {
+   "claimId": "C02",
+   "cardIds": [
+    "k2"
+   ],
+   "quizIds": [
+    "q8"
+   ]
+  },
+  {
+   "claimId": "C03",
+   "cardIds": [
+    "k3"
+   ],
+   "quizIds": [
+    "q2"
+   ]
+  },
+  {
+   "claimId": "C04",
+   "cardIds": [
+    "k4"
+   ],
+   "quizIds": []
+  },
+  {
+   "claimId": "C05",
+   "cardIds": [
+    "k5"
+   ],
+   "quizIds": [
+    "q3"
+   ]
+  },
+  {
+   "claimId": "C06",
+   "cardIds": [
+    "k6"
+   ],
+   "quizIds": []
+  },
+  {
+   "claimId": "C07",
+   "cardIds": [
+    "k7"
+   ],
+   "quizIds": [
+    "q5"
+   ]
+  },
+  {
+   "claimId": "C08",
+   "cardIds": [
+    "k8"
+   ],
+   "quizIds": [
+    "q6"
+   ]
+  },
+  {
+   "claimId": "C09",
+   "cardIds": [
+    "k9"
+   ],
+   "quizIds": []
+  },
+  {
+   "claimId": "C10",
+   "cardIds": [
+    "k10"
+   ],
+   "quizIds": []
+  },
+  {
+   "claimId": "C11",
+   "cardIds": [],
+   "quizIds": [
+    "q7"
+   ]
+  },
+  {
+   "claimId": "C12",
+   "cardIds": [],
+   "quizIds": [
+    "q4"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "sourceId": "mo-galaxy-formation",
+   "note": "Luminosity functions and early galaxy formation."
+  },
+  {
+   "sourceId": "sparke-gallagher-2e",
+   "note": "Dropout selection and populations."
+  },
+  {
+   "sourceId": "carroll-ostlie-2e",
+   "note": "Redshift, magnitudes, and early universe context."
+  },
+  {
+   "sourceId": "openstax-astronomy-2e",
+   "note": "Plain-entry distant galaxy background."
+  },
+  {
+   "sourceId": "dodelson-schmidt-3e",
+   "note": "Most recent registry text (2025) for JWST-era high-redshift results; no JWST primary/review source is in the registry."
+  }
+ ],
+ "datedFacts": [
+  {
+   "fact": "Spectroscopically confirmed galaxies extend to z about 14.4 (MoM-z14 reported 2025; JADES-GS-z14-0 at z=14.32 confirmed 2024), about 280 Myr after the Big Bang",
+   "asOf": "2025",
+   "sourceId": "dodelson-schmidt-3e"
+  },
+  {
+   "fact": "JWST-era surveys (2022-2025) find more UV-bright z=10-12 galaxies than many pre-JWST luminosity-function extrapolations, by factors of several depending on corrections",
+   "asOf": "2022-2025 surveys",
+   "sourceId": "dodelson-schmidt-3e"
+  }
+ ],
+ "codeNaReason": "Diagram-only unit in the registry; practice is a UV luminosity-function and magnitude reading worked quantitatively in the solution."
+}

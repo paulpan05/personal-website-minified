@@ -1,0 +1,759 @@
+{
+ "id": "AS87",
+ "slug": "inflation-primordial-perturbations",
+ "title": "Inflation and primordial perturbations: status and falsifiers",
+ "half": "astronomy",
+ "sectionId": "astronomy-h",
+ "sectionTitle": "Cosmology",
+ "prereqs": [
+  "AS81",
+  "AS83"
+ ],
+ "accelerated": false,
+ "hours": 4.0,
+ "question": "What problems does inflation solve, what does it predict for primordial perturbations, and what observations could falsify it?",
+ "summary": "A brief early epoch of accelerated expansion explains the horizon and flatness puzzles and generates the seeds of structure from quantum fluctuations. Its generic predictions fare well; the specific model and energy scale remain unknown.",
+ "entry": {
+  "invitation": "The microwave sky has nearly the same temperature in directions that, in a plain hot Big Bang, were never in causal contact. Inflation proposes that space itself expanded enormously for a fraction of a second, stretching a tiny uniform patch to cosmic size.",
+  "whyItMatters": "Inflation is the leading framework for the origin of structure: it predicts the pattern of fluctuations that became galaxies. Testing it means measuring those fluctuations' statistics ever more precisely, especially primordial gravitational waves.",
+  "shortAnswer": "In the standard hot Big Bang without inflation, regions of the microwave sky separated by more than about a degree were never in causal contact before recombination, yet they share a temperature to one part in a hundred thousand: the horizon problem. Likewise, the density had to be tuned extraordinarily close to critical early on, or curvature would dominate today: the flatness problem. Inflation inserts an epoch, ending well before nucleosynthesis, when a scalar field's potential energy drove near-exponential expansion for at least about fifty to sixty e-folds, a growth factor near e to the sixtieth. That stretching puts the whole observable universe inside one formerly causal patch and drives curvature toward zero. Quantum fluctuations of the field, stretched beyond the horizon, become the nearly scale-invariant, Gaussian, adiabatic density perturbations the microwave background shows, with spectral index about 0.965 rather than exactly one. Inflation also predicts a background of primordial gravitational waves whose amplitude, the tensor-to-scalar ratio r, is constrained below about 0.036. Which field, potential, and energy scale are responsible is not known, and the framework's flexibility is a legitimate target of criticism.",
+  "canSay": [
+   "Inflation solves horizon and flatness problems with 50-60 e-folds of accelerated expansion.",
+   "It predicts nearly scale-invariant, Gaussian, adiabatic perturbations; nₛ ≈ 0.965 is measured.",
+   "Primordial gravitational waves are predicted but not yet detected; r < 0.036."
+  ],
+  "shouldNotClaim": [
+   "Do not claim inflation is directly observed or a specific model confirmed.",
+   "Do not present r limits as detections or as ruling out all inflation.",
+   "Do not claim inflation explains the initial conditions it assumes."
+  ],
+  "whereThisLands": "Generic inflationary predictions match the fluctuation data well, while the underlying model, energy scale, and measure questions stay open and testable in principle."
+ },
+ "claims": [
+  {
+   "id": "C01",
+   "claim": "Without early acceleration, microwave-background regions separated by more than about a degree were never in causal contact, yet share temperature to ~10⁻⁵."
+  },
+  {
+   "id": "C02",
+   "claim": "Flatness requires the early density to be extremely close to critical unless an accelerated epoch drives curvature toward zero."
+  },
+  {
+   "id": "C03",
+   "claim": "Inflation is near-exponential expansion driven by a scalar field's potential energy, lasting at least roughly 50-60 e-folds to solve both problems."
+  },
+  {
+   "id": "C04",
+   "claim": "Quantum fluctuations stretched beyond the horizon become classical, adiabatic, nearly Gaussian density perturbations seeding structure."
+  },
+  {
+   "id": "C05",
+   "claim": "Planck measures scalar spectral index nₛ ≈ 0.965, a red tilt that slow-roll inflation generically predicts and exact scale invariance does not."
+  },
+  {
+   "id": "C06",
+   "claim": "Inflation predicts primordial tensor modes; combined microwave-background limits give r < 0.036 (BICEP/Keck, 2021), not a detection."
+  },
+  {
+   "id": "C07",
+   "claim": "In single-field slow-roll models r and the tensor tilt obey a consistency relation, and non-Gaussianity is predicted to be very small."
+  },
+  {
+   "id": "C08",
+   "claim": "Reheating converts inflaton energy into the hot plasma; its details shift the required e-fold count by several."
+  },
+  {
+   "id": "C09",
+   "claim": "The framework's flexibility—many potentials fit current data—is a real criticism; specific models are falsifiable even if the paradigm is elastic."
+  },
+  {
+   "id": "C10",
+   "claim": "Alternatives such as bouncing cosmologies must reproduce the same perturbation statistics and remain far less developed observationally."
+  }
+ ],
+ "sections": [
+  {
+   "id": "mechanism",
+   "title": "Accelerated expansion as a mechanism",
+   "bullets": [
+    {
+     "text": "A scalar field displaced from its potential minimum, rolling slowly, has pressure near minus its energy density, so like a temporary cosmological constant it drives near-exponential expansion. Slow roll means kinetic energy stays small against potential energy for many Hubble times, keeping the expansion rate nearly constant while space grows by e-folds.",
+     "claimIds": [
+      "C03"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "baumann-cosmology",
+       "locator": "ch. on inflationary dynamics"
+      }
+     ]
+    },
+    {
+     "text": "The horizon problem is quantitative: at recombination the particle horizon subtends roughly one degree, so the microwave sky contains of order ten thousand causally disconnected patches in the plain model. Their temperatures agree to about one part in a hundred thousand, which inflation explains by making today's observable universe descend from one small causal region.",
+     "claimIds": [
+      "C01"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "ryden-cosmology-2e",
+       "locator": "ch. on inflation"
+      }
+     ]
+    },
+    {
+     "text": "Curvature behaves like a component with equation of state minus one third, so during accelerated expansion its fractional contribution shrinks as the scale factor to the minus two. Fifty e-folds suppress an order-unity initial curvature by e to the minus one hundred, which is why flatness becomes an attractor rather than a tuning.",
+     "claimIds": [
+      "C02"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "baumann-cosmology",
+       "locator": "ch. on flatness and horizon problems"
+      }
+     ]
+    },
+    {
+     "text": "Inflation must end: the field reaches a steeper part of its potential, oscillates, and decays into ordinary particles in reheating, restoring a hot plasma well before nucleosynthesis at temperatures above a few megaelectronvolts. The reheating history shifts how many e-folds correspond to today's observable scales, typically fifty to sixty.",
+     "claimIds": [
+      "C08"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "dodelson-schmidt-3e",
+       "locator": "ch. on reheating"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "evidence",
+   "title": "Perturbations as the test bed",
+   "bullets": [
+    {
+     "text": "Quantum fluctuations of the inflaton on sub-horizon scales are stretched by expansion until their wavelength exceeds the Hubble radius, where they freeze as classical curvature perturbations. Re-entering the horizon much later, they seed the acoustic peaks in the microwave background and, through gravitational growth, galaxies and clusters across cosmic time.",
+     "claimIds": [
+      "C04"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "baumann-cosmology",
+       "locator": "ch. on primordial perturbations"
+      }
+     ]
+    },
+    {
+     "text": "The perturbations are adiabatic, meaning all species share the same fractional fluctuation, and Gaussian to tight limits, with non-Gaussianity parameters constrained at the level of a few. Single-field slow-roll predicts both properties naturally, while many alternative mechanisms predict isocurvature modes or large non-Gaussianity that data do not show.",
+     "claimIds": [
+      "C07"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "planck-2018-vi",
+       "locator": "primordial perturbation constraints"
+      }
+     ]
+    },
+    {
+     "text": "Planck measures the scalar spectral index n s equals 0.9649 plus or minus 0.0042 under the standard model, an eight-sigma departure from exact scale invariance. Slow-roll inflation generically predicts a small red tilt of order the slow-roll parameters, so the measured tilt is a genuine, if not unique, success of the framework.",
+     "claimIds": [
+      "C05"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "planck-2018-vi",
+       "locator": "base-LambdaCDM parameter tables"
+      }
+     ]
+    },
+    {
+     "text": "Tensor fluctuations, primordial gravitational waves, would imprint a curl pattern, B-mode polarisation, in the microwave background on degree scales. BICEP and Keck Array data combined with Planck limited the tensor-to-scalar ratio r below 0.036 at ninety-five percent confidence as of 2021, constraining the inflationary energy scale without detecting the signal.",
+     "claimIds": [
+      "C06"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "dodelson-schmidt-3e",
+       "locator": "ch. on tensor modes and B-modes"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "quantitative",
+   "title": "Numbers that discipline models",
+   "bullets": [
+    {
+     "text": "Solving the horizon problem requires the comoving Hubble radius to shrink enough that today's observable universe fits inside one pre-inflation causal patch, roughly fifty to sixty e-folds depending on reheating temperature. Each e-fold multiplies lengths by e, about 2.718, so sixty e-folds is a factor near ten to the twenty-sixth in linear size.",
+     "claimIds": [
+      "C03"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "ryden-cosmology-2e",
+       "locator": "ch. on e-folds"
+      }
+     ]
+    },
+    {
+     "text": "The amplitude of scalar perturbations, about 2.1 times ten to the minus ninth in power, fixes a combination of the inflationary expansion rate and slow-roll parameter. A tensor detection would break that degeneracy: r of 0.01 corresponds to an energy scale near ten to the sixteenth gigaelectronvolts, close to grand-unification scales.",
+     "claimIds": [
+      "C06"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "baumann-cosmology",
+       "locator": "ch. on perturbation amplitudes"
+      }
+     ]
+    },
+    {
+     "text": "Slow-roll parameters epsilon and eta, measuring potential slope and curvature in Planck units, map to observables: n s minus one is about minus six epsilon plus two eta, and r is about sixteen epsilon. Measured n s near 0.965 with r below 0.036 already excludes simple monomial potentials such as a pure quadratic field.",
+     "claimIds": [
+      "C05",
+      "C06",
+      "C07"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "dodelson-schmidt-3e",
+       "locator": "ch. on slow-roll observables"
+      }
+     ]
+    },
+    {
+     "text": "Non-Gaussianity from single-field slow-roll is of order the slow-roll parameters, far below current sensitivity near unity in the local shape parameter. A convincing detection of large local non-Gaussianity would therefore rule out the simplest inflationary models and point to multiple fields or a different origin for perturbations entirely.",
+     "claimIds": [
+      "C07"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "baumann-cosmology",
+       "locator": "ch. on non-Gaussianity"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "limits",
+   "title": "Falsifiers and honest criticisms",
+   "bullets": [
+    {
+     "text": "Specific inflationary models are falsifiable: monomial potentials fell to r limits, and any model must match n s, r, Gaussianity, and adiabaticity simultaneously. The paradigm is harder to falsify because potentials can be adjusted, which critics rightly note weakens the evidential weight of each successive fit unless predictions precede measurements.",
+     "claimIds": [
+      "C09"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "dodelson-schmidt-3e",
+       "locator": "ch. on inflation model constraints"
+      }
+     ]
+    },
+    {
+     "text": "Inflation assumes a sufficiently smooth patch and a field with suitable potential; it does not by itself explain why those initial conditions held, and eternal-inflation variants raise measure problems in predicting probabilities. These are open theoretical issues, distinct from the observational successes of the perturbation predictions within our observable patch.",
+     "claimIds": [
+      "C09"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "baumann-cosmology",
+       "locator": "ch. on eternal inflation and measures"
+      }
+     ]
+    },
+    {
+     "text": "Bouncing and ekpyrotic alternatives replace the initial singularity with a contraction phase and generate perturbations differently, often predicting negligible tensors and distinctive non-Gaussianity. They must still reproduce the measured tilt, Gaussianity, and acoustic peak structure, and currently lack a comparably developed, tested account of the full data set.",
+     "claimIds": [
+      "C10"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "dodelson-schmidt-3e",
+       "locator": "ch. on alternatives to inflation"
+      }
+     ]
+    },
+    {
+     "text": "The sharpest near-term test is a B-mode detection with the predicted spectrum and consistency relation between r and tensor tilt, or steadily tighter r limits squeezing high-scale models. Either outcome discriminates: detection would support quantum gravitational fluctuations from an early accelerated epoch, while deep nulls favour low-scale or alternative mechanisms.",
+     "claimIds": [
+      "C06",
+      "C07"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "baumann-cosmology",
+       "locator": "ch. on primordial gravitational waves"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "diagrams": [
+  {
+   "id": "d1",
+   "title": "Comoving Hubble radius through cosmic history",
+   "kind": "plot",
+   "spec": "x: log10 time (s) from -36 to 18, log scale declared; y: comoving Hubble radius (arbitrary units, log scale declared); curve falls steeply during inflation (shaded, ending before BBN), rises through radiation and matter eras, falls again in late dark-energy era; mark recombination and today; schematic, not to scale.",
+   "alt": "Inflation shrinks the comoving Hubble radius so today's universe was once causally connected; late acceleration repeats the trick."
+  },
+  {
+   "id": "d2",
+   "title": "n_s versus r model plane",
+   "kind": "plot",
+   "spec": "x: n_s 0.94 to 0.99; y: r 0 to 0.12; shaded allowed band near n_s=0.965 with r<0.036 labelled Planck+BICEP/Keck as of 2021; mark illustrative model points: quadratic potential (excluded, r about 0.13 off-chart arrow), Starobinsky-like (r about 0.004), hilltop (r near 0); label model points schematic.",
+   "alt": "Current limits already exclude simple monomial potentials while leaving plateau models viable."
+  }
+ ],
+ "code": null,
+ "practice": {
+  "title": "E-folds from a growth factor",
+  "prompt": "An inflationary model expands linear scales by a factor of 10^26 during inflation. How many e-folds N is that, where growth factor = e^N? Comment on whether it meets the usual 50-60 e-fold requirement.",
+  "checker": {
+   "type": "numeric",
+   "expected": 59.9,
+   "tolerance": 0.5,
+   "unit": "e-folds"
+  },
+  "rubric": [
+   "Uses N = ln(growth factor)",
+   "Obtains about 59.9 e-folds",
+   "Compares with the 50-60 requirement",
+   "Notes requirement shifts with reheating history"
+  ],
+  "solution": "N = ln(10^26) = 26 ln 10 ≈ 59.9 e-folds, at the upper end of the usual 50-60 range needed for horizon and flatness, with the exact requirement depending on reheating temperature and post-inflation history."
+ },
+ "cards": [
+  {
+   "id": "k1",
+   "front": "What is the horizon problem?",
+   "back": "CMB regions >~1° apart were never in causal contact yet share temperature to ~10⁻⁵.",
+   "claimIds": [
+    "C01"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "ryden-cosmology-2e",
+     "locator": "ch. on inflation"
+    }
+   ]
+  },
+  {
+   "id": "k2",
+   "front": "How does inflation fix flatness?",
+   "back": "Accelerated expansion drives curvature fraction down as a⁻²; flatness becomes an attractor.",
+   "claimIds": [
+    "C02"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "baumann-cosmology",
+     "locator": "ch. on flatness and horizon problems"
+    }
+   ]
+  },
+  {
+   "id": "k3",
+   "front": "What drives inflation?",
+   "back": "A slowly rolling scalar field whose potential energy gives pressure near −ρc².",
+   "claimIds": [
+    "C03"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "baumann-cosmology",
+     "locator": "ch. on inflationary dynamics"
+    }
+   ]
+  },
+  {
+   "id": "k4",
+   "front": "Origin of primordial perturbations in inflation?",
+   "back": "Quantum fluctuations stretched beyond the horizon and frozen as classical curvature perturbations.",
+   "claimIds": [
+    "C04"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "baumann-cosmology",
+     "locator": "ch. on primordial perturbations"
+    }
+   ]
+  },
+  {
+   "id": "k5",
+   "front": "Measured scalar spectral index?",
+   "back": "nₛ ≈ 0.965 (Planck), a red tilt, not exact scale invariance.",
+   "claimIds": [
+    "C05"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "planck-2018-vi",
+     "locator": "base-LambdaCDM parameter tables"
+    }
+   ]
+  },
+  {
+   "id": "k6",
+   "front": "Current r limit quoted here?",
+   "back": "r < 0.036 at 95% confidence (BICEP/Keck with Planck, 2021); no detection.",
+   "claimIds": [
+    "C06"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "dodelson-schmidt-3e",
+     "locator": "ch. on tensor modes and B-modes"
+    }
+   ]
+  },
+  {
+   "id": "k7",
+   "front": "Single-field slow-roll non-Gaussianity prediction?",
+   "back": "Very small, of order slow-roll parameters; large local f_NL would rule it out.",
+   "claimIds": [
+    "C07"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "baumann-cosmology",
+     "locator": "ch. on non-Gaussianity"
+    }
+   ]
+  },
+  {
+   "id": "k8",
+   "front": "What is reheating?",
+   "back": "Inflaton decay into a hot plasma, ending inflation before nucleosynthesis.",
+   "claimIds": [
+    "C08"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "dodelson-schmidt-3e",
+     "locator": "ch. on reheating"
+    }
+   ]
+  },
+  {
+   "id": "k9",
+   "front": "Main flexibility criticism?",
+   "back": "Many potentials fit data, so paradigm-level falsification is harder than model-level.",
+   "claimIds": [
+    "C09"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "dodelson-schmidt-3e",
+     "locator": "ch. on inflation model constraints"
+    }
+   ]
+  },
+  {
+   "id": "k10",
+   "front": "What must bouncing alternatives reproduce?",
+   "back": "Measured tilt, Gaussianity, adiabaticity, and acoustic peak structure.",
+   "claimIds": [
+    "C10"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "dodelson-schmidt-3e",
+     "locator": "ch. on alternatives to inflation"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "q1",
+   "question": "Inflation solves the horizon problem by:",
+   "options": [
+    "cooling disconnected regions to identical temperatures",
+    "removing the microwave background's acoustic peaks",
+    "allowing signals to travel faster than light after recombination",
+    "making today's universe descend from one causal patch"
+   ],
+   "answerIndex": 3,
+   "explanation": "Stretching one small causal region to cosmic size equalises temperature.",
+   "claimIds": [
+    "C01"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "ryden-cosmology-2e",
+     "locator": "ch. on inflation"
+    }
+   ]
+  },
+  {
+   "id": "q2",
+   "question": "Fifty e-folds suppress initial curvature fraction by roughly:",
+   "options": [
+    "nothing; curvature is unchanged",
+    "e to the minus one hundred",
+    "a factor of exactly fifty",
+    "ten to the minus fifty exactly"
+   ],
+   "answerIndex": 1,
+   "explanation": "Curvature fraction falls as a⁻², so e⁻²ᴺ with N=50.",
+   "claimIds": [
+    "C02"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "baumann-cosmology",
+     "locator": "ch. on flatness and horizon problems"
+    }
+   ]
+  },
+  {
+   "id": "q3",
+   "question": "The measured nₛ ≈ 0.965 matters because slow-roll inflation:",
+   "options": [
+    "requires exact scale invariance at nₛ = 1",
+    "predicts a strong blue tilt near 1.2",
+    "generically predicts a small red tilt",
+    "makes no statement about spectral tilt"
+   ],
+   "answerIndex": 2,
+   "explanation": "nₛ−1 ≈ −6ε+2η is naturally small and negative.",
+   "claimIds": [
+    "C05"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "dodelson-schmidt-3e",
+     "locator": "ch. on slow-roll observables"
+    }
+   ]
+  },
+  {
+   "id": "q4",
+   "question": "An r limit below 0.036 means primordial gravitational waves are:",
+   "options": [
+    "constrained in amplitude, not detected",
+    "ruled out at every possible scale",
+    "measured to equal the scalar amplitude",
+    "detected at high significance already"
+   ],
+   "answerIndex": 0,
+   "explanation": "It bounds the inflationary energy scale without a detection.",
+   "claimIds": [
+    "C06"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "dodelson-schmidt-3e",
+     "locator": "ch. on tensor modes and B-modes"
+    }
+   ]
+  },
+  {
+   "id": "q5",
+   "question": "Large local non-Gaussianity, if detected, would:",
+   "options": [
+    "rule out simplest slow-roll models",
+    "prove the cosmological constant exactly",
+    "confirm single-field slow-roll uniquely",
+    "have no bearing on inflationary models"
+   ],
+   "answerIndex": 0,
+   "explanation": "Single-field slow-roll predicts f_NL far below current sensitivity.",
+   "claimIds": [
+    "C07"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "baumann-cosmology",
+     "locator": "ch. on non-Gaussianity"
+    }
+   ]
+  },
+  {
+   "id": "q6",
+   "question": "Reheating must complete before nucleosynthesis because:",
+   "options": [
+    "inflation must end after nucleosynthesis",
+    "galaxies form during reheating itself",
+    "BBN requires a hot standard plasma",
+    "the sound horizon is set at reheating"
+   ],
+   "answerIndex": 2,
+   "explanation": "BBN at MeV temperatures assumes ordinary hot expansion.",
+   "claimIds": [
+    "C08"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "dodelson-schmidt-3e",
+     "locator": "ch. on reheating"
+    }
+   ]
+  },
+  {
+   "id": "q7",
+   "question": "Quadratic monomial inflation is disfavoured mainly because it predicts:",
+   "options": [
+    "large isocurvature perturbations",
+    "r larger than current limits allow",
+    "no scalar perturbations at all",
+    "nₛ far below the measured value"
+   ],
+   "answerIndex": 1,
+   "explanation": "Its r ≈ 0.13 exceeds the 0.036 bound.",
+   "claimIds": [
+    "C09"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "dodelson-schmidt-3e",
+     "locator": "ch. on slow-roll observables"
+    }
+   ]
+  },
+  {
+   "id": "q8",
+   "question": "Eternal inflation's measure problem concerns:",
+   "options": [
+    "counting galaxies in redshift surveys",
+    "measuring Cepheid distances precisely",
+    "calibrating microwave foreground maps",
+    "probabilities across inflating regions"
+   ],
+   "answerIndex": 3,
+   "explanation": "Infinite volumes make probability assignments ambiguous.",
+   "claimIds": [
+    "C09"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "baumann-cosmology",
+     "locator": "ch. on eternal inflation and measures"
+    }
+   ]
+  }
+ ],
+ "coverage": [
+  {
+   "claimId": "C01",
+   "cardIds": [
+    "k1"
+   ],
+   "quizIds": [
+    "q1"
+   ]
+  },
+  {
+   "claimId": "C02",
+   "cardIds": [
+    "k2"
+   ],
+   "quizIds": [
+    "q2"
+   ]
+  },
+  {
+   "claimId": "C03",
+   "cardIds": [
+    "k3"
+   ],
+   "quizIds": []
+  },
+  {
+   "claimId": "C04",
+   "cardIds": [
+    "k4"
+   ],
+   "quizIds": []
+  },
+  {
+   "claimId": "C05",
+   "cardIds": [
+    "k5"
+   ],
+   "quizIds": [
+    "q3"
+   ]
+  },
+  {
+   "claimId": "C06",
+   "cardIds": [
+    "k6"
+   ],
+   "quizIds": [
+    "q4"
+   ]
+  },
+  {
+   "claimId": "C07",
+   "cardIds": [
+    "k7"
+   ],
+   "quizIds": [
+    "q5"
+   ]
+  },
+  {
+   "claimId": "C08",
+   "cardIds": [
+    "k8"
+   ],
+   "quizIds": [
+    "q6"
+   ]
+  },
+  {
+   "claimId": "C09",
+   "cardIds": [
+    "k9"
+   ],
+   "quizIds": [
+    "q7",
+    "q8"
+   ]
+  },
+  {
+   "claimId": "C10",
+   "cardIds": [
+    "k10"
+   ],
+   "quizIds": []
+  }
+ ],
+ "sources": [
+  {
+   "sourceId": "baumann-cosmology",
+   "note": "Inflationary dynamics and perturbations."
+  },
+  {
+   "sourceId": "ryden-cosmology-2e",
+   "note": "Accessible horizon and flatness treatment."
+  },
+  {
+   "sourceId": "dodelson-schmidt-3e",
+   "note": "Constraints, reheating, and alternatives."
+  },
+  {
+   "sourceId": "planck-2018-vi",
+   "note": "Scalar spectral index and perturbation constraints quoted."
+  }
+ ],
+ "datedFacts": [
+  {
+   "fact": "r < 0.036 at 95% confidence from BICEP/Keck with Planck",
+   "asOf": "2021",
+   "sourceId": "dodelson-schmidt-3e"
+  },
+  {
+   "fact": "Planck n_s = 0.9649 ± 0.0042 under standard model",
+   "asOf": "2020 (Planck 2018 results VI)",
+   "sourceId": "planck-2018-vi"
+  }
+ ],
+ "codeNaReason": "Registry marks AS87 diagram-only (D); the quantitative work is the e-fold calculation in practice, and perturbation spectra require Boltzmann codes beyond a short runnable exercise."
+}

@@ -3,6 +3,7 @@ import {
   isBiologyHost,
   isArtHost,
   isCookingHost,
+  isEarthAstronomyHost,
   isDevServingHost,
   isEtchHost,
   isGeographyHost,
@@ -17,7 +18,8 @@ import {
 /**
  * Per-surface Google OAuth credentials. Each surface (Study Hub,
  * Cooking, Etch, Apologetics, Geography, History, Math, Biology,
- * Literature, Art) has its own Google Cloud project so the consent
+ * Literature, Art, Faith Tech, Earth & Astronomy, Physics) has its own Google
+ * Cloud project so the consent
  * screen shows that surface's name; credentials are never shared
  * across surfaces. A surface's Google SSO stays inert (no provider,
  * no button) until BOTH of its secrets are set, so deploys are safe
@@ -58,6 +60,9 @@ export interface GoogleCredentialsEnv {
   /** Faith Tech project (own Google Cloud project, inert until set). */
   FAITHTECH_GOOGLE_CLIENT_ID?: string
   FAITHTECH_GOOGLE_CLIENT_SECRET?: string
+  /** Earth & Astronomy project. */
+  EARTH_ASTRONOMY_GOOGLE_CLIENT_ID?: string
+  EARTH_ASTRONOMY_GOOGLE_CLIENT_SECRET?: string
   /** Physics project. */
   PHYSICS_GOOGLE_CLIENT_ID?: string
   PHYSICS_GOOGLE_CLIENT_SECRET?: string
@@ -83,8 +88,10 @@ function pair(
  * GEOGRAPHY_GOOGLE_*, history hosts only HISTORY_GOOGLE_*,
  * math hosts only MATH_GOOGLE_*, biology hosts only
  * BIOLOGY_GOOGLE_*, literature hosts only
- * LITERATURE_GOOGLE_*, art hosts only ART_GOOGLE_*, study
- * hosts GOOGLE_*. Dev-serving hosts
+ * LITERATURE_GOOGLE_*, art hosts only ART_GOOGLE_*, faithtech
+ * hosts only FAITHTECH_GOOGLE_*, earth-astronomy hosts only
+ * EARTH_ASTRONOMY_GOOGLE_*, physics hosts only PHYSICS_GOOGLE_*,
+ * study hosts GOOGLE_*. Dev-serving hosts
  * (localhost, Workers previews) keep the historical GOOGLE_*
  * behavior. Anything else (main hosts, unknown hosts) gets none.
  */
@@ -130,6 +137,12 @@ export function googleCredentialsForHost(
   }
   if (isFaithTechHost(host)) {
     return pair(env.FAITHTECH_GOOGLE_CLIENT_ID, env.FAITHTECH_GOOGLE_CLIENT_SECRET)
+  }
+  if (isEarthAstronomyHost(host)) {
+    return pair(
+      env.EARTH_ASTRONOMY_GOOGLE_CLIENT_ID,
+      env.EARTH_ASTRONOMY_GOOGLE_CLIENT_SECRET,
+    )
   }
   if (isPhysicsHost(host)) {
     return pair(env.PHYSICS_GOOGLE_CLIENT_ID, env.PHYSICS_GOOGLE_CLIENT_SECRET)
