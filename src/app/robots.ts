@@ -1,6 +1,19 @@
 import type { MetadataRoute } from 'next'
 import { headers } from 'next/headers'
-import { isCookingHost, isEtchHost, isPhysicsHost, isTravelHost, mainSiteForHost } from '@/lib/study/hosts'
+import {
+  isBiologyHost,
+  isArtHost,
+  isCookingHost,
+  isEtchHost,
+  isGeographyHost,
+  isHistoryHost,
+  isMathHost,
+  isLiteratureHost,
+  isFaithTechHost,
+  isPhysicsHost,
+  isTravelHost,
+  mainSiteForHost,
+} from '@/lib/study/hosts'
 
 // Per-host robots. Indexability is per-page metadata, not robots:
 // the subdomain surfaces are intentionally noindex (unlisted), and
@@ -23,9 +36,20 @@ export default async function robots(): Promise<MetadataRoute.Robots> {
   if (isTravelHost(host)) {
     return { rules: { userAgent: '*', disallow: '/' } }
   }
-  if (isEtchHost(host) || isCookingHost(host) || isPhysicsHost(host)) {
-    // Etch/Cooking/Physics are public-but-noindex: crawling
-    // allowed so the per-page noindex is seen; no sitemap.
+  if (
+    isEtchHost(host) ||
+    isCookingHost(host) ||
+    isGeographyHost(host) ||
+    isHistoryHost(host) ||
+    isMathHost(host) ||
+    isBiologyHost(host) ||
+    isLiteratureHost(host) ||
+    isArtHost(host) ||
+    isFaithTechHost(host) ||
+    isPhysicsHost(host)
+  ) {
+    // Public-but-noindex surfaces: crawling allowed so the
+    // per-page noindex is seen; no sitemap advertised.
     return { rules: { userAgent: '*', allow: '/' } }
   }
   const { domain } = mainSiteForHost(host)

@@ -12,17 +12,31 @@ import { headers } from 'next/headers'
 import SiteChrome from '@/components/StudyChrome/StudyChrome'
 import {
   apologeticsHomeHref,
+  faithtechHomeHref,
+  physicsHomeHref,
+  biologyBaseHref,
   etchHomeHref,
+  geographyHomeHref,
+  mathHomeHref,
   isApologeticsHost,
+  isBiologyHost,
+  artHomeHref,
+  isArtHost,
   isCookingHost,
   isEtchHost,
+  isGeographyHost,
+  isHistoryHost,
+  historyHomeHref,
+  isMathHost,
+  isLiteratureHost,
+  isFaithTechHost,
   isPhysicsHost,
   isStudyHost,
+  literatureHomeHref,
   isTravelHost,
   isWritingHost,
   mainSiteForHost,
   parentSiteForHost,
-  physicsHomeHref,
   writingHomeHref,
 } from '@/lib/study/hosts'
 import { SERIES_DEK, SERIES_TITLE } from '@/lib/writing/series'
@@ -159,6 +173,141 @@ export async function generateMetadata(): Promise<Metadata> {
       twitter: { card: 'summary', title: 'Apologetics' },
     }
   }
+  if (isGeographyHost(host)) {
+    const bare = host.split(':')[0]
+    return {
+      ...PERSONAL_METADATA,
+      metadataBase: new URL(`https://${bare}`),
+      alternates: { canonical: './' },
+      manifest: '/manifest.webmanifest',
+      title: 'Geography',
+      description:
+        'College geography: physical, human, and regional geography plus GIS, cartography, and methods, with maps, plans, flashcards, quiz, and lectures.',
+      robots: { index: false, follow: false },
+      openGraph: {
+        title: 'Geography',
+        description:
+          'College geography with maps as core evidence: plans, flashcards, quiz, practice, and lectures.',
+        type: 'website',
+      },
+      twitter: { card: 'summary', title: 'Geography' },
+    }
+  }
+  if (isHistoryHost(host)) {
+    const bare = host.split(':')[0]
+    return {
+      ...PERSONAL_METADATA,
+      metadataBase: new URL(`https://${bare}`),
+      alternates: { canonical: './' },
+      manifest: '/manifest-history.json',
+      title: 'History',
+      description:
+        'College-level world history, c. 15,000 BCE to 2000: every region, cited study layers, maps, timelines, flashcards, quiz, and source-criticism practice.',
+      robots: { index: false, follow: false },
+      openGraph: {
+        title: 'History',
+        description:
+          'College-level world history, c. 15,000 BCE to 2000.',
+        type: 'website',
+      },
+      twitter: { card: 'summary', title: 'History' },
+    }
+  }
+  if (isMathHost(host)) {
+    const bare = host.split(':')[0]
+    return {
+      ...PERSONAL_METADATA,
+      metadataBase: new URL(`https://${bare}`),
+      alternates: {},
+      manifest: '/manifest.webmanifest',
+      title: 'Math',
+      description:
+        'University mathematics with plans, flashcards, quiz, and practice from vetted textbooks.',
+      robots: { index: false, follow: false },
+      openGraph: {
+        title: 'Math',
+        description:
+          'University mathematics with plans, flashcards, quiz, and practice from vetted textbooks.',
+        type: 'website',
+      },
+      twitter: { card: 'summary', title: 'Math' },
+    }
+  }
+  if (isBiologyHost(host)) {
+    const bare = host.split(':')[0]
+    return {
+      ...PERSONAL_METADATA,
+      metadataBase: new URL(`https://${bare}`),
+      alternates: { canonical: './' },
+      manifest: '/manifest.webmanifest',
+      title: 'Biology',
+      description:
+        'College biology from molecules to ecosystems: mechanism-first units with diagrams, flashcards, quiz, practice, and lectures.',
+      robots: { index: false, follow: false },
+      openGraph: {
+        title: 'Biology',
+        description:
+          'College biology from molecules to ecosystems: mechanism-first units with diagrams, flashcards, quiz, practice, and lectures.',
+        type: 'website',
+      },
+      twitter: { card: 'summary', title: 'Biology' },
+    }
+  }
+  if (isLiteratureHost(host)) {
+    const bare = host.split(':')[0]
+    return {
+      ...PERSONAL_METADATA,
+      metadataBase: new URL(`https://${bare}`),
+      alternates: {},
+      manifest: '/manifest.webmanifest',
+      title: 'Literature',
+      description:
+        "College-level literature across the world's traditions: close reading, form, theory, and criticism in named editions and translations.",
+      robots: { index: false, follow: false },
+      openGraph: {
+        title: 'Literature',
+        description:
+          "College-level literature across the world's traditions, with plans, flashcards, quiz, practice, and lectures.",
+        type: 'website',
+      },
+      twitter: { card: 'summary', title: 'Literature' },
+    }
+  }
+  if (isArtHost(host)) {
+    const bare = host.split(':')[0]
+    return {
+      ...PERSONAL_METADATA,
+      metadataBase: new URL(`https://${bare}`),
+      alternates: { canonical: './' },
+      manifest: '/manifest.webmanifest',
+      title: 'Art',
+      description:
+        'Visual art as a college survey: seeing, materials, global history, architecture, design and film, studio practice, theory, and museums.',
+      robots: { index: false, follow: false },
+      openGraph: {
+        title: 'Art',
+        description:
+          'Visual art as a college survey: seeing, materials, global history, architecture, design and film, studio practice, theory, and museums.',
+        type: 'website',
+      },
+      twitter: { card: 'summary', title: 'Art' },
+    }
+  }
+  if (isFaithTechHost(host)) {
+    const bare = host.split(':')[0]
+    return {
+      ...PERSONAL_METADATA,
+      metadataBase: new URL(`https://${bare}`),
+      alternates: { canonical: './' },
+      manifest: '/manifest.webmanifest',
+      title: 'Faith Tech',
+      description:
+        'Technology in service of the church: theology, Bible software, AI ethics, media, missions, discipleship, privacy, and tentmaking.',
+      robots: { index: false, follow: false },
+      openGraph: { title: 'Faith Tech', type: 'website' },
+      twitter: { card: 'summary', title: 'Faith Tech' },
+    }
+  }
   if (isPhysicsHost(host)) {
     const bare = host.split(':')[0]
     return {
@@ -247,6 +396,20 @@ export default async function RootLayout({
           writingHomeHref={writingHomeHref(host)}
           apologeticsHost={isApologeticsHost(host)}
           apologeticsHomeHref={apologeticsHomeHref(host)}
+          geographyHost={isGeographyHost(host)}
+          geographyHomeHref={geographyHomeHref(host)}
+          historyHost={isHistoryHost(host)}
+          historyHomeHref={historyHomeHref(host)}
+          mathHost={isMathHost(host)}
+          mathHomeHref={mathHomeHref(host)}
+          biologyHost={isBiologyHost(host)}
+          biologyHomeHref={biologyBaseHref(host)}
+          literatureHost={isLiteratureHost(host)}
+          literatureHomeHref={literatureHomeHref(host)}
+          artHost={isArtHost(host)}
+          artHomeHref={artHomeHref(host)}
+          faithtechHost={isFaithTechHost(host)}
+          faithtechHomeHref={faithtechHomeHref(host)}
           physicsHost={isPhysicsHost(host)}
           physicsHomeHref={physicsHomeHref(host)}
           travelHost={isTravelHost(host)}

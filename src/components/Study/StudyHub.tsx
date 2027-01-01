@@ -165,14 +165,8 @@ function mostRecentDraft(
     const kindEnd = rest.indexOf(':')
     if (kindEnd < 0) continue
     const parsed = parsePracticeDraftKind(rest.slice(0, kindEnd))
-    // Apologetics/Physics drafts belong to their own hosts, not
-    // the hub.
-    if (
-      !parsed ||
-      parsed.section === 'apologetics' ||
-      parsed.section === 'physics'
-    )
-      continue
+    // Apologetics drafts belong to their own hosts, not the hub.
+    if (!parsed || parsed.section === 'apologetics' || parsed.section === 'history' || parsed.section === 'physics') continue
     const parts = rest.slice(kindEnd + 1).split(':')
     const id = parts[0]
     const language = parts[1] ?? ''
