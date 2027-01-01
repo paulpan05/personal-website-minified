@@ -6,6 +6,7 @@ import { assertAuthHost } from '@/lib/study/host-guard'
 import {
   apologeticsHomeHref,
   biologyBaseHref,
+  earthAstronomyHomeHref,
   etchHomeHref,
   geographyHomeHref,
   historyHomeHref,
@@ -167,7 +168,9 @@ export default async function Page() {
                           ? faithtechHomeHref(host)
                           : surface === 'physics'
                             ? physicsHomeHref(host)
-                            : '/'
+                            : surface === 'earth-astronomy'
+                              ? earthAstronomyHomeHref(host)
+                              : '/'
       }
       backLabel={
         cooking
@@ -192,7 +195,9 @@ export default async function Page() {
                             ? 'Faith Tech'
                             : surface === 'physics'
                               ? 'Physics'
-                              : 'Study'
+                              : surface === 'earth-astronomy'
+                                ? 'Earth & Astronomy'
+                                : 'Study'
       }
       mergePrompt={!cooking}
     >
@@ -280,6 +285,15 @@ export default async function Page() {
               progress, flashcard state, quiz attempts, and practice
               answers and rubric attempts.
             </p>
+          ) : surface === 'earth-astronomy' ? (
+            <p>
+              Earth &amp; Astronomy is a study site for Earth-system
+              science and astronomy. You can browse units without an
+              account, and progress saves in this browser signed out.
+              An account (shared with Study Hub) is only needed to
+              save and sync unit progress, flashcard state, quiz
+              attempts, practice checks, and lecture position.
+            </p>
           ) : surface === 'physics' ? (
             <p>
               Physics is a college physics study site. You can browse
@@ -304,9 +318,10 @@ export default async function Page() {
               the same owner: Cooking (recipes), Etch (visual
               microlearning lessons), Apologetics (apologetics
               training), Geography, History, Math, Biology,
-              Literature, Art, Faith Tech, and Physics (college
-              physics). This policy covers all of them; sections
-              below say which site they apply to.
+              Literature, Art, Faith Tech, Physics (college
+              physics), and Earth &amp; Astronomy (Earth-system
+              science and astronomy). This policy covers all of
+              them; sections below say which site they apply to.
             </p>
             </>
           )}
