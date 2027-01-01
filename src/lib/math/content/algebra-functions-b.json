@@ -1,0 +1,3075 @@
+{
+  "section": {
+    "id": "algebra-functions",
+    "number": 2,
+    "title": "Algebra, Functions & Trigonometry",
+    "tagline": "The working language of functions: order, polynomials, exponentials, waves, vectors, curves, and limits.",
+    "overview": "This section builds fluency with the function families that calculus and beyond take for granted, from number systems, inequalities, polynomials, exponentials, and trigonometry to complex numbers in polar form and an intuitive first meeting with sequences and limits. It also develops how functions transform and invert, how systems, matrices, and vectors organise many conditions and directions at once, and how conic, parametric, polar, and spherical descriptions capture geometry, closing with the AM-GM and Cauchy-Schwarz bounds.",
+    "normalWeeks": 7,
+    "acceleratedWeeks": 4
+  },
+  "sources": [
+    {
+      "id": "openstax-algebra-trigonometry",
+      "title": "Algebra and Trigonometry 2e",
+      "author": "Jay Abramson",
+      "kind": "open-textbook",
+      "publisher": "OpenStax, Rice University"
+    },
+    {
+      "id": "openstax-precalculus",
+      "title": "Precalculus (1st edition)",
+      "author": "Jay Abramson",
+      "kind": "open-textbook",
+      "publisher": "OpenStax, Rice University"
+    },
+    {
+      "id": "axler-precalculus",
+      "title": "Precalculus: A Prelude to Calculus (3rd edition)",
+      "author": "Sheldon Axler",
+      "kind": "textbook",
+      "publisher": "Wiley"
+    }
+  ],
+  "units": [
+    {
+      "id": "function-transformations-and-inverses",
+      "title": "Function transformations & inverses",
+      "minutes": 150,
+      "accelerated": true,
+      "prereqs": [
+        "sets-and-functions",
+        "polynomials-and-rational-functions"
+      ],
+      "entry": "A function is a rule that turns each allowed input into exactly one output, like a machine that stamps a number onto every number fed into it. Transformations describe how that machine's graph moves or stretches when we adjust the rule: shifting it sideways, flipping it, or pulling it taller. An inverse function runs the machine backwards, recovering the input from the output, the way decoding undoes encoding. These two ideas recur everywhere, from rescaling a sensor reading to undoing a logarithm. The key skill is reading a formula such as $3f(2(x-1))+4$ as a sequence of geometric moves, and knowing exactly when backwards is possible at all.",
+      "objectives": [
+        "Describe the graph of $a f(b(x-h))+k$ from the graph of $f$, including reflections and stretches",
+        "Decide whether a function is one-to-one on a stated domain, using algebra or the horizontal line test",
+        "Find an inverse function and state its domain and range correctly",
+        "Verify an inverse by checking both composition identities on the right domains"
+      ],
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "Moving a graph by editing its formula"
+        },
+        {
+          "type": "para",
+          "text": "Every transformation in this unit is a change of coordinates. Replacing $x$ by $x-h$ asks which input now plays the role that $x$ used to play, so the graph shifts right by $h$ when $h>0$. Multiplying the output by $a$ scales heights, and adding $k$ shifts the graph up by $k$. Changes inside the function act on inputs and therefore appear reversed; changes outside act on outputs and appear directly.",
+          "sourceRefs": [
+            {
+              "source": "openstax-precalculus",
+              "locator": "ch. 1, §1.5"
+            },
+            {
+              "source": "axler-precalculus",
+              "locator": "ch. 1, §1.3"
+            }
+          ]
+        },
+        {
+          "type": "definition",
+          "title": "General transformed form",
+          "text": "For a function $f$ and constants $a,b,h,k$ with $a\\ne 0$ and $b\\ne 0$, the function $g(x)=a f(b(x-h))+k$ is obtained from $f$ by a horizontal scaling by $1/|b|$, a horizontal shift by $h$, a vertical scaling by $|a|$, and a vertical shift by $k$. If $a<0$ the graph reflects across a horizontal line; if $b<0$ it reflects across a vertical line.",
+          "sourceRefs": [
+            {
+              "source": "openstax-precalculus",
+              "locator": "ch. 1, §1.5"
+            },
+            {
+              "source": "openstax-algebra-trigonometry",
+              "locator": "ch. 3, §3.5"
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "title": "Reading a transformation",
+          "text": "Describe $g(x)=-2\\sqrt{x-3}+5$ starting from $f(x)=\\sqrt{x}$. The input shift $x-3$ moves the graph right by $3$, so the domain becomes $[3,\\infty)$. The factor $-2$ stretches heights by $2$ and reflects them, turning the rising square-root curve into a falling one. The $+5$ lifts everything by $5$, so the starting point $(0,0)$ of $f$ becomes $(3,5)$, the highest point of $g$, and the range is $(-\\infty,5]$. Checking one value: $g(7)=-2\\sqrt{4}+5=1$, which lies below the endpoint height $5$, as the falling shape requires.",
+          "sourceRefs": [
+            {
+              "source": "openstax-precalculus",
+              "locator": "ch. 1, §1.5"
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "title": "A horizontal compression, read point by point",
+          "text": "Describe $g(x)=3\\sqrt{2(x-1)}+4$ starting from $f(x)=\\sqrt{x}$, so $a=3$, $b=2$, $h=1$, $k=4$. The factor $b=2$ compresses the graph horizontally by $1/2$: the input must move only half as far from $1$ to reach the same inside value. Combined with the shift right by $1$, the stretch by $3$, and the lift by $4$, a point $(u,v)$ on $f$ moves to $(u/2+1,\\,3v+4)$ on $g$. The starting point $(0,0)$ of $f$ becomes $(1,4)$, the domain is $[1,\\infty)$, and checking one value, $g(3)=3\\sqrt{4}+4=10$, matching the point $(4,2)$ of $f$ moving to $(3,10)$.",
+          "sourceRefs": [
+            {
+              "source": "openstax-precalculus",
+              "locator": "ch. 1, §1.5"
+            }
+          ]
+        },
+        {
+          "type": "diagram",
+          "kind": "plot",
+          "caption": "Graph of $g(x)=(x-2)^2+1$: the parabola $y=x^2$ shifted right by $2$ and up by $1$, with vertex $(2,1)$.",
+          "data": {
+            "fn": "(x-2)^2+1",
+            "xMin": -1,
+            "xMax": 5
+          }
+        },
+        {
+          "type": "definition",
+          "title": "One-to-one and inverse functions",
+          "text": "A function $f$ with domain $D$ is one-to-one if distinct inputs always give distinct outputs: $f(u)=f(v)$ implies $u=v$ for $u,v\\in D$. If $f$ is one-to-one, its inverse $f^{-1}$ is the function with domain equal to the range of $f$ defined by $f^{-1}(y)=x$ exactly when $f(x)=y$. The graph of $f^{-1}$ is the reflection of the graph of $f$ across the line $y=x$.",
+          "sourceRefs": [
+            {
+              "source": "openstax-precalculus",
+              "locator": "ch. 1, §1.7"
+            },
+            {
+              "source": "axler-precalculus",
+              "locator": "ch. 1, §1.5"
+            }
+          ]
+        },
+        {
+          "type": "theorem",
+          "title": "Inverse identities",
+          "text": "If $f$ is one-to-one on its domain $D$ with range $E$, then $f^{-1}(f(x))=x$ for every $x\\in D$ and $f(f^{-1}(y))=y$ for every $y\\in E$. Conversely, if a function $g$ with domain $E$ satisfies both identities on those sets, then $g=f^{-1}$; the domain condition is essential, since the domain is part of the function.",
+          "proof": "By definition $f^{-1}$ sends each output $f(x)$ back to the unique input $x$ that produced it; uniqueness is exactly the one-to-one condition, so the first identity holds, and applying $f$ to $f^{-1}(y)$ returns $y$ by the same definition. If $g$ has domain $E$ and satisfies both identities, then for $y=f(x)$ we get $g(y)=g(f(x))=x=f^{-1}(y)$, so $g$ agrees with $f^{-1}$ on all of $E$; since $E$ is the whole domain of both, $g=f^{-1}$. Without the domain condition this fails: for $f(x)=\\sqrt{x}$ on $[0,\\infty)$, the function $g(x)=x^2$ on all of $\\mathbb{R}$ satisfies both identities on $D$ and $E$ but is not $f^{-1}$, because its domain is larger.",
+          "sourceRefs": [
+            {
+              "source": "axler-precalculus",
+              "locator": "ch. 1, §1.5"
+            },
+            {
+              "source": "openstax-precalculus",
+              "locator": "ch. 1, §1.7"
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "title": "Inverting a rational function",
+          "text": "Let $f(x)=\\frac{2x+1}{x-3}$ for $x\\ne 3$. Solve $y=\\frac{2x+1}{x-3}$ for $x$: multiplying out gives $yx-3y=2x+1$, so $x(y-2)=3y+1$ and $x=\\frac{3y+1}{y-2}$, valid for $y\\ne 2$. Hence $f^{-1}(x)=\\frac{3x+1}{x-2}$ with domain $x\\ne 2$, which matches the range of $f$: the value $2$ is never attained because $\\frac{2x+1}{x-3}=2$ would force $1=-6$. Spot-check: $f(4)=9$ and $f^{-1}(9)=\\frac{28}{7}=4$.",
+          "sourceRefs": [
+            {
+              "source": "openstax-precalculus",
+              "locator": "ch. 1, §1.7"
+            }
+          ]
+        },
+        {
+          "type": "counterexample",
+          "title": "No inverse without restricting the domain",
+          "text": "The function $f(x)=x^2$ on all of $\\mathbb{R}$ has no inverse, because $f(2)=f(-2)=4$: the output $4$ does not determine a unique input, and the horizontal line $y=4$ meets the graph twice. Restricting the domain to $[0,\\infty)$ makes it one-to-one, and then $f^{-1}(x)=\\sqrt{x}$ with domain $[0,\\infty)$. The restriction is part of the function, not an afterthought.",
+          "sourceRefs": [
+            {
+              "source": "openstax-algebra-trigonometry",
+              "locator": "ch. 3, §3.7"
+            },
+            {
+              "source": "axler-precalculus",
+              "locator": "ch. 1, §1.5"
+            }
+          ]
+        },
+        {
+          "type": "warning",
+          "title": "Common error",
+          "text": "The notation $f^{-1}(x)$ means the inverse function, not the reciprocal $1/f(x)$. A second frequent error is shifting the wrong way: $f(x-3)$ moves the graph right by $3$, because the input must be $3$ larger to reach the same inside value. Test with one point whenever unsure."
+        },
+        {
+          "type": "code",
+          "language": "python",
+          "code": "def f(x):\n    return (2*x + 1) / (x - 3)\n\ndef f_inv(y):\n    return (3*y + 1) / (y - 2)\n\nfor x in [-5, 0, 4, 10]:\n    print(x, f_inv(f(x)))",
+          "caption": "Numerically checks the inverse identity f_inv(f(x)) = x at four inputs; each line prints the input twice, up to floating-point rounding."
+        }
+      ],
+      "cards": [
+        {
+          "front": "What does $g(x)=f(x-h)+k$ do to the graph of $f$ when $h,k>0$?",
+          "back": "Shifts it right by $h$ and up by $k$.",
+          "sourceRefs": [
+            {
+              "source": "openstax-precalculus",
+              "locator": "ch. 1, §1.5"
+            }
+          ]
+        },
+        {
+          "front": "In $g(x)=a f(bx)$, what do $|a|$ and $|b|$ control?",
+          "back": "$|a|$ scales heights vertically by $|a|$. Horizontally, $|b|>1$ compresses by the factor $1/|b|$, while $0<|b|<1$ stretches by the factor $1/|b|$; the sign of $b$ controls reflection.",
+          "sourceRefs": [
+            {
+              "source": "openstax-precalculus",
+              "locator": "ch. 1, §1.5"
+            }
+          ]
+        },
+        {
+          "front": "When does a function have an inverse function?",
+          "back": "Exactly when it is one-to-one on its stated domain: each output comes from only one input.",
+          "sourceRefs": [
+            {
+              "source": "axler-precalculus",
+              "locator": "ch. 1, §1.5"
+            }
+          ]
+        },
+        {
+          "front": "What are the domain and range of $f^{-1}$ in terms of $f$?",
+          "back": "Domain of $f^{-1}$ is the range of $f$; range of $f^{-1}$ is the domain of $f$.",
+          "sourceRefs": [
+            {
+              "source": "openstax-precalculus",
+              "locator": "ch. 1, §1.7"
+            }
+          ]
+        },
+        {
+          "front": "How is the graph of $f^{-1}$ obtained from the graph of $f$?",
+          "back": "Reflect across the line $y=x$, swapping the coordinates of every point.",
+          "sourceRefs": [
+            {
+              "source": "openstax-algebra-trigonometry",
+              "locator": "ch. 3, §3.7"
+            }
+          ]
+        },
+        {
+          "front": "State the two identities that verify $g$ is the inverse of $f$.",
+          "back": "First, $g$ must have domain equal to the range of $f$. Then $g(f(x))=x$ on the domain of $f$, and $f(g(y))=y$ on the range of $f$.",
+          "sourceRefs": [
+            {
+              "source": "axler-precalculus",
+              "locator": "ch. 1, §1.5"
+            }
+          ]
+        },
+        {
+          "front": "Why does $f(x)=x^2$ on $\\mathbb{R}$ fail to have an inverse, and what fixes it?",
+          "back": "Because $f(2)=f(-2)$; restricting the domain to $[0,\\infty)$ makes it one-to-one with inverse $\\sqrt{x}$.",
+          "sourceRefs": [
+            {
+              "source": "openstax-precalculus",
+              "locator": "ch. 1, §1.7"
+            }
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "q": "The graph of $y=f(x+4)-1$ is the graph of $y=f(x)$ moved how?",
+          "options": [
+            "Left $4$, up $1$",
+            "Right $4$, up $1$",
+            "Left $4$, down $1$",
+            "Right $4$, down $1$"
+          ],
+          "answer": 2,
+          "explanation": "Inside $+4$ shifts left; outside $-1$ shifts down.",
+          "sourceRefs": [
+            {
+              "source": "openstax-precalculus",
+              "locator": "ch. 1, §1.5"
+            }
+          ]
+        },
+        {
+          "q": "If $f(3)=7$ and $f$ is one-to-one, what is $f^{-1}(7)$?",
+          "options": [
+            "$3$",
+            "$-3$",
+            "$7$",
+            "$1/7$"
+          ],
+          "answer": 0,
+          "explanation": "The inverse sends the output $7$ back to its unique input $3$.",
+          "sourceRefs": [
+            {
+              "source": "axler-precalculus",
+              "locator": "ch. 1, §1.5"
+            }
+          ]
+        },
+        {
+          "q": "Which function is one-to-one on its natural domain?",
+          "options": [
+            "$f(x)=x^2-4$",
+            "$f(x)=|x|+1$",
+            "$f(x)=(x-1)^2$",
+            "$f(x)=x^3+2x$"
+          ],
+          "answer": 3,
+          "explanation": "$x^3+2x$ is strictly increasing, so distinct inputs give distinct outputs; the others repeat values.",
+          "sourceRefs": [
+            {
+              "source": "openstax-precalculus",
+              "locator": "ch. 1, §1.7"
+            }
+          ]
+        },
+        {
+          "q": "The inverse of $f(x)=3x-5$ is which function?",
+          "options": [
+            "$f^{-1}(x)=3x+5$",
+            "$f^{-1}(x)=\\frac{x+5}{3}$",
+            "$f^{-1}(x)=\\frac{1}{3x-5}$",
+            "$f^{-1}(x)=\\frac{x-5}{3}$"
+          ],
+          "answer": 1,
+          "explanation": "Solve $y=3x-5$ for $x$: $x=(y+5)/3$.",
+          "sourceRefs": [
+            {
+              "source": "openstax-algebra-trigonometry",
+              "locator": "ch. 3, §3.7"
+            }
+          ]
+        },
+        {
+          "q": "If $g(x)=2f(x)$ and the point $(1,4)$ is on the graph of $f$, which point is on the graph of $g$?",
+          "options": [
+            "$(2,8)$",
+            "$(2,4)$",
+            "$(1,8)$",
+            "$(1,2)$"
+          ],
+          "answer": 2,
+          "explanation": "Outside multiplication scales only the output: $g(1)=2f(1)=8$.",
+          "sourceRefs": [
+            {
+              "source": "openstax-precalculus",
+              "locator": "ch. 1, §1.5"
+            }
+          ]
+        },
+        {
+          "q": "A function passes the horizontal line test exactly when what holds?",
+          "options": [
+            "It is one-to-one",
+            "It is increasing",
+            "It is continuous",
+            "It has a maximum"
+          ],
+          "answer": 0,
+          "explanation": "No horizontal line meeting the graph twice means no output is repeated, which is one-to-oneness; increasing is sufficient but not necessary.",
+          "sourceRefs": [
+            {
+              "source": "axler-precalculus",
+              "locator": "ch. 1, §1.5"
+            }
+          ]
+        },
+        {
+          "q": "What is the domain of the inverse of $f(x)=\\sqrt{x-2}$?",
+          "options": [
+            "$(-\\infty,0]$",
+            "$[0,\\infty)$",
+            "$\\mathbb{R}$",
+            "$[2,\\infty)$"
+          ],
+          "answer": 1,
+          "explanation": "The range of $f$ is $[0,\\infty)$, and that becomes the domain of $f^{-1}$.",
+          "sourceRefs": [
+            {
+              "source": "openstax-precalculus",
+              "locator": "ch. 1, §1.7"
+            }
+          ]
+        }
+      ],
+      "practice": [
+        {
+          "kind": "computation",
+          "prompt": "Describe the graph of $g(x)=-3|x+2|+6$ relative to $y=|x|$, and give its vertex, domain, and range.",
+          "rubric": [
+            "States left shift by 2 and up shift by 6",
+            "States vertical stretch by 3 with reflection",
+            "Gives vertex $(-2,6)$, domain $\\mathbb{R}$, range $(-\\infty,6]$"
+          ],
+          "solution": "The inside $x+2$ shifts left by $2$; the factor $-3$ stretches heights by $3$ and reflects, so the V opens downward; $+6$ lifts it. The vertex moves from $(0,0)$ to $(-2,6)$. Domain is all of $\\mathbb{R}$ and, since the peak value is $6$, the range is $(-\\infty,6]$.",
+          "sourceRefs": [
+            {
+              "source": "openstax-precalculus",
+              "locator": "ch. 1, §1.5"
+            },
+            {
+              "source": "openstax-precalculus",
+              "locator": "ch. 1, §1.6"
+            }
+          ]
+        },
+        {
+          "kind": "proof",
+          "prompt": "Prove that $f(x)=x^3+x$ is one-to-one on $\\mathbb{R}$, and explain why this guarantees an inverse exists even though no simple formula for it is available.",
+          "rubric": [
+            "Assumes $f(u)=f(v)$ and factors $u^3-v^3$ or uses strict increase",
+            "Shows the remaining factor is positive unless $u=v$",
+            "Connects one-to-oneness to existence of $f^{-1}$ on the range"
+          ],
+          "solution": "Suppose $u^3+u=v^3+v$. Then $(u-v)(u^2+uv+v^2+1)=0$. The second factor satisfies $u^2+uv+v^2=(u+v/2)^2+3v^2/4\\ge 0$, so with the $+1$ it is at least $1$ and never zero. Hence $u-v=0$ and $u=v$, so $f$ is one-to-one. An inverse therefore exists as a function on the range of $f$ by the definition in this unit; existence does not require a closed-form formula.",
+          "sourceRefs": [
+            {
+              "source": "axler-precalculus",
+              "locator": "ch. 1, §1.5"
+            }
+          ]
+        },
+        {
+          "kind": "code",
+          "prompt": "Write Python that, for $f(x)=x^3+x$, finds $f^{-1}(y)$ numerically by bisection for $y=10$, and confirm the answer by evaluating $f$ there.",
+          "rubric": [
+            "Uses bisection on an interval where $f$ changes sign relative to $y$",
+            "Runs enough iterations for at least 6 decimal places",
+            "Verifies by computing $f$ of the result"
+          ],
+          "solution": "Bracket the root of $f(x)-10$ on $[0,3]$, since $f(0)=0<10<30=f(3)$, then bisect 60 times and confirm by evaluating $f$ at the result:\n\n```python\ndef f(x):\n    return x**3 + x\n\nlo, hi = 0.0, 3.0\nfor _ in range(60):\n    mid = (lo + hi) / 2\n    if f(mid) < 10:\n        lo = mid\n    else:\n        hi = mid\nx = (lo + hi) / 2\nprint(x)      # 2.0 (to within floating-point rounding)\nprint(f(x))   # 10.0, confirming f(x) = 10\n```\n\nThe printed check gives $f(x)\\approx 10$, and indeed $f(2)=8+2=10$ exactly, so $f^{-1}(10)=2$.",
+          "sourceRefs": [
+            {
+              "synthesis": "Original numerical exercise applying the inverse definition from this unit."
+            }
+          ]
+        }
+      ],
+      "codeNote": "Python exercise included: numerical inversion by bisection, plus an in-unit check of inverse identities.",
+      "lecture": {
+        "shortOutline": [
+          "Why transformations and inverses matter",
+          "Inside versus outside changes",
+          "Shifts, stretches, and reflections",
+          "One-to-one functions",
+          "Inverse functions and their graphs",
+          "Finding and verifying an inverse",
+          "Domain restrictions that rescue inverses"
+        ],
+        "deepOutline": [
+          "Functions as machines",
+          "The general transformed form",
+          "Horizontal shifts and why they reverse",
+          "Vertical scaling and reflection",
+          "Reading a transformed graph end to end",
+          "One-to-one: algebra and horizontal lines",
+          "Defining the inverse function",
+          "The two inverse identities, proved",
+          "Inverting a rational function",
+          "When no inverse exists",
+          "Restricting domains: square root as inverse",
+          "Numerical inversion by bisection"
+        ]
+      }
+    },
+    {
+      "id": "systems-of-equations-elementary",
+      "title": "Systems of equations (elementary)",
+      "minutes": 150,
+      "accelerated": true,
+      "prereqs": [
+        "polynomials-and-rational-functions"
+      ],
+      "entry": "Often one equation is not enough to pin down the unknowns: a total cost and a headcount, with the ticket prices known, together determine how many tickets of each kind were sold, and three balance equations determine three flows in a network. A system of equations is a set of conditions that must hold at the same time, and solving it means finding every assignment of values that satisfies all of them at once. This unit builds the core method, elimination, which simplifies a system step by step without changing its solutions, and it explains the three possible outcomes for linear systems: exactly one solution, none, or infinitely many. Recognising which case you are in is as important as computing the answer.",
+      "objectives": [
+        "Solve two- and three-variable linear systems by elimination and back-substitution",
+        "Classify a linear system as having one, no, or infinitely many solutions, with a geometric reason",
+        "Solve a small nonlinear system by substitution and check for extraneous or missed solutions",
+        "Translate a word problem into a system and interpret the solution in context"
+      ],
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "Several conditions, one assignment"
+        },
+        {
+          "type": "definition",
+          "title": "Solution of a system",
+          "text": "A solution of a system of equations in variables $x_1,\\dots,x_n$ is an assignment of real values to all variables that makes every equation true simultaneously. The solution set is the set of all such assignments. A linear equation is one of the form $a_1x_1+\\cdots+a_nx_n=b$ with constant coefficients; a system of linear equations is called a linear system.",
+          "sourceRefs": [
+            {
+              "source": "openstax-precalculus",
+              "locator": "ch. 9, §9.1"
+            },
+            {
+              "source": "openstax-algebra-trigonometry",
+              "locator": "ch. 11, §11.1"
+            }
+          ]
+        },
+        {
+          "type": "para",
+          "text": "Geometrically, each linear equation in two variables is a line, and a solution is a point lying on every line at once. Two lines meet in one point, are parallel and distinct, or coincide. That picture already forces the classification theorem below, and in three variables the same story plays out with planes.",
+          "sourceRefs": [
+            {
+              "source": "openstax-precalculus",
+              "locator": "ch. 9, §9.1"
+            }
+          ]
+        },
+        {
+          "type": "theorem",
+          "title": "Three outcomes for linear systems",
+          "text": "A linear system over the real numbers has exactly one solution, no solution, or infinitely many solutions. It can never have exactly two, or any finite number larger than one.",
+          "proof": "If $u$ and $v$ are two distinct solutions, then for any real $t$ the assignment $(1-t)u+tv$ also satisfies every linear equation, because each left side is linear: it evaluates to $(1-t)b+tb=b$. Distinct values of $t$ give distinct assignments since $u\\ne v$, so two solutions already force infinitely many. The remaining possibilities are one or none.",
+          "sourceRefs": [
+            {
+              "synthesis": "Standard classification; proof by linearity, synthesised for this unit."
+            },
+            {
+              "source": "openstax-precalculus",
+              "locator": "ch. 9, §9.1"
+            }
+          ]
+        },
+        {
+          "type": "definition",
+          "title": "Elimination moves",
+          "text": "The following operations on a system do not change its solution set: swapping two equations; multiplying an equation by a nonzero constant; adding a multiple of one equation to another. Elimination applies these moves to reach a triangular system, which is then solved from the last equation upward by back-substitution.",
+          "sourceRefs": [
+            {
+              "source": "openstax-precalculus",
+              "locator": "ch. 9, §9.6"
+            },
+            {
+              "source": "openstax-algebra-trigonometry",
+              "locator": "ch. 11, §11.6"
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "title": "Elimination in two variables",
+          "text": "Solve $2x+3y=7$ and $x-y=1$. From the second equation the elimination move is to subtract twice it from the first: $(2x+3y)-2(x-y)=7-2$, giving $5y=5$, so $y=1$. Back-substitution into $x-y=1$ gives $x=2$. Check in the original system: $2(2)+3(1)=7$ and $2-1=1$. The solution set is the single point $(2,1)$; geometrically the two lines cross there.",
+          "sourceRefs": [
+            {
+              "source": "openstax-precalculus",
+              "locator": "ch. 9, §9.1"
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "title": "Elimination in three variables",
+          "text": "Solve $x+y+z=9$, $x-y+z=3$, and $2x+y-z=3$. Subtracting the second equation from the first eliminates $x$ and $z$ at once: $2y=6$, so $y=3$. The first equation then gives $x+z=6$, and the third gives $2x-z=0$; adding these eliminates $z$, giving $3x=6$, so $x=2$ and then $z=4$. Check in all three originals: $2+3+4=9$, $2-3+4=3$, and $4+3-4=3$. The unique solution is $(x,y,z)=(2,3,4)$: three planes meeting in one point. The method is the two-variable one repeated — eliminate down to a triangular system, then back-substitute.",
+          "sourceRefs": [
+            {
+              "source": "openstax-precalculus",
+              "locator": "ch. 9, §9.2"
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "title": "A word problem as a system",
+          "text": "A venue sells adult tickets for 15 dollars and child tickets for 9 dollars. It sells 100 tickets for 1230 dollars; how many of each were sold? First translate: let $a$ and $c$ be the numbers of adult and child tickets. The headcount gives $a+c=100$ and the total cost gives $15a+9c=1230$. Substituting $c=100-a$ into the cost equation gives $15a+9(100-a)=1230$, so $6a=330$ and $a=55$, hence $c=45$. Check against the words, not just the equations: $55+45=100$ tickets and $55\\cdot15+45\\cdot9=825+405=1230$ dollars. So 55 adult and 45 child tickets were sold — the prices were known, and the unknowns were the counts.",
+          "sourceRefs": [
+            {
+              "source": "openstax-algebra-trigonometry",
+              "locator": "ch. 11, §11.1"
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "title": "A nonlinear system",
+          "text": "Solve $x^2+y^2=25$ together with $y=x+1$: a circle meeting a line. Substituting gives $x^2+(x+1)^2=25$, so $2x^2+2x-24=0$, that is $x^2+x-12=(x+4)(x-3)=0$. Hence $x=3$ with $y=4$, or $x=-4$ with $y=-3$. Both satisfy the circle equation since $9+16=25$ and $16+9=25$. Unlike the linear case, exactly two solutions is possible here.",
+          "sourceRefs": [
+            {
+              "source": "openstax-precalculus",
+              "locator": "ch. 9, §9.3"
+            },
+            {
+              "source": "openstax-algebra-trigonometry",
+              "locator": "ch. 11, §11.3"
+            }
+          ]
+        },
+        {
+          "type": "diagram",
+          "kind": "table",
+          "caption": "Elimination bookkeeping for the two-variable example: each row is an equivalent system.",
+          "data": {
+            "headers": [
+              "Step",
+              "First equation",
+              "Second equation"
+            ],
+            "rows": [
+              [
+                "Original",
+                "2x + 3y = 7",
+                "x - y = 1"
+              ],
+              [
+                "Eliminate x",
+                "5y = 5",
+                "x - y = 1"
+              ],
+              [
+                "Back-substitute",
+                "y = 1",
+                "x = 2"
+              ]
+            ]
+          }
+        },
+        {
+          "type": "counterexample",
+          "title": "Inconsistent and dependent systems",
+          "text": "The system $x+y=3$, $2x+2y=8$ has no solution: doubling the first equation demands $2x+2y=6$, contradicting $8$; the lines are parallel and distinct. Changing the second equation to $2x+2y=6$ makes the system dependent: the two equations describe the same line, and every point $(t,3-t)$ is a solution. Elimination exposes both cases as $0=2$ and $0=0$ respectively.",
+          "sourceRefs": [
+            {
+              "source": "openstax-precalculus",
+              "locator": "ch. 9, §9.1"
+            }
+          ]
+        },
+        {
+          "type": "warning",
+          "title": "Common error",
+          "text": "Multiplying an equation by an expression containing a variable, or dividing by one, can create or destroy solutions in nonlinear systems. Elimination moves are safe because they are reversible; squaring both sides is not. Always check candidate solutions in the original equations."
+        },
+        {
+          "type": "code",
+          "language": "python",
+          "code": "from fractions import Fraction\n\n# Solve [[2,3],[1,-1]] [x,y] = [7,1] by elimination, exactly.\na = [[Fraction(2), Fraction(3), Fraction(7)],\n     [Fraction(1), Fraction(-1), Fraction(1)]]\n# eliminate x from row 0 using row 1\na[0] = [a[0][j] - 2*a[1][j] for j in range(3)]\ny = a[0][2] / a[0][1]\nx = a[1][2] + y\nprint(x, y)  # 2 1",
+          "caption": "Exact elimination with fractions reproduces the worked example, printing x = 2 and y = 1 with no rounding."
+        }
+      ],
+      "cards": [
+        {
+          "front": "What is a solution of a system of equations?",
+          "back": "An assignment of values to all variables making every equation true at once.",
+          "sourceRefs": [
+            {
+              "source": "openstax-precalculus",
+              "locator": "ch. 9, §9.1"
+            }
+          ]
+        },
+        {
+          "front": "What are the three possible outcomes for a linear system?",
+          "back": "Exactly one solution, no solution, or infinitely many solutions.",
+          "sourceRefs": [
+            {
+              "source": "openstax-precalculus",
+              "locator": "ch. 9, §9.1"
+            }
+          ]
+        },
+        {
+          "front": "Name the three elimination moves that preserve the solution set.",
+          "back": "Swap equations; scale an equation by a nonzero constant; add a multiple of one equation to another.",
+          "sourceRefs": [
+            {
+              "source": "openstax-precalculus",
+              "locator": "ch. 9, §9.6"
+            }
+          ]
+        },
+        {
+          "front": "What does elimination producing $0=2$ tell you?",
+          "back": "The system is inconsistent: no solution exists.",
+          "sourceRefs": [
+            {
+              "source": "openstax-algebra-trigonometry",
+              "locator": "ch. 11, §11.1"
+            }
+          ]
+        },
+        {
+          "front": "What does elimination producing $0=0$ with a free variable tell you?",
+          "back": "The system is dependent: infinitely many solutions, described using a parameter.",
+          "sourceRefs": [
+            {
+              "source": "openstax-precalculus",
+              "locator": "ch. 9, §9.2"
+            }
+          ]
+        },
+        {
+          "front": "Geometrically, what is a solution of a two-variable linear system?",
+          "back": "A point lying on both lines: their intersection point.",
+          "sourceRefs": [
+            {
+              "source": "openstax-precalculus",
+              "locator": "ch. 9, §9.1"
+            }
+          ]
+        },
+        {
+          "front": "Why must solutions of nonlinear systems be checked in the original equations?",
+          "back": "Steps like squaring are not reversible and can introduce extraneous candidates.",
+          "sourceRefs": [
+            {
+              "source": "openstax-precalculus",
+              "locator": "ch. 9, §9.3"
+            }
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "q": "The system $x+y=5$, $x-y=1$ has which solution?",
+          "options": [
+            "$(5,0)$",
+            "$(3,2)$",
+            "$(4,1)$",
+            "$(2,3)$"
+          ],
+          "answer": 1,
+          "explanation": "Adding gives $2x=6$, so $x=3$ and then $y=2$.",
+          "sourceRefs": [
+            {
+              "source": "openstax-precalculus",
+              "locator": "ch. 9, §9.1"
+            }
+          ]
+        },
+        {
+          "q": "If a linear system has finitely many solutions, how many can it have?",
+          "options": [
+            "Any finite count",
+            "Exactly two",
+            "Exactly three",
+            "At most one"
+          ],
+          "answer": 3,
+          "explanation": "Two distinct solutions force infinitely many by taking combinations $(1-t)u+tv$.",
+          "sourceRefs": [
+            {
+              "synthesis": "Classification theorem proved in this unit."
+            }
+          ]
+        },
+        {
+          "q": "The system $2x-y=4$, $4x-2y=8$ has how many solutions?",
+          "options": [
+            "Infinitely many",
+            "Exactly one",
+            "None at all",
+            "Exactly two"
+          ],
+          "answer": 0,
+          "explanation": "The second equation is twice the first; both describe the same line.",
+          "sourceRefs": [
+            {
+              "source": "openstax-algebra-trigonometry",
+              "locator": "ch. 11, §11.1"
+            }
+          ]
+        },
+        {
+          "q": "Which operation can change a system's solution set?",
+          "options": [
+            "Scaling by $-3$",
+            "Adding equations",
+            "Squaring both sides",
+            "Swapping two equations"
+          ],
+          "answer": 2,
+          "explanation": "Squaring is not reversible and may add extraneous solutions; the other moves are elimination moves.",
+          "sourceRefs": [
+            {
+              "source": "openstax-precalculus",
+              "locator": "ch. 9, §9.3"
+            }
+          ]
+        },
+        {
+          "q": "If $x+2y=7$ and $3x+2y=13$, what is $x$?",
+          "options": [
+            "$5$",
+            "$2$",
+            "$4$",
+            "$3$"
+          ],
+          "answer": 3,
+          "explanation": "Subtracting the first from the second gives $2x=6$, so $x=3$ (and $y=2$).",
+          "sourceRefs": [
+            {
+              "source": "openstax-precalculus",
+              "locator": "ch. 9, §9.1"
+            }
+          ]
+        },
+        {
+          "q": "The circle $x^2+y^2=10$ and line $y=x$ meet in how many points?",
+          "options": [
+            "One point",
+            "Two points",
+            "No points",
+            "Four points"
+          ],
+          "answer": 1,
+          "explanation": "Substitution gives $2x^2=10$, so $x=\\pm\\sqrt{5}$: the points $(\\sqrt{5},\\sqrt{5})$ and $(-\\sqrt{5},-\\sqrt{5})$.",
+          "sourceRefs": [
+            {
+              "source": "openstax-precalculus",
+              "locator": "ch. 9, §9.3"
+            }
+          ]
+        },
+        {
+          "q": "In back-substitution, which equation is solved first?",
+          "options": [
+            "The last equation",
+            "The longest equation",
+            "Any equation",
+            "The first equation"
+          ],
+          "answer": 0,
+          "explanation": "A triangular system is solved from the bottom equation upward, substituting known values as you go.",
+          "sourceRefs": [
+            {
+              "source": "openstax-precalculus",
+              "locator": "ch. 9, §9.6"
+            }
+          ]
+        }
+      ],
+      "practice": [
+        {
+          "kind": "computation",
+          "prompt": "Solve the system $x+y+z=6$, $x-y+z=2$, $2x+y-z=1$ by elimination.",
+          "rubric": [
+            "Eliminates one variable from two equations correctly",
+            "Obtains a triangular system or equivalent",
+            "Gives $(x,y,z)=(1,2,3)$ with a check"
+          ],
+          "solution": "Subtracting the second equation from the first gives $2y=4$, so $y=2$. Then the first equation gives $x+z=4$ and the third gives $2x-z=-1$. Adding: $3x=3$, so $x=1$ and $z=3$. Check: $1+2+3=6$, $1-2+3=2$, $2+2-3=1$. The unique solution is $(1,2,3)$.",
+          "sourceRefs": [
+            {
+              "source": "openstax-precalculus",
+              "locator": "ch. 9, §9.2"
+            }
+          ]
+        },
+        {
+          "kind": "computation",
+          "prompt": "A venue sells adult tickets for 12 dollars and child tickets for 7 dollars. It sells 150 tickets for 1450 dollars. How many of each were sold?",
+          "rubric": [
+            "Defines variables and writes both equations",
+            "Solves the system correctly, obtaining 80 adult and 70 child tickets",
+            "Interprets the answer as ticket counts"
+          ],
+          "solution": "Let $a$ and $c$ be the numbers of adult and child tickets. Then $a+c=150$ and $12a+7c=1450$. Substituting $c=150-a$ gives $12a+7(150-a)=1450$, so $5a=400$ and $a=80$, hence $c=70$. Check: $80+70=150$ and $960+490=1450$. So 80 adult and 70 child tickets were sold.",
+          "sourceRefs": [
+            {
+              "source": "openstax-algebra-trigonometry",
+              "locator": "ch. 11, §11.1"
+            }
+          ]
+        },
+        {
+          "kind": "proof",
+          "prompt": "Prove that if a linear system has two distinct solutions, it has infinitely many, and give a nonlinear system with exactly two solutions.",
+          "rubric": [
+            "Forms $(1-t)u+tv$ and verifies each equation",
+            "Argues distinct $t$ give distinct solutions",
+            "Gives a correct nonlinear example with exactly two solutions"
+          ],
+          "solution": "Let $u\\ne v$ be solutions and $t$ any real number. For each linear equation $a_1x_1+\\cdots+a_nx_n=b$, the left side at $(1-t)u+tv$ equals $(1-t)b+tb=b$ by linearity, so every such combination is a solution, and different $t$ give different points because $u\\ne v$. Hence infinitely many solutions. Nonlinear example: $x^2=4$ with $y=x$ has exactly the two solutions $(2,2)$ and $(-2,-2)$.",
+          "sourceRefs": [
+            {
+              "synthesis": "Proof of the classification theorem stated in this unit."
+            }
+          ]
+        }
+      ],
+      "codeNote": "Python exercise support included: exact elimination with fractions mirrors the by-hand method.",
+      "lecture": {
+        "shortOutline": [
+          "Why one equation is not enough",
+          "What a solution means",
+          "The three outcomes, geometrically",
+          "Elimination moves that change nothing",
+          "Solving by elimination and back-substitution",
+          "Nonlinear systems by substitution",
+          "Checking solutions and common traps"
+        ],
+        "deepOutline": [
+          "Systems as simultaneous conditions",
+          "Lines, planes, and intersection points",
+          "The classification theorem and its proof",
+          "Inconsistent versus dependent systems",
+          "Elimination moves and reversibility",
+          "Two variables worked in full",
+          "Three variables and triangular form",
+          "Word problems as systems",
+          "Nonlinear systems: circle meets line",
+          "Extraneous solutions from squaring",
+          "Exact elimination in Python",
+          "Preview: matrices record elimination"
+        ]
+      }
+    },
+    {
+      "id": "vectors-and-geometry-in-r-n",
+      "title": "Vectors & geometry in R^n",
+      "minutes": 180,
+      "accelerated": true,
+      "prereqs": [
+        "trigonometric-functions"
+      ],
+      "entry": "A vector is a list of numbers treated as a single arrow: it has length and direction, whether it describes a displacement in the plane, a force in space, or a data record with a hundred entries. The space of all lists of $n$ real numbers is written $R^n$ in plain text and with a special symbol in formulas. This unit develops the geometry of such lists: adding arrows tip to tail, measuring length, and using the dot product to detect angles and perpendicularity in any dimension. That machinery underlies lines and planes, projections in statistics, and similarity between data vectors, all with the same few formulas.",
+      "objectives": [
+        "Add vectors, scale them, and compute norms and unit vectors in $R^n$",
+        "Use the dot product to find angles and test orthogonality",
+        "Project one vector onto another and split a vector into parallel and perpendicular parts",
+        "Write parametric equations of lines and normal equations of planes in $R^3$"
+      ],
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "Arrows that are also lists of numbers"
+        },
+        {
+          "type": "definition",
+          "title": "Vectors in $\\mathbb{R}^n$",
+          "text": "$\\mathbb{R}^n$ is the set of ordered lists $(x_1,\\dots,x_n)$ of real numbers. Vectors are added coordinate by coordinate and scaled coordinate by coordinate: $(x_1,\\dots,x_n)+(y_1,\\dots,y_n)=(x_1+y_1,\\dots,x_n+y_n)$ and $t(x_1,\\dots,x_n)=(tx_1,\\dots,tx_n)$. The zero vector has all coordinates $0$; it has length $0$ and no direction.",
+          "sourceRefs": [
+            {
+              "source": "openstax-precalculus",
+              "locator": "ch. 8, §8.8"
+            },
+            {
+              "synthesis": "Extension from plane vectors to $\\mathbb{R}^n$ synthesised for this unit."
+            }
+          ]
+        },
+        {
+          "type": "definition",
+          "title": "Norm and dot product",
+          "text": "The norm (length) of $u=(u_1,\\dots,u_n)$ is $\\|u\\|=\\sqrt{u_1^2+\\cdots+u_n^2}$, generalising Pythagoras. The dot product of $u$ and $v$ is $u\\cdot v=u_1v_1+\\cdots+u_nv_n$. Note $u\\cdot u=\\|u\\|^2$, and a unit vector is one with norm $1$; any nonzero $u$ has unit vector $u/\\|u\\|$ in the same direction.",
+          "sourceRefs": [
+            {
+              "source": "openstax-precalculus",
+              "locator": "ch. 8, §8.8"
+            },
+            {
+              "source": "openstax-algebra-trigonometry",
+              "locator": "ch. 10, §10.8"
+            }
+          ]
+        },
+        {
+          "type": "theorem",
+          "title": "Dot product, angle, and orthogonality",
+          "text": "For nonzero vectors $u,v$ in $\\mathbb{R}^n$, $u\\cdot v=\\|u\\|\\,\\|v\\|\\cos\\theta$, where $\\theta\\in[0,\\pi]$ is the angle between them. In particular $u$ and $v$ are orthogonal (perpendicular) exactly when $u\\cdot v=0$, and the projection of $u$ onto $v$ is $\\frac{u\\cdot v}{\\|v\\|^2}v$.",
+          "proof": "In the plane spanned by $u$ and $v$ we use the law of cosines: for a triangle with sides of lengths $\\|u\\|$ and $\\|v\\|$ meeting at angle $\\theta$, the opposite side $u-v$ satisfies $\\|u-v\\|^2=\\|u\\|^2+\\|v\\|^2-2\\|u\\|\\|v\\|\\cos\\theta$. To see why, place the vertex at the origin with one side along the $x$-axis ending at $(\\|u\\|,0)$ and the other ending at $(\\|v\\|\\cos\\theta,\\,\\|v\\|\\sin\\theta)$; the squared distance between the endpoints is $(\\|u\\|-\\|v\\|\\cos\\theta)^2+(\\|v\\|\\sin\\theta)^2=\\|u\\|^2+\\|v\\|^2-2\\|u\\|\\|v\\|\\cos\\theta$, using $\\cos^2\\theta+\\sin^2\\theta=1$. Expanding $\\|u-v\\|^2$ coordinatewise gives $\\|u\\|^2+\\|v\\|^2-2u\\cdot v$, and comparing yields the formula. Orthogonality is the case $\\cos\\theta=0$. The projection formula follows by requiring $u-tv$ to be orthogonal to $v$, which gives $t=(u\\cdot v)/\\|v\\|^2$.",
+          "sourceRefs": [
+            {
+              "source": "openstax-precalculus",
+              "locator": "ch. 8, §8.2"
+            },
+            {
+              "source": "openstax-precalculus",
+              "locator": "ch. 8, §8.8"
+            },
+            {
+              "synthesis": "Proof via law of cosines synthesised for this unit."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "title": "Angle and projection in $\\mathbb{R}^3$",
+          "text": "Let $u=(1,2,2)$ and $v=(2,-1,2)$. Then $u\\cdot v=2-2+4=4$, and $\\|u\\|=\\sqrt{1+4+4}=3$, $\\|v\\|=\\sqrt{4+1+4}=3$. So $\\cos\\theta=4/9$ and $\\theta=\\arccos(4/9)\\approx 63.6^\\circ$. The projection of $u$ onto $v$ is $\\frac{4}{9}v=(8/9,-4/9,8/9)$, and the perpendicular remainder is $u-\\frac{4}{9}v=(1/9,22/9,10/9)$; check it is orthogonal to $v$: $2/9-22/9+20/9=0$.",
+          "sourceRefs": [
+            {
+              "synthesis": "Original worked example with verified arithmetic."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "title": "Lines and planes",
+          "text": "The line through $p=(1,0,2)$ in direction $d=(2,1,-1)$ is $\\{(1,0,2)+t(2,1,-1):t\\in\\mathbb{R}\\}$, that is $(1+2t,\\,t,\\,2-t)$. The plane through $p$ with normal vector $n=(1,-2,1)$ consists of points $x$ with $n\\cdot(x-p)=0$, which expands to $(x-1)-2y+(z-2)=0$, or $x-2y+z=3$. The direction $d$ lies in this plane exactly when $n\\cdot d=0$; here $n\\cdot d=2-2-1=-1\\ne 0$, so the line pierces the plane at one point, found by substituting: $(1+2t)-2t+(2-t)=3$ gives $3-t=3$, so $t=0$ and the meeting point is $p$ itself.",
+          "sourceRefs": [
+            {
+              "synthesis": "Original example synthesising line and plane descriptions."
+            }
+          ]
+        },
+        {
+          "type": "diagram",
+          "kind": "geometry",
+          "caption": "Vectors u = (3,1) and v = (1,2) from the origin, with their sum u + v = (4,3) completing the parallelogram.",
+          "data": {
+            "points": {
+              "O": [
+                0,
+                0
+              ],
+              "U": [
+                3,
+                1
+              ],
+              "V": [
+                1,
+                2
+              ],
+              "W": [
+                4,
+                3
+              ]
+            },
+            "segments": [
+              [
+                "O",
+                "U"
+              ],
+              [
+                "O",
+                "V"
+              ],
+              [
+                "U",
+                "W"
+              ],
+              [
+                "V",
+                "W"
+              ],
+              [
+                "O",
+                "W"
+              ]
+            ]
+          }
+        },
+        {
+          "type": "counterexample",
+          "title": "Orthogonal does not mean small, and zero has no angle",
+          "text": "The vectors $(100,0)$ and $(0,100)$ are orthogonal despite being long: perpendicularity is about direction, not size. Conversely the zero vector satisfies $0\\cdot v=0$ for every $v$, yet it has no direction, so speaking of the angle between $0$ and $v$ is meaningless; the angle formula requires both vectors nonzero. Algebraic tests must be read with their hypotheses.",
+          "sourceRefs": [
+            {
+              "synthesis": "Original cautionary examples."
+            }
+          ]
+        },
+        {
+          "type": "warning",
+          "title": "Common error",
+          "text": "The dot product of two vectors is a number, not a vector; writing $u\\cdot v=(u_1v_1,\\dots,u_nv_n)$ confuses it with coordinatewise multiplication. Also, $\\|u+v\\|$ is generally not $\\|u\\|+\\|v\\|$: lengths add only when the vectors point in the same direction."
+        },
+        {
+          "type": "list",
+          "items": [
+            "Distance between points $p$ and $q$ is $\\|p-q\\|$.",
+            "$u$ and $v$ are parallel when one is a scalar multiple of the other.",
+            "Every vector splits as parallel part plus perpendicular part relative to a nonzero $v$.",
+            "A plane in $\\mathbb{R}^3$ is determined by a point and a normal vector."
+          ]
+        },
+        {
+          "type": "code",
+          "language": "python",
+          "code": "import math\n\nu = (1, 2, 2); v = (2, -1, 2)\ndot = sum(a*b for a, b in zip(u, v))\nnu = math.sqrt(sum(a*a for a in u))\nnv = math.sqrt(sum(b*b for b in v))\nprint(dot, nu, nv)                       # 4 3.0 3.0\nprint(math.degrees(math.acos(dot/(nu*nv))))  # about 63.6",
+          "caption": "Computes the dot product, norms, and angle from the worked example, printing 4, 3.0, 3.0, and about 63.6 degrees."
+        }
+      ],
+      "cards": [
+        {
+          "front": "What is $\\mathbb{R}^n$?",
+          "back": "The set of ordered lists of $n$ real numbers, with coordinatewise addition and scaling.",
+          "sourceRefs": [
+            {
+              "synthesis": "Definition from this unit."
+            }
+          ]
+        },
+        {
+          "front": "How is the norm of $u=(u_1,\\dots,u_n)$ defined?",
+          "back": "$\\|u\\|=\\sqrt{u_1^2+\\cdots+u_n^2}$, generalising Pythagoras.",
+          "sourceRefs": [
+            {
+              "source": "openstax-precalculus",
+              "locator": "ch. 8, §8.8"
+            }
+          ]
+        },
+        {
+          "front": "When are two nonzero vectors orthogonal?",
+          "back": "Exactly when their dot product is $0$.",
+          "sourceRefs": [
+            {
+              "source": "openstax-precalculus",
+              "locator": "ch. 8, §8.8"
+            }
+          ]
+        },
+        {
+          "front": "State the projection of $u$ onto a nonzero $v$.",
+          "back": "$\\frac{u\\cdot v}{\\|v\\|^2}v$, the parallel part of $u$ along $v$.",
+          "sourceRefs": [
+            {
+              "synthesis": "Projection formula proved in this unit."
+            }
+          ]
+        },
+        {
+          "front": "How do you get a unit vector in the direction of $u\\ne 0$?",
+          "back": "Divide by its length: $u/\\|u\\|$.",
+          "sourceRefs": [
+            {
+              "source": "openstax-algebra-trigonometry",
+              "locator": "ch. 10, §10.8"
+            }
+          ]
+        },
+        {
+          "front": "What data determines a line in $\\mathbb{R}^3$ parametrically?",
+          "back": "A point on the line and a nonzero direction vector: $p+td$.",
+          "sourceRefs": [
+            {
+              "synthesis": "Line description from this unit."
+            }
+          ]
+        },
+        {
+          "front": "What data determines a plane in $\\mathbb{R}^3$?",
+          "back": "A point in the plane and a normal vector $n$: points $x$ with $n\\cdot(x-p)=0$.",
+          "sourceRefs": [
+            {
+              "synthesis": "Plane description from this unit."
+            }
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "q": "The norm of $(2,3,6)$ is what?",
+          "options": [
+            "$7$",
+            "$11$",
+            "$\\sqrt{11}$",
+            "$49$"
+          ],
+          "answer": 0,
+          "explanation": "$\\sqrt{4+9+36}=\\sqrt{49}=7$.",
+          "sourceRefs": [
+            {
+              "source": "openstax-precalculus",
+              "locator": "ch. 8, §8.8"
+            }
+          ]
+        },
+        {
+          "q": "Which pair of vectors is orthogonal?",
+          "options": [
+            "$(3,0)$ and $(1,1)$",
+            "$(1,1)$ and $(2,2)$",
+            "$(2,1)$ and $(1,-2)$",
+            "$(2,1)$ and $(1,2)$"
+          ],
+          "answer": 2,
+          "explanation": "The dot product is $2\\cdot1+1\\cdot(-2)=0$; the other pairs, in option order, give $3$, $4$, and $4$.",
+          "sourceRefs": [
+            {
+              "source": "openstax-precalculus",
+              "locator": "ch. 8, §8.8"
+            }
+          ]
+        },
+        {
+          "q": "If $u\\cdot v=0$ with $u,v$ nonzero, the angle between them is what?",
+          "options": [
+            "$180^\\circ$",
+            "$0^\\circ$",
+            "$45^\\circ$",
+            "$90^\\circ$"
+          ],
+          "answer": 3,
+          "explanation": "$u\\cdot v=\\|u\\|\\|v\\|\\cos\\theta=0$ forces $\\cos\\theta=0$, so $\\theta=90^\\circ$.",
+          "sourceRefs": [
+            {
+              "synthesis": "Angle theorem from this unit."
+            }
+          ]
+        },
+        {
+          "q": "The projection of $(3,4)$ onto $(1,0)$ is which vector?",
+          "options": [
+            "$(0,4)$",
+            "$(3,0)$",
+            "$(3,4)$",
+            "$(5,0)$"
+          ],
+          "answer": 1,
+          "explanation": "Projecting onto the $x$-axis keeps the first coordinate and drops the second: $\\frac{3}{1}(1,0)=(3,0)$.",
+          "sourceRefs": [
+            {
+              "synthesis": "Projection formula from this unit."
+            }
+          ]
+        },
+        {
+          "q": "A unit vector in the direction of $(6,8)$ is which?",
+          "options": [
+            "$(3,4)$",
+            "$(1,1)$",
+            "$(6/14,8/14)$",
+            "$(3/5,4/5)$"
+          ],
+          "answer": 3,
+          "explanation": "The norm is $10$, so divide: $(6/10,8/10)=(3/5,4/5)$, which has norm $1$.",
+          "sourceRefs": [
+            {
+              "source": "openstax-algebra-trigonometry",
+              "locator": "ch. 10, §10.8"
+            }
+          ]
+        },
+        {
+          "q": "In $\\mathbb{R}^3$, points $x$ satisfying $n\\cdot(x-p)=0$ for fixed $n\\ne0$ and $p$ form what?",
+          "options": [
+            "A plane through $p$",
+            "A single point $p$",
+            "A line through $p$",
+            "A sphere at $p$"
+          ],
+          "answer": 0,
+          "explanation": "The condition says the displacement from $p$ is perpendicular to $n$: a plane with normal $n$.",
+          "sourceRefs": [
+            {
+              "synthesis": "Plane description from this unit."
+            }
+          ]
+        },
+        {
+          "q": "If $\\|u\\|=2$, $\\|v\\|=3$, and $u\\cdot v=3$, then $\\cos\\theta$ equals what?",
+          "options": [
+            "$1/6$",
+            "$2/3$",
+            "$1/2$",
+            "$3/2$"
+          ],
+          "answer": 2,
+          "explanation": "$\\cos\\theta=(u\\cdot v)/(\\|u\\|\\|v\\|)=3/6=1/2$.",
+          "sourceRefs": [
+            {
+              "synthesis": "Angle theorem from this unit."
+            }
+          ]
+        }
+      ],
+      "practice": [
+        {
+          "kind": "computation",
+          "prompt": "Let $u=(2,-1,2)$ and $v=(1,2,-2)$. Compute $u\\cdot v$, $\\|u\\|$, $\\|v\\|$, and the angle between them. Are they orthogonal?",
+          "rubric": [
+            "Computes the dot product coordinatewise",
+            "Computes both norms",
+            "Uses the cosine formula and interprets the result"
+          ],
+          "solution": "$u\\cdot v=2-2-4=-4$. $\\|u\\|=\\sqrt{4+1+4}=3$ and $\\|v\\|=\\sqrt{1+4+4}=3$. Hence $\\cos\\theta=-4/9$, so $\\theta=\\arccos(-4/9)\\approx 116.4^\\circ$, an obtuse angle. They are not orthogonal, since the dot product is not zero.",
+          "sourceRefs": [
+            {
+              "synthesis": "Original computation applying the angle theorem."
+            }
+          ]
+        },
+        {
+          "kind": "computation",
+          "prompt": "Find the point on the line $(1,2,0)+t(1,-1,1)$ closest to the origin, and its distance from the origin.",
+          "rubric": [
+            "Sets up orthogonality of the position vector to the direction",
+            "Solves for the parameter $t$",
+            "Computes the point and its norm"
+          ],
+          "solution": "A point $p(t)=(1+t,\\,2-t,\\,t)$ is closest to the origin when $p(t)$ is perpendicular to the direction $(1,-1,1)$: $(1+t)-(2-t)+t=0$, so $3t=1$ and $t=1/3$. The closest point is $(4/3,5/3,1/3)$, at distance $\\sqrt{16/9+25/9+1/9}=\\sqrt{42}/3\\approx 2.16$ from the origin.",
+          "sourceRefs": [
+            {
+              "synthesis": "Original projection exercise in $\\mathbb{R}^3$."
+            }
+          ]
+        },
+        {
+          "kind": "proof",
+          "prompt": "Prove the Pythagorean identity for orthogonal vectors: if $u\\cdot v=0$ then $\\|u+v\\|^2=\\|u\\|^2+\\|v\\|^2$. Then show the converse holds too.",
+          "rubric": [
+            "Expands $\\|u+v\\|^2$ using the dot product",
+            "Uses $u\\cdot v=0$ to simplify",
+            "Runs the argument backwards for the converse"
+          ],
+          "solution": "Expanding, $\\|u+v\\|^2=(u+v)\\cdot(u+v)=\\|u\\|^2+2u\\cdot v+\\|v\\|^2$. If $u\\cdot v=0$ the middle term vanishes, giving $\\|u+v\\|^2=\\|u\\|^2+\\|v\\|^2$. Conversely, if that equality holds, comparing with the expansion forces $2u\\cdot v=0$, so $u\\cdot v=0$ and the vectors are orthogonal (or one is zero).",
+          "sourceRefs": [
+            {
+              "synthesis": "Proof from dot product expansion."
+            }
+          ]
+        }
+      ],
+      "codeNote": "Python exercise support included: dot products, norms, and angles computed numerically.",
+      "lecture": {
+        "shortOutline": [
+          "Vectors as arrows and as lists",
+          "Addition, scaling, and length",
+          "The dot product",
+          "Angles and orthogonality",
+          "Projection onto a direction",
+          "Lines and planes in space",
+          "Splitting vectors into parts"
+        ],
+        "deepOutline": [
+          "Why lists deserve geometry",
+          "Coordinatewise operations in R^n",
+          "Norms and unit vectors",
+          "Defining the dot product",
+          "The angle formula via law of cosines",
+          "Orthogonality as a dot product test",
+          "Projection and perpendicular remainder",
+          "Parametric lines",
+          "Planes and normal vectors",
+          "When a line meets a plane",
+          "Closest points by projection",
+          "Vectors in Python"
+        ]
+      }
+    },
+    {
+      "id": "matrices-as-transformations-preview",
+      "title": "Matrices as transformations (preview)",
+      "minutes": 150,
+      "accelerated": false,
+      "prereqs": [
+        "systems-of-equations-elementary",
+        "function-transformations-and-inverses",
+        "trigonometric-functions",
+        "vectors-and-geometry-in-r-n"
+      ],
+      "entry": "A matrix is often introduced as a mere rectangle of numbers, which hides what it is for. The better picture is that a matrix is a machine that moves every point of the plane or of space at once: rotating a photograph, shearing a shape in a graphics program, or stretching data along new axes. Each column of the matrix tells you where one basic direction lands, and from those few facts the fate of every point follows. This preview unit builds that geometric picture, shows why multiplying matrices means doing one motion after another, and explains why the order of motions matters. Full linear algebra later turns this picture into a theory.",
+      "objectives": [
+        "Compute the image of a vector under a matrix and interpret columns as images of basis vectors",
+        "Recognise rotation, reflection, scaling, and shear matrices in the plane",
+        "Explain matrix multiplication as composition of transformations and verify it on an example",
+        "Show by example that matrix multiplication need not commute, and identify transformations no matrix can give"
+      ],
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "A matrix is a motion, recorded by columns"
+        },
+        {
+          "type": "definition",
+          "title": "Matrix acting on a vector",
+          "text": "A $2\\times 2$ matrix $A=\\begin{pmatrix}a&b\\\\c&d\\end{pmatrix}$ acts on a vector $\\begin{pmatrix}x\\\\y\\end{pmatrix}$ by $A\\begin{pmatrix}x\\\\y\\end{pmatrix}=\\begin{pmatrix}ax+by\\\\cx+dy\\end{pmatrix}=x\\begin{pmatrix}a\\\\c\\end{pmatrix}+y\\begin{pmatrix}b\\\\d\\end{pmatrix}$. So the columns of $A$ are the images of the basis vectors $e_1=(1,0)$ and $e_2=(0,1)$, and every other image is the same combination of columns as the input was of basis vectors.",
+          "sourceRefs": [
+            {
+              "source": "openstax-precalculus",
+              "locator": "ch. 9, §9.5"
+            },
+            {
+              "synthesis": "Column interpretation synthesised as a preview of linear maps."
+            }
+          ]
+        },
+        {
+          "type": "para",
+          "text": "That last sentence is the whole secret: a matrix transformation is linear, meaning it preserves addition and scaling, $A(u+v)=Au+Av$ and $A(tu)=tAu$. A line through the origin maps into a line through the origin, but it can collapse to the single point at the origin, as the projection $\\begin{pmatrix}1&0\\\\0&0\\end{pmatrix}$ does to the $y$-axis; only for an invertible matrix — one whose motion can be undone, so no direction collapses to the origin — does a grid stay a genuine grid. The origin itself never moves. Knowing where $e_1$ and $e_2$ land therefore determines everything.",
+          "sourceRefs": [
+            {
+              "synthesis": "Linearity of matrix action, preview synthesis."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "title": "A shear",
+          "text": "The matrix $S=\\begin{pmatrix}1&2\\\\0&1\\end{pmatrix}$ sends $e_1=(1,0)$ to $(1,0)$ and $e_2=(0,1)$ to $(2,1)$. A general point $(x,y)$ goes to $(x+2y,\\,y)$: each horizontal layer slides right in proportion to its height, like pushing the top of a deck of cards. The unit square with corners $(0,0),(1,0),(1,1),(0,1)$ becomes the parallelogram $(0,0),(1,0),(3,1),(2,1)$, with the same base and height, hence the same area.",
+          "sourceRefs": [
+            {
+              "synthesis": "Original worked example of a shear transformation."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "title": "Rotation and reflection",
+          "text": "Rotation of the plane by angle $\\theta$ counterclockwise sends $e_1$ to $(\\cos\\theta,\\sin\\theta)$ and $e_2$ to $(-\\sin\\theta,\\cos\\theta)$, so its matrix is $\\begin{pmatrix}\\cos\\theta&-\\sin\\theta\\\\\\sin\\theta&\\cos\\theta\\end{pmatrix}$. For $\\theta=90^\\circ$ this is $\\begin{pmatrix}0&-1\\\\1&0\\end{pmatrix}$, sending $(3,1)$ to $(-1,3)$. Reflection across the $x$-axis sends $e_1$ to $(1,0)$ and $e_2$ to $(0,-1)$, giving $\\begin{pmatrix}1&0\\\\0&-1\\end{pmatrix}$.",
+          "sourceRefs": [
+            {
+              "synthesis": "Rotation and reflection matrices derived from basis images."
+            }
+          ]
+        },
+        {
+          "type": "diagram",
+          "kind": "geometry",
+          "caption": "The unit square and its image under the shear S: corners (0,0), (1,0), (3,1), (2,1) form a parallelogram of area 1.",
+          "data": {
+            "points": {
+              "O": [
+                0,
+                0
+              ],
+              "A": [
+                1,
+                0
+              ],
+              "B": [
+                1,
+                1
+              ],
+              "C": [
+                0,
+                1
+              ],
+              "B2": [
+                3,
+                1
+              ],
+              "C2": [
+                2,
+                1
+              ]
+            },
+            "segments": [
+              [
+                "O",
+                "A"
+              ],
+              [
+                "A",
+                "B"
+              ],
+              [
+                "B",
+                "C"
+              ],
+              [
+                "C",
+                "O"
+              ],
+              [
+                "A",
+                "B2"
+              ],
+              [
+                "B2",
+                "C2"
+              ],
+              [
+                "C2",
+                "O"
+              ]
+            ]
+          }
+        },
+        {
+          "type": "theorem",
+          "title": "Multiplication is composition",
+          "text": "If $A$ and $B$ are matrices of compatible sizes, then the product $AB$ is the matrix of the transformation that applies $B$ first and then $A$: $(AB)v=A(Bv)$ for every vector $v$. The product is computed entry by entry by the multiplication rule $(AB)_{ij}=\\sum_k A_{ik}B_{kj}$: row $i$ of $A$ dotted with column $j$ of $B$. In particular the columns of $AB$ are $A$ applied to the columns of $B$.",
+          "proof": "Both sides are linear in $v$, so it suffices to check basis vectors. The $j$-th column of $AB$ is, by the multiplication rule stated above, the combination of columns of $A$ with coefficients from the $j$-th column of $B$, which is exactly $A$ applied to that column, that is $A(Be_j)=(AB)e_j$. Since the two transformations agree on a basis and both are linear, they agree everywhere.",
+          "sourceRefs": [
+            {
+              "source": "openstax-precalculus",
+              "locator": "ch. 9, §9.5"
+            },
+            {
+              "synthesis": "Composition interpretation with proof sketch, preview synthesis."
+            }
+          ]
+        },
+        {
+          "type": "counterexample",
+          "title": "Order matters, and translations are excluded",
+          "text": "Let $R=\\begin{pmatrix}0&-1\\\\1&0\\end{pmatrix}$ (rotate $90^\\circ$) and $D=\\begin{pmatrix}2&0\\\\0&1\\end{pmatrix}$ (stretch horizontally). Then $RD=\\begin{pmatrix}0&-1\\\\2&0\\end{pmatrix}$ but $DR=\\begin{pmatrix}0&-2\\\\1&0\\end{pmatrix}$: stretching then rotating differs from rotating then stretching, so matrix multiplication does not commute. Also, no matrix gives the translation $(x,y)\\mapsto(x+1,y)$, because every matrix sends $(0,0)$ to $(0,0)$ while the translation sends it to $(1,0)$.",
+          "sourceRefs": [
+            {
+              "synthesis": "Original counterexamples computed directly."
+            }
+          ]
+        },
+        {
+          "type": "warning",
+          "title": "Common error",
+          "text": "Reading $AB$ as apply $A$ first: in $(AB)v$ the matrix nearest the vector, $B$, acts first, exactly as in function composition $f(g(x))$. A second error is expecting $AB=BA$ from experience with numbers; check order before rearranging any matrix product."
+        },
+        {
+          "type": "list",
+          "items": [
+            "Scaling: $\\begin{pmatrix}a&0\\\\0&d\\end{pmatrix}$ stretches the axes by $a$ and $d$.",
+            "Shear: $\\begin{pmatrix}1&k\\\\0&1\\end{pmatrix}$ slides horizontal layers.",
+            "Rotation: columns are perpendicular unit vectors, second one $90^\\circ$ ahead of the first.",
+            "Projection onto the $x$-axis: $\\begin{pmatrix}1&0\\\\0&0\\end{pmatrix}$, which flattens the plane and cannot be undone."
+          ]
+        },
+        {
+          "type": "code",
+          "language": "python",
+          "code": "def apply(A, v):\n    return [A[0][0]*v[0] + A[0][1]*v[1],\n            A[1][0]*v[0] + A[1][1]*v[1]]\n\nS = [[1, 2], [0, 1]]          # shear\nR = [[0, -1], [1, 0]]         # rotate 90 degrees\nv = [3, 1]\nprint(apply(S, v))            # [5, 1]\nprint(apply(R, apply(S, v)))  # [-1, 5]: shear first, then rotate",
+          "caption": "Applies the shear then the rotation to (3,1), printing [5, 1] then [-1, 5], matching hand computation."
+        }
+      ],
+      "cards": [
+        {
+          "front": "What do the columns of a matrix $A$ represent?",
+          "back": "The images of the basis vectors: column one is $Ae_1$, column two is $Ae_2$.",
+          "sourceRefs": [
+            {
+              "synthesis": "Column interpretation from this unit."
+            }
+          ]
+        },
+        {
+          "front": "Compute $\\begin{pmatrix}1&2\\\\0&1\\end{pmatrix}\\begin{pmatrix}3\\\\1\\end{pmatrix}$.",
+          "back": "$(5,1)$, since $x+2y=3+2=5$ and $y=1$.",
+          "sourceRefs": [
+            {
+              "synthesis": "Original computation from the shear example."
+            }
+          ]
+        },
+        {
+          "front": "What does the product $AB$ mean as a transformation?",
+          "back": "Apply $B$ first, then $A$: $(AB)v=A(Bv)$.",
+          "sourceRefs": [
+            {
+              "source": "openstax-precalculus",
+              "locator": "ch. 9, §9.5"
+            },
+            {
+              "synthesis": "Composition interpretation with proof sketch, preview synthesis."
+            }
+          ]
+        },
+        {
+          "front": "Why can no matrix represent a nonzero translation?",
+          "back": "Every matrix sends the origin to itself; a translation moves the origin.",
+          "sourceRefs": [
+            {
+              "synthesis": "Linearity observation from this unit."
+            }
+          ]
+        },
+        {
+          "front": "Write the matrix rotating the plane by $90^\\circ$ counterclockwise.",
+          "back": "$\\begin{pmatrix}0&-1\\\\1&0\\end{pmatrix}$, sending $e_1$ to $(0,1)$ and $e_2$ to $(-1,0)$.",
+          "sourceRefs": [
+            {
+              "synthesis": "Derived from basis images in this unit."
+            }
+          ]
+        },
+        {
+          "front": "Does $AB=BA$ hold for matrices in general?",
+          "back": "No. Rotation and horizontal stretch give different results in the two orders.",
+          "sourceRefs": [
+            {
+              "synthesis": "Counterexample computed in this unit."
+            }
+          ]
+        },
+        {
+          "front": "Which two properties make a transformation linear?",
+          "back": "Preserving addition, $A(u+v)=Au+Av$, and scaling, $A(tu)=tAu$.",
+          "sourceRefs": [
+            {
+              "synthesis": "Definition used throughout this unit."
+            }
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "q": "The first column of a matrix $A$ is which vector?",
+          "options": [
+            "The image of $(1,1)$",
+            "$Ae_2$, image of $(0,1)$",
+            "The first row of $A$",
+            "$Ae_1$, image of $(1,0)$"
+          ],
+          "answer": 3,
+          "explanation": "Columns are images of basis vectors, first column for $e_1$.",
+          "sourceRefs": [
+            {
+              "synthesis": "Column interpretation from this unit."
+            }
+          ]
+        },
+        {
+          "q": "$\\begin{pmatrix}2&0\\\\0&3\\end{pmatrix}\\begin{pmatrix}4\\\\-1\\end{pmatrix}$ equals what?",
+          "options": [
+            "$(6,2)$",
+            "$(8,3)$",
+            "$(8,-3)$",
+            "$(-4,12)$"
+          ],
+          "answer": 2,
+          "explanation": "Scale each coordinate: $2\\cdot4=8$ and $3\\cdot(-1)=-3$.",
+          "sourceRefs": [
+            {
+              "source": "openstax-precalculus",
+              "locator": "ch. 9, §9.5"
+            }
+          ]
+        },
+        {
+          "q": "In $(AB)v$, which matrix acts on $v$ first?",
+          "options": [
+            "Both at once",
+            "$B$ acts first",
+            "Neither acts",
+            "$A$ acts first"
+          ],
+          "answer": 1,
+          "explanation": "The matrix nearest the vector acts first, as in function composition.",
+          "sourceRefs": [
+            {
+              "synthesis": "Composition theorem from this unit."
+            }
+          ]
+        },
+        {
+          "q": "Which transformation can no $2\\times2$ matrix represent?",
+          "options": [
+            "Shifting right by $1$",
+            "Shearing horizontally",
+            "Rotating by $30^\\circ$",
+            "Reflecting in $y=x$"
+          ],
+          "answer": 0,
+          "explanation": "A shift moves the origin, but every matrix fixes the origin.",
+          "sourceRefs": [
+            {
+              "synthesis": "Counterexample from this unit."
+            }
+          ]
+        },
+        {
+          "q": "The matrix $\\begin{pmatrix}0&1\\\\1&0\\end{pmatrix}$ does what geometrically?",
+          "options": [
+            "Rotates by $90^\\circ$",
+            "Reflects across $y=x$",
+            "Projects onto $y=x$",
+            "Scales both axes"
+          ],
+          "answer": 1,
+          "explanation": "It swaps coordinates, sending $(x,y)$ to $(y,x)$, the reflection across the diagonal.",
+          "sourceRefs": [
+            {
+              "synthesis": "Basis-image reading from this unit."
+            }
+          ]
+        },
+        {
+          "q": "If $A$ flattens the plane onto a line, what follows?",
+          "options": [
+            "$A$ is a rotation",
+            "$A$ fixes all points",
+            "$A$ must be zero",
+            "$A$ cannot be undone"
+          ],
+          "answer": 3,
+          "explanation": "Distinct points share an image, so no inverse transformation can separate them again.",
+          "sourceRefs": [
+            {
+              "synthesis": "Projection discussion from this unit."
+            }
+          ]
+        },
+        {
+          "q": "Applying $\\begin{pmatrix}1&0\\\\3&1\\end{pmatrix}$ to $(2,5)$ gives what?",
+          "options": [
+            "$(6,5)$",
+            "$(17,5)$",
+            "$(2,11)$",
+            "$(2,8)$"
+          ],
+          "answer": 2,
+          "explanation": "First coordinate stays $2$; second becomes $3\\cdot2+5=11$.",
+          "sourceRefs": [
+            {
+              "source": "openstax-precalculus",
+              "locator": "ch. 9, §9.5"
+            }
+          ]
+        }
+      ],
+      "practice": [
+        {
+          "kind": "computation",
+          "prompt": "Find the matrix that reflects the plane across the line $y=-x$, by computing where $e_1$ and $e_2$ go, and apply it to $(3,-2)$.",
+          "rubric": [
+            "Computes images of both basis vectors",
+            "Assembles them as columns in the right order",
+            "Applies the matrix correctly to get $(2,-3)$"
+          ],
+          "solution": "Reflection across $y=-x$ sends $(x,y)$ to $(-y,-x)$. So $e_1=(1,0)$ goes to $(0,-1)$ and $e_2=(0,1)$ goes to $(-1,0)$, giving the matrix $\\begin{pmatrix}0&-1\\\\-1&0\\end{pmatrix}$. Applied to $(3,-2)$ it gives $(2,-3)$, matching $(-y,-x)=(2,-3)$.",
+          "sourceRefs": [
+            {
+              "synthesis": "Original exercise using the column interpretation."
+            }
+          ]
+        },
+        {
+          "kind": "computation",
+          "prompt": "Let $S=\\begin{pmatrix}1&2\\\\0&1\\end{pmatrix}$ and $R=\\begin{pmatrix}0&-1\\\\1&0\\end{pmatrix}$. Compute $RS$ and $SR$, and describe each composite motion in words.",
+          "rubric": [
+            "Multiplies in the correct order for both products",
+            "States which motion happens first in each",
+            "Notes the two products differ"
+          ],
+          "solution": "$RS=\\begin{pmatrix}0&-1\\\\1&2\\end{pmatrix}$: shear first, then rotate $90^\\circ$. $SR=\\begin{pmatrix}2&-1\\\\1&0\\end{pmatrix}$: rotate first, then shear. The products differ, confirming order matters. Check on $e_2$: $RS$ sends it to $(-1,2)$, since $S e_2=(2,1)$ and rotating gives $(-1,2)$; $SR$ sends it to $(-1,0)$, since $R e_2=(-1,0)$ and the shear fixes points with $y=0$.",
+          "sourceRefs": [
+            {
+              "synthesis": "Original computation verifying the composition theorem."
+            }
+          ]
+        },
+        {
+          "kind": "proof",
+          "prompt": "Prove that a matrix transformation $A$ satisfies $A(u+v)=Au+Av$ and $A(tu)=tAu$, using the column description.",
+          "rubric": [
+            "Writes $u$ and $v$ as combinations of basis vectors",
+            "Uses distributivity of scalar multiplication over vector addition",
+            "Concludes both linearity identities"
+          ],
+          "solution": "Write $u=x_1e_1+y_1e_2$ and $v=x_2e_1+y_2e_2$. By the column description $Au=x_1Ae_1+y_1Ae_2$ and $Av=x_2Ae_1+y_2Ae_2$. Adding gives $(x_1+x_2)Ae_1+(y_1+y_2)Ae_2$, which is $A(u+v)$ since $u+v=(x_1+x_2)e_1+(y_1+y_2)e_2$. Similarly $A(tu)=tx_1Ae_1+ty_1Ae_2=tAu$. So matrix transformations are linear.",
+          "sourceRefs": [
+            {
+              "synthesis": "Proof of linearity from the column definition."
+            }
+          ]
+        }
+      ],
+      "codeNote": "Python exercise support included: applying matrices and composing motions numerically.",
+      "lecture": {
+        "shortOutline": [
+          "Matrices as motions, not grids",
+          "Columns are images of basis vectors",
+          "Shears, rotations, reflections",
+          "Linearity: lines map to lines, or collapse",
+          "Multiplication means composition",
+          "Why order matters",
+          "What matrices cannot do"
+        ],
+        "deepOutline": [
+          "From systems to transformations",
+          "The column picture",
+          "Shear of the unit square",
+          "Rotation matrices from basis images",
+          "Reflections and projections",
+          "Linearity proved from columns",
+          "Composition and the product rule",
+          "Noncommutativity by example",
+          "Translations need more than a matrix",
+          "Flattening and irreversibility",
+          "Composing motions in Python",
+          "Preview of linear algebra"
+        ]
+      }
+    },
+    {
+      "id": "conic-sections-and-parametric-curves",
+      "title": "Conic sections & parametric curves",
+      "minutes": 150,
+      "accelerated": false,
+      "prereqs": [
+        "polynomials-and-rational-functions",
+        "trigonometric-functions"
+      ],
+      "entry": "Slice a cone with a plane and, depending on the angle of the cut, you get an ellipse, a parabola, or a hyperbola. These conic sections describe planetary orbits, satellite dishes, and the paths of thrown objects, and each has a clean standard equation that reveals its centre, axes, and foci. Parametric curves take a different view: instead of one equation linking $x$ and $y$, a moving point is tracked by giving both coordinates as functions of a parameter, usually time. This unit connects the two views, so you can read a conic from its equation and also describe motion along it, including direction and speed.",
+      "objectives": [
+        "Identify a conic from its standard equation and read off centre, vertices, and foci",
+        "Convert a quadratic equation with no $xy$ term to standard form by completing the square",
+        "Eliminate the parameter from parametric equations and state any restrictions",
+        "Compute the slope $dy/dx$ of a parametric curve at a given parameter value, using the rate formulas stated in this unit"
+      ],
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "Curves from slicing a cone, and curves from motion"
+        },
+        {
+          "type": "definition",
+          "title": "Standard forms of conics",
+          "text": "An ellipse centred at $(h,k)$ with semi-axes $a,b$ has equation $\\frac{(x-h)^2}{a^2}+\\frac{(y-k)^2}{b^2}=1$. A hyperbola has $\\frac{(x-h)^2}{a^2}-\\frac{(y-k)^2}{b^2}=1$ (opening left-right) or the same with roles swapped. A parabola with vertex $(h,k)$ has $(x-h)^2=4p(y-k)$ or $(y-k)^2=4p(x-h)$ with $p\\ne 0$, where $|p|$ is the distance from vertex to focus: in the first form the focus is $(h,k+p)$ and the directrix is the line $y=k-p$, and in the second the focus is $(h+p,k)$ and the directrix is the line $x=h-p$. For ellipse and hyperbola the foci lie on the major or transverse axis at distance $c$ from the centre, with $c^2=|a^2-b^2|$ for an ellipse and $c^2=a^2+b^2$ for a hyperbola.",
+          "sourceRefs": [
+            {
+              "source": "openstax-precalculus",
+              "locator": "ch. 10, §10.1"
+            },
+            {
+              "source": "openstax-precalculus",
+              "locator": "ch. 10, §10.2"
+            },
+            {
+              "source": "openstax-precalculus",
+              "locator": "ch. 10, §10.3"
+            }
+          ]
+        },
+        {
+          "type": "para",
+          "text": "The sign pattern is the fastest identifier, for an equation with no $xy$ term (an $xy$ term means the conic is rotated, which needs a rotation of axes and is excluded here): both squared terms with the same sign give an ellipse (a circle when the coefficients are equal); opposite signs give a hyperbola; exactly one squared term, together with a nonzero linear term in the other variable, gives a parabola. The linear term matters: $x^2-4=0$ has only one squared term but no $y$ term at all, and it is the pair of parallel lines $x=\\pm2$, not a parabola. Completing the square in each variable converts a shifted conic into standard form and exposes its centre. The sign pattern alone does not settle degenerate cases: $x^2+y^2=-1$ is empty, $x^2+y^2=0$ is a single point, and $x^2-y^2=0$ is the pair of lines $y=\\pm x$, so the constant left after completing the square must also be checked.",
+          "sourceRefs": [
+            {
+              "source": "openstax-algebra-trigonometry",
+              "locator": "ch. 12, §12.1"
+            },
+            {
+              "source": "openstax-algebra-trigonometry",
+              "locator": "ch. 12, §12.2"
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "title": "Completing the square",
+          "text": "Identify $x^2+4y^2-6x+8y-3=0$. Group and complete squares: $(x^2-6x+9)+4(y^2+2y+1)=3+9+4=16$, so $(x-3)^2+4(y+1)^2=16$, and dividing by $16$ gives $\\frac{(x-3)^2}{16}+\\frac{(y+1)^2}{4}=1$. This is an ellipse centred at $(3,-1)$ with semi-major axis $a=4$ horizontally and semi-minor axis $b=2$. Then $c=\\sqrt{16-4}=2\\sqrt{3}$, so the foci are $(3\\pm2\\sqrt{3},-1)$ and the vertices are $(7,-1)$ and $(-1,-1)$.",
+          "sourceRefs": [
+            {
+              "source": "openstax-precalculus",
+              "locator": "ch. 10, §10.1"
+            }
+          ]
+        },
+        {
+          "type": "definition",
+          "title": "Parametric curve",
+          "text": "A parametric curve is given by functions $x=x(t)$, $y=y(t)$ for $t$ in an interval; as $t$ increases the point $(x(t),y(t))$ traces the curve with a definite direction and speed. Eliminating $t$ yields an ordinary equation relating $x$ and $y$, but may lose information about which part is traced, in which direction, and how fast.",
+          "sourceRefs": [
+            {
+              "source": "openstax-precalculus",
+              "locator": "ch. 8, §8.6"
+            },
+            {
+              "source": "openstax-precalculus",
+              "locator": "ch. 8, §8.7"
+            },
+            {
+              "synthesis": "Parametric description synthesised with conic material."
+            }
+          ]
+        },
+        {
+          "type": "para",
+          "text": "Slope along a parametric curve needs one idea from calculus, stated here as a working rule and proved in the calculus section: $dx/dt$ and $dy/dt$ are the instantaneous rates at which the coordinates change with $t$. For the functions used in this unit the rate formulas are $\\frac{d}{dt}t^n=nt^{n-1}$ for a positive integer $n$, $\\frac{d}{dt}\\sin t=\\cos t$, and $\\frac{d}{dt}\\cos t=-\\sin t$, together with the constant-multiple rule $\\frac{d}{dt}(c\\,f)=c\\,\\frac{df}{dt}$ for a constant $c$. Since a small change satisfies $\\Delta y/\\Delta x=(\\Delta y/\\Delta t)/(\\Delta x/\\Delta t)$, the slope of the traced curve is $dy/dx=(dy/dt)/(dx/dt)$ whenever $dx/dt\\ne 0$.",
+          "sourceRefs": [
+            {
+              "synthesis": "Rate formulas stated as a primer for this unit; proved in the calculus section."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "title": "Parametrising an ellipse",
+          "text": "The equations $x=3\\cos t$, $y=2\\sin t$ for $t\\in[0,2\\pi)$ trace the ellipse $\\frac{x^2}{9}+\\frac{y^2}{4}=1$ once counterclockwise, since $\\frac{x^2}{9}+\\frac{y^2}{4}=\\cos^2t+\\sin^2t=1$. At $t=\\pi/4$ the point is $(3/\\sqrt{2},\\,2/\\sqrt{2})=(3\\sqrt{2}/2,\\sqrt{2})$. By the constant-multiple rule, $dx/dt=-3\\sin t$ and $dy/dt=2\\cos t$, so the slope there is $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}=\\frac{2\\cos t}{-3\\sin t}$, which at $t=\\pi/4$ equals $-2/3$.",
+          "sourceRefs": [
+            {
+              "synthesis": "Original worked example using the Pythagorean identity."
+            }
+          ]
+        },
+        {
+          "type": "diagram",
+          "kind": "plot",
+          "caption": "Points on the ellipse x^2/9 + y^2/4 = 1, traced by (3 cos t, 2 sin t) as t runs from 0 to 2 pi.",
+          "data": {
+            "points": [
+              [
+                3,
+                0
+              ],
+              [
+                2.12,
+                1.41
+              ],
+              [
+                0,
+                2
+              ],
+              [
+                -2.12,
+                1.41
+              ],
+              [
+                -3,
+                0
+              ],
+              [
+                -2.12,
+                -1.41
+              ],
+              [
+                0,
+                -2
+              ],
+              [
+                2.12,
+                -1.41
+              ],
+              [
+                3,
+                0
+              ]
+            ]
+          }
+        },
+        {
+          "type": "counterexample",
+          "title": "Same equation, different motion; asymptotes are not part of the curve",
+          "text": "The parametrisations $(3\\cos t,2\\sin t)$ and $(3\\cos 2t,-2\\sin 2t)$ satisfy the same ellipse equation, but the second runs clockwise and twice as fast: the equation alone does not determine the motion. Separately, the hyperbola $\\frac{x^2}{9}-\\frac{y^2}{4}=1$ approaches its asymptotes $y=\\pm\\frac{2}{3}x$ ever more closely but never touches them, since substituting $y=\\frac{2}{3}x$ gives $0=1$.",
+          "sourceRefs": [
+            {
+              "synthesis": "Original counterexamples distinguishing equation from parametrisation."
+            }
+          ]
+        },
+        {
+          "type": "warning",
+          "title": "Common error",
+          "text": "For a hyperbola, $c^2=a^2+b^2$, not $|a^2-b^2|$ as for an ellipse; mixing these up misplaces the foci. In parametric problems, $dy/dx$ is $(dy/dt)/(dx/dt)$, not the rate of $y$ with respect to $t$ alone. Where $dx/dt=0$ that quotient formula cannot be applied, but the slope itself may still exist: for $x=y=t^3$ both rates vanish at $t=0$, yet the traced line $y=x$ has slope $1$ there. A vertical tangent is the other common possibility, so the point must be examined directly."
+        },
+        {
+          "type": "list",
+          "items": [
+            "Ellipse: sum of distances to the two foci is constant, equal to twice the semi-major axis.",
+            "Hyperbola: absolute difference of distances to the foci is constant, equal to twice the semi-transverse axis.",
+            "Parabola: points equidistant from the focus and the directrix (for $(x-h)^2=4p(y-k)$, the focus $(h,k+p)$ and the directrix line $y=k-p$).",
+            "Circle $x=r\\cos t$, $y=r\\sin t$ is the simplest parametric curve."
+          ]
+        },
+        {
+          "type": "code",
+          "language": "python",
+          "code": "import math\n\nfor k in range(5):\n    t = k * math.pi / 4\n    x, y = 3*math.cos(t), 2*math.sin(t)\n    print(round(x, 3), round(y, 3), round(x*x/9 + y*y/4, 10))",
+          "caption": "Samples the parametric ellipse at five parameter values; the third column confirms x^2/9 + y^2/4 = 1 at every sample."
+        }
+      ],
+      "cards": [
+        {
+          "front": "Identify the conic $\\frac{x^2}{25}+\\frac{y^2}{9}=1$ and its semi-axes.",
+          "back": "An ellipse centred at the origin with semi-major axis $5$ and semi-minor axis $3$.",
+          "sourceRefs": [
+            {
+              "source": "openstax-precalculus",
+              "locator": "ch. 10, §10.1"
+            }
+          ]
+        },
+        {
+          "front": "For an ellipse, how is the focal distance $c$ related to $a$ and $b$?",
+          "back": "$c^2=a^2-b^2$ where $a$ is the semi-major axis.",
+          "sourceRefs": [
+            {
+              "source": "openstax-precalculus",
+              "locator": "ch. 10, §10.1"
+            }
+          ]
+        },
+        {
+          "front": "For a hyperbola $\\frac{x^2}{a^2}-\\frac{y^2}{b^2}=1$, what are the asymptotes?",
+          "back": "The lines $y=\\pm\\frac{b}{a}x$, approached but never touched.",
+          "sourceRefs": [
+            {
+              "source": "openstax-precalculus",
+              "locator": "ch. 10, §10.2"
+            }
+          ]
+        },
+        {
+          "front": "What does completing the square reveal about a shifted conic?",
+          "back": "Its centre (or vertex) and the standard form from which axes and foci are read.",
+          "sourceRefs": [
+            {
+              "source": "openstax-algebra-trigonometry",
+              "locator": "ch. 12, §12.1"
+            }
+          ]
+        },
+        {
+          "front": "Eliminate the parameter from $x=t^2$, $y=2t$.",
+          "back": "$y^2=4x$, a parabola; note $x\\ge0$ automatically.",
+          "sourceRefs": [
+            {
+              "synthesis": "Original elimination exercise."
+            }
+          ]
+        },
+        {
+          "front": "How is $dy/dx$ computed for a parametric curve?",
+          "back": "$dy/dx=(dy/dt)/(dx/dt)$, provided $dx/dt\\ne0$.",
+          "sourceRefs": [
+            {
+              "synthesis": "Parametric slope rule derived in this unit's rate primer."
+            }
+          ]
+        },
+        {
+          "front": "What information does a parametrisation carry that the equation does not?",
+          "back": "Direction of travel, speed, and which portion of the curve is traced.",
+          "sourceRefs": [
+            {
+              "synthesis": "Counterexample discussion in this unit."
+            }
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "q": "The equation $\\frac{(x-1)^2}{9}-\\frac{(y+2)^2}{4}=1$ describes which conic?",
+          "options": [
+            "An ellipse",
+            "A hyperbola",
+            "A parabola",
+            "A circle"
+          ],
+          "answer": 1,
+          "explanation": "Opposite signs on the squared terms give a hyperbola, centred at $(1,-2)$.",
+          "sourceRefs": [
+            {
+              "source": "openstax-precalculus",
+              "locator": "ch. 10, §10.2"
+            }
+          ]
+        },
+        {
+          "q": "For the ellipse $\\frac{x^2}{25}+\\frac{y^2}{16}=1$, the foci are at which points?",
+          "options": [
+            "$(\\pm3,0)$",
+            "$(\\pm5,0)$",
+            "$(\\pm\\sqrt{41},0)$",
+            "$(0,\\pm3)$"
+          ],
+          "answer": 0,
+          "explanation": "$c=\\sqrt{25-16}=3$, and the major axis is horizontal, so foci are $(\\pm3,0)$.",
+          "sourceRefs": [
+            {
+              "source": "openstax-precalculus",
+              "locator": "ch. 10, §10.1"
+            }
+          ]
+        },
+        {
+          "q": "Eliminating $t$ from $x=2\\cos t$, $y=2\\sin t$ gives which equation?",
+          "options": [
+            "$x^2-y^2=4$",
+            "$x^2+y^2=2$",
+            "$x^2+y^2=4$",
+            "$y=x^2/4$"
+          ],
+          "answer": 2,
+          "explanation": "$x^2+y^2=4(\\cos^2t+\\sin^2t)=4$: a circle of radius $2$.",
+          "sourceRefs": [
+            {
+              "synthesis": "Original elimination item."
+            }
+          ]
+        },
+        {
+          "q": "The parabola $y^2=8x$ has its focus at which point?",
+          "options": [
+            "$(8,0)$",
+            "$(0,2)$",
+            "$(4,0)$",
+            "$(2,0)$"
+          ],
+          "answer": 3,
+          "explanation": "Comparing with $y^2=4px$ gives $p=2$, so the focus is $(2,0)$.",
+          "sourceRefs": [
+            {
+              "source": "openstax-precalculus",
+              "locator": "ch. 10, §10.3"
+            }
+          ]
+        },
+        {
+          "q": "For $x=t^2$, $y=t^3$, the slope $dy/dx$ at $t=2$ is what?",
+          "options": [
+            "$6$",
+            "$3/2$",
+            "$3$",
+            "$2$"
+          ],
+          "answer": 2,
+          "explanation": "$dy/dx=(3t^2)/(2t)=3t/2$, which at $t=2$ is $3$.",
+          "sourceRefs": [
+            {
+              "synthesis": "Parametric slope computation using this unit's rate primer."
+            }
+          ]
+        },
+        {
+          "q": "The centre of $(x+3)^2+(y-5)^2=16$ is which point?",
+          "options": [
+            "$(-3,-5)$",
+            "$(-3,5)$",
+            "$(3,-5)$",
+            "$(3,5)$"
+          ],
+          "answer": 1,
+          "explanation": "Standard form $(x-h)^2+(y-k)^2=r^2$ has centre $(h,k)=(-3,5)$ and radius $4$.",
+          "sourceRefs": [
+            {
+              "source": "openstax-algebra-trigonometry",
+              "locator": "ch. 12, §12.1"
+            }
+          ]
+        },
+        {
+          "q": "A hyperbola's asymptotes are best described how?",
+          "options": [
+            "Lines through its foci and vertices",
+            "Lines tangent to it at its vertices",
+            "Lines joining the ends of its axes",
+            "Lines it approaches, never meets"
+          ],
+          "answer": 3,
+          "explanation": "The curve gets arbitrarily close to its asymptotes without ever touching them.",
+          "sourceRefs": [
+            {
+              "source": "openstax-precalculus",
+              "locator": "ch. 10, §10.2"
+            }
+          ]
+        }
+      ],
+      "practice": [
+        {
+          "kind": "computation",
+          "prompt": "Identify the conic $9x^2-4y^2-36x-8y-4=0$, giving centre, vertices, foci, and asymptotes.",
+          "rubric": [
+            "Completes both squares correctly",
+            "Reads off $a$, $b$, and $c$ with $c^2=a^2+b^2$",
+            "States vertices, foci, and asymptote equations"
+          ],
+          "solution": "Grouping: $9(x^2-4x+4)-4(y^2+2y+1)=4+36-4=36$, so $9(x-2)^2-4(y+1)^2=36$ and $\\frac{(x-2)^2}{4}-\\frac{(y+1)^2}{9}=1$. This is a hyperbola centred at $(2,-1)$ with $a=2$, $b=3$, opening left-right. Vertices: $(0,-1)$ and $(4,-1)$. $c=\\sqrt{4+9}=\\sqrt{13}$, so foci are $(2\\pm\\sqrt{13},-1)$. Asymptotes: $y+1=\\pm\\frac{3}{2}(x-2)$.",
+          "sourceRefs": [
+            {
+              "source": "openstax-precalculus",
+              "locator": "ch. 10, §10.2"
+            }
+          ]
+        },
+        {
+          "kind": "computation",
+          "prompt": "A projectile follows $x=20t$, $y=30t-5t^2$ (metres, seconds). Eliminate $t$, find the maximum height and where it lands.",
+          "rubric": [
+            "Solves for $t$ in terms of $x$ and substitutes",
+            "Finds the vertex of the resulting parabola",
+            "Finds the positive root for landing"
+          ],
+          "solution": "From $x=20t$, $t=x/20$, so $y=30(x/20)-5(x/20)^2=1.5x-x^2/80$, a downward parabola. Its vertex is at $x=1.5\\cdot80/2=60$, where $y=90-45=45$ metres maximum height. Landing when $y=0$: $x(1.5-x/80)=0$ gives $x=120$ metres (besides launch at $x=0$).",
+          "sourceRefs": [
+            {
+              "synthesis": "Original projectile exercise."
+            }
+          ]
+        },
+        {
+          "kind": "proof",
+          "prompt": "Prove that every point $(a\\cos t,\\,b\\sin t)$ lies on the ellipse $\\frac{x^2}{a^2}+\\frac{y^2}{b^2}=1$, and that every point of the ellipse arises this way for some $t$.",
+          "rubric": [
+            "Substitutes and uses $\\cos^2t+\\sin^2t=1$",
+            "For the converse, either notes that $(x/a,y/b)$ lies on the unit circle, so some $t$ has $\\cos t=x/a$ and $\\sin t=y/b$, or sets $\\cos t=x/a$ and chooses the sign of $\\sin t$ to match $y/b$",
+            "Handles the range of $t$ explicitly"
+          ],
+          "solution": "Substituting gives $\\frac{a^2\\cos^2t}{a^2}+\\frac{b^2\\sin^2t}{b^2}=\\cos^2t+\\sin^2t=1$, so the parametric point lies on the ellipse. Conversely, if $(x,y)$ is on the ellipse then $(x/a)^2+(y/b)^2=1$, so $(x/a,y/b)$ is a point on the unit circle; hence some angle $t\\in[0,2\\pi)$ has $\\cos t=x/a$ and $\\sin t=y/b$, and then $(a\\cos t,b\\sin t)=(x,y)$. So the parametrisation covers the whole ellipse.",
+          "sourceRefs": [
+            {
+              "synthesis": "Proof connecting parametric and standard forms."
+            }
+          ]
+        }
+      ],
+      "codeNote": "Python exercise support included: sampling parametric points and verifying the conic equation.",
+      "lecture": {
+        "shortOutline": [
+          "Slicing a cone: three curve families",
+          "Standard forms and sign patterns",
+          "Completing the square",
+          "Foci, vertices, asymptotes",
+          "Parametric curves as motion",
+          "Eliminating the parameter",
+          "Slope along a parametric curve"
+        ],
+        "deepOutline": [
+          "Conics in nature and engineering",
+          "Ellipse standard form and foci",
+          "Hyperbola and its asymptotes",
+          "Parabola, focus, and directrix",
+          "Reading a conic from its equation",
+          "Completing the square in two variables",
+          "From equations to motion: parameters",
+          "Parametrising circles and ellipses",
+          "Same curve, different motion",
+          "Eliminating the parameter carefully",
+          "Parametric slope dy/dx",
+          "Sampling curves in Python"
+        ]
+      }
+    },
+    {
+      "id": "polar-and-spherical-coordinates",
+      "title": "Polar & spherical coordinates",
+      "minutes": 150,
+      "accelerated": false,
+      "prereqs": [
+        "trigonometric-functions",
+        "vectors-and-geometry-in-r-n"
+      ],
+      "entry": "Rectangular coordinates describe a point by how far right and how far up it is, which suits grids but fights against circles and rotation. Polar coordinates instead give a distance from the origin and an angle, so a circle becomes the simple statement that the distance is constant, and a spiral becomes a steadily growing distance. Spherical coordinates extend the idea to space with a distance and two angles, the natural language for points on a globe, radiation from a source, or directions in the sky. This unit defines both systems carefully, including their ambiguities, and practises converting between descriptions without losing track of which angle is which.",
+      "objectives": [
+        "Convert points between rectangular and polar coordinates, handling angle ambiguity",
+        "Sketch and interpret simple polar equations such as circles, lines, and spirals",
+        "Convert between rectangular and spherical coordinates under a stated convention",
+        "Explain where polar and spherical coordinates fail to be unique"
+      ],
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "Distance and angle instead of right and up"
+        },
+        {
+          "type": "definition",
+          "title": "Polar coordinates",
+          "text": "Polar coordinates $(r,\\theta)$ describe a point in the plane by its signed distance $r$ from the origin and the angle $\\theta$ from the positive $x$-axis. Conversion to rectangular coordinates is $x=r\\cos\\theta$, $y=r\\sin\\theta$. Negative $r$ means the point lies in the direction opposite to the angle $\\theta$. Every point has infinitely many polar names: $(r,\\theta)$, $(r,\\theta+2\\pi k)$, and $(-r,\\theta+\\pi)$ all coincide. The origin is the extreme case: $(0,\\theta)$ names it for every value of $\\theta$, since $0\\cos\\theta=0\\sin\\theta=0$.",
+          "sourceRefs": [
+            {
+              "source": "openstax-precalculus",
+              "locator": "ch. 8, §8.3"
+            },
+            {
+              "source": "openstax-algebra-trigonometry",
+              "locator": "ch. 10, §10.3"
+            },
+            {
+              "source": "axler-precalculus",
+              "locator": "ch. 7, §7.1"
+            }
+          ]
+        },
+        {
+          "type": "para",
+          "text": "Going the other way, $r=\\sqrt{x^2+y^2}$ (taking $r\\ge0$) and $\\theta$ is an angle with $\\cos\\theta=x/r$, $\\sin\\theta=y/r$; using $\\arctan(y/x)$ alone is unsafe because it cannot distinguish opposite quadrants and fails when $x=0$. Always check the quadrant of $(x,y)$ when choosing $\\theta$.",
+          "sourceRefs": [
+            {
+              "source": "openstax-precalculus",
+              "locator": "ch. 8, §8.3"
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "title": "Converting both ways",
+          "text": "The polar point $(4,2\\pi/3)$ has rectangular coordinates $x=4\\cos(2\\pi/3)=4(-1/2)=-2$ and $y=4\\sin(2\\pi/3)=4(\\sqrt{3}/2)=2\\sqrt{3}$, so $(-2,2\\sqrt{3})$. Conversely the rectangular point $(-1,-1)$ has $r=\\sqrt{2}$ and lies in the third quadrant at angle $5\\pi/4$ (equivalently $-3\\pi/4$), so polar names include $(\\sqrt{2},5\\pi/4)$ and $(-\\sqrt{2},\\pi/4)$.",
+          "sourceRefs": [
+            {
+              "source": "openstax-precalculus",
+              "locator": "ch. 8, §8.3"
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "title": "Polar equations",
+          "text": "The equation $r=3$ is the circle of radius $3$ about the origin. The equation $\\theta=\\pi/4$ is the line $y=x$ (the whole line, since negative $r$ reaches the opposite ray). The equation $r=2\\cos\\theta$ becomes $r^2=2r\\cos\\theta$, that is $x^2+y^2=2x$, or $(x-1)^2+y^2=1$: a circle of radius $1$ centred at $(1,0)$, traced as $\\theta$ runs over an interval of length $\\pi$. The spiral $r=\\theta$ for $\\theta\\ge0$ starts at the origin when $\\theta=0$ and then winds outward, crossing the positive $x$-axis again at $r=2\\pi,4\\pi,\\dots$",
+          "sourceRefs": [
+            {
+              "source": "openstax-precalculus",
+              "locator": "ch. 8, §8.4"
+            },
+            {
+              "source": "openstax-algebra-trigonometry",
+              "locator": "ch. 10, §10.4"
+            }
+          ]
+        },
+        {
+          "type": "diagram",
+          "kind": "plot",
+          "caption": "The polar graph r = 2 cos(theta): the circle (x-1)^2 + y^2 = 1 of radius 1 centred at (1, 0), traced once as theta runs from 0 to pi, passing through (2, 0), (1, 1), the origin, and (1, -1).",
+          "data": {
+            "points": [
+              [
+                2,
+                0
+              ],
+              [
+                1.5,
+                0.866
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0.5,
+                0.866
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                0.5,
+                -0.866
+              ],
+              [
+                1,
+                -1
+              ],
+              [
+                1.5,
+                -0.866
+              ],
+              [
+                2,
+                0
+              ]
+            ]
+          }
+        },
+        {
+          "type": "diagram",
+          "kind": "geometry",
+          "caption": "The polar point (4, 2 pi/3) equals the rectangular point (-2, 3.46), shown with its radius segment from the origin.",
+          "data": {
+            "points": {
+              "O": [
+                0,
+                0
+              ],
+              "P": [
+                -2,
+                3.46
+              ],
+              "Q": [
+                4,
+                0
+              ]
+            },
+            "segments": [
+              [
+                "O",
+                "P"
+              ],
+              [
+                "O",
+                "Q"
+              ]
+            ]
+          }
+        },
+        {
+          "type": "definition",
+          "title": "Spherical coordinates (convention used here)",
+          "text": "Spherical coordinates $(\\rho,\\phi,\\theta)$ describe a point in space by its distance $\\rho\\ge0$ from the origin, the polar angle $\\phi\\in[0,\\pi]$ measured down from the positive $z$-axis, and the azimuth $\\theta$ in the $xy$-plane measured from the positive $x$-axis, as in polar coordinates. Conversion is $x=\\rho\\sin\\phi\\cos\\theta$, $y=\\rho\\sin\\phi\\sin\\theta$, $z=\\rho\\cos\\phi$. Other books swap the names of the angles, so the convention must always be stated.",
+          "sourceRefs": [
+            {
+              "synthesis": "Standard spherical convention stated explicitly; synthesis for this unit."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "title": "A spherical conversion",
+          "text": "Take $\\rho=2$, $\\phi=\\pi/3$, $\\theta=\\pi/4$. Then $z=2\\cos(\\pi/3)=1$, and the horizontal distance from the $z$-axis is $\\rho\\sin\\phi=2(\\sqrt{3}/2)=\\sqrt{3}$. Hence $x=\\sqrt{3}\\cos(\\pi/4)=\\sqrt{6}/2$ and $y=\\sqrt{3}\\sin(\\pi/4)=\\sqrt{6}/2$. Check the distance: $x^2+y^2+z^2=6/4+6/4+1=4=\\rho^2$, as required.",
+          "sourceRefs": [
+            {
+              "synthesis": "Original worked example under the stated convention."
+            }
+          ]
+        },
+        {
+          "type": "counterexample",
+          "title": "Non-uniqueness and the poles",
+          "text": "The polar names $(2,\\pi/6)$ and $(-2,7\\pi/6)$ describe the same point, so equality of coordinates is not required for equality of points. The origin is the extreme case: $(0,\\theta)$ names it for every $\\theta$. In spherical coordinates the north pole direction $\\phi=0$ gives the point $(0,0,\\rho)$ for every value of $\\theta$: the azimuth is meaningless at the poles, exactly as longitude is at Earth's poles. Any algorithm converting coordinates must handle these degenerate cases separately.",
+          "sourceRefs": [
+            {
+              "source": "openstax-precalculus",
+              "locator": "ch. 8, §8.3"
+            },
+            {
+              "synthesis": "Pole degeneracy observation for spherical coordinates."
+            }
+          ]
+        },
+        {
+          "type": "warning",
+          "title": "Common error",
+          "text": "Two errors dominate: choosing $\\theta=\\arctan(y/x)$ without checking the quadrant, which can flip the point to the opposite side of the origin; and mixing spherical conventions, since physics and mathematics texts often swap $\\phi$ and $\\theta$. State the convention, then verify with one known point such as the north pole."
+        },
+        {
+          "type": "code",
+          "language": "python",
+          "code": "import math\n\ndef polar_to_rect(r, theta):\n    return r*math.cos(theta), r*math.sin(theta)\n\ndef spherical_to_rect(rho, phi, theta):\n    return (rho*math.sin(phi)*math.cos(theta),\n            rho*math.sin(phi)*math.sin(theta),\n            rho*math.cos(phi))\n\nprint(tuple(round(v, 3) for v in polar_to_rect(4, 2*math.pi/3)))            # (-2.0, 3.464)\nprint(tuple(round(v, 3) for v in spherical_to_rect(2, math.pi/3, math.pi/4)))  # (1.225, 1.225, 1.0)",
+          "caption": "Conversions from the worked examples: (-2, 2 sqrt(3)) in the plane and (sqrt(6)/2, sqrt(6)/2, 1) in space."
+        }
+      ],
+      "cards": [
+        {
+          "front": "Convert polar $(r,\\theta)$ to rectangular coordinates.",
+          "back": "$x=r\\cos\\theta$, $y=r\\sin\\theta$.",
+          "sourceRefs": [
+            {
+              "source": "openstax-precalculus",
+              "locator": "ch. 8, §8.3"
+            }
+          ]
+        },
+        {
+          "front": "Why is $\\theta=\\arctan(y/x)$ not enough when converting to polar form?",
+          "back": "It cannot distinguish opposite quadrants and fails at $x=0$; the quadrant of $(x,y)$ must be checked.",
+          "sourceRefs": [
+            {
+              "source": "openstax-precalculus",
+              "locator": "ch. 8, §8.3"
+            }
+          ]
+        },
+        {
+          "front": "What curve is $r=2\\cos\\theta$?",
+          "back": "A circle of radius $1$ centred at $(1,0)$.",
+          "sourceRefs": [
+            {
+              "source": "openstax-precalculus",
+              "locator": "ch. 8, §8.4"
+            }
+          ]
+        },
+        {
+          "front": "Give two other polar names for $(3,\\pi/2)$.",
+          "back": "$(3,5\\pi/2)$ and $(-3,3\\pi/2)$: adding $2\\pi$, or negating $r$ and adding $\\pi$.",
+          "sourceRefs": [
+            {
+              "source": "openstax-algebra-trigonometry",
+              "locator": "ch. 10, §10.3"
+            }
+          ]
+        },
+        {
+          "front": "In the convention of this unit, what do $\\rho$, $\\phi$, $\\theta$ mean?",
+          "back": "Distance from origin; angle down from the positive $z$-axis; azimuth in the $xy$-plane from the positive $x$-axis.",
+          "sourceRefs": [
+            {
+              "synthesis": "Convention stated in this unit."
+            }
+          ]
+        },
+        {
+          "front": "State the spherical-to-rectangular conversion formulas.",
+          "back": "$x=\\rho\\sin\\phi\\cos\\theta$, $y=\\rho\\sin\\phi\\sin\\theta$, $z=\\rho\\cos\\phi$.",
+          "sourceRefs": [
+            {
+              "synthesis": "Formulas from this unit's definition."
+            }
+          ]
+        },
+        {
+          "front": "Why is azimuth undefined at the poles?",
+          "back": "At $\\phi=0$ or $\\pi$ every $\\theta$ gives the same point on the $z$-axis.",
+          "sourceRefs": [
+            {
+              "synthesis": "Pole degeneracy from this unit."
+            }
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "q": "The polar point $(2,\\pi/2)$ in rectangular coordinates is what?",
+          "options": [
+            "$(0,-2)$",
+            "$(-2,0)$",
+            "$(0,2)$",
+            "$(2,0)$"
+          ],
+          "answer": 2,
+          "explanation": "$x=2\\cos(\\pi/2)=0$ and $y=2\\sin(\\pi/2)=2$.",
+          "sourceRefs": [
+            {
+              "source": "openstax-precalculus",
+              "locator": "ch. 8, §8.3"
+            }
+          ]
+        },
+        {
+          "q": "The rectangular point $(1,-1)$ has polar angle (with $r>0$) equal to what?",
+          "options": [
+            "$-3\\pi/4$",
+            "$\\pi/4$",
+            "$3\\pi/4$",
+            "$-\\pi/4$"
+          ],
+          "answer": 3,
+          "explanation": "The point is in the fourth quadrant with $r=\\sqrt{2}$ and angle $-\\pi/4$.",
+          "sourceRefs": [
+            {
+              "source": "openstax-precalculus",
+              "locator": "ch. 8, §8.3"
+            }
+          ]
+        },
+        {
+          "q": "The polar equation $\\theta=\\pi/3$, with $r$ allowed to be any real number, describes which set?",
+          "options": [
+            "A ray from origin",
+            "A line through origin",
+            "A circle at origin",
+            "A single point"
+          ],
+          "answer": 1,
+          "explanation": "Negative $r$ reaches the opposite ray, so the full line through the origin at angle $\\pi/3$ is traced.",
+          "sourceRefs": [
+            {
+              "source": "openstax-precalculus",
+              "locator": "ch. 8, §8.4"
+            }
+          ]
+        },
+        {
+          "q": "Which polar name describes the same point as $(5,\\pi/6)$?",
+          "options": [
+            "$(-5,7\\pi/6)$",
+            "$(5,7\\pi/6)$",
+            "$(-5,-\\pi/6)$",
+            "$(-5,\\pi/6)$"
+          ],
+          "answer": 0,
+          "explanation": "Negating $r$ and adding $\\pi$ to the angle returns to the same point.",
+          "sourceRefs": [
+            {
+              "source": "openstax-algebra-trigonometry",
+              "locator": "ch. 10, §10.3"
+            }
+          ]
+        },
+        {
+          "q": "In spherical coordinates with $\\rho=3$, $\\phi=0$, the point is what?",
+          "options": [
+            "$(0,0,3)$",
+            "$(0,0,-3)$",
+            "$(3,0,0)$",
+            "$(0,3,0)$"
+          ],
+          "answer": 0,
+          "explanation": "$\\phi=0$ points along the positive $z$-axis, so the point is $(0,0,\\rho)=(0,0,3)$ whatever $\\theta$ is.",
+          "sourceRefs": [
+            {
+              "synthesis": "Spherical convention from this unit."
+            }
+          ]
+        },
+        {
+          "q": "The set $\\rho=2$ in spherical coordinates is which surface?",
+          "options": [
+            "A plane at height $2$",
+            "A cylinder of radius $2$",
+            "A sphere of radius $2$",
+            "A cone of angle $2$"
+          ],
+          "answer": 2,
+          "explanation": "Constant distance from the origin is a sphere centred at the origin.",
+          "sourceRefs": [
+            {
+              "synthesis": "Spherical definition from this unit."
+            }
+          ]
+        },
+        {
+          "q": "If $z=\\rho\\cos\\phi$ and a point has $\\rho=4$, $z=2$, then $\\phi$ equals what?",
+          "options": [
+            "$\\pi/4$",
+            "$\\pi/3$",
+            "$2\\pi/3$",
+            "$\\pi/6$"
+          ],
+          "answer": 1,
+          "explanation": "$\\cos\\phi=z/\\rho=1/2$ with $\\phi\\in[0,\\pi]$, so $\\phi=\\pi/3$.",
+          "sourceRefs": [
+            {
+              "synthesis": "Conversion formula from this unit."
+            }
+          ]
+        }
+      ],
+      "practice": [
+        {
+          "kind": "computation",
+          "prompt": "Convert $(-3,3)$ to polar coordinates with $r>0$ and $\\theta\\in[0,2\\pi)$, and give one further polar name with $r<0$.",
+          "rubric": [
+            "Computes $r$ from Pythagoras",
+            "Places the angle in the correct quadrant",
+            "Negates $r$ and shifts the angle by $\\pi$ for the second name"
+          ],
+          "solution": "$r=\\sqrt{9+9}=3\\sqrt{2}$. The point is in the second quadrant with $\\cos\\theta=-1/\\sqrt{2}$ and $\\sin\\theta=1/\\sqrt{2}$, so $\\theta=3\\pi/4$. One polar name is $(3\\sqrt{2},3\\pi/4)$; negating $r$ and adding $\\pi$ gives $(-3\\sqrt{2},7\\pi/4)$, which checks: $x=-3\\sqrt{2}\\cos(7\\pi/4)=-3$ and $y=-3\\sqrt{2}\\sin(7\\pi/4)=3$.",
+          "sourceRefs": [
+            {
+              "source": "openstax-precalculus",
+              "locator": "ch. 8, §8.3"
+            }
+          ]
+        },
+        {
+          "kind": "computation",
+          "prompt": "Convert the rectangular point $(1,1,\\sqrt{2})$ to spherical coordinates under this unit's convention.",
+          "rubric": [
+            "Computes $\\rho$ as the distance from the origin",
+            "Finds $\\phi$ from $z=\\rho\\cos\\phi$",
+            "Finds $\\theta$ from the projection onto the $xy$-plane"
+          ],
+          "solution": "$\\rho=\\sqrt{1+1+2}=2$. From $z=\\rho\\cos\\phi$, $\\cos\\phi=\\sqrt{2}/2$, so $\\phi=\\pi/4$. The projection $(1,1)$ has polar angle $\\theta=\\pi/4$. Hence $(\\rho,\\phi,\\theta)=(2,\\pi/4,\\pi/4)$, and converting back gives $x=2\\sin(\\pi/4)\\cos(\\pi/4)=1$, $y=1$, $z=2\\cos(\\pi/4)=\\sqrt{2}$.",
+          "sourceRefs": [
+            {
+              "synthesis": "Original conversion under the stated convention."
+            }
+          ]
+        },
+        {
+          "kind": "code",
+          "prompt": "Write Python that converts a list of rectangular points to polar form with $r\\ge0$ and $\\theta\\in(-\\pi,\\pi]$, correctly handling quadrants and the origin; return $(0,0)$ for the origin.",
+          "rubric": [
+            "Uses a two-argument arctangent or equivalent quadrant logic",
+            "Handles the origin as a special case",
+            "Tests points in several quadrants"
+          ],
+          "solution": "```python\nimport math\n\ndef to_polar(x, y):\n    if x == 0 and y == 0:\n        return (0.0, 0.0)  # angle undefined; convention stated in the prompt\n    return (math.hypot(x, y), math.atan2(y, x))\n\nfor point in [(1, 1), (-1, -1), (0, -2), (0, 0)]:\n    print(point, to_polar(*point))\n```\nmath.hypot gives $r\\ge0$ and math.atan2(y, x) resolves quadrants, returning $\\theta\\in(-\\pi,\\pi]$; the origin is special-cased to $(0,0)$ since its angle is undefined. Tests: $(1,1)$ gives $(\\sqrt{2},\\pi/4)$, $(-1,-1)$ gives $(\\sqrt{2},-3\\pi/4)$, $(0,-2)$ gives $(2,-\\pi/2)$, and $(0,0)$ gives $(0,0)$ by the stated convention.",
+          "sourceRefs": [
+            {
+              "synthesis": "Original coding exercise on coordinate conversion."
+            }
+          ]
+        },
+        {
+          "kind": "computation",
+          "prompt": "Sketch and interpret two polar graphs: (i) $r=2\\sin\\theta$, identifying the curve, its centre and radius, and an interval of $\\theta$ that traces it once; (ii) the spiral $r=\\theta$ for $\\theta\\ge 0$, giving where it crosses the positive and negative $x$-axis and the positive $y$-axis.",
+          "rubric": [
+            "Converts $r=2\\sin\\theta$ to $x^2+(y-1)^2=1$: circle of radius $1$ centred at $(0,1)$, traced once for $\\theta\\in[0,\\pi]$",
+            "States the spiral starts at the origin and winds outward with $r$ growing in proportion to $\\theta$",
+            "Gives crossings of the positive $x$-axis at $(2\\pi,0),(4\\pi,0),\\dots$, the negative $x$-axis at $(-\\pi,0),(-3\\pi,0),\\dots$, and the positive $y$-axis at $(0,\\pi/2),(0,5\\pi/2),\\dots$"
+          ],
+          "solution": "(i) Multiplying $r=2\\sin\\theta$ by $r$ gives $r^2=2r\\sin\\theta$, that is $x^2+y^2=2y$, or $x^2+(y-1)^2=1$: the circle of radius $1$ centred at $(0,1)$, tangent to the $x$-axis at the origin. As $\\theta$ runs from $0$ to $\\pi$, $r=2\\sin\\theta$ rises from $0$ to $2$ and back to $0$, tracing the circle once counterclockwise from the origin through $(0,2)$ at $\\theta=\\pi/2$. (ii) For $r=\\theta$ with $\\theta\\ge0$ the point starts at the origin and winds counterclockwise outward, its distance from the origin growing in proportion to the angle turned. It crosses the positive $x$-axis when $\\theta=0,2\\pi,4\\pi,\\dots$, at $(0,0)$, $(2\\pi,0)$, $(4\\pi,0)$, $\\dots$; the negative $x$-axis when $\\theta=\\pi,3\\pi,\\dots$, at $(-\\pi,0)$, $(-3\\pi,0)$, $\\dots$; and the positive $y$-axis when $\\theta=\\pi/2,5\\pi/2,\\dots$, at $(0,\\pi/2)$, $(0,5\\pi/2)$, $\\dots$ The crossings march outward by $2\\pi$ per full turn, which is the spiral's constant spacing between successive arms along any ray.",
+          "sourceRefs": [
+            {
+              "source": "openstax-precalculus",
+              "locator": "ch. 8, §8.4"
+            },
+            {
+              "source": "openstax-algebra-trigonometry",
+              "locator": "ch. 10, §10.4"
+            }
+          ]
+        }
+      ],
+      "codeNote": "Python exercise included: quadrant-safe polar conversion, plus conversion helpers in the unit.",
+      "lecture": {
+        "shortOutline": [
+          "Why distance-and-angle coordinates",
+          "Polar conversion formulas",
+          "Quadrants and angle ambiguity",
+          "Polar equations: circles and spirals",
+          "Spherical coordinates and conventions",
+          "Converting in space",
+          "Poles and other degenerate cases"
+        ],
+        "deepOutline": [
+          "Grids versus rotation",
+          "Defining polar coordinates",
+          "Negative radius and multiple names",
+          "Converting rectangular to polar safely",
+          "Circles and lines in polar form",
+          "The spiral r equals theta",
+          "Extending to space: spherical coordinates",
+          "Stating and checking a convention",
+          "Worked spherical conversion",
+          "Latitude, longitude, and poles",
+          "Where coordinates break down",
+          "Conversions in Python"
+        ]
+      }
+    },
+    {
+      "id": "inequalities-toolkit-am-gm-cauchy-schwarz",
+      "title": "Inequalities toolkit (AM–GM, Cauchy–Schwarz)",
+      "minutes": 150,
+      "accelerated": true,
+      "prereqs": [
+        "number-systems-and-inequalities",
+        "vectors-and-geometry-in-r-n"
+      ],
+      "entry": "Many problems ask not for an exact value but for the best possible bound: the cheapest design, the largest area for a given fence, the most a signal can align with a template. Two inequalities answer a surprising share of these questions. The arithmetic-geometric mean inequality says that for nonnegative numbers, their ordinary average (the arithmetic mean) is at least their geometric mean — the $n$-th root of their product — with equality only when all the numbers agree. The Cauchy-Schwarz inequality says a dot product is at most the product of the lengths, with equality only when vectors align. This unit proves both, stresses their equality conditions, and practises the real skill: recognising which inequality a problem is secretly asking for.",
+      "objectives": [
+        "State and prove AM-GM for two and for $n$ nonnegative numbers, with equality conditions",
+        "State and prove Cauchy-Schwarz, with equality conditions",
+        "Use AM-GM to find minima of sums with fixed product and maxima of products with fixed sum",
+        "Use Cauchy-Schwarz to bound linear expressions under a quadratic constraint"
+      ],
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "Two inequalities that bound almost everything"
+        },
+        {
+          "type": "theorem",
+          "title": "AM-GM for two numbers",
+          "text": "For nonnegative real numbers $a$ and $b$, $\\frac{a+b}{2}\\ge\\sqrt{ab}$, with equality exactly when $a=b$.",
+          "proof": "The difference is a perfect square in disguise: $\\frac{a+b}{2}-\\sqrt{ab}=\\frac{1}{2}(\\sqrt{a}-\\sqrt{b})^2\\ge0$, since a square of a real number is nonnegative. Equality holds exactly when $\\sqrt{a}=\\sqrt{b}$, that is $a=b$.",
+          "sourceRefs": [
+            {
+              "synthesis": "AM-GM proved in this unit from $(\\sqrt{a}-\\sqrt{b})^2\\ge0$ and induction."
+            }
+          ]
+        },
+        {
+          "type": "theorem",
+          "title": "AM-GM for n numbers",
+          "text": "For nonnegative $a_1,\\dots,a_n$, $\\frac{a_1+\\cdots+a_n}{n}\\ge(a_1\\cdots a_n)^{1/n}$, with equality exactly when all the $a_i$ are equal.",
+          "proof": "First let $n=m$ be a power of $2$. This is trivial for $m=1$ and is the two-number case for $m=2$. If it holds for $m$, then for $2m$ numbers split them into two halves with arithmetic means $A_1,A_2$ and products $P_1,P_2$: the overall mean is $(A_1+A_2)/2\\ge\\sqrt{A_1A_2}$ by the two-number case, and $A_1\\ge P_1^{1/m}$, $A_2\\ge P_2^{1/m}$ by the case $m$, so $(A_1+A_2)/2\\ge\\sqrt{P_1^{1/m}P_2^{1/m}}=(P_1P_2)^{1/(2m)}$. Equality for $2m$ forces $A_1=A_2$ and $A_1A_2=P_1^{1/m}P_2^{1/m}$; if the common mean is $0$ every number is $0$, and otherwise $P_1^{1/m}=P_2^{1/m}=A_1=A_2$, so equality in each half and induction give all $2m$ numbers equal. For general $n$, let $A=(a_1+\\cdots+a_n)/n$. If $A=0$ then every $a_i$ is $0$, since they are nonnegative, and both sides are $0$. Otherwise $A>0$: choose a power of $2$, say $m\\ge n$, and pad the list with $m-n$ copies of $A$. The padded list has mean $(nA+(m-n)A)/m=A$, so the power-of-two case gives $A\\ge(a_1\\cdots a_n A^{m-n})^{1/m}$. Raising to the power $m$ gives $A^m\\ge(a_1\\cdots a_n)A^{m-n}$, and dividing by $A^{m-n}>0$ gives $A^n\\ge a_1\\cdots a_n$, that is $A\\ge(a_1\\cdots a_n)^{1/n}$. If all the $a_i$ are equal, equality is clear. Conversely, if equality holds and $A>0$, then $(a_1\\cdots a_n A^{m-n})^{1/m}=(A^nA^{m-n})^{1/m}=A$, so the padded list attains equality in the power-of-two case; hence all its entries are equal, and in particular every $a_i$ equals $A$.",
+          "sourceRefs": [
+            {
+              "synthesis": "Cauchy's forward-backward induction proof, synthesised for this unit."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "title": "Minimum of a sum with fixed product",
+          "text": "For $x>0$, minimise $x+\\frac{9}{x}$. By AM-GM, $x+\\frac{9}{x}\\ge2\\sqrt{x\\cdot\\frac{9}{x}}=2\\sqrt{9}=6$, and equality requires $x=\\frac{9}{x}$, that is $x=3$ (taking the positive root). So the minimum value is $6$, attained at $x=3$; the bound is sharp because the equality case is actually reachable.",
+          "sourceRefs": [
+            {
+              "synthesis": "Original optimisation example via AM-GM."
+            }
+          ]
+        },
+        {
+          "type": "theorem",
+          "title": "Cauchy-Schwarz inequality",
+          "text": "For real vectors $u,v$ in $\\mathbb{R}^n$, $|u\\cdot v|\\le\\|u\\|\\,\\|v\\|$, equivalently $(a_1b_1+\\cdots+a_nb_n)^2\\le(a_1^2+\\cdots+a_n^2)(b_1^2+\\cdots+b_n^2)$. Equality holds exactly when $u$ and $v$ are linearly dependent: one is a scalar multiple of the other.",
+          "proof": "If $v=0$ both sides are $0$. Otherwise consider $\\|u-tv\\|^2\\ge0$ as a quadratic in $t$: $\\|v\\|^2t^2-2(u\\cdot v)t+\\|u\\|^2\\ge0$ for all $t$. A quadratic that never goes negative has nonpositive discriminant, so $4(u\\cdot v)^2-4\\|u\\|^2\\|v\\|^2\\le0$, which is the inequality. Equality requires the quadratic to touch zero, meaning $u=tv$ for the minimising $t$, so $u$ and $v$ are dependent. Conversely, if $u$ and $v$ are dependent and $v\\ne0$, write $u=cv$; then $|u\\cdot v|=|c|\\,\\|v\\|^2$ and $\\|u\\|\\,\\|v\\|=|c|\\,\\|v\\|^2$, so equality holds. The case $v=0$ is immediate, since both sides are $0$. Hence equality holds exactly when $u$ and $v$ are dependent.",
+          "sourceRefs": [
+            {
+              "source": "axler-precalculus",
+              "locator": "ch. 7, §7.2"
+            },
+            {
+              "synthesis": "Discriminant proof, standard synthesis building on the vectors unit."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "title": "Bounding a linear expression",
+          "text": "Maximise $3x+4y$ subject to $x^2+y^2=25$. Cauchy-Schwarz with $u=(3,4)$ and $v=(x,y)$ gives $3x+4y\\le\\|u\\|\\|v\\|=5\\cdot5=25$. Equality needs $(x,y)$ a positive multiple of $(3,4)$ with norm $5$, namely $(x,y)=(3,4)$, which indeed gives $9+16=25$. So the maximum is $25$, attained at $(3,4)$; geometrically the line $3x+4y=25$ is tangent to the circle.",
+          "sourceRefs": [
+            {
+              "synthesis": "Original optimisation example via Cauchy-Schwarz."
+            }
+          ]
+        },
+        {
+          "type": "diagram",
+          "kind": "plot",
+          "caption": "Graph of f(x) = x + 9/x for x > 0, with minimum value 6 at x = 3 as AM-GM predicts.",
+          "data": {
+            "fn": "x+9/x",
+            "xMin": 0.5,
+            "xMax": 6
+          }
+        },
+        {
+          "type": "counterexample",
+          "title": "Hypotheses matter: negatives and unreachable equality",
+          "text": "AM-GM fails for negative numbers: with $a=b=-4$ the arithmetic mean is $-4$ while $\\sqrt{ab}=4$, and $-4\\ge4$ is false; nonnegativity is essential. Equality can also be unreachable: for $x\\ge4$, AM-GM still gives $x+9/x\\ge6$, but the equality point $x=3$ is excluded, so $6$ is a valid bound yet not the minimum on that domain (the function is increasing for $x>3$, so the minimum is at $x=4$, value $6.25$). A bound is only an answer once its equality case is checked against the domain.",
+          "sourceRefs": [
+            {
+              "synthesis": "Original counterexamples on hypotheses and sharpness."
+            }
+          ]
+        },
+        {
+          "type": "warning",
+          "title": "Common error",
+          "text": "Applying AM-GM to quantities that can be negative, or forgetting to check whether the equality case satisfies the problem's constraints. With Cauchy-Schwarz, a frequent slip is bounding $(a_1b_1+\\cdots+a_nb_n)$ by the sum of squares rather than the square root of their product; keep track of which side is squared."
+        },
+        {
+          "type": "list",
+          "items": [
+            "Fixed product, minimise sum: AM-GM, equality when terms are equal.",
+            "Fixed sum, maximise product: AM-GM again, same equality condition.",
+            "Linear expression, quadratic constraint: Cauchy-Schwarz, equality when vectors align.",
+            "Always report the equality case; an unattained bound is not an optimum."
+          ]
+        },
+        {
+          "type": "code",
+          "language": "python",
+          "code": "import math\n\n# Check AM-GM and Cauchy-Schwarz on a deterministic grid.\nworst_amgm = min((a+b)/2 - math.sqrt(a*b)\n                 for a in [0.1*i for i in range(1, 50)]\n                 for b in [0.1*j for j in range(1, 50)])\nu, v = (3, 4), (1, 2)\ncs_gap = math.hypot(*u)*math.hypot(*v) - (u[0]*v[0] + u[1]*v[1])\nprint(round(worst_amgm, 10), round(cs_gap, 6))  # 0.0 and positive",
+          "caption": "Grid check: the AM-GM gap never goes below 0 (minimum 0 at a = b), and the Cauchy-Schwarz gap is positive for non-aligned vectors."
+        }
+      ],
+      "cards": [
+        {
+          "front": "State AM-GM for nonnegative $a,b$ with its equality condition.",
+          "back": "$\\frac{a+b}{2}\\ge\\sqrt{ab}$, with equality exactly when $a=b$.",
+          "sourceRefs": [
+            {
+              "synthesis": "AM-GM proved in this unit from $(\\sqrt{a}-\\sqrt{b})^2\\ge0$ and induction."
+            }
+          ]
+        },
+        {
+          "front": "State Cauchy-Schwarz for vectors $u,v$.",
+          "back": "$|u\\cdot v|\\le\\|u\\|\\,\\|v\\|$, with equality exactly when $u$ and $v$ are linearly dependent.",
+          "sourceRefs": [
+            {
+              "source": "axler-precalculus",
+              "locator": "ch. 7, §7.2"
+            },
+            {
+              "synthesis": "Theorem proved in this unit."
+            }
+          ]
+        },
+        {
+          "front": "For $x>0$, what is the minimum of $x+4/x$ and where?",
+          "back": "Minimum $4$ at $x=2$, by AM-GM: $x+4/x\\ge2\\sqrt{4}=4$ with equality at $x=4/x$.",
+          "sourceRefs": [
+            {
+              "synthesis": "Original card computation."
+            }
+          ]
+        },
+        {
+          "front": "Why does AM-GM require nonnegative numbers?",
+          "back": "For negatives it can fail: $a=b=-4$ gives mean $-4$ but $\\sqrt{ab}=4$.",
+          "sourceRefs": [
+            {
+              "synthesis": "Counterexample from this unit."
+            }
+          ]
+        },
+        {
+          "front": "Maximise $x+y$ given $x^2+y^2=2$.",
+          "back": "Maximum $2$ at $(1,1)$: Cauchy-Schwarz gives $x+y\\le\\sqrt{2}\\cdot\\sqrt{2}=2$.",
+          "sourceRefs": [
+            {
+              "synthesis": "Original card computation."
+            }
+          ]
+        },
+        {
+          "front": "What must be checked before calling an inequality bound an optimum?",
+          "back": "That the equality case satisfies all constraints of the problem.",
+          "sourceRefs": [
+            {
+              "synthesis": "Sharpness discussion in this unit."
+            }
+          ]
+        },
+        {
+          "front": "How is Cauchy-Schwarz proved in this unit?",
+          "back": "From $\\|u-tv\\|^2\\ge0$ for all $t$, whose discriminant must be nonpositive.",
+          "sourceRefs": [
+            {
+              "synthesis": "Discriminant proof given in this unit."
+            }
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "q": "For $x>0$, the minimum of $x+\\frac{16}{x}$ is what?",
+          "options": [
+            "$2$",
+            "$4$",
+            "$16$",
+            "$8$"
+          ],
+          "answer": 3,
+          "explanation": "AM-GM gives $x+16/x\\ge2\\sqrt{16}=8$, with equality at $x=4$.",
+          "sourceRefs": [
+            {
+              "synthesis": "AM-GM application."
+            }
+          ]
+        },
+        {
+          "q": "Equality in AM-GM for $a,b\\ge0$ holds exactly when what?",
+          "options": [
+            "$a=0$",
+            "$a=b$",
+            "$b=0$",
+            "$ab=1$"
+          ],
+          "answer": 1,
+          "explanation": "The proof writes the gap as $\\frac12(\\sqrt a-\\sqrt b)^2$, zero exactly when $a=b$.",
+          "sourceRefs": [
+            {
+              "synthesis": "AM-GM proved in this unit from $(\\sqrt{a}-\\sqrt{b})^2\\ge0$ and induction."
+            }
+          ]
+        },
+        {
+          "q": "Given $x^2+y^2=1$, the maximum of $x+2y$ is what?",
+          "options": [
+            "$\\sqrt{5}$",
+            "$2$",
+            "$5$",
+            "$3$"
+          ],
+          "answer": 0,
+          "explanation": "Cauchy-Schwarz: $x+2y\\le\\sqrt{1+4}\\cdot1=\\sqrt5$, attained at $(1,2)/\\sqrt5$.",
+          "sourceRefs": [
+            {
+              "source": "axler-precalculus",
+              "locator": "ch. 7, §7.2"
+            },
+            {
+              "synthesis": "Cauchy-Schwarz as proved in this unit."
+            }
+          ]
+        },
+        {
+          "q": "Equality in Cauchy-Schwarz holds exactly when what?",
+          "options": [
+            "Vectors are both zero",
+            "Vectors are orthogonal",
+            "Vectors are dependent",
+            "Vectors are unit length"
+          ],
+          "answer": 2,
+          "explanation": "Equality needs one vector to be a scalar multiple of the other.",
+          "sourceRefs": [
+            {
+              "source": "axler-precalculus",
+              "locator": "ch. 7, §7.2"
+            },
+            {
+              "synthesis": "Cauchy-Schwarz as proved in this unit."
+            }
+          ]
+        },
+        {
+          "q": "For nonnegative $a,b$ with $a+b=10$, the product $ab$ is at most what?",
+          "options": [
+            "$20$",
+            "$25$",
+            "$50$",
+            "$100$"
+          ],
+          "answer": 1,
+          "explanation": "AM-GM: $\\sqrt{ab}\\le(a+b)/2=5$, so $ab\\le25$, with equality at $a=b=5$.",
+          "sourceRefs": [
+            {
+              "synthesis": "AM-GM application."
+            }
+          ]
+        },
+        {
+          "q": "Which choice shows AM-GM needs nonnegativity?",
+          "options": [
+            "$a=0,b=9$",
+            "$a=1,b=1$",
+            "$a=b=4$",
+            "$a=b=-4$"
+          ],
+          "answer": 3,
+          "explanation": "With $a=b=-4$ the mean is $-4$ while $\\sqrt{ab}=4$, violating the inequality.",
+          "sourceRefs": [
+            {
+              "synthesis": "Counterexample from this unit."
+            }
+          ]
+        },
+        {
+          "q": "Cauchy-Schwarz bounds $(1^2+2^2)(3^2+4^2)$ below by which square?",
+          "options": [
+            "$(1\\cdot3+2\\cdot4)^2$",
+            "$((1+2)(3+4))^2$",
+            "$(1^2\\cdot3+2^2\\cdot4)^2$",
+            "$(1\\cdot3^2+2\\cdot4^2)^2$"
+          ],
+          "answer": 0,
+          "explanation": "Cauchy-Schwarz bounds the squared dot product by the product of squared norms.",
+          "sourceRefs": [
+            {
+              "source": "axler-precalculus",
+              "locator": "ch. 7, §7.2"
+            },
+            {
+              "synthesis": "Cauchy-Schwarz as proved in this unit."
+            }
+          ]
+        }
+      ],
+      "practice": [
+        {
+          "kind": "computation",
+          "prompt": "A rectangle has perimeter $40$. Find its maximum possible area, with proof that the bound is attained.",
+          "rubric": [
+            "Expresses area in terms of side lengths with fixed sum",
+            "Applies AM-GM correctly",
+            "Verifies the equality case gives a valid rectangle"
+          ],
+          "solution": "Let the sides be $a,b\\ge0$ with $2a+2b=40$, so $a+b=20$. By AM-GM, $\\sqrt{ab}\\le(a+b)/2=10$, hence area $ab\\le100$. Equality requires $a=b=10$, a square of side $10$, which indeed has perimeter $40$ and area $100$. So the maximum area is $100$, attained by the square.",
+          "sourceRefs": [
+            {
+              "synthesis": "Original AM-GM optimisation."
+            }
+          ]
+        },
+        {
+          "kind": "computation",
+          "prompt": "Find the maximum of $2x-y+2z$ subject to $x^2+y^2+z^2=9$, and where it occurs.",
+          "rubric": [
+            "Identifies the two vectors for Cauchy-Schwarz",
+            "Computes both norms",
+            "Finds the equality case as a positive multiple"
+          ],
+          "solution": "Apply Cauchy-Schwarz with $u=(2,-1,2)$ and $v=(x,y,z)$: $2x-y+2z\\le\\|u\\|\\|v\\|=3\\cdot3=9$, since $\\|u\\|=\\sqrt{4+1+4}=3$ and $\\|v\\|=3$. Equality needs $v$ a positive multiple of $u$ with norm $3$, so $v=u=(2,-1,2)$, giving $4+1+4=9$. The maximum is $9$ at $(2,-1,2)$.",
+          "sourceRefs": [
+            {
+              "source": "axler-precalculus",
+              "locator": "ch. 7, §7.2"
+            },
+            {
+              "synthesis": "Original Cauchy-Schwarz optimisation."
+            }
+          ]
+        },
+        {
+          "kind": "proof",
+          "prompt": "Prove that for positive $a,b,c$, $(a+b+c)(1/a+1/b+1/c)\\ge9$, and state when equality holds.",
+          "rubric": [
+            "Applies AM-GM to each factor or Cauchy-Schwarz",
+            "Handles the product of the two bounds correctly",
+            "States equality exactly when $a=b=c$"
+          ],
+          "solution": "By AM-GM, $a+b+c\\ge3(abc)^{1/3}$ and $1/a+1/b+1/c\\ge3(1/(abc))^{1/3}$. Multiplying the two inequalities (all quantities positive) gives $(a+b+c)(1/a+1/b+1/c)\\ge9$. Equality in both applications requires $a=b=c$, and conversely equal values clearly give $3a\\cdot3/a=9$.",
+          "sourceRefs": [
+            {
+              "synthesis": "Original proof combining two AM-GM applications."
+            }
+          ]
+        }
+      ],
+      "codeNote": "Python exercise support included: numerical grid checks of both inequalities and their equality cases.",
+      "lecture": {
+        "shortOutline": [
+          "Bounds instead of exact values",
+          "AM-GM and its one-line proof",
+          "Optimising with AM-GM",
+          "Cauchy-Schwarz and alignment",
+          "Optimising with Cauchy-Schwarz",
+          "Equality cases and sharpness",
+          "Choosing the right inequality"
+        ],
+        "deepOutline": [
+          "Why bounds are answers",
+          "AM-GM for two numbers, proved",
+          "AM-GM for n numbers",
+          "Fixed product, minimum sum",
+          "Fixed sum, maximum product",
+          "Cauchy-Schwarz from a quadratic",
+          "Equality means alignment",
+          "Linear objectives on spheres",
+          "When hypotheses fail: negatives",
+          "Unreachable equality cases",
+          "Recognising the hidden inequality",
+          "Numerical checks in Python"
+        ]
+      }
+    }
+  ]
+}
