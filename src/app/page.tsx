@@ -22,6 +22,7 @@ import {
   isArtHost,
   isCookingHost,
   isEtchHost,
+  isGeographyHost,
   isHistoryHost,
   isMathHost,
   isLiteratureHost,
@@ -67,6 +68,14 @@ export async function generateMetadata(): Promise<Metadata> {
       title: 'Apologetics',
       description:
         'Apologetics training for Christians: argument-shaped units, flashcards, quiz, and practice judged on accuracy and gentleness.',
+      robots: { index: false, follow: false },
+    }
+  }
+  if (isGeographyHost(host)) {
+    return {
+      title: 'Geography',
+      description:
+        'College geography: physical, human, and regional geography plus GIS, cartography, and methods, with maps, plans, flashcards, quiz, and lectures.',
       robots: { index: false, follow: false },
     }
   }
@@ -159,6 +168,11 @@ export default async function Home() {
     const { ApologeticsHome } =
       await import('@/components/Apologetics/ApologeticsApp')
     return <ApologeticsHome homeHref="/" />
+  }
+  if (isGeographyHost(host)) {
+    const { GeographyHub } =
+      await import('@/components/Geography/GeographyApp')
+    return <GeographyHub homeHref="/" />
   }
   if (isBiologyHost(host)) {
     const { BiologyHome } = await import('@/components/Biology/BiologyApp')

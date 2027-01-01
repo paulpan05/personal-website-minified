@@ -5,6 +5,7 @@ import {
   isArtHost,
   isCookingHost,
   isEtchHost,
+  isGeographyHost,
   isHistoryHost,
   isMathHost,
   isLiteratureHost,
@@ -33,8 +34,17 @@ export default async function robots(): Promise<MetadataRoute.Robots> {
   if (isTravelHost(host)) {
     return { rules: { userAgent: '*', disallow: '/' } }
   }
-  if (isEtchHost(host) || isCookingHost(host) || isHistoryHost(host) || isMathHost(host) || isBiologyHost(host) || isLiteratureHost(host) || isArtHost(host)) {
-    // Etch/Cooking are public-but-noindex: crawling allowed so the
+  if (
+    isEtchHost(host) ||
+    isCookingHost(host) ||
+    isGeographyHost(host) ||
+    isHistoryHost(host) ||
+    isMathHost(host) ||
+    isBiologyHost(host) ||
+    isLiteratureHost(host) ||
+    isArtHost(host)
+  ) {
+    // Public-but-noindex surfaces: crawling allowed so the
     // per-page noindex is seen; no sitemap advertised.
     return { rules: { userAgent: '*', allow: '/' } }
   }

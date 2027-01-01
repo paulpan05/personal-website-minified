@@ -1,7 +1,17 @@
 import { headers } from 'next/headers'
 import { surfaceForHost } from './hosts'
 
-export type AuthSurface = 'study' | 'cooking' | 'etch' | 'apologetics' | 'math' | 'biology' | 'literature' | 'art' | 'history'
+export type AuthSurface =
+  | 'study'
+  | 'cooking'
+  | 'etch'
+  | 'apologetics'
+  | 'geography'
+  | 'history'
+  | 'math'
+  | 'biology'
+  | 'literature'
+  | 'art'
 
 /**
  * Which app an auth page is serving, for host-aware copy/titles.
@@ -18,6 +28,9 @@ export async function authSurface(next?: string | null): Promise<AuthSurface> {
   }
   if (next && (next === '/apologetics' || next.startsWith('/apologetics/'))) {
     return 'apologetics'
+  }
+  if (next && (next === '/geography' || next.startsWith('/geography/'))) {
+    return 'geography'
   }
   if (next && (next === '/history' || next.startsWith('/history/'))) {
     return 'history'
@@ -51,6 +64,7 @@ export async function authSurface(next?: string | null): Promise<AuthSurface> {
         'library',
         'recipes',
         'apologetics',
+        'geography',
         'history',
         'math',
         'foundations',
@@ -81,6 +95,8 @@ export function authAppName(surface: AuthSurface): string {
       ? 'Etch'
       : surface === 'apologetics'
         ? 'Apologetics'
+        : surface === 'geography'
+          ? 'Geography'
         : surface === 'history'
           ? 'History'
         : surface === 'math'

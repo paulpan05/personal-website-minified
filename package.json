@@ -15,6 +15,9 @@
     "cf-typegen": "wrangler types --env-interface CloudflareEnv ./cloudflare-env.d.ts",
     "citations": "node scripts/citation-coverage.mjs",
     "bsb": "node scripts/generate-bsb-verses.mjs",
+    "geography:sync": "node scripts/geography-sync-content.mjs",
+    "geography:gates": "node scripts/geography-gates.mjs --self-test",
+    "geography:basemap": "node scripts/geography-build-basemap.mjs",
     "biology:registry": "node scripts/generate-biology-registry.mjs",
     "biology:gates": "node scripts/biology-gates.mjs"
   },

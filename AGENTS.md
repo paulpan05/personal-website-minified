@@ -372,6 +372,60 @@ Workers via OpenNext. Canonical origin:
   research via cloud browser, owner logs in himself if auth
   blocks; no paid keys, no signups by Muse. Full detail:
   `docs/travel.md`.
+## Geography
+
+- Geography at geography.paulpan.net + geography.panpaul.com
+  root (hub `/`, sections `/geography/<section>`, units
+  `/geography/<section>/<unit>` on every serving host, preview
+  home `/geography` on dev/preview hosts only); every other real
+  host 404s those paths, geography hosts 404 other apps' paths.
+  Public signed-out, noindex, sign-in only for progress.
+  Progress reuses section-keyed state under key `geography`
+  (assessment section only — never in Study nav/hub/registry);
+  `/api/state` is surface-scoped. Content is section JSON synced
+  from the writers' directory by
+  `scripts/geography-sync-content.mjs` into
+  `src/lib/geography/content/` (registry index generated; a
+  one-unit fixture ships until the first clean sync; sync
+  refuses on gate errors and writes nothing). Gates:
+  `scripts/geography-gates.mjs --self-test` (schema/counts,
+  citations, readability, quiz cueing, example-geography
+  balance, map manifest/license/highlight resolution, lecture
+  fingerprint, absence of review-status disclosure / banned
+  boundary dataset / main-nav entry; mutation-proven). Maps are
+  static SVG from the committed Natural Earth 110m basemap
+  (`src/lib/geography/basemap.json`, public domain; renderer
+  implements the spec projection — Equal Earth/Natural Earth/
+  Albers/polar azimuthal/transverse Mercator, schematic specs
+  as a labelled locator inset — spec vs rendered stated per
+  figure) — no tiles/keys/paid providers; every map spec
+  states dataset, license, attribution, projection,
+  normalization, class breaks, claim; pointMarkers/
+  displayNames/altText/boundaryNote/accessibility render with
+  the figure, small states as labelled point markers plus a
+  true enlarged inset, an unresolvable highlight/pointMarker
+  fails gates + render. Boundary policy A overlay
+  (`src/lib/geography/contested.json`): de facto 110m geometry
+  presented following UN cartographic presentation — contested
+  polygons dashed+hatched (Somaliland/N. Cyprus highlight
+  follows Somalia/Cyprus), dashed schematic Kashmir/Crimea/
+  Donbas claim lines, Antarctic sectors not drawn, caption
+  states drawn-vs-not, gates fail on a dashed-claim override
+  with no registry entry. Thematic shading/flow arcs/
+  proportional symbols render only from joinable spec values;
+  data-absent specs stay locator-only with a caption stating
+  so and gate stats counting rendered vs absent by kind.
+  Lectures: manifest `src/lib/geography/lecture-manifest.json`
+  (empty until the pipeline renders from audited source; sha256
+  unit fingerprint per tier), R2 `geography/<unit>/short|deep.*`
+  via `/api/geography-lecture/...` signed token (unsigned 403).
+  Shared auth serves on geography hosts; Google SSO per-surface
+  (`GEOGRAPHY_GOOGLE_*` — client ID var empty in wrangler.jsonc,
+  secret dashboard-only; inert until the owner creates the
+  Geography Google project; never add geography URIs to another
+  surface's client). Sites Hub + footer listing domain-paired,
+  not main nav. Full detail: `docs/geography.md`.
+
 ## History
 
 - History at history.paulpan.net + history.panpaul.com root

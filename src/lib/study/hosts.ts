@@ -21,6 +21,11 @@ export const APOLOGETICS_HOSTS = [
 	"apologetics.paulpan.net",
 	"apologetics.panpaul.com",
 ] as const;
+export const GEOGRAPHY_HOSTS = [
+	"geography.paulpan.net",
+	"geography.panpaul.com",
+] as const;
+
 export const BIOLOGY_HOSTS = [
 	"biology.paulpan.net",
 	"biology.panpaul.com",
@@ -50,6 +55,7 @@ export const CANONICAL_WRITING_ORIGIN = "https://writing.paulpan.net";
 export const CANONICAL_APOLOGETICS_ORIGIN =
 	"https://apologetics.paulpan.net";
 export const CANONICAL_TRAVEL_ORIGIN = "https://travel.paulpan.net";
+export const CANONICAL_GEOGRAPHY_ORIGIN = "https://geography.paulpan.net";
 export const CANONICAL_HISTORY_ORIGIN = "https://history.paulpan.net";
 export const CANONICAL_MATH_ORIGIN = "https://math.paulpan.net";
 export const CANONICAL_BIOLOGY_ORIGIN = "https://biology.paulpan.net";
@@ -98,6 +104,16 @@ export function apologeticsHostForMainHost(host: string): string | null {
 		return "apologetics.paulpan.net";
 	if (h === "panpaul.com" || h === "www.panpaul.com")
 		return "apologetics.panpaul.com";
+	return null;
+}
+
+/** Geography subdomain paired with a main host. */
+export function geographyHostForMainHost(host: string): string | null {
+	const h = bareHost(host);
+	if (h === "paulpan.net" || h === "www.paulpan.net")
+		return "geography.paulpan.net";
+	if (h === "panpaul.com" || h === "www.panpaul.com")
+		return "geography.panpaul.com";
 	return null;
 }
 
@@ -172,6 +188,8 @@ export interface MainSite {
 	writingHref: string;
 	/** Apologetics origin paired with that domain. */
 	apologeticsHref: string;
+	/** Geography origin paired with that domain. */
+	geographyHref: string;
 	/** History origin paired with that domain. */
 	historyHref: string;
 	/** Math origin paired with that domain. */
@@ -203,6 +221,7 @@ export function mainSiteForHost(host: string): MainSite {
 		h === "etch.panpaul.com" ||
 		h === "writing.panpaul.com" ||
 		h === "apologetics.panpaul.com" ||
+		h === "geography.panpaul.com" ||
 		h === "biology.panpaul.com" ||
 		h === "history.panpaul.com" ||
 		h === "travel.panpaul.com" ||
@@ -218,6 +237,7 @@ export function mainSiteForHost(host: string): MainSite {
 		etchHref: `https://etch.${domain}`,
 		writingHref: `https://writing.${domain}`,
 		apologeticsHref: `https://apologetics.${domain}`,
+		geographyHref: `https://geography.${domain}`,
 		historyHref: `https://history.${domain}`,
 		mathHref: `https://math.${domain}`,
 		biologyHref: `https://biology.${domain}`,
@@ -247,6 +267,9 @@ export function isApologeticsHost(host: string): boolean {
 	return (APOLOGETICS_HOSTS as readonly string[]).includes(bareHost(host));
 }
 
+export function isGeographyHost(host: string): boolean {
+	return (GEOGRAPHY_HOSTS as readonly string[]).includes(bareHost(host));
+}
 export function isBiologyHost(host: string): boolean {
 	return (BIOLOGY_HOSTS as readonly string[]).includes(bareHost(host));
 }
@@ -364,6 +387,18 @@ export function isApologeticsServingHost(host: string): boolean {
 }
 
 /**
+ * Hosts allowed to serve geography pages/APIs: the geography
+ * subdomains, plus local dev and Workers preview aliases. Main,
+ * study, cooking, etch, writing, apologetics, and travel hosts
+ * get 404. Code is inert until the geography custom domains are
+ * added to the Worker at rollout.
+ */
+export function isGeographyServingHost(host: string): boolean {
+	const h = bareHost(host);
+	return isGeographyHost(h) || isDevServingHost(h);
+}
+
+/**
  * Hosts allowed to serve history pages/APIs: the history
  * subdomains, plus local dev and Workers preview aliases. Main,
  * study, cooking, etch, and apologetics hosts get 404. Code is
@@ -397,16 +432,21 @@ export function isArtServingHost(host: string): boolean {
 }
 
 /**
- * Hosts allowed to serve the shared auth surface (auth pages,
- * /account, /privacy, /api/auth): study, cooking, etch,
- * apologetics, and art subdomains, plus local dev/previews.
- * Main hosts 404.
+ * Hosts allowed to serve biology pages/APIs: the biology
+ * subdomains, plus local dev and Workers preview aliases. Main,
+ * study, cooking, etch, and apologetics hosts get 404.
  */
 export function isBiologyServingHost(host: string): boolean {
 	const h = bareHost(host);
 	return isBiologyHost(h) || isDevServingHost(h);
 }
 
+/**
+ * Hosts allowed to serve the shared auth surface (auth pages,
+ * /account, /privacy, /api/auth): study, cooking, etch,
+ * apologetics, geography, history, math, biology, literature,
+ * and art subdomains, plus local dev/previews. Main hosts 404.
+ */
 export function isAuthServingHost(host: string): boolean {
 	const h = bareHost(host);
 	return (
@@ -414,6 +454,7 @@ export function isAuthServingHost(host: string): boolean {
 		isCookingHost(h) ||
 		isEtchHost(h) ||
 		isApologeticsHost(h) ||
+		isGeographyHost(h) ||
 		isHistoryHost(h) ||
 		isMathHost(h) ||
 		isBiologyHost(h) ||
@@ -426,11 +467,12 @@ export function isAuthServingHost(host: string): boolean {
 /** Which app a host belongs to, for host-aware copy/metadata. */
 export function surfaceForHost(
 	host: string,
-): "study" | "cooking" | "etch" | "apologetics" | "history" | "math" | "biology" | "literature" | "art" | null {
+): "study" | "cooking" | "etch" | "apologetics" | "geography" | "history" | "math" | "biology" | "literature" | "art" | null {
 	if (isMathHost(host)) return "math";
 	if (isCookingHost(host)) return "cooking";
 	if (isEtchHost(host)) return "etch";
 	if (isApologeticsHost(host)) return "apologetics";
+	if (isGeographyHost(host)) return "geography";
 	if (isBiologyHost(host)) return "biology";
 	if (isHistoryHost(host)) return "history";
 	if (isLiteratureHost(host)) return "literature";
@@ -501,6 +543,21 @@ export const APOLOGETICS_PREVIEW_HOME_ROUTE = "/apologetics";
  */
 export function apologeticsHomeHref(host: string): string {
 	return isApologeticsHost(host) ? "/" : APOLOGETICS_PREVIEW_HOME_ROUTE;
+}
+
+/**
+ * Geography home route on dev/preview hosts, where `/` is the
+ * personal homepage. Real hosts never serve it: geography hosts
+ * have home at `/`, every other real host 404s it. Section and
+ * unit routes live under /geography/* on every serving host
+ * (static segment, so they never collide with Etch's
+ * /<topic>/<lesson> dynamic route on previews).
+ */
+export const GEOGRAPHY_PREVIEW_HOME_ROUTE = "/geography";
+
+/** Geography home for a host: `/` on geography hosts, preview route else. */
+export function geographyHomeHref(host: string): string {
+	return isGeographyHost(host) ? "/" : GEOGRAPHY_PREVIEW_HOME_ROUTE;
 }
 
 /**

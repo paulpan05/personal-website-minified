@@ -7,6 +7,7 @@ import {
   apologeticsHomeHref,
   biologyBaseHref,
   etchHomeHref,
+  geographyHomeHref,
   historyHomeHref,
   isWritingHost,
   literatureHomeHref,
@@ -135,13 +136,15 @@ export default async function Page() {
           ? etchHomeHref(host)
           : surface === 'apologetics'
             ? apologeticsHomeHref(host)
-            : surface === 'biology'
-              ? biologyBaseHref(host)
-            : surface === 'history'
-              ? historyHomeHref(host)
-            : surface === 'literature'
-              ? literatureHomeHref(host)
-              : '/'
+            : surface === 'geography'
+              ? geographyHomeHref(host)
+              : surface === 'biology'
+                ? biologyBaseHref(host)
+                : surface === 'history'
+                  ? historyHomeHref(host)
+                  : surface === 'literature'
+                    ? literatureHomeHref(host)
+                    : '/'
       }
       backLabel={
         cooking
@@ -150,13 +153,15 @@ export default async function Page() {
             ? 'Etch'
             : surface === 'apologetics'
               ? 'Apologetics'
-              : surface === 'biology'
-                ? 'Biology'
-              : surface === 'history'
-                ? 'History'
-              : surface === 'literature'
-                ? 'Literature'
-                : 'Study'
+              : surface === 'geography'
+                ? 'Geography'
+                : surface === 'biology'
+                  ? 'Biology'
+                  : surface === 'history'
+                    ? 'History'
+                    : surface === 'literature'
+                      ? 'Literature'
+                      : 'Study'
       }
       mergePrompt={!cooking}
     >
@@ -214,6 +219,16 @@ export default async function Page() {
               account (shared with Study Hub) is only needed to save
               and sync unit progress, flashcard state, quiz attempts,
               and practice answers and rubric attempts.
+            </p>
+          ) : surface === 'geography' ? (
+            <p>
+              Geography is a college geography study site. You can
+              browse units without an account, and progress saves in
+              this browser signed out. An account (shared with Study
+              Hub) is only needed to save and sync unit progress,
+              flashcard state, quiz attempts, and practice sessions
+              across devices and hosts. Practice drafts stay in this
+              browser.
             </p>
           ) : surface === 'history' ? (
             <p>

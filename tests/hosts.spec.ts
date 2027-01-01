@@ -58,6 +58,7 @@ test("host mapping", () => {
 		etchHref: "https://etch.paulpan.net",
 		writingHref: "https://writing.paulpan.net",
 		apologeticsHref: "https://apologetics.paulpan.net",
+		geographyHref: "https://geography.paulpan.net",
 		historyHref: "https://history.paulpan.net",
 		mathHref: "https://math.paulpan.net",
 		biologyHref: "https://biology.paulpan.net",
@@ -72,6 +73,7 @@ test("host mapping", () => {
 		etchHref: "https://etch.panpaul.com",
 		writingHref: "https://writing.panpaul.com",
 		apologeticsHref: "https://apologetics.panpaul.com",
+		geographyHref: "https://geography.panpaul.com",
 		historyHref: "https://history.panpaul.com",
 		mathHref: "https://math.panpaul.com",
 		biologyHref: "https://biology.panpaul.com",
@@ -1034,8 +1036,8 @@ test("sites hub lists public surfaces domain-paired, hides Travel, subdomain bac
 test("main nav has Sites Hub only, no individual surfaces; footer keeps them", async ({
 	request,
 }) => {
-	const surfaces = ["study", "cooking", "etch", "writing", "apologetics"];
-	const labels = ["Study", "Cooking", "Etch", "Writing", "Apologetics"];
+	const surfaces = ["study", "cooking", "etch", "writing", "geography", "apologetics"];
+	const labels = ["Study", "Cooking", "Etch", "Writing", "Geography", "Apologetics"];
 	function navFailures(html: string, domain: string): string[] {
 		const failures: string[] = [];
 		const nav = html.match(/<nav class="site-nav"[\s\S]*?<\/nav>/)?.[0];

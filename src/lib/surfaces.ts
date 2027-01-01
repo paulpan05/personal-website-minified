@@ -44,6 +44,13 @@ export function publicSurfacesForHost(host: string): PublicSurface[] {
 			audience: "For people building with AI agents.",
 		},
 		{
+			label: "Geography",
+			href: site.geographyHref,
+			blurb:
+				"College geography — physical, human, and regional geography plus GIS, cartography, and methods — with maps, plans, flashcards, quiz, practice, and lectures.",
+			audience: "For self-learners studying place, space, and human-environment systems.",
+		},
+		{
 			label: "History",
 			href: site.historyHref,
 			blurb:
