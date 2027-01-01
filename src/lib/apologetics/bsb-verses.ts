@@ -15,12 +15,12 @@ export const BSB_META = {
   sourceUrl: "https://bereanbible.com/bsb.txt",
   termsUrl: "https://berean.bible/terms.htm",
   edition: 'Berean Standard Bible (BSB), 3rd Printing text',
-  retrieved: "2026-12-31",
+  retrieved: "2027-01-01",
   sourceSha256: "2ac3af1de52d4e68261cba91d85c320b7eadc6560e830d99e591767b8ff5ca96",
   attribution: "The Holy Bible, Berean Standard Bible, BSB is produced in cooperation with Bible Hub, Discovery Bible, unfoldingWord, Bible Aquifer, OpenBible.com, and the Berean Bible Translation Committee. This text of God's Word has been dedicated to the public domain. Free resources and databases are available at BereanBible.com.",
-  citedRefs: 1702,
-  uniqueLocators: 480,
-  uniqueVerses: 1610,
+  citedRefs: 1707,
+  uniqueLocators: 485,
+  uniqueVerses: 1621,
   omittedVerses: 2,
 } as const
 
@@ -169,6 +169,11 @@ export const BSB_VERSES: Record<string, string | null> = {
  "Deuteronomy 18:12": "For whoever does these things is detestable to the LORD. And because of these detestable things, the LORD your God is driving out the nations before you.",
  "Deuteronomy 18:13": "You must be blameless before the LORD your God.",
  "Deuteronomy 18:14": "Though these nations, which you will dispossess, listen to conjurers and diviners, the LORD your God has not permitted you to do so.",
+ "Deuteronomy 21:10": "When you go to war against your enemies and the LORD your God delivers them into your hand and you take them captive,",
+ "Deuteronomy 21:11": "if you see a beautiful woman among them, and you desire her and want to take her as your wife,",
+ "Deuteronomy 21:12": "then you shall bring her into your house. She must shave her head, trim her nails,",
+ "Deuteronomy 21:13": "and put aside the clothing of her captivity. After she has lived in your house a full month and mourned her father and mother, you may have relations with her and be her husband, and she shall be your wife.",
+ "Deuteronomy 21:14": "And if you are not pleased with her, you are to let her go wherever she wishes. But you must not sell her for money or treat her as a slave, since you have dishonored her.",
  "Deuteronomy 23:15": "Do not return a slave to his master if he has taken refuge with you.",
  "Deuteronomy 23:16": "Let him live among you wherever he chooses, in the town of his pleasing. Do not oppress him.",
  "Deuteronomy 29:29": "The secret things belong to the LORD our God, but the things revealed belong to us and to our children forever, so that we may follow all the words of this law.",
@@ -403,6 +408,7 @@ export const BSB_VERSES: Record<string, string | null> = {
  "Isaiah 40:13": "Who has directed the Spirit of the LORD, or informed Him as His counselor?",
  "Isaiah 40:14": "Whom did He consult to enlighten Him, and who taught Him the paths of justice? Who imparted knowledge to Him and showed Him the way of understanding?",
  "Isaiah 40:28": "Do you not know? Have you not heard? The LORD is the everlasting God, the Creator of the ends of the earth. He will not grow tired or weary; His understanding is beyond searching out.",
+ "Isaiah 43:10": "“You are My witnesses,” declares the LORD, “and My servant whom I have chosen, so that you may consider and believe Me and understand that I am He. Before Me no god was formed, and after Me none will come.",
  "Isaiah 44:15": "It serves as fuel for man. He takes some of it to warm himself, and he kindles a fire and bakes his bread. He also fashions it into a god and worships it; he makes an idol and bows down to it.",
  "Isaiah 44:16": "He burns half of it in the fire, and he roasts meat on that half. He eats the roast and is satisfied. Indeed, he warms himself and says, “Ah! I am warm; I see the fire.”",
  "Isaiah 44:17": "From the rest he makes a god, his graven image. He bows down to it and worships; he prays to it and says, “Save me, for you are my god.”",
@@ -474,6 +480,7 @@ export const BSB_VERSES: Record<string, string | null> = {
  "Habakkuk 3:17": "Though the fig tree does not bud and no fruit is on the vines, though the olive crop fails and the fields produce no food, though the sheep are cut off from the fold and no cattle are in the stalls,",
  "Habakkuk 3:18": "yet I will exult in the LORD; I will rejoice in the God of my salvation!",
  "Habakkuk 3:19": "GOD the Lord is my strength; He makes my feet like those of a deer; He makes me walk upon the heights! For the choirmaster. With stringed instruments.",
+ "Zechariah 12:10": "Then I will pour out on the house of David and on the people of Jerusalem a spirit of grace and prayer, and they will look on Me, the One they have pierced. They will mourn for Him as one mourns for an only child, and grieve bitterly for Him as one grieves for a firstborn son.",
  "Malachi 3:6": "“Because I, the LORD, do not change, you descendants of Jacob have not been destroyed.",
  "Matthew 1:22": "All this took place to fulfill what the Lord had said through the prophet:",
  "Matthew 1:23": "“Behold, the virgin will be with child and will give birth to a son, and they will call Him Immanuel” (which means, “God with us”).",
@@ -1015,6 +1022,10 @@ export const BSB_VERSES: Record<string, string | null> = {
  "John 15:19": "If you were of the world, it would love you as its own. Instead, the world hates you, because you are not of the world, but I have chosen you out of the world.",
  "John 15:20": "Remember the word that I spoke to you: ‘No servant is greater than his master.’ If they persecuted Me, they will persecute you as well; if they kept My word, they will keep yours as well.",
  "John 16:33": "I have told you these things so that in Me you may have peace. In the world you will have tribulation. But take courage; I have overcome the world!”",
+ "John 17:20": "I am not asking on behalf of them alone, but also on behalf of those who will believe in Me through their message,",
+ "John 17:21": "that all of them may be one, as You, Father, are in Me, and I am in You. May they also be in Us, so that the world may believe that You sent Me.",
+ "John 17:22": "I have given them the glory You gave Me, so that they may be one as We are one—",
+ "John 17:23": "I in them and You in Me—that they may be perfectly united, so that the world may know that You sent Me and have loved them just as You have loved Me.",
  "John 18:33": "Pilate went back into the Praetorium, summoned Jesus, and asked Him, “Are You the King of the Jews?”",
  "John 18:34": "“Are you saying this on your own,” Jesus asked, “or did others tell you about Me?”",
  "John 18:35": "“Am I a Jew?” Pilate replied. “Your own people and chief priests handed You over to me. What have You done?”",
@@ -2313,6 +2324,13 @@ export const BSB_LOCATORS: Record<string, string[]> = {
   "Deuteronomy 18:13",
   "Deuteronomy 18:14"
  ],
+ "Deuteronomy 21:10-14": [
+  "Deuteronomy 21:10",
+  "Deuteronomy 21:11",
+  "Deuteronomy 21:12",
+  "Deuteronomy 21:13",
+  "Deuteronomy 21:14"
+ ],
  "Deuteronomy 23:15-16": [
   "Deuteronomy 23:15",
   "Deuteronomy 23:16"
@@ -2910,6 +2928,9 @@ export const BSB_LOCATORS: Record<string, string[]> = {
  "Isaiah 40:8": [
   "Isaiah 40:8"
  ],
+ "Isaiah 43:10": [
+  "Isaiah 43:10"
+ ],
  "Isaiah 44:15-20": [
   "Isaiah 44:15",
   "Isaiah 44:16",
@@ -3231,6 +3252,12 @@ export const BSB_LOCATORS: Record<string, string[]> = {
  ],
  "John 16:33": [
   "John 16:33"
+ ],
+ "John 17:20-23": [
+  "John 17:20",
+  "John 17:21",
+  "John 17:22",
+  "John 17:23"
  ],
  "John 18:33-37": [
   "John 18:33",
@@ -4403,6 +4430,9 @@ export const BSB_LOCATORS: Record<string, string[]> = {
   "Psalm 22:30",
   "Psalm 22:31"
  ],
+ "Psalm 22:16": [
+  "Psalm 22:16"
+ ],
  "Psalm 27:4": [
   "Psalm 27:4"
  ],
@@ -4822,5 +4852,8 @@ export const BSB_LOCATORS: Record<string, string[]> = {
   "Titus 2:12",
   "Titus 2:13",
   "Titus 2:14"
+ ],
+ "Zechariah 12:10": [
+  "Zechariah 12:10"
  ]
 }

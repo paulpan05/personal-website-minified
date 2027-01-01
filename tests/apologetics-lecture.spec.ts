@@ -47,6 +47,24 @@ test("lecture manifest covers every unit with measured media", () => {
 		let prev = -1;
 		for (const chapter of entry.chapters) {
 			expect(chapter.title.length).toBeGreaterThan(0);
+			// Label/body audit (Jan 1 2027): a chapter label must
+			// name its content. Full section titles ate the
+			// 72-char cap and left headingless chapters like
+			// "The strongest objections, answered + Where
+			// traditions differ:…"; short section prefixes in
+			// the generator keep the bullet heading visible.
+			expect(chapter.title, entry.unitId).not.toMatch(/:\s*…$/);
+			const colon = chapter.title.indexOf(": ");
+			if (colon >= 0) {
+				const content = chapter.title.slice(colon + 2).trim();
+				// One contentful word is a real heading
+				// ("Bible: God-breathed"); headingless
+				// truncation is the failure class.
+				expect(
+					content.replace(/…$/, "").length,
+					`${entry.unitId}: ${chapter.title}`,
+				).toBeGreaterThanOrEqual(3);
+			}
 			expect(chapter.startSec).toBeGreaterThan(prev);
 			expect(chapter.startSec).toBeLessThan(entry.durationSec);
 			prev = chapter.startSec;

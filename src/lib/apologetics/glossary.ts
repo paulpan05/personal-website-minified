@@ -1346,7 +1346,7 @@ export const APOLOGETICS_GLOSSARY: GlossaryTerm[] = [
   },
   {
     term: "transworld depravity",
-    definition: "Plantinga's suggestion that some persons would freely go wrong in any world God could actualise.",
+    definition: "Plantinga's proposed possibility that every creaturely essence would freely go wrong at some point in any world God could actualise; a defence, not a claim about what actually happens.",
   },
 ]
 

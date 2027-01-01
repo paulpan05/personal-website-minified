@@ -1077,6 +1077,8 @@ export const SOURCE_REGISTRY: SourceEntry[] = [
   { id: "young-african-colonial-state", title: "Crawford Young, The African Colonial State in Comparative Perspective, Yale University Press, 1994", shortLabel: "Young, African Colonial State in Comparative Perspective", url: "https://openlibrary.org/works/OL3470918W", kind: "academic-book" },
   { id: "ehrman-how-jesus-became-god", title: "How Jesus Became God: The Exaltation of a Jewish Preacher from Galilee (Bart D. Ehrman, HarperOne, 2014)", shortLabel: "Ehrman, How Jesus Became God (2014)", url: "https://www.harpercollins.com/products/how-jesus-became-god-bart-d-ehrman?variant=32122265796642", kind: "trade-book" },
   { id: "aws-elasticache-caching-strategies", title: "AWS ElastiCache: Caching strategies (lazy loading/cache-aside, write-through, TTL)", shortLabel: "AWS ElastiCache strategies", url: "https://docs.aws.amazon.com/AmazonElastiCache/latest/dg/Strategies.html", kind: "official-doc" },
+  { id: "sep-jaina-philosophy", title: "Jaina Philosophy (Stanford Encyclopedia of Philosophy)", shortLabel: "SEP Jaina Philosophy", url: "https://plato.stanford.edu/entries/jaina-philosophy/", kind: "university" },
+  { id: "sep-sikh-philosophy", title: "Sikh Philosophy (Stanford Encyclopedia of Philosophy)", shortLabel: "SEP Sikh Philosophy", url: "https://plato.stanford.edu/entries/sikh-philosophy/", kind: "university" },
 ]
 
 export const SOURCE_BY_ID: ReadonlyMap<string, SourceEntry> = new Map(

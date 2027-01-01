@@ -18,6 +18,8 @@ import {
 	filterObjections,
 	objectionIndex,
 	objectionSettings,
+	quizCueErrors,
+	labelAgreementErrors,
 	repeatedLabelErrors,
 	rubricGuidanceErrors,
 } from "../src/lib/apologetics/platform";
@@ -758,6 +760,50 @@ test("repeated labels: no label+value duplication, gate fails on known-bad", () 
 	expect(repeatedLabelErrors([badDup]).length).toBeGreaterThan(0);
 });
 
+test("label/body agreement: titles, slugs, questions, reading match body", () => {
+	// All-sites label audit (Jan 1 2027): reading lists carried
+	// sources from other units (hell anthology + pluralism
+	// defence on the doubt unit), the survey reading omitted
+	// Sikh/Jain sources, and the science/faith title never
+	// named its domain. Gate catches gross mismatch; semantic
+	// fit is inventory-verified.
+	expect(labelAgreementErrors(APOLOGETICS_UNITS)).toEqual([]);
+	const logic = APOLOGETICS_UNITS.find((u) => u.id === "foundations-logic")!;
+	const islam = APOLOGETICS_UNITS.find((u) => u.id === "islam-quran-jesus")!;
+	const doubt = APOLOGETICS_UNITS.find(
+		(u) => u.id === "doubt-deconstruction-friend",
+	)!;
+	// Swapped title from another unit must fail.
+	expect(
+		labelAgreementErrors([{ ...logic, title: islam.title }]).length,
+	).toBeGreaterThan(0);
+	// Off-topic reading entry (the actual pre-fix doubt entry
+	// class) must fail.
+	expect(
+		labelAgreementErrors([
+			{
+				...doubt,
+				sources: [
+					...doubt.sources,
+					{
+						title: "Four Views on Hell",
+						url: "https://example.com",
+						kind: "trade-book",
+						note: "An anthology on eternal punishment and annihilation.",
+					},
+				],
+			},
+		]).length,
+	).toBeGreaterThan(0);
+	// Survey reading covers all five named traditions.
+	const survey = APOLOGETICS_UNITS.find(
+		(u) => u.id === "survey-sikh-jain-bahai-daoist-confucian",
+	)!;
+	const surveyReading = survey.sources.map((s) => s.title).join(" ");
+	for (const name of ["Sikh", "Jaina", "Bahá", "Daoism", "Confucius"])
+		expect(surveyReading, name).toContain(name);
+});
+
 test("external audit gates: fixed classes stay fixed, known-bad fails", async () => {
 	// Dec 29 2026 external no-context audit findings, each gated.
 	expect(connectionStanceErrors(APOLOGETICS_UNITS)).toEqual([]);
@@ -1280,13 +1326,22 @@ test("unit UI: entry layer first, no verdict stamp rendered", async ({
 	}
 });
 
-test("derived entry quiz: key position and stem vary, no verbatim distractors", () => {
+test("derived entry quiz: key position and stem vary, options are verbatim claims", () => {
 	// Regression: the derived entry quiz used to be
 	// [canSay, shouldNotClaim, canSay] with the key always in
-	// the middle, one stem for every unit, and distractors
-	// repeating can-say items verbatim.
+	// the middle and one stem for every unit. Audit2: the
+	// framed derivation that replaced it broke clauses in
+	// 18/70 units (lower-cased proper names, conjunction
+	// openers, dangling pronouns, speech acts, fragments), so
+	// options are now verbatim claims — the only rendering
+	// change is stripping a leading complementizer "That".
+	// Codex audit2: 70/70 stems asked which claim to avoid,
+	// so the derivation now mixes avoid-type stems (key =
+	// claim to avoid) with safe-type stems (key = safe claim,
+	// distractors = claims to avoid).
 	const positions = [0, 0, 0];
 	const stems = new Set<string>();
+	let safeStems = 0;
 	for (const unit of APOLOGETICS_UNITS) {
 		const quiz = unit.quiz[0];
 		expect(quiz.id, unit.id).toBe(`${unit.id}-entry-quiz`);
@@ -1296,12 +1351,45 @@ test("derived entry quiz: key position and stem vary, no verbatim distractors", 
 		expect(quiz.correct, unit.id).toBeLessThan(3);
 		positions[quiz.correct]++;
 		stems.add(quiz.question);
-		// No option repeats an entry item verbatim, so the safe
-		// options cannot be recognised from the can-say list.
-		for (const option of quiz.options) {
-			expect(unit.entry!.canSay, unit.id).not.toContain(option);
-			expect(unit.entry!.shouldNotClaim, unit.id).not.toContain(option);
-		}
+		const safeType =
+			/safely make|safe to make|safe one|stand behind|gladly say/i.test(
+				quiz.question,
+			);
+		if (safeType) safeStems++;
+		// Every option is a verbatim entry claim (or a
+		// supplement sentence from the unit's own short answer
+		// / sixty-seconds), modulo the stripped leading
+		// complementizer "That": avoid-type keys come from
+		// should-not-claim with can-say/supplement distractors,
+		// safe-type keys the reverse, and nothing is re-framed
+		// or lower-cased. Decimals/initials are protected from
+		// the sentence splitter, as in the derivation.
+		const supplement =
+			`${unit.entry!.shortAnswer} ${unit.entry!.sixtySeconds}`
+				.replace(/(\d)\.(\d)/g, "$1\u0001$2")
+				.replace(/\b([A-Z])\.(?=\s[A-Z])/g, "$1\u0001")
+				.match(/[^.!?]+[.!?]/g)
+				?.map((sentence) =>
+					sentence.replace(/\u0001/g, ".").trim(),
+				) ?? [];
+		const fromPool = (pool: string[], option: string) =>
+			pool.includes(option) ||
+			pool.includes(`That ${option}`) ||
+			pool.includes(
+				`That ${option.charAt(0).toLowerCase()}${option.slice(1)}`,
+			);
+		const keyPool = safeType
+			? [...unit.entry!.canSay, ...supplement]
+			: unit.entry!.shouldNotClaim;
+		const distractorPool = safeType
+			? unit.entry!.shouldNotClaim
+			: [...unit.entry!.canSay, ...supplement];
+		quiz.options.forEach((option, i) => {
+			expect(
+				fromPool(i === quiz.correct ? keyPool : distractorPool, option),
+				`${unit.id} ${i === quiz.correct ? "key" : "distractor"}: ${option}`,
+			).toBe(true);
+		});
 	}
 	// Every key position is used and none dominates.
 	for (const count of positions) {
@@ -1309,6 +1397,10 @@ test("derived entry quiz: key position and stem vary, no verbatim distractors", 
 		expect(count).toBeLessThanOrEqual(APOLOGETICS_UNITS.length / 2);
 	}
 	expect(stems.size).toBeGreaterThan(1);
+	// Both stem types in the balanced band (neither the old
+	// 70/70 avoid-type nor a safe-type mirror image).
+	expect(safeStems).toBeGreaterThanOrEqual(APOLOGETICS_UNITS.length * 0.25);
+	expect(safeStems).toBeLessThanOrEqual(APOLOGETICS_UNITS.length * 0.75);
 });
 
 test("derived entry quiz cues: no duplication/filler/length-rank giveaway, feedback names the claim, gate fails on known-bad", () => {
@@ -1337,7 +1429,7 @@ test("derived entry quiz cues: no duplication/filler/length-rank giveaway, feedb
 			);
 		}
 		expect(quiz.explanation, unit.id).toMatch(
-			/^The claim to avoid is: “/,
+			/^The claim (to avoid is|you can safely make is): “/,
 		);
 		expect(quiz.explanation, unit.id).toContain(
 			`“${quiz.options[quiz.correct].replace(/\.$/, "")}.”`,
@@ -1346,10 +1438,12 @@ test("derived entry quiz cues: no duplication/filler/length-rank giveaway, feedb
 			"overclaims what the evidence shows",
 		);
 	}
-	// Each length rank in roughly a third of units.
+	// Each length rank in the balanced band (audit2 verbatim
+	// design: shortest/middle/longest 36/20/14 of 70; the
+	// shortest skew is the price of absolute-word parity).
 	for (const count of ranks) {
 		expect(count).toBeGreaterThanOrEqual(APOLOGETICS_UNITS.length * 0.18);
-		expect(count).toBeLessThanOrEqual(APOLOGETICS_UNITS.length * 0.5);
+		expect(count).toBeLessThanOrEqual(APOLOGETICS_UNITS.length * 0.55);
 	}
 
 	// Known-bad mutations, one per cue class, prove the gate
@@ -1404,7 +1498,7 @@ test("derived entry quiz cues: no duplication/filler/length-rank giveaway, feedb
 				explanation: "That is the claim to avoid. Safer ground: x.",
 			}),
 		).join(" "),
-	).toContain("does not name the claim to avoid");
+	).toContain("does not name the key claim");
 	expect(
 		entryQuizCueErrors(
 			mutatedQuiz({
@@ -1413,6 +1507,202 @@ test("derived entry quiz cues: no duplication/filler/length-rank giveaway, feedb
 			}),
 		).join(" "),
 	).toContain("feedback");
+
+	// Audit2 known-bad mutations, one per broken class, using
+	// the audit's examples verbatim. The explanation names
+	// the mutated claim so only the broken-class error fires.
+	const withBrokenOption = (option: string) =>
+		mutatedQuiz({
+			options: withCorrectOption(option),
+			explanation: `The claim to avoid is: “${option.replace(/\.$/, "")}.” Safer ground: x.`,
+		});
+	expect(
+		entryQuizCueErrors(
+			withBrokenOption(
+				"The claim that precise probability figures nobody has verified.",
+			),
+		).join(" "),
+	).toContain("framed clause");
+	expect(
+		entryQuizCueErrors(
+			withBrokenOption(
+				"That some scholars who grant the appearances remain unsure about it.",
+			),
+		).join(" "),
+	).toContain("dangling pronoun");
+	expect(
+		entryQuizCueErrors(
+			withBrokenOption(
+				"That some scholars who grant the appearances remain unsure about it.",
+			),
+		).join(" "),
+	).toContain('opens with "That"');
+	expect(
+		entryQuizCueErrors(
+			withBrokenOption(
+				"Claiming that but we confess a Creator who made persons for life with him.",
+			),
+		).join(" "),
+	).toContain("conjunction opener after a frame");
+	expect(
+		entryQuizCueErrors(
+			withBrokenOption(
+				"The claim that I want to hear more about what shaped that view for you.",
+			),
+		).join(" "),
+	).toContain("first-person speech act");
+	expect(
+		entryQuizCueErrors(
+			withBrokenOption(
+				"The claim that richard Carrier argues a heavenly Christ was later placed on earth.",
+			),
+		).join(" "),
+	).toContain("framed clause");
+	// The same lower-cased proper name without its frame.
+	expect(
+		entryQuizCueErrors(
+			withBrokenOption(
+				"richard Carrier argues a heavenly Christ was later placed on earth.",
+			),
+		).join(" "),
+	).toContain("lower-cased proper name");
+	// Semicolons are legitimate in verbatim claims.
+	expect(
+		entryQuizCueErrors(
+			withBrokenOption(
+				"Faith needs no reasons; argument only ever gets in the way.",
+			),
+		).join(" "),
+	).not.toContain("unnormalised punctuation");
+	// Codex audit2 known-bad: near-duplicate options (the
+	// prosperity pair verbatim) and a truncated option from
+	// decimal sentence-splitting.
+	expect(
+		entryQuizCueErrors(
+			mutatedQuiz({
+				options: [
+					"Faith trusts Christ; it does not manipulate God.",
+					"Faith is trust in Christ, not a lever to force God.",
+					"Poverty or sickness proves weak faith.",
+				],
+				correct: 2,
+				explanation:
+					"The claim to avoid is: “Poverty or sickness proves weak faith.” Safer ground: x.",
+			}),
+		).join(" "),
+	).toContain("near-duplicates");
+	expect(
+		entryQuizCueErrors(
+			withBrokenOption(
+				"Earth-history evidence, stated plainly, points to an earth about 4.",
+			),
+		).join(" "),
+	).toContain("truncated");
+	// Absolute-word parity aggregate: one unit whose key
+	// carries an absolute word and whose safe options do
+	// not, replicated past the gate's 30-unit floor, fails.
+	const absoluteKeyUnit = {
+		...UNIT,
+		quiz: [
+			{
+				...entryQuiz,
+				options: [
+					"Every argument for this always settles the question.",
+					"Some arguments here are worth weighing carefully.",
+					"Evidence can be weighed without overstating it.",
+				],
+				correct: 0,
+				explanation:
+					"The claim to avoid is: “Every argument for this always settles the question.” Safer ground: x.",
+			},
+			...UNIT.quiz.slice(1),
+		],
+	};
+	expect(
+		entryQuizCueErrors(Array.from({ length: 30 }, () => absoluteKeyUnit)).join(
+			" ",
+		),
+	).toContain("absolute-word rates differ");
+	// "We confess" aggregate (Codex audit2: every such option
+	// was a distractor): one unit with the marker only in a
+	// distractor, replicated past the floor, fails. A single
+	// stem type replicated likewise fails the balance band.
+	const confessDistractorUnit = {
+		...UNIT,
+		quiz: [
+			{
+				...entryQuiz,
+				question: "Which of these claims should you avoid making?",
+				options: [
+					"We confess that God made heaven and earth.",
+					"Some arguments here are worth weighing carefully.",
+					"Evidence can be weighed without overstating it.",
+				],
+				correct: 2,
+				explanation:
+					"The claim to avoid is: “Evidence can be weighed without overstating it.” Safer ground: x.",
+			},
+			...UNIT.quiz.slice(1),
+		],
+	};
+	expect(
+		entryQuizCueErrors(
+			Array.from({ length: 30 }, () => confessDistractorUnit),
+		).join(" "),
+	).toContain('"we confess" rates differ');
+	expect(
+		entryQuizCueErrors(
+			Array.from({ length: 30 }, () => confessDistractorUnit),
+		).join(" "),
+	).toContain("safe-type stems");
+});
+
+test("regular quiz cues: absolute-word parity and longest-key band, gate fails on known-bad", () => {
+	// Audit2 regression: absolute words sat in 38.3% of
+	// distractors but only 11.7% of keys, and the key was
+	// longest-or-tied in 34.0% of items (chance 25%).
+	expect(quizCueErrors(APOLOGETICS_UNITS)).toEqual([]);
+	// Known-bad mutation: one unit's quiz with absolute
+	// words only in the distractors, replicated past the
+	// gate's 100-item floor, reintroduces the asymmetry.
+	const asymmetricUnit = {
+		...UNIT,
+		quiz: UNIT.quiz.map((item) =>
+			item.id === `${UNIT.id}-entry-quiz`
+				? item
+				: {
+						...item,
+						options: item.options.map((_, i) =>
+							i === item.correct
+								? "A measured claim about the evidence here"
+								: "Every part of this is always entirely settled",
+						),
+					},
+		),
+	};
+	expect(
+		quizCueErrors(Array.from({ length: 20 }, () => asymmetricUnit)).join(" "),
+	).toContain("absolute-word rates differ");
+	// Longest-key mutation: the key is always the longest
+	// option, with no absolute words anywhere.
+	const longestKeyUnit = {
+		...UNIT,
+		quiz: UNIT.quiz.map((item) =>
+			item.id === `${UNIT.id}-entry-quiz`
+				? item
+				: {
+						...item,
+						options: item.options.map((_, i) =>
+							i === item.correct
+								? "A measured claim about the evidence, stated with its limits and the reasons that support it"
+								: "A shorter claim",
+						),
+					},
+		),
+	};
+	expect(
+		quizCueErrors(Array.from({ length: 20 }, () => longestKeyUnit)).join(" "),
+	).toContain("longest-or-tied");
 });
 
 test("practice model answers: four distinct sections, limits states a limit, gate fails on known-bad", () => {

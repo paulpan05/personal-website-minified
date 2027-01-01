@@ -761,6 +761,14 @@ function buildLectureSpec(unit) {
     })
   }
 
+  const CHAPTER_SECTION_LABELS = {
+    objection: 'Objections',
+    'biblical-case': 'Bible',
+    evidence: 'Evidence',
+    traditions: 'Traditions',
+    'honest-limits': 'Limits',
+    'how-to-say-it': 'Saying it',
+  }
   const groups = groupBullets(unit)
   // Per-section slide counts/positions for kickers and ids:
   // a group is numbered under the section it starts in.
@@ -783,8 +791,13 @@ function buildLectureSpec(unit) {
     const sectionTitles = sections.map((s) => s.title)
     slides.push({
       id: `${first.section.id}-${gi + 1}`,
+      // Chapter label: short section prefixes so the bullet
+      // heading itself survives the 72-char cap (label/body
+      // audit: full section titles ate the cap and left
+      // chapters like "The strongest objections, answered +
+      // Where traditions differ:…" with no content label).
       chapter: condense(
-        `${sectionTitles.join(' + ')}: ${
+        `${sections.map((s) => CHAPTER_SECTION_LABELS[s.id] ?? s.title).join(' + ')}: ${
           first.bullet.heading ?? first.text
         }`,
         72,
