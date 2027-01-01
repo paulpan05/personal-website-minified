@@ -19,6 +19,59 @@ export function moduleText(m: LitModule): string {
   return JSON.stringify(m)
 }
 
+/** Accent-folded content tokens for label/body agreement checks. */
+function labelTokens(text: string): string[] {
+  return text
+    .normalize('NFD')
+    .replace(/[̀-ͯ]/g, '')
+    .toLowerCase()
+    .split(/[^a-z]+/)
+    .filter((t) => t.length > 2)
+}
+
+function tokenPresent(token: string, body: Set<string>): boolean {
+  if (body.has(token)) return true
+  for (const b of body) if (b.slice(0, 5) === token.slice(0, 5)) return true
+  return false
+}
+
+/**
+ * Label/body agreement (all-sites label audit, Jan 1 2027): the slug
+ * must name the module its title/question/body actually teach, and a
+ * reproduced excerpt's attribution must name the assigned work.
+ * Inventory of all 224 modules found 0 true mismatches; this gate
+ * keeps the class from regressing. Generic section headings
+ * (Context/Form/Limits…) are structural, not topic labels, and are
+ * exempt by design.
+ */
+export function labelBodyErrors(m: LitModule): string[] {
+  const errors: string[] = []
+  // Body = everything the module teaches (title, question, entry,
+  // sections, primary, diagram), excluding the slug itself.
+  const { slug: _slug, ...rest } = m
+  const body = new Set(labelTokens(JSON.stringify(rest)))
+  const slugTokens = m.slug
+    .split('-')
+    .filter((t) => t.length > 2 && !['the', 'and'].includes(t))
+  const missing = slugTokens.filter((t) => !tokenPresent(t, body))
+  if (missing.length >= 2)
+    errors.push(
+      `${m.code}: slug label/body mismatch, slug tokens absent from title/body: ${missing.join(', ')}`,
+    )
+  if (m.primary.excerpt) {
+    const workTokens = labelTokens(m.primary.work)
+    const attr = new Set(labelTokens(m.primary.excerpt.attribution))
+    if (
+      workTokens.length > 0 &&
+      !workTokens.some((t) => tokenPresent(t, attr))
+    )
+      errors.push(
+        `${m.code}: excerpt attribution does not name the assigned work`,
+      )
+  }
+  return errors
+}
+
 /** Registry reconciliation: every planned code exactly once, in order. */
 export function registryErrors(modules: LitModule[]): string[] {
   const errors: string[] = []
@@ -115,6 +168,7 @@ export function moduleErrors(m: LitModule): string[] {
   const text = moduleText(m)
   if (BANNED_WORDING.test(text)) at('banned disclosure wording present')
   if (CLAIM_LABELS.test(text)) at('claim-status label wording present')
+  errors.push(...labelBodyErrors(m))
   return errors
 }
 

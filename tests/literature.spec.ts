@@ -54,6 +54,14 @@ test.describe('literature content gates', () => {
     const badQuiz = structuredClone(good)
     badQuiz.quiz[0].options = ['a', 'a', 'b', 'c']
     expect(moduleErrors(badQuiz).join(' ')).toContain('duplicate options')
+
+    // Label/body agreement: slug naming a different topic than the
+    // module body must fail (all-sites label audit, Jan 1 2027).
+    const badLabel = structuredClone(good)
+    badLabel.slug = 'quantum-chromodynamics-lattice'
+    expect(moduleErrors(badLabel).join(' ')).toContain(
+      'slug label/body mismatch',
+    )
   })
 
   test('quiz cueing measured and bounded', () => {
