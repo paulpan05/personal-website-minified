@@ -309,14 +309,16 @@
    "title": "Saturation vapour pressure curve",
    "kind": "plot",
    "spec": "Computed plot: x-axis temperature -30 to 40 C, y-axis saturation vapour pressure 0-75 hPa from Magnus formula es=6.112*exp(17.67T/(T+243.5)) hPa, second curve over ice below 0 C from Magnus-over-ice es=6.112*exp(22.46T/(T+272.62)) hPa, lower than over water, annotate 23.4 hPa at 20 C, 6.1 at 0 C, Bergeron gap near -15 C shaded. Linear axes.",
-   "alt": "Saturation vapour pressure rises steeply with temperature and is lower over ice than supercooled water."
+   "caption": "Saturation vapour pressure rises steeply with temperature and is lower over ice than supercooled water.",
+   "alt": "Schematic plot figure \u2014 Saturation vapour pressure curve: Saturation vapour pressure rises steeply with temperature and is lower over ice than supercooled water."
   },
   {
    "id": "d2",
    "title": "Droplet to raindrop growth",
    "kind": "plot",
    "spec": "Schematic log-log plot, logarithmic both axes declared: x-axis particle radius 1 micrometre to 3 mm; fall-speed curve through stated approximate points (radius, speed): (10 um, 0.01 m/s), (100 um, 0.7 m/s), (1 mm, 6.5 m/s), (2.5 mm, 9 m/s cap); mass relative to a 10 um-radius droplet = (r/10 um)^3 on second axis; mark cloud droplet 10 um radius, drizzle 100 um, raindrop 1 mm radius, growth regimes condensation, coalescence, Bergeron/aggregation shaded; annotate millionfold mass increase from 10 um to 1 mm radius.",
-   "alt": "Schematic: precipitation requires growth across orders of magnitude in size and fall speed, by coalescence or ice processes."
+   "caption": "Schematic: precipitation requires growth across orders of magnitude in size and fall speed, by coalescence or ice processes. Values are illustrative, not a measured dataset.",
+   "alt": "Schematic plot figure \u2014 Droplet to raindrop growth: Schematic: precipitation requires growth across orders of magnitude in size and fall speed, by coalescence or ice processes."
   }
  ],
  "code": {

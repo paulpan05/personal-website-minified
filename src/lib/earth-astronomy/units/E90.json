@@ -4,7 +4,7 @@
  "title": "Planetary geology interface: Earth among terrestrial planets",
  "half": "earth",
  "sectionId": "earth-j",
- "sectionTitle": "J. Geochemistry, resources, planetary interface, capstone",
+ "sectionTitle": "Geochemistry, resources, planetary interface, capstone",
  "prereqs": [
   "E06",
   "E22",
@@ -307,21 +307,23 @@
    "title": "Terrestrial planet interior profiles",
    "kind": "cross-section",
    "spec": "Five side-by-side radial cross-sections to common scale, radii labelled: Mercury 2440 km with core ~2000 km, Venus 6052 km core ~3200 km, Earth 6371 km core 3480 km, Mars 3390 km core ~1650-1700 km (2023 InSight reanalyses, revised down from earlier ~1830 km estimates), Moon 1737 km core ~330 km. Colour core, mantle, crust (crust exaggerated, noted). Annotate core fraction and presence or absence of active dynamo and plate tectonics.",
-   "alt": "Core fraction and size vary widely among terrestrial planets, shaping cooling, dynamos, and tectonic style."
+   "caption": "Core fraction and size vary widely among terrestrial planets, shaping cooling, dynamos, and tectonic style.",
+   "alt": "Schematic cross-section figure \u2014 Terrestrial planet interior profiles: Core fraction and size vary widely among terrestrial planets, shaping cooling, dynamos, and tectonic style."
   },
   {
    "id": "d2",
    "title": "Surface age and resurfacing comparison",
    "kind": "timeline",
    "spec": "Timeline chart, x-axis time from 4.5 billion years ago to present, one row per body (Moon, Mercury, Mars, Venus, Earth). Bars show main volcanic resurfacing intervals and crater-retention age of typical terrain: Moon maria 3.9-3.1 Ga, Mercury plains ~3.8 Ga, Mars highlands >3.7 Ga with young Tharsis flows, Venus surface ~0.3-0.8 Ga, Earth oceanic crust <0.2 Ga with continental nuclei to 4.0 Ga. Log or broken axis declared if used; linear preferred.",
-   "alt": "Small bodies preserve ancient surfaces, Venus was resurfaced within the last billion years, and Earth's ocean floor is younger than 200 million years."
+   "caption": "Small bodies preserve ancient surfaces, Venus was resurfaced within the last billion years, and Earth's ocean floor is younger than 200 million years.",
+   "alt": "Schematic timeline figure \u2014 Surface age and resurfacing comparison: Small bodies preserve ancient surfaces, Venus was resurfaced within the last billion years, and Earth's ocean floor is younger than 200 million years."
   }
  ],
  "code": null,
- "codeNaReason": "Identification and interpretation unit: comparative planetary geology from remote-sensing evidence; computation is not the method, per registry code n/a for E90.",
+ "codeNaReason": "Identification and interpretation unit: comparative planetary geology from remote-sensing evidence; computation is not the method.",
  "practice": {
   "title": "Interpreting planetary surface evidence",
-  "prompt": "You are given these pinned observations. Body A: heavily cratered highlands, valley networks and a delta in an ancient crater lake, hydrated clays, thin carbon dioxide atmosphere near 0.006 bar, giant shield volcano. Body B: radar-smooth volcanic plains, about one thousand randomly distributed craters, coronae, atmosphere near 92 bar carbon dioxide, surface near 464 \u00b0C, no plate boundaries detected. Body C: basalt plains filling impact basins dated by samples at 3.9\u20133.1 billion years, no atmosphere, ancient cratered highlands. (a) Identify each body. (b) For each, state its tectonic regime and one line of evidence. (c) Order the three by typical surface age, oldest to youngest, allowing two to be judged comparable where their age ranges overlap, with reasoning. (d) State one major uncertainty in your interpretation.",
+  "prompt": "You are given these given observations. Body A: heavily cratered highlands, valley networks and a delta in an ancient crater lake, hydrated clays, thin carbon dioxide atmosphere near 0.006 bar, giant shield volcano. Body B: radar-smooth volcanic plains, about one thousand randomly distributed craters, coronae, atmosphere near 92 bar carbon dioxide, surface near 464 \u00b0C, no plate boundaries detected. Body C: basalt plains filling impact basins dated by samples at 3.9\u20133.1 billion years, no atmosphere, ancient cratered highlands. (a) Identify each body. (b) For each, state its tectonic regime and one line of evidence. (c) Order the three by typical surface age, oldest to youngest, allowing two to be judged comparable where their age ranges overlap, with reasoning. (d) State one major uncertainty in your interpretation.",
   "checker": {
    "type": "rubric"
   },

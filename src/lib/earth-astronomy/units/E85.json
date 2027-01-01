@@ -4,7 +4,7 @@
  "title": "Attribution: forcings, fingerprints, detection",
  "half": "earth",
  "sectionId": "earth-i",
- "sectionTitle": "I. Climate system, paleoclimate, modern change",
+ "sectionTitle": "Climate system, paleoclimate, modern change",
  "prereqs": [
   "E79",
   "E84"
@@ -297,7 +297,7 @@
      ],
      "sourceRefs": [
       {
-       "sourceId": "ipcc-ar6",
+       "sourceId": "ipcc-ar6-synthesis",
        "locator": "AR6 Synthesis Report 2023, scope and assessment process"
       }
      ]
@@ -311,14 +311,16 @@
    "title": "Forcing budget 1750\u20132019",
    "kind": "budget",
    "spec": "Horizontal bar chart, x-axis effective radiative forcing in W m\u207b\u00b2 from \u22122.5 to +4.5. Bars (IPCC AR6 assessed 1750\u20132019 values): well-mixed greenhouse gases +3.32, ozone +0.47, stratospheric water vapour +0.05, aerosols \u22121.06 with whiskers \u22121.7 to \u22120.4, land-use albedo \u22120.20, light-absorbing particles on snow and ice +0.08, contrails and aviation cirrus +0.06, net human +2.72 with whiskers +1.96 to +3.48. Component bars sum to the net bar. Zero line emphasised; annotate that aerosol cooling offsets about one third of greenhouse-gas forcing.",
-   "alt": "Well-mixed greenhouse gases add +3.32 watts per square metre and aerosols offset about a third of greenhouse forcing, leaving net human forcing near +2.72 watts per square metre."
+   "caption": "Well-mixed greenhouse gases add +3.32 watts per square metre and aerosols offset about a third of greenhouse forcing, leaving net human forcing near +2.72 watts per square metre.",
+   "alt": "Schematic budget figure \u2014 Forcing budget 1750\u20132019: Well-mixed greenhouse gases add +3.32 watts per square metre and aerosols offset about a third of greenhouse forcing, leaving net human forcing near +2.72 watts per square metre."
   },
   {
    "id": "d2",
    "title": "Vertical fingerprint of greenhouse forcing",
    "kind": "profile",
    "spec": "Line plot, x-axis temperature trend in \u00b0C per decade from \u22120.6 to +0.4, y-axis altitude 0\u201350 km. Two computed schematic series anchored to assessed patterns: greenhouse-gas response warming +0.2 \u00b0C/decade in troposphere crossing zero near 12 km to \u22120.5 \u00b0C/decade in mid-stratosphere; solar-brightening response positive at all heights. Mark tropopause; label as schematic pattern, not a single dataset.",
-   "alt": "Greenhouse forcing warms below and cools above the tropopause, while solar brightening would warm both layers \u2014 the observed pattern matches greenhouse forcing."
+   "caption": "Greenhouse forcing warms below and cools above the tropopause, while solar brightening would warm both layers \u2014 the observed pattern matches greenhouse forcing. Schematic figure with illustrative values, not a measured dataset.",
+   "alt": "Schematic profile figure \u2014 Vertical fingerprint of greenhouse forcing: Greenhouse forcing warms below and cools above the tropopause, while solar brightening would warm both layers \u2014 the observed pattern matches greenhouse forcing."
   }
  ],
  "code": {
@@ -328,8 +330,8 @@
   "explanation": "The assessed forcing components sum to the AR6 net human forcing of +2.72 W/m\u00b2. Held fixed, that forcing would eventually produce about 2.08 \u00b0C of equilibrium warming at the best-estimate sensitivity of 3 \u00b0C (1.73 \u00b0C at ECS 2.5 \u00b0C, 2.77 \u00b0C at ECS 4 \u00b0C). The assessed realised human-caused warming of 1.07 \u00b0C is only about half the equilibrium value because forcing grew gradually and the ocean is still taking up heat; that gap is the unrealised commitment, not a fitted reduction factor."
  },
  "practice": {
-  "title": "Fingerprint scaling from pinned pattern data",
-  "prompt": "A fingerprint regression uses these pinned values: observed global warming 1970\u20132019 = 0.95 \u00b0C; model response to greenhouse gases alone = 1.25 \u00b0C; model response to aerosols alone = \u22120.42 \u00b0C; model response to natural forcing alone = 0.02 \u00b0C. (a) Compute the combined modelled warming. (b) Compute the residual (observed minus combined). (c) State whether the residual is large or small compared with a stated internal-variability standard deviation of 0.08 \u00b0C, and what that implies for attribution.",
+  "title": "Fingerprint scaling from given pattern data",
+  "prompt": "A fingerprint regression uses these given values: observed global warming 1970\u20132019 = 0.95 \u00b0C; model response to greenhouse gases alone = 1.25 \u00b0C; model response to aerosols alone = \u22120.42 \u00b0C; model response to natural forcing alone = 0.02 \u00b0C. (a) Compute the combined modelled warming. (b) Compute the residual (observed minus combined). (c) State whether the residual is large or small compared with a stated internal-variability standard deviation of 0.08 \u00b0C, and what that implies for attribution.",
   "checker": {
    "type": "numeric",
    "expected": 0.85,

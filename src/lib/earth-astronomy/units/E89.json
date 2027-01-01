@@ -4,7 +4,7 @@
  "title": "Earth resources: ore, fossil-fuel, geothermal geology",
  "half": "earth",
  "sectionId": "earth-j",
- "sectionTitle": "J. Geochemistry, resources, planetary interface, capstone",
+ "sectionTitle": "Geochemistry, resources, planetary interface, capstone",
  "prereqs": [
   "E14",
   "E16",
@@ -313,14 +313,16 @@
    "title": "Porphyry copper system cross-section",
    "kind": "cross-section",
    "spec": "Cross-section 0-6 km wide, 0-4 km deep, north arrow and scale bar. Central porphyry intrusion stock, surrounding potassic alteration core with 0.5% Cu grade shell, phyllic halo, propylitic outer zone, stockwork veining density decreasing outward, volcanic edifice above, water table and supergene enrichment blanket near surface. Annotate fluid exsolution from magma and precipitation on cooling.",
-   "alt": "A shallow intrusion exsolves metal-bearing fluid that veins and alters a large rock volume, creating low-grade, high-tonnage copper ore."
+   "caption": "A shallow intrusion exsolves metal-bearing fluid that veins and alters a large rock volume, creating low-grade, high-tonnage copper ore.",
+   "alt": "Schematic cross-section figure \u2014 Porphyry copper system cross-section: A shallow intrusion exsolves metal-bearing fluid that veins and alters a large rock volume, creating low-grade, high-tonnage copper ore."
   },
   {
    "id": "d2",
    "title": "Grade-tonnage and reserve-resource relation",
    "kind": "plot",
    "spec": "Dual plot: left, tonnage (Mt, log scale declared) versus cutoff grade (% Cu, 0.1-1.0) computed from a lognormal grade distribution with median 0.35% and total 2000 Mt; right, nested boxes showing resource inventory containing indicated and measured subsets and the smaller reserve subset after economic filters. Annotate that raising cutoff raises grade and lowers tonnage.",
-   "alt": "Higher cutoff grades mean higher average grade but lower tonnage, and reserves are the economically filtered subset of resources."
+   "caption": "Higher cutoff grades mean higher average grade but lower tonnage, and reserves are the economically filtered subset of resources.",
+   "alt": "Schematic plot figure \u2014 Grade-tonnage and reserve-resource relation: Higher cutoff grades mean higher average grade but lower tonnage, and reserves are the economically filtered subset of resources."
   }
  ],
  "code": {
@@ -330,8 +332,8 @@
   "explanation": "Integrating the Arps decline curve to the 50 bbl/day economic limit gives a 156-month life and 0.86 MMbbl recoverable at b = 0.8. The exponent dominates the estimate: b = 0.5 gives 87 months and 0.59 MMbbl, while b = 1.2 gives 369 months and 1.56 MMbbl, which is why early estimates with unconstrained b are unreliable."
  },
  "practice": {
-  "title": "Reserve estimate from pinned deposit data",
-  "prompt": "Pinned data: an orebody contains 400 Mt at average grade 0.60% Cu above a 0.30% cutoff. Metallurgical recovery is 85%. Of the total resource, 60% is classified measured plus indicated, and economic filters (price, permits, costs) pass 75% of that classified portion as reserves. (a) Compute contained copper metal in Mt. (b) Compute recoverable copper if all resource were mined. (c) Compute reserve tonnage in Mt and its contained copper assuming the same grade. (d) State why reserve metal is far less than contained metal.",
+  "title": "Reserve estimate from given deposit data",
+  "prompt": "Given data: an orebody contains 400 Mt at average grade 0.60% Cu above a 0.30% cutoff. Metallurgical recovery is 85%. Of the total resource, 60% is classified measured plus indicated, and economic filters (price, permits, costs) pass 75% of that classified portion as reserves. (a) Compute contained copper metal in Mt. (b) Compute recoverable copper if all resource were mined. (c) Compute reserve tonnage in Mt and its contained copper assuming the same grade. (d) State why reserve metal is far less than contained metal.",
   "checker": {
    "type": "numeric",
    "expected": 180,

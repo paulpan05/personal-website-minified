@@ -4,7 +4,7 @@
  "title": "Orbital forcing, glacial–interglacial cycles",
  "half": "earth",
  "sectionId": "earth-i",
- "sectionTitle": "I. Climate system, paleoclimate, modern change",
+ "sectionTitle": "Climate system, paleoclimate, modern change",
  "prereqs": [
   "E57",
   "E81"
@@ -309,14 +309,16 @@
    "title": "Orbital parameters and insolation",
    "kind": "plot",
    "spec": "Stacked time series past 500 ka: eccentricity 0-0.06, obliquity 22-24.5 deg, precession index, and 65N summer insolation 430-550 W/m2; annotate periods 100/41/23 ka. Linear axes, time reversed toward present.",
-   "alt": "Three orbital rhythms combine to vary northern summer insolation by tens of watts per square metre."
+   "caption": "Three orbital rhythms combine to vary northern summer insolation by tens of watts per square metre.",
+   "alt": "Schematic plot figure — Orbital parameters and insolation: Three orbital rhythms combine to vary northern summer insolation by tens of watts per square metre."
   },
   {
    "id": "d2",
    "title": "Ice volume sawtooth",
    "kind": "plot",
    "spec": "Benthic isotope / sea-level curve past 800 ka: sea level 0 to -130 m, slow falls over ~90 ka and rapid rises at terminations, glacial maxima labelled; carbon dioxide 190-280 ppm secondary axis.",
-   "alt": "Ice volume grows slowly and collapses rapidly, with carbon dioxide tracking glacial state."
+   "caption": "Ice volume grows slowly and collapses rapidly, with carbon dioxide tracking glacial state.",
+   "alt": "Schematic plot figure — Ice volume sawtooth: Ice volume grows slowly and collapses rapidly, with carbon dioxide tracking glacial state."
   }
  ],
  "code": {

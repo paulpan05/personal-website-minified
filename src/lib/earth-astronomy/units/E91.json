@@ -4,7 +4,7 @@
  "title": "Capstone: observation, models, uncertainty, data investigation",
  "half": "earth",
  "sectionId": "earth-j",
- "sectionTitle": "J. Geochemistry, resources, planetary interface, capstone",
+ "sectionTitle": "Geochemistry, resources, planetary interface, capstone",
  "prereqs": [
   "E03"
  ],
@@ -15,7 +15,7 @@
  "entry": {
   "invitation": "You now have mechanisms, data sources, and quantitative tools. This capstone asks you to combine them into one investigation whose conclusions a sceptical reader could check.",
   "whyItMatters": "Earth science advances through investigations that survive scrutiny: stated questions, traceable data, propagated uncertainty, and conclusions matched to evidence. Practising that full chain — including its failure modes — is the difference between knowing results and being able to produce them.",
-  "shortAnswer": "Start with a question narrow enough to test, such as whether a tide gauge shows accelerating sea-level rise, and state in advance what evidence would change your mind. Choose primary data — gauge records, satellite products, reanalysis, catalogues — and record provenance: product, version, access date, and known biases. Clean data transparently, documenting gaps, datum shifts, and homogenisation (adjusting a record for station moves and instrument changes so it is comparable over time) rather than silently editing. Analyse with a method matched to the data structure, accounting for autocorrelation, seasonality, and nonstationarity where they occur. Propagate uncertainty from measurement error through sampling and model choice, using resampling or Monte Carlo where analytic formulas fail. Validate against independent data or held-out periods, and test sensitivity to reasonable alternative choices. Report the result with its uncertainty, the choices that matter, and the conclusions the data cannot support. A reproducible pipeline — scripted from raw download to figure — lets others verify every step, which is the standard this capstone assesses.",
+  "shortAnswer": "Start with a question narrow enough to test, such as whether a tide gauge shows accelerating sea-level rise, and state in advance what evidence would change your mind. Choose primary data — gauge records, satellite products, reanalysis, catalogues — and record provenance: product, version, access date, and known biases. Clean data transparently, documenting gaps, datum shifts, and homogenisation (adjusting a record for station moves and instrument changes so it is comparable over time) rather than silently editing. Analyse with a method matched to the data structure, diagnosing residual dependence, seasonality, and nonstationarity where they occur, and justifying the covariance or resampling model used. Propagate uncertainty from measurement error through sampling and model choice, using resampling or Monte Carlo where analytic formulas fail. Validate against independent data or held-out periods, and test sensitivity to reasonable alternative choices. Report the result with its uncertainty, the choices that matter, and the conclusions the data cannot support. A reproducible pipeline — scripted from raw download to figure — lets others verify every step, which is the standard this capstone assesses.",
   "canSay": [
    "A testable question states in advance what evidence would change the conclusion.",
    "Data provenance — product, version, access date, biases — is part of the result.",
@@ -48,7 +48,7 @@
   },
   {
    "id": "C05",
-   "claim": "Autocorrelation and seasonality reduce the effective sample size, so ignoring them overstates trend significance."
+   "claim": "Persistent positive autocorrelation reduces effective sample size and, if ignored, overstates trend significance; the correct standard error depends on the covariance structure, sampling, and estimator."
   },
   {
    "id": "C06",
@@ -151,7 +151,7 @@
      ]
     },
     {
-     "text": "Earth data are autocorrelated: this year's temperature, discharge, or sea level resembles last year's. Ignoring autocorrelation overstates effective sample size and makes trends look far more significant than they are. A least-squares trend line — the line minimising the sum of squared residuals — still gives a usable slope estimate, but its naive standard error is too small. Remedies include pre-whitening (removing the fitted autocorrelation before testing), block bootstrap, and effective-sample-size corrections; the honest standard error is usually the larger one.",
+     "text": "Earth data are often autocorrelated: this year's temperature, discharge, or sea level resembles last year's. Diagnose the residual dependence rather than assuming its effect: persistent positive autocorrelation reduces the effective sample size, so a naive standard error that assumes independence is too small and trends look more significant than they are — but autocorrelation in general guarantees no particular direction, and the correct standard error depends on the covariance structure, the sampling, and the estimator. A least-squares trend line — the line minimising the sum of squared residuals — still gives a usable slope estimate under stated assumptions. Remedies include modelling the covariance explicitly, pre-whitening (removing the fitted autocorrelation before testing), block bootstrap, and effective-sample-size corrections; choose among them by how well the dependence model matches the residuals and report sensitivity across reasonable choices — never by picking whichever standard error is largest, which is not a valid statistical principle.",
      "claimIds": [
       "C05"
      ],
@@ -167,7 +167,7 @@
      ]
     },
     {
-     "text": "Seasonality, diurnal cycles, and known oscillations such as the El Niño–Southern Oscillation (ENSO) must be modelled or removed before trend estimation, or they leak into the trend depending on endpoints. Choosing start and end dates at oscillation peaks or troughs can double or halve an apparent trend — a sensitivity every report should display, not hide.",
+     "text": "Seasonality, diurnal cycles, and known oscillations such as the El Niño–Southern Oscillation (ENSO) need a stated treatment in trend estimation: modelling or removing them changes the quantity being estimated — an ENSO-removed trend is a different estimand from the trend of the observed series, and removal can strip physically relevant variability — so specify the estimand first, justify the choice, and show sensitivity to it. Left unaddressed, such oscillations also leak into the trend depending on endpoints. Choosing start and end dates at oscillation peaks or troughs can double or halve an apparent trend — a sensitivity every report should display, not hide.",
      "claimIds": [
       "C05"
      ],
@@ -210,7 +210,7 @@
      ]
     },
     {
-     "text": "Monte Carlo propagation draws plausible values of uncertain inputs from stated distributions, runs the analysis many times, and reports the output distribution. Bootstrap resampling does the same for sampling uncertainty by resampling the data itself, preserving autocorrelation if blocks are resampled. Both make assumptions explicit and testable, unlike a single error bar of unknown origin.",
+     "text": "Monte Carlo propagation draws plausible values of uncertain inputs from stated distributions, runs the analysis many times, and reports the output distribution. Bootstrap resampling does the same for sampling uncertainty by resampling the data itself; block resampling preserves short-range dependence only if blocks are long enough to span the correlation range, and it assumes the resampled stretches are exchangeable — roughly, stationarity — so block length and stationarity assumptions belong in the report, with sensitivity shown across reasonable block lengths. Both make assumptions explicit and testable, unlike a single error bar of unknown origin.",
      "claimIds": [
       "C07"
      ],
@@ -289,16 +289,11 @@
      ]
     },
     {
-     "text": "The capstone assessment weights method over topic: question quality, provenance, cleaning documentation, uncertainty propagation, validation, sensitivity, visualisation honesty, and reproducibility. A modest question answered defensibly outranks an ambitious claim resting on untraceable data — the standard applied throughout this course, now applied to your own work.",
+     "text": "This course's own capstone assessment policy — a course policy, not an external standard — weights method over topic: question quality, provenance, cleaning documentation, uncertainty propagation, validation, sensitivity, visualisation honesty, and reproducibility. A modest question answered defensibly outranks an ambitious claim resting on untraceable data — the standard applied throughout this course, now applied to your own work.",
      "claimIds": [
       "C11"
      ],
-     "sourceRefs": [
-      {
-       "sourceId": "ipcc-ar6",
-       "locator": "AR6 WG1 ch. 1, uncertainty guidance and communication"
-      }
-     ]
+     "sourceRefs": []
     }
    ]
   }
@@ -309,21 +304,23 @@
    "title": "Investigation workflow with uncertainty entry points",
    "kind": "timeline",
    "spec": "Flow diagram left to right: question and decision rule, data selection with provenance, documented cleaning, analysis matched to data structure, uncertainty propagation, validation and sensitivity, reporting with limits. Beneath each stage, annotate the uncertainty entering there (measurement, sampling, structural) and the artefact produced (protocol, data log, script, figure). Feedback arrow from sensitivity back to question refinement.",
-   "alt": "Each investigation stage adds a named uncertainty and produces a checkable artefact, ending in a reported result with stated limits."
+   "caption": "Each investigation stage adds a named uncertainty and produces a checkable artefact, ending in a reported result with stated limits.",
+   "alt": "Schematic timeline figure — Investigation workflow with uncertainty entry points: Each investigation stage adds a named uncertainty and produces a checkable artefact, ending in a reported result with stated limits."
   },
   {
    "id": "d2",
    "title": "Synthetic trend estimate with honest uncertainty",
    "kind": "plot",
-   "spec": "Line plot of a synthetic series (invented for illustration, not observations), x-axis year 1970-2020, y-axis sea-level anomaly in mm relative to 1993-2012 mean, range -140 to +100. Annual-mean synthetic series computed as 3.0 mm/yr trend plus AR(1) noise phi=0.6, sd 12 mm, seed fixed. Overlay fitted trend with 95% confidence band computed with autocorrelation correction (about ±11 mm at the ends of the record), and dashed naive band ignoring autocorrelation (about ±6 mm at the ends), visibly narrower. Annotate that the series is synthetic, and both slopes and intervals.",
-   "alt": "Synthetic annual series: accounting for autocorrelation widens the trend confidence band substantially; the naive band overstates significance."
+   "spec": "Line plot of a synthetic series (invented for illustration, not observations), x-axis year 1970-2020, y-axis sea-level anomaly in mm relative to 1993-2012 mean, range -140 to +100. Annual-mean synthetic series computed as 3.0 mm/yr trend plus AR(1) noise phi=0.6, sd 12 mm, seed fixed. Overlay fitted trend with 95% confidence band computed with autocorrelation correction (about ±11 mm at the ends of the record), and dashed naive band ignoring autocorrelation (about ±6 mm at the ends), visibly narrower. The series is synthetic; both slopes and intervals are shown.",
+   "caption": "Synthetic annual series (invented for illustration, not observations): with the positively autocorrelated noise used here, an autocorrelation-aware trend interval is wider than the naive independence-based band, which overstates significance for this covariance structure.",
+   "alt": "Schematic plot figure — Synthetic trend estimate with honest uncertainty: Synthetic annual series: accounting for autocorrelation widens the trend confidence band substantially; the naive band overstates significance."
   }
  ],
  "code": {
   "language": "python",
   "title": "End-to-end pipeline: trend with bootstrap uncertainty",
-  "code": "import random, statistics\nrandom.seed(42)\n# Synthetic annual series: trend + autocorrelated noise (seeded, invented data)\nyears = list(range(1970, 2021))\nnoise, series = 0.0, []\nfor i in range(len(years)):\n    noise = 0.6 * noise + random.gauss(0, 10)\n    series.append(3.0 * i + noise)          # mm, true trend 3 mm/yr\ndef slope(xs, ys):\n    mx, my = statistics.mean(xs), statistics.mean(ys)\n    num = sum((x - mx) * (v - my) for x, v in zip(xs, ys))\n    den = sum((x - mx) ** 2 for x in xs)\n    return num / den\nfit = slope(years, series)\nprint(f'Fitted trend: {fit:.2f} mm/yr (true 3.00)')\n# Block bootstrap (block = 5 yr) preserves autocorrelation\nresid = [v - fit * i for i, v in enumerate(series)]\nblocks = [resid[i:i + 5] for i in range(0, len(resid) - 4, 5)]\nslopes = []\nfor _ in range(1000):\n    sample = [v for b in random.choices(blocks, k=11) for v in b][:len(years)]\n    synth = [fit * i + s for i, s in enumerate(sample)]\n    slopes.append(slope(years, synth))\nslopes.sort()\nprint(f'95% bootstrap interval: {slopes[25]:.2f} to {slopes[974]:.2f} mm/yr')",
-  "explanation": "The scripted pipeline fits 2.97 mm/yr to a seeded synthetic record whose true trend is 3.00 mm/yr, and the 5-year block bootstrap gives a 95 percent interval of 2.68 to 3.27 mm/yr, which contains the true value. Preserving autocorrelation in the resampling is what makes that interval honest; it is the reproducible pattern expected in the capstone project."
+  "code": "import random, statistics\nrandom.seed(42)\n# Synthetic annual series: trend + autocorrelated noise (seeded, invented data)\nyears = list(range(1970, 2021))\nnoise, series = 0.0, []\nfor i in range(len(years)):\n    noise = 0.6 * noise + random.gauss(0, 10)\n    series.append(3.0 * i + noise)          # mm, true trend 3 mm/yr\ndef slope(xs, ys):\n    mx, my = statistics.mean(xs), statistics.mean(ys)\n    num = sum((x - mx) * (v - my) for x, v in zip(xs, ys))\n    den = sum((x - mx) ** 2 for x in xs)\n    return num / den\nfit = slope(years, series)\nprint(f'Fitted trend: {fit:.2f} mm/yr (true 3.00)')\n# Block bootstrap (block = 10 yr) preserves autocorrelation\nresid = [v - fit * i for i, v in enumerate(series)]\nblocks = [resid[i:i + 10] for i in range(0, len(resid) - 9, 10)]\nslopes = []\nfor _ in range(1000):\n    sample = [v for b in random.choices(blocks, k=6) for v in b][:len(years)]\n    synth = [fit * i + s for i, s in enumerate(sample)]\n    slopes.append(slope(years, synth))\nslopes.sort()\nprint(f'95% bootstrap interval: {slopes[25]:.2f} to {slopes[974]:.2f} mm/yr')",
+  "explanation": "The scripted pipeline fits 2.97 mm/yr to a seeded synthetic record whose true trend is 3.00 mm/yr, and the 10-year block bootstrap gives a 95 percent interval of 2.66 to 3.30 mm/yr, which contains the true value. Even so, that interval is probably too narrow: with AR(1) noise at φ = 0.6 the true sampling spread of the slope is about ±0.43 mm/yr, and block length, block count, and residual estimation all move the bootstrap width, so report sensitivity across block lengths rather than one interval as exact; it is the reproducible pattern expected in the capstone project."
  },
  "practice": {
   "title": "Capstone investigation proposal and mini-analysis",
@@ -402,7 +399,7 @@
   {
    "id": "k5",
    "front": "How does autocorrelation affect trend significance?",
-   "back": "Correlated years carry less independent information, so effective sample size falls and honest standard errors grow larger.",
+   "back": "Persistent positive correlation means years carry less independent information, so effective sample size falls and independence-based standard errors are too small; the correct error depends on the covariance structure, sampling, and estimator, and is not chosen by size.",
    "claimIds": [
     "C05"
    ],
@@ -430,7 +427,7 @@
   {
    "id": "k7",
    "front": "Monte Carlo versus bootstrap: what does each resample?",
-   "back": "Monte Carlo draws uncertain inputs from stated distributions; bootstrap resamples the data itself, in blocks to preserve autocorrelation.",
+   "back": "Monte Carlo draws uncertain inputs from stated distributions; bootstrap resamples the data itself, in blocks whose length must span the dependence range to preserve autocorrelation, under stationarity assumptions that should be stated and varied.",
    "claimIds": [
     "C07"
    ],
@@ -550,7 +547,7 @@
   },
   {
    "id": "q4",
-   "question": "Ignoring autocorrelation in a trend test typically:",
+   "question": "Ignoring persistent positive autocorrelation in a trend test typically:",
    "options": [
     "Biases the fitted slope strongly toward zero",
     "Removes seasonality from the record fully",
@@ -558,7 +555,7 @@
     "Makes significance look stronger than it is"
    ],
    "answerIndex": 3,
-   "explanation": "Effective sample size is overstated, shrinking error bars.",
+   "explanation": "With persistent positive autocorrelation, effective sample size is overstated and error bars shrink; diagnose the residual dependence and justify the covariance or resampling model rather than picking the largest error.",
    "claimIds": [
     "C05"
    ],
@@ -571,15 +568,15 @@
   },
   {
    "id": "q5",
-   "question": "Reporting only regression standard error understates uncertainty because it omits which pair of components?",
+   "question": "A regression slope's standard error estimates sampling uncertainty under the model's assumptions. Reporting it alone as the total uncertainty understates the total because it omits which pair of components?",
    "options": [
     "Units conversion and rounding of the slope",
-    "Sampling and structural uncertainty components",
+    "Systematic measurement error and structural (model-choice) uncertainty",
     "Baseline choice and axis scaling in figures",
-    "Instrument calibration and station siting errors"
+    "The sampling variability of the slope itself"
    ],
    "answerIndex": 1,
-   "explanation": "Sampling and structural terms often dominate total uncertainty; the regression standard error covers only fit error under its assumptions.",
+   "explanation": "The standard error is an estimate of sampling uncertainty given the model; it does not include systematic measurement errors (calibration, siting, homogenisation) or structural uncertainty from model and processing choices, which often dominate the total.",
    "claimIds": [
     "C06"
    ],
@@ -657,7 +654,7 @@
  "sources": [
   {
    "sourceId": "ipcc-ar6",
-   "note": "Uncertainty guidance, attribution logic, and assessment method."
+   "note": "WG1 uncertainty guidance, attribution logic, and assessment method (the capstone grading weights are this course’s own policy)"
   },
   {
    "sourceId": "noaa-ncei",
