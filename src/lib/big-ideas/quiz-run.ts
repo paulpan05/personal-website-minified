@@ -161,7 +161,7 @@ export function resolveQuizRun<L extends QuizPoolLesson>(args: {
   if (scope !== 'daily' || saved.day !== today) return freshRun(draw)
 
   if (saved.itemKeys && saved.itemKeys.length > 0) {
-    const byKey = new Map<string, QuizEntry>()
+    const byKey = new Map<string, QuizEntry<L>>()
     for (const registryLesson of registry) {
       for (const item of registryLesson.quiz) {
         byKey.set(questionKey(registryLesson.id, item.id), {
@@ -170,7 +170,7 @@ export function resolveQuizRun<L extends QuizPoolLesson>(args: {
         })
       }
     }
-    const snapshot: QuizEntry[] = []
+    const snapshot: QuizEntry<L>[] = []
     for (const key of saved.itemKeys) {
       const entry = byKey.get(key)
       if (!entry) return freshRun(draw)

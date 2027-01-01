@@ -10,7 +10,10 @@ import {
   loadApologeticsGlossary,
   type GlossaryTerm,
 } from '@/lib/apologetics/glossary'
-import { apologeticsLectureFor } from '@/lib/apologetics/lecture'
+import {
+  apologeticsLectureFor,
+  type ApologeticsLectureEntry,
+} from '@/lib/apologetics/lecture'
 import {
   START_HERE,
   apologeticsCardPool,
@@ -120,7 +123,7 @@ export async function apologeticsObjectionData(): Promise<{
 
 export interface ApologeticsUnitExtras {
   trackTitle: string
-  lecture: Awaited<ReturnType<typeof apologeticsLectureFor>> | null
+  lecture: ApologeticsLectureEntry | null
   glossaryTerms: GlossaryTerm[]
   bsb: ApologeticsBsbData
 }

@@ -171,13 +171,14 @@ export async function WritingIndex({ host }: { host: string }) {
 	);
 }
 
-export function WritingArticle({
+export async function WritingArticle({
 	host,
 	piece,
 }: {
 	host: string;
 	piece: WritingPiece;
 }) {
+	const { terms } = await loadWritingSeries();
 	const homeHref = writingHomeHref(host);
 	const { previous, next } = writingNeighbors(piece);
 	const anchor = WRITING_PIECES.find(
@@ -197,7 +198,9 @@ export function WritingArticle({
 	);
 	const related = relatedSlugs
 		.map((slug) => findWritingPiece(slug))
-		.filter((p) => p?.status === "published");
+		.filter(
+			(p): p is NonNullable<typeof p> => p?.status === "published",
+		);
 	return (
 		<>
 			<SkipLink />

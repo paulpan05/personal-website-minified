@@ -19,12 +19,13 @@ import {
 	economicsSectionRoute,
 } from "../src/lib/economics/sections";
 import { ECONOMICS_CONTENT_PIN, ECONOMICS_COUNTS } from "../src/lib/economics/manifest";
+import type { EconomicsSectionContent } from "../src/lib/economics/unit-data";
 import { citationReport } from "../src/lib/study/citations";
 import { parseLectureKey } from "../src/lib/study/lecture-logic";
 import { parseMetadataKey } from "../src/lib/study/lectures";
 // Section corpora ship as static assets (public/economics-content/),
 // loaded server-side via the ASSETS binding — never imported.
-const loadSection = (nn: string) =>
+const loadSection = (nn: string): EconomicsSectionContent =>
   JSON.parse(
     readFileSync(
       join(process.cwd(), `public/economics-content/section-${nn}.json`),

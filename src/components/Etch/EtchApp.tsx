@@ -249,7 +249,7 @@ export function EtchHome() {
     Number(ctx?.state.settings[`big-ideas.resume.${lesson.id}`] ?? 0)
   const nextLesson =
     lessons.find(
-      (l) => !done.has(l.id) && resumeOf(l) > 0 && resumeOf(l) < l.cards.length,
+      (l) => !done.has(l.id) && resumeOf(l) > 0 && resumeOf(l) < l.cards,
     ) ??
     lessons.find((l) => !done.has(l.id)) ??
     lessons[0]
