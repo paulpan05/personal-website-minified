@@ -1,6 +1,7 @@
 import type { MetadataRoute } from 'next'
 import { headers } from 'next/headers'
 import {
+  isBiologyHost,
   isArtHost,
   isCookingHost,
   isEtchHost,
@@ -32,14 +33,7 @@ export default async function robots(): Promise<MetadataRoute.Robots> {
   if (isTravelHost(host)) {
     return { rules: { userAgent: '*', disallow: '/' } }
   }
-  if (
-    isEtchHost(host) ||
-    isCookingHost(host) ||
-    isHistoryHost(host) ||
-    isMathHost(host) ||
-    isLiteratureHost(host) ||
-    isArtHost(host)
-  ) {
+  if (isEtchHost(host) || isCookingHost(host) || isHistoryHost(host) || isMathHost(host) || isBiologyHost(host) || isLiteratureHost(host) || isArtHost(host)) {
     // Etch/Cooking are public-but-noindex: crawling allowed so the
     // per-page noindex is seen; no sitemap advertised.
     return { rules: { userAgent: '*', allow: '/' } }

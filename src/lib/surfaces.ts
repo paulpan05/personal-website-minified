@@ -58,6 +58,13 @@ export function publicSurfacesForHost(host: string): PublicSurface[] {
 			audience: "For self-learners and engineers building real fluency.",
 		},
 		{
+			label: "Biology",
+			href: site.biologyHref,
+			blurb:
+				"College biology from molecules to ecosystems: mechanism-first units with diagrams, flashcards, quiz, practice, and lectures.",
+			audience: "For self-learners studying biology at college depth.",
+		},
+		{
 			label: "Literature",
 			href: site.literatureHref,
 			blurb:

@@ -5,6 +5,7 @@ import { authAppName, authSurface } from '@/lib/study/auth-surface'
 import { assertAuthHost } from '@/lib/study/host-guard'
 import {
   apologeticsHomeHref,
+  biologyBaseHref,
   etchHomeHref,
   historyHomeHref,
   isWritingHost,
@@ -134,6 +135,8 @@ export default async function Page() {
           ? etchHomeHref(host)
           : surface === 'apologetics'
             ? apologeticsHomeHref(host)
+            : surface === 'biology'
+              ? biologyBaseHref(host)
             : surface === 'history'
               ? historyHomeHref(host)
             : surface === 'literature'
@@ -147,6 +150,8 @@ export default async function Page() {
             ? 'Etch'
             : surface === 'apologetics'
               ? 'Apologetics'
+              : surface === 'biology'
+                ? 'Biology'
               : surface === 'history'
                 ? 'History'
               : surface === 'literature'
@@ -194,6 +199,13 @@ export default async function Page() {
               and quiz attempts save in this browser signed out. An
               account (shared with Study Hub) is only needed to sync
               that progress across devices and hosts.
+            </p>
+          ) : surface === 'biology' ? (
+            <p>
+              Biology is a college-biology study site. You can browse
+              units without an account. An account (shared with Study
+              Hub) is only needed to save and sync unit progress,
+              flashcard state, quiz attempts, and practice attempts.
             </p>
           ) : surface === 'apologetics' ? (
             <p>

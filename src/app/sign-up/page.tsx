@@ -9,6 +9,7 @@ import { googleCredentialsForHost } from '@/lib/study/google-credentials'
 import { assertAuthHost } from '@/lib/study/host-guard'
 import {
   apologeticsHomeHref,
+  biologyBaseHref,
   etchHomeHref,
   historyHomeHref,
   artHomeHref,
@@ -57,6 +58,8 @@ export default async function Page({
               ? historyHomeHref(host)
               : surface === 'math'
               ? mathHomeHref(host)
+            : surface === 'biology'
+              ? biologyBaseHref(host)
             : surface === 'art'
               ? artHomeHref(host)
               : '/'
@@ -72,6 +75,8 @@ export default async function Page({
                 ? 'History'
                 : surface === 'math'
                 ? 'Math'
+              : surface === 'biology'
+                ? 'Biology'
               : surface === 'art'
                 ? 'Art'
                 : 'Study'
@@ -82,7 +87,12 @@ export default async function Page({
         <SignUpForm
           turnstileSiteKey={env.TURNSTILE_SITE_KEY ?? null}
           googleEnabled={
-            surface === 'apologetics'
+            surface === 'biology'
+              ? Boolean(
+                  env.BIOLOGY_GOOGLE_CLIENT_ID &&
+                    env.BIOLOGY_GOOGLE_CLIENT_SECRET,
+                )
+              : surface === 'apologetics'
               ? Boolean(
                   env.APOLOGETICS_GOOGLE_CLIENT_ID &&
                     env.APOLOGETICS_GOOGLE_CLIENT_SECRET,

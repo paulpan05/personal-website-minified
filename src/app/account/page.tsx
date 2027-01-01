@@ -6,6 +6,7 @@ import { headers } from 'next/headers'
 import { assertAuthHost } from '@/lib/study/host-guard'
 import {
   apologeticsHomeHref,
+  biologyBaseHref,
   etchHomeHref,
   artHomeHref,
   mathHomeHref,
@@ -45,6 +46,8 @@ export default async function Page() {
             ? apologeticsHomeHref(host)
             : surface === 'math'
               ? mathHomeHref(host)
+              : surface === 'biology'
+                ? biologyBaseHref(host)
             : surface === 'art'
               ? artHomeHref(host)
               : '/'
@@ -58,6 +61,8 @@ export default async function Page() {
               ? 'Apologetics'
               : surface === 'math'
                 ? 'Math'
+                : surface === 'biology'
+                  ? 'Biology'
               : surface === 'art'
                 ? 'Art'
                 : 'Study'

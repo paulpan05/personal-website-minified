@@ -80,6 +80,16 @@ test("registry drives section identity", () => {
 		"big-ideas",
 		// Apologetics progress key: same assessment-only pattern.
 		"apologetics",
+		// History progress key: same assessment-only pattern.
+		"history",
+		// Math progress key: same assessment-only pattern.
+		"math",
+		// Biology progress key: same assessment-only pattern.
+		"biology",
+		// Literature progress key: same assessment-only pattern.
+		"literature",
+		// Art progress key: same assessment-only pattern.
+		"art",
 	]);
 	expect(isStudySection("big-ideas")).toBe(false);
 	expect(isAssessmentSection("big-ideas")).toBe(true);

@@ -21,6 +21,9 @@
 		"COOKING_GOOGLE_CLIENT_ID": "830424649655-57o4h68g081g64bv7eq77822fh27r9ff.apps.googleusercontent.com",
 		"ETCH_GOOGLE_CLIENT_ID": "543804312073-js7b43ui34hpnui5fvuh911qa1vtdjag.apps.googleusercontent.com",
 		"APOLOGETICS_GOOGLE_CLIENT_ID": "1084910595152-j0grf1v82jte9i57pko6ededchseo02d.apps.googleusercontent.com",
+		// Biology Google project not created yet: empty = inert
+		// (no provider/button) until its own console setup exists.
+		"BIOLOGY_GOOGLE_CLIENT_ID": "",
 		// Travel portal auth provider selector (src/lib/travel/auth.ts).
 		// Access team domain + AUD tag are not secret; pinned here
 		// (like the Google client IDs above) so deploys stay in sync

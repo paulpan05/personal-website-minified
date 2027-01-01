@@ -19,6 +19,7 @@ import {
 } from '@/lib/study/attempt-sections'
 import {
   isApologeticsHost,
+  isBiologyHost,
   isArtHost,
   isEtchHost,
   isHistoryHost,
@@ -58,6 +59,7 @@ function surfaceSectionAllowed(
   if (isApologeticsHost(host)) return section === 'apologetics'
   if (isHistoryHost(host)) return section === 'history'
   if (isMathHost(host)) return section === 'math'
+  if (isBiologyHost(host)) return section === 'biology'
   if (isLiteratureHost(host)) return section === 'literature'
   if (isStudyHost(host)) {
     return (
@@ -65,6 +67,7 @@ function surfaceSectionAllowed(
       section !== 'apologetics' &&
       section !== 'history' &&
       section !== 'math' &&
+      section !== 'biology' &&
       section !== 'literature' &&
       section !== 'art'
     )

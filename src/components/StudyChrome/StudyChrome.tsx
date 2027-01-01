@@ -46,6 +46,7 @@ function isEtchRoute(pathname: string): boolean {
     'apologetics',
     'history',
     'math',
+    'biology',
     'literature',
     'art',
     'destinations',
@@ -67,6 +68,11 @@ function isWritingRoute(pathname: string): boolean {
 /** Routes that only exist on apologetics-serving hosts. */
 function isApologeticsRoute(pathname: string): boolean {
   return pathname === '/apologetics' || pathname.startsWith('/apologetics/')
+}
+
+/** Biology preview routes on dev hosts; biology hosts decide by host prop. */
+function isBiologyRoute(pathname: string): boolean {
+  return pathname === '/biology' || pathname.startsWith('/biology/')
 }
 
 /** Routes that only exist on history-serving hosts. */
@@ -1242,6 +1248,93 @@ function TravelFooter({ parentSite }: { parentSite: ParentSite }) {
   )
 }
 
+function BiologyNav({
+  parentSite,
+  homeHref,
+}: {
+  parentSite: ParentSite
+  homeHref: string
+}) {
+  const pathname = usePathname()
+  const [menuOpen, setMenuOpen] = useState(false)
+  const [menuPathname, setMenuPathname] = useState(pathname)
+  if (pathname !== menuPathname) {
+    setMenuPathname(pathname)
+    setMenuOpen(false)
+  }
+  const homeActive = pathname === homeHref
+  return (
+    <nav
+      className="site-nav study-nav biology-nav"
+      aria-label="Biology"
+      onKeyDown={(event) => {
+        if (event.key === 'Escape') setMenuOpen(false)
+      }}
+    >
+      <Link
+        href={homeHref}
+        className={`site-wordmark${homeActive ? ' active' : ''}`}
+        aria-current={homeActive ? 'page' : undefined}
+      >
+        Biology
+      </Link>
+      <span
+        id="biology-nav-menu"
+        className={`site-links${menuOpen ? ' open' : ''}`}
+        onClick={() => setMenuOpen(false)}
+      >
+        <Link
+          href={homeHref}
+          aria-current={homeActive ? 'page' : undefined}
+          className={[homeActive ? 'active' : '', 'collapsible'].join(' ').trim()}
+        >
+          Sections
+        </Link>
+        <AccountLink />
+        <a className="study-external collapsible" href={parentSite.href}>
+          {parentSite.hubLabel} <span aria-hidden="true">↗</span>
+        </a>
+      </span>
+      <button
+        type="button"
+        className="nav-toggle"
+        aria-expanded={menuOpen}
+        aria-controls="biology-nav-menu"
+        onClick={() => setMenuOpen((open) => !open)}
+      >
+        Menu <span aria-hidden="true">▾</span>
+      </button>
+    </nav>
+  )
+}
+
+function BiologyFooter({
+  parentSite,
+  homeHref,
+  mainSite,
+}: {
+  parentSite: ParentSite
+  homeHref: string
+  mainSite: MainSite
+}) {
+  return (
+    <footer className="site-footer study-footer biology-footer">
+      <Link href={homeHref} className="site-wordmark" aria-label="Biology home">
+        Biology
+      </Link>
+      <nav className="site-links" aria-label="Biology footer">
+        <Link href={homeHref}>Sections</Link>
+        <Link href="/privacy">Privacy</Link>
+        <a href={mainSite.studyHref}>Study</a>
+        <a href={mainSite.apologeticsHref}>Apologetics</a>
+        <a href={parentSite.href}>
+          {parentSite.hubLabel} <span aria-hidden="true">↗</span>
+        </a>
+      </nav>
+    </footer>
+  )
+}
+
 export default function SiteChrome({
   studyHost,
   cookingHost,
@@ -1255,6 +1348,8 @@ export default function SiteChrome({
   historyHomeHref,
   mathHost,
   mathHomeHref,
+  biologyHost,
+  biologyHomeHref,
   literatureHost,
   literatureHomeHref,
   artHost,
@@ -1281,6 +1376,9 @@ export default function SiteChrome({
   mathHost: boolean
   /** Math home: `/` on its hosts, `/math` on previews. */
   mathHomeHref: string
+  biologyHost: boolean
+  /** Biology hub: `/` on its hosts, `/biology` on previews. */
+  biologyHomeHref: string
   literatureHost: boolean
   /** Literature home: `/` on its hosts, `/literature` on previews. */
   literatureHomeHref: string
@@ -1310,6 +1408,12 @@ export default function SiteChrome({
     !apologetics &&
     !history &&
     (mathHost || isMathRoute(pathname))
+  const biology =
+    !cooking &&
+    !writing &&
+    !apologetics &&
+    !history &&
+    (biologyHost || isBiologyRoute(pathname))
   const literature =
     !cooking &&
     !writing &&
@@ -1331,6 +1435,7 @@ export default function SiteChrome({
     !apologetics &&
     !history &&
     !math &&
+    !biology &&
     !literature &&
     !art &&
     (etchHost || isEtchRoute(pathname))
@@ -1340,6 +1445,7 @@ export default function SiteChrome({
     !apologetics &&
     !history &&
     !math &&
+    !biology &&
     !literature &&
     !art &&
     !etch &&
@@ -1358,6 +1464,8 @@ export default function SiteChrome({
         <HistoryNav parentSite={parentSite} homeHref={historyHomeHref} />
       ) : math ? (
         <MathNav parentSite={parentSite} homeHref={mathHomeHref} />
+      ) : biology ? (
+        <BiologyNav parentSite={parentSite} homeHref={biologyHomeHref} />
       ) : literature ? (
         <LiteratureNav parentSite={parentSite} homeHref={literatureHomeHref} />
       ) : art ? (
@@ -1394,6 +1502,12 @@ export default function SiteChrome({
           homeHref={mathHomeHref}
           mainSite={mainSite}
         />
+      ) : biology ? (
+        <BiologyFooter
+          parentSite={parentSite}
+          homeHref={biologyHomeHref}
+          mainSite={mainSite}
+        />
       ) : literature ? (
         <LiteratureFooter
           parentSite={parentSite}
@@ -1419,6 +1533,7 @@ export default function SiteChrome({
           apologeticsHref={mainSite.apologeticsHref}
           historyHref={mainSite.historyHref}
           mathHref={mainSite.mathHref}
+          biologyHref={mainSite.biologyHref}
           artHref={mainSite.artHref}
         />
       )}
