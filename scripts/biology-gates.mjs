@@ -212,9 +212,14 @@ function readUnits() {
 /** Fingerprint + counts reconciliation against generated artifacts. */
 function reconciliationErrors(units, sample) {
   const errors = []
-  const dataPath = join(repoRoot, 'src/lib/biology/data.ts')
-  if (existsSync(dataPath)) {
-    const data = readFileSync(dataPath, 'utf8')
+  const dataDir = join(repoRoot, 'src/lib/biology')
+  const dataFiles = existsSync(dataDir)
+    ? readdirSync(dataDir).filter((f) => /^data(-.*)?\.ts$/.test(f))
+    : []
+  if (dataFiles.length) {
+    const data = dataFiles
+      .map((f) => readFileSync(join(dataDir, f), 'utf8'))
+      .join('\n')
     const generated = [...data.matchAll(/"fingerprint":\s*"([0-9a-f]{64})"/g)].map(
       (m) => m[1],
     )
