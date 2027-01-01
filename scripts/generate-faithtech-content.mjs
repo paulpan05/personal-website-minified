@@ -79,18 +79,18 @@ const meta = {
 const contentDirOut = join(repo, 'public/faithtech-content')
 mkdirSync(contentDirOut, { recursive: true })
 mkdirSync(join(repo, 'src/lib/faithtech'), { recursive: true })
-const files = meta.sections.map((section) => {
+const sectionFiles = meta.sections.map((section) => {
   const sectionUnits = units.filter((u) => u.sectionSlug === section.slug)
   const body = JSON.stringify(sectionUnits)
   writeFileSync(join(contentDirOut, `${section.slug}.json`), body)
   return { key: section.slug, body, units: sectionUnits.length }
 })
 for (const file of readdirSync(contentDirOut)) {
-  if (file.endsWith('.json') && !files.some((f) => `${f.key}.json` === file)) {
+  if (file.endsWith('.json') && !sectionFiles.some((f) => `${f.key}.json` === file)) {
     rmSync(join(contentDirOut, file))
   }
 }
-meta.pin = pinFor('faithtech', files, {
+meta.pin = pinFor('faithtech', sectionFiles, {
   units: units.length,
   cards: units.reduce((n, u) => n + u.cards.length, 0),
   quiz: units.reduce((n, u) => n + u.quiz.length, 0),
