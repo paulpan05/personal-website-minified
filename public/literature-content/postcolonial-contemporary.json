@@ -428,7 +428,7 @@
      "question": "Lazarus criticises postcolonial theory mainly for neglecting what?",
      "options": [
       "Classical rhetoric and its modern afterlives",
-      "Capitalism, class, and material inequality",
+      "Class and material inequality under capitalism",
       "Translation between European languages for the most part",
       "Manuscript studies and textual editing work"
      ],
@@ -860,7 +860,7 @@
      "question": "Saleem Sinai is born at which moment?",
      "options": [
       "The first general election held in 1951",
-      "Midnight at Indian independence in August 1947",
+      "The midnight of Indian independence in August 1947",
       "The end of the Emergency in March 1977",
       "The signing of the Indian constitution in 1950"
      ],
@@ -895,9 +895,9 @@
      "id": "CW2-Q3",
      "question": "Padma's function in the narration is chiefly to do what?",
      "options": [
-      "Translate his story into another language for Padma",
-      "Confirm his dates against the official record",
-      "Supply documents that correct his memory",
+      "Translate his story into another language, for Padma",
+      "Confirm his dates, against the official record",
+      "Supply documents, correcting his memory",
       "Doubt, interrupt, and demand plain telling"
      ],
      "correct": 3,
@@ -915,8 +915,8 @@
      "options": [
       "Selected, flavoured, and preserved, not raw",
       "Shared in common by the midnight children",
-      "Accurate in detail once it is written down",
-      "Irrelevant beside official national history"
+      "Accurate in detail, once it is written down",
+      "Irrelevant, beside official national history"
      ],
      "correct": 0,
      "explanation": "Pickling is Saleem's metaphor for narrating the past.",
@@ -1928,7 +1928,7 @@
       "The legal authority of the colonial state",
       "Neutral information passing between speakers",
       "Literary prestige recognised by prizes",
-      "Culture, memory, and a people's worldview"
+      "Cultural memory and a people's worldview"
      ],
      "correct": 3,
      "explanation": "Hence his turn to writing in Gikuyu.",
@@ -1961,9 +1961,9 @@
      "id": "CW4-Q5",
      "question": "Newell's ways of reading West African literature stress what?",
      "options": [
-      "Translation into French as the main route",
+      "Translation into French, as the main route",
       "Local audiences, genres, and print cultures",
-      "Classical European models for African writing",
+      "Classical European models, for African writing",
       "Novels that win prizes and reviews in London"
      ],
      "correct": 1,
@@ -2449,8 +2449,8 @@
      "question": "Ishiguro's narrators are unreliable mainly through what?",
      "options": [
       "Inventing whole events that did not happen to them at all",
-      "Confusing dates and places constantly",
-      "Addressing the reader with open contempt throughout",
+      "Confusing dates and places, constantly",
+      "Addressing the reader, with open contempt throughout",
       "Repressing judgement, feeling, and implication"
      ],
      "correct": 3,
@@ -2907,7 +2907,7 @@
      "options": [
       "A science-fiction account of parallel worlds and doubles",
       "A detective story set in contemporary Osaka",
-      "A retrospective realist novel of love and loss",
+      "A retrospective realist account of love and loss",
       "A historical epic of the Meiji Restoration"
      ],
      "correct": 2,
@@ -2925,7 +2925,7 @@
      "options": [
       "Edward Seidensticker, translator of Kawabata",
       "Jay Rubin, in the translation assigned here",
-      "Alfred Birnbaum, for Kodansha in Tokyo",
+      "Alfred Birnbaum, for Kodansha",
       "Donald Keene, the scholar of Japanese drama"
      ],
      "correct": 2,
@@ -3419,7 +3419,7 @@
      "options": [
       "Rino, Lila's brother, after her vanishing",
       "An unnamed neighbour of both families",
-      "Elena Greco, recounting her friend Lila",
+      "Elena Greco, recounting Lila's life",
       "Lila Cerullo, writing from hiding abroad"
      ],
      "correct": 2,
@@ -3471,10 +3471,10 @@
      "id": "CW7-Q4",
      "question": "Tokarczuk's Flights is formally built from what?",
      "options": [
-      "A single continuous family saga in Poland",
+      "A single continuous family saga, in Poland",
       "Fragments of travel, anatomy, and brief lives",
-      "A detective plot resolved in the final pages",
-      "Letters between two sisters exchanged over forty years"
+      "A detective plot, resolved in the final pages",
+      "Letters between two sisters, exchanged over forty years"
      ],
      "correct": 1,
      "explanation": "Constellation replaces continuous narration.",
@@ -3490,9 +3490,9 @@
      "question": "Milkova reads Ferrante chiefly as what?",
      "options": [
       "World literature travelling through translation",
-      "A children's author misread by adults",
-      "A poet whose novels are secondary work",
-      "A regional writer unknown outside Naples and Italy"
+      "Children's author misread by adults",
+      "Poet whose novels are secondary work",
+      "Regional writer unknown outside Naples and Italy"
      ],
      "correct": 0,
      "explanation": "Her book examines that global circulation.",
@@ -4477,9 +4477,9 @@
      "question": "The Overstory's structural gamble is to centre what?",
      "options": [
       "Trees and their timescales over human lives",
-      "A single family's farm across generations",
-      "A government agency fighting climate change",
-      "A detective investigating forest arson cases"
+      "Single family's farm across generations",
+      "Government agency fighting climate change",
+      "Detective investigating forest arson cases"
      ],
      "correct": 0,
      "explanation": "Human chapters become episodes in arboreal lives.",
@@ -4969,10 +4969,10 @@
      "id": "CW10-Q1",
      "question": "Gethenians in Le Guin's novel are best described how?",
      "options": [
-      "Permanently divided into male and female castes",
+      "Divided, permanently, into male and female castes",
       "Ruled by a priesthood of a single gender",
       "Ambisexual, taking sex during kemmer",
-      "Reproducing through cloning technology instead"
+      "Reproducing through cloning technology, instead"
      ],
      "correct": 2,
      "explanation": "The premise reorganises gender, kinship, and politics.",
@@ -4990,7 +4990,7 @@
       "Colonise the planet for its mineral wealth",
       "Study its winter climate for Earth scientists",
       "Rescue a stranded expedition from the ice",
-      "Invite Gethen into the interstellar Ekumen"
+      "Invite the planet into the interstellar Ekumen"
      ],
      "correct": 3,
      "explanation": "His diplomacy forces the gender misreadings the novel examines.",
@@ -5024,9 +5024,9 @@
      "question": "Earthseed in Butler's novel is what?",
      "options": [
       "Lauren's verses and emerging faith",
-      "A seed bank preserving crop varieties",
-      "A corporation controlling water supplies",
-      "A government programme for space travel"
+      "Seed bank preserving crop varieties",
+      "Corporation controlling water supplies",
+      "Government programme for space travel"
      ],
      "correct": 0,
      "explanation": "She composes it as scripture under construction.",
@@ -5060,7 +5060,7 @@
      "question": "Canavan warns against reading Butler chiefly as what?",
      "options": [
       "A theorist of survival under inequality",
-      "Inspirational uplift detached from violence",
+      "An inspirational symbol detached from violence",
       "A Los Angeles writer of climate futures",
       "A writer about power and hierarchy"
      ],
@@ -5499,9 +5499,9 @@
      "id": "CW11-Q2",
      "question": "Yeong-hye's story is narrated chiefly by whom?",
      "options": [
-      "Yeong-hye herself in diary entries",
-      "A psychiatrist treating her in hospital",
-      "An omniscient narrator above the family",
+      "Yeong-hye herself, in diary entries",
+      "A psychiatrist, treating her in hospital",
+      "An omniscient narrator, above the family",
       "Her husband, brother-in-law, and sister"
      ],
      "correct": 3,
@@ -6068,7 +6068,7 @@
      "options": [
       "Reproducing whole short poems freely",
       "Crediting the publisher instead of poet",
-      "Quoting a few lines, not a whole poem",
+      "Citing a few lines rather than a whole poem",
       "Avoiding quotation in scholarly discussion"
      ],
      "correct": 2,
@@ -6157,7 +6157,7 @@
    "code": "CW13",
    "slug": "short-story-now",
    "title": "The Short Story Now",
-   "question": "What can the contemporary short story do that the novel cannot — compression, epiphany refused, the linked collection?",
+   "question": "How do these contemporary short stories use compression, refused epiphany, and the linked collection — and what is distinctive about that work at short length?",
    "prereqs": [
     "LF2",
     "LA4"
@@ -6165,9 +6165,9 @@
    "hours": 7,
    "accelerated": false,
    "entry": {
-    "invitation": "A tour guide in India misreads a family's unhappiness as an invitation; a woman leaves her husband and returns; a linguist learns an alien language and her daughter's future at once.",
+    "invitation": "A tour guide in India builds a fantasy on a visitor's casual praise and her request for his address, until her confession ends it; a woman leaves her husband and returns; a linguist learns an alien language and her daughter's future at once.",
     "whyItMatters": "The short story is contemporary fiction's laboratory: compression forces choices about time, ending, and what can be left unsaid. These three stories refuse the neat epiphany — a sudden revealing insight — the form is famous for, each in a different way.",
-    "shortAnswer": "Jhumpa Lahiri's 'Interpreter of Maladies' follows Mr Kapasi, a tour guide and medical interpreter in India, who drives the Das family, American visitors of Indian origin, and mistakes Mrs Das's confession of unhappiness for romantic interest. Alice Munro's 'Runaway' follows Carla, who leaves her controlling husband Clark with a neighbour's help, then returns, while the fate of her goat Flora stays uncertain. Ted Chiang's 'Story of Your Life' interleaves linguist Louise Banks learning the heptapods' written language, which perceives time whole, with her daughter Hannah's life and death, narrated in a tense that enacts that perception. Charles May, Adrian Hunter, and Susan Lohafer theorise the form these stories stretch: compression, withheld epiphany, and endings that reopen rather than close for the reader.",
+    "shortAnswer": "Jhumpa Lahiri's 'Interpreter of Maladies' follows Mr Kapasi, a tour guide and medical interpreter in India, who drives the Das family, American visitors of Indian origin. When Mrs Das calls his interpreting work ‘romantic’ and asks for his address so she can send a photograph, he builds a fantasy of correspondence on it; her later confession, of unhappiness and her younger son's paternity, told in hope that an interpreter of maladies can suggest a remedy, ends that fantasy. Alice Munro's 'Runaway' follows Carla, who leaves her controlling husband Clark with a neighbour's help, then returns, while the fate of her goat Flora stays uncertain. Ted Chiang's 'Story of Your Life' interleaves linguist Louise Banks learning the heptapods' written language, which perceives time whole, with the life and death of her daughter, who is never named in the story, narrated in a tense that enacts that perception. Charles May, Adrian Hunter, and Susan Lohafer theorise the form these stories stretch: compression, withheld epiphany, and endings that reopen rather than close for the reader.",
     "canSay": [
      "Lahiri stages failed interpretation across diaspora, language, and desire.",
      "Munro's time shifts and withheld goat refuse a clean epiphany of escape.",
@@ -6177,10 +6177,10 @@
      "Do not summarise these stories into morals; their endings withhold moral settlement.",
      "Do not treat brevity as simplicity; each story's architecture is exacting."
     ],
-    "sixtySeconds": "Lahiri's interpreter misreads the family he guides, Munro's Carla leaves and returns, and Chiang's linguist learns to perceive time whole. Each story compresses a life into an architecture that refuses neat epiphany. That refusal is the contemporary short story's signature move."
+    "sixtySeconds": "Lahiri's interpreter misreads the family he guides, Munro's Carla leaves and returns, and Chiang's linguist learns to perceive time whole. Each story compresses a life into an architecture that refuses neat epiphany. That shared refusal, in these three stories at least, is what this module tracks."
    },
    "primary": {
-    "work": "Jhumpa Lahiri, 'Interpreter of Maladies' (1999); Alice Munro, 'Runaway' (2004); Ted Chiang, 'Story of Your Life' (1998)",
+    "work": "Jhumpa Lahiri, 'Interpreter of Maladies' (first published 1998; collection 1999); Alice Munro, 'Runaway' (first published 2003; collection 2004); Ted Chiang, 'Story of Your Life' (1998)",
     "edition": "Houghton Mifflin / Mariner Books (Lahiri); Knopf (Munro); Tor Books / Vintage, Stories of Your Life and Others (Chiang)",
     "translator": "Written in English; no translator",
     "rights": "in-copyright-brief-quote",
@@ -6193,7 +6193,7 @@
      "title": "Context and stakes",
      "bullets": [
       {
-       "text": "Lahiri's collection Interpreter of Maladies (1999) centres Indian and Indian American experience in the short-story form, through tours, meals, and misread confessions.",
+       "text": "Lahiri's collection Interpreter of Maladies (1999; title story first published 1998) centres Indian and Indian American experience in the short-story form, through tours, meals, and misread confessions.",
        "sourceRefs": [
         {
          "sourceId": "lahiri-interpreter",
@@ -6202,7 +6202,7 @@
        ]
       },
       {
-       "text": "Munro's 'Runaway' (2004) comes from a career built chiefly on the short story — Lives of Girls and Women (1971) aside, she did not need the novel as a certificate of seriousness.",
+       "text": "Munro's 'Runaway' (first published 2003; collected in Runaway, 2004) comes from a career built chiefly on the short story — Lives of Girls and Women (1971) aside, she did not need the novel as a certificate of seriousness.",
        "sourceRefs": [
         {
          "sourceId": "hunter-cambridge-short-story",
@@ -6248,11 +6248,11 @@
        ]
       },
       {
-       "text": "Chiang addresses Hannah in a future-oriented present, so grammar performs the heptapod perception Louise is learning.",
+       "text": "Chiang's narrator addresses her unnamed daughter in a future-oriented present, so grammar performs the heptapod perception Louise is learning.",
        "sourceRefs": [
         {
          "sourceId": "chiang-story-life",
-         "locator": "'Story of Your Life', Hannah passages in future-oriented present; Hannah's palindromic name"
+         "locator": "'Story of Your Life', passages addressing the unnamed daughter in future-oriented present"
         }
        ]
       }
@@ -6342,11 +6342,11 @@
        ]
       },
       {
-       "text": "Reading Chiang only for the linguistics premise can miss the grief structure: Hannah's life and death are not an illustration of the premise but its emotional test.",
+       "text": "Reading Chiang only for the linguistics premise can miss the grief structure: the unnamed daughter's life and death are not an illustration of the premise but its emotional test. Do not import the film adaptation's name for her into the story, where she is never named.",
        "sourceRefs": [
         {
          "sourceId": "chiang-story-life",
-         "locator": "'Story of Your Life', Hannah passages in future-oriented present; Hannah's palindromic name"
+         "locator": "'Story of Your Life', passages addressing the unnamed daughter in future-oriented present"
         }
        ]
       },
@@ -6365,7 +6365,7 @@
    "diagram": {
     "kind": "compare",
     "title": "Three story architectures",
-    "caption": "Compression, time shift, and palindrome structure compared.",
+    "caption": "Compression, time shift, and future-oriented address compared.",
     "items": [
      {
       "label": "Lahiri: one tour",
@@ -6465,7 +6465,7 @@
     },
     {
      "id": "CW13-C4",
-     "front": "What do the heptapods' writing perceive?",
+     "front": "How does the heptapods' writing perceive time?",
      "back": "Time whole, rather than as a linear sequence.",
      "sourceRefs": [
       {
@@ -6541,7 +6541,7 @@
       "Computer code for military translation and signals work",
       "A heptapod written language perceiving time whole",
       "A dead human language from clay tablets",
-      "Sign language to teach her daughter Hannah"
+      "Sign language to teach her unnamed daughter"
      ],
      "correct": 1,
      "explanation": "Grammar enacts the perception she acquires.",
@@ -6554,19 +6554,19 @@
     },
     {
      "id": "CW13-Q4",
-     "question": "Hannah's name in Chiang's story is significant because it what?",
+     "question": "Chiang's address to Louise's unnamed daughter chiefly does what?",
      "options": [
-      "Names a biblical prophet of first contact",
-      "Was the heptapods' word for daughter",
-      "Honours Louise's mother, a linguist too",
-      "Reads the same forwards and backwards"
+      "Keeps her future life sealed off from the first-contact plot",
+      "Turns her into a heptapod interpreter beside Louise",
+      "Names her for a prophet in a biblical naming scene",
+      "Lets Louise narrate a future life as already known"
      ],
      "correct": 3,
-     "explanation": "The palindrome mirrors the story's time structure.",
+     "explanation": "Future-oriented address enacts heptapod time perception; Chiang leaves the daughter unnamed.",
      "sourceRefs": [
       {
        "sourceId": "chiang-story-life",
-       "locator": "'Story of Your Life', Hannah passages in future-oriented present; Hannah's palindromic name"
+       "locator": "'Story of Your Life', passages addressing the unnamed daughter in future-oriented present"
       }
      ]
     },
@@ -7057,7 +7057,7 @@
       "In a single university reading room setting",
       "In print volumes sold by Eastgate Systems",
       "By subscription to a commercial database",
-      "Openly online under collection terms"
+      "Openly online under its stated terms"
      ],
      "correct": 3,
      "explanation": "Open infrastructure answers preservation needs.",

@@ -423,7 +423,7 @@
      "id": "LA1-Q6",
      "question": "Why did genre matter so much under colonial rule?",
      "options": [
-      "Genre set permission and risk",
+      "Rules of form set permission and risk",
       "Genres were assigned by lottery each year",
       "Poetry was the licensed form to criticise anyone",
       "Printers refused most prose in the colonies before 1700"
@@ -851,7 +851,7 @@
       "The novel proves she betrayed Bento with Escobar",
       "The novel proves Capitu innocent beyond doubt",
       "Ezequiel confesses the truth in the final chapter",
-      "Guilt is never proved either way"
+      "The novel never proves it either way"
      ],
      "correct": 3,
      "explanation": "Machado withholds proof; the subject is Bento's suspicion, not a verdict.",
@@ -886,7 +886,7 @@
      "options": [
       "Isolating the pampas from foreign trade",
       "Abolishing cities in favour of isolated ranch life",
-      "Immigration, cities, education",
+      "Building cities through immigration and education",
       "Restoring the Spanish colonial viceroyalty"
      ],
      "correct": 2,
@@ -923,7 +923,7 @@
       "1822, at independence from Portugal",
       "1850, with the end of the slave trade",
       "1910, after Machado's death",
-      "1888, a year before the republic"
+      "1888, just before the republic"
      ],
      "correct": 3,
      "explanation": "Abolition came in 1888 and the republic in 1889.",
@@ -1346,7 +1346,7 @@
      "question": "Jrade's reading of modernismo emphasises what?",
      "options": [
       "Imitation of United States popular song",
-      "Negotiation with modernity, its markets, and its cities",
+      "Negotiation with modern markets and cities",
       "Pure escape from modern conditions",
       "A return to medieval Spanish Catholic verse"
      ],
@@ -1837,7 +1837,7 @@
      "options": [
       "It is shorter because Menard abridged Cervantes ruthlessly",
       "It is written in modern slang and free verse throughout",
-      "The words match Cervantes; meaning differs with author and century",
+      "It matches Cervantes word for word in a later century",
       "It adds chapters about twentieth-century Paris"
      ],
      "correct": 2,
@@ -1907,10 +1907,10 @@
      "id": "LA4-Q6",
      "question": "Which device does Borges repeatedly borrow from scholarship?",
      "options": [
-      "The laboratory report with data tables and measurements",
-      "The legal contract with witness signatures and seals",
+      "The laboratory report, with data tables and measurements",
+      "The legal contract, with witness signatures and seals",
       "The footnote, review, and encyclopedia entry",
-      "The weather forecast with pressure charts"
+      "The weather forecast, with pressure charts"
      ],
      "correct": 2,
      "explanation": "Fake scholarly apparatus gives his inventions documentary authority.",
@@ -1993,27 +1993,27 @@
    "accelerated": true,
    "entry": {
     "invitation": "One poet piles up the material world until it sings; the other breaks language against hunger and the body.",
-    "whyItMatters": "Pablo Neruda and César Vallejo are the two great Spanish American poets of the avant-garde generation. Comparing them shows there was no single modernist style: accumulation and fracture were rival answers to the same catastrophes.",
-    "shortAnswer": "Neruda, from Chile, wrote Residencia en la tierra in the 1930s as a poetry of dense matter: rain, wood, corpses, and city refuse piled in long, swelling lines. After the Spanish Civil War, where he supported the Republic, his Canto general (1950) became an epic of the Americas, naming plants, rivers, conquerors, and workers in vast catalogues. Vallejo, from Peru, wrote Los heraldos negros (1919) out of suffering and doubt, then Trilce (1922), where syntax, spelling, and number break apart under pressure. Living in Paris in poverty, he wrote the poems published after his death as Poemas humanos (1939), in which the body, hunger, and solidarity carry what doctrine cannot. Neruda accumulates the world to redeem it; Vallejo fractures language because the world will not hold together. Both end in political commitment, by opposite poetic roads.",
+    "whyItMatters": "Pablo Neruda and César Vallejo are two of the most widely read Spanish American poets of the avant-garde generation — a pairing for comparison here, not a ranking that excludes their avant-garde contemporaries. Comparing them shows there was no single modernist style: accumulation and fracture were rival answers to the same catastrophes.",
+    "shortAnswer": "Neruda, from Chile, wrote the Residencia en la tierra poems from 1925 onward (first volume, poems of 1925–31, published 1933; second, 1935) as a poetry of dense matter: rain, wood, corpses, and city refuse piled in long, swelling lines. After the Spanish Civil War, where he supported the Republic, his Canto general (1950) became an epic of the Americas, naming plants, rivers, conquerors, and workers in vast catalogues. Vallejo, from Peru, wrote Los heraldos negros (1919) out of suffering and doubt, then Trilce (1922), where syntax and spelling break apart and numbers inside the poems stop adding up, though its 77 poems are regularly numbered I–LXXVII. Living in Paris in poverty, he wrote the poems published after his death as Poemas humanos (1939), in which the body, hunger, and solidarity carry what doctrine cannot. Neruda accumulates the world to redeem it; Vallejo fractures language because the world will not hold together. Both end in political commitment, by opposite poetic roads.",
     "canSay": [
      "Neruda's catalogue and accumulation make material abundance a political claim.",
      "Vallejo's broken syntax registers suffering in the body and in language itself.",
      "Both poets were changed by the Spanish Civil War, in different poetic directions."
     ],
     "shouldNotClaim": [
-     "Do not reduce either poet to his politics; the formal inventions came first and carry the meaning.",
+     "Do not reduce either poet to his politics; whether formal invention carries the meaning or serves a political commitment is a judgement to argue from the poems, not a settled rule.",
      "Do not treat Vallejo's difficulty as obscurity for its own sake; it is tied to body, number, and grief."
     ],
     "sixtySeconds": "Neruda piles up rain, wood, cities, and continents until accumulation itself becomes hope, above all in Canto general. Vallejo breaks syntax and spelling in Trilce and writes hunger and the body in his later poems. Both answer catastrophe politically, one by gathering the world, the other by showing language cracking under it."
    },
    "primary": {
-    "work": "Pablo Neruda, ‘Walking Around’ from Residencia en la tierra II (1935; the Residencia volumes span 1933–47) and ‘The Heights of Macchu Picchu’ from Canto general (1950); César Vallejo, ‘Los heraldos negros’ (1919), Trilce poem I (1922), and ‘Los nueve monstruos’ from Poemas humanos (1939)",
-    "edition": "Neruda, Residence on Earth, trans. Donald D. Walsh (New Directions) and Canto General, trans. Jack Schmitt (University of California Press); Vallejo, The Complete Poetry, trans. Clayton Eshleman (University of California Press)",
+    "work": "Pablo Neruda, ‘Walking Around’ from Residencia en la tierra II (1935; Residencia I, poems written 1925–31, appeared in 1933, and the volumes run to Tercera residencia, 1947) and ‘The Heights of Macchu Picchu’ from Canto general (1950); César Vallejo, ‘Los heraldos negros’ (1919), Trilce poem I (1922), and ‘Los nueve monstruos’ from Poemas humanos (1939)",
+    "edition": "Neruda, Residence on Earth, trans. Donald D. Walsh (New Directions) and Canto General, trans. Jack Schmitt (University of California Press); Vallejo, The Complete Poetry, trans. Clayton Eshleman, introduction by Efraín Kristal (University of California Press)",
     "translator": "Donald D. Walsh and Jack Schmitt (Neruda); Clayton Eshleman (Vallejo)",
     "rights": "in-copyright-brief-quote",
     "excerpt": {
      "text": "Hay golpes en la vida, tan fuertes... ¡Yo no sé!",
-     "attribution": "César Vallejo, ‘Los heraldos negros’, Spanish original (1919), public domain under life-plus-70 terms; not Clayton Eshleman's translation"
+     "attribution": "César Vallejo, ‘Los heraldos negros’, Spanish original (1919) — ‘There are blows in life, so hard... I do not know!’ — public domain under life-plus-70 terms; not Clayton Eshleman's translation"
     },
     "readingNote": "Read the five named poems bilingually: Walsh for ‘Walking Around’, Schmitt for ‘The Heights of Macchu Picchu’, and Eshleman for the three Vallejo poems, from library or purchased copies. Neruda's originals (he died in 1973) and all three named translations are in copyright, so paraphrase them; the Vallejo line quoted here is from the early Spanish original (Vallejo died in 1938, so the original is public domain under life-plus-70 terms)."
    },
@@ -2098,11 +2098,11 @@
        ]
       },
       {
-       "text": "Trilce breaks words, numbers, and syntax, so the poem's surface enacts the breakdown it describes; Eshleman's notes show how hard this is to translate.",
+       "text": "Trilce breaks words and syntax and plays havoc with numbers inside its regularly numbered poems (I–LXXVII), so the poem's surface enacts the breakdown it describes; Eshleman's notes show how hard this is to translate.",
        "sourceRefs": [
         {
          "sourceId": "s3",
-         "locator": "translator's introduction and notes, on Vallejo's difficulty and Eshleman's choices"
+         "locator": "Efraín Kristal's introduction and Eshleman's afterword and notes, on Vallejo's difficulty and Eshleman's choices"
         }
        ]
       },
@@ -2140,11 +2140,11 @@
        ]
       },
       {
-       "text": "Eshleman's translator's apparatus argues Vallejo's difficulty is deliberate and meaningful, guiding readers through Trilce rather than smoothing it.",
+       "text": "The edition's apparatus — Efraín Kristal's introduction and Eshleman's afterword, a translation memoir, with his notes — presents Vallejo's difficulty as deliberate and meaningful, guiding readers through Trilce rather than smoothing it.",
        "sourceRefs": [
         {
          "sourceId": "s3",
-         "locator": "translator's introduction and notes, on Vallejo's difficulty and Eshleman's choices"
+         "locator": "Efraín Kristal's introduction and Eshleman's afterword and notes, on Vallejo's difficulty and Eshleman's choices"
         }
        ]
       }
@@ -2168,16 +2168,16 @@
        "sourceRefs": [
         {
          "sourceId": "s3",
-         "locator": "translator's introduction and notes, on Vallejo's difficulty and Eshleman's choices"
+         "locator": "Efraín Kristal's introduction, Stephen M. Hart's chronology appendix, and Eshleman's afterword and notes, on Vallejo's death, unpublished work, and posthumous books"
         }
        ]
       },
       {
-       "text": "In translation, Neruda's music and Vallejo's fractures both diminish; bilingual reading is not optional decoration here.",
+       "text": "Translation changes what can be heard: in the named Walsh, Schmitt, and Eshleman versions, Neruda's sound and Vallejo's fractures land differently than in Spanish, which is why this module reads bilingually rather than treating English as a transparent substitute.",
        "sourceRefs": [
         {
          "sourceId": "s3",
-         "locator": "translator's introduction and notes, on Vallejo's difficulty and Eshleman's choices"
+         "locator": "Efraín Kristal's introduction and Eshleman's afterword and notes, on Vallejo's difficulty and Eshleman's choices"
         },
         {
          "sourceId": "prim",
@@ -2235,8 +2235,8 @@
     },
     {
      "id": "s3",
-     "title": "The Complete Poetry: translator's apparatus",
-     "author": "Clayton Eshleman",
+     "title": "The Complete Poetry: introduction, afterword and notes",
+     "author": "Efraín Kristal (introduction); Clayton Eshleman (translation, afterword and notes); Stephen M. Hart (chronology appendix)",
      "publisher": "University of California Press (2007)",
      "kind": "academic-book"
     },
@@ -2263,7 +2263,7 @@
     {
      "id": "LA5-C2",
      "front": "What does Trilce do to language?",
-     "back": "It breaks syntax, spelling, and number, enacting breakdown on the poem's surface.",
+     "back": "It breaks syntax and spelling and unsettles number within the poems, which are regularly numbered I–LXXVII, enacting breakdown on the poem's surface.",
      "sourceRefs": [
       {
        "sourceId": "prim",
@@ -2295,12 +2295,12 @@
     },
     {
      "id": "LA5-C5",
-     "front": "Why is Eshleman's apparatus useful?",
-     "back": "It explains Vallejo's deliberate difficulty and translation choices instead of smoothing them away.",
+     "front": "Why is the Vallejo edition's apparatus useful?",
+     "back": "Kristal's introduction frames Vallejo's life and work, and Eshleman's afterword and notes explain his translation choices instead of smoothing Vallejo's difficulty away.",
      "sourceRefs": [
       {
        "sourceId": "s3",
-       "locator": "translator's introduction and notes, on Vallejo's difficulty and Eshleman's choices"
+       "locator": "Efraín Kristal's introduction and Eshleman's afterword and notes, on Vallejo's difficulty and Eshleman's choices"
       }
      ]
     },
@@ -2339,7 +2339,7 @@
      "id": "LA5-Q2",
      "question": "Vallejo's Trilce (1922) is notable for what?",
      "options": [
-      "Broken syntax, spelling, and numbering",
+      "Broken syntax and spelling in poems numbered I–LXXVII",
       "Poems written largely in French",
       "Perfectly regular classical Spanish metres",
       "Long narrative ballads about Inca kings"
@@ -2359,7 +2359,7 @@
      "options": [
       "Neruda — Peru; Vallejo — Chile",
       "Neruda — Argentina; Vallejo — Mexico",
-      "Neruda—Chile; Vallejo—Peru",
+      "Neruda — Chile; Vallejo — Peru",
       "Neruda — Spain; Vallejo — Cuba"
      ],
      "correct": 2,
@@ -2378,7 +2378,7 @@
       "That they forgive the Spanish conquerors",
       "That they rebuild the ruined city in stone and timber",
       "That they abandon the mountain and its terraces forever",
-      "Speak through the poet to the living"
+      "That they speak through the poet to the living"
      ],
      "correct": 3,
      "explanation": "The speaker asks the dead workers to rise and speak in him.",
@@ -2394,7 +2394,7 @@
      "question": "Hart's biography of Vallejo stresses which dimension?",
      "options": [
       "His rivalry with Neruda over prizes",
-      "Bodily suffering and religious imagination",
+      "His bodily suffering and religious imagination",
       "His success as a Parisian salon poet",
       "His career as a Peruvian politician in Lima"
      ],
@@ -2411,7 +2411,7 @@
      "id": "LA5-Q6",
      "question": "A fair caution about Neruda's politics is what?",
      "options": [
-      "Stalin-era commitments need scrutiny",
+      "He held Stalin-era commitments that need scrutiny",
       "He seldom wrote about politics in public",
       "He opposed the Spanish Republic in 1936",
       "He refused most public roles and prizes after 1950"
@@ -2853,7 +2853,7 @@
       "Is already marvellous and exceeds European realism",
       "Follows European realism and adds marvels as decoration",
       "Contains few events worth narrating before independence",
-      "Began only with independence from Spain in the 1820s"
+      "Begins only with independence from Spain in the 1820s"
      ],
      "correct": 0,
      "explanation": "For Carpentier the marvellous is in American history itself, not added to a European realist frame.",
@@ -3400,7 +3400,7 @@
      "options": [
       "Universities, churches, and armies",
       "Printers, booksellers, and railway firms",
-      "Writers, learning, and state power in the colonial city",
+      "Writers, learning, and state power",
       "Poets, painters, and film directors"
      ],
      "correct": 2,
@@ -3831,7 +3831,7 @@
      "id": "LA8-Q1",
      "question": "Alba's writing in Allende's novel chiefly refuses what?",
      "options": [
-      "Revenge as the story's final word while the dictatorship still rules",
+      "Revenge as the final word while the dictatorship still rules",
       "Any mention of the dictatorship",
       "The family house, its spirits, and its buried history",
       "Memory of her grandmother Clara and the notebooks"
@@ -3849,10 +3849,10 @@
      "id": "LA8-Q2",
      "question": "At the end of Ferré's story, the husband examining his wife sees what?",
      "options": [
-      "Burns with the sugar plantation house and its records",
+      "Fire burns the sugar plantation house and its records",
       "Prawns emerge from her eye sockets",
-      "Is sold to a museum in San Juan",
-      "Speaks aloud at the wedding feast before the doctor"
+      "A museum tag prices her for sale in San Juan",
+      "Her mouth speaks aloud at the wedding feast before the doctor"
      ],
      "correct": 1,
      "explanation": "Examining his apparently ageless, unbreathing wife, the husband hears water where a heartbeat should be; her eyelids lift and prawns emerge from the empty sockets, collapsing wife and doll.",
@@ -4907,8 +4907,8 @@
      "question": "Donnell's history of Caribbean literature resists what?",
      "options": [
       "Including writers living in diaspora in London and Toronto",
-      "A single line from nationalism to maturity and diaspora",
-      "Any mention of gender or race",
+      "Drawing a single line from nationalism to maturity and diaspora",
+      "Mentioning gender or race at all",
       "Reading poetry alongside fiction, drama, and memoir"
      ],
      "correct": 1,
@@ -5403,7 +5403,7 @@
       "His rivalry with Césaire over prizes",
       "His career as a Martinican politician",
       "His translations of Shakespeare's plays",
-      "Strategies of language and resistance"
+      "His strategies of language and resistance"
      ],
      "correct": 3,
      "explanation": "Her subtitle names language and resistance as the lens.",
@@ -5867,7 +5867,7 @@
      "options": [
       "From Mexico to a Texas border town",
       "From Cuba to a Florida exile community",
-      "The Dominican Republic to New Jersey",
+      "From the Dominican Republic to New Jersey",
       "Puerto Rico to Chicago and its northern suburbs"
      ],
      "correct": 2,

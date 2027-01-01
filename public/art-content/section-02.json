@@ -11,7 +11,7 @@
     "formal-analysis-capstone"
    ],
    "outcome": "Read a stratigraphic diagram and predict failure modes from layer structure.",
-   "entry": "Look at a painting the way you would look at a slice of cake. It is not one flat surface. It is a stack of thin layers, and each layer does a different job. At the back is the support. That is the thing the picture is made on, such as a wooden panel, canvas cloth, paper, silk, bark, hide, lacquered wood, or a wall. On top of the support there is often a ground, a pale preparatory coat that gives paint something smooth and absorbent to grip. The paint itself is pigment, which is colored powder, held together by a binder, the glue-like substance that sticks the powder down and forms a film as it dries. Egg, oil, gum, wax, and modern plastic resins have all served as binders. Some pictures also have drawing under the paint, thin colored glazes over it, and a clear varnish on top. Varnish protects the surface and deepens dark colors, but it can yellow and crack with age. When you look closely, cracks, lifting flakes, and dull patches are clues. They often start where one layer moves, shrinks, or ages at a different rate from the layer beside it. Naming the layers turns vague damage into a testable explanation.",
+   "entry": "The anatomy of an artwork is its layer structure: what the work is made of, from the back forward. Look at a painting the way you would look at a slice of cake. It is not one flat surface. It is a stack of thin layers, and each layer does a different job. At the back is the support. That is the thing the picture is made on, such as a wooden panel, canvas cloth, paper, silk, bark, hide, lacquered wood, or a wall. On top of the support there is often a ground, a pale preparatory coat that gives paint something smooth and absorbent to grip. The paint itself is pigment, which is colored powder, held together by a binder, the glue-like substance that sticks the powder down and forms a film as it dries. Egg, oil, gum, wax, and modern plastic resins have all served as binders. Some pictures also have drawing under the paint, thin colored glazes over it, and a clear varnish on top. Varnish protects the surface and deepens dark colors, but it can yellow and crack with age. When you look closely, cracks, lifting flakes, and dull patches are clues. They often start where one layer moves, shrinks, or ages at a different rate from the layer beside it. Naming the layers turns vague damage into a testable explanation.",
    "study": [
     {
      "heading": "The layer stack",
@@ -457,6 +457,11 @@
      "Slide: visual for 'Binder and pigment'. Say: Underdrawing may be charcoal, graphite, ink, or paint; its visibility through aged paint is evidence about process, not automatically a defect.",
      "Slide: visual for 'Varnish and surface'. Say: Natural resin varnishes such as dammar and mastic can yellow and become less soluble with age, changing color balance.",
      "Slide: visual for 'Varnish and surface'. Say: A discolored varnish is a surface layer problem; it must be distinguished from pigment fading or binder darkening beneath it.",
+     "Slide: Layer stack diagram with breaks at different depths — decide how deep a crack goes before explaining it",
+     "Slide: Panel and canvas layer stacks side by side — grain-following cracks and tented flakes point to different failures",
+     "Slide: Yellowed tempera stack with red glaze and a covered edge — the frame-hidden strip gives a comparison for testing causes",
+     "Slide: Cross-section band diagram beside a humidity note — match each kind of evidence to what it can settle",
+     "Slide: Surface detail under a moved light — some odd appearances are process or lighting rather than failure",
      "Slide: visual for 'Varnish and surface'. Say: Glazes are thin, translucent paint layers; removing surface material without distinguishing glaze from varnish risks removing original paint."
     ],
     "deepScript": [
@@ -733,6 +738,106 @@
        {
         "source": "mayer-1991",
         "locator": "paint media"
+       }
+      ]
+     },
+     {
+      "beat": "Slide: Layer stack diagram with breaks at different depths — decide how deep a crack goes before explaining it",
+      "narration": "Try reading a crack the way you would read a break in a road: ask how deep it goes before you ask why. Picture the layer diagram and run your finger from the front toward the back. A fracture that stays in the clear coating, above sound paint, is a different event from one that passes through paint and ground. A flake that lifts is different again, because something has let go of its neighbor. So for any damage, say which band is broken, or which two bands have parted. If you cannot tell from the surface alone, say that too. A photograph of cracked paint shows the pattern; it does not, by itself, show the depth.",
+      "slideTitle": "How Deep Does the Break Go?",
+      "slideBullets": [
+       "Trace the stack from front to back",
+       "Broken layer and parted layers are different findings",
+       "Surface pattern alone leaves depth unknown"
+      ],
+      "sourceRefs": [
+       {
+        "source": "gettens-stout-1966",
+        "locator": "paint structure"
+       },
+       {
+        "source": "heritage-science",
+        "locator": "paint layer mechanics"
+       }
+      ]
+     },
+     {
+      "beat": "Slide: Panel and canvas layer stacks side by side — grain-following cracks and tented flakes point to different failures",
+      "narration": "Two of the practice cases are useful precisely because they look alike at a glance. Both involve oil paint, a ground, and varnish, and both show a surface that has broken. The difference is in the pattern and the behavior. On the oak panel, cracks run with the wood grain across the whole picture, and nothing is lifting. On the linen canvas, paint and ground rise in little tents along the stretcher-bar lines, and the fabric is slack. The first points toward the support moving under a stiff skin. The second points toward lost adhesion, either between ground and paint or between size and canvas. To separate those two, you would want to see, under magnification, whether bare ground or bare fabric lies beneath a lifted flake.",
+      "slideTitle": "Panel Cracks Versus Canvas Tents",
+      "slideBullets": [
+       "Grain-aligned cracks without lifting suggest support movement",
+       "Tented flakes with slack canvas suggest lost adhesion",
+       "What lies under a flake locates the interface"
+      ],
+      "sourceRefs": [
+       {
+        "source": "mayer-1991",
+        "locator": "canvas and stretchers"
+       },
+       {
+        "source": "cci-agents",
+        "locator": "physical forces; incorrect relative humidity"
+       }
+      ]
+     },
+     {
+      "beat": "Slide: Yellowed tempera stack with red glaze and a covered edge — the frame-hidden strip gives a comparison for testing causes",
+      "narration": "For the third case, resist the urge to blame the first thing you think of. The whole image looks yellow-brown, yet the strip hidden under the frame rebate is cooler, and the red drapery there is brighter. That covered strip works like a built-in comparison, because the frame has shielded it. An aged natural resin coating is a strong suspect. But the drapery carries a thin red glaze, so ask whether the difference belongs to the coating or to the paint. Write the observation first, then the two causes, then the check. Stop there, and refer treatment to a conservator.",
+      "slideTitle": "What the Frame Edge Reveals",
+      "slideBullets": [
+       "Covered edge offers a built-in comparison",
+       "Separate coating discoloration from change in the glaze",
+       "Observation, causes, check, then conservator referral"
+      ],
+      "sourceRefs": [
+       {
+        "source": "studies-in-conservation",
+        "locator": "cleaning and glaze studies"
+       },
+       {
+        "source": "gettens-stout-1966",
+        "locator": "varnishes"
+       }
+      ]
+     },
+     {
+      "beat": "Slide: Cross-section band diagram beside a humidity note — match each kind of evidence to what it can settle",
+      "narration": "Suppose someone says a cracked panel failed because of humidity. How would you check that? Conservation guidance on incorrect relative humidity speaks to the mechanism: how damp and dry cycling can move wood and glue. It cannot tell you that this panel went through it. For that you would need a documented humidity history. A cross-section, the kind of evidence discussed in technical studies, shows the order of layers at one sampled spot, not everywhere. A mismatch would be cracks that ignore the grain entirely, which should send you looking for another cause.",
+      "slideTitle": "Testing a Humidity Explanation",
+      "slideBullets": [
+       "General mechanism is not this object's history",
+       "A sample shows layer order at one spot",
+       "Cracks ignoring grain call for another cause"
+      ],
+      "sourceRefs": [
+       {
+        "source": "cci-agents",
+        "locator": "incorrect relative humidity"
+       },
+       {
+        "source": "studies-in-conservation",
+        "locator": "cross-section analysis"
+       }
+      ]
+     },
+     {
+      "beat": "Slide: Surface detail under a moved light — some odd appearances are process or lighting rather than failure",
+      "narration": "Not everything that looks wrong is damage. A faint drawing showing through aged paint tells you how the picture was built; on its own it is not a fault. A dull patch might be failing varnish, but it might also be surface dirt, a matte medium that was always matte, or simply the angle of the light. Change one thing at a time. Move the light first, since that costs the object nothing. If the dullness stays put, magnification is the next fair question.",
+      "slideTitle": "False Alarms on the Surface",
+      "slideBullets": [
+       "Visible underdrawing is evidence of process",
+       "Dullness has several possible explanations",
+       "Try changing the light before anything else"
+      ],
+      "sourceRefs": [
+       {
+        "source": "getty-gci",
+        "locator": "technical examination"
+       },
+       {
+        "source": "icom-cc-2008",
+        "locator": "terminology: condition and deterioration"
        }
       ]
      },
@@ -1383,6 +1488,11 @@
      "Slide: visual for 'Synthetic pigments and dating'. Say: Synthetic ultramarine (1828 onward) made a formerly luxury blue widely affordable, changing both practice and economics.",
      "Slide: visual for 'Toxicity and handling'. Say: Lead white and other lead pigments are toxic; dust and ingestion are the principal studio hazards, and dry sanding of lead paint is especially dangerous.",
      "Slide: visual for 'Toxicity and handling'. Say: Emerald green and Scheele's green contain arsenic and are hazardous as dust; they are taught for identification, never for handling exercises.",
+     "Slide: Three-panel diagram of particles, dissolved dye and lake — preparation and form decide how a colorant is classed",
+     "Slide: Timeline of pigment availability with a retouched corner marked — late pigments can challenge a date, early ones cannot confirm it",
+     "Slide: Eight-row pigment table read column by column — sort dates, then hazards, then one alteration",
+     "Slide: Contract clause beside a pigment sample — written records and material analysis answer different questions",
+     "Slide: Before-and-after color swatches with question marks — each pigment's known alteration path qualifies what you see now",
      "Slide: visual for 'Toxicity and handling'. Say: Cadmium and some chrome pigments carry toxicity warnings; labels and safety data sheets govern handling, storage, and disposal."
     ],
     "deepScript": [
@@ -1408,32 +1518,12 @@
      },
      {
       "beat": "Slide: visual for 'Earth and mineral pigments'. Say: Iron-oxide earth pigments (ochres, umbers, siennas) are among the earliest and most light-stable artists' colors.",
-      "narration": "Work through earth and mineral pigments slowly. Azurite and malachite are copper carbonate minerals used historically as blue and green pigments. A mineral pigment is made from a specific mineral, such as blue azurite or green malachite, both copper minerals. Look at the image: pigment availability as dating evidence. An earth pigment is colored dirt or rock, ground fine: red and yellow ochres, umbers, and siennas have been used since prehistoric painting and are generally stable. Test yourself: Earth pigment: example and trait? Ochres and umbers: iron oxides, early in use and generally light-stable.",
-      "slideTitle": "Earth and Mineral Pigments",
-      "slideBullets": [
-       "Azurite and malachite are copper carbonate minerals used historically as blue and green…",
-       "A mineral pigment is made from a specific mineral, such as blue azurite…",
-       "Iron-oxide earth pigments (ochres, umbers, siennas) are among the earliest and most light-stable…"
-      ],
-      "sourceRefs": [
-       {
-        "source": "artists-pigments",
-        "locator": "azurite; malachite"
-       },
-       {
-        "source": "eastaugh-2008",
-        "locator": "iron oxide pigments"
-       }
-      ]
-     },
-     {
-      "beat": "Slide: visual for 'Earth and mineral pigments'. Say: Azurite and malachite are copper carbonate minerals used historically as blue and green pigments.",
-      "narration": "Compare earth and mineral pigments with the passage before it. Pliny's accounts of pigments are primary evidence for ancient materials knowledge, to be cross-checked against analysis. Natural ultramarine is ground lapis lazuli; its cost and specified use in contracts are documented in period sources. From the practice table: emerald green — from 1814 — toxic (arsenic) — can darken with sulfur exposure. Many dyes fade faster in light than mineral pigments. From the eighteen hundreds, factories made new synthetic pigments in bulk: chrome yellow, cadmium colors, cobalt blue, and later organic pigments of great strength. If you cannot point to it in earth and mineral pigments, say so plainly.",
+      "narration": "Work through earth and mineral pigments slowly. Pliny's accounts of pigments are primary evidence for ancient materials knowledge, to be cross-checked against analysis. Natural ultramarine is ground lapis lazuli; its cost and specified use in contracts are documented in period sources. From the practice table: emerald green — from 1814 — toxic (arsenic) — can darken with sulfur exposure. Many dyes fade faster in light than mineral pigments. From the eighteen hundreds, factories made new synthetic pigments in bulk: chrome yellow, cadmium colors, cobalt blue, and later organic pigments of great strength. If you cannot point to it in earth and mineral pigments, say so plainly.",
       "slideTitle": "Earth and Mineral Pigments",
       "slideBullets": [
        "Pliny's accounts of pigments are primary evidence for ancient materials knowledge, to be…",
        "Natural ultramarine is ground lapis lazuli; its cost and specified use in contracts…",
-       "Azurite and malachite are copper carbonate minerals used historically as blue and green…"
+       "Iron-oxide earth pigments (ochres, umbers, siennas) are among the earliest and most light-stable…"
       ],
       "sourceRefs": [
        {
@@ -1443,6 +1533,26 @@
        {
         "source": "cennini-thompson",
         "locator": "ultramarine chapters"
+       }
+      ]
+     },
+     {
+      "beat": "Slide: visual for 'Earth and mineral pigments'. Say: Azurite and malachite are copper carbonate minerals used historically as blue and green pigments.",
+      "narration": "Compare earth and mineral pigments with the passage before it. Azurite and malachite are copper carbonate minerals used historically as blue and green pigments. A mineral pigment is made from a specific mineral, such as blue azurite or green malachite, both copper minerals. Look at the image: pigment availability as dating evidence. An earth pigment is colored dirt or rock, ground fine: red and yellow ochres, umbers, and siennas have been used since prehistoric painting and are generally stable. Test yourself: Earth pigment: example and trait? Ochres and umbers: iron oxides, early in use and generally light-stable.",
+      "slideTitle": "Earth and Mineral Pigments",
+      "slideBullets": [
+       "Azurite and malachite are copper carbonate minerals used historically as blue and green…",
+       "A mineral pigment is made from a specific mineral, such as blue azurite…",
+       "Azurite and malachite are copper carbonate minerals used historically as blue and green…"
+      ],
+      "sourceRefs": [
+       {
+        "source": "artists-pigments",
+        "locator": "azurite; malachite"
+       },
+       {
+        "source": "eastaugh-2008",
+        "locator": "iron oxide pigments"
        }
       ]
      },
@@ -1665,6 +1775,118 @@
        {
         "source": "rossol-2001",
         "locator": "control of hazards"
+       }
+      ]
+     },
+     {
+      "beat": "Slide: Three-panel diagram of particles, dissolved dye and lake — preparation and form decide how a colorant is classed",
+      "narration": "Picture three small scenes side by side. In the first, tiny solid grains sit suspended in a binder and stay grains. In the second, a colorant has dissolved and soaked into a fiber. In the third, that dissolved color has been fixed onto an inert powder, so it can now be brushed out like any other particle. That third one is the lake, and it explains a puzzle: something that behaves like paint can still fade like a dye. Indigo shows why you should ask how a colorant was prepared and in what medium before you file it. Sorting by name alone will mislead you.",
+      "slideTitle": "Grain, Stain, or Lake",
+      "slideBullets": [
+       "Solid grains, soaked fiber, dye fixed on powder",
+       "Lakes handle like paint yet may fade",
+       "Indigo's class depends on preparation and medium"
+      ],
+      "sourceRefs": [
+       {
+        "source": "eastaugh-2008",
+        "locator": "pigment and dye definitions"
+       },
+       {
+        "source": "eastaugh-2008",
+        "locator": "indigo"
+       }
+      ]
+     },
+     {
+      "beat": "Slide: Timeline of pigment availability with a retouched corner marked — late pigments can challenge a date, early ones cannot confirm it",
+      "narration": "A date test only runs one way. Find a pigment that did not yet exist when a work was supposedly made, and you have a serious problem for that date. Find only ancient colors, and you have proved very little. Lead white and natural ultramarine were available long before 1700, and nothing stops a later painter from using them. There is a second trap. A single modern particle may come from a later repair or from contamination, so you have to rule those out before calling the whole work into question. Ask where the sample came from. A touch of titanium white in a retouched corner tells a different story from titanium white throughout.",
+      "slideTitle": "The One-Way Dating Test",
+      "slideBullets": [
+       "Ancient colors alone cannot confirm an early date",
+       "Exclude repair and contamination first",
+       "Sample location changes what a finding means"
+      ],
+      "sourceRefs": [
+       {
+        "source": "heritage-science",
+        "locator": "pigment analysis and dating"
+       },
+       {
+        "source": "artists-pigments",
+        "locator": "titanium dioxide white"
+       }
+      ]
+     },
+     {
+      "beat": "Slide: Eight-row pigment table read column by column — sort dates, then hazards, then one alteration",
+      "narration": "Work the eight-row table in three passes, not one. First, go down the availability column and ask a single question: after 1700 or not? Emerald green, chrome yellow, synthetic ultramarine, cadmium yellow, and titanium white all fail. Second, go down the hazard column, and for each toxic entry write a control in order, starting with substitution. Wearing protection comes after that, not instead of it. Third, choose one change and name what actually alters. For madder, say that the colorant itself fades in light. Writing that the paint simply got old would lose the point.",
+      "slideTitle": "Three Passes Through the Table",
+      "slideBullets": [
+       "Five entries postdate a 1700 work",
+       "Lead with substitution for each toxic entry",
+       "Name the colorant change, not general aging"
+      ],
+      "sourceRefs": [
+       {
+        "source": "rossol-2001",
+        "locator": "control of hazards"
+       },
+       {
+        "source": "osha-sds",
+        "locator": "safety data sheets; hazard labels"
+       },
+       {
+        "source": "artists-pigments",
+        "locator": "madder lake; cochineal"
+       }
+      ]
+     },
+     {
+      "beat": "Slide: Contract clause beside a pigment sample — written records and material analysis answer different questions",
+      "narration": "Take the claim that ultramarine could cost more than gold. What would support it? Period records, such as contracts that specify how much of the blue a painter had to use, speak to value and to what patrons cared about. They do not prove that the blue on a surviving picture really is lapis. That is a question for pigment analysis. The same division applies to Pliny: an ancient account tells you what a writer knew or believed about materials, and analysis of an object tests it. A mismatch would be a contract promising lapis and a sample showing azurite.",
+      "slideTitle": "Contracts, Pliny, and the Sample",
+      "slideBullets": [
+       "Records speak to value and patron expectations",
+       "Only analysis identifies the blue on an object",
+       "Promised lapis but found azurite signals mismatch"
+      ],
+      "sourceRefs": [
+       {
+        "source": "cennini-thompson",
+        "locator": "ultramarine chapters"
+       },
+       {
+        "source": "pliny-loeb",
+        "locator": "Books 33-37, pigments"
+       },
+       {
+        "source": "artists-pigments",
+        "locator": "azurite; malachite"
+       }
+      ]
+     },
+     {
+      "beat": "Slide: Before-and-after color swatches with question marks — each pigment's known alteration path qualifies what you see now",
+      "narration": "When a yellow looks brown today, hold back from describing the painter's choice. Ask first what the pigment is, then what it is known to do. Chrome yellow can darken, so a dull passage may once have been bright. Vermilion can darken too, but how fast depends on its surroundings, so you cannot read a timetable from the color. And lead white in oil can grow more transparent. Each pigment has its own path, and until you know it, today's color is only a starting point.",
+      "slideTitle": "Before You Trust Today's Color",
+      "slideBullets": [
+       "Identify the pigment before judging intent",
+       "Vermilion's darkening rate varies with environment",
+       "Each pigment alters along its own path"
+      ],
+      "sourceRefs": [
+       {
+        "source": "heritage-science",
+        "locator": "chrome yellow alteration"
+       },
+       {
+        "source": "artists-pigments",
+        "locator": "vermilion"
+       },
+       {
+        "source": "studies-in-conservation",
+        "locator": "lead soap formation"
        }
       ]
      },
@@ -2286,6 +2508,11 @@
      "Slide: visual for 'Paper structure'. Say: Paper tone alone does not prove age: intentional toned papers and later staining can mimic age yellowing.",
      "Slide: visual for 'Aging and care'. Say: Acid hydrolysis breaks cellulose chains, making paper brittle; cool, dry, stable storage slows the reaction.",
      "Slide: visual for 'Aging and care'. Say: Light exposure fades many inks and dyes and weakens paper, so works on paper are shown at low light levels for limited periods.",
+     "Slide: Five-panel diagram of media sitting on or in paper — read an unlabeled sheet in a fixed order, from mark to edges to paper tone",
+     "Slide: Cross-section of fibers and sizing with two ink behaviors — brown color and feathering both need a second look before a verdict",
+     "Slide: Detail of fine line work on toned paper — separate metalpoint from graphite by ground, shine, and correction",
+     "Slide: Four practice details laid out beside the media diagram — build each answer from a name, evidence, and a rejected rival",
+     "Slide: Paper cross-section paired with a cited-evidence checklist — match each source to the kind of claim it can settle",
      "Slide: visual for 'Aging and care'. Say: Foxing, the small brown spots on old paper, is associated with fungal activity and metal impurities, with causes studied case by case."
     ],
     "deepScript": [
@@ -2432,21 +2659,21 @@
      },
      {
       "beat": "Slide: visual for 'Inks'. Say: Brush-ink feathering on absorbent paper can be an intentional tonal effect, so spread alone does not prove accident or poor materials.",
-      "narration": "Read inks as evidence, not decoration. Paper tone alone does not prove age: intentional toned papers and later staining can mimic age yellowing. Lignin in groundwood pulp contributes to yellowing and embrittlement, which is why newsprint ages faster than rag paper. Test yourself: Charcoal's surface trait? Soft, matte black, dusty, smudges; sits loosely on paper. Paper is a felted mat of cellulose fibers; fiber source (rag, wood pulp) affects strength, color, and aging. Paper itself is a mat of plant fibers. Paper ages: acids within it or from its surroundings can yellow and embrittle it, and light and handling add damage.",
+      "narration": "Read inks as evidence, not decoration. Light exposure fades many inks and dyes and weakens paper, so works on paper are shown at low light levels for limited periods. Foxing, the small brown spots on old paper, is associated with fungal activity and metal impurities, with causes studied case by case. Hold your answer to this standard: each identification tied to named surface evidence. Work from images and descriptions. Do not test smudging, erasing, or fixative on original drawings. Handling damage (tears, creases, fingerprints) is a major, preventable loss for drawings; supports and clean hands or gloves per institutional policy reduce it.",
       "slideTitle": "Inks",
       "slideBullets": [
-       "Paper tone alone does not prove age: intentional toned papers and later staining…",
-       "Lignin in groundwood pulp contributes to yellowing and embrittlement, which is why newsprint…",
+       "Light exposure fades many inks and dyes and weakens paper, so works on…",
+       "Foxing, the small brown spots on old paper, is associated with fungal activity…",
        "Brush-ink feathering on absorbent paper can be an intentional tonal effect, so spread…"
       ],
       "sourceRefs": [
        {
         "source": "cci-agents",
-        "locator": "acidic paper"
+        "locator": "light, ultraviolet and infrared"
        },
        {
-        "source": "mayer-1991",
-        "locator": "charcoal"
+        "source": "studies-in-conservation",
+        "locator": "foxing studies"
        }
       ]
      },
@@ -2471,21 +2698,21 @@
      },
      {
       "beat": "Slide: visual for 'Paper structure'. Say: Lignin in groundwood pulp contributes to yellowing and embrittlement, which is why newsprint ages faster than rag paper.",
-      "narration": "The next step is paper structure. Light exposure fades many inks and dyes and weakens paper, so works on paper are shown at low light levels for limited periods. Foxing, the small brown spots on old paper, is associated with fungal activity and metal impurities, with causes studied case by case. Hold your answer to this standard: each identification tied to named surface evidence. Work from images and descriptions. Do not test smudging, erasing, or fixative on original drawings. Handling damage (tears, creases, fingerprints) is a major, preventable loss for drawings; supports and clean hands or gloves per institutional policy reduce it.",
+      "narration": "The next step is paper structure. Paper tone alone does not prove age: intentional toned papers and later staining can mimic age yellowing. Lignin in groundwood pulp contributes to yellowing and embrittlement, which is why newsprint ages faster than rag paper. Test yourself: Charcoal's surface trait? Soft, matte black, dusty, smudges; sits loosely on paper. Paper is a felted mat of cellulose fibers; fiber source (rag, wood pulp) affects strength, color, and aging. Paper itself is a mat of plant fibers. Paper ages: acids within it or from its surroundings can yellow and embrittle it, and light and handling add damage.",
       "slideTitle": "Paper Structure",
       "slideBullets": [
-       "Light exposure fades many inks and dyes and weakens paper, so works on…",
-       "Foxing, the small brown spots on old paper, is associated with fungal activity…",
+       "Paper tone alone does not prove age: intentional toned papers and later staining…",
+       "Lignin in groundwood pulp contributes to yellowing and embrittlement, which is why newsprint…",
        "Lignin in groundwood pulp contributes to yellowing and embrittlement, which is why newsprint…"
       ],
       "sourceRefs": [
        {
         "source": "cci-agents",
-        "locator": "light, ultraviolet and infrared"
+        "locator": "acidic paper"
        },
        {
-        "source": "studies-in-conservation",
-        "locator": "foxing studies"
+        "source": "mayer-1991",
+        "locator": "charcoal"
        }
       ]
      },
@@ -2558,6 +2785,122 @@
        {
         "source": "studies-in-conservation",
         "locator": "foxing studies"
+       }
+      ]
+     },
+     {
+      "beat": "Slide: Five-panel diagram of media sitting on or in paper — read an unlabeled sheet in a fixed order, from mark to edges to paper tone",
+      "narration": "Picture yourself at a single drawing with no label. Tilt the light across it and ask whether the line answers with a slight metallic shine, which points toward graphite. If it stays flat and black, look at the edges. Dusty borders and a smeared passage suggest charcoal. Color that looks powdery and rests on the raised grain of the sheet suggests pastel. Then move to where strokes begin and end. Spreading into the fibers, or a dark pool where a brush hesitated, tells you something liquid was here. Only after that should you read the paper's color. Toned paper under a fine line may have been that shade from the start.",
+      "slideTitle": "An Order for Reading an Unlabeled Sheet",
+      "slideBullets": [
+       "Tilt for shine, then study the edges",
+       "Pooling and spread signal something liquid",
+       "Judge paper color last; toning misleads"
+      ],
+      "sourceRefs": [
+       {
+        "source": "mayer-1991",
+        "locator": "graphite"
+       },
+       {
+        "source": "mayer-1991",
+        "locator": "charcoal"
+       },
+       {
+        "source": "mayer-1991",
+        "locator": "pastel"
+       }
+      ]
+     },
+     {
+      "beat": "Slide: Cross-section of fibers and sizing with two ink behaviors — brown color and feathering both need a second look before a verdict",
+      "narration": "Color and spread in ink invite quick verdicts. A line that has turned brown may be iron gall ink, and damage following the path of the strokes would strengthen that reading, because in severe cases the ink corrodes the paper. A line that is still black fits carbon ink, though black alone does not settle it. Then there is the soft, spreading stroke. You might call it a mistake, or blame cheap paper. Resist both. On absorbent paper, a practiced brush can use feathering deliberately for tone, and the spread records speed as well as absorbency. Ask whether it fits the rest of the sheet before you judge it.",
+      "slideTitle": "When Brown Lines and Soft Edges Mislead",
+      "slideBullets": [
+       "Browning plus paper damage suggests iron gall",
+       "Black color alone cannot confirm carbon ink",
+       "Feathering may be a deliberate tonal choice"
+      ],
+      "sourceRefs": [
+       {
+        "source": "heritage-science",
+        "locator": "iron gall ink corrosion"
+       },
+       {
+        "source": "gettens-stout-1966",
+        "locator": "carbon ink"
+       },
+       {
+        "source": "mayer-1991",
+        "locator": "sizing"
+       }
+      ]
+     },
+     {
+      "beat": "Slide: Detail of fine line work on toned paper — separate metalpoint from graphite by ground, shine, and correction",
+      "narration": "A fine gray or pale line is a harder puzzle than it looks, because two tools can make one. Metalpoint needs a prepared, abrasive ground that catches tiny particles from the stylus. Graphite, the material in pencils, gives itself away by a slight shine under angled light. So ask about the surface under the line as well as the line. Graphite can be erasable in places, while metalpoint cannot be removed cleanly. An area plainly rubbed out and redrawn leans toward graphite. A sheet with no erasures proves nothing, since an artist may simply not have erased. Never test this by trying an eraser yourself.",
+      "slideTitle": "Two Fine Gray Lines, Two Tools",
+      "slideBullets": [
+       "Metalpoint depends on a prepared abrasive ground",
+       "Clean erasure points away from metalpoint",
+       "No erasures proves nothing either way"
+      ],
+      "sourceRefs": [
+       {
+        "source": "gettens-stout-1966",
+        "locator": "metalpoint"
+       },
+       {
+        "source": "mayer-1991",
+        "locator": "graphite"
+       }
+      ]
+     },
+     {
+      "beat": "Slide: Four practice details laid out beside the media diagram — build each answer from a name, evidence, and a rejected rival",
+      "narration": "When you answer the four-detail exercise, give each one three things: a name, the surface evidence, and the rival you reject. For Detail A, shine and partial erasing support graphite over metalpoint. For B, matte, smeared, stumped tones support charcoal over graphite. C feathers and pools, so it is liquid ink, not a dry stick, though brown-black color leaves the kind of ink open. D is pastel, since powder sits in the tooth and nothing pooled. Your storage advice then has to cover low light and limited display, cool, dry, stable conditions, and supported handling. Justify whichever sheet you call most light-sensitive, and propose no fixative or erasing.",
+      "slideTitle": "Building Answers for the Four Details",
+      "slideBullets": [
+       "Name, evidence, and one rejected alternative each",
+       "Brown-black leaves the ink type open",
+       "Cover light, stable storage, and handling"
+      ],
+      "sourceRefs": [
+       {
+        "source": "cci-agents",
+        "locator": "light, ultraviolet and infrared"
+       },
+       {
+        "source": "cci-agents",
+        "locator": "temperature; relative humidity"
+       },
+       {
+        "source": "cci-agents",
+        "locator": "physical forces; handling"
+       }
+      ]
+     },
+     {
+      "beat": "Slide: Paper cross-section paired with a cited-evidence checklist — match each source to the kind of claim it can settle",
+      "narration": "Suppose you want to defend the claim that a browned, damaged line comes from iron gall ink. The unit's citation on iron gall corrosion is where you would check how that damage happens. It can support the mechanism, but it cannot tell you what is on your particular sheet. Likewise, the passages cited on acidic paper, light, and handling speak to risk and care, not to who drew something or with what. The references on charcoal, graphite, and pastel bear on how those materials behave. A mismatch would be a described trait that differs from what you actually observe. Then you revise your identification, or say that the question stays open.",
+      "slideTitle": "What Each Reference Can Settle",
+      "slideBullets": [
+       "A mechanism source cannot identify your sheet",
+       "Care guidance addresses risk, not attribution",
+       "Mismatched traits mean revise or stay open"
+      ],
+      "sourceRefs": [
+       {
+        "source": "heritage-science",
+        "locator": "iron gall ink corrosion"
+       },
+       {
+        "source": "cci-agents",
+        "locator": "acidic paper"
+       },
+       {
+        "source": "cci-agents",
+        "locator": "paper deterioration"
        }
       ]
      },
@@ -3189,6 +3532,11 @@
      "Slide: visual for 'Oil'. Say: Fat-over-lean layering (more oil in upper layers) reduces cracking risk from unequal drying and flexibility.",
      "Slide: visual for 'Watercolor and gouache'. Say: Watercolor binder is typically gum arabic; color is transparent and paper white supplies the lightest lights.",
      "Slide: visual for 'Watercolor and gouache'. Say: Gouache is water-based paint made opaque with added white or higher pigment load, drying matte.",
+     "Slide: Matrix of six media by working time, gloss, and aging — read it one question at a time as a map of tendencies",
+     "Slide: Detail of a matte surface with visible brushwork — matteness opens the question of binder without answering it",
+     "Slide: Side-by-side layer sketch of a watercolor wash and an oil glaze — two kinds of glow come from different structures",
+     "Slide: Six practice passages sorted against the comparison matrix — pair at least two properties and justify analysis by consequence",
+     "Slide: Cited texts and studies arranged by the claim each can test — workshop testimony and conservation research answer different questions",
      "Slide: visual for 'Watercolor and gouache'. Say: Watercolor washes stain paper and are difficult to lift completely, so planning from light to dark is characteristic."
     ],
     "deepScript": [
@@ -3322,10 +3670,10 @@
      },
      {
       "beat": "Slide: visual for 'Tempera'. Say: Cennini's tempera recipes are primary evidence for one workshop tradition and must not be generalized to all tempera practice.",
-      "narration": "Keep tempera in view as you listen. Passage C: wax-rich paint built up in low relief with a slight sheen; tool marks where the warm surface was reworked. Passage D: deep transparent glazes over lighter underpaint; wet-in-wet blending in the sky; slight yellowing in the darks. Hold your answer to this standard: mimicry acknowledged where look alone is insufficient. Cennini's tempera recipes are primary evidence for one workshop tradition and must not be generalized to all tempera practice. The difference is often the binder, the substance that holds the pigment and sticks it to the surface.",
+      "narration": "Keep tempera in view as you listen. Egg tempera dries rapidly to a matte, hard film and is built with fine hatching rather than wet blending. Its lean film is brittle on flexible supports, which is why tempera is historically paired with rigid panels; matte surface plus fine hatching suggests tempera but does not prove it, since matte oil and gouache can mimic the look.",
       "slideTitle": "Tempera",
       "slideBullets": [
-       "Passage C: wax-rich paint built up in low relief with a slight sheen;…",
+       "Egg tempera dries rapidly to a matte, hard film and is built with fine hatching rather…",
        "Passage D: deep transparent glazes over lighter underpaint; wet-in-wet blending in the sky;…",
        "Cennini's tempera recipes are primary evidence for one workshop tradition and must not…"
       ],
@@ -3353,26 +3701,43 @@
      },
      {
       "beat": "Slide: visual for 'Oil'. Say: Drying oils such as linseed polymerize by reaction with oxygen; the film does not simply dry by evaporation.",
-      "narration": "Stay with oil until its parts are clear. Drying oils such as linseed polymerize by reaction with oxygen; the film does not simply dry by evaporation. Fat-over-lean layering (more oil in upper layers) reduces cracking risk from unequal drying and flexibility. Look at the image: media compared qualitatively. Bars are schematic, not measured data. Test yourself: Acrylic film formation? Water evaporates and polymer particles coalesce into a flexible film. Gouache is water-based paint made opaque with added white or higher pigment load, drying matte. Passage E: transparent washes on white paper; the lightest lights are unpainted paper; edges show pooling.",
+      "narration": "Stay with oil until its parts are clear. Drying oils such as linseed polymerize by reaction with oxygen; the film does not simply dry by evaporation. Oil's slow working time permits wet blending and layered glazes, and oil films can yellow in darkness and grow more transparent with age, revealing underdrawing and pentimenti.",
       "slideTitle": "Oil",
       "slideBullets": [
-       "Drying oils such as linseed polymerize by reaction with oxygen; the film does…",
+       "Drying oils such as linseed polymerize by reaction with oxygen; the film does not simply…",
+       "Each medium has a characteristic aging signature: fresco mineral stability, tempera brittleness, oil…",
        "Fat-over-lean layering (more oil in upper layers) reduces cracking risk from unequal drying…"
       ],
       "sourceRefs": [
        {
-        "source": "gettens-stout-1966",
-        "locator": "drying oils"
+        "source": "jaic",
+        "locator": "acrylic paint cleaning studies"
        },
        {
-        "source": "mayer-1991",
-        "locator": "oil technique"
+        "source": "heritage-science",
+        "locator": "paint aging reviews"
        }
       ]
      },
      {
       "beat": "Slide: visual for 'Oil'. Say: Slow drying permits wet-in-wet blending and, after drying, translucent glazes over lighter underpaint.",
-      "narration": "The next step is oil. Slow drying permits wet-in-wet blending and, after drying, translucent glazes over lighter underpaint. Oil films can yellow in darkness and become more transparent with age, revealing underdrawing and pentimenti. Hold your answer to this standard: analysis choice justified by consequence of error. Test yourself: What is a giornata? A day-section of wet plaster painted before it sets. Identification from images or descriptions. Solvent and heat processes (encaustic, oil solvents) are taught, not required; follow SDS guidance for any studio work. Watercolor binder is typically gum arabic; color is transparent and paper white supplies the lightest lights.",
+      "narration": "The next step is oil. Oil builds luminosity differently from transparent media: light passes through translucent oil glazes over a pale ground or underpainting and reflects back, so depth of color is constructed in layers. That layered structure is also what later cleaning and aging act on, which is why medium identification precedes treatment.",
+      "slideTitle": "Oil",
+      "slideBullets": [
+       "Oil builds luminosity differently from transparent media: light passes through…",
+       "Watercolor washes stain paper and are difficult to lift completely, so planning from…",
+       "Oil films can yellow in darkness and become more transparent with age, revealing…"
+      ],
+      "sourceRefs": [
+       {
+        "source": "mayer-1991",
+        "locator": "watercolor technique"
+       }
+      ]
+     },
+     {
+      "beat": "Slide: visual for 'Oil'. Say: Oil films can yellow in darkness and become more transparent with age, revealing underdrawing and pentimenti.",
+      "narration": "Give oil a full minute of attention. Slow drying permits wet-in-wet blending and, after drying, translucent glazes over lighter underpaint. Oil films can yellow in darkness and become more transparent with age, revealing underdrawing and pentimenti. Hold your answer to this standard: analysis choice justified by consequence of error. Test yourself: What is a giornata? A day-section of wet plaster painted before it sets. Identification from images or descriptions. Solvent and heat processes (encaustic, oil solvents) are taught, not required; follow SDS guidance for any studio work. Watercolor binder is typically gum arabic; color is transparent and paper white supplies the lightest lights.",
       "slideTitle": "Oil",
       "slideBullets": [
        "Slow drying permits wet-in-wet blending and, after drying, translucent glazes over lighter underpaint",
@@ -3390,38 +3755,21 @@
       ]
      },
      {
-      "beat": "Slide: visual for 'Oil'. Say: Oil films can yellow in darkness and become more transparent with age, revealing underdrawing and pentimenti.",
-      "narration": "Give oil a full minute of attention. Luminosity in watercolor is an optical effect of transparent color over white paper, not a brighter pigment. The same structural caution applies beyond Europe: ink on silk, cured lacquer layers, and paint on bark or hide must be identified by their own structure, not by resemblance to oil or watercolor. Watercolor washes stain paper and are difficult to lift completely, so planning from light to dark is characteristic. The same red pigment can look matte and chalky, deep and glossy, or pale and transparent. Let oil revise your first reading where it must.",
-      "slideTitle": "Oil",
-      "slideBullets": [
-       "Luminosity in watercolor is an optical effect of transparent color over white paper,…",
-       "Watercolor washes stain paper and are difficult to lift completely, so planning from…",
-       "Oil films can yellow in darkness and become more transparent with age, revealing…"
-      ],
-      "sourceRefs": [
-       {
-        "source": "mayer-1991",
-        "locator": "watercolor technique"
-       }
-      ]
-     },
-     {
       "beat": "Slide: visual for 'Oil'. Say: Fat-over-lean layering (more oil in upper layers) reduces cracking risk from unequal drying and flexibility.",
-      "narration": "Use oil to test the claim that follows. Acrylic films can pick up dirt and are sensitive to some cleaning solvents, so conservation cleaning differs from oil practice. Each medium has a characteristic aging signature: fresco mineral stability, tempera brittleness, oil yellowing or transparency, watercolor light sensitivity. Test yourself: Watercolor's lightest light? The white paper showing through transparent washes. Hold your answer to this standard: no medium identified by subject matter alone. Matching a visual effect to a medium is a hypothesis; binder identification needs analysis when the claim matters. Tie that back to oil before moving on.",
+      "narration": "Use oil to test the claim that follows. Drying oils such as linseed polymerize by reaction with oxygen; the film does not simply dry by evaporation. Fat-over-lean layering (more oil in upper layers) reduces cracking risk from unequal drying and flexibility. Look at the image: media compared qualitatively. Bars are schematic, not measured data. Test yourself: Acrylic film formation? Water evaporates and polymer particles coalesce into a flexible film. Gouache is water-based paint made opaque with added white or higher pigment load, drying matte. Passage E: transparent washes on white paper; the lightest lights are unpainted paper; edges show pooling.",
       "slideTitle": "Oil",
       "slideBullets": [
-       "Acrylic films can pick up dirt and are sensitive to some cleaning solvents,…",
-       "Each medium has a characteristic aging signature: fresco mineral stability, tempera brittleness, oil…",
+       "Drying oils such as linseed polymerize by reaction with oxygen; the film does…",
        "Fat-over-lean layering (more oil in upper layers) reduces cracking risk from unequal drying…"
       ],
       "sourceRefs": [
        {
-        "source": "jaic",
-        "locator": "acrylic paint cleaning studies"
+        "source": "gettens-stout-1966",
+        "locator": "drying oils"
        },
        {
-        "source": "heritage-science",
-        "locator": "paint aging reviews"
+        "source": "mayer-1991",
+        "locator": "oil technique"
        }
       ]
      },
@@ -3456,6 +3804,122 @@
        {
         "source": "cennini-thompson",
         "locator": "egg tempera chapters"
+       }
+      ]
+     },
+     {
+      "beat": "Slide: Matrix of six media by working time, gloss, and aging — read it one question at a time as a map of tendencies",
+      "narration": "Read the six-media comparison across three questions, one at a time. First, how long can a painter keep working? Wet plaster sets the fresco painter's window, oil stays open for days, and tempera and acrylic dry fast. Second, what does the surface do with light? Fresco and egg tempera look matte, encaustic keeps a slight sheen, and oil can look deep and glossy. Third, what tends to happen later? Brittleness, yellowing, light sensitivity, and dirt pickup point in different directions. The comparison is schematic, so treat it as a map of tendencies, never as measurements. A medium earns more confidence when two or three answers agree.",
+      "slideTitle": "Three Questions Across Six Media",
+      "slideBullets": [
+       "Working time: plaster window, slow oil, fast tempera",
+       "Surface: matte, waxy sheen, or glossy depth",
+       "Schematic comparison shows tendencies, not measurements"
+      ],
+      "sourceRefs": [
+       {
+        "source": "mayer-1991",
+        "locator": "fresco"
+       },
+       {
+        "source": "mayer-1991",
+        "locator": "oil technique"
+       },
+       {
+        "source": "heritage-science",
+        "locator": "paint aging reviews"
+       }
+      ]
+     },
+     {
+      "beat": "Slide: Detail of a matte surface with visible brushwork — matteness opens the question of binder without answering it",
+      "narration": "A flat, matte surface is where confident guesses can easily go wrong. Fresco is matte, with color held in the plaster itself. Egg tempera is matte as a hard film, often on a panel. Gouache dries matte and opaque, thanks to added white or a heavier pigment load, and some oil can be matte as well. So matteness only opens the question. Ask what the paint belongs to. Day-section seams in a wall point toward fresco. Patient parallel hatching on a rigid panel points toward tempera, yet other paints can imitate that look. When a treatment decision depends on the answer, ask for binder analysis.",
+      "slideTitle": "Four Ways to Look Matte",
+      "slideBullets": [
+       "Fresco, tempera, gouache, and some oil overlap",
+       "Seams and supports narrow the field",
+       "High-stakes decisions call for binder analysis"
+      ],
+      "sourceRefs": [
+       {
+        "source": "gettens-stout-1966",
+        "locator": "fresco; giornate"
+       },
+       {
+        "source": "gettens-stout-1966",
+        "locator": "gouache"
+       },
+       {
+        "source": "cennini-thompson",
+        "locator": "egg tempera chapters"
+       }
+      ]
+     },
+     {
+      "beat": "Slide: Side-by-side layer sketch of a watercolor wash and an oil glaze — two kinds of glow come from different structures",
+      "narration": "Two paintings can both seem to glow for different structural reasons. In watercolor, thin color lets white paper show through, so the brightest spot may be paper nobody painted. In oil, slow drying lets a painter lay translucent glazes over lighter underpaint, building depth in layers. Time then adds a twist. Oil films can grow more transparent with age, so underdrawing or a changed passage, called a pentimento, may begin to show. Do not mistake such an emerging line for a later addition without checking. Ask what lies beneath the color you see: bare paper, lighter paint, or an earlier decision.",
+      "slideTitle": "Two Different Kinds of Glow",
+      "slideBullets": [
+       "Watercolor light comes from the paper",
+       "Oil depth comes from layered glazes",
+       "Aging oil can reveal earlier decisions"
+      ],
+      "sourceRefs": [
+       {
+        "source": "mayer-1991",
+        "locator": "watercolor technique"
+       },
+       {
+        "source": "studies-in-conservation",
+        "locator": "oil film aging"
+       }
+      ]
+     },
+     {
+      "beat": "Slide: Six practice passages sorted against the comparison matrix — pair at least two properties and justify analysis by consequence",
+      "narration": "The six-passage exercise rewards paired evidence. Name the medium, then support it with at least two kinds of clue: surface, working behavior, or aging. Passage E, for instance, is not watercolor merely because it looks light. Unpainted paper supplying the lights and pooling at wash edges make the case. Passage F is the trap, since it imitates oil blending. Its fast-dried flexible film, dirt-holding surface, and lack of yellowing together favor acrylic. Then choose one identification to confirm by analysis and defend the choice by consequences. F is a strong candidate, since acrylic is sensitive to some solvents, and a wrong call could misguide cleaning. Subject matter never counts.",
+      "slideTitle": "Handling the Six Passages",
+      "slideBullets": [
+       "Give at least two properties per match",
+       "Passage F imitates oil but favors acrylic",
+       "Choose analysis where a mistake matters"
+      ],
+      "sourceRefs": [
+       {
+        "source": "mayer-1991",
+        "locator": "watercolor"
+       },
+       {
+        "source": "mayer-1991",
+        "locator": "acrylic paint"
+       },
+       {
+        "source": "jaic",
+        "locator": "acrylic paint cleaning studies"
+       }
+      ]
+     },
+     {
+      "beat": "Slide: Cited texts and studies arranged by the claim each can test — workshop testimony and conservation research answer different questions",
+      "narration": "Each citation here can carry only so much weight. Cennini's tempera chapters are testimony about how one workshop tradition prepared and used paint. They cannot show that every tempera painter worked that way, or what binds a given panel. Theophilus also witnesses medieval practice, yet the cited book concerns metalwork and lost-wax casting, so check any wax passage before calling it an encaustic recipe. The acrylic cleaning studies bear on solvent risk, and the oil film studies bear on change over time. If a recipe and a surviving object disagree, report the mismatch. Do not bend the object to fit the text.",
+      "slideTitle": "Recipes, Studies, and Their Limits",
+      "slideBullets": [
+       "Cennini documents one tradition, not all tempera",
+       "Cited Theophilus book concerns metalwork and casting",
+       "Report conflicts between recipes and objects"
+      ],
+      "sourceRefs": [
+       {
+        "source": "cennini-thompson",
+        "locator": "tempera recipes"
+       },
+       {
+        "source": "theophilus-hawthorne",
+        "locator": "Book III, metalwork and lost-wax casting"
+       },
+       {
+        "source": "studies-in-conservation",
+        "locator": "oil film aging"
        }
       ]
      },
@@ -3650,8 +4114,8 @@
    "prerequisites": [
     "drawing-media-and-paper"
    ],
-   "outcome": "Distinguish relief, intaglio, lithography, screen, and photographic prints from impressions.",
-   "entry": "A print is an image transferred from a prepared surface, called a matrix, onto paper. Because the matrix can be used many times, prints exist in multiples, and small differences between impressions can reveal how they were made. In relief printing, such as woodcut, the image is what is left raised; the artist cuts away everything that should stay white, rolls ink on the raised surface, and presses paper against it. Lines tend to be bold, and white lines are cut marks. In intaglio, the opposite happens: lines are cut or bitten into a metal plate, ink is forced into the grooves, the surface is wiped, and damp paper is pressed hard into the grooves to pull the ink out. Engraving gives clean, swelling lines; etching, bitten by acid, gives freer lines. Lithography is flat: the image is drawn with a greasy material on stone or plate, and ink sticks only to the greasy areas while water repels it elsewhere, so crayon-like grain is characteristic. Screenprinting pushes ink through a stencil on mesh, giving flat, even color shapes. Photographic prints form the image by light acting on sensitive chemistry or, later, by digital output. Looking for plate marks, ink relief, grain, and stencil edges lets you name the process from the impression itself.",
+   "outcome": "Distinguish relief, intaglio, lithography, screen, and photographic prints from impressions, and read paper structure (laid/wove, sizing, watermark) as evidence.",
+   "entry": "A print is an image transferred from a prepared surface, called a matrix, onto paper. Because the matrix can be used many times, prints exist in multiples, and small differences between impressions can reveal how they were made. In relief printing, such as woodcut, the image is what is left raised; the artist cuts away everything that should stay white, rolls ink on the raised surface, and presses paper against it. Lines tend to be bold, and white lines are cut marks. In intaglio, the opposite happens: lines are cut or bitten into a metal plate, ink is forced into the grooves, the surface is wiped, and damp paper is pressed hard into the grooves to pull the ink out. Engraving gives clean, swelling lines; etching, bitten by acid, gives freer lines. Lithography is flat: the image is drawn with a greasy material on stone or plate, and ink sticks only to the greasy areas while water repels it elsewhere, so crayon-like grain is characteristic. Screenprinting pushes ink through a stencil on mesh, giving flat, even color shapes. Photographic prints form the image by light acting on sensitive chemistry or, later, by digital output. Looking for plate marks, ink relief, grain, and stencil edges lets you name the process from the impression itself. Paper is itself a process, not a neutral carrier: papermaking forms a sheet from fibre pulp on a mould, and laid or wove structure, sizing, and watermarks record how and where the sheet was made, which is evidence when dating or attributing an impression.",
    "study": [
     {
      "heading": "Relief",
@@ -3767,7 +4231,7 @@
      ]
     },
     {
-     "heading": "Photographic and digital prints",
+     "heading": "Photographic, digital, and paper processes",
      "bullets": [
       {
        "text": "Silver gelatin prints form the image in metallic silver within a gelatin layer and were the dominant black-and-white photographic print for much of the twentieth century.",
@@ -3802,6 +4266,15 @@
         {
          "source": "grabowski-fick-2015",
          "locator": "editions and states"
+        }
+       ]
+      },
+      {
+       "text": "Paper processes: a sheet formed from fibre pulp on a mould keeps the mould's pattern, so laid lines, chain lines, and watermarks identify papermaking practice; sizing controls how ink sits, and wove paper lacks laid lines. Paper evidence can date or localize an impression independently of the matrix.",
+       "sourceRefs": [
+        {
+         "source": "grabowski-fick-2015",
+         "locator": "paper and print identification"
         }
        ]
       }
@@ -3910,8 +4383,8 @@
      ]
     },
     {
-     "front": "State versus impression?",
-     "back": "State = matrix change; impression = one printed sheet.",
+     "front": "Laid lines and a watermark in a sheet indicate what?",
+     "back": "Papermaking on a laid mould: the sheet records the mould's wire pattern, and the watermark can help date or localize the paper.",
      "sourceRefs": [
       {
        "source": "grabowski-fick-2015",
@@ -4061,6 +4534,11 @@
      "Slide: visual for 'Planographic and stencil'. Say: Flat, even color alone does not prove screenprint; lithography and offset can also lay flat color, so edges and ink film must be checked.",
      "Slide: visual for 'Photographic and digital prints'. Say: Silver gelatin prints form the image in metallic silver within a gelatin layer and were the dominant black-and-white photographic print for much of the twentieth century.",
      "Slide: visual for 'Photographic and digital prints'. Say: Albumen, gelatin, and chromogenic color prints differ in binder, image material, and fading behavior, so process identification drives preservation.",
+     "Slide: magnified surface details with margin, line and tone marked — a fixed looking order keeps the subject from deciding the process.",
+     "Slide: four-panel ink diagram with the stencil panel beside the flat-stone panel — even color alone cannot separate screenprint from its look-alikes.",
+     "Slide: five impression cards labelled A to E, each with a rival reading — strong practice answers name the trap and resolve it with evidence.",
+     "Slide: engraved and etched line details next to two reference locators — references describe what a process leaves, while the sheet shows what is there.",
+     "Slide: two impressions of one image, one velvety and one thinner — wear and a changed matrix are different explanations for a difference.",
      "Slide: visual for 'Photographic and digital prints'. Say: Inkjet prints deposit droplets of dye or pigment ink on coated paper; dot structure under magnification distinguishes them from continuous-tone photographs."
     ],
     "deepScript": [
@@ -4146,7 +4624,27 @@
      },
      {
       "beat": "Slide: visual for 'Intaglio'. Say: Intaglio ink sits in incised or etched grooves below the plate surface and is pulled out by pressure onto damp paper.",
-      "narration": "Let intaglio carry this part of the argument. Intaglio ink sits in incised or etched grooves below the plate surface and is pulled out by pressure onto damp paper. Engraved lines swell and taper with burin pressure; etched lines are more uniform and can show acid-bitten texture. Look at the image: reading an impression. Test yourself: What is a plate mark? Indentation left by the intaglio plate edge in damp paper. Screenprinting pushes ink through a stencil on mesh, giving flat, even color shapes. Identify the process in the five described impressions in the practice materials, citing ink location, edge, and surface evidence, and note one feature that could mislead in each case.",
+      "narration": "Let intaglio carry this part of the argument. Intaglio ink sits in incised or etched grooves below the plate surface and is pulled out by pressure onto damp paper. A plate mark, the indentation from the plate edge, and raised ink lines are characteristic intaglio evidence, distinguishing it from relief and planographic processes.",
+      "slideTitle": "Intaglio",
+      "slideBullets": [
+       "Intaglio ink sits in incised or etched grooves below the plate surface and is pulled out…",
+       "Lithography depends on the repulsion of grease and water on a flat stone…",
+       "Engraved lines swell and taper with burin pressure; etched lines are more uniform…"
+      ],
+      "sourceRefs": [
+       {
+        "source": "grabowski-fick-2015",
+        "locator": "lithographic drawing"
+       },
+       {
+        "source": "grabowski-fick-2015",
+        "locator": "lithography"
+       }
+      ]
+     },
+     {
+      "beat": "Slide: visual for 'Intaglio'. Say: Engraved lines swell and taper with burin pressure; etched lines are more uniform and can show acid-bitten texture.",
+      "narration": "Treat intaglio as the test case here. Intaglio ink sits in incised or etched grooves below the plate surface and is pulled out by pressure onto damp paper. Engraved lines swell and taper with burin pressure; etched lines are more uniform and can show acid-bitten texture. Look at the image: reading an impression. Test yourself: What is a plate mark? Indentation left by the intaglio plate edge in damp paper. Screenprinting pushes ink through a stencil on mesh, giving flat, even color shapes. Identify the process in the five described impressions in the practice materials, citing ink location, edge, and surface evidence, and note one feature that could mislead in each case.",
       "slideTitle": "Intaglio",
       "slideBullets": [
        "Intaglio ink sits in incised or etched grooves below the plate surface and…",
@@ -4160,26 +4658,6 @@
        {
         "source": "grabowski-fick-2015",
         "locator": "engraving; etching"
-       }
-      ]
-     },
-     {
-      "beat": "Slide: visual for 'Intaglio'. Say: Engraved lines swell and taper with burin pressure; etched lines are more uniform and can show acid-bitten texture.",
-      "narration": "Treat intaglio as the test case here. Lithographic crayon grain reproduces the tooth of the stone, a texture unlike engraved or cut lines. Lithography depends on the repulsion of grease and water on a flat stone or plate; ink adheres to the greasy drawing only. Impression B: raised ink lines you can feel, a plate mark around the image, swelling-and-tapering lines. Test yourself: Engraving versus etching line? Engraving swells or tapers by burin; etching is acid-bitten, freer. Engraving gives clean, swelling lines; etching, bitten by acid, gives freer lines. Write the observation down; intaglio rewards a record.",
-      "slideTitle": "Intaglio",
-      "slideBullets": [
-       "Lithographic crayon grain reproduces the tooth of the stone, a texture unlike engraved…",
-       "Lithography depends on the repulsion of grease and water on a flat stone…",
-       "Engraved lines swell and taper with burin pressure; etched lines are more uniform…"
-      ],
-      "sourceRefs": [
-       {
-        "source": "grabowski-fick-2015",
-        "locator": "lithographic drawing"
-       },
-       {
-        "source": "grabowski-fick-2015",
-        "locator": "lithography"
        }
       ]
      },
@@ -4223,10 +4701,9 @@
      },
      {
       "beat": "Slide: visual for 'Planographic and stencil'. Say: Lithography depends on the repulsion of grease and water on a flat stone or plate; ink adheres to the greasy drawing only.",
-      "narration": "Stay with planographic and stencil until its parts are clear. Flat, even color alone does not prove screenprint; lithography and offset can also lay flat color, so edges and ink film must be checked. Screenprinting forces ink through open areas of a stencil on mesh, producing flat color with stencil-defined edges. Look at the image: where the ink sits decides the process. Test yourself: Screenprint edge trait? Flat color bounded by stencil edges, ink pushed through mesh. Hold your answer to this standard: process named with ink-location reasoning. Acid etching and solvent processes are taught for identification only; no acid handling is required.",
+      "narration": "Stay with planographic and stencil until its parts are clear. Screenprinting forces ink through open areas of a stencil on mesh, producing flat color with stencil-defined edges. Screenprinting pushes ink through a stencil on mesh, giving flat, even color shapes. Lithography is flat: the image is drawn with a greasy material on stone or plate, and ink sticks only to the greasy areas while water repels it elsewhere, so crayon-like grain is characteristic. Albumen, gelatin, and chromogenic color prints differ in binder, image material, and fading behavior, so process identification drives preservation. Let planographic and stencil revise your first reading where it must.",
       "slideTitle": "Planographic and Stencil",
       "slideBullets": [
-       "Flat, even color alone does not prove screenprint; lithography and offset can also…",
        "Screenprinting forces ink through open areas of a stencil on mesh, producing flat…",
        "Lithography depends on the repulsion of grease and water on a flat stone…"
       ],
@@ -4234,6 +4711,10 @@
        {
         "source": "grabowski-fick-2015",
         "locator": "screenprinting"
+       },
+       {
+        "source": "lavedrine-2009",
+        "locator": "photographic processes"
        }
       ]
      },
@@ -4258,9 +4739,10 @@
      },
      {
       "beat": "Slide: visual for 'Planographic and stencil'. Say: Screenprinting forces ink through open areas of a stencil on mesh, producing flat color with stencil-defined edges.",
-      "narration": "Give planographic and stencil a full minute of attention. Screenprinting forces ink through open areas of a stencil on mesh, producing flat color with stencil-defined edges. Screenprinting pushes ink through a stencil on mesh, giving flat, even color shapes. Lithography is flat: the image is drawn with a greasy material on stone or plate, and ink sticks only to the greasy areas while water repels it elsewhere, so crayon-like grain is characteristic. Albumen, gelatin, and chromogenic color prints differ in binder, image material, and fading behavior, so process identification drives preservation. Let planographic and stencil revise your first reading where it must.",
+      "narration": "Give planographic and stencil a full minute of attention. Flat, even color alone does not prove screenprint; lithography and offset can also lay flat color, so edges and ink film must be checked. Screenprinting forces ink through open areas of a stencil on mesh, producing flat color with stencil-defined edges. Look at the image: where the ink sits decides the process. Test yourself: Screenprint edge trait? Flat color bounded by stencil edges, ink pushed through mesh. Hold your answer to this standard: process named with ink-location reasoning. Acid etching and solvent processes are taught for identification only; no acid handling is required.",
       "slideTitle": "Planographic and Stencil",
       "slideBullets": [
+       "Flat, even color alone does not prove screenprint; lithography and offset can also…",
        "Screenprinting forces ink through open areas of a stencil on mesh, producing flat…",
        "Screenprinting pushes ink through a stencil on mesh, giving flat, even color shapes"
       ],
@@ -4268,10 +4750,6 @@
        {
         "source": "grabowski-fick-2015",
         "locator": "screenprinting"
-       },
-       {
-        "source": "lavedrine-2009",
-        "locator": "photographic processes"
        }
       ]
      },
@@ -4325,9 +4803,109 @@
       ]
      },
      {
+      "beat": "Slide: magnified surface details with margin, line and tone marked — a fixed looking order keeps the subject from deciding the process.",
+      "narration": "Give yourself a fixed order of looking at any sheet. Start in the margin just outside the image. An indentation running around the picture suggests a plate edge pressed into damp paper. Next, choose a dark line and ask where its ink sits. Ink you could feel standing up from the sheet was likely pulled out of a groove. A slight squash along the edge of a black shape suggests a raised surface pressing down. Finally, study a middle tone. Crayon-like grain points toward a greasy drawing on stone or plate, while a regular pattern of tiny colored dots points to droplets on coated paper.",
+      "slideTitle": "Margin, Line, Then Tone",
+      "slideBullets": [
+       "Check outside the image for a plate indentation",
+       "Ask where a dark line's ink sits",
+       "Read middle tones for grain or dots"
+      ],
+      "sourceRefs": [
+       {
+        "source": "mayer-1991",
+        "locator": "printing processes"
+       },
+       {
+        "source": "grabowski-fick-2015",
+        "locator": "intaglio"
+       }
+      ]
+     },
+     {
+      "beat": "Slide: four-panel ink diagram with the stencil panel beside the flat-stone panel — even color alone cannot separate screenprint from its look-alikes.",
+      "narration": "Suppose you meet an area of one smooth, even color, and the word screenprint is already forming. Hold it. Flatness is something lithography and offset can also produce, so it cannot decide the question alone. What would separate them? Go to the border of the shape and look for the sharp limit a stencil leaves. Then consider the ink film itself: is it thick and uniform, sitting as a layer on the paper, or does the image simply lie flat there? Check too for crayon grain, which would pull you toward lithography. If the edges and film stay ambiguous, the honest answer is that the process is not yet settled.",
+      "slideTitle": "When Flat Color Misleads",
+      "slideBullets": [
+       "Even color fits more than one process",
+       "Compare shape borders and ink film thickness",
+       "Leave ambiguous cases open, not forced"
+      ],
+      "sourceRefs": [
+       {
+        "source": "grabowski-fick-2015",
+        "locator": "screenprinting"
+       },
+       {
+        "source": "grabowski-fick-2015",
+        "locator": "lithography"
+       }
+      ]
+     },
+     {
+      "beat": "Slide: five impression cards labelled A to E, each with a rival reading — strong practice answers name the trap and resolve it with evidence.",
+      "narration": "The hardest part of the practice task is often naming what could mislead you, so think of it as a rival explanation. For the bold black shapes in A, the rival is a drawn imitation, so say which ink and edge evidence would rule it out. For B, the swelling lines lean toward engraving, but make your case for intaglio from the plate mark and raised ink first. For C, flat tonal areas could tempt you toward screen, and the grain answers that. For D, flat color alone is the trap; lean on the stencil-sharp edges and thick film together. For E, a printed picture can look photographic, so let the regular dots and coated paper decide.",
+      "slideTitle": "Rivals for Impressions A to E",
+      "slideBullets": [
+       "Treat the misleading feature as a rival explanation",
+       "Settle intaglio before naming the line type",
+       "Pair two kinds of evidence when color deceives"
+      ],
+      "sourceRefs": [
+       {
+        "source": "grabowski-fick-2015",
+        "locator": "relief printing"
+       },
+       {
+        "source": "heritage-science",
+        "locator": "inkjet print identification"
+       }
+      ]
+     },
+     {
+      "beat": "Slide: engraved and etched line details next to two reference locators — references describe what a process leaves, while the sheet shows what is there.",
+      "narration": "Suppose you want to check a caption that says etching. The Grabowski and Fick locator on engraving and etching is where you test the line description: do the strokes swell and taper like burin work, or run more uniform, with acid-bitten texture? Mayer's locator on intaglio prints bears on whether the sheet shows what intaglio should leave. Neither reference has examined your particular impression. A source can tell you what a process tends to produce; only the sheet can show what is there. A mismatch would be a caption saying etching over a sheet with crayon-like grain sitting flat and no plate mark. Report that conflict openly.",
+      "slideTitle": "Checking an Etching Caption",
+      "slideBullets": [
+       "Line references test swelling versus uniform strokes",
+       "References cannot inspect your particular sheet",
+       "Flat grain without plate mark contradicts etching"
+      ],
+      "sourceRefs": [
+       {
+        "source": "grabowski-fick-2015",
+        "locator": "engraving; etching"
+       },
+       {
+        "source": "mayer-1991",
+        "locator": "intaglio prints"
+       }
+      ]
+     },
+     {
+      "beat": "Slide: two impressions of one image, one velvety and one thinner — wear and a changed matrix are different explanations for a difference.",
+      "narration": "Two sheets show the same picture, yet one has a soft, velvety line and the other a thinner one. One possibility is drypoint: its burr holds extra ink and wears down quickly, so impressions from one matrix can differ across an edition. A change in richness is therefore not enough to announce a new state. If the drawing is identical and only the richness differs, wear is a fair suggestion. If a line appears on one and not the other, ask whether the matrix was altered between printings. Keep the words in their places: each sheet is an impression, the printing campaign is the edition, and a matrix change marks a new state.",
+      "slideTitle": "Wear or a New State?",
+      "slideBullets": [
+       "Burr wear can soften differences within an edition",
+       "A new state requires a matrix change",
+       "Compare the drawing itself, not just richness"
+      ],
+      "sourceRefs": [
+       {
+        "source": "grabowski-fick-2015",
+        "locator": "drypoint"
+       },
+       {
+        "source": "grabowski-fick-2015",
+        "locator": "editions and states"
+       }
+      ]
+     },
+     {
       "beat": "Slide: visual for 'Photographic and digital prints'. Say: Inkjet prints deposit droplets of dye or pigment ink on coated paper; dot structure under magnification distinguishes them from continuous-tone photographs.",
-      "narration": "Name what photographic and digital prints shows before you judge it. Inkjet prints deposit droplets of dye or pigment ink on coated paper; dot structure under magnification distinguishes them from continuous-tone photographs. Edition, state, and impression are distinct concepts: a state is a matrix change, an edition a printing campaign, an impression one sheet. Because the matrix can be used many times, prints exist in multiples, and small differences between impressions can reveal how they were made. Impression E: under magnification, a regular pattern of tiny colored dots on coated paper; no plate mark, no ink relief. Carry that caution about photographic and digital prints into the next comparison.",
-      "slideTitle": "Photographic and Digital Prints",
+      "narration": "Name what photographic and digital prints shows before you judge it. Inkjet prints deposit droplets of dye or pigment ink on coated paper; dot structure under magnification distinguishes them from continuous-tone photographs. Edition, state, and impression are distinct concepts: a state is a matrix change, an edition a printing campaign, an impression one sheet. Because the matrix can be used many times, prints exist in multiples, and small differences between impressions can reveal how they were made. Impression E: under magnification, a regular pattern of tiny colored dots on coated paper; no plate mark, no ink relief. Carry that caution about photographic and digital prints into the next comparison. Paper processes complete the picture: a sheet formed from fibre pulp on a mould keeps laid lines, chain lines, and watermarks from papermaking, and sizing controls how ink sits, so paper structure is evidence for dating and localizing an impression.",
+      "slideTitle": "Photographic, Digital, and Paper Processes",
       "slideBullets": [
        "Inkjet prints deposit droplets of dye or pigment ink on coated paper; dot…",
        "Edition, state, and impression are distinct concepts: a state is a matrix change,…"
@@ -4417,7 +4995,7 @@
      },
      {
       "beat": "Slide: diagram or detail for 'Photographic and digital prints'. Say: Silver gelatin prints form the image in metallic silver within a gelatin layer and were the dominant black-and-white photographic print for much of the twentieth century.",
-      "narration": "Name what photographic and digital prints shows before you judge it. Silver gelatin prints form the image in metallic silver within a gelatin layer and were the dominant black-and-white photographic print for much of the twentieth century. Photographic prints form the image by light acting on sensitive chemistry or, later, by digital output. Look at the image: reading an impression. Test yourself: Silver gelatin image material? Metallic silver particles in a gelatin layer. Albumen, gelatin, and chromogenic color prints differ in binder, image material, and fading behavior, so process identification drives preservation. Because the matrix can be used many times, prints exist in multiples, and small differences between impressions can reveal how they were made. Inkjet prints deposit droplets of dye or pigment ink on coated paper; dot structure under magnification distinguishes them from continuous-tone photographs.",
+      "narration": "Name what photographic and digital prints shows before you judge it. Silver gelatin prints form the image in metallic silver within a gelatin layer and were the dominant black-and-white photographic print for much of the twentieth century. Photographic prints form the image by light acting on sensitive chemistry or, later, by digital output. Look at the image: reading an impression. Test yourself: Silver gelatin image material? Metallic silver particles in a gelatin layer. Albumen, gelatin, and chromogenic color prints differ in binder, image material, and fading behavior, so process identification drives preservation. Because the matrix can be used many times, prints exist in multiples, and small differences between impressions can reveal how they were made. Inkjet prints deposit droplets of dye or pigment ink on coated paper; dot structure under magnification distinguishes them from continuous-tone photographs. And read the paper itself: laid lines, watermarks, and sizing from papermaking are evidence, not just a carrier for the image.",
       "slideTitle": "Photographic and Digital Prints",
       "slideBullets": [
        "Silver gelatin prints form the image in metallic silver within a gelatin layer…",
@@ -4911,6 +5489,11 @@
      "Slide: visual for 'Casting metal'. Say: Hollow bronze casting saves metal and weight; wall thickness and core material affect corrosion and structural risk.",
      "Slide: visual for 'Metal surface and patina'. Say: Patina is a surface layer on metal from corrosion or applied treatment; stable patinas can protect, while active chloride corrosion ('bronze disease') destroys.",
      "Slide: visual for 'Metal surface and patina'. Say: Bronze disease is cyclic chloride-driven corrosion producing powdery pale-green spots and pitting if untreated.",
+     "Slide: cross-section of a hollow bronze wall from interior to patina — reading layer by layer separates protective surface from active attack.",
+     "Slide: one vertical line shown on bronze, wood and marble — the same mark can be a seam, a join, a split or a fracture.",
+     "Slide: three timelines for marble, bronze and joined wood — each making step is proved by a mark and ends in a risk.",
+     "Slide: pale-green spots on a bronze foot beside two reference locators — color needs texture, distribution and history before a verdict.",
+     "Slide: clay figure before drying, after drying and after firing — size and durability both change after the modeling hands stop.",
      "Slide: visual for 'Metal surface and patina'. Say: Outdoor bronze suffers from acid deposition, runoff streaking, and loss of protective patina, requiring maintenance regimes."
     ],
     "deepScript": [
@@ -5008,21 +5591,20 @@
      },
      {
       "beat": "Slide: visual for 'Additive: clay and wax'. Say: Modeling clay is additive and reworkable while moist; fingerprints and modeling-tool marks are characteristic surface evidence.",
-      "narration": "Let additive: clay and wax carry this part of the argument. Clay shrinks on drying and firing, so modeled dimensions must allow for shrinkage to reach intended size. Unfired clay is fragile and water-sensitive; firing converts it to ceramic with far greater durability. Look at the image: tool and casting evidence. Bronze also changes color: a patina, a surface layer formed by corrosion or applied chemicals, can be brown, black, or green. Test yourself: Clay shrinkage stages? Drying and firing both shrink clay; allow for it in modeling. For the three described sculptures in the practice materials (carved marble, modeled-then-cast bronze, joined wood figure), reconstruct the making sequence from surface evidence and name the main preservation risk for each.",
+      "narration": "Let additive: clay and wax carry this part of the argument. Unfired clay is fragile and water-sensitive; firing converts it to ceramic with far greater durability. Modeling is additive: clay or wax is built up, pushed, and smoothed by hand, leaving fingerprints and tool marks. Test yourself: Patina definition? Surface layer on metal from corrosion or applied treatment. Look at the image: reading a bronze. Sculpture A: marble figure; claw-chisel marks survive under the drapery folds, rasp marks on the back, the front polished smooth; one thin wrist is cracked. Hold your answer to this standard: sequence ordered correctly with evidence per step.",
       "slideTitle": "Additive: Clay and Wax",
       "slideBullets": [
-       "Clay shrinks on drying and firing, so modeled dimensions must allow for shrinkage…",
        "Unfired clay is fragile and water-sensitive; firing converts it to ceramic with far…",
        "Modeling clay is additive and reworkable while moist; fingerprints and modeling-tool marks are…"
       ],
       "sourceRefs": [
        {
         "source": "peterson-2012",
-        "locator": "shrinkage"
+        "locator": "firing"
        },
        {
-        "source": "peterson-2012",
-        "locator": "firing"
+        "source": "cci-agents",
+        "locator": "pollutants; corrosion"
        }
       ]
      },
@@ -5066,20 +5648,21 @@
      },
      {
       "beat": "Slide: visual for 'Additive: clay and wax'. Say: Unfired clay is fragile and water-sensitive; firing converts it to ceramic with far greater durability.",
-      "narration": "Read additive: clay and wax as evidence, not decoration. Unfired clay is fragile and water-sensitive; firing converts it to ceramic with far greater durability. Modeling is additive: clay or wax is built up, pushed, and smoothed by hand, leaving fingerprints and tool marks. Test yourself: Patina definition? Surface layer on metal from corrosion or applied treatment. Look at the image: reading a bronze. Sculpture A: marble figure; claw-chisel marks survive under the drapery folds, rasp marks on the back, the front polished smooth; one thin wrist is cracked. Hold your answer to this standard: sequence ordered correctly with evidence per step.",
+      "narration": "Read additive: clay and wax as evidence, not decoration. Clay shrinks on drying and firing, so modeled dimensions must allow for shrinkage to reach intended size. Unfired clay is fragile and water-sensitive; firing converts it to ceramic with far greater durability. Look at the image: tool and casting evidence. Bronze also changes color: a patina, a surface layer formed by corrosion or applied chemicals, can be brown, black, or green. Test yourself: Clay shrinkage stages? Drying and firing both shrink clay; allow for it in modeling. For the three described sculptures in the practice materials (carved marble, modeled-then-cast bronze, joined wood figure), reconstruct the making sequence from surface evidence and name the main preservation risk for each.",
       "slideTitle": "Additive: Clay and Wax",
       "slideBullets": [
+       "Clay shrinks on drying and firing, so modeled dimensions must allow for shrinkage…",
        "Unfired clay is fragile and water-sensitive; firing converts it to ceramic with far…",
        "Modeling is additive: clay or wax is built up, pushed, and smoothed by…"
       ],
       "sourceRefs": [
        {
         "source": "peterson-2012",
-        "locator": "firing"
+        "locator": "shrinkage"
        },
        {
-        "source": "cci-agents",
-        "locator": "pollutants; corrosion"
+        "source": "peterson-2012",
+        "locator": "firing"
        }
       ]
      },
@@ -5190,6 +5773,110 @@
        {
         "source": "getty-gci",
         "locator": "outdoor sculpture conservation"
+       }
+      ]
+     },
+     {
+      "beat": "Slide: cross-section of a hollow bronze wall from interior to patina — reading layer by layer separates protective surface from active attack.",
+      "narration": "Imagine slicing through the wall of a hollow bronze and reading it from the inside out. On the inner side is the hollow itself, which saves metal and weight. Ask whether any core material is still involved, because it can affect corrosion and structural risk. Next comes the metal wall, whose thickness matters for the same reasons. On the outside sits the surface layer you actually see: the patina, whether formed by corrosion or by applied chemicals. A powdery pale-green spot with pitting beneath it is a different thing from an even brown, black, or green skin. The first suggests the metal is being attacked; the second may be protecting it.",
+      "slideTitle": "Through the Bronze Wall",
+      "slideBullets": [
+       "Hollow interiors save metal and weight",
+       "Core and wall thickness affect risk",
+       "Powdery pitting differs from an even skin"
+      ],
+      "sourceRefs": [
+       {
+        "source": "heritage-science",
+        "locator": "bronze casting studies"
+       },
+       {
+        "source": "studies-in-conservation",
+        "locator": "bronze disease"
+       }
+      ]
+     },
+     {
+      "beat": "Slide: one vertical line shown on bronze, wood and marble — the same mark can be a seam, a join, a split or a fracture.",
+      "narration": "A thin line runs down the side of a sculpture. Before you name it, decide what it could be. On a cast bronze it might be a mold seam that finishing did not remove. On a wooden figure it might be a join between blocks, or a split that has opened along the grain. On marble it might be a fracture, especially at a thin projection. Each reading predicts different company. A seam should sit alongside other casting evidence, such as filled core-pin holes. A wood split should respect the direction of the grain, which tool marks may help you trace. Gather a second clue before you commit.",
+      "slideTitle": "Seam, Join, or Crack?",
+      "slideBullets": [
+       "One line allows several material explanations",
+       "Seams should accompany other casting evidence",
+       "Wood splits relate to joins and grain"
+      ],
+      "sourceRefs": [
+       {
+        "source": "studies-in-conservation",
+        "locator": "bronze casting evidence"
+       },
+       {
+        "source": "cci-agents",
+        "locator": "wood; incorrect relative humidity"
+       }
+      ]
+     },
+     {
+      "beat": "Slide: three timelines for marble, bronze and joined wood — each making step is proved by a mark and ends in a risk.",
+      "narration": "For the three sculptures in the task, write the making sequence as a story that runs forward in time, then prove each step with a mark. With the marble, claw-chisel traces under the drapery and rasp marks on the back show stages that came before a polished front. With the bronze, fingerprints in the hair take you back to the modeling stage, before any metal was poured, while the seam and filled holes belong to casting and finishing. With the wood, begin by noting three blocks joined together, then the carving that follows the grain, and the traces of paint still in the recesses. Close each answer with one risk that follows from the material: fracture, chloride corrosion, or movement with humidity.",
+      "slideTitle": "Telling Each Making Story Forward",
+      "slideBullets": [
+       "Order the steps in time, with evidence",
+       "Fingerprints on bronze point back to modeling",
+       "Finish with a material-based preservation risk"
+      ],
+      "sourceRefs": [
+       {
+        "source": "gettens-stout-1966",
+        "locator": "stone carving tools"
+       },
+       {
+        "source": "gettens-stout-1966",
+        "locator": "lost-wax casting"
+       },
+       {
+        "source": "mayer-1991",
+        "locator": "stone and wood carving"
+       }
+      ]
+     },
+     {
+      "beat": "Slide: pale-green spots on a bronze foot beside two reference locators — color needs texture, distribution and history before a verdict.",
+      "narration": "Take the claim that green spots on a bronze foot are bronze disease. The locator on bronze disease in Studies in Conservation is the natural place to check the description: powdery, pale green, driven by chlorides, cyclic, with pitting. The outdoor sculpture conservation locator from the Getty speaks to a different question, how exposure, runoff, and acid deposition wear away a protective patina. Green streaks from rain would fit that second account better than the first. Neither source can see your object, and color by itself settles nothing. A mismatch would be a smooth, stable green layer, with no powder and no pits, being reported as active disease. Record distribution, texture, and history.",
+      "slideTitle": "Testing a Bronze Disease Claim",
+      "slideBullets": [
+       "Match powder and pitting to the description",
+       "Outdoor streaking raises a different question",
+       "Green color alone settles nothing"
+      ],
+      "sourceRefs": [
+       {
+        "source": "studies-in-conservation",
+        "locator": "bronze disease"
+       },
+       {
+        "source": "getty-gci",
+        "locator": "outdoor sculpture conservation"
+       }
+      ]
+     },
+     {
+      "beat": "Slide: clay figure before drying, after drying and after firing — size and durability both change after the modeling hands stop.",
+      "narration": "Clay is a useful reminder that making does not stop when the hands do. Suppose a sculptor wants a figure of a particular size. Because clay shrinks while drying and shrinks again in firing, the modeled form has to start larger than the intended result. While moist, the surface can be reworked, and a thumbprint can be smoothed away or left. Once fired, the object has become ceramic and is far more durable. An unfired piece remains fragile and sensitive to water. So when you meet a clay sculpture, ask whether it has been through the kiln before you judge its risk.",
+      "slideTitle": "After the Hands Stop",
+      "slideBullets": [
+       "Model larger to allow for two shrinkages",
+       "Moist surfaces can still be reworked",
+       "Ask about firing before judging risk"
+      ],
+      "sourceRefs": [
+       {
+        "source": "peterson-2012",
+        "locator": "shrinkage"
+       },
+       {
+        "source": "peterson-2012",
+        "locator": "firing"
        }
       ]
      },
@@ -5784,6 +6471,11 @@
      "Slide: visual for 'Glass and enamel'. Say: Stained glass joins colored pieces with lead came; the leading is structure as well as drawing, and its corrosion affects the whole panel.",
      "Slide: visual for 'Mosaic'. Say: Mosaic tesserae of stone or glass (smalti) are set in mortar; varied tilt produces the characteristic shimmer of gold-ground mosaics.",
      "Slide: visual for 'Mosaic'. Say: Gold tesserae sandwich gold leaf between glass layers, protecting the metal while reflecting light.",
+     "Slide: Cross-sections of glazed ceramic, enamel and mosaic beside the tapestry weave diagram — locate the depth at which each picture actually lives",
+     "Slide: Surface detail showing a fine crack network — sort crazing, crizzling and impact damage before naming a cause",
+     "Slide: Layer comparison of glaze, enamel and gold glass tessera — one glassy family doing different structural jobs",
+     "Slide: Three practice objects in columns for structure, risk and looking test — build each answer from observation",
+     "Slide: Faded red threads beside a dye pairing of madder and indigo — what a reference can confirm and what only the object can show",
      "Slide: visual for 'Mosaic'. Say: Mosaic failure often begins in the setting bed: mortar loss, moisture, and salt crystallization loosen tesserae."
     ],
     "deepScript": [
@@ -6055,6 +6747,110 @@
        {
         "source": "studies-in-conservation",
         "locator": "gold tesserae"
+       }
+      ]
+     },
+     {
+      "beat": "Slide: Cross-sections of glazed ceramic, enamel and mosaic beside the tapestry weave diagram — locate the depth at which each picture actually lives",
+      "narration": "Try one question on every diagram of these surfaces: how deep does the picture go? In tapestry, you can't peel the design away, because the colored weft you see is also the cloth holding together. A glazed pot is different. Decoration might lie in slip or under the glaze, sheltered beneath a glassy skin, or sit on top as overglaze enamel, where it wears on its own terms. Enamel on metal rests within wire walls or cut hollows. Mosaic puts the image in thousands of separate faces, all depending on a bed you mostly can't see. So before naming the subject, name the layers.",
+      "slideTitle": "How Deep Does the Picture Go?",
+      "slideBullets": [
+       "Tapestry: design and cloth cannot be separated",
+       "Ceramic decoration sits at different fired depths",
+       "Mosaic faces depend on a mostly hidden bed"
+      ],
+      "sourceRefs": [
+       {
+        "source": "peterson-2012",
+        "locator": "surface decoration"
+       },
+       {
+        "source": "gettens-stout-1966",
+        "locator": "tapestry"
+       }
+      ]
+     },
+     {
+      "beat": "Slide: Surface detail showing a fine crack network — sort crazing, crizzling and impact damage before naming a cause",
+      "narration": "Fine cracks invite quick verdicts, so slow down. First ask what is cracked. If the network runs through a glaze over a sound clay body, crazing is the word, and a mismatch in expansion between the two is the usual explanation. If the glass itself is breaking down into a fine web, unstable composition and humidity point toward crizzling. A break from a blow is another thing again. Then comes the harder case. A crackled glaze may have been wanted by its maker. The lines alone won't tell you. Look at their pattern, check whether staining has collected in them, and weigh what you know about the object's context.",
+      "slideTitle": "Three Kinds of Broken Surface",
+      "slideBullets": [
+       "Identify which material is cracked first",
+       "Crazing, crizzling and impact have different causes",
+       "Crackle may be intended; argue from evidence"
+      ],
+      "sourceRefs": [
+       {
+        "source": "peterson-2012",
+        "locator": "glazes; crazing"
+       },
+       {
+        "source": "studies-in-conservation",
+        "locator": "glass crizzling"
+       }
+      ]
+     },
+     {
+      "beat": "Slide: Layer comparison of glaze, enamel and gold glass tessera — one glassy family doing different structural jobs",
+      "narration": "Glassiness turns up again and again here, and that can blur your descriptions. A shiny surface isn't automatically enamel. Ask what the glassy material is fused to, or set into. Melted onto clay in the kiln, it's a glaze. Powdered and fused onto metal, it's enamel. Cut into small pieces and pressed into mortar, it serves as mosaic tesserae, and the gold ones trap their leaf between two layers of glass. In a stained glass window, colored pieces are held by lead came, which draws lines and carries the panel at once. The shine may look related, but the support changes what can fail.",
+      "slideTitle": "Same Shine, Different Support",
+      "slideBullets": [
+       "Glaze fuses to clay; enamel fuses to metal",
+       "Gold leaf sits between layers of glass",
+       "Lead came draws lines and holds panels"
+      ],
+      "sourceRefs": [
+       {
+        "source": "theophilus-hawthorne",
+        "locator": "enamel chapters"
+       },
+       {
+        "source": "studies-in-conservation",
+        "locator": "gold tesserae"
+       },
+       {
+        "source": "heritage-science",
+        "locator": "stained glass conservation"
+       }
+      ]
+     },
+     {
+      "beat": "Slide: Three practice objects in columns for structure, risk and looking test — build each answer from observation",
+      "narration": "For the comparison task, give each object three short sentences: structure, risk, test. Take the wool tapestry. The hunt exists in the weft, the pink reds and grazing holes point to light and pests, and magnifying the weave shows how color was built. For the green vessel, say that carving and glaze make the image together, note the cracked glaze over a sound body, and look closely at an edge where layers show. For the mosaic, tie the picture to angled tesserae, flag the exposed mortar and possible salts, and move a low light across it. A test has to be something you can watch happen.",
+      "slideTitle": "Structure, Risk, Test: Three Objects",
+      "slideBullets": [
+       "Give each object structure, risk and test",
+       "Match every risk to its material",
+       "Choose tests that produce something observable"
+      ],
+      "sourceRefs": [
+       {
+        "source": "cci-agents",
+        "locator": "textile structure and deterioration"
+       },
+       {
+        "source": "cci-agents",
+        "locator": "moisture; salts"
+       }
+      ]
+     },
+     {
+      "beat": "Slide: Faded red threads beside a dye pairing of madder and indigo — what a reference can confirm and what only the object can show",
+      "narration": "Suppose someone says those faded reds must be madder. The reference cited for dyes can settle a category: madder needs a mordant, while indigo is a vat dye that doesn't. It can't tell you what is in this particular tapestry. Fading to pink is an observation, not an identification, and a mordant dye's fastness depends on which mordant was used. Likewise, a source on textile deterioration can support light and pests as risks, but the holes and color loss still have to be seen on the object. A mismatch would be a claim that treats indigo and madder as one system.",
+      "slideTitle": "What a Dye Reference Settles",
+      "slideBullets": [
+       "References establish how dye systems differ",
+       "Faded color alone does not identify a dye",
+       "Damage must still be observed on the object"
+      ],
+      "sourceRefs": [
+       {
+        "source": "eastaugh-2008",
+        "locator": "madder (mordant dye); indigo (vat dye)"
+       },
+       {
+        "source": "cci-agents",
+        "locator": "textile deterioration"
        }
       ]
      },
@@ -6652,6 +7448,11 @@
      "Slide: visual for 'Digital carriers and formats'. Say: A perfect copy of a file is not automatically a preserved artwork if display equipment or behavior was part of the work.",
      "Slide: visual for 'Deciding what to preserve'. Say: Time-based media conservation documents artist intent about equipment, display, and acceptable variation before migration decisions.",
      "Slide: visual for 'Deciding what to preserve'. Say: ICOM-CC terminology separates preventive conservation, remedial conservation, and restoration, which frame different interventions for carriers versus content.",
+     "Slide: Layer diagrams of photographic carriers beside the digital dependency stack — trace where the image is held and what holds that",
+     "Slide: Vinegar syndrome loop next to a migration timeline — two different shapes of loss call for different timing",
+     "Slide: Four inventory items arranged on axes of uniqueness and decay rate — defend the order of action, not just name it",
+     "Slide: Blank intent record for the video work with equipment, display and variation fields — turn an artist conversation into usable instructions",
+     "Slide: Claim cards matched to kinds of evidence for film bases and storage — general stability findings do not identify a specific reel",
      "Slide: visual for 'Deciding what to preserve'. Say: Obsolescence is predictable in outline even when exact dates are not, so inventory and prioritization precede crisis copying."
     ],
     "deepScript": [
@@ -6931,6 +7732,110 @@
        {
         "source": "getty-gci",
         "locator": "time-based media conservation"
+       }
+      ]
+     },
+     {
+      "beat": "Slide: Layer diagrams of photographic carriers beside the digital dependency stack — trace where the image is held and what holds that",
+      "narration": "Read the layer diagrams from the image downward. Ask two things each time: what holds the picture, and what holds that? On a daguerreotype, the image is at the surface of a silvered plate, so a touch or creeping tarnish reaches it directly. In an albumen print, trouble can start in the egg white or show in the thin paper and its mount. In silver gelatin, metal particles depend on the gelatin around them. Now look at the digital stack. The file rests on storage, and reading it takes a format, software and hardware. The layers aren't glued together, yet losing one can still hide the work.",
+      "slideTitle": "Read Downward From the Image",
+      "slideBullets": [
+       "Ask what holds the picture, layer by layer",
+       "Daguerreotype damage reaches the image surface directly",
+       "Losing one digital layer can hide everything"
+      ],
+      "sourceRefs": [
+       {
+        "source": "lavedrine-2009",
+        "locator": "daguerreotype"
+       },
+       {
+        "source": "lavedrine-2009",
+        "locator": "albumen process"
+       },
+       {
+        "source": "heritage-science",
+        "locator": "digital preservation"
+       }
+      ]
+     },
+     {
+      "beat": "Slide: Vinegar syndrome loop next to a migration timeline — two different shapes of loss call for different timing",
+      "narration": "Compare the two shapes of loss. Acetate decay feeds itself: the acid it releases speeds the next round of damage, so delay gets more expensive as you wait. A digital file may look unchanged for years, then turn out to be unopenable because its surroundings moved on. A common mistake is to treat a matching checksum as proof that all is well. It tells you the bits in your copy are the same as before. It says nothing about whether any program can display them, or whether the projection, monitor or behavior the artist cared about survives. Identical data and a preserved work are separate findings.",
+      "slideTitle": "A Loop Versus a Cliff",
+      "slideBullets": [
+       "Acid from acetate decay speeds further decay",
+       "Unchanged files can still become unopenable",
+       "Matching checksums do not prove the work survives"
+      ],
+      "sourceRefs": [
+       {
+        "source": "reilly-1993",
+        "locator": "acetate deterioration"
+       },
+       {
+        "source": "heritage-science",
+        "locator": "digital surrogates; checksums"
+       }
+      ]
+     },
+     {
+      "beat": "Slide: Four inventory items arranged on axes of uniqueness and decay rate — defend the order of action, not just name it",
+      "narration": "When you rank the four items, write a reason beside each position. The acetate master leads because it is the only one and its smell and shrinkage show decay already under way. Your action there is referral to specialists and suitable cold storage, not handling it yourself. The inaccessible video is a close concern, partly because the living artist can still answer questions. The daguerreotype is irreplaceable, with tarnish advancing, so protect its case and environment. The color print is shifting, but it is one of five, and cold, dark storage is a sensible step. A good ranking says what would change your order.",
+      "slideTitle": "Defending Your Ranking",
+      "slideBullets": [
+       "Acetate master: unique and actively decaying",
+       "Living artist makes video questions answerable now",
+       "State what evidence would change your order"
+      ],
+      "sourceRefs": [
+       {
+        "source": "reilly-1993",
+        "locator": "storage conditions"
+       },
+       {
+        "source": "lavedrine-2009",
+        "locator": "chromogenic color"
+       }
+      ]
+     },
+     {
+      "beat": "Slide: Blank intent record for the video work with equipment, display and variation fields — turn an artist conversation into usable instructions",
+      "narration": "The video has no installation instructions, so imagine the conversation you'd want. Avoid asking only whether the work matters in its original form. Get specific. Does it need a particular player or monitor, or would another do? How should it be shown? May the picture look a little different on new equipment, and where is the limit? If the old software can be recreated, is that preferable to converting the file? Those answers help you choose between emulation and migration. Record who said what and when, so a later caretaker can tell an artist's stated wish from your own guess.",
+      "slideTitle": "Questions for the Living Artist",
+      "slideBullets": [
+       "Ask which equipment is essential or replaceable",
+       "Find the limit of acceptable visual variation",
+       "Separate stated wishes from caretaker guesses"
+      ],
+      "sourceRefs": [
+       {
+        "source": "jaic",
+        "locator": "artist intent; iteration reports"
+       },
+       {
+        "source": "getty-gci",
+        "locator": "time-based media conservation"
+       }
+      ]
+     },
+     {
+      "beat": "Slide: Claim cards matched to kinds of evidence for film bases and storage — general stability findings do not identify a specific reel",
+      "narration": "Take the claim that polyester is preferred for preservation copies. The film stability reference is where you would check how the three bases compare, and the storage reference point is where you would look for conditions to plan around. Neither can tell you what a particular reel in your hand is made of, or how far it has gone. For that you need observation and specialist identification. A mismatch would be a source placing acetate above polyester for stability, or a plan that treats cold storage as reversing shrinkage. The unit says it slows decay. Slowing is not repairing.",
+      "slideTitle": "General Findings, Particular Reels",
+      "slideBullets": [
+       "Check base comparisons against stability references",
+       "General data cannot identify a particular reel",
+       "Cold storage slows decay; it does not repair"
+      ],
+      "sourceRefs": [
+       {
+        "source": "reilly-1993",
+        "locator": "film base stability"
+       },
+       {
+        "source": "reilly-1993",
+        "locator": "storage conditions"
        }
       ]
      },
@@ -7566,6 +8471,11 @@
      "Slide: visual for 'Light and pollutants'. Say: Storage materials themselves can off-gas acids, so housing choices are part of pollutant control.",
      "Slide: visual for 'Pests, forces, water, fire, security'. Say: Integrated pest management combines monitoring, housekeeping, and exclusion before any pesticide use near collections.",
      "Slide: visual for 'Pests, forces, water, fire, security'. Say: Physical forces include handling, vibration, and impact; supports, mounts, and handling training are preventive controls.",
+     "Slide: Museum storage with boxed and shelved objects — walking the described basement store surface by surface so each risk is tied to something you can point at",
+     "Slide: Matrix of agents and materials — the silver in the oak cabinet tests whether you pair pollutant with material correctly",
+     "Slide: Cumulative versus catastrophic damage diagram — ranking the top three risks requires weighing speed, reach and evidence together",
+     "Slide: Checklist of controls sorted by term — each proposal gets a preventive, remedial or restoration label according to what it touches and why",
+     "Slide: Framework diagram with cited topics beside each claim — knowing what a reference can settle and what only the room can",
      "Slide: visual for 'Pests, forces, water, fire, security'. Say: Water and fire planning covers detection, suppression choices, salvage priorities, and recovery, not only prevention."
     ],
     "deepScript": [
@@ -7838,6 +8748,114 @@
        {
         "source": "cci-agents",
         "locator": "water; fire"
+       }
+      ]
+     },
+     {
+      "beat": "Slide: Museum storage with boxed and shelved objects — walking the described basement store surface by surface so each risk is tied to something you can point at",
+      "narration": "Picture yourself stepping into the basement store from the practice task, and resist the urge to name dangers at once. Walk it in order. Start at the exterior wall, which feels damp in winter, and notice what leans against it: oil paintings on canvas. Move to the floor and find mouse droppings in one corner. Look up, where acetate film reels sit on a high shelf beside a warm pipe. Turn to the small window that lets in direct afternoon sun. Then open the records, and find that there are none, because the spreadsheet vanished with a failed laptop. Every observation names a place, an object, and an agent.",
+      "slideTitle": "A Walk Through the Basement",
+      "slideBullets": [
+       "Move through the room in a fixed order",
+       "Tie each agent to a visible clue",
+       "Missing records count as an observation too"
+      ],
+      "sourceRefs": [
+       {
+        "source": "cci-agents",
+        "locator": "agents of deterioration framework"
+       },
+       {
+        "source": "cci-agents",
+        "locator": "risk framework"
+       }
+      ]
+     },
+     {
+      "beat": "Slide: Matrix of agents and materials — the silver in the oak cabinet tests whether you pair pollutant with material correctly",
+      "narration": "The oak cabinet is a good place to catch yourself. It holds silver, it is new, and you have learned that oak releases organic acids, so it is tempting to announce that the wood is tarnishing the metal. The pairing says something more careful. Organic acids from oak chiefly corrode lead, while silver is chiefly tarnished by sulfur compounds. So the cabinet deserves a question about what is off-gassing around the silver, but the evidence given does not show a sulfur source. The cardboard under the tapestries needs the same discipline. Some storage materials release acids, and that makes the boxes worth checking, not automatically guilty. Write down what is suspected separately from what is shown.",
+      "slideTitle": "The Oak Cabinet Trap",
+      "slideBullets": [
+       "Oak acids chiefly corrode lead, not silver",
+       "Sulfur compounds chiefly tarnish silver",
+       "Separate suspected threats from demonstrated ones"
+      ],
+      "sourceRefs": [
+       {
+        "source": "cci-agents",
+        "locator": "pollutants"
+       },
+       {
+        "source": "cci-agents",
+        "locator": "storage materials"
+       }
+      ]
+     },
+     {
+      "beat": "Slide: Cumulative versus catastrophic damage diagram — ranking the top three risks requires weighing speed, reach and evidence together",
+      "narration": "Ranking is where a list becomes a judgment. Ask three things of each risk: what evidence you have, what material it reaches, and whether harm builds slowly or arrives all at once. Damp against canvas scores on all counts, with cycling a likely concern you would confirm by monitoring. Droppings are direct evidence of pests beside wool, which pests eat, so that belongs high. Sun on textiles is cumulative and cannot be reversed. The lost inventory also has a strong claim, since unlabeled boxes can already mean lost information. Fire and water still get considered, even if you place them lower. Whatever three you choose, say why each outranks the fourth.",
+      "slideTitle": "Making the Top Three Defensible",
+      "slideBullets": [
+       "Weigh evidence, material reached, and rate of harm",
+       "Consider all ten before narrowing to three",
+       "Explain why each choice outranks the next"
+      ],
+      "sourceRefs": [
+       {
+        "source": "cci-agents",
+        "locator": "risk framework"
+       },
+       {
+        "source": "cci-agents",
+        "locator": "pests"
+       },
+       {
+        "source": "cci-agents",
+        "locator": "light, ultraviolet and infrared"
+       }
+      ]
+     },
+     {
+      "beat": "Slide: Checklist of controls sorted by term — each proposal gets a preventive, remedial or restoration label according to what it touches and why",
+      "narration": "Now label your proposals, using one test: does the action work directly on the object, and if so, to what end? Covering the window, moving the canvases off the damp wall, rehousing the tapestries, setting out pest monitoring, and rebuilding the inventory all leave the objects themselves unaltered by treatment. They are preventive, even though some involve careful handling. If a tapestry proves to be actively damaged, arresting that damage would be remedial, and you refer it onward. Making a painting easier to appreciate visually would be restoration, which this audit has no evidence to propose. Suspected mold or infestation goes to specialists. Also name the trade-off: less light and tighter storage can mean harder access.",
+      "slideTitle": "Labeling Each Proposed Action",
+      "slideBullets": [
+       "Preventive measures avoid direct intervention on objects",
+       "Active damage calls for remedial referral",
+       "State what access the controls may cost"
+      ],
+      "sourceRefs": [
+       {
+        "source": "icom-cc-2008",
+        "locator": "preventive conservation"
+       },
+       {
+        "source": "icom-cc-2008",
+        "locator": "remedial conservation; restoration"
+       }
+      ]
+     },
+     {
+      "beat": "Slide: Framework diagram with cited topics beside each claim — knowing what a reference can settle and what only the room can",
+      "narration": "Suppose a colleague challenges your report. The Canadian Conservation Institute framework, under relative humidity, pests or pollutants, is where you check a general claim, such as which materials an agent tends to harm. It cannot tell you that this particular wall is wet enough to be doing harm today. That needs observation and monitoring in the room. The ICOM-CC terminology can settle whether you called an action preventive or remedial correctly, but not whether the action is wise. For the film, cold storage guidance supports slowing decay, while the warm pipe is your local evidence. A mismatch would be a general statement presented as a finding about this store.",
+      "slideTitle": "What References Can and Cannot Settle",
+      "slideBullets": [
+       "Frameworks support general claims about material harm",
+       "Room conditions need observation and monitoring",
+       "Terminology checks labels, not the wisdom of actions"
+      ],
+      "sourceRefs": [
+       {
+        "source": "cci-agents",
+        "locator": "relative humidity effects"
+       },
+       {
+        "source": "icom-cc-2008",
+        "locator": "preventive conservation"
+       },
+       {
+        "source": "reilly-1993",
+        "locator": "cold storage"
        }
       ]
      },
@@ -8454,6 +9472,11 @@
      "Slide: visual for 'Sampling and analysis'. Say: Binder analysis (for example chromatography or mass spectrometry) generally requires a sample and answers medium questions imaging cannot.",
      "Slide: visual for 'Choosing and reporting'. Say: Non-invasive examination precedes sampling in standard conservation methodology, with sampling justified by a specific unanswered question.",
      "Slide: visual for 'Choosing and reporting'. Say: Every imaging method has blind spots that must be reported alongside positive findings to avoid overclaiming.",
+     "Slide: Four-panel schematic simulation of light methods — reading each panel as a statement about contrast rather than a picture of a real object",
+     "Slide: Schematic X-radiograph with density labels — a bright or quiet area has more than one possible explanation",
+     "Slide: Method comparison applied to three cases — writing each negative result as a precise limit before examining",
+     "Slide: Question-to-method flow ending in a sample — escalation is earned by naming what imaging left open",
+     "Slide: Labeled conservation examination image beside its report line — checking method, conditions and object before trusting any claim",
      "Slide: visual for 'Choosing and reporting'. Say: Conservation imagery must be labeled by method, conditions, and object; unlabeled images cannot serve as evidence."
     ],
     "deepScript": [
@@ -8524,17 +9547,17 @@
      },
      {
       "beat": "Slide: visual for 'Surface light methods'. Say: A dark patch under UV is evidence of different surface material, not by itself proof of forgery or date.",
-      "narration": "Here the focus narrows to surface light methods. Pigment identification methods include polarized light microscopy, Raman spectroscopy, and X-ray fluorescence, each with different sampling needs. X-ray fluorescence (XRF) can identify elements non-invasively at the surface, but elemental data alone do not uniquely name every pigment. Test yourself: Labeling rule for conservation images? Method, conditions, and object must be stated; unlabeled is not evidence. Case 2: a panel painting; a curator suspects a carbon underdrawing different from the painted composition. Each method answers a different question and has blind spots. Notice what surface light methods settles, and what it leaves open.",
+      "narration": "Here the focus narrows to surface light methods. Conservation imagery must be labeled by method, conditions, and object; unlabeled images cannot serve as evidence. State the question, the method's contrast mechanism, and what a negative result would and would not rule out, before examining. Only when non-invasive methods cannot answer the question does sampling follow: a tiny cross-section shows layer order, and pigment or binder analysis identifies materials. Hold your answer to this standard: negative-result limits stated. Test yourself: XRF limit? Identifies elements; does not alone uniquely name every pigment. Let sampling and analysis revise your first reading where it must.",
       "slideTitle": "Surface Light Methods",
       "slideBullets": [
-       "Pigment identification methods include polarized light microscopy, Raman spectroscopy, and X-ray fluorescence, each…",
-       "X-ray fluorescence (XRF) can identify elements non-invasively at the surface, but elemental data…",
+       "Conservation imagery must be labeled by method, conditions, and object; unlabeled images cannot…",
+       "State the question, the method's contrast mechanism, and what a negative result would…",
        "A dark patch under UV is evidence of different surface material, not by…"
       ],
       "sourceRefs": [
        {
-        "source": "heritage-science",
-        "locator": "pigment analysis methods"
+        "source": "icom-cc-2008",
+        "locator": "documentation terminology"
        },
        {
         "source": "heritage-science",
@@ -8658,17 +9681,17 @@
      },
      {
       "beat": "Slide: visual for 'Sampling and analysis'. Say: X-ray fluorescence (XRF) can identify elements non-invasively at the surface, but elemental data alone do not uniquely name every pigment.",
-      "narration": "Give sampling and analysis a full minute of attention. Conservation imagery must be labeled by method, conditions, and object; unlabeled images cannot serve as evidence. State the question, the method's contrast mechanism, and what a negative result would and would not rule out, before examining. Only when non-invasive methods cannot answer the question does sampling follow: a tiny cross-section shows layer order, and pigment or binder analysis identifies materials. Hold your answer to this standard: negative-result limits stated. Test yourself: XRF limit? Identifies elements; does not alone uniquely name every pigment. Let sampling and analysis revise your first reading where it must.",
+      "narration": "Give sampling and analysis a full minute of attention. Pigment identification methods include polarized light microscopy, Raman spectroscopy, and X-ray fluorescence, each with different sampling needs. X-ray fluorescence (XRF) can identify elements non-invasively at the surface, but elemental data alone do not uniquely name every pigment. Test yourself: Labeling rule for conservation images? Method, conditions, and object must be stated; unlabeled is not evidence. Case 2: a panel painting; a curator suspects a carbon underdrawing different from the painted composition. Each method answers a different question and has blind spots. Notice what surface light methods settles, and what it leaves open.",
       "slideTitle": "Sampling and Analysis",
       "slideBullets": [
-       "Conservation imagery must be labeled by method, conditions, and object; unlabeled images cannot…",
-       "State the question, the method's contrast mechanism, and what a negative result would…",
+       "Pigment identification methods include polarized light microscopy, Raman spectroscopy, and X-ray fluorescence, each…",
+       "X-ray fluorescence (XRF) can identify elements non-invasively at the surface, but elemental data…",
        "X-ray fluorescence (XRF) can identify elements non-invasively at the surface, but elemental data…"
       ],
       "sourceRefs": [
        {
-        "source": "icom-cc-2008",
-        "locator": "documentation terminology"
+        "source": "heritage-science",
+        "locator": "pigment analysis methods"
        },
        {
         "source": "heritage-science",
@@ -8726,6 +9749,118 @@
        {
         "source": "icom-cc-2008",
         "locator": "documentation terminology"
+       }
+      ]
+     },
+     {
+      "beat": "Slide: Four-panel schematic simulation of light methods — reading each panel as a statement about contrast rather than a picture of a real object",
+      "narration": "Take the four-panel schematic and read it as a set of claims about contrast. It is a simulation, so nothing in it is evidence about any painting. Still, it trains your eye. For each panel, ask what makes one area differ from its neighbor. Under a low raking beam, the difference is height: a ridge catches light and casts shadow. Under ultraviolet, it is whether a surface material glows. In infrared, it is whether the upper paint lets the radiation through and whether something carbon-based below absorbs it. In an X-radiograph, it is how strongly material blocks the beam. If you cannot name the source of contrast, you are not ready to interpret the picture.",
+      "slideTitle": "What Creates the Contrast",
+      "slideBullets": [
+       "Raking light contrasts differences in surface height",
+       "Ultraviolet contrasts glowing and dark surface materials",
+       "Simulated panels teach reading, never prove anything"
+      ],
+      "sourceRefs": [
+       {
+        "source": "getty-gci",
+        "locator": "technical examination"
+       },
+       {
+        "source": "munoz-vinas-2005",
+        "locator": "evidence and interpretation"
+       }
+      ]
+     },
+     {
+      "beat": "Slide: Schematic X-radiograph with density labels — a bright or quiet area has more than one possible explanation",
+      "narration": "Here is a boundary case. Imagine a bright patch on an X-radiograph. A newcomer may read it as an earlier figure hiding in the paint. But brightness reports only that something there blocks X-rays strongly. It could be lead white in an earlier composition, a loss filled with dense material, or part of the support such as a fastener. The image passes through the whole object, so everything along that path piles into one view. Shape and position help you narrow the options, and comparison with raking light may show whether the surface is disturbed at the same spot. Until then, report a dense area and list the candidates. Do not promote your favorite to a finding.",
+      "slideTitle": "One Bright Patch, Several Causes",
+      "slideBullets": [
+       "Brightness means strong blocking, not a specific story",
+       "All layers combine into a single view",
+       "Report candidates until another observation narrows them"
+      ],
+      "sourceRefs": [
+       {
+        "source": "getty-gci",
+        "locator": "X-radiography"
+       },
+       {
+        "source": "jaic",
+        "locator": "radiography in conservation"
+       }
+      ]
+     },
+     {
+      "beat": "Slide: Method comparison applied to three cases — writing each negative result as a precise limit before examining",
+      "narration": "For the three practice cases, write the disappointing outcome first. In the sky of the varnished painting, suppose ultraviolet shows no dark patches. You may say no retouching was distinguished by this method. You may not say the sky is untouched, since only many later retouchings read dark, not all. On the panel, suppose infrared reflectography shows no drawing. That could mean there is no carbon underdrawing, or that the paint above stayed opaque. It also says little about drawing that does not absorb the way carbon does. At the loss, a cross-section answers for the place sampled. Carrying its layer order across the entire painting would stretch one tiny location too far.",
+      "slideTitle": "Drafting the Disappointing Results",
+      "slideBullets": [
+       "No dark patches does not mean untouched",
+       "Missing underdrawing may reflect opaque paint",
+       "One sample speaks for its own location"
+      ],
+      "sourceRefs": [
+       {
+        "source": "studies-in-conservation",
+        "locator": "ultraviolet fluorescence"
+       },
+       {
+        "source": "studies-in-conservation",
+        "locator": "infrared limitations"
+       },
+       {
+        "source": "studies-in-conservation",
+        "locator": "cross-section analysis"
+       }
+      ]
+     },
+     {
+      "beat": "Slide: Question-to-method flow ending in a sample — escalation is earned by naming what imaging left open",
+      "narration": "Escalation needs a sentence you can defend: this question remains, imaging cannot answer it, and this sample can. The loss case shows how. The conservator needs the order of ground, paint, glaze and varnish before proposing treatment. Surface methods and imaging give useful clues, but a cross-section shows that sequence directly, and the existing loss edge is the logical place to consider. Now change the question. If you wanted to know which elements sit at the surface, X-ray fluorescence could address it without a sample. It would not name every pigment uniquely, and it would not identify the binder. A binder question generally does require a sample, for analysis such as chromatography or mass spectrometry.",
+      "slideTitle": "Earning the Right to Sample",
+      "slideBullets": [
+       "Name the question imaging has left open",
+       "XRF gives elements, not a complete pigment identity",
+       "Binder questions generally require a physical sample"
+      ],
+      "sourceRefs": [
+       {
+        "source": "appelbaum-2007",
+        "locator": "examination methodology"
+       },
+       {
+        "source": "heritage-science",
+        "locator": "XRF analysis"
+       },
+       {
+        "source": "jaic",
+        "locator": "binder analysis"
+       }
+      ]
+     },
+     {
+      "beat": "Slide: Labeled conservation examination image beside its report line — checking method, conditions and object before trusting any claim",
+      "narration": "When someone shows you an examination image to support a claim, check it in layers. First, the label: which method, under what conditions, and which object? If any of those is missing, it cannot serve as evidence. Next, compare the claim with what the method can register. A caption saying ultraviolet proves a forgery overshoots, because a dark patch shows only a different surface material. A claim that infrared reveals a pigment's identity from a dark line alone would also deserve a challenge. The unit's references on documentation, ultraviolet fluorescence and infrared limits are where you would test these points. They can support how a method behaves, but only the properly recorded examination speaks for the object.",
+      "slideTitle": "Auditing an Examination Claim",
+      "slideBullets": [
+       "Confirm method, conditions, and object are stated",
+       "Match each claim to what the method registers",
+       "References explain methods; records speak for objects"
+      ],
+      "sourceRefs": [
+       {
+        "source": "icom-cc-2008",
+        "locator": "documentation terminology"
+       },
+       {
+        "source": "studies-in-conservation",
+        "locator": "ultraviolet fluorescence"
+       },
+       {
+        "source": "studies-in-conservation",
+        "locator": "infrared limitations"
        }
       ]
      },
@@ -9321,6 +10456,11 @@
      "Slide: visual for 'Retouching and reintegration'. Say: Legibility at viewing distance plus detectability at close range is a workable honesty test for reintegration.",
      "Slide: visual for 'Whose values, which history'. Say: Later additions (overpaint, reframing, ritual use deposits) may acquire significance; removing them is a historical decision, not only a technical one.",
      "Slide: visual for 'Whose values, which history'. Say: Stakeholders (owners, communities, scholars, public) may value different states of an object; conservation proposals should name whose goals govern.",
+     "Slide: Conservator examining a work under magnification — sort the church painting's problems by layer before proposing anything.",
+     "Slide: Flow diagram of conservation decision steps with stop points — a stop is a reasoned outcome with conditions for moving again.",
+     "Slide: Retouched loss shown at two viewing distances — compare an honest fill with two ways it can go wrong.",
+     "Slide: Treatment as an argued decision, goals first — build the practice answer around competing requests from parish and museum.",
+     "Slide: Examination before treatment — match each claim about the painting to the kind of evidence that could test it.",
      "Slide: visual for 'Whose values, which history'. Say: This unit teaches conservation literacy, not professional treatment; hands-on treatment requires trained conservators."
     ],
     "deepScript": [
@@ -9392,12 +10532,32 @@
      },
      {
       "beat": "Slide: visual for 'Principles'. Say: Historical and philosophical debates (cleaning controversies) show values, not only chemistry, drive treatment decisions.",
-      "narration": "Here the focus narrows to principles. Varnish removal decisions weigh improved legibility against irreversibility and risk to glazes and lean paint beneath. Surface dirt, discolored varnish, and original toning are different layers; conflating them produces overcleaning. Test yourself: Later additions: automatic removal? No; they may have acquired historical significance. Cleaning tests, solubility assessment, and examination (UV, cross-section) precede any general cleaning. Retouching a loss can make an image readable again, but if the repair pretends to be original paint, it falsifies the record. Conservators therefore work from documentation: photographs, examination records, and treatment proposals written before work begins.",
+      "narration": "Here the focus narrows to principles. Stakeholders (owners, communities, scholars, public) may value different states of an object; conservation proposals should name whose goals govern. This unit teaches conservation literacy, not professional treatment; hands-on treatment requires trained conservators. Look at the image: treatment as argued decision. Test yourself: What is tratteggio? Fine-stroke reintegration visible close up, legible at distance. Hold your answer to this standard: documentation plan included. Doing nothing beyond preventive care and documentation is a legitimate, arguable treatment decision, not an absence of one. Keep the claim and the evidence for retouching and reintegration side by side.",
       "slideTitle": "Principles",
+      "slideBullets": [
+       "Stakeholders (owners, communities, scholars, public) may value different states of an object; conservation…",
+       "This unit teaches conservation literacy, not professional treatment; hands-on treatment requires trained conservators",
+       "Historical and philosophical debates (cleaning controversies) show values, not only chemistry, drive treatment…"
+      ],
+      "sourceRefs": [
+       {
+        "source": "appelbaum-2007",
+        "locator": "values in treatment planning"
+       },
+       {
+        "source": "icom-cc-2008",
+        "locator": "professional terminology and scope"
+       }
+      ]
+     },
+     {
+      "beat": "Slide: visual for 'Cleaning decisions'. Say: Varnish removal decisions weigh improved legibility against irreversibility and risk to glazes and lean paint beneath.",
+      "narration": "Let cleaning decisions carry this part of the argument. Varnish removal decisions weigh improved legibility against irreversibility and risk to glazes and lean paint beneath. Surface dirt, discolored varnish, and original toning are different layers; conflating them produces overcleaning. Test yourself: Later additions: automatic removal? No; they may have acquired historical significance. Cleaning tests, solubility assessment, and examination (UV, cross-section) precede any general cleaning. Retouching a loss can make an image readable again, but if the repair pretends to be original paint, it falsifies the record. Conservators therefore work from documentation: photographs, examination records, and treatment proposals written before work begins.",
+      "slideTitle": "Cleaning Decisions",
       "slideBullets": [
        "Varnish removal decisions weigh improved legibility against irreversibility and risk to glazes and…",
        "Surface dirt, discolored varnish, and original toning are different layers; conflating them produces…",
-       "Historical and philosophical debates (cleaning controversies) show values, not only chemistry, drive treatment…"
+       "A brighter result is not evidence of a correct cleaning; the test is…"
       ],
       "sourceRefs": [
        {
@@ -9411,37 +10571,22 @@
       ]
      },
      {
-      "beat": "Slide: visual for 'Cleaning decisions'. Say: Varnish removal decisions weigh improved legibility against irreversibility and risk to glazes and lean paint beneath.",
-      "narration": "Let cleaning decisions carry this part of the argument. Varnish removal decisions weigh improved legibility against irreversibility and risk to glazes and lean paint beneath. A brighter result is not evidence of a correct cleaning; the test is what original material remains. Look at the image: legible far, detectable near. Test yourself: Main varnish-removal risks? Irreversibility and loss of glazes or lean original paint. A strong answer: examine or document (UV, tests), partial or no varnish removal argued from glaze risk, losses inpainted distinguishably, overpaint significance assessed with stakeholders, preventive care and monitoring as baseline.",
-      "slideTitle": "Cleaning Decisions",
-      "slideBullets": [
-       "Varnish removal decisions weigh improved legibility against irreversibility and risk to glazes and…",
-       "A brighter result is not evidence of a correct cleaning; the test is…"
-      ],
-      "sourceRefs": [
-       {
-        "source": "appelbaum-2007",
-        "locator": "cleaning"
-       }
-      ]
-     },
-     {
       "beat": "Slide: visual for 'Cleaning decisions'. Say: Cleaning tests, solubility assessment, and examination (UV, cross-section) precede any general cleaning.",
-      "narration": "Treat cleaning decisions as the test case here. Retouching (inpainting) is conventionally confined to losses, using stable, distinguishable-on-close-inspection materials. Tratteggio and related techniques reintegrate losses with fine strokes visible at close range, balancing legibility and honesty. No examination beyond visual inspection has been done. Look at the image: examination before treatment. Argue a treatment decision for the painting described in the practice materials, with yellowed varnish, two losses, and a significant later overpaint: state goals and stakeholders, examination first, what you would and would not do, and how documentation preserves evidence. Write the observation down; cleaning decisions rewards a record.",
+      "narration": "Treat cleaning decisions as the test case here. Retouching over original paint to improve appearance crosses from compensation into falsification of the record. Legibility at viewing distance plus detectability at close range is a workable honesty test for reintegration. Test yourself: Retouching confined to what? Losses only, with stable, close-range-distinguishable materials. The parish wants the painting 'bright again' for an anniversary; a museum has requested it for loan. No hands-on treatment is performed. Hold your answer to this standard: later overpaint treated as historical decision. Literacy and argument only. Later additions (overpaint, reframing, ritual use deposits) may acquire significance; removing them is a historical decision, not only a technical one.",
       "slideTitle": "Cleaning Decisions",
       "slideBullets": [
-       "Retouching (inpainting) is conventionally confined to losses, using stable, distinguishable-on-close-inspection materials",
-       "Tratteggio and related techniques reintegrate losses with fine strokes visible at close range,…",
+       "Retouching over original paint to improve appearance crosses from compensation into falsification of…",
+       "Legibility at viewing distance plus detectability at close range is a workable honesty…",
        "Cleaning tests, solubility assessment, and examination (UV, cross-section) precede any general cleaning"
       ],
       "sourceRefs": [
        {
-        "source": "appelbaum-2007",
-        "locator": "inpainting"
+        "source": "munoz-vinas-2005",
+        "locator": "authenticity and intervention"
        },
        {
-        "source": "price-talley-vaccaro-1996",
-        "locator": "reintegration theory"
+        "source": "appelbaum-2007",
+        "locator": "inpainting"
        }
       ]
      },
@@ -9462,41 +10607,36 @@
      },
      {
       "beat": "Slide: visual for 'Cleaning decisions'. Say: A brighter result is not evidence of a correct cleaning; the test is what original material remains.",
-      "narration": "Read cleaning decisions as evidence, not decoration. Retouching over original paint to improve appearance crosses from compensation into falsification of the record. Legibility at viewing distance plus detectability at close range is a workable honesty test for reintegration. Test yourself: Retouching confined to what? Losses only, with stable, close-range-distinguishable materials. The parish wants the painting 'bright again' for an anniversary; a museum has requested it for loan. No hands-on treatment is performed. Hold your answer to this standard: later overpaint treated as historical decision. Literacy and argument only. Later additions (overpaint, reframing, ritual use deposits) may acquire significance; removing them is a historical decision, not only a technical one.",
+      "narration": "Read cleaning decisions as evidence, not decoration. Varnish removal decisions weigh improved legibility against irreversibility and risk to glazes and lean paint beneath. A brighter result is not evidence of a correct cleaning; the test is what original material remains. Look at the image: legible far, detectable near. Test yourself: Main varnish-removal risks? Irreversibility and loss of glazes or lean original paint. A strong answer: examine or document (UV, tests), partial or no varnish removal argued from glaze risk, losses inpainted distinguishably, overpaint significance assessed with stakeholders, preventive care and monitoring as baseline.",
       "slideTitle": "Cleaning Decisions",
       "slideBullets": [
-       "Retouching over original paint to improve appearance crosses from compensation into falsification of…",
-       "Legibility at viewing distance plus detectability at close range is a workable honesty…",
+       "Varnish removal decisions weigh improved legibility against irreversibility and risk to glazes and…",
        "A brighter result is not evidence of a correct cleaning; the test is…"
       ],
       "sourceRefs": [
        {
-        "source": "munoz-vinas-2005",
-        "locator": "authenticity and intervention"
-       },
-       {
         "source": "appelbaum-2007",
-        "locator": "inpainting"
+        "locator": "cleaning"
        }
       ]
      },
      {
       "beat": "Slide: visual for 'Retouching and reintegration'. Say: Retouching (inpainting) is conventionally confined to losses, using stable, distinguishable-on-close-inspection materials.",
-      "narration": "Stay with retouching and reintegration until its parts are clear. Stakeholders (owners, communities, scholars, public) may value different states of an object; conservation proposals should name whose goals govern. This unit teaches conservation literacy, not professional treatment; hands-on treatment requires trained conservators. Look at the image: treatment as argued decision. Test yourself: What is tratteggio? Fine-stroke reintegration visible close up, legible at distance. Hold your answer to this standard: documentation plan included. Doing nothing beyond preventive care and documentation is a legitimate, arguable treatment decision, not an absence of one. Keep the claim and the evidence for retouching and reintegration side by side.",
+      "narration": "Stay with retouching and reintegration until its parts are clear. Retouching (inpainting) is conventionally confined to losses, using stable, distinguishable-on-close-inspection materials. Tratteggio and related techniques reintegrate losses with fine strokes visible at close range, balancing legibility and honesty. No examination beyond visual inspection has been done. Look at the image: examination before treatment. Argue a treatment decision for the painting described in the practice materials, with yellowed varnish, two losses, and a significant later overpaint: state goals and stakeholders, examination first, what you would and would not do, and how documentation preserves evidence. Write the observation down; cleaning decisions rewards a record.",
       "slideTitle": "Retouching and Reintegration",
       "slideBullets": [
-       "Stakeholders (owners, communities, scholars, public) may value different states of an object; conservation…",
-       "This unit teaches conservation literacy, not professional treatment; hands-on treatment requires trained conservators",
+       "Retouching (inpainting) is conventionally confined to losses, using stable, distinguishable-on-close-inspection materials",
+       "Tratteggio and related techniques reintegrate losses with fine strokes visible at close range,…",
        "Retouching (inpainting) is conventionally confined to losses, using stable, distinguishable-on-close-inspection materials"
       ],
       "sourceRefs": [
        {
         "source": "appelbaum-2007",
-        "locator": "values in treatment planning"
+        "locator": "inpainting"
        },
        {
-        "source": "icom-cc-2008",
-        "locator": "professional terminology and scope"
+        "source": "price-talley-vaccaro-1996",
+        "locator": "reintegration theory"
        }
       ]
      },
@@ -9592,6 +10732,110 @@
        {
         "source": "icom-cc-2008",
         "locator": "professional terminology and scope"
+       }
+      ]
+     },
+     {
+      "beat": "Slide: Conservator examining a work under magnification — sort the church painting's problems by layer before proposing anything.",
+      "narration": "Picture the church painting under magnification and sort what you find by layer. On the surface there may be dirt. Below that sits a natural resin varnish that has gone yellow. There is also a nineteenth-century overpaint on one figure's drapery, and at both lower corners, losses where the ground shows through. Each calls for its own question. Is this something that arrived later, something that was part of the intended surface, or something missing altogether? So far, the dossier reports only visual inspection. Your eye can tell you that the picture looks yellow. It cannot tell you where varnish ends and original toning or thin glaze begins, so that boundary stays open until testing.",
+      "slideTitle": "Sorting the Church Painting by Layer",
+      "slideBullets": [
+       "Dirt, varnish, toning and overpaint need separate questions",
+       "Corner losses expose ground: something is missing",
+       "Eyes alone cannot locate the varnish boundary"
+      ],
+      "sourceRefs": [
+       {
+        "source": "appelbaum-2007",
+        "locator": "cleaning"
+       },
+       {
+        "source": "studies-in-conservation",
+        "locator": "cleaning methodology"
+       }
+      ]
+     },
+     {
+      "beat": "Slide: Flow diagram of conservation decision steps with stop points — a stop is a reasoned outcome with conditions for moving again.",
+      "narration": "A decision diagram with stop points deserves a careful reading, because a stop can be mistaken for failure. Suppose tests suggest the varnish cannot be thinned without putting glazes at risk. You stop there, and you write down why. Suppose nobody can yet say what lies beneath the drapery overpaint. You stop again. In each case, state what would let the work move forward: a test result, an examination record, or an agreement among the people with a stake in the picture. That turns waiting into a position someone can challenge. Meanwhile preventive care and monitoring continue, so the painting is still being looked after while the harder questions remain unanswered.",
+      "slideTitle": "When Stopping Is the Decision",
+      "slideBullets": [
+       "Record why you stopped, not only that you did",
+       "Name what evidence would let treatment proceed",
+       "Preventive care continues while questions stay open"
+      ],
+      "sourceRefs": [
+       {
+        "source": "appelbaum-2007",
+        "locator": "minimal intervention"
+       },
+       {
+        "source": "icom-cc-2008",
+        "locator": "professional terminology and scope"
+       }
+      ]
+     },
+     {
+      "beat": "Slide: Retouched loss shown at two viewing distances — compare an honest fill with two ways it can go wrong.",
+      "narration": "Take one corner loss and imagine three repairs. In the first, the gap is left stark, and from across the church your eye keeps jumping to it. In the second, the fill is so seamless that even a close examiner cannot tell it from seventeenth-century paint. In the third, fine tratteggio strokes settle into the image at a distance and show themselves up close. The second may look the most skilful, yet it hides what happened. The third passes the two-distance test. Check one more thing: where the strokes end. If they creep past the edge of the loss onto surviving paint, good technique no longer excuses them.",
+      "slideTitle": "Three Ways to Fill a Corner",
+      "slideBullets": [
+       "A stark gap can dominate the distant view",
+       "A seamless fill conceals what happened",
+       "Strokes must stop at the edge of loss"
+      ],
+      "sourceRefs": [
+       {
+        "source": "appelbaum-2007",
+        "locator": "inpainting"
+       },
+       {
+        "source": "price-talley-vaccaro-1996",
+        "locator": "reintegration theory"
+       }
+      ]
+     },
+     {
+      "beat": "Slide: Treatment as an argued decision, goals first — build the practice answer around competing requests from parish and museum.",
+      "narration": "When you write the practice case, begin with the two requests pulling on this painting. The parish wants it bright for an anniversary. A museum wants it on loan. Neither is a treatment goal yet. Rephrase them: should the image read more clearly in the church, and is it stable enough to travel? Then say whose goals govern, and do not let the anniversary date set the pace of examination. A model line of argument puts documentation, ultraviolet study and tests first, allows partial cleaning or none, and inpaints the losses distinguishably. For the overpaint, weigh the memorial gift recorded by the parish against the wish to recover the earlier drapery color.",
+      "slideTitle": "Turning Requests into Treatment Goals",
+      "slideBullets": [
+       "Anniversary and loan requests are not yet goals",
+       "The calendar should not rush examination",
+       "Weigh the memorial gift against earlier color"
+      ],
+      "sourceRefs": [
+       {
+        "source": "appelbaum-2007",
+        "locator": "values in treatment planning"
+       },
+       {
+        "source": "munoz-vinas-2005",
+        "locator": "object biography"
+       }
+      ]
+     },
+     {
+      "beat": "Slide: Examination before treatment — match each claim about the painting to the kind of evidence that could test it.",
+      "narration": "Match each claim to something that could test it. If you say the varnish can safely come off, the cleaning methodology reference in Studies in Conservation is the place to check how that is tested, but only tests on this painting can answer for its glazes. If you call a treatment reversible, set that beside the reversibility critique by Muñoz Viñas, and ask whether retreatable is the more honest word. If you promise documentation, the ICOM-CC reference concerns that duty, yet it cannot show that your records exist. A mismatch would be a proposal claiming full reversal when removed material cannot be restored. Rewrite that claim before anyone touches the painting.",
+      "slideTitle": "Which Evidence Tests Which Claim",
+      "slideBullets": [
+       "General methods cannot answer for this painting's glazes",
+       "Compare reversibility claims with retreatability",
+       "A documentation duty is not an actual record"
+      ],
+      "sourceRefs": [
+       {
+        "source": "studies-in-conservation",
+        "locator": "cleaning methodology"
+       },
+       {
+        "source": "munoz-vinas-2005",
+        "locator": "reversibility critique"
+       },
+       {
+        "source": "icom-cc-2008",
+        "locator": "documentation"
        }
       ]
      },
@@ -10170,6 +11414,11 @@
      "Slide: visual for 'Condition reporting'. Say: A condition report records materials, dimensions, construction, and condition (cracks, losses, repairs) in neutral, locatable terms, with photographs.",
      "Slide: visual for 'Condition reporting'. Say: Condition reports serve loans, insurance, treatment planning, and authentication by fixing an object's state at a dated moment.",
      "Slide: visual for 'Condition reporting'. Say: Reports separate observation from interpretation: what is seen, where, and how extensive, before any cause or attribution claim.",
+     "Slide: Outline diagram with numbered condition annotations and legend — turn the panel dossier into locatable, observation-first notes.",
+     "Slide: Diagram of three evidence kinds with their failure modes — the unbroken crack network is a warning sign that still needs explaining.",
+     "Slide: Historical copy of an earlier composition in a museum collection — weak resemblance to secure works does not establish intent to deceive.",
+     "Slide: Provenance chain with a marked break — test the 1912 entry, the long silence, and the undated letter separately.",
+     "Slide: Authentication as triangulation — state a bounded confidence level and name the next test that could change it.",
      "Slide: visual for 'Condition reporting'. Say: Write condition so a stranger could find every noted feature on the object without asking the author."
     ],
     "deepScript": [
@@ -10229,21 +11478,21 @@
      },
      {
       "beat": "Slide: visual for 'Copy, replica, forgery'. Say: Label the claim being tested (date, author, workshop, later copy) before weighing evidence for or against it.",
-      "narration": "Let copy, replica, forgery set the terms for what follows. Anachronistic pigments or binders in original layers are strong evidence against a claimed date, once restoration and contamination are excluded. Support evidence (panel dendrochronology, canvas weave, paper watermarks) can date materials, though old supports can be reused. Telling these apart takes three kinds of evidence working together. Test yourself: Anachronistic pigment proves what? Against claimed date, if in original layers and not restoration. Provenance evidence asks where the object has been: ownership history, sale records, exhibition labels, and documents, checked for gaps and inconsistencies.",
+      "narration": "Let copy, replica, forgery set the terms for what follows. Provenance research builds an ownership chain from sale, exhibition, and archive records, marking gaps rather than filling them by assumption. Provenance evidence asks where the object has been: ownership history, sale records, exhibition labels, and documents, checked for gaps and inconsistencies. Telling these apart takes three kinds of evidence working together. Hold your answer to this standard: condition report neutral, locatable, dated, observation-first. Test yourself: Three evidence kinds? Material, provenance, and connoisseurship. Provenance: a 1912 sale catalogue entry, then no record until a 1987 private purchase; the seller's file includes a typed letter, undated, asserting earlier ownership.",
       "slideTitle": "Copy, Replica, Forgery",
       "slideBullets": [
-       "Anachronistic pigments or binders in original layers are strong evidence against a claimed…",
-       "Support evidence (panel dendrochronology, canvas weave, paper watermarks) can date materials, though old…",
+       "Provenance research builds an ownership chain from sale, exhibition, and archive records, marking…",
+       "Provenance evidence asks where the object has been: ownership history, sale records, exhibition…",
        "Label the claim being tested (date, author, workshop, later copy) before weighing evidence…"
       ],
       "sourceRefs": [
        {
-        "source": "heritage-science",
-        "locator": "pigment analysis and dating"
+        "source": "cci-agents",
+        "locator": "documentation (provenance context)"
        },
        {
-        "source": "studies-in-conservation",
-        "locator": "support analysis"
+        "source": "heritage-science",
+        "locator": "material, provenance, and connoisseurship evidence"
        }
       ]
      },
@@ -10268,20 +11517,21 @@
      },
      {
       "beat": "Slide: visual for 'Material evidence'. Say: Support evidence (panel dendrochronology, canvas weave, paper watermarks) can date materials, though old supports can be reused.",
-      "narration": "Let material evidence carry this part of the argument. Support evidence (panel dendrochronology, canvas weave, paper watermarks) can date materials, though old supports can be reused. Imaging (UV, infrared, X-radiography) contributes material or process evidence to authentication alongside analysis. Look at the image: authentication as triangulation. Object dossier: oil on oak panel, 62 x 48 cm, claimed as a 1650 Dutch interior. A condition report supports all of it by recording, neutrally and precisely, what the object is made of and what state it is in, so later examiners can test earlier claims.",
+      "narration": "Let material evidence carry this part of the argument. Anachronistic pigments or binders in original layers are strong evidence against a claimed date, once restoration and contamination are excluded. Support evidence (panel dendrochronology, canvas weave, paper watermarks) can date materials, though old supports can be reused. Telling these apart takes three kinds of evidence working together. Test yourself: Anachronistic pigment proves what? Against claimed date, if in original layers and not restoration. Provenance evidence asks where the object has been: ownership history, sale records, exhibition labels, and documents, checked for gaps and inconsistencies.",
       "slideTitle": "Material Evidence",
       "slideBullets": [
+       "Anachronistic pigments or binders in original layers are strong evidence against a claimed…",
        "Support evidence (panel dendrochronology, canvas weave, paper watermarks) can date materials, though old…",
        "Imaging (UV, infrared, X-radiography) contributes material or process evidence to authentication alongside analysis"
       ],
       "sourceRefs": [
        {
-        "source": "studies-in-conservation",
-        "locator": "support analysis"
+        "source": "heritage-science",
+        "locator": "pigment analysis and dating"
        },
        {
-        "source": "getty-gci",
-        "locator": "technical examination"
+        "source": "studies-in-conservation",
+        "locator": "support analysis"
        }
       ]
      },
@@ -10302,17 +11552,20 @@
      },
      {
       "beat": "Slide: visual for 'Material evidence'. Say: Imaging (UV, infrared, X-radiography) contributes material/process evidence to authentication alongside analysis.",
-      "narration": "Keep material evidence in view as you listen. Fabricated provenance is a known forgery strategy, so documents require independent verification like any other evidence. Agreement of independent evidence kinds raises confidence more than volume within one kind. Authentication is therefore an argued conclusion with stated confidence, not a stamp. No pigment analysis has been done. Careful records protect honest copies as much as they expose deceptive ones. Provenance: a 1912 sale catalogue entry, then no record until a 1987 private purchase; the seller's file includes a typed letter, undated, asserting earlier ownership. That is the discipline material evidence is meant to teach.",
+      "narration": "Keep material evidence in view as you listen. Support evidence (panel dendrochronology, canvas weave, paper watermarks) can date materials, though old supports can be reused. Imaging (UV, infrared, X-radiography) contributes material or process evidence to authentication alongside analysis. Look at the image: authentication as triangulation. Object dossier: oil on oak panel, 62 x 48 cm, claimed as a 1650 Dutch interior. A condition report supports all of it by recording, neutrally and precisely, what the object is made of and what state it is in, so later examiners can test earlier claims.",
       "slideTitle": "Material Evidence",
       "slideBullets": [
-       "Fabricated provenance is a known forgery strategy, so documents require independent verification like…",
-       "Agreement of independent evidence kinds raises confidence more than volume within one kind",
+       "Support evidence (panel dendrochronology, canvas weave, paper watermarks) can date materials, though old…",
        "Imaging (UV, infrared, X-radiography) contributes material or process evidence to authentication alongside analysis"
       ],
       "sourceRefs": [
        {
-        "source": "heritage-science",
-        "locator": "provenance and forgery"
+        "source": "studies-in-conservation",
+        "locator": "support analysis"
+       },
+       {
+        "source": "getty-gci",
+        "locator": "technical examination"
        }
       ]
      },
@@ -10375,21 +11628,17 @@
      },
      {
       "beat": "Slide: visual for 'Provenance and connoisseurship'. Say: Agreement of independent evidence kinds raises confidence more than volume within one kind.",
-      "narration": "Give provenance and connoisseurship a full minute of attention. Provenance research builds an ownership chain from sale, exhibition, and archive records, marking gaps rather than filling them by assumption. Provenance evidence asks where the object has been: ownership history, sale records, exhibition labels, and documents, checked for gaps and inconsistencies. Telling these apart takes three kinds of evidence working together. Hold your answer to this standard: condition report neutral, locatable, dated, observation-first. Test yourself: Three evidence kinds? Material, provenance, and connoisseurship. Provenance: a 1912 sale catalogue entry, then no record until a 1987 private purchase; the seller's file includes a typed letter, undated, asserting earlier ownership.",
+      "narration": "Give provenance and connoisseurship a full minute of attention. Fabricated provenance is a known forgery strategy, so documents require independent verification like any other evidence. Agreement of independent evidence kinds raises confidence more than volume within one kind. Authentication is therefore an argued conclusion with stated confidence, not a stamp. No pigment analysis has been done. Careful records protect honest copies as much as they expose deceptive ones. Provenance: a 1912 sale catalogue entry, then no record until a 1987 private purchase; the seller's file includes a typed letter, undated, asserting earlier ownership. That is the discipline material evidence is meant to teach.",
       "slideTitle": "Provenance and Connoisseurship",
       "slideBullets": [
-       "Provenance research builds an ownership chain from sale, exhibition, and archive records, marking…",
-       "Provenance evidence asks where the object has been: ownership history, sale records, exhibition…",
+       "Fabricated provenance is a known forgery strategy, so documents require independent verification like…",
+       "Agreement of independent evidence kinds raises confidence more than volume within one kind",
        "Agreement of independent evidence kinds raises confidence more than volume within one kind"
       ],
       "sourceRefs": [
        {
-        "source": "cci-agents",
-        "locator": "documentation (provenance context)"
-       },
-       {
         "source": "heritage-science",
-        "locator": "material, provenance, and connoisseurship evidence"
+        "locator": "provenance and forgery"
        }
       ]
      },
@@ -10440,6 +11689,106 @@
        {
         "source": "appelbaum-2007",
         "locator": "documentation practice"
+       }
+      ]
+     },
+     {
+      "beat": "Slide: Outline diagram with numbered condition annotations and legend — turn the panel dossier into locatable, observation-first notes.",
+      "narration": "Start your numbering with the oak panel itself. Note one: support, oil on oak, sixty-two by forty-eight centimetres, as given. Note two: tool marks on the back. Note three: a crack network, running through original paint and continuing across a later retouching in the sky. Note four: under ultraviolet, that retouching reads dark against the fluorescing varnish. Notes five and six: two smaller dark patches. The dossier does not say where those patches sit, so your real report would need to locate them. Resist writing that the cracks are fake. Write where they run and what they cross, then date the entry. Interpretation gets its own section.",
+      "slideTitle": "Numbering the Oak Panel",
+      "slideBullets": [
+       "Support, size, tool marks, cracks, ultraviolet patches",
+       "Unlocated patches must be placed in a report",
+       "Describe crack paths before judging them"
+      ],
+      "sourceRefs": [
+       {
+        "source": "cci-agents",
+        "locator": "condition reporting; loans"
+       },
+       {
+        "source": "icom-cc-2008",
+        "locator": "condition terminology"
+       }
+      ]
+     },
+     {
+      "beat": "Slide: Diagram of three evidence kinds with their failure modes — the unbroken crack network is a warning sign that still needs explaining.",
+      "narration": "The crack running unbroken from original paint into the retouching is the detail to slow down over. If the sky was repaired after the original surface had already cracked, why would the repair share the same network? One possibility is that cracking continued after the retouching was applied. Another is that the cracks were induced, on old and new areas together. You cannot choose between these from the description alone. Compare the crack pattern across the whole surface: is its distribution consistent, and how does it behave at the edges of each repair? Treat it as a question that raises the need for imaging, and do not call it proof of forgery.",
+      "slideTitle": "The Crack That Crosses the Repair",
+      "slideBullets": [
+       "Later cracking could pass through a retouching",
+       "Induced aging is another possibility to test",
+       "Examine distribution and repair edges before concluding"
+      ],
+      "sourceRefs": [
+       {
+        "source": "jaic",
+        "locator": "forgery detection studies"
+       },
+       {
+        "source": "getty-gci",
+        "locator": "technical examination"
+       }
+      ]
+     },
+     {
+      "beat": "Slide: Historical copy of an earlier composition in a museum collection — weak resemblance to secure works does not establish intent to deceive.",
+      "narration": "Suppose the paint handling really is flatter than in secure works by the claimed artist. What follows? Less than you might think. The panel could carry a workshop replica, a later copy made openly, a damaged original, or a work made to deceive. Flatness bears mainly on authorship, and even there it needs checkable support: which passages, compared with which secure pictures, differing in what way? It says little about date and nothing by itself about intent. The old oak is similarly limited, since an old support can be reused. So frame your claim narrowly. Doubting that this artist painted it is one conclusion. Calling it a forgery requires evidence of deception.",
+      "slideTitle": "Flat Paint Is Not Proof",
+      "slideBullets": [
+       "Several histories could explain weaker paint handling",
+       "Name passages and comparison works when judging",
+       "Deception needs its own supporting evidence"
+      ],
+      "sourceRefs": [
+       {
+        "source": "price-talley-vaccaro-1996",
+        "locator": "connoisseurship debates"
+       },
+       {
+        "source": "price-talley-vaccaro-1996",
+        "locator": "copies and authenticity debates"
+       }
+      ]
+     },
+     {
+      "beat": "Slide: Provenance chain with a marked break — test the 1912 entry, the long silence, and the undated letter separately.",
+      "narration": "Lay the ownership history out as links you can test one at a time. A 1912 sale catalogue lists a picture. Does that entry describe this panel? Check its stated size, support and subject against the object, if it gives them. Then draw the break: no record until the private purchase in 1987, seventy-five years later. Leave it visibly empty. The typed letter asserting earlier ownership has no date and comes from the seller's file, so it is a claim awaiting support. To check it, look for independent records of the people or events it mentions. If it contradicts the catalogue or other archives, report the conflict rather than quietly choosing the friendlier version.",
+      "slideTitle": "Testing Each Ownership Link",
+      "slideBullets": [
+       "Confirm the 1912 entry matches this panel",
+       "Leave the 1912 to 1987 gap visible",
+       "Undated seller letter needs independent support"
+      ],
+      "sourceRefs": [
+       {
+        "source": "cci-agents",
+        "locator": "documentation (provenance context)"
+       },
+       {
+        "source": "heritage-science",
+        "locator": "provenance and forgery"
+       }
+      ]
+     },
+     {
+      "beat": "Slide: Authentication as triangulation — state a bounded confidence level and name the next test that could change it.",
+      "narration": "How should your conclusion sound? Try something like this: the attribution to the claimed artist is doubtful, with low to moderate confidence, and the date remains open. Then show the weights. The oak is compatible with the claim but cannot secure it. The handling counts against it. The provenance is incomplete. Pigment analysis has not been done, so you may not write as though the paint had passed or failed. Name that as a possible next test, explain what an anachronistic pigment in an original layer would change, and note that sampling needs the owner's consent and a justification. A period-consistent result would remove one objection, though authorship would still need support.",
+      "slideTitle": "Wording a Bounded Conclusion",
+      "slideBullets": [
+       "Separate doubts about authorship from doubts about date",
+       "Missing pigment analysis is neither pass nor fail",
+       "Name what the next result could change"
+      ],
+      "sourceRefs": [
+       {
+        "source": "heritage-science",
+        "locator": "pigment analysis and dating"
+       },
+       {
+        "source": "heritage-science",
+        "locator": "material, provenance, and connoisseurship evidence"
        }
       ]
      },

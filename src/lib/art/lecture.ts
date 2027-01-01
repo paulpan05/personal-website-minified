@@ -59,8 +59,7 @@ export interface ArtLectureEntry {
 }
 
 /**
- * Rendered lectures (120 units, sections 1, 2, 3, 4, 5, 6, 7,
- * 10, short+deep). Generated data lives in ./lecture-manifest so
+ * Rendered lectures (all 184 units, sections 1-13, short+deep). Generated data lives in ./lecture-manifest so
  * this module's client-imported helpers stay small. Entries land
  * only with their R2 objects uploaded and size-verified,
  * manifest last — an entry without its objects would 404 in

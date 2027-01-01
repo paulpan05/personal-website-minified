@@ -393,13 +393,13 @@
    },
    "lecture": {
     "shortBeats": [
-     "Slide: Link card describing a very large canvas covered edge to edge with dripped black, white, and brown lines — open with the looking question for Postwar Abstraction: New York, Paris, Gutai.",
-     "Slide: Three places, three arguments — Harold Rosenberg, writing in 1952, described the New York canvas as an arena in which the painter acts, a framing that made gesture and decision central to Abstract Expressionism.",
-     "Slide: What the surface records — Drip, stain, scrape, and impasto are evidence: each implies a tool, a distance from the canvas, a speed, and a decision about control.",
-     "Slide: Institutions and the Cold War — Museums, magazines, and touring exhibitions carried postwar abstraction across borders; who showed where, and who paid, shaped which version of abstraction became famous.",
-     "Slide: Rights and looking in this section — Most postwar paintings remain in copyright because protection commonly runs for the artist's life plus decades; museum open-access programs mainly release public-domain works.",
-     "Slide: Looking exercise: surface before story — Describe one painting for five minutes using only scale, edge, surface, and color relations before naming movement or artist.",
-     "Slide: Map diagram with three cities and dated connecting routes — close on rights, evidence limits, and what to check on the holder's page."
+     "Slide: Link card describing a very large canvas covered edge to edge with dripped black, white, and brown lines — open with the looking question for Postwar Abstraction.",
+     "Slide: Three places, three arguments: New York — Harold Rosenberg, writing in 1952, described the New York canvas as an arena in which the painter acts.",
+     "Slide: Three places, three arguments: Paris — Art Informel brought together varied practices concerned with matter, gesture, and the unformed; rough, earthy surfaces record what the surface does.",
+     "Slide: Three places, three arguments: Gutai — Shiraga Kazuo's Challenging Mud of 1955 wrestled with cement at the first Gutai Art Exhibition in Tokyo.",
+     "Slide: Institutions and the Cold War — Museums, magazines, and touring exhibitions carried postwar abstraction across borders; who gets centered is an institutional question.",
+     "Slide: Rights and looking in this section — Most postwar paintings remain in copyright because protection commonly runs for the artist's lifetime and decades after.",
+     "Slide: Looking exercise: surface before story — Describe one painting for five minutes using only scale, edge, surface, and color relations."
     ],
     "shortScript": [
      {
@@ -410,7 +410,8 @@
         "source": "tiampo-2011",
         "locator": "topic: comparing international abstraction"
        }
-      ]
+      ],
+      "slideTitle": "Postwar Abstraction: New York, Paris, Gutai"
      },
      {
       "beat": "2",
@@ -428,7 +429,8 @@
         "source": "met-heilbrunn",
         "locator": "topic: scale in New York painting"
        }
-      ]
+      ],
+      "slideTitle": "Three places, three arguments: New York"
      },
      {
       "beat": "3",
@@ -446,7 +448,8 @@
         "source": "tiampo-2011",
         "locator": "topic: Gutai international dialogue"
        }
-      ]
+      ],
+      "slideTitle": "Three places, three arguments: Paris"
      },
      {
       "beat": "4",
@@ -460,7 +463,8 @@
         "source": "tomii-2016",
         "locator": "topic: distinguishing later performance"
        }
-      ]
+      ],
+      "slideTitle": "Three places, three arguments: Gutai"
      },
      {
       "beat": "5",
@@ -478,7 +482,8 @@
         "source": "tiampo-2011",
         "locator": "topic: circulation and institutions"
        }
-      ]
+      ],
+      "slideTitle": "Institutions and the Cold War"
      },
      {
       "beat": "6",
@@ -492,7 +497,8 @@
         "source": "us-copyright-office",
         "locator": "topic: layered artwork and photograph rights"
        }
-      ]
+      ],
+      "slideTitle": "Rights and looking in this section"
      },
      {
       "beat": "7",
@@ -506,7 +512,8 @@
         "source": "foster-2016",
         "locator": "topic: distinct postwar practices"
        }
-      ]
+      ],
+      "slideTitle": "Looking exercise: surface before story"
      }
     ],
     "deepBeats": [
@@ -523,6 +530,12 @@
      "Rights shape what we show",
      "Describe before you name",
      "Same questions, different answers",
+     "Reading one mark backward",
+     "When resemblance proves too little",
+     "Planning the Pollock and Shiraga comparison",
+     "From the bench and up close",
+     "Two lenses, one patch",
+     "What each date can carry",
      "Looking exercise and takeaway"
     ],
     "deepScript": [
@@ -756,6 +769,126 @@
      },
      {
       "beat": "14",
+      "narration": "Try reading one mark the way a detective would. On the Autumn Rhythm page, pick a single dripped line among the black, white, and brown. Ask what tool could have left it, how far that tool was from the canvas, and how fast it moved. Then ask where control shows. A scraped passage would send you elsewhere, toward pressure and removal, while a stain points to paint soaking in. Each answer is an inference. The surface can suggest a movement, but it may hide the order of decisions, the pauses, and the changes of mind.",
+      "slideTitle": "Reading one mark backward",
+      "slideBullets": [
+       "Question tool, distance, speed, and control",
+       "Drips, scrapes, and stains imply different actions",
+       "Surfaces can hide sequence and second thoughts"
+      ],
+      "sourceRefs": [
+       {
+        "source": "rosenberg-1952",
+        "locator": "'The American Action Painters' (1952), on the canvas as an arena of action"
+       },
+       {
+        "source": "met-heilbrunn",
+        "locator": "Heilbrunn Timeline essay on Abstract Expressionism and scale (online essay; section not pinned)"
+       }
+      ]
+     },
+     {
+      "beat": "15",
+      "narration": "Here is a tempting shortcut. Two works look energetic and rough, so the later or less famous one must be borrowing. Slow down. A resemblance tells you that a comparison is worth making, and nothing more. A dated route on a map can show that an exhibition or magazine traveled, yet contact still doesn't tell you what an artist did with it. Timing matters too. Tomii places Japanese work of the 1960s in an international field of its own moment, which helps you keep Gutai's experiments of the 1950s distinct from the performance art that came later.",
+      "slideTitle": "When resemblance proves too little",
+      "slideBullets": [
+       "Similar surfaces invite comparison, not conclusions",
+       "A route shows contact, not what followed",
+       "Keep 1950s Gutai distinct from later performance"
+      ],
+      "sourceRefs": [
+       {
+        "source": "tiampo-2011",
+        "locator": "Gutai: Decentering Modernism, on Gutai in international exchange (book-length argument; chapter not pinned)"
+       },
+       {
+        "source": "tomii-2016",
+        "locator": "Radicalism in the Wilderness, on 1960s Japanese practice in an international field (book-length argument; chapter not pinned)"
+       }
+      ]
+     },
+     {
+      "beat": "16",
+      "narration": "When you write the comparison, give your 350 words a shape. Open with artist, title, date, holder, and medium for each work, checking the linked pages. For the Pollock, move through scale, edge, and surface. For the Shiraga, switch to body, material, and remainder; don't force a performance into painting vocabulary. Next, state each problem with a named source: Rosenberg or Greenberg for New York, Yoshihara or Tiampo for Gutai. Watch verbs like followed or imitated, which smuggle in a center. Finish by naming something your description could not settle, such as what the event was like beyond its photographs.",
+      "slideTitle": "Planning the Pollock and Shiraga comparison",
+      "slideBullets": [
+       "Lead with holder, date, and medium",
+       "Use different descriptive terms for each work",
+       "End on what description could not settle"
+      ],
+      "sourceRefs": [
+       {
+        "source": "greenberg-1960",
+        "locator": "'Modernist Painting' (1960), on flatness and medium-specificity"
+       },
+       {
+        "source": "yoshihara-1956",
+        "locator": "Gutai Art Manifesto (1956), on matter and spirit"
+       }
+      ]
+     },
+     {
+      "beat": "17",
+      "narration": "Imagine the gallery drawing with its tall canvas, bench and label, all measured alike. Put yourself first on the bench. From there you may take in the field as a whole and notice how no single spot claims to be the middle. Now walk close. The outer edges slip toward the sides of your vision, and separate lines, overlaps and differences of colour start to matter. Neither position is the correct one. In your notes, say where you're standing when you describe something. The drawing can suggest these distances, but only the painting can show what appears at each.",
+      "slideTitle": "From the bench and up close",
+      "slideBullets": [
+       "Distance reveals the field as a whole",
+       "Close viewing brings overlaps and colour forward",
+       "Record where you stand when describing"
+      ],
+      "sourceRefs": [
+       {
+        "source": "met-heilbrunn",
+        "locator": "Heilbrunn Timeline essay on Abstract Expressionism and scale (online essay; section not pinned)"
+       }
+      ]
+     },
+     {
+      "beat": "18",
+      "narration": "Try both New York accounts on the same patch of Autumn Rhythm. Following Rosenberg, you'd ask what a looping line records: a reach, a turn, a decision made while moving. Following Greenberg, you'd ask how that line sits on the flat canvas and declares what painting can do without imitating sculpture. Notice that each question selects different evidence. Crossing paths may matter to both. Yet seeing flatness doesn't tell you what the painter decided, and tracing movement doesn't tell you what the medium is testing. Use each account as a lens, then state what it leaves out.",
+      "slideTitle": "Two lenses, one patch",
+      "slideBullets": [
+       "Arena reading follows reach and decision",
+       "Flatness reading studies paint on canvas",
+       "Name what each account leaves out"
+      ],
+      "sourceRefs": [
+       {
+        "source": "rosenberg-1952",
+        "locator": "'The American Action Painters' (1952), on the canvas as an arena of action"
+       },
+       {
+        "source": "greenberg-1960",
+        "locator": "'Modernist Painting' (1960), on flatness and medium-specificity"
+       }
+      ]
+     },
+     {
+      "beat": "19",
+      "narration": "Dates can keep your argument honest. Rosenberg's arena essay appeared in 1952 and concerned New York painting. Shiraga's mud performance took place in 1955. Yoshihara's manifesto followed in 1956. The manifesto is strong evidence for how Gutai's leading voice stated the group's aims, including matter and spirit meeting. It isn't an eyewitness account of what Shiraga's body did, and it can't tell you how audiences responded. Nor should you explain the mud simply by quoting the New York critic. If you borrow the word arena, call it your comparison and test it against the photographs.",
+      "slideTitle": "What each date can carry",
+      "slideBullets": [
+       "Manifesto states aims, not audience response",
+       "New York criticism does not explain mud",
+       "Flag borrowed terms as your own comparison"
+      ],
+      "sourceRefs": [
+       {
+        "source": "yoshihara-1956",
+        "locator": "Gutai Art Manifesto (1956), on matter and spirit"
+       },
+       {
+        "source": "rosenberg-1952",
+        "locator": "'The American Action Painters' (1952), on the canvas as an arena of action"
+       },
+       {
+        "source": "tiampo-2011",
+        "locator": "Gutai: Decentering Modernism, on Gutai in international exchange (book-length argument; chapter not pinned)"
+       }
+      ]
+     },
+     {
+      "beat": "20",
       "narration": "For a final exercise, open the linked pages for Autumn Rhythm and Challenging Mud. First, write what you expected from today's descriptions. Then look again and record one thing that reproduction scale or cropping had misled you about. Perhaps a large work felt small on your screen, or a photograph made a long struggle seem like one frozen pose. Next, ask what action each surface or image records, and whether that action was the point or a means. The takeaway is this: postwar abstraction was a set of related but distinct arguments about marks, matter, and bodies. Compare them on their own terms, and let careful looking test every story about who came first.",
       "slideTitle": "Looking exercise and takeaway",
       "slideBullets": [
@@ -1224,13 +1357,13 @@
    },
    "lecture": {
     "shortBeats": [
-     "Slide: Link card describing thirty-two soup-can canvases arranged in a grid — open with the looking question for Pop and Nouveau Réalisme: The Consumer Image Worldwide.",
-     "Slide: Where Pop started, and where it did not — British Pop emerged in the 1950s around the Independent Group's interest in mass culture, before the better-known New York moment of the early 1960s.",
-     "Slide: Repetition, print, and the absent hand — Screenprinting let an image repeat with small variations in ink and registration, making sameness and difference visible at once.",
-     "Slide: Pop beyond the United States and Britain — Japanese artists of the 1960s quoted consumer goods, manga, and American imports inside a rapidly changing domestic market, a context Tomii reconstructs in detail.",
-     "Slide: Rights inside the work — Pop works often quote advertising, comics, and photographs that carry their own rights, adding a layer beyond the artist's copyright.",
-     "Slide: Looking exercise: trace the source — For one work, name the source image or object, its original setting, and every change of scale, color, repetition, or context.",
-     "Slide: Flow diagram with five boxes from source image to gallery wall — close on rights, evidence limits, and what to check on the holder's page."
+     "Slide: Link card describing thirty-two soup-can canvases arranged in a grid — open with the looking question for Pop and the consumer image.",
+     "Slide: Where Pop started, and where it did not — British Pop emerged in the 1950s around the Independent Group's interest in mass culture, before the New York moment.",
+     "Slide: Nouveau Réalisme: real objects, urban debris — Named in Paris in 1960 under Pierre Restany, its artists brought real objects and crushed consumer material into art.",
+     "Slide: Repetition, print, and the absent hand — Screenprinting let an image repeat with small variations in ink and registration, so sameness and difference coexist.",
+     "Slide: Pop beyond the United States and Britain — Japanese artists of the 1960s quoted consumer goods, manga, and American imagery under different conditions.",
+     "Slide: Rights inside the work — Pop works often quote advertising, comics, and photographs that carry their own rights inside the work.",
+     "Slide: Looking exercise: trace the source — For one work, name the source image or object, its original setting, and every change made."
     ],
     "shortScript": [
      {
@@ -1245,7 +1378,8 @@
         "source": "foster-2016",
         "locator": "topic: appropriation and objects"
        }
-      ]
+      ],
+      "slideTitle": "Pop and Nouveau Réalisme: The Consumer Image Worldwide"
      },
      {
       "beat": "2",
@@ -1259,7 +1393,8 @@
         "source": "crow-1996",
         "locator": "topic: British Pop and consumer capitalism"
        }
-      ]
+      ],
+      "slideTitle": "Where Pop started, and where it did not"
      },
      {
       "beat": "3",
@@ -1269,7 +1404,8 @@
         "source": "foster-2016",
         "locator": "topic: Restany, Arman, and César"
        }
-      ]
+      ],
+      "slideTitle": "Nouveau Réalisme: real objects, urban debris"
      },
      {
       "beat": "4",
@@ -1283,7 +1419,8 @@
         "source": "foster-1996",
         "locator": "topic: repetition and trauma"
        }
-      ]
+      ],
+      "slideTitle": "Repetition, print, and the absent hand"
      },
      {
       "beat": "5",
@@ -1301,7 +1438,8 @@
         "source": "giunta-2007",
         "locator": "topic: Argentine international visibility"
        }
-      ]
+      ],
+      "slideTitle": "Pop beyond the United States and Britain"
      },
      {
       "beat": "6",
@@ -1311,7 +1449,8 @@
         "source": "us-copyright-office",
         "locator": "topic: fair use and quoted sources"
        }
-      ]
+      ],
+      "slideTitle": "Rights inside the work"
      },
      {
       "beat": "7",
@@ -1325,7 +1464,8 @@
         "source": "giunta-2007",
         "locator": "topic: avoiding center-based accounts"
        }
-      ]
+      ],
+      "slideTitle": "Looking exercise: trace the source"
      }
     ],
     "deepBeats": [
@@ -1342,6 +1482,12 @@
      "Rights within rights",
      "Trace the source",
      "Comparing across markets",
+     "Hand-painted, though it looks printed",
+     "What happened to the object?",
+     "From soup label to scrap metal",
+     "Where the five-step chain breaks",
+     "What a critic's name can settle",
+     "Matching citations and rights layers",
      "Looking exercise and takeaway"
     ],
     "deepScript": [
@@ -1571,6 +1717,118 @@
      },
      {
       "beat": "14",
+      "narration": "Walk along Campbell's Soup Cans with one trap in mind. Because the subject is a mass-produced label and the panels repeat, you might assume a machine printed them. The museum caption says otherwise: these thirty-two panels were painted by hand. That changes your question. Instead of asking how a screen shifted the ink, ask why someone would paint by hand something that looks so standardized. Check the edges. Are they crisp like print, and where do they waver? Then step back until single panels merge into rows. Up close you compare one can with its neighbor; from a distance you meet a shelf. Both readings come from the same object, so say which distance supports your claim.",
+      "slideTitle": "Hand-painted, though it looks printed",
+      "slideBullets": [
+       "All thirty-two panels were painted by hand",
+       "Check edges before assuming a printing process",
+       "Viewing distance shifts comparison into shelf effect"
+      ],
+      "sourceRefs": [
+       {
+        "source": "stokstad-cothren-2025",
+        "locator": "Art History survey account of Pop printmaking and screenprinting (textbook; page not pinned)"
+       },
+       {
+        "source": "foster-1996",
+        "locator": "The Return of the Real, on Pop repetition and trauma (book-length argument; chapter not pinned)"
+       }
+      ]
+     },
+     {
+      "beat": "15",
+      "narration": "Suppose you meet an unfamiliar Nouveau Réalisme work and must decide which procedure you're seeing. Ask what happened to the object. If things keep their shapes and gather in number, you are looking at accumulation, the procedure associated with Arman. You can still count the items and recognize them one by one. If a press has forced metal into a dense mass, that is compression, as in César's work. Recognition now depends on fragments: a patch of paint, a bent edge. So the evidence differs. Accumulation invites you to think about quantity and sameness. Compression asks what survives of an object after its shape and use are gone. Neither procedure tells you by itself whether the artist is mourning, mocking, or accusing.",
+      "slideTitle": "What happened to the object?",
+      "slideBullets": [
+       "Accumulation keeps objects intact, countable, and recognizable",
+       "Compression leaves fragments as clues to origin",
+       "Procedure alone does not settle the meaning"
+      ],
+      "sourceRefs": [
+       {
+        "source": "foster-2016",
+        "locator": "Art Since 1900, discussion of Nouveau Réalisme and appropriation (survey account; page not pinned)"
+       }
+      ]
+     },
+     {
+      "beat": "16",
+      "narration": "For the written comparison, follow the same chain for both works: source, procedure, setting. With Warhol, the source is a soup label, and the procedure is repetition across separate panels. With César, the source is cars and scrap, and the procedure is pressure from a hydraulic press. Then place each locally: American consumer capitalism on one side, Paris and Restany's grouping on the other. Cite someone for each setting, perhaps Crow for the first and the Art Since 1900 survey for the second. Bring in Arman in two sentences, just enough to show that piling up and crushing are different acts. Close on rights. The label may carry protection of its own, beyond the artwork, and teaching use does not automatically clear a reproduction.",
+      "slideTitle": "From soup label to scrap metal",
+      "slideBullets": [
+       "Trace source, procedure, and setting for each",
+       "Contrast César with Arman briefly and precisely",
+       "Close on layered rights and reproduction limits"
+      ],
+      "sourceRefs": [
+       {
+        "source": "crow-1996",
+        "locator": "The Rise of the Sixties, on Pop, consumer capitalism, and dissent (book-length argument; chapter not pinned)"
+       },
+       {
+        "source": "us-copyright-office",
+        "locator": "Copyright Office fair-use guidance, four-factor test with no percentage safe harbor"
+       }
+      ]
+     },
+     {
+      "beat": "17",
+      "narration": "Run both works through a simple chain: source, selection, scale change, repetition, gallery wall. Warhol moves through it comfortably. A soup label is the source, one product is selected, and repetition across thirty-two panels recalls a shop shelf. César is where the chain strains. Cars and scrap are materials fed into a press, so the source is a thing, and the decisive step is crushing, which has no box of its own. Don't force the fit. Write down where a work leaves the path, because that gap tells you how taking an object differs from quoting an image.",
+      "slideTitle": "Where the five-step chain breaks",
+      "slideBullets": [
+       "Warhol follows the chain from label to shelf",
+       "Crushing has no box in the flow",
+       "Gaps reveal object-taking versus image-quoting"
+      ],
+      "sourceRefs": [
+       {
+        "source": "foster-2016",
+        "locator": "Art Since 1900, discussion of Nouveau Réalisme and appropriation (survey account; page not pinned)"
+       }
+      ]
+     },
+     {
+      "beat": "18",
+      "narration": "Two critics in this unit can pull you in different directions, and it helps to know what each can settle. Alloway's criticism supports the claim that popular culture could be treated as a serious field for art. Foster's book supports reading repetition through trauma as well as consumer shine. Neither, as used here, tells you how a particular shopper felt in front of a soup label in 1962. If you claim Warhol's grid mourns, point to something repeated or varied in the panels. A critic's name alone is not that evidence.",
+      "slideTitle": "What a critic's name can settle",
+      "slideBullets": [
+       "Alloway: popular culture as a serious field",
+       "Foster: trauma alongside consumer shine",
+       "Mourning claims need evidence from the panels"
+      ],
+      "sourceRefs": [
+       {
+        "source": "alloway-1969",
+        "locator": "Alloway's Pop criticism, on popular culture as a serious field"
+       },
+       {
+        "source": "foster-1996",
+        "locator": "The Return of the Real, on Pop repetition and trauma (book-length argument; chapter not pinned)"
+       }
+      ]
+     },
+     {
+      "beat": "19",
+      "narration": "The last two rubric points are where comparisons often go thin. For local setting, attach each citation to the claim it can carry. A survey account of Nouveau Réalisme can support what César's movement appropriated, while Crow's argument concerns Pop, consumer capitalism, and dissent, so it shouldn't be stretched to explain a hydraulic press in Paris. For rights, count layers. Warhol's work quotes a product label that may carry rights of its own. César's masses quote no advertisement you've been told about, yet the sculpture and photographs of it may still be protected. Then say why your words and links stand in.",
+      "slideTitle": "Matching citations and rights layers",
+      "slideBullets": [
+       "Give each citation only claims it supports",
+       "Crow's argument should not explain César's press",
+       "Count rights layers separately for each work"
+      ],
+      "sourceRefs": [
+       {
+        "source": "crow-1996",
+        "locator": "The Rise of the Sixties, on Pop, consumer capitalism, and dissent (book-length argument; chapter not pinned)"
+       },
+       {
+        "source": "us-copyright-office",
+        "locator": "Copyright Office fair-use guidance, four-factor test with no percentage safe harbor"
+       }
+      ]
+     },
+     {
+      "beat": "20",
       "narration": "For your final exercise, open the pages for Warhol's Soup Cans and César's Three Compressions. In Warhol, move from panel to panel. Which differences appear only after you slow down? In César, find one fold or fragment that suggests a former life. For each, name the source, its first setting, and the changes made. Then choose one hypothesis about its attitude and support it with something visible. The takeaway is that artists did not merely show consumer goods. They repeated, selected, enlarged, gathered, and crushed them. Comparing those procedures within particular markets and political settings lets us see how familiar things could carry very different meanings.",
       "slideTitle": "Looking exercise and takeaway",
       "slideBullets": [
@@ -2207,6 +2465,12 @@
      "Kwon's Three Sites",
      "Can Museums Absorb Critique?",
      "Comparing Where Decisions Happen",
+     "Take one part away",
+     "The owner's mistake",
+     "Judging Judd against LeWitt",
+     "Two diagrams, two kinds of question",
+     "Essays came before these works",
+     "Label, instruction, or the work itself?",
      "Looking Exercise: Find the System"
     ],
     "deepScript": [
@@ -2452,6 +2716,122 @@
      },
      {
       "beat": "14",
+      "narration": "Here is a thought experiment that sorts these works quickly. Take one part away and ask what happens. Remove the wall from Judd's stack. The boxes still exist as objects, but the column, the intervals, and your path beside them have nowhere to happen. Now paint over a realization of Wall Drawing 46. Something visible is gone, yet the instruction remains, and other hands could draw it again under the terms of the certificate. Then remove the certificate instead. The lines may look exactly as before, but their standing as a realization of the work is now in question. The eye alone could not detect that change. When your answer depends on a document, you need evidence from outside the visible surface.",
+      "slideTitle": "Take one part away",
+      "slideBullets": [
+       "Without a wall, the stack's arrangement collapses",
+       "A painted-over wall drawing can be redrawn",
+       "Losing a certificate changes status, not appearance"
+      ],
+      "sourceRefs": [
+       {
+        "source": "buskirk-2003",
+        "locator": "The Contingent Object of Contemporary Art, on fabrication, certificates, and ownership (book-length argument; chapter not pinned)"
+       },
+       {
+        "source": "lewitt-1967",
+        "locator": "'Paragraphs on Conceptual Art' (1967), on the idea as a machine that makes the art"
+       }
+      ]
+     },
+     {
+      "beat": "15",
+      "narration": "Picture a collector who says, I own it, so I can do anything with it. Test that sentence. Owning a physical object does not automatically give the right to reproduce it, and holding a certificate is a further matter again. The same care applies to photographs. A picture of a drawn wall records one realization in one room. It can help you study the work, but it is not a second instance just because it looks accurate. A diagram sits further off still: it shows unit, interval, or system, and should announce that it is only a diagram. So when you read a claim about these works, ask which thing is meant: the object, the instruction, the document, or the right.",
+      "slideTitle": "The owner's mistake",
+      "slideBullets": [
+       "Ownership of objects excludes automatic reproduction rights",
+       "A photograph records; it does not re-realize",
+       "Identify object, instruction, document, or right"
+      ],
+      "sourceRefs": [
+       {
+        "source": "us-copyright-office",
+        "locator": "Copyright Office guidance on ownership of an object versus reproduction rights"
+       }
+      ]
+     },
+     {
+      "beat": "16",
+      "narration": "In your written answer, resist announcing that Judd made an object and LeWitt made an idea, then stopping there. Give each work the same four checks: object, instruction, certificate, and room. For Judd, point to the twelve identical boxes and their vertical intervals, and bring in Specific Objects to support the claim about literal things in real space. Mention fabrication, because workshop making complicates authorship. For LeWitt, quote the machine idea accurately and explain that other people carry out the drawing while the certificate governs later realizations. Then name your deciding evidence. If the material doesn't settle something, such as exactly what a certificate for the stack would require, say that it remains open. Add a sentence on rights, and you have covered the rubric.",
+      "slideTitle": "Judging Judd against LeWitt",
+      "slideBullets": [
+       "Run four identical checks on both works",
+       "Tie every verdict to named evidence",
+       "State openly what the material leaves unsettled"
+      ],
+      "sourceRefs": [
+       {
+        "source": "judd-1965",
+        "locator": "'Specific Objects' (1965), against painting and sculpture categories"
+       },
+       {
+        "source": "harrison-wood-2003",
+        "locator": "Art in Theory 1900-2000, reprinting LeWitt's 'Paragraphs on Conceptual Art' (1967)"
+       }
+      ]
+     },
+     {
+      "beat": "17",
+      "narration": "Read the two diagrams against each other. The plan view holds units, gaps, a wall, and a walking path, so it suits questions about your body: where you stand, what lines up, when you start counting. The system diagram holds artist, instruction, fabricator, certificate, museum, and viewer, so it suits questions about who decides. Now swap them. A walking path cannot tell you whether a new realization of Wall Drawing 46 is authorized. A chain of names cannot tell you how an interval between Judd's boxes feels as you approach. Each leaves out what the other was built to show.",
+      "slideTitle": "Two diagrams, two kinds of question",
+      "slideBullets": [
+       "Plan view: body, position, and counting",
+       "System chart: who decides and authorizes",
+       "Swapping them exposes what each leaves out"
+      ],
+      "sourceRefs": [
+       {
+        "source": "foster-2016",
+        "locator": "Art Since 1900, discussion of Minimalism and the viewer's body (survey account; page not pinned)"
+       },
+       {
+        "source": "buskirk-2003",
+        "locator": "The Contingent Object of Contemporary Art, on fabrication, certificates, and ownership (book-length argument; chapter not pinned)"
+       }
+      ]
+     },
+     {
+      "beat": "18",
+      "narration": "Dates matter when you lean on the artists' own writing. Judd's Specific Objects appeared in 1965, two years before the stack, so it can show what Judd was arguing for but cannot describe that particular work. LeWitt's paragraphs date from 1967, and Wall Drawing 46 from 1970. The text states a principle about ideas and execution; it doesn't record what any person drew on a given wall. For that, you'd want the instruction, the certificate, and documentation of a realization. A mismatch would be claiming from the theory alone that every realization looks identical.",
+      "slideTitle": "Essays came before these works",
+      "slideBullets": [
+       "Judd's essay predates the stack by two years",
+       "LeWitt's principle does not record any drawing",
+       "Realizations need instruction, certificate, and documentation"
+      ],
+      "sourceRefs": [
+       {
+        "source": "judd-1965",
+        "locator": "'Specific Objects' (1965), against painting and sculpture categories"
+       },
+       {
+        "source": "lewitt-1967",
+        "locator": "'Paragraphs on Conceptual Art' (1967), on the idea as a machine that makes the art"
+       }
+      ]
+     },
+     {
+      "beat": "19",
+      "narration": "One boundary trips people up: text beside a work and text that is the work. Suppose a card on the wall gives artist, title, and date. Take it away and you lose information, but the piece stands. Suppose instead the words tell someone what to draw. Take those away and the next person drawing has nothing to follow. Kosuth complicates it further, since for Kosuth language can itself be the medium. So don't sort by where the words hang or how official they look. Ask what job they do: identify, authorize, generate, or constitute the work. Then name your evidence.",
+      "slideTitle": "Label, instruction, or the work itself?",
+      "slideBullets": [
+       "Removing a label loses information only",
+       "Instructions give later drawers something to follow",
+       "Sort words by the job they perform"
+      ],
+      "sourceRefs": [
+       {
+        "source": "kosuth-1969",
+        "locator": "'Art after Philosophy' (1969), on art investigating the concept of art"
+       },
+       {
+        "source": "lippard-1973",
+        "locator": "Six Years, documentary record of dematerialized work, 1966-72"
+       }
+      ]
+     },
+     {
+      "beat": "20",
       "narration": "Finish with a looking exercise. Choose a room, real or documented, and list everything that is not the object: wall, label, guard, ticket, neighboring work, and your own path. Then ask whether removing the certificate, the instruction, or the room would destroy the work, alter it, or merely move it, and give your reasons. A diagram of units, gaps, and a walking route can help, provided you call it a diagram and never mistake it for the sculpture. Finally, to explain the move from object to idea and system, show where the decisions are made, who carries them out, and who has the power to present the result.",
       "slideTitle": "Looking Exercise: Find the System",
       "slideBullets": [
@@ -3064,6 +3444,12 @@
      "Chicago, The Dinner Party",
      "Six Hours and Five Years",
      "Limits of the Record",
+     "More names, or new categories?",
+     "Which evidence can say that?",
+     "Writing your 350-word critique",
+     "Four positions, four questions",
+     "Looking later, from elsewhere",
+     "What could a 1971 essay know?",
      "Looking Exercise: Event and Remainder"
     ],
     "deepScript": [
@@ -3301,6 +3687,122 @@
      },
      {
       "beat": "14",
+      "narration": "Try putting two arguments to The Dinner Party and see whether they give the same verdict. Start with Nochlin. Thirty-nine settings and 999 inscribed names make women visible, and that visibility points back to the institutions that shaped who was remembered. Pollock's challenge is harder. Is this a longer list of great names, or does it change the categories used to judge greatness? You can argue either way, but use evidence. A reserved seat at a table can look like entry into an honored line. Yet collective making by hundreds of collaborators and volunteers strains the picture of a lone genius. Notice too that one artist's name still leads the title line in a catalogue. That tension is worth stating openly.",
+      "slideTitle": "More names, or new categories?",
+      "slideBullets": [
+       "Names answer a canon that omitted women",
+       "Pollock asks whether the categories themselves change",
+       "Collective labor strains the lone genius model"
+      ],
+      "sourceRefs": [
+       {
+        "source": "nochlin-1971",
+        "locator": "'Why Have There Been No Great Women Artists?' (1971), on institutional barriers"
+       },
+       {
+        "source": "pollock-1988",
+        "locator": "Vision and Difference, on art history's categories and canon (book-length argument; chapter not pinned)"
+       }
+      ]
+     },
+     {
+      "beat": "15",
+      "narration": "Different claims need different witnesses. Say you want to state how long a work lasted, or what the audience was permitted to do. A score or stated rule is the place to look, though a rule tells you what was allowed, not what people did. To say how someone behaved, you need testimony or recorded images. A single photograph can show a hand near a body at one instant, but not what came before, whether the person hesitated, or who chose to leave. With Rhythm 0, where accounts describe escalating aggression and a loaded gun, that care matters. Attribute what is reported to the accounts. Don't narrate it as though one picture showed you the whole six hours.",
+      "slideTitle": "Which evidence can say that?",
+      "slideBullets": [
+       "Rules show permission, not what people did",
+       "One photograph captures only an instant",
+       "Attribute reported aggression to the accounts"
+      ],
+      "sourceRefs": [
+       {
+        "source": "phelan-1993",
+        "locator": "Unmarked, on performance, reproduction, and documentation (book-length argument; chapter not pinned)"
+       },
+       {
+        "source": "cotton-2020",
+        "locator": "The Photograph as Contemporary Art, on the made, framed photograph (textbook; page not pinned)"
+       }
+      ]
+     },
+     {
+      "beat": "16",
+      "narration": "Choosing your practice work is the first decision, and both options can earn full marks. The Dinner Party requires no account of violence. Whichever you pick, open with artist, title, date, and holder. Then keep two layers apart: what happened or was made, and what documents it now. For Chicago, move from table to settings to names to shared labor across five years. For Abramović, give score, duration, and audience rules before turning to photographs and objects. Name a photographer only if the holder's page identifies one. Then write your critique as a specific sentence: this work questions who receives recognition, or what a viewer is permitted to do. Support it with Nochlin, Pollock, Jones, or Phelan, and end with what documentation cannot show.",
+      "slideTitle": "Writing your 350-word critique",
+      "slideBullets": [
+       "Either option is complete; choose comfortably",
+       "Separate the work's event from its documents",
+       "Make one specific, sourced institutional claim"
+      ],
+      "sourceRefs": [
+       {
+        "source": "jones-1998",
+        "locator": "Body Art: Performing the Subject, on the performing subject (book-length argument; chapter not pinned)"
+       },
+       {
+        "source": "smarthistory",
+        "locator": "Smarthistory essays on feminist art and museum representation (online essays; section not pinned)"
+       }
+      ]
+     },
+     {
+      "beat": "17",
+      "narration": "Take the plan view of performer, audience zone, camera, and exit, and treat each position as a question. Where does the audience zone end? If it reaches the performer, touching may be possible, but only a stated rule tells you it was permitted. Where is the exit? A person who can walk out stands in a different relation from one who feels held there. Where is the camera? Whatever sits behind it or outside its view may never enter the record. The drawing can't tell you what anyone did. It shows what was arranged, which is where your description should start.",
+      "slideTitle": "Four positions, four questions",
+      "slideBullets": [
+       "Reach does not establish permission to touch",
+       "Exits change how audience members stand involved",
+       "The camera's view limits the surviving record"
+      ],
+      "sourceRefs": [
+       {
+        "source": "jones-1998",
+        "locator": "Body Art: Performing the Subject, on the performing subject (book-length argument; chapter not pinned)"
+       },
+       {
+        "source": "cotton-2020",
+        "locator": "The Photograph as Contemporary Art, on the made, framed photograph (textbook; page not pinned)"
+       }
+      ]
+     },
+     {
+      "beat": "18",
+      "narration": "Jones and Phelan can seem to be talking past each other, so put them to one problem: you have only a photograph of a body artwork. Jones directs you to the performing subject, where artist and artwork coincide and your position as spectator is unsteady. Phelan reminds you that the photograph is something other than the live event. Together they suggest a careful sentence. You are looking at a record of a body that was also the work, and your looking happens later, from elsewhere, with no chance to step in or walk out. Say that plainly instead of writing as a witness.",
+      "slideTitle": "Looking later, from elsewhere",
+      "slideBullets": [
+       "Jones: artist and artwork coincide",
+       "Phelan: the photograph is not the event",
+       "Write as a later viewer, not witness"
+      ],
+      "sourceRefs": [
+       {
+        "source": "jones-1998",
+        "locator": "Body Art: Performing the Subject, on the performing subject (book-length argument; chapter not pinned)"
+       },
+       {
+        "source": "phelan-1993",
+        "locator": "Unmarked, on performance, reproduction, and documentation (book-length argument; chapter not pinned)"
+       }
+      ]
+     },
+     {
+      "beat": "19",
+      "narration": "Check what your cited text was in a position to know. Nochlin's essay dates from 1971, before The Dinner Party was begun in 1974 and before Rhythm 0. So it cannot be a response to either, and writing that Nochlin praised or judged them would be an error you could catch from dates alone. What it offers is a question about training, patronage, and recognition that you may bring to later work. Say that you are doing the bringing. For facts about the works themselves, such as place settings, names, or duration, go to the holding museum's documentation.",
+      "slideTitle": "What could a 1971 essay know?",
+      "slideBullets": [
+       "The essay predates both featured works",
+       "It lends a question, not a verdict",
+       "Check work facts with the holding museum"
+      ],
+      "sourceRefs": [
+       {
+        "source": "nochlin-1971",
+        "locator": "'Why Have There Been No Great Women Artists?' (1971), on institutional barriers"
+       }
+      ]
+     },
+     {
+      "beat": "20",
       "narration": "Finish with two columns. Label one live event and the other remainder, then place every fact you know in the column where its evidence belongs. For Rhythm 0, the six-hour duration describes the event, while the photographs held by Tate belong among the remainders. You may instead use The Dinner Party, separating its years of collective making from the installation and documentation you can consult. Name a photographer or documenter where known, and describe one framing choice. Then write one sentence stating the institutional demand the work makes, drawing specifically on Nochlin or Pollock. The goal is a claim about institutions that your evidence can actually support.",
       "slideTitle": "Looking Exercise: Event and Remainder",
       "slideBullets": [
@@ -3905,6 +4407,12 @@
      "Testing ecological claims",
      "Photographs are authored too",
      "Comparing three settings, with limits",
+     "Reading the water lines",
+     "Testing a plate on cotton",
+     "Same questions, uneven answers",
+     "Rough material is not one category",
+     "Can you say how it looks today?",
+     "Two works, two care decisions",
      "Looking exercise: behavior over time"
     ],
     "deepScript": [
@@ -4150,6 +4658,126 @@
      },
      {
       "beat": "14",
+      "narration": "Picture a cross-section of a lakeshore: the profile of a coil, three water levels, and one small standing figure. Read the figure first. It gives your body a place beside roughly 1,500 feet of basalt, a length hundreds of six-foot people would cover lying head to toe. Then read the water lines. At one level the rock may stand clear, at another it may be partly or wholly covered, so any single view records one condition among several. What can't the drawing tell you? It won't give you wind, footing, or the time needed to walk the coil. Treat it as an argument about change, and date every observation you attach to it.",
+      "slideTitle": "Reading the water lines",
+      "slideBullets": [
+       "Use the figure to set body scale first",
+       "Each water level is a different viewing condition",
+       "A diagram cannot supply wind, footing, or duration"
+      ],
+      "sourceRefs": [
+       {
+        "source": "kastner-2010",
+        "locator": "Land and Environmental Art, survey of land art, photography, and stewardship (anthology; page not pinned)"
+       },
+       {
+        "source": "smithson-1996",
+        "locator": "Collected Writings, on site and nonsite"
+       }
+      ]
+     },
+     {
+      "beat": "15",
+      "narration": "Take a steel plate leaning on cotton and test it in order. Where does the weight go? The cotton yields or resists, and that response is part of what you see. Where do the two touch, and where is there a gap? What might each do later, as steel rusts or soft fiber gathers dirt and stays pressed? Now the likely misreading. A plain industrial plate can look Minimalist, and you might stop there. Resemblance doesn't settle what an artist thought about matter, nature, or the self. Say what looks similar, then say what evidence about Japanese practice and its response to industrialization you would need before claiming a shared aim.",
+      "slideTitle": "Testing a plate on cotton",
+      "slideBullets": [
+       "Follow the weight, the contact, and the gaps",
+       "Ask how each material may change later",
+       "Resemblance to Minimalism does not prove shared aims"
+      ],
+      "sourceRefs": [
+       {
+        "source": "yoshitake-2012",
+        "locator": "Requiem for the Sun: The Art of Mono-ha, on Mono-ha materials and context (exhibition catalogue; page not pinned)"
+       },
+       {
+        "source": "tomii-2016",
+        "locator": "Radicalism in the Wilderness, on Japanese practice and material arrangement (book-length argument; chapter not pinned)"
+       }
+      ]
+     },
+     {
+      "beat": "16",
+      "narration": "When you compare Spiral Jetty with Venus of the Rags, put the same four questions to each: what the material does, where it sits, how big it is beside you, and what the documentation hides. The answers will be lopsided, and that's useful. Basalt in a lake meets water and weather. Used clothes in a heap can sag, fade, or be rearranged by whoever installs them, so ask the holder how they are cared for. For the Venus, don't guess at size; find the dimensions, then translate them into height against your own. A photograph of either one flattens something: distance and duration for the jetty, the bulk and texture of the pile indoors.",
+      "slideTitle": "Same questions, uneven answers",
+      "slideBullets": [
+       "Ask both works about material, site, scale, documentation",
+       "Look up dimensions rather than guessing body scale",
+       "Each photograph flattens something different"
+      ],
+      "sourceRefs": [
+       {
+        "source": "buskirk-2003",
+        "locator": "The Contingent Object of Contemporary Art, on conservation, refabrication, and decay (book-length argument; chapter not pinned)"
+       },
+       {
+        "source": "foster-2016",
+        "locator": "Art Since 1900, discussion of earth art, Arte Povera, and the gallery market (survey account; page not pinned)"
+       }
+      ]
+     },
+     {
+      "beat": "17",
+      "narration": "A common shortcut files any rough material under one heading. Try it on two cases: a classical Venus facing used clothes, and a steel plate leaning on cotton. Both use ordinary stuff, but they ask different things of you. In Pistoletto's work, a recognizable cultural figure meets discard, so meaning runs through what the statue stands for. With the plate, attention goes to weight, contact, and how each material behaves against the other. If you call both simply poor art, you lose Celant's Italian framing and Yoshitake's account of the Japanese context.",
+      "slideTitle": "Rough material is not one category",
+      "slideBullets": [
+       "Venus draws on cultural recognition meeting discard",
+       "The plate turns attention to physical behavior",
+       "One label erases two distinct contexts"
+      ],
+      "sourceRefs": [
+       {
+        "source": "celant-1969",
+        "locator": "Arte Povera (1969), Celant's naming and framing of the tendency"
+       },
+       {
+        "source": "yoshitake-2012",
+        "locator": "Requiem for the Sun: The Art of Mono-ha, on Mono-ha materials and context (exhibition catalogue; page not pinned)"
+       }
+      ]
+     },
+     {
+      "beat": "18",
+      "narration": "Suppose you write that Spiral Jetty looks today as it did in 1970. Which source could back that? Smithson's writings explain site and nonsite, which tells you how the artist thought about place and representation, but a statement of ideas doesn't report present conditions. A survey of land art can show how photography carried such works and raised questions of stewardship. A famous photograph records one height, light, and season. For the current state, you would need a dated observation of the site. Without one, say what was built, give its date, and leave its present appearance open.",
+      "slideTitle": "Can you say how it looks today?",
+      "slideBullets": [
+       "Artist's writings explain ideas, not current conditions",
+       "A photograph records one particular moment",
+       "Present appearance needs a dated site observation"
+      ],
+      "sourceRefs": [
+       {
+        "source": "smithson-1996",
+        "locator": "Collected Writings, on site and nonsite"
+       },
+       {
+        "source": "kastner-2010",
+        "locator": "Land and Environmental Art, survey of land art, photography, and stewardship (anthology; page not pinned)"
+       }
+      ]
+     },
+     {
+      "beat": "19",
+      "narration": "End your comparison with care, and make it two separate decisions. For the jetty, water and weather act on rock in a place Dia stewards, so ask whether intervening would protect the work or cancel part of what it does. For Venus of the Rags, the clothes are loose and may look replaceable, yet you shouldn't assume they can be swapped; that turns on instructions and on what counts as the work. State what you'd need to know before recommending anything, and who should hold the decision. A firm answer with named limits beats a sweeping promise to preserve everything.",
+      "slideTitle": "Two works, two care decisions",
+      "slideBullets": [
+       "Intervention might protect or cancel the jetty's process",
+       "Loose clothes are not automatically replaceable",
+       "Name missing knowledge and the decision holder"
+      ],
+      "sourceRefs": [
+       {
+        "source": "buskirk-2003",
+        "locator": "The Contingent Object of Contemporary Art, on conservation, refabrication, and decay (book-length argument; chapter not pinned)"
+       },
+       {
+        "source": "kastner-2010",
+        "locator": "Land and Environmental Art, survey of land art, photography, and stewardship (anthology; page not pinned)"
+       }
+      ]
+     },
+     {
+      "beat": "20",
       "narration": "Try this exercise. Choose one work and write its timeline at one day, one year, and thirty years. Record what the material does and where people intervene. Next, state its size against a human body, using dimensions and the site description. Then return to the most famous photograph and ask how it had changed your sense of scale. Finally, decide whether you would restore, document, allow decay, or remake, and name who should hold that decision. Your answer will compare land and process practices through site, material, and decay, which is our aim. The takeaway is simple: these works happen in time, so looking must include what has changed.",
       "slideTitle": "Looking exercise: behavior over time",
       "slideBullets": [
@@ -4772,6 +5400,12 @@
      "Who holds the rights",
      "Reading across three distances",
      "Comparison and its limits",
+     "Die: following the frieze",
+     "The Great Wall, point by point",
+     "What the archived poster knows",
+     "What a scholar's warning can settle",
+     "Is every cheap poster rasquache?",
+     "Ending on stewardship, not good wishes",
      "Looking exercise: address and audience"
     ],
     "deepScript": [
@@ -5025,6 +5659,118 @@
      },
      {
       "beat": "14",
+      "narration": "Suppose you choose Die for your written response. Name the painting's subject honestly: it depicts racial violence and bloodshed. Then slow down on one formal choice, the wide, frieze-like spread. Your eye can't take the struggle in as a single hero's moment. It has to travel from figure to figure, and that movement is something a phrase such as stop the violence would never make you do. Ringgold's history-painting format also makes a claim: these events belong to the scale and seriousness of history. Next, set that against site. A museum visitor can choose to stand, return, and study, unlike a marcher glancing at a placard. Keep your evidence tied to what the painting does.",
+      "slideTitle": "Die: following the frieze",
+      "slideBullets": [
+       "Acknowledge the depicted violence plainly",
+       "The wide format makes your eye travel",
+       "History-painting scale is itself a claim"
+      ],
+      "sourceRefs": [
+       {
+        "source": "english-2007",
+        "locator": "How to See a Work of Art in Total Darkness, against reading Black abstraction as coded protest only (book-length argument; chapter not pinned)"
+       },
+       {
+        "source": "copeland-2013",
+        "locator": "Bound to Appear, on Blackness staged and seen in postwar art (book-length argument; chapter not pinned)"
+       }
+      ]
+     },
+     {
+      "beat": "15",
+      "narration": "If you pick the Great Wall instead, begin with the ground. It runs 2,754 feet along the Tujunga Wash channel, so no one standing in one spot receives the whole thing at once. Audience therefore includes people who meet only a stretch of it. For makers, write more than Baca's name: community youth teams painted it, and SPARC is the organization to consult about its care. Then choose a formal choice you can actually examine, perhaps how one painted episode passes into the next, and describe colors or figures only after checking a view on the holder's page. Finish with upkeep. A wall in sun and water needs someone to keep paying attention, and that someone has power.",
+      "slideTitle": "The Great Wall, point by point",
+      "slideBullets": [
+       "Length means viewers meet only stretches",
+       "Credit youth teams alongside Baca",
+       "Upkeep of the wall involves real power"
+      ],
+      "sourceRefs": [
+       {
+        "source": "goldman-1994",
+        "locator": "Dimensions of the Americas, on Chicano and Latin American art and social change (book-length argument; chapter not pinned)"
+       },
+       {
+        "source": "jones-kellie-2011",
+        "locator": "EyeMinded, on Black artists' institutions, exhibitions, and criticism (essay collection; page not pinned)"
+       }
+      ]
+     },
+     {
+      "beat": "16",
+      "narration": "Here's an evidence problem. Imagine a movement poster now lying flat and clean in an archive. What do you know? You can study its words, portrait, symbols, and pattern. You can't assume it was ever carried at a march, pasted on a wall, or seen by the neighbors it addresses. A copy kept unused and a copy torn down from a street had different lives, even if they came off the same press. Look for dated photographs, testimony, or an organization's records before you describe the audience. And don't let cheap multiplication fool you into thinking rights evaporate. Many identical copies can still have one holder of record, whether an artist, a collective, or an organization.",
+      "slideTitle": "What the archived poster knows",
+      "slideBullets": [
+       "Survival in an archive does not prove street use",
+       "Seek records before describing the audience",
+       "Many copies can still have one rights holder"
+      ],
+      "sourceRefs": [
+       {
+        "source": "us-copyright-office",
+        "locator": "Copyright Office guidance on who may hold copyright in collective and organizational work"
+       },
+       {
+        "source": "ybarra-frausto-1989",
+        "locator": "'Rasquachismo: A Chicano Sensibility' (1989), on making-do under constraint"
+       }
+      ]
+     },
+     {
+      "beat": "17",
+      "narration": "Suppose someone writes that an abstract canvas by a Black artist is secretly a protest message. How would you check that? English is the place to test the habit behind the sentence, since the argument warns against treating Black abstraction only as coded protest. That warning doesn't prove the canvas has no political stake. It tells you the stake can't be assumed. Copeland helps with a related question, how Blackness is staged and seen in postwar art. Neither argument, as summarized here, supplies facts about your particular canvas. A mismatch would be citing either one as proof of what one artist intended.",
+      "slideTitle": "What a scholar's warning can settle",
+      "slideBullets": [
+       "English challenges a habit, not every political reading",
+       "Copeland asks how Blackness is staged and seen",
+       "General arguments cannot prove one artist's intent"
+      ],
+      "sourceRefs": [
+       {
+        "source": "english-2007",
+        "locator": "How to See a Work of Art in Total Darkness, against reading Black abstraction as coded protest only (book-length argument; chapter not pinned)"
+       },
+       {
+        "source": "copeland-2013",
+        "locator": "Bound to Appear, on Blackness staged and seen in postwar art (book-length argument; chapter not pinned)"
+       }
+      ]
+     },
+     {
+      "beat": "18",
+      "narration": "Here is a boundary case. A poster is printed cheaply and in many copies. Is that automatically rasquachismo? Not on price alone. Ybarra-Frausto's term names a Chicano sensibility, a resourceful making-do with available materials under constraint. Cheap multiplication can simply be a practical choice for a march or boycott, trading uniqueness for reach and speed. To argue for the sensibility, you would need to show how available materials were reused or combined, and connect that handling to a Chicano setting. Without those links, say that the poster is inexpensive and widely copied, and stop there. The narrower sentence is the stronger one.",
+      "slideTitle": "Is every cheap poster rasquache?",
+      "slideBullets": [
+       "Low cost alone does not establish the sensibility",
+       "Show how materials were reused or combined",
+       "Connect handling to a Chicano setting"
+      ],
+      "sourceRefs": [
+       {
+        "source": "ybarra-frausto-1989",
+        "locator": "'Rasquachismo: A Chicano Sensibility' (1989), on making-do under constraint"
+       }
+      ]
+     },
+     {
+      "beat": "19",
+      "narration": "The last part of your written response is where many drafts go vague. Saying that a work should be preserved is a wish. The rubric asks you to address maintenance, removal, or rights, so name a relationship instead. For the Great Wall, you can say it is maintained as public history and connect it with SPARC, then ask who has authority to remove or alter it. For Die, note that the Museum of Modern Art holds the painting and that it remains in copyright. Holding a canvas and holding its copyright are separate questions. Where your material doesn't say who controls one, write that it is unconfirmed.",
+      "slideTitle": "Ending on stewardship, not good wishes",
+      "slideBullets": [
+       "Name a relationship of care or control",
+       "Separate holding a work from holding copyright",
+       "Mark unconfirmed authority openly"
+      ],
+      "sourceRefs": [
+       {
+        "source": "us-copyright-office",
+        "locator": "Copyright Office guidance on who may hold copyright in collective and organizational work"
+       }
+      ]
+     },
+     {
+      "beat": "20",
       "narration": "For your looking exercise, choose one work and imagine standing at three distances. State what is legible at each and what might persuade you. Next, list the people involved in making, funding, maintaining, and defending it, and mark what you do not yet know. Then identify one formal choice that a slogan would miss: perhaps a color relation, a portrait, a repeated pattern, or an abstract shape. Explain what that choice does. Finally, connect it to a particular site and public. You will have placed movement art in an organizing context while still treating it as art. The takeaway is to hear its demand and keep looking.",
       "slideTitle": "Looking exercise: address and audience",
       "slideBullets": [
@@ -5645,6 +6391,12 @@
      "Two columns: source and transformation",
      "Where modern was judged",
      "Comparison and its limits",
+     "Souza and Okeke, reworked inheritances",
+     "Same script, different arguments",
+     "Present holder, first audience",
+     "Line first, body first",
+     "Auditing the 1947 starting line",
+     "Verbs that show transformation",
      "Looking exercise: four facts first"
     ],
     "deepScript": [
@@ -5894,6 +6646,122 @@
      },
      {
       "beat": "14",
+      "narration": "Put Souza and Okeke side by side and resist the quick verdict that one is Western and the other traditional. Souza quotes a Christian image he knew from a Catholic childhood in Goa. His change is to strip away the idealized beauty, leaving a grimacing, skeletal body. Okeke draws on masked spirit dancers and Igbo uli line. His change is to carry that fluid line into oil painting, where it organizes figures across the board. Both sources are inherited, and both are reworked. The difference lies in what each artist pushes against: a devotional ideal in one case, a colonial schooling that devalued local practice in the other.",
+      "slideTitle": "Souza and Okeke, reworked inheritances",
+      "slideBullets": [
+       "Souza strips a Christian image of idealized beauty",
+       "Okeke carries uli line into oil painting",
+       "Each pushes against a different pressure"
+      ],
+      "sourceRefs": [
+       {
+        "source": "okeke-agulu-2015",
+        "locator": "Postcolonial Modernism, on Zaria, natural synthesis, and Nigerian institutions (book-length argument; chapter not pinned)"
+       },
+       {
+        "source": "mitter-2007",
+        "locator": "The Triumph of Modernism, on India's artists and the avant-garde, 1922-47 and after (book-length argument; chapter not pinned)"
+       }
+      ]
+     },
+     {
+      "beat": "15",
+      "narration": "Try a harder case. You meet two modern paintings that both use Arabic-derived script, one from Tehran and one from Baghdad. Are they making the same point? You can't tell from the letters. For the Tehran work, ask whether it connects to popular Shi'a devotional objects, and what state patronage did with it. For the Baghdad work, ask how its maker stood in debates about heritage, folk form, and national identity, ideally in that artist's or a critic's own words. Also remember that Iran and the Arab world are separate settings here. A shared motif opens the comparison. Only dates, places, and audiences can show where the arguments meet or part.",
+      "slideTitle": "Same script, different arguments",
+      "slideBullets": [
+       "Letters alone cannot reveal an artist's stake",
+       "Keep Tehran and Arab debates distinct",
+       "Seek statements, dates, places, and audiences"
+      ],
+      "sourceRefs": [
+       {
+        "source": "keshmirshekan-2013",
+        "locator": "Contemporary Iranian Art, on Saqqakhaneh, patronage, revolution, and diaspora (book-length argument; chapter not pinned)"
+       },
+       {
+        "source": "rogers-lenssen-shabout-2018",
+        "locator": "Modern Art in the Arab World: Primary Documents, artists' and critics' own statements"
+       }
+      ]
+     },
+     {
+      "beat": "16",
+      "narration": "There's a trap in the museum label. Souza's Crucifixion is at Tate in London, and Okeke's Ana Mmuo is at the Smithsonian in Washington. Those facts tell you who cares for each work and addresses visitors to it today. They don't tell you who saw it first, or what that audience understood it to answer. When you write about institutions, make two entries: first audience, and present holder. If your material doesn't establish the first, say it is still to be traced, then follow the provenance. An honest gap is stronger than a tidy story in which London or Washington quietly stands in for Bombay or Nigeria.",
+      "slideTitle": "Present holder, first audience",
+      "slideBullets": [
+       "A holding museum is not the first audience",
+       "Record first viewers and current holder separately",
+       "Name gaps and trace provenance"
+      ],
+      "sourceRefs": [
+       {
+        "source": "kapur-2000",
+        "locator": "When Was Modernism, essays on the timing and terms of Indian modernism (essay collection; page not pinned)"
+       },
+       {
+        "source": "okeke-agulu-2015",
+        "locator": "Postcolonial Modernism, on Zaria, natural synthesis, and Nigerian institutions (book-length argument; chapter not pinned)"
+       }
+      ]
+     },
+     {
+      "beat": "17",
+      "narration": "Try describing before you interpret. In Okeke's Ana Mmuo, begin with the line. It flows, and it builds the masked dancers, so figure and movement arrive together against the orange ground. Only then bring in uli and ask what changes when that line enters oil painting. In Souza's Crucifixion, begin with the body. It is dark, skeletal, and grimacing, and it fills a tall board. Then ask what an idealized Christ would have led you to expect. One description starts from a way of drawing, the other from a remade religious figure.",
+      "slideTitle": "Line first, body first",
+      "slideBullets": [
+       "Okeke: start with the flowing line",
+       "Souza: start with the skeletal body",
+       "Interpret only after describing"
+      ],
+      "sourceRefs": [
+       {
+        "source": "visona-2008",
+        "locator": "A History of Art in Africa, survey discussion of Nsukka and uli-derived practice (textbook; page not pinned)"
+       },
+       {
+        "source": "okeke-agulu-2015",
+        "locator": "Postcolonial Modernism, on Zaria, natural synthesis, and Nigerian institutions (book-length argument; chapter not pinned)"
+       }
+      ]
+     },
+     {
+      "beat": "18",
+      "narration": "Here is a claim to audit: Indian modernism began in 1947. The date is solid for one thing, the formation of the Progressive Artists' Group in Bombay. It does not follow that modernism started then. Mitter places it within a longer avant-garde history, and Kapur treats its timing and terms as locally negotiated. So a sentence calling the Progressives the first modern Indian artists would clash with both positions. Rewrite it to say the group made a pointed break with academic and revivalist painting at the moment of independence. That keeps the date and drops the overreach.",
+      "slideTitle": "Auditing the 1947 starting line",
+      "slideBullets": [
+       "1947 dates the group's formation",
+       "Mitter and Kapur resist a sudden start",
+       "Describe a break, not a beginning"
+      ],
+      "sourceRefs": [
+       {
+        "source": "mitter-2007",
+        "locator": "The Triumph of Modernism, on India's artists and the avant-garde, 1922-47 and after (book-length argument; chapter not pinned)"
+       },
+       {
+        "source": "kapur-2000",
+        "locator": "When Was Modernism, essays on the timing and terms of Indian modernism (essay collection; page not pinned)"
+       }
+      ]
+     },
+     {
+      "beat": "19",
+      "narration": "In your 400-word comparison, check each main sentence for a verb that shows change. \"Okeke uses uli\" only labels a motif. \"Okeke carries uli's fluid line into oil, building masked spirit dancers from it\" shows a transformation. Do the same for Souza: name the Christian image, then the stripping away of idealized beauty. Next, give each work its institutional paragraph. If you know where a work hangs now but not who first saw it, say so. An honest gap serves the rubric better than an invented audience. Close on how the two pressures differ, without ranking the answers.",
+      "slideTitle": "Verbs that show transformation",
+      "slideBullets": [
+       "A motif label is not analysis",
+       "State source, action, and effect",
+       "Admit gaps about first audiences"
+      ],
+      "sourceRefs": [
+       {
+        "source": "okeke-agulu-2015",
+        "locator": "Postcolonial Modernism, on Zaria, natural synthesis, and Nigerian institutions (book-length argument; chapter not pinned)"
+       }
+      ]
+     },
+     {
+      "beat": "20",
       "narration": "Finish with a looking exercise. Choose one work and write down four facts before judging it: its city, its date, its quoted source, and its first audience. Then open the holder page, since these works are in copyright and are best seen there. Look at line, color, figure, and script. Add your two columns, source and transformation. Finally, write one sentence saying what modern means in this case, and another saying what local means. Do not let Western stand in for modern, or traditional for local. The takeaway is this: these artists were not choosing between past and present. Each negotiated that relationship under particular historical conditions, and your comparison should keep them distinct.",
       "slideTitle": "Looking exercise: four facts first",
       "slideBullets": [
@@ -6488,6 +7356,12 @@
      "Circulation, archives, and rights",
      "A three-step looking method",
      "Comparison without a straight line",
+     "Writing about a hinged creature",
+     "Hands versus whole body",
+     "What one photocopy proves",
+     "Soto, box by box",
+     "Broad argument, single sheet",
+     "Leaving room for circulation",
      "Draw the route"
     ],
     "deepScript": [
@@ -6733,6 +7607,122 @@
      },
      {
       "beat": "14",
+      "narration": "Work through Clark's creature as if you were writing about it. The design offers hinged planes with no single correct shape, so your first sentence should describe an action: a hand lifts one plane, and another part answers by shifting or resisting. That is more exact than calling the work interactive. Your second sentence should separate design from access. A piece made to be handled may now be shown where visitors can't touch it, so check the holder's information, and note that the title calls this one a maquette. Then ask what a photograph keeps. It fixes one configuration and drops the sequence that led there, including the feel of weight and the choices you would have made.",
+      "slideTitle": "Writing about a hinged creature",
+      "slideBullets": [
+       "Describe the action, not just interactivity",
+       "Designed handling may differ from present access",
+       "One photograph fixes only one configuration"
+      ],
+      "sourceRefs": [
+       {
+        "source": "ramirez-olea-2004",
+        "locator": "Inverted Utopias, on concretism, neoconcretism, and Latin American avant-gardes (exhibition catalogue; page not pinned)"
+       },
+       {
+        "source": "buskirk-2003",
+        "locator": "The Contingent Object of Contemporary Art, on documentation, certificates, and ephemeral work (book-length argument; chapter not pinned)"
+       }
+      ]
+     },
+     {
+      "beat": "15",
+      "narration": "Set Soto's Pénétrable beside that. With Clark, your hands change the object's shape. With Soto, your whole body enters a field, parting the yellow tubes, which swing back behind you. Both need you, but the scale of the demand differs, and so does what changes. Watch the date too. This example is from 1999, well after the concrete and neoconcrete debates of the 1950s, so don't use it as if it were a document from that moment. Ask whether the holder page presents an original, a replica, or a later reconstruction. For circulation, trace this particular showing at the Serpentine: who could come, how they moved through it, and what record remained afterward.",
+      "slideTitle": "Hands versus whole body",
+      "slideBullets": [
+       "Clark changes shape; Soto surrounds your body",
+       "A 1999 work postdates the 1950s debates",
+       "Confirm whether it is original or reconstruction"
+      ],
+      "sourceRefs": [
+       {
+        "source": "giunta-2007",
+        "locator": "Avant-Garde, Internationalism, and Politics, on Argentine internationalization and kinetic circles (book-length argument; chapter not pinned)"
+       },
+       {
+        "source": "ramirez-olea-2004",
+        "locator": "Inverted Utopias, on concretism, neoconcretism, and Latin American avant-gardes (exhibition catalogue; page not pinned)"
+       }
+      ]
+     },
+     {
+      "beat": "16",
+      "narration": "Now an invented case to test your caution. An archive holds one photocopied sheet with a cryptic instruction for a street action. What does it prove? It shows that the words were set down and that at least this copy survived. By itself, it doesn't show that anyone performed the action, that the sheet traveled by mail, or that a reader decoded it. Each of those is a separate claim needing its own support, such as a postmark, a dated photograph, or testimony. Be careful with the obscurity as well. Under dictatorship it may have been protective, but difficulty alone isn't proof of resistance. Mark what is known, what is likely, and what remains open.",
+      "slideTitle": "What one photocopy proves",
+      "slideBullets": [
+       "Survival does not prove an action happened",
+       "Mailing and decoding need separate evidence",
+       "Obscurity alone does not demonstrate resistance"
+      ],
+      "sourceRefs": [
+       {
+        "source": "camnitzer-2007",
+        "locator": "Conceptualism in Latin American Art, on didactics, liberation politics, and circulation under dictatorship (book-length argument; chapter not pinned)"
+       },
+       {
+        "source": "buskirk-2003",
+        "locator": "The Contingent Object of Contemporary Art, on documentation, certificates, and ephemeral work (book-length argument; chapter not pinned)"
+       }
+      ]
+     },
+     {
+      "beat": "17",
+      "narration": "Take the behavior diagram and run Soto's Pénétrable through it, box by box. The object is a field of hanging yellow tubes. The movement comes when a body pushes into that field. The viewer action is walking through. Duration lasts as long as your passage, and perhaps a little longer while tubes keep swinging. Documentation is whatever survives afterward, such as a photograph. Now notice which boxes a single picture can fill. It can record the object. It may freeze a person mid-step. It cannot give you the vibration or the time. Mark those as things to describe in words.",
+      "slideTitle": "Soto, box by box",
+      "slideBullets": [
+       "Walking through activates the hanging field",
+       "A picture records object, perhaps one step",
+       "Vibration and time need verbal description"
+      ],
+      "sourceRefs": [
+       {
+        "source": "giunta-2007",
+        "locator": "Avant-Garde, Internationalism, and Politics, on Argentine internationalization and kinetic circles (book-length argument; chapter not pinned)"
+       },
+       {
+        "source": "buskirk-2003",
+        "locator": "The Contingent Object of Contemporary Art, on documentation, certificates, and ephemeral work (book-length argument; chapter not pinned)"
+       }
+      ]
+     },
+     {
+      "beat": "18",
+      "narration": "Two claims can sound alike and need different proof. The first says Latin American conceptualism grew from didactics and liberation politics. That is Camnitzer's broad historical argument, and you can cite it as exactly that. The second says a particular mailed sheet was an act of resistance. The broad argument makes that reading worth investigating, but it can't confirm it. You would want a date, a route, recipients, and some account of the risk involved. A mismatch would be a sheet with none of these, presented as proof of the whole theory. Write \"consistent with\" when that is all you can show.",
+      "slideTitle": "Broad argument, single sheet",
+      "slideBullets": [
+       "Camnitzer supports a historical account of roots",
+       "One work needs date, route, recipients",
+       "\"Consistent with\" is weaker than proof"
+      ],
+      "sourceRefs": [
+       {
+        "source": "camnitzer-2007",
+        "locator": "Conceptualism in Latin American Art, on didactics, liberation politics, and circulation under dictatorship (book-length argument; chapter not pinned)"
+       }
+      ]
+     },
+     {
+      "beat": "19",
+      "narration": "Students often spend the whole comparison on handling and walking, then run out of room for circulation. Reserve space for it. For Clark, you can state that Tate holds Creature-Maquette (320), and that holding it may limit how present visitors meet a work designed for hands. For Soto, you can state that the link is a Serpentine Galleries page for a work dated 1999. Neither fact, alone, tells you who holds the copyright. If you can't confirm a rights holder from a record, say it is unconfirmed. Then finish each case with what its documentation leaves out: changing shapes for one, shifting vibration for the other.",
+      "slideTitle": "Leaving room for circulation",
+      "slideBullets": [
+       "Give route and audience dedicated sentences",
+       "A holder page may not settle copyright",
+       "End on what each document omits"
+      ],
+      "sourceRefs": [
+       {
+        "source": "us-copyright-office",
+        "locator": "Copyright Office guidance on copyright held by artists, photographers, and collectives"
+       },
+       {
+        "source": "ramirez-olea-2004",
+        "locator": "Inverted Utopias, on concretism, neoconcretism, and Latin American avant-gardes (exhibition catalogue; page not pinned)"
+       }
+      ]
+     },
+     {
+      "beat": "20",
       "narration": "For your final exercise, choose one case and draw its path. Put the maker at one end and today's viewer at the other. Between them, add the first audience, any network, the archive, and the museum. Label what each person could do and what each step might have risked. Then write what is lost in a single photograph: movement, touch, time, or danger. Finally, identify the status of what you are seeing. The takeaway is that the path from geometry to resistance is not one style becoming another. It is a history of changing relations among form, bodies, communication, and power, which must be traced with evidence.",
       "slideTitle": "Draw the route",
       "slideBullets": [
@@ -7347,6 +8337,12 @@
      "Who becomes visible abroad",
      "Rights and scene maps",
      "Compare without merging",
+     "Following a banner through the filters",
+     "Three places, three sets of questions",
+     "Budgeting the 400-word comparison",
+     "Collision versus repetition",
+     "What a sale cannot tell you",
+     "Two Korean claims, two standards",
      "Looking exercise: scene before region"
     ],
     "deepScript": [
@@ -7588,6 +8584,126 @@
      },
      {
       "beat": "14",
+      "narration": "Picture the path a work travels before anyone abroad sees it: studio, state institution, local public, biennale, export market. Run a minjung protest banner along that path. Its first address is public and political, tied to the struggle for democratization, so ask who stood in front of it and what they risked. Then ask which later stage had room for it. Biennales and art fairs gave more space to large installation and painting than to local print or banner work. A banner can therefore matter intensely where it was made and barely register in a survey built from what traveled. When something is missing at the far end, check the filters before you conclude it was minor.",
+      "slideTitle": "Following a banner through the filters",
+      "slideBullets": [
+       "Start with the banner's public, political first address",
+       "Large formats gained more biennale and fair space",
+       "Absence abroad does not show local unimportance"
+      ],
+      "sourceRefs": [
+       {
+        "source": "smith-terry-2009",
+        "locator": "What Is Contemporary Art?, on biennale and fair circuits and amplified formats (book-length argument; chapter not pinned)"
+       },
+       {
+        "source": "kee-2013",
+        "locator": "Contemporary Korean Art: Tansaekhwa and the Urgency of Method, on monochrome painting, promotion networks, and minjung art (book-length argument; chapter not pinned)"
+       }
+      ]
+     },
+     {
+      "beat": "15",
+      "narration": "A common misreading goes like this. Someone sees Indonesian painting with mountains and spiritual themes and files it as timeless tradition, outside modern art. Wright's account cuts against that: these painters were negotiating soul, spirit, and mountain imagery within modern practice and religious life, both at once. The same care helps next door. For Thailand, ask how monarchy, religion, education, or patronage shaped a work, following Poshyananda. For Hanoi, ask what pressures came from market, state, and community, as Taylor's ethnography invites you to. If your notes give one identical sentence for all three places, you have written about a region, not about any work in it.",
+      "slideTitle": "Three places, three sets of questions",
+      "slideBullets": [
+       "Spiritual imagery can belong fully to modern practice",
+       "Thailand and Hanoi call for different institutional questions",
+       "Identical notes signal a flattened region"
+      ],
+      "sourceRefs": [
+       {
+        "source": "wright-1994",
+        "locator": "Soul, Spirit, and Mountain, on Indonesian painters and religious life (book-length argument; chapter not pinned)"
+       },
+       {
+        "source": "poshyananda-1992",
+        "locator": "Modern Art in Thailand, on monarchy, religion, education, and patronage (book-length argument; chapter not pinned)"
+       },
+       {
+        "source": "taylor-2004",
+        "locator": "Painters in Hanoi, ethnography of Vietnamese painters under market and state pressure (book-length argument; chapter not pinned)"
+       }
+      ]
+     },
+     {
+      "beat": "16",
+      "narration": "The written comparison gives you 400 words for Wang Guangyi and Park Seo-bo, so spend them deliberately. Keep the tombstone data brief. Give source and address the most room. Wang quotes Cultural Revolution figure types and a soft-drink brand. Park's surface comes from pencil lines pushed through wet paint, so say plainly what is or is not being quoted there. Then trace later visibility, keeping the Chinese and Korean routes in separate paragraphs. Close on what export attention might distort. Cut any sentence that lets a price decide which work matters more.",
+      "slideTitle": "Budgeting the 400-word comparison",
+      "slideBullets": [
+       "Keep identifying data brief; favor source and address",
+       "State clearly what each work does or doesn't quote",
+       "Trace Chinese and Korean visibility separately"
+      ],
+      "sourceRefs": [
+       {
+        "source": "kee-2013",
+        "locator": "Contemporary Korean Art: Tansaekhwa and the Urgency of Method, on monochrome painting, promotion networks, and minjung art (book-length argument; chapter not pinned)"
+       },
+       {
+        "source": "velthuis-2005",
+        "locator": "Talking Prices, on price as evidence about demand and promotion (book-length argument; chapter not pinned)"
+       }
+      ]
+     },
+     {
+      "beat": "17",
+      "narration": "Set your eye two different tasks. With Great Criticism, you read between parts. Find the figure types drawn from the Cultural Revolution, then the soft-drink logo, and ask how one changes the other. The meaning starts in that collision. With Writing 59-74-77, there is no such pair to decode. You follow one action repeated, pencil pushed through wet paint, and notice how each mark disturbs the surface around the last. Asking what the logo equivalent is in Park's canvas will lead you astray. Ask instead what repetition, material, and handling let you observe.",
+      "slideTitle": "Collision versus repetition",
+      "slideBullets": [
+       "Wang: read figures against the logo",
+       "Park: follow one repeated action",
+       "Do not force matching questions"
+      ],
+      "sourceRefs": [
+       {
+        "source": "kee-2013",
+        "locator": "Contemporary Korean Art: Tansaekhwa and the Urgency of Method, on monochrome painting, promotion networks, and minjung art (book-length argument; chapter not pinned)"
+       }
+      ]
+     },
+     {
+      "beat": "18",
+      "narration": "Imagine someone argues that a painting matters most in its national history because it sold for the most abroad. Which parts can you check? Velthuis supports treating price as evidence about demand and promotion. Stallabrass addresses markets, sponsorship, and export visibility, while Smith points toward biennale and fair circuits. Together they can help you ask how a work came to be seen. They cannot tell you how its first local public valued it. For that, you need evidence from the scene itself. A mismatch appears when a sales figure stands in for local response, or when visibility abroad is treated as historical rank.",
+      "slideTitle": "What a sale cannot tell you",
+      "slideBullets": [
+       "Price indicates demand and promotion",
+       "Market studies explain routes to visibility",
+       "Local response needs local evidence"
+      ],
+      "sourceRefs": [
+       {
+        "source": "velthuis-2005",
+        "locator": "Talking Prices, on price as evidence about demand and promotion (book-length argument; chapter not pinned)"
+       },
+       {
+        "source": "stallabrass-2004",
+        "locator": "Art Incorporated, on markets, sponsorship, and export visibility (book-length argument; chapter not pinned)"
+       },
+       {
+        "source": "smith-terry-2009",
+        "locator": "What Is Contemporary Art?, on biennale and fair circuits and amplified formats (book-length argument; chapter not pinned)"
+       }
+      ]
+     },
+     {
+      "beat": "19",
+      "narration": "Korea is a useful check on your own shortcuts, because one scene box holds two rival claims. It is easy to sort them as serious art on one side and political material on the other. It is just as easy to call the banner engaged and the monochrome canvas empty. Both verdicts skip the evidence. Judge each by its address and what counts as finish. A banner can be complete when it carries its message to people in protest. A process painting asks you to attend to how its surface was worked. Neither standard should be used to fail the other.",
+      "slideTitle": "Two Korean claims, two standards",
+      "slideBullets": [
+       "Avoid ranking protest against process",
+       "Finish depends on address and purpose",
+       "One country can hold rival aims"
+      ],
+      "sourceRefs": [
+       {
+        "source": "kee-2013",
+        "locator": "Contemporary Korean Art: Tansaekhwa and the Urgency of Method, on monochrome painting, promotion networks, and minjung art (book-length argument; chapter not pinned)"
+       }
+      ]
+     },
+     {
+      "beat": "20",
       "narration": "Finish with a looking exercise. Choose a process painting, such as Park Seo-bo's Writing, and a protest graphic from the minjung context. Before using any regional label, record the city, date, form of state, first audience, and any quoted source. Then compare the two on audience, risk, and what counts as finish. Is a painting finished when the surface has absorbed a disciplined sequence of actions? Is a banner finished when it gathers people around a demand? Finally, name one locally important format that the export market ignored. Your takeaway is this: understand each scene from its own conditions first, then compare, and let the differences stay visible.",
       "slideTitle": "Looking exercise: scene before region",
       "slideBullets": [
@@ -8188,6 +9304,12 @@
      "Dakar: platform and mediation",
      "Museums, provenance, representation",
      "Same museum, different lives",
+     "Three objects, three publics",
+     "What a studio plan can't prove",
+     "Planning the Keïta and Anatsui comparison",
+     "How far can staging evidence go?",
+     "Walking two works around the circuit",
+     "Two half-readings of diaspora",
      "Looking exercise: circuit and address"
     ],
     "deepScript": [
@@ -8433,6 +9555,126 @@
      },
      {
       "beat": "14",
+      "narration": "Try the address test on three things that could all be called contemporary work: a family portrait, a shop sign, and a biennale installation. For the portrait, the first audience is the sitter and household, who want to see a person presented in a chosen way. For the sign, a business wants to be noticed and understood by its local public. For the installation, curators, funders, and travel help decide who gets to see it. Now notice what happens if you judge all three by the installation's standards, such as scale or international reach. The sign and the portrait look minor, or vanish. Judge each first by what its own public asked of it, and the differences become information.",
+      "slideTitle": "Three objects, three publics",
+      "slideBullets": [
+       "Portraits answer first to sitters and households",
+       "Shop signs serve businesses and their local publics",
+       "Installation standards can make other work seem minor"
+      ],
+      "sourceRefs": [
+       {
+        "source": "kasfir-1999",
+        "locator": "Contemporary African Art, survey of plural practices, studio portraiture, and local patronage (textbook; page not pinned)"
+       },
+       {
+        "source": "visona-2008",
+        "locator": "A History of Art in Africa, survey discussion of local patronage and markets (textbook; page not pinned)"
+       },
+       {
+        "source": "smith-terry-2009",
+        "locator": "What Is Contemporary Art?, on biennale formats and global visibility (book-length argument; chapter not pinned)"
+       }
+      ]
+     },
+     {
+      "beat": "15",
+      "narration": "Think about what a plan of a portrait studio can and cannot tell you. It shows a backdrop, a chair, props, a camera, and the photographer's position. From that you can reason about how a scene could be arranged, which fits Charlotte Cotton's general point that staged photography constructs a picture for the camera. What the plan cannot tell you is who sat there, what they chose, or what the picture meant at home. For that you need the portrait itself and whatever is known about sitter and family. So when you look at Keïta's seated woman, treat the patterned cloth and the pose as choices to ask about, without assuming whether the sitter or the photographer made each one.",
+      "slideTitle": "What a studio plan can't prove",
+      "slideBullets": [
+       "A plan shows equipment and positions, not people",
+       "Staged pictures are constructed for the camera",
+       "Ask who chose the cloth and pose"
+      ],
+      "sourceRefs": [
+       {
+        "source": "cotton-2020",
+        "locator": "The Photograph as Contemporary Art, on staged photography constructed for the camera (textbook; page not pinned)"
+       },
+       {
+        "source": "enwezor-2006",
+        "locator": "Snap Judgments, on contemporary African photography beyond documentary stereotypes (exhibition catalogue; page not pinned)"
+       }
+      ]
+     },
+     {
+      "beat": "16",
+      "narration": "When you write the 400-word comparison, pair your points so neither work becomes a footnote to the other. Place Keïta's studio in Bamako, and name the Metropolitan Museum of Art as the holder of both. The task also wants a city for each work, so if you cannot support one, research it instead of writing only Africa. Next, set staging beside material: pose, cloth, and chair on one side, stitched bottle-cap units and changing drape on the other. Then rights. For the portrait, keep sitter, family, and photographer separate. For the hanging, ask about maker and holder. Finish by tracing how each one traveled.",
+      "slideTitle": "Planning the Keïta and Anatsui comparison",
+      "slideBullets": [
+       "Name cities and institutions you can actually support",
+       "Set portrait staging beside bottle-cap material and drape",
+       "Separate rights holders differently for each work"
+      ],
+      "sourceRefs": [
+       {
+        "source": "us-copyright-office",
+        "locator": "Copyright Office guidance on sitter, family, and photographer rights in portraits"
+       },
+       {
+        "source": "kasfir-1999",
+        "locator": "Contemporary African Art, survey of plural practices, studio portraiture, and local patronage (textbook; page not pinned)"
+       }
+      ]
+     },
+     {
+      "beat": "17",
+      "narration": "Suppose you write that a posed studio portrait is a document of everyday life in Bamako. How would you check that? Cotton is useful on one point: staged photography builds a scene for the camera. Enwezor's Snap Judgments adds that contemporary African photography goes beyond documentary stereotypes, staged and studio practices included. Neither reference, as we have it, tells you what one particular sitter intended, or who chose a particular cloth. A mismatch would be a sentence that treats the backdrop as the sitter's own home, or the pose as caught by chance. When your evidence stops at staging, let your claim stop there too.",
+      "slideTitle": "How far can staging evidence go?",
+      "slideBullets": [
+       "Staged scenes are built for the camera",
+       "Sitter intention needs its own evidence",
+       "Backdrop is not proof of home"
+      ],
+      "sourceRefs": [
+       {
+        "source": "cotton-2020",
+        "locator": "The Photograph as Contemporary Art, on staged photography constructed for the camera (textbook; page not pinned)"
+       },
+       {
+        "source": "enwezor-2006",
+        "locator": "Snap Judgments, on contemporary African photography beyond documentary stereotypes (exhibition catalogue; page not pinned)"
+       }
+      ]
+     },
+     {
+      "beat": "18",
+      "narration": "Trace the two works along the circuit and watch where they part. Keïta's picture starts at the studio node and moves first to the family. The museum comes decades after the sitting. For Dusasa II, the material supplies the first clue: many small bottle-cap units, stitched into one sheet that drapes differently at every installation. That means a photograph of it records one hanging, made at one moment, in one room. So on your circuit, write the date and venue beside any view you describe. And where you do not know a stop, such as a particular biennale, leave the line undrawn. A diagram shows possible travel, never proof of it.",
+      "slideTitle": "Walking two works around the circuit",
+      "slideBullets": [
+       "Portrait moves from studio to family first",
+       "Each photograph of Dusasa II records one hanging",
+       "Leave unknown stops undrawn"
+      ],
+      "sourceRefs": [
+       {
+        "source": "kasfir-1999",
+        "locator": "Contemporary African Art, survey of plural practices, studio portraiture, and local patronage (textbook; page not pinned)"
+       },
+       {
+        "source": "smith-terry-2009",
+        "locator": "What Is Contemporary Art?, on biennale formats and global visibility (book-length argument; chapter not pinned)"
+       }
+      ]
+     },
+     {
+      "beat": "19",
+      "narration": "A harder case is the word diaspora itself. Imagine an artist working in a European city whose work draws on African heritage. One reading says the work is simply that heritage carried abroad. Another says it belongs wholly to the European art world. Both cut the story in half, because diaspora artists negotiate African heritage alongside other national histories. Ask which languages the work uses, which institution shows it, and which public it expects. If you can answer only for one side, you have found a gap in your research, not a conclusion about the artist.",
+      "slideTitle": "Two half-readings of diaspora",
+      "slideBullets": [
+       "Neither heritage nor host country explains everything",
+       "Check languages, institution, and expected public",
+       "One-sided answers reveal research gaps"
+      ],
+      "sourceRefs": [
+       {
+        "source": "copeland-2013",
+        "locator": "Bound to Appear, on Blackness, diaspora, and representation (book-length argument; chapter not pinned)"
+       }
+      ]
+     },
+     {
+      "beat": "20",
       "narration": "For the looking exercise, choose one work and draw its circuit. Start with the maker, then the first audience: a sitter, a family, a local patron, or an exhibition public. Add any later stop, such as a biennale, a foreign museum, or a diaspora city. Before asking what curators wanted, state what patrons or sitters wanted, as far as your evidence allows. Then revise your notes. Wherever you wrote a claim about Africa as a whole, replace it with city, institution, language, and date. If you cannot, mark that information as missing. The takeaway: analyze each work through its materials, address, and travels, never through a continental label alone.",
       "slideTitle": "Looking exercise: circuit and address",
       "slideBullets": [
@@ -8907,13 +10149,13 @@
    },
    "lecture": {
     "shortBeats": [
-     "Slide: Link card describing a folded book with script and color passages — open with the looking question for West Asia and North Africa Contemporary: Archive, War, Diaspora.",
-     "Slide: Calligraphic modernism and its heirs — Shabout traces Arab modernists arguing heritage and calligraphy inside new national cultures, not outside modernity.",
+     "Slide: Link card describing a folded book with script and color passages — open with the looking question for West Asia and North Africa contemporary art.",
+     "Slide: Calligraphic modernism and its heirs — Shabout traces Arab modernists arguing heritage and calligraphy inside new national cultures.",
+     "Slide: Calligraphic modernism and its heirs: Etel Adnan — Her untitled leporello of 1970 folds script and color into a book that opens into a long sequence.",
      "Slide: Archive as material — Archive-based practice uses photographs, documents, and records to question official history and recover suppressed memory.",
-     "Slide: War, occupation, displacement — Keshmirshekan traces Iranian art through revolution, war, and diaspora, with changing state and market conditions.",
-     "Slide: Institutions and visibility — Regional museums, biennales, and foundations changed collecting and visibility for West Asian and North African art after 2000.",
-     "Slide: Looking exercise: language and evidence — List languages present, who could read each, and what partial reading does to meaning and audience.",
-     "Slide: Diagram linking document, family, archive, artist, and museum — close on rights, evidence limits, and what to check on the holder's page."
+     "Slide: War, occupation, displacement — Keshmirshekan traces Iranian art through revolution, war, and diaspora, with changing state pressure.",
+     "Slide: Institutions and visibility — Regional museums, biennales, and foundations changed collecting and visibility for West Asian and North African art.",
+     "Slide: Looking exercise: language and evidence — List languages present, who could read each, and what partial reading does to meaning."
     ],
     "shortScript": [
      {
@@ -8928,7 +10170,8 @@
         "source": "robertson-mcdaniel-2021",
         "locator": "topic: art questioning history"
        }
-      ]
+      ],
+      "slideTitle": "West Asia and North Africa Contemporary: Archive, War, Diaspora"
      },
      {
       "beat": "2",
@@ -8946,7 +10189,8 @@
         "source": "daftari-2006",
         "locator": "topic: refusing identity labels"
        }
-      ]
+      ],
+      "slideTitle": "Calligraphic modernism and its heirs"
      },
      {
       "beat": "3",
@@ -8960,7 +10204,8 @@
         "source": "daftari-2006",
         "locator": "topic: script and audiences"
        }
-      ]
+      ],
+      "slideTitle": "Calligraphic modernism and its heirs: Etel Adnan"
      },
      {
       "beat": "4",
@@ -8974,7 +10219,8 @@
         "source": "macdonald-2013",
         "locator": "topic: memory and institutions"
        }
-      ]
+      ],
+      "slideTitle": "Archive as material"
      },
      {
       "beat": "5",
@@ -8992,7 +10238,8 @@
         "source": "daftari-2006",
         "locator": "topic: diaspora publics"
        }
-      ]
+      ],
+      "slideTitle": "War, occupation, displacement"
      },
      {
       "beat": "6",
@@ -9010,7 +10257,8 @@
         "source": "daftari-2006",
         "locator": "topic: exhibition framing"
        }
-      ]
+      ],
+      "slideTitle": "Institutions and visibility"
      },
      {
       "beat": "7",
@@ -9024,7 +10272,8 @@
         "source": "daftari-2006",
         "locator": "topic: mapping audience and displacement"
        }
-      ]
+      ],
+      "slideTitle": "Looking exercise: language and evidence"
      }
     ],
     "deepBeats": [
@@ -9041,6 +10290,12 @@
      "Provenance and restitution",
      "Who can read the work?",
      "Two methods, not a region",
+     "One photograph, many hands",
+     "Two ways war misleads viewers",
+     "Writing Adnan against Raad",
+     "Letting the fold set the pace",
+     "Who says these are the engines?",
+     "When the banner reads the work",
      "Looking exercise: language and evidence"
     ],
     "deepScript": [
@@ -9298,6 +10553,122 @@
      },
      {
       "beat": "14",
+      "narration": "Follow one family photograph along a chain: document, family, state archive, artist, museum, viewer. At home it may record a person someone knew by name. In a state archive, it sits inside an official system of keeping. When an artist takes it up, it can help question the official account. In a museum, it meets viewers who may know none of the people shown. At every handoff, ask who agreed, who now holds it, and what was lost. Not every photograph passes through every link, so draw only the steps you can support and mark the rest as unknown.",
+      "slideTitle": "One photograph, many hands",
+      "slideBullets": [
+       "Meaning shifts as a photograph changes hands",
+       "Ask about consent, custody and loss each time",
+       "Mark unsupported links in the chain as unknown"
+      ],
+      "sourceRefs": [
+       {
+        "source": "macdonald-2013",
+        "locator": "Memorylands, on heritage and memory made in present institutions (book-length argument; chapter not pinned)"
+       },
+       {
+        "source": "us-copyright-office",
+        "locator": "Copyright Office guidance on consent and ownership in family photographs"
+       }
+      ]
+     },
+     {
+      "beat": "15",
+      "narration": "The word war can mislead in two directions. Suppose an artist from the region makes an abstract work, or a funny one about ordinary life. A visitor expecting conflict might call it evasive, or hunt for hidden ruins. Don't do that without evidence. Humor, abstraction, and everyday subjects persist alongside catastrophe, and they belong in the account on their own terms. The opposite error matters too. When a work does show destruction, a vague caption about a ruined region turns a particular event into atmosphere. Name the place, the date, and who caused it, wherever those are known.",
+      "slideTitle": "Two ways war misleads viewers",
+      "slideBullets": [
+       "Don't hunt for conflict without supporting evidence",
+       "Humor and abstraction belong on their own terms",
+       "Destruction needs place, date and agent where known"
+      ],
+      "sourceRefs": [
+       {
+        "source": "daftari-2006",
+        "locator": "Without Boundary, on artists refusing a single identity label and on diaspora address (exhibition catalogue; page not pinned)"
+       },
+       {
+        "source": "keshmirshekan-2013",
+        "locator": "Contemporary Iranian Art, on revolution, war, and diaspora (book-length argument; chapter not pinned)"
+       }
+      ]
+     },
+     {
+      "beat": "16",
+      "narration": "In comparing Adnan with Raad, resist treating both works as records of the same kind. For Adnan, describe script and color, name only the languages you can confirm, and separate seeing the writing from reading it. For Raad, write three distinct sentences: what a photograph documents, what the artwork builds around it, and what any holder claims about it. Because the archive is partly invented, don't present its framing as settled record. Then place each artist and first audience geographically, using only what you can support. Where the evidence runs out, say so directly. That admission strengthens the comparison.",
+      "slideTitle": "Writing Adnan against Raad",
+      "slideBullets": [
+       "For Adnan, separate seeing script from reading it",
+       "For Raad, split document, artwork and holder claim",
+       "State where geographic or factual evidence runs out"
+      ],
+      "sourceRefs": [
+       {
+        "source": "robertson-mcdaniel-2021",
+        "locator": "Themes of Contemporary Art, survey discussion of archive-based practice (textbook; page not pinned)"
+       },
+       {
+        "source": "daftari-2006",
+        "locator": "Without Boundary, on artists refusing a single identity label and on diaspora address (exhibition catalogue; page not pinned)"
+       }
+      ]
+     },
+     {
+      "beat": "17",
+      "narration": "Slow down with Adnan's leporello and let the fold set the pace. A single painting offers itself all at once, but a folding book can be opened a little or a lot. Ask what you see together: a run of handwritten lines, a wash of color, the crease between two panels. Then ask where your eye goes when it cannot read a word. It may follow the weight of the stroke or the way color sits beside writing. That is real looking, but it is not translation. Write two separate notes, one for what the marks do and one for what you know they say.",
+      "slideTitle": "Letting the fold set the pace",
+      "slideBullets": [
+       "Openness of the book changes what appears together",
+       "Unread script still guides the eye",
+       "Keep visual notes apart from translation"
+      ],
+      "sourceRefs": [
+       {
+        "source": "daftari-2006",
+        "locator": "Without Boundary, on artists refusing a single identity label and on diaspora address (exhibition catalogue; page not pinned)"
+       },
+       {
+        "source": "shabout-2007",
+        "locator": "Modern Arab Art, on calligraphy and heritage inside new national cultures (book-length argument; chapter not pinned)"
+       }
+      ]
+     },
+     {
+      "beat": "18",
+      "narration": "Now take one claim and test it: that the engines in Raad's work come from Beirut car bombs. Where does that statement come from? The description we are working from reports it, and also says the artist partly invented the archive. So a file heading or caption inside the work cannot, on its own, settle the fact. A general account of archive-based practice can explain why an artist would question official records, but it cannot confirm any single engine. A mismatch would appear if your essay cited the work's own framing as independent proof. Say who is asserting, and label the rest unconfirmed.",
+      "slideTitle": "Who says these are the engines?",
+      "slideBullets": [
+       "The work's framing is not independent proof",
+       "General scholarship cannot confirm a single object",
+       "Attribute each claim to whoever asserts it"
+      ],
+      "sourceRefs": [
+       {
+        "source": "robertson-mcdaniel-2021",
+        "locator": "Themes of Contemporary Art, survey discussion of archive-based practice (textbook; page not pinned)"
+       }
+      ]
+     },
+     {
+      "beat": "19",
+      "narration": "Picture an exhibition that places Adnan's book and Raad's photographs under a banner about conflict. Raad's engines may seem to fit at once. Adnan's color and script may then be read as wounds, simply because of the room around them. Check that against the object. The description gives you language, landscape, and exile; it does not hand you a battle scene. Artists have resisted being asked for identity or conflict only, so let the banner be something you analyze rather than something you repeat.",
+      "slideTitle": "When the banner reads the work",
+      "slideBullets": [
+       "A theme can color neighboring works",
+       "Test the banner against the object",
+       "Analyze the framing instead of repeating it"
+      ],
+      "sourceRefs": [
+       {
+        "source": "stallabrass-2004",
+        "locator": "Art Incorporated, on regional museums, biennales, and visibility after 2000 (book-length argument; chapter not pinned)"
+       },
+       {
+        "source": "daftari-2006",
+        "locator": "Without Boundary, on artists refusing a single identity label and on diaspora address (exhibition catalogue; page not pinned)"
+       }
+      ]
+     },
+     {
+      "beat": "20",
       "narration": "Here is your looking exercise. Choose one work. First, list every language present, who could read each, and what partial reading does to meaning. Second, if the work uses an archive, separate the document, the artwork, and the claim made by the holder, and mark anything invented or missing. Third, place the maker, the subject, and the first audience on a map, and say how displacement changed materials or risk. The takeaway is this: from calligraphic modernism to archive practice, artists have treated the past as something to argue with. To read their work well, follow how a letter or a record addresses someone, and notice who is left outside.",
       "slideTitle": "Looking exercise: language and evidence",
       "slideBullets": [
@@ -9867,6 +11238,12 @@
      "Open access and consent",
      "Teaching structure without taking",
      "Shared claim, local protocols",
+     "Sorting a wall text into zones",
+     "Where context falls off",
+     "Drafting your single-work response",
+     "Two lines through one chain",
+     "What general scholarship cannot unlock",
+     "The merchandise test",
      "Looking exercise: permission first"
     ],
     "deepScript": [
@@ -10104,6 +11481,122 @@
      },
      {
       "beat": "14",
+      "narration": "Imagine you are writing a wall text and a design catches your eye. Before describing it, sort what you know into three zones. Public material is what the holder and community present for others to learn. Restricted material depends on conditions such as kinship, gender, ceremony, or season, and you may stand outside them. Withheld material is not offered to you at all. The hard case is something you can easily find online. Finding it does not move it into the public zone, and neither does the end of a copyright term. If you cannot tell which zone applies, don't guess in your own favor. Say less, and look to those with authority.",
+      "slideTitle": "Sorting a wall text into zones",
+      "slideBullets": [
+       "Public, restricted and withheld call for different handling",
+       "Finding something online does not make it permitted",
+       "When unsure, say less and defer to authority"
+      ],
+      "sourceRefs": [
+       {
+        "source": "morphy-1998",
+        "locator": "Aboriginal Art, on law, kinship, country, markets, and context (textbook; page not pinned)"
+       },
+       {
+        "source": "met-open-access",
+        "locator": "Met Image Resources and Open Access policy, on public-domain release and its limits"
+       }
+      ]
+     },
+     {
+      "beat": "15",
+      "narration": "Follow a single step in the chain, from art center to dealer to distant buyer. Context can fall away here: the artist's name, the community, the link to country. What arrives may look like a repeatable pattern, and demand can then ask for more of the same. Some practices push back. Keep the artist and community attribution attached to the work. Treat each new use, such as reproduction, merchandise, or training a system, as needing its own permission. These steps protect income and authority together. They don't make the market harmless, but sales can then support communities with less of the meaning stripped away.",
+      "slideTitle": "Where context falls off",
+      "slideBullets": [
+       "Distance can strip names, community and country",
+       "Attribution should travel with the work",
+       "Each new use needs separate permission"
+      ],
+      "sourceRefs": [
+       {
+        "source": "morphy-1998",
+        "locator": "Aboriginal Art, on law, kinship, country, markets, and context (textbook; page not pinned)"
+       },
+       {
+        "source": "rushing-1999",
+        "locator": "Native American Art in the Twentieth Century, on market and museum categories contested (anthology; page not pinned)"
+       }
+      ]
+     },
+     {
+      "beat": "16",
+      "narration": "Your written response follows one work, so choose it and stay with it. Open with the nation or community by name: Anmatyerr for Kngwarray, or Ngāpuhi, Ngāti Hine, and Ngāi Tū for Reihana. Then report what is public about authorization, and admit it if you don't know of a specific authorizing body. Trace the benefit chain using links you can support, without inventing sales or payments. Finish with a direct statement of what you will not reproduce, summarize, or speculate about, and why. That ending is part of the analysis, so give it real room within your 400 words instead of a hurried disclaimer.",
+      "slideTitle": "Drafting your single-work response",
+      "slideBullets": [
+       "Name the specific nation or community first",
+       "Admit unknowns about authorization and benefit",
+       "Give your stated limits real space"
+      ],
+      "sourceRefs": [
+       {
+        "source": "berlo-phillips-2015",
+        "locator": "Native North American Art, on sovereignty, self-determination, and contemporary media (textbook; page not pinned)"
+       },
+       {
+        "source": "thomas-1995",
+        "locator": "Oceanic Art, on exchange, genealogy, colonial encounter, and Pacific contemporary practice (textbook; page not pinned)"
+       }
+      ]
+     },
+     {
+      "beat": "17",
+      "narration": "Read the authorization diagram as two different kinds of line. One kind carries permission: who may say yes to showing or copying. The other carries benefit: who receives money, recognition, or support. An artist, a community authority, an art center, a dealer, a museum, and a buyer can all sit on the same chain without holding the same power. Owning a work, as a buyer does, is not the same as holding authority over its design. So at each link, ask two questions in turn. Who could refuse here? And who gains if nobody does? If the public record does not say, write that down.",
+      "slideTitle": "Two lines through one chain",
+      "slideBullets": [
+       "Permission and benefit travel differently",
+       "Ownership does not equal authority over design",
+       "At each link: who refuses, who gains?"
+      ],
+      "sourceRefs": [
+       {
+        "source": "morphy-1998",
+        "locator": "Aboriginal Art, on law, kinship, country, markets, and context (textbook; page not pinned)"
+       }
+      ]
+     },
+     {
+      "beat": "18",
+      "narration": "Which source can carry which claim? Morphy supports a general statement that Aboriginal art is embedded in law, kinship, and country. That is a reason to ask about authority before describing Kngwarray's painting, but it does not tell you what any particular mark means. Thomas supports seeing Pacific peoples as agents in exchange and encounter, which frames a question about Reihana's panorama without describing a single scene in it. A mismatch would be borrowing a general argument to announce a specific, restricted meaning. Broad scholarship explains why you should ask. The holder and community determine what may be answered.",
+      "slideTitle": "What general scholarship cannot unlock",
+      "slideBullets": [
+       "Morphy grounds questions, not readings of marks",
+       "Thomas frames agency, not individual scenes",
+       "Community and holder set the limits"
+      ],
+      "sourceRefs": [
+       {
+        "source": "morphy-1998",
+        "locator": "Aboriginal Art, on law, kinship, country, markets, and context (textbook; page not pinned)"
+       },
+       {
+        "source": "thomas-1995",
+        "locator": "Oceanic Art, on exchange, genealogy, colonial encounter, and Pacific contemporary practice (textbook; page not pinned)"
+       }
+      ]
+     },
+     {
+      "beat": "19",
+      "narration": "Consider a design that someone copies onto merchandise without permission. If you only call it tasteless, you miss most of the harm. The copy can take income away from those entitled to it, and it also overrides their authority to decide how the design travels. Now change the case: the copying is legal under copyright. The second harm can remain, because protocol may restrict what copyright would allow. Keep both tests in your answer.",
+      "slideTitle": "The merchandise test",
+      "slideBullets": [
+       "Unauthorized copies can divert income",
+       "They also override decision-making authority",
+       "Legal under copyright may still breach protocol"
+      ],
+      "sourceRefs": [
+       {
+        "source": "rushing-1999",
+        "locator": "Native American Art in the Twentieth Century, on market and museum categories contested (anthology; page not pinned)"
+       },
+       {
+        "source": "berlo-phillips-2015",
+        "locator": "Native North American Art, on sovereignty, self-determination, and contemporary media (textbook; page not pinned)"
+       }
+      ]
+     },
+     {
+      "beat": "20",
       "narration": "Your looking exercise is called permission before looking. First, before describing any form, state the nation or community, the maker, the authorizing body where that is public, and the chain of benefit. Second, write down what you will not reproduce, summarize, or speculate about, and why protocol calls for that restraint. Third, trace one step in the market where context could be stripped away, and name a practice that would prevent it, such as keeping the maker's name and agreed account with the work. Our takeaway is that sovereignty is not a theme added to the art. It shapes who makes, who may see, who benefits, and who decides what happens next.",
       "slideTitle": "Looking exercise: permission first",
       "slideBullets": [
@@ -10726,6 +12219,12 @@
      "What survives the exhibition",
      "Copyright and participant claims",
      "Three formats compared",
+     "Mapping a dark room",
+     "A meal as a hard case",
+     "Writing the Sherman–Viola comparison",
+     "Thinking like Sherman's film crew",
+     "A critic is not a witness",
+     "Rebuilt: still the same work?",
      "Looking exercise: format and duration"
     ],
     "deepScript": [
@@ -10967,6 +12466,126 @@
      },
      {
       "beat": "14",
+      "narration": "Picture yourself at the door of a dark room like the one the room plan lays out. Before you judge any image, map what the room asks of your body. Where do you come in, and can you leave without crossing in front of the projection? Is there a seat, or are you standing, deciding how long your legs will tolerate it? Which sound belongs to the screen you face, and which drifts over from somewhere else? Then note the time you arrived. If you leave after a few minutes, write that down too. A sentence such as, I watched from one bench, entered partway through a loop, and missed the start, is honest evidence. It tells a reader exactly how far your claims can reach.",
+      "slideTitle": "Mapping a dark room",
+      "slideBullets": [
+       "Trace entry, exit, seating and competing sound",
+       "Log arrival time and length of stay",
+       "Partial viewing sets the limits of your claims"
+      ],
+      "sourceRefs": [
+       {
+        "source": "rush-2005",
+        "locator": "New Media in Art, survey of video, installation, and stills (textbook; page not pinned)"
+       },
+       {
+        "source": "kwon-2002",
+        "locator": "One Place after Another, on place, institution, and discourse in site-specific work (book-length argument; chapter not pinned)"
+       }
+      ]
+     },
+     {
+      "beat": "15",
+      "narration": "Here is a case that tests the vocabulary. Suppose a museum serves visitors a meal and calls the result participation. Eating together does not by itself show that anyone gained power. Bishop would have you look for friction: could a guest object, refuse, or change the terms, or did everything arrive smoothly arranged? Kester points somewhere else, toward the quality of conversation and collaboration over the exchange. So ask who spoke, who listened, and whether anything said altered what happened next. The two approaches can lead you to different verdicts on the same evening. Neither lets you stop at the fact that people smiled. And a photograph of a full table cannot settle it, because someone chose that moment.",
+      "slideTitle": "A meal as a hard case",
+      "slideBullets": [
+       "Shared eating alone does not prove empowerment",
+       "Bishop: look for friction, refusal and changed terms",
+       "Kester: weigh how conversation and collaboration actually worked"
+      ],
+      "sourceRefs": [
+       {
+        "source": "bishop-2004",
+        "locator": "'Antagonism and Relational Aesthetics', October 110 (2004), pp. 51-79, on harmony without antagonism"
+       },
+       {
+        "source": "kester-2004",
+        "locator": "Conversation Pieces, on dialogical practice as aesthetic and ethical medium (book-length argument; chapter not pinned)"
+       }
+      ]
+     },
+     {
+      "beat": "16",
+      "narration": "When you write the Sherman and Viola comparison, resist giving each work a separate summary. Run the same three questions across both. What is staged or timed? For Sherman, a constructed character and setting; for Viola, moving images that unfold while you wait. What is your role? You can study the photograph at your own pace, but the room makes you choose when to go. What remains, and who made that record? Then let one critic do real work. Cotton fits the staging question, while Kwon fits the room. Say plainly that one work sits at the start of the period and the other just after it.",
+      "slideTitle": "Writing the Sherman–Viola comparison",
+      "slideBullets": [
+       "Ask both works the same three questions",
+       "Name who made the surviving record",
+       "Choose one critic and make the challenge count"
+      ],
+      "sourceRefs": [
+       {
+        "source": "cotton-2020",
+        "locator": "The Photograph as Contemporary Art, on staged photography and large-format color printing (textbook; page not pinned)"
+       },
+       {
+        "source": "rush-2005",
+        "locator": "New Media in Art, survey of video, installation, and stills (textbook; page not pinned)"
+       }
+      ]
+     },
+     {
+      "beat": "17",
+      "narration": "Take the Sherman still apart as if you were its crew. Someone had to decide on a costume, a place in the city, a pose, and where the camera would stand. Because the artist plays the character, performer and maker meet in one body, yet the woman you see is not a record of Sherman's daily life. Now notice what invites you to guess a plot. Which details come from casting, which from costume, which from setting? Name each one before you name a mood. And remember there is no missing movie to recover: the scene before and after was never filmed.",
+      "slideTitle": "Thinking like Sherman's film crew",
+      "slideBullets": [
+       "Costume, place, pose, and camera are decisions",
+       "Performer and maker share one body",
+       "Name visible evidence before naming mood"
+      ],
+      "sourceRefs": [
+       {
+        "source": "cotton-2020",
+        "locator": "The Photograph as Contemporary Art, on staged photography and large-format color printing (textbook; page not pinned)"
+       }
+      ]
+     },
+     {
+      "beat": "18",
+      "narration": "Suppose your essay says that a participatory work only staged harmony. Where could that come from? Bishop's 2004 article in October and the 2012 book Artificial Hells support the criticism as an argument. Bourriaud tells you why human relations might count as art's horizon. Neither, on its own, tells you what happened at a particular event. To apply the charge, you need something about the event itself: who was invited, who decided, whether anyone could disagree. A mismatch would be quoting a critic as though the quotation were an eyewitness report. Theory gives you the question, and documentation must be read for the answer.",
+      "slideTitle": "A critic is not a witness",
+      "slideBullets": [
+       "Criticism supplies an argument to test",
+       "Event evidence: invitations, decisions, room for disagreement",
+       "Read documentation for what actually happened"
+      ],
+      "sourceRefs": [
+       {
+        "source": "bishop-2004",
+        "locator": "'Antagonism and Relational Aesthetics', October 110 (2004), pp. 51-79, on harmony without antagonism"
+       },
+       {
+        "source": "bishop-2012",
+        "locator": "Artificial Hells, on participatory art and staged harmony (book-length argument; chapter not pinned)"
+       },
+       {
+        "source": "bourriaud-2002",
+        "locator": "Relational Aesthetics, on human relations as art's horizon"
+       }
+      ]
+     },
+     {
+      "beat": "19",
+      "narration": "An installation taken down and built again raises a boundary question: is it the same work? Do not answer from a photograph alone. Compare the conditions. Has the seating moved? Is sound now bleeding in from next door? Does the new room belong to an institution with different rules? Kwon's point about place, institution, and discourse means those changes can matter even when every object returns. Record them, and say which version you actually saw.",
+      "slideTitle": "Rebuilt: still the same work?",
+      "slideBullets": [
+       "A photograph cannot settle the question",
+       "Compare seating, sound, and institutional rules",
+       "State which installation you actually saw"
+      ],
+      "sourceRefs": [
+       {
+        "source": "kwon-2002",
+        "locator": "One Place after Another, on place, institution, and discourse in site-specific work (book-length argument; chapter not pinned)"
+       },
+       {
+        "source": "buskirk-2003",
+        "locator": "The Contingent Object of Contemporary Art, on refabrication, editioning, and what counts as the work (book-length argument; chapter not pinned)"
+       }
+      ]
+     },
+     {
+      "beat": "20",
       "narration": "Here is your looking exercise. Choose one work you can encounter. For a photograph, list the casting, costume, set, and implied story. For time-based work, note where you entered the loop, how long you stayed, what you therefore missed, where you sat, what you heard, and how you left. For social practice, name who was invited, who decided, who benefited, and who appears only in documentation. Then apply one critic: Cotton, Kwon, Bishop, or Kester. State one point where your observations support the argument and one where they resist it. The takeaway is simple. Format is never just packaging. It organizes what you can know.",
       "slideTitle": "Looking exercise: format and duration",
       "slideBullets": [
@@ -11559,6 +13178,12 @@
      "Photographs are authored too",
      "Sites keep happening",
      "Comparing without merging histories",
+     "The column, stage by stage",
+     "When kept is not honored",
+     "Writing about Constitution Hill",
+     "Four positions on an empty plan",
+     "Matching each claim to its book",
+     "Answering on the vanished column",
      "Looking exercise: form, names, use"
     ],
     "deepScript": [
@@ -11792,6 +13417,110 @@
      },
      {
       "beat": "14",
+      "narration": "Walk the vanishing column through the looking questions and watch how the answers change over time. At the start, form means a twelve-meter column standing in public, offering its surface to citizens. The names on it are signatures people chose to add, which is a different thing from a list of the dead, so do not treat the two as the same. Then the column was lowered in stages, and by 1993 it had gone. Now the form is an absence, and what carries the memory? Documentation, accounts, and whatever people still do at the place. Ask, too, what the work asked of a passer-by. Inscribing made you a participant, and declining was also a position. Commission, action, and disappearance each belong in your description.",
+      "slideTitle": "The column, stage by stage",
+      "slideBullets": [
+       "Citizens' signatures differ from lists of the dead",
+       "Lowering turned a standing form into absence",
+       "Signing or declining both positioned the passer-by"
+      ],
+      "sourceRefs": [
+       {
+        "source": "young-2000",
+        "locator": "At Memory's Edge, on counter-monuments, names, voids, and inherited memory (book-length argument; chapter not pinned)"
+       }
+      ]
+     },
+     {
+      "beat": "15",
+      "narration": "A common shortcut reads every monument decision as a simple verdict: removed means rejected, kept means honored. Test that before you accept it. A retained statue may survive through neglect, through indifference, or because people are still arguing. An altered one can carry condemnation on top of the original shape. Removal can leave an empty space that keeps the quarrel visible. And one public can hold nostalgia for everyday socialist life while condemning repression, so a visitor who lingers fondly is not necessarily asking for the old state back. What would settle the reading? Look for the stated decision, who made it, and what people now do there. Without that, describe the change and leave motive open.",
+      "slideTitle": "When kept is not honored",
+      "slideBullets": [
+       "Retention can reflect neglect or unresolved argument",
+       "Nostalgia can coexist with condemning repression",
+       "Seek the stated decision, decider and present use"
+      ],
+      "sourceRefs": [
+       {
+        "source": "macdonald-2013",
+        "locator": "Memorylands, on monuments, heritage institutions, tourism, and identity politics (book-length argument; chapter not pinned)"
+       },
+       {
+        "source": "piotrowski-2009",
+        "locator": "In the Shadow of Yalta, on Eastern European avant-gardes under state socialism, 1945-89 (book-length argument; chapter not pinned)"
+       }
+      ]
+     },
+     {
+      "beat": "16",
+      "narration": "If you choose Constitution Hill for the written task, the trap is to stop at the history of the prison. The rubric also asks who commissions and looks after the place, and what happens there today. Start with the change of use: a place of detention now holds the Constitutional Court and museums. Say what that reuse argues, and separate your reading from what the site itself states. Then turn to testimony. Whose experience can a visitor encounter, in which language, and did those people consent? Who is missing? If the page you consult does not say who maintains something, write that it does not say. A gap reported honestly is stronger than a confident guess. End on present use, such as court business, museum visits, ceremony, or protest, only as far as your evidence shows.",
+      "slideTitle": "Writing about Constitution Hill",
+      "slideBullets": [
+       "Go beyond prison history to stewardship today",
+       "Ask whose testimony appears, with what consent",
+       "Report gaps plainly instead of guessing"
+      ],
+      "sourceRefs": [
+       {
+        "source": "coombes-2003",
+        "locator": "History after Apartheid, on visual culture, testimony, and public memory in South Africa (book-length argument; chapter not pinned)"
+       }
+      ]
+     },
+     {
+      "beat": "17",
+      "narration": "Picture a memorial site drawn only as a plan, with no monument in it. You have a ceremony space, a visitor route, a way in for maintenance, and a position for protest. Read them against one another. Does the route lead people through the ceremony space or skirt around it? Can a demonstration be seen from where visitors walk? Who uses the service access, and how often? The drawing can suggest these questions, but it cannot answer them. For that you need dated observation: a gathering you can describe, a repair you can document, or a long stretch when nothing happens.",
+      "slideTitle": "Four positions on an empty plan",
+      "slideBullets": [
+       "Read route against ceremony space",
+       "Ask whether protest is visible to visitors",
+       "Dated observation answers what plans cannot"
+      ],
+      "sourceRefs": [
+       {
+        "source": "macdonald-2013",
+        "locator": "Memorylands, on monuments, heritage institutions, tourism, and identity politics (book-length argument; chapter not pinned)"
+       }
+      ]
+     },
+     {
+      "beat": "18",
+      "narration": "Suppose you write that an empty space marks absence more honestly than a heroic figure. What would support that? Young's work on counter-monuments, names, and voids can ground the argument about form. It cannot tell you how visitors at a particular site responded last week. A claim about South African testimony belongs with Coombes, and one about avant-gardes under state socialism with Piotrowski. Watch for the mismatch. If you cite Piotrowski for a monument removed after 1989, the dates do not fit, since that book ends there. Find a later source, or narrow the sentence.",
+      "slideTitle": "Matching each claim to its book",
+      "slideBullets": [
+       "Young grounds arguments about memorial form",
+       "Book arguments do not record current responses",
+       "Piotrowski cannot document removals after 1989"
+      ],
+      "sourceRefs": [
+       {
+        "source": "young-2000",
+        "locator": "At Memory's Edge, on counter-monuments, names, voids, and inherited memory (book-length argument; chapter not pinned)"
+       },
+       {
+        "source": "piotrowski-2009",
+        "locator": "In the Shadow of Yalta, on Eastern European avant-gardes under state socialism, 1945-89 (book-length argument; chapter not pinned)"
+       }
+      ]
+     },
+     {
+      "beat": "19",
+      "narration": "If your written task takes the Hamburg-Harburg column, begin with what you can state firmly: two artists, the dates 1986 to 1993, a twelve-meter column, public inscription, and staged lowering until it vanished. Then slow down. The rubric asks for a commissioner and a steward, so look for both on the artist's page and say so if you cannot establish them. Testimony needs the same care. A citizen's signature is a public act, but it is not a survivor's account. Finally, treat disappearance as the start of a present-tense question about what marks the place now.",
+      "slideTitle": "Answering on the vanished column",
+      "slideBullets": [
+       "State firm facts about form and dates",
+       "A signature is not survivor testimony",
+       "Ask what marks the place now"
+      ],
+      "sourceRefs": [
+       {
+        "source": "young-2000",
+        "locator": "At Memory's Edge, on counter-monuments, names, voids, and inherited memory (book-length argument; chapter not pinned)"
+       }
+      ]
+     },
+     {
+      "beat": "20",
       "narration": "For your looking exercise, choose a site you are prepared to work with, since some histories may be painful. Describe the form first: monument, list, void, archive, or altered site. State what memory work that form performs. Next, record whose names and testimony are present, whose are missing, and what evidence could change your account. Finally, note present ceremony, tourism, neglect, or protest, and ask who commissions and maintains the place. Keep observation separate from interpretation. The takeaway is that memory practices do not simply store the past. They arrange who is recognized, who is asked to respond, and what remains open to argument.",
       "slideTitle": "Looking exercise: form, names, use",
       "slideBullets": [
@@ -12413,6 +14142,12 @@
      "Beyond copyright: protocol and consent",
      "Audit one exhibition page",
      "Filters, differences, and limits",
+     "Where the plaque's story starts",
+     "Object, image, and claim",
+     "Who holds which position",
+     "Walking the national pavilions",
+     "Patterns are not case evidence",
+     "Auditing a single object",
      "Looking exercise and takeaway"
     ],
     "deepScript": [
@@ -12646,6 +14381,118 @@
      },
      {
       "beat": "14",
+      "narration": "Take the Benin plaque and watch how much a verb can change. A label might say it was donated by the Secretary of State for Foreign Affairs. That is accurate, yet it begins the story late, at the handover to the museum. Step back one link: the plaque was looted from Benin City in 1897. Now the sequence reads removal, government hands, then museum. Notice who acts in each sentence and who disappears. Donated gives you a giver; looted names what was done to the people it came from. Keep both verbs, in order, with the date.",
+      "slideTitle": "Where the plaque's story starts",
+      "slideBullets": [
+       "\"Donated\" begins the account at the handover",
+       "\"Looted\" restores the removal in 1897",
+       "Keep both verbs, in order, with date"
+      ],
+      "sourceRefs": [
+       {
+        "source": "hicks-2020",
+        "locator": "The Brutish Museums, on the Benin Bronzes, colonial violence, and provenance language (book-length argument; chapter not pinned)"
+       }
+      ]
+     },
+     {
+      "beat": "15",
+      "narration": "Rights questions often get blurred here. The plaque was made in the sixteenth or seventeenth century, so you are not dealing with a living artist's copyright in it. A photograph of the plaque is a separate matter, with its own maker or holder and its own terms, which you should read from the page rather than assume. And neither answer touches the restitution claim. An object can be free of copyright while its ownership is still disputed. So write three separate lines: rights in the object, rights in the image, and the claim to return.",
+      "slideTitle": "Object, image, and claim",
+      "slideBullets": [
+       "Read photograph terms from the page itself",
+       "No copyright can still mean disputed ownership",
+       "Write object, image and return claim separately"
+      ],
+      "sourceRefs": [
+       {
+        "source": "us-copyright-office",
+        "locator": "Copyright Office guidance on licensing and fair-use limits for whole-work reproduction"
+       },
+       {
+        "source": "hicks-2020",
+        "locator": "The Brutish Museums, on the Benin Bronzes, colonial violence, and provenance language (book-length argument; chapter not pinned)"
+       }
+      ]
+     },
+     {
+      "beat": "16",
+      "narration": "Attribution is the other habit to practice. Do not write that restitution is agreed, or that it is refused, as if the whole field spoke at once. Say that Hicks argues the bronzes are inseparable from colonial violence. Say that Sarr and Savoy recommended frameworks for heritage in French museums, and notice that this does not by itself decide a British case. Then report the museum's own position from its contested-objects page, in its own terms. Where a page is silent on something, such as future steps, name the silence as your question.",
+      "slideTitle": "Who holds which position",
+      "slideBullets": [
+       "Tie each restitution stance to its holder",
+       "French recommendations do not decide British cases",
+       "Turn a page's silence into your question"
+      ],
+      "sourceRefs": [
+       {
+        "source": "sarr-savoy-2018",
+        "locator": "The Restitution of African Cultural Heritage, report and recommendations on African heritage in French museums"
+       },
+       {
+        "source": "hicks-2020",
+        "locator": "The Brutish Museums, on the Benin Bronzes, colonial violence, and provenance language (book-length argument; chapter not pinned)"
+       }
+      ]
+     },
+     {
+      "beat": "17",
+      "narration": "Look at the pavilions in the Giardini in Venice as a system you can walk through. Each building carries a nation, so before you meet a single work, you have been told whose it is meant to be. Belgium built the first foreign pavilion there in 1907. Now add the less visible layers. Someone funds what goes inside, and a curator chooses it. Ask what follows for an artist whose career does not fit one national label, or whose work cannot be shipped or insured. The architecture shows you one filter plainly. The others you have to go and find.",
+      "slideTitle": "Walking the national pavilions",
+      "slideBullets": [
+       "Each building announces a nation first",
+       "Belgium's foreign pavilion arrived in 1907",
+       "Funding and curating stay less visible"
+      ],
+      "sourceRefs": [
+       {
+        "source": "smith-terry-2009",
+        "locator": "What Is Contemporary Art?, on biennale, museum, and market circuits (book-length argument; chapter not pinned)"
+       }
+      ]
+     },
+     {
+      "beat": "18",
+      "narration": "A general argument and a particular case need different evidence. Stallabrass and Wu can support the claim that sponsorship and corporate intervention shape how art is presented. Neither title, on its own, shows that a certain company altered a certain exhibition. For that, you would want the sponsor list, and ideally some record of the decision. The same goes for price. Velthuis helps you explain what a high figure may communicate, not why one sale happened. A mismatch looks like this: a sentence names a specific show or work, but the citation only describes a pattern. Either add evidence or write about the pattern.",
+      "slideTitle": "Patterns are not case evidence",
+      "slideBullets": [
+       "Scholarship can establish patterns of sponsorship",
+       "Specific influence needs specific records",
+       "Narrow the sentence when evidence is general"
+      ],
+      "sourceRefs": [
+       {
+        "source": "stallabrass-2004",
+        "locator": "Art Incorporated, on sponsorship, fairs, and filtered visibility (book-length argument; chapter not pinned)"
+       },
+       {
+        "source": "wu-2002",
+        "locator": "Privatising Culture, on corporate intervention in art since the 1980s (book-length argument; chapter not pinned)"
+       },
+       {
+        "source": "velthuis-2005",
+        "locator": "Talking Prices, on symbolic meanings constructed around art prices (book-length argument; chapter not pinned)"
+       }
+      ]
+     },
+     {
+      "beat": "19",
+      "narration": "The written audit asks about selection and funding, which can puzzle you when your subject is a single plaque and not a temporary show. Translate the questions. Who chose to give it, and who received it? The donor was the Secretary of State for Foreign Affairs, so a government office sits in the story. Then ask what the two pages say about money, display, and who decides on return. If they are silent about who pays for its care, write that they are silent. Do not fill the space with a plausible sponsor. Keep each finding tied to the page where you read it.",
+      "slideTitle": "Auditing a single object",
+      "slideBullets": [
+       "Turn selection into giving and receiving",
+       "A government office appears as donor",
+       "Report silence instead of supplying sponsors"
+      ],
+      "sourceRefs": [
+       {
+        "source": "hicks-2020",
+        "locator": "The Brutish Museums, on the Benin Bronzes, colonial violence, and provenance language (book-length argument; chapter not pinned)"
+       }
+      ]
+     },
+     {
+      "beat": "20",
       "narration": "Here is your looking exercise. Take one collection or exhibition page. First, quote its provenance verbs exactly. Then rewrite the label using the most specific honest verbs the evidence allows, keeping uncertainty where it remains. Second, name one artist or work the system likely filtered out, and say which filter did the work: visa, price, format, or rights. Say how confident you are. Finally, look again at what is on view and ask how it was made available to you. The takeaway is that markets, museums, biennales, and restitution claims are not background noise. They decide which works you meet, in what form, and with what story attached.",
       "slideTitle": "Looking exercise and takeaway",
       "slideBullets": [
@@ -13134,13 +14981,13 @@
    },
    "lecture": {
     "shortBeats": [
-     "Slide: Link card describing participants activating a room of hanging light bulbs through sensors — open with the looking question for Digital, Network, AI, and Ecological Art Now.",
-     "Slide: Digital and network art — Lev Manovich analyzed new media through database, interface, and software operations reshaping cultural forms.",
-     "Slide: Generative systems and machine learning — Sofian Audry examines machine-learning art as practice with learning systems, connecting it to cybernetic and evolutionary art histories.",
-     "Slide: NFTs and market episodes as history — NFTs are blockchain certificates linked to digital files or claims; owning a token is not automatically owning copyright.",
-     "Slide: Ecological practice and its checks — T. J. Demos links contemporary ecological art to decolonizing nature, joining environmental and colonial histories.",
-     "Slide: Looking exercise: diagram the system — Draw data or materials, labor, energy, model or process, output, maintenance, and rights as separate nodes.",
-     "Slide: System diagram linking data, energy, labor, model, and output — close on rights, evidence limits, and what to check on the holder's page."
+     "Slide: Link card describing participants activating a room of hanging light bulbs through sensors — open with the looking question for digital, network, AI, and ecological art.",
+     "Slide: Digital and network art — Lev Manovich analyzed new media through database, interface, and software operations; Christiane Paul surveys the history.",
+     "Slide: Generative systems and machine learning — Sofian Audry examines machine-learning art as practice with learning systems and rules that produce variations.",
+     "Slide: Authorship with a model — Who is the author of a work made with a model? Responsibility is distributed among artist, programmers, data, and system.",
+     "Slide: NFTs and market episodes as history — NFTs are blockchain certificates linked to digital files or claims; owning the token does not own the work or its rights.",
+     "Slide: Ecological practice and its checks — T. J. Demos links contemporary ecological art to decolonizing nature, joining material damage to living places.",
+     "Slide: Looking exercise: diagram the system — Draw data or materials, labor, energy, model or process, output, maintenance, and rights in separate boxes."
     ],
     "shortScript": [
      {
@@ -13155,7 +15002,8 @@
         "source": "crawford-2021",
         "locator": "topic: costs of technical systems"
        }
-      ]
+      ],
+      "slideTitle": "Digital, Network, AI, and Ecological Art Now"
      },
      {
       "beat": "2",
@@ -13173,7 +15021,8 @@
         "source": "shanken-2009",
         "locator": "topic: systems thinking in media art"
        }
-      ]
+      ],
+      "slideTitle": "Digital and network art"
      },
      {
       "beat": "3",
@@ -13191,7 +15040,8 @@
         "source": "crawford-2021",
         "locator": "topic: material dependencies"
        }
-      ]
+      ],
+      "slideTitle": "Generative systems and machine learning"
      },
      {
       "beat": "4",
@@ -13205,7 +15055,8 @@
         "source": "us-copyright-office",
         "locator": "topic: rights in protected works"
        }
-      ]
+      ],
+      "slideTitle": "Authorship with a model"
      },
      {
       "beat": "5",
@@ -13223,7 +15074,8 @@
         "source": "crawford-2021",
         "locator": "topic: energy and infrastructure"
        }
-      ]
+      ],
+      "slideTitle": "NFTs and market episodes as history"
      },
      {
       "beat": "6",
@@ -13241,7 +15093,8 @@
         "source": "davis-2022",
         "locator": "topic: plastic and extraction"
        }
-      ]
+      ],
+      "slideTitle": "Ecological practice and its checks"
      },
      {
       "beat": "7",
@@ -13255,7 +15108,8 @@
         "source": "audry-2021",
         "locator": "topic: assigning authorship credits"
        }
-      ]
+      ],
+      "slideTitle": "Looking exercise: diagram the system"
      }
     ],
     "deepBeats": [
@@ -13272,6 +15126,12 @@
      "Plastic as material and history",
      "Draw the system diagram",
      "Comparison and its limits",
+     "Pulse Room, link by link",
+     "Testing a wetland claim",
+     "Matching nodes for two systems",
+     "Breaking the chain of ownership",
+     "Restless output, different origins",
+     "Evidence sized to the claim",
      "Looking exercise and takeaway"
     ],
     "deepScript": [
@@ -13521,6 +15381,118 @@
      },
      {
       "beat": "14",
+      "narration": "Trace Pulse Room as a chain and the claims get easier to check. A visitor's heartbeat is the input. Sensors read it. A system turns that reading into a bulb pulsing, and the room is the output. Ask who supplies the data: the person standing there, in the most bodily sense. Then ask what has to keep working. Bulbs, sensors, and whatever links them all need care, and someone must decide what counts as a faithful repair. Editions held by museums make that a practical question, not a theoretical one.",
+      "slideTitle": "Pulse Room, link by link",
+      "slideBullets": [
+       "Heartbeat in, sensors read, bulb pulses",
+       "Visitors supply the data with their bodies",
+       "Museum editions make repair decisions practical"
+      ],
+      "sourceRefs": [
+       {
+        "source": "paul-2015",
+        "locator": "Digital Art, survey of computer, network, and interactive art and its preservation (textbook; page not pinned)"
+       }
+      ]
+     },
+     {
+      "beat": "15",
+      "narration": "Suppose a project says it restores a wetland. Admiring the intention is not a test. Choose one outcome you could actually check, such as which species returned, and ask what the land looked like before, who measured it, and when. Then count what the work used in energy and materials. Finally, ask who looks after the site once the opening is over. A strong result on one measure does not cover a weak one elsewhere. If nobody recorded the outcome, say the claim is untested, which is different from saying it is false.",
+      "slideTitle": "Testing a wetland claim",
+      "slideBullets": [
+       "Pick an outcome with a before and after",
+       "One good measure cannot excuse another",
+       "Unrecorded means untested, not false"
+      ],
+      "sourceRefs": [
+       {
+        "source": "demos-2016",
+        "locator": "Decolonizing Nature, on ecological art, nature, and colonial history (book-length argument; chapter not pinned)"
+       }
+      ]
+     },
+     {
+      "beat": "16",
+      "narration": "For the written comparison, give both works the same nodes in the same order, so differences show themselves. Unsupervised starts from the museum's collection data and a trained model; Pulse Room starts from a living visitor. Credits differ accordingly. Where you cannot find who did the labor or how much energy was used, leave the node in and mark it unknown. Then, for each work, pick a claim small enough to test, such as whether visitor input changes what you see. Owning or viewing a work also differs from holding its copyright, so keep that line separate.",
+      "slideTitle": "Matching nodes for two systems",
+      "slideBullets": [
+       "Use identical nodes in identical order",
+       "Keep missing labor or energy marked unknown",
+       "Test one small claim for each work"
+      ],
+      "sourceRefs": [
+       {
+        "source": "crawford-2021",
+        "locator": "Atlas of AI, on materials, labor, data, and energy costs (book-length argument; chapter not pinned)"
+       },
+       {
+        "source": "us-copyright-office",
+        "locator": "Copyright Office guidance on copyright ownership versus token or object ownership"
+       }
+      ]
+     },
+     {
+      "beat": "17",
+      "narration": "Take the ownership diagram and break it one piece at a time. Suppose the platform closes. The token may still be recorded on the blockchain, but can anyone reach the file it points to? Suppose the file moves and the link no longer resolves. The buyer still holds a certificate, now pointing nowhere useful. Suppose the buyer wants to print the image on goods. Holding the token does not settle that; the copyright holder and any written terms do. Each scenario touches a different node, which is why the diagram marks them as not identical. One word, ownership, was covering several relationships.",
+      "slideTitle": "Breaking the chain of ownership",
+      "slideBullets": [
+       "A closed platform can strand the file",
+       "A dead link leaves the certificate pointing nowhere",
+       "Reuse depends on copyright holder and terms"
+      ],
+      "sourceRefs": [
+       {
+        "source": "us-copyright-office",
+        "locator": "Copyright Office guidance on copyright ownership versus token or object ownership"
+       }
+      ]
+     },
+     {
+      "beat": "18",
+      "narration": "Endless variation can feel like proof that a machine is doing the creating. Test that impression. A work following written rules can produce changing results with no training data at all. A work drawing on a trained model depends on whatever went into that model. The two may look equally restless, yet they raise different questions. For rules, ask who wrote them and who set their limits. For a model, also ask who assembled the data, who appears in it, and who selected what reaches the audience. The appearance of the output cannot answer these. Documentation and credits have to.",
+      "slideTitle": "Restless output, different origins",
+      "slideBullets": [
+       "Rules can vary without training data",
+       "Trained models raise dataset questions",
+       "Appearance alone cannot assign authorship"
+      ],
+      "sourceRefs": [
+       {
+        "source": "audry-2021",
+        "locator": "Art in the Age of Machine Learning, on learning systems and cybernetic and evolutionary art histories (book-length argument; chapter not pinned)"
+       },
+       {
+        "source": "zylinska-2020",
+        "locator": "AI Art, on machine vision and simple creativity claims (book-length argument; chapter not pinned)"
+       }
+      ]
+     },
+     {
+      "beat": "19",
+      "narration": "Now weigh what a citation can carry. Crawford's account supports saying that AI systems depend on materials, labor, data, and energy. It does not hand you the electricity used by Unsupervised. If your draft states an amount and cites only that general argument, you have a mismatch. Look for a dated statement about this installation, or leave the node marked unknown. The same applies to Davis or Boetzkes on plastic. Their arguments help explain why the material matters historically, but they cannot certify that a particular sculpture removed waste from a beach. Name the specific claim, then find evidence of matching size.",
+      "slideTitle": "Evidence sized to the claim",
+      "slideBullets": [
+       "Crawford identifies costs, not one work's figures",
+       "Plastic theory cannot certify waste removal",
+       "Mark unmeasured nodes as unknown"
+      ],
+      "sourceRefs": [
+       {
+        "source": "crawford-2021",
+        "locator": "Atlas of AI, on materials, labor, data, and energy costs (book-length argument; chapter not pinned)"
+       },
+       {
+        "source": "boetzkes-2019",
+        "locator": "Plastic Capitalism, on plastic as material of waste-driven capitalism (book-length argument; chapter not pinned)"
+       },
+       {
+        "source": "davis-2022",
+        "locator": "Plastic Matter, on plastic across art, geology, and colonial extraction (book-length argument; chapter not pinned)"
+       }
+      ]
+     },
+     {
+      "beat": "20",
       "narration": "Choose one work and consult an artist text or holder page alongside scholarship. Because most of these works and their documentation are in copyright, we describe them and link to the holders, and no output stands in for the artwork. First, write what you can observe or what the documentation shows. Second, diagram the system, including what happens when something breaks. Third, separate the artist's claims from independent evidence, and from your own interpretation. The closing takeaway is that assessment requires both looking and checking. A work can be compelling and costly, inventive and dependent on unnamed people. Your task is to hold those facts together and say exactly what you know.",
       "slideTitle": "Looking exercise and takeaway",
       "slideBullets": [

@@ -1542,7 +1542,7 @@
     "translator": "Dick Davis; Arthur George Warner and Edmond Warner",
     "rights": "in-copyright-brief-quote",
     "excerpt": null,
-    "readingNote": "Read the named episodes in Davis, excerpt-first, and compare one passage in the Warners' translation to see what abridgement and modernisation change. Davis is in copyright, so quote briefly; the Warners' 1905-25 translation is public domain and openly available in digital libraries. The Persian critical edition by Jalal Khaleqi-Motlaq is referenced, not assigned."
+    "readingNote": "Read the named episodes in Davis, excerpt-first, and compare one passage in the Warners' translation to see what abridgement and modernisation change. Davis renders most of the poem in prose with verse passages, so his version does not itself display Ferdowsi's rhyming couplets line by line; use his introduction for the couplet form and the episodes for narrative and speech. Davis is in copyright, so quote briefly; the Warners' 1905-25 translation is public domain and openly available in digital libraries. The Persian critical edition by Jalal Khaleqi-Motlaq is referenced, not assigned."
    },
    "sections": [
     {
@@ -1550,7 +1550,7 @@
      "title": "Context and stakes",
      "bullets": [
       {
-       "text": "Ferdowsi wrote in Tus under the Ghaznavids, drawing on earlier prose and verse Shahnamehs and on oral and written Iranian traditions.",
+       "text": "Ferdowsi began the poem in Tus while the Samanids still ruled Khorasan and completed it after the Ghaznavids succeeded them, drawing on earlier prose and verse Shahnamehs and on oral and written Iranian traditions.",
        "sourceRefs": [
         {
          "sourceId": "yamamoto-oral-epics",
@@ -1583,7 +1583,7 @@
      "title": "Close reading",
      "bullets": [
       {
-       "text": "Zahhak, with serpents growing from his shoulders, turns tyranny into a bodily image: the king literally feeds on his subjects' brains.",
+       "text": "Zahhak, with serpents growing from his shoulders, turns tyranny into a bodily image: the serpents must be fed the brains of his subjects, so the regime consumes the young to sustain itself.",
        "sourceRefs": [
         {
          "sourceId": "davis-shahnameh",
@@ -1592,7 +1592,7 @@
        ]
       },
       {
-       "text": "Rostam kills Sohrab without knowing him, and recognition comes through a token too late, making heroic strength itself the catastrophe.",
+       "text": "Rostam mortally wounds Sohrab without knowing him; the still-living Sohrab directs him to the armband token, recognition follows, and Kay Kavus then withholds the remedy that might have saved the dying son, making heroic strength and royal suspicion together the catastrophe.",
        "sourceRefs": [
         {
          "sourceId": "davis-shahnameh",
@@ -1721,7 +1721,7 @@
      },
      {
       "label": "Rostam and Sohrab",
-      "detail": "Hero kills his unrecognised son; strength becomes tragedy."
+      "detail": "Rostam mortally wounds his unrecognised son; recognition comes before death, but the king withholds the cure."
      },
      {
       "label": "Siyavash",
@@ -1736,7 +1736,7 @@
    "sources": [
     {
      "id": "yamamoto-oral-epics",
-     "title": "The Oral Background of Persian Epics: Storytelling and Politics",
+     "title": "The Oral Background of Persian Epics: Storytelling and Poetry",
      "author": "Kumiko Yamamoto",
      "publisher": "Brill",
      "kind": "academic-book"
@@ -1807,7 +1807,7 @@
     {
      "id": "PA4-C4",
      "front": "What happens between Rostam and Sohrab?",
-     "back": "Rostam kills his son in combat without recognising him; a token reveals the truth too late.",
+     "back": "Rostam mortally wounds his son in combat without recognising him; the dying Sohrab directs him to the armband, recognition follows, and Kay Kavus withholds the remedy that might have saved him.",
      "sourceRefs": [
       {
        "sourceId": "davis-shahnameh",
@@ -1862,12 +1862,12 @@
      "question": "Rostam's tragedy with Sohrab turns on which device?",
      "options": [
       "A letter intercepted by the king's secretaries before the battle",
-      "A recognition token revealed only after the killing",
+      "A recognition token shown by the mortally wounded son",
       "A magic weapon that breaks at the crucial moment of combat",
       "A prophecy that Rostam refuses to hear in the royal court"
      ],
      "correct": 1,
-     "explanation": "Father and son fight unrecognised; the token proves identity too late.",
+     "explanation": "Father and son fight unrecognised; Sohrab, still alive after the mortal wound, directs Rostam to the armband, and recognition precedes the refused remedy and Sohrab's death.",
      "sourceRefs": [
       {
        "sourceId": "davis-shahnameh",
@@ -1879,7 +1879,7 @@
      "id": "PA4-Q3",
      "question": "Zahhak's serpents function chiefly as which kind of image?",
      "options": [
-      "Tyranny made bodily: the king feeds on subjects",
+      "An image of tyranny whose serpents are fed subjects' brains",
       "A symbol of the king's wisdom and long life",
       "A mark of royal wisdom inherited from Jamshid",
       "Evidence of Zahhak's devotion to his people"
@@ -1900,7 +1900,7 @@
       "A manual of court etiquette",
       "Unbroken celebration of every king Ferdowsi names, from Kayumars to Yazdegerd",
       "Rostam as a comic figure in a satirical court epic of manners",
-      "Kingship repeatedly failing and provoking resistance"
+      "Repeated failure of kingship and resistance to royal injustice"
      ],
      "correct": 3,
      "explanation": "Epic and Sedition stresses judgement of kings, not simple praise.",
@@ -1990,9 +1990,9 @@
      }
     ],
     "modelAnswer": {
-     "claim": "In Rostam and Sohrab, kingship is judged by its waste of heroes: royal suspicion and delay help engineer a fight that serves no realm.",
-     "evidence": "Messengers and kings on both sides withhold or manipulate identity, the combat proceeds under political pressure, and recognition arrives only when the dying Sohrab can no longer be saved.",
-     "counter": "A celebratory reading points to Rostam's glory in single combat. But the lamentation and blame that follow turn glory into indictment, which the celebratory reading leaves unexplained."
+     "claim": "In Rostam and Sohrab, kingship is judged by its waste of heroes: Afrasiab exploits the fight, and Kay Kavus's suspicion completes the waste by refusing the cure.",
+     "evidence": "Afrasiab orders his commanders Houman and Barman to keep father and son from recognising each other; on the Iranian side the captured Hojir misleads Sohrab about Rostam's presence and Rostam himself refuses to give his name. After the armband reveals Sohrab's identity, Rostam begs Kay Kavus for the royal remedy, and the king withholds it, fearing what Rostam and such a son together might become, so Sohrab dies unsaved.",
+     "counter": "The strongest rival holds that the epic glorifies kingship: it is a Book of Kings preserving royal lineage and order, Rostam's service upholds the Iranian throne, and Kay Kavus's refusal of the remedy can be read as prudent statecraft against a hero and son who together might rival the king. That reading explains the poem's royal frame, but not its judgement within the episode: Afrasiab engineers the fight, recognition comes while Sohrab still lives, and the king's fear, not necessity, lets the remedy go unused, so lament and blame fall on kings who consume the heroes who defend them."
     },
     "sourceRefs": [
      {
@@ -2404,8 +2404,8 @@
      "question": "Hafez's wine imagery is best read as which of these?",
      "options": [
       "A rejection of earlier Persian conventions of imagery",
-      "Layered: literal, courtly and mystical at once",
-      "Decorative imagery carrying little thematic weight",
+      "Literal and courtly senses layered with mystical ones",
+      "Decorative imagery with little thematic weight in the poem",
       "A coded reference with one fixed mystical meaning"
      ],
      "correct": 1,
@@ -2910,10 +2910,10 @@
      "id": "PA6-Q3",
      "question": "Mahdi's edition is based on which witness?",
      "options": [
-      "The Syrian manuscript: fourteenth century for Mahdi, fifteenth for Grotzfeld",
-      "The Bulaq printed edition issued at Cairo in 1835",
-      "Burton's annotated copy held in a London library",
-      "Galland's French translation retranslated into Arabic"
+      "The Syrian manuscript, dated by Mahdi to the fourteenth century",
+      "The Bulaq printed edition, issued at Cairo in 1835 from later copies",
+      "Burton's annotated copy, held in a London library collection",
+      "Galland's French translation, retranslated into Arabic for print"
      ],
      "correct": 0,
      "explanation": "Mahdi edited the Syrian (Galland) manuscript and dated it to the fourteenth century; Heinz Grotzfeld argued from its ashrafi coin that it cannot predate about 1450.",
@@ -2949,7 +2949,7 @@
       "Reduce the frame to a single night of telling by Shahrazad",
       "Translate the tales back into classical Persian",
       "Remove every tale involving jinn or magic",
-      "Expand and pad the collection toward 1001 nights"
+      "Expand and pad the collection toward the promised total"
      ],
      "correct": 3,
      "explanation": "Reaching the famous number drove expansion and splitting.",
@@ -3447,7 +3447,7 @@
      "question": "Claims that troubadour lyric derives from Andalusi forms are best treated how?",
      "options": [
       "As implausible, since Iberia and Provence had little contact",
-      "Debated: contact clear, descent unproven",
+      "As debated, with contact clear but descent unproven",
       "As proven by the existence of love poetry alone",
       "As proven wherever love lyric appears in Provence"
      ],
@@ -3467,7 +3467,7 @@
       "No manuscript of any muwashshah has survived",
       "They use a metre borrowed from classical Greek",
       "They were composed for silent private reading at court",
-      "Romance words written in Arabic or Hebrew script"
+      "Romance words survive written in Arabic or Hebrew script"
      ],
      "correct": 3,
      "explanation": "Script leaves vowels and wording uncertain.",
@@ -4463,10 +4463,10 @@
      "id": "PA9-Q5",
      "question": "The Cairo Trilogy's generational structure chiefly allows what?",
      "options": [
-      "Each volume to follow a different family in a different city",
-      "The narrator to avoid describing Cairo society",
-      "Private change against public history",
-      "Genealogies to replace narrative altogether"
+      "Follow a different family in a different city in each volume",
+      "Avoid describing Cairo society across the three volumes",
+      "Set private change against public history across generations",
+      "Replace narrative altogether with family genealogies"
      ],
      "correct": 2,
      "explanation": "Decades of family life track national transformation.",
@@ -5478,7 +5478,7 @@
       "Pamuk's novels avoid painting and representation altogether",
       "Tanpinar's satire contains no humour or bureaucracy",
       "Any reference to Istanbul or Ottoman history",
-      "Their concrete institutions, crafts and scripts"
+      "Their novels engage concrete institutions, crafts and scripts"
      ],
      "correct": 3,
      "explanation": "Specific mechanisms replace a vague civilisational slogan.",

@@ -90,9 +90,11 @@ with the signed expiring media token (scope
 (`src/lib/art/lecture.ts`, data in generated
 `src/lib/art/lecture-manifest.ts`) whitelists route and player;
 units without an entry render an explicit outline slot. The
-manifest covers 120 units (sections 1, 2, 3, 4, 5, 6, 7, 10),
-short+deep, objects uploaded and size-verified (504/504 Wave A,
-336/336 sections 5-7) before the manifest landed. Entries carry
+manifest covers all 184 units (sections 1-13), short+deep,
+objects uploaded and size-verified before the manifest landed
+(Wave A 504/504, sections 5-7 336/336, deep rerender 480/480,
+sections 8/9/11/12/13 + section 10 redo 560/560, label-agreement
+rerenders 124/124). Entries carry
 measured duration/bytes/chapters and a source fingerprint
 (unit text + image records + generator-order token) that the
 spec recomputes, so derivatives cannot lag source edits.
@@ -106,4 +108,11 @@ citation XOR + source resolution, quiz cueing at chance,
 disclosure absence (mutation-proven, credit-line fixtures),
 image-rights absence (mutation-proven), alt/long-description,
 host guards both ways, noindex, 390px clipping on hub/section/
-unit, lecture fingerprint/whitelist, auth inertness.
+unit, lecture fingerprint/whitelist (184 lectures, 119 image
+records), auth inertness, and the label/body/lecture agreement
+gate (`scripts/art-label-agreement-gate.py`, also
+`npm run art:gates`): title/slug coverage per layer, TF-IDF
+cross-unit swap detection, chapter/beat overlap, and section fit
+over the committed unit data, mutation-proven by the swapped/
+retitled fixture in `tests/fixtures/art-label-agreement/`
+(known-bad must fail hard, good must pass).

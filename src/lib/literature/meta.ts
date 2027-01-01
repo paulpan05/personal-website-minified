@@ -8,7 +8,7 @@ import type { LitModuleMeta } from './types'
 
 export const LITERATURE_CONTENT_PIN: ContentPin = {
  "surface": "literature",
- "version": "e482a23a2fab3720",
+ "version": "a709e95f422d6b91",
  "counts": {
   "sections": 18,
   "units": 224,
@@ -17,93 +17,93 @@ export const LITERATURE_CONTENT_PIN: ContentPin = {
  },
  "sections": {
   "foundations-of-reading": {
-   "sha256": "70a9a9d9ab1e443d50b26a412b1decb4cd14f83e9f913586e96ef0866608e098",
-   "bytes": 286817,
+   "sha256": "c8dbdbdd95e6f1a71f4b1ecf705d530461eb62d26852d62f1d692880e684768e",
+   "bytes": 288883,
    "units": 12
   },
   "literary-theory-criticism": {
-   "sha256": "d893f0eaba55d992e1166f4ca038049ee87b18367ed8501979ad56e7b078bbee",
-   "bytes": 303198,
+   "sha256": "b06e49181f32cc434814033f8d79cc11deea6b5e16a0013e693fa9b9e5e23cf4",
+   "bytes": 304336,
    "units": 14
   },
   "ancient-worlds": {
-   "sha256": "b0b2f0bd5e768f30fae2ed91f290a55b386b47d1e959425420989aaeb597bf9f",
-   "bytes": 252310,
+   "sha256": "ac7d45ecafb391597058298f494b8072ac0d99ac8481104639bc4e772d65955b",
+   "bytes": 253994,
    "units": 14
   },
   "south-asian": {
-   "sha256": "b7942314020702c5721a1caf36d578fd4a2175b8c856c2bb3708dba0a465484f",
-   "bytes": 235909,
+   "sha256": "64590a5e8ff760e2987a4bddd99ef703642e561ded23a48361001cee6d5b226d",
+   "bytes": 237259,
    "units": 12
   },
   "chinese": {
-   "sha256": "b8e8e956cb6f209986f7f56a7d6dc4f14aa2a9370a89503563b84dbbc6f2c6d8",
-   "bytes": 261240,
+   "sha256": "214f8a6eb6b540a62cfb06df68f63e21ba74e6ddba91dd053e1a55bb05c071b9",
+   "bytes": 261503,
    "units": 14
   },
   "japanese-korean": {
-   "sha256": "0f0aa0244f68c6acd3e6fb23e94dad34557ea67bc5561d60ac823e95708853f3",
-   "bytes": 227565,
+   "sha256": "1bc7c333d7660f7fe0d6e0623b3bccf9c8315af62cd2e25286c035fcd413a695",
+   "bytes": 229800,
    "units": 12
   },
   "persian-arabic-turkish": {
-   "sha256": "094edd8d8aa4c0578c4dfb99fe8ba2ffed45151f964252f07ba1baff461ac006",
-   "bytes": 251586,
+   "sha256": "770457694c96fbf461ba0ed337603d7d73007519a1b470873572c1c17fa9a66f",
+   "bytes": 253160,
    "units": 12
   },
   "african": {
-   "sha256": "ca63e8ccdac0e08091991b5c5bc49f8a7bb97839ef8297b35b27e56066a24b93",
-   "bytes": 243715,
+   "sha256": "4dac9afe002bffc971366b50f0866051b1a03da751ab4e658a5ce75f661d52aa",
+   "bytes": 245404,
    "units": 12
   },
   "indigenous-pacific-oral": {
-   "sha256": "d2300e26be9e5d9b490124261e05549867a84bac591fbcae0a0628c36c4f2184",
-   "bytes": 219500,
+   "sha256": "0bd86b3b1bb49f6efb380f9bc62889f4b2bce305c6129aea98674255aa16b703",
+   "bytes": 221584,
    "units": 10
   },
   "medieval-renaissance-europe": {
-   "sha256": "99af1e90bacd88dffb2170826ac2e6f47d87580840c0b4fc9425d7781d5b1c36",
-   "bytes": 271156,
+   "sha256": "a242eb546d8ff99bb64e947ea6156fd89403cba421878b3181c711f5b7a12914",
+   "bytes": 271937,
    "units": 14
   },
   "europe-russia-18-19": {
-   "sha256": "9dba149a8937a69bbab13405041040a40d9546b46cfd1e596c7b8e39ee8dea7e",
-   "bytes": 273296,
+   "sha256": "b024ee1ce849080995a06d06fb811e1b22d5b0e0fd2d0eb8f25595b1c9c4bc2d",
+   "bytes": 273474,
    "units": 14
   },
   "united-states": {
-   "sha256": "59e176b5fee6ce322c81bcb9484e5023a2d02086485f61d457ca131d15f85ba5",
-   "bytes": 239472,
+   "sha256": "3fe45d9b640075d8bf20a66f1760054427bd1d415a6db1c19a386c62f901114c",
+   "bytes": 240108,
    "units": 12
   },
   "latin-american-caribbean": {
-   "sha256": "edc80630b47a989cfb79b0e408c8e119f321b2ea04368377db239d92d55135ed",
-   "bytes": 248060,
+   "sha256": "2bd4f2cfcfe6ce3d2e34b213b26285c0e54cbb3f0e3182143919e857fc4cbb58",
+   "bytes": 249415,
    "units": 12
   },
   "global-modernism": {
-   "sha256": "abf349ed376d36fece5a9bd55eba4a6c902dc4ff52cf3abbafa87e357422e5cb",
-   "bytes": 236689,
+   "sha256": "59192d1e46bf5aba4ccfef20ba54861f9d46818af0216f295c0001c3fbd33ac4",
+   "bytes": 237269,
    "units": 12
   },
   "postcolonial-contemporary": {
-   "sha256": "b756320ca776bbbeacc57681d30afb821640a84c0f154b93e01247e98f5e275c",
-   "bytes": 298073,
+   "sha256": "fe6b3b5b07f32ad2c832a40d41ad7f7abe75afa95c2dce98d9ee85d34fc1cb1e",
+   "bytes": 298849,
    "units": 14
   },
   "drama-performance": {
-   "sha256": "537d0fe00ab0dd40ddceb97e7e64402fa6ad497660a265674337a40ab8762b00",
-   "bytes": 243301,
+   "sha256": "401a54f940e7cd8350da98b13276ee1ccf9ce8d480240d5689b4ae80a551e1ff",
+   "bytes": 245839,
    "units": 12
   },
   "poetry-poetics": {
-   "sha256": "bf7968dd5262ed049793917fb6209c8782b106610197ac76e2a765205f2eaf85",
-   "bytes": 241479,
+   "sha256": "3e671e48232582b294e4d8014f474ff54b6cb50f2a5786aae0067ac53a44f185",
+   "bytes": 243294,
    "units": 12
   },
   "genre-childrens-graphic": {
-   "sha256": "6f560fd67ba3588bb17664801f3e83dea4267e102d0405abfe22a2362ff87a0f",
-   "bytes": 185763,
+   "sha256": "43bbbf3a6a0a96e819c50c74d89fe73db13f6a0d12e97ccf47e1e55947078705",
+   "bytes": 187076,
    "units": 10
   }
  }
@@ -1245,15 +1245,14 @@ export const LITERATURE_MODULE_META: LitModuleMeta[] = [
  {
   "code": "JK12",
   "slug": "translation-reception-east-asia",
-  "title": "Translation and Reception: East Asian Literatures in the World",
-  "question": "Who decides what \"Japanese/Korean/Chinese literature\" is abroad — translators, prizes, syllabi — and what is systematically left untranslated?",
+  "title": "Translation and Reception: Japanese and Korean Literatures in the World",
+  "question": "Who decides what \"Japanese literature\" and \"Korean literature\" are abroad — translators, prizes, syllabi — and what kinds of work are left untranslated, and how can that absence be counted?",
   "hours": 4,
   "accelerated": false,
   "sectionSlug": "japanese-korean",
   "prereqs": [
    "JK7",
    "JK10",
-   "CN14",
    "LT2"
   ],
   "cardCount": 6,
@@ -2551,7 +2550,7 @@ export const LITERATURE_MODULE_META: LitModuleMeta[] = [
   "code": "GM2",
   "slug": "joyce-ulysses",
   "title": "Joyce: *Dubliners* to *Ulysses*",
-  "question": "How does Joyce's stream of consciousness and mythic scaffolding remake the novel's relation to a single day and a colonial city?",
+  "question": "How do Joyce's stream of consciousness and mythic scaffolding remake the novel around one Dublin day and night in a colonial city?",
   "hours": 9.5,
   "accelerated": true,
   "sectionSlug": "global-modernism",
@@ -2897,7 +2896,7 @@ export const LITERATURE_MODULE_META: LitModuleMeta[] = [
   "code": "CW13",
   "slug": "short-story-now",
   "title": "The Short Story Now",
-  "question": "What can the contemporary short story do that the novel cannot — compression, epiphany refused, the linked collection?",
+  "question": "How do these contemporary short stories use compression, refused epiphany, and the linked collection — and what is distinctive about that work at short length?",
   "hours": 7,
   "accelerated": false,
   "sectionSlug": "postcolonial-contemporary",
@@ -3364,7 +3363,7 @@ export const LITERATURE_MODULE_META: LitModuleMeta[] = [
   "code": "GE7",
   "slug": "childrens-literature-classics",
   "title": "Children's Literature Classics",
-  "question": "How do picture books and children's classics address a double audience (child + adult), and how have ideas of childhood changed across cultures?",
+  "question": "How do Alice, Peter Rabbit, and Pippi Longstocking — two British classics and a Swedish classic read in translation — address child and adult readers at once, and what idea of childhood does each build in?",
   "hours": 3.5,
   "accelerated": false,
   "sectionSlug": "genre-childrens-graphic",

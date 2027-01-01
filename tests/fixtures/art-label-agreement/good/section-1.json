@@ -1,0 +1,270 @@
+{
+ "section": 1,
+ "title": "Fixture Section 1",
+ "units": [
+  {
+   "id": "bronze-casting",
+   "section": 1,
+   "title": "Bronze Casting: Lost Wax",
+   "outcome": "Explain bronze casting and bronze.",
+   "entry": "Bronze Casting: Lost Wax studies bronze casting. Benin Bronzes exemplifies bronze casting: bronze wax mould furnace patina ingot. The bronze and wax define how bronze casting works in practice, and Benin Bronzes shows mould clearly. Bronze Casting: Lost Wax studies bronze casting. Benin Bronzes exemplifies bronze casting: bronze wax mould furnace patina ingot. The bronze and wax define how bronze casting works in practice, and Benin Bronzes shows mould clearly. Bronze Casting: Lost Wax studies bronze casting. Benin Bronzes exemplifies bronze casting: bronze wax mould furnace patina ingot. The bronze and wax define how bronze casting works in practice, and Benin Bronzes shows mould clearly. ",
+   "study": [
+    {
+     "heading": "Bronze Casting basics",
+     "bullets": [
+      {
+       "text": "Bronze Casting: Lost Wax studies bronze casting. Benin Bronzes exemplifies bronze casting: bronze wax mould furnace patina ingot. The bronze and wax define how bronze casting works in practice, and Benin Bronzes shows mould clearly. Bronze Casting: Lost Wax studies bronze casting. Benin Bronzes exemplifies bronze casting: bronze wax mould furnace patina ingot. The bronze and wax define how bronze casting works in practice, and Benin Bronzes shows mould clearly. Bronze Casting: Lost Wax studies bronze casting. Benin Bronzes exemplifies bronze casting: bronze wax mould furnace patina ingot. The bronze and wax define how bronze casting works in practice, and Benin Bronzes shows mould clearly. "
+      }
+     ]
+    }
+   ],
+   "cards": [
+    {
+     "front": "What defines bronze casting?",
+     "back": "bronze and wax, as in Benin Bronzes."
+    }
+   ],
+   "quiz": [
+    {
+     "question": "Which belongs to bronze casting?",
+     "options": [
+      "bronze",
+      "unrelated",
+      "other",
+      "none"
+     ],
+     "answerIndex": 0,
+     "explanation": "bronze defines bronze casting."
+    }
+   ],
+   "practice": {
+    "prompt": "Analyse bronze casting via bronze.",
+    "materials": "Benin Bronzes",
+    "rubric": [
+     "Names bronze"
+    ],
+    "modelAnswer": "Benin Bronzes shows bronze wax mould furnace patina ingot."
+   },
+   "lecture": {
+    "shortBeats": [],
+    "deepBeats": [],
+    "shortScript": [
+     {
+      "beat": "Slide: bronze casting bronze; explain wax.",
+      "narration": "bronze casting centres on bronze and wax. Benin Bronzes demonstrates bronze wax mould furnace patina ingot.",
+      "slideTitle": "Bronze Casting Bronze",
+      "slideBullets": [
+       "bronze in bronze casting"
+      ]
+     },
+     {
+      "beat": "Slide: bronze casting wax; explain mould.",
+      "narration": "bronze casting centres on wax and mould. Benin Bronzes demonstrates bronze wax mould furnace patina ingot.",
+      "slideTitle": "Bronze Casting Wax",
+      "slideBullets": [
+       "wax in bronze casting"
+      ]
+     },
+     {
+      "beat": "Slide: bronze casting mould; explain furnace.",
+      "narration": "bronze casting centres on mould and furnace. Benin Bronzes demonstrates bronze wax mould furnace patina ingot.",
+      "slideTitle": "Bronze Casting Mould",
+      "slideBullets": [
+       "mould in bronze casting"
+      ]
+     },
+     {
+      "beat": "Slide: bronze casting furnace; explain patina.",
+      "narration": "bronze casting centres on furnace and patina. Benin Bronzes demonstrates bronze wax mould furnace patina ingot.",
+      "slideTitle": "Bronze Casting Furnace",
+      "slideBullets": [
+       "furnace in bronze casting"
+      ]
+     }
+    ],
+    "deepScript": [
+     {
+      "beat": "Slide: bronze casting bronze; explain wax.",
+      "narration": "bronze casting centres on bronze and wax. Benin Bronzes demonstrates bronze wax mould furnace patina ingot.",
+      "slideTitle": "Bronze Casting Bronze",
+      "slideBullets": [
+       "bronze in bronze casting"
+      ]
+     },
+     {
+      "beat": "Slide: bronze casting wax; explain mould.",
+      "narration": "bronze casting centres on wax and mould. Benin Bronzes demonstrates bronze wax mould furnace patina ingot.",
+      "slideTitle": "Bronze Casting Wax",
+      "slideBullets": [
+       "wax in bronze casting"
+      ]
+     },
+     {
+      "beat": "Slide: bronze casting mould; explain furnace.",
+      "narration": "bronze casting centres on mould and furnace. Benin Bronzes demonstrates bronze wax mould furnace patina ingot.",
+      "slideTitle": "Bronze Casting Mould",
+      "slideBullets": [
+       "mould in bronze casting"
+      ]
+     },
+     {
+      "beat": "Slide: bronze casting furnace; explain patina.",
+      "narration": "bronze casting centres on furnace and patina. Benin Bronzes demonstrates bronze wax mould furnace patina ingot.",
+      "slideTitle": "Bronze Casting Furnace",
+      "slideBullets": [
+       "furnace in bronze casting"
+      ]
+     },
+     {
+      "beat": "Slide: bronze casting patina; explain ingot.",
+      "narration": "bronze casting centres on patina and ingot. Benin Bronzes demonstrates bronze wax mould furnace patina ingot.",
+      "slideTitle": "Bronze Casting Patina",
+      "slideBullets": [
+       "patina in bronze casting"
+      ]
+     },
+     {
+      "beat": "Slide: bronze casting ingot; explain bronze.",
+      "narration": "bronze casting centres on ingot and bronze. Benin Bronzes demonstrates bronze wax mould furnace patina ingot.",
+      "slideTitle": "Bronze Casting Ingot",
+      "slideBullets": [
+       "ingot in bronze casting"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "ink-landscape",
+   "section": 1,
+   "title": "Ink Landscape: Brush and Wash",
+   "outcome": "Explain ink landscape and ink.",
+   "entry": "Ink Landscape: Brush and Wash studies ink landscape. Fan Kuan exemplifies ink landscape: ink brush wash scroll mountain mist. The ink and brush define how ink landscape works in practice, and Fan Kuan shows wash clearly. Ink Landscape: Brush and Wash studies ink landscape. Fan Kuan exemplifies ink landscape: ink brush wash scroll mountain mist. The ink and brush define how ink landscape works in practice, and Fan Kuan shows wash clearly. Ink Landscape: Brush and Wash studies ink landscape. Fan Kuan exemplifies ink landscape: ink brush wash scroll mountain mist. The ink and brush define how ink landscape works in practice, and Fan Kuan shows wash clearly. ",
+   "study": [
+    {
+     "heading": "Ink Landscape basics",
+     "bullets": [
+      {
+       "text": "Ink Landscape: Brush and Wash studies ink landscape. Fan Kuan exemplifies ink landscape: ink brush wash scroll mountain mist. The ink and brush define how ink landscape works in practice, and Fan Kuan shows wash clearly. Ink Landscape: Brush and Wash studies ink landscape. Fan Kuan exemplifies ink landscape: ink brush wash scroll mountain mist. The ink and brush define how ink landscape works in practice, and Fan Kuan shows wash clearly. Ink Landscape: Brush and Wash studies ink landscape. Fan Kuan exemplifies ink landscape: ink brush wash scroll mountain mist. The ink and brush define how ink landscape works in practice, and Fan Kuan shows wash clearly. "
+      }
+     ]
+    }
+   ],
+   "cards": [
+    {
+     "front": "What defines ink landscape?",
+     "back": "ink and brush, as in Fan Kuan."
+    }
+   ],
+   "quiz": [
+    {
+     "question": "Which belongs to ink landscape?",
+     "options": [
+      "ink",
+      "unrelated",
+      "other",
+      "none"
+     ],
+     "answerIndex": 0,
+     "explanation": "ink defines ink landscape."
+    }
+   ],
+   "practice": {
+    "prompt": "Analyse ink landscape via ink.",
+    "materials": "Fan Kuan",
+    "rubric": [
+     "Names ink"
+    ],
+    "modelAnswer": "Fan Kuan shows ink brush wash scroll mountain mist."
+   },
+   "lecture": {
+    "shortBeats": [],
+    "deepBeats": [],
+    "shortScript": [
+     {
+      "beat": "Slide: ink landscape ink; explain brush.",
+      "narration": "ink landscape centres on ink and brush. Fan Kuan demonstrates ink brush wash scroll mountain mist.",
+      "slideTitle": "Ink Landscape Ink",
+      "slideBullets": [
+       "ink in ink landscape"
+      ]
+     },
+     {
+      "beat": "Slide: ink landscape brush; explain wash.",
+      "narration": "ink landscape centres on brush and wash. Fan Kuan demonstrates ink brush wash scroll mountain mist.",
+      "slideTitle": "Ink Landscape Brush",
+      "slideBullets": [
+       "brush in ink landscape"
+      ]
+     },
+     {
+      "beat": "Slide: ink landscape wash; explain scroll.",
+      "narration": "ink landscape centres on wash and scroll. Fan Kuan demonstrates ink brush wash scroll mountain mist.",
+      "slideTitle": "Ink Landscape Wash",
+      "slideBullets": [
+       "wash in ink landscape"
+      ]
+     },
+     {
+      "beat": "Slide: ink landscape scroll; explain mountain.",
+      "narration": "ink landscape centres on scroll and mountain. Fan Kuan demonstrates ink brush wash scroll mountain mist.",
+      "slideTitle": "Ink Landscape Scroll",
+      "slideBullets": [
+       "scroll in ink landscape"
+      ]
+     }
+    ],
+    "deepScript": [
+     {
+      "beat": "Slide: ink landscape ink; explain brush.",
+      "narration": "ink landscape centres on ink and brush. Fan Kuan demonstrates ink brush wash scroll mountain mist.",
+      "slideTitle": "Ink Landscape Ink",
+      "slideBullets": [
+       "ink in ink landscape"
+      ]
+     },
+     {
+      "beat": "Slide: ink landscape brush; explain wash.",
+      "narration": "ink landscape centres on brush and wash. Fan Kuan demonstrates ink brush wash scroll mountain mist.",
+      "slideTitle": "Ink Landscape Brush",
+      "slideBullets": [
+       "brush in ink landscape"
+      ]
+     },
+     {
+      "beat": "Slide: ink landscape wash; explain scroll.",
+      "narration": "ink landscape centres on wash and scroll. Fan Kuan demonstrates ink brush wash scroll mountain mist.",
+      "slideTitle": "Ink Landscape Wash",
+      "slideBullets": [
+       "wash in ink landscape"
+      ]
+     },
+     {
+      "beat": "Slide: ink landscape scroll; explain mountain.",
+      "narration": "ink landscape centres on scroll and mountain. Fan Kuan demonstrates ink brush wash scroll mountain mist.",
+      "slideTitle": "Ink Landscape Scroll",
+      "slideBullets": [
+       "scroll in ink landscape"
+      ]
+     },
+     {
+      "beat": "Slide: ink landscape mountain; explain mist.",
+      "narration": "ink landscape centres on mountain and mist. Fan Kuan demonstrates ink brush wash scroll mountain mist.",
+      "slideTitle": "Ink Landscape Mountain",
+      "slideBullets": [
+       "mountain in ink landscape"
+      ]
+     },
+     {
+      "beat": "Slide: ink landscape mist; explain ink.",
+      "narration": "ink landscape centres on mist and ink. Fan Kuan demonstrates ink brush wash scroll mountain mist.",
+      "slideTitle": "Ink Landscape Mist",
+      "slideBullets": [
+       "mist in ink landscape"
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

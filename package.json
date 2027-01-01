@@ -27,7 +27,7 @@
     "physics:gates": "node scripts/physics-gates.mjs",
     "earth-astronomy:gates": "node scripts/earth-astronomy-gates.mjs --self-test",
     "faithtech:content": "node scripts/generate-faithtech-content.mjs",
-    "art:gates": "node scripts/art-gates.mjs",
+    "art:gates": "node scripts/art-gates.mjs && python3 scripts/art-label-agreement-gate.py --self-test && python3 scripts/art-label-agreement-gate.py",
     "literature:gates": "node scripts/literature-gates.mjs",
     "literature:content": "node scripts/generate-literature-content.mjs",
     "earth-astronomy:content": "node scripts/generate-earth-astronomy-content.mjs",

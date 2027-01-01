@@ -583,6 +583,12 @@
      "Composed views and hidden labor",
      "Competing readings need evidence",
      "Comparing regions, marking limits",
+     "What the eye meets first",
+     "Does politics need a giant canvas?",
+     "Building your 350-word reading",
+     "How Far the Fog Takes You",
+     "When Precision Persuades Too Well",
+     "Testing Absence Canvas by Canvas",
      "Looking exercise: mood meets power"
     ],
     "deepScript": [
@@ -844,6 +850,122 @@
      },
      {
       "beat": "14",
+      "narration": "Walk through a grand valley view the way a careful reader would. Suppose the waterfall catches your eye first, then the lush slopes, and only later the tiny figures. That order matters. The land arrives as abundance, while the people barely register. Since Church built such a view in the studio from travel sketches, you cannot treat the arrangement as an accident of where the painter stood. Someone decided what you would meet first, and what you might miss.",
+      "slideTitle": "What the eye meets first",
+      "slideBullets": [
+       "Trace the order in which features catch attention",
+       "Tiny figures let land read as abundance",
+       "Studio composition makes arrangement a deliberate choice"
+      ],
+      "sourceRefs": [
+       {
+        "source": "met-heilbrunn",
+        "locator": "topic: sublime, picturesque, and the small figure — what did Church combine in Heart of the Andes"
+       },
+       {
+        "source": "smarthistory",
+        "locator": "topic: reading a romantic picture — separate observed motif from studio composition"
+       }
+      ]
+     },
+     {
+      "beat": "15",
+      "narration": "Here is a boundary case. You might assume that only a huge canvas can carry a public argument, since academies gave their highest rank to grand history painting. Turner's Slave Ship complicates that. It is much smaller than the big Paris Salon pictures of wreck and massacre, yet at the Royal Academy it confronted viewers with the slave trade. So size is strong evidence, but never the whole case. Subject, weather, and venue can carry weight too.",
+      "slideTitle": "Does politics need a giant canvas?",
+      "slideBullets": [
+       "Academies ranked grand history painting highest",
+       "Turner's smaller picture still confronted its public",
+       "Weigh subject, weather, and venue alongside size"
+      ],
+      "sourceRefs": [
+       {
+        "source": "smarthistory",
+        "locator": "topic: sublime, picturesque, and the small figure — j.M.W. Turner (1775-1851) dissolved form in light and weather"
+       },
+       {
+        "source": "stokstad-2025",
+        "locator": "topic: history painting and the nation — academies ranked history painting highest, so using its scale"
+       }
+      ]
+     },
+     {
+      "beat": "16",
+      "narration": "When you write your 350 words, let description do the first half of the work. Say where the horizon sits, how the light falls, and where people stand, before you mention nation or empire. Then tie two of those observations to a patron or first venue you can actually document. If you cannot name a patron, say so, and discuss the venue and its public instead. Finish with who is missing, and why that gap changes the picture's claim.",
+      "slideTitle": "Building your 350-word reading",
+      "slideBullets": [
+       "Describe horizon, light, and figures before interpreting",
+       "Tie two choices to documented patron or venue",
+       "Close on who is absent and why"
+      ],
+      "sourceRefs": [
+       {
+        "source": "clark-1973",
+        "locator": "topic: reading a romantic picture — identify date, patron, first exhibition, and size before interpreting mood"
+       },
+       {
+        "source": "kleiner-2020",
+        "locator": "topic: empire seen from inside and outside europe — provenance and exhibition history matter"
+       }
+      ]
+     },
+     {
+      "beat": "17",
+      "narration": "Go back to the man with a cane on the rocks above the fog. Fix his position before you interpret him. He stands on solid ground in the foreground, his back to you, while the mountains open out beyond the mist. Your eye travels past him, so you borrow his position. That is good evidence for awe and identification. It is weaker evidence for a political claim. To argue that this view speaks of nation, you would need something more than fog and rock, such as a date, patron, venue, or documented reception. Without that, say what the composition does and mark the rest as a reading.",
+      "slideTitle": "How Far the Fog Takes You",
+      "slideBullets": [
+       "Turned back lets you borrow the viewpoint",
+       "Composition supports awe and identification",
+       "National readings need documentary support too"
+      ],
+      "sourceRefs": [
+       {
+        "source": "kleiner-2020",
+        "locator": "topic: sublime, picturesque, and the small figure — caspar David Friedrich (1774-1840) placed solitary backs-turned figures before vast"
+       },
+       {
+        "source": "vaughan-1978",
+        "locator": "topic: reading a romantic picture — attributed readings differ"
+       }
+      ]
+     },
+     {
+      "beat": "18",
+      "narration": "Crisp detail can fool you. A carefully drawn building, costume, or street in a European picture of North Africa or West Asia may look like a report from the spot. Precision in one part does not guarantee the whole. Ask which elements could come from observation and which arrangement was made in the studio. Then ask whom the finished image served, and how it framed difference for that public. The same caution applies in reverse: a painter in a colonised place using Romantic conventions is not automatically copying an imperial outlook. Style tells you what tools are in use, while patron and audience help show what they were used for.",
+      "slideTitle": "When Precision Persuades Too Well",
+      "slideBullets": [
+       "Accurate detail can sit inside invented arrangements",
+       "Ask whom the finished image served",
+       "Shared style does not prove shared outlook"
+      ],
+      "sourceRefs": [
+       {
+        "source": "kleiner-2020",
+        "locator": "topic: empire seen from inside and outside europe — orientalist painting, a later term for European images of West"
+       },
+       {
+        "source": "mitter-1994",
+        "locator": "topic: empire seen from inside and outside europe — artists in colonised places also used Romantic landscape and portrait"
+       }
+      ]
+     },
+     {
+      "beat": "19",
+      "narration": "Now test a sharper claim, that settler landscapes often push Indigenous people to the margins or leave them out. The cited discussion of Indigenous presence gives you the pattern to look for, not a verdict on every canvas. Check the particular picture: who appears, how large, where, and doing what. A work that places Indigenous people centrally, as active and present, would not fit, and you should say so. An empty valley, meanwhile, shows absence in paint, not that the land was empty.",
+      "slideTitle": "Testing Absence Canvas by Canvas",
+      "slideBullets": [
+       "A scholarly pattern is not every painting",
+       "Check who appears, where, and doing what",
+       "Painted emptiness does not prove empty land"
+      ],
+      "sourceRefs": [
+       {
+        "source": "berlo-phillips-2014",
+        "locator": "topic: landscape, settlement, and empire in the americas — indigenous presence in settler landscape is often marginal, nostalgic"
+       }
+      ]
+     },
+     {
+      "beat": "20",
       "narration": "Try this looking exercise with one grand landscape or history painting. Sketch its horizon line. Mark where each figure stands and note whether any turn their backs. Circle the main source of light. Then write down the date, size, patron, and first place of exhibition, leaving a clear blank where you do not know. Finally, ask who or what should perhaps be there but is not. Now write two sentences: one on the feeling the picture produces, and one on the political work that feeling might do, with the evidence for it. That is the outcome of this unit. You connect landscape and history painting to nation and empire through what you see and who supported it.",
       "slideTitle": "Looking exercise: mood meets power",
       "slideBullets": [
@@ -1498,6 +1620,12 @@
      "Presence against erasure and exclusion",
      "Survival, consent, and kinds of object",
      "Shared tools, different meanings",
+     "One likeness, two households",
+     "Can you trust the colour?",
+     "Choosing a revealing pair",
+     "Turning the card over",
+     "The Yokohama portrait without a buyer",
+     "Is it only a borrowed style?",
      "Looking exercise: read in layers"
     ],
     "deepScript": [
@@ -1751,6 +1879,126 @@
      },
      {
       "beat": "14",
+      "narration": "Test the difference between one object and many on a family. Suppose a relative lives far away, and two households both want the same likeness. A daguerreotype is a single metal image, so only one of them can hold it. A paper negative can yield many prints, and a card-mounted portrait can be posted or slipped into an album. The face might look much the same in each case. What changes is who can have it, and that changes what the portrait can do socially.",
+      "slideTitle": "One likeness, two households",
+      "slideBullets": [
+       "A daguerreotype exists as a single object",
+       "Paper negatives allow many prints",
+       "Copies change who can keep a face"
+      ],
+      "sourceRefs": [
+       {
+        "source": "marien-2014",
+        "locator": "topic: 1839 announcements and the 1841 calotype — what was announced in 1839, and what followed in 1841"
+       },
+       {
+        "source": "marien-2014",
+        "locator": "topic: the studio as stage — carte-de-visite portraits, small card-mounted photographs patented in 1854, made likenesses"
+       }
+      ]
+     },
+     {
+      "beat": "15",
+      "narration": "Colour is a good place to catch a common mistake. A tinted robe in a Yokohama print can feel like direct testimony about what the sitter wore. But the colour was added by hand, after the camera had done its part. Retouching and composite printing raise the same caution. Treat a painted shade as evidence of skill, price, and what a buyer might enjoy, then look for firmer support before you state what the real garment looked like. Worked surfaces are informative precisely because someone worked on them.",
+      "slideTitle": "Can you trust the colour?",
+      "slideBullets": [
+       "Hand colour came after the camera's work",
+       "It speaks to skill, price, and buyers",
+       "Confirm garment colours with firmer evidence"
+      ],
+      "sourceRefs": [
+       {
+        "source": "haney-2010",
+        "locator": "topic: the studio as stage — hand-colouring, retouching, and composite printing show that photographic truth"
+       },
+       {
+        "source": "marien-2014",
+        "locator": "topic: asia: court, commercial, and export studios — yokohama studios run by Japanese and foreign photographers sold hand-coloured"
+       }
+      ]
+     },
+     {
+      "beat": "16",
+      "narration": "For the comparison task, pick a pair that lets the question of control show. One sensible choice sets a commissioned West African portrait beside a Yokohama export view of a type. Give each the same four looks, dress, pose, backdrop, and format, so neither gets an easier ride. Then write what each seems to claim. With the commissioned portrait, you can discuss the sitter's choices. With the export type, explain that foreign demand shaped the staging. Close with one honest limit, such as a missing stamp or an unknown name.",
+      "slideTitle": "Choosing a revealing pair",
+      "slideBullets": [
+       "Pair a commissioned portrait with an export type",
+       "Read dress, pose, backdrop, and format in both",
+       "State one limit the evidence cannot overcome"
+      ],
+      "sourceRefs": [
+       {
+        "source": "haney-2010",
+        "locator": "topic: asia: court, commercial, and export studios — how do commissioned portraits differ from colonial postcards"
+       },
+       {
+        "source": "pinney-1997",
+        "locator": "topic: asia: court, commercial, and export studios — export images of 'types' tell us about foreign demand"
+       }
+      ]
+     },
+     {
+      "beat": "17",
+      "narration": "Picture the small card of a seated sitter before a painted backdrop, and work from both sides. On the front, everything is staged for the eye. Ask where the painted scene ends and the real floor or furniture begins, and whether the chair belongs to that imagined room or just sits in front of it. Then turn the card over. The back is where the business often shows: a studio stamp, perhaps an inscription. The front tells you what was offered to a viewer. The back can tell you who sold it, and sometimes who received it.",
+      "slideTitle": "Turning the card over",
+      "slideBullets": [
+       "Find where the painted setting stops",
+       "Check the back for stamp or inscription",
+       "Front and back answer different questions"
+      ],
+      "sourceRefs": [
+       {
+        "source": "pinney-1997",
+        "locator": "topic: the studio as stage — studio stamps, inscriptions, and album placement are evidence for price"
+       },
+       {
+        "source": "pinney-1997",
+        "locator": "topic: west and east african studios — why read the back of a photograph"
+       }
+      ]
+     },
+     {
+      "beat": "18",
+      "narration": "Here is a harder case than a commissioned portrait set against an obvious export view. Suppose you meet a single hand-coloured portrait from Yokohama and do not know who bought it. The city's studios sold to foreign visitors and also served Japanese sitters, so the backdrop and the colour cannot sort it for you. Look for other clues. Is the person named, or presented as an example of a kind? Is there an inscription, or a place in a family album? A nameless figure arranged as a type points toward foreign demand. Without such clues, the honest answer is that the audience remains open.",
+      "slideTitle": "The Yokohama portrait without a buyer",
+      "slideBullets": [
+       "Colour and backdrop cannot identify the audience",
+       "Look for names, inscriptions, and album placement",
+       "Without clues, leave the audience open"
+      ],
+      "sourceRefs": [
+       {
+        "source": "marien-2014",
+        "locator": "topic: asia: court, commercial, and export studios — yokohama studios run by Japanese and foreign photographers sold hand-coloured"
+       },
+       {
+        "source": "pinney-1997",
+        "locator": "topic: asia: court, commercial, and export studios — export images of 'types' tell us about foreign demand"
+       }
+      ]
+     },
+     {
+      "beat": "19",
+      "narration": "Take one claim and ask how you would check it: that West African studios adapted photography to local portrait traditions and markets, instead of copying Europe late. The unit cites scholarship both for what dress can encode and for the warning against the late-copy story. A useful check would look for choices in cloth, hairstyle, jewellery, and pose that answer to local viewers. A European-style column alone would not disprove the claim, since borrowed props can sit beside local meanings. A real problem would be evidence that sitters had no say at all.",
+      "slideTitle": "Is it only a borrowed style?",
+      "slideBullets": [
+       "Look for choices aimed at local viewers",
+       "A European column does not settle it",
+       "Evidence of no sitter control would matter"
+      ],
+      "sourceRefs": [
+       {
+        "source": "visona-2008",
+        "locator": "topic: west and east african studios — scholars warn against treating African photography as a late copy"
+       },
+       {
+        "source": "visona-2008",
+        "locator": "topic: west and east african studios — cloth, hairstyle, jewellery, and pose in West African portraits encode"
+       }
+      ]
+     },
+     {
+      "beat": "20",
       "narration": "For your looking exercise, choose one studio portrait and read it in layers. Begin with the face, but do not claim to know the person's inner life. Move to dress and props. Then study the backdrop, its edges, and the format of the print. Finally look for a stamp, inscription, or album context. At each layer, write one observation and one question. Then decide who may have commissioned the picture, who was meant to see it, and what remains unknown. This brings us to the outcome. Studios from Lagos to Yokohama remade portraiture by giving people new, portable ways to present status and belonging, always within the pressures of commerce, custom, and power.",
       "slideTitle": "Looking exercise: read in layers",
       "slideBullets": [
@@ -2408,6 +2656,12 @@
      "Sentiment or dignity?",
      "Gender and the politics of subjects",
      "Comparing realisms, with limits",
+     "One worker, three viewpoints",
+     "What did the reader actually see?",
+     "Courbet and Repin, question by question",
+     "When careful detail is not protest",
+     "How do we know critics reacted?",
+     "Give the audience its own paragraph",
      "Looking exercise: who sees whom"
     ],
     "deepScript": [
@@ -2657,6 +2911,130 @@
      },
      {
       "beat": "14",
+      "narration": "Picture one scene of a person breaking stones, handled three ways. In the first version the canvas is small and you look down from above. The worker becomes a detail in a view, perhaps something to pity. In the second, the figure fills a modest canvas at your own eye level, and you are closer to meeting an equal. In the third, the same body is as large as a figure in history painting, and it claims the attention once reserved for heroes. Only the decisions about size and viewpoint have changed, and those decisions alter where you stand. That is why a subject list can never tell you a picture's politics.",
+      "slideTitle": "One worker, three viewpoints",
+      "slideBullets": [
+       "Looking down can turn a worker into spectacle",
+       "Eye level invites meeting the sitter as equal",
+       "History-painting size claims heroic attention"
+      ],
+      "sourceRefs": [
+       {
+        "source": "nochlin-1971",
+        "locator": "topic: sentiment, dignity, and the returned gaze — poverty could be sentimentalised for middle-class pity"
+       },
+       {
+        "source": "nochlin-1971",
+        "locator": "topic: france: courbet, millet, and the salon — linda Nochlin argued realism is a set of conventions"
+       }
+      ]
+     },
+     {
+      "beat": "15",
+      "narration": "Consider what happens when a painting travels as an engraving. A Salon visitor stands before the original, with its full size pressing on the body. A magazine reader holds a much smaller version on a page, and may never have entered a Salon at all. The critique now reaches further, but one of its tools, sheer scale, has been reduced. So ask two separate questions. Who saw the work, and what did they actually see? Evidence about how people received the painting cannot simply be transferred to its print. The same care applies to Ravi Varma, whose mass prints carried images well beyond court or Salon.",
+      "slideTitle": "What did the reader actually see?",
+      "slideBullets": [
+       "Engravings reached people who never visited Salons",
+       "Reproduction can shrink the force of scale",
+       "Keep painting reception and print reception distinct"
+      ],
+      "sourceRefs": [
+       {
+        "source": "marien-2014",
+        "locator": "topic: britain, germany, and print publics — engravings after realist paintings reached publics who never entered"
+       },
+       {
+        "source": "mitter-2007",
+        "locator": "topic: realisms beyond europe — raja Ravi Varma (1848-1906) combined academic oil technique with Indian"
+       }
+      ]
+     },
+     {
+      "beat": "16",
+      "narration": "Suppose you take Burial at Ornans and Barge Haulers for the comparison. Resist writing two separate descriptions. Move through one question at a time, asking it of both. On scale, both reach toward history painting, so look for the difference elsewhere. On faces and gaze, study how each artist separates one person from the next, and whether anyone meets your eye. On public, set a Salon controversy against the Russian world of travelling shows and merchant collectors, without claiming that a particular picture toured unless you can show it. On politics, cite evidence: critics' response for Courbet, and visible choices about labour and individuality for Repin. Then admit what remains uncertain.",
+      "slideTitle": "Courbet and Repin, question by question",
+      "slideBullets": [
+       "Ask each question of both works together",
+       "Check faces and gaze, not only scale",
+       "Support political claims with evidence, then admit limits"
+      ],
+      "sourceRefs": [
+       {
+        "source": "clark-1973",
+        "locator": "topic: france: courbet, millet, and the salon — why did Burial at Ornans shock critics"
+       },
+       {
+        "source": "stokstad-2025",
+        "locator": "topic: russia: the wanderers and social picture — ilya Repin's Barge Haulers on the Volga (1870-73) joined observed"
+       },
+       {
+        "source": "met-heilbrunn",
+        "locator": "topic: russia: the wanderers and social picture — patronage mattered"
+       }
+      ]
+     },
+     {
+      "beat": "17",
+      "narration": "Detail can mislead you into thinking you have found protest. Set a carefully observed Company image of an occupation beside Repin's hauling team. Both may show a working body with close attention. Yet Company painting was shaped by British demand for occupations and types under colonial inequality, while Repin gives the haulers varied, individual faces at a near-history scale. So the test is not how much you can see. Ask what the looking was for. Does the picture grant this person a particularity of their own, or file them under a category someone else wanted?",
+      "slideTitle": "When careful detail is not protest",
+      "slideBullets": [
+       "Close observation can serve very different demands",
+       "Company types answered British buyers",
+       "Ask what the looking was for"
+      ],
+      "sourceRefs": [
+       {
+        "source": "mitter-1994",
+        "locator": "topic: realisms beyond europe — in colonial India, Company painting and later bazaar and studio"
+       },
+       {
+        "source": "stokstad-2025",
+        "locator": "topic: russia: the wanderers and social picture — ilya Repin's Barge Haulers on the Volga (1870-73) joined observed"
+       }
+      ]
+     },
+     {
+      "beat": "18",
+      "narration": "Consider the claim that critics read Burial at Ornans as a social and political challenge. How would you check it? Looking at the painting can confirm what is there: provincial mourners at monumental scale. Looking alone cannot tell you how anyone reacted. For that you need a historian's account of the reception, which is what the cited work on Courbet is being used to support. A mismatch would be critical responses that treated the size as unremarkable. Courbet's manifesto of 1855 states an aim, so keep it separate from what viewers actually said.",
+      "slideTitle": "How do we know critics reacted?",
+      "slideBullets": [
+       "The canvas shows scale, not public reaction",
+       "Reception needs a historical account",
+       "A stated aim differs from viewers' responses"
+      ],
+      "sourceRefs": [
+       {
+        "source": "clark-1973",
+        "locator": "topic: france: courbet, millet, and the salon — why did Burial at Ornans shock critics"
+       },
+       {
+        "source": "harrison-wood-1815",
+        "locator": "topic: france: courbet, millet, and the salon — realism in France was debated as a programme"
+       }
+      ]
+     },
+     {
+      "beat": "19",
+      "narration": "In your comparison, give the public its own paragraph, because this is where answers easily turn vague. For each work, name where it was meant to be seen, who could get there, and who paid or bought, as far as you know. Courbet's case brings in the Salon and the 1855 pavilion, but say only what your evidence places where. For the Russian side, travelling exhibitions and Tretyakov's collecting are solid ground, yet do not assume either applies to a particular canvas without checking. Then state the politics, followed by one thing you could not establish.",
+      "slideTitle": "Give the audience its own paragraph",
+      "slideBullets": [
+       "Name venue, visitors, and buyers where known",
+       "Verify that general history fits each canvas",
+       "State the politics, then one unknown"
+      ],
+      "sourceRefs": [
+       {
+        "source": "met-heilbrunn",
+        "locator": "topic: russia: the wanderers and social picture — patronage mattered"
+       },
+       {
+        "source": "kleiner-2020",
+        "locator": "topic: russia: the wanderers and social picture — the Society for Travelling Art Exhibitions, the Wanderers or Peredvizhniki"
+       }
+      ]
+     },
+     {
+      "beat": "20",
       "narration": "Try this with any scene of work. First, count the figures. Second, notice who strains and who rests. Third, decide whether the faces are individuals or types. Fourth, locate your own position: are you at eye level, looking down from above, or standing among giants? Imagine one labor scene painted large at eye level, then small and intimate, then from a high viewpoint. You might feel like an equal, a visitor, or a judge. Finally, ask where the picture was shown and who bought it. The takeaway is this: realism is never simple copying. Dignity, pity, and protest can share a subject and still make very different arguments.",
       "slideTitle": "Looking exercise: who sees whom",
       "slideBullets": [
@@ -3306,6 +3684,12 @@
      "Expression, symbol, and power",
      "Testing a claim of influence",
      "Connections and their limits",
+     "Reading a sunrise twice",
+     "What is each mark doing?",
+     "Writing up the copied print",
+     "An interior, asked two ways",
+     "Did this artist see this sheet?",
+     "Flat does not always mean Japanese",
      "Looking exercise: separate the debts"
     ],
     "deepScript": [
@@ -3555,6 +3939,134 @@
      },
      {
       "beat": "14",
+      "narration": "Apply the light question to a harbour at sunrise. The haze softens boats and water, and an orange sun stands out against them. Notice that your eye assembles the scene from touches that do not spell out every plank or ripple. That is a point about how light and atmosphere are registered. Now apply the layout question separately. Does anything get sliced by the edge? Is the horizon unusually high? If you cannot answer yes from what you see, do not borrow a Japanese source just because the painting belongs to the same period. The touch alone also proves less than you might think. To call a work Impressionist, tie that surface to its motif, where it was exhibited, and how it was sold.",
+      "slideTitle": "Reading a sunrise twice",
+      "slideBullets": [
+       "Loose touches register haze and light",
+       "Check cropping and horizon as a separate question",
+       "Surface alone does not settle the label"
+      ],
+      "sourceRefs": [
+       {
+        "source": "herbert-1988",
+        "locator": "topic: technique: plein air, pigment, broken touch — where did the name Impressionism come"
+       },
+       {
+        "source": "kleiner-2020",
+        "locator": "topic: technique: plein air, pigment, broken touch — broken, unmixed touches and high-key colour aimed to register light"
+       }
+      ]
+     },
+     {
+      "beat": "15",
+      "narration": "A revealing comparison is to ask what a single mark is doing. In Seurat, the small dot belongs to a system, linked to claims about optical science, and a scene of modern leisure settles into stillness. In Cézanne, patches of colour are adjusted against one another until a landscape or still life feels built. In Van Gogh, the stroke has a direction, and that direction charges the feeling of the whole picture. Each works with visible touches, yet each asks something different of them. So if a canvas looks broken up close, resist naming it from surface alone. Ask whether the marks are chasing changing light, building structure, arranging colour by theory, or carrying expression.",
+      "slideTitle": "What is each mark doing?",
+      "slideBullets": [
+       "Seurat's dots serve an optical system",
+       "Cézanne's patches build structure",
+       "Van Gogh's directed strokes carry expression"
+      ],
+      "sourceRefs": [
+       {
+        "source": "herbert-1988",
+        "locator": "topic: post-impressionist divergences — seurat's pointillism, small dots of colour, claimed optical science"
+       },
+       {
+        "source": "kleiner-2020",
+        "locator": "topic: post-impressionist divergences — cézanne built landscape and still life from modulated patches"
+       },
+       {
+        "source": "kleiner-2020",
+        "locator": "topic: post-impressionist divergences — van Gogh's directional brushwork and heightened colour made landscape"
+       }
+      ]
+     },
+     {
+      "beat": "16",
+      "narration": "For the practice task, a Van Gogh oil copy after Hiroshige gives you unusually firm ground, because the copy itself shows that the painter knew the design. Begin by describing both objects plainly. Then write one paragraph only on handling: how oil paint sits in strokes, compared with the flat areas of the woodblock design. Write a second only on composition: viewpoint, cropping, and colour fields that the painting takes over. Keep those paragraphs apart, even when it feels natural to blend them. Next, explain how prints were reaching Paris, through dealers, exhibitions, and the world's fairs of 1867 and 1878, and do not claim which dealer supplied a particular sheet unless you know. End on the imbalance. Europe put new value on prints that had been everyday commerce, and their makers rarely shared the gain.",
+      "slideTitle": "Writing up the copied print",
+      "slideBullets": [
+       "Treat paint handling and composition separately",
+       "Give a dated route without guessing specifics",
+       "Finish with who gained from revaluation"
+      ],
+      "sourceRefs": [
+       {
+        "source": "met-heilbrunn",
+        "locator": "topic: japonisme: prints, cropping, flatness — van Gogh copied Hiroshige and Eisen prints in oil"
+       },
+       {
+        "source": "weisberg-1975",
+        "locator": "topic: japonisme: prints, cropping, flatness — after Japan's opening to trade in the 1850s, ukiyo-e prints"
+       },
+       {
+        "source": "weisberg-1975",
+        "locator": "topic: exchange was two-way and unequal — european collectors revalued prints that had been commercial ephemera"
+       }
+      ]
+     },
+     {
+      "beat": "17",
+      "narration": "Try both questions on an indoor scene: a woman and child in a bright room, painted with loose touches. Handling comes first. The loose strokes and brightness point toward Impressionist ways of registering light, even without a river or open sky. Layout is a separate matter. Does the floor or table tip upward? Is anyone sliced by the edge? Is colour laid in flat areas? If not, you have no visual reason to bring in Japan at all. The room also raises the question of access, since domestic settings were worlds that women Impressionists could enter and paint as professionals.",
+      "slideTitle": "An interior, asked two ways",
+      "slideBullets": [
+       "Loose, bright handling registers indoor light",
+       "Japanese debt needs evidence in the layout",
+       "Domestic settings also raise questions of access"
+      ],
+      "sourceRefs": [
+       {
+        "source": "pollock-1999",
+        "locator": "topic: modern life and its exclusions — berthe Morisot, Mary Cassatt, and other women Impressionists painted domestic"
+       },
+       {
+        "source": "weisberg-1975",
+        "locator": "topic: japonisme: prints, cropping, flatness — artists adopted asymmetrical cropping, high horizons, flat colour areas"
+       }
+      ]
+     },
+     {
+      "beat": "18",
+      "narration": "Now suppose someone writes that a certain painter learned a cut-off figure from a certain print at the 1867 fair. The wider history can support part of that. After Japan opened to trade in the 1850s, prints reached Paris through dealers, exhibitions, and world's fairs, including that one. It cannot show that this artist saw this sheet. For that you need something tying object to person, such as a copy in oil, a print painted into a portrait, or a record of collecting. One mismatch would be decisive: if the painting was made before the artist could have had access, the claimed debt fails.",
+      "slideTitle": "Did this artist see this sheet?",
+      "slideBullets": [
+       "Fairs and dealers establish a general route",
+       "A specific debt needs a specific link",
+       "A painting predating access defeats the claim"
+      ],
+      "sourceRefs": [
+       {
+        "source": "weisberg-1975",
+        "locator": "topic: japonisme: prints, cropping, flatness — after Japan's opening to trade in the 1850s, ukiyo-e prints"
+       },
+       {
+        "source": "met-heilbrunn",
+        "locator": "topic: japonisme: prints, cropping, flatness — van Gogh copied Hiroshige and Eisen prints in oil"
+       }
+      ]
+     },
+     {
+      "beat": "19",
+      "narration": "Not every borrowing across distance belongs under Japonisme. Gauguin's search in Brittany and Tahiti raises a related issue, namely who takes motifs from whom, across differences of power. But a flattened shape in a Gauguin picture is not automatically a debt to a Japanese woodcut. Symbolist and Nabi painters also flattened form and used non-natural colour for idea and mood, so flatness belongs to a wider set of aims. Name the source you can actually trace. If you cannot trace one, describe the flatness and its effect, and leave the origin open.",
+      "slideTitle": "Flat does not always mean Japanese",
+      "slideBullets": [
+       "Gauguin raises distinct questions about power",
+       "Symbolists and Nabis flattened form for mood",
+       "Describe the effect when the source is untraced"
+      ],
+      "sourceRefs": [
+       {
+        "source": "flam-deutch-2003",
+        "locator": "topic: exchange was two-way and unequal — gauguin's primitivising search in Brittany and Tahiti belongs"
+       },
+       {
+        "source": "kleiner-2020",
+        "locator": "topic: post-impressionist divergences — symbolist and Nabi painters flattened form and used non-natural colour"
+       }
+      ]
+     },
+     {
+      "beat": "20",
       "narration": "Try a final looking exercise. Imagine one motif, perhaps a bridge over water, painted three ways. First with smooth academic finish, then with broken touches, then as a flat, sharply cropped design. Cover any signature. Ask how light is painted. Then, separately, ask how the rectangle is cut and how high you stand. If the answers suggest different sources, say so, and look for evidence of the route. When showing works like these, check each holding institution's record for the terms that govern its images. The takeaway is precision. Optical technique and exchange with Japanese printmakers are different debts, and naming both accurately respects everyone involved.",
       "slideTitle": "Looking exercise: separate the debts",
       "slideBullets": [
@@ -4205,6 +4717,12 @@
      "Catalogues and colonial displays",
      "Testing a reform object",
      "Branching lineages, real limits",
+     "Three lines, three publics",
+     "Honest material, unfinished verdict",
+     "Writing a verdict on one chair",
+     "Stems made of cast iron",
+     "Squares are not automatically fairer",
+     "From general paradox to single object",
      "Looking exercise: trace one chair"
     ],
     "deepScript": [
@@ -4442,6 +4960,122 @@
      },
      {
       "beat": "14",
+      "narration": "Put three objects next to one another: a repeating floral textile in muted colours, a green iron metro entrance, and a chair with tall, narrow slats. Your eye may sort them by shape, from leafy to lean. Try sorting them by how each meets its public. The textile pattern ties plant observation to workshop manufacture, and it repeats, so ask who prepared and produced that repeat. The entrance is cast, and it serves people using mass transit, whether or not they could ever commission a thing. The chair stretches its verticals for an interior. Who got to sit there? Similar sources in nature can lead to very different social reach.",
+      "slideTitle": "Three lines, three publics",
+      "slideBullets": [
+       "Textile: plant observation joined to workshop manufacture",
+       "Métro iron: organic form serving mass transit",
+       "Glasgow chair: ask who could sit there"
+      ],
+      "sourceRefs": [
+       {
+        "source": "met-heilbrunn",
+        "locator": "topic: art nouveau and the commercial city — hector Guimard's Paris Métro entrances (1900) cast plant-like iron"
+       },
+       {
+        "source": "greenhalgh-2000",
+        "locator": "topic: glasgow, vienna, and geometry — charles Rennie Mackintosh and Margaret Macdonald in Glasgow thinned plant"
+       }
+      ]
+     },
+     {
+      "beat": "15",
+      "narration": "A common misreading runs like this: handmade is honest and reforming, machine-linked is false. The evidence is messier. Solid oak, veneer, cast iron, and moulded ornament each tell you something about cost and about what a surface claims to be. None settles the social question alone. A solid oak piece with careful joints may be truthful about its construction and still sit far beyond a worker's wages. Stickley's furniture carried handcraft ideals through factory production and mail order, which complicates any neat split between workshop and industry. Cast iron at a metro entrance openly takes a plant-like shape. So test each claim separately. Is the construction candid? Is the labour fair? Can the intended buyer pay?",
+      "slideTitle": "Honest material, unfinished verdict",
+      "slideBullets": [
+       "Materials signal cost and what a surface claims",
+       "Candid joints can still carry a high price",
+       "Test construction, labour and affordability separately"
+      ],
+      "sourceRefs": [
+       {
+        "source": "kleiner-2020",
+        "locator": "topic: global variants and anti-colonial craft — in the United States, Gustav Stickley's Craftsman furniture and magazine"
+       },
+       {
+        "source": "kleiner-2020",
+        "locator": "topic: morris, ruskin, and the critique of industrial work — arts and Crafts workshops valued visible construction, natural materials"
+       }
+      ]
+     },
+     {
+      "beat": "16",
+      "narration": "When you write your own judgement of a reform object, build it in four moves. Suppose you pick a Craftsman chair. First, identify it: Stickley's line, and say plainly if the individual maker is unnamed. Second, describe the making, using material and joints you can actually point to, and note the factory production. Third, turn to the market: a magazine and mail order reached distant households, but reaching them is different from being affordable, and you need a price set against wages to claim that. Fourth, give a verdict sized to your evidence. You might say the form spoke of honest handwork, while the social promise remains only partly shown. That sentence is stronger than simply calling it Arts and Crafts.",
+      "slideTitle": "Writing a verdict on one chair",
+      "slideBullets": [
+       "Identify object; admit an unnamed maker",
+       "Reaching households does not prove affordability",
+       "Size the verdict to available evidence"
+      ],
+      "sourceRefs": [
+       {
+        "source": "greenhalgh-2000",
+        "locator": "topic: judging reform objects — ask who designed, who made, under what labour conditions"
+       },
+       {
+        "source": "greenhalgh-2000",
+        "locator": "topic: glasgow, vienna, and geometry — how should a reform chair be judged"
+       }
+      ]
+     },
+     {
+      "beat": "17",
+      "narration": "Walk up to the metro entrance in your imagination. The green iron curves like stems, yet it stands at the mouth of a transit system built for crowds. Separate what the shape suggests from how it was made. The form looks grown, but the iron is cast, shaped by pouring into a mould. That matters for any argument about labour: an organic line is no proof that each curve was worked by hand. What the entrance does show is new engineering and plant-like design meeting in public, before people who did not need to own it.",
+      "slideTitle": "Stems made of cast iron",
+      "slideBullets": [
+       "The form looks grown; the iron is cast",
+       "Organic line does not prove handwork",
+       "Transit brought the design into public life"
+      ],
+      "sourceRefs": [
+       {
+        "source": "met-heilbrunn",
+        "locator": "topic: art nouveau and the commercial city — hector Guimard's Paris Métro entrances (1900) cast plant-like iron"
+       },
+       {
+        "source": "met-heilbrunn",
+        "locator": "topic: glasgow, vienna, and geometry — what did Guimard design for Paris in 1900"
+       }
+      ]
+     },
+     {
+      "beat": "18",
+      "narration": "It is tempting to tell this history as a march from fussy curves to sensible squares, with Vienna's grids as the grown-up answer to Paris. Resist that. Hoffmann and Moser did move toward the square, and that path leads toward modernist design. But a square can be as costly and as exclusive as a curve. Geometry tells you about a visual language, not about wages or buyers. To claim that one design served social reform better, you would need evidence about who made each object and who could afford it.",
+      "slideTitle": "Squares are not automatically fairer",
+      "slideBullets": [
+       "Grids did point toward modernist design",
+       "Geometry reveals nothing certain about wages",
+       "Compare makers and buyers for both objects"
+      ],
+      "sourceRefs": [
+       {
+        "source": "foster-2016",
+        "locator": "topic: glasgow, vienna, and geometry — josef Hoffmann and Koloman Moser moved from curving line"
+       }
+      ]
+     },
+     {
+      "beat": "19",
+      "narration": "How would you test the claim that reform goods often reached wealthy clients? The unit presents this paradox as documented, which gives you the general pattern. For a particular object, though, you want its price set against wages, and ideally evidence of who bought it. A catalogue can show what was offered and on what terms, but a listing alone does not tell you who ordered. One rich patron would not prove that every product was out of reach. One modest item would not overturn the wider pattern either. Say exactly how far your evidence stretches.",
+      "slideTitle": "From general paradox to single object",
+      "slideBullets": [
+       "The broad pattern is only a starting point",
+       "Set price against wages and find buyers",
+       "One case cannot prove or overturn everything"
+      ],
+      "sourceRefs": [
+       {
+        "source": "greenhalgh-2000",
+        "locator": "topic: morris, ruskin, and the critique of industrial work — the movement's paradox is documented"
+       },
+       {
+        "source": "greenhalgh-2000",
+        "locator": "topic: judging reform objects — ask who designed, who made, under what labour conditions"
+       }
+      ]
+     },
+     {
+      "beat": "20",
       "narration": "Try this exercise with one object. Choose a chair and give it weight in your mind. Find the seams. Decide what would break first and whether a local repairer could fix it. Then trace a diagram from designer to workshop, to catalogue, to price, to buyer, labeling labor conditions at each step and marking what you do not know. Only after that, return to the line, straight or curved. Where you use a photograph, remember that an old design may be free to reproduce while the picture of it carries its own terms. The takeaway: connect workshop, material, and social claim, and let form open the question rather than close it.",
       "slideTitle": "Looking exercise: trace one chair",
       "slideBullets": [
@@ -4523,7 +5157,7 @@
     "africa-1400-1800-court-arts",
     "oceania-voyaging-featherwork-barkcloth"
    ],
-   "outcome": "State what European artists took from African and Oceanic art, how objects reached them, and what scholarship now says about that taking.",
+   "outcome": "State what European artists took from African and Oceanic art, how objects reached them, and what scholarship now says about that taking, across Symbolism and Expressionism as movements in their own right.",
    "entry": "A mask-like face, a flattened body, a scream of colour: around 1900 many European artists wanted art to show inner states, not only outer appearance. Symbolists used myth, dream, and suggestion. Expressionists in Dresden and Munich used distorted form and non-natural colour for feeling and protest. At the same time, African and Oceanic objects were arriving in European museums and dealers' shops through colonial trade, missions, and looting. Some artists studied those objects closely. They took simplified planes, frontal faces, and carved distortion as tools against academic naturalism. The word primitivism was later used for that taking. It is a problem word. It treats living cultures as early, raw, or timeless, and it credits European artists with inventing modern form from other peoples' work. The objects had makers, names, uses, and histories. Many reached Europe because empires made that movement possible. This unit looks in two directions at once. It reads Symbolist and Expressionist pictures for what they do. It also asks where the admired objects came from, who made them, and how museums and scholars now describe the exchange. Admiration and appropriation can both be true, and each needs evidence. Hold two captions in mind for every admired object. One names the European artist and date. The other asks for maker, place, use, and route, even when the record is incomplete. The gap between those captions is not a footnote here. It is a central fact about modern art.",
    "study": [
     {
@@ -5089,6 +5723,12 @@
      "Scholarship and museum debate",
      "Modern artists beyond Europe",
      "Comparing distortion, testing influence",
+     "When distortion is not borrowing",
+     "Testing a route link by link",
+     "Working through Les Demoiselles",
+     "Stopping at every handover",
+     "What exactly was recognised?",
+     "Matching evidence to the claim",
      "Looking exercise: two captions"
     ],
     "deepScript": [
@@ -5334,6 +5974,122 @@
      },
      {
       "beat": "14",
+      "narration": "Here is a trap worth avoiding. You see a distorted face and conclude that the artist must have taken it from African or Oceanic carving. Look again at the figure holding its head on a bridge under a wavy red sky. The distortion is intense, yet Symbolist suggestion and inner anxiety account for what it does, and nothing we have traces it to an African source. Käthe Kollwitz's prints likewise turn distortion toward poverty, war, and mourning. With Die Brücke the question is live, because German Expressionists did collect or copy African carving. Even then, an angular black line in a woodcut does not prove a particular model. To claim a taking, name the feature, the artist's contact, and the kind of object.",
+      "slideTitle": "When distortion is not borrowing",
+      "slideBullets": [
+       "A distorted face alone proves no African source",
+       "Expressionists' collecting makes the question live",
+       "Claims need feature, contact and kind of object"
+      ],
+      "sourceRefs": [
+       {
+        "source": "met-heilbrunn",
+        "locator": "topic: symbolism: suggestion over description — munch's The Scream (1893) turns landscape, figure, and line"
+       },
+       {
+        "source": "flam-deutch-2003",
+        "locator": "topic: what artists took, and what they misunderstood — matisse, Derain, Vlaminck, and German Expressionists collected or copied African"
+       }
+      ]
+     },
+     {
+      "beat": "15",
+      "narration": "Think of a route as a chain, and test it link by link. The British attack on Benin City in 1897 is documented: thousands of works were looted and moved into Western museums and sales. That is firm ground for objects traced to that event. It does not tell you that every African work in Europe left the same way, since mission collecting and trade also moved things. Nor can you assume that an object bought from a dealer had a free and fair earlier history. A sale in Paris may be only the last visible link. Where the chain breaks, write that it breaks. Provenance research works object by object for exactly this reason, and restitution claims grow from what those histories show.",
+      "slideTitle": "Testing a route link by link",
+      "slideBullets": [
+       "Benin looting of 1897 is documented evidence",
+       "Not every object travelled the same way",
+       "A dealer sale may hide earlier coercion"
+      ],
+      "sourceRefs": [
+       {
+        "source": "visona-2008",
+        "locator": "topic: how african and oceanic objects reached europe — provenance research now traces chains of ownership and coercion object"
+       },
+       {
+        "source": "visona-2008",
+        "locator": "topic: how african and oceanic objects reached europe — colonial conquest, military attacks such as the British attack"
+       }
+      ]
+     },
+     {
+      "beat": "16",
+      "narration": "Suppose your essay takes Les Demoiselles d'Avignon. Open with something you can point to: two of the five figures have mask-like faces, and bodies are fractured into angular planes. That beats saying the painting shows African influence. Next, give the route as far as it goes. Picasso encountered African and Iberian sculpture in Paris collections, and colonial routes brought African material there; if you cannot name a specific model, maker, or use, say so. Keep the Iberian source distinct from the African one. Then assess, and say who argues what. William Rubin's 1984 exhibition framed an affinity between tribal and modern art. Critics answered that this still centred European modernism and flattened source cultures. You can grant close formal study while arguing that it was appropriation too.",
+      "slideTitle": "Working through Les Demoiselles",
+      "slideBullets": [
+       "Name mask-like faces, not vague influence",
+       "State missing model, maker or use openly",
+       "Attribute Rubin's affinity frame and its critics"
+      ],
+      "sourceRefs": [
+       {
+        "source": "foster-2016",
+        "locator": "topic: what artists took, and what they misunderstood — picasso's Les Demoiselles d'Avignon (1907) used mask-like faces and fractured"
+       },
+       {
+        "source": "rubin-1984",
+        "locator": "topic: what artists took, and what they misunderstood — william Rubin's 1984 MoMA exhibition framed affinity between tribal"
+       }
+      ]
+     },
+     {
+      "beat": "17",
+      "narration": "Trace the route diagram with your finger, from maker to museum, and stop at every handover. At the first point, ask who made the object and what it was used for. At the next, ask how it left: trade, a mission collector, conquest, or a military attack. Then comes a dealer or collector, perhaps, and finally a museum label. Notice that an artist may stand near the end of this line, admiring a carved plane. What the artist saw there was real. It was also only one stop in a longer history.",
+      "slideTitle": "Stopping at every handover",
+      "slideBullets": [
+       "Begin with maker and use",
+       "Ask how the object left",
+       "The artist's encounter comes late"
+      ],
+      "sourceRefs": [
+       {
+        "source": "visona-2008",
+        "locator": "topic: how african and oceanic objects reached europe — provenance research now traces chains of ownership and coercion object"
+       }
+      ]
+     },
+     {
+      "beat": "18",
+      "narration": "Here is a sentence that sounds generous: European artists recognised the greatness of African carving. Praise for formal power can be sincere and still leave out the maker's name, the ritual use, and the artists working in Africa and Oceania at that very time. Ethnographic museums, meanwhile, often filed such works as specimens. So ask what exactly was recognised. If the answer is only planes and distortion, say that. A stronger sentence reads: these artists valued certain forms, often while knowing little about the people who made them.",
+      "slideTitle": "What exactly was recognised?",
+      "slideBullets": [
+       "Sincere praise can still omit makers",
+       "Specimen filing often dropped names",
+       "Narrow the claim to forms valued"
+      ],
+      "sourceRefs": [
+       {
+        "source": "flam-deutch-2003",
+        "locator": "topic: what artists took, and what they misunderstood — artists often praised formal power while knowing little of makers"
+       },
+       {
+        "source": "flam-deutch-2003",
+        "locator": "topic: how african and oceanic objects reached europe — ethnographic museums classified African and Oceanic works as specimens, often"
+       }
+      ]
+     },
+     {
+      "beat": "19",
+      "narration": "Different claims call for different kinds of checking. The statement that thousands of Benin works were looted in 1897 concerns events and movement, so the references on colonial routes are where you go. Rubin's affinity frame is an argument made through a 1984 exhibition, and the critics' replies are arguments too; report who holds each. A history of looting cannot tell you whether a particular painter saw a particular object. A claim of visual affinity cannot show how that object left its maker. If your evidence answers a different question, that is a mismatch.",
+      "slideTitle": "Matching evidence to the claim",
+      "slideBullets": [
+       "Looting claims concern events and movement",
+       "Affinity claims are attributed arguments",
+       "Wrong question means mismatched evidence"
+      ],
+      "sourceRefs": [
+       {
+        "source": "visona-2008",
+        "locator": "topic: how african and oceanic objects reached europe — colonial conquest, military attacks such as the British attack"
+       },
+       {
+        "source": "rubin-1984",
+        "locator": "topic: what artists took, and what they misunderstood — william Rubin's 1984 MoMA exhibition framed affinity between tribal"
+       }
+      ]
+     },
+     {
+      "beat": "20",
       "narration": "For a looking exercise, make two captions for one admired object. The first names the European artist and date, then describes one formal choice, such as a flattened plane or mask-like face. The second asks for the source object's maker, place, use, and route. Draw that route from maker to colonial collecting, dealer, studio, and museum label, but only where evidence supports each link. Put question marks where it does not. Now read the captions together. The distance between them is central to the history of modern art. The takeaway is to say what was taken, how it arrived, and what scholarship now says about the taking.",
       "slideTitle": "Looking exercise: two captions",
       "slideBullets": [
@@ -5415,7 +6171,7 @@
     "impressionism-post-impressionism-japonisme"
    ],
    "outcome": "Compare three avant-garde programmes from their own texts, pictures, and publics, distinguishing colour, structure, and speed.",
-   "entry": "In 1905, critics saw paintings of violent colour in Paris and called the painters wild beasts, les fauves. In 1907, Picasso and Braque began breaking objects into faceted planes. In 1909, the Italian poet Marinetti published a Futurist manifesto praising speed, machines, and war. Each group announced itself. Manifestos, group exhibitions, and insults were part of the art. They told publics how to look and told rivals where the future lay. But the programmes differed. Fauvism freed colour from description: a face could be green, a tree red, if the picture held together. Cubism rebuilt objects from multiple viewpoints and, soon, pasted newspaper and cloth into the picture. Futurism tried to paint motion itself, and tied that motion to nationalism and violence in ways later regimes would use. Women and artists outside Paris and Milan also worked in these languages and changed them, from Sonia Delaunay's colour simultaneity to Russian and Latin American variants. This unit reads the texts against the pictures. A manifesto is evidence of intention and publicity, not proof that the paintings do what it claims. Read each manifesto aloud in your head, then look quietly at a picture that claims its banner. Note where paint obeys the text, where it lags, and where it does something richer. Avant-gardes were theatre and workshop at once, and learning to separate those registers sharpens every later unit.",
+   "entry": "In 1905, critics saw paintings of violent colour in Paris and called the painters wild beasts, les fauves. In 1907, Picasso and Braque began breaking objects into faceted planes. In 1909, the Italian poet Marinetti published a Futurist manifesto praising speed, machines, and war. Each group announced itself, though not each with a manifesto: there is no Fauvist manifesto, and that absence is part of the comparison. Manifestos, group exhibitions, and insults were part of the art. They told publics how to look and told rivals where the future lay. But the programmes differed. Fauvism freed colour from description: a face could be green, a tree red, if the picture held together. Cubism rebuilt objects from multiple viewpoints and, soon, pasted newspaper and cloth into the picture. Futurism tried to paint motion itself, and tied that motion to nationalism and violence in ways later regimes would use. Women and artists outside Paris and Milan also worked in these languages and changed them, from Sonia Delaunay's colour simultaneity to Russian and Latin American variants. This unit reads the texts against the pictures. A manifesto is evidence of intention and publicity, not proof that the paintings do what it claims. Read each manifesto aloud in your head, then look quietly at a picture that claims its banner. Note where paint obeys the text, where it lags, and where it does something richer. Avant-gardes were theatre and workshop at once, and learning to separate those registers sharpens every later unit.",
    "study": [
     {
      "heading": "Fauvism: colour set free, briefly",
@@ -5981,6 +6737,12 @@
      "Dealers, salons, and circulation",
      "Variants beyond Paris and Milan",
      "Shared tactics, different programmes",
+     "Sorting three pictures by device",
+     "What paint cannot prove alone",
+     "Planning a Cubism and Futurism essay",
+     "Following one edge through the still life",
+     "When your movement lacks a manifesto",
+     "Two Futurist claims, two proofs",
      "Looking exercise: claim versus canvas"
     ],
     "deepScript": [
@@ -6226,6 +6988,126 @@
      },
      {
       "beat": "14",
+      "narration": "Here is a quick way to separate the three by looking. Ask what has been pulled away from ordinary appearance. In a portrait with zones of green and pink under a large hat, the colour has broken loose, while the sitter stays readable. In a still life of bottle and glass cut into grey-brown planes, colour goes quiet and the object itself is rebuilt. In figures and city forms repeated along diagonals, the single moment gives way to movement. Colour, structure, speed. Treat these as starting questions, since artists borrowed across the lines.",
+      "slideTitle": "Sorting three pictures by device",
+      "slideBullets": [
+       "Fauve portrait loosens colour, keeps sitter readable",
+       "Cubist still life rebuilds the object",
+       "Futurist diagonals replace a single moment"
+      ],
+      "sourceRefs": [
+       {
+        "source": "golding-1988",
+        "locator": "topic: cubism: faceting, then collage — picasso and Braque in 1908-12 faceted objects into interlocking planes"
+       },
+       {
+        "source": "foster-2016",
+        "locator": "topic: fauvism: colour set free, briefly — how did Futurists picture motion"
+       }
+      ]
+     },
+     {
+      "beat": "15",
+      "narration": "How far can a painting carry a manifesto's argument? Take repeated lines and blurred contours. They can support the claim that an artist was pursuing speed. On their own, they cannot show praise of war or a demand to destroy museums and libraries. Those claims are in Marinetti's words. The reverse mistake is just as tempting: enjoying the movement in the paint and dropping the politics. Futurism's embrace of war and later ties to Italian fascism are documented. Cite the text for the programme, the picture for the device, and judge them together.",
+      "slideTitle": "What paint cannot prove alone",
+      "slideBullets": [
+       "Repeated lines can show a pursuit of speed",
+       "War praise rests on Marinetti's words",
+       "Judge formal invention and politics together"
+      ],
+      "sourceRefs": [
+       {
+        "source": "harrison-wood-1900",
+        "locator": "topic: futurism: speed, machine, manifesto — marinetti's 1909 Futurist manifesto in Le Figaro praised speed, aggression"
+       },
+       {
+        "source": "golomstock-1990",
+        "locator": "topic: futurism: speed, machine, manifesto — futurism's embrace of war and later ties to Italian fascism"
+       }
+      ]
+     },
+     {
+      "beat": "16",
+      "narration": "For your comparison, try pairing Cubism with Futurism. For Futurism, paraphrase Marinetti, point to diagonals in a described picture, and name its public: readers of Le Figaro and audiences at Futurist evenings. Cubism gives you no single founding manifesto in our material, so be candid and use a stated idea, such as rejecting single-point perspective as the only truthful way. Tie it to faceted planes, then cite Kahnweiler or the 1911 Salon des Indépendants. For your variant, Russian Cubo-Futurism is handy, because it joins both to folk, icon, and signboard sources.",
+      "slideTitle": "Planning a Cubism and Futurism essay",
+      "slideBullets": [
+       "Futurism: Marinetti, diagonals, Figaro and evening audiences",
+       "Cubism: perspective idea, faceting, dealer and salon",
+       "Russian Cubo-Futurism supplies a linked variant"
+      ],
+      "sourceRefs": [
+       {
+        "source": "foster-2016",
+        "locator": "topic: texts against pictures — dealers such as Daniel-Henry Kahnweiler and exhibitions such"
+       },
+       {
+        "source": "lodder-1983",
+        "locator": "topic: variants beyond paris and milan — russian Cubo-Futurism joined Cubist faceting and Futurist speed to folk"
+       }
+      ]
+     },
+     {
+      "beat": "17",
+      "narration": "Stay with the still life of bottle and glass, broken into grey-brown planes. Begin by hunting for one thing you can name, perhaps the neck of the bottle or the rim of the glass. Then follow its edge until it slips into a neighbouring plane. Where does the object stop and the space begin? If you cannot say, you have found something important. Next, notice that narrow range of colour. Without bright hues competing for attention, small shifts of tone and direction carry the construction. Finally, ask whether one fixed eye could have seen all of these faces at once.",
+      "slideTitle": "Following one edge through the still life",
+      "slideBullets": [
+       "Find one nameable part first",
+       "Watch object merge into surrounding space",
+       "Muted colour lets tone carry structure"
+      ],
+      "sourceRefs": [
+       {
+        "source": "golding-1988",
+        "locator": "topic: cubism: faceting, then collage — picasso and Braque in 1908-12 faceted objects into interlocking planes"
+       },
+       {
+        "source": "golding-1988",
+        "locator": "topic: cubism: faceting, then collage — multiple viewpoints and shallow space rejected single-point perspective"
+       }
+      ]
+     },
+     {
+      "beat": "18",
+      "narration": "Choosing Fauvism for your comparison sets a particular problem. The task asks for a text, yet this unit gives you no Fauvist manifesto. What it does give is Louis Vauxcelles's insult of 1905. Treat those words as a critic's response, never as the painters' own programme, and say so openly. Then do the visual work: a hat, a face in zones of green and pink, colour holding the figure together. For the public, name the Salon d'Automne. Pair this with Marinetti and the difference becomes your argument: one label was thrown at artists, while the other programme was announced by its author. Finish with a variant such as Russian Cubo-Futurism.",
+      "slideTitle": "When your movement lacks a manifesto",
+      "slideBullets": [
+       "Vauxcelles offers response, not programme",
+       "Name the Salon d'Automne as public",
+       "Contrast with Marinetti's self-announcement"
+      ],
+      "sourceRefs": [
+       {
+        "source": "foster-2016",
+        "locator": "topic: fauvism: colour set free, briefly — where does fauves come from"
+       },
+       {
+        "source": "golding-1988",
+        "locator": "topic: texts against pictures — group labels were often critic-made"
+       }
+      ]
+     },
+     {
+      "beat": "19",
+      "narration": "Two claims about Futurism often get squeezed into one sentence, so pull them apart. The first is that Marinetti praised war in 1909. You check that in the manifesto itself, printed in Le Figaro; if the wording there said nothing of war, the claim would fail. The second is that Futurism later had ties to Italian fascism. A text from 1909 cannot document what happened afterwards, so that needs later evidence. Keeping the two apart does not soften either one. It simply lets each rest on proof of the right date and kind.",
+      "slideTitle": "Two Futurist claims, two proofs",
+      "slideBullets": [
+       "War praise: check the 1909 text",
+       "Fascist ties: need later historical evidence",
+       "Separating claims weakens neither one"
+      ],
+      "sourceRefs": [
+       {
+        "source": "harrison-wood-1900",
+        "locator": "topic: futurism: speed, machine, manifesto — marinetti's 1909 Futurist manifesto in Le Figaro praised speed, aggression"
+       },
+       {
+        "source": "golomstock-1990",
+        "locator": "topic: futurism: speed, machine, manifesto — futurism's embrace of war and later ties to Italian fascism"
+       }
+      ]
+     },
+     {
+      "beat": "20",
       "narration": "To finish, try a three-step looking exercise. Choose one work claimed by one of these programmes, perhaps a Derain view, a Gris still life, or a Boccioni. First, look quietly for two minutes and name only what you see: hue, plane, edge, repeated line. Second, read a claim from the movement aloud in your head. Third, sort your observations into places where the picture obeys the text, lags behind it, or exceeds it. Then ask who was meant to see it, and where. The takeaway is simple to state and demanding to practise. Compare programme, picture, and public separately. Only then decide whether color, structure, or speed did what was promised.",
       "slideTitle": "Looking exercise: claim versus canvas",
       "slideBullets": [
@@ -6307,7 +7189,7 @@
     "fauvism-cubism-futurism-manifesto-avant-gardes"
    ],
    "outcome": "Compare Kandinsky, Mondrian, Malevich, Delaunay, and Hilma af Klint without a single-origin story, using dates, texts, and visual systems.",
-   "entry": "An abstract painting may show no recognisable object. Lines, colours, and shapes carry the whole picture. It is tempting to ask who did it first. That question misleads. Around 1910 to 1920, artists in Munich, Paris, Moscow, Stockholm, and elsewhere reached non-objective painting by different roads. Wassily Kandinsky linked colour and line to music and inner necessity. Piet Mondrian reduced landscape and still life toward verticals, horizontals, and primary colour. Kazimir Malevich painted a black square and called the system Suprematism. Robert and Sonia Delaunay built pictures from simultaneous colour contrasts. Hilma af Klint, working in Stockholm from 1906, made large abstract diagrams of spiritual ideas years before many celebrated debuts, and showed them little in her lifetime. Each system claimed a different truth: spiritual, universal, material, or perceptual. Each also had sources in folk art, icons, theosophy, science, design, or landscape. This unit compares systems, not a race. Dates matter, and so do exhibition, publication, and who was written into history later. First in the studio and first in public are different facts. Try describing one abstract canvas without naming any object it resembles. Speak only of direction, interval, colour weight, and edge. Then read the artist's own claim and compare. That discipline keeps systems distinct and stops a black square, a grid, and a colour chord collapsing into one vague modern look.",
+   "entry": "An abstract painting may show no recognisable object. Lines, colours, and shapes carry the whole picture. It is tempting to ask who did it first. That question misleads. From 1906 and through the 1910s, artists in Stockholm, Munich, Paris, Moscow, and elsewhere reached non-objective painting by different roads. Wassily Kandinsky linked colour and line to music and inner necessity. Piet Mondrian reduced landscape and still life toward verticals, horizontals, and primary colour. Kazimir Malevich painted a black square and called the system Suprematism. Robert and Sonia Delaunay built pictures from simultaneous colour contrasts. Hilma af Klint, working in Stockholm from 1906, made large abstract diagrams of spiritual ideas years before many celebrated debuts, and showed them little in her lifetime. Each system claimed a different truth: spiritual, universal, material, or perceptual. Each also had sources in folk art, icons, theosophy, science, design, or landscape. This unit compares systems, not a race. Dates matter, and so do exhibition, publication, and who was written into history later. First in the studio and first in public are different facts. Try describing one abstract canvas without naming any object it resembles. Speak only of direction, interval, colour weight, and edge. Then read the artist's own claim and compare. That discipline keeps systems distinct and stops a black square, a grid, and a colour chord collapsing into one vague modern look.",
    "study": [
     {
      "heading": "Kandinsky: inner necessity and music",
@@ -6875,6 +7757,12 @@
      "Shared sources, uneven circulation",
      "Who got written into history",
      "Five systems, four questions",
+     "Three dates, three different events",
+     "Alike in shape, unlike in rule",
+     "Pairing Kandinsky with af Klint",
+     "Where Mondrian's lines meet the edge",
+     "What the corner can prove",
+     "Delaunay beside Mondrian on paper",
      "Looking exercise: describe without objects"
     ],
     "deepScript": [
@@ -7112,6 +8000,122 @@
      },
      {
       "beat": "14",
+      "narration": "Try putting three dates on one line: 1906, 1912, and 1915. It looks like a finishing order, but each marks a different sort of event. In 1906, af Klint began making large abstract series. The year 1912 gives you Kandinsky's published book, a public argument about colour and form. In 1915, Black Square appeared in an exhibition, installed to make a statement. So if someone says one of these artists was first, ask, first to do what? To paint in private, to print a theory, or to hang a work before viewers? A date of making cannot be ranked fairly against a date of publication. And none of the three shows that one artist learned abstraction from another.",
+      "slideTitle": "Three dates, three different events",
+      "slideBullets": [
+       "1906: af Klint begins abstract series",
+       "1912: Kandinsky publishes; 1915: Black Square exhibited",
+       "Ask: first to make, publish or exhibit?"
+      ],
+      "sourceRefs": [
+       {
+        "source": "pollock-1999",
+        "locator": "topic: delaunay, af klint, and other roads — af Klint's case separates making, exhibiting, publishing, and canonising"
+       },
+       {
+        "source": "pollock-1999",
+        "locator": "topic: why single-origin stories fail — why does af Klint complicate priority"
+       }
+      ]
+     },
+     {
+      "beat": "15",
+      "narration": "Squares and rectangles can fool you. A black square on a white ground and a Mondrian arrangement of verticals and horizontals may both look like geometry stripped bare. Ask how each was meant to work. Suprematism presented basic forms as a new realism of feeling beyond objects, and the 1915 installation put the square high across a corner, where an icon would hang. Mondrian sought universal order through balanced relations, adjusted by eye, with diagonals and curves deliberately shut out. One claim leans on a charged placement; the other on relations within the painting and a wider hope for harmony shared with De Stijl. Resemblance starts the comparison. Rules, sources, claims, and publics finish it.",
+      "slideTitle": "Alike in shape, unlike in rule",
+      "slideBullets": [
+       "Suprematism claims feeling beyond objects",
+       "Mondrian balances relations and excludes diagonals",
+       "Compare rules and publics, not surfaces alone"
+      ],
+      "sourceRefs": [
+       {
+        "source": "lodder-1983",
+        "locator": "topic: malevich: suprematism and the zero of form — malevich exhibited Black Square in Petrograd in 1915, hung high"
+       },
+       {
+        "source": "met-heilbrunn",
+        "locator": "topic: mondrian and de stijl: reduction to relations — mondrian's grids are hand-painted relations, adjusted by eye, not mechanical"
+       }
+      ]
+     },
+     {
+      "beat": "16",
+      "narration": "A strong essay pair is Kandinsky and af Klint. For Kandinsky, state the rule as colour and form arranged by inner necessity, with music as the model; name folk art, icons, and reverse-glass painting among the sources; and treat the 1912 book as a public statement of the claim. Be careful not to call it proof of the first exhibited abstraction. For af Klint, describe large diagrams of spiritual ideas, rooted in a spiritualist circle, and explain that they were shown little in her lifetime, with major museum recognition a century later. Your conclusion can then say that both tied abstraction to spiritual claims, yet reached audiences very differently. That comparison explains more than crowning a winner.",
+      "slideTitle": "Pairing Kandinsky with af Klint",
+      "slideBullets": [
+       "Kandinsky: music model, folk sources, 1912 book",
+       "Af Klint: spiritualist circle, delayed public recognition",
+       "Shared spiritual claims, very different audiences"
+      ],
+      "sourceRefs": [
+       {
+        "source": "harrison-wood-1900",
+        "locator": "topic: kandinsky: inner necessity and music — kandinsky's On the Spiritual in Art, published 1912, argued colour"
+       },
+       {
+        "source": "foster-2016",
+        "locator": "topic: delaunay, af klint, and other roads — hilma af Klint made large abstract series from 1906"
+       }
+      ]
+     },
+     {
+      "beat": "17",
+      "narration": "Give a Mondrian the kind of attention you might give a drawing. From across the room it may seem ruled and finished in a moment. Move closer to where a line meets a field of colour, or reaches the side of the canvas. Those meetings were decided by eye. Ask why one block is large and another small, and what would tip if you swapped them. Then list what has been kept out: no diagonal, no curve, no local detail. The calm you feel is built from choices, each one open to inspection.",
+      "slideTitle": "Where Mondrian's lines meet the edge",
+      "slideBullets": [
+       "Inspect junctions and the canvas sides",
+       "Imagine swapping blocks to test balance",
+       "Note what was deliberately kept out"
+      ],
+      "sourceRefs": [
+       {
+        "source": "met-heilbrunn",
+        "locator": "topic: mondrian and de stijl: reduction to relations — mondrian's grids are hand-painted relations, adjusted by eye, not mechanical"
+       }
+      ]
+     },
+     {
+      "beat": "18",
+      "narration": "Suppose someone writes that Black Square was meant to replace the icon. Part of that rests on something checkable: where it hung at the 0.10 exhibition in 1915, high across a corner. A record of the installation can confirm or contradict the placement. If it showed the square low on a side wall, the argument would lose its support. Yet placement alone cannot tell you what every visitor felt, or prove that the form had no ancestors. On that second point, the evidence about icons, folk prints, and Cubo-Futurism pulls the other way. Record the hanging as fact and the replacement as an interpretation.",
+      "slideTitle": "What the corner can prove",
+      "slideBullets": [
+       "Installation records can test the placement",
+       "Placement cannot reveal every visitor's response",
+       "Earlier sources challenge a from-nowhere claim"
+      ],
+      "sourceRefs": [
+       {
+        "source": "lodder-1983",
+        "locator": "topic: malevich: suprematism and the zero of form — malevich exhibited Black Square in Petrograd in 1915, hung high"
+       },
+       {
+        "source": "lodder-1983",
+        "locator": "topic: malevich: suprematism and the zero of form — icon, folk print, and Cubo-Futurist sources complicate any claim"
+       }
+      ]
+     },
+     {
+      "beat": "19",
+      "narration": "Try pairing Robert Delaunay with Mondrian, and give each a rule in one sentence. Delaunay builds the picture from colours that contrast side by side, drawing on modern light. Mondrian balances verticals and horizontals with a strictly limited palette. Now date their publics with care: Simultaneous Windows belongs to 1912, while De Stijl, with its journal, was founded in 1917. That founding year is not the date of Mondrian's first grid, so do not use it as one. Close by explaining why a single inventor cannot account for both.",
+      "slideTitle": "Delaunay beside Mondrian on paper",
+      "slideBullets": [
+       "One sentence of rule for each",
+       "1912 work, 1917 journal circle",
+       "A founding year dates no painting"
+      ],
+      "sourceRefs": [
+       {
+        "source": "foster-2016",
+        "locator": "topic: delaunay, af klint, and other roads — robert Delaunay's Simultaneous Windows (1912) and Sonia Delaunay's colour work"
+       },
+       {
+        "source": "harrison-wood-1900",
+        "locator": "topic: mondrian and de stijl: reduction to relations — de Stijl, founded 1917 around Theo van Doesburg, published"
+       }
+      ]
+     },
+     {
+      "beat": "20",
       "narration": "For a looking exercise, choose one abstract canvas. Describe it for two minutes without naming any object it resembles. Speak only of direction, interval, color weight, and edge. Then propose a rule that might govern those choices. Next, read the artist's own claim and ask where it matches your observations and where it adds something you could not see. Finally, record when the work was made and when it was first shown, if the evidence tells you. If an image is restricted, work from a verbal description and the holder's link. The takeaway is this: abstraction has many origins, and each system deserves its own dates, sources, and terms of judgment.",
       "slideTitle": "Looking exercise: describe without objects",
       "slideBullets": [
@@ -7765,6 +8769,12 @@
      "Exile and Cairo's Art and Liberty",
      "Anti-colonial thought and primitivist taking",
      "Comparing methods and their limits",
+     "Rubbing first, deciding second",
+     "Same scissors, different jobs",
+     "Drafting a Fountain analysis",
+     "Dreamlike is not always automatic",
+     "Two collisions from Höch's collage",
+     "Splitting the Fountain story in two",
      "Look: method, rule, address"
     ],
     "deepScript": [
@@ -8010,6 +9020,118 @@
      },
      {
       "beat": "14",
+      "narration": "Walk through frottage as a sequence of actions. Paper meets a textured surface. The artist rubs, and marks appear that nobody drew line by line. Then comes the second move, which is easy to miss. Someone has to look at those marks, notice a creature or a forest in them, and decide to keep it, sharpen it, or leave it alone. So when you describe a work like this, separate what the surface supplied from what the artist selected. Chance proposes; the artist still answers. That gives you something sharper to say than calling the picture dreamlike. You can name the point where control was loosened, the point where it returned, and why loosening it mattered to artists who distrusted logic.",
+      "slideTitle": "Rubbing first, deciding second",
+      "slideBullets": [
+       "Texture supplies marks nobody drew line by line",
+       "The artist selects, sharpens, or leaves them",
+       "Locate where control loosens and returns"
+      ],
+      "sourceRefs": [
+       {
+        "source": "foster-2016",
+        "locator": "topic: surrealism: dream, automatism, desire — max Ernst's frottage and collage novels, Joan Miró's biomorphic signs"
+       }
+      ]
+     },
+     {
+      "beat": "15",
+      "narration": "Here is a trap worth avoiding. You see cut and pasted pictures, and you conclude that you are looking at a political attack. Not necessarily. Höch cut the illustrated press to rearrange Weimar power and gender. Heartfield's later magazine montages spoke openly against fascism to readers. Ernst also cut pictures, for collage novels that belong to the story of dream and strange juxtaposition. The scissors alone cannot tell you which job is being done. Check three things instead. Where did the pieces come from? How do they collide once joined? And who was meant to see the result, in what kind of publication or room? If you can answer only the first, describe the technique confidently and keep the political claim modest.",
+      "slideTitle": "Same scissors, different jobs",
+      "slideBullets": [
+       "Cutting alone does not prove political attack",
+       "Compare Höch, Heartfield, and Ernst by purpose",
+       "Check source, collision, and intended audience"
+      ],
+      "sourceRefs": [
+       {
+        "source": "dickerman-2005",
+        "locator": "topic: photomontage: cutting the mass image — photomontage used the same illustrated press that spread propaganda"
+       },
+       {
+        "source": "evans-1992",
+        "locator": "topic: photomontage: cutting the mass image — heartfield's later AIZ montages, taken up in unit 6.15, turned"
+       }
+      ]
+     },
+     {
+      "beat": "16",
+      "narration": "Suppose you choose Fountain for your four hundred words. Begin with procedure, as actions in order: take a manufactured urinal, turn it on its back, sign it R. Mutt, give it a title, and submit it to an exhibition. Next, politics. Connect that refusal of hand skill to Dada's wider quarrel with respectable culture during wartime, and say plainly that the link is your argument, since the object does not announce it. Then the institution. The Society of Independent Artists promised open entry, yet the work was hidden. Finish with a judgement about the contradiction. Later replicas became collectable museum pieces. Does that cancel the attack, or show how much the attack depended on museums and exhibitions all along? Pick one and defend it.",
+      "slideTitle": "Drafting a Fountain analysis",
+      "slideBullets": [
+       "Narrate the procedure as ordered actions",
+       "Argue the wartime link; don't assume it",
+       "Judge what later replicas do to anti-art"
+      ],
+      "sourceRefs": [
+       {
+        "source": "foster-2016",
+        "locator": "topic: readymade and the question of authorship — duchamp submitted Fountain, a signed urinal, to the 1917 Society"
+       },
+       {
+        "source": "dickerman-2005",
+        "locator": "topic: readymade and the question of authorship — later editions and replicas of readymades complicate originality"
+       }
+      ]
+     },
+     {
+      "beat": "17",
+      "narration": "A picture can look like a dream and still be made with great deliberation. Think of Magritte's deadpan juxtapositions, or any scene where odd objects sit in a clear, empty landscape. The strangeness lies in what has been placed together, painted calmly and legibly. That is a different procedure from automatism, which tries to let marks arrive before the mind arranges them. So do not infer the method from the mood. Ask what the artist controlled, what was left to chance, and what evidence tells you. Dreamlike is a description of effect, not proof of process.",
+      "slideTitle": "Dreamlike is not always automatic",
+      "slideBullets": [
+       "Deliberate painting can produce dream effects",
+       "Automatism invites marks before arrangement",
+       "Never infer process from mood alone"
+      ],
+      "sourceRefs": [
+       {
+        "source": "foster-2016",
+        "locator": "topic: surrealism: dream, automatism, desire — max Ernst's frottage and collage novels, Joan Miró's biomorphic signs"
+       },
+       {
+        "source": "harrison-wood-1900",
+        "locator": "topic: surrealism: dream, automatism, desire — breton's 1924 Surrealist Manifesto defined Surrealism through psychic automatism"
+       }
+      ]
+     },
+     {
+      "beat": "18",
+      "narration": "If your essay takes Cut with the Kitchen Knife, resist listing everything in it. Choose two meetings between fragments, drawn from its politicians, dancers, maps, and machines. Narrate each as actions: a photograph printed for one purpose is cut out, then set beside something it was never meant to touch. Say what that neighbour does to its authority, and tie the effect to gender and the new republic. For the anti-art question, you can note that Berlin Dada staged a fair in 1920, but claim nothing about how this particular work was received unless you can show it.",
+      "slideTitle": "Two collisions from Höch's collage",
+      "slideBullets": [
+       "Select two fragment pairings, not everything",
+       "Link each effect to gender and republic",
+       "Claim reception only with evidence"
+      ],
+      "sourceRefs": [
+       {
+        "source": "dickerman-2005",
+        "locator": "topic: photomontage: cutting the mass image — hannah Höch's Cut with the Kitchen Knife (1919-20) montaged Weimar"
+       }
+      ]
+     },
+     {
+      "beat": "19",
+      "narration": "The claim that Fountain was hidden despite an open-entry promise has two halves, and each needs its own support. Evidence of the exhibition's rules would establish what was promised. Evidence about what happened to the urinal would establish whether it was kept from view. Neither would tell you what every organiser thought, or settle whether the object is art. And when you look at a urinal in a museum today, check whether it is a later edition or replica before treating it as the 1917 object.",
+      "slideTitle": "Splitting the Fountain story in two",
+      "slideBullets": [
+       "Rules show what entrants were promised",
+       "Treatment evidence shows what actually happened",
+       "Museum examples may be later replicas"
+      ],
+      "sourceRefs": [
+       {
+        "source": "foster-2016",
+        "locator": "topic: readymade and the question of authorship — duchamp submitted Fountain, a signed urinal, to the 1917 Society"
+       },
+       {
+        "source": "dickerman-2005",
+        "locator": "topic: readymade and the question of authorship — later editions and replicas of readymades complicate originality"
+       }
+      ]
+     },
+     {
+      "beat": "20",
       "narration": "Here is your looking exercise. Follow a link to one work from this unit and look for several minutes. First, identify the method: chosen object, cut photograph, automatic mark, or unexpected pairing. Second, name the rule it breaks. Third, give it an address: who was meant to get the joke, and who paid for the room, the journal, or the voyage into exile? Finally, note whether you feel amusement, discomfort, or both, and point to the detail that causes it. The takeaway is this. Readymade, photomontage, and automatism were ways of questioning authority, and their politics depend on where, when, and for whom they acted.",
       "slideTitle": "Look: method, rule, address",
       "slideBullets": [
@@ -8654,6 +9776,12 @@
      "Three patrons, three vulnerabilities",
      "Closure, doctrine, market, exile",
      "Compare claims with outcomes",
+     "Two diagonals, two arguments",
+     "Grading the social promise",
+     "Two chairs, four questions",
+     "What survives of a performance",
+     "Pairing a chair with a poster",
+     "Did politics end all three?",
      "Look past the clean lines"
     ],
     "deepScript": [
@@ -8899,6 +10027,122 @@
      },
      {
       "beat": "14",
+      "narration": "A slanted line can fool you. Put van Doesburg's diagonal next to the red wedge in Lissitzky's poster, and you might be tempted to file them together as dynamic modern design. Ask what each diagonal is doing. Within De Stijl, it was a challenge to Mondrian's rule of horizontals and verticals, part of a quarrel over what universal harmony could mean. In the poster, the slant and point serve political address in a time of civil war: one side's shape breaks into the other's. The first argument concerns the visual order itself. The second asks a public to take a side. Shape gives you a starting clue, but the programme, the setting, and the audience tell you what the shape was for.",
+      "slideTitle": "Two diagonals, two arguments",
+      "slideBullets": [
+       "Van Doesburg's diagonal challenged Mondrian's orthogonal rule",
+       "Lissitzky's wedge takes a political side",
+       "Setting and audience decide what shapes mean"
+      ],
+      "sourceRefs": [
+       {
+        "source": "foster-2016",
+        "locator": "topic: de stijl: universal harmony to building — van Doesburg's elementarism reintroduced the diagonal against Mondrian's orthogonal rule"
+       },
+       {
+        "source": "lodder-1983",
+        "locator": "topic: constructivism: art into production — russian Constructivists including Alexander Rodchenko, Varvara Stepanova, and El Lissitzky"
+       }
+      ]
+     },
+     {
+      "beat": "15",
+      "narration": "When a programme says it will change everyday life, grade the evidence. The weakest support is the statement of intent, because anyone can announce a new society. A prototype is stronger: someone has worked out materials and construction. Still, a prototype designed for manufacture has not yet shown who bought it or used it. A bespoke interior shows that the ideas could be lived in, but perhaps only by a wealthy client. Objects that entered production, buildings that became housing, and designs that circulated in mass print carry the claim furthest. Even then, reaching people is different from improving their lives. So write two separate sentences: one saying how far the thing travelled, and another saying what you can actually show it changed.",
+      "slideTitle": "Grading the social promise",
+      "slideBullets": [
+       "Intent and prototypes are only early evidence",
+       "Bespoke interiors may reach only wealthy clients",
+       "Reach and actual improvement need separate proof"
+      ],
+      "sourceRefs": [
+       {
+        "source": "lodder-1983",
+        "locator": "topic: comparing the three programmes — all three claimed form could remake society"
+       },
+       {
+        "source": "foster-2016",
+        "locator": "topic: de stijl: universal harmony to building — de Stijl interiors for wealthy clients test the social claim"
+       }
+      ]
+     },
+     {
+      "beat": "16",
+      "narration": "Try the written comparison with two chairs, Breuer's and Rietveld's. Set up four questions and put them to both in the same order. Who made it, and in what workshop? Breuer's belongs to the Bauhaus setting of prototypes for industry; Rietveld's carries De Stijl relations into furniture. Who supported the programme? State, municipal, and licence income on one side, a journal and private clients on the other. How was it produced? One was meant for manufacture, the other stayed closer to bespoke cost. Who used it? Here, be honest about what you know, and do not invent a typical sitter. Then judge. A strong answer might say Breuer's chair states a clearer industrial ambition, while ambition alone does not prove wide access.",
+      "slideTitle": "Two chairs, four questions",
+      "slideBullets": [
+       "Ask both chairs identical questions, same order",
+       "Contrast industrial intent with bespoke cost",
+       "Admit gaps about users before judging"
+      ],
+      "sourceRefs": [
+       {
+        "source": "whitford-1984",
+        "locator": "topic: comparing the three programmes — patronage differs"
+       },
+       {
+        "source": "met-heilbrunn",
+        "locator": "topic: de stijl: universal harmony to building — gerrit Rietveld's Schröder House in Utrecht (1924) and Red"
+       }
+      ]
+     },
+     {
+      "beat": "17",
+      "narration": "Schlemmer's stage work raises a problem of evidence that a chair does not. You can describe a chair's tube and seat as an object. A performance happens in time and then ends. What reaches us here are photographs and reconstructions. A photograph can show how a costume reshaped a body against the space around it, but it holds only one instant. A reconstruction can restore movement, yet someone later had to make choices. So write \"the photograph shows\" or \"the reconstruction suggests,\" and you will claim no more than you can see.",
+      "slideTitle": "What survives of a performance",
+      "slideBullets": [
+       "Photographs freeze one instant of movement",
+       "Reconstructions involve later choices",
+       "Word claims to match the evidence"
+      ],
+      "sourceRefs": [
+       {
+        "source": "whitford-1984",
+        "locator": "topic: stage, typography, photography — bauhaus stage work by Oskar Schlemmer treated body, costume"
+       }
+      ]
+     },
+     {
+      "beat": "18",
+      "narration": "Your comparison does not need two similar objects. Try Breuer's chair against Lissitzky's Red Wedge poster. A chair asks to be sat in; a poster asks to be read and acted on. That difference changes what counts as success. For the chair, ask whether the prototype reached manufacture at a price its user could meet. For the poster, ask whom it addressed during civil war, including people still gaining literacy. Then name the backing: a school sustained by public support and industry licences on one side, revolutionary institutions on the other. Judge each promise on its own terms.",
+      "slideTitle": "Pairing a chair with a poster",
+      "slideBullets": [
+       "Sitting and reading are different uses",
+       "Match the success test to each object",
+       "Name the backing behind both"
+      ],
+      "sourceRefs": [
+       {
+        "source": "whitford-1984",
+        "locator": "topic: comparing the three programmes — patronage differs"
+       },
+       {
+        "source": "lodder-1983",
+        "locator": "topic: comparing the three programmes — all three claimed form could remake society"
+       }
+      ]
+     },
+     {
+      "beat": "19",
+      "narration": "Suppose an essay says that politics ended all three programmes. Split that sentence before you check it. For the Bauhaus, the founding and closure record gives you places and dates, ending in Berlin in 1933 under Nazi pressure. For Constructivism, the account of socialist realism supports marginalisation by the early 1930s, a process rather than one closing day. De Stijl does not fit the sentence as neatly: the limit raised here is harmony turning into luxury for wealthy clients. A date alone cannot prove a cause, and one programme's fate cannot stand in for another's.",
+      "slideTitle": "Did politics end all three?",
+      "slideBullets": [
+       "Bauhaus: dated closure under Nazi pressure",
+       "Constructivism: gradual marginalisation by state control",
+       "De Stijl's limit concerns luxury and clients"
+      ],
+      "sourceRefs": [
+       {
+        "source": "whitford-1984",
+        "locator": "topic: bauhaus: school, workshop, industry — when and where was the Bauhaus founded and closed"
+       },
+       {
+        "source": "golomstock-1990",
+        "locator": "topic: comparing the three programmes — nazi closure, Stalinist doctrine, and market luxury each bent"
+       }
+      ]
+     },
+     {
+      "beat": "20",
       "narration": "For your looking exercise, choose a Breuer chair, the Red and Blue Chair, or the Red Wedge poster. First, describe what you see without using the word modern. How do tube, fabric, plane, line, or color meet? Next, imagine using it. Would you sit, read, move through a room, or receive a political command? Then identify its maker, workshop or studio, patron, state, likely public, and later fate, marking anything you cannot establish. Finally, ask who could afford it and who would clean or maintain it. The takeaway: design makes social promises through form, but history asks who could carry out those promises, and for whom.",
       "slideTitle": "Look past the clean lines",
       "slideBullets": [
@@ -9542,6 +10786,12 @@
      "The Joseon Art Exhibition",
      "Media, nation, and gender",
      "Comparing four scenes, with limits",
+     "Reading the horse twice",
+     "Medium is not a verdict",
+     "Wash figure against ink horse",
+     "Three girls, one flat ground",
+     "Proving a double meaning",
+     "Don't call every frame colonial",
      "Looking exercise: map, then judge"
     ],
     "deepScript": [
@@ -9779,6 +11029,118 @@
      },
      {
       "beat": "14",
+      "narration": "Take Xu Beihong's galloping horse and read it in two passes. First, the medium: this is ink, with its long association with Chinese painting. Second, the body: muscles and structure are built with an attention to anatomy that academic drawing trains. If you stop after the first pass, you might call it traditional. Stop after the second, and you might call it Western. Both labels miss what is happening. The two are working together in one animal, for a painter who argued that disciplined drawing could serve national renewal. Be careful with the last step, though. The horse's energy invites a national reading, but your evidence for it comes from Xu's stated programme as much as from the gallop.",
+      "slideTitle": "Reading the horse twice",
+      "slideBullets": [
+       "Ink medium and academic anatomy work together",
+       "Neither traditional nor Western label suffices",
+       "National reading leans on Xu's stated programme"
+      ],
+      "sourceRefs": [
+       {
+        "source": "clark-modern-asian-1998",
+        "locator": "topic: china: realism, ink modernism, art schools — xu Beihong (1895-1953), trained in Paris, promoted academic drawing"
+       }
+      ]
+     },
+     {
+      "beat": "15",
+      "narration": "Can you tell a painter's politics from the tube or the inkstone? Try it and watch it fail. In British India, turning away from academic oil could answer colonial teaching. Yet Sher-Gil painted Indian village life in oil-trained, Paris-shaped terms. In Japan, oil entered through the state's own institutions, so choosing it did not mean submitting to a colonial ruler. In Korea, an ink landscape might assert a sense of place while also fitting a category set by the Japanese colonial exhibition. The same material shifts its meaning with the room it enters. Treat medium as a question to investigate: who taught it, who displayed it, and what choosing it answered there.",
+      "slideTitle": "Medium is not a verdict",
+      "slideBullets": [
+       "Oil meant different things in India, Japan",
+       "Korean ink landscape could carry double meanings",
+       "Ask who taught and displayed the medium"
+      ],
+      "sourceRefs": [
+       {
+        "source": "clark-modern-asian-1998",
+        "locator": "topic: negotiation, not copy — oil, ink, wash, and print each carried institutional histories"
+       },
+       {
+        "source": "pyun-woo-2022",
+        "locator": "topic: korea under colonial rule — colonial framing makes style evidence double"
+       }
+      ]
+     },
+     {
+      "beat": "16",
+      "narration": "For the written comparison, Bharat Mata and Xu's horse make a useful pair. Give each the same three moves. Name the setting: the Bengal School around Tagore, set against colonial art schooling, and Xu's campaign for academic training in Republican China. Name the choice: wash instead of heavy academic oil; ink joined to academic anatomy. Then show the transformation. Your verb matters here. Avoid saying either artist borrowed a style and stopped there. Say what was refused, what was kept, and what was remade. End with the contrast: one answers colonial rule through revival, the other seeks national strength partly through imported discipline. Both are inventions for a modern public.",
+      "slideTitle": "Wash figure against ink horse",
+      "slideBullets": [
+       "Give both works the same three moves",
+       "State what was refused, kept, and remade",
+       "Contrast colonial reply with national renewal"
+      ],
+      "sourceRefs": [
+       {
+        "source": "mitter-1994",
+        "locator": "topic: india: bengal school, academic oil, sher-gil — abanindranath Tagore (1871-1951) and the Bengal School developed wash painting"
+       },
+       {
+        "source": "clark-modern-asian-1998",
+        "locator": "topic: negotiation, not copy — what did Xu Beihong promote for China"
+       }
+      ]
+     },
+     {
+      "beat": "17",
+      "narration": "Stay with Sher-Gil's three seated girls and move slowly. Start with the posture: they sit, and no grand event carries them along. Then look behind them. The ground is flat, so it offers no deep room or distant view to wander into. Your eye returns to the figures and to the bright saris. Each choice can be linked to a claim: simplified form comes from a modernist training, while the subject is Indian village life. Describe that meeting on the canvas itself, and you will not need to call the picture half European.",
+      "slideTitle": "Three girls, one flat ground",
+      "slideBullets": [
+       "Seated poses, no grand event",
+       "Flat ground keeps attention on figures",
+       "Paris training serves an Indian subject"
+      ],
+      "sourceRefs": [
+       {
+        "source": "mitter-2007",
+        "locator": "topic: india: bengal school, academic oil, sher-gil — amrita Sher-Gil (1913-41), trained in Paris, painted Indian village women"
+       }
+      ]
+     },
+     {
+      "beat": "18",
+      "narration": "The claim that a Korean landscape could mean two things needs two separate supports. One concerns the category: the Joseon Art Exhibition, from 1922, sorted work into Eastern and Western painting under colonial rule. That can show how a picture was classed. It cannot show that the painter meant to assert Korean place. For that, you need something about the particular work, its subject or its reception. A mismatch would be an essay that reads resistance from the ink alone, or reads obedience from the fact of entry. Say which half you can support.",
+      "slideTitle": "Proving a double meaning",
+      "slideBullets": [
+       "Category evidence shows how work was classed",
+       "Intent needs evidence about the particular work",
+       "Neither ink nor entry settles politics"
+      ],
+      "sourceRefs": [
+       {
+        "source": "pyun-woo-2022",
+        "locator": "topic: korea under colonial rule — colonial framing makes style evidence double"
+       },
+       {
+        "source": "pyun-woo-2022",
+        "locator": "topic: korea under colonial rule — joseon Art Exhibition, founded 1922, structured careers and categories"
+       }
+      ]
+     },
+     {
+      "beat": "19",
+      "narration": "One slip can sink a comparison essay: writing \"colonial\" over every scene. If you pair an Indian work with a Japanese one, the frames differ. In British India, a colonial administration ran art schooling in oil and academic drawing. In Meiji Japan, the country's own state imported oil painting and exhibition systems, and that state was itself becoming imperial. So a painter working in yōga was not answering a foreign ruler in the same way. State the frame for each side in its own sentence before you compare the choice of medium.",
+      "slideTitle": "Don't call every frame colonial",
+      "slideBullets": [
+       "India: schooling under British administration",
+       "Japan: its own state imported methods",
+       "State each frame before comparing medium"
+      ],
+      "sourceRefs": [
+       {
+        "source": "clark-modern-asian-1998",
+        "locator": "topic: japan: yōga, nihonga, and the state exhibition — meiji Japan imported oil painting, art schools, and exhibition systems"
+       },
+       {
+        "source": "mitter-1994",
+        "locator": "topic: india: bengal school, academic oil, sher-gil — art schools in Bombay, Calcutta, and Madras taught academic drawing"
+       }
+      ]
+     },
+     {
+      "beat": "20",
       "narration": "Finish with a looking exercise. Choose one work from this unit and first describe only what you see: medium, edges, color, space, and the figure or landscape. Next, map it. Which school trained the artist? Which exhibition hall, journal office, or patron made it visible? Which port or railway carried artists and materials? Then ask who the intended public was and what pressure shaped the choice of style. Finally, pair it with a work from another city and explain one similarity and one institutional difference. If you can do that, you can read Bengal School, yōga, nihonga, and Chinese and Korean modern painting as negotiations made under unequal power, not as copies.",
       "slideTitle": "Looking exercise: map, then judge",
       "slideBullets": [
@@ -10428,6 +11790,12 @@
      "Heritage versus primitivist borrowing",
      "Women and the work of institutions",
      "One frame, four kinds of address",
+     "Could that centre have taught him?",
+     "An idea is not a key",
+     "Library mural meets granite monument",
+     "Reading a journal cover whole",
+     "Sphinx and woman as a pair",
+     "Canvas and journal, separate constraints",
      "Looking exercise: compare address"
     ],
     "deepScript": [
@@ -10681,6 +12049,118 @@
      },
      {
       "beat": "14",
+      "narration": "Dates can quietly wreck a good argument. Suppose someone writes that Gerard Sekoto's township paintings grew out of South Africa's Black art centres. It sounds reasonable, since both concern Black artists under racial restriction. Now check the order. Sekoto left for exile in 1947. Polly Street began around 1949, and Rorke's Drift in the early 1960s. Neither can account for the pictures he made before leaving. What you can say is that he painted Sophiatown and township life under segregation, where exhibition, sale, and movement rights were unequal. Use this habit across the unit. Before an institution explains a work, confirm that it was there, that the artist could reach it, and that you have evidence of the link.",
+      "slideTitle": "Could that centre have taught him?",
+      "slideBullets": [
+       "Sekoto left before either art centre opened",
+       "Segregation, not later centres, frames early work",
+       "Confirm existence, access, and evidence of links"
+      ],
+      "sourceRefs": [
+       {
+        "source": "visona-2008",
+        "locator": "topic: south africa: sekoto, segregation, and later art centres — polly Street (from about 1949) and later Rorke's Drift (founded"
+       },
+       {
+        "source": "visona-2008",
+        "locator": "topic: south africa: sekoto, segregation, and later art centres — gerard Sekoto (1913-93) painted Sophiatown and township life in expressive"
+       }
+      ]
+     },
+     {
+      "beat": "15",
+      "narration": "A manifesto-like idea is tempting to use as a master key. Locke called for Black art drawing on African heritage; Négritude affirmed Black cultural value. Neither lets you read every Black artist's work as carrying out that call. Artists could adopt Locke's programme, revise it, or refuse it. Négritude drew charges of essentialism, meaning the worry that it fixed Blackness as one unchanging nature, and it drew gender critiques too. Those arguments belong beside its anti-colonial force. So when you connect a work to an idea, show the join. Point to a journal, a shared network, a subject, or a formal decision. Without one, say the work and the idea addressed related questions, and leave it there.",
+      "slideTitle": "An idea is not a key",
+      "slideBullets": [
+       "Artists adopted, revised, or refused Locke's programme",
+       "Essentialism and gender critiques belong in view",
+       "Show the link, or claim only kinship"
+      ],
+      "sourceRefs": [
+       {
+        "source": "hassan-1999",
+        "locator": "topic: négritude and paris — négritude was debated from the start"
+       },
+       {
+        "source": "powell-2008",
+        "locator": "topic: harlem renaissance: image and publishing — alain Locke's The New Negro (1925) argued for Black art"
+       }
+      ]
+     },
+     {
+      "beat": "16",
+      "narration": "Here is one route through the practice essay: pair Douglas's Aspects of Negro Life with Mokhtar's Egypt's Awakening. Open each paragraph with place and public, a library setting in Harlem and a national monument in Egypt. Then state the constraint precisely: racial exclusion in the United States for one; for the other, a history of British occupation leading into a contested question of national identity after 1922. Next, read form. Flat silhouettes and circles of light carry a story of migration and history. Carved granite gathers a sphinx and a standing woman into one public body. In your comparison, notice that both make heritage active in the present, but one speaks of diaspora memory and the other of nationhood on home ground.",
+      "slideTitle": "Library mural meets granite monument",
+      "slideBullets": [
+       "Pair place and public before reading form",
+       "State each constraint with its own history",
+       "Compare diaspora memory with nationhood at home"
+      ],
+      "sourceRefs": [
+       {
+        "source": "powell-2008",
+        "locator": "topic: harlem renaissance: image and publishing — aaron Douglas (1899-1979) developed silhouetted, flattened murals joining African, Egyptian"
+       },
+       {
+        "source": "hassan-1999",
+        "locator": "topic: egypt: mokhtar and national sculpture — mahmoud Mokhtar (1891-1934), trained in Cairo and Paris, carved Egypt's"
+       }
+      ]
+     },
+     {
+      "beat": "17",
+      "narration": "Take a magazine cover with bold silhouetted figures and lettering, and read it as one designed surface. A silhouette drops facial detail, so you notice outline, stance and gesture first. The lettering names the publication and competes with the figures for your eye. Ask which you catch first, and how the other changes it. Then remember where this object goes. A cover can be held, passed along and read beside essays, fiction and political argument. Its claim about Black modern life reaches people who may never stand before a mural.",
+      "slideTitle": "Reading a journal cover whole",
+      "slideBullets": [
+       "Silhouette puts outline and gesture first",
+       "Lettering and figures share your attention",
+       "The object travels between readers"
+      ],
+      "sourceRefs": [
+       {
+        "source": "powell-1997",
+        "locator": "topic: harlem renaissance: image and publishing — the Harlem Renaissance joined visual art to journals such"
+       }
+      ]
+     },
+     {
+      "beat": "18",
+      "narration": "Mokhtar's monument rewards the same patience. You have two presences: a sphinx-like figure and a standing woman. One recalls pharaonic antiquity; the other rises upright beside it. Before deciding what they mean, notice that the meaning depends on the pair. Take away the sphinx-like form and much of the ancient claim goes with it. Take away the woman and the sense of a present rising is harder to argue. The granite and the public setting add weight and permanence. Your reading of national awakening should rest on those relations, not on the title alone.",
+      "slideTitle": "Sphinx and woman as a pair",
+      "slideBullets": [
+       "Ancient form stands beside upright woman",
+       "Meaning depends on both figures together",
+       "Argue from relations, not title alone"
+      ],
+      "sourceRefs": [
+       {
+        "source": "hassan-1999",
+        "locator": "topic: egypt: mokhtar and national sculpture — mahmoud Mokhtar (1891-1934), trained in Cairo and Paris, carved Egypt's"
+       }
+      ]
+     },
+     {
+      "beat": "19",
+      "narration": "The practice essay also works with a Sekoto township painting and a Harlem journal image. Here the temptation is to write \"racism\" once and let it cover both. Be exact. For Sekoto, the constraint is segregation, with unequal rights to exhibit, sell and move. For the journal, describe a Black public being addressed through publishing in a society that excluded it. Then compare form: expressive colour on one side, whatever your chosen print actually does on the other. If you cannot identify a particular work, say so, and keep your claims general.",
+      "slideTitle": "Canvas and journal, separate constraints",
+      "slideBullets": [
+       "Sekoto: unequal exhibition, sale and movement",
+       "Journal: publishing addressed to Black readers",
+       "Keep claims as specific as your work"
+      ],
+      "sourceRefs": [
+       {
+        "source": "visona-2008",
+        "locator": "topic: south africa: sekoto, segregation, and later art centres — white modernist groups and Black artists faced unequal exhibition, sale"
+       },
+       {
+        "source": "visona-2008",
+        "locator": "topic: south africa: sekoto, segregation, and later art centres — gerard Sekoto (1913-93) painted Sophiatown and township life in expressive"
+       }
+      ]
+     },
+     {
+      "beat": "20",
       "narration": "For a looking exercise, choose two works or visual forms from different scenes. Describe each before interpreting it: outline, color, scale, material, setting, and arrangement of figures. Then identify its institution and address. Was it meant for readers of a journal, visitors to a library, people in a city square, or neighbors and buyers? Ask what constraints affected access and what idea of heritage or nation it advances. Finally, explain one shared question and one crucial difference. The aim is to place Harlem, Négritude, Egyptian modernism, and South African modernism together without making them the same. A common frame should sharpen distinctions, not make them disappear from view.",
       "slideTitle": "Looking exercise: compare address",
       "slideBullets": [
@@ -11335,6 +12815,12 @@
      "Women, teams, and mural labor",
      "Contested walls, traveling prints",
      "Compare conditions before comparing symbols",
+     "Climbing versus looking up",
+     "Devouring is not refusing",
+     "Pairing Rivera with Tarsila",
+     "The hands behind one signature",
+     "Layers in the Rockefeller case",
+     "Mexico beside the Andes",
      "Stand where the first public stood"
     ],
     "deepScript": [
@@ -11572,6 +13058,122 @@
      },
      {
       "beat": "14",
+      "narration": "Put the two Mexican walls to work on the same passer-by. On Rivera's stairwell, your body does some of the reading. As you climb, one crowded band gives way to another, so history feels like something you move through, with a direction. Under Orozco's dome, picture yourself looking up at a single figure ringed by flames. Is this a hero to follow, a warning, or a question? The fire alone won't settle that. What you can argue is that the composition holds you on a crisis where Rivera leads you along a sequence. Both are public walls. They ask for different kinds of trust.",
+      "slideTitle": "Climbing versus looking up",
+      "slideBullets": [
+       "Rivera's bands unfold as the viewer moves",
+       "Orozco's flames hold attention on a crisis",
+       "Shared public setting, different demands on trust"
+      ],
+      "sourceRefs": [
+       {
+        "source": "folgerait-1998",
+        "locator": "topic: mexican muralism: state walls after revolution — rivera's National Palace and Secretariat of Education murals narrated Mexican"
+       },
+       {
+        "source": "ades-1989",
+        "locator": "topic: mexican muralism: state walls after revolution — orozco's murals in Guadalajara and elsewhere turned darker and more"
+       }
+      ]
+     },
+     {
+      "beat": "15",
+      "narration": "A tempting mistake is to hear \"Brazilian modernity\" and assume it means shutting Europe out. Anthropophagy proposed something stranger: swallow European culture and turn it into strength of your own. So when you spot simplified modernist form in Abaporu, that borrowing doesn't count against its Brazilian claim. It is part of the claim. A second mistake runs the other way. A national emblem is not automatically a national public. Abaporu is a painting from 1928, later raised to emblem status, and you shouldn't give it the daily audience of a school wall. Ask who saw it then, and keep that apart from who has seen it since.",
+      "slideTitle": "Devouring is not refusing",
+      "slideBullets": [
+       "Anthropophagy absorbs European culture rather than excluding it",
+       "Borrowed form can carry a Brazilian claim",
+       "Later emblem status differs from first audience"
+      ],
+      "sourceRefs": [
+       {
+        "source": "harrison-wood-1900",
+        "locator": "topic: brazil: modern art week and tarsila — oswald de Andrade's 1928 Anthropophagic Manifesto proposed devouring European culture"
+       },
+       {
+        "source": "ades-1989",
+        "locator": "topic: brazil: modern art week and tarsila — tarsila do Amaral (1886-1973) painted Brazilian landscape and figure"
+       }
+      ]
+     },
+     {
+      "beat": "16",
+      "narration": "Suppose you pair Rivera's National Palace history with Abaporu for your four hundred words. Give each work its facts first. For Rivera, name the state as patron, the palace wall as site, and a broad passing public. For Tarsila, name the painter and the date, then describe the modernist circle and its elite backing with care, without inventing a commission for this canvas. Next, run the control test on Rivera: Indigenous ancestors appear, but who could answer back? Be equally exact about Brazil. Don't assign Abaporu an Indigenous or Afro-diasporic meaning just because the assignment asks about reference. End with a judgement in which neither country sets the standard for the other.",
+      "slideTitle": "Pairing Rivera with Tarsila",
+      "slideBullets": [
+       "Give patron, site and public for each work",
+       "Never invent a commission to balance columns",
+       "Judge without making either country the standard"
+      ],
+      "sourceRefs": [
+       {
+        "source": "coffey-2012",
+        "locator": "topic: brazil: modern art week and tarsila — symbolic inclusion versus control"
+       },
+       {
+        "source": "ades-1989",
+        "locator": "topic: brazil: modern art week and tarsila — tarsila do Amaral (1886-1973) painted Brazilian landscape and figure"
+       }
+      ]
+     },
+     {
+      "beat": "17",
+      "narration": "Before you write \"Rivera painted this,\" picture the work of getting paint onto a stairwell. Someone had to put up scaffolds. Plasterers had to prepare the surface. Assistants had to help across an area far larger than a canvas. The technique, fresco or encaustic, set conditions on how the painting could proceed. The wall itself fixed the shape of the field, with the stairs deciding where a viewer could stand. A named artist still matters for the design and the argument. Your sentence is simply more accurate when it leaves room for the team.",
+      "slideTitle": "The hands behind one signature",
+      "slideBullets": [
+       "Scaffolds and plaster come before paint",
+       "Technique sets conditions on the work",
+       "Credit design while acknowledging the team"
+      ],
+      "sourceRefs": [
+       {
+        "source": "folgerait-1998",
+        "locator": "topic: women, labour, and the mural's public — mural labour was collective"
+       }
+      ]
+     },
+     {
+      "beat": "18",
+      "narration": "Check the Rockefeller Center story in layers. First, the event: Rivera painted a mural in New York in 1933 and 1934, and it was destroyed. Second, the trigger: a dispute over a portrait of Lenin. Third, the meaning you draw: walls are contested political surfaces. The first two are matters for the record of the case. The third is an interpretation built on them. A mismatch would be saying that the Mexican state destroyed it, or treating one New York dispute as proof of how every ministry wall in Mexico was handled.",
+      "slideTitle": "Layers in the Rockefeller case",
+      "slideBullets": [
+       "Event: painted 1933–34, then destroyed",
+       "Trigger: dispute over Lenin's portrait",
+       "One case cannot describe every wall"
+      ],
+      "sourceRefs": [
+       {
+        "source": "coffey-2012",
+        "locator": "topic: mexican muralism: state walls after revolution — what happened to Rivera's Rockefeller mural"
+       },
+       {
+        "source": "coffey-2012",
+        "locator": "topic: women, labour, and the mural's public — damage, whitewashing, and relocation, including Rivera's destroyed Rockefeller Center mural"
+       }
+      ]
+     },
+     {
+      "beat": "19",
+      "narration": "An Andean pairing makes a strong essay because both sides claim the Indigenous past or present for a nation. Set a Rivera wall beside the indigenista painting associated with José Sabogal. On one side, a state commission and people passing a public building. On the other, a Lima exhibition public viewing Andean people and landscape as national essence. Now apply the control test to each. Who commissioned or promoted the image? Who painted it? Could the people shown reply? If the material gives you no answer, write that down instead of assuming consent.",
+      "slideTitle": "Mexico beside the Andes",
+      "slideBullets": [
+       "State wall versus Lima exhibition public",
+       "Ask who commissioned, painted, could reply",
+       "Record gaps rather than assuming consent"
+      ],
+      "sourceRefs": [
+       {
+        "source": "ades-1989",
+        "locator": "topic: indigenous past, living indigenous people — peruvian painter José Sabogal and the indigenista school pictured Andean"
+       },
+       {
+        "source": "coffey-2012",
+        "locator": "topic: brazil: modern art week and tarsila — symbolic inclusion versus control"
+       }
+      ]
+     },
+     {
+      "beat": "20",
       "narration": "Finish with a looking exercise. Choose one work and stand, in imagination, where its first public stood. For Rivera's National Palace history, ask what you would meet as you move past, which figures organize your attention, and what future the arrangement implies. For Abaporu, ask who encounters a canvas and how that differs from passing a government wall. For an indigenista picture, ask who is pictured and who had a voice in making or commissioning it. Then write one sentence naming patron, surface, and public, and a second naming who is missing. The takeaway is this: a nation is not simply reflected in these images. It is argued there, by particular people, for particular viewers.",
       "slideTitle": "Stand where the first public stood",
       "slideBullets": [
@@ -12201,6 +13803,12 @@
      "Collecting, provenance, and claims",
      "Authenticity tests versus protocol",
      "Shared pressures, distinct obligations",
+     "Describing dancers without overreaching",
+     "School frame, iwi purpose",
+     "Writing the Namatjira answer",
+     "When you see only pattern",
+     "What the dates can settle",
+     "Cleared is not permitted",
      "Three columns, one protocol"
     ],
     "deepScript": [
@@ -12430,6 +14038,126 @@
      },
      {
       "beat": "14",
+      "narration": "Try a disciplined description of a flat-style painting showing dancers in regalia. You can say that the figures are painted on paper, that the colour lies flat, and that detail gathers in what the dancers wear. You can say it belongs to a period when such work reached exhibitions and tourist buyers. Then you reach a line. What does a particular gesture mean? Which ceremony is this, and what happens before or after it? A confident guess would be worse than silence. The painter chose what to put on paper, and that choice does not hand you the rest. Write down what you can see, what a published community or artist voice supports, and what you are leaving unexplained. That third list is part of good analysis. It shows you know where your permission ends.",
+      "slideTitle": "Describing dancers without overreaching",
+      "slideBullets": [
+       "Separate visible form from ceremonial meaning",
+       "A painted scene does not grant full explanation",
+       "Record deliberately what you leave unexplained"
+      ],
+      "sourceRefs": [
+       {
+        "source": "berlo-phillips-2014",
+        "locator": "topic: native north america: studio, market, assertion — flat-style painting by Kiowa, Pueblo, and other Native artists"
+       },
+       {
+        "source": "morphy-1998",
+        "locator": "topic: protocol, authenticity, and evidence — protocol screens apply before image use"
+       }
+      ]
+     },
+     {
+      "beat": "15",
+      "narration": "Here is a harder case. Imagine a carver trained at a school that the state set up around its own idea of tradition. Is the resulting work simply the state's version of Māori art? That conclusion moves too fast. The frame tells you about the institution. It doesn't tell you what an iwi asked for, or what the finished work does inside a wharenui. The opposite shortcut fails too: carved ancestors alone don't prove that every choice was resistance. For continuity, you might point to genealogy carried in the form and masters training successors. For resistance, you need something that shows a pressure being answered, such as a link to land claims or political movements. One kind of evidence can't do both jobs automatically.",
+      "slideTitle": "School frame, iwi purpose",
+      "slideBullets": [
+       "State framing does not decide a work's purpose",
+       "Continuity and resistance need different evidence",
+       "Ask what the iwi wanted the carving to do"
+      ],
+      "sourceRefs": [
+       {
+        "source": "skinner-2008",
+        "locator": "topic: māori art: wharenui, carving, art school — the Rotorua School of Māori Arts and Crafts, opened 1927"
+       },
+       {
+        "source": "berlo-phillips-2014",
+        "locator": "topic: protocol, authenticity, and evidence — adaptation, resistance, and continuity can coexist in one work"
+       }
+      ]
+     },
+     {
+      "beat": "16",
+      "narration": "Suppose you choose Namatjira for the written task. Open with the person and place: an Arrernte painter working with the country of Central Australia. The prompt also asks for a kin or place obligation. Here, be careful. A landscape shows you a place, but it doesn't by itself tell you what the painter owed to it. Say what your evidence establishes and name what you would still need from Arrernte voices. For restriction, describe the Northern Territory controls and the late date of citizenship. For market, follow the tour sales and white patronage, and ask who gained, without supplying figures you don't have. Apply protocol to your own explanation of the sites. Then judge. You might argue that watercolour shows adaptation, while asking for further evidence before calling a particular painting resistance.",
+      "slideTitle": "Writing the Namatjira answer",
+      "slideBullets": [
+       "Admit what the landscape cannot show about obligation",
+       "Link restriction to market and patronage",
+       "Claim resistance only with supporting evidence"
+      ],
+      "sourceRefs": [
+       {
+        "source": "morphy-1998",
+        "locator": "topic: aboriginal australia: namatjira and beyond — hermannsburg mission training, tour sales, and white patronage structured Namatjira's"
+       },
+       {
+        "source": "morphy-1998",
+        "locator": "topic: aboriginal australia: namatjira and beyond — albert Namatjira (1902-59), an Arrernte painter, made watercolour landscapes"
+       }
+      ]
+     },
+     {
+      "beat": "17",
+      "narration": "Picture yourself inside a meeting house, facing carved ancestral figures and painted patterns. Your first instinct may be to admire rhythm and repetition. Keep that observation, but label it as yours. For community viewers, form can carry genealogy, rank and place, and the same caution applies to Pacific barkcloth or tattoo. Not being able to read a design doesn't show that it's empty. It also gives you no licence to guess. Write what you see, then name who could explain it.",
+      "slideTitle": "When you see only pattern",
+      "slideBullets": [
+       "Label your own observations as yours",
+       "Form can carry genealogy, rank, place",
+       "Unreadable to you does not mean empty"
+      ],
+      "sourceRefs": [
+       {
+        "source": "thomas-1995",
+        "locator": "topic: pacific: mission, plantation, tourist market — genealogy, rank, and place remain legible in form for community"
+       },
+       {
+        "source": "skinner-2008",
+        "locator": "topic: protocol, authenticity, and evidence — why is a wharenui carving not decoration alone"
+       }
+      ]
+     },
+     {
+      "beat": "18",
+      "narration": "Take the sentence, \"Namatjira's success made him free.\" How would you test it? The record in this lesson gives you dates and conditions: born in 1902, restricted under Northern Territory rules, granted citizenship in 1957, dead in 1959. Those facts are enough to defeat a claim of lifelong freedom. They can't tell you what Namatjira felt, or what any particular painting meant to them. A sales record would show demand, not equality. Match each claim to evidence able to carry it.",
+      "slideTitle": "What the dates can settle",
+      "slideBullets": [
+       "Citizenship in 1957 tests claims of freedom",
+       "Dates cannot reveal feeling or meaning",
+       "Sales show demand, not equality"
+      ],
+      "sourceRefs": [
+       {
+        "source": "morphy-1998",
+        "locator": "topic: aboriginal australia: namatjira and beyond — albert Namatjira (1902-59), an Arrernte painter, made watercolour landscapes"
+       },
+       {
+        "source": "morphy-1998",
+        "locator": "topic: aboriginal australia: namatjira and beyond — hermannsburg mission training, tour sales, and white patronage structured Namatjira's"
+       }
+      ]
+     },
+     {
+      "beat": "19",
+      "narration": "Now consider a boundary case. Suppose an image is cleared: no copyright obstacle stands in your way, and a museum file is ready to use. If it shows funerary, gender-restricted or community-held knowledge, you may still need to withhold it. Copyright answers one legal question. Protocol asks whether you should show or explain this at all. An old label from a dealer or collector can't grant that permission. When you leave an image out, say so plainly, and treat the gap as a considered decision.",
+      "slideTitle": "Cleared is not permitted",
+      "slideBullets": [
+       "Copyright and protocol answer different questions",
+       "Dealer labels cannot grant permission",
+       "State openly when you withhold an image"
+      ],
+      "sourceRefs": [
+       {
+        "source": "morphy-1998",
+        "locator": "topic: protocol, authenticity, and evidence — protocol screens apply before image use"
+       },
+       {
+        "source": "morphy-1998",
+        "locator": "topic: māori art: wharenui, carving, art school — when must a cleared image still be withheld"
+       }
+      ]
+     },
+     {
+      "beat": "20",
       "narration": "For your looking exercise, choose one example from this lesson and begin with permission. Ask what may be shown and explained, and who has said so. If the answer is unclear, work from a general description and leave restricted meanings alone. Next, make three columns labeled adaptation, resistance, and continuity. Under each, record only what you can support: a material, a training history, a patron, a law, or a published statement shared with consent. Then name the protocol that governs your own viewing. The takeaway is that these artists made modern work within pressures and obligations at once. Market success was not freedom, and adaptation was not surrender.",
       "slideTitle": "Three columns, one protocol",
       "slideBullets": [
@@ -12511,7 +14239,7 @@
     "photography-invention-global-portrait-studio",
     "dada-surrealism-anti-art-dream-exile"
    ],
-   "outcome": "Analyse Heartfield, Rodchenko, and FSA documentary as image politics, separating caption, crop, sequence, and distribution.",
+   "outcome": "Analyse Heartfield, Rodchenko, and FSA documentary as image politics, separating caption, crop, sequence, and distribution, and film montage and newsreel.",
    "entry": "A magazine page can argue faster than a painting. Between the wars, photographs filled illustrated papers, posters, and newsreels. Artists and governments learned to crop, caption, sequence, and repeat images until a claim felt obvious. John Heartfield cut photographs into anti-fascist montages for a workers' magazine. Alexander Rodchenko tilted the camera, shot from above and below, and designed posters for Soviet literacy and cinema. In the United States, Farm Security Administration photographers documented drought, migration, and poverty for a New Deal agency that needed public support. Each case used truth claims. Each was staged, selected, and captioned. Film added movement and sound: Soviet montage, German expressionist sets, and documentary newsreel taught publics how to feel about crowds, machines, and enemies. Look at the edges. What was cropped out? Who wrote the caption? Where did the image appear, and who paid for printing? A famous photograph is often the survivor of a contact sheet, a file, and an editor's choice. This unit reads mass images as arguments with distribution systems, not as windows that happen to have frames. Keep a pencil on the caption. Underline who is named, who is typed, and what verb does the arguing. Then imagine the same photograph with a rival caption in a rival paper. If the claim flips, you have found the editorial work, and you can describe it precisely instead of trusting the surface.",
    "study": [
     {
@@ -13077,6 +14805,12 @@
      "Separate the editorial stages",
      "Who enters the file",
      "Three image politics compared",
+     "One surface or two shots",
+     "Free to use, still edited",
+     "Drafting the Migrant Mother case",
+     "One montage, three encounters",
+     "Plain light, chosen subject",
+     "Matching records to claims",
      "Your rival-caption exercise"
     ],
     "deepScript": [
@@ -13318,6 +15052,126 @@
      },
      {
       "beat": "14",
+      "narration": "Heartfield and Eisenstein both make meaning by putting things together, so it helps to ask where the joining happens. In a printed montage, the parts share one surface. Your eye can travel from the speaking figure to the coins in the throat and back again, checking the join as long as you like. In film, one shot replaces another. The collision happens across time, and the editor decides how long you get. So don't describe a film sequence as a moving poster. For a still montage, write about placement, scale, and caption. For a sequence, write about order, timing, and what the second shot does to your memory of the first.",
+      "slideTitle": "One surface or two shots",
+      "slideBullets": [
+       "Printed montage lets the eye revisit joins",
+       "Film collision unfolds in controlled time",
+       "Analyse placement for stills, order for sequences"
+      ],
+      "sourceRefs": [
+       {
+        "source": "foster-2016",
+        "locator": "topic: film: montage, set, newsreel — soviet filmmakers including Eisenstein theorised montage editing, where collision"
+       },
+       {
+        "source": "evans-1992",
+        "locator": "topic: heartfield: montage against fascism — his montages reused recognisable press photographs, scaled and combined"
+       }
+      ]
+     },
+     {
+      "beat": "15",
+      "narration": "Here is an easy slip. You meet the same government photograph again and again, learn that it is generally free to reuse, and start to treat it as the neutral record. Those are separate matters. Public domain status tells you about rights. It says nothing about how the frame was chosen or whether a new caption is fair. Free circulation can also give one picture many later settings, each able to lean on it differently. Check the chain. What did the file caption say? What does this later page say? Who is presenting it now? A familiar image may be the one whose editing you've stopped noticing.",
+      "slideTitle": "Free to use, still edited",
+      "slideBullets": [
+       "Public domain concerns rights, not truth",
+       "Each reuse can add a different claim",
+       "Compare file caption with later caption"
+      ],
+      "sourceRefs": [
+       {
+        "source": "marien-2014",
+        "locator": "topic: fsa documentary: state file and public persuasion — fSA images are US government works, generally public domain"
+       },
+       {
+        "source": "curtis-1989",
+        "locator": "topic: reading mass images — documentary truth claims need staging and selection disclosed, not assumed"
+       }
+      ]
+     },
+     {
+      "beat": "16",
+      "narration": "For the written analysis, Migrant Mother gives you a manageable route. Begin with the source, one frame among several in Lange's sequence. Name the Farm Security Administration as the agency behind it, and Stryker's unit as the place where captions and files were shaped. Then state the claim in your own sentence, perhaps that rural poverty deserves public concern and government attention. Tie that claim to something visible: the hand at the chin, the children turned away. For what editing hides, stay with what you can show. Choosing one frame pushes the alternatives out of view. Unless you've examined them, don't say what they prove. And specify which printing or reuse you mean, because your venue has to be a real one.",
+      "slideTitle": "Drafting the Migrant Mother case",
+      "slideBullets": [
+       "Name agency and editorial unit",
+       "Anchor the claim in visible gesture",
+       "Specify one actual venue or reuse"
+      ],
+      "sourceRefs": [
+       {
+        "source": "trachtenberg-1989",
+        "locator": "topic: fsa documentary: state file and public persuasion — lange's Migrant Mother (1936) became an icon through cropping, caption"
+       },
+       {
+        "source": "curtis-1989",
+        "locator": "topic: fsa documentary: state file and public persuasion — stryker's shooting scripts, caption editing, and file selection shaped"
+       }
+      ]
+     },
+     {
+      "beat": "17",
+      "narration": "Follow one Heartfield montage as it moves. On a newsstand in the AIZ, it meets a working-class reader who may give it only seconds, surrounded by rival headlines. After 1933, with production in exile in Prague and later London, a smuggled copy carries a different charge, because holding it can be risky. Hung in an exhibition, the same design invites slow inspection from people who chose to come. The joins haven't changed. The reader, the danger and the time for looking have, so name which encounter you mean.",
+      "slideTitle": "One montage, three encounters",
+      "slideBullets": [
+       "Newsstand copy read in seconds",
+       "Smuggled print carries risk",
+       "Exhibition viewers chose to look slowly"
+      ],
+      "sourceRefs": [
+       {
+        "source": "evans-1992",
+        "locator": "topic: heartfield: montage against fascism — exile in Prague and London after 1933 changed printing, audience"
+       },
+       {
+        "source": "evans-1992",
+        "locator": "topic: reading mass images — distribution is evidence"
+       }
+      ]
+     },
+     {
+      "beat": "18",
+      "narration": "Look at an FSA picture of a rural family or worker in available light. The plain lighting can feel like proof that nobody arranged anything. Check that feeling. Ask where the camera stood, what the frame includes, and which gestures or belongings draw your sympathy. Then ask who might seem deserving of help when pictured this way, and who might never have been photographed or filed at all. Race and gender belong in that question. Your eye can describe the one frame; it can't recover the missing ones.",
+      "slideTitle": "Plain light, chosen subject",
+      "slideBullets": [
+       "Natural-looking light does not prove no arrangement",
+       "Notice what draws your sympathy",
+       "Ask who never entered the file"
+      ],
+      "sourceRefs": [
+       {
+        "source": "powell-1997",
+        "locator": "topic: reading mass images — race and gender structure who photographed, who was pictured"
+       },
+       {
+        "source": "curtis-1989",
+        "locator": "topic: reading mass images — documentary truth claims need staging and selection disclosed, not assumed"
+       }
+      ]
+     },
+     {
+      "beat": "19",
+      "narration": "Suppose someone says Migrant Mother was the only picture Lange could have made. A contact sequence is the evidence to reach for, since it shows other frames and choices. It can refute that claim. It can't, by itself, tell you why one frame travelled furthest. For that you'd follow crops, captions and repeated printings. A claim that Stryker steered the subject calls for shooting scripts, edited captions or file decisions. Finding a script wouldn't prove every frame obeyed it. Keep each conclusion as narrow as its record.",
+      "slideTitle": "Matching records to claims",
+      "slideBullets": [
+       "Contact sequences reveal other frames",
+       "Crops and captions explain circulation",
+       "A script does not prove obedience"
+      ],
+      "sourceRefs": [
+       {
+        "source": "trachtenberg-1989",
+        "locator": "topic: fsa documentary: state file and public persuasion — lange's Migrant Mother (1936) became an icon through cropping, caption"
+       },
+       {
+        "source": "curtis-1989",
+        "locator": "topic: fsa documentary: state file and public persuasion — stryker's shooting scripts, caption editing, and file selection shaped"
+       }
+      ]
+     },
+     {
+      "beat": "20",
       "narration": "Now try the exercise. Choose one reproduced press or documentary photograph and keep a pencil on its caption. First, describe only what is visible. Second, look at the edges and ask what the frame may exclude. Third, underline who is named, who is typed, and which verb does the arguing. Fourth, write a rival caption for a rival paper. If the claim flips, you have located editorial work you can describe precisely. Finally, record the venue, the payer, and any later reuse, and say plainly where you do not know. That is the takeaway: analyze image politics by separating caption, crop, sequence, and distribution, then judging how they work together.",
       "slideTitle": "Your rival-caption exercise",
       "slideBullets": [
@@ -13960,6 +15814,12 @@
      "Making under mortal risk",
      "Complicity, restitution, and labels",
      "Systems, answers, and limits",
+     "When styles look alike",
+     "Two labels for Guernica",
+     "Purge and departure in one essay",
+     "Reading the wall first",
+     "Compliance is not a confession",
+     "The six-year gap",
      "Write a responsible label"
     ],
     "deepScript": [
@@ -14189,6 +16049,126 @@
      },
      {
       "beat": "14",
+      "narration": "Suppose someone shows you a heroic figure painted in a clear academic manner and asks which regime made it. Pause before answering. Nazi approval and socialist realism could both reward heroic, readable bodies. The resemblance is worth noticing, but it doesn't make the systems identical. Look for the doctrine, the subject, the commissioning body, and the means of enforcement. Now reverse the problem. You find a modernist design from Fascist Italy. Does its modern look make it an act of defiance? No, because the regime itself could use modernism. In both cases style gives you a lead. The paperwork of patronage, the venue, and the consequences of refusal are what let you follow it.",
+      "slideTitle": "When styles look alike",
+      "slideBullets": [
+       "Similar heroic bodies can serve different systems",
+       "Italian modernist design could serve the regime",
+       "Trace patron, venue and cost of refusal"
+      ],
+      "sourceRefs": [
+       {
+        "source": "golomstock-1990",
+        "locator": "topic: italy, spain, and other fascisms compared — comparison prevents one template"
+       },
+       {
+        "source": "golomstock-1990",
+        "locator": "topic: italy, spain, and other fascisms compared — fascist Italy patronised both classical romanità and some modernist design"
+       }
+      ]
+     },
+     {
+      "beat": "15",
+      "narration": "Try two labels for Guernica. The first says, \"A powerful image of the horrors of war.\" You can't call that empty, since the screaming figures and broken bodies do speak beyond one town. But notice what has vanished: who was bombed, whose aircraft did it, and which side the painting was raising support for. A better label names Gernika, April 1937, the German and Italian aircraft, Franco, and the Republic. Then it can add that later viewers have taken it as a wider protest against war. That order matters. The first history stays visible, and the later meaning has somewhere to stand. Do the same whenever a work becomes a symbol.",
+      "slideTitle": "Two labels for Guernica",
+      "slideBullets": [
+       "Universal wording can erase who bombed whom",
+       "Restore place, date, aircraft and political side",
+       "Add later anti-war meaning after the event"
+      ],
+      "sourceRefs": [
+       {
+        "source": "clark-picasso-2013",
+        "locator": "topic: guernica and art as witness — guernica's later use as universal anti-war icon can flatten"
+       },
+       {
+        "source": "clark-picasso-2013",
+        "locator": "topic: guernica and art as witness — picasso painted Guernica in Paris in spring 1937"
+       }
+      ]
+     },
+     {
+      "beat": "16",
+      "narration": "For the longer written task, you could set the Nazi purge beside Beckmann's departure. Start with the system: approved heroic art, the Reich Chamber of Culture, museum removals, and the mocking exhibition in Munich. Then turn to the person. Beckmann departed Germany in 1937, never to return. Treat exile as an answer made under pressure, and avoid turning it into a simple triumph. Be precise about cause, too. Sharing a year with the exhibition does not by itself show what triggered a decision. For venue and later life, follow the purged collections into sales, destruction, and continuing provenance research. Your closing judgement should say what the regime could control, what departure placed beyond its reach, and what was still lost.",
+      "slideTitle": "Purge and departure in one essay",
+      "slideBullets": [
+       "Set out doctrine and enforcing chamber first",
+       "Present exile as a choice under pressure",
+       "Follow purged works into their later histories"
+      ],
+      "sourceRefs": [
+       {
+        "source": "adam-1992",
+        "locator": "topic: nazi germany: degenerate art and the purge — artists including Kirchner, Beckmann, and Kandinsky faced bans, exile"
+       },
+       {
+        "source": "petropoulos-1996",
+        "locator": "topic: nazi germany: degenerate art and the purge — museum purges removed thousands of modern works from German collections"
+       }
+      ]
+     },
+     {
+      "beat": "17",
+      "narration": "Step into the Degenerate Art display and read the wall before any single painting. The works are crowded together, so each one competes with its neighbours and none gets room to breathe. Text sits close by, mocking, ready to reach you before your own judgement forms. Then compare the Great German Art exhibition nearby, which offered approved realism as the model. The pairing teaches by contrast: laugh at this, admire that. When you describe such a room, separate what an artist made from what the organisers added around it.",
+      "slideTitle": "Reading the wall first",
+      "slideBullets": [
+       "Crowding denies each work room",
+       "Mocking text steers judgement in advance",
+       "Separate artwork from the organisers' framing"
+      ],
+      "sourceRefs": [
+       {
+        "source": "petropoulos-1996",
+        "locator": "topic: nazi germany: degenerate art and the purge — the 1937 Entartete Kunst exhibition in Munich displayed seized modern"
+       },
+       {
+        "source": "petropoulos-1996",
+        "locator": "topic: nazi germany: degenerate art and the purge — what did Entartete Kunst do in 1937"
+       }
+      ]
+     },
+     {
+      "beat": "18",
+      "narration": "Here is a boundary that's easy to blur. A Soviet painter submits a cheerful canvas of a collective farm. Does that prove sincere belief? Not on its own. Unions and juries controlled materials, housing and visibility, so refusing could cost a livelihood, and punishment could go much further. Nor does the pressure prove secret dissent. Some people may have believed, some complied, some hid other work. The painting shows what could be exhibited. To speak about conviction, you'd need evidence about that artist's choices, coercion and consequences.",
+      "slideTitle": "Compliance is not a confession",
+      "slideBullets": [
+       "Cheerful canvases alone cannot prove belief",
+       "Pressure does not prove secret dissent",
+       "Judge conviction through the individual's evidence"
+      ],
+      "sourceRefs": [
+       {
+        "source": "golomstock-1990",
+        "locator": "topic: stalinism: socialist realism as doctrine — state commissions, unions, and exhibition juries controlled materials, housing"
+       },
+       {
+        "source": "petropoulos-1996",
+        "locator": "topic: resistance, exile, survival — some artists collaborated, accommodated, or served propaganda"
+       }
+      ]
+     },
+     {
+      "beat": "19",
+      "narration": "Test this claim: \"Guernica went home as soon as Franco died.\" Lay out the sequence. The bombing came on 26 April 1937, the painting was made in Paris that spring, and it then toured for the Republic. Franco died in 1975, but the canvas reached Spain only in 1981. Those two dates alone show the claim is wrong. They don't explain the gap. For that, you need the condition Picasso set, the restoration of democracy, and the judgement that it had been met. Chronology catches errors; reasons need their own support.",
+      "slideTitle": "The six-year gap",
+      "slideBullets": [
+       "Franco died 1975; arrival came 1981",
+       "Dates expose the error, not reasons",
+       "Picasso's democratic condition explains the wait"
+      ],
+      "sourceRefs": [
+       {
+        "source": "clark-picasso-2013",
+        "locator": "topic: guernica and art as witness — the painting toured Europe and the Americas to raise funds"
+       },
+       {
+        "source": "clark-picasso-2013",
+        "locator": "topic: nazi germany: degenerate art and the purge — where did Guernica hang first and where did it wait"
+       }
+      ]
+     },
+     {
+      "beat": "20",
       "narration": "For your looking exercise, choose one work or a documented description of it. First, describe bodies, scale, color, gesture, and what draws your eye. Second, identify the commission or occasion, then the venue and its label. Third, ask what censorship or danger affected the maker. Fourth, trace what happened later: confiscation, hiding, sale, exile, or reuse. Finally, write a two-sentence museum label that states what is known and admits what remains uncertain. Your takeaway is this: degenerate-art campaigns and socialist-realist programs policed both images and lives. To understand an answer, including Guernica or a hidden drawing, study its circumstances and survival along with its style.",
       "slideTitle": "Write a responsible label",
       "slideBullets": [

@@ -368,7 +368,7 @@
      "options": [
       "A plot resolved neatly in the final stanza",
       "A chorus commenting on the hero's sad fate",
-      "Apostrophe and the present-tense lyric utterance",
+      "A present-tense utterance built on apostrophe",
       "A reliable narrator recounting events now past"
      ],
      "correct": 2,
@@ -846,7 +846,7 @@
      "question": "The French alexandrine is a line of:",
      "options": [
       "seven syllables in three phrases",
-      "twelve syllables, usually split 6+6",
+      "twelve syllables, usually split six and six",
       "four strong beats and heavy alliteration",
       "five iambic feet and a closing rhyme"
      ],
@@ -900,7 +900,7 @@
      "question": "A rhyme scheme written ABCB means:",
      "options": [
       "lines one and three rhyme together, lines two and four differ",
-      "lines two and four rhyme together",
+      "lines two and four rhyme together, lines one and three differ",
       "lines one and three rhyme together",
       "all four lines share a single rhyme sound"
      ],
@@ -1326,7 +1326,7 @@
      "options": [
       "ABAB CDCD EFEF GG in quatrains",
       "AAAA BBBB CCCC DD in blocks",
-      "ABBA ABBA CDE CDE",
+      "ABBA ABBA CDE CDE in octave and sestet",
       "ABCB DEFE GHGH II in ballad form"
      ],
      "correct": 0,
@@ -1345,7 +1345,7 @@
       "narrating a wedding ceremony in church",
       "comparing love to a summer's day outside",
       "listing the beloved's physical beauties",
-      "exclusion first, then a positive image of constancy"
+      "defining by exclusion, then by an image of constancy"
      ],
      "correct": 3,
      "explanation": "Quatrain 1 excludes alteration ('Love is not love / Which alters'); quatrain 2 defines positively: love 'is an ever-fixed mark', a star to wandering barks.",
@@ -2293,7 +2293,7 @@
      "options": [
       "the poet's signature placed in the last line",
       "a refrain repeated at each phrase's end",
-      "a season word fixing season",
+      "a word or phrase indicating the time of year",
       "a cutting word dividing the poem"
      ],
      "correct": 2,
@@ -2311,7 +2311,7 @@
      "options": [
       "the name of a famous pond",
       "a rhyme linking the three phrases",
-      "a cutting word after 'old pond'",
+      "a cutting word marking a break between phrases",
       "a season word for early spring"
      ],
      "correct": 2,
@@ -2810,7 +2810,7 @@
       "they were added by a later editor after Keats's death",
       "Keats drafted them first in Greek, then translated them",
       "they are prose, inserted between two verse stanzas",
-      "the urn may speak them, and editions differ on where its quoted speech ends"
+      "the urn may be speaking, not the poet"
      ],
      "correct": 3,
      "explanation": "The inner quotation marks matter: closing the speech after 'truth beauty' leaves 'that is all / Ye know on earth' to the poet, while running it to 'need to know' gives the whole claim to the urn. Brooks reads the lines as the urn's dramatically placed speech against Eliot's charge of a blemish.",
@@ -3273,10 +3273,10 @@
      "id": "PO7-Q1",
      "question": "The classic ballad stanza rhymes:",
      "options": [
-      "ABAB, alternating rhyme",
-      "AAAA, one rhyme through the whole stanza",
-      "ABCB, lines two and four",
-      "ABBA, enclosing the middle lines"
+      "ABAB, lines one with three and two with four",
+      "AAAA, all four lines rhyming together",
+      "ABCB, lines two with four only",
+      "ABBA, lines one with four and two with three"
      ],
      "correct": 2,
      "explanation": "Ballad metre 4-3-4-3 stresses rhymes lines 2 and 4.",
@@ -3347,7 +3347,7 @@
      "options": [
       "a season word and cutting word",
       "a signature couplet with pen name",
-      "the singer's greeting and farewell",
+      "a singer's greeting and farewell",
       "a chorus commenting between stanzas"
      ],
      "correct": 2,
@@ -3877,7 +3877,7 @@
       "translation of Japanese tanka and haiku",
       "court poetry written for the Qing emperor",
       "a return to Tang-dynasty regulated verse forms",
-      "May Fourth vernacular language reform movement"
+      "the May Fourth vernacular-language reform movement"
      ],
      "correct": 3,
      "explanation": "Vernacular language against classical forms was the May Fourth programme.",
@@ -4336,7 +4336,7 @@
       "the first collection of sonnets",
       "a verse epic about the city of Paris",
       "a translation of Stein into French",
-      "Baudelaire’s adaptation of Bertrand’s prose-poem model to modern Paris"
+      "an adaptation of Bertrand's model to a modern city"
      ],
      "correct": 3,
      "explanation": "Baudelaire credited Bertrand’s Gaspard de la Nuit (1842) as his model; Le Spleen de Paris (1869) made the form central to modern poetry.",
@@ -4353,7 +4353,7 @@
      "options": [
       "the lives of the described objects' owners",
       "a narrative of Parisian daily life outside",
-      "grammar and failed definition in description",
+      "the workings of grammar in failed definitions",
       "the history of Cubist painting in early twentieth-century Paris"
      ],
      "correct": 2,
@@ -4390,7 +4390,7 @@
       "how many lines a poem should have",
       "whether poems should use rhyme",
       "whether translation can carry cadence",
-      "consent and evidence in quoting"
+      "whether consent and evidence govern quotation"
      ],
      "correct": 3,
      "explanation": "Quoting testimony involves ethics and evidence, not only form.",
@@ -4495,7 +4495,7 @@
    "entry": {
     "invitation": "On stage, a poem is timed by breath and judged by a room: performance is not delivery of a text but part of the work.",
     "whyItMatters": "Slam, dub poetry, and spoken word return poetry to the voice that lyric began with, but under competition rules and microphones. Studying them means analysing breath, beat, gesture, and audience response as formal choices.",
-    "shortAnswer": "Spoken word is poetry composed for live performance, where voice, breath, beat, and audience response are part of the form. Poetry slam, founded by Marc Smith in Chicago in 1984, turned performance into competition: poets perform original work, typically within three minutes, and judges chosen from the audience score them, with high and low scores usually dropped. Those rules shape the poems: a strong opening hook, builds and pauses timed for response, and a closing line built to land. Earlier performance traditions feed the stage: Langston Hughes wrote jazz and blues rhythms into poems meant to be heard, and dub poetry from Jamaica and its diaspora performs over reggae rhythms with political address. On the page, such poems can look thin because breath, tempo, gesture, and crowd noise are missing. Analysing performance poetry therefore means scoring what the voice does, not only what the words say.",
+    "shortAnswer": "Spoken word is poetry composed for live performance, where voice, breath, beat, and audience response are part of the form. Poetry slam grew out of the Monday Night Poetry Reading Marc Smith began in Chicago in 1984; in 1986 he launched the Uptown Poetry Slam at the Green Mill, and the format developed into competition: poets perform original work, typically within three minutes, and judges chosen from the audience score them, with high and low scores usually dropped. Those rules shape the poems: a strong opening hook (an opening that grabs the room at once), builds and pauses timed for response, and a landing line (a closing line built to trigger the final reaction). Earlier performance traditions feed the stage: Langston Hughes wrote jazz and blues rhythms into poems meant to be heard, and dub poetry from Jamaica and its diaspora performs over reggae rhythms with political address. On the page, such poems can look thin because breath, tempo, gesture, and crowd noise are missing. Analysing performance poetry therefore means scoring what the voice does, not only what the words say.",
     "canSay": [
      "Slam rules (time limit, audience judges, dropped scores) shape poem structure.",
      "Breath, beat, pause, and gesture are formal elements, not decoration.",
@@ -4505,7 +4505,7 @@
      "Do not claim the printed text of a performance poem is the whole work.",
      "Do not claim slam scoring measures poetic quality neutrally; it measures room response."
     ],
-    "sixtySeconds": "Performance makes breath and beat part of the poem. Slam's three minutes and audience judges build hooks, builds, and landing lines. Read the score of the voice, not only the words on the page."
+    "sixtySeconds": "Performance makes breath and beat part of the poem. Slam's roughly three-minute limit and its audience judges encourage a strong opening, a build toward a climax, and a memorable closing line. Judge what the voice does in the room, not only the words on the page."
    },
    "primary": {
     "work": "Performance poems and slam texts (e.g. Saul Williams, Patricia Smith); early Langston Hughes poems; dub poetry by Linton Kwesi Johnson and Jean 'Binta' Breeze in scholarly discussion",
@@ -4513,10 +4513,10 @@
     "translator": null,
     "rights": "in-copyright-brief-quote",
     "excerpt": {
-     "text": "My soul has grown deep like the rivers.",
-     "attribution": "Langston Hughes, \"The Negro Speaks of Rivers\" (1921), public-domain US text"
+     "text": "Droning a drowsy syncopated tune,\nRocking back and forth to a mellow croon,\nI heard a Negro play.",
+     "attribution": "Langston Hughes, \"The Weary Blues\" (Opportunity, May 1925; The Weary Blues, 1926), public-domain US text"
     },
-    "readingNote": "Watch or listen to one rights-cleared university-archive performance, then read its transcript and note what the page loses. Performance texts are in copyright: quote only briefly, with the performer named. The Hughes excerpt above is from a 1921 poem, public domain in the US; check later Hughes poems individually."
+    "readingNote": "Watch or listen to one rights-cleared university-archive performance, then read its transcript and note what the page loses. Performance texts are in copyright: quote only briefly, with the performer named. The Hughes excerpt above is from 'The Weary Blues' (1925), public domain in the US; check later Hughes poems individually."
    },
    "sections": [
     {
@@ -4524,7 +4524,7 @@
      "title": "Context and stakes",
      "bullets": [
       {
-       "text": "Marc Smith founded the poetry slam in Chicago in 1984; the form spread through the 1990s as an alternative to academic readings.",
+       "text": "Marc Smith began the Monday Night Poetry Reading in Chicago in 1984 and launched the Uptown Poetry Slam at the Green Mill in 1986; the competitive form then spread through the 1990s as an alternative to academic readings.",
        "sourceRefs": [
         {
          "sourceId": "somers-willett-slam",
@@ -4575,11 +4575,11 @@
        ]
       },
       {
-       "text": "Hughes's jazz poems use syncopated line breaks and refrain to score a speaking voice against an implied band.",
+       "text": "In 'The Weary Blues' (1925) Hughes scores the music in the line itself — a 'drowsy syncopated tune' and a rocking croon — and repeats 'He did a lazy sway' as a refrain against the piano, so the page carries a beat a reader can hear.",
        "sourceRefs": [
         {
          "sourceId": "hughes-early",
-         "locator": "'The Negro Speaks of Rivers' (1921) and the early jazz and blues poems"
+         "locator": "'The Weary Blues' (Opportunity, May 1925; The Weary Blues, 1926)"
         }
        ]
       }
@@ -4590,7 +4590,7 @@
      "title": "Form and structure",
      "bullets": [
       {
-       "text": "Breath units replace lines: phrase length is set by lung capacity and beat, so enjambment becomes a gasp or a run.",
+       "text": "In many performance poems, breath units phrase the poem alongside or against the printed line: phrase length may be set by lung capacity and beat, and lineation, breath, and beat can coincide or conflict, so enjambment can become a gasp or a run.",
        "sourceRefs": [
         {
          "sourceId": "princeton-performance",
@@ -4733,7 +4733,7 @@
     {
      "id": "PO10-C1",
      "front": "Who founded slam, where and when?",
-     "back": "Marc Smith, Chicago, 1984.",
+     "back": "Marc Smith, Chicago: experimental reading series from 1984, Uptown Poetry Slam from 1986.",
      "sourceRefs": [
       {
        "sourceId": "somers-willett-slam",
@@ -4776,8 +4776,8 @@
     },
     {
      "id": "PO10-C5",
-     "front": "What replaces the line in performance?",
-     "back": "The breath unit, set by lung capacity and beat.",
+     "front": "What often phrases a performance poem alongside the printed line?",
+     "back": "The breath unit, set by lung capacity and beat; it may coincide with lineation or cut against it.",
      "sourceRefs": [
       {
        "sourceId": "princeton-performance",
@@ -4800,15 +4800,15 @@
    "quiz": [
     {
      "id": "PO10-Q1",
-     "question": "Poetry slam was founded by Marc Smith in:",
+     "question": "Which chronology of Marc Smith's Chicago slam is accurate?",
      "options": [
-      "Chicago in 1984, as a competition",
-      "London in 1970, at a dub session",
-      "New York in 1965, at a jazz club",
-      "Paris in 1913, among the Imagists and their circle"
+      "Reading series from 1984; Uptown Poetry Slam from 1986",
+      "Uptown Poetry Slam from 1984; reading series from 1986",
+      "Reading series from 1974; Uptown Poetry Slam from 1976",
+      "Uptown Poetry Slam from 1994; reading series from 1996"
      ],
      "correct": 0,
-     "explanation": "Smith's 1984 Chicago slam set the competitive format.",
+     "explanation": "Smith's 1984 Monday Night Poetry Reading preceded the named Uptown Poetry Slam, launched at Chicago's Green Mill in 1986, from which the competitive format developed.",
      "sourceRefs": [
       {
        "sourceId": "somers-willett-slam",
@@ -4839,7 +4839,7 @@
      "question": "A three-minute limit shapes slam poems toward:",
      "options": [
       "footnotes explaining references made aloud",
-      "Silent reading by the audience before the performance",
+      "silent reading by the audience before the performance",
       "slow openings with premises delayed",
       "hooks, builds, and a landing line"
      ],
@@ -4856,7 +4856,7 @@
      "id": "PO10-Q4",
      "question": "Dub poetry is characterised by:",
      "options": [
-      "verse performed over reggae rhythms live",
+      "verse performed live over reggae rhythms",
       "couplets built on a repeated refrain line",
       "prose blocks without any line breaks",
       "sonnets read aloud in a hushed stage whisper"
@@ -4872,15 +4872,15 @@
     },
     {
      "id": "PO10-Q5",
-     "question": "In performance, the basic unit replacing the line is:",
+     "question": "In performance poetry, phrasing is often shaped by what, alongside or against printed lineation?",
      "options": [
-      "the fourteen-line stanza on the page",
-      "the breath unit set against the beat",
-      "The rhyme scheme's letter at the end of each line",
-      "the paragraph block in a book"
+      "the metrical foot on the page",
+      "the breath unit, set against the beat",
+      "the musical bar line in a score",
+      "the grammatical sentence, however long it runs"
      ],
      "correct": 1,
-     "explanation": "Breath and beat, not typography, phrase the poem.",
+     "explanation": "Breath and beat often phrase the performed poem; they may coincide with the printed line or cut against it, so neither simply replaces the other.",
      "sourceRefs": [
       {
        "sourceId": "princeton-performance",
@@ -4949,14 +4949,14 @@
      }
     ],
     "modelAnswer": {
-     "claim": "In Sarah Kay's TED2011 performance in Long Beach (March 2011), where she performs 'B' ('If I Should Have a Daughter') after a spoken introduction, breath, pause, and audience response create intimacy and release that a transcript records as mere line breaks.",
-     "evidence": "The direct second-person address is timed to the room: pauses before landing lines let laughter and applause answer the repeat, breath groups the long catalogue lines against their syntax, and the shift from talk to poem is marked by voice and stance, not typography. A transcript preserves words and breaks but not how long the audience was made to wait or where response completed a line.",
-     "counter": "A rival judges the poem by transcript alone and finds it thin; but that repeats the page-only error Hoffman identifies, since the work was composed for breath and room."
+     "claim": "In Sarah Kay's TED2011 performance in Long Beach (March 2011), which opens with the poem 'B' ('If I Should Have a Daughter') before she turns to spoken talk about her own formation as a poet, breath, pause, and audience response create intimacy and release that a transcript records as mere line breaks.",
+     "evidence": "The direct second-person address is timed to the room: pauses before landing lines let laughter and applause answer the repeat, and breath groups the long catalogue lines against their syntax. Because the poem comes first, the audience meets the performed voice before any explanation of it; the later shift from poem to talk is then marked by voice and stance, not typography. A transcript preserves words and breaks but not how long the audience was made to wait or where response completed a line.",
+     "counter": "A strong rival argues that the transcript, plus Kay's own later explanation of her formation, already captures the catalogue structure and direct address, and that applause in a TED room may reward sentiment and occasion rather than form. That caution rightly separates effect in this room from the poem's value elsewhere; it does not recover the timing, however, since where pauses invite response and where breath groups the catalogue against its syntax are facts of this performance that no transcript encodes."
     },
     "sourceRefs": [
      {
       "sourceId": "hoffman-performance",
-      "locator": "Introduction; 'Slam nation' chapter (general performance framework; Hoffman 2011 is not evidence for Sarah Kay’s March 2011 TED performance itself)"
+      "locator": "Introduction; 'Slam nation' chapter (general performance framework only; the Sarah Kay evidence is the TED2011 performance itself, March 2011, watched as the primary text)"
      }
     ]
    }
@@ -5322,7 +5322,7 @@
      "id": "PO11-Q3",
      "question": "English versions of Wang Wei differ partly because Chinese:",
      "options": [
-      "often omits subjects English must supply",
+      "often omits subjects that must be supplied in translation",
       "was translated chiefly by poets, seldom scholars",
       "lacks direct words for mountains and light",
       "requires rhyme at each line ending"
@@ -5805,7 +5805,7 @@
      "question": "A free-verse line break earns its place by creating:",
      "options": [
       "a pause reserved for the poet's signature",
-      "suspense, emphasis, or double meaning",
+      "a sense of suspense, emphasis, or double meaning",
       "a stanza of exactly four lines total",
       "a rhyme with the previous line's ending"
      ],
@@ -5822,7 +5822,7 @@
      "id": "PO12-Q4",
      "question": "A craft commentary is assessed chiefly on:",
      "options": [
-      "accuracy of terms and line-level evidence",
+      "how accurately terms and line-level evidence are used",
       "whether the poem is published later on",
       "how sincere the poet's feelings really are",
       "how many forms are named within it"

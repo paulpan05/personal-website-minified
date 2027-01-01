@@ -412,7 +412,7 @@
      "id": "GE1-Q6",
      "question": "Which claim about popular and literary fiction is defensible?",
      "options": [
-      "Literary works may rely on popular plotting and devices",
+      "Respectable novels may quietly rely on romance or crime plotting",
       "Popular forms seldom use formal experiment",
       "Marketing sits outside genre categories",
       "Genre labels stay stable over historical time"
@@ -844,7 +844,7 @@
       "Violence is kept largely off the page",
       "The detective never makes a mistaken guess",
       "The culprit is the least likely person present",
-      "Clues available before the solution"
+      "Clues are available before the solution is revealed"
      ],
      "correct": 3,
      "explanation": "Readers must in principle be able to solve from shown evidence.",
@@ -1337,7 +1337,7 @@
       "A division between city and countryside",
       "A division between two rival religions",
       "The division between youth and old age",
-      "Class division hardened into species"
+      "A class division hardened into separate species"
      ],
      "correct": 3,
      "explanation": "Comfortable surface dwellers and underground labourers embody class divergence.",
@@ -1409,7 +1409,7 @@
       "Richard Howard, of French critical theory",
       "Tiina Nunnally, of Scandinavian literature",
       "Howard Goldblatt, of Chinese fiction",
-      "Ken Liu, the SF writer"
+      "Ken Liu, the science-fiction writer"
      ],
      "correct": 3,
      "explanation": "Ken Liu translated the Tor English edition.",
@@ -1827,7 +1827,7 @@
       "It limits magic to a single system",
       "It must end with a return to Earth",
       "It is written for young children",
-      "The fantastic is normal inside its world"
+      "It treats the fantastic as normal inside its world"
      ],
      "correct": 3,
      "explanation": "Immersive worlds naturalise their rules without an Earth guide.",
@@ -1878,7 +1878,7 @@
      "id": "GE4-Q5",
      "question": "A magic system's most important narrative question is often what?",
      "options": [
-      "Who may use power, at what cost, excluded whom",
+      "Who may use power, at what cost, and who is excluded",
       "Whether its names sound sufficiently ancient",
       "How closely it copies medieval European lore",
       "How many spells can be listed in an appendix at the end"
@@ -2369,7 +2369,7 @@
      "id": "GE5-Q4",
      "question": "In Suzuki's Ring, the curse spreads through what mechanism?",
      "options": [
-      "Viewing the tape, then copying it for another viewer",
+      "The viewing and copying of the tape for another viewer",
       "A hereditary curse passing to an heir",
       "A letter sealed inside a family archive",
       "A portrait hidden in a locked room"
@@ -2387,7 +2387,7 @@
      "id": "GE5-Q5",
      "question": "Mina and Dr Seward assemble their case against Dracula chiefly from which records?",
      "options": [
-      "Typewriters, phonograph, timetables",
+      "Typewritten copies, phonograph diary entries, and timetables",
       "Police photographs and fingerprint files",
       "Parish registers and property title deeds",
       "Court transcripts and prison visiting books"
@@ -2880,7 +2880,7 @@
       "A supernatural order governing the plot",
       "A buried family secret revealed by a letter",
       "A secret society controlling the plot city",
-      "Hidden values made publicly legible at last"
+      "The hidden values made publicly legible at last"
      ],
      "correct": 3,
      "explanation": "Melodrama stages signs that reveal an underlying moral order.",
@@ -2896,7 +2896,7 @@
      "question": "Radway’s conclusion about romance reading was that it:",
      "options": [
       "showed Smithton readers rejecting romance as harmful",
-      "gave restorative time, reconciling readers to patriarchal marriage",
+      "gave readers restorative time within patriarchal marriage",
       "proved romance reading had no relation to domestic demands",
       "ended Smithton readers' reliance on marriage altogether"
      ],
@@ -2913,7 +2913,7 @@
      "id": "GE6-Q5",
      "question": "Austen's opening sentence is best read as what?",
      "options": [
-      "Ironised neighbourhood opinion, not plain narrated fact",
+      "An ironised neighbourhood opinion, not plain narrated fact",
       "A legal statement about marriage settlement terms",
       "A quotation from an earlier conduct manual",
       "The narrator's sincere economic theory of love"
@@ -3004,7 +3004,7 @@
    "code": "GE7",
    "slug": "childrens-literature-classics",
    "title": "Children's Literature Classics",
-   "question": "How do picture books and children's classics address a double audience (child + adult), and how have ideas of childhood changed across cultures?",
+   "question": "How do Alice, Peter Rabbit, and Pippi Longstocking — two British classics and a Swedish classic read in translation — address child and adult readers at once, and what idea of childhood does each build in?",
    "prereqs": [
     "LF3"
    ],
@@ -3012,8 +3012,8 @@
    "accelerated": false,
    "entry": {
     "invitation": "A children's book is written by an adult, bought often by an adult, and read by or to a child who may love exactly what the adult missed.",
-    "whyItMatters": "That double address makes children's literature a record of what cultures think childhood is. Picture books add a second storytelling system: the images.",
-    "shortAnswer": "Children's literature always involves an adult idea of the child. Perry Nodelman calls this the hidden adult: assumptions about what children need, fear, or should become are built into books that present themselves as simply for children. Classics also address two audiences at once. Alice's Adventures in Wonderland delights children with nonsense and wordplay while satirising adult logic, lessons, and manners. Beatrix Potter's Peter Rabbit joins a cautionary tale to precise natural observation and pictures that carry information the words omit. Astrid Lindgren's Pippi Longstocking, read here in translation, reverses adult authority through a child who is strong, rich, and unsupervised. In picture books, words and images may agree, extend, or contradict each other, and the page turn controls timing like a cut in film.",
+    "whyItMatters": "That double address makes these books a record of what their cultures took childhood to be — and of how translation can remake a book between cultures. Picture books add a second storytelling system: the images.",
+    "shortAnswer": "Children's literature always involves an adult idea of the child. Perry Nodelman calls this the hidden adult: assumptions about what children need, fear, or should become are built into books that present themselves as simply for children. Classics also address two audiences at once. Alice's Adventures in Wonderland delights children with nonsense and wordplay while satirising adult logic, lessons, and manners. Beatrix Potter's Peter Rabbit joins a cautionary tale to precise natural observation and pictures that carry information the words omit. Astrid Lindgren's Pippi Longstocking (Sweden, 1945), read here in translation, reverses adult authority through a child who is strong, rich, and unsupervised. In sequence the three cases also trace changing European ideas of childhood, from Alice's 1865 nonsense against lessons and manners and Potter's 1902 cautionary tale to Pippi's uncorrected autonomy; three cases illustrate that change without mapping childhood worldwide. In picture books, words and images may agree, extend, or contradict each other, and the page turn controls timing like a cut in film.",
     "canSay": [
      "A hidden adult idea of childhood shapes every children's book.",
      "Classics often address child and adult readers differently.",
@@ -3060,11 +3060,11 @@
        ]
       },
       {
-       "text": "Translation carries children's classics across cultures, often softening or renaming what travels poorly.",
+       "text": "Translation can change both words and pictures: Nikolajeva and Scott show an American version of the Swedish picturebook Den vilda bebiresan reordering and cutting illustrations and omitting a sequence in which Mama is present, so the translated book tells a measurably different story.",
        "sourceRefs": [
         {
          "sourceId": "nikolajeva",
-         "locator": "Introduction (picturebook word–image interaction; translation claims need the translated edition itself)"
+         "locator": "ch. 1, 'Whose Book Is It?', on Den vilda bebiresan in American translation (verbal and visual changes)"
         }
        ]
       }
@@ -3150,7 +3150,7 @@
        ]
       },
       {
-       "text": "Maria Nikolajeva analyses how picturebooks narrate through sequence, layout, and page turns.",
+       "text": "Maria Nikolajeva and Carole Scott analyse how picturebooks narrate through sequence, layout, and page turns.",
        "sourceRefs": [
         {
          "sourceId": "nikolajeva",
@@ -3228,7 +3228,7 @@
     {
      "id": "nikolajeva",
      "title": "How Picturebooks Work",
-     "author": "Maria Nikolajeva",
+     "author": "Maria Nikolajeva and Carole Scott",
      "publisher": "Garland / Routledge",
      "kind": "academic-book"
     },
@@ -3291,7 +3291,7 @@
      "sourceRefs": [
       {
        "sourceId": "nikolajeva",
-       "locator": "ch. 5, 'Time and Movement'"
+       "locator": "Introduction"
       }
      ]
     },
@@ -3336,7 +3336,7 @@
      "options": [
       "A character concealed in the illustrations",
       "A narrator who is secretly the villain",
-      "Adult assumptions in children's books",
+      "The assumptions about what children need",
       "The bookseller who stocks children's shelves"
      ],
      "correct": 2,
@@ -3353,9 +3353,9 @@
      "question": "Double address in Alice means the book speaks to whom?",
      "options": [
       "To Victorian school inspectors in London",
-      "The author and illustrator",
-      "Readers of two languages on facing pages",
-      "Child and adult readers, differently"
+      "To the author and illustrator",
+      "To readers of two languages on facing pages",
+      "To child and adult readers, differently"
      ],
      "correct": 3,
      "explanation": "Nonsense play and satire of adult rules run together.",
@@ -3372,11 +3372,11 @@
      "options": [
       "Appear after the story has ended",
       "Replace the need for page sequence",
-      "Extend or contradict the words",
-      "Repeat the words with added emphasis"
+      "Agree with, extend, or contradict the words",
+      "Make the words unnecessary in every picture book"
      ],
      "correct": 2,
-     "explanation": "Meaning is made between verbal and visual narration.",
+     "explanation": "Words and images may agree, extend, or contradict; meaning is made between verbal and visual narration.",
      "sourceRefs": [
       {
        "sourceId": "nikolajeva",
@@ -3389,7 +3389,7 @@
      "question": "Potter's Peter Rabbit joins a cautionary tale to what?",
      "options": [
       "A school story ending in a prize-giving",
-      "Natural observation joined to a cautionary tale",
+      "A precise record of animal and garden life",
       "A detective plot solved by the gardener",
       "A sea voyage narrated by Mr McGregor"
      ],
@@ -3408,7 +3408,7 @@
      "options": [
       "Records childhood with light adult mediation",
       "Translates classics into plain language",
-      "Constructs the child it claims to address",
+      "Constructs the reader it claims to address",
       "Discourages adults from reading it aloud"
      ],
      "correct": 2,
@@ -3426,7 +3426,7 @@
      "options": [
       "Attends a school run entirely by children",
       "Inherits a castle guarded by talking animals",
-      "Strong, wealthy, and unsupervised",
+      "Has strength, money, and no one supervising her",
       "Writes books that adults seldom read"
      ],
      "correct": 2,
@@ -3482,13 +3482,13 @@
     ],
     "modelAnswer": {
      "claim": "In Alice's Adventures in Wonderland ch. 4, 'The Rabbit Sends in a Little Bill', Tenniel's illustration of Alice grown huge in the White Rabbit's house stabilises a body that the text keeps resizing, making scale itself the joke and the threat.",
-     "evidence": "The text reports growth and shrinkage through Alice's sensations and dialogue, while Tenniel's image fixes one impossible proportion — limbs filling the room — for the reader to inspect against the house's ordinary furniture.",
-     "counter": "A rival reading treats illustrations as decoration; removing the image removes the visual measure against which adult-sized rooms and creatures judge Alice."
+     "evidence": "The text reports growth through Alice's sensations and dialogue — kneeling, then lying with one elbow against the door, then putting one arm out of the window and one foot up the chimney — while Tenniel's image fixes one impossible proportion, limbs filling the room, for the reader to inspect against the house's ordinary scale; the picture thus supplies a simultaneous visual measure that the sequential narration cannot, even as it freezes a body the words keep resizing.",
+     "counter": "A strong rival argues that the image merely illustrates a growth episode the text already makes clear, and that fixing one proportion reduces Carroll's instability to a static spectacle. That cost is real, but the image also does work the words cannot: it lets the reader see, at once, the domestic space made impossible by Alice's body, which is the visual measure against which the Rabbit's household judges her."
     },
     "sourceRefs": [
      {
       "sourceId": "nikolajeva",
-      "locator": "ch. 5, 'Time and Movement'"
+      "locator": "Introduction"
      },
      {
       "sourceId": "carroll",
@@ -3867,7 +3867,7 @@
       "Its picture-book spreads and page turns",
       "Its portal journey into a secondary world",
       "Its verse form and seasonal imagery used",
-      "Realist first-person voice and loyalty"
+      "Its realist first-person voice and loyalty"
      ],
      "correct": 3,
      "explanation": "Hinton grants Ponyboy interiority adults denied delinquents.",
@@ -4360,7 +4360,7 @@
       "Speech balloons without any drawn panels",
       "Photographs arranged in sequence by a film editor",
       "Words printed beneath illustrations",
-      "Pictorial images in deliberate sequence"
+      "Juxtaposed pictorial images in deliberate order"
      ],
      "correct": 3,
      "explanation": "Juxtaposed images in sequence is his working definition.",
@@ -4411,7 +4411,7 @@
      "id": "GE9-Q5",
      "question": "Spiegelman’s mice and cats in Maus — Jews as mice, Germans as cats — chiefly expose what?",
      "options": [
-      "Racial categorisation as a drawn system",
+      "A racial categorisation rendered as a drawn system",
       "The author's preference for animal stories and fables",
       "A children's fable with a simple moral",
       "The biology of rodents"
@@ -4844,7 +4844,7 @@
       "The author's unpublished first draft kept alone",
       "A legal ruling about copyright ownership",
       "The oldest surviving printed edition",
-      "Shared fan invention treated as story continuity"
+      "A shared fan invention treated as story continuity"
      ],
      "correct": 3,
      "explanation": "Fanon is fan-made continuity circulating among readers.",

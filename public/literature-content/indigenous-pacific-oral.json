@@ -438,7 +438,7 @@
      "question": "Smith's decolonising method chiefly changes research by doing what?",
      "options": [
       "Requiring readers to master several Indigenous languages before beginning study",
-      "Indigenous priorities, accountability, self-determination",
+      "Centring Indigenous priorities, accountability and self-determination",
       "Treating oral texts as less reliable than printed documents in general",
       "Discouraging comparison between different literary traditions in research"
      ],
@@ -1426,7 +1426,7 @@
       "Removing Quechua words so Spanish narration flows more smoothly for readers",
       "Translating the novel himself into alphabetic Quechua instead",
       "Replacing Quechua song with rhymed English verse in the narration",
-      "Quechua song and rhythm pressing on Spanish prose"
+      "Letting Quechua song and rhythm press on Spanish prose"
      ],
      "correct": 3,
      "explanation": "Quechua rhythm and song reshape the Spanish narration.",
@@ -1441,7 +1441,7 @@
      "id": "IN3-Q6",
      "question": "Which statement about khipu narrative encoding is careful?",
      "options": [
-      "Record-keeping is demonstrated; fuller narrative encoding remains debated",
+      "Record-keeping is demonstrated, while fuller claims remain debated",
       "Spanish officials invented khipus after the conquest period ended in Peru",
       "Khipus were decorative objects that kept little information",
       "Khipus have now been deciphered in detail as alphabetic prose"
@@ -1935,7 +1935,7 @@
      "id": "IN4-Q5",
      "question": "Mourning Dove’s Cogewea complicates authorship because of what?",
      "options": [
-      "Heavy editing by McWhorter",
+      "Substantial editorial intervention by Lucullus McWhorter in the published text",
       "It was written by Paul Radin with little input from Mourning Dove herself",
       "It survives in a heavily cut magazine serial version",
       "It was first published under a pseudonym in a newspaper"
@@ -2460,7 +2460,7 @@
      "id": "IN5-Q4",
      "question": "There There is set chiefly among which community?",
      "options": [
-      "Urban Native lives in Oakland",
+      "Urban Native families gathering in Oakland, California",
       "Urban Native families gathering in Phoenix, Arizona",
       "Kiowa families gathering in Oklahoma for a powwow",
       "Laguna Pueblo families returning from wartime service abroad"
@@ -2499,7 +2499,7 @@
       "Momaday rejected tribal affiliation in his published work and interviews",
       "Few Native books appeared after the late nineteen sixties ended",
       "It applies chiefly to poetry rather than to Native novels",
-      "Implies rebirth, erases earlier print"
+      "It implies a rebirth and erases earlier Native print"
      ],
      "correct": 3,
      "explanation": "Earlier writers such as Apess and Zitkala-Ša precede the label.",
@@ -2942,10 +2942,10 @@
      "id": "IN6-Q1",
      "question": "Which statement about Sanaaq and Harpoon of the Hunter is accurate?",
      "options": [
-      "Harpoon was written first and Sanaaq copied its hunting plot closely",
-      "Both novels were first written in English for southern publishers",
-      "Sanaaq was begun in the 1950s; Harpoon was serialised in 1969–70",
-      "Sanaaq was published in English in 1970 to southern acclaim"
+      "Harpoon was serialised in 1969–70, and Sanaaq was begun afterwards",
+      "Both novels were written in English, and southern publishers issued them first",
+      "Sanaaq was begun in the 1950s, and Harpoon was serialised in 1969–70",
+      "Sanaaq was published in English in 1970, and Harpoon followed it"
      ],
      "correct": 2,
      "explanation": "Nappaaluk began Sanaaq earlier; Markoosie’s Harpoon was serialised in Inuktitut in Inuttituut in 1969–70, before his 1970 English adaptation.",
@@ -3002,7 +3002,7 @@
      "options": [
       "Nunavut, Nunavik, Nunatsiavut, and Kalaallit Nunaat in Greenland",
       "Inuvialuit, Nunavut, Nunavik, and Iñupiaq Alaska",
-      "Inuvialuit, Nunavut, Nunavik, Nunatsiavut",
+      "Inuvialuit, Nunavut, Nunavik and Nunatsiavut in Arctic Canada",
       "Siberian Yupik, Chukchi, Iñupiaq, and Yup’ik homelands"
      ],
      "correct": 2,
@@ -3020,7 +3020,7 @@
      "options": [
       "Unrelated peoples with little linguistic connection to Inuit",
       "Inuit under another spelling, with regional differences",
-      "Related but distinct peoples; many use their own names",
+      "Related but distinct peoples who often use their own names",
       "A single people divided only by colonial borders"
      ],
      "correct": 2,
@@ -3037,7 +3037,7 @@
      "question": "Cavanagh’s caution about Rasmussen’s song translations is what?",
      "options": [
       "His transcriptions preserve drum, melody, and audience response",
-      "His poetic renderings reshape sung originals; Calvert’s English relays his Danish",
+      "His poetic renderings reshape sung originals, and Calvert’s English relays his Danish",
       "His report settled song ownership for Orpingalik’s family",
       "His Greenland birth made him a Netsilik community member"
      ],
@@ -3459,7 +3459,7 @@
      "options": [
       "People, ancestors, and land through genealogy and relation",
       "Waiata episodes across iwi story cycles in performance",
-      "Waiata episodes across iwi story cycles in performance order",
+      "Place names listed without genealogical connection to people",
       "Chiefly succession lists with no link to land or ancestors"
      ],
      "correct": 0,
@@ -3633,11 +3633,11 @@
    "entry": {
     "invitation": "Aboriginal story, Songlines, and contemporary writing assert Country, law, and sovereignty across hundreds of languages.",
     "whyItMatters": "Colonisation brought dispossession, child removal, and salvage collecting that presumed Aboriginal peoples were dying out. Aboriginal authors answer that history while governing what may be shared and what remains restricted.",
-    "shortAnswer": "Aboriginal Australia holds hundreds of languages and distinct nations, each with law, story, and Country, a word naming land, waters, ancestors, and obligations together. Songlines, also called Dreaming tracks in English, link places through sung story and law; much of that knowledge is restricted and is described here only in general terms. David Unaipon, a Ngarrindjeri writer, gathered Legendary Tales of the Australian Aborigines, yet a non-Aboriginal editor, William Ramsay Smith, published the material under his own name in the 1930s, an appropriation later corrected by a restored edition. Oodgeroo Noonuccal, a Quandamooka poet also known as Kath Walker, protested dispossession in verse. Sally Morgan's My Place traced family history hidden by removal policies. Alexis Wright, a Waanyi writer, builds Carpentaria from Gulf Country story, law, and contemporary politics in a vast, spiralling novel.",
+    "shortAnswer": "Aboriginal Australia holds hundreds of languages and distinct nations, each with law, story, and Country, a word naming land, waters, ancestors, and obligations together. Songlines, also called Dreaming tracks in English, link places through sung story and law; much of that knowledge is restricted and is described here only in general terms. David Unaipon, a Ngarrindjeri writer, gathered Legendary Tales of the Australian Aborigines, yet a non-Aboriginal editor, William Ramsay Smith, published the material under his own name in the 1930s, an appropriation later corrected by a restored edition. Oodgeroo Noonuccal, a Quandamooka poet also known as Kath Walker, protested dispossession in verse. Sally Morgan, of the Palku and Nyamal peoples of the Pilbara, traced in My Place a family history hidden by removal policies. Alexis Wright, a Waanyi writer, builds Carpentaria from Gulf Country story, law, and contemporary politics in a vast, spiralling novel.",
     "canSay": [
      "Country joins land, waters, ancestors, law, and obligation.",
      "Unaipon's tales were appropriated by Ramsay Smith and later restored to his name.",
-     "Wright, Oodgeroo, and Morgan write from named peoples and places."
+     "Wright (Waanyi), Oodgeroo (Quandamooka), and Morgan (Palku and Nyamal) write from named peoples and places."
     ],
     "shouldNotClaim": [
      "That Songlines are public maps any reader may trace or reproduce in detail.",
@@ -3646,12 +3646,12 @@
     "sixtySeconds": "Country, law, and story organise Aboriginal literature across hundreds of languages, and restricted Songline knowledge stays with custodians. Unaipon's appropriation shows colonial collecting at work, while Oodgeroo, Morgan, and Wright reclaim authorship. Name nation, Country, and editor for every text."
    },
    "primary": {
-    "work": "David Unaipon, Legendary Tales of the Australian Aborigines; Oodgeroo Noonuccal, My People; Sally Morgan, My Place; Alexis Wright, Carpentaria; Bruce Pascoe, Dark Emu discussed with its scholarly critics Peter Sutton and Keryn Walshe",
+    "work": "David Unaipon, Legendary Tales of the Australian Aborigines; Oodgeroo Noonuccal, My People; Sally Morgan, My Place; Alexis Wright, Carpentaria; Bruce Pascoe, Dark Emu, read with Peter Sutton and Keryn Walshe's critique Farmers or Hunter-Gatherers?",
     "edition": "Unaipon restored edition (Miegunyah Press, 2001); My People, My Place, and Carpentaria in library or purchased copies",
     "translator": null,
     "rights": "in-copyright-brief-quote",
     "excerpt": null,
-    "readingNote": "Read Unaipon excerpts in the restored edition with its appropriation history, plus Oodgeroo, Morgan, and Wright excerpts. Dark Emu is discussed only alongside Peter Sutton and Keryn Walshe’s Farmers or Hunter-Gatherers? (2021). No excerpt is reproduced here; the Unaipon restored edition and Oodgeroo’s, Morgan’s, and Wright’s works are in copyright and Songline detail is restricted."
+    "readingNote": "Read Unaipon excerpts in the restored edition with its appropriation history, plus Oodgeroo, Morgan, and Wright excerpts. Dark Emu (2014) is read for Pascoe's own argument and alongside Peter Sutton and Keryn Walshe’s Farmers or Hunter-Gatherers? (2021), which rejects its agriculture thesis; neither book is treated as sole authority. No excerpt is reproduced here; the Unaipon restored edition and Oodgeroo’s, Morgan’s, and Wright’s works are in copyright and Songline detail is restricted."
    },
    "sections": [
     {
@@ -3680,7 +3680,7 @@
        "text": "Salvage collecting presumed Aboriginal peoples were a dying race, a frame contemporary Aboriginal publishing and scholarship reject.",
        "sourceRefs": [
         {
-         "sourceId": "heiss-dhuuluu-yala",
+         "sourceId": "heiss-dhuuluu-yala-aiatsis-languages",
          "locator": "Introduction, on publishing Indigenous literature in Australia"
         }
        ]
@@ -3701,7 +3701,7 @@
        ]
       },
       {
-       "text": "Morgan's My Place moves between present inquiry and family testimony, showing how removal policies hid Aboriginal identity inside one family.",
+       "text": "Morgan's My Place, tracing her Palku and Nyamal family from the Pilbara, moves between present inquiry and family testimony, showing how removal policies hid Aboriginal identity inside one family.",
        "sourceRefs": [
         {
          "sourceId": "cambridge-australian-lit",
@@ -3746,7 +3746,7 @@
        "text": "Testimony, memoir, poem, and novel mix in Aboriginal writing, carrying oral authority into print without surrendering it.",
        "sourceRefs": [
         {
-         "sourceId": "heiss-dhuuluu-yala",
+         "sourceId": "heiss-dhuuluu-yala-aiatsis-languages",
          "locator": "Introduction, on publishing Indigenous literature in Australia"
         }
        ]
@@ -3761,7 +3761,7 @@
        "text": "Anita Heiss studies Aboriginal publishing and argues for Aboriginal control over editing, marketing, and cultural protocols in print.",
        "sourceRefs": [
         {
-         "sourceId": "heiss-dhuuluu-yala",
+         "sourceId": "heiss-dhuuluu-yala-aiatsis-languages",
          "locator": "Introduction, on publishing Indigenous literature in Australia"
         }
        ]
@@ -3800,20 +3800,24 @@
        ]
       },
       {
-       "text": "Bruce Pascoe’s Dark Emu (2014) claims about pre-colonial agriculture are rejected in detail by anthropologist Peter Sutton and archaeologist Keryn Walshe, so the module reads Pascoe with Sutton and Walshe, not as sole authority.",
+       "text": "Bruce Pascoe’s Dark Emu (2014) argues from explorers' and colonists' records that pre-colonial Aboriginal peoples practised agriculture and aquaculture and lived in villages; anthropologist Peter Sutton and archaeologist Keryn Walshe reject that agriculture thesis in detail, arguing for complex hunter-gatherer-fishers and against Pascoe's use of sources, so the module reads both and distinguishes sophisticated land management from the contested label of farming.",
        "sourceRefs": [
         {
-         "sourceId": "sutton-walshe-dark-emu",
-         "locator": "Introduction and Conclusion"
+         "sourceId": "pascoe-sutton-walshe-dark-emu",
+         "locator": "Pascoe, Dark Emu (2014), chapters on agriculture, aquaculture and villages"
+        },
+        {
+         "sourceId": "pascoe-sutton-walshe-dark-emu",
+         "locator": "Sutton and Walshe, Farmers or Hunter-Gatherers? (2021), Introduction and Conclusion"
         }
        ]
       },
       {
-       "text": "Language revival varies by nation and community resources; no single revival story covers hundreds of languages.",
+       "text": "Language strength and reawakening vary by nation and community resources, with most languages endangered and only some being reawakened, so no single revival story covers hundreds of languages.",
        "sourceRefs": [
         {
-         "sourceId": "heiss-dhuuluu-yala",
-         "locator": "Introduction, on publishing Indigenous literature in Australia"
+         "sourceId": "heiss-dhuuluu-yala-aiatsis-languages",
+         "locator": "National Indigenous Languages Report (2020), findings on language strength, endangerment and reawakening"
         }
        ]
       }
@@ -3845,10 +3849,10 @@
    },
    "sources": [
     {
-     "id": "heiss-dhuuluu-yala",
-     "title": "Dhuuluu-Yala: To Talk Straight — Publishing Indigenous Literature",
-     "author": "Anita Heiss",
-     "publisher": "Aboriginal Studies Press",
+     "id": "heiss-dhuuluu-yala-aiatsis-languages",
+     "title": "Dhuuluu-Yala: To Talk Straight — Publishing Indigenous Literature (Heiss); National Indigenous Languages Report (2020)",
+     "author": "Anita Heiss; AIATSIS, Australian Government and Australian National University",
+     "publisher": "Aboriginal Studies Press; AIATSIS",
      "kind": "academic-book"
     },
     {
@@ -3873,10 +3877,10 @@
      "kind": "primary-text"
     },
     {
-     "id": "sutton-walshe-dark-emu",
-     "title": "Farmers or Hunter-Gatherers? The Dark Emu Debate",
-     "author": "Peter Sutton and Keryn Walshe",
-     "publisher": "Melbourne University Press",
+     "id": "pascoe-sutton-walshe-dark-emu",
+     "title": "Dark Emu: Black Seeds — Agriculture or Accident? (Pascoe, 2014); Farmers or Hunter-Gatherers? The Dark Emu Debate (Sutton and Walshe, 2021)",
+     "author": "Bruce Pascoe; Peter Sutton and Keryn Walshe",
+     "publisher": "Magabala Books; Melbourne University Press",
      "kind": "academic-book"
     },
     {
@@ -3924,7 +3928,7 @@
     {
      "id": "IN8-C4",
      "front": "What does My Place trace?",
-     "back": "Sally Morgan's search into family history hidden by child-removal policies.",
+     "back": "Sally Morgan's search, as a Palku and Nyamal woman, into family history hidden by child-removal policies.",
      "sourceRefs": [
       {
        "sourceId": "cambridge-australian-lit",
@@ -3946,10 +3950,10 @@
     {
      "id": "IN8-C6",
      "front": "How is Dark Emu treated here?",
-     "back": "Discussed only alongside Peter Sutton and Keryn Walshe’s Farmers or Hunter-Gatherers? (2021), not as sole authority on pre-colonial agriculture.",
+     "back": "Pascoe argues for pre-colonial agriculture and villages; Sutton and Walshe reject that thesis in Farmers or Hunter-Gatherers? (2021), so both are read and neither is sole authority.",
      "sourceRefs": [
       {
-       "sourceId": "sutton-walshe-dark-emu",
+       "sourceId": "pascoe-sutton-walshe-dark-emu",
        "locator": "Introduction and Conclusion"
       }
      ]
@@ -3996,10 +4000,10 @@
      "id": "IN8-Q3",
      "question": "Oodgeroo Noonuccal is also known by which name?",
      "options": [
-      "Oodgeroo, editor of Unaipon’s restored legendary tales",
-      "Kath Walker, Quandamooka novelist of Gulf Country life and law",
+      "David Unaipon, Ngarrindjeri teller of legendary tales",
+      "Alexis Wright, Waanyi novelist of Gulf Country life and law",
       "Kath Walker, Quandamooka poet of protest verse and belonging",
-      "Kath Walker, editor of My Place and other life writing"
+      "Sally Morgan, Palku and Nyamal author of My Place"
      ],
      "correct": 2,
      "explanation": "Oodgeroo Noonuccal was also known as Kath Walker.",
@@ -4041,7 +4045,7 @@
      "explanation": "Heiss studies Aboriginal publishing and protocol.",
      "sourceRefs": [
       {
-       "sourceId": "heiss-dhuuluu-yala",
+       "sourceId": "heiss-dhuuluu-yala-aiatsis-languages",
        "locator": "Introduction, on publishing Indigenous literature in Australia"
       }
      ]
@@ -4050,17 +4054,21 @@
      "id": "IN8-Q6",
      "question": "Which treatment of Dark Emu and Songlines is careful?",
      "options": [
-      "Treat Dark Emu as sole authority on pre-colonial agriculture",
-      "Read Pascoe with Sutton and Walshe; describe Songlines schematically",
-      "Use print anthologies as permission to perform restricted ceremony",
-      "Publish detailed site routes so students can visit them on field trips"
+      "Cite Pascoe alone on pre-colonial agriculture, but describe Songlines only schematically",
+      "Read Pascoe with Sutton and Walshe, and describe Songlines only schematically",
+      "Cite Sutton and Walshe alone to dismiss land management, and describe Songlines only schematically",
+      "Read Pascoe with Sutton and Walshe, and map Songline routes from published accounts"
      ],
      "correct": 1,
-     "explanation": "Sutton and Walshe reject Pascoe’s agriculture thesis in detail, and restricted Songline detail stays with custodians.",
+     "explanation": "Pascoe's agriculture argument and Sutton and Walshe's detailed rejection of it are read together, neither treated as sole authority, and restricted Songline detail stays with custodians, so Songlines are described only schematically.",
      "sourceRefs": [
       {
-       "sourceId": "sutton-walshe-dark-emu",
-       "locator": "Introduction and Conclusion"
+       "sourceId": "pascoe-sutton-walshe-dark-emu",
+       "locator": "Pascoe, Dark Emu (2014), chapters on agriculture, aquaculture and villages; Sutton and Walshe, Farmers or Hunter-Gatherers? (2021), Introduction and Conclusion"
+      },
+      {
+       "sourceId": "wright-ancient-library",
+       "locator": "“The Ancient Library and a Self-Governing Literature” (essay), on law, story and custodial restriction"
       }
      ]
     }
@@ -4108,12 +4116,12 @@
     ],
     "modelAnswer": {
      "claim": "Restoring Unaipon’s name repairs attribution, but self-governing literature in Wright's sense also requires Aboriginal control over editing, protocol, and restricted knowledge.",
-     "evidence": "William Ramsay Smith published Unaipon’s Ngarrindjeri tales under his own name in the 1930s; the 2001 Miegunyah restored edition returned David Unaipon’s authorship. Wright’s account of ancient law and story governing print, and Heiss’s work on Aboriginal control of editing and protocol, set the larger test that attribution alone does not meet.",
+     "evidence": "William Ramsay Smith published Unaipon's gathered tales — mostly from his own Ngarrindjeri people, with some from other South Australian peoples — under Smith's own name in the 1930s; the 2001 Miegunyah restored edition returned David Unaipon's authorship. Wright's account of ancient law and story governing print, and Heiss's work on Aboriginal control of editing and protocol, set the larger test that attribution alone does not meet.",
      "counter": "A rival view says corrected attribution settles the matter; that view misses publishing power and custodial restriction that Heiss documents."
     },
     "sourceRefs": [
      {
-      "sourceId": "heiss-dhuuluu-yala",
+      "sourceId": "heiss-dhuuluu-yala-aiatsis-languages",
       "locator": "Introduction, on publishing Indigenous literature in Australia"
      },
      {
@@ -4470,7 +4478,7 @@
      "options": [
       "A western romance backdrop for visiting sailors and tourists",
       "Empty ocean separating tiny isolated cultures from each other",
-      "A connected sea of islands joined by voyaging and kinship",
+      "A connected ocean joined by voyaging and kinship",
       "A single nation with shared language and church life"
      ],
      "correct": 2,
@@ -4558,7 +4566,7 @@
      "id": "IN9-Q6",
      "question": "Which claim about Pacific church life is careful?",
      "options": [
-      "Both colonial inheritance and Pacific-owned",
+      "Church life is both a colonial inheritance and Pacific-owned",
       "Mission churches left Pacific languages and rank untouched",
       "Church is a colonial import with little Pacific ownership",
       "Pacific writers seldom criticise church discipline, rank, or chiefly power"
@@ -5059,7 +5067,7 @@
      "id": "IN10-Q6",
      "question": "Which solidarity claim avoids flattening nations?",
      "options": [
-      "Nations support each other while keeping distinct law and language",
+      "Peoples support each other while keeping distinct law and language",
       "Indigenous peoples share a broadly similar worldview",
       "Sámi and Nishnaabeg struggles are comparable in most ways",
       "Translation removes differences between literary traditions and languages"

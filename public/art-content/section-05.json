@@ -595,6 +595,12 @@
      "Continuity beside change",
      "One ivory, several histories",
      "Compare layers, respect limits",
+     "Reading one page as two histories",
+     "Tracing an export bowl, leg by leg",
+     "Matching evidence to the right layer",
+     "Two columns for one figure",
+     "Following a composition backward",
+     "General pattern, specific painting",
      "Looking exercise: three places"
     ],
     "deepScript": [
@@ -856,6 +862,122 @@
      },
      {
       "beat": "14",
+      "narration": "Picture an album page that pairs a copied European figure with a border design. It's tempting to call it European influence and move on. Slow down and split it. Did a European object arrive? Not necessarily, because a print could bring the composition without any painting. Who made the copy, and where? The figure's style alone won't tell you. What about the border? It may follow different habits from the figure, so give it its own question. You now have two elements on one surface, possibly with two histories. Write a separate route line for each, and leave a blank wherever you have no evidence.",
+      "slideTitle": "Reading one page as two histories",
+      "slideBullets": [
+       "Copied figure and border need separate questions",
+       "A composition can arrive without any painting",
+       "Blank route lines are better than guesses"
+      ],
+      "sourceRefs": [
+       {
+        "source": "met-heilbrunn",
+        "locator": "topic: what moved: objects, materials, techniques, images — images travelled separately from objects through prints, drawings, and pattern"
+       },
+       {
+        "source": "met-heilbrunn",
+        "locator": "topic: routes: sea, land, and print — print moved images without moving the original object"
+       }
+      ]
+     },
+     {
+      "beat": "15",
+      "narration": "Here's how you might handle the writing task with export porcelain. Start with the object and what dates it, perhaps a maker's mark or a dated record. Then test the place of making. Analysis of the porcelain body can speak to that when documents are silent. Next, take the journey one leg at a time: China, the Philippines, Mexico, then possibly onward to Europe. The existence of the Manila galleon route shows that such a trip could happen. It doesn't show that your particular bowl made it. For each leg, ask what record puts this piece, or pieces like it, there. Name the carriers and who held power, then state the gap.",
+      "slideTitle": "Tracing an export bowl, leg by leg",
+      "slideBullets": [
+       "Anchor the object before drawing its journey",
+       "A known route doesn't prove one bowl's trip",
+       "Every leg needs evidence, carrier, and power relation"
+      ],
+      "sourceRefs": [
+       {
+        "source": "stokstad-cothren-2025",
+        "locator": "topic: routes: sea, land, and print — the Manila galleon route linked China and Japan"
+       },
+       {
+        "source": "stokstad-cothren-2025",
+        "locator": "topic: reading a route from evidence — materials analysis, for example of porcelain bodies or metal alloys"
+       }
+      ]
+     },
+     {
+      "beat": "16",
+      "narration": "A common slip is letting evidence about one layer answer a question about another. Suppose analysis shows that a metal object's alloy points to a particular place. That helps with where it was made. It doesn't say how the maker learned the technique, or where the design came from. The reverse holds too. A copied composition shows that an image travelled, but says nothing about whether the pigment was imported. And a label reading gift or trade describes a transaction, so it needs that transaction examined. When you finish a claim, underline the layer it concerns. If your evidence sits under a different layer, you still have work to do.",
+      "slideTitle": "Matching evidence to the right layer",
+      "slideBullets": [
+       "Alloy results address making, not design sources",
+       "A copied image says nothing about pigment",
+       "Gift and trade labels need the specific transaction"
+      ],
+      "sourceRefs": [
+       {
+        "source": "stokstad-cothren-2025",
+        "locator": "topic: routes: sea, land, and print — what can materials analysis test that style cannot"
+       },
+       {
+        "source": "smarthistory",
+        "locator": "topic: empire and coercion in the movement of art — gift exchange between courts could be diplomatic and unequal"
+       }
+      ]
+     },
+     {
+      "beat": "17",
+      "narration": "Look again at the carved ivory figure with its detailed dress and base. Your eye can describe the carving, but be careful about what that description delivers. The folds of clothing may remind you of one tradition and the base of another, yet that impression is a lead to follow, not a finding. Write two columns. In the first, put what is observable: the material as identified, the dress, the base, the handling of detail. In the second, put what needs outside proof: where it was carved, who wanted it, and how it reached its present holder.",
+      "slideTitle": "Two columns for one figure",
+      "slideBullets": [
+       "Describe dress, base, and carved detail first",
+       "Treat a stylistic impression as a lead",
+       "Origin, demand, and ownership need outside proof"
+      ],
+      "sourceRefs": [
+       {
+        "source": "met-heilbrunn",
+        "locator": "topic: empire and coercion in the movement of art — why is resemblance alone weak evidence of contact"
+       },
+       {
+        "source": "met-heilbrunn",
+        "locator": "topic: empire and coercion in the movement of art — colonial collecting later removed objects from Benin, the Americas"
+       }
+      ]
+     },
+     {
+      "beat": "18",
+      "narration": "The export bowl isn't your only option for the writing task. A copied engraving changes the shape of the route, because what you are following is a composition, not a single thing passing from hand to hand. So your first step is the later painting or album page, with its date. Your second is the print it appears to depend on. Then look for anything in between, such as a dated drawing or pattern book. If you can't say who brought the print, mention kinds of carrier only as possibilities, and record the actual one as unknown.",
+      "slideTitle": "Following a composition backward",
+      "slideBullets": [
+       "Begin with the dated later work",
+       "Seek drawings or pattern books between the endpoints",
+       "Leave an unidentified carrier marked unknown"
+      ],
+      "sourceRefs": [
+       {
+        "source": "met-heilbrunn",
+        "locator": "topic: reading a route from evidence — intermediate copies matter"
+       },
+       {
+        "source": "smarthistory",
+        "locator": "topic: reading a route from evidence — how did print change image movement"
+       }
+      ]
+     },
+     {
+      "beat": "19",
+      "narration": "Imagine you write that a particular European print reached a Mughal workshop and shaped one painting there. The unit ties its point about images travelling separately from objects to the Heilbrunn reading. That point concerns a general mechanism: prints, drawings, and pattern books carried compositions. It tells you how movement could happen. It does not, by itself, show which sheet a particular painter saw. To close that gap you need a dated comparison between specific works, or a document. If your support describes only the general pattern while your sentence names one painting and one print, the two don't match, so soften the sentence.",
+      "slideTitle": "General pattern, specific painting",
+      "slideBullets": [
+       "Prints explain how compositions could travel",
+       "A mechanism does not identify one source sheet",
+       "Soften claims that outrun their support"
+      ],
+      "sourceRefs": [
+       {
+        "source": "met-heilbrunn",
+        "locator": "topic: what moved: objects, materials, techniques, images — images travelled separately from objects through prints, drawings, and pattern"
+       }
+      ]
+     },
+     {
+      "beat": "20",
       "narration": "Here is your looking exercise. Choose one work and write three places: where it was made, where it was used, and where it is now. Then draw the gaps between them. Next, list what moved under four headings: object, material, technique, and image. Beside each entry, write the evidence, whether a mark, a record, a materials test, or a dated chain of copies. Note who carried it and under what power relations. Wherever you cannot answer, write unknown. You will then have traced a route honestly and named your proof. The closing lesson is simple. Looking carefully becomes history when every connection you claim can be checked by someone else.",
       "slideTitle": "Looking exercise: three places",
       "slideBullets": [
@@ -1510,6 +1632,12 @@
      "Placement and audience",
      "Reading the whole system",
      "Comparison and limits",
+     "Following the floor lines home",
+     "An old pose in a new place",
+     "Explaining a blue robe without genius",
+     "Gold sky, tiled floor",
+     "Whose hand painted the face?",
+     "Writing about a town-hall wall",
      "Looking exercise: patron to perspective"
     ],
     "deepScript": [
@@ -1759,6 +1887,126 @@
      },
      {
       "beat": "14",
+      "narration": "Take a painting with a tiled floor running back into depth. Put your finger on one edge of a tile that points away from you, and extend it. Do the same with another. Where they meet is the vanishing point, and it sits on the horizon line. That point also tells you something about yourself: the picture is organized for one viewer standing still. Next, look at the figures. Do they occupy the floor, with light falling consistently on them, as in Masaccio's frescoes? Or does part of the picture ignore the grid, perhaps with a gold ground? Note both. A mixture isn't a failed attempt. Painters adopted the method selectively, and your job is to say where it operates and what that does for the sacred subject.",
+      "slideTitle": "Following the floor lines home",
+      "slideBullets": [
+       "Extend receding edges to find the vanishing point",
+       "The construction implies one still, standing viewer",
+       "Record where perspective operates and where it stops"
+      ],
+      "sourceRefs": [
+       {
+        "source": "smarthistory",
+        "locator": "topic: perspective and measured space — masaccio's frescoes used perspective and consistent light to place sacred"
+       },
+       {
+        "source": "smarthistory",
+        "locator": "topic: perspective and measured space — many painters combined perspective with older devices such as gold"
+       }
+      ]
+     },
+     {
+      "beat": "15",
+      "narration": "Now try the same discipline on a standing bronze with its weight shifted onto one leg. You can name the pose contrapposto and connect it to ancient models, which sculptors such as Donatello studied. Stopping there gives you a label, and you still need an explanation. Ask what the old form is doing in its new place. Is the setting civic or religious? Who would pass it or pray near it? Then be careful with the word revival. It can suggest that antiquity sat untouched until Italians picked it up again. Texts, techniques, and objects also reached Italy through Byzantine and Islamic transmission. So unless you have evidence for the particular path, say that the model is ancient and leave the route open.",
+      "slideTitle": "An old pose in a new place",
+      "slideBullets": [
+       "Naming contrapposto is only the first step",
+       "Ask what setting and audience the pose serves",
+       "Ancient origin doesn't settle the transmission path"
+      ],
+      "sourceRefs": [
+       {
+        "source": "stokstad-cothren-2025",
+        "locator": "topic: humanism and ancient models — sculptors such as Donatello studied Roman bronze and marble works"
+       },
+       {
+        "source": "smarthistory",
+        "locator": "topic: humanism and ancient models — ancient models reached Italy also through Byzantine and Islamic transmission"
+       }
+      ]
+     },
+     {
+      "beat": "16",
+      "narration": "For the writing task, suppose you choose an altarpiece and want to explain the deep blue robe. A weak answer says the painter had a brilliant sense of colour. A stronger one builds a chain. Who was the patron: a guild, a banking family, a confraternity, a pope? Where would the work stand, and who would see it there? Does a contract or account book survive that mentions ultramarine? If it does, you can say the colour was agreed and paid for. If it doesn't, say that expensive blue suggests a costly commission, and mark that as inference. Add the workshop, where assistants may have painted parts. End with one thing you can't establish, such as exactly which hand laid in the robe.",
+      "slideTitle": "Explaining a blue robe without genius",
+      "slideBullets": [
+       "Chain patron, setting, audience, contract, and workshop",
+       "Separate documented payment from inferred cost",
+       "Close by naming what you cannot establish"
+      ],
+      "sourceRefs": [
+       {
+        "source": "smarthistory",
+        "locator": "topic: cities, patrons, and workshops — contracts and account books survive for many commissions, letting historians"
+       },
+       {
+        "source": "smarthistory",
+        "locator": "topic: materials and the connected workshop — why was ultramarine a budget decision"
+       }
+      ]
+     },
+     {
+      "beat": "17",
+      "narration": "Picture an altarpiece where a robed figure sits against gold while the floor tiles below run back in converging lines. You might be tempted to call the painter confused, or halfway to learning perspective. Try reading each part by its job instead. The floor builds measured space for someone standing in one spot. The gold refuses depth and sets the figure apart, and it was also a costly item a contract could name. Since many painters combined these devices, describe where one stops and the other starts before you judge.",
+      "slideTitle": "Gold sky, tiled floor",
+      "slideBullets": [
+       "Floor tiles construct depth for one viewer",
+       "Gold sets the sacred figure apart",
+       "Mixed devices are choices to describe"
+      ],
+      "sourceRefs": [
+       {
+        "source": "smarthistory",
+        "locator": "topic: perspective and measured space — many painters combined perspective with older devices such as gold"
+       },
+       {
+        "source": "alberti-spencer-1966",
+        "locator": "topic: perspective and measured space — perspective is a construction, not a copy of vision"
+       }
+      ]
+     },
+     {
+      "beat": "18",
+      "narration": "Suppose someone claims that a master painted every inch of a commissioned altarpiece. How would you check? Contracts and account books survive for many commissions, so start there. A contract can tell you the agreed subject, materials, deadline, and price. An account book can show what was paid. Neither automatically tells you whose hand laid down a particular face, because a master contracted while apprentices and assistants executed parts. A mismatch would be a later biography praising solitary work where documents point to a team.",
+      "slideTitle": "Whose hand painted the face?",
+      "slideBullets": [
+       "Contracts record subject, materials, deadline, and price",
+       "Payment records do not identify every hand",
+       "Compare later biography against surviving documents"
+      ],
+      "sourceRefs": [
+       {
+        "source": "smarthistory",
+        "locator": "topic: cities, patrons, and workshops — contracts and account books survive for many commissions, letting historians"
+       },
+       {
+        "source": "kleiner-2020",
+        "locator": "topic: limits of the rebirth story — how did workshops actually produce a commissioned work"
+       }
+      ]
+     },
+     {
+      "beat": "19",
+      "narration": "A town-hall fresco makes a fine choice for your three hundred words, because it stops you from borrowing the altarpiece answer. The patron is likely to be civic, such as a city government, but name one only if your evidence does. The setting is a place of rule, so ask who walked in and looked up. Then pick a single choice, perhaps a measured architectural space or a figure borrowing an ancient pose, and say what it might do for that audience. Finish with one thing you could not establish, such as who painted which section.",
+      "slideTitle": "Writing about a town-hall wall",
+      "slideBullets": [
+       "Name the civic patron only from evidence",
+       "Link one visual choice to its audience",
+       "End with a stated uncertainty"
+      ],
+      "sourceRefs": [
+       {
+        "source": "kleiner-2020",
+        "locator": "topic: cities, patrons, and workshops — florence's guilds and banking families, Venice's state and confraternities"
+       },
+       {
+        "source": "smarthistory",
+        "locator": "topic: limits of the rebirth story — most people encountered images in churches and streets, not"
+       }
+      ]
+     },
+     {
+      "beat": "20",
       "narration": "For your looking exercise, choose one Italian Renaissance painting or relief. First, ask who paid and where it stood. Next, find the horizon line and follow any orthogonals toward their meeting point. Decide where a viewer is imagined to stand, and notice whether the whole image obeys that system or only part of it. Then identify an ancient model, such as a pose, a column, or an arch, and ask what has been newly invented around it. Finally, name a material or object that points to trade. In a few sentences, connect patron, space, and matter. That is the takeaway: the Renaissance becomes clearer when you explain it as human, civic, and connected.",
       "slideTitle": "Looking exercise: patron to perspective",
       "slideBullets": [
@@ -2402,6 +2650,12 @@
      "Traveling artists and compositions",
      "Price, multiplicity, and survival",
      "A spectrum, not two camps",
+     "When is a mirror a symbol?",
+     "What the marks can and cannot prove",
+     "Comparing two saints, question by question",
+     "Reading labour in a line",
+     "One survivor, how many owners?",
+     "What the press left alone",
      "Look twice: surface and numbers"
     ],
     "deepScript": [
@@ -2663,6 +2917,126 @@
      },
      {
       "beat": "14",
+      "narration": "Imagine an oil painting of a room, with a mirror on the wall and light coming through a window. You notice the mirror and want to announce what it stands for. Hold that thought. First, describe what the paint does: how the light falls, how layered colour builds the surface, how small the details become. That much you can see. Then ask what would support a symbolic meaning. Is there an inscription? A text from the time? Something about the patron or setting that points one way? If so, make the case and cite it. If you have none, you can still say the detail rewards repeated looking. You just can't claim a fixed code.",
+      "slideTitle": "When is a mirror a symbol?",
+      "slideBullets": [
+       "Describe the paint before assigning meaning",
+       "Look for inscriptions, texts, patron, or setting",
+       "Without support, claim attention, not a code"
+      ],
+      "sourceRefs": [
+       {
+        "source": "smarthistory",
+        "locator": "topic: oil painting and close looking — symbolic detail is debated case by case"
+       },
+       {
+        "source": "stokstad-cothren-2025",
+        "locator": "topic: oil painting and close looking — domestic interiors, mirrors, and inscriptions invited close, repeated viewing"
+       }
+      ]
+     },
+     {
+      "beat": "15",
+      "narration": "Now hold an engraving and treat every mark as a separate claim. The dense cross-hatching tells you about the work of cutting lines into copper. A monogram points to a designer, but be careful: Dürer's was valuable enough that copies of his prints led him to seek legal protection. So a familiar sign doesn't by itself settle whose hand made your sheet. Look for a cutter's mark and a publisher's address too. Then resist one more shortcut. If only a single impression seems to survive, don't conclude that only one was ever made. Handled and pasted sheets disappear. Scarcity today and scarcity then are different questions.",
+      "slideTitle": "What the marks can and cannot prove",
+      "slideBullets": [
+       "A monogram alone doesn't settle who made it",
+       "Check for cutter's mark and publisher's address",
+       "Rare today may once have been common"
+      ],
+      "sourceRefs": [
+       {
+        "source": "stokstad-cothren-2025",
+        "locator": "topic: authorship, copying, and privilege — albrecht Dürer's monogram became a brand"
+       },
+       {
+        "source": "kleiner-2020",
+        "locator": "topic: authorship, copying, and privilege — a print could carry a designer's monogram, a cutter's mark"
+       }
+      ]
+     },
+     {
+      "beat": "16",
+      "narration": "When you write your comparison, don't describe the panel for half the space and then the print. Move question by question. Suppose both show a saint. On price, set commissioned painting against a sheet that a household could buy. On authorship, set a master's workshop against a designer, cutter, and publisher. On setting, set a church altar against a home wall. Then give the continuity its own sentence. Both images could serve devotion, and both came from work divided among several hands. That second point guards against a tidy story in which paintings have one maker and prints have many. Print multiplied the image and widened ownership. Shared labour was already there.",
+      "slideTitle": "Comparing two saints, question by question",
+      "slideBullets": [
+       "Compare price, authorship, and setting side by side",
+       "Devotion and shared labour continue across media",
+       "Print widened ownership of the image"
+      ],
+      "sourceRefs": [
+       {
+        "source": "kleiner-2020",
+        "locator": "topic: images, religion, and argument — cheap devotional prints supported private prayer in homes, extending image"
+       },
+       {
+        "source": "kleiner-2020",
+        "locator": "topic: north and south in exchange — who could own a printed devotional image"
+       }
+      ]
+     },
+     {
+      "beat": "17",
+      "narration": "Set the black-line saint beside the densely cross-hatched engraving and read them as two kinds of labour. In the woodcut, the bold lines are what the cutter left standing, while the wood around them was carved away. In the engraving, each stroke began as a groove cut into copper, and shading builds from many fine cuts crossing. The hand colouring on the saint is a separate matter: colour added to a printed outline does not turn the sheet into a painting. Let process guide your estimate of cost, then look for evidence.",
+      "slideTitle": "Reading labour in a line",
+      "slideBullets": [
+       "Bold woodcut lines were left standing",
+       "Engraved shading builds from crossing grooves",
+       "Added colour does not make a painting"
+      ],
+      "sourceRefs": [
+       {
+        "source": "stokstad-cothren-2025",
+        "locator": "topic: print processes and the image business — how did woodcut and engraving differ in cost and line"
+       },
+       {
+        "source": "kleiner-2020",
+        "locator": "topic: print processes and the image business — woodcut relief printing suited text and image on the same"
+       }
+      ]
+     },
+     {
+      "beat": "18",
+      "narration": "Here is a claim to test: because only one copy of a woodcut survives, few people ever owned it. The reasoning fails. Cheap sheets were pasted, handled, and thrown away, so a single survivor can come from a huge edition. But that survivor does not prove a huge edition either. To say more, you would want evidence about the publisher who financed it or how it was sold. A publisher's address points to a business, not a count. The honest verdict is that survival alone cannot give you the number.",
+      "slideTitle": "One survivor, how many owners?",
+      "slideBullets": [
+       "Handled sheets often vanished",
+       "A lone copy fixes no edition size",
+       "Publisher's address shows business, not quantity"
+      ],
+      "sourceRefs": [
+       {
+        "source": "stokstad-cothren-2025",
+        "locator": "topic: print processes and the image business — publishers financed editions, hired designers and cutters, and sold"
+       },
+       {
+        "source": "smarthistory",
+        "locator": "topic: print processes and the image business — printed maps, broadsheets, and devotional images reached buyers who could"
+       }
+      ]
+     },
+     {
+      "beat": "19",
+      "narration": "The easiest part of the comparison to skip is what print did not change. It is tempting to write that the panel was religious and the print was modern, or that one was original and the other merely copied. Both moves fail. A printed saint could still serve private prayer, much as a painted holy image served devotion. And because copying was normal workshop practice, a printed copy is not automatically a lesser or suspect thing. Choose one continuity, tie it to your two images, and then state what multiplicity altered: how many people could hold that picture.",
+      "slideTitle": "What the press left alone",
+      "slideBullets": [
+       "Devotion continued from panel to sheet",
+       "Copying was already normal workshop practice",
+       "Then state what multiplicity changed"
+      ],
+      "sourceRefs": [
+       {
+        "source": "met-heilbrunn",
+        "locator": "topic: authorship, copying, and privilege — copying was normal workshop practice and a route of influence"
+       },
+       {
+        "source": "kleiner-2020",
+        "locator": "topic: images, religion, and argument — cheap devotional prints supported private prayer in homes, extending image"
+       }
+      ]
+     },
+     {
+      "beat": "20",
       "narration": "Here is a looking exercise. Choose one northern panel and one print, using openly licensed reproductions whose license and provenance you have checked on the holder's page. With the panel, spend several minutes on surface: find a reflection, a fur edge, a distant view, and ask how layered paint produces it. With the print, look for raised-line boldness or fine engraved strokes, then search for a monogram, a cutter's mark, and a publisher's address. Finally, ask how many copies might have existed and who could afford one. The takeaway is this: print changed circulation by multiplying images, changed authorship by dividing and contesting it, and changed price by opening ownership to many more people.",
       "slideTitle": "Look twice: surface and numbers",
       "slideBullets": [
@@ -3319,6 +3693,12 @@
      "Albums and gathered sources",
      "One language, many materials",
      "Limits of court unity",
+     "One flower, tile to silk",
+     "What would the writing take with it?",
+     "How far can a miniature testify?",
+     "A neighbour's route through the complex",
+     "Testing a one-studio claim",
+     "Pinning down what changed",
      "Find writing, follow motifs"
     ],
     "deepScript": [
@@ -3580,6 +3960,126 @@
      },
      {
       "beat": "14",
+      "narration": "Try following one flower from a tile panel to a court silk. Resist saying that the weaver copied the tile. The likelier account, when both belong to court production, runs through a shared design drawing from the nakkashane that each workshop translated into its own material. Then ask what changed. On the tile, colour sits under a clear glaze and the flower is fixed to a wall in a mosque or palace. On the silk, it can grow large and move with a wearer, or pass to someone as a gift. One viewer meets it while standing in a building. Another reads it as a sign of rank. Similar shape, different job.",
+      "slideTitle": "One flower, tile to silk",
+      "slideBullets": [
+       "Shared drawings link media better than direct copying",
+       "Glazed wall surface and worn silk behave differently",
+       "The same shape can do different jobs"
+      ],
+      "sourceRefs": [
+       {
+        "source": "met-heilbrunn",
+        "locator": "topic: tile, textile, and surface design — motifs moved between tile, textile, and manuscript borders through shared"
+       },
+       {
+        "source": "blair-bloom-1994",
+        "locator": "topic: tile, textile, and surface design — court textiles in silk and velvet carried large-scale floral"
+       }
+      ]
+     },
+     {
+      "beat": "15",
+      "narration": "Writing asks for the same comparison. Set a tughra on a decree beside an inscription on a mosque. Both are fine script under the prestige of the court, yet they aren't interchangeable. The monogram authenticates: it tells an official that this document carries the sultan's authority. A building inscription can name a patron, give a date, and state a pious intention to people who approach. So when you meet Ottoman lettering, ask what it would take away if it vanished. Remove the tughra and the decree loses its mark of authority. Remove the inscription and the building still stands, but its public statement about who gave it and why goes quiet.",
+      "slideTitle": "What would the writing take with it?",
+      "slideBullets": [
+       "A tughra authenticates a document with sovereign authority",
+       "Building inscriptions speak of patron, date, and piety",
+       "Imagine its removal to find its function"
+      ],
+      "sourceRefs": [
+       {
+        "source": "blair-bloom-1994",
+        "locator": "topic: calligraphy across media — the tughra, the sultan's calligraphic monogram, authenticated documents and displayed"
+       },
+       {
+        "source": "met-heilbrunn",
+        "locator": "topic: calligraphy across media — inscriptions on buildings named patrons, dates, and pious intentions, making"
+       }
+      ]
+     },
+     {
+      "beat": "16",
+      "narration": "A miniature of robed officials in a courtyard makes a good test of evidence. It may preserve observed details of costume, so it can help you picture court ceremony. It was also made to serve the dynasty's own memory. Hold both facts. Ask which features you're using: a garment, the order in which people stand, the sense of calm control. The garment might be checked against surviving textiles. The arrangement fits what we know about graded access at Topkapi, though fitting isn't proving. The calm is the hardest of the three, because a court history has reasons to show the court composed. Treat it as a presentation, then ask what supports anything beyond that.",
+      "slideTitle": "How far can a miniature testify?",
+      "slideBullets": [
+       "Observed costume detail has documentary value",
+       "Court histories served dynastic memory",
+       "Treat composed order as presentation first"
+      ],
+      "sourceRefs": [
+       {
+        "source": "bloom-blair-1997",
+        "locator": "topic: miniature painting and history — court painters illustrated histories of sultans, campaigns, and ceremonies, recording"
+       },
+       {
+        "source": "kleiner-2020",
+        "locator": "topic: architecture and the imperial city — palace spaces such as Topkapi organized court ritual through courtyards"
+       }
+      ]
+     },
+     {
+      "beat": "17",
+      "narration": "Walk through the labelled mosque complex as a neighbour might, not as a visitor hunting for the dome. The prayer hall is where the half-domes and minarets announce the court's presence. Move outward. A school serves learning, a hospital serves the sick, baths serve daily washing, and markets serve buying and selling. Now ask what keeps these going. Charitable endowments set aside property and income for them, so the diagram is also a picture of funding. When you explain such a building, give each part a user.",
+      "slideTitle": "A neighbour's route through the complex",
+      "slideBullets": [
+       "Prayer hall announces the court's presence",
+       "Each service building has its users",
+       "Endowments set aside property and income"
+      ],
+      "sourceRefs": [
+       {
+        "source": "met-heilbrunn",
+        "locator": "topic: architecture and the imperial city — complexes structured neighbourhoods and charitable endowments, so architecture was social"
+       },
+       {
+        "source": "blair-bloom-1994",
+        "locator": "topic: the court atelier system — what did a mosque complex include besides a prayer hall"
+       }
+      ]
+     },
+     {
+      "beat": "18",
+      "narration": "Suppose you read that a tile and a manuscript border share a flower because one studio designed both. The claim rests on shared design drawings circulating from the nakkashane, so drawings and court registers are the kind of evidence to look for. A register may name artists, and a signature may identify a hand, yet neither by itself links a particular drawing to a particular tile. A mismatch might be a piece from a provincial workshop, adapting a court model for local patrons. Then resemblance still matters, but it no longer shows that the capital made the object.",
+      "slideTitle": "Testing a one-studio claim",
+      "slideBullets": [
+       "Seek drawings and court registers",
+       "Names and signatures have limited reach",
+       "Provincial adaptation complicates a capital origin"
+      ],
+      "sourceRefs": [
+       {
+        "source": "met-heilbrunn",
+        "locator": "topic: the court atelier system — artists signed some works and are named in court registers"
+       },
+       {
+        "source": "kleiner-2020",
+        "locator": "topic: the court atelier system — provincial workshops adapted court designs for local patrons, so Ottoman"
+       }
+      ]
+     },
+     {
+      "beat": "19",
+      "narration": "Your comparison needs one real change between media, and \"it looks different\" will not do. Choose a dimension you can point to. Scale: a large floral pattern on a silk robe reads from across a room, while a border flower sits close to a reader's eye. Colour: name only what you can see, such as cobalt, turquoise, or tomato red on a tile. Meaning: a gift of cloth can signal rank between giver and receiver, something a wall does not do in the same way.",
+      "slideTitle": "Pinning down what changed",
+      "slideBullets": [
+       "Scale alters viewing distance",
+       "Name only colours you can see",
+       "Gifted cloth carries rank between people"
+      ],
+      "sourceRefs": [
+       {
+        "source": "blair-bloom-1994",
+        "locator": "topic: tile, textile, and surface design — court textiles in silk and velvet carried large-scale floral"
+       },
+       {
+        "source": "bloom-blair-1997",
+        "locator": "topic: tile, textile, and surface design — iznik tile workshops produced underglaze-painted ceramics in cobalt, turquoise"
+       }
+      ]
+     },
+     {
+      "beat": "20",
       "narration": "Try this looking exercise with openly licensed images, after checking each one's license, provenance, and any viewing protocol with its holder. First, find the writing and ask where it sits, what job it does, and who could see or read it. Second, choose one motif and follow it across two materials, noting what stays and what changes. Third, list the people needed to make the object: designer, calligrapher, painter, potter, weaver, or builder, as appropriate. The takeaway is that Ottoman court art was teamwork under hierarchy. Workshops coordinated skills and designs, while calligraphy linked faith, government, and architecture, giving sovereignty and devotion a form that worked across many materials.",
       "slideTitle": "Find writing, follow motifs",
       "slideBullets": [
@@ -4235,6 +4735,12 @@
      "Inscriptions, Remounting, and Provenance",
      "Capitals in Tile and Stone",
      "Comparing the Two Ateliers",
+     "Beyond Books Versus Albums",
+     "Following One Globe",
+     "Three Witnesses on One Page",
+     "Battle and text on one leaf",
+     "Was this bird painted for Jahangir?",
+     "Describe how each page was seen",
      "Look Slowly, Compare Carefully"
     ],
     "deepScript": [
@@ -4492,6 +4998,126 @@
      },
      {
       "beat": "14",
+      "narration": "There is a tempting shortcut to avoid: Persia made books, India made albums. It falls apart quickly. Safavid painters also produced single pages for albums, and Mughal ateliers illustrated imperial histories and memoirs. So when you compare two pages, sort each by what it was made to do. Does it carry a story forward among other pages, or invite attention on its own? Answer from the page in front of you, then name the court.",
+      "slideTitle": "Beyond Books Versus Albums",
+      "slideBullets": [
+       "Safavids also painted single album pages",
+       "Mughals also illustrated histories and memoirs",
+       "Sort by the page's job, then court"
+      ],
+      "sourceRefs": [
+       {
+        "source": "met-heilbrunn",
+        "locator": "topic: safavid ateliers and the manuscript — under Shah Abbas in Isfahan, single-page paintings and drawings"
+       },
+       {
+        "source": "blair-bloom-1994",
+        "locator": "topic: the mughal imperial atelier — imperial histories and memoirs were illustrated as dynastic records, placing"
+       }
+      ]
+     },
+     {
+      "beat": "15",
+      "narration": "Suppose your comparison turns to a globe in a Mughal painting. Saying it came from Europe earns only a starting point. Take three steps. First, the route: engravings arriving with Jesuit missions and trade. Second, the change: a printed image is now part of a painted page, among other forms a workshop chose. Third, the job: ask what it does for the emperor shown there. If you can describe only the source, you have found a borrowing but not yet explained a transformation.",
+      "slideTitle": "Following One Globe",
+      "slideBullets": [
+       "Route: Jesuit missions and trade",
+       "Change: printed motif enters painted page",
+       "Job: ask how it serves the emperor"
+      ],
+      "sourceRefs": [
+       {
+        "source": "bloom-blair-1997",
+        "locator": "topic: european and chinese inputs, selected — european engravings reached Mughal courts through Jesuit missions and trade"
+       },
+       {
+        "source": "met-heilbrunn",
+        "locator": "topic: european and chinese inputs, selected — adaptation was selective"
+       }
+      ]
+     },
+     {
+      "beat": "16",
+      "narration": "Treat an album page as three witnesses: the central image, the border, and the writing. They may not speak for the same moment. Borders were often made by different hands, and later owners remounted pages and added attributions. So a name written beside a portrait is evidence worth reporting, but say what it is: an inscription attributing the work. Before using a gold floral frame to describe the painter's original plan, ask whether image and border started out together.",
+      "slideTitle": "Three Witnesses on One Page",
+      "slideBullets": [
+       "Image, border, and writing may differ in date",
+       "Report a written name as an attribution",
+       "Ask whether border and image began together"
+      ],
+      "sourceRefs": [
+       {
+        "source": "lee-hutton-2023",
+        "locator": "topic: albums, borders, and viewing — later owners remounted pages and added attributions, so an album"
+       },
+       {
+        "source": "met-heilbrunn",
+        "locator": "topic: albums, borders, and viewing — inscriptions on album pages recorded artists, subjects, and later owners"
+       }
+      ]
+     },
+     {
+      "beat": "17",
+      "narration": "On a manuscript page, script columns and a battle scene compete for your eye. Begin with the writing: it anchors the picture to a text, perhaps an episode from an epic such as the Shahnameh, though you need an identification before saying so. Next, sort the work into tasks. Someone wrote, someone laid out the composition, others applied colour, and gold may have needed a gilder. You cannot name those people just by looking. You can, however, see that the page had to be planned as one thing, with room for both words and action.",
+      "slideTitle": "Battle and text on one leaf",
+      "slideBullets": [
+       "Identify the text before naming the story",
+       "Separate writing, layout, colour, and gilding",
+       "Shared planning shows in the layout"
+      ],
+      "sourceRefs": [
+       {
+        "source": "blair-bloom-1994",
+        "locator": "topic: safavid ateliers and the manuscript — production was divided among calligrapher, designer, colourists, and gilders"
+       },
+       {
+        "source": "bloom-blair-1997",
+        "locator": "topic: safavid ateliers and the manuscript — safavid royal workshops produced illustrated Shahnameh and other literary manuscripts"
+       }
+      ]
+     },
+     {
+      "beat": "18",
+      "narration": "A painted bird invites a confident sentence: this was drawn from life, for the emperor. Separate the parts of that claim. Close observation and natural-history study are associated with Jahangir's court, so that setting is worth testing. Observed detail in the feathers or stance is something you can describe. Neither fact dates this page or proves the painter saw this particular bird. An inscription naming an artist or subject would add evidence, though later owners added attributions too. So a mismatch, such as a note disagreeing with the style or a border from another moment, is a reason to report doubt rather than force agreement.",
+      "slideTitle": "Was this bird painted for Jahangir?",
+      "slideBullets": [
+       "Jahangir's court is a setting to test",
+       "Detail alone cannot date a page",
+       "Report conflicts between note, style, and border"
+      ],
+      "sourceRefs": [
+       {
+        "source": "lee-hutton-2023",
+        "locator": "topic: the mughal imperial atelier — natural-history studies of animals, birds, and plants under Jahangir joined"
+       },
+       {
+        "source": "met-heilbrunn",
+        "locator": "topic: albums, borders, and viewing — inscriptions on album pages recorded artists, subjects, and later owners"
+       }
+      ]
+     },
+     {
+      "beat": "19",
+      "narration": "Audience is where comparisons often go thin. Writing that both pages were for the court is true and not enough. Describe the act of viewing. A book page belongs to a sequence, so a reader meets the scene among the words that lead through it. An album page is gathered with others of different kinds, turned in company, and perhaps argued over. Then say how that changes what a viewer might enjoy: following a story in one case, comparing hands and likenesses in the other. Offer these as tendencies, and tie the contrast to your two objects rather than to two whole courts.",
+      "slideTitle": "Describe how each page was seen",
+      "slideBullets": [
+       "Book pages unfold within a sequence",
+       "Album leaves invite social comparison",
+       "State viewing contrasts as tendencies"
+      ],
+      "sourceRefs": [
+       {
+        "source": "bloom-blair-1997",
+        "locator": "topic: albums, borders, and viewing — albums, or muraqqa, gathered miniatures, calligraphy, and drawings between decorated"
+       },
+       {
+        "source": "bloom-blair-1997",
+        "locator": "topic: safavid ateliers and the manuscript — what was a kitabkhana"
+       }
+      ]
+     },
+     {
+      "beat": "20",
       "narration": "Here is a looking exercise. Choose a court miniature and give it several quiet minutes. First, trace the border and ask whether it seems to share a hand with the center. Second, find the writing and consider how the image makes room for it. Third, separate the tasks: line, color, faces, landscape, gold. Fourth, look for anything that might come from European prints or Chinese design, and ask what it does there. Finally, ask who was meant to hold this page, and in what company. The takeaway is this: Persian and Mughal ateliers were organized, selective, and purposeful. They shared much, borrowed with judgment, and shaped what they borrowed to serve their own courts.",
       "slideTitle": "Look Slowly, Compare Carefully",
       "slideBullets": [
@@ -5148,6 +5774,12 @@
      "The Suzhou Garden",
      "Collecting Shapes What Survives",
      "Three Worlds, Porous Borders",
+     "Two Meanings of Copying",
+     "A Mountain in Two Media",
+     "When the Label Says Jingdezhen",
+     "Where Does a Painting Manual Sit?",
+     "The Scholar Who Sells a Scroll",
+     "Proving a Jar Followed the Palace",
      "Three Objects, Three Audiences"
     ],
     "deepScript": [
@@ -5409,6 +6041,126 @@
      },
      {
       "beat": "14",
+      "narration": "Copying is a good place to test your sorting, because the same verb covers very different acts. A scholar working through an old master's brushwork is training the hand and claiming a lineage. A commercial workshop repeating a court design is answering demand, sometimes by adapting it, sometimes by counterfeiting. Both produce resemblance. To tell them apart, ask what the copy announces. Does it say, I have studied this master? Or does it borrow the prestige of the palace for a buyer? Then check who received it before you call either one fake.",
+      "slideTitle": "Two Meanings of Copying",
+      "slideBullets": [
+       "Scholarly copying trained hands and claimed lineage",
+       "Workshops adapted or counterfeited court designs",
+       "Ask what the copy announces, and to whom"
+      ],
+      "sourceRefs": [
+       {
+        "source": "lee-hutton-2023",
+        "locator": "topic: literati painting and calligraphy — copying old masters was a disciplined way to learn"
+       },
+       {
+        "source": "lee-hutton-2023",
+        "locator": "topic: court production and imperial image — court taste set models that commercial workshops copied, adapted"
+       }
+      ]
+     },
+     {
+      "beat": "15",
+      "narration": "Here is how you might handle the comparison task using landscape. Pair an inscribed ink scroll with a landscape in a printed painting manual. For the scroll, point to brushwork, changes in ink tone, and writing on the same surface. The likely setting is a circle of educated peers, where those choices speak of cultivation. For the manual, the maker is a publisher's operation, and the buyer may be a learner with no master nearby. There the rocks and trees work as models to follow. The mountain may look related, but one invites judgment of a person, while the other teaches a method.",
+      "slideTitle": "A Mountain in Two Media",
+      "slideBullets": [
+       "Scroll: brushwork and writing signal cultivation",
+       "Manual: rocks and trees become models",
+       "Related forms can serve different purposes"
+      ],
+      "sourceRefs": [
+       {
+        "source": "clunas-2009",
+        "locator": "topic: literati painting and calligraphy — literati, or scholar-amateur, painting prized expressive brushwork, ink tonality"
+       },
+       {
+        "source": "lee-hutton-2023",
+        "locator": "topic: print and the illustrated book — painting manuals codified brush methods and motifs, letting learners far"
+       }
+      ]
+     },
+     {
+      "beat": "16",
+      "narration": "Suppose a label tells you only that a blue-and-white vase came from Jingdezhen. That places its making, but it does not yet place its audience, since imperial, domestic, and export wares all came from that city. Look next at shape and motif for signs of adaptation to a particular market. Consider any reign mark as one clue among several. A later metal mount tells you how an owner treated the piece, which may differ from what its makers planned. If the evidence stops short, say which audiences remain possible. That is a stronger answer than a confident guess.",
+      "slideTitle": "When the Label Says Jingdezhen",
+      "slideBullets": [
+       "One kiln city served several audiences",
+       "Shape, motif, and mark are combined clues",
+       "Name the possibilities the evidence leaves open"
+      ],
+      "sourceRefs": [
+       {
+        "source": "met-heilbrunn",
+        "locator": "topic: porcelain, kilns, and export — blue-and-white ware used imported cobalt and Chinese designs, then adapted"
+       },
+       {
+        "source": "kleiner-2020",
+        "locator": "topic: porcelain, kilns, and export — reign marks could be copied on later or commercial wares"
+       }
+      ]
+     },
+     {
+      "beat": "17",
+      "narration": "Picture the audience diagram with its three columns for makers, buyers, and materials, then try dropping a painting manual into it. The maker column takes a commercial publisher. The material is a woodblock page. The buyer is an urban reader, perhaps a learner far from any master. So far it sits neatly in the market world. Yet it teaches brush methods, and brushwork is exactly what scholar painting prized. Record both facts. The diagram sorts the object, and a second note shows what crosses over.",
+      "slideTitle": "Where Does a Painting Manual Sit?",
+      "slideBullets": [
+       "Publisher, woodblock page, urban learner",
+       "Market product teaching brush methods",
+       "Record the category and the crossover"
+      ],
+      "sourceRefs": [
+       {
+        "source": "lee-hutton-2023",
+        "locator": "topic: print and the illustrated book — painting manuals codified brush methods and motifs, letting learners far"
+       },
+       {
+        "source": "met-heilbrunn",
+        "locator": "topic: court production and imperial image — what did painting manuals do"
+       }
+      ]
+     },
+     {
+      "beat": "18",
+      "narration": "Here is a harder case. Suppose a literati painter sells a scroll. Does the sale move that painting into commercial production? Not automatically. These worlds overlapped, and money is only one clue. Ask how the work was made to be judged. If brushwork, inscription, and personal cultivation carry its value, it still speaks the scholar's language, even with a buyer attached. Write down the sale, then, as part of the scroll's history, and let the brush and the writing tell you which audience it first addressed.",
+      "slideTitle": "The Scholar Who Sells a Scroll",
+      "slideBullets": [
+       "A sale does not settle the category",
+       "Judge by brushwork, inscription, and cultivation",
+       "Keep the payment in the scroll's history"
+      ],
+      "sourceRefs": [
+       {
+        "source": "clunas-2009",
+        "locator": "topic: literati painting and calligraphy — literati, or scholar-amateur, painting prized expressive brushwork, ink tonality"
+       },
+       {
+        "source": "met-heilbrunn",
+        "locator": "topic: literati painting and calligraphy — what did literati painting prize over finish"
+       }
+      ]
+     },
+     {
+      "beat": "19",
+      "narration": "How would you test the claim that commercial workshops took their models from court taste? The unit's reference on that point is where you check the general pattern of copying, adapting, and counterfeiting. It cannot tell you that one particular jar followed one particular palace design. For that, you would need to set the two side by side and compare shape, motif, and mark. A mismatch would be a supposed model that shares only a broad floral theme. A shared theme is common ground, while borrowing needs closer agreement.",
+      "slideTitle": "Proving a Jar Followed the Palace",
+      "slideBullets": [
+       "General pattern differs from a particular case",
+       "Compare shape, motif, and mark side by side",
+       "A shared floral theme is not enough"
+      ],
+      "sourceRefs": [
+       {
+        "source": "lee-hutton-2023",
+        "locator": "topic: court production and imperial image — court taste set models that commercial workshops copied, adapted"
+       },
+       {
+        "source": "kleiner-2020",
+        "locator": "topic: porcelain, kilns, and export — reign marks could be copied on later or commercial wares"
+       }
+      ]
+     },
+     {
+      "beat": "20",
       "narration": "For a looking exercise, place three objects in your mind or on your desk: an ink landscape with inscriptions, a blue-and-white vessel, and a woodblock illustrated page. For each, describe the material before anything else. Ink on paper records the speed and pressure of a hand. Painting under glaze sits on a shaped, fired body. A printed line began as a ridge on carved wood. Next, ask who made it, who paid or received it, and how it was used. Finally, say which clues are firm and which are uncertain. The takeaway: distinguishing court, literati, and commercial production begins with audience, and careful looking shows how often those audiences borrowed from one another.",
       "slideTitle": "Three Objects, Three Audiences",
       "slideBullets": [
@@ -6065,6 +6817,12 @@
      "Gateways, routes, and evidence",
      "Two ink traditions compared",
      "No single national essence",
+     "Did the Bowl or the Maker Move?",
+     "Pairing a Scroll with a Jar",
+     "Korea Beyond the White Jar",
+     "Observed Scenery and an Inherited Brush",
+     "Ships on a Screen",
+     "Checking a Caption About Kyushu",
      "Looking exercise: room before nation"
     ],
     "deepScript": [
@@ -6314,6 +7072,122 @@
      },
      {
       "beat": "14",
+      "narration": "A rough tea bowl can raise two quite different questions. Did the bowl travel, or did the person who knew how to make it? A Korean rice bowl revalued in a Japanese tea gathering changed meaning because new users saw it differently. A bowl from a Kyushu kiln shaped by relocated Korean potters points to transferred skill, and often to violence. The two may share an uneven rim or a quiet glaze. Looks alone will not settle which story applies. You need to know where it was made, by whom, and how it arrived.",
+      "slideTitle": "Did the Bowl or the Maker Move?",
+      "slideBullets": [
+       "Revalued objects gain meaning from new users",
+       "Relocated potters carried skill, often under violence",
+       "Similar glazes cannot settle which story applies"
+      ],
+      "sourceRefs": [
+       {
+        "source": "met-heilbrunn",
+        "locator": "topic: ceramic exchange and forced migration — japanese tea wares also drew on Korean rice bowls revalued"
+       },
+       {
+        "source": "mason-2005",
+        "locator": "topic: ceramic exchange and forced migration — korean techniques, clay knowledge, and forms entered Japanese ceramics"
+       }
+      ]
+     },
+     {
+      "beat": "15",
+      "narration": "For the written comparison, try pairing a Sesshū ink landscape with a Joseon white porcelain jar. Give each a chain of institution, viewer, and visible choice. Sesshū belongs in your discussion of Zen temple culture, where open space and abbreviated strokes could reward a trained, reflective eye. The jar belongs to a Confucian court, where a quiet shape and sparse decoration suit ideals of restraint. Then handle movement honestly. Sesshū travelled to China to study. If your jar shows no evidence of being moved, say so, and do not attach the story of the captured potters to it.",
+      "slideTitle": "Pairing a Scroll with a Jar",
+      "slideBullets": [
+       "Link institution, viewer, and visible choice",
+       "Sesshū's travel shows movement for study",
+       "Do not attach capture stories without evidence"
+      ],
+      "sourceRefs": [
+       {
+        "source": "mason-2005",
+        "locator": "topic: muromachi ink, zen, and tea — painters such as Sesshū studied Chinese models and travelled"
+       },
+       {
+        "source": "arts-of-korea-1998",
+        "locator": "topic: joseon court, confucian taste, white porcelain — joseon court kilns produced white porcelain whose restrained form"
+       }
+      ]
+     },
+     {
+      "beat": "16",
+      "narration": "The warning about national style applies to Korea just as much as to Japan. If you met only the white jar, you might call Korean taste plain. Bright folk painting, or minhwa, complicates that at once. It served homes with protection, celebration, and ritual, outside court preference. So a sentence like Koreans preferred restraint claims too much. Try this instead: Joseon court porcelain favoured restraint, while domestic painting could welcome strong colour. The revision names who, what, and where, and your reader can check each part.",
+      "slideTitle": "Korea Beyond the White Jar",
+      "slideBullets": [
+       "Minhwa brought bright colour into homes",
+       "Court preference did not cover every setting",
+       "Name who, what, and where"
+      ],
+      "sourceRefs": [
+       {
+        "source": "lee-hutton-2023",
+        "locator": "topic: joseon court, confucian taste, white porcelain — folk painting, or minhwa, in bright colour served domestic protection"
+       }
+      ]
+     },
+     {
+      "beat": "17",
+      "narration": "Jeong Seon and Sesshū make a useful pair, because each started from Chinese models and neither stopped there. With Jeong Seon, the telling phrase is true view: landscape that records Korean scenery with observed specificity. With Sesshū, the emphasis falls on study, travel to China, and a distinctive Japanese ink manner. So ask two different questions. Of the Korean landscape, what ties it to an observed place? Of the Japanese one, how does the brush handle an inherited model? Do not rank them by distance from China.",
+      "slideTitle": "Observed Scenery and an Inherited Brush",
+      "slideBullets": [
+       "Jeong Seon: true views of Korean scenery",
+       "Sesshū: study, travel, a distinctive manner",
+       "Ask different questions of each landscape"
+      ],
+      "sourceRefs": [
+       {
+        "source": "met-heilbrunn",
+        "locator": "topic: joseon court, confucian taste, white porcelain — literati ink landscape and the later true-view landscape of Jeong"
+       },
+       {
+        "source": "mason-2005",
+        "locator": "topic: muromachi ink, zen, and tea — painters such as Sesshū studied Chinese models and travelled"
+       }
+      ]
+     },
+     {
+      "beat": "18",
+      "narration": "The Southern Barbarian screens reward slow looking. Their subject is Portuguese traders and ships, so it is easy to treat them as a plain record of who arrived. Hold that thought and add the format. A folding screen furnishes a room, and foreign contact appears there as spectacle. Spectacle means something arranged to be marvelled at. That makes the screen good evidence that these visitors caught painters' and viewers' attention. It is weaker evidence for the details of any single voyage or sale. Read the ships as both information and display.",
+      "slideTitle": "Ships on a Screen",
+      "slideBullets": [
+       "Portuguese traders shown as spectacle",
+       "Strong evidence of attention to newcomers",
+       "Weak evidence for any particular voyage"
+      ],
+      "sourceRefs": [
+       {
+        "source": "lee-hutton-2023",
+        "locator": "topic: momoyama screens and castle display — southern Barbarian screens pictured Portuguese traders and ships, recording new"
+       },
+       {
+        "source": "met-heilbrunn",
+        "locator": "topic: muromachi ink, zen, and tea — what do Southern Barbarian screens picture"
+       }
+      ]
+     },
+     {
+      "beat": "19",
+      "narration": "Take the claim that potters taken from Korea transformed kilns in Kyushu. The unit's references on forced migration are where you would check who moved, when, and what knowledge came with them: technique, clay, and form. Such an account can support the broad transfer. It does not by itself assign a particular bowl to a particular captive. A mismatch would be a caption that calls the move a friendly exchange, or one that explains the change only as influence between nations. Either wording loses the people and the violence.",
+      "slideTitle": "Checking a Caption About Kyushu",
+      "slideBullets": [
+       "Verify who moved, when, and with what knowledge",
+       "Broad transfer does not attribute single bowls",
+       "Soft wording can hide coercion"
+      ],
+      "sourceRefs": [
+       {
+        "source": "arts-of-korea-1998",
+        "locator": "topic: ceramic exchange and forced migration — korean potters taken to Japan during the 1590s invasions founded"
+       },
+       {
+        "source": "mason-2005",
+        "locator": "topic: ceramic exchange and forced migration — korean techniques, clay knowledge, and forms entered Japanese ceramics"
+       }
+      ]
+     },
+     {
+      "beat": "20",
       "narration": "Try this looking exercise with an ink scroll, a ceramic bowl, and a gold screen from a museum's online collection. For the scroll, estimate how much surface is left empty, then describe what the brush does in one stroke. For the bowl, describe form, glaze, and probable use, and separate what you see from what a record tells you. For the screen, imagine standing before it in low, moving light. Then, for all three, name the room, the users, the occasion, and the route by which makers or objects traveled. If you do that before naming a national style, you can compare ink aesthetics and ceramic exchange honestly, including the forced journeys of Korean potters.",
       "slideTitle": "Looking exercise: room before nation",
       "slideBullets": [
@@ -6976,6 +7850,12 @@
      "Plural ports and skilled makers",
      "Europeans enter Asian networks",
      "Comparison and its limits",
+     "When Did the Colour Arrive?",
+     "Building an Answer from a Gateway",
+     "What an Import Can Prove",
+     "Answering With a Rajput Miniature",
+     "After 1565: Ending or Moving On?",
+     "Four Uses, Four Kinds of Proof",
      "Looking exercise: follow the materials"
     ],
     "deepScript": [
@@ -7233,6 +8113,122 @@
      },
      {
       "beat": "14",
+      "narration": "Two patterned cloths can look like cousins and be made in very different ways. Ask when the colour arrived. With painted or printed cotton, the design is applied to cloth that has already been woven. With ikat, the threads receive their dye first, and the pattern appears as weaving brings them together. Songket raises another question: is gold or silver thread worked into the fabric? These checks matter because technique affects what you can claim about makers. A flower motif alone will not tell you whether you are looking at an Indian export or Southeast Asian weaving.",
+      "slideTitle": "When Did the Colour Arrive?",
+      "slideBullets": [
+       "Painted and printed designs follow weaving",
+       "Ikat threads are dyed before weaving",
+       "Motif alone cannot establish origin"
+      ],
+      "sourceRefs": [
+       {
+        "source": "neave-2015",
+        "locator": "topic: textiles as wealth and trade — ikat weaving, where threads are dyed before weaving, produced patterned"
+       },
+       {
+        "source": "guy-1998",
+        "locator": "topic: textiles as wealth and trade — indian painted and printed cottons, including chintz, were exported"
+       }
+      ]
+     },
+     {
+      "beat": "15",
+      "narration": "Try the practice task on a Vijayanagara gateway. For payment, explain how temple endowments channelled wealth from trade and agriculture, and avoid naming a particular donor unless your evidence does. For making, point to stone carving and the skilled communities who often passed craft down through families and workshops, while admitting the individual hands may be unknown. For viewers, picture pilgrims and citizens moving through temple streets, seeing the tower from a distance and the figures up close. Finish with what is missing: a surviving structure may not show you the cloth, offerings, and activity that once surrounded it.",
+      "slideTitle": "Building an Answer from a Gateway",
+      "slideBullets": [
+       "Endowments channelled trade and farm wealth",
+       "Individual carvers may remain unknown",
+       "Surviving stone omits much surrounding activity"
+      ],
+      "sourceRefs": [
+       {
+        "source": "met-heilbrunn",
+        "locator": "topic: vijayanagara temple city — the empire's wealth rested on trade and agriculture"
+       },
+       {
+        "source": "neave-2015",
+        "locator": "topic: ports, plural faiths, and makers — makers were often organized in hereditary or guild-like communities"
+       }
+      ]
+     },
+     {
+      "beat": "16",
+      "narration": "What does an imported object at Ayutthaya actually prove? Chinese porcelain there shows that the city was linked to wider exchange. By itself, it does not tell you who carried that piece, whether it was bought or given, or who finally used it. Keep those as separate questions. The same care applies to absence. If few fine textiles remain from a setting, you cannot conclude that little cloth was there. Fire, war, use, and decay can all thin the record. State the connection firmly, then mark the gaps just as clearly.",
+      "slideTitle": "What an Import Can Prove",
+      "slideBullets": [
+       "Imports show links to wider exchange",
+       "Carrier, transaction, and user need separate evidence",
+       "Few survivals do not mean little cloth"
+      ],
+      "sourceRefs": [
+       {
+        "source": "neave-2015",
+        "locator": "topic: ayutthaya and mainland southeast asia — chinese porcelain, Persian ceramics, and Indian textiles found in Ayutthaya"
+       },
+       {
+        "source": "neave-2015",
+        "locator": "topic: ayutthaya and mainland southeast asia — later wars destroyed capitals and records, so survival bias shapes"
+       }
+      ]
+     },
+     {
+      "beat": "17",
+      "narration": "If you pick a court painting for the written task, a Rajput miniature of an epic scene works well. The patron is a Rajput court. For the maker, say a painter working to that court's commission, and leave the name open unless you have one. The viewer studies the page at close range, where an inscription can identify the scene and guide the eye. Then address the money. The unit's material does not tie such paintings to any particular endowment or trade profit, and your answer should say so plainly.",
+      "slideTitle": "Answering With a Rajput Miniature",
+      "slideBullets": [
+       "Court as patron; painter's name left open",
+       "Inscription guides a close viewer",
+       "State the gap about funding"
+      ],
+      "sourceRefs": [
+       {
+        "source": "met-heilbrunn",
+        "locator": "topic: deccan and mughal-border courts — rajput courts commissioned miniature paintings of epics, devotion, and court"
+       }
+      ]
+     },
+     {
+      "beat": "18",
+      "narration": "The date 1565 invites a shortcut: the city was defeated, so its art ended. The evidence points another way. Successor courts carried temple and painting traditions into smaller regional kingdoms. A defeat can end a capital's power while skills and habits travel on with people. Keep that separate from a second problem, found in mainland Southeast Asia, where later wars destroyed capitals and records. In one case you can follow a continuation. In the other, the trail may simply be missing, and silence there proves very little.",
+      "slideTitle": "After 1565: Ending or Moving On?",
+      "slideBullets": [
+       "Successor courts carried traditions forward",
+       "Lost records are a different problem",
+       "Silence in the record proves little"
+      ],
+      "sourceRefs": [
+       {
+        "source": "neave-2015",
+        "locator": "topic: vijayanagara temple city — after the city's defeat in 1565, successor courts carried"
+       },
+       {
+        "source": "neave-2015",
+        "locator": "topic: ayutthaya and mainland southeast asia — later wars destroyed capitals and records, so survival bias shapes"
+       }
+      ]
+     },
+     {
+      "beat": "19",
+      "narration": "Now test the statement that cloth served as treasure as well as clothing. The unit's reference on gifting, taxing, storing, and wearing is the place to check each of those uses separately. One use does not imply the others. A record of cloth paid as tax says nothing by itself about who wore it. A surviving gold-thread textile shows skill and costly material, yet its survival cannot tell you how much similar cloth once existed. A mismatch would be counting museum pieces and announcing that textiles mattered less than stone.",
+      "slideTitle": "Four Uses, Four Kinds of Proof",
+      "slideBullets": [
+       "Gift, tax, treasury, dress: check separately",
+       "One surviving cloth cannot show past quantity",
+       "Museum counts do not rank importance"
+      ],
+      "sourceRefs": [
+       {
+        "source": "guy-1998",
+        "locator": "topic: textiles as wealth and trade — textiles were gifted, taxed, stored as treasury, and worn"
+       },
+       {
+        "source": "met-heilbrunn",
+        "locator": "topic: textiles as wealth and trade — songket cloth woven with gold or silver thread signalled court"
+       }
+      ]
+     },
+     {
+      "beat": "20",
       "narration": "For a looking exercise, choose three examples from museum or heritage collections: a temple gateway, a Buddha image or brick tower, and a textile. First, identify the address. Does it face a city, a worshipper, a court, or a wearer? Second, follow the materials: stone, brick, bronze, cotton, silk, or metallic thread. Third, ask who paid, who made it, and who carried materials or goods between places. Finally, write one sentence about what has vanished and why that might matter. If you can connect those answers, you can analyze temple and court art from Vijayanagara to Ayutthaya alongside textile trade, as parts of one interlinked history rather than three separate shelves.",
       "slideTitle": "Looking exercise: follow the materials",
       "slideBullets": [
@@ -7871,6 +8867,12 @@
      "1897: capture and looting",
      "Return claims as of December 2026",
      "Comparing courts and coasts",
+     "Customer or subject: Benin ivories",
+     "What can an object prove?",
+     "Planning a plaque essay",
+     "Not a Poor Copy",
+     "Saying Enough About a Small Weight",
+     "Request, Recommendation, or Return?",
      "Look, trace, and name provenance"
     ],
     "deepScript": [
@@ -8108,6 +9110,130 @@
      },
      {
       "beat": "14",
+      "narration": "A useful boundary case is the carved ivory made for Portuguese buyers, the tusks and saltcellars. You might be tempted to file them as export goods and stop there, outside court art altogether. Look again. The skill is Benin carving skill, while the demand is foreign, and the terms, at first, were negotiated. So ask two separate questions: whose hands and knowledge shaped the piece, and who was meant to own it? A palace plaque picturing Portuguese visitors answers differently. There the foreigner is the subject, shown for a court audience. In the saltcellar, the foreigner is the customer. Same meeting, two directions of looking, and you should say which one your object takes.",
+      "slideTitle": "Customer or subject: Benin ivories",
+      "slideBullets": [
+       "Export ivories still carry Benin carving skill",
+       "Ask who shaped it and who would own it",
+       "Plaques picture foreigners; saltcellars were made for them"
+      ],
+      "sourceRefs": [
+       {
+        "source": "met-heilbrunn",
+        "locator": "topic: benin court art and the brass casters — ivory tusks and saltcellars made for Portuguese buyers joined Benin"
+       },
+       {
+        "source": "visona-2008",
+        "locator": "topic: benin court art and the brass casters — plaques showing Portuguese soldiers and traders record early contact"
+       }
+      ]
+     },
+     {
+      "beat": "15",
+      "narration": "Be precise about what a given object can prove. Chinese porcelain and Persian ceramics in Kilwa or Lamu are good evidence that goods crossed the Indian Ocean into coral-stone towns. They do not, by themselves, show who set the price, or that the town's building traditions came from abroad. An Asante goldweight is different evidence again. It points to an economy in which gold dust was measured, and to proverbs and political ideas people recognised, without any European needing to be in the picture. Before you write the word influence, name the thing that actually travelled, then name what local people did with it.",
+      "slideTitle": "What can an object prove?",
+      "slideBullets": [
+       "Imported ceramics show goods arrived, not who set terms",
+       "Goldweights evidence internal economy and political ideas",
+       "Name what travelled before claiming influence"
+      ],
+      "sourceRefs": [
+       {
+        "source": "visona-2008",
+        "locator": "topic: reading court art in context — what imports evidence Swahili coast trade"
+       },
+       {
+        "source": "visona-2008",
+        "locator": "topic: trade, diplomacy, and the slave trade — objects such as Asante goldweights and Kongo textiles evidence internal"
+       }
+      ]
+     },
+     {
+      "beat": "16",
+      "narration": "Suppose you choose a brass plaque for your three hundred words. Give roughly the first third to the palace: the oba's court, the guild that cast it, and the history it helped hold. Spend the next on exchange, saying what the court received and on what terms, only as far as you can support. Save real room for provenance. Write that British forces looted palace objects in 1897, then attribute each position: Nigeria and the Benin royal palace seek return; the British Museum cites legal limits on deaccession, meaning formal removal from its collection. A single closing line saying the matter is debated would hide who holds which view.",
+      "slideTitle": "Planning a plaque essay",
+      "slideBullets": [
+       "Balance palace use, exchange, and provenance",
+       "State the 1897 looting plainly",
+       "Attribute each return position to its holder"
+      ],
+      "sourceRefs": [
+       {
+        "source": "british-museum-benin",
+        "locator": "topic: 1897 and the dispersal of benin works — as of December 2026, transfers of ownership to Nigeria since"
+       },
+       {
+        "source": "british-museum-benin",
+        "locator": "topic: 1897 and the dispersal of benin works — the British Museum states it cares for over 900 Benin"
+       }
+      ]
+     },
+     {
+      "beat": "17",
+      "narration": "Look at a Kongo crucifix: cast copper alloy, with an elongated figure. A hurried viewer may call it a European object that happens to come from Africa, or a poor copy of one. Both readings miss the maker. Kongo metal casters produced these crucifixes for a kingdom whose rulers had adopted Christianity. So the subject arrived through diplomacy and faith, while the handling took local visual form. Describe both. Name the material, notice the proportions of the body, and resist treating any difference from a European model as a mistake.",
+      "slideTitle": "Not a Poor Copy",
+      "slideBullets": [
+       "Kongo casters made these crucifixes",
+       "Christian subject, local visual form",
+       "Difference from Europe is not error"
+      ],
+      "sourceRefs": [
+       {
+        "source": "visona-2008",
+        "locator": "topic: trade, diplomacy, and the slave trade — how did Kongo art respond to Christianity"
+       },
+       {
+        "source": "visona-2008",
+        "locator": "topic: kongo, asante, ethiopia, swahili coast — kongo rulers adopted Christianity and diplomacy with Portugal while Kongo"
+       }
+      ]
+     },
+     {
+      "beat": "18",
+      "narration": "An Asante goldweight makes a strong choice for the written task, partly because it is small enough to tempt you into saying too little. Begin with use: it helped measure gold dust. Add meaning: its figure could carry proverb imagery with political weight. For trade, start inside the state's own economy before turning to Europe. Then reach provenance. Unless your weight has a documented history, write that the path to its present collection is unknown. Do not borrow the story of Benin in 1897; that evidence belongs to other objects.",
+      "slideTitle": "Saying Enough About a Small Weight",
+      "slideBullets": [
+       "Measuring gold dust, carrying proverb imagery",
+       "Begin with the internal economy",
+       "Unknown provenance stays unknown"
+      ],
+      "sourceRefs": [
+       {
+        "source": "met-heilbrunn",
+        "locator": "topic: 1897 and the dispersal of benin works — what did Asante goldweights do"
+       },
+       {
+        "source": "visona-2008",
+        "locator": "topic: trade, diplomacy, and the slave trade — objects such as Asante goldweights and Kongo textiles evidence internal"
+       }
+      ]
+     },
+     {
+      "beat": "19",
+      "narration": "Return figures need a date and a speaker. As of December 2026, the British Museum still holds over 900 Benin objects, and its own statement is good evidence for what it says it holds and what legal limits it cites. It does not settle what ought to happen. The Netherlands' 2025 return of 119 objects records an action by one holder, not by every museum. Sarr and Savoy's 2018 report is a recommendation for the French president, not a transfer. A mismatch would be any caption that merges a request, a recommendation, and a completed return.",
+      "slideTitle": "Request, Recommendation, or Return?",
+      "slideBullets": [
+       "Attach a date and holder to figures",
+       "One institution's return is not every museum's",
+       "A recommendation is not a transfer"
+      ],
+      "sourceRefs": [
+       {
+        "source": "british-museum-benin",
+        "locator": "topic: 1897 and the dispersal of benin works — the British Museum states it cares for over 900 Benin"
+       },
+       {
+        "source": "netherlands-benin-2025",
+        "locator": "topic: 1897 and the dispersal of benin works — as of December 2026, transfers of ownership to Nigeria since"
+       },
+       {
+        "source": "sarr-savoy-2018",
+        "locator": "topic: 1897 and the dispersal of benin works — sarr and Savoy's 2018 report for the French president recommended"
+       }
+      ]
+     },
+     {
+      "beat": "20",
       "narration": "Try a looking exercise with a Benin plaque, a goldweight, or a processional cross. First, identify material and technique. Second, ask who wore, carried, handled, or stood before it. Third, trace what arrived through trade, what left, and on whose terms. Fourth, state what is known about how it reached its present home, including any gaps. Finally, ask who carries related traditions today. Edo casters, Asante and Ethiopian practitioners, and people conserving Swahili heritage are participants in interpretation. Our takeaway is that court art was an instrument of rule, memory, and diplomacy. Its splendor and, where it applies, its removal history belong in the same label.",
       "slideTitle": "Look, trace, and name provenance",
       "slideBullets": [
@@ -8185,7 +9311,7 @@
     "connected-world-art-moved"
    ],
    "outcome": "Show Mexica and Inca continuity and adaptation in mission, Andean, and casta painting.",
-   "entry": "When Spanish forces conquered Mexico in 1521 and Peru in the 1530s, they destroyed temples and images on a vast scale. They did not end Indigenous art. Mexica and other Native makers carved church facades, painted manuscripts, and wove textiles under new rulers. Andean painters in Cusco created a school of religious painting with gold patterning and local faces, plants, and dress. Mission workshops taught European techniques while depending on Indigenous skill. Later, casta paintings in New Spain pictured mixed families in labelled categories, images of a colonial hierarchy that people also lived, resisted, and negotiated. Look for continuity and adaptation together. A feather mosaic may use pre-conquest technique for a Christian subject. A church carving may hide older symbols in new ornament. A painting may follow a European engraving while changing every face and plant. Ask who made the work, under what coercion or pay, and for which audience. Colonial art here means art made under colonial rule, largely by Indigenous and mixed-descent makers, not art imported finished from Europe. Language matters in labels. Words such as hybrid or syncretic can hide who held power. Name the makers, the patrons, the coercion, and the congregation instead. Precise terms honour Indigenous skill without pretending conquest was a meeting of equals, and they leave room for meanings communities still hold today.",
+   "entry": "Indigenous Americas met colonial encounter as conquest, and Indigenous makers answered it in carving, painting, and cloth. When Spanish forces conquered Mexico in 1521 and Peru in the 1530s, they destroyed temples and images on a vast scale. They did not end Indigenous art. Mexica and other Native makers carved church facades, painted manuscripts, and wove textiles under new rulers. Andean painters in Cusco created a school of religious painting with gold patterning and local faces, plants, and dress. Mission workshops taught European techniques while depending on Indigenous skill. Later, casta paintings in New Spain pictured mixed families in labelled categories, images of a colonial hierarchy that people also lived, resisted, and negotiated. Look for continuity and adaptation together. A feather mosaic may use pre-conquest technique for a Christian subject. A church carving may hide older symbols in new ornament. A painting may follow a European engraving while changing every face and plant. Ask who made the work, under what coercion or pay, and for which audience. Colonial art here means art made under colonial rule, largely by Indigenous and mixed-descent makers, not art imported finished from Europe. Language matters in labels. Words such as hybrid or syncretic can hide who held power. Name the makers, the patrons, the coercion, and the congregation instead. Precise terms honour Indigenous skill without pretending conquest was a meeting of equals, and they leave room for meanings communities still hold today.",
    "study": [
     {
      "heading": "Conquest, destruction, and survival",
@@ -8754,6 +9880,12 @@
      "Labels versus lived identity",
      "Textiles and living communities",
      "Comparison and limits",
+     "Reading a carved facade carefully",
+     "Who is naming the ancestry?",
+     "Building a Cusco painting answer",
+     "What a feather surface can tell",
+     "Writing past the inscription",
+     "Two ways to misdescribe a codex",
      "Find continuity and adaptation"
     ],
     "deepScript": [
@@ -8999,6 +10131,122 @@
      },
      {
       "beat": "14",
+      "narration": "Stand in front of a church facade thick with carved flowers and try sorting what you know into three piles. First, what the stone shows: dense floral ornament, worked closely across the surface. Second, what the history of building supports: Indigenous labour did much of this work, under friars' direction, within a European plan. Third, what still needs proof: that a particular blossom or shape carries an older meaning. Some church carving does hold older motifs, but ornament is not a secret code just because you cannot read it. To move something from the third pile to the second, you need a comparison with pre-conquest forms or other evidence. Until then, say possibly, and say why.",
+      "slideTitle": "Reading a carved facade carefully",
+      "slideBullets": [
+       "Separate what is visible from what is inferred",
+       "Building history supports Indigenous labour under friars",
+       "Older meanings need comparison or other evidence"
+      ],
+      "sourceRefs": [
+       {
+        "source": "bailey-2005",
+        "locator": "topic: mission and church production — tequitqui, a term scholars use for Indigenous carving in colonial"
+       },
+       {
+        "source": "bailey-2005",
+        "locator": "topic: mission and church production — mission churches in Mexico and the Andes were built"
+       }
+      ]
+     },
+     {
+      "beat": "15",
+      "narration": "Two kinds of image can both be about ancestry, yet work in opposite directions. When Inca-descended elites commissioned portraits and textiles, they were asserting their own lineage within colonial society. A casta panel also announces ancestry, but the family does not announce itself; the series sorts it. So ask who is doing the naming. That question also guards against a common slip, treating every sign of Indigenous skill or status as proof that conditions were fair. An artist could sign a work and run a workshop, and still labour inside a constrained system. The professional standing was real. So were the limits. A good sentence about either keeps both in view without letting one cancel the other.",
+      "slideTitle": "Who is naming the ancestry?",
+      "slideBullets": [
+       "Elite commissions asserted lineage from within",
+       "Casta series sorted families into categories",
+       "Professional standing did not remove colonial limits"
+      ],
+      "sourceRefs": [
+       {
+        "source": "kleiner-2020",
+        "locator": "topic: andean and cusco painting — inca-descended elites commissioned portraits and textiles asserting lineage within colonial"
+       },
+       {
+        "source": "bailey-2005",
+        "locator": "topic: continuity as the through-line — indigenous artists signed some works and ran workshops, evidence"
+       }
+      ]
+     },
+     {
+      "beat": "16",
+      "narration": "Say you pick a Cusco painting. Makers are Andean painters; patrons and audiences include churches, convents, and people at private devotion. The change is easy to find: a Christian subject, often worked from a European engraving. Continuity takes more care. Local plants, faces, and dress show an Andean world entering the picture, but that alone does not prove an older artistic practice survived in it. The mountain-like Virgin offers a possible link to continuing ideas of sacred land, provided you call it a debated scholarly reading. Then state the power relation plainly: this was work under colonial rule. If you do not know whether a particular painter was paid or compelled, write that you do not know.",
+      "slideTitle": "Building a Cusco painting answer",
+      "slideBullets": [
+       "Name Andean makers, patrons, and devotional audiences",
+       "Treat mountain-like Virgin as a debated reading",
+       "Admit unknowns about pay or compulsion"
+      ],
+      "sourceRefs": [
+       {
+        "source": "bailey-2005",
+        "locator": "topic: andean and cusco painting — andean painters served churches, convents, and private devotion across"
+       },
+       {
+        "source": "met-heilbrunn",
+        "locator": "topic: andean and cusco painting — images of the Virgin with mountain-like triangular form are read"
+       }
+      ]
+     },
+     {
+      "beat": "17",
+      "narration": "Take the feather image of a saint. Look at the surface first: it is iridescent, so its color seems to shift as light catches it. That effect comes from the material itself, which is where an older skill shows. The subject, a saint, comes from the new religion. Now hold the two apart. Technique tells you somebody knew how to work feathers. It does not tell you what that person believed while working, who paid them, or whether they could refuse. Write down the continuity and the change separately, then list the questions the surface cannot answer.",
+      "slideTitle": "What a feather surface can tell",
+      "slideBullets": [
+       "Iridescence comes from the material itself",
+       "Skill continues while the subject changes",
+       "Belief, pay, and consent stay open"
+      ],
+      "sourceRefs": [
+       {
+        "source": "miller-2019",
+        "locator": "topic: conquest, destruction, and survival — featherwork, stone carving, weaving, and manuscript painting continued with new"
+       }
+      ]
+     },
+     {
+      "beat": "18",
+      "narration": "Suppose your practice choice is a casta panel. The tempting first sentence simply repeats the inscription, as though the label were a fact about the family. Instead, write that the painting assigns this child a category. Then name what you can and cannot establish. The painter may be unidentified in your record, and so may the patron; say so. For power, explain that the series presents hierarchy as orderly. For continuity, do not force a pre-conquest thread you cannot show. Compare the painting's way of recording people with evidence about how people actually negotiated or contested classification.",
+      "slideTitle": "Writing past the inscription",
+      "slideBullets": [
+       "The painting assigns a category to the child",
+       "Say when painter or patron is unknown",
+       "Do not force an unsupported continuity"
+      ],
+      "sourceRefs": [
+       {
+        "source": "bailey-2005",
+        "locator": "topic: casta painting and colonial hierarchy — historians debate how far casta labels matched lived identity, since"
+       },
+       {
+        "source": "bailey-2005",
+        "locator": "topic: casta painting and colonial hierarchy — eighteenth-century casta series pictured parents and children labelled by ancestry"
+       }
+      ]
+     },
+     {
+      "beat": "19",
+      "narration": "How would you check a claim about the Florentine Codex? The unit points to a reference on who made it: Nahua scholars and artists, working under Franciscan direction. That can support the claim of joint making under religious direction. It cannot settle how freely each participant spoke, or what any one page meant to its maker. Watch for two mismatches. One calls the codex a purely Indigenous record, dropping the friars. The other calls it a European account, dropping the Nahua contributors. Either version removes a party the evidence keeps in view, so revise the sentence until both appear.",
+      "slideTitle": "Two ways to misdescribe a codex",
+      "slideBullets": [
+       "Evidence supports joint making under Franciscan direction",
+       "It cannot show how freely people spoke",
+       "Keep friars and Nahua contributors both visible"
+      ],
+      "sourceRefs": [
+       {
+        "source": "miller-2019",
+        "locator": "topic: conquest, destruction, and survival — the Florentine Codex, made with Nahua scholars and artists"
+       },
+       {
+        "source": "bailey-2005",
+        "locator": "topic: conquest, destruction, and survival — what is the Florentine Codex"
+       }
+      ]
+     },
+     {
+      "beat": "20",
       "narration": "For your looking exercise, choose a feather mosaic, church carving, Cusco painting, or casta panel. Write one sentence about what you can actually see. Add one about materials and technique. Then identify the maker if known, the patron, the audience, and the conditions of labor. Circle one feature that suggests continuity and another that shows adaptation. They may even be the same feature. Mark any interpretation that needs further evidence. Finally, ask who cares for related knowledge now and whether protocol affects display. Our closing point is that Indigenous art continued after conquest through skilled adaptation under coercion. Recognizing achievement must never require us to erase the violence.",
       "slideTitle": "Find continuity and adaptation",
       "slideBullets": [
@@ -9075,7 +10323,7 @@
     "section-4"
    ],
    "outcome": "Explain Pacific art as navigation, genealogy, and rank made visible.",
-   "entry": "Pacific peoples settled a vast ocean by voyaging, reading stars, winds, birds, and currents. Their art carries that knowledge and the genealogies of those who travelled. In Hawaii, feather cloaks and helmets in red and yellow marked chiefly rank, made from thousands of small feathers tied to a net base. In Samoa, Tonga, and Fiji, barkcloth called tapa or masi was beaten, painted, and exchanged at ceremonies, wrapping people and gifts in patterned cloth. In Aotearoa New Zealand, Māori carved meeting houses gathered ancestors in wood, each post and panel a named forebear. Across Melanesia, carved posts, shields, and ornaments displayed clan identity and exchange wealth. European ships entered this world from the sixteenth century, bringing trade, disease, and later colonization, and taking objects to foreign museums. Look first at material and labour: feathers, bark, fibre, wood, shell. Then ask what the object does: rank, genealogy, navigation, exchange, or ceremony. Pacific art is not decoration on social life. It is one of the ways social life is made and remembered. Maps can mislead here. A flat map makes the Pacific look empty and its islands tiny and far apart. Voyagers experienced a connected ocean of routes, kin, and obligations. Reading Pacific art through that connected ocean, rather than through continental distance, restores the scale at which these objects actually worked.",
+   "entry": "Oceania is the voyaging world of the Pacific: its featherwork, barkcloth, and carved houses carry genealogy, rank, and navigation knowledge. Pacific peoples settled a vast ocean by voyaging, reading stars, winds, birds, and currents. Their art carries that knowledge and the genealogies of those who travelled. In Hawaii, feather cloaks and helmets in red and yellow marked chiefly rank, made from thousands of small feathers tied to a net base. In Samoa, Tonga, and Fiji, barkcloth called tapa or masi was beaten, painted, and exchanged at ceremonies, wrapping people and gifts in patterned cloth. In Aotearoa New Zealand, Māori carved meeting houses gathered ancestors in wood, each post and panel a named forebear. Across Melanesia, carved posts, shields, and ornaments displayed clan identity and exchange wealth. European ships entered this world from the sixteenth century, bringing trade, disease, and later colonization, and taking objects to foreign museums. Look first at material and labour: feathers, bark, fibre, wood, shell. Then ask what the object does: rank, genealogy, navigation, exchange, or ceremony. Pacific art is not decoration on social life. It is one of the ways social life is made and remembered. Maps can mislead here. A flat map makes the Pacific look empty and its islands tiny and far apart. Voyagers experienced a connected ocean of routes, kin, and obligations. Reading Pacific art through that connected ocean, rather than through continental distance, restores the scale at which these objects actually worked.",
    "study": [
     {
      "heading": "Voyaging and knowledge",
@@ -9651,6 +10899,12 @@
      "Contact, disruption, and collecting",
      "Continuity and living practice",
      "Comparing three forms and their limits",
+     "What a navigation diagram omits",
+     "When a label is too broad",
+     "Writing about one barkcloth",
+     "From one feather to a chief",
+     "Answering with a carved post",
+     "Stolen or given? Check the record",
      "Looking exercise: material, then function"
     ],
     "deepScript": [
@@ -9904,6 +11158,126 @@
      },
      {
       "beat": "14",
+      "narration": "Picture a simple drawing of a canoe, with a star path, ocean swell, and birds marked around it. It is tempting to read it as three gadgets, one for each job. Treat it instead as a single body of knowledge held by people. The canoe's form and the way sailing was taught belong in the picture, and so do the chants that kept the knowledge. Notice what a drawing leaves out: the learner, the practice, the memory. That is why a later European chart and a voyager's knowledge are not two versions of one thing. One can be filed away; the other has to be carried on.",
+      "slideTitle": "What a navigation diagram omits",
+      "slideBullets": [
+       "Stars, swells, and birds form one knowledge",
+       "Canoe form and teaching belong in it",
+       "A chart cannot replace practised memory"
+      ],
+      "sourceRefs": [
+       {
+        "source": "met-heilbrunn",
+        "locator": "topic: voyaging and knowledge — canoe forms, sail designs, and navigation teaching embodied this knowledge"
+       },
+       {
+        "source": "kleiner-2020",
+        "locator": "topic: voyaging and knowledge — later European charts and collecting often extracted objects"
+       }
+      ]
+     },
+     {
+      "beat": "15",
+      "narration": "A label reading simply Māori carving sounds respectful, yet it can erase the very thing a house was built to say. Carving patterns and named figures differ by iwi and hapū, so a post speaks for particular ancestors and particular people. Move it out of its house, and you still see the figure and spirals, but you may lose which forebears stood beside it and whose descent the whole building asserted. So when a record gives only a broad culture name, do not accept that as the full answer. Mark it as a gap, one that Māori curators and communities are leading the work to close.",
+      "slideTitle": "When a label is too broad",
+      "slideBullets": [
+       "Patterns and figures differ by iwi and hapū",
+       "Removal can separate a post from its relationships",
+       "Treat broad culture names as incomplete records"
+      ],
+      "sourceRefs": [
+       {
+        "source": "met-heilbrunn",
+        "locator": "topic: carved houses and ancestors — carving patterns and named figures differ by iwi and hapū"
+       },
+       {
+        "source": "kleiner-2020",
+        "locator": "topic: carved houses and ancestors — colonial removal of carvings to museums separated them from houses"
+       }
+      ]
+     },
+     {
+      "beat": "16",
+      "narration": "Try the written task with barkcloth, where the pull toward describing pattern and stopping is strong. Begin with the work: paper-mulberry bark beaten, then painted or printed, with women's skill central to it. Next, give the cloth an occasion, such as a wedding or funeral, and say what its size and pattern did there for the people giving and receiving. Finish with the museum. A cloth lying in storage no longer wraps anyone. If its record names no maker, island, or event, report that silence instead of filling it with a plausible story.",
+      "slideTitle": "Writing about one barkcloth",
+      "slideBullets": [
+       "Start with labour and women's skill",
+       "Tie size and pattern to an occasion",
+       "Report missing details instead of inventing them"
+      ],
+      "sourceRefs": [
+       {
+        "source": "dalleva-2010",
+        "locator": "topic: barkcloth, exchange, and ceremony — barkcloth made by beating paper-mulberry bark was painted or printed"
+       },
+       {
+        "source": "met-heilbrunn",
+        "locator": "topic: contact, collecting, and continuity — objects collected by voyagers and missionaries entered museums with thin"
+       }
+      ]
+     },
+     {
+      "beat": "17",
+      "narration": "Look at the cloak's geometric pattern of red and yellow. From across a space, you read large shapes. Now shrink your attention to a single feather, and remember there are thousands. Each belongs to a small bundle, and each bundle is tied to the net beneath. The bold design therefore depends on countless tiny, repeated actions by skilled hands. That is the link between labour and rank: the more closely you consider how it was built, the clearer it becomes why such a garment could announce a chief.",
+      "slideTitle": "From one feather to a chief",
+      "slideBullets": [
+       "Large shapes read from a distance",
+       "Thousands of feathers, tied in bundles",
+       "Labour helps explain the claim of rank"
+      ],
+      "sourceRefs": [
+       {
+        "source": "met-heilbrunn",
+        "locator": "topic: featherwork and rank in hawaii — feathers from native birds were tied in bundles"
+       },
+       {
+        "source": "dalleva-2010",
+        "locator": "topic: featherwork and rank in hawaii — hawaiian feather cloaks, capes, and helmets in red and yellow"
+       }
+      ]
+     },
+     {
+      "beat": "18",
+      "narration": "For a carved house element, such as a post with an ancestor figure and spirals, resist opening with style. Open with wood and the work of carving it. Then ask whose ancestor this is, and which iwi or hapū the house speaks for. If your record does not say, write that it does not. Next, describe the post's job inside the building, where posts, panels, and ridgepole together make a body of genealogy. If the post now stands in a museum, it may have been separated from its house and community, and that change belongs in your answer.",
+      "slideTitle": "Answering with a carved post",
+      "slideBullets": [
+       "Begin with wood and carving labour",
+       "Ask which iwi or hapū it speaks for",
+       "Include any separation from house and community"
+      ],
+      "sourceRefs": [
+       {
+        "source": "met-heilbrunn",
+        "locator": "topic: carved houses and ancestors — carving patterns and named figures differ by iwi and hapū"
+       },
+       {
+        "source": "kleiner-2020",
+        "locator": "topic: carved houses and ancestors — colonial removal of carvings to museums separated them from houses"
+       }
+      ]
+     },
+     {
+      "beat": "19",
+      "narration": "Suppose someone tells you that every Pacific object in a museum was simply stolen, or simply given. The unit's references support something narrower: objects collected by voyagers and missionaries entered museums with thin documentation, and some featherwork was given to visiting captains. Neither statement settles the history of one particular cloak or post. For that you would need a record naming who handed it over, to whom, and under what circumstances. A mismatch appears when a confident story outruns the record. Say what is documented, mark the gap, and note where return discussions or community claims continue.",
+      "slideTitle": "Stolen or given? Check the record",
+      "slideBullets": [
+       "General patterns do not settle single objects",
+       "Look for giver, receiver, and circumstances",
+       "Mark gaps and note continuing claims"
+      ],
+      "sourceRefs": [
+       {
+        "source": "met-heilbrunn",
+        "locator": "topic: contact, collecting, and continuity — objects collected by voyagers and missionaries entered museums with thin"
+       },
+       {
+        "source": "kleiner-2020",
+        "locator": "topic: featherwork and rank in hawaii — featherwork given to visiting captains entered foreign collections"
+       }
+      ]
+     },
+     {
+      "beat": "20",
       "narration": "Here is your looking exercise. Choose one work, perhaps a feather cape, a length of barkcloth, or a carved house post, viewed through its holding institution. First, name the material and estimate the kinds of labor it required. Second, name the job it did: rank, genealogy, navigation, exchange, or ceremony. Third, identify who made it, who used it, and what the record leaves unknown. Only then discuss beauty, asking how the object's qualities help it do its work. The takeaway is this. Pacific art is one of the ways social life is made and remembered. It gives navigation, genealogy, and rank a presence that people can see and answer.",
       "slideTitle": "Looking exercise: material, then function",
       "slideBullets": [
@@ -9981,7 +11355,7 @@
     "northern-renaissance-print"
    ],
    "outcome": "State the competing theologies of images and their visual consequences.",
-   "entry": "In the sixteenth century, western Christianity split, and images became a battleground. Reformers such as Martin Luther, Huldrych Zwingli, and John Calvin argued over whether pictures in church helped faith or led to idolatry. Some cities removed altarpieces and whitewashed walls. Others kept images as teaching tools. The Catholic Church answered with its own reform. The Council of Trent affirmed images of Christ, Mary, and saints, while demanding clarity and decorum. Catholic art became more emotional, direct, and dramatic, meant to move viewers to devotion. Protestant art did not vanish. It moved into homes, books, portraits, and landscapes, and into Lutheran churches that kept altarpieces. Print carried arguments and caricatures to wide audiences on both sides. Look first at setting: church, home, or printed page. Then ask what the image is allowed to do: teach, move, intercede, or only decorate. The same biblical scene could be a focus of prayer in one city and removed as an idol in another. Theology here has visible consequences you can point to. Surviving interiors also mislead. Whitewash can hide painting, and removed altarpieces may survive in museums far from their churches. Absence in a building today is evidence about later centuries as much as about the Reformation itself. Always ask when a surface was changed, by whom, and under what authority.",
+   "entry": "Reformation and Counter-Reformation made images contested: the same picture could be devotion, idolatry, or propaganda depending on who held power. In the sixteenth century, western Christianity split, and images became a battleground. Reformers such as Martin Luther, Huldrych Zwingli, and John Calvin argued over whether pictures in church helped faith or led to idolatry. Some cities removed altarpieces and whitewashed walls. Others kept images as teaching tools. The Catholic Church answered with its own reform. The Council of Trent affirmed images of Christ, Mary, and saints, while demanding clarity and decorum. Catholic art became more emotional, direct, and dramatic, meant to move viewers to devotion. Protestant art did not vanish. It moved into homes, books, portraits, and landscapes, and into Lutheran churches that kept altarpieces. Print carried arguments and caricatures to wide audiences on both sides. Look first at setting: church, home, or printed page. Then ask what the image is allowed to do: teach, move, intercede, or only decorate. The same biblical scene could be a focus of prayer in one city and removed as an idol in another. Theology here has visible consequences you can point to. Surviving interiors also mislead. Whitewash can hide painting, and removed altarpieces may survive in museums far from their churches. Absence in a building today is evidence about later centuries as much as about the Reformation itself. Always ask when a surface was changed, by whom, and under what authority.",
    "study": [
     {
      "heading": "Reformers and the image question",
@@ -10558,6 +11932,12 @@
      "Shared insults and controlled presses",
      "A spectrum, locally enforced",
      "Three positions, with limits",
+     "Testing a Lutheran altarpiece",
+     "Limits of a whitewashed view",
+     "Pairing altarpiece and household portrait",
+     "Who is the monster here?",
+     "Did Calvin clear Geneva's churches?",
+     "When subject cannot decide sides",
      "Looking exercise: setting and function"
     ],
     "deepScript": [
@@ -10803,6 +12183,122 @@
      },
      {
       "beat": "14",
+      "narration": "Look at an altarpiece that sets a biblical scene beside portraits of its donors, and ask what would make it acceptable in a Lutheran church. The scene can teach. The donor portraits keep particular people in view. Neither fact, on its own, invites anyone to make a pilgrimage or to seek help from a saint. Now change one thing. Imagine the picture presented a saint as someone to approach for help. You would have moved toward exactly the practice Luther attacked, even though the paint, frame, and location might look much the same. The boundary runs through use, so appearance alone cannot settle it.",
+      "slideTitle": "Testing a Lutheran altarpiece",
+      "slideBullets": [
+       "Biblical scenes could serve as teaching",
+       "Saint veneration was the practice Luther attacked",
+       "Use, not appearance alone, marks the boundary"
+      ],
+      "sourceRefs": [
+       {
+        "source": "kleiner-2020",
+        "locator": "topic: reformers and the image question — luther accepted images as teaching aids while attacking pilgrimage"
+       },
+       {
+        "source": "kleiner-2020",
+        "locator": "topic: reformers and the image question — what was Luther's position on church images"
+       }
+      ]
+     },
+     {
+      "beat": "15",
+      "narration": "A painting of a white church interior with tall windows can seem like a direct view of the Reformation itself. Handle it as evidence with limits. Dutch painters pictured these plain spaces later, so you are looking at an image made about a building that had turned away from altarpieces. That shows images and plainness could live side by side. It does not show how the walls came to be bare, whether through a council's orderly decision or a crowd, and it cannot tell you what hung there before. For those questions you need evidence of who changed the surface, when, and with what authority.",
+      "slideTitle": "Limits of a whitewashed view",
+      "slideBullets": [
+       "Later paintings made plain interiors a subject",
+       "Bare walls do not reveal how removal happened",
+       "Ask who changed surfaces, when, and why"
+      ],
+      "sourceRefs": [
+       {
+        "source": "kleiner-2020",
+        "locator": "topic: where protestant images went — dutch church interior paintings later pictured these plain spaces, making"
+       },
+       {
+        "source": "smarthistory",
+        "locator": "topic: reading consequences, not caricatures — destroyed and whitewashed works survive unevenly, biasing what later viewers"
+       }
+      ]
+     },
+     {
+      "beat": "16",
+      "narration": "For the comparison essay, try pairing a post-Trent altarpiece, where a saint gestures toward heaven, with a portrait hung in a Protestant home. Do not stop at saying one is religious and the other is not. For the altarpiece, connect a visible choice to Trent: the upward gesture gives the eye a clear path and invites devotion, in a church that affirmed venerating saints and asked for decorum. For the portrait, explain that it preserves memory and may carry moral meaning for a household, without asking for veneration. Then add one sentence on Lutheran altarpieces, so your reader sees that this pair marks two points on a spectrum rather than the whole field.",
+      "slideTitle": "Pairing altarpiece and household portrait",
+      "slideBullets": [
+       "Connect the saint's gesture to Trent's aims",
+       "Give the portrait memorial and moral functions",
+       "Add Lutheran altarpieces to show the spectrum"
+      ],
+      "sourceRefs": [
+       {
+        "source": "stokstad-cothren-2025",
+        "locator": "topic: catholic reform and trent — post-Trent Catholic art emphasized clarity, emotional appeal, and doctrinal correctness"
+       },
+       {
+        "source": "stokstad-cothren-2025",
+        "locator": "topic: where protestant images went — domestic painting, portraiture, still life, and landscape grew in Protestant"
+       }
+      ]
+     },
+     {
+      "beat": "17",
+      "narration": "Take a woodcut sheet with caricature figures and text, and read it in a deliberate order. Start with the figures. Who has been turned into a beast or a fool, and what ritual has been flipped upside down? Then turn to the words, and ask whether they name the target or explain the joke. Imagine the sheet read aloud in a market, where some people hear it while others study the picture. Finally, decide which side is accusing which. Because both camps borrowed the same monsters and fools, the style alone will not tell you. The named target and the argument will.",
+      "slideTitle": "Who is the monster here?",
+      "slideBullets": [
+       "Identify beasts, fools, and inverted rituals",
+       "Read words for target and argument",
+       "Shared imagery cannot reveal which side speaks"
+      ],
+      "sourceRefs": [
+       {
+        "source": "stokstad-cothren-2025",
+        "locator": "topic: print, caricature, and public argument — both sides reused the same visual language of beasts, fools"
+       },
+       {
+        "source": "kleiner-2020",
+        "locator": "topic: print, caricature, and public argument — woodcut broadsheets pictured popes, reformers, and monsters for audiences"
+       }
+      ]
+     },
+     {
+      "beat": "18",
+      "narration": "Here is a claim worth testing: Calvin removed the images from Geneva. It sounds natural, because Calvin is the famous name. The unit's cited passage on Zurich and Geneva gives a different order. Removal came in 1535, under Farel and the city's reform, and Calvin arrived in 1536. So the sentence is a mismatch. What the passage can support is that Calvin later gave the policy theological form and enforcement. It cannot tell you how each church was cleared, or what each resident thought about it. When you check a claim like this, compare the actor, the action, and the year separately.",
+      "slideTitle": "Did Calvin clear Geneva's churches?",
+      "slideBullets": [
+       "Images removed 1535, before Calvin arrived",
+       "Calvin later gave theological form, enforcement",
+       "Check actor, action, and year separately"
+      ],
+      "sourceRefs": [
+       {
+        "source": "stokstad-cothren-2025",
+        "locator": "topic: reformers and the image question — zwingli pressed against images in worship in Zurich, and Geneva"
+       }
+      ]
+     },
+     {
+      "beat": "19",
+      "narration": "Here is a harder case: a landscape owned by a Catholic patron, and another hanging in a Protestant home. Can you sort them by theology just by looking? Not from subject alone. Catholic patrons also paid for portraits, mythologies, and landscapes, while portraits and landscapes grew in Protestant markets too. The image debate turned heavily on what pictures might do in worship. So before calling a painting Catholic or Protestant, ask for its patron, its setting, and its use. Without those, describe what you see and leave the allegiance open.",
+      "slideTitle": "When subject cannot decide sides",
+      "slideBullets": [
+       "Both markets included portraits and landscapes",
+       "Ask for patron, setting, and use",
+       "Without evidence, leave allegiance open"
+      ],
+      "sourceRefs": [
+       {
+        "source": "bailey-2012",
+        "locator": "topic: catholic reform and trent — catholic patrons also funded portraits, mythologies, and landscapes, so reform"
+       },
+       {
+        "source": "stokstad-cothren-2025",
+        "locator": "topic: where protestant images went — domestic painting, portraiture, still life, and landscape grew in Protestant"
+       }
+      ]
+     },
+     {
+      "beat": "20",
       "narration": "Here is a looking exercise. Choose one biblical scene and imagine encountering it in three settings: above a Catholic altar, in a Lutheran church, and in an illustrated Bible read at home. For each, ask what the image may do. May it teach, move, intercede, or only decorate? Then look for visual evidence, such as scale, placement, accompanying text, gesture, and the direction of attention. Finally, ask what has changed since the work was made, including relocation or whitewash. The takeaway is that theology has consequences you can point to, but never by itself. Setting and permitted function are your reading key: what may this image do, here, for these viewers?",
       "slideTitle": "Looking exercise: setting and function",
       "slideBullets": [
@@ -11451,6 +12947,12 @@
      "One Model, Many Results",
      "Ceremony Completes the Interior",
      "Comparing Cusco and Rome",
+     "Three Objects, One Order of Looking",
+     "Neither Copy Nor Equal Blend",
+     "Building a Fair Two-Work Comparison",
+     "Follow the silver, then the paper",
+     "Astonishment aimed at different ends",
+     "A pattern is not a receipt",
      "Your Looking Exercise"
     ],
     "deepScript": [
@@ -11700,6 +13202,126 @@
      },
      {
       "beat": "14",
+      "narration": "Try the method on three objects, always in the same order. Start with a marble figure twisting with flowing drapery. Your eye follows the turn of the body, and the folds keep it moving; light catches the raised edges and drops into the hollows. Only then ask where it stands and who made it. Next, a gilded altarpiece dense with carved ornament. Movement now comes from the crowded surface as much as from any single figure, and gold throws light back unevenly. Finally, a small ivory figure of the Virgin with carved drapery. The scale shrinks, yet the folds still carry the rhythm. Notice what the shared signature cannot tell you. Drapery alone will not say whether hands in Rome, Goa, or Manila shaped it. For that you need materials, workshop, and congregation.",
+      "slideTitle": "Three Objects, One Order of Looking",
+      "slideBullets": [
+       "Follow body, folds, and light before asking origins",
+       "Ornament and gold can create movement too",
+       "Shared style cannot identify makers or congregation"
+      ],
+      "sourceRefs": [
+       {
+        "source": "bailey-2012",
+        "locator": "topic: rome and catholic renewal — what visual signature marks Baroque art"
+       },
+       {
+        "source": "bailey-2012",
+        "locator": "topic: baroque in asia: goa, philippines, missions — goan and Filipino carvers produced Christian ivory, wood sculpture"
+       }
+      ]
+     },
+     {
+      "beat": "15",
+      "narration": "A common shortcut says that anything Baroque outside Europe is a copy. Test that claim with a travelling engraving. Suppose a workshop receives a print after Rubens. The print can supply an arrangement of figures. It cannot decide the faces, the flora, the material, or what the finished work will mean to the people gathered before it. Those are choices made on the spot. The opposite shortcut is just as risky. Calling the result a happy blend can suggest that everyone met as equals, and the record of colonial hierarchy says otherwise. So keep two statements together: local makers transformed what arrived, and they did so under unequal conditions. If your sentence loses either half, revise it. Where documents name coerced labour, such as mining for silver, say so plainly.",
+      "slideTitle": "Neither Copy Nor Equal Blend",
+      "slideBullets": [
+       "A print supplies arrangement, not every local choice",
+       "Blending language can hide colonial hierarchy",
+       "State transformation and unequal conditions together"
+      ],
+      "sourceRefs": [
+       {
+        "source": "bailey-2012",
+        "locator": "topic: materials and models in motion — engravings after Rubens and other European painters supplied compositions"
+       },
+       {
+        "source": "smarthistory",
+        "locator": "topic: colonial baroque in the americas — scholars debate terms such as hybrid for this art, since"
+       }
+      ]
+     },
+     {
+      "beat": "16",
+      "narration": "For the comparison essay of about three hundred words, choose one pair, perhaps an altarpiece in Rome and one in Cusco. Spend your opening on what the eye shares: light, motion, ornament. Then give each work its own makers, materials, and patrons, side by side, so neither becomes a footnote to the other. A papal or cardinal patron and a colonial church setting raise different questions. Next, pick a single travelling model and name exactly what changed. One precise change beats a list of vague influences. Close with power: who paid, who laboured, and under what constraint. If you cannot document something, say it remains open.",
+      "slideTitle": "Building a Fair Two-Work Comparison",
+      "slideBullets": [
+       "Open with shared light, motion, and ornament",
+       "Give both works makers, materials, and patrons",
+       "Trace one precise change, then address power"
+      ],
+      "sourceRefs": [
+       {
+        "source": "smarthistory",
+        "locator": "topic: rome and catholic renewal — papal and cardinal patronage made Rome a training ground whose"
+       },
+       {
+        "source": "kleiner-2020",
+        "locator": "topic: materials and models in motion — local transformation is the constant"
+       }
+      ]
+     },
+     {
+      "beat": "17",
+      "narration": "Picture a web of cities joined by labelled flows of material, and follow one strand at a time. Begin with silver. It leaves mines at Potosí and in Mexico, where labour was coerced, and it ends up in church metalwork, or travels on to meet Asian workshops through Manila and Macao. Now follow paper. An engraving after Rubens leaves Antwerp and reaches a workshop in Cusco or Goa. The two strands carry different things. Silver brings wealth and matter; a print brings an arrangement. For each arrow, ask what moved, who handled it, and what changed on arrival.",
+      "slideTitle": "Follow the silver, then the paper",
+      "slideBullets": [
+       "Silver carries wealth from coerced mining",
+       "Prints carry compositions to distant workshops",
+       "Ask what moved, who handled, what changed"
+      ],
+      "sourceRefs": [
+       {
+        "source": "bailey-2012",
+        "locator": "topic: materials and models in motion — engravings after Rubens and other European painters supplied compositions"
+       },
+       {
+        "source": "kleiner-2020",
+        "locator": "topic: baroque in asia: goa, philippines, missions — macao and Manila linked Asian workshops to American silver"
+       }
+      ]
+     },
+     {
+      "beat": "18",
+      "narration": "Drama by itself does not reveal a purpose. A ceiling that opens to heaven, a twisting body, a blaze of gilding: each can astonish. At Versailles, the staging surrounds a king, and palace, garden, and ceremony direct your wonder toward monarchy. In a Roman chapel, marble, bronze, and light direct it toward devotion. So two works can share a technique while asking for different responses. Still, do not assume each setting allows only one response. Read the setting, the patron, and the ceremony before you decide what the drama is for.",
+      "slideTitle": "Astonishment aimed at different ends",
+      "slideBullets": [
+       "Dramatic effect alone does not show purpose",
+       "Versailles directs wonder toward monarchy",
+       "Roman chapels direct it toward devotion"
+      ],
+      "sourceRefs": [
+       {
+        "source": "bailey-2012",
+        "locator": "topic: courts and absolute display — french court art under Louis XIV joined palace, garden, painting"
+       },
+       {
+        "source": "bailey-2012",
+        "locator": "topic: rome and catholic renewal — sculptors and architects such as Bernini joined marble, bronze, stucco"
+       }
+      ]
+     },
+     {
+      "beat": "19",
+      "narration": "Take the claim that American silver paid for the colonial Baroque. Checked against the unit's references on mining and church funding, that is too broad. They support saying that silver from Potosí and Mexican mines helped fund many churches, among other sources, and that mining labour was coerced. They cannot tell you that one particular altarpiece was paid for this way. For that, you would need evidence tied to the building, such as a record of who gave money or metal. A mismatch would be a caption that turns a general pattern into a specific receipt, or one that praises the shine and drops the miners.",
+      "slideTitle": "A pattern is not a receipt",
+      "slideBullets": [
+       "Silver was one funding source among others",
+       "Single altarpieces need building-specific evidence",
+       "Keep coerced miners in the caption"
+      ],
+      "sourceRefs": [
+       {
+        "source": "bailey-2005",
+        "locator": "topic: colonial baroque in the americas — silver from Potosí and Mexican mines funded churches and supplied"
+       },
+       {
+        "source": "kleiner-2020",
+        "locator": "topic: colonial baroque in the americas — what funded many Andean and Mexican churches"
+       }
+      ]
+     },
+     {
+      "beat": "20",
       "narration": "Here is your looking exercise. Choose one Baroque altarpiece, chapel, or carved figure from a museum or site record. First, describe the movement and the light, using only what you can see. Second, find where it stands or stood, and who made and paid for it, noting honestly what is unknown. Third, list its materials and ask where each came from. Fourth, name one model it may have received and one change its makers introduced, if the evidence allows. The takeaway is this: European and colonial Baroque are connected through courts, missions, workshops, and trade, and local makers transformed what arrived, often under unequal conditions.",
       "slideTitle": "Your Looking Exercise",
       "slideBullets": [
@@ -12356,6 +13978,12 @@
      "Companies and the Entrepôt",
      "Reconstructing the Room",
      "Market Versus Patronage",
+     "Walking Through One Tabletop",
+     "Where Open Sale Stops Explaining",
+     "Drafting the Vanitas Response",
+     "When Your Choice Is a Militia",
+     "Measuring Sky Against Ground",
+     "Cheap Panels and Actual Owners",
      "Your Looking Exercise"
     ],
     "deepScript": [
@@ -12609,6 +14237,118 @@
      },
      {
       "beat": "14",
+      "narration": "Put the inventory method to work on a still life with a blue-and-white bowl, a carpet, and fruit. Go object by object. The bowl suggests Chinese porcelain, so ask how it could reach a Dutch table, and the answer runs through company ships and Amsterdam's warehouses and auctions. The carpet points toward Persia. The fruit, if it is citrus, belongs to the same display of trade wealth. Next, separate what you see from what you infer. You can see glaze, pile, and peel. You cannot see the voyage, the price, or the people who did the work; those come from other evidence. Finally, look for a skull, a watch, or a wilting bloom. If none appears, be careful about calling it vanitas. Abundance by itself does not prove that a moral was intended.",
+      "slideTitle": "Walking Through One Tabletop",
+      "slideBullets": [
+       "Trace each object's likely route to the table",
+       "Voyage, price, and labour need outside evidence",
+       "Look for vanitas signs before claiming a warning"
+      ],
+      "sourceRefs": [
+       {
+        "source": "kleiner-2020",
+        "locator": "topic: still life and global commodities — still lifes arranged Chinese porcelain, Persian carpets, citrus, spices"
+       },
+       {
+        "source": "stokstad-cothren-2025",
+        "locator": "topic: trade empire behind the interior — amsterdam warehouses and auctions redistributed Asian goods across Europe, making"
+       }
+      ]
+     },
+     {
+      "beat": "15",
+      "narration": "The market explains a great deal, but test where it fits best. A landscape with a wide sky over flat water can be painted first and sold later, because many households might want a view of familiar land. A fruit piece works the same way. Now try a group portrait of militia members with their banner. These are particular people, picturing their own institution, so it makes little sense to imagine such a canvas waiting in a stall for any passing buyer. Regent portraits raise the same point. So the careful claim is that the market shaped much of Dutch painting, especially subject, size, and specialization, while some pictures still answered to identifiable sitters or bodies. When you meet a new work, ask whether a stranger could plausibly have wanted it. That question is a useful first test, though not proof.",
+      "slideTitle": "Where Open Sale Stops Explaining",
+      "slideBullets": [
+       "Landscapes and fruit pieces suit unknown buyers",
+       "Group portraits picture particular people and institutions",
+       "Ask whether a stranger would want it"
+      ],
+      "sourceRefs": [
+       {
+        "source": "stokstad-cothren-2025",
+        "locator": "topic: a market for pictures — what do civic guard portraits picture"
+       },
+       {
+        "source": "stokstad-cothren-2025",
+        "locator": "topic: portraits of a republic — regent and regentess portraits recorded charitable governance by urban elites"
+       }
+      ]
+     },
+     {
+      "beat": "16",
+      "narration": "Here is how a strong response might build, using a vanitas still life with skull, watch, and wilting flowers. Open with format: a modest size would suit a domestic wall and a middle budget, but check the actual dimensions before saying so. Then name the genre and explain why a painter might concentrate on it, since a recognizable subject helps a buyer know what is on offer. Move to the objects, one at a time, and say what each contributes. If sugar or tobacco appears, name the plantation and enslaved labour behind it; if neither does, don't force it in. End on risk, because war or fashion could leave a skilled specialist poor.",
+      "slideTitle": "Drafting the Vanitas Response",
+      "slideBullets": [
+       "Check dimensions before inferring buyer and setting",
+       "Link genre choice to recognizable market demand",
+       "Name labour only where commodities warrant it"
+      ],
+      "sourceRefs": [
+       {
+        "source": "stokstad-cothren-2025",
+        "locator": "topic: still life and global commodities — vanitas still lifes added skulls, watches, and wilting flowers"
+       },
+       {
+        "source": "smarthistory",
+        "locator": "topic: a market for pictures — market risk was real"
+       }
+      ]
+     },
+     {
+      "beat": "17",
+      "narration": "Suppose you choose the group portrait for your three hundred words: militia members gathered around a banner. Your buyer paragraph has to change. This is hardly a picture waiting at a dealer for any passing household, because it shows particular people in a particular company. Reason instead from the civic setting, and say that the sitters and their institution are the audience you can infer. Your inventory changes too. Count faces, gestures, and the banner, then ask what each does to make a militia look like a civic body. If no traded commodity is plainly visible, say so rather than adding colonial labour to satisfy a rubric.",
+      "slideTitle": "When Your Choice Is a Militia",
+      "slideBullets": [
+       "Particular sitters point toward a civic setting",
+       "Inventory faces, gestures, and banner",
+       "Add labour claims only where commodities appear"
+      ],
+      "sourceRefs": [
+       {
+        "source": "kleiner-2020",
+        "locator": "topic: portraits of a republic — civic guard group portraits, including Rembrandt's Night Watch, pictured militia"
+       },
+       {
+        "source": "stokstad-cothren-2025",
+        "locator": "topic: a market for pictures — what do civic guard portraits picture"
+       }
+      ]
+     },
+     {
+      "beat": "18",
+      "narration": "A landscape asks you to inventory something other than goods. Picture a huge sky above flat water and fields. Start with how much of the surface each one takes. When sky claims most of the view, weather and light become a large part of what the buyer is paying for. Then look at the ground. Water and worked fields can point to reclaimed land, though the view alone cannot prove that a given field was drained. Notice what is absent as well: no porcelain, no carpet, no skull. The trade paragraph you would write for a still life does not transfer automatically. Here the saleable thing is home.",
+      "slideTitle": "Measuring Sky Against Ground",
+      "slideBullets": [
+       "Compare space given to sky, water, fields",
+       "Reclaimed land needs support beyond the view",
+       "Local environment itself is the saleable subject"
+      ],
+      "sourceRefs": [
+       {
+        "source": "stokstad-cothren-2025",
+        "locator": "topic: genre, landscape, and domestic life — landscape painters recorded Dutch sky, water, and reclaimed land, making"
+       }
+      ]
+     },
+     {
+      "beat": "19",
+      "narration": "How would you check the claim that picture ownership reached well below the elite? The statement that prices ranged from cheap small panels to costly large works shows that pictures could meet different budgets. A low price makes wider ownership possible, but it does not show who actually bought. For that, inventories are the better kind of evidence, since they list paintings room by room in particular households. A mismatch would be inventories showing pictures only in the richest homes. Even a matching inventory speaks for that household, not every town.",
+      "slideTitle": "Cheap Panels and Actual Owners",
+      "slideBullets": [
+       "Price range shows possible reach, not buyers",
+       "Inventories tie paintings to particular households",
+       "One household cannot speak for every town"
+      ],
+      "sourceRefs": [
+       {
+        "source": "met-heilbrunn",
+        "locator": "topic: a market for pictures — prices ranged from cheap small panels to costly large works"
+       }
+      ]
+     },
+     {
+      "beat": "20",
       "narration": "Here is your looking exercise. Choose one Dutch painting from a museum's online collection. First, note its dimensions and imagine the room where it might hang. Second, name its genre and suggest who might have bought it, marking your suggestion as an inference. Third, list the objects, sorting local things from those that likely arrived through trade. Fourth, ask whose labor produced them, and say where the picture stays silent. Finally, check what the record says about ownership history. The takeaway is that a market shaped subject and scale, rewarding recognizable pictures and fine finish while leaving painters exposed to risk, amid wealth drawn from global trade.",
       "slideTitle": "Your Looking Exercise",
       "slideBullets": [
@@ -13242,6 +14982,12 @@
      "Narrow doors, real exchange",
      "Selective openness, different borrowing",
      "Comparison and its limits",
+     "What Is Depth Doing?",
+     "Whose Object Is the Armorial Plate?",
+     "Writing the Paired Comparison",
+     "Where Pressure Enters the Workshop",
+     "The Myth of the Sealed Country",
+     "Proving a Borrowed Technique",
      "Three objects, four questions"
     ],
     "deepScript": [
@@ -13483,6 +15229,118 @@
      },
      {
       "beat": "14",
+      "narration": "Set a court scene beside a landscape print with travellers and ask what depth is doing in each. In the court scene, shaded figures occupy measured space, so the setting can feel ordered, with ritual and rank laid out for the viewer. In the print, a road or shoreline may lead your eye toward a famous place, inviting a buyer to imagine the journey. Resist the next step of saying both simply look European. Name the device you see, then who directed or bought the work, then what the device helps it accomplish. Without that chain, influence is only a resemblance.",
+      "slideTitle": "What Is Depth Doing?",
+      "slideBullets": [
+       "Court space can order ritual and rank",
+       "Print depth can invite an imagined journey",
+       "Link device, audience, and purpose before claiming influence"
+      ],
+      "sourceRefs": [
+       {
+        "source": "met-heilbrunn",
+        "locator": "topic: comparing merchant and court images — borrowed perspective served different ends"
+       }
+      ]
+     },
+     {
+      "beat": "15",
+      "narration": "A plate with a European coat of arms makes a good boundary case. The heraldry is foreign, but the porcelain is from Jingdezhen, and the decoration may have been painted at Canton. Calling it European would erase the makers. Calling it an ordinary picture of Chinese taste would ignore the customer who supplied the design. It also differs from a court object: a foreign buyer's order, moving through licensed merchants, is not an emperor's direction. State each contribution separately, and say which parts your evidence actually establishes.",
+      "slideTitle": "Whose Object Is the Armorial Plate?",
+      "slideBullets": [
+       "Foreign heraldry, porcelain made at Jingdezhen",
+       "Neither European nor simply Chinese taste",
+       "Buyer orders differ from imperial direction"
+      ],
+      "sourceRefs": [
+       {
+        "source": "mason-2005",
+        "locator": "topic: export porcelain and canton trade — jingdezhen porcelain decorated at Canton for European and American buyers"
+       },
+       {
+        "source": "clunas-2009",
+        "locator": "topic: export porcelain and canton trade — the Canton system restricted foreign trade to licensed merchants"
+       }
+      ]
+     },
+     {
+      "beat": "16",
+      "narration": "In the written comparison of about three hundred words, pair one print with one court or export work and give production its own sentence. For the print, name designer, carver, printer, and publisher. For the other, name the workshop, court, or merchant channel you can support. Then put control side by side: censorship shaped what a print could show, while court direction or trade restrictions shaped the other. Finish with one borrowing and its new job. If you cannot say what changed, you have spotted a similarity but not yet explained it.",
+      "slideTitle": "Writing the Paired Comparison",
+      "slideBullets": [
+       "Give production roles their own sentence",
+       "Set censorship beside court or trade control",
+       "Explain what a borrowing newly does"
+      ],
+      "sourceRefs": [
+       {
+        "source": "clunas-2009",
+        "locator": "topic: comparing merchant and court images — both cultures split production among specialists and negotiated state control"
+       },
+       {
+        "source": "lee-hutton-2023",
+        "locator": "topic: edo city and ukiyo-e publishing — censorship rules shaped subjects and signatures, so prints negotiated state"
+       }
+      ]
+     },
+     {
+      "beat": "17",
+      "narration": "Lay the two production rows side by side and mark where outside pressure can enter. In the print row, a publisher sits alongside designer, carver, and printer. A commercial publisher has to think about what will sell, while censorship limits what may be shown or how it is signed. In the court row, the order starts higher up, with the emperor's direction passing into a workshop of specialists. Both rows divide labour, so division itself cannot explain why the results differ. Look instead at what feeds each row: urban demand plus regulation on one side, imperial command on the other. That is your comparison in miniature.",
+      "slideTitle": "Where Pressure Enters the Workshop",
+      "slideBullets": [
+       "Publisher weighs sales against censorship",
+       "Court orders pass down from the emperor",
+       "Shared division of labour cannot explain difference"
+      ],
+      "sourceRefs": [
+       {
+        "source": "clunas-2009",
+        "locator": "topic: comparing merchant and court images — both cultures split production among specialists and negotiated state control"
+       },
+       {
+        "source": "lee-hutton-2023",
+        "locator": "topic: edo city and ukiyo-e publishing — censorship rules shaped subjects and signatures, so prints negotiated state"
+       }
+      ]
+     },
+     {
+      "beat": "18",
+      "narration": "Here is a sentence that sounds right and goes wrong: Japan was closed until the 1850s, and only then did art cross its borders. Check it in two directions. Coming in, books, instruments, and images entered through Dutch and Chinese merchants at Nagasaki, and rangaku scholars studied them. Going out, objects and designs had already travelled through Dutch trade before the prints arrived in Europe in quantity after the 1850s. What changes then is the volume of prints, not the first moment of contact. So when you write about borrowing, name the direction and the period. A compositional experiment in a Japanese print and a later European encounter with that print are separate events.",
+      "slideTitle": "The Myth of the Sealed Country",
+      "slideBullets": [
+       "Imports entered through Nagasaki despite limits",
+       "Some objects left before the 1850s",
+       "State the direction and period of borrowing"
+      ],
+      "sourceRefs": [
+       {
+        "source": "mason-2005",
+        "locator": "topic: restricted contact, continuing exchange — tokugawa Japan limited foreign contact to Dutch and Chinese merchants"
+       },
+       {
+        "source": "met-heilbrunn",
+        "locator": "topic: restricted contact, continuing exchange — japanese prints reached Europe in quantity after the 1850s"
+       }
+      ]
+     },
+     {
+      "beat": "19",
+      "narration": "Take the claim that Castiglione combined European perspective and shading with Chinese court subjects. The course reading on Qing emperors and Jesuit painters is where you confirm the employment and the combination. It cannot tell you how any one scene uses space; only the painting can do that. Look for shaded figures and measured recession, then check that the subject is an imperial one. A mismatch would be a scene with neither effect being offered as proof of the borrowing. And even a clear match shows technique travelling, not European control of the picture.",
+      "slideTitle": "Proving a Borrowed Technique",
+      "slideBullets": [
+       "Reading confirms employment and stated combination",
+       "Painting must show shading and recession",
+       "Borrowed technique does not mean European control"
+      ],
+      "sourceRefs": [
+       {
+        "source": "mason-2005",
+        "locator": "topic: qing court and jesuit painters — qing emperors employed Jesuit missionary painters such as Giuseppe Castiglione"
+       }
+      ]
+     },
+     {
+      "beat": "20",
       "narration": "Try this looking exercise. Choose three objects: a landscape print, a court painting with European spatial effects, and an export porcelain piece with a foreign design. For each, write down who it was for, who made the parts, who controlled production or trade, and what traveled across borders. Then point to one visible feature that supports each answer, such as a color boundary, a shaded robe, or a copied crest. Finally, read the provenance, the record of ownership, to learn how it reached its present home. Our takeaway is that exchange between Asia and Europe ran both ways, and that merchant, court, and foreign audiences each shaped images differently.",
       "slideTitle": "Three objects, four questions",
       "slideBullets": [
@@ -14119,6 +15977,12 @@
      "Restitution and museum response",
      "Remaking the canon",
      "Connections and limits",
+     "Rearranging a Room",
+     "Exact Verbs for Object Journeys",
+     "Two Objects, One Focused Analysis",
+     "A Canon Learned by Hand",
+     "Open Doors, Chosen Story",
+     "What a Citation Cannot Decide",
      "Read a gallery as argument"
     ],
     "deepScript": [
@@ -14364,6 +16228,130 @@
      },
      {
       "beat": "14",
+      "narration": "Picture a room with a large painting of Roman figures in a frieze-like row on the central wall, a drawing of a plaster cast off to one side, and an ancient stone fragment on a mount near the door. Before reading any text, notice what the placement claims. The painting is the destination, the drawing looks like preparation, and the fragment reads as a source or a leftover. Now move them in your mind. Put the fragment at the centre, with its journey explained, and the painting becomes one later response to antiquity. Nothing about the objects changed. The argument did, through position, sequence, and the words beside them.",
+      "slideTitle": "Rearranging a Room",
+      "slideBullets": [
+       "Central placement presents a work as destination",
+       "Edges can suggest preparation or leftover",
+       "Moving objects rewrites the room's argument"
+      ],
+      "sourceRefs": [
+       {
+        "source": "stokstad-cothren-2025",
+        "locator": "topic: public museums and the canon — museums arranged works by school and chronology, teaching national"
+       },
+       {
+        "source": "smarthistory",
+        "locator": "topic: public museums and the canon — classification decided conservation, display, and scholarship, so labels had material"
+       }
+      ]
+     },
+     {
+      "beat": "15",
+      "narration": "Arrival histories need exact verbs, because different events are easy to blur. Returned means an object went back; many Napoleonic seizures did after 1815, but not all, so never assume a particular work went home. Transferred describes the Rosetta Stone passing from French to British hands, which was not a return to Egypt. Claimed and disputed fit the Parthenon sculptures: Greece asks for them, and the British Museum contests the claim. Attribute each position to whoever holds it. And where a label gives only a donor or a date, treat the earlier journey as unknown. A silent label proves neither theft nor fair purchase.",
+      "slideTitle": "Exact Verbs for Object Journeys",
+      "slideBullets": [
+       "Transfer between empires is not return",
+       "Attribute each side of a disputed claim",
+       "A silent label leaves the history unknown"
+      ],
+      "sourceRefs": [
+       {
+        "source": "stokstad-cothren-2025",
+        "locator": "topic: looting, empire, and removal — the Rosetta Stone passed from French to British hands"
+       },
+       {
+        "source": "sarr-savoy-2018",
+        "locator": "topic: looting, empire, and removal — parthenon sculptures removed under Lord Elgin's agents reached the British"
+       },
+       {
+        "source": "kleiner-2020",
+        "locator": "topic: looting, empire, and removal — napoleonic campaigns seized art from Italy, the Low Countries"
+       }
+      ]
+     },
+     {
+      "beat": "16",
+      "narration": "To write your gallery analysis in about three hundred words, resist touring every case. Begin with two sentences that map the room: what holds the centre, what sits at the edges. Choose one object from each position. For both, say how it arrived, or say plainly that the record you have does not show it. Then tie the placement to an inherited ranking, such as history painting over still life, or European traditions over work filed as ethnographic. Keep those two rankings distinct, since one sorts subjects and the other sorts cultures. Finish by naming a current change, like published provenance, and credit the institution or scholars proposing it.",
+      "slideTitle": "Two Objects, One Focused Analysis",
+      "slideBullets": [
+       "Compare one central and one marginal object",
+       "Separate subject rankings from cultural rankings",
+       "Credit whoever proposes each current revision"
+      ],
+      "sourceRefs": [
+       {
+        "source": "stokstad-cothren-2025",
+        "locator": "topic: academies and ranked subjects — the hierarchy of genres ranked history painting above portrait, landscape"
+       },
+       {
+        "source": "stokstad-cothren-2025",
+        "locator": "topic: contest and revision — museums increasingly publish provenance, rename galleries, and co-curate with source"
+       }
+      ]
+     },
+     {
+      "beat": "17",
+      "narration": "Stay with the drawing of a plaster cast for a moment, because it shows a canon being learned by hand. The student is not drawing a living person yet. The model is a copy of admired sculpture, and measured shading rewards patience and accuracy. Each hour spent this way teaches which bodies are worth studying. From there the path leads to the life model, and from figure mastery to history painting at the top of the ranking. Now recall who could not follow that path. Where women were excluded from life drawing, the barrier sat early, long before any jury judged a finished canvas.",
+      "slideTitle": "A Canon Learned by Hand",
+      "slideBullets": [
+       "Copying casts teaches which models deserve study",
+       "Figure mastery leads toward history painting",
+       "Exclusion from life drawing blocked women early"
+      ],
+      "sourceRefs": [
+       {
+        "source": "kleiner-2020",
+        "locator": "topic: academies and ranked subjects — royal academies trained artists through drawing from casts and life"
+       },
+       {
+        "source": "stokstad-cothren-2025",
+        "locator": "topic: academies and ranked subjects — women artists gained limited academy access in some capitals"
+       }
+      ]
+     },
+     {
+      "beat": "18",
+      "narration": "It is tempting to treat the word public as if it meant neutral. When the Louvre opened in 1793, a palace collection became instruction for citizens, and that was a real change in who could look. Wider access did not settle what they would be taught. A room arranged by school and chronology still chooses a starting point, an order, and a climax. The same museum could also receive seized art during the Napoleonic campaigns. So keep two questions apart. Who may enter? And whose works are presented as the story, and on what terms did those works get there? A generous answer to the first tells you nothing certain about the second.",
+      "slideTitle": "Open Doors, Chosen Story",
+      "slideBullets": [
+       "Wider access did not make arrangement neutral",
+       "Chronology still selects a start and climax",
+       "Separate who enters from whose story appears"
+      ],
+      "sourceRefs": [
+       {
+        "source": "kleiner-2020",
+        "locator": "topic: public museums and the canon — the Louvre opened as a public museum in revolutionary Paris"
+       },
+       {
+        "source": "stokstad-cothren-2025",
+        "locator": "topic: public museums and the canon — museums arranged works by school and chronology, teaching national"
+       }
+      ]
+     },
+     {
+      "beat": "19",
+      "narration": "Suppose you write that sculptures from the Parthenon were removed under Lord Elgin's agents and that their return is disputed. Check the cited passage for two things, the removal and the continuing claim. It cannot decide the dispute for you. Notice, too, that the 2018 argument from Sarr and Savoy addresses colonial-era acquisitions, so do not stretch it into a ruling on these sculptures without showing how the case fits. A mismatch would be any source or sentence saying the museum has agreed to send them back. Name Greece as claimant, name the British Museum as disputing, and keep both in view.",
+      "slideTitle": "What a Citation Cannot Decide",
+      "slideBullets": [
+       "Verify both removal and continuing claim",
+       "Do not stretch arguments beyond their scope",
+       "Attribute each position to its holder"
+      ],
+      "sourceRefs": [
+       {
+        "source": "sarr-savoy-2018",
+        "locator": "topic: looting, empire, and removal — parthenon sculptures removed under Lord Elgin's agents reached the British"
+       },
+       {
+        "source": "kleiner-2020",
+        "locator": "topic: contest and revision — restitution scholarship, including Sarr and Savoy in 2018, argues"
+       }
+      ]
+     },
+     {
+      "beat": "20",
       "narration": "Here is your looking exercise. Choose one museum room, in person or online, and treat it as an argument. Sketch its layout. Mark what sits at the center, what waits at the edges, and where your path leads. Copy a label and circle words that rank, such as masterpiece or decorative. Then select one object and trace how it arrived: purchase, gift, excavation, seizure, or something still unclear. Finally, name what is missing and what evidence would change the room's story. The takeaway is simple to state: academies, museums, and looting, including Napoleon's, helped form the canon, and careful looking lets us examine how.",
       "slideTitle": "Read a gallery as argument",
       "slideBullets": [

@@ -431,7 +431,7 @@
      "id": "DR1-Q6",
      "question": "Which claim about the audience is NOT directly documented?",
      "options": [
-      "Women's attendance is directly documented",
+      "Women attended in numbers comparable to men",
       "The audience gathered outdoors in daylight",
       "Judges awarded prizes at the festival",
       "Citizens attended as a civic body"
@@ -1438,7 +1438,7 @@
       "A bare pine backdrop and chant",
       "A chorus of fifteen masked elders",
       "Three operators for every puppet",
-      "The hanamichi runway through audience"
+      "The hanamichi runway through the audience"
      ],
      "correct": 3,
      "explanation": "Kabuki's hanamichi brings actors through the audience for entrances and poses.",
@@ -1861,7 +1861,7 @@
      "id": "DR4-Q2",
      "question": "Which role type is marked by full lianpu painted faces?",
      "options": [
-      "Jing, the forceful painted-face type",
+      "Jing, the forceful, boldly made-up figure",
       "Dan, the female lead family",
       "Mo, the older male lead of Yuan zaju",
       "Sheng, the principal male lead family"
@@ -1898,7 +1898,7 @@
      "question": "Dou E's innocence is confirmed by which sign?",
      "options": [
       "A portrait weeping in the temple",
-      "Snowfall in the heat of midsummer",
+      "A snowfall in the heat of midsummer",
       "A river turning back to its source",
       "A bell ringing without a ringer"
      ],
@@ -2350,7 +2350,7 @@
      "question": "Why did soliloquies work differently in daylight?",
      "options": [
       "Actors addressed them to a single patron",
-      "The crowd could be addressed directly",
+      "Spectators could be addressed directly",
       "Printed synopses explained them in advance",
       "Candlelight isolated the speaker from view"
      ],
@@ -3354,7 +3354,7 @@
       "A servant's revenge on his master",
       "A merchant's plan to buy an orchard",
       "A widow's household in rural Norway",
-      "The doll-like role imposed on Nora"
+      "A constrained role imposed on Nora at home"
      ],
      "correct": 3,
      "explanation": "Nora's exit rejects the marriage in which Torvald treated her as a doll.",
@@ -3369,7 +3369,7 @@
      "id": "DR7-Q2",
      "question": "Chekhov's subtext works by which means?",
      "options": [
-      "Meaning pressing beneath ordinary talk and pauses",
+      "Ordinary talk and pauses carrying hidden meaning",
       "A confidant announcing hidden thoughts",
       "Letters and documents read aloud onstage",
       "Speeches that explain hidden motives plainly"
@@ -3902,7 +3902,7 @@
       "The theatre's commercial circumstances",
       "The author's own wartime experiences",
       "The actor's identification with the role",
-      "How and why events happen, and who benefits"
+      "The causes, motives, and beneficiaries of events"
      ],
      "correct": 3,
      "explanation": "Announcing outcomes moves interest from suspense to causation.",
@@ -3955,7 +3955,7 @@
      "options": [
       "American musical theatre after the war",
       "Japanese theatre on European tours",
-      "British epic theatre after Brecht",
+      "British epic and political theatre",
       "Greek tragedy in modern European staging"
      ],
      "correct": 2,
@@ -4387,7 +4387,7 @@
      "id": "DR9-Q2",
      "question": "Waiting for Godot is structured chiefly by what?",
      "options": [
-      "Repetition of waiting across two acts",
+      "The repetition of inaction across two acts",
       "A murder investigation resolved at dawn",
       "A trial that ends in acquittal",
       "A journey home across a ruined landscape"
@@ -5403,7 +5403,7 @@
       "As one character throughout",
       "With an ensemble voicing the interviewees",
       "As narrator introducing recorded voices",
-      "Alone, voicing many interviewees"
+      "As a solo performer voicing many interviewees"
      ],
      "correct": 3,
      "explanation": "Her single body carries conflicting Crown Heights voices.",
@@ -5542,7 +5542,7 @@
    "entry": {
     "invitation": "Put Hamlet alone in a spotlight and he is a mind; surround him with a court that will not leave and he is a prisoner of watching eyes.",
     "whyItMatters": "Every staging is an interpretation, whether it admits it or not. This capstone turns earlier modules into method: how to argue from text to blocking, casting, and design. It also teaches how to compare productions fairly.",
-    "shortAnswer": "A playtext underdetermines performance: it fixes words and some actions, but not distance, tempo, casting, light, or the look of a room. Directors and designers fill those gaps, and each filling is a reading. Blocking, the planned arrangement and movement of bodies in space, shows power before dialogue explains it. Casting decides whose body can stand for a role and what histories that body brings. Scenography, the design of space, costume, light, and sound, sets the rules of the world. Francis Hodge's directing method begins with analysis of given circumstances, action, and beats. Arnold Aronson argues that scenography is not decoration but a way of thinking. To argue for one staging over another, cite the text, name the effect, and admit the cost.",
+    "shortAnswer": "A written play does not settle everything a performance must decide (in the technical term, it underdetermines performance): it fixes words and some actions, but not distance, tempo, casting, light, or the look of a room. Directors and designers fill those gaps, and each filling is a reading. Blocking, the planned arrangement and movement of bodies in space, shows power before dialogue explains it. Casting decides whose body can stand for a role and what histories that body brings. Scenography, the design of space, costume, light, and sound, sets the rules of the world. Francis Hodge's directing method begins with analysis of given circumstances, action, and beats. Arnold Aronson argues that scenography is not decoration but a way of thinking. To argue for one staging over another, cite the text, name the effect, and admit the cost.",
     "canSay": [
      "Staging choices are interpretations that can be argued from textual evidence.",
      "Blocking, casting, and scenography each carry meaning, not decoration alone.",
@@ -5560,10 +5560,10 @@
     "translator": "Written in English; no translator (Folger edition)",
     "rights": "public-domain",
     "excerpt": {
-     "text": "The play's the thing Wherein I'll catch the conscience of the king.",
+     "text": "The play's the thing\nWherein I'll catch the conscience of the king.",
      "attribution": "William Shakespeare, Hamlet, act 2, scene 2 (Folger Shakespeare Library edition)"
     },
-    "readingNote": "Re-read Hamlet act 3 in the Folger open edition. If you compare documented productions, use theatre or university archives and name each production, company and year; note blocking, casting, and design before judging either. Shakespeare's text is public domain; the Folger edition is openly available online under the Folger's stated terms, so credit the edition when you quote it."
+    "readingNote": "The excerpt is Hamlet's act 2 resolve to stage a play; the assigned reading is act 3, where that resolve is carried out. Re-read Hamlet act 3 in the Folger open edition. If you compare documented productions, use theatre or university archives and name each production, company and year; note blocking, casting, and design before judging either. Shakespeare's text is public domain; the Folger edition is openly available online under the Folger's stated terms, so credit the edition when you quote it."
    },
    "sections": [
     {
@@ -5575,20 +5575,20 @@
        "sourceRefs": [
         {
          "sourceId": "hodge-mclain-directing",
-         "locator": "chapters on prompt books, blocking, cuts and cues"
+         "locator": "ch. 6, 'The Director's Preparation'; ch. 14, 'Coordinating the Blocking Tools in Director-Actor Communication'"
         }
        ]
       },
       {
-       "text": "Directors such as Peter Brook, with his empty-space practice, and Anne Bogart, with her Viewpoints training, represent different methods for turning analysis into rehearsal practice.",
+       "text": "Peter Brook's empty-space practice and the Viewpoints training Anne Bogart and Tina Landau developed from Mary Overlie's original Six Viewpoints represent different methods for turning analysis into rehearsal practice.",
        "sourceRefs": [
         {
          "sourceId": "brook-empty-space-dr12",
-         "locator": "'The Immediate Theatre', on empty-space practice"
+         "locator": "ch. 4, 'The Immediate Theatre'"
         },
         {
          "sourceId": "bogart-viewpoints",
-         "locator": "chapters on Viewpoints: tempo, architecture and spatial relation"
+         "locator": "ch. 1, 'A History of Viewpoints and Composition'; ch. 5, 'Introducing the Individual Viewpoints'"
         }
        ]
       },
@@ -5597,7 +5597,7 @@
        "sourceRefs": [
         {
          "sourceId": "aronson-scenography",
-         "locator": "essays on scenography as an argument about how a world works"
+         "locator": "Introduction; 'Postmodern Design'"
         }
        ]
       }
@@ -5629,8 +5629,8 @@
        "text": "Casting Hamlet across age, gender, or race changes which lines about succession, madness, or outsiderhood press hardest, without changing the text.",
        "sourceRefs": [
         {
-         "sourceId": "aronson-scenography",
-         "locator": "essays on scenography, casting and the spectator's place"
+         "sourceId": "hodge-mclain-directing",
+         "locator": "ch. 6, 'The Director's Preparation'; ch. 7, 'Directing Is Working with Actors 1'"
         }
        ]
       }
@@ -5645,7 +5645,7 @@
        "sourceRefs": [
         {
          "sourceId": "hodge-mclain-directing",
-         "locator": "chapters on analysis: given circumstances, objectives, obstacles and beats"
+         "locator": "ch. 3, 'The Foundation and Facade of the Playscript: Given Circumstances and Dialogue'; ch. 4, 'The Core of the Playscript: Dramatic Action and Characters'; ch. 5, 'Idea and Rhythm-Mood Beats'"
         }
        ]
       },
@@ -5654,16 +5654,16 @@
        "sourceRefs": [
         {
          "sourceId": "bogart-viewpoints",
-         "locator": "chapters on Viewpoints: tempo, architecture and spatial relation"
+         "locator": "ch. 1, 'A History of Viewpoints and Composition'; ch. 5, 'Introducing the Individual Viewpoints'"
         }
        ]
       },
       {
-       "text": "Light and sound can mark interior states, public ritual, or surveillance, deciding whether a scene feels confessed or overheard.",
+       "text": "Directors and designers can use light and sound to mark interior states, public ritual, or surveillance, deciding whether a scene feels confessed or overheard; that application to a given scene is the production's reading, built from the design options Hodge and McLain survey.",
        "sourceRefs": [
         {
          "sourceId": "hodge-mclain-directing",
-         "locator": "chapters on light and sound marking interior, ritual and surveillance"
+         "locator": "ch. 20, 'Director's Options: Scenery, Properties, and Lighting'; ch. 21, 'Director's Options: Costume, Makeup, and Sound'"
         }
        ]
       }
@@ -5678,7 +5678,7 @@
        "sourceRefs": [
         {
          "sourceId": "hodge-mclain-directing",
-         "locator": "introduction, directing as analysis communicated through staging"
+         "locator": "ch. 1, 'Why the Director?'; ch. 2, 'What Is a Play? Analysis and Improvisation'"
         }
        ]
       },
@@ -5687,16 +5687,16 @@
        "sourceRefs": [
         {
          "sourceId": "aronson-scenography",
-         "locator": "essays on scenography, space, technology and spectatorship"
+         "locator": "Introduction; 'Theater Technology and the Shifting Aesthetic'; 'Can Theater and Media Speak the Same Language?'"
         }
        ]
       },
       {
-       "text": "Bogart's Viewpoints work treats tempo, architecture, and spatial relation as compositional materials equal to text.",
+       "text": "Bogart and Landau's Viewpoints, expanded from Overlie's Six Viewpoints, treat tempo, architecture, and spatial relationship as compositional materials equal to text.",
        "sourceRefs": [
         {
          "sourceId": "bogart-viewpoints",
-         "locator": "chapters on Viewpoints: tempo, architecture and spatial relation"
+         "locator": "ch. 1, 'A History of Viewpoints and Composition'; ch. 5, 'Introducing the Individual Viewpoints'"
         }
        ]
       }
@@ -5711,7 +5711,7 @@
        "sourceRefs": [
         {
          "sourceId": "aronson-scenography",
-         "locator": "essays on scenography and production photographs as frozen evidence"
+         "locator": "Introduction; '(Sceno)Graphic Style'"
         }
        ]
       },
@@ -5720,7 +5720,7 @@
        "sourceRefs": [
         {
          "sourceId": "hodge-mclain-directing",
-         "locator": "conclusion, on what each staging sacrifices"
+         "locator": "ch. 26, 'Style in Production: Making Decisions'; ch. 22, 'Responsibility to Audiences'"
         }
        ]
       }
@@ -5799,7 +5799,7 @@
      "sourceRefs": [
       {
        "sourceId": "hodge-mclain-directing",
-       "locator": "chapters on blocking, arrangement and movement in stage space"
+       "locator": "ch. 10, 'Composition: Helping Actors Discover and Project Basic Relationships'; ch. 12, 'Picturization: Helping a Group Intensify'; ch. 14, 'Coordinating the Blocking Tools in Director-Actor Communication'"
       }
      ]
     },
@@ -5810,7 +5810,7 @@
      "sourceRefs": [
       {
        "sourceId": "aronson-scenography",
-       "locator": "essays defining scenography: space, costume, light, sound and objects"
+       "locator": "Introduction"
       }
      ]
     },
@@ -5821,18 +5821,18 @@
      "sourceRefs": [
       {
        "sourceId": "hodge-mclain-directing",
-       "locator": "chapters on analysis: given circumstances, objectives, obstacles and beats"
+       "locator": "ch. 3, 'The Foundation and Facade of the Playscript: Given Circumstances and Dialogue'; ch. 4, 'The Core of the Playscript: Dramatic Action and Characters'; ch. 5, 'Idea and Rhythm-Mood Beats'"
       }
      ]
     },
     {
      "id": "DR12-C4",
      "front": "What is proxemics onstage?",
-     "back": "Meaning made through distance, level, and orientation between bodies (spatial relation in Bogart and Landau's Viewpoints).",
+     "back": "Meaning made through distance, level, and orientation between bodies (spatial relationship among the Viewpoints Bogart and Landau expanded from Mary Overlie's Six).",
      "sourceRefs": [
       {
        "sourceId": "bogart-viewpoints",
-       "locator": "chapters on Viewpoints: tempo, architecture and spatial relation"
+       "locator": "ch. 1, 'A History of Viewpoints and Composition'; ch. 5, 'Introducing the Individual Viewpoints'"
       }
      ]
     },
@@ -5843,7 +5843,7 @@
      "sourceRefs": [
       {
        "sourceId": "hodge-mclain-directing",
-       "locator": "chapters on prompt books, blocking, cuts and cues"
+       "locator": "ch. 6, 'The Director's Preparation'; ch. 14, 'Coordinating the Blocking Tools in Director-Actor Communication'"
       }
      ]
     },
@@ -5854,7 +5854,7 @@
      "sourceRefs": [
       {
        "sourceId": "hodge-mclain-directing",
-       "locator": "chapters on arguing staging choices from text, effect and cost"
+       "locator": "Major Project 1B, 'Diagnostic Criticism'; ch. 26, 'Style in Production: Making Decisions'"
       }
      ]
     }
@@ -5862,7 +5862,7 @@
    "quiz": [
     {
      "id": "DR12-Q1",
-     "question": "A playtext underdetermines performance chiefly because it does not fix what?",
+     "question": "A written play leaves a performance open to interpretation chiefly because it does not fix what?",
      "options": [
       "Whether audiences sit or stand",
       "The wording printed in the programme",
@@ -5870,11 +5870,11 @@
       "Distance, tempo, casting, and light"
      ],
      "correct": 3,
-     "explanation": "Words are fixed far more than bodies, space, and design.",
+     "explanation": "Words are fixed far more than bodies, space, and design; that openness is what underdetermination means here.",
      "sourceRefs": [
       {
        "sourceId": "hodge-mclain-directing",
-       "locator": "introduction, on what the playtext fixes and leaves open"
+       "locator": "ch. 2, 'What Is a Play? Analysis and Improvisation'"
       }
      ]
     },
@@ -5885,14 +5885,14 @@
       "The history of the play's first staging",
       "The playwright's stated intentions",
       "The commercial terms of the evening",
-      "Power relations between bodies"
+      "The power relations between bodies"
      ],
      "correct": 3,
      "explanation": "Distance, level, and movement show dominance, intimacy, or exclusion.",
      "sourceRefs": [
       {
        "sourceId": "hodge-mclain-directing",
-       "locator": "chapters on blocking and power relations between bodies"
+       "locator": "ch. 10, 'Composition: Helping Actors Discover and Project Basic Relationships'; ch. 12, 'Picturization: Helping a Group Intensify'"
       }
      ]
     },
@@ -5901,7 +5901,7 @@
      "question": "Hodge's directing method begins with what?",
      "options": [
       "Building scenery before rehearsals begin",
-      "Analysis of circumstances, action, and beats",
+      "Analysing circumstances, action, and beats",
       "Choosing a design concept before analysis",
       "Casting for publicity and box office"
      ],
@@ -5910,7 +5910,7 @@
      "sourceRefs": [
       {
        "sourceId": "hodge-mclain-directing",
-       "locator": "chapters on analysis of circumstances, action and beats"
+       "locator": "ch. 3, 'The Foundation and Facade of the Playscript: Given Circumstances and Dialogue'; ch. 4, 'The Core of the Playscript: Dramatic Action and Characters'; ch. 5, 'Idea and Rhythm-Mood Beats'"
       }
      ]
     },
@@ -5928,7 +5928,7 @@
      "sourceRefs": [
       {
        "sourceId": "aronson-scenography",
-       "locator": "essays on scenography as a way of thinking, not decoration"
+       "locator": "Introduction; 'Postmodern Design'"
       }
      ]
     },
@@ -5954,17 +5954,17 @@
      "id": "DR12-Q6",
      "question": "A fair production comparison should begin by doing what?",
      "options": [
-      "Stating criteria before reaching verdicts",
-      "Ranking productions by ticket sales alone",
-      "Declaring one version simply faithful",
-      "Treating casting and design as secondary"
+      "Stating explicit criteria in advance, before reaching verdicts",
+      "Measuring each staging against the earliest documented production",
+      "Judging chiefly by the size and enthusiasm of audience response",
+      "Preferring the staging with the most elaborate overall design"
      ],
      "correct": 0,
-     "explanation": "Criteria make disagreement arguable from evidence and effect.",
+     "explanation": "Criteria stated in advance make disagreement arguable from evidence and effect, rather than from a single benchmark such as priority, popularity, or spectacle.",
      "sourceRefs": [
       {
        "sourceId": "hodge-mclain-directing",
-       "locator": "chapters on analysis and style, stating criteria before verdicts"
+       "locator": "Major Project 1B, 'Diagnostic Criticism'; ch. 25, 'The Director's Analysis of Style in a Playscript'"
       }
      ]
     }
@@ -6012,8 +6012,8 @@
     ],
     "modelAnswer": {
      "claim": "Of two stagings of the closet scene (act 3, scene 4), I argue for the watched-family version: Gertrude seated centre, Hamlet circling her, Polonius audible behind the arras. It makes the scene about a family observed by its own history, which the text's eavesdropping structure supports.",
-     "evidence": "Staging A (argued for): blocking puts Gertrude seated between Hamlet and the door, Hamlet downstage of the arras so Polonius's hiding place stays visible; casting an older Gertrude against a younger Hamlet makes the watching maternal as well as political; design keeps the two portraits and the arras in view, so the dead king remains spatially in the room and accusations become public shame. Staging B (contrasting): a bare two-person closet, Gertrude mobile and close, no portraits, low light, casting near-equals in age; accusations become private psychological pressure and Polonius's death a shock rather than a consequence of surveillance.",
-     "counter": "Staging B gains intimacy and speed that A sacrifices, and A risks making Gertrude passive where the text gives her sharp replies; A is still stronger on the scene's own machinery of watching, portraits and the arras, provided Gertrude's lines are played as resistance, not silence."
+     "evidence": "Staging A (argued for): blocking puts Gertrude seated between Hamlet and the door, Hamlet downstage of the arras so Polonius's hiding place stays visible and his cry, the thrust through the cloth, and the dragged-out body all read as consequences of eavesdropping; casting an older Gertrude against a younger Hamlet makes the watching maternal as well as political; design keeps the two portraits Hamlet points to ('this picture and on this') and the arras in view, so the dead king remains spatially in the room, and the Ghost enters in the portraits' light, visible to Hamlet and the audience while Gertrude looks through him. Staging B (contrasting): a near-bare closet, Gertrude mobile and close, low light, casting near-equals in age; Polonius is only a voice and a shifting shape behind a plain curtain flat, so the thrust still kills a hidden listener but the death lands as shock rather than as the wages of surveillance; with no wall portraits, Hamlet must produce the two pictures as miniatures from his pocket, turning the comparison into an intimate, almost forensic act; and the Ghost is never embodied, so Hamlet addresses empty space and the audience shares Gertrude's uncertainty about his madness. Accusations in B become private psychological pressure.",
+     "counter": "Staging B gains intimacy, speed, and a genuinely ambiguous Ghost that A sacrifices, and A risks making Gertrude passive where the text gives her sharp replies; A is still stronger on the scene's own machinery of watching, portraits, arras, and a Ghost Gertrude cannot see, provided Gertrude's lines are played as resistance, not silence."
     },
     "sourceRefs": [
      {
@@ -6022,7 +6022,7 @@
      },
      {
       "sourceId": "hodge-mclain-directing",
-      "locator": "chapters on blocking, light, sound and power relations between bodies"
+      "locator": "ch. 10, 'Composition: Helping Actors Discover and Project Basic Relationships'; ch. 20, 'Director's Options: Scenery, Properties, and Lighting'; ch. 21, 'Director's Options: Costume, Makeup, and Sound'"
      }
     ]
    }

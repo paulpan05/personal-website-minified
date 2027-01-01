@@ -35,9 +35,9 @@
     "rights": "in-copyright-brief-quote",
     "excerpt": {
      "text": "關關雎鳩，在河之洲。窈窕淑女，君子好逑。",
-     "attribution": "Shijing, Mao 1 (Guan ju), opening lines in the public-domain Chinese original; no translation is quoted here. Read Waley's or Owen's named translation alongside."
+     "attribution": "Shijing, Mao 1 (Guan ju), opening lines in the public-domain Chinese original. Gloss: 'Guan, guan cry the ospreys on the river islet; the fair, retiring lady is a fit mate for the gentleman.' That gloss is a plain rendering of the Chinese for orientation, not Waley's or Owen's translation; read a named translation alongside."
     },
-    "readingNote": "Start with the excerpt and a named translation of Mao 1, then read a small set across Airs, Odes, and Hymns before reading any preface. The Chinese original is public domain and openly available at the Chinese Text Project; its machine renderings are not scholarly translations and are not quoted here. Waley's and Owen's translations are in copyright, so read them in library or purchased copies."
+    "readingNote": "Start with the excerpt and a named translation of Mao 1, then read a small set across Airs, Odes, and Hymns before reading any preface. The Chinese original is public domain and openly available at the Chinese Text Project, whose English rendering of Mao 1 is James Legge's scholarly translation (1871); it is not quoted here, and Waley's or Owen's named translation is the one to read alongside. Waley's and Owen's translations are in copyright, so read them in library or purchased copies."
    },
    "sections": [
     {
@@ -90,8 +90,8 @@
        "text": "In many Airs a repeated stanza changes only a plant, place, or verb, so narrative and feeling advance through tiny substitutions.",
        "sourceRefs": [
         {
-         "sourceId": "owen-readings",
-         "locator": "the discussion of the 'Great Preface' and early literary thought"
+         "sourceId": "cambridge-chinese-1",
+         "locator": "the discussion of the Shijing and early song"
         }
        ]
       },
@@ -132,8 +132,8 @@
        "text": "Stanzaic repetition with variation is the collection's signature structure: sameness frames difference, and difference carries the story.",
        "sourceRefs": [
         {
-         "sourceId": "owen-readings",
-         "locator": "the discussion of the 'Great Preface' and early literary thought"
+         "sourceId": "cambridge-chinese-1",
+         "locator": "the discussion of the Shijing and early song"
         }
        ]
       }
@@ -294,8 +294,8 @@
      "back": "Small changes inside repetition advance story and feeling; the difference is the meaning.",
      "sourceRefs": [
       {
-       "sourceId": "owen-readings",
-       "locator": "the discussion of the 'Great Preface' and early literary thought"
+       "sourceId": "cambridge-chinese-1",
+       "locator": "the discussion of the Shijing and early song"
       }
      ]
     },
@@ -390,8 +390,8 @@
      "explanation": "Variation inside repetition carries the development.",
      "sourceRefs": [
       {
-       "sourceId": "owen-readings",
-       "locator": "the discussion of the 'Great Preface' and early literary thought"
+       "sourceId": "cambridge-chinese-1",
+       "locator": "the discussion of the Shijing and early song"
       }
      ]
     },
@@ -415,19 +415,19 @@
     },
     {
      "id": "CN1-Q6",
-     "question": "A sound first reading order is:",
+     "question": "In this module, to keep poem and commentary distinct, you read:",
      "options": [
       "Preface first, poem if time allows",
       "Commentary in translation, without the poem",
-      "Translation first, Chinese text afterwards",
+      "Commentary first, poem read only to confirm it",
       "Poem first, then its commentary"
      ],
      "correct": 3,
-     "explanation": "Reading the song before its preface keeps the layers distinct.",
+     "explanation": "This module's order — song before preface — keeps the poem's images separate from later moral readings; it is a study method, not a claim about original performance.",
      "sourceRefs": [
       {
        "sourceId": "owen-readings",
-       "locator": "the discussion of the 'Great Preface' and early literary thought"
+       "locator": "the discussion of the 'Great Preface' and Shijing exegesis"
       }
      ]
     }
@@ -862,7 +862,7 @@
      "question": "Chu Ci verse differs from Shijing verse in:",
      "options": [
       "Dropping the first-person voice",
-      "Longer, more irregular lines",
+      "Using longer, more irregular lines",
       "Being written as continuous prose narrative",
       "Setting imagery aside for plain statement"
      ],
@@ -1413,7 +1413,7 @@
      "question": "A limit of reading fu in English is:",
      "options": [
       "Catalogues are usually cut by translators",
-      "Sound, wordplay, and allusion resist",
+      "The loss of sound, wordplay, and allusion",
       "The catalogues shrink in English translation",
       "The prose turns into rhymed verse"
      ],
@@ -2330,7 +2330,7 @@
      "question": "Du Fu's Spring View contrasts a broken state with:",
      "options": [
       "A frozen harbour and silent winter fields beyond the walls",
-      "Enduring mountains, rivers, and spring growth",
+      "Enduring mountains, rivers, and new growth",
       "A victorious army returning to the capital",
       "A busy marketplace in the ruined city"
      ],
@@ -2881,7 +2881,7 @@
      "question": "Guwen prose reacts against:",
      "options": [
       "Ornate parallel-prose display",
-      "Official historical writing at court",
+      "Official historical prose at court",
       "Personal letters between officials",
       "Plain argument in varied sentences"
      ],
@@ -3378,7 +3378,7 @@
      "options": [
       "The painted-face villain or magistrate judge",
       "The old man, often a servant or elder",
-      "The female lead role type",
+      "The female lead",
       "The clown, with painted white nose"
      ],
      "correct": 2,
@@ -3921,7 +3921,7 @@
      "id": "CN8-Q5",
      "question": "Jin Ping Mei differs from the other two novels because it:",
      "options": [
-      "Expands a Water Margin episode; usually treated as one author's work",
+      "Grew from a Water Margin episode under one author's hand",
       "Grew from tale-cycles retold and edited over several centuries",
       "Was written for the imperial examination syllabus in schools",
       "Circulated first as a commented stage-play text for actors"
@@ -4472,7 +4472,7 @@
       "Verse against prose as rival media forms",
       "The garden's utopian world against the household world outside it",
       "Northern against southern poetic styles",
-      "Social and spiritual ideals against day-to-day actuality in the Jia family"
+      "Social and spiritual ideals against everyday actuality"
      ],
      "correct": 3,
      "explanation": "Levy's ideal/actual tension runs through family order, illness, and poetry. The garden-against-household two-worlds thesis is Yu Ying-shih's, not Levy's.",
@@ -4941,7 +4941,7 @@
      "id": "CN10-Q4",
      "question": "Lu Xun's years in Japan were spent chiefly as a:",
      "options": [
-      "Medical student at Sendai, leaving in 1906",
+      "Medical student",
       "Lawyer, before entering journalism",
       "Soldier, before joining the revolution",
       "Engineer, before building railways"
@@ -5873,7 +5873,7 @@
      "id": "CN12-Q1",
      "question": "The Yan'an Talks were delivered in:",
      "options": [
-      "1942, at the Yan'an forum on literature",
+      "1942, at a forum on literature and art",
       "1936, at the start of the Long March",
       "1966, at the Cultural Revolution's start",
       "1949, at the founding of the PRC"
@@ -5909,7 +5909,7 @@
      "id": "CN12-Q3",
      "question": "Lu Xinhua's The Wounded appeared in:",
      "options": [
-      "1978, naming the scar-literature trend",
+      "1978, naming the scar literature trend",
       "1988, a decade after reform began",
       "1968, at the Cultural Revolution's height",
       "1958, during the Great Leap Forward"
@@ -5929,7 +5929,7 @@
      "options": [
       "Frontier war against Japanese invasion",
       "Palace service under the last emperor",
-      "Cadre-school labour during the Cultural Revolution",
+      "Cadre school labour during the Cultural Revolution",
       "Shanghai commercial theatre in the 1940s"
      ],
      "correct": 2,
@@ -6420,7 +6420,7 @@
      "id": "CN13-Q3",
      "question": "Taipei People chiefly elegises:",
      "options": [
-      "Mainland exiles ageing in Taipei",
+      "Mainland exiles ageing far from home",
       "Hong Kong merchants in wartime",
       "Rural farmers under land reform",
       "Japanese officials leaving the island"
@@ -6476,7 +6476,7 @@
      "options": [
       "Landscape poetry and reclusion",
       "Socialist realism and model works",
-      "Hong Kong's disappearance under the 1997 deadline",
+      "Disappearance under the 1997 deadline",
       "Examination culture and the Confucian classics"
      ],
      "correct": 2,
@@ -6932,8 +6932,8 @@
      "id": "CN14-Q3",
      "question": "Can Xue's fiction is best described as:",
      "options": [
-      "Classical pastiche written in parallel prose style",
-      "Dreamlike, unsettling, and anti-realist",
+      "Classical pastiche written in parallel-prose style",
+      "Dreamlike, unsettling anti-realism",
       "Socialist realism with positive heroes throughout",
       "Straight journalistic reportage of events"
      ],
@@ -6986,7 +6986,7 @@
      "id": "CN14-Q6",
      "question": "A documented limit for censorship claims is:",
      "options": [
-      "Specific cuts require case-by-case evidence",
+      "Specific cuts require evidence in each case",
       "Censorship touches news but spares fiction",
       "All books are promptly translated abroad",
       "Book markets reward whatever writers produce"

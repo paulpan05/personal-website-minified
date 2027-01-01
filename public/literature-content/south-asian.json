@@ -362,10 +362,10 @@
      "id": "SA1-Q2",
      "question": "An Upanishadic dialogue typically advances thought by:",
      "options": [
-      "A genealogy of teachers and their pupils",
-      "A chronicle of kings arranged by their reigns",
+      "Genealogies of teachers and their pupils",
+      "Chronicles of kings arranged by their reigns",
       "Questions, analogies, objections, and restatement",
-      "A catalogue of offerings for each month"
+      "Catalogues of offerings for each month"
      ],
      "correct": 2,
      "explanation": "Teacher and pupil test claims step by step, often through concrete analogies.",
@@ -1413,7 +1413,7 @@
       "Manuscript stemmatics of the Sanskrit epic alone",
       "Botanical identifications in forest episodes",
       "Chronology of Ayodhya's kings",
-      "Gender, caste, and violence in beloved Ramayana episodes"
+      "Gender, caste, and violence in beloved episodes"
      ],
      "correct": 3,
      "explanation": "Beloved episodes are questioned from several scholarly standpoints.",
@@ -1894,7 +1894,7 @@
      "id": "SA4-Q5",
      "question": "Pollock's Rasa Reader shows commentators debating:",
      "options": [
-      "How rasa is produced and who tastes it",
+      "How aesthetic emotion is produced and tasted",
       "How many acts a court play should contain",
       "Whether Sanskrit or Prakrit suits each character",
       "How stage language marks rank and intimacy"
@@ -2399,7 +2399,7 @@
      "id": "SA5-Q5",
      "question": "Cutler emphasises that the Tamil devotee may speak as:",
      "options": [
-      "Servant, child, lover, or mother",
+      "A servant, child, lover, or mother",
       "A merchant auditing temple accounts",
       "A grammarian correcting manuscripts",
       "A king addressing his army before battle"
@@ -3418,7 +3418,7 @@
       "The reigning emperor of Delhi and court",
       "A historically identified woman of the Delhi court",
       "Only the poet's pen name and signature",
-      "Human, divine, patron, or ideal together"
+      "A figure at once human, divine, patronal, and ideal"
      ],
      "correct": 3,
      "explanation": "Flexible reference generates layered meaning.",
@@ -3983,7 +3983,7 @@
      "id": "SA8-Q6",
      "question": "Das's literary history places Tagore:",
      "options": [
-      "Within a multilingual Indian literary history",
+      "Within India's many languages and their shared past",
       "Outside Indian literature altogether",
       "As a writer without predecessors",
       "Within European modernist movements alone"
@@ -5580,10 +5580,10 @@
    "accelerated": false,
    "entry": {
     "invitation": "Open a novel whose narrator was born at the exact moment of India's independence — then ask whose English this is.",
-    "whyItMatters": "South Asian writing in English reaches global readers while arguing with epic, colonial history, and home. Its unity is a market label; its literatures are several.",
-    "shortAnswer": "Salman Rushdie's Midnight's Children gives its narrator Saleem a birth at the midnight of Indian independence in 1947, binding private body to national history in exuberant, unreliable narration. Arundhati Roy's The God of Small Things moves between Kerala childhood and adult return, letting small details — a river, a pickle factory, caste rules about who may be loved — carry political violence. Diaspora writers such as Jhumpa Lahiri, Kamila Shamsie, and Deepak Unnikrishnan write migration, return, and Gulf labour in quieter or stranger registers. English here is not a neutral medium: it carries colonial schooling, class privilege, and global publishing, yet writers bend it with other languages' rhythms and epic frame structures. So the field is several literatures — Indian, Pakistani, Bangladeshi, Sri Lankan, diasporic — shelved together by language and market.",
+    "whyItMatters": "South Asian writing in English reaches global readers while arguing with epic, colonial history, and home. Whether its unity is more than a market label is the open question: shared colonial schooling and publishing pull one way, distinct national and diaspora histories the other.",
+    "shortAnswer": "Salman Rushdie's Midnight's Children gives its narrator Saleem a birth at the midnight of Indian independence in 1947, binding private body to national history in exuberant, unreliable narration. Arundhati Roy's The God of Small Things moves between Kerala childhood and adult return, letting small details — a river, a pickle factory, caste rules about who may be loved — carry political violence. Diaspora writers such as Jhumpa Lahiri, Kamila Shamsie, and Deepak Unnikrishnan write migration, return, and Gulf labour in quieter or stranger registers. English here is not a neutral medium: it carries colonial schooling, class privilege, and global publishing, yet writers bend it with other languages' rhythms and epic frame structures. Whether that makes several literatures — Indian, Pakistani, Bangladeshi, Sri Lankan, diasporic — shelved together by language and market, or one interconnected literature shaped by shared institutions, is the argument to test against the texts.",
     "canSay": [
-     "Rushdie binds narrator's body to national history through frame and excess.",
+     "Saleem, born at the midnight of independence, tells his own life story as India's history, in deliberately over-full, unreliable narration.",
      "Roy makes small domestic detail carry caste and political violence.",
      "English is a charged medium, not a transparent global window."
     ],
@@ -5591,15 +5591,15 @@
      "That writing in English makes these works less South Asian by definition.",
      "That global prizes prove a single unified South Asian literature."
     ],
-    "sixtySeconds": "Rushdie's narrator is born with independent India. Roy lets a Kerala river and pickle factory carry caste violence. Diaspora writers add migration and return, so one label covers several literatures."
+    "sixtySeconds": "Rushdie's narrator is born with independent India. Roy lets a Kerala river and pickle factory carry caste violence. Diaspora writers add migration and return, so whether one label names one literature or several is the question to argue."
    },
    "primary": {
     "work": "Salman Rushdie, Midnight's Children excerpts; Arundhati Roy, The God of Small Things excerpts; Jhumpa Lahiri, Kamila Shamsie, and Deepak Unnikrishnan selections",
-    "edition": "Midnight's Children (1981) and The God of Small Things (1997), in copyright, brief quotation only; Lahiri, Interpreter of Maladies; Shamsie, Home Fire excerpts; Unnikrishnan, Temporary People; library-based module",
+    "edition": "Midnight's Children (1981) and The God of Small Things (1997), in copyright, brief quotation only; Lahiri, Interpreter of Maladies; Shamsie, Home Fire excerpts; Unnikrishnan, Temporary People, 'Gulf Return' and 'Birds'; library-based module",
     "translator": "Written in English; no translator",
     "rights": "in-copyright-brief-quote",
     "excerpt": null,
-    "readingNote": "Read Midnight's Children Book 1 opening, The God of Small Things chapter 1, Lahiri's “The Third and Final Continent”, Shamsie's Home Fire opening chapters, and Unnikrishnan's Temporary People title story from library copies; no public-domain substitute exists for this module. Quote briefly, paraphrase plot, and specify edition for page references in your own work."
+    "readingNote": "Read Midnight's Children Book 1 opening, The God of Small Things chapter 1, Lahiri's “The Third and Final Continent”, Shamsie's Home Fire opening chapters, and Unnikrishnan's 'Gulf Return' and 'Birds' from Temporary People — twenty-eight linked stories in three parts, 'Limbs', 'Tongue', and 'Veed', with no title story — from library copies; no public-domain substitute exists for this module. Quote briefly, paraphrase plot, and specify edition for page references in your own work."
    },
    "sections": [
     {
@@ -5616,11 +5616,11 @@
        ]
       },
       {
-       "text": "Global publishing after Rushdie's 1981 success marketed Indian English fiction to metropolitan readers with selective tastes, as Khair argues for the period to 2001; later diaspora writing needs its own evidence.",
+       "text": "After Rushdie's 1981 success, Indian English fiction reached wider metropolitan readerships; Khair's account of that period stresses class alienation inside the writing itself, and later diaspora writing needs its own evidence.",
        "sourceRefs": [
         {
          "sourceId": "khair-babu-fictions",
-         "locator": "introduction, on babu fictions and metropolitan markets for Indian English novels"
+         "locator": "introduction, on alienation and the babu–coolie distinction in Indian English novels"
         }
        ]
       },
@@ -5695,7 +5695,7 @@
        "sourceRefs": [
         {
          "sourceId": "primary-sa12",
-         "locator": "Home Fire, opening chapters; Temporary People, title story"
+         "locator": "Home Fire, opening chapters; Temporary People, 'Gulf Return' and 'Birds'"
         }
        ]
       }
@@ -5715,11 +5715,11 @@
        ]
       },
       {
-       "text": "Tabish Khair warns that metropolitan markets reward a recognisable, alienated babu voice over other South Asian realities.",
+       "text": "Tabish Khair argues that Indian English 'babu' fiction — writing by an urban, English-educated class — can misrepresent the poorer 'coolie' lives it claims to portray: a class-and-alienation argument about Indian English novels to 2001, not a general claim about all South Asian writing.",
        "sourceRefs": [
         {
          "sourceId": "khair-babu-fictions",
-         "locator": "introduction, on babu fictions and metropolitan markets for Indian English novels"
+         "locator": "introduction, on alienation and the babu–coolie distinction in Indian English novels"
         }
        ]
       },
@@ -5739,11 +5739,11 @@
      "title": "Limits and open questions",
      "bullets": [
       {
-       "text": "Market labels can flatten national and diaspora differences into one shelf category; Khair's evidence is for Indian English fiction to 2001, so extending the warning to Pakistani, Bangladeshi, and Sri Lankan writing is this module's inference, not his claim.",
+       "text": "Market labels can flatten national and diaspora differences into one shelf category; Khair's babu–coolie argument concerns Indian English fiction to 2001, so applying it to Pakistani, Bangladeshi, and Sri Lankan writing is this module's inference, not his claim.",
        "sourceRefs": [
         {
          "sourceId": "khair-babu-fictions",
-         "locator": "introduction, on babu fictions and metropolitan markets for Indian English novels"
+         "locator": "introduction, on alienation and the babu–coolie distinction in Indian English novels"
         }
        ]
       },
@@ -5857,12 +5857,12 @@
     },
     {
      "id": "SA12-C4",
-     "front": "What does Khair warn about markets?",
-     "back": "Metropolitan taste rewards a recognisable alienated voice over other realities.",
+     "front": "What is Khair's babu–coolie warning?",
+     "back": "English-educated 'babu' writers can misrepresent the poorer 'coolie' lives they portray.",
      "sourceRefs": [
       {
        "sourceId": "khair-babu-fictions",
-       "locator": "introduction, on babu fictions and metropolitan markets for Indian English novels"
+       "locator": "introduction, on alienation and the babu–coolie distinction in Indian English novels"
       }
      ]
     },
@@ -5880,11 +5880,11 @@
     {
      "id": "SA12-C6",
      "front": "Is this one literature or several?",
-     "back": "Several national and diasporic literatures shelved together by language and market.",
+     "back": "Open question: shared institutions pull toward one field, distinct national and diaspora histories toward several.",
      "sourceRefs": [
       {
-       "sourceId": "khair-babu-fictions",
-       "locator": "introduction, on babu fictions and metropolitan markets for Indian English novels"
+       "sourceId": "primary-sa12",
+       "locator": "Midnight's Children, Book 1; Interpreter of Maladies, 'The Third and Final Continent'"
       }
      ]
     }
@@ -5928,19 +5928,19 @@
     },
     {
      "id": "SA12-Q3",
-     "question": "Khair's warning about global markets is that they reward:",
+     "question": "Khair's babu–coolie argument warns that Indian English fiction can:",
      "options": [
-      "South Asian languages on equal terms",
-      "A recognisable alienated English voice",
-      "Writers who refuse metropolitan publication",
-      "Poetry rather than prose fiction chiefly"
+      "Represent poorer lives transparently, without class mediation",
+      "Misrepresent the 'coolie' lives its 'babu' writers portray",
+      "Speak for every South Asian language on equal terms",
+      "Avoid alienation by writing only about its own class"
      ],
      "correct": 1,
-     "explanation": "Selection shapes which South Asia becomes visible abroad.",
+     "explanation": "Class position mediates representation, in Khair's account of Indian English novels to 2001.",
      "sourceRefs": [
       {
        "sourceId": "khair-babu-fictions",
-       "locator": "introduction, on babu fictions and metropolitan markets for Indian English novels"
+       "locator": "introduction, on alienation and the babu–coolie distinction in Indian English novels"
       }
      ]
     },
@@ -5948,7 +5948,7 @@
      "id": "SA12-Q4",
      "question": "Gopal reads the Indian English novel through:",
      "options": [
-      "Nation, history, and narration in the novel",
+      "Nation, history, and narration",
       "Classical Sanskrit metre",
       "Exotic colour supplied for foreign tourists and readers",
       "Printing technology alone"
@@ -5993,8 +5993,8 @@
      "explanation": "One shelf label covers distinct histories and readerships.",
      "sourceRefs": [
       {
-       "sourceId": "khair-babu-fictions",
-       "locator": "introduction, on babu fictions and metropolitan markets for Indian English novels"
+       "sourceId": "primary-sa12",
+       "locator": "Midnight's Children, Book 1; Interpreter of Maladies, 'The Third and Final Continent'"
       }
      ]
     }
@@ -6002,7 +6002,7 @@
    "practice": {
     "id": "SA12-P1",
     "title": "One label, several literatures",
-    "prompt": "Compare Midnight's Children Book 1 with Lahiri's “The Third and Final Continent”. Show how form rewrites history, and why one market label cannot contain both.",
+    "prompt": "Compare Midnight's Children Book 1 with Lahiri's “The Third and Final Continent”. Show how form rewrites history, and argue whether one market label can contain both — and what shared institutions might still connect them.",
     "answerSections": [
      {
       "id": "claim",
@@ -6012,7 +6012,7 @@
      {
       "id": "evidence",
       "label": "Textual evidence",
-      "placeholder": "Quote briefly or paraphrase two passages, naming edition and translator."
+      "placeholder": "Quote briefly or paraphrase two passages, naming the edition you used."
      },
      {
       "id": "counter",
@@ -6029,9 +6029,9 @@
      },
      {
       "section": "evidence",
-      "criterion": "Accurate textual evidence with edition and translator named",
+      "criterion": "Accurate textual evidence with edition named (these are English originals; name a translator only if you quote a translation)",
       "points": 4,
-      "guidance": "Evidence must support the claim; translation must not be treated as the original wording."
+      "guidance": "Evidence must support the claim and name the edition used for page references; the assigned works were written in English, so no translator need be named unless a translated passage is quoted."
      },
      {
       "section": "counter",
@@ -6042,8 +6042,8 @@
     ],
     "modelAnswer": {
      "claim": "Rushdie’s excessive frame narration and Lahiri’s quiet diaspora domesticity both bend English, but toward different histories of nation and migration.",
-     "evidence": "Saleem's midnight birth allegory in Midnight's Children Book 1 binds body to national history, while Lahiri's “The Third and Final Continent” measures migration through rooms, food, and a landlady's habits; quote briefly from library copies.",
-     "counter": "A rival reading treats English as a neutral global medium, which Khair's market warning (Indian English fiction to 2001) and Gopal's nation-history reading resist; colonial schooling and market selection show the medium itself under negotiation."
+     "evidence": "Saleem's midnight birth allegory in Midnight's Children Book 1 binds body to national history, while Lahiri's “The Third and Final Continent” measures migration through rooms, food, and a landlady's habits; quote briefly, naming the library edition used for each passage.",
+     "counter": "A stronger rival argues that shared colonial schooling, English publishing, prizes, and epic intertexts make this one interconnected literature despite national differences; that connection is real, but it operates through institutions and markets rather than a shared national history, so unity must be argued at that level, not assumed from the shelf label — and Khair's babu–coolie warning (Indian English fiction to 2001) shows even the shared medium is class-divided."
     },
     "sourceRefs": [
      {
