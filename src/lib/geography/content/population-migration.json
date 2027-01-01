@@ -8,7 +8,7 @@
   "hoursNormal": 32,
   "hoursAccelerated": 10.4,
   "acceleratedNote": "Accelerated subset = units 1, 2, 4, 6 at reduced depth (0.65x their Normal hours, 2.6h each), totalling 10.4h (32.5% of the 32h Normal section); units outside the subset are not in the accelerated path.",
-  "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill does not extend across it) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea and the four claimed oblasts take Ukraine's fill and highlight, never Russia's. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position."
+  "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position."
  },
  "units": [
   {
@@ -154,8 +154,8 @@
      "id": "pop-density-choropleth",
      "title": "Population density in seven labelled countries, 2024 (people per km², log-scaled classes)",
      "kind": "choropleth",
-     "dataSource": "Natural Earth 1:110m base; UN DESA WPP 2024 population and land area Country values join to Natural Earth polygons on country name/ISO3 as labelled.",
-     "license": "Natural Earth public domain (base geometry); original chart/diagram of cited published values — no agency artwork or bulk dataset reproduced",
+     "dataSource": "Natural Earth 110m base; UN DESA WPP 2024 population and land area Country values join to Natural Earth polygons on country name/ISO3 as labelled.",
+     "license": "Natural Earth public domain (base geometry); original chart/diagram of cited published values — no agency artwork or bulk dataset reproduced; course-drawn schematic overlay (dashed claim/control lines, hatching and Crimea fill override) is original work for this course, not taken from a separate geometry dataset.",
      "attribution": "Base geometry: Natural Earth (public domain). Data: UN DESA Population Division. World Population Prospects 2024: Summary of Results and database (estimates 1950–2023, projections to 2100; built from censuses, vital registration and surveys, modelled where registration is weak).",
      "projection": "Equal Earth (equal-area), centred on 10°E",
      "normalization": "population per km² of land area; log-spaced classes because distribution is highly skewed",
@@ -214,7 +214,7 @@
        "sourceRef": "un-desa-wpp-2024"
       }
      ],
-     "boundaryNote": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill does not extend across it) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea and the four claimed oblasts take Ukraine's fill and highlight, never Russia's. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
+     "boundaryNote": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
      "altText": "Population density in seven labelled countries, 2024, in people per square kilometre using log-spaced classes. Among these seven, national averages contrast Bangladesh and the Netherlands with Canada and Mongolia, but hide within-country clustering; unhighlighted countries are outside the comparison. Highlighted and labelled: Bangladesh 1,150; Netherlands 440; Nigeria about 255; Indonesia about 150; Egypt national average 115; Canada 4; Mongolia 2 people/km². Chart values: Egypt (national average): 115 people/km², approx. 2024.",
      "sourceRefs": [
       "un-desa-wpp-2024",
@@ -226,7 +226,7 @@
      "title": "World population cartogram, 2024 (territory scaled by population)",
      "kind": "diagram",
      "dataSource": "Natural Earth base; UN DESA WPP 2024 population",
-     "license": "Natural Earth public domain (base geometry); original chart/diagram of cited published values — no agency artwork or bulk dataset reproduced",
+     "license": "Natural Earth public domain (base geometry); original chart/diagram of cited published values — no agency artwork or bulk dataset reproduced; course-drawn schematic overlay (dashed claim/control lines, hatching and Crimea fill override) is original work for this course, not taken from a separate geometry dataset.",
      "attribution": "Base geometry: Natural Earth (public domain). Data: UN DESA Population Division. World Population Prospects 2024: Summary of Results and database (estimates 1950–2023, projections to 2100; built from censuses, vital registration and surveys, modelled where registration is weak).",
      "projection": "Schematic diagram — no geographic projection",
      "normalization": "territory area proportional to population count",
@@ -271,7 +271,7 @@
        "sourceRef": "un-desa-wpp-2024"
       }
      ],
-     "boundaryNote": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill does not extend across it) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea and the four claimed oblasts take Ukraine's fill and highlight, never Russia's. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
+     "boundaryNote": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
      "altText": "World population cartogram, 2024 (territory scaled by population). Rescaling by population reverses the land-area impression: South and East Asia dominate, Canada and Australia shrink. Highlighted: India, China, Indonesia, Nigeria, Brazil. Chart values: India: 1450 million people, approx. 2024; China: 1410 million people, approx. 2024; Indonesia: 285 million people, approx. 2024; Nigeria: 230 million people, approx. 2024; Brazil: 216 million people, approx. 2024.",
      "sourceRefs": [
       "un-desa-wpp-2024",
@@ -355,14 +355,14 @@
     {
      "question": "A map shades Russia darkest because it has the most people in its region. The core error is:",
      "options": [
-      "Using an equal-area projection for the printed base map",
-      "Placing the legend below rather than beside it",
       "Choosing quantile rather than natural breaks",
-      "Using a count where a rate or density is required"
+      "Placing the legend below rather than beside it",
+      "Using a count where a rate or density is required",
+      "Using an equal-area projection for the printed base map"
      ],
-     "answerIndex": 3,
+     "answerIndex": 2,
      "explanation": "Choropleths must map normalized quantities; raw counts reward land area.",
-     "claimRef": "three-quantities-three-different-maps",
+     "claimRef": "population-distribution-density:three-quantities-three-different-maps",
      "mapRef": null,
      "sourceRefs": [
       "weeks-2020"
@@ -373,12 +373,12 @@
      "options": [
       "Emigration of working-age Egyptians abroad",
       "A denominator dominated by near-empty desert",
-      "Undercounting of Cairo's informal districts",
-      "Low fertility across the Nile valley and delta"
+      "Low fertility across the Nile valley and delta",
+      "Undercounting of Cairo's informal districts"
      ],
      "answerIndex": 1,
      "explanation": "Nearly all Egyptians live in the valley/delta; the desert denominator dilutes the average.",
-     "claimRef": "why-national-averages-mislead-egypt-and-mongolia",
+     "claimRef": "population-distribution-density:why-national-averages-mislead-egypt-and-mongolia",
      "mapRef": null,
      "sourceRefs": [
       "un-desa-wpp-2024"
@@ -387,14 +387,14 @@
     {
      "question": "Physiological density is the better measure when the question is:",
      "options": [
+      "Total market size for consumer goods firms",
       "Pressure of population on arable farmland",
       "Exposure of coastal cities to sea-level rise",
-      "Total market size for consumer goods firms",
       "Crowding inside residential neighbourhoods"
      ],
-     "answerIndex": 0,
+     "answerIndex": 1,
      "explanation": "Dividing by arable land measures dependence on farmland, e.g. in deltaic Bangladesh.",
-     "claimRef": "cartograms-and-dot-density-correcting-land-area-bias",
+     "claimRef": "population-distribution-density:cartograms-and-dot-density-correcting-land-area-bias",
      "mapRef": null,
      "sourceRefs": [
       "weeks-2020"
@@ -410,7 +410,7 @@
      ],
      "answerIndex": 0,
      "explanation": "Cartogram area is proportional to population, so large, sparse countries shrink.",
-     "claimRef": "cartograms-and-dot-density-correcting-land-area-bias",
+     "claimRef": "population-distribution-density:cartograms-and-dot-density-correcting-land-area-bias",
      "mapRef": "pop-cartogram",
      "sourceRefs": [
       "un-desa-wpp-2024"
@@ -420,13 +420,13 @@
      "question": "The MAUP warns that a density result may change when:",
      "options": [
       "Colours are switched to a colourblind-safe set",
-      "Boundaries or aggregation scale are changed",
       "The map is printed at a larger page size",
-      "The data vintage is updated by one year"
+      "The data vintage is updated by one year",
+      "Boundaries or aggregation scale are changed"
      ],
-     "answerIndex": 1,
+     "answerIndex": 3,
      "explanation": "Aggregation units are modifiable; different units can reverse patterns.",
-     "claimRef": "reading-a-population-map-critically",
+     "claimRef": "population-distribution-density:reading-a-population-map-critically",
      "mapRef": null,
      "sourceRefs": [
       "leyk-2019"
@@ -435,14 +435,14 @@
     {
      "question": "Which pairing best shows within-country clustering? ",
      "options": [
-      "National choropleth of total resident population",
-      "Ranking table of countries by land area",
       "Gridded dot-density map of the Nile valley",
-      "World map in Web Mercator projection"
+      "National choropleth of total resident population",
+      "World map in Web Mercator projection",
+      "Ranking table of countries by land area"
      ],
-     "answerIndex": 2,
+     "answerIndex": 0,
      "explanation": "Fine-grid dots reveal the inhabited ribbon that national shading erases.",
-     "claimRef": "why-national-averages-mislead-egypt-and-mongolia",
+     "claimRef": "population-distribution-density:why-national-averages-mislead-egypt-and-mongolia",
      "mapRef": null,
      "sourceRefs": [
       "tatem-2017"
@@ -451,14 +451,14 @@
     {
      "question": "Java and the Ganges delta are dense primarily because of:",
      "options": [
-      "Fertile alluvium, water and intensive cropping",
       "Colonial designation as free-trade ports",
       "High-altitude climates limiting disease",
+      "Fertile alluvium, water and intensive cropping",
       "Mineral deposits attracting mining labour"
      ],
-     "answerIndex": 0,
+     "answerIndex": 2,
      "explanation": "Alluvial soils, water control and intensive agriculture support high rural densities.",
-     "claimRef": "explaining-the-pattern-without-determinism",
+     "claimRef": "population-distribution-density:explaining-the-pattern-without-determinism",
      "mapRef": null,
      "sourceRefs": [
       "weeks-2020"
@@ -467,14 +467,14 @@
     {
      "question": "A legend that omits class-break method fails because:",
      "options": [
-      "North arrows become ambiguous for readers",
       "Attribution to the data agency is missing",
-      "The map cannot be reproduced at other scales",
-      "Readers cannot tell how shading was assigned"
+      "North arrows become ambiguous for readers",
+      "Readers cannot tell how shading was assigned",
+      "The map cannot be reproduced at other scales"
      ],
-     "answerIndex": 3,
+     "answerIndex": 2,
      "explanation": "Break choice changes the visual story; method and breaks must be disclosed.",
-     "claimRef": "reading-a-population-map-critically",
+     "claimRef": "population-distribution-density:reading-a-population-map-critically",
      "mapRef": null,
      "sourceRefs": [
       "weeks-2020"
@@ -529,7 +529,7 @@
     {
      "id": "weeks-2020",
      "citation": "Weeks, J.R. Population: An Introduction to Concepts and Issues, 13th ed., Cengage, 2020 (©2021).",
-     "locator": "Background treatment of population distribution, density measures and cartograms; no chapter or page pinpoint is claimed for this background record, and dated figures rest on the data sources named with each figure.",
+     "locator": "General treatment of population distribution, density measures and cartograms; cited for general concepts and methods, while dated figures and named cases rest on the data sources named with each figure.",
      "vintage": "2020"
     },
     {
@@ -541,7 +541,7 @@
     {
      "id": "rubenstein-2023",
      "citation": "Rubenstein, J.M. The Cultural Landscape: An Introduction to Human Geography, 14th ed., Pearson, 2023 (©2024).",
-     "locator": "Background treatment of population distribution, density measures and cartograms; no chapter or page pinpoint is claimed for this background record, and dated figures rest on the data sources named with each figure.",
+     "locator": "General treatment of population distribution, density measures and cartograms; cited for general concepts and methods, while dated figures and named cases rest on the data sources named with each figure.",
      "vintage": "2023"
     },
     {
@@ -558,9 +558,9 @@
     },
     {
      "id": "naturalearth",
-     "citation": "Natural Earth, 1:110m Admin-0 countries and cultural/physical vectors, version 5.1.2 (public domain).",
+     "citation": "Natural Earth, 110m Admin 0 Countries (ne_110m_admin_0_countries), public domain; dataset version not recorded in the source record.",
      "locator": "Admin-0 country polygons and point-marker locations used as basemap geometry; display names and contested-status treatment follow the boundary note.",
-     "vintage": "Version 5.1.2"
+     "vintage": "Version not recorded"
     }
    ],
    "commonErrors": [
@@ -815,8 +815,8 @@
      "id": "tfr-choropleth",
      "title": "Total fertility rate in seven labelled countries, 2024 (births per woman)",
      "kind": "choropleth",
-     "dataSource": "Natural Earth 1:110m base; UN DESA WPP 2024 TFR Country values join to Natural Earth polygons on country name/ISO3 as labelled.",
-     "license": "Natural Earth public domain (base geometry); original chart/diagram of cited published values — no agency artwork or bulk dataset reproduced",
+     "dataSource": "Natural Earth 110m base; UN DESA WPP 2024 TFR Country values join to Natural Earth polygons on country name/ISO3 as labelled.",
+     "license": "Natural Earth public domain (base geometry); original chart/diagram of cited published values — no agency artwork or bulk dataset reproduced; course-drawn schematic overlay (dashed claim/control lines, hatching and Crimea fill override) is original work for this course, not taken from a separate geometry dataset.",
      "attribution": "Base geometry: Natural Earth (public domain). Data: UN DESA Population Division. World Population Prospects 2024: Summary of Results and database (estimates 1950–2023, projections to 2100; built from censuses, vital registration and surveys, modelled where registration is weak).",
      "projection": "Equal Earth (equal-area), centred on 10°E",
      "normalization": "births per woman (period TFR)",
@@ -875,7 +875,7 @@
        "sourceRef": "un-desa-wpp-2024"
       }
      ],
-     "boundaryNote": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill does not extend across it) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea and the four claimed oblasts take Ukraine's fill and highlight, never Russia's. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
+     "boundaryNote": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
      "altText": "Total fertility rate in seven labelled countries, 2024 (births per woman). Among these seven, Niger and Nigeria are highest, India is near replacement, and China, Spain and South Korea are ultra-low; unhighlighted countries are outside the comparison. Highlighted and labelled: Niger about 6.0; Nigeria about 4.5; India about 2.0; Brazil about 1.6; Spain about 1.2; China about 1.0; South Korea about 0.7 births per woman.",
      "sourceRefs": [
       "un-desa-wpp-2024",
@@ -991,14 +991,14 @@
     {
      "question": "Period TFR falls sharply while cohorts still intend two children. The likely mechanism is:",
      "options": [
+      "A sudden rise in recorded child mortality rates",
       "Emigration of women of reproductive age",
       "Postponement shifting births to later ages",
-      "A change in census residence definitions",
-      "A sudden rise in recorded child mortality rates"
+      "A change in census residence definitions"
      ],
-     "answerIndex": 1,
+     "answerIndex": 2,
      "explanation": "Tempo effects depress period TFR when timing shifts, without completed size changing.",
-     "claimRef": "tempo-postponement-and-the-recuperation-question",
+     "claimRef": "fertility-transitions-measurement:tempo-postponement-and-the-recuperation-question",
      "mapRef": null,
      "sourceRefs": [
       "bongaarts-1978"
@@ -1008,13 +1008,13 @@
      "question": "Replacement-level fertility exceeds 2.1 where:",
      "options": [
       "Urban housing costs are comparatively high",
+      "Contraceptive prevalence is comparatively low",
       "Marriage occurs at comparatively late ages",
-      "Child mortality remains comparatively high",
-      "Contraceptive prevalence is comparatively low"
+      "Child mortality remains comparatively high"
      ],
-     "answerIndex": 2,
+     "answerIndex": 3,
      "explanation": "More births are needed for enough children to survive to reproduce.",
-     "claimRef": "measuring-fertility-without-fooling-yourself",
+     "claimRef": "fertility-transitions-measurement:measuring-fertility-without-fooling-yourself",
      "mapRef": null,
      "sourceRefs": [
       "weeks-2020"
@@ -1024,13 +1024,13 @@
      "question": "Global TFR fell from 3.3 in 1990 to about 2.3 in 2024. That combination implies:",
      "options": [
       "The global average stays above replacement while more than half of countries sit below 2.1",
-      "Fertility is rising again in the largest countries of Asia and Africa",
       "World population is already falling in most regions of the world",
-      "Replacement level has risen to about 3.3 births per woman worldwide"
+      "Replacement level has risen to about 3.3 births per woman worldwide",
+      "Fertility is rising again in the largest countries of Asia and Africa"
      ],
      "answerIndex": 0,
      "explanation": "Down from 3.3 in 1990; more than half of countries are below 2.1.",
-     "claimRef": "measuring-fertility-without-fooling-yourself",
+     "claimRef": "fertility-transitions-measurement:measuring-fertility-without-fooling-yourself",
      "mapRef": "tfr-trends",
      "sourceRefs": [
       "un-desa-wpp-2024"
@@ -1039,14 +1039,14 @@
     {
      "question": "Which comparison is valid for fertility levels?",
      "options": [
-      "Total births in India and Indonesia",
+      "Crude birth rates in Niger and Japan",
       "Maternity-ward counts in two capitals",
       "Age-specific rates in Kenya and Ghana",
-      "Crude birth rates in Niger and Japan"
+      "Total births in India and Indonesia"
      ],
      "answerIndex": 2,
      "explanation": "Age-specific rates remove age-structure confounding; crude rates and counts do not.",
-     "claimRef": "measuring-fertility-without-fooling-yourself",
+     "claimRef": "fertility-transitions-measurement:measuring-fertility-without-fooling-yourself",
      "mapRef": null,
      "sourceRefs": [
       "weeks-2020"
@@ -1055,14 +1055,14 @@
     {
      "question": "East Asia's fertility decline is best attributed to:",
      "options": [
-      "Programmes interacting with rapid development",
+      "Mortality decline preceding behavioural change",
       "State policy as the main driver, with development secondary",
       "Cultural preference as the main driver, with policy secondary",
-      "Mortality decline preceding behavioural change"
+      "Programmes interacting with rapid development"
      ],
-     "answerIndex": 0,
+     "answerIndex": 3,
      "explanation": "Evidence supports interaction; single-cause attributions overstate either factor.",
-     "claimRef": "the-fertility-transition-region-by-region",
+     "claimRef": "fertility-transitions-measurement:the-fertility-transition-region-by-region",
      "mapRef": null,
      "sourceRefs": [
       "weeks-2020"
@@ -1072,13 +1072,13 @@
      "question": "A national TFR map most seriously hides:",
      "options": [
       "The location of international land boundaries",
-      "Differences in national land area between neighbouring states",
+      "State-level and urban–rural variation inside countries",
       "Seasonal variation in births within the year",
-      "State-level and urban–rural variation inside countries"
+      "Differences in national land area between neighbouring states"
      ],
-     "answerIndex": 3,
+     "answerIndex": 1,
      "explanation": "Subnational spreads in India or Nigeria rival international differences.",
-     "claimRef": "common-measurement-traps",
+     "claimRef": "fertility-transitions-measurement:common-measurement-traps",
      "mapRef": null,
      "sourceRefs": [
       "un-desa-wpp-2024"
@@ -1088,13 +1088,13 @@
      "question": "Proximate determinants analysis requires a causal claim to specify:",
      "options": [
       "How the claim polls among urban respondents",
+      "Whether neighbouring countries agree with it",
       "Which intermediate variable it moves, and how much",
-      "Which political party first proposed the policy measure",
-      "Whether neighbouring countries agree with it"
+      "Which political party first proposed the policy measure"
      ],
-     "answerIndex": 1,
+     "answerIndex": 2,
      "explanation": "Union, contraception, abortion and infecundability are the accounting channels.",
-     "claimRef": "tempo-postponement-and-the-recuperation-question",
+     "claimRef": "fertility-transitions-measurement:tempo-postponement-and-the-recuperation-question",
      "mapRef": null,
      "sourceRefs": [
       "bongaarts-1978"
@@ -1103,14 +1103,14 @@
     {
      "question": "Ultra-low fertility (below 1.4) in 2024 includes:",
      "options": [
-      "Brazil, Mexico, Peru and Colombia",
       "China, Spain, Italy and South Korea",
-      "Niger, Chad, Somalia and Mali combined",
-      "Kenya, Ghana, Rwanda and Senegal"
+      "Kenya, Ghana, Rwanda and Senegal",
+      "Brazil, Mexico, Peru and Colombia",
+      "Niger, Chad, Somalia and Mali combined"
      ],
-     "answerIndex": 1,
+     "answerIndex": 0,
      "explanation": "UN DESA lists these among nearly a fifth of countries below 1.4.",
-     "claimRef": "low-and-ultra-low-fertility-as-a-geographic-condition",
+     "claimRef": "fertility-transitions-measurement:low-and-ultra-low-fertility-as-a-geographic-condition",
      "mapRef": null,
      "sourceRefs": [
       "un-desa-wpp-2024"
@@ -1164,7 +1164,7 @@
     {
      "id": "weeks-2020",
      "citation": "Weeks, J.R. Population: An Introduction to Concepts and Issues, 13th ed., Cengage, 2020 (©2021).",
-     "locator": "Background treatment of fertility measures, the fertility transition and tempo effects; no chapter or page pinpoint is claimed for this background record, and dated figures rest on the data sources named with each figure.",
+     "locator": "General treatment of fertility measures, the fertility transition and tempo effects; cited for general concepts and methods, while dated figures and named cases rest on the data sources named with each figure.",
      "vintage": "2020"
     },
     {
@@ -1187,9 +1187,9 @@
     },
     {
      "id": "naturalearth",
-     "citation": "Natural Earth, 1:110m Admin-0 countries and cultural/physical vectors, version 5.1.2 (public domain).",
+     "citation": "Natural Earth, 110m Admin 0 Countries (ne_110m_admin_0_countries), public domain; dataset version not recorded in the source record.",
      "locator": "Admin-0 country polygons and point-marker locations used as basemap geometry; display names and contested-status treatment follow the boundary note.",
-     "vintage": "Version 5.1.2"
+     "vintage": "Version not recorded"
     }
    ],
    "commonErrors": [
@@ -1446,8 +1446,8 @@
      "id": "life-expectancy-choropleth",
      "title": "Life expectancy at birth in six labelled countries, 2024 (years)",
      "kind": "choropleth",
-     "dataSource": "Natural Earth 1:110m base; UN DESA WPP 2024 life expectancy Country values join to Natural Earth polygons on country name/ISO3 as labelled.",
-     "license": "Natural Earth public domain (base geometry); original chart/diagram of cited published values — no agency artwork or bulk dataset reproduced",
+     "dataSource": "Natural Earth 110m base; UN DESA WPP 2024 life expectancy Country values join to Natural Earth polygons on country name/ISO3 as labelled.",
+     "license": "Natural Earth public domain (base geometry); original chart/diagram of cited published values — no agency artwork or bulk dataset reproduced; course-drawn schematic overlay (dashed claim/control lines, hatching and Crimea fill override) is original work for this course, not taken from a separate geometry dataset.",
      "attribution": "Base geometry: Natural Earth (public domain). Data: UN DESA Population Division. World Population Prospects 2024: Summary of Results and database (estimates 1950–2023, projections to 2100; built from censuses, vital registration and surveys, modelled where registration is weak).",
      "projection": "Equal Earth (equal-area), centred on 10°E",
      "normalization": "years of life expectancy at birth (period)",
@@ -1499,7 +1499,7 @@
        "sourceRef": "un-desa-wpp-2024"
       }
      ],
-     "boundaryNote": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill does not extend across it) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea and the four claimed oblasts take Ukraine's fill and highlight, never Russia's. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
+     "boundaryNote": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
      "altText": "Life expectancy at birth in six labelled countries, 2024 (years). Among these six, Japan and Spain are highest, Brazil and India are in the 70s, and Nigeria and Chad are in the 50s; unhighlighted countries are outside the comparison. Highlighted and labelled: Japan about 84.5; Spain about 83.7; Brazil about 75.9; India about 72.0; Nigeria about 54.6; Chad about 53.0 years.",
      "sourceRefs": [
       "un-desa-wpp-2024",
@@ -1616,14 +1616,14 @@
     {
      "question": "A country with excellent health can have a high crude death rate if:",
      "options": [
-      "Its population is comparatively old",
       "Its birth rate is comparatively high",
+      "Its cities are comparatively dense",
       "Its climate is comparatively warm",
-      "Its cities are comparatively dense"
+      "Its population is comparatively old"
      ],
-     "answerIndex": 0,
+     "answerIndex": 3,
      "explanation": "Crude rates rise with ageing; standardization removes composition.",
-     "claimRef": "age-standardization-comparing-like-with-like",
+     "claimRef": "mortality-life-expectancy:age-standardization-comparing-like-with-like",
      "mapRef": null,
      "sourceRefs": [
       "weeks-2020"
@@ -1632,14 +1632,14 @@
     {
      "question": "Life expectancy at birth is most sensitive to mortality change:",
      "options": [
-      "During the final year of life",
-      "Among middle-aged office workers",
+      "At ages just after retirement",
       "In infancy and early childhood",
-      "At ages just after retirement"
+      "Among middle-aged office workers",
+      "During the final year of life"
      ],
-     "answerIndex": 2,
+     "answerIndex": 1,
      "explanation": "Averting child deaths adds many expected years of life.",
-     "claimRef": "life-expectancy-is-a-period-summary-not-a-prediction",
+     "claimRef": "mortality-life-expectancy:life-expectancy-is-a-period-summary-not-a-prediction",
      "mapRef": null,
      "sourceRefs": [
       "un-desa-wpp-2024"
@@ -1648,14 +1648,14 @@
     {
      "question": "The epidemiological transition describes a shift toward:",
      "options": [
-      "Infectious diseases concentrated in childhood",
       "Chronic diseases concentrated at older ages",
+      "Injury mortality concentrated among soldiers",
       "Famine mortality concentrated in rural areas",
-      "Injury mortality concentrated among soldiers"
+      "Infectious diseases concentrated in childhood"
      ],
-     "answerIndex": 1,
+     "answerIndex": 0,
      "explanation": "Omran's third age: degenerative and human-made diseases dominate.",
-     "claimRef": "the-epidemiological-transition-and-its-variants",
+     "claimRef": "mortality-life-expectancy:the-epidemiological-transition-and-its-variants",
      "mapRef": null,
      "sourceRefs": [
       "omran-1971"
@@ -1664,14 +1664,14 @@
     {
      "question": "Sri Lanka and Kerala show that mortality decline:",
      "options": [
-      "Depends mainly on private hospitals",
       "Follows fertility decline automatically",
       "Requires prior industrialization first",
-      "Can precede high income substantially"
+      "Can precede high income substantially",
+      "Depends mainly on private hospitals"
      ],
-     "answerIndex": 3,
+     "answerIndex": 2,
      "explanation": "Public health and medical technology compressed the transition at low income.",
-     "claimRef": "the-epidemiological-transition-and-its-variants",
+     "claimRef": "mortality-life-expectancy:the-epidemiological-transition-and-its-variants",
      "mapRef": null,
      "sourceRefs": [
       "weeks-2020"
@@ -1680,14 +1680,14 @@
     {
      "question": "Age standardization is required before comparing:",
      "options": [
-      "School enrolment between two school districts in one city",
-      "Land area between two neighbouring countries",
       "Rainfall totals between two climate stations",
-      "COVID-19 mortality between old and young populations"
+      "COVID-19 mortality between old and young populations",
+      "Land area between two neighbouring countries",
+      "School enrolment between two school districts in one city"
      ],
-     "answerIndex": 3,
+     "answerIndex": 1,
      "explanation": "Different age structures otherwise masquerade as different risk.",
-     "claimRef": "age-standardization-comparing-like-with-like",
+     "claimRef": "mortality-life-expectancy:age-standardization-comparing-like-with-like",
      "mapRef": null,
      "sourceRefs": [
       "who-gho-2024"
@@ -1696,14 +1696,14 @@
     {
      "question": "Excess mortality during a pandemic is estimated by:",
      "options": [
-      "Surveying hospitals about bed occupancy",
-      "Comparing all-cause deaths with a baseline",
       "Modelling from reported case-fatality ratios",
-      "Counting only deaths with a positive test"
+      "Comparing all-cause deaths with a baseline",
+      "Counting only deaths with a positive test",
+      "Surveying hospitals about bed occupancy"
      ],
      "answerIndex": 1,
      "explanation": "All-cause excess captures unrecorded and indirect deaths.",
-     "claimRef": "shocks-reversals-and-recovery",
+     "claimRef": "mortality-life-expectancy:shocks-reversals-and-recovery",
      "mapRef": null,
      "sourceRefs": [
       "who-gho-2024"
@@ -1714,12 +1714,12 @@
      "options": [
       "Mortality counted by two agencies at once",
       "Two epidemics occurring in the same season",
-      "Infectious and chronic mortality both remaining high",
-      "Disease affecting both urban and rural areas"
+      "Disease affecting both urban and rural areas",
+      "Infectious and chronic mortality both remaining high"
      ],
-     "answerIndex": 2,
+     "answerIndex": 3,
      "explanation": "Common across sub-Saharan Africa and parts of South Asia.",
-     "claimRef": "what-kills-where-cause-geography",
+     "claimRef": "mortality-life-expectancy:what-kills-where-cause-geography",
      "mapRef": null,
      "sourceRefs": [
       "who-gho-2024"
@@ -1728,14 +1728,14 @@
     {
      "question": "Small-area mortality maps need pooling or smoothing because:",
      "options": [
-      "Small death counts make rates statistically noisy",
       "Causes of death are recorded in local languages",
-      "Residents move too frequently to be counted",
-      "Boundaries change too often to map them reliably"
+      "Boundaries change too often to map them reliably",
+      "Small death counts make rates statistically noisy",
+      "Residents move too frequently to be counted"
      ],
-     "answerIndex": 0,
+     "answerIndex": 2,
      "explanation": "Few events produce unstable rates; pooling years stabilizes them.",
-     "claimRef": "inequality-within-countries",
+     "claimRef": "mortality-life-expectancy:inequality-within-countries",
      "mapRef": null,
      "sourceRefs": [
       "weeks-2020"
@@ -1792,7 +1792,7 @@
     {
      "id": "weeks-2020",
      "citation": "Weeks, J.R. Population: An Introduction to Concepts and Issues, 13th ed., Cengage, 2020 (©2021).",
-     "locator": "Background treatment of life expectancy, age standardisation and the epidemiological transition; no chapter or page pinpoint is claimed for this background record, and dated figures rest on the data sources named with each figure.",
+     "locator": "General treatment of life expectancy, age standardisation and the epidemiological transition; cited for general concepts and methods, while dated figures and named cases rest on the data sources named with each figure.",
      "vintage": "2020"
     },
     {
@@ -1821,9 +1821,9 @@
     },
     {
      "id": "naturalearth",
-     "citation": "Natural Earth, 1:110m Admin-0 countries and cultural/physical vectors, version 5.1.2 (public domain).",
+     "citation": "Natural Earth, 110m Admin 0 Countries (ne_110m_admin_0_countries), public domain; dataset version not recorded in the source record.",
      "locator": "Admin-0 country polygons and point-marker locations used as basemap geometry; display names and contested-status treatment follow the boundary note.",
-     "vintage": "Version 5.1.2"
+     "vintage": "Version not recorded"
     }
    ],
    "commonErrors": [
@@ -1947,7 +1947,7 @@
    "study": [
     {
      "heading": "Reading pyramids as history",
-     "text": "A population pyramid plots age groups by sex; its shape is a fossil record. A broad base with sides that taper rapidly inward (a concave, triangular profile) marks high fertility combined with high mortality at young ages, as in Niger, Chad and Somalia: each older cohort is much smaller than the one below. Steep, near-vertical sides are consistent with most of each cohort surviving through the working ages, but steepness alone is not a mortality measure: cohort growth from past fertility, and migration, also shape the slope, so similar profiles can arise from different survival histories. A narrowing base with a bulge moving upward records fertility decline, visible in Brazil, Iran, Thailand and China, where the large cohorts born before or during early transition are now middle-aged. A column or inverted shape, as in Japan, Italy and Germany, marks long-low fertility and ageing. Notches and asymmetries record shocks and migration: war losses, famine cohorts, HIV mortality in southern Africa, and the working-age male bulges of Gulf states built by labour migration, or female-skewed older ages everywhere because women outlive men. Weeks' rule applies: read the pyramid as the accumulated result of the previous units' processes before treating it as a forecast.",
+     "text": "A population pyramid plots age groups by sex; its shape is a fossil record. A broad base with sides that taper rapidly inward (a concave, triangular profile) marks large recent birth cohorts and much smaller older cohorts, as in Niger, Chad and Somalia; whether the taper mainly reflects mortality, cohort growth from rising fertility, or both is settled by vital rates, not by shape alone. Steep, near-vertical sides are consistent with most of each cohort surviving through the working ages, but steepness alone is not a mortality measure: cohort growth from past fertility, and migration, also shape the slope, so similar profiles can arise from different survival histories. A narrowing base with a bulge moving upward records fertility decline, visible in Brazil, Iran, Thailand and China, where the large cohorts born before or during early transition are now middle-aged. A column or inverted shape, as in Japan, Italy and Germany, marks long-low fertility and ageing. Notches and asymmetries record shocks and migration: war losses, famine cohorts, HIV mortality in southern Africa, and the working-age male bulges of Gulf states built by labour migration, or female-skewed older ages everywhere because women outlive men. Weeks' rule applies: read the pyramid as the accumulated result of the previous units' processes before treating it as a forecast.",
      "takeaway": "Pyramid shape records past fertility, mortality and migration.",
      "sourceRefs": [
       "weeks-2020",
@@ -1956,7 +1956,7 @@
     },
     {
      "heading": "Dependency ratios and what they omit",
-     "text": "The conventional dependency ratio divides children (0–14) plus older people (65+) by working-age people (15–64). It usefully contrasts Niger's youth-heavy burden with Japan's old-age burden, and the 'sandwich' structures emerging in China and South Korea as both tails grow relative to a shrinking middle. But the ratio assumes everyone 15–64 works and nobody outside does — false where youth unemployment is high, female participation is constrained, informal work extends past 65, or students stay in education into their twenties. National Transfer Accounts research (Lee and Mason) instead measures age profiles of production and consumption, showing support ratios that depend on actual labour income and spending by age. The geographic point stands either way: dependency is spatially uneven, because internal migration leaves children and grandparents in sending villages in China, the Philippines and Mexico while working-age adults concentrate in cities and abroad. Worked example using the broad shares in the pyramid diagram: Niger has about 46.6% aged 0–14, 50.8% aged 15–64 and 2.6% aged 65+, so total dependency is (46.6+2.6)/50.8×100 ≈ 97 dependants per 100 working-age people, almost all child dependency. Japan has about 11.4% aged 0–14, 58.8% aged 15–64 and 29.8% aged 65+, giving (11.4+29.8)/58.8×100 ≈ 70 per 100, dominated by old-age dependency. Brazil, at about 19.7% / 69.3% / 11.0%, gives about 44 per 100. The same total can therefore imply schools and child health in one place and pensions and long-term care in another.",
+     "text": "The conventional dependency ratio divides children (0–14) plus older people (65+) by working-age people (15–64). It usefully contrasts Niger's youth-heavy burden with Japan's old-age burden, and the 'sandwich' structures emerging in China and South Korea as both tails grow relative to a shrinking middle. But the ratio assumes everyone 15–64 works and nobody outside does — false where youth unemployment is high, female participation is constrained, informal work extends past 65, or students stay in education into their twenties. National Transfer Accounts research (Lee and Mason) instead measures age profiles of production and consumption, showing support ratios that depend on actual labour income and spending by age. The geographic point stands either way: dependency is spatially uneven, because internal migration leaves children and grandparents in sending villages in China, the Philippines and Mexico while working-age adults concentrate in cities and abroad. Worked example using the broad age shares in the age-share chart: Niger has about 46.6% aged 0–14, 50.8% aged 15–64 and 2.6% aged 65+, so total dependency is (46.6+2.6)/50.8×100 ≈ 97 dependants per 100 working-age people, almost all child dependency. Japan has about 11.4% aged 0–14, 58.8% aged 15–64 and 29.8% aged 65+, giving (11.4+29.8)/58.8×100 ≈ 70 per 100, dominated by old-age dependency. Brazil, at about 19.7% / 69.3% / 11.0%, gives about 44 per 100. The same total can therefore imply schools and child health in one place and pensions and long-term care in another.",
      "takeaway": "Dependency ratios are a first approximation; actual support depends on work and consumption by age.",
      "sourceRefs": [
       "lee-mason-2011",
@@ -1966,7 +1966,7 @@
     },
     {
      "heading": "Ageing in East Asia and Europe",
-     "text": "Japan is the oldest large society, with median age near 49 and roughly three in ten people aged 65 or over; South Korea is ageing faster from a younger base, China is ageing at lower income than Japan or Europe did ('growing old before growing rich' in the common phrase, a characterization of association, not a measurement of any one country's risk), and Italy, Spain, Portugal, Greece and much of Eastern Europe combine low fertility with youth emigration. Consequences are geographic: shrinking towns and school closures in rural Japan, Korea and interior Spain; rising care demand concentrated where elderly people live alone; pension and health financing pressure; and labour shortages that governments variously answer with automation, later retirement, higher female participation or immigration — each with different evidence and political contention, each requiring named holders and dates before it can be assessed. Ageing is not decline by definition: healthy life expectancy, productivity and participation mediate how an older structure performs.",
+     "text": "Japan is the oldest large society, with median age near 49 and roughly three in ten people aged 65 or over; South Korea is ageing faster from a younger base, China is ageing at lower income than Japan or Europe did ('growing old before growing rich' in the common phrase, a characterization of association, not a measurement of any one country's risk), and Italy, Spain, Portugal, Greece and much of Eastern Europe combine low fertility with youth emigration. Consequences are geographic: shrinking towns and school closures in rural Japan, Korea and interior Spain; rising care demand concentrated where elderly people live alone; pension and health financing pressure; and labour shortages that governments variously answer with automation, later retirement, higher female participation or immigration — each with different evidence and political contention, each with different distributional consequences. Ageing is not decline by definition: healthy life expectancy, productivity and participation mediate how an older structure performs.",
      "takeaway": "Ageing strains care, pensions and shrinking places; outcomes depend on health and participation.",
      "sourceRefs": [
       "un-desa-wpp-2024",
@@ -2062,7 +2062,7 @@
     },
     {
      "term": "Sex ratio at birth",
-     "definition": "Boys per 100 girls born; biologically about 105, higher values signal sex selection.",
+     "definition": "Boys per 100 girls born; biologically about 105, sustained, substantial departures in large, reliably registered populations are evidence requiring investigation of sex selection and of registration completeness.",
      "sourceRefs": [
       "un-desa-wpp-2024",
       "weeks-2020"
@@ -2082,8 +2082,8 @@
      "id": "median-age-choropleth",
      "title": "Median age in seven labelled countries, 2024 (years)",
      "kind": "choropleth",
-     "dataSource": "Natural Earth 1:110m base, joined on country name as labelled; UN DESA WPP 2024 median age (2024 values are medium-variant projections in that revision, whose estimates run 1950–2023)",
-     "license": "Natural Earth public domain (base geometry); UN DESA World Population Prospects 2024 CC BY 3.0 IGO with attribution; original chart of the cited values.",
+     "dataSource": "Natural Earth 110m base, joined on country name as labelled; UN DESA WPP 2024 median age (2024 values are medium-variant projections in that revision, whose estimates run 1950–2023)",
+     "license": "Natural Earth public domain (base geometry); UN DESA World Population Prospects 2024 CC BY 3.0 IGO with attribution; original chart of the cited values; course-drawn schematic overlay (dashed claim/control lines, hatching and Crimea fill override) is original work for this course, not taken from a separate geometry dataset.",
      "attribution": "Base geometry: Natural Earth 110m Admin 0 Countries (public domain). Data: UN DESA Population Division, World Population Prospects 2024 (CC BY 3.0 IGO), median age 2024 as labelled.",
      "projection": "Equal Earth (equal-area), centred on 10°E",
      "normalization": "median age in years",
@@ -2142,7 +2142,7 @@
        "sourceRef": "un-desa-wpp-2024"
       }
      ],
-     "boundaryNote": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill does not extend across it) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea and the four claimed oblasts take Ukraine's fill and highlight, never Russia's. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
+     "boundaryNote": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
      "altText": "Median age in seven labelled countries, 2024 (years, rounded approximations). Seven labelled countries only; unshaded countries are outside this comparison and no value is shown for them, which does not mean no estimate exists. Highlighted: Niger, Nigeria, India, China, Japan, Italy, Brazil. Values: Niger about 15 years; Nigeria about 18; India about 28; Brazil about 34; China about 40; Japan about 49; Italy 47.8.",
      "sourceRefs": [
       "un-desa-wpp-2024",
@@ -2300,16 +2300,16 @@
    ],
    "quiz": [
     {
-     "question": "A broad-based pyramid whose sides taper rapidly inward indicates:",
+     "question": "A broad-based pyramid whose sides taper rapidly inward directly shows:",
      "options": [
-      "Heavy working-age immigration",
-      "High fertility with high mortality",
-      "A recent baby boom ending",
-      "Low fertility combined with low mortality"
+      "Low fertility combined with low mortality",
+      "Large recent birth cohorts, much smaller older cohorts",
+      "Heavy working-age immigration into the country",
+      "A recent baby boom that has now ended"
      ],
      "answerIndex": 1,
-     "explanation": "Many children and much smaller older cohorts: early-transition structure. The shape alone does not separate mortality from cohort growth, so the reading is high fertility combined with high mortality, checked against vital rates.",
-     "claimRef": "reading-pyramids-as-history",
+     "explanation": "Many children and much smaller older cohorts. Shape alone does not separate mortality from cohort growth; vital rates settle how much of the taper is mortality.",
+     "claimRef": "age-structure-dependency:reading-pyramids-as-history",
      "mapRef": null,
      "sourceRefs": [
       "weeks-2020"
@@ -2318,30 +2318,30 @@
     {
      "question": "The dependency ratio overstates support where:",
      "options": [
-      "Students leave education unusually early",
-      "Most elderly people remain in paid work",
       "Children contribute substantial farm labour",
-      "Many working-age adults are unemployed"
+      "Students leave education unusually early",
+      "Many working-age adults are unemployed",
+      "Most elderly people remain in paid work"
      ],
-     "answerIndex": 3,
+     "answerIndex": 2,
      "explanation": "It counts all 15–64 as supporters regardless of employment.",
-     "claimRef": "dependency-ratios-and-what-they-omit",
+     "claimRef": "age-structure-dependency:dependency-ratios-and-what-they-omit",
      "mapRef": null,
      "sourceRefs": [
       "lee-mason-2011"
      ]
     },
     {
-     "question": "Japan's median age near 49 in 2024, against about 15 in Niger, mainly signals:",
+     "question": "Japan’s median age near 49 in 2024, against about 15 in Niger, mainly signals:",
      "options": [
-      "An older age structure with heavier old-age dependency in Japan",
-      "A larger school-age share in Japan than in Niger",
       "Faster population growth in Japan than in Niger",
-      "Similar dependency burdens in the two countries"
+      "Similar age structures in the two countries",
+      "A larger school-age share in Japan than in Niger",
+      "An older age structure in Japan than in Niger"
      ],
-     "answerIndex": 0,
-     "explanation": "Among the oldest large societies; Niger is about 15.",
-     "claimRef": "ageing-in-east-asia-and-europe",
+     "answerIndex": 3,
+     "explanation": "Median age compares the age structures directly. It does not by itself give either country’s old-age dependency ratio, which needs the age shares.",
+     "claimRef": "age-structure-dependency:ageing-in-east-asia-and-europe",
      "mapRef": "median-age-choropleth",
      "sourceRefs": [
       "un-desa-wpp-2024"
@@ -2357,7 +2357,7 @@
      ],
      "answerIndex": 2,
      "explanation": "Bloom et al.: potential realized only with employment and human capital.",
-     "claimRef": "the-demographic-dividend-window",
+     "claimRef": "age-structure-dependency:the-demographic-dividend-window",
      "mapRef": null,
      "sourceRefs": [
       "bloom-2003"
@@ -2366,30 +2366,30 @@
     {
      "question": "A working-age male bulge in a Gulf pyramid mainly records:",
      "options": [
-      "Sex-selective abortion in the past",
-      "Military conscription of young men",
       "Labour migration into the country",
-      "Higher male life expectancy locally"
+      "Military conscription of young men",
+      "Higher male life expectancy locally",
+      "Sex-selective abortion in the past"
      ],
-     "answerIndex": 2,
+     "answerIndex": 0,
      "explanation": "Temporary labour migration skews age–sex composition.",
-     "claimRef": "reading-pyramids-as-history",
+     "claimRef": "age-structure-dependency:reading-pyramids-as-history",
      "mapRef": null,
      "sourceRefs": [
       "un-desa-wpp-2024"
      ]
     },
     {
-     "question": "Sex ratio at birth of 115 boys per 100 girls signals:",
+     "question": "A large population with complete, independently validated birth registration records 115 boys per 100 girls, sustained over a decade. The reading that requires investigation is:",
      "options": [
-      "Sex-selective practices in that population",
       "Higher female mortality after infancy",
-      "A biological norm for human populations",
-      "Under-registration of female births"
+      "Sex-selective practices affecting births",
+      "A one-year sampling fluctuation in births",
+      "A biological norm for human populations"
      ],
-     "answerIndex": 0,
-     "explanation": "The biological norm is about 105; large excesses indicate selection.",
-     "claimRef": "sex-ratios-and-cohort-distortions",
+     "answerIndex": 1,
+     "explanation": "The biological norm is about 105. With complete registration in a large population, a sustained ratio of 115 cannot be explained by under-registration or sampling noise and requires investigation of sex selection.",
+     "claimRef": "age-structure-dependency:sex-ratios-and-cohort-distortions",
      "mapRef": null,
      "sourceRefs": [
       "un-desa-wpp-2024"
@@ -2398,14 +2398,14 @@
     {
      "question": "Youth cohorts already born in the Sahel imply with certainty:",
      "options": [
-      "Emigration of most of the cohort abroad",
       "Fertility rising again in the next generation",
       "Political instability within the next ten years",
+      "Emigration of most of the cohort abroad",
       "School and first-job demand on a known timetable"
      ],
      "answerIndex": 3,
      "explanation": "Cohort arithmetic is certain; instability claims are conditional and contested.",
-     "claimRef": "youth-bulges-in-sub-saharan-africa",
+     "claimRef": "age-structure-dependency:youth-bulges-in-sub-saharan-africa",
      "mapRef": null,
      "sourceRefs": [
       "weeks-2020"
@@ -2414,14 +2414,14 @@
     {
      "question": "Ageing's economic effect is mediated most directly by:",
      "options": [
-      "The average age at first marriage in the capital",
       "Healthy life expectancy and labour participation",
-      "The share of employment in export manufacturing",
-      "The pension replacement rate set by statute"
+      "The pension replacement rate set by statute",
+      "The average age at first marriage in the capital",
+      "The share of employment in export manufacturing"
      ],
-     "answerIndex": 1,
+     "answerIndex": 0,
      "explanation": "Health, productivity and participation decide how ageing performs.",
-     "claimRef": "ageing-in-east-asia-and-europe",
+     "claimRef": "age-structure-dependency:ageing-in-east-asia-and-europe",
      "mapRef": null,
      "sourceRefs": [
       "weeks-2020"
@@ -2476,7 +2476,7 @@
     {
      "id": "weeks-2020",
      "citation": "Weeks, J.R. Population: An Introduction to Concepts and Issues, 13th ed., Cengage, 2020 (©2021).",
-     "locator": "Background treatment of age structure, dependency ratios and population ageing; no chapter or page pinpoint is claimed for this background record, and dated figures rest on the data sources named with each figure.",
+     "locator": "General treatment of age structure, dependency ratios and population ageing; cited for general concepts and methods, while dated figures and named cases rest on the data sources named with each figure.",
      "vintage": "2020"
     },
     {
@@ -2511,9 +2511,9 @@
     },
     {
      "id": "naturalearth",
-     "citation": "Natural Earth, 1:110m Admin-0 countries and cultural/physical vectors, version 5.1.2 (public domain).",
+     "citation": "Natural Earth, 110m Admin 0 Countries (ne_110m_admin_0_countries), public domain; dataset version not recorded in the source record.",
      "locator": "Admin-0 country polygons and point-marker locations used as basemap geometry; display names and contested-status treatment follow the boundary note.",
-     "vintage": "Version 5.1.2"
+     "vintage": "Version not recorded"
     }
    ],
    "commonErrors": [
@@ -2635,7 +2635,7 @@
    "hoursNormal": 4,
    "hoursAccelerated": 0,
    "title": "Internal migration and urbanization flows: rural–urban, step migration, China and India as core cases",
-   "entry": "Most migration never crosses a border. People move from village to town, town to city, and between regions for work, education, marriage and safety, and these internal flows are what actually build cities. China's floating population numbered in the hundreds of millions at the 2020 census; India's 2011 census counted about 450 million people living away from their previous residence, most of them women who had moved for marriage. Internal migration is usually selective — the young, the educated and the connected move first — and it is often stepwise, through smaller places toward larger ones, or circular, with repeated returns. This unit explains the classic models and where they fail, using China and India as core cases alongside West and East Africa, Southeast Asia and Latin America, and it separates migration's contribution to urban growth from natural increase inside cities.",
+   "entry": "Most migration never crosses a border. People move from village to town, town to city, and between regions for work, education, marriage and safety, and these internal flows are what actually build cities. China's floating population numbered in the hundreds of millions at the 2020 census; India's 2011 census counted about 450 million people living away from their previous residence, marriage the largest recorded reason for migration, with marriage-related moves predominantly by women. Internal migration is usually selective — the young, the educated and the connected move first — and it is often stepwise, through smaller places toward larger ones, or circular, with repeated returns. This unit explains the classic models and where they fail, using China and India as core cases alongside West and East Africa, Southeast Asia and Latin America, and it separates migration's contribution to urban growth from natural increase inside cities.",
    "study": [
     {
      "heading": "Models: gravity, push–pull and their limits",
@@ -2648,7 +2648,7 @@
     },
     {
      "heading": "China: the largest internal migration in history",
-     "text": "Reform-era China moved labour from inland agricultural provinces — Sichuan, Henan, Anhui, Hunan — to coastal manufacturing and construction in Guangdong, Jiangsu, Zhejiang and the great municipalities, producing a floating population counted in the hundreds of millions by the 2020 census, defined by residence away from hukou registration. Chan's analysis of the hukou system shows how registration status long rationed migrants' access to urban schooling, housing and welfare, producing split households, left-behind children and elderly, and circular return for festivals and family care, even as reforms have eased smaller-city settlement. Flows have also rebalanced: rising coastal wages, industrial relocation and infrastructure have strengthened movement to inland provincial capitals such as Chengdu, Wuhan, Zhengzhou and Xi'an. The case teaches that internal migration can exceed most international systems in scale while remaining governed by internal citizenship rules.",
+     "text": "Reform-era China moved labour from inland agricultural provinces — Sichuan, Henan, Anhui, Hunan — to coastal manufacturing and construction in Guangdong, Jiangsu, Zhejiang and the great municipalities, producing a floating population counted in the hundreds of millions by the 2020 census, defined by residence away from the hukou registration place, excluding separation within the same district. Chan's analysis of the hukou system shows how registration status long rationed migrants' access to urban schooling, housing and welfare, producing split households, left-behind children and elderly, and circular return for festivals and family care, even as reforms have eased smaller-city settlement. Flows have also rebalanced: rising coastal wages, industrial relocation and infrastructure have strengthened movement to inland provincial capitals such as Chengdu, Wuhan, Zhengzhou and Xi'an. The case teaches that internal migration can exceed most international systems in scale while remaining governed by internal citizenship rules.",
      "takeaway": "Hukou governed access; flows now rebalance toward inland capitals.",
      "sourceRefs": [
       "chan-2009",
@@ -2677,7 +2677,7 @@
     },
     {
      "heading": "Migration vs natural increase in urban growth",
-     "text": "Cities grow by three routes: natural increase of residents, net in-migration, and reclassification of settlements as urban. UN DESA's urbanization estimates rest on national definitions that differ, so 'urban share' comparisons carry a stated comparability limit. In much of sub-Saharan Africa, natural increase inside cities now contributes more to urban growth than rural in-migration, because urban fertility remains relatively high and urban populations are young; in East Asia, migration and reclassification dominated during rapid industrialization; in ageing Europe and Japan, many cities shrink despite in-migration because deaths exceed births. Attributing urban growth to 'rural exodus' by default is therefore an empirical error with policy consequences: housing, water and school planning differ if growth comes from babies born in the city rather than adults arriving. Decomposition by component, with definitions stated, is the professional standard. Decomposition studies such as Jiang and O'Neill's work on India, Mexico and the United States show how the three components trade places across transition stages; they are three cases, not a global sample. Urban shares from the 2018 World Urbanization Prospects are a dated historical baseline compiled under national definitions; the 2025 revision is the source for current levels, and a 2018 share is not a current value.",
+     "text": "Cities grow by three routes: natural increase of residents, net in-migration, and reclassification of settlements as urban. UN DESA's urbanization estimates rest on national definitions that differ, so 'urban share' comparisons carry a stated comparability limit. In much of sub-Saharan Africa, natural increase inside cities now contributes more to urban growth than rural in-migration, because urban fertility remains relatively high and urban populations are young; in East Asia, migration and reclassification dominated during rapid industrialization; in ageing Europe and Japan, many cities shrink despite in-migration because deaths exceed births. Attributing urban growth to 'rural exodus' by default is therefore an empirical error with policy consequences: housing, water and school planning differ if growth comes from babies born in the city rather than adults arriving. Decomposition by component, with definitions stated, is the professional standard. Decomposition studies such as Jiang and O'Neill's work on India, Mexico and the United States show how the three components trade places across transition stages; they are three cases, not a global sample. Urban shares are definition-dependent: the 2018 World Urbanization Prospects compiled national definitions of “urban”, which differ across countries, while the 2025 revision adds a harmonised approach alongside national definitions; shares from different revisions or definitions are not directly comparable, and current levels should be taken from the 2025 revision.",
      "takeaway": "Decompose urban growth: births, migration and reclassification contribute differently by region.",
      "sourceRefs": [
       "un-desa-wup-2018",
@@ -2731,10 +2731,9 @@
     },
     {
      "term": "Floating population",
-     "definition": "China's residents living away from hukou registration place, counted in the hundreds of millions in 2020.",
+     "definition": "China's residents living away from hukou registration place, counted in the hundreds of millions in 2020, excluding separation within the same district.",
      "sourceRefs": [
       "chan-2009",
-      "un-desa-wpp-2024",
       "china-census-2020"
      ]
     },
@@ -2743,7 +2742,6 @@
      "definition": "China's household registration system historically rationing urban welfare access by registration place/status.",
      "sourceRefs": [
       "chan-2009",
-      "un-desa-wpp-2024",
       "china-census-2020"
      ]
     },
@@ -2777,8 +2775,8 @@
      "id": "china-india-flows",
      "title": "Internal-migration case locator: China and India, with named subnational corridors listed (no flow arcs drawn)",
      "kind": "locator",
-     "dataSource": "Natural Earth 1:110m base; schematic corridor list summarised from Chan (2009) and Deshingkar & Akter (2009); national stock totals from Census of India 2011 (place of last residence) and China Seventh Census 2020 (floating population)",
-     "license": "Natural Earth public domain (base geometry); original chart/diagram of cited published values — no agency artwork or bulk dataset reproduced",
+     "dataSource": "Natural Earth 110m base; schematic corridor list summarised from Chan (2009) and Deshingkar & Akter (2009); national stock totals from Census of India 2011 (place of last residence) and China Seventh Census 2020 (floating population)",
+     "license": "Natural Earth public domain (base geometry); original chart/diagram of cited published values — no agency artwork or bulk dataset reproduced; course-drawn schematic overlay (dashed claim/control lines, hatching and Crimea fill override) is original work for this course, not taken from a separate geometry dataset.",
      "attribution": "Base geometry: Natural Earth (public domain). Stocks: Census of India 2011 D-series migration tables; National Bureau of Statistics of China, Seventh Census 2020. Corridor interpretation: Chan (2009); Deshingkar & Akter (2009).",
      "projection": "Equal Earth (equal-area), centred on 10°E",
      "normalization": "No flow widths are encoded. The two chart values are national migrant stocks from different censuses and definitions, not corridor volumes and not annual flows.",
@@ -2803,7 +2801,7 @@
       }
      ],
      "chartNote": "The corridor names are subnational and are given as a list, not as arcs, because a China-to-China or India-to-India line would misstate the geography. Chart values are census stocks with different definitions (India 2011 place of last residence; China 2020 floating population), not corridor volumes.",
-     "boundaryNote": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill does not extend across it) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea and the four claimed oblasts take Ukraine's fill and highlight, never Russia's. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
+     "boundaryNote": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
      "altText": "Locator map highlighting China and India only; no flow arcs are drawn. Named Chinese corridors run from Sichuan, Henan, Anhui and Hunan toward Guangdong, Jiangsu and Zhejiang, with inland capitals Chengdu, Wuhan, Zhengzhou and Xi’an also receiving migrants. Named Indian corridors run from Uttar Pradesh, Bihar, Odisha and West Bengal toward Delhi, Mumbai, Surat, Bengaluru and Kerala. Chart values are national stocks: India about 450 million migrants by place of last residence in 2011; China about 376 million floating population in 2020. Definitions differ. Chart values: India migrants by place of last residence, 2011 census: 450 million people, approx.; China floating population, 2020 census: 376 million people, approx.",
      "sourceRefs": [
       "india-census-2011",
@@ -2846,7 +2844,7 @@
       }
      ],
      "boundaryNote": "Not applicable: this is a diagram or chart with no map panel, so no geographic boundaries are drawn.",
-     "altText": "Conceptual diagram of the three components of urban growth: natural increase, net in-migration and reclassification. No measured shares are plotted. Categories shown: Natural increase; Net in-migration; Reclassification. Equal schematic values do not encode magnitude. Equal schematic boxes: box size encodes no magnitude.",
+     "altText": "Conceptual diagram of the three components of urban growth: natural increase, net in-migration and reclassification. No measured shares are plotted. Categories shown: Natural increase; Net in-migration; Reclassification. Equal schematic boxes: box size encodes no magnitude.",
      "sourceRefs": [
       "un-desa-wup-2018"
      ]
@@ -2928,30 +2926,30 @@
     {
      "question": "Gravity models predict internal flows best at the level of:",
      "options": [
+      "Aggregate corridor volumes between places",
       "Individual motives for a single move",
       "Household decisions about marriage timing",
-      "Aggregate corridor volumes between places",
       "Seasonal variation within one village"
      ],
-     "answerIndex": 2,
+     "answerIndex": 0,
      "explanation": "Mass/distance fits aggregates; individual explanation needs institutions and networks.",
-     "claimRef": "models-gravity-push-pull-and-their-limits",
+     "claimRef": "internal-migration-urbanization-flows:models-gravity-push-pull-and-their-limits",
      "mapRef": null,
      "sourceRefs": [
       "weeks-2020"
      ]
     },
     {
-     "question": "China's floating population is defined by residence:",
+     "question": "China’s floating population in the 2020 census counts people who:",
      "options": [
-      "Away from the place of hukou registration",
-      "Without any form of identity document",
-      "Outside China's internationally recognized borders",
-      "In cities above one million inhabitants"
+      "Live outside China’s internationally recognized borders for work",
+      "Live away from their hukou registration place, excluding separation within the same district",
+      "Live without any form of identity document in their city of residence",
+      "Live in cities above one million inhabitants, wherever registered"
      ],
-     "answerIndex": 0,
-     "explanation": "Registration place vs actual residence defines the count.",
-     "claimRef": "china-the-largest-internal-migration-in-history",
+     "answerIndex": 1,
+     "explanation": "Registration place versus actual residence defines the count, with within-district separation excluded.",
+     "claimRef": "internal-migration-urbanization-flows:china-the-largest-internal-migration-in-history",
      "mapRef": null,
      "sourceRefs": [
       "china-census-2020",
@@ -2962,13 +2960,13 @@
      "question": "In India's 2011 census stock of migrants by place of last residence, the largest reason-for-migration category was:",
      "options": [
       "Work or employment",
-      "Business",
       "Education",
+      "Business",
       "Marriage"
      ],
      "answerIndex": 3,
      "explanation": "Marriage was the largest recorded reason in the 2011 D-series stock, largely short-distance and mostly women; that is a statement about the largest category, not a claim that most of all 450 million migrants were women moving for marriage.",
-     "claimRef": "india-marriage-work-and-circularity",
+     "claimRef": "internal-migration-urbanization-flows:india-marriage-work-and-circularity",
      "mapRef": null,
      "sourceRefs": [
       "india-census-2011"
@@ -2978,13 +2976,13 @@
      "question": "A decomposition of urban growth into natural increase, net migration and reclassification is needed because:",
      "options": [
       "Net migration is usually the largest component in most cities",
-      "City population growth can occur with little in-migration",
+      "Net migration approximates gross in-migration in most cities",
       "Reclassification changes measured urban population only rarely",
-      "Net migration approximates gross in-migration in most cities"
+      "City population growth can occur with little in-migration"
      ],
-     "answerIndex": 1,
+     "answerIndex": 3,
      "explanation": "Existing residents having children, and boundary or status reclassification, can grow the counted urban population without equivalent in-migration; the balance among the three components is country- and period-specific and must be decomposed, not assumed.",
-     "claimRef": "migration-vs-natural-increase-in-urban-growth",
+     "claimRef": "internal-migration-urbanization-flows:migration-vs-natural-increase-in-urban-growth",
      "mapRef": null,
      "sourceRefs": [
       "jiang-oneill-2018",
@@ -2995,13 +2993,13 @@
      "question": "Step migration means movement:",
      "options": [
       "Across an international border in stages",
-      "Through intermediate places toward larger centres",
       "Only during one season of each year",
+      "Through intermediate places toward larger centres",
       "Back and forth without settling anywhere"
      ],
-     "answerIndex": 1,
+     "answerIndex": 2,
      "explanation": "Village to town to city sequences, often network-supported.",
-     "claimRef": "africa-southeast-asia-and-latin-america",
+     "claimRef": "internal-migration-urbanization-flows:africa-southeast-asia-and-latin-america",
      "mapRef": null,
      "sourceRefs": [
       "weeks-2020"
@@ -3010,14 +3008,14 @@
     {
      "question": "Push–pull accounts become unfalsifiable when:",
      "options": [
-      "Migrants are interviewed about their motives",
       "Distance is entered as travel time rather than kilometres",
-      "Flows are counted at district boundaries",
-      "Factors are listed without weights or constraints"
+      "Migrants are interviewed about their motives",
+      "Factors are listed without weights or constraints",
+      "Flows are counted at district boundaries"
      ],
-     "answerIndex": 3,
+     "answerIndex": 2,
      "explanation": "Unweighted lists can rationalize any outcome after the fact.",
-     "claimRef": "models-gravity-push-pull-and-their-limits",
+     "claimRef": "internal-migration-urbanization-flows:models-gravity-push-pull-and-their-limits",
      "mapRef": null,
      "sourceRefs": [
       "weeks-2020"
@@ -3026,14 +3024,14 @@
     {
      "question": "Left-behind children and elderly are best documented as a consequence of:",
      "options": [
-      "Split households under hukou and circular migration",
-      "Rising school enrolment in origin areas",
       "Urban reclassification of peri-urban villages",
-      "Declining fertility in destination cities"
+      "Declining fertility in destination cities",
+      "Rising school enrolment in origin areas",
+      "Split households under hukou and circular migration"
      ],
-     "answerIndex": 0,
+     "answerIndex": 3,
      "explanation": "Working-age adults move; dependants remain, in China, Philippines, Mexico and elsewhere.",
-     "claimRef": "china-the-largest-internal-migration-in-history",
+     "claimRef": "internal-migration-urbanization-flows:china-the-largest-internal-migration-in-history",
      "mapRef": null,
      "sourceRefs": [
       "chan-2009"
@@ -3042,14 +3040,14 @@
     {
      "question": "Comparing urban shares from the 2018 World Urbanization Prospects across countries is limited because:",
      "options": [
-      "Censuses are taken in different months",
-      "Cities change names too frequently",
+      "Coastal cities grow faster than inland ones",
       "National definitions of 'urban' differ",
-      "Coastal cities grow faster than inland ones"
+      "Censuses are taken in different months",
+      "Cities change names too frequently"
      ],
-     "answerIndex": 2,
+     "answerIndex": 1,
      "explanation": "The 2018 revision compiled national definitions of urban, which differ; the 2025 revision is the source for current levels, and shares from different revisions or definitions are not directly comparable.",
-     "claimRef": "migration-vs-natural-increase-in-urban-growth",
+     "claimRef": "internal-migration-urbanization-flows:migration-vs-natural-increase-in-urban-growth",
      "mapRef": null,
      "sourceRefs": [
       "un-desa-wup-2018",
@@ -3107,7 +3105,7 @@
     {
      "id": "weeks-2020",
      "citation": "Weeks, J.R. Population: An Introduction to Concepts and Issues, 13th ed., Cengage, 2020 (©2021).",
-     "locator": "Background treatment of internal migration models and urban growth components; no chapter or page pinpoint is claimed for this background record, and dated figures rest on the data sources named with each figure.",
+     "locator": "General treatment of internal migration models and urban growth components; cited for general concepts and methods, while dated figures and named cases rest on the data sources named with each figure.",
      "vintage": "2020"
     },
     {
@@ -3154,9 +3152,9 @@
     },
     {
      "id": "naturalearth",
-     "citation": "Natural Earth, 1:110m Admin-0 countries and cultural/physical vectors, version 5.1.2 (public domain).",
+     "citation": "Natural Earth, 110m Admin 0 Countries (ne_110m_admin_0_countries), public domain; dataset version not recorded in the source record.",
      "locator": "Admin-0 country polygons and point-marker locations used as basemap geometry; display names and contested-status treatment follow the boundary note.",
-     "vintage": "Version 5.1.2"
+     "vintage": "Version not recorded"
     },
     {
      "id": "jiang-oneill-2018",
@@ -3303,7 +3301,7 @@
     },
     {
      "heading": "The Gulf system: temporary labour at scale",
-     "text": "Saudi Arabia, the United Arab Emirates, Qatar, Kuwait, Oman and Bahrain host tens of millions of migrants, who form large majorities of population in the UAE and Qatar and most of the private-sector workforce across the Gulf. The kafala sponsorship framework, in varying national forms, ties residence to an employer-sponsor. Trade unions' 2014 ILO complaint against Qatar alleged the system enabled exploitation and forced labour; Qatar's government responded with reforms it describes as dismantling kafala, including removing exit permits for most workers and ending the employer no-objection requirement for job changes (2020-2021), while the ILO records implementation gaps and labour-rights organisations argue core employer powers and recruitment-fee abuses persist. Reform scope differs by state: the Qatar programme documented by the ILO summary cited here changed exit-permit and job-mobility rules with implementation gaps, and that record does not establish the rules in other Gulf states.  Origins are heavily South and Southeast Asian — India, Pakistan, Bangladesh, Nepal, Philippines, Indonesia — plus Egypt and other Arab states and growing African flows. Remittances from the Gulf are macroeconomically central for Nepal, Pakistan, Bangladesh and the Philippines. The system is deliberately temporary: long residence rarely converts to citizenship, so age structures stay working-age bulges and 'integration' frameworks from settler-immigration countries do not transfer.",
+     "text": "Saudi Arabia, the United Arab Emirates, Qatar, Kuwait, Oman and Bahrain host tens of millions of migrants, who form large majorities of population in the UAE and Qatar and most of the private-sector workforce across the Gulf. The kafala sponsorship framework, in varying national forms, ties residence to an employer-sponsor. Trade unions' 2014 ILO complaint against Qatar alleged the system enabled exploitation and forced labour; Qatar's government responded with reforms it describes as dismantling kafala, including removing exit permits for most workers and ending the employer no-objection requirement for job changes (2020-2021), while the ILO records implementation gaps in employer powers and recruitment-fee practices. Reform scope differs by state: the Qatar programme documented by the ILO summary cited here changed exit-permit and job-mobility rules with implementation gaps, and that record does not establish the rules in other Gulf states.  Origins are heavily South and Southeast Asian — India, Pakistan, Bangladesh, Nepal, Philippines, Indonesia — plus Egypt and other Arab states and growing African flows. Remittances from the Gulf are macroeconomically central for Nepal, Pakistan, Bangladesh and the Philippines. The system is deliberately temporary: long residence rarely converts to citizenship, so age structures keep a working-age bulge and 'integration' frameworks from settler-immigration countries do not transfer.",
      "takeaway": "Gulf migration is large, temporary by design, and sponsorship-governed.",
      "sourceRefs": [
       "un-desa-migrant-stock-2024",
@@ -3342,7 +3340,7 @@
     },
     {
      "heading": "Effects at origin and destination, attributed",
-     "text": "Destination labour-market research generally finds small average wage effects on native workers, with larger effects on prior immigrants and specific skill segments, while fiscal effects depend on migrants' age, skills and legal status; employers and consumers gain through labour supply and prices. Origin effects include remittances, return skills and diaspora networks against care and skill losses, with health-worker emigration from parts of Africa and the Pacific the sharpest documented concern. Governments, employers, unions and migrant organizations state these effects differently, and each claim needs its population and period named, with corridor-level evidence over global slogans. 'Brain drain' and 'brain gain' can both occur in one system at different skill levels. What geography adds is place specificity: the same flow that relieves a labour-surplus district can hollow out a hospital's staffing in another.",
+     "text": "Wage effects at destination are segment-specific rather than uniform: effects on prior immigrants and on workers in the same skill segment are the relevant comparisons, and a single average across segments conceals them, while fiscal effects depend on migrants' age, skills and legal status; employers and consumers gain through labour supply and prices. Origin effects include remittances, return skills and diaspora networks against care and skill losses, with health-worker emigration from parts of Africa and the Pacific the sharpest documented concern. Each effect claim needs its population, skill segment and period named, with corridor-level evidence preferred over global averages. 'Brain drain' and 'brain gain' can both occur in one system at different skill levels. What geography adds is place specificity: the same flow that relieves a labour-surplus district can hollow out a hospital's staffing in another.",
      "takeaway": "Effects are segment- and place-specific; attribute claims and check them by corridor.",
      "sourceRefs": [
       "massey-1993",
@@ -3404,7 +3402,6 @@
      "term": "Cumulative causation",
      "definition": "Migration perpetuating itself as networks lower costs and norms shift (Massey et al.).",
      "sourceRefs": [
-      "un-desa-migrant-stock-2024",
       "massey-1993"
      ]
     },
@@ -3430,8 +3427,8 @@
      "id": "migrant-stock-share",
      "title": "International migrants as share of population, 2024",
      "kind": "choropleth",
-     "dataSource": "Natural Earth 1:110m base; UN DESA International Migrant Stock 2024 dataset (destination table, mid-2024), joined on ISO3 country code",
-     "license": "Natural Earth public domain (base geometry); UN DESA International Migrant Stock 2024 figures CC BY 3.0 IGO with citation; original rendering",
+     "dataSource": "Natural Earth 110m base; UN DESA International Migrant Stock 2024 dataset (destination table, mid-2024), joined on ISO3 country code",
+     "license": "Natural Earth public domain (base geometry); UN DESA International Migrant Stock 2024 figures CC BY 3.0 IGO with citation; original rendering; course-drawn schematic overlay (dashed claim/control lines, hatching and Crimea fill override) is original work for this course, not taken from a separate geometry dataset.",
      "attribution": "Base geometry: Natural Earth (public domain). Data: UN DESA Population Division. International Migrant Stock 2024: Key Facts and Figures (304 million international migrants, 3.7% of world population, mid-2024).",
      "projection": "Equal Earth (equal-area), centred on 10°E",
      "normalization": "International migrants as a percentage of destination population, mid-2024 (stock, not annual flow)",
@@ -3490,7 +3487,7 @@
        "sourceRef": "un-desa-migrant-stock-2024"
       }
      ],
-     "boundaryNote": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill does not extend across it) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea and the four claimed oblasts take Ukraine's fill and highlight, never Russia's. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
+     "boundaryNote": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
      "altText": "International migrants as a share of destination population, mid-2024, for seven labelled destinations. Values: Qatar 76.7%, United Arab Emirates 74.0%, Kuwait 67.3%, Saudi Arabia 40.3%, Canada 22.2%, Germany 19.8% and South Africa 4.1%. Among these seven, the Gulf labour destinations shown have far higher shares than Canada or Germany, while South Africa shows that a major regional destination can still have a modest population share. Unshaded countries are outside this comparison.",
      "sourceRefs": [
       "un-desa-migrant-stock-2024",
@@ -3505,16 +3502,16 @@
      "id": "corridor-flows",
      "title": "Major migration corridors (schematic routes, stocks not flows)",
      "kind": "flow",
-     "dataSource": "Natural Earth 1:110m base; UN DESA International Migrant Stock 2024, bilateral origin-destination matrix (POP/DB/MIG/Stock/Rev.2024, table 1): people born in the origin country and resident in the destination at mid-2024, for the seven named corridor pairs drawn here",
-     "license": "Natural Earth public domain (base geometry); UN DESA International Migrant Stock 2024 CC BY 3.0 IGO with attribution (bilateral stocks rounded to two decimals in millions)",
+     "dataSource": "Natural Earth 110m base; UN DESA International Migrant Stock 2024, bilateral origin-destination matrix (POP/DB/MIG/Stock/Rev.2024, table 1): people born in the origin country and resident in the destination at mid-2024, for the seven named corridor pairs drawn here",
+     "license": "Natural Earth public domain (base geometry); UN DESA International Migrant Stock 2024 CC BY 3.0 IGO with attribution (bilateral stocks rounded to two decimals in millions); course-drawn schematic overlay (dashed claim/control lines, hatching and Crimea fill override) is original work for this course, not taken from a separate geometry dataset.",
      "attribution": "Base geometry: Natural Earth (public domain). Data: UN DESA Population Division. International Migrant Stock 2024: Key Facts and Figures and bilateral origin-destination matrix (304 million international migrants, 3.7% of world population, mid-2024), CC BY 3.0 IGO.",
      "projection": "Equal Earth (equal-area), centred on 10°E",
-     "normalization": "Bilateral migrant stock at mid-2024 (born in origin, resident in destination), in millions, for seven selected pairs from the named corridor systems: Mexico to United States; India, Bangladesh, Pakistan and Philippines to Gulf states (United Arab Emirates and Saudi Arabia drawn; Qatar pairs not drawn); Burkina Faso and Mali to Côte d'Ivoire (Niger, Ghana and Nigeria pairs not drawn). Stocks are people resident at mid-2024 however long ago they moved, not annual flows. Arc width is schematic and does not encode the stock; magnitudes are in the chart values",
+     "normalization": "Bilateral migrant stock at mid-2024 (recorded in destination; birthplace-based where available, nationality or citizenship proxies where not), in millions, for seven selected pairs from the named corridor systems: Mexico to United States; India, Bangladesh, Pakistan and Philippines to Gulf states (United Arab Emirates and Saudi Arabia drawn; Qatar pairs not drawn); Burkina Faso and Mali to Côte d'Ivoire (Niger, Ghana and Nigeria pairs not drawn). Stocks are people resident at mid-2024 however long ago they moved, not annual flows. Arc width is schematic and does not encode the stock; magnitudes are in the chart values",
      "classBreaks": "No numeric class breaks; arc widths are schematic and equal, and magnitudes are read from the chart values. Legend states stocks are not annual flows and only the seven listed pairs are drawn.",
      "claim": "Named corridors reflect labour demand, history and geography; much West African movement is intra-regional. Corridor widths are schematic; bilateral mid-2024 stocks are given in the chart values.",
      "highlightRegions": [
       "Mexico",
-      "United States",
+      "United States of America",
       "India",
       "United Arab Emirates",
       "Bangladesh",
@@ -3529,49 +3526,49 @@
       {
        "label": "Mexico -> United States",
        "value": 11.28,
-       "unit": "million migrants born in origin, resident in destination, mid-2024 stock",
+       "unit": "million international migrants recorded in destination, mid-2024 stock (birthplace-based where available; nationality or citizenship proxies where not)",
        "sourceRef": "un-desa-migrant-stock-2024"
       },
       {
        "label": "India -> United Arab Emirates",
        "value": 3.25,
-       "unit": "million migrants born in origin, resident in destination, mid-2024 stock",
+       "unit": "million international migrants recorded in destination, mid-2024 stock (birthplace-based where available; nationality or citizenship proxies where not)",
        "sourceRef": "un-desa-migrant-stock-2024"
       },
       {
        "label": "Bangladesh -> Saudi Arabia",
        "value": 2.36,
-       "unit": "million migrants born in origin, resident in destination, mid-2024 stock",
+       "unit": "million international migrants recorded in destination, mid-2024 stock (birthplace-based where available; nationality or citizenship proxies where not)",
        "sourceRef": "un-desa-migrant-stock-2024"
       },
       {
        "label": "Pakistan -> Saudi Arabia",
        "value": 1.94,
-       "unit": "million migrants born in origin, resident in destination, mid-2024 stock",
+       "unit": "million international migrants recorded in destination, mid-2024 stock (birthplace-based where available; nationality or citizenship proxies where not)",
        "sourceRef": "un-desa-migrant-stock-2024"
       },
       {
        "label": "Burkina Faso -> Côte d'Ivoire",
        "value": 1.82,
-       "unit": "million migrants born in origin, resident in destination, mid-2024 stock",
+       "unit": "million international migrants recorded in destination, mid-2024 stock (birthplace-based where available; nationality or citizenship proxies where not)",
        "sourceRef": "un-desa-migrant-stock-2024"
       },
       {
        "label": "Philippines -> Saudi Arabia",
        "value": 0.76,
-       "unit": "million migrants born in origin, resident in destination, mid-2024 stock",
+       "unit": "million international migrants recorded in destination, mid-2024 stock (birthplace-based where available; nationality or citizenship proxies where not)",
        "sourceRef": "un-desa-migrant-stock-2024"
       },
       {
        "label": "Mali -> Côte d'Ivoire",
        "value": 0.4,
-       "unit": "million migrants born in origin, resident in destination, mid-2024 stock",
+       "unit": "million international migrants recorded in destination, mid-2024 stock (birthplace-based where available; nationality or citizenship proxies where not)",
        "sourceRef": "un-desa-migrant-stock-2024"
       }
      ],
      "chartNote": "Seven arcs are drawn, one or more per named corridor system; this is a selection, not every pair in those systems (for example India to Qatar and Niger to Nigeria/Ghana are not drawn). Values are mid-2024 bilateral stocks in millions (UN DESA International Migrant Stock 2024, CC BY 3.0 IGO): Mexico to United States 11.28, India to United Arab Emirates 3.25, Bangladesh to Saudi Arabia 2.36, Pakistan to Saudi Arabia 1.94, Burkina Faso to Côte d'Ivoire 1.82, Philippines to Saudi Arabia 0.76, Mali to Côte d'Ivoire 0.40. Arc width is schematic and equal; do not read magnitude from width. World migrant stock was 304 million in mid-2024. Stocks count people by birthplace and residence, so some pairs include people who never crossed a border as migrants in the usual sense; direction means birthplace to residence, not a travelled route.",
-     "boundaryNote": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill does not extend across it) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea and the four claimed oblasts take Ukraine's fill and highlight, never Russia's. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
-     "altText": "Major migration corridors, drawn as schematic equal-width arcs from origin (birthplace) to destination (residence); widths do not encode volume. Mid-2024 bilateral stocks in millions (UN DESA International Migrant Stock 2024, CC BY 3.0 IGO): Mexico to United States 11.28, India to United Arab Emirates 3.25, Bangladesh to Saudi Arabia 2.36, Pakistan to Saudi Arabia 1.94, Burkina Faso to Côte d'Ivoire 1.82, Philippines to Saudi Arabia 0.76, Mali to Côte d'Ivoire 0.40. Only these seven selected pairs are drawn. World migrant stock was 304 million in mid-2024. Stocks are not annual flows. Chart values: Mexico -> United States: 11.28 million migrants born in origin, resident in destination, mid-2024 stock; India -> United Arab Emirates: 3.25 million migrants born in origin, resident in destination, mid-2024 stock; Bangladesh -> Saudi Arabia: 2.36 million migrants born in origin, resident in destination, mid-2024 stock; Pakistan -> Saudi Arabia: 1.94 million migrants born in origin, resident in destination, mid-2024 stock; Burkina Faso -> Côte d'Ivoire: 1.82 million migrants born in origin, resident in destination, mid-2024 stock; Philippines -> Saudi Arabia: 0.76 million migrants born in origin, resident in destination, mid-2024 stock; Mali -> Côte d'Ivoire: 0.4 million migrants born in origin, resident in destination, mid-2024 stock.",
+     "boundaryNote": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
+     "altText": "Major migration corridors, drawn as schematic equal-width arcs from origin (birthplace) to destination (residence); widths do not encode volume. Mid-2024 bilateral stocks in millions (UN DESA International Migrant Stock 2024, CC BY 3.0 IGO): Mexico to United States 11.28, India to United Arab Emirates 3.25, Bangladesh to Saudi Arabia 2.36, Pakistan to Saudi Arabia 1.94, Burkina Faso to Côte d'Ivoire 1.82, Philippines to Saudi Arabia 0.76, Mali to Côte d'Ivoire 0.40. Only these seven selected pairs are drawn. World migrant stock was 304 million in mid-2024. Stocks are not annual flows. Chart values: Mexico -> United States: 11.28 million international migrants recorded in destination, mid-2024 stock (birthplace-based where available; nationality or citizenship proxies where not); India -> United Arab Emirates: 3.25 million international migrants recorded in destination, mid-2024 stock (birthplace-based where available; nationality or citizenship proxies where not); Bangladesh -> Saudi Arabia: 2.36 million international migrants recorded in destination, mid-2024 stock (birthplace-based where available; nationality or citizenship proxies where not); Pakistan -> Saudi Arabia: 1.94 million international migrants recorded in destination, mid-2024 stock (birthplace-based where available; nationality or citizenship proxies where not); Burkina Faso -> Côte d'Ivoire: 1.82 million international migrants recorded in destination, mid-2024 stock (birthplace-based where available; nationality or citizenship proxies where not); Philippines -> Saudi Arabia: 0.76 million international migrants recorded in destination, mid-2024 stock (birthplace-based where available; nationality or citizenship proxies where not); Mali -> Côte d'Ivoire: 0.4 million international migrants recorded in destination, mid-2024 stock (birthplace-based where available; nationality or citizenship proxies where not).",
      "sourceRefs": [
       "un-desa-migrant-stock-2024",
       "naturalearth"
@@ -3654,14 +3651,14 @@
     {
      "question": "304 million international migrants in 2024 is a measure of:",
      "options": [
-      "Moves completed during that single year",
-      "Stock living outside birth country",
-      "Applications for work visas filed",
-      "People displaced by conflict then"
+      "Stock living outside their country of birth or citizenship",
+      "Applications for work visas filed that year",
+      "People displaced by conflict in that year",
+      "Moves completed during that single year"
      ],
-     "answerIndex": 1,
-     "explanation": "UN DESA stock: 3.7% of world population at mid-2024.",
-     "claimRef": "stocks-flows-and-corridors",
+     "answerIndex": 0,
+     "explanation": "UN DESA stock at mid-2024, about 3.7% of world population, birthplace-based where available and using nationality or citizenship proxies where not.",
+     "claimRef": "international-migration-systems:stocks-flows-and-corridors",
      "mapRef": null,
      "sourceRefs": [
       "un-desa-migrant-stock-2024"
@@ -3670,14 +3667,14 @@
     {
      "question": "Gulf migration differs from settler immigration mainly because:",
      "options": [
+      "Migrants are mostly recruited from Europe",
       "Families are required to accompany workers",
-      "Residence is temporary and rarely leads to citizenship",
       "Wages are paid only in origin countries",
-      "Migrants are mostly recruited from Europe"
+      "Residence is temporary and rarely leads to citizenship"
      ],
-     "answerIndex": 1,
-     "explanation": "Sponsorship-governed temporary labour with restricted routes to citizenship, documented for Qatar in the cited ILO summary; working-age bulge age structures result. Rules differ by Gulf state and change over time.",
-     "claimRef": "the-gulf-system-temporary-labour-at-scale",
+     "answerIndex": 3,
+     "explanation": "Sponsorship-governed temporary labour with restricted routes to citizenship, documented for Qatar in the cited ILO summary; working-age population bulges result. Rules differ by Gulf state and change over time.",
+     "claimRef": "international-migration-systems:the-gulf-system-temporary-labour-at-scale",
      "mapRef": null,
      "sourceRefs": [
       "ilo-qatar-reforms",
@@ -3687,14 +3684,14 @@
     {
      "question": "Most West African international migrants move:",
      "options": [
+      "Within West Africa to regional economies",
       "To Europe across the Mediterranean Sea route",
       "To North America through family visas",
-      "Within West Africa to regional economies",
       "To Gulf states under labour contracts"
      ],
-     "answerIndex": 2,
+     "answerIndex": 0,
      "explanation": "ECOWAS regional movement dominates; South–North is the minority share.",
-     "claimRef": "west-africa-and-intra-regional-systems",
+     "claimRef": "international-migration-systems:west-africa-and-intra-regional-systems",
      "mapRef": null,
      "sourceRefs": [
       "dehaas-2010"
@@ -3703,30 +3700,30 @@
     {
      "question": "De Haas's migration transition predicts emigration may rise when:",
      "options": [
-      "Incomes and education first increase capability",
-      "Wage gaps with destinations disappear",
       "Borders are closed by destination states",
-      "Fertility falls below replacement level"
+      "Incomes and education first increase capability",
+      "Fertility falls below replacement level",
+      "Wage gaps with destinations disappear"
      ],
-     "answerIndex": 0,
+     "answerIndex": 1,
      "explanation": "Capability and aspiration grow before development later reduces pressure.",
-     "claimRef": "west-africa-and-intra-regional-systems",
+     "claimRef": "international-migration-systems:west-africa-and-intra-regional-systems",
      "mapRef": null,
      "sourceRefs": [
       "dehaas-2010"
      ]
     },
     {
-     "question": "Remittances to low- and middle-income countries were estimated at US$685 billion in 2024. That estimate does not by itself show:",
+     "question": "Remittances to low- and middle-income countries were estimated at US$685 billion in 2024 from officially recorded transfers. The limitation that follows from that basis is:",
      "options": [
-      "That informal-channel transfers are fully counted",
-      "That India was among the largest recipients",
-      "That flows are recorded in the World Bank brief",
-      "That recipients include Mexico and the Philippines"
+      "Informal-channel transfers are incompletely counted",
+      "Recipient rankings cannot be estimated from the records",
+      "The estimate counts only transfers sent by banks",
+      "Flows to Mexico and the Philippines are excluded"
      ],
      "answerIndex": 0,
-     "explanation": "The World Bank/KNOMAD estimate records formal-channel flows and notes informal channels are under-recorded, so the total is an estimate with a known coverage gap, not a complete count.",
-     "claimRef": "remittances-scale-uses-and-limits",
+     "explanation": "Officially recorded transfers miss informal channels, so the total is an estimate with a known coverage gap, not a complete count.",
+     "claimRef": "international-migration-systems:remittances-scale-uses-and-limits",
      "mapRef": null,
      "sourceRefs": [
       "world-bank-remittances-2024"
@@ -3735,46 +3732,46 @@
     {
      "question": "Cumulative causation explains why flows persist because:",
      "options": [
-      "Governments recruit more workers annually",
       "Destination wages rise faster than origin wages",
-      "Origin populations keep growing rapidly",
-      "Networks lower costs and normalize migration"
+      "Networks lower costs and normalize migration",
+      "Governments recruit more workers annually",
+      "Origin populations keep growing rapidly"
      ],
-     "answerIndex": 3,
+     "answerIndex": 1,
      "explanation": "Perpetuation mechanisms outlive initiation causes (Massey et al.).",
-     "claimRef": "stocks-flows-and-corridors",
+     "claimRef": "international-migration-systems:stocks-flows-and-corridors",
      "mapRef": null,
      "sourceRefs": [
       "massey-1993"
      ]
     },
     {
-     "question": "A corridor-level wage study is preferable to global claims because:",
+     "question": "A corridor-level wage study is preferable to a global average claim because it can:",
      "options": [
-      "Effects differ by skill segment and place",
-      "Global totals average over unlike corridors and segments",
-      "Wages cannot be compared across countries",
-      "Migrants refuse to answer survey questions"
+      "Remove the need to define the affected population",
+      "Hold skill segment and place constant in the comparison",
+      "Compare wages without converting currencies or prices",
+      "Treat every corridor as representative of the others"
      ],
-     "answerIndex": 0,
-     "explanation": "Segment- and place-specific evidence beats slogans on all sides.",
-     "claimRef": "effects-at-origin-and-destination-attributed",
+     "answerIndex": 1,
+     "explanation": "Segment- and place-specific evidence separates effects that a global average mixes together.",
+     "claimRef": "international-migration-systems:effects-at-origin-and-destination-attributed",
      "mapRef": null,
      "sourceRefs": [
       "weeks-2020"
      ]
     },
     {
-     "question": "Net Mexico–US migration stalling illustrates that corridors:",
+     "question": "Net Mexico–US migration stalling to about zero around 2012 illustrates that corridors respond to:",
      "options": [
-      "Grow whenever a wage gap exists",
-      "Stay reversed once net flow reaches zero",
-      "Depend only on destination labour demand",
-      "Respond to origin demography and enforcement together"
+      "Destination labour demand, with origin conditions unchanged",
+      "Wage gaps alone, whenever a gap exists",
+      "Origin demography, enforcement and return migration together",
+      "Enforcement alone, with demography unchanged"
      ],
-     "answerIndex": 3,
-     "explanation": "Pew Research Center estimated in 2012 that net Mexico–US migration had fallen to about zero and may have reversed, as Mexican fertility fell, enforcement rose and return migration increased; corridors respond to origin demography and policy together.",
-     "claimRef": "mexico-us-and-the-americas",
+     "answerIndex": 2,
+     "explanation": "Pew Research Center estimated in 2012 that net Mexico–US migration had fallen to about zero and may have reversed, as Mexican fertility fell, enforcement rose and return migration increased.",
+     "claimRef": "international-migration-systems:mexico-us-and-the-americas",
      "mapRef": null,
      "sourceRefs": [
       "pew-mexico-us-2012",
@@ -3830,7 +3827,7 @@
     {
      "id": "weeks-2020",
      "citation": "Weeks, J.R. Population: An Introduction to Concepts and Issues, 13th ed., Cengage, 2020 (©2021).",
-     "locator": "Background treatment of international migration systems, corridors and remittances; no chapter or page pinpoint is claimed for this background record, and dated figures rest on the data sources named with each figure.",
+     "locator": "General treatment of international migration systems, corridors and remittances; cited for general concepts and methods, while dated figures and named cases rest on the data sources named with each figure.",
      "vintage": "2020"
     },
     {
@@ -3871,9 +3868,9 @@
     },
     {
      "id": "naturalearth",
-     "citation": "Natural Earth, 1:110m Admin-0 countries and cultural/physical vectors, version 5.1.2 (public domain).",
+     "citation": "Natural Earth, 110m Admin 0 Countries (ne_110m_admin_0_countries), public domain; dataset version not recorded in the source record.",
      "locator": "Admin-0 country polygons and point-marker locations used as basemap geometry; display names and contested-status treatment follow the boundary note.",
-     "vintage": "Version 5.1.2"
+     "vintage": "Version not recorded"
     },
     {
      "id": "pew-mexico-us-2012",
@@ -4000,7 +3997,7 @@
    "hoursNormal": 4,
    "hoursAccelerated": 0,
    "title": "Forced displacement and refugees: spatial patterns, camps and cities, UNHCR data limits",
-   "entry": "At the end of 2024, 123.2 million people were forcibly displaced by persecution, conflict, violence and serious public disorder, according to UNHCR — about one in 67 people on Earth. Most had not crossed a border: 73.5 million were internally displaced. Of those who had crossed, most stayed in neighbouring, low- or middle-income countries, and most lived in cities and towns rather than camps. The vocabulary matters legally and geographically: refugee, asylum-seeker, internally displaced person and stateless person are distinct categories with distinct rights and data systems. This unit maps where displacement concentrates — Sudan, Syria, Afghanistan, Ukraine, Venezuela, Myanmar, the Sahel, Democratic Republic of the Congo — explains camp and urban settlement geographies, and teaches what UNHCR and IDMC data can and cannot show.",
+   "entry": "At the end of 2024, 123.2 million people were forcibly displaced by persecution, conflict, violence and serious public disorder, according to UNHCR at end-2024 — about one in 67 people on Earth at that date. Most had not crossed a border: 73.5 million were internally displaced. Of those who had crossed a border, about 73 percent were in low- or middle-income countries and about two-thirds were in neighbouring countries — two separate shares whose overlap needs a cross-tabulation — and most lived outside camps, in cities, towns and villages. The vocabulary matters legally and geographically: refugee, asylum-seeker, internally displaced person and stateless person are distinct categories with distinct rights and data systems. This unit maps where displacement concentrates — Sudan, Syria, Afghanistan, Ukraine, Venezuela, Myanmar, the Sahel, Democratic Republic of the Congo — explains camp and urban settlement geographies, and teaches what UNHCR and IDMC data can and cannot show.",
    "study": [
     {
      "heading": "Categories are legal geographies",
@@ -4040,7 +4037,7 @@
     },
     {
      "heading": "Data limits: registration, invisibility, double counting",
-     "text": "UNHCR statistics rest on government and agency registration, which undercounts people who avoid registration, live dispersed in cities, or are in areas agencies cannot reach, and can overcount where registration is tied to assistance and departures go unrecorded. IDP numbers from IDMC combine government, agency and modelled sources of varying quality; disaster displacement (9.8 million people displaced by disasters at end-2024 in IDMC's stock) is counted separately from conflict and mixes short evacuations with long displacement. Climate-linked displacement attribution is especially contested: drought, flood and conflict interact, and labelling people 'climate refugees' — a category with no standing in refugee law — can obscure the violence or governance failures in the causal chain; researchers and agencies state positions that should be attributed rather than merged. Flows versus stocks recur: new displacements in a year can exceed the stock change because people return, move again or die. Figures therefore need their source, date and category definition read alongside them.",
+     "text": "UNHCR statistics rest on government and agency registration, which undercounts people who avoid registration, live dispersed in cities, or are in areas agencies cannot reach, and can overcount where registration is tied to assistance and departures go unrecorded. IDP numbers from IDMC combine government, agency and modelled sources of varying quality; disaster displacement (9.8 million people displaced by disasters at end-2024 in IDMC's stock) is counted separately from conflict and mixes short evacuations with long displacement. Climate-linked displacement attribution is especially contested: drought, flood and conflict interact, and labelling people 'climate refugees' — a category with no standing in refugee law — can obscure the violence or governance failures in the causal chain; positions on causes should be attributed to their holders rather than merged. Flows versus stocks recur: new displacements in a year can exceed the stock change because people return, move again or die. Figures therefore need their source, date and category definition read alongside them.",
      "takeaway": "Registration undercounts the dispersed and unreachable; categories and dates must travel with figures.",
      "sourceRefs": [
       "unhcr-global-trends-2024",
@@ -4058,7 +4055,7 @@
     },
     {
      "heading": "Common errors",
-     "text": "Four errors recur. First, imagining displacement flows mainly to wealthy distant states: most people who cross a border stay in neighbouring low- or middle-income countries. Second, equating displaced people with camp residents: most live in cities and towns, often unregistered. Third, summing overlapping categories into a forced total: internally displaced people, refugees, asylum-seekers and other people in need of protection overlap in published components. Fourth, using 'climate refugee' as a legal category: no such status exists in the 1951 Convention, however real climate-linked movement is. Name the category, the registering authority, the date and the place of presence.",
+     "text": "Four errors recur. First, imagining displacement flows mainly to wealthy distant states: the neighbouring-country share and the low- and middle-income share are separate margins; their overlap cannot be derived from the two shares alone. Second, equating displaced people with camp residents: most live in cities and towns, often unregistered. Third, summing overlapping categories into a forced total: internally displaced people, refugees, asylum-seekers and other people in need of protection overlap in published components. Fourth, using 'climate refugee' as a legal category: no such status exists in the 1951 Convention, however real climate-linked movement is. Name the category, the registering authority, the date and the place of presence.",
      "takeaway": "Categories carry rights and data systems; most displaced people are in cities and neighbouring states, not camps.",
      "sourceRefs": [
       "weeks-2020"
@@ -4136,8 +4133,8 @@
      "id": "forced-displacement-2024",
      "title": "Forcibly displaced people present in selected countries, end-2024 (proportional symbols, not a choropleth)",
      "kind": "diagram",
-     "dataSource": "Natural Earth 1:110m base; UNHCR Refugee Population Statistics Database (the database behind Global Trends: Forced Displacement in 2024), end-2024 country-of-asylum records accessed December 2026; IDMC GRID 2025 for the global internally displaced total in the chart note",
-     "license": "Natural Earth public domain (base geometry); UNHCR Refugee Population Statistics Database CC BY 4.0 with attribution to UNHCR and changes indicated (country values here are sums of the published categories, as stated in the normalization); IDMC GRID 2025 global total cited as a published factual value",
+     "dataSource": "Natural Earth 110m base; UNHCR Refugee Population Statistics Database (the database behind Global Trends: Forced Displacement in 2024), end-2024 country-of-asylum records accessed December 2026; IDMC GRID 2025 for the global internally displaced total in the chart note",
+     "license": "Natural Earth public domain (base geometry); UNHCR Refugee Population Statistics Database CC BY 4.0 with attribution to UNHCR and changes indicated (country values here are sums of the published categories, as stated in the normalization); IDMC GRID 2025 global total cited as a published factual value; course-drawn schematic overlay (dashed claim/control lines, hatching and Crimea fill override) is original work for this course, not taken from a separate geometry dataset.",
      "attribution": "Base geometry: Natural Earth (public domain). Data: UNHCR Refugee Population Statistics Database, end-2024 (CC BY 4.0; attribution: UNHCR; changes: refugee, asylum-seeker, other-people-in-need-of-international-protection and IDP-of-concern categories summed per country of presence and rounded to two decimals in millions). Global totals: UNHCR. Global Trends: Forced Displacement in 2024 (June 2025; 123.2 million forcibly displaced at end-2024; registration-based, unregistered displacement undercounted).; Internal Displacement Monitoring Centre. Global Report on Internal Displacement 2025 (2024 data; conflict/violence and disaster displacement, stock and movements distinguished).",
      "projection": "Equal Earth (equal-area), centred on 10°E",
      "normalization": "Symbol area proportional to people present at end-2024. Only the Democratic Republic of the Congo label separates internally displaced people (about 6.9 million) from refugees and asylum-seekers (about 0.5 million); the other labels combine the published categories and must not be read as either group alone. Symbol size is not a share of national population.",
@@ -4145,7 +4142,7 @@
      "claim": "Absolute numbers present at end-2024 are shown by proportional symbols and direct labels. The internal-versus-cross-border split is stated only for the Democratic Republic of the Congo, the one selected country whose published categories are separated here; for the other countries the label is the combined total present, and country area does not encode the count.",
      "highlightRegions": [
       "Sudan",
-      "Democratic Republic of the Congo",
+      "Dem. Rep. Congo",
       "Colombia",
       "Syria",
       "Ukraine",
@@ -4159,67 +4156,69 @@
        "label": "Sudan",
        "value": 12.4,
        "unit": "million forcibly displaced people present, end-2024",
-       "sourceRef": "unhcr-global-trends-2024"
+       "sourceRef": "unhcr-rps-database-2024"
       },
       {
        "label": "Colombia",
        "value": 9.84,
        "unit": "million forcibly displaced people present, end-2024",
-       "sourceRef": "unhcr-global-trends-2024"
+       "sourceRef": "unhcr-rps-database-2024"
       },
       {
        "label": "Syria",
        "value": 7.43,
        "unit": "million forcibly displaced people present, end-2024",
-       "sourceRef": "unhcr-global-trends-2024"
+       "sourceRef": "unhcr-rps-database-2024"
       },
       {
        "label": "Ukraine",
        "value": 3.67,
        "unit": "million forcibly displaced people present, end-2024",
-       "sourceRef": "unhcr-global-trends-2024"
+       "sourceRef": "unhcr-rps-database-2024"
       },
       {
        "label": "Türkiye",
        "value": 3.09,
        "unit": "million forcibly displaced people present, end-2024",
-       "sourceRef": "unhcr-global-trends-2024"
+       "sourceRef": "unhcr-rps-database-2024"
       },
       {
        "label": "Chad",
        "value": 1.51,
        "unit": "million forcibly displaced people present, end-2024",
-       "sourceRef": "unhcr-global-trends-2024"
+       "sourceRef": "unhcr-rps-database-2024"
       },
       {
        "label": "Bangladesh",
        "value": 1.01,
        "unit": "million forcibly displaced people present, end-2024",
-       "sourceRef": "unhcr-global-trends-2024"
+       "sourceRef": "unhcr-rps-database-2024"
       },
       {
        "label": "Lebanon",
        "value": 0.89,
        "unit": "million forcibly displaced people present, end-2024",
-       "sourceRef": "unhcr-global-trends-2024"
+       "sourceRef": "unhcr-rps-database-2024"
       },
       {
        "label": "Democratic Republic of the Congo",
        "value": 7.4,
        "unit": "million forcibly displaced people present, end-2024 approx. (about 6.9m conflict IDPs plus about 0.5m refugees/asylum-seekers)",
-       "sourceRef": "unhcr-global-trends-2024"
+       "sourceRef": "unhcr-rps-database-2024"
       }
      ],
      "chartNote": "Absolute counts are encoded by symbol area and labels, not by shading country polygons. Internally displaced people remain inside their own country; only cross-border groups are hosted elsewhere. Rounded global components overlap—notably internally displaced Palestine refugees in Gaza counted once in the 123.2 million total—so components should not be summed mechanically.",
      "displayNames": {
-      "Turkey": "Türkiye"
+      "Turkey": "Türkiye",
+      "Dem. Rep. Congo": "Democratic Republic of the Congo"
      },
-     "boundaryNote": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill does not extend across it) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea and the four claimed oblasts take Ukraine's fill and highlight, never Russia's. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
+     "boundaryNote": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
      "altText": "Proportional-symbol diagram, not a choropleth, of forcibly displaced people present in selected countries at end-2024. Sudan 12.4 million, Colombia 9.84 million, Syria 7.43 million, Democratic Republic of the Congo about 7.4 million (about 6.9 million conflict internally displaced people plus about 0.5 million refugees and asylum-seekers), Ukraine 3.67 million, Türkiye 3.09 million, Chad 1.51 million, Bangladesh 1.01 million and Lebanon 0.89 million. People displaced inside their own country are present there, not hosted by another state.",
      "sourceRefs": [
       "unhcr-global-trends-2024",
       "idmc-grid-2025",
-      "naturalearth"
+      "naturalearth",
+      "unhcr-rps-database-2024"
      ],
      "pointMarkers": [
       "Lebanon"
@@ -4229,13 +4228,13 @@
      "id": "displacement-origins",
      "title": "Largest displaced populations by origin and recorded host countries, end-2024",
      "kind": "flow",
-     "dataSource": "Natural Earth 1:110m base; UNHCR Refugee Population Statistics Database (the database behind Global Trends: Forced Displacement in 2024), end-2024 country-of-origin by country-of-asylum records accessed December 2026, for the ten origin-host pairs drawn here",
-     "license": "Natural Earth public domain (base geometry); UNHCR Refugee Population Statistics Database CC BY 4.0 with attribution to UNHCR and changes indicated (pair values here sum the published refugee, asylum-seeker and other-people-in-need-of-international-protection categories)",
+     "dataSource": "Natural Earth 110m base; UNHCR Refugee Population Statistics Database (the database behind Global Trends: Forced Displacement in 2024), end-2024 country-of-origin by country-of-asylum records accessed December 2026, for the ten origin-host pairs drawn here",
+     "license": "Natural Earth public domain (base geometry); UNHCR Refugee Population Statistics Database CC BY 4.0 with attribution to UNHCR and changes indicated (pair values here sum the published refugee, asylum-seeker and other-people-in-need-of-international-protection categories); course-drawn schematic overlay (dashed claim/control lines, hatching and Crimea fill override) is original work for this course, not taken from a separate geometry dataset.",
      "attribution": "Base geometry: Natural Earth (public domain). Data: UNHCR Refugee Population Statistics Database, end-2024 (CC BY 4.0; attribution: UNHCR; changes: categories summed per origin-host pair and rounded to two decimals in millions); UNHCR. Global Trends: Forced Displacement in 2024 (June 2025; 123.2 million forcibly displaced at end-2024; registration-based, unregistered displacement undercounted).",
      "projection": "Equal Earth (equal-area), centred on 10°E",
      "normalization": "Displaced stock by origin and recorded host country at end-2024, in millions: refugees + asylum-seekers + other people in need of international protection from the origin country recorded in the country of presence. Two leading recorded hosts are drawn per origin; this is a selection, not every host, and internally displaced people (who have not crossed a border) are not in these arcs. Stocks present at end-2024, not annual flows. Arc width is schematic and does not encode the stock; magnitudes are in the chart values",
      "classBreaks": "No numeric class breaks; arc widths are schematic and equal, magnitudes read from chart values. Legend states stocks are not annual flows, two leading recorded hosts per origin are drawn, and missing data is never shown as zero.",
-     "claim": "Sudanese, Syrian, Afghan, Ukrainian and Venezuelan displacement is recorded mainly in neighbouring and nearby host states; arcs show two leading recorded hosts per origin at end-2024.",
+     "claim": "Sudanese, Syrian, Afghan, Ukrainian and Venezuelan arcs show the two leading recorded hosts per origin at end-2024; this selection does not by itself give the share of each origin’s displaced people in neighbouring states.",
      "highlightRegions": [
       "Sudan",
       "Chad",
@@ -4258,72 +4257,73 @@
        "label": "Sudan -> Chad",
        "value": 1.11,
        "unit": "million displaced people from origin recorded in host, end-2024 stock",
-       "sourceRef": "unhcr-global-trends-2024"
+       "sourceRef": "unhcr-rps-database-2024"
       },
       {
        "label": "Sudan -> Egypt",
        "value": 0.6,
        "unit": "million displaced people from origin recorded in host, end-2024 stock",
-       "sourceRef": "unhcr-global-trends-2024"
+       "sourceRef": "unhcr-rps-database-2024"
       },
       {
        "label": "Syria -> Turkey",
        "value": 2.9,
        "unit": "million displaced people from origin recorded in host, end-2024 stock",
-       "sourceRef": "unhcr-global-trends-2024"
+       "sourceRef": "unhcr-rps-database-2024"
       },
       {
        "label": "Syria -> Lebanon",
        "value": 0.76,
        "unit": "million displaced people from origin recorded in host, end-2024 stock",
-       "sourceRef": "unhcr-global-trends-2024"
+       "sourceRef": "unhcr-rps-database-2024"
       },
       {
        "label": "Afghanistan -> Iran",
        "value": 3.48,
        "unit": "million displaced people from origin recorded in host, end-2024 stock",
-       "sourceRef": "unhcr-global-trends-2024"
+       "sourceRef": "unhcr-rps-database-2024"
       },
       {
        "label": "Afghanistan -> Pakistan",
        "value": 1.76,
        "unit": "million displaced people from origin recorded in host, end-2024 stock",
-       "sourceRef": "unhcr-global-trends-2024"
+       "sourceRef": "unhcr-rps-database-2024"
       },
       {
        "label": "Ukraine -> Germany",
        "value": 1.21,
        "unit": "million displaced people from origin recorded in host, end-2024 stock",
-       "sourceRef": "unhcr-global-trends-2024"
+       "sourceRef": "unhcr-rps-database-2024"
       },
       {
        "label": "Ukraine -> Poland",
        "value": 0.99,
        "unit": "million displaced people from origin recorded in host, end-2024 stock",
-       "sourceRef": "unhcr-global-trends-2024"
+       "sourceRef": "unhcr-rps-database-2024"
       },
       {
        "label": "Venezuela -> Colombia",
        "value": 2.81,
        "unit": "million displaced people from origin recorded in host, end-2024 stock",
-       "sourceRef": "unhcr-global-trends-2024"
+       "sourceRef": "unhcr-rps-database-2024"
       },
       {
        "label": "Venezuela -> Peru",
        "value": 1.66,
        "unit": "million displaced people from origin recorded in host, end-2024 stock",
-       "sourceRef": "unhcr-global-trends-2024"
+       "sourceRef": "unhcr-rps-database-2024"
       }
      ],
      "chartNote": "Ten arcs are drawn: two leading recorded hosts for each of the five origins. Values are end-2024 stocks in millions (UNHCR Refugee Population Statistics Database, CC BY 4.0; refugees + asylum-seekers + other people in need of international protection): Afghanistan to Iran 3.48 and to Pakistan 1.76; Syria to Türkiye 2.90 and to Lebanon 0.76; Venezuela to Colombia 2.81 and to Peru 1.66; Sudan to Chad 1.11 and to Egypt 0.60; Ukraine to Germany 1.21 and to Poland 0.99. Arc width is schematic and equal; do not read magnitude from width. Internally displaced people are not in these arcs, other hosts are not drawn, and registration-based recording is incomplete for some origin-host pairs, so absence of an arc is not absence of displacement. For Ukraine, the two hosts drawn are Germany and Poland; UNHCR excluded the roughly 1.2 million Ukrainians recorded in Russia as of mid-2023 from its end-2024 official statistics because that figure had not been updated since June 2023, so Russia is not drawn as an end-2024 host and its absence is a recording decision, not evidence that nobody is there.",
      "displayNames": {
       "Turkey": "Türkiye"
      },
-     "boundaryNote": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill does not extend across it) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea and the four claimed oblasts take Ukraine's fill and highlight, never Russia's. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
+     "boundaryNote": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
      "altText": "Largest displaced populations by origin and recorded host countries, end-2024, drawn as schematic equal-width arcs from origin to host; widths do not encode magnitude. End-2024 stocks in millions (UNHCR Refugee Population Statistics Database, CC BY 4.0): Afghanistan to Iran 3.48, Afghanistan to Pakistan 1.76, Syria to Türkiye 2.90, Syria to Lebanon 0.76, Venezuela to Colombia 2.81, Venezuela to Peru 1.66, Sudan to Chad 1.11, Sudan to Egypt 0.60, Ukraine to Germany 1.21, Ukraine to Poland 0.99. Two leading recorded hosts per origin are drawn; internally displaced people and other hosts are not shown. Chart values: Sudan -> Chad: 1.11 million displaced people from origin recorded in host, end-2024 stock; Sudan -> Egypt: 0.6 million displaced people from origin recorded in host, end-2024 stock; Syria -> Türkiye: 2.9 million displaced people from origin recorded in host, end-2024 stock; Syria -> Lebanon: 0.76 million displaced people from origin recorded in host, end-2024 stock; Afghanistan -> Iran: 3.48 million displaced people from origin recorded in host, end-2024 stock; Afghanistan -> Pakistan: 1.76 million displaced people from origin recorded in host, end-2024 stock; Ukraine -> Germany: 1.21 million displaced people from origin recorded in host, end-2024 stock; Ukraine -> Poland: 0.99 million displaced people from origin recorded in host, end-2024 stock; Venezuela -> Colombia: 2.81 million displaced people from origin recorded in host, end-2024 stock; Venezuela -> Peru: 1.66 million displaced people from origin recorded in host, end-2024 stock. For Ukraine, the two hosts drawn are Germany and Poland; UNHCR excluded the roughly 1.2 million Ukrainians recorded in Russia as of mid-2023 from its end-2024 official statistics because that figure had not been updated since June 2023, so Russia is not drawn as an end-2024 host and its absence is a recording decision, not evidence that nobody is there.",
      "sourceRefs": [
       "unhcr-global-trends-2024",
-      "naturalearth"
+      "naturalearth",
+      "unhcr-rps-database-2024"
      ],
      "pointMarkers": [
       "Lebanon"
@@ -4408,12 +4408,12 @@
      "options": [
       "Refugees under UNHCR mandate",
       "Asylum-seekers awaiting decisions",
-      "Stateless people without nationality",
-      "Internally displaced people"
+      "Internally displaced people",
+      "Stateless people without nationality"
      ],
-     "answerIndex": 3,
+     "answerIndex": 2,
      "explanation": "73.5 million IDPs from conflict/violence at end-2024.",
-     "claimRef": "categories-are-legal-geographies",
+     "claimRef": "forced-displacement-refugees:categories-are-legal-geographies",
      "mapRef": null,
      "sourceRefs": [
       "unhcr-global-trends-2024"
@@ -4423,13 +4423,13 @@
      "question": "At end-2024, about 73% of refugees were in low- and middle-income countries and about two-thirds were in neighbouring countries. Those two shares establish that:",
      "options": [
       "Most refugees were in neighbouring low/middle-income countries",
-      "Each margin separately describes where most refugees were",
       "Neighbouring countries hosted most refugees in every region",
-      "Low-income countries hosted most refugees"
+      "Low-income countries hosted most refugees",
+      "Each margin separately describes where most refugees were"
      ],
-     "answerIndex": 1,
+     "answerIndex": 3,
      "explanation": "Each percentage is a separate margin. Their overlap (neighbouring and low/middle-income together) cannot be derived from the two margins alone; it needs the cross-tabulation.",
-     "claimRef": "where-displacement-concentrates",
+     "claimRef": "forced-displacement-refugees:where-displacement-concentrates",
      "mapRef": null,
      "sourceRefs": [
       "unhcr-global-trends-2024"
@@ -4439,29 +4439,29 @@
      "question": "An IDP differs from a refugee because the IDP:",
      "options": [
       "Has not left their home district yet",
-      "Lacks any recognized nationality",
       "Has not crossed an international border",
+      "Lacks any recognized nationality",
       "Awaits a decision on a protection claim"
      ],
-     "answerIndex": 2,
+     "answerIndex": 1,
      "explanation": "Border crossing is the legal-geographic dividing line.",
-     "claimRef": "categories-are-legal-geographies",
+     "claimRef": "forced-displacement-refugees:categories-are-legal-geographies",
      "mapRef": null,
      "sourceRefs": [
       "unhcr-global-trends-2024"
      ]
     },
     {
-     "question": "Urban displaced people are undercounted mainly because they:",
+     "question": "Urban displaced people are undercounted mainly because which two mechanisms operate together?",
      "options": [
-      "Are dispersed and may avoid registration",
-      "Move frequently between districts and cities",
-      "Avoid contact with registration authorities",
-      "Live in informal settlements outside camp systems"
+      "Frequent movement and residence in informal settlements",
+      "Dispersion across neighbourhoods and informal settlement residence",
+      "Dispersion across neighbourhoods and avoidance of registration",
+      "Avoidance of registration and frequent movement"
      ],
-     "answerIndex": 0,
-     "explanation": "Dispersion and registration avoidance bias counts downward.",
-     "claimRef": "data-limits-registration-invisibility-double-counting",
+     "answerIndex": 2,
+     "explanation": "Dispersion makes people hard to find and registration avoidance makes them hard to count; the two mechanisms together bias urban counts downward.",
+     "claimRef": "forced-displacement-refugees:data-limits-registration-invisibility-double-counting",
      "mapRef": null,
      "sourceRefs": [
       "unhcr-global-trends-2024"
@@ -4470,14 +4470,14 @@
     {
      "question": "About 188,800 people were resettled in 2024 while tens of millions were forcibly displaced. Comparing those two numbers establishes that resettlement reached:",
      "options": [
-      "A small fraction of the total forcibly displaced population",
       "A small fraction of assessed resettlement need",
+      "A small fraction of the total forcibly displaced population",
       "Most people assessed as needing resettlement",
       "No one outside neighbouring countries"
      ],
-     "answerIndex": 0,
+     "answerIndex": 1,
      "explanation": "The comparison is with the total displaced stock. Assessed resettlement need is a different, smaller denominator, so the share of need met cannot be read from this comparison alone.",
-     "claimRef": "protraction-return-and-durable-solutions",
+     "claimRef": "forced-displacement-refugees:protraction-return-and-durable-solutions",
      "mapRef": null,
      "sourceRefs": [
       "unhcr-global-trends-2024"
@@ -4487,45 +4487,45 @@
      "question": "Labelling theory (Zetter) warns that categories:",
      "options": [
       "Are fixed by international law forever",
-      "Merely describe pre-existing natural population groups",
       "Allocate rights and visibility as policy acts",
+      "Merely describe pre-existing natural population groups",
       "Matter only for statistical publications"
      ],
-     "answerIndex": 2,
+     "answerIndex": 1,
      "explanation": "How people are labelled decides assistance and rights.",
-     "claimRef": "categories-are-legal-geographies",
+     "claimRef": "forced-displacement-refugees:categories-are-legal-geographies",
      "mapRef": null,
      "sourceRefs": [
       "zetter-2007"
      ]
     },
     {
-     "question": "Disaster displacement figures require care because they:",
+     "question": "Why does duration matter when comparing disaster-displacement stocks between countries?",
      "options": [
-      "Count people who cross international borders",
-      "Mix short evacuations with long displacement",
-      "Combine national registers with differing definitions",
-      "Exclude flood-related movement from totals"
+      "Short evacuations and long displacement are mixed in one stock",
+      "Flood-related movement is excluded from the totals",
+      "National registers use differing definitions of displacement",
+      "Only cross-border movement is counted in the stock"
      ],
-     "answerIndex": 1,
-     "explanation": "IDMC disaster stock combines durations and sources of varying quality.",
-     "claimRef": "data-limits-registration-invisibility-double-counting",
+     "answerIndex": 0,
+     "explanation": "A stock that mixes brief evacuations with long displacement is not comparable with one dominated by either; duration composition must be stated. Definition differences are a separate comparability problem.",
+     "claimRef": "forced-displacement-refugees:data-limits-registration-invisibility-double-counting",
      "mapRef": null,
      "sourceRefs": [
       "idmc-grid-2025"
      ]
     },
     {
-     "question": "A government announces returns are safe. The geographic standard is to:",
+     "question": "A government announces returns to a district are safe. Which reporting standard is geographic?",
      "options": [
+      "Count border crossings and deregistration as durable solutions",
       "Accept the announcement and count crossings as durable returns",
-      "Count border crossings and deregistration as durable solutions, dated",
-      "Reject return and treat every district as equally unsafe",
-      "Report the claim alongside dated conditions data and displaced people's own assessments"
+      "Treat every district as equally unsafe regardless of evidence",
+      "Report the claim with dated conditions data and displaced people’s assessments"
      ],
      "answerIndex": 3,
-     "explanation": "Attribution plus conditions evidence; returns can produce secondary displacement.",
-     "claimRef": "protraction-return-and-durable-solutions",
+     "explanation": "Attribution plus dated conditions evidence and displaced people’s own assessments; crossings alone do not establish durable return.",
+     "claimRef": "forced-displacement-refugees:protraction-return-and-durable-solutions",
      "mapRef": null,
      "sourceRefs": [
       "unhcr-global-trends-2024"
@@ -4580,7 +4580,7 @@
     {
      "id": "weeks-2020",
      "citation": "Weeks, J.R. Population: An Introduction to Concepts and Issues, 13th ed., Cengage, 2020 (©2021).",
-     "locator": "Background treatment of forced displacement categories, hosts and durable solutions; no chapter or page pinpoint is claimed for this background record, and dated figures rest on the data sources named with each figure.",
+     "locator": "General treatment of forced displacement categories, hosts and durable solutions; cited for general concepts and methods, while dated figures and named cases rest on the data sources named with each figure.",
      "vintage": "2020"
     },
     {
@@ -4603,9 +4603,15 @@
     },
     {
      "id": "naturalearth",
-     "citation": "Natural Earth, 1:110m Admin-0 countries and cultural/physical vectors, version 5.1.2 (public domain).",
+     "citation": "Natural Earth, 110m Admin 0 Countries (ne_110m_admin_0_countries), public domain; dataset version not recorded in the source record.",
      "locator": "Admin-0 country polygons and point-marker locations used as basemap geometry; display names and contested-status treatment follow the boundary note.",
-     "vintage": "Version 5.1.2"
+     "vintage": "Version not recorded"
+    },
+    {
+     "id": "unhcr-rps-database-2024",
+     "citation": "UNHCR. Refugee Population Statistics Database, end-2024 records (accessed December 2026), CC BY 4.0 with attribution to UNHCR.",
+     "locator": "Country-of-asylum and country-of-origin by country-of-asylum records at end-2024. Country totals sum refugees, asylum-seekers, other people in need of international protection and IDPs of concern where stated; origin–host pairs sum refugees, asylum-seekers and other people in need of international protection. Values rounded to two decimals in millions; missing or unregistered displacement is not imputed.",
+     "vintage": "end-2024"
     }
    ],
    "commonErrors": [
@@ -4756,7 +4762,7 @@
     },
     {
      "heading": "Pronatalist policy geography",
-     "text": "Governments facing low fertility and ageing — South Korea, Japan, China, Singapore, Hungary, Poland, Italy, Spain, Russia among them — deploy child allowances, parental leave, subsidized childcare and housing, tax breaks and public campaigns. Pronatalist measures in the cases discussed here are associated with small effects on period fertility, often tempo (births brought forward) rather than completed family size, with childcare availability and job security showing more consistent associations than cash alone; stated ambitions can exceed measured effects, and that gap is itself the finding to report. China's shift from one-child limits to two- and then three-child policies, with births continuing to fall, is the largest-scale demonstration that removing restrictions does not restore earlier fertility when housing, education costs and norms have changed. Attribution discipline: name the programme, population, period and evaluation design before generalizing about 'pronatalism'.",
+     "text": "Governments facing low fertility and ageing — South Korea, Japan, China, Singapore, Hungary, Poland, Italy, Spain, Russia among them — deploy child allowances, parental leave, subsidized childcare and housing, tax breaks and public campaigns. In the cases discussed here, the measured association of pronatalist measures with period fertility is small and often tempo (births brought forward) rather than completed family size — a summary of case outcomes, not a pooled evaluation estimate — with childcare availability and job security showing more consistent associations than cash alone; stated ambitions can exceed measured effects, and that gap is itself the finding to report. China's shift from one-child limits to two- and then three-child policies, with births continuing to fall, is the largest-scale demonstration that removing restrictions does not restore earlier fertility when housing, education costs and norms have changed. Attribution discipline: name the programme, population, period and evaluation design before generalizing about 'pronatalism'.",
      "takeaway": "Pronatalist tools show modest, often tempo effects; stated aims exceed measured outcomes.",
      "sourceRefs": [
       "weeks-2020",
@@ -4765,7 +4771,7 @@
     },
     {
      "heading": "Family planning and antinatalist history, handled carefully",
-     "text": "Voluntary family-planning programmes — contraceptive supply, maternal and child health, girls' education — are associated in the literature with faster fertility decline where demand exists, from Bangladesh and Iran to Rwanda and Ethiopia, and are defended by agencies and governments on health and rights grounds. Coercive antinatalist episodes — China's one-child policy enforcement, India's Emergency-era sterilization campaign, Peru's 1990s programme — are documented by historians and demographers with lasting demographic and ethical consequences, including sex-ratio distortion and distrust of services. The geographic standard is to distinguish voluntary services from coercion in every case, attribute claims about effects, and report who bore costs. Present-day policy debates in high-fertility settings centre on unmet need for contraception, adolescent childbearing (4.7 million babies born to mothers under 18 in 2024, per UN DESA) and service reach in rural and conflict-affected areas, not on numerical targets imposed from outside.",
+     "text": "Voluntary family-planning programmes — contraceptive supply, maternal and child health, girls' education — are associated in the literature with faster fertility decline where demand exists, from Bangladesh and Iran to Rwanda and Ethiopia in programme histories, and are justified by their providers on health and rights grounds, a stated rationale distinct from measured fertility effects. Coercive antinatalist episodes — China's one-child policy enforcement, India's Emergency-era sterilization campaign, Peru's 1990s programme — are documented by historians and demographers with lasting demographic and ethical consequences, including sex-ratio distortion and distrust of services. The geographic standard is to distinguish voluntary services from coercion in every case, attribute claims about effects, and report who bore costs. Present-day policy debates in high-fertility settings centre on unmet need for contraception, adolescent childbearing (4.7 million babies born to mothers under 18 in 2024, per UN DESA) and service reach in rural and conflict-affected areas, not on numerical targets imposed from outside.",
      "takeaway": "Voluntary services and coercive programmes are different histories; never merge them.",
      "sourceRefs": [
       "weeks-2020",
@@ -4783,7 +4789,7 @@
     },
     {
      "heading": "Common errors",
-     "text": "Four errors recur. First, citing projections as predictions without variant or vintage: editions and assumptions move the 2100 total by billions. Second, ignoring momentum in school and pension planning: pension cohorts twenty years ahead are largely already born, while most children who will need classrooms in twenty years are not yet born. Third, merging voluntary family planning with coercive programmes: their mechanisms, ethics and documented effects differ. Fourth, reporting pronatalist aims as measured effects: evaluations most consistently find small, often tempo-only fertility responses. State the variant, the vintage, the assumption that does the work and the uncertainty interval.",
+     "text": "Four errors recur. First, citing projections as predictions without variant or vintage: editions and assumptions move the 2100 total by billions. Second, ignoring momentum in school and pension planning: pension cohorts twenty years ahead are largely already born, while most children who will need classrooms in twenty years are not yet born. Third, merging voluntary family planning with coercive programmes: their mechanisms, ethics and documented effects differ. Fourth, reporting pronatalist aims as measured effects: case outcomes most consistently show small, often tempo-only fertility responses. State the variant, the vintage, the assumption that does the work and the uncertainty interval.",
      "takeaway": "A projection is arithmetic under assumptions; cite variant, vintage and interval, or do not cite the number.",
      "sourceRefs": [
       "weeks-2020"
@@ -4923,8 +4929,8 @@
      "id": "growth-shrinkage-map",
      "title": "Projected population change 2024–2054 in six labelled countries (medium variant)",
      "kind": "choropleth",
-     "dataSource": "Natural Earth 1:110m base, joined on country name as labelled; UN DESA World Population Prospects 2024, medium variant: total population 2024 and projected total population 2054 for the six labelled countries, percent change computed from those two totals",
-     "license": "Natural Earth public domain (base geometry); UN DESA World Population Prospects 2024 CC BY 3.0 IGO with attribution (percent changes computed here from the published 2024 and 2054 medium-variant totals)",
+     "dataSource": "Natural Earth 110m base, joined on country name as labelled; UN DESA World Population Prospects 2024, medium variant: total population 2024 and projected total population 2054 for the six labelled countries, percent change computed from those two totals",
+     "license": "Natural Earth public domain (base geometry); UN DESA World Population Prospects 2024 CC BY 3.0 IGO with attribution (percent changes computed here from the published 2024 and 2054 medium-variant totals); course-drawn schematic overlay (dashed claim/control lines, hatching and Crimea fill override) is original work for this course, not taken from a separate geometry dataset.",
      "attribution": "Base geometry: Natural Earth (public domain). Data: UN DESA Population Division. World Population Prospects 2024: Summary of Results and database (estimates 1950–2023, projections to 2100; built from censuses, vital registration and surveys, modelled where registration is weak), CC BY 3.0 IGO. Percent change 2024-2054 computed from the medium-variant totals.",
      "projection": "Equal Earth (equal-area), centred on 10°E",
      "normalization": "Projected percent change 2024–2054, medium variant, for six labelled countries, shown with a diverging scheme centred on zero: one hue family for growth, a contrasting family for shrinkage. Within the single shrinkage class, differences among China, Italy and Japan must be read from the labels, not from shade.",
@@ -4932,7 +4938,7 @@
      "claim": "Among the six countries labelled, projected change 2024–2054 is growth in the Democratic Republic of the Congo, Nigeria and Pakistan and shrinkage in China, Japan and Italy; unshaded countries have no value shown in this figure.",
      "highlightRegions": [
       "Nigeria",
-      "Democratic Republic of the Congo",
+      "Dem. Rep. Congo",
       "Pakistan",
       "China",
       "Japan",
@@ -4977,12 +4983,15 @@
       }
      ],
      "chartNote": "Shading covers the six labelled countries only; other countries are unshaded because they are outside this comparison, not because their population is unchanged or unestimated. Percent change 2024-2054, medium variant (UN DESA WPP 2024, CC BY 3.0 IGO; computed from the 2024 and 2054 totals): Democratic Republic of the Congo +117.3%, Nigeria +61.7%, Pakistan +55.0%, China −14.4%, Italy −15.3%, Japan −17.2%. The three shrinking countries share one class, so their ordering is read from these labels.",
-     "boundaryNote": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill does not extend across it) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea and the four claimed oblasts take Ukraine's fill and highlight, never Russia's. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
+     "boundaryNote": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
      "altText": "Projected population change 2024–2054 for six labelled countries (medium variant). Among these six, the Democratic Republic of the Congo (+117.3%), Nigeria (+61.7%) and Pakistan (+55.0%) grow, while Japan (−17.2%), Italy (−15.3%) and China (−14.4%) shrink; six countries cannot show a continental pattern. Other countries are unshaded because they are outside this comparison, not because their change is zero or no estimate exists. Growth and shrinkage use contrasting hues centred on zero.",
      "sourceRefs": [
       "un-desa-wpp-2024",
       "naturalearth"
-     ]
+     ],
+     "displayNames": {
+      "Dem. Rep. Congo": "Democratic Republic of the Congo"
+     }
     }
    ],
    "cards": [
@@ -5061,14 +5070,14 @@
     {
      "question": "A population projection is best described as:",
      "options": [
+      "A census extended by simple trend",
       "Arithmetic under explicit assumptions",
-      "A government target for population size",
       "A prediction of the certain future",
-      "A census extended by simple trend"
+      "A government target for population size"
      ],
-     "answerIndex": 0,
+     "answerIndex": 1,
      "explanation": "Variants show what assumptions imply; they are not forecasts of fate.",
-     "claimRef": "using-projections-well",
+     "claimRef": "population-projections-policy:using-projections-well",
      "mapRef": null,
      "sourceRefs": [
       "un-desa-wpp-2024"
@@ -5077,14 +5086,14 @@
     {
      "question": "The 2024 medium variant peaks near 10.3 billion in the mid-2080s instead of growing through 2100 because:",
      "options": [
+      "Fertility falls below replacement in more regions as momentum fades",
       "Mortality is projected to rise sharply in most regions after 2050",
       "International migration between countries is assumed to stop entirely",
-      "The 2024 base population was revised down to about 6 billion people",
-      "Below-replacement fertility spreads while population momentum from young age structures fades"
+      "The 2024 base population was revised down to about 6 billion"
      ],
-     "answerIndex": 3,
-     "explanation": "Fertility falls below replacement in more regions while the momentum from young age structures fades, so growth slows, peaks near 10.3 billion in the mid-2080s, and then declines to about 10.2 billion by 2100.",
-     "claimRef": "reading-un-desa-variants-and-uncertainty",
+     "answerIndex": 0,
+     "explanation": "Below-replacement fertility spreads while momentum from young age structures fades, so growth slows, peaks near 10.3 billion in the mid-2080s, then declines.",
+     "claimRef": "population-projections-policy:reading-un-desa-variants-and-uncertainty",
      "mapRef": null,
      "sourceRefs": [
       "un-desa-wpp-2024"
@@ -5093,14 +5102,14 @@
     {
      "question": "Population momentum means growth continues after replacement fertility because:",
      "options": [
-      "Fertility rebounds above replacement",
-      "Mortality keeps falling at older ages",
+      "Migration adds people every year",
       "Large young cohorts enter reproductive ages",
-      "Migration adds people every year"
+      "Fertility rebounds above replacement",
+      "Mortality keeps falling at older ages"
      ],
-     "answerIndex": 2,
+     "answerIndex": 1,
      "explanation": "Age structure carries past high fertility forward for decades.",
-     "claimRef": "cohort-component-method-preview",
+     "claimRef": "population-projections-policy:cohort-component-method-preview",
      "mapRef": null,
      "sourceRefs": [
       "weeks-2020"
@@ -5110,45 +5119,45 @@
      "question": "Long-run projected size is most sensitive to assumptions about:",
      "options": [
       "Mortality at the oldest ages only",
-      "Fertility levels over coming decades",
+      "The exact census reference date",
       "Internal migration between districts",
-      "The exact census reference date"
+      "Fertility levels over coming decades"
      ],
-     "answerIndex": 1,
+     "answerIndex": 3,
      "explanation": "Half-child variant differences compound into billions by 2100.",
-     "claimRef": "cohort-component-method-preview",
+     "claimRef": "population-projections-policy:cohort-component-method-preview",
      "mapRef": null,
      "sourceRefs": [
       "lutz-2001"
      ]
     },
     {
-     "question": "Pronatalist evaluations most consistently find:",
+     "question": "In the pronatalist cases discussed in this unit, measured outcomes most consistently show:",
      "options": [
+      "Small, often tempo-only fertility responses",
       "Effects only where cash payments are largest",
-      "Small, often tempo-only fertility effects",
-      "No measurable effect of any programme",
+      "No measurable response in any case discussed",
       "Large rises in completed family size"
      ],
-     "answerIndex": 1,
-     "explanation": "Childcare and job security associate more consistently than cash alone.",
-     "claimRef": "pronatalist-policy-geography",
+     "answerIndex": 0,
+     "explanation": "Case outcomes show small, often tempo-only responses; childcare availability and job security associate more consistently than cash alone. This summarises the cases discussed, not a pooled evaluation.",
+     "claimRef": "population-projections-policy:pronatalist-policy-geography",
      "mapRef": null,
      "sourceRefs": [
       "weeks-2020"
      ]
     },
     {
-     "question": "Citing 'the' 2100 population without variant or vintage fails because:",
+     "question": "Within WPP 2024, citing “the” 2100 population without naming a variant fails because:",
      "options": [
-      "National agencies classify the total by income group",
+      "Fertility assumptions move the 2100 total materially",
       "Population cannot be projected beyond 2050",
-      "Editions and assumptions move the total materially",
-      "Variants are published only for large countries"
+      "Variants are published only for large countries",
+      "National agencies classify the total by income group"
      ],
-     "answerIndex": 2,
-     "explanation": "WPP 2024 put the 2100 total about 700 million (6%) below what had been anticipated a decade earlier, in the 2013-era projections discussed in its summary—not below the immediately preceding edition.",
-     "claimRef": "reading-un-desa-variants-and-uncertainty",
+     "answerIndex": 0,
+     "explanation": "The high- and low-fertility variants in the same edition give materially different 2100 totals; variant and vintage must both be named.",
+     "claimRef": "population-projections-policy:reading-un-desa-variants-and-uncertainty",
      "mapRef": "world-projection-variants",
      "sourceRefs": [
       "un-desa-wpp-2024"
@@ -5157,14 +5166,14 @@
     {
      "question": "Locked-in planning certainty is greatest for:",
      "options": [
-      "Mortality from future pandemics",
       "Fertility choices of unborn generations",
-      "Migration policy thirty years from now",
-      "School and pension cohorts already born"
+      "Mortality from future pandemics",
+      "School and pension cohorts already born",
+      "Migration policy thirty years from now"
      ],
-     "answerIndex": 3,
+     "answerIndex": 2,
      "explanation": "Cohort arithmetic over 5–15 years has narrow uncertainty.",
-     "claimRef": "momentum-and-the-geography-of-locked-in-change",
+     "claimRef": "population-projections-policy:momentum-and-the-geography-of-locked-in-change",
      "mapRef": null,
      "sourceRefs": [
       "un-desa-wpp-2024"
@@ -5173,14 +5182,14 @@
     {
      "question": "Distinguishing voluntary family planning from coercive programmes matters because:",
      "options": [
+      "Voluntary services affect completed family size more than timing",
       "Their mechanisms, ethics and documented effects differ",
       "Voluntary services affect timing more than completed family size",
-      "Coercive episodes were concentrated in a few programmes",
-      "Voluntary services affect completed family size more than timing"
+      "Coercive episodes were concentrated in a few programmes"
      ],
-     "answerIndex": 0,
+     "answerIndex": 1,
      "explanation": "Bangladesh/Iran/Rwanda services vs documented coercive episodes must not merge.",
-     "claimRef": "family-planning-and-antinatalist-history-handled-carefully",
+     "claimRef": "population-projections-policy:family-planning-and-antinatalist-history-handled-carefully",
      "mapRef": null,
      "sourceRefs": [
       "weeks-2020"
@@ -5234,7 +5243,7 @@
     {
      "id": "weeks-2020",
      "citation": "Weeks, J.R. Population: An Introduction to Concepts and Issues, 13th ed., Cengage, 2020 (©2021).",
-     "locator": "Background treatment of population projections, momentum and pronatalist policy; no chapter or page pinpoint is claimed for this background record, and dated figures rest on the data sources named with each figure.",
+     "locator": "General treatment of population projections, momentum and pronatalist policy; cited for general concepts and methods, while dated figures and named cases rest on the data sources named with each figure.",
      "vintage": "2020"
     },
     {
@@ -5252,14 +5261,14 @@
     {
      "id": "gerland-2014",
      "citation": "Gerland, P. et al. 'World population stabilization unlikely this century.' Science 346(6206), 2014.",
-     "locator": "Probabilistic projections; contrast with WPP 2024 revision.",
+     "locator": "Probabilistic projection that world population stabilization was unlikely this century (2014 estimates and uncertainty intervals); later revisions are cited separately where compared.",
      "vintage": "2014"
     },
     {
      "id": "naturalearth",
-     "citation": "Natural Earth, 1:110m Admin-0 countries and cultural/physical vectors, version 5.1.2 (public domain).",
+     "citation": "Natural Earth, 110m Admin 0 Countries (ne_110m_admin_0_countries), public domain; dataset version not recorded in the source record.",
      "locator": "Admin-0 country polygons and point-marker locations used as basemap geometry; display names and contested-status treatment follow the boundary note.",
-     "vintage": "Version 5.1.2"
+     "vintage": "Version not recorded"
     }
    ],
    "commonErrors": [

@@ -77,18 +77,24 @@ places, highlighted polygons under ~10px) render as labelled
 point markers listed in the caption. Chart data renders as
 bars (diverging from zero when values are negative), a single
 value as a labelled stat, and an all-value-1 set as schematic
-categories, never equal bars. Boundary policy A: the 110m
-basemap is a de facto depiction presented following United
-Nations cartographic presentation as the reference, via the
-overlay registry `src/lib/geography/contested.json` (derived
-from the contested geometries the content references).
-Contested-status polygons (Western Sahara, Somaliland,
-Northern Cyprus, Palestine, Taiwan, Kosovo) carry a dashed
-outline and hatching; Somaliland/Northern Cyprus highlights
-follow Somalia/Cyprus, the others never inherit a highlight.
-Dashed schematic claim lines mark the Kashmir Line of Control
-and the Crimea/Donbas claims inside recognised boundaries;
-Antarctic claim sectors are not drawn. Every caption states
+categories, never equal bars. Boundaries follow the single
+spec in `~/workspace/geography-site/build/boundary-spec.md`
+(gate: `build/boundary-gate.py`): the 110m basemap is a Natural
+Earth de facto depiction (public domain, dataset version not
+recorded; identity pinned by sha256 in the spec), no United
+Nations map geometry is used and no United Nations
+presentation is claimed. The overlay registry
+`src/lib/geography/contested.json` adds dashed outline +
+hatching on contested-status polygons (Western Sahara,
+Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo);
+Somaliland/Northern Cyprus highlights follow Somalia/Cyprus,
+the others never inherit a highlight (direct highlight allowed,
+hatching retained). Dashed schematic claim lines (original
+geometry drawn for this course) mark the Kashmir Line of
+Control and the Crimea/Donbas claims inside recognised
+boundaries; a schematic Crimea fill override gives Crimea
+Ukraine's fill, never Russia's (Crimea lies in the basemap
+Russia polygon); Antarctic claim sectors are not drawn. Every caption states
 what is drawn in frame vs not, positions are attributed in
 prose, and the gates fail when content asserts a dashed claim
 for a place with no registry entry. Thematic rendering uses
