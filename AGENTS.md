@@ -574,14 +574,19 @@ Workers via OpenNext. Canonical origin:
   in generated `image-records.ts`, uploaded+verified before
   landing), graceful fallback on missing objects; no hotlinks,
   no stand-in imagery for in-copyright works. Lectures: manifest
-  (generated `lecture-manifest.ts`; 120 units short+deep,
-  sections 1/2/3/4/5/6/7/10) + source fingerprint in
+  (generated `lecture-manifest.ts`; all 184 units short+deep,
+  sections 1-13) + source fingerprint in
   `src/lib/art/lecture.ts` (extends to image records),
   `/api/art-lecture` token-gated like Study;
   no manifest entry = explicit outline slot, never a placeholder
   player. Gates in `tests/art.spec.ts` (counts, citation XOR,
   quiz cue, disclosure absence, image rights, alt, host guards,
-  noindex; rights + disclosure mutation-proven). Full detail:
+  noindex, 184 lectures/119 images; rights + disclosure
+  mutation-proven) plus the label/body/lecture agreement gate
+  `scripts/art-label-agreement-gate.py` (`npm run art:gates`,
+  TF-IDF swap/coverage/chapter checks over committed units,
+  known-bad fixture in `tests/fixtures/art-label-agreement/`).
+  Full detail:
   `docs/art.md`.
 
 ## Earth & Astronomy

@@ -14,7 +14,7 @@ export const SECTION_10_UNITS: ArtUnit[] = [
   "prerequisites": [],
   "prerequisiteNote": "",
   "outcome": "Set up a safe home workspace, read a label and safety data sheet, and separate observation from symbol-drawing.",
-  "entry": "Most beginners do not draw what is in front of them. They draw a symbol they already know: a circle with spokes for a wheel, a triangle roof on a square for a house, an almond shape for an eye. Symbols are useful for signs, but they block observation, because the hand finishes the familiar shape before the eye has checked the real one. This unit slows that habit down. You will set up a small, safe place to work at an ordinary table, learn what the words and warnings on art-material labels actually mean, and run short looking exercises that make the difference between a symbol and an observation visible on the page. Nothing here needs special equipment. A pencil, paper, and a few household objects are enough. The safety habits come first, before any medium that could harm you: choose safer materials instead of managing dangerous ones, keep art supplies away from food, wash hands after work, and never spray fixative indoors. By the end you will have a workspace you can set up and clear away in minutes, a label you can read with confidence, and a first drawing that records edges and spaces you truly saw. When something looks wrong, name the variable you will change next, such as size, angle, value, or edge, rather than erasing everything and starting again.",
+  "entry": "A studio setup is a safe, repeatable workspace, and learning to see is the skill it protects: observation before symbol. Most beginners do not draw what is in front of them. They draw a symbol they already know: a circle with spokes for a wheel, a triangle roof on a square for a house, an almond shape for an eye. Symbols are useful for signs, but they block observation, because the hand finishes the familiar shape before the eye has checked the real one. This unit slows that habit down. You will set up a small, safe place to work at an ordinary table, learn what the words and warnings on art-material labels actually mean, and run short looking exercises that make the difference between a symbol and an observation visible on the page. Nothing here needs special equipment. A pencil, paper, and a few household objects are enough. The safety habits come first, before any medium that could harm you: choose safer materials instead of managing dangerous ones, keep art supplies away from food, wash hands after work, and never spray fixative indoors. By the end you will have a workspace you can set up and clear away in minutes, a label you can read with confidence, and a first drawing that records edges and spaces you truly saw. End by naming the one observation that surprised you most in this unit's exercise.",
   "study": [
    {
     "heading": "A safe home workspace",
@@ -56,7 +56,7 @@ export const SECTION_10_UNITS: ArtUnit[] = [
       ]
      },
      {
-      "text": "Respirators, where a later unit calls for one, are selected by filter class: NIOSH guidance explains that N95 filters capture at least 95 percent and P100 at least 99.97 percent of airborne particles, and fit matters as much as class.",
+      "text": "Respirators, where a later unit calls for one, are selected for the specific contaminant, with suitable equipment, fit, ventilation, and product instructions; particulate filters such as N95 or P100 do not protect against solvent vapors, and non-spray methods remain the home default: NIOSH guidance explains that N95 filters capture at least 95 percent and P100 at least 99.97 percent of airborne particles, and fit matters as much as class.",
       "sourceRefs": [
        {
         "source": "niosh-2018-176",
@@ -79,7 +79,7 @@ export const SECTION_10_UNITS: ArtUnit[] = [
       ]
      },
      {
-      "text": "No indoor spraying: Spray fixative and varnish are not used indoors in this course; glassine interleaving, framing under glass, or outdoor application where permitted are the substitutes.",
+      "text": "No indoor spraying: Spray fixative and varnish are not used indoors in this course; glassine interleaving, framing under glass, or glassine interleaving or framing under glass are the substitutes; any outdoor spraying still requires the product's own precautions and suitable respiratory protection, and is not a course requirement.",
       "sourceRefs": [
        {
         "source": "rossol-2001",
@@ -234,7 +234,7 @@ export const SECTION_10_UNITS: ArtUnit[] = [
    },
    {
     "front": "What is no indoor spraying in this unit?",
-    "back": "Spray fixative and varnish are not used indoors in this course; glassine interleaving, framing under glass, or outdoor application where permitted are the substitutes.",
+    "back": "Spray fixative and varnish are not used indoors in this course; glassine interleaving, framing under glass, or glassine interleaving or framing under glass are the substitutes; any outdoor spraying still requires the product's own precautions and suitable respiratory protection, and is not a course requirement.",
     "sourceRefs": [
      {
       "source": "rossol-2001",
@@ -277,12 +277,12 @@ export const SECTION_10_UNITS: ArtUnit[] = [
    {
     "question": "Which statement best describes substitution-first safety?",
     "options": [
-     "Work area kept separate from food, children, and pets",
-     "Boundaries of shapes and the empty shapes around them",
      "Choosing safer materials instead of managing hazards",
-     "Fixative spray kept out of indoor air entirely here"
+     "Fixative spray kept out of indoor air entirely",
+     "Boundaries of shapes and the empty shapes around them",
+     "Work area kept separate from food, children, and pets"
     ],
-    "answerIndex": 2,
+    "answerIndex": 0,
     "explanation": "Choosing a safer material or process instead of managing a hazard: water-based media instead of solvents, and palettes without lead, cadmium, or cobalt pigments.",
     "sourceRefs": [
      {
@@ -293,31 +293,14 @@ export const SECTION_10_UNITS: ArtUnit[] = [
     "safetyGate": true
    },
    {
-    "question": "Which statement best describes astm d-4236 label?",
+    "question": "A learner asks about safety data sheet (SDS). Which answer is correct?",
     "options": [
-     "Manufacturer document on hazards, handling, and disposal",
-     "Label review for chronic health hazards in art materials",
+     "Settling jars and local hazardous-waste disposal rules",
      "Observation exercises used without neuroscience claims",
-     "Settling jars and local hazardous-waste disposal rules"
-    ],
-    "answerIndex": 1,
-    "explanation": "A labeling practice under which art materials are reviewed for chronic health hazards; a conformance statement and any warning text tell the user what precautions the product requires.",
-    "sourceRefs": [
-     {
-      "source": "astm-d4236",
-      "locator": "scope and labeling practice"
-     }
-    ]
-   },
-   {
-    "question": "Which statement best describes safety data sheet (sds)?",
-    "options": [
-     "Manufacturer document on hazards, handling, and disposal",
      "Label review for chronic health hazards in art materials",
-     "Observation exercises used without neuroscience claims",
-     "Settling jars and local hazardous-waste disposal rules"
+     "Manufacturer document on hazards, handling, and disposal"
     ],
-    "answerIndex": 0,
+    "answerIndex": 3,
     "explanation": "The manufacturer's document listing a product's hazards, handling, storage, first aid, and disposal information; the label is the summary, the SDS is the detail.",
     "sourceRefs": [
      {
@@ -327,32 +310,32 @@ export const SECTION_10_UNITS: ArtUnit[] = [
     ]
    },
    {
-    "question": "Which statement best describes dedicated workspace?",
+    "question": "Which description of symbol-drawing is accurate?",
     "options": [
-     "Boundaries of shapes and the empty shapes around them",
-     "Observation exercises used without neuroscience claims",
      "Choosing safer materials instead of managing hazards",
-     "Work area kept separate from food, children, and pets"
+     "Dated first drawing kept as progress evidence later",
+     "Fixative spray kept out of indoor air entirely",
+     "Drawing a memorized sign instead of observed shapes"
     ],
     "answerIndex": 3,
-    "explanation": "A work area kept separate from food preparation, children, and pets, with labeled containers and handwashing after use, so pigments and dust do not enter eating or living routines.",
+    "explanation": "Drawing a memorized sign for a thing, such as a standard eye or house shape, instead of the particular edges, angles, and proportions in front of you.",
     "sourceRefs": [
      {
-      "source": "rossol-2001",
-      "locator": "studio hygiene and household precautions"
+      "source": "edwards-2012",
+      "locator": "symbol system and observation exercises"
      }
     ]
    },
    {
-    "question": "Which statement best describes no indoor spraying?",
+    "question": "In practice, no indoor spraying refers to what?",
     "options": [
-     "Drawing a memorized sign instead of observed shapes",
+     "Choosing safer materials instead of managing hazards",
+     "Fixative spray kept out of indoor air entirely under those conditions",
      "Dated first drawing kept as progress evidence later",
-     "Fixative spray kept out of indoor air entirely here",
-     "Choosing safer materials instead of managing hazards"
+     "Drawing a memorized sign instead of observed shapes as a general claim"
     ],
-    "answerIndex": 2,
-    "explanation": "Spray fixative and varnish are not used indoors in this course; glassine interleaving, framing under glass, or outdoor application where permitted are the substitutes.",
+    "answerIndex": 1,
+    "explanation": "Spray fixative and varnish are not used indoors in this course; glassine interleaving, framing under glass, or glassine interleaving or framing under glass are the substitutes; any outdoor spraying still requires the product's own precautions and suitable respiratory protection, and is not a course requirement.",
     "sourceRefs": [
      {
       "source": "rossol-2001",
@@ -361,19 +344,36 @@ export const SECTION_10_UNITS: ArtUnit[] = [
     ]
    },
    {
-    "question": "Which statement best describes symbol-drawing?",
+    "question": "What does ASTM D-4236 label mean in this unit?",
     "options": [
-     "Fixative spray kept out of indoor air entirely here",
-     "Drawing a memorized sign instead of observed shapes",
-     "Dated first drawing kept as progress evidence later",
-     "Choosing safer materials instead of managing hazards"
+     "Observation exercises used without neuroscience claims",
+     "Manufacturer document on hazards, handling, and disposal",
+     "Label review for chronic health hazards in art materials",
+     "Settling jars and local hazardous-waste disposal rules"
     ],
-    "answerIndex": 1,
-    "explanation": "Drawing a memorized sign for a thing, such as a standard eye or house shape, instead of the particular edges, angles, and proportions in front of you.",
+    "answerIndex": 2,
+    "explanation": "A labeling practice under which art materials are reviewed for chronic health hazards; a conformance statement and any warning text tell the user what precautions the product requires.",
     "sourceRefs": [
      {
-      "source": "edwards-2012",
-      "locator": "symbol system and observation exercises"
+      "source": "astm-d4236",
+      "locator": "scope and labeling practice"
+     }
+    ]
+   },
+   {
+    "question": "Which option correctly defines dedicated workspace?",
+    "options": [
+     "Boundaries of shapes and the empty shapes around them",
+     "Choosing safer materials instead of managing hazards",
+     "Observation exercises used without neuroscience claims",
+     "Work area kept separate from food, children, and pets"
+    ],
+    "answerIndex": 3,
+    "explanation": "A work area kept separate from food preparation, children, and pets, with labeled containers and handwashing after use, so pigments and dust do not enter eating or living routines.",
+    "sourceRefs": [
+     {
+      "source": "rossol-2001",
+      "locator": "studio hygiene and household precautions"
      }
     ]
    }
@@ -443,7 +443,7 @@ export const SECTION_10_UNITS: ArtUnit[] = [
     "Slide: A safe home workspace diagram. Spoken point: Choosing a safer material or process instead of managing a hazard: water-based media instead of solvents, and palettes without lead, cadmium, or cobalt pigments.",
     "Slide: worked example for a safe home workspace. Spoken point: A labeling practice under which art materials are reviewed for chronic health hazards; a conformance statement and any warning text tell the user what precautions the product requires.",
     "Slide: Reading labels and safety data diagram. Spoken point: A work area kept separate from food preparation, children, and pets, with labeled containers and handwashing after use, so pigments and dust do not enter eating or living routines.",
-    "Slide: worked example for reading labels and safety data. Spoken point: Spray fixative and varnish are not used indoors in this course; glassine interleaving, framing under glass, or outdoor application where permitted are the substitutes.",
+    "Slide: worked example for reading labels and safety data. Spoken point: Spray fixative and varnish are not used indoors in this course; glassine interleaving, framing under glass, or glassine interleaving or framing under glass are the substitutes; any outdoor spraying still requires the product's own precautions and suitable respiratory protection, and is not a course requirement.",
     "Slide: Observation versus symbol diagram. Spoken point: Attending to the boundary of a shape and the empty shapes around it, which are often easier to see accurately than the named object itself.",
     "Slide: worked example for observation versus symbol. Spoken point: Betty Edwards's observation exercises are used here as practice tools; her left-brain/right-brain framing is the author's model and is not taught in this course as established neuroscience.",
     "Slide: Looking exercises that retrain the eye diagram. Spoken point: A dated first drawing kept unchanged, so later progress is measured against evidence rather than against a flattering or discouraging memory.",
@@ -451,7 +451,472 @@ export const SECTION_10_UNITS: ArtUnit[] = [
     "Slide: full step sequence at bench scale. Spoken point: stage order, tool angle, and material state at each decision point.",
     "Slide: common failure beside a corrected version. Spoken point: name the variable that changed, not a general judgment of quality.",
     "Slide: deterministic self-check overlay or measure. Spoken point: how to run the check and record the resulting number.",
+    "Slide: Drawn still life with one object edge and one gap highlighted — trace both and compare what each reveals",
+    "Slide: Product label beside its safety data sheet — understand what a conformance statement does and does not promise",
+    "Slide: Three dated drawings in a row, memory then edges then spaces — make them in order and record visible differences",
+    "Slide: Claims from the unit matched to their sources — check that no statement reaches beyond what its source covers",
+    "Slide: Upside-down picture being copied, then a cleared table — use inversion to break naming habits and finish with cleanup",
     "Slide: rubric levels with exemplars. Spoken point: place your work by observable evidence and choose one revision."
+   ],
+   "deepScript": [
+    {
+     "beat": "Slide: unit title and outcome. Spoken point: Set up a safe home workspace, read a label and safety data sheet, and separate observation from symbol-drawing.",
+     "narration": "This lecture is about Studio setup, safety & learning to see. By the end, you should be able to do this: set up a safe home workspace, read a label and safety data sheet, and separate observation from symbol-drawing. Most beginners do not draw what is in front of them. They draw a symbol they already know: a circle with spokes for a wheel, a triangle roof on a square for a house, an almond shape for an eye. Symbols are useful for signs, but they block observation, because the hand finishes the familiar shape before the eye has checked the real one. Look at the image on screen: clear and cover the table; set light from one side, then Place labeled materials and waste jar within reach, then describe what you actually see before you interpret it. Safety comes first in the studio: substitute a safer material where you can, then control dust and fumes with ventilation, wear the protective equipment the label calls for, dispose of waste as directed, and keep materials away from food, children, and pets.",
+     "slideTitle": "Studio setup, safety & learning to see",
+     "slideBullets": [
+      "Substitution-first safety",
+      "What is substitution-first safety?",
+      "A safe home workspace"
+     ],
+     "sourceRefs": [
+      {
+       "source": "rossol-2001",
+       "locator": "safety by substitution; pigment and solvent hazards"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: workspace and materials tiers. Spoken point: safe setup by substitution first, then the Standard-tier option.",
+     "narration": "Now to A safe home workspace. Substitution-first safety: Choosing a safer material or process instead of managing a hazard: water-based media instead of solvents, and palettes without lead, cadmium, or cobalt pigments. One check to keep in mind: What is ASTM d-4236 label? A labeling practice under which art materials are reviewed for chronic health hazards; a conformance statement and any warning text tell the user what precautions the product requires. This unit slows that habit down. Compare this with the previous point: the contrast, not either point alone, is what sharpens your judgement here.",
+     "slideTitle": "A safe home workspace",
+     "slideBullets": [
+      "Substitution-first safety",
+      "What is astm d-4236 label?",
+      "A safe home workspace"
+     ],
+     "sourceRefs": [
+      {
+       "source": "rossol-2001",
+       "locator": "safety by substitution; pigment and solvent hazards"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: exemplar image. Spoken point: A drawn still life whose object edges and the spaces between objects can both be traced.",
+     "narration": "Stay with A safe home workspace for a moment. Waste discipline: Brush washings settle in a jar, solids go to household hazardous waste where local rules require it, and nothing art-related is washed in a food-preparation sink. When something looks wrong, name the variable you will change next, such as size, angle, value, or edge, rather than erasing everything and starting again. If two explanations fit the same evidence, prefer the one that also explains the awkward detail, not only the obvious one.",
+     "slideTitle": "A safe home workspace",
+     "slideBullets": [
+      "Waste discipline",
+      "What is symbol-drawing?",
+      "A safe home workspace"
+     ],
+     "sourceRefs": [
+      {
+       "source": "rossol-2001",
+       "locator": "waste disposal and sink discipline"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: A safe home workspace diagram. Spoken point: Choosing a safer material or process instead of managing a hazard: water-based media instead of solvents, and palettes without lead, cadmium, or cobalt pigments.",
+     "narration": "The next step is A safe home workspace. No indoor spraying: Spray fixative and varnish are not used indoors in this course; glassine interleaving, framing under glass, or glassine interleaving or framing under glass are the substitutes; any outdoor spraying still requires the product's own precautions and suitable respiratory protection, and is not a course requirement. One check to keep in mind: What is edwards exercises, with a limit? Betty Edwards's observation exercises are used here as practice tools; her left-brain/right-brain framing is the author's model and is not taught in this course as established neuroscience. A pencil, paper, and a few household objects are enough. Look at the image on screen: public-domain still-life drawing with clear edges and negative spaces, shown beside the same motif reduced to symbol shapes in an; describe what you actually see before you interpret it. Make the test strip, the thumbnail, or the trial patch first; cheap failures on scrap are how expensive surfaces survive.",
+     "slideTitle": "A safe home workspace",
+     "slideBullets": [
+      "No indoor spraying",
+      "What is edwards exercises, with a limit?",
+      "A safe home workspace"
+     ],
+     "sourceRefs": [
+      {
+       "source": "rossol-2001",
+       "locator": "aerosols and spray fixatives"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: worked example for a safe home workspace. Spoken point: A labeling practice under which art materials are reviewed for chronic health hazards; a conformance statement and any warning text tell the user what precautions the product requires.",
+     "narration": "Turn to A safe home workspace and slow down. Lead context: federal lead-based-paint hazard rules (40 CFR Part 745) govern lead hazards in housing; this course avoids the issue at the source by excluding lead pigments from every palette. One check to keep in mind: What is no indoor spraying? Spray fixative and varnish are not used indoors in this course; glassine interleaving, framing under glass, or glassine interleaving or framing under glass are the substitutes; any outdoor spraying still requires the product's own precautions and suitable respiratory protection, and is not a course requirement. Look for the boundary case, the example that nearly breaks the rule, because that is where the rule shows what it really covers.",
+     "slideTitle": "A safe home workspace",
+     "slideBullets": [
+      "Lead context",
+      "What is no indoor spraying?",
+      "A safe home workspace"
+     ],
+     "sourceRefs": [
+      {
+       "source": "epa-lead",
+       "locator": "40 CFR Part 745, lead-based paint hazards"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Reading labels and safety data diagram. Spoken point: A work area kept separate from food preparation, children, and pets, with labeled containers and handwashing after use, so pigments and dust do not enter eating or living routines.",
+     "narration": "Respirators, where a later unit calls for one, are selected for the specific contaminant, with suitable equipment, fit, ventilation, and product instructions; particulate filters such as N95 or P100 do not protect against solvent vapors, and non-spray methods remain the home default: NIOSH guidance explains that N95 filters capture at least 95 percent and P100 at least 99.97 percent of airborne particles, and fit matters as much as class. Dedicated workspace: A work area kept separate from food preparation, children, and pets, with labeled containers and handwashing after use, so pigments and dust do not enter eating or living routines. One check to keep in mind: What is edges and spaces? Attending to the boundary of a shape and the empty shapes around it, which are often easier to see accurately than the named object itself. Ask who made this, for whom, and under what constraint, since the answer changes what the evidence can prove.",
+     "slideTitle": "A safe home workspace",
+     "slideBullets": [
+      "Dedicated workspace",
+      "What is edges and spaces?",
+      "A safe home workspace"
+     ],
+     "sourceRefs": [
+      {
+       "source": "rossol-2001",
+       "locator": "studio hygiene and household precautions"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: worked example for reading labels and safety data. Spoken point: Spray fixative and varnish are not used indoors in this course; glassine interleaving, framing under glass, or glassine interleaving or framing under glass are the substitutes; any outdoor spraying still requires the product's own precautions and suitable respiratory protection, and is not a course requirement.",
+     "narration": "Stay with Reading labels and safety data for a moment. ASTM D-4236 label: A labeling practice under which art materials are reviewed for chronic health hazards; a conformance statement and any warning text tell the user what precautions the product requires. One check to keep in mind: What is safety data sheet (sds)? The manufacturer's document listing a product's hazards, handling, storage, first aid, and disposal information; the label is the summary, the SDS is the detail. One more check to keep in mind: Choosing a safer material or process instead of managing a hazard: water-based media instead of solvents, and palettes without lead, cadmium, or cobalt pigments. Work from the large relationships to the small ones, and step back often enough that the whole stays in charge of the parts.",
+     "slideTitle": "Reading labels and safety data",
+     "slideBullets": [
+      "ASTM D-4236 label",
+      "What is safety data sheet (sds)?",
+      "Reading labels and safety data"
+     ],
+     "sourceRefs": [
+      {
+       "source": "astm-d4236",
+       "locator": "scope and labeling practice"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Observation versus symbol diagram. Spoken point: Attending to the boundary of a shape and the empty shapes around it, which are often easier to see accurately than the named object itself.",
+     "narration": "The next step is Reading labels and safety data. Safety data sheet (SDS): The manufacturer's document listing a product's hazards, handling, storage, first aid, and disposal information; the label is the summary, the SDS is the detail. One check to keep in mind: What is dedicated workspace? A work area kept separate from food preparation, children, and pets, with labeled containers and handwashing after use, so pigments and dust do not enter eating or living routines. You will set up a small, safe place to work at an ordinary table, learn what the words and warnings on art-material labels actually mean, and run short looking exercises that make the difference between a symbol and an observation visible on the page. Look at the image on screen: paper, light from one side, labeled containers, water jar, waste jar, and a clear boundary from food areas; describe what you actually see before you interpret it. Say it back in plain words, without the technical term, and check that the meaning survives the translation.",
+     "slideTitle": "Reading labels and safety data",
+     "slideBullets": [
+      "Safety data sheet (SDS)",
+      "What is dedicated workspace?",
+      "Reading labels and safety data"
+     ],
+     "sourceRefs": [
+      {
+       "source": "rossol-2001",
+       "locator": "reading labels and safety data sheets"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: worked example for observation versus symbol. Spoken point: Betty Edwards's observation exercises are used here as practice tools; her left-brain/right-brain framing is the author's model and is not taught in this course as established neuroscience.",
+     "narration": "Turn to Observation versus symbol and slow down. Edges and spaces: Attending to the boundary of a shape and the empty shapes around it, which are often easier to see accurately than the named object itself. One check to keep in mind: What is substitution-first safety? Choosing a safer material or process instead of managing a hazard: water-based media instead of solvents, and palettes without lead, cadmium, or cobalt pigments. One more check to keep in mind: The manufacturer's document listing a product's hazards, handling, storage, first aid, and disposal information; the label is the summary, the SDS is the detail. Notice what this leaves out, and whether the omission is a gap in the evidence or a choice made by the maker.",
+     "slideTitle": "Observation versus symbol",
+     "slideBullets": [
+      "Edges and spaces",
+      "What is substitution-first safety?",
+      "Observation versus symbol"
+     ],
+     "sourceRefs": [
+      {
+       "source": "edwards-2012",
+       "locator": "edges and negative-space exercises"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Looking exercises that retrain the eye diagram. Spoken point: A dated first drawing kept unchanged, so later progress is measured against evidence rather than against a flattering or discouraging memory.",
+     "narration": "Now to Observation versus symbol. Edwards exercises, with a limit: Betty Edwards's observation exercises are used here as practice tools; her left-brain/right-brain framing is the author's model and is not taught in this course as established neuroscience. The safety habits come first, before any medium that could harm you: choose safer materials instead of managing dangerous ones, keep art supplies away from food, wash hands after work, and never spray fixative indoors. Test the claim at a different scale: what reads clearly from across the room may dissolve, or reverse, at arm's length.",
+     "slideTitle": "Observation versus symbol",
+     "slideBullets": [
+      "Edwards exercises, with a limit",
+      "What is astm d-4236 label?",
+      "Observation versus symbol"
+     ],
+     "sourceRefs": [
+      {
+       "source": "edwards-2012",
+       "locator": "author's model, presented as such"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: worked example for looking exercises that retrain the eye. Spoken point: Wiping dust and pigment with damp materials instead of dry sweeping or blowing, which puts fine particles back into the air.",
+     "narration": "Stay with Observation versus symbol for a moment. One check to keep in mind: What is symbol-drawing? Drawing a memorized sign for a thing, such as a standard eye or house shape, instead of the particular edges, angles, and proportions in front of you. Nothing here needs special equipment. One more check to keep in mind: A labeling practice under which art materials are reviewed for chronic health hazards; a conformance statement and any warning text tell the user what precautions the product requires. Separate what is observed from what is inferred; the observation can be checked by anyone, while the inference has to earn its keep.",
+     "slideTitle": "Observation versus symbol",
+     "slideBullets": [
+      "Respirators, where a later unit calls for one, are selected by",
+      "What is symbol-drawing?",
+      "Observation versus symbol"
+     ],
+     "sourceRefs": [
+      {
+       "source": "niosh-2018-176",
+       "locator": "air-purifying respirator filter classes"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: full step sequence at bench scale. Spoken point: stage order, tool angle, and material state at each decision point.",
+     "narration": "The next step is Looking exercises that retrain the eye. Upside-down drawing: Copying an image turned upside down, which weakens recognition of named parts and forces attention to line direction, length, and relationship. Keep the chronology straight here, because a cause that arrives after its supposed effect is not a cause at all.",
+     "slideTitle": "Looking exercises that retrain the eye",
+     "slideBullets": [
+      "Upside-down drawing",
+      "What is safety data sheet (sds)?",
+      "Looking exercises that retrain the eye"
+     ],
+     "sourceRefs": [
+      {
+       "source": "edwards-2012",
+       "locator": "upside-down drawing exercise"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: common failure beside a corrected version. Spoken point: name the variable that changed, not a general judgment of quality.",
+     "narration": "Turn to Looking exercises that retrain the eye and slow down. Wet cleanup: Wiping dust and pigment with damp materials instead of dry sweeping or blowing, which puts fine particles back into the air. Judge the result by observable evidence in the work itself, then choose exactly one revision rather than starting over.",
+     "slideTitle": "Looking exercises that retrain the eye",
+     "slideBullets": [
+      "Wet cleanup",
+      "What is no indoor spraying?",
+      "Looking exercises that retrain the eye"
+     ],
+     "sourceRefs": [
+      {
+       "source": "osha-silica",
+       "locator": "wet methods and housekeeping"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: deterministic self-check overlay or measure. Spoken point: how to run the check and record the resulting number.",
+     "narration": "Now to Looking exercises that retrain the eye. Baseline record: A dated first drawing kept unchanged, so later progress is measured against evidence rather than against a flattering or discouraging memory. By the end you will have a workspace you can set up and clear away in minutes, a label you can read with confidence, and a first drawing that records edges and spaces you truly saw. One more check to keep in mind: A work area kept separate from food preparation, children, and pets, with labeled containers and handwashing after use, so pigments and dust do not enter eating or living routines. Name the material and the process before you name the style; style labels explain less than they appear to.",
+     "slideTitle": "Looking exercises that retrain the eye",
+     "slideBullets": [
+      "Baseline record",
+      "What is dedicated workspace?",
+      "Looking exercises that retrain the eye"
+     ],
+     "sourceRefs": [
+      {
+       "source": "betti-sale-2011",
+       "locator": "keeping a sketchbook and process record"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Drawn still life with one object edge and one gap highlighted — trace both and compare what each reveals",
+     "narration": "Take a drawn still life and pick one object in it. Run a finger slowly along its outer edge. Where does the line tilt, flatten, or change direction? Your memory wants a smooth, tidy curve, and the drawing may show something lumpier. Next, shift your attention to the gap between that object and its neighbor. Give the gap a boundary of its own and trace all the way around it. You have no ready-made symbol for that odd shape, so you have to look. Finally, compare the two traces. If they disagree where they share a line, look again and name the variable to change: angle or size.",
+     "slideTitle": "One edge, one gap",
+     "slideBullets": [
+      "Follow where the edge tilts or flattens",
+      "Odd gaps have no memorized symbol",
+      "Shared lines let you check both traces"
+     ],
+     "sourceRefs": [
+      {
+       "source": "edwards-2012",
+       "locator": "edges and negative-space exercises"
+      },
+      {
+       "source": "edwards-2012",
+       "locator": "symbol system and observation exercises"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Product label beside its safety data sheet — understand what a conformance statement does and does not promise",
+     "narration": "A label can be read too generously. Suppose a tube carries the ASTM D-4236 conformance statement. It is tempting to hear that as a promise that nothing can go wrong. What the statement tells you is narrower: the material has been reviewed for chronic health hazards under that labeling practice. You still have to read any warning text beside it, and follow it. Then open the safety data sheet for the longer account of handling, storage, first aid, and disposal. Check that the sheet names the same product as your tube. A sheet for a similar-looking paint from the same shelf does not answer for yours.",
+     "slideTitle": "What the conformance line leaves open",
+     "slideBullets": [
+      "The statement concerns review for chronic hazards",
+      "Warning text still sets your precautions",
+      "Match the data sheet to the exact product"
+     ],
+     "sourceRefs": [
+      {
+       "source": "astm-d4236",
+       "locator": "scope and labeling practice"
+      },
+      {
+       "source": "rossol-2001",
+       "locator": "reading labels and safety data sheets"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Three dated drawings in a row, memory then edges then spaces — make them in order and record visible differences",
+     "narration": "Order matters when you make your three drawings. Do the memory version first, before you study the object, or your fresh looking will leak into it. Do not correct it afterward; its mistakes are your evidence. For the edge drawing, move your eyes along the boundary and let the pencil travel at the same slow pace. For the third, leave the object blank and draw the empty shapes around it. Then put all three side by side. Write differences someone else could point to, such as an edge that leans, a part placed lower, or a gap wider than expected. Saying the second one is better is not yet an observation.",
+     "slideTitle": "Making the three drawings count",
+     "slideBullets": [
+      "Draw from memory before studying the object",
+      "Let eye and pencil move at one pace",
+      "Record differences another person could point to"
+     ],
+     "sourceRefs": [
+      {
+       "source": "betti-sale-2011",
+       "locator": "keeping a sketchbook and process record"
+      },
+      {
+       "source": "edwards-2012",
+       "locator": "edges and negative-space exercises"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Claims from the unit matched to their sources — check that no statement reaches beyond what its source covers",
+     "narration": "When this unit makes a claim, ask which kind of source can carry it. The point about choosing safer materials is tied to Rossol's discussion of substitution and pigment and solvent hazards. Lead rules come from a federal regulation about lead-based paint hazards in housing, so do not stretch it into a rating of your art supplies. The respirator figures, 95 and 99.97 percent, describe filter classes; they cannot tell you whether a mask fits your face. Edwards gives you exercises to practice, while the left-brain and right-brain story is presented only as that author's model. If a claim reaches further than its source's subject, mark the mismatch and narrow your wording.",
+     "slideTitle": "How far each source reaches",
+     "slideBullets": [
+      "Housing lead rules do not rate art supplies",
+      "Filter class says nothing about personal fit",
+      "Practice exercises differ from the author's brain model"
+     ],
+     "sourceRefs": [
+      {
+       "source": "epa-lead",
+       "locator": "40 CFR Part 745, lead-based paint hazards"
+      },
+      {
+       "source": "niosh-2018-176",
+       "locator": "air-purifying respirator filter classes"
+      },
+      {
+       "source": "edwards-2012",
+       "locator": "author's model, presented as such"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Upside-down picture being copied, then a cleared table — use inversion to break naming habits and finish with cleanup",
+     "narration": "Try one more pass if your edge drawing still looks like a symbol. Turn a simple picture upside down and copy it. Work from line to line, asking how long each one is, which way it runs, and where it meets the next. When you catch yourself naming a part, pause and go back to the line. Turn both right way up only when you finish. Choose one variable, such as length or angle, for the next attempt. Keep this copy apart from your three baseline drawings, since it studies a picture rather than your object. Then clear the table, wipe with something damp, and wash your hands.",
+     "slideTitle": "When the symbol keeps winning",
+     "slideBullets": [
+      "Copy lines by length, direction and meeting points",
+      "Return to the line when naming starts",
+      "Keep this study separate from baseline drawings"
+     ],
+     "sourceRefs": [
+      {
+       "source": "edwards-2012",
+       "locator": "upside-down drawing exercise"
+      },
+      {
+       "source": "rossol-2001",
+       "locator": "studio hygiene and household precautions"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: rubric levels with exemplars. Spoken point: place your work by observable evidence and choose one revision.",
+     "narration": "Bring the threads together before you practise. Your practice task is this: set up the workspace, read one real product label and find its SDS, then draw one household object three ways: from memory, by observed edges, and by negative spaces. Materials — Minimal tier: pencil, paper, household objects. Standard tier: sketchbook, graphite set.",
+     "slideTitle": "Practice and judgement",
+     "slideBullets": [
+      "Set up the workspace, read one real product label and find",
+      "What is edwards exercises, with a limit?",
+      "Practice and judgement"
+     ],
+     "sourceRefs": [
+      {
+       "source": "rossol-2001",
+       "locator": "waste disposal and sink discipline"
+      }
+     ]
+    }
+   ],
+   "shortScript": [
+    {
+     "beat": "Slide: unit title and finished exemplar. Spoken point: Set up a safe home workspace, read a label and safety data sheet, and separate observation from symbol-drawing.",
+     "narration": "In short, this unit asks you to do one thing well: set up a safe home workspace, read a label and safety data sheet, and separate observation from symbol-drawing. Most beginners do not draw what is in front of them. They draw a symbol they already know: a circle with spokes for a wheel, a triangle roof on a square for a house, an almond shape for an eye. Symbols are useful for signs, but they block observation, because the hand finishes the familiar shape before the eye has checked the real one. Safety comes first in the studio: substitute a safer material where you can, then control dust and fumes with ventilation, wear the protective equipment the label calls for, dispose of waste as directed, and keep materials away from food, children, and pets.",
+     "slideTitle": "Studio setup, safety & learning to see",
+     "slideBullets": [
+      "Substitution-first safety",
+      "What is substitution-first safety?",
+      "A safe home workspace"
+     ],
+     "sourceRefs": [
+      {
+       "source": "rossol-2001",
+       "locator": "safety by substitution; pigment and solvent hazards"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: materials in Minimal and Standard tiers. Spoken point: substitution-first setup, with the safety note for this unit.",
+     "narration": "First, A safe home workspace. Substitution-first safety: Choosing a safer material or process instead of managing a hazard: water-based media instead of solvents, and palettes without lead, cadmium, or cobalt pigments. ASTM D-4236 label: A labeling practice under which art materials are reviewed for chronic health hazards; a conformance statement and any warning text tell the user what precautions the product requires. One check to keep in mind: What is substitution-first safety? Choosing a safer material or process instead of managing a hazard: water-based media instead of solvents, and palettes without lead, cadmium, or cobalt pigments. This unit slows that habit down. Make the test strip, the thumbnail, or the trial patch first; cheap failures on scrap are how expensive surfaces survive.",
+     "slideTitle": "A safe home workspace",
+     "slideBullets": [
+      "Substitution-first safety",
+      "What is substitution-first safety?",
+      "A safe home workspace"
+     ],
+     "sourceRefs": [
+      {
+       "source": "rossol-2001",
+       "locator": "safety by substitution; pigment and solvent hazards"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: exemplar image. Spoken point: A drawn still life whose object edges and the spaces between objects can both be traced.",
+     "narration": "Next, A safe home workspace. Dedicated workspace: A work area kept separate from food preparation, children, and pets, with labeled containers and handwashing after use, so pigments and dust do not enter eating or living routines. No indoor spraying: Spray fixative and varnish are not used indoors in this course; glassine interleaving, framing under glass, or glassine interleaving or framing under glass are the substitutes; any outdoor spraying still requires the product's own precautions and suitable respiratory protection, and is not a course requirement. One check to keep in mind: What is safety data sheet (sds)? The manufacturer's document listing a product's hazards, handling, storage, first aid, and disposal information; the label is the summary, the SDS is the detail.",
+     "slideTitle": "A safe home workspace",
+     "slideBullets": [
+      "Dedicated workspace",
+      "What is safety data sheet (sds)?",
+      "A safe home workspace"
+     ],
+     "sourceRefs": [
+      {
+       "source": "rossol-2001",
+       "locator": "studio hygiene and household precautions"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: diagram for a safe home workspace. Spoken point: Choosing a safer material or process instead of managing a hazard: water-based media instead of solvents, and palettes without lead, cadmium, or cobalt pigments.",
+     "narration": "Next, Reading labels and safety data. Safety data sheet (SDS): The manufacturer's document listing a product's hazards, handling, storage, first aid, and disposal information; the label is the summary, the SDS is the detail. Lead context: federal lead-based-paint hazard rules (40 CFR Part 745) govern lead hazards in housing; this course avoids the issue at the source by excluding lead pigments from every palette. One check to keep in mind: What is ASTM d-4236 label? A labeling practice under which art materials are reviewed for chronic health hazards; a conformance statement and any warning text tell the user what precautions the product requires. Notice what this leaves out, and whether the omission is a gap in the evidence or a choice made by the maker.",
+     "slideTitle": "Reading labels and safety data",
+     "slideBullets": [
+      "Safety data sheet (SDS)",
+      "What is astm d-4236 label?",
+      "Reading labels and safety data"
+     ],
+     "sourceRefs": [
+      {
+       "source": "rossol-2001",
+       "locator": "reading labels and safety data sheets"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: step-sequence stages 1-3. Spoken point: the decisions made before detail begins.",
+     "narration": "Next, Observation versus symbol. Edges and spaces: Attending to the boundary of a shape and the empty shapes around it, which are often easier to see accurately than the named object itself. Edwards exercises, with a limit: Betty Edwards's observation exercises are used here as practice tools; her left-brain/right-brain framing is the author's model and is not taught in this course as established neuroscience. One check to keep in mind: What is dedicated workspace? A work area kept separate from food preparation, children, and pets, with labeled containers and handwashing after use, so pigments and dust do not enter eating or living routines. Keep the chronology straight here, because a cause that arrives after its supposed effect is not a cause at all.",
+     "slideTitle": "Observation versus symbol",
+     "slideBullets": [
+      "Edges and spaces",
+      "What is dedicated workspace?",
+      "Observation versus symbol"
+     ],
+     "sourceRefs": [
+      {
+       "source": "edwards-2012",
+       "locator": "edges and negative-space exercises"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: step-sequence stages 4-6. Spoken point: how the work is checked and revised.",
+     "narration": "Next, Looking exercises that retrain the eye. Baseline record: A dated first drawing kept unchanged, so later progress is measured against evidence rather than against a flattering or discouraging memory. Wet cleanup: Wiping dust and pigment with damp materials instead of dry sweeping or blowing, which puts fine particles back into the air. One check to keep in mind: What is no indoor spraying? Spray fixative and varnish are not used indoors in this course; glassine interleaving, framing under glass, or glassine interleaving or framing under glass are the substitutes; any outdoor spraying still requires the product's own precautions and suitable respiratory protection, and is not a course requirement. Nothing here needs special equipment. Name the material and the process before you name the style; style labels explain less than they appear to.",
+     "slideTitle": "Looking exercises that retrain the eye",
+     "slideBullets": [
+      "Baseline record",
+      "What is no indoor spraying?",
+      "Looking exercises that retrain the eye"
+     ],
+     "sourceRefs": [
+      {
+       "source": "betti-sale-2011",
+       "locator": "keeping a sketchbook and process record"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: rubric and self-checks. Spoken point: judge control of the named variables, record evidence, and set one revision target.",
+     "narration": "Close with practice, not with summary alone. Your task: set up the workspace, read one real product label and find its SDS, then draw one household object three ways: from memory, by observed edges, and by negative spaces. Materials — Minimal tier: pencil, paper, household objects. Standard tier: sketchbook, graphite set. Check yourself against this standard: workspace separation: materials, waste jar, and handwashing are in place before drawing begins — secure when that evidence is visible on the page or in the stage record; if it is not, revise one named variable and record the change; label reading: the conformance statement, warnings, and SDS sections are located and summarized in your notes — secure when that evidence is visible on the page or in the stage record; if it is not, revise one named variable and record the change.",
+     "slideTitle": "Practice and judgement",
+     "slideBullets": [
+      "Set up the workspace, read one real product label and find",
+      "What is edwards exercises, with a limit?",
+      "Practice and judgement"
+     ],
+     "sourceRefs": [
+      {
+       "source": "rossol-2001",
+       "locator": "waste disposal and sink discipline"
+      }
+     ]
+    }
    ]
   },
   "coverage": [
@@ -459,42 +924,42 @@ export const SECTION_10_UNITS: ArtUnit[] = [
     "claim": "Substitution-first safety: Choosing a safer material or process instead of managing a hazard: water-based media instead of solvents, and palettes without lead, cadmium, or cobalt pigments.",
     "assessedBy": [
      "card-0",
-     "quiz-0"
+     "quiz:0"
     ]
    },
    {
     "claim": "ASTM D-4236 label: A labeling practice under which art materials are reviewed for chronic health hazards; a conformance statement and any warning text tell the user what precautions the product requires.",
     "assessedBy": [
      "card-1",
-     "quiz-1"
+     "quiz:4"
     ]
    },
    {
     "claim": "Safety data sheet (SDS): The manufacturer's document listing a product's hazards, handling, storage, first aid, and disposal information; the label is the summary, the SDS is the detail.",
     "assessedBy": [
      "card-2",
-     "quiz-2"
+     "quiz:1"
     ]
    },
    {
     "claim": "Dedicated workspace: A work area kept separate from food preparation, children, and pets, with labeled containers and handwashing after use, so pigments and dust do not enter eating or living routines.",
     "assessedBy": [
      "card-3",
-     "quiz-3"
+     "quiz:5"
     ]
    },
    {
-    "claim": "No indoor spraying: Spray fixative and varnish are not used indoors in this course; glassine interleaving, framing under glass, or outdoor application where permitted are the substitutes.",
+    "claim": "No indoor spraying: Spray fixative and varnish are not used indoors in this course; glassine interleaving, framing under glass, or glassine interleaving or framing under glass are the substitutes; any outdoor spraying still requires the product's own precautions and suitable respiratory protection, and is not a course requirement.",
     "assessedBy": [
      "card-4",
-     "quiz-4"
+     "quiz:3"
     ]
    },
    {
     "claim": "Symbol-drawing: Drawing a memorized sign for a thing, such as a standard eye or house shape, instead of the particular edges, angles, and proportions in front of you.",
     "assessedBy": [
      "card-5",
-     "quiz-5"
+     "quiz:2"
     ]
    },
    {
@@ -530,7 +995,7 @@ export const SECTION_10_UNITS: ArtUnit[] = [
   ],
   "prerequisiteNote": "",
   "outcome": "Draw observed contour and one-to-five-minute gesture with varied, intentional mark.",
-  "entry": "A line in drawing is not only an outline. It can record the edge where a form turns away from the light, the speed of a movement, the weight of a body resting on a chair, or the rough surface of bark. This unit separates three uses of line so you can practice each one on purpose. Contour drawing follows an edge slowly, with your eye moving along the subject at the same speed as your hand. Gesture drawing works fast, capturing the main movement and balance of a pose or object in a minute or two before detail is possible. Mark-making explores what the tool itself can do: pressure, speed, angle, and repetition change a line from faint and searching to dark and decisive. You will fill pages with all three, using ordinary objects, your own hand, and simple poses from photographs or a mirror. The aim is not neatness. The aim is a line that answers to something you saw, and a hand that can vary its mark deliberately instead of producing the same gray scratch for everything. Work at a pace that lets you stop, step back, and compare the whole page with the subject before adding detail. When something looks wrong, name the variable you will change next, such as size, angle, value, or edge, rather than erasing everything and starting again.",
+  "entry": "A line in drawing is not only an outline. It can record the edge where a form turns away from the light, the speed of a movement, the weight of a body resting on a chair, or the rough surface of bark. This unit separates three uses of line so you can practice each one on purpose. Contour drawing follows an edge slowly, with your eye moving along the subject at the same speed as your hand. Gesture drawing works fast, capturing the main movement and balance of a pose or object in a minute or two before detail is possible. Mark-making explores what the tool itself can do: pressure, speed, angle, and repetition change a line from faint and searching to dark and decisive. You will fill pages with all three, using ordinary objects, your own hand, and simple poses from photographs or a mirror. The aim is not neatness. The aim is a line that answers to something you saw, and a hand that can vary its mark deliberately instead of producing the same gray scratch for everything. Work at a pace that lets you stop, step back, and compare the whole page with the subject before adding detail. Close by recording which error you caught first, and how you caught it.",
   "study": [
    {
     "heading": "Contour: following an edge",
@@ -773,14 +1238,14 @@ export const SECTION_10_UNITS: ArtUnit[] = [
   ],
   "quiz": [
    {
-    "question": "Which statement best describes contour line?",
+    "question": "What does contour line mean in this unit?",
     "options": [
      "Drawing an edge without looking at the page at all",
-     "Line following an edge as the eye travels along it",
+     "Fast drawing capturing movement and balance first",
      "Dominant thrust organizing a pose before its parts",
-     "Fast drawing capturing movement and balance first"
+     "Line following an edge as the eye travels along it"
     ],
-    "answerIndex": 1,
+    "answerIndex": 3,
     "explanation": "A line that follows the edge of a form as the eye travels along it, recording changes of direction rather than naming the part being drawn.",
     "sourceRefs": [
      {
@@ -790,12 +1255,12 @@ export const SECTION_10_UNITS: ArtUnit[] = [
     ]
    },
    {
-    "question": "Which statement best describes blind contour?",
+    "question": "A learner asks about blind contour. Which answer is correct?",
     "options": [
      "Drawing an edge without looking at the page at all",
+     "Fast drawing capturing movement and balance first",
      "Line following an edge as the eye travels along it",
-     "Dominant thrust organizing a pose before its parts",
-     "Fast drawing capturing movement and balance first"
+     "Dominant thrust organizing a pose before its parts"
     ],
     "answerIndex": 0,
     "explanation": "Drawing an edge without looking at the page, which forces the eye to stay on the subject; accuracy of placement is not the goal, sustained looking is.",
@@ -807,14 +1272,48 @@ export const SECTION_10_UNITS: ArtUnit[] = [
     ]
    },
    {
-    "question": "Which statement best describes charcoal handling?",
+    "question": "In practice, modified contour refers to what?",
+    "options": [
+     "Varied darkness suggesting light, nearness, emphasis",
+     "Contour with occasional glances to relocate the hand",
+     "Repeated parallel lines building tone and direction",
+     "Line following an edge as the eye travels along it"
+    ],
+    "answerIndex": 1,
+    "explanation": "Contour drawing with occasional glances at the page to relocate the hand, keeping most attention on the subject while preserving overall placement.",
+    "sourceRefs": [
+     {
+      "source": "betti-sale-2011",
+      "locator": "modified contour"
+     }
+    ]
+   },
+   {
+    "question": "Which statement best describes line of action?",
+    "options": [
+     "Fast drawing capturing movement and balance first",
+     "Dominant thrust organizing a pose before its parts",
+     "Drawing an edge without looking at the page at all",
+     "Line following an edge as the eye travels along it"
+    ],
+    "answerIndex": 1,
+    "explanation": "The dominant curve or thrust running through a pose or form, used to organize a gesture drawing before limbs or parts are placed.",
+    "sourceRefs": [
+     {
+      "source": "bridgman-1920",
+      "locator": "action and construction of the figure"
+     }
+    ]
+   },
+   {
+    "question": "Which option correctly defines charcoal handling?",
     "options": [
      "Lines across a form describing its full volume",
+     "Broad dark marks used with damp dust cleanup",
      "Sharp, lost, and broken edges drawn differently",
-     "Light candidate lines left while finding an edge",
-     "Broad dark marks used with damp dust cleanup"
+     "Light candidate lines left while finding an edge"
     ],
-    "answerIndex": 3,
+    "answerIndex": 1,
     "explanation": "Charcoal gives broad, dark, erasable marks but produces dust; it is used with ventilation, damp cleanup, and no blowing on the page.",
     "sourceRefs": [
      {
@@ -825,29 +1324,12 @@ export const SECTION_10_UNITS: ArtUnit[] = [
     "safetyGate": true
    },
    {
-    "question": "Which statement best describes modified contour?",
+    "question": "Which description of gesture drawing is accurate?",
     "options": [
-     "Varied darkness suggesting light, nearness, emphasis",
-     "Repeated parallel lines building tone and direction",
-     "Contour with occasional glances to relocate the hand",
-     "Line following an edge as the eye travels along it"
-    ],
-    "answerIndex": 2,
-    "explanation": "Contour drawing with occasional glances at the page to relocate the hand, keeping most attention on the subject while preserving overall placement.",
-    "sourceRefs": [
-     {
-      "source": "betti-sale-2011",
-      "locator": "modified contour"
-     }
-    ]
-   },
-   {
-    "question": "Which statement best describes gesture drawing?",
-    "options": [
-     "Short timed poses training quick visual decisions",
+     "Drawing an edge without looking at the page at all",
      "Fast drawing capturing movement and balance first",
      "Line following an edge as the eye travels along it",
-     "Drawing an edge without looking at the page at all"
+     "Short timed poses training quick visual decisions"
     ],
     "answerIndex": 1,
     "explanation": "A fast drawing, usually one to five minutes, that captures movement, balance, and the main directional thrusts of a subject before any detail.",
@@ -855,23 +1337,6 @@ export const SECTION_10_UNITS: ArtUnit[] = [
      {
       "source": "betti-sale-2011",
       "locator": "gesture drawing"
-     }
-    ]
-   },
-   {
-    "question": "Which statement best describes line of action?",
-    "options": [
-     "Dominant thrust organizing a pose before its parts",
-     "Line following an edge as the eye travels along it",
-     "Drawing an edge without looking at the page at all",
-     "Fast drawing capturing movement and balance first"
-    ],
-    "answerIndex": 0,
-    "explanation": "The dominant curve or thrust running through a pose or form, used to organize a gesture drawing before limbs or parts are placed.",
-    "sourceRefs": [
-     {
-      "source": "bridgman-1920",
-      "locator": "action and construction of the figure"
      }
     ]
    }
@@ -949,7 +1414,472 @@ export const SECTION_10_UNITS: ArtUnit[] = [
     "Slide: full step sequence at bench scale. Spoken point: stage order, tool angle, and material state at each decision point.",
     "Slide: common failure beside a corrected version. Spoken point: name the variable that changed, not a general judgment of quality.",
     "Slide: deterministic self-check overlay or measure. Spoken point: how to run the check and record the resulting number.",
+    "Slide: one hand drawn as blind contour, placed contour and gesture — each version answers a different question about the same subject",
+    "Slide: two rough-looking pages side by side in diagram form — searching lines record decisions while uniform scratching records none",
+    "Slide: timed stages of six one-minute and three five-minute gestures — build each pose from its main thrust before adding weight",
+    "Slide: claims matched to cited passages — a reading can confirm what a method is for but cannot grade your page",
+    "Slide: annotated strongest page with arrows at edges and marks — notes should point to evidence that can be counted",
     "Slide: rubric levels with exemplars. Spoken point: place your work by observable evidence and choose one revision."
+   ],
+   "deepScript": [
+    {
+     "beat": "Slide: unit title and outcome. Spoken point: Draw observed contour and one-to-five-minute gesture with varied, intentional mark.",
+     "narration": "This lecture is about Line: contour, gesture & mark. By the end, you should be able to do this: draw observed contour and one-to-five-minute gesture with varied, intentional mark. A line in drawing is not only an outline. It can record the edge where a form turns away from the light, the speed of a movement, the weight of a body resting on a chair, or the rough surface of bark. This unit separates three uses of line so you can practice each one on purpose. Look at the image on screen: warm up with one page of pressure and speed marks, then Blind contour of your free hand, five minutes, then describe what you actually see before you interpret it. Safety comes first in the studio: substitute a safer material where you can, then control dust and fumes with ventilation, wear the protective equipment the label calls for, dispose of waste as directed, and keep materials away from food, children, and pets. Revisit the opening question with this point in hand, and see whether your first answer still stands.",
+     "slideTitle": "Line",
+     "slideBullets": [
+      "Contour line",
+      "What is contour line?",
+      "Contour: following an edge"
+     ],
+     "sourceRefs": [
+      {
+       "source": "betti-sale-2011",
+       "locator": "contour drawing"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: workspace and materials tiers. Spoken point: safe setup by substitution first, then the Standard-tier option.",
+     "narration": "Now to Contour: following an edge. Contour line: A line that follows the edge of a form as the eye travels along it, recording changes of direction rather than naming the part being drawn. One check to keep in mind: What is blind contour? Drawing an edge without looking at the page, which forces the eye to stay on the subject; accuracy of placement is not the goal, sustained looking is. Contour drawing follows an edge slowly, with your eye moving along the subject at the same speed as your hand. Look at the edges and the back, not only the celebrated front; makers often reveal their priorities where they expect no audience.",
+     "slideTitle": "Contour: following an edge",
+     "slideBullets": [
+      "Contour line",
+      "What is blind contour?",
+      "Contour: following an edge"
+     ],
+     "sourceRefs": [
+      {
+       "source": "betti-sale-2011",
+       "locator": "contour drawing"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: exemplar image. Spoken point: A figure study built from a few sweeping lines that carry the pose's movement.",
+     "narration": "Stay with Contour: following an edge for a moment. Blind contour: Drawing an edge without looking at the page, which forces the eye to stay on the subject; accuracy of placement is not the goal, sustained looking is. One check to keep in mind: What is charcoal handling? Charcoal gives broad, dark, erasable marks but produces dust; it is used with ventilation, damp cleanup, and no blowing on the page. One more check to keep in mind: A line that follows the edge of a form as the eye travels along it, recording changes of direction rather than naming the part being drawn. Work from the large relationships to the small ones, and step back often enough that the whole stays in charge of the parts.",
+     "slideTitle": "Contour: following an edge",
+     "slideBullets": [
+      "Blind contour",
+      "What is charcoal handling?",
+      "Contour: following an edge"
+     ],
+     "sourceRefs": [
+      {
+       "source": "edwards-2012",
+       "locator": "blind contour exercise"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Contour: following an edge diagram. Spoken point: A line that follows the edge of a form as the eye travels along it, recording changes of direction rather than naming the part being drawn.",
+     "narration": "The next step is Contour: following an edge. Charcoal handling: Charcoal gives broad, dark, erasable marks but produces dust; it is used with ventilation, damp cleanup, and no blowing on the page. One check to keep in mind: What is modified contour? Contour drawing with occasional glances at the page to relocate the hand, keeping most attention on the subject while preserving overall placement. Gesture drawing works fast, capturing the main movement and balance of a pose or object in a minute or two before detail is possible. Look at the image on screen: one hand drawn three ways (blind contour, modified contour, gesture) with annotations; describe what you actually see before you interpret it. Hold that claim up against the example in front of you, and name the exact feature that supports it before you move on.",
+     "slideTitle": "Contour: following an edge",
+     "slideBullets": [
+      "Charcoal handling",
+      "What is modified contour?",
+      "Contour: following an edge"
+     ],
+     "sourceRefs": [
+      {
+       "source": "rossol-2001",
+       "locator": "dusts: charcoal and pastel"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: worked example for contour: following an edge. Spoken point: Drawing an edge without looking at the page, which forces the eye to stay on the subject; accuracy of placement is not the goal, sustained looking is.",
+     "narration": "Turn to Gesture: movement before detail and slow down. Modified contour: Contour drawing with occasional glances at the page to relocate the hand, keeping most attention on the subject while preserving overall placement. One check to keep in mind: What is gesture drawing? A fast drawing, usually one to five minutes, that captures movement, balance, and the main directional thrusts of a subject before any detail. The useful question is not whether this sounds plausible, but what you would expect to see if it were true, and what would count against it.",
+     "slideTitle": "Gesture: movement before detail",
+     "slideBullets": [
+      "Modified contour",
+      "What is gesture drawing?",
+      "Gesture: movement before detail"
+     ],
+     "sourceRefs": [
+      {
+       "source": "betti-sale-2011",
+       "locator": "modified contour"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Gesture: movement before detail diagram. Spoken point: Contour drawing with occasional glances at the page to relocate the hand, keeping most attention on the subject while preserving overall placement.",
+     "narration": "Now to Gesture: movement before detail. Gesture drawing: A fast drawing, usually one to five minutes, that captures movement, balance, and the main directional thrusts of a subject before any detail. One check to keep in mind: What is line of action? The dominant curve or thrust running through a pose or form, used to organize a gesture drawing before limbs or parts are placed. Mark-making explores what the tool itself can do: pressure, speed, angle, and repetition change a line from faint and searching to dark and decisive. One more check to keep in mind: Drawing an edge without looking at the page, which forces the eye to stay on the subject; accuracy of placement is not the goal, sustained looking is. Compare this with the previous point: the contrast, not either point alone, is what sharpens your judgement here.",
+     "slideTitle": "Gesture: movement before detail",
+     "slideBullets": [
+      "Gesture drawing",
+      "What is line of action?",
+      "Gesture: movement before detail"
+     ],
+     "sourceRefs": [
+      {
+       "source": "betti-sale-2011",
+       "locator": "gesture drawing"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: worked example for gesture: movement before detail. Spoken point: A fast drawing, usually one to five minutes, that captures movement, balance, and the main directional thrusts of a subject before any detail.",
+     "narration": "Stay with Gesture: movement before detail for a moment. Line of action: The dominant curve or thrust running through a pose or form, used to organize a gesture drawing before limbs or parts are placed. One check to keep in mind: What is weighted line? Varying line darkness and thickness to suggest light, shadow, nearness, or emphasis, instead of one uniform outline weight everywhere. Say it back in plain words, without the technical term, and check that the meaning survives the translation.",
+     "slideTitle": "Gesture: movement before detail",
+     "slideBullets": [
+      "Line of action",
+      "What is weighted line?",
+      "Gesture: movement before detail"
+     ],
+     "sourceRefs": [
+      {
+       "source": "bridgman-1920",
+       "locator": "action and construction of the figure"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Mark: pressure, speed, angle diagram. Spoken point: Varying line darkness and thickness to suggest light, shadow, nearness, or emphasis, instead of one uniform outline weight everywhere.",
+     "narration": "The next step is Mark: pressure, speed, angle. Weighted line: Varying line darkness and thickness to suggest light, shadow, nearness, or emphasis, instead of one uniform outline weight everywhere. One check to keep in mind: What is hatching? Building tone or direction with repeated parallel lines; spacing and direction control darkness and can follow the form's surface. You will fill pages with all three, using ordinary objects, your own hand, and simple poses from photographs or a mirror. Look at the image on screen: public-domain figure study with economical gesture lines, presented as an academic construction exemplar; describe what you actually see before you interpret it. Make the test strip, the thumbnail, or the trial patch first; cheap failures on scrap are how expensive surfaces survive.",
+     "slideTitle": "Mark: pressure, speed, angle",
+     "slideBullets": [
+      "Weighted line",
+      "What is hatching?",
+      "Mark: pressure, speed, angle"
+     ],
+     "sourceRefs": [
+      {
+       "source": "betti-sale-2011",
+       "locator": "line quality and variation"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: worked example for mark: pressure, speed, angle. Spoken point: Building tone or direction with repeated parallel lines; spacing and direction control darkness and can follow the form's surface.",
+     "narration": "Turn to Mark: pressure, speed, angle and slow down. Hatching: Building tone or direction with repeated parallel lines; spacing and direction control darkness and can follow the form's surface. One check to keep in mind: What is contour line? A line that follows the edge of a form as the eye travels along it, recording changes of direction rather than naming the part being drawn. One more check to keep in mind: Charcoal gives broad, dark, erasable marks but produces dust; it is used with ventilation, damp cleanup, and no blowing on the page. Look for the boundary case, the example that nearly breaks the rule, because that is where the rule shows what it really covers.",
+     "slideTitle": "Mark: pressure, speed, angle",
+     "slideBullets": [
+      "Hatching",
+      "What is contour line?",
+      "Mark: pressure, speed, angle"
+     ],
+     "sourceRefs": [
+      {
+       "source": "cennini-1933",
+       "locator": "drawing practice and shading methods"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Choosing line for the subject diagram. Spoken point: Multiple light candidate lines left visible while the correct edge is found, a normal stage of observational drawing rather than a mistake to hide.",
+     "narration": "Now to Mark: pressure, speed, angle. Cross-contour: Lines that travel across a form, like latitude lines on a globe, describing its volume rather than only its silhouette. The aim is not neatness. Separate what is observed from what is inferred; the observation can be checked by anyone, while the inference has to earn its keep.",
+     "slideTitle": "Mark: pressure, speed, angle",
+     "slideBullets": [
+      "Cross-contour",
+      "What is blind contour?",
+      "Mark: pressure, speed, angle"
+     ],
+     "sourceRefs": [
+      {
+       "source": "betti-sale-2011",
+       "locator": "cross-contour"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: worked example for choosing line for the subject. Spoken point: Real edges differ: some are sharp, some lost in shadow, some broken by texture; drawing every edge the same way flattens the subject.",
+     "narration": "Stay with Choosing line for the subject for a moment. Searching line: Multiple light candidate lines left visible while the correct edge is found, a normal stage of observational drawing rather than a mistake to hide. Ask who made this, for whom, and under what constraint, since the answer changes what the evidence can prove.",
+     "slideTitle": "Choosing line for the subject",
+     "slideBullets": [
+      "Searching line",
+      "What is charcoal handling?",
+      "Choosing line for the subject"
+     ],
+     "sourceRefs": [
+      {
+       "source": "betti-sale-2011",
+       "locator": "exploratory line"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: full step sequence at bench scale. Spoken point: stage order, tool angle, and material state at each decision point.",
+     "narration": "The next step is Choosing line for the subject. Edge variety: Real edges differ: some are sharp, some lost in shadow, some broken by texture; drawing every edge the same way flattens the subject. The aim is a line that answers to something you saw, and a hand that can vary its mark deliberately instead of producing the same gray scratch for everything. One more check to keep in mind: Contour drawing with occasional glances at the page to relocate the hand, keeping most attention on the subject while preserving overall placement. Notice what this leaves out, and whether the omission is a gap in the evidence or a choice made by the maker.",
+     "slideTitle": "Choosing line for the subject",
+     "slideBullets": [
+      "Edge variety",
+      "What is modified contour?",
+      "Choosing line for the subject"
+     ],
+     "sourceRefs": [
+      {
+       "source": "betti-sale-2011",
+       "locator": "edges in drawing"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: common failure beside a corrected version. Spoken point: name the variable that changed, not a general judgment of quality.",
+     "narration": "Turn to Choosing line for the subject and slow down. Timed practice: Short timed poses with a visible timer train decision-making under limits; the timer is a tool, and untimed equivalents are always acceptable. Judge the result by observable evidence in the work itself, then choose exactly one revision rather than starting over.",
+     "slideTitle": "Choosing line for the subject",
+     "slideBullets": [
+      "Timed practice",
+      "What is gesture drawing?",
+      "Choosing line for the subject"
+     ],
+     "sourceRefs": [
+      {
+       "source": "betti-sale-2011",
+       "locator": "timed gesture practice"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: deterministic self-check overlay or measure. Spoken point: how to run the check and record the resulting number.",
+     "narration": "Now to Choosing line for the subject. Work at a pace that lets you stop, step back, and compare the whole page with the subject before adding detail. Test the claim at a different scale: what reads clearly from across the room may dissolve, or reverse, at arm's length.",
+     "slideTitle": "Choosing line for the subject",
+     "slideBullets": [
+      "Timed practice",
+      "What is line of action?",
+      "Choosing line for the subject"
+     ],
+     "sourceRefs": [
+      {
+       "source": "betti-sale-2011",
+       "locator": "timed gesture practice"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: one hand drawn as blind contour, placed contour and gesture — each version answers a different question about the same subject",
+     "narration": "Picture the same hand drawn three ways: a wandering blind contour, a placed contour, and a fast gesture. Start with the wandering one. Its lines may fail to meet, and a finger may drift off from the palm. Read it for changes of direction. Where the line turns, your eye was probably following a knuckle or a fold. Now move to the placed contour. Here the glances at the page have paid off, so the parts sit where they belong, yet the line should still turn where the hand's edge turns. Finally, the gesture. Don't hunt for fingernails. Look for the one dominant thrust, perhaps running from wrist to fingertips, and ask whether the rest hangs from it. Each version answers a different question: how the edge travels, where it sits, and how the whole thing moves.",
+     "slideTitle": "Reading one hand three ways",
+     "slideBullets": [
+      "Blind version: follow where the line changes direction",
+      "Placed version: position and edge turns both matter",
+      "Gesture version: find the single dominant thrust"
+     ],
+     "sourceRefs": [
+      {
+       "source": "edwards-2012",
+       "locator": "blind contour exercise"
+      },
+      {
+       "source": "betti-sale-2011",
+       "locator": "modified contour"
+      },
+      {
+       "source": "betti-sale-2011",
+       "locator": "gesture drawing"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: two rough-looking pages side by side in diagram form — searching lines record decisions while uniform scratching records none",
+     "narration": "Two pages can both look rough and mean very different things. On the first, several light lines circle a shoulder or the rim of a cup, and then one firmer line settles on the edge. That is searching. The earlier attempts show you how the correct edge was found, so leave them alone. On the second, every edge gets the same short, gray, back-and-forth scratch, from the near side to the far side, in light and in shadow. Nothing was decided. The check is to point at any dark passage and say why it is dark. Was that edge nearer, in shadow, or the part you wanted to stress? If you have an answer, the weight is doing a job. If you don't, change one thing on the next drawing, such as pressure along the shadowed side only, and compare the two.",
+     "slideTitle": "Searching or just scratching?",
+     "slideBullets": [
+      "Light candidate lines can lead to a firm edge",
+      "Identical gray scratches show no decisions",
+      "Every dark passage should have a reason"
+     ],
+     "sourceRefs": [
+      {
+       "source": "betti-sale-2011",
+       "locator": "exploratory line"
+      },
+      {
+       "source": "betti-sale-2011",
+       "locator": "line quality and variation"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: timed stages of six one-minute and three five-minute gestures — build each pose from its main thrust before adding weight",
+     "narration": "When you reach the timed gestures, set up so the clock can't push you into outlining. For each one-minute pose, spend the first few seconds only looking. Find which way the weight falls, then put down the line of action in a single confident stroke. Hang the larger masses and limbs from it, and stop when time is called even if a foot is missing. The five-minute drawings give you room to go back over that structure and press harder where the body bears down, such as a seat meeting a chair. Keep the quick lines underneath. Write the duration on every sheet, including the ones you dislike, because the full set is your evidence of practice. If a countdown gets in your way, work untimed and keep the same order.",
+     "slideTitle": "Order of work against the clock",
+     "slideBullets": [
+      "Look first, then set the line of action",
+      "Five minutes allows weight where the body presses",
+      "Label durations and keep the weak sheets"
+     ],
+     "sourceRefs": [
+      {
+       "source": "betti-sale-2011",
+       "locator": "timed gesture practice"
+      },
+      {
+       "source": "bridgman-1920",
+       "locator": "action and construction of the figure"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: claims matched to cited passages — a reading can confirm what a method is for but cannot grade your page",
+     "narration": "How would you test a claim from this unit against its cited reading? Take the idea that blind contour is about sustained looking, not accurate placement. The passage on the blind contour exercise is where you would check the purpose. It would count as a mismatch if that passage judged the drawing mainly on whether the parts landed in the right spots. For the gesture time range of one to five minutes, go to the passage on timed gesture practice and see whether the durations agree. Both of those can tell you what a method is meant to do. Neither can tell you whether your own page achieved it. That has to come from the drawing, held next to the subject.",
+     "slideTitle": "What the reading can settle",
+     "slideBullets": [
+      "Check blind contour's purpose in its cited passage",
+      "Compare gesture durations with the timed practice passage",
+      "Your own success shows only on the page"
+     ],
+     "sourceRefs": [
+      {
+       "source": "edwards-2012",
+       "locator": "blind contour exercise"
+      },
+      {
+       "source": "betti-sale-2011",
+       "locator": "timed gesture practice"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: annotated strongest page with arrows at edges and marks — notes should point to evidence that can be counted",
+     "narration": "Your last step is to choose the strongest page and write on it, so make the notes checkable. Avoid remarks like \"nice line.\" Draw a small arrow to a spot and name what happened there: pressed harder on the shaded underside, let the edge vanish into shadow, broke the line to follow a rough texture. You need sharp, lost, and broken edges at least once each. Then photograph the mark page in grayscale and count whether three distinct grays survive. For the contour, mark five places where your subject's edge changes direction and see whether at least four turn the same way in your drawing. If one misses, write down which, and name the variable you'll alter next.",
+     "slideTitle": "Annotations someone could verify",
+     "slideBullets": [
+      "Point to a spot and name the decision",
+      "Show sharp, lost and broken edges",
+      "Four of five direction changes should correspond"
+     ],
+     "sourceRefs": [
+      {
+       "source": "betti-sale-2011",
+       "locator": "edges in drawing"
+      },
+      {
+       "source": "betti-sale-2011",
+       "locator": "contour drawing"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: rubric levels with exemplars. Spoken point: place your work by observable evidence and choose one revision.",
+     "narration": "Bring the threads together before you practise. When something looks wrong, name the variable you will change next, such as size, angle, value, or edge, rather than erasing everything and starting again. Your practice task is this: produce one page each of blind contour, modified contour, and timed gesture (six one-minute and three five-minute drawings), then annotate where line weight and edge variety were deliberate. Materials — Minimal tier: pen or pencil, scrap paper. Standard tier: charcoal, newsprint pad.",
+     "slideTitle": "Practice and judgement",
+     "slideBullets": [
+      "Produce one page each of blind contour, modified contour, and timed",
+      "What is hatching?",
+      "Practice and judgement"
+     ],
+     "sourceRefs": [
+      {
+       "source": "betti-sale-2011",
+       "locator": "timed gesture practice"
+      }
+     ]
+    }
+   ],
+   "shortScript": [
+    {
+     "beat": "Slide: unit title and finished exemplar. Spoken point: Draw observed contour and one-to-five-minute gesture with varied, intentional mark.",
+     "narration": "In short, this unit asks you to do one thing well: draw observed contour and one-to-five-minute gesture with varied, intentional mark. A line in drawing is not only an outline. It can record the edge where a form turns away from the light, the speed of a movement, the weight of a body resting on a chair, or the rough surface of bark. This unit separates three uses of line so you can practice each one on purpose. Safety comes first in the studio: substitute a safer material where you can, then control dust and fumes with ventilation, wear the protective equipment the label calls for, dispose of waste as directed, and keep materials away from food, children, and pets.",
+     "slideTitle": "Line",
+     "slideBullets": [
+      "Contour line",
+      "What is contour line?",
+      "Contour: following an edge"
+     ],
+     "sourceRefs": [
+      {
+       "source": "betti-sale-2011",
+       "locator": "contour drawing"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: materials in Minimal and Standard tiers. Spoken point: substitution-first setup, with the safety note for this unit.",
+     "narration": "First, Contour: following an edge. Contour line: A line that follows the edge of a form as the eye travels along it, recording changes of direction rather than naming the part being drawn. Blind contour: Drawing an edge without looking at the page, which forces the eye to stay on the subject; accuracy of placement is not the goal, sustained looking is. One check to keep in mind: What is contour line? A line that follows the edge of a form as the eye travels along it, recording changes of direction rather than naming the part being drawn. Contour drawing follows an edge slowly, with your eye moving along the subject at the same speed as your hand. Make the test strip, the thumbnail, or the trial patch first; cheap failures on scrap are how expensive surfaces survive.",
+     "slideTitle": "Contour: following an edge",
+     "slideBullets": [
+      "Contour line",
+      "What is contour line?",
+      "Contour: following an edge"
+     ],
+     "sourceRefs": [
+      {
+       "source": "betti-sale-2011",
+       "locator": "contour drawing"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: exemplar image. Spoken point: A figure study built from a few sweeping lines that carry the pose's movement.",
+     "narration": "Next, Contour: following an edge. Charcoal handling: Charcoal gives broad, dark, erasable marks but produces dust; it is used with ventilation, damp cleanup, and no blowing on the page. One check to keep in mind: What is blind contour? Drawing an edge without looking at the page, which forces the eye to stay on the subject; accuracy of placement is not the goal, sustained looking is. Look for the boundary case, the example that nearly breaks the rule, because that is where the rule shows what it really covers.",
+     "slideTitle": "Contour: following an edge",
+     "slideBullets": [
+      "Charcoal handling",
+      "What is blind contour?",
+      "Contour: following an edge"
+     ],
+     "sourceRefs": [
+      {
+       "source": "rossol-2001",
+       "locator": "dusts: charcoal and pastel"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: diagram for contour: following an edge. Spoken point: A line that follows the edge of a form as the eye travels along it, recording changes of direction rather than naming the part being drawn.",
+     "narration": "Next, Gesture: movement before detail. Modified contour: Contour drawing with occasional glances at the page to relocate the hand, keeping most attention on the subject while preserving overall placement. Gesture drawing: A fast drawing, usually one to five minutes, that captures movement, balance, and the main directional thrusts of a subject before any detail. One check to keep in mind: What is charcoal handling? Charcoal gives broad, dark, erasable marks but produces dust; it is used with ventilation, damp cleanup, and no blowing on the page. Gesture drawing works fast, capturing the main movement and balance of a pose or object in a minute or two before detail is possible. Separate what is observed from what is inferred; the observation can be checked by anyone, while the inference has to earn its keep.",
+     "slideTitle": "Gesture: movement before detail",
+     "slideBullets": [
+      "Modified contour",
+      "What is charcoal handling?",
+      "Gesture: movement before detail"
+     ],
+     "sourceRefs": [
+      {
+       "source": "betti-sale-2011",
+       "locator": "modified contour"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: step-sequence stages 1-3. Spoken point: the decisions made before detail begins.",
+     "narration": "Next, Mark: pressure, speed, angle. Weighted line: Varying line darkness and thickness to suggest light, shadow, nearness, or emphasis, instead of one uniform outline weight everywhere. Hatching: Building tone or direction with repeated parallel lines; spacing and direction control darkness and can follow the form's surface. One check to keep in mind: What is modified contour? Contour drawing with occasional glances at the page to relocate the hand, keeping most attention on the subject while preserving overall placement. Ask who made this, for whom, and under what constraint, since the answer changes what the evidence can prove.",
+     "slideTitle": "Mark: pressure, speed, angle",
+     "slideBullets": [
+      "Weighted line",
+      "What is modified contour?",
+      "Mark: pressure, speed, angle"
+     ],
+     "sourceRefs": [
+      {
+       "source": "betti-sale-2011",
+       "locator": "line quality and variation"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: step-sequence stages 4-6. Spoken point: how the work is checked and revised.",
+     "narration": "Next, Choosing line for the subject. Searching line: Multiple light candidate lines left visible while the correct edge is found, a normal stage of observational drawing rather than a mistake to hide. Edge variety: Real edges differ: some are sharp, some lost in shadow, some broken by texture; drawing every edge the same way flattens the subject. One check to keep in mind: What is gesture drawing? A fast drawing, usually one to five minutes, that captures movement, balance, and the main directional thrusts of a subject before any detail. Mark-making explores what the tool itself can do: pressure, speed, angle, and repetition change a line from faint and searching to dark and decisive. Notice what this leaves out, and whether the omission is a gap in the evidence or a choice made by the maker.",
+     "slideTitle": "Choosing line for the subject",
+     "slideBullets": [
+      "Searching line",
+      "What is gesture drawing?",
+      "Choosing line for the subject"
+     ],
+     "sourceRefs": [
+      {
+       "source": "betti-sale-2011",
+       "locator": "exploratory line"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: rubric and self-checks. Spoken point: judge control of the named variables, record evidence, and set one revision target.",
+     "narration": "Close with practice, not with summary alone. Your task: produce one page each of blind contour, modified contour, and timed gesture (six one-minute and three five-minute drawings), then annotate where line weight and edge variety were deliberate. Materials — Minimal tier: pen or pencil, scrap paper. Standard tier: charcoal, newsprint pad. Check yourself against this standard: contour fidelity: the modified contour changes direction where the subject's edge does, at named points — secure when that evidence is visible on the page or in the stage record; if it is not, revise one named variable and record the change; gesture priority: movement and balance read clearly before any detail in the one-minute drawings — secure when that evidence is visible on the page or in the stage record; if it is not, revise one named variable and record the change.",
+     "slideTitle": "Practice and judgement",
+     "slideBullets": [
+      "Produce one page each of blind contour, modified contour, and timed",
+      "What is hatching?",
+      "Practice and judgement"
+     ],
+     "sourceRefs": [
+      {
+       "source": "betti-sale-2011",
+       "locator": "timed gesture practice"
+      }
+     ]
+    }
    ]
   },
   "coverage": [
@@ -957,42 +1887,42 @@ export const SECTION_10_UNITS: ArtUnit[] = [
     "claim": "Contour line: A line that follows the edge of a form as the eye travels along it, recording changes of direction rather than naming the part being drawn.",
     "assessedBy": [
      "card-0",
-     "quiz-0"
+     "quiz:0"
     ]
    },
    {
     "claim": "Blind contour: Drawing an edge without looking at the page, which forces the eye to stay on the subject; accuracy of placement is not the goal, sustained looking is.",
     "assessedBy": [
      "card-1",
-     "quiz-1"
+     "quiz:1"
     ]
    },
    {
     "claim": "Charcoal handling: Charcoal gives broad, dark, erasable marks but produces dust; it is used with ventilation, damp cleanup, and no blowing on the page.",
     "assessedBy": [
      "card-2",
-     "quiz-2"
+     "quiz:4"
     ]
    },
    {
     "claim": "Modified contour: Contour drawing with occasional glances at the page to relocate the hand, keeping most attention on the subject while preserving overall placement.",
     "assessedBy": [
      "card-3",
-     "quiz-3"
+     "quiz:2"
     ]
    },
    {
     "claim": "Gesture drawing: A fast drawing, usually one to five minutes, that captures movement, balance, and the main directional thrusts of a subject before any detail.",
     "assessedBy": [
      "card-4",
-     "quiz-4"
+     "quiz:5"
     ]
    },
    {
     "claim": "Line of action: The dominant curve or thrust running through a pose or form, used to organize a gesture drawing before limbs or parts are placed.",
     "assessedBy": [
      "card-5",
-     "quiz-5"
+     "quiz:3"
     ]
    },
    {
@@ -1028,7 +1958,7 @@ export const SECTION_10_UNITS: ArtUnit[] = [
   ],
   "prerequisiteNote": "",
   "outcome": "Sight-measure ratios and angles and check a drawing against them within a stated tolerance.",
-  "entry": "Drawings usually go wrong in proportion before they go wrong in detail. A head is drawn too large because heads matter to us, a table leg too short because it was boring to look at, a bottle too wide because its label was interesting. Measurement replaces these guesses with comparisons. Holding a pencil at arm's length, you can compare one length against another: how many times does the width of the mug fit into its height, and where does the handle sit along that height? Angles can be compared the same way, by tilting the pencil until it matches a sloping edge. These are ratios, and ratios survive changes of size, which is why a small drawing can still be accurate. This unit teaches sight-measuring, a simple unit system for a subject, and a checking routine with a stated tolerance, so 'looks about right' becomes 'within five percent of the measured ratio.' You will measure household objects and a chair, build drawings on the measured scaffold, and keep the numbers on the page where you can audit them later. When something looks wrong, name the variable you will change next, such as size, angle, value, or edge, rather than erasing everything and starting again. A short written note after each session, naming one observation and one next correction, turns practice into a sequence you can improve.",
+  "entry": "Drawings usually go wrong in proportion before they go wrong in detail. A head is drawn too large because heads matter to us, a table leg too short because it was boring to look at, a bottle too wide because its label was interesting. Measurement replaces these guesses with comparisons. Holding a pencil at arm's length, you can compare one length against another: how many times does the width of the mug fit into its height, and where does the handle sit along that height? Angles can be compared the same way, by tilting the pencil until it matches a sloping edge. These are ratios, and ratios survive changes of size, which is why a small drawing can still be accurate. This unit teaches sight-measuring, a simple unit system for a subject, and a checking routine with a stated tolerance, so 'looks about right' becomes 'within five percent of the measured ratio.' You will measure household objects and a chair, build drawings on the measured scaffold, and keep the numbers on the page where you can audit them later. Finish by noting the measurement or comparison you will trust next time. End with the specific passage of the drawing you would redo, and why.",
   "study": [
    {
     "heading": "Sight-measuring with a pencil",
@@ -1042,6 +1972,29 @@ export const SECTION_10_UNITS: ArtUnit[] = [
        }
       ]
      },
+     {
+      "text": "Proportional divider: A two-ended instrument that transfers a ratio directly from subject to page at a chosen scale, speeding checks that sight-measuring establishes.",
+      "sourceRefs": [
+       {
+        "source": "mayer-1991",
+        "locator": "drawing instruments"
+       }
+      ]
+     },
+     {
+      "text": "Constant viewpoint: Measurement is valid only from one fixed eye position; moving the head changes every ratio, so the viewpoint is marked and returned to.",
+      "sourceRefs": [
+       {
+        "source": "alberti-1966",
+        "locator": "the fixed viewpoint in perspective"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "heading": "Ratios and a unit system",
+    "bullets": [
      {
       "text": "Ratio: A size relationship such as width-to-height that stays true when the whole drawing is scaled up or down, unlike absolute measurements.",
       "sourceRefs": [
@@ -1059,11 +2012,20 @@ export const SECTION_10_UNITS: ArtUnit[] = [
         "locator": "proportional units in figure construction"
        }
       ]
+     },
+     {
+      "text": "Envelope: The simple outer shape, often a tilted rectangle or polygon, that contains the whole subject and fixes its overall proportion first.",
+      "sourceRefs": [
+       {
+        "source": "betti-sale-2011",
+        "locator": "envelope and blocking in"
+       }
+      ]
      }
     ]
    },
    {
-    "heading": "Ratios and a unit system",
+    "heading": "Angles and alignments",
     "bullets": [
      {
       "text": "Plumb and level checks: Comparing edges and alignments against true vertical and horizontal, which exposes tilts the eye otherwise excuses.",
@@ -1095,38 +2057,6 @@ export const SECTION_10_UNITS: ArtUnit[] = [
     ]
    },
    {
-    "heading": "Angles and alignments",
-    "bullets": [
-     {
-      "text": "Envelope: The simple outer shape, often a tilted rectangle or polygon, that contains the whole subject and fixes its overall proportion first.",
-      "sourceRefs": [
-       {
-        "source": "betti-sale-2011",
-        "locator": "envelope and blocking in"
-       }
-      ]
-     },
-     {
-      "text": "Negative-shape check: Measuring the empty shapes between parts, whose proportions often reveal errors that the parts themselves hide.",
-      "sourceRefs": [
-       {
-        "source": "edwards-2012",
-        "locator": "negative space as a checking tool"
-       }
-      ]
-     },
-     {
-      "text": "Tolerance: A stated acceptable error, such as five percent of a ratio, decided before checking so the verdict is not adjusted to fit the drawing.",
-      "sourceRefs": [
-       {
-        "source": "betti-sale-2011",
-        "locator": "checking proportion"
-       }
-      ]
-     }
-    ]
-   },
-   {
     "heading": "Checking against a tolerance",
     "bullets": [
      {
@@ -1139,20 +2069,20 @@ export const SECTION_10_UNITS: ArtUnit[] = [
       ]
      },
      {
-      "text": "Constant viewpoint: Measurement is valid only from one fixed eye position; moving the head changes every ratio, so the viewpoint is marked and returned to.",
+      "text": "Tolerance: A stated acceptable error, such as five percent of a ratio, decided before checking so the verdict is not adjusted to fit the drawing.",
       "sourceRefs": [
        {
-        "source": "alberti-1966",
-        "locator": "the fixed viewpoint in perspective"
+        "source": "betti-sale-2011",
+        "locator": "checking proportion"
        }
       ]
      },
      {
-      "text": "Proportional divider: A two-ended instrument that transfers a ratio directly from subject to page at a chosen scale, speeding checks that sight-measuring establishes.",
+      "text": "Negative-shape check: Measuring the empty shapes between parts, whose proportions often reveal errors that the parts themselves hide.",
       "sourceRefs": [
        {
-        "source": "mayer-1991",
-        "locator": "drawing instruments"
+        "source": "edwards-2012",
+        "locator": "negative space as a checking tool"
        }
       ]
      }
@@ -1271,12 +2201,29 @@ export const SECTION_10_UNITS: ArtUnit[] = [
   ],
   "quiz": [
    {
-    "question": "Which statement best describes sight-measuring?",
+    "question": "Which option correctly defines ratio?",
     "options": [
-     "Size relationship that survives changes of scale",
      "Tilting a pencil to match a sloping edge exactly",
      "Comparing lengths with a pencil at arm's length",
-     "One chosen length used to count all the others"
+     "Instrument transferring ratios at a chosen scale",
+     "Size relationship that survives changes of scale"
+    ],
+    "answerIndex": 3,
+    "explanation": "A size relationship such as width-to-height that stays true when the whole drawing is scaled up or down, unlike absolute measurements.",
+    "sourceRefs": [
+     {
+      "source": "betti-sale-2011",
+      "locator": "proportion as ratio"
+     }
+    ]
+   },
+   {
+    "question": "A learner asks about sight-measuring. Which answer is correct?",
+    "options": [
+     "One chosen length used to count all the others",
+     "Tilting a pencil to match a sloping edge exactly",
+     "Comparing lengths with a pencil at arm's length",
+     "Size relationship that survives changes of scale"
     ],
     "answerIndex": 2,
     "explanation": "Comparing lengths by holding a pencil or stick at a fixed arm's length and marking extents with the thumb, keeping the viewing distance constant.",
@@ -1288,31 +2235,31 @@ export const SECTION_10_UNITS: ArtUnit[] = [
     ]
    },
    {
-    "question": "Which statement best describes ratio?",
+    "question": "What does landmark points mean in this unit?",
     "options": [
-     "Tilting a pencil to match a sloping edge exactly",
-     "Size relationship that survives changes of scale",
-     "Instrument transferring ratios at a chosen scale",
-     "Comparing lengths with a pencil at arm's length"
+     "Fixed points that scaffold the whole drawing first",
+     "Simple outer shape fixing overall proportion first",
+     "Checking alignments against vertical and horizontal",
+     "Size relationship that survives changes of scale"
     ],
-    "answerIndex": 1,
-    "explanation": "A size relationship such as width-to-height that stays true when the whole drawing is scaled up or down, unlike absolute measurements.",
+    "answerIndex": 0,
+    "explanation": "Identifiable points, such as corners and junctions, whose relative positions are fixed first so the drawing has a checkable scaffold.",
     "sourceRefs": [
      {
       "source": "betti-sale-2011",
-      "locator": "proportion as ratio"
+      "locator": "landmarks and placement"
      }
     ]
    },
    {
-    "question": "Which statement best describes unit of measure?",
+    "question": "In practice, unit of measure refers to what?",
     "options": [
-     "One chosen length used to count all the others",
-     "Acceptable error stated before checking begins",
      "Comparing lengths with a pencil at arm's length",
+     "Acceptable error stated before checking begins",
+     "One chosen length used to count all the others",
      "Empty shapes measured to reveal hidden errors"
     ],
-    "answerIndex": 0,
+    "answerIndex": 2,
     "explanation": "One chosen length in the subject, such as a head height or mug width, against which all other lengths are counted.",
     "sourceRefs": [
      {
@@ -1322,14 +2269,14 @@ export const SECTION_10_UNITS: ArtUnit[] = [
     ]
    },
    {
-    "question": "Which statement best describes plumb and level checks?",
+    "question": "Which description of plumb and level checks is accurate?",
     "options": [
-     "Fixed points that scaffold the whole drawing first",
      "Simple outer shape fixing overall proportion first",
+     "Checking alignments against vertical and horizontal",
      "Size relationship that survives changes of scale",
-     "Checking alignments against vertical and horizontal"
+     "Fixed points that scaffold the whole drawing first"
     ],
-    "answerIndex": 3,
+    "answerIndex": 1,
     "explanation": "Comparing edges and alignments against true vertical and horizontal, which exposes tilts the eye otherwise excuses.",
     "sourceRefs": [
      {
@@ -1341,8 +2288,8 @@ export const SECTION_10_UNITS: ArtUnit[] = [
    {
     "question": "Which statement best describes angle sighting?",
     "options": [
-     "Size relationship that survives changes of scale",
      "Instrument transferring ratios at a chosen scale",
+     "Size relationship that survives changes of scale",
      "Tilting a pencil to match a sloping edge exactly",
      "Comparing lengths with a pencil at arm's length"
     ],
@@ -1352,23 +2299,6 @@ export const SECTION_10_UNITS: ArtUnit[] = [
      {
       "source": "betti-sale-2011",
       "locator": "measuring angles"
-     }
-    ]
-   },
-   {
-    "question": "Which statement best describes landmark points?",
-    "options": [
-     "Simple outer shape fixing overall proportion first",
-     "Fixed points that scaffold the whole drawing first",
-     "Checking alignments against vertical and horizontal",
-     "Size relationship that survives changes of scale"
-    ],
-    "answerIndex": 1,
-    "explanation": "Identifiable points, such as corners and junctions, whose relative positions are fixed first so the drawing has a checkable scaffold.",
-    "sourceRefs": [
-     {
-      "source": "betti-sale-2011",
-      "locator": "landmarks and placement"
      }
     ]
    }
@@ -1446,7 +2376,476 @@ export const SECTION_10_UNITS: ArtUnit[] = [
     "Slide: full step sequence at bench scale. Spoken point: stage order, tool angle, and material state at each decision point.",
     "Slide: common failure beside a corrected version. Spoken point: name the variable that changed, not a general judgment of quality.",
     "Slide: deterministic self-check overlay or measure. Spoken point: how to run the check and record the resulting number.",
+    "Slide: extended arm sighting a mug's width against its height — one width becomes the unit that counts every other length",
+    "Slide: marked viewpoint and chair position — re-measuring the first ratio separates a shifted eye from a drawing error",
+    "Slide: chair built from envelope to landmarks to measurement table — work from the whole to parts and log every error",
+    "Slide: unit claims matched to their cited passages — each reference supports a different thing and none replaces your numbers",
+    "Slide: visible construction scaffold with a plumb line and a gap between chair legs — a second check exposes what the parts hide",
     "Slide: rubric levels with exemplars. Spoken point: place your work by observable evidence and choose one revision."
+   ],
+   "deepScript": [
+    {
+     "beat": "Slide: unit title and outcome. Spoken point: Sight-measure ratios and angles and check a drawing against them within a stated tolerance.",
+     "narration": "This lecture is about Proportion & measurement. By the end, you should be able to do this: sight-measure ratios and angles and check a drawing against them within a stated tolerance. Drawings usually go wrong in proportion before they go wrong in detail. A head is drawn too large because heads matter to us, a table leg too short because it was boring to look at, a bottle too wide because its label was interesting. Measurement replaces these guesses with comparisons. Look at the image on screen: fix viewpoint; mark chair and subject positions, then Choose a unit length and measure three ratios, then Draw the envelope; describe what you actually see before you interpret it. Safety comes first in the studio: substitute a safer material where you can, then control dust and fumes with ventilation, wear the protective equipment the label calls for, dispose of waste as directed, and keep materials away from food, children, and pets. Hold that claim up against the example in front of you, and name the exact feature that supports it before you move on.",
+     "slideTitle": "Proportion & measurement",
+     "slideBullets": [
+      "Sight-measuring",
+      "What is sight-measuring?",
+      "Sight-measuring with a pencil"
+     ],
+     "sourceRefs": [
+      {
+       "source": "betti-sale-2011",
+       "locator": "sight measurement and proportion"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: workspace and materials tiers. Spoken point: safe setup by substitution first, then the Standard-tier option.",
+     "narration": "Now to Sight-measuring with a pencil. Sight-measuring: Comparing lengths by holding a pencil or stick at a fixed arm's length and marking extents with the thumb, keeping the viewing distance constant. One check to keep in mind: What is ratio? A size relationship such as width-to-height that stays true when the whole drawing is scaled up or down, unlike absolute measurements. Holding a pencil at arm's length, you can compare one length against another: how many times does the width of the mug fit into its height, and where does the handle sit along that height? The useful question is not whether this sounds plausible, but what you would expect to see if it were true, and what would count against it.",
+     "slideTitle": "Sight-measuring with a pencil",
+     "slideBullets": [
+      "Sight-measuring",
+      "What is ratio?",
+      "Sight-measuring with a pencil"
+     ],
+     "sourceRefs": [
+      {
+       "source": "betti-sale-2011",
+       "locator": "sight measurement and proportion"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: exemplar image. Spoken point: An extended arm holding a pencil whose thumb mark spans a mug's width, compared with its height.",
+     "narration": "Stay with Sight-measuring with a pencil for a moment. Proportional divider: A two-ended instrument that transfers a ratio directly from subject to page at a chosen scale, speeding checks that sight-measuring establishes. Judge the result by observable evidence in the work itself, then choose exactly one revision rather than starting over.",
+     "slideTitle": "Sight-measuring with a pencil",
+     "slideBullets": [
+      "Proportional divider",
+      "What is angle sighting?",
+      "Sight-measuring with a pencil"
+     ],
+     "sourceRefs": [
+      {
+       "source": "mayer-1991",
+       "locator": "drawing instruments"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Sight-measuring with a pencil diagram. Spoken point: Comparing lengths by holding a pencil or stick at a fixed arm's length and marking extents with the thumb, keeping the viewing distance constant.",
+     "narration": "The next step is Sight-measuring with a pencil. Constant viewpoint: Measurement is valid only from one fixed eye position; moving the head changes every ratio, so the viewpoint is marked and returned to. A short written note after each session, naming one observation and one next correction, turns practice into a sequence you can improve. One more check to keep in mind: Comparing edges and alignments against true vertical and horizontal, which exposes tilts the eye otherwise excuses. Keep the chronology straight here, because a cause that arrives after its supposed effect is not a cause at all.",
+     "slideTitle": "Sight-measuring with a pencil",
+     "slideBullets": [
+      "Constant viewpoint",
+      "What is plumb and level checks?",
+      "Sight-measuring with a pencil"
+     ],
+     "sourceRefs": [
+      {
+       "source": "alberti-1966",
+       "locator": "the fixed viewpoint in perspective"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: worked example for sight-measuring with a pencil. Spoken point: A size relationship such as width-to-height that stays true when the whole drawing is scaled up or down, unlike absolute measurements.",
+     "narration": "Turn to Ratios and a unit system and slow down. Ratio: A size relationship such as width-to-height that stays true when the whole drawing is scaled up or down, unlike absolute measurements. One check to keep in mind: What is unit of measure? One chosen length in the subject, such as a head height or mug width, against which all other lengths are counted. One more check to keep in mind: Comparing lengths by holding a pencil or stick at a fixed arm's length and marking extents with the thumb, keeping the viewing distance constant. Work from the large relationships to the small ones, and step back often enough that the whole stays in charge of the parts.",
+     "slideTitle": "Ratios and a unit system",
+     "slideBullets": [
+      "Ratio",
+      "What is unit of measure?",
+      "Ratios and a unit system"
+     ],
+     "sourceRefs": [
+      {
+       "source": "betti-sale-2011",
+       "locator": "proportion as ratio"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Ratios and a unit system diagram. Spoken point: Comparing edges and alignments against true vertical and horizontal, which exposes tilts the eye otherwise excuses.",
+     "narration": "Now to Ratios and a unit system. Unit of measure: One chosen length in the subject, such as a head height or mug width, against which all other lengths are counted. One check to keep in mind: What is plumb and level checks? Comparing edges and alignments against true vertical and horizontal, which exposes tilts the eye otherwise excuses. Angles can be compared the same way, by tilting the pencil until it matches a sloping edge. Look at the image on screen: public-domain academic study with construction lines and proportional divisions visible; describe what you actually see before you interpret it. Compare this with the previous point: the contrast, not either point alone, is what sharpens your judgement here.",
+     "slideTitle": "Ratios and a unit system",
+     "slideBullets": [
+      "Unit of measure",
+      "What is plumb and level checks?",
+      "Ratios and a unit system"
+     ],
+     "sourceRefs": [
+      {
+       "source": "bridgman-1920",
+       "locator": "proportional units in figure construction"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: worked example for ratios and a unit system. Spoken point: Tilting the sighting pencil until it parallels a sloping edge, then transferring that tilt to the page without rotating the wrist.",
+     "narration": "Stay with Ratios and a unit system for a moment. Envelope: The simple outer shape, often a tilted rectangle or polygon, that contains the whole subject and fixes its overall proportion first. One check to keep in mind: What is negative-shape check? Measuring the empty shapes between parts, whose proportions often reveal errors that the parts themselves hide. This unit teaches sight-measuring, a simple unit system for a subject, and a checking routine with a stated tolerance, so 'looks about right' becomes 'within five percent of the measured ratio.' You will measure household objects and a chair, build drawings on the measured scaffold, and keep the numbers on the page where you can audit them later. Look at the image on screen: arm extended with pencil and thumb mark, sight lines to a mug's width and height, ratio notation; describe what you actually see before you interpret it. Make the test strip, the thumbnail, or the trial patch first; cheap failures on scrap are how expensive surfaces survive.",
+     "slideTitle": "Ratios and a unit system",
+     "slideBullets": [
+      "Envelope",
+      "What is negative-shape check?",
+      "Ratios and a unit system"
+     ],
+     "sourceRefs": [
+      {
+       "source": "betti-sale-2011",
+       "locator": "envelope and blocking in"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Angles and alignments diagram. Spoken point: The simple outer shape, often a tilted rectangle or polygon, that contains the whole subject and fixes its overall proportion first.",
+     "narration": "The next step is Angles and alignments. Plumb and level checks: Comparing edges and alignments against true vertical and horizontal, which exposes tilts the eye otherwise excuses. One check to keep in mind: What is angle sighting? Tilting the sighting pencil until it parallels a sloping edge, then transferring that tilt to the page without rotating the wrist. Say it back in plain words, without the technical term, and check that the meaning survives the translation.",
+     "slideTitle": "Angles and alignments",
+     "slideBullets": [
+      "Plumb and level checks",
+      "What is angle sighting?",
+      "Angles and alignments"
+     ],
+     "sourceRefs": [
+      {
+       "source": "betti-sale-2011",
+       "locator": "vertical and horizontal references"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: worked example for angles and alignments. Spoken point: Measuring the empty shapes between parts, whose proportions often reveal errors that the parts themselves hide.",
+     "narration": "Turn to Angles and alignments and slow down. Angle sighting: Tilting the sighting pencil until it parallels a sloping edge, then transferring that tilt to the page without rotating the wrist. One check to keep in mind: What is landmark points? Identifiable points, such as corners and junctions, whose relative positions are fixed first so the drawing has a checkable scaffold. These are ratios, and ratios survive changes of size, which is why a small drawing can still be accurate. One more check to keep in mind: A size relationship such as width-to-height that stays true when the whole drawing is scaled up or down, unlike absolute measurements. Look for the boundary case, the example that nearly breaks the rule, because that is where the rule shows what it really covers.",
+     "slideTitle": "Angles and alignments",
+     "slideBullets": [
+      "Angle sighting",
+      "What is landmark points?",
+      "Angles and alignments"
+     ],
+     "sourceRefs": [
+      {
+       "source": "betti-sale-2011",
+       "locator": "measuring angles"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Checking against a tolerance diagram. Spoken point: The difference between drawn and measured ratio divided by the measured ratio, expressed as a percent, so errors are comparable across subjects.",
+     "narration": "Now to Angles and alignments. Landmark points: Identifiable points, such as corners and junctions, whose relative positions are fixed first so the drawing has a checkable scaffold. One check to keep in mind: What is envelope? The simple outer shape, often a tilted rectangle or polygon, that contains the whole subject and fixes its overall proportion first. Separate what is observed from what is inferred; the observation can be checked by anyone, while the inference has to earn its keep.",
+     "slideTitle": "Angles and alignments",
+     "slideBullets": [
+      "Landmark points",
+      "What is envelope?",
+      "Angles and alignments"
+     ],
+     "sourceRefs": [
+      {
+       "source": "betti-sale-2011",
+       "locator": "landmarks and placement"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: worked example for checking against a tolerance. Spoken point: Measurement is valid only from one fixed eye position; moving the head changes every ratio, so the viewpoint is marked and returned to.",
+     "narration": "Stay with Checking against a tolerance for a moment. Error percentage: The difference between drawn and measured ratio divided by the measured ratio, expressed as a percent, so errors are comparable across subjects. Test the claim at a different scale: what reads clearly from across the room may dissolve, or reverse, at arm's length.",
+     "slideTitle": "Checking against a tolerance",
+     "slideBullets": [
+      "Error percentage",
+      "What is unit of measure?",
+      "Checking against a tolerance"
+     ],
+     "sourceRefs": [
+      {
+       "source": "betti-sale-2011",
+       "locator": "measuring drawing accuracy"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: full step sequence at bench scale. Spoken point: stage order, tool angle, and material state at each decision point.",
+     "narration": "The next step is Checking against a tolerance. Tolerance: A stated acceptable error, such as five percent of a ratio, decided before checking so the verdict is not adjusted to fit the drawing. When something looks wrong, name the variable you will change next, such as size, angle, value, or edge, rather than erasing everything and starting again. Notice what this leaves out, and whether the omission is a gap in the evidence or a choice made by the maker.",
+     "slideTitle": "Checking against a tolerance",
+     "slideBullets": [
+      "Tolerance",
+      "What is ratio?",
+      "Checking against a tolerance"
+     ],
+     "sourceRefs": [
+      {
+       "source": "betti-sale-2011",
+       "locator": "checking proportion"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: common failure beside a corrected version. Spoken point: name the variable that changed, not a general judgment of quality.",
+     "narration": "Turn to Checking against a tolerance and slow down. Negative-shape check: Measuring the empty shapes between parts, whose proportions often reveal errors that the parts themselves hide. One check to keep in mind: What is sight-measuring? Comparing lengths by holding a pencil or stick at a fixed arm's length and marking extents with the thumb, keeping the viewing distance constant. One more check to keep in mind: One chosen length in the subject, such as a head height or mug width, against which all other lengths are counted. Ask who made this, for whom, and under what constraint, since the answer changes what the evidence can prove.",
+     "slideTitle": "Checking against a tolerance",
+     "slideBullets": [
+      "Negative-shape check",
+      "What is sight-measuring?",
+      "Checking against a tolerance"
+     ],
+     "sourceRefs": [
+      {
+       "source": "edwards-2012",
+       "locator": "negative space as a checking tool"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: deterministic self-check overlay or measure. Spoken point: how to run the check and record the resulting number.",
+     "narration": "Now to Checking against a tolerance. Name the material and the process before you name the style; style labels explain less than they appear to.",
+     "slideTitle": "Checking against a tolerance",
+     "slideBullets": [
+      "Proportional divider",
+      "What is landmark points?",
+      "Checking against a tolerance"
+     ],
+     "sourceRefs": [
+      {
+       "source": "mayer-1991",
+       "locator": "drawing instruments"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: extended arm sighting a mug's width against its height — one width becomes the unit that counts every other length",
+     "narration": "Follow the mug through one full comparison. Your arm is straight, the pencil's tip sits at one side of the mug, and your thumb marks the other side. That span is now your unit. Without bending the elbow, turn the pencil upright and step that width down the height, counting as you go. Suppose it fits once with a piece left over. Don't round it off. Judge the leftover as a fraction of the width and write the whole figure down. Then ask where the handle begins and ends along that height, using the same unit. Only after those numbers exist do you draw, and the page can be any size, because you are copying the relationship.",
+     "slideTitle": "Stepping a width down the mug",
+     "slideBullets": [
+      "Thumb marks the width as your unit",
+      "Record leftover fractions instead of rounding",
+      "Place the handle using the same unit"
+     ],
+     "sourceRefs": [
+      {
+       "source": "betti-sale-2011",
+       "locator": "sight measurement and proportion"
+      },
+      {
+       "source": "betti-sale-2011",
+       "locator": "proportion as ratio"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: marked viewpoint and chair position — re-measuring the first ratio separates a shifted eye from a drawing error",
+     "narration": "A mismatch between your drawing and your subject doesn't always mean your hand slipped. Imagine you measure the chair seat against the back, lean in to study a joint, then measure a leg. Each reading may have been taken carefully, yet they no longer belong to the same view. The drawing combines two chairs. Before correcting any line, return your eye to the marked position and take the first ratio again. If it comes out as before, the fault is probably on the page. If it has changed, suspect your stance or a bent elbow, and fix that first. Erasing would only hide which of the two went wrong.",
+     "slideTitle": "Slipped hand or shifted eye?",
+     "slideBullets": [
+      "Leaning in mixes two different views",
+      "Repeat the first ratio from the mark",
+      "Fix stance before correcting any line"
+     ],
+     "sourceRefs": [
+      {
+       "source": "alberti-1966",
+       "locator": "the fixed viewpoint in perspective"
+      },
+      {
+       "source": "betti-sale-2011",
+       "locator": "checking proportion"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: chair built from envelope to landmarks to measurement table — work from the whole to parts and log every error",
+     "narration": "For the chair, resist starting with the part you find most interesting. Enclose the whole thing in an envelope first, perhaps a tilted polygon, and check its height against its width. Next place landmarks where legs meet the seat and where the back begins. Sight at least three sloping edges, holding your wrist still as you carry each tilt across. Now make a table: the unit, each measured ratio, the same ratio taken from your drawing, and the error. To get that error, take the difference, divide by the measured value, and multiply by a hundred. Log the misses too. Then fix only the largest one, re-measure, and keep the old number beside the new.",
+     "slideTitle": "Building the chair and its table",
+     "slideBullets": [
+      "Envelope and landmarks come before any detail",
+      "Table pairs measured and drawn ratios",
+      "Correct the largest error, keeping both numbers"
+     ],
+     "sourceRefs": [
+      {
+       "source": "betti-sale-2011",
+       "locator": "envelope and blocking in"
+      },
+      {
+       "source": "betti-sale-2011",
+       "locator": "measuring angles"
+      },
+      {
+       "source": "betti-sale-2011",
+       "locator": "measuring drawing accuracy"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: unit claims matched to their cited passages — each reference supports a different thing and none replaces your numbers",
+     "narration": "Suppose you want to check this unit's claim that ratios survive a change of size. The cited passage on proportion as ratio is the place to see how the relationship is defined. If it treated proportion as matching absolute lengths, that would be a mismatch. The rule about holding one eye position has a separate reference, on the fixed viewpoint in perspective. Read that one for why viewpoint matters, and don't expect it to justify a five-percent limit. The tolerance is something the unit states as a decision made before checking. A passage on measuring drawing accuracy could inform that choice, but only your recorded numbers show whether you met it.",
+     "slideTitle": "Matching each claim to evidence",
+     "slideBullets": [
+      "Ratio passage: how the relationship is defined",
+      "Viewpoint reference: why a fixed eye matters",
+      "Recorded numbers show whether tolerance was met"
+     ],
+     "sourceRefs": [
+      {
+       "source": "betti-sale-2011",
+       "locator": "proportion as ratio"
+      },
+      {
+       "source": "alberti-1966",
+       "locator": "the fixed viewpoint in perspective"
+      },
+      {
+       "source": "betti-sale-2011",
+       "locator": "measuring drawing accuracy"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: visible construction scaffold with a plumb line and a gap between chair legs — a second check exposes what the parts hide",
+     "narration": "Think of a study drawing with light construction lines left in, and borrow that habit. Leave your scaffold visible, then question it from a second direction. Drop a true vertical from one corner of the chair and note what falls beneath it. Compare the gap between two legs, treating that emptiness as a shape with its own width and height. If the legs looked convincing but the gap is too narrow, at least one of them has moved.",
+     "slideTitle": "A second opinion from empty space",
+     "slideBullets": [
+      "Keep construction lines visible as evidence",
+      "Check what falls beneath a true vertical",
+      "A narrow gap reveals a moved leg"
+     ],
+     "sourceRefs": [
+      {
+       "source": "betti-sale-2011",
+       "locator": "vertical and horizontal references"
+      },
+      {
+       "source": "edwards-2012",
+       "locator": "negative space as a checking tool"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: rubric levels with exemplars. Spoken point: place your work by observable evidence and choose one revision.",
+     "narration": "Bring the threads together before you practise. Your practice task is this: sight-measure a mug and a chair: record at least five ratios and three angles for each, draw both on a measured scaffold, and report error percentages against a five-percent tolerance. Materials — Minimal tier: pencil as sighting stick, ruler. Standard tier: pencil, ruler, proportional divider. Judge the attempt against these tests: scaffold first: envelope and landmarks precede detail in the stage record — secure when that evidence is visible on the page or in the stage record; if it is not, revise one named variable and record the change; ratio record: at least five ratios per subject are written on the page with the unit named — secure when that evidence is visible on the page or in the stage record; if it is not, revise one named variable and record the change; angle record: at least three sighted angles are transferred and checked — secure when that evidence is visible on the page or in the stage record; if it is not, revise one named variable and record the change. Before you begin, the safety rule for this task: low-hazard unit. Keep the sighting pencil at arm's length without leaning over the subject, take posture breaks during long measuring sessions, and keep walkways clear of the marked viewpoint setup.",
+     "slideTitle": "Practice and judgement",
+     "slideBullets": [
+      "Sight-measure a mug and a chair",
+      "What is negative-shape check?",
+      "Practice and judgement"
+     ],
+     "sourceRefs": [
+      {
+       "source": "mayer-1991",
+       "locator": "drawing instruments"
+      }
+     ]
+    }
+   ],
+   "shortScript": [
+    {
+     "beat": "Slide: unit title and finished exemplar. Spoken point: Sight-measure ratios and angles and check a drawing against them within a stated tolerance.",
+     "narration": "In short, this unit asks you to do one thing well: sight-measure ratios and angles and check a drawing against them within a stated tolerance. Drawings usually go wrong in proportion before they go wrong in detail. A head is drawn too large because heads matter to us, a table leg too short because it was boring to look at, a bottle too wide because its label was interesting. Measurement replaces these guesses with comparisons. Safety comes first in the studio: substitute a safer material where you can, then control dust and fumes with ventilation, wear the protective equipment the label calls for, dispose of waste as directed, and keep materials away from food, children, and pets.",
+     "slideTitle": "Proportion & measurement",
+     "slideBullets": [
+      "Sight-measuring",
+      "What is sight-measuring?",
+      "Sight-measuring with a pencil"
+     ],
+     "sourceRefs": [
+      {
+       "source": "betti-sale-2011",
+       "locator": "sight measurement and proportion"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: materials in Minimal and Standard tiers. Spoken point: substitution-first setup, with the safety note for this unit.",
+     "narration": "First, Sight-measuring with a pencil. Sight-measuring: Comparing lengths by holding a pencil or stick at a fixed arm's length and marking extents with the thumb, keeping the viewing distance constant. Ratio: A size relationship such as width-to-height that stays true when the whole drawing is scaled up or down, unlike absolute measurements. One check to keep in mind: What is sight-measuring? Comparing lengths by holding a pencil or stick at a fixed arm's length and marking extents with the thumb, keeping the viewing distance constant. Holding a pencil at arm's length, you can compare one length against another: how many times does the width of the mug fit into its height, and where does the handle sit along that height? Make the test strip, the thumbnail, or the trial patch first; cheap failures on scrap are how expensive surfaces survive.",
+     "slideTitle": "Sight-measuring with a pencil",
+     "slideBullets": [
+      "Sight-measuring",
+      "What is sight-measuring?",
+      "Sight-measuring with a pencil"
+     ],
+     "sourceRefs": [
+      {
+       "source": "betti-sale-2011",
+       "locator": "sight measurement and proportion"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: exemplar image. Spoken point: An extended arm holding a pencil whose thumb mark spans a mug's width, compared with its height.",
+     "narration": "Next, Sight-measuring with a pencil. Envelope: The simple outer shape, often a tilted rectangle or polygon, that contains the whole subject and fixes its overall proportion first. Negative-shape check: Measuring the empty shapes between parts, whose proportions often reveal errors that the parts themselves hide. One check to keep in mind: What is plumb and level checks? Comparing edges and alignments against true vertical and horizontal, which exposes tilts the eye otherwise excuses. Test the claim at a different scale: what reads clearly from across the room may dissolve, or reverse, at arm's length.",
+     "slideTitle": "Sight-measuring with a pencil",
+     "slideBullets": [
+      "Envelope",
+      "What is plumb and level checks?",
+      "Sight-measuring with a pencil"
+     ],
+     "sourceRefs": [
+      {
+       "source": "betti-sale-2011",
+       "locator": "envelope and blocking in"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: diagram for sight-measuring with a pencil. Spoken point: Comparing lengths by holding a pencil or stick at a fixed arm's length and marking extents with the thumb, keeping the viewing distance constant.",
+     "narration": "Next, Ratios and a unit system. Unit of measure: One chosen length in the subject, such as a head height or mug width, against which all other lengths are counted. One check to keep in mind: What is ratio? A size relationship such as width-to-height that stays true when the whole drawing is scaled up or down, unlike absolute measurements. Ask who made this, for whom, and under what constraint, since the answer changes what the evidence can prove.",
+     "slideTitle": "Ratios and a unit system",
+     "slideBullets": [
+      "Unit of measure",
+      "What is ratio?",
+      "Ratios and a unit system"
+     ],
+     "sourceRefs": [
+      {
+       "source": "bridgman-1920",
+       "locator": "proportional units in figure construction"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: step-sequence stages 1-3. Spoken point: the decisions made before detail begins.",
+     "narration": "Next, Angles and alignments. Plumb and level checks: Comparing edges and alignments against true vertical and horizontal, which exposes tilts the eye otherwise excuses. Angle sighting: Tilting the sighting pencil until it parallels a sloping edge, then transferring that tilt to the page without rotating the wrist. One check to keep in mind: What is unit of measure? One chosen length in the subject, such as a head height or mug width, against which all other lengths are counted. Angles can be compared the same way, by tilting the pencil until it matches a sloping edge. Notice what this leaves out, and whether the omission is a gap in the evidence or a choice made by the maker.",
+     "slideTitle": "Angles and alignments",
+     "slideBullets": [
+      "Plumb and level checks",
+      "What is unit of measure?",
+      "Angles and alignments"
+     ],
+     "sourceRefs": [
+      {
+       "source": "betti-sale-2011",
+       "locator": "vertical and horizontal references"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: step-sequence stages 4-6. Spoken point: how the work is checked and revised.",
+     "narration": "Next, Checking against a tolerance. Error percentage: The difference between drawn and measured ratio divided by the measured ratio, expressed as a percent, so errors are comparable across subjects. Constant viewpoint: Measurement is valid only from one fixed eye position; moving the head changes every ratio, so the viewpoint is marked and returned to. One check to keep in mind: What is angle sighting? Tilting the sighting pencil until it parallels a sloping edge, then transferring that tilt to the page without rotating the wrist. These are ratios, and ratios survive changes of size, which is why a small drawing can still be accurate. Keep the chronology straight here, because a cause that arrives after its supposed effect is not a cause at all.",
+     "slideTitle": "Checking against a tolerance",
+     "slideBullets": [
+      "Error percentage",
+      "What is angle sighting?",
+      "Checking against a tolerance"
+     ],
+     "sourceRefs": [
+      {
+       "source": "betti-sale-2011",
+       "locator": "measuring drawing accuracy"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: rubric and self-checks. Spoken point: judge control of the named variables, record evidence, and set one revision target.",
+     "narration": "Close with practice, not with summary alone. Your task: sight-measure a mug and a chair: record at least five ratios and three angles for each, draw both on a measured scaffold, and report error percentages against a five-percent tolerance. Materials — Minimal tier: pencil as sighting stick, ruler. Standard tier: pencil, ruler, proportional divider. Check yourself against this standard: scaffold first: envelope and landmarks precede detail in the stage record — secure when that evidence is visible on the page or in the stage record; if it is not, revise one named variable and record the change; ratio record: at least five ratios per subject are written on the page with the unit named — secure when that evidence is visible on the page or in the stage record; if it is not, revise one named variable and record the change. And the safety rule still applies: low-hazard unit. Keep the sighting pencil at arm's length without leaning over the subject, take posture breaks during long measuring sessions, and keep walkways clear of the marked viewpoint setup.",
+     "slideTitle": "Practice and judgement",
+     "slideBullets": [
+      "Sight-measure a mug and a chair",
+      "What is negative-shape check?",
+      "Practice and judgement"
+     ],
+     "sourceRefs": [
+      {
+       "source": "mayer-1991",
+       "locator": "drawing instruments"
+      }
+     ]
+    }
    ]
   },
   "coverage": [
@@ -1454,42 +2853,42 @@ export const SECTION_10_UNITS: ArtUnit[] = [
     "claim": "Sight-measuring: Comparing lengths by holding a pencil or stick at a fixed arm's length and marking extents with the thumb, keeping the viewing distance constant.",
     "assessedBy": [
      "card-0",
-     "quiz-0"
+     "quiz:1"
     ]
    },
    {
     "claim": "Ratio: A size relationship such as width-to-height that stays true when the whole drawing is scaled up or down, unlike absolute measurements.",
     "assessedBy": [
      "card-1",
-     "quiz-1"
+     "quiz:0"
     ]
    },
    {
     "claim": "Unit of measure: One chosen length in the subject, such as a head height or mug width, against which all other lengths are counted.",
     "assessedBy": [
      "card-2",
-     "quiz-2"
+     "quiz:3"
     ]
    },
    {
     "claim": "Plumb and level checks: Comparing edges and alignments against true vertical and horizontal, which exposes tilts the eye otherwise excuses.",
     "assessedBy": [
      "card-3",
-     "quiz-3"
+     "quiz:4"
     ]
    },
    {
     "claim": "Angle sighting: Tilting the sighting pencil until it parallels a sloping edge, then transferring that tilt to the page without rotating the wrist.",
     "assessedBy": [
      "card-4",
-     "quiz-4"
+     "quiz:5"
     ]
    },
    {
     "claim": "Landmark points: Identifiable points, such as corners and junctions, whose relative positions are fixed first so the drawing has a checkable scaffold.",
     "assessedBy": [
      "card-5",
-     "quiz-5"
+     "quiz:2"
     ]
    },
    {
@@ -1540,6 +2939,29 @@ export const SECTION_10_UNITS: ArtUnit[] = [
       ]
      },
      {
+      "text": "Squinting check: Half-closing the eyes to suppress detail and color so large value masses can be compared across the subject.",
+      "sourceRefs": [
+       {
+        "source": "betti-sale-2011",
+        "locator": "squinting to see value"
+       }
+      ]
+     },
+     {
+      "text": "Toned paper: Mid-value paper on which both darker marks and white chalk lights can be placed, so the paper itself serves as a middle value.",
+      "sourceRefs": [
+       {
+        "source": "mayer-1991",
+        "locator": "papers and grounds for drawing"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "heading": "The nine-step scale",
+    "bullets": [
+     {
       "text": "Value scale: An ordered set of steps from lightest to darkest that a medium can produce, used as a reference while drawing.",
       "sourceRefs": [
        {
@@ -1556,21 +2978,21 @@ export const SECTION_10_UNITS: ArtUnit[] = [
         "locator": "charcoal dust precautions"
        }
       ]
+     },
+     {
+      "text": "Monotonic scale: A scale whose steps darken steadily with no reversals; a reversal means two steps were misjudged and the scale cannot be trusted as a reference.",
+      "sourceRefs": [
+       {
+        "source": "betti-sale-2011",
+        "locator": "building a value scale"
+       }
+      ]
      }
     ]
    },
    {
-    "heading": "The nine-step scale",
+    "heading": "How sphere, cube, and cylinder turn",
     "bullets": [
-     {
-      "text": "Light family and shadow family: The division of a lit form into surfaces receiving direct light and surfaces in shadow; keeping the families separate is the first modeling rule.",
-      "sourceRefs": [
-       {
-        "source": "betti-sale-2011",
-        "locator": "light and shadow families"
-       }
-      ]
-     },
      {
       "text": "Halftone: The middle values where a curved surface turns away from the light, between full light and core shadow.",
       "sourceRefs": [
@@ -1586,29 +3008,6 @@ export const SECTION_10_UNITS: ArtUnit[] = [
        {
         "source": "betti-sale-2011",
         "locator": "core shadow"
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "heading": "How sphere, cube, and cylinder turn",
-    "bullets": [
-     {
-      "text": "Reflected light: Light bounced from nearby surfaces into the shadow side; it is always darker than any directly lit halftone on the same form.",
-      "sourceRefs": [
-       {
-        "source": "betti-sale-2011",
-        "locator": "reflected light"
-       }
-      ]
-     },
-     {
-      "text": "Cast shadow: The shadow a form throws onto another surface, with edges that sharpen near the contact point and soften with distance.",
-      "sourceRefs": [
-       {
-        "source": "betti-sale-2011",
-        "locator": "cast shadows"
        }
       ]
      },
@@ -1627,29 +3026,29 @@ export const SECTION_10_UNITS: ArtUnit[] = [
     "heading": "Light, shadow, and reflected light",
     "bullets": [
      {
-      "text": "Squinting check: Half-closing the eyes to suppress detail and color so large value masses can be compared across the subject.",
+      "text": "Light family and shadow family: The division of a lit form into surfaces receiving direct light and surfaces in shadow; keeping the families separate is the first modeling rule.",
       "sourceRefs": [
        {
         "source": "betti-sale-2011",
-        "locator": "squinting to see value"
+        "locator": "light and shadow families"
        }
       ]
      },
      {
-      "text": "Toned paper: Mid-value paper on which both darker marks and white chalk lights can be placed, so the paper itself serves as a middle value.",
+      "text": "Reflected light: Light bounced from nearby surfaces into the shadow side; under the controlled lighting of this exercise it is usually kept darker than directly lit halftones on the same form, though strong reflected light or grazing direct light can break that separation.",
       "sourceRefs": [
        {
-        "source": "mayer-1991",
-        "locator": "papers and grounds for drawing"
+        "source": "betti-sale-2011",
+        "locator": "reflected light"
        }
       ]
      },
      {
-      "text": "Monotonic scale: A scale whose steps darken steadily with no reversals; a reversal means two steps were misjudged and the scale cannot be trusted as a reference.",
+      "text": "Cast shadow: The shadow a form throws onto another surface, with edges that sharpen near the contact point and soften with distance.",
       "sourceRefs": [
        {
         "source": "betti-sale-2011",
-        "locator": "building a value scale"
+        "locator": "cast shadows"
        }
       ]
      }
@@ -1747,7 +3146,7 @@ export const SECTION_10_UNITS: ArtUnit[] = [
    },
    {
     "front": "What is reflected light in this unit?",
-    "back": "Light bounced from nearby surfaces into the shadow side; it is always darker than any directly lit halftone on the same form.",
+    "back": "Light bounced from nearby surfaces into the shadow side; under the controlled lighting of this exercise it is usually kept darker than directly lit halftones on the same form, though strong reflected light or grazing direct light can break that separation.",
     "sourceRefs": [
      {
       "source": "betti-sale-2011",
@@ -1768,28 +3167,62 @@ export const SECTION_10_UNITS: ArtUnit[] = [
   ],
   "quiz": [
    {
-    "question": "Which statement best describes value?",
+    "question": "What does halftone mean in this unit?",
     "options": [
-     "Lightness or darkness judged apart from hue",
-     "Darkest band where form turns from the light",
+     "Middle values where a surface turns from light",
      "Ordered light-to-dark steps used as reference",
-     "Steps darkening steadily with no reversals"
+     "Bounced light that stays darker than halftones",
+     "Lit surfaces kept separate from shadow surfaces"
     ],
     "answerIndex": 0,
-    "explanation": "The lightness or darkness of a surface or mark, judged independently of its hue, as in a grayscale photograph.",
+    "explanation": "The middle values where a curved surface turns away from the light, between full light and core shadow.",
     "sourceRefs": [
      {
       "source": "betti-sale-2011",
-      "locator": "value"
+      "locator": "halftones"
      }
     ]
    },
    {
-    "question": "Which statement best describes value scale?",
+    "question": "A learner asks about core shadow. Which answer is correct?",
     "options": [
+     "Darkest band where form turns from the light",
+     "Lightness or darkness judged apart from hue",
+     "Darker range than graphite, with dust control",
+     "Ordered light-to-dark steps used as reference"
+    ],
+    "answerIndex": 0,
+    "explanation": "The darkest band on a curved form, where the surface has turned fully away from the light but before reflected light lifts it.",
+    "sourceRefs": [
+     {
+      "source": "betti-sale-2011",
+      "locator": "core shadow"
+     }
+    ]
+   },
+   {
+    "question": "Which statement best describes light family and shadow family?",
+    "options": [
+     "Lit surfaces kept separate from shadow surfaces",
+     "Bounced light that stays darker than halftones",
+     "Mid-value paper carrying darks and chalk lights",
+     "Middle values where a surface turns from light"
+    ],
+    "answerIndex": 0,
+    "explanation": "The division of a lit form into surfaces receiving direct light and surfaces in shadow; keeping the families separate is the first modeling rule.",
+    "sourceRefs": [
+     {
+      "source": "betti-sale-2011",
+      "locator": "light and shadow families"
+     }
+    ]
+   },
+   {
+    "question": "In practice, value scale refers to what?",
+    "options": [
+     "Middle values where a surface turns from light",
      "Darker range than graphite, with dust control",
      "Half-closed eyes suppressing detail and color",
-     "Middle values where a surface turns from light",
      "Ordered light-to-dark steps used as reference"
     ],
     "answerIndex": 3,
@@ -1802,14 +3235,31 @@ export const SECTION_10_UNITS: ArtUnit[] = [
     ]
    },
    {
-    "question": "Which statement best describes charcoal value range?",
+    "question": "Which option correctly defines value?",
     "options": [
+     "Steps darkening steadily with no reversals",
      "Ordered light-to-dark steps used as reference",
+     "Darkest band where form turns from the light",
+     "Lightness or darkness judged apart from hue"
+    ],
+    "answerIndex": 3,
+    "explanation": "The lightness or darkness of a surface or mark, judged independently of its hue, as in a grayscale photograph.",
+    "sourceRefs": [
+     {
+      "source": "betti-sale-2011",
+      "locator": "value"
+     }
+    ]
+   },
+   {
+    "question": "Which description of charcoal value range is accurate?",
+    "options": [
      "Half-closed eyes suppressing detail and color",
      "Darker range than graphite, with dust control",
-     "Middle values where a surface turns from light"
+     "Middle values where a surface turns from light",
+     "Ordered light-to-dark steps used as reference"
     ],
-    "answerIndex": 2,
+    "answerIndex": 1,
     "explanation": "Charcoal reaches darker values than graphite and lifts easily with an eraser, at the cost of dust that needs damp cleanup and ventilation.",
     "sourceRefs": [
      {
@@ -1818,57 +3268,6 @@ export const SECTION_10_UNITS: ArtUnit[] = [
      }
     ],
     "safetyGate": true
-   },
-   {
-    "question": "Which statement best describes light family and shadow family?",
-    "options": [
-     "Mid-value paper carrying darks and chalk lights",
-     "Lit surfaces kept separate from shadow surfaces",
-     "Middle values where a surface turns from light",
-     "Bounced light that stays darker than halftones"
-    ],
-    "answerIndex": 1,
-    "explanation": "The division of a lit form into surfaces receiving direct light and surfaces in shadow; keeping the families separate is the first modeling rule.",
-    "sourceRefs": [
-     {
-      "source": "betti-sale-2011",
-      "locator": "light and shadow families"
-     }
-    ]
-   },
-   {
-    "question": "Which statement best describes halftone?",
-    "options": [
-     "Middle values where a surface turns from light",
-     "Bounced light that stays darker than halftones",
-     "Lit surfaces kept separate from shadow surfaces",
-     "Ordered light-to-dark steps used as reference"
-    ],
-    "answerIndex": 0,
-    "explanation": "The middle values where a curved surface turns away from the light, between full light and core shadow.",
-    "sourceRefs": [
-     {
-      "source": "betti-sale-2011",
-      "locator": "halftones"
-     }
-    ]
-   },
-   {
-    "question": "Which statement best describes core shadow?",
-    "options": [
-     "Ordered light-to-dark steps used as reference",
-     "Darker range than graphite, with dust control",
-     "Lightness or darkness judged apart from hue",
-     "Darkest band where form turns from the light"
-    ],
-    "answerIndex": 3,
-    "explanation": "The darkest band on a curved form, where the surface has turned fully away from the light but before reflected light lifts it.",
-    "sourceRefs": [
-     {
-      "source": "betti-sale-2011",
-      "locator": "core shadow"
-     }
-    ]
    }
   ],
   "practice": {
@@ -1937,14 +3336,479 @@ export const SECTION_10_UNITS: ArtUnit[] = [
     "Slide: worked example for value apart from color. Spoken point: An ordered set of steps from lightest to darkest that a medium can produce, used as a reference while drawing.",
     "Slide: The nine-step scale diagram. Spoken point: The division of a lit form into surfaces receiving direct light and surfaces in shadow; keeping the families separate is the first modeling rule.",
     "Slide: worked example for the nine-step scale. Spoken point: The middle values where a curved surface turns away from the light, between full light and core shadow.",
-    "Slide: How sphere, cube, and cylinder turn diagram. Spoken point: Light bounced from nearby surfaces into the shadow side; it is always darker than any directly lit halftone on the same form.",
+    "Slide: How sphere, cube, and cylinder turn diagram. Spoken point: Light bounced from nearby surfaces into the shadow side; under the controlled lighting of this exercise it is usually kept darker than directly lit halftones on the same form, though strong reflected light or grazing direct light can break that separation.",
     "Slide: worked example for how sphere, cube, and cylinder turn. Spoken point: The shadow a form throws onto another surface, with edges that sharpen near the contact point and soften with distance.",
     "Slide: Light, shadow, and reflected light diagram. Spoken point: Half-closing the eyes to suppress detail and color so large value masses can be compared across the subject.",
     "Slide: worked example for light, shadow, and reflected light. Spoken point: Mid-value paper on which both darker marks and white chalk lights can be placed, so the paper itself serves as a middle value.",
     "Slide: full step sequence at bench scale. Spoken point: stage order, tool angle, and material state at each decision point.",
     "Slide: common failure beside a corrected version. Spoken point: name the variable that changed, not a general judgment of quality.",
     "Slide: deterministic self-check overlay or measure. Spoken point: how to run the check and record the resulting number.",
+    "Slide: Ball, box and can under one lamp with a path traced across each — following the tone from lit side to shadow shows which of three behaviors you have actually drawn",
+    "Slide: Shadow side of a sphere with the table bounce marked — an overbright reflected light breaks the roundness, and comparing it with the palest halftone catches the error",
+    "Slide: Nine-step strip beside its grayscale phone photo — building from the ends inward and checking neighbors exposes reversals before you rely on the scale",
+    "Slide: Three cast shadows with direction lines ruled along them — matching directions and changing edge sharpness show that one lamp lit the whole group",
+    "Slide: A claim card linked to cited passages and a sampled grayscale sphere — references support the principle while your own photo tests the drawing",
     "Slide: rubric levels with exemplars. Spoken point: place your work by observable evidence and choose one revision."
+   ],
+   "deepScript": [
+    {
+     "beat": "Slide: unit title and outcome. Spoken point: Build a nine-step value scale and model sphere, cube, and cylinder with a single light source.",
+     "narration": "This lecture is about Value, light & form. By the end, you should be able to do this: build a nine-step value scale and model sphere, cube, and cylinder with a single light source. Value means how light or dark something is, apart from its color. A yellow lemon and a blue cloth can share the same value, and a photograph turned to black and white shows the value structure that remains. Value is what makes a flat circle read as a ball: the lit side, the gradual turning into shadow, the darkest band, and the faint light bouncing back from the table. Look at the image on screen: make a nine-step value scale in your medium, then Set one lamp; dim other lights; place three forms, then Block; describe what you actually see before you interpret it. Safety comes first in the studio: substitute a safer material where you can, then control dust and fumes with ventilation, wear the protective equipment the label calls for, dispose of waste as directed, and keep materials away from food, children, and pets. Compare this with the previous point: the contrast, not either point alone, is what sharpens your judgement here.",
+     "slideTitle": "Value, light & form",
+     "slideBullets": [
+      "Value",
+      "What is value?",
+      "Value apart from color"
+     ],
+     "sourceRefs": [
+      {
+       "source": "betti-sale-2011",
+       "locator": "value"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: workspace and materials tiers. Spoken point: safe setup by substitution first, then the Standard-tier option.",
+     "narration": "Now to Value apart from color. Value: The lightness or darkness of a surface or mark, judged independently of its hue, as in a grayscale photograph. One check to keep in mind: What is value scale? An ordered set of steps from lightest to darkest that a medium can produce, used as a reference while drawing. This unit builds that structure deliberately. Say it back in plain words, without the technical term, and check that the meaning survives the translation.",
+     "slideTitle": "Value apart from color",
+     "slideBullets": [
+      "Value",
+      "What is value scale?",
+      "Value apart from color"
+     ],
+     "sourceRefs": [
+      {
+       "source": "betti-sale-2011",
+       "locator": "value"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: exemplar image. Spoken point: Three simple forms under one lamp, each turning from light to shadow in its own way.",
+     "narration": "Stay with Value apart from color for a moment. Squinting check: Half-closing the eyes to suppress detail and color so large value masses can be compared across the subject. Name the material and the process before you name the style; style labels explain less than they appear to.",
+     "slideTitle": "Value apart from color",
+     "slideBullets": [
+      "Squinting check",
+      "What is charcoal value range?",
+      "Value apart from color"
+     ],
+     "sourceRefs": [
+      {
+       "source": "betti-sale-2011",
+       "locator": "squinting to see value"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Value apart from color diagram. Spoken point: The lightness or darkness of a surface or mark, judged independently of its hue, as in a grayscale photograph.",
+     "narration": "The next step is Value apart from color. Toned paper: Mid-value paper on which both darker marks and white chalk lights can be placed, so the paper itself serves as a middle value. Squinting, and checking a phone photograph in grayscale, help you judge values without being distracted by color or detail. One more check to keep in mind: The division of a lit form into surfaces receiving direct light and surfaces in shadow; keeping the families separate is the first modeling rule. If two explanations fit the same evidence, prefer the one that also explains the awkward detail, not only the obvious one.",
+     "slideTitle": "Value apart from color",
+     "slideBullets": [
+      "Toned paper",
+      "What is light family and shadow family?",
+      "Value apart from color"
+     ],
+     "sourceRefs": [
+      {
+       "source": "mayer-1991",
+       "locator": "papers and grounds for drawing"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: worked example for value apart from color. Spoken point: An ordered set of steps from lightest to darkest that a medium can produce, used as a reference while drawing.",
+     "narration": "Turn to The nine-step scale and slow down. Value scale: An ordered set of steps from lightest to darkest that a medium can produce, used as a reference while drawing. One check to keep in mind: What is charcoal value range? Charcoal reaches darker values than graphite and lifts easily with an eraser, at the cost of dust that needs damp cleanup and ventilation. One more check to keep in mind: The lightness or darkness of a surface or mark, judged independently of its hue, as in a grayscale photograph. Work from the large relationships to the small ones, and step back often enough that the whole stays in charge of the parts.",
+     "slideTitle": "The nine-step scale",
+     "slideBullets": [
+      "Value scale",
+      "What is charcoal value range?",
+      "The nine-step scale"
+     ],
+     "sourceRefs": [
+      {
+       "source": "betti-sale-2011",
+       "locator": "value scale exercises"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: The nine-step scale diagram. Spoken point: The division of a lit form into surfaces receiving direct light and surfaces in shadow; keeping the families separate is the first modeling rule.",
+     "narration": "Now to The nine-step scale. Charcoal value range: Charcoal reaches darker values than graphite and lifts easily with an eraser, at the cost of dust that needs damp cleanup and ventilation. One check to keep in mind: What is light family and shadow family? The division of a lit form into surfaces receiving direct light and surfaces in shadow; keeping the families separate is the first modeling rule. You will make a nine-step scale from paper white to your darkest mark, then light three simple forms, a sphere, a cube, and a cylinder, with one lamp in a dim room. Look at the image on screen: public-domain chiaroscuro drawing or print with a clear light and shadow family separation; describe what you actually see before you interpret it. Look for the boundary case, the example that nearly breaks the rule, because that is where the rule shows what it really covers.",
+     "slideTitle": "The nine-step scale",
+     "slideBullets": [
+      "Charcoal value range",
+      "What is light family and shadow family?",
+      "The nine-step scale"
+     ],
+     "sourceRefs": [
+      {
+       "source": "rossol-2001",
+       "locator": "charcoal dust precautions"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: worked example for the nine-step scale. Spoken point: The middle values where a curved surface turns away from the light, between full light and core shadow.",
+     "narration": "Stay with The nine-step scale for a moment. Monotonic scale: A scale whose steps darken steadily with no reversals; a reversal means two steps were misjudged and the scale cannot be trusted as a reference. Judge the result by observable evidence in the work itself, then choose exactly one revision rather than starting over.",
+     "slideTitle": "The nine-step scale",
+     "slideBullets": [
+      "Monotonic scale",
+      "What is halftone?",
+      "The nine-step scale"
+     ],
+     "sourceRefs": [
+      {
+       "source": "betti-sale-2011",
+       "locator": "building a value scale"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: How sphere, cube, and cylinder turn diagram. Spoken point: Light bounced from nearby surfaces into the shadow side; under the controlled lighting of this exercise it is usually kept darker than directly lit halftones on the same form, though strong reflected light or grazing direct light can break that separation.",
+     "narration": "The next step is How sphere, cube, and cylinder turn. Halftone: The middle values where a curved surface turns away from the light, between full light and core shadow. One check to keep in mind: What is core shadow? The darkest band on a curved form, where the surface has turned fully away from the light but before reflected light lifts it. Each form turns light into shadow differently. One more check to keep in mind: An ordered set of steps from lightest to darkest that a medium can produce, used as a reference while drawing. Ask who made this, for whom, and under what constraint, since the answer changes what the evidence can prove.",
+     "slideTitle": "How sphere, cube, and cylinder turn",
+     "slideBullets": [
+      "Halftone",
+      "What is core shadow?",
+      "How sphere, cube, and cylinder turn"
+     ],
+     "sourceRefs": [
+      {
+       "source": "betti-sale-2011",
+       "locator": "halftones"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: worked example for how sphere, cube, and cylinder turn. Spoken point: The shadow a form throws onto another surface, with edges that sharpen near the contact point and soften with distance.",
+     "narration": "Turn to How sphere, cube, and cylinder turn and slow down. Core shadow: The darkest band on a curved form, where the surface has turned fully away from the light but before reflected light lifts it. One check to keep in mind: What is reflected light? Light bounced from nearby surfaces into the shadow side; under the controlled lighting of this exercise it is usually kept darker than directly lit halftones on the same form, though strong reflected light or grazing direct light can break that separation. Notice what this leaves out, and whether the omission is a gap in the evidence or a choice made by the maker.",
+     "slideTitle": "How sphere, cube, and cylinder turn",
+     "slideBullets": [
+      "Core shadow",
+      "What is reflected light?",
+      "How sphere, cube, and cylinder turn"
+     ],
+     "sourceRefs": [
+      {
+       "source": "betti-sale-2011",
+       "locator": "core shadow"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Light, shadow, and reflected light diagram. Spoken point: Half-closing the eyes to suppress detail and color so large value masses can be compared across the subject.",
+     "narration": "Now to How sphere, cube, and cylinder turn. Terminator: The boundary between light and shadow on a form: soft and gradual on a sphere, a sharp edge on a cube. Learning to see and draw those three behaviors gives you the vocabulary for almost every later subject, from a face to a landscape, because complex forms are combinations of these simple ones. Keep the chronology straight here, because a cause that arrives after its supposed effect is not a cause at all.",
+     "slideTitle": "How sphere, cube, and cylinder turn",
+     "slideBullets": [
+      "Terminator",
+      "What is value scale?",
+      "How sphere, cube, and cylinder turn"
+     ],
+     "sourceRefs": [
+      {
+       "source": "betti-sale-2011",
+       "locator": "form shadow edges"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: worked example for light, shadow, and reflected light. Spoken point: Mid-value paper on which both darker marks and white chalk lights can be placed, so the paper itself serves as a middle value.",
+     "narration": "Stay with Light, shadow, and reflected light for a moment. Light family and shadow family: The division of a lit form into surfaces receiving direct light and surfaces in shadow; keeping the families separate is the first modeling rule. One check to keep in mind: What is halftone? The middle values where a curved surface turns away from the light, between full light and core shadow. Separate what is observed from what is inferred; the observation can be checked by anyone, while the inference has to earn its keep.",
+     "slideTitle": "Light, shadow, and reflected light",
+     "slideBullets": [
+      "Light family and shadow family",
+      "What is halftone?",
+      "Light, shadow, and reflected light"
+     ],
+     "sourceRefs": [
+      {
+       "source": "betti-sale-2011",
+       "locator": "light and shadow families"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: full step sequence at bench scale. Spoken point: stage order, tool angle, and material state at each decision point.",
+     "narration": "The next step is Light, shadow, and reflected light. Reflected light: Light bounced from nearby surfaces into the shadow side; under the controlled lighting of this exercise it is usually kept darker than directly lit halftones on the same form, though strong reflected light or grazing direct light can break that separation. One check to keep in mind: What is cast shadow? The shadow a form throws onto another surface, with edges that sharpen near the contact point and soften with distance. The sphere changes gradually, the cube changes in flat steps, and the cylinder changes gradually in one direction only. Look at the image on screen: sphere, cube, cylinder under one light direction, each labeled with light, halftone, core shadow, reflected light, cast shadow; describe what you actually see before you interpret it. Make the test strip, the thumbnail, or the trial patch first; cheap failures on scrap are how expensive surfaces survive.",
+     "slideTitle": "Light, shadow, and reflected light",
+     "slideBullets": [
+      "Reflected light",
+      "What is cast shadow?",
+      "Light, shadow, and reflected light"
+     ],
+     "sourceRefs": [
+      {
+       "source": "betti-sale-2011",
+       "locator": "reflected light"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: common failure beside a corrected version. Spoken point: name the variable that changed, not a general judgment of quality.",
+     "narration": "Turn to Light, shadow, and reflected light and slow down. Cast shadow: The shadow a form throws onto another surface, with edges that sharpen near the contact point and soften with distance. One check to keep in mind: What is value? The lightness or darkness of a surface or mark, judged independently of its hue, as in a grayscale photograph. One more check to keep in mind: Charcoal reaches darker values than graphite and lifts easily with an eraser, at the cost of dust that needs damp cleanup and ventilation. Test the claim at a different scale: what reads clearly from across the room may dissolve, or reverse, at arm's length.",
+     "slideTitle": "Light, shadow, and reflected light",
+     "slideBullets": [
+      "Cast shadow",
+      "What is value?",
+      "Light, shadow, and reflected light"
+     ],
+     "sourceRefs": [
+      {
+       "source": "betti-sale-2011",
+       "locator": "cast shadows"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: deterministic self-check overlay or measure. Spoken point: how to run the check and record the resulting number.",
+     "narration": "Now to Light, shadow, and reflected light. Keep the first attempts. Watch how the parts are joined, literally or figuratively, since joins are where intentions meet resistance.",
+     "slideTitle": "Light, shadow, and reflected light",
+     "slideBullets": [
+      "Monotonic scale",
+      "What is core shadow?",
+      "Light, shadow, and reflected light"
+     ],
+     "sourceRefs": [
+      {
+       "source": "betti-sale-2011",
+       "locator": "building a value scale"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Ball, box and can under one lamp with a path traced across each — following the tone from lit side to shadow shows which of three behaviors you have actually drawn",
+     "narration": "Put the three forms side by side and trace one imaginary path across each, starting at the lit side and travelling toward the dark. On the ball, your pencil should never find a line where light stops. The tone slides from full light through halftone into the core shadow, then lifts slightly with reflected light. On the box, the same path meets a corner, and the value jumps there all at once. The can splits the difference. Move around its curve and the tone changes smoothly, but move straight up or down and it barely changes. If your can shades in both directions, you've quietly drawn a ball.",
+     "slideTitle": "Tracing a path across three forms",
+     "slideBullets": [
+      "Ball: no hard line anywhere",
+      "Box: value jumps at the corner",
+      "Can: changes around, steady up and down"
+     ],
+     "sourceRefs": [
+      {
+       "source": "betti-sale-2011",
+       "locator": "form shadow edges"
+      },
+      {
+       "source": "betti-sale-2011",
+       "locator": "halftones"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Shadow side of a sphere with the table bounce marked — an overbright reflected light breaks the roundness, and comparing it with the palest halftone catches the error",
+     "narration": "The most tempting mistake in this exercise happens on the shadow side. You notice the glow bounced up from the table, get excited about it, and draw it bright. Suddenly the ball looks as if a second lamp is shining from underneath, and the roundness falls apart. Here is the test. Find the palest halftone on the lit side and the strongest patch of reflected light. Which is darker? In this setup the reflected light is the usual suspect, but observed values override the exercise rule when the lighting warrants it. Squint, and the bounce should nearly melt into the rest of the shadow. If it jumps out as a separate light, press it down a step and look again.",
+     "slideTitle": "When the bounce light gets too bright",
+     "slideBullets": [
+      "Bright bounce reads like a second lamp",
+      "Compare it with the palest halftone",
+      "Squint: it should stay within shadow"
+     ],
+     "sourceRefs": [
+      {
+       "source": "betti-sale-2011",
+       "locator": "reflected light"
+      },
+      {
+       "source": "betti-sale-2011",
+       "locator": "light and shadow families"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Nine-step strip beside its grayscale phone photo — building from the ends inward and checking neighbors exposes reversals before you rely on the scale",
+     "narration": "When you make the scale, settle the two ends before anything else: bare paper at one, the darkest mark your medium can manage at the other. Then find the middle, and only afterward fill the gaps. Photograph the finished strip with your phone and switch it to grayscale. Read it from light to dark, one neighbor at a time. Where two steps look identical, or a later one looks paler than the step before, name that pair and fix it. Change one thing, perhaps how hard you press on a single step, and record it. With charcoal, lift or add gently, and never blow the dust off the page.",
+     "slideTitle": "Building the strip from its ends",
+     "slideBullets": [
+      "Fix lightest and darkest steps first",
+      "Compare neighbors in a grayscale photo",
+      "Name the faulty pair and record changes"
+     ],
+     "sourceRefs": [
+      {
+       "source": "betti-sale-2011",
+       "locator": "building a value scale"
+      },
+      {
+       "source": "betti-sale-2011",
+       "locator": "value scale exercises"
+      },
+      {
+       "source": "rossol-2001",
+       "locator": "charcoal dust precautions"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Three cast shadows with direction lines ruled along them — matching directions and changing edge sharpness show that one lamp lit the whole group",
+     "narration": "Cast shadows give your lamp away. Because one lamp lights all three objects, their shadows on the table must agree about where that lamp is. Lay a ruler along each shadow's direction and compare the three on your page. They should match within about ten degrees. If the box throws its shadow one way and the can another, something was invented or the lamp moved between stages. Your stage photographs help you decide which. Near the point where the object touches the table, keep the shadow's edge crisp. Farther out, let it soften. An equally hard outline all around makes the shadow look like a cut-out.",
+     "slideTitle": "What the cast shadows reveal",
+     "slideBullets": [
+      "Three directions agree within about ten degrees",
+      "Stage photos help trace a mismatch",
+      "Crisp at contact, softer farther away"
+     ],
+     "sourceRefs": [
+      {
+       "source": "betti-sale-2011",
+       "locator": "cast shadows"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: A claim card linked to cited passages and a sampled grayscale sphere — references support the principle while your own photo tests the drawing",
+     "narration": "Suppose you want to check the claim that reflected light stays darker than any lit halftone. The unit's drawing reference has a passage on reflected light, another on halftones, and one on the two families of light and shadow. Those are where you'd look for the principle itself. What would count as a mismatch? A passage ranking the bounce above a lit middle tone would disagree with this unit. But no passage can tell you whether your own sphere obeys the rule. That evidence comes from your grayscale photograph, where you sample both spots and compare them.",
+     "slideTitle": "Checking the reflected-light rule",
+     "slideBullets": [
+      "Cited passages address the principle",
+      "A brighter bounce claim would conflict",
+      "Your photo tests your own sphere"
+     ],
+     "sourceRefs": [
+      {
+       "source": "betti-sale-2011",
+       "locator": "reflected light"
+      },
+      {
+       "source": "betti-sale-2011",
+       "locator": "halftones"
+      },
+      {
+       "source": "betti-sale-2011",
+       "locator": "light and shadow families"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: rubric levels with exemplars. Spoken point: place your work by observable evidence and choose one revision.",
+     "narration": "Bring the threads together before you practise. They are evidence of what your eye noticed and what it missed, and comparing them later shows progress more honestly than memory does. Work at a pace that lets you stop, step back, and compare the whole page with the subject before adding detail. Your practice task is this: build a nine-step value scale, then draw a sphere, cube, and cylinder (or household equivalents: ball, box, can) under a single lamp, keeping light and shadow families separate. Materials — Minimal tier: pencil, lamp, household forms. Standard tier: charcoal, toned paper, white chalk. Judge the attempt against these tests: scale quality: nine steps darken monotonically with no reversals — secure when that evidence is visible on the page or in the stage record; if it is not, revise one named variable and record the change; family separation: no shadow value is lighter than the lightest halftone on the same form — secure when that evidence is visible on the page or in the stage record; if it is not, revise one named variable and record the change; form behavior: sphere gradual, cube stepped, cylinder gradual in one direction only — secure when that evidence is visible on the page or in the stage record; if it is not, revise one named variable and record the change. Before you begin, the safety rule for this task: charcoal dust: ventilate, never blow on the page, clean damp, wash hands; no spray fixative indoors (glassine instead).",
+     "slideTitle": "Practice and judgement",
+     "slideBullets": [
+      "Build a nine-step value scale, then draw a sphere, cube, and",
+      "What is cast shadow?",
+      "Practice and judgement"
+     ],
+     "sourceRefs": [
+      {
+       "source": "betti-sale-2011",
+       "locator": "building a value scale"
+      }
+     ]
+    }
+   ],
+   "shortScript": [
+    {
+     "beat": "Slide: unit title and finished exemplar. Spoken point: Build a nine-step value scale and model sphere, cube, and cylinder with a single light source.",
+     "narration": "In short, this unit asks you to do one thing well: build a nine-step value scale and model sphere, cube, and cylinder with a single light source. Value means how light or dark something is, apart from its color. A yellow lemon and a blue cloth can share the same value, and a photograph turned to black and white shows the value structure that remains. Value is what makes a flat circle read as a ball: the lit side, the gradual turning into shadow, the darkest band, and the faint light bouncing back from the table. Safety comes first in the studio: substitute a safer material where you can, then control dust and fumes with ventilation, wear the protective equipment the label calls for, dispose of waste as directed, and keep materials away from food, children, and pets.",
+     "slideTitle": "Value, light & form",
+     "slideBullets": [
+      "Value",
+      "What is value?",
+      "Value apart from color"
+     ],
+     "sourceRefs": [
+      {
+       "source": "betti-sale-2011",
+       "locator": "value"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: materials in Minimal and Standard tiers. Spoken point: substitution-first setup, with the safety note for this unit.",
+     "narration": "First, Value apart from color. Value: The lightness or darkness of a surface or mark, judged independently of its hue, as in a grayscale photograph. Value scale: An ordered set of steps from lightest to darkest that a medium can produce, used as a reference while drawing. One check to keep in mind: What is value? The lightness or darkness of a surface or mark, judged independently of its hue, as in a grayscale photograph. This unit builds that structure deliberately. Make the test strip, the thumbnail, or the trial patch first; cheap failures on scrap are how expensive surfaces survive.",
+     "slideTitle": "Value apart from color",
+     "slideBullets": [
+      "Value",
+      "What is value?",
+      "Value apart from color"
+     ],
+     "sourceRefs": [
+      {
+       "source": "betti-sale-2011",
+       "locator": "value"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: exemplar image. Spoken point: Three simple forms under one lamp, each turning from light to shadow in its own way.",
+     "narration": "Next, Value apart from color. Squinting check: Half-closing the eyes to suppress detail and color so large value masses can be compared across the subject. Toned paper: Mid-value paper on which both darker marks and white chalk lights can be placed, so the paper itself serves as a middle value. One check to keep in mind: What is halftone? The middle values where a curved surface turns away from the light, between full light and core shadow. Each form turns light into shadow differently. If two explanations fit the same evidence, prefer the one that also explains the awkward detail, not only the obvious one.",
+     "slideTitle": "Value apart from color",
+     "slideBullets": [
+      "Squinting check",
+      "What is halftone?",
+      "Value apart from color"
+     ],
+     "sourceRefs": [
+      {
+       "source": "betti-sale-2011",
+       "locator": "squinting to see value"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: diagram for value apart from color. Spoken point: The lightness or darkness of a surface or mark, judged independently of its hue, as in a grayscale photograph.",
+     "narration": "Next, The nine-step scale. Charcoal value range: Charcoal reaches darker values than graphite and lifts easily with an eraser, at the cost of dust that needs damp cleanup and ventilation. One check to keep in mind: What is value scale? An ordered set of steps from lightest to darkest that a medium can produce, used as a reference while drawing. Test the claim at a different scale: what reads clearly from across the room may dissolve, or reverse, at arm's length.",
+     "slideTitle": "The nine-step scale",
+     "slideBullets": [
+      "Charcoal value range",
+      "What is value scale?",
+      "The nine-step scale"
+     ],
+     "sourceRefs": [
+      {
+       "source": "rossol-2001",
+       "locator": "charcoal dust precautions"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: step-sequence stages 1-3. Spoken point: the decisions made before detail begins.",
+     "narration": "Next, How sphere, cube, and cylinder turn. Light family and shadow family: The division of a lit form into surfaces receiving direct light and surfaces in shadow; keeping the families separate is the first modeling rule. Halftone: The middle values where a curved surface turns away from the light, between full light and core shadow. One check to keep in mind: What is charcoal value range? Charcoal reaches darker values than graphite and lifts easily with an eraser, at the cost of dust that needs damp cleanup and ventilation. You will make a nine-step scale from paper white to your darkest mark, then light three simple forms, a sphere, a cube, and a cylinder, with one lamp in a dim room. Keep the chronology straight here, because a cause that arrives after its supposed effect is not a cause at all.",
+     "slideTitle": "How sphere, cube, and cylinder turn",
+     "slideBullets": [
+      "Light family and shadow family",
+      "What is charcoal value range?",
+      "How sphere, cube, and cylinder turn"
+     ],
+     "sourceRefs": [
+      {
+       "source": "betti-sale-2011",
+       "locator": "light and shadow families"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: step-sequence stages 4-6. Spoken point: how the work is checked and revised.",
+     "narration": "Next, Light, shadow, and reflected light. Reflected light: Light bounced from nearby surfaces into the shadow side; under the controlled lighting of this exercise it is usually kept darker than directly lit halftones on the same form, though strong reflected light or grazing direct light can break that separation. Cast shadow: The shadow a form throws onto another surface, with edges that sharpen near the contact point and soften with distance. One check to keep in mind: What is light family and shadow family? The division of a lit form into surfaces receiving direct light and surfaces in shadow; keeping the families separate is the first modeling rule. Name the material and the process before you name the style; style labels explain less than they appear to.",
+     "slideTitle": "Light, shadow, and reflected light",
+     "slideBullets": [
+      "Reflected light",
+      "What is light family and shadow family?",
+      "Light, shadow, and reflected light"
+     ],
+     "sourceRefs": [
+      {
+       "source": "betti-sale-2011",
+       "locator": "reflected light"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: rubric and self-checks. Spoken point: judge control of the named variables, record evidence, and set one revision target.",
+     "narration": "Close with practice, not with summary alone. Your task: build a nine-step value scale, then draw a sphere, cube, and cylinder (or household equivalents: ball, box, can) under a single lamp, keeping light and shadow families separate. Materials — Minimal tier: pencil, lamp, household forms. Standard tier: charcoal, toned paper, white chalk. Check yourself against this standard: scale quality: nine steps darken monotonically with no reversals — secure when that evidence is visible on the page or in the stage record; if it is not, revise one named variable and record the change; family separation: no shadow value is lighter than the lightest halftone on the same form — secure when that evidence is visible on the page or in the stage record; if it is not, revise one named variable and record the change. And the safety rule still applies: charcoal dust: ventilate, never blow on the page, clean damp, wash hands; no spray fixative indoors (glassine instead). Keep the lamp clear of paper and curtains and let it cool before moving it. Safety gate: pass the marked safety quiz item before starting the practice.",
+     "slideTitle": "Practice and judgement",
+     "slideBullets": [
+      "Build a nine-step value scale, then draw a sphere, cube, and",
+      "What is cast shadow?",
+      "Practice and judgement"
+     ],
+     "sourceRefs": [
+      {
+       "source": "betti-sale-2011",
+       "locator": "building a value scale"
+      }
+     ]
+    }
    ]
   },
   "coverage": [
@@ -1952,46 +3816,46 @@ export const SECTION_10_UNITS: ArtUnit[] = [
     "claim": "Value: The lightness or darkness of a surface or mark, judged independently of its hue, as in a grayscale photograph.",
     "assessedBy": [
      "card-0",
-     "quiz-0"
+     "quiz:4"
     ]
    },
    {
     "claim": "Value scale: An ordered set of steps from lightest to darkest that a medium can produce, used as a reference while drawing.",
     "assessedBy": [
      "card-1",
-     "quiz-1"
+     "quiz:3"
     ]
    },
    {
     "claim": "Charcoal value range: Charcoal reaches darker values than graphite and lifts easily with an eraser, at the cost of dust that needs damp cleanup and ventilation.",
     "assessedBy": [
      "card-2",
-     "quiz-2"
+     "quiz:5"
     ]
    },
    {
     "claim": "Light family and shadow family: The division of a lit form into surfaces receiving direct light and surfaces in shadow; keeping the families separate is the first modeling rule.",
     "assessedBy": [
      "card-3",
-     "quiz-3"
+     "quiz:2"
     ]
    },
    {
     "claim": "Halftone: The middle values where a curved surface turns away from the light, between full light and core shadow.",
     "assessedBy": [
      "card-4",
-     "quiz-4"
+     "quiz:0"
     ]
    },
    {
     "claim": "Core shadow: The darkest band on a curved form, where the surface has turned fully away from the light but before reflected light lifts it.",
     "assessedBy": [
      "card-5",
-     "quiz-5"
+     "quiz:1"
     ]
    },
    {
-    "claim": "Reflected light: Light bounced from nearby surfaces into the shadow side; it is always darker than any directly lit halftone on the same form.",
+    "claim": "Reflected light: Light bounced from nearby surfaces into the shadow side; under the controlled lighting of this exercise it is usually kept darker than directly lit halftones on the same form, though strong reflected light or grazing direct light can break that separation.",
     "assessedBy": [
      "card-6",
      "practice"
@@ -2023,7 +3887,7 @@ export const SECTION_10_UNITS: ArtUnit[] = [
   ],
   "prerequisiteNote": "",
   "outcome": "Construct one- and two-point perspective of a room or box from a measured plan.",
-  "entry": "Perspective is a system for drawing space on a flat page so that things farther away look smaller and parallel edges appear to meet. It is not a law of seeing; it is a consistent construction, worked out in Renaissance Italy, that matches one fixed viewpoint very well. This unit builds the construction from its parts. The horizon line sits at your eye level. A vanishing point on that line collects all edges that run in one direction away from you. In one-point perspective, a room's back wall stays flat and its side walls converge to a single point. In two-point perspective, a box corner faces you and its two sets of horizontal edges converge to two points. You will construct both from a measured plan, placing a door, window, and simple furniture at measured positions, so the drawing is checked by arithmetic as well as by eye. The reward is practical: interiors stop tilting, boxes sit on tables, and later landscape and figure work gains a floor to stand on. A short written note after each session, naming one observation and one next correction, turns practice into a sequence you can improve. Keep the first attempts. They are evidence of what your eye noticed and what it missed, and comparing them later shows progress more honestly than memory does.",
+  "entry": "Perspective is a system for drawing space on a flat page so that things farther away look smaller and parallel edges appear to meet. It is not a law of seeing; it is a consistent construction, worked out in Renaissance Italy, that matches one fixed viewpoint very well. This unit builds the construction from its parts. The horizon line sits at your eye level. A vanishing point on that line collects all edges that run in one direction away from you. In one-point perspective, a room's back wall stays flat and its side walls converge to a single point. In two-point perspective, a box corner faces you and its two sets of horizontal edges converge to two points. You will construct both from a measured plan, placing a door, window, and simple furniture at measured positions, so the drawing is checked by arithmetic as well as by eye. The reward is practical: interiors stop tilting, boxes sit on tables, and later landscape and figure work gains a floor to stand on. Close by stating what the material refused to do, in one sentence. Keep the first attempts. They are evidence of what your eye noticed and what it missed, and comparing them later shows progress more honestly than memory does.",
   "study": [
    {
     "heading": "Eye level and the horizon",
@@ -2047,11 +3911,11 @@ export const SECTION_10_UNITS: ArtUnit[] = [
       ]
      },
      {
-      "text": "One-point perspective: Construction with one vanishing point, used when a flat face, such as a room's back wall, is parallel to the picture plane.",
+      "text": "Station point: The fixed position of the viewer's eye relative to the picture plane; changing it changes the whole construction.",
       "sourceRefs": [
        {
-        "source": "betti-sale-2011",
-        "locator": "one-point perspective"
+        "source": "alberti-1966",
+        "locator": "the viewer's fixed position"
        }
       ]
      }
@@ -2061,11 +3925,11 @@ export const SECTION_10_UNITS: ArtUnit[] = [
     "heading": "One-point construction",
     "bullets": [
      {
-      "text": "Two-point perspective: Construction with two vanishing points, used when a corner faces the viewer and two sets of horizontal edges recede in different directions.",
+      "text": "One-point perspective: Construction with one vanishing point, used when a flat face, such as a room's back wall, is parallel to the picture plane.",
       "sourceRefs": [
        {
         "source": "betti-sale-2011",
-        "locator": "two-point perspective"
+        "locator": "one-point perspective"
        }
       ]
      },
@@ -2093,7 +3957,39 @@ export const SECTION_10_UNITS: ArtUnit[] = [
     "heading": "Two-point construction",
     "bullets": [
      {
-      "text": "Measured plan: A scaled top-down or elevation drawing of the space from which positions and heights are transferred into the perspective construction.",
+      "text": "Two-point perspective: Construction with two vanishing points, used when a corner faces the viewer and two sets of horizontal edges recede in different directions.",
+      "sourceRefs": [
+       {
+        "source": "betti-sale-2011",
+        "locator": "two-point perspective"
+       }
+      ]
+     },
+     {
+      "text": "Distortion at the edges: Vanishing points placed too close together stretch forms near the page edges; wider spacing gives a calmer, more natural space.",
+      "sourceRefs": [
+       {
+        "source": "betti-sale-2011",
+        "locator": "vanishing point placement and distortion"
+       }
+      ]
+     },
+     {
+      "text": "Convergence check: Extending drawn receding edges with a ruler to confirm they meet at the intended vanishing point within a small tolerance.",
+      "sourceRefs": [
+       {
+        "source": "betti-sale-2011",
+        "locator": "checking perspective construction"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "heading": "Placing objects in constructed space",
+    "bullets": [
+     {
+      "text": "Measured plan: A dimensioned plan plus an elevation, section, or explicit height schedule for the space (a plan alone cannot supply heights) from which positions and heights are transferred into the perspective construction.",
       "sourceRefs": [
        {
         "source": "betti-sale-2011",
@@ -2107,38 +4003,6 @@ export const SECTION_10_UNITS: ArtUnit[] = [
        {
         "source": "betti-sale-2011",
         "locator": "measuring heights in perspective"
-       }
-      ]
-     },
-     {
-      "text": "Station point: The fixed position of the viewer's eye relative to the picture plane; changing it changes the whole construction.",
-      "sourceRefs": [
-       {
-        "source": "alberti-1966",
-        "locator": "the viewer's fixed position"
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "heading": "Placing objects in constructed space",
-    "bullets": [
-     {
-      "text": "Convergence check: Extending drawn receding edges with a ruler to confirm they meet at the intended vanishing point within a small tolerance.",
-      "sourceRefs": [
-       {
-        "source": "betti-sale-2011",
-        "locator": "checking perspective construction"
-       }
-      ]
-     },
-     {
-      "text": "Distortion at the edges: Vanishing points placed too close together stretch forms near the page edges; wider spacing gives a calmer, more natural space.",
-      "sourceRefs": [
-       {
-        "source": "betti-sale-2011",
-        "locator": "vanishing point placement and distortion"
        }
       ]
      },
@@ -2157,9 +4021,9 @@ export const SECTION_10_UNITS: ArtUnit[] = [
   "visuals": [
    {
     "kind": "diagram",
-    "spec": "Staged step-sequence stills (numbered, original diagrams or photographs of hands, tool angle, and material state at each decision point): Draw horizon and place vanishing point(s) -> Construct the room or box shell from the plan -> Transfer door, window, and furniture heights -> Add floor divisions at measured depths -> Extend receding edges and run the convergence check -> Darken final edges; keep construction lines light but visible. Motion and pressure are inferred from the stages plus practice feedback; a missing intermediate stage is a production defect.",
+    "spec": "Staged step-sequence stills (numbered, original diagrams or photographs of hands, tool angle, and material state at each decision point): Draw horizon and place vanishing point(s) -> Construct the room or box shell from the plan -> Transfer door, window, and furniture heights from the elevation, section, or height schedule (not from the plan alone) -> Add floor divisions at measured depths -> Extend receding edges and run the convergence check -> Darken final edges; keep construction lines light but visible. Motion and pressure are inferred from the stages plus practice feedback; a missing intermediate stage is a production defect.",
     "role": "demonstration step sequence",
-    "altDraft": "Numbered stages showing: Draw horizon and place vanishing point(s); Construct the room or box shell from the plan; Transfer door, window, and furniture heights; Add floor divisions at measured depths; Extend receding edges and run the convergence check; Darken final edges; keep construction lines light but visible.",
+    "altDraft": "Numbered stages showing: Draw horizon and place vanishing point(s); Construct the room or box shell from the plan; Transfer door, window, and furniture heights from the elevation, section, or height schedule (not from the plan alone); Add floor divisions at measured depths; Extend receding edges and run the convergence check; Darken final edges; keep construction lines light but visible.",
     "captionDraft": "Step sequence for Perspective & space I. Follow the stages in order and compare your material state at each stage.",
     "synthesis": "Original staged demonstration specified for this unit; stage order follows the practice sequence in the cited studio sources."
    },
@@ -2245,7 +4109,7 @@ export const SECTION_10_UNITS: ArtUnit[] = [
    },
    {
     "front": "What is measured plan in this unit?",
-    "back": "A scaled top-down or elevation drawing of the space from which positions and heights are transferred into the perspective construction.",
+    "back": "A dimensioned plan plus an elevation, section, or explicit height schedule for the space (a plan alone cannot supply heights) from which positions and heights are transferred into the perspective construction.",
     "sourceRefs": [
      {
       "source": "betti-sale-2011",
@@ -2266,31 +4130,48 @@ export const SECTION_10_UNITS: ArtUnit[] = [
   ],
   "quiz": [
    {
-    "question": "Which statement best describes horizon line?",
+    "question": "A learner asks about picture plane. Which answer is correct?",
     "options": [
      "Two vanishing points, corner facing the viewer",
      "Imaginary windowpane surface holding the image",
-     "One vanishing point, flat face to the viewer",
-     "Line at eye level organizing vanishing points"
+     "Line at eye level organizing vanishing points",
+     "Extending edges to confirm they meet at a point"
     ],
-    "answerIndex": 3,
-    "explanation": "The line at the viewer's eye level in a perspective drawing; horizontal planes and vanishing points for horizontal edges are organized around it.",
+    "answerIndex": 1,
+    "explanation": "The imaginary flat surface, like a windowpane, on which the perspective image is projected between viewer and subject.",
     "sourceRefs": [
      {
       "source": "alberti-1966",
-      "locator": "the horizon and centric point"
+      "locator": "the picture as a window"
      }
     ]
    },
    {
-    "question": "Which statement best describes vanishing point?",
+    "question": "Which option correctly defines orthogonals?",
     "options": [
+     "Receding edges converging to one vanishing point",
+     "Close vanishing points stretching edge forms badly",
+     "Extending edges to confirm they meet at a point",
+     "True height carried to a new depth by projection"
+    ],
+    "answerIndex": 0,
+    "explanation": "In one-point perspective, the receding edges perpendicular to the picture plane, all drawn converging to the vanishing point.",
+    "sourceRefs": [
+     {
+      "source": "betti-sale-2011",
+      "locator": "orthogonals and transversals"
+     }
+    ]
+   },
+   {
+    "question": "Which description of vanishing point is accurate?",
+    "options": [
+     "Point where one set of parallel edges meets",
      "Scaled plan supplying positions and heights",
      "Fixed eye position behind the picture plane",
-     "Point where one set of parallel edges meets",
      "One vanishing point, flat face to the viewer"
     ],
-    "answerIndex": 2,
+    "answerIndex": 0,
     "explanation": "The point where drawn lines for one set of parallel edges appear to meet, representing their direction receding from the viewer.",
     "sourceRefs": [
      {
@@ -2300,12 +4181,29 @@ export const SECTION_10_UNITS: ArtUnit[] = [
     ]
    },
    {
-    "question": "Which statement best describes one-point perspective?",
+    "question": "What does two-point perspective mean in this unit?",
     "options": [
      "Line at eye level organizing vanishing points",
-     "One vanishing point, flat face to the viewer",
      "Two vanishing points, corner facing the viewer",
-     "Point where one set of parallel edges meets"
+     "Imaginary windowpane surface holding the image",
+     "Extending edges to confirm they meet at a point"
+    ],
+    "answerIndex": 1,
+    "explanation": "Construction with two vanishing points, used when a corner faces the viewer and two sets of horizontal edges recede in different directions.",
+    "sourceRefs": [
+     {
+      "source": "betti-sale-2011",
+      "locator": "two-point perspective"
+     }
+    ]
+   },
+   {
+    "question": "Which statement best describes one-point perspective?",
+    "options": [
+     "Point where one set of parallel edges meets",
+     "One vanishing point, flat face to the viewer",
+     "Line at eye level organizing vanishing points",
+     "Two vanishing points, corner facing the viewer"
     ],
     "answerIndex": 1,
     "explanation": "Construction with one vanishing point, used when a flat face, such as a room's back wall, is parallel to the picture plane.",
@@ -2317,53 +4215,19 @@ export const SECTION_10_UNITS: ArtUnit[] = [
     ]
    },
    {
-    "question": "Which statement best describes two-point perspective?",
+    "question": "In practice, horizon line refers to what?",
     "options": [
-     "Two vanishing points, corner facing the viewer",
+     "One vanishing point, flat face to the viewer",
      "Imaginary windowpane surface holding the image",
-     "Extending edges to confirm they meet at a point",
+     "Two vanishing points, corner facing the viewer",
      "Line at eye level organizing vanishing points"
     ],
-    "answerIndex": 0,
-    "explanation": "Construction with two vanishing points, used when a corner faces the viewer and two sets of horizontal edges recede in different directions.",
-    "sourceRefs": [
-     {
-      "source": "betti-sale-2011",
-      "locator": "two-point perspective"
-     }
-    ]
-   },
-   {
-    "question": "Which statement best describes picture plane?",
-    "options": [
-     "Two vanishing points, corner facing the viewer",
-     "Extending edges to confirm they meet at a point",
-     "Line at eye level organizing vanishing points",
-     "Imaginary windowpane surface holding the image"
-    ],
     "answerIndex": 3,
-    "explanation": "The imaginary flat surface, like a windowpane, on which the perspective image is projected between viewer and subject.",
+    "explanation": "The line at the viewer's eye level in a perspective drawing; horizontal planes and vanishing points for horizontal edges are organized around it.",
     "sourceRefs": [
      {
       "source": "alberti-1966",
-      "locator": "the picture as a window"
-     }
-    ]
-   },
-   {
-    "question": "Which statement best describes orthogonals?",
-    "options": [
-     "True height carried to a new depth by projection",
-     "Close vanishing points stretching edge forms badly",
-     "Receding edges converging to one vanishing point",
-     "Extending edges to confirm they meet at a point"
-    ],
-    "answerIndex": 2,
-    "explanation": "In one-point perspective, the receding edges perpendicular to the picture plane, all drawn converging to the vanishing point.",
-    "sourceRefs": [
-     {
-      "source": "betti-sale-2011",
-      "locator": "orthogonals and transversals"
+      "locator": "the horizon and centric point"
      }
     ]
    }
@@ -2385,7 +4249,7 @@ export const SECTION_10_UNITS: ArtUnit[] = [
     },
     {
      "stage": 3,
-     "action": "Transfer door, window, and furniture heights"
+     "action": "Transfer door, window, and furniture heights from the elevation, section, or height schedule (not from the plan alone)"
     },
     {
      "stage": 4,
@@ -2434,14 +4298,479 @@ export const SECTION_10_UNITS: ArtUnit[] = [
     "Slide: worked example for eye level and the horizon. Spoken point: The point where drawn lines for one set of parallel edges appear to meet, representing their direction receding from the viewer.",
     "Slide: One-point construction diagram. Spoken point: Construction with two vanishing points, used when a corner faces the viewer and two sets of horizontal edges recede in different directions.",
     "Slide: worked example for one-point construction. Spoken point: The imaginary flat surface, like a windowpane, on which the perspective image is projected between viewer and subject.",
-    "Slide: Two-point construction diagram. Spoken point: A scaled top-down or elevation drawing of the space from which positions and heights are transferred into the perspective construction.",
+    "Slide: Two-point construction diagram. Spoken point: A dimensioned plan plus an elevation, section, or explicit height schedule for the space (a plan alone cannot supply heights) from which positions and heights are transferred into the perspective construction.",
     "Slide: worked example for two-point construction. Spoken point: Carrying a true height, such as a door's, to a new depth by drawing it at the measuring line and projecting along receding edges.",
     "Slide: Placing objects in constructed space diagram. Spoken point: Extending drawn receding edges with a ruler to confirm they meet at the intended vanishing point within a small tolerance.",
     "Slide: worked example for placing objects in constructed space. Spoken point: Vanishing points placed too close together stretch forms near the page edges; wider spacing gives a calmer, more natural space.",
     "Slide: full step sequence at bench scale. Spoken point: stage order, tool angle, and material state at each decision point.",
     "Slide: common failure beside a corrected version. Spoken point: name the variable that changed, not a general judgment of quality.",
     "Slide: deterministic self-check overlay or measure. Spoken point: how to run the check and record the resulting number.",
+    "Slide: Room with one vanishing point beside a box with two on a shared horizon — sorting each line by the point it answers to keeps the two constructions clear",
+    "Slide: The same box shown face-on and then turned corner-first — orientation to the picture plane decides the construction, and the viewpoint must stay fixed",
+    "Slide: Dimensioned plan feeding heights and floor depths into the room drawing — measured transfers replace guesses about how large distant things should be",
+    "Slide: Six extended edges meeting near their vanishing points, with crowded and wide spacing compared — an accurate construction can still stretch forms if the points are too close",
+    "Slide: Cited passages sorted into assumptions and procedure, with a ruler on the student page — each kind of evidence answers a different question, and the system is not a law of sight",
     "Slide: rubric levels with exemplars. Spoken point: place your work by observable evidence and choose one revision."
+   ],
+   "deepScript": [
+    {
+     "beat": "Slide: unit title and outcome. Spoken point: Construct one- and two-point perspective of a room or box from a measured plan.",
+     "narration": "This lecture is about Perspective & space I. By the end, you should be able to do this: construct one- and two-point perspective of a room or box from a measured plan. Perspective is a system for drawing space on a flat page so that things farther away look smaller and parallel edges appear to meet. It is not a law of seeing; it is a consistent construction, worked out in Renaissance Italy, that matches one fixed viewpoint very well. This unit builds the construction from its parts. Look at the image on screen: draw horizon and place vanishing point(s), then Construct the room or box shell from the plan, then Transfer door, window; describe what you actually see before you interpret it. Safety comes first in the studio: substitute a safer material where you can, then control dust and fumes with ventilation, wear the protective equipment the label calls for, dispose of waste as directed, and keep materials away from food, children, and pets. Look for the boundary case, the example that nearly breaks the rule, because that is where the rule shows what it really covers.",
+     "slideTitle": "Perspective & space I",
+     "slideBullets": [
+      "Horizon line",
+      "What is horizon line?",
+      "Eye level and the horizon"
+     ],
+     "sourceRefs": [
+      {
+       "source": "alberti-1966",
+       "locator": "the horizon and centric point"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: workspace and materials tiers. Spoken point: safe setup by substitution first, then the Standard-tier option.",
+     "narration": "Now to Eye level and the horizon. Horizon line: The line at the viewer's eye level in a perspective drawing; horizontal planes and vanishing points for horizontal edges are organized around it. One check to keep in mind: What is vanishing point? The point where drawn lines for one set of parallel edges appear to meet, representing their direction receding from the viewer. The horizon line sits at your eye level. Separate what is observed from what is inferred; the observation can be checked by anyone, while the inference has to earn its keep.",
+     "slideTitle": "Eye level and the horizon",
+     "slideBullets": [
+      "Horizon line",
+      "What is vanishing point?",
+      "Eye level and the horizon"
+     ],
+     "sourceRefs": [
+      {
+       "source": "alberti-1966",
+       "locator": "the horizon and centric point"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: exemplar image. Spoken point: A room converging to one point beside a box converging to two points on a shared horizon line.",
+     "narration": "Stay with Eye level and the horizon for a moment. Vanishing point: The point where drawn lines for one set of parallel edges appear to meet, representing their direction receding from the viewer. One check to keep in mind: What is one-point perspective? Construction with one vanishing point, used when a flat face, such as a room's back wall, is parallel to the picture plane. One more check to keep in mind: The line at the viewer's eye level in a perspective drawing; horizontal planes and vanishing points for horizontal edges are organized around it. Work from the large relationships to the small ones, and step back often enough that the whole stays in charge of the parts.",
+     "slideTitle": "Eye level and the horizon",
+     "slideBullets": [
+      "Vanishing point",
+      "What is one-point perspective?",
+      "Eye level and the horizon"
+     ],
+     "sourceRefs": [
+      {
+       "source": "alberti-1966",
+       "locator": "convergence of parallels"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Eye level and the horizon diagram. Spoken point: The line at the viewer's eye level in a perspective drawing; horizontal planes and vanishing points for horizontal edges are organized around it.",
+     "narration": "The next step is Eye level and the horizon. Station point: The fixed position of the viewer's eye relative to the picture plane; changing it changes the whole construction. You will construct both from a measured plan, placing a door, window, and simple furniture at measured positions, so the drawing is checked by arithmetic as well as by eye. If two explanations fit the same evidence, prefer the one that also explains the awkward detail, not only the obvious one.",
+     "slideTitle": "Eye level and the horizon",
+     "slideBullets": [
+      "Station point",
+      "What is vanishing point?",
+      "Eye level and the horizon"
+     ],
+     "sourceRefs": [
+      {
+       "source": "alberti-1966",
+       "locator": "the viewer's fixed position"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: worked example for eye level and the horizon. Spoken point: The point where drawn lines for one set of parallel edges appear to meet, representing their direction receding from the viewer.",
+     "narration": "Turn to One-point construction and slow down. One-point perspective: Construction with one vanishing point, used when a flat face, such as a room's back wall, is parallel to the picture plane. One check to keep in mind: What is two-point perspective? Construction with two vanishing points, used when a corner faces the viewer and two sets of horizontal edges recede in different directions. A vanishing point on that line collects all edges that run in one direction away from you. Look at the image on screen: public-domain Renaissance perspective interior, such as a church or street view with measurable orthogonals; describe what you actually see before you interpret it. Ask who made this, for whom, and under what constraint, since the answer changes what the evidence can prove.",
+     "slideTitle": "One-point construction",
+     "slideBullets": [
+      "One-point perspective",
+      "What is two-point perspective?",
+      "One-point construction"
+     ],
+     "sourceRefs": [
+      {
+       "source": "betti-sale-2011",
+       "locator": "one-point perspective"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: One-point construction diagram. Spoken point: Construction with two vanishing points, used when a corner faces the viewer and two sets of horizontal edges recede in different directions.",
+     "narration": "Now to One-point construction. Picture plane: The imaginary flat surface, like a windowpane, on which the perspective image is projected between viewer and subject. One check to keep in mind: What is orthogonals? In one-point perspective, the receding edges perpendicular to the picture plane, all drawn converging to the vanishing point. In one-point perspective, a room's back wall stays flat and its side walls converge to a single point. One more check to keep in mind: The point where drawn lines for one set of parallel edges appear to meet, representing their direction receding from the viewer. Test the claim at a different scale: what reads clearly from across the room may dissolve, or reverse, at arm's length.",
+     "slideTitle": "One-point construction",
+     "slideBullets": [
+      "Picture plane",
+      "What is orthogonals?",
+      "One-point construction"
+     ],
+     "sourceRefs": [
+      {
+       "source": "alberti-1966",
+       "locator": "the picture as a window"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: worked example for one-point construction. Spoken point: The imaginary flat surface, like a windowpane, on which the perspective image is projected between viewer and subject.",
+     "narration": "Stay with One-point construction for a moment. Orthogonals: In one-point perspective, the receding edges perpendicular to the picture plane, all drawn converging to the vanishing point. One check to keep in mind: What is measured plan? A dimensioned plan plus an elevation, section, or explicit height schedule for the space (a plan alone cannot supply heights) from which positions and heights are transferred into the perspective construction. Keep the chronology straight here, because a cause that arrives after its supposed effect is not a cause at all.",
+     "slideTitle": "One-point construction",
+     "slideBullets": [
+      "Orthogonals",
+      "What is measured plan?",
+      "One-point construction"
+     ],
+     "sourceRefs": [
+      {
+       "source": "betti-sale-2011",
+       "locator": "orthogonals and transversals"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Two-point construction diagram. Spoken point: A dimensioned plan plus an elevation, section, or explicit height schedule for the space (a plan alone cannot supply heights) from which positions and heights are transferred into the perspective construction.",
+     "narration": "The next step is Two-point construction. Two-point perspective: Construction with two vanishing points, used when a corner faces the viewer and two sets of horizontal edges recede in different directions. One check to keep in mind: What is picture plane? The imaginary flat surface, like a windowpane, on which the perspective image is projected between viewer and subject. Notice what this leaves out, and whether the omission is a gap in the evidence or a choice made by the maker.",
+     "slideTitle": "Two-point construction",
+     "slideBullets": [
+      "Two-point perspective",
+      "What is picture plane?",
+      "Two-point construction"
+     ],
+     "sourceRefs": [
+      {
+       "source": "betti-sale-2011",
+       "locator": "two-point perspective"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: worked example for two-point construction. Spoken point: Carrying a true height, such as a door's, to a new depth by drawing it at the measuring line and projecting along receding edges.",
+     "narration": "Turn to Two-point construction and slow down. Distortion at the edges: Vanishing points placed too close together stretch forms near the page edges; wider spacing gives a calmer, more natural space. The reward is practical: interiors stop tilting, boxes sit on tables, and later landscape and figure work gains a floor to stand on. One more check to keep in mind: Construction with two vanishing points, used when a corner faces the viewer and two sets of horizontal edges recede in different directions. Consider the audience this was made for, and what that audience already knew, feared, or wanted to be told.",
+     "slideTitle": "Two-point construction",
+     "slideBullets": [
+      "Distortion at the edges",
+      "What is two-point perspective?",
+      "Two-point construction"
+     ],
+     "sourceRefs": [
+      {
+       "source": "betti-sale-2011",
+       "locator": "vanishing point placement and distortion"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Placing objects in constructed space diagram. Spoken point: Extending drawn receding edges with a ruler to confirm they meet at the intended vanishing point within a small tolerance.",
+     "narration": "Now to Two-point construction. Convergence check: Extending drawn receding edges with a ruler to confirm they meet at the intended vanishing point within a small tolerance. Watch how the parts are joined, literally or figuratively, since joins are where intentions meet resistance.",
+     "slideTitle": "Two-point construction",
+     "slideBullets": [
+      "Convergence check",
+      "What is one-point perspective?",
+      "Two-point construction"
+     ],
+     "sourceRefs": [
+      {
+       "source": "betti-sale-2011",
+       "locator": "checking perspective construction"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: worked example for placing objects in constructed space. Spoken point: Vanishing points placed too close together stretch forms near the page edges; wider spacing gives a calmer, more natural space.",
+     "narration": "Stay with Placing objects in constructed space for a moment. Measured plan: A dimensioned plan plus an elevation, section, or explicit height schedule for the space (a plan alone cannot supply heights) from which positions and heights are transferred into the perspective construction. One check to keep in mind: What is height transfer? Carrying a true height, such as a door's, to a new depth by drawing it at the measuring line and projecting along receding edges. In two-point perspective, a box corner faces you and its two sets of horizontal edges converge to two points. Look at the image on screen: one-point room with orthogonals to a central vanishing point; two-point box with two vanishing points on one horizon; describe what you actually see before you interpret it. Make the test strip, the thumbnail, or the trial patch first; cheap failures on scrap are how expensive surfaces survive.",
+     "slideTitle": "Placing objects in constructed space",
+     "slideBullets": [
+      "Measured plan",
+      "What is height transfer?",
+      "Placing objects in constructed space"
+     ],
+     "sourceRefs": [
+      {
+       "source": "betti-sale-2011",
+       "locator": "constructing from a plan"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: full step sequence at bench scale. Spoken point: stage order, tool angle, and material state at each decision point.",
+     "narration": "The next step is Placing objects in constructed space. Height transfer: Carrying a true height, such as a door's, to a new depth by drawing it at the measuring line and projecting along receding edges. One check to keep in mind: What is horizon line? The line at the viewer's eye level in a perspective drawing; horizontal planes and vanishing points for horizontal edges are organized around it. One more check to keep in mind: Construction with one vanishing point, used when a flat face, such as a room's back wall, is parallel to the picture plane. Name the material and the process before you name the style; style labels explain less than they appear to.",
+     "slideTitle": "Placing objects in constructed space",
+     "slideBullets": [
+      "Height transfer",
+      "What is horizon line?",
+      "Placing objects in constructed space"
+     ],
+     "sourceRefs": [
+      {
+       "source": "betti-sale-2011",
+       "locator": "measuring heights in perspective"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: common failure beside a corrected version. Spoken point: name the variable that changed, not a general judgment of quality.",
+     "narration": "Turn to Placing objects in constructed space and slow down. Foreshortening: The apparent shortening of a form pointing toward or away from the viewer, predicted by the construction rather than guessed. Judge the result by observable evidence in the work itself, then choose exactly one revision rather than starting over.",
+     "slideTitle": "Placing objects in constructed space",
+     "slideBullets": [
+      "Foreshortening",
+      "What is picture plane?",
+      "Placing objects in constructed space"
+     ],
+     "sourceRefs": [
+      {
+       "source": "betti-sale-2011",
+       "locator": "foreshortening"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: deterministic self-check overlay or measure. Spoken point: how to run the check and record the resulting number.",
+     "narration": "Now to Placing objects in constructed space. A short written note after each session, naming one observation and one next correction, turns practice into a sequence you can improve. Distinguish a surviving example from a typical one; survival is itself a filter, and it is rarely neutral.",
+     "slideTitle": "Placing objects in constructed space",
+     "slideBullets": [
+      "Foreshortening",
+      "What is orthogonals?",
+      "Placing objects in constructed space"
+     ],
+     "sourceRefs": [
+      {
+       "source": "betti-sale-2011",
+       "locator": "foreshortening"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Room with one vanishing point beside a box with two on a shared horizon — sorting each line by the point it answers to keeps the two constructions clear",
+     "narration": "Picture the room and the box standing on one shared horizon. Start with the room. Its back wall faces you squarely, so its top and bottom stay level and its sides stay upright. Only the edges running away from you, where the walls meet floor and ceiling, slant toward the single point. Now the box. Its nearest part is an upright corner. From the top and bottom of that corner, one pair of edges heads left and another heads right, each toward its own point. Ask of every slanting line which point it belongs to. If you can't answer, don't darken it yet.",
+     "slideTitle": "Which point owns each line?",
+     "slideBullets": [
+      "Back wall edges stay level and upright",
+      "Room depth edges share one point",
+      "Box edges split left and right"
+     ],
+     "sourceRefs": [
+      {
+       "source": "betti-sale-2011",
+       "locator": "one-point perspective"
+      },
+      {
+       "source": "betti-sale-2011",
+       "locator": "two-point perspective"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: The same box shown face-on and then turned corner-first — orientation to the picture plane decides the construction, and the viewpoint must stay fixed",
+     "narration": "Choosing between the constructions depends on how something is turned toward you, not on what it is. The same box, set with one face flat to the picture plane, calls for one point. Swivel it so a corner faces you, and you need two. A common slip is to mix them by accident: a front face drawn perfectly level while its side edges run to two different points. Check by asking whether any face is parallel to your imaginary windowpane. A second slip is sliding your viewpoint partway through. Move the station point and the whole construction changes, so you can't patch one corner from a new position.",
+     "slideTitle": "Turning the box changes the method",
+     "slideBullets": [
+      "Face parallel to picture plane: one point",
+      "Corner toward viewer: two points",
+      "Keep one station point throughout"
+     ],
+     "sourceRefs": [
+      {
+       "source": "alberti-1966",
+       "locator": "the picture as a window"
+      },
+      {
+       "source": "alberti-1966",
+       "locator": "the viewer's fixed position"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Dimensioned plan feeding heights and floor depths into the room drawing — measured transfers replace guesses about how large distant things should be",
+     "narration": "Before you rule a single receding line, finish the plan. Write dimensions on it for the room, the door, the window, and each piece of furniture, and state the eye level you're using. In the drawing, set each true height at the measuring line, then carry it back along receding edges to the depth the plan gives. Don't judge a far door by how big it feels. Transfer it. Do the same door at two depths and compare each with the plan; they should agree within five percent. Equal depths marked on the floor must look steadily smaller as they recede. An interval that grows or stalls tells you to recheck that step.",
+     "slideTitle": "From plan to heights and floor",
+     "slideBullets": [
+      "Dimension the plan and state eye level",
+      "Transfer door height to two depths",
+      "Equal floor depths shrink with distance"
+     ],
+     "sourceRefs": [
+      {
+       "source": "betti-sale-2011",
+       "locator": "constructing from a plan"
+      },
+      {
+       "source": "betti-sale-2011",
+       "locator": "measuring heights in perspective"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Six extended edges meeting near their vanishing points, with crowded and wide spacing compared — an accurate construction can still stretch forms if the points are too close",
+     "narration": "Now test the drawing. Choose six receding edges and extend each with the ruler. Every one should pass within three millimeters of its point, and both points should sit within two millimeters of the horizon. When a line misses, resist redrawing everything. One stray edge likely means a ruling error on that edge. Several edges missing together suggest the point was moved or marked twice, so check that mark. Passing the check still doesn't guarantee a comfortable picture. A box can converge flawlessly and look badly stretched near the margin because the two points were crowded together. If that happens, widen their spacing, keep both on the horizon, and construct again.",
+     "slideTitle": "Reading a missed line",
+     "slideBullets": [
+      "Six edges within three millimeters",
+      "One miss or several suggests different faults",
+      "Crowded points stretch forms despite accuracy"
+     ],
+     "sourceRefs": [
+      {
+       "source": "betti-sale-2011",
+       "locator": "checking perspective construction"
+      },
+      {
+       "source": "betti-sale-2011",
+       "locator": "vanishing point placement and distortion"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Cited passages sorted into assumptions and procedure, with a ruler on the student page — each kind of evidence answers a different question, and the system is not a law of sight",
+     "narration": "Different questions call for different cited passages. Those on the picture as a window and the viewer's fixed position speak to what the construction assumes. Those on building from a plan and checking a construction are where you'd verify procedure. Neither can certify your page. Only measurement does that. Watch one claim especially. Perspective here is not a law of seeing. If you read that a correct construction shows exactly how human sight works, that goes further than this unit does. Its claim is narrower: a consistent system that matches one fixed viewpoint very well.",
+     "slideTitle": "What the construction can claim",
+     "slideBullets": [
+      "Window and viewpoint passages address assumptions",
+      "Your measurements test your page",
+      "A consistent system, not sight's law"
+     ],
+     "sourceRefs": [
+      {
+       "source": "alberti-1966",
+       "locator": "the picture as a window"
+      },
+      {
+       "source": "alberti-1966",
+       "locator": "the viewer's fixed position"
+      },
+      {
+       "source": "betti-sale-2011",
+       "locator": "checking perspective construction"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: rubric levels with exemplars. Spoken point: place your work by observable evidence and choose one revision.",
+     "narration": "Bring the threads together before you practise. Keep the first attempts. They are evidence of what your eye noticed and what it missed, and comparing them later shows progress more honestly than memory does. Your practice task is this: construct a one-point room interior and a two-point box or building corner from a measured plan, placing at least three objects at measured positions and heights. Materials — Minimal tier: ruler, paper. Standard tier: ruler, paper, drafting triangle. Judge the attempt against these tests: horizon discipline: vanishing points sit on one horizon at the stated eye level — secure when that evidence is visible on the page or in the stage record; if it is not, revise one named variable and record the change; convergence: extended receding edges meet at the intended points within tolerance — secure when that evidence is visible on the page or in the stage record; if it is not, revise one named variable and record the change; measured placement: door, window, and furniture heights match the plan transfers — secure when that evidence is visible on the page or in the stage record; if it is not, revise one named variable and record the change. Before you begin, the safety rule for this task: low-hazard unit. Use a ruler edge safely, keep blades out of this unit (tear or fold paper to size), and take posture breaks during long ruled construction. Finish by stating, in one sentence, what evidence would change your judgement; that sentence is the difference between an opinion and an argument.",
+     "slideTitle": "Practice and judgement",
+     "slideBullets": [
+      "Construct a one-point room interior and a two-point box or building",
+      "What is height transfer?",
+      "Practice and judgement"
+     ],
+     "sourceRefs": [
+      {
+       "source": "betti-sale-2011",
+       "locator": "foreshortening"
+      }
+     ]
+    }
+   ],
+   "shortScript": [
+    {
+     "beat": "Slide: unit title and finished exemplar. Spoken point: Construct one- and two-point perspective of a room or box from a measured plan.",
+     "narration": "In short, this unit asks you to do one thing well: construct one- and two-point perspective of a room or box from a measured plan. Perspective is a system for drawing space on a flat page so that things farther away look smaller and parallel edges appear to meet. It is not a law of seeing; it is a consistent construction, worked out in Renaissance Italy, that matches one fixed viewpoint very well. This unit builds the construction from its parts. Safety comes first in the studio: substitute a safer material where you can, then control dust and fumes with ventilation, wear the protective equipment the label calls for, dispose of waste as directed, and keep materials away from food, children, and pets.",
+     "slideTitle": "Perspective & space I",
+     "slideBullets": [
+      "Horizon line",
+      "What is horizon line?",
+      "Eye level and the horizon"
+     ],
+     "sourceRefs": [
+      {
+       "source": "alberti-1966",
+       "locator": "the horizon and centric point"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: materials in Minimal and Standard tiers. Spoken point: substitution-first setup, with the safety note for this unit.",
+     "narration": "First, Eye level and the horizon. Horizon line: The line at the viewer's eye level in a perspective drawing; horizontal planes and vanishing points for horizontal edges are organized around it. Vanishing point: The point where drawn lines for one set of parallel edges appear to meet, representing their direction receding from the viewer. One check to keep in mind: What is horizon line? The line at the viewer's eye level in a perspective drawing; horizontal planes and vanishing points for horizontal edges are organized around it. The horizon line sits at your eye level. Make the test strip, the thumbnail, or the trial patch first; cheap failures on scrap are how expensive surfaces survive.",
+     "slideTitle": "Eye level and the horizon",
+     "slideBullets": [
+      "Horizon line",
+      "What is horizon line?",
+      "Eye level and the horizon"
+     ],
+     "sourceRefs": [
+      {
+       "source": "alberti-1966",
+       "locator": "the horizon and centric point"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: exemplar image. Spoken point: A room converging to one point beside a box converging to two points on a shared horizon line.",
+     "narration": "Next, Eye level and the horizon. Convergence check: Extending drawn receding edges with a ruler to confirm they meet at the intended vanishing point within a small tolerance. Distortion at the edges: Vanishing points placed too close together stretch forms near the page edges; wider spacing gives a calmer, more natural space. One check to keep in mind: What is picture plane? The imaginary flat surface, like a windowpane, on which the perspective image is projected between viewer and subject. In one-point perspective, a room's back wall stays flat and its side walls converge to a single point. Consider the audience this was made for, and what that audience already knew, feared, or wanted to be told.",
+     "slideTitle": "Eye level and the horizon",
+     "slideBullets": [
+      "Convergence check",
+      "What is picture plane?",
+      "Eye level and the horizon"
+     ],
+     "sourceRefs": [
+      {
+       "source": "betti-sale-2011",
+       "locator": "checking perspective construction"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: diagram for eye level and the horizon. Spoken point: The line at the viewer's eye level in a perspective drawing; horizontal planes and vanishing points for horizontal edges are organized around it.",
+     "narration": "Next, One-point construction. One-point perspective: Construction with one vanishing point, used when a flat face, such as a room's back wall, is parallel to the picture plane. One check to keep in mind: What is vanishing point? The point where drawn lines for one set of parallel edges appear to meet, representing their direction receding from the viewer. Name the material and the process before you name the style; style labels explain less than they appear to.",
+     "slideTitle": "One-point construction",
+     "slideBullets": [
+      "One-point perspective",
+      "What is vanishing point?",
+      "One-point construction"
+     ],
+     "sourceRefs": [
+      {
+       "source": "betti-sale-2011",
+       "locator": "one-point perspective"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: step-sequence stages 1-3. Spoken point: the decisions made before detail begins.",
+     "narration": "Next, Two-point construction. Two-point perspective: Construction with two vanishing points, used when a corner faces the viewer and two sets of horizontal edges recede in different directions. Picture plane: The imaginary flat surface, like a windowpane, on which the perspective image is projected between viewer and subject. One check to keep in mind: What is one-point perspective? Construction with one vanishing point, used when a flat face, such as a room's back wall, is parallel to the picture plane. A vanishing point on that line collects all edges that run in one direction away from you. If two explanations fit the same evidence, prefer the one that also explains the awkward detail, not only the obvious one.",
+     "slideTitle": "Two-point construction",
+     "slideBullets": [
+      "Two-point perspective",
+      "What is one-point perspective?",
+      "Two-point construction"
+     ],
+     "sourceRefs": [
+      {
+       "source": "betti-sale-2011",
+       "locator": "two-point perspective"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: step-sequence stages 4-6. Spoken point: how the work is checked and revised.",
+     "narration": "Next, Placing objects in constructed space. Measured plan: A dimensioned plan plus an elevation, section, or explicit height schedule for the space (a plan alone cannot supply heights) from which positions and heights are transferred into the perspective construction. Height transfer: Carrying a true height, such as a door's, to a new depth by drawing it at the measuring line and projecting along receding edges. One check to keep in mind: What is two-point perspective? Construction with two vanishing points, used when a corner faces the viewer and two sets of horizontal edges recede in different directions. Watch how the parts are joined, literally or figuratively, since joins are where intentions meet resistance.",
+     "slideTitle": "Placing objects in constructed space",
+     "slideBullets": [
+      "Measured plan",
+      "What is two-point perspective?",
+      "Placing objects in constructed space"
+     ],
+     "sourceRefs": [
+      {
+       "source": "betti-sale-2011",
+       "locator": "constructing from a plan"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: rubric and self-checks. Spoken point: judge control of the named variables, record evidence, and set one revision target.",
+     "narration": "Close with practice, not with summary alone. Your task: construct a one-point room interior and a two-point box or building corner from a measured plan, placing at least three objects at measured positions and heights. Materials — Minimal tier: ruler, paper. Standard tier: ruler, paper, drafting triangle. Check yourself against this standard: horizon discipline: vanishing points sit on one horizon at the stated eye level — secure when that evidence is visible on the page or in the stage record; if it is not, revise one named variable and record the change; convergence: extended receding edges meet at the intended points within tolerance — secure when that evidence is visible on the page or in the stage record; if it is not, revise one named variable and record the change. And the safety rule still applies: low-hazard unit. Use a ruler edge safely, keep blades out of this unit (tear or fold paper to size), and take posture breaks during long ruled construction. One last check to keep in mind: The line at the viewer's eye level in a perspective drawing; horizontal planes and vanishing points for horizontal edges are organized around it.",
+     "slideTitle": "Practice and judgement",
+     "slideBullets": [
+      "Construct a one-point room interior and a two-point box or building",
+      "What is height transfer?",
+      "Practice and judgement"
+     ],
+     "sourceRefs": [
+      {
+       "source": "betti-sale-2011",
+       "locator": "foreshortening"
+      }
+     ]
+    }
    ]
   },
   "coverage": [
@@ -2449,46 +4778,46 @@ export const SECTION_10_UNITS: ArtUnit[] = [
     "claim": "Horizon line: The line at the viewer's eye level in a perspective drawing; horizontal planes and vanishing points for horizontal edges are organized around it.",
     "assessedBy": [
      "card-0",
-     "quiz-0"
+     "quiz:5"
     ]
    },
    {
     "claim": "Vanishing point: The point where drawn lines for one set of parallel edges appear to meet, representing their direction receding from the viewer.",
     "assessedBy": [
      "card-1",
-     "quiz-1"
+     "quiz:2"
     ]
    },
    {
     "claim": "One-point perspective: Construction with one vanishing point, used when a flat face, such as a room's back wall, is parallel to the picture plane.",
     "assessedBy": [
      "card-2",
-     "quiz-2"
+     "quiz:4"
     ]
    },
    {
     "claim": "Two-point perspective: Construction with two vanishing points, used when a corner faces the viewer and two sets of horizontal edges recede in different directions.",
     "assessedBy": [
      "card-3",
-     "quiz-3"
+     "quiz:3"
     ]
    },
    {
     "claim": "Picture plane: The imaginary flat surface, like a windowpane, on which the perspective image is projected between viewer and subject.",
     "assessedBy": [
      "card-4",
-     "quiz-4"
+     "quiz:0"
     ]
    },
    {
     "claim": "Orthogonals: In one-point perspective, the receding edges perpendicular to the picture plane, all drawn converging to the vanishing point.",
     "assessedBy": [
      "card-5",
-     "quiz-5"
+     "quiz:1"
     ]
    },
    {
-    "claim": "Measured plan: A scaled top-down or elevation drawing of the space from which positions and heights are transferred into the perspective construction.",
+    "claim": "Measured plan: A dimensioned plan plus an elevation, section, or explicit height schedule for the space (a plan alone cannot supply heights) from which positions and heights are transferred into the perspective construction.",
     "assessedBy": [
      "card-6",
      "practice"
@@ -2520,7 +4849,7 @@ export const SECTION_10_UNITS: ArtUnit[] = [
   ],
   "prerequisiteNote": "",
   "outcome": "Draw ellipses and cylinders, inclined planes, and an outdoor scene with atmospheric depth.",
-  "entry": "Boxes are only the beginning of space. Cups, wheels, and tabletops are circles seen at an angle, and a circle in perspective becomes an ellipse whose openness depends on how far above or below eye level it sits. Roofs, ramps, and staircases tilt, and their edges vanish to points above or below the horizon. Outdoors, a second kind of depth appears: air itself lightens and cools distant hills, softens their edges, and lowers their contrast, an effect painters call atmospheric perspective. This unit adds those three tools. You will construct ellipses inside measured squares so cylinders sit convincingly on tables, draw an inclined plane such as a roof or open book with its own vanishing point, and make an outdoor or window-view drawing in which foreground, middle ground, and distance are separated by value and edge as well as by size. The constructions stay checkable: ellipse axes, vanishing points, and value steps can all be measured on the page. A short written note after each session, naming one observation and one next correction, turns practice into a sequence you can improve. Keep the first attempts. They are evidence of what your eye noticed and what it missed, and comparing them later shows progress more honestly than memory does. Work at a pace that lets you stop, step back, and compare the whole page with the subject before adding detail.",
+  "entry": "Boxes are only the beginning of space. Cups, wheels, and tabletops are circles seen at an angle, and a circle in perspective becomes an ellipse whose openness depends on how far above or below eye level it sits. Roofs, ramps, and staircases tilt, and their edges vanish to points above or below the horizon. Outdoors, a second kind of depth appears: air itself lightens and cools distant hills, softens their edges, and lowers their contrast, an effect painters call atmospheric perspective. This unit adds those three tools. You will construct ellipses inside measured squares so cylinders sit convincingly on tables, draw an inclined plane such as a roof or open book with its own vanishing point, and make an outdoor or window-view drawing in which foreground, middle ground, and distance are separated by value and edge as well as by size. The constructions stay checkable: ellipse axes, vanishing points, and value steps can all be measured on the page. Finish by comparing your first and last attempt side by side. Keep the first attempts. They are evidence of what your eye noticed and what it missed, and comparing them later shows progress more honestly than memory does. Work at a pace that lets you stop, step back, and compare the whole page with the subject before adding detail.",
   "study": [
    {
     "heading": "Ellipses and cylinders in space",
@@ -2539,7 +4868,7 @@ export const SECTION_10_UNITS: ArtUnit[] = [
       "sourceRefs": [
        {
         "source": "betti-sale-2011",
-        "locator": "ellipse axes"
+        "locator": "construction of ellipses in perspective, projected midpoints and axes"
        }
       ]
      },
@@ -2640,7 +4969,7 @@ export const SECTION_10_UNITS: ArtUnit[] = [
       ]
      },
      {
-      "text": "Square-in-perspective check: An ellipse is constructed inside a square drawn in perspective, touching each side at its midpoint, which makes errors measurable.",
+      "text": "Square-in-perspective check: An ellipse is constructed inside a square drawn in perspective, touching each side at the projected midpoint of the original square, constructed with perspective diagonals (not generally the arithmetic midpoint of the foreshortened drawn side), which makes errors measurable.",
       "sourceRefs": [
        {
         "source": "betti-sale-2011",
@@ -2696,7 +5025,7 @@ export const SECTION_10_UNITS: ArtUnit[] = [
     "sourceRefs": [
      {
       "source": "betti-sale-2011",
-      "locator": "ellipse axes"
+      "locator": "construction of ellipses in perspective, projected midpoints and axes"
      }
     ]
    },
@@ -2763,11 +5092,11 @@ export const SECTION_10_UNITS: ArtUnit[] = [
   ],
   "quiz": [
    {
-    "question": "Which statement best describes ellipse in perspective?",
+    "question": "Which description of ellipse in perspective is accurate?",
     "options": [
-     "Foreground, middle, background value ranges set first",
-     "Short axis aligned with the cylinder's center line",
      "Incline point above the horizontal vanishing point",
+     "Short axis aligned with the cylinder's center line",
+     "Foreground, middle, background value ranges set first",
      "Angled circle appearing as a measured ellipse shape"
     ],
     "answerIndex": 3,
@@ -2780,31 +5109,14 @@ export const SECTION_10_UNITS: ArtUnit[] = [
     ]
    },
    {
-    "question": "Which statement best describes minor axis?",
+    "question": "What does eye-level ellipse mean in this unit?",
     "options": [
-     "Incline point above the horizontal vanishing point",
-     "Ellipse touching a perspective square at midpoints",
-     "Short axis aligned with the cylinder's center line",
-     "Angled circle appearing as a measured ellipse shape"
-    ],
-    "answerIndex": 2,
-    "explanation": "The short axis of an ellipse, aligned with the cylinder's central axis; drawing it first prevents the common tilted, pointed ellipse.",
-    "sourceRefs": [
-     {
-      "source": "betti-sale-2011",
-      "locator": "ellipse axes"
-     }
-    ]
-   },
-   {
-    "question": "Which statement best describes eye-level ellipse?",
-    "options": [
+     "Nearer form covering part of a farther one",
      "Two ellipses joined by tangent side lines",
      "Circle at eye level collapsing to a line",
-     "Nearer form covering part of a farther one",
      "Farther planes given lighter, closer values"
     ],
-    "answerIndex": 1,
+    "answerIndex": 2,
     "explanation": "A circle exactly at eye level appears as a straight line; above eye level you see its underside, below it you see its top.",
     "sourceRefs": [
      {
@@ -2814,31 +5126,31 @@ export const SECTION_10_UNITS: ArtUnit[] = [
     ]
    },
    {
-    "question": "Which statement best describes cylinder construction?",
+    "question": "Which statement best describes minor axis?",
     "options": [
-     "Two ellipses joined by tangent side lines",
-     "Nearer form covering part of a farther one",
-     "Farther planes given lighter, closer values",
-     "Circle at eye level collapsing to a line"
+     "Incline point above the horizontal vanishing point",
+     "Angled circle appearing as a measured ellipse shape",
+     "Short axis aligned with the cylinder's center line",
+     "Ellipse touching a perspective square at midpoints"
     ],
-    "answerIndex": 0,
-    "explanation": "A cylinder is built from two ellipses joined by tangent sides, with the farther ellipse slightly more open than the nearer one.",
+    "answerIndex": 2,
+    "explanation": "The short axis of an ellipse, aligned with the cylinder's central axis; drawing it first prevents the common tilted, pointed ellipse.",
     "sourceRefs": [
      {
       "source": "betti-sale-2011",
-      "locator": "drawing cylinders"
+      "locator": "construction of ellipses in perspective, projected midpoints and axes"
      }
     ]
    },
    {
-    "question": "Which statement best describes inclined plane?",
+    "question": "Which option correctly defines inclined plane?",
     "options": [
      "Short axis aligned with the cylinder's center line",
-     "Incline point above the horizontal vanishing point",
      "Distance lightening and softening forms in air",
-     "Tilted surface vanishing above or below horizon"
+     "Tilted surface vanishing above or below horizon",
+     "Incline point above the horizontal vanishing point"
     ],
-    "answerIndex": 3,
+    "answerIndex": 2,
     "explanation": "A tilted surface such as a roof or ramp, whose receding edges vanish to a point above the horizon if rising, below it if falling.",
     "sourceRefs": [
      {
@@ -2848,14 +5160,31 @@ export const SECTION_10_UNITS: ArtUnit[] = [
     ]
    },
    {
-    "question": "Which statement best describes vanishing point for inclines?",
+    "question": "A learner asks about cylinder construction. Which answer is correct?",
     "options": [
-     "Short axis aligned with the cylinder's center line",
-     "Ellipse touching a perspective square at midpoints",
-     "Incline point above the horizontal vanishing point",
-     "Angled circle appearing as a measured ellipse shape"
+     "Circle at eye level collapsing to a line",
+     "Farther planes given lighter, closer values",
+     "Nearer form covering part of a farther one",
+     "Two ellipses joined by tangent side lines"
     ],
-    "answerIndex": 2,
+    "answerIndex": 3,
+    "explanation": "A cylinder is built from two ellipses joined by tangent sides, with the farther ellipse slightly more open than the nearer one.",
+    "sourceRefs": [
+     {
+      "source": "betti-sale-2011",
+      "locator": "drawing cylinders"
+     }
+    ]
+   },
+   {
+    "question": "In practice, the vanishing point for a rising incline refers to what?",
+    "options": [
+     "Incline point above the horizontal vanishing point; a descending incline vanishes below the horizon",
+     "Ellipse touching a perspective square at midpoints by itself as a complete account",
+     "Angled circle appearing as a measured ellipse shape in that setting without further qualification",
+     "Short axis aligned with the cylinder's center line in practice in the cases considered"
+    ],
+    "answerIndex": 0,
     "explanation": "Inclined edges share a vanishing point on the vertical line through the corresponding horizontal vanishing point.",
     "sourceRefs": [
      {
@@ -2898,7 +5227,7 @@ export const SECTION_10_UNITS: ArtUnit[] = [
     }
    ],
    "rubric": [
-    "Ellipse construction: ellipses touch their perspective squares near side midpoints and minor axes align with cylinder axes — secure when that evidence is visible on the page or in the stage record; if it is not, revise one named variable and record the change.",
+    "Ellipse construction: ellipses touch their perspective squares at the projected midpoints of the original square's sides, constructed with perspective diagonals and minor axes align with cylinder axes — secure when that evidence is visible on the page or in the stage record; if it is not, revise one named variable and record the change.",
     "Eye-level logic: ellipse openness increases with distance from eye level in the correct direction — secure when that evidence is visible on the page or in the stage record; if it is not, revise one named variable and record the change.",
     "Incline construction: inclined edges converge to a point above or below the horizon as appropriate — secure when that evidence is visible on the page or in the stage record; if it is not, revise one named variable and record the change.",
     "Three planes: foreground, middle ground, and background hold distinct value ranges — secure when that evidence is visible on the page or in the stage record; if it is not, revise one named variable and record the change.",
@@ -2938,7 +5267,468 @@ export const SECTION_10_UNITS: ArtUnit[] = [
     "Slide: full step sequence at bench scale. Spoken point: stage order, tool angle, and material state at each decision point.",
     "Slide: common failure beside a corrected version. Spoken point: name the variable that changed, not a general judgment of quality.",
     "Slide: deterministic self-check overlay or measure. Spoken point: how to run the check and record the resulting number.",
+    "Slide: Ellipses opening away from an eye-level line, beside a two-ellipse cylinder — reading openness outward from eye level tells you how full each curve of a cup should be",
+    "Slide: A leaning pointed ellipse next to a level one, and a sloping roof edge against the horizon — similar-looking faults have different causes and need different corrections",
+    "Slide: Stage sequence from measured squares to an inclined plane with construction lines — each still-life stage should pass a measurable check before the next begins",
+    "Slide: Landscape with dark foreground and pale soft hills, foreground masked — covering the near plane and sampling values tests whether depth holds without size or overlap",
+    "Slide: Two problem drawings, a tipped cup and a stray roof, each tagged with a reference heading — cited passages explain a construction while only measurement shows whether your page follows it",
     "Slide: rubric levels with exemplars. Spoken point: place your work by observable evidence and choose one revision."
+   ],
+   "deepScript": [
+    {
+     "beat": "Slide: unit title and outcome. Spoken point: Draw ellipses and cylinders, inclined planes, and an outdoor scene with atmospheric depth.",
+     "narration": "This lecture is about Perspective & space II. By the end, you should be able to do this: draw ellipses and cylinders, inclined planes, and an outdoor scene with atmospheric depth. Boxes are only the beginning of space. Cups, wheels, and tabletops are circles seen at an angle, and a circle in perspective becomes an ellipse whose openness depends on how far above or below eye level it sits. Roofs, ramps, and staircases tilt, and their edges vanish to points above or below the horizon. Look at the image on screen: construct ellipses in perspective squares at three heights, then Build a cylinder and a cup on a table plane, then describe what you actually see before you interpret it. Safety comes first in the studio: substitute a safer material where you can, then control dust and fumes with ventilation, wear the protective equipment the label calls for, dispose of waste as directed, and keep materials away from food, children, and pets. Distinguish a surviving example from a typical one; survival is itself a filter, and it is rarely neutral.",
+     "slideTitle": "Perspective & space II",
+     "slideBullets": [
+      "Ellipse in perspective",
+      "What is ellipse in perspective?",
+      "Ellipses and cylinders in space"
+     ],
+     "sourceRefs": [
+      {
+       "source": "betti-sale-2011",
+       "locator": "ellipses in perspective"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: workspace and materials tiers. Spoken point: safe setup by substitution first, then the Standard-tier option.",
+     "narration": "Now to Ellipses and cylinders in space. Ellipse in perspective: A circle seen at an angle appears as an ellipse; its minor axis points along the circle's axis and its openness grows with distance from eye level. One check to keep in mind: What is minor axis? The short axis of an ellipse, aligned with the cylinder's central axis; drawing it first prevents the common tilted, pointed ellipse. Outdoors, a second kind of depth appears: air itself lightens and cools distant hills, softens their edges, and lowers their contrast, an effect painters call atmospheric perspective. Ask what a sceptic would demand next, and whether the material in this unit can supply it or honestly cannot.",
+     "slideTitle": "Ellipses and cylinders in space",
+     "slideBullets": [
+      "Ellipse in perspective",
+      "What is minor axis?",
+      "Ellipses and cylinders in space"
+     ],
+     "sourceRefs": [
+      {
+       "source": "betti-sale-2011",
+       "locator": "ellipses in perspective"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: exemplar image. Spoken point: Ellipses opening as they move away from eye level, and a cylinder assembled from two of them.",
+     "narration": "Stay with Ellipses and cylinders in space for a moment. Minor axis: The short axis of an ellipse, aligned with the cylinder's central axis; drawing it first prevents the common tilted, pointed ellipse. One check to keep in mind: What is eye-level ellipse? A circle exactly at eye level appears as a straight line; above eye level you see its underside, below it you see its top. One more check to keep in mind: A circle seen at an angle appears as an ellipse; its minor axis points along the circle's axis and its openness grows with distance from eye level. Work from the large relationships to the small ones, and step back often enough that the whole stays in charge of the parts.",
+     "slideTitle": "Ellipses and cylinders in space",
+     "slideBullets": [
+      "Minor axis",
+      "What is eye-level ellipse?",
+      "Ellipses and cylinders in space"
+     ],
+     "sourceRefs": [
+      {
+       "source": "betti-sale-2011",
+       "locator": "construction of ellipses in perspective, projected midpoints and axes"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Ellipses and cylinders in space diagram. Spoken point: A circle seen at an angle appears as an ellipse; its minor axis points along the circle's axis and its openness grows with distance from eye level.",
+     "narration": "The next step is Ellipses and cylinders in space. Eye-level ellipse: A circle exactly at eye level appears as a straight line; above eye level you see its underside, below it you see its top. One check to keep in mind: What is cylinder construction? A cylinder is built from two ellipses joined by tangent sides, with the farther ellipse slightly more open than the nearer one. This unit adds those three tools. Look at the image on screen: public-domain landscape drawing or print with clear foreground, middle ground, and pale distance; describe what you actually see before you interpret it. Follow the money, the labour, and the maintenance, because all three leave traces that formal analysis alone will miss.",
+     "slideTitle": "Ellipses and cylinders in space",
+     "slideBullets": [
+      "Eye-level ellipse",
+      "What is cylinder construction?",
+      "Ellipses and cylinders in space"
+     ],
+     "sourceRefs": [
+      {
+       "source": "betti-sale-2011",
+       "locator": "ellipses and eye level"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: worked example for ellipses and cylinders in space. Spoken point: The short axis of an ellipse, aligned with the cylinder's central axis; drawing it first prevents the common tilted, pointed ellipse.",
+     "narration": "Turn to Inclined planes and slow down. Cylinder construction: A cylinder is built from two ellipses joined by tangent sides, with the farther ellipse slightly more open than the nearer one. One check to keep in mind: What is inclined plane? A tilted surface such as a roof or ramp, whose receding edges vanish to a point above the horizon if rising, below it if falling. Check the term against its opposite: if everything counts as an example, the term has stopped doing work.",
+     "slideTitle": "Inclined planes",
+     "slideBullets": [
+      "Cylinder construction",
+      "What is inclined plane?",
+      "Inclined planes"
+     ],
+     "sourceRefs": [
+      {
+       "source": "betti-sale-2011",
+       "locator": "drawing cylinders"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Inclined planes diagram. Spoken point: A cylinder is built from two ellipses joined by tangent sides, with the farther ellipse slightly more open than the nearer one.",
+     "narration": "Now to Inclined planes. Inclined plane: A tilted surface such as a roof or ramp, whose receding edges vanish to a point above the horizon if rising, below it if falling. One check to keep in mind: What is vanishing point for inclines? Inclined edges share a vanishing point on the vertical line through the corresponding horizontal vanishing point. You will construct ellipses inside measured squares so cylinders sit convincingly on tables, draw an inclined plane such as a roof or open book with its own vanishing point, and make an outdoor or window-view drawing in which foreground, middle ground, and distance are separated by value and edge as well as by size. One more check to keep in mind: The short axis of an ellipse, aligned with the cylinder's central axis; drawing it first prevents the common tilted, pointed ellipse. Revisit the opening question with this point in hand, and see whether your first answer still stands.",
+     "slideTitle": "Inclined planes",
+     "slideBullets": [
+      "Inclined plane",
+      "What is vanishing point for inclines?",
+      "Inclined planes"
+     ],
+     "sourceRefs": [
+      {
+       "source": "betti-sale-2011",
+       "locator": "inclined planes"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: worked example for inclined planes. Spoken point: A tilted surface such as a roof or ramp, whose receding edges vanish to a point above the horizon if rising, below it if falling.",
+     "narration": "Stay with Inclined planes for a moment. Vanishing point for inclines: Inclined edges share a vanishing point on the vertical line through the corresponding horizontal vanishing point. One check to keep in mind: What is atmospheric perspective? Distant forms appear lighter, cooler, lower in contrast, and softer-edged because of air and haze between viewer and subject. Look at the edges and the back, not only the celebrated front; makers often reveal their priorities where they expect no audience.",
+     "slideTitle": "Inclined planes",
+     "slideBullets": [
+      "Vanishing point for inclines",
+      "What is atmospheric perspective?",
+      "Inclined planes"
+     ],
+     "sourceRefs": [
+      {
+       "source": "betti-sale-2011",
+       "locator": "vanishing points for inclined lines"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Atmospheric depth diagram. Spoken point: Distant forms appear lighter, cooler, lower in contrast, and softer-edged because of air and haze between viewer and subject.",
+     "narration": "The next step is Atmospheric depth. Atmospheric perspective: Distant forms appear lighter, cooler, lower in contrast, and softer-edged because of air and haze between viewer and subject. One check to keep in mind: What is overlap? A nearer form covering part of a farther one, the simplest and most reliable depth cue in drawing. The constructions stay checkable: ellipse axes, vanishing points, and value steps can all be measured on the page. Look at the image on screen: three ellipses at, above, and below eye level with minor axes; a cylinder built from two ellipses; describe what you actually see before you interpret it. Make the test strip, the thumbnail, or the trial patch first; cheap failures on scrap are how expensive surfaces survive.",
+     "slideTitle": "Atmospheric depth",
+     "slideBullets": [
+      "Atmospheric perspective",
+      "What is overlap?",
+      "Atmospheric depth"
+     ],
+     "sourceRefs": [
+      {
+       "source": "betti-sale-2011",
+       "locator": "atmospheric perspective"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: worked example for atmospheric depth. Spoken point: A nearer form covering part of a farther one, the simplest and most reliable depth cue in drawing.",
+     "narration": "Turn to Atmospheric depth and slow down. Overlap: A nearer form covering part of a farther one, the simplest and most reliable depth cue in drawing. One check to keep in mind: What is ellipse in perspective? A circle seen at an angle appears as an ellipse; its minor axis points along the circle's axis and its openness grows with distance from eye level. One more check to keep in mind: A circle exactly at eye level appears as a straight line; above eye level you see its underside, below it you see its top. Hold that claim up against the example in front of you, and name the exact feature that supports it before you move on.",
+     "slideTitle": "Atmospheric depth",
+     "slideBullets": [
+      "Overlap",
+      "What is ellipse in perspective?",
+      "Atmospheric depth"
+     ],
+     "sourceRefs": [
+      {
+       "source": "betti-sale-2011",
+       "locator": "overlap as a space cue"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Combining constructions outdoors diagram. Spoken point: Edges sharpen in the foreground and soften or disappear with distance, reinforcing atmospheric depth.",
+     "narration": "Now to Atmospheric depth. Value recession: Assigning progressively lighter, closer values to farther planes so depth reads even where construction lines are absent. A short written note after each session, naming one observation and one next correction, turns practice into a sequence you can improve. The useful question is not whether this sounds plausible, but what you would expect to see if it were true, and what would count against it.",
+     "slideTitle": "Atmospheric depth",
+     "slideBullets": [
+      "Value recession",
+      "What is minor axis?",
+      "Atmospheric depth"
+     ],
+     "sourceRefs": [
+      {
+       "source": "betti-sale-2011",
+       "locator": "value and space"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: worked example for combining constructions outdoors. Spoken point: Organizing a scene into foreground, middle ground, and background with distinct value ranges before drawing detail.",
+     "narration": "Stay with Combining constructions outdoors for a moment. Edge recession: Edges sharpen in the foreground and soften or disappear with distance, reinforcing atmospheric depth. Compare this with the previous point: the contrast, not either point alone, is what sharpens your judgement here.",
+     "slideTitle": "Combining constructions outdoors",
+     "slideBullets": [
+      "Edge recession",
+      "What is eye-level ellipse?",
+      "Combining constructions outdoors"
+     ],
+     "sourceRefs": [
+      {
+       "source": "betti-sale-2011",
+       "locator": "edges and depth"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: full step sequence at bench scale. Spoken point: stage order, tool angle, and material state at each decision point.",
+     "narration": "The next step is Combining constructions outdoors. Three-plane plan: Organizing a scene into foreground, middle ground, and background with distinct value ranges before drawing detail. Keep the first attempts. One more check to keep in mind: A cylinder is built from two ellipses joined by tangent sides, with the farther ellipse slightly more open than the nearer one. Say it back in plain words, without the technical term, and check that the meaning survives the translation.",
+     "slideTitle": "Combining constructions outdoors",
+     "slideBullets": [
+      "Three-plane plan",
+      "What is cylinder construction?",
+      "Combining constructions outdoors"
+     ],
+     "sourceRefs": [
+      {
+       "source": "betti-sale-2011",
+       "locator": "planning landscape space"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: common failure beside a corrected version. Spoken point: name the variable that changed, not a general judgment of quality.",
+     "narration": "Turn to Combining constructions outdoors and slow down. Square-in-perspective check: An ellipse is constructed inside a square drawn in perspective, touching each side at the projected midpoint of the original square, constructed with perspective diagonals (not generally the arithmetic midpoint of the foreshortened drawn side), which makes errors measurable. Judge the result by observable evidence in the work itself, then choose exactly one revision rather than starting over.",
+     "slideTitle": "Combining constructions outdoors",
+     "slideBullets": [
+      "Square-in-perspective check",
+      "What is inclined plane?",
+      "Combining constructions outdoors"
+     ],
+     "sourceRefs": [
+      {
+       "source": "betti-sale-2011",
+       "locator": "constructing ellipses in squares"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: deterministic self-check overlay or measure. Spoken point: how to run the check and record the resulting number.",
+     "narration": "Now to Combining constructions outdoors. They are evidence of what your eye noticed and what it missed, and comparing them later shows progress more honestly than memory does. Look for the boundary case, the example that nearly breaks the rule, because that is where the rule shows what it really covers.",
+     "slideTitle": "Combining constructions outdoors",
+     "slideBullets": [
+      "Square-in-perspective check",
+      "What is vanishing point for inclines?",
+      "Combining constructions outdoors"
+     ],
+     "sourceRefs": [
+      {
+       "source": "betti-sale-2011",
+       "locator": "constructing ellipses in squares"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Ellipses opening away from an eye-level line, beside a two-ellipse cylinder — reading openness outward from eye level tells you how full each curve of a cup should be",
+     "narration": "Picture the diagram of ellipses stacked around eye level, and read it from the middle outward. At the level of your eye, the circle has closed to a flat line. Step down a little and a narrow sliver of the top appears. Step lower and the shape grows rounder. Go the other way, above your eye, and it opens again, only now you are looking at the underside. So when you set a cup on a table below you, ask two things in order. Which side of eye level is each circle on? How far from it? The cup's base sits farther down than its rim, so the base curve should be a touch fuller, even where most of it is hidden.",
+     "slideTitle": "Reading a cup from eye level outward",
+     "slideBullets": [
+      "Flat line at eye level, opening above and below",
+      "Ask which side, then how far",
+      "Lower base curve reads fuller than the rim"
+     ],
+     "sourceRefs": [
+      {
+       "source": "betti-sale-2011",
+       "locator": "ellipses and eye level"
+      },
+      {
+       "source": "betti-sale-2011",
+       "locator": "drawing cylinders"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: A leaning pointed ellipse next to a level one, and a sloping roof edge against the horizon — similar-looking faults have different causes and need different corrections",
+     "narration": "Two faults can look alike on the page and need different cures. An ellipse with pointed ends that leans to one side usually means the minor axis was never set, so draw that short axis first, along the cylinder's center line. An ellipse that sits upright but looks too round or too flat has a different problem: its openness does not match its height. Inclines have a similar trap. A roof edge that climbs up your paper is not automatically a rising edge in space, because level edges can slant on the page too. Ask what the surface itself is doing. If it rises as it recedes, its point lies above the horizon. If it falls, below.",
+     "slideTitle": "Lookalike faults, different cures",
+     "slideBullets": [
+      "Pointed, leaning ellipse: set the minor axis first",
+      "Wrong roundness: recheck height against eye level",
+      "Judge the surface's slope, not the paper's"
+     ],
+     "sourceRefs": [
+      {
+       "source": "betti-sale-2011",
+       "locator": "construction of ellipses in perspective, projected midpoints and axes"
+      },
+      {
+       "source": "betti-sale-2011",
+       "locator": "inclined planes"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Stage sequence from measured squares to an inclined plane with construction lines — each still-life stage should pass a measurable check before the next begins",
+     "narration": "For the still life, let each stage prove something before you start the next. After the squares at three heights, measure the short axis against the long one for each ellipse; the ratio should climb as you move away from eye level. After the book or ramp, extend four sloping edges with your ruler. They should meet within five millimeters of a single point off the horizon. If they scatter, change one thing, perhaps the angle of one edge, and note it. Leave the construction lines in. The model answer includes them, and without them nobody, you included, can check how the forms were built.",
+     "slideTitle": "Proving each still-life stage",
+     "slideBullets": [
+      "Axis ratios rise away from eye level",
+      "Four inclined edges meet within 5 mm",
+      "Keep construction lines visible for checking"
+     ],
+     "sourceRefs": [
+      {
+       "source": "betti-sale-2011",
+       "locator": "constructing ellipses in squares"
+      },
+      {
+       "source": "betti-sale-2011",
+       "locator": "vanishing points for inclined lines"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Landscape with dark foreground and pale soft hills, foreground masked — covering the near plane and sampling values tests whether depth holds without size or overlap",
+     "narration": "The outdoor drawing can be tested with your hand. In the landscape example, dark foreground shapes give way to pale, soft hills. Cover that dark foreground and the distance should still step back on value alone. Try the same on your own page. Then compare grayscale samples from your three planes. They should run from dark to light without their ranges overlapping. If the middle ground and the distance blur into one tone, don't add more detail to separate them. Lighten the far plane, or soften its edges, and look again. A window view works just as well if going outside is impractical.",
+     "slideTitle": "The hand-over-the-foreground test",
+     "slideBullets": [
+      "Mask the foreground; distance should still recede",
+      "Three value ranges, dark to light, no overlap",
+      "Fix merged planes with value or edge"
+     ],
+     "sourceRefs": [
+      {
+       "source": "betti-sale-2011",
+       "locator": "value and space"
+      },
+      {
+       "source": "betti-sale-2011",
+       "locator": "atmospheric perspective"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Two problem drawings, a tipped cup and a stray roof, each tagged with a reference heading — cited passages explain a construction while only measurement shows whether your page follows it",
+     "narration": "The unit cites one drawing text under separate headings, and the heading tells you where to take a doubt. A question about why your cup looks tipped belongs with ellipse axes. A roof that will not converge belongs with vanishing points for inclined lines. What you find there can settle how a construction is meant to work. It cannot tell you whether your own lines obey it. Only your ruler on your page does that. A mismatch would be a passage placing a rising plane's point below the horizon.",
+     "slideTitle": "Where to take a doubt",
+     "slideBullets": [
+      "Match the problem to the cited heading",
+      "Text explains the method, not your accuracy",
+      "Your ruler checks your own lines"
+     ],
+     "sourceRefs": [
+      {
+       "source": "betti-sale-2011",
+       "locator": "construction of ellipses in perspective, projected midpoints and axes"
+      },
+      {
+       "source": "betti-sale-2011",
+       "locator": "vanishing points for inclined lines"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: rubric levels with exemplars. Spoken point: place your work by observable evidence and choose one revision.",
+     "narration": "Bring the threads together before you practise. Work at a pace that lets you stop, step back, and compare the whole page with the subject before adding detail. Your practice task is this: draw a still life containing a cylinder and an inclined plane (open book, ramp, or roof model), then an outdoor or window scene organized in three value planes. Materials — Minimal tier: ruler, paper. Standard tier: ruler, paper, sketchbook for outdoor work. Judge the attempt against these tests: ellipse construction: ellipses touch their perspective squares at the projected midpoints of the original square's sides, constructed with perspective diagonals and minor axes align with cylinder axes — secure when that evidence is visible on the page or in the stage record; if it is not, revise one named variable and record the change; eye-level logic: ellipse openness increases with distance from eye level in the correct direction — secure when that evidence is visible on the page or in the stage record; if it is not, revise one named variable and record the change; incline construction: inclined edges converge to a point above or below the horizon as appropriate — secure when that evidence is visible on the page or in the stage record; if it is not, revise one named variable and record the change. Before you begin, the safety rule for this task: outdoor work: choose a safe, seated vantage, mind sun, traffic, and weather, and use the window/interior equivalent whenever outdoor access is impractical. No other hazards in this unit.",
+     "slideTitle": "Practice and judgement",
+     "slideBullets": [
+      "Draw a still life containing a cylinder and an inclined plane",
+      "What is overlap?",
+      "Practice and judgement"
+     ],
+     "sourceRefs": [
+      {
+       "source": "betti-sale-2011",
+       "locator": "constructing ellipses in squares"
+      }
+     ]
+    }
+   ],
+   "shortScript": [
+    {
+     "beat": "Slide: unit title and finished exemplar. Spoken point: Draw ellipses and cylinders, inclined planes, and an outdoor scene with atmospheric depth.",
+     "narration": "In short, this unit asks you to do one thing well: draw ellipses and cylinders, inclined planes, and an outdoor scene with atmospheric depth. Boxes are only the beginning of space. Cups, wheels, and tabletops are circles seen at an angle, and a circle in perspective becomes an ellipse whose openness depends on how far above or below eye level it sits. Roofs, ramps, and staircases tilt, and their edges vanish to points above or below the horizon. Safety comes first in the studio: substitute a safer material where you can, then control dust and fumes with ventilation, wear the protective equipment the label calls for, dispose of waste as directed, and keep materials away from food, children, and pets.",
+     "slideTitle": "Perspective & space II",
+     "slideBullets": [
+      "Ellipse in perspective",
+      "What is ellipse in perspective?",
+      "Ellipses and cylinders in space"
+     ],
+     "sourceRefs": [
+      {
+       "source": "betti-sale-2011",
+       "locator": "ellipses in perspective"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: materials in Minimal and Standard tiers. Spoken point: substitution-first setup, with the safety note for this unit.",
+     "narration": "First, Ellipses and cylinders in space. Ellipse in perspective: A circle seen at an angle appears as an ellipse; its minor axis points along the circle's axis and its openness grows with distance from eye level. Minor axis: The short axis of an ellipse, aligned with the cylinder's central axis; drawing it first prevents the common tilted, pointed ellipse. One check to keep in mind: What is ellipse in perspective? A circle seen at an angle appears as an ellipse; its minor axis points along the circle's axis and its openness grows with distance from eye level. Outdoors, a second kind of depth appears: air itself lightens and cools distant hills, softens their edges, and lowers their contrast, an effect painters call atmospheric perspective. Make the test strip, the thumbnail, or the trial patch first; cheap failures on scrap are how expensive surfaces survive.",
+     "slideTitle": "Ellipses and cylinders in space",
+     "slideBullets": [
+      "Ellipse in perspective",
+      "What is ellipse in perspective?",
+      "Ellipses and cylinders in space"
+     ],
+     "sourceRefs": [
+      {
+       "source": "betti-sale-2011",
+       "locator": "ellipses in perspective"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: exemplar image. Spoken point: Ellipses opening as they move away from eye level, and a cylinder assembled from two of them.",
+     "narration": "Next, Ellipses and cylinders in space. Eye-level ellipse: A circle exactly at eye level appears as a straight line; above eye level you see its underside, below it you see its top. One check to keep in mind: What is minor axis? The short axis of an ellipse, aligned with the cylinder's central axis; drawing it first prevents the common tilted, pointed ellipse. Hold that claim up against the example in front of you, and name the exact feature that supports it before you move on.",
+     "slideTitle": "Ellipses and cylinders in space",
+     "slideBullets": [
+      "Eye-level ellipse",
+      "What is minor axis?",
+      "Ellipses and cylinders in space"
+     ],
+     "sourceRefs": [
+      {
+       "source": "betti-sale-2011",
+       "locator": "ellipses and eye level"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: diagram for ellipses and cylinders in space. Spoken point: A circle seen at an angle appears as an ellipse; its minor axis points along the circle's axis and its openness grows with distance from eye level.",
+     "narration": "Next, Inclined planes. Cylinder construction: A cylinder is built from two ellipses joined by tangent sides, with the farther ellipse slightly more open than the nearer one. Inclined plane: A tilted surface such as a roof or ramp, whose receding edges vanish to a point above the horizon if rising, below it if falling. One check to keep in mind: What is eye-level ellipse? A circle exactly at eye level appears as a straight line; above eye level you see its underside, below it you see its top. This unit adds those three tools. The useful question is not whether this sounds plausible, but what you would expect to see if it were true, and what would count against it.",
+     "slideTitle": "Inclined planes",
+     "slideBullets": [
+      "Cylinder construction",
+      "What is eye-level ellipse?",
+      "Inclined planes"
+     ],
+     "sourceRefs": [
+      {
+       "source": "betti-sale-2011",
+       "locator": "drawing cylinders"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: step-sequence stages 1-3. Spoken point: the decisions made before detail begins.",
+     "narration": "Next, Atmospheric depth. Atmospheric perspective: Distant forms appear lighter, cooler, lower in contrast, and softer-edged because of air and haze between viewer and subject. Overlap: A nearer form covering part of a farther one, the simplest and most reliable depth cue in drawing. One check to keep in mind: What is cylinder construction? A cylinder is built from two ellipses joined by tangent sides, with the farther ellipse slightly more open than the nearer one. Compare this with the previous point: the contrast, not either point alone, is what sharpens your judgement here.",
+     "slideTitle": "Atmospheric depth",
+     "slideBullets": [
+      "Atmospheric perspective",
+      "What is cylinder construction?",
+      "Atmospheric depth"
+     ],
+     "sourceRefs": [
+      {
+       "source": "betti-sale-2011",
+       "locator": "atmospheric perspective"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: step-sequence stages 4-6. Spoken point: how the work is checked and revised.",
+     "narration": "Next, Combining constructions outdoors. Edge recession: Edges sharpen in the foreground and soften or disappear with distance, reinforcing atmospheric depth. Three-plane plan: Organizing a scene into foreground, middle ground, and background with distinct value ranges before drawing detail. One check to keep in mind: What is inclined plane? A tilted surface such as a roof or ramp, whose receding edges vanish to a point above the horizon if rising, below it if falling. You will construct ellipses inside measured squares so cylinders sit convincingly on tables, draw an inclined plane such as a roof or open book with its own vanishing point, and make an outdoor or window-view drawing in which foreground, middle ground, and distance are separated by value and edge as well as by size. Say it back in plain words, without the technical term, and check that the meaning survives the translation.",
+     "slideTitle": "Combining constructions outdoors",
+     "slideBullets": [
+      "Edge recession",
+      "What is inclined plane?",
+      "Combining constructions outdoors"
+     ],
+     "sourceRefs": [
+      {
+       "source": "betti-sale-2011",
+       "locator": "edges and depth"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: rubric and self-checks. Spoken point: judge control of the named variables, record evidence, and set one revision target.",
+     "narration": "Close with practice, not with summary alone. Your task: draw a still life containing a cylinder and an inclined plane (open book, ramp, or roof model), then an outdoor or window scene organized in three value planes. Materials — Minimal tier: ruler, paper. Standard tier: ruler, paper, sketchbook for outdoor work. Check yourself against this standard: ellipse construction: ellipses touch their perspective squares at the projected midpoints of the original square's sides, constructed with perspective diagonals and minor axes align with cylinder axes — secure when that evidence is visible on the page or in the stage record; if it is not, revise one named variable and record the change; eye-level logic: ellipse openness increases with distance from eye level in the correct direction — secure when that evidence is visible on the page or in the stage record; if it is not, revise one named variable and record the change.",
+     "slideTitle": "Practice and judgement",
+     "slideBullets": [
+      "Draw a still life containing a cylinder and an inclined plane",
+      "What is overlap?",
+      "Practice and judgement"
+     ],
+     "sourceRefs": [
+      {
+       "source": "betti-sale-2011",
+       "locator": "constructing ellipses in squares"
+      }
+     ]
+    }
    ]
   },
   "coverage": [
@@ -2946,42 +5736,42 @@ export const SECTION_10_UNITS: ArtUnit[] = [
     "claim": "Ellipse in perspective: A circle seen at an angle appears as an ellipse; its minor axis points along the circle's axis and its openness grows with distance from eye level.",
     "assessedBy": [
      "card-0",
-     "quiz-0"
+     "quiz:0"
     ]
    },
    {
     "claim": "Minor axis: The short axis of an ellipse, aligned with the cylinder's central axis; drawing it first prevents the common tilted, pointed ellipse.",
     "assessedBy": [
      "card-1",
-     "quiz-1"
+     "quiz:2"
     ]
    },
    {
     "claim": "Eye-level ellipse: A circle exactly at eye level appears as a straight line; above eye level you see its underside, below it you see its top.",
     "assessedBy": [
      "card-2",
-     "quiz-2"
+     "quiz:1"
     ]
    },
    {
     "claim": "Cylinder construction: A cylinder is built from two ellipses joined by tangent sides, with the farther ellipse slightly more open than the nearer one.",
     "assessedBy": [
      "card-3",
-     "quiz-3"
+     "quiz:4"
     ]
    },
    {
     "claim": "Inclined plane: A tilted surface such as a roof or ramp, whose receding edges vanish to a point above the horizon if rising, below it if falling.",
     "assessedBy": [
      "card-4",
-     "quiz-4"
+     "quiz:3"
     ]
    },
    {
     "claim": "Vanishing point for inclines: Inclined edges share a vanishing point on the vertical line through the corresponding horizontal vanishing point.",
     "assessedBy": [
      "card-5",
-     "quiz-5"
+     "quiz:5"
     ]
    },
    {
@@ -3017,7 +5807,7 @@ export const SECTION_10_UNITS: ArtUnit[] = [
   ],
   "prerequisiteNote": "",
   "outcome": "Thumbnail, crop, and revise a composition against named principles: balance, focal order, and edge control.",
-  "entry": "Composition is the arrangement of shapes on the page: what is large, what is small, where the eye enters, where it rests, and what the edges of the page cut off. A well-drawn object can still make a weak picture if it sits dead center with equal empty space on every side, or if bright distractions at the corners pull attention away from the subject. This unit treats composition as a set of decisions you can test cheaply. Small, fast thumbnails, no bigger than a postage stamp, let you try six arrangements in the time one careful drawing takes. A card frame or phone camera lets you crop a scene before committing to it. Named principles give the tests a vocabulary: balance between visual weights, a focal order that leads the eye, edge control that decides what the frame cuts and what it protects, and value grouping that keeps the big pattern readable. You will thumbnail one subject several ways, choose against stated criteria, and revise the chosen design once, keeping the rejected versions as evidence of the decision. When something looks wrong, name the variable you will change next, such as size, angle, value, or edge, rather than erasing everything and starting again. A short written note after each session, naming one observation and one next correction, turns practice into a sequence you can improve.",
+  "entry": "Composition is the arrangement of shapes on the page: what is large, what is small, where the eye enters, where it rests, and what the edges of the page cut off. A well-drawn object can still make a weak picture if it sits dead center with equal empty space on every side, or if bright distractions at the corners pull attention away from the subject. This unit treats composition as a set of decisions you can test cheaply. Small, fast thumbnails, no bigger than a postage stamp, let you try six arrangements in the time one careful drawing takes. A card frame or phone camera lets you crop a scene before committing to it. Named principles give the tests a vocabulary: balance between visual weights, a focal order that leads the eye, edge control that decides what the frame cuts and what it protects, and value grouping that keeps the big pattern readable. You will thumbnail one subject several ways, choose against stated criteria, and revise the chosen design once, keeping the rejected versions as evidence of the decision. End by writing the check you will run before starting the next session. Close by naming the variable whose effect you can now predict.",
   "study": [
    {
     "heading": "Thumbnails and cropping",
@@ -3041,11 +5831,11 @@ export const SECTION_10_UNITS: ArtUnit[] = [
       ]
      },
      {
-      "text": "Visual weight: The attention a shape attracts through size, darkness, contrast, isolation, or detail; composition balances weights, not just objects.",
+      "text": "Edge control: Deliberate decisions at the picture boundary: what is cut, what nearly touches, and where tangents create accidental mergers.",
       "sourceRefs": [
        {
         "source": "betti-sale-2011",
-        "locator": "balance and visual weight"
+        "locator": "edges and tangents"
        }
       ]
      }
@@ -3064,6 +5854,29 @@ export const SECTION_10_UNITS: ArtUnit[] = [
       ]
      },
      {
+      "text": "Visual weight: The attention a shape attracts through size, darkness, contrast, isolation, or detail; composition balances weights, not just objects.",
+      "sourceRefs": [
+       {
+        "source": "betti-sale-2011",
+        "locator": "balance and visual weight"
+       }
+      ]
+     },
+     {
+      "text": "Alberti on composition: Alberti's On Painting treats composition as the ordered arrangement of surfaces and members into a harmonious whole, an early statement of design as structure.",
+      "sourceRefs": [
+       {
+        "source": "alberti-1966",
+        "locator": "composition"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "heading": "Focal order",
+    "bullets": [
+     {
       "text": "Focal point: The area of strongest contrast, detail, or isolation where the eye is meant to arrive first and return to.",
       "sourceRefs": [
        {
@@ -3080,36 +5893,13 @@ export const SECTION_10_UNITS: ArtUnit[] = [
         "locator": "movement and focal order"
        }
       ]
-     }
-    ]
-   },
-   {
-    "heading": "Focal order",
-    "bullets": [
-     {
-      "text": "Edge control: Deliberate decisions at the picture boundary: what is cut, what nearly touches, and where tangents create accidental mergers.",
-      "sourceRefs": [
-       {
-        "source": "betti-sale-2011",
-        "locator": "edges and tangents"
-       }
-      ]
      },
      {
-      "text": "Tangent: An accidental touching of two contours or a contour with the frame, which flattens space and distracts from intended relationships.",
+      "text": "Revision against criteria: Changing a design to meet criteria stated in advance, such as a clearer focal order, rather than redrawing by vague dissatisfaction.",
       "sourceRefs": [
        {
         "source": "betti-sale-2011",
-        "locator": "tangents"
-       }
-      ]
-     },
-     {
-      "text": "Value grouping: Merging details into a few large light and dark masses so the design reads at a distance and in a thumbnail.",
-      "sourceRefs": [
-       {
-        "source": "betti-sale-2011",
-        "locator": "value pattern and design"
+        "locator": "critique and revision"
        }
       ]
      }
@@ -3128,20 +5918,20 @@ export const SECTION_10_UNITS: ArtUnit[] = [
       ]
      },
      {
-      "text": "Alberti on composition: Alberti's On Painting treats composition as the ordered arrangement of surfaces and members into a harmonious whole, an early statement of design as structure.",
+      "text": "Value grouping: Merging details into a few large light and dark masses so the design reads at a distance and in a thumbnail.",
       "sourceRefs": [
        {
-        "source": "alberti-1966",
-        "locator": "composition"
+        "source": "betti-sale-2011",
+        "locator": "value pattern and design"
        }
       ]
      },
      {
-      "text": "Revision against criteria: Changing a design to meet criteria stated in advance, such as a clearer focal order, rather than redrawing by vague dissatisfaction.",
+      "text": "Tangent: An accidental touching of two contours or a contour with the frame, which flattens space and distracts from intended relationships.",
       "sourceRefs": [
        {
         "source": "betti-sale-2011",
-        "locator": "critique and revision"
+        "locator": "tangents"
        }
       ]
      }
@@ -3263,11 +6053,11 @@ export const SECTION_10_UNITS: ArtUnit[] = [
     "question": "Which statement best describes thumbnail?",
     "options": [
      "Frame placement deciding what the page includes",
-     "Attention attracted by size, darkness, contrast",
      "Small fast sketch comparing whole arrangements",
-     "Strongest contrast area the eye reaches first"
+     "Strongest contrast area the eye reaches first",
+     "Attention attracted by size, darkness, contrast"
     ],
-    "answerIndex": 2,
+    "answerIndex": 1,
     "explanation": "A small, fast sketch of the whole arrangement, used to compare compositions before investing in detail or finish.",
     "sourceRefs": [
      {
@@ -3277,45 +6067,11 @@ export const SECTION_10_UNITS: ArtUnit[] = [
     ]
    },
    {
-    "question": "Which statement best describes crop?",
-    "options": [
-     "Attention attracted by size, darkness, contrast",
-     "Frame placement deciding what the page includes",
-     "Decisions about cuts and tangents at boundaries",
-     "Accidental contour touching that flattens space"
-    ],
-    "answerIndex": 1,
-    "explanation": "Choosing where the frame cuts the subject, which changes balance and meaning as surely as moving the subject itself.",
-    "sourceRefs": [
-     {
-      "source": "betti-sale-2011",
-      "locator": "cropping and the picture edge"
-     }
-    ]
-   },
-   {
-    "question": "Which statement best describes visual weight?",
-    "options": [
-     "Attention attracted by size, darkness, contrast",
-     "Frame placement deciding what the page includes",
-     "Decisions about cuts and tangents at boundaries",
-     "Accidental contour touching that flattens space"
-    ],
-    "answerIndex": 0,
-    "explanation": "The attention a shape attracts through size, darkness, contrast, isolation, or detail; composition balances weights, not just objects.",
-    "sourceRefs": [
-     {
-      "source": "betti-sale-2011",
-      "locator": "balance and visual weight"
-     }
-    ]
-   },
-   {
-    "question": "Which statement best describes balance?",
+    "question": "Which option correctly defines balance?",
     "options": [
      "Ordered arrangement of parts into a whole picture",
-     "Design changed against criteria stated in advance",
      "Planned sequence of attention across the picture",
+     "Design changed against criteria stated in advance",
      "Visual weight distributed for stability or tension"
     ],
     "answerIndex": 3,
@@ -3328,12 +6084,46 @@ export const SECTION_10_UNITS: ArtUnit[] = [
     ]
    },
    {
-    "question": "Which statement best describes focal point?",
+    "question": "What does crop mean in this unit?",
     "options": [
-     "Small fast sketch comparing whole arrangements",
+     "Decisions about cuts and tangents at boundaries",
+     "Attention attracted by size, darkness, contrast",
+     "Accidental contour touching that flattens space",
+     "Frame placement deciding what the page includes"
+    ],
+    "answerIndex": 3,
+    "explanation": "Choosing where the frame cuts the subject, which changes balance and meaning as surely as moving the subject itself.",
+    "sourceRefs": [
+     {
+      "source": "betti-sale-2011",
+      "locator": "cropping and the picture edge"
+     }
+    ]
+   },
+   {
+    "question": "A learner asks about visual weight. Which answer is correct?",
+    "options": [
+     "Decisions about cuts and tangents at boundaries",
+     "Attention attracted by size, darkness, contrast",
      "Frame placement deciding what the page includes",
+     "Accidental contour touching that flattens space"
+    ],
+    "answerIndex": 1,
+    "explanation": "The attention a shape attracts through size, darkness, contrast, isolation, or detail; composition balances weights, not just objects.",
+    "sourceRefs": [
+     {
+      "source": "betti-sale-2011",
+      "locator": "balance and visual weight"
+     }
+    ]
+   },
+   {
+    "question": "In practice, focal point refers to what?",
+    "options": [
+     "Attention attracted by size, darkness, contrast",
+     "Small fast sketch comparing whole arrangements",
      "Strongest contrast area the eye reaches first",
-     "Attention attracted by size, darkness, contrast"
+     "Frame placement deciding what the page includes"
     ],
     "answerIndex": 2,
     "explanation": "The area of strongest contrast, detail, or isolation where the eye is meant to arrive first and return to.",
@@ -3345,14 +6135,14 @@ export const SECTION_10_UNITS: ArtUnit[] = [
     ]
    },
    {
-    "question": "Which statement best describes focal order?",
+    "question": "Which description of focal order is accurate?",
     "options": [
      "Ordered arrangement of parts into a whole picture",
-     "Planned sequence of attention across the picture",
      "Design changed against criteria stated in advance",
-     "Frame placement deciding what the page includes"
+     "Frame placement deciding what the page includes",
+     "Planned sequence of attention across the picture"
     ],
-    "answerIndex": 1,
+    "answerIndex": 3,
     "explanation": "The planned sequence of attention, first, second, third, created by graded contrast, size, and placement.",
     "sourceRefs": [
      {
@@ -3435,7 +6225,472 @@ export const SECTION_10_UNITS: ArtUnit[] = [
     "Slide: full step sequence at bench scale. Spoken point: stage order, tool angle, and material state at each decision point.",
     "Slide: common failure beside a corrected version. Spoken point: name the variable that changed, not a general judgment of quality.",
     "Slide: deterministic self-check overlay or measure. Spoken point: how to run the check and record the resulting number.",
+    "Slide: Six small crops of one motif with focal areas marked — asking about placement, frame cuts and value masses separates crops that look similar",
+    "Slide: An off-center subject with a bright corner scrap beside a centered symmetrical design — placement habits do not decide quality, the route of the eye does",
+    "Slide: Timed thumbnail sheet with written scores, then one developed drawing and revision — scoring before developing keeps the revision tied to a named weakness",
+    "Slide: A drawing with frame contacts circled and empty areas outlined — a subject-blind pass catches tangents, leftover shapes and weak focal contrast",
+    "Slide: Two evidence columns, historical statement and working method, above a scored thumbnail sheet — cited texts support ideas about design but cannot certify your own drawing",
     "Slide: rubric levels with exemplars. Spoken point: place your work by observable evidence and choose one revision."
+   ],
+   "deepScript": [
+    {
+     "beat": "Slide: unit title and outcome. Spoken point: Thumbnail, crop, and revise a composition against named principles: balance, focal order, and edge control.",
+     "narration": "This lecture is about Composition & design in drawing. By the end, you should be able to do this: thumbnail, crop, and revise a composition against named principles: balance, focal order, and edge control. Composition is the arrangement of shapes on the page: what is large, what is small, where the eye enters, where it rests, and what the edges of the page cut off. A well-drawn object can still make a weak picture if it sits dead center with equal empty space on every side, or if bright distractions at the corners pull attention away from the subject. This unit treats composition as a set of decisions you can test cheaply. Look at the image on screen: choose one subject; make six thumbnails in 20 minutes, then Mark focal point and value masses on each thumbnail, then describe what you actually see before you interpret it. Safety comes first in the studio: substitute a safer material where you can, then control dust and fumes with ventilation, wear the protective equipment the label calls for, dispose of waste as directed, and keep materials away from food, children, and pets. Consider the audience this was made for, and what that audience already knew, feared, or wanted to be told.",
+     "slideTitle": "Composition & design in drawing",
+     "slideBullets": [
+      "Thumbnail",
+      "What is thumbnail?",
+      "Thumbnails and cropping"
+     ],
+     "sourceRefs": [
+      {
+       "source": "betti-sale-2011",
+       "locator": "thumbnails and compositional studies"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: workspace and materials tiers. Spoken point: safe setup by substitution first, then the Standard-tier option.",
+     "narration": "Now to Thumbnails and cropping. Thumbnail: A small, fast sketch of the whole arrangement, used to compare compositions before investing in detail or finish. One check to keep in mind: What is crop? Choosing where the frame cuts the subject, which changes balance and meaning as surely as moving the subject itself. Small, fast thumbnails, no bigger than a postage stamp, let you try six arrangements in the time one careful drawing takes. Distinguish a surviving example from a typical one; survival is itself a filter, and it is rarely neutral.",
+     "slideTitle": "Thumbnails and cropping",
+     "slideBullets": [
+      "Thumbnail",
+      "What is crop?",
+      "Thumbnails and cropping"
+     ],
+     "sourceRefs": [
+      {
+       "source": "betti-sale-2011",
+       "locator": "thumbnails and compositional studies"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: exemplar image. Spoken point: Six small crops of one motif, with the focal area marked in each.",
+     "narration": "Stay with Thumbnails and cropping for a moment. Crop: Choosing where the frame cuts the subject, which changes balance and meaning as surely as moving the subject itself. One check to keep in mind: What is visual weight? The attention a shape attracts through size, darkness, contrast, isolation, or detail; composition balances weights, not just objects. One more check to keep in mind: A small, fast sketch of the whole arrangement, used to compare compositions before investing in detail or finish. Work from the large relationships to the small ones, and step back often enough that the whole stays in charge of the parts.",
+     "slideTitle": "Thumbnails and cropping",
+     "slideBullets": [
+      "Crop",
+      "What is visual weight?",
+      "Thumbnails and cropping"
+     ],
+     "sourceRefs": [
+      {
+       "source": "betti-sale-2011",
+       "locator": "cropping and the picture edge"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Thumbnails and cropping diagram. Spoken point: A small, fast sketch of the whole arrangement, used to compare compositions before investing in detail or finish.",
+     "narration": "The next step is Thumbnails and cropping. Edge control: Deliberate decisions at the picture boundary: what is cut, what nearly touches, and where tangents create accidental mergers. One check to keep in mind: What is tangent? An accidental touching of two contours or a contour with the frame, which flattens space and distracts from intended relationships. You will thumbnail one subject several ways, choose against stated criteria, and revise the chosen design once, keeping the rejected versions as evidence of the decision. Look at the image on screen: one still-life motif in six thumbnail crops with focal points marked, two rejected for tangents and dead-center placement; describe what you actually see before you interpret it. Make the test strip, the thumbnail, or the trial patch first; cheap failures on scrap are how expensive surfaces survive.",
+     "slideTitle": "Thumbnails and cropping",
+     "slideBullets": [
+      "Edge control",
+      "What is tangent?",
+      "Thumbnails and cropping"
+     ],
+     "sourceRefs": [
+      {
+       "source": "betti-sale-2011",
+       "locator": "edges and tangents"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: worked example for thumbnails and cropping. Spoken point: Choosing where the frame cuts the subject, which changes balance and meaning as surely as moving the subject itself.",
+     "narration": "Turn to Balance and visual weight and slow down. Balance: Distribution of visual weight so the picture feels stable, whether symmetric, asymmetric, or deliberately tense. One check to keep in mind: What is focal point? The area of strongest contrast, detail, or isolation where the eye is meant to arrive first and return to. Follow the money, the labour, and the maintenance, because all three leave traces that formal analysis alone will miss.",
+     "slideTitle": "Balance and visual weight",
+     "slideBullets": [
+      "Balance",
+      "What is focal point?",
+      "Balance and visual weight"
+     ],
+     "sourceRefs": [
+      {
+       "source": "betti-sale-2011",
+       "locator": "balance"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Balance and visual weight diagram. Spoken point: Distribution of visual weight so the picture feels stable, whether symmetric, asymmetric, or deliberately tense.",
+     "narration": "Now to Balance and visual weight. Visual weight: The attention a shape attracts through size, darkness, contrast, isolation, or detail; composition balances weights, not just objects. One check to keep in mind: What is balance? Distribution of visual weight so the picture feels stable, whether symmetric, asymmetric, or deliberately tense. A card frame or phone camera lets you crop a scene before committing to it. Look at the image on screen: public-domain drawing with strong value grouping and a clear focal order, readable at thumbnail size; describe what you actually see before you interpret it. Ask what a sceptic would demand next, and whether the material in this unit can supply it or honestly cannot.",
+     "slideTitle": "Balance and visual weight",
+     "slideBullets": [
+      "Visual weight",
+      "What is balance?",
+      "Balance and visual weight"
+     ],
+     "sourceRefs": [
+      {
+       "source": "betti-sale-2011",
+       "locator": "balance and visual weight"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: worked example for balance and visual weight. Spoken point: The area of strongest contrast, detail, or isolation where the eye is meant to arrive first and return to.",
+     "narration": "Stay with Balance and visual weight for a moment. Alberti on composition: Alberti's On Painting treats composition as the ordered arrangement of surfaces and members into a harmonious whole, an early statement of design as structure. A short written note after each session, naming one observation and one next correction, turns practice into a sequence you can improve. One more check to keep in mind: Distribution of visual weight so the picture feels stable, whether symmetric, asymmetric, or deliberately tense. Compare this with the previous point: the contrast, not either point alone, is what sharpens your judgement here.",
+     "slideTitle": "Balance and visual weight",
+     "slideBullets": [
+      "Alberti on composition",
+      "What is balance?",
+      "Balance and visual weight"
+     ],
+     "sourceRefs": [
+      {
+       "source": "alberti-1966",
+       "locator": "composition"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Focal order diagram. Spoken point: Deliberate decisions at the picture boundary: what is cut, what nearly touches, and where tangents create accidental mergers.",
+     "narration": "The next step is Focal order. Focal point: The area of strongest contrast, detail, or isolation where the eye is meant to arrive first and return to. One check to keep in mind: What is focal order? The planned sequence of attention, first, second, third, created by graded contrast, size, and placement. Named principles give the tests a vocabulary: balance between visual weights, a focal order that leads the eye, edge control that decides what the frame cuts and what it protects, and value grouping that keeps the big pattern readable. One more check to keep in mind: Choosing where the frame cuts the subject, which changes balance and meaning as surely as moving the subject itself. Check the term against its opposite: if everything counts as an example, the term has stopped doing work.",
+     "slideTitle": "Focal order",
+     "slideBullets": [
+      "Focal point",
+      "What is focal order?",
+      "Focal order"
+     ],
+     "sourceRefs": [
+      {
+       "source": "betti-sale-2011",
+       "locator": "focal point and emphasis"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: worked example for focal order. Spoken point: An accidental touching of two contours or a contour with the frame, which flattens space and distracts from intended relationships.",
+     "narration": "Turn to Focal order and slow down. Focal order: The planned sequence of attention, first, second, third, created by graded contrast, size, and placement. One check to keep in mind: What is edge control? Deliberate decisions at the picture boundary: what is cut, what nearly touches, and where tangents create accidental mergers. Revisit the opening question with this point in hand, and see whether your first answer still stands.",
+     "slideTitle": "Focal order",
+     "slideBullets": [
+      "Focal order",
+      "What is edge control?",
+      "Focal order"
+     ],
+     "sourceRefs": [
+      {
+       "source": "betti-sale-2011",
+       "locator": "movement and focal order"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Edges and value grouping diagram. Spoken point: Treating empty areas as designed shapes with their own proportions, not as leftover background.",
+     "narration": "Now to Focal order. Revision against criteria: Changing a design to meet criteria stated in advance, such as a clearer focal order, rather than redrawing by vague dissatisfaction. Judge the result by observable evidence in the work itself, then choose exactly one revision rather than starting over.",
+     "slideTitle": "Focal order",
+     "slideBullets": [
+      "Revision against criteria",
+      "What is focal point?",
+      "Focal order"
+     ],
+     "sourceRefs": [
+      {
+       "source": "betti-sale-2011",
+       "locator": "critique and revision"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: worked example for edges and value grouping. Spoken point: Alberti's On Painting treats composition as the ordered arrangement of surfaces and members into a harmonious whole, an early statement of design as structure.",
+     "narration": "Stay with Edges and value grouping for a moment. Negative shape design: Treating empty areas as designed shapes with their own proportions, not as leftover background. The useful question is not whether this sounds plausible, but what you would expect to see if it were true, and what would count against it.",
+     "slideTitle": "Edges and value grouping",
+     "slideBullets": [
+      "Negative shape design",
+      "What is visual weight?",
+      "Edges and value grouping"
+     ],
+     "sourceRefs": [
+      {
+       "source": "betti-sale-2011",
+       "locator": "negative space in composition"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: full step sequence at bench scale. Spoken point: stage order, tool angle, and material state at each decision point.",
+     "narration": "The next step is Edges and value grouping. Value grouping: Merging details into a few large light and dark masses so the design reads at a distance and in a thumbnail. When something looks wrong, name the variable you will change next, such as size, angle, value, or edge, rather than erasing everything and starting again. Hold that claim up against the example in front of you, and name the exact feature that supports it before you move on.",
+     "slideTitle": "Edges and value grouping",
+     "slideBullets": [
+      "Value grouping",
+      "What is crop?",
+      "Edges and value grouping"
+     ],
+     "sourceRefs": [
+      {
+       "source": "betti-sale-2011",
+       "locator": "value pattern and design"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: common failure beside a corrected version. Spoken point: name the variable that changed, not a general judgment of quality.",
+     "narration": "Turn to Edges and value grouping and slow down. Tangent: An accidental touching of two contours or a contour with the frame, which flattens space and distracts from intended relationships. One check to keep in mind: What is thumbnail? A small, fast sketch of the whole arrangement, used to compare compositions before investing in detail or finish. One more check to keep in mind: The attention a shape attracts through size, darkness, contrast, isolation, or detail; composition balances weights, not just objects. Look at the edges and the back, not only the celebrated front; makers often reveal their priorities where they expect no audience.",
+     "slideTitle": "Edges and value grouping",
+     "slideBullets": [
+      "Tangent",
+      "What is thumbnail?",
+      "Edges and value grouping"
+     ],
+     "sourceRefs": [
+      {
+       "source": "betti-sale-2011",
+       "locator": "tangents"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: deterministic self-check overlay or measure. Spoken point: how to run the check and record the resulting number.",
+     "narration": "Now to Edges and value grouping. Say it back in plain words, without the technical term, and check that the meaning survives the translation.",
+     "slideTitle": "Edges and value grouping",
+     "slideBullets": [
+      "Revision against criteria",
+      "What is focal order?",
+      "Edges and value grouping"
+     ],
+     "sourceRefs": [
+      {
+       "source": "betti-sale-2011",
+       "locator": "critique and revision"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Six small crops of one motif with focal areas marked — asking about placement, frame cuts and value masses separates crops that look similar",
+     "narration": "Look at six small crops of a single motif, each with its focal area marked. The object is identical every time, so any difference in feeling comes from your choices. Go through them with three questions. First, where does the mark sit: dead center, or off to one side? Second, what does the frame slice through, and does that cut look chosen or accidental? Third, squint until detail drops away. Do the darks and lights still gather into a few big shapes, or break into scattered specks? A crop can put the subject exactly where you want it and still fail on the third question. Another can read boldly from across the room yet leave a contour just grazing the edge. Ask all three of every crop before you rank them.",
+     "slideTitle": "Three questions for six crops",
+     "slideBullets": [
+      "Where does the focal mark sit?",
+      "Do the frame's cuts look chosen?",
+      "Do big value shapes survive a squint?"
+     ],
+     "sourceRefs": [
+      {
+       "source": "betti-sale-2011",
+       "locator": "cropping and the picture edge"
+      },
+      {
+       "source": "betti-sale-2011",
+       "locator": "value pattern and design"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: An off-center subject with a bright corner scrap beside a centered symmetrical design — placement habits do not decide quality, the route of the eye does",
+     "narration": "Here is a boundary case. Suppose your subject sits off center, which sounds like success, but a bright scrap in one corner keeps stealing your eye. Nothing about the placement is wrong. The trouble is weight: that small shape is winning through contrast and isolation. You could darken what surrounds it, shrink it, or crop it away. Now the opposite case. A symmetrical arrangement with the subject in the middle is not automatically a mistake, because balance can be symmetrical, and even deliberate tension counts. What weakens the centered version is equal empty space on every side with nothing leading the eye anywhere next. So don't ask whether a design follows a habit. Ask where you look first, where you go second, and whether you intended that route.",
+     "slideTitle": "When off-center still fails",
+     "slideBullets": [
+      "A small bright scrap can outweigh the subject",
+      "Symmetry can be a legitimate kind of balance",
+      "Judge the eye's route, not the habit"
+     ],
+     "sourceRefs": [
+      {
+       "source": "betti-sale-2011",
+       "locator": "balance and visual weight"
+      },
+      {
+       "source": "betti-sale-2011",
+       "locator": "movement and focal order"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Timed thumbnail sheet with written scores, then one developed drawing and revision — scoring before developing keeps the revision tied to a named weakness",
+     "narration": "Give the six thumbnails twenty minutes, and treat the clock as a help. At a little over three minutes each, you can't polish, so you have to decide. Make them differ in real ways: move the focal area, change how tight the crop is, swap which mass is dark. Before developing anything, write a short score beside each one for balance, focal order, and edges. Writing first matters, because once you have invested in a large drawing you will be tempted to invent reasons for liking it. Choose the winner, note its weakest criterion, and after developing it, revise only toward that. If focal order was weakest, a stronger contrast at the first stop is a revision. Redrawing the whole thing because it feels off is not.",
+     "slideTitle": "Score first, then enlarge",
+     "slideBullets": [
+      "Twenty minutes forces decisions over polish",
+      "Vary focal spot, crop tightness, dark mass",
+      "Revise only toward the weakest written score"
+     ],
+     "sourceRefs": [
+      {
+       "source": "betti-sale-2011",
+       "locator": "thumbnails and compositional studies"
+      },
+      {
+       "source": "betti-sale-2011",
+       "locator": "critique and revision"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: A drawing with frame contacts circled and empty areas outlined — a subject-blind pass catches tangents, leftover shapes and weak focal contrast",
+     "narration": "Run a last pass that ignores your subject entirely. Trace the outer boundary of the page with a finger and stop wherever a line meets it or nearly does. At each stop, write deliberate or fix. Then look inside, where two contours kiss and two forms seem to stick together on one flat surface. Pull them apart, or let one clearly overlap the other. Now turn to the empty areas. Outline each as if it were an object. If you never chose their proportions, they are still leftover background, so adjust the frame until each one looks intended. Finally, view the page in grayscale at arm's length. The focal area should hold the strongest contrast.",
+     "slideTitle": "An audit that ignores the subject",
+     "slideBullets": [
+      "Mark every frame contact deliberate or fix",
+      "Separate or overlap contours that merely touch",
+      "Outline empty areas and judge their proportions"
+     ],
+     "sourceRefs": [
+      {
+       "source": "betti-sale-2011",
+       "locator": "edges and tangents"
+      },
+      {
+       "source": "betti-sale-2011",
+       "locator": "negative space in composition"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Two evidence columns, historical statement and working method, above a scored thumbnail sheet — cited texts support ideas about design but cannot certify your own drawing",
+     "narration": "Two kinds of authority sit behind this unit, and they answer different questions. Alberti's On Painting supports a historical point: composition was already described as ordering surfaces and members into a harmonious whole. The drawing text cited alongside it covers working matters, such as tangents, cropping and focal point. Neither can certify your thumbnail. A passage on composition can back the idea that design is structure, but it does not show that Alberti scored sketches against your three criteria. Claiming that would be a mismatch. For your own page, the evidence is your written scores, your rejected versions with reasons, and the revision beside the original.",
+     "slideTitle": "What Alberti can and cannot settle",
+     "slideBullets": [
+      "Alberti: an early view of design as structure",
+      "Drawing text: working matters like tangents and cropping",
+      "Your kept versions are evidence for your page"
+     ],
+     "sourceRefs": [
+      {
+       "source": "alberti-1966",
+       "locator": "composition"
+      },
+      {
+       "source": "betti-sale-2011",
+       "locator": "tangents"
+      },
+      {
+       "source": "betti-sale-2011",
+       "locator": "focal point and emphasis"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: rubric levels with exemplars. Spoken point: place your work by observable evidence and choose one revision.",
+     "narration": "Bring the threads together before you practise. Your practice task is this: make six thumbnails of one subject, score them against balance, focal order, and edge control, develop the winner, and revise it once against your weakest criterion. Materials — Minimal tier: paper, phone camera. Standard tier: paper, phone camera, viewfinder or card frame. Judge the attempt against these tests: thumbnail range: six genuinely different arrangements, not six copies — secure when that evidence is visible on the page or in the stage record; if it is not, revise one named variable and record the change; criteria stated: balance, focal order, and edge scores are written before developing — secure when that evidence is visible on the page or in the stage record; if it is not, revise one named variable and record the change; focal order: first, second, and third areas of attention can be named and match the drawing — secure when that evidence is visible on the page or in the stage record; if it is not, revise one named variable and record the change. Before you begin, the safety rule for this task: low-hazard unit. Phone-camera cropping is optional; a card frame does the same job. Take screen and posture breaks during scoring and revision. Finish by stating, in one sentence, what evidence would change your judgement; that sentence is the difference between an opinion and an argument.",
+     "slideTitle": "Practice and judgement",
+     "slideBullets": [
+      "Make six thumbnails of one subject, score them against balance, focal",
+      "What is tangent?",
+      "Practice and judgement"
+     ],
+     "sourceRefs": [
+      {
+       "source": "betti-sale-2011",
+       "locator": "critique and revision"
+      }
+     ]
+    }
+   ],
+   "shortScript": [
+    {
+     "beat": "Slide: unit title and finished exemplar. Spoken point: Thumbnail, crop, and revise a composition against named principles: balance, focal order, and edge control.",
+     "narration": "In short, this unit asks you to do one thing well: thumbnail, crop, and revise a composition against named principles: balance, focal order, and edge control. Composition is the arrangement of shapes on the page: what is large, what is small, where the eye enters, where it rests, and what the edges of the page cut off. A well-drawn object can still make a weak picture if it sits dead center with equal empty space on every side, or if bright distractions at the corners pull attention away from the subject. This unit treats composition as a set of decisions you can test cheaply. Safety comes first in the studio: substitute a safer material where you can, then control dust and fumes with ventilation, wear the protective equipment the label calls for, dispose of waste as directed, and keep materials away from food, children, and pets.",
+     "slideTitle": "Composition & design in drawing",
+     "slideBullets": [
+      "Thumbnail",
+      "What is thumbnail?",
+      "Thumbnails and cropping"
+     ],
+     "sourceRefs": [
+      {
+       "source": "betti-sale-2011",
+       "locator": "thumbnails and compositional studies"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: materials in Minimal and Standard tiers. Spoken point: substitution-first setup, with the safety note for this unit.",
+     "narration": "First, Thumbnails and cropping. Thumbnail: A small, fast sketch of the whole arrangement, used to compare compositions before investing in detail or finish. Crop: Choosing where the frame cuts the subject, which changes balance and meaning as surely as moving the subject itself. One check to keep in mind: What is thumbnail? A small, fast sketch of the whole arrangement, used to compare compositions before investing in detail or finish. Small, fast thumbnails, no bigger than a postage stamp, let you try six arrangements in the time one careful drawing takes. Make the test strip, the thumbnail, or the trial patch first; cheap failures on scrap are how expensive surfaces survive.",
+     "slideTitle": "Thumbnails and cropping",
+     "slideBullets": [
+      "Thumbnail",
+      "What is thumbnail?",
+      "Thumbnails and cropping"
+     ],
+     "sourceRefs": [
+      {
+       "source": "betti-sale-2011",
+       "locator": "thumbnails and compositional studies"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: exemplar image. Spoken point: Six small crops of one motif, with the focal area marked in each.",
+     "narration": "Next, Thumbnails and cropping. Edge control: Deliberate decisions at the picture boundary: what is cut, what nearly touches, and where tangents create accidental mergers. Tangent: An accidental touching of two contours or a contour with the frame, which flattens space and distracts from intended relationships. One check to keep in mind: What is balance? Distribution of visual weight so the picture feels stable, whether symmetric, asymmetric, or deliberately tense. The useful question is not whether this sounds plausible, but what you would expect to see if it were true, and what would count against it.",
+     "slideTitle": "Thumbnails and cropping",
+     "slideBullets": [
+      "Edge control",
+      "What is balance?",
+      "Thumbnails and cropping"
+     ],
+     "sourceRefs": [
+      {
+       "source": "betti-sale-2011",
+       "locator": "edges and tangents"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: diagram for thumbnails and cropping. Spoken point: A small, fast sketch of the whole arrangement, used to compare compositions before investing in detail or finish.",
+     "narration": "Next, Balance and visual weight. Visual weight: The attention a shape attracts through size, darkness, contrast, isolation, or detail; composition balances weights, not just objects. One check to keep in mind: What is crop? Choosing where the frame cuts the subject, which changes balance and meaning as surely as moving the subject itself. Look at the edges and the back, not only the celebrated front; makers often reveal their priorities where they expect no audience.",
+     "slideTitle": "Balance and visual weight",
+     "slideBullets": [
+      "Visual weight",
+      "What is crop?",
+      "Balance and visual weight"
+     ],
+     "sourceRefs": [
+      {
+       "source": "betti-sale-2011",
+       "locator": "balance and visual weight"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: step-sequence stages 1-3. Spoken point: the decisions made before detail begins.",
+     "narration": "Next, Focal order. Balance: Distribution of visual weight so the picture feels stable, whether symmetric, asymmetric, or deliberately tense. Focal point: The area of strongest contrast, detail, or isolation where the eye is meant to arrive first and return to. One check to keep in mind: What is visual weight? The attention a shape attracts through size, darkness, contrast, isolation, or detail; composition balances weights, not just objects. A card frame or phone camera lets you crop a scene before committing to it. Hold that claim up against the example in front of you, and name the exact feature that supports it before you move on.",
+     "slideTitle": "Focal order",
+     "slideBullets": [
+      "Balance",
+      "What is visual weight?",
+      "Focal order"
+     ],
+     "sourceRefs": [
+      {
+       "source": "betti-sale-2011",
+       "locator": "balance"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: step-sequence stages 4-6. Spoken point: how the work is checked and revised.",
+     "narration": "Next, Edges and value grouping. Negative shape design: Treating empty areas as designed shapes with their own proportions, not as leftover background. Alberti on composition: Alberti's On Painting treats composition as the ordered arrangement of surfaces and members into a harmonious whole, an early statement of design as structure. One check to keep in mind: What is focal point? The area of strongest contrast, detail, or isolation where the eye is meant to arrive first and return to. Named principles give the tests a vocabulary: balance between visual weights, a focal order that leads the eye, edge control that decides what the frame cuts and what it protects, and value grouping that keeps the big pattern readable. Compare this with the previous point: the contrast, not either point alone, is what sharpens your judgement here.",
+     "slideTitle": "Edges and value grouping",
+     "slideBullets": [
+      "Negative shape design",
+      "What is focal point?",
+      "Edges and value grouping"
+     ],
+     "sourceRefs": [
+      {
+       "source": "betti-sale-2011",
+       "locator": "negative space in composition"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: rubric and self-checks. Spoken point: judge control of the named variables, record evidence, and set one revision target.",
+     "narration": "Close with practice, not with summary alone. Your task: make six thumbnails of one subject, score them against balance, focal order, and edge control, develop the winner, and revise it once against your weakest criterion. Materials — Minimal tier: paper, phone camera. Standard tier: paper, phone camera, viewfinder or card frame. Check yourself against this standard: thumbnail range: six genuinely different arrangements, not six copies — secure when that evidence is visible on the page or in the stage record; if it is not, revise one named variable and record the change; criteria stated: balance, focal order, and edge scores are written before developing — secure when that evidence is visible on the page or in the stage record; if it is not, revise one named variable and record the change. And the safety rule still applies: low-hazard unit. Phone-camera cropping is optional; a card frame does the same job. Take screen and posture breaks during scoring and revision. One last check to keep in mind: A small, fast sketch of the whole arrangement, used to compare compositions before investing in detail or finish.",
+     "slideTitle": "Practice and judgement",
+     "slideBullets": [
+      "Make six thumbnails of one subject, score them against balance, focal",
+      "What is tangent?",
+      "Practice and judgement"
+     ],
+     "sourceRefs": [
+      {
+       "source": "betti-sale-2011",
+       "locator": "critique and revision"
+      }
+     ]
+    }
    ]
   },
   "coverage": [
@@ -3443,42 +6698,42 @@ export const SECTION_10_UNITS: ArtUnit[] = [
     "claim": "Thumbnail: A small, fast sketch of the whole arrangement, used to compare compositions before investing in detail or finish.",
     "assessedBy": [
      "card-0",
-     "quiz-0"
+     "quiz:0"
     ]
    },
    {
     "claim": "Crop: Choosing where the frame cuts the subject, which changes balance and meaning as surely as moving the subject itself.",
     "assessedBy": [
      "card-1",
-     "quiz-1"
+     "quiz:2"
     ]
    },
    {
     "claim": "Visual weight: The attention a shape attracts through size, darkness, contrast, isolation, or detail; composition balances weights, not just objects.",
     "assessedBy": [
      "card-2",
-     "quiz-2"
+     "quiz:3"
     ]
    },
    {
     "claim": "Balance: Distribution of visual weight so the picture feels stable, whether symmetric, asymmetric, or deliberately tense.",
     "assessedBy": [
      "card-3",
-     "quiz-3"
+     "quiz:1"
     ]
    },
    {
     "claim": "Focal point: The area of strongest contrast, detail, or isolation where the eye is meant to arrive first and return to.",
     "assessedBy": [
      "card-4",
-     "quiz-4"
+     "quiz:4"
     ]
    },
    {
     "claim": "Focal order: The planned sequence of attention, first, second, third, created by graded contrast, size, and placement.",
     "assessedBy": [
      "card-5",
-     "quiz-5"
+     "quiz:5"
     ]
    },
    {
@@ -3515,7 +6770,7 @@ export const SECTION_10_UNITS: ArtUnit[] = [
   ],
   "prerequisiteNote": "",
   "outcome": "Complete a multi-session still life integrating proportion, value, and edges.",
-  "entry": "A still life is a controlled world. You choose the objects, arrange them, fix the light, and return to the same setup over several sessions, so every difficulty in the drawing is one you can isolate and solve. That control is why still life has been a training ground for centuries, from workshop exercises to Cennini's advice on drawing from nature. This unit integrates the skills so far: a thumbnail composition, measured proportions, a two-value block-in, halftones and reflected light, and edges that vary from sharp to lost. Working across sessions adds a new discipline: leaving the drawing at a stage where you can resume, recording the setup so it can be rebuilt, and resisting the urge to finish one object while the rest remains vague. You will arrange three to five household objects with varied surfaces, perhaps something matte, something reflective, and something with a complex silhouette, and carry the drawing from scaffold to finish. The final check is comparative: squinting at subject and drawing side by side, the large value pattern should match before any detail is judged. Keep the first attempts. They are evidence of what your eye noticed and what it missed, and comparing them later shows progress more honestly than memory does. Work at a pace that lets you stop, step back, and compare the whole page with the subject before adding detail.",
+  "entry": "A still life is a controlled world. You choose the objects, arrange them, fix the light, and return to the same setup over several sessions, so every difficulty in the drawing is one you can isolate and solve. That control is why still life has been a training ground for centuries, from workshop exercises to Cennini's advice on drawing from nature. This unit integrates the skills so far: a small thumbnail plan of the composition, measured proportions, a two-value block-in (placing the major light and dark shapes first), halftones (the transitions between light and shadow), and reflected light, and edges that vary from sharp to lost. Working across sessions adds a new discipline: leaving the drawing at a stage where you can resume, recording the setup so it can be rebuilt, and resisting the urge to finish one object while the rest remains vague. You will arrange three to five household objects with varied surfaces, perhaps something matte, something reflective, and something with a complex silhouette, and carry the drawing from scaffold to finish. The final check is comparative: squinting at subject and drawing side by side, the large value pattern should match before any detail is judged. Keep the first attempts. They are evidence of what your eye noticed and what it missed, and comparing them later shows progress more honestly than memory does. Work at a pace that lets you stop, step back, and compare the whole page with the subject before adding detail.",
   "study": [
    {
     "heading": "Arranging the setup",
@@ -3758,87 +7013,19 @@ export const SECTION_10_UNITS: ArtUnit[] = [
   ],
   "quiz": [
    {
-    "question": "Which statement best describes setup record?",
+    "question": "What does setup record mean in this unit?",
     "options": [
-     "Photo and notes fixing positions for resuming work",
-     "Background chosen to separate or merge silhouettes",
      "Matte, reflective, transparent objects tested together",
-     "Edges vanishing and returning with value contrast"
+     "Edges vanishing and returning with value contrast",
+     "Photo and notes fixing positions for resuming work",
+     "Background chosen to separate or merge silhouettes"
     ],
-    "answerIndex": 0,
+    "answerIndex": 2,
     "explanation": "A photograph and notes fixing object positions, lamp position, and viewpoint so a multi-session drawing can be resumed accurately.",
     "sourceRefs": [
      {
       "source": "betti-sale-2011",
       "locator": "still life setup"
-     }
-    ]
-   },
-   {
-    "question": "Which statement best describes varied surfaces?",
-    "options": [
-     "Photo and notes fixing positions for resuming work",
-     "Background chosen to separate or merge silhouettes",
-     "Edges vanishing and returning with value contrast",
-     "Matte, reflective, transparent objects tested together"
-    ],
-    "answerIndex": 3,
-    "explanation": "Choosing matte, reflective, transparent, and textured objects together, because each returns light differently and tests a different drawing decision.",
-    "sourceRefs": [
-     {
-      "source": "betti-sale-2011",
-      "locator": "still life subject choice"
-     }
-    ]
-   },
-   {
-    "question": "Which statement best describes block-in?",
-    "options": [
-     "Workshop advice: draw from nature constantly",
-     "Stated conditions for calling a drawing done",
-     "Envelope and two value families fixed first",
-     "Recorded stage and next decision written down"
-    ],
-    "answerIndex": 2,
-    "explanation": "The first stage fixing envelope, landmarks, and the two big value families before any detail or texture.",
-    "sourceRefs": [
-     {
-      "source": "betti-sale-2011",
-      "locator": "blocking in"
-     }
-    ]
-   },
-   {
-    "question": "Which statement best describes simultaneous development?",
-    "options": [
-     "Displaced background shapes seen through glass",
-     "All parts advanced together in repeated passes",
-     "Brightest reflection describing gloss and light",
-     "Recorded stage and next decision written down"
-    ],
-    "answerIndex": 1,
-    "explanation": "Advancing all parts of the drawing together in passes, so relationships stay correct instead of one finished object beside vague ones.",
-    "sourceRefs": [
-     {
-      "source": "betti-sale-2011",
-      "locator": "working the whole drawing"
-     }
-    ]
-   },
-   {
-    "question": "Which statement best describes highlight?",
-    "options": [
-     "Brightest reflection describing gloss and light",
-     "Squinting to compare large value masses together",
-     "Edges vanishing and returning with value contrast",
-     "All parts advanced together in repeated passes"
-    ],
-    "answerIndex": 0,
-    "explanation": "The brightest reflection on a surface, often paper-white, whose shape and placement describe glossiness and light direction.",
-    "sourceRefs": [
-     {
-      "source": "betti-sale-2011",
-      "locator": "highlights and reflective surfaces"
      }
     ]
    },
@@ -3856,6 +7043,74 @@ export const SECTION_10_UNITS: ArtUnit[] = [
      {
       "source": "betti-sale-2011",
       "locator": "transparent objects"
+     }
+    ]
+   },
+   {
+    "question": "Which description of highlight is accurate?",
+    "options": [
+     "Edges vanishing and returning with value contrast",
+     "All parts advanced together in repeated passes",
+     "Squinting to compare large value masses together",
+     "Brightest reflection describing gloss and light"
+    ],
+    "answerIndex": 3,
+    "explanation": "The brightest reflection on a surface, often paper-white, whose shape and placement describe glossiness and light direction.",
+    "sourceRefs": [
+     {
+      "source": "betti-sale-2011",
+      "locator": "highlights and reflective surfaces"
+     }
+    ]
+   },
+   {
+    "question": "In practice, simultaneous development refers to what?",
+    "options": [
+     "Recorded stage and next decision written down",
+     "All parts advanced together in repeated passes",
+     "Displaced background shapes seen through glass",
+     "Brightest reflection describing gloss and light"
+    ],
+    "answerIndex": 1,
+    "explanation": "Advancing all parts of the drawing together in passes, so relationships stay correct instead of one finished object beside vague ones.",
+    "sourceRefs": [
+     {
+      "source": "betti-sale-2011",
+      "locator": "working the whole drawing"
+     }
+    ]
+   },
+   {
+    "question": "Which option correctly defines block-in?",
+    "options": [
+     "Recorded stage and next decision written down",
+     "Envelope and two value families fixed first",
+     "Stated conditions for calling a drawing done",
+     "Workshop advice: draw from nature constantly"
+    ],
+    "answerIndex": 1,
+    "explanation": "The first stage fixing envelope, landmarks, and the two big value families before any detail or texture.",
+    "sourceRefs": [
+     {
+      "source": "betti-sale-2011",
+      "locator": "blocking in"
+     }
+    ]
+   },
+   {
+    "question": "A learner asks about varied surfaces. Which answer is correct?",
+    "options": [
+     "Matte, reflective, transparent objects tested together",
+     "Photo and notes fixing positions for resuming work",
+     "Edges vanishing and returning with value contrast on its own terms",
+     "Background chosen to separate or merge silhouettes"
+    ],
+    "answerIndex": 0,
+    "explanation": "Choosing matte, reflective, transparent, and textured objects together, because each returns light differently and tests a different drawing decision.",
+    "sourceRefs": [
+     {
+      "source": "betti-sale-2011",
+      "locator": "still life subject choice"
      }
     ]
    }
@@ -3933,7 +7188,472 @@ export const SECTION_10_UNITS: ArtUnit[] = [
     "Slide: full step sequence at bench scale. Spoken point: stage order, tool angle, and material state at each decision point.",
     "Slide: common failure beside a corrected version. Spoken point: name the variable that changed, not a general judgment of quality.",
     "Slide: deterministic self-check overlay or measure. Spoken point: how to run the check and record the resulting number.",
+    "Slide: Exemplar of varied objects under one light, three points circled — reading highlight, core shadow and a lost edge in a fixed order",
+    "Slide: Two four-panel progressions side by side, one lopsided and one even — why an early polished object cannot be checked",
+    "Slide: Dated stage thumbnails beside a grayscale photo and drawing pair — turning the session record into rubric evidence",
+    "Slide: Claims paired with their cited passages in a two-column chart — what each reference can and cannot settle",
+    "Slide: Setup record photo laid beside the arrangement with lamp and viewpoint marked — restoring the conditions before drawing again",
     "Slide: rubric levels with exemplars. Spoken point: place your work by observable evidence and choose one revision."
+   ],
+   "deepScript": [
+    {
+     "beat": "Slide: unit title and outcome. Spoken point: Complete a multi-session still life integrating proportion, value, and edges.",
+     "narration": "This lecture is about Still life: sustained observation. By the end, you should be able to do this: complete a multi-session still life integrating proportion, value, and edges. A still life is a controlled world. You choose the objects, arrange them, fix the light, and return to the same setup over several sessions, so every difficulty in the drawing is one you can isolate and solve. That control is why still life has been a training ground for centuries, from workshop exercises to Cennini's advice on drawing from nature. Look at the image on screen: arrange 3-5 varied objects; fix lamp; record setup, then Thumbnail composition; choose crop and background value, then Measured scaffold and; describe what you actually see before you interpret it. Safety comes first in the studio: substitute a safer material where you can, then control dust and fumes with ventilation, wear the protective equipment the label calls for, dispose of waste as directed, and keep materials away from food, children, and pets. Hold that claim up against the example in front of you, and name the exact feature that supports it before you move on.",
+     "slideTitle": "Still life",
+     "slideBullets": [
+      "Setup record",
+      "What is setup record?",
+      "Arranging the setup"
+     ],
+     "sourceRefs": [
+      {
+       "source": "betti-sale-2011",
+       "locator": "still life setup"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: workspace and materials tiers. Spoken point: safe setup by substitution first, then the Standard-tier option.",
+     "narration": "Now to Arranging the setup. Setup record: A photograph and notes fixing object positions, lamp position, and viewpoint so a multi-session drawing can be resumed accurately. One check to keep in mind: What is varied surfaces? Choosing matte, reflective, transparent, and textured objects together, because each returns light differently and tests a different drawing decision. This unit integrates the skills so far: a small thumbnail plan of the composition, measured proportions, a two-value block-in (placing the major light and dark shapes first), halftones (the transitions between light and shadow), and reflected light, and edges that vary from sharp to lost. The useful question is not whether this sounds plausible, but what you would expect to see if it were true, and what would count against it.",
+     "slideTitle": "Arranging the setup",
+     "slideBullets": [
+      "Setup record",
+      "What is varied surfaces?",
+      "Arranging the setup"
+     ],
+     "sourceRefs": [
+      {
+       "source": "betti-sale-2011",
+       "locator": "still life setup"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: exemplar image. Spoken point: Objects of different surfaces arranged so one light models them all.",
+     "narration": "Stay with Arranging the setup for a moment. Varied surfaces: Choosing matte, reflective, transparent, and textured objects together, because each returns light differently and tests a different drawing decision. One check to keep in mind: What is block-in? The first stage fixing envelope, landmarks, and the two big value families before any detail or texture. One more check to keep in mind: A photograph and notes fixing object positions, lamp position, and viewpoint so a multi-session drawing can be resumed accurately. Work from the large relationships to the small ones, and step back often enough that the whole stays in charge of the parts.",
+     "slideTitle": "Arranging the setup",
+     "slideBullets": [
+      "Varied surfaces",
+      "What is block-in?",
+      "Arranging the setup"
+     ],
+     "sourceRefs": [
+      {
+       "source": "betti-sale-2011",
+       "locator": "still life subject choice"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Arranging the setup diagram. Spoken point: A photograph and notes fixing object positions, lamp position, and viewpoint so a multi-session drawing can be resumed accurately.",
+     "narration": "The next step is Arranging the setup. Block-in: The first stage fixing envelope, landmarks, and the two big value families before any detail or texture. One check to keep in mind: What is simultaneous development? Advancing all parts of the drawing together in passes, so relationships stay correct instead of one finished object beside vague ones. Working across sessions adds a new discipline: leaving the drawing at a stage where you can resume, recording the setup so it can be rebuilt, and resisting the urge to finish one object while the rest remains vague. Look at the image on screen: same still life at block-in, family, halftone, and finish stages in four panels; describe what you actually see before you interpret it. Compare this with the previous point: the contrast, not either point alone, is what sharpens your judgement here.",
+     "slideTitle": "Arranging the setup",
+     "slideBullets": [
+      "Block-in",
+      "What is simultaneous development?",
+      "Arranging the setup"
+     ],
+     "sourceRefs": [
+      {
+       "source": "betti-sale-2011",
+       "locator": "blocking in"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: worked example for arranging the setup. Spoken point: Choosing matte, reflective, transparent, and textured objects together, because each returns light differently and tests a different drawing decision.",
+     "narration": "Turn to Scaffold and block-in and slow down. Simultaneous development: Advancing all parts of the drawing together in passes, so relationships stay correct instead of one finished object beside vague ones. One check to keep in mind: What is highlight? The brightest reflection on a surface, often paper-white, whose shape and placement describe glossiness and light direction. Say it back in plain words, without the technical term, and check that the meaning survives the translation.",
+     "slideTitle": "Scaffold and block-in",
+     "slideBullets": [
+      "Simultaneous development",
+      "What is highlight?",
+      "Scaffold and block-in"
+     ],
+     "sourceRefs": [
+      {
+       "source": "betti-sale-2011",
+       "locator": "working the whole drawing"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Scaffold and block-in diagram. Spoken point: Advancing all parts of the drawing together in passes, so relationships stay correct instead of one finished object beside vague ones.",
+     "narration": "Now to Scaffold and block-in. Highlight: The brightest reflection on a surface, often paper-white, whose shape and placement describe glossiness and light direction. One check to keep in mind: What is transparency cues? Seeing background shapes displaced through glass or liquid, drawn by observing the displaced shapes rather than outlining the vessel. You will arrange three to five household objects with varied surfaces, perhaps something matte, something reflective, and something with a complex silhouette, and carry the drawing from scaffold to finish. One more check to keep in mind: Choosing matte, reflective, transparent, and textured objects together, because each returns light differently and tests a different drawing decision. Look for the boundary case, the example that nearly breaks the rule, because that is where the rule shows what it really covers.",
+     "slideTitle": "Scaffold and block-in",
+     "slideBullets": [
+      "Highlight",
+      "What is transparency cues?",
+      "Scaffold and block-in"
+     ],
+     "sourceRefs": [
+      {
+       "source": "betti-sale-2011",
+       "locator": "highlights and reflective surfaces"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: worked example for scaffold and block-in. Spoken point: The brightest reflection on a surface, often paper-white, whose shape and placement describe glossiness and light direction.",
+     "narration": "Stay with Scaffold and block-in for a moment. Transparency cues: Seeing background shapes displaced through glass or liquid, drawn by observing the displaced shapes rather than outlining the vessel. One check to keep in mind: What is lost and found edges? Edges that disappear where values merge and reappear where contrast returns, guiding attention and suggesting light. Separate what is observed from what is inferred; the observation can be checked by anyone, while the inference has to earn its keep.",
+     "slideTitle": "Scaffold and block-in",
+     "slideBullets": [
+      "Transparency cues",
+      "What is lost and found edges?",
+      "Scaffold and block-in"
+     ],
+     "sourceRefs": [
+      {
+       "source": "betti-sale-2011",
+       "locator": "transparent objects"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Surfaces and edges diagram. Spoken point: Edges that disappear where values merge and reappear where contrast returns, guiding attention and suggesting light.",
+     "narration": "The next step is Surfaces and edges. Lost and found edges: Edges that disappear where values merge and reappear where contrast returns, guiding attention and suggesting light. One check to keep in mind: What is cennini on drawing from nature? Cennini's Craftsman's Handbook advises constant drawing from nature as the foundation of the craft, a workshop view of observation as daily practice. The final check is comparative: squinting at subject and drawing side by side, the large value pattern should match before any detail is judged. Look at the image on screen: public-domain still-life drawing or print with matte, reflective, and transparent objects under one light; describe what you actually see before you interpret it. Make the test strip, the thumbnail, or the trial patch first; cheap failures on scrap are how expensive surfaces survive.",
+     "slideTitle": "Surfaces and edges",
+     "slideBullets": [
+      "Lost and found edges",
+      "What is cennini on drawing from nature?",
+      "Surfaces and edges"
+     ],
+     "sourceRefs": [
+      {
+       "source": "betti-sale-2011",
+       "locator": "lost and found edges"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: worked example for surfaces and edges. Spoken point: Cennini's Craftsman's Handbook advises constant drawing from nature as the foundation of the craft, a workshop view of observation as daily practice.",
+     "narration": "Turn to Surfaces and edges and slow down. Cennini on drawing from nature: Cennini's Craftsman's Handbook advises constant drawing from nature as the foundation of the craft, a workshop view of observation as daily practice. One check to keep in mind: What is setup record? A photograph and notes fixing object positions, lamp position, and viewpoint so a multi-session drawing can be resumed accurately. One more check to keep in mind: The first stage fixing envelope, landmarks, and the two big value families before any detail or texture. Ask who made this, for whom, and under what constraint, since the answer changes what the evidence can prove.",
+     "slideTitle": "Surfaces and edges",
+     "slideBullets": [
+      "Cennini on drawing from nature",
+      "What is setup record?",
+      "Surfaces and edges"
+     ],
+     "sourceRefs": [
+      {
+       "source": "cennini-1933",
+       "locator": "drawing from nature"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Sustaining work across sessions diagram. Spoken point: Squinting at subject and drawing together to compare large value masses, the final integration test before detail is judged.",
+     "narration": "Now to Surfaces and edges. Session staging: Ending each session at a recorded stage with the next decision written down, so resuming does not depend on memory. Keep the first attempts. Notice what this leaves out, and whether the omission is a gap in the evidence or a choice made by the maker.",
+     "slideTitle": "Surfaces and edges",
+     "slideBullets": [
+      "Session staging",
+      "What is varied surfaces?",
+      "Surfaces and edges"
+     ],
+     "sourceRefs": [
+      {
+       "source": "betti-sale-2011",
+       "locator": "sustained drawing practice"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: worked example for sustaining work across sessions. Spoken point: The value behind the objects is a design decision that separates or merges silhouettes; it is drawn, not left as blank paper by default.",
+     "narration": "Stay with Sustaining work across sessions for a moment. Comparative squint check: Squinting at subject and drawing together to compare large value masses, the final integration test before detail is judged. Test the claim at a different scale: what reads clearly from across the room may dissolve, or reverse, at arm's length.",
+     "slideTitle": "Sustaining work across sessions",
+     "slideBullets": [
+      "Comparative squint check",
+      "What is block-in?",
+      "Sustaining work across sessions"
+     ],
+     "sourceRefs": [
+      {
+       "source": "betti-sale-2011",
+       "locator": "checking value relationships"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: full step sequence at bench scale. Spoken point: stage order, tool angle, and material state at each decision point.",
+     "narration": "The next step is Sustaining work across sessions. Background value: The value behind the objects is a design decision that separates or merges silhouettes; it is drawn, not left as blank paper by default. They are evidence of what your eye noticed and what it missed, and comparing them later shows progress more honestly than memory does. One more check to keep in mind: Advancing all parts of the drawing together in passes, so relationships stay correct instead of one finished object beside vague ones. Keep the chronology straight here, because a cause that arrives after its supposed effect is not a cause at all.",
+     "slideTitle": "Sustaining work across sessions",
+     "slideBullets": [
+      "Background value",
+      "What is simultaneous development?",
+      "Sustaining work across sessions"
+     ],
+     "sourceRefs": [
+      {
+       "source": "betti-sale-2011",
+       "locator": "background and figure-ground"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: common failure beside a corrected version. Spoken point: name the variable that changed, not a general judgment of quality.",
+     "narration": "Turn to Sustaining work across sessions and slow down. Finish criteria: Stated conditions for calling the drawing done, such as family separation and edge variety, replacing endless polishing. Judge the result by observable evidence in the work itself, then choose exactly one revision rather than starting over.",
+     "slideTitle": "Sustaining work across sessions",
+     "slideBullets": [
+      "Finish criteria",
+      "What is highlight?",
+      "Sustaining work across sessions"
+     ],
+     "sourceRefs": [
+      {
+       "source": "betti-sale-2011",
+       "locator": "critique and completion"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: deterministic self-check overlay or measure. Spoken point: how to run the check and record the resulting number.",
+     "narration": "Now to Sustaining work across sessions. Work at a pace that lets you stop, step back, and compare the whole page with the subject before adding detail. Name the material and the process before you name the style; style labels explain less than they appear to.",
+     "slideTitle": "Sustaining work across sessions",
+     "slideBullets": [
+      "Finish criteria",
+      "What is transparency cues?",
+      "Sustaining work across sessions"
+     ],
+     "sourceRefs": [
+      {
+       "source": "betti-sale-2011",
+       "locator": "critique and completion"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Exemplar of varied objects under one light, three points circled — reading highlight, core shadow and a lost edge in a fixed order",
+     "narration": "Take the still life exemplar, where objects with different surfaces sit under one light, and read it in a fixed order. Start with the brightest spot on the glossiest thing. Ask what shape that highlight is and where it sits, because those two facts tell you about the shine and about where the light comes from. Next, find the core shadow on a rounded form and see whether its position agrees with that same lamp. Then hunt for one place where an outline vanishes. Two values have merged there, and the form carries on even though the line does not. Follow that edge until contrast returns.",
+     "slideTitle": "Reading the exemplar in order",
+     "slideBullets": [
+      "Highlight shape and position reveal shine and light",
+      "Core shadow should agree with the single lamp",
+      "Trace one vanishing edge until contrast returns"
+     ],
+     "sourceRefs": [
+      {
+       "source": "betti-sale-2011",
+       "locator": "highlights and reflective surfaces"
+      },
+      {
+       "source": "betti-sale-2011",
+       "locator": "lost and found edges"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Two four-panel progressions side by side, one lopsided and one even — why an early polished object cannot be checked",
+     "narration": "Picture two drawings after the second session. In the first, a shiny object is fully rendered, glint and all, while its neighbors are still empty outlines. In the second, every object has a flat light shape and a flat shadow shape, and nothing looks impressive yet. The first seems further along, but it gives you no way to tell whether that finished object is too dark or too large, because nothing around it is ready for comparison. The second can be checked anywhere. That is also why a squint test means little on a lopsided page. You would be comparing one polished patch against blank paper, when the question is whether the big value masses agree across the whole arrangement.",
+     "slideTitle": "The impressive drawing that misleads",
+     "slideBullets": [
+      "A finished object among outlines resists checking",
+      "Flat light and shadow shapes invite comparison anywhere",
+      "Squinting needs value masses across the whole page"
+     ],
+     "sourceRefs": [
+      {
+       "source": "betti-sale-2011",
+       "locator": "working the whole drawing"
+      },
+      {
+       "source": "betti-sale-2011",
+       "locator": "checking value relationships"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Dated stage thumbnails beside a grayscale photo and drawing pair — turning the session record into rubric evidence",
+     "narration": "Treat your stage records as the proof the rubric asks for. At the end of each sitting, date the image and add two lines: what changed across the whole page, and what you will decide next. Aim for at least three dated stages. For proportion, pick three ratios you can sight from your seat, such as one object's height against its width, and check them again in the finish, looking for agreement within seven percent. Before you call it done, turn both the subject photo and the drawing to grayscale. If your light and shadow families cover noticeably different areas from those in the photo, revise one named thing, perhaps the shadow value on a single object, and record it.",
+     "slideTitle": "Building proof as you go",
+     "slideBullets": [
+      "Date each stage and note the next decision",
+      "Recheck three sighted ratios within seven percent",
+      "Compare light and shadow areas in grayscale"
+     ],
+     "sourceRefs": [
+      {
+       "source": "betti-sale-2011",
+       "locator": "critique and completion"
+      },
+      {
+       "source": "betti-sale-2011",
+       "locator": "sustained drawing practice"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Claims paired with their cited passages in a two-column chart — what each reference can and cannot settle",
+     "narration": "When a claim here matters to you, go to the cited place and ask what it can settle. The reference to Cennini sits under drawing from nature. It can support the idea that constant observation was treated as a workshop foundation. It cannot tell you how many sessions your still life needs, or that your ratios are right. A passage on working the whole drawing is the place to check advice about passes; a mismatch would be text recommending that each object be completed before the next is begun. A passage on transparent objects bears on displaced background shapes.",
+     "slideTitle": "What each reference can settle",
+     "slideBullets": [
+      "Cennini supports observation as a workshop foundation",
+      "No passage can verify your own ratios",
+      "Object-by-object finishing advice would signal a mismatch"
+     ],
+     "sourceRefs": [
+      {
+       "source": "cennini-1933",
+       "locator": "drawing from nature"
+      },
+      {
+       "source": "betti-sale-2011",
+       "locator": "working the whole drawing"
+      },
+      {
+       "source": "betti-sale-2011",
+       "locator": "transparent objects"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Setup record photo laid beside the arrangement with lamp and viewpoint marked — restoring the conditions before drawing again",
+     "narration": "Coming back on another day, resist picking up the charcoal at once. Set the photograph and notes beside the arrangement and compare three things: where each object stands, where the lamp is, and where your eye is. A shifted viewpoint can make a correct drawing look wrong, so move yourself before you move a line. If the shadows fall differently, adjust the lamp until they agree with your record. Only then reread the next decision you wrote down. Should something have changed beyond repair, note what and when.",
+     "slideTitle": "The first minutes back",
+     "slideBullets": [
+      "Check objects, lamp and eye position first",
+      "Move yourself before moving any line",
+      "Note any change that cannot be restored"
+     ],
+     "sourceRefs": [
+      {
+       "source": "betti-sale-2011",
+       "locator": "still life setup"
+      },
+      {
+       "source": "betti-sale-2011",
+       "locator": "sustained drawing practice"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: rubric levels with exemplars. Spoken point: place your work by observable evidence and choose one revision.",
+     "narration": "Bring the threads together before you practise. Your practice task is this: arrange three to five household objects of varied surfaces under one lamp and complete a multi-session still life from thumbnail to finish, keeping a stage record each session. Materials — Minimal tier: household objects, lamp. Standard tier: charcoal or ink on drawing paper. Judge the attempt against these tests: integration: proportion, value families, and edge variety are all visibly controlled in the finish — secure when that evidence is visible on the page or in the stage record; if it is not, revise one named variable and record the change; simultaneous development: stage records show whole-drawing passes, not one finished object first — secure when that evidence is visible on the page or in the stage record; if it is not, revise one named variable and record the change; surface variety: matte, reflective, and transparent or textured behaviors are each described differently — secure when that evidence is visible on the page or in the stage record; if it is not, revise one named variable and record the change. Before you begin, the safety rule for this task: charcoal/ink: ventilate, damp cleanup for dust, wash hands, no spray fixative indoors (glassine instead). Keep the lamp clear of paper and fabric; let it cool before moving. Food objects used as subjects are not eaten afterward if they contacted art materials. Finish by stating, in one sentence, what evidence would change your judgement; that sentence is the difference between an opinion and an argument.",
+     "slideTitle": "Practice and judgement",
+     "slideBullets": [
+      "Arrange three to five household objects of varied surfaces under one",
+      "What is cennini on drawing from nature?",
+      "Practice and judgement"
+     ],
+     "sourceRefs": [
+      {
+       "source": "betti-sale-2011",
+       "locator": "critique and completion"
+      }
+     ]
+    }
+   ],
+   "shortScript": [
+    {
+     "beat": "Slide: unit title and finished exemplar. Spoken point: Complete a multi-session still life integrating proportion, value, and edges.",
+     "narration": "In short, this unit asks you to do one thing well: complete a multi-session still life integrating proportion, value, and edges. A still life is a controlled world. You choose the objects, arrange them, fix the light, and return to the same setup over several sessions, so every difficulty in the drawing is one you can isolate and solve. That control is why still life has been a training ground for centuries, from workshop exercises to Cennini's advice on drawing from nature. Safety comes first in the studio: substitute a safer material where you can, then control dust and fumes with ventilation, wear the protective equipment the label calls for, dispose of waste as directed, and keep materials away from food, children, and pets.",
+     "slideTitle": "Still life",
+     "slideBullets": [
+      "Setup record",
+      "What is setup record?",
+      "Arranging the setup"
+     ],
+     "sourceRefs": [
+      {
+       "source": "betti-sale-2011",
+       "locator": "still life setup"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: materials in Minimal and Standard tiers. Spoken point: substitution-first setup, with the safety note for this unit.",
+     "narration": "First, Arranging the setup. Setup record: A photograph and notes fixing object positions, lamp position, and viewpoint so a multi-session drawing can be resumed accurately. Varied surfaces: Choosing matte, reflective, transparent, and textured objects together, because each returns light differently and tests a different drawing decision. One check to keep in mind: What is setup record? A photograph and notes fixing object positions, lamp position, and viewpoint so a multi-session drawing can be resumed accurately. This unit integrates the skills so far: a small thumbnail plan of the composition, measured proportions, a two-value block-in (placing the major light and dark shapes first), halftones (the transitions between light and shadow), and reflected light, and edges that vary from sharp to lost. Make the test strip, the thumbnail, or the trial patch first; cheap failures on scrap are how expensive surfaces survive.",
+     "slideTitle": "Arranging the setup",
+     "slideBullets": [
+      "Setup record",
+      "What is setup record?",
+      "Arranging the setup"
+     ],
+     "sourceRefs": [
+      {
+       "source": "betti-sale-2011",
+       "locator": "still life setup"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: exemplar image. Spoken point: Objects of different surfaces arranged so one light models them all.",
+     "narration": "Next, Arranging the setup. Block-in: The first stage fixing envelope, landmarks, and the two big value families before any detail or texture. One check to keep in mind: What is varied surfaces? Choosing matte, reflective, transparent, and textured objects together, because each returns light differently and tests a different drawing decision. Ask who made this, for whom, and under what constraint, since the answer changes what the evidence can prove.",
+     "slideTitle": "Arranging the setup",
+     "slideBullets": [
+      "Block-in",
+      "What is varied surfaces?",
+      "Arranging the setup"
+     ],
+     "sourceRefs": [
+      {
+       "source": "betti-sale-2011",
+       "locator": "blocking in"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: diagram for arranging the setup. Spoken point: A photograph and notes fixing object positions, lamp position, and viewpoint so a multi-session drawing can be resumed accurately.",
+     "narration": "Next, Scaffold and block-in. Simultaneous development: Advancing all parts of the drawing together in passes, so relationships stay correct instead of one finished object beside vague ones. Highlight: The brightest reflection on a surface, often paper-white, whose shape and placement describe glossiness and light direction. One check to keep in mind: What is block-in? The first stage fixing envelope, landmarks, and the two big value families before any detail or texture. Working across sessions adds a new discipline: leaving the drawing at a stage where you can resume, recording the setup so it can be rebuilt, and resisting the urge to finish one object while the rest remains vague. Notice what this leaves out, and whether the omission is a gap in the evidence or a choice made by the maker.",
+     "slideTitle": "Scaffold and block-in",
+     "slideBullets": [
+      "Simultaneous development",
+      "What is block-in?",
+      "Scaffold and block-in"
+     ],
+     "sourceRefs": [
+      {
+       "source": "betti-sale-2011",
+       "locator": "working the whole drawing"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: step-sequence stages 1-3. Spoken point: the decisions made before detail begins.",
+     "narration": "Next, Surfaces and edges. Lost and found edges: Edges that disappear where values merge and reappear where contrast returns, guiding attention and suggesting light. Cennini on drawing from nature: Cennini's Craftsman's Handbook advises constant drawing from nature as the foundation of the craft, a workshop view of observation as daily practice. One check to keep in mind: What is simultaneous development? Advancing all parts of the drawing together in passes, so relationships stay correct instead of one finished object beside vague ones. Test the claim at a different scale: what reads clearly from across the room may dissolve, or reverse, at arm's length.",
+     "slideTitle": "Surfaces and edges",
+     "slideBullets": [
+      "Lost and found edges",
+      "What is simultaneous development?",
+      "Surfaces and edges"
+     ],
+     "sourceRefs": [
+      {
+       "source": "betti-sale-2011",
+       "locator": "lost and found edges"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: step-sequence stages 4-6. Spoken point: how the work is checked and revised.",
+     "narration": "Next, Sustaining work across sessions. Comparative squint check: Squinting at subject and drawing together to compare large value masses, the final integration test before detail is judged. Background value: The value behind the objects is a design decision that separates or merges silhouettes; it is drawn, not left as blank paper by default. One check to keep in mind: What is highlight? The brightest reflection on a surface, often paper-white, whose shape and placement describe glossiness and light direction. You will arrange three to five household objects with varied surfaces, perhaps something matte, something reflective, and something with a complex silhouette, and carry the drawing from scaffold to finish. Keep the chronology straight here, because a cause that arrives after its supposed effect is not a cause at all.",
+     "slideTitle": "Sustaining work across sessions",
+     "slideBullets": [
+      "Comparative squint check",
+      "What is highlight?",
+      "Sustaining work across sessions"
+     ],
+     "sourceRefs": [
+      {
+       "source": "betti-sale-2011",
+       "locator": "checking value relationships"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: rubric and self-checks. Spoken point: judge control of the named variables, record evidence, and set one revision target.",
+     "narration": "Close with practice, not with summary alone. Your task: arrange three to five household objects of varied surfaces under one lamp and complete a multi-session still life from thumbnail to finish, keeping a stage record each session. Materials — Minimal tier: household objects, lamp. Standard tier: charcoal or ink on drawing paper. Check yourself against this standard: integration: proportion, value families, and edge variety are all visibly controlled in the finish — secure when that evidence is visible on the page or in the stage record; if it is not, revise one named variable and record the change; simultaneous development: stage records show whole-drawing passes, not one finished object first — secure when that evidence is visible on the page or in the stage record; if it is not, revise one named variable and record the change. And the safety rule still applies: charcoal/ink: ventilate, damp cleanup for dust, wash hands, no spray fixative indoors (glassine instead). Keep the lamp clear of paper and fabric; let it cool before moving. Food objects used as subjects are not eaten afterward if they contacted art materials.",
+     "slideTitle": "Practice and judgement",
+     "slideBullets": [
+      "Arrange three to five household objects of varied surfaces under one",
+      "What is cennini on drawing from nature?",
+      "Practice and judgement"
+     ],
+     "sourceRefs": [
+      {
+       "source": "betti-sale-2011",
+       "locator": "critique and completion"
+      }
+     ]
+    }
    ]
   },
   "coverage": [
@@ -3941,42 +7661,42 @@ export const SECTION_10_UNITS: ArtUnit[] = [
     "claim": "Setup record: A photograph and notes fixing object positions, lamp position, and viewpoint so a multi-session drawing can be resumed accurately.",
     "assessedBy": [
      "card-0",
-     "quiz-0"
+     "quiz:0"
     ]
    },
    {
     "claim": "Varied surfaces: Choosing matte, reflective, transparent, and textured objects together, because each returns light differently and tests a different drawing decision.",
     "assessedBy": [
      "card-1",
-     "quiz-1"
+     "quiz:5"
     ]
    },
    {
     "claim": "Block-in: The first stage fixing envelope, landmarks, and the two big value families before any detail or texture.",
     "assessedBy": [
      "card-2",
-     "quiz-2"
+     "quiz:4"
     ]
    },
    {
     "claim": "Simultaneous development: Advancing all parts of the drawing together in passes, so relationships stay correct instead of one finished object beside vague ones.",
     "assessedBy": [
      "card-3",
-     "quiz-3"
+     "quiz:3"
     ]
    },
    {
     "claim": "Highlight: The brightest reflection on a surface, often paper-white, whose shape and placement describe glossiness and light direction.",
     "assessedBy": [
      "card-4",
-     "quiz-4"
+     "quiz:2"
     ]
    },
    {
     "claim": "Transparency cues: Seeing background shapes displaced through glass or liquid, drawn by observing the displaced shapes rather than outlining the vessel.",
     "assessedBy": [
      "card-5",
-     "quiz-5"
+     "quiz:1"
     ]
    },
    {
@@ -4013,7 +7733,7 @@ export const SECTION_10_UNITS: ArtUnit[] = [
   ],
   "prerequisiteNote": "",
   "outcome": "Construct the head (planes, features) and draw a portrait from mirror or photo with measured likeness checks.",
-  "entry": "A portrait fails in two different ways. It can be a well-drawn head that resembles nobody, or a list of correctly copied features floating on a head with no structure. Construction prevents both. The head is first a large form: a cranium like a rounded box, a face plane, sides that turn away, and a jaw. Features sit on that form at measured heights, and their sizes are compared with each other rather than drawn from symbols, because the symbol for an eye or a mouth is exactly what destroys likeness. This unit builds the head from planes, places the features by measurement, and only then models light across the form. You will draw yourself from a mirror or a photograph you took, which avoids any need for a sitter and lets you measure honestly. Likeness checks are ratios: eye line to chin against eye line to crown, nose width against mouth width, and similar comparisons recorded as numbers. Historical portrait drawings in the public domain show the same construction under the finish, and are studied here as sober academic exemplars. When something looks wrong, name the variable you will change next, such as size, angle, value, or edge, rather than erasing everything and starting again. A short written note after each session, naming one observation and one next correction, turns practice into a sequence you can improve.",
+  "entry": "A portrait fails in two different ways. It can be a well-drawn head that resembles nobody, or a list of correctly copied features floating on a head with no structure. Construction prevents both. The head is first a large form: a cranium like a rounded box, a face plane, sides that turn away, and a jaw. Features sit on that form at measured heights, and their sizes are compared with each other rather than drawn from symbols, because the symbol for an eye or a mouth is exactly what destroys likeness. This unit builds the head from planes, places the features by measurement, and only then models light across the form. You will draw yourself from a mirror or a photograph you took, which avoids any need for a sitter and lets you measure honestly. Likeness checks are ratios: eye line to chin against eye line to crown, nose width against mouth width, and similar comparisons recorded as numbers. Historical portrait drawings in the public domain show the same construction under the finish, and are studied here as sober academic exemplars. Finish by recording one thing observation corrected in your first symbol. End by naming the one observation that surprised you most in this unit's exercise.",
   "study": [
    {
     "heading": "The head as planes",
@@ -4037,11 +7757,11 @@ export const SECTION_10_UNITS: ArtUnit[] = [
       ]
      },
      {
-      "text": "Eye line position: In an average adult head the eyes sit near the vertical midpoint between crown and chin; the measured position for your subject replaces the average.",
+      "text": "Nose as planes: The nose is modeled as top, side, and underside planes meeting at the tip, with nostrils placed on the underside plane.",
       "sourceRefs": [
        {
-        "source": "bammes-2017",
-        "locator": "facial proportions"
+        "source": "bridgman-1920",
+        "locator": "construction of the nose"
        }
       ]
      }
@@ -4069,11 +7789,11 @@ export const SECTION_10_UNITS: ArtUnit[] = [
       ]
      },
      {
-      "text": "Eye construction: The eye is a sphere set in a socket with lids wrapping it; drawing the almond symbol flat on the face destroys both form and likeness.",
+      "text": "Eye line position: In an average adult head the eyes sit near the vertical midpoint between crown and chin; the measured position for your subject replaces the average.",
       "sourceRefs": [
        {
-        "source": "bridgman-1920",
-        "locator": "construction of the eye"
+        "source": "bammes-2017",
+        "locator": "facial proportions"
        }
       ]
      }
@@ -4083,11 +7803,11 @@ export const SECTION_10_UNITS: ArtUnit[] = [
     "heading": "Modeling light on the head",
     "bullets": [
      {
-      "text": "Nose as planes: The nose is modeled as top, side, and underside planes meeting at the tip, with nostrils placed on the underside plane.",
+      "text": "Eye construction: The eye is a sphere set in a socket with lids wrapping it; drawing the almond symbol flat on the face destroys both form and likeness.",
       "sourceRefs": [
        {
         "source": "bridgman-1920",
-        "locator": "construction of the nose"
+        "locator": "construction of the eye"
        }
       ]
      },
@@ -4101,11 +7821,11 @@ export const SECTION_10_UNITS: ArtUnit[] = [
       ]
      },
      {
-      "text": "Ear placement: The ear sits between brow line and nose-base line in a level head, a placement check that catches many profile errors.",
+      "text": "Light on the head: One light source creates a readable pattern of lit planes, halftones, and shadow across the head, modeled after placement is correct.",
       "sourceRefs": [
        {
-        "source": "bammes-2017",
-        "locator": "ear position"
+        "source": "betti-sale-2011",
+        "locator": "portrait drawing and value"
        }
       ]
      }
@@ -4115,20 +7835,20 @@ export const SECTION_10_UNITS: ArtUnit[] = [
     "heading": "Likeness as measured ratios",
     "bullets": [
      {
-      "text": "Light on the head: One light source creates a readable pattern of lit planes, halftones, and shadow across the head, modeled after placement is correct.",
-      "sourceRefs": [
-       {
-        "source": "betti-sale-2011",
-        "locator": "portrait drawing and value"
-       }
-      ]
-     },
-     {
       "text": "Likeness ratios: Recorded comparisons, such as inter-eye distance against eye width, that test resemblance numerically instead of by hopeful impression.",
       "sourceRefs": [
        {
         "source": "betti-sale-2011",
         "locator": "measuring for likeness"
+       }
+      ]
+     },
+     {
+      "text": "Ear placement: The ear sits between brow line and nose-base line in a level head, a placement check that catches many profile errors.",
+      "sourceRefs": [
+       {
+        "source": "bammes-2017",
+        "locator": "ear position"
        }
       ]
      },
@@ -4256,62 +7976,28 @@ export const SECTION_10_UNITS: ArtUnit[] = [
   ],
   "quiz": [
    {
-    "question": "Which statement best describes cranial mass?",
+    "question": "What does eye construction mean in this unit?",
     "options": [
-     "Flat facets explaining light across the head",
-     "Eye, nose, mouth widths measured and compared",
-     "Large skull volume drawn before any features",
-     "Lit planes and shadow modeled after placement"
-    ],
-    "answerIndex": 2,
-    "explanation": "The large rounded volume of the skull behind and above the face, drawn first so features have a structure to sit on.",
-    "sourceRefs": [
-     {
-      "source": "bammes-2017",
-      "locator": "head construction and proportions"
-     }
-    ]
-   },
-   {
-    "question": "Which statement best describes head planes?",
-    "options": [
-     "Large skull volume drawn before any features",
-     "Flat facets explaining light across the head",
-     "Eye, nose, mouth widths measured and compared",
-     "Lit planes and shadow modeled after placement"
-    ],
-    "answerIndex": 1,
-    "explanation": "Simplified flat facets, front, side, top, and jaw planes, that explain how light changes across the head before curves are refined.",
-    "sourceRefs": [
-     {
-      "source": "bridgman-1920",
-      "locator": "planes of the head"
-     }
-    ]
-   },
-   {
-    "question": "Which statement best describes eye line position?",
-    "options": [
-     "Eyes near the midpoint of crown and chin",
-     "Ear between brow line and nose-base level",
      "Sphere in a socket, lids wrapping the form",
+     "Ear between brow line and nose-base level",
+     "Lips wrapping the curved arch of the teeth",
      "Top, side, underside planes meeting at tip"
     ],
     "answerIndex": 0,
-    "explanation": "In an average adult head the eyes sit near the vertical midpoint between crown and chin; the measured position for your subject replaces the average.",
+    "explanation": "The eye is a sphere set in a socket with lids wrapping it; drawing the almond symbol flat on the face destroys both form and likeness.",
     "sourceRefs": [
      {
-      "source": "bammes-2017",
-      "locator": "facial proportions"
+      "source": "bridgman-1920",
+      "locator": "construction of the eye"
      }
     ]
    },
    {
-    "question": "Which statement best describes feature unit?",
+    "question": "Which description of feature unit is accurate?",
     "options": [
+     "Large skull volume drawn before any features",
      "Lit planes and shadow modeled after placement",
      "Face thirds checked against the individual subject",
-     "Large skull volume drawn before any features",
      "Eye, nose, mouth widths measured and compared"
     ],
     "answerIndex": 3,
@@ -4324,14 +8010,31 @@ export const SECTION_10_UNITS: ArtUnit[] = [
     ]
    },
    {
+    "question": "Which option correctly defines head planes?",
+    "options": [
+     "Flat facets explaining light across the head",
+     "Lit planes and shadow modeled after placement",
+     "Large skull volume drawn before any features",
+     "Eye, nose, mouth widths measured and compared"
+    ],
+    "answerIndex": 0,
+    "explanation": "Simplified flat facets, front, side, top, and jaw planes, that explain how light changes across the head before curves are refined.",
+    "sourceRefs": [
+     {
+      "source": "bridgman-1920",
+      "locator": "planes of the head"
+     }
+    ]
+   },
+   {
     "question": "Which statement best describes brow, nose, chin divisions?",
     "options": [
+     "Face thirds checked against the individual subject",
      "Recorded comparisons testing resemblance numerically",
      "Eye, nose, mouth widths measured and compared",
-     "Face thirds checked against the individual subject",
      "Lit planes and shadow modeled after placement"
     ],
-    "answerIndex": 2,
+    "answerIndex": 0,
     "explanation": "The face is often divided into roughly equal thirds, hairline to brow, brow to nose base, nose base to chin, checked against the individual subject.",
     "sourceRefs": [
      {
@@ -4341,19 +8044,36 @@ export const SECTION_10_UNITS: ArtUnit[] = [
     ]
    },
    {
-    "question": "Which statement best describes eye construction?",
+    "question": "A learner asks about cranial mass. Which answer is correct?",
     "options": [
-     "Top, side, underside planes meeting at tip",
-     "Sphere in a socket, lids wrapping the form",
-     "Lips wrapping the curved arch of the teeth",
-     "Ear between brow line and nose-base level"
+     "Large skull volume drawn before any features",
+     "Eye, nose, mouth widths measured and compared",
+     "Flat facets explaining light across the head",
+     "Lit planes and shadow modeled after placement"
     ],
-    "answerIndex": 1,
-    "explanation": "The eye is a sphere set in a socket with lids wrapping it; drawing the almond symbol flat on the face destroys both form and likeness.",
+    "answerIndex": 0,
+    "explanation": "The large rounded volume of the skull behind and above the face, drawn first so features have a structure to sit on.",
     "sourceRefs": [
      {
-      "source": "bridgman-1920",
-      "locator": "construction of the eye"
+      "source": "bammes-2017",
+      "locator": "head construction and proportions"
+     }
+    ]
+   },
+   {
+    "question": "In practice, eye line position refers to what?",
+    "options": [
+     "Top, side, underside planes meeting at tip",
+     "Eyes near the midpoint of crown and chin",
+     "Ear between brow line and nose-base level",
+     "Sphere in a socket, lids wrapping the form"
+    ],
+    "answerIndex": 1,
+    "explanation": "In an average adult head the eyes sit near the vertical midpoint between crown and chin; the measured position for your subject replaces the average.",
+    "sourceRefs": [
+     {
+      "source": "bammes-2017",
+      "locator": "facial proportions"
      }
     ]
    }
@@ -4431,7 +8151,468 @@ export const SECTION_10_UNITS: ArtUnit[] = [
     "Slide: full step sequence at bench scale. Spoken point: stage order, tool angle, and material state at each decision point.",
     "Slide: common failure beside a corrected version. Spoken point: name the variable that changed, not a general judgment of quality.",
     "Slide: deterministic self-check overlay or measure. Spoken point: how to run the check and record the resulting number.",
+    "Slide: Head reduced to masses and measured divisions, questions pinned to each part — interrogating the scaffold before features arrive",
+    "Slide: A polished average head beside a measured individual one — separating the two ways a likeness fails",
+    "Slide: Three-column likeness table with the largest gap highlighted — choosing, measuring and correcting five ratios",
+    "Slide: Head planes and ear placement diagrams each linked to a cited passage — general guidance versus your own measurements",
+    "Slide: Mirror view and photograph view shown as reversed partners — holding one reference and one pose through the checks",
     "Slide: rubric levels with exemplars. Spoken point: place your work by observable evidence and choose one revision."
+   ],
+   "deepScript": [
+    {
+     "beat": "Slide: unit title and outcome. Spoken point: Construct the head (planes, features) and draw a portrait from mirror or photo with measured likeness checks.",
+     "narration": "This lecture is about Portrait & head construction. By the end, you should be able to do this: construct the head (planes, features) and draw a portrait from mirror or photo with measured likeness checks. A portrait fails in two different ways. It can be a well-drawn head that resembles nobody, or a list of correctly copied features floating on a head with no structure. Construction prevents both. Look at the image on screen: block cranial mass and face plane; mark thirds, then Place eye line, nose base, mouth, chin by measurement, then Construct; describe what you actually see before you interpret it. Safety comes first in the studio: substitute a safer material where you can, then control dust and fumes with ventilation, wear the protective equipment the label calls for, dispose of waste as directed, and keep materials away from food, children, and pets. Consider the audience this was made for, and what that audience already knew, feared, or wanted to be told.",
+     "slideTitle": "Portrait & head construction",
+     "slideBullets": [
+      "Cranial mass",
+      "What is cranial mass?",
+      "The head as planes"
+     ],
+     "sourceRefs": [
+      {
+       "source": "bammes-2017",
+       "locator": "head construction and proportions"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: workspace and materials tiers. Spoken point: safe setup by substitution first, then the Standard-tier option.",
+     "narration": "Now to The head as planes. Cranial mass: The large rounded volume of the skull behind and above the face, drawn first so features have a structure to sit on. One check to keep in mind: What is head planes? Simplified flat facets, front, side, top, and jaw planes, that explain how light changes across the head before curves are refined. The head is first a large form: a cranium like a rounded box, a face plane, sides that turn away, and a jaw. Distinguish a surviving example from a typical one; survival is itself a filter, and it is rarely neutral.",
+     "slideTitle": "The head as planes",
+     "slideBullets": [
+      "Cranial mass",
+      "What is head planes?",
+      "The head as planes"
+     ],
+     "sourceRefs": [
+      {
+       "source": "bammes-2017",
+       "locator": "head construction and proportions"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: exemplar image. Spoken point: A drawn head whose planes and feature placement can be measured under the modeling.",
+     "narration": "Stay with The head as planes for a moment. Head planes: Simplified flat facets, front, side, top, and jaw planes, that explain how light changes across the head before curves are refined. One check to keep in mind: What is eye line position? In an average adult head the eyes sit near the vertical midpoint between crown and chin; the measured position for your subject replaces the average. One more check to keep in mind: The large rounded volume of the skull behind and above the face, drawn first so features have a structure to sit on. Work from the large relationships to the small ones, and step back often enough that the whole stays in charge of the parts.",
+     "slideTitle": "The head as planes",
+     "slideBullets": [
+      "Head planes",
+      "What is eye line position?",
+      "The head as planes"
+     ],
+     "sourceRefs": [
+      {
+       "source": "bridgman-1920",
+       "locator": "planes of the head"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: The head as planes diagram. Spoken point: The large rounded volume of the skull behind and above the face, drawn first so features have a structure to sit on.",
+     "narration": "The next step is The head as planes. Nose as planes: The nose is modeled as top, side, and underside planes meeting at the tip, with nostrils placed on the underside plane. One check to keep in mind: What is mouth and teeth curve? Lips wrap around the curved dental arch, so the mouth line curves and the corners sit back from the center. You will draw yourself from a mirror or a photograph you took, which avoids any need for a sitter and lets you measure honestly. Look at the image on screen: public-domain portrait drawing with visible construction, such as a Renaissance or academic head study, presented in a sober academic frame; describe what you actually see before you interpret it. Make the test strip, the thumbnail, or the trial patch first; cheap failures on scrap are how expensive surfaces survive.",
+     "slideTitle": "The head as planes",
+     "slideBullets": [
+      "Nose as planes",
+      "What is mouth and teeth curve?",
+      "The head as planes"
+     ],
+     "sourceRefs": [
+      {
+       "source": "bridgman-1920",
+       "locator": "construction of the nose"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: worked example for the head as planes. Spoken point: Simplified flat facets, front, side, top, and jaw planes, that explain how light changes across the head before curves are refined.",
+     "narration": "Turn to Feature placement by measurement and slow down. Feature unit: Comparisons such as eye width against nose width and mouth width, measured on the subject rather than assumed from a formula. One check to keep in mind: What is brow, nose, chin divisions? The face is often divided into roughly equal thirds, hairline to brow, brow to nose base, nose base to chin, checked against the individual subject. Follow the money, the labour, and the maintenance, because all three leave traces that formal analysis alone will miss.",
+     "slideTitle": "Feature placement by measurement",
+     "slideBullets": [
+      "Feature unit",
+      "What is brow, nose, chin divisions?",
+      "Feature placement by measurement"
+     ],
+     "sourceRefs": [
+      {
+       "source": "bammes-2017",
+       "locator": "proportions of the features"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Feature placement by measurement diagram. Spoken point: Comparisons such as eye width against nose width and mouth width, measured on the subject rather than assumed from a formula.",
+     "narration": "Now to Feature placement by measurement. Brow, nose, chin divisions: The face is often divided into roughly equal thirds, hairline to brow, brow to nose base, nose base to chin, checked against the individual subject. One check to keep in mind: What is eye construction? The eye is a sphere set in a socket with lids wrapping it; drawing the almond symbol flat on the face destroys both form and likeness. This unit builds the head from planes, places the features by measurement, and only then models light across the form. One more check to keep in mind: Simplified flat facets, front, side, top, and jaw planes, that explain how light changes across the head before curves are refined. Check the term against its opposite: if everything counts as an example, the term has stopped doing work.",
+     "slideTitle": "Feature placement by measurement",
+     "slideBullets": [
+      "Brow, nose, chin divisions",
+      "What is eye construction?",
+      "Feature placement by measurement"
+     ],
+     "sourceRefs": [
+      {
+       "source": "bammes-2017",
+       "locator": "division of the face"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: worked example for feature placement by measurement. Spoken point: The face is often divided into roughly equal thirds, hairline to brow, brow to nose base, nose base to chin, checked against the individual subject.",
+     "narration": "Stay with Feature placement by measurement for a moment. Eye line position: In an average adult head the eyes sit near the vertical midpoint between crown and chin; the measured position for your subject replaces the average. One check to keep in mind: What is feature unit? Comparisons such as eye width against nose width and mouth width, measured on the subject rather than assumed from a formula. Features sit on that form at measured heights, and their sizes are compared with each other rather than drawn from symbols, because the symbol for an eye or a mouth is exactly what destroys likeness. Look at the image on screen: head as cranial mass plus face plane, thirds divisions, eye line, ear placement, feature-width comparisons; describe what you actually see before you interpret it. Ask what a sceptic would demand next, and whether the material in this unit can supply it or honestly cannot.",
+     "slideTitle": "Feature placement by measurement",
+     "slideBullets": [
+      "Eye line position",
+      "What is feature unit?",
+      "Feature placement by measurement"
+     ],
+     "sourceRefs": [
+      {
+       "source": "bammes-2017",
+       "locator": "facial proportions"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Modeling light on the head diagram. Spoken point: The nose is modeled as top, side, and underside planes meeting at the tip, with nostrils placed on the underside plane.",
+     "narration": "The next step is Modeling light on the head. Eye construction: The eye is a sphere set in a socket with lids wrapping it; drawing the almond symbol flat on the face destroys both form and likeness. One check to keep in mind: What is nose as planes? The nose is modeled as top, side, and underside planes meeting at the tip, with nostrils placed on the underside plane. Revisit the opening question with this point in hand, and see whether your first answer still stands.",
+     "slideTitle": "Modeling light on the head",
+     "slideBullets": [
+      "Eye construction",
+      "What is nose as planes?",
+      "Modeling light on the head"
+     ],
+     "sourceRefs": [
+      {
+       "source": "bridgman-1920",
+       "locator": "construction of the eye"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: worked example for modeling light on the head. Spoken point: Lips wrap around the curved dental arch, so the mouth line curves and the corners sit back from the center.",
+     "narration": "Turn to Modeling light on the head and slow down. Mouth and teeth curve: Lips wrap around the curved dental arch, so the mouth line curves and the corners sit back from the center. One check to keep in mind: What is cranial mass? The large rounded volume of the skull behind and above the face, drawn first so features have a structure to sit on. One more check to keep in mind: In an average adult head the eyes sit near the vertical midpoint between crown and chin; the measured position for your subject replaces the average. Look at the edges and the back, not only the celebrated front; makers often reveal their priorities where they expect no audience.",
+     "slideTitle": "Modeling light on the head",
+     "slideBullets": [
+      "Mouth and teeth curve",
+      "What is cranial mass?",
+      "Modeling light on the head"
+     ],
+     "sourceRefs": [
+      {
+       "source": "bammes-2017",
+       "locator": "mouth and lips"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Likeness as measured ratios diagram. Spoken point: One light source creates a readable pattern of lit planes, halftones, and shadow across the head, modeled after placement is correct.",
+     "narration": "Now to Modeling light on the head. Light on the head: One light source creates a readable pattern of lit planes, halftones, and shadow across the head, modeled after placement is correct. The useful question is not whether this sounds plausible, but what you would expect to see if it were true, and what would count against it.",
+     "slideTitle": "Modeling light on the head",
+     "slideBullets": [
+      "Light on the head",
+      "What is eye line position?",
+      "Modeling light on the head"
+     ],
+     "sourceRefs": [
+      {
+       "source": "betti-sale-2011",
+       "locator": "portrait drawing and value"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: worked example for likeness as measured ratios. Spoken point: Recorded comparisons, such as inter-eye distance against eye width, that test resemblance numerically instead of by hopeful impression.",
+     "narration": "Stay with Likeness as measured ratios for a moment. Likeness ratios: Recorded comparisons, such as inter-eye distance against eye width, that test resemblance numerically instead of by hopeful impression. Historical portrait drawings in the public domain show the same construction under the finish, and are studied here as sober academic exemplars. One more check to keep in mind: Comparisons such as eye width against nose width and mouth width, measured on the subject rather than assumed from a formula. Compare this with the previous point: the contrast, not either point alone, is what sharpens your judgement here.",
+     "slideTitle": "Likeness as measured ratios",
+     "slideBullets": [
+      "Likeness ratios",
+      "What is feature unit?",
+      "Likeness as measured ratios"
+     ],
+     "sourceRefs": [
+      {
+       "source": "betti-sale-2011",
+       "locator": "measuring for likeness"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: full step sequence at bench scale. Spoken point: stage order, tool angle, and material state at each decision point.",
+     "narration": "The next step is Likeness as measured ratios. Ear placement: The ear sits between brow line and nose-base line in a level head, a placement check that catches many profile errors. Likeness checks are ratios: eye line to chin against eye line to crown, nose width against mouth width, and similar comparisons recorded as numbers. Hold that claim up against the example in front of you, and name the exact feature that supports it before you move on.",
+     "slideTitle": "Likeness as measured ratios",
+     "slideBullets": [
+      "Ear placement",
+      "What is head planes?",
+      "Likeness as measured ratios"
+     ],
+     "sourceRefs": [
+      {
+       "source": "bammes-2017",
+       "locator": "ear position"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: common failure beside a corrected version. Spoken point: name the variable that changed, not a general judgment of quality.",
+     "narration": "Turn to Likeness as measured ratios and slow down. Mirror reversal: A mirror portrait reverses left and right; noting the reversal prevents confusion when comparing the drawing with photographs. Judge the result by observable evidence in the work itself, then choose exactly one revision rather than starting over.",
+     "slideTitle": "Likeness as measured ratios",
+     "slideBullets": [
+      "Mirror reversal",
+      "What is brow, nose, chin divisions?",
+      "Likeness as measured ratios"
+     ],
+     "sourceRefs": [
+      {
+       "source": "betti-sale-2011",
+       "locator": "self-portrait from a mirror"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: deterministic self-check overlay or measure. Spoken point: how to run the check and record the resulting number.",
+     "narration": "Now to Likeness as measured ratios. When something looks wrong, name the variable you will change next, such as size, angle, value, or edge, rather than erasing everything and starting again. Say it back in plain words, without the technical term, and check that the meaning survives the translation.",
+     "slideTitle": "Likeness as measured ratios",
+     "slideBullets": [
+      "Mirror reversal",
+      "What is eye construction?",
+      "Likeness as measured ratios"
+     ],
+     "sourceRefs": [
+      {
+       "source": "betti-sale-2011",
+       "locator": "self-portrait from a mirror"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Head reduced to masses and measured divisions, questions pinned to each part — interrogating the scaffold before features arrive",
+     "narration": "Look at the scaffold with the head reduced to masses and divisions. Before any feature appears, you can already ask useful questions. Is there enough skull behind and above the face, or has the back of the head been shaved away? Where does the front plane turn into the side plane? Does the jaw read as its own surface? Then run down the divisions from hairline to chin and compare the three spaces on your subject, noting which is longest. Finally, wrap the features onto that structure: lids around a ball, a nose with an underside, lips following the curve beneath them. Each answer is something you can correct while the marks are still light.",
+     "slideTitle": "Questions for a bare scaffold",
+     "slideBullets": [
+      "Is there enough skull behind the face?",
+      "Find where front turns into side",
+      "Compare the three face divisions on your subject"
+     ],
+     "sourceRefs": [
+      {
+       "source": "bridgman-1920",
+       "locator": "planes of the head"
+      },
+      {
+       "source": "bammes-2017",
+       "locator": "head construction and proportions"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: A polished average head beside a measured individual one — separating the two ways a likeness fails",
+     "narration": "Suppose your drawing looks convincing, with smooth shading and a believable nose, yet a friend would not pick it out as you. Polish is not the evidence to trust. The likely trap is that an average crept in. Eyes placed exactly halfway because that is the rule, or thirds made perfectly equal, describe a typical head. Use those guides to ask where to look, then let your measurement overrule them. If your chin section is longer than the others, draw it longer. The opposite failure has a different cure: features copied carefully but drifting on a shapeless oval need the cranium and side planes rebuilt, not sharper eyelashes.",
+     "slideTitle": "When the average takes over",
+     "slideBullets": [
+      "Smooth shading does not prove resemblance",
+      "Measured positions overrule halfway and thirds guides",
+      "Drifting features need the cranium and planes rebuilt"
+     ],
+     "sourceRefs": [
+      {
+       "source": "bammes-2017",
+       "locator": "facial proportions"
+      },
+      {
+       "source": "betti-sale-2011",
+       "locator": "measuring for likeness"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Three-column likeness table with the largest gap highlighted — choosing, measuring and correcting five ratios",
+     "narration": "Set up your likeness table before the portrait is finished, with three columns: the comparison, the figure from your subject, and the figure from your drawing. Choose five that test different things. Crown to eye line against eye line to chin checks height. Nose width against mouth width, and eye width against the space between the eyes, check spacing. Add two of your own. Take both sets of numbers the same way. Then find the largest gap and change only that. Measure again afterward, because moving a mouth or widening a nose can disturb a neighboring ratio. At least four of five should land within seven percent.",
+     "slideTitle": "A table that directs corrections",
+     "slideBullets": [
+      "Pick five ratios testing height and spacing",
+      "Fix only the largest gap, then remeasure",
+      "Four of five within seven percent"
+     ],
+     "sourceRefs": [
+      {
+       "source": "betti-sale-2011",
+       "locator": "measuring for likeness"
+      },
+      {
+       "source": "bammes-2017",
+       "locator": "proportions of the features"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Head planes and ear placement diagrams each linked to a cited passage — general guidance versus your own measurements",
+     "narration": "Different claims call for different places to check them. For the idea that flat facets explain changing light, go to the cited passage on planes of the head, and see whether it separates front, side, top and jaw in a way you can find on your own face. For ear position, the relevant passage should relate the ear to the brow and nose base in a level head. A tilted head would not be a fair counterexample. Neither passage can say where your ears actually sit. That is settled by the marks you measure, and if they disagree with the general guide, record the difference instead of forcing a match.",
+     "slideTitle": "Guide on paper, ear in mirror",
+     "slideBullets": [
+      "Planes passage should match facets you can find",
+      "Ear guideline assumes a level head",
+      "Record differences rather than forcing a match"
+     ],
+     "sourceRefs": [
+      {
+       "source": "bridgman-1920",
+       "locator": "planes of the head"
+      },
+      {
+       "source": "bammes-2017",
+       "locator": "ear position"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Mirror view and photograph view shown as reversed partners — holding one reference and one pose through the checks",
+     "narration": "Decide early whether the mirror or the photograph is your reference, and stay with it through the ratio checks. They will not present you the same way round. A mark near your left cheek can seem to belong to the other side when you switch, and you may correct something that was never wrong. Write the source on the page. With a mirror, also return your head to the same position after each glance down. A small tilt changes how far apart the eye line and chin appear. If two measurements of the same ratio disagree, check your pose before you touch the drawing.",
+     "slideTitle": "One reference, one pose",
+     "slideBullets": [
+      "Label the page with mirror or photograph",
+      "Switching sources can trigger false corrections",
+      "Check head position when repeat measurements disagree"
+     ],
+     "sourceRefs": [
+      {
+       "source": "betti-sale-2011",
+       "locator": "self-portrait from a mirror"
+      },
+      {
+       "source": "betti-sale-2011",
+       "locator": "measuring for likeness"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: rubric levels with exemplars. Spoken point: place your work by observable evidence and choose one revision.",
+     "narration": "Bring the threads together before you practise. A short written note after each session, naming one observation and one next correction, turns practice into a sequence you can improve. Your practice task is this: draw a self-portrait from mirror or your own photograph: construction scaffold first, features placed by measurement, one-light modeling, and at least five likeness ratios recorded and checked. Materials — Minimal tier: mirror or phone photo. Standard tier: mirror or phone photo, toned paper. Judge the attempt against these tests: construction first: stage record shows mass and planes before features — secure when that evidence is visible on the page or in the stage record; if it is not, revise one named variable and record the change; placement: eye line, thirds, and ear position match measured values within tolerance — secure when that evidence is visible on the page or in the stage record; if it is not, revise one named variable and record the change; feature form: eyes, nose, and mouth are modeled as forms, not flat symbols — secure when that evidence is visible on the page or in the stage record; if it is not, revise one named variable and record the change.",
+     "slideTitle": "Practice and judgement",
+     "slideBullets": [
+      "Draw a self-portrait from mirror or your own photograph",
+      "What is mouth and teeth curve?",
+      "Practice and judgement"
+     ],
+     "sourceRefs": [
+      {
+       "source": "betti-sale-2011",
+       "locator": "self-portrait from a mirror"
+      }
+     ]
+    }
+   ],
+   "shortScript": [
+    {
+     "beat": "Slide: unit title and finished exemplar. Spoken point: Construct the head (planes, features) and draw a portrait from mirror or photo with measured likeness checks.",
+     "narration": "In short, this unit asks you to do one thing well: construct the head (planes, features) and draw a portrait from mirror or photo with measured likeness checks. A portrait fails in two different ways. It can be a well-drawn head that resembles nobody, or a list of correctly copied features floating on a head with no structure. Construction prevents both. Safety comes first in the studio: substitute a safer material where you can, then control dust and fumes with ventilation, wear the protective equipment the label calls for, dispose of waste as directed, and keep materials away from food, children, and pets.",
+     "slideTitle": "Portrait & head construction",
+     "slideBullets": [
+      "Cranial mass",
+      "What is cranial mass?",
+      "The head as planes"
+     ],
+     "sourceRefs": [
+      {
+       "source": "bammes-2017",
+       "locator": "head construction and proportions"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: materials in Minimal and Standard tiers. Spoken point: substitution-first setup, with the safety note for this unit.",
+     "narration": "First, The head as planes. Cranial mass: The large rounded volume of the skull behind and above the face, drawn first so features have a structure to sit on. Head planes: Simplified flat facets, front, side, top, and jaw planes, that explain how light changes across the head before curves are refined. One check to keep in mind: What is cranial mass? The large rounded volume of the skull behind and above the face, drawn first so features have a structure to sit on. The head is first a large form: a cranium like a rounded box, a face plane, sides that turn away, and a jaw. Make the test strip, the thumbnail, or the trial patch first; cheap failures on scrap are how expensive surfaces survive.",
+     "slideTitle": "The head as planes",
+     "slideBullets": [
+      "Cranial mass",
+      "What is cranial mass?",
+      "The head as planes"
+     ],
+     "sourceRefs": [
+      {
+       "source": "bammes-2017",
+       "locator": "head construction and proportions"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: exemplar image. Spoken point: A drawn head whose planes and feature placement can be measured under the modeling.",
+     "narration": "Next, The head as planes. Nose as planes: The nose is modeled as top, side, and underside planes meeting at the tip, with nostrils placed on the underside plane. Mouth and teeth curve: Lips wrap around the curved dental arch, so the mouth line curves and the corners sit back from the center. One check to keep in mind: What is feature unit? Comparisons such as eye width against nose width and mouth width, measured on the subject rather than assumed from a formula. The useful question is not whether this sounds plausible, but what you would expect to see if it were true, and what would count against it.",
+     "slideTitle": "The head as planes",
+     "slideBullets": [
+      "Nose as planes",
+      "What is feature unit?",
+      "The head as planes"
+     ],
+     "sourceRefs": [
+      {
+       "source": "bridgman-1920",
+       "locator": "construction of the nose"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: diagram for the head as planes. Spoken point: The large rounded volume of the skull behind and above the face, drawn first so features have a structure to sit on.",
+     "narration": "Next, Feature placement by measurement. Eye line position: In an average adult head the eyes sit near the vertical midpoint between crown and chin; the measured position for your subject replaces the average. One check to keep in mind: What is head planes? Simplified flat facets, front, side, top, and jaw planes, that explain how light changes across the head before curves are refined. Look at the edges and the back, not only the celebrated front; makers often reveal their priorities where they expect no audience.",
+     "slideTitle": "Feature placement by measurement",
+     "slideBullets": [
+      "Eye line position",
+      "What is head planes?",
+      "Feature placement by measurement"
+     ],
+     "sourceRefs": [
+      {
+       "source": "bammes-2017",
+       "locator": "facial proportions"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: step-sequence stages 1-3. Spoken point: the decisions made before detail begins.",
+     "narration": "Next, Modeling light on the head. Light on the head: One light source creates a readable pattern of lit planes, halftones, and shadow across the head, modeled after placement is correct. Likeness ratios: Recorded comparisons, such as inter-eye distance against eye width, that test resemblance numerically instead of by hopeful impression. One check to keep in mind: What is brow, nose, chin divisions? The face is often divided into roughly equal thirds, hairline to brow, brow to nose base, nose base to chin, checked against the individual subject. This unit builds the head from planes, places the features by measurement, and only then models light across the form. Compare this with the previous point: the contrast, not either point alone, is what sharpens your judgement here.",
+     "slideTitle": "Modeling light on the head",
+     "slideBullets": [
+      "Light on the head",
+      "What is brow, nose, chin divisions?",
+      "Modeling light on the head"
+     ],
+     "sourceRefs": [
+      {
+       "source": "betti-sale-2011",
+       "locator": "portrait drawing and value"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: step-sequence stages 4-6. Spoken point: how the work is checked and revised.",
+     "narration": "Next, Likeness as measured ratios. Feature unit: Comparisons such as eye width against nose width and mouth width, measured on the subject rather than assumed from a formula. Brow, nose, chin divisions: The face is often divided into roughly equal thirds, hairline to brow, brow to nose base, nose base to chin, checked against the individual subject. One check to keep in mind: What is eye line position? In an average adult head the eyes sit near the vertical midpoint between crown and chin; the measured position for your subject replaces the average. Features sit on that form at measured heights, and their sizes are compared with each other rather than drawn from symbols, because the symbol for an eye or a mouth is exactly what destroys likeness. Hold that claim up against the example in front of you, and name the exact feature that supports it before you move on.",
+     "slideTitle": "Likeness as measured ratios",
+     "slideBullets": [
+      "Feature unit",
+      "What is eye line position?",
+      "Likeness as measured ratios"
+     ],
+     "sourceRefs": [
+      {
+       "source": "bammes-2017",
+       "locator": "proportions of the features"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: rubric and self-checks. Spoken point: judge control of the named variables, record evidence, and set one revision target.",
+     "narration": "Close with practice, not with summary alone. Your task: draw a self-portrait from mirror or your own photograph: construction scaffold first, features placed by measurement, one-light modeling, and at least five likeness ratios recorded and checked. Materials — Minimal tier: mirror or phone photo. Standard tier: mirror or phone photo, toned paper. Check yourself against this standard: construction first: stage record shows mass and planes before features — secure when that evidence is visible on the page or in the stage record; if it is not, revise one named variable and record the change; placement: eye line, thirds, and ear position match measured values within tolerance — secure when that evidence is visible on the page or in the stage record; if it is not, revise one named variable and record the change. And the safety rule still applies: use your own mirror image or photograph, or a sitter who has consented to be drawn and photographed.",
+     "slideTitle": "Practice and judgement",
+     "slideBullets": [
+      "Draw a self-portrait from mirror or your own photograph",
+      "What is mouth and teeth curve?",
+      "Practice and judgement"
+     ],
+     "sourceRefs": [
+      {
+       "source": "betti-sale-2011",
+       "locator": "self-portrait from a mirror"
+      }
+     ]
+    }
    ]
   },
   "coverage": [
@@ -4439,42 +8620,42 @@ export const SECTION_10_UNITS: ArtUnit[] = [
     "claim": "Cranial mass: The large rounded volume of the skull behind and above the face, drawn first so features have a structure to sit on.",
     "assessedBy": [
      "card-0",
-     "quiz-0"
+     "quiz:4"
     ]
    },
    {
     "claim": "Head planes: Simplified flat facets, front, side, top, and jaw planes, that explain how light changes across the head before curves are refined.",
     "assessedBy": [
      "card-1",
-     "quiz-1"
+     "quiz:2"
     ]
    },
    {
     "claim": "Eye line position: In an average adult head the eyes sit near the vertical midpoint between crown and chin; the measured position for your subject replaces the average.",
     "assessedBy": [
      "card-2",
-     "quiz-2"
+     "quiz:5"
     ]
    },
    {
     "claim": "Feature unit: Comparisons such as eye width against nose width and mouth width, measured on the subject rather than assumed from a formula.",
     "assessedBy": [
      "card-3",
-     "quiz-3"
+     "quiz:1"
     ]
    },
    {
     "claim": "Brow, nose, chin divisions: The face is often divided into roughly equal thirds, hairline to brow, brow to nose base, nose base to chin, checked against the individual subject.",
     "assessedBy": [
      "card-4",
-     "quiz-4"
+     "quiz:3"
     ]
    },
    {
     "claim": "Eye construction: The eye is a sphere set in a socket with lids wrapping it; drawing the almond symbol flat on the face destroys both form and likeness.",
     "assessedBy": [
      "card-5",
-     "quiz-5"
+     "quiz:0"
     ]
    },
    {
@@ -4511,7 +8692,7 @@ export const SECTION_10_UNITS: ArtUnit[] = [
   ],
   "prerequisiteNote": "",
   "outcome": "Construct the figure from skeletal and muscle landmarks in standing and seated poses, using photo or sculpture reference with no life model required.",
-  "entry": "The figure is the hardest common subject because it moves, balances, and hides its structure under skin and clothing. Anatomy for artists is not medical anatomy. It is a short list of landmarks you can see or feel, the bony points at shoulder, elbow, wrist, pelvis, knee, and ankle, plus the large muscle masses that explain the surface between them. Construction turns that list into a drawable scaffold: a ribcage mass and a pelvis mass that tilt against each other, limbs as tapered cylinders hinged at joints, and a head placed by measurement. Bridgman's constructive anatomy and Bammes's systematic guide both teach this scaffold, and public-domain plates and classical sculpture photographs provide sober academic reference without any life model. This unit builds standing and seated figures from photographs or sculpture images, checks proportions in head-units, and tests balance by dropping a vertical line from the pit of the neck. Clothing is drawn over the construction, so folds later have a body to explain them. A short written note after each session, naming one observation and one next correction, turns practice into a sequence you can improve. Keep the first attempts. They are evidence of what your eye noticed and what it missed, and comparing them later shows progress more honestly than memory does.",
+  "entry": "The figure is the hardest common subject because it moves, balances, and hides its structure under skin and clothing. Anatomy for artists is not medical anatomy. It is a short list of landmarks you can see or feel, the bony points at shoulder, elbow, wrist, pelvis, knee, and ankle, plus the large muscle masses that explain the surface between them. Construction turns that list into a drawable scaffold: a ribcage mass and a pelvis mass that tilt against each other, limbs as tapered cylinders hinged at joints, and a head placed by measurement. Bridgman's constructive anatomy and Bammes's systematic guide both teach this scaffold, and public-domain plates and classical sculpture photographs provide sober academic reference without any life model. This unit builds standing and seated figures from photographs or sculpture images, checks proportions in head-units, and tests balance by dropping a vertical line from the pit of the neck. Clothing is drawn over the construction, so folds later have a body to explain them. Close by recording which error you caught first, and how you caught it. Keep the first attempts. They are evidence of what your eye noticed and what it missed, and comparing them later shows progress more honestly than memory does.",
   "study": [
    {
     "heading": "Landmarks you can see",
@@ -4526,20 +8707,20 @@ export const SECTION_10_UNITS: ArtUnit[] = [
       ]
      },
      {
-      "text": "Ribcage and pelvis masses: The two large volumes of the torso, which tilt and twist against each other and explain most of a pose's action.",
+      "text": "Academic exemplar framing: Historical figure studies and classical sculpture are studied as construction evidence in a sober academic frame, with clothed and draped references always acceptable.",
       "sourceRefs": [
        {
         "source": "bridgman-1920",
-        "locator": "construction of the torso"
+        "locator": "figure plates as construction exemplars"
        }
       ]
      },
      {
-      "text": "Contrapposto: A standing pose with weight on one leg, so pelvis and shoulders tilt in opposite directions, a balance pattern in classical sculpture.",
+      "text": "Seated construction: In seated poses the pelvis tilts, thigh cylinders project toward the viewer, and foreshortening is solved by the scaffold before clothing.",
       "sourceRefs": [
        {
         "source": "bammes-2017",
-        "locator": "standing pose and balance"
+        "locator": "seated figure"
        }
       ]
      }
@@ -4549,7 +8730,16 @@ export const SECTION_10_UNITS: ArtUnit[] = [
     "heading": "Ribcage, pelvis, and balance",
     "bullets": [
      {
-      "text": "Balance line: A vertical dropped from the pit of the neck; in a stable standing pose it falls within the base of support between the feet.",
+      "text": "Ribcage and pelvis masses: The two large volumes of the torso, which tilt and twist against each other and explain most of a pose's action.",
+      "sourceRefs": [
+       {
+        "source": "bridgman-1920",
+        "locator": "construction of the torso"
+       }
+      ]
+     },
+     {
+      "text": "Balance line: A vertical dropped from the pit of the neck is a rough drawing comparison tool, not the body's center of mass; static balance depends on the projected combined center of mass falling within the base of support, and a leaning upper body can be offset by shifting other masses.",
       "sourceRefs": [
        {
         "source": "bammes-2017",
@@ -4558,20 +8748,11 @@ export const SECTION_10_UNITS: ArtUnit[] = [
       ]
      },
      {
-      "text": "Head-unit proportion: Measuring figure height in head lengths, about seven and a half to eight in an average adult, checked against the individual reference.",
+      "text": "Contrapposto: A standing pose with weight on one leg, so pelvis and shoulders tilt in opposite directions, a balance pattern in classical sculpture.",
       "sourceRefs": [
        {
         "source": "bammes-2017",
-        "locator": "proportions of the figure"
-       }
-      ]
-     },
-     {
-      "text": "Limb cylinders: Upper and lower arm and leg drawn as tapered cylinders hinged at elbow and knee, with muscle masses added on the scaffold.",
-      "sourceRefs": [
-       {
-        "source": "bridgman-1920",
-        "locator": "construction of limbs"
+        "locator": "standing pose and balance"
        }
       ]
      }
@@ -4599,11 +8780,11 @@ export const SECTION_10_UNITS: ArtUnit[] = [
       ]
      },
      {
-      "text": "Hands and feet as blocks: Hands and feet are first wedge and block forms with measured proportions; fingers and toes are added on that structure, never first.",
+      "text": "Limb cylinders: Upper and lower arm and leg drawn as tapered cylinders hinged at elbow and knee, with muscle masses added on the scaffold.",
       "sourceRefs": [
        {
         "source": "bridgman-1920",
-        "locator": "construction of hands and feet"
+        "locator": "construction of limbs"
        }
       ]
      }
@@ -4613,11 +8794,11 @@ export const SECTION_10_UNITS: ArtUnit[] = [
     "heading": "Proportion in head-units",
     "bullets": [
      {
-      "text": "Seated construction: In seated poses the pelvis tilts, thigh cylinders project toward the viewer, and foreshortening is solved by the scaffold before clothing.",
+      "text": "Head-unit proportion: Measuring figure height in head lengths, about seven and a half to eight in an average adult, checked against the individual reference.",
       "sourceRefs": [
        {
         "source": "bammes-2017",
-        "locator": "seated figure"
+        "locator": "proportions of the figure"
        }
       ]
      },
@@ -4631,11 +8812,11 @@ export const SECTION_10_UNITS: ArtUnit[] = [
       ]
      },
      {
-      "text": "Academic exemplar framing: Historical figure studies and classical sculpture are studied as construction evidence in a sober academic frame, with clothed and draped references always acceptable.",
+      "text": "Hands and feet as blocks: Hands and feet are first wedge and block forms with measured proportions; fingers and toes are added on that structure, never first.",
       "sourceRefs": [
        {
         "source": "bridgman-1920",
-        "locator": "figure plates as construction exemplars"
+        "locator": "construction of hands and feet"
        }
       ]
      }
@@ -4703,7 +8884,7 @@ export const SECTION_10_UNITS: ArtUnit[] = [
    },
    {
     "front": "What is balance line in this unit?",
-    "back": "A vertical dropped from the pit of the neck; in a stable standing pose it falls within the base of support between the feet.",
+    "back": "A vertical dropped from the pit of the neck is a rough drawing comparison tool, not the body's center of mass; static balance depends on the projected combined center of mass falling within the base of support, and a leaning upper body can be offset by shifting other masses.",
     "sourceRefs": [
      {
       "source": "bammes-2017",
@@ -4754,82 +8935,14 @@ export const SECTION_10_UNITS: ArtUnit[] = [
   ],
   "quiz": [
    {
-    "question": "Which statement best describes bony landmarks?",
+    "question": "What does head-unit proportion mean in this unit?",
     "options": [
-     "Large surface muscles changing shape in action",
-     "Pelvis tilt and projecting thighs solved first",
-     "Weight on one leg, pelvis and shoulders tilting",
-     "Bone points near skin used as fixed references"
-    ],
-    "answerIndex": 3,
-    "explanation": "Points where bone lies near the skin, such as collarbones, elbows, kneecaps, and ankle bones, used as fixed references in construction.",
-    "sourceRefs": [
-     {
-      "source": "bammes-2017",
-      "locator": "skeletal landmarks for artists"
-     }
-    ]
-   },
-   {
-    "question": "Which statement best describes ribcage and pelvis masses?",
-    "options": [
-     "Wedge and block forms before fingers or toes",
-     "Hinges bending in one direction within limits",
-     "Two torso volumes tilting against each other",
-     "Figure height counted in head lengths total"
-    ],
-    "answerIndex": 2,
-    "explanation": "The two large volumes of the torso, which tilt and twist against each other and explain most of a pose's action.",
-    "sourceRefs": [
-     {
-      "source": "bridgman-1920",
-      "locator": "construction of the torso"
-     }
-    ]
-   },
-   {
-    "question": "Which statement best describes contrapposto?",
-    "options": [
-     "Historical studies as sober construction evidence",
-     "Weight on one leg, pelvis and shoulders tilting",
-     "Photo reference measured, distortion checked first",
-     "Bone points near skin used as fixed references"
-    ],
-    "answerIndex": 1,
-    "explanation": "A standing pose with weight on one leg, so pelvis and shoulders tilt in opposite directions, a balance pattern in classical sculpture.",
-    "sourceRefs": [
-     {
-      "source": "bammes-2017",
-      "locator": "standing pose and balance"
-     }
-    ]
-   },
-   {
-    "question": "Which statement best describes balance line?",
-    "options": [
-     "Vertical from neck falling within the feet",
-     "Tapered cylinders hinged at elbow and knee",
      "Figure height counted in head lengths total",
+     "Wedge and block forms before fingers or toes",
+     "Projected combined center of mass within the base of support",
      "Two torso volumes tilting against each other"
     ],
     "answerIndex": 0,
-    "explanation": "A vertical dropped from the pit of the neck; in a stable standing pose it falls within the base of support between the feet.",
-    "sourceRefs": [
-     {
-      "source": "bammes-2017",
-      "locator": "balance and the plumb line"
-     }
-    ]
-   },
-   {
-    "question": "Which statement best describes head-unit proportion?",
-    "options": [
-     "Two torso volumes tilting against each other",
-     "Wedge and block forms before fingers or toes",
-     "Vertical from neck falling within the feet",
-     "Figure height counted in head lengths total"
-    ],
-    "answerIndex": 3,
     "explanation": "Measuring figure height in head lengths, about seven and a half to eight in an average adult, checked against the individual reference.",
     "sourceRefs": [
      {
@@ -4839,19 +8952,87 @@ export const SECTION_10_UNITS: ArtUnit[] = [
     ]
    },
    {
-    "question": "Which statement best describes limb cylinders?",
+    "question": "A learner asks about limb cylinders. Which answer is correct?",
     "options": [
-     "Vertical from neck falling within the feet",
+     "Projected combined center of mass within the base of support",
+     "Two torso volumes tilting against each other",
      "Figure height counted in head lengths total",
-     "Tapered cylinders hinged at elbow and knee",
-     "Two torso volumes tilting against each other"
+     "Tapered cylinders hinged at elbow and knee"
     ],
-    "answerIndex": 2,
+    "answerIndex": 3,
     "explanation": "Upper and lower arm and leg drawn as tapered cylinders hinged at elbow and knee, with muscle masses added on the scaffold.",
     "sourceRefs": [
      {
       "source": "bridgman-1920",
       "locator": "construction of limbs"
+     }
+    ]
+   },
+   {
+    "question": "Which description of contrapposto is accurate?",
+    "options": [
+     "Photo reference measured, distortion checked first",
+     "Historical studies as sober construction evidence",
+     "Bone points near skin used as fixed references",
+     "Weight on one leg, pelvis and shoulders tilting"
+    ],
+    "answerIndex": 3,
+    "explanation": "A standing pose with weight on one leg, so pelvis and shoulders tilt in opposite directions, a balance pattern in classical sculpture.",
+    "sourceRefs": [
+     {
+      "source": "bammes-2017",
+      "locator": "standing pose and balance"
+     }
+    ]
+   },
+   {
+    "question": "In practice, ribcage and pelvis masses refers to what?",
+    "options": [
+     "Hinges bending in one direction within limits",
+     "Two torso volumes tilting against each other",
+     "Wedge and block forms before fingers or toes",
+     "Figure height counted in head lengths total"
+    ],
+    "answerIndex": 1,
+    "explanation": "The two large volumes of the torso, which tilt and twist against each other and explain most of a pose's action.",
+    "sourceRefs": [
+     {
+      "source": "bridgman-1920",
+      "locator": "construction of the torso"
+     }
+    ]
+   },
+   {
+    "question": "Which statement best describes balance line?",
+    "options": [
+     "Projected combined center of mass within the base of support",
+     "Tapered cylinders hinged at elbow and knee for the works discussed",
+     "Figure height counted in head lengths total",
+     "Two torso volumes tilting against each other"
+    ],
+    "answerIndex": 0,
+    "explanation": "A vertical dropped from the pit of the neck is a rough drawing comparison tool, not the body's center of mass; static balance depends on the projected combined center of mass falling within the base of support, and a leaning upper body can be offset by shifting other masses.",
+    "sourceRefs": [
+     {
+      "source": "bammes-2017",
+      "locator": "balance and the plumb line"
+     }
+    ]
+   },
+   {
+    "question": "Which option correctly defines bony landmarks?",
+    "options": [
+     "Weight on one leg, pelvis and shoulders tilting",
+     "Bone points near skin used as fixed references",
+     "Large surface muscles changing shape in action",
+     "Pelvis tilt and projecting thighs solved first"
+    ],
+    "answerIndex": 1,
+    "explanation": "Points where bone lies near the skin, such as collarbones, elbows, kneecaps, and ankle bones, used as fixed references in construction.",
+    "sourceRefs": [
+     {
+      "source": "bammes-2017",
+      "locator": "skeletal landmarks for artists"
      }
     ]
    }
@@ -4920,7 +9101,7 @@ export const SECTION_10_UNITS: ArtUnit[] = [
     "Slide: exemplar image. Spoken point: A figure reduced to ribcage, pelvis, and limb masses with landmark points visible.",
     "Slide: Landmarks you can see diagram. Spoken point: Points where bone lies near the skin, such as collarbones, elbows, kneecaps, and ankle bones, used as fixed references in construction.",
     "Slide: worked example for landmarks you can see. Spoken point: The two large volumes of the torso, which tilt and twist against each other and explain most of a pose's action.",
-    "Slide: Ribcage, pelvis, and balance diagram. Spoken point: A vertical dropped from the pit of the neck; in a stable standing pose it falls within the base of support between the feet.",
+    "Slide: Ribcage, pelvis, and balance diagram. Spoken point: A vertical dropped from the pit of the neck is a rough drawing comparison tool, not the body's center of mass; static balance depends on the projected combined center of mass falling within the base of support, and a leaning upper body can be offset by shifting other masses.",
     "Slide: worked example for ribcage, pelvis, and balance. Spoken point: Measuring figure height in head lengths, about seven and a half to eight in an average adult, checked against the individual reference.",
     "Slide: Limbs as hinged masses diagram. Spoken point: Elbows and knees hinge mainly in one direction and shoulders and hips rotate within limits; impossible bends are a common drawing error.",
     "Slide: worked example for limbs as hinged masses. Spoken point: Large surface muscles, such as deltoid, biceps, quadriceps, and calf, drawn as masses that change shape when they contract.",
@@ -4929,7 +9110,464 @@ export const SECTION_10_UNITS: ArtUnit[] = [
     "Slide: full step sequence at bench scale. Spoken point: stage order, tool angle, and material state at each decision point.",
     "Slide: common failure beside a corrected version. Spoken point: name the variable that changed, not a general judgment of quality.",
     "Slide: deterministic self-check overlay or measure. Spoken point: how to run the check and record the resulting number.",
+    "Slide: Standing scaffold in head-units with a plumb line through the supporting foot — contrapposto reads as a chain of causes from the weighted leg upward",
+    "Slide: Scaffold with its vertical line falling outside both feet — an off-base line is either a drawing error or an instability you must note",
+    "Slide: Seated scaffold with thigh cylinders projecting forward — build outward from the tilted pelvis and let foreshortened thighs stay short",
+    "Slide: Head-unit ruler beside a photo reference and a drawing — an average range flags problems while only the reference settles this body",
+    "Slide: Figure reduced to masses with labeled landmark points — each landmark should fix something, and muscle masses need anchors",
     "Slide: rubric levels with exemplars. Spoken point: place your work by observable evidence and choose one revision."
+   ],
+   "deepScript": [
+    {
+     "beat": "Slide: unit title and outcome. Spoken point: Construct the figure from skeletal and muscle landmarks in standing and seated poses, using photo or sculpture reference with no life model required.",
+     "narration": "This lecture is about Figure: anatomy & construction. By the end, you should be able to do this: construct the figure from skeletal and muscle landmarks in standing and seated poses, using photo or sculpture reference with no life model required. The figure is the hardest common subject because it moves, balances, and hides its structure under skin and clothing. Anatomy for artists is not medical anatomy. It is a short list of landmarks you can see or feel, the bony points at shoulder, elbow, wrist, pelvis, knee, and ankle, plus the large muscle masses that explain the surface between them. Look at the image on screen: gesture and line of action from reference, then Block ribcage, pelvis, head; mark balance line, then Add limb cylinders at; describe what you actually see before you interpret it. Safety comes first in the studio: substitute a safer material where you can, then control dust and fumes with ventilation, wear the protective equipment the label calls for, dispose of waste as directed, and keep materials away from food, children, and pets. Look for the boundary case, the example that nearly breaks the rule, because that is where the rule shows what it really covers.",
+     "slideTitle": "Figure",
+     "slideBullets": [
+      "Bony landmarks",
+      "What is bony landmarks?",
+      "Landmarks you can see"
+     ],
+     "sourceRefs": [
+      {
+       "source": "bammes-2017",
+       "locator": "skeletal landmarks for artists"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: workspace and materials tiers. Spoken point: safe setup by substitution first, then the Standard-tier option.",
+     "narration": "Now to Landmarks you can see. Bony landmarks: Points where bone lies near the skin, such as collarbones, elbows, kneecaps, and ankle bones, used as fixed references in construction. One check to keep in mind: What is ribcage and pelvis masses? The two large volumes of the torso, which tilt and twist against each other and explain most of a pose's action. Construction turns that list into a drawable scaffold: a ribcage mass and a pelvis mass that tilt against each other, limbs as tapered cylinders hinged at joints, and a head placed by measurement. Separate what is observed from what is inferred; the observation can be checked by anyone, while the inference has to earn its keep.",
+     "slideTitle": "Landmarks you can see",
+     "slideBullets": [
+      "Bony landmarks",
+      "What is ribcage and pelvis masses?",
+      "Landmarks you can see"
+     ],
+     "sourceRefs": [
+      {
+       "source": "bammes-2017",
+       "locator": "skeletal landmarks for artists"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: exemplar image. Spoken point: A figure reduced to ribcage, pelvis, and limb masses with landmark points visible.",
+     "narration": "Stay with Landmarks you can see for a moment. Academic exemplar framing: Historical figure studies and classical sculpture are studied as construction evidence in a sober academic frame, with clothed and draped references always acceptable. Judge the result by observable evidence in the work itself, then choose exactly one revision rather than starting over.",
+     "slideTitle": "Landmarks you can see",
+     "slideBullets": [
+      "Academic exemplar framing",
+      "What is head-unit proportion?",
+      "Landmarks you can see"
+     ],
+     "sourceRefs": [
+      {
+       "source": "bridgman-1920",
+       "locator": "figure plates as construction exemplars"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Landmarks you can see diagram. Spoken point: Points where bone lies near the skin, such as collarbones, elbows, kneecaps, and ankle bones, used as fixed references in construction.",
+     "narration": "The next step is Landmarks you can see. Seated construction: In seated poses the pelvis tilts, thigh cylinders project toward the viewer, and foreshortening is solved by the scaffold before clothing. Watch how the parts are joined, literally or figuratively, since joins are where intentions meet resistance.",
+     "slideTitle": "Landmarks you can see",
+     "slideBullets": [
+      "Seated construction",
+      "What is contrapposto?",
+      "Landmarks you can see"
+     ],
+     "sourceRefs": [
+      {
+       "source": "bammes-2017",
+       "locator": "seated figure"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: worked example for landmarks you can see. Spoken point: The two large volumes of the torso, which tilt and twist against each other and explain most of a pose's action.",
+     "narration": "Turn to Ribcage, pelvis, and balance and slow down. Ribcage and pelvis masses: The two large volumes of the torso, which tilt and twist against each other and explain most of a pose's action. One check to keep in mind: What is contrapposto? A standing pose with weight on one leg, so pelvis and shoulders tilt in opposite directions, a balance pattern in classical sculpture. One more check to keep in mind: Points where bone lies near the skin, such as collarbones, elbows, kneecaps, and ankle bones, used as fixed references in construction. Work from the large relationships to the small ones, and step back often enough that the whole stays in charge of the parts.",
+     "slideTitle": "Ribcage, pelvis, and balance",
+     "slideBullets": [
+      "Ribcage and pelvis masses",
+      "What is contrapposto?",
+      "Ribcage, pelvis, and balance"
+     ],
+     "sourceRefs": [
+      {
+       "source": "bridgman-1920",
+       "locator": "construction of the torso"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Ribcage, pelvis, and balance diagram. Spoken point: A vertical dropped from the pit of the neck is a rough drawing comparison tool, not the body's center of mass; static balance depends on the projected combined center of mass falling within the base of support, and a leaning upper body can be offset by shifting other masses.",
+     "narration": "Now to Ribcage, pelvis, and balance. Balance line: A vertical dropped from the pit of the neck is a rough drawing comparison tool, not the body's center of mass; static balance depends on the projected combined center of mass falling within the base of support, and a leaning upper body can be offset by shifting other masses. One check to keep in mind: What is head-unit proportion? Measuring figure height in head lengths, about seven and a half to eight in an average adult, checked against the individual reference. Notice what this leaves out, and whether the omission is a gap in the evidence or a choice made by the maker.",
+     "slideTitle": "Ribcage, pelvis, and balance",
+     "slideBullets": [
+      "Balance line",
+      "What is head-unit proportion?",
+      "Ribcage, pelvis, and balance"
+     ],
+     "sourceRefs": [
+      {
+       "source": "bammes-2017",
+       "locator": "balance and the plumb line"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: worked example for ribcage, pelvis, and balance. Spoken point: Measuring figure height in head lengths, about seven and a half to eight in an average adult, checked against the individual reference.",
+     "narration": "Stay with Ribcage, pelvis, and balance for a moment. Contrapposto: A standing pose with weight on one leg, so pelvis and shoulders tilt in opposite directions, a balance pattern in classical sculpture. One check to keep in mind: What is balance line? A vertical dropped from the pit of the neck is a rough drawing comparison tool, not the body's center of mass; static balance depends on the projected combined center of mass falling within the base of support, and a leaning upper body can be offset by shifting other masses. Bridgman's constructive anatomy and Bammes's systematic guide both teach this scaffold, and public-domain plates and classical sculpture photographs provide sober academic reference without any life model. Look at the image on screen: standing figure scaffold with head-unit divisions, balance line, pelvis and shoulder tilts; describe what you actually see before you interpret it. Ask who made this, for whom, and under what constraint, since the answer changes what the evidence can prove.",
+     "slideTitle": "Ribcage, pelvis, and balance",
+     "slideBullets": [
+      "Contrapposto",
+      "What is balance line?",
+      "Ribcage, pelvis, and balance"
+     ],
+     "sourceRefs": [
+      {
+       "source": "bammes-2017",
+       "locator": "standing pose and balance"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Limbs as hinged masses diagram. Spoken point: Elbows and knees hinge mainly in one direction and shoulders and hips rotate within limits; impossible bends are a common drawing error.",
+     "narration": "The next step is Limbs as hinged masses. Joint limits: Elbows and knees hinge mainly in one direction and shoulders and hips rotate within limits; impossible bends are a common drawing error. One check to keep in mind: What is muscle masses? Large surface muscles, such as deltoid, biceps, quadriceps, and calf, drawn as masses that change shape when they contract. Clothing is drawn over the construction, so folds later have a body to explain them. Make the test strip, the thumbnail, or the trial patch first; cheap failures on scrap are how expensive surfaces survive.",
+     "slideTitle": "Limbs as hinged masses",
+     "slideBullets": [
+      "Joint limits",
+      "What is muscle masses?",
+      "Limbs as hinged masses"
+     ],
+     "sourceRefs": [
+      {
+       "source": "bammes-2017",
+       "locator": "joints and movement"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: worked example for limbs as hinged masses. Spoken point: Large surface muscles, such as deltoid, biceps, quadriceps, and calf, drawn as masses that change shape when they contract.",
+     "narration": "Turn to Limbs as hinged masses and slow down. Muscle masses: Large surface muscles, such as deltoid, biceps, quadriceps, and calf, drawn as masses that change shape when they contract. One check to keep in mind: What is bony landmarks? Points where bone lies near the skin, such as collarbones, elbows, kneecaps, and ankle bones, used as fixed references in construction. One more check to keep in mind: A standing pose with weight on one leg, so pelvis and shoulders tilt in opposite directions, a balance pattern in classical sculpture. Name the material and the process before you name the style; style labels explain less than they appear to.",
+     "slideTitle": "Limbs as hinged masses",
+     "slideBullets": [
+      "Muscle masses",
+      "What is bony landmarks?",
+      "Limbs as hinged masses"
+     ],
+     "sourceRefs": [
+      {
+       "source": "bammes-2017",
+       "locator": "muscles for artists"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Proportion in head-units diagram. Spoken point: In seated poses the pelvis tilts, thigh cylinders project toward the viewer, and foreshortening is solved by the scaffold before clothing.",
+     "narration": "Now to Limbs as hinged masses. Limb cylinders: Upper and lower arm and leg drawn as tapered cylinders hinged at elbow and knee, with muscle masses added on the scaffold. One check to keep in mind: What is joint limits? Elbows and knees hinge mainly in one direction and shoulders and hips rotate within limits; impossible bends are a common drawing error. Keep the chronology straight here, because a cause that arrives after its supposed effect is not a cause at all.",
+     "slideTitle": "Limbs as hinged masses",
+     "slideBullets": [
+      "Limb cylinders",
+      "What is joint limits?",
+      "Limbs as hinged masses"
+     ],
+     "sourceRefs": [
+      {
+       "source": "bridgman-1920",
+       "locator": "construction of limbs"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: worked example for proportion in head-units. Spoken point: Photographs and sculpture images are used as measured reference with viewpoint noted; a single photo's lens distortion is checked, not copied blindly.",
+     "narration": "Stay with Proportion in head-units for a moment. Head-unit proportion: Measuring figure height in head lengths, about seven and a half to eight in an average adult, checked against the individual reference. One check to keep in mind: What is limb cylinders? Upper and lower arm and leg drawn as tapered cylinders hinged at elbow and knee, with muscle masses added on the scaffold. This unit builds standing and seated figures from photographs or sculpture images, checks proportions in head-units, and tests balance by dropping a vertical line from the pit of the neck. One more check to keep in mind: The two large volumes of the torso, which tilt and twist against each other and explain most of a pose's action. Test the claim at a different scale: what reads clearly from across the room may dissolve, or reverse, at arm's length.",
+     "slideTitle": "Proportion in head-units",
+     "slideBullets": [
+      "Head-unit proportion",
+      "What is limb cylinders?",
+      "Proportion in head-units"
+     ],
+     "sourceRefs": [
+      {
+       "source": "bammes-2017",
+       "locator": "proportions of the figure"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: full step sequence at bench scale. Spoken point: stage order, tool angle, and material state at each decision point.",
+     "narration": "The next step is Proportion in head-units. Reference discipline: Photographs and sculpture images are used as measured reference with viewpoint noted; a single photo's lens distortion is checked, not copied blindly. Keep the first attempts. One more check to keep in mind: A vertical dropped from the pit of the neck is a rough drawing comparison tool, not the body's center of mass; static balance depends on the projected combined center of mass falling within the base of support, and a leaning upper body can be offset by shifting other masses. Consider the audience this was made for, and what that audience already knew, feared, or wanted to be told.",
+     "slideTitle": "Proportion in head-units",
+     "slideBullets": [
+      "Reference discipline",
+      "What is balance line?",
+      "Proportion in head-units"
+     ],
+     "sourceRefs": [
+      {
+       "source": "betti-sale-2011",
+       "locator": "using photographic reference"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: common failure beside a corrected version. Spoken point: name the variable that changed, not a general judgment of quality.",
+     "narration": "Turn to Proportion in head-units and slow down. Hands and feet as blocks: Hands and feet are first wedge and block forms with measured proportions; fingers and toes are added on that structure, never first. A short written note after each session, naming one observation and one next correction, turns practice into a sequence you can improve. If two explanations fit the same evidence, prefer the one that also explains the awkward detail, not only the obvious one.",
+     "slideTitle": "Proportion in head-units",
+     "slideBullets": [
+      "Hands and feet as blocks",
+      "What is ribcage and pelvis masses?",
+      "Proportion in head-units"
+     ],
+     "sourceRefs": [
+      {
+       "source": "bridgman-1920",
+       "locator": "construction of hands and feet"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: deterministic self-check overlay or measure. Spoken point: how to run the check and record the resulting number.",
+     "narration": "Now to Proportion in head-units. They are evidence of what your eye noticed and what it missed, and comparing them later shows progress more honestly than memory does. Distinguish a surviving example from a typical one; survival is itself a filter, and it is rarely neutral.",
+     "slideTitle": "Proportion in head-units",
+     "slideBullets": [
+      "Academic exemplar framing",
+      "What is limb cylinders?",
+      "Proportion in head-units"
+     ],
+     "sourceRefs": [
+      {
+       "source": "bridgman-1920",
+       "locator": "figure plates as construction exemplars"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Standing scaffold in head-units with a plumb line through the supporting foot — contrapposto reads as a chain of causes from the weighted leg upward",
+     "narration": "Take the standing scaffold that is divided into head-units and read it in one direction, from the top down. Start at the pit of the neck and let your eye fall straight to the floor. Where does that line land? In the exemplar it runs through the supporting foot. Now move back up and ask what makes that happen. The weighted leg holds the pelvis, so one side of the pelvis sits differently from the other. The shoulders answer by tilting the opposite way. You have just read contrapposto as a chain of causes, one mass answering the next, instead of as a pretty curve along the side of the body.",
+     "slideTitle": "Reading contrapposto from the neck down",
+     "slideBullets": [
+      "Drop the line before judging the curve",
+      "Weighted leg sets the pelvis tilt",
+      "Shoulders answer in the opposite direction"
+     ],
+     "sourceRefs": [
+      {
+       "source": "bammes-2017",
+       "locator": "standing pose and balance"
+      },
+      {
+       "source": "bammes-2017",
+       "locator": "balance and the plumb line"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Scaffold with its vertical line falling outside both feet — an off-base line is either a drawing error or an instability you must note",
+     "narration": "A boundary case shows what the balance line can and cannot tell you. Suppose your plumb line lands well outside both feet. There are two readings. One is an error: the pelvis or the supporting leg is drawn in the wrong place, and the figure would topple. The other is intention: the pose really is unstable, and the rubric accepts that only if you note it. So do not quietly drag a foot sideways to make the line behave. Go back to the reference first. If the figure in the photograph or sculpture stands securely and your drawing does not, the fault is yours. Measure the gap in millimetres, then change one thing.",
+     "slideTitle": "When the line misses the feet",
+     "slideBullets": [
+      "Outside the base: error or intended instability",
+      "Compare with the reference before moving feet",
+      "Measure the gap, then revise one variable"
+     ],
+     "sourceRefs": [
+      {
+       "source": "bammes-2017",
+       "locator": "balance and the plumb line"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Seated scaffold with thigh cylinders projecting forward — build outward from the tilted pelvis and let foreshortened thighs stay short",
+     "narration": "The seated figure is where the stage order earns its keep. Begin with a gesture that records the direction of the back and the thrust of the legs. Then block the pelvis before anything else, because sitting tilts it, and every thigh cylinder starts there. A thigh coming toward you will look startlingly short. Trust the reference and draw the cylinder with its near end overlapping its far end, rather than stretching it to the length you know it has. Put the knee where the cylinder ends, hang the lower leg from it, and only then think about cloth.",
+     "slideTitle": "Seating the figure, pelvis first",
+     "slideBullets": [
+      "Gesture records back direction and leg thrust",
+      "Tilted pelvis anchors both thigh cylinders",
+      "Keep foreshortened thighs as short as seen"
+     ],
+     "sourceRefs": [
+      {
+       "source": "bammes-2017",
+       "locator": "seated figure"
+      },
+      {
+       "source": "bridgman-1920",
+       "locator": "construction of limbs"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Head-unit ruler beside a photo reference and a drawing — an average range flags problems while only the reference settles this body",
+     "narration": "Suppose you doubt your own proportions and want to check them. The passage in Bammes on proportions of the figure is where you test the general rule of about seven and a half to eight head lengths. That is an average for adults, so it can flag a suspicious drawing, but it cannot tell you what this particular body measures. Only your reference can do that. Betti and Sale on using photographic reference bears on the other risk, lens distortion. A mismatch would look like this: your drawing agrees with the photograph but strays far from the usual range. Before correcting either one, note the viewpoint.",
+     "slideTitle": "What an average can settle",
+     "slideBullets": [
+      "Seven and a half to eight: adult average",
+      "The individual reference decides this body",
+      "Note viewpoint and suspect lens distortion"
+     ],
+     "sourceRefs": [
+      {
+       "source": "bammes-2017",
+       "locator": "proportions of the figure"
+      },
+      {
+       "source": "betti-sale-2011",
+       "locator": "using photographic reference"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Figure reduced to masses with labeled landmark points — each landmark should fix something, and muscle masses need anchors",
+     "narration": "One last pass is worth making with a pencil in hand and no new lines of contour. Touch each landmark you have labelled and ask what it is fixing. A collarbone tells you how the shoulders tilt. An elbow and a wrist set the ends of the forearm cylinder. A kneecap shows which way the leg can fold, and an ankle bone tells you where the weight meets the foot. Count them across both figures; you need at least eight. Then look at the muscle masses between them. A deltoid or a calf drawn with no landmark on either side is floating, however convincing its outline.",
+     "slideTitle": "Putting each landmark to work",
+     "slideBullets": [
+      "Ask what every labelled point fixes",
+      "At least eight across both figures",
+      "Muscle masses need landmarks to anchor them"
+     ],
+     "sourceRefs": [
+      {
+       "source": "bammes-2017",
+       "locator": "skeletal landmarks for artists"
+      },
+      {
+       "source": "bammes-2017",
+       "locator": "muscles for artists"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: rubric levels with exemplars. Spoken point: place your work by observable evidence and choose one revision.",
+     "narration": "Bring the threads together before you practise. Your practice task is this: construct one standing and one seated figure from photograph or sculpture reference: gesture, masses, landmarks, and muscle masses, with head-unit proportions and balance lines recorded. Clothed or draped reference is fully acceptable. Materials — Minimal tier: printed or photo reference. Standard tier: photo reference, anatomy text from a library. Judge the attempt against these tests: scaffold order: gesture, masses, and landmarks precede surface detail in stage records — secure when that evidence is visible on the page or in the stage record; if it is not, revise one named variable and record the change; balance: balance line falls within the base of support or the instability is intentional and noted — secure when that evidence is visible on the page or in the stage record; if it is not, revise one named variable and record the change; proportion: head-unit count and major divisions match the reference within tolerance — secure when that evidence is visible on the page or in the stage record; if it is not, revise one named variable and record the change. Before you begin, the safety rule for this task: no life model is required or assumed. Use your own photographs, consented reference, public-domain plates, or museum sculpture images; clothed and draped reference is always acceptable. Community life-drawing is optional enrichment outside this unit.",
+     "slideTitle": "Practice and judgement",
+     "slideBullets": [
+      "Construct one standing and one seated figure from photograph or sculpture",
+      "What is muscle masses?",
+      "Practice and judgement"
+     ],
+     "sourceRefs": [
+      {
+       "source": "bridgman-1920",
+       "locator": "figure plates as construction exemplars"
+      }
+     ]
+    }
+   ],
+   "shortScript": [
+    {
+     "beat": "Slide: unit title and finished exemplar. Spoken point: Construct the figure from skeletal and muscle landmarks in standing and seated poses, using photo or sculpture reference with no life model required.",
+     "narration": "In short, this unit asks you to do one thing well: construct the figure from skeletal and muscle landmarks in standing and seated poses, using photo or sculpture reference with no life model required. The figure is the hardest common subject because it moves, balances, and hides its structure under skin and clothing. Anatomy for artists is not medical anatomy. It is a short list of landmarks you can see or feel, the bony points at shoulder, elbow, wrist, pelvis, knee, and ankle, plus the large muscle masses that explain the surface between them. Safety comes first in the studio: substitute a safer material where you can, then control dust and fumes with ventilation, wear the protective equipment the label calls for, dispose of waste as directed, and keep materials away from food, children, and pets.",
+     "slideTitle": "Figure",
+     "slideBullets": [
+      "Bony landmarks",
+      "What is bony landmarks?",
+      "Landmarks you can see"
+     ],
+     "sourceRefs": [
+      {
+       "source": "bammes-2017",
+       "locator": "skeletal landmarks for artists"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: materials in Minimal and Standard tiers. Spoken point: substitution-first setup, with the safety note for this unit.",
+     "narration": "First, Landmarks you can see. Bony landmarks: Points where bone lies near the skin, such as collarbones, elbows, kneecaps, and ankle bones, used as fixed references in construction. Ribcage and pelvis masses: The two large volumes of the torso, which tilt and twist against each other and explain most of a pose's action. One check to keep in mind: What is bony landmarks? Points where bone lies near the skin, such as collarbones, elbows, kneecaps, and ankle bones, used as fixed references in construction. Construction turns that list into a drawable scaffold: a ribcage mass and a pelvis mass that tilt against each other, limbs as tapered cylinders hinged at joints, and a head placed by measurement. Make the test strip, the thumbnail, or the trial patch first; cheap failures on scrap are how expensive surfaces survive.",
+     "slideTitle": "Landmarks you can see",
+     "slideBullets": [
+      "Bony landmarks",
+      "What is bony landmarks?",
+      "Landmarks you can see"
+     ],
+     "sourceRefs": [
+      {
+       "source": "bammes-2017",
+       "locator": "skeletal landmarks for artists"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: exemplar image. Spoken point: A figure reduced to ribcage, pelvis, and limb masses with landmark points visible.",
+     "narration": "Next, Landmarks you can see. Seated construction: In seated poses the pelvis tilts, thigh cylinders project toward the viewer, and foreshortening is solved by the scaffold before clothing. Reference discipline: Photographs and sculpture images are used as measured reference with viewpoint noted; a single photo's lens distortion is checked, not copied blindly. One check to keep in mind: What is head-unit proportion? Measuring figure height in head lengths, about seven and a half to eight in an average adult, checked against the individual reference. This unit builds standing and seated figures from photographs or sculpture images, checks proportions in head-units, and tests balance by dropping a vertical line from the pit of the neck. Consider the audience this was made for, and what that audience already knew, feared, or wanted to be told.",
+     "slideTitle": "Landmarks you can see",
+     "slideBullets": [
+      "Seated construction",
+      "What is head-unit proportion?",
+      "Landmarks you can see"
+     ],
+     "sourceRefs": [
+      {
+       "source": "bammes-2017",
+       "locator": "seated figure"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: diagram for landmarks you can see. Spoken point: Points where bone lies near the skin, such as collarbones, elbows, kneecaps, and ankle bones, used as fixed references in construction.",
+     "narration": "Next, Ribcage, pelvis, and balance. Contrapposto: A standing pose with weight on one leg, so pelvis and shoulders tilt in opposite directions, a balance pattern in classical sculpture. One check to keep in mind: What is ribcage and pelvis masses? The two large volumes of the torso, which tilt and twist against each other and explain most of a pose's action. Name the material and the process before you name the style; style labels explain less than they appear to.",
+     "slideTitle": "Ribcage, pelvis, and balance",
+     "slideBullets": [
+      "Contrapposto",
+      "What is ribcage and pelvis masses?",
+      "Ribcage, pelvis, and balance"
+     ],
+     "sourceRefs": [
+      {
+       "source": "bammes-2017",
+       "locator": "standing pose and balance"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: step-sequence stages 1-3. Spoken point: the decisions made before detail begins.",
+     "narration": "Next, Limbs as hinged masses. Joint limits: Elbows and knees hinge mainly in one direction and shoulders and hips rotate within limits; impossible bends are a common drawing error. Muscle masses: Large surface muscles, such as deltoid, biceps, quadriceps, and calf, drawn as masses that change shape when they contract. One check to keep in mind: What is balance line? A vertical dropped from the pit of the neck is a rough drawing comparison tool, not the body's center of mass; static balance depends on the projected combined center of mass falling within the base of support, and a leaning upper body can be offset by shifting other masses. Watch how the parts are joined, literally or figuratively, since joins are where intentions meet resistance.",
+     "slideTitle": "Limbs as hinged masses",
+     "slideBullets": [
+      "Joint limits",
+      "What is balance line?",
+      "Limbs as hinged masses"
+     ],
+     "sourceRefs": [
+      {
+       "source": "bammes-2017",
+       "locator": "joints and movement"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: step-sequence stages 4-6. Spoken point: how the work is checked and revised.",
+     "narration": "Next, Proportion in head-units. Balance line: A vertical dropped from the pit of the neck is a rough drawing comparison tool, not the body's center of mass; static balance depends on the projected combined center of mass falling within the base of support, and a leaning upper body can be offset by shifting other masses. Head-unit proportion: Measuring figure height in head lengths, about seven and a half to eight in an average adult, checked against the individual reference. One check to keep in mind: What is contrapposto? A standing pose with weight on one leg, so pelvis and shoulders tilt in opposite directions, a balance pattern in classical sculpture. Bridgman's constructive anatomy and Bammes's systematic guide both teach this scaffold, and public-domain plates and classical sculpture photographs provide sober academic reference without any life model. If two explanations fit the same evidence, prefer the one that also explains the awkward detail, not only the obvious one.",
+     "slideTitle": "Proportion in head-units",
+     "slideBullets": [
+      "Balance line",
+      "What is contrapposto?",
+      "Proportion in head-units"
+     ],
+     "sourceRefs": [
+      {
+       "source": "bammes-2017",
+       "locator": "balance and the plumb line"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: rubric and self-checks. Spoken point: judge control of the named variables, record evidence, and set one revision target.",
+     "narration": "Close with practice, not with summary alone. Your task: construct one standing and one seated figure from photograph or sculpture reference: gesture, masses, landmarks, and muscle masses, with head-unit proportions and balance lines recorded. Clothed or draped reference is fully acceptable. Materials — Minimal tier: printed or photo reference. Standard tier: photo reference, anatomy text from a library. Check yourself against this standard: scaffold order: gesture, masses, and landmarks precede surface detail in stage records — secure when that evidence is visible on the page or in the stage record; if it is not, revise one named variable and record the change; balance: balance line falls within the base of support or the instability is intentional and noted — secure when that evidence is visible on the page or in the stage record; if it is not, revise one named variable and record the change.",
+     "slideTitle": "Practice and judgement",
+     "slideBullets": [
+      "Construct one standing and one seated figure from photograph or sculpture",
+      "What is muscle masses?",
+      "Practice and judgement"
+     ],
+     "sourceRefs": [
+      {
+       "source": "bridgman-1920",
+       "locator": "figure plates as construction exemplars"
+      }
+     ]
+    }
    ]
   },
   "coverage": [
@@ -4937,42 +9575,42 @@ export const SECTION_10_UNITS: ArtUnit[] = [
     "claim": "Bony landmarks: Points where bone lies near the skin, such as collarbones, elbows, kneecaps, and ankle bones, used as fixed references in construction.",
     "assessedBy": [
      "card-0",
-     "quiz-0"
+     "quiz:5"
     ]
    },
    {
     "claim": "Ribcage and pelvis masses: The two large volumes of the torso, which tilt and twist against each other and explain most of a pose's action.",
     "assessedBy": [
      "card-1",
-     "quiz-1"
+     "quiz:3"
     ]
    },
    {
     "claim": "Contrapposto: A standing pose with weight on one leg, so pelvis and shoulders tilt in opposite directions, a balance pattern in classical sculpture.",
     "assessedBy": [
      "card-2",
-     "quiz-2"
+     "quiz:2"
     ]
    },
    {
-    "claim": "Balance line: A vertical dropped from the pit of the neck; in a stable standing pose it falls within the base of support between the feet.",
+    "claim": "Balance line: A vertical dropped from the pit of the neck is a rough drawing comparison tool, not the body's center of mass; static balance depends on the projected combined center of mass falling within the base of support, and a leaning upper body can be offset by shifting other masses.",
     "assessedBy": [
      "card-3",
-     "quiz-3"
+     "quiz:4"
     ]
    },
    {
     "claim": "Head-unit proportion: Measuring figure height in head lengths, about seven and a half to eight in an average adult, checked against the individual reference.",
     "assessedBy": [
      "card-4",
-     "quiz-4"
+     "quiz:0"
     ]
    },
    {
     "claim": "Limb cylinders: Upper and lower arm and leg drawn as tapered cylinders hinged at elbow and knee, with muscle masses added on the scaffold.",
     "assessedBy": [
      "card-5",
-     "quiz-5"
+     "quiz:1"
     ]
    },
    {
@@ -5008,7 +9646,7 @@ export const SECTION_10_UNITS: ArtUnit[] = [
   ],
   "prerequisiteNote": "",
   "outcome": "Capture gesture and weight shift, draw cloth folds by type, and apply construction to an animal.",
-  "entry": "A moving figure cannot be measured at leisure, so gesture becomes the primary tool and construction the check afterward. Weight shift is the story: which foot carries the body, how the pelvis and shoulders answer, and where the free limbs swing for balance. Photo sequences of walking, reaching, or lifting let you study phases of a movement that the eye alone blurs. Drapery adds a second system. Cloth folds are not random wrinkles; they follow gravity, tension, and the forms underneath, and they fall into recognizable types, such as pipe folds hanging from a support point and zigzag folds where cloth is compressed. Drawing the fold type, and the body under it, keeps clothing from looking like crumpled paper. Animals then test whether construction has been learned or merely memorized for humans: a dog or horse has the same ribcage, pelvis, and hinged limbs, rearranged, with its own landmarks and proportions. You will draw a movement sequence, a draped form studied by fold type, and one animal built on the same scaffold. Work at a pace that lets you stop, step back, and compare the whole page with the subject before adding detail. When something looks wrong, name the variable you will change next, such as size, angle, value, or edge, rather than erasing everything and starting again.",
+  "entry": "A moving figure cannot be measured at leisure, so gesture becomes the primary tool and construction the check afterward. Weight shift is the story: which foot carries the body, how the pelvis and shoulders answer, and where the free limbs swing for balance. Photo sequences of walking, reaching, or lifting let you study phases of a movement that the eye alone blurs. Drapery adds a second system. Cloth folds are not random wrinkles; they follow gravity, tension, and the forms underneath, and they fall into recognizable types, such as pipe folds hanging from a support point and zigzag folds where cloth is compressed. Drawing the fold type, and the body under it, keeps clothing from looking like crumpled paper. Animals then test whether construction has been learned or merely memorized for humans: a dog or horse has the same ribcage, pelvis, and hinged limbs, rearranged, with its own landmarks and proportions. You will draw a movement sequence, a draped form studied by fold type, and one animal built on the same scaffold. Work at a pace that lets you stop, step back, and compare the whole page with the subject before adding detail. Finish by noting the measurement or comparison you will trust next time.",
   "study": [
    {
     "heading": "Gesture and weight shift",
@@ -5091,7 +9729,7 @@ export const SECTION_10_UNITS: ArtUnit[] = [
       "sourceRefs": [
        {
         "source": "bammes-2017",
-        "locator": "animal anatomy for artists"
+        "locator": "quadruped construction and comparative anatomy (see Ellenberger atlas)"
        }
       ]
      },
@@ -5100,7 +9738,11 @@ export const SECTION_10_UNITS: ArtUnit[] = [
       "sourceRefs": [
        {
         "source": "bammes-2017",
-        "locator": "quadruped construction"
+        "locator": "quadruped construction plates"
+       },
+       {
+        "source": "ellenberger-1949",
+        "locator": "quadruped construction plates"
        }
       ]
      }
@@ -5244,87 +9886,19 @@ export const SECTION_10_UNITS: ArtUnit[] = [
     "sourceRefs": [
      {
       "source": "bammes-2017",
-      "locator": "animal anatomy for artists"
+      "locator": "quadruped construction and comparative anatomy (see Ellenberger atlas)"
      }
     ]
    }
   ],
   "quiz": [
    {
-    "question": "Which statement best describes weight shift?",
+    "question": "A learner asks about zigzag folds. Which answer is correct?",
     "options": [
-     "Ribcage, pelvis, hinged limbs in species proportions",
      "Body weight transferring between supports visibly",
-     "Action and balance first, construction afterward",
-     "Frames of one movement, clearest phase selected"
-    ],
-    "answerIndex": 1,
-    "explanation": "Transfer of body weight from one support to another, visible in pelvis tilt, shoulder answer, and which leg is straight under load.",
-    "sourceRefs": [
-     {
-      "source": "bammes-2017",
-      "locator": "movement and weight"
-     }
-    ]
-   },
-   {
-    "question": "Which statement best describes gesture priority in motion?",
-    "options": [
-     "Action and balance first, construction afterward",
-     "Body weight transferring between supports visibly",
-     "Ribcage, pelvis, hinged limbs in species proportions",
-     "Frames of one movement, clearest phase selected"
-    ],
-    "answerIndex": 0,
-    "explanation": "In moving subjects the line of action and balance are captured first; measured construction is applied afterward to the chosen phase.",
-    "sourceRefs": [
-     {
-      "source": "betti-sale-2011",
-      "locator": "gesture and movement"
-     }
-    ]
-   },
-   {
-    "question": "Which statement best describes photo sequence?",
-    "options": [
      "Compressed cloth folding in alternating zigzags",
-     "Action and balance first, construction afterward",
-     "Body weight transferring between supports visibly",
-     "Frames of one movement, clearest phase selected"
-    ],
-    "answerIndex": 3,
-    "explanation": "A series of frames of one movement, used to select the phase where weight shift and action read most clearly.",
-    "sourceRefs": [
-     {
-      "source": "betti-sale-2011",
-      "locator": "photographic reference for movement"
-     }
-    ]
-   },
-   {
-    "question": "Which statement best describes pipe folds?",
-    "options": [
-     "Folds radiating where cloth is pulled tight",
-     "Clearest phase chosen over averaged movement",
-     "Tubular folds hanging from a support point",
-     "Cloth drawn over a constructed body first"
-    ],
-    "answerIndex": 2,
-    "explanation": "Tubular folds hanging from a support point under gravity, widening as they fall, common in skirts, curtains, and sleeves.",
-    "sourceRefs": [
-     {
-      "source": "bridgman-1920",
-      "locator": "drapery fold types"
-     }
-    ]
-   },
-   {
-    "question": "Which statement best describes zigzag folds?",
-    "options": [
      "Frames of one movement, clearest phase selected",
-     "Compressed cloth folding in alternating zigzags",
-     "Action and balance first, construction afterward",
-     "Body weight transferring between supports visibly"
+     "Action and balance first, construction afterward"
     ],
     "answerIndex": 1,
     "explanation": "Alternating folds formed where cloth is compressed or bends, such as at a bent elbow or a cloth resting on a surface.",
@@ -5336,19 +9910,87 @@ export const SECTION_10_UNITS: ArtUnit[] = [
     ]
    },
    {
-    "question": "Which statement best describes tension folds?",
+    "question": "Which statement best describes photo sequence?",
     "options": [
-     "Folds radiating where cloth is pulled tight",
+     "Body weight transferring between supports visibly",
+     "Frames of one movement, clearest phase selected",
+     "Compressed cloth folding in alternating zigzags",
+     "Action and balance first, construction afterward"
+    ],
+    "answerIndex": 1,
+    "explanation": "A series of frames of one movement, used to select the phase where weight shift and action read most clearly.",
+    "sourceRefs": [
+     {
+      "source": "betti-sale-2011",
+      "locator": "photographic reference for movement"
+     }
+    ]
+   },
+   {
+    "question": "What does pipe folds mean in this unit?",
+    "options": [
+     "Cloth drawn over a constructed body first",
      "Clearest phase chosen over averaged movement",
+     "Tubular folds hanging from a support point",
+     "Folds radiating where cloth is pulled tight"
+    ],
+    "answerIndex": 2,
+    "explanation": "Tubular folds hanging from a support point under gravity, widening as they fall, common in skirts, curtains, and sleeves.",
+    "sourceRefs": [
+     {
+      "source": "bridgman-1920",
+      "locator": "drapery fold types"
+     }
+    ]
+   },
+   {
+    "question": "Which description of gesture priority in motion is accurate?",
+    "options": [
+     "Frames of one movement, clearest phase selected",
+     "Body weight transferring between supports visibly",
+     "Ribcage, pelvis, hinged limbs in species proportions",
+     "Action and balance first, construction afterward"
+    ],
+    "answerIndex": 3,
+    "explanation": "In moving subjects the line of action and balance are captured first; measured construction is applied afterward to the chosen phase.",
+    "sourceRefs": [
+     {
+      "source": "betti-sale-2011",
+      "locator": "gesture and movement"
+     }
+    ]
+   },
+   {
+    "question": "Which option correctly defines tension folds?",
+    "options": [
      "Broad fast marks, with dust controls applied",
+     "Clearest phase chosen over averaged movement",
+     "Folds radiating where cloth is pulled tight",
      "Tubular folds hanging from a support point"
     ],
-    "answerIndex": 0,
+    "answerIndex": 2,
     "explanation": "Folds radiating from points where cloth is pulled tight over a form, revealing the direction of force and the body beneath.",
     "sourceRefs": [
      {
       "source": "bammes-2017",
       "locator": "clothing and drapery"
+     }
+    ]
+   },
+   {
+    "question": "In practice, weight shift refers to what?",
+    "options": [
+     "Action and balance first, construction afterward",
+     "Frames of one movement, clearest phase selected",
+     "Body weight transferring between supports visibly",
+     "Ribcage, pelvis, hinged limbs in species proportions"
+    ],
+    "answerIndex": 2,
+    "explanation": "Transfer of body weight from one support to another, visible in pelvis tilt, shoulder answer, and which leg is straight under load.",
+    "sourceRefs": [
+     {
+      "source": "bammes-2017",
+      "locator": "movement and weight"
      }
     ]
    }
@@ -5426,7 +10068,464 @@ export const SECTION_10_UNITS: ArtUnit[] = [
     "Slide: full step sequence at bench scale. Spoken point: stage order, tool angle, and material state at each decision point.",
     "Slide: common failure beside a corrected version. Spoken point: name the variable that changed, not a general judgment of quality.",
     "Slide: deterministic self-check overlay or measure. Spoken point: how to run the check and record the resulting number.",
+    "Slide: Six gesture frames side by side — compare support leg, torso answer and free limbs to pick the clearest phase",
+    "Slide: Bent sleeve with compression, pull and hang points marked — name folds by cause, not by how sharp they look",
+    "Slide: Quadruped reduced to two torso masses and jointed legs — place the frame first and read the hock correctly",
+    "Slide: Draped study with a fold label checked against its support point — sources define the type, your reference shows what the cloth did",
+    "Slide: Animal in motion with neck angle and bearing feet marked — set the head and neck mass while placing the legs",
     "Slide: rubric levels with exemplars. Spoken point: place your work by observable evidence and choose one revision."
+   ],
+   "deepScript": [
+    {
+     "beat": "Slide: unit title and outcome. Spoken point: Capture gesture and weight shift, draw cloth folds by type, and apply construction to an animal.",
+     "narration": "This lecture is about Figure in motion, drapery & animals. By the end, you should be able to do this: capture gesture and weight shift, draw cloth folds by type, and apply construction to an animal. A moving figure cannot be measured at leisure, so gesture becomes the primary tool and construction the check afterward. Weight shift is the story: which foot carries the body, how the pelvis and shoulders answer, and where the free limbs swing for balance. Photo sequences of walking, reaching, or lifting let you study phases of a movement that the eye alone blurs. Look at the image on screen: six fast gestures from a movement sequence, then Choose clearest phase; add construction and balance line, then Drape cloth over; describe what you actually see before you interpret it. Safety comes first in the studio: substitute a safer material where you can, then control dust and fumes with ventilation, wear the protective equipment the label calls for, dispose of waste as directed, and keep materials away from food, children, and pets. Watch how the parts are joined, literally or figuratively, since joins are where intentions meet resistance.",
+     "slideTitle": "Figure in motion, drapery & animals",
+     "slideBullets": [
+      "Weight shift",
+      "What is weight shift?",
+      "Gesture and weight shift"
+     ],
+     "sourceRefs": [
+      {
+       "source": "bammes-2017",
+       "locator": "movement and weight"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: workspace and materials tiers. Spoken point: safe setup by substitution first, then the Standard-tier option.",
+     "narration": "Now to Gesture and weight shift. Weight shift: Transfer of body weight from one support to another, visible in pelvis tilt, shoulder answer, and which leg is straight under load. One check to keep in mind: What is gesture priority in motion? In moving subjects the line of action and balance are captured first; measured construction is applied afterward to the chosen phase. Drapery adds a second system. Consider the audience this was made for, and what that audience already knew, feared, or wanted to be told.",
+     "slideTitle": "Gesture and weight shift",
+     "slideBullets": [
+      "Weight shift",
+      "What is gesture priority in motion?",
+      "Gesture and weight shift"
+     ],
+     "sourceRefs": [
+      {
+       "source": "bammes-2017",
+       "locator": "movement and weight"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: exemplar image. Spoken point: A moving figure or animal whose weight-bearing limbs and fold directions can be traced.",
+     "narration": "Stay with Gesture and weight shift for a moment. Gesture priority in motion: In moving subjects the line of action and balance are captured first; measured construction is applied afterward to the chosen phase. One check to keep in mind: What is photo sequence? A series of frames of one movement, used to select the phase where weight shift and action read most clearly. One more check to keep in mind: Transfer of body weight from one support to another, visible in pelvis tilt, shoulder answer, and which leg is straight under load. Work from the large relationships to the small ones, and step back often enough that the whole stays in charge of the parts.",
+     "slideTitle": "Gesture and weight shift",
+     "slideBullets": [
+      "Gesture priority in motion",
+      "What is photo sequence?",
+      "Gesture and weight shift"
+     ],
+     "sourceRefs": [
+      {
+       "source": "betti-sale-2011",
+       "locator": "gesture and movement"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Gesture and weight shift diagram. Spoken point: Transfer of body weight from one support to another, visible in pelvis tilt, shoulder answer, and which leg is straight under load.",
+     "narration": "The next step is Gesture and weight shift. Photo sequence: A series of frames of one movement, used to select the phase where weight shift and action read most clearly. One check to keep in mind: What is pipe folds? Tubular folds hanging from a support point under gravity, widening as they fall, common in skirts, curtains, and sleeves. Cloth folds are not random wrinkles; they follow gravity, tension, and the forms underneath, and they fall into recognizable types, such as pipe folds hanging from a support point and zigzag folds where cloth is compressed. Look at the image on screen: three fold types (pipe, zigzag, tension) over simple forms, with support and tension points marked; describe what you actually see before you interpret it. Distinguish a surviving example from a typical one; survival is itself a filter, and it is rarely neutral.",
+     "slideTitle": "Gesture and weight shift",
+     "slideBullets": [
+      "Photo sequence",
+      "What is pipe folds?",
+      "Gesture and weight shift"
+     ],
+     "sourceRefs": [
+      {
+       "source": "betti-sale-2011",
+       "locator": "photographic reference for movement"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: worked example for gesture and weight shift. Spoken point: In moving subjects the line of action and balance are captured first; measured construction is applied afterward to the chosen phase.",
+     "narration": "Turn to Fold types and the body beneath and slow down. Pipe folds: Tubular folds hanging from a support point under gravity, widening as they fall, common in skirts, curtains, and sleeves. One check to keep in mind: What is zigzag folds? Alternating folds formed where cloth is compressed or bends, such as at a bent elbow or a cloth resting on a surface. Ask what a sceptic would demand next, and whether the material in this unit can supply it or honestly cannot.",
+     "slideTitle": "Fold types and the body beneath",
+     "slideBullets": [
+      "Pipe folds",
+      "What is zigzag folds?",
+      "Fold types and the body beneath"
+     ],
+     "sourceRefs": [
+      {
+       "source": "bridgman-1920",
+       "locator": "drapery fold types"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Fold types and the body beneath diagram. Spoken point: Tubular folds hanging from a support point under gravity, widening as they fall, common in skirts, curtains, and sleeves.",
+     "narration": "Now to Fold types and the body beneath. Zigzag folds: Alternating folds formed where cloth is compressed or bends, such as at a bent elbow or a cloth resting on a surface. One check to keep in mind: What is tension folds? Folds radiating from points where cloth is pulled tight over a form, revealing the direction of force and the body beneath. Drawing the fold type, and the body under it, keeps clothing from looking like crumpled paper. One more check to keep in mind: In moving subjects the line of action and balance are captured first; measured construction is applied afterward to the chosen phase. Follow the money, the labour, and the maintenance, because all three leave traces that formal analysis alone will miss.",
+     "slideTitle": "Fold types and the body beneath",
+     "slideBullets": [
+      "Zigzag folds",
+      "What is tension folds?",
+      "Fold types and the body beneath"
+     ],
+     "sourceRefs": [
+      {
+       "source": "bridgman-1920",
+       "locator": "drapery fold types"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: worked example for fold types and the body beneath. Spoken point: Alternating folds formed where cloth is compressed or bends, such as at a bent elbow or a cloth resting on a surface.",
+     "narration": "Stay with Fold types and the body beneath for a moment. Tension folds: Folds radiating from points where cloth is pulled tight over a form, revealing the direction of force and the body beneath. One check to keep in mind: What is drapery over construction? Cloth is drawn over a constructed body or form, so folds begin and end at explainable points instead of floating as pattern. Check the term against its opposite: if everything counts as an example, the term has stopped doing work.",
+     "slideTitle": "Fold types and the body beneath",
+     "slideBullets": [
+      "Tension folds",
+      "What is drapery over construction?",
+      "Fold types and the body beneath"
+     ],
+     "sourceRefs": [
+      {
+       "source": "bammes-2017",
+       "locator": "clothing and drapery"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Animal construction diagram. Spoken point: Cloth is drawn over a constructed body or form, so folds begin and end at explainable points instead of floating as pattern.",
+     "narration": "The next step is Animal construction. Drapery over construction: Cloth is drawn over a constructed body or form, so folds begin and end at explainable points instead of floating as pattern. One check to keep in mind: What is animal scaffold? An animal is constructed from ribcage and pelvis masses with hinged limbs, as with the human figure, in species proportions. Animals then test whether construction has been learned or merely memorized for humans: a dog or horse has the same ribcage, pelvis, and hinged limbs, rearranged, with its own landmarks and proportions. Look at the image on screen: public-domain motion study or animal drawing with construction visible, in a sober academic frame; describe what you actually see before you interpret it. Make the test strip, the thumbnail, or the trial patch first; cheap failures on scrap are how expensive surfaces survive.",
+     "slideTitle": "Animal construction",
+     "slideBullets": [
+      "Drapery over construction",
+      "What is animal scaffold?",
+      "Animal construction"
+     ],
+     "sourceRefs": [
+      {
+       "source": "bridgman-1920",
+       "locator": "drapery over the figure"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: worked example for animal construction. Spoken point: An animal is constructed from ribcage and pelvis masses with hinged limbs, as with the human figure, in species proportions.",
+     "narration": "Turn to Animal construction and slow down. Animal scaffold: An animal is constructed from ribcage and pelvis masses with hinged limbs, as with the human figure, in species proportions. One check to keep in mind: What is weight shift? Transfer of body weight from one support to another, visible in pelvis tilt, shoulder answer, and which leg is straight under load. One more check to keep in mind: A series of frames of one movement, used to select the phase where weight shift and action read most clearly. Revisit the opening question with this point in hand, and see whether your first answer still stands.",
+     "slideTitle": "Animal construction",
+     "slideBullets": [
+      "Animal scaffold",
+      "What is weight shift?",
+      "Animal construction"
+     ],
+     "sourceRefs": [
+      {
+       "source": "bammes-2017",
+       "locator": "quadruped construction and comparative anatomy (see Ellenberger atlas)"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Sequences and selection diagram. Spoken point: The angle and mass of neck and head balance the body in animals and carry much of the species' character and movement.",
+     "narration": "Now to Animal construction. Quadruped landmarks: Shoulder, elbow, wrist, hip, knee, and hock positions explain leg action in four-legged animals and prevent human-like leg errors. You will draw a movement sequence, a draped form studied by fold type, and one animal built on the same scaffold. Look at the edges and the back, not only the celebrated front; makers often reveal their priorities where they expect no audience.",
+     "slideTitle": "Animal construction",
+     "slideBullets": [
+      "Quadruped landmarks",
+      "What is gesture priority in motion?",
+      "Animal construction"
+     ],
+     "sourceRefs": [
+      {
+       "source": "bammes-2017",
+       "locator": "quadruped construction plates"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: worked example for sequences and selection. Spoken point: Choosing the phase of movement that best shows action and balance, rather than drawing an average of several phases.",
+     "narration": "Stay with Sequences and selection for a moment. Neck and head carriage: The angle and mass of neck and head balance the body in animals and carry much of the species' character and movement. Hold that claim up against the example in front of you, and name the exact feature that supports it before you move on.",
+     "slideTitle": "Sequences and selection",
+     "slideBullets": [
+      "Neck and head carriage",
+      "What is photo sequence?",
+      "Sequences and selection"
+     ],
+     "sourceRefs": [
+      {
+       "source": "bammes-2017",
+       "locator": "animal head and neck"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: full step sequence at bench scale. Spoken point: stage order, tool angle, and material state at each decision point.",
+     "narration": "The next step is Sequences and selection. Selection of the moment: Choosing the phase of movement that best shows action and balance, rather than drawing an average of several phases. Work at a pace that lets you stop, step back, and compare the whole page with the subject before adding detail. One more check to keep in mind: Tubular folds hanging from a support point under gravity, widening as they fall, common in skirts, curtains, and sleeves. The useful question is not whether this sounds plausible, but what you would expect to see if it were true, and what would count against it.",
+     "slideTitle": "Sequences and selection",
+     "slideBullets": [
+      "Selection of the moment",
+      "What is pipe folds?",
+      "Sequences and selection"
+     ],
+     "sourceRefs": [
+      {
+       "source": "betti-sale-2011",
+       "locator": "capturing movement"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: common failure beside a corrected version. Spoken point: name the variable that changed, not a general judgment of quality.",
+     "narration": "Turn to Sequences and selection and slow down. Charcoal at large scale: Large paper and charcoal suit fast gesture because broad marks cover the form quickly; dust controls from earlier units still apply. Judge the result by observable evidence in the work itself, then choose exactly one revision rather than starting over.",
+     "slideTitle": "Sequences and selection",
+     "slideBullets": [
+      "Charcoal at large scale",
+      "What is zigzag folds?",
+      "Sequences and selection"
+     ],
+     "sourceRefs": [
+      {
+       "source": "rossol-2001",
+       "locator": "charcoal dust precautions"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: deterministic self-check overlay or measure. Spoken point: how to run the check and record the resulting number.",
+     "narration": "Now to Sequences and selection. When something looks wrong, name the variable you will change next, such as size, angle, value, or edge, rather than erasing everything and starting again. Compare this with the previous point: the contrast, not either point alone, is what sharpens your judgement here.",
+     "slideTitle": "Sequences and selection",
+     "slideBullets": [
+      "Charcoal at large scale",
+      "What is tension folds?",
+      "Sequences and selection"
+     ],
+     "sourceRefs": [
+      {
+       "source": "rossol-2001",
+       "locator": "charcoal dust precautions"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Six gesture frames side by side — compare support leg, torso answer and free limbs to pick the clearest phase",
+     "narration": "Lay your six gestures side by side and compare them before you choose. In each one, find the leg that is straight under load. Then check the pelvis and shoulders: do they answer that leg, or did you draw them level out of habit? Next, look at whatever swings free. An arm or a leg that is off the ground should be helping the balance. Some frames will read as in-between, with the weight halfway from one foot to the other. The frame to develop is one where a stranger could point to the support leg at once.",
+     "slideTitle": "Auditing six frames before choosing",
+     "slideBullets": [
+      "Find the loaded, straight leg in each",
+      "Check that torso answers, not sits level",
+      "Develop the frame with an obvious support"
+     ],
+     "sourceRefs": [
+      {
+       "source": "betti-sale-2011",
+       "locator": "photographic reference for movement"
+      },
+      {
+       "source": "bammes-2017",
+       "locator": "movement and weight"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Bent sleeve with compression, pull and hang points marked — name folds by cause, not by how sharp they look",
+     "narration": "Folds are easy to mislabel when you look only at their shape. A sharp angle near an elbow might tempt you to call everything there zigzag. Ask about the cause instead. On the inner side of the bend, cloth is crowded together, so alternating folds make sense. Across the outer point of the elbow the cloth may be drawn tight, and lines that fan out from that point are tension folds. Lower down, a loose part of the sleeve may simply hang, giving a pipe fold. If you cannot say what is pushing, pulling or hanging, you have not finished looking.",
+     "slideTitle": "One sleeve, three causes",
+     "slideBullets": [
+      "Inner bend crowds cloth into zigzags",
+      "Stretched outer elbow radiates tension folds",
+      "Loose hanging cloth can form pipes"
+     ],
+     "sourceRefs": [
+      {
+       "source": "bridgman-1920",
+       "locator": "drapery fold types"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Quadruped reduced to two torso masses and jointed legs — place the frame first and read the hock correctly",
+     "narration": "For the animal, resist the fur and the face until the frame underneath is standing. Set down the ribcage mass and the pelvis mass, and look at how far apart and how tilted they are in your reference. Then mark the joints of the legs: shoulder, elbow and wrist in front, hip, knee and hock behind. The common trap is the hind leg. If you read the hock as a knee, the limb will seem to bend the wrong way. Count your labelled joints and make sure there are at least six. Your note can then say what was rearranged and what stayed.",
+     "slideTitle": "Building the animal, hind leg included",
+     "slideBullets": [
+      "Torso masses before fur or face",
+      "Do not mistake the hock for knee",
+      "Label six or more joints or landmarks"
+     ],
+     "sourceRefs": [
+      {
+       "source": "bammes-2017",
+       "locator": "quadruped construction plates"
+      },
+      {
+       "source": "bammes-2017",
+       "locator": "quadruped construction and comparative anatomy (see Ellenberger atlas)"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Draped study with a fold label checked against its support point — sources define the type, your reference shows what the cloth did",
+     "narration": "Imagine a claim from your own page: these folds fall from the waist because of gravity. How would you check it? Bridgman's treatment of drapery fold types is the place to compare your label with the type it names, and the Bammes section on clothing and drapery to ask whether the body beneath accounts for it. Neither can confirm what your particular cloth was doing. For that you need your photograph or the cloth itself. A mismatch is a fold you called pipe that starts at no support point, or widens nowhere as it drops. Change the label, or go back and look again.",
+     "slideTitle": "Testing a fold label",
+     "slideBullets": [
+      "Compare the label with the named type",
+      "Only your reference shows this particular cloth",
+      "A pipe fold needs support and widening"
+     ],
+     "sourceRefs": [
+      {
+       "source": "bridgman-1920",
+       "locator": "drapery fold types"
+      },
+      {
+       "source": "bammes-2017",
+       "locator": "clothing and drapery"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Animal in motion with neck angle and bearing feet marked — set the head and neck mass while placing the legs",
+     "narration": "Movement and animals meet in the neck and head. In a standing person you test balance by dropping a line from the pit of the neck. That test belongs to the standing human figure, so do not assume it carries over to four legs unchanged. Look instead at which feet are bearing and where the neck has carried the head. A lowered neck and a raised one give very different impressions of movement. Draw that mass early, with a clear angle, while you place the legs. Leave it to the end and you may attach a head that does not belong to the pose.",
+     "slideTitle": "Neck angle as part of the pose",
+     "slideBullets": [
+      "Human plumb test may not transfer unchanged",
+      "Read bearing feet together with head position",
+      "Place neck mass while placing the legs"
+     ],
+     "sourceRefs": [
+      {
+       "source": "bammes-2017",
+       "locator": "animal head and neck"
+      },
+      {
+       "source": "betti-sale-2011",
+       "locator": "capturing movement"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: rubric levels with exemplars. Spoken point: place your work by observable evidence and choose one revision.",
+     "narration": "Bring the threads together before you practise. Your practice task is this: draw a six-frame gesture sequence of one movement, a draped form with fold types labeled by cause, and one animal constructed from masses and landmarks. Materials — Minimal tier: photo sequences. Standard tier: charcoal, large paper. Judge the attempt against these tests: weight reading: support leg and weight shift are identifiable in each sequence frame — secure when that evidence is visible on the page or in the stage record; if it is not, revise one named variable and record the change; fold causes: pipe, zigzag, and tension folds are each present and labeled with their cause points — secure when that evidence is visible on the page or in the stage record; if it is not, revise one named variable and record the change; body beneath: drapery follows a constructed form visible in the stage record — secure when that evidence is visible on the page or in the stage record; if it is not, revise one named variable and record the change. Before you begin, the safety rule for this task: charcoal dust controls apply (ventilation, damp cleanup, no indoor spray fixative). Use your own or consented photo sequences and public-domain exemplars; no life model is required. Observe animals from a safe distance or from photographs. Finish by stating, in one sentence, what evidence would change your judgement; that sentence is the difference between an opinion and an argument.",
+     "slideTitle": "Practice and judgement",
+     "slideBullets": [
+      "Draw a six-frame gesture sequence of one movement, a draped form",
+      "What is animal scaffold?",
+      "Practice and judgement"
+     ],
+     "sourceRefs": [
+      {
+       "source": "rossol-2001",
+       "locator": "charcoal dust precautions"
+      }
+     ]
+    }
+   ],
+   "shortScript": [
+    {
+     "beat": "Slide: unit title and finished exemplar. Spoken point: Capture gesture and weight shift, draw cloth folds by type, and apply construction to an animal.",
+     "narration": "In short, this unit asks you to do one thing well: capture gesture and weight shift, draw cloth folds by type, and apply construction to an animal. A moving figure cannot be measured at leisure, so gesture becomes the primary tool and construction the check afterward. Weight shift is the story: which foot carries the body, how the pelvis and shoulders answer, and where the free limbs swing for balance. Photo sequences of walking, reaching, or lifting let you study phases of a movement that the eye alone blurs. Safety comes first in the studio: substitute a safer material where you can, then control dust and fumes with ventilation, wear the protective equipment the label calls for, dispose of waste as directed, and keep materials away from food, children, and pets.",
+     "slideTitle": "Figure in motion, drapery & animals",
+     "slideBullets": [
+      "Weight shift",
+      "What is weight shift?",
+      "Gesture and weight shift"
+     ],
+     "sourceRefs": [
+      {
+       "source": "bammes-2017",
+       "locator": "movement and weight"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: materials in Minimal and Standard tiers. Spoken point: substitution-first setup, with the safety note for this unit.",
+     "narration": "First, Gesture and weight shift. Weight shift: Transfer of body weight from one support to another, visible in pelvis tilt, shoulder answer, and which leg is straight under load. Gesture priority in motion: In moving subjects the line of action and balance are captured first; measured construction is applied afterward to the chosen phase. One check to keep in mind: What is weight shift? Transfer of body weight from one support to another, visible in pelvis tilt, shoulder answer, and which leg is straight under load. Drapery adds a second system. Make the test strip, the thumbnail, or the trial patch first; cheap failures on scrap are how expensive surfaces survive.",
+     "slideTitle": "Gesture and weight shift",
+     "slideBullets": [
+      "Weight shift",
+      "What is weight shift?",
+      "Gesture and weight shift"
+     ],
+     "sourceRefs": [
+      {
+       "source": "bammes-2017",
+       "locator": "movement and weight"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: exemplar image. Spoken point: A moving figure or animal whose weight-bearing limbs and fold directions can be traced.",
+     "narration": "Next, Gesture and weight shift. Photo sequence: A series of frames of one movement, used to select the phase where weight shift and action read most clearly. One check to keep in mind: What is gesture priority in motion? In moving subjects the line of action and balance are captured first; measured construction is applied afterward to the chosen phase. Revisit the opening question with this point in hand, and see whether your first answer still stands.",
+     "slideTitle": "Gesture and weight shift",
+     "slideBullets": [
+      "Photo sequence",
+      "What is gesture priority in motion?",
+      "Gesture and weight shift"
+     ],
+     "sourceRefs": [
+      {
+       "source": "betti-sale-2011",
+       "locator": "photographic reference for movement"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: diagram for gesture and weight shift. Spoken point: Transfer of body weight from one support to another, visible in pelvis tilt, shoulder answer, and which leg is straight under load.",
+     "narration": "Next, Fold types and the body beneath. Pipe folds: Tubular folds hanging from a support point under gravity, widening as they fall, common in skirts, curtains, and sleeves. Zigzag folds: Alternating folds formed where cloth is compressed or bends, such as at a bent elbow or a cloth resting on a surface. One check to keep in mind: What is photo sequence? A series of frames of one movement, used to select the phase where weight shift and action read most clearly. Cloth folds are not random wrinkles; they follow gravity, tension, and the forms underneath, and they fall into recognizable types, such as pipe folds hanging from a support point and zigzag folds where cloth is compressed. Look at the edges and the back, not only the celebrated front; makers often reveal their priorities where they expect no audience.",
+     "slideTitle": "Fold types and the body beneath",
+     "slideBullets": [
+      "Pipe folds",
+      "What is photo sequence?",
+      "Fold types and the body beneath"
+     ],
+     "sourceRefs": [
+      {
+       "source": "bridgman-1920",
+       "locator": "drapery fold types"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: step-sequence stages 1-3. Spoken point: the decisions made before detail begins.",
+     "narration": "Next, Animal construction. Drapery over construction: Cloth is drawn over a constructed body or form, so folds begin and end at explainable points instead of floating as pattern. Animal scaffold: An animal is constructed from ribcage and pelvis masses with hinged limbs, as with the human figure, in species proportions. One check to keep in mind: What is pipe folds? Tubular folds hanging from a support point under gravity, widening as they fall, common in skirts, curtains, and sleeves. Hold that claim up against the example in front of you, and name the exact feature that supports it before you move on.",
+     "slideTitle": "Animal construction",
+     "slideBullets": [
+      "Drapery over construction",
+      "What is pipe folds?",
+      "Animal construction"
+     ],
+     "sourceRefs": [
+      {
+       "source": "bridgman-1920",
+       "locator": "drapery over the figure"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: step-sequence stages 4-6. Spoken point: how the work is checked and revised.",
+     "narration": "Next, Sequences and selection. Neck and head carriage: The angle and mass of neck and head balance the body in animals and carry much of the species' character and movement. Selection of the moment: Choosing the phase of movement that best shows action and balance, rather than drawing an average of several phases. One check to keep in mind: What is zigzag folds? Alternating folds formed where cloth is compressed or bends, such as at a bent elbow or a cloth resting on a surface. Drawing the fold type, and the body under it, keeps clothing from looking like crumpled paper. The useful question is not whether this sounds plausible, but what you would expect to see if it were true, and what would count against it.",
+     "slideTitle": "Sequences and selection",
+     "slideBullets": [
+      "Neck and head carriage",
+      "What is zigzag folds?",
+      "Sequences and selection"
+     ],
+     "sourceRefs": [
+      {
+       "source": "bammes-2017",
+       "locator": "animal head and neck"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: rubric and self-checks. Spoken point: judge control of the named variables, record evidence, and set one revision target.",
+     "narration": "Close with practice, not with summary alone. Your task: draw a six-frame gesture sequence of one movement, a draped form with fold types labeled by cause, and one animal constructed from masses and landmarks. Materials — Minimal tier: photo sequences. Standard tier: charcoal, large paper. Check yourself against this standard: weight reading: support leg and weight shift are identifiable in each sequence frame — secure when that evidence is visible on the page or in the stage record; if it is not, revise one named variable and record the change; fold causes: pipe, zigzag, and tension folds are each present and labeled with their cause points — secure when that evidence is visible on the page or in the stage record; if it is not, revise one named variable and record the change. And the safety rule still applies: charcoal dust controls apply (ventilation, damp cleanup, no indoor spray fixative). Use your own or consented photo sequences and public-domain exemplars; no life model is required. Observe animals from a safe distance or from photographs.",
+     "slideTitle": "Practice and judgement",
+     "slideBullets": [
+      "Draw a six-frame gesture sequence of one movement, a draped form",
+      "What is animal scaffold?",
+      "Practice and judgement"
+     ],
+     "sourceRefs": [
+      {
+       "source": "rossol-2001",
+       "locator": "charcoal dust precautions"
+      }
+     ]
+    }
    ]
   },
   "coverage": [
@@ -5434,42 +10533,42 @@ export const SECTION_10_UNITS: ArtUnit[] = [
     "claim": "Weight shift: Transfer of body weight from one support to another, visible in pelvis tilt, shoulder answer, and which leg is straight under load.",
     "assessedBy": [
      "card-0",
-     "quiz-0"
+     "quiz:5"
     ]
    },
    {
     "claim": "Gesture priority in motion: In moving subjects the line of action and balance are captured first; measured construction is applied afterward to the chosen phase.",
     "assessedBy": [
      "card-1",
-     "quiz-1"
+     "quiz:3"
     ]
    },
    {
     "claim": "Photo sequence: A series of frames of one movement, used to select the phase where weight shift and action read most clearly.",
     "assessedBy": [
      "card-2",
-     "quiz-2"
+     "quiz:1"
     ]
    },
    {
     "claim": "Pipe folds: Tubular folds hanging from a support point under gravity, widening as they fall, common in skirts, curtains, and sleeves.",
     "assessedBy": [
      "card-3",
-     "quiz-3"
+     "quiz:2"
     ]
    },
    {
     "claim": "Zigzag folds: Alternating folds formed where cloth is compressed or bends, such as at a bent elbow or a cloth resting on a surface.",
     "assessedBy": [
      "card-4",
-     "quiz-4"
+     "quiz:0"
     ]
    },
    {
     "claim": "Tension folds: Folds radiating from points where cloth is pulled tight over a form, revealing the direction of force and the body beneath.",
     "assessedBy": [
      "card-5",
-     "quiz-5"
+     "quiz:4"
     ]
    },
    {
@@ -5506,7 +10605,7 @@ export const SECTION_10_UNITS: ArtUnit[] = [
   ],
   "prerequisiteNote": "",
   "outcome": "Draw interior or exterior space on site with a limited value plan under changing light.",
-  "entry": "Landscape drawing is composition under time pressure. Light moves, clouds change the value pattern in minutes, and the scene offers far more detail than any page can hold. The defense is a plan made before detail: a thumbnail that fixes the horizon, the large value masses, and the focal order, and a decision about which moment of light the drawing will describe. Interior space obeys the same discipline, with window light instead of sun and furniture instead of trees, which is why a window view is a full equivalent when going outdoors is impractical. This unit combines perspective, atmospheric depth, and value grouping on site. You will make several thumbnails of one view, choose one, block the three value planes, and work in passes that keep the whole scene advancing together, noting the time and light direction so changes are recorded rather than chased. Ink and wash, if used, add a value tool that must be planned in layers from light to dark. The finished drawing is judged by its plan: horizon placement, plane separation, and a focal order that survives squinting. Work at a pace that lets you stop, step back, and compare the whole page with the subject before adding detail. When something looks wrong, name the variable you will change next, such as size, angle, value, or edge, rather than erasing everything and starting again.",
+  "entry": "Landscape drawing reads an environment, not a backdrop: land, sky, weather, and built edges as one changing system. Landscape drawing is composition under time pressure. Light moves, clouds change the value pattern in minutes, and the scene offers far more detail than any page can hold. The defense is a plan made before detail: a thumbnail that fixes the horizon, the large value masses, and the focal order, and a decision about which moment of light the drawing will describe. Interior space obeys the same discipline, with window light instead of sun and furniture instead of trees, which is why a window view is a full equivalent when going outdoors is impractical. This unit combines perspective, atmospheric depth, and value grouping on site. You will make several thumbnails of one view, choose one, block the three value planes, and work in passes that keep the whole scene advancing together, noting the time and light direction so changes are recorded rather than chased. Ink and wash, if used, add a value tool that must be planned in layers from light to dark. The finished drawing is judged by its plan: horizon placement, plane separation, and a focal order that survives squinting. Work at a pace that lets you stop, step back, and compare the whole page with the subject before adding detail. End with the specific passage of the drawing you would redo, and why.",
   "study": [
    {
     "heading": "Choosing and thumbnailing a view",
@@ -5585,7 +10684,7 @@ export const SECTION_10_UNITS: ArtUnit[] = [
       ]
      },
      {
-      "text": "Wash layering: Ink or watercolor wash is built from light to dark in planned layers, because transparent wash cannot be lightened once dark.",
+      "text": "Wash layering: Ink or watercolor wash is built from light to dark in planned layers, because transparent wash is hard to lighten once dark, though lifting depends on pigment, staining, paper, binder, and timing, so reserving whites is generally more predictable.",
       "sourceRefs": [
        {
         "source": "mayer-1991",
@@ -5738,7 +10837,7 @@ export const SECTION_10_UNITS: ArtUnit[] = [
    },
    {
     "front": "What is wash layering in this unit?",
-    "back": "Ink or watercolor wash is built from light to dark in planned layers, because transparent wash cannot be lightened once dark.",
+    "back": "Ink or watercolor wash is built from light to dark in planned layers, because transparent wash is hard to lighten once dark, though lifting depends on pigment, staining, paper, binder, and timing, so reserving whites is generally more predictable.",
     "sourceRefs": [
      {
       "source": "mayer-1991",
@@ -5749,78 +10848,10 @@ export const SECTION_10_UNITS: ArtUnit[] = [
   ],
   "quiz": [
    {
-    "question": "Which statement best describes horizon placement?",
+    "question": "Which option correctly defines sky as value?",
     "options": [
-     "Recorded lighting state the drawing describes",
-     "Eye level deciding ground versus sky emphasis",
-     "Structures placed with perspective checks applied",
-     "Near form establishing scale and depth first"
-    ],
-    "answerIndex": 1,
-    "explanation": "Where eye level cuts the scene, high, middle, or low, deciding how much ground or sky the drawing emphasizes.",
-    "sourceRefs": [
-     {
-      "source": "betti-sale-2011",
-      "locator": "landscape composition"
-     }
-    ]
-   },
-   {
-    "question": "Which statement best describes limited value plan?",
-    "options": [
-     "Scene reduced to few value masses first",
-     "Foliage as masses, silhouette, few accents",
-     "Transparent layers built light to dark only",
-     "All planes advanced together in passes"
-    ],
-    "answerIndex": 0,
-    "explanation": "Reducing the scene to three or four value masses before drawing, so changing light cannot dissolve the design.",
-    "sourceRefs": [
-     {
-      "source": "betti-sale-2011",
-      "locator": "value planning in landscape"
-     }
-    ]
-   },
-   {
-    "question": "Which statement best describes light moment?",
-    "options": [
-     "Eye level deciding ground versus sky emphasis",
-     "Structures placed with perspective checks applied",
-     "Near form establishing scale and depth first",
-     "Recorded lighting state the drawing describes"
-    ],
-    "answerIndex": 3,
-    "explanation": "The specific lighting state the drawing describes, recorded with time and sun or window direction, instead of an average of changing light.",
-    "sourceRefs": [
-     {
-      "source": "betti-sale-2011",
-      "locator": "drawing outdoors and changing light"
-     }
-    ]
-   },
-   {
-    "question": "Which statement best describes foreground anchor?",
-    "options": [
-     "Time, weather, light direction noted on page",
-     "Squinting to verify large value masses match",
-     "Near form establishing scale and depth first",
-     "Eye level deciding ground versus sky emphasis"
-    ],
-    "answerIndex": 2,
-    "explanation": "A near form, such as a branch, wall, or chair, that establishes scale and depth against the farther planes.",
-    "sourceRefs": [
-     {
-      "source": "betti-sale-2011",
-      "locator": "foreground in landscape"
-     }
-    ]
-   },
-   {
-    "question": "Which statement best describes sky as value?",
-    "options": [
-     "All planes advanced together in passes",
-     "Sky planned as a light value shape",
+     "All planes advanced together in passes in this account",
+     "Sky planned as a light value shape as the main point",
      "Scene reduced to few value masses first",
      "Foliage as masses, silhouette, few accents"
     ],
@@ -5834,19 +10865,87 @@ export const SECTION_10_UNITS: ArtUnit[] = [
     ]
    },
    {
-    "question": "Which statement best describes tree and foliage masses?",
+    "question": "A learner asks about foreground anchor. Which answer is correct?",
     "options": [
-     "Foliage as masses, silhouette, few accents",
-     "Transparent layers built light to dark only",
-     "Interior view exercising the same decisions",
+     "Eye level deciding ground versus sky emphasis",
+     "Squinting to verify large value masses match",
+     "Time, weather, light direction noted on page",
      "Near form establishing scale and depth first"
     ],
-    "answerIndex": 0,
+    "answerIndex": 3,
+    "explanation": "A near form, such as a branch, wall, or chair, that establishes scale and depth against the farther planes.",
+    "sourceRefs": [
+     {
+      "source": "betti-sale-2011",
+      "locator": "foreground in landscape"
+     }
+    ]
+   },
+   {
+    "question": "In practice, tree and foliage masses refers to what?",
+    "options": [
+     "Transparent layers built light to dark only",
+     "Interior view exercising the same decisions",
+     "Foliage as masses, silhouette, few accents",
+     "Near form establishing scale and depth first"
+    ],
+    "answerIndex": 2,
     "explanation": "Foliage is drawn as large value masses with a silhouette and a few interior accents, not as thousands of individual leaves.",
     "sourceRefs": [
      {
       "source": "betti-sale-2011",
       "locator": "drawing trees and foliage"
+     }
+    ]
+   },
+   {
+    "question": "Which statement best describes limited value plan?",
+    "options": [
+     "Transparent layers built light to dark only",
+     "Scene reduced to few value masses first",
+     "Foliage as masses, silhouette, few accents",
+     "All planes advanced together in passes"
+    ],
+    "answerIndex": 1,
+    "explanation": "Reducing the scene to three or four value masses before drawing, so changing light cannot dissolve the design.",
+    "sourceRefs": [
+     {
+      "source": "betti-sale-2011",
+      "locator": "value planning in landscape"
+     }
+    ]
+   },
+   {
+    "question": "What does light moment mean in this unit?",
+    "options": [
+     "Recorded lighting state the drawing describes",
+     "Eye level deciding ground versus sky emphasis",
+     "Structures placed with perspective checks applied",
+     "Near form establishing scale and depth first"
+    ],
+    "answerIndex": 0,
+    "explanation": "The specific lighting state the drawing describes, recorded with time and sun or window direction, instead of an average of changing light.",
+    "sourceRefs": [
+     {
+      "source": "betti-sale-2011",
+      "locator": "drawing outdoors and changing light"
+     }
+    ]
+   },
+   {
+    "question": "Which description of horizon placement is accurate?",
+    "options": [
+     "Structures placed with perspective checks applied",
+     "Recorded lighting state the drawing describes",
+     "Eye level deciding ground versus sky emphasis",
+     "Near form establishing scale and depth first"
+    ],
+    "answerIndex": 2,
+    "explanation": "Where eye level cuts the scene, high, middle, or low, deciding how much ground or sky the drawing emphasizes.",
+    "sourceRefs": [
+     {
+      "source": "betti-sale-2011",
+      "locator": "landscape composition"
      }
     ]
    }
@@ -5918,13 +11017,478 @@ export const SECTION_10_UNITS: ArtUnit[] = [
     "Slide: Value plan under changing light diagram. Spoken point: A near form, such as a branch, wall, or chair, that establishes scale and depth against the farther planes.",
     "Slide: worked example for value plan under changing light. Spoken point: The sky is usually among the lightest values and is planned as a shape, not left as blank paper by default.",
     "Slide: Space cues in the field diagram. Spoken point: Buildings and structures in a landscape are placed with perspective checks, however sketchy the handling, so they sit in the space.",
-    "Slide: worked example for space cues in the field. Spoken point: Ink or watercolor wash is built from light to dark in planned layers, because transparent wash cannot be lightened once dark.",
+    "Slide: worked example for space cues in the field. Spoken point: Ink or watercolor wash is built from light to dark in planned layers, because transparent wash is hard to lighten once dark, though lifting depends on pigment, staining, paper, binder, and timing, so reserving whites is generally more predictable.",
     "Slide: Working in passes on site diagram. Spoken point: An interior or window view exercising the same horizon, plane, and value decisions when outdoor work is impractical or unsafe.",
     "Slide: worked example for working in passes on site. Spoken point: Advancing sky, distance, middle ground, and foreground together in passes so no area is finished against an unplanned neighbor.",
     "Slide: full step sequence at bench scale. Spoken point: stage order, tool angle, and material state at each decision point.",
     "Slide: common failure beside a corrected version. Spoken point: name the variable that changed, not a general judgment of quality.",
     "Slide: deterministic self-check overlay or measure. Spoken point: how to run the check and record the resulting number.",
+    "Slide: A view reduced to thumbnail, value plan, then sketch — each stage answers a different question about the same scene",
+    "Slide: Sky, distance and foreground masses as clouds shift — chasing the new light produces shadows that disagree with each other",
+    "Slide: Numbered stages from four thumbnails to field notes — a strong attempt leaves visible evidence at every step",
+    "Slide: A window or interior view blocked in planes — furniture and walls take the roles of trees and structures",
+    "Slide: A finished sketch beside its value plan, considered for ink and wash — different references check different claims",
     "Slide: rubric levels with exemplars. Spoken point: place your work by observable evidence and choose one revision."
+   ],
+   "deepScript": [
+    {
+     "beat": "Slide: unit title and outcome. Spoken point: Draw interior or exterior space on site with a limited value plan under changing light.",
+     "narration": "This lecture is about Landscape & environment. By the end, you should be able to do this: draw interior or exterior space on site with a limited value plan under changing light. Landscape drawing is composition under time pressure. Light moves, clouds change the value pattern in minutes, and the scene offers far more detail than any page can hold. The defense is a plan made before detail: a thumbnail that fixes the horizon, the large value masses, and the focal order, and a decision about which moment of light the drawing will describe. Look at the image on screen: thumbnail four views or crops; choose one, then Fix horizon, value masses, focal order, light moment, then Block sky, distance; describe what you actually see before you interpret it. Safety comes first in the studio: substitute a safer material where you can, then control dust and fumes with ventilation, wear the protective equipment the label calls for, dispose of waste as directed, and keep materials away from food, children, and pets. Separate what is observed from what is inferred; the observation can be checked by anyone, while the inference has to earn its keep.",
+     "slideTitle": "Landscape & environment",
+     "slideBullets": [
+      "Horizon placement",
+      "What is horizon placement?",
+      "Choosing and thumbnailing a view"
+     ],
+     "sourceRefs": [
+      {
+       "source": "betti-sale-2011",
+       "locator": "landscape composition"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: workspace and materials tiers. Spoken point: safe setup by substitution first, then the Standard-tier option.",
+     "narration": "Now to Choosing and thumbnailing a view. Horizon placement: Where eye level cuts the scene, high, middle, or low, deciding how much ground or sky the drawing emphasizes. One check to keep in mind: What is limited value plan? Reducing the scene to three or four value masses before drawing, so changing light cannot dissolve the design. Interior space obeys the same discipline, with window light instead of sun and furniture instead of trees, which is why a window view is a full equivalent when going outdoors is impractical. Ask who made this, for whom, and under what constraint, since the answer changes what the evidence can prove.",
+     "slideTitle": "Choosing and thumbnailing a view",
+     "slideBullets": [
+      "Horizon placement",
+      "What is limited value plan?",
+      "Choosing and thumbnailing a view"
+     ],
+     "sourceRefs": [
+      {
+       "source": "betti-sale-2011",
+       "locator": "landscape composition"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: exemplar image. Spoken point: A landscape organized into sky, distance, and dark foreground masses.",
+     "narration": "Stay with Choosing and thumbnailing a view for a moment. Limited value plan: Reducing the scene to three or four value masses before drawing, so changing light cannot dissolve the design. One check to keep in mind: What is light moment? The specific lighting state the drawing describes, recorded with time and sun or window direction, instead of an average of changing light. One more check to keep in mind: Where eye level cuts the scene, high, middle, or low, deciding how much ground or sky the drawing emphasizes. Work from the large relationships to the small ones, and step back often enough that the whole stays in charge of the parts.",
+     "slideTitle": "Choosing and thumbnailing a view",
+     "slideBullets": [
+      "Limited value plan",
+      "What is light moment?",
+      "Choosing and thumbnailing a view"
+     ],
+     "sourceRefs": [
+      {
+       "source": "betti-sale-2011",
+       "locator": "value planning in landscape"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Choosing and thumbnailing a view diagram. Spoken point: Where eye level cuts the scene, high, middle, or low, deciding how much ground or sky the drawing emphasizes.",
+     "narration": "The next step is Choosing and thumbnailing a view. Light moment: The specific lighting state the drawing describes, recorded with time and sun or window direction, instead of an average of changing light. One check to keep in mind: What is foreground anchor? A near form, such as a branch, wall, or chair, that establishes scale and depth against the farther planes. This unit combines perspective, atmospheric depth, and value grouping on site. Look at the image on screen: one view as thumbnail, three-value plan, and finished sketch in three panels with light direction noted; describe what you actually see before you interpret it. Notice what this leaves out, and whether the omission is a gap in the evidence or a choice made by the maker.",
+     "slideTitle": "Choosing and thumbnailing a view",
+     "slideBullets": [
+      "Light moment",
+      "What is foreground anchor?",
+      "Choosing and thumbnailing a view"
+     ],
+     "sourceRefs": [
+      {
+       "source": "betti-sale-2011",
+       "locator": "drawing outdoors and changing light"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: worked example for choosing and thumbnailing a view. Spoken point: Reducing the scene to three or four value masses before drawing, so changing light cannot dissolve the design.",
+     "narration": "Turn to Value plan under changing light and slow down. Foreground anchor: A near form, such as a branch, wall, or chair, that establishes scale and depth against the farther planes. One check to keep in mind: What is sky as value? The sky is usually among the lightest values and is planned as a shape, not left as blank paper by default. Test the claim at a different scale: what reads clearly from across the room may dissolve, or reverse, at arm's length.",
+     "slideTitle": "Value plan under changing light",
+     "slideBullets": [
+      "Foreground anchor",
+      "What is sky as value?",
+      "Value plan under changing light"
+     ],
+     "sourceRefs": [
+      {
+       "source": "betti-sale-2011",
+       "locator": "foreground in landscape"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Value plan under changing light diagram. Spoken point: A near form, such as a branch, wall, or chair, that establishes scale and depth against the farther planes.",
+     "narration": "Now to Value plan under changing light. Sky as value: The sky is usually among the lightest values and is planned as a shape, not left as blank paper by default. One check to keep in mind: What is tree and foliage masses? Foliage is drawn as large value masses with a silhouette and a few interior accents, not as thousands of individual leaves. You will make several thumbnails of one view, choose one, block the three value planes, and work in passes that keep the whole scene advancing together, noting the time and light direction so changes are recorded rather than chased. One more check to keep in mind: Reducing the scene to three or four value masses before drawing, so changing light cannot dissolve the design. Keep the chronology straight here, because a cause that arrives after its supposed effect is not a cause at all.",
+     "slideTitle": "Value plan under changing light",
+     "slideBullets": [
+      "Sky as value",
+      "What is tree and foliage masses?",
+      "Value plan under changing light"
+     ],
+     "sourceRefs": [
+      {
+       "source": "betti-sale-2011",
+       "locator": "sky and value"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: worked example for value plan under changing light. Spoken point: The sky is usually among the lightest values and is planned as a shape, not left as blank paper by default.",
+     "narration": "Stay with Value plan under changing light for a moment. Tree and foliage masses: Foliage is drawn as large value masses with a silhouette and a few interior accents, not as thousands of individual leaves. One check to keep in mind: What is architectural accents? Buildings and structures in a landscape are placed with perspective checks, however sketchy the handling, so they sit in the space. Name the material and the process before you name the style; style labels explain less than they appear to.",
+     "slideTitle": "Value plan under changing light",
+     "slideBullets": [
+      "Tree and foliage masses",
+      "What is architectural accents?",
+      "Value plan under changing light"
+     ],
+     "sourceRefs": [
+      {
+       "source": "betti-sale-2011",
+       "locator": "drawing trees and foliage"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Space cues in the field diagram. Spoken point: Buildings and structures in a landscape are placed with perspective checks, however sketchy the handling, so they sit in the space.",
+     "narration": "The next step is Space cues in the field. Architectural accents: Buildings and structures in a landscape are placed with perspective checks, however sketchy the handling, so they sit in the space. One check to keep in mind: What is wash layering? Ink or watercolor wash is built from light to dark in planned layers, because transparent wash is hard to lighten once dark, though lifting depends on pigment, staining, paper, binder, and timing, so reserving whites is generally more predictable. Ink and wash, if used, add a value tool that must be planned in layers from light to dark. Look at the image on screen: public-domain landscape drawing with thumbnail-like value masses and a clear horizon decision; describe what you actually see before you interpret it. Make the test strip, the thumbnail, or the trial patch first; cheap failures on scrap are how expensive surfaces survive.",
+     "slideTitle": "Space cues in the field",
+     "slideBullets": [
+      "Architectural accents",
+      "What is wash layering?",
+      "Space cues in the field"
+     ],
+     "sourceRefs": [
+      {
+       "source": "betti-sale-2011",
+       "locator": "architecture in landscape"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: worked example for space cues in the field. Spoken point: Ink or watercolor wash is built from light to dark in planned layers, because transparent wash is hard to lighten once dark, though lifting depends on pigment, staining, paper, binder, and timing, so reserving whites is generally more predictable.",
+     "narration": "Turn to Space cues in the field and slow down. Wash layering: Ink or watercolor wash is built from light to dark in planned layers, because transparent wash is hard to lighten once dark, though lifting depends on pigment, staining, paper, binder, and timing, so reserving whites is generally more predictable. One check to keep in mind: What is horizon placement? Where eye level cuts the scene, high, middle, or low, deciding how much ground or sky the drawing emphasizes. One more check to keep in mind: The specific lighting state the drawing describes, recorded with time and sun or window direction, instead of an average of changing light. If two explanations fit the same evidence, prefer the one that also explains the awkward detail, not only the obvious one.",
+     "slideTitle": "Space cues in the field",
+     "slideBullets": [
+      "Wash layering",
+      "What is horizon placement?",
+      "Space cues in the field"
+     ],
+     "sourceRefs": [
+      {
+       "source": "mayer-1991",
+       "locator": "ink and wash media"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Working in passes on site diagram. Spoken point: An interior or window view exercising the same horizon, plane, and value decisions when outdoor work is impractical or unsafe.",
+     "narration": "Now to Space cues in the field. Field notes: Time, weather, light direction, and color notes written on the page, turning a sketch into a record that can be developed later. The finished drawing is judged by its plan: horizon placement, plane separation, and a focal order that survives squinting. Watch how the parts are joined, literally or figuratively, since joins are where intentions meet resistance.",
+     "slideTitle": "Space cues in the field",
+     "slideBullets": [
+      "Field notes",
+      "What is limited value plan?",
+      "Space cues in the field"
+     ],
+     "sourceRefs": [
+      {
+       "source": "betti-sale-2011",
+       "locator": "sketchbook practice"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: worked example for working in passes on site. Spoken point: Advancing sky, distance, middle ground, and foreground together in passes so no area is finished against an unplanned neighbor.",
+     "narration": "Stay with Working in passes on site for a moment. Window equivalent: An interior or window view exercising the same horizon, plane, and value decisions when outdoor work is impractical or unsafe. Consider the audience this was made for, and what that audience already knew, feared, or wanted to be told.",
+     "slideTitle": "Working in passes on site",
+     "slideBullets": [
+      "Window equivalent",
+      "What is light moment?",
+      "Working in passes on site"
+     ],
+     "sourceRefs": [
+      {
+       "source": "betti-sale-2011",
+       "locator": "interior space drawing"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: full step sequence at bench scale. Spoken point: stage order, tool angle, and material state at each decision point.",
+     "narration": "The next step is Working in passes on site. Pass discipline: Advancing sky, distance, middle ground, and foreground together in passes so no area is finished against an unplanned neighbor. Work at a pace that lets you stop, step back, and compare the whole page with the subject before adding detail. One more check to keep in mind: A near form, such as a branch, wall, or chair, that establishes scale and depth against the farther planes. Distinguish a surviving example from a typical one; survival is itself a filter, and it is rarely neutral.",
+     "slideTitle": "Working in passes on site",
+     "slideBullets": [
+      "Pass discipline",
+      "What is foreground anchor?",
+      "Working in passes on site"
+     ],
+     "sourceRefs": [
+      {
+       "source": "betti-sale-2011",
+       "locator": "working the whole drawing"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: common failure beside a corrected version. Spoken point: name the variable that changed, not a general judgment of quality.",
+     "narration": "Turn to Working in passes on site and slow down. Squint test in the field: Squinting at scene and page together to verify that large value masses match before detail is added or judged. Judge the result by observable evidence in the work itself, then choose exactly one revision rather than starting over.",
+     "slideTitle": "Working in passes on site",
+     "slideBullets": [
+      "Squint test in the field",
+      "What is sky as value?",
+      "Working in passes on site"
+     ],
+     "sourceRefs": [
+      {
+       "source": "betti-sale-2011",
+       "locator": "checking value in landscape"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: deterministic self-check overlay or measure. Spoken point: how to run the check and record the resulting number.",
+     "narration": "Now to Working in passes on site. When something looks wrong, name the variable you will change next, such as size, angle, value, or edge, rather than erasing everything and starting again. Ask what a sceptic would demand next, and whether the material in this unit can supply it or honestly cannot.",
+     "slideTitle": "Working in passes on site",
+     "slideBullets": [
+      "Squint test in the field",
+      "What is tree and foliage masses?",
+      "Working in passes on site"
+     ],
+     "sourceRefs": [
+      {
+       "source": "betti-sale-2011",
+       "locator": "checking value in landscape"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: A view reduced to thumbnail, value plan, then sketch — each stage answers a different question about the same scene",
+     "narration": "Picture one view passing through three states. First it is a tiny thumbnail, where the only questions are where the horizon sits and how the big shapes divide the rectangle. Next it becomes a value plan. Here you decide that, say, the sky stays light, the distance sits a step darker, and the foreground carries the weight. Only then does it turn into a finished sketch. Try reading a landscape with its detail covered. If sky, distance and a dark foreground still explain the space, the plan is doing its job. If they merge, extra leaves or window frames will not rescue it. Go back and separate the masses.",
+     "slideTitle": "One view, three states",
+     "slideBullets": [
+      "Thumbnail settles horizon and masses",
+      "Value plan fixes the light",
+      "Finished sketch adds detail last"
+     ],
+     "sourceRefs": [
+      {
+       "source": "betti-sale-2011",
+       "locator": "value planning in landscape"
+      },
+      {
+       "source": "betti-sale-2011",
+       "locator": "landscape composition"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Sky, distance and foreground masses as clouds shift — chasing the new light produces shadows that disagree with each other",
+     "narration": "Here is a tempting mistake. Halfway through, a cloud clears and the scene suddenly looks better. You darken one shadow to match what you see now, then another a few minutes later from a different angle. Each mark was observed, yet together they describe no moment at all. Your written note of time and light direction is the referee. Compare every cast shadow with it; the practice asks for agreement within about fifteen degrees. If a shadow disagrees, change that shadow, not the note. And if the new light really is the drawing you want, make a new thumbnail and plan it as its own study.",
+     "slideTitle": "When the clouds move",
+     "slideBullets": [
+      "Hold the recorded light moment",
+      "Check shadows against the noted direction",
+      "Plan new light as a separate study"
+     ],
+     "sourceRefs": [
+      {
+       "source": "betti-sale-2011",
+       "locator": "drawing outdoors and changing light"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Numbered stages from four thumbnails to field notes — a strong attempt leaves visible evidence at every step",
+     "narration": "When you practise, make your four crops differ in ways that matter. Try a high horizon and a low one, or a crop that brings a branch, wall or chair close against one that leaves it out. Four near copies give you nothing to choose between. Mark the winner on the sheet and write the light moment beside your value plan. During the drawing, photograph each stage. A good record shows all four planes arriving together. If one tree is fully finished while the sky is still untouched, you can see exactly where pass discipline slipped, and you can name what to change on the next round.",
+     "slideTitle": "Leaving a trail as you draw",
+     "slideBullets": [
+      "Four crops differ in real ways",
+      "Mark the chosen crop clearly",
+      "Photograph each stage as you go"
+     ],
+     "sourceRefs": [
+      {
+       "source": "betti-sale-2011",
+       "locator": "sketchbook practice"
+      },
+      {
+       "source": "betti-sale-2011",
+       "locator": "working the whole drawing"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: A window or interior view blocked in planes — furniture and walls take the roles of trees and structures",
+     "narration": "Suppose you are indoors. A chair near you becomes the foreground anchor. The far wall, or whatever lies beyond the window, takes the place of distance. Furniture stands in for trees, so treat any busy, many-edged object as one mass with a silhouette and a few accents. Walls and tables need the same perspective checks you would give a building outside, even if your line stays loose. Ask one question of the result: does the near form actually make the rest recede? If the chair and the wall share the same value and equally hard edges, the room will flatten, so change one of those two variables.",
+     "slideTitle": "The room as a landscape",
+     "slideBullets": [
+      "Window light replaces the sun",
+      "A near chair anchors the depth",
+      "Perspective checks place walls and furniture"
+     ],
+     "sourceRefs": [
+      {
+       "source": "betti-sale-2011",
+       "locator": "interior space drawing"
+      },
+      {
+       "source": "betti-sale-2011",
+       "locator": "foreground in landscape"
+      },
+      {
+       "source": "betti-sale-2011",
+       "locator": "architecture in landscape"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: A finished sketch beside its value plan, considered for ink and wash — different references check different claims",
+     "narration": "This unit makes two kinds of claim, and they are checked differently. That transparent wash is hard to lighten reliably once dark, though some pigments lift, is a claim about the medium, so the place to look is the Mayer reference on ink and wash. Guidance on planning the sky and checking value points to the Betti and Sale passages on landscape. Neither can tell you whether your own sky is the right value today. That takes squinting at scene and page together. A mismatch would look like a sky you planned as light that reads heavier than the distance below it. Record it, then adjust the plan or the next wash layer.",
+     "slideTitle": "What each reference can settle",
+     "slideBullets": [
+      "Wash claim: consult the media reference",
+      "Sky and value: consult landscape passages",
+      "Your page: judge by your own comparison"
+     ],
+     "sourceRefs": [
+      {
+       "source": "mayer-1991",
+       "locator": "ink and wash media"
+      },
+      {
+       "source": "betti-sale-2011",
+       "locator": "checking value in landscape"
+      },
+      {
+       "source": "betti-sale-2011",
+       "locator": "sky and value"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: rubric levels with exemplars. Spoken point: place your work by observable evidence and choose one revision.",
+     "narration": "Bring the threads together before you practise. Your practice task is this: on site outdoors, at a window, or in an interior, thumbnail four crops of one view, then complete one drawing from a three-value plan with time and light direction recorded. Materials — Minimal tier: sketchbook, pencil. Standard tier: ink and wash kit. Judge the attempt against these tests: plan first: thumbnails and value plan precede the finished drawing in the record — secure when that evidence is visible on the page or in the stage record; if it is not, revise one named variable and record the change; horizon decision: placement is deliberate and consistent with eye level — secure when that evidence is visible on the page or in the stage record; if it is not, revise one named variable and record the change; plane separation: sky, distance, middle ground, and foreground hold planned value ranges — secure when that evidence is visible on the page or in the stage record; if it is not, revise one named variable and record the change. Before you begin, the safety rule for this task: outdoors: safe seated vantage, sun and weather protection, awareness of traffic and private property; the window/interior equivalent is always acceptable. Ink: keep off skin and food surfaces, wash hands, dispose of wash water by local guidance.",
+     "slideTitle": "Practice and judgement",
+     "slideBullets": [
+      "On site outdoors, at a window, or in an interior, thumbnail",
+      "What is wash layering?",
+      "Practice and judgement"
+     ],
+     "sourceRefs": [
+      {
+       "source": "betti-sale-2011",
+       "locator": "checking value in landscape"
+      }
+     ]
+    }
+   ],
+   "shortScript": [
+    {
+     "beat": "Slide: unit title and finished exemplar. Spoken point: Draw interior or exterior space on site with a limited value plan under changing light.",
+     "narration": "In short, this unit asks you to do one thing well: draw interior or exterior space on site with a limited value plan under changing light. Landscape drawing is composition under time pressure. Light moves, clouds change the value pattern in minutes, and the scene offers far more detail than any page can hold. The defense is a plan made before detail: a thumbnail that fixes the horizon, the large value masses, and the focal order, and a decision about which moment of light the drawing will describe. Safety comes first in the studio: substitute a safer material where you can, then control dust and fumes with ventilation, wear the protective equipment the label calls for, dispose of waste as directed, and keep materials away from food, children, and pets.",
+     "slideTitle": "Landscape & environment",
+     "slideBullets": [
+      "Horizon placement",
+      "What is horizon placement?",
+      "Choosing and thumbnailing a view"
+     ],
+     "sourceRefs": [
+      {
+       "source": "betti-sale-2011",
+       "locator": "landscape composition"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: materials in Minimal and Standard tiers. Spoken point: substitution-first setup, with the safety note for this unit.",
+     "narration": "First, Choosing and thumbnailing a view. Horizon placement: Where eye level cuts the scene, high, middle, or low, deciding how much ground or sky the drawing emphasizes. Limited value plan: Reducing the scene to three or four value masses before drawing, so changing light cannot dissolve the design. One check to keep in mind: What is horizon placement? Where eye level cuts the scene, high, middle, or low, deciding how much ground or sky the drawing emphasizes. Interior space obeys the same discipline, with window light instead of sun and furniture instead of trees, which is why a window view is a full equivalent when going outdoors is impractical. Make the test strip, the thumbnail, or the trial patch first; cheap failures on scrap are how expensive surfaces survive.",
+     "slideTitle": "Choosing and thumbnailing a view",
+     "slideBullets": [
+      "Horizon placement",
+      "What is horizon placement?",
+      "Choosing and thumbnailing a view"
+     ],
+     "sourceRefs": [
+      {
+       "source": "betti-sale-2011",
+       "locator": "landscape composition"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: exemplar image. Spoken point: A landscape organized into sky, distance, and dark foreground masses.",
+     "narration": "Next, Choosing and thumbnailing a view. Light moment: The specific lighting state the drawing describes, recorded with time and sun or window direction, instead of an average of changing light. One check to keep in mind: What is limited value plan? Reducing the scene to three or four value masses before drawing, so changing light cannot dissolve the design. If two explanations fit the same evidence, prefer the one that also explains the awkward detail, not only the obvious one.",
+     "slideTitle": "Choosing and thumbnailing a view",
+     "slideBullets": [
+      "Light moment",
+      "What is limited value plan?",
+      "Choosing and thumbnailing a view"
+     ],
+     "sourceRefs": [
+      {
+       "source": "betti-sale-2011",
+       "locator": "drawing outdoors and changing light"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: diagram for choosing and thumbnailing a view. Spoken point: Where eye level cuts the scene, high, middle, or low, deciding how much ground or sky the drawing emphasizes.",
+     "narration": "Next, Value plan under changing light. Foreground anchor: A near form, such as a branch, wall, or chair, that establishes scale and depth against the farther planes. Sky as value: The sky is usually among the lightest values and is planned as a shape, not left as blank paper by default. One check to keep in mind: What is light moment? The specific lighting state the drawing describes, recorded with time and sun or window direction, instead of an average of changing light. This unit combines perspective, atmospheric depth, and value grouping on site. Watch how the parts are joined, literally or figuratively, since joins are where intentions meet resistance.",
+     "slideTitle": "Value plan under changing light",
+     "slideBullets": [
+      "Foreground anchor",
+      "What is light moment?",
+      "Value plan under changing light"
+     ],
+     "sourceRefs": [
+      {
+       "source": "betti-sale-2011",
+       "locator": "foreground in landscape"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: step-sequence stages 1-3. Spoken point: the decisions made before detail begins.",
+     "narration": "Next, Space cues in the field. Architectural accents: Buildings and structures in a landscape are placed with perspective checks, however sketchy the handling, so they sit in the space. Wash layering: Ink or watercolor wash is built from light to dark in planned layers, because transparent wash is hard to lighten once dark, though lifting depends on pigment, staining, paper, binder, and timing, so reserving whites is generally more predictable. One check to keep in mind: What is foreground anchor? A near form, such as a branch, wall, or chair, that establishes scale and depth against the farther planes. Consider the audience this was made for, and what that audience already knew, feared, or wanted to be told.",
+     "slideTitle": "Space cues in the field",
+     "slideBullets": [
+      "Architectural accents",
+      "What is foreground anchor?",
+      "Space cues in the field"
+     ],
+     "sourceRefs": [
+      {
+       "source": "betti-sale-2011",
+       "locator": "architecture in landscape"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: step-sequence stages 4-6. Spoken point: how the work is checked and revised.",
+     "narration": "Next, Working in passes on site. Window equivalent: An interior or window view exercising the same horizon, plane, and value decisions when outdoor work is impractical or unsafe. Pass discipline: Advancing sky, distance, middle ground, and foreground together in passes so no area is finished against an unplanned neighbor. One check to keep in mind: What is sky as value? The sky is usually among the lightest values and is planned as a shape, not left as blank paper by default. You will make several thumbnails of one view, choose one, block the three value planes, and work in passes that keep the whole scene advancing together, noting the time and light direction so changes are recorded rather than chased. Distinguish a surviving example from a typical one; survival is itself a filter, and it is rarely neutral.",
+     "slideTitle": "Working in passes on site",
+     "slideBullets": [
+      "Window equivalent",
+      "What is sky as value?",
+      "Working in passes on site"
+     ],
+     "sourceRefs": [
+      {
+       "source": "betti-sale-2011",
+       "locator": "interior space drawing"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: rubric and self-checks. Spoken point: judge control of the named variables, record evidence, and set one revision target.",
+     "narration": "Close with practice, not with summary alone. Your task: on site outdoors, at a window, or in an interior, thumbnail four crops of one view, then complete one drawing from a three-value plan with time and light direction recorded. Materials — Minimal tier: sketchbook, pencil. Standard tier: ink and wash kit. Check yourself against this standard: plan first: thumbnails and value plan precede the finished drawing in the record — secure when that evidence is visible on the page or in the stage record; if it is not, revise one named variable and record the change; horizon decision: placement is deliberate and consistent with eye level — secure when that evidence is visible on the page or in the stage record; if it is not, revise one named variable and record the change. And the safety rule still applies: outdoors: safe seated vantage, sun and weather protection, awareness of traffic and private property; the window/interior equivalent is always acceptable. Ink: keep off skin and food surfaces, wash hands, dispose of wash water by local guidance.",
+     "slideTitle": "Practice and judgement",
+     "slideBullets": [
+      "On site outdoors, at a window, or in an interior, thumbnail",
+      "What is wash layering?",
+      "Practice and judgement"
+     ],
+     "sourceRefs": [
+      {
+       "source": "betti-sale-2011",
+       "locator": "checking value in landscape"
+      }
+     ]
+    }
    ]
   },
   "coverage": [
@@ -5932,42 +11496,42 @@ export const SECTION_10_UNITS: ArtUnit[] = [
     "claim": "Horizon placement: Where eye level cuts the scene, high, middle, or low, deciding how much ground or sky the drawing emphasizes.",
     "assessedBy": [
      "card-0",
-     "quiz-0"
+     "quiz:5"
     ]
    },
    {
     "claim": "Limited value plan: Reducing the scene to three or four value masses before drawing, so changing light cannot dissolve the design.",
     "assessedBy": [
      "card-1",
-     "quiz-1"
+     "quiz:3"
     ]
    },
    {
     "claim": "Light moment: The specific lighting state the drawing describes, recorded with time and sun or window direction, instead of an average of changing light.",
     "assessedBy": [
      "card-2",
-     "quiz-2"
+     "quiz:4"
     ]
    },
    {
     "claim": "Foreground anchor: A near form, such as a branch, wall, or chair, that establishes scale and depth against the farther planes.",
     "assessedBy": [
      "card-3",
-     "quiz-3"
+     "quiz:1"
     ]
    },
    {
     "claim": "Sky as value: The sky is usually among the lightest values and is planned as a shape, not left as blank paper by default.",
     "assessedBy": [
      "card-4",
-     "quiz-4"
+     "quiz:0"
     ]
    },
    {
     "claim": "Tree and foliage masses: Foliage is drawn as large value masses with a silhouette and a few interior accents, not as thousands of individual leaves.",
     "assessedBy": [
      "card-5",
-     "quiz-5"
+     "quiz:2"
     ]
    },
    {
@@ -5978,7 +11542,7 @@ export const SECTION_10_UNITS: ArtUnit[] = [
     ]
    },
    {
-    "claim": "Wash layering: Ink or watercolor wash is built from light to dark in planned layers, because transparent wash cannot be lightened once dark.",
+    "claim": "Wash layering: Ink or watercolor wash is built from light to dark in planned layers, because transparent wash is hard to lighten once dark, though lifting depends on pigment, staining, paper, binder, and timing, so reserving whites is generally more predictable.",
     "assessedBy": [
      "card-7",
      "practice"
@@ -6003,13 +11567,13 @@ export const SECTION_10_UNITS: ArtUnit[] = [
   ],
   "prerequisiteNote": "",
   "outcome": "Mix target hues and values from a limited palette and explain simultaneous contrast with your own test cards.",
-  "entry": "Color behaves in two ways that beginners often confuse. Pigments mix subtractively: each added pigment absorbs more light, so mixtures darken and can turn muddy. Perception is relative: the same gray looks lighter on black than on white, and the same orange shifts against blue or against green. Josef Albers built a whole teaching method on that relativity, asking students to make one color look like two, and two colors look like one, with paper test cards. This unit joins the two behaviors. You will mix from a limited palette, a warm and a cool version of each primary plus white and a dark, and learn to hit a target hue at a target value, because value errors ruin more color work than hue errors. You will make simultaneous-contrast cards of your own, so the explanation is something you produced and can measure. Pigment safety is part of the subject: the course palette excludes lead, cadmium, and cobalt pigments and names hue substitutes, and labels are read before any tube is opened. Itten's contrast system is taught as a historical framework, checked against modern color-appearance science rather than presented as physics. A short written note after each session, naming one observation and one next correction, turns practice into a sequence you can improve.",
+  "entry": "Color behaves in two ways that beginners often confuse. Pigments mix subtractively: pigments selectively absorb and scatter light, so chromatic mixtures often darken or neutralize, while adding white or another highly scattering light pigment can lighten a mixture and can turn muddy. Perception is relative: the same gray looks lighter on black than on white, and the same orange shifts against blue or against green. Josef Albers built a whole teaching method on that relativity, asking students to make one color look like two, and two colors look like one, with paper test cards. This unit joins the two behaviors. You will mix from a limited palette, a warm and a cool version of each primary plus white and a dark, and learn to hit a target hue at a target value, because value errors ruin more color work than hue errors. You will make simultaneous-contrast cards of your own, so the explanation is something you produced and can measure. Pigment safety is part of the subject: the course palette excludes lead, cadmium, and cobalt pigments and names hue substitutes, and labels are read before any tube is opened. Itten's contrast system is taught as a historical framework, checked against modern color-appearance science rather than presented as physics. Close by stating what the material refused to do, in one sentence.",
   "study": [
    {
     "heading": "Pigment mixing from a limited palette",
     "bullets": [
      {
-      "text": "Subtractive mixing: Pigments absorb parts of the light spectrum, so mixing pigments subtracts light and mixtures generally darken toward neutral.",
+      "text": "Subtractive mixing: Pigments selectively absorb and scatter light; chromatic mixtures often darken toward neutral, but adding white or a highly scattering light pigment can lighten a mixture.",
       "sourceRefs": [
        {
         "source": "mayer-1991",
@@ -6105,7 +11669,7 @@ export const SECTION_10_UNITS: ArtUnit[] = [
     "heading": "Palette safety and substitutes",
     "bullets": [
      {
-      "text": "Hue substitute: A safer pigment formulated to approximate a toxic pigment's hue, labeled as a hue, whose mixing behavior is tested rather than assumed identical.",
+      "text": "Hue substitute: A pigment formulated to approximate another pigment's hue, labeled as a hue; the hue designation indicates color substitution, not a safety certification, so check the actual pigment identifiers, warnings, and SDS against the exclusions, whose mixing behavior is tested rather than assumed identical.",
       "sourceRefs": [
        {
         "source": "mayer-1991",
@@ -6165,7 +11729,7 @@ export const SECTION_10_UNITS: ArtUnit[] = [
   "cards": [
    {
     "front": "What is subtractive mixing in this unit?",
-    "back": "Pigments absorb parts of the light spectrum, so mixing pigments subtracts light and mixtures generally darken toward neutral.",
+    "back": "Pigments selectively absorb and scatter light; chromatic mixtures often darken toward neutral, but adding white or a highly scattering light pigment can lighten a mixture.",
     "sourceRefs": [
      {
       "source": "mayer-1991",
@@ -6248,13 +11812,13 @@ export const SECTION_10_UNITS: ArtUnit[] = [
    {
     "question": "Which statement best describes subtractive mixing?",
     "options": [
-     "Lead, cadmium, cobalt excluded; substitutes named",
-     "Historical framework checked against modern science",
-     "Small pigment set mixing a wide harmonious range",
-     "Pigments absorbing light, mixtures darkening down"
+     "Historical framework checked against modern science in practice by itself",
+     "Small pigment set mixing a wide harmonious range under those conditions",
+     "Selective absorption and scattering; chromatic mixtures often darken, white can lighten",
+     "Lead, cadmium, cobalt excluded; substitutes named as a general claim in that setting"
     ],
-    "answerIndex": 3,
-    "explanation": "Pigments absorb parts of the light spectrum, so mixing pigments subtracts light and mixtures generally darken toward neutral.",
+    "answerIndex": 2,
+    "explanation": "Pigments selectively absorb and scatter light; chromatic mixtures often darken toward neutral, but adding white or a highly scattering light pigment can lighten a mixture.",
     "sourceRefs": [
      {
       "source": "mayer-1991",
@@ -6263,31 +11827,48 @@ export const SECTION_10_UNITS: ArtUnit[] = [
     ]
    },
    {
-    "question": "Which statement best describes limited palette?",
+    "question": "In practice, hue, value, chroma refers to what?",
     "options": [
-     "Pigments absorbing light, mixtures darkening down",
-     "Lead, cadmium, cobalt excluded; substitutes named",
-     "Small pigment set mixing a wide harmonious range",
-     "Primaries leaning warm or cool toward neighbors"
+     "Which color, how light, how intense it is",
+     "Safer pigment approximating a toxic one's hue",
+     "Proportions recorded so mixtures can repeat",
+     "Grayscale value checked before hue adjustment"
     ],
-    "answerIndex": 2,
-    "explanation": "A small set of pigments, such as warm and cool primaries plus white and a dark, that can mix a wide range while keeping mixtures harmonious.",
+    "answerIndex": 0,
+    "explanation": "Color described by hue (which color), value (how light), and chroma (how intense), three separately adjustable properties in mixing.",
     "sourceRefs": [
      {
-      "source": "mayer-1991",
-      "locator": "palette selection"
+      "source": "fairchild-2013",
+      "locator": "color appearance attributes"
      }
     ]
    },
    {
-    "question": "Which statement best describes excluded pigments?",
+    "question": "Which option correctly defines warm and cool primaries?",
     "options": [
-     "Pigments absorbing light, mixtures darkening down",
-     "Lead, cadmium, cobalt excluded; substitutes named",
-     "Historical framework checked against modern science",
+     "Identical samples shifting with their surrounds",
+     "Vision adjusting to prevailing light conditions",
+     "Primaries leaning warm or cool toward neighbors",
      "Small pigment set mixing a wide harmonious range"
     ],
-    "answerIndex": 1,
+    "answerIndex": 2,
+    "explanation": "Each primary leans warm or cool, for example a warm red toward orange and a cool red toward violet, which decides what mixtures stay clean.",
+    "sourceRefs": [
+     {
+      "source": "itten-1970",
+      "locator": "color contrasts and temperature (historical system)"
+     }
+    ]
+   },
+   {
+    "question": "A learner asks about excluded pigments. Which answer is correct?",
+    "options": [
+     "Selective absorption and scattering; chromatic mixtures often darken, white can lighten",
+     "Historical framework checked against modern science",
+     "Lead, cadmium, cobalt excluded; substitutes named",
+     "Small pigment set mixing a wide harmonious range"
+    ],
+    "answerIndex": 2,
     "explanation": "Lead white, cadmium, and cobalt pigments are excluded from course palettes; hue substitutes such as titanium white and cadmium-hue paints are named instead.",
     "sourceRefs": [
      {
@@ -6298,46 +11879,29 @@ export const SECTION_10_UNITS: ArtUnit[] = [
     "safetyGate": true
    },
    {
-    "question": "Which statement best describes warm and cool primaries?",
+    "question": "What does limited palette mean in this unit?",
     "options": [
-     "Primaries leaning warm or cool toward neighbors",
-     "Identical samples shifting with their surrounds",
-     "Vision adjusting to prevailing light conditions",
-     "Small pigment set mixing a wide harmonious range"
+     "Small pigment set mixing a wide harmonious range",
+     "Lead, cadmium, cobalt excluded; substitutes named",
+     "Selective absorption and scattering; chromatic mixtures often darken, white can lighten",
+     "Primaries leaning warm or cool toward neighbors"
     ],
     "answerIndex": 0,
-    "explanation": "Each primary leans warm or cool, for example a warm red toward orange and a cool red toward violet, which decides what mixtures stay clean.",
+    "explanation": "A small set of pigments, such as warm and cool primaries plus white and a dark, that can mix a wide range while keeping mixtures harmonious.",
     "sourceRefs": [
      {
-      "source": "itten-1970",
-      "locator": "color contrasts and temperature (historical system)"
+      "source": "mayer-1991",
+      "locator": "palette selection"
      }
     ]
    },
    {
-    "question": "Which statement best describes hue, value, chroma?",
+    "question": "Which description of simultaneous contrast is accurate?",
     "options": [
-     "Proportions recorded so mixtures can repeat",
-     "Safer pigment approximating a toxic one's hue",
-     "Grayscale value checked before hue adjustment",
-     "Which color, how light, how intense it is"
-    ],
-    "answerIndex": 3,
-    "explanation": "Color described by hue (which color), value (how light), and chroma (how intense), three separately adjustable properties in mixing.",
-    "sourceRefs": [
-     {
-      "source": "fairchild-2013",
-      "locator": "color appearance attributes"
-     }
-    ]
-   },
-   {
-    "question": "Which statement best describes simultaneous contrast?",
-    "options": [
-     "Primaries leaning warm or cool toward neighbors",
      "Vision adjusting to prevailing light conditions",
+     "Small pigment set mixing a wide harmonious range",
      "Identical samples shifting with their surrounds",
-     "Small pigment set mixing a wide harmonious range"
+     "Primaries leaning warm or cool toward neighbors"
     ],
     "answerIndex": 2,
     "explanation": "A color's appearance shifts with its surround: identical samples look different on different backgrounds, demonstrated with test cards.",
@@ -6394,7 +11958,7 @@ export const SECTION_10_UNITS: ArtUnit[] = [
     "Palette audit: tube labels photographed or listed; zero excluded pigments present."
    ],
    "modelAnswer": "Mixing chart with proportions\n\nSix target mixtures beside targets\n\nContrast cards with explanation of the surround effect",
-   "safety": "Substitution first: no lead white, cadmium, or cobalt pigments; use labeled hue substitutes. No dry pigment handling. Read labels and SDS before opening tubes, keep paint off food surfaces, wash hands, settle brush washings in a jar, and dispose of solids by local household hazardous-waste rules. Stricter substitution for children and pregnancy: labeled non-toxic water-based paints only. Safety gate: pass the marked safety quiz item before starting the practice.",
+   "safety": "Substitution first: no lead white, cadmium, or cobalt pigments; use substitutes only after checking their actual pigment identifiers, warnings, and SDS against the exclusions (a 'hue' label alone is not a safety certification). No dry pigment handling. Read labels and SDS before opening tubes, keep paint off food surfaces, wash hands, settle brush washings in a jar, and dispose of solids by local household hazardous-waste rules. Stricter substitution for children and pregnancy: labeled non-toxic water-based paints only. Safety gate: pass the marked safety quiz item before starting the practice.",
    "safetyGate": true
   },
   "lecture": {
@@ -6402,7 +11966,7 @@ export const SECTION_10_UNITS: ArtUnit[] = [
     "Slide: unit title and finished exemplar. Spoken point: Mix target hues and values from a limited palette and explain simultaneous contrast with your own test cards.",
     "Slide: materials in Minimal and Standard tiers. Spoken point: substitution-first setup, with the safety note for this unit.",
     "Slide: exemplar image. Spoken point: Identical center chips appearing different on light, dark, and complementary surrounds.",
-    "Slide: diagram for pigment mixing from a limited palette. Spoken point: Pigments absorb parts of the light spectrum, so mixing pigments subtracts light and mixtures generally darken toward neutral.",
+    "Slide: diagram for pigment mixing from a limited palette. Spoken point: Pigments selectively absorb and scatter light; chromatic mixtures often darken toward neutral, but adding white or a highly scattering light pigment can lighten a mixture.",
     "Slide: step-sequence stages 1-3. Spoken point: the decisions made before detail begins.",
     "Slide: step-sequence stages 4-6. Spoken point: how the work is checked and revised.",
     "Slide: rubric and self-checks. Spoken point: judge control of the named variables, record evidence, and set one revision target."
@@ -6411,61 +11975,522 @@ export const SECTION_10_UNITS: ArtUnit[] = [
     "Slide: unit title and outcome. Spoken point: Mix target hues and values from a limited palette and explain simultaneous contrast with your own test cards.",
     "Slide: workspace and materials tiers. Spoken point: safe setup by substitution first, then the Standard-tier option.",
     "Slide: exemplar image. Spoken point: Identical center chips appearing different on light, dark, and complementary surrounds.",
-    "Slide: Pigment mixing from a limited palette diagram. Spoken point: Pigments absorb parts of the light spectrum, so mixing pigments subtracts light and mixtures generally darken toward neutral.",
+    "Slide: Pigment mixing from a limited palette diagram. Spoken point: Pigments selectively absorb and scatter light; chromatic mixtures often darken toward neutral, but adding white or a highly scattering light pigment can lighten a mixture.",
     "Slide: worked example for pigment mixing from a limited palette. Spoken point: A small set of pigments, such as warm and cool primaries plus white and a dark, that can mix a wide range while keeping mixtures harmonious.",
     "Slide: Value inside color diagram. Spoken point: Each primary leans warm or cool, for example a warm red toward orange and a cool red toward violet, which decides what mixtures stay clean.",
     "Slide: worked example for value inside color. Spoken point: Color described by hue (which color), value (how light), and chroma (how intense), three separately adjustable properties in mixing.",
     "Slide: Simultaneous contrast diagram. Spoken point: Paper exercises making one color appear as two and two colors appear as one, teaching relativity by production rather than assertion.",
     "Slide: worked example for simultaneous contrast. Spoken point: The visual system adjusts to the prevailing light, so color judgments are made under a stated, consistent light source.",
-    "Slide: Palette safety and substitutes diagram. Spoken point: A safer pigment formulated to approximate a toxic pigment's hue, labeled as a hue, whose mixing behavior is tested rather than assumed identical.",
+    "Slide: Palette safety and substitutes diagram. Spoken point: A pigment formulated to approximate another pigment's hue, labeled as a hue; the hue designation indicates color substitution, not a safety certification, so check the actual pigment identifiers, warnings, and SDS against the exclusions, whose mixing behavior is tested rather than assumed identical.",
     "Slide: worked example for palette safety and substitutes. Spoken point: Written proportions and pigment names for each mixture, so a target color can be repeated and errors can be diagnosed.",
     "Slide: full step sequence at bench scale. Spoken point: stage order, tool angle, and material state at each decision point.",
     "Slide: common failure beside a corrected version. Spoken point: name the variable that changed, not a general judgment of quality.",
     "Slide: deterministic self-check overlay or measure. Spoken point: how to run the check and record the resulting number.",
+    "Slide: Identical center chips on light, dark and complementary surrounds — work through the comparison one change at a time",
+    "Slide: A mixture checked in grayscale beside its target — a dull or mismatched color has more than one possible cause",
+    "Slide: Numbered stages from label reading to grayscale check — a fair test fixes the light and records honest misses",
+    "Slide: Albers-style cards, one color as two and two as one — the two exercises demand opposite surround strategies",
+    "Slide: Palette list with hue substitutes beside a mixing chart — labels, references and test mixtures each answer separate questions",
     "Slide: rubric levels with exemplars. Spoken point: place your work by observable evidence and choose one revision."
+   ],
+   "deepScript": [
+    {
+     "beat": "Slide: unit title and outcome. Spoken point: Mix target hues and values from a limited palette and explain simultaneous contrast with your own test cards.",
+     "narration": "This lecture is about Color: perception, pigment & mixing. By the end, you should be able to do this: mix target hues and values from a limited palette and explain simultaneous contrast with your own test cards. Color behaves in two ways that beginners often confuse. Pigments mix subtractively: pigments selectively absorb and scatter light, so chromatic mixtures often darken or neutralize, while adding white or another highly scattering light pigment can lighten a mixture and can turn muddy. Perception is relative: the same gray looks lighter on black than on white, and the same orange shifts against blue or against green. Look at the image on screen: read labels; confirm palette excludes lead/cadmium/cobalt, then Mix warm/cool primary pairs; chart clean and muddy mixes, then Mix six target; describe what you actually see before you interpret it. Safety comes first in the studio: substitute a safer material where you can, then control dust and fumes with ventilation, wear the protective equipment the label calls for, dispose of waste as directed, and keep materials away from food, children, and pets. Ask what a sceptic would demand next, and whether the material in this unit can supply it or honestly cannot.",
+     "slideTitle": "Color",
+     "slideBullets": [
+      "Subtractive mixing",
+      "What is subtractive mixing?",
+      "Pigment mixing from a limited palette"
+     ],
+     "sourceRefs": [
+      {
+       "source": "mayer-1991",
+       "locator": "pigments and color mixing"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: workspace and materials tiers. Spoken point: safe setup by substitution first, then the Standard-tier option.",
+     "narration": "Now to Pigment mixing from a limited palette. Subtractive mixing: Pigments selectively absorb and scatter light; chromatic mixtures often darken toward neutral, but adding white or a highly scattering light pigment can lighten a mixture. One check to keep in mind: What is limited palette? A small set of pigments, such as warm and cool primaries plus white and a dark, that can mix a wide range while keeping mixtures harmonious. Josef Albers built a whole teaching method on that relativity, asking students to make one color look like two, and two colors look like one, with paper test cards. Follow the money, the labour, and the maintenance, because all three leave traces that formal analysis alone will miss.",
+     "slideTitle": "Pigment mixing from a limited palette",
+     "slideBullets": [
+      "Subtractive mixing",
+      "What is limited palette?",
+      "Pigment mixing from a limited palette"
+     ],
+     "sourceRefs": [
+      {
+       "source": "mayer-1991",
+       "locator": "pigments and color mixing"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: exemplar image. Spoken point: Identical center chips appearing different on light, dark, and complementary surrounds.",
+     "narration": "Stay with Pigment mixing from a limited palette for a moment. Limited palette: A small set of pigments, such as warm and cool primaries plus white and a dark, that can mix a wide range while keeping mixtures harmonious. One check to keep in mind: What is excluded pigments? Lead white, cadmium, and cobalt pigments are excluded from course palettes; hue substitutes such as titanium white and cadmium-hue paints are named instead. One more check to keep in mind: Pigments selectively absorb and scatter light; chromatic mixtures often darken toward neutral, but adding white or a highly scattering light pigment can lighten a mixture. Work from the large relationships to the small ones, and step back often enough that the whole stays in charge of the parts.",
+     "slideTitle": "Pigment mixing from a limited palette",
+     "slideBullets": [
+      "Limited palette",
+      "What is excluded pigments?",
+      "Pigment mixing from a limited palette"
+     ],
+     "sourceRefs": [
+      {
+       "source": "mayer-1991",
+       "locator": "palette selection"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Pigment mixing from a limited palette diagram. Spoken point: Pigments selectively absorb and scatter light; chromatic mixtures often darken toward neutral, but adding white or a highly scattering light pigment can lighten a mixture.",
+     "narration": "The next step is Pigment mixing from a limited palette. Excluded pigments: Lead white, cadmium, and cobalt pigments are excluded from course palettes; hue substitutes such as titanium white and cadmium-hue paints are named instead. One check to keep in mind: What is warm and cool primaries? Each primary leans warm or cool, for example a warm red toward orange and a cool red toward violet, which decides what mixtures stay clean. This unit joins the two behaviors. Look at the image on screen: public-domain color study or print with a limited palette, where value structure survives grayscale conversion; describe what you actually see before you interpret it. Check the term against its opposite: if everything counts as an example, the term has stopped doing work.",
+     "slideTitle": "Pigment mixing from a limited palette",
+     "slideBullets": [
+      "Excluded pigments",
+      "What is warm and cool primaries?",
+      "Pigment mixing from a limited palette"
+     ],
+     "sourceRefs": [
+      {
+       "source": "rossol-2001",
+       "locator": "toxic pigments and substitutes"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: worked example for pigment mixing from a limited palette. Spoken point: A small set of pigments, such as warm and cool primaries plus white and a dark, that can mix a wide range while keeping mixtures harmonious.",
+     "narration": "Turn to Value inside color and slow down. Warm and cool primaries: Each primary leans warm or cool, for example a warm red toward orange and a cool red toward violet, which decides what mixtures stay clean. One check to keep in mind: What is hue, value, chroma? Color described by hue (which color), value (how light), and chroma (how intense), three separately adjustable properties in mixing. Revisit the opening question with this point in hand, and see whether your first answer still stands.",
+     "slideTitle": "Value inside color",
+     "slideBullets": [
+      "Warm and cool primaries",
+      "What is hue, value, chroma?",
+      "Value inside color"
+     ],
+     "sourceRefs": [
+      {
+       "source": "itten-1970",
+       "locator": "color contrasts and temperature (historical system)"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Value inside color diagram. Spoken point: Each primary leans warm or cool, for example a warm red toward orange and a cool red toward violet, which decides what mixtures stay clean.",
+     "narration": "Now to Value inside color. Hue, value, chroma: Color described by hue (which color), value (how light), and chroma (how intense), three separately adjustable properties in mixing. One check to keep in mind: What is simultaneous contrast? A color's appearance shifts with its surround: identical samples look different on different backgrounds, demonstrated with test cards. You will mix from a limited palette, a warm and a cool version of each primary plus white and a dark, and learn to hit a target hue at a target value, because value errors ruin more color work than hue errors. One more check to keep in mind: A small set of pigments, such as warm and cool primaries plus white and a dark, that can mix a wide range while keeping mixtures harmonious. Look at the edges and the back, not only the celebrated front; makers often reveal their priorities where they expect no audience.",
+     "slideTitle": "Value inside color",
+     "slideBullets": [
+      "Hue, value, chroma",
+      "What is simultaneous contrast?",
+      "Value inside color"
+     ],
+     "sourceRefs": [
+      {
+       "source": "fairchild-2013",
+       "locator": "color appearance attributes"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: worked example for value inside color. Spoken point: Color described by hue (which color), value (how light), and chroma (how intense), three separately adjustable properties in mixing.",
+     "narration": "Stay with Value inside color for a moment. Simultaneous contrast: A color's appearance shifts with its surround: identical samples look different on different backgrounds, demonstrated with test cards. One check to keep in mind: What is albers test cards? Paper exercises making one color appear as two and two colors appear as one, teaching relativity by production rather than assertion. Hold that claim up against the example in front of you, and name the exact feature that supports it before you move on.",
+     "slideTitle": "Value inside color",
+     "slideBullets": [
+      "Simultaneous contrast",
+      "What is albers test cards?",
+      "Value inside color"
+     ],
+     "sourceRefs": [
+      {
+       "source": "albers-2013",
+       "locator": "simultaneous contrast exercises"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Simultaneous contrast diagram. Spoken point: Paper exercises making one color appear as two and two colors appear as one, teaching relativity by production rather than assertion.",
+     "narration": "The next step is Simultaneous contrast. Albers test cards: Paper exercises making one color appear as two and two colors appear as one, teaching relativity by production rather than assertion. One check to keep in mind: What is color adaptation? The visual system adjusts to the prevailing light, so color judgments are made under a stated, consistent light source. You will make simultaneous-contrast cards of your own, so the explanation is something you produced and can measure. Look at the image on screen: identical gray and orange chips on contrasting surrounds (Albers-style test cards), with surround values labeled; describe what you actually see before you interpret it. Make the test strip, the thumbnail, or the trial patch first; cheap failures on scrap are how expensive surfaces survive.",
+     "slideTitle": "Simultaneous contrast",
+     "slideBullets": [
+      "Albers test cards",
+      "What is color adaptation?",
+      "Simultaneous contrast"
+     ],
+     "sourceRefs": [
+      {
+       "source": "albers-2013",
+       "locator": "Interaction of Color exercises"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: worked example for simultaneous contrast. Spoken point: The visual system adjusts to the prevailing light, so color judgments are made under a stated, consistent light source.",
+     "narration": "Turn to Simultaneous contrast and slow down. Color adaptation: The visual system adjusts to the prevailing light, so color judgments are made under a stated, consistent light source. One check to keep in mind: What is subtractive mixing? Pigments selectively absorb and scatter light; chromatic mixtures often darken toward neutral, but adding white or a highly scattering light pigment can lighten a mixture. One more check to keep in mind: Lead white, cadmium, and cobalt pigments are excluded from course palettes; hue substitutes such as titanium white and cadmium-hue paints are named instead. The useful question is not whether this sounds plausible, but what you would expect to see if it were true, and what would count against it.",
+     "slideTitle": "Simultaneous contrast",
+     "slideBullets": [
+      "Color adaptation",
+      "What is subtractive mixing?",
+      "Simultaneous contrast"
+     ],
+     "sourceRefs": [
+      {
+       "source": "fairchild-2013",
+       "locator": "adaptation in color appearance"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Palette safety and substitutes diagram. Spoken point: A pigment formulated to approximate another pigment's hue, labeled as a hue; the hue designation indicates color substitution, not a safety certification, so check the actual pigment identifiers, warnings, and SDS against the exclusions, whose mixing behavior is tested rather than assumed identical.",
+     "narration": "Now to Simultaneous contrast. Itten as historical system: Itten's contrasts are a historically influential teaching framework, useful for organizing exercises, and are checked here against color-appearance science. Pigment safety is part of the subject: the course palette excludes lead, cadmium, and cobalt pigments and names hue substitutes, and labels are read before any tube is opened. Compare this with the previous point: the contrast, not either point alone, is what sharpens your judgement here.",
+     "slideTitle": "Simultaneous contrast",
+     "slideBullets": [
+      "Itten as historical system",
+      "What is limited palette?",
+      "Simultaneous contrast"
+     ],
+     "sourceRefs": [
+      {
+       "source": "itten-1970",
+       "locator": "the elements of color (historical system)"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: worked example for palette safety and substitutes. Spoken point: Written proportions and pigment names for each mixture, so a target color can be repeated and errors can be diagnosed.",
+     "narration": "Stay with Palette safety and substitutes for a moment. Hue substitute: A pigment formulated to approximate another pigment's hue, labeled as a hue; the hue designation indicates color substitution, not a safety certification, so check the actual pigment identifiers, warnings, and SDS against the exclusions, whose mixing behavior is tested rather than assumed identical. Say it back in plain words, without the technical term, and check that the meaning survives the translation.",
+     "slideTitle": "Palette safety and substitutes",
+     "slideBullets": [
+      "Hue substitute",
+      "What is excluded pigments?",
+      "Palette safety and substitutes"
+     ],
+     "sourceRefs": [
+      {
+       "source": "mayer-1991",
+       "locator": "pigment substitutes and labeling"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: full step sequence at bench scale. Spoken point: stage order, tool angle, and material state at each decision point.",
+     "narration": "The next step is Palette safety and substitutes. Mixing record: Written proportions and pigment names for each mixture, so a target color can be repeated and errors can be diagnosed. Itten's contrast system is taught as a historical framework, checked against modern color-appearance science rather than presented as physics. One more check to keep in mind: Each primary leans warm or cool, for example a warm red toward orange and a cool red toward violet, which decides what mixtures stay clean. Look for the boundary case, the example that nearly breaks the rule, because that is where the rule shows what it really covers.",
+     "slideTitle": "Palette safety and substitutes",
+     "slideBullets": [
+      "Mixing record",
+      "What is warm and cool primaries?",
+      "Palette safety and substitutes"
+     ],
+     "sourceRefs": [
+      {
+       "source": "mayer-1991",
+       "locator": "studio mixing practice"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: common failure beside a corrected version. Spoken point: name the variable that changed, not a general judgment of quality.",
+     "narration": "Turn to Palette safety and substitutes and slow down. Value-first color check: A mixture is checked in grayscale against the target value before hue is adjusted, because value structure carries the image. Judge the result by observable evidence in the work itself, then choose exactly one revision rather than starting over.",
+     "slideTitle": "Palette safety and substitutes",
+     "slideBullets": [
+      "Value-first color check",
+      "What is hue, value, chroma?",
+      "Palette safety and substitutes"
+     ],
+     "sourceRefs": [
+      {
+       "source": "albers-2013",
+       "locator": "value and color interaction"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: deterministic self-check overlay or measure. Spoken point: how to run the check and record the resulting number.",
+     "narration": "Now to Palette safety and substitutes. A short written note after each session, naming one observation and one next correction, turns practice into a sequence you can improve. Separate what is observed from what is inferred; the observation can be checked by anyone, while the inference has to earn its keep.",
+     "slideTitle": "Palette safety and substitutes",
+     "slideBullets": [
+      "Value-first color check",
+      "What is simultaneous contrast?",
+      "Palette safety and substitutes"
+     ],
+     "sourceRefs": [
+      {
+       "source": "albers-2013",
+       "locator": "value and color interaction"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Identical center chips on light, dark and complementary surrounds — work through the comparison one change at a time",
+     "narration": "Take the row of identical chips and read it slowly. On the light surround, notice how the center tends to look darker. On the dark one, the very same chip appears to lift and grow lighter. Then move to the complementary surround, where the change you are likely to notice is in the color itself. Now cover everything except the centers. The difference should collapse, because there never was any in the paint. That two-step look is the discipline to keep: first record what each chip appears to be, then isolate it and record what it is. Keep the two notes separate.",
+     "slideTitle": "Reading the three surrounds",
+     "slideBullets": [
+      "Centers match; only the surrounds differ",
+      "Compare lightness first, then hue",
+      "Mask surrounds to confirm the chips"
+     ],
+     "sourceRefs": [
+      {
+       "source": "albers-2013",
+       "locator": "simultaneous contrast exercises"
+      },
+      {
+       "source": "albers-2013",
+       "locator": "value and color interaction"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: A mixture checked in grayscale beside its target — a dull or mismatched color has more than one possible cause",
+     "narration": "Say your target is a particular green and the result looks dull. It is easy to reach for more pigment, but under subtractive mixing every addition absorbs more light, which can push the mixture further toward neutral. Ask in order. Is the value right? View target and mixture in grayscale. If the value is off, fix that first. If value matches but the color is still dead, look at which blue and which yellow you chose, since a warm or cool lean decides what stays clean. Then remix with one change. Your written proportions let you tell which change made the difference.",
+     "slideTitle": "Diagnosing a mix that missed",
+     "slideBullets": [
+      "Check value before blaming the hue",
+      "Warm or cool choices affect cleanness",
+      "Change one thing and record it"
+     ],
+     "sourceRefs": [
+      {
+       "source": "mayer-1991",
+       "locator": "pigments and color mixing"
+      },
+      {
+       "source": "mayer-1991",
+       "locator": "studio mixing practice"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Numbered stages from label reading to grayscale check — a fair test fixes the light and records honest misses",
+     "narration": "For the six targets, set up your judging before you mix. Choose one light source and name it in your record. Your eyes adjust to the prevailing light, so a match approved by a window and rechecked under a lamp is really two separate tests. Place each mixture beside its target and judge at arm's length. The self-check asks for at least five of six to match, recorded honestly. A sixth that misses is useful: write whether the trouble is value, hue or chroma. That single word tells you what to adjust next, and a note saying only that it looks wrong does not.",
+     "slideTitle": "Running an honest match test",
+     "slideBullets": [
+      "Judge under one stated light",
+      "Compare side by side at arm's length",
+      "Record misses instead of hiding them"
+     ],
+     "sourceRefs": [
+      {
+       "source": "fairchild-2013",
+       "locator": "adaptation in color appearance"
+      },
+      {
+       "source": "mayer-1991",
+       "locator": "studio mixing practice"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Albers-style cards, one color as two and two as one — the two exercises demand opposite surround strategies",
+     "narration": "The two card exercises pull in opposite directions. To make one color look like two, you want surrounds that differ strongly, so try a light against a dark, or two contrasting hues. To make two colors look like one, each surround has to push its center toward the other. Keep the rejected attempts. Itten's contrasts can help you organize which pairings to try, such as a temperature contrast. Treat them as a historical menu of experiments, though. Whether your card works is settled by looking under your stated light, not by what the system predicts.",
+     "slideTitle": "Two cards, opposite problems",
+     "slideBullets": [
+      "Push surrounds apart to split one color",
+      "Steer surrounds to merge two colors",
+      "Your stated light settles the result"
+     ],
+     "sourceRefs": [
+      {
+       "source": "albers-2013",
+       "locator": "Interaction of Color exercises"
+      },
+      {
+       "source": "itten-1970",
+       "locator": "color contrasts and temperature (historical system)"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Palette list with hue substitutes beside a mixing chart — labels, references and test mixtures each answer separate questions",
+     "narration": "A tube marked as a cadmium hue can cause confusion. The word cadmium is there, but the word hue tells you it is a substitute approximating that color. Read the full label and safety data sheet before opening it, not just the large name. The Rossol reference is where the unit points for toxic pigments and substitutes, and the Mayer reference for substitutes and labeling. Neither one promises how your particular substitute will mix. For that, make a small chart with white and with your other primaries, write the proportions, and compare what you get with what you expected.",
+     "slideTitle": "What a hue label leaves open",
+     "slideBullets": [
+      "Hue signals an approximation, not identity",
+      "Read label and safety sheet first",
+      "Only test mixtures show mixing behavior"
+     ],
+     "sourceRefs": [
+      {
+       "source": "rossol-2001",
+       "locator": "toxic pigments and substitutes"
+      },
+      {
+       "source": "mayer-1991",
+       "locator": "pigment substitutes and labeling"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: rubric levels with exemplars. Spoken point: place your work by observable evidence and choose one revision.",
+     "narration": "Bring the threads together before you practise. Your practice task is this: from a limited palette with no lead, cadmium, or cobalt pigments, mix six target colors at stated values with written proportions, and produce Albers-style contrast cards showing one color as two and two colors as one. Materials — Minimal tier: student watercolor or gouache, white paper. Standard tier: student watercolor or gouache, color papers, Munsell-style chips. Judge the attempt against these tests: palette safety: pigment list contains no lead, cadmium, or cobalt; substitutes are named as hues — secure when that evidence is visible on the page or in the stage record; if it is not, revise one named variable and record the change; target matching: six mixtures match targets side by side under the stated light — secure when that evidence is visible on the page or in the stage record; if it is not, revise one named variable and record the change; value control: grayscale check shows target values matched before hue fine-tuning — secure when that evidence is visible on the page or in the stage record; if it is not, revise one named variable and record the change. Before you begin, the safety rule for this task: substitution first: no lead white, cadmium, or cobalt pigments; use substitutes only after checking their actual pigment identifiers, warnings, and SDS against the exclusions (a 'hue' label alone is not a safety certification). No dry pigment handling.",
+     "slideTitle": "Practice and judgement",
+     "slideBullets": [
+      "From a limited palette with no lead, cadmium, or cobalt pigments",
+      "What is color adaptation?",
+      "Practice and judgement"
+     ],
+     "sourceRefs": [
+      {
+       "source": "albers-2013",
+       "locator": "value and color interaction"
+      }
+     ]
+    }
+   ],
+   "shortScript": [
+    {
+     "beat": "Slide: unit title and finished exemplar. Spoken point: Mix target hues and values from a limited palette and explain simultaneous contrast with your own test cards.",
+     "narration": "In short, this unit asks you to do one thing well: mix target hues and values from a limited palette and explain simultaneous contrast with your own test cards. Color behaves in two ways that beginners often confuse. Pigments mix subtractively: pigments selectively absorb and scatter light, so chromatic mixtures often darken or neutralize, while adding white or another highly scattering light pigment can lighten a mixture and can turn muddy. Perception is relative: the same gray looks lighter on black than on white, and the same orange shifts against blue or against green. Safety comes first in the studio: substitute a safer material where you can, then control dust and fumes with ventilation, wear the protective equipment the label calls for, dispose of waste as directed, and keep materials away from food, children, and pets.",
+     "slideTitle": "Color",
+     "slideBullets": [
+      "Subtractive mixing",
+      "What is subtractive mixing?",
+      "Pigment mixing from a limited palette"
+     ],
+     "sourceRefs": [
+      {
+       "source": "mayer-1991",
+       "locator": "pigments and color mixing"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: materials in Minimal and Standard tiers. Spoken point: substitution-first setup, with the safety note for this unit.",
+     "narration": "First, Pigment mixing from a limited palette. Subtractive mixing: Pigments selectively absorb and scatter light; chromatic mixtures often darken toward neutral, but adding white or a highly scattering light pigment can lighten a mixture. Limited palette: A small set of pigments, such as warm and cool primaries plus white and a dark, that can mix a wide range while keeping mixtures harmonious. One check to keep in mind: What is subtractive mixing? Pigments selectively absorb and scatter light; chromatic mixtures often darken toward neutral, but adding white or a highly scattering light pigment can lighten a mixture. Josef Albers built a whole teaching method on that relativity, asking students to make one color look like two, and two colors look like one, with paper test cards. Make the test strip, the thumbnail, or the trial patch first; cheap failures on scrap are how expensive surfaces survive.",
+     "slideTitle": "Pigment mixing from a limited palette",
+     "slideBullets": [
+      "Subtractive mixing",
+      "What is subtractive mixing?",
+      "Pigment mixing from a limited palette"
+     ],
+     "sourceRefs": [
+      {
+       "source": "mayer-1991",
+       "locator": "pigments and color mixing"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: exemplar image. Spoken point: Identical center chips appearing different on light, dark, and complementary surrounds.",
+     "narration": "Next, Pigment mixing from a limited palette. Excluded pigments: Lead white, cadmium, and cobalt pigments are excluded from course palettes; hue substitutes such as titanium white and cadmium-hue paints are named instead. One check to keep in mind: What is limited palette? A small set of pigments, such as warm and cool primaries plus white and a dark, that can mix a wide range while keeping mixtures harmonious. The useful question is not whether this sounds plausible, but what you would expect to see if it were true, and what would count against it.",
+     "slideTitle": "Pigment mixing from a limited palette",
+     "slideBullets": [
+      "Excluded pigments",
+      "What is limited palette?",
+      "Pigment mixing from a limited palette"
+     ],
+     "sourceRefs": [
+      {
+       "source": "rossol-2001",
+       "locator": "toxic pigments and substitutes"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: diagram for pigment mixing from a limited palette. Spoken point: Pigments selectively absorb and scatter light; chromatic mixtures often darken toward neutral, but adding white or a highly scattering light pigment can lighten a mixture.",
+     "narration": "Next, Value inside color. Warm and cool primaries: Each primary leans warm or cool, for example a warm red toward orange and a cool red toward violet, which decides what mixtures stay clean. Hue, value, chroma: Color described by hue (which color), value (how light), and chroma (how intense), three separately adjustable properties in mixing. One check to keep in mind: What is excluded pigments? Lead white, cadmium, and cobalt pigments are excluded from course palettes; hue substitutes such as titanium white and cadmium-hue paints are named instead. This unit joins the two behaviors. Compare this with the previous point: the contrast, not either point alone, is what sharpens your judgement here.",
+     "slideTitle": "Value inside color",
+     "slideBullets": [
+      "Warm and cool primaries",
+      "What is excluded pigments?",
+      "Value inside color"
+     ],
+     "sourceRefs": [
+      {
+       "source": "itten-1970",
+       "locator": "color contrasts and temperature (historical system)"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: step-sequence stages 1-3. Spoken point: the decisions made before detail begins.",
+     "narration": "Next, Simultaneous contrast. Albers test cards: Paper exercises making one color appear as two and two colors appear as one, teaching relativity by production rather than assertion. Color adaptation: The visual system adjusts to the prevailing light, so color judgments are made under a stated, consistent light source. One check to keep in mind: What is warm and cool primaries? Each primary leans warm or cool, for example a warm red toward orange and a cool red toward violet, which decides what mixtures stay clean. Say it back in plain words, without the technical term, and check that the meaning survives the translation.",
+     "slideTitle": "Simultaneous contrast",
+     "slideBullets": [
+      "Albers test cards",
+      "What is warm and cool primaries?",
+      "Simultaneous contrast"
+     ],
+     "sourceRefs": [
+      {
+       "source": "albers-2013",
+       "locator": "Interaction of Color exercises"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: step-sequence stages 4-6. Spoken point: how the work is checked and revised.",
+     "narration": "Next, Palette safety and substitutes. Hue substitute: A pigment formulated to approximate another pigment's hue, labeled as a hue; the hue designation indicates color substitution, not a safety certification, so check the actual pigment identifiers, warnings, and SDS against the exclusions, whose mixing behavior is tested rather than assumed identical. Mixing record: Written proportions and pigment names for each mixture, so a target color can be repeated and errors can be diagnosed. One check to keep in mind: What is hue, value, chroma? Color described by hue (which color), value (how light), and chroma (how intense), three separately adjustable properties in mixing. You will mix from a limited palette, a warm and a cool version of each primary plus white and a dark, and learn to hit a target hue at a target value, because value errors ruin more color work than hue errors. Look for the boundary case, the example that nearly breaks the rule, because that is where the rule shows what it really covers.",
+     "slideTitle": "Palette safety and substitutes",
+     "slideBullets": [
+      "Hue substitute",
+      "What is hue, value, chroma?",
+      "Palette safety and substitutes"
+     ],
+     "sourceRefs": [
+      {
+       "source": "mayer-1991",
+       "locator": "pigment substitutes and labeling"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: rubric and self-checks. Spoken point: judge control of the named variables, record evidence, and set one revision target.",
+     "narration": "Close with practice, not with summary alone. Your task: from a limited palette with no lead, cadmium, or cobalt pigments, mix six target colors at stated values with written proportions, and produce Albers-style contrast cards showing one color as two and two colors as one. Materials — Minimal tier: student watercolor or gouache, white paper. Standard tier: student watercolor or gouache, color papers, Munsell-style chips. Check yourself against this standard: palette safety: pigment list contains no lead, cadmium, or cobalt; substitutes are named as hues — secure when that evidence is visible on the page or in the stage record; if it is not, revise one named variable and record the change; target matching: six mixtures match targets side by side under the stated light — secure when that evidence is visible on the page or in the stage record; if it is not, revise one named variable and record the change.",
+     "slideTitle": "Practice and judgement",
+     "slideBullets": [
+      "From a limited palette with no lead, cadmium, or cobalt pigments",
+      "What is color adaptation?",
+      "Practice and judgement"
+     ],
+     "sourceRefs": [
+      {
+       "source": "albers-2013",
+       "locator": "value and color interaction"
+      }
+     ]
+    }
    ]
   },
   "coverage": [
    {
-    "claim": "Subtractive mixing: Pigments absorb parts of the light spectrum, so mixing pigments subtracts light and mixtures generally darken toward neutral.",
+    "claim": "Subtractive mixing: Pigments selectively absorb and scatter light; chromatic mixtures often darken toward neutral, but adding white or a highly scattering light pigment can lighten a mixture.",
     "assessedBy": [
      "card-0",
-     "quiz-0"
+     "quiz:0"
     ]
    },
    {
     "claim": "Limited palette: A small set of pigments, such as warm and cool primaries plus white and a dark, that can mix a wide range while keeping mixtures harmonious.",
     "assessedBy": [
      "card-1",
-     "quiz-1"
+     "quiz:4"
     ]
    },
    {
     "claim": "Excluded pigments: Lead white, cadmium, and cobalt pigments are excluded from course palettes; hue substitutes such as titanium white and cadmium-hue paints are named instead.",
     "assessedBy": [
      "card-2",
-     "quiz-2"
+     "quiz:3"
     ]
    },
    {
     "claim": "Warm and cool primaries: Each primary leans warm or cool, for example a warm red toward orange and a cool red toward violet, which decides what mixtures stay clean.",
     "assessedBy": [
      "card-3",
-     "quiz-3"
+     "quiz:2"
     ]
    },
    {
     "claim": "Hue, value, chroma: Color described by hue (which color), value (how light), and chroma (how intense), three separately adjustable properties in mixing.",
     "assessedBy": [
      "card-4",
-     "quiz-4"
+     "quiz:1"
     ]
    },
    {
     "claim": "Simultaneous contrast: A color's appearance shifts with its surround: identical samples look different on different backgrounds, demonstrated with test cards.",
     "assessedBy": [
      "card-5",
-     "quiz-5"
+     "quiz:5"
     ]
    },
    {
@@ -6501,7 +12526,7 @@ export const SECTION_10_UNITS: ArtUnit[] = [
   ],
   "prerequisiteNote": "",
   "outcome": "Control wash, wet-in-wet, layering, and opaque correction in a finished piece.",
-  "entry": "Watercolor is transparent paint carried by water, and its discipline comes from that transparency: light areas are the paper itself, reserved from the start, and darks are built in layers that cannot be lightened. Gouache is its opaque relative, water-based paint with enough pigment and white to cover, correct, and paint light over dark. Together they teach planning and correction in one unit. You will practice the core controls separately before combining them: a flat wash, a graded wash, wet-in-wet blooms where pigment spreads in a wet area, dry-brush texture, and layering one transparent color over a dry one. Paper behavior is part of the lesson, because thin paper buckles and student paper absorbs differently from cotton paper, and knowing which failures belong to the paper prevents false conclusions about your skill. The finished piece is planned as a value design first, with lights reserved, mid-values washed, darks layered, and gouache reserved for opaque corrections and final lights. Palette safety from the color unit carries over unchanged. When something looks wrong, name the variable you will change next, such as size, angle, value, or edge, rather than erasing everything and starting again. A short written note after each session, naming one observation and one next correction, turns practice into a sequence you can improve.",
+  "entry": "Watercolor is transparent paint carried by water, and its discipline comes from that transparency: light areas are the paper itself, reserved from the start, and darks are built in layers that are difficult to lighten reliably, though some pigments lift depending on staining, paper, and timing. Gouache is its opaque relative, water-based paint with enough pigment and white to cover, correct, and paint light over dark. Together they teach planning and correction in one unit. You will practice the core controls separately before combining them: a flat wash, a graded wash, wet-in-wet blooms where pigment spreads in a wet area, dry-brush texture, and layering one transparent color over a dry one. Paper behavior is part of the lesson, because thin paper buckles and student paper absorbs differently from cotton paper, and knowing which failures belong to the paper prevents false conclusions about your skill. The finished piece is planned as a value design first, with lights reserved, mid-values washed, darks layered, and gouache reserved for opaque corrections and final lights. Palette safety from the color unit carries over unchanged. Finish by comparing your first and last attempt side by side. End by writing the check you will run before starting the next session.",
   "study": [
    {
     "heading": "Transparency and reserved lights",
@@ -6516,11 +12541,43 @@ export const SECTION_10_UNITS: ArtUnit[] = [
       ]
      },
      {
+      "text": "Layering (glazing): Transparent color laid over a fully dry layer, deepening value and shifting hue optically rather than by mixing on the palette.",
+      "sourceRefs": [
+       {
+        "source": "mayer-1991",
+        "locator": "glazing in water media"
+       }
+      ]
+     },
+     {
+      "text": "Value plan for water media: The light-to-dark order of operations is fixed in a thumbnail value plan before painting, because transparent layers only darken.",
+      "sourceRefs": [
+       {
+        "source": "betti-sale-2011",
+        "locator": "value planning"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "heading": "Wash control",
+    "bullets": [
+     {
       "text": "Flat wash: An even layer of diluted color laid with a loaded brush in overlapping strokes, keeping a wet edge to avoid streaks.",
       "sourceRefs": [
        {
         "source": "mayer-1991",
         "locator": "wash technique"
+       }
+      ]
+     },
+     {
+      "text": "Graded wash: A wash that lightens or darkens gradually across an area by adding water or pigment as it proceeds.",
+      "sourceRefs": [
+       {
+        "source": "mayer-1991",
+        "locator": "graded washes"
        }
       ]
      },
@@ -6536,23 +12593,23 @@ export const SECTION_10_UNITS: ArtUnit[] = [
     ]
    },
    {
-    "heading": "Wash control",
+    "heading": "Wet-in-wet and texture",
     "bullets": [
-     {
-      "text": "Graded wash: A wash that lightens or darkens gradually across an area by adding water or pigment as it proceeds.",
-      "sourceRefs": [
-       {
-        "source": "mayer-1991",
-        "locator": "graded washes"
-       }
-      ]
-     },
      {
       "text": "Wet-in-wet: Dropping pigment into a wet wash or wet paper so it spreads with soft, unpredictable edges, controlled by water amount and timing.",
       "sourceRefs": [
        {
         "source": "mayer-1991",
         "locator": "wet-in-wet technique"
+       }
+      ]
+     },
+     {
+      "text": "Paper buckling: Thin or unsized paper cockles when wet, pooling wash unevenly; heavier or cotton paper and taped edges reduce the effect.",
+      "sourceRefs": [
+       {
+        "source": "mayer-1991",
+        "locator": "watercolor papers"
        }
       ]
      },
@@ -6568,46 +12625,14 @@ export const SECTION_10_UNITS: ArtUnit[] = [
     ]
    },
    {
-    "heading": "Wet-in-wet and texture",
+    "heading": "Gouache and opaque correction",
     "bullets": [
      {
-      "text": "Layering (glazing): Transparent color laid over a fully dry layer, deepening value and shifting hue optically rather than by mixing on the palette.",
-      "sourceRefs": [
-       {
-        "source": "mayer-1991",
-        "locator": "glazing in water media"
-       }
-      ]
-     },
-     {
-      "text": "Paper buckling: Thin or unsized paper cockles when wet, pooling wash unevenly; heavier or cotton paper and taped edges reduce the effect.",
-      "sourceRefs": [
-       {
-        "source": "mayer-1991",
-        "locator": "watercolor papers"
-       }
-      ]
-     },
-     {
-      "text": "Gouache opacity: Gouache covers because of high pigment load and added white, allowing light-over-dark painting and correction of watercolor passages.",
+      "text": "Gouache opacity: Gouache covers through pigment properties, pigment concentration, and formulation; some colors include added white and others do not, so opacity varies by color and manufacturer, allowing light-over-dark painting and correction of watercolor passages.",
       "sourceRefs": [
        {
         "source": "mayer-1991",
         "locator": "gouache"
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "heading": "Gouache and opaque correction",
-    "bullets": [
-     {
-      "text": "Value plan for water media: The light-to-dark order of operations is fixed in a thumbnail value plan before painting, because transparent layers only darken.",
-      "sourceRefs": [
-       {
-        "source": "betti-sale-2011",
-        "locator": "value planning"
        }
       ]
      },
@@ -6744,14 +12769,65 @@ export const SECTION_10_UNITS: ArtUnit[] = [
   ],
   "quiz": [
    {
-    "question": "Which statement best describes reserved lights?",
+    "question": "Which statement best describes dry brush?",
     "options": [
+     "Opaque water paint covering light over dark",
      "Wet paper cockling and pooling wash unevenly",
-     "Transparent layer over dry color deepening it",
-     "Lightest areas left as unpainted paper areas",
-     "Nearly dry brush catching paper high points"
+     "Nearly dry brush catching paper high points",
+     "Lightest areas left as unpainted paper areas"
     ],
     "answerIndex": 2,
+    "explanation": "Dragging a nearly dry brush over textured paper so pigment catches the high points and leaves broken texture.",
+    "sourceRefs": [
+     {
+      "source": "mayer-1991",
+      "locator": "dry-brush technique"
+     }
+    ]
+   },
+   {
+    "question": "Which description of wet-in-wet is accurate?",
+    "options": [
+     "Even color layer laid keeping a wet edge",
+     "Wash lightening gradually across an area",
+     "Rinse jar and clean jar kept separate",
+     "Pigment spreading softly in a wet area"
+    ],
+    "answerIndex": 3,
+    "explanation": "Dropping pigment into a wet wash or wet paper so it spreads with soft, unpredictable edges, controlled by water amount and timing.",
+    "sourceRefs": [
+     {
+      "source": "mayer-1991",
+      "locator": "wet-in-wet technique"
+     }
+    ]
+   },
+   {
+    "question": "In practice, graded wash refers to what?",
+    "options": [
+     "Even color layer laid keeping a wet edge",
+     "Nearly dry brush catching paper high points",
+     "Wash lightening gradually across an area",
+     "Pigment spreading softly in a wet area"
+    ],
+    "answerIndex": 2,
+    "explanation": "A wash that lightens or darkens gradually across an area by adding water or pigment as it proceeds.",
+    "sourceRefs": [
+     {
+      "source": "mayer-1991",
+      "locator": "graded washes"
+     }
+    ]
+   },
+   {
+    "question": "What does reserved lights mean in this unit?",
+    "options": [
+     "Lightest areas left as unpainted paper areas",
+     "Wet paper cockling and pooling wash unevenly",
+     "Transparent layer over dry color deepening it",
+     "Nearly dry brush catching paper high points"
+    ],
+    "answerIndex": 0,
     "explanation": "The lightest areas in transparent watercolor are unpainted paper, planned and protected from the first wash.",
     "sourceRefs": [
      {
@@ -6761,31 +12837,14 @@ export const SECTION_10_UNITS: ArtUnit[] = [
     ]
    },
    {
-    "question": "Which statement best describes flat wash?",
+    "question": "Which option correctly defines water discipline?",
     "options": [
-     "Wash lightening gradually across an area",
-     "Even color layer laid keeping a wet edge",
-     "Nearly dry brush catching paper high points",
-     "Pigment spreading softly in a wet area"
+     "Pigment spreading softly in a wet area",
+     "Rinse jar and clean jar kept separate",
+     "Hard edges on dry paper, soft on wet",
+     "Even color layer laid keeping a wet edge"
     ],
     "answerIndex": 1,
-    "explanation": "An even layer of diluted color laid with a loaded brush in overlapping strokes, keeping a wet edge to avoid streaks.",
-    "sourceRefs": [
-     {
-      "source": "mayer-1991",
-      "locator": "wash technique"
-     }
-    ]
-   },
-   {
-    "question": "Which statement best describes water discipline?",
-    "options": [
-     "Rinse jar and clean jar kept separate",
-     "Pigment spreading softly in a wet area",
-     "Even color layer laid keeping a wet edge",
-     "Hard edges on dry paper, soft on wet"
-    ],
-    "answerIndex": 0,
     "explanation": "Two water jars, one for rinsing and one clean, keep washes from muddying and keep pigment out of food-prep sinks.",
     "sourceRefs": [
      {
@@ -6796,53 +12855,19 @@ export const SECTION_10_UNITS: ArtUnit[] = [
     "safetyGate": true
    },
    {
-    "question": "Which statement best describes graded wash?",
+    "question": "A learner asks about flat wash. Which answer is correct?",
     "options": [
-     "Even color layer laid keeping a wet edge",
-     "Nearly dry brush catching paper high points",
      "Pigment spreading softly in a wet area",
+     "Nearly dry brush catching paper high points",
+     "Even color layer laid keeping a wet edge",
      "Wash lightening gradually across an area"
     ],
-    "answerIndex": 3,
-    "explanation": "A wash that lightens or darkens gradually across an area by adding water or pigment as it proceeds.",
-    "sourceRefs": [
-     {
-      "source": "mayer-1991",
-      "locator": "graded washes"
-     }
-    ]
-   },
-   {
-    "question": "Which statement best describes wet-in-wet?",
-    "options": [
-     "Even color layer laid keeping a wet edge",
-     "Wash lightening gradually across an area",
-     "Pigment spreading softly in a wet area",
-     "Rinse jar and clean jar kept separate"
-    ],
     "answerIndex": 2,
-    "explanation": "Dropping pigment into a wet wash or wet paper so it spreads with soft, unpredictable edges, controlled by water amount and timing.",
+    "explanation": "An even layer of diluted color laid with a loaded brush in overlapping strokes, keeping a wet edge to avoid streaks.",
     "sourceRefs": [
      {
       "source": "mayer-1991",
-      "locator": "wet-in-wet technique"
-     }
-    ]
-   },
-   {
-    "question": "Which statement best describes dry brush?",
-    "options": [
-     "Opaque water paint covering light over dark",
-     "Nearly dry brush catching paper high points",
-     "Lightest areas left as unpainted paper areas",
-     "Wet paper cockling and pooling wash unevenly"
-    ],
-    "answerIndex": 1,
-    "explanation": "Dragging a nearly dry brush over textured paper so pigment catches the high points and leaves broken texture.",
-    "sourceRefs": [
-     {
-      "source": "mayer-1991",
-      "locator": "dry-brush technique"
+      "locator": "wash technique"
      }
     ]
    }
@@ -6920,7 +12945,460 @@ export const SECTION_10_UNITS: ArtUnit[] = [
     "Slide: full step sequence at bench scale. Spoken point: stage order, tool angle, and material state at each decision point.",
     "Slide: common failure beside a corrected version. Spoken point: name the variable that changed, not a general judgment of quality.",
     "Slide: deterministic self-check overlay or measure. Spoken point: how to run the check and record the resulting number.",
+    "Slide: Watercolor exemplar with bare-paper lights and layered darks — you learn to tell a protected light from a painted one",
+    "Slide: Diagram sorting three faults into paper, timing and pigment — you diagnose the cause before choosing the next variable",
+    "Slide: Five labeled passages on a technique strip — you check that each control is visibly distinct and recorded",
+    "Slide: Small lift-test patch beside a pigment note — you separate what a citation can tell you from what your own test shows",
+    "Slide: Gouache correction stage in the step sequence — you judge deliberate correction against blanket rescue",
     "Slide: rubric levels with exemplars. Spoken point: place your work by observable evidence and choose one revision."
+   ],
+   "deepScript": [
+    {
+     "beat": "Slide: unit title and outcome. Spoken point: Control wash, wet-in-wet, layering, and opaque correction in a finished piece.",
+     "narration": "This lecture is about Watercolor & gouache. By the end, you should be able to do this: control wash, wet-in-wet, layering, and opaque correction in a finished piece. Watercolor is transparent paint carried by water, and its discipline comes from that transparency: light areas are the paper itself, reserved from the start, and darks are built in layers that are difficult to lighten reliably, though some pigments lift depending on staining, paper, and timing. Gouache is its opaque relative, water-based paint with enough pigment and white to cover, correct, and paint light over dark. Together they teach planning and correction in one unit. Look at the image on screen: tape paper; make a labeled technique test strip, then Thumbnail value plan; mark reserved lights, then Lay light washes; keep; describe what you actually see before you interpret it. Safety comes first in the studio: substitute a safer material where you can, then control dust and fumes with ventilation, wear the protective equipment the label calls for, dispose of waste as directed, and keep materials away from food, children, and pets. If two explanations fit the same evidence, prefer the one that also explains the awkward detail, not only the obvious one.",
+     "slideTitle": "Watercolor & gouache",
+     "slideBullets": [
+      "Reserved lights",
+      "What is reserved lights?",
+      "Transparency and reserved lights"
+     ],
+     "sourceRefs": [
+      {
+       "source": "mayer-1991",
+       "locator": "watercolor technique"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: workspace and materials tiers. Spoken point: safe setup by substitution first, then the Standard-tier option.",
+     "narration": "Now to Transparency and reserved lights. Reserved lights: The lightest areas in transparent watercolor are unpainted paper, planned and protected from the first wash. One check to keep in mind: What is flat wash? An even layer of diluted color laid with a loaded brush in overlapping strokes, keeping a wet edge to avoid streaks. You will practice the core controls separately before combining them: a flat wash, a graded wash, wet-in-wet blooms where pigment spreads in a wet area, dry-brush texture, and layering one transparent color over a dry one. Watch how the parts are joined, literally or figuratively, since joins are where intentions meet resistance.",
+     "slideTitle": "Transparency and reserved lights",
+     "slideBullets": [
+      "Reserved lights",
+      "What is flat wash?",
+      "Transparency and reserved lights"
+     ],
+     "sourceRefs": [
+      {
+       "source": "mayer-1991",
+       "locator": "watercolor technique"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: exemplar image. Spoken point: A watercolor whose brightest lights are bare paper and whose darks are layered transparent color.",
+     "narration": "Stay with Transparency and reserved lights for a moment. Layering (glazing): Transparent color laid over a fully dry layer, deepening value and shifting hue optically rather than by mixing on the palette. One check to keep in mind: What is paper buckling? Thin or unsized paper cockles when wet, pooling wash unevenly; heavier or cotton paper and taped edges reduce the effect. Palette safety from the color unit carries over unchanged. Look at the image on screen: public-domain watercolor with reserved paper lights and transparent layering visible; describe what you actually see before you interpret it. Make the test strip, the thumbnail, or the trial patch first; cheap failures on scrap are how expensive surfaces survive.",
+     "slideTitle": "Transparency and reserved lights",
+     "slideBullets": [
+      "Layering (glazing)",
+      "What is paper buckling?",
+      "Transparency and reserved lights"
+     ],
+     "sourceRefs": [
+      {
+       "source": "mayer-1991",
+       "locator": "glazing in water media"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Transparency and reserved lights diagram. Spoken point: The lightest areas in transparent watercolor are unpainted paper, planned and protected from the first wash.",
+     "narration": "The next step is Transparency and reserved lights. Value plan for water media: The light-to-dark order of operations is fixed in a thumbnail value plan before painting, because transparent layers only darken. Look at the edges and the back, not only the celebrated front; makers often reveal their priorities where they expect no audience.",
+     "slideTitle": "Transparency and reserved lights",
+     "slideBullets": [
+      "Value plan for water media",
+      "What is water discipline?",
+      "Transparency and reserved lights"
+     ],
+     "sourceRefs": [
+      {
+       "source": "betti-sale-2011",
+       "locator": "value planning"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: worked example for transparency and reserved lights. Spoken point: An even layer of diluted color laid with a loaded brush in overlapping strokes, keeping a wet edge to avoid streaks.",
+     "narration": "Turn to Wash control and slow down. Flat wash: An even layer of diluted color laid with a loaded brush in overlapping strokes, keeping a wet edge to avoid streaks. One check to keep in mind: What is water discipline? Two water jars, one for rinsing and one clean, keep washes from muddying and keep pigment out of food-prep sinks. One more check to keep in mind: The lightest areas in transparent watercolor are unpainted paper, planned and protected from the first wash. Work from the large relationships to the small ones, and step back often enough that the whole stays in charge of the parts.",
+     "slideTitle": "Wash control",
+     "slideBullets": [
+      "Flat wash",
+      "What is water discipline?",
+      "Wash control"
+     ],
+     "sourceRefs": [
+      {
+       "source": "mayer-1991",
+       "locator": "wash technique"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Wash control diagram. Spoken point: A wash that lightens or darkens gradually across an area by adding water or pigment as it proceeds.",
+     "narration": "Now to Wash control. Graded wash: A wash that lightens or darkens gradually across an area by adding water or pigment as it proceeds. One check to keep in mind: What is wet-in-wet? Dropping pigment into a wet wash or wet paper so it spreads with soft, unpredictable edges, controlled by water amount and timing. Distinguish a surviving example from a typical one; survival is itself a filter, and it is rarely neutral.",
+     "slideTitle": "Wash control",
+     "slideBullets": [
+      "Graded wash",
+      "What is wet-in-wet?",
+      "Wash control"
+     ],
+     "sourceRefs": [
+      {
+       "source": "mayer-1991",
+       "locator": "graded washes"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: worked example for wash control. Spoken point: Dropping pigment into a wet wash or wet paper so it spreads with soft, unpredictable edges, controlled by water amount and timing.",
+     "narration": "Stay with Wash control for a moment. Water discipline: Two water jars, one for rinsing and one clean, keep washes from muddying and keep pigment out of food-prep sinks. One check to keep in mind: What is graded wash? A wash that lightens or darkens gradually across an area by adding water or pigment as it proceeds. Paper behavior is part of the lesson, because thin paper buckles and student paper absorbs differently from cotton paper, and knowing which failures belong to the paper prevents false conclusions about your skill. Look at the image on screen: wash test strip showing flat, graded, wet-in-wet, dry-brush, and glazed passages labeled in order; describe what you actually see before you interpret it. Consider the audience this was made for, and what that audience already knew, feared, or wanted to be told.",
+     "slideTitle": "Wash control",
+     "slideBullets": [
+      "Water discipline",
+      "What is graded wash?",
+      "Wash control"
+     ],
+     "sourceRefs": [
+      {
+       "source": "rossol-2001",
+       "locator": "studio hygiene for painters"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Wet-in-wet and texture diagram. Spoken point: Transparent color laid over a fully dry layer, deepening value and shifting hue optically rather than by mixing on the palette.",
+     "narration": "The next step is Wet-in-wet and texture. Wet-in-wet: Dropping pigment into a wet wash or wet paper so it spreads with soft, unpredictable edges, controlled by water amount and timing. One check to keep in mind: What is dry brush? Dragging a nearly dry brush over textured paper so pigment catches the high points and leaves broken texture. The finished piece is planned as a value design first, with lights reserved, mid-values washed, darks layered, and gouache reserved for opaque corrections and final lights. One more check to keep in mind: An even layer of diluted color laid with a loaded brush in overlapping strokes, keeping a wet edge to avoid streaks. Ask what a sceptic would demand next, and whether the material in this unit can supply it or honestly cannot.",
+     "slideTitle": "Wet-in-wet and texture",
+     "slideBullets": [
+      "Wet-in-wet",
+      "What is dry brush?",
+      "Wet-in-wet and texture"
+     ],
+     "sourceRefs": [
+      {
+       "source": "mayer-1991",
+       "locator": "wet-in-wet technique"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: worked example for wet-in-wet and texture. Spoken point: Thin or unsized paper cockles when wet, pooling wash unevenly; heavier or cotton paper and taped edges reduce the effect.",
+     "narration": "Turn to Wet-in-wet and texture and slow down. Paper buckling: Thin or unsized paper cockles when wet, pooling wash unevenly; heavier or cotton paper and taped edges reduce the effect. One check to keep in mind: What is reserved lights? The lightest areas in transparent watercolor are unpainted paper, planned and protected from the first wash. One more check to keep in mind: Two water jars, one for rinsing and one clean, keep washes from muddying and keep pigment out of food-prep sinks. Check the term against its opposite: if everything counts as an example, the term has stopped doing work.",
+     "slideTitle": "Wet-in-wet and texture",
+     "slideBullets": [
+      "Paper buckling",
+      "What is reserved lights?",
+      "Wet-in-wet and texture"
+     ],
+     "sourceRefs": [
+      {
+       "source": "mayer-1991",
+       "locator": "watercolor papers"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Gouache and opaque correction diagram. Spoken point: The light-to-dark order of operations is fixed in a thumbnail value plan before painting, because transparent layers only darken.",
+     "narration": "Now to Wet-in-wet and texture. Dry brush: Dragging a nearly dry brush over textured paper so pigment catches the high points and leaves broken texture. One check to keep in mind: What is layering (glazing)? Transparent color laid over a fully dry layer, deepening value and shifting hue optically rather than by mixing on the palette. Follow the money, the labour, and the maintenance, because all three leave traces that formal analysis alone will miss.",
+     "slideTitle": "Wet-in-wet and texture",
+     "slideBullets": [
+      "Dry brush",
+      "What is layering (glazing)?",
+      "Wet-in-wet and texture"
+     ],
+     "sourceRefs": [
+      {
+       "source": "mayer-1991",
+       "locator": "dry-brush technique"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: worked example for gouache and opaque correction. Spoken point: Hard edges form where wash meets dry paper and soft edges where it meets wet paper; choosing wet or dry boundaries chooses the edge.",
+     "narration": "Stay with Gouache and opaque correction for a moment. Gouache opacity: Gouache covers through pigment properties, pigment concentration, and formulation; some colors include added white and others do not, so opacity varies by color and manufacturer, allowing light-over-dark painting and correction of watercolor passages. When something looks wrong, name the variable you will change next, such as size, angle, value, or edge, rather than erasing everything and starting again. Revisit the opening question with this point in hand, and see whether your first answer still stands.",
+     "slideTitle": "Gouache and opaque correction",
+     "slideBullets": [
+      "Gouache opacity",
+      "What is flat wash?",
+      "Gouache and opaque correction"
+     ],
+     "sourceRefs": [
+      {
+       "source": "mayer-1991",
+       "locator": "gouache"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: full step sequence at bench scale. Spoken point: stage order, tool angle, and material state at each decision point.",
+     "narration": "The next step is Gouache and opaque correction. Edge control in wash: Hard edges form where wash meets dry paper and soft edges where it meets wet paper; choosing wet or dry boundaries chooses the edge. A short written note after each session, naming one observation and one next correction, turns practice into a sequence you can improve. One more check to keep in mind: A wash that lightens or darkens gradually across an area by adding water or pigment as it proceeds. Hold that claim up against the example in front of you, and name the exact feature that supports it before you move on.",
+     "slideTitle": "Gouache and opaque correction",
+     "slideBullets": [
+      "Edge control in wash",
+      "What is graded wash?",
+      "Gouache and opaque correction"
+     ],
+     "sourceRefs": [
+      {
+       "source": "mayer-1991",
+       "locator": "edges in watercolor"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: common failure beside a corrected version. Spoken point: name the variable that changed, not a general judgment of quality.",
+     "narration": "Turn to Gouache and opaque correction and slow down. Staining and lifting: Some pigments stain paper and resist lifting, others lift cleanly; testing a pigment before relying on correction prevents surprises. Judge the result by observable evidence in the work itself, then choose exactly one revision rather than starting over.",
+     "slideTitle": "Gouache and opaque correction",
+     "slideBullets": [
+      "Staining and lifting",
+      "What is wet-in-wet?",
+      "Gouache and opaque correction"
+     ],
+     "sourceRefs": [
+      {
+       "source": "mayer-1991",
+       "locator": "pigment properties in watercolor"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: deterministic self-check overlay or measure. Spoken point: how to run the check and record the resulting number.",
+     "narration": "Now to Gouache and opaque correction. The useful question is not whether this sounds plausible, but what you would expect to see if it were true, and what would count against it.",
+     "slideTitle": "Gouache and opaque correction",
+     "slideBullets": [
+      "Staining and lifting",
+      "What is dry brush?",
+      "Gouache and opaque correction"
+     ],
+     "sourceRefs": [
+      {
+       "source": "mayer-1991",
+       "locator": "pigment properties in watercolor"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Watercolor exemplar with bare-paper lights and layered darks — you learn to tell a protected light from a painted one",
+     "narration": "Start with the exemplar that asks you to find a light that was never painted. Look for the brightest spot, then ask what is actually there. If it is bare paper, nothing was added to make it glow; someone kept the brush away from it through every later stage. A gouache light is a different thing. It is opaque paint sitting on top, put there after the darker color. Next, move to the darkest passages and read them as stacks. Transparent color laid over dry color deepens value, so a rich dark may be several thin decisions and not one heavy one. Run the same two questions on your own finished piece: which lights did I protect, and which did I paint?",
+     "slideTitle": "Protected lights versus painted lights",
+     "slideBullets": [
+      "Bare paper glows because the brush stayed away",
+      "Gouache lights sit on top of darker color",
+      "Rich darks can be several thin transparent layers"
+     ],
+     "sourceRefs": [
+      {
+       "source": "mayer-1991",
+       "locator": "watercolor technique"
+      },
+      {
+       "source": "mayer-1991",
+       "locator": "glazing in water media"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Diagram sorting three faults into paper, timing and pigment — you diagnose the cause before choosing the next variable",
+     "narration": "A muddy or patchy result tempts you to blame your hand. Sort the cause first. Suppose a wash pools in the low spots of a sheet that has cockled. That points toward the paper, especially thin paper, and a heavier or cotton sheet with taped edges is the change to try. Suppose instead a soft bloom appeared where you wanted a crisp boundary. The likelier suspect is timing, because paint that meets a wet area spreads. Wait until the neighbor is dry. And if a mark refuses to lift when you try to correct it, the pigment may be one that stains. Each case looks like a mistake, yet each calls for a different next variable, so change one and compare.",
+     "slideTitle": "Paper, timing, or pigment?",
+     "slideBullets": [
+      "Pooling on cockled sheets points toward the paper",
+      "Unwanted soft blooms suggest painting beside wet areas",
+      "Marks that resist lifting may be staining pigments"
+     ],
+     "sourceRefs": [
+      {
+       "source": "mayer-1991",
+       "locator": "watercolor papers"
+      },
+      {
+       "source": "mayer-1991",
+       "locator": "edges in watercolor"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Five labeled passages on a technique strip — you check that each control is visibly distinct and recorded",
+     "narration": "On the technique strip, the real test is whether a stranger could tell your five passages apart with the labels covered. A flat wash should read as one even value. A graded wash should change steadily, with no sudden step. Wet-in-wet should show soft spreading edges, dry brush a broken grain, and glazing a darker overlap where the second color crosses the first. If two of them look alike, redo one and write down what you altered, perhaps more water or a longer wait. Photograph each stage as you go. A finished page cannot show whether a dark was laid over a dry layer, but your photos and timed notes can.",
+     "slideTitle": "A strip that reads without labels",
+     "slideBullets": [
+      "Each of five passages needs its own visible signature",
+      "Redo look-alikes and record the one change made",
+      "Stage photos and timed notes show drying order"
+     ],
+     "sourceRefs": [
+      {
+       "source": "mayer-1991",
+       "locator": "wash technique"
+      },
+      {
+       "source": "mayer-1991",
+       "locator": "dry-brush technique"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Small lift-test patch beside a pigment note — you separate what a citation can tell you from what your own test shows",
+     "narration": "Take the claim that some pigments stain while others lift cleanly. The unit cites Mayer on pigment properties in watercolor for it. A citation like that is where you would check how pigments tend to behave. It cannot tell you how your own set will act on your own paper. For that, paint a small patch, let it dry, then try to lift it with clean water. A mismatch would be a color you expected to lift that leaves a firm stain. If that happens, note the paper and the color before doubting the reference or your hand, since paper absorbs differently too.",
+     "slideTitle": "Testing the staining claim yourself",
+     "slideBullets": [
+      "A citation covers general pigment behavior",
+      "A dried test patch shows your materials' behavior",
+      "Record paper and color when results disagree"
+     ],
+     "sourceRefs": [
+      {
+       "source": "mayer-1991",
+       "locator": "pigment properties in watercolor"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Gouache correction stage in the step sequence — you judge deliberate correction against blanket rescue",
+     "narration": "Here is a boundary case. You lay a broad wash, it blooms where you did not want it, and you cover the whole area with gouache. Is that correction? It covers, certainly, because gouache carries a lot of pigment and added white. But the rubric asks for deliberate use, not a rescue spread over every unplanned wash. A small opaque touch that restores an edge or places a final light fits the plan. A blanket over half the painting suggests the plan, or the water control, needs another round. Write a correction note naming where the gouache went and why, then decide what you will do differently before the first wash next time.",
+     "slideTitle": "When gouache becomes a rescue",
+     "slideBullets": [
+      "Gouache can cover, but covering is not planning",
+      "Small restored edges and final lights fit well",
+      "Note where opaque paint went and why"
+     ],
+     "sourceRefs": [
+      {
+       "source": "mayer-1991",
+       "locator": "gouache"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: rubric levels with exemplars. Spoken point: place your work by observable evidence and choose one revision.",
+     "narration": "Bring the threads together before you practise. Your practice task is this: make a labeled technique strip (flat wash, graded wash, wet-in-wet, dry brush, glazing), then a finished watercolor with gouache correction from a value plan with reserved lights. Materials — Minimal tier: student watercolor/gouache set, mixed-media paper. Standard tier: artist watercolor, cotton paper. Judge the attempt against these tests: technique strip: five controls are present, labeled, and visibly distinct — secure when that evidence is visible on the page or in the stage record; if it is not, revise one named variable and record the change; reserved lights: planned lights remain clean paper in the finish — secure when that evidence is visible on the page or in the stage record; if it is not, revise one named variable and record the change; layer order: transparent layers proceed light to dark over dry passages — secure when that evidence is visible on the page or in the stage record; if it is not, revise one named variable and record the change. Before you begin, the safety rule for this task: water-based media with the course palette: no lead, cadmium, or cobalt pigments. Two-jar water discipline, no food-prep sink washing, hands washed, washings settled and disposed of by local rules. No spray fixative or varnish indoors. Safety gate: pass the marked safety quiz item before starting the practice. Finish by stating, in one sentence, what evidence would change your judgement; that sentence is the difference between an opinion and an argument.",
+     "slideTitle": "Practice and judgement",
+     "slideBullets": [
+      "Make a labeled technique strip (flat wash, graded wash, wet-in-wet, dry",
+      "What is paper buckling?",
+      "Practice and judgement"
+     ],
+     "sourceRefs": [
+      {
+       "source": "mayer-1991",
+       "locator": "pigment properties in watercolor"
+      }
+     ]
+    }
+   ],
+   "shortScript": [
+    {
+     "beat": "Slide: unit title and finished exemplar. Spoken point: Control wash, wet-in-wet, layering, and opaque correction in a finished piece.",
+     "narration": "In short, this unit asks you to do one thing well: control wash, wet-in-wet, layering, and opaque correction in a finished piece. Watercolor is transparent paint carried by water, and its discipline comes from that transparency: light areas are the paper itself, reserved from the start, and darks are built in layers that are difficult to lighten reliably, though some pigments lift depending on staining, paper, and timing. Gouache is its opaque relative, water-based paint with enough pigment and white to cover, correct, and paint light over dark. Together they teach planning and correction in one unit. Safety comes first in the studio: substitute a safer material where you can, then control dust and fumes with ventilation, wear the protective equipment the label calls for, dispose of waste as directed, and keep materials away from food, children, and pets.",
+     "slideTitle": "Watercolor & gouache",
+     "slideBullets": [
+      "Reserved lights",
+      "What is reserved lights?",
+      "Transparency and reserved lights"
+     ],
+     "sourceRefs": [
+      {
+       "source": "mayer-1991",
+       "locator": "watercolor technique"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: materials in Minimal and Standard tiers. Spoken point: substitution-first setup, with the safety note for this unit.",
+     "narration": "First, Transparency and reserved lights. Reserved lights: The lightest areas in transparent watercolor are unpainted paper, planned and protected from the first wash. Flat wash: An even layer of diluted color laid with a loaded brush in overlapping strokes, keeping a wet edge to avoid streaks. One check to keep in mind: What is reserved lights? The lightest areas in transparent watercolor are unpainted paper, planned and protected from the first wash. You will practice the core controls separately before combining them: a flat wash, a graded wash, wet-in-wet blooms where pigment spreads in a wet area, dry-brush texture, and layering one transparent color over a dry one. Make the test strip, the thumbnail, or the trial patch first; cheap failures on scrap are how expensive surfaces survive.",
+     "slideTitle": "Transparency and reserved lights",
+     "slideBullets": [
+      "Reserved lights",
+      "What is reserved lights?",
+      "Transparency and reserved lights"
+     ],
+     "sourceRefs": [
+      {
+       "source": "mayer-1991",
+       "locator": "watercolor technique"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: exemplar image. Spoken point: A watercolor whose brightest lights are bare paper and whose darks are layered transparent color.",
+     "narration": "Next, Transparency and reserved lights. Layering (glazing): Transparent color laid over a fully dry layer, deepening value and shifting hue optically rather than by mixing on the palette. Paper buckling: Thin or unsized paper cockles when wet, pooling wash unevenly; heavier or cotton paper and taped edges reduce the effect. One check to keep in mind: What is graded wash? A wash that lightens or darkens gradually across an area by adding water or pigment as it proceeds. Look at the edges and the back, not only the celebrated front; makers often reveal their priorities where they expect no audience.",
+     "slideTitle": "Transparency and reserved lights",
+     "slideBullets": [
+      "Layering (glazing)",
+      "What is graded wash?",
+      "Transparency and reserved lights"
+     ],
+     "sourceRefs": [
+      {
+       "source": "mayer-1991",
+       "locator": "glazing in water media"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: diagram for transparency and reserved lights. Spoken point: The lightest areas in transparent watercolor are unpainted paper, planned and protected from the first wash.",
+     "narration": "Next, Wash control. Water discipline: Two water jars, one for rinsing and one clean, keep washes from muddying and keep pigment out of food-prep sinks. One check to keep in mind: What is flat wash? An even layer of diluted color laid with a loaded brush in overlapping strokes, keeping a wet edge to avoid streaks. Check the term against its opposite: if everything counts as an example, the term has stopped doing work.",
+     "slideTitle": "Wash control",
+     "slideBullets": [
+      "Water discipline",
+      "What is flat wash?",
+      "Wash control"
+     ],
+     "sourceRefs": [
+      {
+       "source": "rossol-2001",
+       "locator": "studio hygiene for painters"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: step-sequence stages 1-3. Spoken point: the decisions made before detail begins.",
+     "narration": "Next, Wet-in-wet and texture. Graded wash: A wash that lightens or darkens gradually across an area by adding water or pigment as it proceeds. Wet-in-wet: Dropping pigment into a wet wash or wet paper so it spreads with soft, unpredictable edges, controlled by water amount and timing. One check to keep in mind: What is water discipline? Two water jars, one for rinsing and one clean, keep washes from muddying and keep pigment out of food-prep sinks. Paper behavior is part of the lesson, because thin paper buckles and student paper absorbs differently from cotton paper, and knowing which failures belong to the paper prevents false conclusions about your skill. Revisit the opening question with this point in hand, and see whether your first answer still stands.",
+     "slideTitle": "Wet-in-wet and texture",
+     "slideBullets": [
+      "Graded wash",
+      "What is water discipline?",
+      "Wet-in-wet and texture"
+     ],
+     "sourceRefs": [
+      {
+       "source": "mayer-1991",
+       "locator": "graded washes"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: step-sequence stages 4-6. Spoken point: how the work is checked and revised.",
+     "narration": "Next, Gouache and opaque correction. Value plan for water media: The light-to-dark order of operations is fixed in a thumbnail value plan before painting, because transparent layers only darken. Edge control in wash: Hard edges form where wash meets dry paper and soft edges where it meets wet paper; choosing wet or dry boundaries chooses the edge. One check to keep in mind: What is wet-in-wet? Dropping pigment into a wet wash or wet paper so it spreads with soft, unpredictable edges, controlled by water amount and timing. The finished piece is planned as a value design first, with lights reserved, mid-values washed, darks layered, and gouache reserved for opaque corrections and final lights. Hold that claim up against the example in front of you, and name the exact feature that supports it before you move on.",
+     "slideTitle": "Gouache and opaque correction",
+     "slideBullets": [
+      "Value plan for water media",
+      "What is wet-in-wet?",
+      "Gouache and opaque correction"
+     ],
+     "sourceRefs": [
+      {
+       "source": "betti-sale-2011",
+       "locator": "value planning"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: rubric and self-checks. Spoken point: judge control of the named variables, record evidence, and set one revision target.",
+     "narration": "Close with practice, not with summary alone. Your task: make a labeled technique strip (flat wash, graded wash, wet-in-wet, dry brush, glazing), then a finished watercolor with gouache correction from a value plan with reserved lights. Materials — Minimal tier: student watercolor/gouache set, mixed-media paper. Standard tier: artist watercolor, cotton paper. Check yourself against this standard: technique strip: five controls are present, labeled, and visibly distinct — secure when that evidence is visible on the page or in the stage record; if it is not, revise one named variable and record the change; reserved lights: planned lights remain clean paper in the finish — secure when that evidence is visible on the page or in the stage record; if it is not, revise one named variable and record the change. And the safety rule still applies: water-based media with the course palette: no lead, cadmium, or cobalt pigments. Two-jar water discipline, no food-prep sink washing, hands washed, washings settled and disposed of by local rules. No spray fixative or varnish indoors.",
+     "slideTitle": "Practice and judgement",
+     "slideBullets": [
+      "Make a labeled technique strip (flat wash, graded wash, wet-in-wet, dry",
+      "What is paper buckling?",
+      "Practice and judgement"
+     ],
+     "sourceRefs": [
+      {
+       "source": "mayer-1991",
+       "locator": "pigment properties in watercolor"
+      }
+     ]
+    }
    ]
   },
   "coverage": [
@@ -6928,42 +13406,42 @@ export const SECTION_10_UNITS: ArtUnit[] = [
     "claim": "Reserved lights: The lightest areas in transparent watercolor are unpainted paper, planned and protected from the first wash.",
     "assessedBy": [
      "card-0",
-     "quiz-0"
+     "quiz:3"
     ]
    },
    {
     "claim": "Flat wash: An even layer of diluted color laid with a loaded brush in overlapping strokes, keeping a wet edge to avoid streaks.",
     "assessedBy": [
      "card-1",
-     "quiz-1"
+     "quiz:5"
     ]
    },
    {
     "claim": "Water discipline: Two water jars, one for rinsing and one clean, keep washes from muddying and keep pigment out of food-prep sinks.",
     "assessedBy": [
      "card-2",
-     "quiz-2"
+     "quiz:4"
     ]
    },
    {
     "claim": "Graded wash: A wash that lightens or darkens gradually across an area by adding water or pigment as it proceeds.",
     "assessedBy": [
      "card-3",
-     "quiz-3"
+     "quiz:2"
     ]
    },
    {
     "claim": "Wet-in-wet: Dropping pigment into a wet wash or wet paper so it spreads with soft, unpredictable edges, controlled by water amount and timing.",
     "assessedBy": [
      "card-4",
-     "quiz-4"
+     "quiz:1"
     ]
    },
    {
     "claim": "Dry brush: Dragging a nearly dry brush over textured paper so pigment catches the high points and leaves broken texture.",
     "assessedBy": [
      "card-5",
-     "quiz-5"
+     "quiz:0"
     ]
    },
    {
@@ -7000,7 +13478,7 @@ export const SECTION_10_UNITS: ArtUnit[] = [
   ],
   "prerequisiteNote": "",
   "outcome": "Paint a multi-session piece with underpainting, palette discipline, and safe cleanup; oil taught solvent-free, traditional solvents explained but not required.",
-  "entry": "Acrylic and oil are the two main opaque painting media a home painter is likely to meet, and they differ most in time. Acrylic dries in minutes, can be layered almost immediately, and cleans up with water, but it darkens slightly as it dries and punishes hesitation. Oil stays workable for hours or days, blends smoothly, and historically required solvents for thinning and cleanup, which is exactly what a home course should design away. This unit therefore teaches oil solvent-free: water-mixable oil paint, or traditional oil used with oil alone for thinning and soap-and-water brush cleaning, with turpentine and mineral spirits explained as hazards, including flammability, vapor, and oily-rag fire risk, but never required. Both media share the same painting structure: a value underpainting, a limited palette laid out in a fixed order, painting in passes from large masses to accents, and cleanup that keeps pigment out of sinks and food areas. You will carry one still life or landscape subject through that structure over several sessions and document the palette and layer order so the result can be repeated or diagnosed. Keep the first attempts. They are evidence of what your eye noticed and what it missed, and comparing them later shows progress more honestly than memory does. Work at a pace that lets you stop, step back, and compare the whole page with the subject before adding detail.",
+  "entry": "Acrylic and oil are the two main opaque painting media a home painter is likely to meet, and they differ most in time. Acrylic dries in minutes, can be layered almost immediately, and cleans up with water, but it darkens slightly as it dries and punishes hesitation. Oil stays workable for hours or days, blends smoothly, and was traditionally often thinned and cleaned up with solvents, though solvents were never an inherent requirement of the medium and solvent-free methods are available, which is exactly what a home course should design away. This unit therefore teaches oil solvent-free: water-mixable oil paint, or traditional oil used with oil alone for thinning and soap-and-water brush cleaning, with turpentine and mineral spirits explained as hazards, including flammability, vapor, and oily-rag fire risk, but never required. Both media share the same painting structure: a value underpainting, a limited palette laid out in a fixed order, painting in passes from large masses to accents, and cleanup that keeps pigment out of sinks and food areas. You will carry one still life or landscape subject through that structure over several sessions and document the palette and layer order so the result can be repeated or diagnosed. Keep the first attempts. They are evidence of what your eye noticed and what it missed, and comparing them later shows progress more honestly than memory does. Work at a pace that lets you stop, step back, and compare the whole page with the subject before adding detail.",
   "study": [
    {
     "heading": "Acrylic versus oil: time and handling",
@@ -7243,31 +13721,14 @@ export const SECTION_10_UNITS: ArtUnit[] = [
   ],
   "quiz": [
    {
-    "question": "Which statement best describes acrylic drying shift?",
+    "question": "Which option correctly defines oil working time?",
     "options": [
-     "Acrylic drying fast and slightly darker wet-to-dry",
-     "Prepared surface controlling absorbency and adhesion",
-     "Flammable solvents explained, never required here",
-     "Soap-and-water cleaning, brushes reshaped after"
+     "Oil staying workable for hours to days as a complete account",
+     "Oil painting without turpentine or spirits in the cases considered",
+     "Monochrome layer fixing value before color",
+     "Later oil layers richer than earlier layers"
     ],
     "answerIndex": 0,
-    "explanation": "Acrylic paint dries quickly and usually slightly darker and more saturated than it looks wet, so mixtures are judged with the shift in mind.",
-    "sourceRefs": [
-     {
-      "source": "mayer-1991",
-      "locator": "acrylic media"
-     }
-    ]
-   },
-   {
-    "question": "Which statement best describes oil working time?",
-    "options": [
-     "Oil painting without turpentine or spirits",
-     "Monochrome layer fixing value before color",
-     "Later oil layers richer than earlier layers",
-     "Oil staying workable for hours to days"
-    ],
-    "answerIndex": 3,
     "explanation": "Oil paint remains workable for hours to days depending on pigment and layer thickness, allowing blending and revision across sessions.",
     "sourceRefs": [
      {
@@ -7277,49 +13738,14 @@ export const SECTION_10_UNITS: ArtUnit[] = [
     ]
    },
    {
-    "question": "Which statement best describes solvent-free oil painting?",
-    "options": [
-     "Monochrome layer fixing value before color",
-     "Later oil layers richer than earlier layers",
-     "Oil painting without turpentine or spirits",
-     "Lead, cadmium, cobalt excluded in all media"
-    ],
-    "answerIndex": 2,
-    "explanation": "Oil painting without turpentine or mineral spirits: water-mixable oils, or oil alone as thinner, with soap-and-water brush cleaning.",
-    "sourceRefs": [
-     {
-      "source": "rossol-2001",
-      "locator": "solvents and safer alternatives"
-     }
-    ],
-    "safetyGate": true
-   },
-   {
-    "question": "Which statement best describes traditional solvents as hazards?",
-    "options": [
-     "Acrylic drying fast and slightly darker wet-to-dry",
-     "Flammable solvents explained, never required here",
-     "Prepared surface controlling absorbency and adhesion",
-     "Soap-and-water cleaning, brushes reshaped after"
-    ],
-    "answerIndex": 1,
-    "explanation": "Turpentine and mineral spirits are flammable, produce harmful vapor, and are explained in this course but never required for any exercise.",
-    "sourceRefs": [
-     {
-      "source": "rossol-2001",
-      "locator": "solvent hazards"
-     }
-    ]
-   },
-   {
     "question": "Which statement best describes oily-rag fire risk?",
     "options": [
-     "Oil-soaked rags self-heating and igniting risk",
+     "Pigments in fixed order for repeatable mixing",
      "Soap-and-water cleaning, brushes reshaped after",
-     "Flammable solvents explained, never required here",
-     "Pigments in fixed order for repeatable mixing"
+     "Oil-soaked rags self-heating and igniting risk",
+     "Flammable solvents explained, never required"
     ],
-    "answerIndex": 0,
+    "answerIndex": 2,
     "explanation": "Rags soaked with drying oils can self-heat and ignite; they are spread flat outdoors to dry or stored in a sealed metal container, never bunched indoors.",
     "sourceRefs": [
      {
@@ -7329,10 +13755,10 @@ export const SECTION_10_UNITS: ArtUnit[] = [
     ]
    },
    {
-    "question": "Which statement best describes underpainting?",
+    "question": "What does underpainting mean in this unit?",
     "options": [
-     "Oil painting without turpentine or spirits",
      "Later oil layers richer than earlier layers",
+     "Oil painting without turpentine or spirits",
      "Lead, cadmium, cobalt excluded in all media",
      "Monochrome layer fixing value before color"
     ],
@@ -7344,6 +13770,58 @@ export const SECTION_10_UNITS: ArtUnit[] = [
       "locator": "underpainting"
      }
     ]
+   },
+   {
+    "question": "Which description of traditional solvents as hazards is accurate?",
+    "options": [
+     "Prepared surface controlling absorbency and adhesion",
+     "Flammable solvents explained, never required",
+     "Soap-and-water cleaning, brushes reshaped after",
+     "Acrylic drying fast and slightly darker wet-to-dry"
+    ],
+    "answerIndex": 1,
+    "explanation": "Turpentine and mineral spirits are flammable, produce harmful vapor, and are explained in this course but never required for any exercise.",
+    "sourceRefs": [
+     {
+      "source": "rossol-2001",
+      "locator": "solvent hazards"
+     }
+    ]
+   },
+   {
+    "question": "A learner asks about acrylic drying shift. Which answer is correct?",
+    "options": [
+     "Acrylic drying fast and slightly darker wet-to-dry",
+     "Flammable solvents explained, never required",
+     "Soap-and-water cleaning, brushes reshaped after",
+     "Prepared surface controlling absorbency and adhesion"
+    ],
+    "answerIndex": 0,
+    "explanation": "Acrylic paint dries quickly and usually slightly darker and more saturated than it looks wet, so mixtures are judged with the shift in mind.",
+    "sourceRefs": [
+     {
+      "source": "mayer-1991",
+      "locator": "acrylic media"
+     }
+    ]
+   },
+   {
+    "question": "In practice, oily-rag disposal refers to what?",
+    "options": [
+     "Store oily rags with paper and solvents",
+     "Spread flat away from ignition, or seal in a closed metal container",
+     "Wash oily rags in the kitchen sink without further qualification",
+     "Bunch oily rags in a warm studio bin"
+    ],
+    "answerIndex": 1,
+    "explanation": "Oil-soaked rags can self-heat and ignite; spread them flat outdoors away from ignition and combustible material to dry, or seal them in a suitable tightly closed metal container, then follow the local oily-waste disposal route.",
+    "sourceRefs": [
+     {
+      "source": "rossol-2001",
+      "locator": "solvents and safer alternatives"
+     }
+    ],
+    "safetyGate": true
    }
   ],
   "practice": {
@@ -7391,7 +13869,7 @@ export const SECTION_10_UNITS: ArtUnit[] = [
     "Cleanup check: written cleanup record names soap/water method, rag storage or drying, and waste route; no solvent used."
    ],
    "modelAnswer": "Palette photograph or list with substitutes named\n\nUnderpainting and block-in stages\n\nFinished painting with layer and cleanup record",
-   "safety": "Solvent-free default: no turpentine, mineral spirits, or spray varnish indoors; traditional solvents are explained as flammable vapor hazards but never required. No lead, cadmium, or cobalt pigments. Oily rags: spread flat outdoors to dry or seal in a metal container, never bunched indoors, because drying oils can self-heat and ignite. Wash hands, keep paint from food areas, settle washings, dispose of solids by local hazardous-waste rules. Safety gate: pass the marked safety quiz item before starting the practice.",
+   "safety": "Solvent-free default: no turpentine, mineral spirits, or spray varnish indoors; traditional solvents are explained as flammable vapor hazards but never required. No lead, cadmium, or cobalt pigments. Oily rags: spread flat outdoors in a safe location away from ignition and combustible material to dry, or seal in a suitable tightly closed metal container, then follow the local disposal route for oily waste, never bunched indoors, because drying oils can self-heat and ignite. Wash hands, keep paint from food areas, settle washings, dispose of solids by local hazardous-waste rules. Safety gate: pass the marked safety quiz item before starting the practice.",
    "safetyGate": true
   },
   "lecture": {
@@ -7419,7 +13897,460 @@ export const SECTION_10_UNITS: ArtUnit[] = [
     "Slide: full step sequence at bench scale. Spoken point: stage order, tool angle, and material state at each decision point.",
     "Slide: common failure beside a corrected version. Spoken point: name the variable that changed, not a general judgment of quality.",
     "Slide: deterministic self-check overlay or measure. Spoken point: how to run the check and record the resulting number.",
+    "Slide: Oil exemplar with monochrome underlayer showing through — you compare planned value with finished color",
+    "Slide: Two timelines for drying and working time — you see how each medium changes the moment of judgment",
+    "Slide: Second-session stage of the step sequence — you plan two adjustments before adding accents",
+    "Slide: Metal rag container beside a written cleanup record — you check a safety rule against what was actually done",
+    "Slide: Fixed-order palette with jars, soap and metal container — you arrange cleanup before painting begins",
     "Slide: rubric levels with exemplars. Spoken point: place your work by observable evidence and choose one revision."
+   ],
+   "deepScript": [
+    {
+     "beat": "Slide: unit title and outcome. Spoken point: Paint a multi-session piece with underpainting, palette discipline, and safe cleanup; oil taught solvent-free, traditional solvents explained but not required.",
+     "narration": "This lecture is about Acrylic & oil painting (solvent-free default). By the end, you should be able to do this: paint a multi-session piece with underpainting, palette discipline, and safe cleanup; oil taught solvent-free, traditional solvents explained but not required. Acrylic and oil are the two main opaque painting media a home painter is likely to meet, and they differ most in time. Acrylic dries in minutes, can be layered almost immediately, and cleans up with water, but it darkens slightly as it dries and punishes hesitation. Oil stays workable for hours or days, blends smoothly, and was traditionally often thinned and cleaned up with solvents, though solvents were never an inherent requirement of the medium and solvent-free methods are available, which is exactly what a home course should design away. Look at the image on screen: prepare support; lay out limited palette in fixed order, then Value underpainting from thumbnail plan, then Block large color masses; describe what you actually see before you interpret it. Safety comes first in the studio: substitute a safer material where you can, then control dust and fumes with ventilation, wear the protective equipment the label calls for, dispose of waste as directed, and keep materials away from food, children, and pets.",
+     "slideTitle": "Acrylic & oil painting (solvent-free default)",
+     "slideBullets": [
+      "Acrylic drying shift",
+      "What is acrylic drying shift?",
+      "Acrylic versus oil: time and handling"
+     ],
+     "sourceRefs": [
+      {
+       "source": "mayer-1991",
+       "locator": "acrylic media"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: workspace and materials tiers. Spoken point: safe setup by substitution first, then the Standard-tier option.",
+     "narration": "Now to Acrylic versus oil: time and handling. Acrylic drying shift: Acrylic paint dries quickly and usually slightly darker and more saturated than it looks wet, so mixtures are judged with the shift in mind. One check to keep in mind: What is oil working time? Oil paint remains workable for hours to days depending on pigment and layer thickness, allowing blending and revision across sessions. This unit therefore teaches oil solvent-free: water-mixable oil paint, or traditional oil used with oil alone for thinning and soap-and-water brush cleaning, with turpentine and mineral spirits explained as hazards, including flammability, vapor, and oily-rag fire risk, but never required. Test the claim at a different scale: what reads clearly from across the room may dissolve, or reverse, at arm's length.",
+     "slideTitle": "Acrylic versus oil: time and handling",
+     "slideBullets": [
+      "Acrylic drying shift",
+      "What is oil working time?",
+      "Acrylic versus oil: time and handling"
+     ],
+     "sourceRefs": [
+      {
+       "source": "mayer-1991",
+       "locator": "acrylic media"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: exemplar image. Spoken point: An oil painting where a monochrome underlayer shows beneath final color at one passage.",
+     "narration": "Stay with Acrylic versus oil: time and handling for a moment. Oil working time: Oil paint remains workable for hours to days depending on pigment and layer thickness, allowing blending and revision across sessions. One check to keep in mind: What is solvent-free oil painting? Oil painting without turpentine or mineral spirits: water-mixable oils, or oil alone as thinner, with soap-and-water brush cleaning. One more check to keep in mind: Acrylic paint dries quickly and usually slightly darker and more saturated than it looks wet, so mixtures are judged with the shift in mind. Work from the large relationships to the small ones, and step back often enough that the whole stays in charge of the parts.",
+     "slideTitle": "Acrylic versus oil: time and handling",
+     "slideBullets": [
+      "Oil working time",
+      "What is solvent-free oil painting?",
+      "Acrylic versus oil: time and handling"
+     ],
+     "sourceRefs": [
+      {
+       "source": "mayer-1991",
+       "locator": "oil painting technique"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Acrylic versus oil: time and handling diagram. Spoken point: Acrylic paint dries quickly and usually slightly darker and more saturated than it looks wet, so mixtures are judged with the shift in mind.",
+     "narration": "The next step is Acrylic versus oil: time and handling. Solvent-free oil painting: Oil painting without turpentine or mineral spirits: water-mixable oils, or oil alone as thinner, with soap-and-water brush cleaning. One check to keep in mind: What is traditional solvents as hazards? Turpentine and mineral spirits are flammable, produce harmful vapor, and are explained in this course but never required for any exercise. Both media share the same painting structure: a value underpainting, a limited palette laid out in a fixed order, painting in passes from large masses to accents, and cleanup that keeps pigment out of sinks and food areas. Look at the image on screen: palette layout in fixed order with excluded pigments crossed out and hue substitutes named; solvent-free cleanup station beside it; describe what you actually see before you interpret it. Keep the chronology straight here, because a cause that arrives after its supposed effect is not a cause at all.",
+     "slideTitle": "Acrylic versus oil: time and handling",
+     "slideBullets": [
+      "Solvent-free oil painting",
+      "What is traditional solvents as hazards?",
+      "Acrylic versus oil: time and handling"
+     ],
+     "sourceRefs": [
+      {
+       "source": "rossol-2001",
+       "locator": "solvents and safer alternatives"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: worked example for acrylic versus oil: time and handling. Spoken point: Oil paint remains workable for hours to days depending on pigment and layer thickness, allowing blending and revision across sessions.",
+     "narration": "Turn to Solvent-free oil method and slow down. Traditional solvents as hazards: Turpentine and mineral spirits are flammable, produce harmful vapor, and are explained in this course but never required for any exercise. One check to keep in mind: What is oily-rag fire risk? Rags soaked with drying oils can self-heat and ignite; they are spread flat outdoors to dry or stored in a sealed metal container, never bunched indoors. Name the material and the process before you name the style; style labels explain less than they appear to.",
+     "slideTitle": "Solvent-free oil method",
+     "slideBullets": [
+      "Traditional solvents as hazards",
+      "What is oily-rag fire risk?",
+      "Solvent-free oil method"
+     ],
+     "sourceRefs": [
+      {
+       "source": "rossol-2001",
+       "locator": "solvent hazards"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Solvent-free oil method diagram. Spoken point: Turpentine and mineral spirits are flammable, produce harmful vapor, and are explained in this course but never required for any exercise.",
+     "narration": "Now to Solvent-free oil method. Oily-rag fire risk: Rags soaked with drying oils can self-heat and ignite; they are spread flat outdoors to dry or stored in a sealed metal container, never bunched indoors. One check to keep in mind: What is underpainting? A first monochrome or limited-color layer fixing value structure and composition before full color is applied. You will carry one still life or landscape subject through that structure over several sessions and document the palette and layer order so the result can be repeated or diagnosed. One more check to keep in mind: Oil paint remains workable for hours to days depending on pigment and layer thickness, allowing blending and revision across sessions. If two explanations fit the same evidence, prefer the one that also explains the awkward detail, not only the obvious one.",
+     "slideTitle": "Solvent-free oil method",
+     "slideBullets": [
+      "Oily-rag fire risk",
+      "What is underpainting?",
+      "Solvent-free oil method"
+     ],
+     "sourceRefs": [
+      {
+       "source": "rossol-2001",
+       "locator": "oily rag disposal and fire safety"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: worked example for solvent-free oil method. Spoken point: Rags soaked with drying oils can self-heat and ignite; they are spread flat outdoors to dry or stored in a sealed metal container, never bunched indoors.",
+     "narration": "Stay with Solvent-free oil method for a moment. Underpainting: A first monochrome or limited-color layer fixing value structure and composition before full color is applied. One check to keep in mind: What is palette order? Pigments laid out in a fixed order, light to dark or by hue family, so mixtures are repeatable and the palette itself is a record. Watch how the parts are joined, literally or figuratively, since joins are where intentions meet resistance.",
+     "slideTitle": "Solvent-free oil method",
+     "slideBullets": [
+      "Underpainting",
+      "What is palette order?",
+      "Solvent-free oil method"
+     ],
+     "sourceRefs": [
+      {
+       "source": "mayer-1991",
+       "locator": "underpainting"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Underpainting and palette discipline diagram. Spoken point: Pigments laid out in a fixed order, light to dark or by hue family, so mixtures are repeatable and the palette itself is a record.",
+     "narration": "The next step is Underpainting and palette discipline. Palette order: Pigments laid out in a fixed order, light to dark or by hue family, so mixtures are repeatable and the palette itself is a record. One check to keep in mind: What is fat over lean? In traditional oil painting, later layers contain more oil than earlier ones to avoid cracking; solvent-free practice keeps layers thin and oil content increasing. Keep the first attempts. Look at the image on screen: public-domain oil painting detail or still life with visible underpainting at an edge or in an unfinished passage; describe what you actually see before you interpret it. Make the test strip, the thumbnail, or the trial patch first; cheap failures on scrap are how expensive surfaces survive.",
+     "slideTitle": "Underpainting and palette discipline",
+     "slideBullets": [
+      "Palette order",
+      "What is fat over lean?",
+      "Underpainting and palette discipline"
+     ],
+     "sourceRefs": [
+      {
+       "source": "mayer-1991",
+       "locator": "palette arrangement"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: worked example for underpainting and palette discipline. Spoken point: In traditional oil painting, later layers contain more oil than earlier ones to avoid cracking; solvent-free practice keeps layers thin and oil content increasing.",
+     "narration": "Turn to Underpainting and palette discipline and slow down. Fat over lean: In traditional oil painting, later layers contain more oil than earlier ones to avoid cracking; solvent-free practice keeps layers thin and oil content increasing. One check to keep in mind: What is acrylic drying shift? Acrylic paint dries quickly and usually slightly darker and more saturated than it looks wet, so mixtures are judged with the shift in mind. One more check to keep in mind: Oil painting without turpentine or mineral spirits: water-mixable oils, or oil alone as thinner, with soap-and-water brush cleaning. Consider the audience this was made for, and what that audience already knew, feared, or wanted to be told.",
+     "slideTitle": "Underpainting and palette discipline",
+     "slideBullets": [
+      "Fat over lean",
+      "What is acrylic drying shift?",
+      "Underpainting and palette discipline"
+     ],
+     "sourceRefs": [
+      {
+       "source": "mayer-1991",
+       "locator": "oil layering rules"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Cleanup and waste without solvents diagram. Spoken point: Brushes are wiped, washed with soap and water (water-mixable oil and acrylic), reshaped, and dried flat or hanging, keeping pigment out of food sinks.",
+     "narration": "Now to Underpainting and palette discipline. Ground and support: The prepared surface, such as gessoed board or canvas board, controls absorbency and adhesion; cardboard is sealed before use in the Minimal tier. They are evidence of what your eye noticed and what it missed, and comparing them later shows progress more honestly than memory does. Distinguish a surviving example from a typical one; survival is itself a filter, and it is rarely neutral.",
+     "slideTitle": "Underpainting and palette discipline",
+     "slideBullets": [
+      "Ground and support",
+      "What is oil working time?",
+      "Underpainting and palette discipline"
+     ],
+     "sourceRefs": [
+      {
+       "source": "mayer-1991",
+       "locator": "grounds and supports"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: worked example for cleanup and waste without solvents. Spoken point: Lead white, cadmium, and cobalt colors are excluded in acrylic and oil alike; titanium white and hue substitutes take their places.",
+     "narration": "Stay with Cleanup and waste without solvents for a moment. Brush cleaning without solvents: Brushes are wiped, washed with soap and water (water-mixable oil and acrylic), reshaped, and dried flat or hanging, keeping pigment out of food sinks. Ask what a sceptic would demand next, and whether the material in this unit can supply it or honestly cannot.",
+     "slideTitle": "Cleanup and waste without solvents",
+     "slideBullets": [
+      "Brush cleaning without solvents",
+      "What is solvent-free oil painting?",
+      "Cleanup and waste without solvents"
+     ],
+     "sourceRefs": [
+      {
+       "source": "rossol-2001",
+       "locator": "brush cleaning and hygiene"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: full step sequence at bench scale. Spoken point: stage order, tool angle, and material state at each decision point.",
+     "narration": "The next step is Cleanup and waste without solvents. Excluded pigments in opaque media: Lead white, cadmium, and cobalt colors are excluded in acrylic and oil alike; titanium white and hue substitutes take their places. Work at a pace that lets you stop, step back, and compare the whole page with the subject before adding detail. One more check to keep in mind: Turpentine and mineral spirits are flammable, produce harmful vapor, and are explained in this course but never required for any exercise. Follow the money, the labour, and the maintenance, because all three leave traces that formal analysis alone will miss.",
+     "slideTitle": "Cleanup and waste without solvents",
+     "slideBullets": [
+      "Excluded pigments in opaque media",
+      "What is traditional solvents as hazards?",
+      "Cleanup and waste without solvents"
+     ],
+     "sourceRefs": [
+      {
+       "source": "rossol-2001",
+       "locator": "toxic pigments and substitutes"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: common failure beside a corrected version. Spoken point: name the variable that changed, not a general judgment of quality.",
+     "narration": "Turn to Cleanup and waste without solvents and slow down. Session and layer record: Dates, palette, and layer order are recorded per session so drying, cracking, or color problems can be diagnosed later. Judge the result by observable evidence in the work itself, then choose exactly one revision rather than starting over.",
+     "slideTitle": "Cleanup and waste without solvents",
+     "slideBullets": [
+      "Session and layer record",
+      "What is oily-rag fire risk?",
+      "Cleanup and waste without solvents"
+     ],
+     "sourceRefs": [
+      {
+       "source": "mayer-1991",
+       "locator": "painting practice and records"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: deterministic self-check overlay or measure. Spoken point: how to run the check and record the resulting number.",
+     "narration": "Now to Cleanup and waste without solvents. Check the term against its opposite: if everything counts as an example, the term has stopped doing work.",
+     "slideTitle": "Cleanup and waste without solvents",
+     "slideBullets": [
+      "Session and layer record",
+      "What is underpainting?",
+      "Cleanup and waste without solvents"
+     ],
+     "sourceRefs": [
+      {
+       "source": "mayer-1991",
+       "locator": "painting practice and records"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Oil exemplar with monochrome underlayer showing through — you compare planned value with finished color",
+     "narration": "One exemplar shows a monochrome underlayer peeking out beneath the final color at a single passage. Squint at the finished color nearby and ask whether its lightness matches what the underlayer was planning. Where a dark underneath sits below a dark on top, the structure held. Where they disagree, the painter may have revised the design, or color may have drifted away from the value plan; the surface alone will not tell you which. Your own stage photographs can. Take one after the underpainting and another after the block-in, then view them side by side. If the light family has crept into the shadow family, repair value before touching any accent.",
+     "slideTitle": "Reading the layer underneath",
+     "slideBullets": [
+      "Compare finished lightness with the monochrome plan",
+      "One surface cannot explain why values differ",
+      "Repair light and shadow families before accents"
+     ],
+     "sourceRefs": [
+      {
+       "source": "mayer-1991",
+       "locator": "underpainting"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Two timelines for drying and working time — you see how each medium changes the moment of judgment",
+     "narration": "Two mistakes come from carrying one medium's habits into the other. In acrylic, you mix a color that matches the subject while wet, then find it has settled slightly darker. The remedy is to test a dab, let it dry, and judge that. In oil, the paint you laid yesterday may still be open, so a fresh stroke can drag into it when you meant it to sit on top. Touch a corner at the edge before assuming anything. Note which one shaped your choices, because the rubric looks for drying shift or working time in your notes, not just in your memory.",
+     "slideTitle": "Habits that don't transfer",
+     "slideBullets": [
+      "Judge acrylic mixtures from a dried test dab",
+      "Yesterday's oil may still move under new strokes",
+      "Write down how timing shaped your choices"
+     ],
+     "sourceRefs": [
+      {
+       "source": "mayer-1991",
+       "locator": "acrylic media"
+      },
+      {
+       "source": "mayer-1991",
+       "locator": "oil painting technique"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Second-session stage of the step sequence — you plan two adjustments before adding accents",
+     "narration": "The second session is where the practice is often won or lost. Before you mix anything, set the work where you can see all of it, next to the subject. Look at large masses first. Are the shadows still one family? Write two adjustments, one about value and one about edges, and do only those before adding accents. Lay your palette out in the same order as last time, so a mixture you made before can be found again. Date the session and list the layers in sequence. If something later dulls or cracks, that record gives you a place to begin looking.",
+     "slideTitle": "Opening the second session",
+     "slideBullets": [
+      "Review the whole work beside the subject first",
+      "Plan one value fix and one edge fix",
+      "Dated layer lists help trace later problems"
+     ],
+     "sourceRefs": [
+      {
+       "source": "mayer-1991",
+       "locator": "painting practice and records"
+      },
+      {
+       "source": "mayer-1991",
+       "locator": "palette arrangement"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Metal rag container beside a written cleanup record — you check a safety rule against what was actually done",
+     "narration": "How would you check the warning about oily rags? The unit cites Rossol on rag disposal and fire safety, which is the place to confirm the hazard and the handling: spread flat outdoors to dry, or sealed in a metal container. What it cannot settle is what happened in your room. Only your cleanup record does that. A line saying the rags were bunched in a bin indoors is a clear mismatch. A line that just says cleaned up is not proof either way. Name the cleaning method, where the rags went, and the waste route, and follow local hazardous-waste rules for solids.",
+     "slideTitle": "Auditing your rag record",
+     "slideBullets": [
+      "The citation supports the hazard and safe handling",
+      "Only your record shows what actually happened",
+      "Name method, rag location, and waste route"
+     ],
+     "sourceRefs": [
+      {
+       "source": "rossol-2001",
+       "locator": "oily rag disposal and fire safety"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Fixed-order palette with jars, soap and metal container — you arrange cleanup before painting begins",
+     "narration": "Set up the end of the session before you start it. A palette in fixed order, with substitutes named, sits beside jars, soap, and a metal rag container. Reaching for a strong color, you already know it is a hue substitute and not cadmium. Finishing with a loaded brush, you wipe it first, then wash with soap and water, reshape it, and let it dry, keeping pigment away from the food sink. The same soap and water serves acrylic, water-mixable oil, and traditional oil brushes. With traditional oil, thin with oil alone and keep solvents out of the cleanup too, even when a quick rinse looks tempting.",
+     "slideTitle": "Building cleanup into the setup",
+     "slideBullets": [
+      "Name pigment substitutes before the session starts",
+      "Wipe, wash, reshape, and dry every brush",
+      "Traditional oil still needs no solvent rinse"
+     ],
+     "sourceRefs": [
+      {
+       "source": "rossol-2001",
+       "locator": "brush cleaning and hygiene"
+      },
+      {
+       "source": "rossol-2001",
+       "locator": "toxic pigments and substitutes"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: rubric levels with exemplars. Spoken point: place your work by observable evidence and choose one revision.",
+     "narration": "Bring the threads together before you practise. Your practice task is this: paint a multi-session still life or landscape in acrylic or solvent-free oil: value underpainting, limited palette in fixed order, passes from masses to accents, and documented solvent-free cleanup. Traditional solvents are not used. Materials — Minimal tier: student acrylic, cardboard or canvas board. Standard tier: acrylic or water-mixable oil set, brushes, palette. Judge the attempt against these tests: underpainting: value structure is fixed before full color in the stage record — secure when that evidence is visible on the page or in the stage record; if it is not, revise one named variable and record the change; palette discipline: limited palette, fixed order, no lead/cadmium/cobalt pigments, substitutes named — secure when that evidence is visible on the page or in the stage record; if it is not, revise one named variable and record the change; pass order: large masses precede accents; light and shadow families stay separate — secure when that evidence is visible on the page or in the stage record; if it is not, revise one named variable and record the change.",
+     "slideTitle": "Practice and judgement",
+     "slideBullets": [
+      "Paint a multi-session still life or landscape in acrylic or solvent-free",
+      "What is fat over lean?",
+      "Practice and judgement"
+     ],
+     "sourceRefs": [
+      {
+       "source": "mayer-1991",
+       "locator": "painting practice and records"
+      }
+     ]
+    }
+   ],
+   "shortScript": [
+    {
+     "beat": "Slide: unit title and finished exemplar. Spoken point: Paint a multi-session piece with underpainting, palette discipline, and safe cleanup; oil taught solvent-free, traditional solvents explained but not required.",
+     "narration": "In short, this unit asks you to do one thing well: paint a multi-session piece with underpainting, palette discipline, and safe cleanup; oil taught solvent-free, traditional solvents explained but not required. Acrylic and oil are the two main opaque painting media a home painter is likely to meet, and they differ most in time. Acrylic dries in minutes, can be layered almost immediately, and cleans up with water, but it darkens slightly as it dries and punishes hesitation. Oil stays workable for hours or days, blends smoothly, and was traditionally often thinned and cleaned up with solvents, though solvents were never an inherent requirement of the medium and solvent-free methods are available, which is exactly what a home course should design away.",
+     "slideTitle": "Acrylic & oil painting (solvent-free default)",
+     "slideBullets": [
+      "Acrylic drying shift",
+      "What is acrylic drying shift?",
+      "Acrylic versus oil: time and handling"
+     ],
+     "sourceRefs": [
+      {
+       "source": "mayer-1991",
+       "locator": "acrylic media"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: materials in Minimal and Standard tiers. Spoken point: substitution-first setup, with the safety note for this unit.",
+     "narration": "First, Acrylic versus oil: time and handling. Acrylic drying shift: Acrylic paint dries quickly and usually slightly darker and more saturated than it looks wet, so mixtures are judged with the shift in mind. Oil working time: Oil paint remains workable for hours to days depending on pigment and layer thickness, allowing blending and revision across sessions. One check to keep in mind: What is acrylic drying shift? Acrylic paint dries quickly and usually slightly darker and more saturated than it looks wet, so mixtures are judged with the shift in mind. This unit therefore teaches oil solvent-free: water-mixable oil paint, or traditional oil used with oil alone for thinning and soap-and-water brush cleaning, with turpentine and mineral spirits explained as hazards, including flammability, vapor, and oily-rag fire risk, but never required.",
+     "slideTitle": "Acrylic versus oil: time and handling",
+     "slideBullets": [
+      "Acrylic drying shift",
+      "What is acrylic drying shift?",
+      "Acrylic versus oil: time and handling"
+     ],
+     "sourceRefs": [
+      {
+       "source": "mayer-1991",
+       "locator": "acrylic media"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: exemplar image. Spoken point: An oil painting where a monochrome underlayer shows beneath final color at one passage.",
+     "narration": "Next, Acrylic versus oil: time and handling. Solvent-free oil painting: Oil painting without turpentine or mineral spirits: water-mixable oils, or oil alone as thinner, with soap-and-water brush cleaning. One check to keep in mind: What is oil working time? Oil paint remains workable for hours to days depending on pigment and layer thickness, allowing blending and revision across sessions. Consider the audience this was made for, and what that audience already knew, feared, or wanted to be told.",
+     "slideTitle": "Acrylic versus oil: time and handling",
+     "slideBullets": [
+      "Solvent-free oil painting",
+      "What is oil working time?",
+      "Acrylic versus oil: time and handling"
+     ],
+     "sourceRefs": [
+      {
+       "source": "rossol-2001",
+       "locator": "solvents and safer alternatives"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: diagram for acrylic versus oil: time and handling. Spoken point: Acrylic paint dries quickly and usually slightly darker and more saturated than it looks wet, so mixtures are judged with the shift in mind.",
+     "narration": "Next, Solvent-free oil method. Traditional solvents as hazards: Turpentine and mineral spirits are flammable, produce harmful vapor, and are explained in this course but never required for any exercise. Oily-rag fire risk: Rags soaked with drying oils can self-heat and ignite; they are spread flat outdoors to dry or stored in a sealed metal container, never bunched indoors. One check to keep in mind: What is solvent-free oil painting? Oil painting without turpentine or mineral spirits: water-mixable oils, or oil alone as thinner, with soap-and-water brush cleaning. Both media share the same painting structure: a value underpainting, a limited palette laid out in a fixed order, painting in passes from large masses to accents, and cleanup that keeps pigment out of sinks and food areas. Distinguish a surviving example from a typical one; survival is itself a filter, and it is rarely neutral.",
+     "slideTitle": "Solvent-free oil method",
+     "slideBullets": [
+      "Traditional solvents as hazards",
+      "What is solvent-free oil painting?",
+      "Solvent-free oil method"
+     ],
+     "sourceRefs": [
+      {
+       "source": "rossol-2001",
+       "locator": "solvent hazards"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: step-sequence stages 1-3. Spoken point: the decisions made before detail begins.",
+     "narration": "Next, Underpainting and palette discipline. Palette order: Pigments laid out in a fixed order, light to dark or by hue family, so mixtures are repeatable and the palette itself is a record. Fat over lean: In traditional oil painting, later layers contain more oil than earlier ones to avoid cracking; solvent-free practice keeps layers thin and oil content increasing. One check to keep in mind: What is traditional solvents as hazards? Turpentine and mineral spirits are flammable, produce harmful vapor, and are explained in this course but never required for any exercise. Ask what a sceptic would demand next, and whether the material in this unit can supply it or honestly cannot.",
+     "slideTitle": "Underpainting and palette discipline",
+     "slideBullets": [
+      "Palette order",
+      "What is traditional solvents as hazards?",
+      "Underpainting and palette discipline"
+     ],
+     "sourceRefs": [
+      {
+       "source": "mayer-1991",
+       "locator": "palette arrangement"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: step-sequence stages 4-6. Spoken point: how the work is checked and revised.",
+     "narration": "Next, Cleanup and waste without solvents. Brush cleaning without solvents: Brushes are wiped, washed with soap and water (water-mixable oil and acrylic), reshaped, and dried flat or hanging, keeping pigment out of food sinks. Excluded pigments in opaque media: Lead white, cadmium, and cobalt colors are excluded in acrylic and oil alike; titanium white and hue substitutes take their places. One check to keep in mind: What is oily-rag fire risk? Rags soaked with drying oils can self-heat and ignite; they are spread flat outdoors to dry or stored in a sealed metal container, never bunched indoors. You will carry one still life or landscape subject through that structure over several sessions and document the palette and layer order so the result can be repeated or diagnosed. Follow the money, the labour, and the maintenance, because all three leave traces that formal analysis alone will miss.",
+     "slideTitle": "Cleanup and waste without solvents",
+     "slideBullets": [
+      "Brush cleaning without solvents",
+      "What is oily-rag fire risk?",
+      "Cleanup and waste without solvents"
+     ],
+     "sourceRefs": [
+      {
+       "source": "rossol-2001",
+       "locator": "brush cleaning and hygiene"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: rubric and self-checks. Spoken point: judge control of the named variables, record evidence, and set one revision target.",
+     "narration": "Close with practice, not with summary alone. Your task: paint a multi-session still life or landscape in acrylic or solvent-free oil: value underpainting, limited palette in fixed order, passes from masses to accents, and documented solvent-free cleanup. Traditional solvents are not used. Materials — Minimal tier: student acrylic, cardboard or canvas board. Standard tier: acrylic or water-mixable oil set, brushes, palette. Check yourself against this standard: underpainting: value structure is fixed before full color in the stage record — secure when that evidence is visible on the page or in the stage record; if it is not, revise one named variable and record the change; palette discipline: limited palette, fixed order, no lead/cadmium/cobalt pigments, substitutes named — secure when that evidence is visible on the page or in the stage record; if it is not, revise one named variable and record the change.",
+     "slideTitle": "Practice and judgement",
+     "slideBullets": [
+      "Paint a multi-session still life or landscape in acrylic or solvent-free",
+      "What is fat over lean?",
+      "Practice and judgement"
+     ],
+     "sourceRefs": [
+      {
+       "source": "mayer-1991",
+       "locator": "painting practice and records"
+      }
+     ]
+    }
    ]
   },
   "coverage": [
@@ -7427,42 +14358,42 @@ export const SECTION_10_UNITS: ArtUnit[] = [
     "claim": "Acrylic drying shift: Acrylic paint dries quickly and usually slightly darker and more saturated than it looks wet, so mixtures are judged with the shift in mind.",
     "assessedBy": [
      "card-0",
-     "quiz-0"
+     "quiz:4"
     ]
    },
    {
     "claim": "Oil working time: Oil paint remains workable for hours to days depending on pigment and layer thickness, allowing blending and revision across sessions.",
     "assessedBy": [
      "card-1",
-     "quiz-1"
+     "quiz:0"
     ]
    },
    {
     "claim": "Solvent-free oil painting: Oil painting without turpentine or mineral spirits: water-mixable oils, or oil alone as thinner, with soap-and-water brush cleaning.",
     "assessedBy": [
      "card-2",
-     "quiz-2"
+     "quiz:5"
     ]
    },
    {
     "claim": "Traditional solvents as hazards: Turpentine and mineral spirits are flammable, produce harmful vapor, and are explained in this course but never required for any exercise.",
     "assessedBy": [
      "card-3",
-     "quiz-3"
+     "quiz:3"
     ]
    },
    {
     "claim": "Oily-rag fire risk: Rags soaked with drying oils can self-heat and ignite; they are spread flat outdoors to dry or stored in a sealed metal container, never bunched indoors.",
     "assessedBy": [
      "card-4",
-     "quiz-4"
+     "quiz:1"
     ]
    },
    {
     "claim": "Underpainting: A first monochrome or limited-color layer fixing value structure and composition before full color is applied.",
     "assessedBy": [
      "card-5",
-     "quiz-5"
+     "quiz:2"
     ]
    },
    {
@@ -7499,7 +14430,7 @@ export const SECTION_10_UNITS: ArtUnit[] = [
   ],
   "prerequisiteNote": "Either prerequisite unit satisfies the requirement (10.14 or 10.15 in the track plan).",
   "outcome": "Plan, execute, document, and self-critique a finished work against a written brief and rubric.",
-  "entry": "Independent work is where separate exercises become a practice. Nobody sets the subject, the size, or the deadline, which means the first skill is writing a brief you can actually be judged against: what the work is of, what it should do, which medium and palette, what size, and what observable criteria will count as success. The second skill is process discipline, thumbnails, studies, a value plan, and staged execution, applied without a teacher insisting on them. The third is honest critique: comparing the finished work with the brief, placing it against the rubric by evidence, and naming the one revision that would most improve the next piece rather than vaguely resolving to do better. This capstone asks for one finished painting in a medium from the previous two units, documented from first thumbnail to final photograph, with a portfolio page that gathers the section's strongest studies beside it. The portfolio is not a trophy case; it is the evidence base for deciding what to study next, in sculpture, print, and craft, or in deeper painting. When something looks wrong, name the variable you will change next, such as size, angle, value, or edge, rather than erasing everything and starting again. A short written note after each session, naming one observation and one next correction, turns practice into a sequence you can improve.",
+  "entry": "Independent work is where separate exercises become a practice. Nobody sets the subject, the size, or the deadline, which means the first skill is writing a brief you can actually be judged against: what the work is of, what it should do, which medium and palette, what size, and what observable criteria will count as success. The second skill is process discipline, thumbnails, studies, a value plan, and staged execution, applied without a teacher insisting on them. The third is honest critique: comparing the finished work with the brief, placing it against the rubric by evidence, and naming the one revision that would most improve the next piece rather than vaguely resolving to do better. This capstone asks for one finished painting in a medium from the previous two units, documented from first thumbnail to final photograph, with a portfolio page that gathers the section's strongest studies beside it. The portfolio is not a trophy case; it is the evidence base for deciding what to study next, in sculpture, print, and craft, or in deeper painting. Close by naming the variable whose effect you can now predict. Finish by recording one thing observation corrected in your first symbol.",
   "study": [
    {
     "heading": "Writing a workable brief",
@@ -7742,48 +14673,31 @@ export const SECTION_10_UNITS: ArtUnit[] = [
   ],
   "quiz": [
    {
-    "question": "Which statement best describes written brief?",
+    "question": "Which statement best describes study versus finished work?",
     "options": [
-     "Value pattern committed before execution begins",
-     "Single most valuable change, stated controllably",
      "Subject, intent, medium, criteria written first",
-     "Section safety rules inherited by the capstone"
+     "Criterion-by-criterion comparison citing visible evidence",
+     "Studies test variables; finish integrates decisions",
+     "Single most valuable change, stated controllably"
     ],
     "answerIndex": 2,
-    "explanation": "A short statement of subject, intent, medium, size, palette, and success criteria, written before work begins so critique has a standard.",
+    "explanation": "Studies test one variable quickly; the finished work integrates decisions at full size and is judged against the whole brief.",
     "sourceRefs": [
      {
       "source": "betti-sale-2011",
-      "locator": "independent projects and critique"
+      "locator": "studies and finished drawings"
      }
     ]
    },
    {
-    "question": "Which statement best describes observable success criteria?",
+    "question": "Which description of safety continuity is accurate?",
     "options": [
-     "Dated stages making process auditable later",
-     "Criteria visible or measurable in the work",
-     "Strongest studies plus one diagnosed failure",
-     "Even-light photo, flat storage, labeled work"
-    ],
-    "answerIndex": 1,
-    "explanation": "Criteria that can be seen or measured in the work, such as value-family separation, rather than private intentions alone.",
-    "sourceRefs": [
-     {
-      "source": "betti-sale-2011",
-      "locator": "critique criteria"
-     }
-    ]
-   },
-   {
-    "question": "Which statement best describes safety continuity?",
-    "options": [
-     "Section safety rules inherited by the capstone",
      "Limited palette chosen and recorded in advance",
      "Next capability chosen from portfolio evidence",
+     "Section safety rules inherited by the capstone",
      "Subject, intent, medium, criteria written first"
     ],
-    "answerIndex": 0,
+    "answerIndex": 2,
     "explanation": "The capstone inherits the section's substitution rules: solvent-free process, excluded pigments absent, no indoor spraying, documented cleanup.",
     "sourceRefs": [
      {
@@ -7794,53 +14708,70 @@ export const SECTION_10_UNITS: ArtUnit[] = [
     "safetyGate": true
    },
    {
-    "question": "Which statement best describes study versus finished work?",
+    "question": "A learner asks about palette commitment. Which answer is correct?",
     "options": [
-     "Criterion-by-criterion comparison citing visible evidence",
-     "Single most valuable change, stated controllably",
+     "Next capability chosen from portfolio evidence",
+     "Section safety rules inherited by the capstone",
      "Subject, intent, medium, criteria written first",
-     "Studies test variables; finish integrates decisions"
+     "Limited palette chosen and recorded in advance"
     ],
     "answerIndex": 3,
-    "explanation": "Studies test one variable quickly; the finished work integrates decisions at full size and is judged against the whole brief.",
-    "sourceRefs": [
-     {
-      "source": "betti-sale-2011",
-      "locator": "studies and finished drawings"
-     }
-    ]
-   },
-   {
-    "question": "Which statement best describes value plan as contract?",
-    "options": [
-     "Subject, intent, medium, criteria written first",
-     "Single most valuable change, stated controllably",
-     "Value pattern committed before execution begins",
-     "Section safety rules inherited by the capstone"
-    ],
-    "answerIndex": 2,
-    "explanation": "The thumbnail value plan commits the large light-dark pattern before execution, and departures from it are recorded as decisions.",
-    "sourceRefs": [
-     {
-      "source": "betti-sale-2011",
-      "locator": "value planning"
-     }
-    ]
-   },
-   {
-    "question": "Which statement best describes palette commitment?",
-    "options": [
-     "Section safety rules inherited by the capstone",
-     "Limited palette chosen and recorded in advance",
-     "Next capability chosen from portfolio evidence",
-     "Subject, intent, medium, criteria written first"
-    ],
-    "answerIndex": 1,
     "explanation": "The limited palette is chosen and recorded in advance, with excluded pigments and substitutes named, and additions are justified in notes.",
     "sourceRefs": [
      {
       "source": "mayer-1991",
       "locator": "palette selection"
+     }
+    ]
+   },
+   {
+    "question": "In practice, observable success criteria refers to what?",
+    "options": [
+     "Even-light photo, flat storage, labeled work",
+     "Dated stages making process auditable later",
+     "Strongest studies plus one diagnosed failure",
+     "Criteria visible or measurable in the work"
+    ],
+    "answerIndex": 3,
+    "explanation": "Criteria that can be seen or measured in the work, such as value-family separation, rather than private intentions alone.",
+    "sourceRefs": [
+     {
+      "source": "betti-sale-2011",
+      "locator": "critique criteria"
+     }
+    ]
+   },
+   {
+    "question": "Which option correctly defines written brief?",
+    "options": [
+     "Subject, intent, medium, criteria written first",
+     "Section safety rules inherited by the capstone",
+     "Value pattern committed before execution begins",
+     "Single most valuable change, stated controllably"
+    ],
+    "answerIndex": 0,
+    "explanation": "A short statement of subject, intent, medium, size, palette, and success criteria, written before work begins so critique has a standard.",
+    "sourceRefs": [
+     {
+      "source": "betti-sale-2011",
+      "locator": "independent projects and critique"
+     }
+    ]
+   },
+   {
+    "question": "What does value plan as contract mean in this unit?",
+    "options": [
+     "Value pattern committed before execution begins",
+     "Section safety rules inherited by the capstone",
+     "Single most valuable change, stated controllably",
+     "Subject, intent, medium, criteria written first"
+    ],
+    "answerIndex": 0,
+    "explanation": "The thumbnail value plan commits the large light-dark pattern before execution, and departures from it are recorded as decisions.",
+    "sourceRefs": [
+     {
+      "source": "betti-sale-2011",
+      "locator": "value planning"
      }
     ]
    }
@@ -7918,7 +14849,460 @@ export const SECTION_10_UNITS: ArtUnit[] = [
     "Slide: full step sequence at bench scale. Spoken point: stage order, tool angle, and material state at each decision point.",
     "Slide: common failure beside a corrected version. Spoken point: name the variable that changed, not a general judgment of quality.",
     "Slide: deterministic self-check overlay or measure. Spoken point: how to run the check and record the resulting number.",
+    "Slide: A preparatory study beside its finished work — trace which study decisions survived and which changed",
+    "Slide: Two brief lines, one private and one visible — a usable criterion must be both observable and tied to purpose",
+    "Slide: Brief and finished work side by side with a verdict column — critique one criterion at a time before choosing a revision",
+    "Slide: A value plan, a stage record and a final photograph — cited reading supports the method while your records settle what happened",
+    "Slide: A portfolio spread running from brief to critique — selection and a diagnosed failure point to the next study",
     "Slide: rubric levels with exemplars. Spoken point: place your work by observable evidence and choose one revision."
+   ],
+   "deepScript": [
+    {
+     "beat": "Slide: unit title and outcome. Spoken point: Plan, execute, document, and self-critique a finished work against a written brief and rubric.",
+     "narration": "This lecture is about Independent painting project & portfolio critique. By the end, you should be able to do this: plan, execute, document, and self-critique a finished work against a written brief and rubric. Independent work is where separate exercises become a practice. Nobody sets the subject, the size, or the deadline, which means the first skill is writing a brief you can actually be judged against: what the work is of, what it should do, which medium and palette, what size, and what observable criteria will count as success. The second skill is process discipline, thumbnails, studies, a value plan, and staged execution, applied without a teacher insisting on them. Look at the image on screen: write the brief with observable success criteria, then Thumbnails and one value plan; choose composition, then Color or value studies; describe what you actually see before you interpret it. Safety comes first in the studio: substitute a safer material where you can, then control dust and fumes with ventilation, wear the protective equipment the label calls for, dispose of waste as directed, and keep materials away from food, children, and pets. Say it back in plain words, without the technical term, and check that the meaning survives the translation.",
+     "slideTitle": "Independent painting project & portfolio critique",
+     "slideBullets": [
+      "Written brief",
+      "What is written brief?",
+      "Writing a workable brief"
+     ],
+     "sourceRefs": [
+      {
+       "source": "betti-sale-2011",
+       "locator": "independent projects and critique"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: workspace and materials tiers. Spoken point: safe setup by substitution first, then the Standard-tier option.",
+     "narration": "Now to Writing a workable brief. Written brief: A short statement of subject, intent, medium, size, palette, and success criteria, written before work begins so critique has a standard. One check to keep in mind: What is observable success criteria? Criteria that can be seen or measured in the work, such as value-family separation, rather than private intentions alone. The third is honest critique: comparing the finished work with the brief, placing it against the rubric by evidence, and naming the one revision that would most improve the next piece rather than vaguely resolving to do better. Look for the boundary case, the example that nearly breaks the rule, because that is where the rule shows what it really covers.",
+     "slideTitle": "Writing a workable brief",
+     "slideBullets": [
+      "Written brief",
+      "What is observable success criteria?",
+      "Writing a workable brief"
+     ],
+     "sourceRefs": [
+      {
+       "source": "betti-sale-2011",
+       "locator": "independent projects and critique"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: exemplar image. Spoken point: A portfolio spread moving from written brief through studies to finished work and critique.",
+     "narration": "Stay with Writing a workable brief for a moment. Observable success criteria: Criteria that can be seen or measured in the work, such as value-family separation, rather than private intentions alone. One check to keep in mind: What is safety continuity? The capstone inherits the section's substitution rules: solvent-free process, excluded pigments absent, no indoor spraying, documented cleanup. One more check to keep in mind: A short statement of subject, intent, medium, size, palette, and success criteria, written before work begins so critique has a standard. Work from the large relationships to the small ones, and step back often enough that the whole stays in charge of the parts.",
+     "slideTitle": "Writing a workable brief",
+     "slideBullets": [
+      "Observable success criteria",
+      "What is safety continuity?",
+      "Writing a workable brief"
+     ],
+     "sourceRefs": [
+      {
+       "source": "betti-sale-2011",
+       "locator": "critique criteria"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Writing a workable brief diagram. Spoken point: A short statement of subject, intent, medium, size, palette, and success criteria, written before work begins so critique has a standard.",
+     "narration": "The next step is Writing a workable brief. Safety continuity: The capstone inherits the section's substitution rules: solvent-free process, excluded pigments absent, no indoor spraying, documented cleanup. One check to keep in mind: What is study versus finished work? Studies test one variable quickly; the finished work integrates decisions at full size and is judged against the whole brief. This capstone asks for one finished painting in a medium from the previous two units, documented from first thumbnail to final photograph, with a portfolio page that gathers the section's strongest studies beside it. Look at the image on screen: brief, thumbnails, value plan, stages, finished work, and critique arranged as a portfolio spread; describe what you actually see before you interpret it. Separate what is observed from what is inferred; the observation can be checked by anyone, while the inference has to earn its keep.",
+     "slideTitle": "Writing a workable brief",
+     "slideBullets": [
+      "Safety continuity",
+      "What is study versus finished work?",
+      "Writing a workable brief"
+     ],
+     "sourceRefs": [
+      {
+       "source": "rossol-2001",
+       "locator": "studio safety practice"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: worked example for writing a workable brief. Spoken point: Criteria that can be seen or measured in the work, such as value-family separation, rather than private intentions alone.",
+     "narration": "Turn to Planning: thumbnails, studies, value plan and slow down. Study versus finished work: Studies test one variable quickly; the finished work integrates decisions at full size and is judged against the whole brief. One check to keep in mind: What is value plan as contract? The thumbnail value plan commits the large light-dark pattern before execution, and departures from it are recorded as decisions. Ask who made this, for whom, and under what constraint, since the answer changes what the evidence can prove.",
+     "slideTitle": "Planning: thumbnails, studies, value plan",
+     "slideBullets": [
+      "Study versus finished work",
+      "What is value plan as contract?",
+      "Planning: thumbnails, studies, value plan"
+     ],
+     "sourceRefs": [
+      {
+       "source": "betti-sale-2011",
+       "locator": "studies and finished drawings"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Planning: thumbnails, studies, value plan diagram. Spoken point: Studies test one variable quickly; the finished work integrates decisions at full size and is judged against the whole brief.",
+     "narration": "Now to Planning: thumbnails, studies, value plan. Value plan as contract: The thumbnail value plan commits the large light-dark pattern before execution, and departures from it are recorded as decisions. One check to keep in mind: What is palette commitment? The limited palette is chosen and recorded in advance, with excluded pigments and substitutes named, and additions are justified in notes. The portfolio is not a trophy case; it is the evidence base for deciding what to study next, in sculpture, print, and craft, or in deeper painting. One more check to keep in mind: Criteria that can be seen or measured in the work, such as value-family separation, rather than private intentions alone. Notice what this leaves out, and whether the omission is a gap in the evidence or a choice made by the maker.",
+     "slideTitle": "Planning: thumbnails, studies, value plan",
+     "slideBullets": [
+      "Value plan as contract",
+      "What is palette commitment?",
+      "Planning: thumbnails, studies, value plan"
+     ],
+     "sourceRefs": [
+      {
+       "source": "betti-sale-2011",
+       "locator": "value planning"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: worked example for planning: thumbnails, studies, value plan. Spoken point: The thumbnail value plan commits the large light-dark pattern before execution, and departures from it are recorded as decisions.",
+     "narration": "Stay with Planning: thumbnails, studies, value plan for a moment. Palette commitment: The limited palette is chosen and recorded in advance, with excluded pigments and substitutes named, and additions are justified in notes. One check to keep in mind: What is stage documentation? Dated photographs or kept stages from thumbnail to finish, making process auditable and critique specific. Test the claim at a different scale: what reads clearly from across the room may dissolve, or reverse, at arm's length.",
+     "slideTitle": "Planning: thumbnails, studies, value plan",
+     "slideBullets": [
+      "Palette commitment",
+      "What is stage documentation?",
+      "Planning: thumbnails, studies, value plan"
+     ],
+     "sourceRefs": [
+      {
+       "source": "mayer-1991",
+       "locator": "palette selection"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Execution with stage records diagram. Spoken point: Dated photographs or kept stages from thumbnail to finish, making process auditable and critique specific.",
+     "narration": "The next step is Execution with stage records. Stage documentation: Dated photographs or kept stages from thumbnail to finish, making process auditable and critique specific. One check to keep in mind: What is self-critique method? Comparing the work with the brief criterion by criterion, citing visible evidence, and separating observation from preference. When something looks wrong, name the variable you will change next, such as size, angle, value, or edge, rather than erasing everything and starting again. Make the test strip, the thumbnail, or the trial patch first; cheap failures on scrap are how expensive surfaces survive.",
+     "slideTitle": "Execution with stage records",
+     "slideBullets": [
+      "Stage documentation",
+      "What is self-critique method?",
+      "Execution with stage records"
+     ],
+     "sourceRefs": [
+      {
+       "source": "betti-sale-2011",
+       "locator": "process portfolio"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: worked example for execution with stage records. Spoken point: Comparing the work with the brief criterion by criterion, citing visible evidence, and separating observation from preference.",
+     "narration": "Turn to Execution with stage records and slow down. Self-critique method: Comparing the work with the brief criterion by criterion, citing visible evidence, and separating observation from preference. One check to keep in mind: What is written brief? A short statement of subject, intent, medium, size, palette, and success criteria, written before work begins so critique has a standard. One more check to keep in mind: The capstone inherits the section's substitution rules: solvent-free process, excluded pigments absent, no indoor spraying, documented cleanup. Keep the chronology straight here, because a cause that arrives after its supposed effect is not a cause at all.",
+     "slideTitle": "Execution with stage records",
+     "slideBullets": [
+      "Self-critique method",
+      "What is written brief?",
+      "Execution with stage records"
+     ],
+     "sourceRefs": [
+      {
+       "source": "betti-sale-2011",
+       "locator": "self-critique"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Critique against brief and rubric diagram. Spoken point: Choosing the strongest studies by stated criteria to accompany the finished work, including one instructive failure with its diagnosis.",
+     "narration": "Now to Execution with stage records. One revision target: Critique ends with the single change that would most improve the next work, stated as a controllable variable with a practice plan. A short written note after each session, naming one observation and one next correction, turns practice into a sequence you can improve. Name the material and the process before you name the style; style labels explain less than they appear to.",
+     "slideTitle": "Execution with stage records",
+     "slideBullets": [
+      "One revision target",
+      "What is observable success criteria?",
+      "Execution with stage records"
+     ],
+     "sourceRefs": [
+      {
+       "source": "betti-sale-2011",
+       "locator": "revision and goal setting"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: worked example for critique against brief and rubric. Spoken point: Finished work is photographed straight-on in even light, stored flat with glassine or framed, and labeled with title, medium, and date.",
+     "narration": "Stay with Critique against brief and rubric for a moment. Portfolio selection: Choosing the strongest studies by stated criteria to accompany the finished work, including one instructive failure with its diagnosis. If two explanations fit the same evidence, prefer the one that also explains the awkward detail, not only the obvious one.",
+     "slideTitle": "Critique against brief and rubric",
+     "slideBullets": [
+      "Portfolio selection",
+      "What is safety continuity?",
+      "Critique against brief and rubric"
+     ],
+     "sourceRefs": [
+      {
+       "source": "betti-sale-2011",
+       "locator": "portfolio preparation"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: full step sequence at bench scale. Spoken point: stage order, tool angle, and material state at each decision point.",
+     "narration": "The next step is Critique against brief and rubric. Presentation and care: Finished work is photographed straight-on in even light, stored flat with glassine or framed, and labeled with title, medium, and date. One more check to keep in mind: Studies test one variable quickly; the finished work integrates decisions at full size and is judged against the whole brief. Watch how the parts are joined, literally or figuratively, since joins are where intentions meet resistance.",
+     "slideTitle": "Critique against brief and rubric",
+     "slideBullets": [
+      "Presentation and care",
+      "What is study versus finished work?",
+      "Critique against brief and rubric"
+     ],
+     "sourceRefs": [
+      {
+       "source": "mayer-1991",
+       "locator": "care and storage of works on paper"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: common failure beside a corrected version. Spoken point: name the variable that changed, not a general judgment of quality.",
+     "narration": "Turn to Critique against brief and rubric and slow down. Next-study decision: The portfolio review ends by naming the next capability to develop, based on evidence in the work rather than novelty alone. Judge the result by observable evidence in the work itself, then choose exactly one revision rather than starting over.",
+     "slideTitle": "Critique against brief and rubric",
+     "slideBullets": [
+      "Next-study decision",
+      "What is value plan as contract?",
+      "Critique against brief and rubric"
+     ],
+     "sourceRefs": [
+      {
+       "source": "betti-sale-2011",
+       "locator": "planning further study"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: deterministic self-check overlay or measure. Spoken point: how to run the check and record the resulting number.",
+     "narration": "Now to Critique against brief and rubric. Consider the audience this was made for, and what that audience already knew, feared, or wanted to be told.",
+     "slideTitle": "Critique against brief and rubric",
+     "slideBullets": [
+      "Next-study decision",
+      "What is palette commitment?",
+      "Critique against brief and rubric"
+     ],
+     "sourceRefs": [
+      {
+       "source": "betti-sale-2011",
+       "locator": "planning further study"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: A preparatory study beside its finished work — trace which study decisions survived and which changed",
+     "narration": "Put a preparatory study beside the finished painting it led to, and resist asking which one is nicer. Ask what the study was testing. If it tried a value arrangement, look for the same large lights and darks in the finish. If it tried a color mixture, find where that mixture ended up. Then mark every change. A shape may have moved, or a dark may have grown lighter. Each change is either a recorded decision or a drift you did not notice. Your notes and dated stage photographs should let you tell which. Where they cannot, write that down too.",
+     "slideTitle": "What the study handed to the finish",
+     "slideBullets": [
+      "Name the single question each study tested",
+      "Mark every shift between study and finish",
+      "Separate recorded decisions from unnoticed drift"
+     ],
+     "sourceRefs": [
+      {
+       "source": "betti-sale-2011",
+       "locator": "studies and finished drawings"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Two brief lines, one private and one visible — a usable criterion must be both observable and tied to purpose",
+     "narration": "Consider two lines you might put in a brief. The first says the painting should feel quiet. The second says the light family and the dark family should stay clearly separate when you view the whole work. You may care deeply about the first, but another viewer has nothing firm to check it against. The second can be seen. Keep your private intention, because it explains why you are painting, then pair it with something visible that would count for it or against it. The boundary case is a criterion you can measure that ignores your intent, such as merely matching the chosen size. Visible is necessary. Relevant to the stated purpose is necessary too.",
+     "slideTitle": "From a mood to something checkable",
+     "slideBullets": [
+      "Private intention explains why you are painting",
+      "Pair it with visible evidence for or against",
+      "Measurable alone can still miss your purpose"
+     ],
+     "sourceRefs": [
+      {
+       "source": "betti-sale-2011",
+       "locator": "critique criteria"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Brief and finished work side by side with a verdict column — critique one criterion at a time before choosing a revision",
+     "narration": "When you reach the critique, set the brief on one side and the finished work on the other, and take the criteria one at a time. Write what you can see, then your verdict, then the place where you saw it. A sentence like \"the darks merge along the lower edge\" is evidence. A sentence like \"the bottom bothers me\" is a preference, worth noting but not yet a finding. Count your answers against your criteria, so none quietly disappears. Only after that should you choose the revision. Pick the problem that would matter most in a new painting, and turn it into a variable such as size, angle, value, or edge.",
+     "slideTitle": "Writing the critique line by line",
+     "slideBullets": [
+      "Observation, then verdict, then location in the work",
+      "Match answer count to criterion count",
+      "Choose the revision only after judging everything"
+     ],
+     "sourceRefs": [
+      {
+       "source": "betti-sale-2011",
+       "locator": "self-critique"
+      },
+      {
+       "source": "betti-sale-2011",
+       "locator": "revision and goal setting"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: A value plan, a stage record and a final photograph — cited reading supports the method while your records settle what happened",
+     "narration": "Suppose you want to check the claim that departures from a value plan should be recorded as decisions. The cited passage on value planning is where you would look for support about planning light and dark before you paint. The passage on self-critique is where you would look for how to judge the result. Neither can tell you whether your own painting followed your plan. Only your thumbnail, stage records, and finished photograph can settle that. A mismatch would be a note claiming the plan held while the photograph shows the large pattern reversed.",
+     "slideTitle": "What reading can and cannot verify",
+     "slideBullets": [
+      "Cited passages support the method, not your result",
+      "Thumbnail, stages and photograph show what happened",
+      "A note contradicting the photograph is a mismatch"
+     ],
+     "sourceRefs": [
+      {
+       "source": "betti-sale-2011",
+       "locator": "value planning"
+      },
+      {
+       "source": "betti-sale-2011",
+       "locator": "self-critique"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: A portfolio spread running from brief to critique — selection and a diagnosed failure point to the next study",
+     "narration": "Lay out the portfolio so a reader can follow cause and effect: brief, studies, stages, finished work, critique. State your test for choosing companion studies before you pick, perhaps that each one settled a question the final painting depended on. Then include the failure. A diagnosed failure says what went wrong, where it shows, and which variable you would change. A discarded page with no explanation teaches nothing. Finally, read across the whole set. If the same weakness appears in several pieces, that pattern is a stronger reason for your next study than the appeal of trying something unfamiliar.",
+     "slideTitle": "Reading patterns across your spread",
+     "slideBullets": [
+      "State the selection test before choosing studies",
+      "A useful failure comes with its diagnosis",
+      "Repeated weaknesses should steer the next study"
+     ],
+     "sourceRefs": [
+      {
+       "source": "betti-sale-2011",
+       "locator": "portfolio preparation"
+      },
+      {
+       "source": "betti-sale-2011",
+       "locator": "planning further study"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: rubric levels with exemplars. Spoken point: place your work by observable evidence and choose one revision.",
+     "narration": "Bring the threads together before you practise. Your practice task is this: write a brief, plan with thumbnails and a value plan, execute one finished painting in watercolor/gouache or acrylic/solvent-free oil, document every stage, and critique it against your brief and rubric with one revision target. Assemble a small portfolio of the section's strongest studies, including one diagnosed failure. Materials — Minimal tier: learner's chosen medium from the watercolor/gouache or acrylic/oil units, Minimal tier. Standard tier: learner's chosen medium from the watercolor/gouache or acrylic/oil units, Standard tier. Judge the attempt against these tests: brief quality: subject, intent, medium, size, palette, and observable criteria are stated before execution — secure when that evidence is visible on the page or in the stage record; if it is not, revise one named variable and record the change; planning evidence: thumbnails, value plan, and studies precede the finished work — secure when that evidence is visible on the page or in the stage record; if it is not, revise one named variable and record the change; execution control: value families, focal order, and medium handling match the plan or departures are recorded as decisions — secure when that evidence is visible on the page or in the stage record; if it is not, revise one named variable and record the change. Before you begin, the safety rule for this task: all section rules apply: solvent-free process, no lead/cadmium/cobalt pigments, no spray fixative or varnish indoors, oily-rag discipline for oil, two-jar water discipline for water media, hands washed, waste by local hazardous-waste rules. Safety gate: pass the marked safety quiz item before starting the practice. Finish by stating, in one sentence, what evidence would change your judgement; that sentence is the difference between an opinion and an argument.",
+     "slideTitle": "Practice and judgement",
+     "slideBullets": [
+      "Write a brief, plan with thumbnails and a value plan, execute",
+      "What is self-critique method?",
+      "Practice and judgement"
+     ],
+     "sourceRefs": [
+      {
+       "source": "betti-sale-2011",
+       "locator": "planning further study"
+      }
+     ]
+    }
+   ],
+   "shortScript": [
+    {
+     "beat": "Slide: unit title and finished exemplar. Spoken point: Plan, execute, document, and self-critique a finished work against a written brief and rubric.",
+     "narration": "In short, this unit asks you to do one thing well: plan, execute, document, and self-critique a finished work against a written brief and rubric. Independent work is where separate exercises become a practice. Nobody sets the subject, the size, or the deadline, which means the first skill is writing a brief you can actually be judged against: what the work is of, what it should do, which medium and palette, what size, and what observable criteria will count as success. The second skill is process discipline, thumbnails, studies, a value plan, and staged execution, applied without a teacher insisting on them. Safety comes first in the studio: substitute a safer material where you can, then control dust and fumes with ventilation, wear the protective equipment the label calls for, dispose of waste as directed, and keep materials away from food, children, and pets.",
+     "slideTitle": "Independent painting project & portfolio critique",
+     "slideBullets": [
+      "Written brief",
+      "What is written brief?",
+      "Writing a workable brief"
+     ],
+     "sourceRefs": [
+      {
+       "source": "betti-sale-2011",
+       "locator": "independent projects and critique"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: materials in Minimal and Standard tiers. Spoken point: substitution-first setup, with the safety note for this unit.",
+     "narration": "First, Writing a workable brief. Written brief: A short statement of subject, intent, medium, size, palette, and success criteria, written before work begins so critique has a standard. Observable success criteria: Criteria that can be seen or measured in the work, such as value-family separation, rather than private intentions alone. One check to keep in mind: What is written brief? A short statement of subject, intent, medium, size, palette, and success criteria, written before work begins so critique has a standard. The third is honest critique: comparing the finished work with the brief, placing it against the rubric by evidence, and naming the one revision that would most improve the next piece rather than vaguely resolving to do better. Make the test strip, the thumbnail, or the trial patch first; cheap failures on scrap are how expensive surfaces survive.",
+     "slideTitle": "Writing a workable brief",
+     "slideBullets": [
+      "Written brief",
+      "What is written brief?",
+      "Writing a workable brief"
+     ],
+     "sourceRefs": [
+      {
+       "source": "betti-sale-2011",
+       "locator": "independent projects and critique"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: exemplar image. Spoken point: A portfolio spread moving from written brief through studies to finished work and critique.",
+     "narration": "Next, Writing a workable brief. Safety continuity: The capstone inherits the section's substitution rules: solvent-free process, excluded pigments absent, no indoor spraying, documented cleanup. One check to keep in mind: What is observable success criteria? Criteria that can be seen or measured in the work, such as value-family separation, rather than private intentions alone. Keep the chronology straight here, because a cause that arrives after its supposed effect is not a cause at all.",
+     "slideTitle": "Writing a workable brief",
+     "slideBullets": [
+      "Safety continuity",
+      "What is observable success criteria?",
+      "Writing a workable brief"
+     ],
+     "sourceRefs": [
+      {
+       "source": "rossol-2001",
+       "locator": "studio safety practice"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: diagram for writing a workable brief. Spoken point: A short statement of subject, intent, medium, size, palette, and success criteria, written before work begins so critique has a standard.",
+     "narration": "Next, Planning: thumbnails, studies, value plan. Study versus finished work: Studies test one variable quickly; the finished work integrates decisions at full size and is judged against the whole brief. Value plan as contract: The thumbnail value plan commits the large light-dark pattern before execution, and departures from it are recorded as decisions. One check to keep in mind: What is safety continuity? The capstone inherits the section's substitution rules: solvent-free process, excluded pigments absent, no indoor spraying, documented cleanup. This capstone asks for one finished painting in a medium from the previous two units, documented from first thumbnail to final photograph, with a portfolio page that gathers the section's strongest studies beside it. Name the material and the process before you name the style; style labels explain less than they appear to.",
+     "slideTitle": "Planning: thumbnails, studies, value plan",
+     "slideBullets": [
+      "Study versus finished work",
+      "What is safety continuity?",
+      "Planning: thumbnails, studies, value plan"
+     ],
+     "sourceRefs": [
+      {
+       "source": "betti-sale-2011",
+       "locator": "studies and finished drawings"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: step-sequence stages 1-3. Spoken point: the decisions made before detail begins.",
+     "narration": "Next, Execution with stage records. Stage documentation: Dated photographs or kept stages from thumbnail to finish, making process auditable and critique specific. Self-critique method: Comparing the work with the brief criterion by criterion, citing visible evidence, and separating observation from preference. One check to keep in mind: What is study versus finished work? Studies test one variable quickly; the finished work integrates decisions at full size and is judged against the whole brief. If two explanations fit the same evidence, prefer the one that also explains the awkward detail, not only the obvious one.",
+     "slideTitle": "Execution with stage records",
+     "slideBullets": [
+      "Stage documentation",
+      "What is study versus finished work?",
+      "Execution with stage records"
+     ],
+     "sourceRefs": [
+      {
+       "source": "betti-sale-2011",
+       "locator": "process portfolio"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: step-sequence stages 4-6. Spoken point: how the work is checked and revised.",
+     "narration": "Next, Critique against brief and rubric. Portfolio selection: Choosing the strongest studies by stated criteria to accompany the finished work, including one instructive failure with its diagnosis. Presentation and care: Finished work is photographed straight-on in even light, stored flat with glassine or framed, and labeled with title, medium, and date. One check to keep in mind: What is value plan as contract? The thumbnail value plan commits the large light-dark pattern before execution, and departures from it are recorded as decisions. The portfolio is not a trophy case; it is the evidence base for deciding what to study next, in sculpture, print, and craft, or in deeper painting. Watch how the parts are joined, literally or figuratively, since joins are where intentions meet resistance.",
+     "slideTitle": "Critique against brief and rubric",
+     "slideBullets": [
+      "Portfolio selection",
+      "What is value plan as contract?",
+      "Critique against brief and rubric"
+     ],
+     "sourceRefs": [
+      {
+       "source": "betti-sale-2011",
+       "locator": "portfolio preparation"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: rubric and self-checks. Spoken point: judge control of the named variables, record evidence, and set one revision target.",
+     "narration": "Close with practice, not with summary alone. Your task: write a brief, plan with thumbnails and a value plan, execute one finished painting in watercolor/gouache or acrylic/solvent-free oil, document every stage, and critique it against your brief and rubric with one revision target. Assemble a small portfolio of the section's strongest studies, including one diagnosed failure. Materials — Minimal tier: learner's chosen medium from the watercolor/gouache or acrylic/oil units, Minimal tier. Standard tier: learner's chosen medium from the watercolor/gouache or acrylic/oil units, Standard tier.",
+     "slideTitle": "Practice and judgement",
+     "slideBullets": [
+      "Write a brief, plan with thumbnails and a value plan, execute",
+      "What is self-critique method?",
+      "Practice and judgement"
+     ],
+     "sourceRefs": [
+      {
+       "source": "betti-sale-2011",
+       "locator": "planning further study"
+      }
+     ]
+    }
    ]
   },
   "coverage": [
@@ -7926,42 +15310,42 @@ export const SECTION_10_UNITS: ArtUnit[] = [
     "claim": "Written brief: A short statement of subject, intent, medium, size, palette, and success criteria, written before work begins so critique has a standard.",
     "assessedBy": [
      "card-0",
-     "quiz-0"
+     "quiz:4"
     ]
    },
    {
     "claim": "Observable success criteria: Criteria that can be seen or measured in the work, such as value-family separation, rather than private intentions alone.",
     "assessedBy": [
      "card-1",
-     "quiz-1"
+     "quiz:3"
     ]
    },
    {
     "claim": "Safety continuity: The capstone inherits the section's substitution rules: solvent-free process, excluded pigments absent, no indoor spraying, documented cleanup.",
     "assessedBy": [
      "card-2",
-     "quiz-2"
+     "quiz:1"
     ]
    },
    {
     "claim": "Study versus finished work: Studies test one variable quickly; the finished work integrates decisions at full size and is judged against the whole brief.",
     "assessedBy": [
      "card-3",
-     "quiz-3"
+     "quiz:0"
     ]
    },
    {
     "claim": "Value plan as contract: The thumbnail value plan commits the large light-dark pattern before execution, and departures from it are recorded as decisions.",
     "assessedBy": [
      "card-4",
-     "quiz-4"
+     "quiz:5"
     ]
    },
    {
     "claim": "Palette commitment: The limited palette is chosen and recorded in advance, with excluded pigments and substitutes named, and additions are justified in notes.",
     "assessedBy": [
      "card-5",
-     "quiz-5"
+     "quiz:2"
     ]
    },
    {

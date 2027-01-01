@@ -1,0 +1,270 @@
+{
+ "section": 2,
+ "title": "Fixture Section 2",
+ "units": [
+  {
+   "id": "stained-glass",
+   "section": 2,
+   "title": "Stained Glass: Light and Lead",
+   "outcome": "Explain bronze casting and bronze.",
+   "entry": "Bronze Casting: Lost Wax studies bronze casting. Benin Bronzes exemplifies bronze casting: bronze wax mould furnace patina ingot. The bronze and wax define how bronze casting works in practice, and Benin Bronzes shows mould clearly. Bronze Casting: Lost Wax studies bronze casting. Benin Bronzes exemplifies bronze casting: bronze wax mould furnace patina ingot. The bronze and wax define how bronze casting works in practice, and Benin Bronzes shows mould clearly. Bronze Casting: Lost Wax studies bronze casting. Benin Bronzes exemplifies bronze casting: bronze wax mould furnace patina ingot. The bronze and wax define how bronze casting works in practice, and Benin Bronzes shows mould clearly. ",
+   "study": [
+    {
+     "heading": "Bronze Casting basics",
+     "bullets": [
+      {
+       "text": "Bronze Casting: Lost Wax studies bronze casting. Benin Bronzes exemplifies bronze casting: bronze wax mould furnace patina ingot. The bronze and wax define how bronze casting works in practice, and Benin Bronzes shows mould clearly. Bronze Casting: Lost Wax studies bronze casting. Benin Bronzes exemplifies bronze casting: bronze wax mould furnace patina ingot. The bronze and wax define how bronze casting works in practice, and Benin Bronzes shows mould clearly. Bronze Casting: Lost Wax studies bronze casting. Benin Bronzes exemplifies bronze casting: bronze wax mould furnace patina ingot. The bronze and wax define how bronze casting works in practice, and Benin Bronzes shows mould clearly. "
+      }
+     ]
+    }
+   ],
+   "cards": [
+    {
+     "front": "What defines bronze casting?",
+     "back": "bronze and wax, as in Benin Bronzes."
+    }
+   ],
+   "quiz": [
+    {
+     "question": "Which belongs to bronze casting?",
+     "options": [
+      "bronze",
+      "unrelated",
+      "other",
+      "none"
+     ],
+     "answerIndex": 0,
+     "explanation": "bronze defines bronze casting."
+    }
+   ],
+   "practice": {
+    "prompt": "Analyse bronze casting via bronze.",
+    "materials": "Benin Bronzes",
+    "rubric": [
+     "Names bronze"
+    ],
+    "modelAnswer": "Benin Bronzes shows bronze wax mould furnace patina ingot."
+   },
+   "lecture": {
+    "shortBeats": [],
+    "deepBeats": [],
+    "shortScript": [
+     {
+      "beat": "Slide: bronze casting bronze; explain wax.",
+      "narration": "bronze casting centres on bronze and wax. Benin Bronzes demonstrates bronze wax mould furnace patina ingot.",
+      "slideTitle": "Bronze Casting Bronze",
+      "slideBullets": [
+       "bronze in bronze casting"
+      ]
+     },
+     {
+      "beat": "Slide: bronze casting wax; explain mould.",
+      "narration": "bronze casting centres on wax and mould. Benin Bronzes demonstrates bronze wax mould furnace patina ingot.",
+      "slideTitle": "Bronze Casting Wax",
+      "slideBullets": [
+       "wax in bronze casting"
+      ]
+     },
+     {
+      "beat": "Slide: bronze casting mould; explain furnace.",
+      "narration": "bronze casting centres on mould and furnace. Benin Bronzes demonstrates bronze wax mould furnace patina ingot.",
+      "slideTitle": "Bronze Casting Mould",
+      "slideBullets": [
+       "mould in bronze casting"
+      ]
+     },
+     {
+      "beat": "Slide: bronze casting furnace; explain patina.",
+      "narration": "bronze casting centres on furnace and patina. Benin Bronzes demonstrates bronze wax mould furnace patina ingot.",
+      "slideTitle": "Bronze Casting Furnace",
+      "slideBullets": [
+       "furnace in bronze casting"
+      ]
+     }
+    ],
+    "deepScript": [
+     {
+      "beat": "Slide: bronze casting bronze; explain wax.",
+      "narration": "bronze casting centres on bronze and wax. Benin Bronzes demonstrates bronze wax mould furnace patina ingot.",
+      "slideTitle": "Bronze Casting Bronze",
+      "slideBullets": [
+       "bronze in bronze casting"
+      ]
+     },
+     {
+      "beat": "Slide: bronze casting wax; explain mould.",
+      "narration": "bronze casting centres on wax and mould. Benin Bronzes demonstrates bronze wax mould furnace patina ingot.",
+      "slideTitle": "Bronze Casting Wax",
+      "slideBullets": [
+       "wax in bronze casting"
+      ]
+     },
+     {
+      "beat": "Slide: bronze casting mould; explain furnace.",
+      "narration": "bronze casting centres on mould and furnace. Benin Bronzes demonstrates bronze wax mould furnace patina ingot.",
+      "slideTitle": "Bronze Casting Mould",
+      "slideBullets": [
+       "mould in bronze casting"
+      ]
+     },
+     {
+      "beat": "Slide: bronze casting furnace; explain patina.",
+      "narration": "bronze casting centres on furnace and patina. Benin Bronzes demonstrates bronze wax mould furnace patina ingot.",
+      "slideTitle": "Bronze Casting Furnace",
+      "slideBullets": [
+       "furnace in bronze casting"
+      ]
+     },
+     {
+      "beat": "Slide: bronze casting patina; explain ingot.",
+      "narration": "bronze casting centres on patina and ingot. Benin Bronzes demonstrates bronze wax mould furnace patina ingot.",
+      "slideTitle": "Bronze Casting Patina",
+      "slideBullets": [
+       "patina in bronze casting"
+      ]
+     },
+     {
+      "beat": "Slide: bronze casting ingot; explain bronze.",
+      "narration": "bronze casting centres on ingot and bronze. Benin Bronzes demonstrates bronze wax mould furnace patina ingot.",
+      "slideTitle": "Bronze Casting Ingot",
+      "slideBullets": [
+       "ingot in bronze casting"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "woodcut-print",
+   "section": 2,
+   "title": "Woodcut Print: Block and Gouge",
+   "outcome": "Explain woodcut print and woodcut.",
+   "entry": "Woodcut Print: Block and Gouge studies woodcut print. Albrecht Durer exemplifies woodcut print: woodcut block gouge relief inkblock press. The woodcut and block define how woodcut print works in practice, and Albrecht Durer shows gouge clearly. Woodcut Print: Block and Gouge studies woodcut print. Albrecht Durer exemplifies woodcut print: woodcut block gouge relief inkblock press. The woodcut and block define how woodcut print works in practice, and Albrecht Durer shows gouge clearly. Woodcut Print: Block and Gouge studies woodcut print. Albrecht Durer exemplifies woodcut print: woodcut block gouge relief inkblock press. The woodcut and block define how woodcut print works in practice, and Albrecht Durer shows gouge clearly. ",
+   "study": [
+    {
+     "heading": "Woodcut Print basics",
+     "bullets": [
+      {
+       "text": "Woodcut Print: Block and Gouge studies woodcut print. Albrecht Durer exemplifies woodcut print: woodcut block gouge relief inkblock press. The woodcut and block define how woodcut print works in practice, and Albrecht Durer shows gouge clearly. Woodcut Print: Block and Gouge studies woodcut print. Albrecht Durer exemplifies woodcut print: woodcut block gouge relief inkblock press. The woodcut and block define how woodcut print works in practice, and Albrecht Durer shows gouge clearly. Woodcut Print: Block and Gouge studies woodcut print. Albrecht Durer exemplifies woodcut print: woodcut block gouge relief inkblock press. The woodcut and block define how woodcut print works in practice, and Albrecht Durer shows gouge clearly. "
+      }
+     ]
+    }
+   ],
+   "cards": [
+    {
+     "front": "What defines woodcut print?",
+     "back": "woodcut and block, as in Albrecht Durer."
+    }
+   ],
+   "quiz": [
+    {
+     "question": "Which belongs to woodcut print?",
+     "options": [
+      "woodcut",
+      "unrelated",
+      "other",
+      "none"
+     ],
+     "answerIndex": 0,
+     "explanation": "woodcut defines woodcut print."
+    }
+   ],
+   "practice": {
+    "prompt": "Analyse woodcut print via woodcut.",
+    "materials": "Albrecht Durer",
+    "rubric": [
+     "Names woodcut"
+    ],
+    "modelAnswer": "Albrecht Durer shows woodcut block gouge relief inkblock press."
+   },
+   "lecture": {
+    "shortBeats": [],
+    "deepBeats": [],
+    "shortScript": [
+     {
+      "beat": "Slide: woodcut print woodcut; explain block.",
+      "narration": "woodcut print centres on woodcut and block. Albrecht Durer demonstrates woodcut block gouge relief inkblock press.",
+      "slideTitle": "Woodcut Print Woodcut",
+      "slideBullets": [
+       "woodcut in woodcut print"
+      ]
+     },
+     {
+      "beat": "Slide: woodcut print block; explain gouge.",
+      "narration": "woodcut print centres on block and gouge. Albrecht Durer demonstrates woodcut block gouge relief inkblock press.",
+      "slideTitle": "Woodcut Print Block",
+      "slideBullets": [
+       "block in woodcut print"
+      ]
+     },
+     {
+      "beat": "Slide: woodcut print gouge; explain relief.",
+      "narration": "woodcut print centres on gouge and relief. Albrecht Durer demonstrates woodcut block gouge relief inkblock press.",
+      "slideTitle": "Woodcut Print Gouge",
+      "slideBullets": [
+       "gouge in woodcut print"
+      ]
+     },
+     {
+      "beat": "Slide: woodcut print relief; explain inkblock.",
+      "narration": "woodcut print centres on relief and inkblock. Albrecht Durer demonstrates woodcut block gouge relief inkblock press.",
+      "slideTitle": "Woodcut Print Relief",
+      "slideBullets": [
+       "relief in woodcut print"
+      ]
+     }
+    ],
+    "deepScript": [
+     {
+      "beat": "Slide: woodcut print woodcut; explain block.",
+      "narration": "woodcut print centres on woodcut and block. Albrecht Durer demonstrates woodcut block gouge relief inkblock press.",
+      "slideTitle": "Woodcut Print Woodcut",
+      "slideBullets": [
+       "woodcut in woodcut print"
+      ]
+     },
+     {
+      "beat": "Slide: woodcut print block; explain gouge.",
+      "narration": "woodcut print centres on block and gouge. Albrecht Durer demonstrates woodcut block gouge relief inkblock press.",
+      "slideTitle": "Woodcut Print Block",
+      "slideBullets": [
+       "block in woodcut print"
+      ]
+     },
+     {
+      "beat": "Slide: woodcut print gouge; explain relief.",
+      "narration": "woodcut print centres on gouge and relief. Albrecht Durer demonstrates woodcut block gouge relief inkblock press.",
+      "slideTitle": "Woodcut Print Gouge",
+      "slideBullets": [
+       "gouge in woodcut print"
+      ]
+     },
+     {
+      "beat": "Slide: woodcut print relief; explain inkblock.",
+      "narration": "woodcut print centres on relief and inkblock. Albrecht Durer demonstrates woodcut block gouge relief inkblock press.",
+      "slideTitle": "Woodcut Print Relief",
+      "slideBullets": [
+       "relief in woodcut print"
+      ]
+     },
+     {
+      "beat": "Slide: woodcut print inkblock; explain press.",
+      "narration": "woodcut print centres on inkblock and press. Albrecht Durer demonstrates woodcut block gouge relief inkblock press.",
+      "slideTitle": "Woodcut Print Inkblock",
+      "slideBullets": [
+       "inkblock in woodcut print"
+      ]
+     },
+     {
+      "beat": "Slide: woodcut print press; explain woodcut.",
+      "narration": "woodcut print centres on press and woodcut. Albrecht Durer demonstrates woodcut block gouge relief inkblock press.",
+      "slideTitle": "Woodcut Print Press",
+      "slideBullets": [
+       "press in woodcut print"
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

@@ -5026,7 +5026,7 @@ export const ART_RUBRICS: PromptRubric[] = [
    {
     "id": "information-interface-design-c2",
     "section": "response",
-    "criterion": "Mechanical checks (contrast, target, labels, scale) are reported with values",
+    "criterion": "Mechanical checks (contrast, target, labels, scale) are reported with values where the functioning interface allows them to be measured, distinguishing paper observations from checks requiring the live interface and the relevant WCAG 2.2 criteria",
     "points": 1,
     "guidance": "Check only if your written response does this observably."
    },
@@ -5372,7 +5372,7 @@ export const ART_RUBRICS: PromptRubric[] = [
    {
     "id": "perspective-space-2-c1",
     "section": "response",
-    "criterion": "Ellipse construction: ellipses touch their perspective squares near side midpoints and minor axes align with cylinder axes — secure when that evidence is visible on the page or in the stage record; if it is not, revise one named variable and record the change.",
+    "criterion": "Ellipse construction: ellipses touch their perspective squares at the projected midpoints of the original square's sides, constructed with perspective diagonals and minor axes align with cylinder axes — secure when that evidence is visible on the page or in the stage record; if it is not, revise one named variable and record the change.",
     "points": 1,
     "guidance": "Check only if your written response does this observably."
    },

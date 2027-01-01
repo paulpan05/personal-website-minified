@@ -278,7 +278,7 @@ export const ART_UNIT_INDEX: ArtUnitMeta[] = [
   "prerequisites": [
    "drawing-media-and-paper"
   ],
-  "outcome": "Distinguish relief, intaglio, lithography, screen, and photographic prints from impressions.",
+  "outcome": "Distinguish relief, intaglio, lithography, screen, and photographic prints from impressions, and read paper structure (laid/wove, sizing, watermark) as evidence.",
   "cardCount": 8,
   "quizCount": 6,
   "visualCount": 3,
@@ -758,7 +758,7 @@ export const ART_UNIT_INDEX: ArtUnitMeta[] = [
    "south-asia-indus-stupa-temple",
    "section-2"
   ],
-  "outcome": "Read Nagara and Dravida temple form and Chola bronze casting as theology in material.",
+  "outcome": "Read Nagara and Dravida temple form and Chola bronze casting as theology in material, and manuscript painting.",
   "cardCount": 8,
   "quizCount": 6,
   "visualCount": 4,
@@ -1348,7 +1348,7 @@ export const ART_UNIT_INDEX: ArtUnitMeta[] = [
    "africa-1400-1800-court-arts",
    "oceania-voyaging-featherwork-barkcloth"
   ],
-  "outcome": "State what European artists took from African and Oceanic art, how objects reached them, and what scholarship now says about that taking.",
+  "outcome": "State what European artists took from African and Oceanic art, how objects reached them, and what scholarship now says about that taking, across Symbolism and Expressionism as movements in their own right.",
   "cardCount": 8,
   "quizCount": 6,
   "visualCount": 4,
@@ -1507,7 +1507,7 @@ export const ART_UNIT_INDEX: ArtUnitMeta[] = [
    "photography-invention-global-portrait-studio",
    "dada-surrealism-anti-art-dream-exile"
   ],
-  "outcome": "Analyse Heartfield, Rodchenko, and FSA documentary as image politics, separating caption, crop, sequence, and distribution.",
+  "outcome": "Analyse Heartfield, Rodchenko, and FSA documentary as image politics, separating caption, crop, sequence, and distribution, and film montage and newsreel.",
   "cardCount": 8,
   "quizCount": 6,
   "visualCount": 4,
@@ -1884,7 +1884,7 @@ export const ART_UNIT_INDEX: ArtUnitMeta[] = [
   "prerequisites": [
    "reading-buildings-plan-section-elevation"
   ],
-  "outcome": "Analyse Hindu, Buddhist, and Jain temple and city forms, such as Angkor and Borobudur, as cosmology in plan.",
+  "outcome": "Analyse Hindu, Buddhist, and Jain temple and city forms, such as Angkor and Borobudur, as cosmology in plan, and dwelling and market types.",
   "cardCount": 8,
   "quizCount": 6,
   "visualCount": 4,
@@ -1932,7 +1932,7 @@ export const ART_UNIT_INDEX: ArtUnitMeta[] = [
   "prerequisites": [
    "classical-mediterranean-afterlives"
   ],
-  "outcome": "Explain structural and liturgical logic from Hagia Sophia through Romanesque and Gothic.",
+  "outcome": "Explain structural and liturgical logic from Hagia Sophia through Romanesque and Gothic, and towns, housing, and work buildings.",
   "cardCount": 8,
   "quizCount": 6,
   "visualCount": 4,
@@ -1965,7 +1965,7 @@ export const ART_UNIT_INDEX: ArtUnitMeta[] = [
    "islamic-architecture-cities",
    "byzantine-medieval-european-architecture"
   ],
-  "outcome": "Compare Renaissance and Baroque, Ottoman, Safavid, and Mughal court architecture and city planning.",
+  "outcome": "Compare Renaissance and Baroque, Ottoman, Safavid, and Mughal court architecture and city planning, and colonial cities and exchange.",
   "cardCount": 8,
   "quizCount": 6,
   "visualCount": 4,

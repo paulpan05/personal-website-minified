@@ -281,14 +281,65 @@ export const SECTION_09_UNITS: ArtUnit[] = [
   ],
   "quiz": [
    {
-    "question": "Which evidence best shows design before industry?",
+    "question": "Household production matters because it shows what?",
     "options": [
-     "A mold or loom pattern planned in advance",
-     "A factory assembly line with timed stations",
-     "A shop window display arranged for passing trade",
-     "A patent office filing for a machine part"
+     "Guilds controlled every object people used",
+     "Factories were already common in early periods",
+     "Luxury goods were the only designed objects",
+     "Much design labor happened outside workshops"
+    ],
+    "answerIndex": 3,
+    "explanation": "Cloth, vessels, and repair at home were designed work.",
+    "sourceRefs": [
+     {
+      "source": "gordon-2011",
+      "locator": "domestic production"
+     }
+    ]
+   },
+   {
+    "question": "Industrialization most clearly changed what?",
+    "options": [
+     "The use of materials such as clay and wood",
+     "Scale, repetition, and division of labor",
+     "The need for objects to have any planned form",
+     "The existence of trade between distant regions"
+    ],
+    "answerIndex": 1,
+    "explanation": "Machines repeated parts fast and split jobs apart.",
+    "sourceRefs": [
+     {
+      "source": "raizman-2010",
+      "locator": "industrialization chapters"
+     }
+    ]
+   },
+   {
+    "question": "Imported goods in pre-industrial trade were often what?",
+    "options": [
+     "Copied, adapted, or resisted locally",
+     "Ignored because regions never traded goods",
+     "Made only by guilds under court control",
+     "Accepted unchanged in every local market"
     ],
     "answerIndex": 0,
+    "explanation": "Local makers reworked foreign forms and motifs.",
+    "sourceRefs": [
+     {
+      "source": "margolin-2015",
+      "locator": "vol.1, exchange chapters"
+     }
+    ]
+   },
+   {
+    "question": "Which evidence best shows design before industry?",
+    "options": [
+     "A factory assembly line with timed stations",
+     "A mold or loom pattern planned in advance",
+     "A patent office filing for a machine part",
+     "A shop window display arranged for passing trade"
+    ],
+    "answerIndex": 1,
     "explanation": "Templates and patterns separate planning from one act of making.",
     "sourceRefs": [
      {
@@ -300,10 +351,10 @@ export const SECTION_09_UNITS: ArtUnit[] = [
    {
     "question": "Guilds mainly did what in many cities?",
     "options": [
-     "Designed goods for distant export markets only in most cases",
-     "Replaced household production in every region as a general rule",
+     "Designed goods for distant export markets only",
+     "Replaced household production in every region",
      "Regulated training, quality, and selling rights",
-     "Set national standards for machine-made goods in this context"
+     "Set national standards for machine-made goods"
     ],
     "answerIndex": 2,
     "explanation": "Guild rules governed entry and sale as well as craft standards.",
@@ -319,8 +370,8 @@ export const SECTION_09_UNITS: ArtUnit[] = [
     "options": [
      "Skilled labor gathered to make luxury goods",
      "Open markets where anyone could sell freely",
-     "Factories using steam power and standard parts",
-     "Households making only goods for own use"
+     "Households making only goods for own use",
+     "Factories using steam power and standard parts"
     ],
     "answerIndex": 0,
     "explanation": "Courts concentrated skill and rare materials for rulers.",
@@ -328,57 +379,6 @@ export const SECTION_09_UNITS: ArtUnit[] = [
      {
       "source": "margolin-2015",
       "locator": "vol.1, court production"
-     }
-    ]
-   },
-   {
-    "question": "Industrialization most clearly changed what?",
-    "options": [
-     "The need for objects to have any planned form",
-     "The use of materials such as clay and wood",
-     "Scale, repetition, and division of labor",
-     "The existence of trade between distant regions"
-    ],
-    "answerIndex": 2,
-    "explanation": "Machines repeated parts fast and split jobs apart.",
-    "sourceRefs": [
-     {
-      "source": "raizman-2010",
-      "locator": "industrialization chapters"
-     }
-    ]
-   },
-   {
-    "question": "Household production matters because it shows what?",
-    "options": [
-     "Much design labor happened outside workshops",
-     "Factories were already common in early periods",
-     "Guilds controlled every object people used",
-     "Luxury goods were the only designed objects"
-    ],
-    "answerIndex": 0,
-    "explanation": "Cloth, vessels, and repair at home were designed work.",
-    "sourceRefs": [
-     {
-      "source": "gordon-2011",
-      "locator": "domestic production"
-     }
-    ]
-   },
-   {
-    "question": "Imported goods in pre-industrial trade were often what?",
-    "options": [
-     "Accepted unchanged in every local market",
-     "Ignored because regions never traded goods",
-     "Copied, adapted, or resisted locally",
-     "Made only by guilds under court control"
-    ],
-    "answerIndex": 2,
-    "explanation": "Local makers reworked foreign forms and motifs.",
-    "sourceRefs": [
-     {
-      "source": "margolin-2015",
-      "locator": "vol.1, exchange chapters"
      }
     ]
    }
@@ -418,7 +418,493 @@ export const SECTION_09_UNITS: ArtUnit[] = [
     "Slide: heading panel for What industrialization changed; say why this question matters for judging design or media.",
     "Slide: visual or diagram for what industrialization changed; say: Mechanization split conception from execution in many trades.",
     "Slide: visual or diagram for what industrialization changed; say: Standard parts and machine repetition lowered unit cost and increased sameness, while creating new problems of quality, labor conditions, and waste..",
+    "Slide: Four flow charts of planning, making, selling, and repair — following one clay food vessel through household, guild, court, and factory",
+    "Slide: Mold, loom repeat, and factory part compared — repetition and handwork alone cannot date an object or place it in a system",
+    "Slide: Annotated sketch of an everyday object marking material, joins, wear, and repair — moving from observation to careful comparison",
+    "Slide: Loom and pattern page showing a planned repeat — material limits settle decisions before making starts",
+    "Slide: Flow chart of guild selling with a barred entry point — protection and exclusion, borrowing and coercion need separate tests",
+    "Slide: Household, workshop and court evidence sorted into columns — a claim about home labor needs home evidence",
     "Slide: visual or diagram for what industrialization changed; say: Arts and Crafts and later reform movements reacted against industrial goods, but their handmade ideal was itself a modern, often costly, design positi."
+   ],
+   "deepScript": [
+    {
+     "beat": "Slide: heading panel for What counts as design before industry; say why this question matters for judging design or media.",
+     "narration": "This lecture is about Design Before Industry: Craft, Guild, Court. By the end, you should be able to do this: explain pre-industrial design production globally and what industrialization changed. Design did not begin with factories. Long before steam power, people planned objects before making them. A potter chose a clay, a shape, and a surface pattern for a known use. Look at the image on screen: four production systems (household, guild, court, factory) as flow charts from planning to making to sale/repair; describe what you actually see before you interpret it. Where a work is still in copyright, we describe it and point you to its holder rather than reproducing it, and no substitute image should be mistaken for the work itself. Consider the audience this was made for, and what that audience already knew, feared, or wanted to be told.",
+     "slideTitle": "Design Before Industry",
+     "slideBullets": [
+      "Design is treated here as planned form for use, meaning, and",
+      "Did design exist before factories?",
+      "What counts as design before industry"
+     ],
+     "sourceRefs": [
+      {
+       "source": "margolin-2015",
+       "locator": "What counts as design before industry"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: visual or diagram for what counts as design before industry; say: Design is treated here as planned form for use, meaning, and making, whether or not a separate professional designer existed.",
+     "narration": "Now to What counts as design before industry. Design is treated here as planned form for use, meaning, and making, whether or not a separate professional designer existed; Margolin frames design history globally rather than as a European industrial story. One check to keep in mind: What did guilds regulate? Training, materials, quality, and who could sell, protecting standards while restricting entry. A weaver set up a loom with a pattern in mind. Distinguish a surviving example from a typical one; survival is itself a filter, and it is rarely neutral. One more check to keep in mind: Local makers reworked foreign forms and motifs.",
+     "slideTitle": "What counts as design before industry",
+     "slideBullets": [
+      "Design is treated here as planned form for use, meaning, and",
+      "What did guilds regulate?",
+      "What counts as design before industry"
+     ],
+     "sourceRefs": [
+      {
+       "source": "margolin-2015",
+       "locator": "What counts as design before industry"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: visual or diagram for what counts as design before industry; say: Molds, templates, pattern books, and loom setups show planning separated from a single act of making, allowing repetition before mechanized factories..",
+     "narration": "Stay with What counts as design before industry for a moment. Molds, templates, pattern books, and loom setups show planning separated from a single act of making, allowing repetition before mechanized factories. One check to keep in mind: What did court workshops concentrate? Rare materials and skilled labor for rulers, making luxury goods as signs of power. One more check to keep in mind: Templates and patterns separate planning from one act of making. Follow the object from maker to user, and mark where design decisions were actually taken, and by whom. Designing, making, and selling often split into separate jobs.",
+     "slideTitle": "What counts as design before industry",
+     "slideBullets": [
+      "Molds, templates, pattern books, and loom setups show planning separated from",
+      "What did court workshops concentrate?",
+      "What counts as design before industry"
+     ],
+     "sourceRefs": [
+      {
+       "source": "margolin-2015",
+       "locator": "vol.1, early production chapters"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: visual or diagram for what counts as design before industry; say: Court, temple, and household production coexisted in most regions, so no single workshop model explains pre-industrial design..",
+     "narration": "The next step is What counts as design before industry. Court, temple, and household production coexisted in most regions, so no single workshop model explains pre-industrial design. One check to keep in mind: Whose design labor is often undercounted? Household producers, much of it women making cloth, vessels, baskets, and repairs. A metalworker made a mold so that many similar pieces could follow. Ask what a sceptic would demand next, and whether the material in this unit can supply it or honestly cannot. Separate what is observed from what is inferred; the observation can be checked by anyone, while the inference has to earn its keep.",
+     "slideTitle": "What counts as design before industry",
+     "slideBullets": [
+      "Court, temple, and household production coexisted in most regions, so no",
+      "Whose design labor is often undercounted?",
+      "What counts as design before industry"
+     ],
+     "sourceRefs": [
+      {
+       "source": "raizman-2010",
+       "locator": "chapter on pre-industrial and early industrial design"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: heading panel for Guilds, courts, and households; say why this question matters for judging design or media.",
+     "narration": "Turn to What counts as design before industry and slow down. Cross-regional check: Chinese court workshops, West African smithing lineages, Andean textile production, and European guilds all planned form, but under different rules of training and status. One check to keep in mind: How did materials shape form? Clay shrinkage, wood grain, casting, and loom width set sizes and patterns makers used. Follow the money, the labour, and the maintenance, because all three leave traces that formal analysis alone will miss. Ask who made this, for whom, and under what constraint, since the answer changes what the evidence can prove.",
+     "slideTitle": "What counts as design before industry",
+     "slideBullets": [
+      "Cross-regional check",
+      "How did materials shape form?",
+      "What counts as design before industry"
+     ],
+     "sourceRefs": [
+      {
+       "source": "margolin-2015",
+       "locator": "What counts as design before industry"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: visual or diagram for guilds, courts, and households; say: Guilds regulated apprenticeship, materials, and sale in many cities, protecting quality and also restricting who could enter a trade, often by gender,.",
+     "narration": "Now to Guilds, courts, and households. Court workshops concentrated rare materials and skilled labor for rulers, producing ceramics, metalwork, textiles, and manuscripts as signs of power. One check to keep in mind: What split did industrialization create? Designing, making, and selling often became separate jobs in separate places. These choices were design, even when no separate job called designer existed. One more check to keep in mind: Guild rules governed entry and sale as well as craft standards. Check the term against its opposite: if everything counts as an example, the term has stopped doing work. Notice what this leaves out, and whether the omission is a gap in the evidence or a choice made by the maker.",
+     "slideTitle": "Guilds, courts, and households",
+     "slideBullets": [
+      "Court workshops concentrated rare materials and skilled labor for rulers, producing",
+      "What split did industrialization create?",
+      "Guilds, courts, and households"
+     ],
+     "sourceRefs": [
+      {
+       "source": "margolin-2015",
+       "locator": "vol.1, court production in Asia and Europe"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: visual or diagram for guilds, courts, and households; say: Court workshops concentrated rare materials and skilled labor for rulers, producing ceramics, metalwork, textiles, and manuscripts as signs of power..",
+     "narration": "Stay with Guilds, courts, and households for a moment. Household production, much of it by women, supplied cloth, baskets, food vessels, and repair; survey histories that count only workshops undercount this design labor. One check to keep in mind: What did machine repetition change? Lower unit cost and more sameness, with new quality, labor, and waste problems. Revisit the opening question with this point in hand, and see whether your first answer still stands. Goods became cheaper and more alike, but repair, local materials, and maker knowledge could be lost.",
+     "slideTitle": "Guilds, courts, and households",
+     "slideBullets": [
+      "Household production, much of it by women, supplied cloth, baskets, food",
+      "What did machine repetition change?",
+      "Guilds, courts, and households"
+     ],
+     "sourceRefs": [
+      {
+       "source": "gordon-2011",
+       "locator": "chapters on domestic textile production"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: visual or diagram for guilds, courts, and households; say: Household production, much of it by women, supplied cloth, baskets, food vessels, and repair.",
+     "narration": "The next step is Guilds, courts, and households. Colonial trade moved materials and motifs between regions long before industrial design, while also disrupting local makers through forced labor and imported goods. One check to keep in mind: Was industrialization even worldwide? No: hand production persisted, and colonized regions were often pushed to raw-material supply. In many places, skill passed through families and workshops. Ask what reproduction changed: cost, reach, fidelity, and who gained or lost control of the image or the form. Test the claim at a different scale: what reads clearly from across the room may dissolve, or reverse, at arm's length.",
+     "slideTitle": "Guilds, courts, and households",
+     "slideBullets": [
+      "Colonial trade moved materials and motifs between regions long before industrial",
+      "Was industrialization even worldwide?",
+      "Guilds, courts, and households"
+     ],
+     "sourceRefs": [
+      {
+       "source": "margolin-2015",
+       "locator": "vol.1, trade and colonial chapters"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: heading panel for Materials, repetition, and trade; say why this question matters for judging design or media.",
+     "narration": "Turn to Materials, repetition, and trade and slow down. Material limits shaped form: clay shrinkage, wood grain, metal casting, and loom width set sizes and patterns that makers turned into conventions. One check to keep in mind: Did design exist before factories? Yes: planned form for use and meaning, shown by molds, templates, patterns, and workshop rules. One more check to keep in mind: Courts concentrated skill and rare materials for rulers. Look at the edges and the back, not only the celebrated front; makers often reveal their priorities where they expect no audience. Keep the chronology straight here, because a cause that arrives after its supposed effect is not a cause at all.",
+     "slideTitle": "Materials, repetition, and trade",
+     "slideBullets": [
+      "Material limits shaped form",
+      "Did design exist before factories?",
+      "Materials, repetition, and trade"
+     ],
+     "sourceRefs": [
+      {
+       "source": "harris-2010",
+       "locator": "technique chapters on weaving and pattern"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: visual or diagram for materials, repetition, and trade; say: Material limits shaped form.",
+     "narration": "Now to Materials, repetition, and trade. Repetition through molds and patterns created recognizable types, so buyers could judge quality against a known form. Guilds in some European and West Asian cities set rules for training, quality, and who could sell work. Hold that claim up against the example in front of you, and name the exact feature that supports it before you move on.",
+     "slideTitle": "Materials, repetition, and trade",
+     "slideBullets": [
+      "Repetition through molds and patterns created recognizable types, so buyers could",
+      "What did guilds regulate?",
+      "Materials, repetition, and trade"
+     ],
+     "sourceRefs": [
+      {
+       "source": "sparke-2013",
+       "locator": "chapters on craft, taste, and consumption"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: visual or diagram for materials, repetition, and trade; say: Repetition through molds and patterns created recognizable types, so buyers could judge quality against a known form..",
+     "narration": "Stay with Materials, repetition, and trade for a moment. Imported goods were often copied, adapted, or resisted locally rather than simply replacing local design. The useful question is not whether this sounds plausible, but what you would expect to see if it were true, and what would count against it.",
+     "slideTitle": "Materials, repetition, and trade",
+     "slideBullets": [
+      "Imported goods were often copied, adapted, or resisted locally rather than",
+      "What did court workshops concentrate?",
+      "Materials, repetition, and trade"
+     ],
+     "sourceRefs": [
+      {
+       "source": "margolin-2015",
+       "locator": "vol.1, chapters on exchange between regions"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: visual or diagram for materials, repetition, and trade; say: Imported goods were often copied, adapted, or resisted locally rather than simply replacing local design..",
+     "narration": "The next step is What industrialization changed. Mechanization split conception from execution in many trades: drawing offices planned, factories made, and shops sold to distant buyers. Courts in China, Japan, India, Persia, and Europe employed workshops that made luxury goods to order. One more check to keep in mind: Machines repeated parts fast and split jobs apart. Compare this with the previous point: the contrast, not either point alone, is what sharpens your judgement here.",
+     "slideTitle": "What industrialization changed",
+     "slideBullets": [
+      "Mechanization split conception from execution in many trades",
+      "Whose design labor is often undercounted?",
+      "What industrialization changed"
+     ],
+     "sourceRefs": [
+      {
+       "source": "raizman-2010",
+       "locator": "chapters on industrialization and design reform"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: heading panel for What industrialization changed; say why this question matters for judging design or media.",
+     "narration": "Turn to What industrialization changed and slow down. Standard parts and machine repetition lowered unit cost and increased sameness, while creating new problems of quality, labor conditions, and waste. Separate the designed thing from its photograph or advertisement, which is a second design with its own intentions.",
+     "slideTitle": "What industrialization changed",
+     "slideBullets": [
+      "Standard parts and machine repetition lowered unit cost and increased sameness",
+      "How did materials shape form?",
+      "What industrialization changed"
+     ],
+     "sourceRefs": [
+      {
+       "source": "forty-1986",
+       "locator": "chapters on industrial production and the home"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: visual or diagram for what industrialization changed; say: Mechanization split conception from execution in many trades.",
+     "narration": "Now to What industrialization changed. Arts and Crafts and later reform movements reacted against industrial goods, but their handmade ideal was itself a modern, often costly, design position. Temples, mosques, and churches also commissioned objects with strict rules about form and meaning. Say it back in plain words, without the technical term, and check that the meaning survives the translation.",
+     "slideTitle": "What industrialization changed",
+     "slideBullets": [
+      "Arts and Crafts and later reform movements reacted against industrial goods",
+      "What split did industrialization create?",
+      "What industrialization changed"
+     ],
+     "sourceRefs": [
+      {
+       "source": "raizman-2010",
+       "locator": "chapter on Arts and Crafts"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: visual or diagram for what industrialization changed; say: Standard parts and machine repetition lowered unit cost and increased sameness, while creating new problems of quality, labor conditions, and waste..",
+     "narration": "Stay with What industrialization changed for a moment. Industrialization arrived unevenly: hand production persisted beside factories, and colonized regions were often pushed into raw-material supply rather than manufacture. One more check to keep in mind: Cloth, vessels, and repair at home were designed work. Look for the boundary case, the example that nearly breaks the rule, because that is where the rule shows what it really covers.",
+     "slideTitle": "What industrialization changed",
+     "slideBullets": [
+      "Industrialization arrived unevenly",
+      "What did machine repetition change?",
+      "What industrialization changed"
+     ],
+     "sourceRefs": [
+      {
+       "source": "margolin-2015",
+       "locator": "vol.2, industrialization outside Europe"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Four flow charts of planning, making, selling, and repair — following one clay food vessel through household, guild, court, and factory",
+     "narration": "Follow a single clay food vessel through four routes. In a household, the person who plans it may also make it, use it and mend it, with no sale at all. Under a guild, a trained member works to shared standards, and rules decide who may sell. In a court workshop, rare materials and skilled hands serve a ruler, so the vessel also signals power. In a factory system, a drawing office settles the form, workers repeat it, and a shop sells it to a distant buyer. The object might look much the same each time. What changes is who gets to decide, who does the work, and who can fix it. Clay still shrinks in all four.",
+     "slideTitle": "One vessel, four routes",
+     "slideBullets": [
+      "Household: planning, use, and repair stay close",
+      "Guild and court differ in control",
+      "Factory: decisions and buyers move farther apart"
+     ],
+     "sourceRefs": [
+      {
+       "source": "margolin-2015",
+       "locator": "vol.1, guild and workshop chapters"
+      },
+      {
+       "source": "raizman-2010",
+       "locator": "chapter on pre-industrial and early industrial design"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Mold, loom repeat, and factory part compared — repetition and handwork alone cannot date an object or place it in a system",
+     "narration": "Two shortcuts will mislead you. The first says identical pieces must be industrial. Not so. A mold can turn out many similar metal pieces, and a loom setup can fix a repeating pattern, long before mechanized factories. Repetition became faster and cheaper with machines, but it did not begin with them. The second shortcut says handmade means pre-industrial. Hand production carried on beside factories, and Arts and Crafts reformers championed it as a deliberate modern answer to industrial goods, often at a high price. So when you see a repeated border or an uneven, handworked surface, treat it as a clue about method. To place the object in a system, you need evidence about planning, labor and sale.",
+     "slideTitle": "Two shortcuts that mislead",
+     "slideBullets": [
+      "Molds and looms repeated forms before factories",
+      "Handwork continued alongside industrial production",
+      "Method clues alone do not identify systems"
+     ],
+     "sourceRefs": [
+      {
+       "source": "harris-2010",
+       "locator": "technique chapters on weaving and pattern"
+      },
+      {
+       "source": "raizman-2010",
+       "locator": "chapter on Arts and Crafts"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Annotated sketch of an everyday object marking material, joins, wear, and repair — moving from observation to careful comparison",
+     "narration": "When you sketch your own object, work in two passes. First, record only what you can see or feel: a seam, a screw, a worn edge, a patch. Second, write what each mark might suggest, and use words like might. A seam can point to how parts were joined, but it does not tell you who joined them. Then run the object through household, guild, court and factory, asking the same things about planning, labor and sale. Bring in a non-European case where it truly fits. Andean textile production is useful if your object is cloth, and West African smithing lineages if it is metal. Remember that they planned under their own rules of training and status.",
+     "slideTitle": "Observe first, then infer",
+     "slideBullets": [
+      "Separate visible evidence from your inferences",
+      "Compare planning, labor, and sale consistently",
+      "Choose a non-European case that fits"
+     ],
+     "sourceRefs": [
+      {
+       "source": "margolin-2015",
+       "locator": "vol.1, introduction"
+      },
+      {
+       "source": "gordon-2011",
+       "locator": "domestic production chapters"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Loom and pattern page showing a planned repeat — material limits settle decisions before making starts",
+     "narration": "Take a loom or pattern page and ask what had to be settled before the first thread crossed. The width of the loom fixes how far a design can run. The repeat has to fit inside that width, so the weaver is already solving a problem of proportion. Clay does something similar from another direction: it shrinks, so a potter who wants a certain size must plan for a larger one. Wood has a grain, and cast metal depends on its mold. When you see a convention recur, ask whether the material nudged makers there before you credit taste or rules alone.",
+     "slideTitle": "Decisions made before the first thread",
+     "slideBullets": [
+      "Loom width bounds how a repeat can fit",
+      "Clay shrinkage forces planning ahead for size",
+      "Recurring conventions may begin in material limits"
+     ],
+     "sourceRefs": [
+      {
+       "source": "harris-2010",
+       "locator": "technique chapters on weaving and pattern"
+      },
+      {
+       "source": "raizman-2010",
+       "locator": "chapter on pre-industrial and early industrial design"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Flow chart of guild selling with a barred entry point — protection and exclusion, borrowing and coercion need separate tests",
+     "narration": "A guild is easy to praise or to condemn, and either verdict alone is too quick. The same rule that demanded proper training could keep someone out because of gender, birth or religion. So ask two questions of any standard: what quality did it protect, and whose work did it shut off from sale? Apply similar care to imported goods. Finding a foreign motif on a local object does not show that local design gave way. It might have been copied, adapted, or taken up on local terms. And where trade came with forced labor, describe that pressure plainly instead of calling it exchange.",
+     "slideTitle": "Standards, gates and borrowed motifs",
+     "slideBullets": [
+      "One rule can protect quality and exclude people",
+      "A foreign motif does not prove local surrender",
+      "Name coercion plainly where trade involved it"
+     ],
+     "sourceRefs": [
+      {
+       "source": "margolin-2015",
+       "locator": "vol.1, guild chapters"
+      },
+      {
+       "source": "margolin-2015",
+       "locator": "vol.1, trade and colonial chapters"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Household, workshop and court evidence sorted into columns — a claim about home labor needs home evidence",
+     "narration": "Say you want to check the claim that surveys undercount household design work. Start with what each kind of reading can show. Chapters on domestic textile production speak to cloth made at home, but not automatically to pots or baskets. Technique chapters on weaving explain how a pattern is planned, without telling you who wove a particular piece. Guild and court chapters document organised workshops, which are exactly the places that tend to crowd out home labor. A mismatch would be a confident sentence about households resting only on workshop evidence. Narrow it, or find better support.",
+     "slideTitle": "Can workshop records speak for homes?",
+     "slideBullets": [
+      "Textile evidence does not automatically cover pottery",
+      "Technique explains planning, not a particular maker",
+      "Household claims need more than workshop evidence"
+     ],
+     "sourceRefs": [
+      {
+       "source": "gordon-2011",
+       "locator": "chapters on domestic textile production"
+      },
+      {
+       "source": "harris-2010",
+       "locator": "technique chapters"
+      },
+      {
+       "source": "margolin-2015",
+       "locator": "vol.1, guild and workshop chapters"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: visual or diagram for what industrialization changed; say: Arts and Crafts and later reform movements reacted against industrial goods, but their handmade ideal was itself a modern, often costly, design positi.",
+     "narration": "Bring the threads together before you practise. Ordinary households made and repaired many things themselves. So pre-industrial design was not one system. It was a mix of home production, local craft, guild control, court workshops, and long-distance trade in materials and finished goods. Industrialization changed the scale and the division of labor. Your practice task is this: pick one everyday object at home. Sketch it, label material, joins, and signs of repair or wear. Write 300 words: which parts look planned for manufacture, use, meaning, or repair, and how would a household, guild, court, and factory system each have made it differently? No purchase needed; paper and pencil or a phone photo of your own object only. Judge the attempt against these tests: sketch labels material, joins, wear, and repair with observable detail; four production systems are compared on planning, labor, and sale; claims about the object cite visible evidence, not guesses about makers. Finish by stating, in one sentence, what evidence would change your judgement; that sentence is the difference between an opinion and an argument.",
+     "slideTitle": "Practice and judgement",
+     "slideBullets": [
+      "Pick one everyday object at home. Sketch it, label material, joins",
+      "Was industrialization even worldwide?",
+      "Practice and judgement"
+     ],
+     "sourceRefs": [
+      {
+       "source": "margolin-2015",
+       "locator": "vol.2, industrialization outside Europe"
+      }
+     ]
+    }
+   ],
+   "shortScript": [
+    {
+     "beat": "Slide: Planned form before factories: material, pattern, and use decided in advance. Say the unit outcome in plain words: Explain pre-industrial design production globally and what industrialization changed.",
+     "narration": "In short, this unit asks you to do one thing well: explain pre-industrial design production globally and what industrialization changed. Design did not begin with factories. Long before steam power, people planned objects before making them. A potter chose a clay, a shape, and a surface pattern for a known use. Where a work is still in copyright, we describe it and point you to its holder rather than reproducing it, and no substitute image should be mistaken for the work itself.",
+     "slideTitle": "Design Before Industry",
+     "slideBullets": [
+      "Design is treated here as planned form for use, meaning, and",
+      "Did design exist before factories?",
+      "What counts as design before industry"
+     ],
+     "sourceRefs": [
+      {
+       "source": "margolin-2015",
+       "locator": "What counts as design before industry"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: diagram for what counts as design before industry; say the key distinction and one regional example.",
+     "narration": "First, What counts as design before industry. Design is treated here as planned form for use, meaning, and making, whether or not a separate professional designer existed; Margolin frames design history globally rather than as a European industrial story. Molds, templates, pattern books, and loom setups show planning separated from a single act of making, allowing repetition before mechanized factories. One check to keep in mind: Did design exist before factories? Yes: planned form for use and meaning, shown by molds, templates, patterns, and workshop rules. A weaver set up a loom with a pattern in mind. Ask what reproduction changed: cost, reach, fidelity, and who gained or lost control of the image or the form. These choices were design, even when no separate job called designer existed. In many places, skill passed through families and workshops. Guilds in some European and West Asian cities set rules for training, quality, and who could sell work.",
+     "slideTitle": "What counts as design before industry",
+     "slideBullets": [
+      "Design is treated here as planned form for use, meaning, and",
+      "Did design exist before factories?",
+      "What counts as design before industry"
+     ],
+     "sourceRefs": [
+      {
+       "source": "margolin-2015",
+       "locator": "What counts as design before industry"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: diagram for guilds, courts, and households; say the key distinction and one regional example.",
+     "narration": "Next, Guilds, courts, and households. Guilds regulated apprenticeship, materials, and sale in many cities, protecting quality and also restricting who could enter a trade, often by gender, birth, or religion. Court workshops concentrated rare materials and skilled labor for rulers, producing ceramics, metalwork, textiles, and manuscripts as signs of power. One check to keep in mind: What did guilds regulate? Training, materials, quality, and who could sell, protecting standards while restricting entry. Look at the edges and the back, not only the celebrated front; makers often reveal their priorities where they expect no audience. Look at the image on screen: four production systems (household, guild, court, factory) as flow charts from planning to making to sale/repair; describe what you actually see before you interpret it. Separate the designed thing from its photograph or advertisement, which is a second design with its own intentions.",
+     "slideTitle": "Guilds, courts, and households",
+     "slideBullets": [
+      "Guilds regulated apprenticeship, materials, and sale in many cities, protecting quality",
+      "What did guilds regulate?",
+      "Guilds, courts, and households"
+     ],
+     "sourceRefs": [
+      {
+       "source": "margolin-2015",
+       "locator": "vol.1, guild and workshop chapters"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: diagram for materials, repetition, and trade; say the key distinction and one regional example.",
+     "narration": "Next, Materials, repetition, and trade. Material limits shaped form: clay shrinkage, wood grain, metal casting, and loom width set sizes and patterns that makers turned into conventions. Repetition through molds and patterns created recognizable types, so buyers could judge quality against a known form. One check to keep in mind: What did court workshops concentrate? Rare materials and skilled labor for rulers, making luxury goods as signs of power. A metalworker made a mold so that many similar pieces could follow. Hold that claim up against the example in front of you, and name the exact feature that supports it before you move on. Compare this with the previous point: the contrast, not either point alone, is what sharpens your judgement here. Say it back in plain words, without the technical term, and check that the meaning survives the translation.",
+     "slideTitle": "Materials, repetition, and trade",
+     "slideBullets": [
+      "Material limits shaped form",
+      "What did court workshops concentrate?",
+      "Materials, repetition, and trade"
+     ],
+     "sourceRefs": [
+      {
+       "source": "harris-2010",
+       "locator": "technique chapters on weaving and pattern"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: diagram for what industrialization changed; say the key distinction and one regional example.",
+     "narration": "Next, What industrialization changed. Mechanization split conception from execution in many trades: drawing offices planned, factories made, and shops sold to distant buyers. Standard parts and machine repetition lowered unit cost and increased sameness, while creating new problems of quality, labor conditions, and waste. One check to keep in mind: Whose design labor is often undercounted? Household producers, much of it women making cloth, vessels, baskets, and repairs. The useful question is not whether this sounds plausible, but what you would expect to see if it were true, and what would count against it. One more check to keep in mind: Guild rules governed entry and sale as well as craft standards. One more check to keep in mind: Courts concentrated skill and rare materials for rulers. One more check to keep in mind: Machines repeated parts fast and split jobs apart.",
+     "slideTitle": "What industrialization changed",
+     "slideBullets": [
+      "Mechanization split conception from execution in many trades",
+      "Whose design labor is often undercounted?",
+      "What industrialization changed"
+     ],
+     "sourceRefs": [
+      {
+       "source": "raizman-2010",
+       "locator": "chapters on industrialization and design reform"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: practice brief; say the no-added-cost task, consent or rights rule, and rubric.",
+     "narration": "Close with practice, not with summary alone. Your task: pick one everyday object at home. Sketch it, label material, joins, and signs of repair or wear. Write 300 words: which parts look planned for manufacture, use, meaning, or repair, and how would a household, guild, court, and factory system each have made it differently? No purchase needed; paper and pencil or a phone photo of your own object only. Check yourself against this standard: sketch labels material, joins, wear, and repair with observable detail; four production systems are compared on planning, labor, and sale. One last check to keep in mind: Templates and patterns separate planning from one act of making. If you can explain the unit to a friend in plain words, and say what evidence would change your mind, the short version has done its job.",
+     "slideTitle": "Practice and judgement",
+     "slideBullets": [
+      "Pick one everyday object at home. Sketch it, label material, joins",
+      "Was industrialization even worldwide?",
+      "Practice and judgement"
+     ],
+     "sourceRefs": [
+      {
+       "source": "margolin-2015",
+       "locator": "vol.2, industrialization outside Europe"
+      }
+     ]
+    }
    ]
   },
   "coverage": [
@@ -427,7 +913,7 @@ export const SECTION_09_UNITS: ArtUnit[] = [
     "assessedBy": [
      "card:0",
      "card:1",
-     "quiz:0",
+     "quiz:3",
      "practice"
     ]
    },
@@ -436,7 +922,7 @@ export const SECTION_09_UNITS: ArtUnit[] = [
     "assessedBy": [
      "card:2",
      "card:3",
-     "quiz:1"
+     "quiz:4"
     ]
    },
    {
@@ -444,7 +930,7 @@ export const SECTION_09_UNITS: ArtUnit[] = [
     "assessedBy": [
      "card:4",
      "card:5",
-     "quiz:2"
+     "quiz:5"
     ]
    },
    {
@@ -452,7 +938,7 @@ export const SECTION_09_UNITS: ArtUnit[] = [
     "assessedBy": [
      "card:6",
      "card:7",
-     "quiz:3",
+     "quiz:1",
      "practice"
     ]
    }
@@ -728,82 +1214,14 @@ export const SECTION_09_UNITS: ArtUnit[] = [
   ],
   "quiz": [
    {
-    "question": "Which change most improves a crowded page?",
-    "options": [
-     "Set every heading in capital letters throughout",
-     "Increase leading and shorten the line length",
-     "Add more typefaces to separate each section",
-     "Reduce margins so more words fit each page"
-    ],
-    "answerIndex": 1,
-    "explanation": "Measure and leading work together for reading comfort.",
-    "sourceRefs": [
-     {
-      "source": "bringhurst-2004",
-      "locator": "measure and leading"
-     }
-    ]
-   },
-   {
-    "question": "A grid mainly helps a reader by doing what?",
-    "options": [
-     "Making every page look identical in content in most cases",
-     "Removing the need for hierarchy in layout as a general rule",
-     "Guaranteeing a design is free of all bias in this context",
-     "Making placement consistent and predictable"
-    ],
-    "answerIndex": 3,
-    "explanation": "Readers learn where to look across pages.",
-    "sourceRefs": [
-     {
-      "source": "muller-brockmann-1981",
-      "locator": "grid construction"
-     }
-    ]
-   },
-   {
-    "question": "Kerning refers to which adjustment?",
-    "options": [
-     "Space between lines of body text setting",
-     "Space between specific pairs of letters",
-     "Space around the edge of a printed page",
-     "Space between columns in a page grid layout"
-    ],
-    "answerIndex": 1,
-    "explanation": "Pair spacing fixes gaps like those beside A or V.",
-    "sourceRefs": [
-     {
-      "source": "lupton-2010",
-      "locator": "spacing chapter"
-     }
-    ]
-   },
-   {
-    "question": "Hierarchy fails most clearly when what happens?",
-    "options": [
-     "Headings use a different weight than text in most cases",
-     "White space groups related items together as a general rule",
-     "Alignment creates clear lines for the eye in this context",
-     "Key facts are hardest to find on the page"
-    ],
-    "answerIndex": 3,
-    "explanation": "Importance must match ease of finding.",
-    "sourceRefs": [
-     {
-      "source": "lupton-2010",
-      "locator": "hierarchy chapter"
-     }
-    ]
-   },
-   {
     "question": "Swiss typographic style claimed what quality?",
     "options": [
-     "Handmade warmth through irregular letterforms in most cases",
+     "Luxury through gold ink and dense ornament",
+     "Local identity through folk script revival",
      "Objectivity through grids and sans-serif type",
-     "Luxury through gold ink and dense ornament as a general rule",
-     "Local identity through folk script revival in this context"
+     "Handmade warmth through irregular letterforms"
     ],
-    "answerIndex": 1,
+    "answerIndex": 2,
     "explanation": "Historians treat that objectivity as a style choice.",
     "sourceRefs": [
      {
@@ -813,14 +1231,82 @@ export const SECTION_09_UNITS: ArtUnit[] = [
     ]
    },
    {
-    "question": "Low text contrast is a problem because it does what?",
+    "question": "Hierarchy fails most clearly when what happens?",
     "options": [
-     "Makes printing plates wear out much faster",
-     "Forces designers to use larger page sizes",
-     "Breaks alignment between columns of text",
-     "Excludes many readers from the message"
+     "Alignment creates clear lines for the eye",
+     "Headings use a different weight than text",
+     "Key facts are hardest to find on the page",
+     "White space groups related items together"
+    ],
+    "answerIndex": 2,
+    "explanation": "Importance must match ease of finding.",
+    "sourceRefs": [
+     {
+      "source": "lupton-2010",
+      "locator": "hierarchy chapter"
+     }
+    ]
+   },
+   {
+    "question": "Kerning refers to which adjustment?",
+    "options": [
+     "Space between columns in a page grid layout",
+     "Space around the edge of a printed page",
+     "Space between lines of body text setting",
+     "Space between specific pairs of letters"
     ],
     "answerIndex": 3,
+    "explanation": "Pair spacing fixes gaps like those beside A or V.",
+    "sourceRefs": [
+     {
+      "source": "lupton-2010",
+      "locator": "spacing chapter"
+     }
+    ]
+   },
+   {
+    "question": "A grid mainly helps a reader by doing what?",
+    "options": [
+     "Making every page look identical in content",
+     "Making placement consistent and predictable",
+     "Guaranteeing a design is free of all bias",
+     "Removing the need for hierarchy in layout"
+    ],
+    "answerIndex": 1,
+    "explanation": "Readers learn where to look across pages.",
+    "sourceRefs": [
+     {
+      "source": "muller-brockmann-1981",
+      "locator": "grid construction"
+     }
+    ]
+   },
+   {
+    "question": "Which change most improves a crowded page?",
+    "options": [
+     "Increase leading and shorten the line length",
+     "Set every heading in capital letters throughout",
+     "Add more typefaces to separate each section",
+     "Reduce margins so more words fit each page"
+    ],
+    "answerIndex": 0,
+    "explanation": "Measure and leading work together for reading comfort.",
+    "sourceRefs": [
+     {
+      "source": "bringhurst-2004",
+      "locator": "measure and leading"
+     }
+    ]
+   },
+   {
+    "question": "Low text contrast is a problem because it does what?",
+    "options": [
+     "Excludes many readers from the message",
+     "Makes printing plates wear out much faster",
+     "Breaks alignment between columns of text",
+     "Forces designers to use larger page sizes"
+    ],
+    "answerIndex": 0,
     "explanation": "Contrast can be computed and checked.",
     "sourceRefs": [
      {
@@ -865,7 +1351,493 @@ export const SECTION_09_UNITS: ArtUnit[] = [
     "Slide: heading panel for Reading and making a page; say why this question matters for judging design or media.",
     "Slide: visual or diagram for reading and making a page; say: Alignment creates invisible lines the eye follows.",
     "Slide: visual or diagram for reading and making a page; say: White space is an active element that groups related items and separates unrelated ones, cheaper and often clearer than boxes and rules..",
+    "Slide: Poster with a large headline over smaller details on a grid — reading it first from across a room, then up close",
+    "Slide: Text blocks that differ in spacing and column width — diagnosing why a passage is hard to read before blaming the typeface",
+    "Slide: Two poster versions with tester notes — using a ten-second finding test to drive a targeted revision",
+    "Slide: Four labeled letterforms from different scripts — anatomy terms guide looking, but each script has its own priorities",
+    "Slide: Low-contrast text block beside a strict grid — a computed check differs from a claim of objectivity",
+    "Slide: Layout choices linked to their supporting references — each source carries only a certain kind of claim",
     "Slide: visual or diagram for reading and making a page; say: Contrast ratios between text and background can be computed."
+   ],
+   "deepScript": [
+    {
+     "beat": "Slide: heading panel for Letterforms and scripts; say why this question matters for judging design or media.",
+     "narration": "This lecture is about Typography & Graphic Design. By the end, you should be able to do this: analyze type anatomy, grids, and layout, and set a legible page or poster. Typography is the design of written language so that it can be read and felt. The same words can look official, playful, urgent, or calm, depending on the letterforms, size, spacing, and layout. Graphic design uses type with images, color, and empty space to guide a reader. Look at the image on screen: same short text set three ways (tight leading, long measure, clear grid) with line-length and leading labels; describe what you actually see before you interpret it. Where a work is still in copyright, we describe it and point you to its holder rather than reproducing it, and no substitute image should be mistaken for the work itself. Name the material and the process before you name the style; style labels explain less than they appear to.",
+     "slideTitle": "Typography & Graphic Design",
+     "slideBullets": [
+      "Type anatomy terms (stem, bowl, counter, serif, baseline, x-height) let readers",
+      "What is x-height?",
+      "Letterforms and scripts"
+     ],
+     "sourceRefs": [
+      {
+       "source": "lupton-2010",
+       "locator": "chapter on letter anatomy"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: visual or diagram for letterforms and scripts; say: Type anatomy terms (stem, bowl, counter, serif, baseline, x-height) let readers describe why one face feels sturdy, sharp, or crowded..",
+     "narration": "Now to Letterforms and scripts. Type anatomy terms (stem, bowl, counter, serif, baseline, x-height) let readers describe why one face feels sturdy, sharp, or crowded. One check to keep in mind: Kerning versus tracking? Kerning adjusts specific letter pairs; tracking adjusts spacing across a run of text. A poster must be understood in seconds from a distance. If two explanations fit the same evidence, prefer the one that also explains the awkward detail, not only the obvious one. One more check to keep in mind: Contrast can be computed and checked.",
+     "slideTitle": "Letterforms and scripts",
+     "slideBullets": [
+      "Type anatomy terms (stem, bowl, counter, serif, baseline, x-height) let readers",
+      "Kerning versus tracking?",
+      "Letterforms and scripts"
+     ],
+     "sourceRefs": [
+      {
+       "source": "lupton-2010",
+       "locator": "chapter on letter anatomy"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: visual or diagram for letterforms and scripts; say: Scripts solve reading differently.",
+     "narration": "Stay with Letterforms and scripts for a moment. Scripts solve reading differently: Arabic letterforms join and vary by position, Devanagari hangs from a headline, Chinese characters balance strokes in a square frame. One check to keep in mind: What is leading? Distance from one baseline to the next, setting line-to-line spacing. One more check to keep in mind: Measure and leading work together for reading comfort. Follow the object from maker to user, and mark where design decisions were actually taken, and by whom. It can be checked.",
+     "slideTitle": "Letterforms and scripts",
+     "slideBullets": [
+      "Scripts solve reading differently",
+      "What is leading?",
+      "Letterforms and scripts"
+     ],
+     "sourceRefs": [
+      {
+       "source": "meggs-purvis-2016",
+       "locator": "chapters on writing systems and early printing"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: visual or diagram for letterforms and scripts; say: Printing spread letterforms as repeatable types.",
+     "narration": "The next step is Letterforms and scripts. Printing spread letterforms as repeatable types: woodblock in East Asia centuries before European movable metal type, then global print shops adapted scripts to presses. One check to keep in mind: What does a grid do? Divides page into columns, rows, and margins for consistency and reader orientation. A book page must stay comfortable for an hour at close range. Watch how the parts are joined, literally or figuratively, since joins are where intentions meet resistance. Compare this with the previous point: the contrast, not either point alone, is what sharpens your judgement here.",
+     "slideTitle": "Letterforms and scripts",
+     "slideBullets": [
+      "Printing spread letterforms as repeatable types",
+      "What does a grid do?",
+      "Letterforms and scripts"
+     ],
+     "sourceRefs": [
+      {
+       "source": "meggs-purvis-2016",
+       "locator": "chapters on printing in Asia and Europe"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: heading panel for Spacing, size, and legibility; say why this question matters for judging design or media.",
+     "narration": "Turn to Letterforms and scripts and slow down. A typeface carries period and place associations, so choosing one is also choosing a voice; those associations are learned, not natural. One check to keep in mind: How is hierarchy built? With size, weight, color, position, and space, not size alone. Consider the audience this was made for, and what that audience already knew, feared, or wanted to be told. Say it back in plain words, without the technical term, and check that the meaning survives the translation.",
+     "slideTitle": "Letterforms and scripts",
+     "slideBullets": [
+      "A typeface carries period and place associations, so choosing one is",
+      "How is hierarchy built?",
+      "Letterforms and scripts"
+     ],
+     "sourceRefs": [
+      {
+       "source": "lupton-2010",
+       "locator": "chapter on letter anatomy"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: visual or diagram for spacing, size, and legibility; say: Legibility depends on size, contrast with the background, line length, and spacing between letters, words, and lines, not on typeface alone..",
+     "narration": "Now to Spacing, size, and legibility. Kerning adjusts space between specific letter pairs; tracking adjusts spacing across a word or line; leading sets line-to-line distance. One check to keep in mind: Why avoid long all-capital passages? They remove word-shape cues and usually slow reading. Both tasks use the same basic tools. One more check to keep in mind: Readers learn where to look across pages. Distinguish a surviving example from a typical one; survival is itself a filter, and it is rarely neutral. Look for the boundary case, the example that nearly breaks the rule, because that is where the rule shows what it really covers.",
+     "slideTitle": "Spacing, size, and legibility",
+     "slideBullets": [
+      "Kerning adjusts space between specific letter pairs",
+      "Why avoid long all-capital passages?",
+      "Spacing, size, and legibility"
+     ],
+     "sourceRefs": [
+      {
+       "source": "lupton-2010",
+       "locator": "chapter on spacing"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: visual or diagram for spacing, size, and legibility; say: Kerning adjusts space between specific letter pairs.",
+     "narration": "Stay with Spacing, size, and legibility for a moment. Long lines and tight leading slow reading; very short lines break phrases and also slow reading, so measure and leading are set together. Keep one term precise: Name a non-Latin script design feature. — Arabic joining forms, Devanagari headline, or Chinese square-frame stroke balance. Ask what a sceptic would demand next, and whether the material in this unit can supply it or honestly cannot. Separate what is observed from what is inferred; the observation can be checked by anyone, while the inference has to earn its keep.",
+     "slideTitle": "Spacing, size, and legibility",
+     "slideBullets": [
+      "Long lines and tight leading slow reading",
+      "Name a non-Latin script design feature",
+      "Spacing, size, and legibility"
+     ],
+     "sourceRefs": [
+      {
+       "source": "bringhurst-2004",
+       "locator": "chapter on measure and leading"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: visual or diagram for spacing, size, and legibility; say: Long lines and tight leading slow reading.",
+     "narration": "The next step is Spacing, size, and legibility. All-capital text removes word-shape cues and usually reads slower in long passages, though it can work for short labels. One check to keep in mind: How can legibility be checked? Compute contrast, measure type size, and time readers finding key facts. Letters have parts with names, such as stem, bowl, serif, and baseline. Ask what reproduction changed: cost, reach, fidelity, and who gained or lost control of the image or the form. Ask who made this, for whom, and under what constraint, since the answer changes what the evidence can prove.",
+     "slideTitle": "Spacing, size, and legibility",
+     "slideBullets": [
+      "All-capital text removes word-shape cues and usually reads slower in long",
+      "How can legibility be checked?",
+      "Spacing, size, and legibility"
+     ],
+     "sourceRefs": [
+      {
+       "source": "bringhurst-2004",
+       "locator": "chapter on capitals and emphasis"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: heading panel for Grids and hierarchy; say why this question matters for judging design or media.",
+     "narration": "Turn to Grids and hierarchy and slow down. A grid divides a page into columns, rows, and margins so repeated pages or posters stay consistent and readers learn where to look. One check to keep in mind: What is x-height? Height of lowercase letters without ascenders, such as x, relative to cap height. One more check to keep in mind: Pair spacing fixes gaps like those beside A or V. Follow the money, the labour, and the maintenance, because all three leave traces that formal analysis alone will miss. Notice what this leaves out, and whether the omission is a gap in the evidence or a choice made by the maker.",
+     "slideTitle": "Grids and hierarchy",
+     "slideBullets": [
+      "A grid divides a page into columns, rows, and margins so",
+      "What is x-height?",
+      "Grids and hierarchy"
+     ],
+     "sourceRefs": [
+      {
+       "source": "muller-brockmann-1981",
+       "locator": "grid construction chapters"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: visual or diagram for grids and hierarchy; say: A grid divides a page into columns, rows, and margins so repeated pages or posters stay consistent and readers learn where to look..",
+     "narration": "Now to Grids and hierarchy. Hierarchy is built with size, weight, color, position, and space; the largest item is not automatically the most important. Typefaces differ in those parts, and the differences carry history: carved Roman capitals, Chinese woodblock characters, Arabic calligraphic forms, and Devanagari headline strokes each solve reading in their own script. Check the term against its opposite: if everything counts as an example, the term has stopped doing work.",
+     "slideTitle": "Grids and hierarchy",
+     "slideBullets": [
+      "Hierarchy is built with size, weight, color, position, and space",
+      "Kerning versus tracking?",
+      "Grids and hierarchy"
+     ],
+     "sourceRefs": [
+      {
+       "source": "lupton-2010",
+       "locator": "chapter on hierarchy"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: visual or diagram for grids and hierarchy; say: Hierarchy is built with size, weight, color, position, and space.",
+     "narration": "Stay with Grids and hierarchy for a moment. Swiss typographic style used grids, sans-serif type, and photography to claim objectivity; historians note that claim was itself a style choice. Revisit the opening question with this point in hand, and see whether your first answer still stands.",
+     "slideTitle": "Grids and hierarchy",
+     "slideBullets": [
+      "Swiss typographic style used grids, sans-serif type, and photography to claim",
+      "What is leading?",
+      "Grids and hierarchy"
+     ],
+     "sourceRefs": [
+      {
+       "source": "meggs-purvis-2016",
+       "locator": "chapter on Swiss design"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: visual or diagram for grids and hierarchy; say: Swiss typographic style used grids, sans-serif type, and photography to claim objectivity.",
+     "narration": "The next step is Reading and making a page. Alignment creates invisible lines the eye follows; breaking alignment works only when the break is clearly deliberate. Layout adds a second system. One more check to keep in mind: Importance must match ease of finding. Look at the edges and the back, not only the celebrated front; makers often reveal their priorities where they expect no audience.",
+     "slideTitle": "Reading and making a page",
+     "slideBullets": [
+      "Alignment creates invisible lines the eye follows",
+      "What does a grid do?",
+      "Reading and making a page"
+     ],
+     "sourceRefs": [
+      {
+       "source": "lupton-2010",
+       "locator": "chapter on alignment and layout"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: heading panel for Reading and making a page; say why this question matters for judging design or media.",
+     "narration": "Turn to Reading and making a page and slow down. White space is an active element that groups related items and separates unrelated ones, cheaper and often clearer than boxes and rules. Separate the designed thing from its photograph or advertisement, which is a second design with its own intentions.",
+     "slideTitle": "Reading and making a page",
+     "slideBullets": [
+      "White space is an active element that groups related items and",
+      "How is hierarchy built?",
+      "Reading and making a page"
+     ],
+     "sourceRefs": [
+      {
+       "source": "lupton-2010",
+       "locator": "chapter on letter anatomy"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: visual or diagram for reading and making a page; say: Alignment creates invisible lines the eye follows.",
+     "narration": "Now to Reading and making a page. Contrast ratios between text and background can be computed; low contrast fails many readers even when it looks refined to the designer. Margins, columns, and grids decide where the eye starts, what it reads next, and what stands out. Hold that claim up against the example in front of you, and name the exact feature that supports it before you move on.",
+     "slideTitle": "Reading and making a page",
+     "slideBullets": [
+      "Contrast ratios between text and background can be computed",
+      "Why avoid long all-capital passages?",
+      "Reading and making a page"
+     ],
+     "sourceRefs": [
+      {
+       "source": "wcag-2023",
+       "locator": "contrast minimum criterion 1.4.3"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: visual or diagram for reading and making a page; say: White space is an active element that groups related items and separates unrelated ones, cheaper and often clearer than boxes and rules..",
+     "narration": "Stay with Reading and making a page for a moment. A layout is tested by timing readers finding key facts, not by asking whether they like it. One more check to keep in mind: Historians treat that objectivity as a style choice. The useful question is not whether this sounds plausible, but what you would expect to see if it were true, and what would count against it.",
+     "slideTitle": "Reading and making a page",
+     "slideBullets": [
+      "A layout is tested by timing readers finding key facts, not",
+      "Name a non-Latin script design feature",
+      "Reading and making a page"
+     ],
+     "sourceRefs": [
+      {
+       "source": "lupton-2010",
+       "locator": "chapter on letter anatomy"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Poster with a large headline over smaller details on a grid — reading it first from across a room, then up close",
+     "narration": "Take a poster with a big headline and walk through it as a passer-by would. From across the room, one thing should land: what is this? A few steps closer, you need when and where. Up close, you can take in who and the finer detail. Write that order down before you draw anything. Then give each level one clear signal. Size might carry the headline. Weight or position might lift the date, and a band of empty space can set the venue apart without a box around it. Now run your finger down the left edges. If they share a line, the eye has a path. If one item sits slightly off, it looks like an accident, so align it or move it decisively.",
+     "slideTitle": "Planning the reading order",
+     "slideBullets": [
+      "Decide what readers need first, second, third",
+      "Give each level one clear signal",
+      "Align edges, or break alignment decisively"
+     ],
+     "sourceRefs": [
+      {
+       "source": "lupton-2010",
+       "locator": "chapter on hierarchy"
+      },
+      {
+       "source": "muller-brockmann-1981",
+       "locator": "grid construction"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Text blocks that differ in spacing and column width — diagnosing why a passage is hard to read before blaming the typeface",
+     "narration": "Suppose someone says your notice is hard to read, and your first instinct is to swap the typeface. Hold off. Diagnose it. Is the type too small for the distance? Is pale text sitting on a pale background? Do lines run so long that the eye loses its place, or so short that phrases keep snapping apart? Is a whole paragraph set in capitals? Each problem has its own repair. If one awkward gap sits between two letters, that calls for kerning. If a whole word or line feels cramped, adjust tracking. If lines crowd one another, open the leading. Change one thing, then look again, so you know what helped. A new face may still be right, but now you'd have a reason.",
+     "slideTitle": "Diagnose before changing typefaces",
+     "slideBullets": [
+      "Check size, contrast, line length, capitals",
+      "Match kerning, tracking, or leading to problem",
+      "Change one thing, then check again"
+     ],
+     "sourceRefs": [
+      {
+       "source": "bringhurst-2004",
+       "locator": "chapters on legibility and page design"
+      },
+      {
+       "source": "lupton-2010",
+       "locator": "spacing chapter"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Two poster versions with tester notes — using a ten-second finding test to drive a targeted revision",
+     "narration": "The ten-second test only helps if you run it cleanly. Pick someone who hasn't watched you design. Don't explain the poster. Hand it over, count ten seconds, take it back, and ask for who, what, when and where. Write down exactly what they say, including wrong answers. If they found the event but missed the time, don't just enlarge everything. Ask why the time was buried. Maybe it shares a line with the address, or matches the body text too closely. Make a change aimed at that miss, staying within your two sizes and one typeface. Then test again, ideally with a fresh reader, since the first one now knows the answers. Your two versions and notes should tell that story.",
+     "slideTitle": "Running a fair reader test",
+     "slideBullets": [
+      "Use an unbriefed reader and count seconds",
+      "Record misses and wrong answers exactly",
+      "Revise the cause, then retest fresh"
+     ],
+     "sourceRefs": [
+      {
+       "source": "lupton-2010",
+       "locator": "hierarchy chapter"
+      },
+      {
+       "source": "wcag-2023",
+       "locator": "contrast minimum criterion 1.4.3"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Four labeled letterforms from different scripts — anatomy terms guide looking, but each script has its own priorities",
+     "narration": "Set four letterforms side by side and resist ranking them. Start with the Latin one: find where it rests on the baseline, then its stem, and any bowl with the space it encloses. Now try carrying those labels over to Devanagari. The headline along the top matters there, so a habit of reading only from the baseline will miss how the letters hang together. With Arabic, one isolated shape is not enough, because the form changes with its position and joins. With a Chinese character, look at how strokes balance within the square. Borrowed terms help you look, but each script sets its own priorities.",
+     "slideTitle": "Where Latin labels stop helping",
+     "slideBullets": [
+      "Devanagari asks you to read the headline",
+      "Arabic forms shift with position and joining",
+      "Chinese strokes balance inside a square frame"
+     ],
+     "sourceRefs": [
+      {
+       "source": "lupton-2010",
+       "locator": "letter anatomy"
+      },
+      {
+       "source": "meggs-purvis-2016",
+       "locator": "writing systems"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Low-contrast text block beside a strict grid — a computed check differs from a claim of objectivity",
+     "narration": "Two statements can sound equally technical. One says this grey text falls short on contrast. The other says this sans-serif layout is objective. Only the first can be settled by computing something from the two colors. The second is a claim about authority, and a tidy grid does not prove it. Keep the same boundary when you judge your own work. A ratio can tell you that pale type will fail many readers. It cannot tell you that the headline is the right message, that the order makes sense, or that a passer-by found the date. For those, watch a reader.",
+     "slideTitle": "Measurable faults and claimed neutrality",
+     "slideBullets": [
+      "Contrast can be computed from two colors",
+      "A tidy grid does not establish objectivity",
+      "Reading order still needs a real reader"
+     ],
+     "sourceRefs": [
+      {
+       "source": "wcag-2023",
+       "locator": "contrast minimum criterion 1.4.3"
+      },
+      {
+       "source": "meggs-purvis-2016",
+       "locator": "chapter on Swiss design"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Layout choices linked to their supporting references — each source carries only a certain kind of claim",
+     "narration": "When you cite support for a layout choice, match the source to the job. The contrast criterion gives a measurable threshold for text against background, so check your actual colors against it. A typography handbook's discussion of line length and leading offers practised guidance, not a measurement of your readers. A book on grid construction shows how to build one, but cannot show yours worked. Material on early printing can test a claim about which came first, woodblock or European movable type. If your sentence says more than the source can carry, shrink the sentence.",
+     "slideTitle": "What each reference can vouch for",
+     "slideBullets": [
+      "Test real colors against the contrast threshold",
+      "Handbook guidance is not your reader data",
+      "Grid instruction cannot show your grid worked"
+     ],
+     "sourceRefs": [
+      {
+       "source": "wcag-2023",
+       "locator": "contrast criterion"
+      },
+      {
+       "source": "bringhurst-2004",
+       "locator": "measure and leading"
+      },
+      {
+       "source": "muller-brockmann-1981",
+       "locator": "grid construction"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: visual or diagram for reading and making a page; say: Contrast ratios between text and background can be computed.",
+     "narration": "Bring the threads together before you practise. Hierarchy means the most important item is easiest to find, not simply the largest. Contrast, alignment, repetition, and space do that work. In this unit you will learn to name letter parts, judge spacing, and read a grid. Then you will set a short page or poster yourself, on paper or with free tools, and test whether a real reader can find the message fast. Your practice task is this: set a one-page poster or notice for a real event or rule, on paper or in a free editor. Limit yourself to two type sizes, one typeface or hand-lettering style, and a clear grid. Ask someone to find who, what, when, and where within ten seconds; record what they missed, revise once, and submit both versions with notes. No purchase needed. Judge the attempt against these tests: who, what, when, and where are findable within ten seconds by a tester; grid, alignment, and margins are consistent and visible in the layout; type sizes and spacing choices are named with anatomy/spacing terms. Finish by stating, in one sentence, what evidence would change your judgement; that sentence is the difference between an opinion and an argument.",
+     "slideTitle": "Practice and judgement",
+     "slideBullets": [
+      "Set a one-page poster or notice for a real event or",
+      "How can legibility be checked?",
+      "Practice and judgement"
+     ],
+     "sourceRefs": [
+      {
+       "source": "lupton-2010",
+       "locator": "chapter on letter anatomy"
+      }
+     ]
+    }
+   ],
+   "shortScript": [
+    {
+     "beat": "Slide: Anatomy words let you say exactly what differs. Say the unit outcome in plain words: Analyze type anatomy, grids, and layout, and set a legible page or poster.",
+     "narration": "In short, this unit asks you to do one thing well: analyze type anatomy, grids, and layout, and set a legible page or poster. Typography is the design of written language so that it can be read and felt. The same words can look official, playful, urgent, or calm, depending on the letterforms, size, spacing, and layout. Graphic design uses type with images, color, and empty space to guide a reader. Where a work is still in copyright, we describe it and point you to its holder rather than reproducing it, and no substitute image should be mistaken for the work itself.",
+     "slideTitle": "Typography & Graphic Design",
+     "slideBullets": [
+      "Type anatomy terms (stem, bowl, counter, serif, baseline, x-height) let readers",
+      "What is x-height?",
+      "Letterforms and scripts"
+     ],
+     "sourceRefs": [
+      {
+       "source": "lupton-2010",
+       "locator": "chapter on letter anatomy"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: diagram for letterforms and scripts; say the key distinction and one regional example.",
+     "narration": "First, Letterforms and scripts. Type anatomy terms (stem, bowl, counter, serif, baseline, x-height) let readers describe why one face feels sturdy, sharp, or crowded. Scripts solve reading differently: Arabic letterforms join and vary by position, Devanagari hangs from a headline, Chinese characters balance strokes in a square frame. One check to keep in mind: What is x-height? Height of lowercase letters without ascenders, such as x, relative to cap height. A poster must be understood in seconds from a distance. Ask what reproduction changed: cost, reach, fidelity, and who gained or lost control of the image or the form. Both tasks use the same basic tools. Letters have parts with names, such as stem, bowl, serif, and baseline. Typefaces differ in those parts, and the differences carry history: carved Roman capitals, Chinese woodblock characters, Arabic calligraphic forms, and Devanagari headline strokes each solve reading in their own script.",
+     "slideTitle": "Letterforms and scripts",
+     "slideBullets": [
+      "Type anatomy terms (stem, bowl, counter, serif, baseline, x-height) let readers",
+      "What is x-height?",
+      "Letterforms and scripts"
+     ],
+     "sourceRefs": [
+      {
+       "source": "lupton-2010",
+       "locator": "chapter on letter anatomy"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: diagram for spacing, size, and legibility; say the key distinction and one regional example.",
+     "narration": "Next, Spacing, size, and legibility. Legibility depends on size, contrast with the background, line length, and spacing between letters, words, and lines, not on typeface alone. Kerning adjusts space between specific letter pairs; tracking adjusts spacing across a word or line; leading sets line-to-line distance. One check to keep in mind: Kerning versus tracking? Kerning adjusts specific letter pairs; tracking adjusts spacing across a run of text. Follow the money, the labour, and the maintenance, because all three leave traces that formal analysis alone will miss. Look at the image on screen: same short text set three ways (tight leading, long measure, clear grid) with line-length and leading labels; describe what you actually see before you interpret it. Separate the designed thing from its photograph or advertisement, which is a second design with its own intentions. The useful question is not whether this sounds plausible, but what you would expect to see if it were true, and what would count against it.",
+     "slideTitle": "Spacing, size, and legibility",
+     "slideBullets": [
+      "Legibility depends on size, contrast with the background, line length, and",
+      "Kerning versus tracking?",
+      "Spacing, size, and legibility"
+     ],
+     "sourceRefs": [
+      {
+       "source": "bringhurst-2004",
+       "locator": "chapters on legibility and page design"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: diagram for grids and hierarchy; say the key distinction and one regional example.",
+     "narration": "Next, Grids and hierarchy. A grid divides a page into columns, rows, and margins so repeated pages or posters stay consistent and readers learn where to look. Hierarchy is built with size, weight, color, position, and space; the largest item is not automatically the most important. One check to keep in mind: What is leading? Distance from one baseline to the next, setting line-to-line spacing. A book page must stay comfortable for an hour at close range. Check the term against its opposite: if everything counts as an example, the term has stopped doing work. Look at the edges and the back, not only the celebrated front; makers often reveal their priorities where they expect no audience. Hold that claim up against the example in front of you, and name the exact feature that supports it before you move on.",
+     "slideTitle": "Grids and hierarchy",
+     "slideBullets": [
+      "A grid divides a page into columns, rows, and margins so",
+      "What is leading?",
+      "Grids and hierarchy"
+     ],
+     "sourceRefs": [
+      {
+       "source": "muller-brockmann-1981",
+       "locator": "grid construction chapters"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: diagram for reading and making a page; say the key distinction and one regional example.",
+     "narration": "Next, Reading and making a page. Alignment creates invisible lines the eye follows; breaking alignment works only when the break is clearly deliberate. White space is an active element that groups related items and separates unrelated ones, cheaper and often clearer than boxes and rules. One check to keep in mind: What does a grid do? Divides page into columns, rows, and margins for consistency and reader orientation. Revisit the opening question with this point in hand, and see whether your first answer still stands. One more check to keep in mind: Readers learn where to look across pages. One more check to keep in mind: Pair spacing fixes gaps like those beside A or V. One more check to keep in mind: Importance must match ease of finding.",
+     "slideTitle": "Reading and making a page",
+     "slideBullets": [
+      "Alignment creates invisible lines the eye follows",
+      "What does a grid do?",
+      "Reading and making a page"
+     ],
+     "sourceRefs": [
+      {
+       "source": "lupton-2010",
+       "locator": "chapter on alignment and layout"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: practice brief; say the no-added-cost task, consent or rights rule, and rubric.",
+     "narration": "Close with practice, not with summary alone. Your task: set a one-page poster or notice for a real event or rule, on paper or in a free editor. Limit yourself to two type sizes, one typeface or hand-lettering style, and a clear grid. Ask someone to find who, what, when, and where within ten seconds; record what they missed, revise once, and submit both versions with notes. No purchase needed. Check yourself against this standard: who, what, when, and where are findable within ten seconds by a tester; grid, alignment, and margins are consistent and visible in the layout. One last check to keep in mind: Measure and leading work together for reading comfort. If you can explain the unit to a friend in plain words, and say what evidence would change your mind, the short version has done its job.",
+     "slideTitle": "Practice and judgement",
+     "slideBullets": [
+      "Set a one-page poster or notice for a real event or",
+      "How can legibility be checked?",
+      "Practice and judgement"
+     ],
+     "sourceRefs": [
+      {
+       "source": "lupton-2010",
+       "locator": "chapter on letter anatomy"
+      }
+     ]
+    }
    ]
   },
   "coverage": [
@@ -874,7 +1846,7 @@ export const SECTION_09_UNITS: ArtUnit[] = [
     "assessedBy": [
      "card:0",
      "card:1",
-     "quiz:0",
+     "quiz:4",
      "practice"
     ]
    },
@@ -883,7 +1855,7 @@ export const SECTION_09_UNITS: ArtUnit[] = [
     "assessedBy": [
      "card:2",
      "card:3",
-     "quiz:1"
+     "quiz:3"
     ]
    },
    {
@@ -899,7 +1871,7 @@ export const SECTION_09_UNITS: ArtUnit[] = [
     "assessedBy": [
      "card:6",
      "card:7",
-     "quiz:3",
+     "quiz:1",
      "practice"
     ]
    }
@@ -915,7 +1887,7 @@ export const SECTION_09_UNITS: ArtUnit[] = [
    "typography-graphic-design"
   ],
   "outcome": "Read public graphics critically across regimes and movements, including WPA and anti-colonial posters.",
-  "entry": "A poster speaks in public, to strangers, at speed. It must win attention from a wall, a street, or a feed, then deliver one message before the viewer walks on. That pressure shapes its design: large type, few words, a strong image, and a clear feeling. Governments learned this power early. So did theaters, shops, unions, armies, and protest movements. The same tools can inform, sell, recruit, warn, or lie. A poster for a public library and a poster for a war bond may share bold type and a pointing figure, yet ask very different things of the viewer. Reading posters well means asking four questions. Who made this, and who paid? Who is shown, and who is missing? What action is demanded, and what feeling is used to demand it? What is claimed, and what evidence is offered? This unit compares posters across countries and causes: United States WPA posters from the 1930s, wartime posters from several states, anti-colonial and liberation posters, and public-health graphics. Some are public domain and can be shown directly. Others are described and linked, because their makers or movements still hold rights. The skill is the same either way: separate what the poster shows from what it wants you to do, and check its claims against other sources.",
+  "entry": "A poster speaks in public, to strangers, at speed. It must win attention from a wall, a street, or a feed, then deliver one message before the viewer walks on. That pressure shapes its design: large type, few words, a strong image, and a clear feeling. Governments learned this power early. So did theaters, shops, unions, armies, and protest movements. The same tools can inform, sell, recruit, warn, or lie. A poster for a public library and a poster for a war bond may share bold type and a pointing figure, yet ask very different things of the viewer. Reading posters well means asking five questions. Who made this, and who paid? Who is shown, and who is missing? What action is demanded, and what feeling is used to demand it? What is claimed, and what evidence is offered? This unit compares posters across countries and causes: United States WPA posters from the 1930s, wartime posters from several states, anti-colonial and liberation posters, and public-health graphics. Some are public domain and can be shown directly. Others are described and linked, because their makers or movements still hold rights. The skill is the same either way: separate what the poster shows from what it wants you to do, and check its claims against other sources.",
   "study": [
    {
     "heading": "How posters work in public",
@@ -957,7 +1929,7 @@ export const SECTION_09_UNITS: ArtUnit[] = [
     "heading": "State posters: WPA and wartime",
     "bullets": [
      {
-      "text": "US Works Progress Administration posters of the 1930s promoted libraries, health, travel, and work programs; as US government works they are generally public domain, checked per item.",
+      "text": "US Works Progress Administration posters of the 1930s promoted libraries, health, travel, and work programs; as candidate US government works they may be public domain, but candidate status is retained until a specific item record and rights advisory are verified; a 'no known restrictions' advisory is not a categorical public-domain determination.",
       "sourceRefs": [
        {
         "source": "loc-wpa",
@@ -1065,7 +2037,7 @@ export const SECTION_09_UNITS: ArtUnit[] = [
   "visuals": [
    {
     "kind": "image",
-    "spec": "PD image: LOC WPA poster, item-level rights advisory verified, credit recorded; choose library/health/travel example.",
+    "spec": "Candidate image: LOC WPA poster, retained as a candidate until a specific item record and rights advisory are verified, credit recorded; choose library/health/travel example.",
     "role": "State poster that can be hosted legally",
     "altDraft": "A 1930s government poster with bold type and simple image.",
     "captionDraft": "WPA posters: public information in a public style.",
@@ -1160,46 +2132,24 @@ export const SECTION_09_UNITS: ArtUnit[] = [
   ],
   "quiz": [
    {
-    "question": "A poster is designed for which viewing condition?",
+    "question": "Who is missing from a poster matters because it shows what?",
     "options": [
-     "Hours of close reading in a quiet library in most cases",
-     "Private viewing by a single known collector as a general rule",
-     "Seconds of attention from passing strangers",
-     "Repeated study with a teacher explaining it in this context"
+     "Which printing method the workshop preferred",
+     "Whose presence the maker chose to erase",
+     "Whether the type was set by hand or machine",
+     "How much paper the campaign could afford"
     ],
-    "answerIndex": 2,
-    "explanation": "Speed shapes type size and single-image design.",
-    "sourceRefs": [
-     {
-      "source": "meggs-purvis-2016",
-      "locator": "poster chapters"
-     }
-    ]
-   },
-   {
-    "question": "WPA posters promoted which kinds of programs?",
-    "options": [
-     "Libraries, health, travel, and work programs",
-     "Private luxury goods for wealthy shoppers",
-     "Military recruitment for overseas combat duty",
-     "Commercial film releases in city theaters"
-    ],
-    "answerIndex": 0,
-    "explanation": "They were public-information graphics of the 1930s.",
-    "sourceRefs": [
-     {
-      "source": "loc-wpa",
-      "locator": "collection description"
-     }
-    ]
+    "answerIndex": 1,
+    "explanation": "Absence is a design and political choice.",
+    "synthesis": "Synthesis: five-question frame."
    },
    {
     "question": "Propaganda differs from simple lying because it does what?",
     "options": [
+     "Speaks only to officials rather than publics",
      "Always invents facts with no basis at all",
-     "Avoids emotion and relies only on statistics",
      "Selects and repeats claims to move action",
-     "Speaks only to officials rather than publics"
+     "Avoids emotion and relies only on statistics"
     ],
     "answerIndex": 2,
     "explanation": "Selection and hiding do much of the work.",
@@ -1211,12 +2161,46 @@ export const SECTION_09_UNITS: ArtUnit[] = [
     ]
    },
    {
+    "question": "A poster is designed for which viewing condition?",
+    "options": [
+     "Seconds of attention from passing strangers",
+     "Repeated study with a teacher explaining it",
+     "Hours of close reading in a quiet library",
+     "Private viewing by a single known collector"
+    ],
+    "answerIndex": 0,
+    "explanation": "Speed shapes type size and single-image design.",
+    "sourceRefs": [
+     {
+      "source": "meggs-purvis-2016",
+      "locator": "poster chapters"
+     }
+    ]
+   },
+   {
+    "question": "Checking a poster claim requires what step?",
+    "options": [
+     "Asking only the maker whether it was true",
+     "Comparing it with independent sources",
+     "Counting how many copies were printed then",
+     "Admiring its color and type more closely"
+    ],
+    "answerIndex": 1,
+    "explanation": "A poster proves intent to persuade, not truth.",
+    "sourceRefs": [
+     {
+      "source": "aulich-2007",
+      "locator": "claims chapters"
+     }
+    ]
+   },
+   {
     "question": "Anti-colonial posters often combined what elements?",
     "options": [
      "Local imagery with modernist layout methods",
-     "Court portraiture with gold leaf decoration",
      "Medieval script with heraldic shield designs",
-     "Photographs only, with no type or symbols"
+     "Photographs only, with no type or symbols",
+     "Court portraiture with gold leaf decoration"
     ],
     "answerIndex": 0,
     "explanation": "Traditions mixed local and international forms.",
@@ -1228,33 +2212,21 @@ export const SECTION_09_UNITS: ArtUnit[] = [
     ]
    },
    {
-    "question": "Checking a poster claim requires what step?",
+    "question": "WPA posters promoted which kinds of programs?",
     "options": [
-     "Admiring its color and type more closely",
-     "Counting how many copies were printed then",
-     "Comparing it with independent sources",
-     "Asking only the maker whether it was true"
+     "Military recruitment for overseas combat duty",
+     "Commercial film releases in city theaters",
+     "Libraries, health, travel, and work programs",
+     "Private luxury goods for wealthy shoppers"
     ],
     "answerIndex": 2,
-    "explanation": "A poster proves intent to persuade, not truth.",
+    "explanation": "They were public-information graphics of the 1930s.",
     "sourceRefs": [
      {
-      "source": "aulich-2007",
-      "locator": "claims chapters"
+      "source": "loc-wpa",
+      "locator": "collection description"
      }
     ]
-   },
-   {
-    "question": "Who is missing from a poster matters because it shows what?",
-    "options": [
-     "Whose presence the maker chose to erase",
-     "Which printing method the workshop preferred",
-     "How much paper the campaign could afford",
-     "Whether the type was set by hand or machine"
-    ],
-    "answerIndex": 0,
-    "explanation": "Absence is a design and political choice.",
-    "synthesis": "Synthesis: five-question frame."
    }
   ],
   "practice": {
@@ -1292,7 +2264,493 @@ export const SECTION_09_UNITS: ArtUnit[] = [
     "Slide: heading panel for Reading critically; say why this question matters for judging design or media.",
     "Slide: visual or diagram for reading critically; say: Ask who paid, who is shown, who is missing, what action is demanded, and what evidence is offered.",
     "Slide: visual or diagram for reading critically; say: Emotion is a design tool.",
+    "Slide: Two posters sharing bold type and a pointing figure, each labeled with its demand — the same style can carry very different requests",
+    "Slide: The five-question diagram set between a wartime sheet and a health graphic — true statements can still steer, and caring messages still need checking",
+    "Slide: A blank poster outline surrounded by five labeled questions and a redesign sketch beside it — work from observation to claim check to redesign",
+    "Slide: Repeated poster shapes along a street — repetition and placement change what a single sheet does",
+    "Slide: Five critical questions around a movement poster frame — centering ordinary people does not end the inquiry",
+    "Slide: Rights note, war poster study and Cuban account side by side — each supports a different kind of claim",
     "Slide: visual or diagram for reading critically; say: Check poster claims against independent sources."
+   ],
+   "deepScript": [
+    {
+     "beat": "Slide: heading panel for How posters work in public; say why this question matters for judging design or media.",
+     "narration": "This lecture is about Posters, Propaganda & Public Graphics. By the end, you should be able to do this: read public graphics critically across regimes and movements, including WPA and anti-colonial posters. A poster speaks in public, to strangers, at speed. It must win attention from a wall, a street, or a feed, then deliver one message before the viewer walks on. That pressure shapes its design: large type, few words, a strong image, and a clear feeling. Look at the image on screen: WPA poster, item-level rights advisory verified, credit recorded; choose library/health/travel example; describe what you actually see before you interpret it. Where a work is still in copyright, we describe it and point you to its holder rather than reproducing it, and no substitute image should be mistaken for the work itself. Test the claim at a different scale: what reads clearly from across the room may dissolve, or reverse, at arm's length.",
+     "slideTitle": "Posters, Propaganda & Public Graphics",
+     "slideBullets": [
+      "Posters compress message, image, and demanded action into seconds of viewing",
+      "What must a poster do in seconds?",
+      "How posters work in public"
+     ],
+     "sourceRefs": [
+      {
+       "source": "meggs-purvis-2016",
+       "locator": "chapters on poster design"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: visual or diagram for how posters work in public; say: Posters compress message, image, and demanded action into seconds of viewing, so type size, contrast, and one dominant image carry most of the work..",
+     "narration": "Now to How posters work in public. Posters compress message, image, and demanded action into seconds of viewing, so type size, contrast, and one dominant image carry most of the work. One check to keep in mind: Why can WPA posters usually be shown? US government works are generally public domain, checked per item at LOC. Governments learned this power early. Keep the chronology straight here, because a cause that arrives after its supposed effect is not a cause at all. One more check to keep in mind: Absence is a design and political choice.",
+     "slideTitle": "How posters work in public",
+     "slideBullets": [
+      "Posters compress message, image, and demanded action into seconds of viewing",
+      "Why can WPA posters usually be shown?",
+      "How posters work in public"
+     ],
+     "sourceRefs": [
+      {
+       "source": "meggs-purvis-2016",
+       "locator": "chapters on poster design"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: visual or diagram for how posters work in public; say: Public graphics address strangers who did not choose to look, which raises questions of consent, placement, and who controls public walls..",
+     "narration": "Stay with How posters work in public for a moment. Public graphics address strangers who did not choose to look, which raises questions of consent, placement, and who controls public walls. One check to keep in mind: Propaganda is best defined how here? Selection and repetition of claims to move a public, not only outright falsehood. One more check to keep in mind: Speed shapes type size and single-image design. Follow the object from maker to user, and mark where design decisions were actually taken, and by whom. Others are described and linked, because their makers or movements still hold rights.",
+     "slideTitle": "How posters work in public",
+     "slideBullets": [
+      "Public graphics address strangers who did not choose to look",
+      "Propaganda is best defined how here?",
+      "How posters work in public"
+     ],
+     "sourceRefs": [
+      {
+       "source": "meggs-purvis-2016",
+       "locator": "chapters on poster design"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: visual or diagram for how posters work in public; say: Repetition across a city turns a single image into a campaign.",
+     "narration": "The next step is How posters work in public. Repetition across a city turns a single image into a campaign; historians read series and placement, not only single sheets. Keep one term precise: Name three wartime poster formulas. — Pointing recruiter, threatened mother/home, heroic worker or soldier. So did theaters, shops, unions, armies, and protest movements. Look at the image on screen: campaign repetition map, same generic poster shape repeated along a street line with placement notes; later/copyrighted posters described and linked; describe what you actually see before you interpret it. Name the material and the process before you name the style; style labels explain less than they appear to. Hold that claim up against the example in front of you, and name the exact feature that supports it before you move on.",
+     "slideTitle": "How posters work in public",
+     "slideBullets": [
+      "Repetition across a city turns a single image into a campaign",
+      "Name three wartime poster formulas",
+      "How posters work in public"
+     ],
+     "sourceRefs": [
+      {
+       "source": "aulich-2007",
+       "locator": "How posters work in public"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: heading panel for State posters: WPA and wartime; say why this question matters for judging design or media.",
+     "narration": "Turn to How posters work in public and slow down. Cheap print methods, from woodblock to screenprint, let movements with little money speak in public. One check to keep in mind: How did liberation posters differ in who is shown? Ordinary people as actors, rather than only leaders or abstract nations. If two explanations fit the same evidence, prefer the one that also explains the awkward detail, not only the obvious one. The useful question is not whether this sounds plausible, but what you would expect to see if it were true, and what would count against it.",
+     "slideTitle": "How posters work in public",
+     "slideBullets": [
+      "Cheap print methods, from woodblock to screenprint, let movements with little",
+      "How did liberation posters differ in who is shown?",
+      "How posters work in public"
+     ],
+     "sourceRefs": [
+      {
+       "source": "cushing-2006",
+       "locator": "How posters work in public"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: visual or diagram for state posters: wpa and wartime; say: US Works Progress Administration posters of the 1930s promoted libraries, health, travel, and work programs.",
+     "narration": "Now to State posters: WPA and wartime. Wartime posters across states used pointing figures, enemies, mothers, and workers to recruit, ration, and silence dissent; Aulich compares these visual formulas across regimes. One check to keep in mind: Why describe some movement posters and point to its holder instead of showing it here? Rights or community stewardship may still apply; showing it here needs permission. The same tools can inform, sell, recruit, warn, or lie. One more check to keep in mind: They were public-information graphics of the 1930s. Watch how the parts are joined, literally or figuratively, since joins are where intentions meet resistance. Compare this with the previous point: the contrast, not either point alone, is what sharpens your judgement here.",
+     "slideTitle": "State posters: WPA and wartime",
+     "slideBullets": [
+      "Wartime posters across states used pointing figures, enemies, mothers, and workers",
+      "Why describe-and-link some movement posters?",
+      "State posters: WPA and wartime"
+     ],
+     "sourceRefs": [
+      {
+       "source": "aulich-2007",
+       "locator": "chapters on recruitment and home front"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: visual or diagram for state posters: wpa and wartime; say: Wartime posters across states used pointing figures, enemies, mothers, and workers to recruit, ration, and silence dissent.",
+     "narration": "Stay with State posters: WPA and wartime for a moment. Propaganda is not only falsehood: it selects true facts, repeats them, and hides others to move a public toward an action. One check to keep in mind: What five questions read a poster critically? Who paid, who is shown, who is missing, what action, what evidence. Consider the audience this was made for, and what that audience already knew, feared, or wanted to be told. The skill is the same either way: separate what the poster shows from what it wants you to do, and check its claims against other sources.",
+     "slideTitle": "State posters: WPA and wartime",
+     "slideBullets": [
+      "Propaganda is not only falsehood",
+      "What five questions read a poster critically?",
+      "State posters: WPA and wartime"
+     ],
+     "sourceRefs": [
+      {
+       "source": "aulich-2007",
+       "locator": "State posters: WPA and wartime"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: visual or diagram for state posters: wpa and wartime; say: Propaganda is not only falsehood.",
+     "narration": "The next step is State posters: WPA and wartime. State style can signal values: orderly grids claim rational government, heroic realism claims collective strength, folk motifs claim national roots. One check to keep in mind: A poster is strongest evidence of what? What its maker wanted believed, not proof its claim was true. A poster for a public library and a poster for a war bond may share bold type and a pointing figure, yet ask very different things of the viewer. Look at the image on screen: five-question reading frame (maker, shown, missing, action, evidence) around a blank poster rectangle; describe what you actually see before you interpret it. Ask what reproduction changed: cost, reach, fidelity, and who gained or lost control of the image or the form.",
+     "slideTitle": "State posters: WPA and wartime",
+     "slideBullets": [
+      "State style can signal values",
+      "A poster is strongest evidence of what?",
+      "State posters: WPA and wartime"
+     ],
+     "sourceRefs": [
+      {
+       "source": "margolin-2015",
+       "locator": "vol.2, state design chapters"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: heading panel for Anti-colonial and movement posters; say why this question matters for judging design or media.",
+     "narration": "Turn to Anti-colonial and movement posters and slow down. Anti-colonial and liberation movements used posters to name a people, a land, and an enemy, often printing under scarcity and repression. One check to keep in mind: What must a poster do in seconds? Win attention and deliver one message with a demanded action. One more check to keep in mind: Selection and hiding do much of the work. Distinguish a surviving example from a typical one; survival is itself a filter, and it is rarely neutral.",
+     "slideTitle": "Anti-colonial and movement posters",
+     "slideBullets": [
+      "Anti-colonial and liberation movements used posters to name a people, a",
+      "What must a poster do in seconds?",
+      "Anti-colonial and movement posters"
+     ],
+     "sourceRefs": [
+      {
+       "source": "cushing-2006",
+       "locator": "chapters on revolutionary graphics"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: visual or diagram for anti-colonial and movement posters; say: Anti-colonial and liberation movements used posters to name a people, a land, and an enemy, often printing under scarcity and repression..",
+     "narration": "Now to Anti-colonial and movement posters. Cuban, Palestinian, South African, and Vietnamese poster traditions combined local imagery with international modernist layout, rather than copying one center. Reading posters well means asking four questions. Ask what a sceptic would demand next, and whether the material in this unit can supply it or honestly cannot.",
+     "slideTitle": "Anti-colonial and movement posters",
+     "slideBullets": [
+      "Cuban, Palestinian, South African, and Vietnamese poster traditions combined local imagery",
+      "Why can WPA posters usually be shown?",
+      "Anti-colonial and movement posters"
+     ],
+     "sourceRefs": [
+      {
+       "source": "margolin-2015",
+       "locator": "vol.2, postwar graphic design"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: visual or diagram for anti-colonial and movement posters; say: Cuban, Palestinian, South African, and Vietnamese poster traditions combined local imagery with international modernist layout, rather than copying on.",
+     "narration": "Stay with Anti-colonial and movement posters for a moment. Movement posters often show ordinary people as actors, reversing state posters that show leaders or abstract nations. Follow the money, the labour, and the maintenance, because all three leave traces that formal analysis alone will miss.",
+     "slideTitle": "Anti-colonial and movement posters",
+     "slideBullets": [
+      "Movement posters often show ordinary people as actors, reversing state posters",
+      "Propaganda is best defined how here?",
+      "Anti-colonial and movement posters"
+     ],
+     "sourceRefs": [
+      {
+       "source": "meggs-purvis-2016",
+       "locator": "chapters on poster design"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: visual or diagram for anti-colonial and movement posters; say: Movement posters often show ordinary people as actors, reversing state posters that show leaders or abstract nations..",
+     "narration": "The next step is Reading critically. Ask who paid, who is shown, who is missing, what action is demanded, and what evidence is offered; a poster rarely answers all five honestly. Who made this, and who paid? One more check to keep in mind: Traditions mixed local and international forms. Check the term against its opposite: if everything counts as an example, the term has stopped doing work.",
+     "slideTitle": "Reading critically",
+     "slideBullets": [
+      "Ask who paid, who is shown, who is missing, what action",
+      "Name three wartime poster formulas",
+      "Reading critically"
+     ],
+     "sourceRefs": [
+      {
+       "source": "aulich-2007",
+       "locator": "Reading critically"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: heading panel for Reading critically; say why this question matters for judging design or media.",
+     "narration": "Turn to Reading critically and slow down. Emotion is a design tool: fear, pride, shame, and hope are built with color, scale, gaze, and type, and naming the tool weakens its automatic effect. Separate the designed thing from its photograph or advertisement, which is a second design with its own intentions.",
+     "slideTitle": "Reading critically",
+     "slideBullets": [
+      "Emotion is a design tool",
+      "How did liberation posters differ in who is shown?",
+      "Reading critically"
+     ],
+     "sourceRefs": [
+      {
+       "source": "meggs-purvis-2016",
+       "locator": "chapters on poster design"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: visual or diagram for reading critically; say: Ask who paid, who is shown, who is missing, what action is demanded, and what evidence is offered.",
+     "narration": "Now to Reading critically. Check poster claims against independent sources; a poster is evidence of what its maker wanted believed, not proof the claim was true. Who is shown, and who is missing? Revisit the opening question with this point in hand, and see whether your first answer still stands.",
+     "slideTitle": "Reading critically",
+     "slideBullets": [
+      "Check poster claims against independent sources",
+      "Why describe-and-link some movement posters?",
+      "Reading critically"
+     ],
+     "sourceRefs": [
+      {
+       "source": "aulich-2007",
+       "locator": "chapters on claims and context"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: visual or diagram for reading critically; say: Emotion is a design tool.",
+     "narration": "Stay with Reading critically for a moment. Public-health graphics show the same tools used for care: clear action, trusted messenger, and language the audience actually reads. One more check to keep in mind: A poster proves intent to persuade, not truth. Look at the edges and the back, not only the celebrated front; makers often reveal their priorities where they expect no audience.",
+     "slideTitle": "Reading critically",
+     "slideBullets": [
+      "Public-health graphics show the same tools used for care",
+      "What five questions read a poster critically?",
+      "Reading critically"
+     ],
+     "sourceRefs": [
+      {
+       "source": "meggs-purvis-2016",
+       "locator": "chapters on public information design"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Two posters sharing bold type and a pointing figure, each labeled with its demand — the same style can carry very different requests",
+     "narration": "Put two posters side by side in your head: one for a public library, one for a war bond. Both might use heavy type and a pointing figure. At a glance they look like cousins. Run the demand test on each. The library sheet asks you to walk through a door and borrow something. The bond sheet asks you to hand over money for a war. Then ask about the feeling. A library appeal might lean on hope or pride. A bond appeal might press on fear or shame, perhaps with a threatened home in view. The pointing finger is identical in both, but what it wants from you is not. So describe the shared style first, then write the two demands as plain verbs. If you cannot name the verb, look again.",
+     "slideTitle": "Same finger, different demand",
+     "slideBullets": [
+      "Library and war bond appeals can look alike",
+      "Name each demand as a plain verb",
+      "Compare hope and pride with fear and shame"
+     ],
+     "sourceRefs": [
+      {
+       "source": "meggs-purvis-2016",
+       "locator": "poster chapters"
+      },
+      {
+       "source": "aulich-2007",
+       "locator": "recruitment chapters"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: The five-question diagram set between a wartime sheet and a health graphic — true statements can still steer, and caring messages still need checking",
+     "narration": "Here is a harder case. Suppose every statement on a wartime sheet checks out. Is it still propaganda? By the definition we are using, it can be, because the work happens in the choosing. A true number repeated on every corner, with the awkward facts left out, still pushes people toward one action. Public-health graphics make the boundary interesting. They also simplify, repeat, and ask you to act. What you can compare is whether the action is clear, whether the messenger deserves trust, and whether the audience can actually read the language. Care does not excuse anyone from evidence. Check a health claim as you would a war claim. An independent source can test the statement. The sheet alone cannot.",
+     "slideTitle": "When every fact checks out",
+     "slideBullets": [
+      "Selection can steer even when statements are true",
+      "Health graphics also simplify, repeat, and ask",
+      "Test war and health claims alike"
+     ],
+     "sourceRefs": [
+      {
+       "source": "aulich-2007",
+       "locator": "introduction, defining propaganda posters"
+      },
+      {
+       "source": "meggs-purvis-2016",
+       "locator": "chapters on public information design"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: A blank poster outline surrounded by five labeled questions and a redesign sketch beside it — work from observation to claim check to redesign",
+     "narration": "For your own poster, start by writing down only what is physically there: the words, the largest shape, the colors, where the eye goes. That gives your five answers something to point at. When you reach who paid, copy the credit line if one exists, and say plainly if none does. For who is missing, name a specific group, because saying some people is not enough. Then pick one claim and test it somewhere independent. Your redesign comes last. Change the type, image, or tone for a new audience, leave the facts alone, and write one sentence explaining each choice. Photograph the notice, never the people near it.",
+     "slideTitle": "From looking to redesigning",
+     "slideBullets": [
+      "Record what is physically there first",
+      "Name a specific missing group",
+      "Change design for the audience, keep facts"
+     ],
+     "sourceRefs": [
+      {
+       "source": "aulich-2007",
+       "locator": "method in introduction"
+      },
+      {
+       "source": "meggs-purvis-2016",
+       "locator": "chapters on poster design"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Repeated poster shapes along a street — repetition and placement change what a single sheet does",
+     "narration": "Picture the same poster shape repeated along a street. Your first job is to stop reading it as one sheet seen many times. Consider how the repetition works on a walker who never chose to look. Meeting a message again can make it feel settled and widely shared, though nothing new has been shown. Then ask where the sheets are. Placed where one group passes daily, the demand reaches them again and again, while others may never meet it. And ask who was allowed to paste there. A wall covered by one voice may tell you about control, not about agreement.",
+     "slideTitle": "Reading the whole wall",
+     "slideBullets": [
+      "Repetition can feel like agreement without new evidence",
+      "Placement decides who meets the demand",
+      "One voice on walls may signal control"
+     ],
+     "sourceRefs": [
+      {
+       "source": "aulich-2007",
+       "locator": "introduction on war posters as campaigns"
+      },
+      {
+       "source": "meggs-purvis-2016",
+       "locator": "chapters on poster design"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Five critical questions around a movement poster frame — centering ordinary people does not end the inquiry",
+     "narration": "Here is an easy misreading. A movement poster shows an ordinary person acting, so you conclude it is simply the honest opposite of a state poster. Check that. Putting people rather than leaders at the center changes who seems able to act, and that matters. It does not excuse the sheet from your questions. Which people appear, and which members of the same land or cause are left out? What enemy is named? Was it printed under scarcity or repression, shaping what could be said and how? You can take the conditions seriously and still ask for evidence behind the claim.",
+     "slideTitle": "Ordinary heroes still face questions",
+     "slideBullets": [
+      "Centering people changes who appears able to act",
+      "Look for who the cause leaves out",
+      "Weigh printing conditions and still seek evidence"
+     ],
+     "sourceRefs": [
+      {
+       "source": "cushing-2006",
+       "locator": "chapters on revolutionary graphics"
+      },
+      {
+       "source": "aulich-2007",
+       "locator": "claims chapters"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Rights note, war poster study and Cuban account side by side — each supports a different kind of claim",
+     "narration": "Different claims need different support. If you want to reproduce a WPA sheet, the Library of Congress rights note bears on that question, and you still check the individual item. It says nothing about whether the poster persuaded anyone. A study of war posters can help you compare recurring formulas across regimes, but a formula is not proof of what one viewer felt. An account of Cuban poster production speaks to that tradition, not automatically to Palestinian, South African or Vietnamese work. When your sentence travels further than its support, mark it as a question and keep looking.",
+     "slideTitle": "Rights, formulas and one tradition",
+     "slideBullets": [
+      "Rights notes do not measure a poster's persuasion",
+      "Recurring formulas cannot reveal one viewer's feelings",
+      "Cuban evidence does not cover every movement"
+     ],
+     "sourceRefs": [
+      {
+       "source": "loc-wpa",
+       "locator": "rights note"
+      },
+      {
+       "source": "aulich-2007",
+       "locator": "chapters on recruitment and home front"
+      },
+      {
+       "source": "cushing-2006",
+       "locator": "introduction on Cuban poster production"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: visual or diagram for reading critically; say: Check poster claims against independent sources.",
+     "narration": "Bring the threads together before you practise. What action is demanded, and what feeling is used to demand it? What is claimed, and what evidence is offered? This unit compares posters across countries and causes: United States WPA posters from the 1930s, wartime posters from several states, anti-colonial and liberation posters, and public-health graphics. Your practice task is this: choose one public poster or notice you can legally photograph from a public place, or use a WPA poster from the unit. Do not photograph people. Apply the five questions in 400 words, then redesign the same message for a different audience on paper, keeping facts accurate and naming what you changed and why. Judge the attempt against these tests: five questions answered with evidence from the poster itself; shown and missing people are both named specifically; claims are checked against one independent source. Finish by stating, in one sentence, what evidence would change your judgement; that sentence is the difference between an opinion and an argument.",
+     "slideTitle": "Practice and judgement",
+     "slideBullets": [
+      "Choose one public poster or notice you can legally photograph from",
+      "A poster is strongest evidence of what?",
+      "Practice and judgement"
+     ],
+     "sourceRefs": [
+      {
+       "source": "meggs-purvis-2016",
+       "locator": "chapters on public information design"
+      }
+     ]
+    }
+   ],
+   "shortScript": [
+    {
+     "beat": "Slide: WPA posters: public information in a public style. Say the unit outcome in plain words: Read public graphics critically across regimes and movements, including WPA and anti-colonial posters.",
+     "narration": "In short, this unit asks you to do one thing well: read public graphics critically across regimes and movements, including WPA and anti-colonial posters. A poster speaks in public, to strangers, at speed. It must win attention from a wall, a street, or a feed, then deliver one message before the viewer walks on. That pressure shapes its design: large type, few words, a strong image, and a clear feeling. Where a work is still in copyright, we describe it and point you to its holder rather than reproducing it, and no substitute image should be mistaken for the work itself.",
+     "slideTitle": "Posters, Propaganda & Public Graphics",
+     "slideBullets": [
+      "Posters compress message, image, and demanded action into seconds of viewing",
+      "What must a poster do in seconds?",
+      "How posters work in public"
+     ],
+     "sourceRefs": [
+      {
+       "source": "meggs-purvis-2016",
+       "locator": "chapters on poster design"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: diagram for how posters work in public; say the key distinction and one regional example.",
+     "narration": "First, How posters work in public. Posters compress message, image, and demanded action into seconds of viewing, so type size, contrast, and one dominant image carry most of the work. Public graphics address strangers who did not choose to look, which raises questions of consent, placement, and who controls public walls. One check to keep in mind: What must a poster do in seconds? Win attention and deliver one message with a demanded action. Governments learned this power early. Ask what reproduction changed: cost, reach, fidelity, and who gained or lost control of the image or the form. The same tools can inform, sell, recruit, warn, or lie. A poster for a public library and a poster for a war bond may share bold type and a pointing figure, yet ask very different things of the viewer. Reading posters well means asking four questions.",
+     "slideTitle": "How posters work in public",
+     "slideBullets": [
+      "Posters compress message, image, and demanded action into seconds of viewing",
+      "What must a poster do in seconds?",
+      "How posters work in public"
+     ],
+     "sourceRefs": [
+      {
+       "source": "meggs-purvis-2016",
+       "locator": "chapters on poster design"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: diagram for state posters: wpa and wartime; say the key distinction and one regional example.",
+     "narration": "Next, State posters: WPA and wartime. US Works Progress Administration posters of the 1930s promoted libraries, health, travel, and work programs; as candidate US government works they may be public domain, but candidate status is retained until a specific item record and rights advisory are verified; a 'no known restrictions' advisory is not a categorical public-domain determination. Wartime posters across states used pointing figures, enemies, mothers, and workers to recruit, ration, and silence dissent; Aulich compares these visual formulas across regimes. One check to keep in mind: Why can WPA posters usually be shown? US government works are generally public domain, checked per item at LOC. Distinguish a surviving example from a typical one; survival is itself a filter, and it is rarely neutral. Look at the image on screen: WPA poster, item-level rights advisory verified, credit recorded; choose library/health/travel example; describe what you actually see before you interpret it. Look at the image on screen: five-question reading frame (maker, shown, missing, action, evidence) around a blank poster rectangle; describe what you actually see before you interpret it. Look at the image on screen: campaign repetition map, same generic poster shape repeated along a street line with placement notes; later/copyrighted posters described and linked; describe what you actually see before you interpret it.",
+     "slideTitle": "State posters: WPA and wartime",
+     "slideBullets": [
+      "US Works Progress Administration posters of the 1930s promoted libraries, health",
+      "Why can WPA posters usually be shown?",
+      "State posters: WPA and wartime"
+     ],
+     "sourceRefs": [
+      {
+       "source": "loc-wpa",
+       "locator": "WPA poster collection rights note"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: diagram for anti-colonial and movement posters; say the key distinction and one regional example.",
+     "narration": "Next, Anti-colonial and movement posters. Anti-colonial and liberation movements used posters to name a people, a land, and an enemy, often printing under scarcity and repression. Cuban, Palestinian, South African, and Vietnamese poster traditions combined local imagery with international modernist layout, rather than copying one center. One check to keep in mind: Propaganda is best defined how here? Selection and repetition of claims to move a public, not only outright falsehood. So did theaters, shops, unions, armies, and protest movements. Ask what a sceptic would demand next, and whether the material in this unit can supply it or honestly cannot. Check the term against its opposite: if everything counts as an example, the term has stopped doing work. Separate the designed thing from its photograph or advertisement, which is a second design with its own intentions.",
+     "slideTitle": "Anti-colonial and movement posters",
+     "slideBullets": [
+      "Anti-colonial and liberation movements used posters to name a people, a",
+      "Propaganda is best defined how here?",
+      "Anti-colonial and movement posters"
+     ],
+     "sourceRefs": [
+      {
+       "source": "cushing-2006",
+       "locator": "chapters on revolutionary graphics"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: diagram for reading critically; say the key distinction and one regional example.",
+     "narration": "Next, Reading critically. Ask who paid, who is shown, who is missing, what action is demanded, and what evidence is offered; a poster rarely answers all five honestly. Emotion is a design tool: fear, pride, shame, and hope are built with color, scale, gaze, and type, and naming the tool weakens its automatic effect. Keep one term precise: Name three wartime poster formulas. — Pointing recruiter, threatened mother/home, heroic worker or soldier. Follow the money, the labour, and the maintenance, because all three leave traces that formal analysis alone will miss. One more check to keep in mind: They were public-information graphics of the 1930s. One more check to keep in mind: Selection and hiding do much of the work. One more check to keep in mind: Traditions mixed local and international forms.",
+     "slideTitle": "Reading critically",
+     "slideBullets": [
+      "Ask who paid, who is shown, who is missing, what action",
+      "Name three wartime poster formulas",
+      "Reading critically"
+     ],
+     "sourceRefs": [
+      {
+       "source": "aulich-2007",
+       "locator": "Reading critically"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: practice brief; say the no-added-cost task, consent or rights rule, and rubric.",
+     "narration": "Close with practice, not with summary alone. Your task: choose one public poster or notice you can legally photograph from a public place, or use a WPA poster from the unit. Do not photograph people. Apply the five questions in 400 words, then redesign the same message for a different audience on paper, keeping facts accurate and naming what you changed and why. Check yourself against this standard: five questions answered with evidence from the poster itself; shown and missing people are both named specifically. One last check to keep in mind: Speed shapes type size and single-image design. If you can explain the unit to a friend in plain words, and say what evidence would change your mind, the short version has done its job.",
+     "slideTitle": "Practice and judgement",
+     "slideBullets": [
+      "Choose one public poster or notice you can legally photograph from",
+      "A poster is strongest evidence of what?",
+      "Practice and judgement"
+     ],
+     "sourceRefs": [
+      {
+       "source": "meggs-purvis-2016",
+       "locator": "chapters on public information design"
+      }
+     ]
+    }
    ]
   },
   "coverage": [
@@ -1301,7 +2759,7 @@ export const SECTION_09_UNITS: ArtUnit[] = [
     "assessedBy": [
      "card:0",
      "card:1",
-     "quiz:0",
+     "quiz:2",
      "practice"
     ]
    },
@@ -1310,7 +2768,7 @@ export const SECTION_09_UNITS: ArtUnit[] = [
     "assessedBy": [
      "card:2",
      "card:3",
-     "quiz:1"
+     "quiz:5"
     ]
    },
    {
@@ -1318,7 +2776,7 @@ export const SECTION_09_UNITS: ArtUnit[] = [
     "assessedBy": [
      "card:4",
      "card:5",
-     "quiz:2"
+     "quiz:1"
     ]
    },
    {
@@ -1326,7 +2784,7 @@ export const SECTION_09_UNITS: ArtUnit[] = [
     "assessedBy": [
      "card:6",
      "card:7",
-     "quiz:3",
+     "quiz:4",
      "practice"
     ]
    }
@@ -1602,11 +3060,74 @@ export const SECTION_09_UNITS: ArtUnit[] = [
   ],
   "quiz": [
    {
+    "question": "Lifecycle judging compares which main measure?",
+    "options": [
+     "Number of colors offered in the range",
+     "Size of the advertisement for the product",
+     "Purchase price on the day of the sale",
+     "Years of service per material and energy"
+    ],
+    "answerIndex": 3,
+    "explanation": "Durability changes the real cost.",
+    "synthesis": "Synthesis: Papanek/Forty."
+   },
+   {
+    "question": "Repairability is highest when an object has what?",
+    "options": [
+     "Parts made only for one short model run",
+     "Standard fasteners and available spare parts",
+     "Hidden screws with no manual provided",
+     "Glued seams that break when opened up for the works discussed"
+    ],
+    "answerIndex": 1,
+    "explanation": "Opening without destruction enables repair.",
+    "sourceRefs": [
+     {
+      "source": "norman-2013",
+      "locator": "maintenance chapters"
+     }
+    ]
+   },
+   {
+    "question": "Ergonomic testing of a tool should record what?",
+    "options": [
+     "The price charged in the nearest shop",
+     "Only whether the tool looks modern enough",
+     "Grip, force, posture, and pain over time",
+     "The designer's stated intention for the tool"
+    ],
+    "answerIndex": 2,
+    "explanation": "Body fit is measurable in use.",
+    "sourceRefs": [
+     {
+      "source": "norman-2013",
+      "locator": "human-centered chapters"
+     }
+    ]
+   },
+   {
+    "question": "Injection molding most favors which kind of form?",
+    "options": [
+     "Hand-carved joints in solid timber pieces",
+     "Hammered surfaces in sheet metal work",
+     "Smooth repeated curves in plastic parts",
+     "Woven patterns in natural fiber cloth"
+    ],
+    "answerIndex": 2,
+    "explanation": "Process limits and enables form.",
+    "sourceRefs": [
+     {
+      "source": "raizman-2010",
+      "locator": "materials chapters"
+     }
+    ]
+   },
+   {
     "question": "A door that people always push the wrong way shows what?",
     "options": [
-     "A need for stronger users in the building in most cases",
-     "Proof that doors should never have handles as a general rule",
-     "A printing error in the building manual in this context",
+     "A printing error in the building manual",
+     "Proof that doors should never have handles",
+     "A need for stronger users in the building",
      "A design signal failure, not user stupidity"
     ],
     "answerIndex": 3,
@@ -1619,65 +3140,14 @@ export const SECTION_09_UNITS: ArtUnit[] = [
     ]
    },
    {
-    "question": "Injection molding most favors which kind of form?",
-    "options": [
-     "Hand-carved joints in solid timber pieces",
-     "Smooth repeated curves in plastic parts",
-     "Woven patterns in natural fiber cloth",
-     "Hammered surfaces in sheet metal work"
-    ],
-    "answerIndex": 1,
-    "explanation": "Process limits and enables form.",
-    "sourceRefs": [
-     {
-      "source": "raizman-2010",
-      "locator": "materials chapters"
-     }
-    ]
-   },
-   {
-    "question": "Ergonomic testing of a tool should record what?",
-    "options": [
-     "Only whether the tool looks modern enough",
-     "The price charged in the nearest shop",
-     "The designer's stated intention for the tool",
-     "Grip, force, posture, and pain over time"
-    ],
-    "answerIndex": 3,
-    "explanation": "Body fit is measurable in use.",
-    "sourceRefs": [
-     {
-      "source": "norman-2013",
-      "locator": "human-centered chapters"
-     }
-    ]
-   },
-   {
-    "question": "Repairability is highest when an object has what?",
-    "options": [
-     "Glued seams that break when opened up in most cases",
-     "Standard fasteners and available spare parts",
-     "Hidden screws with no manual provided as a general rule",
-     "Parts made only for one short model run in this context"
-    ],
-    "answerIndex": 1,
-    "explanation": "Opening without destruction enables repair.",
-    "sourceRefs": [
-     {
-      "source": "norman-2013",
-      "locator": "maintenance chapters"
-     }
-    ]
-   },
-   {
     "question": "Planned obsolescence is best described as what?",
     "options": [
-     "A law that all materials must follow",
+     "A business choice to force replacement",
      "A safety rule for electrical appliances",
-     "A craft tradition from guild workshops",
-     "A business choice to force replacement"
+     "A law that all materials must follow",
+     "A craft tradition from guild workshops"
     ],
-    "answerIndex": 3,
+    "answerIndex": 0,
     "explanation": "Failure or datedness can be designed in.",
     "sourceRefs": [
      {
@@ -1685,22 +3155,10 @@ export const SECTION_09_UNITS: ArtUnit[] = [
       "locator": "consumption chapters"
      }
     ]
-   },
-   {
-    "question": "Lifecycle judging compares which main measure?",
-    "options": [
-     "Purchase price on the day of the sale",
-     "Years of service per material and energy",
-     "Number of colors offered in the range",
-     "Size of the advertisement for the product"
-    ],
-    "answerIndex": 1,
-    "explanation": "Durability changes the real cost.",
-    "synthesis": "Synthesis: Papanek/Forty."
    }
   ],
   "practice": {
-   "prompt": "Choose a chair, kitchen tool, bag, or lamp you own. Photograph or sketch it from three sides (your own object only). Test grip, posture, force, and one likely repair. Write a 500-word evaluation covering form, manufacture, ergonomics, and lifecycle, ending with one redesign change and its tradeoff. No purchase needed.",
+   "prompt": "Choose a chair, kitchen tool, bag, or lamp you own. Photograph or sketch it from three sides (your own object only). Test grip, posture, and force on cool, unpowered, non-sharp examples, stopping at discomfort, and walk through one likely repair on paper only (inspection, not dismantling). Write a 500-word evaluation covering form, manufacture, ergonomics, and lifecycle, ending with one redesign change and its tradeoff. No purchase needed.",
    "rubric": [
     "Three views or sketches label parts, materials, and fasteners",
     "Ergonomic test records grip, force, posture, or pain with specifics",
@@ -1734,7 +3192,485 @@ export const SECTION_09_UNITS: ArtUnit[] = [
     "Slide: heading panel for Lifecycle, repair, and waste; say why this question matters for judging design or media.",
     "Slide: visual or diagram for lifecycle, repair, and waste; say: Papanek argued designers share responsibility for waste and harm, urging design for real needs rather than manufactured desire..",
     "Slide: visual or diagram for lifecycle, repair, and waste; say: Repairability depends on fasteners, spare parts, manuals, and whether opening the object destroys it..",
+    "Slide: Exploded drawing of a kettle with labeled handle, spout, body and fasteners — one object examined through four lenses in turn",
+    "Slide: Circular six-stage lifecycle diagram with a question mark at the replacement point — age, shared parts, and price can each mislead",
+    "Slide: Three labeled views of a chair with notes on grip, posture and fasteners — turn a test into checkable observations and a redesign tradeoff",
+    "Slide: Exploded drawing of a simple object with labeled parts — trace the path to a worn part to see whether repair is possible.",
+    "Slide: An object annotated part by part with form clues — infer manufacture from visible evidence and state how confident you are.",
+    "Slide: A chair paired with two questions, meaning and fit — match each claim to the kind of evidence that can settle it.",
     "Slide: visual or diagram for lifecycle, repair, and waste; say: Planned obsolescence, making goods fail or feel dated to force replacement, is a business choice, not a law of materials.."
+   ],
+   "deepScript": [
+    {
+     "beat": "Slide: heading panel for Form, use, and affordance; say why this question matters for judging design or media.",
+     "narration": "This lecture is about Product & Industrial Design. By the end, you should be able to do this: evaluate everyday objects for form, manufacture, ergonomics, and lifecycle. Everyday objects make promises. A chair promises support. A kettle promises a safe pour. Look at the image on screen: exploded generic kettle/chair drawing with labeled parts, fasteners, and repair points; no branded product photo; describe what you actually see before you interpret it. Where a work is still in copyright, we describe it and point you to its holder rather than reproducing it, and no substitute image should be mistaken for the work itself. Distinguish a surviving example from a typical one; survival is itself a filter, and it is rarely neutral.",
+     "slideTitle": "Product & Industrial Design",
+     "slideBullets": [
+      "Norman argues good design shows its use",
+      "What is an affordance in Norman's sense?",
+      "Form, use, and affordance"
+     ],
+     "sourceRefs": [
+      {
+       "source": "norman-2013",
+       "locator": "chapters on affordances and feedback"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: visual or diagram for form, use, and affordance; say: Norman argues good design shows its use.",
+     "narration": "Now to Form, use, and affordance. Norman argues good design shows its use: controls signal what they do, feedback confirms action, and errors are made hard or harmless. One check to keep in mind: Why is function-only judging incomplete? Objects also carry status, identity, memory, and taste in daily life. A phone promises that a thumb can reach what matters. Ask what a sceptic would demand next, and whether the material in this unit can supply it or honestly cannot. One more check to keep in mind: Durability changes the real cost.",
+     "slideTitle": "Form, use, and affordance",
+     "slideBullets": [
+      "Norman argues good design shows its use",
+      "Why is function-only judging incomplete?",
+      "Form, use, and affordance"
+     ],
+     "sourceRefs": [
+      {
+       "source": "norman-2013",
+       "locator": "chapters on affordances and feedback"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: visual or diagram for form, use, and affordance; say: Form follows use only partly.",
+     "narration": "Stay with Form, use, and affordance for a moment. Form follows use only partly: objects also signal status, identity, and taste, which Forty traces in the designed home. One check to keep in mind: How does manufacture shape form? Each process favors forms it can repeat reliably, such as molded curves or bent sheet. One more check to keep in mind: Norman treats repeated error as design evidence. Follow the object from maker to user, and mark where design decisions were actually taken, and by whom. Examples come from many regions: stools, lamps, bicycles, radios, kitchen tools, and seating made for homes, schools, and public space.",
+     "slideTitle": "Form, use, and affordance",
+     "slideBullets": [
+      "Form follows use only partly",
+      "How does manufacture shape form?",
+      "Form, use, and affordance"
+     ],
+     "sourceRefs": [
+      {
+       "source": "forty-1986",
+       "locator": "chapters on design and desire"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: visual or diagram for form, use, and affordance; say: Attfield shows ordinary objects carry memory and meaning in daily life, so judging only by function misses why people keep things..",
+     "narration": "The next step is Form, use, and affordance. Attfield shows ordinary objects carry memory and meaning in daily life, so judging only by function misses why people keep things. One check to keep in mind: What does ergonomics measure? Fit between object and body: grip, reach, posture, force, repetition. Product design is where those promises are kept or broken. Look at the image on screen: lifecycle loop from material to manufacture, use, repair, reuse, disposal, with cost points marked; describe what you actually see before you interpret it. Follow the money, the labour, and the maintenance, because all three leave traces that formal analysis alone will miss. Ask who made this, for whom, and under what constraint, since the answer changes what the evidence can prove.",
+     "slideTitle": "Form, use, and affordance",
+     "slideBullets": [
+      "Attfield shows ordinary objects carry memory and meaning in daily life",
+      "What does ergonomics measure?",
+      "Form, use, and affordance"
+     ],
+     "sourceRefs": [
+      {
+       "source": "attfield-2000",
+       "locator": "Form, use, and affordance"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: heading panel for Manufacture and materials; say why this question matters for judging design or media.",
+     "narration": "Turn to Form, use, and affordance and slow down. A handle, spout, or seat edge can be read as a hypothesis about a body; testing with real hands and bodies checks the hypothesis. One check to keep in mind: Why is average-body design a problem? It excludes children, elders, and disabled users who fall outside the average. Check the term against its opposite: if everything counts as an example, the term has stopped doing work. Notice what this leaves out, and whether the omission is a gap in the evidence or a choice made by the maker.",
+     "slideTitle": "Form, use, and affordance",
+     "slideBullets": [
+      "A handle, spout, or seat edge can be read as a",
+      "Why is average-body design a problem?",
+      "Form, use, and affordance"
+     ],
+     "sourceRefs": [
+      {
+       "source": "norman-2013",
+       "locator": "chapters on affordances and feedback"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: visual or diagram for manufacture and materials; say: Injection molding, sheet-metal bending, casting, and weaving each favor certain forms.",
+     "narration": "Now to Manufacture and materials. Standardization lowers cost and eases repair when parts are shared, but can also lock users into one maker's parts and chargers. One check to keep in mind: What makes an object repairable? Accessible fasteners, spare parts, manuals, and opening without destruction. Industrial design usually means objects made in quantity by machines, but the questions are older than factories. One more check to keep in mind: Process limits and enables form. Revisit the opening question with this point in hand, and see whether your first answer still stands. Test the claim at a different scale: what reads clearly from across the room may dissolve, or reverse, at arm's length.",
+     "slideTitle": "Manufacture and materials",
+     "slideBullets": [
+      "Standardization lowers cost and eases repair when parts are shared, but",
+      "What makes an object repairable?",
+      "Manufacture and materials"
+     ],
+     "sourceRefs": [
+      {
+       "source": "sparke-2013",
+       "locator": "chapters on mass production and consumption"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: visual or diagram for manufacture and materials; say: Standardization lowers cost and eases repair when parts are shared, but can also lock users into one maker's parts and chargers..",
+     "narration": "Stay with Manufacture and materials for a moment. Design traditions outside Europe and North America, from Japanese craft-industry to Indian and Brazilian modern design, adapted manufacture to local materials and markets. One check to keep in mind: What is planned obsolescence? Making goods fail or feel dated to force replacement, a business choice. Look at the edges and the back, not only the celebrated front; makers often reveal their priorities where they expect no audience. Some famous products cannot be photographed here for rights reasons, so diagrams and your own objects carry the practice.",
+     "slideTitle": "Manufacture and materials",
+     "slideBullets": [
+      "Design traditions outside Europe and North America, from Japanese craft-industry to",
+      "What is planned obsolescence?",
+      "Manufacture and materials"
+     ],
+     "sourceRefs": [
+      {
+       "source": "margolin-2015",
+       "locator": "vol.2, regional design chapters"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: visual or diagram for manufacture and materials; say: Design traditions outside Europe and North America, from Japanese craft-industry to Indian and Brazilian modern design, adapted manufacture to local m.",
+     "narration": "The next step is Manufacture and materials. Material choice is a lifecycle choice: extraction, energy, toxicity, durability, and disposal all follow from it. One check to keep in mind: Papanek's core claim? Designers share responsibility for waste and should design for real needs. Does the form fit the hand and body? Ask what reproduction changed: cost, reach, fidelity, and who gained or lost control of the image or the form. Keep the chronology straight here, because a cause that arrives after its supposed effect is not a cause at all.",
+     "slideTitle": "Manufacture and materials",
+     "slideBullets": [
+      "Material choice is a lifecycle choice",
+      "Papanek's core claim?",
+      "Manufacture and materials"
+     ],
+     "sourceRefs": [
+      {
+       "source": "papanek-1984",
+       "locator": "chapters on design responsibility"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: heading panel for Ergonomics and bodies; say why this question matters for judging design or media.",
+     "narration": "Turn to Ergonomics and bodies and slow down. Ergonomics measures fit between object and body: grip diameter, reach, posture, force, and repetition over time. One check to keep in mind: What is an affordance in Norman's sense? A signal in the object showing what action it allows, such as a handle inviting grip. One more check to keep in mind: Body fit is measurable in use. Hold that claim up against the example in front of you, and name the exact feature that supports it before you move on. Name the material and the process before you name the style; style labels explain less than they appear to.",
+     "slideTitle": "Ergonomics and bodies",
+     "slideBullets": [
+      "Ergonomics measures fit between object and body",
+      "What is an affordance in Norman's sense?",
+      "Ergonomics and bodies"
+     ],
+     "sourceRefs": [
+      {
+       "source": "norman-2013",
+       "locator": "chapters on human-centered design"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: visual or diagram for ergonomics and bodies; say: Ergonomics measures fit between object and body.",
+     "narration": "Now to Ergonomics and bodies. Designing for an average body excludes many people; adjustable ranges and varied sizes serve children, elders, and disabled users better. Does it show how to use it? The useful question is not whether this sounds plausible, but what you would expect to see if it were true, and what would count against it. If two explanations fit the same evidence, prefer the one that also explains the awkward detail, not only the obvious one.",
+     "slideTitle": "Ergonomics and bodies",
+     "slideBullets": [
+      "Designing for an average body excludes many people",
+      "Why is function-only judging incomplete?",
+      "Ergonomics and bodies"
+     ],
+     "sourceRefs": [
+      {
+       "source": "norman-2013",
+       "locator": "chapters on affordances and feedback"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: visual or diagram for ergonomics and bodies; say: Designing for an average body excludes many people.",
+     "narration": "Stay with Ergonomics and bodies for a moment. Kitchen tools, seating, and bicycles show regional body practices: floor seating, squatting, carrying, and cycling postures differ by place. Compare this with the previous point: the contrast, not either point alone, is what sharpens your judgement here. Bring a kitchen tool or chair you already own.",
+     "slideTitle": "Ergonomics and bodies",
+     "slideBullets": [
+      "Kitchen tools, seating, and bicycles show regional body practices",
+      "How does manufacture shape form?",
+      "Ergonomics and bodies"
+     ],
+     "sourceRefs": [
+      {
+       "source": "margolin-2015",
+       "locator": "vol.1-2, everyday object chapters"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: visual or diagram for ergonomics and bodies; say: Kitchen tools, seating, and bicycles show regional body practices.",
+     "narration": "The next step is Lifecycle, repair, and waste. Papanek argued designers share responsibility for waste and harm, urging design for real needs rather than manufactured desire. Can it be made, repaired, and taken apart? One more check to keep in mind: Opening without destruction enables repair. Say it back in plain words, without the technical term, and check that the meaning survives the translation. Watch how the parts are joined, literally or figuratively, since joins are where intentions meet resistance.",
+     "slideTitle": "Lifecycle, repair, and waste",
+     "slideBullets": [
+      "Papanek argued designers share responsibility for waste and harm, urging design",
+      "What does ergonomics measure?",
+      "Lifecycle, repair, and waste"
+     ],
+     "sourceRefs": [
+      {
+       "source": "papanek-1984",
+       "locator": "Lifecycle, repair, and waste"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: heading panel for Lifecycle, repair, and waste; say why this question matters for judging design or media.",
+     "narration": "Turn to Lifecycle, repair, and waste and slow down. Repairability depends on fasteners, spare parts, manuals, and whether opening the object destroys it. Separate the designed thing from its photograph or advertisement, which is a second design with its own intentions. Consider the audience this was made for, and what that audience already knew, feared, or wanted to be told.",
+     "slideTitle": "Lifecycle, repair, and waste",
+     "slideBullets": [
+      "Repairability depends on fasteners, spare parts, manuals, and whether opening the",
+      "Why is average-body design a problem?",
+      "Lifecycle, repair, and waste"
+     ],
+     "sourceRefs": [
+      {
+       "source": "norman-2013",
+       "locator": "chapters on design for maintenance (revised ed.)"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: visual or diagram for lifecycle, repair, and waste; say: Papanek argued designers share responsibility for waste and harm, urging design for real needs rather than manufactured desire..",
+     "narration": "Now to Lifecycle, repair, and waste. Planned obsolescence, making goods fail or feel dated to force replacement, is a business choice, not a law of materials. What happens when it breaks or is thrown away? Look for the boundary case, the example that nearly breaks the rule, because that is where the rule shows what it really covers.",
+     "slideTitle": "Lifecycle, repair, and waste",
+     "slideBullets": [
+      "Planned obsolescence, making goods fail or feel dated to force replacement",
+      "What makes an object repairable?",
+      "Lifecycle, repair, and waste"
+     ],
+     "sourceRefs": [
+      {
+       "source": "forty-1986",
+       "locator": "chapters on consumption and replacement"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: visual or diagram for lifecycle, repair, and waste; say: Repairability depends on fasteners, spare parts, manuals, and whether opening the object destroys it..",
+     "narration": "Stay with Lifecycle, repair, and waste for a moment. Lifecycle judgment compares years of service per material and energy cost, not purchase price alone. One more check to keep in mind: Failure or datedness can be designed in. Separate what is observed from what is inferred; the observation can be checked by anyone, while the inference has to earn its keep.",
+     "slideTitle": "Lifecycle, repair, and waste",
+     "slideBullets": [
+      "Lifecycle judgment compares years of service per material and energy cost",
+      "What is planned obsolescence?",
+      "Lifecycle, repair, and waste"
+     ],
+     "sourceRefs": [
+      {
+       "source": "norman-2013",
+       "locator": "chapters on affordances and feedback"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Exploded drawing of a kettle with labeled handle, spout, body and fasteners — one object examined through four lenses in turn",
+     "narration": "Take a kettle and walk it through the four lenses in order. Start with what it tells you before you touch it. Does the handle look like the place to hold? Does the spout make the pouring direction obvious? Then fill it with cold water and pour. Notice your wrist, the strength your fingers need, and whether the water goes where you meant. Next, look for signs of making. A form that repeats easily in a mold or a bent sheet tells you something about the process behind it, but say only what the evidence shows. Last, picture it as an exploded drawing. Which parts could come away? Which fastener would you need to undo, and could you do that without breaking the body? One small object has now given you four separate judgments, and they may well disagree.",
+     "slideTitle": "A kettle, four ways",
+     "slideBullets": [
+      "Read handle and spout before touching",
+      "Pour to test wrist, force, and control",
+      "Check process clues and whether parts separate"
+     ],
+     "sourceRefs": [
+      {
+       "source": "norman-2013",
+       "locator": "chapters on affordances and feedback"
+      },
+      {
+       "source": "raizman-2010",
+       "locator": "chapters on industrial materials and processes"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Circular six-stage lifecycle diagram with a question mark at the replacement point — age, shared parts, and price can each mislead",
+     "narration": "Some calls are less obvious than they look. Imagine a device stops working, or simply starts to look old. That alone does not prove planned obsolescence. The term points to a business choice to force replacement, so you need evidence of a choice. Clues might include a casing that cannot be opened, missing spare parts, or a restyle that makes last year's model feel tired. None settles it alone. Shared parts raise a similar puzzle. A common fitting can keep an object alive for years. A fitting that only one maker sells can trap its owner. Ask who else can supply the part. Price misleads too. The cheaper purchase may cost more in material and energy if you must buy it again and again. Count years of service before you decide.",
+     "slideTitle": "Broken, dated, or designed to fail?",
+     "slideBullets": [
+      "Failure alone does not prove planned obsolescence",
+      "Ask who else can supply the part",
+      "Weigh years of service against price"
+     ],
+     "sourceRefs": [
+      {
+       "source": "forty-1986",
+       "locator": "chapters on consumption and replacement"
+      },
+      {
+       "source": "papanek-1984",
+       "locator": "chapters on design responsibility"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Three labeled views of a chair with notes on grip, posture and fasteners — turn a test into checkable observations and a redesign tradeoff",
+     "narration": "When you test your own chair, bag, or lamp, record what happens in words someone else could check. Comfortable is a verdict. A seat edge pressing behind the knees after a while is an observation. Try it in the posture you really use, and if another willing person differs in size or reach, their experience can show what your body hides. For repair, stop before you destroy anything; finding that it will not open is already a result. Then end with one redesign change and its tradeoff. A thicker handle might ease the grip, yet use more material or crowd a small hand.",
+     "slideTitle": "Observations beat verdicts",
+     "slideBullets": [
+      "Describe pressure and force, not just comfort",
+      "Other bodies can reveal hidden problems",
+      "Pair one redesign change with its cost"
+     ],
+     "sourceRefs": [
+      {
+       "source": "norman-2013",
+       "locator": "human variation"
+      },
+      {
+       "source": "norman-2013",
+       "locator": "maintenance chapters"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Exploded drawing of a simple object with labeled parts — trace the path to a worn part to see whether repair is possible.",
+     "narration": "Picture the exploded drawing of a simple object, every labeled part pulled away from its neighbors. Read it as a set of repair questions. Which piece is likely to wear first? To reach it, what has to come off, and are those joints held by fasteners you could undo and close again? If opening one part would destroy another, repair stops there, however sturdy the rest may be. Then ask about shared parts. A standard piece may be easy to replace, while a part tied to one maker leaves you waiting on that maker. The drawing shows how things come apart, not whether spares exist.",
+     "slideTitle": "Tracing the path to a worn part",
+     "slideBullets": [
+      "Find the piece likely to wear first",
+      "Check fasteners reopen without destroying parts",
+      "A drawing cannot confirm spares exist"
+     ],
+     "sourceRefs": [
+      {
+       "source": "norman-2013",
+       "locator": "chapters on design for maintenance (revised ed.)"
+      },
+      {
+       "source": "raizman-2010",
+       "locator": "chapters on industrial materials and processes"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: An object annotated part by part with form clues — infer manufacture from visible evidence and state how confident you are.",
+     "narration": "For the manufacture part of your evaluation, resist naming a process from memory of how such things are usually made. Start with the form in your hand. Smooth, flowing curves in one piece may suggest molding. Flat faces that turn along crisp folds may point to bent sheet. Interlaced strands point to weaving. Write the clue first, then the process you infer, then how sure you are. Two parts of one object may tell different stories, so judge each part. Where the evidence runs out, say so plainly.",
+     "slideTitle": "Arguing a process from its clues",
+     "slideBullets": [
+      "Record the clue before naming the process",
+      "Judge each part of the object separately",
+      "State your confidence and any gaps"
+     ],
+     "sourceRefs": [
+      {
+       "source": "raizman-2010",
+       "locator": "materials chapters"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: A chair paired with two questions, meaning and fit — match each claim to the kind of evidence that can settle it.",
+     "narration": "Suppose you claim that a chair matters to its owner even though its seat is awkward. Different sources settle different halves of that. Norman's discussions of human-centered design and error help you treat the awkwardness as a design signal rather than the sitter's fault. Attfield's material on domestic objects supports asking what memory and meaning the thing carries. Neither one can tell you what this owner feels, or where this seat presses. For that you need the owner's own account and a test with a real body. A mismatch would be citing a general argument as proof about one particular chair.",
+     "slideTitle": "A loved chair that sits badly",
+     "slideBullets": [
+      "Awkwardness signals design, not sitter failure",
+      "Meaning and fit need different evidence",
+      "General arguments cannot prove one chair's case"
+     ],
+     "sourceRefs": [
+      {
+       "source": "attfield-2000",
+       "locator": "introduction and domestic object chapters"
+      },
+      {
+       "source": "norman-2013",
+       "locator": "chapter on error"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: visual or diagram for lifecycle, repair, and waste; say: Planned obsolescence, making goods fail or feel dated to force replacement, is a business choice, not a law of materials..",
+     "narration": "Bring the threads together before you practise. A beautiful object that hurts the wrist, hides its controls, or cannot be repaired has failed at part of its job. A plain object that fits the body, lasts for years, and can be fixed may be excellent design. This unit gives you ways to judge. Your practice task is this: choose a chair, kitchen tool, bag, or lamp you own. Photograph or sketch it from three sides (your own object only). Test grip, posture, and force on cool, unpowered, non-sharp examples, stopping at discomfort, and walk through one likely repair on paper only (inspection, not dismantling). Write a 500-word evaluation covering form, manufacture, ergonomics, and lifecycle, ending with one redesign change and its tradeoff. No purchase needed. Judge the attempt against these tests: three views or sketches label parts, materials, and fasteners; ergonomic test records grip, force, posture, or pain with specifics; manufacture process is identified from visible evidence. Finish by stating, in one sentence, what evidence would change your judgement; that sentence is the difference between an opinion and an argument.",
+     "slideTitle": "Practice and judgement",
+     "slideBullets": [
+      "Choose a chair, kitchen tool, bag, or lamp you own. Photograph",
+      "Papanek's core claim?",
+      "Practice and judgement"
+     ],
+     "sourceRefs": [
+      {
+       "source": "norman-2013",
+       "locator": "chapters on affordances and feedback"
+      }
+     ]
+    }
+   ],
+   "shortScript": [
+    {
+     "beat": "Slide: Exploded views show whether repair is possible. Say the unit outcome in plain words: Evaluate everyday objects for form, manufacture, ergonomics, and lifecycle.",
+     "narration": "In short, this unit asks you to do one thing well: evaluate everyday objects for form, manufacture, ergonomics, and lifecycle. Everyday objects make promises. A chair promises support. A kettle promises a safe pour. Where a work is still in copyright, we describe it and point you to its holder rather than reproducing it, and no substitute image should be mistaken for the work itself.",
+     "slideTitle": "Product & Industrial Design",
+     "slideBullets": [
+      "Norman argues good design shows its use",
+      "What is an affordance in Norman's sense?",
+      "Form, use, and affordance"
+     ],
+     "sourceRefs": [
+      {
+       "source": "norman-2013",
+       "locator": "chapters on affordances and feedback"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: diagram for form, use, and affordance; say the key distinction and one regional example.",
+     "narration": "First, Form, use, and affordance. Norman argues good design shows its use: controls signal what they do, feedback confirms action, and errors are made hard or harmless. Form follows use only partly: objects also signal status, identity, and taste, which Forty traces in the designed home. One check to keep in mind: What is an affordance in Norman's sense? A signal in the object showing what action it allows, such as a handle inviting grip. A phone promises that a thumb can reach what matters. Ask what reproduction changed: cost, reach, fidelity, and who gained or lost control of the image or the form. Industrial design usually means objects made in quantity by machines, but the questions are older than factories. Does the form fit the hand and body? Does it show how to use it? Can it be made, repaired, and taken apart?",
+     "slideTitle": "Form, use, and affordance",
+     "slideBullets": [
+      "Norman argues good design shows its use",
+      "What is an affordance in Norman's sense?",
+      "Form, use, and affordance"
+     ],
+     "sourceRefs": [
+      {
+       "source": "norman-2013",
+       "locator": "chapters on affordances and feedback"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: diagram for manufacture and materials; say the key distinction and one regional example.",
+     "narration": "Next, Manufacture and materials. Injection molding, sheet-metal bending, casting, and weaving each favor certain forms; designers draw what a process can repeat reliably. Standardization lowers cost and eases repair when parts are shared, but can also lock users into one maker's parts and chargers. One check to keep in mind: Why is function-only judging incomplete? Objects also carry status, identity, memory, and taste in daily life. Hold that claim up against the example in front of you, and name the exact feature that supports it before you move on. Look at the image on screen: lifecycle loop from material to manufacture, use, repair, reuse, disposal, with cost points marked; describe what you actually see before you interpret it. Look at the image on screen: exploded generic kettle/chair drawing with labeled parts, fasteners, and repair points; no branded product photo; describe what you actually see before you interpret it. Look for the boundary case, the example that nearly breaks the rule, because that is where the rule shows what it really covers. Ask who made this, for whom, and under what constraint, since the answer changes what the evidence can prove.",
+     "slideTitle": "Manufacture and materials",
+     "slideBullets": [
+      "Injection molding, sheet-metal bending, casting, and weaving each favor certain forms",
+      "Why is function-only judging incomplete?",
+      "Manufacture and materials"
+     ],
+     "sourceRefs": [
+      {
+       "source": "raizman-2010",
+       "locator": "chapters on industrial materials and processes"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: diagram for ergonomics and bodies; say the key distinction and one regional example.",
+     "narration": "Next, Ergonomics and bodies. Ergonomics measures fit between object and body: grip diameter, reach, posture, force, and repetition over time. Designing for an average body excludes many people; adjustable ranges and varied sizes serve children, elders, and disabled users better. One check to keep in mind: How does manufacture shape form? Each process favors forms it can repeat reliably, such as molded curves or bent sheet. Product design is where those promises are kept or broken. The useful question is not whether this sounds plausible, but what you would expect to see if it were true, and what would count against it. Say it back in plain words, without the technical term, and check that the meaning survives the translation. Separate the designed thing from its photograph or advertisement, which is a second design with its own intentions. Separate what is observed from what is inferred; the observation can be checked by anyone, while the inference has to earn its keep.",
+     "slideTitle": "Ergonomics and bodies",
+     "slideBullets": [
+      "Ergonomics measures fit between object and body",
+      "How does manufacture shape form?",
+      "Ergonomics and bodies"
+     ],
+     "sourceRefs": [
+      {
+       "source": "norman-2013",
+       "locator": "chapters on human-centered design"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: diagram for lifecycle, repair, and waste; say the key distinction and one regional example.",
+     "narration": "Next, Lifecycle, repair, and waste. Papanek argued designers share responsibility for waste and harm, urging design for real needs rather than manufactured desire. Repairability depends on fasteners, spare parts, manuals, and whether opening the object destroys it. One check to keep in mind: What does ergonomics measure? Fit between object and body: grip, reach, posture, force, repetition. Compare this with the previous point: the contrast, not either point alone, is what sharpens your judgement here. One more check to keep in mind: Process limits and enables form. One more check to keep in mind: Body fit is measurable in use. One more check to keep in mind: Opening without destruction enables repair. One more check to keep in mind: Failure or datedness can be designed in.",
+     "slideTitle": "Lifecycle, repair, and waste",
+     "slideBullets": [
+      "Papanek argued designers share responsibility for waste and harm, urging design",
+      "What does ergonomics measure?",
+      "Lifecycle, repair, and waste"
+     ],
+     "sourceRefs": [
+      {
+       "source": "papanek-1984",
+       "locator": "Lifecycle, repair, and waste"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: practice brief; say the no-added-cost task, consent or rights rule, and rubric.",
+     "narration": "Close with practice, not with summary alone. Your task: choose a chair, kitchen tool, bag, or lamp you own. Photograph or sketch it from three sides (your own object only). Test grip, posture, and force on cool, unpowered, non-sharp examples, stopping at discomfort, and walk through one likely repair on paper only (inspection, not dismantling). Write a 500-word evaluation covering form, manufacture, ergonomics, and lifecycle, ending with one redesign change and its tradeoff. No purchase needed. Check yourself against this standard: three views or sketches label parts, materials, and fasteners; ergonomic test records grip, force, posture, or pain with specifics. One last check to keep in mind: Norman treats repeated error as design evidence. If you can explain the unit to a friend in plain words, and say what evidence would change your mind, the short version has done its job.",
+     "slideTitle": "Practice and judgement",
+     "slideBullets": [
+      "Choose a chair, kitchen tool, bag, or lamp you own. Photograph",
+      "Papanek's core claim?",
+      "Practice and judgement"
+     ],
+     "sourceRefs": [
+      {
+       "source": "norman-2013",
+       "locator": "chapters on affordances and feedback"
+      }
+     ]
+    }
    ]
   },
   "coverage": [
@@ -1743,7 +3679,7 @@ export const SECTION_09_UNITS: ArtUnit[] = [
     "assessedBy": [
      "card:0",
      "card:1",
-     "quiz:0",
+     "quiz:4",
      "practice"
     ]
    },
@@ -1752,7 +3688,7 @@ export const SECTION_09_UNITS: ArtUnit[] = [
     "assessedBy": [
      "card:2",
      "card:3",
-     "quiz:1"
+     "quiz:3"
     ]
    },
    {
@@ -1768,7 +3704,7 @@ export const SECTION_09_UNITS: ArtUnit[] = [
     "assessedBy": [
      "card:6",
      "card:7",
-     "quiz:3",
+     "quiz:1",
      "practice"
     ]
    }
@@ -1784,7 +3720,7 @@ export const SECTION_09_UNITS: ArtUnit[] = [
    "design-before-industry"
   ],
   "outcome": "Analyze cloth, dress, and adornment as designed systems with regional techniques.",
-  "entry": "Cloth is design you can wear, carry, sit on, and wrap a child in. Before it is fashion, it is fiber, thread, and structure. Cotton, wool, silk, linen, and bast fibers behave differently in heat, rain, and wear. Weaving, knitting, felting, and braiding turn thread into surfaces with different stretch and strength. Pattern can be woven in, printed on, embroidered over, or built from strips joined together. Dress then shapes cloth to bodies and occasions. A wrapped garment, a tailored coat, and a draped sari solve fit in different ways. Adornment, from beads to metalwork to hairstyles, adds meaning: age, status, marriage, mourning, faith, or belonging. None of this is mere decoration added after the real design. The pattern, cut, and ornament are the design, carrying skill and identity. This unit follows cloth across regions: Andean woven structures, West African strip cloth and indigo dyeing, South Asian cotton and silk traditions, East Asian silk and resist dyeing, Pacific barkcloth, and European tailoring and industrial fashion. You will learn to read a textile by its structure first, then its pattern, then its use. Handle cloth you already own. Turn it over. The back often tells the truth about how the front was made.",
+  "entry": "Cloth is design you can wear, carry, sit on, and wrap a child in. Before it is fashion, it is fiber, thread, and structure. Cotton, wool, silk, linen, and bast fibers behave differently in heat, rain, and wear. Weaving, knitting, and braiding turn thread or yarn into surfaces with different stretch and strength, while felting mats loose fibers directly into a surface without thread. Pattern can be woven in, printed on, embroidered over, or built from strips joined together. Dress then shapes cloth to bodies and occasions. A wrapped garment, a tailored coat, and a draped sari solve fit in different ways. Adornment, from beads to metalwork to hairstyles, adds meaning: age, status, marriage, mourning, faith, or belonging. None of this is mere decoration added after the real design. The pattern, cut, and ornament are the design, carrying skill and identity. This unit follows cloth across regions: Andean woven structures, West African strip cloth and indigo dyeing, South Asian cotton and silk traditions, East Asian silk and resist dyeing, Pacific barkcloth, and European tailoring and industrial fashion. You will learn to read a textile by its structure first, then its pattern, then its use. Handle cloth you already own. Turn it over. The back often tells the truth about how the front was made.",
   "study": [
    {
     "heading": "Fiber, thread, structure",
@@ -2049,31 +3985,31 @@ export const SECTION_09_UNITS: ArtUnit[] = [
   ],
   "quiz": [
    {
-    "question": "The back of a textile is most useful for checking what?",
+    "question": "Industrial cloth production brought which paired effects?",
     "options": [
-     "How the pattern was actually made",
-     "Which shop sold the cloth most recently",
-     "What season the garment was designed for",
-     "How much the finished garment now costs"
+     "Higher prices and shorter working hours",
+     "Cheaper cloth and heavy labor costs",
+     "An end to dyeing and pattern in cloth",
+     "No change in wardrobes or trade patterns"
     ],
-    "answerIndex": 0,
-    "explanation": "Structure and surface pattern differ on the reverse.",
+    "answerIndex": 1,
+    "explanation": "Cost fell while human costs rose.",
     "sourceRefs": [
      {
-      "source": "harris-2010",
-      "locator": "pattern chapters"
+      "source": "margolin-2015",
+      "locator": "vol.2 textile industry"
      }
     ]
    },
    {
     "question": "Strip cloth bands mainly result from which constraint?",
     "options": [
-     "A rule that cloth must never be dyed in most cases",
-     "The use of bark instead of woven thread as a general rule",
-     "Narrow loom width joined into larger cloth",
-     "Tailoring cloth to a measured body shape in this context"
+     "Tailoring cloth to a measured body shape",
+     "A rule that cloth must never be dyed",
+     "The use of bark instead of woven thread",
+     "Narrow loom width joined into larger cloth"
     ],
-    "answerIndex": 2,
+    "answerIndex": 3,
     "explanation": "Loom width becomes visible rhythm.",
     "sourceRefs": [
      {
@@ -2083,29 +4019,12 @@ export const SECTION_09_UNITS: ArtUnit[] = [
     ]
    },
    {
-    "question": "A motif's meaning should be established by what?",
-    "options": [
-     "Community-sourced evidence about that cloth",
-     "Guessing from its shape and bright colors in most cases",
-     "Comparing it with European heraldic symbols as a general rule",
-     "Asking whether it looks old or new today in this context"
-    ],
-    "answerIndex": 0,
-    "explanation": "Meanings are specific, not universal.",
-    "sourceRefs": [
-     {
-      "source": "gordon-2011",
-      "locator": "meaning chapters"
-     }
-    ]
-   },
-   {
     "question": "Seasonal fashion change is best described how?",
     "options": [
-     "Present in every dress tradition worldwide in most cases",
-     "Required by the properties of cotton fiber as a general rule",
+     "Invented by guilds to protect cloth quality",
+     "Required by the properties of cotton fiber",
      "Historically specific, not a universal rule",
-     "Invented by guilds to protect cloth quality in this context"
+     "Present in every dress tradition worldwide"
     ],
     "answerIndex": 2,
     "explanation": "Continuity and heirloom cloth were often valued.",
@@ -2117,31 +4036,48 @@ export const SECTION_09_UNITS: ArtUnit[] = [
     ]
    },
    {
-    "question": "Industrial cloth production brought which paired effects?",
+    "question": "The back of a textile is most useful for checking what?",
     "options": [
-     "Cheaper cloth and heavy labor costs",
-     "Higher prices and shorter working hours",
-     "No change in wardrobes or trade patterns",
-     "An end to dyeing and pattern in cloth"
+     "What season the garment was designed for",
+     "How the pattern was actually made as the main point",
+     "Which shop sold the cloth most recently in this account",
+     "How much the finished garment now costs"
     ],
-    "answerIndex": 0,
-    "explanation": "Cost fell while human costs rose.",
+    "answerIndex": 1,
+    "explanation": "Structure and surface pattern differ on the reverse.",
     "sourceRefs": [
      {
-      "source": "margolin-2015",
-      "locator": "vol.2 textile industry"
+      "source": "harris-2010",
+      "locator": "pattern chapters"
+     }
+    ]
+   },
+   {
+    "question": "A motif's meaning should be established by what?",
+    "options": [
+     "Guessing from its shape and bright colors",
+     "Comparing it with European heraldic symbols",
+     "Asking whether it looks old or new today",
+     "Community-sourced evidence about that cloth"
+    ],
+    "answerIndex": 3,
+    "explanation": "Meanings are specific, not universal.",
+    "sourceRefs": [
+     {
+      "source": "gordon-2011",
+      "locator": "meaning chapters"
      }
     ]
    },
    {
     "question": "Judging a garment well includes which set of checks?",
     "options": [
-     "Brand, season, and celebrity wearer only in most cases",
-     "Silhouette alone, ignoring cloth structure as a general rule",
      "Fiber, seams, repair, and labor conditions",
-     "Price alone, as proof of lasting quality in this context"
+     "Silhouette alone, ignoring cloth structure",
+     "Price alone, as proof of lasting quality",
+     "Brand, season, and celebrity wearer only"
     ],
-    "answerIndex": 2,
+    "answerIndex": 0,
     "explanation": "Design includes making and use, not only look.",
     "synthesis": "Synthesis: Fletcher/Harris."
    }
@@ -2181,7 +4117,481 @@ export const SECTION_09_UNITS: ArtUnit[] = [
     "Slide: heading panel for Industry, labor, and sustainability; say why this question matters for judging design or media.",
     "Slide: visual or diagram for industry, labor, and sustainability; say: Industrial spinning and weaving cut cloth cost and expanded wardrobes, while factory labor conditions and colonial cotton supply imposed heavy human c.",
     "Slide: visual or diagram for industry, labor, and sustainability; say: Fast fashion shortens garment life through low durability and rapid style turnover, increasing waste and labor pressure..",
+    "Slide: Three thread-grid diagrams beside a cloth turned to show its back — trace structure first, then pattern, then use",
+    "Slide: A woven textile with a repeated motif marked as observed, and its meaning marked as needing a community source — looking has limits",
+    "Slide: Two body outlines comparing a cut shirt with a wrapped blanket, seams and unknowns labeled — compare two owned items with the same questions",
+    "Slide: Three body outlines with different cloth arrangements — locate where each garment's fit comes from, layer by layer.",
+    "Slide: Thread-grid diagram beside a banded cloth — distinguish joined strips from color bands before suggesting any origin.",
+    "Slide: A shirt with seams and label marked beside the words fast fashion — test a general argument against one garment's evidence.",
     "Slide: visual or diagram for industry, labor, and sustainability; say: Repair, alteration, and secondhand circulation extend cloth life and were normal practice long before sustainability language.."
+   ],
+   "deepScript": [
+    {
+     "beat": "Slide: heading panel for Fiber, thread, structure; say why this question matters for judging design or media.",
+     "narration": "This lecture is about Textile, Fashion & Adornment as Design. By the end, you should be able to do this: analyze cloth, dress, and adornment as designed systems with regional techniques. Cloth is design you can wear, carry, sit on, and wrap a child in. Before it is fashion, it is fiber, thread, and structure. Cotton, wool, silk, linen, and bast fibers behave differently in heat, rain, and wear. Look at the image on screen: plain weave, twill, and strip-cloth joins drawn as thread grids; describe what you actually see before you interpret it. Where a work is still in copyright, we describe it and point you to its holder rather than reproducing it, and no substitute image should be mistaken for the work itself. The useful question is not whether this sounds plausible, but what you would expect to see if it were true, and what would count against it.",
+     "slideTitle": "Textile, Fashion & Adornment as Design",
+     "slideBullets": [
+      "Fiber properties govern use",
+      "How does fiber choice affect use?",
+      "Fiber, thread, structure"
+     ],
+     "sourceRefs": [
+      {
+       "source": "harris-2010",
+       "locator": "fiber and technique chapters"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: visual or diagram for fiber, thread, structure; say: Fiber properties govern use.",
+     "narration": "Now to Fiber, thread, structure. Fiber properties govern use: wool insulates and felts, cotton breathes and dyes well, silk is strong and smooth, bast fibers are tough and cool. Keep one term precise: Name three weave structures. — Plain weave, twill, and satin, plus tapestry and supplementary weft. Weaving, knitting, and braiding turn thread or yarn into surfaces with different stretch and strength, while felting mats loose fibers directly into a surface without thread. Compare this with the previous point: the contrast, not either point alone, is what sharpens your judgement here. One more check to keep in mind: Design includes making and use, not only look.",
+     "slideTitle": "Fiber, thread, structure",
+     "slideBullets": [
+      "Fiber properties govern use",
+      "Name three weave structures",
+      "Fiber, thread, structure"
+     ],
+     "sourceRefs": [
+      {
+       "source": "harris-2010",
+       "locator": "fiber and technique chapters"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: visual or diagram for fiber, thread, structure; say: Plain weave, twill, satin, tapestry, and supplementary-weft structures create different surfaces and pattern possibilities from the same threads..",
+     "narration": "Stay with Fiber, thread, structure for a moment. Plain weave, twill, satin, tapestry, and supplementary-weft structures create different surfaces and pattern possibilities from the same threads. One check to keep in mind: Why is West African strip cloth banded? Narrow woven strips are joined, turning loom width into design rhythm. One more check to keep in mind: Structure and surface pattern differ on the reverse. Follow the object from maker to user, and mark where design decisions were actually taken, and by whom. Turn it over.",
+     "slideTitle": "Fiber, thread, structure",
+     "slideBullets": [
+      "Plain weave, twill, satin, tapestry, and supplementary-weft structures create different surfaces",
+      "Why is West African strip cloth banded?",
+      "Fiber, thread, structure"
+     ],
+     "sourceRefs": [
+      {
+       "source": "harris-2010",
+       "locator": "weave structure chapters"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: visual or diagram for fiber, thread, structure; say: Strip cloth woven in narrow bands and joined, as in West African traditions, turns loom width into a visible design rhythm..",
+     "narration": "The next step is Fiber, thread, structure. Strip cloth woven in narrow bands and joined, as in West African traditions, turns loom width into a visible design rhythm. One check to keep in mind: What is barkcloth? Beaten bark fiber cloth, not woven, in Pacific traditions. Pattern can be woven in, printed on, embroidered over, or built from strips joined together. Look at the image on screen: wrapped vs draped vs tailored fit as generic body outlines with cloth lines; no fashion photography; describe what you actually see before you interpret it. Say it back in plain words, without the technical term, and check that the meaning survives the translation. Consider the audience this was made for, and what that audience already knew, feared, or wanted to be told.",
+     "slideTitle": "Fiber, thread, structure",
+     "slideBullets": [
+      "Strip cloth woven in narrow bands and joined, as in West",
+      "What is barkcloth?",
+      "Fiber, thread, structure"
+     ],
+     "sourceRefs": [
+      {
+       "source": "gordon-2011",
+       "locator": "chapters on African textiles"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: heading panel for Pattern, dye, and meaning; say why this question matters for judging design or media.",
+     "narration": "Turn to Fiber, thread, structure and slow down. Barkcloth in Pacific traditions is beaten, not woven, reminding readers that cloth need not come from a loom. One check to keep in mind: How can you tell pattern type? Check the back: woven-in, printed, embroidered, and resist patterns differ there. Look for the boundary case, the example that nearly breaks the rule, because that is where the rule shows what it really covers. Distinguish a surviving example from a typical one; survival is itself a filter, and it is rarely neutral.",
+     "slideTitle": "Fiber, thread, structure",
+     "slideBullets": [
+      "Barkcloth in Pacific traditions is beaten, not woven, reminding readers that",
+      "How can you tell pattern type?",
+      "Fiber, thread, structure"
+     ],
+     "sourceRefs": [
+      {
+       "source": "harris-2010",
+       "locator": "chapters on non-woven cloth"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: visual or diagram for pattern, dye, and meaning; say: Pattern may be structural (woven in), surface (printed or embroidered), or resist-dyed, and the back of the cloth reveals which..",
+     "narration": "Now to Pattern, dye, and meaning. Indigo, madder, cochineal, and synthetic dyes each carry trade histories; dye choice linked regions long before industrial fashion. One check to keep in mind: Why must motif meanings be sourced? Meanings are community-specific and cannot be guessed from appearance. Dress then shapes cloth to bodies and occasions. One more check to keep in mind: Loom width becomes visible rhythm. Separate what is observed from what is inferred; the observation can be checked by anyone, while the inference has to earn its keep. Ask what a sceptic would demand next, and whether the material in this unit can supply it or honestly cannot.",
+     "slideTitle": "Pattern, dye, and meaning",
+     "slideBullets": [
+      "Indigo, madder, cochineal, and synthetic dyes each carry trade histories",
+      "Why must motif meanings be sourced?",
+      "Pattern, dye, and meaning"
+     ],
+     "sourceRefs": [
+      {
+       "source": "gordon-2011",
+       "locator": "dye chapters"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: visual or diagram for pattern, dye, and meaning; say: Indigo, madder, cochineal, and synthetic dyes each carry trade histories.",
+     "narration": "Stay with Pattern, dye, and meaning for a moment. Motifs can encode lineage, proverb, protection, or place, but meanings are specific to communities and must be sourced, not guessed from appearance. One check to keep in mind: Wrapped versus tailored fit? Wrapping adjusts cloth to the body; tailoring cuts cloth to measured shape. Ask who made this, for whom, and under what constraint, since the answer changes what the evidence can prove. The back often tells the truth about how the front was made.",
+     "slideTitle": "Pattern, dye, and meaning",
+     "slideBullets": [
+      "Motifs can encode lineage, proverb, protection, or place, but meanings are",
+      "Wrapped versus tailored fit?",
+      "Pattern, dye, and meaning"
+     ],
+     "sourceRefs": [
+      {
+       "source": "gordon-2011",
+       "locator": "chapters on textile meaning"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: visual or diagram for pattern, dye, and meaning; say: Motifs can encode lineage, proverb, protection, or place, but meanings are specific to communities and must be sourced, not guessed from appearance..",
+     "narration": "The next step is Pattern, dye, and meaning. Sacred, funerary, and restricted textiles require cultural-protocol checks: permission to reproduce does not settle whether showing is appropriate. One check to keep in mind: What does fast fashion shorten? Garment life, through low durability and rapid style turnover. A wrapped garment, a tailored coat, and a draped sari solve fit in different ways. Ask what reproduction changed: cost, reach, fidelity, and who gained or lost control of the image or the form. Follow the money, the labour, and the maintenance, because all three leave traces that formal analysis alone will miss.",
+     "slideTitle": "Pattern, dye, and meaning",
+     "slideBullets": [
+      "Sacred, funerary, and restricted textiles require protocol screens",
+      "What does fast fashion shorten?",
+      "Pattern, dye, and meaning"
+     ],
+     "sourceRefs": [
+      {
+       "source": "harris-2010",
+       "locator": "fiber and technique chapters"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: heading panel for Dress systems and bodies; say why this question matters for judging design or media.",
+     "narration": "Turn to Dress systems and bodies and slow down. Wrapped, draped, and tailored garments solve fit differently: wrapping adjusts to the body, tailoring cuts cloth to a measured shape. One check to keep in mind: How does fiber choice affect use? Wool insulates, cotton breathes, silk is smooth and strong, bast fibers are tough. One more check to keep in mind: Meanings are specific, not universal. Notice what this leaves out, and whether the omission is a gap in the evidence or a choice made by the maker. Check the term against its opposite: if everything counts as an example, the term has stopped doing work.",
+     "slideTitle": "Dress systems and bodies",
+     "slideBullets": [
+      "Wrapped, draped, and tailored garments solve fit differently",
+      "How does fiber choice affect use?",
+      "Dress systems and bodies"
+     ],
+     "sourceRefs": [
+      {
+       "source": "sparke-2013",
+       "locator": "chapters on dress and the body"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: visual or diagram for dress systems and bodies; say: Wrapped, draped, and tailored garments solve fit differently.",
+     "narration": "Now to Dress systems and bodies. South Asian draped garments, West African ensembles, Andean layered dress, and East Asian robes each organize cloth, status, and movement in distinct systems. Adornment, from beads to metalwork to hairstyles, adds meaning: age, status, marriage, mourning, faith, or belonging. Test the claim at a different scale: what reads clearly from across the room may dissolve, or reverse, at arm's length. Revisit the opening question with this point in hand, and see whether your first answer still stands.",
+     "slideTitle": "Dress systems and bodies",
+     "slideBullets": [
+      "South Asian draped garments, West African ensembles, Andean layered dress, and",
+      "Name three weave structures",
+      "Dress systems and bodies"
+     ],
+     "sourceRefs": [
+      {
+       "source": "margolin-2015",
+       "locator": "vol.1-2, dress chapters"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: visual or diagram for dress systems and bodies; say: South Asian draped garments, West African ensembles, Andean layered dress, and East Asian robes each organize cloth, status, and movement in distinct .",
+     "narration": "Stay with Dress systems and bodies for a moment. Adornment in metal, bead, shell, and hair can mark age, status, and belonging with the same design seriousness as woven pattern. Keep the chronology straight here, because a cause that arrives after its supposed effect is not a cause at all. Look at the edges and the back, not only the celebrated front; makers often reveal their priorities where they expect no audience.",
+     "slideTitle": "Dress systems and bodies",
+     "slideBullets": [
+      "Adornment in metal, bead, shell, and hair can mark age, status",
+      "Why is West African strip cloth banded?",
+      "Dress systems and bodies"
+     ],
+     "sourceRefs": [
+      {
+       "source": "gordon-2011",
+       "locator": "adornment chapters"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: visual or diagram for dress systems and bodies; say: Adornment in metal, bead, shell, and hair can mark age, status, and belonging with the same design seriousness as woven pattern..",
+     "narration": "The next step is Industry, labor, and sustainability. Industrial spinning and weaving cut cloth cost and expanded wardrobes, while factory labor conditions and colonial cotton supply imposed heavy human costs. None of this is mere decoration added after the real design. One more check to keep in mind: Continuity and heirloom cloth were often valued. Name the material and the process before you name the style; style labels explain less than they appear to.",
+     "slideTitle": "Industry, labor, and sustainability",
+     "slideBullets": [
+      "Industrial spinning and weaving cut cloth cost and expanded wardrobes",
+      "What is barkcloth?",
+      "Industry, labor, and sustainability"
+     ],
+     "sourceRefs": [
+      {
+       "source": "margolin-2015",
+       "locator": "vol.2, textile industry chapters"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: heading panel for Industry, labor, and sustainability; say why this question matters for judging design or media.",
+     "narration": "Turn to Industry, labor, and sustainability and slow down. Fast fashion shortens garment life through low durability and rapid style turnover, increasing waste and labor pressure. Separate the designed thing from its photograph or advertisement, which is a second design with its own intentions.",
+     "slideTitle": "Industry, labor, and sustainability",
+     "slideBullets": [
+      "Fast fashion shortens garment life through low durability and rapid style",
+      "How can you tell pattern type?",
+      "Industry, labor, and sustainability"
+     ],
+     "sourceRefs": [
+      {
+       "source": "fletcher-2008",
+       "locator": "chapters on fast fashion impacts"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: visual or diagram for industry, labor, and sustainability; say: Industrial spinning and weaving cut cloth cost and expanded wardrobes, while factory labor conditions and colonial cotton supply imposed heavy human c.",
+     "narration": "Now to Industry, labor, and sustainability. Repair, alteration, and secondhand circulation extend cloth life and were normal practice long before sustainability language. The pattern, cut, and ornament are the design, carrying skill and identity. If two explanations fit the same evidence, prefer the one that also explains the awkward detail, not only the obvious one.",
+     "slideTitle": "Industry, labor, and sustainability",
+     "slideBullets": [
+      "Repair, alteration, and secondhand circulation extend cloth life and were normal",
+      "Why must motif meanings be sourced?",
+      "Industry, labor, and sustainability"
+     ],
+     "sourceRefs": [
+      {
+       "source": "fletcher-2008",
+       "locator": "chapters on use and care"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: visual or diagram for industry, labor, and sustainability; say: Fast fashion shortens garment life through low durability and rapid style turnover, increasing waste and labor pressure..",
+     "narration": "Stay with Industry, labor, and sustainability for a moment. Judging a garment includes fiber, structure, seams, repairability, and labor conditions, not only silhouette and brand. One more check to keep in mind: Cost fell while human costs rose. Watch how the parts are joined, literally or figuratively, since joins are where intentions meet resistance.",
+     "slideTitle": "Industry, labor, and sustainability",
+     "slideBullets": [
+      "Judging a garment includes fiber, structure, seams, repairability, and labor conditions",
+      "Wrapped versus tailored fit?",
+      "Industry, labor, and sustainability"
+     ],
+     "sourceRefs": [
+      {
+       "source": "harris-2010",
+       "locator": "fiber and technique chapters"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Three thread-grid diagrams beside a cloth turned to show its back — trace structure first, then pattern, then use",
+     "narration": "Pick up a scarf or towel and work from the thread outward. Before naming any motif, find a single thread and follow it. Where does it pass over, and where does it pass under? Sketch a small grid of what you see, even a rough one, because a drawn crossing pattern can be checked and a vague impression cannot. If the surface is made of loops or matted fibers, say so; weaving is only one way to make cloth. Then give it a gentle pull in two directions and record how much it gives. Flip it and compare the same spot front and back. Does the design belong to the threads, sit on the surface, or arrive as stitching added on top? Write only what the evidence supports. Then connect structure to use, asking whether the fiber suits the heat, rain, or wear this object meets.",
+     "slideTitle": "Follow one thread",
+     "slideBullets": [
+      "Sketch the crossings before naming motifs",
+      "Record stretch in two directions",
+      "Compare the same spot front and back"
+     ],
+     "sourceRefs": [
+      {
+       "source": "harris-2010",
+       "locator": "weave structure chapters"
+      },
+      {
+       "source": "harris-2010",
+       "locator": "pattern technique chapters"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: A woven textile with a repeated motif marked as observed, and its meaning marked as needing a community source — looking has limits",
+     "narration": "Here is where careful looking reaches its limit. You may be able to show that a repeated shape was woven in, count how often it returns, and describe its colors. None of that tells you it stands for protection, lineage, or a proverb. Those are claims about what a particular community means, so they need a source tied to that community. A similar shape on cloth from elsewhere cannot lend it a meaning. The same restraint applies to display. Suppose you are cleared to reproduce a picture of a funerary textile. You have answered a legal question, and a different one remains: should it be shown, and under whose protocol? Admitting you do not know beats a confident guess, and it tells the next reader what to find out.",
+     "slideTitle": "What looking cannot tell you",
+     "slideBullets": [
+      "Shape and color are observable; meaning needs sources",
+      "Resemblance across places does not transfer meaning",
+      "Permission to reproduce leaves protocol questions open"
+     ],
+     "sourceRefs": [
+      {
+       "source": "gordon-2011",
+       "locator": "chapters on textile meaning"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Two body outlines comparing a cut shirt with a wrapped blanket, seams and unknowns labeled — compare two owned items with the same questions",
+     "narration": "Your two cloth items will teach more if they differ, say a shirt and a blanket. Put them side by side and ask the same things of both. Which was cut to a body's measurements, and which wraps around whatever it covers? Where are the seams under strain? Could you patch, restitch, or alter the weak place? A label may give the fiber, but it will rarely tell you everything about the labor behind the cloth. List that as unknown, then name what would settle it, such as records from the maker about where and how it was produced. An honest gap earns its place in your four hundred words.",
+     "slideTitle": "Two items, same questions",
+     "slideBullets": [
+      "Choose items that differ in fit",
+      "Check strained seams and repair options",
+      "Name unknown labor and what would settle it"
+     ],
+     "sourceRefs": [
+      {
+       "source": "fletcher-2008",
+       "locator": "chapters on use and care"
+      },
+      {
+       "source": "sparke-2013",
+       "locator": "chapters on dress and the body"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Three body outlines with different cloth arrangements — locate where each garment's fit comes from, layer by layer.",
+     "narration": "Imagine three body outlines, each with cloth arranged a different way. To tell them apart, ask where the fit comes from. If it comes from winding or tying cloth around the body, you are looking at wrapping, and the same length can adjust as the body changes. If it comes from folds and fall, the cloth is being draped. If it comes from pieces cut to measure and sewn, that is tailoring, and a change in the body may call for alteration. Real ensembles can mix these, so check each layer separately instead of giving the whole outfit one label.",
+     "slideTitle": "Where does the fit come from?",
+     "slideBullets": [
+      "Winding and tying signal wrapped fit",
+      "Cut and sewn pieces signal tailoring",
+      "Check each layer of an ensemble separately"
+     ],
+     "sourceRefs": [
+      {
+       "source": "sparke-2013",
+       "locator": "chapters on dress and the body"
+      },
+      {
+       "source": "margolin-2015",
+       "locator": "vol.1-2, dress chapters"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Thread-grid diagram beside a banded cloth — distinguish joined strips from color bands before suggesting any origin.",
+     "narration": "Stripes can fool you. A blanket or scarf may look banded, yet a band of color is not the same as a joined strip. In strip cloth, narrow woven pieces are joined side by side, so look for a seam running along the edge of each band, and check whether it shows on the back. If the threads carry straight across from one color into the next, you are probably seeing color within a single cloth. Even a true joined construction does not, by itself, place a textile in West Africa. Structure narrows the question; provenance answers it.",
+     "slideTitle": "Striped is not the same as strip-woven",
+     "slideBullets": [
+      "Look for joins along each band's edge",
+      "Continuous crossing threads suggest a single cloth",
+      "Joined construction alone does not prove origin"
+     ],
+     "sourceRefs": [
+      {
+       "source": "gordon-2011",
+       "locator": "chapters on African textiles"
+      },
+      {
+       "source": "harris-2010",
+       "locator": "weave structure chapters"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: A shirt with seams and label marked beside the words fast fashion — test a general argument against one garment's evidence.",
+     "narration": "Take the claim that a particular garment wears out because it is fast fashion. Fletcher's material on fast fashion can support the general pattern of low durability, quick style turnover, and pressure on labor. It cannot show how your shirt was made or who sewed it. For the shirt itself, you need its seams, its wear, and its label. If the seams hold and you have worn it for years, the general argument still stands, but your example does not fit it.",
+     "slideTitle": "When your shirt breaks the pattern",
+     "slideBullets": [
+      "Industry patterns do not describe every garment",
+      "Seams, wear and label test one item",
+      "A long-lasting shirt is a mismatch"
+     ],
+     "sourceRefs": [
+      {
+       "source": "fletcher-2008",
+       "locator": "chapters on fast fashion impacts"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: visual or diagram for industry, labor, and sustainability; say: Repair, alteration, and secondhand circulation extend cloth life and were normal practice long before sustainability language..",
+     "narration": "Bring the threads together before you practise. This unit follows cloth across regions: Andean woven structures, West African strip cloth and indigo dyeing, South Asian cotton and silk traditions, East Asian silk and resist dyeing, Pacific barkcloth, and European tailoring and industrial fashion. You will learn to read a textile by its structure first, then its pattern, then its use. Your practice task is this: take two cloth items you own, such as a shirt, towel, scarf, or blanket. Photograph or sketch front, back, seam, and label if present (your own items only). Identify fiber if known, structure, pattern type, seams, and repair options in 400 words. State what you cannot determine without more evidence. No purchase needed. Judge the attempt against these tests: front and back are both examined and differences named; structure and pattern type are identified from visible evidence; seams, durability, and repair options are assessed. Finish by stating, in one sentence, what evidence would change your judgement; that sentence is the difference between an opinion and an argument.",
+     "slideTitle": "Practice and judgement",
+     "slideBullets": [
+      "Take two cloth items you own, such as a shirt, towel",
+      "What does fast fashion shorten?",
+      "Practice and judgement"
+     ],
+     "sourceRefs": [
+      {
+       "source": "harris-2010",
+       "locator": "fiber and technique chapters"
+      }
+     ]
+    }
+   ],
+   "shortScript": [
+    {
+     "beat": "Slide: Turn it over: the back reveals the technique. Say the unit outcome in plain words: Analyze cloth, dress, and adornment as designed systems with regional techniques.",
+     "narration": "In short, this unit asks you to do one thing well: analyze cloth, dress, and adornment as designed systems with regional techniques. Cloth is design you can wear, carry, sit on, and wrap a child in. Before it is fashion, it is fiber, thread, and structure. Cotton, wool, silk, linen, and bast fibers behave differently in heat, rain, and wear. Where a work is still in copyright, we describe it and point you to its holder rather than reproducing it, and no substitute image should be mistaken for the work itself.",
+     "slideTitle": "Textile, Fashion & Adornment as Design",
+     "slideBullets": [
+      "Fiber properties govern use",
+      "How does fiber choice affect use?",
+      "Fiber, thread, structure"
+     ],
+     "sourceRefs": [
+      {
+       "source": "harris-2010",
+       "locator": "fiber and technique chapters"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: diagram for fiber, thread, structure; say the key distinction and one regional example.",
+     "narration": "First, Fiber, thread, structure. Fiber properties govern use: wool insulates and felts, cotton breathes and dyes well, silk is strong and smooth, bast fibers are tough and cool. Plain weave, twill, satin, tapestry, and supplementary-weft structures create different surfaces and pattern possibilities from the same threads. One check to keep in mind: How does fiber choice affect use? Wool insulates, cotton breathes, silk is smooth and strong, bast fibers are tough. Weaving, knitting, and braiding turn thread or yarn into surfaces with different stretch and strength, while felting mats loose fibers directly into a surface without thread. Ask what reproduction changed: cost, reach, fidelity, and who gained or lost control of the image or the form. Dress then shapes cloth to bodies and occasions. A wrapped garment, a tailored coat, and a draped sari solve fit in different ways. Adornment, from beads to metalwork to hairstyles, adds meaning: age, status, marriage, mourning, faith, or belonging.",
+     "slideTitle": "Fiber, thread, structure",
+     "slideBullets": [
+      "Fiber properties govern use",
+      "How does fiber choice affect use?",
+      "Fiber, thread, structure"
+     ],
+     "sourceRefs": [
+      {
+       "source": "harris-2010",
+       "locator": "fiber and technique chapters"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: diagram for pattern, dye, and meaning; say the key distinction and one regional example.",
+     "narration": "Next, Pattern, dye, and meaning. Pattern may be structural (woven in), surface (printed or embroidered), or resist-dyed, and the back of the cloth reveals which. Indigo, madder, cochineal, and synthetic dyes each carry trade histories; dye choice linked regions long before industrial fashion. Keep one term precise: Name three weave structures. — Plain weave, twill, and satin, plus tapestry and supplementary weft. Notice what this leaves out, and whether the omission is a gap in the evidence or a choice made by the maker. Look at the image on screen: wrapped vs draped vs tailored fit as generic body outlines with cloth lines; no fashion photography; describe what you actually see before you interpret it. Look at the image on screen: plain weave, twill, and strip-cloth joins drawn as thread grids; describe what you actually see before you interpret it. If two explanations fit the same evidence, prefer the one that also explains the awkward detail, not only the obvious one.",
+     "slideTitle": "Pattern, dye, and meaning",
+     "slideBullets": [
+      "Pattern may be structural (woven in), surface (printed or embroidered), or",
+      "Name three weave structures",
+      "Pattern, dye, and meaning"
+     ],
+     "sourceRefs": [
+      {
+       "source": "harris-2010",
+       "locator": "pattern technique chapters"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: diagram for dress systems and bodies; say the key distinction and one regional example.",
+     "narration": "Next, Dress systems and bodies. Wrapped, draped, and tailored garments solve fit differently: wrapping adjusts to the body, tailoring cuts cloth to a measured shape. South Asian draped garments, West African ensembles, Andean layered dress, and East Asian robes each organize cloth, status, and movement in distinct systems. One check to keep in mind: Why is West African strip cloth banded? Narrow woven strips are joined, turning loom width into design rhythm. Pattern can be woven in, printed on, embroidered over, or built from strips joined together. Test the claim at a different scale: what reads clearly from across the room may dissolve, or reverse, at arm's length. Name the material and the process before you name the style; style labels explain less than they appear to. Separate the designed thing from its photograph or advertisement, which is a second design with its own intentions. Watch how the parts are joined, literally or figuratively, since joins are where intentions meet resistance.",
+     "slideTitle": "Dress systems and bodies",
+     "slideBullets": [
+      "Wrapped, draped, and tailored garments solve fit differently",
+      "Why is West African strip cloth banded?",
+      "Dress systems and bodies"
+     ],
+     "sourceRefs": [
+      {
+       "source": "sparke-2013",
+       "locator": "chapters on dress and the body"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: diagram for industry, labor, and sustainability; say the key distinction and one regional example.",
+     "narration": "Next, Industry, labor, and sustainability. Industrial spinning and weaving cut cloth cost and expanded wardrobes, while factory labor conditions and colonial cotton supply imposed heavy human costs. Fast fashion shortens garment life through low durability and rapid style turnover, increasing waste and labor pressure. One check to keep in mind: What is barkcloth? Beaten bark fiber cloth, not woven, in Pacific traditions. Keep the chronology straight here, because a cause that arrives after its supposed effect is not a cause at all. One more check to keep in mind: Loom width becomes visible rhythm. One more check to keep in mind: Meanings are specific, not universal. One more check to keep in mind: Continuity and heirloom cloth were often valued.",
+     "slideTitle": "Industry, labor, and sustainability",
+     "slideBullets": [
+      "Industrial spinning and weaving cut cloth cost and expanded wardrobes",
+      "What is barkcloth?",
+      "Industry, labor, and sustainability"
+     ],
+     "sourceRefs": [
+      {
+       "source": "margolin-2015",
+       "locator": "vol.2, textile industry chapters"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: practice brief; say the no-added-cost task, consent or rights rule, and rubric.",
+     "narration": "Close with practice, not with summary alone. Your task: take two cloth items you own, such as a shirt, towel, scarf, or blanket. Photograph or sketch front, back, seam, and label if present (your own items only). Identify fiber if known, structure, pattern type, seams, and repair options in 400 words. State what you cannot determine without more evidence. No purchase needed. Check yourself against this standard: front and back are both examined and differences named; structure and pattern type are identified from visible evidence. One last check to keep in mind: Structure and surface pattern differ on the reverse. If you can explain the unit to a friend in plain words, and say what evidence would change your mind, the short version has done its job.",
+     "slideTitle": "Practice and judgement",
+     "slideBullets": [
+      "Take two cloth items you own, such as a shirt, towel",
+      "What does fast fashion shorten?",
+      "Practice and judgement"
+     ],
+     "sourceRefs": [
+      {
+       "source": "harris-2010",
+       "locator": "fiber and technique chapters"
+      }
+     ]
+    }
    ]
   },
   "coverage": [
@@ -2190,7 +4600,7 @@ export const SECTION_09_UNITS: ArtUnit[] = [
     "assessedBy": [
      "card:0",
      "card:1",
-     "quiz:0",
+     "quiz:3",
      "practice"
     ]
    },
@@ -2207,7 +4617,7 @@ export const SECTION_09_UNITS: ArtUnit[] = [
     "assessedBy": [
      "card:4",
      "card:5",
-     "quiz:2"
+     "quiz:4"
     ]
    },
    {
@@ -2215,7 +4625,7 @@ export const SECTION_09_UNITS: ArtUnit[] = [
     "assessedBy": [
      "card:6",
      "card:7",
-     "quiz:3",
+     "quiz:2",
      "practice"
     ]
    }
@@ -2231,13 +4641,13 @@ export const SECTION_09_UNITS: ArtUnit[] = [
    "section-1"
   ],
   "outcome": "Explain photographic processes and early uses (portrait, survey, colonial documentation) critically.",
-  "entry": "Photography began as chemistry and optics, then became a social habit. In 1839, two processes were announced in France and Britain: the daguerreotype, a unique image on polished metal, and the calotype, a paper negative that could make many prints. Within a few years, portrait studios opened in cities across Europe, the Americas, West Africa, South Asia, and East Asia. A portrait that once needed a painter could now be bought by a clerk, a family, or a performer. That change was real, and it was uneven. Early photographs needed stillness, money, and access to a studio or expedition. Governments and empires also used cameras to survey land, record buildings, classify people, and claim knowledge of colonized places. Those images are evidence, but not neutral evidence. The photographer chose where to stand, whom to include, what to caption, and what to leave out. This unit teaches the main nineteenth-century processes, what each image surface looks and feels like, and how to read early photographs with care. You will compare a studio portrait, a landscape survey, and a colonial documentation image. In each case, ask who made it, who paid, who is shown, and where the image traveled. The camera records light. People decide the rest.",
+  "entry": "Photography began as chemistry and optics, then became a social habit. In 1839 the daguerreotype, a unique image on polished metal, was announced in France, and in Britain Talbot publicized photogenic drawing; his calotype, a paper negative that could make many prints, followed in 1841. Within a few years, portrait studios opened in cities across Europe, the Americas, West Africa, South Asia, and East Asia. A portrait that once needed a painter could now be bought by a clerk, a family, or a performer. That change was real, and it was uneven. Early photographs needed stillness, money, and access to a studio or expedition. Governments and empires also used cameras to survey land, record buildings, classify people, and claim knowledge of colonized places. Those images are evidence, but not neutral evidence. The photographer chose where to stand, whom to include, what to caption, and what to leave out. This unit teaches the main nineteenth-century processes, what each image surface looks and feels like, and how to read early photographs with care. You will compare a studio portrait, a landscape survey, and a colonial documentation image. In each case, ask who made it, who paid, who is shown, and where the image traveled. The camera records light. People decide the rest.",
   "study": [
    {
     "heading": "Invention and processes",
     "bullets": [
      {
-      "text": "Daguerreotype (1839) produced a unique, detailed image on silvered copper; calotype produced a paper negative for multiple prints, setting the negative-positive path.",
+      "text": "Daguerreotype (1839) produced a unique, detailed image on silvered copper; Talbot's calotype (1841) produced a paper negative for multiple prints, setting the negative-positive path.",
       "sourceRefs": [
        {
         "source": "marien-2021",
@@ -2497,82 +4907,14 @@ export const SECTION_09_UNITS: ArtUnit[] = [
   ],
   "quiz": [
    {
-    "question": "The calotype's lasting importance was mainly what?",
-    "options": [
-     "A unique image on polished metal plate",
-     "A negative that could make many prints",
-     "Color recording for landscape survey work",
-     "Instant prints without chemical processing"
-    ],
-    "answerIndex": 1,
-    "explanation": "Negative-positive became photography's main path.",
-    "sourceRefs": [
-     {
-      "source": "marien-2021",
-      "locator": "invention chapters"
-     }
-    ]
-   },
-   {
-    "question": "A stiff early portrait expression most likely reflects what?",
-    "options": [
-     "The sitter's naturally stiff character traits",
-     "A rule forbidding smiles in all countries",
-     "Damage to the plate during later storage",
-     "Long exposure and studio pose conventions"
-    ],
-    "answerIndex": 3,
-    "explanation": "Technique and convention shape expression.",
-    "sourceRefs": [
-     {
-      "source": "marien-2021",
-      "locator": "portrait practice"
-     }
-    ]
-   },
-   {
-    "question": "Survey landscapes should be questioned especially about what?",
-    "options": [
-     "Whether the horizon line is perfectly level in most cases",
-     "People, labor, and conflict left outside frame",
-     "Which modern lens would improve sharpness as a general rule",
-     "How the print would look in color today in this context"
-    ],
-    "answerIndex": 1,
-    "explanation": "Absence is a framing choice.",
-    "sourceRefs": [
-     {
-      "source": "marien-2021",
-      "locator": "survey chapters"
-     }
-    ]
-   },
-   {
-    "question": "Colonial captions are evidence primarily of what?",
-    "options": [
-     "Names sitters always chose for themselves",
-     "Neutral scientific facts about pictured people",
-     "The exact language spoken by every sitter",
-     "Categories the documenting power imposed"
-    ],
-    "answerIndex": 3,
-    "explanation": "Captions served imperial classification.",
-    "sourceRefs": [
-     {
-      "source": "edwards-2001",
-      "locator": "colonial archives"
-     }
-    ]
-   },
-   {
     "question": "Local portrait studios outside Europe show which pattern?",
     "options": [
+     "Portraits made only for colonial officials",
      "Exact copying of European studios in all details",
-     "Adaptation of poses and props to local taste",
      "Refusal of photography by all local sitters",
-     "Portraits made only for colonial officials"
+     "Adaptation of poses and props to local taste"
     ],
-    "answerIndex": 1,
+    "answerIndex": 3,
     "explanation": "Photographers and sitters reworked conventions.",
     "sourceRefs": [
      {
@@ -2582,19 +4924,87 @@ export const SECTION_09_UNITS: ArtUnit[] = [
     ]
    },
    {
+    "question": "Colonial captions are evidence primarily of what?",
+    "options": [
+     "Neutral scientific facts about pictured people",
+     "Categories the documenting power imposed",
+     "Names sitters always chose for themselves",
+     "The exact language spoken by every sitter"
+    ],
+    "answerIndex": 1,
+    "explanation": "Captions served imperial classification.",
+    "sourceRefs": [
+     {
+      "source": "edwards-2001",
+      "locator": "colonial archives"
+     }
+    ]
+   },
+   {
+    "question": "Survey landscapes should be questioned especially about what?",
+    "options": [
+     "People, labor, and conflict left outside frame",
+     "How the print would look in color today",
+     "Which modern lens would improve sharpness",
+     "Whether the horizon line is perfectly level"
+    ],
+    "answerIndex": 0,
+    "explanation": "Absence is a framing choice.",
+    "sourceRefs": [
+     {
+      "source": "marien-2021",
+      "locator": "survey chapters"
+     }
+    ]
+   },
+   {
     "question": "Before hosting a nineteenth-century image, a site must do what?",
     "options": [
-     "Assume every old image is free to use in most cases",
-     "Crop out captions to save page space as a general rule",
-     "Add color to make it clearer for readers in this context",
-     "Verify rights and protocol for that item"
+     "Crop out captions to save page space",
+     "Add color to make it clearer for readers",
+     "Verify rights and protocol for that item",
+     "Assume every old image is free to use"
     ],
-    "answerIndex": 3,
+    "answerIndex": 2,
     "explanation": "Age alone does not settle rights or appropriateness.",
     "sourceRefs": [
      {
       "source": "loc-prints",
       "locator": "rights guidance"
+     }
+    ]
+   },
+   {
+    "question": "A stiff early portrait expression most likely reflects what?",
+    "options": [
+     "A rule forbidding smiles in all countries",
+     "Long exposure and studio pose conventions",
+     "The sitter's naturally stiff character traits",
+     "Damage to the plate during later storage"
+    ],
+    "answerIndex": 1,
+    "explanation": "Technique and convention shape expression.",
+    "sourceRefs": [
+     {
+      "source": "marien-2021",
+      "locator": "portrait practice"
+     }
+    ]
+   },
+   {
+    "question": "The calotype's lasting importance was mainly what?",
+    "options": [
+     "A unique image on polished metal plate",
+     "Instant prints without chemical processing",
+     "A negative that could make many prints",
+     "Color recording for landscape survey work"
+    ],
+    "answerIndex": 2,
+    "explanation": "Negative-positive became photography's main path.",
+    "sourceRefs": [
+     {
+      "source": "marien-2021",
+      "locator": "invention chapters"
      }
     ]
    }
@@ -2634,7 +5044,493 @@ export const SECTION_09_UNITS: ArtUnit[] = [
     "Slide: heading panel for Reading early photographs; say why this question matters for judging design or media.",
     "Slide: visual or diagram for reading early photographs; say: Identify process, maker, payer, sitter, caption, and circulation before treating a photograph as evidence of what it shows..",
     "Slide: visual or diagram for reading early photographs; say: Long exposures and studio conventions shaped expression and pose.",
+    "Slide: An early portrait in its case or mount, annotated from object to sitter to unknowns — read a studio portrait from the outside in",
+    "Slide: A survey landscape and a captioned documentation portrait side by side — absence and labels each need a separate evidence check",
+    "Slide: A process-flow diagram beside a phone portrait held for ten seconds — practise stillness with consent and state precise limits",
+    "Slide: Process flow showing paper and glass negatives both leading to paper prints — a print on paper does not name its negative.",
+    "Slide: Mounted portrait with separate tags for maker, payer and circulation — answer each separately and make every limit specific.",
+    "Slide: Archive record with caption and rights note side by side — permission to reuse and truth of a label are separate checks.",
     "Slide: visual or diagram for reading early photographs; say: Public-domain status is common for nineteenth-century work but must be verified per item, including later print and scan rights claims.."
+   ],
+   "deepScript": [
+    {
+     "beat": "Slide: heading panel for Invention and processes; say why this question matters for judging design or media.",
+     "narration": "This lecture is about Photography I: Invention & 19th Century. By the end, you should be able to do this: explain photographic processes and early uses (portrait, survey, colonial documentation) critically. Photography began as chemistry and optics, then became a social habit. In 1839 the daguerreotype, a unique image on polished metal, was announced in France, and in Britain Talbot publicized photogenic drawing; his calotype, a paper negative that could make many prints, followed in 1841. Within a few years, portrait studios opened in cities across Europe, the Americas, West Africa, South Asia, and East Asia. Look at the image on screen: caption and commissioning body recorded; describe what you actually see before you interpret it. Where a work is still in copyright, we describe it and point you to its holder rather than reproducing it, and no substitute image should be mistaken for the work itself. Look at the edges and the back, not only the celebrated front; makers often reveal their priorities where they expect no audience.",
+     "slideTitle": "Photography I",
+     "slideBullets": [
+      "Daguerreotype (1839) produced a unique, detailed image on silvered copper",
+      "Daguerreotype versus calotype?",
+      "Invention and processes"
+     ],
+     "sourceRefs": [
+      {
+       "source": "marien-2021",
+       "locator": "chapters on invention"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: visual or diagram for invention and processes; say: Daguerreotype (1839) produced a unique, detailed image on silvered copper.",
+     "narration": "Now to Invention and processes. Daguerreotype (1839) produced a unique, detailed image on silvered copper; Talbot's calotype (1841) produced a paper negative for multiple prints, setting the negative-positive path. One check to keep in mind: What did wet collodion change? Detailed glass negatives that could be printed repeatedly, dominating for decades. A portrait that once needed a painter could now be bought by a clerk, a family, or a performer. Hold that claim up against the example in front of you, and name the exact feature that supports it before you move on. One more check to keep in mind: Age alone does not settle rights or appropriateness.",
+     "slideTitle": "Invention and processes",
+     "slideBullets": [
+      "Daguerreotype (1839) produced a unique, detailed image on silvered copper",
+      "What did wet collodion change?",
+      "Invention and processes"
+     ],
+     "sourceRefs": [
+      {
+       "source": "marien-2021",
+       "locator": "chapters on invention"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: visual or diagram for invention and processes; say: Wet collodion glass negatives from the 1850s combined detail with reproducibility and dominated until gelatin dry plates in the 1880s..",
+     "narration": "Stay with Invention and processes for a moment. Wet collodion glass negatives from the 1850s combined detail with reproducibility and dominated until gelatin dry plates in the 1880s. One check to keep in mind: Why did cartes de visite matter? Cheap small portraits became collectible and exchangeable widely. One more check to keep in mind: Negative-positive became photography's main path. Follow the object from maker to user, and mark where design decisions were actually taken, and by whom. If two explanations fit the same evidence, prefer the one that also explains the awkward detail, not only the obvious one.",
+     "slideTitle": "Invention and processes",
+     "slideBullets": [
+      "Wet collodion glass negatives from the 1850s combined detail with reproducibility",
+      "Why did cartes de visite matter?",
+      "Invention and processes"
+     ],
+     "sourceRefs": [
+      {
+       "source": "marien-2021",
+       "locator": "chapters on collodion era"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: visual or diagram for invention and processes; say: Albumen prints, cartes de visite, and cabinet cards made portraits collectible and exchangeable across classes and continents..",
+     "narration": "The next step is Invention and processes. Albumen prints, cartes de visite, and cabinet cards made portraits collectible and exchangeable across classes and continents. One check to keep in mind: Were early studios only European? No: local photographers worked across Africa, Asia, and Latin America. That change was real, and it was uneven. Look at the image on screen: daguerreotype, calotype, collodion, dry plate as process flow with unique vs multiple outputs; describe what you actually see before you interpret it. The useful question is not whether this sounds plausible, but what you would expect to see if it were true, and what would count against it. Watch how the parts are joined, literally or figuratively, since joins are where intentions meet resistance.",
+     "slideTitle": "Invention and processes",
+     "slideBullets": [
+      "Albumen prints, cartes de visite, and cabinet cards made portraits collectible",
+      "Were early studios only European?",
+      "Invention and processes"
+     ],
+     "sourceRefs": [
+      {
+       "source": "marien-2021",
+       "locator": "chapters on portrait commerce"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: heading panel for Portrait studios worldwide; say why this question matters for judging design or media.",
+     "narration": "Turn to Invention and processes and slow down. Process determines look and use: unique metal plate, paper print, and glass negative differ in detail, cost, and circulation. One check to keep in mind: Studio props and pose show what? Chosen signals of status and aspiration, not daily-life transparency. Compare this with the previous point: the contrast, not either point alone, is what sharpens your judgement here. Consider the audience this was made for, and what that audience already knew, feared, or wanted to be told.",
+     "slideTitle": "Invention and processes",
+     "slideBullets": [
+      "Process determines look and use",
+      "Studio props and pose show what?",
+      "Invention and processes"
+     ],
+     "sourceRefs": [
+      {
+       "source": "marien-2021",
+       "locator": "chapters on invention"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: visual or diagram for portrait studios worldwide; say: Portrait studios spread rapidly beyond Europe, with local photographers in West Africa, India, China, Japan, and Latin America adapting poses and prop.",
+     "narration": "Now to Portrait studios worldwide. Studio props, painted backdrops, dress, and pose were chosen signals of status and aspiration, not transparent records of daily life. One check to keep in mind: What did colonial documentation do? Classified people and places for imperial knowledge, with imposed captions. Early photographs needed stillness, money, and access to a studio or expedition. One more check to keep in mind: Technique and convention shape expression. Say it back in plain words, without the technical term, and check that the meaning survives the translation. Distinguish a surviving example from a typical one; survival is itself a filter, and it is rarely neutral.",
+     "slideTitle": "Portrait studios worldwide",
+     "slideBullets": [
+      "Studio props, painted backdrops, dress, and pose were chosen signals of",
+      "What did colonial documentation do?",
+      "Portrait studios worldwide"
+     ],
+     "sourceRefs": [
+      {
+       "source": "pinney-1997",
+       "locator": "chapters on studio portraiture in India"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: visual or diagram for portrait studios worldwide; say: Studio props, painted backdrops, dress, and pose were chosen signals of status and aspiration, not transparent records of daily life..",
+     "narration": "Stay with Portrait studios worldwide for a moment. Sitters often directed their own presentation, so early portraits can show agency as well as photographer control. One check to keep in mind: Why distrust typological photographs? They staged bodies to fit racial theories while claiming scientific neutrality. Look for the boundary case, the example that nearly breaks the rule, because that is where the rule shows what it really covers. Ask what a sceptic would demand next, and whether the material in this unit can supply it or honestly cannot.",
+     "slideTitle": "Portrait studios worldwide",
+     "slideBullets": [
+      "Sitters often directed their own presentation, so early portraits can show",
+      "Why distrust typological photographs?",
+      "Portrait studios worldwide"
+     ],
+     "sourceRefs": [
+      {
+       "source": "edwards-2001",
+       "locator": "chapters on photographic encounters"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: visual or diagram for portrait studios worldwide; say: Sitters often directed their own presentation, so early portraits can show agency as well as photographer control..",
+     "narration": "The next step is Portrait studios worldwide. Cheaper formats widened who could own a portrait, while price, race, gender, and colonial access still limited who was pictured and how. One check to keep in mind: First questions for an early photograph? Process, maker, payer, sitter, caption, and circulation. Governments and empires also used cameras to survey land, record buildings, classify people, and claim knowledge of colonized places. Ask what reproduction changed: cost, reach, fidelity, and who gained or lost control of the image or the form. Follow the money, the labour, and the maintenance, because all three leave traces that formal analysis alone will miss.",
+     "slideTitle": "Portrait studios worldwide",
+     "slideBullets": [
+      "Cheaper formats widened who could own a portrait",
+      "First questions for an early photograph?",
+      "Portrait studios worldwide"
+     ],
+     "sourceRefs": [
+      {
+       "source": "marien-2021",
+       "locator": "chapters on access and representation"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: heading panel for Survey, science, and empire; say why this question matters for judging design or media.",
+     "narration": "Turn to Survey, science, and empire and slow down. Government surveys photographed land, railways, and monuments to plan extraction, settlement, and administration. One check to keep in mind: Daguerreotype versus calotype? Unique metal-plate image versus paper negative for many prints. One more check to keep in mind: Absence is a framing choice. Separate what is observed from what is inferred; the observation can be checked by anyone, while the inference has to earn its keep. Check the term against its opposite: if everything counts as an example, the term has stopped doing work.",
+     "slideTitle": "Survey, science, and empire",
+     "slideBullets": [
+      "Government surveys photographed land, railways, and monuments to plan extraction, settlement",
+      "Daguerreotype versus calotype?",
+      "Survey, science, and empire"
+     ],
+     "sourceRefs": [
+      {
+       "source": "marien-2021",
+       "locator": "chapters on survey photography"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: visual or diagram for survey, science, and empire; say: Government surveys photographed land, railways, and monuments to plan extraction, settlement, and administration..",
+     "narration": "Now to Survey, science, and empire. Colonial documentation classified people and customs for imperial knowledge; captions often imposed categories the pictured people did not choose. Those images are evidence, but not neutral evidence. Ask who made this, for whom, and under what constraint, since the answer changes what the evidence can prove. Revisit the opening question with this point in hand, and see whether your first answer still stands.",
+     "slideTitle": "Survey, science, and empire",
+     "slideBullets": [
+      "Colonial documentation classified people and customs for imperial knowledge",
+      "What did wet collodion change?",
+      "Survey, science, and empire"
+     ],
+     "sourceRefs": [
+      {
+       "source": "edwards-2001",
+       "locator": "chapters on colonial archives"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: visual or diagram for survey, science, and empire; say: Colonial documentation classified people and customs for imperial knowledge.",
+     "narration": "Stay with Survey, science, and empire for a moment. Anthropometric and typological photographs claimed scientific neutrality while staging bodies to fit racial theories now rejected. Notice what this leaves out, and whether the omission is a gap in the evidence or a choice made by the maker.",
+     "slideTitle": "Survey, science, and empire",
+     "slideBullets": [
+      "Anthropometric and typological photographs claimed scientific neutrality while staging bodies to",
+      "Why did cartes de visite matter?",
+      "Survey, science, and empire"
+     ],
+     "sourceRefs": [
+      {
+       "source": "batchen-1997",
+       "locator": "chapters on photography and knowledge claims"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: visual or diagram for survey, science, and empire; say: Anthropometric and typological photographs claimed scientific neutrality while staging bodies to fit racial theories now rejected..",
+     "narration": "The next step is Reading early photographs. Identify process, maker, payer, sitter, caption, and circulation before treating a photograph as evidence of what it shows. The photographer chose where to stand, whom to include, what to caption, and what to leave out. One more check to keep in mind: Captions served imperial classification. Test the claim at a different scale: what reads clearly from across the room may dissolve, or reverse, at arm's length.",
+     "slideTitle": "Reading early photographs",
+     "slideBullets": [
+      "Identify process, maker, payer, sitter, caption, and circulation before treating a",
+      "Were early studios only European?",
+      "Reading early photographs"
+     ],
+     "sourceRefs": [
+      {
+       "source": "marien-2021",
+       "locator": "chapters on invention"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: heading panel for Reading early photographs; say why this question matters for judging design or media.",
+     "narration": "Turn to Reading early photographs and slow down. Long exposures and studio conventions shaped expression and pose; a stiff portrait is a technical and social product, not proof of stiff character. Separate the designed thing from its photograph or advertisement, which is a second design with its own intentions.",
+     "slideTitle": "Reading early photographs",
+     "slideBullets": [
+      "Long exposures and studio conventions shaped expression and pose",
+      "Studio props and pose show what?",
+      "Reading early photographs"
+     ],
+     "sourceRefs": [
+      {
+       "source": "marien-2021",
+       "locator": "chapters on early portrait practice"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: visual or diagram for reading early photographs; say: Identify process, maker, payer, sitter, caption, and circulation before treating a photograph as evidence of what it shows..",
+     "narration": "Now to Reading early photographs. Public-domain status is common for nineteenth-century work but must be verified per item, including later print and scan rights claims. This unit teaches the main nineteenth-century processes, what each image surface looks and feels like, and how to read early photographs with care. Keep the chronology straight here, because a cause that arrives after its supposed effect is not a cause at all.",
+     "slideTitle": "Reading early photographs",
+     "slideBullets": [
+      "Public-domain status is common for nineteenth-century work but must be verified",
+      "What did colonial documentation do?",
+      "Reading early photographs"
+     ],
+     "sourceRefs": [
+      {
+       "source": "loc-prints",
+       "locator": "rights and reproductions guidance"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: visual or diagram for reading early photographs; say: Long exposures and studio conventions shaped expression and pose.",
+     "narration": "Stay with Reading early photographs for a moment. A photograph's absence of people, labor, or conflict in a landscape is a framing choice to interrogate, especially in survey images. One more check to keep in mind: Photographers and sitters reworked conventions. Name the material and the process before you name the style; style labels explain less than they appear to.",
+     "slideTitle": "Reading early photographs",
+     "slideBullets": [
+      "A photograph's absence of people, labor, or conflict in a landscape",
+      "Why distrust typological photographs?",
+      "Reading early photographs"
+     ],
+     "sourceRefs": [
+      {
+       "source": "marien-2021",
+       "locator": "survey chapters"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: An early portrait in its case or mount, annotated from object to sitter to unknowns — read a studio portrait from the outside in",
+     "narration": "Work through a studio portrait from the outside in. Begin with the object itself. Is the picture on a metal plate or on paper, and does it sit in a case or on a mount? A plate points toward a one-of-a-kind daguerreotype. A small card suggests a print that could have had copies and been exchanged. Then move to the person. A painted backdrop, a prop, careful dress: each may show how the sitter wished to be seen, or what the studio liked to offer. Hold both possibilities open. A hand braced on a table may be style, or a way of staying still. Finally, say what is missing. Without a name, date, or caption, you cannot claim to know the occasion, the sitter's wealth, or their mood.",
+     "slideTitle": "A portrait from outside in",
+     "slideBullets": [
+      "Surface and mount give process clues",
+      "Backdrop and pose may reflect sitter or studio",
+      "Missing captions limit what you can claim"
+     ],
+     "sourceRefs": [
+      {
+       "source": "marien-2021",
+       "locator": "chapters on early portrait practice"
+      },
+      {
+       "source": "marien-2021",
+       "locator": "chapters on invention"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: A survey landscape and a captioned documentation portrait side by side — absence and labels each need a separate evidence check",
+     "narration": "Survey and documentation pictures call for a different suspicion. Picture a wide view of a valley with a railway and no one in it. It is tempting to read that as empty land. The frame alone cannot tell you that. People may have been outside the view, kept away, or moving when stillness was needed, and only other evidence could say which. With a classifying portrait, the trap runs the other way. The person is plainly there, but the caption may speak over them. Separate what the camera recorded from what someone wrote underneath. Then look for a refusal, an unexpected gaze, or a pose that does not fit the label. Treat such traces as leads to follow, not proof of what the sitter thought.",
+     "slideTitle": "Empty land, loud captions",
+     "slideBullets": [
+      "An empty view does not prove empty land",
+      "Separate the camera's record from the caption",
+      "Treat sitter traces as leads, not proof"
+     ],
+     "sourceRefs": [
+      {
+       "source": "edwards-2001",
+       "locator": "chapters on reading colonial photographs"
+      },
+      {
+       "source": "marien-2021",
+       "locator": "chapters on survey photography"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: A process-flow diagram beside a phone portrait held for ten seconds — practise stillness with consent and state precise limits",
+     "narration": "The ten-second exercise is short, but notice what it does to a face. Ask your adult sitter for consent first, and explain what you will do with the picture. Then watch for a fading smile, settling hands, and any blur. A phone is not a glass plate, so treat this as a feel for holding still, not a reconstruction. A still life offers a useful contrast, since objects do not tire. In writing about the historical photograph, give your three limits sharp edges. Rather than saying the photo cannot prove much, say it cannot show who paid, where it traveled, or what happened a moment later.",
+     "slideTitle": "Ten seconds of holding still",
+     "slideBullets": [
+      "Get consent and explain the picture's use",
+      "A phone only suggests the feel of stillness",
+      "State three specific limits of the evidence"
+     ],
+     "sourceRefs": [
+      {
+       "source": "marien-2021",
+       "locator": "chapters on collodion era"
+      },
+      {
+       "source": "edwards-2001",
+       "locator": "reading photographs"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Process flow showing paper and glass negatives both leading to paper prints — a print on paper does not name its negative.",
+     "narration": "A portrait on paper is a good place to slow down. Someone might call it a calotype simply because it is on paper. That skips a step. Calotype names a process that began with a paper negative, while wet collodion used a glass negative that could also yield paper prints, including albumen prints. So paper in your hand tells you it is probably a print, not which kind of negative made it. Fine detail may lean toward glass, but scans and wear can mislead. Write what the surface shows, add a date or format clue if you have one, and leave the rest open.",
+     "slideTitle": "Paper print, but which negative?",
+     "slideBullets": [
+      "Paper alone does not mean calotype",
+      "Glass negatives also produced paper prints",
+      "Leave the negative open without further clues"
+     ],
+     "sourceRefs": [
+      {
+       "source": "marien-2021",
+       "locator": "chapters on invention"
+      },
+      {
+       "source": "marien-2021",
+       "locator": "chapters on collodion era"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Mounted portrait with separate tags for maker, payer and circulation — answer each separately and make every limit specific.",
+     "narration": "In your four hundred words, treat maker, payer, and circulation as three separate questions, because one answer does not supply the others. A studio name may identify who made a portrait without saying who paid. A card format suggests it could be exchanged, but not that this copy ever traveled. Then sharpen your three limits. Saying the picture cannot show everything is too vague to earn much. Better: it cannot show what the sitter felt, whether the clothes were theirs, or how they lived outside the studio. Each limit should name a particular thing someone might wrongly conclude from this particular image.",
+     "slideTitle": "Making your three limits bite",
+     "slideBullets": [
+      "Maker, payer and circulation are separate questions",
+      "Exchangeable format does not prove actual travel",
+      "Name the wrong conclusion each limit blocks"
+     ],
+     "sourceRefs": [
+      {
+       "source": "marien-2021",
+       "locator": "chapters on portrait commerce"
+      },
+      {
+       "source": "marien-2021",
+       "locator": "chapters on early portrait practice"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Archive record with caption and rights note side by side — permission to reuse and truth of a label are separate checks.",
+     "narration": "Imagine an archive caption that assigns a pictured person to a type. Edwards's work on colonial archives helps you ask why such a label was written and what encounter lay behind it. It does not certify the label. Batchen's discussion of knowledge claims helps you question why a photograph was trusted to prove anything. Rights guidance from the Library of Congress answers another matter entirely: whether a particular item may be reused. A picture can be free to copy and still carry a false or demeaning caption. Treating clearance as accuracy would be a clear mismatch.",
+     "slideTitle": "Cleared to copy is not correct",
+     "slideBullets": [
+      "Question why the type label was written",
+      "Rights guidance addresses reuse, not truth",
+      "Free images can carry demeaning captions"
+     ],
+     "sourceRefs": [
+      {
+       "source": "edwards-2001",
+       "locator": "chapters on colonial archives"
+      },
+      {
+       "source": "batchen-1997",
+       "locator": "chapters on photography and knowledge claims"
+      },
+      {
+       "source": "loc-prints",
+       "locator": "rights and reproductions guidance"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: visual or diagram for reading early photographs; say: Public-domain status is common for nineteenth-century work but must be verified per item, including later print and scan rights claims..",
+     "narration": "Bring the threads together before you practise. You will compare a studio portrait, a landscape survey, and a colonial documentation image. In each case, ask who made it, who paid, who is shown, and where the image traveled. The camera records light. People decide the rest. Your practice task is this: use one public-domain early photograph from the unit visuals. Write 400 words identifying process clues, maker/payer if known, sitter presentation, caption, and circulation, then list three things the image cannot prove. Then take a phone portrait of a consenting adult or a still life, holding the pose for ten seconds, and note how stillness changed the result. No purchase; consent required for any person. Judge the attempt against these tests: process identification cites visible surface/format clues; maker, payer, caption, and circulation are addressed, with unknowns stated; three limits of the image as evidence are named specifically. Finish by stating, in one sentence, what evidence would change your judgement; that sentence is the difference between an opinion and an argument.",
+     "slideTitle": "Practice and judgement",
+     "slideBullets": [
+      "Use one public-domain early photograph from the unit visuals. Write 400",
+      "First questions for an early photograph?",
+      "Practice and judgement"
+     ],
+     "sourceRefs": [
+      {
+       "source": "marien-2021",
+       "locator": "survey chapters"
+      }
+     ]
+    }
+   ],
+   "shortScript": [
+    {
+     "beat": "Slide: Process first: metal plate, paper print, or glass negative? Say the unit outcome in plain words: Explain photographic processes and early uses (portrait, survey, colonial documentation) critically.",
+     "narration": "In short, this unit asks you to do one thing well: explain photographic processes and early uses (portrait, survey, colonial documentation) critically. Photography began as chemistry and optics, then became a social habit. In 1839 the daguerreotype, a unique image on polished metal, was announced in France, and in Britain Talbot publicized photogenic drawing; his calotype, a paper negative that could make many prints, followed in 1841. Within a few years, portrait studios opened in cities across Europe, the Americas, West Africa, South Asia, and East Asia. Where a work is still in copyright, we describe it and point you to its holder rather than reproducing it, and no substitute image should be mistaken for the work itself.",
+     "slideTitle": "Photography I",
+     "slideBullets": [
+      "Daguerreotype (1839) produced a unique, detailed image on silvered copper",
+      "Daguerreotype versus calotype?",
+      "Invention and processes"
+     ],
+     "sourceRefs": [
+      {
+       "source": "marien-2021",
+       "locator": "chapters on invention"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: diagram for invention and processes; say the key distinction and one regional example.",
+     "narration": "First, Invention and processes. Daguerreotype (1839) produced a unique, detailed image on silvered copper; Talbot's calotype (1841) produced a paper negative for multiple prints, setting the negative-positive path. Wet collodion glass negatives from the 1850s combined detail with reproducibility and dominated until gelatin dry plates in the 1880s. One check to keep in mind: Daguerreotype versus calotype? Unique metal-plate image versus paper negative for many prints. A portrait that once needed a painter could now be bought by a clerk, a family, or a performer. Ask what reproduction changed: cost, reach, fidelity, and who gained or lost control of the image or the form. Early photographs needed stillness, money, and access to a studio or expedition. Governments and empires also used cameras to survey land, record buildings, classify people, and claim knowledge of colonized places. Those images are evidence, but not neutral evidence.",
+     "slideTitle": "Invention and processes",
+     "slideBullets": [
+      "Daguerreotype (1839) produced a unique, detailed image on silvered copper",
+      "Daguerreotype versus calotype?",
+      "Invention and processes"
+     ],
+     "sourceRefs": [
+      {
+       "source": "marien-2021",
+       "locator": "chapters on invention"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: diagram for portrait studios worldwide; say the key distinction and one regional example.",
+     "narration": "Next, Portrait studios worldwide. Portrait studios spread rapidly beyond Europe, with local photographers in West Africa, India, China, Japan, and Latin America adapting poses and props to local taste. Studio props, painted backdrops, dress, and pose were chosen signals of status and aspiration, not transparent records of daily life. One check to keep in mind: What did wet collodion change? Detailed glass negatives that could be printed repeatedly, dominating for decades. Separate what is observed from what is inferred; the observation can be checked by anyone, while the inference has to earn its keep. Look at the image on screen: daguerreotype, calotype, collodion, dry plate as process flow with unique vs multiple outputs; describe what you actually see before you interpret it. Look at the image on screen: caption and commissioning body recorded; describe what you actually see before you interpret it. Keep the chronology straight here, because a cause that arrives after its supposed effect is not a cause at all.",
+     "slideTitle": "Portrait studios worldwide",
+     "slideBullets": [
+      "Portrait studios spread rapidly beyond Europe, with local photographers in West",
+      "What did wet collodion change?",
+      "Portrait studios worldwide"
+     ],
+     "sourceRefs": [
+      {
+       "source": "marien-2021",
+       "locator": "chapters on global portraiture"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: diagram for survey, science, and empire; say the key distinction and one regional example.",
+     "narration": "Next, Survey, science, and empire. Government surveys photographed land, railways, and monuments to plan extraction, settlement, and administration. Colonial documentation classified people and customs for imperial knowledge; captions often imposed categories the pictured people did not choose. One check to keep in mind: Why did cartes de visite matter? Cheap small portraits became collectible and exchangeable widely. That change was real, and it was uneven. Ask who made this, for whom, and under what constraint, since the answer changes what the evidence can prove. Test the claim at a different scale: what reads clearly from across the room may dissolve, or reverse, at arm's length. Separate the designed thing from its photograph or advertisement, which is a second design with its own intentions. Name the material and the process before you name the style; style labels explain less than they appear to.",
+     "slideTitle": "Survey, science, and empire",
+     "slideBullets": [
+      "Government surveys photographed land, railways, and monuments to plan extraction, settlement",
+      "Why did cartes de visite matter?",
+      "Survey, science, and empire"
+     ],
+     "sourceRefs": [
+      {
+       "source": "marien-2021",
+       "locator": "chapters on survey photography"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: diagram for reading early photographs; say the key distinction and one regional example.",
+     "narration": "Next, Reading early photographs. Identify process, maker, payer, sitter, caption, and circulation before treating a photograph as evidence of what it shows. Long exposures and studio conventions shaped expression and pose; a stiff portrait is a technical and social product, not proof of stiff character. One check to keep in mind: Were early studios only European? No: local photographers worked across Africa, Asia, and Latin America. Notice what this leaves out, and whether the omission is a gap in the evidence or a choice made by the maker. One more check to keep in mind: Technique and convention shape expression. One more check to keep in mind: Absence is a framing choice. One more check to keep in mind: Captions served imperial classification.",
+     "slideTitle": "Reading early photographs",
+     "slideBullets": [
+      "Identify process, maker, payer, sitter, caption, and circulation before treating a",
+      "Were early studios only European?",
+      "Reading early photographs"
+     ],
+     "sourceRefs": [
+      {
+       "source": "marien-2021",
+       "locator": "chapters on invention"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: practice brief; say the no-added-cost task, consent or rights rule, and rubric.",
+     "narration": "Close with practice, not with summary alone. Your task: use one public-domain early photograph from the unit visuals. Write 400 words identifying process clues, maker/payer if known, sitter presentation, caption, and circulation, then list three things the image cannot prove. Then take a phone portrait of a consenting adult or a still life, holding the pose for ten seconds, and note how stillness changed the result. No purchase; consent required for any person. Check yourself against this standard: process identification cites visible surface/format clues; maker, payer, caption, and circulation are addressed, with unknowns stated. One last check to keep in mind: Negative-positive became photography's main path. If you can explain the unit to a friend in plain words, and say what evidence would change your mind, the short version has done its job.",
+     "slideTitle": "Practice and judgement",
+     "slideBullets": [
+      "Use one public-domain early photograph from the unit visuals. Write 400",
+      "First questions for an early photograph?",
+      "Practice and judgement"
+     ],
+     "sourceRefs": [
+      {
+       "source": "marien-2021",
+       "locator": "survey chapters"
+      }
+     ]
+    }
    ]
   },
   "coverage": [
@@ -2643,7 +5539,7 @@ export const SECTION_09_UNITS: ArtUnit[] = [
     "assessedBy": [
      "card:0",
      "card:1",
-     "quiz:0",
+     "quiz:5",
      "practice"
     ]
    },
@@ -2652,7 +5548,7 @@ export const SECTION_09_UNITS: ArtUnit[] = [
     "assessedBy": [
      "card:2",
      "card:3",
-     "quiz:1"
+     "quiz:4"
     ]
    },
    {
@@ -2668,7 +5564,7 @@ export const SECTION_09_UNITS: ArtUnit[] = [
     "assessedBy": [
      "card:6",
      "card:7",
-     "quiz:3",
+     "quiz:1",
      "practice"
     ]
    }
@@ -2812,7 +5708,7 @@ export const SECTION_09_UNITS: ArtUnit[] = [
       "sourceRefs": [
        {
         "source": "wells-2021",
-        "locator": "ethics chapters"
+        "locator": "discussion of consent, manipulation, and circulation in photographic ethics"
        }
       ]
      },
@@ -2922,7 +5818,7 @@ export const SECTION_09_UNITS: ArtUnit[] = [
     "sourceRefs": [
      {
       "source": "marien-2021",
-      "locator": "photojournalism chapters"
+      "locator": "discussion of photojournalism and the picture story"
      }
     ]
    },
@@ -2949,12 +5845,53 @@ export const SECTION_09_UNITS: ArtUnit[] = [
   ],
   "quiz": [
    {
+    "question": "Changing only a caption can do what to a photograph?",
+    "options": [
+     "Reverse its apparent meaning for viewers",
+     "Alter the date the photograph was taken",
+     "Change the chemical process that made it",
+     "Remove the need for consent from sitters"
+    ],
+    "answerIndex": 0,
+    "explanation": "Context steers reading.",
+    "synthesis": "Synthesis: editing ethics."
+   },
+   {
+    "question": "FSA documentary photographs both documented hardship and did what?",
+    "options": [
+     "Avoided captions and sequencing entirely",
+     "Sold luxury goods to magazine readers",
+     "Recorded only landscapes without people",
+     "Persuaded viewers for government policy"
+    ],
+    "answerIndex": 3,
+    "explanation": "Showing and persuading coexisted.",
+    "sourceRefs": [
+     {
+      "source": "loc-fsa",
+      "locator": "collection description"
+     }
+    ]
+   },
+   {
+    "question": "Sharp modernist focus does not guarantee what quality?",
+    "options": [
+     "Use of the camera's own way of seeing",
+     "Detail visible in the finished print",
+     "Difference from painterly pictorial style",
+     "Neutrality, since framing choices remain"
+    ],
+    "answerIndex": 3,
+    "explanation": "Selection still argues.",
+    "synthesis": "Synthesis: Wells truth claims."
+   },
+   {
     "question": "Pictorialist prints are most recognizable by what?",
     "options": [
-     "Sharp detail and extreme close cropping in most cases",
-     "Picture sequences with deadline captions as a general rule",
+     "Picture sequences with deadline captions",
+     "Sharp detail and extreme close cropping under those conditions",
      "Soft focus and painterly handworked surfaces",
-     "Photomontage of cut newspaper fragments in this context"
+     "Photomontage of cut newspaper fragments"
     ],
     "answerIndex": 2,
     "explanation": "Softness claimed fine-art status.",
@@ -2966,77 +5903,36 @@ export const SECTION_09_UNITS: ArtUnit[] = [
     ]
    },
    {
-    "question": "Sharp modernist focus does not guarantee what quality?",
-    "options": [
-     "Neutrality, since framing choices remain",
-     "Detail visible in the finished print",
-     "Difference from painterly pictorial style",
-     "Use of the camera's own way of seeing"
-    ],
-    "answerIndex": 0,
-    "explanation": "Selection still argues.",
-    "synthesis": "Synthesis: Wells truth claims."
-   },
-   {
-    "question": "FSA documentary photographs both documented hardship and did what?",
-    "options": [
-     "Sold luxury goods to magazine readers",
-     "Recorded only landscapes without people",
-     "Persuaded viewers for government policy",
-     "Avoided captions and sequencing entirely"
-    ],
-    "answerIndex": 2,
-    "explanation": "Showing and persuading coexisted.",
-    "sourceRefs": [
-     {
-      "source": "loc-fsa",
-      "locator": "collection description"
-     }
-    ]
-   },
-   {
-    "question": "Changing only a caption can do what to a photograph?",
-    "options": [
-     "Reverse its apparent meaning for viewers",
-     "Change the chemical process that made it in most cases",
-     "Alter the date the photograph was taken as a general rule",
-     "Remove the need for consent from sitters in this context"
-    ],
-    "answerIndex": 0,
-    "explanation": "Context steers reading.",
-    "synthesis": "Synthesis: editing ethics."
-   },
-   {
-    "question": "Photojournalism differs from single-image documentary mainly by what?",
-    "options": [
-     "Use of cameras instead of drawing tools in most cases",
-     "Interest in social conditions and reform as a general rule",
-     "Deadline picture sequences telling a story",
-     "Need for captions explaining the images in this context"
-    ],
-    "answerIndex": 2,
-    "explanation": "Sequence under deadline defines the form.",
-    "sourceRefs": [
-     {
-      "source": "marien-2021",
-      "locator": "photojournalism chapters"
-     }
-    ]
-   },
-   {
     "question": "Documentary ethics requires attention to which trio?",
     "options": [
      "Consent, caption accuracy, and return",
-     "Sharpness, contrast, and print size only",
      "Speed, exclusivity, and dramatic cropping",
-     "Fame, sales, and exhibition invitations"
+     "Fame, sales, and exhibition invitations",
+     "Sharpness, contrast, and print size only"
     ],
     "answerIndex": 0,
     "explanation": "Obligations run to pictured people.",
     "sourceRefs": [
      {
       "source": "wells-2021",
-      "locator": "ethics chapters"
+      "locator": "discussion of consent, manipulation, and circulation in photographic ethics"
+     }
+    ]
+   },
+   {
+    "question": "In the picture-story format compared here, photojournalism is distinguished mainly by what?",
+    "options": [
+     "Interest in social conditions and reform",
+     "A deadline picture-story sequence in this comparison",
+     "Need for captions explaining the images",
+     "Use of cameras instead of drawing tools as a general claim"
+    ],
+    "answerIndex": 1,
+    "explanation": "Deadline picture-story sequences are a common editorial convention, not a definition: photojournalism can be a single image and documentary work can be commissioned under deadline.",
+    "sourceRefs": [
+     {
+      "source": "marien-2021",
+      "locator": "discussion of photojournalism and the picture story"
      }
     ]
    }
@@ -3076,7 +5972,497 @@ export const SECTION_09_UNITS: ArtUnit[] = [
     "Slide: heading panel for Ethics of showing others; say why this question matters for judging design or media.",
     "Slide: visual or diagram for ethics of showing others; say: Consent, caption accuracy, and returning images to pictured communities are documentary ethics questions, not afterthoughts..",
     "Slide: visual or diagram for ethics of showing others; say: Azoulay argues photography creates a civil relation among photographer, pictured person, and viewer, with obligations on all sides..",
+    "Slide: Four framing diagrams of one generic scene — the same subject shifts approach as focus, framing, caption and audience change",
+    "Slide: One cropped street view branching into four uses — style alone cannot settle which approach a picture belongs to",
+    "Slide: A strip of five frames with captions beneath — plan, reorder and caption the practice sequence, then justify the omission",
+    "Slide: One home scene shown tightly cropped and wide with two captions — crop and wording steer what a viewer concludes.",
+    "Slide: A cut-and-recombined composition beside a cropped frame — visible and hidden construction both need checking against what they claim.",
+    "Slide: Caption strip asking whether a picture helped its subjects — rights notes and ethical arguments cannot show what happened to them.",
     "Slide: visual or diagram for ethics of showing others; say: Cropping, sequencing, and caption changes can reverse a photograph's apparent meaning without altering its pixels.."
+   ],
+   "deepScript": [
+    {
+     "beat": "Slide: heading panel for Pictorialism and art claims; say why this question matters for judging design or media.",
+     "narration": "This lecture is about Photography II: Modernism & Documentary. By the end, you should be able to do this: distinguish pictorialism, modernist, documentary, and photojournalist approaches. By 1900, cameras were smaller, films were faster, and photographs filled newspapers, magazines, exhibitions, and family albums. Photographers argued about what the medium should be. Pictorialists made soft, painterly prints to claim art status. Look at the image on screen: FSA/OWI photograph with item rights verified; caption, photographer, and commissioning context recorded; describe what you actually see before you interpret it. Where a work is still in copyright, we describe it and point you to its holder rather than reproducing it, and no substitute image should be mistaken for the work itself. Keep the chronology straight here, because a cause that arrives after its supposed effect is not a cause at all.",
+     "slideTitle": "Photography II",
+     "slideBullets": [
+      "Pictorialism used soft focus, textured papers, and handwork to claim photography",
+      "What did pictorialists want?",
+      "Pictorialism and art claims"
+     ],
+     "sourceRefs": [
+      {
+       "source": "marien-2021",
+       "locator": "chapters on pictorialism"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: visual or diagram for pictorialism and art claims; say: Pictorialism used soft focus, textured papers, and handwork to claim photography as fine art in the decades around 1900..",
+     "narration": "Now to Pictorialism and art claims. Pictorialism used soft focus, textured papers, and handwork to claim photography as fine art in the decades around 1900. One check to keep in mind: Modernist photography rejected what? Painterly imitation, favoring sharp detail and unusual viewpoint. Modernists answered with sharp focus, odd angles, close crops, and honest materials. Name the material and the process before you name the style; style labels explain less than they appear to. One more check to keep in mind: Obligations run to pictured people.",
+     "slideTitle": "Pictorialism and art claims",
+     "slideBullets": [
+      "Pictorialism used soft focus, textured papers, and handwork to claim photography",
+      "Modernist photography rejected what?",
+      "Pictorialism and art claims"
+     ],
+     "sourceRefs": [
+      {
+       "source": "marien-2021",
+       "locator": "chapters on pictorialism"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: visual or diagram for pictorialism and art claims; say: Camera clubs and salons worldwide, including in Japan and India, debated art photography in local terms..",
+     "narration": "Stay with Pictorialism and art claims for a moment. Camera clubs and salons worldwide, including in Japan and India, debated art photography in local terms. One check to keep in mind: What is photomontage? Cutting and recombining images to argue, with construction visible. One more check to keep in mind: Softness claimed fine-art status. Follow the object from maker to user, and mark where design decisions were actually taken, and by whom. You will practice a short documentary sequence with a phone camera, with consent, and caption it honestly.",
+     "slideTitle": "Pictorialism and art claims",
+     "slideBullets": [
+      "Camera clubs and salons worldwide, including in Japan and India, debated",
+      "What is photomontage?",
+      "Pictorialism and art claims"
+     ],
+     "sourceRefs": [
+      {
+       "source": "marien-2021",
+       "locator": "chapters on global art photography"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: visual or diagram for pictorialism and art claims; say: Modernist photographers rejected painterly imitation for sharp detail, unusual viewpoint, and the camera's own seeing..",
+     "narration": "The next step is Pictorialism and art claims. Modernist photographers rejected painterly imitation for sharp detail, unusual viewpoint, and the camera's own seeing. One check to keep in mind: Documentary photography claims to do what? Show social conditions for reform, record, or witness, with captions. Documentary photographers took cameras into farms, streets, factories, and homes to show social conditions. Look at the image on screen: photo-story sequence strip with caption slots and editing choices marked; describe what you actually see before you interpret it. If two explanations fit the same evidence, prefer the one that also explains the awkward detail, not only the obvious one. The useful question is not whether this sounds plausible, but what you would expect to see if it were true, and what would count against it.",
+     "slideTitle": "Pictorialism and art claims",
+     "slideBullets": [
+      "Modernist photographers rejected painterly imitation for sharp detail, unusual viewpoint, and",
+      "Documentary photography claims to do what?",
+      "Pictorialism and art claims"
+     ],
+     "sourceRefs": [
+      {
+       "source": "wells-2021",
+       "locator": "chapters on modernist photography"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: heading panel for Modernist seeing; say why this question matters for judging design or media.",
+     "narration": "Turn to Pictorialism and art claims and slow down. Straight photography still involves choices of framing, timing, and printing; sharpness is not the same as neutrality. One check to keep in mind: Why are FSA images usable here? US-government work, generally public domain, verified per item at LOC. Watch how the parts are joined, literally or figuratively, since joins are where intentions meet resistance. Compare this with the previous point: the contrast, not either point alone, is what sharpens your judgement here.",
+     "slideTitle": "Pictorialism and art claims",
+     "slideBullets": [
+      "Straight photography still involves choices of framing, timing, and printing",
+      "Why are FSA images usable here?",
+      "Pictorialism and art claims"
+     ],
+     "sourceRefs": [
+      {
+       "source": "marien-2021",
+       "locator": "chapters on pictorialism"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: visual or diagram for modernist seeing; say: Close crop, diagonal composition, photomontage, and new printing papers made modernist photographs look unlike painting or earlier portraiture..",
+     "narration": "Now to Modernist seeing. Bauhaus, Soviet, Mexican, and Japanese modernisms each tied photography to different social and artistic programs. One check to keep in mind: Photojournalism meaning is shaped by what besides shooting? Editing, sequencing, and captioning under deadline. Photojournalists worked to deadlines, telling stories in sequences of pictures with captions. One more check to keep in mind: Selection still argues. Consider the audience this was made for, and what that audience already knew, feared, or wanted to be told. Say it back in plain words, without the technical term, and check that the meaning survives the translation.",
+     "slideTitle": "Modernist seeing",
+     "slideBullets": [
+      "Bauhaus, Soviet, Mexican, and Japanese modernisms each tied photography to different",
+      "Photojournalism meaning is shaped by what besides shooting?",
+      "Modernist seeing"
+     ],
+     "sourceRefs": [
+      {
+       "source": "marien-2021",
+       "locator": "chapters on interwar photography"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: visual or diagram for modernist seeing; say: Bauhaus, Soviet, Mexican, and Japanese modernisms each tied photography to different social and artistic programs..",
+     "narration": "Stay with Modernist seeing for a moment. Photomontage cut and recombined images to argue politically, making construction visible rather than hiding it. One check to keep in mind: Sontag's warning about suffering images? They can witness and also turn suffering into spectacle. Distinguish a surviving example from a typical one; survival is itself a filter, and it is rarely neutral. Keep your sequence small, your captions exact, and your consent clear, because those habits are the documentary craft.",
+     "slideTitle": "Modernist seeing",
+     "slideBullets": [
+      "Photomontage cut and recombined images to argue politically, making construction visible",
+      "Sontag's warning about suffering images?",
+      "Modernist seeing"
+     ],
+     "sourceRefs": [
+      {
+       "source": "wells-2021",
+       "locator": "chapters on montage and politics"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: visual or diagram for modernist seeing; say: Photomontage cut and recombined images to argue politically, making construction visible rather than hiding it..",
+     "narration": "The next step is Modernist seeing. Advertising and magazine design absorbed modernist photography, linking art experiment to commerce. One check to keep in mind: Azoulay's civil contract idea? Photography binds photographer, pictured person, and viewer with obligations. These approaches overlapped, and the same photographer might move between them. Ask what reproduction changed: cost, reach, fidelity, and who gained or lost control of the image or the form. Look for the boundary case, the example that nearly breaks the rule, because that is where the rule shows what it really covers.",
+     "slideTitle": "Modernist seeing",
+     "slideBullets": [
+      "Advertising and magazine design absorbed modernist photography, linking art experiment to",
+      "Azoulay's civil contract idea?",
+      "Modernist seeing"
+     ],
+     "sourceRefs": [
+      {
+       "source": "meggs-purvis-2016",
+       "locator": "chapters on photography in graphic design"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: heading panel for Documentary and photojournalism; say why this question matters for judging design or media.",
+     "narration": "Turn to Documentary and photojournalism and slow down. Documentary photography claims to show social conditions for reform, record, or witness, usually with captions and sequence. One check to keep in mind: What did pictorialists want? Art status through soft focus, textured paper, and handwork. One more check to keep in mind: Showing and persuading coexisted. Ask what a sceptic would demand next, and whether the material in this unit can supply it or honestly cannot. Separate what is observed from what is inferred; the observation can be checked by anyone, while the inference has to earn its keep.",
+     "slideTitle": "Documentary and photojournalism",
+     "slideBullets": [
+      "Documentary photography claims to show social conditions for reform, record, or",
+      "What did pictorialists want?",
+      "Documentary and photojournalism"
+     ],
+     "sourceRefs": [
+      {
+       "source": "wells-2021",
+       "locator": "documentary chapters"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: visual or diagram for documentary and photojournalism; say: Documentary photography claims to show social conditions for reform, record, or witness, usually with captions and sequence..",
+     "narration": "Now to Documentary and photojournalism. FSA/OWI photographers in the 1930s-40s made US-government images, generally public domain, that documented hardship and also persuaded for New Deal policy. They also spread worldwide. Follow the money, the labour, and the maintenance, because all three leave traces that formal analysis alone will miss. Ask who made this, for whom, and under what constraint, since the answer changes what the evidence can prove.",
+     "slideTitle": "Documentary and photojournalism",
+     "slideBullets": [
+      "FSA/OWI photographers in the 1930s-40s made US-government images, generally public domain",
+      "Modernist photography rejected what?",
+      "Documentary and photojournalism"
+     ],
+     "sourceRefs": [
+      {
+       "source": "loc-fsa",
+       "locator": "FSA/OWI collection rights note"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: visual or diagram for documentary and photojournalism; say: FSA/OWI photographers in the 1930s-40s made US-government images, generally public domain, that documented hardship and also persuaded for New Deal po.",
+     "narration": "Stay with Documentary and photojournalism for a moment. Photojournalism tells a story under deadline in picture sequences; editing and captioning shape meaning as much as shooting. Check the term against its opposite: if everything counts as an example, the term has stopped doing work. Notice what this leaves out, and whether the omission is a gap in the evidence or a choice made by the maker.",
+     "slideTitle": "Documentary and photojournalism",
+     "slideBullets": [
+      "Photojournalism tells a story under deadline in picture sequences",
+      "What is photomontage?",
+      "Documentary and photojournalism"
+     ],
+     "sourceRefs": [
+      {
+       "source": "marien-2021",
+       "locator": "chapters on photojournalism"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: visual or diagram for documentary and photojournalism; say: Photojournalism tells a story under deadline in picture sequences.",
+     "narration": "The next step is Ethics of showing others. Consent, caption accuracy, and returning images to pictured communities are documentary ethics questions, not afterthoughts. Studios and magazines in Japan, India, Mexico, South Africa, and elsewhere made modern photography in local forms, not as copies of Paris or New York. One more check to keep in mind: Context steers reading. Revisit the opening question with this point in hand, and see whether your first answer still stands. Test the claim at a different scale: what reads clearly from across the room may dissolve, or reverse, at arm's length.",
+     "slideTitle": "Ethics of showing others",
+     "slideBullets": [
+      "Consent, caption accuracy, and returning images to pictured communities are documentary",
+      "Documentary photography claims to do what?",
+      "Ethics of showing others"
+     ],
+     "sourceRefs": [
+      {
+       "source": "wells-2021",
+       "locator": "discussion of consent, manipulation, and circulation in photographic ethics"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: heading panel for Ethics of showing others; say why this question matters for judging design or media.",
+     "narration": "Turn to Ethics of showing others and slow down. Azoulay argues photography creates a civil relation among photographer, pictured person, and viewer, with obligations on all sides. Separate the designed thing from its photograph or advertisement, which is a second design with its own intentions. When you meet What did pictorialists want in a new example, identify it from evidence first and name it second, not the other way round.",
+     "slideTitle": "Ethics of showing others",
+     "slideBullets": [
+      "Azoulay argues photography creates a civil relation among photographer, pictured person",
+      "Why are FSA images usable here?",
+      "Ethics of showing others"
+     ],
+     "sourceRefs": [
+      {
+       "source": "azoulay-2008",
+       "locator": "Ethics of showing others"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: visual or diagram for ethics of showing others; say: Consent, caption accuracy, and returning images to pictured communities are documentary ethics questions, not afterthoughts..",
+     "narration": "Now to Ethics of showing others. Cropping, sequencing, and caption changes can reverse a photograph's apparent meaning without altering its pixels. Documentary raised hard questions that remain open. Look at the edges and the back, not only the celebrated front; makers often reveal their priorities where they expect no audience. A quick self-test on What did pictorialists want: explain it to someone who has never seen this unit, using one example and one non-example.",
+     "slideTitle": "Ethics of showing others",
+     "slideBullets": [
+      "Cropping, sequencing, and caption changes can reverse a photograph's apparent meaning",
+      "Photojournalism meaning is shaped by what besides shooting?",
+      "Ethics of showing others"
+     ],
+     "sourceRefs": [
+      {
+       "source": "marien-2021",
+       "locator": "chapters on pictorialism"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: visual or diagram for ethics of showing others; say: Azoulay argues photography creates a civil relation among photographer, pictured person, and viewer, with obligations on all sides..",
+     "narration": "Stay with Ethics of showing others for a moment. Documentary traditions in South Africa, India, Latin America, and elsewhere documented their own societies against colonial and state narratives. One more check to keep in mind: Deadline picture-story sequences are a common editorial convention, not a definition: photojournalism can be a single image and documentary work can be commissioned under deadline. Hold that claim up against the example in front of you, and name the exact feature that supports it before you move on.",
+     "slideTitle": "Ethics of showing others",
+     "slideBullets": [
+      "Documentary traditions in South Africa, India, Latin America, and elsewhere documented",
+      "Sontag's warning about suffering images?",
+      "Ethics of showing others"
+     ],
+     "sourceRefs": [
+      {
+       "source": "marien-2021",
+       "locator": "postwar documentary chapters"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Four framing diagrams of one generic scene — the same subject shifts approach as focus, framing, caption and audience change",
+     "narration": "Picture one ordinary scene, say a person working at home, and hand it to four photographers. The first softens the focus, prints on textured paper, and works the surface by hand. You are meant to feel you are looking at art, so that is the pictorialist. The second moves in close, tilts the composition onto a diagonal, and keeps every detail crisp. Here the camera's own way of seeing is the point. The third steps back enough to show the conditions around the worker, then writes a caption saying what a viewer needs to know. That is a documentary aim. The fourth shoots several moments against a deadline, so an editor can build a sequence. The scene never changed. Focus, framing, caption, and intended audience did, and those are your evidence.",
+     "slideTitle": "One Scene, Four Photographers",
+     "slideBullets": [
+      "Soft, handworked print signals a claim to art",
+      "Close diagonal crop foregrounds the camera's seeing",
+      "Context, captions and sequence reveal documentary or news aims"
+     ],
+     "sourceRefs": [
+      {
+       "source": "marien-2021",
+       "locator": "pictorialism chapters"
+      },
+      {
+       "source": "wells-2021",
+       "locator": "modernism chapters"
+      },
+      {
+       "source": "wells-2021",
+       "locator": "documentary chapters"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: One cropped street view branching into four uses — style alone cannot settle which approach a picture belongs to",
+     "narration": "The labels get harder when a single picture could wear two of them. Imagine a sharply focused, dramatically cropped view of a street. Sharpness alone will not tell you whether it is modernist experiment, social witness, or news. Ask what job it was given. Hung as a study of shape and viewpoint, it leans modernist. Captioned and sequenced to press for reform, it leans documentary. Edited into a magazine story under deadline, it works as photojournalism. Set into an advertisement, that same modern look is serving commerce. A common mistake is to treat the style as a verdict on truthfulness. A better answer names the visual choice, then the use, and admits when you know one but not the other.",
+     "slideTitle": "When Labels Overlap",
+     "slideBullets": [
+      "Sharp focus alone cannot identify the approach",
+      "Use and setting change how a picture works",
+      "Name the visual choice, then the use"
+     ],
+     "sourceRefs": [
+      {
+       "source": "marien-2021",
+       "locator": "chapters on interwar photography"
+      },
+      {
+       "source": "meggs-purvis-2016",
+       "locator": "chapters on photography in graphic design"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: A strip of five frames with captions beneath — plan, reorder and caption the practice sequence, then justify the omission",
+     "narration": "For your five pictures, pick a routine you have permission to photograph, and decide what the sequence will argue before you shoot. Hands, tools, a doorway, and an empty chair can carry a story with nobody identifiable in it. Then edit. Try swapping your first and last frames, and notice whether the routine now seems to be starting, ending, or stalled. Write each caption with who, where, when, and what is not shown. A line such as, the rest of the room is outside the frame, keeps a viewer from assuming too much. For the omitted picture, be concrete. Perhaps it exposed someone who had not agreed, or suggested a mood the moment did not have. Say which, and why.",
+     "slideTitle": "Building Your Five-Frame Sequence",
+     "slideBullets": [
+      "Objects and spaces can tell a story without people",
+      "Reordering frames tests what your sequence argues",
+      "Give a concrete reason for the omitted picture"
+     ],
+     "sourceRefs": [
+      {
+       "source": "wells-2021",
+       "locator": "discussion of consent, manipulation, and circulation in photographic ethics"
+      },
+      {
+       "source": "marien-2021",
+       "locator": "chapters on photojournalism"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: One home scene shown tightly cropped and wide with two captions — crop and wording steer what a viewer concludes.",
+     "narration": "Take a documentary picture of someone at home and change nothing inside the pixels you keep. First, crop tightly to a tired face and empty hands, and the viewer may read defeat. Widen the frame to include tools and unfinished work, and the same person may seem interrupted in a busy day. Next, swap captions. One naming the person, place, and date invites you to see a particular life. One reading only poverty turns that person into an example. Before trusting either version, ask what the fuller frame contains and who wrote the words beneath it.",
+     "slideTitle": "Tight crop, wide frame, two captions",
+     "slideBullets": [
+      "Cropping can turn activity into apparent defeat",
+      "Specific captions point to a particular life",
+      "Check the fuller frame and caption's author"
+     ],
+     "sourceRefs": [
+      {
+       "source": "wells-2021",
+       "locator": "documentary chapters"
+      },
+      {
+       "source": "wells-2021",
+       "locator": "discussion of consent, manipulation, and circulation in photographic ethics"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: A cut-and-recombined composition beside a cropped frame — visible and hidden construction both need checking against what they claim.",
+     "narration": "A photomontage and a quietly cropped news picture are both constructed, but they treat you differently. In the montage, cut edges, clashing scales, or impossible combinations can announce that someone assembled an argument. You are invited to read the joins. A crop leaves no seam inside the frame, so it can pass as simply what was there. That difference does not make the montage truer or the crop dishonest. Montage can push a political claim hard, and a careful crop can sharpen an accurate one. The check is whether the finished picture, with its caption, leads viewers to believe something the source material cannot support.",
+     "slideTitle": "Seams you see and cuts you don't",
+     "slideBullets": [
+      "Montage can announce its own assembly",
+      "Crops may pass as simply what happened",
+      "Judge the belief produced against the evidence"
+     ],
+     "sourceRefs": [
+      {
+       "source": "wells-2021",
+       "locator": "chapters on montage and politics"
+      },
+      {
+       "source": "marien-2021",
+       "locator": "discussion of photojournalism and the picture story"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Caption strip asking whether a picture helped its subjects — rights notes and ethical arguments cannot show what happened to them.",
+     "narration": "Suppose someone says a Farm Security Administration photograph helped the family it shows. The Library of Congress rights note concerns reuse of that collection, so it cannot settle benefit. Sontag's essays can sharpen your worry that distant viewers receive a spectacle. Azoulay's civil contract asks what obligations you, the photographer, and the pictured person hold toward one another. Neither argument reports what happened to this family. That claim would need evidence about their lives afterward. Without it, say the picture was made to document and persuade, and leave the help unproven.",
+     "slideTitle": "Did the picture help that family?",
+     "slideBullets": [
+      "A rights note cannot show benefit",
+      "Ethical arguments frame duties, not outcomes",
+      "Claims of help need later evidence"
+     ],
+     "sourceRefs": [
+      {
+       "source": "loc-fsa",
+       "locator": "rights note"
+      },
+      {
+       "source": "sontag-1977",
+       "locator": "essays on documentary and suffering"
+      },
+      {
+       "source": "azoulay-2008",
+       "locator": "introduction and civil contract chapters"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: visual or diagram for ethics of showing others; say: Cropping, sequencing, and caption changes can reverse a photograph's apparent meaning without altering its pixels..",
+     "narration": "Bring the threads together before you practise. Who gives consent? Does a caption explain or distort? Can a photograph of poverty help the people pictured, or mainly move distant viewers? Government documentary, such as United States Farm Security Administration work in the 1930s, produced public-domain images of great power and clear persuasion. Your practice task is this: make a five-image phone documentary sequence about a place or routine you have permission to photograph. People only with clear consent; otherwise photograph objects and spaces. Caption each image with who, where, when, and what is not shown. Then write 250 words on your framing, sequencing, and one image you chose not to take or share, and why. No purchase or upload required. Judge the attempt against these tests: five images form a sequence with honest, specific captions; consent is documented for any person pictured, or people are excluded; framing and sequencing choices are explained as arguments. Finish by stating, in one sentence, what evidence would change your judgement; that sentence is the difference between an opinion and an argument.",
+     "slideTitle": "Practice and judgement",
+     "slideBullets": [
+      "Make a five-image phone documentary sequence about a place or routine",
+      "Azoulay's civil contract idea?",
+      "Practice and judgement"
+     ],
+     "sourceRefs": [
+      {
+       "source": "marien-2021",
+       "locator": "postwar documentary chapters"
+      }
+     ]
+    }
+   ],
+   "shortScript": [
+    {
+     "beat": "Slide: Documentary shows and persuades at once. Say the unit outcome in plain words: Distinguish pictorialism, modernist, documentary, and photojournalist approaches.",
+     "narration": "In short, this unit asks you to do one thing well: distinguish pictorialism, modernist, documentary, and photojournalist approaches. By 1900, cameras were smaller, films were faster, and photographs filled newspapers, magazines, exhibitions, and family albums. Photographers argued about what the medium should be. Pictorialists made soft, painterly prints to claim art status. Where a work is still in copyright, we describe it and point you to its holder rather than reproducing it, and no substitute image should be mistaken for the work itself.",
+     "slideTitle": "Photography II",
+     "slideBullets": [
+      "Pictorialism used soft focus, textured papers, and handwork to claim photography",
+      "What did pictorialists want?",
+      "Pictorialism and art claims"
+     ],
+     "sourceRefs": [
+      {
+       "source": "marien-2021",
+       "locator": "chapters on pictorialism"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: diagram for pictorialism and art claims; say the key distinction and one regional example.",
+     "narration": "First, Pictorialism and art claims. Pictorialism used soft focus, textured papers, and handwork to claim photography as fine art in the decades around 1900. Camera clubs and salons worldwide, including in Japan and India, debated art photography in local terms. One check to keep in mind: What did pictorialists want? Art status through soft focus, textured paper, and handwork. Modernists answered with sharp focus, odd angles, close crops, and honest materials. Ask what reproduction changed: cost, reach, fidelity, and who gained or lost control of the image or the form. Photojournalists worked to deadlines, telling stories in sequences of pictures with captions. These approaches overlapped, and the same photographer might move between them. They also spread worldwide. Studios and magazines in Japan, India, Mexico, South Africa, and elsewhere made modern photography in local forms, not as copies of Paris or New York.",
+     "slideTitle": "Pictorialism and art claims",
+     "slideBullets": [
+      "Pictorialism used soft focus, textured papers, and handwork to claim photography",
+      "What did pictorialists want?",
+      "Pictorialism and art claims"
+     ],
+     "sourceRefs": [
+      {
+       "source": "marien-2021",
+       "locator": "chapters on pictorialism"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: diagram for modernist seeing; say the key distinction and one regional example.",
+     "narration": "Next, Modernist seeing. Close crop, diagonal composition, photomontage, and new printing papers made modernist photographs look unlike painting or earlier portraiture. Bauhaus, Soviet, Mexican, and Japanese modernisms each tied photography to different social and artistic programs. One check to keep in mind: Modernist photography rejected what? Painterly imitation, favoring sharp detail and unusual viewpoint. Ask what a sceptic would demand next, and whether the material in this unit can supply it or honestly cannot. Look at the image on screen: photo-story sequence strip with caption slots and editing choices marked; describe what you actually see before you interpret it. Look at the image on screen: FSA/OWI photograph with item rights verified; caption, photographer, and commissioning context recorded; describe what you actually see before you interpret it. Look at the edges and the back, not only the celebrated front; makers often reveal their priorities where they expect no audience. The useful question is not whether this sounds plausible, but what you would expect to see if it were true, and what would count against it.",
+     "slideTitle": "Modernist seeing",
+     "slideBullets": [
+      "Close crop, diagonal composition, photomontage, and new printing papers made modernist",
+      "Modernist photography rejected what?",
+      "Modernist seeing"
+     ],
+     "sourceRefs": [
+      {
+       "source": "marien-2021",
+       "locator": "modernism chapters"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: diagram for documentary and photojournalism; say the key distinction and one regional example.",
+     "narration": "Next, Documentary and photojournalism. Documentary photography claims to show social conditions for reform, record, or witness, usually with captions and sequence. FSA/OWI photographers in the 1930s-40s made US-government images, generally public domain, that documented hardship and also persuaded for New Deal policy. One check to keep in mind: What is photomontage? Cutting and recombining images to argue, with construction visible. Documentary photographers took cameras into farms, streets, factories, and homes to show social conditions. Follow the money, the labour, and the maintenance, because all three leave traces that formal analysis alone will miss. Revisit the opening question with this point in hand, and see whether your first answer still stands. Separate the designed thing from its photograph or advertisement, which is a second design with its own intentions. Hold that claim up against the example in front of you, and name the exact feature that supports it before you move on.",
+     "slideTitle": "Documentary and photojournalism",
+     "slideBullets": [
+      "Documentary photography claims to show social conditions for reform, record, or",
+      "What is photomontage?",
+      "Documentary and photojournalism"
+     ],
+     "sourceRefs": [
+      {
+       "source": "wells-2021",
+       "locator": "documentary chapters"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: diagram for ethics of showing others; say the key distinction and one regional example.",
+     "narration": "Next, Ethics of showing others. Consent, caption accuracy, and returning images to pictured communities are documentary ethics questions, not afterthoughts. Azoulay argues photography creates a civil relation among photographer, pictured person, and viewer, with obligations on all sides. One check to keep in mind: Documentary photography claims to do what? Show social conditions for reform, record, or witness, with captions. Check the term against its opposite: if everything counts as an example, the term has stopped doing work. One more check to keep in mind: Selection still argues. One more check to keep in mind: Showing and persuading coexisted. One more check to keep in mind: Context steers reading. One more check to keep in mind: Deadline picture-story sequences are a common editorial convention, not a definition: photojournalism can be a single image and documentary work can be commissioned under deadline.",
+     "slideTitle": "Ethics of showing others",
+     "slideBullets": [
+      "Consent, caption accuracy, and returning images to pictured communities are documentary",
+      "Documentary photography claims to do what?",
+      "Ethics of showing others"
+     ],
+     "sourceRefs": [
+      {
+       "source": "wells-2021",
+       "locator": "discussion of consent, manipulation, and circulation in photographic ethics"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: practice brief; say the no-added-cost task, consent or rights rule, and rubric.",
+     "narration": "Close with practice, not with summary alone. Your task: make a five-image phone documentary sequence about a place or routine you have permission to photograph. People only with clear consent; otherwise photograph objects and spaces. Caption each image with who, where, when, and what is not shown. Then write 250 words on your framing, sequencing, and one image you chose not to take or share, and why. No purchase or upload required. Check yourself against this standard: five images form a sequence with honest, specific captions; consent is documented for any person pictured, or people are excluded. One last check to keep in mind: Softness claimed fine-art status. If you can explain the unit to a friend in plain words, and say what evidence would change your mind, the short version has done its job.",
+     "slideTitle": "Practice and judgement",
+     "slideBullets": [
+      "Make a five-image phone documentary sequence about a place or routine",
+      "Azoulay's civil contract idea?",
+      "Practice and judgement"
+     ],
+     "sourceRefs": [
+      {
+       "source": "marien-2021",
+       "locator": "postwar documentary chapters"
+      }
+     ]
+    }
    ]
   },
   "coverage": [
@@ -3085,7 +6471,7 @@ export const SECTION_09_UNITS: ArtUnit[] = [
     "assessedBy": [
      "card:0",
      "card:1",
-     "quiz:0",
+     "quiz:3",
      "practice"
     ]
    },
@@ -3094,7 +6480,7 @@ export const SECTION_09_UNITS: ArtUnit[] = [
     "assessedBy": [
      "card:2",
      "card:3",
-     "quiz:1"
+     "quiz:2"
     ]
    },
    {
@@ -3102,7 +6488,7 @@ export const SECTION_09_UNITS: ArtUnit[] = [
     "assessedBy": [
      "card:4",
      "card:5",
-     "quiz:2"
+     "quiz:1"
     ]
    },
    {
@@ -3110,7 +6496,7 @@ export const SECTION_09_UNITS: ArtUnit[] = [
     "assessedBy": [
      "card:6",
      "card:7",
-     "quiz:3",
+     "quiz:0",
      "practice"
     ]
    }
@@ -3126,7 +6512,7 @@ export const SECTION_09_UNITS: ArtUnit[] = [
    "photography-modernism-documentary"
   ],
   "outcome": "Assess digital/phone photography, consent, manipulation, and synthetic images.",
-  "entry": "Most photographs today are made with phones, edited by software before you see them, and shared within minutes. That ease changed who can make images and who can be pictured without knowing. A phone camera adjusts exposure, color, and sharpness automatically. Filters and beauty modes reshape faces and skin. Computational modes combine several frames into one picture that no single moment quite matches. Synthetic images, made by models trained on vast picture collections, can imitate photographs of events that never happened. None of this makes photography useless as evidence. It makes checking more important. Ask where an image came from, who made it, what was changed, and whether other sources agree. Consent also changed. A bystander, a child, a patient, or a protester can be identified, located, and harmed from a shared image and its metadata. Photographers now decide not only whether to take a picture, but whether to share, caption, blur, delay, or delete it. Artists use these same tools critically: staging, appropriating, and remixing images to question truth, identity, and power. This unit covers digital and phone photography, manipulation from cropping to synthesis, and the ethics of consent and circulation. Practice uses your phone camera at no added cost, with consent as a hard rule.",
+  "entry": "Many photographs today are made with phones, processed by software before you see them, and shared quickly. That ease changed who can make images and who can be pictured without knowing. A phone camera adjusts exposure, color, and sharpness automatically. Filters and beauty modes reshape faces and skin. Computational modes combine several frames into one picture that no single moment quite matches. Synthetic images, made by models trained on vast picture collections, can imitate photographs of events that never happened. None of this makes photography useless as evidence. It makes checking more important. Ask where an image came from, who made it, what was changed, and whether other sources agree. Consent also changed. A bystander, a child, a patient, or a protester can be identified, located, and harmed from a shared image and its metadata. Photographers now decide not only whether to take a picture, but whether to share, caption, blur, delay, or delete it. Artists use these same tools critically: staging, appropriating, and remixing images to question truth, identity, and power. This unit covers digital and phone photography, manipulation from cropping to synthesis, and the ethics of consent and circulation. Practice uses your phone camera at no added cost, with consent as a hard rule.",
   "study": [
    {
     "heading": "Phone and computational photography",
@@ -3141,11 +6527,11 @@ export const SECTION_09_UNITS: ArtUnit[] = [
       ]
      },
      {
-      "text": "Computational modes combine frames for night, portrait blur, and dynamic range, producing images no single exposure recorded.",
+      "text": "Computational modes may combine frames for night and dynamic-range capture, while portrait blur may instead use depth estimation and synthetic rendering; the method varies by device, producing images no single exposure recorded.",
       "sourceRefs": [
        {
         "source": "ritchin-2013",
-        "locator": "chapters on digital transformation"
+        "locator": "discussion of digital transformation of photographic practice"
        }
       ]
      },
@@ -3208,7 +6594,7 @@ export const SECTION_09_UNITS: ArtUnit[] = [
       "sourceRefs": [
        {
         "source": "wells-2021",
-        "locator": "ethics chapters"
+        "locator": "discussion of consent, manipulation, and circulation in photographic ethics"
        }
       ]
      },
@@ -3253,7 +6639,7 @@ export const SECTION_09_UNITS: ArtUnit[] = [
       ]
      },
      {
-      "text": "Copyright in contemporary photography belongs to makers; this unit describes and links recent work rather than hosting it without license.",
+      "text": "Copyright in a contemporary photograph commonly starts with the photographer, subject to employment, work-made-for-hire, assignment, and other jurisdiction-specific rules, so identify the actual rights holder before reuse; this unit describes and links recent work rather than hosting it without license.",
       "synthesis": "Synthesis: plan rights rule for contemporary work."
      },
      {
@@ -3323,7 +6709,7 @@ export const SECTION_09_UNITS: ArtUnit[] = [
     "sourceRefs": [
      {
       "source": "ritchin-2013",
-      "locator": "ethics chapters"
+      "locator": "discussion of consent, manipulation, and circulation in photographic ethics"
      }
     ]
    },
@@ -3338,7 +6724,7 @@ export const SECTION_09_UNITS: ArtUnit[] = [
     "sourceRefs": [
      {
       "source": "wells-2021",
-      "locator": "ethics chapters"
+      "locator": "discussion of consent, manipulation, and circulation in photographic ethics"
      }
     ]
    },
@@ -3360,14 +6746,65 @@ export const SECTION_09_UNITS: ArtUnit[] = [
   ],
   "quiz": [
    {
-    "question": "A phone night-mode image is best described how?",
+    "question": "Consent from a pictured adult should explicitly cover what?",
     "options": [
-     "A single unaltered exposure of one moment in most cases",
-     "A painting copied by the phone camera as a general rule",
-     "An image with no maker choices involved in this context",
-     "Several frames merged by software processing"
+     "Sharing, captioning, and later reuse plans",
+     "The photographer's choice of phone model",
+     "Only the moment the shutter was pressed",
+     "Whether the image is stored as a file"
+    ],
+    "answerIndex": 0,
+    "explanation": "Consent extends beyond taking.",
+    "sourceRefs": [
+     {
+      "source": "wells-2021",
+      "locator": "discussion of consent, manipulation, and circulation in photographic ethics"
+     }
+    ]
+   },
+   {
+    "question": "Which alteration most breaks a news photograph's contract?",
+    "options": [
+     "Compositing elements that were never together",
+     "Correcting overall brightness for printing",
+     "Adding an accurate caption with names",
+     "Cropping slightly for page layout needs"
+    ],
+    "answerIndex": 0,
+    "explanation": "Content alteration crosses the line.",
+    "sourceRefs": [
+     {
+      "source": "ritchin-2013",
+      "locator": "discussion of consent, manipulation, and circulation in photographic ethics"
+     }
+    ]
+   },
+   {
+    "question": "Staged art photography differs from news photography by what?",
+    "options": [
+     "Need for captions explaining the image",
+     "Interest in identity, archives, and power",
+     "Use of cameras rather than other tools",
+     "A contract that makes construction visible"
     ],
     "answerIndex": 3,
+    "explanation": "The viewer agreement differs.",
+    "sourceRefs": [
+     {
+      "source": "wells-2021",
+      "locator": "contemporary chapters"
+     }
+    ]
+   },
+   {
+    "question": "A phone night-mode image is best described how?",
+    "options": [
+     "An image with no maker choices involved",
+     "A painting copied by the phone camera",
+     "Several frames merged by software processing",
+     "A single unaltered exposure of one moment"
+    ],
+    "answerIndex": 2,
     "explanation": "Computation shapes the result.",
     "sourceRefs": [
      {
@@ -3377,43 +6814,14 @@ export const SECTION_09_UNITS: ArtUnit[] = [
     ]
    },
    {
-    "question": "Sharing a protest photograph can endanger people through what?",
-    "options": [
-     "The file being too large to send quickly in most cases",
-     "Identification and location metadata attached",
-     "Colors shifting on different phone screens as a general rule",
-     "Captions being written in another language in this context"
-    ],
-    "answerIndex": 1,
-    "explanation": "Circulation itself can harm.",
-    "synthesis": "Synthesis: circulation risk."
-   },
-   {
-    "question": "Which alteration most breaks a news photograph's contract?",
-    "options": [
-     "Correcting overall brightness for printing in most cases",
-     "Cropping slightly for page layout needs as a general rule",
-     "Adding an accurate caption with names in this context",
-     "Compositing elements that were never together"
-    ],
-    "answerIndex": 3,
-    "explanation": "Content alteration crosses the line.",
-    "sourceRefs": [
-     {
-      "source": "ritchin-2013",
-      "locator": "ethics chapters"
-     }
-    ]
-   },
-   {
     "question": "Verifying a viral image should start with what step?",
     "options": [
-     "Judging whether it looks plausible enough in most cases",
      "Tracing its source and earliest appearance",
-     "Counting how many accounts shared it as a general rule",
-     "Enhancing it until details look sharper in this context"
+     "Counting how many accounts shared it",
+     "Enhancing it until details look sharper",
+     "Judging whether it looks plausible enough"
     ],
-    "answerIndex": 1,
+    "answerIndex": 0,
     "explanation": "Provenance beats plausibility.",
     "sourceRefs": [
      {
@@ -3423,38 +6831,16 @@ export const SECTION_09_UNITS: ArtUnit[] = [
     ]
    },
    {
-    "question": "Consent from a pictured adult should explicitly cover what?",
+    "question": "Sharing a protest photograph can endanger people through what?",
     "options": [
-     "Only the moment the shutter was pressed in most cases",
-     "The photographer's choice of phone model as a general rule",
-     "Whether the image is stored as a file in this context",
-     "Sharing, captioning, and later reuse plans"
+     "The file being too large to send quickly",
+     "Colors shifting on different phone screens",
+     "Captions being written in another language",
+     "Identification and location metadata attached"
     ],
     "answerIndex": 3,
-    "explanation": "Consent extends beyond taking.",
-    "sourceRefs": [
-     {
-      "source": "wells-2021",
-      "locator": "ethics chapters"
-     }
-    ]
-   },
-   {
-    "question": "Staged art photography differs from news photography by what?",
-    "options": [
-     "Use of cameras rather than other tools in most cases",
-     "A contract that makes construction visible",
-     "Interest in identity, archives, and power as a general rule",
-     "Need for captions explaining the image in this context"
-    ],
-    "answerIndex": 1,
-    "explanation": "The viewer agreement differs.",
-    "sourceRefs": [
-     {
-      "source": "wells-2021",
-      "locator": "contemporary chapters"
-     }
-    ]
+    "explanation": "Circulation itself can harm.",
+    "synthesis": "Synthesis: circulation risk."
    }
   ],
   "practice": {
@@ -3479,7 +6865,7 @@ export const SECTION_09_UNITS: ArtUnit[] = [
    "deepBeats": [
     "Slide: heading panel for Phone and computational photography; say why this question matters for judging design or media.",
     "Slide: visual or diagram for phone and computational photography; say: Phone cameras automate exposure, focus, color, and multi-frame merging, so the maker chooses framing and moment while software shapes much of the imag.",
-    "Slide: visual or diagram for phone and computational photography; say: Computational modes combine frames for night, portrait blur, and dynamic range, producing images no single exposure recorded..",
+    "Slide: visual or diagram for phone and computational photography; say: Computational modes may combine frames for night and dynamic-range capture, while portrait blur may instead use depth estimation and synthetic rendering; the method varies by device, producing images no single exposure recorded..",
     "Slide: visual or diagram for phone and computational photography; say: Metadata can carry time and location.",
     "Slide: heading panel for Manipulation, staging, synthesis; say why this question matters for judging design or media.",
     "Slide: visual or diagram for manipulation, staging, synthesis; say: Manipulation is a spectrum.",
@@ -3492,7 +6878,489 @@ export const SECTION_09_UNITS: ArtUnit[] = [
     "Slide: heading panel for Checking images now; say why this question matters for judging design or media.",
     "Slide: visual or diagram for checking images now; say: Verify by source, reverse search, metadata where available, and agreement with independent records, not by plausibility alone..",
     "Slide: visual or diagram for checking images now; say: Contemporary photographers worldwide use phone, archive, and staged methods to document migration, climate, family, and memory..",
-    "Slide: visual or diagram for checking images now; say: Copyright in contemporary photography belongs to makers."
+    "Slide: Horizontal bar of alteration stages applied to one kitchen snapshot — each step changes what a viewer might wrongly believe",
+    "Slide: Tracing path from a shared protest picture back to its sources — provenance beats hunting for visual flaws",
+    "Slide: Consent checklist beside straight, filtered and cropped versions — judge each version and its permissions separately",
+    "Slide: Six-box consent checklist panel — consent has to follow a photograph through every later use.",
+    "Slide: Five-stage alteration bar beside a caption line — the same staged frame carries different promises as art and as news.",
+    "Slide: Alteration spectrum with a tonal-correction marker — checking a news-ethics claim means knowing what general reading cannot settle.",
+    "Slide: visual or diagram for checking images now; say: Copyright in a contemporary photograph commonly starts with the photographer, subject to employment, work-made-for-hire, assignment, and other jurisdiction-specific rules, so identify the actual rights holder before reuse."
+   ],
+   "deepScript": [
+    {
+     "beat": "Slide: heading panel for Phone and computational photography; say why this question matters for judging design or media.",
+     "narration": "This lecture is about Photography III: Contemporary, Digital & Ethics. By the end, you should be able to do this: assess digital/phone photography, consent, manipulation, and synthetic images. Many photographs today are made with phones, processed by software before you see them, and shared quickly. That ease changed who can make images and who can be pictured without knowing. A phone camera adjusts exposure, color, and sharpness automatically. Look at the image on screen: phone pipeline from lens through multi-frame merge, auto color, filter, metadata, sharing, with decision points marked; describe what you actually see before you interpret it. Where a work is still in copyright, we describe it and point you to its holder rather than reproducing it, and no substitute image should be mistaken for the work itself. Look for the boundary case, the example that nearly breaks the rule, because that is where the rule shows what it really covers.",
+     "slideTitle": "Photography III",
+     "slideBullets": [
+      "Phone cameras automate exposure, focus, color, and multi-frame merging, so the",
+      "What does computational photography combine?",
+      "Phone and computational photography"
+     ],
+     "sourceRefs": [
+      {
+       "source": "wells-2021",
+       "locator": "chapters on digital photography"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: visual or diagram for phone and computational photography; say: Phone cameras automate exposure, focus, color, and multi-frame merging, so the maker chooses framing and moment while software shapes much of the imag.",
+     "narration": "Now to Phone and computational photography. Phone cameras automate exposure, focus, color, and multi-frame merging, so the maker chooses framing and moment while software shapes much of the image. One check to keep in mind: Why does metadata matter ethically? It can reveal time and location of pictured people. Filters and beauty modes reshape faces and skin. Separate what is observed from what is inferred; the observation can be checked by anyone, while the inference has to earn its keep. One more check to keep in mind: The viewer agreement differs.",
+     "slideTitle": "Phone and computational photography",
+     "slideBullets": [
+      "Phone cameras automate exposure, focus, color, and multi-frame merging, so the",
+      "Why does metadata matter ethically?",
+      "Phone and computational photography"
+     ],
+     "sourceRefs": [
+      {
+       "source": "wells-2021",
+       "locator": "chapters on digital photography"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: visual or diagram for phone and computational photography; say: Computational modes may combine frames for night and dynamic-range capture, while portrait blur may instead use depth estimation and synthetic rendering; the method varies by device, producing images no single exposure recorded..",
+     "narration": "Stay with Phone and computational photography for a moment. Computational modes may combine frames for night and dynamic-range capture, while portrait blur may instead use depth estimation and synthetic rendering; the method varies by device, producing images no single exposure recorded. One check to keep in mind: Manipulation spectrum endpoints? Cropping/captioning at one end, fully synthetic scenes at the other. One more check to keep in mind: Computation shapes the result. Follow the object from maker to user, and mark where design decisions were actually taken, and by whom. Practice uses your phone camera at no added cost, with consent as a hard rule.",
+     "slideTitle": "Phone and computational photography",
+     "slideBullets": [
+      "Computational modes may combine frames for night and dynamic-range capture, while portrait blur may instead use depth estimation and synthetic rendering; the method varies by device",
+      "Manipulation spectrum endpoints?",
+      "Phone and computational photography"
+     ],
+     "sourceRefs": [
+      {
+       "source": "ritchin-2013",
+       "locator": "discussion of digital transformation of photographic practice"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: visual or diagram for phone and computational photography; say: Metadata can carry time and location.",
+     "narration": "The next step is Phone and computational photography. Metadata can carry time and location; sharing an image can share where a person lives, works, or protested. One check to keep in mind: News ethics generally forbid what? Altering image content, while allowing limited tonal correction. Computational modes combine several frames into one picture that no single moment quite matches. Look at the image on screen: consent checklist card (take, share, caption, reuse, metadata, risk) as a printable-style panel; describe what you actually see before you interpret it. Ask who made this, for whom, and under what constraint, since the answer changes what the evidence can prove. Follow the money, the labour, and the maintenance, because all three leave traces that formal analysis alone will miss.",
+     "slideTitle": "Phone and computational photography",
+     "slideBullets": [
+      "Metadata can carry time and location",
+      "News ethics generally forbid what?",
+      "Phone and computational photography"
+     ],
+     "sourceRefs": [
+      {
+       "source": "wells-2021",
+       "locator": "chapters on digital photography"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: heading panel for Manipulation, staging, synthesis; say why this question matters for judging design or media.",
+     "narration": "Turn to Phone and computational photography and slow down. Global phone photography expanded who documents daily life, protest, and disaster, beyond professional press access. One check to keep in mind: How should synthetic images be checked? By provenance and source tracing, not visual flaws alone. Notice what this leaves out, and whether the omission is a gap in the evidence or a choice made by the maker. Check the term against its opposite: if everything counts as an example, the term has stopped doing work.",
+     "slideTitle": "Phone and computational photography",
+     "slideBullets": [
+      "Global phone photography expanded who documents daily life, protest, and disaster",
+      "How should synthetic images be checked?",
+      "Phone and computational photography"
+     ],
+     "sourceRefs": [
+      {
+       "source": "marien-2021",
+       "locator": "contemporary chapters"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: visual or diagram for manipulation, staging, synthesis; say: Manipulation is a spectrum.",
+     "narration": "Now to Manipulation, staging, synthesis. News and documentary ethics generally forbid altering content while allowing limited tonal correction; rules vary by outlet and must be stated. One check to keep in mind: Consent should cover which stages? Taking, sharing, captioning, and future reuse. Synthetic images, made by models trained on vast picture collections, can imitate photographs of events that never happened. One more check to keep in mind: Circulation itself can harm. Test the claim at a different scale: what reads clearly from across the room may dissolve, or reverse, at arm's length. Revisit the opening question with this point in hand, and see whether your first answer still stands.",
+     "slideTitle": "Manipulation, staging, synthesis",
+     "slideBullets": [
+      "News and documentary ethics generally forbid altering content while allowing limited",
+      "Consent should cover which stages?",
+      "Manipulation, staging, synthesis"
+     ],
+     "sourceRefs": [
+      {
+       "source": "ritchin-2013",
+       "locator": "chapters on documentary ethics in digital age"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: visual or diagram for manipulation, staging, synthesis; say: News and documentary ethics generally forbid altering content while allowing limited tonal correction.",
+     "narration": "Stay with Manipulation, staging, synthesis for a moment. Synthetic images imitate photographic evidence without a camera event; provenance checks and source tracing matter more than looking for visual flaws alone. Keep one term precise: Name three protective editorial tools. — Blurring faces, delaying publication, removing metadata, withholding images. Keep the chronology straight here, because a cause that arrives after its supposed effect is not a cause at all. Look at the edges and the back, not only the celebrated front; makers often reveal their priorities where they expect no audience.",
+     "slideTitle": "Manipulation, staging, synthesis",
+     "slideBullets": [
+      "Synthetic images imitate photographic evidence without a camera event",
+      "Name three protective editorial tools",
+      "Manipulation, staging, synthesis"
+     ],
+     "sourceRefs": [
+      {
+       "source": "wells-2021",
+       "locator": "chapters on digital photography"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: visual or diagram for manipulation, staging, synthesis; say: Synthetic images imitate photographic evidence without a camera event.",
+     "narration": "The next step is Manipulation, staging, synthesis. Artists staging and appropriating images make construction visible to question identity, archives, and power, a different contract from news. One check to keep in mind: Why describe contemporary work here and point to its holder instead of showing it here? Copyright commonly starts with the photographer, subject to employment, work-made-for-hire, assignment, and jurisdiction-specific rules; showing it here needs the actual rights holder's permission. None of this makes photography useless as evidence. Look at the image on screen: manipulation spectrum bar from crop/caption to composite to synthetic scene, with truth-question labels; no synthetic image presented as evidence; describe what you actually see before you interpret it. Ask what reproduction changed: cost, reach, fidelity, and who gained or lost control of the image or the form. Hold that claim up against the example in front of you, and name the exact feature that supports it before you move on.",
+     "slideTitle": "Manipulation, staging, synthesis",
+     "slideBullets": [
+      "Artists staging and appropriating images make construction visible to question identity",
+      "Why describe-and-link contemporary work here?",
+      "Manipulation, staging, synthesis"
+     ],
+     "sourceRefs": [
+      {
+       "source": "wells-2021",
+       "locator": "chapters on contemporary art photography"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: heading panel for Consent, privacy, circulation; say why this question matters for judging design or media.",
+     "narration": "Turn to Consent, privacy, circulation and slow down. Consent should cover taking, sharing, captioning, and future reuse, especially for children, patients, and people at risk. One check to keep in mind: What does computational photography combine? Several frames merged for night, blur, or dynamic range. One more check to keep in mind: Content alteration crosses the line. Name the material and the process before you name the style; style labels explain less than they appear to. The useful question is not whether this sounds plausible, but what you would expect to see if it were true, and what would count against it.",
+     "slideTitle": "Consent, privacy, circulation",
+     "slideBullets": [
+      "Consent should cover taking, sharing, captioning, and future reuse, especially for",
+      "What does computational photography combine?",
+      "Consent, privacy, circulation"
+     ],
+     "sourceRefs": [
+      {
+       "source": "wells-2021",
+       "locator": "discussion of consent, manipulation, and circulation in photographic ethics"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: visual or diagram for consent, privacy, circulation; say: Consent should cover taking, sharing, captioning, and future reuse, especially for children, patients, and people at risk..",
+     "narration": "Now to Consent, privacy, circulation. Legal rights to photograph in public vary by country and place; legality does not settle ethics or safety for pictured people. It makes checking more important. If two explanations fit the same evidence, prefer the one that also explains the awkward detail, not only the obvious one. Compare this with the previous point: the contrast, not either point alone, is what sharpens your judgement here.",
+     "slideTitle": "Consent, privacy, circulation",
+     "slideBullets": [
+      "Legal rights to photograph in public vary by country and place",
+      "Why does metadata matter ethically?",
+      "Consent, privacy, circulation"
+     ],
+     "sourceRefs": [
+      {
+       "source": "wells-2021",
+       "locator": "chapters on digital photography"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: visual or diagram for consent, privacy, circulation; say: Legal rights to photograph in public vary by country and place.",
+     "narration": "Stay with Consent, privacy, circulation for a moment. Blurring faces, delaying publication, removing metadata, and withholding images are editorial tools that protect people while preserving witness. Watch how the parts are joined, literally or figuratively, since joins are where intentions meet resistance.",
+     "slideTitle": "Consent, privacy, circulation",
+     "slideBullets": [
+      "Blurring faces, delaying publication, removing metadata, and withholding images are editorial",
+      "Manipulation spectrum endpoints?",
+      "Consent, privacy, circulation"
+     ],
+     "sourceRefs": [
+      {
+       "source": "ritchin-2013",
+       "locator": "chapters on responsible circulation"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: visual or diagram for consent, privacy, circulation; say: Blurring faces, delaying publication, removing metadata, and withholding images are editorial tools that protect people while preserving witness..",
+     "narration": "The next step is Checking images now. Verify by source, reverse search, metadata where available, and agreement with independent records, not by plausibility alone. Ask where an image came from, who made it, what was changed, and whether other sources agree. One more check to keep in mind: Provenance beats plausibility. Consider the audience this was made for, and what that audience already knew, feared, or wanted to be told.",
+     "slideTitle": "Checking images now",
+     "slideBullets": [
+      "Verify by source, reverse search, metadata where available, and agreement with",
+      "News ethics generally forbid what?",
+      "Checking images now"
+     ],
+     "sourceRefs": [
+      {
+       "source": "ritchin-2013",
+       "locator": "verification chapters"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: heading panel for Checking images now; say why this question matters for judging design or media.",
+     "narration": "Turn to Checking images now and slow down. Contemporary photographers worldwide use phone, archive, and staged methods to document migration, climate, family, and memory. Separate the designed thing from its photograph or advertisement, which is a second design with its own intentions.",
+     "slideTitle": "Checking images now",
+     "slideBullets": [
+      "Contemporary photographers worldwide use phone, archive, and staged methods to document",
+      "How should synthetic images be checked?",
+      "Checking images now"
+     ],
+     "sourceRefs": [
+      {
+       "source": "marien-2021",
+       "locator": "contemporary global chapters"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: visual or diagram for checking images now; say: Verify by source, reverse search, metadata where available, and agreement with independent records, not by plausibility alone..",
+     "narration": "Now to Checking images now. Copyright in a contemporary photograph commonly starts with the photographer, subject to employment, work-made-for-hire, assignment, and other jurisdiction-specific rules, so identify the actual rights holder before reuse; this unit describes and links recent work rather than hosting it without license. Consent also changed. Distinguish a surviving example from a typical one; survival is itself a filter, and it is rarely neutral.",
+     "slideTitle": "Checking images now",
+     "slideBullets": [
+      "Copyright in a contemporary photograph commonly starts with the photographer, subject to employment, work-made-for-hire, assignment, and other jurisdiction-specific rules, so identify the actual rights holder before reuse",
+      "Consent should cover which stages?",
+      "Checking images now"
+     ],
+     "sourceRefs": [
+      {
+       "source": "wells-2021",
+       "locator": "chapters on digital photography"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: visual or diagram for checking images now; say: Contemporary photographers worldwide use phone, archive, and staged methods to document migration, climate, family, and memory..",
+     "narration": "Stay with Checking images now for a moment. A trustworthy image practice states what was changed, who consented, and what remains uncertain. One more check to keep in mind: Consent extends beyond taking. Ask what a sceptic would demand next, and whether the material in this unit can supply it or honestly cannot.",
+     "slideTitle": "Checking images now",
+     "slideBullets": [
+      "A trustworthy image practice states what was changed, who consented, and",
+      "Name three protective editorial tools",
+      "Checking images now"
+     ],
+     "sourceRefs": [
+      {
+       "source": "wells-2021",
+       "locator": "chapters on digital photography"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Horizontal bar of alteration stages applied to one kitchen snapshot — each step changes what a viewer might wrongly believe",
+     "narration": "Take one snapshot of a friend at a kitchen table and walk it along the range of alteration. Your phone has already chosen exposure and color, and may have merged several frames. Next you crop out the second chair. No pixel inside the new edges has changed, yet your friend now seems to be eating alone. Brighten the whole picture a little, and you are probably within limited tonal correction. Paste in a window from another photograph, and you have composited, which changes content. Ask your friend to look sad and hold the pose, and you have staged it. Generate the whole kitchen with a model, and no camera event happened at all. At every step, ask what a viewer would wrongly believe if you stayed silent.",
+     "slideTitle": "One Snapshot Along the Spectrum",
+     "slideBullets": [
+      "Cropping can shift meaning without changing pixels inside",
+      "Compositing changes content; light tonal correction differs",
+      "A fully synthetic scene involves no camera event"
+     ],
+     "sourceRefs": [
+      {
+       "source": "wells-2021",
+       "locator": "chapters on manipulation and truth"
+      },
+      {
+       "source": "ritchin-2013",
+       "locator": "digital chapters"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Tracing path from a shared protest picture back to its sources — provenance beats hunting for visual flaws",
+     "narration": "Suppose a dramatic protest picture reaches you from a stranger, already shared many times. It looks convincing, and that tells you very little. Hunting for visual flaws can mislead in both directions, since a flawless image may be synthetic and an awkward one may be real. Trace it instead. Who posted it first that you can find? Does a reverse search turn up an earlier use with a different caption? If metadata survives, does it fit the claimed time and place? Do independent records agree? You might finish without an answer, and saying unverified is a sound result. Notice one more thing. Checking a picture never requires you to pass it on, especially when faces in it could be identified.",
+     "slideTitle": "Tracing a Convincing Protest Picture",
+     "slideBullets": [
+      "Convincing appearance is weak evidence either way",
+      "Search for earlier uses and independent agreement",
+      "Unverified is an honest result; sharing is optional"
+     ],
+     "sourceRefs": [
+      {
+       "source": "ritchin-2013",
+       "locator": "verification chapters"
+      },
+      {
+       "source": "ritchin-2013",
+       "locator": "circulation chapters"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Consent checklist beside straight, filtered and cropped versions — judge each version and its permissions separately",
+     "narration": "The three-version exercise works best with a subject that gives software something to do and your crop something to hide, perhaps a cluttered desk. Shoot it straight and save that original. Apply a filter, then list the differences you can actually see, such as smoother texture or warmer color, rather than writing that it looks better. Crop until the meaning shifts, and say what left the frame. Then judge each version separately. The straight one may still fail as documentary if its caption overclaims. The filtered one might be fine as a personal or artistic picture, provided you say what was done. If a person appears, your consent note should say where each version may go, whether it can be reused later, and that anything further means asking again.",
+     "slideTitle": "Judging Your Three Versions",
+     "slideBullets": [
+      "Name visible software changes, not just \"better\"",
+      "A straight shot can still carry an overclaiming caption",
+      "Consent note covers each version and later reuse"
+     ],
+     "sourceRefs": [
+      {
+       "source": "ritchin-2013",
+       "locator": "discussion of consent, manipulation, and circulation in photographic ethics"
+      },
+      {
+       "source": "wells-2021",
+       "locator": "chapters on digital photography"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Six-box consent checklist panel — consent has to follow a photograph through every later use.",
+     "narration": "Picture the consent checklist as something you carry through the whole life of one photograph. A friend agrees to be photographed at their desk. That yes covers the shutter. It does not automatically cover posting the picture, writing a line beneath it, or using it again next year. So ask about each one separately, and say where the image might travel. Then look at what rides along with it. If the file records a location, your friend's home could travel too. You can remove that data, blur a face, wait before publishing, or simply keep the picture to yourself. Choosing not to share is still a finished decision.",
+     "slideTitle": "One Yes Is Not Every Yes",
+     "slideBullets": [
+      "Ask separately about posting, captions and later reuse",
+      "Location data can expose where someone lives",
+      "Withholding a picture is a legitimate outcome"
+     ],
+     "sourceRefs": [
+      {
+       "source": "ritchin-2013",
+       "locator": "chapters on responsible circulation"
+      },
+      {
+       "source": "wells-2021",
+       "locator": "discussion of consent, manipulation, and circulation in photographic ethics"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Five-stage alteration bar beside a caption line — the same staged frame carries different promises as art and as news.",
+     "narration": "Here is a boundary case. An artist builds a scene, poses people in it, and photographs the result to question how archives and power shape what we believe. Nothing there is dishonest, provided the construction is made visible. Now move the same frame under a news headline, with no mention of the staging. The pixels are identical, yet the promise to the viewer has changed completely. Readers of documentary work expect that content was not altered or arranged to mislead. So when you judge an image, judge its setting as well. Ask which contract it is offered under, and whether the caption tells you.",
+     "slideTitle": "Same Frame, Different Promise",
+     "slideBullets": [
+      "Visible construction suits art that questions truth",
+      "A news setting implies an unarranged, unaltered record",
+      "Judge the caption and context with the pixels"
+     ],
+     "sourceRefs": [
+      {
+       "source": "wells-2021",
+       "locator": "chapters on contemporary art photography"
+      },
+      {
+       "source": "wells-2021",
+       "locator": "chapters on manipulation and truth"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Alteration spectrum with a tonal-correction marker — checking a news-ethics claim means knowing what general reading cannot settle.",
+     "narration": "Suppose you want to check the claim that news ethics forbid altering content but allow limited tonal correction. Ritchin's discussion of documentary ethics in the digital age is the natural place to read, alongside Wells on manipulation and truth. Such chapters can show how the principle is argued. They cannot tell you what a particular outlet permits today, because rules vary and must be stated. A mismatch would be an outlet whose own rule differs from your summary. In that case, report its rule and narrow your claim.",
+     "slideTitle": "What a Chapter Can Settle",
+     "slideBullets": [
+      "Scholarship shows how the principle is argued",
+      "Each outlet's stated rule needs its own check",
+      "Narrow the claim when a rule differs"
+     ],
+     "sourceRefs": [
+      {
+       "source": "ritchin-2013",
+       "locator": "chapters on documentary ethics in digital age"
+      },
+      {
+       "source": "wells-2021",
+       "locator": "chapters on manipulation and truth"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: visual or diagram for checking images now; say: Copyright in a contemporary photograph commonly starts with the photographer, subject to employment, work-made-for-hire, assignment, and other jurisdiction-specific rules, so identify the actual rights holder before reuse.",
+     "narration": "Bring the threads together before you practise. A bystander, a child, a patient, or a protester can be identified, located, and harmed from a shared image and its metadata. Photographers now decide not only whether to take a picture, but whether to share, caption, blur, delay, or delete it. Artists use these same tools critically: staging, appropriating, and remixing images to question truth, identity, and power. Your practice task is this: with a consenting adult, or using only objects and spaces, make three phone images: straight, filtered/beauty mode if available, and cropped to change meaning. Write 400 words on what software changed, what your crop hid, your consent agreement for sharing, metadata you would remove, and whether each version could honestly be shared as documentary. No purchase; do not share images of people beyond this exercise without renewed consent. Judge the attempt against these tests: three versions are compared with specific software/crop changes named; consent agreement covers taking, sharing, captioning, and reuse; metadata and identification risks are addressed concretely. Finish by stating, in one sentence, what evidence would change your judgement; that sentence is the difference between an opinion and an argument.",
+     "slideTitle": "Practice and judgement",
+     "slideBullets": [
+      "With a consenting adult, or using only objects and spaces, make",
+      "Why describe-and-link contemporary work here?",
+      "Practice and judgement"
+     ],
+     "sourceRefs": [
+      {
+       "source": "wells-2021",
+       "locator": "chapters on digital photography"
+      }
+     ]
+    }
+   ],
+   "shortScript": [
+    {
+     "beat": "Slide: Software edits before you see the picture. Say the unit outcome in plain words: Assess digital/phone photography, consent, manipulation, and synthetic images.",
+     "narration": "In short, this unit asks you to do one thing well: assess digital/phone photography, consent, manipulation, and synthetic images. Many photographs today are made with phones, processed by software before you see them, and shared quickly. That ease changed who can make images and who can be pictured without knowing. A phone camera adjusts exposure, color, and sharpness automatically. Where a work is still in copyright, we describe it and point you to its holder rather than reproducing it, and no substitute image should be mistaken for the work itself.",
+     "slideTitle": "Photography III",
+     "slideBullets": [
+      "Phone cameras automate exposure, focus, color, and multi-frame merging, so the",
+      "What does computational photography combine?",
+      "Phone and computational photography"
+     ],
+     "sourceRefs": [
+      {
+       "source": "wells-2021",
+       "locator": "chapters on digital photography"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: diagram for phone and computational photography; say the key distinction and one regional example.",
+     "narration": "First, Phone and computational photography. Phone cameras automate exposure, focus, color, and multi-frame merging, so the maker chooses framing and moment while software shapes much of the image. Computational modes may combine frames for night and dynamic-range capture, while portrait blur may instead use depth estimation and synthetic rendering; the method varies by device, producing images no single exposure recorded. One check to keep in mind: What does computational photography combine? Several frames merged for night, blur, or dynamic range. Filters and beauty modes reshape faces and skin. Ask what reproduction changed: cost, reach, fidelity, and who gained or lost control of the image or the form. Synthetic images, made by models trained on vast picture collections, can imitate photographs of events that never happened. None of this makes photography useless as evidence. It makes checking more important. Ask where an image came from, who made it, what was changed, and whether other sources agree.",
+     "slideTitle": "Phone and computational photography",
+     "slideBullets": [
+      "Phone cameras automate exposure, focus, color, and multi-frame merging, so the",
+      "What does computational photography combine?",
+      "Phone and computational photography"
+     ],
+     "sourceRefs": [
+      {
+       "source": "wells-2021",
+       "locator": "chapters on digital photography"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: diagram for manipulation, staging, synthesis; say the key distinction and one regional example.",
+     "narration": "Next, Manipulation, staging, synthesis. Manipulation is a spectrum: cropping and captioning, color adjustment, compositing, staging, and fully synthetic scenes raise different truth questions. News and documentary ethics generally forbid altering content while allowing limited tonal correction; rules vary by outlet and must be stated. One check to keep in mind: Why does metadata matter ethically? It can reveal time and location of pictured people. Name the material and the process before you name the style; style labels explain less than they appear to. Look at the image on screen: phone pipeline from lens through multi-frame merge, auto color, filter, metadata, sharing, with decision points marked; describe what you actually see before you interpret it. Look at the image on screen: manipulation spectrum bar from crop/caption to composite to synthetic scene, with truth-question labels; no synthetic image presented as evidence; describe what you actually see before you interpret it. Look at the image on screen: consent checklist card (take, share, caption, reuse, metadata, risk) as a printable-style panel; describe what you actually see before you interpret it.",
+     "slideTitle": "Manipulation, staging, synthesis",
+     "slideBullets": [
+      "Manipulation is a spectrum",
+      "Why does metadata matter ethically?",
+      "Manipulation, staging, synthesis"
+     ],
+     "sourceRefs": [
+      {
+       "source": "wells-2021",
+       "locator": "chapters on manipulation and truth"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: diagram for consent, privacy, circulation; say the key distinction and one regional example.",
+     "narration": "Next, Consent, privacy, circulation. Consent should cover taking, sharing, captioning, and future reuse, especially for children, patients, and people at risk. Legal rights to photograph in public vary by country and place; legality does not settle ethics or safety for pictured people. One check to keep in mind: Manipulation spectrum endpoints? Cropping/captioning at one end, fully synthetic scenes at the other. Computational modes combine several frames into one picture that no single moment quite matches. If two explanations fit the same evidence, prefer the one that also explains the awkward detail, not only the obvious one. Consider the audience this was made for, and what that audience already knew, feared, or wanted to be told. Separate the designed thing from its photograph or advertisement, which is a second design with its own intentions. Distinguish a surviving example from a typical one; survival is itself a filter, and it is rarely neutral.",
+     "slideTitle": "Consent, privacy, circulation",
+     "slideBullets": [
+      "Consent should cover taking, sharing, captioning, and future reuse, especially for",
+      "Manipulation spectrum endpoints?",
+      "Consent, privacy, circulation"
+     ],
+     "sourceRefs": [
+      {
+       "source": "wells-2021",
+       "locator": "discussion of consent, manipulation, and circulation in photographic ethics"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: diagram for checking images now; say the key distinction and one regional example.",
+     "narration": "Next, Checking images now. Verify by source, reverse search, metadata where available, and agreement with independent records, not by plausibility alone. Contemporary photographers worldwide use phone, archive, and staged methods to document migration, climate, family, and memory. One check to keep in mind: News ethics generally forbid what? Altering image content, while allowing limited tonal correction. Watch how the parts are joined, literally or figuratively, since joins are where intentions meet resistance. One more check to keep in mind: Circulation itself can harm. One more check to keep in mind: Content alteration crosses the line. One more check to keep in mind: Provenance beats plausibility. One more check to keep in mind: Consent extends beyond taking.",
+     "slideTitle": "Checking images now",
+     "slideBullets": [
+      "Verify by source, reverse search, metadata where available, and agreement with",
+      "News ethics generally forbid what?",
+      "Checking images now"
+     ],
+     "sourceRefs": [
+      {
+       "source": "ritchin-2013",
+       "locator": "verification chapters"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: practice brief; say the no-added-cost task, consent or rights rule, and rubric.",
+     "narration": "Close with practice, not with summary alone. Your task: with a consenting adult, or using only objects and spaces, make three phone images: straight, filtered/beauty mode if available, and cropped to change meaning. Write 400 words on what software changed, what your crop hid, your consent agreement for sharing, metadata you would remove, and whether each version could honestly be shared as documentary. No purchase; do not share images of people beyond this exercise without renewed consent. Check yourself against this standard: three versions are compared with specific software/crop changes named; consent agreement covers taking, sharing, captioning, and reuse. One last check to keep in mind: Computation shapes the result. If you can explain the unit to a friend in plain words, and say what evidence would change your mind, the short version has done its job.",
+     "slideTitle": "Practice and judgement",
+     "slideBullets": [
+      "With a consenting adult, or using only objects and spaces, make",
+      "Why describe-and-link contemporary work here?",
+      "Practice and judgement"
+     ],
+     "sourceRefs": [
+      {
+       "source": "wells-2021",
+       "locator": "chapters on digital photography"
+      }
+     ]
+    }
    ]
   },
   "coverage": [
@@ -3501,7 +7369,7 @@ export const SECTION_09_UNITS: ArtUnit[] = [
     "assessedBy": [
      "card:0",
      "card:1",
-     "quiz:0",
+     "quiz:3",
      "practice"
     ]
    },
@@ -3510,7 +7378,7 @@ export const SECTION_09_UNITS: ArtUnit[] = [
     "assessedBy": [
      "card:2",
      "card:3",
-     "quiz:1"
+     "quiz:5"
     ]
    },
    {
@@ -3518,7 +7386,7 @@ export const SECTION_09_UNITS: ArtUnit[] = [
     "assessedBy": [
      "card:4",
      "card:5",
-     "quiz:2"
+     "quiz:1"
     ]
    },
    {
@@ -3526,7 +7394,7 @@ export const SECTION_09_UNITS: ArtUnit[] = [
     "assessedBy": [
      "card:6",
      "card:7",
-     "quiz:3",
+     "quiz:4",
      "practice"
     ]
    }
@@ -3575,7 +7443,7 @@ export const SECTION_09_UNITS: ArtUnit[] = [
       ]
      },
      {
-      "text": "Lens choice alters depth and spatial compression, so the same room can feel deep, flat, crowded, or distant.",
+      "text": "Camera position sets perspective and spatial compression; focal length sets field of view and framing, so moving the camera and compensating with focal length creates compressed or expanded appearances, distinct from depth of field, so the same room can feel deep, flat, crowded, or distant.",
       "synthesis": "Synthesis: cinematography principle summarized from Bordwell/Thompson/Smith."
      }
     ]
@@ -3674,7 +7542,7 @@ export const SECTION_09_UNITS: ArtUnit[] = [
       ]
      },
      {
-      "text": "Hosted frames come only from public-domain film verified per title (US works published 1930 or earlier, Prelinger, Library of Congress, government, or CC-licensed); later cinema uses diagrams and links.",
+      "text": "Hosted frames come only from film hosted only after a documented public-domain determination for the specific title, version, frame, and jurisdiction, including any later additions; repository inclusion (Prelinger, Library of Congress), government association, or a Creative Commons licence does not by itself establish public-domain status, and licensed works are treated separately from public-domain works; later cinema uses diagrams and links.",
       "synthesis": "Synthesis: plan rights rule for film; verify each title before hosting."
      },
      {
@@ -3787,14 +7655,48 @@ export const SECTION_09_UNITS: ArtUnit[] = [
   ],
   "quiz": [
    {
+    "question": "Mise-en-scene includes which group of elements?",
+    "options": [
+     "Credits, posters, and theater seating",
+     "Setting, costume, lighting, and staging",
+     "Camera lens, film stock, and projector",
+     "Editing rhythm, music, and dialogue only"
+    ],
+    "answerIndex": 1,
+    "explanation": "It is what is put into the scene.",
+    "sourceRefs": [
+     {
+      "source": "bordwell-thompson-smith-2024",
+      "locator": "mise-en-scene"
+     }
+    ]
+   },
+   {
+    "question": "A jump cut most clearly signals what kind of change?",
+    "options": [
+     "A glance matched to what was seen",
+     "Time skipped within a similar framing",
+     "Music contradicting the image emotion",
+     "Two places shown at the same moment"
+    ],
+    "answerIndex": 1,
+    "explanation": "Similar framing with time removed jars.",
+    "sourceRefs": [
+     {
+      "source": "bordwell-thompson-smith-2024",
+      "locator": "editing devices"
+     }
+    ]
+   },
+   {
     "question": "A close-up held for a long duration most likely creates what?",
     "options": [
+     "Distance from every character in scene",
+     "Confusion about who is speaking lines",
      "Intimacy or pressure through facial detail",
-     "Clear geography of a whole landscape in most cases",
-     "Distance from every character in scene as a general rule",
-     "Confusion about who is speaking lines in this context"
+     "Clear geography of a whole landscape in practice"
     ],
-    "answerIndex": 0,
+    "answerIndex": 2,
     "explanation": "Scale and duration work together.",
     "sourceRefs": [
      {
@@ -3806,10 +7708,10 @@ export const SECTION_09_UNITS: ArtUnit[] = [
    {
     "question": "Continuity editing is designed to make cuts feel how?",
     "options": [
-     "Jarring, to collide unrelated images in most cases",
-     "Invisible by removing all camera movement as a general rule",
+     "Obvious through constant jump cut effects",
+     "Invisible by removing all camera movement",
      "Unobtrusive while space and time stay clear",
-     "Obvious through constant jump cut effects in this context"
+     "Jarring, to collide unrelated images"
     ],
     "answerIndex": 2,
     "explanation": "Clarity without noticing cuts is the goal.",
@@ -3821,31 +7723,26 @@ export const SECTION_09_UNITS: ArtUnit[] = [
     ]
    },
    {
-    "question": "Mise-en-scene includes which group of elements?",
+    "question": "Hosted film frames in this unit must come from where?",
     "options": [
-     "Setting, costume, lighting, and staging",
-     "Editing rhythm, music, and dialogue only",
-     "Camera lens, film stock, and projector",
-     "Credits, posters, and theater seating"
+     "Public-domain titles verified one by one",
+     "Any famous film, if the frame is small",
+     "Studio publicity stills found on the web",
+     "Recent releases, for educational use only"
     ],
     "answerIndex": 0,
-    "explanation": "It is what is put into the scene.",
-    "sourceRefs": [
-     {
-      "source": "bordwell-thompson-smith-2024",
-      "locator": "mise-en-scene"
-     }
-    ]
+    "explanation": "Rights rule: PD only, per title.",
+    "synthesis": "Synthesis: rights rule."
    },
    {
     "question": "Offscreen sound in a scene mainly does what?",
     "options": [
+     "Makes editing patterns impossible to log",
      "Proves the image track is fully realistic",
      "Removes the need for dialogue in scene",
-     "Expands the world beyond the frame edges",
-     "Makes editing patterns impossible to log"
+     "Expands the world beyond the frame edges"
     ],
-    "answerIndex": 2,
+    "answerIndex": 3,
     "explanation": "Hearing beyond the frame shapes expectation.",
     "sourceRefs": [
      {
@@ -3853,35 +7750,6 @@ export const SECTION_09_UNITS: ArtUnit[] = [
       "locator": "sound chapter"
      }
     ]
-   },
-   {
-    "question": "A jump cut most clearly signals what kind of change?",
-    "options": [
-     "Time skipped within a similar framing",
-     "Two places shown at the same moment in most cases",
-     "A glance matched to what was seen as a general rule",
-     "Music contradicting the image emotion in this context"
-    ],
-    "answerIndex": 0,
-    "explanation": "Similar framing with time removed jars.",
-    "sourceRefs": [
-     {
-      "source": "bordwell-thompson-smith-2024",
-      "locator": "editing devices"
-     }
-    ]
-   },
-   {
-    "question": "Hosted film frames in this unit must come from where?",
-    "options": [
-     "Any famous film, if the frame is small",
-     "Studio publicity stills found on the web",
-     "Public-domain titles verified one by one",
-     "Recent releases, for educational use only"
-    ],
-    "answerIndex": 2,
-    "explanation": "Rights rule: PD only, per title.",
-    "synthesis": "Synthesis: rights rule."
    }
   ],
   "practice": {
@@ -3919,7 +7787,489 @@ export const SECTION_09_UNITS: ArtUnit[] = [
     "Slide: heading panel for Sound and analysis method; say why this question matters for judging design or media.",
     "Slide: visual or diagram for sound and analysis method; say: Sound includes dialogue, effects, music, and silence.",
     "Slide: visual or diagram for sound and analysis method; say: Music can confirm, contradict, or ironize image emotion, so analysis must describe sound separately before combining..",
+    "Slide: Figure outlines at different shot scales for a two-person table scene — changing scale changes what matters and how it feels",
+    "Slide: Timeline of alternating shots with a separate sound track — identify what each cut claims, then how sound alters it",
+    "Slide: Shot log rows feeding into an analysis paragraph — tie every claim to entries and revisit after a second viewing",
+    "Slide: Set plan with camera arrows and two figures at different depths — changing distance and lens changes what the viewer may choose and what the actor can do.",
+    "Slide: One framed face above three alternative sound tracks — swapping only the sound shows what the picture and track do together.",
+    "Slide: Shot log rows linked to technique labels — a label needs both the right reading and evidence from the film.",
     "Slide: visual or diagram for sound and analysis method; say: Hosted frames come only from public-domain film verified per title (US works published 1930 or earlier, Prelinger, Library of Congress, government, or."
+   ],
+   "deepScript": [
+    {
+     "beat": "Slide: heading panel for Shot, framing, camera; say why this question matters for judging design or media.",
+     "narration": "This lecture is about Film I: The Language of Cinema. By the end, you should be able to do this: analyze shot, mise-en-scene, editing, and sound in a scene. A film scene is built, shot by shot. The camera chooses where to stand, how much of a room or face to show, and whether to move. Actors, sets, costumes, light, and props fill the frame; that arrangement is called mise-en-scene, a French term meaning what is put into the scene. Look at the image on screen: shot-scale ladder from extreme long shot to extreme close-up using generic figure outlines; no film stills; describe what you actually see before you interpret it. Where a work is still in copyright, we describe it and point you to its holder rather than reproducing it, and no substitute image should be mistaken for the work itself. Distinguish a surviving example from a typical one; survival is itself a filter, and it is rarely neutral.",
+     "slideTitle": "Film I",
+     "slideBullets": [
+      "Shot scale from extreme long shot to extreme close-up controls how",
+      "What is mise-en-scene?",
+      "Shot, framing, camera"
+     ],
+     "sourceRefs": [
+      {
+       "source": "bordwell-thompson-smith-2024",
+       "locator": "chapter on cinematography"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: visual or diagram for shot, framing, camera; say: Shot scale from extreme long shot to extreme close-up controls how much context, body, and facial detail a viewer receives..",
+     "narration": "Now to Shot, framing, camera. Shot scale from extreme long shot to extreme close-up controls how much context, body, and facial detail a viewer receives. One check to keep in mind: Shot scale controls what? Context, body, and facial detail the viewer receives. Editing joins shots in an order and rhythm. Ask what a sceptic would demand next, and whether the material in this unit can supply it or honestly cannot. One more check to keep in mind: Rights rule: PD only, per title.",
+     "slideTitle": "Shot, framing, camera",
+     "slideBullets": [
+      "Shot scale from extreme long shot to extreme close-up controls how",
+      "Shot scale controls what?",
+      "Shot, framing, camera"
+     ],
+     "sourceRefs": [
+      {
+       "source": "bordwell-thompson-smith-2024",
+       "locator": "chapter on cinematography"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: visual or diagram for shot, framing, camera; say: Camera angle and movement, including pan, tilt, tracking, and handheld, shape power, knowledge, and bodily feeling in a scene..",
+     "narration": "Stay with Shot, framing, camera for a moment. Camera angle and movement, including pan, tilt, tracking, and handheld, shape power, knowledge, and bodily feeling in a scene. One check to keep in mind: What is offscreen space? What the frame withholds, used for suspense, comedy, or dread. One more check to keep in mind: Scale and duration work together. Follow the object from maker to user, and mark where design decisions were actually taken, and by whom. Bring a notebook.",
+     "slideTitle": "Shot, framing, camera",
+     "slideBullets": [
+      "Camera angle and movement, including pan, tilt, tracking, and handheld, shape",
+      "What is offscreen space?",
+      "Shot, framing, camera"
+     ],
+     "sourceRefs": [
+      {
+       "source": "bordwell-thompson-smith-2024",
+       "locator": "chapter on camera movement"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: visual or diagram for shot, framing, camera; say: Framing includes and excludes.",
+     "narration": "The next step is Shot, framing, camera. Framing includes and excludes; offscreen space, what the frame withholds, can create suspense, comedy, or dread. One check to keep in mind: Continuity editing maintains what? Clear space, time, and eyelines across cuts. A cut can follow a glance, jump across years, or collide two images to make a new idea. Look at the image on screen: verified public-domain short (US published 1930 or earlier, legally viewable examples, cleared title by title, per-title check recorded) or diagram substitute if verification fails; describe what you actually see before you interpret it. Follow the money, the labour, and the maintenance, because all three leave traces that formal analysis alone will miss. Ask who made this, for whom, and under what constraint, since the answer changes what the evidence can prove.",
+     "slideTitle": "Shot, framing, camera",
+     "slideBullets": [
+      "Framing includes and excludes",
+      "Continuity editing maintains what?",
+      "Shot, framing, camera"
+     ],
+     "sourceRefs": [
+      {
+       "source": "bordwell-thompson-smith-2024",
+       "locator": "chapter on framing"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: heading panel for Mise-en-scene; say why this question matters for judging design or media.",
+     "narration": "Turn to Shot, framing, camera and slow down. Camera position sets perspective and spatial compression; focal length sets field of view and framing, so moving the camera and compensating with focal length creates compressed or expanded appearances, distinct from depth of field, so the same room can feel deep, flat, crowded, or distant. One check to keep in mind: Montage editing does what? Collides shots to create ideas or compress time. Check the term against its opposite: if everything counts as an example, the term has stopped doing work. Notice what this leaves out, and whether the omission is a gap in the evidence or a choice made by the maker.",
+     "slideTitle": "Shot, framing, camera",
+     "slideBullets": [
+      "Camera position sets perspective and spatial compression; focal length sets field of view and framing, so moving the camera and compensating with focal length creates compressed or expanded appearances, distinct from depth of field, so the same room",
+      "Montage editing does what?",
+      "Shot, framing, camera"
+     ],
+     "sourceRefs": [
+      {
+       "source": "bordwell-thompson-smith-2024",
+       "locator": "chapter on cinematography"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: visual or diagram for mise-en-scene; say: Mise-en-scene covers setting, costume, lighting, staging, and performance as arranged for the camera..",
+     "narration": "Now to Mise-en-scene. Lighting design, including direction, contrast, and color, guides attention and mood and carries cultural associations. One check to keep in mind: Crosscutting claims what? Two actions happen simultaneously in different places. Sound completes the construction: dialogue, music, effects, and silence guide feeling and attention, sometimes against what the image shows. One more check to keep in mind: Clarity without noticing cuts is the goal. Revisit the opening question with this point in hand, and see whether your first answer still stands. Test the claim at a different scale: what reads clearly from across the room may dissolve, or reverse, at arm's length.",
+     "slideTitle": "Mise-en-scene",
+     "slideBullets": [
+      "Lighting design, including direction, contrast, and color, guides attention and mood",
+      "Crosscutting claims what?",
+      "Mise-en-scene"
+     ],
+     "sourceRefs": [
+      {
+       "source": "bordwell-thompson-smith-2024",
+       "locator": "lighting section"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: visual or diagram for mise-en-scene; say: Lighting design, including direction, contrast, and color, guides attention and mood and carries cultural associations..",
+     "narration": "Stay with Mise-en-scene for a moment. Staging in depth places action at several distances, letting viewers choose where to look within a held frame. One check to keep in mind: Why describe sound separately? Music can confirm, contradict, or ironize the image. Look at the edges and the back, not only the celebrated front; makers often reveal their priorities where they expect no audience. Describe before you interpret.",
+     "slideTitle": "Mise-en-scene",
+     "slideBullets": [
+      "Staging in depth places action at several distances, letting viewers choose",
+      "Why describe sound separately?",
+      "Mise-en-scene"
+     ],
+     "sourceRefs": [
+      {
+       "source": "bordwell-thompson-smith-2024",
+       "locator": "staging section"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: visual or diagram for mise-en-scene; say: Staging in depth places action at several distances, letting viewers choose where to look within a held frame..",
+     "narration": "The next step is Mise-en-scene. Performance scale is calibrated to shot size: a gesture readable in long shot overwhelms a close-up. One check to keep in mind: Which film frames may be hosted here? Public-domain only, verified per title; later cinema by diagram and link. None of these choices is natural or invisible once you learn to see them. Look at the image on screen: camera angle and movement arrows around a generic set plan (pan, tilt, track, handheld); describe what you actually see before you interpret it. Ask what reproduction changed: cost, reach, fidelity, and who gained or lost control of the image or the form. Keep the chronology straight here, because a cause that arrives after its supposed effect is not a cause at all.",
+     "slideTitle": "Mise-en-scene",
+     "slideBullets": [
+      "Performance scale is calibrated to shot size",
+      "Which film frames may be hosted here?",
+      "Mise-en-scene"
+     ],
+     "sourceRefs": [
+      {
+       "source": "bordwell-thompson-smith-2024",
+       "locator": "chapter on cinematography"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: heading panel for Editing; say why this question matters for judging design or media.",
+     "narration": "Turn to Editing and slow down. Continuity editing maintains clear space, time, and eyelines so viewers follow action without noticing cuts. One check to keep in mind: What is mise-en-scene? Setting, costume, lighting, staging, and performance arranged for the camera. One more check to keep in mind: It is what is put into the scene. Hold that claim up against the example in front of you, and name the exact feature that supports it before you move on. Name the material and the process before you name the style; style labels explain less than they appear to.",
+     "slideTitle": "Editing",
+     "slideBullets": [
+      "Continuity editing maintains clear space, time, and eyelines so viewers follow",
+      "What is mise-en-scene?",
+      "Editing"
+     ],
+     "sourceRefs": [
+      {
+       "source": "bordwell-thompson-smith-2024",
+       "locator": "chapter on editing"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: visual or diagram for editing; say: Continuity editing maintains clear space, time, and eyelines so viewers follow action without noticing cuts..",
+     "narration": "Now to Editing. Montage editing collides shots to create ideas or compress time, a method developed in Soviet and other cinemas. A close-up invites intimacy or pressure. The useful question is not whether this sounds plausible, but what you would expect to see if it were true, and what would count against it. If two explanations fit the same evidence, prefer the one that also explains the awkward detail, not only the obvious one.",
+     "slideTitle": "Editing",
+     "slideBullets": [
+      "Montage editing collides shots to create ideas or compress time, a",
+      "Shot scale controls what?",
+      "Editing"
+     ],
+     "sourceRefs": [
+      {
+       "source": "thompson-bordwell-2018",
+       "locator": "chapters on Soviet montage"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: visual or diagram for editing; say: Montage editing collides shots to create ideas or compress time, a method developed in Soviet and other cinemas..",
+     "narration": "Stay with Editing for a moment. Shot duration and cutting rhythm shape emotion and comprehension; average shot length is measurable in a log. Compare this with the previous point: the contrast, not either point alone, is what sharpens your judgement here. Watch how the parts are joined, literally or figuratively, since joins are where intentions meet resistance.",
+     "slideTitle": "Editing",
+     "slideBullets": [
+      "Shot duration and cutting rhythm shape emotion and comprehension",
+      "What is offscreen space?",
+      "Editing"
+     ],
+     "sourceRefs": [
+      {
+       "source": "bordwell-thompson-smith-2024",
+       "locator": "chapter on cinematography"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: visual or diagram for editing; say: Shot duration and cutting rhythm shape emotion and comprehension.",
+     "narration": "The next step is Sound and analysis method. Sound includes dialogue, effects, music, and silence; offscreen sound expands the scene beyond the frame. A long shot can make a person small against a landscape or a crowd. One more check to keep in mind: Hearing beyond the frame shapes expectation. Say it back in plain words, without the technical term, and check that the meaning survives the translation. Consider the audience this was made for, and what that audience already knew, feared, or wanted to be told.",
+     "slideTitle": "Sound and analysis method",
+     "slideBullets": [
+      "Sound includes dialogue, effects, music, and silence",
+      "Continuity editing maintains what?",
+      "Sound and analysis method"
+     ],
+     "sourceRefs": [
+      {
+       "source": "bordwell-thompson-smith-2024",
+       "locator": "chapter on sound"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: heading panel for Sound and analysis method; say why this question matters for judging design or media.",
+     "narration": "Turn to Sound and analysis method and slow down. Music can confirm, contradict, or ironize image emotion, so analysis must describe sound separately before combining. Separate the designed thing from its photograph or advertisement, which is a second design with its own intentions. When you meet What is mise-en-scene in a new example, identify it from evidence first and name it second, not the other way round.",
+     "slideTitle": "Sound and analysis method",
+     "slideBullets": [
+      "Music can confirm, contradict, or ironize image emotion, so analysis must",
+      "Montage editing does what?",
+      "Sound and analysis method"
+     ],
+     "sourceRefs": [
+      {
+       "source": "bordwell-thompson-smith-2024",
+       "locator": "sound and music section"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: visual or diagram for sound and analysis method; say: Sound includes dialogue, effects, music, and silence.",
+     "narration": "Now to Sound and analysis method. Hosted frames come only from film hosted only after a documented public-domain determination for the specific title, version, frame, and jurisdiction, including any later additions; repository inclusion (Prelinger, Library of Congress), government association, or a Creative Commons licence does not by itself establish public-domain status, and licensed works are treated separately from public-domain works; later cinema uses diagrams and links. A held take lets discomfort grow. Look for the boundary case, the example that nearly breaks the rule, because that is where the rule shows what it really covers.",
+     "slideTitle": "Sound and analysis method",
+     "slideBullets": [
+      "Hosted frames come only from public-domain film verified per title (US",
+      "Crosscutting claims what?",
+      "Sound and analysis method"
+     ],
+     "sourceRefs": [
+      {
+       "source": "bordwell-thompson-smith-2024",
+       "locator": "chapter on cinematography"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: visual or diagram for sound and analysis method; say: Music can confirm, contradict, or ironize image emotion, so analysis must describe sound separately before combining..",
+     "narration": "Stay with Sound and analysis method for a moment. A shot log recording scale, movement, duration, and sound turns impression into checkable evidence about a scene. One more check to keep in mind: Similar framing with time removed jars. Separate what is observed from what is inferred; the observation can be checked by anyone, while the inference has to earn its keep.",
+     "slideTitle": "Sound and analysis method",
+     "slideBullets": [
+      "A shot log recording scale, movement, duration, and sound turns impression",
+      "Why describe sound separately?",
+      "Sound and analysis method"
+     ],
+     "sourceRefs": [
+      {
+       "source": "bordwell-thompson-smith-2024",
+       "locator": "chapter on cinematography"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Figure outlines at different shot scales for a two-person table scene — changing scale changes what matters and how it feels",
+     "narration": "Here is an invented scene to practise on, two people at a table and a door behind them. Start wide. You see the room, the distance between the chairs, and the door, which sits there as a possibility. Cut to a medium close shot of one speaker and the door drops offscreen. Now a knock we cannot see carries more weight. Move in to an extreme close-up of the listener's eyes, and the smallest flicker becomes an event, while a broad gesture would feel enormous. Hold that shot and discomfort can build. Cut quickly between eyes, hands, and door, and the pressure turns jumpy. Notice how each sentence of your description named a choice first, then a likely effect on the viewer.",
+     "slideTitle": "A Table, a Door, a Knock",
+     "slideBullets": [
+      "Wide framing establishes distance and the waiting door",
+      "Offscreen space gives an unseen knock weight",
+      "Name the choice before claiming its effect"
+     ],
+     "sourceRefs": [
+      {
+       "source": "bordwell-thompson-smith-2024",
+       "locator": "chapter on framing"
+      },
+      {
+       "source": "bordwell-thompson-smith-2024",
+       "locator": "staging section"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Timeline of alternating shots with a separate sound track — identify what each cut claims, then how sound alters it",
+     "narration": "Editing devices are easy to mix up, so test what each one claims. If you cut from a person looking off to the thing they see, matching the direction of the eyes, continuity editing is doing its quiet work. If you alternate between someone climbing stairs and someone waiting upstairs, crosscutting suggests both are happening at once. A jump cut within one action makes time skip where you can feel it. Sound can then change the verdict on any of these. Lay cheerful music over the waiting face and you may get irony. Take the music away and leave only footsteps, and the same pictures can turn tense. Try watching a sequence muted, then listening without looking.",
+     "slideTitle": "What Each Cut Claims",
+     "slideBullets": [
+      "Eyeline matching keeps space clear across cuts",
+      "Crosscutting suggests simultaneity; jump cuts expose skipped time",
+      "Check picture and sound separately, then together"
+     ],
+     "sourceRefs": [
+      {
+       "source": "bordwell-thompson-smith-2024",
+       "locator": "editing devices"
+      },
+      {
+       "source": "bordwell-thompson-smith-2024",
+       "locator": "sound and music section"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Shot log rows feeding into an analysis paragraph — tie every claim to entries and revisit after a second viewing",
+     "narration": "When you write the five hundred words, resist covering the whole film. Choose one short sequence and let your log do the heavy lifting. A weak sentence says the scene feels tense. A stronger one points to entries: the shots grow shorter, the framing tightens from medium to close-up, and the music stops. Your durations can be estimates, but record them consistently, so a change in rhythm shows up on the page. Offer one other reading, since a held close-up might suggest intimacy as easily as pressure. Then watch again. If something you logged turns out to be wrong, correct it and say what the second viewing changed.",
+     "slideTitle": "From Shot Log to Argument",
+     "slideBullets": [
+      "Analyze one short sequence, not the whole film",
+      "Replace impressions with specific logged changes",
+      "Offer another reading and rewatch to check"
+     ],
+     "sourceRefs": [
+      {
+       "source": "bordwell-thompson-smith-2024",
+       "locator": "editing chapter"
+      },
+      {
+       "source": "bordwell-thompson-smith-2024",
+       "locator": "cinematography chapter"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Set plan with camera arrows and two figures at different depths — changing distance and lens changes what the viewer may choose and what the actor can do.",
+     "narration": "Take the set plan, with its arrows for camera movement, and treat each arrow as a choice you could reverse. Picture one performer near the front and another far back. Hold a wide, deep view, and your viewer decides whom to watch. Now move in to a close-up of the nearer face. The second figure leaves the frame, and that freedom to choose goes with it. The acting has to change too, because a broad gesture that read well from far off would swamp a face. Switch the lens, and the gap between them can seem deeper or flatter. Describe each version before you decide what it does.",
+     "slideTitle": "Reversing the Camera's Choices",
+     "slideBullets": [
+      "Depth staging lets viewers pick where to look",
+      "Moving closer removes that choice and changes acting",
+      "Lenses can stretch or flatten the gap"
+     ],
+     "sourceRefs": [
+      {
+       "source": "bordwell-thompson-smith-2024",
+       "locator": "staging section"
+      },
+      {
+       "source": "bordwell-thompson-smith-2024",
+       "locator": "chapter on camera movement"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: One framed face above three alternative sound tracks — swapping only the sound shows what the picture and track do together.",
+     "narration": "Keep the picture fixed in your head and swap only the sound. Imagine a held close-up of a smile. Under warm music, the smile reads as affection. Under a low, uneasy tone, the same smile may look like a threat. With silence, you might start studying the mouth for clues. The image never changed, so the difference belongs to the relationship between the two tracks. That is why your log needs separate columns. Write what you see in one, what you hear in another, and only then say whether they agree, clash, or undercut each other. Also note sounds whose source stays outside the frame.",
+     "slideTitle": "One Smile, Three Soundtracks",
+     "slideBullets": [
+      "Music, tone or silence can recast an unchanged face",
+      "Log picture and sound in separate columns",
+      "Record sounds coming from beyond the frame"
+     ],
+     "sourceRefs": [
+      {
+       "source": "bordwell-thompson-smith-2024",
+       "locator": "sound and music section"
+      },
+      {
+       "source": "bordwell-thompson-smith-2024",
+       "locator": "chapter on sound"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Shot log rows linked to technique labels — a label needs both the right reading and evidence from the film.",
+     "narration": "Claims about technique need checking in the right place. If you say a sequence is montage in the Soviet sense, go to Thompson and Bordwell's discussion of Soviet montage, and see whether colliding shots to build an idea is what you actually logged. If your claim is about a jump cut, the editing chapter in Bordwell, Thompson and Smith is the closer fit. Neither text can confirm what happens in your chosen film. Only rewatching does that. A mismatch looks like a confident label with no log entry underneath it.",
+     "slideTitle": "Labels Need Log Entries",
+     "slideBullets": [
+      "Match each technical term to the relevant reading",
+      "Definitions cannot confirm what your film does",
+      "A label without logged shots is unsupported"
+     ],
+     "sourceRefs": [
+      {
+       "source": "thompson-bordwell-2018",
+       "locator": "chapters on Soviet montage"
+      },
+      {
+       "source": "bordwell-thompson-smith-2024",
+       "locator": "editing chapter"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: visual or diagram for sound and analysis method; say: Hosted frames come only from public-domain film verified per title (US works published 1930 or earlier, Prelinger, Library of Congress, government, or.",
+     "narration": "Bring the threads together before you practise. Rapid cutting can excite or confuse. This unit teaches a vocabulary for analyzing any scene: shot scale, camera angle and movement, staging, lighting, editing patterns, and sound. Practice uses a public-domain short film that can be hosted or linked legally, verified per title, so you can log shots yourself. Your practice task is this: watch the unit's public-domain short, or a legally linked short you can access free. Log every shot: scale, angle/movement, duration estimate, staging, and sound. Write 500 words analyzing one sequence, tying each claim to log entries. If you film anything yourself, use a phone, consenting people only, and no purchase. Do not copy stills from copyrighted films. Judge the attempt against these tests: shot log records scale, movement, duration, staging, and sound per shot; analysis claims cite specific log entries, not general impressions; editing pattern and sound-image relation are both addressed. Finish by stating, in one sentence, what evidence would change your judgement; that sentence is the difference between an opinion and an argument.",
+     "slideTitle": "Practice and judgement",
+     "slideBullets": [
+      "Watch the unit's public-domain short, or a legally linked short you",
+      "Which film frames may be hosted here?",
+      "Practice and judgement"
+     ],
+     "sourceRefs": [
+      {
+       "source": "bordwell-thompson-smith-2024",
+       "locator": "chapter on cinematography"
+      }
+     ]
+    }
+   ],
+   "shortScript": [
+    {
+     "beat": "Slide: Scale controls context and intimacy. Say the unit outcome in plain words: Analyze shot, mise-en-scene, editing, and sound in a scene.",
+     "narration": "In short, this unit asks you to do one thing well: analyze shot, mise-en-scene, editing, and sound in a scene. A film scene is built, shot by shot. The camera chooses where to stand, how much of a room or face to show, and whether to move. Actors, sets, costumes, light, and props fill the frame; that arrangement is called mise-en-scene, a French term meaning what is put into the scene. Where a work is still in copyright, we describe it and point you to its holder rather than reproducing it, and no substitute image should be mistaken for the work itself.",
+     "slideTitle": "Film I",
+     "slideBullets": [
+      "Shot scale from extreme long shot to extreme close-up controls how",
+      "What is mise-en-scene?",
+      "Shot, framing, camera"
+     ],
+     "sourceRefs": [
+      {
+       "source": "bordwell-thompson-smith-2024",
+       "locator": "chapter on cinematography"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: diagram for shot, framing, camera; say the key distinction and one regional example.",
+     "narration": "First, Shot, framing, camera. Shot scale from extreme long shot to extreme close-up controls how much context, body, and facial detail a viewer receives. Camera angle and movement, including pan, tilt, tracking, and handheld, shape power, knowledge, and bodily feeling in a scene. One check to keep in mind: What is mise-en-scene? Setting, costume, lighting, staging, and performance arranged for the camera. Editing joins shots in an order and rhythm. Ask what reproduction changed: cost, reach, fidelity, and who gained or lost control of the image or the form. Sound completes the construction: dialogue, music, effects, and silence guide feeling and attention, sometimes against what the image shows. None of these choices is natural or invisible once you learn to see them. A close-up invites intimacy or pressure.",
+     "slideTitle": "Shot, framing, camera",
+     "slideBullets": [
+      "Shot scale from extreme long shot to extreme close-up controls how",
+      "What is mise-en-scene?",
+      "Shot, framing, camera"
+     ],
+     "sourceRefs": [
+      {
+       "source": "bordwell-thompson-smith-2024",
+       "locator": "chapter on cinematography"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: diagram for mise-en-scene; say the key distinction and one regional example.",
+     "narration": "Mise-en-scene covers setting, costume, lighting, staging, and performance as arranged for the camera. Lighting design, including direction, contrast, and color, guides attention and mood and carries cultural associations. One check to keep in mind: Shot scale controls what? Context, body, and facial detail the viewer receives. Hold that claim up against the example in front of you, and name the exact feature that supports it before you move on. Look at the image on screen: shot-scale ladder from extreme long shot to extreme close-up using generic figure outlines; no film stills; describe what you actually see before you interpret it. Look at the image on screen: camera angle and movement arrows around a generic set plan (pan, tilt, track, handheld); describe what you actually see before you interpret it. Look at the image on screen: verified public-domain short (US published 1930 or earlier, legally viewable examples, cleared title by title, per-title check recorded) or diagram substitute if verification fails; describe what you actually see before you interpret it.",
+     "slideTitle": "Mise-en-scene",
+     "slideBullets": [
+      "Mise-en-scene covers setting, costume, lighting, staging, and performance as arranged for",
+      "Shot scale controls what?",
+      "Mise-en-scene"
+     ],
+     "sourceRefs": [
+      {
+       "source": "bordwell-thompson-smith-2024",
+       "locator": "chapter on mise-en-scene"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: diagram for editing; say the key distinction and one regional example.",
+     "narration": "Continuity editing maintains clear space, time, and eyelines so viewers follow action without noticing cuts. Montage editing collides shots to create ideas or compress time, a method developed in Soviet and other cinemas. One check to keep in mind: What is offscreen space? What the frame withholds, used for suspense, comedy, or dread. A cut can follow a glance, jump across years, or collide two images to make a new idea. The useful question is not whether this sounds plausible, but what you would expect to see if it were true, and what would count against it. Say it back in plain words, without the technical term, and check that the meaning survives the translation. Separate the designed thing from its photograph or advertisement, which is a second design with its own intentions. Look for the boundary case, the example that nearly breaks the rule, because that is where the rule shows what it really covers.",
+     "slideTitle": "Editing",
+     "slideBullets": [
+      "Continuity editing maintains clear space, time, and eyelines so viewers follow",
+      "What is offscreen space?",
+      "Editing"
+     ],
+     "sourceRefs": [
+      {
+       "source": "bordwell-thompson-smith-2024",
+       "locator": "chapter on editing"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: diagram for sound and analysis method; say the key distinction and one regional example.",
+     "narration": "Next, Sound and analysis method. Sound includes dialogue, effects, music, and silence; offscreen sound expands the scene beyond the frame. Music can confirm, contradict, or ironize image emotion, so analysis must describe sound separately before combining. One check to keep in mind: Continuity editing maintains what? Clear space, time, and eyelines across cuts. Compare this with the previous point: the contrast, not either point alone, is what sharpens your judgement here. One more check to keep in mind: Clarity without noticing cuts is the goal. One more check to keep in mind: It is what is put into the scene. One more check to keep in mind: Hearing beyond the frame shapes expectation. One more check to keep in mind: Similar framing with time removed jars.",
+     "slideTitle": "Sound and analysis method",
+     "slideBullets": [
+      "Sound includes dialogue, effects, music, and silence",
+      "Continuity editing maintains what?",
+      "Sound and analysis method"
+     ],
+     "sourceRefs": [
+      {
+       "source": "bordwell-thompson-smith-2024",
+       "locator": "chapter on sound"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: practice brief; say the no-added-cost task, consent or rights rule, and rubric.",
+     "narration": "Close with practice, not with summary alone. Your task: watch the unit's public-domain short, or a legally linked short you can access free. Log every shot: scale, angle/movement, duration estimate, staging, and sound. Write 500 words analyzing one sequence, tying each claim to log entries. If you film anything yourself, use a phone, consenting people only, and no purchase. Do not copy stills from copyrighted films. Check yourself against this standard: shot log records scale, movement, duration, staging, and sound per shot; analysis claims cite specific log entries, not general impressions. One last check to keep in mind: Scale and duration work together. If you can explain the unit to a friend in plain words, and say what evidence would change your mind, the short version has done its job.",
+     "slideTitle": "Practice and judgement",
+     "slideBullets": [
+      "Watch the unit's public-domain short, or a legally linked short you",
+      "Which film frames may be hosted here?",
+      "Practice and judgement"
+     ],
+     "sourceRefs": [
+      {
+       "source": "bordwell-thompson-smith-2024",
+       "locator": "chapter on cinematography"
+      }
+     ]
+    }
    ]
   },
   "coverage": [
@@ -3928,7 +8278,7 @@ export const SECTION_09_UNITS: ArtUnit[] = [
     "assessedBy": [
      "card:0",
      "card:1",
-     "quiz:0",
+     "quiz:2",
      "practice"
     ]
    },
@@ -3937,7 +8287,7 @@ export const SECTION_09_UNITS: ArtUnit[] = [
     "assessedBy": [
      "card:2",
      "card:3",
-     "quiz:1"
+     "quiz:3"
     ]
    },
    {
@@ -3945,7 +8295,7 @@ export const SECTION_09_UNITS: ArtUnit[] = [
     "assessedBy": [
      "card:4",
      "card:5",
-     "quiz:2"
+     "quiz:0"
     ]
    },
    {
@@ -3953,7 +8303,7 @@ export const SECTION_09_UNITS: ArtUnit[] = [
     "assessedBy": [
      "card:6",
      "card:7",
-     "quiz:3",
+     "quiz:5",
      "practice"
     ]
    }
@@ -4078,7 +8428,7 @@ export const SECTION_09_UNITS: ArtUnit[] = [
       "text": "Iranian cinema under censorship developed allegory, child protagonists, and location realism read differently at home and abroad.",
       "sourceRefs": [
        {
-        "source": "naficy-2011",
+        "source": "naficy-2012",
         "locator": "chapters on post-revolutionary cinema"
        }
       ]
@@ -4138,7 +8488,7 @@ export const SECTION_09_UNITS: ArtUnit[] = [
    },
    {
     "kind": "image",
-    "spec": "PD frame only if a pre-1931 or Prelinger/LOC/CC title is verified per title; otherwise diagram substitute and legal-viewing link.",
+    "spec": "Frame hosted only if a documented public-domain determination covers the specific title, version, frame, and jurisdiction; Prelinger/LOC inclusion or a CC licence alone does not establish that status; otherwise diagram substitute and legal-viewing link.",
     "role": "Legal frame or substitute",
     "altDraft": "An early public-domain film frame or diagram substitute.",
     "captionDraft": "Later cinema: diagrams and links, not stills.",
@@ -4224,28 +8574,45 @@ export const SECTION_09_UNITS: ArtUnit[] = [
   ],
   "quiz": [
    {
-    "question": "Silent cinema exhibition commonly included which element?",
+    "question": "Song-dance sequences in Indian popular cinema should be read as what?",
     "options": [
-     "Recorded dialogue synchronized to lips in most cases",
-     "Live music or narration shaping meaning",
-     "Subtitles in many languages at once as a general rule",
-     "Streaming to home screens on demand in this context"
+     "Fillers added only for foreign audiences",
+     "Central narrative and emotional forms",
+     "Evidence the film is not serious cinema",
+     "Interruptions copied from Hollywood musicals"
     ],
     "answerIndex": 1,
-    "explanation": "Silence was a property of the strip, not the show.",
+    "explanation": "Analyze forms on their own terms.",
     "sourceRefs": [
      {
-      "source": "thompson-bordwell-2018",
-      "locator": "silent chapters"
+      "source": "virdi-2003",
+      "locator": "popular cinema"
+     }
+    ]
+   },
+   {
+    "question": "Absence from streaming platforms proves what about a cinema?",
+    "options": [
+     "That the cinema lacks any real history in that setting",
+     "Little; circulation is uneven, production may thrive",
+     "That no films are being made there now by itself",
+     "That audiences there reject local stories"
+    ],
+    "answerIndex": 1,
+    "explanation": "Travel paths are not production itself.",
+    "sourceRefs": [
+     {
+      "source": "nagib-2011",
+      "locator": "circulation chapters"
      }
     ]
    },
    {
     "question": "Neorealism influenced other cinemas mainly through what?",
     "options": [
-     "Studio spectacle and star-centered musicals in most cases",
-     "Animation techniques for children's films as a general rule",
-     "Color processes owned by major studios in this context",
+     "Animation techniques for children's films",
+     "Color processes owned by major studios",
+     "Studio spectacle and star-centered musicals",
      "Location realism and ordinary people's stories"
     ],
     "answerIndex": 3,
@@ -4258,67 +8625,50 @@ export const SECTION_09_UNITS: ArtUnit[] = [
     ]
    },
    {
-    "question": "A national cinema label should be specified by what?",
-    "options": [
-     "The most famous director from that country",
-     "Industry, language, region, and period",
-     "Its distance from Hollywood in style terms",
-     "Whether its films win festival prizes"
-    ],
-    "answerIndex": 1,
-    "explanation": "Labels hide internal diversity.",
-    "synthesis": "Synthesis: method caution."
-   },
-   {
     "question": "Censorship in Iranian cinema encouraged which strategies?",
     "options": [
-     "Explicit political speeches in dialogue in most cases",
-     "Imported Hollywood scripts filmed unchanged as a general rule",
-     "Abandoning narrative for abstract images in this context",
-     "Allegory, child protagonists, location realism"
+     "Allegory, child protagonists, location realism",
+     "Abandoning narrative for abstract images",
+     "Explicit political speeches in dialogue",
+     "Imported Hollywood scripts filmed unchanged"
     ],
-    "answerIndex": 3,
+    "answerIndex": 0,
     "explanation": "Constraint shaped form.",
     "sourceRefs": [
      {
-      "source": "naficy-2011",
+      "source": "naficy-2012",
       "locator": "post-revolutionary chapters"
      }
     ]
    },
    {
-    "question": "Absence from streaming platforms proves what about a cinema?",
+    "question": "Silent cinema exhibition commonly included which element?",
     "options": [
-     "That no films are being made there now in most cases",
-     "Little; circulation is uneven, production may thrive",
-     "That audiences there reject local stories as a general rule",
-     "That the cinema lacks any real history in this context"
+     "Streaming to home screens on demand",
+     "Live music or narration shaping meaning",
+     "Recorded dialogue synchronized to lips",
+     "Subtitles in many languages at once"
     ],
     "answerIndex": 1,
-    "explanation": "Travel paths are not production itself.",
+    "explanation": "Silence was a property of the strip, not the show.",
     "sourceRefs": [
      {
-      "source": "nagib-2011",
-      "locator": "circulation chapters"
+      "source": "thompson-bordwell-2018",
+      "locator": "silent chapters"
      }
     ]
    },
    {
-    "question": "Song-dance sequences in Indian popular cinema should be read as what?",
+    "question": "A national cinema label should be specified by what?",
     "options": [
-     "Interruptions copied from Hollywood musicals",
-     "Evidence the film is not serious cinema",
-     "Fillers added only for foreign audiences",
-     "Central narrative and emotional forms"
+     "Its distance from Hollywood in style terms",
+     "Industry, language, region, and period",
+     "The most famous director from that country",
+     "Whether its films win festival prizes"
     ],
-    "answerIndex": 3,
-    "explanation": "Analyze forms on their own terms.",
-    "sourceRefs": [
-     {
-      "source": "virdi-2003",
-      "locator": "popular cinema"
-     }
-    ]
+    "answerIndex": 1,
+    "explanation": "Labels hide internal diversity.",
+    "synthesis": "Synthesis: method caution."
    }
   ],
   "practice": {
@@ -4356,7 +8706,493 @@ export const SECTION_09_UNITS: ArtUnit[] = [
     "Slide: heading panel for Circulation, festivals, rights; say why this question matters for judging design or media.",
     "Slide: visual or diagram for circulation, festivals, rights; say: Festivals, subtitles, archives, and streaming decide which cinemas travel.",
     "Slide: visual or diagram for circulation, festivals, rights; say: National cinema labels hide internal diversity of language, region, religion, and class.",
+    "Slide: Five context boxes filled in for Nigerian video film — placement questions explain it better than a studio yardstick",
+    "Slide: Timeline linking Italian and Iranian cinema with a question mark — shared technique is a lead, not proof of influence",
+    "Slide: Placement boxes leading to two scene observations and a list of unknowns — build the practice essay from context to honest gaps",
+    "Slide: Timeline entry for silent cinema with a screen, narrator and musicians — exhibition conditions changed what audiences received from the same pictures.",
+    "Slide: Five-box context diagram with a narrowed label and a search note — broad national names and platform gaps both overstate what you know.",
+    "Slide: Three regional claim cards paired with their scholarship — background accounts support conditions but cannot prove a reading of one scene.",
     "Slide: visual or diagram for circulation, festivals, rights; say: Later/global cinema here is taught by diagrams, timelines, description, and legal-viewing links."
+   ],
+   "deepScript": [
+    {
+     "beat": "Slide: heading panel for Cinema spreads and localizes; say why this question matters for judging design or media.",
+     "narration": "This lecture is about Film II: Global Cinema Histories. By the end, you should be able to do this: place major national/regional cinemas and movements in a global, non-Hollywood-only history. Cinema history is often told as a Hollywood story with other countries as footnotes. That story is too small. Film spread worldwide within years of its invention, and makers everywhere adapted it to local languages, stories, music, censorship, and audiences. Look at the image on screen: world timeline/map schematic of cinema industries and movements by decade, drawn generically with labels; no posters or stills; describe what you actually see before you interpret it. Where a work is still in copyright, we describe it and point you to its holder rather than reproducing it, and no substitute image should be mistaken for the work itself. Look at the edges and the back, not only the celebrated front; makers often reveal their priorities where they expect no audience.",
+     "slideTitle": "Film II",
+     "slideBullets": [
+      "Film exhibition and production spread globally in the 1900s-1920s, with local",
+      "Why is Hollywood-only history inadequate?",
+      "Cinema spreads and localizes"
+     ],
+     "sourceRefs": [
+      {
+       "source": "thompson-bordwell-2018",
+       "locator": "early cinema chapters"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: visual or diagram for cinema spreads and localizes; say: Film exhibition and production spread globally in the 1900s-1920s, with local makers adapting imported technology to languages, performance traditions.",
+     "narration": "Now to Cinema spreads and localizes. Film exhibition and production spread globally in the 1900s-1920s, with local makers adapting imported technology to languages, performance traditions, and markets. One check to keep in mind: What was a benshi? Japanese live narrator who voiced and interpreted silent films in exhibition. India built popular cinemas in many languages. Hold that claim up against the example in front of you, and name the exact feature that supports it before you move on. One more check to keep in mind: Analyze forms on their own terms.",
+     "slideTitle": "Cinema spreads and localizes",
+     "slideBullets": [
+      "Film exhibition and production spread globally in the 1900s-1920s, with local",
+      "What was a benshi?",
+      "Cinema spreads and localizes"
+     ],
+     "sourceRefs": [
+      {
+       "source": "thompson-bordwell-2018",
+       "locator": "early cinema chapters"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: visual or diagram for cinema spreads and localizes; say: Silent cinema was never silent.",
+     "narration": "Stay with Cinema spreads and localizes for a moment. Silent cinema was never silent: live music, narration traditions such as Japanese benshi, and local exhibition shaped meaning. One check to keep in mind: Sound film strengthened what? National-language cinemas against imported dominance. One more check to keep in mind: Silence was a property of the strip, not the show. Follow the object from maker to user, and mark where design decisions were actually taken, and by whom. If two explanations fit the same evidence, prefer the one that also explains the awkward detail, not only the obvious one.",
+     "slideTitle": "Cinema spreads and localizes",
+     "slideBullets": [
+      "Silent cinema was never silent",
+      "Sound film strengthened what?",
+      "Cinema spreads and localizes"
+     ],
+     "sourceRefs": [
+      {
+       "source": "thompson-bordwell-2018",
+       "locator": "silent era chapters"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: visual or diagram for cinema spreads and localizes; say: Sound film strengthened national-language cinemas in India, Egypt, Mexico, Japan, and elsewhere, against imported dominance..",
+     "narration": "The next step is Cinema spreads and localizes. Sound film strengthened national-language cinemas in India, Egypt, Mexico, Japan, and elsewhere, against imported dominance. One check to keep in mind: Neorealism's signature methods? Location shooting, nonprofessional actors, postwar hardship stories. Japan developed studio genres and major directors. Look at the image on screen: PD frame only if a pre-1931 or legally viewable examples, cleared title by title title is verified per title; describe what you actually see before you interpret it. The useful question is not whether this sounds plausible, but what you would expect to see if it were true, and what would count against it. Watch how the parts are joined, literally or figuratively, since joins are where intentions meet resistance.",
+     "slideTitle": "Cinema spreads and localizes",
+     "slideBullets": [
+      "Sound film strengthened national-language cinemas in India, Egypt, Mexico, Japan, and",
+      "Neorealism's signature methods?",
+      "Cinema spreads and localizes"
+     ],
+     "sourceRefs": [
+      {
+       "source": "thompson-bordwell-2018",
+       "locator": "sound transition chapters"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: heading panel for Movements after 1945; say why this question matters for judging design or media.",
+     "narration": "Turn to Cinema spreads and localizes and slow down. Colonial censorship and distribution favored imperial product in many markets, a constraint local cinemas worked within and against. One check to keep in mind: Third Cinema argued film should do what? Serve liberation, not only entertainment or art. Compare this with the previous point: the contrast, not either point alone, is what sharpens your judgement here. Consider the audience this was made for, and what that audience already knew, feared, or wanted to be told.",
+     "slideTitle": "Cinema spreads and localizes",
+     "slideBullets": [
+      "Colonial censorship and distribution favored imperial product in many markets, a",
+      "Third Cinema argued film should do what?",
+      "Cinema spreads and localizes"
+     ],
+     "sourceRefs": [
+      {
+       "source": "diawara-1992",
+       "locator": "chapters on colonial film structures"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: visual or diagram for movements after 1945; say: Italian neorealism used location shooting, nonprofessional actors, and postwar hardship stories, influencing cinemas far beyond Italy..",
+     "narration": "Now to Movements after 1945. French New Wave and other new waves broke studio rules with lightweight cameras, location sound, and personal authorship claims. One check to keep in mind: Indian popular cinema forms are what, methodologically? Central forms to analyze on their own terms, not failed realism. Egypt, Mexico, Brazil, Nigeria, Iran, South Korea, and many other places created industries and styles of their own. One more check to keep in mind: Methods traveled beyond Italy. Say it back in plain words, without the technical term, and check that the meaning survives the translation. Distinguish a surviving example from a typical one; survival is itself a filter, and it is rarely neutral.",
+     "slideTitle": "Movements after 1945",
+     "slideBullets": [
+      "French New Wave and other new waves broke studio rules with",
+      "Indian popular cinema forms are what, methodologically?",
+      "Movements after 1945"
+     ],
+     "sourceRefs": [
+      {
+       "source": "thompson-bordwell-2018",
+       "locator": "new wave chapters"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: visual or diagram for movements after 1945; say: French New Wave and other new waves broke studio rules with lightweight cameras, location sound, and personal authorship claims..",
+     "narration": "Stay with Movements after 1945 for a moment. Third Cinema in Latin America argued film should serve liberation, not only entertainment or art, a position debated by later filmmakers. One check to keep in mind: Nigerian video film bypassed what? Theatrical gatekeeping, through low-cost video and direct distribution. Look for the boundary case, the example that nearly breaks the rule, because that is where the rule shows what it really covers. Ask what a sceptic would demand next, and whether the material in this unit can supply it or honestly cannot.",
+     "slideTitle": "Movements after 1945",
+     "slideBullets": [
+      "Third Cinema in Latin America argued film should serve liberation, not",
+      "Nigerian video film bypassed what?",
+      "Movements after 1945"
+     ],
+     "sourceRefs": [
+      {
+       "source": "nagib-2011",
+       "locator": "chapters on world cinema and politics"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: visual or diagram for movements after 1945; say: Third Cinema in Latin America argued film should serve liberation, not only entertainment or art, a position debated by later filmmakers..",
+     "narration": "The next step is Movements after 1945. African cinemas after independence confronted colonial images, funding scarcity, and language choice; Diawara traces these structural conditions. One check to keep in mind: How is later cinema shown? Diagrams, description, and legal links; PD frames only, verified. Movements also crossed borders: Italian neorealism, French New Wave, Latin American Third Cinema, African cinemas after independence, and East Asian new waves argued with Hollywood and with their own governments. Look at the image on screen: production-context card (funding, censorship, language, audience, travel) as five labeled boxes; describe what you actually see before you interpret it. Ask what reproduction changed: cost, reach, fidelity, and who gained or lost control of the image or the form. Follow the money, the labour, and the maintenance, because all three leave traces that formal analysis alone will miss.",
+     "slideTitle": "Movements after 1945",
+     "slideBullets": [
+      "African cinemas after independence confronted colonial images, funding scarcity, and language",
+      "How is later cinema shown?",
+      "Movements after 1945"
+     ],
+     "sourceRefs": [
+      {
+       "source": "diawara-1992",
+       "locator": "post-independence chapters"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: heading panel for Regional cinemas in depth; say why this question matters for judging design or media.",
+     "narration": "Turn to Regional cinemas in depth and slow down. Indian popular cinema developed song-dance, melodrama, and multi-language industries whose forms are central, not deviations from realism. One check to keep in mind: Why is Hollywood-only history inadequate? Film localized worldwide early, with industries and styles in many languages. One more check to keep in mind: Labels hide internal diversity. Separate what is observed from what is inferred; the observation can be checked by anyone, while the inference has to earn its keep. Check the term against its opposite: if everything counts as an example, the term has stopped doing work.",
+     "slideTitle": "Regional cinemas in depth",
+     "slideBullets": [
+      "Indian popular cinema developed song-dance, melodrama, and multi-language industries whose forms",
+      "Why is Hollywood-only history inadequate?",
+      "Regional cinemas in depth"
+     ],
+     "sourceRefs": [
+      {
+       "source": "virdi-2003",
+       "locator": "chapters on Hindi popular cinema"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: visual or diagram for regional cinemas in depth; say: Indian popular cinema developed song-dance, melodrama, and multi-language industries whose forms are central, not deviations from realism..",
+     "narration": "Now to Regional cinemas in depth. Japanese cinema combined studio genres, period and contemporary films, and directors who reworked both for domestic and festival audiences. Some cinemas were shaped by colonial rule, some by state studios, some by tiny budgets and video technology, as in Nigerian video film. Ask who made this, for whom, and under what constraint, since the answer changes what the evidence can prove.",
+     "slideTitle": "Regional cinemas in depth",
+     "slideBullets": [
+      "Japanese cinema combined studio genres, period and contemporary films, and directors",
+      "What was a benshi?",
+      "Regional cinemas in depth"
+     ],
+     "sourceRefs": [
+      {
+       "source": "thompson-bordwell-2018",
+       "locator": "Japanese cinema chapters"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: visual or diagram for regional cinemas in depth; say: Japanese cinema combined studio genres, period and contemporary films, and directors who reworked both for domestic and festival audiences..",
+     "narration": "Stay with Regional cinemas in depth for a moment. Iranian cinema under censorship developed allegory, child protagonists, and location realism read differently at home and abroad. Notice what this leaves out, and whether the omission is a gap in the evidence or a choice made by the maker.",
+     "slideTitle": "Regional cinemas in depth",
+     "slideBullets": [
+      "Iranian cinema under censorship developed allegory, child protagonists, and location realism",
+      "Sound film strengthened what?",
+      "Regional cinemas in depth"
+     ],
+     "sourceRefs": [
+      {
+       "source": "naficy-2012",
+       "locator": "chapters on post-revolutionary cinema"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: visual or diagram for regional cinemas in depth; say: Iranian cinema under censorship developed allegory, child protagonists, and location realism read differently at home and abroad..",
+     "narration": "The next step is Circulation, festivals, rights. Festivals, subtitles, archives, and streaming decide which cinemas travel; absence from platforms is not absence of production. To place a film well, ask where it was made, in what language, under what censorship and funding, for which audience, and how it traveled. One more check to keep in mind: Constraint shaped form. Test the claim at a different scale: what reads clearly from across the room may dissolve, or reverse, at arm's length.",
+     "slideTitle": "Circulation, festivals, rights",
+     "slideBullets": [
+      "Festivals, subtitles, archives, and streaming decide which cinemas travel",
+      "Neorealism's signature methods?",
+      "Circulation, festivals, rights"
+     ],
+     "sourceRefs": [
+      {
+       "source": "nagib-2011",
+       "locator": "chapters on circulation and ethics"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: heading panel for Circulation, festivals, rights; say why this question matters for judging design or media.",
+     "narration": "Turn to Circulation, festivals, rights and slow down. National cinema labels hide internal diversity of language, region, religion, and class; specify industry, language, and period. Separate the designed thing from its photograph or advertisement, which is a second design with its own intentions.",
+     "slideTitle": "Circulation, festivals, rights",
+     "slideBullets": [
+      "National cinema labels hide internal diversity of language, region, religion, and",
+      "Third Cinema argued film should do what?",
+      "Circulation, festivals, rights"
+     ],
+     "sourceRefs": [
+      {
+       "source": "thompson-bordwell-2018",
+       "locator": "early cinema chapters"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: visual or diagram for circulation, festivals, rights; say: Festivals, subtitles, archives, and streaming decide which cinemas travel.",
+     "narration": "Now to Circulation, festivals, rights. Later/global cinema here is taught by diagrams, timelines, description, and legal-viewing links; hosted frames only from verified public-domain titles. Festivals, subtitles, and streaming now move films farther, but unevenly. Keep the chronology straight here, because a cause that arrives after its supposed effect is not a cause at all.",
+     "slideTitle": "Circulation, festivals, rights",
+     "slideBullets": [
+      "Later/global cinema here is taught by diagrams, timelines, description, and legal-viewing",
+      "Indian popular cinema forms are what, methodologically?",
+      "Circulation, festivals, rights"
+     ],
+     "sourceRefs": [
+      {
+       "source": "thompson-bordwell-2018",
+       "locator": "early cinema chapters"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: visual or diagram for circulation, festivals, rights; say: National cinema labels hide internal diversity of language, region, religion, and class.",
+     "narration": "Stay with Circulation, festivals, rights for a moment. Placing a film requires production context: funding, censorship, language, audience, and travel path, not style alone. One more check to keep in mind: Travel paths are not production itself. Name the material and the process before you name the style; style labels explain less than they appear to.",
+     "slideTitle": "Circulation, festivals, rights",
+     "slideBullets": [
+      "Placing a film requires production context",
+      "Nigerian video film bypassed what?",
+      "Circulation, festivals, rights"
+     ],
+     "sourceRefs": [
+      {
+       "source": "thompson-bordwell-2018",
+       "locator": "early cinema chapters"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Five context boxes filled in for Nigerian video film — placement questions explain it better than a studio yardstick",
+     "narration": "Run the placement questions on Nigerian video film and watch how much they explain. Where was it made? Nigeria. On what technology? Low-cost video, which changes what a small budget can attempt. How did it reach people? Largely through direct distribution, so a theatre did not have to say yes first. Who was it for? A large popular audience. Now suppose someone judges one of these works only by how polished its picture looks beside a big studio release. That viewer has quietly made Hollywood the ruler and measured everything against it. Your account should instead ask what the makers could do with their means, and what their viewers came for. Language still needs naming for the particular title, so check it rather than assume.",
+     "slideTitle": "Placing Nigerian Video Film",
+     "slideBullets": [
+      "Low-cost video and direct distribution shaped the industry",
+      "Studio polish is a Hollywood-centred yardstick",
+      "Verify language for each particular title"
+     ],
+     "sourceRefs": [
+      {
+       "source": "thompson-bordwell-2018",
+       "locator": "chapters on video and global cinema"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Timeline linking Italian and Iranian cinema with a question mark — shared technique is a lead, not proof of influence",
+     "narration": "Resemblance is a tempting shortcut. Say you see a child walking through real streets, with performers who seem untrained. You might announce neorealism. But Italian neorealism belongs to a postwar Italian situation, even though its influence travelled widely. An Iranian film with a child protagonist and real locations grew up under its own censorship, where those choices can carry allegory, and viewers at home may read it differently from a festival crowd abroad. Shared technique is a lead to investigate, not proof of membership or borrowing. To claim influence, you need something about who saw what, or what the makers said. Judging a tradition on its own terms also means a song in an Indian popular film is not a lapse from realism to apologise for.",
+     "slideTitle": "Resemblance Is Not Membership",
+     "slideBullets": [
+      "Similar techniques can arise from different conditions",
+      "Influence claims need evidence beyond visual likeness",
+      "Indian song sequences are central forms, not lapses"
+     ],
+     "sourceRefs": [
+      {
+       "source": "thompson-bordwell-2018",
+       "locator": "neorealism chapters"
+      },
+      {
+       "source": "naficy-2012",
+       "locator": "chapters on post-revolutionary cinema"
+      },
+      {
+       "source": "virdi-2003",
+       "locator": "popular cinema"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Placement boxes leading to two scene observations and a list of unknowns — build the practice essay from context to honest gaps",
+     "narration": "For the six hundred words, gather your context before you rewatch. Note the industry, the language, who paid, what could not be shown, who the film was made for, and how it reached you. Your own route is evidence: a library copy or an archive page says something about what gets preserved and passed along. Then choose two moments that connect to that context. Perhaps a held wide shot keeps a family and its surroundings together, or a song carries a feeling that dialogue holds back. Describe shot, editing, and sound before you explain them. Finish with the gaps. If you found nothing reliable on funding, write exactly that. A clearly marked unknown is far stronger than a confident guess.",
+     "slideTitle": "Drafting Your Placement Essay",
+     "slideBullets": [
+      "Gather production context before rewatching the film",
+      "Link two described moments to that context",
+      "State plainly what you could not verify"
+     ],
+     "sourceRefs": [
+      {
+       "source": "nagib-2011",
+       "locator": "chapters on circulation and ethics"
+      },
+      {
+       "source": "thompson-bordwell-2018",
+       "locator": "sound chapters"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Timeline entry for silent cinema with a screen, narrator and musicians — exhibition conditions changed what audiences received from the same pictures.",
+     "narration": "Picture one silent film screened in two places. In a Japanese hall, a benshi stands beside the screen, voicing characters and interpreting events. Elsewhere, musicians play and no one narrates. The frames match, but the two audiences do not receive the same work. One may be guided toward a mood or a judgement by a speaker; the other reads faces against the music. So when you place an early film, ask what happened in the room. A surviving print records the pictures. It may tell you little about the voice, the score, or the crowd that completed them.",
+     "slideTitle": "One Print, Two Screenings",
+     "slideBullets": [
+      "A benshi voiced and interpreted events live",
+      "Matching frames could become different audience experiences",
+      "Ask what happened in the exhibition room"
+     ],
+     "sourceRefs": [
+      {
+       "source": "thompson-bordwell-2018",
+       "locator": "silent era chapters"
+      },
+      {
+       "source": "thompson-bordwell-2018",
+       "locator": "Japanese cinema chapters"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Five-box context diagram with a narrowed label and a search note — broad national names and platform gaps both overstate what you know.",
+     "narration": "Two shortcuts can quietly distort a history. The first treats a country's name as if it described one cinema. Say Indian film, and you have not yet said which language, which industry, or which period. The second treats a streaming menu as a census. If you search a platform and find nothing from a region, you have learned something about that platform's circulation, and very little about what was made there. Rewrite both claims more narrowly. Name the industry you mean, say where you looked, and leave the rest marked as unknown until an archive or a scholar supplies it.",
+     "slideTitle": "A Menu Is Not a Census",
+     "slideBullets": [
+      "A country name can hide many industries",
+      "Platform gaps describe circulation, not total production",
+      "State where you looked and what's unknown"
+     ],
+     "sourceRefs": [
+      {
+       "source": "nagib-2011",
+       "locator": "chapters on circulation and ethics"
+      },
+      {
+       "source": "virdi-2003",
+       "locator": "popular cinema"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Three regional claim cards paired with their scholarship — background accounts support conditions but cannot prove a reading of one scene.",
+     "narration": "Match each claim to the scholarship that can carry it. A statement about colonial film structures in African cinema sends you to Diawara. One about Iranian work after the revolution points to Naficy, and one about Hindi popular cinema to Virdi. Each can support an account of conditions and forms. None can stand in for watching your particular film, and a general account of censorship does not prove that a given scene is allegory. If the scholarship concerns a different period or industry from your title, that is a mismatch. Say so rather than stretching it.",
+     "slideTitle": "Which Scholar Carries Which Claim",
+     "slideBullets": [
+      "Choose scholarship by region, period and industry",
+      "Censorship context alone does not prove allegory",
+      "Admit when a source does not fit"
+     ],
+     "sourceRefs": [
+      {
+       "source": "diawara-1992",
+       "locator": "chapters on colonial film structures"
+      },
+      {
+       "source": "naficy-2012",
+       "locator": "chapters on post-revolutionary cinema"
+      },
+      {
+       "source": "virdi-2003",
+       "locator": "chapters on Hindi popular cinema"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: visual or diagram for circulation, festivals, rights; say: Later/global cinema here is taught by diagrams, timelines, description, and legal-viewing links.",
+     "narration": "Bring the threads together before you practise. This unit maps major cinemas and movements globally without treating Hollywood as the norm. Because most later cinema is in copyright, the unit teaches through original diagrams, timelines, description, and outbound links to legal viewing, with hosted frames only from verified public-domain titles. Your practice task is this: choose one film you can view legally free through a library, archive, or public-domain source, from a cinema tradition outside your own country if possible. Write 600 words placing it: industry, language, funding/censorship context, audience, movement or genre, and travel path, with two scene observations using Film I vocabulary. Link, do not copy stills. State what you could not verify. Judge the attempt against these tests: placement covers industry, language, funding/censorship, audience, and travel; scene observations use shot/editing/sound vocabulary accurately; tradition is analyzed on its own terms, not as Hollywood deviation. Finish by stating, in one sentence, what evidence would change your judgement; that sentence is the difference between an opinion and an argument.",
+     "slideTitle": "Practice and judgement",
+     "slideBullets": [
+      "Choose one film you can view legally free through a library",
+      "How is later cinema shown?",
+      "Practice and judgement"
+     ],
+     "sourceRefs": [
+      {
+       "source": "thompson-bordwell-2018",
+       "locator": "early cinema chapters"
+      }
+     ]
+    }
+   ],
+   "shortScript": [
+    {
+     "beat": "Slide: Many centers, no single norm. Say the unit outcome in plain words: Place major national/regional cinemas and movements in a global, non-Hollywood-only history.",
+     "narration": "In short, this unit asks you to do one thing well: place major national/regional cinemas and movements in a global, non-Hollywood-only history. Cinema history is often told as a Hollywood story with other countries as footnotes. That story is too small. Film spread worldwide within years of its invention, and makers everywhere adapted it to local languages, stories, music, censorship, and audiences. Where a work is still in copyright, we describe it and point you to its holder rather than reproducing it, and no substitute image should be mistaken for the work itself.",
+     "slideTitle": "Film II",
+     "slideBullets": [
+      "Film exhibition and production spread globally in the 1900s-1920s, with local",
+      "Why is Hollywood-only history inadequate?",
+      "Cinema spreads and localizes"
+     ],
+     "sourceRefs": [
+      {
+       "source": "thompson-bordwell-2018",
+       "locator": "early cinema chapters"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: diagram for cinema spreads and localizes; say the key distinction and one regional example.",
+     "narration": "First, Cinema spreads and localizes. Film exhibition and production spread globally in the 1900s-1920s, with local makers adapting imported technology to languages, performance traditions, and markets. Silent cinema was never silent: live music, narration traditions such as Japanese benshi, and local exhibition shaped meaning. One check to keep in mind: Why is Hollywood-only history inadequate? Film localized worldwide early, with industries and styles in many languages. India built popular cinemas in many languages. Ask what reproduction changed: cost, reach, fidelity, and who gained or lost control of the image or the form. Egypt, Mexico, Brazil, Nigeria, Iran, South Korea, and many other places created industries and styles of their own. Movements also crossed borders: Italian neorealism, French New Wave, Latin American Third Cinema, African cinemas after independence, and East Asian new waves argued with Hollywood and with their own governments. Some cinemas were shaped by colonial rule, some by state studios, some by tiny budgets and video technology, as in Nigerian video film.",
+     "slideTitle": "Cinema spreads and localizes",
+     "slideBullets": [
+      "Film exhibition and production spread globally in the 1900s-1920s, with local",
+      "Why is Hollywood-only history inadequate?",
+      "Cinema spreads and localizes"
+     ],
+     "sourceRefs": [
+      {
+       "source": "thompson-bordwell-2018",
+       "locator": "early cinema chapters"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: diagram for movements after 1945; say the key distinction and one regional example.",
+     "narration": "Next, Movements after 1945. Italian neorealism used location shooting, nonprofessional actors, and postwar hardship stories, influencing cinemas far beyond Italy. French New Wave and other new waves broke studio rules with lightweight cameras, location sound, and personal authorship claims. One check to keep in mind: What was a benshi? Japanese live narrator who voiced and interpreted silent films in exhibition. Separate what is observed from what is inferred; the observation can be checked by anyone, while the inference has to earn its keep. Look at the image on screen: world timeline/map schematic of cinema industries and movements by decade, drawn generically with labels; no posters or stills; describe what you actually see before you interpret it. Look at the image on screen: production-context card (funding, censorship, language, audience, travel) as five labeled boxes; describe what you actually see before you interpret it. Look at the image on screen: PD frame only if a pre-1931 or legally viewable examples, cleared title by title title is verified per title; describe what you actually see before you interpret it.",
+     "slideTitle": "Movements after 1945",
+     "slideBullets": [
+      "Italian neorealism used location shooting, nonprofessional actors, and postwar hardship stories",
+      "What was a benshi?",
+      "Movements after 1945"
+     ],
+     "sourceRefs": [
+      {
+       "source": "thompson-bordwell-2018",
+       "locator": "neorealism chapters"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: diagram for regional cinemas in depth; say the key distinction and one regional example.",
+     "narration": "Next, Regional cinemas in depth. Indian popular cinema developed song-dance, melodrama, and multi-language industries whose forms are central, not deviations from realism. Japanese cinema combined studio genres, period and contemporary films, and directors who reworked both for domestic and festival audiences. One check to keep in mind: Sound film strengthened what? National-language cinemas against imported dominance. Japan developed studio genres and major directors. Ask who made this, for whom, and under what constraint, since the answer changes what the evidence can prove. Test the claim at a different scale: what reads clearly from across the room may dissolve, or reverse, at arm's length. Separate the designed thing from its photograph or advertisement, which is a second design with its own intentions. Keep the chronology straight here, because a cause that arrives after its supposed effect is not a cause at all.",
+     "slideTitle": "Regional cinemas in depth",
+     "slideBullets": [
+      "Indian popular cinema developed song-dance, melodrama, and multi-language industries whose forms",
+      "Sound film strengthened what?",
+      "Regional cinemas in depth"
+     ],
+     "sourceRefs": [
+      {
+       "source": "virdi-2003",
+       "locator": "chapters on Hindi popular cinema"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: diagram for circulation, festivals, rights; say the key distinction and one regional example.",
+     "narration": "Next, Circulation, festivals, rights. Festivals, subtitles, archives, and streaming decide which cinemas travel; absence from platforms is not absence of production. National cinema labels hide internal diversity of language, region, religion, and class; specify industry, language, and period. One check to keep in mind: Neorealism's signature methods? Location shooting, nonprofessional actors, postwar hardship stories. Notice what this leaves out, and whether the omission is a gap in the evidence or a choice made by the maker. One more check to keep in mind: Methods traveled beyond Italy. One more check to keep in mind: Labels hide internal diversity. One more check to keep in mind: Constraint shaped form.",
+     "slideTitle": "Circulation, festivals, rights",
+     "slideBullets": [
+      "Festivals, subtitles, archives, and streaming decide which cinemas travel",
+      "Neorealism's signature methods?",
+      "Circulation, festivals, rights"
+     ],
+     "sourceRefs": [
+      {
+       "source": "nagib-2011",
+       "locator": "chapters on circulation and ethics"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: practice brief; say the no-added-cost task, consent or rights rule, and rubric.",
+     "narration": "Close with practice, not with summary alone. Your task: choose one film you can view legally free through a library, archive, or public-domain source, from a cinema tradition outside your own country if possible. Write 600 words placing it: industry, language, funding/censorship context, audience, movement or genre, and travel path, with two scene observations using Film I vocabulary. Link, do not copy stills. State what you could not verify. Check yourself against this standard: placement covers industry, language, funding/censorship, audience, and travel; scene observations use shot/editing/sound vocabulary accurately. One last check to keep in mind: Silence was a property of the strip, not the show. If you can explain the unit to a friend in plain words, and say what evidence would change your mind, the short version has done its job.",
+     "slideTitle": "Practice and judgement",
+     "slideBullets": [
+      "Choose one film you can view legally free through a library",
+      "How is later cinema shown?",
+      "Practice and judgement"
+     ],
+     "sourceRefs": [
+      {
+       "source": "thompson-bordwell-2018",
+       "locator": "early cinema chapters"
+      }
+     ]
+    }
    ]
   },
   "coverage": [
@@ -4365,7 +9201,7 @@ export const SECTION_09_UNITS: ArtUnit[] = [
     "assessedBy": [
      "card:0",
      "card:1",
-     "quiz:0",
+     "quiz:4",
      "practice"
     ]
    },
@@ -4374,7 +9210,7 @@ export const SECTION_09_UNITS: ArtUnit[] = [
     "assessedBy": [
      "card:2",
      "card:3",
-     "quiz:1"
+     "quiz:2"
     ]
    },
    {
@@ -4382,7 +9218,7 @@ export const SECTION_09_UNITS: ArtUnit[] = [
     "assessedBy": [
      "card:4",
      "card:5",
-     "quiz:2"
+     "quiz:5"
     ]
    },
    {
@@ -4661,14 +9497,38 @@ export const SECTION_09_UNITS: ArtUnit[] = [
   ],
   "quiz": [
    {
-    "question": "A character seeming heavy in animation is mainly created by what?",
+    "question": "Experimental film analysis should begin by describing what?",
     "options": [
-     "Drawing the character larger on screen in most cases",
-     "Using brighter colors for the costume as a general rule",
-     "Timing, spacing, and holds between frames",
-     "Adding louder music under the movement in this context"
+     "Which genre the work belongs to most",
+     "The director's biography and intentions",
+     "Pattern, duration, material, and change",
+     "The hidden story behind abstract images"
     ],
     "answerIndex": 2,
+    "explanation": "Description before symbol.",
+    "synthesis": "Synthesis: slow looking."
+   },
+   {
+    "question": "Hosting an uncleared, still-copyrighted studio character frame here would violate what?",
+    "options": [
+     "The requirement to log every shot taken",
+     "The ban on describing later cinema works",
+     "The rule that animation must be silent in the cases considered",
+     "The public-domain-only rights rule as a complete account"
+    ],
+    "answerIndex": 3,
+    "explanation": "Describe and link instead; fame alone does not determine rights, but an uncleared copyrighted frame breaches the public-domain-only hosting rule.",
+    "synthesis": "Synthesis: rights rule."
+   },
+   {
+    "question": "A character seeming heavy in animation is mainly created by what?",
+    "options": [
+     "Using brighter colors for the costume",
+     "Timing, spacing, and holds between frames",
+     "Adding louder music under the movement",
+     "Drawing the character larger on screen"
+    ],
+    "answerIndex": 1,
     "explanation": "Timing is performance.",
     "sourceRefs": [
      {
@@ -4678,31 +9538,14 @@ export const SECTION_09_UNITS: ArtUnit[] = [
     ]
    },
    {
-    "question": "Stop motion is recognizable most reliably by what trace?",
-    "options": [
-     "Real object texture and slight irregularity",
-     "Perfectly smooth synthetic camera moves in most cases",
-     "Flat shapes with no shadows at all as a general rule",
-     "Dialogue recorded before images are made in this context"
-    ],
-    "answerIndex": 0,
-    "explanation": "Material evidence remains visible.",
-    "sourceRefs": [
-     {
-      "source": "furniss-2017",
-      "locator": "stop motion"
-     }
-    ]
-   },
-   {
     "question": "Limited animation should be judged first as what?",
     "options": [
-     "A failure to reach full animation quality in most cases",
-     "A technique used only in advertising spots as a general rule",
      "An expressive economy with its own effects",
-     "Proof a studio had no skilled animators in this context"
+     "A failure to reach full animation quality",
+     "A technique used only in advertising spots",
+     "Proof a studio had no skilled animators"
     ],
-    "answerIndex": 2,
+    "answerIndex": 0,
     "explanation": "Economy can become style.",
     "sourceRefs": [
      {
@@ -4712,24 +9555,12 @@ export const SECTION_09_UNITS: ArtUnit[] = [
     ]
    },
    {
-    "question": "Experimental film analysis should begin by describing what?",
-    "options": [
-     "Pattern, duration, material, and change",
-     "The hidden story behind abstract images in most cases",
-     "The director's biography and intentions as a general rule",
-     "Which genre the work belongs to most in this context"
-    ],
-    "answerIndex": 0,
-    "explanation": "Description before symbol.",
-    "synthesis": "Synthesis: slow looking."
-   },
-   {
     "question": "Computer animation smoothness is best treated as what?",
     "options": [
-     "Proof the work is more realistic overall in most cases",
-     "A requirement of all digital production as a general rule",
+     "Proof the work is more realistic overall",
+     "A requirement of all digital production",
      "A style choice, not automatic improvement",
-     "Evidence no human decisions were involved in this context"
+     "Evidence no human decisions were involved"
     ],
     "answerIndex": 2,
     "explanation": "Software choices shape look.",
@@ -4741,16 +9572,21 @@ export const SECTION_09_UNITS: ArtUnit[] = [
     ]
    },
    {
-    "question": "Hosting a famous studio character frame here would violate what?",
+    "question": "Stop motion is recognizable most reliably by what trace?",
     "options": [
-     "The public-domain-only rights rule",
-     "The rule that animation must be silent",
-     "The requirement to log every shot taken",
-     "The ban on describing later cinema works"
+     "Perfectly smooth synthetic camera moves",
+     "Real object texture and slight irregularity",
+     "Dialogue recorded before images are made",
+     "Flat shapes with no shadows at all"
     ],
-    "answerIndex": 0,
-    "explanation": "Describe and link instead.",
-    "synthesis": "Synthesis: rights rule."
+    "answerIndex": 1,
+    "explanation": "Material evidence remains visible.",
+    "sourceRefs": [
+     {
+      "source": "furniss-2017",
+      "locator": "stop motion"
+     }
+    ]
    }
   ],
   "practice": {
@@ -4788,7 +9624,489 @@ export const SECTION_09_UNITS: ArtUnit[] = [
     "Slide: heading panel for Experimental film and video; say why this question matters for judging design or media.",
     "Slide: visual or diagram for experimental film and video; say: Experimental film may abandon story for light, rhythm, material, landscape, or the apparatus itself as subject..",
     "Slide: visual or diagram for experimental film and video; say: Structural film, loops, split screen, and slow cinema make duration and viewing conditions part of the work..",
+    "Slide: Strip of frames with one shape at uneven intervals — reading speed, pauses and weight from spacing and holds",
+    "Slide: Four panels of technique traces — weighing roughness, smoothness and stillness as evidence rather than as quality scores",
+    "Slide: Timing plan beside a finished frame sequence — testing your stop-motion against what you intended",
+    "Slide: Repeating frame strip of light crossing a wall — describe repetition, duration, material and change before offering a meaning.",
+    "Slide: Two frame strips, one with a fixed body and moving mouth, one squashing and stretching — a hold can be both economy and expression.",
+    "Slide: Four technique-trace panels matched to readings — a visible trace suggests a method but does not confirm how a clip was made.",
     "Slide: visual or diagram for experimental film and video; say: Gallery video installation adds space, multiple screens, and viewer movement to moving-image meaning.."
+   ],
+   "deepScript": [
+    {
+     "beat": "Slide: heading panel for Frame-by-frame principle; say why this question matters for judging design or media.",
+     "narration": "This lecture is about Animation & Experimental Moving Image. By the end, you should be able to do this: explain animation techniques and experimental film/video as visual art. Animation makes movement from still images. Drawings, puppets, cut paper, clay, sand, pixels, or objects are changed slightly, photographed or rendered frame by frame, then played fast enough that the eye reads motion. That simple principle supports many arts. Look at the image on screen: frame strip showing spacing and holds for a bouncing generic shape, with timing labels; no character art; describe what you actually see before you interpret it. Where a work is still in copyright, we describe it and point you to its holder rather than reproducing it, and no substitute image should be mistaken for the work itself. The useful question is not whether this sounds plausible, but what you would expect to see if it were true, and what would count against it.",
+     "slideTitle": "Animation & Experimental Moving Image",
+     "slideBullets": [
+      "Animation creates motion from sequential still images",
+      "Animation's basic principle?",
+      "Frame-by-frame principle"
+     ],
+     "sourceRefs": [
+      {
+       "source": "furniss-2017",
+       "locator": "Frame-by-frame principle"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: visual or diagram for frame-by-frame principle; say: Animation creates motion from sequential still images.",
+     "narration": "Now to Frame-by-frame principle. Animation creates motion from sequential still images; timing, spacing, and holds decide weight, speed, and character. One check to keep in mind: What do spacing and holds decide? Weight, speed, and character of movement. Hand-drawn animation can stretch a body like rubber or hold a face almost still. Compare this with the previous point: the contrast, not either point alone, is what sharpens your judgement here. One more check to keep in mind: Describe and link instead.",
+     "slideTitle": "Frame-by-frame principle",
+     "slideBullets": [
+      "Animation creates motion from sequential still images",
+      "What do spacing and holds decide?",
+      "Frame-by-frame principle"
+     ],
+     "sourceRefs": [
+      {
+       "source": "furniss-2017",
+       "locator": "Frame-by-frame principle"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: visual or diagram for frame-by-frame principle; say: Early trick films and drawn animation established squash, stretch, cycles, and metamorphosis as expressive tools..",
+     "narration": "Stay with Frame-by-frame principle for a moment. Early trick films and drawn animation established squash, stretch, cycles, and metamorphosis as expressive tools. One check to keep in mind: Stop motion's visible traces? Real texture, light, and slight irregularity of objects. One more check to keep in mind: Timing is performance. Follow the object from maker to user, and mark where design decisions were actually taken, and by whom. Consider the audience this was made for, and what that audience already knew, feared, or wanted to be told.",
+     "slideTitle": "Frame-by-frame principle",
+     "slideBullets": [
+      "Early trick films and drawn animation established squash, stretch, cycles, and",
+      "Stop motion's visible traces?",
+      "Frame-by-frame principle"
+     ],
+     "sourceRefs": [
+      {
+       "source": "bendazzi-2016",
+       "locator": "early animation chapters"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: visual or diagram for frame-by-frame principle; say: Public-domain early animation, verified per title from LOC/Prelinger/CC sources, can be hosted.",
+     "narration": "The next step is Frame-by-frame principle. Public-domain early animation, verified per title from LOC/Prelinger/CC sources, can be hosted; later studio animation is diagrammed and linked. One check to keep in mind: Limited animation means what? Holding drawings while moving selected parts, an expressive economy. Stop motion gives weight and texture to puppets and objects. Look at the image on screen: verified public-domain early animation (US 1930 or earlier/legally viewable examples, cleared title by title, per-title check) or diagram substitute; no studio character art; describe what you actually see before you interpret it. Say it back in plain words, without the technical term, and check that the meaning survives the translation. Distinguish a surviving example from a typical one; survival is itself a filter, and it is rarely neutral.",
+     "slideTitle": "Frame-by-frame principle",
+     "slideBullets": [
+      "Public-domain early animation, verified per title from LOC/Prelinger/CC sources, can be",
+      "Limited animation means what?",
+      "Frame-by-frame principle"
+     ],
+     "sourceRefs": [
+      {
+       "source": "furniss-2017",
+       "locator": "Frame-by-frame principle"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: heading panel for Techniques and traces; say why this question matters for judging design or media.",
+     "narration": "Turn to Frame-by-frame principle and slow down. A held frame and a fast cycle read differently: timing is performance, not only movement quantity. One check to keep in mind: Anime production is distinct how? Its own studio systems, genres, and television/feature audiences. Look for the boundary case, the example that nearly breaks the rule, because that is where the rule shows what it really covers. Ask what a sceptic would demand next, and whether the material in this unit can supply it or honestly cannot.",
+     "slideTitle": "Frame-by-frame principle",
+     "slideBullets": [
+      "A held frame and a fast cycle read differently",
+      "Anime production is distinct how?",
+      "Frame-by-frame principle"
+     ],
+     "sourceRefs": [
+      {
+       "source": "wells-p-1998",
+       "locator": "chapters on animation timing"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: visual or diagram for techniques and traces; say: Hand-drawn, cut-out, silhouette, puppet/clay stop motion, sand/paint-on-glass, and computer animation each leave distinct material traces..",
+     "narration": "Now to Techniques and traces. Stop motion photographs real objects incrementally, so texture, light, and slight irregularity remain visible. One check to keep in mind: Experimental film may take what as subject? Light, rhythm, material, landscape, or apparatus itself. Cut-out and silhouette animation turn flat shapes into theater. One more check to keep in mind: Material evidence remains visible. Separate what is observed from what is inferred; the observation can be checked by anyone, while the inference has to earn its keep. Follow the money, the labour, and the maintenance, because all three leave traces that formal analysis alone will miss.",
+     "slideTitle": "Techniques and traces",
+     "slideBullets": [
+      "Stop motion photographs real objects incrementally, so texture, light, and slight",
+      "Experimental film may take what as subject?",
+      "Techniques and traces"
+     ],
+     "sourceRefs": [
+      {
+       "source": "furniss-2017",
+       "locator": "stop-motion chapters"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: visual or diagram for techniques and traces; say: Stop motion photographs real objects incrementally, so texture, light, and slight irregularity remain visible..",
+     "narration": "Stay with Techniques and traces for a moment. Computer animation models form, surface, light, and motion in software; smoothness itself becomes a style choice. One check to keep in mind: Gallery video adds what to meaning? Space, multiple screens, and viewer movement. Ask who made this, for whom, and under what constraint, since the answer changes what the evidence can prove. Check the term against its opposite: if everything counts as an example, the term has stopped doing work.",
+     "slideTitle": "Techniques and traces",
+     "slideBullets": [
+      "Computer animation models form, surface, light, and motion in software",
+      "Gallery video adds what to meaning?",
+      "Techniques and traces"
+     ],
+     "sourceRefs": [
+      {
+       "source": "furniss-2017",
+       "locator": "computer animation chapters"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: visual or diagram for techniques and traces; say: Computer animation models form, surface, light, and motion in software.",
+     "narration": "The next step is Techniques and traces. Limited animation, holding drawings while moving mouths or backgrounds, became an expressive economy in television and anime traditions. One check to keep in mind: Which animation frames may be hosted? Verified public-domain only; later work diagrammed and linked. Computer animation builds models, light, and movement in software. Look at the image on screen: technique trace chart (drawn, cut-out, stop motion, computer) with material traces labeled; describe what you actually see before you interpret it. Ask what reproduction changed: cost, reach, fidelity, and who gained or lost control of the image or the form. Revisit the opening question with this point in hand, and see whether your first answer still stands.",
+     "slideTitle": "Techniques and traces",
+     "slideBullets": [
+      "Limited animation, holding drawings while moving mouths or backgrounds, became an",
+      "Which animation frames may be hosted?",
+      "Techniques and traces"
+     ],
+     "sourceRefs": [
+      {
+       "source": "bendazzi-2016",
+       "locator": "chapters on television and Japanese animation"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: heading panel for Global animation histories; say why this question matters for judging design or media.",
+     "narration": "Turn to Global animation histories and slow down. Japanese anime developed distinct production systems, genres, and audiences, from television series to feature films. One check to keep in mind: Animation's basic principle? Sequential still images played to create perceived motion. One more check to keep in mind: Economy can become style. Notice what this leaves out, and whether the omission is a gap in the evidence or a choice made by the maker. Look at the edges and the back, not only the celebrated front; makers often reveal their priorities where they expect no audience.",
+     "slideTitle": "Global animation histories",
+     "slideBullets": [
+      "Japanese anime developed distinct production systems, genres, and audiences, from television",
+      "Animation's basic principle?",
+      "Global animation histories"
+     ],
+     "sourceRefs": [
+      {
+       "source": "bendazzi-2016",
+       "locator": "Japanese animation chapters"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: visual or diagram for global animation histories; say: Japanese anime developed distinct production systems, genres, and audiences, from television series to feature films..",
+     "narration": "Now to Global animation histories. Eastern European puppet and cut-out traditions, West and South African independent animation, and Latin American studios show animation beyond US studios. Each technique leaves traces: a wobbling line, a fingerprint in clay, a perfectly smooth camera move. Test the claim at a different scale: what reads clearly from across the room may dissolve, or reverse, at arm's length. Hold that claim up against the example in front of you, and name the exact feature that supports it before you move on.",
+     "slideTitle": "Global animation histories",
+     "slideBullets": [
+      "Eastern European puppet and cut-out traditions, West and South African independent",
+      "What do spacing and holds decide?",
+      "Global animation histories"
+     ],
+     "sourceRefs": [
+      {
+       "source": "furniss-2017",
+       "locator": "regional chapters"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: visual or diagram for global animation histories; say: Eastern European puppet and cut-out traditions, West and South African independent animation, and Latin American studios show animation beyond US stud.",
+     "narration": "Stay with Global animation histories for a moment. State studios, television, advertising, and independent short film each funded different animation lengths and styles. Keep the chronology straight here, because a cause that arrives after its supposed effect is not a cause at all. When you meet Animation's basic principle in a new example, identify it from evidence first and name it second, not the other way round.",
+     "slideTitle": "Global animation histories",
+     "slideBullets": [
+      "State studios, television, advertising, and independent short film each funded different",
+      "Stop motion's visible traces?",
+      "Global animation histories"
+     ],
+     "sourceRefs": [
+      {
+       "source": "furniss-2017",
+       "locator": "industry chapters"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: visual or diagram for global animation histories; say: State studios, television, advertising, and independent short film each funded different animation lengths and styles..",
+     "narration": "The next step is Experimental film and video. Experimental film may abandon story for light, rhythm, material, landscape, or the apparatus itself as subject. Experimental film and video ask a different question: what can moving images do besides tell a story? One more check to keep in mind: Description before symbol. Name the material and the process before you name the style; style labels explain less than they appear to. A quick self-test on Animation's basic principle: explain it to someone who has never seen this unit, using one example and one non-example.",
+     "slideTitle": "Experimental film and video",
+     "slideBullets": [
+      "Experimental film may abandon story for light, rhythm, material, landscape, or",
+      "Limited animation means what?",
+      "Experimental film and video"
+     ],
+     "sourceRefs": [
+      {
+       "source": "bordwell-thompson-smith-2024",
+       "locator": "chapter on experimental film"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: heading panel for Experimental film and video; say why this question matters for judging design or media.",
+     "narration": "Turn to Experimental film and video and slow down. Structural film, loops, split screen, and slow cinema make duration and viewing conditions part of the work. Separate the designed thing from its photograph or advertisement, which is a second design with its own intentions. When you meet What do spacing and holds decide in a new example, identify it from evidence first and name it second, not the other way round.",
+     "slideTitle": "Experimental film and video",
+     "slideBullets": [
+      "Structural film, loops, split screen, and slow cinema make duration and",
+      "Anime production is distinct how?",
+      "Experimental film and video"
+     ],
+     "sourceRefs": [
+      {
+       "source": "nagib-2011",
+       "locator": "chapters on slow and experimental cinema"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: visual or diagram for experimental film and video; say: Experimental film may abandon story for light, rhythm, material, landscape, or the apparatus itself as subject..",
+     "narration": "Now to Experimental film and video. Gallery video installation adds space, multiple screens, and viewer movement to moving-image meaning. Artists scratch film, loop a gesture, split the screen, slow time, or turn the camera on light and landscape itself. If two explanations fit the same evidence, prefer the one that also explains the awkward detail, not only the obvious one.",
+     "slideTitle": "Experimental film and video",
+     "slideBullets": [
+      "Gallery video installation adds space, multiple screens, and viewer movement to",
+      "Experimental film may take what as subject?",
+      "Experimental film and video"
+     ],
+     "sourceRefs": [
+      {
+       "source": "paul-2015",
+       "locator": "chapters on video installation"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: visual or diagram for experimental film and video; say: Structural film, loops, split screen, and slow cinema make duration and viewing conditions part of the work..",
+     "narration": "Stay with Experimental film and video for a moment. Reading experimental work starts with describing pattern, duration, material, and change, before assigning story or symbol. One more check to keep in mind: Software choices shape look. Watch how the parts are joined, literally or figuratively, since joins are where intentions meet resistance.",
+     "slideTitle": "Experimental film and video",
+     "slideBullets": [
+      "Reading experimental work starts with describing pattern, duration, material, and change",
+      "Gallery video adds what to meaning?",
+      "Experimental film and video"
+     ],
+     "sourceRefs": [
+      {
+       "source": "furniss-2017",
+       "locator": "Frame-by-frame principle"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Strip of frames with one shape at uneven intervals — reading speed, pauses and weight from spacing and holds",
+     "narration": "Picture a strip of frames with one shape sitting at a different spot in each. Where the positions sit close together, the shape creeps, because each frame changes only a little. Where they spread far apart, it leaps. Then repeat one position across several frames. That is a hold, and it can read as a pause or a weight settling. Try applying this to a bouncing ball you draw yourself. Crowd the drawings near the top of the bounce so it seems to hang, then open the gaps on the way down so it gathers speed. Add a squash at the bottom, and a plain circle starts to feel heavy and rubbery.",
+     "slideTitle": "Reading a bounce from its spacing",
+     "slideBullets": [
+      "Close positions creep; wide gaps leap",
+      "Repeated frames create a readable hold",
+      "Squash at impact suggests weight"
+     ],
+     "sourceRefs": [
+      {
+       "source": "wells-p-1998",
+       "locator": "chapters on animation timing"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Four panels of technique traces — weighing roughness, smoothness and stillness as evidence rather than as quality scores",
+     "narration": "A common misreading treats roughness as a mistake and smoothness as the neutral standard. Neither holds up. A fingerprint left in clay tells you a hand shaped that figure. A wobbling line suggests a form redrawn again and again. A perfectly smooth camera move is evidence too, and it may point toward software. When a character holds one drawing while only the mouth moves, ask what that economy is doing before you call it cheap. A held face might steer your eye to the one part that changes. Keep your claims proportionate, though. One trace can suggest a technique without proving it, so report what you see first, and only then what you think caused it.",
+     "slideTitle": "Traces are clues, not grades",
+     "slideBullets": [
+      "Smoothness is a choice, not a neutral default",
+      "Held drawings can direct the viewer's eye",
+      "Report the trace before naming its cause"
+     ],
+     "sourceRefs": [
+      {
+       "source": "furniss-2017",
+       "locator": "introduction and technique chapters"
+      },
+      {
+       "source": "bendazzi-2016",
+       "locator": "television chapters"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Timing plan beside a finished frame sequence — testing your stop-motion against what you intended",
+     "narration": "For the practice, plan before you shoot. Suppose you move a coin toward a cup. Write down where it waits, where it rushes, and how many frames each stretch gets. When you play the clip back, compare what you see with what you wrote. Perhaps the pause you intended flashed past, or the fast passage broke into separate jumps. Name the traces you can actually see, such as a shifting shadow or a coin that drifts slightly off line. Then propose one change and predict its effect, for instance adding frames to the hold so the coin seems to hesitate. Your three hundred words should connect plan, result, and revision, not simply retell the action.",
+     "slideTitle": "Coin and cup: plan against playback",
+     "slideBullets": [
+      "Record holds, rushes and frame counts first",
+      "Compare intended timing with what actually plays",
+      "Predict the effect of one revision"
+     ],
+     "sourceRefs": [
+      {
+       "source": "wells-p-1998",
+       "locator": "timing chapters"
+      },
+      {
+       "source": "furniss-2017",
+       "locator": "stop motion"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Repeating frame strip of light crossing a wall — describe repetition, duration, material and change before offering a meaning.",
+     "narration": "Imagine a short loop in which light slides across a wall, vanishes, and slides again. Resist the urge to say what it stands for. Start with what repeats and how long each pass lasts. Notice the material: is the surface grainy, scratched, or smooth? Then look for change. Does the tenth pass differ from the first, or have only you changed while watching it? If the same loop filled several screens in a gallery, add where you stood and when you moved. A reading about patience or memory may follow, but it should point back to something in that list.",
+     "slideTitle": "Watching a Loop of Light",
+     "slideBullets": [
+      "Time each pass and note what repeats",
+      "Separate changes in the work from your own",
+      "In galleries, record your position and movement"
+     ],
+     "sourceRefs": [
+      {
+       "source": "bordwell-thompson-smith-2024",
+       "locator": "chapter on experimental film"
+      },
+      {
+       "source": "paul-2015",
+       "locator": "chapters on video installation"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Two frame strips, one with a fixed body and moving mouth, one squashing and stretching — a hold can be both economy and expression.",
+     "narration": "A held drawing and a stalled one can look alike at first. Suppose a character's body stays fixed while only the mouth moves. You could call that cheap, but first ask what the hold does. It can keep your attention on speech, leave room for a background to travel, or make a sudden full movement land harder. It is also an economy, and both things can be true at once. Compare it with a figure that squashes and stretches through every action. Neither method wins by default. Judge each by whether its timing suits the weight, speed, and character the moment needs.",
+     "slideTitle": "When Stillness Is Doing Work",
+     "slideBullets": [
+      "A hold can focus attention on speech",
+      "Economy and expression can coexist",
+      "Judge timing against what the moment needs"
+     ],
+     "sourceRefs": [
+      {
+       "source": "bendazzi-2016",
+       "locator": "chapters on television and Japanese animation"
+      },
+      {
+       "source": "wells-p-1998",
+       "locator": "chapters on animation timing"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Four technique-trace panels matched to readings — a visible trace suggests a method but does not confirm how a clip was made.",
+     "narration": "When you make a claim about timing, the chapters by Wells on that subject are the place to test it. For stop motion or computer technique, turn to Furniss. For anime and television economy, Bendazzi is the better fit. These readings can explain how a method works and where it developed. They cannot tell you how a particular clip was produced. A perfectly smooth camera move, for instance, does not by itself prove software made it. Look for a credit or a maker's account, and if none exists, describe the smoothness and leave the method open.",
+     "slideTitle": "From Trace to Confirmed Method",
+     "slideBullets": [
+      "Pick the reading that matches your claim",
+      "Smooth movement alone does not prove software",
+      "Without a maker's account, leave method open"
+     ],
+     "sourceRefs": [
+      {
+       "source": "wells-p-1998",
+       "locator": "timing chapters"
+      },
+      {
+       "source": "furniss-2017",
+       "locator": "computer animation chapters"
+      },
+      {
+       "source": "bendazzi-2016",
+       "locator": "television chapters"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: visual or diagram for experimental film and video; say: Gallery video installation adds space, multiple screens, and viewer movement to moving-image meaning..",
+     "narration": "Bring the threads together before you practise. Animation and experimental work developed worldwide, from early trick films and Japanese anime to Eastern European puppet film, African and Latin American independent animation, and gallery video. This unit explains techniques so you can recognize them, then reads experimental work as visual art. Practice is a tiny phone stop-motion or flipbook, made with paper or household objects at no added cost. Your practice task is this: make a 5-10 second phone stop-motion or a paper flipbook using household objects or drawings. Plan timing first: mark holds and fast passages. Keep people out or obtain consent. Write 300 words on technique traces, timing choices, and one change you would make. No purchase, no copied characters. Judge the attempt against these tests: sequence reads as intentional motion with planned holds/spacing; technique traces are visible and named in writing; timing plan is shown and compared with result. Finish by stating, in one sentence, what evidence would change your judgement; that sentence is the difference between an opinion and an argument.",
+     "slideTitle": "Practice and judgement",
+     "slideBullets": [
+      "Make a 5-10 second phone stop-motion or a paper flipbook using",
+      "Which animation frames may be hosted?",
+      "Practice and judgement"
+     ],
+     "sourceRefs": [
+      {
+       "source": "furniss-2017",
+       "locator": "Frame-by-frame principle"
+      }
+     ]
+    }
+   ],
+   "shortScript": [
+    {
+     "beat": "Slide: Spacing and holds create weight. Say the unit outcome in plain words: Explain animation techniques and experimental film/video as visual art.",
+     "narration": "In short, this unit asks you to do one thing well: explain animation techniques and experimental film/video as visual art. Animation makes movement from still images. Drawings, puppets, cut paper, clay, sand, pixels, or objects are changed slightly, photographed or rendered frame by frame, then played fast enough that the eye reads motion. That simple principle supports many arts. Where a work is still in copyright, we describe it and point you to its holder rather than reproducing it, and no substitute image should be mistaken for the work itself.",
+     "slideTitle": "Animation & Experimental Moving Image",
+     "slideBullets": [
+      "Animation creates motion from sequential still images",
+      "Animation's basic principle?",
+      "Frame-by-frame principle"
+     ],
+     "sourceRefs": [
+      {
+       "source": "furniss-2017",
+       "locator": "Frame-by-frame principle"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: diagram for frame-by-frame principle; say the key distinction and one regional example.",
+     "narration": "First, Frame-by-frame principle. Animation creates motion from sequential still images; timing, spacing, and holds decide weight, speed, and character. Early trick films and drawn animation established squash, stretch, cycles, and metamorphosis as expressive tools. One check to keep in mind: Animation's basic principle? Sequential still images played to create perceived motion. Hand-drawn animation can stretch a body like rubber or hold a face almost still. Ask what reproduction changed: cost, reach, fidelity, and who gained or lost control of the image or the form. Cut-out and silhouette animation turn flat shapes into theater. Computer animation builds models, light, and movement in software. Each technique leaves traces: a wobbling line, a fingerprint in clay, a perfectly smooth camera move. Experimental film and video ask a different question: what can moving images do besides tell a story?",
+     "slideTitle": "Frame-by-frame principle",
+     "slideBullets": [
+      "Animation creates motion from sequential still images",
+      "Animation's basic principle?",
+      "Frame-by-frame principle"
+     ],
+     "sourceRefs": [
+      {
+       "source": "furniss-2017",
+       "locator": "Frame-by-frame principle"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: diagram for techniques and traces; say the key distinction and one regional example.",
+     "narration": "Next, Techniques and traces. Hand-drawn, cut-out, silhouette, puppet/clay stop motion, sand/paint-on-glass, and computer animation each leave distinct material traces. Stop motion photographs real objects incrementally, so texture, light, and slight irregularity remain visible. One check to keep in mind: What do spacing and holds decide? Weight, speed, and character of movement. Notice what this leaves out, and whether the omission is a gap in the evidence or a choice made by the maker. Look at the image on screen: frame strip showing spacing and holds for a bouncing generic shape, with timing labels; no character art; describe what you actually see before you interpret it. Look at the image on screen: technique trace chart (drawn, cut-out, stop motion, computer) with material traces labeled; describe what you actually see before you interpret it. Look at the image on screen: verified public-domain early animation (US 1930 or earlier/legally viewable examples, cleared title by title, per-title check) or diagram substitute; no studio character art; describe what you actually see before you interpret it. Watch how the parts are joined, literally or figuratively, since joins are where intentions meet resistance.",
+     "slideTitle": "Techniques and traces",
+     "slideBullets": [
+      "Hand-drawn, cut-out, silhouette, puppet/clay stop motion, sand/paint-on-glass, and computer animation each",
+      "What do spacing and holds decide?",
+      "Techniques and traces"
+     ],
+     "sourceRefs": [
+      {
+       "source": "furniss-2017",
+       "locator": "technique survey chapters"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: diagram for global animation histories; say the key distinction and one regional example.",
+     "narration": "Next, Global animation histories. Japanese anime developed distinct production systems, genres, and audiences, from television series to feature films. Eastern European puppet and cut-out traditions, West and South African independent animation, and Latin American studios show animation beyond US studios. One check to keep in mind: Stop motion's visible traces? Real texture, light, and slight irregularity of objects. Stop motion gives weight and texture to puppets and objects. Test the claim at a different scale: what reads clearly from across the room may dissolve, or reverse, at arm's length. Name the material and the process before you name the style; style labels explain less than they appear to. Separate the designed thing from its photograph or advertisement, which is a second design with its own intentions. If two explanations fit the same evidence, prefer the one that also explains the awkward detail, not only the obvious one. Consider the audience this was made for, and what that audience already knew, feared, or wanted to be told.",
+     "slideTitle": "Global animation histories",
+     "slideBullets": [
+      "Japanese anime developed distinct production systems, genres, and audiences, from television",
+      "Stop motion's visible traces?",
+      "Global animation histories"
+     ],
+     "sourceRefs": [
+      {
+       "source": "bendazzi-2016",
+       "locator": "Japanese animation chapters"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: diagram for experimental film and video; say the key distinction and one regional example.",
+     "narration": "Next, Experimental film and video. Experimental film may abandon story for light, rhythm, material, landscape, or the apparatus itself as subject. Structural film, loops, split screen, and slow cinema make duration and viewing conditions part of the work. One check to keep in mind: Limited animation means what? Holding drawings while moving selected parts, an expressive economy. Keep the chronology straight here, because a cause that arrives after its supposed effect is not a cause at all. One more check to keep in mind: Material evidence remains visible. One more check to keep in mind: Economy can become style. One more check to keep in mind: Description before symbol. One more check to keep in mind: Software choices shape look.",
+     "slideTitle": "Experimental film and video",
+     "slideBullets": [
+      "Experimental film may abandon story for light, rhythm, material, landscape, or",
+      "Limited animation means what?",
+      "Experimental film and video"
+     ],
+     "sourceRefs": [
+      {
+       "source": "bordwell-thompson-smith-2024",
+       "locator": "chapter on experimental film"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: practice brief; say the no-added-cost task, consent or rights rule, and rubric.",
+     "narration": "Close with practice, not with summary alone. Your task: make a 5-10 second phone stop-motion or a paper flipbook using household objects or drawings. Plan timing first: mark holds and fast passages. Keep people out or obtain consent. Write 300 words on technique traces, timing choices, and one change you would make. No purchase, no copied characters. Check yourself against this standard: sequence reads as intentional motion with planned holds/spacing; technique traces are visible and named in writing. One last check to keep in mind: Timing is performance. If you can explain the unit to a friend in plain words, and say what evidence would change your mind, the short version has done its job.",
+     "slideTitle": "Practice and judgement",
+     "slideBullets": [
+      "Make a 5-10 second phone stop-motion or a paper flipbook using",
+      "Which animation frames may be hosted?",
+      "Practice and judgement"
+     ],
+     "sourceRefs": [
+      {
+       "source": "furniss-2017",
+       "locator": "Frame-by-frame principle"
+      }
+     ]
+    }
    ]
   },
   "coverage": [
@@ -4797,7 +10115,7 @@ export const SECTION_09_UNITS: ArtUnit[] = [
     "assessedBy": [
      "card:0",
      "card:1",
-     "quiz:0",
+     "quiz:2",
      "practice"
     ]
    },
@@ -4806,7 +10124,7 @@ export const SECTION_09_UNITS: ArtUnit[] = [
     "assessedBy": [
      "card:2",
      "card:3",
-     "quiz:1"
+     "quiz:5"
     ]
    },
    {
@@ -4814,7 +10132,7 @@ export const SECTION_09_UNITS: ArtUnit[] = [
     "assessedBy": [
      "card:4",
      "card:5",
-     "quiz:2"
+     "quiz:3"
     ]
    },
    {
@@ -4822,7 +10140,7 @@ export const SECTION_09_UNITS: ArtUnit[] = [
     "assessedBy": [
      "card:6",
      "card:7",
-     "quiz:3",
+     "quiz:0",
      "practice"
     ]
    }
@@ -4838,7 +10156,7 @@ export const SECTION_09_UNITS: ArtUnit[] = [
    "typography-graphic-design"
   ],
   "outcome": "Evaluate information graphics and interfaces for clarity, accessibility, and persuasion.",
-  "entry": "Information design turns numbers and instructions into pictures people can use. A transit map, a weather chart, a medicine label, and a phone app all promise the same thing: find what you need, understand it, act without error. When they fail, people miss trains, take wrong doses, or give up. Interface design is the part you touch: buttons, menus, forms, gestures, and feedback. Interaction design is the behavior over time: what happens after a tap, how errors are prevented or undone, how a system teaches itself. Good design here is not decoration. It is clarity under pressure, for varied bodies, languages, and levels of experience. Accessibility is part of clarity, not an extra: contrast, text size, touch targets, keyboard use, screen-reader labels, and plain language decide who can use a system at all. Persuasion also lives here. Charts can mislead with cropped axes. Interfaces can nudge, hide costs, or make canceling hard. This unit teaches you to read information graphics critically and evaluate interfaces against stated criteria. Practice audits an interface or chart you already use, on paper, with mechanical checks such as contrast and target size. No account, purchase, or upload is needed. A pencil, a ruler, and careful timing are enough to find most barriers before any redesign begins.",
+  "entry": "Information design turns numbers and instructions into pictures people can use. A transit map, a weather chart, a medicine label, and a phone app all promise the same thing: find what you need, understand it, act without error. When they fail, people miss trains, take wrong doses, or give up. Interface design is the part you touch: buttons, menus, forms, gestures, and feedback. Interaction design is the behavior over time: what happens after a tap, how errors are prevented or undone, how a system teaches itself. Good design here is not decoration. It is clarity under pressure, for varied bodies, languages, and levels of experience. Accessibility is part of clarity, not an extra: contrast, text size, touch targets, keyboard use, screen-reader labels, and plain language decide who can use a system at all. Persuasion also lives here. Charts can mislead with cropped axes. Interfaces can nudge, hide costs, or make canceling hard. This unit teaches you to read information graphics critically and evaluate interfaces against stated criteria. Practice audits an interface or chart you already use, on paper, with mechanical checks such as contrast and target size. No account, purchase, or upload is needed. A pencil, a ruler, and careful timing can find many barriers, but a paper audit alone cannot establish a WCAG contrast ratio, CSS target dimensions, keyboard behavior, or accessible naming before any redesign begins.",
   "study": [
    {
     "heading": "Information graphics",
@@ -4848,7 +10166,7 @@ export const SECTION_09_UNITS: ArtUnit[] = [
       "sourceRefs": [
        {
         "source": "tufte-2001",
-        "locator": "principles chapters"
+        "locator": "the five principles of new media (numerical representation, modularity, automation, variability, transcoding)"
        }
       ]
      },
@@ -5045,7 +10363,7 @@ export const SECTION_09_UNITS: ArtUnit[] = [
     "sourceRefs": [
      {
       "source": "norman-2013",
-      "locator": "principles chapters"
+      "locator": "the five principles of new media (numerical representation, modularity, automation, variability, transcoding)"
      }
     ]
    },
@@ -5075,7 +10393,7 @@ export const SECTION_09_UNITS: ArtUnit[] = [
     "sourceRefs": [
      {
       "source": "preece-2015",
-      "locator": "ethics chapters"
+      "locator": "discussion of consent, manipulation, and circulation in photographic ethics"
      }
     ]
    },
@@ -5087,19 +10405,31 @@ export const SECTION_09_UNITS: ArtUnit[] = [
   ],
   "quiz": [
    {
-    "question": "A bar chart with a cropped axis most likely does what?",
+    "question": "Which evaluation requires observing people completing a specified task?",
     "options": [
-     "Makes small values easier to read exactly",
-     "Removes the need to label the scale",
-     "Guarantees color-vision accessibility fully",
-     "Exaggerates differences between the values"
+     "Contrast ratios between text and background",
+     "Missing alt text on coded image elements",
+     "Whether every image element carries an alt attribute in code",
+     "Barriers only disabled users encounter in tasks"
     ],
     "answerIndex": 3,
-    "explanation": "Scale reading is the defense.",
+    "explanation": "Automated checks can test properties such as alt attributes and contrast values; barriers encountered in task completion require observing disabled users, and tools cannot reliably exclude every keyboard trap.",
+    "synthesis": "Synthesis: WCAG limits."
+   },
+   {
+    "question": "Hard cancellation with easy signup is an example of what?",
+    "options": [
+     "Accessible target sizing for touch use",
+     "Consistency across screens and tasks",
+     "A dark pattern steering user behavior",
+     "Good error prevention and undo design"
+    ],
+    "answerIndex": 2,
+    "explanation": "Asymmetry reveals intent.",
     "sourceRefs": [
      {
-      "source": "tufte-2001",
-      "locator": "integrity chapters"
+      "source": "preece-2015",
+      "locator": "discussion of consent, manipulation, and circulation in photographic ethics"
      }
     ]
    },
@@ -5116,65 +10446,19 @@ export const SECTION_09_UNITS: ArtUnit[] = [
     "sourceRefs": [
      {
       "source": "norman-2013",
-      "locator": "principles chapters"
+      "locator": "the five principles of new media (numerical representation, modularity, automation, variability, transcoding)"
      }
     ]
-   },
-   {
-    "question": "Color alone should not carry chart meaning because what?",
-    "options": [
-     "Color printing is always too expensive in most cases",
-     "Readers prefer charts without any color as a general rule",
-     "Labels are forbidden in information design in this context",
-     "Color vision and printing vary among readers"
-    ],
-    "answerIndex": 3,
-    "explanation": "Add labels, pattern, or position.",
-    "sourceRefs": [
-     {
-      "source": "wcag-2023",
-      "locator": "use of color"
-     }
-    ]
-   },
-   {
-    "question": "Hard cancellation with easy signup is an example of what?",
-    "options": [
-     "Good error prevention and undo design",
-     "A dark pattern steering user behavior",
-     "Consistency across screens and tasks",
-     "Accessible target sizing for touch use"
-    ],
-    "answerIndex": 1,
-    "explanation": "Asymmetry reveals intent.",
-    "sourceRefs": [
-     {
-      "source": "preece-2015",
-      "locator": "ethics chapters"
-     }
-    ]
-   },
-   {
-    "question": "Automated accessibility checks are insufficient because they miss what?",
-    "options": [
-     "Contrast ratios between text and background in most cases",
-     "Missing alt text on coded image elements as a general rule",
-     "Keyboard traps in interactive page regions in this context",
-     "Barriers only disabled users encounter in tasks"
-    ],
-    "answerIndex": 3,
-    "explanation": "User testing remains necessary.",
-    "synthesis": "Synthesis: WCAG limits."
    },
    {
     "question": "A transit diagram is honest when it does what?",
     "options": [
-     "Pretends distances are geographically exact in most cases",
      "Declares schematic distortion for route clarity",
-     "Hides transfer stations to reduce clutter as a general rule",
-     "Uses color as the only route identifier in this context"
+     "Uses color as the only route identifier without further qualification",
+     "Pretends distances are geographically exact",
+     "Hides transfer stations to reduce clutter"
     ],
-    "answerIndex": 1,
+    "answerIndex": 0,
     "explanation": "Declared selection serves users.",
     "sourceRefs": [
      {
@@ -5182,13 +10466,47 @@ export const SECTION_09_UNITS: ArtUnit[] = [
       "locator": "information design"
      }
     ]
+   },
+   {
+    "question": "A bar chart with a cropped axis most likely does what?",
+    "options": [
+     "Removes the need to label the scale",
+     "Guarantees color-vision accessibility fully",
+     "Makes small values easier to read exactly",
+     "Exaggerates differences between the values"
+    ],
+    "answerIndex": 3,
+    "explanation": "Scale reading is the defense.",
+    "sourceRefs": [
+     {
+      "source": "tufte-2001",
+      "locator": "integrity chapters"
+     }
+    ]
+   },
+   {
+    "question": "Color alone should not carry chart meaning because what?",
+    "options": [
+     "Color printing is always too expensive",
+     "Color vision and printing vary among readers",
+     "Labels are forbidden in information design",
+     "Readers prefer charts without any color"
+    ],
+    "answerIndex": 1,
+    "explanation": "Add labels, pattern, or position.",
+    "sourceRefs": [
+     {
+      "source": "wcag-2023",
+      "locator": "use of color"
+     }
+    ]
    }
   ],
   "practice": {
-   "prompt": "Audit one chart, label, transit map, or app screen you already use. Do not share personal data or screenshots with private information; sketch the layout instead. State three tasks, test contrast/target/labels where applicable, note persuasion or dark patterns, and redesign one element on paper. Write 500 words with criteria stated before findings.",
+   "prompt": "Audit one chart, label, transit map, or app screen you already use. Do not share personal data or screenshots with private information; sketch the layout instead. State three tasks, test contrast/target/labels where applicable, note persuasion or dark patterns, and redesign one element on paper. Write 500 words with criteria stated before findings. Worked reference values: WCAG 2.2 AA contrast is 4.5:1 for normal text (3:1 for large text), and the AA target-size minimum is 24 by 24 CSS pixels with stated exceptions; report measured values from the functioning interface, not from paper alone.",
    "rubric": [
     "Three tasks and evaluation criteria are stated before findings",
-    "Mechanical checks (contrast, target, labels, scale) are reported with values",
+    "Mechanical checks (contrast, target, labels, scale) are reported with values where the functioning interface allows them to be measured, distinguishing paper observations from checks requiring the live interface and the relevant WCAG 2.2 criteria",
     "Accessibility barriers are named for specific users, not in general",
     "Redesign addresses a found barrier or persuasion pattern"
    ],
@@ -5219,7 +10537,485 @@ export const SECTION_09_UNITS: ArtUnit[] = [
     "Slide: heading panel for Persuasion and dark patterns; say why this question matters for judging design or media.",
     "Slide: visual or diagram for persuasion and dark patterns; say: Interfaces can steer through defaults, hidden costs, forced continuity, and hard cancellation, patterns critics call dark patterns..",
     "Slide: visual or diagram for persuasion and dark patterns; say: Chart persuasion and interface persuasion share a defense.",
+    "Slide: Two bar charts with different axis ranges — checking the scale before accepting the size of a difference",
+    "Slide: Schematic route map beside a phone form — judging distortion and passed checks against the task at hand",
+    "Slide: Paper sketch of a medicine label with measurements — running the audit from tasks to retest",
+    "Slide: Phone outline with form fields and labels — walk the form as a user and check requirements, mapping, targets, and undo",
+    "Slide: Two paths side by side, joining and canceling — compare the effort of each before calling a design a dark pattern",
+    "Slide: Chart checked once in grayscale and once against its axis — match each claim about a chart to the source that can test it",
     "Slide: visual or diagram for persuasion and dark patterns; say: Public information design, from ballots to health labels, carries democratic stakes."
+   ],
+   "deepScript": [
+    {
+     "beat": "Slide: heading panel for Information graphics; say why this question matters for judging design or media.",
+     "narration": "This lecture is about Information, Interface & Interaction Design. By the end, you should be able to do this: evaluate information graphics and interfaces for clarity, accessibility, and persuasion. Information design turns numbers and instructions into pictures people can use. A transit map, a weather chart, a medicine label, and a phone app all promise the same thing: find what you need, understand it, act without error. When they fail, people miss trains, take wrong doses, or give up. Look at the image on screen: same generic data as honest bar chart and cropped-axis version, values labeled; computed from stated numbers; describe what you actually see before you interpret it. Where a work is still in copyright, we describe it and point you to its holder rather than reproducing it, and no substitute image should be mistaken for the work itself. Say it back in plain words, without the technical term, and check that the meaning survives the translation.",
+     "slideTitle": "Information, Interface & Interaction Design",
+     "slideBullets": [
+      "Tufte argues charts should show data clearly with minimal decoration that",
+      "Tufte's core chart principle?",
+      "Information graphics"
+     ],
+     "sourceRefs": [
+      {
+       "source": "tufte-2001",
+       "locator": "the five principles of new media (numerical representation, modularity, automation, variability, transcoding)"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: visual or diagram for information graphics; say: Tufte argues charts should show data clearly with minimal decoration that does not carry information, while critics note context and audience also mat.",
+     "narration": "Now to Information graphics. Tufte argues charts should show data clearly with minimal decoration that does not carry information, while critics note context and audience also matter. Keep one term precise: Name two chart tricks. — Cropped axes and area exaggeration with unequal intervals. Interface design is the part you touch: buttons, menus, forms, gestures, and feedback. Look for the boundary case, the example that nearly breaks the rule, because that is where the rule shows what it really covers. One more check to keep in mind: Declared selection serves users.",
+     "slideTitle": "Information graphics",
+     "slideBullets": [
+      "Tufte argues charts should show data clearly with minimal decoration that",
+      "Name two chart tricks",
+      "Information graphics"
+     ],
+     "sourceRefs": [
+      {
+       "source": "tufte-2001",
+       "locator": "the five principles of new media (numerical representation, modularity, automation, variability, transcoding)"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: visual or diagram for information graphics; say: Cropped axes, unequal intervals, and area tricks can exaggerate differences.",
+     "narration": "Stay with Information graphics for a moment. Cropped axes, unequal intervals, and area tricks can exaggerate differences; reading scales is a basic defense. One check to keep in mind: Why do transit diagrams distort geography? To make routes and transfers clear at a glance. One more check to keep in mind: Scale reading is the defense. Follow the object from maker to user, and mark where design decisions were actually taken, and by whom. Ask what a sceptic would demand next, and whether the material in this unit can supply it or honestly cannot.",
+     "slideTitle": "Information graphics",
+     "slideBullets": [
+      "Cropped axes, unequal intervals, and area tricks can exaggerate differences",
+      "Why do transit diagrams distort geography?",
+      "Information graphics"
+     ],
+     "sourceRefs": [
+      {
+       "source": "tufte-2001",
+       "locator": "chapters on graphical integrity"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: visual or diagram for information graphics; say: Maps select and distort by projection and purpose.",
+     "narration": "The next step is Information graphics. Maps select and distort by projection and purpose; a transit diagram sacrifices geography for route clarity, usefully. One check to keep in mind: Norman's four principles here? Visibility, feedback, mapping, and constraints. Interaction design is the behavior over time: what happens after a tap, how errors are prevented or undone, how a system teaches itself. Look at the image on screen: transit-style route diagram invented for a fictional city, geography distorted for clarity and labeled as such; describe what you actually see before you interpret it. Separate what is observed from what is inferred; the observation can be checked by anyone, while the inference has to earn its keep. Follow the money, the labour, and the maintenance, because all three leave traces that formal analysis alone will miss.",
+     "slideTitle": "Information graphics",
+     "slideBullets": [
+      "Maps select and distort by projection and purpose",
+      "Norman's four principles here?",
+      "Information graphics"
+     ],
+     "sourceRefs": [
+      {
+       "source": "meggs-purvis-2016",
+       "locator": "chapters on information design"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: heading panel for Interface and interaction; say why this question matters for judging design or media.",
+     "narration": "Turn to Information graphics and slow down. Color in charts must survive color-vision differences and grayscale printing; labels should not rely on color alone. One check to keep in mind: Error design priority? Prevention and undo over error messages. Ask who made this, for whom, and under what constraint, since the answer changes what the evidence can prove. Check the term against its opposite: if everything counts as an example, the term has stopped doing work.",
+     "slideTitle": "Information graphics",
+     "slideBullets": [
+      "Color in charts must survive color-vision differences and grayscale printing",
+      "Error design priority?",
+      "Information graphics"
+     ],
+     "sourceRefs": [
+      {
+       "source": "wcag-2023",
+       "locator": "use of color criterion 1.4.1"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: visual or diagram for interface and interaction; say: Norman's principles of visibility, feedback, mapping, and constraints explain why some controls teach themselves and others cause error..",
+     "narration": "Now to Interface and interaction. Consistency lets users transfer learning across screens; breaking it requires a clear reason and signal. One check to keep in mind: WCAG covers which testable areas? Contrast, text alternatives, keyboard access, target size. Good design here is not decoration. One more check to keep in mind: Feedback closes the loop. Notice what this leaves out, and whether the omission is a gap in the evidence or a choice made by the maker. Revisit the opening question with this point in hand, and see whether your first answer still stands.",
+     "slideTitle": "Interface and interaction",
+     "slideBullets": [
+      "Consistency lets users transfer learning across screens",
+      "WCAG covers which testable areas?",
+      "Interface and interaction"
+     ],
+     "sourceRefs": [
+      {
+       "source": "preece-2015",
+       "locator": "interaction design principles chapters"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: visual or diagram for interface and interaction; say: Consistency lets users transfer learning across screens.",
+     "narration": "Stay with Interface and interaction for a moment. Error prevention and undo matter more than error messages: make destructive actions hard, reversible, or confirmable. One check to keep in mind: What is a dark pattern? Interface steering through defaults, hidden costs, or hard cancellation. Test the claim at a different scale: what reads clearly from across the room may dissolve, or reverse, at arm's length. Look at the edges and the back, not only the celebrated front; makers often reveal their priorities where they expect no audience.",
+     "slideTitle": "Interface and interaction",
+     "slideBullets": [
+      "Error prevention and undo matter more than error messages",
+      "What is a dark pattern?",
+      "Interface and interaction"
+     ],
+     "sourceRefs": [
+      {
+       "source": "norman-2013",
+       "locator": "chapter on error"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: visual or diagram for interface and interaction; say: Error prevention and undo matter more than error messages.",
+     "narration": "The next step is Interface and interaction. Forms and instructions fail through unclear labels, hidden requirements, and punishment for format errors; plain language is a design material. One check to keep in mind: Why state tasks before evaluating? Criteria in advance prevent impression-based judgment. It is clarity under pressure, for varied bodies, languages, and levels of experience. Look at the image on screen: generic phone form with labeled target sizes, contrast pairs, error and undo states; no branded interface screenshot; describe what you actually see before you interpret it. Ask what reproduction changed: cost, reach, fidelity, and who gained or lost control of the image or the form. Hold that claim up against the example in front of you, and name the exact feature that supports it before you move on.",
+     "slideTitle": "Interface and interaction",
+     "slideBullets": [
+      "Forms and instructions fail through unclear labels, hidden requirements, and punishment",
+      "Why state tasks before evaluating?",
+      "Interface and interaction"
+     ],
+     "sourceRefs": [
+      {
+       "source": "tufte-2001",
+       "locator": "the five principles of new media (numerical representation, modularity, automation, variability, transcoding)"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: heading panel for Accessibility as clarity; say why this question matters for judging design or media.",
+     "narration": "Turn to Accessibility as clarity and slow down. WCAG sets testable criteria for contrast, text alternatives, keyboard access, and target size for digital content. One check to keep in mind: Tufte's core chart principle? Show data clearly; decoration should carry information or go. One more check to keep in mind: Add labels, pattern, or position. Keep the chronology straight here, because a cause that arrives after its supposed effect is not a cause at all. The useful question is not whether this sounds plausible, but what you would expect to see if it were true, and what would count against it.",
+     "slideTitle": "Accessibility as clarity",
+     "slideBullets": [
+      "WCAG sets testable criteria for contrast, text alternatives, keyboard access, and",
+      "Tufte's core chart principle?",
+      "Accessibility as clarity"
+     ],
+     "sourceRefs": [
+      {
+       "source": "wcag-2023",
+       "locator": "perceivable and operable principles"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: visual or diagram for accessibility as clarity; say: WCAG sets testable criteria for contrast, text alternatives, keyboard access, and target size for digital content..",
+     "narration": "Now to Accessibility as clarity. Screen-reader order, heading structure, and alt text decide whether images and layout mean anything without sight. Accessibility is part of clarity, not an extra: contrast, text size, touch targets, keyboard use, screen-reader labels, and plain language decide who can use a system at all. Name the material and the process before you name the style; style labels explain less than they appear to. Compare this with the previous point: the contrast, not either point alone, is what sharpens your judgement here.",
+     "slideTitle": "Accessibility as clarity",
+     "slideBullets": [
+      "Screen-reader order, heading structure, and alt text decide whether images and",
+      "Name two chart tricks",
+      "Accessibility as clarity"
+     ],
+     "sourceRefs": [
+      {
+       "source": "wcag-2023",
+       "locator": "text alternatives and info/structure criteria"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: visual or diagram for accessibility as clarity; say: Screen-reader order, heading structure, and alt text decide whether images and layout mean anything without sight..",
+     "narration": "Stay with Accessibility as clarity for a moment. Touch targets, spacing, and gesture alternatives decide usability for motor differences and one-handed phone use. If two explanations fit the same evidence, prefer the one that also explains the awkward detail, not only the obvious one. When you meet Tufte's core chart principle in a new example, identify it from evidence first and name it second, not the other way round.",
+     "slideTitle": "Accessibility as clarity",
+     "slideBullets": [
+      "Touch targets, spacing, and gesture alternatives decide usability for motor differences",
+      "Why do transit diagrams distort geography?",
+      "Accessibility as clarity"
+     ],
+     "sourceRefs": [
+      {
+       "source": "wcag-2023",
+       "locator": "target size criterion"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: visual or diagram for accessibility as clarity; say: Touch targets, spacing, and gesture alternatives decide usability for motor differences and one-handed phone use..",
+     "narration": "The next step is Persuasion and dark patterns. Interfaces can steer through defaults, hidden costs, forced continuity, and hard cancellation, patterns critics call dark patterns. Persuasion also lives here. One more check to keep in mind: Asymmetry reveals intent. Watch how the parts are joined, literally or figuratively, since joins are where intentions meet resistance. A quick self-test on Tufte's core chart principle: explain it to someone who has never seen this unit, using one example and one non-example.",
+     "slideTitle": "Persuasion and dark patterns",
+     "slideBullets": [
+      "Interfaces can steer through defaults, hidden costs, forced continuity, and hard",
+      "Norman's four principles here?",
+      "Persuasion and dark patterns"
+     ],
+     "sourceRefs": [
+      {
+       "source": "preece-2015",
+       "locator": "chapters on persuasive and ethical design"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: heading panel for Persuasion and dark patterns; say why this question matters for judging design or media.",
+     "narration": "Turn to Persuasion and dark patterns and slow down. Chart persuasion and interface persuasion share a defense: ask what is emphasized, hidden, and made easy or hard. Separate the designed thing from its photograph or advertisement, which is a second design with its own intentions.",
+     "slideTitle": "Persuasion and dark patterns",
+     "slideBullets": [
+      "Chart persuasion and interface persuasion share a defense",
+      "Error design priority?",
+      "Persuasion and dark patterns"
+     ],
+     "sourceRefs": [
+      {
+       "source": "tufte-2001",
+       "locator": "the five principles of new media (numerical representation, modularity, automation, variability, transcoding)"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: visual or diagram for persuasion and dark patterns; say: Interfaces can steer through defaults, hidden costs, forced continuity, and hard cancellation, patterns critics call dark patterns..",
+     "narration": "Now to Persuasion and dark patterns. Public information design, from ballots to health labels, carries democratic stakes: unclear design disenfranchises. Charts can mislead with cropped axes. Consider the audience this was made for, and what that audience already knew, feared, or wanted to be told.",
+     "slideTitle": "Persuasion and dark patterns",
+     "slideBullets": [
+      "Public information design, from ballots to health labels, carries democratic stakes",
+      "WCAG covers which testable areas?",
+      "Persuasion and dark patterns"
+     ],
+     "sourceRefs": [
+      {
+       "source": "meggs-purvis-2016",
+       "locator": "public information chapters"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: visual or diagram for persuasion and dark patterns; say: Chart persuasion and interface persuasion share a defense.",
+     "narration": "Stay with Persuasion and dark patterns for a moment. Evaluating an interface requires tasks and criteria stated in advance, not general impressions of modernity. One more check to keep in mind: User testing remains necessary. Distinguish a surviving example from a typical one; survival is itself a filter, and it is rarely neutral.",
+     "slideTitle": "Persuasion and dark patterns",
+     "slideBullets": [
+      "Evaluating an interface requires tasks and criteria stated in advance, not",
+      "What is a dark pattern?",
+      "Persuasion and dark patterns"
+     ],
+     "sourceRefs": [
+      {
+       "source": "tufte-2001",
+       "locator": "the five principles of new media (numerical representation, modularity, automation, variability, transcoding)"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Two bar charts with different axis ranges — checking the scale before accepting the size of a difference",
+     "narration": "Take two bar charts that report the same figures on different axis ranges. Before looking at any bar, find where each scale begins and how its steps are spaced. Where the axis covers a wide range, the bars may look almost alike. Crop that range, and a modest gap can tower. The data stayed put; the window changed. Next, ask what the chart wants you to conclude, and whether the scale is doing that persuading for it. A cropped axis is not automatically dishonest, since a small change can matter, but you should be able to see that the choice was made and judge it for yourself.",
+     "slideTitle": "Same figures, two different impressions",
+     "slideBullets": [
+      "Find each scale's starting point first",
+      "Cropping can make modest gaps tower",
+      "Ask whether the scale does the persuading"
+     ],
+     "sourceRefs": [
+      {
+       "source": "tufte-2001",
+       "locator": "chapters on graphical integrity"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Schematic route map beside a phone form — judging distortion and passed checks against the task at hand",
+     "narration": "A transit map bends geography, and a cropped chart bends proportion, so why praise one and question the other? Ask what task the distortion serves and whether the reader knows about it. Someone tracing a transfer needs the order of stops and the places lines meet, not true distance. Hand that same diagram to someone judging how far to walk, and it can mislead. The design did not change; the task did. Apply the same habit to access claims. A screen can pass an automated contrast check and still defeat someone using a screen reader, because the reading order jumps around or a button has no label. A passed check answers one question. It does not certify the whole experience.",
+     "slideTitle": "When the task changes the verdict",
+     "slideBullets": [
+      "Judge distortion by the task it serves",
+      "A route diagram can mislead walkers",
+      "One passed check leaves other barriers"
+     ],
+     "sourceRefs": [
+      {
+       "source": "meggs-purvis-2016",
+       "locator": "information design"
+      },
+      {
+       "source": "wcag-2023",
+       "locator": "text alternatives and info/structure criteria"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Paper sketch of a medicine label with measurements — running the audit from tasks to retest",
+     "narration": "Try the audit on a medicine label you already have, sketched without any personal details. Write your tasks first: find the dose, find how often to take it, find the main warning. Then fix your criteria, such as legible text size, strong contrast, and wording a tired person can follow. Only after that do you measure. Record letter height with your ruler, note which information is hardest to find, and time each task. Name who is affected: a reader with low vision may miss pale small print. Your redesign should answer a barrier you actually found, perhaps by moving the dose to the top with a plain heading. End with a retest plan that includes disabled users, because your own success proves little about theirs.",
+     "slideTitle": "Auditing a medicine label on paper",
+     "slideBullets": [
+      "Three tasks and criteria come before measuring",
+      "Record letter height and task times",
+      "Retest plan includes disabled users"
+     ],
+     "sourceRefs": [
+      {
+       "source": "preece-2015",
+       "locator": "interaction design principles chapters"
+      },
+      {
+       "source": "wcag-2023",
+       "locator": "perceivable and operable principles"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Phone outline with form fields and labels — walk the form as a user and check requirements, mapping, targets, and undo",
+     "narration": "Picture a phone screen drawn in outline, with a few form fields and their labels. Walk through it as someone filling it in. First, can you tell what each field wants before you type, or does a hidden requirement appear only after you fail? Next, look at mapping: does each label sit clearly with its own box, or could it belong to the one above? Then measure the targets and the space between them, imagining someone who has only one hand free. Last, make a deliberate mistake on paper. What feedback arrives, and can you undo it without losing everything you already entered?",
+     "slideTitle": "Filling in the form as a user",
+     "slideBullets": [
+      "Requirements should show before a user fails",
+      "Check each label belongs clearly to its field",
+      "Make a mistake and test the recovery"
+     ],
+     "sourceRefs": [
+      {
+       "source": "norman-2013",
+       "locator": "chapters on design principles"
+      },
+      {
+       "source": "wcag-2023",
+       "locator": "target size criterion"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Two paths side by side, joining and canceling — compare the effort of each before calling a design a dark pattern",
+     "narration": "Not every awkward screen is a dark pattern. Suppose canceling takes several steps. One step that asks you to confirm may be sensible error prevention, because ending a service can be destructive and hard to reverse. The picture changes when the path to join is short and obvious while the path to leave is buried, relabeled, or interrupted again and again. So count both routes. Write down the steps, the wording of each button, and what happens by default if you do nothing. The asymmetry is your evidence. What you cannot see from the screen alone is the designer's motive, so describe the steering first.",
+     "slideTitle": "Friction that protects or traps",
+     "slideBullets": [
+      "A single confirmation can prevent real errors",
+      "Compare the joining route with the leaving route",
+      "Describe the steering before guessing at motive"
+     ],
+     "sourceRefs": [
+      {
+       "source": "preece-2015",
+       "locator": "chapters on persuasive and ethical design"
+      },
+      {
+       "source": "norman-2013",
+       "locator": "error chapter"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Chart checked once in grayscale and once against its axis — match each claim about a chart to the source that can test it",
+     "narration": "Now suppose you write that a chart is inaccessible and misleading. Those are two claims, and they need different checks. For color, go to the accessibility guidelines, where the use of color criterion asks that color not be the only way information is carried. Print the chart in gray, and see whether you can still match each line to its label. For the axis, Tufte's chapters on graphical integrity are the place to test proportion: does the visual difference match the numerical one? A chart can pass one and fail the other. Neither source can tell you whether your particular readers understood it. Only watching them try will.",
+     "slideTitle": "Two complaints, two different checks",
+     "slideBullets": [
+      "Grayscale printing exposes reliance on color alone",
+      "Compare visual difference with the numerical difference",
+      "Only readers can show actual understanding"
+     ],
+     "sourceRefs": [
+      {
+       "source": "wcag-2023",
+       "locator": "use of color criterion 1.4.1"
+      },
+      {
+       "source": "tufte-2001",
+       "locator": "chapters on graphical integrity"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: visual or diagram for persuasion and dark patterns; say: Public information design, from ballots to health labels, carries democratic stakes.",
+     "narration": "Bring the threads together before you practise. Interfaces can nudge, hide costs, or make canceling hard. This unit teaches you to read information graphics critically and evaluate interfaces against stated criteria. Practice audits an interface or chart you already use, on paper, with mechanical checks such as contrast and target size. No account, purchase, or upload is needed. Your practice task is this: audit one chart, label, transit map, or app screen you already use. Do not share personal data or screenshots with private information; sketch the layout instead. State three tasks, test contrast/target/labels where applicable, note persuasion or dark patterns, and redesign one element on paper. Write 500 words with criteria stated before findings. Judge the attempt against these tests: three tasks and evaluation criteria are stated before findings; mechanical checks (contrast, target, labels, scale) are reported with values; accessibility barriers are named for specific users, not in general. Finish by stating, in one sentence, what evidence would change your judgement; that sentence is the difference between an opinion and an argument.",
+     "slideTitle": "Practice and judgement",
+     "slideBullets": [
+      "Audit one chart, label, transit map, or app screen you already",
+      "Why state tasks before evaluating?",
+      "Practice and judgement"
+     ],
+     "sourceRefs": [
+      {
+       "source": "tufte-2001",
+       "locator": "the five principles of new media (numerical representation, modularity, automation, variability, transcoding)"
+      }
+     ]
+    }
+   ],
+   "shortScript": [
+    {
+     "beat": "Slide: Read the scale before the bars. Say the unit outcome in plain words: Evaluate information graphics and interfaces for clarity, accessibility, and persuasion.",
+     "narration": "In short, this unit asks you to do one thing well: evaluate information graphics and interfaces for clarity, accessibility, and persuasion. Information design turns numbers and instructions into pictures people can use. A transit map, a weather chart, a medicine label, and a phone app all promise the same thing: find what you need, understand it, act without error. When they fail, people miss trains, take wrong doses, or give up. Where a work is still in copyright, we describe it and point you to its holder rather than reproducing it, and no substitute image should be mistaken for the work itself.",
+     "slideTitle": "Information, Interface & Interaction Design",
+     "slideBullets": [
+      "Tufte argues charts should show data clearly with minimal decoration that",
+      "Tufte's core chart principle?",
+      "Information graphics"
+     ],
+     "sourceRefs": [
+      {
+       "source": "tufte-2001",
+       "locator": "the five principles of new media (numerical representation, modularity, automation, variability, transcoding)"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: diagram for information graphics; say the key distinction and one regional example.",
+     "narration": "First, Information graphics. Tufte argues charts should show data clearly with minimal decoration that does not carry information, while critics note context and audience also matter. Cropped axes, unequal intervals, and area tricks can exaggerate differences; reading scales is a basic defense. One check to keep in mind: Tufte's core chart principle? Show data clearly; decoration should carry information or go. Interface design is the part you touch: buttons, menus, forms, gestures, and feedback. Ask what reproduction changed: cost, reach, fidelity, and who gained or lost control of the image or the form. Good design here is not decoration. It is clarity under pressure, for varied bodies, languages, and levels of experience. Accessibility is part of clarity, not an extra: contrast, text size, touch targets, keyboard use, screen-reader labels, and plain language decide who can use a system at all.",
+     "slideTitle": "Information graphics",
+     "slideBullets": [
+      "Tufte argues charts should show data clearly with minimal decoration that",
+      "Tufte's core chart principle?",
+      "Information graphics"
+     ],
+     "sourceRefs": [
+      {
+       "source": "tufte-2001",
+       "locator": "the five principles of new media (numerical representation, modularity, automation, variability, transcoding)"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: diagram for interface and interaction; say the key distinction and one regional example.",
+     "narration": "Next, Interface and interaction. Norman's principles of visibility, feedback, mapping, and constraints explain why some controls teach themselves and others cause error. Consistency lets users transfer learning across screens; breaking it requires a clear reason and signal. Keep one term precise: Name two chart tricks. — Cropped axes and area exaggeration with unequal intervals. Keep the chronology straight here, because a cause that arrives after its supposed effect is not a cause at all. Look at the image on screen: same generic data as honest bar chart and cropped-axis version, values labeled; computed from stated numbers; describe what you actually see before you interpret it. Look at the image on screen: generic phone form with labeled target sizes, contrast pairs, error and undo states; no branded interface screenshot; describe what you actually see before you interpret it. Look at the image on screen: transit-style route diagram invented for a fictional city, geography distorted for clarity and labeled as such; describe what you actually see before you interpret it.",
+     "slideTitle": "Interface and interaction",
+     "slideBullets": [
+      "Norman's principles of visibility, feedback, mapping, and constraints explain why some",
+      "Name two chart tricks",
+      "Interface and interaction"
+     ],
+     "sourceRefs": [
+      {
+       "source": "norman-2013",
+       "locator": "chapters on design principles"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: diagram for accessibility as clarity; say the key distinction and one regional example.",
+     "narration": "Next, Accessibility as clarity. WCAG sets testable criteria for contrast, text alternatives, keyboard access, and target size for digital content. Screen-reader order, heading structure, and alt text decide whether images and layout mean anything without sight. One check to keep in mind: Why do transit diagrams distort geography? To make routes and transfers clear at a glance. Interaction design is the behavior over time: what happens after a tap, how errors are prevented or undone, how a system teaches itself. Name the material and the process before you name the style; style labels explain less than they appear to. Watch how the parts are joined, literally or figuratively, since joins are where intentions meet resistance. Separate the designed thing from its photograph or advertisement, which is a second design with its own intentions. Consider the audience this was made for, and what that audience already knew, feared, or wanted to be told.",
+     "slideTitle": "Accessibility as clarity",
+     "slideBullets": [
+      "WCAG sets testable criteria for contrast, text alternatives, keyboard access, and",
+      "Why do transit diagrams distort geography?",
+      "Accessibility as clarity"
+     ],
+     "sourceRefs": [
+      {
+       "source": "wcag-2023",
+       "locator": "perceivable and operable principles"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: diagram for persuasion and dark patterns; say the key distinction and one regional example.",
+     "narration": "Next, Persuasion and dark patterns. Interfaces can steer through defaults, hidden costs, forced continuity, and hard cancellation, patterns critics call dark patterns. Chart persuasion and interface persuasion share a defense: ask what is emphasized, hidden, and made easy or hard. One check to keep in mind: Norman's four principles here? Visibility, feedback, mapping, and constraints. If two explanations fit the same evidence, prefer the one that also explains the awkward detail, not only the obvious one. One more check to keep in mind: Feedback closes the loop. One more check to keep in mind: Add labels, pattern, or position. One more check to keep in mind: Asymmetry reveals intent. One more check to keep in mind: User testing remains necessary.",
+     "slideTitle": "Persuasion and dark patterns",
+     "slideBullets": [
+      "Interfaces can steer through defaults, hidden costs, forced continuity, and hard",
+      "Norman's four principles here?",
+      "Persuasion and dark patterns"
+     ],
+     "sourceRefs": [
+      {
+       "source": "preece-2015",
+       "locator": "chapters on persuasive and ethical design"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: practice brief; say the no-added-cost task, consent or rights rule, and rubric.",
+     "narration": "Close with practice, not with summary alone. Your task: audit one chart, label, transit map, or app screen you already use. Do not share personal data or screenshots with private information; sketch the layout instead. State three tasks, test contrast/target/labels where applicable, note persuasion or dark patterns, and redesign one element on paper. Write 500 words with criteria stated before findings. Check yourself against this standard: three tasks and evaluation criteria are stated before findings; mechanical checks (contrast, target, labels, scale) are reported with values. One last check to keep in mind: Scale reading is the defense. If you can explain the unit to a friend in plain words, and say what evidence would change your mind, the short version has done its job.",
+     "slideTitle": "Practice and judgement",
+     "slideBullets": [
+      "Audit one chart, label, transit map, or app screen you already",
+      "Why state tasks before evaluating?",
+      "Practice and judgement"
+     ],
+     "sourceRefs": [
+      {
+       "source": "tufte-2001",
+       "locator": "the five principles of new media (numerical representation, modularity, automation, variability, transcoding)"
+      }
+     ]
+    }
    ]
   },
   "coverage": [
@@ -5228,7 +11024,7 @@ export const SECTION_09_UNITS: ArtUnit[] = [
     "assessedBy": [
      "card:0",
      "card:1",
-     "quiz:0",
+     "quiz:4",
      "practice"
     ]
    },
@@ -5237,7 +11033,7 @@ export const SECTION_09_UNITS: ArtUnit[] = [
     "assessedBy": [
      "card:2",
      "card:3",
-     "quiz:1"
+     "quiz:2"
     ]
    },
    {
@@ -5245,7 +11041,7 @@ export const SECTION_09_UNITS: ArtUnit[] = [
     "assessedBy": [
      "card:4",
      "card:5",
-     "quiz:2"
+     "quiz:5"
     ]
    },
    {
@@ -5253,7 +11049,7 @@ export const SECTION_09_UNITS: ArtUnit[] = [
     "assessedBy": [
      "card:6",
      "card:7",
-     "quiz:3",
+     "quiz:1",
      "practice"
     ]
    }
@@ -5275,11 +11071,11 @@ export const SECTION_09_UNITS: ArtUnit[] = [
     "heading": "Net art and network publics",
     "bullets": [
      {
-      "text": "Manovich argues new media objects are numerical, modular, automated, variable, and transcoded between formats, properties older media lack in combination.",
+      "text": "Manovich argues new media objects are numerical, modular, automated, variable, and subject to cultural transcoding, in which computational organization and cultural forms influence each other (file-format conversion is only a narrower technical operation), properties older media lack in combination.",
       "sourceRefs": [
        {
         "source": "manovich-2001",
-        "locator": "principles chapters"
+        "locator": "the five principles of new media (numerical representation, modularity, automation, variability, transcoding)"
        }
       ]
      },
@@ -5503,58 +11299,12 @@ export const SECTION_09_UNITS: ArtUnit[] = [
   ],
   "quiz": [
    {
-    "question": "A generative artwork is best judged by examining what?",
-    "options": [
-     "Rule design and range of possible outcomes",
-     "One output print, ignoring the system in most cases",
-     "Whether it resembles a handmade painting as a general rule",
-     "How expensive its computer hardware was in this context"
-    ],
-    "answerIndex": 0,
-    "explanation": "The system is the work's core.",
-    "synthesis": "Synthesis: Boden/Paul."
-   },
-   {
-    "question": "Platform dependence threatens net art mainly through what?",
-    "options": [
-     "Viewers looking at works too slowly in most cases",
-     "Artists writing too much documentation as a general rule",
-     "Company changes to rules, formats, servers",
-     "Museums collecting code and hardware in this context"
-    ],
-    "answerIndex": 2,
-    "explanation": "Infrastructure can vanish.",
-    "sourceRefs": [
-     {
-      "source": "graham-cook-2010",
-      "locator": "curating chapters"
-     }
-    ]
-   },
-   {
-    "question": "Procedural rhetoric in games means meaning carried by what?",
-    "options": [
-     "Rules and play systems themselves",
-     "Cut-scene dialogue and voice acting only",
-     "Box art and advertising campaign images",
-     "Graphics resolution and frame rate alone"
-    ],
-    "answerIndex": 0,
-    "explanation": "Systems argue.",
-    "sourceRefs": [
-     {
-      "source": "bogost-2007",
-      "locator": "procedural chapters"
-     }
-    ]
-   },
-   {
     "question": "Emulation as preservation does what to a work?",
     "options": [
-     "Rebuilds the work from written instructions in most cases",
-     "Stores only video documentation of play as a general rule",
+     "Stores only video documentation of play",
+     "Rebuilds the work from written instructions",
      "Runs old software in a simulated environment",
-     "Moves files to a newer format unchanged in this context"
+     "Moves files to a newer format unchanged"
     ],
     "answerIndex": 2,
     "explanation": "Each strategy alters differently.",
@@ -5569,21 +11319,67 @@ export const SECTION_09_UNITS: ArtUnit[] = [
     "question": "Meaningful interaction differs from shallow interaction by what?",
     "options": [
      "Choices changing system state and meaning",
-     "Number of buttons on the controller used in most cases",
-     "Brightness of the projection in the room as a general rule",
-     "Whether the work uses sound or silence in this context"
+     "Brightness of the projection in the room",
+     "Whether the work uses sound or silence",
+     "Number of buttons on the controller used"
     ],
     "answerIndex": 0,
     "explanation": "Depth is consequence, not input count.",
     "synthesis": "Synthesis: Bogost/Murray."
    },
    {
+    "question": "A generative artwork is best judged by examining what?",
+    "options": [
+     "Whether it resembles a handmade painting",
+     "One output print, ignoring the system",
+     "Rule design and range of possible outcomes",
+     "How expensive its computer hardware was"
+    ],
+    "answerIndex": 2,
+    "explanation": "The system is the work's core.",
+    "synthesis": "Synthesis: Boden/Paul."
+   },
+   {
+    "question": "Procedural rhetoric in games means meaning carried by what?",
+    "options": [
+     "Cut-scene dialogue and voice acting only",
+     "Box art and advertising campaign images as the main point",
+     "Graphics resolution and frame rate alone",
+     "Rules and play systems themselves for the works discussed"
+    ],
+    "answerIndex": 3,
+    "explanation": "Systems argue.",
+    "sourceRefs": [
+     {
+      "source": "bogost-2007",
+      "locator": "procedural chapters"
+     }
+    ]
+   },
+   {
+    "question": "Platform dependence threatens net art mainly through what?",
+    "options": [
+     "Artists writing too much documentation",
+     "Museums collecting code and hardware",
+     "Viewers looking at works too slowly on its own terms",
+     "Company changes to rules, formats, servers"
+    ],
+    "answerIndex": 3,
+    "explanation": "Infrastructure can vanish.",
+    "sourceRefs": [
+     {
+      "source": "graham-cook-2010",
+      "locator": "curating chapters"
+     }
+    ]
+   },
+   {
     "question": "Synthetic image systems raise which added questions?",
     "options": [
-     "Whether images can be printed on paper in most cases",
-     "How frames are spaced in animation work as a general rule",
+     "Which loom width a textile requires",
+     "How frames are spaced in animation work",
      "Training data, consent, and attribution",
-     "Which loom width a textile requires in this context"
+     "Whether images can be printed on paper"
     ],
     "answerIndex": 2,
     "explanation": "Data provenance matters.",
@@ -5616,7 +11412,7 @@ export const SECTION_09_UNITS: ArtUnit[] = [
    ],
    "deepBeats": [
     "Slide: heading panel for Net art and network publics; say why this question matters for judging design or media.",
-    "Slide: visual or diagram for net art and network publics; say: Manovich argues new media objects are numerical, modular, automated, variable, and transcoded between formats, properties older media lack in combinat.",
+    "Slide: visual or diagram for net art and network publics; say: Manovich argues new media objects are numerical, modular, automated, variable, and subject to cultural transcoding, in which computational organization and cultural forms influence each other (file-format conversion is only a narrower technical operation), properties older media lack in combinat.",
     "Slide: visual or diagram for net art and network publics; say: Net art used websites, email, and network publics as material, often critiquing platforms and institutions from inside them..",
     "Slide: visual or diagram for net art and network publics; say: Platform dependence means works can vanish when companies change rules, formats, or servers..",
     "Slide: heading panel for Generative systems; say why this question matters for judging design or media.",
@@ -5630,7 +11426,485 @@ export const SECTION_09_UNITS: ArtUnit[] = [
     "Slide: heading panel for Preservation and documentation; say why this question matters for judging design or media.",
     "Slide: visual or diagram for preservation and documentation; say: Preservation strategies include collecting hardware, emulating software, migrating formats, and reinterpreting instructions, each altering the work di.",
     "Slide: visual or diagram for preservation and documentation; say: Documentation with video, code, diagrams, and artist instructions may become the surviving record when systems fail..",
+    "Slide: Loop diagram of a dice-drawing rule set — tracing authorship and judging the range of outcomes",
+    "Slide: Room plan with sensor and projection — testing whether a visitor's choices change anything that matters",
+    "Slide: Preservation options with tradeoff notes — writing re-staging instructions for the dice drawing and naming losses",
+    "Slide: Chart of five preservation options with tradeoff notes — apply each option to one web-based work and name what it loses",
+    "Slide: Loop diagram of rule-based making beside a trained system — show where the dice comparison stops working for synthetic images",
+    "Slide: Room plan and rule loop with evidence notes — test a claim about a game or a restaging against the right kind of record",
     "Slide: visual or diagram for preservation and documentation; say: Rights and access complicate preservation."
+   ],
+   "deepScript": [
+    {
+     "beat": "Slide: heading panel for Net art and network publics; say why this question matters for judging design or media.",
+     "narration": "This lecture is about New Media, Generative & Interactive Art. By the end, you should be able to do this: explain net art, installation, generative, and game/virtual-world art and their preservation problems. New media art is made with the technologies of its time: networks, software, sensors, games, and virtual worlds. A net artwork might live on a website and change with each visitor. An installation might fill a room with projection, sound, and your own movement. Look at the image on screen: generative system loop (rules, parameters, chance, output range, selection) as labeled boxes; describe what you actually see before you interpret it. Where a work is still in copyright, we describe it and point you to its holder rather than reproducing it, and no substitute image should be mistaken for the work itself. Notice what this leaves out, and whether the omission is a gap in the evidence or a choice made by the maker.",
+     "slideTitle": "New Media, Generative & Interactive Art",
+     "slideBullets": [
+      "Manovich argues new media objects are numerical, modular, automated, variable, and",
+      "Manovich's new media properties?",
+      "Net art and network publics"
+     ],
+     "sourceRefs": [
+      {
+       "source": "manovich-2001",
+       "locator": "the five principles of new media (numerical representation, modularity, automation, variability, transcoding)"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: visual or diagram for net art and network publics; say: Manovich argues new media objects are numerical, modular, automated, variable, and subject to cultural transcoding, in which computational organization and cultural forms influence each other (file-format conversion is only a narrower technical operation), properties older media lack in combinat.",
+     "narration": "Now to Net art and network publics. Manovich argues new media objects are numerical, modular, automated, variable, and subject to cultural transcoding, in which computational organization and cultural forms influence each other (file-format conversion is only a narrower technical operation), properties older media lack in combination. One check to keep in mind: Net art used what as material? Websites, email, and network publics themselves. Generative art sets rules, then lets a system produce forms the artist did not draw one by one. Test the claim at a different scale: what reads clearly from across the room may dissolve, or reverse, at arm's length. One more check to keep in mind: Data provenance matters.",
+     "slideTitle": "Net art and network publics",
+     "slideBullets": [
+      "Manovich argues new media objects are numerical, modular, automated, variable, and",
+      "Net art used what as material?",
+      "Net art and network publics"
+     ],
+     "sourceRefs": [
+      {
+       "source": "manovich-2001",
+       "locator": "the five principles of new media (numerical representation, modularity, automation, variability, transcoding)"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: visual or diagram for net art and network publics; say: Net art used websites, email, and network publics as material, often critiquing platforms and institutions from inside them..",
+     "narration": "Stay with Net art and network publics for a moment. Net art used websites, email, and network publics as material, often critiquing platforms and institutions from inside them. One check to keep in mind: Generative art defines what? Rules, parameters, and chance for a system to produce outcomes. One more check to keep in mind: The system is the work's core. Follow the object from maker to user, and mark where design decisions were actually taken, and by whom. Look at the edges and the back, not only the celebrated front; makers often reveal their priorities where they expect no audience.",
+     "slideTitle": "Net art and network publics",
+     "slideBullets": [
+      "Net art used websites, email, and network publics as material, often",
+      "Generative art defines what?",
+      "Net art and network publics"
+     ],
+     "sourceRefs": [
+      {
+       "source": "paul-2015",
+       "locator": "net art chapters"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: visual or diagram for net art and network publics; say: Platform dependence means works can vanish when companies change rules, formats, or servers..",
+     "narration": "The next step is Net art and network publics. Platform dependence means works can vanish when companies change rules, formats, or servers. One check to keep in mind: Authorship in generative work is what? Layered among designer, system, data, and audience. Games and virtual worlds can be artworks when play, world-building, and player action carry the meaning. Look at the image on screen: preservation options chart (hardware, emulation, migration, reinterpretation, documentation) with tradeoffs; describe what you actually see before you interpret it. Keep the chronology straight here, because a cause that arrives after its supposed effect is not a cause at all. Hold that claim up against the example in front of you, and name the exact feature that supports it before you move on.",
+     "slideTitle": "Net art and network publics",
+     "slideBullets": [
+      "Platform dependence means works can vanish when companies change rules, formats",
+      "Authorship in generative work is what?",
+      "Net art and network publics"
+     ],
+     "sourceRefs": [
+      {
+       "source": "graham-cook-2010",
+       "locator": "chapters on curating new media"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: heading panel for Generative systems; say why this question matters for judging design or media.",
+     "narration": "Turn to Net art and network publics and slow down. Global net and mobile art developed under varied bandwidth, censorship, and device conditions, not one network experience. One check to keep in mind: Games express meaning through what besides graphics? Rules, play, failure, and world systems. Name the material and the process before you name the style; style labels explain less than they appear to. The useful question is not whether this sounds plausible, but what you would expect to see if it were true, and what would count against it.",
+     "slideTitle": "Net art and network publics",
+     "slideBullets": [
+      "Global net and mobile art developed under varied bandwidth, censorship, and",
+      "Games express meaning through what besides graphics?",
+      "Net art and network publics"
+     ],
+     "sourceRefs": [
+      {
+       "source": "manovich-2001",
+       "locator": "the five principles of new media (numerical representation, modularity, automation, variability, transcoding)"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: visual or diagram for generative systems; say: Generative art defines rules, parameters, and chance operations, then a system produces outcomes within that designed space..",
+     "narration": "Now to Generative systems. Authorship is shared among rule designer, system, data, and sometimes audience, and must be credited in layers. One check to keep in mind: Interactive installation input can be what? Viewer movement, touch, or presence changing the work. These works challenge old questions. One more check to keep in mind: Infrastructure can vanish. If two explanations fit the same evidence, prefer the one that also explains the awkward detail, not only the obvious one. Compare this with the previous point: the contrast, not either point alone, is what sharpens your judgement here.",
+     "slideTitle": "Generative systems",
+     "slideBullets": [
+      "Authorship is shared among rule designer, system, data, and sometimes audience",
+      "Interactive installation input can be what?",
+      "Generative systems"
+     ],
+     "sourceRefs": [
+      {
+       "source": "manovich-2001",
+       "locator": "the five principles of new media (numerical representation, modularity, automation, variability, transcoding)"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: visual or diagram for generative systems; say: Authorship is shared among rule designer, system, data, and sometimes audience, and must be credited in layers..",
+     "narration": "Stay with Generative systems for a moment. Synthetic image and text systems raise training-data, consent, and attribution questions beyond older generative rules. Keep one term precise: Name preservation strategies. — Hardware collection, emulation, migration, reinterpretation, documentation. Watch how the parts are joined, literally or figuratively, since joins are where intentions meet resistance. Say it back in plain words, without the technical term, and check that the meaning survives the translation.",
+     "slideTitle": "Generative systems",
+     "slideBullets": [
+      "Synthetic image and text systems raise training-data, consent, and attribution questions",
+      "Name preservation strategies",
+      "Generative systems"
+     ],
+     "sourceRefs": [
+      {
+       "source": "paul-2015",
+       "locator": "chapters on software and data art (context for later systems)"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: visual or diagram for generative systems; say: Synthetic image and text systems raise training-data, consent, and attribution questions beyond older generative rules..",
+     "narration": "The next step is Generative systems. A generative work is judged by rule design, outcome range, and concept, not one output alone. One check to keep in mind: Why describe contemporary works and point to its holder instead of showing it here? Rights and platform terms limit showing it here without permission. Where is the artwork: in code, screen, room, server, or memory? Look at the image on screen: interactive installation plan with sensor, projection, viewer path, and system states; generic room; describe what you actually see before you interpret it. Ask what reproduction changed: cost, reach, fidelity, and who gained or lost control of the image or the form. Look for the boundary case, the example that nearly breaks the rule, because that is where the rule shows what it really covers.",
+     "slideTitle": "Generative systems",
+     "slideBullets": [
+      "A generative work is judged by rule design, outcome range, and",
+      "Why describe-and-link contemporary works?",
+      "Generative systems"
+     ],
+     "sourceRefs": [
+      {
+       "source": "manovich-2001",
+       "locator": "the five principles of new media (numerical representation, modularity, automation, variability, transcoding)"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: heading panel for Interactive installation and games; say why this question matters for judging design or media.",
+     "narration": "Turn to Interactive installation and games and slow down. Interactive installation makes viewer movement, touch, or presence an input that changes image, sound, or space. One check to keep in mind: Manovich's new media properties? Numerical, modular, automated, variable, and transcoded. One more check to keep in mind: Systems argue. Consider the audience this was made for, and what that audience already knew, feared, or wanted to be told. Separate what is observed from what is inferred; the observation can be checked by anyone, while the inference has to earn its keep.",
+     "slideTitle": "Interactive installation and games",
+     "slideBullets": [
+      "Interactive installation makes viewer movement, touch, or presence an input that",
+      "Manovich's new media properties?",
+      "Interactive installation and games"
+     ],
+     "sourceRefs": [
+      {
+       "source": "paul-2015",
+       "locator": "installation chapters"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: visual or diagram for interactive installation and games; say: Interactive installation makes viewer movement, touch, or presence an input that changes image, sound, or space..",
+     "narration": "Now to Interactive installation and games. Games as art use rules, play, failure, and world systems as expressive material, beyond graphics alone. Who is the author when visitors, players, or systems co-produce the result? Distinguish a surviving example from a typical one; survival is itself a filter, and it is rarely neutral. Ask who made this, for whom, and under what constraint, since the answer changes what the evidence can prove.",
+     "slideTitle": "Interactive installation and games",
+     "slideBullets": [
+      "Games as art use rules, play, failure, and world systems as",
+      "Net art used what as material?",
+      "Interactive installation and games"
+     ],
+     "sourceRefs": [
+      {
+       "source": "bogost-2007",
+       "locator": "chapters on procedural rhetoric"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: visual or diagram for interactive installation and games; say: Games as art use rules, play, failure, and world systems as expressive material, beyond graphics alone..",
+     "narration": "Stay with Interactive installation and games for a moment. Virtual worlds add persistent social space, avatar identity, and platform governance to artistic questions. Ask what a sceptic would demand next, and whether the material in this unit can supply it or honestly cannot. When you meet Manovich's new media properties in a new example, identify it from evidence first and name it second, not the other way round.",
+     "slideTitle": "Interactive installation and games",
+     "slideBullets": [
+      "Virtual worlds add persistent social space, avatar identity, and platform governance",
+      "Generative art defines what?",
+      "Interactive installation and games"
+     ],
+     "sourceRefs": [
+      {
+       "source": "murray-2016",
+       "locator": "chapters on digital environments"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: visual or diagram for interactive installation and games; say: Virtual worlds add persistent social space, avatar identity, and platform governance to artistic questions..",
+     "narration": "The next step is Preservation and documentation. Preservation strategies include collecting hardware, emulating software, migrating formats, and reinterpreting instructions, each altering the work differently. How do you preserve a work that depends on obsolete software, dead links, or a company's platform? One more check to keep in mind: Each strategy alters differently. Follow the money, the labour, and the maintenance, because all three leave traces that formal analysis alone will miss.",
+     "slideTitle": "Preservation and documentation",
+     "slideBullets": [
+      "Preservation strategies include collecting hardware, emulating software, migrating formats, and reinterpreting",
+      "Authorship in generative work is what?",
+      "Preservation and documentation"
+     ],
+     "sourceRefs": [
+      {
+       "source": "graham-cook-2010",
+       "locator": "preservation chapters"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: heading panel for Preservation and documentation; say why this question matters for judging design or media.",
+     "narration": "Turn to Preservation and documentation and slow down. Documentation with video, code, diagrams, and artist instructions may become the surviving record when systems fail. Separate the designed thing from its photograph or advertisement, which is a second design with its own intentions.",
+     "slideTitle": "Preservation and documentation",
+     "slideBullets": [
+      "Documentation with video, code, diagrams, and artist instructions may become the",
+      "Games express meaning through what besides graphics?",
+      "Preservation and documentation"
+     ],
+     "sourceRefs": [
+      {
+       "source": "graham-cook-2010",
+       "locator": "documentation chapters"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: visual or diagram for preservation and documentation; say: Preservation strategies include collecting hardware, emulating software, migrating formats, and reinterpreting instructions, each altering the work di.",
+     "narration": "Now to Preservation and documentation. Rights and access complicate preservation: licenses, platform terms, and privacy of participant data limit archiving. Museums and archives now collect code, hardware, instructions, and documentation, and sometimes re-stage works in new systems. Check the term against its opposite: if everything counts as an example, the term has stopped doing work.",
+     "slideTitle": "Preservation and documentation",
+     "slideBullets": [
+      "Rights and access complicate preservation",
+      "Interactive installation input can be what?",
+      "Preservation and documentation"
+     ],
+     "sourceRefs": [
+      {
+       "source": "manovich-2001",
+       "locator": "the five principles of new media (numerical representation, modularity, automation, variability, transcoding)"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: visual or diagram for preservation and documentation; say: Documentation with video, code, diagrams, and artist instructions may become the surviving record when systems fail..",
+     "narration": "Stay with Preservation and documentation for a moment. Contemporary works here are described and linked; screenshots and code are hosted only with license or artist permission. One more check to keep in mind: Depth is consequence, not input count. Revisit the opening question with this point in hand, and see whether your first answer still stands.",
+     "slideTitle": "Preservation and documentation",
+     "slideBullets": [
+      "Contemporary works here are described and linked",
+      "Name preservation strategies",
+      "Preservation and documentation"
+     ],
+     "sourceRefs": [
+      {
+       "source": "manovich-2001",
+       "locator": "the five principles of new media (numerical representation, modularity, automation, variability, transcoding)"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Loop diagram of a dice-drawing rule set — tracing authorship and judging the range of outcomes",
+     "narration": "Here is a rule set small enough to hold in your head. Roll a die, then draw that many lines from the last point you touched. An odd roll turns you left; an even roll turns you right. Stop after ten rolls. Who made the drawing? You wrote the rules and chose the stopping point. The die supplied chance. Your hand carried out the system. If a friend decides where the first point goes, an audience has entered too. Run it again. The new drawing differs, yet it clearly belongs to the same family. That family is what you judge. Do the outcomes vary in interesting ways, or do they all collapse into one tangle? If they collapse, revise a rule, not a single picture.",
+     "slideTitle": "A dice drawing, layer by layer",
+     "slideBullets": [
+      "Rules, chance, hand and audience each contribute",
+      "Repeated runs reveal a family of outcomes",
+      "Fix weak results by revising rules"
+     ],
+     "sourceRefs": [
+      {
+       "source": "boden-2010",
+       "locator": "chapters on computer creativity"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Room plan with sensor and projection — testing whether a visitor's choices change anything that matters",
+     "narration": "Interaction is easy to overrate. Imagine a room where a sensor notices you and a projection lights up. Your presence is an input, so the work qualifies as interactive. But ask what your choices actually change. If every visitor triggers the same sequence in the same way, you have something close to a light switch. If standing still, moving quickly, or entering with another person shifts image, sound, or space differently, behaviour starts to carry meaning. The same test works for games. Pressing a button to advance the story is unlike making a decision that alters the state of the world and what it means. None of this makes the simple version worthless. It just means your claim about participation should match what a participant can really do.",
+     "slideTitle": "Is it a switch or a choice?",
+     "slideBullets": [
+      "Presence alone can count as input",
+      "Meaningful choices change state and meaning",
+      "Match participation claims to real agency"
+     ],
+     "sourceRefs": [
+      {
+       "source": "paul-2015",
+       "locator": "installation chapters"
+      },
+      {
+       "source": "murray-2016",
+       "locator": "chapters on digital environments"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Preservation options with tradeoff notes — writing re-staging instructions for the dice drawing and naming losses",
+     "narration": "Preserving that dice drawing shows what re-staging costs. Saving one finished sheet keeps an outcome but loses the system. So write instructions a stranger could follow: the materials, the exact rules, what to do when a line runs off the page, when to stop, and who may make choices. Then admit what will change. A different pen alters the line. Another player rolls different numbers, which the work allows. A screen version that picks numbers in software removes the feel of throwing a die, which you might consider essential. Say which features must stay and which may drift. Attach your five results with a few notes, so a future maker can see the intended range without treating any one of them as the original.",
+     "slideTitle": "Re-staging the dice work later",
+     "slideBullets": [
+      "One saved sheet loses the system",
+      "State essential features and permitted changes",
+      "Five results document the intended range"
+     ],
+     "sourceRefs": [
+      {
+       "source": "graham-cook-2010",
+       "locator": "preservation chapters"
+      },
+      {
+       "source": "graham-cook-2010",
+       "locator": "documentation chapters"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Chart of five preservation options with tradeoff notes — apply each option to one web-based work and name what it loses",
+     "narration": "Lay the five preservation choices side by side for one net artwork that lives on a website. Keep the old hardware, and the look and timing may survive, until a part fails. Emulate the software, and the work runs on a newer machine that only imitates the old one. Migrate the files, and they stay readable, though behavior can shift in translation. Reinterpret from the artist's instructions, and you may get a faithful idea in a different body. Document it, and you keep evidence of the experience, not the experience itself. Ask which loss the work can least afford.",
+     "slideTitle": "One website, five ways to lose something",
+     "slideBullets": [
+      "Old hardware keeps the feel until parts fail",
+      "Emulation and migration can both shift behavior",
+      "Choose by the loss the work can't afford"
+     ],
+     "sourceRefs": [
+      {
+       "source": "graham-cook-2010",
+       "locator": "preservation chapters"
+      },
+      {
+       "source": "paul-2015",
+       "locator": "net art chapters"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Loop diagram of rule-based making beside a trained system — show where the dice comparison stops working for synthetic images",
+     "narration": "A die and a rule sheet make a generative system you can read from start to finish. A synthetic image system also produces results within a process, but the comparison breaks down at one point. With the dice, you can name who wrote every rule and where every mark came from. With a trained system, ask what material it learned from, whether the makers of that material agreed, and how they are credited. If you cannot answer, say so in your critique. And do not treat a machine-made picture as proof that something happened. Here it is a tool and a subject to question.",
+     "slideTitle": "Where the dice analogy breaks",
+     "slideBullets": [
+      "Dice rules and marks can be fully traced",
+      "Ask about training material, consent and credit",
+      "Machine-made pictures are not evidence of events"
+     ],
+     "sourceRefs": [
+      {
+       "source": "boden-2010",
+       "locator": "chapters on computer creativity"
+      },
+      {
+       "source": "manovich-2001",
+       "locator": "the five principles of new media (numerical representation, modularity, automation, variability, transcoding)"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Room plan and rule loop with evidence notes — test a claim about a game or a restaging against the right kind of record",
+     "narration": "Take the claim that a game argues something through its rules. The cited chapters on procedural rhetoric are the natural place to check it. Then go to the work: which action does the system permit, reward, or make fail? If your argument rests only on the graphics or the story, you have a mismatch. A claim that a work survived intact needs another kind of check. Turn to the preservation and documentation chapters, then compare the re-staged version with the artist's instructions. A video can show how one run looked. It cannot show every response the system could give.",
+     "slideTitle": "What would prove the rules matter?",
+     "slideBullets": [
+      "Check what the system permits, rewards or fails",
+      "Compare restagings with the artist's instructions",
+      "One video records only one run"
+     ],
+     "sourceRefs": [
+      {
+       "source": "bogost-2007",
+       "locator": "chapters on procedural rhetoric"
+      },
+      {
+       "source": "graham-cook-2010",
+       "locator": "documentation chapters"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: visual or diagram for preservation and documentation; say: Rights and access complicate preservation.",
+     "narration": "Bring the threads together before you practise. Each choice changes the work. This unit explains net art, interactive installation, generative systems, and game or virtual-world art, with global examples described and linked rather than copied. Synthetic image systems are treated as tools and subjects to question, not as evidence. Practice makes a tiny rule-based drawing or interactive paper prototype at no added cost, then writes preservation instructions for it. Your practice task is this: make a tiny generative or interactive work with paper, dice, cards, or free software you already have: state rules, run it at least five times, record the outcome range, and photograph or sketch results (your own work only). Then write preservation instructions so another person could re-stage it in ten years, noting what would change. No purchase or account needed. Judge the attempt against these tests: rules, parameters, and chance operations are stated before running; at least five outcomes show the range, not one selected result; authorship layers (designer, system, chance, audience) are credited. Finish by stating, in one sentence, what evidence would change your judgement; that sentence is the difference between an opinion and an argument.",
+     "slideTitle": "Practice and judgement",
+     "slideBullets": [
+      "Make a tiny generative or interactive work with paper, dice, cards",
+      "Why describe-and-link contemporary works?",
+      "Practice and judgement"
+     ],
+     "sourceRefs": [
+      {
+       "source": "manovich-2001",
+       "locator": "the five principles of new media (numerical representation, modularity, automation, variability, transcoding)"
+      }
+     ]
+    }
+   ],
+   "shortScript": [
+    {
+     "beat": "Slide: Judge the rule space, not one output. Say the unit outcome in plain words: Explain net art, installation, generative, and game/virtual-world art and their preservation problems.",
+     "narration": "In short, this unit asks you to do one thing well: explain net art, installation, generative, and game/virtual-world art and their preservation problems. New media art is made with the technologies of its time: networks, software, sensors, games, and virtual worlds. A net artwork might live on a website and change with each visitor. An installation might fill a room with projection, sound, and your own movement. Where a work is still in copyright, we describe it and point you to its holder rather than reproducing it, and no substitute image should be mistaken for the work itself.",
+     "slideTitle": "New Media, Generative & Interactive Art",
+     "slideBullets": [
+      "Manovich argues new media objects are numerical, modular, automated, variable, and",
+      "Manovich's new media properties?",
+      "Net art and network publics"
+     ],
+     "sourceRefs": [
+      {
+       "source": "manovich-2001",
+       "locator": "the five principles of new media (numerical representation, modularity, automation, variability, transcoding)"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: diagram for net art and network publics; say the key distinction and one regional example.",
+     "narration": "First, Net art and network publics. Manovich argues new media objects are numerical, modular, automated, variable, and subject to cultural transcoding, in which computational organization and cultural forms influence each other (file-format conversion is only a narrower technical operation), properties older media lack in combination. Net art used websites, email, and network publics as material, often critiquing platforms and institutions from inside them. One check to keep in mind: Manovich's new media properties? Numerical, modular, automated, variable, and transcoded. Generative art sets rules, then lets a system produce forms the artist did not draw one by one. Ask what reproduction changed: cost, reach, fidelity, and who gained or lost control of the image or the form. These works challenge old questions. Where is the artwork: in code, screen, room, server, or memory? Who is the author when visitors, players, or systems co-produce the result? How do you preserve a work that depends on obsolete software, dead links, or a company's platform?",
+     "slideTitle": "Net art and network publics",
+     "slideBullets": [
+      "Manovich argues new media objects are numerical, modular, automated, variable, and",
+      "Manovich's new media properties?",
+      "Net art and network publics"
+     ],
+     "sourceRefs": [
+      {
+       "source": "manovich-2001",
+       "locator": "the five principles of new media (numerical representation, modularity, automation, variability, transcoding)"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: diagram for generative systems; say the key distinction and one regional example.",
+     "narration": "Next, Generative systems. Generative art defines rules, parameters, and chance operations, then a system produces outcomes within that designed space. Authorship is shared among rule designer, system, data, and sometimes audience, and must be credited in layers. One check to keep in mind: Net art used what as material? Websites, email, and network publics themselves. Consider the audience this was made for, and what that audience already knew, feared, or wanted to be told. Look at the image on screen: generative system loop (rules, parameters, chance, output range, selection) as labeled boxes; describe what you actually see before you interpret it. Look at the image on screen: interactive installation plan with sensor, projection, viewer path, and system states; generic room; describe what you actually see before you interpret it. Look at the image on screen: preservation options chart (hardware, emulation, migration, reinterpretation, documentation) with tradeoffs; describe what you actually see before you interpret it. Revisit the opening question with this point in hand, and see whether your first answer still stands.",
+     "slideTitle": "Generative systems",
+     "slideBullets": [
+      "Generative art defines rules, parameters, and chance operations, then a system",
+      "Net art used what as material?",
+      "Generative systems"
+     ],
+     "sourceRefs": [
+      {
+       "source": "boden-2010",
+       "locator": "chapters on computer creativity"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: diagram for interactive installation and games; say the key distinction and one regional example.",
+     "narration": "Next, Interactive installation and games. Interactive installation makes viewer movement, touch, or presence an input that changes image, sound, or space. Games as art use rules, play, failure, and world systems as expressive material, beyond graphics alone. One check to keep in mind: Generative art defines what? Rules, parameters, and chance for a system to produce outcomes. Games and virtual worlds can be artworks when play, world-building, and player action carry the meaning. Distinguish a surviving example from a typical one; survival is itself a filter, and it is rarely neutral. Follow the money, the labour, and the maintenance, because all three leave traces that formal analysis alone will miss. Separate the designed thing from its photograph or advertisement, which is a second design with its own intentions. Check the term against its opposite: if everything counts as an example, the term has stopped doing work.",
+     "slideTitle": "Interactive installation and games",
+     "slideBullets": [
+      "Interactive installation makes viewer movement, touch, or presence an input that",
+      "Generative art defines what?",
+      "Interactive installation and games"
+     ],
+     "sourceRefs": [
+      {
+       "source": "paul-2015",
+       "locator": "installation chapters"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: diagram for preservation and documentation; say the key distinction and one regional example.",
+     "narration": "Next, Preservation and documentation. Preservation strategies include collecting hardware, emulating software, migrating formats, and reinterpreting instructions, each altering the work differently. Documentation with video, code, diagrams, and artist instructions may become the surviving record when systems fail. One check to keep in mind: Authorship in generative work is what? Layered among designer, system, data, and audience. Ask what a sceptic would demand next, and whether the material in this unit can supply it or honestly cannot. One more check to keep in mind: Infrastructure can vanish. One more check to keep in mind: Systems argue. One more check to keep in mind: Each strategy alters differently. One more check to keep in mind: Depth is consequence, not input count.",
+     "slideTitle": "Preservation and documentation",
+     "slideBullets": [
+      "Preservation strategies include collecting hardware, emulating software, migrating formats, and reinterpreting",
+      "Authorship in generative work is what?",
+      "Preservation and documentation"
+     ],
+     "sourceRefs": [
+      {
+       "source": "graham-cook-2010",
+       "locator": "preservation chapters"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: practice brief; say the no-added-cost task, consent or rights rule, and rubric.",
+     "narration": "Close with practice, not with summary alone. Your task: make a tiny generative or interactive work with paper, dice, cards, or free software you already have: state rules, run it at least five times, record the outcome range, and photograph or sketch results (your own work only). Then write preservation instructions so another person could re-stage it in ten years, noting what would change. No purchase or account needed. Check yourself against this standard: rules, parameters, and chance operations are stated before running; at least five outcomes show the range, not one selected result. One last check to keep in mind: The system is the work's core. If you can explain the unit to a friend in plain words, and say what evidence would change your mind, the short version has done its job.",
+     "slideTitle": "Practice and judgement",
+     "slideBullets": [
+      "Make a tiny generative or interactive work with paper, dice, cards",
+      "Why describe-and-link contemporary works?",
+      "Practice and judgement"
+     ],
+     "sourceRefs": [
+      {
+       "source": "manovich-2001",
+       "locator": "the five principles of new media (numerical representation, modularity, automation, variability, transcoding)"
+      }
+     ]
+    }
    ]
   },
   "coverage": [
@@ -5639,7 +11913,7 @@ export const SECTION_09_UNITS: ArtUnit[] = [
     "assessedBy": [
      "card:0",
      "card:1",
-     "quiz:0",
+     "quiz:2",
      "practice"
     ]
    },
@@ -5648,7 +11922,7 @@ export const SECTION_09_UNITS: ArtUnit[] = [
     "assessedBy": [
      "card:2",
      "card:3",
-     "quiz:1"
+     "quiz:4"
     ]
    },
    {
@@ -5656,7 +11930,7 @@ export const SECTION_09_UNITS: ArtUnit[] = [
     "assessedBy": [
      "card:4",
      "card:5",
-     "quiz:2"
+     "quiz:3"
     ]
    },
    {
@@ -5664,7 +11938,7 @@ export const SECTION_09_UNITS: ArtUnit[] = [
     "assessedBy": [
      "card:6",
      "card:7",
-     "quiz:3",
+     "quiz:0",
      "practice"
     ]
    }
@@ -5712,7 +11986,7 @@ export const SECTION_09_UNITS: ArtUnit[] = [
       "sourceRefs": [
        {
         "source": "wells-2021",
-        "locator": "ethics chapters"
+        "locator": "discussion of consent, manipulation, and circulation in photographic ethics"
        }
       ]
      },
@@ -5730,7 +12004,7 @@ export const SECTION_09_UNITS: ArtUnit[] = [
       "sourceRefs": [
        {
         "source": "preece-2015",
-        "locator": "ethics chapters"
+        "locator": "discussion of consent, manipulation, and circulation in photographic ethics"
        }
       ]
      },
@@ -5843,7 +12117,7 @@ export const SECTION_09_UNITS: ArtUnit[] = [
     "sourceRefs": [
      {
       "source": "wells-2021",
-      "locator": "ethics chapters"
+      "locator": "discussion of consent, manipulation, and circulation in photographic ethics"
      }
     ]
    },
@@ -5853,7 +12127,7 @@ export const SECTION_09_UNITS: ArtUnit[] = [
     "sourceRefs": [
      {
       "source": "preece-2015",
-      "locator": "ethics chapters"
+      "locator": "discussion of consent, manipulation, and circulation in photographic ethics"
      }
     ]
    },
@@ -5895,50 +12169,38 @@ export const SECTION_09_UNITS: ArtUnit[] = [
   ],
   "quiz": [
    {
-    "question": "A fair critique begins by establishing which elements?",
-    "options": [
-     "The designer's fame and market success in most cases",
-     "Purpose, audience, criteria, and constraints",
-     "Whether the critic personally likes it as a general rule",
-     "How the design compares with luxury goods in this context"
-    ],
-    "answerIndex": 1,
-    "explanation": "Verdict follows evidence and criteria.",
-    "synthesis": "Synthesis: capstone method."
-   },
-   {
     "question": "Borrowing a sacred motif for decoration requires what step?",
     "options": [
-     "Checking only whether the image is old in most cases",
-     "Changing its colors so no one recognizes it as a general rule",
-     "Crediting the shop where it was purchased in this context",
-     "Source-community guidance and permission context"
+     "Source-community guidance and permission context",
+     "Changing its colors so no one recognizes it",
+     "Checking only whether the image is old in this account",
+     "Crediting the shop where it was purchased"
     ],
-    "answerIndex": 3,
+    "answerIndex": 0,
     "explanation": "Protocol overrides availability.",
     "synthesis": "Synthesis: protocol rule."
    },
    {
     "question": "Accessibility testing is strongest when it includes whom?",
     "options": [
-     "Only automated checks run by developers",
-     "Disabled users navigating real tasks",
      "Designers simulating disability for an hour",
-     "Users who already find the design easy"
+     "Users who already find the design easy",
+     "Only automated checks run by developers",
+     "Disabled users navigating real tasks"
     ],
-    "answerIndex": 1,
+    "answerIndex": 3,
     "explanation": "Lived expertise finds barriers.",
     "synthesis": "Synthesis: participatory standard."
    },
    {
     "question": "Durable repairable design usually beats short-lived recyclable design on what?",
     "options": [
-     "Novelty and seasonal style turnover rate in most cases",
-     "Purchase price on the first day of sale as a general rule",
-     "Number of features listed in advertising in this context",
-     "Material throughput over years of service"
+     "Purchase price on the first day of sale",
+     "Number of features listed in advertising",
+     "Material throughput over years of service",
+     "Novelty and seasonal style turnover rate"
     ],
-    "answerIndex": 3,
+    "answerIndex": 2,
     "explanation": "Service years change accounting.",
     "sourceRefs": [
      {
@@ -5948,23 +12210,11 @@ export const SECTION_09_UNITS: ArtUnit[] = [
     ]
    },
    {
-    "question": "A redesign proposal is incomplete if it omits what?",
-    "options": [
-     "A claim that everything improves at once",
-     "Tradeoffs: cost, skill, and what worsens",
-     "Praise for the original designer's intent",
-     "Any mention of users or their tasks"
-    ],
-    "answerIndex": 1,
-    "explanation": "Honest tradeoffs defend judgment.",
-    "synthesis": "Synthesis: defense requirement."
-   },
-   {
     "question": "Labor conditions belong in design critique because they are what?",
     "options": [
-     "Separate from design in every case considered in most cases",
-     "Relevant only for luxury fashion garments as a general rule",
-     "Settled by the price charged to buyers in this context",
+     "Separate from design in every case considered",
+     "Settled by the price charged to buyers",
+     "Relevant only for luxury fashion garments",
      "Consequences of material and production choices"
     ],
     "answerIndex": 3,
@@ -5975,6 +12225,30 @@ export const SECTION_09_UNITS: ArtUnit[] = [
       "locator": "labor chapters"
      }
     ]
+   },
+   {
+    "question": "A fair critique begins by establishing which elements?",
+    "options": [
+     "Whether the critic personally likes it",
+     "The designer's fame and market success",
+     "How the design compares with luxury goods",
+     "Purpose, audience, criteria, and constraints"
+    ],
+    "answerIndex": 3,
+    "explanation": "Verdict follows evidence and criteria.",
+    "synthesis": "Synthesis: capstone method."
+   },
+   {
+    "question": "To judge the costs of a proposed redesign improvement, a proposal is incomplete if it omits what?",
+    "options": [
+     "Tradeoffs: cost, skill, and what worsens",
+     "A list of every tool used to draw it",
+     "A claim that everything improves at once",
+     "Praise for the original designer's intent"
+    ],
+    "answerIndex": 0,
+    "explanation": "Honest tradeoffs defend judgment.",
+    "synthesis": "Synthesis: defense requirement."
    }
   ],
   "practice": {
@@ -6014,7 +12288,489 @@ export const SECTION_09_UNITS: ArtUnit[] = [
     "Slide: heading panel for Sustainability and redesign defense; say why this question matters for judging design or media.",
     "Slide: visual or diagram for sustainability and redesign defense; say: Lifecycle accounting compares service years, repair, material, energy, and disposal, with assumptions stated..",
     "Slide: visual or diagram for sustainability and redesign defense; say: Repair, reuse, and durable design usually beat recyclable-but-short-lived design on material throughput..",
+    "Slide: Critique flow applied to a door notice — moving from purpose to observation, inference and judgment",
+    "Slide: Comparison of two bag options across service and material — weighing conflicting criteria with assumptions in view",
+    "Slide: Access checks paired with a user-test plan — letting affected people and measurements challenge the redesign",
+    "Slide: Chart comparing two options across four measures — label where each figure came from and test one assumption",
+    "Slide: Critique flow with a gap at the evidence box — a borrowed sacred form raises a question measurements cannot answer",
+    "Slide: Panel of access checks linked to claims — pair each accusation with evidence that can actually support it",
     "Slide: visual or diagram for sustainability and redesign defense; say: A redesign proposal states cost, material, skill, and what gets worse, not only what improves.."
+   ],
+   "deepScript": [
+    {
+     "beat": "Slide: heading panel for Critique method; say why this question matters for judging design or media.",
+     "narration": "This lecture is about Design Ethics, Accessibility & Critique Capstone. By the end, you should be able to do this: produce and defend a design critique/redesign addressing ethics, access, and sustainability. This capstone asks you to judge a designed thing in public and defend a better version. You will choose a poster, object, textile, photograph series, interface, or public graphic, then build a critique that is fair, specific, and useful. Fair means you state what the design was trying to do and who it served, before listing failures. Look at the image on screen: critique frame (purpose, audience, criteria, evidence, tradeoffs, redesign, test) as seven labeled boxes; describe what you actually see before you interpret it. Where a work is still in copyright, we describe it and point you to its holder rather than reproducing it, and no substitute image should be mistaken for the work itself. Test the claim at a different scale: what reads clearly from across the room may dissolve, or reverse, at arm's length.",
+     "slideTitle": "Design Ethics, Accessibility & Critique Capstone",
+     "slideBullets": [
+      "A defensible critique states purpose, audience, criteria, evidence, and tradeoffs before",
+      "Defensible critique states what first?",
+      "Critique method"
+     ],
+     "sourceRefs": [
+      {
+       "source": "wells-2021",
+       "locator": "discussion of consent, manipulation, and circulation in photographic ethics"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: visual or diagram for critique method; say: A defensible critique states purpose, audience, criteria, evidence, and tradeoffs before verdict, so others can check the reasoning..",
+     "narration": "Now to Critique method. A defensible critique states purpose, audience, criteria, evidence, and tradeoffs before verdict, so others can check the reasoning. One check to keep in mind: What does steelmanning a design mean? Naming its real constraints and what it achieved before failures. Specific means every claim points to evidence: a measurement, a test, a material, a caption, a missing user. Keep the chronology straight here, because a cause that arrives after its supposed effect is not a cause at all. One more check to keep in mind: Making is part of design.",
+     "slideTitle": "Critique method",
+     "slideBullets": [
+      "A defensible critique states purpose, audience, criteria, evidence, and tradeoffs before",
+      "What does steelmanning a design mean?",
+      "Critique method"
+     ],
+     "sourceRefs": [
+      {
+       "source": "wells-2021",
+       "locator": "discussion of consent, manipulation, and circulation in photographic ethics"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: visual or diagram for critique method; say: Steelman the existing design first.",
+     "narration": "Stay with Critique method for a moment. Steelman the existing design first: name constraints of cost, material, law, and audience it may have faced. One check to keep in mind: Consent in design covers what? Taking, sharing, and reuse of images, data, and participation. One more check to keep in mind: Verdict follows evidence and criteria. Follow the object from maker to user, and mark where design decisions were actually taken, and by whom. It is also the habit this whole section has been building, from first craft workshops to present interfaces.",
+     "slideTitle": "Critique method",
+     "slideBullets": [
+      "Steelman the existing design first",
+      "Consent in design covers what?",
+      "Critique method"
+     ],
+     "sourceRefs": [
+      {
+       "source": "wells-2021",
+       "locator": "discussion of consent, manipulation, and circulation in photographic ethics"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: visual or diagram for critique method; say: Separate observation, inference, and judgment in design claims, as in visual analysis..",
+     "narration": "The next step is Critique method. Separate observation, inference, and judgment in design claims, as in visual analysis. One check to keep in mind: Dark patterns fail ethically even if what rises? Measured engagement or sales. Useful means your redesign changes something real within stated limits of cost, material, and skill. Look at the image on screen: lifecycle tradeoff chart with service years, repair, material, and disposal axes for two generic options; describe what you actually see before you interpret it. Name the material and the process before you name the style; style labels explain less than they appear to. Hold that claim up against the example in front of you, and name the exact feature that supports it before you move on.",
+     "slideTitle": "Critique method",
+     "slideBullets": [
+      "Separate observation, inference, and judgment in design claims, as in visual",
+      "Dark patterns fail ethically even if what rises?",
+      "Critique method"
+     ],
+     "sourceRefs": [
+      {
+       "source": "wells-2021",
+       "locator": "discussion of consent, manipulation, and circulation in photographic ethics"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: heading panel for Ethics: people, labor, data; say why this question matters for judging design or media.",
+     "narration": "Turn to Critique method and slow down. Criteria conflict: clarity, beauty, cost, access, and sustainability trade against each other and must be weighted openly. One check to keep in mind: WCAG makes which access areas testable? Contrast, alternatives, keyboard, target size, understandable language. If two explanations fit the same evidence, prefer the one that also explains the awkward detail, not only the obvious one. The useful question is not whether this sounds plausible, but what you would expect to see if it were true, and what would count against it.",
+     "slideTitle": "Critique method",
+     "slideBullets": [
+      "Criteria conflict",
+      "WCAG makes which access areas testable?",
+      "Critique method"
+     ],
+     "sourceRefs": [
+      {
+       "source": "wells-2021",
+       "locator": "discussion of consent, manipulation, and circulation in photographic ethics"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: visual or diagram for ethics: people, labor, data; say: Consent governs photographs, data, and participation in design research, covering taking, sharing, and reuse..",
+     "narration": "Now to Ethics: people, labor, data. Labor conditions in manufacture and garment production are design consequences, not external details. One check to keep in mind: Physical access includes what? Grip, force, reach, seating, signage, step-free routes. Ethics runs through every choice. One more check to keep in mind: Protocol overrides availability. Watch how the parts are joined, literally or figuratively, since joins are where intentions meet resistance. Compare this with the previous point: the contrast, not either point alone, is what sharpens your judgement here.",
+     "slideTitle": "Ethics: people, labor, data",
+     "slideBullets": [
+      "Labor conditions in manufacture and garment production are design consequences, not",
+      "Physical access includes what?",
+      "Ethics: people, labor, data"
+     ],
+     "sourceRefs": [
+      {
+       "source": "fletcher-2008",
+       "locator": "labor and sustainability chapters"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: visual or diagram for ethics: people, labor, data; say: Labor conditions in manufacture and garment production are design consequences, not external details..",
+     "narration": "Stay with Ethics: people, labor, data for a moment. Dark patterns and manipulative defaults are ethical failures even when they raise measured engagement. One check to keep in mind: Lifecycle accounting compares what? Service years, repair, material, energy, disposal, with assumptions. Consider the audience this was made for, and what that audience already knew, feared, or wanted to be told. Say it back in plain words, without the technical term, and check that the meaning survives the translation.",
+     "slideTitle": "Ethics: people, labor, data",
+     "slideBullets": [
+      "Dark patterns and manipulative defaults are ethical failures even when they",
+      "Lifecycle accounting compares what?",
+      "Ethics: people, labor, data"
+     ],
+     "sourceRefs": [
+      {
+       "source": "preece-2015",
+       "locator": "discussion of consent, manipulation, and circulation in photographic ethics"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: visual or diagram for ethics: people, labor, data; say: Dark patterns and manipulative defaults are ethical failures even when they raise measured engagement..",
+     "narration": "The next step is Ethics: people, labor, data. Cultural motifs and sacred forms require source-community guidance; borrowing without context or permission can harm. One check to keep in mind: Redesign defense must state what besides gains? Cost, material, skill, and what gets worse. Who is included or excluded? Look at the image on screen: access check panel for print, object, and screen (contrast, size, grip, language, keyboard, target); describe what you actually see before you interpret it. Ask what reproduction changed: cost, reach, fidelity, and who gained or lost control of the image or the form. Look for the boundary case, the example that nearly breaks the rule, because that is where the rule shows what it really covers.",
+     "slideTitle": "Ethics: people, labor, data",
+     "slideBullets": [
+      "Cultural motifs and sacred forms require source-community guidance",
+      "Redesign defense must state what besides gains?",
+      "Ethics: people, labor, data"
+     ],
+     "sourceRefs": [
+      {
+       "source": "wells-2021",
+       "locator": "discussion of consent, manipulation, and circulation in photographic ethics"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: heading panel for Accessibility as design quality; say why this question matters for judging design or media.",
+     "narration": "Turn to Accessibility as design quality and slow down. WCAG criteria make digital access testable: contrast, alternatives, keyboard, target size, and understandable language. One check to keep in mind: Defensible critique states what first? Purpose, audience, criteria, evidence, and tradeoffs before verdict. One more check to keep in mind: Lived expertise finds barriers. Distinguish a surviving example from a typical one; survival is itself a filter, and it is rarely neutral. Separate what is observed from what is inferred; the observation can be checked by anyone, while the inference has to earn its keep.",
+     "slideTitle": "Accessibility as design quality",
+     "slideBullets": [
+      "WCAG criteria make digital access testable",
+      "Defensible critique states what first?",
+      "Accessibility as design quality"
+     ],
+     "sourceRefs": [
+      {
+       "source": "wcag-2023",
+       "locator": "principles and criteria"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: visual or diagram for accessibility as design quality; say: WCAG criteria make digital access testable.",
+     "narration": "Now to Accessibility as design quality. Physical access includes grip, force, reach, seating, signage, and step-free routes, tested with varied bodies. Whose labor and data were used, and with what consent? Ask what a sceptic would demand next, and whether the material in this unit can supply it or honestly cannot. Ask who made this, for whom, and under what constraint, since the answer changes what the evidence can prove.",
+     "slideTitle": "Accessibility as design quality",
+     "slideBullets": [
+      "Physical access includes grip, force, reach, seating, signage, and step-free routes",
+      "What does steelmanning a design mean?",
+      "Accessibility as design quality"
+     ],
+     "sourceRefs": [
+      {
+       "source": "norman-2013",
+       "locator": "human-centered chapters"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: visual or diagram for accessibility as design quality; say: Physical access includes grip, force, reach, seating, signage, and step-free routes, tested with varied bodies..",
+     "narration": "Stay with Accessibility as design quality for a moment. Plain language and multiple formats (print, audio, tactile, digital) widen who can use public information. Follow the money, the labour, and the maintenance, because all three leave traces that formal analysis alone will miss. Notice what this leaves out, and whether the omission is a gap in the evidence or a choice made by the maker.",
+     "slideTitle": "Accessibility as design quality",
+     "slideBullets": [
+      "Plain language and multiple formats (print, audio, tactile, digital) widen who",
+      "Consent in design covers what?",
+      "Accessibility as design quality"
+     ],
+     "sourceRefs": [
+      {
+       "source": "wells-2021",
+       "locator": "discussion of consent, manipulation, and circulation in photographic ethics"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: visual or diagram for accessibility as design quality; say: Plain language and multiple formats (print, audio, tactile, digital) widen who can use public information..",
+     "narration": "The next step is Sustainability and redesign defense. Lifecycle accounting compares service years, repair, material, energy, and disposal, with assumptions stated. What waste follows? One more check to keep in mind: Service years change accounting. Check the term against its opposite: if everything counts as an example, the term has stopped doing work. When you meet Defensible critique states what first in a new example, identify it from evidence first and name it second, not the other way round.",
+     "slideTitle": "Sustainability and redesign defense",
+     "slideBullets": [
+      "Lifecycle accounting compares service years, repair, material, energy, and disposal, with",
+      "Dark patterns fail ethically even if what rises?",
+      "Sustainability and redesign defense"
+     ],
+     "sourceRefs": [
+      {
+       "source": "papanek-1984",
+       "locator": "responsibility chapters"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: heading panel for Sustainability and redesign defense; say why this question matters for judging design or media.",
+     "narration": "Turn to Sustainability and redesign defense and slow down. Repair, reuse, and durable design usually beat recyclable-but-short-lived design on material throughput. Separate the designed thing from its photograph or advertisement, which is a second design with its own intentions.",
+     "slideTitle": "Sustainability and redesign defense",
+     "slideBullets": [
+      "Repair, reuse, and durable design usually beat recyclable-but-short-lived design on material",
+      "WCAG makes which access areas testable?",
+      "Sustainability and redesign defense"
+     ],
+     "sourceRefs": [
+      {
+       "source": "fletcher-2008",
+       "locator": "use and care chapters"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: visual or diagram for sustainability and redesign defense; say: Lifecycle accounting compares service years, repair, material, energy, and disposal, with assumptions stated..",
+     "narration": "Now to Sustainability and redesign defense. A redesign proposal states cost, material, skill, and what gets worse, not only what improves. Accessibility is not a final polish; contrast, size, grip, language, and step-free use decide who the design is for. Revisit the opening question with this point in hand, and see whether your first answer still stands.",
+     "slideTitle": "Sustainability and redesign defense",
+     "slideBullets": [
+      "A redesign proposal states cost, material, skill, and what gets worse",
+      "Physical access includes what?",
+      "Sustainability and redesign defense"
+     ],
+     "sourceRefs": [
+      {
+       "source": "wells-2021",
+       "locator": "discussion of consent, manipulation, and circulation in photographic ethics"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: visual or diagram for sustainability and redesign defense; say: Repair, reuse, and durable design usually beat recyclable-but-short-lived design on material throughput..",
+     "narration": "Stay with Sustainability and redesign defense for a moment. Testing the redesign with users and mechanical checks closes the loop from critique to evidence. One more check to keep in mind: Honest tradeoffs defend judgment. Look at the edges and the back, not only the celebrated front; makers often reveal their priorities where they expect no audience.",
+     "slideTitle": "Sustainability and redesign defense",
+     "slideBullets": [
+      "Testing the redesign with users and mechanical checks closes the loop",
+      "Lifecycle accounting compares what?",
+      "Sustainability and redesign defense"
+     ],
+     "sourceRefs": [
+      {
+       "source": "wells-2021",
+       "locator": "discussion of consent, manipulation, and circulation in photographic ethics"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Critique flow applied to a door notice — moving from purpose to observation, inference and judgment",
+     "narration": "Work one object all the way through the chain. Say you choose a public notice posted by a door. Begin with its job: telling people who arrive that the entrance has changed. Next, credit what it does well and consider what may have limited it, perhaps a small budget, a single sheet, and a need to go up quickly. Then separate your layers. Observation: the new route is described in small pale text. Inference: someone approaching may not read it before reaching the door. Judgment: the notice fails its main task for some visitors. Each step can be challenged on its own, which is the point. You would strengthen the middle one by measuring the letters and contrast, then asking people to find the new route from where they naturally stand.",
+     "slideTitle": "A door notice, step by step",
+     "slideBullets": [
+      "State the job and likely constraints first",
+      "Keep observation, inference and judgment apart",
+      "Measurements and users test the inference"
+     ],
+     "sourceRefs": [
+      {
+       "source": "norman-2013",
+       "locator": "human-centered chapters"
+      },
+      {
+       "source": "wcag-2023",
+       "locator": "criteria"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Comparison of two bag options across service and material — weighing conflicting criteria with assumptions in view",
+     "narration": "Criteria start to argue as soon as you propose a fix. Imagine replacing a lightweight bag with a sturdier one. Durability may rise, yet so may weight, cost, and the material used at the start. Someone with limited grip strength could find the new version harder to carry. Calling it sustainable settles nothing. State how many years of service you assume, whether a torn handle can be repaired, and what happens at disposal. If the new bag only wins when it lasts far longer than the original, say so plainly, because that assumption is carrying your verdict. Then weigh the criteria in the open. A reader may rank access above durability and reach another answer, and your reasoning should let them see exactly where you parted ways.",
+     "slideTitle": "The sturdier bag's hidden costs",
+     "slideBullets": [
+      "Durability can add weight, cost and material",
+      "State the service life you assume",
+      "Open weighting shows where readers may disagree"
+     ],
+     "sourceRefs": [
+      {
+       "source": "fletcher-2008",
+       "locator": "use and care chapters"
+      },
+      {
+       "source": "papanek-1984",
+       "locator": "responsibility chapters"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Access checks paired with a user-test plan — letting affected people and measurements challenge the redesign",
+     "narration": "The test plan is where your argument meets people who can prove you wrong. Name the task, who will try it, and what result would count against your redesign. Recruit people the barrier actually affects, including disabled users where relevant, and treat what they know about that barrier as expertise. Ask permission before recording anything, and say how notes or photographs will be shared or reused. Keep mechanical checks alongside the sessions: contrast, size, force, or timing, measured the same way before and after. Suppose larger lettering passes your measurement, but testers still miss the message because the wording confuses them. That is a finding, not an embarrassment. Revise the language, and report that your first judgment was only partly right.",
+     "slideTitle": "Letting testers overturn your fix",
+     "slideBullets": [
+      "Decide beforehand what would count as failure",
+      "Get consent for recording, sharing and reuse",
+      "Passing measurements can still leave confusion"
+     ],
+     "sourceRefs": [
+      {
+       "source": "preece-2015",
+       "locator": "discussion of consent, manipulation, and circulation in photographic ethics"
+      },
+      {
+       "source": "wcag-2023",
+       "locator": "principles and criteria"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Chart comparing two options across four measures — label where each figure came from and test one assumption",
+     "narration": "Picture two options compared across four measures, say a repairable item and a recyclable one that wears out quickly. Read across each row before you add anything up. How many years of service does each give? Can a broken part be repaired, and by whom? What material and energy go in, and what happens at disposal? Beside every figure, write where it came from: measured, stated by the maker, or assumed by you. Then change one assumption, such as the service life, and see whether your preferred option still wins. If it flips, your verdict should say that it depends.",
+     "slideTitle": "Stress-testing the comparison chart",
+     "slideBullets": [
+      "Mark figures as measured, claimed or assumed",
+      "Change the service life and recheck",
+      "Say so when the verdict depends on assumptions"
+     ],
+     "sourceRefs": [
+      {
+       "source": "fletcher-2008",
+       "locator": "use and care chapters"
+      },
+      {
+       "source": "papanek-1984",
+       "locator": "responsibility chapters"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Critique flow with a gap at the evidence box — a borrowed sacred form raises a question measurements cannot answer",
+     "narration": "Some problems cannot be solved with a ruler. Say a poster or garment borrows a sacred form. You might record strong contrast, legible type, and a durable material, and still have missed the central question. Who does this form belong to, and did anyone from that community guide or permit its use? Your own eye can describe the shape and where it appears. It cannot settle what the form means to the people concerned. If you lack that guidance, do not fill the gap with a confident guess. State what is unknown, and consider a redesign that removes the borrowing until permission exists.",
+     "slideTitle": "The question a ruler misses",
+     "slideBullets": [
+      "Good measurements can miss a cultural harm",
+      "Source communities guide the use of sacred forms",
+      "State unknowns instead of guessing at meaning"
+     ],
+     "sourceRefs": [
+      {
+       "source": "papanek-1984",
+       "locator": "responsibility"
+      },
+      {
+       "source": "wells-2021",
+       "locator": "discussion of consent, manipulation, and circulation in photographic ethics"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Panel of access checks linked to claims — pair each accusation with evidence that can actually support it",
+     "narration": "Suppose your critique says a sign-up screen shuts people out and steers their choices. Match each claim to a source that can bear it. The accessibility criteria can tell you whether contrast or target size falls short, once you have measured. The ethics chapters on interaction design are where to weigh a manipulative default. Neither one supplies your measurements, and neither shows that a particular person gave up. That needs a test with consenting users. Watch for a mismatch, too. If you cite a contrast rule to support a complaint about confusing wording, the evidence and the claim have parted company.",
+     "slideTitle": "Pairing accusations with proof",
+     "slideBullets": [
+      "Criteria judge measurements you still have to take",
+      "Consenting users show where people actually fail",
+      "A contrast rule cannot prove confusing wording"
+     ],
+     "sourceRefs": [
+      {
+       "source": "wcag-2023",
+       "locator": "principles and criteria"
+      },
+      {
+       "source": "preece-2015",
+       "locator": "discussion of consent, manipulation, and circulation in photographic ethics"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: visual or diagram for sustainability and redesign defense; say: A redesign proposal states cost, material, skill, and what gets worse, not only what improves..",
+     "narration": "Bring the threads together before you practise. Sustainability is not a green label; it is years of service, repair, material choice, and honest accounting. Earlier units gave you tools for type, objects, cloth, photographs, film, and interfaces. Here you combine them, name tradeoffs, and accept that no redesign fixes everything. A strong critique can praise one part, condemn another, and still propose a testable improvement. Your practice task is this: produce a capstone critique and redesign of one poster, object, garment, photo series, interface, or public graphic you can examine legally. Sketch or photograph only your own items or public notices without people; describe and link copyrighted work. Deliver: purpose/audience, criteria, evidence with at least two mechanical checks, ethics/access/sustainability analysis, redesign sketch, tradeoff statement, and a user-test plan. About 900 words plus visuals. No purchase needed. Judge the attempt against these tests: purpose, audience, criteria, and constraints stated before verdict; at least two mechanical checks reported with values (contrast, size, grip, scale, timing); ethics, accessibility, and sustainability each addressed with specific evidence. Finish by stating, in one sentence, what evidence would change your judgement; that sentence is the difference between an opinion and an argument.",
+     "slideTitle": "Practice and judgement",
+     "slideBullets": [
+      "Produce a capstone critique and redesign of one poster, object, garment",
+      "Redesign defense must state what besides gains?",
+      "Practice and judgement"
+     ],
+     "sourceRefs": [
+      {
+       "source": "wells-2021",
+       "locator": "discussion of consent, manipulation, and circulation in photographic ethics"
+      }
+     ]
+    }
+   ],
+   "shortScript": [
+    {
+     "beat": "Slide: Criteria before verdict. Say the unit outcome in plain words: Produce and defend a design critique/redesign addressing ethics, access, and sustainability.",
+     "narration": "In short, this unit asks you to do one thing well: produce and defend a design critique/redesign addressing ethics, access, and sustainability. This capstone asks you to judge a designed thing in public and defend a better version. You will choose a poster, object, textile, photograph series, interface, or public graphic, then build a critique that is fair, specific, and useful. Fair means you state what the design was trying to do and who it served, before listing failures. Where a work is still in copyright, we describe it and point you to its holder rather than reproducing it, and no substitute image should be mistaken for the work itself.",
+     "slideTitle": "Design Ethics, Accessibility & Critique Capstone",
+     "slideBullets": [
+      "A defensible critique states purpose, audience, criteria, evidence, and tradeoffs before",
+      "Defensible critique states what first?",
+      "Critique method"
+     ],
+     "sourceRefs": [
+      {
+       "source": "wells-2021",
+       "locator": "discussion of consent, manipulation, and circulation in photographic ethics"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: diagram for critique method; say the key distinction and one regional example.",
+     "narration": "First, Critique method. A defensible critique states purpose, audience, criteria, evidence, and tradeoffs before verdict, so others can check the reasoning. Steelman the existing design first: name constraints of cost, material, law, and audience it may have faced. One check to keep in mind: Defensible critique states what first? Purpose, audience, criteria, evidence, and tradeoffs before verdict. Specific means every claim points to evidence: a measurement, a test, a material, a caption, a missing user. Ask what reproduction changed: cost, reach, fidelity, and who gained or lost control of the image or the form. Ethics runs through every choice. Who is included or excluded? Whose labor and data were used, and with what consent? What waste follows?",
+     "slideTitle": "Critique method",
+     "slideBullets": [
+      "A defensible critique states purpose, audience, criteria, evidence, and tradeoffs before",
+      "Defensible critique states what first?",
+      "Critique method"
+     ],
+     "sourceRefs": [
+      {
+       "source": "wells-2021",
+       "locator": "discussion of consent, manipulation, and circulation in photographic ethics"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: diagram for ethics: people, labor, data; say the key distinction and one regional example.",
+     "narration": "Next, Ethics: people, labor, data. Consent governs photographs, data, and participation in design research, covering taking, sharing, and reuse. Labor conditions in manufacture and garment production are design consequences, not external details. One check to keep in mind: What does steelmanning a design mean? Naming its real constraints and what it achieved before failures. Distinguish a surviving example from a typical one; survival is itself a filter, and it is rarely neutral. Look at the image on screen: critique frame (purpose, audience, criteria, evidence, tradeoffs, redesign, test) as seven labeled boxes; describe what you actually see before you interpret it. Look at the image on screen: access check panel for print, object, and screen (contrast, size, grip, language, keyboard, target); describe what you actually see before you interpret it. Look at the image on screen: lifecycle tradeoff chart with service years, repair, material, and disposal axes for two generic options; describe what you actually see before you interpret it. Look at the edges and the back, not only the celebrated front; makers often reveal their priorities where they expect no audience.",
+     "slideTitle": "Ethics: people, labor, data",
+     "slideBullets": [
+      "Consent governs photographs, data, and participation in design research, covering taking",
+      "What does steelmanning a design mean?",
+      "Ethics: people, labor, data"
+     ],
+     "sourceRefs": [
+      {
+       "source": "wells-2021",
+       "locator": "discussion of consent, manipulation, and circulation in photographic ethics"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: diagram for accessibility as design quality; say the key distinction and one regional example.",
+     "narration": "Next, Accessibility as design quality. WCAG criteria make digital access testable: contrast, alternatives, keyboard, target size, and understandable language. Physical access includes grip, force, reach, seating, signage, and step-free routes, tested with varied bodies. One check to keep in mind: Consent in design covers what? Taking, sharing, and reuse of images, data, and participation. Useful means your redesign changes something real within stated limits of cost, material, and skill. Ask what a sceptic would demand next, and whether the material in this unit can supply it or honestly cannot. Check the term against its opposite: if everything counts as an example, the term has stopped doing work. Separate the designed thing from its photograph or advertisement, which is a second design with its own intentions. Revisit the opening question with this point in hand, and see whether your first answer still stands.",
+     "slideTitle": "Accessibility as design quality",
+     "slideBullets": [
+      "WCAG criteria make digital access testable",
+      "Consent in design covers what?",
+      "Accessibility as design quality"
+     ],
+     "sourceRefs": [
+      {
+       "source": "wcag-2023",
+       "locator": "principles and criteria"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: diagram for sustainability and redesign defense; say the key distinction and one regional example.",
+     "narration": "Next, Sustainability and redesign defense. Lifecycle accounting compares service years, repair, material, energy, and disposal, with assumptions stated. Repair, reuse, and durable design usually beat recyclable-but-short-lived design on material throughput. One check to keep in mind: Dark patterns fail ethically even if what rises? Measured engagement or sales. Follow the money, the labour, and the maintenance, because all three leave traces that formal analysis alone will miss. One more check to keep in mind: Protocol overrides availability. One more check to keep in mind: Lived expertise finds barriers. One more check to keep in mind: Service years change accounting. One more check to keep in mind: Honest tradeoffs defend judgment.",
+     "slideTitle": "Sustainability and redesign defense",
+     "slideBullets": [
+      "Lifecycle accounting compares service years, repair, material, energy, and disposal, with",
+      "Dark patterns fail ethically even if what rises?",
+      "Sustainability and redesign defense"
+     ],
+     "sourceRefs": [
+      {
+       "source": "papanek-1984",
+       "locator": "responsibility chapters"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: practice brief; say the no-added-cost task, consent or rights rule, and rubric.",
+     "narration": "Close with practice, not with summary alone. Your task: produce a capstone critique and redesign of one poster, object, garment, photo series, interface, or public graphic you can examine legally. Sketch or photograph only your own items or public notices without people; describe and link copyrighted work. Deliver: purpose/audience, criteria, evidence with at least two mechanical checks, ethics/access/sustainability analysis, redesign sketch, tradeoff statement, and a user-test plan. About 900 words plus visuals. No purchase needed. Check yourself against this standard: purpose, audience, criteria, and constraints stated before verdict; at least two mechanical checks reported with values (contrast, size, grip, scale, timing). One last check to keep in mind: Verdict follows evidence and criteria. If you can explain the unit to a friend in plain words, and say what evidence would change your mind, the short version has done its job.",
+     "slideTitle": "Practice and judgement",
+     "slideBullets": [
+      "Produce a capstone critique and redesign of one poster, object, garment",
+      "Redesign defense must state what besides gains?",
+      "Practice and judgement"
+     ],
+     "sourceRefs": [
+      {
+       "source": "wells-2021",
+       "locator": "discussion of consent, manipulation, and circulation in photographic ethics"
+      }
+     ]
+    }
    ]
   },
   "coverage": [
@@ -6023,7 +12779,7 @@ export const SECTION_09_UNITS: ArtUnit[] = [
     "assessedBy": [
      "card:0",
      "card:1",
-     "quiz:0",
+     "quiz:4",
      "practice"
     ]
    },
@@ -6032,7 +12788,7 @@ export const SECTION_09_UNITS: ArtUnit[] = [
     "assessedBy": [
      "card:2",
      "card:3",
-     "quiz:1"
+     "quiz:0"
     ]
    },
    {
@@ -6040,7 +12796,7 @@ export const SECTION_09_UNITS: ArtUnit[] = [
     "assessedBy": [
      "card:4",
      "card:5",
-     "quiz:2"
+     "quiz:1"
     ]
    },
    {
@@ -6048,7 +12804,7 @@ export const SECTION_09_UNITS: ArtUnit[] = [
     "assessedBy": [
      "card:6",
      "card:7",
-     "quiz:3",
+     "quiz:2",
      "practice"
     ]
    }

@@ -1,3 +1,4 @@
+import { execFileSync } from "node:child_process";
 import { expect, test } from "@playwright/test";
 import {
 	ART_UNIT_INDEX,
@@ -307,10 +308,12 @@ test("image rights absence gate (mutation-proven)", () => {
 });
 
 test("lecture manifest whitelist and fingerprint", async () => {
-	// Wave A + sections 5-7: 120 units, both tiers for every entry.
-	expect(ART_LECTURE_MANIFEST.length).toBe(120);
+	// All 184 units lectured, both tiers for every entry; the
+	// manifest covers the whole curriculum exactly once.
+	expect(ART_LECTURE_MANIFEST.length).toBe(184);
 	expect(new Set(ART_LECTURE_MANIFEST.map((e) => e.unitId)).size)
-		.toBe(120);
+		.toBe(184);
+	expect(ART_LECTURE_MANIFEST.length).toBe(ART_UNIT_INDEX.length);
 	for (const entry of ART_LECTURE_MANIFEST) {
 		expect(entry.tiers.short, entry.unitId).toBeTruthy();
 		expect(entry.tiers.deep, entry.unitId).toBeTruthy();
@@ -320,6 +323,9 @@ test("lecture manifest whitelist and fingerprint", async () => {
 	for (const entry of ART_LECTURE_MANIFEST) {
 		const unit = byId.get(entry.unitId);
 		expect(unit, entry.unitId).toBeTruthy();
+		expect(entry.sectionSlug, entry.unitId).toBe(
+			ART_SECTIONS.find((sec) => sec.number === unit!.section)?.slug,
+		);
 		// Fingerprint recomputed from current content must match:
 		// derivative drift fails here, not in the player.
 		expect(artLectureSourceFingerprint(unit!), entry.unitId).toBe(
@@ -346,6 +352,28 @@ test("lecture manifest whitelist and fingerprint", async () => {
 	expect(artLectureSourceFingerprint(mutated)).not.toBe(
 		artLectureSourceFingerprint(unit),
 	);
+});
+
+test("label/body/lecture agreement gate (mutation-proven)", () => {
+	// Full-corpus TF-IDF gate over committed repo data; hard flags
+	// fail, warnings are reported by the script only. The self-test
+	// proves the known-bad swapped/retitled fixture fails hard while
+	// the good fixture passes.
+	test.setTimeout(180_000);
+	const selfTest = execFileSync(
+		"python3",
+		["scripts/art-label-agreement-gate.py", "--self-test"],
+		{ encoding: "utf8" },
+	);
+	expect(selfTest).toContain("fixture good: 4 units, hard=0");
+	expect(selfTest).toContain("fixture known-bad: 4 units, hard=16");
+	expect(selfTest).toContain("SELF-TEST PASS");
+	const out = execFileSync(
+		"python3",
+		["scripts/art-label-agreement-gate.py"],
+		{ encoding: "utf8" },
+	);
+	expect(out).toContain("units=184 sections=13 hard_flags=0");
 });
 
 test("art hosts, pairing, surfaces registry, assessment key, auth inert", () => {
