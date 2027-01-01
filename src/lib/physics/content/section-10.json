@@ -1,0 +1,3622 @@
+{
+ "sectionIndex": 10,
+ "units": [
+  {
+   "id": "maxwell-s-equations-displacement-current-conservation-laws",
+   "title": "Maxwell's equations, displacement current, conservation laws",
+   "entry": "Electric and magnetic fields look like separate topics when charges sit still or currents flow steadily, yet changing one field creates the other. Maxwell's equations state that link precisely and also say where fields begin and end. This unit assembles the four laws, explains the extra displacement-current term that Maxwell added, and shows how charge conservation is already built into the equations rather than imposed from outside. That consistency is what later allows self-sustaining electromagnetic waves.",
+   "study": [
+    {
+     "heading": "The four equations in vacuum and matter",
+     "body": "In vacuum the fields obey two divergence laws and two curl laws. Electric field lines begin and end on charge, magnetic field lines never end, a changing magnetic field curls the electric field, and currents plus changing electric fields curl the magnetic field. In matter it is often cleaner to hide bound charge and bound current inside auxiliary fields $\\mathbf{D}$ and $\\mathbf{H}$, leaving only free sources explicit. The physics is unchanged: auxiliary fields are bookkeeping, not new forces. Boundary conditions follow by shrinking pillboxes and loops onto an interface, giving jumps in normal $\\mathbf{D}$ from free surface charge and in tangential $\\mathbf{H}$ from free surface current — with $\\hat{\\mathbf{n}}$ pointing from medium 1 to medium 2, $\\hat{\\mathbf{n}}\\times(\\mathbf{H}_2-\\mathbf{H}_1)=\\mathbf{K}_f$, so the jump is not generally parallel to the surface current $\\mathbf{K}_f$ — while normal $\\mathbf{B}$ and tangential $\\mathbf{E}$ are continuous in ordinary interfaces. Choosing the form that matches the symmetry and the known sources is most of the practical skill.",
+     "equations": [
+      "\\nabla\\cdot\\mathbf{E}=\\rho/\\varepsilon_0,\\quad \\nabla\\cdot\\mathbf{B}=0",
+      "\\nabla\\times\\mathbf{E}=-\\partial\\mathbf{B}/\\partial t,\\quad \\nabla\\times\\mathbf{B}=\\mu_0\\mathbf{J}+\\mu_0\\varepsilon_0\\partial\\mathbf{E}/\\partial t",
+      "\\nabla\\cdot\\mathbf{D}=\\rho_f,\\quad \\nabla\\times\\mathbf{H}=\\mathbf{J}_f+\\partial\\mathbf{D}/\\partial t"
+     ]
+    },
+    {
+     "heading": "Why displacement current is required",
+     "body": "Ampere's law in its steady-current form fails for a charging capacitor: a loop around the wire gives a magnetic circulation, but a surface through the gap, carrying no conduction current, would give none, although both surfaces share the same boundary. Maxwell's term repairs this by counting the changing electric flux in the gap as a source of magnetic curl. It is not charge crossing the gap; it is a field term with the same units and effect in the curl equation. In a dielectric, $\\partial\\mathbf{D}/\\partial t$ also includes changing polarization, so bound-charge motion is included automatically. Frequency alone does not settle its size: in a conducting dielectric the ratio of displacement to conduction current density is $\\omega\\varepsilon/\\sigma$, so inside good conductors at low frequencies displacement current is usually negligible beside conduction current, which is why lumped circuit theory works; but in an insulating capacitor gap there is no conduction current even at 50 Hz, and in electromagnetic waves in vacuum displacement current is essential at any frequency.",
+     "equations": [
+      "\\oint\\mathbf{B}\\cdot d\\mathbf{l}=\\mu_0 I_{\\text{enc}}+\\mu_0\\varepsilon_0\\frac{d\\Phi_E}{dt}",
+      "\\mathbf{J}_d=\\partial\\mathbf{D}/\\partial t"
+     ]
+    },
+    {
+     "heading": "Charge conservation as a consequence",
+     "body": "Taking the divergence of the Ampere-Maxwell law makes its left side vanish identically, because the divergence of a curl is zero. What remains is exactly the continuity equation relating the decrease of charge density in a volume to current flowing out through its surface. So Maxwell's equations cannot describe charge appearing from nothing; any sources inserted into them must already conserve charge, or no field solution exists. The same structure gives energy conservation through Poynting's theorem and momentum balance through the Maxwell stress tensor, developed in later units. Practically, this is a powerful check on proposed sources and on numerical schemes: a simulation that violates discrete continuity will manufacture spurious charge and drift away from the physical solution, however accurate its field update looks locally.",
+     "equations": [
+      "\\nabla\\cdot\\mathbf{J}+\\partial\\rho/\\partial t=0",
+      "\\frac{dQ_{\\text{enc}}}{dt}=-\\oint\\mathbf{J}\\cdot d\\mathbf{A}"
+     ]
+    },
+    {
+     "heading": "Potentials and gauge freedom",
+     "body": "Because $\\mathbf{B}$ is divergence-free it can be written as the curl of a vector potential $\\mathbf{A}$, and Faraday's law then implies that $\\mathbf{E}$ plus the time derivative of $\\mathbf{A}$ is a gradient, giving the scalar potential $\\phi$. The pair $(\\phi,\\mathbf{A})$ is not unique: adding a gradient to $\\mathbf{A}$ while subtracting the corresponding time derivative from $\\phi$ leaves both fields unchanged. This gauge freedom is a redundancy of description, and choosing a gauge, such as Coulomb gauge for electrostatics-like problems or Lorenz gauge for radiation, turns Maxwell's equations into wave or Poisson equations that are easier to solve. Physical predictions must be gauge invariant; any answer that changes under a gauge transformation has mistaken a descriptive choice for an observable. Worked problems should state the gauge chosen before quoting any potential values.",
+     "equations": [
+      "\\mathbf{B}=\\nabla\\times\\mathbf{A},\\quad \\mathbf{E}=-\\nabla\\phi-\\partial\\mathbf{A}/\\partial t",
+      "\\mathbf{A}\\to\\mathbf{A}+\\nabla\\chi,\\quad \\phi\\to\\phi-\\partial\\chi/\\partial t"
+     ]
+    }
+   ],
+   "regime": "Maxwell's equations are classical field equations; for macroscopic fields averaged over many atoms they must be closed with material relations, and simple constitutive relations can require dispersion, loss, nonlocality and nonlinear response well below pair-production field strengths — these material corrections are often the first practical ones, before any failure of the field equations themselves. They fail as a complete description when photon granularity, vacuum polarization, or quantum fluctuations matter, Microscopic or quantum electrodynamics is required at atomic-scale structure or pair-creation field strengths.",
+   "workedExample": {
+    "prompt": "A parallel-plate capacitor (vacuum or approximately air-filled gap, negligible leakage and fringing, uniform gap field) of plate area $2.00\\times10^{-3}\\ \\mathrm{m^2}$ charges so the field between plates grows at $dE/dt=5.00\\times10^{11}\\ \\mathrm{V\\,m^{-1}\\,s^{-1}}$. Find the displacement current and the wire current feeding it.",
+    "solution": "For a dielectric gap use $I_d=\\int(\\partial\\mathbf{D}/\\partial t)\\cdot d\\mathbf{A}$; here, in vacuum, $I_d=\\varepsilon_0 A\\,dE/dt=(8.854\\times10^{-12})(2.00\\times10^{-3})(5.00\\times10^{11})=8.85\\times10^{-3}\\ \\mathrm{A}$. Charge conservation requires the conduction current in the leads to equal this, so $I=8.85\\ \\mathrm{mA}$.",
+    "answer": "$I_d=I=8.85\\ \\mathrm{mA}$."
+   },
+   "commonErrors": [
+    "Treating displacement current as charge flowing across a capacitor gap.",
+    "Using $\\mathbf{D}$ and $\\mathbf{H}$ as if they were the fields exerting force; the Lorentz force uses $\\mathbf{E}$ and $\\mathbf{B}$.",
+    "Forgetting that sources violating charge conservation admit no Maxwell solution."
+   ],
+   "cards": [
+    {
+     "q": "State the four Maxwell equations in vacuum.",
+     "a": "$\\nabla\\cdot\\mathbf{E}=\\rho/\\varepsilon_0$, $\\nabla\\cdot\\mathbf{B}=0$, $\\nabla\\times\\mathbf{E}=-\\partial\\mathbf{B}/\\partial t$, $\\nabla\\times\\mathbf{B}=\\mu_0\\mathbf{J}+\\mu_0\\varepsilon_0\\partial\\mathbf{E}/\\partial t$.",
+     "sourceRefs": [
+      {
+       "id": "griffiths-electrodynamics",
+       "locator": "ch. 7"
+      }
+     ]
+    },
+    {
+     "q": "What inconsistency does displacement current remove?",
+     "a": "Ampere's law giving different circulation for different surfaces spanning one loop, as at a charging capacitor.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up2",
+       "locator": "ch. 16"
+      }
+     ]
+    },
+    {
+     "q": "What are $\\mathbf{D}$ and $\\mathbf{H}$ for?",
+     "a": "Bookkeeping fields that hide bound charge and bound current so only free sources appear explicitly.",
+     "sourceRefs": [
+      {
+       "id": "jackson-electrodynamics",
+       "locator": "ch. 6"
+      }
+     ]
+    },
+    {
+     "q": "Which field components jump at an interface?",
+     "a": "Normal $\\mathbf{D}$ jumps by free surface charge; tangential $\\mathbf{H}$ obeys $\\hat{\\mathbf{n}}\\times(\\mathbf{H}_2-\\mathbf{H}_1)=\\mathbf{K}_f$ ($\\hat{\\mathbf{n}}$ from medium 1 to 2), so its jump is not generally parallel to $\\mathbf{K}_f$.",
+     "sourceRefs": [
+      {
+       "id": "griffiths-electrodynamics",
+       "locator": "ch. 7"
+      }
+     ]
+    },
+    {
+     "q": "How does charge conservation follow from Maxwell's equations?",
+     "a": "Take the divergence of Ampere-Maxwell; divergence of a curl vanishes, leaving the continuity equation.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up2",
+       "locator": "ch. 16"
+      }
+     ]
+    },
+    {
+     "q": "What is gauge freedom?",
+     "a": "$\\mathbf{A}\\to\\mathbf{A}+\\nabla\\chi$, $\\phi\\to\\phi-\\partial\\chi/\\partial t$ leaves $\\mathbf{E}$ and $\\mathbf{B}$ unchanged.",
+     "sourceRefs": [
+      {
+       "id": "jackson-electrodynamics",
+       "locator": "ch. 6"
+      }
+     ]
+    },
+    {
+     "q": "When is displacement current negligible, and when is it essential?",
+     "a": "Inside good conductors at low frequency, where $\\omega\\varepsilon\\ll\\sigma$, it is negligible beside conduction current; in insulating capacitor gaps and in electromagnetic wave propagation it is essential, whatever the frequency.",
+     "sourceRefs": [
+      {
+       "id": "griffiths-electrodynamics",
+       "locator": "ch. 7"
+      }
+     ]
+    },
+    {
+     "q": "Which fields enter the Lorentz force?",
+     "a": "$\\mathbf{E}$ and $\\mathbf{B}$: $\\mathbf{F}=q(\\mathbf{E}+\\mathbf{v}\\times\\mathbf{B})$.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up2",
+       "locator": "ch. 16"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "In a charging capacitor gap, the magnetic field is sourced by:",
+     "options": [
+      "static surface charge",
+      "magnetic monopoles",
+      "changing electric flux",
+      "conduction current only"
+     ],
+     "answerIndex": 2,
+     "explanation": "The displacement term $\\varepsilon_0\\partial\\mathbf{E}/\\partial t$ acts as the source in the gap.",
+     "sourceRefs": [
+      {
+       "id": "griffiths-electrodynamics",
+       "locator": "ch. 7"
+      }
+     ]
+    },
+    {
+     "q": "The divergence of $\\mathbf{B}$ equals:",
+     "options": [
+      "$\\mu_0 J$",
+      "$\\rho/\\varepsilon_0$",
+      "$\\partial\\rho/\\partial t$",
+      "zero always"
+     ],
+     "answerIndex": 3,
+     "explanation": "There are no magnetic charges in classical electrodynamics.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up2",
+       "locator": "ch. 16"
+      }
+     ]
+    },
+    {
+     "q": "A proposed source violates $\\nabla\\cdot\\mathbf{J}=-\\partial\\rho/\\partial t$. Then:",
+     "options": [
+      "fields still exist unchanged",
+      "no Maxwell solution exists",
+      "only $\\mathbf{E}$ exists",
+      "only $\\mathbf{B}$ exists"
+     ],
+     "answerIndex": 1,
+     "explanation": "Continuity is implied by the equations, so inconsistent sources admit no solution.",
+     "sourceRefs": [
+      {
+       "id": "jackson-electrodynamics",
+       "locator": "ch. 6"
+      }
+     ]
+    },
+    {
+     "q": "Tangential $\\mathbf{E}$ across an ordinary interface is:",
+     "options": [
+      "equal to $\\mathbf{K}_f$",
+      "equal to $\\sigma_f$",
+      "continuous",
+      "zero"
+     ],
+     "answerIndex": 2,
+     "explanation": "A shrinking Faraday loop gives continuity when $\\partial\\mathbf{B}/\\partial t$ is finite.",
+     "sourceRefs": [
+      {
+       "id": "griffiths-electrodynamics",
+       "locator": "ch. 7"
+      }
+     ]
+    },
+    {
+     "q": "Displacement current density in vacuum is:",
+     "options": [
+      "$\\rho\\mathbf{v}$",
+      "$\\mu_0\\partial\\mathbf{B}/\\partial t$ in vacuum",
+      "$\\mathbf{J}/\\varepsilon_0$",
+      "$\\varepsilon_0\\partial\\mathbf{E}/\\partial t$"
+     ],
+     "answerIndex": 3,
+     "explanation": "It is the field term Maxwell added to Ampere's law.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up2",
+       "locator": "ch. 16"
+      }
+     ]
+    },
+    {
+     "q": "Under a gauge transformation, the observable fields:",
+     "options": [
+      "only $\\mathbf{B}$ changes",
+      "both change",
+      "only $\\mathbf{E}$ changes",
+      "neither changes"
+     ],
+     "answerIndex": 3,
+     "explanation": "Gauge freedom is descriptive redundancy; $\\mathbf{E}$ and $\\mathbf{B}$ are invariant.",
+     "sourceRefs": [
+      {
+       "id": "jackson-electrodynamics",
+       "locator": "ch. 6"
+      }
+     ]
+    }
+   ],
+   "practice": [
+    {
+     "kind": "problem",
+     "title": "Capacitor consistency",
+     "prompt": "An ideal capacitor (vacuum or approximately air-filled gap, negligible leakage and fringing) charges with lead current $3.00\\ \\mathrm{mA}$. What is the displacement current between the plates, and why?",
+     "solution": "$I_d=3.00\\ \\mathrm{mA}$; continuity plus Ampere-Maxwell make total current, conduction plus displacement, surface-independent.",
+     "rubric": "States equality, value with unit, and the continuity reason.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "griffiths-electrodynamics",
+       "locator": "ch. 7"
+      }
+     ]
+    },
+    {
+     "kind": "derivation",
+     "title": "Continuity from Maxwell",
+     "prompt": "Derive the continuity equation from the Ampere-Maxwell law in three lines.",
+     "solution": "Take divergence: $0=\\mu_0\\nabla\\cdot\\mathbf{J}+\\mu_0\\varepsilon_0\\partial(\\nabla\\cdot\\mathbf{E})/\\partial t=\\mu_0(\\nabla\\cdot\\mathbf{J}+\\partial\\rho/\\partial t)$ using Gauss's law.",
+     "rubric": "Uses divergence of curl and Gauss's law explicitly.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "openstax-up2",
+       "locator": "ch. 16"
+      }
+     ]
+    },
+    {
+     "kind": "problem",
+     "title": "Boundary jumps",
+     "prompt": "Free surface charge $\\sigma_f=2.00\\ \\mu\\mathrm{C\\,m^{-2}}$ lies on an interface. Find the jump in normal $\\mathbf{D}$ and state the jump in normal $\\mathbf{B}$.",
+     "solution": "$\\Delta D_n=\\sigma_f=2.00\\ \\mu\\mathrm{C\\,m^{-2}}$; $\\Delta B_n=0$.",
+     "rubric": "Correct values, units, and which component is continuous.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "jackson-electrodynamics",
+       "locator": "ch. 6"
+      }
+     ]
+    }
+   ],
+   "diagram": {
+    "kind": "field",
+    "title": "Fields around a charging capacitor",
+    "description": "Computed electric field in the gap and azimuthal magnetic field from displacement current, showing continuity of total current.",
+    "spec": "Axes r,z in metres; vacuum/air gap, negligible fringing and leakage, uniform axial E in gap; circular symmetry with uniform displacement-current density gives azimuthal B proportional to r inside plate radius (drawn with into/out-of-plane symbols in the r,z plane)."
+   },
+   "codeExercise": null,
+   "sources": [
+    {
+     "id": "griffiths-electrodynamics",
+     "locator": "ch. 7"
+    },
+    {
+     "id": "openstax-up2",
+     "locator": "ch. 16"
+    },
+    {
+     "id": "jackson-electrodynamics",
+     "locator": "ch. 6"
+    }
+   ]
+  },
+  {
+   "id": "electromagnetic-waves-in-vacuum-polarization-energy-momentum",
+   "title": "Electromagnetic waves in vacuum: polarization, energy, momentum",
+   "entry": "Once changing electric and magnetic fields can create each other, a disturbance can travel through empty space with no medium at all. This unit derives that wave from Maxwell's equations, fixes its speed from electric and magnetic constants, and describes its polarization, meaning the direction in which the electric field oscillates. It also accounts for the energy and momentum the wave carries, which explain radiation pressure and why light can push on matter.",
+   "study": [
+    {
+     "heading": "From Maxwell's equations to the wave equation",
+     "body": "In a region with no charge or current, take the curl of Faraday's law and substitute the Ampere-Maxwell law. The mixed derivatives combine into a wave equation for each component of $\\mathbf{E}$, and the same procedure gives one for $\\mathbf{B}$. The propagation speed is fixed by the product $\\mu_0\\varepsilon_0$, and its value matches the measured speed of light, identifying light as an electromagnetic wave. No medium is required because the fields themselves are the dynamical quantities: a changing $\\mathbf{E}$ sources curl of $\\mathbf{B}$, and a changing $\\mathbf{B}$ sources curl of $\\mathbf{E}$, so the disturbance sustains itself. Any waveform travelling at $c$ without changing shape solves the one-dimensional equation, while three-dimensional solutions superpose plane waves of all directions and frequencies. Checking dimensions in the wave operator is a quick guard against misplaced constants.",
+     "equations": [
+      "\\nabla^2\\mathbf{E}=\\mu_0\\varepsilon_0\\partial^2\\mathbf{E}/\\partial t^2,\\quad c=1/\\sqrt{\\mu_0\\varepsilon_0}",
+      "\\nabla^2\\mathbf{B}=\\mu_0\\varepsilon_0\\partial^2\\mathbf{B}/\\partial t^2"
+     ]
+    },
+    {
+     "heading": "Plane waves and transversality",
+     "body": "A monochromatic plane wave has fields depending on position and time only through the phase $\\mathbf{k}\\cdot\\mathbf{r}-\\omega t$, with $\\omega=ck$. The divergence laws then require both fields perpendicular to the propagation direction $\\mathbf{k}$, and Faraday's law fixes $\\mathbf{B}$ perpendicular to $\\mathbf{E}$ with magnitude $E/c$, oriented so $\\mathbf{E}\\times\\mathbf{B}$ points along propagation. These are not extra assumptions; longitudinal vacuum waves are excluded by Maxwell's equations themselves. Real beams are superpositions of plane waves with a spread of $\\mathbf{k}$, so they diffract and can have small longitudinal components near a focus, but each plane-wave constituent remains transverse. Wavelength, frequency, and wavenumber are linked by $\\lambda f=c$ and $k=2\\pi/\\lambda$, relations used constantly to move between spectral descriptions. These relations also fix the direction of energy flow without further calculation.",
+     "equations": [
+      "\\mathbf{E}=\\mathbf{E}_0\\cos(\\mathbf{k}\\cdot\\mathbf{r}-\\omega t+\\delta),\\quad \\omega=ck",
+      "\\mathbf{B}=\\hat{\\mathbf{k}}\\times\\mathbf{E}/c,\\quad |\\mathbf{B}|=|\\mathbf{E}|/c"
+     ]
+    },
+    {
+     "heading": "Polarization states",
+     "body": "Polarization describes the path traced by the tip of $\\mathbf{E}$ at a fixed point. If the two transverse components oscillate in phase, the result is linear polarization at a fixed angle. Equal amplitudes a quarter-cycle out of phase give circular polarization, with the field vector rotating at constant magnitude; unequal amplitudes or other phase differences give elliptical polarization. Any state is a superposition of two orthogonal linear states, or equivalently of left and right circular states, which is why polarizers, wave plates, and circular dichroism can be analysed by decomposing amplitudes. Unpolarized light is an incoherent mixture with no fixed phase relation, so a polarizer transmits half its intensity regardless of orientation, a result that must not be confused with the cosine-squared law for already polarized light.",
+     "equations": [
+      "\\mathbf{E}=E_x\\hat{\\mathbf{x}}\\cos(\\omega t)+E_y\\hat{\\mathbf{y}}\\cos(\\omega t+\\delta)",
+      "I=I_0\\cos^2\\theta\\ \\text{(Malus, polarized input)}"
+     ]
+    },
+    {
+     "heading": "Energy, intensity, and momentum",
+     "body": "The energy density stored in the fields is the sum of electric and magnetic terms, which are equal for a vacuum plane wave. Energy flows along propagation at speed $c$, so intensity, the time-averaged power per unit area, is $c$ times the average energy density. Because the wave carries momentum density $\\mathbf{S}/c^2$, absorbing it exerts pressure $I/c$ and reflecting it exerts up to $2I/c$. These are small for everyday light but decisive for solar sails, laser cooling, and comet tails. Photon language later quantizes this energy and momentum in packets $hf$ and $hf/c$, consistent with the classical averages derived here; the classical theory already fixes the ratios that quantum theory must reproduce. Measuring intensity therefore determines both field amplitudes and momentum flux together.",
+     "equations": [
+      "u=\\tfrac12\\varepsilon_0E^2+\\frac{B^2}{2\\mu_0},\\quad \\langle u\\rangle=\\tfrac12\\varepsilon_0E_0^2",
+      "I=c\\langle u\\rangle=\\tfrac12 c\\varepsilon_0E_0^2,\\quad p_{\\text{abs}}=I/c"
+     ]
+    }
+   ],
+   "regime": "Vacuum plane waves are exact solutions of classical Maxwell theory, but real sources produce finite beams with diffraction, near fields, and a spectrum of frequencies. The classical picture breaks down when photon discreteness matters, at very low intensity or in single-photon experiments, and in media where dispersion and absorption replace the vacuum relations.",
+   "workedExample": {
+    "prompt": "A vacuum plane wave has electric amplitude $E_0=300\\ \\mathrm{V\\,m^{-1}}$. Find $B_0$, intensity, and pressure on a perfect absorber at normal incidence.",
+    "solution": "$B_0=E_0/c=300/(3.00\\times10^8)=1.00\\times10^{-6}\\ \\mathrm{T}$. $I=\\tfrac12 c\\varepsilon_0E_0^2=0.5(3.00\\times10^8)(8.854\\times10^{-12})(300)^2=120\\ \\mathrm{W\\,m^{-2}}$. Pressure $=I/c=3.98\\times10^{-7}\\ \\mathrm{Pa}$.",
+    "answer": "$B_0=1.00\\ \\mu\\mathrm{T}$, $I=120\\ \\mathrm{W\\,m^{-2}}$, $p=3.98\\times10^{-7}\\ \\mathrm{Pa}$."
+   },
+   "commonErrors": [
+    "Assuming longitudinal electric waves can propagate in vacuum.",
+    "Using peak field in formulas written for rms field, losing a factor of two in intensity.",
+    "Applying Malus's cosine-squared law to unpolarized input instead of the one-half rule."
+   ],
+   "cards": [
+    {
+     "q": "What fixes the speed of EM waves in vacuum?",
+     "a": "$c=1/\\sqrt{\\mu_0\\varepsilon_0}$, from the curl equations with no sources.",
+     "sourceRefs": [
+      {
+       "id": "griffiths-electrodynamics",
+       "locator": "ch. 9"
+      }
+     ]
+    },
+    {
+     "q": "Relation between $E_0$ and $B_0$ in vacuum?",
+     "a": "$B_0=E_0/c$, with $\\mathbf{E}$, $\\mathbf{B}$, $\\mathbf{k}$ mutually perpendicular.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up2",
+       "locator": "ch. 16"
+      }
+     ]
+    },
+    {
+     "q": "Define linear, circular, elliptical polarization.",
+     "a": "Tip of $\\mathbf{E}$ traces a line, circle, or ellipse respectively, set by relative amplitude and phase of transverse components.",
+     "sourceRefs": [
+      {
+       "id": "purcell-morin",
+       "locator": "ch. 18"
+      }
+     ]
+    },
+    {
+     "q": "Intensity in terms of $E_0$?",
+     "a": "$I=\\tfrac12 c\\varepsilon_0E_0^2$ for a vacuum plane wave.",
+     "sourceRefs": [
+      {
+       "id": "griffiths-electrodynamics",
+       "locator": "ch. 9"
+      }
+     ]
+    },
+    {
+     "q": "Radiation pressure on absorber and reflector?",
+     "a": "$I/c$ for perfect absorption, $2I/c$ for perfect reflection at normal incidence.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up2",
+       "locator": "ch. 16"
+      }
+     ]
+    },
+    {
+     "q": "Why do finite beams diffract if plane waves do not spread?",
+     "a": "A finite beam superposes plane waves with a spread of propagation directions.",
+     "sourceRefs": [
+      {
+       "id": "purcell-morin",
+       "locator": "ch. 18"
+      }
+     ]
+    },
+    {
+     "q": "What fraction of unpolarized light passes an ideal polarizer?",
+     "a": "One half, independent of polarizer orientation.",
+     "sourceRefs": [
+      {
+       "id": "griffiths-electrodynamics",
+       "locator": "ch. 9"
+      }
+     ]
+    },
+    {
+     "q": "Momentum density of an EM wave?",
+     "a": "$\\mathbf{g}=\\mathbf{S}/c^2$, along propagation.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up2",
+       "locator": "ch. 16"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "For a vacuum plane wave, $\\mathbf{E}$ and $\\mathbf{B}$ are:",
+     "options": [
+      "antiparallel",
+      "parallel to each other",
+      "parallel to $\\mathbf{k}$ and to each other in general",
+      "perpendicular to $\\mathbf{k}$ and each other"
+     ],
+     "answerIndex": 3,
+     "explanation": "Divergence laws give transversality; Faraday fixes relative orientation.",
+     "sourceRefs": [
+      {
+       "id": "griffiths-electrodynamics",
+       "locator": "ch. 9"
+      }
+     ]
+    },
+    {
+     "q": "Doubling $E_0$ multiplies intensity by:",
+     "options": [
+      "4.00",
+      "2.00 in general",
+      "8.00",
+      "1.41"
+     ],
+     "answerIndex": 0,
+     "explanation": "Intensity is quadratic in field amplitude.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up2",
+       "locator": "ch. 16"
+      }
+     ]
+    },
+    {
+     "q": "Equal transverse amplitudes $90^\\circ$ out of phase give:",
+     "options": [
+      "linear polarization at fixed angle",
+      "circular polarization",
+      "unpolarized light",
+      "no wave"
+     ],
+     "answerIndex": 1,
+     "explanation": "The field tip rotates at constant magnitude.",
+     "sourceRefs": [
+      {
+       "id": "purcell-morin",
+       "locator": "ch. 18"
+      }
+     ]
+    },
+    {
+     "q": "A wave with $E_0=600\\ \\mathrm{V\\,m^{-1}}$ has $B_0$ equal to:",
+     "options": [
+      "$2.00\\ \\mu\\mathrm{T}$",
+      "$0.500\\ \\mu\\mathrm{T}$",
+      "$1.00\\ \\mu\\mathrm{T}$",
+      "$4.00\\ \\mu\\mathrm{T}$"
+     ],
+     "answerIndex": 0,
+     "explanation": "$B_0=E_0/c=600/(3.00\\times10^8)=2.00\\ \\mu\\mathrm{T}$.",
+     "sourceRefs": [
+      {
+       "id": "griffiths-electrodynamics",
+       "locator": "ch. 9"
+      }
+     ]
+    },
+    {
+     "q": "Radiation pressure is largest for:",
+     "options": [
+      "transparent slab",
+      "perfect reflector",
+      "perfect absorber",
+      "black rough surface"
+     ],
+     "answerIndex": 1,
+     "explanation": "Reflection reverses momentum, doubling the transfer.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up2",
+       "locator": "ch. 16"
+      }
+     ]
+    },
+    {
+     "q": "The dispersion relation in vacuum is:",
+     "options": [
+      "$\\omega=k/c$",
+      "$\\omega=c/k$",
+      "$\\omega=ck$",
+      "$\\omega=ck^2$"
+     ],
+     "answerIndex": 2,
+     "explanation": "All frequencies travel at $c$ in vacuum.",
+     "sourceRefs": [
+      {
+       "id": "purcell-morin",
+       "locator": "ch. 18"
+      }
+     ]
+    }
+   ],
+   "practice": [
+    {
+     "kind": "problem",
+     "title": "Solar intensity fields",
+     "prompt": "Sunlight at Earth has intensity about $1360\\ \\mathrm{W\\,m^{-2}}$. Estimate $E_0$ and $B_0$ treating it as a plane wave.",
+     "solution": "$E_0=\\sqrt{2I/(c\\varepsilon_0)}\\approx1.01\\times10^3\\ \\mathrm{V\\,m^{-1}}$; $B_0=E_0/c\\approx3.38\\ \\mu\\mathrm{T}$.",
+     "rubric": "Uses intensity formula inverted, values with units.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "griffiths-electrodynamics",
+       "locator": "ch. 9"
+      }
+     ]
+    },
+    {
+     "kind": "derivation",
+     "title": "Transversality",
+     "prompt": "Show from $\\nabla\\cdot\\mathbf{E}=0$ that a plane wave has $\\mathbf{k}\\cdot\\mathbf{E}_0=0$.",
+     "solution": "Divergence brings down $i\\mathbf{k}\\cdot\\mathbf{E}_0 e^{i(\\mathbf{k}\\cdot\\mathbf{r}-\\omega t)}=0$ for all phases, so $\\mathbf{k}\\cdot\\mathbf{E}_0=0$.",
+     "rubric": "Explicit differentiation and conclusion.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "openstax-up2",
+       "locator": "ch. 16"
+      }
+     ]
+    },
+    {
+     "kind": "problem",
+     "title": "Polarizer chain",
+     "prompt": "Polarized light of intensity $I_0$ passes polarizers at $30^\\circ$ then $60^\\circ$ to the original direction. Find transmitted intensity.",
+     "solution": "First: $I_0\\cos^2 30^\\circ=0.750I_0$. Relative angle next is $30^\\circ$: $0.750I_0\\cos^2 30^\\circ=0.563I_0$.",
+     "rubric": "Applies Malus twice with relative angles.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "purcell-morin",
+       "locator": "ch. 18"
+      }
+     ]
+    }
+   ],
+   "diagram": {
+    "kind": "plot",
+    "title": "Plane wave fields",
+    "description": "Computed $\\mathbf{E}$ and $\\mathbf{B}$ sinusoids along propagation for linear and circular polarization, showing transversality and phase.",
+    "spec": "Axes z in wavelengths, field in V/m and T scaled; E in x, B in y, propagation z."
+   },
+   "codeExercise": null,
+   "sources": [
+    {
+     "id": "griffiths-electrodynamics",
+     "locator": "ch. 9"
+    },
+    {
+     "id": "openstax-up2",
+     "locator": "ch. 16"
+    },
+    {
+     "id": "purcell-morin",
+     "locator": "ch. 18"
+    }
+   ]
+  },
+  {
+   "id": "poynting-vector-radiation-pressure-em-energy-momentum-balance",
+   "title": "Poynting vector, radiation pressure, EM energy/momentum balance",
+   "entry": "Fields store energy and carry it from place to place, even through empty space. The Poynting vector says how much energy crosses each square metre per second and in which direction. This unit derives that flow from Maxwell's equations, connects it to work done on charges, and extends the accounting to momentum, whose transfer appears as radiation pressure and as forces computed from the Maxwell stress tensor.",
+   "study": [
+    {
+     "heading": "Poynting's theorem",
+     "body": "Start from the work done by fields on charges, $\\mathbf{J}\\cdot\\mathbf{E}$ per unit volume, and use Maxwell's curl equations to rewrite it. The result is a local conservation law: the rate of decrease of field energy density plus the divergence of the Poynting vector equals the power delivered to matter. Integrated over a volume, energy inside changes only by flow through the boundary and work done on charges inside, exactly as conservation demands. This identifies $\\mathbf{S}=\\mathbf{E}\\times\\mathbf{H}$ as energy flux density. The theorem holds instantaneously, not only on average, although for sinusoidal fields the average flux is usually the measurable quantity and the instantaneous flux oscillates at twice the frequency. Sign conventions for outward normals must be stated before interpreting any surface integral. This point matters in applications.",
+     "equations": [
+      "\\mathbf{S}=\\mathbf{E}\\times\\mathbf{H},\\quad u=\\tfrac12(\\mathbf{E}\\cdot\\mathbf{D}+\\mathbf{B}\\cdot\\mathbf{H})",
+      "\\partial u/\\partial t+\\nabla\\cdot\\mathbf{S}=-\\mathbf{J}\\cdot\\mathbf{E}"
+     ]
+    },
+    {
+     "heading": "Energy flow in familiar systems",
+     "body": "Poynting flow often travels where intuition does not expect. In a charging capacitor, energy enters the gap radially inward through its rim, not along the wires into the plates. In a coaxial cable, the flux is in the dielectric between conductors, guided by them rather than carried inside the metal; a resistive wire has a small inward radial flux supplying its Joule heating. For a static charge near a magnet, $\\mathbf{S}$ can circulate in closed loops with zero divergence, representing stored angular momentum rather than net transport. These examples warn against reading $\\mathbf{S}$ as a fluid velocity: its divergence and boundary integrals are physical, while adding a divergence-free term would change local streamlines without changing conservation, so interpretations must respect that freedom. This point matters in applications.",
+     "equations": [
+      "P=\\oint\\mathbf{S}\\cdot d\\mathbf{A}\\ \\text{(outward power)}",
+      "\\langle\\mathbf{S}\\rangle=\\tfrac12\\mathrm{Re}[\\mathbf{E}\\times\\mathbf{H}^*]\\ \\text{(phasors)}"
+     ]
+    },
+    {
+     "heading": "Momentum and radiation pressure",
+     "body": "Electromagnetic fields carry momentum density $\\mathbf{g}=\\mathbf{S}/c^2$ in vacuum, so absorbing a wave transfers momentum and exerts pressure $I/c$, while reflecting reverses the normal component and doubles it. Oblique incidence and partial reflection interpolate through the momentum components actually changed. This pressure is tiny at terrestrial intensities yet drives comet ion tails, limits the luminosity of massive stars through radiation force on plasma, and is the working principle of optical tweezers and laser cooling when combined with scattering geometry. Momentum conservation also explains recoil of an emitting antenna or atom: radiated momentum one way requires source momentum the other way, a balance that must hold even when the emission is a single photon. Even static crossed fields can store momentum that later becomes mechanical motion.",
+     "equations": [
+      "\\mathbf{g}=\\varepsilon_0\\mathbf{E}\\times\\mathbf{B}=\\mathbf{S}/c^2",
+      "p_{\\text{abs}}=I/c,\\quad p_{\\text{refl}}=2I/c\\ \\text{(normal incidence)}"
+     ]
+    },
+    {
+     "heading": "Maxwell stress tensor",
+     "body": "Momentum balance in general geometry is expressed by the Maxwell stress tensor, whose components give momentum flux across surfaces. Integrating its traction over a closed surface around an object yields the total electromagnetic force on everything inside, often far easier than integrating Lorentz forces over complicated charge and current distributions. Diagonal components act like pressures along field directions and transverse tensions; off-diagonal components are shear stresses. The tensor also gives electromagnetic angular momentum balance, resolving apparent paradoxes such as the Feynman disk, where static crossed fields store angular momentum that becomes mechanical when the magnet current is switched off. Correct sign conventions and outward normals are essential, and the method requires fields on the whole enclosing surface. Choosing the enclosing surface where fields are simplest is the main practical art.",
+     "equations": [
+      "T_{ij}=\\varepsilon_0\\left(E_iE_j-\\tfrac12\\delta_{ij}E^2\\right)+\\frac{1}{\\mu_0}\\left(B_iB_j-\\tfrac12\\delta_{ij}B^2\\right)",
+      "\\mathbf{F}=\\oint\\mathbf{T}\\cdot d\\mathbf{A}\\ \\text{(steady or averaged)}"
+     ]
+    }
+   ],
+   "regime": "Poynting and stress-tensor accounting is classical and exact for macroscopic fields, but local energy-flow streamlines are not unique because divergence-free additions preserve conservation. In dispersive or absorbing media the simple energy density fails and microscopic response must be modelled; at quantum scales momentum arrives in discrete photon recoils.",
+   "workedExample": {
+    "prompt": "A laser beam of power $2.00\\ \\mathrm{W}$ and area $1.00\\ \\mathrm{mm^2}$ hits a perfect reflector at normal incidence. Find intensity, pressure, and force.",
+    "solution": "$I=P/A=2.00/1.00\\times10^{-6}=2.00\\times10^6\\ \\mathrm{W\\,m^{-2}}$. $p=2I/c=1.33\\times10^{-2}\\ \\mathrm{Pa}$. $F=pA=1.33\\times10^{-8}\\ \\mathrm{N}$, equivalently $2P/c$.",
+    "answer": "$I=2.00\\times10^6\\ \\mathrm{W\\,m^{-2}}$, $p=13.3\\ \\mathrm{mPa}$, $F=13.3\\ \\mathrm{nN}$."
+   },
+   "commonErrors": [
+    "Placing energy flow inside conductors rather than in the surrounding fields.",
+    "Using $I/c$ for a reflector, missing the factor of two from momentum reversal.",
+    "Treating circulating static $\\mathbf{S}$ as net power transport when its divergence is zero."
+   ],
+   "cards": [
+    {
+     "q": "Define the Poynting vector.",
+     "a": "$\\mathbf{S}=\\mathbf{E}\\times\\mathbf{H}$, energy flux density in $\\mathrm{W\\,m^{-2}}$.",
+     "sourceRefs": [
+      {
+       "id": "griffiths-electrodynamics",
+       "locator": "ch. 8"
+      }
+     ]
+    },
+    {
+     "q": "State Poynting's theorem.",
+     "a": "$\\partial u/\\partial t+\\nabla\\cdot\\mathbf{S}=-\\mathbf{J}\\cdot\\mathbf{E}$: field energy loss plus outflow equals work on charges.",
+     "sourceRefs": [
+      {
+       "id": "jackson-electrodynamics",
+       "locator": "ch. 6"
+      }
+     ]
+    },
+    {
+     "q": "Where does energy flow in a coaxial cable?",
+     "a": "In the dielectric between conductors, along the cable, guided by the conductors.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up2",
+       "locator": "ch. 16"
+      }
+     ]
+    },
+    {
+     "q": "Momentum density in vacuum?",
+     "a": "$\\mathbf{g}=\\mathbf{S}/c^2$.",
+     "sourceRefs": [
+      {
+       "id": "griffiths-electrodynamics",
+       "locator": "ch. 8"
+      }
+     ]
+    },
+    {
+     "q": "Pressure from intensity $I$ on absorber/reflector?",
+     "a": "$I/c$ and $2I/c$ at normal incidence.",
+     "sourceRefs": [
+      {
+       "id": "jackson-electrodynamics",
+       "locator": "ch. 6"
+      }
+     ]
+    },
+    {
+     "q": "What does the Maxwell stress tensor give?",
+     "a": "Momentum flux; its surface integral gives total EM force on enclosed matter.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up2",
+       "locator": "ch. 16"
+      }
+     ]
+    },
+    {
+     "q": "Time-averaged $\\mathbf{S}$ from phasors?",
+     "a": "$\\langle\\mathbf{S}\\rangle=\\tfrac12\\mathrm{Re}[\\mathbf{E}\\times\\mathbf{H}^*]$.",
+     "sourceRefs": [
+      {
+       "id": "griffiths-electrodynamics",
+       "locator": "ch. 8"
+      }
+     ]
+    },
+    {
+     "q": "Why can static crossed fields have nonzero $\\mathbf{S}$?",
+     "a": "It can circulate with zero divergence, storing angular momentum without net transport.",
+     "sourceRefs": [
+      {
+       "id": "jackson-electrodynamics",
+       "locator": "ch. 6"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Units of $\\mathbf{S}$ are:",
+     "options": [
+      "$\\mathrm{J\\,m^{-3}}$\\ \\text{(approx.)}",
+      "$\\mathrm{N\\,m^{-2}}$",
+      "$\\mathrm{V\\,m^{-1}}$",
+      "$\\mathrm{W\\,m^{-2}}$"
+     ],
+     "answerIndex": 3,
+     "explanation": "Poynting vector is power per unit area.",
+     "sourceRefs": [
+      {
+       "id": "griffiths-electrodynamics",
+       "locator": "ch. 8"
+      }
+     ]
+    },
+    {
+     "q": "Energy entering a charging capacitor gap flows:",
+     "options": [
+      "not at all",
+      "along wires into plates",
+      "outward from centre",
+      "radially inward at rim"
+     ],
+     "answerIndex": 3,
+     "explanation": "$\\mathbf{E}$ axial and $\\mathbf{B}$ azimuthal give inward radial $\\mathbf{S}$ at the rim.",
+     "sourceRefs": [
+      {
+       "id": "jackson-electrodynamics",
+       "locator": "ch. 6"
+      }
+     ]
+    },
+    {
+     "q": "A $3.00\\ \\mathrm{W}$ beam fully absorbed exerts force:",
+     "options": [
+      "$1.00\\times10^{-9}\\ \\mathrm{N}$",
+      "$2.00\\times10^{-8}\\ \\mathrm{N}$",
+      "$1.00\\times10^{-8}\\ \\mathrm{N}$",
+      "$9.00\\times10^{8}\\ \\mathrm{N}$ exactly"
+     ],
+     "answerIndex": 2,
+     "explanation": "$F=P/c=3.00/(3.00\\times10^8)=1.00\\times10^{-8}\\ \\mathrm{N}$.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up2",
+       "locator": "ch. 16"
+      }
+     ]
+    },
+    {
+     "q": "In Poynting's theorem, $\\mathbf{J}\\cdot\\mathbf{E}$ is:",
+     "options": [
+      "stored field energy density",
+      "momentum density",
+      "power delivered to charges",
+      "surface charge"
+     ],
+     "answerIndex": 2,
+     "explanation": "It is work per unit volume per unit time done by fields on matter.",
+     "sourceRefs": [
+      {
+       "id": "griffiths-electrodynamics",
+       "locator": "ch. 8"
+      }
+     ]
+    },
+    {
+     "q": "Reflecting rather than absorbing doubles pressure because:",
+     "options": [
+      "momentum reverses",
+      "area halves",
+      "speed doubles",
+      "energy flux doubles on reflection"
+     ],
+     "answerIndex": 0,
+     "explanation": "Normal momentum changes sign instead of vanishing.",
+     "sourceRefs": [
+      {
+       "id": "jackson-electrodynamics",
+       "locator": "ch. 6"
+      }
+     ]
+    },
+    {
+     "q": "The stress-tensor surface integral yields:",
+     "options": [
+      "total flux",
+      "total EM force",
+      "total enclosed electric charge",
+      "total energy"
+     ],
+     "answerIndex": 1,
+     "explanation": "Momentum flux through the surface balances force on enclosed matter.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up2",
+       "locator": "ch. 16"
+      }
+     ]
+    }
+   ],
+   "practice": [
+    {
+     "kind": "problem",
+     "title": "Resistive wire influx",
+     "prompt": "A wire dissipates $10.0\\ \\mathrm{W}$. Using Poynting's theorem, what net EM power crosses a surface enclosing it in steady state, and in which direction?",
+     "solution": "$10.0\\ \\mathrm{W}$ inward; field energy inside is steady, so influx supplies Joule heating.",
+     "rubric": "Direction and magnitude from steady-state balance.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "griffiths-electrodynamics",
+       "locator": "ch. 8"
+      }
+     ]
+    },
+    {
+     "kind": "problem",
+     "title": "Sail force",
+     "prompt": "Sunlight $1360\\ \\mathrm{W\\,m^{-2}}$ reflects from a $100\\ \\mathrm{m^2}$ perfect sail facing the Sun. Find force.",
+     "solution": "$F=2IA/c=2(1360)(100)/(3.00\\times10^8)=9.07\\times10^{-4}\\ \\mathrm{N}$.",
+     "rubric": "Uses reflector factor and area.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "jackson-electrodynamics",
+       "locator": "ch. 6"
+      }
+     ]
+    },
+    {
+     "kind": "derivation",
+     "title": "Average flux",
+     "prompt": "For $E=E_0\\cos(\\omega t-kz)$, $H=(E_0/Z_0)\\cos(\\omega t-kz)$, derive $\\langle S\\rangle$.",
+     "solution": "$S=(E_0^2/Z_0)\\cos^2(\\omega t-kz)$; averaging $\\cos^2$ gives $1/2$, so $\\langle S\\rangle=E_0^2/(2Z_0)$.",
+     "rubric": "Shows averaging step and impedance.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "openstax-up2",
+       "locator": "ch. 16"
+      }
+     ]
+    }
+   ],
+   "diagram": {
+    "kind": "field",
+    "title": "Poynting flow in a coaxial cable",
+    "description": "Computed $\\mathbf{S}$ in the dielectric annulus pointing along the cable, with radial $\\mathbf{E}$ and azimuthal $\\mathbf{B}$.",
+    "spec": "Cross-section axes x,y in mm; colour |S| in W/m^2, arrows axial."
+   },
+   "codeExercise": null,
+   "sources": [
+    {
+     "id": "griffiths-electrodynamics",
+     "locator": "ch. 8"
+    },
+    {
+     "id": "jackson-electrodynamics",
+     "locator": "ch. 6"
+    },
+    {
+     "id": "openstax-up2",
+     "locator": "ch. 16"
+    }
+   ]
+  },
+  {
+   "id": "em-waves-in-matter-dispersion-absorption-plasma-frequency-previe",
+   "title": "EM waves in matter: dispersion, absorption, plasma frequency preview",
+   "entry": "Glass slows light, metals reflect it, and the ionosphere can mirror radio waves back to Earth. All three behaviours come from how bound or free charges in matter respond to an oscillating field. This unit introduces complex refractive index, dispersion and absorption, and the plasma frequency below which a plasma reflects waves and above which it lets them pass. Examples recur throughout optics and radio engineering.",
+   "study": [
+    {
+     "heading": "Linear response and complex permittivity",
+     "body": "In a linear isotropic medium the polarization responds to the field, but not instantly: bound charges have inertia and resonances, so response depends on frequency and lags in phase. Encoding this in a complex permittivity $\\varepsilon(\\omega)$ makes Maxwell's equations yield waves with complex wavenumber. The real part of the refractive index sets phase speed, the imaginary part sets attenuation, with intensity falling exponentially over an absorption length. Conductors fit the same framework through a complex permittivity combining conduction and displacement response; good conductors at low frequency expel fields over a thin skin depth, which is why shielding and surface currents dominate radio-frequency engineering. The model is causal: response cannot precede the applied field, constraining real and imaginary parts through Kramers-Kronig relations. This point matters in applications.",
+     "equations": [
+      "\\mathbf{D}=\\varepsilon(\\omega)\\mathbf{E},\\quad n^2=\\varepsilon_r\\mu_r",
+      "k=(\\omega/c)(n+i\\kappa),\\quad I=I_0e^{-2\\kappa\\omega z/c}"
+     ]
+    },
+    {
+     "heading": "Dispersion: phase and group velocity",
+     "body": "When refractive index varies with frequency, each Fourier component travels at its own phase velocity $c/n(\\omega)$, so a pulse, built from many components, reshapes as it propagates. The envelope of a narrowband packet moves at the group velocity $d\\omega/dk$, which governs signal and energy transport in weakly absorbing media. Normal dispersion, index rising with frequency, spreads white light in a prism and limits fibre bandwidth; anomalous dispersion near an absorption resonance can make formal group velocity exceed $c$ or turn negative, without transmitting information faster than $c$, because the pulse is strongly reshaped by absorption. Distinguishing phase, group, energy, and signal velocities prevents most apparent paradoxes in dispersive propagation. Pulse broadening estimates begin by expanding the wavenumber around the carrier frequency. This point matters in applications.",
+     "equations": [
+      "v_p=\\omega/k=c/n,\\quad v_g=d\\omega/dk=c/(n+\\omega\\,dn/d\\omega)"
+     ]
+    },
+    {
+     "heading": "Lorentz oscillator model",
+     "body": "A bound electron modelled as a damped oscillator driven by the field gives a permittivity with resonances at natural frequencies. Far below resonance the response is in phase and index exceeds one; near resonance absorption peaks and index varies rapidly; far above, inertia prevents response and index approaches one from below. Summing oscillators at different frequencies models real dielectrics and explains why transparent windows lie between absorption bands, such as visible light between ultraviolet electronic and infrared vibrational resonances in glass. The model is classical and misses quantum selection rules and local-field corrections, yet it predicts dispersion curves, absorption lineshapes, and the connection between them with remarkable fidelity, and it underlies Sellmeier fits used in optical design. Oscillator strengths are constrained by sum rules linking total response to electron density.",
+     "equations": [
+      "\\varepsilon_r(\\omega)=1+\\frac{Ne^2}{\\varepsilon_0 m}\\sum_j\\frac{f_j}{\\omega_j^2-\\omega^2-i\\gamma_j\\omega}"
+     ]
+    },
+    {
+     "heading": "Plasma frequency and reflection",
+     "body": "Free electrons have no restoring force, so a plasma behaves like an oscillator with zero resonance frequency. Its permittivity becomes negative below the plasma frequency $\\omega_p$, making the wavenumber imaginary: waves are evanescent and reflect, as radio waves do from the ionosphere and visible light does from metals, whose plasma frequency lies in the ultraviolet. Above $\\omega_p$ the plasma is transparent with index below one and phase velocity above $c$, while group velocity stays below $c$. Collisions add absorption, important in the lower ionosphere and in resistive heating. The same cutoff physics governs waveguide modes and the reflectivity edge used to measure carrier density in semiconductors. Magnetized plasmas split these behaviours by polarization and propagation direction relative to field. This point matters in applications.",
+     "equations": [
+      "\\omega_p=\\sqrt{ne^2/(\\varepsilon_0 m_e)},\\quad \\varepsilon_r=1-\\omega_p^2/\\omega^2\\ \\text{(collisionless)}",
+      "n=\\sqrt{1-\\omega_p^2/\\omega^2},\\quad v_g=c\\,n"
+     ]
+    }
+   ],
+   "regime": "Linear response holds at modest field strengths; intense laser fields drive nonlinear polarization and ionization. The local permittivity model fails at atomic scales, in strongly anisotropic or spatially dispersive media, and near resonances where quantum structure and local fields matter. Plasma formulas assume collisionless, unmagnetized, uniform plasma unless corrections are added.",
+   "workedExample": {
+    "prompt": "A plasma has electron density $n=1.00\\times10^{18}\\ \\mathrm{m^{-3}}$. Find its plasma frequency $f_p$ and state whether a $5.00\\ \\mathrm{GHz}$ wave propagates.",
+    "solution": "$\\omega_p=\\sqrt{ne^2/(\\varepsilon_0 m_e)}=\\sqrt{(1.00\\times10^{18})(1.602\\times10^{-19})^2/((8.854\\times10^{-12})(9.109\\times10^{-31}))}=5.64\\times10^{10}\\ \\mathrm{rad\\,s^{-1}}$, so $f_p=\\omega_p/2\\pi=8.98\\ \\mathrm{GHz}$. Since $5.00<8.98\\ \\mathrm{GHz}$, the wave is evanescent and reflects.",
+    "answer": "$f_p=8.98\\ \\mathrm{GHz}$; $5.00\\ \\mathrm{GHz}$ does not propagate."
+   },
+   "commonErrors": [
+    "Treating phase velocity above $c$ in a plasma as faster-than-light signalling.",
+    "Ignoring the imaginary part of index and predicting no absorption near resonance.",
+    "Using a static permittivity at optical frequencies where bound charges cannot follow."
+   ],
+   "cards": [
+    {
+     "q": "What do real and imaginary parts of $n$ control?",
+     "a": "Real part: phase speed. Imaginary part $\\kappa$: attenuation of amplitude and intensity.",
+     "sourceRefs": [
+      {
+       "id": "griffiths-electrodynamics",
+       "locator": "ch. 9"
+      }
+     ]
+    },
+    {
+     "q": "Define group velocity.",
+     "a": "$v_g=d\\omega/dk$, envelope and, in weak absorption, energy/signal speed of a narrowband packet.",
+     "sourceRefs": [
+      {
+       "id": "jackson-electrodynamics",
+       "locator": "ch. 7"
+      }
+     ]
+    },
+    {
+     "q": "Plasma frequency formula?",
+     "a": "$\\omega_p=\\sqrt{ne^2/(\\varepsilon_0 m_e)}$ for electrons of density $n$.",
+     "sourceRefs": [
+      {
+       "id": "thorne-blandford",
+       "locator": "ch. 6"
+      }
+     ]
+    },
+    {
+     "q": "Below $\\omega_p$, a collisionless plasma is:",
+     "a": "Reflecting/evanescent, since $\\varepsilon_r<0$ makes $k$ imaginary.",
+     "sourceRefs": [
+      {
+       "id": "griffiths-electrodynamics",
+       "locator": "ch. 9"
+      }
+     ]
+    },
+    {
+     "q": "Why are metals shiny in visible light?",
+     "a": "Their plasma frequency is in the ultraviolet, so visible frequencies lie below cutoff and reflect.",
+     "sourceRefs": [
+      {
+       "id": "jackson-electrodynamics",
+       "locator": "ch. 7"
+      }
+     ]
+    },
+    {
+     "q": "What is skin depth?",
+     "a": "Depth over which fields in a good conductor fall by $1/e$, shrinking as frequency and conductivity rise.",
+     "sourceRefs": [
+      {
+       "id": "thorne-blandford",
+       "locator": "ch. 6"
+      }
+     ]
+    },
+    {
+     "q": "Normal vs anomalous dispersion?",
+     "a": "Normal: $n$ rises with frequency. Anomalous: $n$ falls, near absorption resonances.",
+     "sourceRefs": [
+      {
+       "id": "griffiths-electrodynamics",
+       "locator": "ch. 9"
+      }
+     ]
+    },
+    {
+     "q": "What constrains $\\varepsilon(\\omega)$ real/imaginary parts?",
+     "a": "Causality, through Kramers-Kronig relations.",
+     "sourceRefs": [
+      {
+       "id": "jackson-electrodynamics",
+       "locator": "ch. 7"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Above the plasma frequency, refractive index is:",
+     "options": [
+      "imaginary",
+      "greater than one",
+      "exactly zero",
+      "less than one"
+     ],
+     "answerIndex": 3,
+     "explanation": "$n=\\sqrt{1-\\omega_p^2/\\omega^2}<1$ for $\\omega>\\omega_p$.",
+     "sourceRefs": [
+      {
+       "id": "griffiths-electrodynamics",
+       "locator": "ch. 9"
+      }
+     ]
+    },
+    {
+     "q": "Absorption is strongest near:",
+     "options": [
+      "zero frequency in every material",
+      "the plasma cutoff only",
+      "an oscillator resonance",
+      "infinite frequency"
+     ],
+     "answerIndex": 2,
+     "explanation": "Damped driven oscillators absorb maximally near resonance.",
+     "sourceRefs": [
+      {
+       "id": "jackson-electrodynamics",
+       "locator": "ch. 7"
+      }
+     ]
+    },
+    {
+     "q": "Group velocity in a transparent plasma equals:",
+     "options": [
+      "$c/n$",
+      "$cn$",
+      "$2c$",
+      "$c/n^2$"
+     ],
+     "answerIndex": 1,
+     "explanation": "From $\\omega^2=\\omega_p^2+c^2k^2$, $v_g=c^2k/\\omega=cn$.",
+     "sourceRefs": [
+      {
+       "id": "thorne-blandford",
+       "locator": "ch. 6"
+      }
+     ]
+    },
+    {
+     "q": "Quadrupling electron density multiplies $f_p$ by:",
+     "options": [
+      "1.41",
+      "2.00",
+      "4.00 in general",
+      "16.0"
+     ],
+     "answerIndex": 1,
+     "explanation": "$\\omega_p\\propto\\sqrt{n}$.",
+     "sourceRefs": [
+      {
+       "id": "griffiths-electrodynamics",
+       "locator": "ch. 9"
+      }
+     ]
+    },
+    {
+     "q": "A complex wavenumber primarily indicates:",
+     "options": [
+      "attenuation with propagation",
+      "polarization rotation in all media",
+      "gain always",
+      "no propagation"
+     ],
+     "answerIndex": 0,
+     "explanation": "Imaginary part gives exponential decay in a passive medium.",
+     "sourceRefs": [
+      {
+       "id": "jackson-electrodynamics",
+       "locator": "ch. 7"
+      }
+     ]
+    },
+    {
+     "q": "Phase velocity exceeding $c$ implies:",
+     "options": [
+      "no signal violation",
+      "infinite energy",
+      "superluminal signals",
+      "relativity violation"
+     ],
+     "answerIndex": 0,
+     "explanation": "Information travels at or below $c$; phase fronts need not.",
+     "sourceRefs": [
+      {
+       "id": "thorne-blandford",
+       "locator": "ch. 6"
+      }
+     ]
+    }
+   ],
+   "practice": [
+    {
+     "kind": "problem",
+     "title": "Ionosphere cutoff",
+     "prompt": "Ionospheric density peaks at $n=1.00\\times10^{12}\\ \\mathrm{m^{-3}}$. Estimate the highest reflected frequency at vertical incidence.",
+     "solution": "$\\omega_p=5.64\\times10^7\\ \\mathrm{rad\\,s^{-1}}$, so $f_p=8.98\\ \\mathrm{MHz}$.",
+     "rubric": "Scales plasma frequency correctly with units.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "griffiths-electrodynamics",
+       "locator": "ch. 9"
+      }
+     ]
+    },
+    {
+     "kind": "problem",
+     "title": "Absorption length",
+     "prompt": "A medium has $\\kappa=1.00\\times10^{-6}$ at $\\lambda=500\\ \\mathrm{nm}$. Find intensity $1/e$ length.",
+     "solution": "Intensity decays as $e^{-4\\pi\\kappa z/\\lambda}$, so $L=\\lambda/(4\\pi\\kappa)=500\\times10^{-9}/(4\\pi\\times10^{-6})=3.98\\times10^{-2}\\ \\mathrm{m}$.",
+     "rubric": "Distinguishes amplitude and intensity decay.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "jackson-electrodynamics",
+       "locator": "ch. 7"
+      }
+     ]
+    },
+    {
+     "kind": "derivation",
+     "title": "Plasma dispersion",
+     "prompt": "Derive $\\omega^2=\\omega_p^2+c^2k^2$ from $n^2=1-\\omega_p^2/\\omega^2$ and $k=n\\omega/c$.",
+     "solution": "$k^2=(\\omega^2/c^2)(1-\\omega_p^2/\\omega^2)=(\\omega^2-\\omega_p^2)/c^2$, rearrange.",
+     "rubric": "Algebra shown, cutoff identified.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "thorne-blandford",
+       "locator": "ch. 6"
+      }
+     ]
+    }
+   ],
+   "diagram": {
+    "kind": "plot",
+    "title": "Plasma refractive index",
+    "description": "Computed real and imaginary refractive index versus frequency ratio showing reflection below plasma frequency and transparency above.",
+    "spec": "Axes omega/omega_p dimensionless, n and kappa dimensionless; formula n=sqrt(1-(omega_p/omega)^2)."
+   },
+   "codeExercise": null,
+   "sources": [
+    {
+     "id": "griffiths-electrodynamics",
+     "locator": "ch. 9"
+    },
+    {
+     "id": "jackson-electrodynamics",
+     "locator": "ch. 7"
+    },
+    {
+     "id": "thorne-blandford",
+     "locator": "ch. 6"
+    }
+   ]
+  },
+  {
+   "id": "reflection-refraction-fresnel-equations-brewster-angle-total-int",
+   "title": "Reflection & refraction: Fresnel equations, Brewster angle, total internal reflection",
+   "entry": "When light meets a boundary between materials, part reflects and part bends into the new material. The bending follows Snell's law, but how much reflects depends on angle and polarization in a way the Fresnel equations predict exactly. This unit derives those amplitudes, explains the Brewster angle where reflected light is fully polarized, and treats total internal reflection, the effect that keeps light inside optical fibres.",
+   "study": [
+    {
+     "heading": "Boundary conditions and Snell's law",
+     "body": "Phase matching along a flat interface requires the tangential component of the wavevector to be conserved, because boundary conditions must hold at every point and instant along the surface. That single requirement gives the law of reflection, angle out equals angle in, and Snell's law relating incidence and refraction angles through refractive indices. Frequency is unchanged across a stationary linear interface; wavelength and speed change with index. If the second medium has lower index, Snell's law demands a refraction angle larger than incidence, and beyond a critical angle no real refracted angle exists. Anisotropic media complicate this picture with two refracted rays, but for isotropic dielectrics phase matching plus field boundary conditions determine everything that follows. Angles are always measured from the interface normal in these formulas.",
+     "equations": [
+      "k_{1\\parallel}=k_{2\\parallel},\\quad n_1\\sin\\theta_i=n_2\\sin\\theta_t",
+      "\\theta_r=\\theta_i,\\quad f\\ \\text{unchanged},\\quad \\lambda=\\lambda_0/n"
+     ]
+    },
+    {
+     "heading": "Fresnel amplitudes",
+     "body": "Applying continuity of tangential $\\mathbf{E}$ and $\\mathbf{H}$ to incident, reflected, and transmitted plane waves gives amplitude reflection and transmission coefficients separately for s polarization, electric field perpendicular to the plane of incidence, and p polarization, electric field within it. At normal incidence both reduce to $(n_1-n_2)/(n_1+n_2)$ for reflection, so glass with $n=1.50$ reflects four percent of intensity from air. Intensity coefficients require care: transmitted power includes the ratio of indices and cosines because beam cross-section and impedance change across the boundary, and reflectance plus transmittance sum to one only when absorption is absent. Sign conventions for p amplitudes vary between texts; intensities and physical phase changes, including the half-cycle flip on reflecting from higher index, do not. Ellipsometry exploits the relative phase of s and p coefficients to measure films.",
+     "equations": [
+      "r_s=\\frac{n_1\\cos\\theta_i-n_2\\cos\\theta_t}{n_1\\cos\\theta_i+n_2\\cos\\theta_t},\\quad r_p=\\frac{n_2\\cos\\theta_i-n_1\\cos\\theta_t}{n_2\\cos\\theta_i+n_1\\cos\\theta_t}",
+      "R=|r|^2,\\quad T=\\frac{n_2\\cos\\theta_t}{n_1\\cos\\theta_i}|t|^2"
+     ]
+    },
+    {
+     "heading": "Brewster angle and polarization by reflection",
+     "body": "The p reflection coefficient passes through zero at the Brewster angle, where reflected and refracted rays are perpendicular. Physically, dipoles driven in the second medium oscillate along the transmitted p field direction and cannot radiate along their own axis, which is exactly the would-be reflected direction. Reflected light at this angle is therefore purely s polarized, the principle behind polarizing sunglasses cutting glare from horizontal surfaces and behind Brewster windows in lasers that avoid reflection loss for one polarization. Away from the angle, reflection partially polarizes unpolarized light, increasingly at grazing incidence where both coefficients approach unit magnitude. For absorbing media the zero becomes a shallow minimum, the pseudo-Brewster angle, used in ellipsometry to measure optical constants. Sunglasses exploit exactly this polarization of glare reflected from horizontal surfaces.",
+     "equations": [
+      "\\tan\\theta_B=n_2/n_1,\\quad \\theta_B+\\theta_t=90^\\circ"
+     ]
+    },
+    {
+     "heading": "Total internal reflection and evanescent waves",
+     "body": "Beyond the critical angle from a denser medium, the transmitted field does not vanish: it becomes an evanescent wave travelling along the interface and decaying exponentially away from it, carrying no average power across a lossless boundary, while reflectance is exactly one. The decay length is of order a wavelength, so bringing a second dense medium within that range frustrates the reflection and lets light tunnel across, the basis of fingerprint sensors, near-field microscopy, and some beam splitters. Phase shifts on total internal reflection differ for s and p polarizations, exploited in Fresnel rhombs to convert linear to circular polarization. Optical fibres guide light by repeated total internal reflection, with practical limits set by mode structure rather than ray angles alone. This point matters in applications.",
+     "equations": [
+      "\\sin\\theta_c=n_2/n_1\\ (n_1>n_2),\\quad E\\propto e^{-\\kappa z}e^{i(k_\\parallel x-\\omega t)}"
+     ]
+    }
+   ],
+   "regime": "Fresnel theory assumes flat interfaces, linear isotropic homogeneous media, and plane waves. Roughness scatters light, thin films add interference between multiple reflections, anisotropy splits polarizations, and absorption makes coefficients complex. Near-field and subwavelength structures require full electromagnetic modelling beyond ray and single-interface formulas.",
+   "workedExample": {
+    "prompt": "Light in air ($n_1=1.00$) hits glass ($n_2=1.50$) at normal incidence, then at the Brewster angle. Find normal-incidence reflectance and $\\theta_B$.",
+    "solution": "$r=(1.00-1.50)/(1.00+1.50)=-0.200$, so $R=r^2=0.0400$, four percent. $\\theta_B=\\arctan(1.50/1.00)=56.3^\\circ$, where p reflection vanishes.",
+    "answer": "$R=4.00\\%$ at normal incidence; $\\theta_B=56.3^\\circ$."
+   },
+   "commonErrors": [
+    "Using amplitude coefficients as intensity fractions without squaring.",
+    "Forgetting the transmitted-power factor from index and angle change.",
+    "Saying no field exists beyond the critical angle, ignoring the evanescent wave."
+   ],
+   "cards": [
+    {
+     "q": "State Snell's law and what it conserves.",
+     "a": "$n_1\\sin\\theta_i=n_2\\sin\\theta_t$; tangential wavevector component and frequency are conserved.",
+     "sourceRefs": [
+      {
+       "id": "griffiths-electrodynamics",
+       "locator": "ch. 9"
+      }
+     ]
+    },
+    {
+     "q": "Normal-incidence amplitude reflection?",
+     "a": "$r=(n_1-n_2)/(n_1+n_2)$; intensity $R=r^2$.",
+     "sourceRefs": [
+      {
+       "id": "hecht-optics",
+       "locator": "ch. 4"
+      }
+     ]
+    },
+    {
+     "q": "Define s and p polarization.",
+     "a": "s: $\\mathbf{E}$ perpendicular to plane of incidence. p: $\\mathbf{E}$ within that plane.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up2",
+       "locator": "ch. 16"
+      }
+     ]
+    },
+    {
+     "q": "Brewster angle condition?",
+     "a": "$\\tan\\theta_B=n_2/n_1$; p reflection zero, reflected light purely s.",
+     "sourceRefs": [
+      {
+       "id": "griffiths-electrodynamics",
+       "locator": "ch. 9"
+      }
+     ]
+    },
+    {
+     "q": "Critical angle condition?",
+     "a": "$\\sin\\theta_c=n_2/n_1$ for $n_1>n_2$; beyond it total internal reflection.",
+     "sourceRefs": [
+      {
+       "id": "hecht-optics",
+       "locator": "ch. 4"
+      }
+     ]
+    },
+    {
+     "q": "What is an evanescent wave?",
+     "a": "Field decaying exponentially from the interface while travelling along it, carrying no average cross-boundary power if lossless.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up2",
+       "locator": "ch. 16"
+      }
+     ]
+    },
+    {
+     "q": "When does reflection flip phase by half a cycle?",
+     "a": "Reflecting from a higher-index medium at near-normal incidence.",
+     "sourceRefs": [
+      {
+       "id": "griffiths-electrodynamics",
+       "locator": "ch. 9"
+      }
+     ]
+    },
+    {
+     "q": "Why does $R+T=1$ sometimes fail?",
+     "a": "Absorption removes power; equality holds only for lossless interfaces.",
+     "sourceRefs": [
+      {
+       "id": "hecht-optics",
+       "locator": "ch. 4"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Glass $n=1.50$ from air at normal incidence reflects intensity:",
+     "options": [
+      "2.00% in general",
+      "4.00%",
+      "25.0%",
+      "20.0%"
+     ],
+     "answerIndex": 1,
+     "explanation": "$r=-0.200$, $R=0.0400$.",
+     "sourceRefs": [
+      {
+       "id": "griffiths-electrodynamics",
+       "locator": "ch. 9"
+      }
+     ]
+    },
+    {
+     "q": "At the Brewster angle, reflected light is:",
+     "options": [
+      "purely s",
+      "circular",
+      "unpolarized",
+      "purely p"
+     ],
+     "answerIndex": 0,
+     "explanation": "p amplitude vanishes, leaving s polarization.",
+     "sourceRefs": [
+      {
+       "id": "hecht-optics",
+       "locator": "ch. 4"
+      }
+     ]
+    },
+    {
+     "q": "Total internal reflection requires going from:",
+     "options": [
+      "vacuum to metal",
+      "equal indices",
+      "low to high refractive index",
+      "high to low index"
+     ],
+     "answerIndex": 3,
+     "explanation": "Critical angle exists only when $n_1>n_2$.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up2",
+       "locator": "ch. 16"
+      }
+     ]
+    },
+    {
+     "q": "For $n_1=1.50$, $n_2=1.00$, critical angle is:",
+     "options": [
+      "$33.7^\\circ$\\ \\text{(approx.)}",
+      "$90.0^\\circ$",
+      "$41.8^\\circ$",
+      "$56.3^\\circ$"
+     ],
+     "answerIndex": 2,
+     "explanation": "$\\theta_c=\\arcsin(1.00/1.50)=41.8^\\circ$.",
+     "sourceRefs": [
+      {
+       "id": "griffiths-electrodynamics",
+       "locator": "ch. 9"
+      }
+     ]
+    },
+    {
+     "q": "Across a stationary interface, which is unchanged?",
+     "options": [
+      "frequency",
+      "speed",
+      "wavelength",
+      "direction"
+     ],
+     "answerIndex": 0,
+     "explanation": "Boundary conditions at all times fix frequency.",
+     "sourceRefs": [
+      {
+       "id": "hecht-optics",
+       "locator": "ch. 4"
+      }
+     ]
+    },
+    {
+     "q": "Frustrated total internal reflection occurs when:",
+     "options": [
+      "light is unpolarized",
+      "second medium enters evanescent tail",
+      "gap is many wavelengths wide overall in general",
+      "angle is normal"
+     ],
+     "answerIndex": 1,
+     "explanation": "Tunnelling across a subwavelength gap transfers power.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up2",
+       "locator": "ch. 16"
+      }
+     ]
+    }
+   ],
+   "practice": [
+    {
+     "kind": "problem",
+     "title": "Fibre critical angle",
+     "prompt": "A fibre core $n_1=1.48$ has cladding $n_2=1.46$. Find critical angle at the core-cladding boundary.",
+     "solution": "$\\theta_c=\\arcsin(1.46/1.48)=80.6^\\circ$ from the normal, so guided rays graze the boundary.",
+     "rubric": "Uses ratio in correct order, angle from normal.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "griffiths-electrodynamics",
+       "locator": "ch. 9"
+      }
+     ]
+    },
+    {
+     "kind": "problem",
+     "title": "Antireflection idea",
+     "prompt": "Explain why a quarter-wave layer of index $\\sqrt{n_1n_2}$ can cancel normal-incidence reflection.",
+     "solution": "Reflections from its two faces have equal amplitude and half-cycle relative phase from round-trip path, so they interfere destructively.",
+     "rubric": "Mentions equal amplitudes and phase, not just thickness.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "hecht-optics",
+       "locator": "ch. 4"
+      }
+     ]
+    },
+    {
+     "kind": "problem",
+     "title": "Snell bending",
+     "prompt": "Light enters water $n=1.33$ from air at $45.0^\\circ$. Find refraction angle.",
+     "solution": "$\\sin\\theta_t=\\sin45.0^\\circ/1.33=0.532$, $\\theta_t=32.1^\\circ$.",
+     "rubric": "Correct Snell use and angle from normal.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "openstax-up2",
+       "locator": "ch. 16"
+      }
+     ]
+    }
+   ],
+   "diagram": {
+    "kind": "geometry",
+    "title": "Reflection and refraction geometry",
+    "description": "Computed ray angles and Fresnel reflectance versus incidence for s and p polarization, marking Brewster and critical angles.",
+    "spec": "Axes incidence angle degrees, reflectance dimensionless; n1=1.00, n2=1.50 and reverse case."
+   },
+   "codeExercise": null,
+   "sources": [
+    {
+     "id": "griffiths-electrodynamics",
+     "locator": "ch. 9"
+    },
+    {
+     "id": "hecht-optics",
+     "locator": "ch. 4"
+    },
+    {
+     "id": "openstax-up2",
+     "locator": "ch. 16"
+    }
+   ]
+  },
+  {
+   "id": "waveguides-cavities-transmission-lines",
+   "title": "Waveguides, cavities, transmission lines",
+   "entry": "Confining electromagnetic waves between conductors or mirrors forces them into discrete patterns called modes, each with its own cutoff and speed. Waveguides carry microwave power, cavities store it at resonant frequencies, and transmission lines guide signals along cables. This unit treats all three as boundary-value problems whose solutions explain cutoff, dispersion, impedance, and why a coaxial cable behaves differently from a hollow pipe.",
+   "study": [
+    {
+     "heading": "Modes and boundary conditions",
+     "body": "Perfect conductors force tangential electric field to zero at their surfaces, so waves between them must fit standing-wave patterns across the confined directions while travelling along the open direction. Each transverse pattern is a mode, labelled by integers counting half-wavelength variations, and modes divide into transverse electric, transverse magnetic, and, when two conductors allow a static-like field pattern, transverse electromagnetic. A hollow single-conductor pipe supports no TEM mode because a transverse electrostatic potential would need two distinct conductor potentials. Real conductors have finite conductivity, so fields penetrate a skin depth and modes attenuate slightly, with loss rising at high frequency and with surface roughness; ideal-conductor modes remain the correct starting point. Mode orthogonality lets complicated excitations be decomposed into independent channels. This point matters in applications.",
+     "equations": [
+      "\\mathbf{E}_{\\tan}=0\\ \\text{at perfect conductor},\\quad k^2=k_c^2+\\beta^2"
+     ]
+    },
+    {
+     "heading": "Cutoff and guide dispersion",
+     "body": "A mode propagates only above its cutoff frequency, where the free-space wavenumber exceeds the transverse wavenumber fixed by geometry. Below cutoff the axial propagation constant is imaginary and the field is evanescent, decaying without carrying power, which is why waveguide sections act as high-pass filters and why holes smaller than cutoff shield enclosures. Above cutoff, phase velocity exceeds $c$ while group velocity is below $c$, their product equal to $c^2$ for hollow guides; pulses therefore disperse, more strongly near cutoff. Guide wavelength exceeds free-space wavelength. Designing near cutoff is risky: small dimensional or frequency errors cause large changes in impedance and group delay, so practical guides operate comfortably above the dominant-mode cutoff and below the next mode. Attenuators below cutoff exploit exponential decay over a controlled length.",
+     "equations": [
+      "f_c=\\frac{c\\,k_c}{2\\pi},\\quad \\beta=\\sqrt{(\\omega/c)^2-k_c^2}",
+      "v_p=\\omega/\\beta,\\quad v_g=d\\omega/d\\beta,\\quad v_pv_g=c^2"
+     ]
+    },
+    {
+     "heading": "Cavities and quality factor",
+     "body": "Closing a waveguide section with conducting ends quantizes the axial direction too, producing resonant cavity modes at discrete frequencies determined by all three dimensions. Energy oscillates between electric and magnetic forms, and losses through walls, dielectric, or coupling ports give each resonance a finite width. The quality factor $Q$ measures stored energy relative to energy lost per radian, equivalently resonant frequency over bandwidth, and can reach thousands in metal microwave cavities and far higher in superconducting ones. Cavities serve as filters, oscillators, particle-accelerator structures, and precision frequency references. Perturbing a cavity wall or inserting dielectric shifts its frequency in a predictable direction, the basis of cavity perturbation measurements of material properties. Coupling strength trades stored energy against power delivered to external circuits. This point matters in applications.",
+     "equations": [
+      "f_{mnp}=\\frac{c}{2}\\sqrt{(m/a)^2+(n/b)^2+(p/d)^2}\\ \\text{(rectangular)}",
+      "Q=\\omega_0\\frac{\\text{stored energy}}{\\text{power loss}}=f_0/\\Delta f"
+     ]
+    },
+    {
+     "heading": "Transmission lines and impedance",
+     "body": "Two-conductor lines support TEM waves described by voltage and current obeying telegrapher's equations, with inductance and capacitance per unit length setting characteristic impedance and propagation speed. A load equal to that impedance absorbs the wave without reflection; any mismatch reflects part of it, creating standing waves quantified by reflection coefficient and voltage standing-wave ratio. Quarter-wave sections transform impedances, stubs cancel reactances, and time-domain reflectometry locates faults from echo delays. At high frequencies or long lengths, lumped circuit intuition fails because phase varies along the line; the distributed model remains accurate while transverse dimensions stay small compared with wavelength and higher modes are not excited by discontinuities. Smith charts visualize these impedance transformations along a line graphically. This point matters in applications and in design.",
+     "equations": [
+      "Z_0=\\sqrt{L'/C'},\\quad v=1/\\sqrt{L'C'},\\quad \\Gamma=\\frac{Z_L-Z_0}{Z_L+Z_0}",
+      "\\partial V/\\partial z=-L'\\partial I/\\partial t,\\quad \\partial I/\\partial z=-C'\\partial V/\\partial t"
+     ]
+    }
+   ],
+   "regime": "Ideal-conductor, lossless-dielectric models ignore skin-effect loss, dielectric loss, radiation from discontinuities, and higher-mode excitation. Transmission-line theory requires transverse size small versus wavelength; cavity formulas assume perfect walls and weak coupling. Near cutoff or resonance, small imperfections shift behaviour disproportionately. Material data uncertainty also matters in practice.",
+   "workedExample": {
+    "prompt": "A rectangular waveguide has broad dimension $a=22.9\\ \\mathrm{mm}$. Find the TE$_{10}$ cutoff frequency and state whether $10.0\\ \\mathrm{GHz}$ propagates.",
+    "solution": "For TE$_{10}$, $k_c=\\pi/a$, so $f_c=c/(2a)=(3.00\\times10^8)/(2\\times0.0229)=6.55\\ \\mathrm{GHz}$. Since $10.0>6.55\\ \\mathrm{GHz}$, the mode propagates.",
+    "answer": "$f_c=6.55\\ \\mathrm{GHz}$; $10.0\\ \\mathrm{GHz}$ propagates."
+   },
+   "commonErrors": [
+    "Expecting a TEM mode in a hollow single-conductor waveguide.",
+    "Treating phase velocity above $c$ in a guide as signal velocity.",
+    "Forgetting that mismatched loads reflect power and create standing waves."
+   ],
+   "cards": [
+    {
+     "q": "Why no TEM mode in hollow pipe?",
+     "a": "TEM needs a transverse potential difference between two conductors; one conductor forces it to vanish.",
+     "sourceRefs": [
+      {
+       "id": "griffiths-electrodynamics",
+       "locator": "ch. 9"
+      }
+     ]
+    },
+    {
+     "q": "Cutoff frequency meaning?",
+     "a": "Below it a mode is evanescent and carries no power; above it propagates.",
+     "sourceRefs": [
+      {
+       "id": "jackson-electrodynamics",
+       "locator": "ch. 8"
+      }
+     ]
+    },
+    {
+     "q": "Relation of $v_p$ and $v_g$ in hollow guide?",
+     "a": "$v_pv_g=c^2$, with $v_p>c$ and $v_g<c$.",
+     "sourceRefs": [
+      {
+       "id": "thorne-blandford",
+       "locator": "ch. 6"
+      }
+     ]
+    },
+    {
+     "q": "Define cavity $Q$.",
+     "a": "$Q=\\omega_0\\times$ stored energy / power loss $=f_0/\\Delta f$.",
+     "sourceRefs": [
+      {
+       "id": "griffiths-electrodynamics",
+       "locator": "ch. 9"
+      }
+     ]
+    },
+    {
+     "q": "Characteristic impedance of a line?",
+     "a": "$Z_0=\\sqrt{L'/C'}$ from per-unit-length inductance and capacitance.",
+     "sourceRefs": [
+      {
+       "id": "jackson-electrodynamics",
+       "locator": "ch. 8"
+      }
+     ]
+    },
+    {
+     "q": "Reflection coefficient at a load?",
+     "a": "$\\Gamma=(Z_L-Z_0)/(Z_L+Z_0)$; zero when matched.",
+     "sourceRefs": [
+      {
+       "id": "thorne-blandford",
+       "locator": "ch. 6"
+      }
+     ]
+    },
+    {
+     "q": "Dominant mode of rectangular guide?",
+     "a": "TE$_{10}$, lowest cutoff, half-wave across broad dimension.",
+     "sourceRefs": [
+      {
+       "id": "griffiths-electrodynamics",
+       "locator": "ch. 9"
+      }
+     ]
+    },
+    {
+     "q": "What does a quarter-wave section do?",
+     "a": "Transforms load impedance to $Z_0^2/Z_L$ at its input.",
+     "sourceRefs": [
+      {
+       "id": "jackson-electrodynamics",
+       "locator": "ch. 8"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Below cutoff, a waveguide mode is:",
+     "options": [
+      "faster than light",
+      "evanescent",
+      "TEM",
+      "unattenuated"
+     ],
+     "answerIndex": 1,
+     "explanation": "Axial propagation constant becomes imaginary.",
+     "sourceRefs": [
+      {
+       "id": "griffiths-electrodynamics",
+       "locator": "ch. 9"
+      }
+     ]
+    },
+    {
+     "q": "TE$_{10}$ cutoff for $a=30.0\\ \\mathrm{mm}$ is:",
+     "options": [
+      "$1.25\\ \\mathrm{GHz}$",
+      "$2.50\\ \\mathrm{GHz}$\\ \\text{(approx.)}",
+      "$5.00\\ \\mathrm{GHz}$",
+      "$10.0\\ \\mathrm{GHz}$"
+     ],
+     "answerIndex": 2,
+     "explanation": "$f_c=c/(2a)=5.00\\ \\mathrm{GHz}$.",
+     "sourceRefs": [
+      {
+       "id": "jackson-electrodynamics",
+       "locator": "ch. 8"
+      }
+     ]
+    },
+    {
+     "q": "A matched load has reflection coefficient:",
+     "options": [
+      "-1.00",
+      "1.00",
+      "0.00",
+      "0.50"
+     ],
+     "answerIndex": 2,
+     "explanation": "$Z_L=Z_0$ gives $\\Gamma=0$.",
+     "sourceRefs": [
+      {
+       "id": "thorne-blandford",
+       "locator": "ch. 6"
+      }
+     ]
+    },
+    {
+     "q": "High cavity $Q$ means:",
+     "options": [
+      "narrow resonance",
+      "no stored energy",
+      "large loss",
+      "broad resonance with large bandwidth"
+     ],
+     "answerIndex": 0,
+     "explanation": "$Q=f_0/\\Delta f$, so high $Q$ is narrow.",
+     "sourceRefs": [
+      {
+       "id": "griffiths-electrodynamics",
+       "locator": "ch. 9"
+      }
+     ]
+    },
+    {
+     "q": "Group velocity in a hollow guide is:",
+     "options": [
+      "infinite",
+      "equal to $c$",
+      "above $c$",
+      "below $c$"
+     ],
+     "answerIndex": 3,
+     "explanation": "Dispersion gives $v_g<c<v_p$.",
+     "sourceRefs": [
+      {
+       "id": "jackson-electrodynamics",
+       "locator": "ch. 8"
+      }
+     ]
+    },
+    {
+     "q": "Coaxial cable supports which mode type?",
+     "options": [
+      "no modes",
+      "TM only",
+      "TE only",
+      "TEM"
+     ],
+     "answerIndex": 3,
+     "explanation": "Two conductors allow a TEM field pattern.",
+     "sourceRefs": [
+      {
+       "id": "thorne-blandford",
+       "locator": "ch. 6"
+      }
+     ]
+    }
+   ],
+   "practice": [
+    {
+     "kind": "problem",
+     "title": "Standing wave ratio",
+     "prompt": "A $50.0\\ \\Omega$ line ends in $150\\ \\Omega$. Find $\\Gamma$ and VSWR.",
+     "solution": "$\\Gamma=(150-50)/(150+50)=0.500$; VSWR $=(1+|\\Gamma|)/(1-|\\Gamma|)=3.00$.",
+     "rubric": "Correct coefficient and ratio, dimensionless.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "griffiths-electrodynamics",
+       "locator": "ch. 9"
+      }
+     ]
+    },
+    {
+     "kind": "simulation",
+     "title": "Guide dispersion",
+     "prompt": "Compute $\\beta$ and $v_g/c$ for TE$_{10}$ with $a=22.9\\ \\mathrm{mm}$ at $8$, $10$, $12\\ \\mathrm{GHz}$.",
+     "solution": "$f_c=6.55\\ \\mathrm{GHz}$; $v_g/c=\\sqrt{1-(f_c/f)^2}$ gives $0.575$, $0.756$, $0.838$; $\\beta=(2\\pi f/c)(v_g/c)$.",
+     "rubric": "Shows approach to $c$ far above cutoff.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "jackson-electrodynamics",
+       "locator": "ch. 8"
+      }
+     ]
+    },
+    {
+     "kind": "problem",
+     "title": "Cavity resonance",
+     "prompt": "Estimate lowest resonance of a cubical cavity of side $30.0\\ \\mathrm{mm}$ using the rectangular formula with two unit indices.",
+     "solution": "$f=(c/2)\\sqrt{(1/a)^2+(1/a)^2}=(3.00\\times10^8/2)(\\sqrt2/0.0300)=7.07\\ \\mathrm{GHz}$ (mode-dependent).",
+     "rubric": "States mode assumption and value.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "thorne-blandford",
+       "locator": "ch. 6"
+      }
+     ]
+    }
+   ],
+   "diagram": {
+    "kind": "plot",
+    "title": "Waveguide dispersion",
+    "description": "Computed propagation constant and group velocity versus frequency showing cutoff and approach to light line.",
+    "spec": "Axes frequency GHz, beta rad/m and v_g/c; TE10, a=22.9 mm."
+   },
+   "codeExercise": {
+    "title": "Cutoff and group velocity",
+    "prompt": "Compute TE10 cutoff and v_g/c at 10 GHz for a=22.9 mm.",
+    "starter": "import math\nc=3.00e8; a=0.0229; f=10e9\nfc=c/(2*a)\nprint(f'{fc/1e9:.2f} GHz', f\"{math.sqrt(1-(fc/f)**2):.3f}\")",
+    "expected": "Prints 6.55 GHz and 0.756 (approx)."
+   },
+   "sources": [
+    {
+     "id": "griffiths-electrodynamics",
+     "locator": "ch. 9"
+    },
+    {
+     "id": "jackson-electrodynamics",
+     "locator": "ch. 8"
+    },
+    {
+     "id": "thorne-blandford",
+     "locator": "ch. 6"
+    }
+   ]
+  },
+  {
+   "id": "retarded-potentials-lienardwiechert-fields-radiation-reaction-pr",
+   "title": "Retarded potentials, Liénard–Wiechert fields, radiation reaction preview",
+   "entry": "Fields cannot respond instantly to distant charges, because influences travel at the speed of light. Retarded potentials build that delay in: the field here and now depends on where sources were at the earlier time when their signal set out. This unit derives those potentials, gives the exact fields of a moving point charge, separates velocity fields from radiation fields, and previews the subtle back-action of radiation on its source.",
+   "study": [
+    {
+     "heading": "Retarded time and potentials",
+     "body": "In Lorenz gauge the scalar and vector potentials obey wave equations with charge and current as sources, and the physical solution is the retarded one: contributions from a source point are evaluated at the retarded time, earlier by the light-travel time across the separation. The advanced solution, depending on future sources, is discarded on causality grounds, although it satisfies the same differential equations. For slowly varying sources retardation is negligible and potentials reduce to their electrostatic and magnetostatic forms; for antennas, where source size is comparable to wavelength, phase delays across the source shape the radiation pattern. Retardation is not a small correction to be added later but the mechanism enforcing finite signal speed throughout electrodynamics. Numerical implementations must interpolate source history at the retarded instant accurately.",
+     "equations": [
+      "\\phi(\\mathbf{r},t)=\\frac{1}{4\\pi\\varepsilon_0}\\int\\frac{\\rho(\\mathbf{r}',t_r)}{|\\mathbf{r}-\\mathbf{r}'|}d^3r',\\quad t_r=t-|\\mathbf{r}-\\mathbf{r}'|/c",
+      "\\mathbf{A}(\\mathbf{r},t)=\\frac{\\mu_0}{4\\pi}\\int\\frac{\\mathbf{J}(\\mathbf{r}',t_r)}{|\\mathbf{r}-\\mathbf{r}'|}d^3r'"
+     ]
+    },
+    {
+     "heading": "Liénard-Wiechert potentials and fields",
+     "body": "For a point charge the retarded integrals collapse to the Lienard-Wiechert potentials, with a denominator factor accounting for the charge moving toward or away from the field point while its signal travels. Differentiating gives exact fields splitting into two parts. Velocity fields fall as inverse square of distance, point roughly from the extrapolated present position for uniform motion, and carry energy bound to the charge. Acceleration fields fall as inverse distance, are transverse to the line of sight, and detach as radiation carrying energy to infinity. Only the acceleration part survives at large distance, which is why uniformly moving charges do not radiate despite their changing fields at a fixed point, while any accelerated charge does. The split into velocity and acceleration parts is exact, not an approximation.",
+     "equations": [
+      "\\phi=\\frac{1}{4\\pi\\varepsilon_0}\\frac{q}{(1-\\hat{\\mathbf{n}}\\cdot\\boldsymbol{\\beta})R}\\Big|_{t_r}",
+      "\\mathbf{E}_{\\text{rad}}=\\frac{q}{4\\pi\\varepsilon_0 c}\\frac{\\hat{\\mathbf{n}}\\times[(\\hat{\\mathbf{n}}-\\boldsymbol{\\beta})\\times\\dot{\\boldsymbol{\\beta}}]}{(1-\\hat{\\mathbf{n}}\\cdot\\boldsymbol{\\beta})^3R}\\Big|_{t_r}"
+     ]
+    },
+    {
+     "heading": "Radiation power: Larmor and relativistic beaming",
+     "body": "Integrating Poynting flux of the acceleration field over a large sphere gives the Larmor formula: radiated power proportional to charge squared and acceleration squared for nonrelativistic motion. The relativistic generalization replaces acceleration with proper acceleration, so power grows strongly for circular motion at high energy, limiting electron storage rings through synchrotron losses, while linear acceleration is comparatively cheap. Radiation from a relativistic charge is beamed into a forward cone of angle about $1/\\gamma$, producing the intense, polarized, broadband synchrotron light used at light sources and observed from astrophysical jets. Angular distributions and spectra follow from the Lienard-Wiechert fields; total power alone rarely suffices for detector or accelerator design. Spectrum and polarization usually matter as much as total radiated power. This point matters in applications.",
+     "equations": [
+      "P=\\frac{q^2a^2}{6\\pi\\varepsilon_0c^3}\\ \\text{(Larmor, nonrelativistic)}",
+      "P=\\frac{q^2\\gamma^6}{6\\pi\\varepsilon_0c^3}\\left[a^2-(\\mathbf{v}\\times\\mathbf{a})^2/c^2\\right]"
+     ]
+    },
+    {
+     "heading": "Radiation reaction preview",
+     "body": "Radiated energy must come from somewhere, so an accelerated charge experiences a self-force, radiation reaction, that does negative work equal on average to the radiated power. The Abraham-Lorentz form, proportional to the derivative of acceleration, captures energy balance but admits runaway solutions and pre-acceleration if taken as exact, signalling that a point charge interacting with its own field exceeds classical theory. Practical treatments reduce the order of the equation using the external force, giving a small correction adequate for most accelerator and plasma estimates. Quantum electrodynamics resolves the deepest problems, replacing classical self-force with photon emission. The lesson is that classical electrodynamics is internally consistent for fields of given sources, but coupling a point source to its own radiation strains it. This point matters in applications.",
+     "equations": [
+      "\\mathbf{F}_{\\text{rad}}=\\frac{q^2}{6\\pi\\varepsilon_0c^3}\\dot{\\mathbf{a}}\\ \\text{(Abraham-Lorentz, preview)}"
+     ]
+    }
+   ],
+   "regime": "Retarded and Lienard-Wiechert formulas are exact classical results for prescribed charge motion in vacuum. They break down when quantum recoil and photon emission matter, when the charge's own radiation reaction alters its motion significantly, and inside media where polarization response and Cherenkov physics modify propagation.",
+   "workedExample": {
+    "prompt": "An electron accelerates at $a=1.00\\times10^{20}\\ \\mathrm{m\\,s^{-2}}$ nonrelativistically. Estimate radiated power from the Larmor formula.",
+    "solution": "$P=q^2a^2/(6\\pi\\varepsilon_0c^3)=(1.602\\times10^{-19})^2(1.00\\times10^{20})^2/(6\\pi(8.854\\times10^{-12})(3.00\\times10^8)^3)=5.71\\times10^{-14}\\ \\mathrm{W}$.",
+    "answer": "$P=5.71\\times10^{-14}\\ \\mathrm{W}$."
+   },
+   "commonErrors": [
+    "Evaluating sources at the observation time instead of retarded time.",
+    "Expecting a uniformly moving charge to radiate because its fields change at a point.",
+    "Taking Abraham-Lorentz runaway solutions as physical predictions."
+   ],
+   "cards": [
+    {
+     "q": "Define retarded time.",
+     "a": "$t_r=t-R/c$: source time earlier by light-travel time across separation $R$.",
+     "sourceRefs": [
+      {
+       "id": "griffiths-electrodynamics",
+       "locator": "ch. 10"
+      }
+     ]
+    },
+    {
+     "q": "Why discard advanced potentials?",
+     "a": "They depend on future sources, violating causality for physical fields.",
+     "sourceRefs": [
+      {
+       "id": "jackson-electrodynamics",
+       "locator": "ch. 14"
+      }
+     ]
+    },
+    {
+     "q": "Velocity vs acceleration fields?",
+     "a": "Velocity: $1/R^2$, bound to charge. Acceleration: $1/R$, transverse, radiates to infinity.",
+     "sourceRefs": [
+      {
+       "id": "purcell-morin",
+       "locator": "ch. 21"
+      }
+     ]
+    },
+    {
+     "q": "Larmor formula?",
+     "a": "$P=q^2a^2/(6\\pi\\varepsilon_0c^3)$ for nonrelativistic accelerated charge.",
+     "sourceRefs": [
+      {
+       "id": "griffiths-electrodynamics",
+       "locator": "ch. 10"
+      }
+     ]
+    },
+    {
+     "q": "Why do electron synchrotrons lose much energy?",
+     "a": "Relativistic circular motion radiates with strong $\\gamma$ enhancement of proper acceleration.",
+     "sourceRefs": [
+      {
+       "id": "jackson-electrodynamics",
+       "locator": "ch. 14"
+      }
+     ]
+    },
+    {
+     "q": "Synchrotron beaming angle?",
+     "a": "About $1/\\gamma$ around the velocity direction.",
+     "sourceRefs": [
+      {
+       "id": "purcell-morin",
+       "locator": "ch. 21"
+      }
+     ]
+    },
+    {
+     "q": "What is radiation reaction?",
+     "a": "Self-force on an accelerated charge accounting for energy carried away by radiation.",
+     "sourceRefs": [
+      {
+       "id": "griffiths-electrodynamics",
+       "locator": "ch. 10"
+      }
+     ]
+    },
+    {
+     "q": "Denominator $(1-\\hat{\\mathbf{n}}\\cdot\\boldsymbol{\\beta})$ represents:",
+     "a": "Retardation geometry: charge motion during signal travel compresses or stretches effective source strength.",
+     "sourceRefs": [
+      {
+       "id": "jackson-electrodynamics",
+       "locator": "ch. 14"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Radiation fields fall with distance as:",
+     "options": [
+      "$1/R$",
+      "constant",
+      "$1/R^2$",
+      "$1/R^3$"
+     ],
+     "answerIndex": 0,
+     "explanation": "Acceleration fields decay as $1/R$, so flux integrated over sphere is constant.",
+     "sourceRefs": [
+      {
+       "id": "griffiths-electrodynamics",
+       "locator": "ch. 10"
+      }
+     ]
+    },
+    {
+     "q": "A uniformly moving charge radiates:",
+     "options": [
+      "isotropically",
+      "strongly forward",
+      "not at all",
+      "only backward"
+     ],
+     "answerIndex": 2,
+     "explanation": "No acceleration field exists without acceleration.",
+     "sourceRefs": [
+      {
+       "id": "jackson-electrodynamics",
+       "locator": "ch. 14"
+      }
+     ]
+    },
+    {
+     "q": "Doubling acceleration multiplies Larmor power by:",
+     "options": [
+      "8.00",
+      "2.00 in general",
+      "4.00",
+      "1.41"
+     ],
+     "answerIndex": 2,
+     "explanation": "Power is quadratic in acceleration.",
+     "sourceRefs": [
+      {
+       "id": "purcell-morin",
+       "locator": "ch. 21"
+      }
+     ]
+    },
+    {
+     "q": "Retarded potentials enforce:",
+     "options": [
+      "static fields",
+      "finite signal speed $c$",
+      "gauge invariance alone in all frames",
+      "instant action"
+     ],
+     "answerIndex": 1,
+     "explanation": "Sources are sampled at $t-R/c$.",
+     "sourceRefs": [
+      {
+       "id": "griffiths-electrodynamics",
+       "locator": "ch. 10"
+      }
+     ]
+    },
+    {
+     "q": "Relativistic radiation is beamed within angle about:",
+     "options": [
+      "$1/\\gamma^2$ always",
+      "$\\pi/2$",
+      "$\\gamma$",
+      "$1/\\gamma$"
+     ],
+     "answerIndex": 3,
+     "explanation": "Aberration concentrates radiation forward.",
+     "sourceRefs": [
+      {
+       "id": "jackson-electrodynamics",
+       "locator": "ch. 14"
+      }
+     ]
+    },
+    {
+     "q": "Abraham-Lorentz equation's runaways indicate:",
+     "options": [
+      "energy creation is physically real",
+      "classical point-charge limits",
+      "no radiation reaction",
+      "Maxwell failure for fields"
+     ],
+     "answerIndex": 1,
+     "explanation": "Self-force of a point charge strains classical theory.",
+     "sourceRefs": [
+      {
+       "id": "purcell-morin",
+       "locator": "ch. 21"
+      }
+     ]
+    }
+   ],
+   "practice": [
+    {
+     "kind": "problem",
+     "title": "Retardation delay",
+     "prompt": "A source $3.00\\ \\mathrm{m}$ away switches on. How long before its field change arrives, and what source time contributes at $t=100\\ \\mathrm{ns}$?",
+     "solution": "Delay $=3.00/(3.00\\times10^8)=10.0\\ \\mathrm{ns}$; contributing source time is $90.0\\ \\mathrm{ns}$.",
+     "rubric": "Uses $R/c$ and subtracts from observation time.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "griffiths-electrodynamics",
+       "locator": "ch. 10"
+      }
+     ]
+    },
+    {
+     "kind": "problem",
+     "title": "Larmor scaling",
+     "prompt": "Compare radiated power for accelerations $a$ and $3a$ at fixed charge.",
+     "solution": "Power scales as $a^2$, so ratio is $9.00$.",
+     "rubric": "States quadratic scaling.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "jackson-electrodynamics",
+       "locator": "ch. 14"
+      }
+     ]
+    },
+    {
+     "kind": "derivation",
+     "title": "Why $1/R$ radiates",
+     "prompt": "Show only $1/R$ fields carry power to infinity using Poynting flux through a sphere.",
+     "solution": "$S\\propto E^2$; sphere area $4\\pi R^2$. For $E\\propto1/R$, power is constant; for $1/R^2$, power falls as $1/R^2$ to zero.",
+     "rubric": "Connects field falloff, flux, and area.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "purcell-morin",
+       "locator": "ch. 21"
+      }
+     ]
+    }
+   ],
+   "diagram": {
+    "kind": "geometry",
+    "title": "Radiation pattern of accelerated charge",
+    "description": "Computed angular distribution for nonrelativistic acceleration and relativistic beaming at several gamma values.",
+    "spec": "Polar axes angle degrees, power per solid angle normalized; dipole sin^2 pattern and beamed cases."
+   },
+   "codeExercise": null,
+   "sources": [
+    {
+     "id": "griffiths-electrodynamics",
+     "locator": "ch. 10"
+    },
+    {
+     "id": "jackson-electrodynamics",
+     "locator": "ch. 14"
+    },
+    {
+     "id": "purcell-morin",
+     "locator": "ch. 21"
+    }
+   ]
+  },
+  {
+   "id": "radiation-dipole-antennas-antenna-patterns-scattering-thomson-ra",
+   "title": "Radiation: dipole antennas, antenna patterns, scattering (Thomson/Rayleigh)",
+   "entry": "Antennas turn oscillating currents into travelling waves, and charged particles scatter waves by being shaken and re-radiating. Both processes are governed by the same dipole radiation pattern when the source is small compared with wavelength. This unit derives that pattern and its power, extends it to practical antennas, and distinguishes Thomson scattering by free electrons from Rayleigh scattering by bound charges, which makes the sky blue.",
+   "study": [
+    {
+     "heading": "Oscillating dipole radiation",
+     "body": "A small oscillating electric dipole radiates fields falling as inverse distance, with electric field in the plane containing the dipole axis and line of sight, magnetic field azimuthal, and intensity proportional to $\\sin^2\\theta$ from the axis: nothing along the axis, maximum broadside. Total power scales as frequency to the fourth power for fixed dipole amplitude, equivalently as acceleration squared of the charges. The near zone, within about a wavelength, contains reactive fields storing energy that sloshes back to the source; the far zone carries real power away. Antenna engineers encode the angular distribution in gain and directivity relative to an isotropic radiator, and radiation resistance as the resistance that would dissipate the radiated power for the feed current. Magnetic dipole and quadrupole radiation are weaker by factors involving source size over wavelength.",
+     "equations": [
+      "\\langle S\\rangle=\\frac{\\mu_0p_0^2\\omega^4}{32\\pi^2c}\\frac{\\sin^2\\theta}{r^2},\\quad P=\\frac{\\mu_0p_0^2\\omega^4}{12\\pi c}",
+      "D(\\theta)=\\tfrac32\\sin^2\\theta\\ \\text{(short dipole directivity)}"
+     ]
+    },
+    {
+     "heading": "Antenna patterns and arrays",
+     "body": "Real antennas are extended current distributions; their far field is the superposition of contributions with phase delays across the structure, computed as a Fourier-like integral of the current. A half-wave dipole has a doughnut pattern similar to a short dipole but with higher radiation resistance, about $73\\ \\Omega$, conveniently matching common feed lines. Arrays steer and sharpen beams by controlling element phases: spacing near half a wavelength avoids grating lobes, and phased arrays scan electronically without moving parts. Reciprocity guarantees the same pattern for transmitting and receiving. Practical design balances gain, bandwidth, efficiency, polarization purity, and impedance match; a perfectly matched antenna can still be inefficient if loss resistance consumes power, a distinction hidden by standing-wave ratio alone. Ground planes and nearby objects distort ideal patterns in practical installations.",
+     "equations": [
+      "R_{\\text{rad}}=2P/I_0^2,\\quad G=\\eta D\\ \\text{(gain = efficiency $\times$ directivity)}"
+     ]
+    },
+    {
+     "heading": "Thomson scattering",
+     "body": "A free electron in an incident wave oscillates at the wave frequency and re-radiates as a dipole, scattering power with a cross section independent of frequency, the Thomson cross section, as long as photon energy is far below electron rest energy and motion stays nonrelativistic. Polarization matters: scattered intensity follows the dipole pattern relative to incident polarization, so scattering at ninety degrees polarizes light. Thomson scattering sets the opacity of ionized plasmas, affects cosmic microwave background polarization, and underlies diagnostics that infer electron temperature from Doppler-broadened scattered spectra. At higher photon energies recoil and quantum effects modify the cross section into the Klein-Nishina form, and binding turns the problem into Rayleigh or resonant scattering instead. The classical electron radius sets the scale of this cross section.",
+     "equations": [
+      "\\sigma_T=\\frac{8\\pi}{3}r_e^2,\\quad r_e=\\frac{e^2}{4\\pi\\varepsilon_0m_ec^2}"
+     ]
+    },
+    {
+     "heading": "Rayleigh scattering and the blue sky",
+     "body": "Bound charges driven far below their resonance respond with dipole amplitude roughly independent of frequency (set by the static polarizability), while the charge acceleration $\\propto\\omega^2$ times that amplitude, so scattered power scales as frequency to the fourth power, equivalently inverse wavelength to the fourth. Air molecules scatter blue light several times more strongly than red, giving a blue sky and red sunsets when the direct beam is depleted of short wavelengths over a long path. The same law explains why small particles much less than wavelength scatter weakly, why optical fibres lose more at short wavelengths, and why radio waves penetrate haze that blocks light. Near resonances the simple power law fails and absorption lines appear; for particles comparable to wavelength, Mie scattering replaces the dipole approximation with lobed patterns and weaker wavelength dependence. This point matters in applications.",
+     "equations": [
+      "\\sigma_{\\text{Rayleigh}}\\propto\\omega^4\\propto\\lambda^{-4}\\quad (\\text{below resonance, small scatterer})"
+     ]
+    }
+   ],
+   "regime": "Dipole formulas require source size small versus wavelength and observation in the far zone. Thomson scattering assumes free, nonrelativistic electrons and low photon energy; Rayleigh assumes small bound scatterers far from resonance. Large structures, near fields, and resonant or quantum regimes need full scattering theory.",
+   "workedExample": {
+    "prompt": "Compare Rayleigh scattering at $450\\ \\mathrm{nm}$ and $650\\ \\mathrm{nm}$ for the same small scatterers.",
+    "solution": "Intensity ratio $=(650/450)^4=4.35$. Blue light near $450\\ \\mathrm{nm}$ scatters about $4.35$ times more strongly than red near $650\\ \\mathrm{nm}$.",
+    "answer": "Blue/red scattering ratio $=4.35$."
+   },
+   "commonErrors": [
+    "Expecting dipole radiation along the dipole axis, where the pattern vanishes.",
+    "Confusing antenna gain with efficiency; lossy antennas can match well yet radiate poorly.",
+    "Applying $\\lambda^{-4}$ Rayleigh scaling near resonances or to wavelength-sized particles."
+   ],
+   "cards": [
+    {
+     "q": "Short-dipole intensity pattern?",
+     "a": "Proportional to $\\sin^2\\theta$ from dipole axis; zero along axis, maximum broadside.",
+     "sourceRefs": [
+      {
+       "id": "griffiths-electrodynamics",
+       "locator": "ch. 11"
+      }
+     ]
+    },
+    {
+     "q": "Dipole radiated power scaling?",
+     "a": "$P\\propto p_0^2\\omega^4$ for fixed dipole amplitude.",
+     "sourceRefs": [
+      {
+       "id": "jackson-electrodynamics",
+       "locator": "ch. 9"
+      }
+     ]
+    },
+    {
+     "q": "Define radiation resistance.",
+     "a": "$R_{\\text{rad}}=2P/I_0^2$ for feed current amplitude $I_0$; accounts for radiated power.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up2",
+       "locator": "ch. 16"
+      }
+     ]
+    },
+    {
+     "q": "Half-wave dipole radiation resistance?",
+     "a": "About $73\\ \\Omega$, with doughnut pattern similar to short dipole.",
+     "sourceRefs": [
+      {
+       "id": "griffiths-electrodynamics",
+       "locator": "ch. 11"
+      }
+     ]
+    },
+    {
+     "q": "Thomson cross section frequency dependence?",
+     "a": "Independent of frequency for free nonrelativistic electrons at low photon energy.",
+     "sourceRefs": [
+      {
+       "id": "jackson-electrodynamics",
+       "locator": "ch. 9"
+      }
+     ]
+    },
+    {
+     "q": "Rayleigh scaling and sky colour?",
+     "a": "Scattering $\\propto\\lambda^{-4}$; blue scattered far more than red.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up2",
+       "locator": "ch. 16"
+      }
+     ]
+    },
+    {
+     "q": "What is antenna reciprocity?",
+     "a": "Transmit and receive patterns of an antenna are the same.",
+     "sourceRefs": [
+      {
+       "id": "griffiths-electrodynamics",
+       "locator": "ch. 11"
+      }
+     ]
+    },
+    {
+     "q": "Near zone vs far zone?",
+     "a": "Near: reactive stored energy dominates. Far: $1/r$ radiation fields carry power away.",
+     "sourceRefs": [
+      {
+       "id": "jackson-electrodynamics",
+       "locator": "ch. 9"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Dipole radiation is maximum:",
+     "options": [
+      "along axis",
+      "at $45^\\circ$ only",
+      "broadside to axis",
+      "isotropic"
+     ],
+     "answerIndex": 2,
+     "explanation": "$\\sin^2\\theta$ peaks at $\\theta=90^\\circ$.",
+     "sourceRefs": [
+      {
+       "id": "griffiths-electrodynamics",
+       "locator": "ch. 11"
+      }
+     ]
+    },
+    {
+     "q": "Rayleigh scattering when wavelength halves increases by:",
+     "options": [
+      "4.00",
+      "2.00 in general",
+      "8.00",
+      "16.0"
+     ],
+     "answerIndex": 3,
+     "explanation": "$\\lambda^{-4}$ gives $2^4=16$.",
+     "sourceRefs": [
+      {
+       "id": "jackson-electrodynamics",
+       "locator": "ch. 9"
+      }
+     ]
+    },
+    {
+     "q": "Thomson scattering applies to:",
+     "options": [
+      "bound electrons near resonance",
+      "free electrons, low energy",
+      "photons in vacuum",
+      "nuclei only"
+     ],
+     "answerIndex": 1,
+     "explanation": "Free-electron dipole re-radiation, frequency-independent cross section.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up2",
+       "locator": "ch. 16"
+      }
+     ]
+    },
+    {
+     "q": "Antenna gain equals:",
+     "options": [
+      "efficiency times directivity",
+      "standing-wave ratio at the feed point",
+      "directivity alone",
+      "radiation resistance"
+     ],
+     "answerIndex": 0,
+     "explanation": "Loss reduces gain below directivity.",
+     "sourceRefs": [
+      {
+       "id": "griffiths-electrodynamics",
+       "locator": "ch. 11"
+      }
+     ]
+    },
+    {
+     "q": "Phased arrays steer beams by:",
+     "options": [
+      "moving elements",
+      "changing operating frequency only",
+      "adding resistance",
+      "controlling element phases"
+     ],
+     "answerIndex": 3,
+     "explanation": "Phase gradients tilt the interference maximum.",
+     "sourceRefs": [
+      {
+       "id": "jackson-electrodynamics",
+       "locator": "ch. 9"
+      }
+     ]
+    },
+    {
+     "q": "Scattered light at $90^\\circ$ from unpolarized input is:",
+     "options": [
+      "polarized",
+      "unpolarized",
+      "circular",
+      "absent"
+     ],
+     "answerIndex": 0,
+     "explanation": "Dipole pattern selects one polarization at right angles.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up2",
+       "locator": "ch. 16"
+      }
+     ]
+    }
+   ],
+   "practice": [
+    {
+     "kind": "problem",
+     "title": "Dipole null",
+     "prompt": "A short dipole is vertical. Where should a receiver be placed for maximum signal at fixed distance, and where is the null?",
+     "solution": "Maximum in horizontal plane broadside to dipole; nulls along vertical axis above and below.",
+     "rubric": "Uses $\\sin^2\\theta$ pattern with geometry stated.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "griffiths-electrodynamics",
+       "locator": "ch. 11"
+      }
+     ]
+    },
+    {
+     "kind": "simulation",
+     "title": "Array factor",
+     "prompt": "Compute normalized array factor for 4 isotropic elements spaced $\\lambda/2$, broadside phasing, versus angle.",
+     "solution": "Pattern $=|\\sin(2\\psi)/\\sin(\\psi/2)|/4$ with $\\psi=\\pi\\sin\\theta$; main lobe broadside, first nulls near $\\sin\\theta=\\pm0.5$.",
+     "rubric": "Identifies main lobe and null positions.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "jackson-electrodynamics",
+       "locator": "ch. 9"
+      }
+     ]
+    },
+    {
+     "kind": "problem",
+     "title": "Sunset reddening",
+     "prompt": "Explain qualitatively why sunset is red using Rayleigh scattering and path length.",
+     "solution": "Long atmospheric path scatters short wavelengths out of direct beam more strongly ($\\lambda^{-4}$), leaving red-enriched transmitted light.",
+     "rubric": "Links scaling law to depletion, not emission.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "openstax-up2",
+       "locator": "ch. 16"
+      }
+     ]
+    }
+   ],
+   "diagram": {
+    "kind": "plot",
+    "title": "Dipole and array patterns",
+    "description": "Computed polar radiation patterns for short dipole, half-wave dipole, and a four-element broadside array.",
+    "spec": "Polar axes angle degrees, normalized power dimensionless; sin^2 dipole reference."
+   },
+   "codeExercise": {
+    "title": "Rayleigh ratio",
+    "prompt": "Compute scattering ratio 450 nm vs 650 nm.",
+    "starter": "print(f'{(650/450)**4:.2f}')",
+    "expected": "Prints 4.35."
+   },
+   "sources": [
+    {
+     "id": "griffiths-electrodynamics",
+     "locator": "ch. 11"
+    },
+    {
+     "id": "jackson-electrodynamics",
+     "locator": "ch. 9"
+    },
+    {
+     "id": "openstax-up2",
+     "locator": "ch. 16"
+    }
+   ]
+  },
+  {
+   "id": "relativistic-electrodynamics-field-tensor-covariant-lorentz-forc",
+   "title": "Relativistic electrodynamics: field tensor, covariant Lorentz force",
+   "entry": "Electric and magnetic fields mix when viewed from a moving frame: what one observer calls purely electric, another sees partly magnetic. Relativity packages the two fields into a single tensor whose transformation is automatic, and Maxwell's equations become two compact covariant statements. This unit builds that tensor, transforms fields between frames, and writes the Lorentz force and invariants in a form valid in every inertial frame.",
+   "study": [
+    {
+     "heading": "Fields as one tensor",
+     "body": "The electromagnetic field tensor $F^{\\mu\\nu}$ is an antisymmetric four-by-four array whose electric components sit in the time-space entries and magnetic components in the space-space entries. Antisymmetry leaves six independent components, exactly the three of $\\mathbf{E}$ and three of $\\mathbf{B}$. Under a Lorentz transformation the tensor transforms with one matrix factor for each index, mixing electric and magnetic parts in a fixed way. Potentials form a four-vector, and the tensor is its antisymmetric derivative, making gauge invariance manifest. This packaging is not mere notation: it proves that $\\mathbf{E}$ and $\\mathbf{B}$ are frame-dependent aspects of one physical object, just as space and time intervals are aspects of spacetime. Metric signature conventions must be declared before comparing tensor components between texts. This point matters in applications.",
+     "equations": [
+      "F^{\\mu\\nu}=\\begin{pmatrix}0&-E_x/c&-E_y/c&-E_z/c\\\\E_x/c&0&-B_z&B_y\\\\E_y/c&B_z&0&-B_x\\\\E_z/c&-B_y&B_x&0\\end{pmatrix}",
+      "F^{\\mu\\nu}=\\partial^\\mu A^\\nu-\\partial^\\nu A^\\mu"
+     ]
+    },
+    {
+     "heading": "Field transformations and invariants",
+     "body": "For a boost at speed $v$ along $x$, field components parallel to the boost are unchanged, while perpendicular electric and magnetic components mix with factors of $\\gamma$. A pure electric field in one frame acquires a magnetic part in another, resolving why a current-carrying wire attracts a moving charge: in the charge's rest frame the wire is charged through length contraction. Two invariants, $\\mathbf{E}\\cdot\\mathbf{B}$ and $E^2-c^2B^2$, are the same in all frames and classify fields: if $\\mathbf{E}\\cdot\\mathbf{B}\\ne0$ no frame makes either field vanish; if it vanishes and $E<cB$, a frame exists with pure magnetic field, and conversely for $E>cB$. Plane waves have both invariants zero in every frame. Invariants should be checked before searching for a simplifying frame. This point matters in applications.",
+     "equations": [
+      "E'_\\parallel=E_\\parallel,\\quad \\mathbf{E}'_\\perp=\\gamma(\\mathbf{E}+\\mathbf{v}\\times\\mathbf{B})_\\perp",
+      "\\mathbf{B}'_\\perp=\\gamma\\left(\\mathbf{B}-\\mathbf{v}\\times\\mathbf{E}/c^2\\right)_\\perp",
+      "\\mathbf{E}\\cdot\\mathbf{B}=\\text{inv},\\quad E^2-c^2B^2=\\text{inv}"
+     ]
+    },
+    {
+     "heading": "Covariant Maxwell equations and Lorentz force",
+     "body": "With four-current $J^\\mu=(c\\rho,\\mathbf{J})$, the inhomogeneous Maxwell equations become one tensor equation, and the homogeneous pair becomes the vanishing cyclic derivative of $F$, equivalently a divergence equation for its dual tensor. Charge conservation is the divergence of the four-current, automatically consistent because the tensor is antisymmetric. The Lorentz force generalizes to a four-force proportional to $F^{\\mu\\nu}$ contracted with four-velocity, whose time component gives power $q\\mathbf{E}\\cdot\\mathbf{v}$ and spatial part the familiar $q(\\mathbf{E}+\\mathbf{v}\\times\\mathbf{B})$. Writing laws this way guarantees they hold in all inertial frames if they hold in one, which is the operational meaning of relativistic covariance in practice. Index positions encode the metric and must be raised and lowered consistently throughout any derivation or calculation. This point matters in applications and in design.",
+     "equations": [
+      "\\partial_\\mu F^{\\mu\\nu}=\\mu_0J^\\nu,\\quad \\partial_\\mu\\tilde{F}^{\\mu\\nu}=0",
+      "\\frac{dp^\\mu}{d\\tau}=qF^{\\mu\\nu}u_\\nu,\\quad \\partial_\\mu J^\\mu=0"
+     ]
+    },
+    {
+     "heading": "Applications: moving charges and crossed fields",
+     "body": "Field transformation explains the flattened field of a relativistic charge, compressed into a transverse pancake that acts like a pulse of radiation in collisions, and the $\\mathbf{E}\\times\\mathbf{B}$ drift of charges in crossed fields, which is frame-independent in form and underlies magnetron and plasma confinement physics. Velocity selectors, Wien filters, and electromagnetic mass spectrometers exploit balance of electric and magnetic forces at one speed. Care is needed with simultaneity and length contraction when transforming source distributions: densities and currents form a four-vector and transform together, so a neutral current-carrying wire can be charged in another frame without violating charge invariance of individual particles. These examples show covariance as a problem-solving tool, not only formalism. Plasma devices exploit these drifts to confine and rotate charged particles.",
+     "equations": [
+      "\\mathbf{v}_d=\\mathbf{E}\\times\\mathbf{B}/B^2\\ \\text{(crossed-field drift, }E<cB\\text{)}"
+     ]
+    }
+   ],
+   "regime": "Covariant classical electrodynamics holds in flat spacetime for macroscopic fields and prescribed sources. Strong gravity requires curved-spacetime formulation, and quantum fields replace classical tensors when photon emission and pair creation matter. Transformation formulas assume inertial frames and vacuum fields unless media are transformed with care.",
+   "workedExample": {
+    "prompt": "In the lab, $\\mathbf{E}=0$ and $\\mathbf{B}=1.00\\ \\mathrm{T}$ along $z$. A frame moves at $v=0.600c$ along $x$. Find fields in the moving frame.",
+    "solution": "$\\gamma=1/\\sqrt{1-0.600^2}=1.25$. $\\mathbf{E}'_\\perp=\\gamma(\\mathbf{v}\\times\\mathbf{B})$: $\\mathbf{v}\\times\\mathbf{B}$ is along $-y$ with magnitude $vB=0.600c\\times1.00$, so $E'_y=-1.25(0.600)(3.00\\times10^8)(1.00)=-2.25\\times10^8\\ \\mathrm{V\\,m^{-1}}$. $B'_z=\\gamma B=1.25\\ \\mathrm{T}$; parallel components remain zero.",
+    "answer": "$E'_y=-2.25\\times10^8\\ \\mathrm{V\\,m^{-1}}$, $B'_z=1.25\\ \\mathrm{T}$."
+   },
+   "commonErrors": [
+    "Transforming parallel field components, which are unchanged by a boost.",
+    "Forgetting that charge and current densities transform together as a four-vector.",
+    "Assuming a frame exists where a plane wave's fields vanish; both invariants are zero but fields are not."
+   ],
+   "cards": [
+    {
+     "q": "How many independent components has $F^{\\mu\\nu}$ and why?",
+     "a": "Six, from antisymmetry: three electric and three magnetic components.",
+     "sourceRefs": [
+      {
+       "id": "griffiths-electrodynamics",
+       "locator": "ch. 12"
+      }
+     ]
+    },
+    {
+     "q": "Which field components are unchanged by a boost?",
+     "a": "Components parallel to boost velocity, for both $\\mathbf{E}$ and $\\mathbf{B}$.",
+     "sourceRefs": [
+      {
+       "id": "jackson-electrodynamics",
+       "locator": "ch. 11"
+      }
+     ]
+    },
+    {
+     "q": "Name the two field invariants.",
+     "a": "$\\mathbf{E}\\cdot\\mathbf{B}$ and $E^2-c^2B^2$.",
+     "sourceRefs": [
+      {
+       "id": "purcell-morin",
+       "locator": "ch. 17"
+      }
+     ]
+    },
+    {
+     "q": "Covariant inhomogeneous Maxwell equation?",
+     "a": "$\\partial_\\mu F^{\\mu\\nu}=\\mu_0J^\\nu$.",
+     "sourceRefs": [
+      {
+       "id": "griffiths-electrodynamics",
+       "locator": "ch. 12"
+      }
+     ]
+    },
+    {
+     "q": "Covariant Lorentz force?",
+     "a": "$dp^\\mu/d\\tau=qF^{\\mu\\nu}u_\\nu$.",
+     "sourceRefs": [
+      {
+       "id": "jackson-electrodynamics",
+       "locator": "ch. 11"
+      }
+     ]
+    },
+    {
+     "q": "Why is a neutral wire charged in a moving frame?",
+     "a": "Charge and current densities form a four-vector; length contraction changes densities differently for opposite flows.",
+     "sourceRefs": [
+      {
+       "id": "purcell-morin",
+       "locator": "ch. 17"
+      }
+     ]
+    },
+    {
+     "q": "Crossed-field drift velocity?",
+     "a": "$\\mathbf{v}_d=\\mathbf{E}\\times\\mathbf{B}/B^2$ when $E<cB$.",
+     "sourceRefs": [
+      {
+       "id": "griffiths-electrodynamics",
+       "locator": "ch. 12"
+      }
+     ]
+    },
+    {
+     "q": "Invariants for a plane wave?",
+     "a": "Both zero: $\\mathbf{E}\\perp\\mathbf{B}$ and $E=cB$ in every frame.",
+     "sourceRefs": [
+      {
+       "id": "jackson-electrodynamics",
+       "locator": "ch. 11"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Under a boost, parallel electric field component:",
+     "options": [
+      "becomes magnetic",
+      "is unchanged",
+      "grows by $\\gamma$",
+      "vanishes"
+     ],
+     "answerIndex": 1,
+     "explanation": "Only perpendicular components mix.",
+     "sourceRefs": [
+      {
+       "id": "griffiths-electrodynamics",
+       "locator": "ch. 12"
+      }
+     ]
+    },
+    {
+     "q": "If $\\mathbf{E}\\cdot\\mathbf{B}\\ne0$, then:",
+     "options": [
+      "a frame has $\\mathbf{B}=0$",
+      "fields form a vacuum plane wave in general",
+      "a frame has $\\mathbf{E}=0$",
+      "neither can vanish in any frame"
+     ],
+     "answerIndex": 3,
+     "explanation": "The invariant would have to vanish if either field did.",
+     "sourceRefs": [
+      {
+       "id": "jackson-electrodynamics",
+       "locator": "ch. 11"
+      }
+     ]
+    },
+    {
+     "q": "For $v=0.800c$, $\\gamma$ equals:",
+     "options": [
+      "1.67",
+      "2.50",
+      "0.600",
+      "1.25"
+     ],
+     "answerIndex": 0,
+     "explanation": "$\\gamma=1/\\sqrt{1-0.64}=1.67$.",
+     "sourceRefs": [
+      {
+       "id": "purcell-morin",
+       "locator": "ch. 17"
+      }
+     ]
+    },
+    {
+     "q": "Four-current is:",
+     "options": [
+      "$(\\rho,\\mathbf{J})$",
+      "$(\\rho/c,\\mathbf{J})$",
+      "$(c\\rho,\\mathbf{J})$",
+      "$(c\\rho,c\\mathbf{J})$"
+     ],
+     "answerIndex": 2,
+     "explanation": "Time component is $c\\rho$ so continuity is $\\partial_\\mu J^\\mu=0$.",
+     "sourceRefs": [
+      {
+       "id": "griffiths-electrodynamics",
+       "locator": "ch. 12"
+      }
+     ]
+    },
+    {
+     "q": "A pure magnetic field in lab appears in a moving frame as:",
+     "options": [
+      "no field",
+      "pure magnetic field only in general",
+      "pure electric",
+      "both electric and magnetic"
+     ],
+     "answerIndex": 3,
+     "explanation": "Perpendicular components mix under boost.",
+     "sourceRefs": [
+      {
+       "id": "jackson-electrodynamics",
+       "locator": "ch. 11"
+      }
+     ]
+    },
+    {
+     "q": "Time component of covariant Lorentz force gives:",
+     "options": [
+      "momentum",
+      "charge",
+      "power $q\\mathbf{E}\\cdot\\mathbf{v}$",
+      "magnetic force on the charge in general"
+     ],
+     "answerIndex": 2,
+     "explanation": "Energy change rate is work done by electric field.",
+     "sourceRefs": [
+      {
+       "id": "purcell-morin",
+       "locator": "ch. 17"
+      }
+     ]
+    }
+   ],
+   "practice": [
+    {
+     "kind": "problem",
+     "title": "Invariant classification",
+     "prompt": "Fields satisfy $\\mathbf{E}\\perp\\mathbf{B}$ with $E=1.50\\times10^8\\ \\mathrm{V\\,m^{-1}}$, $B=1.00\\ \\mathrm{T}$. Can a frame make $\\mathbf{E}$ vanish?",
+     "solution": "$E<cB=3.00\\times10^8\\ \\mathrm{V\\,m^{-1}}$ and $\\mathbf{E}\\cdot\\mathbf{B}=0$, so yes: boost at $v=E/B=1.50\\times10^8\\ \\mathrm{m\\,s^{-1}}$ along $\\mathbf{E}\\times\\mathbf{B}$ direction gives pure magnetic field.",
+     "rubric": "Uses invariant classification and drift speed.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "griffiths-electrodynamics",
+       "locator": "ch. 12"
+      }
+     ]
+    },
+    {
+     "kind": "derivation",
+     "title": "Continuity covariantly",
+     "prompt": "Show $\\partial_\\nu J^\\nu=0$ follows from $\\partial_\\mu F^{\\mu\\nu}=\\mu_0J^\\nu$.",
+     "solution": "Apply $\\partial_\\nu$: left side contracts symmetric derivatives with antisymmetric $F$, giving zero, so $\\partial_\\nu J^\\nu=0$.",
+     "rubric": "Names symmetry-antisymmetry contraction.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "jackson-electrodynamics",
+       "locator": "ch. 11"
+      }
+     ]
+    },
+    {
+     "kind": "problem",
+     "title": "Velocity selector",
+     "prompt": "Crossed fields $E=3.00\\times10^5\\ \\mathrm{V\\,m^{-1}}$, $B=0.100\\ \\mathrm{T}$ select undeflected charges at what speed?",
+     "solution": "$v=E/B=3.00\\times10^6\\ \\mathrm{m\\,s^{-1}}$, independent of charge and mass sign conventions aside.",
+     "rubric": "Balances electric and magnetic forces.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "purcell-morin",
+       "locator": "ch. 17"
+      }
+     ]
+    }
+   ],
+   "diagram": {
+    "kind": "geometry",
+    "title": "Field transformation geometry",
+    "description": "Computed perpendicular field components versus boost speed showing mixing of electric and magnetic parts.",
+    "spec": "Axes v/c dimensionless, E'/c and B' in tesla; lab pure B case."
+   },
+   "codeExercise": null,
+   "sources": [
+    {
+     "id": "griffiths-electrodynamics",
+     "locator": "ch. 12"
+    },
+    {
+     "id": "jackson-electrodynamics",
+     "locator": "ch. 11"
+    },
+    {
+     "id": "purcell-morin",
+     "locator": "ch. 17"
+    }
+   ]
+  },
+  {
+   "id": "lagrangian-for-the-em-field-gauge-invariance-potentials-as-field",
+   "title": "Lagrangian for the EM field, gauge invariance, potentials as fields",
+   "entry": "Modern physics describes fields through a Lagrangian: a compact expression whose variation yields the equations of motion and whose symmetries yield conservation laws. For electromagnetism the Lagrangian is built from the field tensor and a coupling to charge. This unit constructs it, shows how gauge invariance is built in, and explains why potentials, once seen as mere calculational aids, are treated as the fundamental field variables.",
+   "study": [
+    {
+     "heading": "Action principle for fields",
+     "body": "For a field, the action is the spacetime integral of a Lagrangian density depending on the field and its derivatives. Demanding stationarity under variations that vanish at boundaries gives Euler-Lagrange equations for each field component. For electromagnetism the dynamical variables are the four components of the potential $A^\\mu$, not $\\mathbf{E}$ and $\\mathbf{B}$ separately, because the tensor built from potential derivatives automatically satisfies the homogeneous Maxwell equations. The inhomogeneous equations then emerge as Euler-Lagrange equations with source coupling. This formulation unifies electrodynamics with mechanics and other field theories, makes conservation laws follow from symmetries through Noether's theorem, and is the starting point for quantization, where $A^\\mu$ becomes an operator field. Boundary terms discarded in variation encode physical surface conditions and charges. This point matters in applications.",
+     "equations": [
+      "S=\\int\\mathcal{L}\\,d^4x,\\quad \\partial_\\mu\\frac{\\partial\\mathcal{L}}{\\partial(\\partial_\\mu A^\\nu)}-\\frac{\\partial\\mathcal{L}}{\\partial A^\\nu}=0"
+     ]
+    },
+    {
+     "heading": "The electromagnetic Lagrangian",
+     "body": "The free-field Lagrangian density is proportional to $F_{\\mu\\nu}F^{\\mu\\nu}$, which expands to a difference of magnetic and electric energy densities, and the interaction term couples potential to four-current. Varying with respect to $A^\\nu$ gives exactly the inhomogeneous Maxwell equations, while the homogeneous pair holds identically from the definition of $F$. Signs and factors depend on metric convention and must be tracked consistently; physical equations do not. Adding a total divergence to the Lagrangian changes nothing. The structure is tightly constrained: Lorentz invariance, gauge invariance, linearity in sources, and second-order equations essentially force this form, which is why classical electrodynamics has so little freedom once its symmetries are accepted. Nonlinear corrections appear in quantum electrodynamics at very strong fields. This point matters in applications and in design.",
+     "equations": [
+      "\\mathcal{L}=-\\frac{1}{4\\mu_0}F_{\\mu\\nu}F^{\\mu\\nu}-J_\\mu A^\\mu",
+      "F_{\\mu\\nu}F^{\\mu\\nu}=2\\left(B^2-E^2/c^2\\right)"
+     ]
+    },
+    {
+     "heading": "Gauge invariance and its consequences",
+     "body": "The Lagrangian depends on potentials only through $F$ and the coupling term, and under a gauge transformation the coupling changes by a term proportional to divergence of current, vanishing when charge is conserved. Gauge invariance therefore requires charge conservation for consistency, reversing the usual logic: symmetry demands the conservation law. It also means one component of $A^\\mu$ is redundant, so equations cannot determine all four components uniquely until a gauge condition is imposed, and quantization must handle unphysical polarizations carefully. In quantum theory gauge invariance becomes a local symmetry whose requirement dictates the existence and coupling of the photon field itself, the template for all fundamental interactions in the Standard Model. Different gauges simplify different calculations while leaving observables unchanged. This point matters in applications.",
+     "equations": [
+      "A^\\mu\\to A^\\mu+\\partial^\\mu\\chi,\\quad F^{\\mu\\nu}\\ \\text{unchanged}",
+      "\\delta\\mathcal{L}_{\\text{int}}=-J_\\mu\\partial^\\mu\\chi\\ \\Rightarrow\\ \\partial_\\mu J^\\mu=0\\ \\text{required}"
+     ]
+    },
+    {
+     "heading": "Energy-momentum and potentials as physical",
+     "body": "Noether's theorem applied to spacetime translation symmetry gives the stress-energy tensor of the field, whose components are energy density, Poynting flux, momentum density, and Maxwell stresses, tying this unit to earlier balance laws. Whether potentials are physical was sharpened by the Aharonov-Bohm effect: electrons passing around a shielded solenoid acquire a phase depending on enclosed magnetic flux, although fields vanish on their paths, showing that gauge-invariant loop integrals of potential have observable consequences even where local fields do not. Classical physics needs only fields for forces, but the Lagrangian and quantum viewpoints elevate potentials to fundamental variables, with gauge redundancy expressing that many potential configurations describe one physical state. Conservation laws follow from symmetries whether or not potentials are emphasized. This point matters in applications.",
+     "equations": [
+      "T^{\\mu\\nu}=\\frac{1}{\\mu_0}\\left(F^{\\mu\\alpha}F^\\nu{}_{\\alpha}-\\tfrac14\\eta^{\\mu\\nu}F_{\\alpha\\beta}F^{\\alpha\\beta}\\right)",
+      "\\Delta\\varphi=\\frac{q}{\\hbar}\\oint\\mathbf{A}\\cdot d\\mathbf{l}=\\frac{q\\Phi_B}{\\hbar}\\ \\text{(Aharonov-Bohm)}"
+     ]
+    }
+   ],
+   "regime": "The classical Lagrangian assumes prescribed external currents and flat spacetime; dynamical charged matter needs its own kinetic terms, and strong fields or quantum fluctuations require quantum electrodynamics. Gauge fixing is required for unique potentials, and different conventions change intermediate signs without changing observables.",
+   "workedExample": {
+    "prompt": "Show that varying $\\mathcal{L}=-F_{\\mu\\nu}F^{\\mu\\nu}/(4\\mu_0)-J_\\mu A^\\mu$ with respect to $A^\\nu$ gives the inhomogeneous Maxwell equations, in outline.",
+    "solution": "$\\partial\\mathcal{L}/\\partial(\\partial_\\mu A^\\nu)=-F^{\\mu\\nu}/\\mu_0$ using antisymmetry of $F$, and $\\partial\\mathcal{L}/\\partial A^\\nu=-J_\\nu$. Euler-Lagrange gives $-\\partial_\\mu F^{\\mu\\nu}/\\mu_0+J^\\nu=0$, i.e. $\\partial_\\mu F^{\\mu\\nu}=\\mu_0J^\\nu$, the inhomogeneous pair.",
+    "answer": "Euler-Lagrange yields $\\partial_\\mu F^{\\mu\\nu}=\\mu_0J^\\nu$."
+   },
+   "commonErrors": [
+    "Treating all four potential components as independently physical despite gauge redundancy.",
+    "Sign errors from mixing metric conventions mid-derivation.",
+    "Claiming Aharonov-Bohm phase depends on a particular gauge choice rather than enclosed flux."
+   ],
+   "cards": [
+    {
+     "q": "Dynamical variables in EM Lagrangian?",
+     "a": "The four components of potential $A^\\mu$; $F^{\\mu\\nu}$ is built from its derivatives.",
+     "sourceRefs": [
+      {
+       "id": "griffiths-electrodynamics",
+       "locator": "ch. 12"
+      }
+     ]
+    },
+    {
+     "q": "Free-field Lagrangian density?",
+     "a": "$\\mathcal{L}=-F_{\\mu\\nu}F^{\\mu\\nu}/(4\\mu_0)$, plus interaction $-J_\\mu A^\\mu$.",
+     "sourceRefs": [
+      {
+       "id": "jackson-electrodynamics",
+       "locator": "ch. 12"
+      }
+     ]
+    },
+    {
+     "q": "Why do homogeneous Maxwell equations hold automatically?",
+     "a": "$F$ defined from potentials satisfies the cyclic identity identically.",
+     "sourceRefs": [
+      {
+       "id": "thorne-blandford",
+       "locator": "ch. 5"
+      }
+     ]
+    },
+    {
+     "q": "Gauge invariance requires what of sources?",
+     "a": "Charge conservation, $\\partial_\\mu J^\\mu=0$, for the coupling term to be invariant.",
+     "sourceRefs": [
+      {
+       "id": "griffiths-electrodynamics",
+       "locator": "ch. 12"
+      }
+     ]
+    },
+    {
+     "q": "Noether symmetry for stress-energy tensor?",
+     "a": "Spacetime translation invariance of the action.",
+     "sourceRefs": [
+      {
+       "id": "jackson-electrodynamics",
+       "locator": "ch. 12"
+      }
+     ]
+    },
+    {
+     "q": "Aharonov-Bohm effect shows what?",
+     "a": "Gauge-invariant loop integral of $\\mathbf{A}$, i.e. enclosed flux, affects electron phase where fields vanish.",
+     "sourceRefs": [
+      {
+       "id": "thorne-blandford",
+       "locator": "ch. 5"
+      }
+     ]
+    },
+    {
+     "q": "Why must a gauge be fixed?",
+     "a": "Gauge redundancy leaves potentials non-unique; equations determine fields, not a unique $A^\\mu$.",
+     "sourceRefs": [
+      {
+       "id": "griffiths-electrodynamics",
+       "locator": "ch. 12"
+      }
+     ]
+    },
+    {
+     "q": "Adding total divergence to $\\mathcal{L}$ does what?",
+     "a": "Nothing to equations of motion, for variations vanishing at boundaries.",
+     "sourceRefs": [
+      {
+       "id": "jackson-electrodynamics",
+       "locator": "ch. 12"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Varying the EM Lagrangian gives:",
+     "options": [
+      "homogeneous Maxwell equations only",
+      "Lorentz force only",
+      "gauge condition",
+      "inhomogeneous equations"
+     ],
+     "answerIndex": 3,
+     "explanation": "Euler-Lagrange for $A^\\nu$ yields $\\partial_\\mu F^{\\mu\\nu}=\\mu_0J^\\nu$.",
+     "sourceRefs": [
+      {
+       "id": "griffiths-electrodynamics",
+       "locator": "ch. 12"
+      }
+     ]
+    },
+    {
+     "q": "Gauge invariance of coupling requires:",
+     "options": [
+      "existence of magnetic monopoles",
+      "charge conservation",
+      "static fields",
+      "massive photons"
+     ],
+     "answerIndex": 1,
+     "explanation": "Variation is proportional to $\\partial_\\mu J^\\mu$.",
+     "sourceRefs": [
+      {
+       "id": "jackson-electrodynamics",
+       "locator": "ch. 12"
+      }
+     ]
+    },
+    {
+     "q": "Independent physical polarizations of free EM field:",
+     "options": [
+      "2.00",
+      "3.00",
+      "1.00",
+      "4.00 in general"
+     ],
+     "answerIndex": 0,
+     "explanation": "Gauge redundancy and equations leave two transverse polarizations.",
+     "sourceRefs": [
+      {
+       "id": "thorne-blandford",
+       "locator": "ch. 5"
+      }
+     ]
+    },
+    {
+     "q": "$F_{\\mu\\nu}F^{\\mu\\nu}$ is proportional to:",
+     "options": [
+      "$\\mathbf{E}\\cdot\\mathbf{B}$",
+      "$E^2-c^2B^2$ with sign per convention",
+      "$E^2+c^2B^2$ in every convention used in general",
+      "$B^2-E^2/c^2$"
+     ],
+     "answerIndex": 1,
+     "explanation": "It is the invariant $E^2-c^2B^2$ up to convention-dependent sign and factor.",
+     "sourceRefs": [
+      {
+       "id": "griffiths-electrodynamics",
+       "locator": "ch. 12"
+      }
+     ]
+    },
+    {
+     "q": "Stress-energy tensor follows from:",
+     "options": [
+      "translation symmetry",
+      "charge conservation alone",
+      "gauge symmetry",
+      "rotation only"
+     ],
+     "answerIndex": 0,
+     "explanation": "Noether's theorem for spacetime translations.",
+     "sourceRefs": [
+      {
+       "id": "jackson-electrodynamics",
+       "locator": "ch. 12"
+      }
+     ]
+    },
+    {
+     "q": "Aharonov-Bohm phase depends on:",
+     "options": [
+      "local $\\mathbf{B}$ on path",
+      "solenoid resistance",
+      "enclosed magnetic flux",
+      "electron speed only"
+     ],
+     "answerIndex": 2,
+     "explanation": "Phase is $q\\Phi_B/\\hbar$ for the loop.",
+     "sourceRefs": [
+      {
+       "id": "thorne-blandford",
+       "locator": "ch. 5"
+      }
+     ]
+    }
+   ],
+   "practice": [
+    {
+     "kind": "derivation",
+     "title": "Gauge variation",
+     "prompt": "Show gauge variation of interaction action vanishes if current is conserved.",
+     "solution": "$\\delta S_{\\text{int}}=-\\int J_\\mu\\partial^\\mu\\chi\\,d^4x=\\int\\chi\\,\\partial_\\mu J^\\mu d^4x$ after integration by parts, zero if $\\partial_\\mu J^\\mu=0$.",
+     "rubric": "Integration by parts and boundary term addressed.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "griffiths-electrodynamics",
+       "locator": "ch. 12"
+      }
+     ]
+    },
+    {
+     "kind": "problem",
+     "title": "Counting polarizations",
+     "prompt": "Explain why four potential components describe two physical polarizations.",
+     "solution": "Gauge freedom removes one component and the equations impose a constraint removing another, leaving two transverse modes.",
+     "rubric": "Names both reductions.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "jackson-electrodynamics",
+       "locator": "ch. 12"
+      }
+     ]
+    },
+    {
+     "kind": "problem",
+     "title": "Flux phase",
+     "prompt": "An electron loop encloses flux $\\Phi_B=h/(2e)$. What Aharonov-Bohm phase difference results?",
+     "solution": "$\\Delta\\varphi=e\\Phi_B/\\hbar=e(h/2e)/(h/2\\pi)=\\pi$ radians.",
+     "rubric": "Uses $\\hbar=h/2\\pi$ correctly.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "thorne-blandford",
+       "locator": "ch. 5"
+      }
+     ]
+    }
+   ],
+   "diagram": {
+    "kind": "none",
+    "title": "No diagram",
+    "description": "Formalism unit; field geometry is covered in relativistic electrodynamics unit.",
+    "spec": "No computed diagram."
+   },
+   "codeExercise": null,
+   "sources": [
+    {
+     "id": "griffiths-electrodynamics",
+     "locator": "ch. 12"
+    },
+    {
+     "id": "jackson-electrodynamics",
+     "locator": "ch. 12"
+    },
+    {
+     "id": "thorne-blandford",
+     "locator": "ch. 5"
+    }
+   ]
+  },
+  {
+   "id": "green-s-functions-for-em-boundary-value-problems",
+   "title": "Green's functions for EM boundary-value problems",
+   "entry": "Many field problems ask for the potential inside a region with given charges and boundary values on its walls. Green's functions answer by first solving for a single point source that respects those boundaries, then adding contributions from every source. This unit constructs that method for Poisson and wave equations, connects it to images, and shows how reciprocity and uniqueness make the approach reliable.",
+   "study": [
+    {
+     "heading": "Green's function idea",
+     "body": "A Green's function is the response at an observation point to a unit point source at a source point, satisfying the same boundary conditions as the full problem. Because the governing equations are linear, the solution for distributed sources is an integral of Green's function weighted by source density, plus a surface term carrying boundary values. For unbounded space the electrostatic Green's function is the familiar inverse-distance potential of a point charge. Bounded regions modify it by adding a harmonic correction that enforces boundary conditions, which is exactly what image charges accomplish in simple geometries. The method separates geometry, encoded once in the Green's function, from sources, which can then be changed freely. Mode expansions provide another construction when eigenfunctions are known explicitly.",
+     "equations": [
+      "\\nabla^2G(\\mathbf{r},\\mathbf{r}')=-\\delta^3(\\mathbf{r}-\\mathbf{r}'),\\quad \\phi(\\mathbf{r})=\\frac{1}{\\varepsilon_0}\\int G\\rho\\,d^3r'+\\text{boundary term}"
+     ]
+    },
+    {
+     "heading": "Dirichlet, Neumann, and uniqueness",
+     "body": "Boundary conditions come in types: Dirichlet fixes potential on the surface, Neumann fixes its normal derivative, hence normal field, and mixed problems fix each on different parts. Uniqueness theorems guarantee that, with suitable conditions, at most one solution exists, so any construction satisfying equation and boundaries, however guessed, is the solution. This licenses image methods and separation-of-variables ansatze. Neumann problems have a subtlety: potential is determined only up to an additive constant, and total flux must match enclosed charge for consistency. Green's functions inherit these properties, including symmetry under exchanging source and observation points, a reciprocity expressing that influence between two points is mutual in linear passive media. Mixed boundary problems require care at junctions between condition types. This point matters in applications.",
+     "equations": [
+      "G_D=0\\ \\text{on boundary},\\quad \\partial G_N/\\partial n=\\text{const}\\ \\text{on boundary}",
+      "G(\\mathbf{r},\\mathbf{r}')=G(\\mathbf{r}',\\mathbf{r})\\ \\text{(reciprocity)}"
+     ]
+    },
+    {
+     "heading": "Images as Green's functions",
+     "body": "A point charge near a grounded conducting plane induces surface charge whose field above the plane equals that of an opposite image charge below it. The pair potential vanishes on the plane, satisfies Poisson's equation above it, and by uniqueness is correct there, though meaningless inside the conductor. Spheres require an image of scaled magnitude at an inverse point, and dielectric interfaces require image plus transmitted terms. Force on the real charge follows from the image field at its location, excluding its own field. Image reasoning fails when geometry lacks such tricks, when conductors are not equipotentials in the relevant regime, or when retardation matters; then series expansions or numerical methods take over. Dielectric interfaces need both image and transmitted source representations. This point matters in applications.",
+     "equations": [
+      "q'=-q,\\quad d'=d\\ \\text{(plane)};\\qquad q'=-qR/d,\\quad d'=R^2/d\\ \\text{(grounded sphere)}"
+     ]
+    },
+    {
+     "heading": "Retarded Green's functions",
+     "body": "For wave equations the Green's function is concentrated on the light cone: a point source at one instant influences later points only at distance equal to $c$ times elapsed time, with strength falling as inverse distance. Convolving this with arbitrary sources reproduces retarded potentials, making causality explicit in the mathematics. In bounded regions, reflections from walls add image sources or mode expansions, equivalently a sum over cavity eigenmodes each responding as a driven oscillator. Frequency-domain Green's functions turn wave problems into Helmholtz equations with outgoing-wave conditions, the basis of antenna and scattering computations. Choosing retarded over advanced Green's function is the physical input of causality, not a mathematical preference. Advanced Green's functions remain useful in some scattering formulations with final-state conditions. This point matters in applications.",
+     "equations": [
+      "G_{\\text{ret}}(\\mathbf{r},t;\\mathbf{r}',t')=\\frac{\\delta(t-t'-|\\mathbf{r}-\\mathbf{r}'|/c)}{4\\pi|\\mathbf{r}-\\mathbf{r}'|}",
+      "\\left(\\nabla^2+k^2\\right)G=-\\delta^3(\\mathbf{r}-\\mathbf{r}'),\\quad G=\\frac{e^{ikR}}{4\\pi R}"
+     ]
+    }
+   ],
+   "regime": "Green's function methods assume linear equations and known boundary conditions; nonlinear media, moving boundaries, and unknown surface properties break simple superposition. Closed forms exist only for special geometries, and singular behaviour near source points needs careful numerical treatment. Reciprocity assumes passive linear media throughout.",
+   "workedExample": {
+    "prompt": "Charge $q=1.00\\ \\mu\\mathrm{C}$ sits $d=0.100\\ \\mathrm{m}$ above a grounded conducting plane. Find force on the charge.",
+    "solution": "Image charge $-q$ lies $0.200\\ \\mathrm{m}$ away. Attractive force $F=(8.988\\times10^9)(1.00\\times10^{-6})^2/(0.200)^2=0.225\\ \\mathrm{N}$ toward the plane.",
+    "answer": "$F=0.225\\ \\mathrm{N}$ toward the plane."
+   },
+   "commonErrors": [
+    "Using image solution inside the conductor, where it is not valid.",
+    "Including the charge's own field in force calculations.",
+    "Forgetting Neumann problems determine potential only up to a constant."
+   ],
+   "cards": [
+    {
+     "q": "Define a Green's function.",
+     "a": "Response to a unit point source satisfying the problem's boundary conditions; superposition builds general solutions.",
+     "sourceRefs": [
+      {
+       "id": "griffiths-electrodynamics",
+       "locator": "ch. 3"
+      }
+     ]
+    },
+    {
+     "q": "Free-space electrostatic Green's function?",
+     "a": "$G=1/(4\\pi|\\mathbf{r}-\\mathbf{r}'|)$ with $\\nabla^2G=-\\delta^3$.",
+     "sourceRefs": [
+      {
+       "id": "jackson-electrodynamics",
+       "locator": "ch. 2"
+      }
+     ]
+    },
+    {
+     "q": "Dirichlet vs Neumann conditions?",
+     "a": "Dirichlet fixes potential; Neumann fixes normal derivative on boundary.",
+     "sourceRefs": [
+      {
+       "id": "jackson-electrodynamics",
+       "locator": "ch. 6"
+      }
+     ]
+    },
+    {
+     "q": "Why do image methods work?",
+     "a": "Constructed potential satisfies equation and boundaries; uniqueness makes it the solution in the physical region.",
+     "sourceRefs": [
+      {
+       "id": "griffiths-electrodynamics",
+       "locator": "ch. 3"
+      }
+     ]
+    },
+    {
+     "q": "Grounded sphere image?",
+     "a": "$q'=-qR/d$ at distance $R^2/d$ from centre for charge $q$ at distance $d>R$.",
+     "sourceRefs": [
+      {
+       "id": "jackson-electrodynamics",
+       "locator": "ch. 2"
+      }
+     ]
+    },
+    {
+     "q": "Reciprocity statement?",
+     "a": "$G(\\mathbf{r},\\mathbf{r}')=G(\\mathbf{r}',\\mathbf{r})$ in linear passive media.",
+     "sourceRefs": [
+      {
+       "id": "jackson-electrodynamics",
+       "locator": "ch. 6"
+      }
+     ]
+    },
+    {
+     "q": "Retarded Green's function support?",
+     "a": "On the light cone $R=c(t-t')$, enforcing causality.",
+     "sourceRefs": [
+      {
+       "id": "griffiths-electrodynamics",
+       "locator": "ch. 3"
+      }
+     ]
+    },
+    {
+     "q": "Helmholtz Green's function?",
+     "a": "$G=e^{ikR}/(4\\pi R)$ with outgoing-wave condition.",
+     "sourceRefs": [
+      {
+       "id": "jackson-electrodynamics",
+       "locator": "ch. 2"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Uniqueness theorem licenses:",
+     "options": [
+      "verifying a guessed solution by equation and boundaries",
+      "ignoring boundaries",
+      "guessing any solution",
+      "nonlinear superposition of arbitrary solutions in general"
+     ],
+     "answerIndex": 0,
+     "explanation": "If it satisfies both, it is the solution.",
+     "sourceRefs": [
+      {
+       "id": "griffiths-electrodynamics",
+       "locator": "ch. 3"
+      }
+     ]
+    },
+    {
+     "q": "Image charge for grounded plane is:",
+     "options": [
+      "$-q$ mirrored",
+      "$+q$ same place",
+      "$+2q$ mirrored",
+      "zero"
+     ],
+     "answerIndex": 0,
+     "explanation": "Opposite mirrored charge makes plane an equipotential zero.",
+     "sourceRefs": [
+      {
+       "id": "jackson-electrodynamics",
+       "locator": "ch. 2"
+      }
+     ]
+    },
+    {
+     "q": "Neumann potential is determined:",
+     "options": [
+      "only at boundary surface points",
+      "up to additive constant",
+      "not at all",
+      "absolutely"
+     ],
+     "answerIndex": 1,
+     "explanation": "Normal derivative fixes differences, not offset.",
+     "sourceRefs": [
+      {
+       "id": "jackson-electrodynamics",
+       "locator": "ch. 6"
+      }
+     ]
+    },
+    {
+     "q": "Retarded Green's function is nonzero:",
+     "options": [
+      "before source acts",
+      "only at source",
+      "everywhere instantly after source acts",
+      "on future light cone"
+     ],
+     "answerIndex": 3,
+     "explanation": "Influence travels at $c$ from source event.",
+     "sourceRefs": [
+      {
+       "id": "griffiths-electrodynamics",
+       "locator": "ch. 3"
+      }
+     ]
+    },
+    {
+     "q": "Green's function symmetry expresses:",
+     "options": [
+      "energy loss",
+      "gauge invariance",
+      "charge conservation",
+      "reciprocity"
+     ],
+     "answerIndex": 3,
+     "explanation": "Source and observation points exchange symmetrically.",
+     "sourceRefs": [
+      {
+       "id": "jackson-electrodynamics",
+       "locator": "ch. 2"
+      }
+     ]
+    },
+    {
+     "q": "Superposition via Green's functions requires:",
+     "options": [
+      "vacuum only",
+      "nonlinearity",
+      "linearity",
+      "static fields only"
+     ],
+     "answerIndex": 2,
+     "explanation": "Integral construction relies on linear equations.",
+     "sourceRefs": [
+      {
+       "id": "jackson-electrodynamics",
+       "locator": "ch. 6"
+      }
+     ]
+    }
+   ],
+   "practice": [
+    {
+     "kind": "problem",
+     "title": "Sphere image force",
+     "prompt": "Charge $q$ at distance $d=2R$ from centre of grounded sphere radius $R$. Find image charge and position.",
+     "solution": "$q'=-qR/d=-q/2$ at $d'=R^2/d=R/2$ from centre.",
+     "rubric": "Correct scaling and inverse point.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "griffiths-electrodynamics",
+       "locator": "ch. 3"
+      }
+     ]
+    },
+    {
+     "kind": "derivation",
+     "title": "Reciprocity idea",
+     "prompt": "Explain in words why $G(\\mathbf{r},\\mathbf{r}')=G(\\mathbf{r}',\\mathbf{r})$ using Green's identity.",
+     "solution": "Apply Green's second identity to $G$ with two source points; boundary terms vanish for Dirichlet conditions and delta functions pick out the two values, proving equality.",
+     "rubric": "Mentions identity, boundary terms, delta sifting.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "jackson-electrodynamics",
+       "locator": "ch. 2"
+      }
+     ]
+    },
+    {
+     "kind": "simulation",
+     "title": "Plane potential grid",
+     "prompt": "Compute potential of charge plus image on a grid above a grounded plane and verify it vanishes on the plane.",
+     "solution": "Potential $\\propto1/R_+-1/R_-$; on plane $R_+=R_-$ so $\\phi=0$ everywhere there.",
+     "rubric": "Numerical check matches analytic boundary condition.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "jackson-electrodynamics",
+       "locator": "ch. 6"
+      }
+     ]
+    }
+   ],
+   "diagram": {
+    "kind": "plot",
+    "title": "Image charge potential",
+    "description": "Computed equipotentials for charge above grounded plane, showing zero potential on plane and field lines ending perpendicular to it.",
+    "spec": "Axes x,z in metres; contours of phi in volts, plane at z=0."
+   },
+   "codeExercise": {
+    "title": "Verify image boundary",
+    "prompt": "Check potential vanishes on plane for q at z=d, image -q at z=-d.",
+    "starter": "import math\ndef phi(x,z,d=0.1):\n    return 1/math.hypot(x,z-d)-1/math.hypot(x,z+d)\nprint([round(phi(x,0.0),12) for x in (-0.2,0.0,0.3)])",
+    "expected": "Prints zeros (within rounding) on the plane."
+   },
+   "sources": [
+    {
+     "id": "griffiths-electrodynamics",
+     "locator": "ch. 3"
+    },
+    {
+     "id": "jackson-electrodynamics",
+     "locator": "ch. 2"
+    },
+    {
+     "id": "jackson-electrodynamics",
+     "locator": "ch. 6"
+    }
+   ]
+  },
+  {
+   "id": "computational-electrodynamics-fdtd-fem-methods-validation",
+   "title": "Computational electrodynamics: FDTD/FEM methods & validation",
+   "entry": "Real devices have shapes no formula can handle, so engineers compute fields numerically on grids and meshes. Two dominant approaches step Maxwell's equations in time on a staggered grid, or solve frequency-domain equations on unstructured elements. This unit explains both, their stability and accuracy limits, and, most importantly, how to validate a simulation so its output deserves trust. Validation discipline is emphasized throughout this unit.",
+   "study": [
+    {
+     "heading": "Finite-difference time-domain method",
+     "body": "FDTD discretizes Maxwell's curl equations on a Yee grid where electric and magnetic components are offset by half a cell and half a time step, so centred differences give second-order accuracy and the discrete equations mimic charge conservation and wave propagation. A broadband pulse excites the structure once, and Fourier transforming recorded fields yields response over a frequency band. Absorbing boundary layers, especially perfectly matched layers, terminate open regions with minimal reflection. The method handles arbitrary materials, dispersion through auxiliary equations, and nonlinearities, at the cost of storing fields over a volume grid and resolving the smallest wavelength and feature with enough cells, typically ten to twenty per wavelength for acceptable phase error. Total-field scattered-field formulations inject incident waves cleanly into the grid.",
+     "equations": [
+      "\\mathbf{H}^{n+1/2}=\\mathbf{H}^{n-1/2}-\\frac{\\Delta t}{\\mu}\\nabla\\times\\mathbf{E}^n,\\quad \\mathbf{E}^{n+1}=\\mathbf{E}^n+\\frac{\\Delta t}{\\varepsilon}\\nabla\\times\\mathbf{H}^{n+1/2}"
+     ]
+    },
+    {
+     "heading": "Stability, dispersion, and resolution",
+     "body": "Explicit time stepping is stable only if the Courant condition holds: the time step must not let information cross more than about one cell per step, with the exact bound set by dimension and cell sizes. Numerical dispersion makes computed phase velocity depend on direction and resolution, so waves travel slightly slower and anisotropically on coarse grids; refining the grid reduces error quadratically for smooth problems. Staircasing approximates curved boundaries by steps unless subcell or conformal corrections are used, shifting resonances and scattering. Material interfaces, thin layers, and sharp corners concentrate fields and demand local refinement. Understanding these error mechanisms, rather than trusting default settings, separates simulation as measurement from simulation as picture generation. Mesh refinement studies reveal these errors before they contaminate conclusions.",
+     "equations": [
+      "c\\Delta t\\le\\left(\\frac{1}{\\Delta x^2}+\\frac{1}{\\Delta y^2}+\\frac{1}{\\Delta z^2}\\right)^{-1/2}\\ \\text{(Courant)}"
+     ]
+    },
+    {
+     "heading": "Finite-element method",
+     "body": "FEM divides the domain into elements, usually tetrahedra, and expands fields in basis functions that respect boundary conditions, turning Maxwell's equations into a large sparse linear system at each frequency. Edge elements, whose degrees of freedom are tangential field along element edges, enforce correct interface conditions and avoid spurious modes that plague nodal formulations. Unstructured meshes conform to curved geometry and refine locally where fields vary rapidly, giving high accuracy per unknown for resonant and guided structures. Costs include matrix assembly and solution, frequency-by-frequency repetition, and careful absorbing boundaries or port conditions. Eigenmode solvers extract cavity and waveguide modes directly. Commercial and open-source implementations differ in meshing and solvers, but the underlying variational formulation is common. Adaptive meshing concentrates elements where error indicators are largest.",
+     "equations": [
+      "\\nabla\\times\\left(\\mu^{-1}\\nabla\\times\\mathbf{E}\\right)-\\omega^2\\varepsilon\\mathbf{E}=-i\\omega\\mathbf{J}\\ \\text{(frequency domain)}"
+     ]
+    },
+    {
+     "heading": "Validation and verification",
+     "body": "Verification asks whether equations are solved correctly; validation asks whether the right equations and model were solved. Practice includes convergence studies refining mesh and time step until quantities of interest stabilize, comparison against analytic cases such as Mie scattering, cavity resonances, and transmission-line impedance, and cross-checks between independent methods like FDTD and FEM. Conservation checks, energy balance, reciprocity, and symmetry provide internal audits. Sensitivity analysis varies material parameters, geometry tolerances, and boundary placement to see whether conclusions survive. Reporting a simulation without resolution, domain size, boundary treatment, and convergence evidence is incomplete; a colourful field plot is not evidence. Safety-critical and design decisions require this discipline, especially where resonant amplification magnifies small modelling errors. Independent replication by another method is stronger than repeated runs of one code.",
+     "equations": [
+      "\\text{error}\\propto h^2\\ \\text{(second-order scheme, smooth solution)}"
+     ]
+    }
+   ],
+   "regime": "Numerical methods approximate continuum Maxwell theory; results are limited by resolution, boundary truncation, material data quality, and geometry fidelity. FDTD struggles with very high-Q resonances and multiscale structures; FEM struggles with broadband and strongly nonlinear problems. Neither replaces analytic understanding or measurement for validation.",
+   "workedExample": {
+    "prompt": "An FDTD grid has cubic cells $\\Delta x=1.00\\ \\mathrm{mm}$. Find the maximum stable time step in three dimensions.",
+    "solution": "Courant: $c\\Delta t\\le\\Delta x/\\sqrt3$, so $\\Delta t\\le0.00100/(\\sqrt3\\times3.00\\times10^8)=1.92\\times10^{-12}\\ \\mathrm{s}=1.92\\ \\mathrm{ps}$.",
+    "answer": "$\\Delta t_{\\max}=1.92\\ \\mathrm{ps}$."
+   },
+   "commonErrors": [
+    "Reporting field plots without convergence or resolution information.",
+    "Violating the Courant condition and interpreting instability as physics.",
+    "Using nodal elements for vector fields and accepting spurious modes."
+   ],
+   "cards": [
+    {
+     "q": "What is a Yee grid?",
+     "a": "Staggered grid offsetting $\\mathbf{E}$ and $\\mathbf{H}$ by half cell/step for centred curl differences.",
+     "sourceRefs": [
+      {
+       "id": "jackson-electrodynamics",
+       "locator": "ch. 8"
+      }
+     ]
+    },
+    {
+     "q": "Courant condition meaning?",
+     "a": "Time step limited so information crosses at most about one cell per step; required for explicit stability.",
+     "sourceRefs": [
+      {
+       "id": "griffiths-electrodynamics",
+       "locator": "ch. 9"
+      }
+     ]
+    },
+    {
+     "q": "Numerical dispersion effect?",
+     "a": "Computed phase velocity depends on resolution and direction, causing phase error on coarse grids.",
+     "sourceRefs": [
+      {
+       "id": "newman-computational-physics",
+       "locator": "ch. 6"
+      }
+     ]
+    },
+    {
+     "q": "Why edge elements in FEM?",
+     "a": "They enforce tangential continuity correctly and avoid spurious modes.",
+     "sourceRefs": [
+      {
+       "id": "jackson-electrodynamics",
+       "locator": "ch. 8"
+      }
+     ]
+    },
+    {
+     "q": "Verification vs validation?",
+     "a": "Verification: solving equations correctly. Validation: solving the right model for reality.",
+     "sourceRefs": [
+      {
+       "id": "griffiths-electrodynamics",
+       "locator": "ch. 9"
+      }
+     ]
+    },
+    {
+     "q": "Purpose of perfectly matched layers?",
+     "a": "Absorb outgoing waves at domain boundaries with minimal reflection.",
+     "sourceRefs": [
+      {
+       "id": "newman-computational-physics",
+       "locator": "ch. 6"
+      }
+     ]
+    },
+    {
+     "q": "Cells per wavelength guideline?",
+     "a": "Roughly ten to twenty for acceptable FDTD phase accuracy, more for high precision.",
+     "sourceRefs": [
+      {
+       "id": "jackson-electrodynamics",
+       "locator": "ch. 8"
+      }
+     ]
+    },
+    {
+     "q": "Name two analytic benchmarks.",
+     "a": "Mie scattering by sphere; rectangular cavity resonance; transmission-line impedance.",
+     "sourceRefs": [
+      {
+       "id": "griffiths-electrodynamics",
+       "locator": "ch. 9"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "FDTD stability requires:",
+     "options": [
+      "large time steps for accuracy",
+      "static fields",
+      "Courant condition",
+      "no boundaries"
+     ],
+     "answerIndex": 2,
+     "explanation": "Explicit stepping is conditionally stable.",
+     "sourceRefs": [
+      {
+       "id": "jackson-electrodynamics",
+       "locator": "ch. 8"
+      }
+     ]
+    },
+    {
+     "q": "Halving cell size in 3D FDTD increases work roughly by:",
+     "options": [
+      "4.00",
+      "16.0",
+      "8.00",
+      "2.00 in general"
+     ],
+     "answerIndex": 1,
+     "explanation": "Eight times cells and twice time steps give factor sixteen.",
+     "sourceRefs": [
+      {
+       "id": "griffiths-electrodynamics",
+       "locator": "ch. 9"
+      }
+     ]
+    },
+    {
+     "q": "FEM edge elements primarily prevent:",
+     "options": [
+      "matrix solution",
+      "spurious modes",
+      "meshing",
+      "frequency sweeps"
+     ],
+     "answerIndex": 1,
+     "explanation": "Correct tangential representation removes nonphysical solutions.",
+     "sourceRefs": [
+      {
+       "id": "newman-computational-physics",
+       "locator": "ch. 6"
+      }
+     ]
+    },
+    {
+     "q": "A convergence study varies:",
+     "options": [
+      "colours",
+      "units",
+      "file format and plot colours",
+      "mesh/time resolution"
+     ],
+     "answerIndex": 3,
+     "explanation": "Quantities must stabilize under refinement.",
+     "sourceRefs": [
+      {
+       "id": "jackson-electrodynamics",
+       "locator": "ch. 8"
+      }
+     ]
+    },
+    {
+     "q": "Perfectly matched layers are used to:",
+     "options": [
+      "match loads",
+      "store energy",
+      "absorb outgoing waves",
+      "amplify fields near boundaries"
+     ],
+     "answerIndex": 2,
+     "explanation": "They terminate open domains with low reflection.",
+     "sourceRefs": [
+      {
+       "id": "griffiths-electrodynamics",
+       "locator": "ch. 9"
+      }
+     ]
+    },
+    {
+     "q": "Broadband response from one run suits:",
+     "options": [
+      "FDTD pulse excitation",
+      "single-frequency FEM solution only",
+      "eigenmode only",
+      "static solver"
+     ],
+     "answerIndex": 0,
+     "explanation": "Fourier transform of time response gives spectrum.",
+     "sourceRefs": [
+      {
+       "id": "newman-computational-physics",
+       "locator": "ch. 6"
+      }
+     ]
+    }
+   ],
+   "practice": [
+    {
+     "kind": "simulation",
+     "title": "Courant and resolution",
+     "prompt": "For $10.0\\ \\mathrm{GHz}$ in vacuum, choose cell size for 20 cells per wavelength and max 3D time step.",
+     "solution": "$\\lambda=30.0\\ \\mathrm{mm}$, $\\Delta x=1.50\\ \\mathrm{mm}$; $\\Delta t\\le\\Delta x/(\\sqrt3 c)=2.89\\ \\mathrm{ps}$.",
+     "rubric": "Links wavelength, resolution, stability.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "jackson-electrodynamics",
+       "locator": "ch. 8"
+      }
+     ]
+    },
+    {
+     "kind": "data",
+     "title": "Convergence table",
+     "prompt": "A resonance computes as $10.20$, $10.08$, $10.02\\ \\mathrm{GHz}$ on successive halvings. Estimate converged value and error of finest.",
+     "solution": "Differences shrink by about factor four, second-order; extrapolated limit near $10.00\\ \\mathrm{GHz}$, finest error about $0.02\\ \\mathrm{GHz}$.",
+     "rubric": "Uses ratio of differences, not just last value.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "griffiths-electrodynamics",
+       "locator": "ch. 9"
+      }
+     ]
+    },
+    {
+     "kind": "problem",
+     "title": "Method choice",
+     "prompt": "Choose FDTD or FEM for (a) broadband antenna pulse response, (b) high-Q cavity mode in curved geometry. Justify.",
+     "solution": "(a) FDTD: one pulse gives spectrum. (b) FEM eigenmode: conformal mesh and direct mode extraction suit high-Q resonance.",
+     "rubric": "Matches method strengths to problem.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "newman-computational-physics",
+       "locator": "ch. 6"
+      }
+     ]
+    }
+   ],
+   "diagram": {
+    "kind": "none",
+    "title": "No diagram",
+    "description": "Computational methods unit; validation plots are produced in practice exercises.",
+    "spec": "No computed diagram."
+   },
+   "codeExercise": {
+    "title": "Courant limit",
+    "prompt": "Compute max FDTD time step for 1 mm cubic cells.",
+    "starter": "import math\nc=3.00e8; dx=1e-3\nprint(f'{dx/(math.sqrt(3)*c)*1e12:.2f} ps')",
+    "expected": "Prints 1.92 ps."
+   },
+   "sources": [
+    {
+     "id": "jackson-electrodynamics",
+     "locator": "ch. 8"
+    },
+    {
+     "id": "griffiths-electrodynamics",
+     "locator": "ch. 9"
+    },
+    {
+     "id": "newman-computational-physics",
+     "locator": "ch. 6"
+    }
+   ]
+  }
+ ]
+}
