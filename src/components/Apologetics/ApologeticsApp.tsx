@@ -1,5 +1,7 @@
 'use client'
 
+
+
 import Link from 'next/link'
 import {
   useCallback,
@@ -48,6 +50,19 @@ import {
   gradeCardSm2,
   introducedTodayKey,
 } from '@/lib/study/polish-logic'
+const SOURCE_KIND_LABELS: Record<string, string> = {
+  'academic-book': 'academic book',
+  'primary-text': 'primary text',
+  'trade-book': 'trade book',
+  'popular-book': 'popular book',
+  paper: 'journal article',
+  preprint: 'preprint',
+  university: 'university source',
+  'official-doc': 'official document',
+  reference: 'reference work',
+  scripture: 'Scripture',
+}
+
 
 /**
  * Apologetics client surfaces: home, argument-shaped unit reading,
@@ -191,14 +206,6 @@ function unitStatus(
 
 /* ------------------------------- Home ------------------------------- */
 
-function AiDisclosure() {
-  return (
-    <p className="apologetics-meta">
-      AI-drafted under stated criteria.
-    </p>
-  )
-}
-
 export function ApologeticsHome({ homeHref }: { homeHref: string }) {
   const { ctx, error } = useApologeticsState()
   const [now] = useState(() => Date.now())
@@ -247,12 +254,9 @@ export function ApologeticsHome({ homeHref }: { homeHref: string }) {
           only to save your place.
         </p>
         <p className="apologetics-meta">
-          Disclosure: AI-drafted under stated criteria. The stated criteria were to aim for vetted
-          sources, state objections at full strength, and make no
-          claim stronger than its evidence. The site owner can
-          overrule any of it. Where we land is said in plain words,
-          so check the Scripture references and sources given and
-          weigh it yourself.
+          Where we land is said in plain words, so check the
+          Scripture references and sources given and weigh it
+          yourself.
         </p>
         <SyncNotice error={error} />
       </header>
@@ -365,8 +369,7 @@ export function ApologeticsHome({ homeHref }: { homeHref: string }) {
         topics · {totalCards} flashcards · {totalQuiz} quiz questions ·{' '}
         {totalPrompts} practice prompts · {done}/{APOLOGETICS_UNITS.length}{' '}
         topics completed. Teaching sections include Scripture
-        references and sources for further checking. AI-drafted
-        under stated criteria.
+        references and sources for further checking.
       </p>
     </main>
   )
@@ -540,7 +543,6 @@ export function ApologeticsUnitPage({
         <p className="apologetics-question-line">{unit.question}</p>
         <p>{unit.summary}</p>
         <p className="apologetics-meta">
-          AI-drafted under stated criteria.
           Confidence here is stated in plain words, with gentleness
           and respect, and honest limits where the evidence runs out.
         </p>
@@ -652,7 +654,7 @@ export function ApologeticsUnitPage({
               <a href={source.url} target="_blank" rel="noreferrer">
                 {source.title}
               </a>{' '}
-              <span className="apologetics-meta">({source.kind})</span>
+              <span className="apologetics-meta">({SOURCE_KIND_LABELS[source.kind] ?? source.kind.replace(/-/g, ' ')})</span>
               <p>{source.note}</p>
             </li>
           ))}
@@ -882,7 +884,6 @@ export function ApologeticsCards({
         the plain takeaway; the rest go deeper. Say your answer out
         loud before you reveal it.
       </p>
-      <AiDisclosure />
       <p className="apologetics-meta">
         Progress note: {gradedInUnit}/{unit.cards.length} cards seen ·
         cards you find hard come back sooner ·{' '}
@@ -953,8 +954,7 @@ export function ApologeticsObjectionFinder({
           first answer in three sentences, then links to the topic
           behind it, short version first.
         </p>
-        <AiDisclosure />
-        <p className="apologetics-meta" role="status">
+          <p className="apologetics-meta" role="status">
           {results.length} of {index.length} objections ·{' '}
           {APOLOGETICS_UNITS.length} units · {settings.length} settings
         </p>
@@ -1077,7 +1077,6 @@ export function ApologeticsReview({ homeHref }: { homeHref: string }) {
         conversation. Cards you find hard return sooner; easy ones
         wait longer.
       </p>
-      <AiDisclosure />
       <SyncNotice error={error} />
       {!ctx || !review ? (
         <p className="apologetics-meta" role="status">
@@ -1238,7 +1237,6 @@ export function ApologeticsQuiz({
         what we can say with confidence and what we should not
         claim.
       </p>
-      <AiDisclosure />
       <SyncNotice error={error} />
       {finished ? (
         <article className="apologetics-card">
@@ -1377,7 +1375,6 @@ export function ApologeticsPractice({
         limits, and an answer that points to Christ himself — not
         merely a point won.
       </p>
-      <AiDisclosure />
       <SyncNotice error={error} />
       {!ctx ? (
         <p className="apologetics-meta" role="status">
@@ -1461,7 +1458,6 @@ export function ApologeticsPromptPage({
           )}
         </span>
       </nav>
-      <AiDisclosure />
       <SyncNotice error={error} />
       {!ctx ? (
         <p className="apologetics-meta" role="status">

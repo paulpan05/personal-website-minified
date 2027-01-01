@@ -239,7 +239,13 @@ export function SignInForm({
 }: {
   turnstileSiteKey: string | null
   googleEnabled?: boolean
-  surface?: 'study' | 'cooking' | 'etch' | 'apologetics' | 'literature'
+  surface?:
+    | 'study'
+    | 'cooking'
+    | 'etch'
+    | 'apologetics'
+    | 'math'
+    | 'literature'
   /** Same-site path to land on after sign-in (validated server-side). */
   next?: string
 }) {
@@ -391,7 +397,13 @@ export function SignUpForm({
 }: {
   turnstileSiteKey: string | null
   googleEnabled?: boolean
-  surface?: 'study' | 'cooking' | 'etch' | 'apologetics' | 'literature'
+  surface?:
+    | 'study'
+    | 'cooking'
+    | 'etch'
+    | 'apologetics'
+    | 'math'
+    | 'literature'
   next?: string
 }) {
   const [name, setName] = useState('')
@@ -681,7 +693,13 @@ interface SessionUser {
 export function AccountPanel({
   surface = 'study',
 }: {
-  surface?: 'study' | 'cooking' | 'etch' | 'apologetics' | 'literature'
+  surface?:
+    | 'study'
+    | 'cooking'
+    | 'etch'
+    | 'apologetics'
+    | 'math'
+    | 'literature'
 } = {}) {
   const router = useRouter()
   const [user, setUser] = useState<SessionUser | null | undefined>(undefined)

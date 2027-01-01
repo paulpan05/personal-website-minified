@@ -1,8 +1,10 @@
 import { parseApologeticsLectureKey } from '@/lib/apologetics/lecture'
 import { parseLiteratureLectureKey } from '@/lib/literature/lecture'
+import { parseMathLectureKey } from '@/lib/math/lecture'
 import {
   apologeticsApiHostBlock,
   literatureApiHostBlock,
+  mathApiHostBlock,
   studyApiHostBlock,
 } from '@/lib/study/host-guard'
 import {
@@ -20,6 +22,7 @@ export const dynamic = 'force-dynamic'
  * GET /api/media-token?scope=library:<family>:<language>
  * GET /api/media-token?scope=gpu-platform:<family>:<platform>
  * GET /api/media-token?scope=apologetics:<unit>  (apologetics hosts)
+ * GET /api/media-token?scope=math:<section>:<unit>  (math hosts)
  *
  * Not auth-gated: signed-out users consume content; the token only
  * stops permanent hotlinking of direct media URLs. Cheap per-IP
@@ -64,7 +67,9 @@ function scopeDir(scope: string): string | null {
   if (parts.length !== 3) return null
   const [kind, a, b] = parts
   const parsed =
-    kind === 'lecture'
+    kind === 'math'
+      ? parseMathLectureKey(a, b, 'short.mp4')
+      : kind === 'lecture'
       ? parseLectureKey(a, b, 'short.mp4')
       : kind === 'library'
         ? parseLibraryKey(a, b, 'short.mp4')
@@ -81,6 +86,8 @@ export async function GET(request: Request): Promise<Response> {
   // study media tokens only on study hosts. Dev/preview serves both.
   const block = scope.startsWith('apologetics:')
     ? apologeticsApiHostBlock(request)
+    : scope.startsWith('math:')
+      ? mathApiHostBlock(request)
     : scope.startsWith('literature:')
       ? literatureApiHostBlock(request)
       : studyApiHostBlock(request)

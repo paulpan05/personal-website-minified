@@ -10,6 +10,7 @@ import { surfaceNotFoundMetadata } from '@/components/NotFound/SurfaceNotFound'
 import {
   etchHomeHref,
   isEtchServingHost,
+  isMathHost,
   isWritingHost,
 } from '@/lib/study/hosts'
 
@@ -22,6 +23,14 @@ export async function generateMetadata({
 }): Promise<Metadata> {
   const { topic: slug } = await params
   const host = (await headers()).get('host') ?? ''
+  if (isMathHost(host)) {
+    const { findMathSection } = await import('@/lib/math/registry')
+    const { mathSectionMetadata } = await import('@/lib/math/page-meta')
+    const section = findMathSection(slug)
+    return section
+      ? mathSectionMetadata(section)
+      : surfaceNotFoundMetadata(host)
+  }
   if (isEtchServingHost(host)) {
     const track = findTrack(slug)
     const title = track ? `${track.title} · Etch` : 'Etch'
@@ -63,6 +72,13 @@ export default async function Page({
 }) {
   const { topic: slug } = await params
   const host = (await headers()).get('host') ?? ''
+  if (isMathHost(host)) {
+    const { findMathSection } = await import('@/lib/math/registry')
+    const { MathSectionPage } = await import('@/components/Math/MathApp')
+    const section = findMathSection(slug)
+    if (!section) notFound()
+    return <MathSectionPage section={section} basePath="" />
+  }
   if (isEtchServingHost(host)) {
     const track = findTrack(slug)
     if (!track) notFound()

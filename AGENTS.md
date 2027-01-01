@@ -372,6 +372,29 @@ Workers via OpenNext. Canonical origin:
   research via cloud browser, owner logs in himself if auth
   blocks; no paid keys, no signups by Muse. Full detail:
   `docs/travel.md`.
+
+## Math
+
+- Math at math.paulpan.net + math.panpaul.com root (hub `/`,
+  sections `/<section>`, units `/<section>/<unit>`; previews
+  `/math`, `/math/<section>`, `/math/<section>/<unit>`); other
+  hosts 404 those paths, math hosts 404 other apps' paths.
+  Public signed-out, noindex, sign-in only for progress
+  (assessment key `math`, surface-scoped `/api/state`). Content
+  is JSON in `src/lib/math/content/` merged by
+  `src/lib/math/registry.ts` (counts/plans/paths derived);
+  `$...$`/`$$...$$` TeX renders server-side via KaTeX strict
+  htmlAndMathml (unsupported command = gate failure, never raw
+  TeX); diagrams computed from data (plot/geometry/tree/table/
+  flow, unknown shape fails `tests/math.spec.ts` gates:
+  citations, quiz cueing, KaTeX strict, absence). Lectures:
+  R2 `math/<section>/<unit>/` short+deep, token scope
+  `math:<section>:<unit>`, `/api/math-lecture/...`, metadata
+  sidecars aggregated on math hosts; player only when metadata
+  exists. Shared auth serves on math hosts; Google SSO own
+  project (`MATH_GOOGLE_*`, inert until both set). Sites Hub +
+  footer domain-paired, no main-nav entry. Detail:
+  `docs/math.md`.
 ## Literature
 
 - Literature at literature.paulpan.net + literature.panpaul.com
