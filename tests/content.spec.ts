@@ -22,6 +22,7 @@ import {
 	validateRegistry,
 } from "../src/lib/study/citations";
 import { citationGroups } from "../src/lib/study/citation-groups";
+import { HISTORY_QUIZ } from "../src/lib/history/content";
 import {
 	CARDS as LEADERSHIP_CARDS,
 	PRACTICE as LEADERSHIP_PRACTICE,
@@ -1108,6 +1109,7 @@ test("quiz banks carry no length/wording answer cue (F-38/F-39)", () => {
 		"agentic-platforms": PLATFORM_QUIZ,
 		library: LIBRARY_QUIZ,
 		"gpu-platforms": GPU_PLATFORM_QUIZ,
+		history: HISTORY_QUIZ,
 	};
 	const errors = Object.entries(banks).flatMap(([name, bank]) => [
 		...quizCueErrors(name, bank),

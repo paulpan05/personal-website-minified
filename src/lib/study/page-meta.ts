@@ -117,7 +117,7 @@ export function socialMetadata({
 
 /** PWA manifest for a shared auth/privacy surface. */
 export function surfaceManifest(surface: string): string {
-  return '/manifest.webmanifest'
+  return surface === 'history' ? '/manifest-history.json' : '/manifest.webmanifest'
 }
 
 /**

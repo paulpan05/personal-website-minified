@@ -1,0 +1,145 @@
+@use 'tokens' as *;
+
+// History (history.* hosts): college world-history sections and
+// units. Flat bordered cards, tokens only, phone-width safe:
+// tables scroll inside their wrapper, long words wrap anywhere.
+.history-home,
+.history-page,
+.history-module {
+  width: min(100%, calc(64rem + 2 * #{$gutter}));
+  margin-inline: auto;
+  padding: $section-gap $gutter 3rem;
+  overflow-wrap: anywhere;
+
+  button,
+  select,
+  textarea {
+    font: inherit;
+  }
+
+  button {
+    cursor: pointer;
+    border: 1px solid $border;
+    border-radius: $pill;
+    background: $surface;
+    color: $text;
+    padding: 0.4rem 0.9rem;
+  }
+
+  button:disabled {
+    cursor: default;
+    opacity: 0.5;
+  }
+}
+
+.history-eyebrow,
+.history-meta {
+  font-family: $font-meta;
+  color: $dim;
+  font-size: 0.85rem;
+}
+
+.history-question {
+  font-size: 1.15rem;
+  max-width: 72ch;
+}
+
+.history-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr));
+  gap: $gutter;
+}
+
+.history-card,
+.history-flashcard,
+.history-quiz-item,
+.history-lecture {
+  border: 1px solid $border;
+  border-radius: $radius;
+  background: $surface;
+  padding: $card-pad;
+  margin-bottom: $gutter;
+  min-width: 0;
+}
+
+.history-table-wrap {
+  overflow-x: auto;
+  max-width: 100%;
+}
+
+.history-table {
+  border-collapse: collapse;
+  width: 100%;
+
+  th,
+  td {
+    border: 1px solid $border;
+    padding: 0.5rem;
+    text-align: left;
+    vertical-align: top;
+  }
+
+  td[data-value='yes'] {
+    background: $teal-bg;
+  }
+
+  td[data-value='partial'],
+  td[data-value='varies'] {
+    background: $amber-bg;
+  }
+}
+
+.history-controls,
+.history-lecture-controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  align-items: center;
+  margin-top: 0.75rem;
+}
+
+.history-quiz-option {
+  display: block;
+  margin: 0.4rem 0;
+}
+
+.history-answer {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  box-sizing: border-box;
+  margin: 0.4rem 0 $gutter;
+  border: 1px solid $border;
+  border-radius: $radius-sm;
+  background: $bg;
+  color: $text;
+  padding: 0.6rem;
+}
+
+.history-lecture video {
+  width: 100%;
+  max-width: 100%;
+  border-radius: $radius-sm;
+}
+
+.history-chapters {
+  margin: 0.5rem 0;
+  padding-left: 1.25rem;
+}
+
+.history-page input { font: inherit; max-width: 100%; box-sizing: border-box; }
+.history-map, .history-timeline { margin-bottom: $gutter; min-width: 0; }
+.history-map-svg { width: 100%; max-width: 100%; height: auto; border: 1px solid $border; border-radius: $radius; background: $surface; }
+.history-map-point { fill: $text; }
+.history-map-approximate { fill: none; stroke: $text; stroke-dasharray: 1 1; }
+.history-map-contested { fill: $amber-bg; stroke: $text; }
+.history-map-route { stroke: $dim; stroke-dasharray: 2 2; }
+.history-map-label { font-size: 3px; fill: $text; }
+.history-timeline ol { padding-left: 1.25rem; }
+.history-timeline-date { font-family: $font-meta; color: $dim; }
+.history-quiz-options { display: grid; gap: 0.4rem; }
+.history-quiz-option.correct { border-color: $teal-bg; font-weight: 700; }
+.history-quiz-option.wrong { opacity: 0.65; }
+.history-alert { border: 1px solid $border; border-radius: $radius-sm; padding: 0.6rem; }
+.history-schedule { padding-left: 1.25rem; overflow-wrap: anywhere; }
+@media (max-width: 480px) { .history-grid { grid-template-columns: minmax(0, 1fr); } .history-controls { align-items: stretch; } }

@@ -7,6 +7,7 @@ import {
   isCookingServingHost,
   isDevServingHost,
   isEtchServingHost,
+  isHistoryServingHost,
   isMathServingHost,
   isLiteratureServingHost,
   isStudyServingHost,
@@ -77,6 +78,18 @@ export function apologeticsApiHostBlock(
   request: Request,
 ): Response | null {
   return apiHostBlock(request, isApologeticsServingHost)
+}
+
+/** 404 history pages on non-history hosts. */
+export async function assertHistoryHost(): Promise<void> {
+  if (!isHistoryServingHost(await requestHost())) notFound()
+}
+
+/** 404 response for history APIs on other hosts, else null. */
+export function historyApiHostBlock(
+  request: Request,
+): Response | null {
+  return apiHostBlock(request, isHistoryServingHost)
 }
 
 /** 404 literature pages on non-literature hosts. */

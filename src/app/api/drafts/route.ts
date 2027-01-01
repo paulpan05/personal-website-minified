@@ -1,6 +1,7 @@
 import { handleDraftGet, handleDraftPost } from '@/lib/study/drafts-handler'
 import {
   isApologeticsServingHost,
+  isHistoryServingHost,
   isMathServingHost,
   isStudyServingHost,
 } from '@/lib/study/hosts'
@@ -17,6 +18,7 @@ function hostBlock(request: Request): Response | null {
   return (
     isStudyServingHost(host) ||
     isApologeticsServingHost(host) ||
+    isHistoryServingHost(host) ||
     isMathServingHost(host)
   )
     ? null

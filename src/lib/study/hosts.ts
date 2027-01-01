@@ -21,6 +21,10 @@ export const APOLOGETICS_HOSTS = [
 	"apologetics.paulpan.net",
 	"apologetics.panpaul.com",
 ] as const;
+export const HISTORY_HOSTS = [
+	"history.paulpan.net",
+	"history.panpaul.com",
+] as const;
 export const LITERATURE_HOSTS = [
 	"literature.paulpan.net",
 	"literature.panpaul.com",
@@ -41,6 +45,7 @@ export const CANONICAL_WRITING_ORIGIN = "https://writing.paulpan.net";
 export const CANONICAL_APOLOGETICS_ORIGIN =
 	"https://apologetics.paulpan.net";
 export const CANONICAL_TRAVEL_ORIGIN = "https://travel.paulpan.net";
+export const CANONICAL_HISTORY_ORIGIN = "https://history.paulpan.net";
 export const CANONICAL_MATH_ORIGIN = "https://math.paulpan.net";
 export const CANONICAL_LITERATURE_ORIGIN = "https://literature.paulpan.net";
 export const CANONICAL_ART_ORIGIN = "https://art.paulpan.net";
@@ -87,6 +92,16 @@ export function apologeticsHostForMainHost(host: string): string | null {
 		return "apologetics.paulpan.net";
 	if (h === "panpaul.com" || h === "www.panpaul.com")
 		return "apologetics.panpaul.com";
+	return null;
+}
+
+/** History subdomain paired with a main host. */
+export function historyHostForMainHost(host: string): string | null {
+	const h = bareHost(host);
+	if (h === "paulpan.net" || h === "www.paulpan.net")
+		return "history.paulpan.net";
+	if (h === "panpaul.com" || h === "www.panpaul.com")
+		return "history.panpaul.com";
 	return null;
 }
 
@@ -141,6 +156,8 @@ export interface MainSite {
 	writingHref: string;
 	/** Apologetics origin paired with that domain. */
 	apologeticsHref: string;
+	/** History origin paired with that domain. */
+	historyHref: string;
 	/** Math origin paired with that domain. */
 	mathHref: string;
 	/** Literature origin paired with that domain. */
@@ -168,6 +185,7 @@ export function mainSiteForHost(host: string): MainSite {
 		h === "etch.panpaul.com" ||
 		h === "writing.panpaul.com" ||
 		h === "apologetics.panpaul.com" ||
+		h === "history.panpaul.com" ||
 		h === "travel.panpaul.com" ||
 		h === "math.panpaul.com" ||
 		h === "literature.panpaul.com" ||
@@ -181,6 +199,7 @@ export function mainSiteForHost(host: string): MainSite {
 		etchHref: `https://etch.${domain}`,
 		writingHref: `https://writing.${domain}`,
 		apologeticsHref: `https://apologetics.${domain}`,
+		historyHref: `https://history.${domain}`,
 		mathHref: `https://math.${domain}`,
 		literatureHref: `https://literature.${domain}`,
 		artHref: `https://art.${domain}`,
@@ -206,6 +225,10 @@ export function isWritingHost(host: string): boolean {
 
 export function isApologeticsHost(host: string): boolean {
 	return (APOLOGETICS_HOSTS as readonly string[]).includes(bareHost(host));
+}
+
+export function isHistoryHost(host: string): boolean {
+	return (HISTORY_HOSTS as readonly string[]).includes(bareHost(host));
 }
 
 export function isLiteratureHost(host: string): boolean {
@@ -317,6 +340,17 @@ export function isApologeticsServingHost(host: string): boolean {
 }
 
 /**
+ * Hosts allowed to serve history pages/APIs: the history
+ * subdomains, plus local dev and Workers preview aliases. Main,
+ * study, cooking, etch, and apologetics hosts get 404. Code is
+ * inert until the history custom domains are added at rollout.
+ */
+export function isHistoryServingHost(host: string): boolean {
+	const h = bareHost(host);
+	return isHistoryHost(h) || isDevServingHost(h);
+}
+
+/**
  * Hosts allowed to serve Math pages/APIs: the math subdomains,
  * plus local dev and Workers preview aliases (preview routes live
  * under /math/* there). Main, study, cooking, etch, writing, and
@@ -351,6 +385,7 @@ export function isAuthServingHost(host: string): boolean {
 		isCookingHost(h) ||
 		isEtchHost(h) ||
 		isApologeticsHost(h) ||
+		isHistoryHost(h) ||
 		isMathHost(h) ||
 		isLiteratureHost(h) ||
 		isArtHost(h) ||
@@ -361,11 +396,12 @@ export function isAuthServingHost(host: string): boolean {
 /** Which app a host belongs to, for host-aware copy/metadata. */
 export function surfaceForHost(
 	host: string,
-): "study" | "cooking" | "etch" | "apologetics" | "math" | "literature" | "art" | null {
+): "study" | "cooking" | "etch" | "apologetics" | "history" | "math" | "literature" | "art" | null {
 	if (isMathHost(host)) return "math";
 	if (isCookingHost(host)) return "cooking";
 	if (isEtchHost(host)) return "etch";
 	if (isApologeticsHost(host)) return "apologetics";
+	if (isHistoryHost(host)) return "history";
 	if (isLiteratureHost(host)) return "literature";
 	if (isArtHost(host)) return "art";
 	if (isStudyHost(host)) return "study";
@@ -434,6 +470,21 @@ export const APOLOGETICS_PREVIEW_HOME_ROUTE = "/apologetics";
  */
 export function apologeticsHomeHref(host: string): string {
 	return isApologeticsHost(host) ? "/" : APOLOGETICS_PREVIEW_HOME_ROUTE;
+}
+
+/**
+ * History home route on dev/preview hosts, where `/` is the
+ * personal homepage. Real hosts never serve it: history hosts
+ * have home at `/`, other real hosts 404 it like every other
+ * history route. Module routes live under /history/* on every
+ * serving host (static segment, no Etch dynamic-route collision).
+ */
+export const HISTORY_PREVIEW_HOME_ROUTE = "/history";
+
+/** History home href for a request host: `/` on history hosts,
+ * the preview home route on localhost/Workers previews. */
+export function historyHomeHref(host: string): string {
+	return isHistoryHost(host) ? "/" : HISTORY_PREVIEW_HOME_ROUTE;
 }
 
 /**
