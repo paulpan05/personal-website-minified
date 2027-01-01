@@ -8,6 +8,10 @@
 	// uncompressed limit at the History launch (67.4 MB); minified
 	// it is ~61 MB. Keep until content moves out of the bundle.
 	"minify": true,
+	// Sourcemaps exceed Cloudflare's 60 MiB encoded limit
+	// (79,976 KiB received, code 10021) and block every deploy;
+	// do not upload them.
+	"upload_source_maps": false,
 	"compatibility_flags": [
 		"nodejs_compat",
 		"global_fetch_strictly_public"
@@ -20,48 +24,32 @@
 	// Google client IDs are not secret and may live in vars.
 	"keep_vars": true,
 	"vars": {
-		// Per-surface Google OAuth client IDs (each surface's own
-		// Google Cloud project; client secrets are dashboard
-		// secrets). Per-surface selection: src/lib/study/auth.ts.
-		"COOKING_GOOGLE_CLIENT_ID": "830424649655-57o4h68g081g64bv7eq77822fh27r9ff.apps.googleusercontent.com",
-		"ETCH_GOOGLE_CLIENT_ID": "543804312073-js7b43ui34hpnui5fvuh911qa1vtdjag.apps.googleusercontent.com",
+		// Per-surface Google OAuth client IDs mirrored from the
+		// dashboard (each surface's own Google Cloud project;
+		// client secrets are dashboard secrets, never here).
+		// Client IDs are not secret. Mirroring prevents deploys
+		// from wiping/emptying dashboard vars; keep_vars above
+		// covers anything added dashboard-first later.
 		"APOLOGETICS_GOOGLE_CLIENT_ID": "1084910595152-j0grf1v82jte9i57pko6ededchseo02d.apps.googleusercontent.com",
-		// Geography: own Google Cloud project, not created yet.
-		// Empty client ID + no dashboard secret = Google SSO inert
-		// on geography hosts (email/password still works). Fill in
-		// after the owner creates the Geography project/consent and
-		// registers both geography callback URIs there — never add
-		// geography URIs to another surface's project.
-		"GEOGRAPHY_GOOGLE_CLIENT_ID": "",
-		// Biology Google project not created yet: empty = inert
-		// (no provider/button) until its own console setup exists.
-		"BIOLOGY_GOOGLE_CLIENT_ID": "",
-		// Faith Tech own Google project: FAITHTECH_GOOGLE_CLIENT_ID/SECRET
-		// intentionally unset (inert) until its console setup exists.
-		// Earth & Astronomy has its own Google Cloud project (not yet
-		// created): empty placeholder keeps Google SSO inert there
-		// until the real client ID lands here and the client secret
-		// is set as a dashboard-only Worker secret
-		// (EARTH_ASTRONOMY_GOOGLE_CLIENT_SECRET).
-		"EARTH_ASTRONOMY_GOOGLE_CLIENT_ID": "",
-		// Physics has its own Google Cloud project (not yet created):
-		// empty placeholder keeps Google SSO inert there until the
-		// real client ID lands here and the client secret is set as
-		// a dashboard-only Worker secret
-		// (PHYSICS_GOOGLE_CLIENT_SECRET); never add physics URIs to
-		// another surface's project.
-		"PHYSICS_GOOGLE_CLIENT_ID": "",
-		// Economics & Finance: ECON_GOOGLE_CLIENT_ID lands here once
-		// the owner creates its separate Google Cloud project
-		// (secret dashboard-only); SSO inert until both are set.
-		// Travel portal auth provider selector (src/lib/travel/auth.ts).
-		// Access team domain + AUD tag are not secret; pinned here
-		// (like the Google client IDs above) so deploys stay in sync
-		// with the dashboard vars set when the Access app went live
-		// Dec 26, 2026. Single Access app covers both travel hosts.
-		"TRAVEL_AUTH_PROVIDER": "access",
+		"ART_GOOGLE_CLIENT_ID": "1009395662102-9jsscei34b3ceju1f4od92c57q77sc9t.apps.googleusercontent.com",
+		"BIOLOGY_GOOGLE_CLIENT_ID": "840290238342-cb06vsp12m1vql7vgfi8brfpftffc595.apps.googleusercontent.com",
 		"CF_ACCESS_TEAM_DOMAIN": "https://paulpan.cloudflareaccess.com",
-		"TRAVEL_ACCESS_AUDS": "ba3759a50498bfffd0dd21520e52b211b275c9eecb9c9112db3a68d242e6b00a"
+		"CHEMISTRY_GOOGLE_CLIENT_ID": "1025883478679-bts5n0drkjo1itiaiv526ke1pdmen38m.apps.googleusercontent.com",
+		"COOKING_GOOGLE_CLIENT_ID": "830424649655-57o4h68g081g64bv7eq77822fh27r9ff.apps.googleusercontent.com",
+		"EARTH_ASTRONOMY_GOOGLE_CLIENT_ID": "368019525512-4n7ki3uv1hp77a6830elh886b9a93b11.apps.googleusercontent.com",
+		"ECONOMICS_GOOGLE_CLIENT_ID": "431812823578-jsic050qf6k6u6p76cvr3fut7pcpfccj.apps.googleusercontent.com",
+		"ETCH_GOOGLE_CLIENT_ID": "543804312073-js7b43ui34hpnui5fvuh911qa1vtdjag.apps.googleusercontent.com",
+		"FAITHTECH_GOOGLE_CLIENT_ID": "234916853476-usvql5dabttvd8h225hpebl4ij0isnh5.apps.googleusercontent.com",
+		"GEOGRAPHY_GOOGLE_CLIENT_ID": "72214122099-au7go6fuqal5r4k5s9qdhe508e17ij80.apps.googleusercontent.com",
+		"HISTORY_GOOGLE_CLIENT_ID": "964782412660-1pvfrc9n5tpqogf1kd7r3j0hr0gp9fto.apps.googleusercontent.com",
+		"LANGUAGE_GOOGLE_CLIENT_ID": "2484385216-g3q1qvqjf37frg9ksicfqot5tmhameok.apps.googleusercontent.com",
+		"LITERATURE_GOOGLE_CLIENT_ID": "242831986823-0u9jp3hnfih55ordce82dp8gra7lbgl6.apps.googleusercontent.com",
+		"MATH_GOOGLE_CLIENT_ID": "1013352433453-p7j92c5q8j7jb3meidoai82p3n07ujvk.apps.googleusercontent.com",
+		"PHILOSOPHY_GOOGLE_CLIENT_ID": "607827040794-19fi4dt4bqtqfdqdkeqr50r37jtrubce.apps.googleusercontent.com",
+		"PHYSICS_GOOGLE_CLIENT_ID": "49640734106-mtjfgkqvt4e232up17ok43vuc63rt3fv.apps.googleusercontent.com",
+		"PRACTICAL_LIFE_GOOGLE_CLIENT_ID": "416487010042-hmeb96g8qbi3i05d3pqvgfkcp4e6mi3u.apps.googleusercontent.com",
+		"TRAVEL_ACCESS_AUDS": "ba3759a50498bfffd0dd21520e52b211b275c9eecb9c9112db3a68d242e6b00a",
+		"TRAVEL_AUTH_PROVIDER": "access"
 	},
 	"assets": {
 		"binding": "ASSETS",
