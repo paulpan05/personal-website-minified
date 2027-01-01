@@ -296,14 +296,16 @@
    "title": "Transient light-curve zoo",
    "kind": "plot",
    "spec": "x: days since peak -20 to 100, symlog or broken axis declared; y: magnitude offset from peak 0 to 6 (fainter downward, labelled); curves: Type Ia (rise 18 d, decline 0.1 mag/d), core-collapse plateau, kilonova (peak 1 d, fade ~1 mag/d), GRB afterglow power-law, tidal disruption (slow, months); schematic templates labelled.",
-   "alt": "Timescale and decline rate separate transient classes before spectra exist."
+   "caption": "Timescale and decline rate separate transient classes before spectra exist. Schematic figure with illustrative values, not a measured dataset.",
+   "alt": "Schematic plot figure — Transient light-curve zoo: Timescale and decline rate separate transient classes before spectra exist."
   },
   {
    "id": "d2",
    "title": "Colour-magnitude evolution",
    "kind": "plot",
    "spec": "x: g-r colour -0.5 to 2.0 mag; y: absolute magnitude -22 to -12 (brighter up, labelled); tracks: Type Ia loop, kilonova fast redward dive, superluminous supernova bright blue, tidal disruption blue nuclear; arrows show time direction; schematic tracks labelled.",
-   "alt": "Colour evolution plus peak luminosity classify transients that single-band light curves confuse."
+   "caption": "Colour evolution plus peak luminosity classify transients that single-band light curves confuse. Schematic figure with illustrative values, not a measured dataset.",
+   "alt": "Schematic plot figure — Colour-magnitude evolution: Colour evolution plus peak luminosity classify transients that single-band light curves confuse."
   }
  ],
  "code": {

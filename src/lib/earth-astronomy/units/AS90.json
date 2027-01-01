@@ -309,14 +309,16 @@
    "title": "Primary mass spectrum schematic",
    "kind": "plot",
    "spec": "x: primary black-hole mass 5 to 140 Msun; y: merger rate density (arbitrary units, log scale declared); curve: peak near 10 Msun, power-law fall with Gaussian pile-up near 35 Msun on the falling slope and suppression above about 50 Msun into a shaded pair-instability gap 50-120; annotate selection bias toward high mass; label schematic population model, not catalogue data.",
-   "alt": "The mass spectrum has structure—a pile-up and a high-mass suppression—that stellar evolution must explain."
+   "caption": "The mass spectrum has structure—a pile-up and a high-mass suppression—that stellar evolution must explain. Schematic figure with illustrative values, not a measured dataset.",
+   "alt": "Schematic plot figure — Primary mass spectrum schematic: The mass spectrum has structure—a pile-up and a high-mass suppression—that stellar evolution must explain."
   },
   {
    "id": "d2",
    "title": "Siren H0 precision vs event number",
    "kind": "plot",
    "spec": "x: number of sirens 1 to 1000, log scale declared; y: fractional H0 uncertainty percent 0.5 to 30, log scale declared; curve 20%/sqrt(N) for well-measured sirens, matching the text; horizontal lines at 8% (size of the early-versus-local gap, not an arbitration threshold: crossing it near N = 6 does not settle the disagreement) and 2% (reached near N = 100); mark both crossings.",
-   "alt": "Two-percent siren precision needs of order a hundred good sirens at 20 percent per-event precision; merely crossing the 8 percent gap size does not arbitrate it."
+   "caption": "Two-percent siren precision needs of order a hundred good sirens at 20 percent per-event precision; merely crossing the 8 percent gap size does not arbitrate it.",
+   "alt": "Schematic plot figure — Siren H0 precision vs event number: Two-percent siren precision needs of order a hundred good sirens at 20 percent per-event precision; merely crossing the 8 percent gap size does not arbitrate it."
   }
  ],
  "code": {

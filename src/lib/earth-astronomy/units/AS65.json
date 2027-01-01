@@ -4,7 +4,7 @@
  "title": "Galactic centre and Sgr A*",
  "half": "astronomy",
  "sectionId": "astronomy-f",
- "sectionTitle": "F ISM & Milky Way",
+ "sectionTitle": "ISM & Milky Way",
  "prereqs": [
   "AS55",
   "AS63"
@@ -90,14 +90,14 @@
      ]
     },
     {
-     "text": "The best-tracked star, S2, completes an orbit in about 16 years with semi-major axis near 1,000 astronomical units and pericentre near 120 astronomical units, reaching roughly 7,700 kilometres per second, about 2.6 percent of light speed, at closest approach. Kepler's third law applied to period and axis gives an enclosed mass near 4.3 million solar masses, with uncertainties now at the percent level from combined astrometry and radial velocities.",
+     "text": "The best-tracked star, S2, completes an orbit in about 16 years with semi-major axis near 1,000 astronomical units and pericentre near 120 astronomical units, reaching roughly 7,700 kilometres per second, about 2.6 percent of light speed, at closest approach. Kepler's third law applied to the rounded period and axis (16 years, 1,000 AU) gives about 3.9 million solar masses; the refined orbital elements (semi-major axis near 1,033 AU) and combined astrometry and radial velocities give about 4.3 million solar masses, with uncertainties now well below the percent level.",
      "claimIds": [
       "C01"
      ],
      "sourceRefs": [
       {
-       "sourceId": "binney-tremaine-2e",
-       "locator": "ch. on central black hole mass"
+       "sourceId": "gravity-collab-2022",
+       "locator": "A&A 657, L12: S-star orbits, enclosed mass 4.30\u00d710\u2076 M\u2609 at about 0.25% precision"
       }
      ]
     },
@@ -136,7 +136,7 @@
    "title": "The source itself",
    "bullets": [
     {
-     "text": "Sgr A* is a compact radio source whose intrinsic size shrinks toward shorter wavelengths as interstellar scattering, which broadens the image as wavelength squared, becomes negligible at millimetre wavelengths. Very-long-baseline interferometry reaches tens-of-microarcsecond resolution there: at 8.2 kiloparsecs one microarcsecond is only 0.008 astronomical units, so a 52 microarcsecond ring spans about 0.4 astronomical units, far smaller than the stellar orbits that weigh it.",
+     "text": "Sgr A* is a compact radio source whose intrinsic size shrinks toward shorter wavelengths as interstellar scattering, which broadens the image roughly as wavelength squared, decreases substantially toward millimetre wavelengths but remains significant even at the Event Horizon Telescope wavelength of 1.3 mm, where its characteristic broadening is of order tens of microarcseconds \u2014 comparable to the 52-microarcsecond ring \u2014 so horizon-scale imaging must model and mitigate it rather than ignore it. Very-long-baseline interferometry reaches tens-of-microarcsecond resolution there: at 8.2 kiloparsecs one microarcsecond is only 0.008 astronomical units, so a 52 microarcsecond ring spans about 0.4 astronomical units, far smaller than the stellar orbits that weigh it.",
      "claimIds": [
       "C03"
      ],
@@ -160,7 +160,7 @@
      ]
     },
     {
-     "text": "The same source is astonishingly faint: bolometric luminosity near 10\u00b3\u2076 erg per second against an Eddington limit near 5\u00d710\u2074\u2074 erg per second for its mass, a ratio around 2\u00d710\u207b\u2079. Even the gas supply estimated from stellar winds in the central parsec, if accreted at standard ten-percent radiative efficiency, would shine orders of magnitude brighter, so both capture rate and efficiency must be low.",
+     "text": "The same source is astonishingly faint: bolometric luminosity near 10\u00b3\u2076 erg per second against an Eddington limit near 5\u00d710\u2074\u2074 erg per second for its mass, a ratio around 2\u00d710\u207b\u2079. Even the gas supply estimated from stellar winds in the central parsec, if accreted at standard ten-percent radiative efficiency, would shine orders of magnitude brighter, so the product of capture rate and radiative efficiency must be low; luminosity alone cannot separately determine the two, and disentangling them needs the inflow and outflow constraints below.",
      "claimIds": [
       "C05"
      ],
@@ -178,8 +178,8 @@
      ],
      "sourceRefs": [
       {
-       "sourceId": "longair-high-energy-3e",
-       "locator": "ch. on Galactic centre flares"
+       "sourceId": "gravity-collab-2018",
+       "locator": "A&A 615, L15: S2 gravitational redshift and near-infrared flare astrometry"
       }
      ]
     }
@@ -190,7 +190,7 @@
    "title": "Why so quiet: inefficient accretion",
    "bullets": [
     {
-     "text": "Gas captured from the winds of massive young stars in the central parsec is hot and tenuous, with density so low that ions and electrons barely exchange energy. Ions stay near virial temperature, near 10\u00b9\u2070 kelvin close in, electrons radiate weakly, and most of the gravitational energy is carried inward across the horizon or expelled in an outflow instead of escaping as light: a radiatively inefficient accretion flow.",
+     "text": "Gas captured from the winds of massive young stars in the central parsec is hot and tenuous, with density so low that ions and electrons barely exchange energy. Ions stay near the virial temperature \u2014 of order 10\u00b9\u00b9\u201310\u00b9\u00b2 kelvin within several to ten gravitational radii (a simple virial estimate at ten gravitational radii gives about 3.6\u00d710\u00b9\u00b9 K) \u2014 while electrons are substantially cooler, of order 10\u00b9\u2070\u201310\u00b9\u00b9 kelvin in the innermost flow, and radiate weakly; the exact values depend on radius and model, and most of the gravitational energy is carried inward across the horizon or expelled in an outflow instead of escaping as light: a radiatively inefficient accretion flow.",
      "claimIds": [
       "C06"
      ],
@@ -303,15 +303,17 @@
    "id": "d1",
    "title": "S2 orbit around Sgr A*",
    "kind": "orbit",
-   "spec": "x/y axes AU, -1200 to 1200; ellipse a=1000 AU, pericentre 120 AU marked, focus at origin Sgr A*; annotate P=16 yr, v_peri=7700 km/s, relativistic precession exaggerated inset.",
-   "alt": "S2's 16-year ellipse weighs the central mass and tests relativity."
+   "spec": "x/y axes AU, -2000 to 2000 (apocentre 2a - pericentre = 1880 AU, so the full ellipse fits); ellipse a=1000 AU, pericentre 120 AU marked, focus at origin Sgr A*; annotate P=16 yr, v_peri=7700 km/s, relativistic precession exaggerated inset.",
+   "caption": "S2's 16-year ellipse (semi-major axis about 1,000 AU, pericentre about 120 AU, apocentre about 1,880 AU, plotted on \u00b12,000 AU axes so the full orbit fits) weighs the central mass and tests relativity.",
+   "alt": "Schematic orbit figure \u2014 S2 orbit around Sgr A*: S2's 16-year ellipse weighs the central mass and tests relativity."
   },
   {
    "id": "d2",
    "title": "Luminosity versus Eddington",
    "kind": "plot",
    "spec": "log-log x-axis black hole mass 1e5-1e10 Msun, y-axis luminosity 1e34-1e48 erg/s; Eddington line L=1.26e38(M/Msun); Sgr A* point 4.3e6 Msun, 1e36 erg/s; quasar band near Eddington.",
-   "alt": "Sgr A* shines a billionth of its Eddington limit, unlike quasars."
+   "caption": "Sgr A* shines a billionth of its Eddington limit, unlike quasars.",
+   "alt": "Schematic plot figure \u2014 Luminosity versus Eddington: Sgr A* shines a billionth of its Eddington limit, unlike quasars."
   }
  ],
  "code": null,
@@ -382,7 +384,7 @@
   {
    "id": "k4",
    "front": "Why observe Sgr A* at millimetre wavelengths?",
-   "back": "Scattering broadening \u221d \u03bb\u00b2 vanishes; intrinsic microarcsecond structure becomes visible.",
+   "back": "Scattering broadening falls roughly as \u03bb\u00b2 toward shorter wavelengths but is still of order tens of microarcseconds at 1.3 mm, so it must be modelled and mitigated in horizon-scale imaging.",
    "claimIds": [
     "C03"
    ],
@@ -458,8 +460,8 @@
    ],
    "sourceRefs": [
     {
-     "sourceId": "longair-high-energy-3e",
-     "locator": "ch. on Galactic centre flares"
+     "sourceId": "gravity-collab-2018",
+     "locator": "A&A 615, L15: S2 gravitational redshift and near-infrared flare astrometry"
     }
    ]
   },
@@ -535,7 +537,7 @@
     "Independent of wavelength"
    ],
    "answerIndex": 2,
-   "explanation": "Interstellar scattering \u221d \u03bb\u00b2, negligible at millimetre waves.",
+   "explanation": "Interstellar scattering broadens roughly as \u03bb\u00b2; it is much reduced but not negligible at millimetre wavelengths.",
    "claimIds": [
     "C03"
    ],
@@ -746,7 +748,7 @@
  "sources": [
   {
    "sourceId": "binney-tremaine-2e",
-   "note": "Central dynamics and Galactic constants"
+   "note": "Galactic dynamics background and Galactic constants (2008; not the source for modern orbit precision or horizon imaging)"
   },
   {
    "sourceId": "carroll-ostlie-2e",
@@ -758,15 +760,15 @@
   },
   {
    "sourceId": "condon-ransom-radio",
-   "note": "Interferometry and scattering"
+   "note": "Interferometry and interstellar scattering background"
   },
   {
    "sourceId": "draine-ism",
-   "note": "Cited in unit items."
+   "note": "Galactic-centre gas and the hot accretion flow environment"
   },
   {
    "sourceId": "mo-galaxy-formation",
-   "note": "Cited in unit items."
+   "note": "Black-hole growth and duty-cycle context"
   },
   {
    "sourceId": "eht-sgra-2022",
@@ -783,6 +785,10 @@
   {
    "sourceId": "su-fermi-bubbles-2010",
    "note": "Fermi bubbles discovery (2010)"
+  },
+  {
+   "sourceId": "gravity-collab-2022",
+   "note": "Modern S-star orbit mass measurement (2022)"
   }
  ],
  "datedFacts": [
@@ -802,5 +808,5 @@
    "sourceId": "su-fermi-bubbles-2010"
   }
  ],
- "codeNaReason": "Registry marks AS65 diagram-only (D); practice is a Kepler mass calculation."
+ "codeNaReason": "The quantitative work here is a hand Kepler mass calculation in the practice problem; the diagrams carry the geometry and scaling."
 }

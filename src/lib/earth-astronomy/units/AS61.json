@@ -4,12 +4,12 @@
  "title": "ISM III: HII regions, PDRs, 21-cm and molecular lines",
  "half": "astronomy",
  "sectionId": "astronomy-f",
- "sectionTitle": "F ISM & Milky Way",
+ "sectionTitle": "ISM & Milky Way",
  "prereqs": [
   "AS10",
   "AS59"
  ],
- "accelerated": false,
+ "accelerated": true,
  "hours": 3.5,
  "question": "How do ionized, atomic and molecular gas each announce themselves, and what does each line actually measure?",
  "summary": "Hot stars carve ionized bubbles whose size balances photon supply against recombination, while cold atomic and molecular gas is traced by the 21-centimetre spin-flip line and rotational lines such as carbon monoxide. Each tracer samples a different temperature, density and geometry, so converting brightness to mass always carries stated assumptions.",
@@ -296,14 +296,16 @@
    "title": "Layered cloud cross-section",
    "kind": "cross-section",
    "spec": "Horizontal distance from ionizing star 0-10 pc (log scale declared); layers: HII region to Str\u00f6mgren radius 3.1 pc for Q=1e49/s, n=100/cm3, PDR shell 3.1-4 pc, molecular cloud beyond; annotate T=1e4, 300, 15 K and dominant tracers H-alpha, [CII], CO.",
-   "alt": "One cloud, three regimes: ionized, photodissociation and molecular layers each emit different lines."
+   "caption": "One cloud, three regimes: ionized, photodissociation and molecular layers each emit different lines.",
+   "alt": "Schematic cross-section figure \u2014 Layered cloud cross-section: One cloud, three regimes: ionized, photodissociation and molecular layers each emit different lines."
   },
   {
    "id": "d2",
    "title": "21-cm spectrum and terminal velocity",
    "kind": "spectrum",
    "spec": "x-axis LSR velocity -150 to +150 km/s, y-axis brightness temperature K; synthetic HI profile with peaks at -40, +20 km/s and sharp terminal edge at +110 km/s for longitude 30 degrees; mark tangent-point velocity.",
-   "alt": "The sharp edge of an HI profile at the terminal velocity traces inner-Galaxy rotation."
+   "caption": "The sharp edge of an HI profile at the terminal velocity traces inner-Galaxy rotation. Schematic figure with illustrative values, not a measured dataset.",
+   "alt": "Schematic spectrum figure \u2014 21-cm spectrum and terminal velocity: The sharp edge of an HI profile at the terminal velocity traces inner-Galaxy rotation."
   }
  ],
  "code": {
@@ -748,11 +750,11 @@
   },
   {
    "sourceId": "binney-tremaine-2e",
-   "note": "Cited in unit items."
+   "note": "Galactic dynamics background for rotation and mass context"
   },
   {
    "sourceId": "mo-galaxy-formation",
-   "note": "Cited in unit items."
+   "note": "Galaxy-scale context for gas supply and star formation"
   }
  ],
  "datedFacts": [

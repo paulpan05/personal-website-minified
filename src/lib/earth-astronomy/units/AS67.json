@@ -4,7 +4,7 @@
  "title": "Globular clusters and halo populations",
  "half": "astronomy",
  "sectionId": "astronomy-f",
- "sectionTitle": "F ISM & Milky Way",
+ "sectionTitle": "ISM & Milky Way",
  "prereqs": [
   "AS50",
   "AS64"
@@ -296,14 +296,16 @@
    "title": "Cluster density profile and core collapse",
    "kind": "profile",
    "spec": "log-log x-axis radius 0.01-30 pc, y-axis surface density; King model flat core then falloff to tidal radius 30 pc; core-collapsed volume-density cusp slope -2.2 (projected surface-density slope about -1.2) continuing inward; mark half-mass radius 3 pc.",
-   "alt": "Flat cores versus collapsed cusps mark dynamical evolutionary stage."
+   "caption": "Flat cores versus collapsed cusps mark dynamical evolutionary stage.",
+   "alt": "Schematic profile figure \u2014 Cluster density profile and core collapse: Flat cores versus collapsed cusps mark dynamical evolutionary stage."
   },
   {
    "id": "d2",
    "title": "Colour-magnitude diagram and turnoff age",
    "kind": "hr",
    "spec": "x-axis colour B-V 0-1.6, y-axis absolute magnitude 8 to -3 inverted; isochrones 10, 12, 13 Gyr with turnoffs marked; red giant and horizontal branches sketched.",
-   "alt": "Turnoff luminosity dates the cluster; older isochrones turn off fainter."
+   "caption": "Turnoff luminosity dates the cluster; older isochrones turn off fainter.",
+   "alt": "Schematic hr figure \u2014 Colour-magnitude diagram and turnoff age: Turnoff luminosity dates the cluster; older isochrones turn off fainter."
   }
  ],
  "code": null,
@@ -748,5 +750,5 @@
    "sourceId": "esa-gaia-dr3"
   }
  ],
- "codeNaReason": "Registry marks AS67 diagram-only (D); practice is a relaxation-time calculation."
+ "codeNaReason": "The quantitative work here is a hand relaxation-time calculation in the practice problem; the diagrams carry the geometry and scaling."
 }

@@ -296,14 +296,16 @@
    "title": "H0 determinations with error bars",
    "kind": "plot",
    "spec": "x: H0 (km/s/Mpc) 62 to 78; y: method rows: Planck 2018 LambdaCDM 67.4±0.5, DESI BAO+BBN inverse ladder about 68.5±0.8, TRGB about 70±1.5, time-delay lenses about 73±3, SH0ES 2022 73.0±1.0, GW sirens broad band; horizontal 1-sigma error bars; annotate early vs local groupings; values labelled as of their cited releases.",
-   "alt": "Early-universe inferences cluster near 67-68 and local ladders near 73, with independent routes in between."
+   "caption": "Early-universe inferences cluster near 67-68 and local ladders near 73, with independent routes in between.",
+   "alt": "Schematic plot figure — H0 determinations with error bars: Early-universe inferences cluster near 67-68 and local ladders near 73, with independent routes in between."
   },
   {
    "id": "d2",
    "title": "Sound-horizon leverage",
    "kind": "plot",
    "spec": "x: fractional change in sound horizon r_s from -12% to +2%; y: inferred H0 (km/s/Mpc) 64 to 76 computed as 67.4/(1+delta) at fixed acoustic angle; mark delta=0 (67.4) and delta=-8% (about 73); shade region excluded by peak-height fits qualitatively.",
-   "alt": "Raising the early H0 to the local value requires shrinking the sound horizon by about 8 percent."
+   "caption": "Raising the early H0 to the local value requires shrinking the sound horizon by about 8 percent.",
+   "alt": "Schematic plot figure — Sound-horizon leverage: Raising the early H0 to the local value requires shrinking the sound horizon by about 8 percent."
   }
  ],
  "code": {

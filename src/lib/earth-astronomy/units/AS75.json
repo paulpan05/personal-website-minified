@@ -4,7 +4,7 @@
  "title": "Gravitational lensing: strong, weak, microlensing link",
  "half": "astronomy",
  "sectionId": "astronomy-g",
- "sectionTitle": "G Galaxies & extragalactic",
+ "sectionTitle": "Galaxies & extragalactic",
  "prereqs": [
   "AS74"
  ],
@@ -303,14 +303,16 @@
    "title": "Lens geometry and Einstein ring",
    "kind": "orbit",
    "spec": "Schematic computed geometry: observer at origin, lens plane at D_l, source plane at D_s; rays from source at beta = 0, 0.5, 1.5 theta_E bending at lens plane to images theta solving theta - theta_E^2/theta = beta for a point mass, theta_E = 1 arcsec. Mark Einstein ring radius, image positions, and caustic point.",
-   "alt": "Perfect alignment gives an Einstein ring; offset sources give two images of unequal brightness."
+   "caption": "Perfect alignment gives an Einstein ring; offset sources give two images of unequal brightness. Schematic figure with illustrative values, not a measured dataset.",
+   "alt": "Schematic orbit figure — Lens geometry and Einstein ring: Perfect alignment gives an Einstein ring; offset sources give two images of unequal brightness."
   },
   {
    "id": "d2",
    "title": "Microlensing magnification curve",
    "kind": "plot",
    "spec": "Plot magnification A(u) = (u^2+2)/(u sqrt(u^2+4)) versus time in units of Einstein crossing time t_E, u(t)=sqrt(u_min^2+(t/t_E)^2), for u_min = 0.1, 0.3, 1.0. Y-axis magnification 1 to 12, x-axis -3 to 3 t_E. Symmetric curves, identical in all bands.",
-   "alt": "Microlensing light curves are symmetric, achromatic, and peak higher for closer alignment."
+   "caption": "Microlensing light curves are symmetric, achromatic, and peak higher for closer alignment.",
+   "alt": "Schematic plot figure — Microlensing magnification curve: Microlensing light curves are symmetric, achromatic, and peak higher for closer alignment."
   }
  ],
  "code": {

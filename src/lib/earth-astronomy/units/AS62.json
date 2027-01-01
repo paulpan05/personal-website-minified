@@ -4,7 +4,7 @@
  "title": "Feedback: winds, supernovae, superbubbles, turbulence",
  "half": "astronomy",
  "sectionId": "astronomy-f",
- "sectionTitle": "F ISM & Milky Way",
+ "sectionTitle": "ISM & Milky Way",
  "prereqs": [
   "AS54",
   "AS59"
@@ -296,14 +296,16 @@
    "title": "Superbubble growth",
    "kind": "plot",
    "spec": "x-axis time 0-30 Myr, y-axis radius pc; Weaver curves R=27(L38/n0)^(1/5) t6^(3/5) pc for L38=0.3,1,3 at n0=1/cm3; mark 107 pc at 10 Myr for L38=1; linear axes.",
-   "alt": "Clustered supernovae inflate bubbles to hundreds of parsecs within tens of millions of years."
+   "caption": "Clustered supernovae inflate bubbles to hundreds of parsecs within tens of millions of years.",
+   "alt": "Schematic plot figure \u2014 Superbubble growth: Clustered supernovae inflate bubbles to hundreds of parsecs within tens of millions of years."
   },
   {
    "id": "d2",
    "title": "Linewidth-size relation",
    "kind": "plot",
    "spec": "log-log: x-axis cloud size 0.1-100 pc, y-axis velocity dispersion 0.1-10 km/s; line sigma=0.7 L^0.5 km/s with L in pc; horizontal line at thermal 0.2 km/s for 15 K; shaded scatter factor 2.",
-   "alt": "Turbulent linewidths grow with scale and far exceed thermal motion in molecular clouds."
+   "caption": "Turbulent linewidths grow with scale and far exceed thermal motion in molecular clouds.",
+   "alt": "Schematic plot figure \u2014 Linewidth-size relation: Turbulent linewidths grow with scale and far exceed thermal motion in molecular clouds."
   }
  ],
  "code": null,
@@ -749,5 +751,5 @@
    "sourceId": "mo-galaxy-formation"
   }
  ],
- "codeNaReason": "Registry marks AS62 diagram-only (D); the practice is a worked superbubble budget calculation rather than a simulation."
+ "codeNaReason": "The quantitative work here is a superbubble budget calculation in the practice problem rather than a simulation; the diagrams carry the geometry and scaling."
 }

@@ -4,7 +4,7 @@
  "title": "Earth as a coupled system: reservoirs, fluxes, scales",
  "half": "earth",
  "sectionId": "earth-a",
- "sectionTitle": "A. Foundations, evidence, time",
+ "sectionTitle": "Foundations, evidence, time",
  "prereqs": [],
  "accelerated": true,
  "hours": 3,
@@ -303,14 +303,16 @@
    "title": "Reservoir-flux budget",
    "kind": "budget",
    "spec": "Horizontal bars on a declared log10 scale for water storage: atmosphere 1.3e4 km3, groundwater 2.3e7 km3, ice 2.9e7 km3, ocean 1.37e9 km3; arrows/annotation labelled with fluxes in km3/yr (evaporation ~5e5, river discharge ~3.7e4); axis labelled log10 km3 so bar lengths are not read as linear proportions.",
-   "alt": "On a log scale the ocean still stores about 50 times the ice or groundwater and about 100,000 times atmospheric water, while the atmosphere exchanges fastest."
+   "caption": "On a log scale the ocean still stores about 50 times the ice or groundwater and about 100,000 times atmospheric water, while the atmosphere exchanges fastest.",
+   "alt": "Schematic budget figure — Reservoir-flux budget: On a log scale the ocean still stores about 50 times the ice or groundwater and about 100,000 times atmospheric water, while the atmosphere exchanges fastest."
   },
   {
    "id": "d2",
    "title": "Residence-time ladder",
    "kind": "timeline",
    "spec": "Horizontal log10 axis, residence time in years from 1e-2 to 1e9; points: water vapour 0.025 yr, river water 0.05 yr, soil carbon ~30 yr, deep-ocean ventilation ~1000 yr (labelled mixing time, not whole-ocean residence), whole ocean against river input ~3.7e4 yr, ice sheets ~10000 yr, rock carbon ~1e8 yr; each labelled with reservoir and flux used.",
-   "alt": "Residence times span about 9.6 orders of magnitude, so response speed is reservoir-specific."
+   "caption": "Residence times span about 9.6 orders of magnitude, so response speed is reservoir-specific.",
+   "alt": "Schematic timeline figure — Residence-time ladder: Residence times span about 9.6 orders of magnitude, so response speed is reservoir-specific."
   }
  ],
  "code": {

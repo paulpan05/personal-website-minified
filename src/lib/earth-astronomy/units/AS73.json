@@ -4,7 +4,7 @@
  "title": "AGN II: feedback, SMBH-galaxy co-evolution, causality",
  "half": "astronomy",
  "sectionId": "astronomy-g",
- "sectionTitle": "G Galaxies & extragalactic",
+ "sectionTitle": "Galaxies & extragalactic",
  "prereqs": [
   "AS62",
   "AS72"
@@ -310,20 +310,22 @@
    "title": "The M-sigma relation with scatter",
    "kind": "plot",
    "spec": "Log-log scatter: x-axis bulge velocity dispersion sigma 70 to 400 km/s, y-axis black hole mass 10^5 to 10^10 solar masses. Series: power law M = 10^8.5 (sigma/200)^4.5 solar masses as a line, band of plus/minus 0.3 dex intrinsic scatter shaded, illustrative points scattered within band with 0.4 dex error bars, pseudobulge points plotted as open symbols offset below the line. Both axes logarithmic, declared.",
-   "alt": "Black hole mass rises steeply with bulge velocity dispersion, with real scatter and pseudobulges falling below the main relation."
+   "caption": "Black hole mass rises steeply with bulge velocity dispersion, with real scatter and pseudobulges falling below the main relation. Schematic figure with illustrative values, not a measured dataset.",
+   "alt": "Schematic plot figure — The M-sigma relation with scatter: Black hole mass rises steeply with bulge velocity dispersion, with real scatter and pseudobulges falling below the main relation."
   },
   {
    "id": "d2",
    "title": "Feedback energy budget versus gas binding energy",
    "kind": "budget",
    "spec": "Bar budget in erg, logarithmic y-axis 10^55 to 10^62: binding energy of 10^10 solar masses of gas at sigma 300 km/s (about 10^58 erg), supernova energy from forming 10^10 solar masses of stars, about one supernova per 100 solar masses at 10^51 erg each (about 10^59 erg), AGN output growing a 10^8 solar-mass black hole at efficiency 0.1 (about 10^61 erg), and 1 percent coupled fraction of that output (about 10^59 erg).",
-   "alt": "Even one percent coupling of AGN output exceeds the binding energy of bulge gas, so coupling and timing, not total energy, are the constraints."
+   "caption": "Even one percent coupling of AGN output exceeds the binding energy of bulge gas, so coupling and timing, not total energy, are the constraints.",
+   "alt": "Schematic budget figure — Feedback energy budget versus gas binding energy: Even one percent coupling of AGN output exceeds the binding energy of bulge gas, so coupling and timing, not total energy, are the constraints."
   }
  ],
  "code": null,
  "practice": {
   "title": "Correlation versus causation audit",
-  "prompt": "A pinned sample of 8 galaxies lists log black hole mass (solar masses), sigma (km/s), specific star formation rate (per year), and AGN luminosity (erg/s): (7.0,150,1e-10,1e42), (7.5,180,8e-11,3e43), (8.0,220,5e-11,1e44), (8.5,260,2e-11,5e43), (9.0,310,8e-12,1e43), (7.2,160,2e-10,1e41), (8.2,240,1e-10,2e44), (8.8,290,3e-12,1e42). Audit the claim 'AGN feedback quenches these galaxies': quantify the trends, name confounders, state what extra data would test causality, and give a verdict with uncertainty.",
+  "prompt": "A given sample of 8 galaxies lists log black hole mass (solar masses), sigma (km/s), specific star formation rate (per year), and AGN luminosity (erg/s): (7.0,150,1e-10,1e42), (7.5,180,8e-11,3e43), (8.0,220,5e-11,1e44), (8.5,260,2e-11,5e43), (9.0,310,8e-12,1e43), (7.2,160,2e-10,1e41), (8.2,240,1e-10,2e44), (8.8,290,3e-12,1e42). Audit the claim 'AGN feedback quenches these galaxies': quantify the trends, name confounders, state what extra data would test causality, and give a verdict with uncertainty.",
   "checker": {
    "type": "rubric"
   },
@@ -772,5 +774,5 @@
    "sourceId": "mo-galaxy-formation"
   }
  ],
- "codeNaReason": "Diagram-only unit in the registry; the practice is a correlation-versus-causation audit of a pinned sample, worked quantitatively in the solution rather than by runnable code."
+ "codeNaReason": "The quantitative work here is a correlation-versus-causation audit of a given sample, in the practice problem, worked through in its solution; the diagrams carry the geometry and scaling."
 }

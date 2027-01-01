@@ -4,7 +4,7 @@
  "title": "Thermal history and Big Bang nucleosynthesis",
  "half": "astronomy",
  "sectionId": "astronomy-h",
- "sectionTitle": "H Cosmology",
+ "sectionTitle": "Cosmology",
  "prereqs": [
   "AS79"
  ],
@@ -304,14 +304,16 @@
    "title": "Light-element yields versus baryon density",
    "kind": "plot",
    "spec": "Log-log plot versus Omega_b h^2 0.005 to 0.05, with helium-4 plotted as mass fraction (band near 0.24-0.26, flat) and deuterium/lithium as number ratios relative to H (label the mixed units on the axis): D/H falling steeply through 2.5e-5 at 0.0224, lithium-7 valley with minimum near 0.01 rising to 5e-10 at 0.0224. Vertical band at CMB value 0.0224, horizontal bands observed D/H and Y.",
-   "alt": "Deuterium pins the baryon density; helium is nearly flat; lithium sits above observations."
+   "caption": "Deuterium pins the baryon density; helium is nearly flat; lithium sits above observations.",
+   "alt": "Schematic plot figure — Light-element yields versus baryon density: Deuterium pins the baryon density; helium is nearly flat; lithium sits above observations."
   },
   {
    "id": "d2",
    "title": "Thermal timeline of the first minutes",
    "kind": "timeline",
    "spec": "Log time axis 0.01 s to 1000 s with temperature 10^11 to 10^8 K secondary axis: mark neutrino decoupling and n/p freeze-out near 1 s, e+e- annihilation near 5 s, deuterium bottleneck breaking near 180 s, reactions ending by about 1000 s as density falls.",
-   "alt": "Freeze-outs and the deuterium bottleneck sequence the first minutes."
+   "caption": "Freeze-outs and the deuterium bottleneck sequence the first minutes.",
+   "alt": "Schematic timeline figure — Thermal timeline of the first minutes: Freeze-outs and the deuterium bottleneck sequence the first minutes."
   }
  ],
  "code": null,
@@ -771,5 +773,5 @@
    "sourceId": "dodelson-schmidt-3e"
   }
  ],
- "codeNaReason": "Diagram-only unit in the registry; practice is a yield-versus-baryon-density reading worked quantitatively in the solution."
+ "codeNaReason": "The quantitative work here is a yield-versus-baryon-density reading in the practice problem, worked through in its solution; the diagrams carry the geometry and scaling."
 }

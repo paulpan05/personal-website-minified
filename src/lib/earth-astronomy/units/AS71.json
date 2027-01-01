@@ -4,7 +4,7 @@
  "title": "Star formation in galaxies: Kennicutt-Schmidt, gas cycles",
  "half": "astronomy",
  "sectionId": "astronomy-g",
- "sectionTitle": "G Galaxies & extragalactic",
+ "sectionTitle": "Galaxies & extragalactic",
  "prereqs": [
   "AS44",
   "AS62",
@@ -297,14 +297,16 @@
    "title": "Kennicutt-Schmidt relation by phase",
    "kind": "plot",
    "spec": "log-log x-axis gas surface density 1-1e4 Msun/pc2, y-axis SFR surface density 10\u207b\u2074 to 10\u00b2 M\u2609/yr/kpc\u00b2, normalisation \u03a3_SFR\u22482.5\u00d710\u207b\u2074 \u03a3_gas^1.4 in those units; total-gas power law slope 1.4; HI branch saturating at 10 Msun/pc2; molecular branch linear with depletion 2 Gyr and starburst offset to 50 Myr.",
-   "alt": "Molecular gas tracks star formation; HI saturates as shielding converts it."
+   "caption": "Molecular gas tracks star formation; HI saturates as shielding converts it.",
+   "alt": "Schematic plot figure \u2014 Kennicutt-Schmidt relation by phase: Molecular gas tracks star formation; HI saturates as shielding converts it."
   },
   {
    "id": "d2",
    "title": "Baryon cycle regulator",
    "kind": "budget",
    "spec": "Box diagram: circumgalactic medium -> accretion -> gas reservoir -> star formation -> stars; outflow arrow with mass loading eta to halo, fountain return arrow; annotate depletion time and recycling fraction.",
-   "alt": "Reservoir balance among accretion, consumption, outflow and return sets SFR."
+   "caption": "Reservoir balance among accretion, consumption, outflow and return sets SFR.",
+   "alt": "Schematic budget figure \u2014 Baryon cycle regulator: Reservoir balance among accretion, consumption, outflow and return sets SFR."
   }
  ],
  "code": {

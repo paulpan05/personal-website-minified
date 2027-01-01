@@ -298,14 +298,16 @@
    "title": "Comoving Hubble radius through cosmic history",
    "kind": "plot",
    "spec": "x: log10 time (s) from -36 to 18, log scale declared; y: comoving Hubble radius (arbitrary units, log scale declared); curve falls steeply during inflation (shaded, ending before BBN), rises through radiation and matter eras, falls again in late dark-energy era; mark recombination and today; schematic, not to scale.",
-   "alt": "Inflation shrinks the comoving Hubble radius so today's universe was once causally connected; late acceleration repeats the trick."
+   "caption": "Inflation shrinks the comoving Hubble radius so today's universe was once causally connected; late acceleration repeats the trick. Schematic figure with illustrative values, not a measured dataset.",
+   "alt": "Schematic plot figure — Comoving Hubble radius through cosmic history: Inflation shrinks the comoving Hubble radius so today's universe was once causally connected; late acceleration repeats the trick."
   },
   {
    "id": "d2",
    "title": "n_s versus r model plane",
    "kind": "plot",
    "spec": "x: n_s 0.94 to 0.99; y: r 0 to 0.12; shaded allowed band near n_s=0.965 with r<0.036 labelled Planck+BICEP/Keck as of 2021; mark illustrative model points: quadratic potential (excluded, r about 0.13 off-chart arrow), Starobinsky-like (r about 0.004), hilltop (r near 0); label model points schematic.",
-   "alt": "Current limits already exclude simple monomial potentials while leaving plateau models viable."
+   "caption": "Current limits already exclude simple monomial potentials while leaving plateau models viable. Schematic figure with illustrative values, not a measured dataset.",
+   "alt": "Schematic plot figure — n_s versus r model plane: Current limits already exclude simple monomial potentials while leaving plateau models viable."
   }
  ],
  "code": null,
@@ -755,5 +757,5 @@
    "sourceId": "planck-2018-vi"
   }
  ],
- "codeNaReason": "Registry marks AS87 diagram-only (D); the quantitative work is the e-fold calculation in practice, and perturbation spectra require Boltzmann codes beyond a short runnable exercise."
+ "codeNaReason": "The quantitative work here is the e-fold calculation in the practice problem; perturbation spectra require Boltzmann codes beyond a short runnable exercise."
 }

@@ -14,11 +14,11 @@
  "question": "How does a merging binary's gravitational-wave chirp encode its masses and distance, and how do interferometers detect strains near 10⁻²¹?",
  "summary": "Inspiralling binaries radiate gravitational waves whose frequency and amplitude rise together. The chirp rate measures a mass combination, the amplitude measures distance, and kilometre-scale interferometers read the strain against a carefully budgeted noise floor.",
  "entry": {
-  "invitation": "Two black holes spiralling together stretch and squeeze space itself, by about one part in ten to the twenty-first at Earth. That is a thousandth of a proton's width over a four-kilometre detector arm, yet it is now routine astronomy.",
-  "whyItMatters": "Gravitational waves carry information no telescope can: the masses, spins, and distance of merging compact objects, measured from the waveform's phase evolution. They opened a new observational window in 2015.",
-  "shortAnswer": "A binary loses orbital energy to gravitational radiation, so its orbit shrinks and both the wave frequency and amplitude climb: the chirp. During the long inspiral, general relativity predicts the frequency evolution depends chiefly on one mass combination, the chirp mass, which can therefore be measured to percent level or better from the phase alone. The wave amplitude then gives the luminosity distance directly, with no calibration ladder, though it is entangled with the binary's orientation. Detectors are laser interferometers with arms kilometres long; a passing wave changes the arm-length difference, shifting the interference pattern. Sensitivity is a noise budget: seismic motion at low frequencies, thermal noise in mirrors and suspensions in the middle, and photon shot noise at high frequencies shape a bucket of best sensitivity near a hundred hertz. Matched filtering correlates the data stream with predicted waveforms from banks of templates, pulling signals with strain near ten to the minus twenty-first out of noise. The first detection, GW150914 in 2015, was a thirty-solar-mass black-hole merger seen in both LIGO detectors.",
+  "invitation": "Two black holes spiralling together stretch and squeeze space itself, by a strain of about 10^-21 at Earth. That is about 1/400 of a proton diameter over a 4 km detector arm, yet it is now routine astronomy.",
+  "whyItMatters": "Gravitational waves carry information no telescope can: the masses and spins of merging compact objects from the waveform's phase evolution, and their distance principally from its amplitude once source parameters, orientation, and detector response are accounted for. They opened a new observational window in 2015.",
+  "shortAnswer": "A binary loses orbital energy to gravitational radiation, so its orbit shrinks and both the wave frequency and amplitude climb: the chirp. During the long inspiral, general relativity predicts the frequency evolution depends chiefly on one mass combination, the chirp mass, which can therefore be measured to percent level or better from the phase alone. The wave amplitude then gives the luminosity distance directly, with no calibration ladder, though it is entangled with the binary's orientation. Detectors are laser interferometers with arms kilometres long; a passing wave changes the arm-length difference, shifting the interference pattern. Sensitivity is a noise budget: seismic motion at low frequencies, thermal noise in mirrors and suspensions in the middle, and photon shot noise at high frequencies shape a bucket of best sensitivity near a hundred hertz. Matched filtering correlates the data stream with predicted waveforms from banks of templates, pulling signals with strain near ten to the minus twenty-first out of noise. The first detection, GW150914 in 2015, was a merger of black holes of about 36 and 29 solar masses (total near 65 solar masses, source-frame chirp mass near 28) seen in both LIGO detectors.",
   "canSay": [
-   "Chirp rate measures chirp mass; amplitude measures luminosity distance.",
+   "Chirp rate measures detector-frame chirp mass (1+z)ℳ; amplitude measures luminosity distance.",
    "Strains near 10⁻²¹ are detected by matched filtering against template banks.",
    "Detector sensitivity is a frequency-dependent noise budget with a bucket near 100 Hz."
   ],
@@ -89,14 +89,14 @@
      ]
     },
     {
-     "text": "At leading order the frequency derivative depends on frequency to the eleven-thirds power times chirp mass to the five-thirds, where chirp mass combines the component masses as their product to the three-fifths over total mass to the one-fifth. Measuring frequency and its rate of change therefore yields chirp mass without knowing distance.",
+     "text": "At leading order the frequency derivative depends on frequency to the eleven-thirds power times chirp mass to the five-thirds, where chirp mass combines the component masses as their product to the three-fifths over total mass to the one-fifth. Measuring frequency and its rate of change therefore yields the detector-frame chirp mass, (1+z) times the source-frame chirp mass, without knowing distance; recovering source-frame masses requires redshift information or assumptions, since cosmic expansion stretches the observed waveform exactly as a heavier source would.",
      "claimIds": [
       "C03"
      ],
      "sourceRefs": [
       {
-       "sourceId": "baumann-cosmology",
-       "locator": "ch. on gravitational waves"
+       "sourceId": "maggiore-gw-vol1",
+       "locator": "Maggiore, Gravitational Waves Vol. 1: gravitational-wave generation and propagation"
       }
      ]
     },
@@ -107,8 +107,8 @@
      ],
      "sourceRefs": [
       {
-       "sourceId": "dodelson-schmidt-3e",
-       "locator": "ch. on gravitational-wave standard sirens"
+       "sourceId": "abbott-gw170817-siren-2017",
+       "locator": "Nature 551, 85–88 (2017): GW170817 standard-siren Hubble constant"
       }
      ]
     },
@@ -137,8 +137,8 @@
      ],
      "sourceRefs": [
       {
-       "sourceId": "carroll-ostlie-2e",
-       "locator": "ch. on gravitational-wave detectors"
+       "sourceId": "advanced-ligo-2015",
+       "locator": "Class. Quantum Grav. 32, 074001 (2015): Advanced LIGO instrument and sensitivity"
       }
      ]
     },
@@ -149,8 +149,8 @@
      ],
      "sourceRefs": [
       {
-       "sourceId": "ryden-peterson",
-       "locator": "ch. on gravitational waves"
+       "sourceId": "maggiore-gw-vol1",
+       "locator": "Maggiore, Gravitational Waves Vol. 1: interferometric detectors and noise"
       }
      ]
     },
@@ -161,8 +161,8 @@
      ],
      "sourceRefs": [
       {
-       "sourceId": "dodelson-schmidt-3e",
-       "locator": "ch. on gravitational-wave detection"
+       "sourceId": "abbott-gw150914-2016",
+       "locator": "Phys. Rev. Lett. 116, 061102 (2016): GW150914 discovery, 36+29 solar-mass merger"
       }
      ]
     },
@@ -173,8 +173,8 @@
      ],
      "sourceRefs": [
       {
-       "sourceId": "dodelson-schmidt-3e",
-       "locator": "ch. on gravitational-wave detection"
+       "sourceId": "abbott-gw150914-2016",
+       "locator": "Phys. Rev. Lett. 116, 061102 (2016): GW150914 discovery, 36+29 solar-mass merger"
       }
      ]
     }
@@ -185,14 +185,14 @@
    "title": "Reading masses and distances",
    "bullets": [
     {
-     "text": "Strain ten to the minus twenty-first across a four-kilometre arm is a displacement near four times ten to the minus eighteenth metres, about a thousandth of a proton diameter. Interferometers reach this by phase readout of a bright laser, seismic isolation stacks, and averaging over many optical cycles, not by measuring one atom's position.",
+     "text": "Strain of 10^-21 across a 4 km arm is a displacement near 4×10^-18 m, about 1/400 of a proton diameter (about 1.7×10^-15 m). Interferometers reach this by phase readout of a bright laser, seismic isolation stacks, and averaging over many optical cycles, not by measuring one atom's position.",
      "claimIds": [
       "C01"
      ],
      "sourceRefs": [
       {
-       "sourceId": "carroll-ostlie-2e",
-       "locator": "ch. on interferometric detection"
+       "sourceId": "advanced-ligo-2015",
+       "locator": "Class. Quantum Grav. 32, 074001 (2015): Advanced LIGO instrument and sensitivity"
       }
      ]
     },
@@ -203,8 +203,8 @@
      ],
      "sourceRefs": [
       {
-       "sourceId": "baumann-cosmology",
-       "locator": "ch. on chirp mass"
+       "sourceId": "maggiore-gw-vol1",
+       "locator": "Maggiore, Gravitational Waves Vol. 1: chirp-mass relation and waveform phase"
       }
      ]
     },
@@ -215,20 +215,20 @@
      ],
      "sourceRefs": [
       {
-       "sourceId": "dodelson-schmidt-3e",
-       "locator": "ch. on standard sirens"
+       "sourceId": "abbott-gw170817-siren-2017",
+       "locator": "Nature 551, 85–88 (2017): GW170817 standard-siren Hubble constant"
       }
      ]
     },
     {
-     "text": "Light-travel time between detectors separated by thousands of kilometres is milliseconds, so arrival-time differences of a fraction of a millisecond localise sources to annuli on the sky. Three or more detectors intersect those annuli into patches of tens to hundreds of square degrees, the search area electromagnetic follow-up must tile.",
+     "text": "Light-travel time between the two LIGO sites is up to about 10 milliseconds, and actual inter-detector arrival delays range up to that maximum depending on sky direction; it is the sub-millisecond precision with which those delays are measured that localises sources to annuli on the sky. Three or more detectors intersect those annuli into patches of tens to hundreds of square degrees, the search area electromagnetic follow-up must tile.",
      "claimIds": [
       "C09"
      ],
      "sourceRefs": [
       {
-       "sourceId": "ryden-peterson",
-       "locator": "ch. on gravitational-wave localisation"
+       "sourceId": "maggiore-gw-vol1",
+       "locator": "Maggiore, Gravitational Waves Vol. 1: interferometric detectors and noise"
       }
      ]
     }
@@ -251,14 +251,14 @@
      ]
     },
     {
-     "text": "Ground-based detectors are blind below about ten hertz, where seismic noise dominates, so mergers of black holes above a few hundred solar masses, whose chirps end at low frequency, escape them. Space interferometers target millihertz frequencies for massive black-hole binaries, a complementary band rather than a replacement.",
+     "text": "Ground-based detectors are blind below about ten hertz, where seismic noise dominates, so for mergers of black holes above a few hundred solar masses the inspiral leaves the ground-based band; the merger and ringdown can still fall inside it and remain detectable, but the long inspiral that measures chirp mass precisely is lost. Space interferometers target millihertz frequencies for massive black-hole binaries, a complementary band rather than a replacement.",
      "claimIds": [
       "C07"
      ],
      "sourceRefs": [
       {
-       "sourceId": "baumann-cosmology",
-       "locator": "ch. on gravitational-wave detectors"
+       "sourceId": "advanced-ligo-2015",
+       "locator": "Class. Quantum Grav. 32, 074001 (2015): Advanced LIGO instrument and sensitivity"
       }
      ]
     },
@@ -269,8 +269,8 @@
      ],
      "sourceRefs": [
       {
-       "sourceId": "dodelson-schmidt-3e",
-       "locator": "ch. on binary populations"
+       "sourceId": "maggiore-gw-vol2",
+       "locator": "Maggiore, Gravitational Waves Vol. 2, ch. 14: binary-merger modelling and populations"
       }
      ]
     },
@@ -281,8 +281,8 @@
      ],
      "sourceRefs": [
       {
-       "sourceId": "carroll-ostlie-2e",
-       "locator": "ch. on gravitational-wave detectors"
+       "sourceId": "advanced-ligo-2015",
+       "locator": "Class. Quantum Grav. 32, 074001 (2015): Advanced LIGO instrument and sensitivity"
       }
      ]
     }
@@ -295,38 +295,40 @@
    "title": "Chirp waveform and spectrogram",
    "kind": "plot",
    "spec": "Top: strain h (10^-21) vs time (s) -0.4 to 0.05, amplitude and frequency rising to merger then ringdown decay, computed from a schematic chirp formula with chirp mass 28 Msun; bottom: frequency (Hz, log scale declared) vs time track rising 30 to 150 Hz; label inspiral/merger/ringdown regions.",
-   "alt": "Frequency and amplitude climb together; the phase track encodes chirp mass."
+   "caption": "Frequency and amplitude climb together; the phase track encodes chirp mass. Schematic figure with illustrative values, not a measured dataset.",
+   "alt": "Schematic plot figure — Chirp waveform and spectrogram: Frequency and amplitude climb together; the phase track encodes chirp mass."
   },
   {
    "id": "d2",
    "title": "Detector noise budget",
    "kind": "plot",
    "spec": "x: frequency 5 to 5000 Hz, log scale declared; y: strain amplitude spectral density (1/sqrt(Hz)), log scale declared, 10^-24 to 10^-19; curves: seismic (steep low-f fall), thermal (mid bump), shot noise (rising high-f), total bucket minimum near 100 Hz at about 10^-23; schematic values labelled.",
-   "alt": "Sensitivity is a bucket: seismic, thermal, and shot noise each own a frequency band."
+   "caption": "Sensitivity is a bucket: seismic, thermal, and shot noise each own a frequency band. Schematic figure with illustrative values, not a measured dataset.",
+   "alt": "Schematic plot figure — Detector noise budget: Sensitivity is a bucket: seismic, thermal, and shot noise each own a frequency band."
   }
  ],
  "code": {
   "language": "python",
   "title": "Chirp mass from frequency evolution",
-  "code": "import numpy as np\n\nG = 6.67430e-11      # SI\nc = 299792458.0      # m/s\nM_SUN = 1.98847e30   # kg\n\ndef chirp_mass_msun(f_hz, fdot_hz_per_s):\n    mc = (c**3/G) * (5*fdot_hz_per_s/(96*np.pi**(8/3)*f_hz**(11/3)))**(3/5)\n    return mc/M_SUN\n\nprint(f\"f=50 Hz, fdot=254 Hz/s -> chirp mass {chirp_mass_msun(50,254):.1f} Msun\")\nprint(f\"f=100 Hz, fdot=30 Hz/s -> chirp mass {chirp_mass_msun(100,30):.2f} Msun\")",
+  "code": "import numpy as np\n\nG = 6.67430e-11      # SI\nc = 299792458.0      # m/s\nM_SUN = 1.98847e30   # kg\n\ndef chirp_mass_msun(f_hz, fdot_hz_per_s):\n    mc = (c**3/G) * (5*fdot_hz_per_s/(96*np.pi**(8/3)*f_hz**(11/3)))**(3/5)\n    return mc/M_SUN\n\nprint(f\"demo: f=50 Hz, fdot=254 Hz/s -> detector-frame chirp mass {chirp_mass_msun(50,254):.1f} Msun\")\nprint(f\"f=100 Hz, fdot=30 Hz/s -> chirp mass {chirp_mass_msun(100,30):.2f} Msun\")",
   "explanation": "Inverting the leading-order chirp relation turns two waveform observables, frequency and its derivative, into the chirp mass, independent of distance."
  },
  "practice": {
   "title": "Measure a chirp mass",
-  "prompt": "A signal passes through gravitational-wave frequency f = 50 Hz with frequency derivative fdot = 254 Hz/s. Using the leading-order chirp relation, compute the chirp mass in solar masses. Constants: G = 6.67430e-11 SI, c = 299792458 m/s, solar mass 1.98847e30 kg.",
+  "prompt": "A signal passes through gravitational-wave frequency f = 60 Hz with frequency derivative fdot = 410 Hz/s. Using the leading-order chirp relation, compute the detector-frame chirp mass in solar masses. Constants: G = 6.67430e-11 SI, c = 299792458 m/s, solar mass 1.98847e30 kg. (The code demonstration above uses different input values; do not copy its result.)",
   "checker": {
    "type": "numeric",
-   "expected": 28.0,
+   "expected": 25.0,
    "tolerance": 1.5,
    "unit": "solar masses"
   },
   "rubric": [
-   "Uses fdot proportional to Mc^(5/3) f^(11/3)",
+   "Uses fdot proportional to Mc^(5/3) f^(11/3) with the practice inputs, not the demonstration values",
    "Inverts the relation correctly with constants",
-   "Obtains about 28 solar masses",
-   "Notes distance is not needed for chirp mass"
+   "Obtains about 25 solar masses (detector-frame)",
+   "Notes distance is not needed for chirp mass, and source-frame mass needs the redshift"
   ],
-  "solution": "Mc = (c^3/G) [5 fdot / (96 pi^(8/3) f^(11/3))]^(3/5). Substituting f=50 Hz, fdot=254 Hz/s gives Mc ≈ 28 solar masses, typical of a heavy binary black hole; distance comes separately from amplitude."
+  "solution": "Mc = (c^3/G) [5 fdot / (96 pi^(8/3) f^(11/3))]^(3/5). Substituting f=60 Hz, fdot=410 Hz/s gives a detector-frame chirp mass Mc ≈ 25 solar masses, typical of a heavy binary black hole; distance comes separately from amplitude, and the source-frame chirp mass is Mc/(1+z)."
  },
  "cards": [
   {
@@ -338,8 +340,8 @@
    ],
    "sourceRefs": [
     {
-     "sourceId": "carroll-ostlie-2e",
-     "locator": "ch. on interferometric detection"
+     "sourceId": "advanced-ligo-2015",
+     "locator": "Class. Quantum Grav. 32, 074001 (2015): Advanced LIGO instrument and sensitivity"
     }
    ]
   },
@@ -360,14 +362,14 @@
   {
    "id": "k3",
    "front": "What does chirp rate measure?",
-   "back": "Chirp mass, from f and fdot, independent of distance.",
+   "back": "Detector-frame chirp mass (1+z)ℳ, from f and fdot, independent of distance; source-frame mass needs the redshift.",
    "claimIds": [
     "C03"
    ],
    "sourceRefs": [
     {
-     "sourceId": "baumann-cosmology",
-     "locator": "ch. on chirp mass"
+     "sourceId": "maggiore-gw-vol1",
+     "locator": "Maggiore, Gravitational Waves Vol. 1: chirp-mass relation and waveform phase"
     }
    ]
   },
@@ -380,8 +382,8 @@
    ],
    "sourceRefs": [
     {
-     "sourceId": "dodelson-schmidt-3e",
-     "locator": "ch. on gravitational-wave standard sirens"
+     "sourceId": "abbott-gw170817-siren-2017",
+     "locator": "Nature 551, 85–88 (2017): GW170817 standard-siren Hubble constant"
     }
    ]
   },
@@ -402,14 +404,14 @@
   {
    "id": "k6",
    "front": "Displacement from h=10⁻²¹ over 4 km?",
-   "back": "About 4×10⁻¹⁸ m, a thousandth of a proton diameter.",
+   "back": "About 4×10⁻¹⁸ m, roughly 1/400 of a proton diameter.",
    "claimIds": [
     "C06"
    ],
    "sourceRefs": [
     {
-     "sourceId": "carroll-ostlie-2e",
-     "locator": "ch. on gravitational-wave detectors"
+     "sourceId": "advanced-ligo-2015",
+     "locator": "Class. Quantum Grav. 32, 074001 (2015): Advanced LIGO instrument and sensitivity"
     }
    ]
   },
@@ -422,8 +424,8 @@
    ],
    "sourceRefs": [
     {
-     "sourceId": "ryden-peterson",
-     "locator": "ch. on gravitational waves"
+     "sourceId": "maggiore-gw-vol1",
+     "locator": "Maggiore, Gravitational Waves Vol. 1: interferometric detectors and noise"
     }
    ]
   },
@@ -436,8 +438,8 @@
    ],
    "sourceRefs": [
     {
-     "sourceId": "dodelson-schmidt-3e",
-     "locator": "ch. on gravitational-wave detection"
+     "sourceId": "abbott-gw150914-2016",
+     "locator": "Phys. Rev. Lett. 116, 061102 (2016): GW150914 discovery, 36+29 solar-mass merger"
     }
    ]
   },
@@ -450,8 +452,8 @@
    ],
    "sourceRefs": [
     {
-     "sourceId": "ryden-peterson",
-     "locator": "ch. on gravitational-wave localisation"
+     "sourceId": "maggiore-gw-vol1",
+     "locator": "Maggiore, Gravitational Waves Vol. 1: interferometric detectors and noise"
     }
    ]
   },
@@ -464,8 +466,8 @@
    ],
    "sourceRefs": [
     {
-     "sourceId": "dodelson-schmidt-3e",
-     "locator": "ch. on gravitational-wave detection"
+     "sourceId": "abbott-gw150914-2016",
+     "locator": "Phys. Rev. Lett. 116, 061102 (2016): GW150914 discovery, 36+29 solar-mass merger"
     }
    ]
   }
@@ -473,7 +475,7 @@
  "quiz": [
   {
    "id": "q1",
-   "question": "Chirp mass is measured primarily from:",
+   "question": "Detector-frame chirp mass is measured primarily from:",
    "options": [
     "amplitude and sky position alone",
     "frequency and its rate of change",
@@ -481,14 +483,14 @@
     "the detector noise spectrum shape"
    ],
    "answerIndex": 1,
-   "explanation": "The phase evolution fdot(f) fixes chirp mass.",
+   "explanation": "The phase evolution fdot(f) fixes detector-frame chirp mass (1+z)ℳ.",
    "claimIds": [
     "C03"
    ],
    "sourceRefs": [
     {
-     "sourceId": "baumann-cosmology",
-     "locator": "ch. on chirp mass"
+     "sourceId": "maggiore-gw-vol1",
+     "locator": "Maggiore, Gravitational Waves Vol. 1: chirp-mass relation and waveform phase"
     }
    ]
   },
@@ -508,8 +510,8 @@
    ],
    "sourceRefs": [
     {
-     "sourceId": "dodelson-schmidt-3e",
-     "locator": "ch. on standard sirens"
+     "sourceId": "abbott-gw170817-siren-2017",
+     "locator": "Nature 551, 85–88 (2017): GW170817 standard-siren Hubble constant"
     }
    ]
   },
@@ -529,8 +531,8 @@
    ],
    "sourceRefs": [
     {
-     "sourceId": "ryden-peterson",
-     "locator": "ch. on gravitational waves"
+     "sourceId": "maggiore-gw-vol1",
+     "locator": "Maggiore, Gravitational Waves Vol. 1: interferometric detectors and noise"
     }
    ]
   },
@@ -550,8 +552,8 @@
    ],
    "sourceRefs": [
     {
-     "sourceId": "dodelson-schmidt-3e",
-     "locator": "ch. on gravitational-wave detection"
+     "sourceId": "abbott-gw150914-2016",
+     "locator": "Phys. Rev. Lett. 116, 061102 (2016): GW150914 discovery, 36+29 solar-mass merger"
     }
    ]
   },
@@ -592,8 +594,8 @@
    ],
    "sourceRefs": [
     {
-     "sourceId": "ryden-peterson",
-     "locator": "ch. on gravitational-wave localisation"
+     "sourceId": "maggiore-gw-vol1",
+     "locator": "Maggiore, Gravitational Waves Vol. 1: interferometric detectors and noise"
     }
    ]
   },
@@ -613,8 +615,8 @@
    ],
    "sourceRefs": [
     {
-     "sourceId": "baumann-cosmology",
-     "locator": "ch. on chirp mass"
+     "sourceId": "maggiore-gw-vol1",
+     "locator": "Maggiore, Gravitational Waves Vol. 1: chirp-mass relation and waveform phase"
     }
    ]
   },
@@ -634,8 +636,8 @@
    ],
    "sourceRefs": [
     {
-     "sourceId": "dodelson-schmidt-3e",
-     "locator": "ch. on gravitational-wave detection"
+     "sourceId": "abbott-gw150914-2016",
+     "locator": "Phys. Rev. Lett. 116, 061102 (2016): GW150914 discovery, 36+29 solar-mass merger"
     }
    ]
   }
@@ -734,32 +736,36 @@
    "note": "Gravitational radiation and merger waveform theory."
   },
   {
-   "sourceId": "baumann-cosmology",
-   "note": "Chirp relation and detector band."
+   "sourceId": "abbott-gw150914-2016",
+   "note": "GW150914 discovery paper (2016)"
   },
   {
-   "sourceId": "dodelson-schmidt-3e",
-   "note": "Detection, GW150914, and standard sirens."
+   "sourceId": "maggiore-gw-vol1",
+   "note": "Chirp relation, waveform phase, detector theory (2008)"
   },
   {
-   "sourceId": "carroll-ostlie-2e",
-   "note": "Interferometer description."
+   "sourceId": "maggiore-gw-vol2",
+   "note": "Binary mergers and populations (2018)"
   },
   {
-   "sourceId": "ryden-peterson",
-   "note": "Noise budget and localisation background."
+   "sourceId": "advanced-ligo-2015",
+   "note": "Advanced LIGO instrument paper (2015)"
+  },
+  {
+   "sourceId": "abbott-gw170817-siren-2017",
+   "note": "GW170817 standard-siren measurement (2017)"
   }
  ],
  "datedFacts": [
   {
    "fact": "GW150914 first direct detection, ~36+29 solar-mass merger",
    "asOf": "2015-09-14",
-   "sourceId": "dodelson-schmidt-3e"
+   "sourceId": "abbott-gw150914-2016"
   },
   {
    "fact": "Typical network localisations span tens to hundreds of square degrees",
    "asOf": "mid-2020s",
-   "sourceId": "dodelson-schmidt-3e"
+   "sourceId": "advanced-ligo-2015"
   }
  ]
 }

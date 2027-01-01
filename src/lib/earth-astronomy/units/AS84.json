@@ -4,7 +4,7 @@
  "title": "Dark matter: evidence combination and candidate searches",
  "half": "astronomy",
  "sectionId": "astronomy-h",
- "sectionTitle": "H Cosmology",
+ "sectionTitle": "Cosmology",
  "prereqs": [
   "AS63",
   "AS74",
@@ -329,14 +329,16 @@
    "title": "Evidence ladder across scales",
    "kind": "budget",
    "spec": "Bar chart of inferred dark-to-baryon mass ratio by probe, with illustrative bar values except the CMB bar: galaxy rotation curves about 5–10 within the halo (illustrative range), clusters about 5 (total mass about 6 times baryons), CMB Omega_c/Omega_b = 5.4 computed from the Planck densities 0.120/0.0224, structure growth requirement about 5 (illustrative). Error bars schematic 20–30 percent except CMB a few percent; bar values other than the CMB ratio are labelled illustrative, not a meta-analysis. Horizontal line at ratio 1 (baryons only).",
-   "alt": "Independent probes at different scales converge on dark matter outweighing baryons about fivefold."
+   "caption": "Independent probes at different scales converge on dark matter outweighing baryons about fivefold. Schematic figure with illustrative values, not a measured dataset.",
+   "alt": "Schematic budget figure — Evidence ladder across scales: Independent probes at different scales converge on dark matter outweighing baryons about fivefold."
   },
   {
    "id": "d2",
    "title": "Search limits: scattering and annihilation are different quantities",
    "kind": "plot",
    "spec": "Two separate panels with different axes and units; do not plot one quantity on the other's axis. Panel A, direct-detection scattering: log-log plot, x-axis WIMP mass 1 to 1000 GeV, y-axis spin-independent scattering cross-section 10⁻⁴⁹ to 10⁻⁴⁴ cm²; schematic exclusion curve with minimum about 2×10⁻⁴⁸ cm² near 40 GeV, as reached by leading xenon searches by 2024–25, rising to both sides, region above the curve excluded; neutrino-fog band roughly 10⁻⁴⁹ to 10⁻⁴⁸ cm², mass-dependent and schematic, below the curve. Panel B, annihilation: log-log plot, x-axis WIMP mass 1 to 1000 GeV, y-axis annihilation cross-section ⟨σv⟩ in cm³/s; horizontal line at the thermal relic target about 3×10⁻²⁶ cm³/s, labelled as the annihilation rate giving the observed abundance for a simple thermal relic. No curve from Panel A appears in Panel B and no annihilation value appears in Panel A; the two cross-sections have different units and no model-independent conversion.",
-   "alt": "Direct searches exclude scattering cross-sections above a curve reaching about 2×10⁻⁴⁸ square centimetres near 40 GeV by 2024–25; the thermal relic annihilation target, a different quantity in different units, belongs on its own panel."
+   "caption": "Direct searches exclude scattering cross-sections above a curve reaching about 2×10⁻⁴⁸ square centimetres near 40 GeV by 2024–25; the thermal relic annihilation target, a different quantity in different units, belongs on its own panel. Schematic figure with illustrative values, not a measured dataset.",
+   "alt": "Schematic plot figure — Search limits: scattering and annihilation are different quantities: Direct searches exclude scattering cross-sections above a curve reaching about 2×10⁻⁴⁸ square centimetres near 40 GeV by 2024–25; the thermal relic annihilation target, a different quantity in different units, belongs on its own panel."
   }
  ],
  "code": null,

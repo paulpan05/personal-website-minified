@@ -4,7 +4,7 @@
  "title": "Milky Way I: disk, bulge, halo, spiral structure",
  "half": "astronomy",
  "sectionId": "astronomy-f",
- "sectionTitle": "F ISM & Milky Way",
+ "sectionTitle": "ISM & Milky Way",
  "prereqs": [
   "AS11",
   "AS61"
@@ -297,14 +297,16 @@
    "title": "Milky Way components, edge-on",
    "kind": "cross-section",
    "spec": "x-axis radius -20 to 20 kpc, y-axis height -5 to 5 kpc; thin disk scale height 0.3 kpc, thick 0.9 kpc, bar/bulge to 3 kpc, stellar halo dots to 20 kpc, Sun marked at 8.2 kpc; dark halo shaded to 50 kpc inset note.",
-   "alt": "Disk, bar and stellar halo sit inside a much larger dark halo."
+   "caption": "Disk, bar and stellar halo sit inside a much larger dark halo.",
+   "alt": "Schematic cross-section figure \u2014 Milky Way components, edge-on: Disk, bar and stellar halo sit inside a much larger dark halo."
   },
   {
    "id": "d2",
    "title": "Rotation curve with and without halo",
    "kind": "plot",
    "spec": "x-axis radius 0-30 kpc, y-axis circular speed 0-260 km/s; observed flat ~225 km/s points with error bars; disk+bulge-only model falling to ~130 km/s at 30 kpc; disk+halo model flat.",
-   "alt": "Flat rotation far beyond the bright disk requires extended dark mass."
+   "caption": "Flat rotation far beyond the bright disk requires extended dark mass.",
+   "alt": "Schematic plot figure \u2014 Rotation curve with and without halo: Flat rotation far beyond the bright disk requires extended dark mass."
   }
  ],
  "code": {
@@ -749,7 +751,7 @@
   },
   {
    "sourceId": "draine-ism",
-   "note": "Cited in unit items."
+   "note": "Interstellar medium phases within the disk"
   }
  ],
  "datedFacts": [

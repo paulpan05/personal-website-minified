@@ -4,7 +4,7 @@
  "title": "Chemical evolution: enrichment, [Fe/H], alpha elements",
  "half": "astronomy",
  "sectionId": "astronomy-f",
- "sectionTitle": "F ISM & Milky Way",
+ "sectionTitle": "ISM & Milky Way",
  "prereqs": [
   "AS50",
   "AS54"
@@ -296,14 +296,16 @@
    "title": "Alpha knee diagram",
    "kind": "plot",
    "spec": "x-axis [Fe/H] -2.5 to 0.5, y-axis [alpha/Fe] -0.2 to 0.6; thick-disk track plateau 0.4 to knee at -0.5 then declining to 0; dwarf-galaxy track knee at -1.5; scatter band 0.05 dex.",
-   "alt": "Knee metallicity measures how fast early star formation proceeded."
+   "caption": "Knee metallicity measures how fast early star formation proceeded.",
+   "alt": "Schematic plot figure \u2014 Alpha knee diagram: Knee metallicity measures how fast early star formation proceeded."
   },
   {
    "id": "d2",
    "title": "Metallicity distribution: closed box vs inflow",
    "kind": "plot",
    "spec": "x-axis [Fe/H] -2 to 0.5, y-axis fraction of stars per dex; closed-box curve broad metal-poor tail; inflow model peaked near -0.1 with suppressed tail; observed histogram schematic.",
-   "alt": "Inflow suppresses the metal-poor tail that closed-box models overproduce."
+   "caption": "Inflow suppresses the metal-poor tail that closed-box models overproduce. Schematic figure with illustrative values, not a measured dataset.",
+   "alt": "Schematic plot figure \u2014 Metallicity distribution: closed box vs inflow: Inflow suppresses the metal-poor tail that closed-box models overproduce."
   }
  ],
  "code": {
@@ -748,7 +750,7 @@
   },
   {
    "sourceId": "sparke-gallagher-2e",
-   "note": "Cited in unit items."
+   "note": "Stellar populations and galactic chemical evolution context"
   }
  ],
  "datedFacts": [
