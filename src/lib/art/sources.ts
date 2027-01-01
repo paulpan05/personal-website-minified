@@ -18,6 +18,18 @@ export const ART_SOURCES: ArtSource[] = [
   ]
  },
  {
+  "id": "aamd-deaccession-2022",
+  "author": "Association of Art Museum Directors",
+  "title": "AAMD membership votes to change deaccessioning rules (direct-care policy)",
+  "publisher": "AAMD",
+  "year": 2022,
+  "edition": "30 Sept 2022 policy change",
+  "kind": "official",
+  "sections": [
+   13
+  ]
+ },
+ {
   "id": "aamd-registry",
   "author": "Association of Art Museum Directors",
   "title": "AAMD Object Registry",
@@ -128,7 +140,7 @@ export const ART_SOURCES: ArtSource[] = [
  },
  {
   "id": "alexander-2017",
-  "author": "Edward P. Alexander and Mary Alexander",
+  "author": "Edward P. Alexander, Mary Alexander, and Juilee Decker",
   "title": "Museums in Motion: An Introduction to the History and Functions of Museums",
   "publisher": "Rowman & Littlefield",
   "year": 2017,
@@ -1241,6 +1253,18 @@ export const ART_SOURCES: ArtSource[] = [
   ]
  },
  {
+  "id": "ellenberger-1949",
+  "author": "Wilhelm Ellenberger, Hermann Dittrich, and Hermann Baum",
+  "title": "An Atlas of Animal Anatomy for Artists",
+  "publisher": "Dover",
+  "year": 1949,
+  "edition": "English ed.",
+  "kind": "textbook",
+  "sections": [
+   10
+  ]
+ },
+ {
   "id": "elsner-2018",
   "author": "Jaś Elsner",
   "title": "The Art of the Roman Empire: AD 100-450",
@@ -1349,6 +1373,19 @@ export const ART_SOURCES: ArtSource[] = [
   "sections": [
    1,
    10
+  ]
+ },
+ {
+  "id": "fda-lead-glazed-pottery",
+  "author": "U.S. Food and Drug Administration",
+  "title": "Questions and Answers on Lead-Glazed Traditional Pottery; Cadmium in Food and Foodwares",
+  "publisher": "FDA",
+  "year": 2026,
+  "edition": "online, accessed 2026",
+  "kind": "official",
+  "url": "https://www.fda.gov/food/environmental-contaminants-food/questions-and-answers-lead-glazed-traditional-pottery",
+  "sections": [
+   11
   ]
  },
  {
@@ -1525,7 +1562,7 @@ export const ART_SOURCES: ArtSource[] = [
   "id": "gaut-2000",
   "author": "Berys Gaut",
   "title": "'Art' as a Cluster Concept",
-  "publisher": "Routledge (in Theories of Art Today, ed. Carroll)",
+  "publisher": "University of Wisconsin Press (in Theories of Art Today, ed. Carroll)",
   "year": 2000,
   "edition": "chapter",
   "kind": "peer-reviewed",
@@ -1936,6 +1973,18 @@ export const ART_SOURCES: ArtSource[] = [
   ]
  },
  {
+  "id": "hegewald-2009",
+  "author": "Julia A. B. Hegewald",
+  "title": "Jaina Temple Architecture in India",
+  "publisher": "G+H Verlag",
+  "year": 2009,
+  "edition": "1st",
+  "kind": "textbook",
+  "sections": [
+   8
+  ]
+ },
+ {
   "id": "heldman-1993",
   "author": "Marilyn E. Heldman et al., edited by Roderick Grierson",
   "title": "African Zion: The Sacred Art of Ethiopia",
@@ -2021,6 +2070,19 @@ export const ART_SOURCES: ArtSource[] = [
   ]
  },
  {
+  "id": "hu-2016-qiyun",
+  "author": "Xiaoyan Hu",
+  "title": "Discussion of qi yun and its translation",
+  "publisher": "Proceedings of the European Society for Aesthetics",
+  "year": 2016,
+  "edition": "vol. 8",
+  "kind": "peer-reviewed",
+  "url": "https://livrepository.liverpool.ac.uk/3009148/1/ESA-Proc-8-2016-Hu.pdf",
+  "sections": [
+   12
+  ]
+ },
+ {
   "id": "hume-1757",
   "author": "David Hume",
   "title": "Of the Standard of Taste",
@@ -2063,7 +2125,7 @@ export const ART_SOURCES: ArtSource[] = [
   "title": "ICOM Code of Ethics for Museums",
   "publisher": "ICOM",
   "year": 2017,
-  "edition": "2017 revision (orig. 1986)",
+  "edition": "2017 publication of the code substantively revised at Seoul in 2004 (orig. 1986)",
   "kind": "official",
   "sections": [
    13
@@ -2080,6 +2142,19 @@ export const ART_SOURCES: ArtSource[] = [
   "url": "https://www.icom-cc.org",
   "sections": [
    2,
+   13
+  ]
+ },
+ {
+  "id": "icom-red-lists",
+  "author": "International Council of Museums",
+  "title": "ICOM Red Lists of Cultural Objects at Risk",
+  "publisher": "ICOM",
+  "year": 2026,
+  "edition": "online, accessed 2026",
+  "kind": "official",
+  "url": "https://icom.museum/en/resources/red-lists/",
+  "sections": [
    13
   ]
  },
@@ -2113,6 +2188,18 @@ export const ART_SOURCES: ArtSource[] = [
   "id": "ipcc-ar6-wg2",
   "author": "IPCC",
   "title": "Climate Change 2022: Impacts, Adaptation and Vulnerability (AR6 WGII)",
+  "publisher": "Cambridge University Press",
+  "year": 2022,
+  "edition": "AR6",
+  "kind": "official",
+  "sections": [
+   8
+  ]
+ },
+ {
+  "id": "ipcc-ar6-wg3",
+  "author": "IPCC",
+  "title": "Climate Change 2022: Mitigation of Climate Change (AR6 WGIII), buildings chapter",
   "publisher": "Cambridge University Press",
   "year": 2022,
   "edition": "AR6",
@@ -2158,6 +2245,18 @@ export const ART_SOURCES: ArtSource[] = [
   "auditNotes": "Journal cited by topic; individual articles are not separately listed, so locators name the subject area rather than an article.",
   "sections": [
    2
+  ]
+ },
+ {
+  "id": "jain-neubauer-1981",
+  "author": "Jutta Jain-Neubauer",
+  "title": "The Stepwells of Gujarat in Art-Historical Perspective",
+  "publisher": "Abhinav Publications",
+  "year": 1981,
+  "edition": "1st",
+  "kind": "textbook",
+  "sections": [
+   8
   ]
  },
  {
@@ -2375,6 +2474,18 @@ export const ART_SOURCES: ArtSource[] = [
   "publisher": "Stone Bridge Press",
   "year": 1994,
   "edition": "1st ed.",
+  "kind": "textbook",
+  "sections": [
+   12
+  ]
+ },
+ {
+  "id": "korsmeyer-2004",
+  "author": "Carolyn Korsmeyer",
+  "title": "Gender and Aesthetics: An Introduction",
+  "publisher": "Routledge",
+  "year": 2004,
+  "edition": "1st",
   "kind": "textbook",
   "sections": [
    12
@@ -2755,8 +2866,8 @@ export const ART_SOURCES: ArtSource[] = [
   "author": "Michael F. Marra (ed.)",
   "title": "Modern Japanese Aesthetics: A Reader",
   "publisher": "University of Hawai'i Press",
-  "year": 2001,
-  "edition": "1st ed.",
+  "year": 1999,
+  "edition": "1st ed. (1999)",
   "kind": "primary",
   "sections": [
    12
@@ -3056,11 +3167,11 @@ export const ART_SOURCES: ArtSource[] = [
   ]
  },
  {
-  "id": "naficy-2011",
+  "id": "naficy-2012",
   "author": "Hamid Naficy",
-  "title": "A Social History of Iranian Cinema, vol. 4",
+  "title": "A Social History of Iranian Cinema, vol. 4: The Globalizing Era, 1984-2010",
   "publisher": "Duke University Press",
-  "year": 2011,
+  "year": 2012,
   "edition": "1st ed.",
   "kind": "textbook",
   "sections": [
@@ -3086,6 +3197,18 @@ export const ART_SOURCES: ArtSource[] = [
   "publisher": "U.S. Government Publishing Office",
   "year": 1990,
   "edition": "Pub. L. 101-601",
+  "kind": "primary",
+  "sections": [
+   13
+  ]
+ },
+ {
+  "id": "nagpra-cfr-10",
+  "author": "U.S. Department of the Interior",
+  "title": "43 CFR Part 10, Native American Graves Protection and Repatriation Act Regulations (2023 final rule, effective 12 Jan 2024)",
+  "publisher": "Federal Register / eCFR",
+  "year": 2024,
+  "edition": "2023 final rule",
   "kind": "primary",
   "sections": [
    13
@@ -3237,7 +3360,8 @@ export const ART_SOURCES: ArtSource[] = [
   "edition": "1st ed.",
   "kind": "peer-reviewed",
   "sections": [
-   7
+   7,
+   12
   ]
  },
  {
@@ -3605,6 +3729,19 @@ export const ART_SOURCES: ArtSource[] = [
   "kind": "museum",
   "sections": [
    2
+  ]
+ },
+ {
+  "id": "princeton-sculpture-safety",
+  "author": "Princeton University Environmental Health and Safety",
+  "title": "Art Safety: Sculpture",
+  "publisher": "Princeton University",
+  "year": 2026,
+  "edition": "online, accessed 2026",
+  "kind": "official",
+  "url": "https://ehs.princeton.edu/health-safety-the-campus-community/art-theater-safety/art-safety/sculpture",
+  "sections": [
+   11
   ]
  },
  {
@@ -4015,6 +4152,19 @@ export const ART_SOURCES: ArtSource[] = [
   ]
  },
  {
+  "id": "smithsonian-benin-2022",
+  "author": "Smithsonian Institution",
+  "title": "Smithsonian Returns 29 Benin Bronzes to the National Commission for Museums and Monuments",
+  "publisher": "Smithsonian",
+  "year": 2022,
+  "edition": "news release, 11 Oct 2022",
+  "kind": "official",
+  "url": "https://www.si.edu/newsdesk/releases/smithsonian-returns-29-benin-bronzes-national-commission-museums-and-monuments",
+  "sections": [
+   13
+  ]
+ },
+ {
   "id": "smithsonian-open-access",
   "author": "Smithsonian Institution",
   "title": "Smithsonian Open Access policy (CC0)",
@@ -4400,6 +4550,18 @@ export const ART_SOURCES: ArtSource[] = [
   ]
  },
  {
+  "id": "usco-ai-2025",
+  "author": "U.S. Copyright Office",
+  "title": "Copyright and Artificial Intelligence, Part 2: Copyrightability",
+  "publisher": "U.S. Copyright Office",
+  "year": 2025,
+  "edition": "report",
+  "kind": "official",
+  "sections": [
+   12
+  ]
+ },
+ {
   "id": "vara-1990",
   "author": "United States Congress",
   "title": "Visual Artists Rights Act, 17 U.S.C. section 106A",
@@ -4572,6 +4734,18 @@ export const ART_SOURCES: ArtSource[] = [
   "kind": "peer-reviewed",
   "sections": [
    6
+  ]
+ },
+ {
+  "id": "wordsworth-1802",
+  "author": "William Wordsworth",
+  "title": "Preface to Lyrical Ballads (1802 expanded version)",
+  "publisher": "T. N. Longman and O. Rees",
+  "year": 1802,
+  "edition": "1802",
+  "kind": "primary",
+  "sections": [
+   12
   ]
  },
  {
