@@ -64,6 +64,7 @@ import {
 } from '@/lib/study/agentic-platforms/content'
 import { BIG_IDEAS_LESSONS } from '@/lib/big-ideas/tracks'
 import { APOLOGETICS_UNITS } from '@/lib/apologetics/content'
+import { HISTORY_UNITS } from '@/lib/history/content'
 import type { CitationGroup, CitationItem } from '@/lib/study/citations'
 import type { CitationFields, StudyUnit } from '@/lib/study/types'
 
@@ -193,6 +194,36 @@ export function citationGroups(): CitationGroup[] {
       name: 'apologetics quiz',
       items: APOLOGETICS_UNITS.flatMap((unit) =>
         items(`apologetics ${unit.id}`, 'quiz', unit.quiz),
+      ),
+    },
+    {
+      name: 'history bullets',
+      items: HISTORY_UNITS.flatMap((unit) =>
+        unit.sections.flatMap((section) =>
+          section.bullets.map((bullet, i) => ({
+            label: `history bullet ${unit.id}.${section.id}[${i}]`,
+            sourceRefs: bullet.sourceRefs,
+            synthesis: bullet.synthesis,
+          })),
+        ),
+      ),
+    },
+    {
+      name: 'history cards',
+      items: HISTORY_UNITS.flatMap((unit) =>
+        items(`history ${unit.id}`, 'card', unit.cards),
+      ),
+    },
+    {
+      name: 'history quiz',
+      items: HISTORY_UNITS.flatMap((unit) =>
+        items(`history ${unit.id}`, 'quiz', unit.quiz),
+      ),
+    },
+    {
+      name: 'history prompts',
+      items: HISTORY_UNITS.flatMap((unit) =>
+        items(`history ${unit.id}`, 'prompt', unit.prompts),
       ),
     },
     {

@@ -20,7 +20,9 @@ import {
   isApologeticsHost,
   isCookingHost,
   isEtchHost,
+  isHistoryHost,
   isMathHost,
+  isLiteratureHost,
   isStudyHost,
   isTravelHost,
   isWritingHost,
@@ -63,6 +65,22 @@ export async function generateMetadata(): Promise<Metadata> {
       title: 'Apologetics',
       description:
         'Apologetics training for Christians: argument-shaped units, flashcards, quiz, and practice judged on accuracy and gentleness.',
+      robots: { index: false, follow: false },
+    }
+  }
+  if (isHistoryHost(host)) {
+    return {
+      title: 'History',
+      description:
+        'College-level world history, c. 15,000 BCE to 2000: every region, cited study layers, maps, timelines, flashcards, quiz, and source-criticism practice.',
+      robots: { index: false, follow: false },
+    }
+  }
+  if (isLiteratureHost(host)) {
+    return {
+      title: 'Literature',
+      description:
+        "College-level literature across the world's traditions: close reading, form, theory, and criticism, with plans, flashcards, quiz, practice, and lectures.",
       robots: { index: false, follow: false },
     }
   }
@@ -123,6 +141,16 @@ export default async function Home() {
     const { ApologeticsHome } =
       await import('@/components/Apologetics/ApologeticsApp')
     return <ApologeticsHome homeHref="/" />
+  }
+  if (isHistoryHost(host)) {
+    const { HistoryHome } =
+      await import('@/components/History/HistoryApp')
+    return <HistoryHome homeHref="/" />
+  }
+  if (isLiteratureHost(host)) {
+    const { LiteratureHome } =
+      await import('@/components/Literature/LiteratureApp')
+    return <LiteratureHome homeHref="/" />
   }
   if (isEtchHost(host)) {
     const { EtchHome } = await import('@/components/Etch/EtchApp')

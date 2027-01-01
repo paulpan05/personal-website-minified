@@ -372,6 +372,26 @@ Workers via OpenNext. Canonical origin:
   research via cloud browser, owner logs in himself if auth
   blocks; no paid keys, no signups by Muse. Full detail:
   `docs/travel.md`.
+## History
+
+- History at history.paulpan.net + history.panpaul.com root
+  (home `/`, units `/history/<unit>` with cards/quiz/practice,
+  review `/history/review`; preview home `/history` on
+  dev/preview hosts only); other real hosts 404 those paths,
+  history hosts 404 other apps' paths. Public signed-out,
+  noindex, Sites Hub + footer domain-paired, not main nav.
+  Progress key `history` (assessment section only, distinct from
+  the Study attempt-history log / Language Library); `/api/state`
+  surface-scoped. Typed data in `src/lib/history/` (section
+  registry holds the planned curriculum, counts derived, per-item
+  citations, coverage-derived quiz, gates in `gates.ts` +
+  `tests/history-surface.spec.ts`). Shared auth serves on history hosts;
+  Google SSO per-surface (`HISTORY_GOOGLE_*`, inert until both
+  set, own project/consent, never another surface's URIs).
+  Lectures: R2 `history/<unit>/` short+deep, sidecar
+  metadata.json manifest-last + fingerprint gate, honest absence
+  state until a complete pair publishes.
+  Full detail: `docs/history.md`.
 
 ## Math
 
@@ -395,3 +415,26 @@ Workers via OpenNext. Canonical origin:
   project (`MATH_GOOGLE_*`, inert until both set). Sites Hub +
   footer domain-paired, no main-nav entry. Detail:
   `docs/math.md`.
+## Literature
+
+- Literature at literature.paulpan.net + literature.panpaul.com
+  root (home `/`, sections `/literature/<section>`, modules
+  `/literature/<section>/<slug>` with Read/Cards/Quiz/Practice/
+  Lecture tabs; preview home `/literature` on dev hosts); other
+  hosts 404 those paths, literature hosts 404 other apps' paths.
+  Public signed-out, noindex, sign-in only for progress. Separate
+  Study-form college site (224 modules, 18 sections, owner-approved
+  plan Dec 31, 2026), NOT a Study section: progress under
+  assessment key `literature`, absent from Study nav/hub; joins
+  Sites Hub listing domain-paired, not main nav. Content typed
+  JSON per section in `src/lib/literature/content/` with per-item
+  citations into each module's source list, excerpt rights budget
+  (PD/open ≤180 words, in-copyright ≤60, translator named),
+  interpretations attributed, no claim-status labels/verdict
+  stamps, no needs-review disclosure wording in any layer
+  (absence-gated in `tests/literature.spec.ts`). Short + deep
+  lectures in private R2 `literature-v1/<slug>/` via
+  `/api/literature-lecture/...`, fingerprint-gated manifest.
+  Google SSO own project (`LITERATURE_GOOGLE_*`, inert until
+  console setup; never add literature URIs to another project).
+  Full detail: `docs/literature.md`.

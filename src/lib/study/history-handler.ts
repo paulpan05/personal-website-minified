@@ -43,17 +43,21 @@ export async function handleHistoryGet(request: Request): Promise<Response> {
     const validSection =
       sectionParam === null ||
       isStudySection(sectionParam) ||
-      sectionParam === 'apologetics'
+      sectionParam === 'apologetics' ||
+      sectionParam === 'history'
     if (
       (type !== 'submission' && type !== 'rubric') ||
       id === null ||
       !validSection ||
-      (type === 'submission' && sectionParam === 'apologetics')
+      (type === 'submission' &&
+        (sectionParam === 'apologetics' || sectionParam === 'history'))
     ) {
       return Response.json({ error: 'unknown history item' }, { status: 400 })
     }
-    const section: StudySection | 'apologetics' | null =
-      isStudySection(sectionParam) || sectionParam === 'apologetics'
+    const section: StudySection | 'apologetics' | 'history' | null =
+      isStudySection(sectionParam) ||
+      sectionParam === 'apologetics' ||
+      sectionParam === 'history'
         ? sectionParam
         : null
     if (type === 'submission') {

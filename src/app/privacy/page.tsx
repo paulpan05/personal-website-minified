@@ -3,7 +3,13 @@ import type { Metadata } from 'next'
 import StudyGate from '@/components/Study/StudyGate'
 import { authAppName, authSurface } from '@/lib/study/auth-surface'
 import { assertAuthHost } from '@/lib/study/host-guard'
-import { apologeticsHomeHref, etchHomeHref, isWritingHost } from '@/lib/study/hosts'
+import {
+  apologeticsHomeHref,
+  etchHomeHref,
+  historyHomeHref,
+  isWritingHost,
+  literatureHomeHref,
+} from '@/lib/study/hosts'
 import { WritingPrivacy } from '@/components/Writing/WritingApp'
 import { writingPrivacyMetadata } from '@/lib/writing/metadata'
 import { NAV_ENTRIES } from '@/lib/study/sections'
@@ -32,7 +38,7 @@ export async function generateMetadata(): Promise<Metadata> {
     // follows the same signal. Other surfaces: privacy stays
     // indexable (public policy linked from sign-in/Google consent).
     robots:
-      surface === 'cooking'
+      surface === 'cooking' || surface === 'history'
         ? { index: false, follow: false }
         : { index: true, follow: true },
     ...socialMetadata({
@@ -128,7 +134,11 @@ export default async function Page() {
           ? etchHomeHref(host)
           : surface === 'apologetics'
             ? apologeticsHomeHref(host)
-            : '/'
+            : surface === 'history'
+              ? historyHomeHref(host)
+            : surface === 'literature'
+              ? literatureHomeHref(host)
+              : '/'
       }
       backLabel={
         cooking
@@ -137,7 +147,11 @@ export default async function Page() {
             ? 'Etch'
             : surface === 'apologetics'
               ? 'Apologetics'
-              : 'Study'
+              : surface === 'history'
+                ? 'History'
+              : surface === 'literature'
+                ? 'Literature'
+                : 'Study'
       }
       mergePrompt={!cooking}
     >
@@ -188,6 +202,25 @@ export default async function Page() {
               account (shared with Study Hub) is only needed to save
               and sync unit progress, flashcard state, quiz attempts,
               and practice answers and rubric attempts.
+            </p>
+          ) : surface === 'history' ? (
+            <p>
+              History is a college-level world-history study site. You
+              can browse units, maps, timelines, and lectures without
+              an account. An account (shared with Study Hub) is only
+              needed to save and sync unit progress, flashcard state,
+              quiz attempts, and practice answers and rubric attempts.
+              Lecture media is served from private storage through
+              signed, expiring links; viewing a lecture creates no
+              account record.
+            </p>
+          ) : surface === 'literature' ? (
+            <p>
+              Literature is a college-level literature study site. You
+              can browse modules without an account. An account (shared
+              with Study Hub) is only needed to save and sync module
+              progress, flashcard state, quiz attempts, and practice
+              answers and rubric attempts.
             </p>
           ) : (
             <>

@@ -44,11 +44,25 @@ export function publicSurfacesForHost(host: string): PublicSurface[] {
 			audience: "For people building with AI agents.",
 		},
 		{
+			label: "History",
+			href: site.historyHref,
+			blurb:
+				"College-level world history, c. 15,000 BCE to 2000: every region, cited study layers, maps, timelines, flashcards, quiz, and source-criticism practice.",
+			audience: "For anyone studying history itself, in depth.",
+		},
+		{
 			label: "Math",
 			href: site.mathHref,
 			blurb:
 				"University mathematics from proof foundations through calculus, linear algebra, discrete mathematics, and probability — plans, flashcards, quiz, and practice from vetted textbooks.",
 			audience: "For self-learners and engineers building real fluency.",
+		},
+		{
+			label: "Literature",
+			href: site.literatureHref,
+			blurb:
+				"College-level literature across the world's traditions — close reading, form, theory, and criticism in named editions and translations, with plans, flashcards, quiz, practice, and lectures.",
+			audience: "For readers studying literature in depth.",
 		},
 		{
 			label: "Apologetics",

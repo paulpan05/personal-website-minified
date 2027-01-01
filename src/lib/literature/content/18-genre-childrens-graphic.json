@@ -1,0 +1,4926 @@
+{
+ "section": 18,
+ "modules": [
+  {
+   "code": "GE1",
+   "slug": "genre-theory-popular-forms",
+   "title": "Genre Theory & Popular Forms",
+   "question": "What is a genre — a set of rules, a marketing shelf, a reader contract — and who decides what counts as “literary”?",
+   "prereqs": [
+    "LF2"
+   ],
+   "hours": 3.5,
+   "accelerated": true,
+   "entry": {
+    "invitation": "You already use genre every time you pick a book expecting a mystery, a romance, or a scare.",
+    "whyItMatters": "Genre expectations shape what writers can do quickly and what readers notice. They also shape prestige: some kinds of writing get taught and reviewed as serious, others get shelved as entertainment.",
+    "shortAnswer": "A genre is best understood as a shared set of expectations, not a fixed rulebook. Readers recognise a family resemblance among works: recurring situations, character types, settings, tones, and ways of ending. Writers can fulfil those expectations, delay them, mix them with another genre, or break them for effect, and the effect depends on readers knowing the pattern. Publishers, bookshops, prizes, and syllabuses also sort books into genres, so a label is partly a marketing and institutional decision, not only a property of the text. That is why the border between literary and popular fiction keeps moving. A work can use popular forms with great formal ambition, and a respectable literary novel can quietly rely on romance or crime plotting. Genre study therefore asks who made a category, what work it does, and what it hides.",
+    "canSay": [
+     "Genre is a set of shared expectations, not an essence.",
+     "Labels are made by texts, readers, and institutions together.",
+     "Breaking a genre rule works only if readers know the rule."
+    ],
+    "shouldNotClaim": [
+     "Every member of a genre must share one defining feature.",
+     "Popular genres are simple while literary fiction has no genre."
+    ],
+    "sixtySeconds": "Genre is a contract of expectations between writers, readers, and the institutions that shelve books. Works resemble each other in clusters of traits rather than obeying one law. Studying genre means asking who drew the boundary and what that boundary makes visible or invisible."
+   },
+   "primary": {
+    "work": "Edgar Allan Poe, \"The Murders in the Rue Morgue\" (1841), with H. G. Wells, The Time Machine (1895), and Jane Austen, Pride and Prejudice (1813), as public-domain exemplars",
+    "edition": "Project Gutenberg public-domain texts",
+    "translator": null,
+    "rights": "public-domain",
+    "excerpt": {
+     "text": "The mental features discoursed of as the analytical, are, in themselves, but little susceptible of analysis. We appreciate them only in their effects.",
+     "attribution": "Edgar Allan Poe, “The Murders in the Rue Morgue” (1841), Project Gutenberg text"
+    },
+    "readingNote": "Read the Poe tale in full first (it is short), then the Wells and Austen public-domain passages named above. Full texts are openly available at Project Gutenberg."
+   },
+   "sections": [
+    {
+     "id": "context",
+     "title": "Context and stakes",
+     "bullets": [
+      {
+       "text": "Nineteenth-century magazines and cheap print multiplied specialised kinds of story for specialised audiences, making genre a commercial as well as literary fact.",
+       "sourceRefs": [
+        {
+         "sourceId": "frow",
+         "locator": "chapters on genre, value, and institutions"
+        }
+       ]
+      },
+      {
+       "text": "John Frow notes that twentieth-century criticism often ranked genres, treating popular forms as formulaic and literary fiction as formally free — a hierarchy his account of genre as social action sets out to explain.",
+       "sourceRefs": [
+        {
+         "sourceId": "frow",
+         "locator": "chapters on genre, value, and institutions"
+        }
+       ]
+      },
+      {
+       "text": "Todorov's study of the fantastic shows a genre defined by a reader's hesitation between natural and supernatural explanations.",
+       "sourceRefs": [
+        {
+         "sourceId": "todorov-fantastic",
+         "locator": "ch. 2, 'Definition of the Fantastic'"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "close-reading",
+     "title": "Close reading",
+     "bullets": [
+      {
+       "text": "Poe opens not with the crime but with a theory of analysis, training the reader to value reasoning over sensation.",
+       "sourceRefs": [
+        {
+         "sourceId": "poe",
+         "locator": "'The Murders in the Rue Morgue', opening discussion of analysis"
+        }
+       ]
+      },
+      {
+       "text": "Dupin's feats are narrated by a companion who marvels, so the reader is positioned as pupil rather than equal solver.",
+       "sourceRefs": [
+        {
+         "sourceId": "poe",
+         "locator": "the Dupin episodes of 'The Murders in the Rue Morgue'"
+        }
+       ]
+      },
+      {
+       "text": "The locked-room puzzle promises that apparently impossible events will receive a material explanation.",
+       "sourceRefs": [
+        {
+         "sourceId": "poe",
+         "locator": "the Rue Morgue investigation"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "form",
+     "title": "Form and structure",
+     "bullets": [
+      {
+       "text": "Family resemblance: members share overlapping traits, with no single trait present in every member.",
+       "sourceRefs": [
+        {
+         "sourceId": "fowler",
+         "locator": "chapters on the generic repertoire and family resemblance"
+        }
+       ]
+      },
+      {
+       "text": "Genre mixing, such as a romance inside a crime plot, creates meaning from the friction between expectations.",
+       "sourceRefs": [
+        {
+         "sourceId": "frow",
+         "locator": "chapters on genre mixing and transformation"
+        }
+       ]
+      },
+      {
+       "text": "Parody and inversion are legible only against the pattern they distort.",
+       "sourceRefs": [
+        {
+         "sourceId": "fowler",
+         "locator": "chapters on generic change and prestige"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "readings",
+     "title": "How it has been read",
+     "bullets": [
+      {
+       "text": "John Frow argues genres are social actions: they organise knowledge, value, and who may speak.",
+       "sourceRefs": [
+        {
+         "sourceId": "frow",
+         "locator": "chapters on genre, value, and institutions"
+        }
+       ]
+      },
+      {
+       "text": "Tzvetan Todorov treats the fantastic as a structural effect of hesitation, not a list of monsters.",
+       "sourceRefs": [
+        {
+         "sourceId": "todorov-fantastic",
+         "locator": "ch. 2, 'Definition of the Fantastic'"
+        }
+       ]
+      },
+      {
+       "text": "Alastair Fowler distinguishes kinds, modes, and subgenres, and stresses that generic repertoires change over time.",
+       "sourceRefs": [
+        {
+         "sourceId": "fowler",
+         "locator": "chapters on kinds, modes, and subgenres"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "limits",
+     "title": "Limits and open questions",
+     "bullets": [
+      {
+       "text": "A taxonomy can harden into a shelf label that stops readers noticing hybrid or translated works that fit poorly.",
+       "sourceRefs": [
+        {
+         "sourceId": "frow",
+         "locator": "Introduction and concluding chapter"
+        }
+       ]
+      },
+      {
+       "text": "Prestige hierarchies are historical: forms once dismissed, such as the novel itself, can become central.",
+       "sourceRefs": [
+        {
+         "sourceId": "fowler",
+         "locator": "chapters on generic change and prestige"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "diagram": {
+    "kind": "compare",
+    "title": "Shelf label versus reader contract",
+    "caption": "Two ways of seeing the same genre label.",
+    "items": [
+     {
+      "label": "Shelf",
+      "detail": "Where a shop, prize, or syllabus files the book"
+     },
+     {
+      "label": "Repertoire",
+      "detail": "Recurring situations, figures, tones, and endings"
+     },
+     {
+      "label": "Contract",
+      "detail": "What readers expect and writers may bend"
+     },
+     {
+      "label": "Prestige",
+      "detail": "Which labels gain teaching and review attention"
+     }
+    ]
+   },
+   "sources": [
+    {
+     "id": "frow",
+     "title": "Genre, 2nd ed.",
+     "author": "John Frow",
+     "publisher": "Routledge",
+     "kind": "academic-book"
+    },
+    {
+     "id": "todorov-fantastic",
+     "title": "The Fantastic: A Structural Approach to a Literary Genre, trans. Richard Howard",
+     "author": "Tzvetan Todorov",
+     "publisher": "Cornell University Press",
+     "kind": "academic-book"
+    },
+    {
+     "id": "fowler",
+     "title": "Kinds of Literature",
+     "author": "Alastair Fowler",
+     "publisher": "Harvard University Press",
+     "kind": "academic-book"
+    },
+    {
+     "id": "poe",
+     "title": "\"The Murders in the Rue Morgue\" (1841); The Time Machine (1895); Pride and Prejudice (1813)",
+     "author": "Edgar Allan Poe; H. G. Wells; Jane Austen",
+     "publisher": "Project Gutenberg",
+     "kind": "primary-text"
+    }
+   ],
+   "cards": [
+    {
+     "id": "GE1-C1",
+     "front": "What is genre as family resemblance?",
+     "back": "Members share overlapping clusters of traits; no single trait need appear in every member.",
+     "sourceRefs": [
+      {
+       "sourceId": "fowler",
+       "locator": "chapters on the generic repertoire and family resemblance"
+      }
+     ]
+    },
+    {
+     "id": "GE1-C2",
+     "front": "How does Todorov define the fantastic?",
+     "back": "By hesitation between natural and supernatural explanations of an uncanny event.",
+     "sourceRefs": [
+      {
+       "sourceId": "todorov-fantastic",
+       "locator": "ch. 2, 'Definition of the Fantastic'"
+      }
+     ]
+    },
+    {
+     "id": "GE1-C3",
+     "front": "Why is a genre label partly institutional?",
+     "back": "Publishers, shops, prizes, and syllabuses sort and rank books, shaping what readers expect.",
+     "sourceRefs": [
+      {
+       "sourceId": "frow",
+       "locator": "Introduction and concluding chapter"
+      }
+     ]
+    },
+    {
+     "id": "GE1-C4",
+     "front": "What does Poe's opening train the reader to value?",
+     "back": "Analysis and reasoning, presented before the crime itself is narrated.",
+     "sourceRefs": [
+      {
+       "sourceId": "poe",
+       "locator": "'The Murders in the Rue Morgue', opening discussion of analysis"
+      }
+     ]
+    },
+    {
+     "id": "GE1-C5",
+     "front": "Why does breaking a genre rule have an effect?",
+     "back": "Because readers recognise the expected pattern that is being delayed or inverted.",
+     "sourceRefs": [
+      {
+       "sourceId": "frow",
+       "locator": "chapters on genre mixing and transformation"
+      }
+     ]
+    },
+    {
+     "id": "GE1-C6",
+     "front": "What mistake follows from treating literary fiction as genreless?",
+     "back": "It hides the romance, crime, or quest patterns literary works also rely on.",
+     "sourceRefs": [
+      {
+       "sourceId": "frow",
+       "locator": "chapters on genre, value, and institutions"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "id": "GE1-Q1",
+     "question": "In family-resemblance accounts, members of a genre share what?",
+     "options": [
+      "Overlapping clusters of traits",
+      "A fixed list of rules set by critics",
+      "A common publisher and cover design",
+      "One identical trait across the works"
+     ],
+     "correct": 0,
+     "explanation": "Traits overlap across members without one essence defining all of them.",
+     "sourceRefs": [
+      {
+       "sourceId": "fowler",
+       "locator": "chapters on the generic repertoire and family resemblance"
+      }
+     ]
+    },
+    {
+     "id": "GE1-Q2",
+     "question": "Todorov's fantastic depends chiefly on which reader state?",
+     "options": [
+      "Complete certainty that magic is real",
+      "Hesitation between two rival explanations",
+      "Boredom with an overly familiar monster",
+      "Recognition of a parodied earlier genre"
+     ],
+     "correct": 1,
+     "explanation": "The fantastic lasts while natural and supernatural accounts both remain possible.",
+     "sourceRefs": [
+      {
+       "sourceId": "todorov-fantastic",
+       "locator": "ch. 2, 'Definition of the Fantastic'"
+      }
+     ]
+    },
+    {
+     "id": "GE1-Q3",
+     "question": "Poe begins “The Murders in the Rue Morgue” with what?",
+     "options": [
+      "A chase through the streets of Paris",
+      "A confession by the guilty servant",
+      "A discussion of analytical powers",
+      "A newspaper report of the double murder"
+     ],
+     "correct": 2,
+     "explanation": "The tale opens with a theory of analysis before narrating the crime.",
+     "sourceRefs": [
+      {
+       "sourceId": "poe",
+       "locator": "'The Murders in the Rue Morgue', opening discussion of analysis"
+      }
+     ]
+    },
+    {
+     "id": "GE1-Q4",
+     "question": "For Frow, genre labels also do which kind of work?",
+     "options": [
+      "They weaken institutional influence on reading",
+      "They translate foreign works automatically",
+      "They signal a work's artistic quality",
+      "They organise knowledge, value, and access"
+     ],
+     "correct": 3,
+     "explanation": "Genres are social actions that sort texts and readers, not neutral containers.",
+     "sourceRefs": [
+      {
+       "sourceId": "frow",
+       "locator": "chapters on genre, value, and institutions"
+      }
+     ]
+    },
+    {
+     "id": "GE1-Q5",
+     "question": "A parody of a detective story is legible mainly because readers what?",
+     "options": [
+      "Recognise the pattern being distorted",
+      "Prefer parody to serious narrative treatment",
+      "Have memorised the author's biography",
+      "Set aside expectations about detection"
+     ],
+     "correct": 0,
+     "explanation": "Distortion registers only against a known generic pattern.",
+     "sourceRefs": [
+      {
+       "sourceId": "fowler",
+       "locator": "chapters on generic change and prestige"
+      }
+     ]
+    },
+    {
+     "id": "GE1-Q6",
+     "question": "Which claim about popular and literary fiction is defensible?",
+     "options": [
+      "Genre labels stay stable over historical time",
+      "Literary works may rely on popular plotting",
+      "Popular forms seldom use formal experiment",
+      "Marketing sits outside genre categories"
+     ],
+     "correct": 1,
+     "explanation": "Literary fiction often borrows crime or romance structures while gaining prestige.",
+     "sourceRefs": [
+      {
+       "sourceId": "frow",
+       "locator": "chapters on genre, value, and institutions"
+      }
+     ]
+    }
+   ],
+   "practice": {
+    "id": "GE1-P1",
+    "title": "Test a genre label",
+    "prompt": "Choose one assigned exemplar (Poe, Wells, or Austen). Argue whether its genre label describes the text, the reader contract, or the shelf it is sold from, using two specific features.",
+    "answerSections": [
+     {
+      "id": "claim",
+      "label": "Claim",
+      "placeholder": "State one arguable claim in two sentences."
+     },
+     {
+      "id": "evidence",
+      "label": "Textual evidence",
+      "placeholder": "Cite two specific details and explain what each does."
+     },
+     {
+      "id": "counter",
+      "label": "Counter-reading",
+      "placeholder": "Give the strongest rival reading and answer it."
+     }
+    ],
+    "rubric": [
+     {
+      "section": "claim",
+      "criterion": "Claim is specific, arguable, and answers the prompt",
+      "points": 4,
+      "guidance": "No plot summary standing in for a claim."
+     },
+     {
+      "section": "evidence",
+      "criterion": "Two details are accurately described and analysed, not merely quoted",
+      "points": 4,
+      "guidance": "Tie each detail to the claim's mechanism."
+     },
+     {
+      "section": "counter",
+      "criterion": "A plausible rival reading is stated fairly and answered with evidence",
+      "points": 2,
+      "guidance": "Do not invent a weak opponent."
+     }
+    ],
+    "modelAnswer": {
+     "claim": "Poe's tale is detective fiction chiefly as a reader contract: it promises that disorder will yield to analysis.",
+     "evidence": "The opening theorises analysis before the crime, and the locked room promises a material explanation for an apparently impossible event.",
+     "counter": "A rival reading says the tale is a horror story of brutal violence; the violence is real, but narration keeps returning attention to reasoning and explanation."
+    },
+    "sourceRefs": [
+     {
+      "sourceId": "frow",
+      "locator": "Introduction and concluding chapter"
+     }
+    ]
+   }
+  },
+  {
+   "code": "GE2",
+   "slug": "detective-crime-fiction",
+   "title": "Detective & Crime Fiction",
+   "question": "How does detection turn reading into clue-work — Poe, Doyle, Christie, and global crime traditions (e.g. Japanese *honkaku*, Scandinavian noir)?",
+   "prereqs": [
+    "GE1"
+   ],
+   "hours": 4,
+   "accelerated": true,
+   "entry": {
+    "invitation": "A detective story turns you into a second investigator, weighing every detail for hidden significance.",
+    "whyItMatters": "Crime fiction is one of the world's most travelled popular forms. Its puzzles also encode ideas about evidence, policing, class, and who is believed.",
+    "shortAnswer": "Detective fiction organises reading around a gap in knowledge: a crime has happened, and the story reconstructs how and by whom. Poe's Dupin and Doyle's Holmes make reasoning itself the spectacle, usually through a companion who reports and marvels. Golden-age writers such as Agatha Christie turned that into fair play, where clues are shown to the reader before the solution. Later and global traditions change the contract. Japanese honkaku, meaning orthodox puzzle mystery, prizes logical construction. Scandinavian noir and much modern crime writing shift attention from the puzzle to institutions, social damage, and investigators who are themselves compromised. The clue therefore does double work: it is evidence inside the story and a signal to the reader about what kind of attention this book rewards.",
+    "canSay": [
+     "Detection reconstructs a past crime from present traces.",
+     "Fair play means clues are available before the solution.",
+     "Noir shifts weight from puzzle to society and damage."
+    ],
+    "shouldNotClaim": [
+     "All crime fiction aims at a fair-play puzzle.",
+     "The detective is always a neutral agent of justice."
+    ],
+    "sixtySeconds": "Detective fiction makes reading into clue-work: a past crime is rebuilt from traces. Poe and Doyle stage reasoning, Christie formalises fair play, and later traditions such as honkaku and noir revise the contract. Always ask what counts as evidence, and who gets believed."
+   },
+   "primary": {
+    "work": "Poe’s Dupin tales; Arthur Conan Doyle, The Adventures of Sherlock Holmes (1892); Agatha Christie, The Murder of Roger Ackroyd (1926), brief quotation only; Seishi Yokomizo, The Honjin Murders, trans. Louise Heal Kawai, and Edogawa Ranpo in James B. Harris’s translation, brief quotation only",
+    "edition": "Project Gutenberg public-domain texts for Poe and Doyle; library copies for Christie and translated Japanese works",
+    "translator": "Louise Heal Kawai (Seishi Yokomizo, The Honjin Murders); James B. Harris (Edogawa Ranpo, Japanese Tales of Mystery and Imagination)",
+    "rights": "in-copyright-brief-quote",
+    "excerpt": {
+     "text": "To Sherlock Holmes she is always the woman. I have seldom heard him mention her under any other name.",
+     "attribution": "Arthur Conan Doyle, “A Scandal in Bohemia,” in The Adventures of Sherlock Holmes (1892), Project Gutenberg text"
+    },
+    "readingNote": "Read two Holmes stories and one Dupin tale in full from Project Gutenberg. Christie and the Japanese writers are excerpt-first: use a library copy and do not treat excerpts as the whole novel."
+   },
+   "sections": [
+    {
+     "id": "context",
+     "title": "Context and stakes",
+     "bullets": [
+      {
+       "text": "Urban policing, newspapers, and forensic science made the trace and the clue culturally legible in the nineteenth century.",
+       "sourceRefs": [
+        {
+         "sourceId": "knight",
+         "locator": "chapters on death, detection, and diversity"
+        }
+       ]
+      },
+      {
+       "text": "Magazine publication suited self-contained cases that could be read in any order.",
+       "sourceRefs": [
+        {
+         "sourceId": "knight",
+         "locator": "Introduction and chapters on the crime story's history"
+        }
+       ]
+      },
+      {
+       "text": "Christie's 1926 narrator twist tested the fair-play contract and remains a reference point for its limits.",
+       "sourceRefs": [
+        {
+         "sourceId": "knight",
+         "locator": "chapter on the golden age and Christie"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "close-reading",
+     "title": "Close reading",
+     "bullets": [
+      {
+       "text": "Watson's admiration frames Holmes's deductions as performance, delaying explanation to create wonder.",
+       "sourceRefs": [
+        {
+         "sourceId": "doyle",
+         "locator": "“A Scandal in Bohemia”"
+        }
+       ]
+      },
+      {
+       "text": "In “A Scandal in Bohemia,” Irene Adler outwits Holmes, qualifying the myth of the infallible detective.",
+       "sourceRefs": [
+        {
+         "sourceId": "doyle",
+         "locator": "“A Scandal in Bohemia”"
+        }
+       ]
+      },
+      {
+       "text": "Clues such as mud, ash, or a timetable are ordinary details promoted into evidence by the detective's gaze.",
+       "sourceRefs": [
+        {
+         "sourceId": "doyle",
+         "locator": "the Adventures stories, clue episodes"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "form",
+     "title": "Form and structure",
+     "bullets": [
+      {
+       "text": "Todorov distinguishes the story of the crime from the story of the investigation that reconstructs it.",
+       "sourceRefs": [
+        {
+         "sourceId": "todorov-detective",
+         "locator": "'The Typology of Detective Fiction', in The Poetics of Prose, trans. Richard Howard"
+        }
+       ]
+      },
+      {
+       "text": "Fair play distributes clues so a careful reader could, in principle, reach the solution.",
+       "sourceRefs": [
+        {
+         "sourceId": "knight",
+         "locator": "chapter on the golden age and Christie"
+        }
+       ]
+      },
+      {
+       "text": "Red herrings are not random: they must be plausible enough to absorb suspicion without cheating.",
+       "sourceRefs": [
+        {
+         "sourceId": "knight",
+         "locator": "Introduction and chapters on the crime story's history"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "readings",
+     "title": "How it has been read",
+     "bullets": [
+      {
+       "text": "Stephen Knight reads crime fiction as registering changing ideas of death, detection, and social diversity.",
+       "sourceRefs": [
+        {
+         "sourceId": "knight",
+         "locator": "chapters on death, detection, and diversity"
+        }
+       ]
+      },
+      {
+       "text": "Franco Moretti argues clues train readers in a bourgeois faith that signs can be decoded and order restored.",
+       "sourceRefs": [
+        {
+         "sourceId": "moretti",
+         "locator": "'Clues', in Signs Taken for Wonders"
+        }
+       ]
+      },
+      {
+       "text": "Tzvetan Todorov's typology separates whodunit, thriller, and suspense by how knowledge is distributed.",
+       "sourceRefs": [
+        {
+         "sourceId": "todorov-detective",
+         "locator": "'The Typology of Detective Fiction', in The Poetics of Prose, trans. Richard Howard"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "limits",
+     "title": "Limits and open questions",
+     "bullets": [
+      {
+       "text": "Puzzle-centred accounts underplay crime writing centred on victims, policing failures, or colonial violence.",
+       "sourceRefs": [
+        {
+         "sourceId": "knight",
+         "locator": "chapters on death, detection, and diversity"
+        }
+       ]
+      },
+      {
+       "text": "Translated traditions reach Anglophone readers unevenly: Silver's study ends in 1937, before postwar honkaku, so claims about honkaku here rest on named translated examples such as Yokomizo's The Honjin Murders (trans. Louise Heal Kawai), not on Silver.",
+       "sourceRefs": [
+        {
+         "sourceId": "doyle",
+         "locator": "Yokomizo, The Honjin Murders, trans. Louise Heal Kawai, opening chapters"
+        },
+        {
+         "sourceId": "silver-japanese",
+         "locator": "chapters on Japanese crime literature, 1868-1937"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "diagram": {
+    "kind": "flow",
+    "title": "From trace to solution",
+    "caption": "How a clue moves through a detective story.",
+    "items": [
+     {
+      "label": "Trace",
+      "detail": "An ordinary detail left by the past crime"
+     },
+     {
+      "label": "Notice",
+      "detail": "The detective promotes it into evidence"
+     },
+     {
+      "label": "Mislead",
+      "detail": "A red herring absorbs rival suspicion"
+     },
+     {
+      "label": "Reconstruct",
+      "detail": "Traces are reordered into the crime story"
+     },
+     {
+      "label": "Judge",
+      "detail": "Order, or its failure, is assessed"
+     }
+    ]
+   },
+   "sources": [
+    {
+     "id": "knight",
+     "title": "Crime Fiction, 1800–2000: Detection, Death, Diversity",
+     "author": "Stephen Knight",
+     "publisher": "Palgrave Macmillan",
+     "kind": "academic-book"
+    },
+    {
+     "id": "todorov-detective",
+     "title": "“The Typology of Detective Fiction,” in The Poetics of Prose, trans. Richard Howard",
+     "author": "Tzvetan Todorov",
+     "publisher": "Cornell University Press",
+     "kind": "paper"
+    },
+    {
+     "id": "moretti",
+     "title": "Signs Taken for Wonders",
+     "author": "Franco Moretti",
+     "publisher": "Verso",
+     "kind": "academic-book"
+    },
+    {
+     "id": "doyle",
+     "title": "The Adventures of Sherlock Holmes (1892); The Murder of Roger Ackroyd (1926); The Honjin Murders, trans. Louise Heal Kawai; Japanese Tales of Mystery and Imagination, trans. James B. Harris",
+     "author": "Arthur Conan Doyle; Agatha Christie; Seishi Yokomizo, trans. Louise Heal Kawai; Edogawa Ranpo, trans. James B. Harris",
+     "publisher": "Project Gutenberg",
+     "kind": "primary-text"
+    },
+    {
+     "id": "forshaw-noir",
+     "title": "Death in a Cold Climate: A Guide to Scandinavian Crime Fiction",
+     "author": "Barry Forshaw",
+     "publisher": "Palgrave Macmillan",
+     "kind": "academic-book"
+    },
+    {
+     "id": "silver-japanese",
+     "title": "Purloined Letters: Cultural Borrowing and Japanese Crime Literature, 1868-1937",
+     "author": "Mark Silver",
+     "publisher": "University of Hawaii Press",
+     "kind": "academic-book"
+    }
+   ],
+   "cards": [
+    {
+     "id": "GE2-C1",
+     "front": "What are Todorov's two stories in a whodunit?",
+     "back": "The story of the crime and the story of the investigation reconstructing it.",
+     "sourceRefs": [
+      {
+       "sourceId": "todorov-detective",
+       "locator": "'The Typology of Detective Fiction', in The Poetics of Prose, trans. Richard Howard"
+      }
+     ]
+    },
+    {
+     "id": "GE2-C2",
+     "front": "What does fair play require?",
+     "back": "Clues needed for the solution are shown to the reader before it is revealed.",
+     "sourceRefs": [
+      {
+       "sourceId": "knight",
+       "locator": "chapter on the golden age and Christie"
+      }
+     ]
+    },
+    {
+     "id": "GE2-C3",
+     "front": "What is honkaku?",
+     "back": "Japanese orthodox puzzle mystery prizing logical construction and fair clueing.",
+     "sourceRefs": [
+      {
+       "sourceId": "doyle",
+       "locator": "Yokomizo, The Honjin Murders, trans. Louise Heal Kawai, opening chapters"
+      }
+     ]
+    },
+    {
+     "id": "GE2-C4",
+     "front": "How does Watson's narration shape Holmes?",
+     "back": "His admiration stages deduction as performance and delays its explanation.",
+     "sourceRefs": [
+      {
+       "sourceId": "doyle",
+       "locator": "“A Scandal in Bohemia”"
+      }
+     ]
+    },
+    {
+     "id": "GE2-C5",
+     "front": "What does Moretti claim clues train readers in?",
+     "back": "Confidence that signs can be decoded and social order restored.",
+     "sourceRefs": [
+      {
+       "sourceId": "moretti",
+       "locator": "'Clues', in Signs Taken for Wonders"
+      }
+     ]
+    },
+    {
+     "id": "GE2-C6",
+     "front": "How does noir differ from the classic puzzle?",
+     "back": "It shifts weight to institutions, social damage, and compromised investigators.",
+     "sourceRefs": [
+      {
+       "sourceId": "forshaw-noir",
+       "locator": "Introduction and country chapters on Scandinavian crime fiction"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "id": "GE2-Q1",
+     "question": "Todorov's whodunit contains which pair of stories?",
+     "options": [
+      "Childhood story and adult memoir combined",
+      "Crime story and investigation story together",
+      "Journey story and homecoming story, told in parallel strands",
+      "Love story and war story told in parallel"
+     ],
+     "correct": 1,
+     "explanation": "The investigation reconstructs the earlier, hidden story of the crime.",
+     "sourceRefs": [
+      {
+       "sourceId": "todorov-detective",
+       "locator": "'The Typology of Detective Fiction', in The Poetics of Prose, trans. Richard Howard"
+      }
+     ]
+    },
+    {
+     "id": "GE2-Q2",
+     "question": "Fair play in golden-age detection means what?",
+     "options": [
+      "Clues available before the solution",
+      "The detective makes few mistaken guesses before the reveal",
+      "The culprit is the least likely person present",
+      "Violence is kept largely off the page"
+     ],
+     "correct": 0,
+     "explanation": "Readers must in principle be able to solve from shown evidence.",
+     "sourceRefs": [
+      {
+       "sourceId": "knight",
+       "locator": "chapter on the golden age and Christie"
+      }
+     ]
+    },
+    {
+     "id": "GE2-Q3",
+     "question": "In “A Scandal in Bohemia,” Irene Adler notably does what?",
+     "options": [
+      "Burns the letters Holmes was hired to find",
+      "Outwits Holmes and keeps the photograph",
+      "Joins Holmes as a permanent partner",
+      "Confesses to a murder she did not commit"
+     ],
+     "correct": 1,
+     "explanation": "Adler anticipates Holmes's disguise and leaves with the photograph.",
+     "sourceRefs": [
+      {
+       "sourceId": "doyle",
+       "locator": "“A Scandal in Bohemia”"
+      }
+     ]
+    },
+    {
+     "id": "GE2-Q4",
+     "question": "Japanese honkaku is best described as which kind of mystery?",
+     "options": [
+      "An orthodox puzzle prizing logical clueing",
+      "A historical romance with a crime subplot",
+      "A police procedural centred on station bureaucracy and ranks",
+      "A horror tale told by an unreliable ghost"
+     ],
+     "correct": 0,
+     "explanation": "Honkaku means orthodox, puzzle-centred detective fiction.",
+     "sourceRefs": [
+      {
+       "sourceId": "doyle",
+       "locator": "Yokomizo, The Honjin Murders, trans. Louise Heal Kawai, opening chapters"
+      }
+     ]
+    },
+    {
+     "id": "GE2-Q5",
+     "question": "Moretti links clue-reading to which broader belief?",
+     "options": [
+      "Detectives explain solutions to clients",
+      "Signs can be decoded and order restored",
+      "Evidence misleads readers in modern city life generally",
+      "Readers prefer endings left unresolved"
+     ],
+     "correct": 1,
+     "explanation": "Clues rehearse confidence in legible signs and restored order.",
+     "sourceRefs": [
+      {
+       "sourceId": "moretti",
+       "locator": "'Clues', in Signs Taken for Wonders"
+      }
+     ]
+    },
+    {
+     "id": "GE2-Q6",
+     "question": "Scandinavian noir typically shifts emphasis toward what?",
+     "options": [
+      "Supernatural explanations for the crime",
+      "Institutions, social damage, and compromise",
+      "Fair-play puzzles in country-house settings",
+      "Comic detection by an amateur aristocrat"
+     ],
+     "correct": 1,
+     "explanation": "Noir foregrounds social systems and damaged investigators over pure puzzle.",
+     "sourceRefs": [
+      {
+       "sourceId": "forshaw-noir",
+       "locator": "Introduction and country chapters on Scandinavian crime fiction"
+      }
+     ]
+    }
+   ],
+   "practice": {
+    "id": "GE2-P1",
+    "title": "Audit the clue-work",
+    "prompt": "Take one Holmes or Dupin story. Argue how one clue works both as evidence in the story and as a signal about the reading contract.",
+    "answerSections": [
+     {
+      "id": "claim",
+      "label": "Claim",
+      "placeholder": "State one arguable claim in two sentences."
+     },
+     {
+      "id": "evidence",
+      "label": "Textual evidence",
+      "placeholder": "Cite two specific details and explain what each does."
+     },
+     {
+      "id": "counter",
+      "label": "Counter-reading",
+      "placeholder": "Give the strongest rival reading and answer it."
+     }
+    ],
+    "rubric": [
+     {
+      "section": "claim",
+      "criterion": "Claim is specific, arguable, and answers the prompt",
+      "points": 4,
+      "guidance": "No plot summary standing in for a claim."
+     },
+     {
+      "section": "evidence",
+      "criterion": "Two details are accurately described and analysed, not merely quoted",
+      "points": 4,
+      "guidance": "Tie each detail to the claim's mechanism."
+     },
+     {
+      "section": "counter",
+      "criterion": "A plausible rival reading is stated fairly and answered with evidence",
+      "points": 2,
+      "guidance": "Do not invent a weak opponent."
+     }
+    ],
+    "modelAnswer": {
+     "claim": "The photograph in “A Scandal in Bohemia” is evidence Holmes seeks and a signal that the client, not the woman, misreads power.",
+     "evidence": "Holmes treats the photograph as leverage to be recovered, while Adler's letter and her own portrait reverse who controls the image and the story.",
+     "counter": "A rival reading treats the story as simple admiration of Holmes; Watson's narration supports that, but the ending records Holmes's defeat and respect."
+    },
+    "sourceRefs": [
+     {
+      "sourceId": "knight",
+      "locator": "chapter on Doyle and the short story"
+     }
+    ]
+   }
+  },
+  {
+   "code": "GE3",
+   "slug": "science-fiction",
+   "title": "Science Fiction",
+   "question": "How does SF use estrangement and the novum to think about science, empire, and futures — from Verne/Wells to Le Guin, Butler, and Chinese SF?",
+   "prereqs": [
+    "GE1"
+   ],
+   "hours": 4,
+   "accelerated": true,
+   "entry": {
+    "invitation": "Science fiction asks what changes when one new thing enters the world: a time machine, a changed gender system, a first contact.",
+    "whyItMatters": "That device lets writers test science, empire, ecology, and social arrangements at a distance. It is now a global form, not only an Anglophone one.",
+    "shortAnswer": "Science fiction is organised by what Darko Suvin called the novum: a new thing, device, being, or social arrangement that differs from the author's world and must be reasoned about. The novum estranges, meaning it makes familiar arrangements look strange so they can be examined. Wells's time machine turns class division into separate species. Ursula K. Le Guin's Gethen, whose people are not fixed as male or female, tests gender and power. Octavia E. Butler's Dawn (1987) uses the Oankali's gene trade to examine hierarchy, consent, and survival. Liu Cixin, in Ken Liu's translation, builds large-scale physics problems into questions about civilisation and trust. In the Suvin-Jameson line this module follows, science fiction is not mainly prediction: it is a controlled thought experiment whose invented difference has consequences the story must honour, and whose future exposes the present.",
+    "canSay": [
+     "The novum is the story's governing new difference.",
+     "Estrangement makes familiar arrangements examinable.",
+     "In Jameson's account, SF tests consequences and present limits; it is not mainly prediction."
+    ],
+    "shouldNotClaim": [
+     "SF is defined by gadgets and spaceships alone.",
+     "A future setting guarantees a scientific thought experiment."
+    ],
+    "sixtySeconds": "Science fiction builds a novum, a governing new difference, and follows its consequences. That estranges familiar arrangements such as class, gender, or empire so they can be examined. Wells, Le Guin, Butler, and Liu Cixin run very different experiments with the same device."
+   },
+   "primary": {
+    "work": "Jules Verne, Twenty Thousand Leagues Under the Seas (1870); H. G. Wells, The Time Machine (1895); Ursula K. Le Guin, The Left Hand of Darkness (1969), brief quotation only; Octavia E. Butler, Dawn (1987), brief quotation only; Liu Cixin, The Three-Body Problem, trans. Ken Liu (2014), brief quotation only",
+    "edition": "Project Gutenberg for Wells; Verne in a modern complete translation from a library copy (see reading note on Mercier); library copies for Le Guin, Butler, and Liu Cixin",
+    "translator": "Ken Liu (Liu Cixin, The Three-Body Problem); Jules Verne read in a named modern translation (e.g. William Butcher or Frederick Paul Walter), not Lewis Page Mercier's cut version",
+    "rights": "in-copyright-brief-quote",
+    "excerpt": {
+     "text": "The Time Traveller (for so it will be convenient to speak of him) was expounding a recondite matter to us.",
+     "attribution": "H. G. Wells, The Time Machine (1895), Project Gutenberg text"
+    },
+    "readingNote": "Read The Time Machine in full from Project Gutenberg if time allows; it is a novella. Read Verne's Twenty Thousand Leagues Under the Seas (1870) in a modern complete translation and discuss Captain Nemo's Nautilus as an early novum of submarine technology and anti-imperial withdrawal. Warning: Lewis Page Mercier's 1872 English version, still the Project Gutenberg text, cut roughly a quarter of Verne, mistranslated much of the science, and softened Nemo's politics; do not quote it as Verne without that caveat. Le Guin's The Left Hand of Darkness (1969), Butler's Dawn (1987), and Liu Cixin are excerpt-first from library copies, with Ken Liu named as Liu's translator."
+   },
+   "sections": [
+    {
+     "id": "context",
+     "title": "Context and stakes",
+     "bullets": [
+      {
+       "text": "Industrial science, evolution, and empire gave nineteenth-century writers new scales of time and otherness: Verne's Nautilus (1870) makes submarine technology a refuge from empire, and Wells's time machine (1895) makes evolution a class parable.",
+       "sourceRefs": [
+        {
+         "sourceId": "wells",
+         "locator": "Verne, Twenty Thousand Leagues Under the Seas, Part I, the Nautilus chapters; Wells, The Time Machine, chs. 1-5"
+        }
+       ]
+      },
+      {
+       "text": "Pulp magazines and later paperback lines institutionalised SF as a market genre with its own readership.",
+       "sourceRefs": [
+        {
+         "sourceId": "csicsery",
+         "locator": "Introduction, 'Science Fiction and This Moment'"
+        }
+       ]
+      },
+      {
+       "text": "Chinese SF developed through translation, local magazines, and its own debates about science and nation.",
+       "sourceRefs": [
+        {
+         "sourceId": "song-chinese-sf",
+         "locator": "Introduction, on twenty-first-century Chinese science fiction in translation"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "close-reading",
+     "title": "Close reading",
+     "bullets": [
+      {
+       "text": "Wells frames the future as a dinner-table report, so sceptical listeners model the reader's testing of claims.",
+       "sourceRefs": [
+        {
+         "sourceId": "wells",
+         "locator": "The Time Machine, chs. 1 and 12 (frame)"
+        }
+       ]
+      },
+      {
+       "text": "The Eloi and Morlocks literalise class division as biological divergence over deep time.",
+       "sourceRefs": [
+        {
+         "sourceId": "wells",
+         "locator": "The Time Machine, chs. 5-8 (Eloi and Morlocks)"
+        }
+       ]
+      },
+      {
+       "text": "Le Guin's envoy Genly Ai repeatedly misreads Gethenian gender and politics in The Left Hand of Darkness (1969), exposing his own assumptions; Octavia E. Butler's Dawn (1987), published after Suvin's 1979 theory, turns the Oankali gene trade into a test of hierarchy, consent, and survival — an application of the novum idea to a later text, not a case Suvin discussed.",
+       "sourceRefs": [
+        {
+         "sourceId": "wells",
+         "locator": "Le Guin, The Left Hand of Darkness, opening chapters (Genly Ai on Gethen); Butler, Dawn, Part I (Lilith and the Oankali)"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "form",
+     "title": "Form and structure",
+     "bullets": [
+      {
+       "text": "A novum must be cognitively plausible within the story's terms, not merely decorative.",
+       "sourceRefs": [
+        {
+         "sourceId": "suvin",
+         "locator": "ch. 1, 'Estrangement and Cognition'"
+        }
+       ]
+      },
+      {
+       "text": "Info-dumps, lectures, and documents are formal solutions to explaining an invented world.",
+       "sourceRefs": [
+        {
+         "sourceId": "csicsery",
+         "locator": "First Beauty, 'Fictive Neology'"
+        }
+       ]
+      },
+      {
+       "text": "Hard and soft SF are poles of emphasis, physics versus social arrangement, not ranks of quality.",
+       "sourceRefs": [
+        {
+         "sourceId": "csicsery",
+         "locator": "Fourth Beauty, 'Imaginary Science'"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "readings",
+     "title": "How it has been read",
+     "bullets": [
+      {
+       "text": "Darko Suvin defines SF by cognitive estrangement: a novum reasoned about, not just marvelled at.",
+       "sourceRefs": [
+        {
+         "sourceId": "suvin",
+         "locator": "ch. 1, 'Estrangement and Cognition'"
+        }
+       ]
+      },
+      {
+       "text": "Istvan Csicsery-Ronay Jr. stresses SF's rhetoric and its play with scientific language and wonder.",
+       "sourceRefs": [
+        {
+         "sourceId": "csicsery",
+         "locator": "First Beauty, 'Fictive Neology'"
+        }
+       ]
+      },
+      {
+       "text": "Fredric Jameson reads utopian and SF futures as exposing limits in how the present imagines change.",
+       "sourceRefs": [
+        {
+         "sourceId": "jameson",
+         "locator": "Part II, on utopia and science fiction"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "limits",
+     "title": "Limits and open questions",
+     "bullets": [
+      {
+       "text": "Definitions centred on Anglophone pulp history can misdescribe traditions with different institutions.",
+       "sourceRefs": [
+        {
+         "sourceId": "song-chinese-sf",
+         "locator": "Introduction, on twenty-first-century Chinese science fiction in translation"
+        }
+       ]
+      },
+      {
+       "text": "Calling a work prophetic after the fact selects hits and ignores the thought experiment's actual stakes.",
+       "sourceRefs": [
+        {
+         "sourceId": "jameson",
+         "locator": "Part II, on utopia and science fiction"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "diagram": {
+    "kind": "flow",
+    "title": "How a novum works",
+    "caption": "From invented difference to examined present.",
+    "items": [
+     {
+      "label": "Novum",
+      "detail": "One governing new thing or arrangement"
+     },
+     {
+      "label": "Consequences",
+      "detail": "Institutions and bodies adapt around it"
+     },
+     {
+      "label": "Estrangement",
+      "detail": "Familiar arrangements look strange"
+     },
+     {
+      "label": "Return",
+      "detail": "The reader re-sees the present"
+     }
+    ]
+   },
+   "sources": [
+    {
+     "id": "suvin",
+     "title": "Metamorphoses of Science Fiction (1979)",
+     "author": "Darko Suvin",
+     "publisher": "Yale University Press",
+     "kind": "academic-book"
+    },
+    {
+     "id": "csicsery",
+     "title": "The Seven Beauties of Science Fiction",
+     "author": "Istvan Csicsery-Ronay Jr.",
+     "publisher": "Wesleyan University Press",
+     "kind": "academic-book"
+    },
+    {
+     "id": "jameson",
+     "title": "Archaeologies of the Future",
+     "author": "Fredric Jameson",
+     "publisher": "Verso",
+     "kind": "academic-book"
+    },
+    {
+     "id": "wells",
+     "title": "Twenty Thousand Leagues Under the Seas (1870); The Time Machine (1895); The Left Hand of Darkness (1969); Dawn (1987)",
+     "author": "Jules Verne (modern complete translation; Mercier 1872 cut, see reading note); H. G. Wells; Ursula K. Le Guin; Octavia E. Butler",
+     "publisher": "Project Gutenberg (Wells); library copies (Verne in modern translation, Le Guin, Butler)",
+     "kind": "primary-text"
+    },
+    {
+     "id": "song-chinese-sf",
+     "title": "The Reincarnated Giant: An Anthology of Twenty-First-Century Chinese Science Fiction",
+     "author": "ed. Mingwei Song and Theodore Huters",
+     "publisher": "Columbia University Press",
+     "kind": "academic-book"
+    },
+    {
+     "id": "liu-threebody",
+     "title": "The Three-Body Problem",
+     "author": "Liu Cixin, trans. Ken Liu",
+     "publisher": "Tor Books",
+     "kind": "primary-text"
+    }
+   ],
+   "cards": [
+    {
+     "id": "GE3-C1",
+     "front": "What is a novum?",
+     "back": "The governing new thing or arrangement that differs from the author's world.",
+     "sourceRefs": [
+      {
+       "sourceId": "suvin",
+       "locator": "ch. 4, 'SF and the Novum'"
+      }
+     ]
+    },
+    {
+     "id": "GE3-C2",
+     "front": "What is cognitive estrangement?",
+     "back": "Making the familiar strange through a difference the story reasons about.",
+     "sourceRefs": [
+      {
+       "sourceId": "suvin",
+       "locator": "ch. 1, 'Estrangement and Cognition'"
+      }
+     ]
+    },
+    {
+     "id": "GE3-C3",
+     "front": "How do Eloi and Morlocks work in Wells?",
+     "back": "They literalise class division as biological divergence over deep time.",
+     "sourceRefs": [
+      {
+       "sourceId": "wells",
+       "locator": "The Time Machine, chs. 5-8 (Eloi and Morlocks)"
+      }
+     ]
+    },
+    {
+     "id": "GE3-C4",
+     "front": "What does Gethen test in Le Guin?",
+     "back": "Gender, power, and the envoy's own assumptions about both.",
+     "sourceRefs": [
+      {
+       "sourceId": "wells",
+       "locator": "Le Guin, The Left Hand of Darkness, opening chapters"
+      }
+     ]
+    },
+    {
+     "id": "GE3-C5",
+     "front": "Why, for Jameson, is SF not mainly prediction?",
+     "back": "It runs thought experiments whose value is examining the present.",
+     "sourceRefs": [
+      {
+       "sourceId": "jameson",
+       "locator": "Part II, on utopia and science fiction"
+      }
+     ]
+    },
+    {
+     "id": "GE3-C6",
+     "front": "Who translated The Three-Body Problem into English?",
+     "back": "Ken Liu, named on the Tor edition used in this module.",
+     "sourceRefs": [
+      {
+       "sourceId": "liu-threebody",
+       "locator": "title page and translator’s note"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "id": "GE3-Q1",
+     "question": "Suvin's novum is best defined as what?",
+     "options": [
+      "A scientific fact copied from a textbook",
+      "A surprise ending withheld from readers",
+      "A governing new difference in the world",
+      "Any spaceship appearing in a story's plot"
+     ],
+     "correct": 2,
+     "explanation": "The novum is the invented difference whose consequences organise the story.",
+     "sourceRefs": [
+      {
+       "sourceId": "suvin",
+       "locator": "ch. 4, 'SF and the Novum'"
+      }
+     ]
+    },
+    {
+     "id": "GE3-Q2",
+     "question": "Wells's Eloi and Morlocks chiefly literalise which division?",
+     "options": [
+      "A division between two rival religions",
+      "A division between city and countryside",
+      "The division between youth and old age",
+      "Class division hardened into species"
+     ],
+     "correct": 3,
+     "explanation": "Comfortable surface dwellers and underground labourers embody class divergence.",
+     "sourceRefs": [
+      {
+       "sourceId": "wells",
+       "locator": "The Time Machine, chs. 5-8 (Eloi and Morlocks)"
+      }
+     ]
+    },
+    {
+     "id": "GE3-Q3",
+     "question": "Estrangement in SF works by doing what to the familiar?",
+     "options": [
+      "Making it look strange and examinable again",
+      "Turning it into a joke at the reader's expense",
+      "Proving it was scientifically correct all along",
+      "Removing it so nothing can be recognised"
+     ],
+     "correct": 0,
+     "explanation": "A changed world throws present arrangements into relief.",
+     "sourceRefs": [
+      {
+       "sourceId": "suvin",
+       "locator": "ch. 1, 'Estrangement and Cognition'"
+      }
+     ]
+    },
+    {
+     "id": "GE3-Q4",
+     "question": "Le Guin's Gethen primarily tests assumptions about what?",
+     "options": [
+      "Ocean navigation and seasonal trade",
+      "Gender, power, and the observer's bias",
+      "Hereditary kingship and court succession",
+      "Machine intelligence and artificial personhood"
+     ],
+     "correct": 1,
+     "explanation": "Gethenians are not fixed as male or female, unsettling Genly Ai.",
+     "sourceRefs": [
+      {
+       "sourceId": "wells",
+       "locator": "Le Guin, The Left Hand of Darkness, opening chapters"
+      }
+     ]
+    },
+    {
+     "id": "GE3-Q5",
+     "question": "In Fredric Jameson's account, SF and utopia are defensible chiefly as what?",
+     "options": [
+      "Forecasts vindicated when gadgets come true",
+      "Training manuals drawn from science practice",
+      "Thought experiments exposing present limits",
+      "Reports from a future beyond present politics"
+     ],
+     "correct": 2,
+     "explanation": "Jameson reads SF/utopian futures as exposing limits in how the present imagines change, not as predictions to be scored later.",
+     "sourceRefs": [
+      {
+       "sourceId": "jameson",
+       "locator": "Part I, 'The Desire Called Utopia', and Part II on utopia and science fiction"
+      }
+     ]
+    },
+    {
+     "id": "GE3-Q6",
+     "question": "The English translator of Liu Cixin's The Three-Body Problem is whom?",
+     "options": [
+      "Tiina Nunnally, of Scandinavian literature",
+      "Richard Howard, of French critical theory",
+      "Howard Goldblatt, of Chinese fiction",
+      "Ken Liu, also a science-fiction writer"
+     ],
+     "correct": 3,
+     "explanation": "Ken Liu translated the Tor English edition.",
+     "sourceRefs": [
+      {
+       "sourceId": "liu-threebody",
+       "locator": "title page and translator’s note"
+      }
+     ]
+    }
+   ],
+   "practice": {
+    "id": "GE3-P1",
+    "title": "Follow one novum",
+    "prompt": "Choose Wells, Le Guin, or Liu Cixin. Trace one novum through two consequences and argue what present arrangement it estranges.",
+    "answerSections": [
+     {
+      "id": "claim",
+      "label": "Claim",
+      "placeholder": "State one arguable claim in two sentences."
+     },
+     {
+      "id": "evidence",
+      "label": "Textual evidence",
+      "placeholder": "Cite two specific details and explain what each does."
+     },
+     {
+      "id": "counter",
+      "label": "Counter-reading",
+      "placeholder": "Give the strongest rival reading and answer it."
+     }
+    ],
+    "rubric": [
+     {
+      "section": "claim",
+      "criterion": "Claim is specific, arguable, and answers the prompt",
+      "points": 4,
+      "guidance": "No plot summary standing in for a claim."
+     },
+     {
+      "section": "evidence",
+      "criterion": "Two details are accurately described and analysed, not merely quoted",
+      "points": 4,
+      "guidance": "Tie each detail to the claim's mechanism."
+     },
+     {
+      "section": "counter",
+      "criterion": "A plausible rival reading is stated fairly and answered with evidence",
+      "points": 2,
+      "guidance": "Do not invent a weak opponent."
+     }
+    ],
+    "modelAnswer": {
+     "claim": "Wells's time machine estranges class by extending division across evolutionary time.",
+     "evidence": "First consequence: the Eloi's frailty and the Morlocks' underground labour turn a social split into separate species. Second consequence: the Time Traveller's return to a dinner-table frame that doubts him keeps the class claim under sceptical test, so estrangement indicts the listeners' present, not only the future.",
+     "counter": "A rival reading treats the novella as adventure machinery; the frame and the species split keep returning adventure to social diagnosis."
+    },
+    "sourceRefs": [
+     {
+      "sourceId": "suvin",
+      "locator": "ch. 1, 'Estrangement and Cognition'"
+     }
+    ]
+   }
+  },
+  {
+   "code": "GE4",
+   "slug": "fantasy-literature",
+   "title": "Fantasy",
+   "question": "How do secondary worlds, magic systems, and quest structures work — and how do non-European mythic traditions reshape the genre?",
+   "prereqs": [
+    "GE1"
+   ],
+   "hours": 4,
+   "accelerated": true,
+   "entry": {
+    "invitation": "Fantasy builds a world where magic, myth, or the impossible is part of how things work, then asks you to live there a while.",
+    "whyItMatters": "Its maps and quests carry ideas about home, power, and whose myths count as universal. Writers worldwide are reshaping those inheritances.",
+    "shortAnswer": "Fantasy creates a secondary world, Tolkien's term for an invented world with its own consistency, which the reader enters and believes in on its terms. Farah Mendlesohn sorts fantasies by how the fantastic enters: through a portal from our world, immersively as normal there, by intrusion into our world, or liminally at its edge. Each mode makes different demands. A portal quest, like The Hobbit's journey out and home, measures growth against return. Immersive fantasy must teach its rules without a guide from Earth. Magic systems matter less as physics than as economy: who may use power, at what cost, and who is excluded. When writers such as Nnedi Okorafor draw on African mythic and spiritual traditions, or Roshani Chokshi on South Asian inheritances, the supposedly universal quest map changes its centre.",
+    "canSay": [
+     "Secondary worlds need internal consistency, not realism.",
+     "Portal, immersive, intrusion, and liminal modes differ.",
+     "Magic systems distribute power and cost."
+    ],
+    "shouldNotClaim": [
+     "Fantasy is escapism and therefore makes no argument.",
+     "All fantasy derives from European medieval romance."
+    ],
+    "sixtySeconds": "Fantasy builds a secondary world and decides how the fantastic enters it: portal, immersive, intrusion, or liminal. Quests and magic systems distribute power, cost, and belonging. Non-European mythic traditions move the centre of the map."
+   },
+   "primary": {
+    "work": "George MacDonald, Phantastes (1858); J. R. R. Tolkien, The Hobbit (1937), brief quotation only; Nnedi Okorafor, Akata Witch (2011), and Roshani Chokshi, The Star-Touched Queen (2016), brief quotation only",
+    "edition": "Project Gutenberg for MacDonald; library copies for Tolkien, Okorafor, and Chokshi",
+    "translator": null,
+    "rights": "in-copyright-brief-quote",
+    "excerpt": {
+     "text": "In a hole in the ground there lived a hobbit.",
+     "attribution": "J. R. R. Tolkien, The Hobbit (1937), opening sentence, brief quotation"
+    },
+    "readingNote": "Read MacDonald excerpts openly at Project Gutenberg. Tolkien, Okorafor, and Chokshi are excerpt-first from library copies; the single famous sentence above is the only in-copyright quotation."
+   },
+   "sections": [
+    {
+     "id": "context",
+     "title": "Context and stakes",
+     "bullets": [
+      {
+       "text": "MacDonald's Phantastes helped establish the modern literary fairy tale for adult as well as child readers.",
+       "sourceRefs": [
+        {
+         "sourceId": "attebery",
+         "locator": "chapters on the modern literary fairy tale and MacDonald"
+        },
+        {
+         "sourceId": "macdonald",
+         "locator": "Phantastes, opening chapters"
+        }
+       ]
+      },
+      {
+       "text": "Tolkien's scholarship on fairy-stories argued fantasy offers recovery, escape, and consolation, not mere distraction.",
+       "sourceRefs": [
+        {
+         "sourceId": "tolkien",
+         "locator": "'On Fairy-Stories', sections on recovery, escape, and consolation"
+        }
+       ]
+      },
+      {
+       "text": "Paperback series and role-playing games later codified quest parties, maps, and magic rules as market expectations.",
+       "sourceRefs": [
+        {
+         "sourceId": "attebery",
+         "locator": "chapters on fantasy's genre formation and the marketplace"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "close-reading",
+     "title": "Close reading",
+     "bullets": [
+      {
+       "text": "The Hobbit opens with domestic comfort, a hole that means comfort, so adventure is measured against home.",
+       "sourceRefs": [
+        {
+         "sourceId": "tolkien",
+         "locator": "'On Fairy-Stories', sections on recovery, escape, and consolation"
+        }
+       ]
+      },
+      {
+       "text": "Bilbo's contract and share of profit parody business language inside a heroic quest.",
+       "sourceRefs": [
+        {
+         "sourceId": "attebery",
+         "locator": "chapters on Tolkien and after"
+        }
+       ]
+      },
+      {
+       "text": "In Akata Witch, Okorafor’s heroine Sunny negotiates spiritual and communal obligations — a Leopard People society with its own rules and debts — that a lone-hero quest model fits poorly.",
+       "sourceRefs": [
+        {
+         "sourceId": "okorafor-akata",
+         "locator": "Akata Witch, ch. 1 (Sunny introduced)"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "form",
+     "title": "Form and structure",
+     "bullets": [
+      {
+       "text": "Mendlesohn's portal fantasy sends a protagonist from our world into the fantastic, with a guide or threshold.",
+       "sourceRefs": [
+        {
+         "sourceId": "mendlesohn",
+         "locator": "ch. 1, on portal-quest fantasy"
+        }
+       ]
+      },
+      {
+       "text": "Immersive fantasy treats the fantastic as normal and must naturalise its rules through use.",
+       "sourceRefs": [
+        {
+         "sourceId": "mendlesohn",
+         "locator": "ch. 2, on immersive fantasy"
+        }
+       ]
+      },
+      {
+       "text": "Intrusion fantasy brings the fantastic into our world as disruption; liminal fantasy keeps it at the edge of perception.",
+       "sourceRefs": [
+        {
+         "sourceId": "mendlesohn",
+         "locator": "chs. 3-4, on intrusion and liminal fantasy"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "readings",
+     "title": "How it has been read",
+     "bullets": [
+      {
+       "text": "Brian Attebery reads fantasy as a fuzzy set organised around exemplary works rather than a strict definition.",
+       "sourceRefs": [
+        {
+         "sourceId": "attebery",
+         "locator": "Introduction, on fantasy as a fuzzy set"
+        }
+       ]
+      },
+      {
+       "text": "Farah Mendlesohn argues the rhetoric of entry, how the fantastic is presented, shapes the whole reading experience.",
+       "sourceRefs": [
+        {
+         "sourceId": "mendlesohn",
+         "locator": "Introduction, on the rhetoric of the fantastic"
+        }
+       ]
+      },
+      {
+       "text": "Tolkien defends escape as a prisoner's legitimate desire, distinct from desertion.",
+       "sourceRefs": [
+        {
+         "sourceId": "tolkien",
+         "locator": "'On Fairy-Stories', sections on recovery, escape, and consolation"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "limits",
+     "title": "Limits and open questions",
+     "bullets": [
+      {
+       "text": "Quest structures inherited from European romance can make other mythic logics look like deviations.",
+       "sourceRefs": [
+        {
+         "sourceId": "attebery",
+         "locator": "chapters on fantasy and romance"
+        }
+       ]
+      },
+      {
+       "text": "Detailed magic rules can become mere system display if cost and exclusion carry no stakes.",
+       "sourceRefs": [
+        {
+         "sourceId": "mendlesohn",
+         "locator": "ch. 2, on immersive fantasy and its rules"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "diagram": {
+    "kind": "table",
+    "title": "Mendlesohn's four modes",
+    "caption": "How the fantastic enters the story.",
+    "items": [
+     {
+      "label": "Portal",
+      "detail": "A threshold leads from our world to another"
+     },
+     {
+      "label": "Immersive",
+      "detail": "The fantastic is normal inside its world"
+     },
+     {
+      "label": "Intrusion",
+      "detail": "The fantastic breaks into our world"
+     },
+     {
+      "label": "Liminal",
+      "detail": "The fantastic hovers at perception's edge"
+     }
+    ]
+   },
+   "sources": [
+    {
+     "id": "attebery",
+     "title": "Strategies of Fantasy",
+     "author": "Brian Attebery",
+     "publisher": "Indiana University Press",
+     "kind": "academic-book"
+    },
+    {
+     "id": "mendlesohn",
+     "title": "Rhetorics of Fantasy",
+     "author": "Farah Mendlesohn",
+     "publisher": "Wesleyan University Press",
+     "kind": "academic-book"
+    },
+    {
+     "id": "tolkien",
+     "title": "“On Fairy-Stories,” in Tree and Leaf",
+     "author": "J. R. R. Tolkien",
+     "publisher": "HarperCollins",
+     "kind": "paper"
+    },
+    {
+     "id": "macdonald",
+     "title": "Phantastes (1858); The Hobbit (1937); The Star-Touched Queen (2016)",
+     "author": "George MacDonald; J. R. R. Tolkien; Roshani Chokshi",
+     "publisher": "Project Gutenberg",
+     "kind": "primary-text"
+    },
+    {
+     "id": "okorafor-akata",
+     "title": "Akata Witch",
+     "author": "Nnedi Okorafor",
+     "publisher": "Viking",
+     "kind": "primary-text"
+    }
+   ],
+   "cards": [
+    {
+     "id": "GE4-C1",
+     "front": "What is a secondary world?",
+     "back": "An invented world with its own consistency, believed in on its terms.",
+     "sourceRefs": [
+      {
+       "sourceId": "tolkien",
+       "locator": "'On Fairy-Stories', sections on recovery, escape, and consolation"
+      }
+     ]
+    },
+    {
+     "id": "GE4-C2",
+     "front": "Name Mendlesohn's four modes.",
+     "back": "Portal, immersive, intrusion, and liminal fantasy.",
+     "sourceRefs": [
+      {
+       "sourceId": "mendlesohn",
+       "locator": "ch. 1, on portal-quest fantasy"
+      }
+     ]
+    },
+    {
+     "id": "GE4-C3",
+     "front": "How does Attebery define fantasy's boundaries?",
+     "back": "As a fuzzy set organised around exemplary works, not a strict rule.",
+     "sourceRefs": [
+      {
+       "sourceId": "attebery",
+       "locator": "Introduction, on fantasy as a fuzzy set"
+      }
+     ]
+    },
+    {
+     "id": "GE4-C4",
+     "front": "What three gifts does Tolkien claim for fairy-stories?",
+     "back": "Recovery, escape, and consolation.",
+     "sourceRefs": [
+      {
+       "sourceId": "tolkien",
+       "locator": "'On Fairy-Stories', sections on recovery, escape, and consolation"
+      }
+     ]
+    },
+    {
+     "id": "GE4-C5",
+     "front": "Why do magic systems matter beyond spectacle?",
+     "back": "They distribute who may use power, at what cost, and who is excluded.",
+     "sourceRefs": [
+      {
+       "sourceId": "mendlesohn",
+       "locator": "ch. 2, on immersive fantasy and its rules"
+      }
+     ]
+    },
+    {
+     "id": "GE4-C6",
+     "front": "What does The Hobbit measure adventure against?",
+     "back": "Domestic comfort and the return home, starting from Bilbo's hole.",
+     "sourceRefs": [
+      {
+       "sourceId": "attebery",
+       "locator": "chapters on Tolkien and after"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "id": "GE4-Q1",
+     "question": "A portal fantasy is organised around what movement?",
+     "options": [
+      "Magic treated as ordinary from page one",
+      "Crossing a threshold into the fantastic",
+      "An intrusion that may be imagined",
+      "The fantastic breaking into our own world"
+     ],
+     "correct": 1,
+     "explanation": "Portal fantasy sends a protagonist through a threshold, often with a guide.",
+     "sourceRefs": [
+      {
+       "sourceId": "mendlesohn",
+       "locator": "ch. 1, on portal-quest fantasy"
+      }
+     ]
+    },
+    {
+     "id": "GE4-Q2",
+     "question": "Immersive fantasy differs from portal fantasy how?",
+     "options": [
+      "The fantastic is normal inside its world",
+      "It must end with a return to Earth again",
+      "It is written chiefly for young children",
+      "It limits magic to a single system"
+     ],
+     "correct": 0,
+     "explanation": "Immersive worlds naturalise their rules without an Earth guide.",
+     "sourceRefs": [
+      {
+       "sourceId": "mendlesohn",
+       "locator": "ch. 1, on portal-quest fantasy"
+      }
+     ]
+    },
+    {
+     "id": "GE4-Q3",
+     "question": "Tolkien defends escape in fairy-stories as what?",
+     "options": [
+      "A marketing trick for selling paperback books",
+      "A prisoner's legitimate desire for freedom",
+      "A refusal to face any real difficulty",
+      "A sign the author lacks serious purpose"
+     ],
+     "correct": 1,
+     "explanation": "Escape is distinguished from desertion in his essay.",
+     "sourceRefs": [
+      {
+       "sourceId": "tolkien",
+       "locator": "'On Fairy-Stories', sections on recovery, escape, and consolation"
+      }
+     ]
+    },
+    {
+     "id": "GE4-Q4",
+     "question": "Attebery's fuzzy set means fantasy is defined by what?",
+     "options": [
+      "A legal list maintained by publishers",
+      "Exemplary works and degrees of resemblance",
+      "Rules that fantasy writers generally follow",
+      "Sales figures in a given calendar year"
+     ],
+     "correct": 1,
+     "explanation": "Membership is graded around central examples rather than essential traits.",
+     "sourceRefs": [
+      {
+       "sourceId": "attebery",
+       "locator": "Introduction, on fantasy as a fuzzy set"
+      }
+     ]
+    },
+    {
+     "id": "GE4-Q5",
+     "question": "A magic system's most important narrative question is often what?",
+     "options": [
+      "Who may use power, at what cost, excluded whom",
+      "Whether its names sound sufficiently ancient",
+      "How closely it copies medieval European lore",
+      "How many spells can be listed in an appendix at the end"
+     ],
+     "correct": 0,
+     "explanation": "Power, cost, and exclusion give magic social stakes.",
+     "sourceRefs": [
+      {
+       "sourceId": "mendlesohn",
+       "locator": "ch. 2, on immersive fantasy and its rules"
+      }
+     ]
+    },
+    {
+     "id": "GE4-Q6",
+     "question": "Writers drawing on African or South Asian mythic traditions chiefly change what?",
+     "options": [
+      "The need for internal consistency",
+      "Whose myths supply the quest's centre",
+      "Whether readers enter a secondary world",
+      "The requirement that fantasy have a world"
+     ],
+     "correct": 1,
+     "explanation": "They move the supposedly universal map's centre and logic.",
+     "sourceRefs": [
+      {
+       "sourceId": "okorafor-akata",
+       "locator": "Akata Witch, ch. 1 (Sunny introduced)"
+      }
+     ]
+    }
+   ],
+   "practice": {
+    "id": "GE4-P1",
+    "title": "Classify, then complicate",
+    "prompt": "Place one fantasy named above in Mendlesohn's modes, then argue where it strains that placement and what the strain reveals.",
+    "answerSections": [
+     {
+      "id": "claim",
+      "label": "Claim",
+      "placeholder": "State one arguable claim in two sentences."
+     },
+     {
+      "id": "evidence",
+      "label": "Textual evidence",
+      "placeholder": "Cite two specific details and explain what each does."
+     },
+     {
+      "id": "counter",
+      "label": "Counter-reading",
+      "placeholder": "Give the strongest rival reading and answer it."
+     }
+    ],
+    "rubric": [
+     {
+      "section": "claim",
+      "criterion": "Claim is specific, arguable, and answers the prompt",
+      "points": 4,
+      "guidance": "No plot summary standing in for a claim."
+     },
+     {
+      "section": "evidence",
+      "criterion": "Two details are accurately described and analysed, not merely quoted",
+      "points": 4,
+      "guidance": "Tie each detail to the claim's mechanism."
+     },
+     {
+      "section": "counter",
+      "criterion": "A plausible rival reading is stated fairly and answered with evidence",
+      "points": 2,
+      "guidance": "Do not invent a weak opponent."
+     }
+    ],
+    "modelAnswer": {
+     "claim": "The Hobbit is portal fantasy without a literal portal: Bilbo crosses from domestic Shire into a wider, older world.",
+     "evidence": "The opening hole establishes home as measure, and the contract scene imports business language into heroic questing.",
+     "counter": "A rival reading calls it immersive because Middle-earth is self-contained; Bilbo's outsider position and return home keep the portal structure active."
+    },
+    "sourceRefs": [
+     {
+      "sourceId": "mendlesohn",
+      "locator": "ch. 1, on portal-quest fantasy"
+     }
+    ]
+   }
+  },
+  {
+   "code": "GE5",
+   "slug": "horror-gothic-afterlife",
+   "title": "Horror & the Gothic Afterlife",
+   "question": "How did the Gothic (castle, double, forbidden knowledge) mutate into modern horror across cultures?",
+   "prereqs": [
+    "GE1"
+   ],
+   "hours": 4,
+   "accelerated": true,
+   "entry": {
+    "invitation": "Horror asks what a culture fears enough to give a body: a creature, a double, a ritual, a cursed recording.",
+    "whyItMatters": "From Gothic castles to modern folk and technological horror, the monster keeps changing address. Tracking it shows what each era cannot say directly.",
+    "shortAnswer": "The Gothic, emerging in the eighteenth century, staged forbidden knowledge, decaying houses, doubles, and persecuted heroines in a past that would not stay safely buried for long. Mary Shelley's Frankenstein turns creation into abandonment: the creature's eloquence indicts his maker. Dracula makes invasion, sexuality, and modern communications collide. Modern horror inherits these devices and relocates them. Shirley Jackson's “The Lottery” needs no castle; a village ritual in daylight does the work. Koji Suzuki's Ring, in translation, routes a curse through videotape and later media, so copying itself spreads dread. Noël Carroll argues horror monsters are impure, violating categories such as living and dead. The fear is therefore never only of the monster. It is of the boundary the monster proves was fragile.",
+    "canSay": [
+     "Gothic devices migrate into modern horror settings.",
+     "Monsters violate categories a culture relies on.",
+     "Daylight ritual can horrify without any castle."
+    ],
+    "shouldNotClaim": [
+     "Horror works only through gore and jump scares.",
+     "The monster always represents one fixed meaning."
+    ],
+    "sixtySeconds": "Gothic horror buries forbidden knowledge in houses, doubles, and creatures, then watches it return. Frankenstein and Dracula set patterns that Jackson's village ritual and Suzuki's cursed tape relocate. The monster matters because it breaks a boundary."
+   },
+   "primary": {
+    "work": "Mary Shelley, Frankenstein (1818); Bram Stoker, Dracula (1897); Shirley Jackson, “The Lottery” (1948), brief quotation only; Koji Suzuki, Ring, trans. Robert B. Rohmer and Glynne Walley, brief quotation only",
+    "edition": "Project Gutenberg for Shelley and Stoker; library copies for Jackson and Suzuki",
+    "translator": "Robert B. Rohmer and Glynne Walley for Ring",
+    "rights": "in-copyright-brief-quote",
+    "excerpt": {
+     "text": "You will rejoice to hear that no disaster has accompanied the commencement of an enterprise which you have regarded with such evil forebodings.",
+     "attribution": "Mary Shelley, Frankenstein (1818), Letter 1, Project Gutenberg text"
+    },
+    "readingNote": "Read Frankenstein excerpts, including the creature's narration, from Project Gutenberg; the novel is excerpted, not implied whole. Jackson and Suzuki are excerpt-first from library copies."
+   },
+   "sections": [
+    {
+     "id": "context",
+     "title": "Context and stakes",
+     "bullets": [
+      {
+       "text": "Gothic fiction flourished alongside Enlightenment claims about reason, staging what reason excluded.",
+       "sourceRefs": [
+        {
+         "sourceId": "botting",
+         "locator": "ch. 1, on Gothic origins and Enlightenment"
+        }
+       ]
+      },
+      {
+       "text": "Frankenstein (1818) joins scientific ambition to a creation narrative told through nested letters.",
+       "sourceRefs": [
+        {
+         "sourceId": "shelley",
+         "locator": "Frankenstein, Letters 1-4 and vol. 2, the creature's narration"
+        }
+       ]
+      },
+      {
+       "text": "Dracula (1897) pits an ancient aristocrat against typewriters, phonographs, and train timetables.",
+       "sourceRefs": [
+        {
+         "sourceId": "botting",
+         "locator": "chapter on Victorian Gothic"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "close-reading",
+     "title": "Close reading",
+     "bullets": [
+      {
+       "text": "Walton's letters frame Victor's tale as a warning he is structurally unable to heed.",
+       "sourceRefs": [
+        {
+         "sourceId": "shelley",
+         "locator": "Letter 1 and closing letters"
+        }
+       ]
+      },
+      {
+       "text": "The creature learns language by watching a family, then uses eloquence to demand responsibility.",
+       "sourceRefs": [
+        {
+         "sourceId": "shelley",
+         "locator": "Frankenstein, vol. 2, the creature's narration"
+        }
+       ]
+      },
+      {
+       "text": "Jackson's flat, sunny narration withholds judgement, making the village ritual's normality the horror.",
+       "sourceRefs": [
+        {
+         "sourceId": "jackson-lottery",
+         "locator": "'The Lottery', closing ritual scene"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "form",
+     "title": "Form and structure",
+     "bullets": [
+      {
+       "text": "The double externalises a split self, from Gothic persecutors to modern psychological horror.",
+       "sourceRefs": [
+        {
+         "sourceId": "sedgwick",
+         "locator": "chapters on Gothic conventions: the unspeakable, the buried secret, and the double"
+        }
+       ]
+      },
+      {
+       "text": "Found documents, letters, diaries, and tapes make evidence itself a carrier of dread.",
+       "sourceRefs": [
+        {
+         "sourceId": "botting",
+         "locator": "chapters on Gothic narrative form"
+        }
+       ]
+      },
+      {
+       "text": "Folk horror locates menace in ritual, landscape, and community continuity rather than a lone monster.",
+       "sourceRefs": [
+        {
+         "sourceId": "botting",
+         "locator": "chapter on modern Gothic"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "readings",
+     "title": "How it has been read",
+     "bullets": [
+      {
+       "text": "Fred Botting traces Gothic as a shifting mode that absorbs new anxieties in each period.",
+       "sourceRefs": [
+        {
+         "sourceId": "botting",
+         "locator": "Introduction and ch. 1, on Gothic origins"
+        }
+       ]
+      },
+      {
+       "text": "Noël Carroll argues horror's monster is impure, crossing categories such as living and dead.",
+       "sourceRefs": [
+        {
+         "sourceId": "carroll",
+         "locator": "Alice's Adventures in Wonderland, ch. 4, 'The Rabbit Sends in a Little Bill'"
+        }
+       ]
+      },
+      {
+       "text": "Eve Kosofsky Sedgwick analyses Gothic conventions such as the unspeakable and the buried secret.",
+       "sourceRefs": [
+        {
+         "sourceId": "sedgwick",
+         "locator": "chapters on Gothic conventions: the unspeakable, the buried secret, and the double"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "limits",
+     "title": "Limits and open questions",
+     "bullets": [
+      {
+       "text": "Reading every monster as a single allegory flattens works that sustain several fears at once.",
+       "sourceRefs": [
+        {
+         "sourceId": "carroll",
+         "locator": "Alice's Adventures in Wonderland, ch. 4, 'The Rabbit Sends in a Little Bill'"
+        }
+       ]
+      },
+      {
+       "text": "Exporting Gothic as a universal template can misname horror traditions with different cosmologies.",
+       "sourceRefs": [
+        {
+         "sourceId": "botting",
+         "locator": "Introduction and ch. 1, on Gothic origins"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "diagram": {
+    "kind": "flow",
+    "title": "Gothic motif migration",
+    "caption": "Old devices, new addresses.",
+    "items": [
+     {
+      "label": "Castle",
+      "detail": "Buried past in a decaying house"
+     },
+     {
+      "label": "Creature",
+      "detail": "Forbidden knowledge given a body"
+     },
+     {
+      "label": "Village",
+      "detail": "Ritual normality in daylight"
+     },
+     {
+      "label": "Tape",
+      "detail": "Copying media spreads the curse"
+     }
+    ]
+   },
+   "sources": [
+    {
+     "id": "botting",
+     "title": "Gothic, 2nd ed.",
+     "author": "Fred Botting",
+     "publisher": "Routledge",
+     "kind": "academic-book"
+    },
+    {
+     "id": "carroll",
+     "title": "The Philosophy of Horror",
+     "author": "Noël Carroll",
+     "publisher": "Routledge",
+     "kind": "academic-book"
+    },
+    {
+     "id": "sedgwick",
+     "title": "The Coherence of Gothic Conventions",
+     "author": "Eve Kosofsky Sedgwick",
+     "publisher": "Methuen",
+     "kind": "academic-book"
+    },
+    {
+     "id": "shelley",
+     "title": "Frankenstein (1818); Dracula (1897)",
+     "author": "Mary Shelley; Bram Stoker",
+     "publisher": "Project Gutenberg",
+     "kind": "primary-text"
+    },
+    {
+     "id": "jackson-lottery",
+     "title": "\"The Lottery\" (1948)",
+     "author": "Shirley Jackson",
+     "publisher": "The New Yorker",
+     "kind": "primary-text"
+    },
+    {
+     "id": "suzuki-ring",
+     "title": "Ring",
+     "author": "Koji Suzuki, trans. Robert B. Rohmer and Glynne Walley",
+     "publisher": "Vertical",
+     "kind": "primary-text"
+    }
+   ],
+   "cards": [
+    {
+     "id": "GE5-C1",
+     "front": "What does Carroll mean by an impure monster?",
+     "back": "It violates categories such as living and dead that culture relies on.",
+     "sourceRefs": [
+      {
+       "sourceId": "carroll",
+       "locator": "Alice's Adventures in Wonderland, ch. 4, 'The Rabbit Sends in a Little Bill'"
+      }
+     ]
+    },
+    {
+     "id": "GE5-C2",
+     "front": "How is Frankenstein narrated?",
+     "back": "Through nested accounts inside Walton's letters, including the creature's own narration.",
+     "sourceRefs": [
+      {
+       "sourceId": "shelley",
+       "locator": "Frankenstein, Letters 1-4 and vol. 2, the creature's narration"
+      }
+     ]
+    },
+    {
+     "id": "GE5-C3",
+     "front": "What makes “The Lottery” horrifying without a castle?",
+     "back": "A village ritual performed as daylight normality, narrated without judgement.",
+     "sourceRefs": [
+      {
+       "sourceId": "jackson-lottery",
+       "locator": "'The Lottery', closing ritual scene"
+      }
+     ]
+    },
+    {
+     "id": "GE5-C4",
+     "front": "How does Ring update the found document?",
+     "back": "A curse travels through copied videotape, so reproduction spreads dread.",
+     "sourceRefs": [
+      {
+       "sourceId": "suzuki-ring",
+       "locator": "the videotape-viewing episodes (Ring)"
+      }
+     ]
+    },
+    {
+     "id": "GE5-C5",
+     "front": "What does the double do in Gothic fiction?",
+     "back": "It externalises a split self as pursuer, twin, or secret sharer.",
+     "sourceRefs": [
+      {
+       "sourceId": "sedgwick",
+       "locator": "chapters on Gothic conventions: the unspeakable, the buried secret, and the double"
+      }
+     ]
+    },
+    {
+     "id": "GE5-C6",
+     "front": "How does Dracula join old and new?",
+     "back": "An ancient aristocrat is tracked with typewriters, phonographs, and timetables.",
+     "sourceRefs": [
+      {
+       "sourceId": "botting",
+       "locator": "chapter on Victorian Gothic"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "id": "GE5-Q1",
+     "question": "Carroll's horror monster is impure because it does what?",
+     "options": [
+      "Violates categories like living and dead",
+      "Appears chiefly in film adaptations",
+      "Belongs to one national tradition",
+      "Refuses to frighten its implied reader"
+     ],
+     "correct": 0,
+     "explanation": "Category violation is central to Carroll's account of horror.",
+     "sourceRefs": [
+      {
+       "sourceId": "carroll",
+       "locator": "Alice's Adventures in Wonderland, ch. 4, 'The Rabbit Sends in a Little Bill'"
+      }
+     ]
+    },
+    {
+     "id": "GE5-Q2",
+     "question": "The creature in Frankenstein chiefly indicts Victor for what?",
+     "options": [
+      "Failing to make him sufficiently beautiful",
+      "Abandoning the being he chose to create",
+      "Sending him to live among Arctic explorers",
+      "Refusing to teach him languages"
+     ],
+     "correct": 1,
+     "explanation": "The creature's eloquent demand is for responsibility and companionship.",
+     "sourceRefs": [
+      {
+       "sourceId": "shelley",
+       "locator": "Frankenstein, vol. 2, the creature's narration"
+      }
+     ]
+    },
+    {
+     "id": "GE5-Q3",
+     "question": "Jackson's “The Lottery” locates horror primarily in what?",
+     "options": [
+      "A vampire arriving by ship at Whitby",
+      "A haunted house above a remote village",
+      "A communal ritual treated as normal life",
+      "A scientist's forbidden experiment at home"
+     ],
+     "correct": 2,
+     "explanation": "Daylight village routine, not a monster, carries the dread.",
+     "sourceRefs": [
+      {
+       "sourceId": "jackson-lottery",
+       "locator": "'The Lottery', closing ritual scene"
+      }
+     ]
+    },
+    {
+     "id": "GE5-Q4",
+     "question": "In Suzuki's Ring, the curse spreads through what mechanism?",
+     "options": [
+      "A hereditary curse passing to an heir",
+      "A portrait hidden in a locked room",
+      "A letter sealed inside a family archive",
+      "Copied media passed between viewers"
+     ],
+     "correct": 3,
+     "explanation": "The videotape makes reproduction itself the vector.",
+     "sourceRefs": [
+      {
+       "sourceId": "suzuki-ring",
+       "locator": "the videotape-viewing episodes (Ring)"
+      }
+     ]
+    },
+    {
+     "id": "GE5-Q5",
+     "question": "Dracula's hunters oppose the Count using which modern tools?",
+     "options": [
+      "Typewriters, phonographs, and timetables",
+      "Steamships and handwritten records",
+      "Television broadcasts and computer networks",
+      "Aircraft and satellite tracking equipment"
+     ],
+     "correct": 0,
+     "explanation": "Stoker's epistolary novel runs on modern recording and transport.",
+     "sourceRefs": [
+      {
+       "sourceId": "botting",
+       "locator": "chapter on Victorian Gothic"
+      }
+     ]
+    },
+    {
+     "id": "GE5-Q6",
+     "question": "Botting treats the Gothic chiefly as what kind of thing?",
+     "options": [
+      "A purely architectural style of building",
+      "A shifting mode absorbing new anxieties",
+      "A genre that faded with the Victorians",
+      "A checklist of castle settings and props"
+     ],
+     "correct": 1,
+     "explanation": "Gothic persists by migrating into new forms and fears.",
+     "sourceRefs": [
+      {
+       "sourceId": "botting",
+       "locator": "Introduction and ch. 1, on Gothic origins"
+      }
+     ]
+    }
+   ],
+   "practice": {
+    "id": "GE5-P1",
+    "title": "Track one migrating device",
+    "prompt": "Choose the double, the found document, or the buried secret. Trace it from a Gothic text to Jackson or Suzuki and argue what changed.",
+    "answerSections": [
+     {
+      "id": "claim",
+      "label": "Claim",
+      "placeholder": "State one arguable claim in two sentences."
+     },
+     {
+      "id": "evidence",
+      "label": "Textual evidence",
+      "placeholder": "Cite two specific details and explain what each does."
+     },
+     {
+      "id": "counter",
+      "label": "Counter-reading",
+      "placeholder": "Give the strongest rival reading and answer it."
+     }
+    ],
+    "rubric": [
+     {
+      "section": "claim",
+      "criterion": "Claim is specific, arguable, and answers the prompt",
+      "points": 4,
+      "guidance": "No plot summary standing in for a claim."
+     },
+     {
+      "section": "evidence",
+      "criterion": "Two details are accurately described and analysed, not merely quoted",
+      "points": 4,
+      "guidance": "Tie each detail to the claim's mechanism."
+     },
+     {
+      "section": "counter",
+      "criterion": "A plausible rival reading is stated fairly and answered with evidence",
+      "points": 2,
+      "guidance": "Do not invent a weak opponent."
+     }
+    ],
+    "modelAnswer": {
+     "claim": "The found document migrates from Walton's letters to Suzuki's tape, and copying replaces reading as the dangerous act.",
+     "evidence": "Walton's letters warn a sister who cannot intervene, while Suzuki's tape spreads dread through viewing and copying, so reproduction itself becomes the dangerous act.",
+     "counter": "A rival reading sees only a technology update; the change also shifts responsibility from author to reproducer."
+    },
+    "sourceRefs": [
+     {
+      "sourceId": "botting",
+      "locator": "chapters on Gothic narrative form"
+     }
+    ]
+   }
+  },
+  {
+   "code": "GE6",
+   "slug": "romance-melodrama",
+   "title": "Romance & Melodrama",
+   "question": "Why is the best-selling genre the most dismissed — and what do romance/melodrama's emotional structures do that realism does not?",
+   "prereqs": [
+    "GE1"
+   ],
+   "hours": 3.5,
+   "accelerated": true,
+   "entry": {
+    "invitation": "Romance promises that love will be recognised and chosen, and melodrama promises that hidden virtue and villainy will be exposed.",
+    "whyItMatters": "Both are hugely popular and routinely patronised. Their emotional clarity does work that restrained realism often refuses.",
+    "shortAnswer": "Romance fiction, in the Romance Writers of America definition, centres a love story with an emotionally satisfying and optimistic ending. Pamela Regis defines the genre differently, by its plot: a courtship that ends in betrothal, built from recurring elements — a society defined, a meeting, a barrier between the lovers, attraction, a declaration, a point of ritual death where union seems impossible, recognition, and betrothal. The pleasure is not surprise about whether love wins. It is watching how two people become able to choose each other, and what must change in them and their world. Melodrama, on stage, in serials, and in telenovelas — long-running Latin American television serials such as Yo soy Betty, la fea — externalises moral conflict: suffering virtue, scheming villainy, coincidence, and revelation make hidden truths public. Peter Brooks calls the hidden order of values that melodrama makes legible the moral occult: occult here means hidden, not supernatural. Janice Radway, who studied a specific group of women romance readers in Smithton (her pseudonym for one Midwestern community), found reading claimed restorative time for themselves, but she also concluded that the fantasies could reconcile those readers to the patriarchal marriage arrangements that made that replenishment necessary. Yeidy M. Rivero's 2003 study of Yo soy Betty, la fea and its women audiences likewise refuses a simple liberation story: Betty's 'ugliness' is performed through class, race, gender, and Eurocentric beauty norms, and viewers debated rather than simply escaped those norms. Romance and melodrama treat feeling as knowledge; dismissing them often tracks readers' gender.",
+    "canSay": [
+     "Romance centres love's recognition and chosen union.",
+     "Melodrama makes hidden moral order publicly legible.",
+     "Feeling is treated as a form of knowledge here."
+    ],
+    "shouldNotClaim": [
+     "A known happy ending means nothing is at stake.",
+     "Emotional intensity is the opposite of craft."
+    ],
+    "sixtySeconds": "Romance watches lovers overcome a barrier until recognition and declaration become possible. Melodrama exposes hidden virtue and villainy so a moral order becomes legible. Both treat feeling as knowledge, which is one reason they are loved and dismissed."
+   },
+   "primary": {
+    "work": "Jane Austen, Pride and Prejudice (1813) as romance antecedent; Georgette Heyer and modern category romance, brief quotation only; Tom Taylor, The Ticket-of-Leave Man (1863 stage melodrama, public-domain text); Yo soy Betty, la fea (Colombian telenovela, RCN, 1999-2001), primary episodes viewed where rights allow and studied through Rivero (2003), with López (1995) as pre-Betty genre context only",
+    "edition": "Project Gutenberg for Austen; Internet Archive for Tom Taylor, The Ticket-of-Leave Man (1863; Penn Publishing reprint, 1918); library copies for Heyer and modern romance; Betty episodes via a rights-cleared broadcaster/streamer copy where available",
+    "translator": null,
+    "rights": "in-copyright-brief-quote",
+    "excerpt": {
+     "text": "It is a truth universally acknowledged, that a single man in possession of a good fortune, must be in want of a wife.",
+     "attribution": "Jane Austen, Pride and Prejudice (1813), opening sentence, Project Gutenberg text"
+    },
+    "readingNote": "Read Pride and Prejudice excerpts, or the whole novel, from Project Gutenberg. Heyer and modern romance are excerpt-first from library copies. Read one act of Tom Taylor's The Ticket-of-Leave Man (1863) in the public-domain Internet Archive text and note how tableau, coincidence, and the detective Hawkshaw make virtue and villainy legible. For Yo soy Betty, la fea, view primary episodes where rights allow — Betty's arrival at EcoModa in the opening episodes and the closing transformation/revelation arc — and read Yeidy M. Rivero (2003) on the performance and reception of televisual 'ugliness'. Ana M. López's 'Our Welcomed Guests' (1995) predates Betty (1999-2001): use it only as genre context for telenovela melodrama and nation, never as evidence about Betty itself. Track how serial revelation, class coding of appearance, and the heroine's transformation make hidden worth publicly legible, and where Rivero shows that legibility still policing beauty norms."
+   },
+   "sections": [
+    {
+     "id": "context",
+     "title": "Context and stakes",
+     "bullets": [
+      {
+       "text": "The marriage plot made women's economic dependence visible inside a comedy of manners.",
+       "sourceRefs": [
+        {
+         "sourceId": "regis",
+         "locator": "chs. 7-8, on Pamela (1740) and Pride and Prejudice (1813)"
+        }
+       ]
+      },
+      {
+       "text": "Category romance lines industrialised short novels with recognisable promises to repeat readers.",
+       "sourceRefs": [
+        {
+         "sourceId": "radway",
+         "locator": "ch. 1, 'The Institutional Matrix: Publishing Romantic Fiction', and ch. 2, 'The Readers and Their Romances'"
+        }
+       ]
+      },
+      {
+       "text": "Stage melodrama such as Tom Taylor's The Ticket-of-Leave Man (Olympic Theatre, London, 1863), then film and television serials, carried moral polarisation to mass audiences; Ana M. López (1995), writing before Betty existed, shows earlier telenovelas adapting that polarisation to Latin American class, family, and nation, with revelation stretched across a long serial arc — genre context for Betty, not a reading of it.",
+       "sourceRefs": [
+        {
+         "sourceId": "brooks",
+         "locator": "ch. 2, 'The Aesthetics of Astonishment'"
+        },
+        {
+         "sourceId": "lopez-telenovela",
+         "locator": "pp. 256-275, sections 'Telenovelas and Melodrama' and 'Telenovelas and the National'"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "close-reading",
+     "title": "Close reading",
+     "bullets": [
+      {
+       "text": "Austen's opening sentence ventriloquises neighbourhood opinion, so irony frames the marriage market from line one.",
+       "sourceRefs": [
+        {
+         "sourceId": "regis",
+         "locator": "ch. 8, 'The Best Romance Novel Ever Written: Pride and Prejudice, 1813'"
+        }
+       ]
+      },
+      {
+       "text": "Elizabeth and Darcy's misreadings must be corrected before recognition can become declaration.",
+       "sourceRefs": [
+        {
+         "sourceId": "regis",
+         "locator": "ch. 4, 'The Definition Expanded'"
+        }
+       ]
+      },
+      {
+       "text": "In Yo soy Betty, la fea (1999-2001), melodramatic coincidence and revelation convert private suffering — Betty's hidden competence and worth, read by others through her appearance — into public judgement; Rivero (2003) shows that this legibility works through colonial, gendered, class, racial, and Eurocentric discourses of female aesthetics, so the transformation both exposes and reinstates beauty norms.",
+       "sourceRefs": [
+        {
+         "sourceId": "rivero-betty",
+         "locator": "pp. 65-81, esp. pp. 65-66 on audience reception"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "form",
+     "title": "Form and structure",
+     "bullets": [
+      {
+       "text": "Regis’s eight elements are: society defined, the meeting, the barrier, the attraction, the declaration, the point of ritual death, the recognition, and the betrothal.",
+       "sourceRefs": [
+        {
+         "sourceId": "regis",
+         "locator": "ch. 4, 'The Definition Expanded'"
+        }
+       ]
+      },
+      {
+       "text": "The point of ritual death — Regis’s term for the moment where union seems impossible and the courtship appears dead — tests whether the change recognition requires is real.",
+       "sourceRefs": [
+        {
+         "sourceId": "regis",
+         "locator": "ch. 4, 'The Definition Expanded'"
+        }
+       ]
+      },
+      {
+       "text": "Melodrama polarises virtue and villainy, then uses excess, gesture, music, and tableau, to make values readable.",
+       "sourceRefs": [
+        {
+         "sourceId": "brooks",
+         "locator": "ch. 2, 'The Aesthetics of Astonishment'"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "readings",
+     "title": "How it has been read",
+     "bullets": [
+      {
+       "text": "Pamela Regis defends romance as a coherent genre with a history, against dismissal as mere formula.",
+       "sourceRefs": [
+        {
+         "sourceId": "regis",
+         "locator": "ch. 2, 'In Defense of the Romance Novel', and ch. 3, 'The Definition'"
+        }
+       ]
+      },
+      {
+       "text": "Janice Radway studied the Smithton women readers and found romance reading claimed time and emotional replenishment; her critical conclusion is double-edged — the same fantasies that protest women's exhaustion can reconcile readers to patriarchal marriage, compensating for its costs rather than challenging its terms.",
+       "sourceRefs": [
+        {
+         "sourceId": "radway",
+         "locator": "ch. 4, 'The Ideal Romance: The Promise of Patriarchy', and Conclusion"
+        }
+       ]
+      },
+      {
+       "text": "Peter Brooks reads melodrama as making a hidden moral order legible after older certainties weaken.",
+       "sourceRefs": [
+        {
+         "sourceId": "brooks",
+         "locator": "ch. 1, 'The Melodramatic Imagination'"
+        }
+       ]
+      },
+      {
+       "text": "Yeidy M. Rivero reads Betty's performed 'ugliness' and its reception by Latina and Latin American women viewers as a contested space: the telenovela re-articulates dominant beauty discourses while audiences debate them, so she does not treat Betty as inherently emancipatory.",
+       "sourceRefs": [
+        {
+         "sourceId": "rivero-betty",
+         "locator": "pp. 65-81"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "limits",
+     "title": "Limits and open questions",
+     "bullets": [
+      {
+       "text": "Radway's evidence comes from one interpretive community — the Smithton women readers she interviewed, largely readers of historical romance — so her conclusions describe those readers and that market moment, not romance readers in general; later romance lines and readerships, including those centred on race, sexuality, and disability, fall outside what her 1984 study covers and need their own evidence.",
+       "sourceRefs": [
+        {
+         "sourceId": "radway",
+         "locator": "ch. 2, 'The Readers and Their Romances'"
+        }
+       ]
+      },
+      {
+       "text": "Melodrama's moral clarity can also licence scapegoating when a community needs a villain.",
+       "sourceRefs": [
+        {
+         "sourceId": "brooks",
+         "locator": "Conclusion, 'Melodrama, A Central Poetry'"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "diagram": {
+    "kind": "flow",
+    "title": "Romance beat sheet",
+    "caption": "The recurring movement Regis describes.",
+    "items": [
+     {
+      "label": "Society defined",
+      "detail": "The social world whose rules the courtship must negotiate"
+     },
+     {
+      "label": "Meeting and barrier",
+      "detail": "Lovers meet; something prevents their union"
+     },
+     {
+      "label": "Attraction and declaration",
+      "detail": "Desire and regard develop; love is declared under pressure"
+     },
+     {
+      "label": "Point of ritual death",
+      "detail": "Union appears impossible; the courtship seems dead"
+     },
+     {
+      "label": "Recognition and betrothal",
+      "detail": "Love and the needed change are recognised; betrothal resolves the barrier"
+     }
+    ]
+   },
+   "sources": [
+    {
+     "id": "regis",
+     "title": "A Natural History of the Romance Novel (2003)",
+     "author": "Pamela Regis",
+     "publisher": "University of Pennsylvania Press",
+     "kind": "academic-book"
+    },
+    {
+     "id": "brooks",
+     "title": "The Melodramatic Imagination: Balzac, Henry James, Melodrama, and the Mode of Excess (1976)",
+     "author": "Peter Brooks",
+     "publisher": "Yale University Press",
+     "kind": "academic-book"
+    },
+    {
+     "id": "radway",
+     "title": "Reading the Romance: Women, Patriarchy, and Popular Literature (1984)",
+     "author": "Janice A. Radway",
+     "publisher": "University of North Carolina Press",
+     "kind": "academic-book"
+    },
+    {
+     "id": "lopez-telenovela",
+     "title": "\"Our Welcomed Guests: Telenovelas in Latin America,\" in To Be Continued...: Soap Operas Around the World, ed. Robert C. Allen (1995), pp. 256-275",
+     "author": "Ana M. López",
+     "publisher": "Routledge",
+     "kind": "academic-book"
+    },
+    {
+     "id": "rivero-betty",
+     "title": "\"The Performance and Reception of Televisual 'Ugliness' in Yo soy Betty la fea,\" Feminist Media Studies 3.1 (2003), pp. 65-81",
+     "author": "Yeidy M. Rivero",
+     "publisher": "Taylor & Francis",
+     "kind": "academic-book"
+    },
+    {
+     "id": "rwa-definition",
+     "title": "\"About the Romance Genre\" — Definition: a central love story and an emotionally satisfying and optimistic ending",
+     "author": "Romance Writers of America",
+     "publisher": "Romance Writers of America (rwa.org)",
+     "kind": "reference"
+    }
+   ],
+   "cards": [
+    {
+     "id": "GE6-C1",
+     "front": "How do Regis and the Romance Writers of America each define romance?",
+     "back": "Regis: a courtship plot ending in betrothal, built from eight recurring elements. The RWA: a central love story with an emotionally satisfying, optimistic ending.",
+     "sourceRefs": [
+      {
+       "sourceId": "regis",
+       "locator": "ch. 3, 'The Definition', and ch. 4, 'The Definition Expanded'"
+      },
+      {
+       "sourceId": "rwa-definition",
+       "locator": "'About the Romance Genre', Definition section"
+      }
+     ]
+    },
+    {
+     "id": "GE6-C2",
+     "front": "Name three of Regis's romance elements.",
+     "back": "Barrier, point of ritual death, and recognition — among society defined, meeting, attraction, declaration, and betrothal.",
+     "sourceRefs": [
+      {
+       "sourceId": "regis",
+       "locator": "ch. 4, 'The Definition Expanded'"
+      }
+     ]
+    },
+    {
+     "id": "GE6-C3",
+     "front": "What is Brooks's moral occult?",
+     "back": "A hidden order of values that melodrama makes publicly legible.",
+     "sourceRefs": [
+      {
+       "sourceId": "brooks",
+       "locator": "ch. 1, 'The Melodramatic Imagination'"
+      }
+     ]
+    },
+    {
+     "id": "GE6-C4",
+     "front": "What did Radway conclude about romance reading?",
+     "back": "Readers claimed restorative time and emotional replenishment, but the fantasies could also reconcile them to patriarchal marriage — protest and compensation together.",
+     "sourceRefs": [
+      {
+       "sourceId": "radway",
+       "locator": "ch. 4, 'The Ideal Romance: The Promise of Patriarchy', and Conclusion"
+      }
+     ]
+    },
+    {
+     "id": "GE6-C5",
+     "front": "Why is a known happy ending not empty of stakes?",
+     "back": "The interest is how lovers change enough to choose each other.",
+     "sourceRefs": [
+      {
+       "sourceId": "regis",
+       "locator": "ch. 4, 'The Definition Expanded'"
+      }
+     ]
+    },
+    {
+     "id": "GE6-C6",
+     "front": "How does Austen's first sentence work?",
+     "back": "It ironically voices neighbourhood opinion about rich single men and wives.",
+     "sourceRefs": [
+      {
+       "sourceId": "regis",
+       "locator": "ch. 8, 'The Best Romance Novel Ever Written: Pride and Prejudice, 1813'"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "id": "GE6-Q1",
+     "question": "Pamela Regis defines the romance novel chiefly by which feature?",
+     "options": [
+      "A central love story with an optimistic ending",
+      "A courtship plot ending in betrothal",
+      "A heroine-centred story of social advancement",
+      "A marriage plot resolved by a wedding ceremony"
+     ],
+     "correct": 1,
+     "explanation": "Regis defines romance by courtship and betrothal and its eight elements; the central-love-story, optimistic-ending wording is the Romance Writers of America definition.",
+     "sourceRefs": [
+      {
+       "sourceId": "regis",
+       "locator": "ch. 3, 'The Definition'"
+      },
+      {
+       "sourceId": "rwa-definition",
+       "locator": "'About the Romance Genre', Definition section"
+      }
+     ]
+    },
+    {
+     "id": "GE6-Q2",
+     "question": "In Regis's elements, the barrier does what work?",
+     "options": [
+      "It separates the lovers by geography alone",
+      "It prevents union until change occurs",
+      "It is removed by a coincidence in chapter one",
+      "It replaces attraction with settled indifference"
+     ],
+     "correct": 1,
+     "explanation": "The barrier structures delay, testing, and eventual recognition.",
+     "sourceRefs": [
+      {
+       "sourceId": "regis",
+       "locator": "ch. 4, 'The Definition Expanded'"
+      }
+     ]
+    },
+    {
+     "id": "GE6-Q3",
+     "question": "Brooks's moral occult refers to what in melodrama?",
+     "options": [
+      "Hidden values made publicly legible at last",
+      "A buried family secret revealed by a letter",
+      "A secret society controlling the plot city",
+      "A supernatural order governing the plot"
+     ],
+     "correct": 0,
+     "explanation": "Melodrama stages signs that reveal an underlying moral order.",
+     "sourceRefs": [
+      {
+       "sourceId": "brooks",
+       "locator": "ch. 1, 'The Melodramatic Imagination'"
+      }
+     ]
+    },
+    {
+     "id": "GE6-Q4",
+     "question": "Radway’s conclusion about romance reading was that it:",
+     "options": [
+      "showed Smithton readers rejecting romance as harmful",
+      "gave restorative time, reconciling readers to patriarchal marriage",
+      "proved romance reading had no relation to domestic demands",
+      "ended Smithton readers' reliance on marriage altogether"
+     ],
+     "correct": 1,
+     "explanation": "Radway's Smithton readers claimed time and replenishment, but she concluded the fantasy could compensate for, and so reconcile readers to, the patriarchal arrangements exhausting them — protest and compensation together, in that specific readership.",
+     "sourceRefs": [
+      {
+       "sourceId": "radway",
+       "locator": "ch. 3, 'The Act of Reading the Romance: Escape and Instruction', and Conclusion"
+      }
+     ]
+    },
+    {
+     "id": "GE6-Q5",
+     "question": "Austen's opening sentence is best read as what?",
+     "options": [
+      "Ironised neighbourhood opinion, not plain fact",
+      "A legal statement about marriage settlement terms",
+      "A quotation from an earlier conduct manual",
+      "The narrator's sincere economic theory of love"
+     ],
+     "correct": 0,
+     "explanation": "The universal truth is the marriage market's voice, held at ironic distance.",
+     "sourceRefs": [
+      {
+       "sourceId": "regis",
+       "locator": "ch. 8, 'The Best Romance Novel Ever Written: Pride and Prejudice, 1813'"
+      }
+     ]
+    },
+    {
+     "id": "GE6-Q6",
+     "question": "Melodrama characteristically makes moral conflict what?",
+     "options": [
+      "Conveyed chiefly through private monologue",
+      "Interior and withheld from public judgement",
+      "Dependent on a fair-play clue structure",
+      "External and readable through excess signs"
+     ],
+     "correct": 3,
+     "explanation": "Gesture, coincidence, and revelation externalise virtue and villainy.",
+     "sourceRefs": [
+      {
+       "sourceId": "brooks",
+       "locator": "ch. 3, 'The Text of Muteness'"
+      }
+     ]
+    }
+   ],
+   "practice": {
+    "id": "GE6-P1",
+    "title": "Map the barrier",
+    "prompt": "Take Pride and Prejudice or a named romance passage from a library copy. Map barrier, point of ritual death, and recognition, and argue what had to change before betrothal.",
+    "answerSections": [
+     {
+      "id": "claim",
+      "label": "Claim",
+      "placeholder": "State one arguable claim in two sentences."
+     },
+     {
+      "id": "evidence",
+      "label": "Textual evidence",
+      "placeholder": "Cite two specific details and explain what each does."
+     },
+     {
+      "id": "counter",
+      "label": "Counter-reading",
+      "placeholder": "Give the strongest rival reading and answer it."
+     }
+    ],
+    "rubric": [
+     {
+      "section": "claim",
+      "criterion": "Claim is specific, arguable, and answers the prompt",
+      "points": 4,
+      "guidance": "No plot summary standing in for a claim."
+     },
+     {
+      "section": "evidence",
+      "criterion": "Two details are accurately described and analysed, not merely quoted",
+      "points": 4,
+      "guidance": "Tie each detail to the claim's mechanism."
+     },
+     {
+      "section": "counter",
+      "criterion": "A plausible rival reading is stated fairly and answered with evidence",
+      "points": 2,
+      "guidance": "Do not invent a weak opponent."
+     }
+    ],
+    "modelAnswer": {
+     "claim": "In Pride and Prejudice the barrier is mutual misreading armoured by class pride and family embarrassment, and betrothal becomes possible only when both lovers' judgement, not just their circumstances, has changed.",
+     "evidence": "Barrier: Darcy's first proposal (ch. 34) fails because recognition is one-sided, and Elizabeth's revised reading of his letter (ch. 35) begins her change. Point of ritual death: after Lydia's elopement (chs. 46-47) Elizabeth believes her family's ruin makes union with Darcy impossible and that he must withdraw — the courtship appears dead. Recognition: Darcy's changed conduct at Pemberley (ch. 43), his secret rescue of Lydia, and the second proposal (ch. 58) show the barrier felled by mutual correction, not by the marriage market alone.",
+     "counter": "A rival reading treats the ending as mere marriage-market settlement; the double correction of judgement, tested at the point of ritual death, makes union a chosen recognition, not only a settlement."
+    },
+    "sourceRefs": [
+     {
+      "sourceId": "regis",
+      "locator": "ch. 4, 'The Definition Expanded' (barrier, point of ritual death, recognition), and ch. 8 on Pride and Prejudice"
+     }
+    ]
+   }
+  },
+  {
+   "code": "GE7",
+   "slug": "childrens-literature-classics",
+   "title": "Children's Literature Classics",
+   "question": "How do picture books and children's classics address a double audience (child + adult), and how have ideas of childhood changed across cultures?",
+   "prereqs": [
+    "LF3"
+   ],
+   "hours": 3.5,
+   "accelerated": false,
+   "entry": {
+    "invitation": "A children's book is written by an adult, bought often by an adult, and read by or to a child who may love exactly what the adult missed.",
+    "whyItMatters": "That double address makes children's literature a record of what cultures think childhood is. Picture books add a second storytelling system: the images.",
+    "shortAnswer": "Children's literature always involves an adult idea of the child. Perry Nodelman calls this the hidden adult: assumptions about what children need, fear, or should become are built into books that present themselves as simply for children. Classics also address two audiences at once. Alice's Adventures in Wonderland delights children with nonsense and wordplay while satirising adult logic, lessons, and manners. Beatrix Potter's Peter Rabbit joins a cautionary tale to precise natural observation and pictures that carry information the words omit. Astrid Lindgren's Pippi Longstocking, read here in translation, reverses adult authority through a child who is strong, rich, and unsupervised. In picture books, words and images may agree, extend, or contradict each other, and the page turn controls timing like a cut in film.",
+    "canSay": [
+     "A hidden adult idea of childhood shapes every children's book.",
+     "Classics often address child and adult readers differently.",
+     "Picture-book meaning is made between words and images."
+    ],
+    "shouldNotClaim": [
+     "Children's books are simple because children are simple.",
+     "Illustrations merely decorate a story already complete in words."
+    ],
+    "sixtySeconds": "Children's books carry a hidden adult: an idea of what a child is and needs. Alice, Peter Rabbit, and Pippi each address child and adult readers at once. In picture books, meaning happens between words, images, and the page turn."
+   },
+   "primary": {
+    "work": "Lewis Carroll, Alice’s Adventures in Wonderland (1865) with Tenniel illustrations; Beatrix Potter, The Tale of Peter Rabbit (1902); Astrid Lindgren, Pippi Longstocking, trans. Tiina Nunnally, brief quotation only",
+    "edition": "Project Gutenberg and Internet Archive public-domain texts and illustrations; library copy for Lindgren in translation",
+    "translator": "Tiina Nunnally (Astrid Lindgren, Pippi Longstocking)",
+    "rights": "in-copyright-brief-quote",
+    "excerpt": {
+     "text": "Once upon a time there were four little Rabbits, and their names were— Flopsy, Mopsy, Cotton-tail, and Peter.",
+     "attribution": "Beatrix Potter, The Tale of Peter Rabbit (1902), Project Gutenberg text"
+    },
+    "readingNote": "Read Peter Rabbit in full and Alice excerpts openly at Project Gutenberg, looking at Tenniel's illustrations. Pippi is excerpt-first from a library copy in the named translation. In-copyright picture-book art is described, not reproduced."
+   },
+   "sections": [
+    {
+     "id": "context",
+     "title": "Context and stakes",
+     "bullets": [
+      {
+       "text": "Cheap print, schooling, and changing ideas of childhood created a distinct market for children's books.",
+       "sourceRefs": [
+        {
+         "sourceId": "nodelman",
+         "locator": "chapters defining children's literature and its history"
+        }
+       ]
+      },
+      {
+       "text": "Victorian nonsense writing played against didactic children's literature that existed to improve its readers.",
+       "sourceRefs": [
+        {
+         "sourceId": "nodelman",
+         "locator": "chapters defining children's literature and its history"
+        }
+       ]
+      },
+      {
+       "text": "Translation carries children's classics across cultures, often softening or renaming what travels poorly.",
+       "sourceRefs": [
+        {
+         "sourceId": "nikolajeva",
+         "locator": "chapters on picturebooks across cultures"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "close-reading",
+     "title": "Close reading",
+     "bullets": [
+      {
+       "text": "Alice's questions expose adult rules as arbitrary: size, manners, lessons, and names all become unstable.",
+       "sourceRefs": [
+        {
+         "sourceId": "carroll",
+         "locator": "Alice's Adventures in Wonderland, ch. 4, 'The Rabbit Sends in a Little Bill'"
+        }
+       ]
+      },
+      {
+       "text": "Potter's calm sentences and exact pictures make danger legible without melodrama.",
+       "sourceRefs": [
+        {
+         "sourceId": "potter",
+         "locator": "The Tale of Peter Rabbit, the garden and Mr McGregor episodes"
+        }
+       ]
+      },
+      {
+       "text": "Pippi's strength and money remove the usual adult levers of control over a child protagonist.",
+       "sourceRefs": [
+        {
+         "sourceId": "lindgren-pippi",
+         "locator": "Pippi Longstocking, ch. 1 (Pippi moves into Villa Villekulla)"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "form",
+     "title": "Form and structure",
+     "bullets": [
+      {
+       "text": "Picture-book spreads divide storytelling between text, image, and the turn of the page.",
+       "sourceRefs": [
+        {
+         "sourceId": "nikolajeva",
+         "locator": "chapters on the picturebook spread and page turns"
+        }
+       ]
+      },
+      {
+       "text": "Word-image relations range from symmetry to contradiction, where pictures tell against the words.",
+       "sourceRefs": [
+        {
+         "sourceId": "nikolajeva",
+         "locator": "chapters on word-image interaction"
+        }
+       ]
+      },
+      {
+       "text": "Double address lets jokes, satire, or nostalgia target adults while plot and play hold children.",
+       "sourceRefs": [
+        {
+         "sourceId": "nodelman",
+         "locator": "Introduction, on the hidden adult"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "readings",
+     "title": "How it has been read",
+     "bullets": [
+      {
+       "text": "Perry Nodelman argues children's literature is defined by the hidden adult assumptions inside it.",
+       "sourceRefs": [
+        {
+         "sourceId": "nodelman",
+         "locator": "Introduction, on the hidden adult"
+        }
+       ]
+      },
+      {
+       "text": "Maria Nikolajeva analyses how picturebooks narrate through sequence, layout, and page turns.",
+       "sourceRefs": [
+        {
+         "sourceId": "nikolajeva",
+         "locator": "chapters on the picturebook spread and page turns"
+        }
+       ]
+      },
+      {
+       "text": "Jacqueline Rose argues children's fiction constructs the child it claims merely to address.",
+       "sourceRefs": [
+        {
+         "sourceId": "rose",
+         "locator": "Introduction and ch. 1, on the impossibility of children's fiction"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "limits",
+     "title": "Limits and open questions",
+     "bullets": [
+      {
+       "text": "A canon of British and translated European classics can stand in for global childhoods it does not represent.",
+       "sourceRefs": [
+        {
+         "sourceId": "nodelman",
+         "locator": "chapters on the children's canon and its exclusions"
+        }
+       ]
+      },
+      {
+       "text": "Adult nostalgia can preserve books whose pictures or assumptions now need active mediation with children.",
+       "sourceRefs": [
+        {
+         "sourceId": "rose",
+         "locator": "Introduction and ch. 1, on the impossibility of children's fiction"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "diagram": {
+    "kind": "compare",
+    "title": "Double address and the spread",
+    "caption": "Who is being spoken to, and by which system.",
+    "items": [
+     {
+      "label": "Child reader",
+      "detail": "Plot, play, danger, and identification"
+     },
+     {
+      "label": "Adult reader",
+      "detail": "Satire, nostalgia, and ideas of childhood"
+     },
+     {
+      "label": "Words",
+      "detail": "Narration, dialogue, and timing cues"
+     },
+     {
+      "label": "Images",
+      "detail": "Setting, expression, and counter-story"
+     }
+    ]
+   },
+   "sources": [
+    {
+     "id": "nodelman",
+     "title": "The Hidden Adult: Defining Children's Literature",
+     "author": "Perry Nodelman",
+     "publisher": "Johns Hopkins University Press",
+     "kind": "academic-book"
+    },
+    {
+     "id": "nikolajeva",
+     "title": "How Picturebooks Work",
+     "author": "Maria Nikolajeva",
+     "publisher": "Garland / Routledge",
+     "kind": "academic-book"
+    },
+    {
+     "id": "rose",
+     "title": "The Case of Peter Pan",
+     "author": "Jacqueline Rose",
+     "publisher": "Macmillan",
+     "kind": "academic-book"
+    },
+    {
+     "id": "carroll",
+     "title": "Alice's Adventures in Wonderland (1865)",
+     "author": "Lewis Carroll",
+     "publisher": "Project Gutenberg",
+     "kind": "primary-text"
+    },
+    {
+     "id": "potter",
+     "title": "The Tale of Peter Rabbit (1902)",
+     "author": "Beatrix Potter",
+     "publisher": "Project Gutenberg",
+     "kind": "primary-text"
+    },
+    {
+     "id": "lindgren-pippi",
+     "title": "Pippi Longstocking",
+     "author": "Astrid Lindgren, trans. Tiina Nunnally",
+     "publisher": "Viking",
+     "kind": "primary-text"
+    }
+   ],
+   "cards": [
+    {
+     "id": "GE7-C1",
+     "front": "What is Nodelman's hidden adult?",
+     "back": "Adult assumptions about what children are and need, built into children's books.",
+     "sourceRefs": [
+      {
+       "sourceId": "nodelman",
+       "locator": "Introduction, on the hidden adult"
+      }
+     ]
+    },
+    {
+     "id": "GE7-C2",
+     "front": "What is double address?",
+     "back": "A book speaking differently to child and adult audiences at the same time.",
+     "sourceRefs": [
+      {
+       "sourceId": "nodelman",
+       "locator": "Introduction, on the hidden adult"
+      }
+     ]
+    },
+    {
+     "id": "GE7-C3",
+     "front": "How do picture-book words and images relate?",
+     "back": "They may agree, extend, or contradict each other across the spread.",
+     "sourceRefs": [
+      {
+       "sourceId": "nikolajeva",
+       "locator": "chapters on the picturebook spread and page turns"
+      }
+     ]
+    },
+    {
+     "id": "GE7-C4",
+     "front": "What does Alice's nonsense satirise?",
+     "back": "Adult logic, lessons, manners, and rules presented as natural.",
+     "sourceRefs": [
+      {
+       "sourceId": "carroll",
+       "locator": "Alice's Adventures in Wonderland, ch. 4, 'The Rabbit Sends in a Little Bill'"
+      }
+     ]
+    },
+    {
+     "id": "GE7-C5",
+     "front": "Why can Pippi defy adult authority?",
+     "back": "She is physically strong, has money, and lives without supervising adults.",
+     "sourceRefs": [
+      {
+       "sourceId": "lindgren-pippi",
+       "locator": "Pippi Longstocking, ch. 1 (Pippi moves into Villa Villekulla)"
+      }
+     ]
+    },
+    {
+     "id": "GE7-C6",
+     "front": "What does the page turn do in a picture book?",
+     "back": "It controls timing and revelation, like a cut between scenes.",
+     "sourceRefs": [
+      {
+       "sourceId": "nikolajeva",
+       "locator": "chapters on the picturebook spread and page turns"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "id": "GE7-Q1",
+     "question": "Nodelman's hidden adult refers to what?",
+     "options": [
+      "A character concealed in the illustrations",
+      "A narrator who is secretly the villain",
+      "Adult assumptions in children's books",
+      "The bookseller who stocks children's shelves"
+     ],
+     "correct": 2,
+     "explanation": "Ideas of what children need shape books addressed to them.",
+     "sourceRefs": [
+      {
+       "sourceId": "nodelman",
+       "locator": "Introduction, on the hidden adult"
+      }
+     ]
+    },
+    {
+     "id": "GE7-Q2",
+     "question": "Double address in Alice means the book speaks to whom?",
+     "options": [
+      "To Victorian school inspectors in London",
+      "Readers of two languages on facing pages",
+      "The author and illustrator",
+      "Child and adult readers, differently"
+     ],
+     "correct": 3,
+     "explanation": "Nonsense play and satire of adult rules run together.",
+     "sourceRefs": [
+      {
+       "sourceId": "nodelman",
+       "locator": "Introduction, on the hidden adult"
+      }
+     ]
+    },
+    {
+     "id": "GE7-Q3",
+     "question": "In picture books, images characteristically do what?",
+     "options": [
+      "Extend or contradict the words",
+      "Replace the need for page sequence",
+      "Appear after the story has ended",
+      "Repeat the words with added emphasis"
+     ],
+     "correct": 0,
+     "explanation": "Meaning is made between verbal and visual narration.",
+     "sourceRefs": [
+      {
+       "sourceId": "nikolajeva",
+       "locator": "Introduction, on picturebook theory"
+      }
+     ]
+    },
+    {
+     "id": "GE7-Q4",
+     "question": "Potter's Peter Rabbit joins a cautionary tale to what?",
+     "options": [
+      "A cautionary tale softened by comedy",
+      "Natural observation joined to a cautionary tale",
+      "A fable of talking animals with a moral",
+      "A miniature adventure in a garden world"
+     ],
+     "correct": 1,
+     "explanation": "Potter's exact observation steadies the danger tale.",
+     "sourceRefs": [
+      {
+       "sourceId": "potter",
+       "locator": "The Tale of Peter Rabbit, the garden and Mr McGregor episodes"
+      }
+     ]
+    },
+    {
+     "id": "GE7-Q5",
+     "question": "Jacqueline Rose argues children's fiction does what to the child?",
+     "options": [
+      "Records childhood with light adult mediation",
+      "Translates classics into plain language",
+      "Constructs the child it claims to address",
+      "Discourages adults from reading it aloud"
+     ],
+     "correct": 2,
+     "explanation": "The addressed child is partly an adult construction.",
+     "sourceRefs": [
+      {
+       "sourceId": "rose",
+       "locator": "Introduction and ch. 1, on the impossibility of children's fiction"
+      }
+     ]
+    },
+    {
+     "id": "GE7-Q6",
+     "question": "Pippi Longstocking reverses adult authority chiefly because she what?",
+     "options": [
+      "Writes books that adults seldom read",
+      "Inherits a castle guarded by talking animals",
+      "Attends a school run entirely by children",
+      "Strong, wealthy, and unsupervised"
+     ],
+     "correct": 3,
+     "explanation": "Strength, money, and absent supervision remove adult levers.",
+     "sourceRefs": [
+      {
+       "sourceId": "lindgren-pippi",
+       "locator": "Pippi Longstocking, ch. 1 (Pippi moves into Villa Villekulla)"
+      }
+     ]
+    }
+   ],
+   "practice": {
+    "id": "GE7-P1",
+    "title": "Read words against pictures",
+    "prompt": "Choose one Alice episode with a Tenniel illustration, or one Peter Rabbit spread. Argue what the image adds, changes, or contradicts.",
+    "answerSections": [
+     {
+      "id": "claim",
+      "label": "Claim",
+      "placeholder": "State one arguable claim in two sentences."
+     },
+     {
+      "id": "evidence",
+      "label": "Textual evidence",
+      "placeholder": "Cite two specific details and explain what each does."
+     },
+     {
+      "id": "counter",
+      "label": "Counter-reading",
+      "placeholder": "Give the strongest rival reading and answer it."
+     }
+    ],
+    "rubric": [
+     {
+      "section": "claim",
+      "criterion": "Claim is specific, arguable, and answers the prompt",
+      "points": 4,
+      "guidance": "No plot summary standing in for a claim."
+     },
+     {
+      "section": "evidence",
+      "criterion": "Two details are accurately described and analysed, not merely quoted",
+      "points": 4,
+      "guidance": "Tie each detail to the claim's mechanism."
+     },
+     {
+      "section": "counter",
+      "criterion": "A plausible rival reading is stated fairly and answered with evidence",
+      "points": 2,
+      "guidance": "Do not invent a weak opponent."
+     }
+    ],
+    "modelAnswer": {
+     "claim": "In Alice's Adventures in Wonderland ch. 4, 'The Rabbit Sends in a Little Bill', Tenniel's illustration of Alice grown huge in the White Rabbit's house stabilises a body that the text keeps resizing, making scale itself the joke and the threat.",
+     "evidence": "The text reports growth and shrinkage through Alice's sensations and dialogue, while Tenniel's image fixes one impossible proportion — limbs filling the room — for the reader to inspect against the house's ordinary furniture.",
+     "counter": "A rival reading treats illustrations as decoration; removing the image removes the visual measure against which adult-sized rooms and creatures judge Alice."
+    },
+    "sourceRefs": [
+     {
+      "sourceId": "nikolajeva",
+      "locator": "chapters on the picturebook spread and page turns"
+     }
+    ]
+   }
+  },
+  {
+   "code": "GE8",
+   "slug": "ya-literature",
+   "title": "Young Adult Literature",
+   "question": "What defines YA — protagonist age, voice, market category — and how does it handle identity, power, and dystopia globally?",
+   "prereqs": [
+    "GE7"
+   ],
+   "hours": 3.5,
+   "accelerated": false,
+   "entry": {
+    "invitation": "Young adult fiction sits between children's books and adult novels, and its borders are policed by shelving as much as by style.",
+    "whyItMatters": "YA is where many readers first meet dystopia, first-person voice, and arguments about power. Its market category shapes what gets written.",
+    "shortAnswer": "Young adult literature is defined by a cluster: a teenage protagonist, a voice close to adolescent experience, and a market category with its own shelves, prizes, and gatekeepers. S. E. Hinton's The Outsiders, begun when she was a teenager, gave working-class gang loyalty a first-person voice adult fiction had rarely granted it. Roberta Seelinger Trites argues adolescent literature is about power: protagonists learn how institutions, families, and their own bodies constrain and enable them. Dystopian YA such as Suzanne Collins's The Hunger Games literalises that lesson, turning state spectacle and media into the machinery a teenager must read to survive. Translated YA such as Cornelia Funke’s Inkheart, in Anthea Bell’s translation, complicates any single model of adolescence, since school, family duty, and coming of age are organised differently across cultures.",
+    "canSay": [
+     "YA is protagonist, voice, and market category together.",
+     "Adolescent literature centrally negotiates power.",
+     "Dystopia literalises institutional control over teenagers."
+    ],
+    "shouldNotClaim": [
+     "YA is defined by protagonist age alone.",
+     "Dystopian YA is only an escape from real politics."
+    ],
+    "sixtySeconds": "YA combines a teenage protagonist, an adolescent voice, and a market shelf with gatekeepers. Hinton grants gang loyalty first-person dignity, and Collins turns state spectacle into survival reading. Trites's key word is power: who constrains the teenager, and how they answer."
+   },
+   "primary": {
+    "work": "S. E. Hinton, The Outsiders (1967), brief quotation only; Suzanne Collins, The Hunger Games (2008), brief quotation only; Cornelia Funke, Inkheart, trans. Anthea Bell, brief quotation only; Louisa May Alcott, Little Women (1868-69) excerpt for contrast",
+    "edition": "Library copies for Hinton and Collins; Project Gutenberg for Alcott",
+    "translator": "Anthea Bell (Cornelia Funke, Inkheart)",
+    "rights": "in-copyright-brief-quote",
+    "excerpt": {
+     "text": "“Christmas won't be Christmas without any presents,” grumbled Jo, lying on the rug.",
+     "attribution": "Louisa May Alcott, Little Women (1868), chapter 1, Project Gutenberg text"
+    },
+    "readingNote": "Hinton and Collins are excerpt-first from library copies; no in-copyright passage is reproduced here. Alcott is read openly at Project Gutenberg as a pre-YA antecedent for contrast."
+   },
+   "sections": [
+    {
+     "id": "context",
+     "title": "Context and stakes",
+     "bullets": [
+      {
+       "text": "Postwar schooling and teenage consumer culture created a recognisable adolescent readership and market.",
+       "sourceRefs": [
+        {
+         "sourceId": "cart",
+         "locator": "opening chapters, on the adolescent market"
+        }
+       ]
+      },
+      {
+       "text": "The Outsiders (1967) is often treated as a founding modern YA novel of realist adolescent voice.",
+       "sourceRefs": [
+        {
+         "sourceId": "cart",
+         "locator": "Introduction, 'From Romance to Realism'"
+        }
+       ]
+      },
+      {
+       "text": "Dystopian series in the 2000s made YA a global commercial category with film tie-ins.",
+       "sourceRefs": [
+        {
+         "sourceId": "cart",
+         "locator": "chapters on series, dystopia, and recent YA"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "close-reading",
+     "title": "Close reading",
+     "bullets": [
+      {
+       "text": "Ponyboy's first-person narration claims interiority for a boy adults classify as a delinquent.",
+       "sourceRefs": [
+        {
+         "sourceId": "hinton-outsiders",
+         "locator": "The Outsiders, opening chapter (Ponyboy's narration)"
+        }
+       ]
+      },
+      {
+       "text": "Katniss narrates in present tense, so media performance and survival calculation happen simultaneously.",
+       "sourceRefs": [
+        {
+         "sourceId": "collins-hungergames",
+         "locator": "The Hunger Games, Part I, chs. 1-3, and Part II arena chapters"
+        }
+       ]
+      },
+      {
+       "text": "Alcott's Jo already chafes at prescribed girlhood, but within a family novel addressed across ages.",
+       "sourceRefs": [
+        {
+         "sourceId": "alcott",
+         "locator": "Little Women, ch. 1, 'Playing Pilgrims'"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "form",
+     "title": "Form and structure",
+     "bullets": [
+      {
+       "text": "First-person present-tense voice became a YA signature, signalling immediacy and limited knowledge.",
+       "sourceRefs": [
+        {
+         "sourceId": "cart",
+         "locator": "chapters on voice and first-person narration"
+        }
+       ]
+      },
+      {
+       "text": "Series structure extends coming-of-age across volumes, deferring resolution for market and thematic reasons.",
+       "sourceRefs": [
+        {
+         "sourceId": "cart",
+         "locator": "chapters on series, dystopia, and recent YA"
+        }
+       ]
+      },
+      {
+       "text": "Dystopia externalises institutional power as arena, surveillance, and spectacle.",
+       "sourceRefs": [
+        {
+         "sourceId": "trites",
+         "locator": "Introduction, on power and adolescent literature"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "readings",
+     "title": "How it has been read",
+     "bullets": [
+      {
+       "text": "Roberta Seelinger Trites argues adolescent literature teaches protagonists how power works on and through them.",
+       "sourceRefs": [
+        {
+         "sourceId": "trites",
+         "locator": "Introduction, on power and adolescent literature"
+        }
+       ]
+      },
+      {
+       "text": "Michael Cart traces YA from romance-dominated shelves to realism and its later genre expansion.",
+       "sourceRefs": [
+        {
+         "sourceId": "cart",
+         "locator": "Introduction, 'From Romance to Realism'"
+        }
+       ]
+      },
+      {
+       "text": "Trites also warns that rebellion in YA is often contained by the institutions it opposes.",
+       "sourceRefs": [
+        {
+         "sourceId": "trites",
+         "locator": "chapters on institutions: family, school, government"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "limits",
+     "title": "Limits and open questions",
+     "bullets": [
+      {
+       "text": "A market category can narrow adolescence to one country's school and family patterns.",
+       "sourceRefs": [
+        {
+         "sourceId": "cart",
+         "locator": "opening chapters, on the adolescent market"
+        }
+       ]
+      },
+      {
+       "text": "Adult crossover success can re-shelve YA and change who its imagined reader is.",
+       "sourceRefs": [
+        {
+         "sourceId": "cart",
+         "locator": "chapters on crossover readership and adult re-shelving"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "diagram": {
+    "kind": "timeline",
+    "title": "YA as a market category",
+    "caption": "From family novel to global category.",
+    "items": [
+     {
+      "label": "1868",
+      "detail": "Little Women: family novel across ages"
+     },
+     {
+      "label": "1967",
+      "detail": "The Outsiders: realist adolescent voice"
+     },
+     {
+      "label": "2000s",
+      "detail": "Dystopian series go global with film"
+     },
+     {
+      "label": "Now",
+      "detail": "Translation and crossover reshape shelves"
+     }
+    ]
+   },
+   "sources": [
+    {
+     "id": "trites",
+     "title": "Disturbing the Universe: Power and Repression in Adolescent Literature",
+     "author": "Roberta Seelinger Trites",
+     "publisher": "University of Iowa Press",
+     "kind": "academic-book"
+    },
+    {
+     "id": "cart",
+     "title": "Young Adult Literature: From Romance to Realism, 3rd ed.",
+     "author": "Michael Cart",
+     "publisher": "ALA Editions",
+     "kind": "academic-book"
+    },
+    {
+     "id": "alcott",
+     "title": "Little Women (1868-69); Inkheart, trans. Anthea Bell",
+     "author": "Louisa May Alcott; Cornelia Funke, trans. Anthea Bell",
+     "publisher": "Project Gutenberg",
+     "kind": "primary-text"
+    },
+    {
+     "id": "hinton-outsiders",
+     "title": "The Outsiders",
+     "author": "S. E. Hinton",
+     "publisher": "Viking",
+     "kind": "primary-text"
+    },
+    {
+     "id": "collins-hungergames",
+     "title": "The Hunger Games",
+     "author": "Suzanne Collins",
+     "publisher": "Scholastic",
+     "kind": "primary-text"
+    }
+   ],
+   "cards": [
+    {
+     "id": "GE8-C1",
+     "front": "What three things define YA together?",
+     "back": "Teenage protagonist, adolescent voice, and a market category with gatekeepers.",
+     "sourceRefs": [
+      {
+       "sourceId": "cart",
+       "locator": "opening chapters, on the adolescent market"
+      }
+     ]
+    },
+    {
+     "id": "GE8-C2",
+     "front": "What is Trites's central claim about adolescent literature?",
+     "back": "It is about power: how institutions constrain and enable teenagers.",
+     "sourceRefs": [
+      {
+       "sourceId": "trites",
+       "locator": "Introduction, on power and adolescent literature"
+      }
+     ]
+    },
+    {
+     "id": "GE8-C3",
+     "front": "Why is The Outsiders treated as foundational?",
+     "back": "Its first-person realist voice grants working-class gang loyalty interiority.",
+     "sourceRefs": [
+      {
+       "sourceId": "cart",
+       "locator": "Introduction, 'From Romance to Realism'"
+      }
+     ]
+    },
+    {
+     "id": "GE8-C4",
+     "front": "How does Katniss's present-tense narration work?",
+     "back": "Media performance and survival calculation happen at the same time.",
+     "sourceRefs": [
+      {
+       "sourceId": "collins-hungergames",
+       "locator": "The Hunger Games, Part I, chs. 1-3, and Part II arena chapters"
+      }
+     ]
+    },
+    {
+     "id": "GE8-C5",
+     "front": "What does dystopian YA literalise?",
+     "back": "Institutional control, as arena, surveillance, and spectacle.",
+     "sourceRefs": [
+      {
+       "sourceId": "trites",
+       "locator": "chapters on institutions: family, school, government"
+      }
+     ]
+    },
+    {
+     "id": "GE8-C6",
+     "front": "Why does global YA complicate the category?",
+     "back": "School, family duty, and coming of age are organised differently across cultures.",
+     "sourceRefs": [
+      {
+       "sourceId": "cart",
+       "locator": "opening chapters, on the adolescent market"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "id": "GE8-Q1",
+     "question": "YA is best defined by which combination?",
+     "options": [
+      "Protagonist, voice, and market",
+      "A hopeful ending for the protagonist",
+      "Short chapters and large print",
+      "Protagonist age and school setting"
+     ],
+     "correct": 0,
+     "explanation": "Age alone does not explain shelving, voice, or gatekeeping.",
+     "sourceRefs": [
+      {
+       "sourceId": "cart",
+       "locator": "chapters on voice and first-person narration"
+      }
+     ]
+    },
+    {
+     "id": "GE8-Q2",
+     "question": "Trites argues adolescent literature is centrally about what?",
+     "options": [
+      "Learning the rules of fair-play detection",
+      "Power and institutional control",
+      "Recovering a buried Gothic family secret",
+      "Building secondary worlds with magic systems"
+     ],
+     "correct": 1,
+     "explanation": "Protagonists learn how power constrains and enables them.",
+     "sourceRefs": [
+      {
+       "sourceId": "trites",
+       "locator": "Introduction, on power and adolescent literature"
+      }
+     ]
+    },
+    {
+     "id": "GE8-Q3",
+     "question": "The Outsiders is foundational to modern YA chiefly for what?",
+     "options": [
+      "Realist first-person voice and loyalty",
+      "Its portal journey into a secondary world",
+      "Its verse form and seasonal imagery used",
+      "Its picture-book spreads and page turns"
+     ],
+     "correct": 0,
+     "explanation": "Hinton grants Ponyboy interiority adults denied delinquents.",
+     "sourceRefs": [
+      {
+       "sourceId": "cart",
+       "locator": "chapters on The Outsiders and the realist turn"
+      }
+     ]
+    },
+    {
+     "id": "GE8-Q4",
+     "question": "In The Hunger Games, state power operates largely through what?",
+     "options": [
+      "Scarcity managed through district quotas alone",
+      "Surveillance by districts without any spectacle",
+      "Propaganda broadcasts with no arena at all",
+      "Spectacle, surveillance, and televised arena"
+     ],
+     "correct": 3,
+     "explanation": "The Games turn media performance into survival.",
+     "sourceRefs": [
+      {
+       "sourceId": "collins-hungergames",
+       "locator": "The Hunger Games, Part I, chs. 1-3, and Part II arena chapters"
+      }
+     ]
+    },
+    {
+     "id": "GE8-Q5",
+     "question": "Alcott's Little Women serves in this module as what?",
+     "options": [
+      "An early dystopian novel for teenagers",
+      "A domestic novel shelved as modern YA",
+      "A verse novel for teenage readers",
+      "A pre-YA family-novel antecedent"
+     ],
+     "correct": 3,
+     "explanation": "Jo's chafing at girlhood predates the YA category.",
+     "sourceRefs": [
+      {
+       "sourceId": "alcott",
+       "locator": "Little Women, ch. 1, 'Playing Pilgrims'"
+      }
+     ]
+    },
+    {
+     "id": "GE8-Q6",
+     "question": "Series structure in YA tends to do what to coming of age?",
+     "options": [
+      "Extend and defer resolution across volumes",
+      "Let rebellion escape institutional containment",
+      "Complete it fully in the opening chapter",
+      "Remove institutions from the plot"
+     ],
+     "correct": 0,
+     "explanation": "Serial deferral serves market and thematic ends.",
+     "sourceRefs": [
+      {
+       "sourceId": "cart",
+       "locator": "chapters on series, dystopia, and recent YA"
+      }
+     ]
+    }
+   ],
+   "practice": {
+    "id": "GE8-P1",
+    "title": "Power, voice, shelf",
+    "prompt": "Compare an excerpt from Hinton or Collins with Alcott's opening. Argue how voice and institutional power differ across the category boundary.",
+    "answerSections": [
+     {
+      "id": "claim",
+      "label": "Claim",
+      "placeholder": "State one arguable claim in two sentences."
+     },
+     {
+      "id": "evidence",
+      "label": "Textual evidence",
+      "placeholder": "Cite two specific details and explain what each does."
+     },
+     {
+      "id": "counter",
+      "label": "Counter-reading",
+      "placeholder": "Give the strongest rival reading and answer it."
+     }
+    ],
+    "rubric": [
+     {
+      "section": "claim",
+      "criterion": "Claim is specific, arguable, and answers the prompt",
+      "points": 4,
+      "guidance": "No plot summary standing in for a claim."
+     },
+     {
+      "section": "evidence",
+      "criterion": "Two details are accurately described and analysed, not merely quoted",
+      "points": 4,
+      "guidance": "Tie each detail to the claim's mechanism."
+     },
+     {
+      "section": "counter",
+      "criterion": "A plausible rival reading is stated fairly and answered with evidence",
+      "points": 2,
+      "guidance": "Do not invent a weak opponent."
+     }
+    ],
+    "modelAnswer": {
+     "claim": "Hinton's first-person voice claims judgement for a classified delinquent, while Alcott's narrator mediates Jo for a family audience.",
+     "evidence": "Ponyboy interprets his own gang loyalty from inside, whereas Jo's grumble is framed by a narrator who explains the household to readers of several ages.",
+     "counter": "A rival reading says both simply centre spirited youth; the difference is who controls interpretation and which institutions answer back."
+    },
+    "sourceRefs": [
+     {
+      "sourceId": "trites",
+      "locator": "Introduction, on power and adolescent literature"
+     }
+    ]
+   }
+  },
+  {
+   "code": "GE9",
+   "slug": "comics-graphic-novels-global",
+   "title": "Comics & Graphic Novels, Globally",
+   "question": "How do panel, gutter, and page architecture narrate — bande dessinée, manga, manhwa and manhua, and Anglophone graphic novels?",
+   "prereqs": [
+    "LF3",
+    "GE1"
+   ],
+   "hours": 3.5,
+   "accelerated": false,
+   "entry": {
+    "invitation": "Comics tell stories in pictures arranged in sequence, and the most important storytelling happens in the gaps you fill yourself.",
+    "whyItMatters": "Bande dessinée, manga, manhwa, manhua, and Anglophone graphic novels developed different page architectures. Comparing them shows form is cultural, not natural.",
+    "shortAnswer": "Comics narrate through panels, the framed images, and gutters, the spaces between them. Scott McCloud calls the reader's work in the gutter closure: you supply motion, time, and causality that no panel shows. Page architecture, the size, shape, and arrangement of panels, controls pace and emphasis. Franco-Belgian bande dessinée often uses large album pages with regular grids. Japanese manga reads right to left, uses varied panel shapes, and stretches moments across pages. Korean manhwa webtoons adapt to vertical scrolling on phones, while Chinese manhua spans print albums and phone-scrolling formats of its own. Art Spiegelman's Maus draws Jews as mice and Nazis as cats to confront how the Holocaust can be represented at all. Marjane Satrapi's Persepolis uses stark black-and-white panels for a childhood under revolution. In-copyright pages are described here, not reproduced.",
+    "canSay": [
+     "Closure in the gutter is the reader's storytelling work.",
+     "Page architecture controls pace and emphasis.",
+     "BD, manga, and webtoon forms are culturally distinct."
+    ],
+    "shouldNotClaim": [
+     "Comics are films on paper with the motion missing.",
+     "Graphic novel means a comic that is finally respectable."
+    ],
+    "sixtySeconds": "Comics narrate in panels and gutters, where closure makes the reader supply motion and time. Bande dessinée grids, manga page flow, and vertical manhwa scrolling pace stories differently. Maus and Persepolis show the form carrying history and memoir."
+   },
+   "primary": {
+    "work": "Winsor McCay, Little Nemo in Slumberland strips (1905-14); Art Spiegelman, Maus (1986/91), described only; Marjane Satrapi, Persepolis, trans. Mattias Ripa and Blake Ferris (Persepolis), Anjali Singh (Persepolis 2), described only; Osamu Tezuka, Astro Boy, trans. Frederik L. Schodt, described only",
+    "edition": "Internet Archive and Library of Congress public-domain strips; library copies for Spiegelman, Satrapi, and Tezuka",
+    "translator": "Mattias Ripa and Blake Ferris (Satrapi, Persepolis); Anjali Singh (Satrapi, Persepolis 2); Frederik L. Schodt (Osamu Tezuka, Astro Boy)",
+    "rights": "in-copyright-brief-quote",
+    "excerpt": null,
+    "readingNote": "View McCay strips openly via the Internet Archive or Library of Congress. Maus, Persepolis, and Tezuka are read from library copies and described in words here; no in-copyright panels or pages are reproduced, so there is no text excerpt for this visual module."
+   },
+   "sections": [
+    {
+     "id": "context",
+     "title": "Context and stakes",
+     "bullets": [
+      {
+       "text": "Newspaper strips such as Little Nemo experimented with panel size and page design for a mass readership.",
+       "sourceRefs": [
+        {
+         "sourceId": "mccloud",
+         "locator": "ch. 3, 'Blood in the Gutter', on panel transitions"
+        }
+       ]
+      },
+      {
+       "text": "Franco-Belgian albums, Japanese manga magazines, and US comic books built different industries and formats.",
+       "sourceRefs": [
+        {
+         "sourceId": "groensteen",
+         "locator": "chapters on page layout, the grid, and the album page"
+        }
+       ]
+      },
+      {
+       "text": "The term graphic novel helped bookshop shelving while sometimes implying ordinary comics were lesser.",
+       "sourceRefs": [
+        {
+         "sourceId": "chute",
+         "locator": "Introduction, on the term 'graphic novel'"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "close-reading",
+     "title": "Close reading",
+     "bullets": [
+      {
+       "text": "McCay stretches architecture across panels so the page itself dreams, tilts, and collapses with Nemo.",
+       "sourceRefs": [
+        {
+         "sourceId": "mccloud",
+         "locator": "ch. 3, 'Blood in the Gutter', on panel transitions"
+        },
+        {
+         "sourceId": "mccay",
+         "locator": "Little Nemo in Slumberland Sunday pages (1905-14)"
+        }
+       ]
+      },
+      {
+       "text": "Spiegelman's animal masks are described here rather than shown: mice and cats expose racial categorisation as drawing.",
+       "sourceRefs": [
+        {
+         "sourceId": "chute-disaster",
+         "locator": "chapters on Spiegelman and documentary form"
+        }
+       ]
+      },
+      {
+       "text": "Satrapi's flat black shapes and child viewpoint make state violence legible without photographic realism.",
+       "sourceRefs": [
+        {
+         "sourceId": "chute",
+         "locator": "chapter on Marjane Satrapi"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "form",
+     "title": "Form and structure",
+     "bullets": [
+      {
+       "text": "Closure between panels lets readers infer action, elapsed time, and cause.",
+       "sourceRefs": [
+        {
+         "sourceId": "mccloud",
+         "locator": "ch. 3, 'Blood in the Gutter', on panel transitions"
+        }
+       ]
+      },
+      {
+       "text": "Panel size and grid regularity pace reading: large panels slow, small regular panels accelerate.",
+       "sourceRefs": [
+        {
+         "sourceId": "groensteen",
+         "locator": "chapters on page layout, the grid, and the album page"
+        }
+       ]
+      },
+      {
+       "text": "Manga's right-to-left flow and varied panel shapes redesign the gutter for a different reading direction and magazine format; vertical-scroll manhwa webtoons redesign it again for phones, and Chinese manhua now circulates in both print and phone formats — arrangements print-page theory only partly covers.",
+       "sourceRefs": [
+        {
+         "sourceId": "groensteen",
+         "locator": "Introduction, on the comics system"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "readings",
+     "title": "How it has been read",
+     "bullets": [
+      {
+       "text": "Scott McCloud defines comics as juxtaposed pictorial images in deliberate sequence.",
+       "sourceRefs": [
+        {
+         "sourceId": "mccloud",
+         "locator": "ch. 1, 'Setting the Record Straight'"
+        }
+       ]
+      },
+      {
+       "text": "Thierry Groensteen analyses comics as a system of relations across panels, pages, and the whole work.",
+       "sourceRefs": [
+        {
+         "sourceId": "groensteen",
+         "locator": "Introduction, on the comics system"
+        }
+       ]
+      },
+      {
+       "text": "Hillary Chute reads graphic narrative as a form for representing history, trauma, and the body.",
+       "sourceRefs": [
+        {
+         "sourceId": "chute",
+         "locator": "Introduction, on graphic narrative, history, and the body"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "limits",
+     "title": "Limits and open questions",
+     "bullets": [
+      {
+       "text": "Print-page theory fits vertical-scroll webtoons poorly and needs revision for phone reading.",
+       "sourceRefs": [
+        {
+         "sourceId": "groensteen",
+         "locator": "chapters on comics across formats: manga, manhwa, webtoon"
+        }
+       ]
+      },
+      {
+       "text": "Animal allegory in Maus has been criticised even by admirers for risks in representing victims and perpetrators.",
+       "sourceRefs": [
+        {
+         "sourceId": "chute",
+         "locator": "chapter on Art Spiegelman"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "diagram": {
+    "kind": "compare",
+    "title": "Page architectures compared",
+    "caption": "Same panels, different reading machines.",
+    "items": [
+     {
+      "label": "Bande dessinée",
+      "detail": "Large album page, often regular grid"
+     },
+     {
+      "label": "Manga",
+      "detail": "Right-to-left flow, varied panel shapes"
+     },
+     {
+      "label": "US graphic novel",
+      "detail": "Book page, chaptered long-form pacing"
+     },
+     {
+      "label": "Manhwa webtoon",
+      "detail": "Vertical scroll, gutters as pauses"
+     }
+    ]
+   },
+   "sources": [
+    {
+     "id": "mccloud",
+     "title": "Understanding Comics",
+     "author": "Scott McCloud",
+     "publisher": "William Morrow",
+     "kind": "academic-book"
+    },
+    {
+     "id": "groensteen",
+     "title": "The System of Comics, trans. Bart Beaty and Nick Nguyen",
+     "author": "Thierry Groensteen",
+     "publisher": "University Press of Mississippi",
+     "kind": "academic-book"
+    },
+    {
+     "id": "chute",
+     "title": "Graphic Women",
+     "author": "Hillary Chute",
+     "publisher": "Columbia University Press",
+     "kind": "academic-book"
+    },
+    {
+     "id": "mccay",
+     "title": "Little Nemo in Slumberland strips (1905-14); Maus (1986/91); Persepolis, trans. Mattias Ripa and Blake Ferris; Astro Boy, trans. Frederik L. Schodt",
+     "author": "Winsor McCay; Art Spiegelman; Marjane Satrapi, trans. Mattias Ripa and Blake Ferris; Osamu Tezuka, trans. Frederik L. Schodt",
+     "publisher": "Library of Congress / Internet Archive",
+     "kind": "primary-text"
+    },
+    {
+     "id": "chute-disaster",
+     "title": "Disaster Drawn: Visual Witness, Comics, and Documentary Form",
+     "author": "Hillary Chute",
+     "publisher": "Harvard University Press",
+     "kind": "academic-book"
+    }
+   ],
+   "cards": [
+    {
+     "id": "GE9-C1",
+     "front": "What is closure in comics?",
+     "back": "The reader's inference of action, time, and cause across the gutter.",
+     "sourceRefs": [
+      {
+       "sourceId": "mccloud",
+       "locator": "ch. 3, 'Blood in the Gutter'"
+      }
+     ]
+    },
+    {
+     "id": "GE9-C2",
+     "front": "What is a gutter?",
+     "back": "The space between panels where unshown action is supplied by the reader.",
+     "sourceRefs": [
+      {
+       "sourceId": "mccloud",
+       "locator": "ch. 3, 'Blood in the Gutter', on panel transitions"
+      }
+     ]
+    },
+    {
+     "id": "GE9-C3",
+     "front": "How does McCloud define comics?",
+     "back": "Juxtaposed pictorial images in deliberate sequence.",
+     "sourceRefs": [
+      {
+       "sourceId": "mccloud",
+       "locator": "ch. 1, 'Setting the Record Straight'"
+      }
+     ]
+    },
+    {
+     "id": "GE9-C4",
+     "front": "How does panel size affect pace?",
+     "back": "Large panels slow reading; small regular panels tend to accelerate it.",
+     "sourceRefs": [
+      {
+       "sourceId": "groensteen",
+       "locator": "chapters on the panel and the page as units"
+      }
+     ]
+    },
+    {
+     "id": "GE9-C5",
+     "front": "What do Maus's animal masks expose?",
+     "back": "Racial categorisation itself, drawn as mice, cats, and other species.",
+     "sourceRefs": [
+      {
+       "sourceId": "chute-disaster",
+       "locator": "chapters on Spiegelman and documentary form"
+      }
+     ]
+    },
+    {
+     "id": "GE9-C6",
+     "front": "How does a bande dessinée album page differ from a manga page?",
+     "back": "The Franco-Belgian album favours large pages on regular grids read left to right; manga reads right to left with more varied panel shapes.",
+     "sourceRefs": [
+      {
+       "sourceId": "groensteen",
+       "locator": "chapters on page layout, the grid, and the album page"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "id": "GE9-Q1",
+     "question": "Closure in comics names which reader activity?",
+     "options": [
+      "Inferring action and time across gutters",
+      "Counting panels and gutters across a printed page",
+      "Identifying the artist from a signature",
+      "Closing the book at the end of a chapter"
+     ],
+     "correct": 0,
+     "explanation": "Readers supply what panels omit between frames.",
+     "sourceRefs": [
+      {
+       "sourceId": "mccloud",
+       "locator": "ch. 3, 'Blood in the Gutter', on panel transitions"
+      }
+     ]
+    },
+    {
+     "id": "GE9-Q2",
+     "question": "McCloud defines comics as what kind of sequence?",
+     "options": [
+      "Photographs arranged in sequence by a film editor",
+      "Pictorial images in deliberate sequence",
+      "Speech balloons without any drawn panels",
+      "Words printed beneath illustrations"
+     ],
+     "correct": 1,
+     "explanation": "Juxtaposed images in sequence is his working definition.",
+     "sourceRefs": [
+      {
+       "sourceId": "mccloud",
+       "locator": "ch. 1, 'Setting the Record Straight'"
+      }
+     ]
+    },
+    {
+     "id": "GE9-Q3",
+     "question": "Bande dessinée album pages characteristically use what?",
+     "options": [
+      "Right-to-left reading of pages",
+      "Full-page prose passages set between drawn panels",
+      "Large pages often built on regular grids",
+      "Vertical phone scrolling with pauses"
+     ],
+     "correct": 2,
+     "explanation": "The Franco-Belgian album favours the large gridded page.",
+     "sourceRefs": [
+      {
+       "sourceId": "groensteen",
+       "locator": "chapters on page layout, the grid, and the album page"
+      }
+     ]
+    },
+    {
+     "id": "GE9-Q4",
+     "question": "Manga page flow differs from US comics chiefly how?",
+     "options": [
+      "It is read from bottom to top in sequence",
+      "It uses narrow gutters between panels",
+      "It is printed without any speech balloons",
+      "It reads right to left with varied panels"
+     ],
+     "correct": 3,
+     "explanation": "Reading direction and panel variety reshape pacing.",
+     "sourceRefs": [
+      {
+       "sourceId": "groensteen",
+       "locator": "chapters on comics across formats: manga, manhwa, webtoon"
+      }
+     ]
+    },
+    {
+     "id": "GE9-Q5",
+     "question": "Spiegelman's mice and cats in Maus chiefly expose what?",
+     "options": [
+      "Racial categorisation as a drawn system",
+      "The author's preference for animal stories and fables",
+      "A children's fable with a simple moral",
+      "The biology of rodents"
+     ],
+     "correct": 0,
+     "explanation": "Species masks make Nazi categorisation visible as representation.",
+     "sourceRefs": [
+      {
+       "sourceId": "chute-disaster",
+       "locator": "chapters on Spiegelman and documentary form"
+      }
+     ]
+    },
+    {
+     "id": "GE9-Q6",
+     "question": "Groensteen's systems approach studies comics as what?",
+     "options": [
+      "Scripts written before drawing begins",
+      "Relations across panels, pages, and work",
+      "Sales categories used by bookshops",
+      "Panels treated apart from page relations"
+     ],
+     "correct": 1,
+     "explanation": "Meaning arises from the network of framed images.",
+     "sourceRefs": [
+      {
+       "sourceId": "groensteen",
+       "locator": "Introduction, on the comics system"
+      }
+     ]
+    }
+   ],
+   "practice": {
+    "id": "GE9-P1",
+    "title": "Describe a page, argue its pacing",
+    "prompt": "Choose one McCay strip you can view openly, or describe one library-copy page from Maus or Persepolis in words. Argue how panel size, gutter, and layout pace the reading. Do not reproduce in-copyright panels.",
+    "answerSections": [
+     {
+      "id": "claim",
+      "label": "Claim",
+      "placeholder": "State one arguable claim in two sentences."
+     },
+     {
+      "id": "evidence",
+      "label": "Textual evidence",
+      "placeholder": "Cite two specific details and explain what each does."
+     },
+     {
+      "id": "counter",
+      "label": "Counter-reading",
+      "placeholder": "Give the strongest rival reading and answer it."
+     }
+    ],
+    "rubric": [
+     {
+      "section": "claim",
+      "criterion": "Claim is specific, arguable, and answers the prompt",
+      "points": 4,
+      "guidance": "No plot summary standing in for a claim."
+     },
+     {
+      "section": "evidence",
+      "criterion": "Two details are accurately described and analysed, not merely quoted",
+      "points": 4,
+      "guidance": "Tie each detail to the claim's mechanism."
+     },
+     {
+      "section": "counter",
+      "criterion": "A plausible rival reading is stated fairly and answered with evidence",
+      "points": 2,
+      "guidance": "Do not invent a weak opponent."
+     }
+    ],
+    "modelAnswer": {
+     "claim": "In a Little Nemo in Slumberland Sunday page (1905-14), McCay's expanding and tilting panels slow the dream's collapse by giving architecture more page as Nemo's control is lost.",
+     "evidence": "Regular early panels establish Nemo's scale, then stretched frames and tilting buildings make the gutter carry falling time the reader must supply.",
+     "counter": "A rival reading treats layout as decoration; the changing grid is timed to the dream's instability and the final waking panel."
+    },
+    "sourceRefs": [
+     {
+      "sourceId": "mccloud",
+      "locator": "ch. 3, 'Blood in the Gutter', on panel transitions"
+     }
+    ]
+   }
+  },
+  {
+   "code": "GE10",
+   "slug": "fan-serial-digital-forms",
+   "title": "Fan, Serial & Digital Popular Forms",
+   "question": "How do fan fiction, web serials, webtoons, and platform fiction change authorship, canon, and endings?",
+   "prereqs": [
+    "GE1",
+    "GE9"
+   ],
+   "hours": 3.5,
+   "accelerated": false,
+   "entry": {
+    "invitation": "Stories now arrive in instalments, get rewritten by fans, and sometimes never officially end.",
+    "whyItMatters": "Serial and fan forms are old, from Dickens in parts to pulp magazines. Platforms change their scale, speed, and who counts as an author.",
+    "shortAnswer": "Serial publication is not new: Dickens issued novels in monthly parts (A Tale of Two Cities weekly in All the Year Round), and pulp magazines built loyal readerships issue by issue. Fan fiction extends a source text, called canon, with new stories by readers who become writers. Henry Jenkins called such fans textual poachers, not passive consumers but makers who rework shared material. Digital platforms change the conditions. Archives tag and search vast bodies of fan work, web serials publish chapter by chapter with reader comments between instalments, and webtoons scroll vertically on phones, often free with paid fast passes. Authorship becomes layered: original creators, fan writers, translators, and platform algorithms all shape what is read. Endings weaken too, since a serial can pause, reboot, or be continued by others. The critical questions become permission, credit, and preservation.",
+    "canSay": [
+     "Serial instalments long predate digital platforms.",
+     "Fans are makers who rework canon, not only consumers.",
+     "Platforms shape authorship, endings, and preservation."
+    ],
+    "shouldNotClaim": [
+     "Fan fiction began with the internet.",
+     "Unofficial writing has no craft, rules, or criticism."
+    ],
+    "sixtySeconds": "Dickens in parts and pulp magazines already trained serial readers. Fan writers rework canon as makers, and platforms add tagging, comments, scrolling, and algorithmic visibility. Authorship and endings become layered, so permission, credit, and preservation are the key questions."
+   },
+   "primary": {
+    "work": "Charles Dickens serial parts; pulp magazine excerpts, rights checked per issue; fan fiction, web serials, and webtoons discussed and linked, quoted briefly with attribution only",
+    "edition": "Project Gutenberg for Dickens; Internet Archive for rights-checked pulp; platforms linked for fan and digital works",
+    "translator": null,
+    "rights": "in-copyright-brief-quote",
+    "excerpt": {
+     "text": "It was the best of times, it was the worst of times, it was the age of wisdom, it was the age of foolishness.",
+     "attribution": "Charles Dickens, A Tale of Two Cities (1859), chapter 1, Project Gutenberg text"
+    },
+    "readingNote": "Read Dickens excerpts openly at Project Gutenberg and note the original part-publication. Fan and digital works are explored on their platforms and quoted only briefly with attribution, respecting creators' stated permissions; nothing is bulk-reproduced."
+   },
+   "sections": [
+    {
+     "id": "context",
+     "title": "Context and stakes",
+     "bullets": [
+      {
+       "text": "Dickens's monthly parts and magazine serials made cliffhangers and reader letters part of composition.",
+       "sourceRefs": [
+        {
+         "sourceId": "dickens",
+         "locator": "chapter 1 and part-publication history"
+        }
+       ]
+      },
+      {
+       "text": "Pulp magazines built genre readerships through cheap issues, letters pages, and recurring heroes.",
+       "sourceRefs": [
+        {
+         "sourceId": "de-kosnik",
+         "locator": "chapters on fan archives and their pulp antecedents"
+        }
+       ]
+      },
+      {
+       "text": "Fan archives and social platforms later made fan work searchable, taggable, and globally visible.",
+       "sourceRefs": [
+        {
+         "sourceId": "de-kosnik",
+         "locator": "chapters on digital fan archives"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "close-reading",
+     "title": "Close reading",
+     "bullets": [
+      {
+       "text": "Dickens's opening antitheses in A Tale of Two Cities promise a serial of paired opposites and reversals.",
+       "sourceRefs": [
+        {
+         "sourceId": "dickens",
+         "locator": "A Tale of Two Cities, weekly serial publication in All the Year Round (1859); part-publication history"
+        }
+       ]
+      },
+      {
+       "text": "Fan fiction's tags and summaries act as paratext, signalling consent, content, and pairing before chapter one.",
+       "sourceRefs": [
+        {
+         "sourceId": "coppa",
+         "locator": "chapters on tags, summaries, and archive paratext"
+        }
+       ]
+      },
+      {
+       "text": "Tags, summaries, and comments between chapters make reception part of the serial’s visible text, framing consent and expectation before and between instalments.",
+       "sourceRefs": [
+        {
+         "sourceId": "coppa",
+         "locator": "chapters on tags, summaries, and archive paratext"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "form",
+     "title": "Form and structure",
+     "bullets": [
+      {
+       "text": "Instalment structure rewards hooks, recaps, and arcs that can pause without ending.",
+       "sourceRefs": [
+        {
+         "sourceId": "jenkins",
+         "locator": "chapters on fan writing and serial forms"
+        }
+       ]
+      },
+      {
+       "text": "Canon and fanon, shared fan inventions, form two layers of continuity readers navigate.",
+       "sourceRefs": [
+        {
+         "sourceId": "coppa",
+         "locator": "chapters on canon, fanon, and shared continuity"
+        }
+       ]
+      },
+      {
+       "text": "Comments between chapters make reception part of the serial's visible text.",
+       "sourceRefs": [
+        {
+         "sourceId": "de-kosnik",
+         "locator": "chapters on digital fan archives"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "readings",
+     "title": "How it has been read",
+     "bullets": [
+      {
+       "text": "Henry Jenkins argues fans are textual poachers who actively rework mass-media material.",
+       "sourceRefs": [
+        {
+         "sourceId": "jenkins",
+         "locator": "Introduction and ch. 1, 'Get a Life!'"
+        }
+       ]
+      },
+      {
+       "text": "Abigail De Kosnik shows fan archives are cultural memory institutions with their own preservation politics.",
+       "sourceRefs": [
+        {
+         "sourceId": "de-kosnik",
+         "locator": "chapters on preservation, access, and consent"
+        }
+       ]
+      },
+      {
+       "text": "Francesca Coppa treats fan fiction as a literary form with conventions, genres, and criticism of its own.",
+       "sourceRefs": [
+        {
+         "sourceId": "coppa",
+         "locator": "Introduction and chapters on fan fiction as a form"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "limits",
+     "title": "Limits and open questions",
+     "bullets": [
+      {
+       "text": "Platform visibility is algorithmic and commercial, so popularity is not a neutral measure of fan value.",
+       "sourceRefs": [
+        {
+         "sourceId": "de-kosnik",
+         "locator": "chapters on digital fan archives and platform visibility"
+        }
+       ]
+      },
+      {
+       "text": "Preservation conflicts with creators' right to delete or restrict work that archives have copied.",
+       "sourceRefs": [
+        {
+         "sourceId": "de-kosnik",
+         "locator": "chapters on preservation, access, and consent"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "diagram": {
+    "kind": "flow",
+    "title": "Fan-canon feedback loop",
+    "caption": "How unofficial writing feeds back into a storyworld.",
+    "items": [
+     {
+      "label": "Canon",
+      "detail": "The authorised source text and its world"
+     },
+     {
+      "label": "Fan work",
+      "detail": "Readers rewrite, extend, and repair it"
+     },
+     {
+      "label": "Archive",
+      "detail": "Tags and search make work findable"
+     },
+     {
+      "label": "Feedback",
+      "detail": "Comments, fanon, and sometimes canon reply"
+     }
+    ]
+   },
+   "sources": [
+    {
+     "id": "jenkins",
+     "title": "Textual Poachers: Television Fans and Participatory Culture, updated ed.",
+     "author": "Henry Jenkins",
+     "publisher": "Routledge",
+     "kind": "academic-book"
+    },
+    {
+     "id": "de-kosnik",
+     "title": "Rogue Archives: Digital Cultural Memory and Media Fandom",
+     "author": "Abigail De Kosnik",
+     "publisher": "MIT Press",
+     "kind": "academic-book"
+    },
+    {
+     "id": "coppa",
+     "title": "The Fanfiction Reader",
+     "author": "Francesca Coppa",
+     "publisher": "University of Michigan Press",
+     "kind": "academic-book"
+    },
+    {
+     "id": "dickens",
+     "title": "A Tale of Two Cities (1859)",
+     "author": "Charles Dickens",
+     "publisher": "Project Gutenberg",
+     "kind": "primary-text"
+    }
+   ],
+   "cards": [
+    {
+     "id": "GE10-C1",
+     "front": "What does Jenkins mean by textual poachers?",
+     "back": "Fans who actively rework mass-media material rather than only consuming it.",
+     "sourceRefs": [
+      {
+       "sourceId": "jenkins",
+       "locator": "Introduction and ch. 1, 'Get a Life!'"
+      }
+     ]
+    },
+    {
+     "id": "GE10-C2",
+     "front": "What is the difference between canon and fanon?",
+     "back": "Canon is the authorised source; fanon is shared fan invention treated as continuity.",
+     "sourceRefs": [
+      {
+       "sourceId": "coppa",
+       "locator": "chapters on canon, fanon, and shared continuity"
+      }
+     ]
+    },
+    {
+     "id": "GE10-C3",
+     "front": "How did Dickens publish many novels?",
+     "back": "In serial parts, with instalment hooks and reader response between numbers.",
+     "sourceRefs": [
+      {
+       "sourceId": "dickens",
+       "locator": "A Tale of Two Cities, weekly serial publication in All the Year Round (1859); part-publication history"
+      }
+     ]
+    },
+    {
+     "id": "GE10-C4",
+     "front": "What do fan-fiction tags do?",
+     "back": "They frame content, consent, and pairing as paratext before reading begins.",
+     "sourceRefs": [
+      {
+       "sourceId": "coppa",
+       "locator": "chapters on tags, summaries, and archive paratext"
+      }
+     ]
+    },
+    {
+     "id": "GE10-C5",
+     "front": "Why are fan archives political, for De Kosnik?",
+     "back": "They preserve cultural memory and decide access, credit, and deletion.",
+     "sourceRefs": [
+      {
+       "sourceId": "de-kosnik",
+       "locator": "chapters on preservation, access, and consent"
+      }
+     ]
+    },
+    {
+     "id": "GE10-C6",
+     "front": "What do comments between serial chapters change?",
+     "back": "Reception becomes visible paratext: later readers meet earlier readers’ responses alongside the instalments themselves.",
+     "sourceRefs": [
+      {
+       "sourceId": "coppa",
+       "locator": "chapters on tags, summaries, and archive paratext"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "id": "GE10-Q1",
+     "question": "Jenkins's textual poachers are fans who do what?",
+     "options": [
+      "Actively rework shared media material",
+      "Write reviews for newspaper arts pages",
+      "Purchase licensed merchandise and discuss it",
+      "Discuss stories without reworking them"
+     ],
+     "correct": 0,
+     "explanation": "Fans make new texts from materials they do not own.",
+     "sourceRefs": [
+      {
+       "sourceId": "jenkins",
+       "locator": "Introduction and ch. 1, 'Get a Life!'"
+      }
+     ]
+    },
+    {
+     "id": "GE10-Q2",
+     "question": "Fanon differs from canon in being what?",
+     "options": [
+      "The author's unpublished first draft kept alone",
+      "A legal ruling about copyright ownership",
+      "The oldest surviving printed edition",
+      "Shared fan invention treated as continuity"
+     ],
+     "correct": 3,
+     "explanation": "Fanon is fan-made continuity circulating among readers.",
+     "sourceRefs": [
+      {
+       "sourceId": "coppa",
+       "locator": "chapters on canon, fanon, and shared continuity"
+      }
+     ]
+    },
+    {
+     "id": "GE10-Q3",
+     "question": "Serial publication with cliffhangers was established by what?",
+     "options": [
+      "Fan archives with searchable tag systems",
+      "Phone webtoons in the twenty-first century",
+      "Graphic novels shelved in bookshops",
+      "Dickens's parts and pulp magazine issues"
+     ],
+     "correct": 3,
+     "explanation": "Instalment hooks long predate digital platforms.",
+     "sourceRefs": [
+      {
+       "sourceId": "dickens",
+       "locator": "A Tale of Two Cities, weekly serial publication in All the Year Round (1859); part-publication history"
+      }
+     ]
+    },
+    {
+     "id": "GE10-Q4",
+     "question": "Fan-fiction tags and summaries function chiefly as what?",
+     "options": [
+      "Paratext signalling content and consent",
+      "Recaps summarising earlier instalments",
+      "Chapter breaks controlling the pace of reading",
+      "Serial cliffhangers delaying a resolution"
+     ],
+     "correct": 0,
+     "explanation": "Tags tell readers what kind of story they are entering.",
+     "sourceRefs": [
+      {
+       "sourceId": "coppa",
+       "locator": "chapters on tags, summaries, and archive paratext"
+      }
+     ]
+    },
+    {
+     "id": "GE10-Q5",
+     "question": "De Kosnik treats fan archives primarily as what?",
+     "options": [
+      "Print libraries that exclude digital work",
+      "Cultural memory institutions with politics",
+      "Marketing arms of television studios",
+      "Warehouses with access rules set by platforms"
+     ],
+     "correct": 1,
+     "explanation": "Preservation, credit, and deletion are argued-over archival decisions.",
+     "sourceRefs": [
+      {
+       "sourceId": "de-kosnik",
+       "locator": "chapters on preservation, access, and consent"
+      }
+     ]
+    },
+    {
+     "id": "GE10-Q6",
+     "question": "Comments between web-serial chapters make reception what?",
+     "options": [
+      "Part of the serial's visible text itself",
+      "Proof the author has ceded control",
+      "A substitute for writing further chapters",
+      "Separate from later readers of the serial"
+     ],
+     "correct": 0,
+     "explanation": "Visible response sits alongside instalments as paratext.",
+     "sourceRefs": [
+      {
+       "sourceId": "coppa",
+       "locator": "chapters on tags, summaries, and archive paratext"
+      }
+     ]
+    }
+   ],
+   "practice": {
+    "id": "GE10-P1",
+    "title": "Serial then and now",
+    "prompt": "Compare a Dickens instalment opening with one fan or web-serial opening you read on its platform. Argue how instalment structure and audience feedback shape each. Quote fan work only briefly with attribution.",
+    "answerSections": [
+     {
+      "id": "claim",
+      "label": "Claim",
+      "placeholder": "State one arguable claim in two sentences."
+     },
+     {
+      "id": "evidence",
+      "label": "Textual evidence",
+      "placeholder": "Cite two specific details and explain what each does."
+     },
+     {
+      "id": "counter",
+      "label": "Counter-reading",
+      "placeholder": "Give the strongest rival reading and answer it."
+     }
+    ],
+    "rubric": [
+     {
+      "section": "claim",
+      "criterion": "Claim is specific, arguable, and answers the prompt",
+      "points": 4,
+      "guidance": "No plot summary standing in for a claim."
+     },
+     {
+      "section": "evidence",
+      "criterion": "Two details are accurately described and analysed, not merely quoted",
+      "points": 4,
+      "guidance": "Tie each detail to the claim's mechanism."
+     },
+     {
+      "section": "counter",
+      "criterion": "A plausible rival reading is stated fairly and answered with evidence",
+      "points": 2,
+      "guidance": "Do not invent a weak opponent."
+     }
+    ],
+    "modelAnswer": {
+     "claim": "Both openings hook by promising reversal, but platform paratext tells readers the terms of entry before the hook: Dickens's A Tale of Two Cities opening (weekly serial, 1859) works by antithesis, while Eliezer Yudkowsky's Harry Potter and the Methods of Rationality (2010-15) opens inside a fan archive's framing of summary, chapter notes, and reader reviews.",
+     "evidence": "Dickens's antitheses ('best of times... worst of times') set paired opposites for a weekly serial whose readers wrote back between numbers, while the fan serial's chapter openings, author's notes, and archived reviews frame expectation before and between instalments; feedback is visible in both cases, but platform feedback is archived with the text itself.",
+     "counter": "A rival reading says digital serials invented audience feedback; Dickens's readers also wrote back, though platforms make feedback visible, searchable, and immediate."
+    },
+    "sourceRefs": [
+     {
+      "sourceId": "jenkins",
+      "locator": "chapters on fan writing and serial forms"
+     }
+    ]
+   }
+  }
+ ]
+}

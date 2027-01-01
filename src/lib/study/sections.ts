@@ -275,7 +275,38 @@ export const APOLOGETICS_DEF = {
     'Apologetics training for Christians: argument-shaped units with steelmanned objections, cited evidence, honest limits, flashcards, quiz, and conversation practice judged on accuracy and tone.',
 } as const
 
-/** Sections with card/quiz progress in /api/state (library has no units/plans). */
+/**
+ * History (Dec 31, 2026): college-level world history on history.* hosts with Study format, NOT a Study-hub
+ * section (and distinct from the Study attempt-history log and Language Library, key
+ * `library`). Assessment membership below reuses /api/state topics/
+ * cards/quiz/rubric attempts, settings, activity, and local merge
+ * under the stable key `history`.
+ */
+export const HISTORY_DEF = {
+  id: 'history',
+  label: 'History',
+  navLabel: 'History',
+  route: '/',
+  navGroup: 'History',
+  blurb:
+    'College-level world history, c. 15,000 BCE to 2000: every region, cited study layers, maps, timelines, flashcards, quiz, and source-criticism practice.',
+} as const
+
+/** Literature: separate Study-form college site on literature.*
+ * hosts (owner-approved plan Dec 31 2026), NOT a Study section and
+ * absent from Study nav/hub. Assessment membership reuses
+ * /api/state under the stable key `literature`.
+ */
+export const LITERATURE_DEF = {
+  id: 'literature',
+  label: 'Literature',
+  navLabel: 'Literature',
+  route: '/',
+  navGroup: 'Literature',
+  blurb:
+    'College-level literature across the world\'s traditions: close reading, form, theory, and criticism, with excerpt-first reading in named editions and translations, flashcards, quiz, practice, and lectures.',
+} as const
+
 /** Math (Wave A, Dec 31 2026): own product on math.* hosts, NOT a
  * Study-hub section; assessment membership reuses /api/state
  * topics/cards/quiz/practice/settings and local merge under the
@@ -290,13 +321,16 @@ export const MATH_DEF = {
     'University mathematics with plans, flashcards, quiz, and self-judged practice from vetted textbooks.',
 } as const
 
+/** Sections with card/quiz progress in /api/state (library has no units/plans). */
 export type AssessmentSection =
   | StudySection
   | typeof LIBRARY_DEF.id
   | typeof GPU_PLATFORMS_DEF.id
   | typeof BIG_IDEAS_DEF.id
   | typeof APOLOGETICS_DEF.id
+  | typeof HISTORY_DEF.id
   | typeof MATH_DEF.id
+  | typeof LITERATURE_DEF.id
 
 export const ASSESSMENT_SECTIONS: AssessmentSection[] = [
   ...STUDY_SECTIONS,
@@ -304,7 +338,9 @@ export const ASSESSMENT_SECTIONS: AssessmentSection[] = [
   GPU_PLATFORMS_DEF.id,
   BIG_IDEAS_DEF.id,
   APOLOGETICS_DEF.id,
+  HISTORY_DEF.id,
   MATH_DEF.id,
+  LITERATURE_DEF.id,
 ]
 
 export function isAssessmentSection(
@@ -316,7 +352,9 @@ export function isAssessmentSection(
     value === GPU_PLATFORMS_DEF.id ||
     value === BIG_IDEAS_DEF.id ||
     value === APOLOGETICS_DEF.id ||
-    value === MATH_DEF.id
+    value === HISTORY_DEF.id ||
+    value === MATH_DEF.id ||
+    value === LITERATURE_DEF.id
   )
 }
 

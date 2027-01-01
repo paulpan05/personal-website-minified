@@ -2,7 +2,9 @@ import { handleStateGet, handleStatePost } from '@/lib/study/state-handler'
 import {
   isApologeticsServingHost,
   isEtchServingHost,
+  isHistoryServingHost,
   isMathServingHost,
+  isLiteratureServingHost,
   isStudyServingHost,
 } from '@/lib/study/hosts'
 
@@ -19,7 +21,9 @@ function hostBlock(request: Request): Response | null {
   return isStudyServingHost(host) ||
     isEtchServingHost(host) ||
     isApologeticsServingHost(host) ||
-    isMathServingHost(host)
+    isHistoryServingHost(host) ||
+    isMathServingHost(host) ||
+    isLiteratureServingHost(host)
     ? null
     : Response.json({ error: 'not found' }, { status: 404 })
 }

@@ -17,8 +17,12 @@ import {
   isApologeticsHost,
   isCookingHost,
   isEtchHost,
+  isHistoryHost,
+  historyHomeHref,
   isMathHost,
+  isLiteratureHost,
   isStudyHost,
+  literatureHomeHref,
   isTravelHost,
   isWritingHost,
   mainSiteForHost,
@@ -159,6 +163,26 @@ export async function generateMetadata(): Promise<Metadata> {
       twitter: { card: 'summary', title: 'Apologetics' },
     }
   }
+  if (isHistoryHost(host)) {
+    const bare = host.split(':')[0]
+    return {
+      ...PERSONAL_METADATA,
+      metadataBase: new URL(`https://${bare}`),
+      alternates: { canonical: './' },
+      manifest: '/manifest-history.json',
+      title: 'History',
+      description:
+        'College-level world history, c. 15,000 BCE to 2000: every region, cited study layers, maps, timelines, flashcards, quiz, and source-criticism practice.',
+      robots: { index: false, follow: false },
+      openGraph: {
+        title: 'History',
+        description:
+          'College-level world history, c. 15,000 BCE to 2000.',
+        type: 'website',
+      },
+      twitter: { card: 'summary', title: 'History' },
+    }
+  }
   if (isMathHost(host)) {
     const bare = host.split(':')[0]
     return {
@@ -177,6 +201,26 @@ export async function generateMetadata(): Promise<Metadata> {
         type: 'website',
       },
       twitter: { card: 'summary', title: 'Math' },
+    }
+  }
+  if (isLiteratureHost(host)) {
+    const bare = host.split(':')[0]
+    return {
+      ...PERSONAL_METADATA,
+      metadataBase: new URL(`https://${bare}`),
+      alternates: {},
+      manifest: '/manifest.webmanifest',
+      title: 'Literature',
+      description:
+        "College-level literature across the world's traditions: close reading, form, theory, and criticism in named editions and translations.",
+      robots: { index: false, follow: false },
+      openGraph: {
+        title: 'Literature',
+        description:
+          "College-level literature across the world's traditions, with plans, flashcards, quiz, practice, and lectures.",
+        type: 'website',
+      },
+      twitter: { card: 'summary', title: 'Literature' },
     }
   }
   if (isStudyHost(host)) {
@@ -246,8 +290,12 @@ export default async function RootLayout({
           writingHomeHref={writingHomeHref(host)}
           apologeticsHost={isApologeticsHost(host)}
           apologeticsHomeHref={apologeticsHomeHref(host)}
+          historyHost={isHistoryHost(host)}
+          historyHomeHref={historyHomeHref(host)}
           mathHost={isMathHost(host)}
           mathHomeHref={mathHomeHref(host)}
+          literatureHost={isLiteratureHost(host)}
+          literatureHomeHref={literatureHomeHref(host)}
           travelHost={isTravelHost(host)}
           parentSite={parentSiteForHost(host)}
           mainSite={mainSiteForHost(host)}
