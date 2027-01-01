@@ -100,7 +100,7 @@
     },
     {
      "term": "Radiance",
-     "definition": "Energy reaching a sensor per unit area, solid angle, and wavelength interval; calibration converts sensor counts toward such physical units.",
+     "definition": "Radiant power per unit projected area, solid angle, and wavelength interval (for example W m⁻² sr⁻¹ µm⁻¹); a sensor records digital numbers that calibration converts toward this quantity.",
      "sourceRefs": [
       "jensen2016"
      ]
@@ -133,7 +133,7 @@
      "title": "Where common Earth-observation sensors measure",
      "kind": "diagram",
      "dataSource": "Nominal band centres and typical airborne lidar wavelength after Jensen (2016); Sentinel-1 C-band wavelength after Torres et al. (2012)",
-     "license": "Original diagram from cited published specifications; No imagery reproduced; published specification/teaching values only; redistribution terms for the original diagram itself are not stated in this record.",
+     "license": "Original diagram from cited published specifications; No imagery reproduced; published specification/teaching values only; no open licence is granted for the original diagram itself, so reuse beyond this course requires the publisher's permission.",
      "attribution": "Nominal published band values after Jensen (2016) and Torres et al. (2012); no satellite imagery is reproduced.",
      "projection": "Not applicable: schematic diagram (no locator geometry plotted)",
      "normalization": "Not applicable: wavelength positions, no rates mapped",
@@ -271,15 +271,15 @@
      ]
     },
     {
-     "question": "A thermal map of Karachi shows metal roofs as cooler than expected. A likely cause is what?",
+     "question": "A thermal map of Karachi shows metal roofs cooler than neighbouring roofs, while contact measurements show identical true temperatures under identical illumination. The supported explanation is:",
      "options": [
       "Low emissivity of the metal surface",
       "Reflected sunlight in the thermal band",
-      "Thermal shadow from neighbouring buildings",
+      "Shading from neighbouring buildings",
       "Radar layover on the metal surface"
      ],
      "answerIndex": 0,
-     "explanation": "Metal emits thermal radiation inefficiently, so brightness temperature understates true temperature without emissivity correction.",
+     "explanation": "With true temperature and illumination held equal by the contact measurements, low emissivity makes brightness temperature understate true temperature without emissivity correction.",
      "claimRef": "spectrum-and-sensors:thermal-infrared-emitted-heat",
      "sourceRefs": [
       "jensen2016"
@@ -528,8 +528,7 @@
        "heading": "Worked synthesis: one coastline, four sensors",
        "bullets": [
         "Consider a single week on the Mozambique coast after a cyclone.",
-        "Sentinel-2 optical bands, once cloud clears, show sediment plumes, damaged vegetation, and standing water in fields, because reflected sunlight separates turbid water, green canopy, and bare soil.",
-        ""
+        "Sentinel-2 optical bands, once cloud clears, show sediment plumes, damaged vegetation, and standing water in fields, because reflected sunlight separates turbid water, green canopy, and bare soil."
        ]
       },
       {
@@ -561,7 +560,7 @@
     "Pakistan",
     "Brazil"
    ],
-   "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill does not extend across it) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea and the four claimed oblasts take Ukraine's fill and highlight, never Russia's. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position."
+   "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position."
   },
   {
    "id": "landsat-and-sentinel",
@@ -582,7 +581,7 @@
     },
     {
      "heading": "Sentinel-2: finer and more frequent optical data",
-     "body": "Sentinel-2 carries a multispectral instrument with thirteen bands at ten, twenty, and sixty metre resolutions, and its two operational satellites together revisit the equator about every five days, and mid-latitudes about every two to three days as swaths overlap. The pair dates from Sentinel-2B's launch in 2017 (Sentinel-2A flew alone from 2015); Sentinel-2C took over Sentinel-2A's operational slot in January 2025, making Sentinel-2B and Sentinel-2C the nominal pair at that date; operational status after that date is not established by the sources cited here and should be checked before relying on the pairing. Ten-metre visible and near-infrared bands resolve field boundaries, narrow rivers, and settlement edges that Landsat blends, which matters for mapping irrigation in Morocco or informal settlement growth outside Nairobi. Extra red-edge bands help separate vegetation types and crop stress. The record begins in 2015, so it cannot answer questions about the 1990s, and data volumes are larger per scene. Copernicus data are free, full, and open, with a required notice crediting Copernicus Sentinel data and the year.",
+     "body": "Sentinel-2 carries a multispectral instrument with thirteen bands at ten, twenty, and sixty metre resolutions, and the two satellites in the nominal operational pair as of January 2025 together revisit the equator about every five days, and mid-latitudes about every two to three days as swaths overlap. The pair dates from Sentinel-2B's launch in 2017 (Sentinel-2A flew alone from 2015); Sentinel-2C took over Sentinel-2A's operational slot in January 2025, making Sentinel-2B and Sentinel-2C the nominal pair at that date; later operational changes should be checked against the current ESA mission status before operational use and should be checked before relying on the pairing. Ten-metre visible and near-infrared bands resolve field boundaries, narrow rivers, and settlement edges that Landsat blends, which matters for mapping irrigation in Morocco or informal settlement growth outside Nairobi. Extra red-edge bands help separate vegetation types and crop stress. The record begins in 2015, so it cannot answer questions about the 1990s, and data volumes are larger per scene. Copernicus data are free, full, and open, with a required notice crediting Copernicus Sentinel data and the year.",
      "sourceRefs": [
       "esa-sentinel2",
       "drusch2012"
@@ -667,7 +666,7 @@
     },
     {
      "term": "Scene identifier",
-     "definition": "The unique product name encoding sensor, path or tile, date, and processing level, needed to retrieve identical inputs.",
+     "definition": "An identifier for a single acquisition (scene); a processed product identifier additionally encodes processing level and version, so the two must not be conflated when citing exactly what was used.",
      "sourceRefs": [
       "usgs-landsat"
      ]
@@ -693,7 +692,7 @@
      "title": "Landsat and Sentinel-2: detail, revisit, archive length",
      "kind": "diagram",
      "dataSource": "USGS Landsat Collection 2 documentation and ESA Copernicus Sentinel-2 documentation",
-     "license": "Original diagram from cited published specifications; No imagery reproduced; published specification/teaching values only; redistribution terms for the original diagram itself are not stated in this record.",
+     "license": "Original diagram from cited published specifications; No imagery reproduced; published specification/teaching values only; no open licence is granted for the original diagram itself, so reuse beyond this course requires the publisher's permission.",
      "attribution": "Published sensor specifications from USGS and ESA Copernicus documentation; no satellite imagery is reproduced.",
      "projection": "Not applicable: schematic diagram (no locator geometry plotted)",
      "normalization": "Not applicable: published sensor specifications, no rates mapped",
@@ -808,7 +807,7 @@
    ],
    "quiz": [
     {
-     "question": "Measuring Amazon deforestation from 1990 to today requires which archive property most?",
+     "question": "A comparison needs 30-metre-class imagery from 1990 and from today. Which archive property decides whether that comparison is feasible at all?",
      "options": [
       "The finest available pixel size",
       "The longest consistent time record",
@@ -816,12 +815,12 @@
       "The fastest nominal revisit cycle"
      ],
      "answerIndex": 1,
-     "explanation": "Of the two archives compared here, only Landsat reaches back to 1990, so archive depth decides the question.",
+     "explanation": "Only an archive reaching back to 1990 can supply the earlier date; finer pixels, more bands, or faster revisit cannot create a 1990 observation.",
      "claimRef": "landsat-and-sentinel:landsat-the-long-archive",
      "sourceRefs": [
       "usgs-landsat"
      ],
-     "mapRef": "landsat-sentinel-tradeoffs"
+     "mapRef": ""
     },
     {
      "question": "Mapping narrow field boundaries in Morocco favours Sentinel-2 mainly because of what?",
@@ -962,19 +961,19 @@
      "id": "usgs-landsat",
      "citation": "U.S. Geological Survey. Landsat Collection 2 documentation and data citation guidance. USGS EROS.",
      "locator": "Landsat archive and sensor history (MSS about 80 m on Landsats 1-3; 30 m Thematic Mapper from Landsat 4, 1982), Collection 2 products, public-domain terms and citation practice",
-     "vintage": "Collection 2 documentation. No access date is recorded in this record; check the current version before reuse."
+     "vintage": "Collection 2 documentation. Mutable web documentation: check the version current at reuse before relying on version-specific details."
     },
     {
      "id": "esa-sentinel2",
      "citation": "European Space Agency / Copernicus. Sentinel-2 mission and Data Space Ecosystem documentation.",
      "locator": "Sentinel-2 bands, resolutions and revisit (five days at the equator for the two-satellite constellation, two to three days at mid-latitudes; Sentinel-2A 2015, Sentinel-2B 2017, Sentinel-2C took over the 2A operational slot in January 2025) and Copernicus data notice",
-     "vintage": "ESA Copernicus mission documentation, as cited in the locator. No access date is recorded in this record; check the current version before reuse."
+     "vintage": "ESA Copernicus mission documentation, as cited in the locator. Mutable web documentation: check the version current at reuse before relying on version-specific details."
     },
     {
      "id": "esa-sentinel1",
      "citation": "European Space Agency / Copernicus. Sentinel-1 mission documentation.",
      "locator": "Sentinel-1 C-band radar characteristics and applications",
-     "vintage": "ESA Copernicus mission documentation, as cited in the locator. No access date is recorded in this record; check the current version before reuse."
+     "vintage": "ESA Copernicus mission documentation, as cited in the locator. Mutable web documentation: check the version current at reuse before relying on version-specific details."
     },
     {
      "id": "drusch2012",
@@ -1122,8 +1121,7 @@
        "heading": "Worked synthesis: defending an archive choice",
        "bullets": [
         "Suppose a district government in Kenya asks whether smallholder irrigation has expanded since 2000 and whether this season's schemes are stressed.",
-        "The first question belongs to Landsat: only its archive reaches 2000, and thirty-metre pixels, while mixing narrow plots, support a consistent two-decade comparison if class definitions and seasons are held constant.",
-        ""
+        "The first question belongs to Landsat: only its archive reaches 2000, and thirty-metre pixels, while mixing narrow plots, support a consistent two-decade comparison if class definitions and seasons are held constant."
        ]
       },
       {
@@ -1155,7 +1153,7 @@
     "Vietnam",
     "Mozambique"
    ],
-   "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill does not extend across it) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea and the four claimed oblasts take Ukraine's fill and highlight, never Russia's. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position."
+   "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position."
   },
   {
    "id": "correction-and-indices",
@@ -1164,7 +1162,7 @@
    "hoursNormal": 4.5,
    "hoursAccelerated": 2.9,
    "title": "Image correction and indices: reflectance, NDVI/NDWI, band math",
-   "entry": "Raw satellite numbers are not yet geography. Before comparing a Sahel pasture in June with the same pasture in October, the measurements must be corrected for the sensor, the Sun angle, and the atmosphere, then combined into indices that highlight vegetation or water. Band math sounds trivial, a subtraction here and a division there, but each index encodes assumptions about how surfaces reflect light, and each fails in known ways: dense forests saturate, soil background shifts sparse-canopy readings, and turbid water confuses water indices. This unit teaches correction levels and the two workhorse indices, NDVI for vegetation and NDWI for water, with worked numbers you can check by hand and cases from Punjab to the Mekong Delta. You will also learn why the same sparse canopy can give different index values over bright and dark soils, in dense forest, and over turbid water, and what checks expose those differences before they become published claims.",
+   "entry": "Raw satellite numbers are not yet geography. Before comparing a Sahel pasture in June with the same pasture in October, the measurements must be corrected for the sensor, the Sun angle, and the atmosphere, then combined into indices that highlight vegetation or water. Band math sounds trivial, a subtraction here and a division there, but each index encodes assumptions about how surfaces reflect light, and each fails in known ways: dense forests saturate, soil background shifts sparse-canopy readings, and turbid water confuses water indices. This unit teaches correction levels and the two workhorse indices, NDVI for vegetation and NDWI for water, with worked numbers you can check by hand and cases from Punjab to the Mekong Delta. You will also learn why sparse canopy over bright and dark soils, closed dense forest, and turbid water are three different failure cases for the same index, and what checks expose those differences before they become published claims.",
    "study": [
     {
      "heading": "From counts to reflectance: correction levels",
@@ -1192,15 +1190,16 @@
     },
     {
      "heading": "NDWI and water indices",
-     "body": "The normalized difference water index in McFeeters' form uses green minus near-infrared over green plus near-infrared, exploiting water's strong near-infrared absorption to highlight open water against land. It maps flood extent in the Mekong Delta and reservoir growth behind dams in Ethiopia, but turbid sediment-rich water reflects more near-infrared and can fall below thresholds, while dark shadows and wet soil can pass them. A related shortwave-infrared form better separates vegetation moisture. Always state which NDWI definition a study uses, because the same acronym names two different band pairs, and validate thresholds against known shorelines rather than copying a universal cut-off.",
+     "body": "The normalized difference water index in McFeeters' form uses green minus near-infrared over green plus near-infrared, exploiting water's strong near-infrared absorption to highlight open water against land. It maps flood extent in the Mekong Delta and reservoir growth behind dams in Ethiopia, but turbid sediment-rich water reflects more near-infrared and can fall below thresholds, while dark shadows and wet soil can pass them. A related shortwave-infrared form, the normalised difference moisture index (NDMI) of Gao (1996), contrasts near-infrared with shortwave-infrared reflectance — (NIR − SWIR)/(NIR + SWIR) — and tracks canopy water content rather than open water. Always state which NDWI definition a study uses, because the same acronym names two different band pairs, and validate thresholds against known shorelines rather than copying a universal cut-off.",
      "sourceRefs": [
       "mcfeeters1996",
-      "jensen2016"
+      "jensen2016",
+      "gao1996"
      ]
     },
     {
      "heading": "Band math discipline: masks, thresholds, and uncertainty",
-     "body": "Indices inherit every flaw in their inputs, so mask clouds, cloud shadows, and saturated pixels before computing them, and keep the mask as part of the product. Thresholds that separate water from land or forest from clearing should be chosen from the scene's histogram or reference samples and reported with sensitivity: how much area changes if the threshold moves by 0.05? In a Bangladesh flood map, that sensitivity is the honest uncertainty statement. Preserve floating-point reflectance through calculations instead of rounding to integers early, and never compute indices from display-stretched images, whose contrast enhancement destroys the physical ratios the index depends on.",
+     "body": "Indices inherit every flaw in their inputs, so mask clouds, cloud shadows, and saturated pixels before computing them, and keep the mask as part of the product. Thresholds that separate water from land or forest from clearing should be chosen from the scene's histogram or reference samples and reported with sensitivity: how much area changes if the threshold moves by 0.05? In a Bangladesh flood map, that sensitivity is one part of the uncertainty statement, alongside cloud-mask, spectral-confusion, reference-sample, and coverage errors. Preserve floating-point reflectance through calculations instead of rounding to integers early, and never compute indices from display-stretched images, whose contrast enhancement destroys the physical ratios the index depends on.",
      "sourceRefs": [
       "jensen2016",
       "olofsson2014"
@@ -1294,7 +1293,7 @@
      "title": "NDVI and NDWI for worked surface reflectances",
      "kind": "diagram",
      "dataSource": "Illustrative surface reflectances computed from the stated teaching values",
-     "license": "Original teaching values/diagram — no third-party data reproduced; method after Rouse et al. (1974); redistribution terms for the original diagram itself are not stated in this record.",
+     "license": "Original teaching values/diagram — no third-party data reproduced; method after Rouse et al. (1974); no open licence is granted for the original diagram itself, so reuse beyond this course requires the publisher's permission.",
      "attribution": "Original worked example computed from the stated teaching values; no satellite imagery is reproduced.",
      "projection": "Not applicable: schematic diagram (no locator geometry plotted)",
      "normalization": "Indices are normalised differences, dimensionless between -1 and 1",
@@ -1480,12 +1479,12 @@
      "question": "A flood-area estimate should report threshold sensitivity because area depends on what?",
      "options": [
       "The chosen NDWI cut-off value",
-      "The satellite launch date used",
-      "The file format of the output",
-      "The map legend colour scheme"
+      "The cloud-mask threshold applied",
+      "The reference sample used to validate",
+      "The shoreline definition adopted"
      ],
      "answerIndex": 0,
-     "explanation": "Moving the threshold moves the mapped shoreline, so sensitivity to the cut-off is the uncertainty statement.",
+     "explanation": "Moving the NDWI threshold moves the mapped shoreline, so threshold sensitivity is reported; masking, validation, and shoreline definition are separate uncertainty components, not what this sensitivity varies.",
      "claimRef": "correction-and-indices:band-math-discipline-masks-thresholds-and-uncertainty",
      "sourceRefs": [
       "olofsson2014"
@@ -1510,12 +1509,12 @@
     {
      "question": "Before computing any index, an analyst should first apply which step?",
      "options": [
-      "A contrast stretch for display",
       "A cloud and shadow mask layer",
+      "A contrast stretch for display",
       "A renaming of the output file",
       "A change of map projection"
      ],
-     "answerIndex": 1,
+     "answerIndex": 0,
      "explanation": "Indices inherit input flaws, so invalid cloud and shadow pixels must be masked first.",
      "claimRef": "correction-and-indices:band-math-discipline-masks-thresholds-and-uncertainty",
      "sourceRefs": [
@@ -1574,12 +1573,17 @@
      "id": "usgs-landsat",
      "citation": "U.S. Geological Survey. Landsat Collection 2 surface reflectance product documentation. USGS EROS.",
      "locator": "USGS Landsat Collection 2 surface-reflectance product documentation",
-     "vintage": "Collection 2 surface-reflectance documentation. No access date is recorded in this record; check the current version before reuse."
+     "vintage": "Collection 2 surface-reflectance documentation. Mutable web documentation: check the version current at reuse before relying on version-specific details."
     },
     {
      "id": "olofsson2014",
      "citation": "Olofsson, P. et al. (2014). Good practices for estimating area and assessing accuracy of land change. Remote Sensing of Environment, 148, 42-57.",
      "locator": "Whole article: area estimation, reference data and uncertainty reporting"
+    },
+    {
+     "id": "gao1996",
+     "citation": "Gao, B.-C. (1996). NDWI — A normalized difference water index for remote sensing of vegetation liquid water from space. Remote Sensing of Environment, 58(3), 257–266.",
+     "locator": "Whole article: near-infrared/shortwave-infrared normalised difference for vegetation liquid water (the index later widely called NDMI)"
     }
    ],
    "prerequisites": [
@@ -1707,8 +1711,7 @@
        "heading": "Worked synthesis: a flood index with honest uncertainty",
        "bullets": [
         "A team mapping monsoon inundation in Bangladesh starts from Sentinel-2 surface reflectance, not raw counts, so June and August scenes share a physical scale.",
-        "Clouds and their shadows are masked, and the masked fraction of the study area is reported rather than hidden.",
-        ""
+        "Clouds and their shadows are masked, and the masked fraction of the study area is reported rather than hidden."
        ]
       },
       {
@@ -1740,7 +1743,7 @@
     "Namibia",
     "Mali"
    ],
-   "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill does not extend across it) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea and the four claimed oblasts take Ukraine's fill and highlight, never Russia's. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position."
+   "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position."
   },
   {
    "id": "classification-and-accuracy",
@@ -1871,7 +1874,7 @@
      "title": "Worked confusion matrix: sample counts versus area-weighted accuracy",
      "kind": "diagram",
      "dataSource": "Original teaching confusion matrix and mapped area shares stated in the text; method after Olofsson et al. (2014)",
-     "license": "Original teaching values/diagram — no third-party data reproduced; method after Olofsson et al. (2014); redistribution terms for the original diagram itself are not stated in this record.",
+     "license": "Original teaching values/diagram — no third-party data reproduced; method after Olofsson et al. (2014); no open licence is granted for the original diagram itself, so reuse beyond this course requires the publisher's permission.",
      "attribution": "Original worked example; estimators after Olofsson et al. (2014)",
      "projection": "Not applicable: schematic diagram (no locator geometry plotted)",
      "normalization": "Accuracies are percentages; weighted values use mapped area shares forest 0.30, cropland 0.50, wetland 0.20",
@@ -2258,8 +2261,7 @@
        "heading": "Worked synthesis: from colours to evidence",
        "bullets": [
         "A provincial land-cover map for part of Ethiopia begins with class definitions the sensor can separate in the chosen season, not with the legend the client wishes for.",
-        "Training samples are drawn across highlands and lowlands, near roads and far from them, so the classifier learns regional variation rather than roadside convenience.",
-        ""
+        "Training samples are drawn across highlands and lowlands, near roads and far from them, so the classifier learns regional variation rather than roadside convenience."
        ]
       },
       {
@@ -2291,7 +2293,7 @@
     "Myanmar",
     "Ghana"
    ],
-   "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill does not extend across it) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea and the four claimed oblasts take Ukraine's fill and highlight, never Russia's. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position."
+   "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position."
   },
   {
    "id": "change-detection",
@@ -2304,7 +2306,7 @@
    "study": [
     {
      "heading": "Post-classification comparison: two maps, compounded errors",
-     "body": "Classifying each date independently and comparing labels gives from-to transitions, forest to pasture, cropland to settlement, which planners want. But errors compound: if each map is ninety percent accurate and errors were independent, both maps would be correct at about 81 percent of pixels (0.90 × 0.90). That 81 percent is a joint both-correct illustration, not the accuracy of a binary change map, which also depends on how rare real change is, whether errors are correlated, class definitions, and the validation design; the change map can be far worse, and rare real change drowns in accumulated misclassification. A stable landscape classified twice with independent errors shows spurious change everywhere the errors differ. Mitigations include consistent class definitions, season-matched imagery, and direct change training samples. Hansen and colleagues' global forest-change product succeeded partly by analysing the full Landsat time series per pixel rather than two dates alone, so a clearing must persist to count. Its tree-cover loss class records stand-replacement disturbance — including harvest, fire, and disease as well as clearing for other land uses — so tree-cover loss is not by itself permanent deforestation and must not be relabelled as such without land-use evidence.",
+     "body": "Classifying each date independently and comparing labels gives from-to transitions, forest to pasture, cropland to settlement, which planners want. But errors compound: if each map is ninety percent accurate and errors were independent, both maps would be correct at about 81 percent of pixels (0.90 × 0.90). That 81 percent is a joint both-correct illustration under independence. It is a lower bound, not an estimate, for overall binary change accuracy on the same pixels with consistent class definitions: every pixel correct at both dates also gets the correct change/no-change label, so overall change accuracy cannot fall below the both-correct share (at least 80 percent for two 90-percent maps on the same population, whatever the error correlation). The serious problem lies elsewhere: precision and recall for the rare changed class can be very poor even when overall accuracy is high, because accumulated misclassification can swamp the small area of real change. Report overall accuracy, changed-class precision, changed-class recall, and transition accuracy separately; a single overall figure hides exactly the failure that matters. A stable landscape classified twice with independent errors shows spurious change everywhere the errors differ. Mitigations include consistent class definitions, season-matched imagery, and direct change training samples. Hansen and colleagues' global forest-change product succeeded partly by analysing the full Landsat time series per pixel rather than two dates alone, so a clearing must persist to count. Its tree-cover loss class records stand-replacement disturbance — including harvest, fire, and disease as well as clearing for other land uses — so tree-cover loss is not by itself permanent deforestation and must not be relabelled as such without land-use evidence.",
      "sourceRefs": [
       "hansen2013",
       "olofsson2014"
@@ -2423,12 +2425,12 @@
      "title": "Why two good maps can make a weak change map",
      "kind": "diagram",
      "dataSource": "Illustrative accuracy and index-change arithmetic from the stated teaching inputs in the chart note; method after Olofsson et al. (2014)",
-     "license": "Original teaching values/diagram — no third-party data reproduced; method after Olofsson et al. (2014); redistribution terms for the original diagram itself are not stated in this record.",
+     "license": "Original teaching values/diagram — no third-party data reproduced; method after Olofsson et al. (2014); no open licence is granted for the original diagram itself, so reuse beyond this course requires the publisher's permission.",
      "attribution": "Original worked example computed from the stated teaching values; no satellite imagery is reproduced.",
      "projection": "Not applicable: schematic diagram (no locator geometry plotted)",
-     "normalization": "Accuracies are proportions under the stated independence illustration; 81 percent is joint both-correct, not change-map accuracy",
+     "normalization": "Accuracies are proportions under the stated independence illustration; 81 percent is the joint both-correct share under independence and a lower bound for overall binary change accuracy; changed-class precision and recall can still be poor",
      "classBreaks": "None; computed values at stated accuracies",
-     "claim": "Under an independence illustration, two ninety-percent maps are both correct at about 81 percent of pixels; that joint figure is not binary change-map accuracy, so change itself needs sampled validation.",
+     "claim": "Under an independence illustration, two ninety-percent maps are both correct at about 81 percent of pixels; that joint figure bounds overall binary change accuracy from below, while changed-class precision and recall can still be poor, so change itself needs sampled validation.",
      "highlightRegions": [],
      "chartData": [
       {
@@ -2453,13 +2455,13 @@
       }
      ],
      "sourceRef": "olofsson2014",
-     "chartNote": "81 percent is 0.90 squared: the share of pixels where both date maps are correct if errors are independent. It is not the accuracy of a binary change map, which depends on change prevalence, error correlation, class definitions, and validation design. Index changes are worked teaching examples with stated inputs, not measured regional values: NDVI falls from 0.70 to 0.25, a change of −0.45; NDWI rises from −0.10 to 0.40, a change of +0.50. Values use different units and are shown in separate labelled panels; bar lengths are not comparable across units.",
+     "chartNote": "81 percent is 0.90 squared: the share of pixels where both date maps are correct if errors are independent. It is a lower bound for overall binary change accuracy on the same pixels, not a precision or recall figure for the rare changed class, which depends on change prevalence, error correlation, class definitions, and validation design. Index changes are worked teaching examples with stated inputs, not measured regional values: NDVI falls from 0.70 to 0.25, a change of −0.45; NDWI rises from −0.10 to 0.40, a change of +0.50. Values use different units and are shown in separate labelled panels; bar lengths are not comparable across units.",
      "boundaryPolicy": "Not applicable: this is a diagram or chart with no map panel, so no geographic boundaries are drawn.",
      "sourceRefs": [
       "olofsson2014",
       "jensen2016"
      ],
-     "altText": "Why two good maps can make a weak change map. Under an independence illustration, two ninety-percent maps are both correct at about 81 percent of pixels; that joint figure is not binary change-map accuracy, so change itself needs sampled validation. Chart values: Each date map accuracy: 90 percent; Both dates correct if independent: 81 percent; NDVI drop clearing example: -0.45 index change; NDWI rise flood example: 0.5 index change.",
+     "altText": "Why two good maps can make a weak change map. Under an independence illustration, two ninety-percent maps are both correct at about 81 percent of pixels; that joint figure bounds overall binary change accuracy from below, while changed-class precision and recall can still be poor, so change itself needs sampled validation. Chart values: Each date map accuracy: 90 percent; Both dates correct if independent: 81 percent; NDVI drop clearing example: -0.45 index change; NDWI rise flood example: 0.5 index change.",
      "accessibility": "All chart values are labelled directly in the alt text; no information is carried by colour alone. Where units differ, values are shown in separate labelled panels and bar lengths are not comparable."
     }
    ],
@@ -2531,7 +2533,7 @@
       "About 41 percent of all pixels"
      ],
      "answerIndex": 1,
-     "explanation": "0.85 × 0.80 = 0.68: the joint both-correct share under independence. It is not binary change-map accuracy, which also depends on change prevalence, error correlation, and validation design.",
+     "explanation": "0.85 × 0.80 = 0.68: the joint both-correct share under independence. Overall binary change accuracy is at least this both-correct share; changed-class precision and recall are separate quantities that depend on change prevalence, error correlation, and validation design.",
      "claimRef": "change-detection:post-classification-comparison-two-maps-compounded-errors",
      "sourceRefs": [
       "olofsson2014"
@@ -2583,15 +2585,15 @@
      ]
     },
     {
-     "question": "Comparing Lagos growth across decades requires holding constant which choice?",
+     "question": "Comparing Lagos growth across decades, which choice defines the quantity itself and must be held constant for the rates to be comparable?",
      "options": [
-      "The satellite launch schedule used",
+      "The sensor pair used at each date",
       "The colour ramp of the growth map",
       "The definition of what counts as urban",
-      "The file naming of output rasters"
+      "The season of imagery at each date"
      ],
      "answerIndex": 2,
-     "explanation": "Definition changes move growth rates, so like must be compared with like.",
+     "explanation": "Definition changes move growth rates, so like must be compared with like; sensor and season also need control, but the question asks which choice defines the quantity being compared.",
      "claimRef": "change-detection:urban-growth-and-the-definition-problem",
      "sourceRefs": [
       "olofsson2014"
@@ -2636,7 +2638,7 @@
       "A second unvalidated change map"
      ],
      "answerIndex": 0,
-     "explanation": "Reference-sample adjustment with uncertainty separates evidence from pixel-count precision theatre.",
+     "explanation": "Reference-sample adjustment with uncertainty separates evidence from unadjusted pixel counts presented as precise areas.",
      "claimRef": "change-detection:common-errors",
      "sourceRefs": [
       "olofsson2014"
@@ -2853,7 +2855,7 @@
     "Mozambique",
     "Republic of the Congo"
    ],
-   "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill does not extend across it) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea and the four claimed oblasts take Ukraine's fill and highlight, never Russia's. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position."
+   "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position."
   },
   {
    "id": "sar-lidar-data-cubes",
@@ -2906,7 +2908,7 @@
     },
     {
      "heading": "Worked synthesis: assembling a beyond-optical study",
-     "body": "A coastal city in Indonesia faces flooding, subsidence, and mangrove loss at once, and optical imagery alone cannot separate the causes. InSAR time series measure which districts are sinking and how fast, provided coherence is adequate and the reference area is stable and stated. Sentinel-1 polarimetry and backscatter track inundation and mangrove structure through monsoon cloud, validated against field water-level and vegetation plots. A lidar-derived bare-earth DEM, with stated vertical accuracy, drives flood modelling that a canopy-surface model would distort, while Sentinel-2 optical scenes map land-cover context in clear periods. All of it is organised as analysis-ready time series in a data cube, with compositing and masking rules documented rather than assumed. Each component answers a named question, carries its error modes, and is validated independently before integration. That is the graduate-level pattern this preview points toward: not more sensors for their own sake, but a measurement system in which phase, polarisation, height, and spectral reflectance each contribute evidence the others cannot, and in which uncertainty is tracked through every layer.\n\nThe vocabulary of this unit is enough to read such studies critically and to know which specialist methods to learn next. The thread connecting all three frontiers is measurement honesty. InSAR measures phase and must report coherence; lidar measures returns and must state which surface they represent; cubes organise observations and must disclose compositing rules. In each case the advanced method earns its complexity only when its specific measurement answers the geographic question and its error modes are carried into the conclusion. That standard, learned on optical data in earlier units, does not relax as methods advance. It tightens.",
+     "body": "A coastal city in Indonesia faces flooding, subsidence, and mangrove loss at once, and optical imagery alone cannot separate the causes. InSAR time series measure line-of-sight displacement district by district; reading that as vertical subsidence requires an assumption about horizontal motion or additional viewing geometries, provided coherence is adequate and the reference area is stable and stated. Sentinel-1 polarimetry and backscatter track inundation and mangrove structure through monsoon cloud, validated against field water-level and vegetation plots. A lidar-derived bare-earth DEM, with stated vertical accuracy, drives flood modelling that a canopy-surface model would distort, while Sentinel-2 optical scenes map land-cover context in clear periods. All of it is organised as analysis-ready time series in a data cube, with compositing and masking rules documented rather than assumed. Each component answers a named question, carries its error modes, and is validated independently before integration. That is the graduate-level pattern this preview points toward: not more sensors for their own sake, but a measurement system in which phase, polarisation, height, and spectral reflectance each contribute evidence the others cannot, and in which uncertainty is tracked through every layer.\n\nThe vocabulary of this unit is enough to read such studies critically and to know which specialist methods to learn next. The thread connecting all three frontiers is measurement honesty. InSAR measures phase and must report coherence; lidar measures returns and must state which surface they represent; cubes organise observations and must disclose compositing rules. In each case the advanced method earns its complexity only when its specific measurement answers the geographic question and its error modes are carried into the conclusion. That standard, learned on optical data in earlier units, does not relax as methods advance. It tightens.",
      "sourceRefs": [
       "torres2012",
       "lewis2017",
@@ -2931,7 +2933,7 @@
     },
     {
      "term": "Coherence",
-     "definition": "Similarity of radar phase between passes; vegetation or surface change destroys it and limits InSAR.",
+     "definition": "Consistency of the complex radar signal between passes, quantified by their normalised complex correlation; a stable phase difference can itself encode ground movement, so coherence is not simply phase sameness.",
      "sourceRefs": [
       "torres2012"
      ]
@@ -2982,10 +2984,10 @@
    "maps": [
     {
      "id": "beyond-optical-measures",
-     "title": "What SAR and lidar add beyond optical imagery",
+     "title": "Radar and elevation-model measures beyond optical imagery",
      "kind": "diagram",
      "dataSource": "Sentinel-1 wavelength after Torres et al. (2012); SRTM nominal posting after Farr et al. (2007); InSAR sensitivity as an order-of-magnitude teaching figure; delta vertical error is an illustrative example",
-     "license": "Original diagram from cited published specifications and stated teaching values; no imagery reproduced; redistribution terms for the original diagram itself are not stated in this record.",
+     "license": "Original diagram from cited published specifications and stated teaching values; no imagery reproduced; no open licence is granted for the original diagram itself, so reuse beyond this course requires the publisher's permission.",
      "attribution": "Published specifications after Torres et al. (2012) and Farr et al. (2007); illustrative error example is original. No satellite imagery is reproduced.",
      "projection": "Not applicable: schematic diagram (no locator geometry plotted)",
      "normalization": "Not applicable: measurement capabilities, no rates mapped",
@@ -3021,7 +3023,7 @@
       "torres2012",
       "farr2007"
      ],
-     "altText": "What SAR and lidar add beyond optical imagery. The chart lists a Sentinel-1 wavelength, an order-of-magnitude InSAR deformation sensitivity, an SRTM posting and an illustrative delta vertical error; it does not plot polarisation comparisons or lidar height measurements, which the text describes. Chart values: Sentinel-1 wavelength: 5.6 centimetres; InSAR deformation sensitivity (order): 1 centimetre (order); SRTM nominal posting: 30 metres; Delta vertical error example (illustrative): 1 metre (illustrative).",
+     "altText": "Radar and elevation-model measures beyond optical imagery. The chart lists a Sentinel-1 wavelength, an order-of-magnitude InSAR deformation sensitivity, an SRTM posting and an illustrative delta vertical error; it does not plot polarisation comparisons or lidar height measurements, which the text describes. Chart values: Sentinel-1 wavelength: 5.6 centimetres; InSAR deformation sensitivity (order): 1 centimetre (order); SRTM nominal posting: 30 metres; Delta vertical error example (illustrative): 1 metre (illustrative).",
      "accessibility": "All chart values are labelled directly in the alt text; no information is carried by colour alone. Where units differ, values are shown in separate labelled panels and bar lengths are not comparable."
     }
    ],
@@ -3160,15 +3162,15 @@
      ]
     },
     {
-     "question": "Before modelling flow from any DEM, the decisive question is what?",
+     "question": "Before modelling flow from any DEM, which question decides what its elevations actually represent?",
      "options": [
-      "Whether it was downloaded this year",
+      "Whether it was produced from radar or lidar",
       "Whether it represents ground or canopy",
-      "Whether its colours match the basemap",
-      "Whether its file size is small enough to download"
+      "Whether its posting matches the study scale",
+      "Whether its vertical datum is stated clearly"
      ],
      "answerIndex": 1,
-     "explanation": "Ground, canopy, and rooftop surfaces give different hydrology; source meaning comes first.",
+     "explanation": "Ground, canopy, and rooftop surfaces give different hydrology; posting and datum matter, but surface meaning decides what the elevations represent.",
      "claimRef": "sar-lidar-data-cubes:elevation-models-from-lidar-and-radar",
      "sourceRefs": [
       "farr2007"
@@ -3192,12 +3194,12 @@
     {
      "question": "Cube composites should not be treated as raw observations because they embed what?",
      "options": [
-      "Compositing and cloud-masking rules",
       "Map projection datum shifts only",
       "Training sample label decisions",
-      "Satellite launch and orbit schedule changes"
+      "Satellite launch and orbit schedule changes",
+      "Compositing and cloud-masking rules"
      ],
-     "answerIndex": 0,
+     "answerIndex": 3,
      "explanation": "Compositing and masking choices are baked in and must be read before interpretation.",
      "claimRef": "sar-lidar-data-cubes:data-cubes-analysis-ready-time-series",
      "sourceRefs": [
@@ -3420,7 +3422,7 @@
     "Vietnam",
     "Brazil"
    ],
-   "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill does not extend across it) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea and the four claimed oblasts take Ukraine's fill and highlight, never Russia's. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position."
+   "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position."
   }
  ]
 }
