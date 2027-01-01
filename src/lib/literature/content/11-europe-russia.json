@@ -348,7 +348,7 @@
     },
     {
      "id": "ER1-Q2",
-     "question": "Crusoe's lists of supplies mainly create which effect?",
+     "question": "Crusoe's lists of supplies mainly create which of these?",
      "options": [
       "A chorus commenting on the hero's fate",
       "A dreamlike uncertainty about place and time",
@@ -370,7 +370,7 @@
      "options": [
       "A narrator who withdraws behind the scenes",
       "A servant writing letters to her parents",
-      "Overt, comic, and openly arranging things",
+      "An overt, comic narrator openly arranging things",
       "A castaway keeping a daily journal alone"
      ],
      "correct": 2,
@@ -857,7 +857,7 @@
     },
     {
      "id": "ER2-Q3",
-     "question": "Gulliver's plain opening style imitates which genre?",
+     "question": "Gulliver's opening style imitates which genre?",
      "options": [
       "A sermon on the vanity of human wishes",
       "A romance of knights, quests and marvels",
@@ -897,7 +897,7 @@
      "options": [
       "The rebuilding of Paris under Haussmann",
       "The publication of Pamela in London",
-      "The Lisbon earthquake of 1755 and providence",
+      "The Lisbon earthquake that shook debates over providence",
       "The Seven Years' War and its colonial campaigns"
      ],
      "correct": 2,
@@ -911,7 +911,7 @@
     },
     {
      "id": "ER2-Q6",
-     "question": "In Kathleen Williams's 'soft' reading, Gulliver's final misanthropy is best described as:",
+     "question": "In Kathleen Williams's 'soft' reading, Gulliver's final misanthropy:",
      "options": [
       "May itself be satirised rather than endorsed",
       "Shows Gulliver has become a Houyhnhnm",
@@ -1323,7 +1323,7 @@
      "id": "ER3-Q1",
      "question": "Werther's letter form chiefly creates:",
      "options": [
-      "Intimacy without a correcting reply nearby",
+      "An intimacy without a correcting reply nearby",
       "A documentary record checked by the editor",
       "A court record verified by several witnesses",
       "A balanced debate between equal correspondents"
@@ -1827,7 +1827,7 @@
       "A debate between two rival political parties",
       "A narrative of return after long exile abroad",
       "A tourist guide to Welsh abbeys",
-      "Memory layering present perception of place"
+      "A layering of memory over present perception of place"
      ],
      "correct": 3,
      "explanation": "Five years of remembered landscape structure the poem.",
@@ -2327,7 +2327,7 @@
      "question": "Austen's opening 'truth universally acknowledged' is best read as:",
      "options": [
       "Darcy's private opinion stated by himself",
-      "Neighbourhood ideology the novel tests",
+      "The neighbourhood ideology the novel tests",
       "A scientific law Austen asks us to accept",
       "A quotation from a conduct book"
      ],
@@ -3013,7 +3013,7 @@
    "accelerated": false,
    "entry": {
     "invitation": "A provincial student learns Paris prices; another climbs by hypocrisy, shoots his former lover in church, and is condemned.",
-    "whyItMatters": "Balzac and Stendhal made the novel a system for mapping a whole society — money, rank, desire, and self-deception connected. Every later realist, from Dickens to Tolstoy, works in their shadow.",
+    "whyItMatters": "Balzac and Stendhal made the novel a system for mapping a whole society — money, rank, desire, and self-deception connected. Their methods became reference points for later realism, while contemporaries such as Dickens developed parallel ways of mapping society.",
     "shortAnswer": "After the French Revolution and Napoleon, careers were supposedly open to talent, yet money and connections still ruled. Balzac's Père Goriot (1835) shows young Rastignac learning Paris as a system: a boarding house, a dying father exploited by rich daughters, and the criminal Vautrin offering a shortcut. Balzac linked nearly a hundred works as La Comédie humaine, with characters reappearing across novels so society itself becomes the protagonist. Stendhal's The Red and the Black (1830) follows Julien Sorel, a carpenter's son who uses church and seduction as ladders, analysing his own performance even while performing. Balzac catalogues the world; Stendhal dissects the climber's consciousness. Together they define realism as system plus psychology. Their Paris is therefore both a place and a machine for converting desire into rank.",
     "canSay": [
      "Balzac's recurring characters make society, not one hero, the protagonist.",
@@ -3303,11 +3303,11 @@
     {
      "id": "ER7-C5",
      "front": "What do red and black suggest?",
-     "back": "Army and church, Napoleonic glory and clerical career, as Julien's possible ladders.",
+     "back": "Stendhal never explains it; the commonest reading is army and church — Napoleonic glory and a clerical career as Julien's possible ladders — though other readings, such as the rouge et noir gambling game, also circulate.",
      "sourceRefs": [
       {
-       "sourceId": "balzac-stendhal-texts",
-       "locator": "The Red and the Black, Book I (Verrières and the de Rênal household) and Book II (Paris salons), in Horace B. Samuel's translation"
+       "sourceId": "cambridge-french-novel",
+       "locator": "essays on Stendhal and The Red and the Black"
       }
      ]
     },
@@ -3365,7 +3365,7 @@
      "question": "Julien Sorel's ambition is distinctive because he:",
      "options": [
       "Inherits a fortune before the novel begins",
-      "Self-analysis while performing",
+      "Analyses himself even while performing",
       "Refuses the ladders society offers to him",
       "Acts on impulse without examining his own motives"
      ],
@@ -3382,7 +3382,7 @@
      "id": "ER7-Q4",
      "question": "Auerbach's Mimesis credits Balzac and Stendhal with:",
      "options": [
-      "Serious realism about everyday social life",
+      "Creating serious realism about everyday social life",
       "Restoring medieval allegory to the novel",
       "Writing for aristocratic court readers",
       "Inventing the sonnet for French poetry"
@@ -3825,7 +3825,7 @@
       "States a moral at each chapter's end",
       "Praises Emma in the narrator's own voice",
       "Withdraws from scenes Emma does not witness",
-      "No verdict, but style judges"
+      "Withholds verdict, though style judges"
      ],
      "correct": 3,
      "explanation": "Selection, rhythm, and juxtaposition carry judgment.",
@@ -3894,7 +3894,7 @@
      "id": "ER8-Q5",
      "question": "Flaubert's 1857 trial ended with:",
      "options": [
-      "Acquittal on obscenity charges in 1857",
+      "Acquittal on obscenity charges",
       "The novel banned by courts across Europe",
       "Imprisonment for five years in Paris",
       "Emma's story rewritten with a happy end"
@@ -4375,7 +4375,7 @@
      "question": "Older Pip narrating younger Pip creates:",
      "options": [
       "Letters written before events are known",
-      "Judging his own snobbery",
+      "A retrospective judgment on his own snobbery",
       "Ignorance of how the story will end",
       "A chorus of villagers commenting together"
      ],
@@ -4912,7 +4912,7 @@
      "id": "ER10-Q6",
      "question": "In James's 1873 review, his chief reservation about Middlemarch itself (as distinct from Romola) was:",
      "options": [
-      "Its composition is disproportionate: rich detail, but an indifferent whole",
+      "Disproportionate composition, with rich detail but an indifferent whole",
       "Excess of analysis and reflection, with too little drama",
       "Excessive reliance on Gothic supernatural events",
       "Her inability to create provincial settings"
@@ -5847,7 +5847,7 @@
      "options": [
       "Porfiry arresting Sonya for the crime",
       "A letter revealing an unknown murderer",
-      "Confession: whether Raskolnikov can say it",
+      "A confession Raskolnikov must bring himself to make",
       "A courtroom verdict in the opening chapter"
      ],
      "correct": 2,

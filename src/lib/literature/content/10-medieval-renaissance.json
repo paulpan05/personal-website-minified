@@ -525,11 +525,11 @@
       },
       "primary": {
         "work": "The Poetic Edda (Voluspa, Havamal); Njals Saga and Egils Saga excerpts",
-        "edition": "Project Gutenberg texts of the Bellows, Dasent, and Green translations",
+        "edition": "Project Gutenberg texts of the Bellows and Dasent translations; Green's Egils Saga via the Icelandic Saga Database",
         "translator": "Henry Adams Bellows (Edda); George Webbe Dasent (Njáls Saga) and W. C. Green (Egil’s Saga)",
         "rights": "public-domain",
         "excerpt": null,
-        "readingNote": "Read Voluspa and Havamal excerpts in Bellows's translation, public domain in the United States, then a saga sequence in Dasent’s Njáls Saga or Green’s Egils Saga, openly on Project Gutenberg, and a Prose Edda excerpt in Anthony Faulkes’s translation in a library copy, quoted only briefly. Compare a passage with Carolyne Larrington’s Oxford World’s Classics Poetic Edda in a library copy, likewise briefly."
+        "readingNote": "Read Voluspa and Havamal excerpts in Bellows's translation, public domain in the United States, then a saga sequence in Dasent’s Njáls Saga on Project Gutenberg or Green’s Egils Saga (1893) via the Icelandic Saga Database, and a Prose Edda excerpt in Anthony Faulkes’s translation in a library copy, quoted only briefly. Compare a passage with Carolyne Larrington’s Oxford World’s Classics Poetic Edda in a library copy, likewise briefly."
       },
       "sections": [
         {
@@ -588,7 +588,7 @@
               ]
             },
             {
-              "text": "In Njals Saga, small insults and legal manoeuvres escalate through kin obligation until burning and killing follow; understatement makes the violence colder.",
+              "text": "In Njals Saga, set across Iceland's conversion to Christianity, small insults and legal manoeuvres escalate through kin obligation until burning and killing follow; understatement makes the violence colder.",
               "sourceRefs": [
                 {
                   "sourceId": "dasent-njals-saga",
@@ -673,7 +673,7 @@
           "title": "Limits and open questions",
           "bullets": [
             {
-              "text": "How much eddic verse is pre-Christian composition versus later reworking is debated poem by poem.",
+              "text": "How much eddic verse is pre-Christian composition versus later reworking is debated poem by poem, including whether Christian influence shaped Völuspá's renewal after Ragnarok.",
               "sourceRefs": [
                 {
                   "sourceId": "bellows-edda",
@@ -762,7 +762,7 @@
           "id": "dasent-njals-saga",
           "title": "The Story of Burnt Njal (Njáls Saga), trans. Dasent; The Story of Egil Skallagrimsson (Egils Saga), trans. Green",
           "author": "Anonymous; trans. George Webbe Dasent (Njáls Saga); W. C. Green (Egils Saga)",
-          "publisher": "Project Gutenberg",
+          "publisher": "Project Gutenberg (Dasent); Icelandic Saga Database (Green, 1893)",
           "kind": "primary-text"
         },
         {
@@ -847,7 +847,7 @@
           "question": "Most Norse myth and saga material survives through",
           "options": [
             "Christian Icelandic manuscripts copied centuries after the events",
-            "Viking-age printed books from presses in Norway and Denmark",
+            "Pagan Icelandic manuscripts copied in Iceland during the Viking Age",
             "Roman imperial archives preserved in Latin by church scribes",
             "Greek Byzantine chronicles translated by Icelandic merchants"
           ],
@@ -954,7 +954,7 @@
       "practice": {
         "id": "MR2-P1",
         "title": "Two layers of memory",
-        "prompt": "Compare an eddic passage and a saga scene: how does each preserve a pagan past, and where do you see the later Christian-era hand?",
+        "prompt": "Compare an eddic passage and a saga scene: what older material does each preserve, and where do you see the later Christian-era hand — in transmission, selection, or the scene itself?",
         "answerSections": [
           {
             "id": "claim",
@@ -994,7 +994,7 @@
         ],
         "modelAnswer": {
           "claim": "Eddic verse preserves myth as prophecy and wisdom, saga prose preserves social memory as feud and reputation; both are filtered by later writing.",
-          "evidence": "Völuspá orders creation, the gods’ doom at Ragnarok, and renewal into a single prophetic arc — a shaping, Christian-era hand preserving older myth; the burning at Bergthorsknoll in Njáls Saga judges by consequence without narrator commentary, yet the saga’s selection of ancestors and feud obligations serves thirteenth-century Icelandic families remembering a pagan-age past.",
+          "evidence": "Völuspá orders creation, the gods’ doom at Ragnarok, and renewal into a single prophetic arc, though whether that renewal shows Christian influence or older myth is debated; survival in Christian-era manuscripts proves transmission and selection, not by itself Christian reshaping of the poem. The burning at Bergthorsknoll in Njáls Saga is not a pagan-age scene but a post-conversion one, told largely through speech, act, and consequence: Njall and Bergthora, having accepted Christianity, sign themselves and the boy with the cross and entrust their souls to God, even as feud obligations inherited from the older kin-order drive the killing. The saga thus shows older feud norms persisting inside a Christian society, remembered and judged by thirteenth-century writers, rather than offering a transparent window on pagan Iceland.",
           "counter": "One might argue the material is essentially untouched oral tradition. The manuscript dates and Snorri's systematising show at least selection and ordering, even where content is old."
         },
         "sourceRefs": [
@@ -1425,7 +1425,7 @@
             "Similar in myth, form, and social world in most respects that matter",
             "Invented by modern editors from fragments of folk tale",
             "Largely Latin in origin, translated by monks from chronicles and annals",
-            "Related but distinct traditions in language, form, and concern"
+            "Related but distinct in language, form, and concern"
           ],
           "correct": 3,
           "explanation": "Shared roots do not erase distinct languages, forms, and concerns.",
@@ -1459,7 +1459,7 @@
           "question": "Place-name lore in these tales chiefly serves to",
           "options": [
             "Prove the dates of Roman occupation in Ireland and Wales from inscriptions",
-            "Bind story to landscape, territory, and communal memory of place",
+            "Bind story to landscape, territory, and communal memory",
             "Fill space between battles while the hero rests, recovers, and feasts",
             "Replace genealogy as the organising form of tales"
           ],
@@ -1905,7 +1905,7 @@
             "Warfare in spring and the harvest imagery of Occitan farms and vineyards",
             "Hunting in the forest and royal feasting at a great court in spring",
             "Sailing from a safe harbour toward a distant shrine",
-            "The lark’s joyful flight and the lover’s envy and self-loss"
+            "The bird’s joyful flight and the lover’s envy and self-loss"
           ],
           "correct": 3,
           "explanation": "The lark's flight mirrors and mocks the lover's longing.",
@@ -2421,7 +2421,7 @@
           "question": "Interlace in romance chiefly",
           "options": [
             "Tells one knight’s story without pause from start to finish of the romance",
-            "Weaving knights' threads that comment on each other",
+            "Weaves knights' threads that comment on each other",
             "Alternates Latin and French passages for different audiences",
             "Lists genealogies in verse between the adventure episodes"
           ],
@@ -2439,7 +2439,7 @@
           "question": "Malory's Arthurian world collapses mainly through",
           "options": [
             "Foreign invasion, by armies knights could scarcely resist",
-            "Internal division: adultery, feud, and divided loyalties within",
+            "Adultery, feud, and divided loyalties within",
             "A plague at court killing the fellowship in a single season",
             "Arthur’s abdication speech dissolving the Round Table himself"
           ],
@@ -2477,7 +2477,7 @@
             "An allegory of the church militant fighting heresy abroad in the east",
             "A historical soldier portrait drawn from crusader chronicles",
             "A purely comic figure mocked by the narrator throughout",
-            "Seeking self-knowledge through adventure"
+            "A seeker of self-knowledge through adventure"
           ],
           "correct": 3,
           "explanation": "Adventure becomes the knight's path to self-knowledge.",
@@ -2908,7 +2908,7 @@
           "id": "MR6-Q1",
           "question": "Francesca's episode chiefly tests the reader's",
           "options": [
-            "Pity for Francesca against judgment of her placement in hell",
+            "Pity for her against judgment of her placement in hell",
             "Knowledge of Florentine law and marriage contracts of the time",
             "Memory of classical myth and the story of Lancelot and Guinevere",
             "Grasp of Italian grammar and the terza rima rhyme scheme"
@@ -2926,7 +2926,7 @@
           "id": "MR6-Q2",
           "question": "Contrapasso means a soul's fate",
           "options": [
-            "Fitting the sin the soul chose in life",
+            "Fits the sin the soul chose in life",
             "Mirrors its birthplace, as a kind of local punishment",
             "Is assigned at random by demons tormenting the damned souls",
             "Depends on earthly wealth and rank the soul held in life"
@@ -2962,7 +2962,7 @@
           "id": "MR6-Q4",
           "question": "The poem's canto structure totals",
           "options": [
-            "100: 33 per realm plus an opening canto",
+            "One hundred cantos, thirty-three for each realm plus an opening one",
             "Ninety cantos exactly, thirty for each of the three realms",
             "One hundred and twenty cantos, forty for each realm of souls",
             "Thirty-three cantos in total, eleven for each realm of the afterlife"
@@ -3423,7 +3423,7 @@
           "question": "The Miller's Tale chiefly answers the Knight's by",
           "options": [
             "Repeating its romance plot with a miller instead of a knight",
-            "Bawdy fabliau trickery answering romance",
+            "Turning romance into bawdy fabliau trickery",
             "Preaching a formal sermon on marriage and household order",
             "Telling a saint’s life story of patience under persecution"
           ],
@@ -3461,7 +3461,7 @@
             "Greed is not really the theme of the Pardoner’s preaching to pilgrims",
             "Sermons are fraudulent performances for money in Chaucer",
             "Corrupt speakers seldom speak truth in Chaucer’s world",
-            "True words from a corrupt speaker"
+            "A corrupt speaker can still speak truth"
           ],
           "correct": 3,
           "explanation": "His sermon against greed is effective and self-condemning.",
@@ -3478,7 +3478,7 @@
           "options": [
             "Their pilgrimage speed on the road from London to Canterbury",
             "Their wealth alone, measured in land, coin, and household goods",
-            "Duties of clergy, nobility, and labourers",
+            "Their estate duties as clergy, nobility, or labourers",
             "Their tale-telling skill as judged by Harry Bailey the Host"
           ],
           "correct": 2,
@@ -3973,9 +3973,9 @@
           "id": "MR8-Q3",
           "question": "In Petrarch’s Rime 190, the hind’s collar says what?",
           "options": [
-            "Touch me not: it pleased my Caesar to make me free",
-            "In Shakespeare’s sonnets, borrowed back from Wyatt’s court poem",
-            "In Spenser’s Amoretti, as an emblem of the beloved’s chastity",
+            "Touch me not, for it pleased my Caesar to make me free",
+            "Touch me not, for Caesar has claimed me as his own",
+            "Take me, hunter, for Caesar has set me free to wander",
             "Touch me not, for Caesar’s I am and wild to hold"
           ],
           "correct": 0,
@@ -4477,7 +4477,7 @@
           "id": "MR9-Q3",
           "question": "The Decameron’s daily themes chiefly",
           "options": [
-            "Organising variety by theme, Days 1 and 9 free",
+            "Organise variety by theme, with the first and ninth days free",
             "Replace the frame narrative with a continuous chronicle of Florence",
             "Exclude tragic stories from the ten days of storytelling",
             "Force a shared moral on every tale, whatever its teller intends"
@@ -4514,7 +4514,7 @@
           "question": "Boccaccio addresses his book notably to",
           "options": [
             "Latin scholars trained in theology and classical rhetoric",
-            "Lay readers, including the women he addresses directly in prose",
+            "Lay readers, including the women he speaks to directly in prose",
             "Monastic copyists preserving tales for future preachers",
             "The Florentine government, as a programme of civic reform"
           ],
@@ -5511,7 +5511,7 @@
           "options": [
             "Certainty about events, guaranteed by the Arabic source text",
             "A verse epic structure modelled on Ariosto’s Orlando Furioso",
-            "Unstable, layered narration: author, translator, and editor doubting",
+            "Unstable, layered narration, with author, translator, and editor doubting",
             "A real historical source Cervantes found and faithfully translated"
           ],
           "correct": 2,
@@ -5530,7 +5530,7 @@
             "Send him back to La Mancha with a pension and a squire’s island",
             "Restore him to sanity kindly through rest, food, and counsel",
             "Have heard little of Quixote or his adventures in La Mancha",
-            "Stage elaborate tricks drawn from his printed fame in Part I"
+            "Stage elaborate tricks drawn from his printed fame in the earlier volume"
           ],
           "correct": 3,
           "explanation": "Print fame becomes material for cruel theatre.",
@@ -6050,7 +6050,7 @@
           "question": "Barber's festive comedy account sees disorder as",
           "options": [
             "Pure destruction of order with little renewal at the end",
-            "Holiday disorder that clarifies and renews the order it interrupts",
+            "Holiday licence that clarifies and renews the order it interrupts",
             "A printing-house invention with shallow roots in festive custom and holiday",
             "Irrelevant to marriage endings and the sorting of the couples"
           ],
@@ -6067,7 +6067,7 @@
           "id": "MR12-Q6",
           "question": "Greenblatt's theatre argument stresses",
           "options": [
-            "Negotiation of social energy: subversion staged, licensed, contained",
+            "Negotiation of social energy, with subversion staged, licensed, and contained",
             "Rejection of subversion in favour of straightforward propaganda for the crown",
             "Authorship by committee, with a shared playwright’s hand",
             "Complete isolation of the theatre from the society around it"
@@ -6496,7 +6496,7 @@
           "options": [
             "A wedding celebration scene honouring Claudius and Gertrude",
             "A history lesson for Horatio on the old king’s wars abroad",
-            "Evidence against Claudius, by watching his reaction to the play",
+            "Evidence against Claudius, from watching his reaction",
             "Comic relief for the court between scenes of mourning, grief, and madness"
           ],
           "correct": 2,
@@ -7004,7 +7004,7 @@
           "options": [
             "The sonnet’s line count, which Shakespeare expands to sixteen lines here",
             "Printing of the 1609 quarto and its unauthorised publication",
-            "Petrarchan idealisation: desire includes betrayal and self-disgust",
+            "Petrarchan idealisation, since desire includes betrayal and self-disgust",
             "Milton’s epic invocation to the heavenly muse in Book I"
           ],
           "correct": 2,
@@ -7040,7 +7040,7 @@
           "options": [
             "Building a tower in Eden to watch for the serpent’s approach",
             "Leaving Eden for hell to confront Satan in his own kingdom below",
-            "Working apart from Adam, against his argument for staying together",
+            "Working apart from Adam, against his case for staying together",
             "Naming the animals again, as Adam did before her creation"
           ],
           "correct": 2,
