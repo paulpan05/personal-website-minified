@@ -1,0 +1,764 @@
+{
+ "id": "AS24",
+ "slug": "asteroids-comets-kuiper-belt-oort-cloud",
+ "title": "Asteroids, comets, Kuiper belt, Oort cloud",
+ "half": "astronomy",
+ "sectionId": "astronomy-b",
+ "sectionTitle": "Solar system and planetary",
+ "prereqs": [
+  "AS02",
+  "AS15"
+ ],
+ "accelerated": true,
+ "hours": 3.0,
+ "question": "What do the Solar System's small-body reservoirs record about formation and migration, and how do we read orbital distributions as history?",
+ "summary": "Asteroids, Kuiper belt objects, and comets are leftover planetesimals sorted by formation location and later dynamics. Their orbital distributions, compositions, and size spectra preserve evidence of migration and instability.",
+ "entry": {
+  "invitation": "Between and beyond the planets orbit millions of small rocky and icy bodies, leftovers that never became planets.",
+  "whyItMatters": "They are fossils: where they sit, what they are made of, and how their orbits cluster reveal where planets formed and how they moved.",
+  "shortAnswer": "Small bodies divide into reservoirs: the main asteroid belt between Mars and Jupiter, depleted and stirred by Jupiter's resonances; near-Earth asteroids delivered from the belt; Jupiter Trojans sharing Jupiter's orbit; the Kuiper belt beyond Neptune, with cold classical objects on near-circular orbits, hot classicals and scattered-disk objects excited by Neptune's migration, and resonant Plutinos; and the distant Oort cloud, a spherical shell of comets at tens of thousands of astronomical units inferred from long-period comet orbits. Comets become active when sunlight sublimates their ices near the Sun, growing comae and tails. Size distributions, spectra, and orbital-element distributions, corrected for survey selection effects, let us reconstruct planetesimal formation and the instability that scattered these populations. Surveys keep enlarging these catalogues, from near-Earth asteroids to distant Kuiper belt objects, and each debiased population sharpens the reconstruction of how the giant planets migrated and how violent the young Solar System was in its first hundred million years.",
+  "canSay": [
+   "Reservoirs sort small bodies by formation zone and dynamical history.",
+   "Resonances with Jupiter and Neptune sculpt belts and trap populations.",
+   "Cold versus hot Kuiper belt populations record different excitation histories.",
+   "Survey selection effects must be corrected before inferring true distributions."
+  ],
+  "shouldNotClaim": [
+   "That the asteroid belt is a failed planet that exploded.",
+   "That Oort cloud objects have been observed directly in place.",
+   "That comet tails trail behind the direction of motion."
+  ],
+  "whereThisLands": "Small bodies are the archive: orbital distributions, read with selection effects removed, reconstruct planetary migration."
+ },
+ "claims": [
+  {
+   "id": "C01",
+   "claim": "The main asteroid belt is depleted and dynamically stirred by Jupiter resonances, notably Kirkwood gaps."
+  },
+  {
+   "id": "C02",
+   "claim": "Asteroid spectral types correlate with heliocentric distance, recording condensation and mixing gradients."
+  },
+  {
+   "id": "C03",
+   "claim": "Near-Earth asteroids are delivered from the main belt through resonances and Yarkovsky drift."
+  },
+  {
+   "id": "C04",
+   "claim": "Kuiper belt cold classicals preserve near-circular, low-inclination orbits from formation."
+  },
+  {
+   "id": "C05",
+   "claim": "Hot classicals and scattered-disk objects were excited during Neptune's migration and instability."
+  },
+  {
+   "id": "C06",
+   "claim": "Plutinos in 3:2 resonance with Neptune record resonance sweeping during outward migration."
+  },
+  {
+   "id": "C07",
+   "claim": "The Oort cloud is inferred from long-period comet orbits, not directly observed in place."
+  },
+  {
+   "id": "C08",
+   "claim": "Comet activity begins when solar heating sublimates ices, producing coma and ion/dust tails."
+  },
+  {
+   "id": "C09",
+   "claim": "Size-frequency distributions constrain collisional evolution and primordial planetesimal sizes."
+  },
+  {
+   "id": "C10",
+   "claim": "Survey completeness corrections are essential; raw counts reflect detection bias toward large, near, bright objects."
+  }
+ ],
+ "sections": [
+  {
+   "id": "mechanism",
+   "title": "Reservoirs and their dynamics",
+   "bullets": [
+    {
+     "text": "The main asteroid belt between about 2.1 and 3.3 astronomical units holds only a few times 10^-4 Earth masses, far too little for a planet, because Jupiter's resonances and early depletion removed most material. Near-Earth asteroids are still delivered from it: Yarkovsky thermal recoil slowly drifts small asteroids in semi-major axis until they reach resonances such as the 3-to-1 Kirkwood gap, which pump eccentricity onto planet-crossing orbits.",
+     "claimIds": [
+      "C01",
+      "C03"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "depater-lissauer-2e",
+       "locator": "ch. on asteroid belt and Kirkwood gaps"
+      }
+     ]
+    },
+    {
+     "text": "Asteroid composition grades with distance: inner-belt S-types are silicate-rich, outer-belt C-types carbonaceous and hydrated, and still more primitive types dominate farther out, mirroring the disk condensation gradient, though mixing during instability blurred the pattern. Meteorites sample these populations, linking spectra to laboratory mineralogy.",
+     "claimIds": [
+      "C02"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "depater-lissauer-2e",
+       "locator": "ch. on asteroid spectral types"
+      }
+     ]
+    },
+    {
+     "text": "Beyond Neptune, the Kuiper belt from about 30 to 55 astronomical units splits dynamically: cold classicals with inclinations under about 5 degrees and low eccentricities, likely formed in place; hot classicals with excited inclinations, implanted during instability; resonant objects including Plutinos; and the scattered disk, whose members still interact with Neptune.",
+     "claimIds": [
+      "C04"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "depater-lissauer-2e",
+       "locator": "ch. on cold classical Kuiper belt objects"
+      }
+     ]
+    },
+    {
+     "text": "The Oort cloud, inferred from long-period comets arriving from all directions with aphelia of tens of thousands of astronomical units, is a roughly spherical reservoir emplaced by giant-planet scattering plus Galactic tides. No Oort cloud object has been observed in place; its existence and structure are dynamical inferences from comet orbital statistics.",
+     "claimIds": [
+      "C07"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "depater-lissauer-2e",
+       "locator": "ch. on Oort cloud inference"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "evidence",
+   "title": "Comets: activity and origin",
+   "bullets": [
+    {
+     "text": "A comet nucleus, kilometres across of ice and dust, is inert in the outer system; inside roughly 3 astronomical units solar heating sublimates water ice, releasing gas and dust into a coma. Solar radiation pressure pushes dust into a curved tail, while the solar wind shapes a straight ion tail pointing away from the Sun, not behind the direction of motion.",
+     "claimIds": [
+      "C08"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "depater-lissauer-2e",
+       "locator": "ch. on comet activity and tails"
+      }
+     ]
+    },
+    {
+     "text": "Short-period Jupiter-family comets, periods under 20 years, arrive mainly from the scattered disk via Centaur orbits, while Halley-type and long-period comets come from the Oort cloud. Orbital inclination distributions distinguish the sources: Jupiter-family comets hug the ecliptic, long-period comets arrive isotropically.",
+     "claimIds": [
+      "C05",
+      "C07"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "lissauer-depater-2019",
+       "locator": "ch. on hot classicals and scattered disk"
+      }
+     ]
+    },
+    {
+     "text": "Comet composition preserves outer-disk volatiles: water, carbon monoxide, carbon dioxide, and organics, with deuterium ratios varying between comets and sometimes matching Earth's oceans. That variation cautions against single-source claims for Earth's water; asteroids and comets both plausibly contributed. ",
+     "claimIds": [
+      "C08"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "depater-lissauer-2e",
+       "locator": "ch. on comet activity and tails"
+      }
+     ]
+    },
+    {
+     "text": "Activity can be driven by supervolatiles far from the Sun: carbon monoxide sublimation powers distant comets and Centaurs, and outbursts expose fresh ice. Dormant or extinct comets, mantled by dust, blur into asteroid-like objects, so classification by appearance alone misleads; dynamics and composition must be combined.",
+     "claimIds": [
+      "C08"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "depater-lissauer-2e",
+       "locator": "ch. on comet activity and tails"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "quantitative",
+   "title": "Reading distributions honestly",
+   "bullets": [
+    {
+     "text": "Orbital-element distributions are evidence only after selection correction: surveys detect large, bright, near, slow-moving objects preferentially, so raw catalogues overrepresent low-inclination, low-perihelion populations. Debiasing with survey simulators, injecting synthetic objects into detection pipelines, is standard practice for Kuiper belt and near-Earth populations.",
+     "claimIds": [
+      "C10"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "lissauer-depater-2019",
+       "locator": "ch. on survey selection effects and debiasing"
+      }
+     ]
+    },
+    {
+     "text": "Size-frequency distributions follow power laws with breaks: the Kuiper belt shows a break near 100 kilometres diameter, interpreted as the primordial planetesimal size from streaming-instability collapse, with collisional grinding shaping smaller sizes. Asteroid belt distributions similarly record collisional cascades over billions of years.",
+     "claimIds": [
+      "C09"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "lissauer-depater-2019",
+       "locator": "ch. on size-frequency distributions"
+      }
+     ]
+    },
+    {
+     "text": "Resonant populations quantify migration: the ratio of Plutinos to other Kuiper belt objects, and the cold classicals' survival, constrain how far and how smoothly Neptune migrated. Grainy migration, with Pluto-mass scatterers, fits some features better than perfectly smooth migration, a distinction population statistics can test.",
+     "claimIds": [
+      "C06"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "lissauer-depater-2019",
+       "locator": "ch. on Plutinos and Neptune migration"
+      }
+     ]
+    },
+    {
+     "text": "Near-Earth asteroid flux matters practically: surveys as of the early 2020s were largely complete for kilometre-scale objects, with none known on impact trajectories this century, while completeness falls steeply below about 140 metres. Hazard statements must specify size threshold and completeness, not claim blanket safety.",
+     "claimIds": [
+      "C10"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "lissauer-depater-2019",
+       "locator": "ch. on survey selection effects and debiasing"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "limits",
+   "title": "Inference limits",
+   "bullets": [
+    {
+     "text": "Oort cloud mass and structure estimates span orders of magnitude, from a few to tens of Earth masses, because they extrapolate from observed comet flux through uncertain fading, disruption, and Galactic tide models. Direct detection awaits either occultation surveys or a probe reaching thousands of astronomical units, neither available now.",
+     "claimIds": [
+      "C07"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "depater-lissauer-2e",
+       "locator": "ch. on Oort cloud inference"
+      }
+     ]
+    },
+    {
+     "text": "Interstellar objects such as 1I/'Oumuamua in 2017 and 2I/Borisov in 2019 show planetesimals are ejected from other systems too, but two objects cannot define a population. Their properties, Borisov comet-like, 'Oumuamua anomalous, caution against extrapolating Solar System small-body categories universally.",
+     "claimIds": [
+      "C10"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "lissauer-depater-2019",
+       "locator": "ch. on survey selection effects and debiasing"
+      }
+     ]
+    },
+    {
+     "text": "Compositional gradients in the belt are blurred by implantation during instability, so an asteroid's present orbit does not certify formation location. Isotopic reservoirs help, but assigning individual bodies to birthplaces remains probabilistic. Population-level patterns remain informative even when individual histories stay ambiguous.",
+     "claimIds": [
+      "C02"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "depater-lissauer-2e",
+       "locator": "ch. on asteroid spectral types"
+      }
+     ]
+    },
+    {
+     "text": "Survey debiasing depends on assumed albedo, size, and orbital distributions, creating circularity that careful simulators mitigate but not eliminate. Population conclusions should report sensitivity to those assumptions, especially for distant, faint reservoirs where detections number in the hundreds, not millions.",
+     "claimIds": [
+      "C10"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "lissauer-depater-2019",
+       "locator": "ch. on survey selection effects and debiasing"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "diagrams": [
+  {
+   "id": "d1",
+   "title": "Small-body reservoirs by semimajor axis and eccentricity",
+   "kind": "plot",
+   "spec": "Scatter spec: x semimajor axis 0.5-100 au (log), y eccentricity 0-1. Populations: main belt cluster 2.1-3.3 au low e, near-Earth high e low a, Trojans at 5.2 au, Plutinos at 39.4 au, cold classicals 42-47 au low e, scattered disk high e beyond 30 au; annotate Kirkwood gap locations.",
+   "alt": "Orbital-element space separates reservoirs sculpted by different planets and histories."
+  },
+  {
+   "id": "d2",
+   "title": "Kuiper belt inclination distributions: cold versus hot",
+   "kind": "plot",
+   "spec": "Histogram spec: x inclination 0-40 degrees, y debiased population density. Cold classical narrow peak under 5 degrees, hot classical broad distribution to 30 degrees; annotate detection-bias correction and note raw counts overrepresent low inclinations.",
+   "alt": "Cold classicals formed quietly; hot populations were excited during instability."
+  }
+ ],
+ "practice": {
+  "title": "Debias an inclination distribution",
+  "prompt": "Given: a survey detects Kuiper belt objects with probability p = exp(-i/12 degrees). True inclinations are uniform from 0 to 30 degrees. Detected sample: 370 objects below 5 degrees and 630 objects from 5 to 30 degrees. Bin-averaged detection probabilities are 0.82 below 5 degrees and 0.28 from 5 to 30 degrees. (a) Debias both counts by dividing by the bin-averaged probability. (b) Compute the corrected fraction below 5 degrees. (c) Compare with the raw fraction 0.37 and the true uniform fraction 5/30, about 0.17, and explain the direction of bias.",
+  "checker": {
+   "type": "numeric",
+   "expected": 0.17,
+   "tolerance": 0.02,
+   "unit": "debiased fraction below 5 degrees"
+  },
+  "rubric": [
+   "Counts debiased by inverse bin-averaged detection probability",
+   "Corrected fraction computed near 0.17",
+   "Corrected fraction compared with raw 0.37 and true uniform 0.17",
+   "Bias direction explained by ecliptic survey geometry"
+  ],
+  "solution": "(a) Debiased counts: 370/0.82, about 451 below 5 degrees; 630/0.28, about 2,250 from 5 to 30 degrees. (b) Corrected fraction below 5 degrees is about 451/2,701, roughly 0.17. (c) The raw fraction 0.37 overstates low-inclination objects because ecliptic surveys miss high-inclination bodies; inverse-probability weighting recovers the true uniform fraction 5/30, about 0.17, within rounding of the bin-averaged probabilities."
+ },
+ "cards": [
+  {
+   "id": "k1",
+   "front": "What are Kirkwood gaps?",
+   "back": "Nearly empty asteroid-belt resonances with Jupiter, such as 3:1, where eccentricity pumping removes asteroids.",
+   "claimIds": [
+    "C01"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "openstax-astronomy-2e",
+     "locator": "ch. on asteroid belt and Kirkwood gaps"
+    }
+   ]
+  },
+  {
+   "id": "k2",
+   "front": "How do asteroid spectral types grade with distance?",
+   "back": "Inner-belt S-types are silicate-rich; outer-belt C-types are carbonaceous and hydrated, mirroring the condensation gradient blurred by later mixing.",
+   "claimIds": [
+    "C02"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "openstax-astronomy-2e",
+     "locator": "ch. on asteroid spectral types"
+    }
+   ]
+  },
+  {
+   "id": "k3",
+   "front": "Where do near-Earth asteroids come from?",
+   "back": "Delivered from the main belt via resonances and Yarkovsky thermal drift.",
+   "claimIds": [
+    "C03"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "openstax-astronomy-2e",
+     "locator": "ch. on near-Earth asteroid delivery"
+    }
+   ]
+  },
+  {
+   "id": "k4",
+   "front": "What distinguishes cold classical Kuiper belt objects?",
+   "back": "Low inclinations under about 5 degrees and low eccentricities, likely formed in place quietly.",
+   "claimIds": [
+    "C04"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "openstax-astronomy-2e",
+     "locator": "ch. on cold classical Kuiper belt objects"
+    }
+   ]
+  },
+  {
+   "id": "k5",
+   "front": "What are Plutinos?",
+   "back": "Kuiper belt objects in 3:2 resonance with Neptune, captured during its outward migration.",
+   "claimIds": [
+    "C06"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "lissauer-depater-2019",
+     "locator": "ch. on Plutinos and Neptune migration"
+    }
+   ]
+  },
+  {
+   "id": "k6",
+   "front": "How is the Oort cloud known?",
+   "back": "Inferred from long-period comet orbits arriving isotropically with aphelia of tens of thousands of au; not observed in place.",
+   "claimIds": [
+    "C07"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "openstax-astronomy-2e",
+     "locator": "ch. on Oort cloud inference"
+    }
+   ]
+  },
+  {
+   "id": "k7",
+   "front": "Which way do comet tails point?",
+   "back": "Away from the Sun: dust tail curved by radiation pressure, ion tail straight along solar wind.",
+   "claimIds": [
+    "C08"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "openstax-astronomy-2e",
+     "locator": "ch. on comet activity and tails"
+    }
+   ]
+  },
+  {
+   "id": "k8",
+   "front": "Where do Jupiter-family comets originate?",
+   "back": "Mainly the scattered disk, via Centaur orbits, with low inclinations and periods under 20 years.",
+   "claimIds": [
+    "C05",
+    "C08"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "lissauer-depater-2019",
+     "locator": "ch. on hot classicals and scattered disk"
+    }
+   ]
+  },
+  {
+   "id": "k9",
+   "front": "What does the Kuiper belt size break near 100 km suggest?",
+   "back": "Primordial planetesimal size from streaming-instability collapse, with collisions shaping smaller sizes.",
+   "claimIds": [
+    "C09"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "lissauer-depater-2019",
+     "locator": "ch. on size-frequency distributions"
+    }
+   ]
+  },
+  {
+   "id": "k10",
+   "front": "Why must survey counts be debiased?",
+   "back": "Detection favours large, bright, near, low-inclination objects; raw counts misrepresent true distributions.",
+   "claimIds": [
+    "C10"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "lissauer-depater-2019",
+     "locator": "ch. on survey selection effects and debiasing"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "q1",
+   "question": "Kirkwood gaps in the asteroid belt occur at:",
+   "options": [
+    "Distances where no material condensed",
+    "Resonances with Jupiter that pump eccentricity",
+    "The snow line of the early disk",
+    "Orbits crossing Earth's path"
+   ],
+   "answerIndex": 1,
+   "explanation": "Resonant perturbations clear those semimajor axes.",
+   "claimIds": [
+    "C01"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "carroll-ostlie-2e",
+     "locator": "ch. on asteroid belt and Kirkwood gaps"
+    }
+   ]
+  },
+  {
+   "id": "q2",
+   "question": "Cold classical Kuiper belt objects are distinguished by:",
+   "options": [
+    "High inclinations and eccentricities throughout",
+    "Retrograde orbits around the Sun",
+    "Compositions of pure metal",
+    "Low inclinations and near-circular orbits"
+   ],
+   "answerIndex": 3,
+   "explanation": "They preserve quiet formation conditions.",
+   "claimIds": [
+    "C04"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "carroll-ostlie-2e",
+     "locator": "ch. on cold classical Kuiper belt objects"
+    }
+   ]
+  },
+  {
+   "id": "q3",
+   "question": "Plutinos record Neptune's history because resonance capture required:",
+   "options": [
+    "Neptune forming beyond 50 au",
+    "Outward Neptune migration",
+    "Pluto scattering Neptune inward",
+    "Jupiter crossing Neptune's orbit during instability"
+   ],
+   "answerIndex": 1,
+   "explanation": "Resonance sweeping during migration captured Plutinos.",
+   "claimIds": [
+    "C06"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "lissauer-depater-2019",
+     "locator": "ch. on Plutinos and Neptune migration"
+    }
+   ]
+  },
+  {
+   "id": "q4",
+   "question": "The Oort cloud's existence is inferred from:",
+   "options": [
+    "Direct imaging of its objects",
+    "Radar echoes from 10,000 au",
+    "Long-period comet orbital statistics",
+    "Spacecraft visits to its inner edge regions"
+   ],
+   "answerIndex": 2,
+   "explanation": "Isotropic comet arrivals imply a spherical reservoir.",
+   "claimIds": [
+    "C07"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "carroll-ostlie-2e",
+     "locator": "ch. on Oort cloud inference"
+    }
+   ]
+  },
+  {
+   "id": "q5",
+   "question": "A comet's ion tail points:",
+   "options": [
+    "Behind its direction of motion through space",
+    "Toward the nearest planet",
+    "Along its orbital path exactly",
+    "Away from the Sun"
+   ],
+   "answerIndex": 3,
+   "explanation": "Solar wind and radiation pressure shape tails anti-sunward.",
+   "claimIds": [
+    "C08"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "carroll-ostlie-2e",
+     "locator": "ch. on comet activity and tails"
+    }
+   ]
+  },
+  {
+   "id": "q6",
+   "question": "Jupiter-family comets differ from long-period comets in that they:",
+   "options": [
+    "Arrive from all inclinations isotropically",
+    "Hug the ecliptic with periods under 20 years",
+    "Originate in the Oort cloud",
+    "Never develop tails"
+   ],
+   "answerIndex": 1,
+   "explanation": "Scattered-disk origin gives low inclinations and short periods.",
+   "claimIds": [
+    "C08"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "carroll-ostlie-2e",
+     "locator": "ch. on comet activity and tails"
+    }
+   ]
+  },
+  {
+   "id": "q7",
+   "question": "Raw survey catalogues overrepresent which Kuiper belt objects?",
+   "options": [
+    "Small, distant, high-inclination ones beyond Neptune",
+    "Only resonant objects",
+    "Large, bright, near, low-inclination ones",
+    "Objects beyond 100 au"
+   ],
+   "answerIndex": 2,
+   "explanation": "Detection bias favours easy targets; debiasing is essential.",
+   "claimIds": [
+    "C10"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "lissauer-depater-2019",
+     "locator": "ch. on survey selection effects and debiasing"
+    }
+   ]
+  },
+  {
+   "id": "q8",
+   "question": "The asteroid belt's tiny total mass shows it is:",
+   "options": [
+    "A depleted leftover, not a failed planet's worth of material",
+    "A planet that exploded recently",
+    "Mostly hidden dark matter",
+    "Younger than the Kuiper belt"
+   ],
+   "answerIndex": 0,
+   "explanation": "Only a few times 10^-4 Earth masses remain after resonant depletion.",
+   "claimIds": [
+    "C01"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "carroll-ostlie-2e",
+     "locator": "ch. on asteroid belt and Kirkwood gaps"
+    }
+   ]
+  }
+ ],
+ "coverage": [
+  {
+   "claimId": "C01",
+   "cardIds": [
+    "k1"
+   ],
+   "quizIds": [
+    "q1",
+    "q8"
+   ]
+  },
+  {
+   "claimId": "C02",
+   "cardIds": [
+    "k2"
+   ],
+   "quizIds": []
+  },
+  {
+   "claimId": "C03",
+   "cardIds": [
+    "k3"
+   ],
+   "quizIds": []
+  },
+  {
+   "claimId": "C04",
+   "cardIds": [
+    "k4"
+   ],
+   "quizIds": [
+    "q2"
+   ]
+  },
+  {
+   "claimId": "C05",
+   "cardIds": [
+    "k8"
+   ],
+   "quizIds": []
+  },
+  {
+   "claimId": "C06",
+   "cardIds": [
+    "k5"
+   ],
+   "quizIds": [
+    "q3"
+   ]
+  },
+  {
+   "claimId": "C07",
+   "cardIds": [
+    "k6"
+   ],
+   "quizIds": [
+    "q4"
+   ]
+  },
+  {
+   "claimId": "C08",
+   "cardIds": [
+    "k7",
+    "k8"
+   ],
+   "quizIds": [
+    "q5",
+    "q6"
+   ]
+  },
+  {
+   "claimId": "C09",
+   "cardIds": [
+    "k9"
+   ],
+   "quizIds": []
+  },
+  {
+   "claimId": "C10",
+   "cardIds": [
+    "k10"
+   ],
+   "quizIds": [
+    "q7"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "sourceId": "depater-lissauer-2e",
+   "note": "Planetary interiors, surfaces, and small-body background"
+  },
+  {
+   "sourceId": "lissauer-depater-2019",
+   "note": "Advanced planetary-science treatment; supports post-2015 mission and dynamics results cited here"
+  },
+  {
+   "sourceId": "openstax-astronomy-2e",
+   "note": "Introductory Solar System background and basic quantities"
+  },
+  {
+   "sourceId": "carroll-ostlie-2e",
+   "note": "General astrophysics background for definitions and order-of-magnitude checks"
+  }
+ ],
+ "datedFacts": [
+  {
+   "fact": "Surveys were largely complete for kilometre-scale near-Earth asteroids, with none known on impact trajectories this century; completeness falls steeply below about 140 metres",
+   "asOf": "2022",
+   "sourceId": "openstax-astronomy-2e"
+  },
+  {
+   "fact": "Two interstellar objects, 1I/'Oumuamua in 2017 and 2I/Borisov in 2019, had been observed",
+   "asOf": "2019",
+   "sourceId": "lissauer-depater-2019"
+  }
+ ],
+ "code": {
+  "language": "python",
+  "title": "Orbital-element distribution from a synthetic catalogue subset",
+  "code": "import math, random\nrandom.seed(24)\n# Synthetic debiasing demo: true inclinations uniform 0-30 deg,\n# detection probability falls with inclination (ecliptic surveys).\ndetected = []\nfor _ in range(20000):\n    inc = random.uniform(0, 30)\n    p_detect = math.exp(-inc / 12.0)\n    if random.random() < p_detect:\n        detected.append(inc)\nraw_low = sum(1 for i in detected if i < 5) / len(detected)\n# Debias: weight each detection by 1/p_detect\nw_low = sum(math.exp(i/12.0) for i in detected if i < 5)\nw_all = sum(math.exp(i/12.0) for i in detected)\nprint(f'Detected objects: {len(detected)}')\nprint(f'Raw fraction with inclination < 5 deg: {raw_low:.2f}')\nprint(f'Debiased fraction < 5 deg: {w_low/w_all:.2f} (true value 0.17)')",
+  "explanation": "Simulates ecliptic-survey detection bias against high inclinations and shows inverse-probability debiasing recovering the true fraction."
+ }
+}
