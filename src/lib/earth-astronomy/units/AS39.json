@@ -1,0 +1,751 @@
+{
+ "id": "AS39",
+ "slug": "stellar-interiors-hydrostatic-equilibrium-eos",
+ "title": "Stellar interiors I: hydrostatic equilibrium, equations of state",
+ "half": "astronomy",
+ "sectionId": "astronomy-d",
+ "sectionTitle": "Stars & stellar evolution",
+ "prereqs": [
+  "AS37"
+ ],
+ "accelerated": true,
+ "hours": 4.0,
+ "question": "What holds a star up against its own gravity, and how do pressure, density and temperature arrange themselves inside?",
+ "summary": "Hydrostatic equilibrium balances the pressure gradient against gravity at every layer, and an equation of state linking pressure, density, temperature and composition closes the structure equations. Polytropes capture the scaling; real stars add ionisation, radiation pressure and degeneracy where conditions demand.",
+ "entry": {
+  "invitation": "A star is a controlled collapse that never finishes: gravity squeezes inward, pressure pushes outward, and the balance sets everything else.",
+  "whyItMatters": "These two ingredients, hydrostatic equilibrium and the equation of state, determine central temperature and density, hence fusion rates, lifetimes and evolution. Every later unit on interiors assumes them.",
+  "shortAnswer": "Consider a thin shell inside a star. Gravity pulls it inward with force per unit volume: density (rho, mass per unit volume) times G times enclosed mass over radius squared. Pressure below exceeds pressure above, and that difference pushes outward. Balance gives the hydrostatic equation: dP/dr equals minus G m rho over r squared. Mass continuity, dm/dr equals four pi r squared rho, tracks enclosed mass. Two equations, three unknowns, pressure, density and enclosed mass as functions of radius, so a third relation is needed: the equation of state. For most stellar interiors an ideal gas suffices, pressure equals rho k T divided by (mean molecular weight, the average particle mass in hydrogen-atom units, times the hydrogen-atom mass), with radiation pressure, a T to the fourth over three, added where temperature is high. Where density is extreme, electron degeneracy pressure, from the quantum rule that electrons cannot share a state, depends mainly on density, not temperature, changing the star's response to heating entirely. If pressure scales as a power of density, a polytrope, the structure reduces to the Lane–Emden equation and yields scalings such as central pressure proportional to G M squared over R to the fourth. The Sun's centre reaches about 2.5×10¹⁶ pascals and 1.5×10⁷ kelvin at 150 grams per cubic centimetre.",
+  "canSay": [
+   "Hydrostatic equilibrium: pressure gradient balances gravity layer by layer.",
+   "The equation of state closes the system; ideal gas plus radiation pressure covers most interiors.",
+   "Central pressure scales as G M²/R⁴; the Sun's centre is near 2.5×10¹⁶ Pa.",
+   "Degeneracy pressure depends on density, not temperature, with major evolutionary consequences."
+  ],
+  "shouldNotClaim": [
+   "That stars are supported by fusion pressure directly; fusion replaces radiated energy, pressure holds the star up.",
+   "That ideal-gas behaviour holds everywhere; ionisation zones, radiation pressure and degeneracy all depart from it.",
+   "That a polytrope is a real star rather than a scaling model with a chosen index."
+  ],
+  "whereThisLands": "Gravity versus pressure gradient, closed by an equation of state, is the mechanical skeleton of every star; energy generation and transport then decide how it shines and evolves."
+ },
+ "claims": [
+  {
+   "id": "C01",
+   "claim": "Hydrostatic equilibrium dP/dr = −Gmρ/r² balances pressure gradient against gravity in each shell."
+  },
+  {
+   "id": "C02",
+   "claim": "Mass continuity dm/dr = 4πr²ρ plus an equation of state close the mechanical structure equations."
+  },
+  {
+   "id": "C03",
+   "claim": "Ideal-gas pressure P = ρkT/(μm_H) dominates most interiors, with μ set by composition and ionisation."
+  },
+  {
+   "id": "C04",
+   "claim": "Radiation pressure P = aT⁴/3 grows relative to gas pressure in massive, luminous stars."
+  },
+  {
+   "id": "C05",
+   "claim": "Central pressure scales as GM²/R⁴ and central temperature roughly as μM/R for ideal-gas stars."
+  },
+  {
+   "id": "C06",
+   "claim": "Polytropes P = Kρ¹⁺¹ᐟⁿ reduce structure to the Lane–Emden equation with index-dependent constants."
+  },
+  {
+   "id": "C07",
+   "claim": "Electron degeneracy pressure depends mainly on density, P ∝ ρ⁵ᐟ³ non-relativistically, not temperature."
+  },
+  {
+   "id": "C08",
+   "claim": "Partial ionisation zones lower the adiabatic gradient and drive convection and pulsation in envelopes."
+  },
+  {
+   "id": "C09",
+   "claim": "The Sun's centre is near 1.5×10⁷ K, 150 g/cm³ and 2.5×10¹⁶ Pa, constrained by helioseismology and neutrinos."
+  },
+  {
+   "id": "C10",
+   "claim": "Thermal timescale arguments show stars adjust quasi-statically: dynamical time is minutes to hours, evolution far slower."
+  }
+ ],
+ "sections": [
+  {
+   "id": "mechanism",
+   "title": "The balance equation",
+   "bullets": [
+    {
+     "text": "Hydrostatic equilibrium states that the pressure gradient equals minus density times local gravity: dP over dr equals minus G m rho over r squared, where m is mass enclosed within radius r. Pressure must increase inward steeply enough that each shell's weight is carried by the pressure difference across it.",
+     "claimIds": [
+      "C01"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "kippenhahn-stellar-2e",
+       "locator": "ch. on hydrostatic equilibrium"
+      }
+     ]
+    },
+    {
+     "text": "Mass continuity, dm over dr equals four pi r squared rho, builds enclosed mass shell by shell. Together the two equations relate pressure, density and mass profiles, but three unknown functions need a third relation, supplied by the equation of state and, for full models, energy generation and transport.",
+     "claimIds": [
+      "C02"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "carroll-ostlie-2e",
+       "locator": "ch. on stellar structure equations"
+      }
+     ]
+    },
+    {
+     "text": "Order-of-magnitude integration gives central pressure of order G M squared over R to the fourth. For the Sun that scale is about 10¹⁵ pascals; the true central value near 2.5×10¹⁶ pascals is larger because density is strongly concentrated toward the centre rather than uniform.",
+     "claimIds": [
+      "C05"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "kippenhahn-stellar-2e",
+       "locator": "ch. on central conditions and homology scalings"
+      }
+     ]
+    },
+    {
+     "text": "The dynamical time, roughly one over the square root of G times mean density, is about half an hour for the Sun. Because evolution proceeds on thermal and nuclear timescales of millions to billions of years, stars pass through a sequence of near-equilibrium states, justifying the static equations.",
+     "claimIds": [
+      "C10"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "ryden-peterson",
+       "locator": "ch. on virial theorem and stellar timescales"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "evidence",
+   "title": "Equations of state",
+   "bullets": [
+    {
+     "text": "For fully ionised ideal gas, pressure equals rho k T divided by mu m sub H, where mu, the mean molecular weight, is about 0.6 for solar composition. Higher mu means fewer particles per unit mass, so a hotter or denser interior is needed for the same pressure support.",
+     "claimIds": [
+      "C03"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "kippenhahn-stellar-2e",
+       "locator": "ch. on equation of state of stellar interiors"
+      }
+     ]
+    },
+    {
+     "text": "Radiation pressure, a T to the fourth over three with a the radiation constant, is negligible in the Sun's centre, under a tenth of a percent of gas pressure. In stars above roughly 30 solar masses it becomes comparable, softening the equation of state and helping drive instability and mass loss.",
+     "claimIds": [
+      "C04"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "kippenhahn-stellar-2e",
+       "locator": "ch. on radiation pressure in stellar interiors"
+      }
+     ]
+    },
+    {
+     "text": "Electron degeneracy pressure arises from the Pauli exclusion principle: compressing electrons forces them into higher momentum states regardless of temperature. Non-relativistically it scales as density to the five-thirds power, supporting white dwarfs and the helium cores of red giants without any temperature dependence to first order.",
+     "claimIds": [
+      "C07"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "carroll-ostlie-2e",
+       "locator": "ch. on electron degeneracy and equations of state"
+      }
+     ]
+    },
+    {
+     "text": "Partial ionisation, notably hydrogen and helium zones in envelopes at roughly 10⁴ to 10⁵ kelvin, soaks energy into freeing electrons rather than raising pressure. The adiabatic gradient drops, convection sets in, and in pulsating variables these zones act as the valve driving oscillation.",
+     "claimIds": [
+      "C08"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "kippenhahn-stellar-2e",
+       "locator": "ch. on partial ionisation zones and adiabatic gradient"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "quantitative",
+   "title": "Polytropes and scaling laws",
+   "bullets": [
+    {
+     "text": "A polytrope assumes pressure equals K times density to the power one plus one over n. Substituting into hydrostatic equilibrium and continuity gives the Lane–Emden equation for a dimensionless density profile, solved once per index n; n equals 1.5 describes convective or degenerate configurations, n equals 3 a radiative, Eddington-style model.",
+     "claimIds": [
+      "C06"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "kippenhahn-stellar-2e",
+       "locator": "ch. on polytropes and the Lane–Emden equation"
+      }
+     ]
+    },
+    {
+     "text": "Polytropic scalings expose the skeleton of stellar structure: radius and central density follow from mass, K and n alone. For n equals 3, mass is fixed by K independent of central density, the mathematical seed of the Chandrasekhar mass when K is set by relativistic degeneracy.",
+     "claimIds": [
+      "C06"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "kippenhahn-stellar-2e",
+       "locator": "ch. on polytropes and the Lane–Emden equation"
+      }
+     ]
+    },
+    {
+     "text": "Combining hydrostatic balance with ideal gas gives central temperature scaling as mu M over R, times constants of order unity. The Sun's 1.5×10⁷ kelvin follows from its mass and radius to within factors set by structure; more massive main-sequence stars run hotter centres, igniting temperature-sensitive fusion cycles.",
+     "claimIds": [
+      "C05"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "carroll-ostlie-2e",
+       "locator": "ch. on central conditions and homology scalings"
+      }
+     ]
+    },
+    {
+     "text": "The virial theorem ties total thermal energy to gravitational potential energy: for an ideal-gas star, twice the thermal energy plus potential energy equals zero. Contracting therefore heats the interior even while radiating, the counterintuitive engine of pre-main-sequence evolution and red-giant core contraction.",
+     "claimIds": [
+      "C10"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "ryden-peterson",
+       "locator": "ch. on virial theorem and stellar timescales"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "limits",
+   "title": "Evidence and limits",
+   "bullets": [
+    {
+     "text": "Helioseismology measures solar oscillation frequencies that depend on sound speed through the interior, pinning density and temperature profiles to fractions of a percent over much of the Sun. The agreement with hydrostatic models using measured composition is a direct test, not an assumption, of the structure equations.",
+     "claimIds": [
+      "C09"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "carroll-ostlie-2e",
+       "locator": "ch. on solar interior model, helioseismology and neutrinos"
+      }
+     ]
+    },
+    {
+     "text": "Solar neutrinos escape the core directly and their measured fluxes confirm central temperature near 1.57×10⁷ kelvin, because the boron-8 neutrino flux scales roughly as temperature to the twentieth power. A few percent error in central temperature would change that flux by factors, so the constraint is severe.",
+     "claimIds": [
+      "C09"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "ryden-peterson",
+       "locator": "ch. on solar interior model, helioseismology and neutrinos"
+      }
+     ]
+    },
+    {
+     "text": "Rotation, magnetic fields and tides perturb spherical hydrostatic balance: rapid rotators are oblate, with equatorial gravity reduced by centrifugal acceleration, and strong fields add magnetic pressure. For most stars these are corrections; for massive fast rotators and magnetars they reshape structure and evolution.",
+     "claimIds": [
+      "C01"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "kippenhahn-stellar-2e",
+       "locator": "ch. on hydrostatic equilibrium"
+      }
+     ]
+    },
+    {
+     "text": "Real equations of state include Coulomb interactions, pressure ionisation and, at extreme density, neutron degeneracy and nuclear forces. Each regime changes the adiabatic index, and where it falls below four-thirds the configuration is dynamically unstable, the trigger for collapse in evolved cores.",
+     "claimIds": [
+      "C07"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "kippenhahn-stellar-2e",
+       "locator": "ch. on electron degeneracy and equations of state"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "diagrams": [
+  {
+   "id": "d1",
+   "title": "Solar interior profiles",
+   "kind": "profile",
+   "spec": "Computed plot: x-axis radius 0–1 R☉; twin series on logarithmic axes: density from 150 g/cm³ at centre to 2×10⁻⁷ g/cm³ at photosphere, temperature from 1.57×10⁷ K to 5,772 K, pressure from 2.5×10¹⁶ Pa downward. Use standard-model-like tabulated anchor points (r/R, T, rho): (0,1.57e7,150),(0.25,7e6,20),(0.5,3.4e6,1.5),(0.71,2.2e6,0.2),(0.9,5e5,0.005),(1,5772,2e-7); interpolate smoothly, log y-axes labelled with units.",
+   "alt": "Density, temperature and pressure all plunge outward; most mass sits in the inner half by radius."
+  },
+  {
+   "id": "d2",
+   "title": "Lane–Emden polytrope profiles",
+   "kind": "profile",
+   "spec": "Computed plot: x-axis dimensionless radius ξ 0–7; y-axis θ(ξ), density proportional to θⁿ, 0–1. Series for n=0 (analytic parabola to ξ=√6), n=1 (sin ξ/ξ to ξ=π), n=1.5 (first zero ξ≈3.65), n=3 (first zero ξ≈6.90), integrated from Lane–Emden equation with θ(0)=1, θ′(0)=0. Mark first zeros.",
+   "alt": "Higher polytropic index means stronger central concentration and larger dimensionless radius."
+  }
+ ],
+ "practice": {
+  "title": "Uniform-density central pressure",
+  "prompt": "Model the Sun (M = 1.9885×10³⁰ kg, R = 6.957×10⁸ m, G = 6.674×10⁻¹¹ SI) as a uniform-density sphere in hydrostatic equilibrium, for which P_c = 3GM²/(8πR⁴). Compute P_c in pascals. In your solution, compare with the standard-model value 2.5×10¹⁶ Pa and explain the difference.",
+  "checker": {
+   "type": "numeric",
+   "expected": 134000000000000.0,
+   "tolerance": 10000000000000.0,
+   "unit": "Pa"
+  },
+  "rubric": [
+   "Formula applied with consistent SI units",
+   "Result near 1.3×10¹⁴ Pa",
+   "Comparison notes true value is about 200× larger",
+   "Difference attributed to central density concentration"
+  ],
+  "solution": "P_c = 3 × 6.674×10⁻¹¹ × (1.9885×10³⁰)² / (8π × (6.957×10⁸)⁴) ≈ 1.34×10¹⁴ Pa. The standard solar model gives about 2.5×10¹⁶ Pa, roughly 200 times larger, because real density is strongly concentrated: central density near 150 g/cm³ versus mean density 1.41 g/cm³. The scaling GM²/R⁴ is right; the dimensionless structure constant depends on the density profile, which polytropes quantify."
+ },
+ "cards": [
+  {
+   "id": "k1",
+   "front": "State hydrostatic equilibrium in words and symbols.",
+   "back": "Pressure gradient balances gravity: dP/dr = −Gmρ/r² in each shell.",
+   "claimIds": [
+    "C01"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "kippenhahn-stellar-2e",
+     "locator": "ch. on hydrostatic equilibrium"
+    }
+   ]
+  },
+  {
+   "id": "k2",
+   "front": "What closes the mechanical structure equations?",
+   "back": "An equation of state P(ρ, T, composition), alongside hydrostatic equilibrium and mass continuity.",
+   "claimIds": [
+    "C02"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "carroll-ostlie-2e",
+     "locator": "ch. on stellar structure equations"
+    }
+   ]
+  },
+  {
+   "id": "k3",
+   "front": "Ideal-gas pressure in a stellar interior is what?",
+   "back": "P = ρkT/(μm_H), with μ ≈ 0.6 for fully ionised solar composition.",
+   "claimIds": [
+    "C03"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "ryden-peterson",
+     "locator": "ch. on equation of state of stellar interiors"
+    }
+   ]
+  },
+  {
+   "id": "k4",
+   "front": "When does radiation pressure matter?",
+   "back": "In massive luminous stars; P = aT⁴/3 becomes comparable to gas pressure above roughly 30 M☉.",
+   "claimIds": [
+    "C04"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "kippenhahn-stellar-2e",
+     "locator": "ch. on radiation pressure in stellar interiors"
+    }
+   ]
+  },
+  {
+   "id": "k5",
+   "front": "Central pressure and temperature scale how?",
+   "back": "P_c ∝ GM²/R⁴ and T_c roughly ∝ μM/R for ideal-gas stars.",
+   "claimIds": [
+    "C05"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "carroll-ostlie-2e",
+     "locator": "ch. on central conditions and homology scalings"
+    }
+   ]
+  },
+  {
+   "id": "k6",
+   "front": "What is a polytrope?",
+   "back": "A model with P = Kρ¹⁺¹ᐟⁿ, reducing structure to the Lane–Emden equation.",
+   "claimIds": [
+    "C06"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "ryden-peterson",
+     "locator": "ch. on polytropes and the Lane–Emden equation"
+    }
+   ]
+  },
+  {
+   "id": "k7",
+   "front": "Degeneracy pressure depends mainly on what?",
+   "back": "Density, not temperature: P ∝ ρ⁵ᐟ³ non-relativistically for electrons.",
+   "claimIds": [
+    "C07"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "kippenhahn-stellar-2e",
+     "locator": "ch. on electron degeneracy and equations of state"
+    }
+   ]
+  },
+  {
+   "id": "k8",
+   "front": "What do partial ionisation zones do?",
+   "back": "Lower the adiabatic gradient, driving convection and pulsation in envelopes.",
+   "claimIds": [
+    "C08"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "carroll-ostlie-2e",
+     "locator": "ch. on partial ionisation zones and adiabatic gradient"
+    }
+   ]
+  },
+  {
+   "id": "k9",
+   "front": "Solar centre conditions, approximately?",
+   "back": "T ≈ 1.5×10⁷ K, ρ ≈ 150 g/cm³, P ≈ 2.5×10¹⁶ Pa.",
+   "claimIds": [
+    "C09"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "ryden-peterson",
+     "locator": "ch. on solar interior model, helioseismology and neutrinos"
+    }
+   ]
+  },
+  {
+   "id": "k10",
+   "front": "Why can static equations describe evolving stars?",
+   "back": "Dynamical time is minutes to hours; evolution is far slower, so stars pass through equilibria.",
+   "claimIds": [
+    "C10"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "kippenhahn-stellar-2e",
+     "locator": "ch. on virial theorem and stellar timescales"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "q1",
+   "question": "Hydrostatic equilibrium requires the pressure gradient to:",
+   "options": [
+    "Point outward with increasing radius",
+    "Vanish throughout the stellar interior",
+    "Equal gravity's pull on each shell",
+    "Match the radiative flux gradient"
+   ],
+   "answerIndex": 2,
+   "explanation": "dP/dr = −Gmρ/r²: inward-increasing pressure carries each shell's weight.",
+   "claimIds": [
+    "C01"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "kippenhahn-stellar-2e",
+     "locator": "ch. on hydrostatic equilibrium"
+    }
+   ]
+  },
+  {
+   "id": "q2",
+   "question": "Doubling a star's mass at fixed radius multiplies central pressure scale by:",
+   "options": [
+    "Two, from the linear mass dependence",
+    "Sixteen, from the radius exponent",
+    "Eight, from the volume dependence",
+    "Four, from the mass-squared scaling"
+   ],
+   "answerIndex": 3,
+   "explanation": "P_c ∝ GM²/R⁴, so doubling M quadruples the pressure scale.",
+   "claimIds": [
+    "C05"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "carroll-ostlie-2e",
+     "locator": "ch. on central conditions and homology scalings"
+    }
+   ]
+  },
+  {
+   "id": "q3",
+   "question": "Degeneracy pressure differs from gas pressure chiefly because it:",
+   "options": [
+    "Depends on temperature rather than density",
+    "Depends on density rather than temperature",
+    "Requires ongoing fusion to sustain it",
+    "Acts only in stellar surface layers"
+   ],
+   "answerIndex": 1,
+   "explanation": "Pauli exclusion makes pressure a function of density to first order, independent of temperature.",
+   "claimIds": [
+    "C07"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "ryden-peterson",
+     "locator": "ch. on electron degeneracy and equations of state"
+    }
+   ]
+  },
+  {
+   "id": "q4",
+   "question": "Radiation pressure becomes structurally important in:",
+   "options": [
+    "Cool low-mass main-sequence dwarfs",
+    "Old white dwarfs cooling in isolation",
+    "Massive luminous stars with hot interiors",
+    "Planetary nebulae expanding into interstellar space"
+   ],
+   "answerIndex": 2,
+   "explanation": "P_rad = aT⁴/3 rivals gas pressure only at the high temperatures of massive stars.",
+   "claimIds": [
+    "C04"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "kippenhahn-stellar-2e",
+     "locator": "ch. on radiation pressure in stellar interiors"
+    }
+   ]
+  },
+  {
+   "id": "q5",
+   "question": "For an n = 3 polytrope, the notable structural result is:",
+   "options": [
+    "Mass fixed by K, independent of central density",
+    "Radius fixed regardless of total mass",
+    "Density uniform from centre to surface",
+    "Temperature constant throughout the star"
+   ],
+   "answerIndex": 0,
+   "explanation": "n = 3 gives mass set by K alone, the seed of the Chandrasekhar-mass argument.",
+   "claimIds": [
+    "C06"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "carroll-ostlie-2e",
+     "locator": "ch. on polytropes and the Lane–Emden equation"
+    }
+   ]
+  },
+  {
+   "id": "q6",
+   "question": "The virial theorem implies a contracting ideal-gas star:",
+   "options": [
+    "Cools as it radiates energy away",
+    "Heats internally while radiating",
+    "Keeps exactly constant temperature",
+    "Expands once fusion ignites fully"
+   ],
+   "answerIndex": 1,
+   "explanation": "Half the released gravitational energy heats the gas; half is radiated.",
+   "claimIds": [
+    "C10"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "ryden-peterson",
+     "locator": "ch. on virial theorem and stellar timescales"
+    }
+   ]
+  },
+  {
+   "id": "q7",
+   "question": "Solar neutrinos constrain central temperature strongly because flux scales as:",
+   "options": [
+    "Temperature to roughly the first power",
+    "Temperature squared, a mild dependence",
+    "Inverse temperature, falling as it rises",
+    "Temperature to about the twentieth power"
+   ],
+   "answerIndex": 3,
+   "explanation": "Boron-8 neutrino production is extremely temperature-sensitive, near T²⁰.",
+   "claimIds": [
+    "C09"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "kippenhahn-stellar-2e",
+     "locator": "ch. on solar interior model, helioseismology and neutrinos"
+    }
+   ]
+  },
+  {
+   "id": "q8",
+   "question": "Where the adiabatic index falls below four-thirds, a configuration is:",
+   "options": [
+    "Dynamically unstable to collapse",
+    "Guaranteed to pulsate stably",
+    "Supported entirely by rotation",
+    "In exact thermal equilibrium"
+   ],
+   "answerIndex": 0,
+   "explanation": "γ < 4/3 means pressure cannot respond fast enough to compression; collapse follows.",
+   "claimIds": [
+    "C07"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "carroll-ostlie-2e",
+     "locator": "ch. on electron degeneracy and equations of state"
+    }
+   ]
+  }
+ ],
+ "coverage": [
+  {
+   "claimId": "C01",
+   "cardIds": [
+    "k1"
+   ],
+   "quizIds": [
+    "q1"
+   ]
+  },
+  {
+   "claimId": "C02",
+   "cardIds": [
+    "k2"
+   ],
+   "quizIds": []
+  },
+  {
+   "claimId": "C03",
+   "cardIds": [
+    "k3"
+   ],
+   "quizIds": []
+  },
+  {
+   "claimId": "C04",
+   "cardIds": [
+    "k4"
+   ],
+   "quizIds": [
+    "q4"
+   ]
+  },
+  {
+   "claimId": "C05",
+   "cardIds": [
+    "k5"
+   ],
+   "quizIds": [
+    "q2"
+   ]
+  },
+  {
+   "claimId": "C06",
+   "cardIds": [
+    "k6"
+   ],
+   "quizIds": [
+    "q5"
+   ]
+  },
+  {
+   "claimId": "C07",
+   "cardIds": [
+    "k7"
+   ],
+   "quizIds": [
+    "q3",
+    "q8"
+   ]
+  },
+  {
+   "claimId": "C08",
+   "cardIds": [
+    "k8"
+   ],
+   "quizIds": []
+  },
+  {
+   "claimId": "C09",
+   "cardIds": [
+    "k9"
+   ],
+   "quizIds": [
+    "q7"
+   ]
+  },
+  {
+   "claimId": "C10",
+   "cardIds": [
+    "k10"
+   ],
+   "quizIds": [
+    "q6"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "sourceId": "kippenhahn-stellar-2e",
+   "note": "Deep-tier treatment of interiors, energy generation and evolution."
+  },
+  {
+   "sourceId": "carroll-ostlie-2e",
+   "note": "Undergraduate depth and structure reference for stellar physics."
+  },
+  {
+   "sourceId": "ryden-peterson",
+   "note": "Independent clarity cross-check at comparable depth."
+  }
+ ],
+ "datedFacts": [
+  {
+   "fact": "Standard solar-model centre near 1.57×10⁷ K, 150 g/cm³ and 2.5×10¹⁶ Pa, as summarised in Carroll & Ostlie 2e",
+   "asOf": "2017",
+   "sourceId": "carroll-ostlie-2e"
+  }
+ ],
+ "code": {
+  "language": "python",
+  "title": "Lane–Emden integration for n = 1.5 and n = 3",
+  "code": "import math\ndef lane_emden(n, dxi=0.001):\n    # theta'' + (2/xi) theta' + theta^n = 0 ; start near centre with series\n    xi=dxi; theta=1.0-xi*xi/6.0; dtheta=-xi/3.0\n    while theta>0 and xi<50:\n        d2=-(2.0/xi)*dtheta-max(theta,0.0)**n\n        dtheta+=d2*dxi; theta+=dtheta*dxi; xi+=dxi\n    return xi, -xi*xi*dtheta  # first zero, mass constant -xi^2 theta'\nfor n in (0.0,1.0,1.5,3.0):\n    xi1,mc=lane_emden(n)\n    print(f'n={n:3.1f}  first zero xi1={xi1:.3f}  -xi^2 theta\\'(xi1)={mc:.3f}')\nprint('Analytic checks: n=0 xi1=2.449, n=1 xi1=3.142')",
+  "explanation": "A simple explicit integration of the Lane–Emden equation, started with the central series expansion to avoid the singular point. First zeros match analytic values for n = 0 and 1, validating the integrator; n = 1.5 and 3 give the constants used in convective-star and radiative-star scalings."
+ }
+}

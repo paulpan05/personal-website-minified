@@ -1,0 +1,772 @@
+{
+ "id": "AS72",
+ "slug": "agn-unified-model-accretion-jets-lobes",
+ "title": "AGN I: unified model, accretion power, jets/lobes",
+ "half": "astronomy",
+ "sectionId": "astronomy-g",
+ "sectionTitle": "G Galaxies & extragalactic",
+ "prereqs": [
+  "AS55",
+  "AS69"
+ ],
+ "accelerated": true,
+ "hours": 3.5,
+ "question": "How does accretion onto a supermassive black hole power quasars and jets, and why do they look so different?",
+ "summary": "Active galactic nuclei are accretion-powered: gas falling toward a supermassive black hole converts gravitational energy to radiation with efficiency up to tens of percent, while orientation and obscuration unify apparently different types. Jets carry comparable power in relativistic plasma to lobes hundreds of kiloparsecs away.",
+ "entry": {
+  "invitation": "Some galaxy centres outshine all their stars combined, powered by gas falling onto a supermassive black hole.",
+  "whyItMatters": "Active nuclei test accretion physics at extreme luminosity, illuminate black hole growth across cosmic time, and inject energy that shapes their host galaxies. The unified model explains their variety largely by viewing angle and obscuration.",
+  "shortAnswer": "An active galactic nucleus shines because gas spiralling through an accretion disk converts gravitational potential energy to radiation with efficiency near six percent for a non-spinning black hole, about ten percent in typical estimates, and up to forty-two percent for maximal spin, far above nuclear fusion's 0.7 percent. Luminosity is gauged against the Eddington limit, about 1.26×10³⁸ erg per second per solar mass, where radiation pressure on electrons balances gravity; the most luminous quasars shine near that limit for black holes of billions of solar masses, while lower-luminosity active nuclei in nearby galaxies are called Seyferts. The unified model holds that a dusty torus obscures the broad-line region, fast gas near the black hole producing broad emission lines, and the central continuum when viewed edge-on, producing narrow-line Type 2 spectra, while face-on views show broad lines and, if a relativistic jet points at us, blazar variability and beamed emission. Jets launched near the black hole carry power comparable to the radiative output in radio-loud systems, inflating lobes hundreds of kiloparsecs across whose synchrotron emission, radiation from relativistic electrons spiralling in magnetic fields, records the time-integrated energy. Radio-loud and radio-quiet division, accretion-state changes and obscuration evolution mark where the simple orientation picture needs supplementing.",
+  "canSay": [
+   "Accretion efficiency ~6-42% (about 10% typical), far above fusion's 0.7%.",
+   "Eddington ratio gauges luminosity against 1.26×10³⁸ erg/s per solar mass.",
+   "Orientation plus dusty torus unifies Type 1/Type 2 and blazar appearances.",
+   "Jets and lobes carry time-integrated power comparable to radiation in radio-loud systems."
+  ],
+  "shouldNotClaim": [
+   "That Type 1 and Type 2 are different engines; orientation and obscuration explain much of the difference.",
+   "That all AGN have powerful jets; most are radio-quiet.",
+   "That Eddington is a hard ceiling never exceeded; brief super-Eddington phases are inferred."
+  ],
+  "whereThisLands": "One accretion engine, viewed at different angles and fuelled at different rates, produces the AGN family and its jets."
+ },
+ "claims": [
+  {
+   "id": "C01",
+   "claim": "Accretion efficiency η≈0.057 (Schwarzschild) to ≈0.42 (maximal Kerr spin), ~0.1 typical, versus 0.007 for fusion; the disk ultraviolet bump and corona X-ray power law are its spectral signatures."
+  },
+  {
+   "id": "C02",
+   "claim": "Eddington luminosity L_Edd=1.26×10³⁸ (M/M☉) erg/s for electron scattering in hydrogen; Eddington ratio orders AGN states."
+  },
+  {
+   "id": "C03",
+   "claim": "Unified model: dusty torus obscures broad-line region edge-on (Type 2), face-on shows Type 1; some low-luminosity Type 2 nuclei may genuinely lack a broad-line region."
+  },
+  {
+   "id": "C04",
+   "claim": "Broad lines (thousands km/s) come from sub-pc gas; narrow lines from larger narrow-line region."
+  },
+  {
+   "id": "C05",
+   "claim": "Blazars are jets pointed near line of sight; relativistic beaming boosts and varies emission."
+  },
+  {
+   "id": "C06",
+   "claim": "Radio lobes store time-integrated jet energy; synchrotron plus inverse-Compton estimates give jet power, with equipartition and proton-content uncertainty."
+  },
+  {
+   "id": "C07",
+   "claim": "Radio-loud fraction ~10% of AGN; jet production likely depends on spin, magnetic flux and accretion state."
+  },
+  {
+   "id": "C08",
+   "claim": "Quasar luminosity function peaks at z~2-3; duty cycle and obscured growth connect luminous phases to relic black hole mass, and triggering is luminosity-dependent, mergers for the most luminous quasars, secular fueling for most Seyferts."
+  },
+  {
+   "id": "C09",
+   "claim": "Changing-look AGN show type transitions on year timescales, challenging static torus picture."
+  },
+  {
+   "id": "C10",
+   "claim": "Black hole mass from broad-line virial estimates carries ~0.3-0.5 dex systematic uncertainty."
+  }
+ ],
+ "sections": [
+  {
+   "id": "mechanism",
+   "title": "Accretion power",
+   "bullets": [
+    {
+     "text": "Gas with angular momentum cannot fall straight in; it forms an accretion disk where viscosity, effectively magnetic turbulence, transports angular momentum outward and mass inward, dissipating gravitational energy as heat. The innermost stable orbit sets efficiency: about 5.7 percent of rest mass for a non-spinning black hole, rising toward 42 percent for a maximally spinning one, which is why spin measurement matters for growth history.",
+     "claimIds": [
+      "C01"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "longair-high-energy-3e",
+       "locator": "ch. on accretion disks"
+      }
+     ]
+    },
+    {
+     "text": "Radiation pressure on electrons, coupled to protons, balances gravity at the Eddington luminosity, 1.26×10³⁸ erg per second per solar mass for electron scattering in hydrogen, so a billion-solar-mass black hole can shine at 10⁴⁷ erg per second, outshining its host galaxy. Real flows can exceed this briefly or in geometry-dependent ways, but Eddington ratio remains the organising parameter separating quasars near unity from Seyferts and low-luminosity nuclei far below.",
+     "claimIds": [
+      "C02"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "longair-high-energy-3e",
+       "locator": "ch. on Eddington limit"
+      }
+     ]
+    },
+    {
+     "text": "The disk spectrum peaks in ultraviolet for quasar-mass black holes, the big blue bump, while a hot corona above the disk Compton-upscatters photons, scattering them to higher energy, into an X-ray power law, and reflection off the disk imprints iron fluorescence lines whose profiles probe gravity near the innermost orbit. Multiwavelength spectral shape thus maps disk, corona and obscuration simultaneously, each component with its own variability timescale.",
+     "claimIds": [
+      "C01"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "carroll-ostlie-2e",
+       "locator": "ch. on active galactic nuclei spectra"
+      }
+     ]
+    },
+    {
+     "text": "Fuel supply decides luminosity more than black hole mass alone: the same black hole shines as a quasar when gas-rich mergers or disk instabilities feed it near Eddington, and as a faint nucleus when starved, as Sgr A* shows at a billionth of Eddington. Duty cycle, the fraction of time spent luminous, connects quasar counts to the relic black hole mass density in nearby galaxies.",
+     "claimIds": [
+      "C08"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "mo-galaxy-formation",
+       "locator": "ch. on black hole growth and duty cycle"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "evidence",
+   "title": "The unified model",
+   "bullets": [
+    {
+     "text": "Type 1 nuclei show broad emission lines, thousands of kilometres per second wide from gas within a parsec of the black hole, atop narrow lines from gas hundreds of parsecs out; Type 2 nuclei show only narrow lines. Polarised light in some Type 2 objects reveals hidden broad lines scattered into view, direct evidence that the broad-line region exists but is obscured along our sightline, as unification predicts.",
+     "claimIds": [
+      "C03",
+      "C04"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "sparke-gallagher-2e",
+       "locator": "ch. on AGN unification"
+      }
+     ]
+    },
+    {
+     "text": "The obscurer is a dusty, clumpy torus on parsec scales, heated by the nucleus and reradiating in infrared, whose covering factor, the fraction of directions it blocks, determines the Type 2 fraction in surveys. X-ray absorption columns confirm obscuration independent of optical type, and infrared interferometry resolves hot dust structures in nearby Seyferts, though torus geometry is clumpier and more dynamic than the original smooth doughnut picture.",
+     "claimIds": [
+      "C03"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "longair-high-energy-3e",
+       "locator": "ch. on obscuring torus"
+      }
+     ]
+    },
+    {
+     "text": "When a relativistic jet points within a few degrees of the line of sight, Doppler beaming boosts its emission by large factors and compresses variability timescales, producing blazars with featureless, rapidly variable, polarised continuum that can swamp line emission. The parent population of misaligned radio galaxies is far more numerous, as solid-angle arithmetic requires, closing the unification loop for radio-loud systems.",
+     "claimIds": [
+      "C05"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "longair-high-energy-3e",
+       "locator": "ch. on blazars and beaming"
+      }
+     ]
+    },
+    {
+     "text": "Changing-look nuclei, which gain or lose broad lines and continuum over years, show obscuration or accretion rate can change faster than a static torus allows, through cloud transits or genuine state transitions like those in X-ray binaries. They do not overthrow unification but require its components to be dynamic, with covering factor and fuel supply varying on human timescales.",
+     "claimIds": [
+      "C09"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "ruan-changing-look-2016",
+       "locator": "ApJ 826, 188: changing-look quasar population"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "quantitative",
+   "title": "Jets, lobes and power",
+   "bullets": [
+    {
+     "text": "Radio-loud nuclei launch twin jets of relativistic plasma, collimated by magnetic fields near the black hole and disk, which terminate in hot spots and inflate lobes hundreds of kiloparsecs across in the intergalactic medium. Lobe synchrotron emission, radiation from relativistic electrons spiralling in magnetic fields, plus inverse-Compton scattering of microwave-background photons to higher energy, measures lobe energy content, giving time-averaged jet powers of 10⁴⁴ to 10⁴⁷ erg per second for powerful sources.",
+     "claimIds": [
+      "C06"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "longair-high-energy-3e",
+       "locator": "ch. on radio jets and lobes"
+      }
+     ]
+    },
+    {
+     "text": "Only about ten percent of AGN are radio-loud with powerful jets, and why remains incompletely understood: black hole spin extracting rotational energy through magnetic fields, accumulated magnetic flux near the horizon, and accretion state all plausibly contribute, with evidence for each in different samples. The division is not perfectly bimodal either; jet power spans a continuum when sensitivity improves.",
+     "claimIds": [
+      "C07"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "longair-high-energy-3e",
+       "locator": "radio-loud and radio-quiet active nuclei"
+      }
+     ]
+    },
+    {
+     "text": "Virial black hole masses in quasars use broad-line width as velocity and luminosity-scaled broad-line-region radius from reverberation mapping, the continuum-to-line time lag, giving mass through v squared r over G with systematic uncertainty near 0.3 to 0.5 dex, a dex being a factor of ten. That floor propagates into Eddington ratios and growth histories, so population conclusions must survive half-dex mass shifts.",
+     "claimIds": [
+      "C10"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "sparke-gallagher-2e",
+       "locator": "ch. on black hole mass estimation"
+      }
+     ]
+    },
+    {
+     "text": "The quasar luminosity function, number density per luminosity interval, peaks in space density near redshift two to three for bright quasars and declines toward both present and earliest times, tracking the epoch of fastest black hole growth. Integrating quasar light over cosmic time with assumed efficiency reproduces local relic black hole mass density, the Soltan argument, constraining mean efficiency near ten percent.",
+     "claimIds": [
+      "C08"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "mo-galaxy-formation",
+       "locator": "ch. on quasar luminosity function"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "limits",
+   "title": "Where unification strains",
+   "bullets": [
+    {
+     "text": "Some Type 2 nuclei show no hidden broad lines even in polarised light and low X-ray absorption, suggesting genuinely absent or weak broad-line regions at low luminosity, where the disk structure changes. Unification by orientation then needs a luminosity-dependent component, consistent with accretion-state physics rather than geometry alone.",
+     "claimIds": [
+      "C03"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "longair-high-energy-3e",
+       "locator": "ch. on low-luminosity AGN"
+      }
+     ]
+    },
+    {
+     "text": "Obscured growth may dominate black hole mass assembly: infrared and X-ray surveys find many obscured quasars missed optically, and the most obscured, Compton-thick phase, where even hard X-rays are absorbed, had an incomplete census in the 2010 assessment cited here. Soltan-argument agreement depends on accounting for that hidden growth, so efficiency constraints carry obscuration-census uncertainty.",
+     "claimIds": [
+      "C08"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "mo-galaxy-formation",
+       "locator": "ch. on obscured quasars"
+      }
+     ]
+    },
+    {
+     "text": "Jet power estimates from lobes assume equipartition, equal energy density in particles and field, and a proton content that radio emission does not directly measure; inverse-Compton data constrain electrons and field, but unseen protons could raise total power severalfold. Feedback calculations using jet power inherit that factor, which matters when comparing jet heating with cooling losses in clusters.",
+     "claimIds": [
+      "C06"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "rybicki-lightman",
+       "locator": "synchrotron radiation and equipartition estimates"
+      }
+     ]
+    },
+    {
+     "text": "Finally, triggering remains plural: major mergers feed the most luminous quasars preferentially, but most Seyferts live in undisturbed disks fed by secular processes, bars and disk instabilities. Luminosity-dependent triggering means no single fueling story covers the family, and host-galaxy studies must control for mass and environment before attributing activity to mergers.",
+     "claimIds": [
+      "C08"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "sparke-gallagher-2e",
+       "locator": "ch. on AGN triggering"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "diagrams": [
+  {
+   "id": "d1",
+   "title": "Unified model geometry",
+   "kind": "cross-section",
+   "spec": "Central black hole and disk, broad-line region sub-pc, dusty torus parsec scale, narrow-line region cone hundreds pc, jet axis vertical; sightlines face-on Type 1, edge-on Type 2, jet-on blazar marked; log radial scale declared.",
+   "alt": "Orientation and torus obscuration produce Type 1, Type 2 and blazar views."
+  },
+  {
+   "id": "d2",
+   "title": "Eddington ratio versus mass",
+   "kind": "plot",
+   "spec": "Schematic log-log plot, placements illustrative and not a measured sample: x-axis black hole mass 10⁶–10¹⁰ M☉, y-axis luminosity 10⁴²–10⁴⁹ erg/s, so the Eddington line L_Edd = 1.26×10³⁸(M/M☉) erg/s, reaching 1.26×10⁴⁸ erg/s at 10¹⁰ M☉, stays inside the axes. Illustrative points (mass M☉, luminosity erg/s): Seyferts (10⁷, 10⁴³) and (10⁸, 10⁴⁴), well below the line; quasars (10⁸, 10⁴⁶), (10⁹, 5×10⁴⁷) and (3×10⁹, 10⁴⁸), near the line; Sgr A* at (4×10⁶, 10³⁶) lies below the axis range and is shown by a labelled inset arrow, about 2×10⁻⁹ of Eddington.",
+   "alt": "Eddington ratio orders quasars, Seyferts and quiet nuclei."
+  }
+ ],
+ "code": null,
+ "practice": {
+  "title": "Eddington ratio of a quasar",
+  "prompt": "A quasar has black hole mass M = 1.0×10⁸ M☉ and bolometric luminosity L = 1.0×10⁴⁵ erg/s. Using L_Edd = 1.26×10³⁸ (M/M☉) erg/s, compute L/L_Edd.",
+  "checker": {
+   "type": "numeric",
+   "expected": 0.079,
+   "tolerance": 0.01,
+   "unit": "dimensionless"
+  },
+  "rubric": [
+   "L_Edd computed for stated mass",
+   "Ratio formed correctly",
+   "Result near 0.08",
+   "Interpretation below Eddington"
+  ],
+  "solution": "L_Edd = 1.26×10³⁸×10⁸ = 1.26×10⁴⁶ erg/s; L/L_Edd = 10⁴⁵/1.26×10⁴⁶ ≈ 0.079, about eight percent of Eddington."
+ },
+ "cards": [
+  {
+   "id": "k1",
+   "front": "Accretion efficiency range versus fusion?",
+   "back": "~6% non-spinning to ~42% maximal spin; fusion 0.7%.",
+   "claimIds": [
+    "C01"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "longair-high-energy-3e",
+     "locator": "ch. on accretion disks"
+    }
+   ]
+  },
+  {
+   "id": "k2",
+   "front": "Eddington luminosity formula?",
+   "back": "L_Edd=1.26×10³⁸(M/M☉) erg/s for electron scattering in hydrogen; ratio orders AGN accretion states.",
+   "claimIds": [
+    "C02"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "longair-high-energy-3e",
+     "locator": "ch. on Eddington limit"
+    }
+   ]
+  },
+  {
+   "id": "k3",
+   "front": "Unified model in one sentence?",
+   "back": "Dusty torus obscures broad-line region edge-on (Type 2); face-on shows Type 1.",
+   "claimIds": [
+    "C03"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "sparke-gallagher-2e",
+     "locator": "ch. on AGN unification"
+    }
+   ]
+  },
+  {
+   "id": "k4",
+   "front": "Broad versus narrow line regions?",
+   "back": "Broad thousands km/s, sub-pc; narrow hundreds km/s, hundreds of pc.",
+   "claimIds": [
+    "C04"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "sparke-gallagher-2e",
+     "locator": "ch. on AGN unification"
+    }
+   ]
+  },
+  {
+   "id": "k5",
+   "front": "Blazar definition and cause?",
+   "back": "Jet near line of sight; beaming boosts, polarises and rapidly varies emission.",
+   "claimIds": [
+    "C05"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "longair-high-energy-3e",
+     "locator": "ch. on blazars and beaming"
+    }
+   ]
+  },
+  {
+   "id": "k6",
+   "front": "How is jet power estimated from lobes?",
+   "back": "Synchrotron plus inverse-Compton lobe energy over source age; 10⁴⁴-10⁴⁷ erg/s powerful sources.",
+   "claimIds": [
+    "C06"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "longair-high-energy-3e",
+     "locator": "ch. on radio jets and lobes"
+    }
+   ]
+  },
+  {
+   "id": "k7",
+   "front": "Radio-loud fraction and suspected controls?",
+   "back": "~10% of AGN; spin, magnetic flux and accretion state plausibly contribute.",
+   "claimIds": [
+    "C07"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "longair-high-energy-3e",
+     "locator": "radio-loud and radio-quiet active nuclei"
+    }
+   ]
+  },
+  {
+   "id": "k8",
+   "front": "Quasar epoch and Soltan argument?",
+   "back": "Space density peaks z~2-3; integrated light with η~0.1 matches local relic mass density.",
+   "claimIds": [
+    "C08"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "mo-galaxy-formation",
+     "locator": "ch. on black hole growth and duty cycle"
+    }
+   ]
+  },
+  {
+   "id": "k9",
+   "front": "Changing-look AGN implication?",
+   "back": "Type transitions in years require dynamic obscuration or accretion-state change.",
+   "claimIds": [
+    "C09"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "ruan-changing-look-2016",
+     "locator": "ApJ 826, 188: changing-look quasar population"
+    }
+   ]
+  },
+  {
+   "id": "k10",
+   "front": "Virial mass systematic uncertainty?",
+   "back": "~0.3-0.5 dex (a dex is a factor of ten), propagating into Eddington ratios and growth histories.",
+   "claimIds": [
+    "C10"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "sparke-gallagher-2e",
+     "locator": "ch. on black hole mass estimation"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "q1",
+   "question": "Maximal-spin accretion efficiency approaches:",
+   "options": [
+    "5.7 percent of rest mass",
+    "100 percent of rest mass",
+    "42 percent of rest mass",
+    "0.7 percent of rest mass"
+   ],
+   "answerIndex": 2,
+   "explanation": "Kerr innermost orbit allows up to ~42%.",
+   "claimIds": [
+    "C01"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "longair-high-energy-3e",
+     "locator": "ch. on accretion disks"
+    }
+   ]
+  },
+  {
+   "id": "q2",
+   "question": "Eddington luminosity for 10⁹ solar masses is about:",
+   "options": [
+    "1.26×10⁴⁷ erg per second",
+    "1.26×10⁵⁰ erg per second",
+    "1.26×10³⁸ erg per second",
+    "1.26×10⁴⁴ erg per second"
+   ],
+   "answerIndex": 0,
+   "explanation": "1.26×10³⁸ per solar mass times 10⁹.",
+   "claimIds": [
+    "C02"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "longair-high-energy-3e",
+     "locator": "ch. on Eddington limit"
+    }
+   ]
+  },
+  {
+   "id": "q3",
+   "question": "Hidden broad lines in polarised light support:",
+   "options": [
+    "Absence of a broad-line region",
+    "Orientation-based unification",
+    "Stellar origin of the lines",
+    "Completely different engines"
+   ],
+   "answerIndex": 1,
+   "explanation": "Scattered light reveals obscured broad-line region.",
+   "claimIds": [
+    "C03"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "sparke-gallagher-2e",
+     "locator": "ch. on AGN unification"
+    }
+   ]
+  },
+  {
+   "id": "q4",
+   "question": "Broad emission line widths are typically:",
+   "options": [
+    "Tens of kilometres per second in width",
+    "Tens of thousands of km/s in line width",
+    "Exactly the thermal width and no more",
+    "Thousands of km per second in width"
+   ],
+   "answerIndex": 3,
+   "explanation": "Sub-pc gas orbiting fast.",
+   "claimIds": [
+    "C04"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "sparke-gallagher-2e",
+     "locator": "ch. on AGN unification"
+    }
+   ]
+  },
+  {
+   "id": "q5",
+   "question": "Blazar rapid variability is enhanced by:",
+   "options": [
+    "Relativistic beaming toward us",
+    "Dust obscuration effects",
+    "Slow torus rotation period",
+    "Host galaxy star formation"
+   ],
+   "answerIndex": 0,
+   "explanation": "Doppler boosting compresses timescales.",
+   "claimIds": [
+    "C05"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "longair-high-energy-3e",
+     "locator": "ch. on blazars and beaming"
+    }
+   ]
+  },
+  {
+   "id": "q6",
+   "question": "Radio lobes primarily record:",
+   "options": [
+    "Stellar population age of the host",
+    "Instantaneous disk luminosity today",
+    "Torus covering factor of the nucleus",
+    "Time-integrated jet energy stored"
+   ],
+   "answerIndex": 3,
+   "explanation": "Lobes store energy over source lifetime.",
+   "claimIds": [
+    "C06"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "longair-high-energy-3e",
+     "locator": "ch. on radio jets and lobes"
+    }
+   ]
+  },
+  {
+   "id": "q7",
+   "question": "Radio-loud AGN fraction is roughly:",
+   "options": [
+    "One in a million AGN",
+    "Ten percent of AGN",
+    "Ninety percent of AGN",
+    "Half of all AGN"
+   ],
+   "answerIndex": 1,
+   "explanation": "About one tenth are radio-loud.",
+   "claimIds": [
+    "C07"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "longair-high-energy-3e",
+     "locator": "radio-loud and radio-quiet active nuclei"
+    }
+   ]
+  },
+  {
+   "id": "q8",
+   "question": "Soltan argument connects quasar light to:",
+   "options": [
+    "Stellar initial mass function",
+    "Cosmic microwave background",
+    "Local relic black hole mass",
+    "Galaxy rotation speeds"
+   ],
+   "answerIndex": 2,
+   "explanation": "Integrated luminosity implies accreted mass density.",
+   "claimIds": [
+    "C08"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "mo-galaxy-formation",
+     "locator": "ch. on black hole growth and duty cycle"
+    }
+   ]
+  }
+ ],
+ "coverage": [
+  {
+   "claimId": "C01",
+   "cardIds": [
+    "k1"
+   ],
+   "quizIds": [
+    "q1"
+   ]
+  },
+  {
+   "claimId": "C02",
+   "cardIds": [
+    "k2"
+   ],
+   "quizIds": [
+    "q2"
+   ]
+  },
+  {
+   "claimId": "C03",
+   "cardIds": [
+    "k3"
+   ],
+   "quizIds": [
+    "q3"
+   ]
+  },
+  {
+   "claimId": "C04",
+   "cardIds": [
+    "k4"
+   ],
+   "quizIds": [
+    "q4"
+   ]
+  },
+  {
+   "claimId": "C05",
+   "cardIds": [
+    "k5"
+   ],
+   "quizIds": [
+    "q5"
+   ]
+  },
+  {
+   "claimId": "C06",
+   "cardIds": [
+    "k6"
+   ],
+   "quizIds": [
+    "q6"
+   ]
+  },
+  {
+   "claimId": "C07",
+   "cardIds": [
+    "k7"
+   ],
+   "quizIds": [
+    "q7"
+   ]
+  },
+  {
+   "claimId": "C08",
+   "cardIds": [
+    "k8"
+   ],
+   "quizIds": [
+    "q8"
+   ]
+  },
+  {
+   "claimId": "C09",
+   "cardIds": [
+    "k9"
+   ],
+   "quizIds": []
+  },
+  {
+   "claimId": "C10",
+   "cardIds": [
+    "k10"
+   ],
+   "quizIds": []
+  }
+ ],
+ "sources": [
+  {
+   "sourceId": "longair-high-energy-3e",
+   "note": "AGN, jets, Eddington, unification"
+  },
+  {
+   "sourceId": "sparke-gallagher-2e",
+   "note": "Unification, masses, triggering"
+  },
+  {
+   "sourceId": "mo-galaxy-formation",
+   "note": "Growth, duty cycle, obscured quasars"
+  },
+  {
+   "sourceId": "rybicki-lightman",
+   "note": "Synchrotron radiation and equipartition estimates for lobes."
+  },
+  {
+   "sourceId": "carroll-ostlie-2e",
+   "note": "Active galactic nuclei spectra and accretion at undergraduate depth."
+  },
+  {
+   "sourceId": "ruan-changing-look-2016",
+   "note": "Changing-look quasar population (2016)"
+  }
+ ],
+ "datedFacts": [
+  {
+   "fact": "Changing-look quasar population reported by Ruan et al. (2016); census since expanded",
+   "asOf": "2016",
+   "sourceId": "ruan-changing-look-2016"
+  },
+  {
+   "fact": "Radio-loud fraction ~10% of AGN, as assessed in Longair (2011); definition-dependent",
+   "asOf": "2011",
+   "sourceId": "longair-high-energy-3e"
+  },
+  {
+   "fact": "Census of obscured and Compton-thick quasar growth was incomplete as assessed in Mo et al. (2010), so hidden growth carried uncertainty in the Soltan argument",
+   "asOf": "2010",
+   "sourceId": "mo-galaxy-formation"
+  }
+ ],
+ "codeNaReason": "The practice is a hand Eddington-ratio calculation; the diagrams carry the geometry and luminosity scaling."
+}

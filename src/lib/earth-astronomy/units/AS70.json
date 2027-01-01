@@ -1,0 +1,769 @@
+{
+ "id": "AS70",
+ "slug": "disk-elliptical-dynamics-dark-matter-halos",
+ "title": "Disk and elliptical dynamics; dark-matter halos",
+ "half": "astronomy",
+ "sectionId": "astronomy-g",
+ "sectionTitle": "G Galaxies & extragalactic",
+ "prereqs": [
+  "AS63",
+  "AS69"
+ ],
+ "accelerated": false,
+ "hours": 4.0,
+ "question": "How do rotation curves and stellar kinematics reveal dark halos, and what degeneracies limit the inference?",
+ "summary": "Flat disk rotation curves and elliptical velocity-dispersion profiles require extended dark halos beyond the stellar body. Decomposition into disk, bulge and halo is degenerate, broken partly by lensing, satellite dynamics and stellar-population mass-to-light ratios.",
+ "entry": {
+  "invitation": "Stars and gas at galaxy edges move too fast for the visible mass to hold them, in disks and ellipticals alike.",
+  "whyItMatters": "Dark halos are inferred dynamically in every galaxy type, and their profiles test both gravity and galaxy-formation physics. Knowing the degeneracies \u2014 disk versus halo, anisotropy versus mass \u2014 is what separates a measurement from a model preference.",
+  "shortAnswer": "In disk galaxies, rotation speed stays roughly constant to the last measured point, often beyond 20 kiloparsecs, where starlight has fallen by orders of magnitude; enclosed mass therefore keeps rising and a dark halo dominates the outer potential. Decomposing a rotation curve into stellar disk, gas and halo is degenerate because a heavier disk with a cored halo can mimic a lighter disk with a cusped halo, until stellar-population mass-to-light ratios, vertical disk kinematics or lensing pin the disk mass. Ellipticals show the same need through velocity-dispersion profiles that stay high at large radius and through X-ray gas and gravitational lensing masses exceeding stellar mass. Halo profiles from simulations are cusped, density rising toward the centre roughly as radius to the minus one, while some dwarf rotation curves prefer cores, a tension feedback may resolve by expelling gas and flattening central dark matter. Modified-gravity alternatives fit many rotation curves with one acceleration scale but struggle with clusters, lensing and cosmology jointly, so the working model remains dark halos with stated profile uncertainties.",
+  "canSay": [
+   "Flat rotation to large radius requires extended dark halos in disks.",
+   "Disk-halo decomposition is degenerate without independent disk-mass constraints.",
+   "Elliptical dispersions, X-ray gas and lensing also require dark mass.",
+   "Cusp-versus-core in dwarfs tests feedback coupling to dark matter."
+  ],
+  "shouldNotClaim": [
+   "That rotation curves alone uniquely determine halo profile shape.",
+   "That dark matter has been detected directly in laboratories; evidence is gravitational.",
+   "That modified gravity is ruled out by rotation curves alone; joint tests decide."
+  ],
+  "whereThisLands": "Dynamics across galaxy types require extended dark halos, with profile details constrained jointly, not by any single curve."
+ },
+ "claims": [
+  {
+   "id": "C01",
+   "claim": "Disk rotation curves often stay flat to ~20 kpc or beyond in extended H I disks, requiring enclosed mass rising beyond stellar disk."
+  },
+  {
+   "id": "C02",
+   "claim": "Maximum-disk versus halo-dominated decompositions are degenerate in rotation data alone."
+  },
+  {
+   "id": "C03",
+   "claim": "Stellar-population M/L, vertical kinematics and lensing break disk-halo degeneracy partially."
+  },
+  {
+   "id": "C04",
+   "claim": "Elliptical \u03c3 profiles, X-ray hydrostatic masses and lensing require dark halos beyond stars."
+  },
+  {
+   "id": "C05",
+   "claim": "Jeans modelling of ellipticals suffers mass-anisotropy degeneracy; orbit models constrain it partly."
+  },
+  {
+   "id": "C06",
+   "claim": "Simulated halos are cusped (NFW-like, inner \u03c1\u221dr\u207b\u00b9); some dwarfs prefer cores, feedback is a candidate cause."
+  },
+  {
+   "id": "C07",
+   "claim": "Halo concentration-mass relation and assembly history link profile shape to formation time."
+  },
+  {
+   "id": "C08",
+   "claim": "Satellite and stream dynamics probe halo mass/shape at large radius beyond rotation data."
+  },
+  {
+   "id": "C09",
+   "claim": "Modified dynamics fits many rotation curves with acceleration scale a\u2080~1.2\u00d710\u207b\u00b9\u2070 m/s\u00b2 but faces cluster/cosmology tests."
+  },
+  {
+   "id": "C10",
+   "claim": "Dark-matter fraction within a fixed aperture such as the effective radius is not monotonic in galaxy mass: dwarfs are dark-dominated even centrally, many intermediate-mass centres are baryon-important, and the fraction rises again toward massive ellipticals and, for every type, with radius probed."
+  }
+ ],
+ "sections": [
+  {
+   "id": "mechanism",
+   "title": "Rotation curves and decomposition",
+   "bullets": [
+    {
+     "text": "A rotation curve plots circular speed against radius from Doppler shifts of gas or stars, corrected for inclination. Inside the bright disk speed rises then flattens near 200 kilometres per second for a Milky-Way-like galaxy and stays there to the H I edge beyond 20 kiloparsecs, whereas the stellar disk alone, with scale length near 3 kiloparsecs, would peak near 2.2 scale lengths and then decline Keplerianly.",
+     "claimIds": [
+      "C01"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "binney-tremaine-2e",
+       "locator": "ch. on rotation curves"
+      }
+     ]
+    },
+    {
+     "text": "Fitting components \u2014 exponential stellar disk, gas disk, bulge and a halo profile such as Navarro-Frenk-White or cored isothermal \u2014 exposes the disk-halo degeneracy: raising disk mass-to-light ratio to the maximum allowed by the inner curve lets a low-density cored halo fit the outer points, while a submaximal disk needs a denser, cuspier halo. Both fit; priors decide, so priors must be reported.",
+     "claimIds": [
+      "C02"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "sparke-gallagher-2e",
+       "locator": "ch. on rotation curve decomposition"
+      }
+     ]
+    },
+    {
+     "text": "Independent disk-mass estimates break the tie partially: stellar-population models predict near-infrared mass-to-light ratios near 0.5 in solar units with initial-mass-function uncertainty, vertical stellar velocity dispersions weigh the disk locally through the Poisson equation, and strong lensing measures total projected mass regardless of dynamics. Concordance generally favours submaximal disks contributing roughly half to two-thirds of the inner circular speed (a smaller share of the mass, since speed adds in quadrature).",
+     "claimIds": [
+      "C03"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "mo-galaxy-formation",
+       "locator": "ch. on disk mass constraints"
+      }
+     ]
+    },
+    {
+     "text": "Gas-rich dwarf galaxies are the cleanest halo probes because stars contribute little: their rotation curves rise slowly and often imply near-constant-density cores over the inner kiloparsec, where cusped halo profiles predict steeply rising speed. Beam smearing, inclination errors and non-circular motions can mimic cores, so the strongest cases use two-dimensional velocity fields and forward-modelled observations rather than extracted curves alone.",
+     "claimIds": [
+      "C06"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "sparke-gallagher-2e",
+       "locator": "ch. on dwarf galaxy dynamics"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "evidence",
+   "title": "Ellipticals and Jeans modelling",
+   "bullets": [
+    {
+     "text": "Ellipticals lack ordered rotation as a clean tracer, so mass is inferred from stellar velocity dispersion profiles through the Jeans equations, relating density gradients and velocity anisotropy to enclosed mass. Dispersion staying near 250 kilometres per second to several effective radii, where stellar density has fallen steeply, requires extended dark mass just as flat rotation does, provided anisotropy is modelled honestly.",
+     "claimIds": [
+      "C04"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "binney-tremaine-2e",
+       "locator": "ch. on Jeans equations"
+      }
+     ]
+    },
+    {
+     "text": "The mass-anisotropy degeneracy is the elliptical counterpart of disk-halo degeneracy: radially biased orbits raise line-of-sight dispersion in the centre differently than tangential bias, trading against enclosed mass. Orbit-superposition models fitting full line-of-sight velocity distributions, plus planetary-nebula and globular-cluster tracers at large radius, narrow the range, and lensing masses, independent of anisotropy, anchor the total.",
+     "claimIds": [
+      "C05"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "binney-tremaine-2e",
+       "locator": "ch. on orbit modelling"
+      }
+     ]
+    },
+    {
+     "text": "Hot X-ray gas in massive ellipticals and groups provides a third estimator: if gas is in hydrostatic equilibrium, its temperature and density gradients give enclosed mass directly, typically confirming dark halos with dark fraction rising to 80 or 90 percent within a few effective radii. Non-thermal pressure from turbulence or cosmic rays biases hydrostatic masses low by ten to twenty percent, a correction simulations calibrate.",
+     "claimIds": [
+      "C04"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "mo-galaxy-formation",
+       "locator": "ch. on X-ray mass estimates"
+      }
+     ]
+    },
+    {
+     "text": "Dark fraction within the effective radius is not monotonic in galaxy mass. Gas-rich dwarfs are dark-dominated even in their centres, many intermediate-mass disks and ellipticals are baryon-important inside the effective radius, and massive ellipticals carry a substantial dark share there, becoming dark-dominated typically only at a few effective radii. For every type the fraction rises with radius probed, because baryons concentrate while dark halos extend, so the deeper and wider the probe, the darker the galaxy appears.",
+     "claimIds": [
+      "C10"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "sparke-gallagher-2e",
+       "locator": "ch. on dark matter fractions"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "quantitative",
+   "title": "Halo profiles and assembly",
+   "bullets": [
+    {
+     "text": "Dark-matter-only simulations predict halos with density profile rising inward as radius to the minus one and falling outward as radius to the minus three, the Navarro-Frenk-White form, characterised by a scale radius and concentration. Concentration decreases with halo mass and increases with formation time, because earlier-forming halos collapse when the universe was denser, linking profile shape to assembly history measurably through lensing and rotation.",
+     "claimIds": [
+      "C07"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "mo-galaxy-formation",
+       "locator": "ch. on halo profiles"
+      }
+     ]
+    },
+    {
+     "text": "Baryons modify that profile both ways: cooling gas contracts the halo adiabatically, steepening the centre, while feedback-driven outflows fluctuate the potential and can flatten a cusp into a core, most effectively in dwarfs where star formation is bursty relative to potential depth. The observed mix of cusps and cores thus tests feedback implementations, with core creation predicted to peak in a specific stellar-to-halo mass range.",
+     "claimIds": [
+      "C06"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "mo-galaxy-formation",
+       "locator": "ch. on baryonic effects on halos"
+      }
+     ]
+    },
+    {
+     "text": "At large radius, satellite galaxies, stellar streams and weak gravitational lensing extend mass measurement to the virial radius, near 200 kiloparsecs for a Milky-Way halo, where rotation data end. Stacked weak lensing around many galaxies measures average halo mass and profile statistically, trading individual detail for sample size and freedom from dynamical-equilibrium assumptions about tracers.",
+     "claimIds": [
+      "C08"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "binney-tremaine-2e",
+       "locator": "ch. on halo mass at large radius"
+      }
+     ]
+    },
+    {
+     "text": "A quick virial estimate shows the scale: dispersion 250 kilometres per second and effective radius 5 kiloparsecs give five sigma squared radius over G, about 3.6 x 10^11 solar masses. That estimator approximates total dynamical mass, extrapolated beyond the effective radius; roughly half, about 1.8 x 10^11 solar masses, lies within it. Compare total with total stellar mass near 10^11 solar masses, or within-radius with within-radius stars, and state estimator and aperture.",
+     "claimIds": [
+      "C04"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "sparke-gallagher-2e",
+       "locator": "ch. on dynamical mass estimators"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "limits",
+   "title": "Alternatives and open edges",
+   "bullets": [
+    {
+     "text": "Modified Newtonian dynamics fits many rotation curves with a single acceleration scale near 1.2\u00d710\u207b\u00b9\u2070 metres per square second below which gravity is boosted, predicting flat curves and the baryonic Tully-Fisher relation naturally. Its difficulties lie elsewhere: galaxy clusters still need unseen mass, gravitational lensing and cosmic microwave background fits require additional fields or matter, and relativistic completions remain actively tested rather than excluded by rotation data alone.",
+     "claimIds": [
+      "C09"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "mo-galaxy-formation",
+       "locator": "ch. on modified dynamics"
+      },
+      {
+       "sourceId": "dodelson-schmidt-3e",
+       "locator": "chapters on dark matter and structure formation"
+      }
+     ]
+    },
+    {
+     "text": "Dark-matter particle properties are constrained dynamically at extremes: warm dark matter with kiloelectronvolt-scale mass would erase small halos below a free-streaming scale, and self-interacting dark matter would thermalise halo cores, each leaving signatures in dwarf counts and profiles. Current data require cold, collisionless behaviour on galaxy scales within stated limits, without identifying the particle, whose laboratory detection remains unconfirmed.",
+     "claimIds": [
+      "C06"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "mo-galaxy-formation",
+       "locator": "ch. on dark matter properties"
+      },
+      {
+       "sourceId": "dodelson-schmidt-3e",
+       "locator": "chapters on dark matter and structure formation"
+      }
+     ]
+    },
+    {
+     "text": "Non-equilibrium systems bias every estimator: merging galaxies, ram-pressure-stripped disks and recently perturbed ellipticals violate circular-orbit, Jeans-equilibrium or hydrostatic assumptions, producing mass errors of tens of percent. Sample selection for relaxed systems and forward modelling of disturbances are therefore part of the measurement, not cosmetic cuts, and outlier galaxies often flag disequilibrium rather than new physics.",
+     "claimIds": [
+      "C05"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "binney-tremaine-2e",
+       "locator": "ch. on dynamical modelling caveats"
+      }
+     ]
+    },
+    {
+     "text": "Finally, halo shape is triaxial in simulations, rounder where baryons dominate, and projected measurements average over orientation. Claims about cusp slope, concentration or dark fraction for individual galaxies carry orientation and profile-family systematics that population studies average down; the field's secure statements are statistical, with individual extremes treated as candidates for follow-up, not verdicts.",
+     "claimIds": [
+      "C07"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "sparke-gallagher-2e",
+       "locator": "ch. on halo shapes"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "diagrams": [
+  {
+   "id": "d1",
+   "title": "Rotation curve decomposition",
+   "kind": "plot",
+   "spec": "x-axis radius 0-30 kpc, y-axis speed 0-260 km/s; observed flat points with errors; stellar disk component peaking 150 km/s at 7 kpc declining; gas component low; halo component rising to 200; total flat.",
+   "alt": "Components sum to flat total; disk-halo trade-off is the degeneracy."
+  },
+  {
+   "id": "d2",
+   "title": "Cusp versus core in dwarfs",
+   "kind": "plot",
+   "spec": "log-log x-axis radius 0.1-10 kpc, y-axis density; NFW cusp slope -1 inner, cored profile flat inner; inset rotation speed rising steeply versus slowly.",
+   "alt": "Inner density slope distinguishes cusped from cored halos in dwarfs."
+  }
+ ],
+ "code": {
+  "language": "python",
+  "title": "Virial mass estimate for an elliptical",
+  "code": "G=6.674e-11; Msun=1.989e30; kpc=3.086e19\nsigma=250e3; Re=5*kpc\nM_total=5*sigma**2*Re/G/Msun\nprint(f'M_dyn total (virial estimator 5 sigma^2 Re/G) ~ {M_total:.2e} Msun')\nprint(f'roughly half within Re: ~ {M_total/2:.2e} Msun')",
+  "explanation": "The 5 sigma squared Re over G estimator approximates total dynamical mass, not the mass within Re; roughly half, about 1.8 x 10^11 solar masses here, lies within Re. Compare total with total stellar mass, or within-Re with within-Re stellar mass."
+ },
+ "practice": {
+  "title": "Dynamical mass of an elliptical",
+  "prompt": "An elliptical has velocity dispersion \u03c3 = 250 km/s and effective radius R_e = 5.0 kpc. Using M \u2248 5\u03c3\u00b2R_e/G (G = 6.674\u00d710\u207b\u00b9\u00b9 SI, 1 kpc = 3.086\u00d710\u00b9\u2079 m, 1 M\u2609 = 1.989\u00d710\u00b3\u2070 kg), compute M in solar masses, state whether it is a total or within-Re mass, and estimate the mass within Re.",
+  "checker": {
+   "type": "numeric",
+   "expected": 363000000000.0,
+   "tolerance": 30000000000.0,
+   "unit": "Msun"
+  },
+  "rubric": [
+   "Estimator applied as stated",
+   "Unit conversions correct",
+   "Result near 3.6 x 10^11 Msun, identified as approximate total dynamical mass",
+   "Mass within Re estimated at roughly half, near 1.8 x 10^11 Msun, with geometry/profile caveat noted"
+  ],
+  "solution": "M = 5 x (2.5 x 10^5)^2 x 5 x 3.086 x 10^19 / 6.674 x 10^-11, about 7.2 x 10^41 kg, about 3.6 x 10^11 Msun. This virial estimator approximates the total dynamical mass extrapolated beyond Re, not the mass inside Re; roughly half, about 1.8 x 10^11 Msun, lies within Re, with a geometry- and profile-dependent factor."
+ },
+ "cards": [
+  {
+   "id": "k1",
+   "front": "Flat rotation curve implication?",
+   "back": "Enclosed mass keeps rising beyond stellar disk; extended dark halo dominates outer potential.",
+   "claimIds": [
+    "C01"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "binney-tremaine-2e",
+     "locator": "ch. on rotation curves"
+    }
+   ]
+  },
+  {
+   "id": "k2",
+   "front": "Disk-halo degeneracy statement?",
+   "back": "Heavier disk plus cored halo mimics lighter disk plus cusped halo in rotation data alone.",
+   "claimIds": [
+    "C02"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "sparke-gallagher-2e",
+     "locator": "ch. on rotation curve decomposition"
+    }
+   ]
+  },
+  {
+   "id": "k3",
+   "front": "Three disk-mass constraints?",
+   "back": "Stellar-population M/L, vertical kinematics, gravitational lensing total mass.",
+   "claimIds": [
+    "C03"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "mo-galaxy-formation",
+     "locator": "ch. on disk mass constraints"
+    }
+   ]
+  },
+  {
+   "id": "k4",
+   "front": "Elliptical dark halo evidence?",
+   "back": "High \u03c3 at large radius, X-ray hydrostatic mass, lensing mass exceeding stellar mass.",
+   "claimIds": [
+    "C04"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "binney-tremaine-2e",
+     "locator": "ch. on Jeans equations"
+    }
+   ]
+  },
+  {
+   "id": "k5",
+   "front": "Mass-anisotropy degeneracy?",
+   "back": "Orbital anisotropy trades against enclosed mass in Jeans modelling; orbit models plus lensing narrow it.",
+   "claimIds": [
+    "C05"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "binney-tremaine-2e",
+     "locator": "ch. on orbit modelling"
+    }
+   ]
+  },
+  {
+   "id": "k6",
+   "front": "NFW profile inner/outer slopes?",
+   "back": "Density \u221d r\u207b\u00b9 inner, r\u207b\u00b3 outer in dark-matter-only simulations.",
+   "claimIds": [
+    "C06"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "sparke-gallagher-2e",
+     "locator": "ch. on dwarf galaxy dynamics"
+    }
+   ]
+  },
+  {
+   "id": "k7",
+   "front": "Concentration trends?",
+   "back": "Lower concentration for higher mass/later formation; earlier halos are denser and more concentrated.",
+   "claimIds": [
+    "C07"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "mo-galaxy-formation",
+     "locator": "ch. on halo profiles"
+    }
+   ]
+  },
+  {
+   "id": "k8",
+   "front": "Probing halo to virial radius?",
+   "back": "Satellites, streams, stacked weak lensing to ~200 kpc for Milky-Way halos.",
+   "claimIds": [
+    "C08"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "binney-tremaine-2e",
+     "locator": "ch. on halo mass at large radius"
+    }
+   ]
+  },
+  {
+   "id": "k9",
+   "front": "Modified dynamics acceleration scale and issues?",
+   "back": "a\u2080~1.2\u00d710\u207b\u00b9\u2070 m/s\u00b2 fits rotation curves; clusters, lensing and CMB need more.",
+   "claimIds": [
+    "C09"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "mo-galaxy-formation",
+     "locator": "ch. on modified dynamics"
+    }
+   ]
+  },
+  {
+   "id": "k10",
+   "front": "Dark fraction trend with mass and radius?",
+   "back": "Not monotonic in mass: dwarfs are dark-dominated centrally, intermediate centres can be baryon-important, massive ellipticals rise again; for all types it rises with radius probed.",
+   "claimIds": [
+    "C10"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "sparke-gallagher-2e",
+     "locator": "ch. on dark matter fractions"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "q1",
+   "question": "Stellar disk alone predicts outer rotation speed that:",
+   "options": [
+    "Stays flat to 30 kiloparsecs",
+    "Declines roughly Keplerianly",
+    "Rises linearly with radius",
+    "Drops instantly to zero"
+   ],
+   "answerIndex": 1,
+   "explanation": "Fixed enclosed stellar mass gives falling speed.",
+   "claimIds": [
+    "C01"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "binney-tremaine-2e",
+     "locator": "ch. on rotation curves"
+    }
+   ]
+  },
+  {
+   "id": "q2",
+   "question": "Maximum-disk decomposition assumes disk contributes:",
+   "options": [
+    "Nothing to inner rotation",
+    "Only beyond 20 kiloparsecs",
+    "Exactly half at all radii",
+    "Maximum inner-curve share"
+   ],
+   "answerIndex": 3,
+   "explanation": "Highest disk M/L consistent with inner curve.",
+   "claimIds": [
+    "C02"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "sparke-gallagher-2e",
+     "locator": "ch. on rotation curve decomposition"
+    }
+   ]
+  },
+  {
+   "id": "q3",
+   "question": "Lensing helps break degeneracy because it measures:",
+   "options": [
+    "Total projected mass",
+    "Stellar age distribution",
+    "Gas temperature profile",
+    "Orbital anisotropy value"
+   ],
+   "answerIndex": 0,
+   "explanation": "Independent of dynamics and anisotropy.",
+   "claimIds": [
+    "C03"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "mo-galaxy-formation",
+     "locator": "ch. on disk mass constraints"
+    }
+   ]
+  },
+  {
+   "id": "q4",
+   "question": "Jeans modelling mass inference is degenerate with:",
+   "options": [
+    "Dust extinction amount",
+    "Distance modulus error",
+    "Galaxy colour gradient",
+    "Orbital anisotropy"
+   ],
+   "answerIndex": 3,
+   "explanation": "Radial versus tangential orbits trade with mass.",
+   "claimIds": [
+    "C05"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "binney-tremaine-2e",
+     "locator": "ch. on orbit modelling"
+    }
+   ]
+  },
+  {
+   "id": "q5",
+   "question": "Which combination most directly requires dark halos in ellipticals?",
+   "options": [
+    "Falling dispersion, low X-ray mass, and a weak lensing signal",
+    "High dispersion at large radius plus X-ray and lensing masses",
+    "Blue colours, young stars, and rapid ordered disk rotation",
+    "Low dispersion, no hot gas, and stellar mass matching total"
+   ],
+   "answerIndex": 1,
+   "explanation": "Dispersion staying high at large radius, X-ray hydrostatic mass and lensing mass all exceed the stellar mass.",
+   "claimIds": [
+    "C04"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "binney-tremaine-2e",
+     "locator": "ch. on Jeans equations"
+    },
+    {
+     "sourceId": "mo-galaxy-formation",
+     "locator": "ch. on X-ray mass estimates"
+    }
+   ]
+  },
+  {
+   "id": "q6",
+   "question": "Feedback core creation is most effective in:",
+   "options": [
+    "Bursty dwarf galaxies",
+    "Massive cluster ellipticals",
+    "Isolated field ellipticals",
+    "Gas-free S0 galaxies"
+   ],
+   "answerIndex": 0,
+   "explanation": "Shallow potentials plus bursty outflows flatten cusps.",
+   "claimIds": [
+    "C06"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "mo-galaxy-formation",
+     "locator": "ch. on baryonic effects on halos"
+    }
+   ]
+  },
+  {
+   "id": "q7",
+   "question": "Stacked weak lensing measures halo mass:",
+   "options": [
+    "For one galaxy precisely",
+    "Without any shape assumptions",
+    "Averaged over many galaxies",
+    "Only inside effective radius"
+   ],
+   "answerIndex": 2,
+   "explanation": "Averaging trades detail for sample size.",
+   "claimIds": [
+    "C08"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "binney-tremaine-2e",
+     "locator": "ch. on halo mass at large radius"
+    }
+   ]
+  },
+  {
+   "id": "q8",
+   "question": "Modified dynamics struggles most jointly with:",
+   "options": [
+    "Flat outer rotation speeds",
+    "Baryonic Tully-Fisher relation",
+    "Clusters, lensing and CMB",
+    "Disk rotation curves alone"
+   ],
+   "answerIndex": 2,
+   "explanation": "Rotation fits are its strength; joint tests challenge it.",
+   "claimIds": [
+    "C09"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "mo-galaxy-formation",
+     "locator": "ch. on modified dynamics"
+    }
+   ]
+  }
+ ],
+ "coverage": [
+  {
+   "claimId": "C01",
+   "cardIds": [
+    "k1"
+   ],
+   "quizIds": [
+    "q1"
+   ]
+  },
+  {
+   "claimId": "C02",
+   "cardIds": [
+    "k2"
+   ],
+   "quizIds": [
+    "q2"
+   ]
+  },
+  {
+   "claimId": "C03",
+   "cardIds": [
+    "k3"
+   ],
+   "quizIds": [
+    "q3"
+   ]
+  },
+  {
+   "claimId": "C04",
+   "cardIds": [
+    "k4"
+   ],
+   "quizIds": [
+    "q5"
+   ]
+  },
+  {
+   "claimId": "C05",
+   "cardIds": [
+    "k5"
+   ],
+   "quizIds": [
+    "q4"
+   ]
+  },
+  {
+   "claimId": "C06",
+   "cardIds": [
+    "k6"
+   ],
+   "quizIds": [
+    "q6"
+   ]
+  },
+  {
+   "claimId": "C07",
+   "cardIds": [
+    "k7"
+   ],
+   "quizIds": []
+  },
+  {
+   "claimId": "C08",
+   "cardIds": [
+    "k8"
+   ],
+   "quizIds": [
+    "q7"
+   ]
+  },
+  {
+   "claimId": "C09",
+   "cardIds": [
+    "k9"
+   ],
+   "quizIds": [
+    "q8"
+   ]
+  },
+  {
+   "claimId": "C10",
+   "cardIds": [
+    "k10"
+   ],
+   "quizIds": []
+  }
+ ],
+ "sources": [
+  {
+   "sourceId": "binney-tremaine-2e",
+   "note": "Dynamics, Jeans modelling, halos"
+  },
+  {
+   "sourceId": "sparke-gallagher-2e",
+   "note": "Rotation decomposition and dwarfs"
+  },
+  {
+   "sourceId": "mo-galaxy-formation",
+   "note": "Halo profiles, feedback, alternatives"
+  },
+  {
+   "sourceId": "dodelson-schmidt-3e",
+   "note": "Updated dark-matter status beyond the 2010 galaxy-formation text; laboratory detection remains unconfirmed."
+  }
+ ],
+ "datedFacts": [
+  {
+   "fact": "Dark-matter particle and modified-dynamics status as assessed in Dodelson & Schmidt 3rd ed. (2025), superseding the 2010 assessment; laboratory detection remains unconfirmed and joint tests need periodic refresh",
+   "asOf": "2025",
+   "sourceId": "dodelson-schmidt-3e"
+  }
+ ]
+}

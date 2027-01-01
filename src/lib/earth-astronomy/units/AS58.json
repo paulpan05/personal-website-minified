@@ -1,0 +1,758 @@
+{
+ "id": "AS58",
+ "slug": "cosmic-rays-and-high-energy-neutrinos-galactic",
+ "title": "Cosmic rays and high-energy neutrinos (Galactic)",
+ "half": "astronomy",
+ "sectionId": "astro-e",
+ "sectionTitle": "E Compact objects & high-energy",
+ "prereqs": [
+  "AS06",
+  "AS54"
+ ],
+ "accelerated": false,
+ "hours": 3.5,
+ "question": "Where do Galactic cosmic rays come from, how are they confined, and what do neutrinos add?",
+ "summary": "Cosmic rays are charged particles accelerated mainly at supernova remnant shocks, confined by Galactic magnetic fields for millions of years, with a power-law spectrum steepened by escape. High-energy neutrinos, produced where cosmic rays collide, point back to accelerators that charged particles cannot reveal.",
+ "entry": {
+  "invitation": "Earth is constantly struck by atomic nuclei moving near light speed, some carrying energies beyond any accelerator we can build.",
+  "whyItMatters": "Cosmic rays carry a Galactic energy density comparable to starlight and magnetic fields, so they are a structural component of the interstellar medium, not a curiosity. Neutrinos from the same accelerators travel straight, offering the pointing that charged particles lose.",
+  "shortAnswer": "Cosmic rays are mostly protons and nuclei, with electrons a percent-level component, spanning energies from below a giga-electron-volt to beyond 10^20 electron-volts. Their spectrum is a power law, flux falling roughly as energy to the minus 2.7 below a knee near 3 x 10^15 electron-volts, steepening beyond. Galactic supernova remnant shocks, through diffusive shock acceleration, plausibly supply particles up to the knee; the highest energies require extragalactic sources. Particles do not travel straight: Galactic magnetic fields scatter them, confining giga-electron-volt cosmic rays for about 15 million years, as radioactive secondary nuclei show. When cosmic rays collide with interstellar gas, they produce gamma rays and neutrinos; neutrinos escape unabsorbed and undeflected, so a high-energy neutrino source is a hadronic accelerator identified. Diffuse Galactic neutrino emission is expected from cosmic rays interacting throughout the disk. Gamma rays from pion decay trace the same interactions, but electrons also produce gamma rays, so neutrinos remain the cleanest proof of hadronic acceleration in a source.",
+  "canSay": [
+   "Supernova remnant shocks can supply Galactic cosmic rays up to the knee near 3 x 10^15 eV.",
+   "Secondary-to-primary ratios measure confinement time near 15 million years at GeV energies.",
+   "Spectrum steepening with energy reflects faster escape at higher rigidity.",
+   "Neutrinos point back to hadronic accelerators because they are neutral and weakly interacting."
+  ],
+  "shouldNotClaim": [
+   "Do not claim individual cosmic ray sources are identified from arrival directions at GeV-TeV energies; fields scramble them.",
+   "Do not treat the knee's origin as settled between source limits and escape.",
+   "Do not equate neutrino detection with proof of a specific source class without spectral and spatial evidence."
+  ],
+  "whereThisLands": "Charged particles tell us the Galaxy's accelerator budget but not their addresses; neutrinos and gamma rays supply the pointing."
+ },
+ "claims": [
+  {
+   "id": "C01",
+   "claim": "The cosmic ray spectrum is a power law near E^-2.7 below the knee at about 3 x 10^15 eV."
+  },
+  {
+   "id": "C02",
+   "claim": "Diffusive shock acceleration at supernova remnants produces power-law spectra and can reach knee energies."
+  },
+  {
+   "id": "C03",
+   "claim": "Galactic cosmic ray energy density near 1 eV per cubic centimetre rivals starlight and magnetic fields."
+  },
+  {
+   "id": "C04",
+   "claim": "Boron-to-carbon ratios show grammage and confinement decreasing with energy."
+  },
+  {
+   "id": "C05",
+   "claim": "Beryllium-10 clocks give confinement times near 15 million years at GeV energies."
+  },
+  {
+   "id": "C06",
+   "claim": "Anisotropy limits show cosmic rays are well mixed by Galactic magnetic turbulence."
+  },
+  {
+   "id": "C07",
+   "claim": "Gamma rays from pion decay trace cosmic ray interactions with interstellar gas."
+  },
+  {
+   "id": "C08",
+   "claim": "High-energy neutrinos arise from charged-pion decay in hadronic collisions and point to sources."
+  },
+  {
+   "id": "C09",
+   "claim": "Diffuse Galactic neutrino emission is expected from cosmic ray interactions across the disk, and its level tests the cosmic ray sea."
+  },
+  {
+   "id": "C10",
+   "claim": "Above the ankle near 10^18.5 eV, cosmic rays are predominantly extragalactic."
+  }
+ ],
+ "sections": [
+  {
+   "id": "mechanism",
+   "title": "Mechanism",
+   "bullets": [
+    {
+     "text": "The spectrum is the first fact. Flux falls as a power law, roughly energy to the minus 2.7 from giga-electron-volts to the knee near 3 x 10^15 electron-volts, then steepens to about minus 3.1 until the ankle near 10^18.5, where it flattens again. Power laws signal shock acceleration plus escape.",
+     "claimIds": [
+      "C01"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "carroll-ostlie-2e",
+       "locator": "ch. on cosmic rays and the interstellar medium"
+      }
+     ]
+    },
+    {
+     "text": "Composition is mostly protons, about 90 percent by number, with helium near 9 percent and heavier nuclei tracing source material processed by spallation en route. Electrons are about 1 percent at giga-electron-volt energies but dominate radio synchrotron emission because they radiate efficiently.",
+     "claimIds": [
+      "C01"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "longair-high-energy-3e",
+       "locator": "ch. on cosmic rays and particle acceleration"
+      }
+     ]
+    },
+    {
+     "text": "Energy density makes cosmic rays structural. Near Earth they carry about 1 electron-volt per cubic centimetre, comparable to starlight, thermal gas, and magnetic fields. Their pressure gradient helps drive Galactic winds, and their ionisation heats and chemically processes cold molecular clouds shielded from ultraviolet light.",
+     "claimIds": [
+      "C03"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "draine-ism",
+       "locator": "ch. on cosmic rays in the interstellar medium"
+      }
+     ]
+    },
+    {
+     "text": "Supernova remnants are the leading Galactic accelerators. Diffusive shock acceleration naturally yields power laws near E^-2 at the source; energy-dependent escape steepens the observed spectrum to 2.7. The energy budget works: about 10 percent of supernova kinetic energy into cosmic rays matches the Galactic requirement.",
+     "claimIds": [
+      "C02"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "longair-high-energy-3e",
+       "locator": "ch. on cosmic rays and particle acceleration"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "evidence",
+   "title": "Evidence",
+   "bullets": [
+    {
+     "text": "Maximum energy is the test. Reaching the knee needs magnetic field amplification at remnant shocks to about 100 microgauss, as thin X-ray filaments suggest. Whether the knee marks the accelerator limit for protons, with heavier nuclei reaching higher total energy, or faster Galactic escape, is still argued from composition data.",
+     "claimIds": [
+      "C02"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "longair-high-energy-3e",
+       "locator": "ch. on cosmic rays and particle acceleration"
+      }
+     ]
+    },
+    {
+     "text": "Propagation scrambles directions. A giga-electron-volt proton gyrates in microgauss fields with radius near 10^-6 parsecs and scatters on turbulence, diffusing rather than streaming. Arrival directions are isotropic to about 0.1 percent, so source identification from charged particles alone fails below the highest energies.",
+     "claimIds": [
+      "C06"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "longair-high-energy-3e",
+       "locator": "ch. on cosmic rays and particle acceleration"
+      }
+     ]
+    },
+    {
+     "text": "Secondary nuclei measure the journey. Boron is made almost entirely by spallation of carbon during propagation; the boron-to-carbon ratio gives grammage traversed, about 10 grams per square centimetre at giga-electron-volt energies, falling with energy as escape quickens. That fall explains spectral steepening quantitatively.",
+     "claimIds": [
+      "C04"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "longair-high-energy-3e",
+       "locator": "ch. on cosmic rays and particle acceleration"
+      }
+     ]
+    },
+    {
+     "text": "Radioactive clocks give time, not just grammage. Beryllium-10, half-life 1.4 million years, survives in proportion set by confinement time; measured ratios imply about 15 million years at giga-electron-volt energies. Combined grammage and time imply cosmic rays spend most time in a low-density halo kiloparsecs thick.",
+     "claimIds": [
+      "C05"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "longair-high-energy-3e",
+       "locator": "ch. on cosmic rays and particle acceleration"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "quantitative-reading",
+   "title": "Quantitative reading",
+   "bullets": [
+    {
+     "text": "Gamma rays map interactions. Proton collisions with gas make neutral pions decaying to gamma rays; electron processes add inverse Compton and bremsstrahlung components. The diffuse Galactic gamma-ray glow matches cosmic ray sea models, with excesses near accelerators where fresh particles still concentrate.",
+     "claimIds": [
+      "C07"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "rybicki-lightman",
+       "locator": "ch. on synchrotron and inverse Compton processes"
+      }
+     ]
+    },
+    {
+     "text": "Neutrinos are the hadronic fingerprint. Charged pions from the same collisions decay to neutrinos that escape any source and travel straight. A TeV-PeV neutrino excess from a direction proves protons or nuclei are being accelerated there, something gamma rays alone cannot prove because electrons also make gamma rays.",
+     "claimIds": [
+      "C08"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "longair-high-energy-3e",
+       "locator": "ch. on cosmic rays and particle acceleration"
+      }
+     ]
+    },
+    {
+     "text": "Diffuse Galactic neutrinos are expected at a level set by cosmic rays interacting throughout the disk. Individual Galactic sources are hard to resolve in neutrinos; a diffuse signal at the predicted level would confirm the cosmic ray sea extends across the Galaxy rather than being a local enhancement.",
+     "claimIds": [
+      "C09"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "longair-high-energy-3e",
+       "locator": "ch. on cosmic rays and particle acceleration"
+      }
+     ]
+    },
+    {
+     "text": "PeVatron candidates are regions whose gamma-ray spectra would require particles near peta-electron-volt energies, plausibly near young remnants and massive star clusters. Their spectra and extension test whether protons reach knee energies there or electrons dominate the emission.",
+     "claimIds": [
+      "C02"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "longair-high-energy-3e",
+       "locator": "ch. on cosmic rays and particle acceleration"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "limits-and-frontier",
+   "title": "Limits and frontier",
+   "bullets": [
+    {
+     "text": "Solar modulation filters the low-energy end. The solar wind and its magnetic field suppress cosmic rays below about a giga-electron-volt at Earth, varying with the solar cycle. Interstellar spectra must be unfolded from this modulation before comparing with propagation models.",
+     "claimIds": [
+      "C01"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "longair-high-energy-3e",
+       "locator": "ch. on cosmic rays and particle acceleration"
+      }
+     ]
+    },
+    {
+     "text": "Above the ankle, origin turns extragalactic. Energies beyond 10^18.5 electron-volts exceed Galactic confinement and accelerator limits; composition and anisotropy point to sources outside the Milky Way, likely active galaxies or other extreme environments. Galactic and extragalactic components cross near the ankle.",
+     "claimIds": [
+      "C10"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "longair-high-energy-3e",
+       "locator": "ch. on cosmic rays and particle acceleration"
+      }
+     ]
+    },
+    {
+     "text": "Neutrino astronomy's frontier is source identification: stacking known gamma-ray sources, real-time alerts for electromagnetic follow-up, and larger detectors to resolve the Galactic plane. Each identified hadronic accelerator discriminates between remnant, cluster, and compact-object contributions to the cosmic ray budget overall.",
+     "claimIds": [
+      "C08"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "longair-high-energy-3e",
+       "locator": "ch. on cosmic rays and particle acceleration"
+      }
+     ]
+    },
+    {
+     "text": "Open problems are quantitative: diffusion coefficient structure in the halo, the knee's mechanism, and the electron-to-proton ratio at sources. Precision spectra can reveal breaks and hardening that simple power-law propagation cannot fit, forcing source and transport models to improve together.",
+     "claimIds": [
+      "C01",
+      "C02"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "longair-high-energy-3e",
+       "locator": "ch. on cosmic rays and particle acceleration"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "diagrams": [
+  {
+   "id": "d1",
+   "title": "Cosmic ray spectrum",
+   "kind": "spectrum",
+   "spec": "Log-log plot: x = energy 10^9 to 10^21 eV, y = flux times E^2.7 (arbitrary units) to flatten the power law. Schematic continuous broken power law in flux: index -2.7 below the knee at 3 x 10^15 eV, -3.1 from knee to ankle at 10^18.5 eV, -2.7 above the ankle; annotate solar modulation below 10^9 eV.",
+   "alt": "A power law with knee and ankle separates Galactic from extragalactic populations."
+  },
+  {
+   "id": "d2",
+   "title": "Confinement diagnostics",
+   "kind": "plot",
+   "spec": "Plot: x = energy per nucleon 1 to 1000 GeV (log), y = boron-to-carbon ratio 0.01 to 0.5 (log). Falling curve proportional to E^-0.4 normalised to 0.3 at 1 GeV; annotate grammage 10 g/cm^2 at GeV and confinement 15 Myr from beryllium-10.",
+   "alt": "Secondary ratios show higher-energy cosmic rays escape the Galaxy faster."
+  }
+ ],
+ "practice": {
+  "title": "Power-law flux ratio",
+  "prompt": "Cosmic ray flux follows F proportional to E^-2.7 below the knee. By what factor does flux fall between 10^12 eV and 10^13 eV? Give the ratio F(10^13)/F(10^12).",
+  "checker": {
+   "type": "numeric",
+   "expected": 0.002,
+   "tolerance": 0.0003,
+   "unit": "dimensionless ratio"
+  },
+  "rubric": [
+   "Recognises a decade in energy",
+   "Computes 10^-2.7",
+   "Obtains about 0.0020",
+   "Notes this steep fall drives detector size requirements"
+  ],
+  "solution": "Ratio = (10^13/10^12)^-2.7 = 10^-2.7 = 0.0020. Each decade in energy costs a factor of about 500 in flux, which is why high-energy detectors must be enormous."
+ },
+ "cards": [
+  {
+   "id": "k1",
+   "front": "Spectral index below the knee?",
+   "back": "Flux falls roughly as E^-2.7; knee near 3 x 10^15 eV.",
+   "claimIds": [
+    "C01"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "longair-high-energy-3e",
+     "locator": "ch. on cosmic rays and particle acceleration"
+    }
+   ]
+  },
+  {
+   "id": "k2",
+   "front": "Leading Galactic accelerator?",
+   "back": "Supernova remnant shocks via diffusive shock acceleration.",
+   "claimIds": [
+    "C02"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "longair-high-energy-3e",
+     "locator": "ch. on cosmic rays and particle acceleration"
+    }
+   ]
+  },
+  {
+   "id": "k3",
+   "front": "Cosmic ray energy density near Earth?",
+   "back": "About 1 eV per cubic centimetre, rivalling starlight and fields.",
+   "claimIds": [
+    "C03"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "draine-ism",
+     "locator": "ch. on cosmic rays in the interstellar medium"
+    }
+   ]
+  },
+  {
+   "id": "k4",
+   "front": "What does boron-to-carbon measure?",
+   "back": "Grammage traversed during propagation; falls with energy.",
+   "claimIds": [
+    "C04"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "longair-high-energy-3e",
+     "locator": "ch. on cosmic rays and particle acceleration"
+    }
+   ]
+  },
+  {
+   "id": "k5",
+   "front": "Confinement time at GeV energies?",
+   "back": "About 15 million years, from beryllium-10 survival.",
+   "claimIds": [
+    "C05"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "longair-high-energy-3e",
+     "locator": "ch. on cosmic rays and particle acceleration"
+    }
+   ]
+  },
+  {
+   "id": "k6",
+   "front": "Why can't GeV cosmic rays point to sources?",
+   "back": "Galactic magnetic turbulence diffuses and isotropises them.",
+   "claimIds": [
+    "C06"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "longair-high-energy-3e",
+     "locator": "ch. on cosmic rays and particle acceleration"
+    }
+   ]
+  },
+  {
+   "id": "k7",
+   "front": "Neutrino advantage over gamma rays?",
+   "back": "Neutral and weakly interacting: straight lines, hadronic proof.",
+   "claimIds": [
+    "C08"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "longair-high-energy-3e",
+     "locator": "ch. on cosmic rays and particle acceleration"
+    }
+   ]
+  },
+  {
+   "id": "k8",
+   "front": "Ankle energy and meaning?",
+   "back": "Near 10^18.5 eV; extragalactic component takes over.",
+   "claimIds": [
+    "C10"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "longair-high-energy-3e",
+     "locator": "ch. on cosmic rays and particle acceleration"
+    }
+   ]
+  },
+  {
+   "id": "k9",
+   "front": "What do pion-decay gamma rays trace?",
+   "back": "Cosmic ray collisions with interstellar gas, via neutral-pion decay; electrons add competing gamma-ray components.",
+   "claimIds": [
+    "C07"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "rybicki-lightman",
+     "locator": "ch. on synchrotron and inverse Compton processes"
+    }
+   ]
+  },
+  {
+   "id": "k10",
+   "front": "Expected diffuse Galactic neutrinos?",
+   "back": "Emission from cosmic rays interacting across the disk, at a level testing the Galaxy-wide cosmic ray sea.",
+   "claimIds": [
+    "C09"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "longair-high-energy-3e",
+     "locator": "ch. on cosmic rays and particle acceleration"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "q1",
+   "question": "The knee in the cosmic ray spectrum is near:",
+   "options": [
+    "3 x 10^15 electron-volts",
+    "10^9 electron-volts, at solar energies",
+    "10^21 electron-volts, beyond all sources",
+    "exactly the proton rest-mass energy"
+   ],
+   "answerIndex": 0,
+   "explanation": "The knee marks steepening near 3 PeV.",
+   "claimIds": [
+    "C01"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "carroll-ostlie-2e",
+     "locator": "ch. on cosmic rays and the interstellar medium"
+    }
+   ]
+  },
+  {
+   "id": "q2",
+   "question": "Boron in cosmic rays is mainly produced by:",
+   "options": [
+    "fusion inside massive star cores",
+    "decay of radioactive nickel nuclei",
+    "spallation of carbon during propagation",
+    "acceleration at the solar wind termination shock"
+   ],
+   "answerIndex": 2,
+   "explanation": "Boron is a secondary nucleus, measuring grammage.",
+   "claimIds": [
+    "C04"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "longair-high-energy-3e",
+     "locator": "ch. on cosmic rays and particle acceleration"
+    }
+   ]
+  },
+  {
+   "id": "q3",
+   "question": "A confinement time of 15 million years comes from:",
+   "options": [
+    "direct timing of individual particles",
+    "orbital motion of the Sun in the Galaxy",
+    "the age of the oldest supernova remnant",
+    "survival of radioactive beryllium-10"
+   ],
+   "answerIndex": 3,
+   "explanation": "Radioactive clocks measure residence time.",
+   "claimIds": [
+    "C05"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "longair-high-energy-3e",
+     "locator": "ch. on cosmic rays and particle acceleration"
+    }
+   ]
+  },
+  {
+   "id": "q4",
+   "question": "High-energy neutrinos identify hadronic accelerators because electrons:",
+   "options": [
+    "cannot be accelerated to high energies",
+    "are absorbed by Galactic magnetic fields",
+    "decay before leaving their sources",
+    "make gamma rays but not neutrinos"
+   ],
+   "answerIndex": 3,
+   "explanation": "Neutrinos require pion production by nuclei.",
+   "claimIds": [
+    "C08"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "longair-high-energy-3e",
+     "locator": "ch. on cosmic rays and particle acceleration"
+    }
+   ]
+  },
+  {
+   "id": "q5",
+   "question": "Diffusive shock acceleration predicts source spectra near:",
+   "options": [
+    "thermal Maxwellian distributions",
+    "a single line at the shock energy",
+    "E^-5, far steeper than observed",
+    "E^-2 power laws before escape steepening"
+   ],
+   "answerIndex": 3,
+   "explanation": "Escape steepens E^-2 to the observed 2.7.",
+   "claimIds": [
+    "C02"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "longair-high-energy-3e",
+     "locator": "ch. on cosmic rays and particle acceleration"
+    }
+   ]
+  },
+  {
+   "id": "q6",
+   "question": "Cosmic ray anisotropy at TeV energies is small because:",
+   "options": [
+    "sources surround Earth uniformly in space",
+    "magnetic scattering diffuses particle directions",
+    "particles travel slower than light greatly",
+    "detectors cannot measure arrival directions"
+   ],
+   "answerIndex": 1,
+   "explanation": "Diffusion isotropises the flux to about 0.1 percent.",
+   "claimIds": [
+    "C06"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "longair-high-energy-3e",
+     "locator": "ch. on cosmic rays and particle acceleration"
+    }
+   ]
+  },
+  {
+   "id": "q7",
+   "question": "Above the ankle, cosmic rays are believed to be:",
+   "options": [
+    "produced in the solar corona",
+    "confined forever in the Galactic halo",
+    "predominantly extragalactic in origin",
+    "mostly electrons rather than nuclei"
+   ],
+   "answerIndex": 2,
+   "explanation": "Galactic accelerators and confinement fail at those energies.",
+   "claimIds": [
+    "C10"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "longair-high-energy-3e",
+     "locator": "ch. on cosmic rays and particle acceleration"
+    }
+   ]
+  },
+  {
+   "id": "q8",
+   "question": "Diffuse Galactic neutrino emission at the predicted level would confirm:",
+   "options": [
+    "cosmic rays interact throughout the disk",
+    "one single source powers all cosmic rays",
+    "neutrinos are absorbed in the disk",
+    "the knee is caused by neutrino losses"
+   ],
+   "answerIndex": 0,
+   "explanation": "The predicted signal traces a Galaxy-wide cosmic ray sea.",
+   "claimIds": [
+    "C09"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "longair-high-energy-3e",
+     "locator": "ch. on cosmic rays and particle acceleration"
+    }
+   ]
+  }
+ ],
+ "coverage": [
+  {
+   "claimId": "C01",
+   "cardIds": [
+    "k1"
+   ],
+   "quizIds": [
+    "q1"
+   ]
+  },
+  {
+   "claimId": "C02",
+   "cardIds": [
+    "k2"
+   ],
+   "quizIds": [
+    "q5"
+   ]
+  },
+  {
+   "claimId": "C03",
+   "cardIds": [
+    "k3"
+   ],
+   "quizIds": []
+  },
+  {
+   "claimId": "C04",
+   "cardIds": [
+    "k4"
+   ],
+   "quizIds": [
+    "q2"
+   ]
+  },
+  {
+   "claimId": "C05",
+   "cardIds": [
+    "k5"
+   ],
+   "quizIds": [
+    "q3"
+   ]
+  },
+  {
+   "claimId": "C06",
+   "cardIds": [
+    "k6"
+   ],
+   "quizIds": [
+    "q6"
+   ]
+  },
+  {
+   "claimId": "C07",
+   "cardIds": [
+    "k9"
+   ],
+   "quizIds": []
+  },
+  {
+   "claimId": "C08",
+   "cardIds": [
+    "k7"
+   ],
+   "quizIds": [
+    "q4"
+   ]
+  },
+  {
+   "claimId": "C09",
+   "cardIds": [
+    "k10"
+   ],
+   "quizIds": [
+    "q8"
+   ]
+  },
+  {
+   "claimId": "C10",
+   "cardIds": [
+    "k8"
+   ],
+   "quizIds": [
+    "q7"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "sourceId": "longair-high-energy-3e",
+   "note": "Primary cosmic ray origin and propagation treatment."
+  },
+  {
+   "sourceId": "draine-ism",
+   "note": "Cosmic rays as ISM pressure and ionisation source."
+  },
+  {
+   "sourceId": "rybicki-lightman",
+   "note": "Radiation signatures of cosmic ray electrons."
+  },
+  {
+   "sourceId": "carroll-ostlie-2e",
+   "note": "Undergraduate spectrum and confinement summary."
+  }
+ ],
+ "datedFacts": [
+  {
+   "fact": "Knee near 3 x 10^15 eV and ankle near 10^18.5 eV as established spectrum features; diffuse Galactic neutrinos stated as prediction",
+   "asOf": "2026-12-31",
+   "sourceId": "longair-high-energy-3e"
+  }
+ ],
+ "code": {
+  "language": "python",
+  "title": "Fitting a cosmic ray power-law spectrum",
+  "code": "import numpy as np\nrng=np.random.default_rng(9)\nE=np.logspace(9,15,40)                 # eV, below the knee\nflux=1e4*(E/1e9)**-2.7*np.exp(rng.normal(0,0.05,40))  # synthetic, 5% noise\nslope,intercept=np.polyfit(np.log10(E),np.log10(flux),1)\nprint(f'fitted spectral index {-slope:.2f} (injected 2.70)')\nprint(f'flux ratio 10^15/10^9 eV: {(1e6)**slope:.2e}')",
+  "explanation": "Log-log fitting recovers the spectral index of a synthetic cosmic ray spectrum."
+ }
+}

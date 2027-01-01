@@ -1,0 +1,763 @@
+{
+ "id": "AS60",
+ "slug": "ism-ii-dust-extinction-curves-infrared-emission",
+ "title": "ISM II: dust, extinction curves, infrared emission",
+ "half": "astronomy",
+ "sectionId": "astronomy-f",
+ "sectionTitle": "F ISM & Milky Way",
+ "prereqs": [
+  "AS09",
+  "AS59"
+ ],
+ "accelerated": false,
+ "hours": 3.0,
+ "question": "How does interstellar dust redden and dim starlight, and how do we correct for it?",
+ "summary": "Dust grains, about one percent of interstellar medium (ISM) mass, absorb and scatter starlight with wavelength-dependent efficiency, reddening spectra and reradiating energy in the infrared. Extinction curves, the 2175-angstrom bump, and polarisation reveal grain size and composition, and corrections underpin every photometric distance.",
+ "entry": {
+  "invitation": "Starlight reaching us has been filtered: blue light is scattered away by dust, leaving stars dimmer and redder than they truly are.",
+  "whyItMatters": "Correcting that filtering is prerequisite for distances, stellar parameters, and galaxy colours. Dust also reradiates in the infrared, heats gas, and provides surfaces where molecules form, so it is an actor, not just a nuisance.",
+  "shortAnswer": "Interstellar dust is solid grains, silicates and carbonaceous material, from nanometres to a fraction of a micrometre, totalling roughly one percent of interstellar mass. Grains absorb and scatter light more efficiently at short wavelengths, so stars behind dust appear dimmed and reddened. Extinction in magnitudes, A_lambda, follows a curve with wavelength: roughly inverse wavelength in the optical, a broad bump at 2175 angstroms in the ultraviolet attributed to small carbonaceous grains, and a steep far-ultraviolet rise. The ratio R_V = A_V/E(B-V), total to selective extinction, averages 3.1 in the Milky Way and varies with environment, tracing mean grain size. Absorbed energy re-emerges as infrared emission, from polycyclic aromatic hydrocarbon (PAH) features in the mid-infrared to thermal continuum peaking near 100 micrometres for cold grains. Aligned grains polarise transmitted light, mapping magnetic field direction in the plane of the sky. Every photometric measurement, from Cepheid distances to galaxy colours, carries a dust correction whose uncertainty must be budgeted.",
+  "canSay": [
+   "Extinction dims and reddens; A_V is about 3.1 times E(B-V) on average in the Milky Way.",
+   "The 2175-angstrom bump traces small carbonaceous grains and varies between sightlines.",
+   "Absorbed starlight re-emerges in the infrared, balancing the energy budget.",
+   "Polarisation by aligned grains maps plane-of-sky magnetic field orientation."
+  ],
+  "shouldNotClaim": [
+   "Do not assume R_V = 3.1 universally; it varies with environment and galaxy.",
+   "Do not confuse extinction with absorption alone; scattering removes light from the beam too.",
+   "Do not deredden with a single colour when intrinsic colour is uncertain."
+  ],
+  "whereThisLands": "Dust is a filter, a heater, a catalyst, and a magnetic tracer; correcting its extinction is inseparable from measuring anything photometric."
+ },
+ "claims": [
+  {
+   "id": "C01",
+   "claim": "Dust is about one percent of interstellar medium mass, in silicate and carbonaceous grains up to sub-micrometre sizes."
+  },
+  {
+   "id": "C02",
+   "claim": "Extinction is stronger at shorter wavelengths, reddening and dimming background stars."
+  },
+  {
+   "id": "C03",
+   "claim": "R_V = A_V/E(B-V) averages 3.1 in the Milky Way and varies with grain size distribution."
+  },
+  {
+   "id": "C04",
+   "claim": "The 2175-angstrom extinction bump is attributed to small carbonaceous grains or polycyclic aromatic hydrocarbons (PAHs)."
+  },
+  {
+   "id": "C05",
+   "claim": "Absorbed energy reradiates in the infrared, with PAH features and a far-infrared thermal peak near 100 to 200 micrometres."
+  },
+  {
+   "id": "C06",
+   "claim": "Aligned non-spherical grains polarise starlight, tracing magnetic field direction in the plane of the sky."
+  },
+  {
+   "id": "C07",
+   "claim": "Dust provides surfaces for H2 formation and shields molecules from ultraviolet destruction."
+  },
+  {
+   "id": "C08",
+   "claim": "Extinction curves differ between the Milky Way, Large Magellanic Cloud (LMC), and Small Magellanic Cloud (SMC), reflecting grain processing and metallicity."
+  },
+  {
+   "id": "C09",
+   "claim": "Infrared emission measures dust mass and temperature, hence gas mass where carbon monoxide (CO) emission fails."
+  },
+  {
+   "id": "C10",
+   "claim": "Dust corrections are a leading systematic in photometric distances and stellar parameters."
+  }
+ ],
+ "sections": [
+  {
+   "id": "mechanism",
+   "title": "Mechanism",
+   "bullets": [
+    {
+     "text": "Grains are small and mixed. Sizes run from nanometres, molecules like polycyclic aromatic hydrocarbons, to about 0.25 micrometres, with numbers rising steeply toward small sizes. Silicates account for the 9.7 and 18 micrometre absorption features; carbonaceous material accounts for much of the ultraviolet extinction and infrared bands.",
+     "claimIds": [
+      "C01"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "draine-ism",
+       "locator": "dust grains: size distribution and composition"
+      }
+     ]
+    },
+    {
+     "text": "Extinction is absorption plus scattering out of the beam. A grain removes light efficiently when its size is comparable to the wavelength, so blue and ultraviolet light suffer most. The result is reddening: colour excess E(B-V), blue (B) minus visual (V), measures how much the blue band is dimmed relative to the visual.",
+     "claimIds": [
+      "C02"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "rybicki-lightman",
+       "locator": "ch. on scattering and radiative transfer"
+      }
+     ]
+    },
+    {
+     "text": "Total extinction scales with selective extinction through R_V. The Milky Way average A_V near 3.1 E(B-V) means a colour excess of 0.5 magnitudes implies 1.55 magnitudes of visual dimming, a factor of four in flux. Sightlines through dense clouds show larger R_V, indicating bigger average grains.",
+     "claimIds": [
+      "C03"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "draine-ism",
+       "locator": "extinction and reddening: R_V and colour excess"
+      }
+     ]
+    },
+    {
+     "text": "The extinction curve has structure. A broad bump at 2175 angstroms, width near 470 angstroms, about one inverse micrometre in inverse-wavelength units,, appears in most Milky Way sightlines and weakens in the Magellanic Clouds. Its carrier is small carbonaceous grains; bump strength varying independently of total extinction shows grain populations are processed by environment.",
+     "claimIds": [
+      "C04"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "draine-ism",
+       "locator": "extinction curves and the 2175-angstrom bump"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "evidence",
+   "title": "Evidence",
+   "bullets": [
+    {
+     "text": "Far-ultraviolet extinction rises steeply, demanding abundant very small grains. Those same grains, heated by single photons to hundreds of kelvin briefly, emit mid-infrared bands. Extinction curve and infrared spectrum are two views of one size distribution, and models must fit both simultaneously.",
+     "claimIds": [
+      "C04",
+      "C05"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "draine-ism",
+       "locator": "far-ultraviolet extinction and small-grain infrared emission"
+      }
+     ]
+    },
+    {
+     "text": "Energy balance closes the budget. Starlight absorbed by dust, roughly a third of Galactic stellar luminosity, re-emerges in the infrared. Cold grains near 15 to 20 kelvin peak near 100 to 200 micrometres; warm grains near hot stars emit at shorter wavelengths. Infrared luminosity therefore measures obscured star formation.",
+     "claimIds": [
+      "C05"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "draine-ism",
+       "locator": "infrared emission and dust energy balance"
+      }
+     ]
+    },
+    {
+     "text": "PAH features, from the polycyclic aromatic hydrocarbons named earlier, fingerprint carbon chemistry. Bands at 3.3, 6.2, 7.7, 8.6, and 11.3 micrometres come from aromatic molecules fluorescing after ultraviolet absorption. Their strength relative to continuum traces radiation hardness and PAH survival, dropping in harsh fields near massive stars and active nuclei.",
+     "claimIds": [
+      "C05"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "draine-ism",
+       "locator": "PAH infrared bands"
+      }
+     ]
+    },
+    {
+     "text": "Polarisation maps magnetic fields. Non-spherical grains align with the Galactic magnetic field, spinning with long axes perpendicular to it, and preferentially extinguish one polarisation. Starlight polarisation up to several percent, peaking in the visual, gives field direction in the plane of the sky along each sightline.",
+     "claimIds": [
+      "C06"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "draine-ism",
+       "locator": "grain alignment and starlight polarisation"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "quantitative-reading",
+   "title": "Quantitative reading",
+   "bullets": [
+    {
+     "text": "Dust enables molecules. Hydrogen atoms stick to grain surfaces, meet, and leave as H2 far faster than gas-phase routes allow. Grains also shield cloud interiors from ultraviolet, letting carbon monoxide (CO) and complex molecules survive. Without dust, molecular cloud chemistry and much of star formation physics changes.",
+     "claimIds": [
+      "C07"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "draine-ism",
+       "locator": "molecule formation on grain surfaces"
+      }
+     ]
+    },
+    {
+     "text": "Grain growth and destruction cycle material. Grains grow by accretion and coagulation in dense clouds, shatter in shocks, and are sputtered, eroded atom by atom, in hot gas. Supernova shocks destroy a significant fraction; asymptotic giant branch stars and supernovae inject fresh grains. The balance sets dust-to-gas ratio near 1 percent by mass locally.",
+     "claimIds": [
+      "C01"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "draine-ism",
+       "locator": "grain growth, destruction and dust-to-gas ratio"
+      }
+     ]
+    },
+    {
+     "text": "Extinction laws vary by galaxy. The Small Magellanic Cloud (SMC) curve has a weak bump and a steep, not grey, far-ultraviolet rise. Starburst attenuation curves are by contrast greyer, meaning flatter with wavelength, because they include geometry and scattering back into the beam. Applying a Milky Way correction to other galaxies without checking is a known systematic.",
+     "claimIds": [
+      "C08"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "draine-ism",
+       "locator": "extinction laws in the Magellanic Clouds and starbursts"
+      }
+     ]
+    },
+    {
+     "text": "Attenuation is not extinction. In unresolved galaxies, stars and dust mix geometrically, and scattered light re-enters the beam, so effective dimming is greyer than a foreground screen. Radiative transfer modelling, not a single R_V, connects observed colours to intrinsic populations in that regime.",
+     "claimIds": [
+      "C08",
+      "C10"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "draine-ism",
+       "locator": "attenuation versus extinction in unresolved galaxies"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "limits-and-frontier",
+   "title": "Limits and frontier",
+   "bullets": [
+    {
+     "text": "Infrared emission weighs gas. Dust continuum flux, with temperature from the spectral peak, gives dust mass; multiplying by gas-to-dust ratio estimates total gas where carbon monoxide (CO) is faint or dissociated, the so-called CO-dark molecular gas, molecular gas CO emission misses. Temperature errors propagate steeply into mass through the Planck function.",
+     "claimIds": [
+      "C09"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "draine-ism",
+       "locator": "dust continuum as a gas-mass tracer"
+      }
+     ]
+    },
+    {
+     "text": "Dereddening is an inference with degeneracies. Intrinsic colour, extinction, and R_V trade against each other; spectroscopic temperature or multi-band photometry breaks the tie. Distance work budgets extinction uncertainty explicitly: 0.1 magnitude error in A_V is 5 percent in distance, as with any modulus term.",
+     "claimIds": [
+      "C10"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "carroll-ostlie-2e",
+       "locator": "ch. on interstellar dust and reddening"
+      }
+     ]
+    },
+    {
+     "text": "Dust in other environments tests universality. Dust in early galaxies would require rapid grain production by supernovae or growth in dense gas, and their extinction curves, where measurable, test whether Milky Way templates apply at early times, rather than assuming one universal curve everywhere.",
+     "claimIds": [
+      "C08"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "draine-ism",
+       "locator": "dust and extinction in early galaxies"
+      }
+     ]
+    },
+    {
+     "text": "Frontier work combines extinction tomography, mapping dust in three dimensions from stellar colours and Gaia distances, with polarisation surveys. The goal is a Galaxy-wide dust and field map that turns extinction from a per-star nuisance into a measured foreground with known uncertainty.",
+     "claimIds": [
+      "C10"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "esa-gaia-dr3",
+       "locator": "Gaia DR3 release documentation, astrometry"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "diagrams": [
+  {
+   "id": "d1",
+   "title": "Extinction curves",
+   "kind": "spectrum",
+   "spec": "Schematic plot, both curves on the same normalisation: x = inverse wavelength 0 to 8 per micrometre, y = A_lambda/E(B-V) 0 to 18. Anchor points (inverse wavelength, Milky Way with R_V = 3.1, SMC with R_V ≈ 2.7), schematic shapes after the extinction-curve discussion in Draine, not measured data: (0, 0, 0), (1.8, 3.1, 2.7) at V, (2.3, 4.1, 3.7) at B, (2.7, 5.0, 4.7), (3.5, 6.2, 6.8), (4.6, 9.0, 8.2) at the 2175-angstrom bump, where the Milky Way bumps and the SMC rises smoothly, (6, 8.0, 11.3), (8, 10.0, 17.0) far-ultraviolet rise; mark B and V bands. The SMC sits lower at V because its R_V is smaller, then far higher in the far ultraviolet because its curve is steeper.",
+   "alt": "On a common A_lambda/E(B-V) scale, the SMC curve starts below the Milky Way at V, lacks its ultraviolet bump, then rises far more steeply into the far ultraviolet."
+  },
+  {
+   "id": "d2",
+   "title": "Dust infrared spectrum",
+   "kind": "spectrum",
+   "spec": "Log-log schematic plot: x = wavelength 1 to 1000 micrometres, y = flux density arbitrary units. PAH spikes at 3.3, 6.2, 7.7, 11.3 micrometres, warm continuum, and a cold modified-blackbody continuum F_lambda proportional to lambda^-beta times the Planck function with emissivity index beta = 1.5, peaking near 123 micrometres for 18 K grains (a pure blackbody, beta = 0, would peak near 162 micrometres); annotate silicate absorption at 9.7 micrometres.",
+   "alt": "Absorbed starlight re-emerges as PAH bands plus thermal far-infrared continuum."
+  }
+ ],
+ "practice": {
+  "title": "Distance with extinction correction",
+  "prompt": "A star has apparent magnitude m = 14.00, absolute magnitude M = 4.00, and colour excess E(B-V) = 0.50 mag. With R_V = 3.1, compute its distance in parsecs.",
+  "checker": {
+   "type": "numeric",
+   "expected": 490,
+   "tolerance": 25,
+   "unit": "pc"
+  },
+  "rubric": [
+   "Computes A_V = 1.55 mag",
+   "Forms corrected modulus 8.45 mag",
+   "Converts to about 490 pc",
+   "Notes R_V variation as a systematic"
+  ],
+  "solution": "A_V = 3.1 x 0.50 = 1.55 mag. mu0 = m - M - A_V = 14.00 - 4.00 - 1.55 = 8.45 mag. Distance = 10^((8.45+5)/5) = 10^2.69, about 490 pc. If R_V differed by 0.5, A_V would shift 0.25 mag and distance by about 12 percent."
+ },
+ "cards": [
+  {
+   "id": "k1",
+   "front": "Dust mass fraction and composition?",
+   "back": "About 1 percent of interstellar medium mass; silicate and carbonaceous grains.",
+   "claimIds": [
+    "C01"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "draine-ism",
+     "locator": "dust grains: size distribution and composition"
+    }
+   ]
+  },
+  {
+   "id": "k2",
+   "front": "R_V definition and Milky Way average?",
+   "back": "A_V/E(B-V), averaging 3.1; larger in dense clouds.",
+   "claimIds": [
+    "C03"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "draine-ism",
+     "locator": "extinction and reddening: R_V and colour excess"
+    }
+   ]
+  },
+  {
+   "id": "k3",
+   "front": "2175-angstrom bump carrier?",
+   "back": "Small carbonaceous grains or polycyclic aromatic hydrocarbons (PAHs); varies by environment.",
+   "claimIds": [
+    "C04"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "draine-ism",
+     "locator": "extinction curves and the 2175-angstrom bump"
+    }
+   ]
+  },
+  {
+   "id": "k4",
+   "front": "Where does absorbed starlight go?",
+   "back": "Reradiated in infrared: PAH bands plus far-infrared continuum.",
+   "claimIds": [
+    "C05"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "draine-ism",
+     "locator": "infrared emission and dust energy balance"
+    }
+   ]
+  },
+  {
+   "id": "k5",
+   "front": "Why do stars behind dust look redder?",
+   "back": "Grains remove blue light more efficiently than red, so transmitted light is dimmed and reddened.",
+   "claimIds": [
+    "C02"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "openstax-astronomy-2e",
+     "locator": "ch. on interstellar dust"
+    }
+   ]
+  },
+  {
+   "id": "k6",
+   "front": "Polarisation mechanism?",
+   "back": "Aligned non-spherical grains extinguish one polarisation, tracing plane-of-sky magnetic field direction.",
+   "claimIds": [
+    "C06"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "draine-ism",
+     "locator": "grain alignment and starlight polarisation"
+    }
+   ]
+  },
+  {
+   "id": "k7",
+   "front": "Dust role in H2 formation?",
+   "back": "Grain surfaces catalyse H atom recombination into H2.",
+   "claimIds": [
+    "C07"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "draine-ism",
+     "locator": "molecule formation on grain surfaces"
+    }
+   ]
+  },
+  {
+   "id": "k8",
+   "front": "How does infrared emission weigh gas?",
+   "back": "Dust continuum flux and temperature give dust mass; a gas-to-dust ratio then estimates gas where carbon monoxide (CO) fails.",
+   "claimIds": [
+    "C09"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "draine-ism",
+     "locator": "dust continuum as a gas-mass tracer"
+    }
+   ]
+  },
+  {
+   "id": "k9",
+   "front": "Small Magellanic Cloud (SMC) curve difference?",
+   "back": "Weak bump, steep far-ultraviolet rise versus Milky Way.",
+   "claimIds": [
+    "C08"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "draine-ism",
+     "locator": "extinction laws in the Magellanic Clouds and starbursts"
+    }
+   ]
+  },
+  {
+   "id": "k10",
+   "front": "0.1 mag A_V error in distance?",
+   "back": "About 5 percent, like any distance-modulus term.",
+   "claimIds": [
+    "C10"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "carroll-ostlie-2e",
+     "locator": "ch. on interstellar dust and reddening"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "q1",
+   "question": "A colour excess E(B-V) = 0.5 with R_V = 3.1 implies visual extinction of:",
+   "options": [
+    "6.2 magnitudes of dimming in V",
+    "1.55 magnitudes of dimming in V",
+    "0.16 magnitudes of dimming in V",
+    "3.1 magnitudes of dimming in V"
+   ],
+   "answerIndex": 1,
+   "explanation": "A_V = R_V x E(B-V) = 1.55 mag.",
+   "claimIds": [
+    "C03"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "draine-ism",
+     "locator": "extinction and reddening: R_V and colour excess"
+    }
+   ]
+  },
+  {
+   "id": "q2",
+   "question": "Stars behind dust appear redder because grains remove:",
+   "options": [
+    "blue light more efficiently than red",
+    "red light more efficiently than blue",
+    "all wavelengths exactly equally well",
+    "only infrared light from the beam"
+   ],
+   "answerIndex": 0,
+   "explanation": "Extinction rises toward shorter wavelengths.",
+   "claimIds": [
+    "C02"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "carroll-ostlie-2e",
+     "locator": "ch. on interstellar dust and reddening"
+    }
+   ]
+  },
+  {
+   "id": "q3",
+   "question": "The 2175-angstrom bump is strongest in:",
+   "options": [
+    "Small Magellanic Cloud sightlines",
+    "completely dust-free regions",
+    "typical Milky Way sightlines",
+    "the far-infrared part of spectra"
+   ],
+   "answerIndex": 2,
+   "explanation": "The bump weakens in the Magellanic Clouds.",
+   "claimIds": [
+    "C04",
+    "C08"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "draine-ism",
+     "locator": "extinction curves and the 2175-angstrom bump"
+    }
+   ]
+  },
+  {
+   "id": "q4",
+   "question": "Infrared dust emission ultimately balances:",
+   "options": [
+    "gravitational energy of the Galaxy",
+    "cosmic ray energy density alone",
+    "thermal energy of hot X-ray gas",
+    "energy absorbed from starlight"
+   ],
+   "answerIndex": 3,
+   "explanation": "Absorbed optical/UV re-emerges in the infrared.",
+   "claimIds": [
+    "C05"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "draine-ism",
+     "locator": "infrared emission and dust energy balance"
+    }
+   ]
+  },
+  {
+   "id": "q5",
+   "question": "Starlight polarisation by dust reveals:",
+   "options": [
+    "the surface temperature of the background star",
+    "the chemical age and composition of grains",
+    "the distance to each background star measured",
+    "magnetic field direction in the plane of sky"
+   ],
+   "answerIndex": 3,
+   "explanation": "Aligned grains polarise transmitted light; the polarisation angle gives the magnetic field direction projected on the plane of the sky, not its line-of-sight component.",
+   "claimIds": [
+    "C06"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "draine-ism",
+     "locator": "grain alignment and starlight polarisation"
+    }
+   ]
+  },
+  {
+   "id": "q6",
+   "question": "Larger R_V along a sightline generally indicates:",
+   "options": [
+    "purely molecular gas absorption",
+    "smaller average grain sizes",
+    "larger average grain sizes",
+    "no dust along the sightline"
+   ],
+   "answerIndex": 2,
+   "explanation": "Greyer extinction means bigger grains.",
+   "claimIds": [
+    "C03"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "draine-ism",
+     "locator": "extinction and reddening: R_V and colour excess"
+    }
+   ]
+  },
+  {
+   "id": "q7",
+   "question": "PAH infrared bands are produced by:",
+   "options": [
+    "recombination of ionised hydrogen gas clouds",
+    "aromatic molecules fluorescing in ultraviolet",
+    "synchrotron radiation from cosmic-ray electrons",
+    "thermal emission from cold large dust grains"
+   ],
+   "answerIndex": 1,
+   "explanation": "Single photons transiently heat PAH molecules.",
+   "claimIds": [
+    "C05"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "draine-ism",
+     "locator": "PAH infrared bands"
+    }
+   ]
+  },
+  {
+   "id": "q8",
+   "question": "Applying Milky Way extinction to another galaxy risks error because:",
+   "options": [
+    "dust exists only in the Milky Way",
+    "R_V is identical in every galaxy",
+    "extinction curves vary with environment",
+    "colours cannot be measured elsewhere"
+   ],
+   "answerIndex": 2,
+   "explanation": "Grain populations are processed differently by environment.",
+   "claimIds": [
+    "C08"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "draine-ism",
+     "locator": "extinction laws in the Magellanic Clouds and starbursts"
+    }
+   ]
+  }
+ ],
+ "coverage": [
+  {
+   "claimId": "C01",
+   "cardIds": [
+    "k1"
+   ],
+   "quizIds": []
+  },
+  {
+   "claimId": "C02",
+   "cardIds": [
+    "k5"
+   ],
+   "quizIds": [
+    "q2"
+   ]
+  },
+  {
+   "claimId": "C03",
+   "cardIds": [
+    "k2"
+   ],
+   "quizIds": [
+    "q1",
+    "q6"
+   ]
+  },
+  {
+   "claimId": "C04",
+   "cardIds": [
+    "k3"
+   ],
+   "quizIds": [
+    "q3"
+   ]
+  },
+  {
+   "claimId": "C05",
+   "cardIds": [
+    "k4"
+   ],
+   "quizIds": [
+    "q4",
+    "q7"
+   ]
+  },
+  {
+   "claimId": "C06",
+   "cardIds": [
+    "k6"
+   ],
+   "quizIds": [
+    "q5"
+   ]
+  },
+  {
+   "claimId": "C07",
+   "cardIds": [
+    "k7"
+   ],
+   "quizIds": []
+  },
+  {
+   "claimId": "C08",
+   "cardIds": [
+    "k9"
+   ],
+   "quizIds": [
+    "q3",
+    "q8"
+   ]
+  },
+  {
+   "claimId": "C09",
+   "cardIds": [
+    "k8"
+   ],
+   "quizIds": []
+  },
+  {
+   "claimId": "C10",
+   "cardIds": [
+    "k10"
+   ],
+   "quizIds": []
+  }
+ ],
+ "sources": [
+  {
+   "sourceId": "draine-ism",
+   "note": "Primary dust physics and extinction curve treatment."
+  },
+  {
+   "sourceId": "carroll-ostlie-2e",
+   "note": "Undergraduate extinction and reddening summary."
+  },
+  {
+   "sourceId": "rybicki-lightman",
+   "note": "Scattering and absorption formalism."
+  },
+  {
+   "sourceId": "openstax-astronomy-2e",
+   "note": "Reddening and interstellar dust at introductory depth."
+  },
+  {
+   "sourceId": "esa-gaia-dr3",
+   "note": "Gaia DR3 distances for extinction tomography."
+  }
+ ],
+ "datedFacts": [
+  {
+   "fact": "Gaia DR3, released 2022-06-13, provides distances enabling three-dimensional extinction tomography",
+   "asOf": "2022-06-13 (Gaia DR3 release)",
+   "sourceId": "esa-gaia-dr3"
+  }
+ ],
+ "code": {
+  "language": "python",
+  "title": "Dereddening and distance from extinction",
+  "code": "import numpy as np\n# sightlines: colour excess E(B-V), apparent mag, absolute mag\nEBV=np.array([0.1,0.3,0.5,0.8,1.2])\nm=np.array([10.0,11.5,14.0,15.2,17.0]); M=4.0; Rv=3.1\nAV=Rv*EBV\nmu=m-M-AV\nd_pc=10**((mu+5)/5)\nfor e,a,mm,d in zip(EBV,AV,mu,d_pc):\n    print(f'E(B-V)={e:.1f}  A_V={a:.2f}  mu0={mm:.2f}  d={d:.0f} pc')",
+  "explanation": "Extinction correction converts apparent magnitudes to distances sightline by sightline."
+ }
+}

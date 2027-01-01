@@ -1,0 +1,767 @@
+{
+ "id": "AS50",
+ "slug": "stellar-populations-clusters-isochrone-fitting",
+ "title": "Stellar populations, clusters, isochrone fitting",
+ "half": "astronomy",
+ "sectionId": "astro-d",
+ "sectionTitle": "D Stars & stellar evolution",
+ "prereqs": [
+  "AS37",
+  "AS42"
+ ],
+ "accelerated": true,
+ "hours": 3.5,
+ "question": "How does a single snapshot of a star cluster reveal its age, composition, and distance?",
+ "summary": "A coeval cluster turns the Hertzsprung-Russell diagram into a clock: the main-sequence turnoff mass falls with age in a predictable way. Isochrone fitting reads age, metallicity, distance, and reddening together, with degeneracies that must be stated rather than hidden.",
+ "entry": {
+  "invitation": "A star cluster is a family photograph: every star was born at nearly the same time from the same gas, but the massive siblings age far faster than the small ones.",
+  "whyItMatters": "Clusters calibrate stellar evolution itself, because one age and one composition must explain hundreds of stars at once. They also date the Milky Way's assembly, since globular clusters are among its oldest surviving structures.",
+  "shortAnswer": "Stars in a cluster share, to good approximation, one birth time and one initial composition, differing mainly in mass. Massive stars exhaust core hydrogen quickly, so as a cluster ages the most massive stars still on the main sequence, the turnoff, move to lower mass, lower luminosity, and redder colour. An isochrone is the theoretical curve of stars of one age and composition across all masses in a colour-magnitude diagram; fitting it to a cluster's diagram estimates age, metallicity, distance, and dust reddening simultaneously. Young open clusters show turnoffs at several solar masses and ages of millions of years; globular clusters turn off near 0.8 solar masses at ages around 12 billion years. The fit is degenerate: older, more metal-rich, more reddened, and more distant can look similar, so spectroscopy, parallaxes, and the shapes of the giant branch and horizontal branch are needed to break the ties. That joint fitting, with degeneracies stated, is the difference between an age estimate and an age claim.",
+  "canSay": [
+   "Turnoff mass decreases with cluster age roughly as age to the minus 0.4 power.",
+   "An isochrone is a one-age, one-composition model curve across stellar masses.",
+   "Globular clusters are old, metal-poor, and tightly bound; open clusters are young and loosely bound.",
+   "Age, metallicity, reddening, and distance are fitted jointly and are partly degenerate."
+  ],
+  "shouldNotClaim": [
+   "Do not quote a cluster age without its assumed metallicity, helium abundance, and distance.",
+   "Do not treat every star in a field colour-magnitude diagram as one population.",
+   "Do not claim a precise age from the turnoff alone when reddening is unconstrained."
+  ],
+  "whereThisLands": "Clusters are controlled experiments nature provides: one age, one composition, many masses, and therefore the sharpest test of stellar evolution models we have."
+ },
+ "claims": [
+  {
+   "id": "C01",
+   "claim": "Cluster stars are approximately coeval and chemically homogeneous at birth, differing mainly in mass."
+  },
+  {
+   "id": "C02",
+   "claim": "Main-sequence lifetime scales roughly as mass to the minus 2.5, so turnoff mass is an age indicator."
+  },
+  {
+   "id": "C03",
+   "claim": "An isochrone fit estimates age, metallicity, distance modulus, and reddening jointly from a colour-magnitude diagram."
+  },
+  {
+   "id": "C04",
+   "claim": "Age and metallicity are degenerate in broad-band colours: older and more metal-rich both redden the turnoff."
+  },
+  {
+   "id": "C05",
+   "claim": "Globular clusters have ages near 12 billion years and metallicities well below solar; open clusters are younger and richer."
+  },
+  {
+   "id": "C06",
+   "claim": "Multiple populations with helium and light-element spreads exist in most globular clusters, complicating single-isochrone fits."
+  },
+  {
+   "id": "C07",
+   "claim": "Unresolved binaries form a sequence up to 0.75 mag above the single-star main sequence."
+  },
+  {
+   "id": "C08",
+   "claim": "White dwarf cooling sequences give cluster ages independent of turnoff fitting where deep photometry exists."
+  },
+  {
+   "id": "C09",
+   "claim": "Gaia parallaxes and proper motions clean membership and fix distances for Galactic clusters."
+  },
+  {
+   "id": "C10",
+   "claim": "Mass segregation and evaporation reshape cluster mass functions over time, biasing counts of low-mass stars."
+  },
+  {
+   "id": "C11",
+   "claim": "Stellar population synthesis extends isochrones to unresolved galaxies by summing over mass and star-formation history."
+  }
+ ],
+ "sections": [
+  {
+   "id": "mechanism",
+   "title": "Mechanism",
+   "bullets": [
+    {
+     "text": "A cluster is useful because it controls variables. Its stars formed within a few million years from gas of one composition, so position in a colour-magnitude diagram is mostly a function of mass and age. Few other astronomical samples offer hundreds of stars with two of three key parameters held fixed.",
+     "claimIds": [
+      "C01"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "carroll-ostlie-2e",
+       "locator": "ch. on star clusters and stellar populations"
+      }
+     ]
+    },
+    {
+     "text": "Main-sequence lifetime is fuel divided by burn rate. Fuel scales with mass, luminosity roughly with mass to the 3.5 power, so lifetime scales near mass to the minus 2.5: about 10 billion years at one solar mass, about 600 million years at 3 solar masses, 30 million at 10.",
+     "claimIds": [
+      "C02"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "kippenhahn-stellar-2e",
+       "locator": "ch. on stellar evolution tracks and isochrones"
+      }
+     ]
+    },
+    {
+     "text": "The turnoff is where stars are just leaving the main sequence. In a young cluster it sits high and blue; in an old cluster it has retreated to about 0.8 solar masses and luminosity near the Sun's. Reading the turnoff luminosity is reading the cluster clock, once distance and reddening are known.",
+     "claimIds": [
+      "C02",
+      "C05"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "carroll-ostlie-2e",
+       "locator": "ch. on star clusters and stellar populations"
+      }
+     ]
+    },
+    {
+     "text": "An isochrone is built by taking stellar models of many masses at one age and composition and plotting their predicted colours and magnitudes. Fitting means shifting that curve in magnitude for distance, in colour for reddening, and choosing age and metallicity until the model threads the observed sequences.",
+     "claimIds": [
+      "C03"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "kippenhahn-stellar-2e",
+       "locator": "ch. on stellar evolution tracks and isochrones"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "evidence",
+   "title": "Evidence",
+   "bullets": [
+    {
+     "text": "Open clusters are young, loosely bound groups of tens to thousands of stars, usually near solar metallicity, dissolving within a few hundred million years. The Pleiades, about 100 million years old, still shows a turnoff of several solar masses and blue stars that globular clusters lost long ago.",
+     "claimIds": [
+      "C05"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "openstax-astronomy-2e",
+       "locator": "ch. on star clusters"
+      }
+     ]
+    },
+    {
+     "text": "Globular clusters are dense spheres of 10^5 to 10^6 stars, metal-poor by factors of 10 to 100 below solar, with ages clustered near 12 billion years. Their turnoffs, red-giant branches, and horizontal branches together constrain both stellar models and the early history of the Milky Way.",
+     "claimIds": [
+      "C05"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "carroll-ostlie-2e",
+       "locator": "ch. on star clusters and stellar populations"
+      }
+     ]
+    },
+    {
+     "text": "The age-metallicity degeneracy is quantitative: raising metallicity makes a model turnoff redder and fainter, much like raising age. Broad-band photometry alone can trade roughly 0.1 dex in iron abundance against about a billion years in old clusters, so spectroscopic metallicities are not optional extras.",
+     "claimIds": [
+      "C04"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "kippenhahn-stellar-2e",
+       "locator": "ch. on stellar evolution tracks and isochrones"
+      }
+     ]
+    },
+    {
+     "text": "Reddening and distance add two more knobs. Dust shifts a diagram redward and faintward along a known vector; distance shifts it faintward only. Fitting all four parameters at once, with priors from parallaxes and spectra, is the honest procedure; fixing three silently understates the age error.",
+     "claimIds": [
+      "C03"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "carroll-ostlie-2e",
+       "locator": "ch. on star clusters and stellar populations"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "quantitative-reading",
+   "title": "Quantitative reading",
+   "bullets": [
+    {
+     "text": "Unresolved binaries contaminate the diagram in a predictable place: an equal-mass pair is twice as luminous, 0.75 magnitudes above the single-star sequence, at nearly the same colour. The binary sequence's thickness measures the binary fraction, and ignoring it biases fits that weight the main sequence heavily.",
+     "claimIds": [
+      "C07"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "carroll-ostlie-2e",
+       "locator": "ch. on star clusters and stellar populations"
+      }
+     ]
+    },
+    {
+     "text": "Most globular clusters are not chemically simple. Stars split into populations differing in helium by up to a few hundredths in mass fraction and in light elements such as sodium and oxygen. Split main sequences and multiple turnoffs follow, so a single isochrone is an approximation whose residuals carry information.",
+     "claimIds": [
+      "C06"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "carroll-ostlie-2e",
+       "locator": "ch. on star clusters and stellar populations"
+      }
+     ]
+    },
+    {
+     "text": "White dwarfs offer an independent clock. A cluster's white dwarf cooling sequence ends at a faintest luminosity set by cooling time plus progenitor lifetime; deep imaging of nearby clusters reaches that cutoff. Agreement between cooling ages and turnoff ages, within about a billion years, tests two different pieces of physics.",
+     "claimIds": [
+      "C08"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "carroll-ostlie-2e",
+       "locator": "ch. on star clusters and stellar populations"
+      }
+     ]
+    },
+    {
+     "text": "Gaia changed cluster work by cleaning membership. Common parallax and proper motion remove field-star contamination that once blurred sequences, and cluster mean parallaxes give distances to a few percent for many Galactic clusters. As of the DR3 release of 2022, membership lists are astrometric first, photometric second.",
+     "claimIds": [
+      "C09"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "esa-gaia-dr3",
+       "locator": "Gaia DR3 release documentation, astrometry"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "limits-and-frontier",
+   "title": "Limits and frontier",
+   "bullets": [
+    {
+     "text": "Clusters evolve dynamically as well as stellarly. Two-body encounters drive massive stars to the centre and evaporate low-mass stars, a process called mass segregation and dissolution. Present-day mass functions are therefore not initial mass functions, and correcting for lost stars matters when clusters calibrate star formation.",
+     "claimIds": [
+      "C10"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "carroll-ostlie-2e",
+       "locator": "ch. on star clusters and stellar populations"
+      }
+     ]
+    },
+    {
+     "text": "Field populations mix ages and compositions, so their diagrams show a broad main sequence rather than a sharp turnoff. Population labels such as thin disk, thick disk, and halo summarise distributions in age, metallicity, and kinematics; they are statistical components, not single bursts, and boundaries between them are model choices.",
+     "claimIds": [
+      "C11"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "carroll-ostlie-2e",
+       "locator": "ch. on star clusters and stellar populations"
+      }
+     ]
+    },
+    {
+     "text": "Population synthesis scales the method to galaxies. Summing isochrones over a star-formation history and initial mass function predicts integrated colours and spectra; the same age-metallicity degeneracy then limits how uniquely a galaxy's history can be recovered from light alone. Resolved clusters remain the calibration ground truth.",
+     "claimIds": [
+      "C11"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "carroll-ostlie-2e",
+       "locator": "ch. on star clusters and stellar populations"
+      }
+     ]
+    },
+    {
+     "text": "Frontier questions are about precision and spread: relative globular-cluster ages to under a billion years, whether age spreads within clusters are real, and how multiple populations formed. Each claim survives only if distance, reddening, helium, and binary effects are modelled, not assumed away.",
+     "claimIds": [
+      "C03",
+      "C06"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "kippenhahn-stellar-2e",
+       "locator": "ch. on stellar evolution tracks and isochrones"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "diagrams": [
+  {
+   "id": "d1",
+   "title": "Colour-magnitude diagrams at three ages",
+   "kind": "hr",
+   "spec": "Three panels sharing axes: x = B-V colour 0 to 1.6 mag, y = absolute visual magnitude 12 to -6 (inverted). Isochrones for ages 0.1, 1, and 12 Gyr at fixed metallicity computed from turnoff masses 3.5, 1.8, 0.85 solar masses; mark turnoff, red-giant branch, horizontal branch on the oldest panel; add binary sequence 0.75 mag above main sequence.",
+   "alt": "As a cluster ages its turnoff retreats to fainter, redder stars; that retreat is the clock."
+  },
+  {
+   "id": "d2",
+   "title": "Age-metallicity degeneracy",
+   "kind": "plot",
+   "spec": "Plot: x = metallicity [Fe/H] from -2.5 to 0 dex, y = fitted age 3 to 30 Gyr. Contours of constant turnoff colour from a toy model age proportional to 10^(-0.4[Fe/H]) normalised to 12 Gyr at [Fe/H] = -1.5; mark a photometry-only error ellipse elongated along a contour and a smaller ellipse after adding spectroscopic [Fe/H] plus/minus 0.05 dex.",
+   "alt": "Photometry alone trades age against metallicity; spectroscopy and parallax shrink the allowed region."
+  }
+ ],
+ "practice": {
+  "title": "Turnoff age estimate",
+  "prompt": "A cluster's main-sequence turnoff mass is estimated at 1.4 solar masses. Using t = 10 Gyr x (M/Msun)^-2.5, estimate the cluster age in gigayears.",
+  "checker": {
+   "type": "numeric",
+   "expected": 4.31,
+   "tolerance": 0.25,
+   "unit": "Gyr"
+  },
+  "rubric": [
+   "Applies the stated lifetime scaling to 1.4 solar masses",
+   "Computes 1.4^2.5 near 2.32",
+   "Obtains about 4.3 Gyr",
+   "Notes the scaling is approximate and model-dependent"
+  ],
+  "solution": "t = 10 x 1.4^-2.5 Gyr = 10 / 2.32 = 4.3 Gyr. Real isochrone ages shift with metallicity, helium, and convective overshoot, so this is an estimate, not a precision age."
+ },
+ "cards": [
+  {
+   "id": "k1",
+   "front": "Why are clusters controlled experiments?",
+   "back": "Stars share age and initial composition, differing mainly in mass, so the diagram isolates mass and time.",
+   "claimIds": [
+    "C01"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "carroll-ostlie-2e",
+     "locator": "ch. on star clusters and stellar populations"
+    }
+   ]
+  },
+  {
+   "id": "k2",
+   "front": "Lifetime scaling with mass?",
+   "back": "Roughly t = 10 Gyr (M/Msun)^-2.5 on the main sequence.",
+   "claimIds": [
+    "C02"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "kippenhahn-stellar-2e",
+     "locator": "ch. on stellar evolution tracks and isochrones"
+    }
+   ]
+  },
+  {
+   "id": "k3",
+   "front": "What is an isochrone?",
+   "back": "A model curve of stars of one age and composition across all masses in a colour-magnitude diagram.",
+   "claimIds": [
+    "C03"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "kippenhahn-stellar-2e",
+     "locator": "ch. on stellar evolution tracks and isochrones"
+    }
+   ]
+  },
+  {
+   "id": "k4",
+   "front": "Turnoff mass of a 12 Gyr globular cluster?",
+   "back": "About 0.8 solar masses, near the Sun's luminosity.",
+   "claimIds": [
+    "C05"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "carroll-ostlie-2e",
+     "locator": "ch. on star clusters and stellar populations"
+    }
+   ]
+  },
+  {
+   "id": "k5",
+   "front": "The age-metallicity degeneracy in one line?",
+   "back": "Older and more metal-rich both redden the turnoff, so photometry alone cannot separate them.",
+   "claimIds": [
+    "C04"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "carroll-ostlie-2e",
+     "locator": "ch. on star clusters and stellar populations"
+    }
+   ]
+  },
+  {
+   "id": "k6",
+   "front": "Where do unresolved equal-mass binaries sit?",
+   "back": "0.75 mag above the single-star main sequence at similar colour.",
+   "claimIds": [
+    "C07"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "carroll-ostlie-2e",
+     "locator": "ch. on star clusters and stellar populations"
+    }
+   ]
+  },
+  {
+   "id": "k7",
+   "front": "What are multiple populations?",
+   "back": "Subgroups in globular clusters differing in helium and light elements, splitting the sequences.",
+   "claimIds": [
+    "C06"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "carroll-ostlie-2e",
+     "locator": "ch. on star clusters and stellar populations"
+    }
+   ]
+  },
+  {
+   "id": "k8",
+   "front": "Independent cluster clock besides turnoff?",
+   "back": "The white dwarf cooling sequence cutoff, set by cooling plus progenitor lifetime.",
+   "claimIds": [
+    "C08"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "carroll-ostlie-2e",
+     "locator": "ch. on star clusters and stellar populations"
+    }
+   ]
+  },
+  {
+   "id": "k9",
+   "front": "What did Gaia add to cluster studies?",
+   "back": "Parallax and proper-motion membership cleaning plus percent-level distances.",
+   "claimIds": [
+    "C09"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "esa-gaia-dr3",
+     "locator": "Gaia DR3 release documentation, astrometry"
+    }
+   ]
+  },
+  {
+   "id": "k10",
+   "front": "Why is today's cluster mass function not the initial one?",
+   "back": "Mass segregation and evaporation preferentially remove low-mass stars over time.",
+   "claimIds": [
+    "C10"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "carroll-ostlie-2e",
+     "locator": "ch. on star clusters and stellar populations"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "q1",
+   "question": "A cluster with turnoff mass 3 solar masses is roughly:",
+   "options": [
+    "a few hundred million years old in age",
+    "10 billion years old, like globular clusters",
+    "older than the universe by a large factor",
+    "exactly the age of the Sun in years"
+   ],
+   "answerIndex": 0,
+   "explanation": "t = 10 x 3^-2.5 Gyr is about 0.64 Gyr, order a few hundred million years.",
+   "claimIds": [
+    "C02"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "kippenhahn-stellar-2e",
+     "locator": "ch. on stellar evolution tracks and isochrones"
+    }
+   ]
+  },
+  {
+   "id": "q2",
+   "question": "Increasing assumed metallicity in an isochrone fit generally makes the fitted age:",
+   "options": [
+    "older, because metal-rich models are bluer",
+    "unchanged, since colours ignore composition",
+    "younger, because metal-rich models are redder",
+    "infinite, since no isochrone then fits"
+   ],
+   "answerIndex": 2,
+   "explanation": "Metal-rich is redder at fixed age, so less age is needed to match a red turnoff.",
+   "claimIds": [
+    "C04"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "carroll-ostlie-2e",
+     "locator": "ch. on star clusters and stellar populations"
+    }
+   ]
+  },
+  {
+   "id": "q3",
+   "question": "The horizontal branch in a globular cluster consists of:",
+   "options": [
+    "young massive stars still forming in gas",
+    "core helium-burning low-mass stars",
+    "white dwarfs cooling toward invisibility",
+    "red giants shedding their outer envelopes"
+   ],
+   "answerIndex": 1,
+   "explanation": "Horizontal-branch stars burn helium in their cores after the red-giant tip.",
+   "claimIds": [
+    "C05"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "carroll-ostlie-2e",
+     "locator": "ch. on star clusters and stellar populations"
+    }
+   ]
+  },
+  {
+   "id": "q4",
+   "question": "Dust reddening shifts a colour-magnitude diagram:",
+   "options": [
+    "blueward and brighter along a known vector",
+    "only brighter, with no colour change at all",
+    "only redward, with no dimming of the light",
+    "redward and fainter along a known vector"
+   ],
+   "answerIndex": 3,
+   "explanation": "Extinction dims and reddens; the ratio is set by the extinction law.",
+   "claimIds": [
+    "C03"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "carroll-ostlie-2e",
+     "locator": "ch. on star clusters and stellar populations"
+    }
+   ]
+  },
+  {
+   "id": "q5",
+   "question": "A sequence 0.75 mag above the main sequence most likely indicates:",
+   "options": [
+    "a second, younger burst of star formation",
+    "stars with much higher metal content",
+    "photometric errors in the brightest stars",
+    "unresolved binaries of similar-mass stars"
+   ],
+   "answerIndex": 3,
+   "explanation": "Equal-mass pairs are twice as luminous at the same colour.",
+   "claimIds": [
+    "C07"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "carroll-ostlie-2e",
+     "locator": "ch. on star clusters and stellar populations"
+    }
+   ]
+  },
+  {
+   "id": "q6",
+   "question": "White dwarf cooling ages test turnoff ages because they depend on:",
+   "options": [
+    "the same convective overshoot assumptions",
+    "different physics: cooling and progenitor lifetimes",
+    "identical isochrones fitted to other cluster stars",
+    "the cluster's present-day gas content only"
+   ],
+   "answerIndex": 1,
+   "explanation": "Cooling physics is largely independent of turnoff modelling.",
+   "claimIds": [
+    "C08"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "carroll-ostlie-2e",
+     "locator": "ch. on star clusters and stellar populations"
+    }
+   ]
+  },
+  {
+   "id": "q7",
+   "question": "Open clusters differ from globular clusters mainly in being:",
+   "options": [
+    "older, denser, and far more metal-poor",
+    "always found far outside the Galactic disk",
+    "younger, looser, and nearer solar metallicity",
+    "made entirely of white dwarfs and neutron stars"
+   ],
+   "answerIndex": 2,
+   "explanation": "Open clusters are young disk objects; globulars are old and metal-poor.",
+   "claimIds": [
+    "C05"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "openstax-astronomy-2e",
+     "locator": "ch. on star clusters"
+    }
+   ]
+  },
+  {
+   "id": "q8",
+   "question": "Population synthesis of an unresolved galaxy sums isochrones over:",
+   "options": [
+    "star-formation history and initial mass function",
+    "one age and one mass for all its stars",
+    "only the brightest stars in the galaxy",
+    "the orbits of stars around the centre"
+   ],
+   "answerIndex": 0,
+   "explanation": "Integrated light mixes ages and masses, inheriting the degeneracies.",
+   "claimIds": [
+    "C11"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "carroll-ostlie-2e",
+     "locator": "ch. on star clusters and stellar populations"
+    }
+   ]
+  }
+ ],
+ "coverage": [
+  {
+   "claimId": "C01",
+   "cardIds": [
+    "k1"
+   ],
+   "quizIds": []
+  },
+  {
+   "claimId": "C02",
+   "cardIds": [
+    "k2"
+   ],
+   "quizIds": [
+    "q1"
+   ]
+  },
+  {
+   "claimId": "C03",
+   "cardIds": [
+    "k3"
+   ],
+   "quizIds": [
+    "q4"
+   ]
+  },
+  {
+   "claimId": "C04",
+   "cardIds": [
+    "k5"
+   ],
+   "quizIds": [
+    "q2"
+   ]
+  },
+  {
+   "claimId": "C05",
+   "cardIds": [
+    "k4"
+   ],
+   "quizIds": [
+    "q3",
+    "q7"
+   ]
+  },
+  {
+   "claimId": "C06",
+   "cardIds": [
+    "k7"
+   ],
+   "quizIds": []
+  },
+  {
+   "claimId": "C07",
+   "cardIds": [
+    "k6"
+   ],
+   "quizIds": [
+    "q5"
+   ]
+  },
+  {
+   "claimId": "C08",
+   "cardIds": [
+    "k8"
+   ],
+   "quizIds": [
+    "q6"
+   ]
+  },
+  {
+   "claimId": "C09",
+   "cardIds": [
+    "k9"
+   ],
+   "quizIds": []
+  },
+  {
+   "claimId": "C10",
+   "cardIds": [
+    "k10"
+   ],
+   "quizIds": []
+  },
+  {
+   "claimId": "C11",
+   "cardIds": [],
+   "quizIds": [
+    "q8"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "sourceId": "carroll-ostlie-2e",
+   "note": "Undergraduate treatment of turnoff ages and cluster types."
+  },
+  {
+   "sourceId": "kippenhahn-stellar-2e",
+   "note": "Model isochrones and their input physics sensitivities."
+  },
+  {
+   "sourceId": "openstax-astronomy-2e",
+   "note": "Plain-entry contrast of open and globular clusters."
+  },
+  {
+   "sourceId": "esa-gaia-dr3",
+   "note": "Membership cleaning and parallax distances for Galactic clusters."
+  }
+ ],
+ "datedFacts": [
+  {
+   "fact": "Gaia DR3 astrometric membership and parallaxes for Galactic clusters",
+   "asOf": "2026-12-31",
+   "sourceId": "esa-gaia-dr3"
+  }
+ ],
+ "code": {
+  "language": "python",
+  "title": "Synthetic cluster colour-magnitude diagram",
+  "code": "import numpy as np\nrng=np.random.default_rng(3)\nN=800\nmass=rng.pareto(1.35,N)+0.3            # crude mass sampling, solar masses\nage_gyr=4.0\nt_ms=10*mass**-2.5                     # main-sequence lifetime, Gyr\non_ms=t_ms>age_gyr\nL=mass**3.5                            # solar luminosities\nM=4.83-2.5*np.log10(L)                 # absolute visual magnitude\ncolour=0.65-0.55*np.log10(mass)+rng.normal(0,0.02,N)  # toy colour-mass relation\nprint(f'turnoff mass {(10/age_gyr)**0.4:.2f} Msun at {age_gyr} Gyr')\nprint(f'{on_ms.sum()} of {N} stars still on main sequence')\nprint(f'brightest MS star M_V = {M[on_ms].min():.2f}, colour {colour[on_ms][np.argmin(M[on_ms])]:.2f}')",
+  "explanation": "A toy cluster shows the turnoff mass set by age through the lifetime-mass scaling."
+ }
+}
