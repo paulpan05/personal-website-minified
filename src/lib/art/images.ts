@@ -73,7 +73,12 @@ export interface ArtImageRecord {
   rights: {
     program: string
     license: string
-    rightsFlagEvidence: { field: string; value: unknown }
+    rightsFlagEvidence: {
+      field: string
+      value: unknown
+      /** LOC records: fetched access flag; must be false to ship. */
+      access_restricted?: boolean
+    }
     licenseUrl: string
     checkedAt: string
     attributionLine: string
@@ -95,8 +100,9 @@ export interface ArtImageRecord {
 }
 
 /**
- * Rights-cleared records (Wave A: 56 records, sections 1, 2, 3, 4,
- * 10). Generated data lives in ./image-records so this module's
+ * Rights-cleared records (119: Wave A 56 in sections 1, 2, 3, 4,
+ * 10; Wave B+C 63 in sections 5, 6, 8, 9, 11, 12, 13). Generated
+ * data lives in ./image-records so this module's
  * client-imported helpers stay small; the records themselves are
  * only reached through the functions below on the server and in
  * tests. Derivatives are uploaded to R2 before records land here
@@ -158,6 +164,9 @@ export function validateArtImageRecord(record: ArtImageRecord): string[] {
   const evidence = record.rights.rightsFlagEvidence
   if (!evidence?.field || evidence.value === undefined || evidence.value === false) {
     errors.push(`${at}: missing or negative rights-flag evidence`)
+  }
+  if (evidence?.access_restricted) {
+    errors.push(`${at}: rights-flag evidence says access_restricted`)
   }
   if (!record.rights.checkedAt) errors.push(`${at}: no checkedAt`)
   if (!record.rights.attributionLine.trim()) {
