@@ -36,6 +36,7 @@ import {
 	type PromptRubric,
 } from "../src/lib/study/types";
 import { PRACTICE } from "../src/lib/study/system-design/content";
+import { SYSTEM_DESIGN_RUBRICS } from "../src/lib/study/system-design/rubrics";
 
 // Platform generalization (P1 registry + P2 rubric/migration 0011).
 // Node-only: registry shape, nav layout, draft kinds, per-prompt
@@ -247,7 +248,13 @@ test("sd prompts keep the default seven judged sections", () => {
 		]);
 		expect(promptAnswerSections(prompt)[0].id).toBe("assumptions");
 		expect(promptAnswerSections(prompt)[0].judged).toBe(false);
-		const rubric = rubricForPrompt("system-design", prompt.id);
+		// Scoring registry resolves the prompt; full-rubric
+		// validation reads the content rubric (the registry now
+		// carries the scoring-only projection for bundle size).
+		expect(rubricForPrompt("system-design", prompt.id), prompt.id).toBeTruthy();
+		const rubric = SYSTEM_DESIGN_RUBRICS.find(
+			(r) => r.promptId === prompt.id,
+		);
 		expect(rubric, prompt.id).toBeTruthy();
 		expect(validateRubric(prompt, rubric!)).toEqual([]);
 	}

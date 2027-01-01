@@ -2,6 +2,7 @@ import type { Metadata } from 'next'
 import { headers } from 'next/headers'
 import { notFound } from 'next/navigation'
 import { ApologeticsHome } from '@/components/Apologetics/ApologeticsApp'
+import { apologeticsHomeData } from '@/lib/apologetics/view'
 import {
   APOLOGETICS_PREVIEW_HOME_ROUTE,
   isDevServingHost,
@@ -25,5 +26,10 @@ export const metadata: Metadata = {
 export default async function Page() {
   const host = (await headers()).get('host') ?? ''
   if (!isDevServingHost(host)) notFound()
-  return <ApologeticsHome homeHref={APOLOGETICS_PREVIEW_HOME_ROUTE} />
+  return (
+    <ApologeticsHome
+      homeHref={APOLOGETICS_PREVIEW_HOME_ROUTE}
+      data={apologeticsHomeData()}
+    />
+  )
 }

@@ -164,3 +164,31 @@ export function physicsRubricCriteria(rubric: string): string[] {
     .map((part) => part.trim().replace(/\.$/, ''))
     .filter(Boolean)
 }
+
+/** Metadata-only unit summary for hub/section/plan rendering.
+ * Full unit content loads server-side per section (unit-data.ts). */
+export interface PhysicsUnitSummary {
+  id: string
+  title: string
+  entry: string
+  sectionId: string
+  sectionIndex: number
+  sectionTitle: string
+  n: number
+  accelerated: boolean
+  estMinutes: number
+  cards: number
+  quiz: number
+  practice: number
+  hasCode: boolean
+  hasDiagram: boolean
+  equations: number
+}
+
+export interface PhysicsSectionSummary {
+  id: string
+  index: number
+  title: string
+  wave: string
+  units: PhysicsUnitSummary[]
+}

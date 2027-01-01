@@ -3,6 +3,7 @@ import { headers } from 'next/headers'
 import { notFound } from 'next/navigation'
 import { ApologeticsUnitPage } from '@/components/Apologetics/ApologeticsApp'
 import { apologeticsUnit } from '@/lib/apologetics/content'
+import { apologeticsUnitExtras } from '@/lib/apologetics/view'
 import { assertApologeticsHost } from '@/lib/study/host-guard'
 import { apologeticsHomeHref } from '@/lib/study/hosts'
 
@@ -32,6 +33,7 @@ export default async function Page({
   return (
     <ApologeticsUnitPage
       unit={unit}
+      {...apologeticsUnitExtras(unit)}
       homeHref={apologeticsHomeHref((await headers()).get('host') ?? '')}
     />
   )

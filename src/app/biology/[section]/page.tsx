@@ -2,7 +2,7 @@ import type { Metadata } from 'next'
 import { headers } from 'next/headers'
 import { notFound } from 'next/navigation'
 import { BiologySectionPage } from '@/components/Biology/BiologyApp'
-import { biologySection } from '@/lib/biology/registry'
+import { biologySection, biologySectionData } from '@/lib/biology/registry'
 import { isDevServingHost } from '@/lib/study/hosts'
 
 export const dynamic = 'force-dynamic'
@@ -30,5 +30,5 @@ export default async function Page({
   if (!isDevServingHost(host)) notFound()
   const section = biologySection((await params).section)
   if (!section || section.units.length === 0) notFound()
-  return <BiologySectionPage base="/biology" section={section} />
+  return <BiologySectionPage base="/biology" section={biologySectionData(section)} />
 }

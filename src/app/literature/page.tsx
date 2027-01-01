@@ -2,6 +2,7 @@ import type { Metadata } from 'next'
 import { headers } from 'next/headers'
 import { notFound } from 'next/navigation'
 import { LiteratureHome } from '@/components/Literature/LiteratureApp'
+import { literatureHomeData } from '@/lib/literature/view'
 import {
   LITERATURE_PREVIEW_HOME_ROUTE,
   isDevServingHost,
@@ -20,5 +21,10 @@ export const metadata: Metadata = {
 export default async function Page() {
   const host = (await headers()).get('host') ?? ''
   if (!isDevServingHost(host)) notFound()
-  return <LiteratureHome homeHref={LITERATURE_PREVIEW_HOME_ROUTE} />
+  return (
+    <LiteratureHome
+      homeHref={LITERATURE_PREVIEW_HOME_ROUTE}
+      data={literatureHomeData()}
+    />
+  )
 }

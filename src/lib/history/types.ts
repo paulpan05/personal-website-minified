@@ -40,3 +40,56 @@ export interface HistoryUnit {
   sources: HistoryReadingSource[]; map?: HistoryMap; mapException?: string
   timeline: HistoryTimelineEvent[]
 }
+
+/** Summary projection passed from server pages to client components.
+ * Client components must not import history/content or platform:
+ * that duplicated all unit content into the SSR chunk of the
+ * single Worker bundle (Dec 31, 2026 bundle-size fix). */
+export interface HistoryUnitSummary {
+  id: string
+  title: string
+  summary: string
+  question: string
+  sectionId: HistorySectionId
+  sectionTitle: string
+  dateRange: string
+  hours: number
+  accelerated: boolean
+}
+
+export type HistoryPathId = 'chronological' | 'regional' | 'thematic'
+
+export interface HistoryHomeData {
+  counts: {
+    units: number
+    plannedUnits: number
+    sections: number
+    cards: number
+    quiz: number
+    prompts: number
+    accelerated: number
+    hours: number
+    acceleratedHours: number
+  }
+  paths: Array<{
+    id: HistoryPathId
+    title: string
+    blurb: string
+    /** Path order; Accelerated is the accelerated-flagged
+     * subsequence, derived client-side. */
+    normal: HistoryUnitSummary[]
+  }>
+  sections: Array<HistorySection & { units: HistoryUnitSummary[] }>
+}
+
+export interface HistoryUnitNav {
+  sectionTitle: string
+  prerequisites: Array<{ id: string; title: string }>
+  next: Array<{ id: string; title: string }>
+}
+
+export interface HistoryReviewData {
+  cards: HistoryCard[]
+  unitTitles: Array<{ id: string; title: string }>
+  unitCount: number
+}

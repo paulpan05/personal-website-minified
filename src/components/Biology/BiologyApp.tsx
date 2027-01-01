@@ -4,20 +4,15 @@ import Link from 'next/link'
 import { useCallback, useEffect, useRef, useState } from 'react'
 import { BiologyDiagramFigure } from '@/components/Biology/Diagram'
 import { BiologyLecturePlayer } from '@/components/Biology/LecturePlayer'
-import { BIOLOGY_SAMPLE_FIXTURE } from '@/lib/biology/data'
-import { biologyLecturesFor } from '@/lib/biology/lecture'
-import {
-  BIOLOGY_COUNTS,
-  BIOLOGY_PATH_LIST,
-  BIOLOGY_PLANS,
-  BIOLOGY_SECTION_LIST,
-  biologySectionHref,
-  biologyUnitById,
-  biologyUnitHref,
-  nextBiologyUnit,
-  type BiologySection,
-} from '@/lib/biology/registry'
-import type { BiologyUnitRecord } from '@/lib/biology/types'
+import type { BiologyLectureEntry } from '@/lib/biology/lecture'
+import { biologySectionHref, biologyUnitHref } from '@/lib/biology/links'
+import type {
+  BiologyHomeData,
+  BiologySectionData,
+  BiologyUnitNav,
+  BiologyUnitRecord,
+  BiologyUnitSummary,
+} from '@/lib/biology/types'
 import { applyLocalAction, loadLocalState } from '@/lib/study/local-state'
 import type { SectionState } from '@/components/Study/StudySection'
 
@@ -29,7 +24,9 @@ import type { SectionState } from '@/components/Study/StudySection'
  * only to save and sync progress. Signed-out (or no-database)
  * progress falls back to browser-local storage, mirroring
  * Apologetics/Etch. `base` is '/' on biology hosts and
- * '/biology' on dev/preview hosts.
+ * '/biology' on dev/preview hosts. Server pages pass summary
+ * view models as props; this client component must not import
+ * the biology registry/data (Worker bundle duplication).
  */
 
 const SECTION = 'biology' as const
@@ -104,7 +101,7 @@ function useBiologyState(): { ctx: BiologyContext | null; error: string } {
   return { ctx: { state, signedOut: localMode, post }, error }
 }
 
-function unitStatus(ctx: BiologyContext | null, unit: BiologyUnitRecord): string {
+function unitStatus(ctx: BiologyContext | null, unit: Pick<BiologyUnitRecord, 'id'>): string {
   const topic = ctx?.state.topics.find((t) => t.topic_id === unit.id)
   if (topic?.status === 'done') return 'completed'
   if (topic?.status === 'in-progress') return 'in progress'
@@ -144,7 +141,7 @@ function UnitList({
   ctx,
 }: {
   base: string
-  units: BiologyUnitRecord[]
+  units: BiologyUnitSummary[]
   ctx: BiologyContext | null
 }) {
   return (
@@ -165,24 +162,30 @@ function UnitList({
 
 /* ------------------------------- Hub ------------------------------- */
 
-export function BiologyHome({ base }: { base: string }) {
+export function BiologyHome({
+  base,
+  data,
+}: {
+  base: string
+  data: BiologyHomeData
+}) {
   const { ctx, error } = useBiologyState()
   const [plan, setPlan] = useState<'normal' | 'accelerated'>('normal')
-  const sections = BIOLOGY_SECTION_LIST.filter((s) => s.units.length > 0)
+  const sections = data.sections
   return (
     <main className="biology-page">
       <header className="biology-header">
         <p className="biology-eyebrow">College biology, mechanism first</p>
         <h1>Biology</h1>
         <p>
-          From molecules to ecosystems: {BIOLOGY_COUNTS.units} units across{' '}
-          {BIOLOGY_COUNTS.sections} sections, {BIOLOGY_COUNTS.cards} flashcards,{' '}
-          {BIOLOGY_COUNTS.quiz} quiz questions, each built from named textbooks
+          From molecules to ecosystems: {data.counts.units} units across{' '}
+          {data.counts.sections} sections, {data.counts.cards} flashcards,{' '}
+          {data.counts.quiz} quiz questions, each built from named textbooks
           and primary sources with citations on the claims. Everything is open
           to browse and study without an account.
         </p>
         <ProgressNotice ctx={ctx} error={error} next={base} />
-        {BIOLOGY_SAMPLE_FIXTURE && (
+        {data.sampleFixture && (
           <p className="biology-meta">
             Sample unit only while the first content wave is prepared.
           </p>
@@ -200,8 +203,8 @@ export function BiologyHome({ base }: { base: string }) {
               className={plan === key ? 'biology-button' : 'biology-button biology-button-ghost'}
               onClick={() => setPlan(key)}
             >
-              {BIOLOGY_PLANS[key].label} · {BIOLOGY_PLANS[key].units.length} units ·{' '}
-              {Math.round(BIOLOGY_PLANS[key].hours)}h
+              {data.plans[key].label} · {data.plans[key].unitCount} units ·{' '}
+              {Math.round(data.plans[key].hours)}h
             </button>
           ))}
         </div>
@@ -210,8 +213,8 @@ export function BiologyHome({ base }: { base: string }) {
             ? 'Every unit in section order, at full depth.'
             : 'The core spine only: the units later material depends on.'}
         </p>
-        <UnitList base={base} units={BIOLOGY_PLANS[plan].units.slice(0, 12)} ctx={ctx} />
-        {BIOLOGY_PLANS[plan].units.length > 12 && (
+        <UnitList base={base} units={(plan === 'accelerated' ? data.planUnits.filter((u) => u.core) : data.planUnits).slice(0, 12)} ctx={ctx} />
+        {data.plans[plan].unitCount > 12 && (
           <p className="biology-meta">
             First 12 shown; the full plan runs through the sections below.
           </p>
@@ -228,7 +231,7 @@ export function BiologyHome({ base }: { base: string }) {
               </h3>
               <p>{section.blurb}</p>
               <p className="biology-meta">
-                {section.units.length} units · {section.coreUnits.length} core ·{' '}
+                {section.unitCount} units · {section.coreCount} core ·{' '}
                 {Math.round(section.hours)}h
               </p>
             </article>
@@ -239,18 +242,18 @@ export function BiologyHome({ base }: { base: string }) {
       <section aria-label="Paths">
         <h2>Paths</h2>
         <div className="biology-grid">
-          {BIOLOGY_PATH_LIST.filter((p) => p.units.length > 0).map((path) => (
+          {data.paths.map((path) => (
             <article key={path.id} className="biology-card">
               <h3>{path.title}</h3>
               <p>{path.blurb}</p>
               <p className="biology-meta">
-                {path.units.length} units · {Math.round(path.hours)}h
+                {path.unitCount} units · {Math.round(path.hours)}h
               </p>
-              {path.units[0] && (
+              {path.firstUnit && (
                 <p>
                   Start:{' '}
-                  <Link href={biologyUnitHref(base, path.units[0])}>
-                    {path.units[0].title}
+                  <Link href={biologyUnitHref(base, path.firstUnit)}>
+                    {path.firstUnit.title}
                   </Link>
                 </p>
               )}
@@ -269,7 +272,7 @@ export function BiologySectionPage({
   section,
 }: {
   base: string
-  section: BiologySection
+  section: BiologySectionData
 }) {
   const { ctx, error } = useBiologyState()
   return (
@@ -281,7 +284,7 @@ export function BiologySectionPage({
         <h1>{section.title}</h1>
         <p>{section.blurb}</p>
         <p className="biology-meta">
-          {section.units.length} units · {section.coreUnits.length} core ·{' '}
+          {section.unitCount} units · {section.coreCount} core ·{' '}
           {Math.round(section.hours)}h normal · {Math.round(section.coreHours)}h
           accelerated
         </p>
@@ -596,14 +599,17 @@ function Practice({ unit, ctx }: { unit: BiologyUnitRecord; ctx: BiologyContext 
 export function BiologyUnitPage({
   base,
   unit,
+  nav,
+  lectures,
 }: {
   base: string
   unit: BiologyUnitRecord
+  nav: BiologyUnitNav
+  lectures: BiologyLectureEntry[]
 }) {
   const { ctx, error } = useBiologyState()
-  const lectures = biologyLecturesFor(unit.sectionId, unit.id)
-  const next = nextBiologyUnit(unit)
-  const section = BIOLOGY_SECTION_LIST.find((s) => s.id === unit.sectionId)
+  const next = nav.next
+  const section = nav.section
   return (
     <main className="biology-page">
       <header className="biology-header">
@@ -692,18 +698,22 @@ export function BiologyUnitPage({
           <>
             <h2>Prerequisites</h2>
             <ul>
-              {unit.prerequisites.map((prereq) => {
-                const target = biologyUnitById(prereq)
-                return (
-                  <li key={prereq}>
-                    {target ? (
-                      <Link href={biologyUnitHref(base, target)}>{target.title}</Link>
-                    ) : (
-                      prereq
-                    )}
-                  </li>
-                )
-              })}
+              {nav.prerequisites.map((prereq) => (
+                <li key={prereq.id}>
+                  {prereq.title && prereq.sectionId ? (
+                    <Link
+                      href={biologyUnitHref(base, {
+                        id: prereq.id,
+                        sectionId: prereq.sectionId,
+                      })}
+                    >
+                      {prereq.title}
+                    </Link>
+                  ) : (
+                    prereq.id
+                  )}
+                </li>
+              ))}
             </ul>
           </>
         )}

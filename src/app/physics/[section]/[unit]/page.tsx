@@ -3,7 +3,8 @@ import { headers } from 'next/headers'
 import { notFound } from 'next/navigation'
 import { PhysicsUnitPage } from '@/components/Physics/PhysicsPages'
 import { plainText } from '@/lib/physics/math'
-import { physicsSection, physicsUnit } from '@/lib/physics/registry'
+import { physicsSection, physicsUnitSummary } from '@/lib/physics/registry'
+import { loadPhysicsUnit } from '@/lib/physics/unit-data'
 import { physicsUnitHref } from '@/lib/physics/types'
 import { assertPhysicsHost } from '@/lib/study/host-guard'
 import { isPhysicsServingHost } from '@/lib/study/hosts'
@@ -16,7 +17,7 @@ export async function generateMetadata({ params }: Params): Promise<Metadata> {
   const { section: sectionId, unit: unitId } = await params
   const host = (await headers()).get('host') ?? ''
   const unit = isPhysicsServingHost(host)
-    ? physicsUnit(sectionId, unitId)
+    ? physicsUnitSummary(sectionId, unitId)
     : undefined
   if (!unit) {
     return {
@@ -40,7 +41,7 @@ export default async function Page({ params }: Params) {
   await assertPhysicsHost()
   const { section: sectionId, unit: unitId } = await params
   const section = physicsSection(sectionId)
-  const unit = physicsUnit(sectionId, unitId)
+  const unit = await loadPhysicsUnit(sectionId, unitId)
   if (!section || !unit) notFound()
   return <PhysicsUnitPage section={section} unit={unit} />
 }

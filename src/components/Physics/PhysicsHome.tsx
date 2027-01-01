@@ -25,10 +25,10 @@ export function PhysicsHome({ homeHref }: { homeHref: string }) {
       sectionId: section.id,
       accelerated: unit.accelerated,
       estMinutes: unit.estMinutes,
-      cards: unit.cards.length,
-      quiz: unit.quiz.length,
-      practice: unit.practice.length,
-      hasCode: Boolean(unit.codeExercise),
+      cards: unit.cards,
+      quiz: unit.quiz,
+      practice: unit.practice,
+      hasCode: unit.hasCode,
     })),
   }))
   return (

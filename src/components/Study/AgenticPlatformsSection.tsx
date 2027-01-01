@@ -4,12 +4,13 @@ import { dedupeSources } from '@/lib/study/source-list'
 import ReferenceCoverage from '@/components/Study/ReferenceCoverage'
 import StudySection, { type SectionContext } from '@/components/Study/StudySection'
 import { RubricProblemPage, RubricPromptList } from '@/components/Study/RubricPractice'
-import { PLATFORM_RUBRICS, PLATFORM_SOURCES, CARDS, PRACTICE, QUIZ, UNITS } from '@/lib/study/agentic-platforms/content'
+import type { SectionContentProps } from '@/lib/study/types'
 import { practiceRoute } from '@/lib/study/sections'
 
 const SECTION = 'agentic-platforms' as const
 
-export default function AgenticPlatformsSection() {
+export default function AgenticPlatformsSection(props: SectionContentProps) {
+  const { units: UNITS, cards: CARDS, quiz: QUIZ, practice: PRACTICE, rubrics: PLATFORM_RUBRICS, sources: PLATFORM_SOURCES } = props
   return (
     <StudySection
       section={SECTION}
@@ -82,14 +83,14 @@ export default function AgenticPlatformsSection() {
           ? { label: `${attempted.has(next.id) ? 'Revisit prompt' : 'Next prompt'}: ${next.title}`, href: practiceRoute(SECTION, next.id) }
           : null
       }}
-      practiceTab={{ id: 'practice', label: 'Practice', render: (ctx) => <Practice ctx={ctx} /> }}
-      extraTabs={[{ id: 'reference', label: 'Reference', render: () => <Reference /> }]}
+      practiceTab={{ id: 'practice', label: 'Practice', render: (ctx) => <Practice ctx={ctx} practice={PRACTICE} /> }}
+      extraTabs={[{ id: 'reference', label: 'Reference', render: () => <Reference units={UNITS} sources={PLATFORM_SOURCES} /> }]}
       footerNote="AI-drafted from cited official documentation and owner-approved December 31, 2026. Vendor docs are specification for their own system only. Muse unit is self-referential and disclosed. No quota or price is stated in core units; dated status lives in the Reference tab."
     />
   )
 }
 
-function Practice({ ctx }: { ctx: SectionContext }) {
+function Practice({ ctx, practice: PRACTICE }: { ctx: SectionContext; practice: SectionContentProps['practice'] }) {
   return (
     <RubricPromptList
       section={SECTION}
@@ -114,7 +115,7 @@ function Practice({ ctx }: { ctx: SectionContext }) {
   )
 }
 
-export function PlatformsProblem({ promptId }: { promptId: string }) {
+export function PlatformsProblem({ promptId, practice: PRACTICE, rubrics: PLATFORM_RUBRICS }: { promptId: string; practice: SectionContentProps['practice']; rubrics: SectionContentProps['rubrics'] }) {
   return (
     <RubricProblemPage
       rubrics={PLATFORM_RUBRICS}
@@ -126,8 +127,8 @@ export function PlatformsProblem({ promptId }: { promptId: string }) {
   )
 }
 
-function Reference() {
-  const sources = Object.values(PLATFORM_SOURCES)
+function Reference({ units: UNITS, sources }: { units: SectionContentProps['units']; sources: SectionContentProps['sources'] }) {
+  
   return (
     <section className="study-section study-reference">
       <h2>Reference — reading vendor docs, dated status appendix, quarterly refresh</h2>

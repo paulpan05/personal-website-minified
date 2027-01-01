@@ -11,6 +11,8 @@ import {
   isMathHost,
   isLiteratureHost,
   isFaithTechHost,
+  isApologeticsHost,
+  isTravelHost,
   isPhysicsHost,
   mainSiteForHost,
 } from '@/lib/study/hosts'
@@ -39,6 +41,8 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     isLiteratureHost(host) ||
     isArtHost(host) ||
     isFaithTechHost(host) ||
+    isApologeticsHost(host) ||
+    isTravelHost(host) ||
     isEarthAstronomyHost(host) ||
     isPhysicsHost(host)
   )

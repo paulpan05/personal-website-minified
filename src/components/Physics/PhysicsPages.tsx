@@ -5,7 +5,7 @@ import {
   formatHours,
   physicsNeighbours,
 } from '@/lib/physics/registry'
-import type { PhysicsSection, PhysicsUnit } from '@/lib/physics/types'
+import type { PhysicsSectionSummary, PhysicsUnit } from '@/lib/physics/types'
 import {
   physicsCardId,
   physicsCodeId,
@@ -39,7 +39,7 @@ function Breadcrumb({
   unit,
   tail,
 }: {
-  section: PhysicsSection
+  section: PhysicsSectionSummary
   unit?: PhysicsUnit
   tail?: string
 }) {
@@ -74,7 +74,7 @@ export function PhysicsSectionPage({
   section,
   homeHref,
 }: {
-  section: PhysicsSection
+  section: PhysicsSectionSummary
   homeHref: string
 }) {
   const accelerated = section.units.filter((u) => u.accelerated)
@@ -94,11 +94,11 @@ export function PhysicsSectionPage({
         <p className="physics-meta" role="status">
           {section.units.length} units ({accelerated.length} in the
           Accelerated plan) · about {formatHours(minutes)} ·{' '}
-          {section.units.reduce((n, u) => n + u.cards.length, 0)}{' '}
+          {section.units.reduce((n, u) => n + u.cards, 0)}{' '}
           flashcards ·{' '}
-          {section.units.reduce((n, u) => n + u.quiz.length, 0)} quiz
+          {section.units.reduce((n, u) => n + u.quiz, 0)} quiz
           questions ·{' '}
-          {section.units.reduce((n, u) => n + u.practice.length, 0)}{' '}
+          {section.units.reduce((n, u) => n + u.practice, 0)}{' '}
           practice items
         </p>
       </header>
@@ -116,10 +116,10 @@ export function PhysicsSectionPage({
             </h2>
             <RichText text={unit.entry} className="physics-unit-entry" />
             <p className="physics-meta">
-              About {unit.estMinutes} min · {unit.cards.length} cards ·{' '}
-              {unit.quiz.length} quiz · {unit.practice.length} practice
-              {unit.codeExercise ? ' · code exercise' : ''}
-              {unit.diagram.kind !== 'none' ? ' · diagram' : ''}
+              About {unit.estMinutes} min · {unit.cards} cards ·{' '}
+              {unit.quiz} quiz · {unit.practice} practice
+              {unit.hasCode ? ' · code exercise' : ''}
+              {unit.hasDiagram ? ' · diagram' : ''}
             </p>
           </li>
         ))}
@@ -148,7 +148,7 @@ export function PhysicsUnitPage({
   section,
   unit,
 }: {
-  section: PhysicsSection
+  section: PhysicsSectionSummary
   unit: PhysicsUnit
 }) {
   const { prev, next } = physicsNeighbours(unit)
@@ -288,7 +288,7 @@ export function PhysicsCardsPage({
   section,
   unit,
 }: {
-  section: PhysicsSection
+  section: PhysicsSectionSummary
   unit: PhysicsUnit
 }) {
   return (
@@ -317,7 +317,7 @@ export function PhysicsQuizPage({
   section,
   unit,
 }: {
-  section: PhysicsSection
+  section: PhysicsSectionSummary
   unit: PhysicsUnit
 }) {
   return (
@@ -349,7 +349,7 @@ export function PhysicsPracticePage({
   section,
   unit,
 }: {
-  section: PhysicsSection
+  section: PhysicsSectionSummary
   unit: PhysicsUnit
 }) {
   const base = physicsUnitHref(section.id, unit.id)
@@ -408,7 +408,7 @@ export function PhysicsPracticeItemPage({
   unit,
   itemIndex,
 }: {
-  section: PhysicsSection
+  section: PhysicsSectionSummary
   unit: PhysicsUnit
   itemIndex: number
 }) {
@@ -448,7 +448,7 @@ export function PhysicsCodePage({
   section,
   unit,
 }: {
-  section: PhysicsSection
+  section: PhysicsSectionSummary
   unit: PhysicsUnit
 }) {
   const exercise = unit.codeExercise

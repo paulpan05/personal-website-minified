@@ -183,3 +183,39 @@ export interface ApologeticsUnit {
   connections?: ClaimConnection[]
   objections?: ObjectionEntry[]
 }
+
+/** Summary projections passed from server pages to client
+ * components. Client components must not import
+ * apologetics/content: that duplicated all unit content into the
+ * SSR chunk of the single Worker bundle (Dec 31, 2026). */
+export interface ApologeticsUnitSummary {
+  id: string
+  title: string
+  summary: string
+}
+
+export interface ApologeticsHomeData {
+  counts: { units: number; cards: number; quiz: number; prompts: number }
+  objectionCount: number
+  startHere: Array<{
+    unitId: string
+    note: string
+    title: string
+    readingMinutes: number | null
+  }>
+  tracks: Array<{
+    id: string
+    title: string
+    summary: string
+    plannedTopics: string[]
+    units: ApologeticsUnitSummary[]
+  }>
+  /** Card pool ids, for the home due-review count only. */
+  cardIds: string[]
+}
+
+export interface ApologeticsReviewData {
+  cards: ApologeticsCard[]
+  unitTitles: Array<{ id: string; title: string }>
+  unitCount: number
+}

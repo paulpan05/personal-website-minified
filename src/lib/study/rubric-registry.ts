@@ -1,51 +1,44 @@
 import type { StudySection } from '@/lib/study/sections'
-import type { PromptRubric } from '@/lib/study/types'
-import { SYSTEM_DESIGN_RUBRICS } from '@/lib/study/system-design/rubrics'
-import { LEADERSHIP_RUBRICS } from '@/lib/study/leadership/rubrics'
-import { GPU_RUBRICS } from '@/lib/study/gpu/rubrics'
-import { AI_RUBRICS } from '@/lib/study/ai-engineering/rubrics'
-import { MOBILE_RUBRICS } from '@/lib/study/mobile/rubrics'
-import { RELIABILITY_RUBRICS } from '@/lib/study/reliability/rubrics'
-import { DISTRIBUTED_RUBRICS } from '@/lib/study/distributed-deep/rubrics'
-import { AGENTIC_RUBRICS } from '@/lib/study/agentic-engineering/content'
-import { PLATFORM_RUBRICS } from '@/lib/study/agentic-platforms/content'
-import { APOLOGETICS_RUBRICS } from '@/lib/apologetics/content'
-import { HISTORY_RUBRICS } from '@/lib/history/content'
-import { LITERATURE_RUBRICS } from '@/lib/literature/content'
-import { ART_RUBRICS } from '@/lib/art/rubrics'
-import { PHYSICS_RUBRICS } from '@/lib/physics/rubrics'
+import { RUBRIC_SCORING, type ScoringRubric } from '@/lib/study/rubric-scoring'
 
 /**
- * Rubrics per section, client-safe (the practice UI renders criteria
- * and model answers; scoring is recomputed server-side from the
- * same data). Record<StudySection, …> so adding a registry section
- * fails compilation until its rubrics (possibly none) are wired.
- * Apologetics is an assessment section, not a StudySection (own
- * hosts, absent from Study nav/hub), but its conversation practice
- * uses the same rubric engine, so it is wired here too.
+ * Scoring rubrics per section, for /api/state score recomputation
+ * only. Data is the generated scoring-only projection
+ * (scripts/generate-rubric-scoring.mjs): promptId, totalPoints,
+ * criterion id/points/gate. Importing each surface's full content
+ * module here dragged every unit/card/quiz into the state-handler
+ * chunk (9.75 MB) on top of the page copies and pushed the Worker
+ * over the 64 MiB bundle limit (Dec 31, 2026) — do not reintroduce
+ * content imports. The practice UI renders criteria and model
+ * answers from unit data passed as props, never from here.
+ * Record<StudySection, …> so adding a registry section fails
+ * compilation until its rubrics (possibly none) are wired in the
+ * generator. Apologetics/history/literature/art are assessment
+ * sections, not StudySections (own hosts, absent from Study
+ * nav/hub), but their practice uses the same rubric engine.
  */
-export const RUBRICS_BY_SECTION: Record<StudySection, PromptRubric[]> & {
-  apologetics: PromptRubric[]
-  history: PromptRubric[]
-  literature: PromptRubric[]
-  art: PromptRubric[]
-  physics: PromptRubric[]
+export const RUBRICS_BY_SECTION: Record<StudySection, ScoringRubric[]> & {
+  apologetics: ScoringRubric[]
+  history: ScoringRubric[]
+  literature: ScoringRubric[]
+  art: ScoringRubric[]
+  physics: ScoringRubric[]
 } = {
-  'system-design': SYSTEM_DESIGN_RUBRICS,
+  'system-design': RUBRIC_SCORING['system-design'],
   dsa: [],
-  leadership: LEADERSHIP_RUBRICS,
-  'ai-engineering': AI_RUBRICS,
-  gpu: GPU_RUBRICS,
-  mobile: MOBILE_RUBRICS,
-  reliability: RELIABILITY_RUBRICS,
-  'distributed-deep': DISTRIBUTED_RUBRICS,
-  'agentic-engineering': AGENTIC_RUBRICS,
-  'agentic-platforms': PLATFORM_RUBRICS,
-  apologetics: APOLOGETICS_RUBRICS,
-  history: HISTORY_RUBRICS,
-  literature: LITERATURE_RUBRICS,
-  art: ART_RUBRICS,
-  physics: PHYSICS_RUBRICS,
+  leadership: RUBRIC_SCORING['leadership'],
+  'ai-engineering': RUBRIC_SCORING['ai-engineering'],
+  gpu: RUBRIC_SCORING['gpu'],
+  mobile: RUBRIC_SCORING['mobile'],
+  reliability: RUBRIC_SCORING['reliability'],
+  'distributed-deep': RUBRIC_SCORING['distributed-deep'],
+  'agentic-engineering': RUBRIC_SCORING['agentic-engineering'],
+  'agentic-platforms': RUBRIC_SCORING['agentic-platforms'],
+  apologetics: RUBRIC_SCORING['apologetics'],
+  history: RUBRIC_SCORING['history'],
+  literature: RUBRIC_SCORING['literature'],
+  art: RUBRIC_SCORING['art'],
+  physics: RUBRIC_SCORING['physics'],
 }
 
 /** Sections whose practice is rubric-judged (Study + apologetics). */
@@ -56,7 +49,7 @@ export function sectionHasRubrics(section: string): boolean {
 export function rubricForPrompt(
   section: string,
   promptId: string,
-): PromptRubric | undefined {
+): ScoringRubric | undefined {
   return RUBRICS_BY_SECTION[section as keyof typeof RUBRICS_BY_SECTION]?.find(
     (r) => r.promptId === promptId,
   )
