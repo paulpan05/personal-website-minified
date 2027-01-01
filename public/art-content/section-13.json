@@ -1,0 +1,4453 @@
+{
+ "section": 13,
+ "units": [
+  {
+   "id": "museum-histories-and-types",
+   "section": 13,
+   "title": "Museum Histories and Types",
+   "hours": 3,
+   "accelerated": true,
+   "prerequisites": [],
+   "outcome": "Compare encyclopedic, national, community, and house museums and their founding logics.",
+   "entry": "Walk into two museums and ask a simple question first: why does this building exist at all? One may hold objects from many continents, arranged so a visitor can compare cultures in a single afternoon. Another may hold only the art of one nation, arranged as a story that nation tells about itself. A third may be a single house, kept as its former owner left it, where the rooms themselves are the exhibit. A fourth may have been built by a neighborhood or a cultural community to keep its own history in its own hands. These are not just different sizes of the same thing. Each type began for a reason, collects by a different rule, and answers to a different public. The encyclopedic museum promises breadth and comparison. The national museum promises identity and continuity. The house museum promises intimacy and place. The community museum promises voice and control. Each promise also creates a characteristic problem. Breadth can depend on objects taken from elsewhere. Identity can harden into a single official story. Intimacy can freeze a house at one chosen date. Voice can be claimed by whoever speaks loudest inside a community. Learning to name the type, and the founding logic behind it, is the first step in judging any museum fairly, because it tells you what success would even look like.",
+   "study": [
+    {
+     "heading": "Before the public museum",
+     "bullets": [
+      {
+       "text": "Princely collections, church treasuries, and cabinets of curiosities gathered rare objects as signs of power, devotion, or learning long before museums opened to a general public.",
+       "sourceRefs": [
+        {
+         "source": "alexander-2017",
+         "locator": "early chapters on collecting before public museums"
+        }
+       ]
+      },
+      {
+       "text": "Bennett argues that the modern museum emerged alongside other institutions that organized and instructed populations, so display was never only about the objects.",
+       "sourceRefs": [
+        {
+         "source": "bennett-1995",
+         "locator": "chapter-level: the exhibitionary complex"
+        }
+       ]
+      },
+      {
+       "text": "Opening a collection to the public changed the justification required: access, education, and preservation replaced private possession as the stated reasons to keep things.",
+       "sourceRefs": [
+        {
+         "source": "macdonald-2011",
+         "locator": "chapters on museum history and purposes"
+        }
+       ]
+      },
+      {
+       "text": "Founding documents matter because later disputes about collecting, loans, or returns often turn on the purpose written down at the start.",
+       "synthesis": "Synthesis: generalization from Alexander on founding histories and ICOM mission clauses"
+      }
+     ]
+    },
+    {
+     "heading": "Four founding logics",
+     "bullets": [
+      {
+       "text": "The encyclopedic museum collects across cultures and periods so visitors can compare; the 2002 universal-museums declaration defends this breadth as a public good.",
+       "sourceRefs": [
+        {
+         "source": "universal-museums-2002",
+         "locator": "whole declaration"
+        }
+       ]
+      },
+      {
+       "text": "The national museum collects to narrate a political community, so gaps and emphases in its hang are arguments about identity, not neutral storage.",
+       "sourceRefs": [
+        {
+         "source": "duncan-1995",
+         "locator": "chapters on national galleries as ritual spaces"
+        }
+       ]
+      },
+      {
+       "text": "The house museum preserves a dwelling and its contents as evidence of a life or period, which forces choices about which date the house should show.",
+       "sourceRefs": [
+        {
+         "source": "alexander-2017",
+         "locator": "chapter-level: historic houses and sites"
+        }
+       ]
+      },
+      {
+       "text": "The community museum is governed by, or accountable to, the group whose heritage it holds, shifting authority over interpretation toward that group.",
+       "sourceRefs": [
+        {
+         "source": "macdonald-2011",
+         "locator": "chapters on community and identity museums"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "heading": "What the building argues",
+     "bullets": [
+      {
+       "text": "Duncan reads the art museum visit as a scripted ritual: entrance, sequence of rooms, and climax works teach visitors what to value before any label is read.",
+       "sourceRefs": [
+        {
+         "source": "duncan-1995",
+         "locator": "introduction and case chapters"
+        }
+       ]
+      },
+      {
+       "text": "Karp and Lavine show that exhibiting another culture involves choices of voice: who speaks on the label, in what tense, and with what authority.",
+       "sourceRefs": [
+        {
+         "source": "karp-lavine-1991",
+         "locator": "introduction: poetics and politics of display"
+        }
+       ]
+      },
+      {
+       "text": "Architecture is therefore evidence. Stairs, skylights, and enfilades from an older building may fight a newer mission, and the friction is visible if you look for it.",
+       "synthesis": "Synthesis: synthesis of Duncan on ritual sequence and Bennett on institutional form"
+      }
+     ]
+    },
+    {
+     "heading": "Governance follows type",
+     "bullets": [
+      {
+       "text": "ICOM defines a museum by functions (collecting, conserving, researching, communicating, exhibiting) held for society, not by building size or collection fame.",
+       "sourceRefs": [
+        {
+         "source": "icom-2017",
+         "locator": "preamble and definitions; section 1"
+        }
+       ]
+      },
+      {
+       "text": "A museum held in public trust must be able to show that its governing body, funding, and mission align; ICOM section 1 treats this as an ethical duty, not paperwork.",
+       "sourceRefs": [
+        {
+         "source": "icom-2017",
+         "locator": "section 1: museums preserve, interpret, and promote heritage"
+        }
+       ]
+      },
+      {
+       "text": "Private, university, municipal, and national ownership each create different pressures on admission price, collecting risk, and political independence.",
+       "sourceRefs": [
+        {
+         "source": "alexander-2017",
+         "locator": "chapters on museum organization and governance"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "heading": "Reading a museum in thirty minutes",
+     "bullets": [
+      {
+       "text": "Start with the founding date, founder, and first collection; these three facts predict much of what the museum still finds easy or hard to do.",
+       "synthesis": "Synthesis: teaching protocol distilled from Alexander case histories"
+      },
+      {
+       "text": "Then compare the map with the mission statement: floor area given to each culture or period is a measurable claim about priorities.",
+       "synthesis": "Synthesis: teaching protocol applying Duncan on sequence and emphasis"
+      },
+      {
+       "text": "Finally ask who is absent: makers, regions, or publics the founding logic never planned for, and whether later collecting has repaired that absence.",
+       "sourceRefs": [
+        {
+         "source": "karp-lavine-1991",
+         "locator": "chapters on representation and absence"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "visuals": [
+    {
+     "kind": "diagram",
+     "spec": "Original diagram: four-column comparison (encyclopedic, national, house, community) with rows for founding logic, collecting rule, public, characteristic problem.",
+     "role": "Teaches the typology",
+     "altDraft": "Four columns comparing museum types by logic, collecting, public, and problem.",
+     "captionDraft": "Four founding logics, four characteristic problems."
+    },
+    {
+     "kind": "image",
+     "spec": "CC0/PD candidate: exterior or great-hall view of a large encyclopedic museum from its own open-access program; verify per-image license at build.",
+     "role": "Shows scale as an argument",
+     "altDraft": "A vast museum hall with visitors dwarfed by the architecture.",
+     "captionDraft": "Breadth made architectural: the encyclopedic promise.",
+     "imageQuery": "Met Open Access museum building public domain"
+    },
+    {
+     "kind": "diagram",
+     "spec": "Original diagram: floor-plan schematic with visitor route, climax room, and exit, annotated as a scripted sequence after Duncan.",
+     "role": "Makes ritual sequence visible",
+     "altDraft": "A floor plan with an arrowed route ending at a highlighted room.",
+     "captionDraft": "The hang is an argument before the labels speak."
+    }
+   ],
+   "cards": [
+    {
+     "front": "What distinguishes an encyclopedic museum?",
+     "back": "It collects across cultures and periods so that comparison itself is the service offered to visitors.",
+     "sourceRefs": [
+      {
+       "source": "universal-museums-2002",
+       "locator": "whole declaration"
+      }
+     ]
+    },
+    {
+     "front": "What does a national museum collect for?",
+     "back": "To narrate a political community; its emphases and gaps argue about identity.",
+     "sourceRefs": [
+      {
+       "source": "duncan-1995",
+       "locator": "national gallery chapters"
+      }
+     ]
+    },
+    {
+     "front": "Why is a house museum a hard preservation problem?",
+     "back": "The dwelling is the exhibit, so staff must choose which date and arrangement the house will show.",
+     "sourceRefs": [
+      {
+       "source": "alexander-2017",
+       "locator": "historic houses"
+      }
+     ]
+    },
+    {
+     "front": "What shifts in a community museum?",
+     "back": "Authority over interpretation moves toward the group whose heritage is held.",
+     "sourceRefs": [
+      {
+       "source": "macdonald-2011",
+       "locator": "community museums"
+      }
+     ]
+    },
+    {
+     "front": "What is Bennett's core claim?",
+     "back": "Museums arose within a wider set of institutions that organized and instructed populations through display.",
+     "sourceRefs": [
+      {
+       "source": "bennett-1995",
+       "locator": "exhibitionary complex"
+      }
+     ]
+    },
+    {
+     "front": "How does Duncan read a museum visit?",
+     "back": "As a scripted ritual in which route and sequence teach value before labels are read.",
+     "sourceRefs": [
+      {
+       "source": "duncan-1995",
+       "locator": "introduction"
+      }
+     ]
+    },
+    {
+     "front": "What makes a collection a museum under ICOM?",
+     "back": "Public-trust functions: collecting, conserving, researching, communicating, and exhibiting for society.",
+     "sourceRefs": [
+      {
+       "source": "icom-2017",
+       "locator": "definitions; section 1"
+      }
+     ]
+    },
+    {
+     "front": "First three facts to learn about any museum?",
+     "back": "Founding date, founder, and first collection; they predict later strengths and blind spots.",
+     "synthesis": "Synthesis: unit reading protocol"
+    }
+   ],
+   "quiz": [
+    {
+     "question": "A museum holds art from five continents so visitors can compare cultures. Its founding logic is mainly what?",
+     "options": [
+      "Enabling comparison across many cultures",
+      "Preserving one dwelling at a chosen date",
+      "Narrating one nation's story to its citizens",
+      "Giving one community control of its voice"
+     ],
+     "answerIndex": 0,
+     "explanation": "Breadth for comparison is the encyclopedic logic defended in the 2002 declaration.",
+     "sourceRefs": [
+      {
+       "source": "universal-museums-2002",
+       "locator": "whole declaration"
+      }
+     ]
+    },
+    {
+     "question": "Which question best exposes a national museum's argument?",
+     "options": [
+      "What time does the building close today? here",
+      "Which periods get the largest rooms here?",
+      "How many objects sit in storage now?",
+      "Who designed the ticket desk and cafe?"
+     ],
+     "answerIndex": 1,
+     "explanation": "Floor area and sequence express identity claims, as Duncan's ritual reading shows.",
+     "sourceRefs": [
+      {
+       "source": "duncan-1995",
+       "locator": "national gallery chapters"
+      }
+     ]
+    },
+    {
+     "question": "A house museum restores rooms to 1910 and removes later changes. This choice is best described as what?",
+     "options": [
+      "A neutral act with no interpretation",
+      "A loan decision about other museums",
+      "Selecting one date as the story told",
+      "A pricing decision about admission fees"
+     ],
+     "answerIndex": 2,
+     "explanation": "Freezing a house at a date is an interpretive choice, not neutral preservation.",
+     "sourceRefs": [
+      {
+       "source": "alexander-2017",
+       "locator": "historic houses"
+      }
+     ]
+    },
+    {
+     "question": "ICOM treats a museum chiefly as what kind of holder?",
+     "options": [
+      "A private owner free to sell at will",
+      "A shop that prices objects for buyers here",
+      "A vault closed to all public access",
+      "A public trust serving society's benefit"
+     ],
+     "answerIndex": 3,
+     "explanation": "ICOM section 1 frames museums as holding heritage in trust for society.",
+     "sourceRefs": [
+      {
+       "source": "icom-2017",
+       "locator": "section 1"
+      }
+     ]
+    },
+    {
+     "question": "Karp and Lavine ask, about exhibiting another culture, chiefly what?",
+     "options": [
+      "Who speaks on the label, and how?",
+      "What the objects cost to insure?",
+      "How bright the gallery lights are?",
+      "When the building was last painted?"
+     ],
+     "answerIndex": 0,
+     "explanation": "Their volume centers voice and authority in display.",
+     "sourceRefs": [
+      {
+       "source": "karp-lavine-1991",
+       "locator": "introduction"
+      }
+     ]
+    },
+    {
+     "question": "A community museum differs most from an encyclopedic one in what?",
+     "options": [
+      "It never lends objects to anyone else",
+      "Authority rests with the heritage group",
+      "Its labels are always shorter in length",
+      "Its building must be a former house"
+     ],
+     "answerIndex": 1,
+     "explanation": "Governance and interpretive authority, not size, define the type.",
+     "sourceRefs": [
+      {
+       "source": "macdonald-2011",
+       "locator": "community museums"
+      }
+     ]
+    }
+   ],
+   "practice": {
+    "prompt": "Pick one real or virtual museum. In 400 words, name its type, founding date and founder, and use its floor plan or gallery list to argue what its founding logic still makes easy and hard.",
+    "rubric": [
+     "Type named and defended with collection evidence, not size",
+     "Founding facts stated with a source for each",
+     "Floor-area or sequence evidence used, not impressions only",
+     "One characteristic problem of the type identified in this case",
+     "Absences named: makers, regions, or publics not planned for"
+    ],
+    "modelAnswer": "Model outline: type claim; founding facts; map-versus-mission comparison with two measured emphases; one absence; closing judgment tied to the founding logic rather than taste."
+   },
+   "lecture": {
+    "shortBeats": [
+     "Slide: four-column typology; say type follows founding logic, not size.",
+     "Slide: great-hall image; say breadth is an architectural argument.",
+     "Slide: floor-plan route; introduce Duncan on scripted ritual.",
+     "Slide: label voice example; introduce Karp and Lavine on who speaks.",
+     "Slide: ICOM definition panel; say public trust is the test.",
+     "Slide: thirty-minute protocol; assign the museum-reading practice.",
+     "Slide: typology again; preview collecting and deaccession next."
+    ],
+    "deepBeats": [
+     "Slide: unit title and outcome; say the question this unit answers: Compare encyclopedic, national, community, and house museums and their founding logics.",
+     "Slide: Before the public museum panel; say princely collections, church treasuries, and cabinets of curiosities gathered rare objects as signs of power, devotion, or learning long before.",
+     "Slide: Before the public museum panel; say bennett argues that the modern museum emerged alongside other institutions that organized and instructed populations, so display was never only.",
+     "Slide: Four founding logics panel; say the encyclopedic museum collects across cultures and periods so visitors can compare; the 2002 universal-museums declaration defends this breadth.",
+     "Slide: Four founding logics panel; say the national museum collects to narrate a political community, so gaps and emphases in its hang are arguments about identity, not neutral storage.",
+     "Slide: What the building argues panel; say duncan reads the art museum visit as a scripted ritual: entrance, sequence of rooms, and climax works teach visitors what to value before any.",
+     "Slide: What the building argues panel; say karp and Lavine show that exhibiting another culture involves choices of voice: who speaks on the label, in what tense, and with what authority.",
+     "Slide: Governance follows type panel; say iCOM defines a museum by functions (collecting, conserving, researching, communicating, exhibiting) held for society, not by building size or.",
+     "Slide: Governance follows type panel; say a museum held in public trust must be able to show that its governing body, funding, and mission align; ICOM section 1 treats this as an ethical.",
+     "Slide: Reading a museum in thirty minutes panel; say start with the founding date, founder, and first collection; these three facts predict much of what the museum still finds easy or hard to do.",
+     "Slide: Reading a museum in thirty minutes panel; say then compare the map with the mission statement: floor area given to each culture or period is a measurable claim about priorities.",
+     "Slide: practice prompt; say how the rubric will judge the attempt."
+    ]
+   },
+   "coverage": [
+    {
+     "claim": "Compare four museum types by founding logic",
+     "assessedBy": [
+      "card:0",
+      "card:1",
+      "card:2",
+      "card:3",
+      "quiz:0",
+      "quiz:5",
+      "practice"
+     ]
+    },
+    {
+     "claim": "Read building and hang as argument",
+     "assessedBy": [
+      "card:5",
+      "quiz:1",
+      "practice"
+     ]
+    },
+    {
+     "claim": "Apply ICOM public-trust definition",
+     "assessedBy": [
+      "card:6",
+      "quiz:3"
+     ]
+    },
+    {
+     "claim": "Identify absences and voice in display",
+     "assessedBy": [
+      "card:4",
+      "quiz:4"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "collecting-acquisition-deaccession",
+   "section": 13,
+   "title": "Collecting: Acquisition, Deaccession, Governance",
+   "hours": 3,
+   "accelerated": false,
+   "prerequisites": [
+    "museum-histories-and-types"
+   ],
+   "outcome": "Evaluate an acquisition or deaccession against mission, ethics codes, and donor restrictions.",
+   "entry": "Every object in a museum arrived by a decision, and every decision left a paper trail. Someone proposed the purchase or accepted the gift. Someone checked that the object fit the mission, that its history was clean enough to defend, and that the museum could care for it for decades. Money moved, or a donor signed a deed of gift, sometimes with conditions attached: keep this together, never sell, always display. Years later the same machinery runs in reverse. A museum may decide an object no longer fits, is duplicated, or cannot be preserved, and remove it from the collection. That removal, called deaccession, is where trust is tested hardest, because selling collection objects to pay ordinary bills treats a public trust like a bank account. Ethics codes therefore draw bright lines. Objects are acquired only with clear title and documented history. Deaccession proceeds, where sale is allowed at all, go to new acquisitions or direct care, not salaries and deficits. Donor restrictions bind even when they become inconvenient, unless a court or the donor releases them. None of this is red tape for its own sake. It is how a museum proves, to people not yet born, that what it holds for them was not quietly spent.",
+   "study": [
+    {
+     "heading": "Acquisition as a governed decision",
+     "bullets": [
+      {
+       "text": "ICOM requires museums to acquire only objects with clear title and a documented history, and to refuse material whose recovery involved destruction or illicit trade.",
+       "sourceRefs": [
+        {
+         "source": "icom-2017",
+         "locator": "section 2: acquisition policy; 2.3 due diligence"
+        }
+       ]
+      },
+      {
+       "text": "A collecting plan tied to mission is the first filter: an object that does not serve the stated purpose should not enter, however fine it is.",
+       "sourceRefs": [
+        {
+         "source": "alexander-2017",
+         "locator": "chapters on collections policy"
+        }
+       ]
+      },
+      {
+       "text": "Capacity to care is part of the decision; acquiring what cannot be stored, conserved, or documented shifts costs onto the rest of the collection.",
+       "sourceRefs": [
+        {
+         "source": "icom-2017",
+         "locator": "section 2: collections held in trust; care duties"
+        }
+       ]
+      },
+      {
+       "text": "Gift, bequest, purchase, field collection, and transfer each create different documents and different future restrictions.",
+       "synthesis": "Synthesis: synthesis of Alexander on acquisition modes and ICOM documentation duties"
+      }
+     ]
+    },
+    {
+     "heading": "Donor restrictions and title",
+     "bullets": [
+      {
+       "text": "A deed of gift can restrict sale, display, or grouping; those conditions are legal obligations, not courtesies, and outlive the staff who accepted them.",
+       "sourceRefs": [
+        {
+         "source": "gerstenblith-2019",
+         "locator": "chapters on gifts, restrictions, and cy pres"
+        }
+       ]
+      },
+      {
+       "text": "Where a restriction becomes impossible or unlawful to keep, museums seek donor consent or court modification rather than quietly ignoring it.",
+       "sourceRefs": [
+        {
+         "source": "gerstenblith-2019",
+         "locator": "restricted gifts and modification"
+        }
+       ]
+      },
+      {
+       "text": "Clear title means the seller or donor actually had the right to transfer; a gap in ownership history is a risk the museum inherits.",
+       "sourceRefs": [
+        {
+         "source": "icom-2017",
+         "locator": "2.3: provenance and due diligence"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "heading": "Deaccession: reasons and red lines",
+     "bullets": [
+      {
+       "text": "Legitimate reasons include duplication, poor condition beyond repair, loss of mission fit, and legal or ethical duty to return an object.",
+       "sourceRefs": [
+        {
+         "source": "alexander-2017",
+         "locator": "deaccessioning discussion"
+        }
+       ]
+      },
+      {
+       "text": "ICOM requires deaccession decisions to follow published policy, with proceeds used for the collection's benefit, never as general operating income.",
+       "sourceRefs": [
+        {
+         "source": "icom-2017",
+         "locator": "2.12-2.16: deaccessioning and disposal"
+        }
+       ]
+      },
+      {
+       "text": "Selling art to cover deficits is the classic breach because it converts objects held in trust for the public into cash for present spending.",
+       "synthesis": "Synthesis: application of ICOM 2.16 proceeds rule to deficit sales"
+      },
+      {
+       "text": "Disposal method matters: transfer to another public collection, sale, or destruction of a hazardous object carry different ethical weights.",
+       "sourceRefs": [
+        {
+         "source": "icom-2017",
+         "locator": "2.14-2.16: methods of disposal"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "heading": "Governance and conflicts",
+     "bullets": [
+      {
+       "text": "Trustees hold fiduciary duties to the mission and the public trust, which can conflict with their roles as donors, collectors, or dealers.",
+       "sourceRefs": [
+        {
+         "source": "gerstenblith-2019",
+         "locator": "governance and fiduciary duty chapters"
+        }
+       ]
+      },
+      {
+       "text": "Staff and trustee private collecting in the museum's field requires disclosure rules, because inside knowledge can distort both markets and decisions.",
+       "sourceRefs": [
+        {
+         "source": "icom-2017",
+         "locator": "section 8: professional conduct; conflicts of interest"
+        }
+       ]
+      },
+      {
+       "text": "Published collections policies, acquisition lists, and deaccession reports let outsiders audit whether practice matches stated rules.",
+       "sourceRefs": [
+        {
+         "source": "macdonald-2011",
+         "locator": "chapters on accountability and transparency"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "heading": "Evaluating a case",
+     "bullets": [
+      {
+       "text": "Ask four questions in order: mission fit, title and history, capacity to care, and restrictions attached. A failure on any one can stop the acquisition.",
+       "synthesis": "Synthesis: teaching checklist distilled from ICOM section 2"
+      },
+      {
+       "text": "For deaccession ask instead: stated reason, policy followed, proceeds destination, and whether the public was informed before or after.",
+       "synthesis": "Synthesis: teaching checklist distilled from ICOM 2.12-2.16"
+      },
+      {
+       "text": "Dated claims matter: a decision judged by today's code may have followed the code of its time, and honest evaluation says which standard is being applied.",
+       "sourceRefs": [
+        {
+         "source": "macdonald-2011",
+         "locator": "chapters on ethics as historically situated"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "visuals": [
+    {
+     "kind": "diagram",
+     "spec": "Original diagram: acquisition gate flow (mission fit, title/history, care capacity, restrictions) with stop points.",
+     "role": "Teaches the four-question checklist",
+     "altDraft": "A flowchart with four gates and stop signs at failures.",
+     "captionDraft": "Four gates, any one can stop an acquisition."
+    },
+    {
+     "kind": "diagram",
+     "spec": "Original diagram: deaccession proceeds fork, allowed paths (acquisitions, direct care) versus barred path (operating deficit).",
+     "role": "Shows the red line",
+     "altDraft": "A fork diagram with two allowed and one barred destination for sale proceeds.",
+     "captionDraft": "Proceeds serve the collection, not the deficit."
+    },
+    {
+     "kind": "image",
+     "spec": "CC0/PD candidate: museum storage or registrar workspace published open access by a museum; verify license; no restricted objects shown.",
+     "role": "Grounds care capacity",
+     "altDraft": "Rows of shelved collection objects in museum storage.",
+     "captionDraft": "Capacity to care is part of every acquisition.",
+     "imageQuery": "Smithsonian Open Access museum storage"
+    }
+   ],
+   "cards": [
+    {
+     "front": "What must ICOM museums check before acquiring?",
+     "back": "Clear title and documented history, with refusal of illicitly traded or destructively recovered material.",
+     "sourceRefs": [
+      {
+       "source": "icom-2017",
+       "locator": "2.3 due diligence"
+      }
+     ]
+    },
+    {
+     "front": "Why is mission fit the first acquisition filter?",
+     "back": "An object outside the stated purpose should not enter, however fine, because the trust is purpose-bound.",
+     "sourceRefs": [
+      {
+       "source": "alexander-2017",
+       "locator": "collections policy"
+      }
+     ]
+    },
+    {
+     "front": "What is deaccession?",
+     "back": "Formal removal of an object from the collection under published policy, for stated reasons.",
+     "sourceRefs": [
+      {
+       "source": "icom-2017",
+       "locator": "2.12-2.16"
+      }
+     ]
+    },
+    {
+     "front": "Where may deaccession proceeds go under ICOM?",
+     "back": "To the benefit of the collection, such as new acquisitions; never general operating income.",
+     "sourceRefs": [
+      {
+       "source": "icom-2017",
+       "locator": "2.16 proceeds"
+      }
+     ]
+    },
+    {
+     "front": "How binding is a donor restriction?",
+     "back": "Legally binding; release requires donor consent or court modification, not staff preference.",
+     "sourceRefs": [
+      {
+       "source": "gerstenblith-2019",
+       "locator": "restricted gifts"
+      }
+     ]
+    },
+    {
+     "front": "Name three legitimate deaccession reasons.",
+     "back": "Duplication, irreparable condition, loss of mission fit (also legal or ethical return).",
+     "sourceRefs": [
+      {
+       "source": "alexander-2017",
+       "locator": "deaccessioning"
+      }
+     ]
+    },
+    {
+     "front": "Why disclose trustee collecting interests?",
+     "back": "Fiduciary duty to the trust can conflict with private collecting, dealing, or donating.",
+     "sourceRefs": [
+      {
+       "source": "icom-2017",
+       "locator": "section 8 conflicts"
+      }
+     ]
+    },
+    {
+     "front": "Four acquisition questions, in order?",
+     "back": "Mission fit; title and history; capacity to care; restrictions attached.",
+     "synthesis": "Synthesis: unit checklist from ICOM section 2"
+    }
+   ],
+   "quiz": [
+    {
+     "question": "A superb painting outside the mission is offered free. The governed answer is mainly what?",
+     "options": [
+      "Accept it, since free art is always gain",
+      "Accept it and sell it for operating cash",
+      "Refuse or redirect it on mission grounds",
+      "Accept it but hide it in deep storage"
+     ],
+     "answerIndex": 2,
+     "explanation": "Mission fit is the first filter; price does not override purpose.",
+     "sourceRefs": [
+      {
+       "source": "alexander-2017",
+       "locator": "collections policy"
+      }
+     ]
+    },
+    {
+     "question": "Under ICOM, sale proceeds from deaccession may fund what?",
+     "options": [
+      "Staff salaries during a budget shortfall",
+      "The director's travel and office costs",
+      "Repairs to the museum parking structure",
+      "New acquisitions for the collection"
+     ],
+     "answerIndex": 3,
+     "explanation": "Proceeds must benefit the collection, not operations.",
+     "sourceRefs": [
+      {
+       "source": "icom-2017",
+       "locator": "2.16"
+      }
+     ]
+    },
+    {
+     "question": "A donor barred sale of a gift forever. Fifty years on, staff want to sell. They should do what?",
+     "options": [
+      "Seek donor or court release of the term",
+      "Sell quietly and hope nobody notices it",
+      "Ignore the term as merely a courtesy",
+      "Re-label the object as a loan instead"
+     ],
+     "answerIndex": 0,
+     "explanation": "Restrictions bind until released by donor consent or a court.",
+     "sourceRefs": [
+      {
+       "source": "gerstenblith-2019",
+       "locator": "restricted gifts"
+      }
+     ]
+    },
+    {
+     "question": "Which acquisition file is weakest under ICOM 2.3?",
+     "options": [
+      "Full ownership chain with export papers",
+      "A dealer's word with no documents",
+      "Sale catalogue and prior museum labels",
+      "Excavation record and export licence"
+     ],
+     "answerIndex": 1,
+     "explanation": "Due diligence requires documented history, not assurance alone.",
+     "sourceRefs": [
+      {
+       "source": "icom-2017",
+       "locator": "2.3"
+      }
+     ]
+    },
+    {
+     "question": "Deaccession to return an object to its source community is best classed as what?",
+     "options": [
+      "A breach of trust in every case",
+      "A fundraising sale for operations",
+      "An ethical or legal duty disposal",
+      "A routine duplicate disposal only"
+     ],
+     "answerIndex": 2,
+     "explanation": "Return can be a duty-based reason, distinct from deficit selling.",
+     "synthesis": "Synthesis: application of ICOM disposal reasons"
+    },
+    {
+     "question": "A trustee collects in the museum's field and bids at its sales. The core issue is what?",
+     "options": [
+      "Admission pricing for trustee guests",
+      "The trustee's taste being old-fashioned here",
+      "Storage space for the trustee's objects",
+      "Conflict between fiduciary and private roles"
+     ],
+     "answerIndex": 3,
+     "explanation": "ICOM section 8 requires managing conflicts of interest.",
+     "sourceRefs": [
+      {
+       "source": "icom-2017",
+       "locator": "section 8"
+      }
+     ]
+    }
+   ],
+   "practice": {
+    "prompt": "Synthetic case: a museum is offered (a) a mission-fit painting with a 1938-1952 ownership gap, and (b) proposes selling a duplicate print to fund roof repairs. Write a 500-word memo deciding both under ICOM section 2.",
+    "rubric": [
+     "Each decision cites the specific ICOM clause applied",
+     "Gap treated as a due-diligence problem, not assumed guilt or innocence",
+     "Proceeds destination tested against the 2.16 red line",
+     "Donor-restriction check included for the print",
+     "Recommendation states what evidence would change it"
+    ],
+    "modelAnswer": "Model outline: painting held pending provenance work (13.3 methods) or refused if gap cannot be closed; print sale barred for roof repairs, allowed only if proceeds serve the collection and policy and restrictions permit; both decisions documented and published."
+   },
+   "lecture": {
+    "shortBeats": [
+     "Slide: acquisition gates; say any gate can stop entry.",
+     "Slide: deed-of-gift panel; say restrictions outlive staff.",
+     "Slide: proceeds fork; name the deficit red line.",
+     "Slide: trustee conflict diagram; fiduciary versus private roles.",
+     "Slide: storage image; care capacity is a real cost.",
+     "Slide: synthetic case; assign the two-decision memo.",
+     "Slide: gates again; preview provenance methods next."
+    ],
+    "deepBeats": [
+     "Slide: unit title and outcome; say the question this unit answers: Evaluate an acquisition or deaccession against mission, ethics codes, and donor restrictions.",
+     "Slide: Acquisition as a governed decision panel; say iCOM requires museums to acquire only objects with clear title and a documented history, and to refuse material whose recovery involved.",
+     "Slide: Acquisition as a governed decision panel; say a collecting plan tied to mission is the first filter: an object that does not serve the stated purpose should not enter, however fine it is.",
+     "Slide: Donor restrictions and title panel; say a deed of gift can restrict sale, display, or grouping; those conditions are legal obligations, not courtesies, and outlive the staff who accepted.",
+     "Slide: Donor restrictions and title panel; say where a restriction becomes impossible or unlawful to keep, museums seek donor consent or court modification rather than quietly ignoring it.",
+     "Slide: Deaccession: reasons and red lines panel; say legitimate reasons include duplication, poor condition beyond repair, loss of mission fit, and legal or ethical duty to return an object.",
+     "Slide: Deaccession: reasons and red lines panel; say iCOM requires deaccession decisions to follow published policy, with proceeds used for the collection's benefit, never as general operating income.",
+     "Slide: Governance and conflicts panel; say trustees hold fiduciary duties to the mission and the public trust, which can conflict with their roles as donors, collectors, or dealers.",
+     "Slide: Governance and conflicts panel; say staff and trustee private collecting in the museum's field requires disclosure rules, because inside knowledge can distort both markets and decisions.",
+     "Slide: Evaluating a case panel; say ask four questions in order: mission fit, title and history, capacity to care, and restrictions attached.",
+     "Slide: Evaluating a case panel; say for deaccession ask instead: stated reason, policy followed, proceeds destination, and whether the public was informed before or after.",
+     "Slide: practice prompt; say how the rubric will judge the attempt."
+    ]
+   },
+   "coverage": [
+    {
+     "claim": "Evaluate acquisition against mission, title, care, restrictions",
+     "assessedBy": [
+      "card:0",
+      "card:1",
+      "card:7",
+      "quiz:0",
+      "quiz:3",
+      "practice"
+     ]
+    },
+    {
+     "claim": "Apply deaccession red lines on proceeds",
+     "assessedBy": [
+      "card:2",
+      "card:3",
+      "quiz:1",
+      "quiz:4",
+      "practice"
+     ]
+    },
+    {
+     "claim": "Handle donor restrictions lawfully",
+     "assessedBy": [
+      "card:4",
+      "quiz:2"
+     ]
+    },
+    {
+     "claim": "Identify governance conflicts",
+     "assessedBy": [
+      "card:6",
+      "quiz:5"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "provenance-research",
+   "section": 13,
+   "title": "Provenance Research: Methods, Archives, Gaps",
+   "hours": 3,
+   "accelerated": true,
+   "prerequisites": [
+    "museum-histories-and-types"
+   ],
+   "outcome": "Build a provenance chain from sale, exhibition, and archive records and mark gaps honestly.",
+   "entry": "Provenance is the biography of an object: who owned it, where it was, and how it moved, from the moment it was made to the present shelf. For a painting, that biography may run through artists, patrons, dealers, auctions, exhibitions, and museums. For an ancient object, it may begin in a tomb or a temple and pass through excavators, exporters, and collectors, with long stretches where nobody wrote anything down. Researching provenance means rebuilding that chain from evidence and being honest about the missing links. A sale catalogue proves an object was in a particular room on a particular date. A photograph proves it looked a certain way. An export stamp proves a border was crossed with permission, or at least with paperwork. None of these proves everything, and a tidy chain assembled from weak links is worse than an honest gap, because it hides exactly what a buyer, a museum, or a claimant most needs to know. Gaps are not automatically proof of wrongdoing. Records burn, families flee, and ordinary objects leave few traces. But some gaps are warnings: the years 1933 to 1945 in Europe, or any ancient object that surfaces with no history before a recent sale. This unit teaches you to build the chain, grade each link, and say plainly where the evidence stops.",
+   "study": [
+    {
+     "heading": "What counts as a link",
+     "bullets": [
+      {
+       "text": "Each provenance link should name an owner or location, a date or range, and the document that supports it; unsupported names are leads, not links.",
+       "synthesis": "Synthesis: method standard synthesized from ICOM 2.3 due diligence practice"
+      },
+      {
+       "text": "Sale catalogues, exhibition lists, insurance records, customs stamps, photographs, and correspondence are primary traces; later summaries must be checked against them.",
+       "sourceRefs": [
+        {
+         "source": "gerstenblith-2019",
+         "locator": "chapters on provenance evidence and title disputes"
+        }
+       ]
+      },
+      {
+       "text": "Labels and inscriptions on the object itself (dealer marks, inventory numbers, old mounts) are evidence and should be photographed before any cleaning or reframing.",
+       "sourceRefs": [
+        {
+         "source": "icom-2017",
+         "locator": "section 2: documentation duties for collections"
+        }
+       ]
+      },
+      {
+       "text": "Identity must be proved, not assumed: dimensions, materials, damage patterns, and photographs distinguish this object from a similar one in an old record.",
+       "synthesis": "Synthesis: synthesis of Gerstenblith case method on identification"
+      }
+     ]
+    },
+    {
+     "heading": "Archives and databases",
+     "bullets": [
+      {
+       "text": "Museum accession files, dealer archives, auction records, and exhibition histories are the core archives; access rules vary and refusals should be recorded, not silently skipped.",
+       "sourceRefs": [
+        {
+         "source": "macdonald-2011",
+         "locator": "chapters on collections research and transparency"
+        }
+       ]
+      },
+      {
+       "text": "The AAMD Object Registry publishes ancient objects acquired under the 1970-threshold guidelines so claimants and researchers can see and challenge them.",
+       "sourceRefs": [
+        {
+         "source": "aamd-registry",
+         "locator": "registry purpose statement"
+        }
+       ]
+      },
+      {
+       "text": "Stolen-art databases and Interpol or national police lists are checked to exclude known thefts; a clean search is necessary but never sufficient proof of clean history.",
+       "sourceRefs": [
+        {
+         "source": "gerstenblith-2019",
+         "locator": "stolen property and database checks"
+        }
+       ]
+      },
+      {
+       "text": "ICOM Red Lists describe categories of objects at risk by region and type, helping researchers recognize material that demands extra scrutiny.",
+       "sourceRefs": [
+        {
+         "source": "icom-2017",
+         "locator": "section 2 context; ICOM Red Lists program"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "heading": "Grading gaps honestly",
+     "bullets": [
+      {
+       "text": "A gap is a dated interval with no supported owner or location; marking it with brackets and dates is more informative than a smooth invented narrative.",
+       "synthesis": "Synthesis: teaching convention for honest chain display"
+      },
+      {
+       "text": "Risk concentrates in known danger periods and contexts: Nazi-era Europe, wartime looting, colonial punitive expeditions, and freshly surfaced antiquities.",
+       "sourceRefs": [
+        {
+         "source": "sarr-savoy-2018",
+         "locator": "chapters on colonial acquisition histories"
+        }
+       ]
+      },
+      {
+       "text": "Absence of records cuts both ways: it neither proves theft nor proves lawful export, and the burden of diligence rises with the risk of the category.",
+       "sourceRefs": [
+        {
+         "source": "aamd-2013",
+         "locator": "due-diligence and research requirements"
+        }
+       ]
+      },
+      {
+       "text": "Published provenance that omits a known gap misleads claimants and buyers; ICOM transparency duties apply to what museums know, not only what helps them.",
+       "sourceRefs": [
+        {
+         "source": "icom-2017",
+         "locator": "2.3 and section 4: knowledge sharing"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "heading": "Synthetic dossier A: the gapped painting",
+     "bullets": [
+      {
+       "text": "Dossier A (synthetic): a European painting documented 1910-1932 in a private collection, unrecorded 1933-1951, then sold in 1952 with a vague 'property of a lady' line.",
+       "synthesis": "Synthesis: synthetic teaching dossier keyed to ICOM 2.3"
+      },
+      {
+       "text": "The 1933-1945 portion of the gap triggers heightened research: persecuted-owner sales, forced sales, and flight assets are distinct histories with distinct remedies.",
+       "sourceRefs": [
+        {
+         "source": "gerstenblith-2019",
+         "locator": "Nazi-era art and restitution chapters"
+        }
+       ]
+      },
+      {
+       "text": "Correct handling is to publish the gap, search claimant and loss databases, and pause acquisition until the interval is narrowed or a claim process is agreed.",
+       "sourceRefs": [
+        {
+         "source": "icom-2017",
+         "locator": "2.3 due diligence before acquisition"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "heading": "Synthetic dossier B: the surfaced antiquity",
+     "bullets": [
+      {
+       "text": "Dossier B (synthetic): a carved stone head first documented in a 1998 dealer photograph, with an undated export stamp and no excavation or earlier collection record.",
+       "synthesis": "Synthesis: synthetic teaching dossier keyed to AAMD 2013"
+      },
+      {
+       "text": "Under AAMD guidelines, an antiquity without documented presence outside its country of origin by 17 November 1970, or lawful export after that date, should not be acquired.",
+       "sourceRefs": [
+        {
+         "source": "aamd-2013",
+         "locator": "1970 threshold rule"
+        }
+       ]
+      },
+      {
+       "text": "An undated stamp and a dealer photograph are weak links: they show possession at a date, not lawful excavation or export.",
+       "synthesis": "Synthesis: evidence grading applied to dossier B"
+      },
+      {
+       "text": "If such an object is already held, registry publication and provenance research continue; acquisition errors do not end the duty to investigate.",
+       "sourceRefs": [
+        {
+         "source": "aamd-registry",
+         "locator": "post-acquisition publication purpose"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "visuals": [
+    {
+     "kind": "diagram",
+     "spec": "Original diagram: provenance chain timeline with solid links, bracketed gap 1933-1951, and weak-link flags, for synthetic dossier A.",
+     "role": "Teaches honest gap marking",
+     "altDraft": "A timeline with solid segments and one bracketed empty interval.",
+     "captionDraft": "A bracketed gap beats a smooth invented story."
+    },
+    {
+     "kind": "diagram",
+     "spec": "Original diagram: evidence-strength ladder (export licence, sale record, photograph, dealer assurance) for dossier B.",
+     "role": "Teaches link grading",
+     "altDraft": "A ladder from strongest documentary evidence to weakest assurance.",
+     "captionDraft": "Possession is not lawful export."
+    },
+    {
+     "kind": "image",
+     "spec": "CC0/PD candidate: verso of a painting showing labels and inventory marks, from museum open access; verify license.",
+     "role": "Shows object-borne evidence",
+     "altDraft": "The back of a painting covered with old labels and numbers.",
+     "captionDraft": "The object carries part of its own archive.",
+     "imageQuery": "Met Open Access painting verso labels"
+    }
+   ],
+   "cards": [
+    {
+     "front": "What is provenance?",
+     "back": "The documented ownership and location history of an object, link by link, from making to present.",
+     "synthesis": "Synthesis: unit definition"
+    },
+    {
+     "front": "What makes a provenance link supported?",
+     "back": "A named owner or place, a date, and a document that can be checked by someone else.",
+     "synthesis": "Synthesis: unit method standard"
+    },
+    {
+     "front": "Why photograph labels on the object itself?",
+     "back": "Dealer marks and inventory numbers are evidence that cleaning or reframing can destroy.",
+     "sourceRefs": [
+      {
+       "source": "icom-2017",
+       "locator": "section 2 documentation"
+      }
+     ]
+    },
+    {
+     "front": "What is the AAMD 1970 threshold?",
+     "back": "Antiquities need documented presence outside the origin country by 17 Nov 1970, or lawful export after it.",
+     "sourceRefs": [
+      {
+       "source": "aamd-2013",
+       "locator": "threshold rule"
+      }
+     ]
+    },
+    {
+     "front": "What does a clean stolen-art database search prove?",
+     "back": "Only that the object is not listed there; it does not prove lawful excavation or export.",
+     "sourceRefs": [
+      {
+       "source": "gerstenblith-2019",
+       "locator": "database checks"
+      }
+     ]
+    },
+    {
+     "front": "How should a gap be published?",
+     "back": "Bracketed with dates, as an interval with no supported owner, not smoothed over.",
+     "synthesis": "Synthesis: unit convention"
+    },
+    {
+     "front": "Why does 1933-1945 demand extra research?",
+     "back": "Persecution, forced sales, and flight assets make ownership changes in that window high-risk.",
+     "sourceRefs": [
+      {
+       "source": "gerstenblith-2019",
+       "locator": "Nazi-era chapters"
+      }
+     ]
+    },
+    {
+     "front": "What do ICOM Red Lists do?",
+     "back": "Describe categories of cultural objects at risk by region and type, flagging where scrutiny must rise.",
+     "sourceRefs": [
+      {
+       "source": "icom-2017",
+       "locator": "Red Lists program context"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "question": "A provenance entry reads only a famous collector's name, no date or document. It is best classed as what?",
+     "options": [
+      "A lead that still needs documentary proof",
+      "A supported link in the chain of owners here",
+      "Proof the object was lawfully exported",
+      "Evidence the object is a modern copy"
+     ],
+     "answerIndex": 0,
+     "explanation": "Names without documents are leads, not links.",
+     "synthesis": "Synthesis: unit method standard"
+    },
+    {
+     "question": "Dossier B's undated export stamp mainly fails to prove what?",
+     "options": [
+      "That the stone head exists at all today",
+      "That export was lawful and dated clearly",
+      "That a dealer once photographed the head",
+      "That the head is carved from real stone"
+     ],
+     "answerIndex": 1,
+     "explanation": "A stamp without date or licence shows neither lawful nor timed export.",
+     "synthesis": "Synthesis: dossier B grading"
+    },
+    {
+     "question": "Under AAMD guidelines, an antiquity first documented in 1998 with no earlier record should be what?",
+     "options": [
+      "Acquired quickly before prices rise higher",
+      "Acquired if the dealer is well known",
+      "Not acquired, absent lawful-export proof",
+      "Published first, then acquired at once"
+     ],
+     "answerIndex": 2,
+     "explanation": "The 1970 threshold bars acquisition without documented earlier presence or lawful export.",
+     "sourceRefs": [
+      {
+       "source": "aamd-2013",
+       "locator": "threshold rule"
+      }
+     ]
+    },
+    {
+     "question": "Publishing a known provenance gap is required chiefly because what?",
+     "options": [
+      "Gaps raise the object's market price",
+      "Insurers demand gaps in every record",
+      "Labels look better with bracketed dates here",
+      "Claimants cannot challenge hidden history"
+     ],
+     "answerIndex": 3,
+     "explanation": "Transparency lets claimants and researchers test the history.",
+     "sourceRefs": [
+      {
+       "source": "icom-2017",
+       "locator": "2.3; section 4"
+      }
+     ]
+    },
+    {
+     "question": "Which record best proves an object was in a named sale?",
+     "options": [
+      "The sale catalogue with lot illustration",
+      "A family story told two generations later",
+      "A dealer's recent letter of assurance",
+      "A similar object in a museum collection"
+     ],
+     "answerIndex": 0,
+     "explanation": "Contemporaneous catalogues with images are primary traces.",
+     "sourceRefs": [
+      {
+       "source": "gerstenblith-2019",
+       "locator": "provenance evidence"
+      }
+     ]
+    },
+    {
+     "question": "A gap in records, by itself, proves what about an object?",
+     "options": [
+      "It was certainly stolen by someone",
+      "Neither theft nor lawful export alone",
+      "It was certainly exported lawfully",
+      "It must be a forgery of recent date here"
+     ],
+     "answerIndex": 1,
+     "explanation": "Absence of records is a risk signal, not proof either way.",
+     "sourceRefs": [
+      {
+       "source": "aamd-2013",
+       "locator": "due diligence"
+      }
+     ]
+    }
+   ],
+   "practice": {
+    "prompt": "Using synthetic dossiers A and B, build both chains as dated link tables, grade each link strong or weak, bracket the gaps, and write the acquisition recommendation for each under ICOM 2.3 and AAMD 2013.",
+    "rubric": [
+     "Every link carries owner/place, date, and document type",
+     "Gaps bracketed with dates; no invented owners",
+     "1933-1945 and post-1970 risks named explicitly",
+     "Recommendations cite ICOM 2.3 and the AAMD threshold",
+     "Next research steps listed for each dossier"
+    ],
+    "modelAnswer": "Model outline: A paused pending Nazi-era research and database checks, gap published; B refused under the 1970 threshold absent lawful-export documents; both files record searches performed and archives that refused access."
+   },
+   "lecture": {
+    "shortBeats": [
+     "Slide: chain timeline; say provenance is a documented biography.",
+     "Slide: painting verso; the object carries its own archive.",
+     "Slide: dossier A gap; bracket, do not smooth.",
+     "Slide: dossier B ladder; possession is not lawful export.",
+     "Slide: AAMD threshold panel; 17 November 1970 explained.",
+     "Slide: registry screenshot schematic; publication invites challenge.",
+     "Slide: both dossiers; assign the link-table practice."
+    ],
+    "deepBeats": [
+     "Slide: unit title and outcome; say the question this unit answers: Build a provenance chain from sale, exhibition, and archive records and mark gaps honestly.",
+     "Slide: What counts as a link panel; say each provenance link should name an owner or location, a date or range, and the document that supports it; unsupported names are leads, not links.",
+     "Slide: What counts as a link panel; say sale catalogues, exhibition lists, insurance records, customs stamps, photographs, and correspondence are primary traces; later summaries must be.",
+     "Slide: Archives and databases panel; say museum accession files, dealer archives, auction records, and exhibition histories are the core archives; access rules vary and refusals should be.",
+     "Slide: Archives and databases panel; say the AAMD Object Registry publishes ancient objects acquired under the 1970-threshold guidelines so claimants and researchers can see and challenge.",
+     "Slide: Grading gaps honestly panel; say a gap is a dated interval with no supported owner or location; marking it with brackets and dates is more informative than a smooth invented narrative.",
+     "Slide: Grading gaps honestly panel; say risk concentrates in known danger periods and contexts: Nazi-era Europe, wartime looting, colonial punitive expeditions, and freshly surfaced.",
+     "Slide: Synthetic dossier A: the gapped painting panel; say dossier A (synthetic): a European painting documented 1910-1932 in a private collection, unrecorded 1933-1951, then sold in 1952 with a vague.",
+     "Slide: Synthetic dossier A: the gapped painting panel; say the 1933-1945 portion of the gap triggers heightened research: persecuted-owner sales, forced sales, and flight assets are distinct histories with.",
+     "Slide: Synthetic dossier B: the surfaced antiquity panel; say dossier B (synthetic): a carved stone head first documented in a 1998 dealer photograph, with an undated export stamp and no excavation or earlier.",
+     "Slide: Synthetic dossier B: the surfaced antiquity panel; say under AAMD guidelines, an antiquity without documented presence outside its country of origin by 17 November 1970, or lawful export after that.",
+     "Slide: practice prompt; say how the rubric will judge the attempt."
+    ]
+   },
+   "coverage": [
+    {
+     "claim": "Build and grade a provenance chain",
+     "assessedBy": [
+      "card:0",
+      "card:1",
+      "card:5",
+      "quiz:0",
+      "quiz:4",
+      "practice"
+     ]
+    },
+    {
+     "claim": "Apply ICOM 2.3 and AAMD threshold to dossiers",
+     "assessedBy": [
+      "card:3",
+      "quiz:2",
+      "quiz:3",
+      "practice"
+     ]
+    },
+    {
+     "claim": "Grade weak evidence and gaps honestly",
+     "assessedBy": [
+      "card:4",
+      "card:6",
+      "quiz:1",
+      "quiz:5"
+     ]
+    },
+    {
+     "claim": "Use registries and Red Lists",
+     "assessedBy": [
+      "card:7",
+      "quiz:3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "looting-and-illicit-trade",
+   "section": 13,
+   "title": "Looting and Illicit Trade: Law and Enforcement",
+   "hours": 3,
+   "accelerated": true,
+   "prerequisites": [
+    "provenance-research"
+   ],
+   "outcome": "Apply UNESCO 1970, UNIDROIT 1995, and AAMD 1970-threshold guidelines to a case.",
+   "entry": "When a temple is stripped at night or a tomb is emptied for the market, two kinds of loss happen at once. The object is gone, and so is the knowledge that surrounded it: where it lay, what it touched, what layer of earth held it. Archaeologists call that surrounding information context, and once looters destroy it, no later scholarship can rebuild it. Law tries to make this trade unprofitable and returnable. The UNESCO convention of 1970 asks countries to stop illicit import, export, and transfer of cultural property and to help recover stolen material. The UNIDROIT convention of 1995 goes further for private claims, letting owners and states sue for stolen or illegally exported objects across borders, with rules about time limits and compensation for a buyer who truly acted in good faith. Museum guidelines add a professional line: do not acquire antiquities that cannot be shown to have left their country of origin lawfully or before the 1970 threshold. None of these instruments works by magic. They bind only the countries that joined them, they apply only from certain dates, and enforcement depends on customs officers, police units, prosecutors, and museums willing to ask hard questions before money changes hands. This unit teaches the machinery, its limits, and how to apply it to a concrete case without overstating what any single rule can do.",
+   "study": [
+    {
+     "heading": "Why looting destroys knowledge",
+     "bullets": [
+      {
+       "text": "An excavated object's context (layer, position, associated finds) carries dating and meaning that the isolated object cannot supply once removed.",
+       "sourceRefs": [
+        {
+         "source": "gerstenblith-2019",
+         "locator": "chapters on looting and archaeological context"
+        }
+       ]
+      },
+      {
+       "text": "Market demand for portable, saleable pieces rewards speed and secrecy, so looting selects for objects and against records.",
+       "synthesis": "Synthesis: synthesis of Gerstenblith on market incentives"
+      },
+      {
+       "text": "ICOM ethics bar acquiring material recovered through unauthorized or unscientific excavation, even when a seller offers paperwork afterward.",
+       "sourceRefs": [
+        {
+         "source": "icom-2017",
+         "locator": "2.4: objects from unauthorized fieldwork"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "heading": "UNESCO 1970: state-to-state machinery",
+     "bullets": [
+      {
+       "text": "The 1970 convention obliges parties to prohibit illicit import, export, and transfer, set up export certification, and cooperate in recovery and return.",
+       "sourceRefs": [
+        {
+         "source": "unesco-1970",
+         "locator": "articles 3, 6, 7, 9"
+        }
+       ]
+      },
+      {
+       "text": "It works through national law: each party implements controls domestically, so protection varies with the implementing statute, not the convention text alone.",
+       "sourceRefs": [
+        {
+         "source": "gerstenblith-2019",
+         "locator": "UNESCO convention implementation chapters"
+        }
+       ]
+      },
+      {
+       "text": "The convention is not retroactive; removals before a state joined are governed by other law, ethics, or negotiation, a limit claimants must plan around.",
+       "sourceRefs": [
+        {
+         "source": "unesco-1970",
+         "locator": "entry into force and scope provisions"
+        }
+       ]
+      },
+      {
+       "text": "Article 7 targets museum acquisition of stolen cultural property and requires return of inventoried stolen items imported after the convention bound both states.",
+       "sourceRefs": [
+        {
+         "source": "unesco-1970",
+         "locator": "article 7(b)"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "heading": "UNIDROIT 1995: claims across borders",
+     "bullets": [
+      {
+       "text": "UNIDROIT gives a possessor-facing claim: stolen cultural objects must be returned, and illegally exported objects can be ordered back by a court in the holding state.",
+       "sourceRefs": [
+        {
+         "source": "unidroit-1995",
+         "locator": "articles 3 and 5"
+        }
+       ]
+      },
+      {
+       "text": "Time limits run from knowledge of location and possessor, with longer outer limits, balancing recovery against legal certainty.",
+       "sourceRefs": [
+        {
+         "source": "unidroit-1995",
+         "locator": "article 3(3)-(5)"
+        }
+       ]
+      },
+      {
+       "text": "A good-faith possessor who exercised due diligence may receive fair compensation on return, which makes documented diligence financially consequential.",
+       "sourceRefs": [
+        {
+         "source": "unidroit-1995",
+         "locator": "articles 4 and 6"
+        }
+       ]
+      },
+      {
+       "text": "Few market states have joined UNIDROIT compared with UNESCO 1970, so its stronger claim machinery often cannot be invoked where objects surface.",
+       "sourceRefs": [
+        {
+         "source": "gerstenblith-2019",
+         "locator": "UNIDROIT ratification discussion"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "heading": "Professional lines: AAMD and ICOM",
+     "bullets": [
+      {
+       "text": "AAMD guidelines set 17 November 1970, the UNESCO adoption date, as the threshold: documented presence outside the origin country by then, or lawful export after.",
+       "sourceRefs": [
+        {
+         "source": "aamd-2013",
+         "locator": "threshold and exceptions"
+        }
+       ]
+      },
+      {
+       "text": "Objects acquired under stated exceptions must be published on the AAMD Object Registry, inviting claims and research rather than hiding the risk.",
+       "sourceRefs": [
+        {
+         "source": "aamd-registry",
+         "locator": "registry purpose"
+        }
+       ]
+      },
+      {
+       "text": "ICOM 2.3 requires due diligence on full ownership history before acquisition; professional ethics can therefore bar a purchase that law alone might permit.",
+       "sourceRefs": [
+        {
+         "source": "icom-2017",
+         "locator": "2.3 due diligence"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "heading": "Enforcement in practice",
+     "bullets": [
+      {
+       "text": "Customs seizure, specialist police units, and prosecutors turn paper rules into recoveries; without them, conventions remain declarations.",
+       "sourceRefs": [
+        {
+         "source": "gerstenblith-2019",
+         "locator": "enforcement and prosecution chapters"
+        }
+       ]
+      },
+      {
+       "text": "Source-country export laws that declare unexcavated antiquities state property can make later import legally actionable in market states that recognize them.",
+       "sourceRefs": [
+        {
+         "source": "gerstenblith-2019",
+         "locator": "patrimony laws and import controls"
+        }
+       ]
+      },
+      {
+       "text": "Applying the machinery to a case means checking, in order: dates, parties, implementing law, category of object, and the holder's diligence record.",
+       "synthesis": "Synthesis: case checklist synthesized from UNESCO, UNIDROIT, and AAMD texts"
+      }
+     ]
+    }
+   ],
+   "visuals": [
+    {
+     "kind": "diagram",
+     "spec": "Original diagram: three-layer machinery (UNESCO state duties, UNIDROIT private claims, AAMD/ICOM professional lines) with dates and reach.",
+     "role": "Teaches how instruments stack",
+     "altDraft": "Three stacked layers labeled by instrument, date, and who can invoke them.",
+     "captionDraft": "Law, claims, and professional ethics are different layers."
+    },
+    {
+     "kind": "diagram",
+     "spec": "Original diagram: looted-context cross-section, object removed and layer information destroyed, labeled as knowledge loss.",
+     "role": "Shows why context matters",
+     "altDraft": "A soil-layer diagram with an empty pit where an object was removed.",
+     "captionDraft": "The object survives; its context does not."
+    },
+    {
+     "kind": "image",
+     "spec": "CC0/PD candidate: legally excavated assemblage photographed in context, from open-access excavation or museum publication; verify license and site sensitivity.",
+     "role": "Contrasts recorded excavation",
+     "altDraft": "Objects photographed in place in an excavation grid with scale bars.",
+     "captionDraft": "Recorded context is what looting erases.",
+     "imageQuery": "Smithsonian Open Access archaeology excavation"
+    }
+   ],
+   "cards": [
+    {
+     "front": "What does looting destroy besides the object?",
+     "back": "Its archaeological context: layer, position, and associations that carry dating and meaning.",
+     "sourceRefs": [
+      {
+       "source": "gerstenblith-2019",
+       "locator": "looting chapters"
+      }
+     ]
+    },
+    {
+     "front": "What does UNESCO 1970 oblige parties to do?",
+     "back": "Prohibit illicit import, export, and transfer, certify exports, and cooperate in recovery and return.",
+     "sourceRefs": [
+      {
+       "source": "unesco-1970",
+       "locator": "articles 3, 6, 7, 9"
+      }
+     ]
+    },
+    {
+     "front": "Is UNESCO 1970 retroactive?",
+     "back": "No. Earlier removals fall to other law, ethics, or negotiation.",
+     "sourceRefs": [
+      {
+       "source": "unesco-1970",
+       "locator": "scope provisions"
+      }
+     ]
+    },
+    {
+     "front": "What claim does UNIDROIT 1995 create?",
+     "back": "Return of stolen objects, and court-ordered return of illegally exported objects, across borders.",
+     "sourceRefs": [
+      {
+       "source": "unidroit-1995",
+       "locator": "articles 3 and 5"
+      }
+     ]
+    },
+    {
+     "front": "When may a possessor be compensated under UNIDROIT?",
+     "back": "When they acted in good faith and exercised due diligence, on returning the object.",
+     "sourceRefs": [
+      {
+       "source": "unidroit-1995",
+       "locator": "articles 4 and 6"
+      }
+     ]
+    },
+    {
+     "front": "Why is UNIDROIT often unusable in market states?",
+     "back": "Few major market states have joined it, unlike the widely joined UNESCO convention.",
+     "sourceRefs": [
+      {
+       "source": "gerstenblith-2019",
+       "locator": "ratification discussion"
+      }
+     ]
+    },
+    {
+     "front": "What date is the AAMD threshold and why?",
+     "back": "17 November 1970, the UNESCO adoption date; presence abroad by then or lawful export after.",
+     "sourceRefs": [
+      {
+       "source": "aamd-2013",
+       "locator": "threshold rule"
+      }
+     ]
+    },
+    {
+     "front": "Five checks for applying the machinery?",
+     "back": "Dates, parties to each instrument, implementing law, object category, holder's diligence.",
+     "synthesis": "Synthesis: unit case checklist"
+    }
+   ],
+   "quiz": [
+    {
+     "question": "A tomb is emptied for sale and the objects reach a dealer intact. The deepest scholarly loss is what?",
+     "options": [
+      "The dealer's profit margin on resale",
+      "The tomb's value as a tourist attraction",
+      "The destroyed context of layer and finds",
+      "The shipping cost of the heavy objects"
+     ],
+     "answerIndex": 2,
+     "explanation": "Context, once destroyed, cannot be rebuilt from the objects alone.",
+     "sourceRefs": [
+      {
+       "source": "gerstenblith-2019",
+       "locator": "looting chapters"
+      }
+     ]
+    },
+    {
+     "question": "UNESCO 1970 protects objects mainly through what route?",
+     "options": [
+      "A world police force seizing objects",
+      "Automatic return of all old exports",
+      "Private lawsuits by any interested person",
+      "National laws each party enacts itself"
+     ],
+     "answerIndex": 3,
+     "explanation": "The convention works through domestic implementation.",
+     "sourceRefs": [
+      {
+       "source": "gerstenblith-2019",
+       "locator": "implementation chapters"
+      }
+     ]
+    },
+    {
+     "question": "An object left its country in 1950, before any relevant convention bound the states. UNESCO 1970 does what?",
+     "options": [
+      "Does not reach it; other routes apply",
+      "Fines the museum that now holds it",
+      "Orders its return to the source country",
+      "Transfers title to the United Nations"
+     ],
+     "answerIndex": 0,
+     "explanation": "The convention is not retroactive.",
+     "sourceRefs": [
+      {
+       "source": "unesco-1970",
+       "locator": "scope provisions"
+      }
+     ]
+    },
+    {
+     "question": "Under UNIDROIT, a diligent good-faith buyer who must return a stolen object may receive what?",
+     "options": [
+      "Criminal punishment for the purchase",
+      "Fair compensation for the return",
+      "Ownership of a substitute object",
+      "Nothing under any circumstances"
+     ],
+     "answerIndex": 1,
+     "explanation": "Articles 4 and 6 allow compensation tied to due diligence.",
+     "sourceRefs": [
+      {
+       "source": "unidroit-1995",
+       "locator": "articles 4 and 6"
+      }
+     ]
+    },
+    {
+     "question": "A museum is offered an antiquity documented abroad only from 1990, no export licence. AAMD guidance says what?",
+     "options": [
+      "Acquire it and publish it afterwards",
+      "Acquire it if the price seems fair",
+      "Do not acquire it on that record",
+      "Acquire it through a private donor"
+     ],
+     "answerIndex": 2,
+     "explanation": "Post-1970 surfacing without lawful export fails the threshold.",
+     "sourceRefs": [
+      {
+       "source": "aamd-2013",
+       "locator": "threshold rule"
+      }
+     ]
+    },
+    {
+     "question": "Which fact most weakens a UNIDROIT claim in practice?",
+     "options": [
+      "The object was photographed in 1980",
+      "The object is made of carved stone",
+      "The claimant state joined UNESCO 1970 here",
+      "The holding state never joined UNIDROIT"
+     ],
+     "answerIndex": 3,
+     "explanation": "Without ratification by the holding state, the claim machinery is unavailable.",
+     "sourceRefs": [
+      {
+       "source": "gerstenblith-2019",
+       "locator": "ratification discussion"
+      }
+     ]
+    }
+   ],
+   "practice": {
+    "prompt": "Case: a carved relief is documented in its origin country in 1965, surfaces with a dealer in a UNESCO-party market state in 2015, no export licence, and the origin state joined UNESCO in 1972. Apply UNESCO, UNIDROIT, and AAMD in a 500-word memo.",
+    "rubric": [
+     "Dates checked against adoption, ratification, and surfacing",
+     "UNESCO route and its limits stated accurately",
+     "UNIDROIT availability depends on holding-state ratification",
+     "AAMD threshold applied to acquisition decision",
+     "No instrument claimed to do more than its text allows"
+    ],
+    "modelAnswer": "Model outline: AAMD bars acquisition on this record; UNESCO supports state cooperation and import controls as implemented domestically, with timing limits; UNIDROIT claim only if the holding state is a party; diligence record determines compensation questions."
+   },
+   "lecture": {
+    "shortBeats": [
+     "Slide: context cross-section; looting erases knowledge.",
+     "Slide: UNESCO panel; state duties, national implementation.",
+     "Slide: UNIDROIT panel; private claims, compensation, limits.",
+     "Slide: AAMD threshold; professional line stricter than law.",
+     "Slide: enforcement chain; customs, police, prosecutors.",
+     "Slide: case facts; assign the three-instrument memo.",
+     "Slide: machinery diagram; preview restitution arguments next."
+    ],
+    "deepBeats": [
+     "Slide: unit title and outcome; say the question this unit answers: Apply UNESCO 1970, UNIDROIT 1995, and AAMD 1970-threshold guidelines to a case.",
+     "Slide: Why looting destroys knowledge panel; say an excavated object's context (layer, position, associated finds) carries dating and meaning that the isolated object cannot supply once removed.",
+     "Slide: Why looting destroys knowledge panel; say market demand for portable, saleable pieces rewards speed and secrecy, so looting selects for objects and against records.",
+     "Slide: UNESCO 1970: state-to-state machinery panel; say the 1970 convention obliges parties to prohibit illicit import, export, and transfer, set up export certification, and cooperate in recovery and.",
+     "Slide: UNESCO 1970: state-to-state machinery panel; say it works through national law: each party implements controls domestically, so protection varies with the implementing statute, not the convention.",
+     "Slide: UNIDROIT 1995: claims across borders panel; say uNIDROIT gives a possessor-facing claim: stolen cultural objects must be returned, and illegally exported objects can be ordered back by a court.",
+     "Slide: UNIDROIT 1995: claims across borders panel; say time limits run from knowledge of location and possessor, with longer outer limits, balancing recovery against legal certainty.",
+     "Slide: Professional lines: AAMD and ICOM panel; say aAMD guidelines set 17 November 1970, the UNESCO adoption date, as the threshold: documented presence outside the origin country by then, or.",
+     "Slide: Professional lines: AAMD and ICOM panel; say objects acquired under stated exceptions must be published on the AAMD Object Registry, inviting claims and research rather than hiding the risk.",
+     "Slide: Enforcement in practice panel; say customs seizure, specialist police units, and prosecutors turn paper rules into recoveries; without them, conventions remain declarations.",
+     "Slide: Enforcement in practice panel; say source-country export laws that declare unexcavated antiquities state property can make later import legally actionable in market states that.",
+     "Slide: practice prompt; say how the rubric will judge the attempt."
+    ]
+   },
+   "coverage": [
+    {
+     "claim": "Explain context loss from looting",
+     "assessedBy": [
+      "card:0",
+      "quiz:0"
+     ]
+    },
+    {
+     "claim": "Apply UNESCO 1970 with its limits",
+     "assessedBy": [
+      "card:1",
+      "card:2",
+      "quiz:1",
+      "quiz:2",
+      "practice"
+     ]
+    },
+    {
+     "claim": "Apply UNIDROIT claims and compensation",
+     "assessedBy": [
+      "card:3",
+      "card:4",
+      "card:5",
+      "quiz:3",
+      "quiz:5",
+      "practice"
+     ]
+    },
+    {
+     "claim": "Apply AAMD threshold as professional line",
+     "assessedBy": [
+      "card:6",
+      "quiz:4",
+      "practice"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "restitution-and-repatriation",
+   "section": 13,
+   "title": "Restitution and Repatriation: Arguments and Cases",
+   "hours": 3,
+   "accelerated": true,
+   "prerequisites": [
+    "looting-and-illicit-trade"
+   ],
+   "outcome": "Argue NAGPRA, Benin Bronzes, Parthenon, and Sarr-Savoy cases from primary documents both ways.",
+   "entry": "Few museum questions carry more moral weight than this one: should this object go back? Behind that short question sit very different histories. Human remains and sacred items taken from Indigenous communities in the United States are governed by a federal law, NAGPRA, that requires inventories, consultation, and return to affiliated tribes. The Benin Bronzes were seized by a British military expedition in 1897 and scattered through sales to museums worldwide. The Parthenon sculptures were removed from Athens in the early nineteenth century under a disputed permission and have been claimed by Greece ever since. In 2018, a report commissioned by the French president, by Felwine Sarr and Benedicte Savoy, argued that African heritage taken under colonial rule should be returned as a matter of relational ethics, not charity. Against return, museum directors have argued in writing that encyclopedic collections serve a universal public, preserve objects that might otherwise be lost, and let cultures be compared side by side. Both sides appeal to real values: repair of wrongful taking, and access, preservation, and shared knowledge. This unit does not ask you to pick a team. It asks you to argue each case from the primary documents, state the strongest form of the side you reject, and notice where law, ethics, and practical custody point in different directions.",
+   "study": [
+    {
+     "heading": "Terms and kinds of claim",
+     "bullets": [
+      {
+       "text": "Restitution returns property to a prior owner; repatriation returns cultural items or remains to a nation or community of origin; the legal routes differ by category.",
+       "synthesis": "Synthesis: terminology synthesis from Gerstenblith and NAGPRA usage"
+      },
+      {
+       "text": "Claims rest on different grounds: theft, colonial coercion, illegal export, sacred or funerary character, and human-remains dignity are not interchangeable arguments.",
+       "sourceRefs": [
+        {
+         "source": "gerstenblith-2019",
+         "locator": "restitution and repatriation chapters"
+        }
+       ]
+      },
+      {
+       "text": "Merryman frames the field as a tension between cultural nationalism, which ties objects to source nations, and cultural internationalism, which treats heritage as shared.",
+       "sourceRefs": [
+        {
+         "source": "merryman-1986",
+         "locator": "whole article"
+        }
+       ]
+      },
+      {
+       "text": "Dating matters: the law at removal, the law now, and current ethics codes can give three different answers for one object.",
+       "synthesis": "Synthesis: synthesis across UNESCO limits and ICOM ethics"
+      }
+     ]
+    },
+    {
+     "heading": "NAGPRA: a statutory route",
+     "bullets": [
+      {
+       "text": "NAGPRA requires federal agencies and federally funded museums to inventory Native American human remains and cultural items and consult with affiliated tribes.",
+       "sourceRefs": [
+        {
+         "source": "nagpra-1990",
+         "locator": "sections 3003-3005"
+        }
+       ]
+      },
+      {
+       "text": "Cultural affiliation, lineal descent, and categories such as sacred objects and objects of cultural patrimony determine who may claim and what must be returned.",
+       "sourceRefs": [
+        {
+         "source": "nagpra-1990",
+         "locator": "section 3001 definitions; 3005 repatriation"
+        }
+       ]
+      },
+      {
+       "text": "The 2023 final rule strengthened consultation, required deference to Indigenous knowledge, and set timelines, after decades of criticism that inventories stalled return.",
+       "sourceRefs": [
+        {
+         "source": "nagpra-rule-2024",
+         "locator": "final rule preamble and regulatory text"
+        }
+       ]
+      },
+      {
+       "text": "NPS guidance operationalizes notices, inventories, and repatriation steps; compliance is documented publicly, which makes delay visible.",
+       "sourceRefs": [
+        {
+         "source": "nps-nagpra",
+         "locator": "program guidance on inventories and notices"
+        }
+       ]
+      },
+      {
+       "text": "Supporters argue the statute repairs takings that consent never legitimized; critics of implementation, including many tribes, argue delay and narrow affiliation findings have blunted it.",
+       "sourceRefs": [
+        {
+         "source": "nagpra-rule-2024",
+         "locator": "preamble summarizing comments and revisions"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "heading": "Benin Bronzes and Sarr-Savoy",
+     "bullets": [
+      {
+       "text": "The Benin Bronzes were looted during the 1897 British punitive expedition against the Kingdom of Benin and dispersed through official sales to museums and collectors.",
+       "sourceRefs": [
+        {
+         "source": "sarr-savoy-2018",
+         "locator": "historical chapters on colonial acquisition"
+        }
+       ]
+      },
+      {
+       "text": "Sarr and Savoy argue that colonial-era takings without consent create a duty of restitution, and propose inventories, return procedures, and a new relational ethics between museums and source societies.",
+       "sourceRefs": [
+        {
+         "source": "sarr-savoy-2018",
+         "locator": "recommendations and relational-ethics chapters"
+        }
+       ]
+      },
+      {
+       "text": "Their report rejects making return depend on the receiving museum's facilities, arguing that custody conditions can be negotiated after the right to return is recognized.",
+       "sourceRefs": [
+        {
+         "source": "sarr-savoy-2018",
+         "locator": "chapters on conditions and sequencing"
+        }
+       ]
+      },
+      {
+       "text": "Returns since 2021 by several European and American museums show the argument moving into practice, case by case rather than by one universal law.",
+       "synthesis": "Synthesis: dated practice summary; individual returns documented by holding museums"
+      }
+     ]
+    },
+    {
+     "heading": "Parthenon and the universal-museum reply",
+     "bullets": [
+      {
+       "text": "Greece claims the Parthenon sculptures as integral parts of a surviving monument, removed under Ottoman-era permission whose scope and legality remain disputed.",
+       "sourceRefs": [
+        {
+         "source": "gerstenblith-2019",
+         "locator": "Parthenon case materials"
+        }
+       ]
+      },
+      {
+       "text": "The British Museum Trustees reply that the sculptures are lawfully held, preserved, and accessible to a world public in London alongside other cultures.",
+       "sourceRefs": [
+        {
+         "source": "british-museum-parthenon",
+         "locator": "trustees statement"
+        }
+       ]
+      },
+      {
+       "text": "The 2002 universal-museums declaration argues that encyclopedic museums serve all nations by comparison and preservation, and warns against returns that would empty that function.",
+       "sourceRefs": [
+        {
+         "source": "universal-museums-2002",
+         "locator": "whole declaration"
+        }
+       ]
+      },
+      {
+       "text": "Cuno extends the internationalist case: tying antiquities to modern national identity, he argues, restricts knowledge and rewards nationalist history-writing.",
+       "sourceRefs": [
+        {
+         "source": "cuno-2008",
+         "locator": "argument chapters"
+        }
+       ]
+      },
+      {
+       "text": "Critics reply that access in one distant capital is not equal access, and that preservation claims must be proved object by object, not assumed from wealth.",
+       "sourceRefs": [
+        {
+         "source": "sarr-savoy-2018",
+         "locator": "critique of universal-museum arguments"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "heading": "Arguing a case honestly",
+     "bullets": [
+      {
+       "text": "State the taking history first, with documents; arguments built on a sanitized acquisition story fail before ethics begins.",
+       "synthesis": "Synthesis: method rule synthesized from Sarr-Savoy and ICOM transparency"
+      },
+      {
+       "text": "Give the strongest opposing argument in its own terms: repair and consent on one side, access, preservation, and comparison on the other.",
+       "sourceRefs": [
+        {
+         "source": "merryman-1986",
+         "locator": "nationalism/internationalism framing"
+        }
+       ]
+      },
+      {
+       "text": "Separate title, custody, and access: loans, shared stewardship, and long-term deposits can change custody without settling title, for better or worse.",
+       "synthesis": "Synthesis: synthesis of settlement forms in Gerstenblith cases"
+      },
+      {
+       "text": "Land where the evidence lands for that object; a verdict on Benin does not automatically decide the Parthenon, and neither decides a NAGPRA inventory item.",
+       "synthesis": "Synthesis: case-by-case discipline from plan criteria"
+      }
+     ]
+    }
+   ],
+   "visuals": [
+    {
+     "kind": "diagram",
+     "spec": "Original diagram: four case cards (NAGPRA, Benin, Parthenon, Sarr-Savoy framework) with taking history, claimant, route, and current status fields.",
+     "role": "Keeps cases distinct",
+     "altDraft": "Four cards each listing history, claimant, legal route, and status.",
+     "captionDraft": "Four cases, four different routes."
+    },
+    {
+     "kind": "diagram",
+     "spec": "Original diagram: argument map, return arguments (consent, repair, identity, access at origin) versus retention arguments (preservation, comparison, universal access, title).",
+     "role": "Teaches both-ways argument",
+     "altDraft": "Two columns of arguments with lines showing which claims answer each other.",
+     "captionDraft": "Strongest form of each side, attributed."
+    },
+    {
+     "kind": "image",
+     "spec": "CC0/PD candidate: Parthenon exterior from open-access photography; no human remains or sacred items shown; verify license.",
+     "role": "Grounds the Parthenon case in place",
+     "altDraft": "The Parthenon temple on the Acropolis under a clear sky.",
+     "captionDraft": "A surviving monument, partly elsewhere.",
+     "imageQuery": "Met Open Access Parthenon photograph"
+    }
+   ],
+   "cards": [
+    {
+     "front": "What does NAGPRA require museums to do?",
+     "back": "Inventory Native American remains and cultural items, consult affiliated tribes, and repatriate as the statute directs.",
+     "sourceRefs": [
+      {
+       "source": "nagpra-1990",
+       "locator": "sections 3003-3005"
+      }
+     ]
+    },
+    {
+     "front": "What did the 2023 NAGPRA rule change?",
+     "back": "Stronger consultation, deference to Indigenous knowledge, and timelines against stalled inventories.",
+     "sourceRefs": [
+      {
+       "source": "nagpra-rule-2024",
+       "locator": "preamble and text"
+      }
+     ]
+    },
+    {
+     "front": "How were the Benin Bronzes dispersed?",
+     "back": "Looted in the 1897 British punitive expedition, then sold and scattered to museums and collectors.",
+     "sourceRefs": [
+      {
+       "source": "sarr-savoy-2018",
+       "locator": "historical chapters"
+      }
+     ]
+    },
+    {
+     "front": "What is Sarr and Savoy's core claim?",
+     "back": "Colonial takings without consent create a duty of restitution under a new relational ethics.",
+     "sourceRefs": [
+      {
+       "source": "sarr-savoy-2018",
+       "locator": "recommendations"
+      }
+     ]
+    },
+    {
+     "front": "What does the universal-museums declaration argue?",
+     "back": "Encyclopedic museums serve all nations through preservation, access, and cross-cultural comparison.",
+     "sourceRefs": [
+      {
+       "source": "universal-museums-2002",
+       "locator": "whole declaration"
+      }
+     ]
+    },
+    {
+     "front": "What is Merryman's framing tension?",
+     "back": "Cultural nationalism tying objects to source nations versus cultural internationalism treating heritage as shared.",
+     "sourceRefs": [
+      {
+       "source": "merryman-1986",
+       "locator": "whole article"
+      }
+     ]
+    },
+    {
+     "front": "What is Cuno's warning about national claims?",
+     "back": "Tying antiquities to modern national identity restricts knowledge and rewards nationalist history.",
+     "sourceRefs": [
+      {
+       "source": "cuno-2008",
+       "locator": "argument chapters"
+      }
+     ]
+    },
+    {
+     "front": "Title, custody, access: why separate them?",
+     "back": "Loans and shared stewardship can change custody and access without settling who owns the object.",
+     "synthesis": "Synthesis: unit synthesis"
+    }
+   ],
+   "quiz": [
+    {
+     "question": "A museum holds tribal sacred items subject to NAGPRA. Its first duties are what?",
+     "options": [
+      "Inventory them and consult the tribe",
+      "Sell them to fund tribal programs",
+      "Display them with fuller wall labels",
+      "Lend them to a foreign encyclopedic museum"
+     ],
+     "answerIndex": 0,
+     "explanation": "Inventory and consultation are the statutory starting duties.",
+     "sourceRefs": [
+      {
+       "source": "nagpra-1990",
+       "locator": "sections 3003-3005"
+      }
+     ]
+    },
+    {
+     "question": "Sarr and Savoy would reject conditioning return chiefly on what?",
+     "options": [
+      "Identifying the objects in an inventory",
+      "The receiving museum's facilities first",
+      "Consulting source-community representatives",
+      "Documenting how the objects were taken"
+     ],
+     "answerIndex": 1,
+     "explanation": "They argue the right to return precedes custody-condition negotiations.",
+     "sourceRefs": [
+      {
+       "source": "sarr-savoy-2018",
+       "locator": "conditions chapters"
+      }
+     ]
+    },
+    {
+     "question": "The strongest universal-museum argument for retention stresses what?",
+     "options": [
+      "The objects were cheap when acquired",
+      "Source nations have no museums at all",
+      "Comparison and preservation for a world public",
+      "Labels are already written and printed here today"
+     ],
+     "answerIndex": 2,
+     "explanation": "Access, preservation, and comparison are the declaration's core claims.",
+     "sourceRefs": [
+      {
+       "source": "universal-museums-2002",
+       "locator": "whole declaration"
+      }
+     ]
+    },
+    {
+     "question": "Greece's Parthenon claim rests most distinctively on what?",
+     "options": [
+      "Greek museums charge lower admission fees here today",
+      "The sculptures were made of Greek marble",
+      "London weather damages outdoor sculpture",
+      "The sculptures are integral to a surviving monument"
+     ],
+     "answerIndex": 3,
+     "explanation": "Integrity of a surviving monument distinguishes this claim.",
+     "sourceRefs": [
+      {
+       "source": "gerstenblith-2019",
+       "locator": "Parthenon materials"
+      }
+     ]
+    },
+    {
+     "question": "A long-term loan of a claimed object to its source country settles what, exactly?",
+     "options": [
+      "Custody and access, not title itself",
+      "Legal title to the object permanently",
+      "The object's market value for insurance",
+      "All future claims by any other party"
+     ],
+     "answerIndex": 0,
+     "explanation": "Loans move custody; title remains where it was.",
+     "synthesis": "Synthesis: unit synthesis"
+    },
+    {
+     "question": "Why can a Benin verdict not simply decide a NAGPRA item?",
+     "options": [
+      "Bronze and bone obey different physics here today",
+      "Different takings, claimants, and legal routes",
+      "NAGPRA items are always much older",
+      "Museums prefer deciding case by case"
+     ],
+     "answerIndex": 1,
+     "explanation": "Grounds, claimants, and routes differ by category.",
+     "sourceRefs": [
+      {
+       "source": "gerstenblith-2019",
+       "locator": "repatriation chapters"
+      }
+     ]
+    }
+   ],
+   "practice": {
+    "prompt": "Argue one case (Benin or Parthenon) both ways in 700 words: taking history with documents, strongest return argument, strongest retention argument, then your landing with the evidence that decided it.",
+    "rubric": [
+     "Taking history documented, not sanitized",
+     "Each side stated in its strongest attributed form",
+     "Primary documents cited for both sides",
+     "Title, custody, and access kept distinct",
+     "Landing follows the object-specific evidence"
+    ],
+    "modelAnswer": "Model outline: documented taking; Sarr-Savoy or Greek integrity claim; universal-museum and Trustees reply; assessment of consent, preservation proof, and access equality; landing with conditions (inventory, timetable, or shared stewardship) stated."
+   },
+   "lecture": {
+    "shortBeats": [
+     "Slide: four case cards; say routes differ by category.",
+     "Slide: NAGPRA statute panel; inventory, consult, return.",
+     "Slide: Benin 1897 timeline; looting then official sales.",
+     "Slide: Sarr-Savoy recommendations; relational ethics stated.",
+     "Slide: universal-museums declaration; retention case at full strength.",
+     "Slide: argument map; each claim meets its answer.",
+     "Slide: case assignment; argue both ways, then land."
+    ],
+    "deepBeats": [
+     "Slide: unit title and outcome; say the question this unit answers: Argue NAGPRA, Benin Bronzes, Parthenon, and Sarr-Savoy cases from primary documents both ways.",
+     "Slide: Terms and kinds of claim panel; say restitution returns property to a prior owner; repatriation returns cultural items or remains to a nation or community of origin; the legal routes.",
+     "Slide: Terms and kinds of claim panel; say claims rest on different grounds: theft, colonial coercion, illegal export, sacred or funerary character, and human-remains dignity are not.",
+     "Slide: NAGPRA: a statutory route panel; say nAGPRA requires federal agencies and federally funded museums to inventory Native American human remains and cultural items and consult with.",
+     "Slide: NAGPRA: a statutory route panel; say cultural affiliation, lineal descent, and categories such as sacred objects and objects of cultural patrimony determine who may claim and what.",
+     "Slide: Benin Bronzes and Sarr-Savoy panel; say the Benin Bronzes were looted during the 1897 British punitive expedition against the Kingdom of Benin and dispersed through official sales to.",
+     "Slide: Benin Bronzes and Sarr-Savoy panel; say sarr and Savoy argue that colonial-era takings without consent create a duty of restitution, and propose inventories, return procedures, and a new.",
+     "Slide: Parthenon and the universal-museum reply panel; say greece claims the Parthenon sculptures as integral parts of a surviving monument, removed under Ottoman-era permission whose scope and legality.",
+     "Slide: Parthenon and the universal-museum reply panel; say the British Museum Trustees reply that the sculptures are lawfully held, preserved, and accessible to a world public in London alongside other.",
+     "Slide: Arguing a case honestly panel; say state the taking history first, with documents; arguments built on a sanitized acquisition story fail before ethics begins.",
+     "Slide: Arguing a case honestly panel; say give the strongest opposing argument in its own terms: repair and consent on one side, access, preservation, and comparison on the other.",
+     "Slide: practice prompt; say how the rubric will judge the attempt."
+    ]
+   },
+   "coverage": [
+    {
+     "claim": "Argue NAGPRA route from statute and rule",
+     "assessedBy": [
+      "card:0",
+      "card:1",
+      "quiz:0"
+     ]
+    },
+    {
+     "claim": "Argue Benin and Sarr-Savoy from the report",
+     "assessedBy": [
+      "card:2",
+      "card:3",
+      "quiz:1",
+      "practice"
+     ]
+    },
+    {
+     "claim": "Argue Parthenon and universal-museum reply",
+     "assessedBy": [
+      "card:4",
+      "card:6",
+      "quiz:2",
+      "quiz:3",
+      "practice"
+     ]
+    },
+    {
+     "claim": "Separate title, custody, and access",
+     "assessedBy": [
+      "card:7",
+      "quiz:4",
+      "quiz:5"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "exhibition-design-interpretation-access",
+   "section": 13,
+   "title": "Exhibition Design, Interpretation, Accessibility",
+   "hours": 3,
+   "accelerated": false,
+   "prerequisites": [
+    "museum-histories-and-types",
+    "formal-analysis-capstone"
+   ],
+   "outcome": "Critique labels, hang, lighting, and access (physical, sensory, linguistic) in a real or virtual show.",
+   "entry": "An exhibition is an argument you walk through. Which object you meet first, which ones share a wall, how high they hang, how bright the light falls, and what the label says in its first sentence all steer what you conclude before you have thought about it. Good exhibition design makes that steering visible and honest. Labels name makers where makers are known, say unknown where they are not, and distinguish fact from interpretation. Groupings explain themselves: these objects share a material, a place, a use, or a question, and the visitor is told which. Lighting protects fragile surfaces while still letting color and texture be read. Access is part of the argument too. A show that can only be reached by stairs, read only in small print, heard only in one language, or understood only with prior specialist training has decided, in practice, who its public is. Ramps, seating, large-print and audio versions, plain-language summaries, tactile models where handling is safe, and captions for sound works are not extras added after the art. They determine who gets to have the experience at all. This unit teaches you to critique a real or virtual exhibition on evidence: count, measure, read, and test, rather than reporting only whether you liked it.",
+   "study": [
+    {
+     "heading": "Hang and sequence as argument",
+     "bullets": [
+      {
+       "text": "Order teaches: chronological hangs imply development, thematic hangs imply comparison, and single-culture rooms imply boundaries that objects often crossed.",
+       "sourceRefs": [
+        {
+         "source": "karp-lavine-1991",
+         "locator": "chapters on display order and categories"
+        }
+       ]
+      },
+      {
+       "text": "Duncan's ritual reading predicts that first and climax positions carry disproportionate weight, so their occupants deserve disproportionate scrutiny.",
+       "sourceRefs": [
+        {
+         "source": "duncan-1995",
+         "locator": "introduction and case chapters"
+        }
+       ]
+      },
+      {
+       "text": "Sightlines and crowding are measurable: object count per wall, viewing distance, and label placement can be recorded rather than impressionistically praised.",
+       "synthesis": "Synthesis: critique protocol synthesized from Duncan and Karp-Lavine"
+      }
+     ]
+    },
+    {
+     "heading": "Labels and voice",
+     "bullets": [
+      {
+       "text": "A sound label gives maker or unknown, date, place, medium, credit line, and one interpretive claim the visitor can test by looking.",
+       "synthesis": "Synthesis: label standard synthesized from museum-studies practice in Macdonald"
+      },
+      {
+       "text": "Voice choices carry authority: passive constructions hide actors, present-tense ethnographic labels freeze living cultures in an eternal now.",
+       "sourceRefs": [
+        {
+         "source": "karp-lavine-1991",
+         "locator": "chapters on label voice and tense"
+        }
+       ]
+      },
+      {
+       "text": "Provenance and acquisition method belong in interpretation where they are contested; a label silent about a known looting history misleads by omission.",
+       "sourceRefs": [
+        {
+         "source": "icom-2017",
+         "locator": "section 4: interpretation and knowledge sharing"
+        }
+       ]
+      },
+      {
+       "text": "Plain language is an accuracy tool, not dumbing down: undefined jargon on labels excludes without adding information.",
+       "sourceRefs": [
+        {
+         "source": "macdonald-2011",
+         "locator": "chapters on audiences and interpretation"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "heading": "Light, space, and object safety",
+     "bullets": [
+      {
+       "text": "Light damage is cumulative and irreversible for dyes, paper, and textiles, so lux levels and exposure duration are conservation decisions, not only aesthetic ones.",
+       "sourceRefs": [
+        {
+         "source": "cci-agents",
+         "locator": "light, ultraviolet and infrared agent"
+        }
+       ]
+      },
+      {
+       "text": "Glare, reflections on glazing, and dark adaptation determine whether surface detail can actually be seen from a standing or seated eye height.",
+       "synthesis": "Synthesis: viewing-conditions synthesis from CCI light guidance"
+      },
+      {
+       "text": "Barriers, plinths, and case design negotiate the tension between close looking and object security; the chosen distance is part of interpretation.",
+       "sourceRefs": [
+        {
+         "source": "macdonald-2011",
+         "locator": "chapters on display technology and security"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "heading": "Access: physical, sensory, linguistic",
+     "bullets": [
+      {
+       "text": "Physical access includes step-free routes, seating, reachable label heights, and rest points; a route that exists but exhausts is partial access.",
+       "synthesis": "Synthesis: access audit standard synthesized for this unit"
+      },
+      {
+       "text": "Sensory access includes large print, audio description, captions, transcripts, hearing support, and tactile alternatives where originals cannot be handled.",
+       "synthesis": "Synthesis: access audit standard synthesized for this unit"
+      },
+      {
+       "text": "Linguistic access includes translation where publics warrant it and plain-language summaries that carry the argument, not only the title.",
+       "synthesis": "Synthesis: access audit standard synthesized for this unit"
+      },
+      {
+       "text": "ICOM frames museums as serving society and its development, which makes excluded publics an ethical failure, not a marketing gap.",
+       "sourceRefs": [
+        {
+         "source": "icom-2017",
+         "locator": "preamble; section 1 and section 4"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "heading": "Critiquing with evidence",
+     "bullets": [
+      {
+       "text": "Record before judging: photograph the hang, transcribe three labels, count objects per room, and note light and barrier choices.",
+       "synthesis": "Synthesis: evidence protocol for the practice critique"
+      },
+      {
+       "text": "Test the show's own claim: if the introduction promises comparison, check whether comparable objects are actually placed where comparison is possible.",
+       "sourceRefs": [
+        {
+         "source": "karp-lavine-1991",
+         "locator": "display-claim analysis"
+        }
+       ]
+      },
+      {
+       "text": "Separate failures of taste from failures of evidence, access, or honesty; only the latter three are critique findings a museum must answer.",
+       "synthesis": "Synthesis: critique discipline synthesized for this unit"
+      }
+     ]
+    }
+   ],
+   "visuals": [
+    {
+     "kind": "diagram",
+     "spec": "Original diagram: gallery wall elevation with hang heights, label position, barrier distance, and seated versus standing sightlines.",
+     "role": "Makes viewing conditions measurable",
+     "altDraft": "A wall elevation showing objects, labels, barrier, and two sightlines.",
+     "captionDraft": "Hang height decides whose eyes the show fits."
+    },
+    {
+     "kind": "diagram",
+     "spec": "Original diagram: label anatomy, annotated example with maker, date, medium, credit, interpretive claim, and provenance line.",
+     "role": "Teaches label reading",
+     "altDraft": "An annotated museum label with each element called out.",
+     "captionDraft": "Every label element is a choice."
+    },
+    {
+     "kind": "image",
+     "spec": "CC0/PD candidate: gallery interior from museum open access showing hang and visitors; verify license; no identifiable children.",
+     "role": "Grounds sequence critique",
+     "altDraft": "Visitors moving through a gallery with spaced works on walls.",
+     "captionDraft": "Sequence is the argument you walk through.",
+     "imageQuery": "Met Open Access gallery interior"
+    }
+   ],
+   "cards": [
+    {
+     "front": "What does a chronological hang imply?",
+     "back": "Development over time, whether or not the objects actually developed that way.",
+     "sourceRefs": [
+      {
+       "source": "karp-lavine-1991",
+       "locator": "display order"
+      }
+     ]
+    },
+    {
+     "front": "Why scrutinize first and climax objects?",
+     "back": "Duncan's ritual reading gives those positions disproportionate weight in visitor conclusions.",
+     "sourceRefs": [
+      {
+       "source": "duncan-1995",
+       "locator": "introduction"
+      }
+     ]
+    },
+    {
+     "front": "What belongs on a sound label?",
+     "back": "Maker or unknown, date, place, medium, credit, and one testable interpretive claim.",
+     "synthesis": "Synthesis: unit label standard"
+    },
+    {
+     "front": "What does present-tense ethnographic labeling do?",
+     "back": "Freezes living cultures in an eternal now, hiding change and contemporary makers.",
+     "sourceRefs": [
+      {
+       "source": "karp-lavine-1991",
+       "locator": "label voice"
+      }
+     ]
+    },
+    {
+     "front": "Why limit light on textiles and paper?",
+     "back": "Light damage is cumulative and irreversible; lux and duration are conservation decisions.",
+     "sourceRefs": [
+      {
+       "source": "cci-agents",
+       "locator": "light agent"
+      }
+     ]
+    },
+    {
+     "front": "Name three kinds of access.",
+     "back": "Physical (routes, seating, heights), sensory (large print, audio, captions), linguistic (translation, plain language).",
+     "synthesis": "Synthesis: unit access standard"
+    },
+    {
+     "front": "When is provenance part of interpretation?",
+     "back": "Where acquisition is contested, silence about known looting history misleads by omission.",
+     "sourceRefs": [
+      {
+       "source": "icom-2017",
+       "locator": "section 4"
+      }
+     ]
+    },
+    {
+     "front": "First step in exhibition critique?",
+     "back": "Record evidence: hang photographs, label transcripts, counts, light and barrier notes.",
+     "synthesis": "Synthesis: unit protocol"
+    }
+   ],
+   "quiz": [
+    {
+     "question": "A label says a culture 'makes' masks, though the objects are 200 years old. The flaw is what?",
+     "options": [
+      "The label is too short for the wall",
+      "The medium line is missing entirely here",
+      "Present tense freezes a living culture",
+      "The credit line names the wrong donor"
+     ],
+     "answerIndex": 2,
+     "explanation": "Ethnographic present tense hides historical change.",
+     "sourceRefs": [
+      {
+       "source": "karp-lavine-1991",
+       "locator": "label voice"
+      }
+     ]
+    },
+    {
+     "question": "Textiles hang under bright light all year for visibility. The conservation objection is what?",
+     "options": [
+      "Bright light makes colors look too new",
+      "Textiles need darkness to keep their shape",
+      "Visitors prefer dimmer rooms in general",
+      "Light damage accumulates irreversibly"
+     ],
+     "answerIndex": 3,
+     "explanation": "CCI treats light as a cumulative deterioration agent.",
+     "sourceRefs": [
+      {
+       "source": "cci-agents",
+       "locator": "light agent"
+      }
+     ]
+    },
+    {
+     "question": "A show promises cross-cultural comparison but separates cultures into sealed rooms. This is what?",
+     "options": [
+      "A failure of the show's own stated claim",
+      "A lighting problem in the final gallery here",
+      "An access problem for wheelchair users",
+      "A pricing problem at the ticket desk"
+     ],
+     "answerIndex": 0,
+     "explanation": "Critique tests the exhibition against its own argument.",
+     "sourceRefs": [
+      {
+       "source": "karp-lavine-1991",
+       "locator": "display claims"
+      }
+     ]
+    },
+    {
+     "question": "Which label element most directly supports accountability?",
+     "options": [
+      "A poetic title for the whole gallery here",
+      "The credit and provenance information",
+      "A quotation from a famous novelist",
+      "The museum logo in the corner"
+     ],
+     "answerIndex": 1,
+     "explanation": "Credit and provenance let visitors trace how objects arrived.",
+     "sourceRefs": [
+      {
+       "source": "icom-2017",
+       "locator": "section 4"
+      }
+     ]
+    },
+    {
+     "question": "Audio description and captions belong to which access kind?",
+     "options": [
+      "Physical access to the building route",
+      "Linguistic access through translation",
+      "Sensory access to content itself",
+      "Financial access through free days"
+     ],
+     "answerIndex": 2,
+     "explanation": "They substitute channels for seeing and hearing content.",
+     "synthesis": "Synthesis: unit access standard"
+    },
+    {
+     "question": "A critic dislikes a hang's colors but finds evidence, access, and honesty sound. The finding is what?",
+     "options": [
+      "A defect the museum must repair at once",
+      "Grounds for closing the exhibition early here",
+      "Proof the curator lacked all training",
+      "A matter of taste, not a critique failure"
+     ],
+     "answerIndex": 3,
+     "explanation": "Taste disagreements differ from evidence or access failures.",
+     "synthesis": "Synthesis: unit critique discipline"
+    }
+   ],
+   "practice": {
+    "prompt": "Critique one real or virtual exhibition in 600 words: transcribe three labels, record hang order and one room's object count, audit physical, sensory, and linguistic access, and test the show against its stated claim.",
+    "rubric": [
+     "Three labels transcribed and analyzed for voice and completeness",
+     "Hang order and counts recorded as evidence",
+     "All three access kinds audited with specifics",
+     "Show tested against its own stated claim",
+     "Taste separated from evidence, access, and honesty findings"
+    ],
+    "modelAnswer": "Model outline: stated claim; sequence evidence; label analysis including provenance silence or candor; light and barrier notes; access audit table; verdict on claim-versus-delivery with two repair proposals."
+   },
+   "lecture": {
+    "shortBeats": [
+     "Slide: gallery interior; sequence is a walked argument.",
+     "Slide: wall elevation; hang height fits some eyes only.",
+     "Slide: label anatomy; every element is a choice.",
+     "Slide: light-damage panel; visibility trades against survival.",
+     "Slide: access audit grid; physical, sensory, linguistic.",
+     "Slide: evidence protocol; record before judging.",
+     "Slide: critique assignment; test the show's own claim."
+    ],
+    "deepBeats": [
+     "Slide: unit title and outcome; say the question this unit answers: Critique labels, hang, lighting, and access (physical, sensory, linguistic) in a real or virtual show.",
+     "Slide: Hang and sequence as argument panel; say order teaches: chronological hangs imply development, thematic hangs imply comparison, and single-culture rooms imply boundaries that objects.",
+     "Slide: Hang and sequence as argument panel; say duncan's ritual reading predicts that first and climax positions carry disproportionate weight, so their occupants deserve disproportionate scrutiny.",
+     "Slide: Labels and voice panel; say a sound label gives maker or unknown, date, place, medium, credit line, and one interpretive claim the visitor can test by looking.",
+     "Slide: Labels and voice panel; say voice choices carry authority: passive constructions hide actors, present-tense ethnographic labels freeze living cultures in an eternal now.",
+     "Slide: Light, space, and object safety panel; say light damage is cumulative and irreversible for dyes, paper, and textiles, so lux levels and exposure duration are conservation decisions, not.",
+     "Slide: Light, space, and object safety panel; say glare, reflections on glazing, and dark adaptation determine whether surface detail can actually be seen from a standing or seated eye height.",
+     "Slide: Access: physical, sensory, linguistic panel; say physical access includes step-free routes, seating, reachable label heights, and rest points; a route that exists but exhausts is partial access.",
+     "Slide: Access: physical, sensory, linguistic panel; say sensory access includes large print, audio description, captions, transcripts, hearing support, and tactile alternatives where originals cannot be.",
+     "Slide: Critiquing with evidence panel; say record before judging: photograph the hang, transcribe three labels, count objects per room, and note light and barrier choices.",
+     "Slide: Critiquing with evidence panel; say test the show's own claim: if the introduction promises comparison, check whether comparable objects are actually placed where comparison is possible.",
+     "Slide: practice prompt; say how the rubric will judge the attempt."
+    ]
+   },
+   "coverage": [
+    {
+     "claim": "Critique hang and sequence as argument",
+     "assessedBy": [
+      "card:0",
+      "card:1",
+      "quiz:2",
+      "practice"
+     ]
+    },
+    {
+     "claim": "Analyze label voice and completeness",
+     "assessedBy": [
+      "card:2",
+      "card:3",
+      "card:6",
+      "quiz:0",
+      "quiz:3",
+      "practice"
+     ]
+    },
+    {
+     "claim": "Apply light and viewing-condition limits",
+     "assessedBy": [
+      "card:4",
+      "quiz:1"
+     ]
+    },
+    {
+     "claim": "Audit three kinds of access",
+     "assessedBy": [
+      "card:5",
+      "quiz:4",
+      "practice"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "stewardship-storage-loans-emergency",
+   "section": 13,
+   "title": "Stewardship: Storage, Loans, Emergency Planning",
+   "hours": 3,
+   "accelerated": false,
+   "prerequisites": [
+    "deterioration-preventive-conservation"
+   ],
+   "outcome": "Plan preventive care and loans using the agents of deterioration; condition reporting in transit.",
+   "entry": "Most museum objects are not on display. They rest in storage, sometimes for decades, and their survival depends on unglamorous systems: stable temperature and humidity, clean air, pest monitoring, sturdy shelving, and records that say exactly where each object is. Stewardship is the discipline of keeping promises to objects nobody is currently looking at. It also governs movement. When an object travels on loan, it faces packing, vibration, climate change, customs, and unfamiliar handlers, so museums exchange condition reports, facility reports, and courier arrangements before anything moves. And stewardship includes the bad day: fire, flood, earthquake, theft, or a burst pipe above the store. Emergency planning decides in advance which objects are rescued first, who is called, where salvage supplies live, and how wet or smoke-damaged material is stabilized before mold and corrosion finish the job. The Canadian Conservation Institute organizes these risks as ten agents of deterioration, from physical forces and thieves to incorrect humidity and dissociation, the quiet loss of records that makes an object anonymous. This unit turns that framework into plans: a storage audit, a loan decision, and an emergency priority list, each written before it is needed, because improvisation is what stewardship exists to prevent.",
+   "study": [
+    {
+     "heading": "The ten agents as a planning tool",
+     "bullets": [
+      {
+       "text": "CCI groups deterioration into ten agents: physical forces, thieves and vandals, fire, water, pests, pollutants, light, incorrect temperature, incorrect relative humidity, and dissociation.",
+       "sourceRefs": [
+        {
+         "source": "cci-agents",
+         "locator": "agents of deterioration framework"
+        }
+       ]
+      },
+      {
+       "text": "Preventive conservation acts on causes at collection scale (building, storage, handling systems) rather than treating objects one by one after damage.",
+       "sourceRefs": [
+        {
+         "source": "icom-cc-2008",
+         "locator": "terminology: preventive conservation"
+        }
+       ]
+      },
+      {
+       "text": "Risk ranking combines how likely an agent is, how much of the collection it can reach, and how severe and irreversible the loss would be.",
+       "synthesis": "Synthesis: risk method synthesized from CCI framework"
+      },
+      {
+       "text": "Dissociation, the separation of objects from their records and labels, destroys knowledge value even when the object physically survives.",
+       "sourceRefs": [
+        {
+         "source": "cci-agents",
+         "locator": "dissociation agent"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "heading": "Storage that actually protects",
+     "bullets": [
+      {
+       "text": "Stable conditions beat ideal numbers chased with failing equipment; rapid humidity swings crack panel, ivory, and composite objects.",
+       "sourceRefs": [
+        {
+         "source": "cci-agents",
+         "locator": "incorrect relative humidity agent"
+        }
+       ]
+      },
+      {
+       "text": "Storage furniture, supports, and enclosures prevent physical-force damage: nothing leaning, nothing stacked on fragile surfaces, nothing unpadded.",
+       "sourceRefs": [
+        {
+         "source": "cci-agents",
+         "locator": "physical forces agent"
+        }
+       ]
+      },
+      {
+       "text": "Location control is a conservation function: an object that cannot be found cannot be checked, evacuated, or honestly reported as held.",
+       "sourceRefs": [
+        {
+         "source": "icom-2017",
+         "locator": "section 2: documentation and inventory duties"
+        }
+       ]
+      },
+      {
+       "text": "Pest management relies on monitoring, housekeeping, and quarantine of incoming material rather than routine chemical treatment of stores.",
+       "sourceRefs": [
+        {
+         "source": "cci-agents",
+         "locator": "pests agent"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "heading": "Loans: benefit against transit risk",
+     "bullets": [
+      {
+       "text": "A loan request is judged on scholarly or public benefit, borrower facilities, object fragility, and the cumulative travel history of the object.",
+       "synthesis": "Synthesis: loan criteria synthesized from ICOM and CCI guidance"
+      },
+      {
+       "text": "Facility reports document the borrower's security, climate, fire protection, and staffing before a lender agrees to send irreplaceable material.",
+       "sourceRefs": [
+        {
+         "source": "icom-2017",
+         "locator": "section 3: loans and exchanges context"
+        }
+       ]
+      },
+      {
+       "text": "Condition reports with photographs, made at packing, arrival, installation, and return, fix responsibility and catch change early.",
+       "synthesis": "Synthesis: condition-reporting standard for this unit"
+      },
+      {
+       "text": "Couriers, custom crates, climate buffering, and route planning reduce physical-force and climate risks; indemnity or insurance only pays after loss.",
+       "sourceRefs": [
+        {
+         "source": "cci-agents",
+         "locator": "physical forces; incorrect temperature and humidity"
+        }
+       ]
+      },
+      {
+       "text": "Refusing a loan for a fragile object is stewardship, not selfishness, when the transit risk outweighs the exhibition benefit.",
+       "synthesis": "Synthesis: application of preventive-conservation principle to loans"
+      }
+     ]
+    },
+    {
+     "heading": "Emergency planning",
+     "bullets": [
+      {
+       "text": "Priority lists name, in advance, the objects to rescue first, balancing significance, vulnerability, and how fast each can actually be moved.",
+       "sourceRefs": [
+        {
+         "source": "cci-agents",
+         "locator": "fire and water agents; emergency guidance"
+        }
+       ]
+      },
+      {
+       "text": "Salvage supplies, shutoff locations, contact trees, and a triage space must be findable at 3 a.m. by whoever is on duty, not only by curators.",
+       "synthesis": "Synthesis: emergency-plan standard synthesized for this unit"
+      },
+      {
+       "text": "Wet material is stabilized first (freezing waterlogged paper and textiles buys time against mold) and treated later under conservation advice.",
+       "sourceRefs": [
+        {
+         "source": "cci-agents",
+         "locator": "water agent"
+        }
+       ]
+      },
+      {
+       "text": "After an incident, documentation of damage and response protects insurance claims, lender relations, and honest public accounting.",
+       "sourceRefs": [
+        {
+         "source": "icom-2017",
+         "locator": "section 1: accountability for collections in trust"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "heading": "Writing the three plans",
+     "bullets": [
+      {
+       "text": "A storage audit scores each agent for one store and names the cheapest high-yield fix first, because budgets are finite.",
+       "synthesis": "Synthesis: audit method from CCI risk ranking"
+      },
+      {
+       "text": "A loan memo states benefit, facility evidence, condition baseline, transit protections, and the refusal threshold in advance.",
+       "synthesis": "Synthesis: memo standard synthesized for this unit"
+      },
+      {
+       "text": "An emergency sheet fits on two pages: priorities, contacts, shutoffs, supplies, triage location, and first-hour actions.",
+       "synthesis": "Synthesis: emergency-sheet standard synthesized for this unit"
+      }
+     ]
+    }
+   ],
+   "visuals": [
+    {
+     "kind": "diagram",
+     "spec": "Original diagram: ten-agents risk matrix for one store, likelihood against loss, with dissociation included.",
+     "role": "Teaches risk ranking",
+     "altDraft": "A grid plotting ten deterioration agents by likelihood and severity.",
+     "captionDraft": "Rank agents before spending money."
+    },
+    {
+     "kind": "diagram",
+     "spec": "Original diagram: loan journey chain (condition report, crate, courier, facility check, return report) with failure points.",
+     "role": "Shows transit risk points",
+     "altDraft": "A chain of loan stages with warning marks at handoffs.",
+     "captionDraft": "Every handoff is a risk point."
+    },
+    {
+     "kind": "image",
+     "spec": "CC0/PD candidate: museum storage shelving with boxed objects, open access; verify license.",
+     "role": "Grounds storage audit",
+     "altDraft": "Tall shelving with labeled boxes in a museum store.",
+     "captionDraft": "Most of the collection lives here.",
+     "imageQuery": "Smithsonian Open Access museum storage shelving"
+    }
+   ],
+   "cards": [
+    {
+     "front": "Name the ten agents of deterioration.",
+     "back": "Physical forces; thieves/vandals; fire; water; pests; pollutants; light; incorrect temperature; incorrect humidity; dissociation.",
+     "sourceRefs": [
+      {
+       "source": "cci-agents",
+       "locator": "framework"
+      }
+     ]
+    },
+    {
+     "front": "What is preventive conservation?",
+     "back": "Acting on causes at collection scale (building, storage, handling) before damage, not treating objects after.",
+     "sourceRefs": [
+      {
+       "source": "icom-cc-2008",
+       "locator": "terminology"
+      }
+     ]
+    },
+    {
+     "front": "What is dissociation?",
+     "back": "Separation of objects from records and labels, destroying knowledge value while the object survives.",
+     "sourceRefs": [
+      {
+       "source": "cci-agents",
+       "locator": "dissociation"
+      }
+     ]
+    },
+    {
+     "front": "Why is stability prized over ideal numbers?",
+     "back": "Rapid humidity and temperature swings crack composite objects; failing plant chasing setpoints causes swings.",
+     "sourceRefs": [
+      {
+       "source": "cci-agents",
+       "locator": "incorrect humidity"
+      }
+     ]
+    },
+    {
+     "front": "What does a facility report prove?",
+     "back": "The borrower's security, climate, fire protection, and staffing are fit to receive the loan.",
+     "sourceRefs": [
+      {
+       "source": "icom-2017",
+       "locator": "section 3 context"
+      }
+     ]
+    },
+    {
+     "front": "When are condition reports made?",
+     "back": "At packing, arrival, installation, and return, with photographs each time.",
+     "synthesis": "Synthesis: unit standard"
+    },
+    {
+     "front": "What does insurance not do for a loan?",
+     "back": "It pays after loss; it does not prevent damage, unlike crates, couriers, and climate buffering.",
+     "sourceRefs": [
+      {
+       "source": "cci-agents",
+       "locator": "physical forces"
+      }
+     ]
+    },
+    {
+     "front": "First move for waterlogged paper?",
+     "back": "Stabilize, including freezing to buy time against mold, then treat under conservation advice.",
+     "sourceRefs": [
+      {
+       "source": "cci-agents",
+       "locator": "water agent"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "question": "An object survives a flood but its label and file are lost. Which agent caused the lasting harm?",
+     "options": [
+      "Dissociation of object from its records",
+      "Pollutants in the flood water itself",
+      "Incorrect temperature during the flood here",
+      "Light exposure while drying it out"
+     ],
+     "answerIndex": 0,
+     "explanation": "Loss of identity and history is dissociation.",
+     "sourceRefs": [
+      {
+       "source": "cci-agents",
+       "locator": "dissociation"
+      }
+     ]
+    },
+    {
+     "question": "A store swings between dry and damp weekly. The chief risk to panel paintings is what?",
+     "options": [
+      "Fading from the store's ceiling lights",
+      "Cracking from repeated humidity movement",
+      "Theft during the damp weeks each month",
+      "Pest attack attracted by dry conditions here"
+     ],
+     "answerIndex": 1,
+     "explanation": "Humidity cycling drives dimensional change and cracking.",
+     "sourceRefs": [
+      {
+       "source": "cci-agents",
+       "locator": "incorrect humidity"
+      }
+     ]
+    },
+    {
+     "question": "A fragile textile is requested for a three-city tour. Stewardship may rightly do what?",
+     "options": [
+      "Send it without a condition report",
+      "Send it, since loans are always good here",
+      "Refuse, if transit risk outweighs benefit",
+      "Insure it heavily and stop worrying"
+     ],
+     "answerIndex": 2,
+     "explanation": "Preventive conservation can justify refusal.",
+     "sourceRefs": [
+      {
+       "source": "icom-cc-2008",
+       "locator": "preventive conservation"
+      }
+     ]
+    },
+    {
+     "question": "Condition reports with photographs chiefly serve to do what?",
+     "options": [
+      "Raise the object's insurance valuation here",
+      "Prove the object is authentic and old",
+      "Replace the need for a facility report",
+      "Fix responsibility and catch change early"
+     ],
+     "answerIndex": 3,
+     "explanation": "Dated condition baselines assign responsibility at each handoff.",
+     "synthesis": "Synthesis: unit standard"
+    },
+    {
+     "question": "An emergency priority list should be written when?",
+     "options": [
+      "In advance, balancing significance and speed",
+      "During the fire, by whoever is present here today",
+      "After insurers assess the total damage",
+      "Only for objects currently on display"
+     ],
+     "answerIndex": 0,
+     "explanation": "Priorities decided calmly beat improvisation under stress.",
+     "sourceRefs": [
+      {
+       "source": "cci-agents",
+       "locator": "fire and water"
+      }
+     ]
+    },
+    {
+     "question": "Pest management in stores relies mainly on what?",
+     "options": [
+      "Routine chemical fogging of all shelving",
+      "Monitoring, housekeeping, and quarantine",
+      "Keeping stores dark at all hours",
+      "Freezing every object once a year"
+     ],
+     "answerIndex": 1,
+     "explanation": "Integrated pest management starts with monitoring and exclusion.",
+     "sourceRefs": [
+      {
+       "source": "cci-agents",
+       "locator": "pests"
+      }
+     ]
+    }
+   ],
+   "practice": {
+    "prompt": "For a small museum store you invent (state its contents and building), write a storage audit scoring all ten agents, a loan memo for its most fragile object, and a two-page emergency sheet outline.",
+    "rubric": [
+     "All ten agents scored with likelihood and loss reasoning",
+     "Cheapest high-yield fix named first",
+     "Loan memo includes facility evidence and refusal threshold",
+     "Condition-report points specified",
+     "Emergency sheet: priorities, contacts, shutoffs, supplies, triage"
+    ],
+    "modelAnswer": "Model outline: risk matrix with humidity and dissociation top-ranked; loan refused or conditioned on courier and single venue; emergency priorities by significance and movability; first-hour actions sequenced."
+   },
+   "lecture": {
+    "shortBeats": [
+     "Slide: ten-agents matrix; rank before spending.",
+     "Slide: storage image; most objects live unseen.",
+     "Slide: dissociation panel; anonymous objects lose value.",
+     "Slide: loan chain; every handoff is a risk point.",
+     "Slide: condition report example; photographs fix responsibility.",
+     "Slide: emergency sheet; decided before the bad day.",
+     "Slide: three plans; assign the stewardship practice."
+    ],
+    "deepBeats": [
+     "Slide: unit title and outcome; say the question this unit answers: Plan preventive care and loans using the agents of deterioration; condition reporting in transit.",
+     "Slide: The ten agents as a planning tool panel; say cCI groups deterioration into ten agents: physical forces, thieves and vandals, fire, water, pests, pollutants, light, incorrect temperature,.",
+     "Slide: The ten agents as a planning tool panel; say preventive conservation acts on causes at collection scale (building, storage, handling systems) rather than treating objects one by one after damage.",
+     "Slide: Storage that actually protects panel; say stable conditions beat ideal numbers chased with failing equipment; rapid humidity swings crack panel, ivory, and composite objects.",
+     "Slide: Storage that actually protects panel; say storage furniture, supports, and enclosures prevent physical-force damage: nothing leaning, nothing stacked on fragile surfaces, nothing unpadded.",
+     "Slide: Loans: benefit against transit risk panel; say a loan request is judged on scholarly or public benefit, borrower facilities, object fragility, and the cumulative travel history of the object.",
+     "Slide: Loans: benefit against transit risk panel; say facility reports document the borrower's security, climate, fire protection, and staffing before a lender agrees to send irreplaceable material.",
+     "Slide: Emergency planning panel; say priority lists name, in advance, the objects to rescue first, balancing significance, vulnerability, and how fast each can actually be moved.",
+     "Slide: Emergency planning panel; say salvage supplies, shutoff locations, contact trees, and a triage space must be findable at 3 a.m.",
+     "Slide: Writing the three plans panel; say a storage audit scores each agent for one store and names the cheapest high-yield fix first, because budgets are finite.",
+     "Slide: Writing the three plans panel; say a loan memo states benefit, facility evidence, condition baseline, transit protections, and the refusal threshold in advance.",
+     "Slide: practice prompt; say how the rubric will judge the attempt."
+    ]
+   },
+   "coverage": [
+    {
+     "claim": "Rank deterioration risks with CCI agents",
+     "assessedBy": [
+      "card:0",
+      "card:2",
+      "quiz:0",
+      "quiz:1",
+      "practice"
+     ]
+    },
+    {
+     "claim": "Audit storage and location control",
+     "assessedBy": [
+      "card:3",
+      "quiz:5",
+      "practice"
+     ]
+    },
+    {
+     "claim": "Judge loans with facility and condition evidence",
+     "assessedBy": [
+      "card:4",
+      "card:5",
+      "card:6",
+      "quiz:2",
+      "quiz:3",
+      "practice"
+     ]
+    },
+    {
+     "claim": "Write emergency priorities and stabilization",
+     "assessedBy": [
+      "card:7",
+      "quiz:4",
+      "practice"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "the-art-market",
+   "section": 13,
+   "title": "The Art Market: Galleries, Auctions, Fairs, Valuation",
+   "hours": 3,
+   "accelerated": false,
+   "prerequisites": [
+    "collecting-acquisition-deaccession"
+   ],
+   "outcome": "Explain primary and secondary markets, price formation, and conflicts of interest.",
+   "entry": "Art changes hands in more ways than the auction headlines suggest. A living artist may sell through a gallery that takes a share of the price, promotes the work, and tries to place it with collectors and museums who will support a career. That first sale is the primary market. When the work is sold again, by a collector, dealer, or auction house, it enters the secondary market, where prices are set by whoever bids or negotiates hardest on the day. Art fairs compress many galleries into a few days and a few aisles, rewarding speed and visibility. Around these sales stand advisers, appraisers, insurers, shippers, and lenders, each paid somehow, and each payment is a possible conflict of interest. Prices in this world are not measurements like temperature. They are outcomes of scarcity, reputation, condition, provenance, fashion, tax and estate pressures, and sometimes guarantees arranged before an auction begins. This unit explains the structure and the incentives, using published scholarship rather than price databases. You will not learn what any work is worth today. You will learn why a price was produced, who benefited from producing it that way, and what questions expose a valuation that serves the valuer more than the buyer.",
+   "study": [
+    {
+     "heading": "Primary market: galleries and artists",
+     "bullets": [
+      {
+       "text": "Galleries typically sell new work on consignment, sharing proceeds with the artist and investing in promotion, placement, and career management.",
+       "sourceRefs": [
+        {
+         "source": "velthuis-2005",
+         "locator": "chapters on gallery pricing and dealer roles"
+        }
+       ]
+      },
+      {
+       "text": "Velthuis shows dealers often avoid cutting prices publicly, because a visible price drop signals falling confidence in the artist.",
+       "sourceRefs": [
+        {
+         "source": "velthuis-2005",
+         "locator": "price-setting chapters"
+        }
+       ]
+      },
+      {
+       "text": "Placement strategy (which collectors and museums are offered work first) trades immediate price against long-term reputation and resale control.",
+       "sourceRefs": [
+        {
+         "source": "robertson-2016",
+         "locator": "chapters on primary-market structure"
+        }
+       ]
+      },
+      {
+       "text": "Waiting lists and restricted resale terms are allocation tools; they manage scarcity and speculation, and can also exclude new buyers unfairly.",
+       "synthesis": "Synthesis: synthesis of Robertson on allocation practices"
+      }
+     ]
+    },
+    {
+     "heading": "Secondary market: dealers and auctions",
+     "bullets": [
+      {
+       "text": "Auction estimates are marketing and negotiation tools, not appraisals; the reserve, below which a lot will not sell, is usually confidential.",
+       "sourceRefs": [
+        {
+         "source": "robertson-2016",
+         "locator": "auction chapters"
+        }
+       ]
+      },
+      {
+       "text": "Buyers pay a premium above the hammer price and sellers pay commission, so the house earns from both sides of the same transaction.",
+       "sourceRefs": [
+        {
+         "source": "robertson-2016",
+         "locator": "auction economics"
+        }
+       ]
+      },
+      {
+       "text": "Guarantees and irrevocable bids, arranged before sale, can ensure a result while giving the guarantor a share of upside, changing what the final price means.",
+       "sourceRefs": [
+        {
+         "source": "robertson-2016",
+         "locator": "guarantees and financial instruments"
+        }
+       ]
+      },
+      {
+       "text": "Private dealer sales offer discretion and speed but publish no price, so the public record of value is built disproportionately from auctions.",
+       "synthesis": "Synthesis: synthesis of Robertson on market transparency"
+      }
+     ]
+    },
+    {
+     "heading": "Fairs and the calendar",
+     "bullets": [
+      {
+       "text": "Art fairs concentrate galleries, collectors, and press into days, shifting costs to exhibitors and rewarding work that reads quickly at booth scale.",
+       "sourceRefs": [
+        {
+         "source": "robertson-2016",
+         "locator": "fairs chapters"
+        }
+       ]
+      },
+      {
+       "text": "The fair and auction calendar creates seasonal price theater; timing a sale to a fair week is a strategy, not a coincidence.",
+       "synthesis": "Synthesis: synthesis of Robertson on market calendar"
+      },
+      {
+       "text": "Online viewing rooms and timed sales extended reach while weakening the in-person condition checking that physical inspection allows.",
+       "synthesis": "Synthesis: dated structural observation from Robertson market-structure discussion"
+      }
+     ]
+    },
+    {
+     "heading": "How prices form",
+     "bullets": [
+      {
+       "text": "Price reflects scarcity, reputation, condition, provenance, size, medium, period, and fashion; no single factor, including quality, determines it.",
+       "sourceRefs": [
+        {
+         "source": "velthuis-2005",
+         "locator": "meaning of prices chapters"
+        }
+       ]
+      },
+      {
+       "text": "Provenance and exhibition history add value because they reduce authenticity risk and add narrative; gaps discount for the opposite reasons.",
+       "sourceRefs": [
+        {
+         "source": "gerstenblith-2019",
+         "locator": "provenance and value discussion"
+        }
+       ]
+      },
+      {
+       "text": "Comparable sales anchor negotiation, but each work is unique, so comparables argue by analogy and can be cherry-picked by either side.",
+       "synthesis": "Synthesis: valuation-method synthesis for this unit"
+      },
+      {
+       "text": "Art as an investment claim must answer for illiquidity, transaction costs, insurance, storage, and the many works that never resell at a gain.",
+       "synthesis": "Synthesis: critical synthesis; no return figures claimed without data"
+      }
+     ]
+    },
+    {
+     "heading": "Conflicts of interest and valuation",
+     "bullets": [
+      {
+       "text": "An adviser paid by the seller, a dealer appraising what they hope to buy, and an auction house guaranteeing what it sells all face divided loyalties.",
+       "sourceRefs": [
+        {
+         "source": "robertson-2016",
+         "locator": "intermediaries and conflicts"
+        }
+       ]
+      },
+      {
+       "text": "Independent appraisal separates the valuer's fee from the object's price and states purpose, because insurance, tax, and sale values legitimately differ.",
+       "synthesis": "Synthesis: appraisal-practice synthesis for this unit"
+      },
+      {
+       "text": "Museums buying in this market must document diligence and price justification, since public money and donor funds demand an auditable trail.",
+       "sourceRefs": [
+        {
+         "source": "icom-2017",
+         "locator": "section 2 acquisition; section 8 conduct"
+        }
+       ]
+      },
+      {
+       "text": "This unit teaches structure from scholarship and claims no current prices; any figure without a dated, checkable source is decoration, not evidence.",
+       "synthesis": "Synthesis: method rule from plan: no paid market data"
+      }
+     ]
+    }
+   ],
+   "visuals": [
+    {
+     "kind": "diagram",
+     "spec": "Original diagram: market structure map, artist to gallery to collector (primary), collector to dealer or auction to next buyer (secondary), with fairs and advisers.",
+     "role": "Teaches structure",
+     "altDraft": "A flow diagram of primary and secondary sales with intermediaries.",
+     "captionDraft": "First sale and resale obey different logics."
+    },
+    {
+     "kind": "diagram",
+     "spec": "Original diagram: auction price anatomy, hammer price plus buyer premium, seller commission, reserve, estimate range, guarantee.",
+     "role": "Shows what a price contains",
+     "altDraft": "A bar showing estimate, reserve, hammer price, and premiums.",
+     "captionDraft": "The headline price is a constructed number."
+    },
+    {
+     "kind": "image",
+     "spec": "CC0/PD candidate: historic auction room or gallery interior from open access; verify license; no current sale material.",
+     "role": "Grounds market history",
+     "altDraft": "A crowded historical auction room with a raised rostrum.",
+     "captionDraft": "Selling art has long been theater.",
+     "imageQuery": "Met Open Access auction room print"
+    }
+   ],
+   "cards": [
+    {
+     "front": "What is the primary market?",
+     "back": "First sale of new work, typically artist through gallery on consignment with shared proceeds.",
+     "sourceRefs": [
+      {
+       "source": "velthuis-2005",
+       "locator": "gallery chapters"
+      }
+     ]
+    },
+    {
+     "front": "Why do dealers resist public price cuts?",
+     "back": "A visible drop signals falling confidence in the artist, damaging future sales.",
+     "sourceRefs": [
+      {
+       "source": "velthuis-2005",
+       "locator": "price-setting"
+      }
+     ]
+    },
+    {
+     "front": "What is the secondary market?",
+     "back": "Resale of work by collectors, dealers, or auction houses after the first sale.",
+     "sourceRefs": [
+      {
+       "source": "robertson-2016",
+       "locator": "market structure"
+      }
+     ]
+    },
+    {
+     "front": "Estimate versus appraisal?",
+     "back": "An estimate markets a lot and anchors bidding; an appraisal is an independent valuation for a stated purpose.",
+     "sourceRefs": [
+      {
+       "source": "robertson-2016",
+       "locator": "auction chapters"
+      }
+     ]
+    },
+    {
+     "front": "What is a guarantee at auction?",
+     "back": "A pre-arranged commitment ensuring a result, often sharing upside, which changes what the price means.",
+     "sourceRefs": [
+      {
+       "source": "robertson-2016",
+       "locator": "guarantees"
+      }
+     ]
+    },
+    {
+     "front": "Why do provenance gaps discount price?",
+     "back": "They raise authenticity and title risk and remove narrative value buyers pay for.",
+     "sourceRefs": [
+      {
+       "source": "gerstenblith-2019",
+       "locator": "provenance and value"
+      }
+     ]
+    },
+    {
+     "front": "Name three divided-loyalty roles.",
+     "back": "Adviser paid by seller; dealer appraising a hoped-for purchase; auction house guaranteeing its own sale.",
+     "sourceRefs": [
+      {
+       "source": "robertson-2016",
+       "locator": "conflicts"
+      }
+     ]
+    },
+    {
+     "front": "Why does this unit quote no current prices?",
+     "back": "No paid databases; structure is taught from scholarship, and undated figures are not evidence.",
+     "synthesis": "Synthesis: plan method rule"
+    }
+   ],
+   "quiz": [
+    {
+     "question": "A gallery places new work with museums before offering it widely. The strategy mainly trades what?",
+     "options": [
+      "Artist income for gallery rent relief here",
+      "Storage cost for shipping convenience",
+      "Immediate price for long-term reputation",
+      "Insurance value for tax advantages"
+     ],
+     "answerIndex": 2,
+     "explanation": "Placement manages career and resale, not only today's price.",
+     "sourceRefs": [
+      {
+       "source": "robertson-2016",
+       "locator": "primary market"
+      }
+     ]
+    },
+    {
+     "question": "A lot hammers at the estimate with a pre-arranged guarantee. The price best evidences what?",
+     "options": [
+      "Pure open competition among many bidders",
+      "The artist's current primary-market price here",
+      "The work's insurance value for next year",
+      "A result partly constructed before the sale"
+     ],
+     "answerIndex": 3,
+     "explanation": "Guarantees shape outcomes before bidding begins.",
+     "sourceRefs": [
+      {
+       "source": "robertson-2016",
+       "locator": "guarantees"
+      }
+     ]
+    },
+    {
+     "question": "Which valuation arrangement is most independent?",
+     "options": [
+      "Flat-fee appraiser with no stake in sale",
+      "Auction house values a lot it guarantees",
+      "Seller's dealer values the work for the buyer",
+      "Adviser paid a share of the final price"
+     ],
+     "answerIndex": 0,
+     "explanation": "Fees detached from price reduce divided loyalty.",
+     "synthesis": "Synthesis: appraisal synthesis"
+    },
+    {
+     "question": "Two similar paintings differ in price; one has full provenance, one a long gap. The gap matters because what?",
+     "options": [
+      "Gaps make paintings physically smaller here",
+      "Risk and weaker narrative discount value",
+      "Buyers dislike reading long documents",
+      "Auction houses charge more for gaps"
+     ],
+     "answerIndex": 1,
+     "explanation": "Provenance reduces risk and adds narrative buyers pay for.",
+     "sourceRefs": [
+      {
+       "source": "gerstenblith-2019",
+       "locator": "provenance and value"
+      }
+     ]
+    },
+    {
+     "question": "Art fairs most directly reward work that does what?",
+     "options": [
+      "Cannot be photographed or reproduced",
+      "Requires months of slow contemplation",
+      "Reads quickly at booth scale in days",
+      "Is too large to move between cities"
+     ],
+     "answerIndex": 2,
+     "explanation": "Compressed time and space favor immediate legibility.",
+     "sourceRefs": [
+      {
+       "source": "robertson-2016",
+       "locator": "fairs"
+      }
+     ]
+    },
+    {
+     "question": "An investment pitch for art must answer first for what?",
+     "options": [
+      "The artist's biography and education",
+      "Framing styles currently in fashion",
+      "The gallery's interior design choices here",
+      "Illiquidity, costs, and unsold-work risk"
+     ],
+     "answerIndex": 3,
+     "explanation": "Transaction costs and illiquidity separate art from liquid assets.",
+     "synthesis": "Synthesis: critical synthesis"
+    }
+   ],
+   "practice": {
+    "prompt": "Take a published auction result (any dated, sourced example) or invent one and label it synthetic. Decompose the price: estimate, reserve logic, premium, commission, guarantee possibility, provenance effect, and who earned what. 500 words, no investment advice.",
+    "rubric": [
+     "Price decomposed into hammer, premium, and commission",
+     "Estimate treated as marketing, not appraisal",
+     "Guarantee possibility addressed explicitly",
+     "Provenance and condition effects argued",
+     "Conflicts of each paid party named"
+    ],
+    "modelAnswer": "Model outline: lot facts; estimate-versus-result reading; fee flows to house and seller; guarantee caveat on price meaning; provenance premium or gap discount; conclusion on what the number does and does not prove."
+   },
+   "lecture": {
+    "shortBeats": [
+     "Slide: market map; primary and secondary logics differ.",
+     "Slide: gallery pricing; why prices rarely fall in public.",
+     "Slide: price anatomy; the headline number is constructed.",
+     "Slide: fair floor schematic; speed rewards legibility.",
+     "Slide: provenance premium; narrative and risk priced in.",
+     "Slide: conflicts diagram; follow who is paid by whom.",
+     "Slide: decomposition assignment; no investment advice."
+    ],
+    "deepBeats": [
+     "Slide: unit title and outcome; say the question this unit answers: Explain primary and secondary markets, price formation, and conflicts of interest.",
+     "Slide: Primary market: galleries and artists panel; say galleries typically sell new work on consignment, sharing proceeds with the artist and investing in promotion, placement, and career management.",
+     "Slide: Primary market: galleries and artists panel; say velthuis shows dealers often avoid cutting prices publicly, because a visible price drop signals falling confidence in the artist.",
+     "Slide: Secondary market: dealers and auctions panel; say auction estimates are marketing and negotiation tools, not appraisals; the reserve, below which a lot will not sell, is usually confidential.",
+     "Slide: Secondary market: dealers and auctions panel; say buyers pay a premium above the hammer price and sellers pay commission, so the house earns from both sides of the same transaction.",
+     "Slide: Fairs and the calendar panel; say art fairs concentrate galleries, collectors, and press into days, shifting costs to exhibitors and rewarding work that reads quickly at booth scale.",
+     "Slide: Fairs and the calendar panel; say the fair and auction calendar creates seasonal price theater; timing a sale to a fair week is a strategy, not a coincidence.",
+     "Slide: How prices form panel; say price reflects scarcity, reputation, condition, provenance, size, medium, period, and fashion; no single factor, including quality, determines it.",
+     "Slide: How prices form panel; say provenance and exhibition history add value because they reduce authenticity risk and add narrative; gaps discount for the opposite reasons.",
+     "Slide: Conflicts of interest and valuation panel; say an adviser paid by the seller, a dealer appraising what they hope to buy, and an auction house guaranteeing what it sells all face divided loyalties.",
+     "Slide: Conflicts of interest and valuation panel; say independent appraisal separates the valuer's fee from the object's price and states purpose, because insurance, tax, and sale values legitimately.",
+     "Slide: practice prompt; say how the rubric will judge the attempt."
+    ]
+   },
+   "coverage": [
+    {
+     "claim": "Explain primary-market gallery economics",
+     "assessedBy": [
+      "card:0",
+      "card:1",
+      "quiz:0"
+     ]
+    },
+    {
+     "claim": "Explain auction price construction",
+     "assessedBy": [
+      "card:3",
+      "card:4",
+      "quiz:1",
+      "practice"
+     ]
+    },
+    {
+     "claim": "Argue price formation and provenance effect",
+     "assessedBy": [
+      "card:5",
+      "quiz:3",
+      "quiz:5"
+     ]
+    },
+    {
+     "claim": "Identify conflicts and independent valuation",
+     "assessedBy": [
+      "card:6",
+      "card:7",
+      "quiz:2",
+      "practice"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "public-art",
+   "section": 13,
+   "title": "Public Art: Commissioning, Maintenance, Removal",
+   "hours": 3,
+   "accelerated": true,
+   "prerequisites": [
+    "museum-histories-and-types"
+   ],
+   "outcome": "Evaluate percent-for-art, site specificity, conservation burden, and removal controversies.",
+   "entry": "Public art is art you meet without buying a ticket: a sculpture outside a library, a mural on a school wall, a memorial in a square, a light work under a bridge. Because it shares space with everyone, it answers to everyone, including people who never asked for it. That is its promise and its recurring crisis. Cities fund it through percent-for-art programs that reserve a share of building budgets, through private development requirements, and through direct commission. Artists respond to a site, sometimes so specifically that moving the work would destroy its meaning. Then weather, pollution, skateboards, and time begin their work, and the question of who maintains the piece, with what money, decides whether it ages with dignity or rusts into an argument for removal. Removal itself is the hardest case. A work can become dangerous, or the public meaning of a monument can change until a community no longer accepts what it celebrates. Artists hold legal rights in some countries against distortion or destruction of their work, while owners and publics claim rights over shared space. This unit teaches you to evaluate a commission before it is built, a maintenance plan before it is needed, and a removal controversy with the strongest arguments on each side stated fairly.",
+   "study": [
+    {
+     "heading": "How public art gets commissioned",
+     "bullets": [
+      {
+       "text": "Percent-for-art programs reserve a fixed share of capital construction budgets for art, tying commissions to building projects and their timelines.",
+       "sourceRefs": [
+        {
+         "source": "gsa-art",
+         "locator": "Art in Architecture program structure"
+        }
+       ]
+      },
+      {
+       "text": "The U.S. federal Art in Architecture program, run by the GSA since 1963, commissions artists for federal buildings through panel selection.",
+       "sourceRefs": [
+        {
+         "source": "gsa-art",
+         "locator": "program history and selection"
+        }
+       ]
+      },
+      {
+       "text": "Selection method shapes outcome: open competition, invited shortlist, and direct commission trade transparency, quality control, and speed differently.",
+       "synthesis": "Synthesis: commissioning synthesis from Miles on public-art processes"
+      },
+      {
+       "text": "Community consultation can surface local meaning and opposition early, or can be staged after decisions, in which case it manufactures consent rather than gathering it.",
+       "sourceRefs": [
+        {
+         "source": "deutsche-1996",
+         "locator": "chapters on public space and participation"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "heading": "Site specificity and meaning",
+     "bullets": [
+      {
+       "text": "Site-specific work draws meaning from its place (history, sightlines, users) so relocation is not a neutral act but a change of work.",
+       "sourceRefs": [
+        {
+         "source": "miles-1997",
+         "locator": "site and place chapters"
+        }
+       ]
+      },
+      {
+       "text": "Miles argues public art is judged by its negotiation with urban life, not by gallery criteria transplanted outdoors.",
+       "sourceRefs": [
+        {
+         "source": "miles-1997",
+         "locator": "introduction and case chapters"
+        }
+       ]
+      },
+      {
+       "text": "Deutsche warns that appeals to a single harmonious public can erase conflict over who the space is for.",
+       "sourceRefs": [
+        {
+         "source": "deutsche-1996",
+         "locator": "public space chapters"
+        }
+       ]
+      },
+      {
+       "text": "Memorials make the strongest site claims: names, ground, and ritual use bind object to place and community memory.",
+       "synthesis": "Synthesis: synthesis of Miles on memorials and Deutsche on public claims"
+      }
+     ]
+    },
+    {
+     "heading": "Maintenance: the unglamorous budget",
+     "bullets": [
+      {
+       "text": "Outdoor materials face the deterioration agents at full strength: water, pollutants, light, physical forces, and vandalism.",
+       "sourceRefs": [
+        {
+         "source": "cci-agents",
+         "locator": "agents applied outdoors"
+        }
+       ]
+      },
+      {
+       "text": "A commission without a maintenance fund, inspection schedule, and responsible owner is a deferred removal decision.",
+       "synthesis": "Synthesis: stewardship synthesis from CCI and ICOM care duties"
+      },
+      {
+       "text": "Artist intent about aging (patina welcomed or surface kept pristine) must be recorded at commission, because conservators later need it.",
+       "sourceRefs": [
+        {
+         "source": "icom-cc-2008",
+         "locator": "terminology and documentation context"
+        }
+       ]
+      },
+      {
+       "text": "Documentation (drawings, materials, fabrication records) determines whether repair is possible decades later.",
+       "synthesis": "Synthesis: documentation synthesis from 13.7 stewardship"
+      }
+     ]
+    },
+    {
+     "heading": "Rights, removal, and controversy",
+     "bullets": [
+      {
+       "text": "The Visual Artists Rights Act gives qualifying U.S. artists rights of attribution and integrity, including limits on distortion or destruction of works of recognized stature.",
+       "sourceRefs": [
+        {
+         "source": "vara-1990",
+         "locator": "17 U.S.C. 106A text"
+        }
+       ]
+      },
+      {
+       "text": "In Serra v. GSA, the Second Circuit upheld removal of Tilted Arc, holding the government's property and speech interests outweighed the artist's claim on those facts.",
+       "sourceRefs": [
+        {
+         "source": "serra-tilted-arc",
+         "locator": "847 F.2d 1045"
+        }
+       ]
+      },
+      {
+       "text": "Monument removals argue that public honor is a present-tense civic statement, so a community may withdraw honor without erasing history, which archives and museums can keep.",
+       "synthesis": "Synthesis: removal argument stated in strong form; see Deutsche on public space"
+      },
+      {
+       "text": "Retention arguments reply that removal edits shared history, that context and counter-monuments teach more than absence, and that today's majority should not bind tomorrow's memory.",
+       "synthesis": "Synthesis: retention argument stated in strong form"
+      },
+      {
+       "text": "Process legitimacy (who decides, by what vote, with what hearing) often determines whether a removal or retention outcome is accepted as fair.",
+       "synthesis": "Synthesis: process synthesis from Deutsche and Miles cases"
+      }
+     ]
+    },
+    {
+     "heading": "Evaluating a proposal",
+     "bullets": [
+      {
+       "text": "Ask who pays, who selects, who maintains, who can remove, and what the work means if the site changes around it.",
+       "synthesis": "Synthesis: evaluation checklist synthesized for this unit"
+      },
+      {
+       "text": "Budget honesty includes fabrication, installation, lighting, insurance, maintenance endowment, and eventual decommissioning.",
+       "synthesis": "Synthesis: budget synthesis from GSA program practice"
+      },
+      {
+       "text": "A removal evaluation separates safety, artistic rights, civic meaning, and historical record, because each has a different remedy.",
+       "synthesis": "Synthesis: removal checklist synthesized for this unit"
+      }
+     ]
+    }
+   ],
+   "visuals": [
+    {
+     "kind": "diagram",
+     "spec": "Original diagram: percent-for-art budget flow from capital project to commission, fabrication, maintenance endowment, and decommissioning.",
+     "role": "Teaches full-cost budgeting",
+     "altDraft": "A flow diagram splitting a building budget into art costs including upkeep.",
+     "captionDraft": "The commission price is not the whole cost."
+    },
+    {
+     "kind": "diagram",
+     "spec": "Original diagram: removal-decision matrix, safety, artist rights, civic meaning, historical record, with remedy per row.",
+     "role": "Separates removal grounds",
+     "altDraft": "A matrix of four removal grounds each with its own remedy.",
+     "captionDraft": "Different grounds, different remedies."
+    },
+    {
+     "kind": "image",
+     "spec": "CC0/PD candidate: public sculpture in a civic setting from open access; verify license; avoid works whose removal is under active dispute.",
+     "role": "Grounds site discussion",
+     "altDraft": "A large outdoor sculpture with pedestrians passing around it.",
+     "captionDraft": "Art that answers to everyone passing.",
+     "imageQuery": "Smithsonian Open Access public sculpture"
+    }
+   ],
+   "cards": [
+    {
+     "front": "What is percent-for-art?",
+     "back": "Reserving a fixed share of capital construction budgets to commission art for the project.",
+     "sourceRefs": [
+      {
+       "source": "gsa-art",
+       "locator": "program structure"
+      }
+     ]
+    },
+    {
+     "front": "What is site specificity?",
+     "back": "Meaning drawn from place itself, so relocation changes or destroys the work.",
+     "sourceRefs": [
+      {
+       "source": "miles-1997",
+       "locator": "site chapters"
+      }
+     ]
+    },
+    {
+     "front": "What does Deutsche warn against?",
+     "back": "Appeals to one harmonious public that erase conflict over who shared space is for.",
+     "sourceRefs": [
+      {
+       "source": "deutsche-1996",
+       "locator": "public space"
+      }
+     ]
+    },
+    {
+     "front": "Why record artist intent on aging?",
+     "back": "Conservators later need to know whether patina was welcomed or pristine surface intended.",
+     "sourceRefs": [
+      {
+       "source": "icom-cc-2008",
+       "locator": "documentation context"
+      }
+     ]
+    },
+    {
+     "front": "What rights does VARA grant?",
+     "back": "Attribution and integrity rights, limiting distortion or destruction of qualifying works.",
+     "sourceRefs": [
+      {
+       "source": "vara-1990",
+       "locator": "106A"
+      }
+     ]
+    },
+    {
+     "front": "What did Serra v. GSA decide?",
+     "back": "Removal of Tilted Arc was upheld; government property and speech interests prevailed on those facts.",
+     "sourceRefs": [
+      {
+       "source": "serra-tilted-arc",
+       "locator": "847 F.2d 1045"
+      }
+     ]
+    },
+    {
+     "front": "Strongest removal argument for monuments?",
+     "back": "Public honor is present-tense; withdrawing honor need not erase history kept in archives and museums.",
+     "synthesis": "Synthesis: unit strong-form statement"
+    },
+    {
+     "front": "Strongest retention argument?",
+     "back": "Removal edits shared history; context and counter-monuments teach more, and majorities should not bind memory.",
+     "synthesis": "Synthesis: unit strong-form statement"
+    }
+   ],
+   "quiz": [
+    {
+     "question": "A city funds art from one percent of a library's construction budget. This mechanism is called what?",
+     "options": [
+      "Percent-for-art capital funding",
+      "A private dealer's consignment sale",
+      "An auction guarantee arrangement",
+      "A museum deaccession program"
+     ],
+     "answerIndex": 0,
+     "explanation": "Percent-for-art ties commissions to capital budgets.",
+     "sourceRefs": [
+      {
+       "source": "gsa-art",
+       "locator": "program structure"
+      }
+     ]
+    },
+    {
+     "question": "A work's meaning depends on the exact plaza and its history. Moving it to a park would do what?",
+     "options": [
+      "Improve its lighting and visibility",
+      "Change or destroy the work itself",
+      "Raise its insurance value at once",
+      "Settle all disputes about its meaning"
+     ],
+     "answerIndex": 1,
+     "explanation": "Site-specific meaning does not survive relocation intact.",
+     "sourceRefs": [
+      {
+       "source": "miles-1997",
+       "locator": "site chapters"
+      }
+     ]
+    },
+    {
+     "question": "No maintenance fund is budgeted for an outdoor bronze. The predictable outcome is what?",
+     "options": [
+      "The bronze becomes maintenance-free",
+      "Automatic adoption by a local museum",
+      "Deferred decay forcing later removal talk",
+      "Legal immunity from all damage claims here"
+     ],
+     "answerIndex": 2,
+     "explanation": "Unfunded upkeep is a deferred removal decision.",
+     "synthesis": "Synthesis: unit stewardship synthesis"
+    },
+    {
+     "question": "Under VARA, a qualifying artist may object chiefly to what?",
+     "options": [
+      "Any criticism of the work in print",
+      "The work being discussed in classrooms",
+      "Photography of the work by tourists",
+      "Distortion or destruction of the work"
+     ],
+     "answerIndex": 3,
+     "explanation": "VARA protects attribution and integrity, not reputation from criticism.",
+     "sourceRefs": [
+      {
+       "source": "vara-1990",
+       "locator": "106A"
+      }
+     ]
+    },
+    {
+     "question": "Serra v. GSA is authority for which proposition?",
+     "options": [
+      "Government removal prevailed on those facts",
+      "Artists can veto any removal forever",
+      "Public art is exempt from property law",
+      "Courts must keep all site-specific work here"
+     ],
+     "answerIndex": 0,
+     "explanation": "The Second Circuit upheld Tilted Arc's removal.",
+     "sourceRefs": [
+      {
+       "source": "serra-tilted-arc",
+       "locator": "847 F.2d 1045"
+      }
+     ]
+    },
+    {
+     "question": "A removal hearing is packed and the vote is public. This chiefly strengthens what?",
+     "options": [
+      "The work's physical condition outdoors here",
+      "Legitimacy of whichever outcome follows",
+      "The artist's VARA rights in the work",
+      "The maintenance budget for next year"
+     ],
+     "answerIndex": 1,
+     "explanation": "Fair process makes outcomes acceptable as civic decisions.",
+     "synthesis": "Synthesis: unit process synthesis"
+    }
+   ],
+   "practice": {
+    "prompt": "Evaluate one real or proposed public artwork: funding route, selection process, site claim, full-cost budget including maintenance, and a removal scenario argued both ways. 600 words.",
+    "rubric": [
+     "Funding and selection routes named with evidence",
+     "Site-specificity claim tested, not assumed",
+     "Maintenance and decommissioning costs included",
+     "Removal argued in strongest form both ways",
+     "Artist rights and process legitimacy addressed"
+    ],
+    "modelAnswer": "Model outline: commission facts; site reading; budget table with upkeep endowment; controversy scenario with VARA and Serra limits; recommendation with process conditions."
+   },
+   "lecture": {
+    "shortBeats": [
+     "Slide: plaza sculpture; art answering to everyone.",
+     "Slide: budget flow; commission price is not whole cost.",
+     "Slide: site diagram; relocation changes the work.",
+     "Slide: weathered surface; maintenance decides dignity.",
+     "Slide: VARA and Serra panel; rights meet property.",
+     "Slide: removal matrix; grounds separated, remedies differ.",
+     "Slide: evaluation assignment; argue removal both ways."
+    ],
+    "deepBeats": [
+     "Slide: unit title and outcome; say the question this unit answers: Evaluate percent-for-art, site specificity, conservation burden, and removal controversies.",
+     "Slide: How public art gets commissioned panel; say percent-for-art programs reserve a fixed share of capital construction budgets for art, tying commissions to building projects and their timelines.",
+     "Slide: How public art gets commissioned panel; say the U.S.",
+     "Slide: Site specificity and meaning panel; say site-specific work draws meaning from its place (history, sightlines, users) so relocation is not a neutral act but a change of work.",
+     "Slide: Site specificity and meaning panel; say miles argues public art is judged by its negotiation with urban life, not by gallery criteria transplanted outdoors.",
+     "Slide: Maintenance: the unglamorous budget panel; say outdoor materials face the deterioration agents at full strength: water, pollutants, light, physical forces, and vandalism.",
+     "Slide: Maintenance: the unglamorous budget panel; say a commission without a maintenance fund, inspection schedule, and responsible owner is a deferred removal decision.",
+     "Slide: Rights, removal, and controversy panel; say the Visual Artists Rights Act gives qualifying U.S.",
+     "Slide: Rights, removal, and controversy panel; say in Serra v.",
+     "Slide: Evaluating a proposal panel; say ask who pays, who selects, who maintains, who can remove, and what the work means if the site changes around it.",
+     "Slide: Evaluating a proposal panel; say budget honesty includes fabrication, installation, lighting, insurance, maintenance endowment, and eventual decommissioning.",
+     "Slide: practice prompt; say how the rubric will judge the attempt."
+    ]
+   },
+   "coverage": [
+    {
+     "claim": "Explain commissioning routes and percent-for-art",
+     "assessedBy": [
+      "card:0",
+      "quiz:0",
+      "practice"
+     ]
+    },
+    {
+     "claim": "Evaluate site specificity and public claims",
+     "assessedBy": [
+      "card:1",
+      "card:2",
+      "quiz:1"
+     ]
+    },
+    {
+     "claim": "Budget maintenance as stewardship",
+     "assessedBy": [
+      "card:3",
+      "quiz:2",
+      "practice"
+     ]
+    },
+    {
+     "claim": "Argue removal both ways with rights and process",
+     "assessedBy": [
+      "card:4",
+      "card:5",
+      "card:6",
+      "card:7",
+      "quiz:3",
+      "quiz:4",
+      "quiz:5",
+      "practice"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "digital-collections-open-access",
+   "section": 13,
+   "title": "Digital Collections, Open Access, Reproduction Rights",
+   "hours": 3,
+   "accelerated": false,
+   "prerequisites": [
+    "museum-histories-and-types",
+    "the-art-market"
+   ],
+   "outcome": "Audit a museum's open-access policy (CC0 versus restricted) and reproduction and machine-training implications.",
+   "entry": "A museum object now leads two lives. One is physical: shelf, gallery, crate, loan form. The other is digital: a photograph, a catalogue record, a three-dimensional scan, copied around the world in seconds. Who may use that digital life, and on what terms, is decided by layers of rights that visitors rarely see. The artwork itself may be centuries out of copyright, while the photograph of it may be claimed as a new work, the database wrapped in contract terms, and the website's conditions of use forbidding what the law would allow. Open-access programs cut through this tangle. When the Metropolitan Museum of Art and later the Smithsonian released images of public-domain works under CC0, they waived rights claims so anyone could reuse the files for any purpose, including teaching, publishing, and building new tools. Other museums still charge reproduction fees, restrict commercial use, or offer small images freely and large ones by licence. New questions follow: may these files be used to train machine-learning models, and may a museum that waived rights later object? This unit teaches you to audit an actual policy layer by layer, separate law from contract from courtesy, and judge what a museum's digital terms say about its public-trust mission.",
+   "study": [
+    {
+     "heading": "Layers of rights in one image",
+     "bullets": [
+      {
+       "text": "Copyright in the artwork, rights in the photograph, database rights where they exist, and website contract terms are separate layers that can point in different directions.",
+       "synthesis": "Synthesis: rights-layer synthesis for this unit"
+      },
+      {
+       "text": "In Bridgeman v. Corel, a U.S. court held that faithful photographic reproductions of public-domain paintings lacked the originality copyright requires.",
+       "sourceRefs": [
+        {
+         "source": "bridgeman-1999",
+         "locator": "36 F. Supp. 2d 191"
+        }
+       ]
+      },
+      {
+       "text": "Bridgeman is a district-court decision under U.S. law, not a universal rule; other jurisdictions protect photographs and databases differently.",
+       "sourceRefs": [
+        {
+         "source": "gerstenblith-2019",
+         "locator": "reproduction rights discussion"
+        }
+       ]
+      },
+      {
+       "text": "Trademark, privacy, cultural-protocol, and donor restrictions can limit use even where copyright has expired or been waived.",
+       "synthesis": "Synthesis: limits synthesis; protocol screens from plan section 6"
+      }
+     ]
+    },
+    {
+     "heading": "CC0 open access in practice",
+     "bullets": [
+      {
+       "text": "CC0 is a waiver: the rights holder dedicates the work to the public domain as far as law allows, with a fallback licence where waiver fails.",
+       "sourceRefs": [
+        {
+         "source": "cc0-legalcode",
+         "locator": "CC0 legal code"
+        }
+       ]
+      },
+      {
+       "text": "The Met's 2017 open-access policy applied CC0 to images of public-domain works in its collection, inviting unrestricted reuse.",
+       "sourceRefs": [
+        {
+         "source": "met-open-access",
+         "locator": "policy announcement"
+        }
+       ]
+      },
+      {
+       "text": "Smithsonian Open Access (2020) applied CC0 across participating units' public-domain and Smithsonian-held material, with stated exceptions.",
+       "sourceRefs": [
+        {
+         "source": "smithsonian-open-access",
+         "locator": "policy pages"
+        }
+       ]
+      },
+      {
+       "text": "Attribution under CC0 is requested as scholarly courtesy and citation practice, not required as a licence condition.",
+       "sourceRefs": [
+        {
+         "source": "cc0-legalcode",
+         "locator": "no legal attribution condition in CC0"
+        }
+       ]
+      },
+      {
+       "text": "Open access shifts museum income and control: reproduction fees fall, while reach, teaching use, and data reuse rise.",
+       "synthesis": "Synthesis: effects synthesis from Met and Smithsonian policy rationales"
+      }
+     ]
+    },
+    {
+     "heading": "Restricted models and their reasons",
+     "bullets": [
+      {
+       "text": "Fee-based reproduction licensing persists where image income funds photography programs or where rights in the artwork itself remain with artists or estates.",
+       "sourceRefs": [
+        {
+         "source": "robertson-2016",
+         "locator": "rights and licensing in market chapters"
+        }
+       ]
+      },
+      {
+       "text": "Non-commercial-only and low-resolution-free models split uses by purpose and size, creating boundary disputes about teaching, publishing, and merchandise.",
+       "synthesis": "Synthesis: model comparison synthesized for this unit"
+      },
+      {
+       "text": "Terms of use can forbid scraping, bulk download, or machine training as contract, even for public-domain images, binding users who agreed to them.",
+       "synthesis": "Synthesis: contract-layer synthesis for this unit"
+      },
+      {
+       "text": "Cultural-protocol restrictions on sacred, funerary, or community-restricted material are ethical limits that open-access programs must screen for, not override.",
+       "sourceRefs": [
+        {
+         "source": "icom-2017",
+         "locator": "section 4: culturally sensitive material"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "heading": "Machine training and new uses",
+     "bullets": [
+      {
+       "text": "Training models on CC0 files is permitted by the waiver; a museum that released under CC0 cannot later revoke that permission for copies already obtained.",
+       "sourceRefs": [
+        {
+         "source": "cc0-legalcode",
+         "locator": "irrevocability of CC0 waiver"
+        }
+       ]
+      },
+      {
+       "text": "Restricted collections face the opposite problem: training use may breach contract terms even where copyright law is unsettled for that use.",
+       "synthesis": "Synthesis: contract-versus-copyright synthesis; law stated as unsettled"
+      },
+      {
+       "text": "Provenance of training data matters for scholarship: models trained on skewed, rights-unclear corpora reproduce those skews in outputs.",
+       "synthesis": "Synthesis: data-provenance synthesis applying 13.3 honesty standards"
+      },
+      {
+       "text": "Disclosure norms are forming around machine-generated imagery; this site treats such imagery as subject matter to discuss, never as evidence of real artworks.",
+       "synthesis": "Synthesis: plan rule: never machine-made images as evidence"
+      }
+     ]
+    },
+    {
+     "heading": "Auditing a policy",
+     "bullets": [
+      {
+       "text": "Audit in layers: artwork copyright, photograph claim, licence or waiver, contract terms, technical barriers, and protocol exceptions.",
+       "synthesis": "Synthesis: audit protocol synthesized for this unit"
+      },
+      {
+       "text": "Test the policy with three uses: a classroom slide, a commercial book cover, and a training dataset; a clear policy answers all three without emailing anyone.",
+       "synthesis": "Synthesis: three-use test synthesized for this unit"
+      },
+      {
+       "text": "Judge the policy against the mission: a public-trust museum restricting public-domain images bears the burden of explaining why.",
+       "sourceRefs": [
+        {
+         "source": "icom-2017",
+         "locator": "section 1 and section 4 duties"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "visuals": [
+    {
+     "kind": "diagram",
+     "spec": "Original diagram: rights-layer stack for one museum image (artwork, photograph, database, contract, protocol) with CC0 waiving named layers.",
+     "role": "Teaches layer separation",
+     "altDraft": "A stack of five layers with waiver marks on some.",
+     "captionDraft": "One image, five separate questions."
+    },
+    {
+     "kind": "diagram",
+     "spec": "Original diagram: policy spectrum from CC0 open access through non-commercial and fee licensing to no reuse, with example uses allowed at each point.",
+     "role": "Teaches model comparison",
+     "altDraft": "A spectrum bar from open to closed with use examples.",
+     "captionDraft": "Where a policy sits decides who can teach with it."
+    },
+    {
+     "kind": "image",
+     "spec": "CC0 candidate: a public-domain artwork image released under a museum CC0 program, shown with its credit line; verify per-image status.",
+     "role": "Demonstrates CC0 in use",
+     "altDraft": "A historical artwork reproduced with a CC0 credit line beneath it.",
+     "captionDraft": "CC0 in practice: reuse without permission.",
+     "imageQuery": "Met Open Access CC0 artwork"
+    }
+   ],
+   "cards": [
+    {
+     "front": "What did Bridgeman v. Corel hold?",
+     "back": "Faithful photographs of public-domain paintings lack copyright originality under U.S. law.",
+     "sourceRefs": [
+      {
+       "source": "bridgeman-1999",
+       "locator": "36 F. Supp. 2d 191"
+      }
+     ]
+    },
+    {
+     "front": "What is CC0?",
+     "back": "A waiver dedicating material to the public domain as far as law allows, with fallback licence.",
+     "sourceRefs": [
+      {
+       "source": "cc0-legalcode",
+       "locator": "legal code"
+      }
+     ]
+    },
+    {
+     "front": "What did the Met release under CC0 in 2017?",
+     "back": "Images of public-domain works in its collection, for unrestricted reuse.",
+     "sourceRefs": [
+      {
+       "source": "met-open-access",
+       "locator": "policy"
+      }
+     ]
+    },
+    {
+     "front": "Is attribution legally required under CC0?",
+     "back": "No; it is requested as courtesy and citation practice, not a licence condition.",
+     "sourceRefs": [
+      {
+       "source": "cc0-legalcode",
+       "locator": "legal code"
+      }
+     ]
+    },
+    {
+     "front": "Can contract terms restrict public-domain images?",
+     "back": "Yes, as contract binding users who agreed, even where copyright would allow the use.",
+     "synthesis": "Synthesis: unit contract synthesis"
+    },
+    {
+     "front": "Why screen open access for protocol limits?",
+     "back": "Sacred, funerary, or community-restricted material carries ethical limits a waiver must not override.",
+     "sourceRefs": [
+      {
+       "source": "icom-2017",
+       "locator": "section 4"
+      }
+     ]
+    },
+    {
+     "front": "Can CC0 permission for training be revoked later?",
+     "back": "No, not for copies already obtained; the waiver is irrevocable.",
+     "sourceRefs": [
+      {
+       "source": "cc0-legalcode",
+       "locator": "irrevocability"
+      }
+     ]
+    },
+    {
+     "front": "Three-use audit test?",
+     "back": "Classroom slide, commercial book cover, training dataset; clear policy answers all three.",
+     "synthesis": "Synthesis: unit audit protocol"
+    }
+   ],
+   "quiz": [
+    {
+     "question": "A museum waives rights in a public-domain painting's image under CC0. A teacher may do what?",
+     "options": [
+      "Use it only after paying a licence fee here",
+      "Use it only inside the museum building",
+      "Reuse it freely, including commercially",
+      "Use it if the painter's estate agrees"
+     ],
+     "answerIndex": 2,
+     "explanation": "CC0 permits any reuse without permission.",
+     "sourceRefs": [
+      {
+       "source": "cc0-legalcode",
+       "locator": "legal code"
+      }
+     ]
+    },
+    {
+     "question": "Bridgeman v. Corel is best cited as what kind of authority?",
+     "options": [
+      "A universal rule binding every country here today",
+      "A treaty signed by most market states",
+      "A museum ethics code with legal force",
+      "A U.S. district-court decision on originality"
+     ],
+     "answerIndex": 3,
+     "explanation": "Its reach is U.S. law and persuasive reasoning, not global law.",
+     "sourceRefs": [
+      {
+       "source": "bridgeman-1999",
+       "locator": "36 F. Supp. 2d 191"
+      }
+     ]
+    },
+    {
+     "question": "A site forbids bulk download of public-domain images in its terms. The restriction operates as what?",
+     "options": [
+      "Contract binding users who agreed to it",
+      "Copyright in the ancient artwork itself",
+      "A criminal ban on possessing the images",
+      "Trademark in the painter's signature"
+     ],
+     "answerIndex": 0,
+     "explanation": "Terms bind by agreement, a separate layer from copyright.",
+     "synthesis": "Synthesis: unit contract synthesis"
+    },
+    {
+     "question": "Which material most needs protocol screening before open release?",
+     "options": [
+      "A landscape painting from 1800 in oils",
+      "Sacred or funerary community material",
+      "A portrait of a long-dead public figure",
+      "Architectural photographs of the museum"
+     ],
+     "answerIndex": 1,
+     "explanation": "ICOM section 4 requires care with culturally sensitive material.",
+     "sourceRefs": [
+      {
+       "source": "icom-2017",
+       "locator": "section 4"
+      }
+     ]
+    },
+    {
+     "question": "A museum regrets CC0 release after models train on the files. For copies already obtained, it may do what?",
+     "options": [
+      "Revoke the waiver and demand deletion",
+      "Charge retroactive training licence fees",
+      "Nothing; the waiver is irrevocable there",
+      "Require attribution as a legal condition"
+     ],
+     "answerIndex": 2,
+     "explanation": "CC0 cannot be revoked for material already obtained under it.",
+     "sourceRefs": [
+      {
+       "source": "cc0-legalcode",
+       "locator": "irrevocability"
+      }
+     ]
+    },
+    {
+     "question": "A public-trust museum restricts public-domain images without explanation. The audit finding is what?",
+     "options": [
+      "No issue, since restriction is always safer here today",
+      "Visitors should pay whatever is asked",
+      "Its images must therefore be copyrighted",
+      "It bears a burden of justification it has not met"
+     ],
+     "answerIndex": 3,
+     "explanation": "Mission and public trust shift the burden of explanation.",
+     "sourceRefs": [
+      {
+       "source": "icom-2017",
+       "locator": "sections 1 and 4"
+      }
+     ]
+    }
+   ],
+   "practice": {
+    "prompt": "Audit one museum's digital policy layer by layer (artwork, photograph, licence, contract, technical barriers, protocol exceptions), run the three-use test, and judge it against the museum's mission in 600 words.",
+    "rubric": [
+     "Each rights layer addressed separately with policy evidence",
+     "Three uses answered from the policy text, not assumption",
+     "Protocol exceptions checked, not ignored",
+     "Machine-training position stated from waiver or contract",
+     "Mission judgment argued, burden of justification placed"
+    ],
+    "modelAnswer": "Model outline: policy summary; layer table; three-use results; training implication from CC0 irrevocability or contract terms; mission verdict with one reform proposal."
+   },
+   "lecture": {
+    "shortBeats": [
+     "Slide: rights-layer stack; one image, five questions.",
+     "Slide: Bridgeman panel; faithful copies and originality.",
+     "Slide: CC0 spectrum; Met and Smithsonian releases.",
+     "Slide: restricted models; fees, sizes, contract terms.",
+     "Slide: protocol screen; waiver must not override care.",
+     "Slide: training question; irrevocable waiver, unsettled law.",
+     "Slide: audit assignment; run the three-use test."
+    ],
+    "deepBeats": [
+     "Slide: unit title and outcome; say the question this unit answers: Audit a museum's open-access policy (CC0 versus restricted) and reproduction and machine-training implications.",
+     "Slide: Layers of rights in one image panel; say copyright in the artwork, rights in the photograph, database rights where they exist, and website contract terms are separate layers that can.",
+     "Slide: Layers of rights in one image panel; say in Bridgeman v.",
+     "Slide: CC0 open access in practice panel; say cC0 is a waiver: the rights holder dedicates the work to the public domain as far as law allows, with a fallback licence where waiver fails.",
+     "Slide: CC0 open access in practice panel; say the Met's 2017 open-access policy applied CC0 to images of public-domain works in its collection, inviting unrestricted reuse.",
+     "Slide: Restricted models and their reasons panel; say fee-based reproduction licensing persists where image income funds photography programs or where rights in the artwork itself remain with artists.",
+     "Slide: Restricted models and their reasons panel; say non-commercial-only and low-resolution-free models split uses by purpose and size, creating boundary disputes about teaching, publishing, and.",
+     "Slide: Machine training and new uses panel; say training models on CC0 files is permitted by the waiver; a museum that released under CC0 cannot later revoke that permission for copies already.",
+     "Slide: Machine training and new uses panel; say restricted collections face the opposite problem: training use may breach contract terms even where copyright law is unsettled for that use.",
+     "Slide: Auditing a policy panel; say audit in layers: artwork copyright, photograph claim, licence or waiver, contract terms, technical barriers, and protocol exceptions.",
+     "Slide: Auditing a policy panel; say test the policy with three uses: a classroom slide, a commercial book cover, and a training dataset; a clear policy answers all three without.",
+     "Slide: practice prompt; say how the rubric will judge the attempt."
+    ]
+   },
+   "coverage": [
+    {
+     "claim": "Separate rights layers in one image",
+     "assessedBy": [
+      "card:0",
+      "card:4",
+      "quiz:1",
+      "quiz:2",
+      "practice"
+     ]
+    },
+    {
+     "claim": "Explain CC0 open access and its limits",
+     "assessedBy": [
+      "card:1",
+      "card:2",
+      "card:3",
+      "quiz:0",
+      "practice"
+     ]
+    },
+    {
+     "claim": "Apply protocol screening to release",
+     "assessedBy": [
+      "card:5",
+      "quiz:3"
+     ]
+    },
+    {
+     "claim": "Judge training implications and mission fit",
+     "assessedBy": [
+      "card:6",
+      "card:7",
+      "quiz:4",
+      "quiz:5",
+      "practice"
+     ]
+    }
+   ]
+  }
+ ]
+}

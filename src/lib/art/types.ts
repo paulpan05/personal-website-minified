@@ -6,7 +6,8 @@
  * where a unit is practical, and short+deep lecture beats.
  *
  * Every study bullet, card, and quiz item carries exactly one of
- * `sourceRefs` (stable id into src/lib/art/sources.ts, with a
+ * `sourceRefs` (stable id into the Art source registry
+ * (public/art-content/sources.json via src/lib/art/sources.ts), with a
  * locator) or a labeled `synthesis` justification — enforced by
  * tests/art.spec.ts. Counts are derived from the data, never
  * hardcoded in copy or UI.

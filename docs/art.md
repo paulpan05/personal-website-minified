@@ -20,15 +20,24 @@ Design/Media). Every unit: plain-English entry, cited study
 layer, visuals, flashcards, quiz, rubric practice, short+deep
 lecture beats, references. Every study bullet/card/quiz item
 carries exactly one of `sourceRefs` (id + locator into
+`public/art-content/sources.json`, loaded by
 `src/lib/art/sources.ts`) or a labeled `synthesis`.
 
 Content packs are imported by `scripts/import-art-content.mjs`
-into generated typed data: metadata index
-(`src/lib/art/index-data.ts`, hub/section pages), full units one
-file per section (`src/lib/art/units/`, loaded per unit page),
-deduped sources, and rubric scoring data
-(`src/lib/art/rubrics.ts`). Counts/hours in UI are derived from
-the index, never hardcoded.
+into a metadata index + content pin
+(`src/lib/art/index-data.ts`, hub/section pages) and externalized
+payloads under `public/art-content/` (full units one file per
+section, deduped sources, rubric scoring data, image records),
+loaded server-side through the Workers static-assets binding
+(`src/lib/content-store.ts`) — never imported: bundling the
+corpus broke the 65,536 KiB Worker upload limit (Physics #206 /
+Biology #215 pattern). `run_worker_first` in `wrangler.jsonc`,
+the scoped middleware, and `src/app/art-content/[...path]/`
+404 `/art-content/*` so raw corpus JSON is never served; the
+ASSETS binding fetch still reaches the files. The pin and the
+asset files are generated and committed together (atomic deploy,
+revert rollback); `npm run art:gates` verifies pin vs files.
+Counts/hours in UI are derived from the index, never hardcoded.
 
 ## Progress and auth
 
@@ -62,7 +71,10 @@ and stand-in imagery for in-copyright works are not used;
 contemporary works that cannot be shown are described and
 linked, with the constraint taught in-unit.
 
-119 records live in generated `src/lib/art/image-records.ts`
+119 records live in `public/art-content/image-records.json`
+(written by the image registry pipeline, then pinned by
+rerunning `scripts/import-art-content.mjs`; loaded server-side
+by `src/lib/art/image-data.ts`)
 (Wave A: 56, sections 1, 2, 3, 4, 10; Wave B+C: 63, sections
 5, 6, 8, 9, 11, 12, 13); derivatives were uploaded and
 size-verified (224/224 Wave A, 252/252 Wave B+C) before the
@@ -87,6 +99,8 @@ spec recomputes, so derivatives cannot lag source edits.
 
 ## Gates
 
+`npm run art:gates` (pin vs files, no bundled content modules,
+disclosure absence; `--self-test` mutation-proves it).
 `tests/art.spec.ts`: derived counts reconciled index↔full data,
 citation XOR + source resolution, quiz cueing at chance,
 disclosure absence (mutation-proven, credit-line fixtures),

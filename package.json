@@ -26,7 +26,8 @@
     "faithtech:gates": "node scripts/faithtech-gates.mjs",
     "physics:gates": "node scripts/physics-gates.mjs",
     "earth-astronomy:gates": "node scripts/earth-astronomy-gates.mjs --self-test",
-    "faithtech:content": "node scripts/generate-faithtech-content.mjs"
+    "faithtech:content": "node scripts/generate-faithtech-content.mjs",
+    "art:gates": "node scripts/art-gates.mjs"
   },
   "dependencies": {
     "@amap/amap-jsapi-loader": "^1.0.1",

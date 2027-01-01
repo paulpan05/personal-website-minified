@@ -2,6 +2,7 @@
 // packs — do not edit by hand; re-run the import instead.
 // Metadata index: hub/section pages import this, never full unit bodies.
 
+import type { ContentPin } from '../content-store'
 import type { ArtUnitMeta } from './types'
 
 export const ART_UNIT_INDEX: ArtUnitMeta[] = [
@@ -3104,3 +3105,97 @@ export const ART_UNIT_INDEX: ArtUnitMeta[] = [
   "imageCount": 1
  }
 ]
+
+/** Content pin for public/art-content/*.json (see content-store.ts). */
+export const ART_CONTENT_PIN: ContentPin = {
+ "surface": "art",
+ "version": "a83dbdd0146f47b2",
+ "counts": {
+  "sections": 13,
+  "units": 184,
+  "cards": 1472,
+  "quiz": 1104
+ },
+ "sections": {
+  "section-01": {
+   "sha256": "7ed8e596d306ebd429656f7e209e8550a7a9f2cfd07ccd112925387f1880edfd",
+   "bytes": 564943,
+   "units": 12
+  },
+  "section-02": {
+   "sha256": "b0699bd2b8d619851a604304eed562ed3a2c1d525ffa7b6896c4b90a4c568b7d",
+   "bytes": 634729,
+   "units": 12
+  },
+  "section-03": {
+   "sha256": "9d3612a282771add1d574bc50866f9b262bd92517c8b2982d3037d9f61ea1204",
+   "bytes": 784922,
+   "units": 16
+  },
+  "section-04": {
+   "sha256": "7db1c9688765de3f2ebbb4dc57088ca6f3a7a0b4201815af8c08d448c6b002d3",
+   "bytes": 855510,
+   "units": 16
+  },
+  "section-05": {
+   "sha256": "5c3423f75e89615e84b4a99ab79c748a5ef3bd66c3b69763eada66f1170b3ecd",
+   "bytes": 741395,
+   "units": 16
+  },
+  "section-06": {
+   "sha256": "8a357b1684849bbf7285921b35f9ff38132dc6f137f44530f019c263ca23bac8",
+   "bytes": 760231,
+   "units": 16
+  },
+  "section-07": {
+   "sha256": "02a44d34a6aeed7dd99dc704c6436a32b491bd76694a6b1d9e6e564f4191265e",
+   "bytes": 735637,
+   "units": 16
+  },
+  "section-08": {
+   "sha256": "f6ae7e0f9d63a32bac5c082b0c8574d4fa83ac096f66445aea38242e39566d93",
+   "bytes": 321493,
+   "units": 14
+  },
+  "section-09": {
+   "sha256": "b7172e25ff4511d3540651d40fb3a359b41a4426c2d51ca7bdbc9ecc501e7a68",
+   "bytes": 251979,
+   "units": 14
+  },
+  "section-10": {
+   "sha256": "c345188b0872aad9c784ae717f6902da8d89ba04bd3d7afe3a9fc051dd1bcc62",
+   "bytes": 388310,
+   "units": 16
+  },
+  "section-11": {
+   "sha256": "3f63a63696f7f6044e11c8739dfaba664127809a5f728d3157affff237da1997",
+   "bytes": 379697,
+   "units": 14
+  },
+  "section-12": {
+   "sha256": "8f296bbc444a83284ae5a09982f49009c1de5bdf32600dfcfda9c7f074209afe",
+   "bytes": 231259,
+   "units": 12
+  },
+  "section-13": {
+   "sha256": "5a184530c8bb64a4fc10f61842ee4023beeb8f54bd463895af2a33f4bb96b3d1",
+   "bytes": 186836,
+   "units": 10
+  },
+  "sources": {
+   "sha256": "67836a5ce841cca07cb0cf8fb6b97e37b6f76d26f9bb6e46f22c93e5eac68ab5",
+   "bytes": 108120,
+   "units": 380
+  },
+  "rubrics": {
+   "sha256": "2f78128862e5c5964bf70de518a4415f546f04afe79845a8630cbd07ad58638e",
+   "bytes": 284524,
+   "units": 184
+  },
+  "image-records": {
+   "sha256": "1ad403d91e3bf1016060a15ebbfd38f6060a3159b1c6ce1338a7337cfb4890fb",
+   "bytes": 435611,
+   "units": 119
+  }
+ }
+}

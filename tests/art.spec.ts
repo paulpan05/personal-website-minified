@@ -1,19 +1,23 @@
 import { expect, test } from "@playwright/test";
 import {
+	ART_CONTENT_PIN,
 	ART_UNIT_INDEX,
 	artCounts,
 	artSectionCounts,
 	loadAllArtUnits,
 } from "../src/lib/art/content";
 import { ART_PATHS, ART_SECTIONS } from "../src/lib/art/sections";
-import { ART_SOURCES, ART_SOURCE_BY_ID } from "../src/lib/art/sources";
+import { loadArtSources } from "../src/lib/art/sources";
 import {
 	ART_IMAGE_LICENSE_ALLOWLIST,
-	ART_IMAGE_RECORDS,
-	parseArtImageKey,
 	validateArtImageRecord,
 	type ArtImageRecord,
 } from "../src/lib/art/images";
+import {
+	artImagesForUnit,
+	loadArtImageRecords,
+	parseArtImageKey,
+} from "../src/lib/art/image-data";
 import {
 	ART_LECTURE_MANIFEST,
 	artLectureSourceFingerprint,
@@ -24,7 +28,7 @@ import {
 	disclosureHits,
 	unitCitationErrors,
 } from "../src/lib/art/validate";
-import { ART_RUBRICS } from "../src/lib/art/rubrics";
+import { loadArtRubrics } from "../src/lib/art/rubrics";
 import { quizCueErrors } from "../src/lib/study/quiz-cue-logic";
 import {
 	artHomeHref,
@@ -91,7 +95,15 @@ test("counts are derived and index reconciles with full data", async () => {
 			expect(ok, `${meta.id} prerequisite ${prereq}`).toBe(true);
 		}
 	}
+	// Externalized content pin agrees with derived counts.
+	expect(ART_CONTENT_PIN.counts).toEqual({
+		sections: counts.sections,
+		units: counts.units,
+		cards: counts.cards,
+		quiz: counts.quiz,
+	});
 	// Rubric scoring data covers every unit exactly once.
+	const ART_RUBRICS = await loadArtRubrics();
 	expect(ART_RUBRICS.length).toBe(counts.units);
 	for (const rubric of ART_RUBRICS) {
 		expect(byId.has(rubric.promptId), rubric.promptId).toBe(true);
@@ -102,6 +114,8 @@ test("counts are derived and index reconciles with full data", async () => {
 });
 
 test("citation XOR: every bullet/card/quiz item cites or synthesizes", async () => {
+	const ART_SOURCES = await loadArtSources();
+	const sourceById = new Map(ART_SOURCES.map((s) => [s.id, s]));
 	const sourceIds = new Set(ART_SOURCES.map((s) => s.id));
 	expect(sourceIds.size).toBe(ART_SOURCES.length);
 	const units = await loadAllArtUnits();
@@ -126,7 +140,7 @@ test("citation XOR: every bullet/card/quiz item cites or synthesizes", async () 
 			["textbook", "peer-reviewed", "primary", "official", "museum"],
 			source.id,
 		).toContain(source.kind);
-		expect(ART_SOURCE_BY_ID.get(source.id)).toBe(source);
+		expect(sourceById.get(source.id)).toBe(source);
 	}
 	// Mutation: an item with both, and one with neither, must fail.
 	const bad = {
@@ -215,8 +229,9 @@ test("no disclosure wording in Art data, UI, or docs (mutation-proven)", async (
 	}
 });
 
-test("image rights absence gate (mutation-proven)", () => {
+test("image rights absence gate (mutation-proven)", async () => {
 	// Wave A + B+C records: 119 rights-cleared, all validate.
+	const ART_IMAGE_RECORDS = await loadArtImageRecords();
 	expect(ART_IMAGE_RECORDS.length).toBe(119);
 	expect(new Set(ART_IMAGE_RECORDS.map((r) => r.id)).size).toBe(119);
 	expect(new Set(ART_IMAGE_RECORDS.flatMap((r) => r.unitIds)).size)
@@ -225,24 +240,24 @@ test("image rights absence gate (mutation-proven)", () => {
 		expect(validateArtImageRecord(record), record.id).toEqual([]);
 		expect(ART_IMAGE_LICENSE_ALLOWLIST).toContain(record.rights.license);
 		// Route whitelist: only registered id + derivative kind.
-		expect(parseArtImageKey(record.id, "display")?.key).toBe(
+		expect((await parseArtImageKey(record.id, "display"))?.key).toBe(
 			`art/images/${record.id}/display.jpg`,
 		);
-		expect(parseArtImageKey(record.id, "display")?.contentType).toBe(
+		expect((await parseArtImageKey(record.id, "display"))?.contentType).toBe(
 			"image/jpeg",
 		);
 		// Thumb/zoom derivatives are WebP and must serve as such.
 		for (const kind of ["thumb", "zoom"] as const) {
-			expect(parseArtImageKey(record.id, kind)?.key, record.id).toBe(
+			expect((await parseArtImageKey(record.id, kind))?.key, record.id).toBe(
 				`art/images/${record.id}/${kind}.webp`,
 			);
-			expect(parseArtImageKey(record.id, kind)?.contentType).toBe(
+			expect((await parseArtImageKey(record.id, kind))?.contentType).toBe(
 				"image/webp",
 			);
 		}
-		expect(parseArtImageKey(record.id, "original")).toBeNull();
+		expect(await parseArtImageKey(record.id, "original")).toBeNull();
 	}
-	expect(parseArtImageKey("no-such-image", "display")).toBeNull();
+	expect(await parseArtImageKey("no-such-image", "display")).toBeNull();
 
 	// Mutations: each known-bad record must fail validation.
 	const base = ART_IMAGE_RECORDS[0];
@@ -317,14 +332,22 @@ test("lecture manifest whitelist and fingerprint", async () => {
 	}
 	const units = await loadAllArtUnits();
 	const byId = new Map(units.map((u) => [u.id, u]));
+	const imageRecords = await loadArtImageRecords();
+	const imagesByUnit = new Map<string, typeof imageRecords>();
+	for (const record of imageRecords) {
+		for (const unitId of record.unitIds) {
+			imagesByUnit.set(unitId, [...(imagesByUnit.get(unitId) ?? []), record]);
+		}
+	}
 	for (const entry of ART_LECTURE_MANIFEST) {
 		const unit = byId.get(entry.unitId);
 		expect(unit, entry.unitId).toBeTruthy();
 		// Fingerprint recomputed from current content must match:
 		// derivative drift fails here, not in the player.
-		expect(artLectureSourceFingerprint(unit!), entry.unitId).toBe(
-			entry.sourceHash,
-		);
+		expect(
+			artLectureSourceFingerprint(unit!, imagesByUnit.get(unit!.id) ?? []),
+			entry.unitId,
+		).toBe(entry.sourceHash);
 		for (const tier of ["short", "deep"] as const) {
 			const parsed = parseArtLectureKey(
 				entry.sectionSlug,
@@ -343,8 +366,9 @@ test("lecture manifest whitelist and fingerprint", async () => {
 	// Fingerprint is content-sensitive (mutation).
 	const unit = units[0];
 	const mutated = { ...unit, entry: `${unit.entry} Changed.` };
-	expect(artLectureSourceFingerprint(mutated)).not.toBe(
-		artLectureSourceFingerprint(unit),
+	const unitImages = await artImagesForUnit(unit.id);
+	expect(artLectureSourceFingerprint(mutated, unitImages)).not.toBe(
+		artLectureSourceFingerprint(unit, unitImages),
 	);
 });
 
@@ -465,6 +489,18 @@ test("host guards both ways, noindex, sitemap/robots, manifest", async ({
 		).text();
 		expect(robots).toContain("Allow: /");
 		expect(robots).not.toContain("Sitemap:");
+		// Raw externalized corpus JSON is never served publicly.
+		for (const path of [
+			"/art-content/section-01.json",
+			"/art-content/sources.json",
+			"/art-content/image-records.json",
+		]) {
+			const raw = await request.get(`${ORIGIN}${path}`, {
+				headers: { host },
+				maxRedirects: 0,
+			});
+			expect(raw.status(), `${host}${path}`).toBe(404);
+		}
 		// Manifest names Art.
 		const manifest = await (
 			await request.get(`${ORIGIN}/manifest.json`, { headers: { host } })

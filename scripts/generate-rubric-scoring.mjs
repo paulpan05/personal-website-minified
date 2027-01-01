@@ -83,7 +83,7 @@ const SOURCES = {
   apologetics: ['apologetics/content.ts', 'APOLOGETICS_RUBRICS'],
   history: ['history/rubrics.ts', 'loadHistoryRubrics'],
   literature: ['literature/content.ts', 'LITERATURE_RUBRICS'],
-  art: ['art/rubrics.ts', 'ART_RUBRICS'],
+  art: ['art/rubrics.ts', 'loadArtRubrics'],
   physics: ['physics/rubrics.ts', 'loadPhysicsRubrics'],
   'econ-micro-theory': ['economics/section-01-rubrics.ts', 'RUBRICS'],
   'econ-macroeconomics': ['economics/section-02-rubrics.ts', 'RUBRICS'],

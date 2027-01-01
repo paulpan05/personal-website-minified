@@ -1,5 +1,5 @@
 import { getCloudflareContext } from '@opennextjs/cloudflare'
-import { parseArtImageKey } from './images'
+import { parseArtImageKey } from './image-data'
 
 /**
  * Artwork image serving: GET|HEAD /api/art-image/[id]/[kind]
@@ -19,7 +19,7 @@ export async function handleArtImageGet(
   request: Request,
   params: { id: string; kind: string },
 ): Promise<Response> {
-  const parsed = parseArtImageKey(params.id, params.kind)
+  const parsed = await parseArtImageKey(params.id, params.kind)
   if (!parsed) {
     return Response.json({ error: 'unknown art image' }, { status: 404 })
   }

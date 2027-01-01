@@ -557,10 +557,15 @@ Workers via OpenNext. Canonical origin:
   for progress. 184 units / 13 sections, Normal + Accelerated
   plans, four paths; entry + cited study layers, visuals,
   cards/quiz/rubric practice, short+deep lecture beats. Content
-  packs import via `scripts/import-art-content.mjs` into generated
-  typed data (`src/lib/art/`: metadata index split from per-section
-  full units, deduped sources, rubrics); counts derived from the
-  index, never hardcoded. Progress reuses section-keyed state
+  packs import via `scripts/import-art-content.mjs` into a
+  metadata index + content pin (`src/lib/art/index-data.ts`) and
+  externalized payloads in `public/art-content/` (per-section
+  units, sources, rubrics, image records) loaded server-side via
+  the ASSETS binding through `src/lib/content-store.ts` — never
+  imported, bundle limit; raw `/art-content/*` 404s
+  (run_worker_first + middleware + route). Gates:
+  `scripts/art-gates.mjs`. Counts derived from the index, never
+  hardcoded. Progress reuses section-keyed state
   under key `art` (assessment section only — never in Study
   nav/hub/registry); `/api/state` is surface-scoped. Google SSO
   per-surface (`ART_GOOGLE_*`, own Google project, inert until
@@ -571,7 +576,7 @@ Workers via OpenNext. Canonical origin:
   needs a recorded resolution, describe-and-link hosts nothing),
   derivatives in private R2 `art/images/<id>/` via
   `/api/art-image` (WebP thumb/zoom, JPEG display; 119 records
-  in generated `image-records.ts`, uploaded+verified before
+  in `public/art-content/image-records.json`, uploaded+verified before
   landing), graceful fallback on missing objects; no hotlinks,
   no stand-in imagery for in-copyright works. Lectures: manifest
   (generated `lecture-manifest.ts`; 120 units short+deep,
