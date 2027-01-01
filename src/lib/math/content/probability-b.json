@@ -123,7 +123,7 @@
      "type": "theorem",
      "title": "Strong law of large numbers (Kolmogorov)",
      "text": "If $X_i$ are i.i.d. and $E|X_1|<\\infty$, then $\\bar X_n\\to E[X_1]$ almost surely. Conversely, if $E|X_1|=\\infty$, then $\\limsup_{n\\to\\infty}|\\bar X_n|=\\infty$ almost surely. Finite variance is not required; a finite first absolute moment is the sharp condition.",
-     "proof": "Optional proof sketch, using three quoted tools. Borel-Cantelli (first lemma): if $\\sum_i P(A_i)<\\infty$ then $P(A_i\\text{ infinitely often})=0$. Kronecker's lemma: if $\\sum_i z_i/i$ converges then $(1/n)\\sum_{i=1}^n z_i\\to0$. And an $L^2$-bounded martingale converges almost surely (martingale convergence, previewed in the martingales unit). With those quoted, truncate at the index, $Y_i=X_i\\mathbf 1_{\\{|X_i|\\le i\\}}$. Since $\\sum_i P(X_i\\ne Y_i)\\le E|X_1|<\\infty$, Borel-Cantelli says truncation changes only finitely many terms almost surely. The truncated second moments satisfy $\\sum_i \\mathrm{Var}(Y_i)/i^2<\\infty$ under $E|X_1|<\\infty$, so the weighted series $\\sum_i (Y_i-E[Y_i])/i$ converges almost surely (its partial sums form an $L^2$-bounded martingale), and Kronecker's lemma then gives $(1/n)\\sum_{i=1}^n(Y_i-E[Y_i])\\to0$ almost surely, while $E[Y_i]\\to E[X_1]$ so $(1/n)\\sum_{i=1}^n E[Y_i]\\to E[X_1]$; combining gives $\\bar X_n\\to E[X_1]$ almost surely. A bare fourth-moment bound does not suffice under only a finite first moment. The converse uses Borel-Cantelli on the events $\\{|X_n|>cn\\}$.",
+     "proof": "Optional proof sketch, using three quoted tools. Borel-Cantelli (first lemma): if $\\sum_i P(A_i)<\\infty$ then $P(A_i\\text{ infinitely often})=0$. Kronecker's lemma: if $\\sum_i z_i/i$ converges then $(1/n)\\sum_{i=1}^n z_i\\to0$. And an $L^2$-bounded martingale converges almost surely (martingale convergence, previewed in the martingales unit). With those quoted, truncate at the index, $Y_i=X_i\\mathbf 1_{\\{|X_i|\\le i\\}}$. Since $\\sum_i P(X_i\\ne Y_i)\\le E|X_1|<\\infty$, Borel-Cantelli says truncation changes only finitely many terms almost surely. The truncated second moments satisfy $\\sum_i \\mathrm{Var}(Y_i)/i^2<\\infty$ under $E|X_1|<\\infty$, so the weighted series $\\sum_i (Y_i-E[Y_i])/i$ converges almost surely (its partial sums form an $L^2$-bounded martingale), and Kronecker's lemma then gives $(1/n)\\sum_{i=1}^n(Y_i-E[Y_i])\\to0$ almost surely, while $E[Y_i]\\to E[X_1]$ so $(1/n)\\sum_{i=1}^n E[Y_i]\\to E[X_1]$; combining gives $\\bar X_n\\to E[X_1]$ almost surely. A bare fourth-moment bound does not suffice under only a finite first moment. For the converse, two further quoted steps are needed. Second Borel-Cantelli lemma: if events $A_n$ are independent and $\\sum_n P(A_n)=\\infty$, then $P(A_n\\text{ infinitely often})=1$. And if $E|X_1|=\\infty$ then $\\sum_n P(|X_n|>cn)=\\infty$ for every fixed $c>0$: indeed $E|X_1|=\\int_0^\\infty P(|X_1|>t)\\,dt\\le c+c\\sum_{n\\ge1}P(|X_1|>cn)$, so divergence of the expectation forces divergence of the series. Applying second Borel-Cantelli to the independent events $\\{|X_n|>cn\\}$ gives $|X_n|>cn$ infinitely often almost surely, for each positive integer $c$ simultaneously. Since $X_n/n=\\bar X_n-\\frac{n-1}{n}\\bar X_{n-1}$, boundedness of $\\limsup_n|\\bar X_n|$ would bound $|X_n|/n$ eventually, contradicting $|X_n|>cn$ infinitely often for large $c$; hence $\\limsup_n|\\bar X_n|=\\infty$ almost surely. ",
      "sourceRefs": [
       {
        "source": "durrett-probability",
@@ -226,8 +226,8 @@
      "back": "For i.i.d. $X_i$ with finite mean $\\mu$, $\\bar X_n\\to\\mu$ in probability: $P(|\\bar X_n-\\mu|>\\varepsilon)\\to0$ for every $\\varepsilon>0$.",
      "sourceRefs": [
       {
-       "source": "grinstead-snell",
-       "locator": "ch. 8"
+       "source": "durrett-probability",
+       "locator": "ch. 2, §2.2"
       }
      ]
     },
@@ -243,7 +243,7 @@
     },
     {
      "front": "Chebyshev bound for a sample mean?",
-     "back": "$P(|\\bar X_n-\\mu|\\ge\\varepsilon)\\le\\sigma^2/(n\\varepsilon^2)$ when variance $\\sigma^2$ is finite.",
+     "back": "For i.i.d. observations with mean $\\mu$ and finite variance $\\sigma^2$ (more generally uncorrelated observations with common mean and variance), $P(|\\bar X_n-\\mu|\\ge\\varepsilon)\\le\\sigma^2/(n\\varepsilon^2)$ for $\\varepsilon>0$. Finite variance alone, without independence or uncorrelatedness, does not suffice.",
      "sourceRefs": [
       {
        "source": "ross-first-course",
@@ -295,10 +295,10 @@
     {
      "q": "For i.i.d. variables with finite variance $\\sigma^2$, which bound does Chebyshev's inequality give when applied to $\\bar X_n$ for $P(|\\bar X_n-\\mu|\\ge\\varepsilon)$?",
      "options": [
-      "$1/(n\\varepsilon)$ regardless of the variance value",
-      "$\\sigma^2/(n\\varepsilon^2)$ by Chebyshev applied to $\\bar X_n$",
-      "$\\sigma^2/\\varepsilon^2$, independent of the sample size $n$",
-      "$\\sigma/(n\\varepsilon)$ for large sample sizes"
+      "$1/(n\\varepsilon)$, variance-free",
+      "$\\sigma^2/(n\\varepsilon^2)$ overall",
+      "$\\sigma^2/\\varepsilon^2$, an $n$-free bound",
+      "$\\sigma/(n\\varepsilon)$, sd-scaled"
      ],
      "answer": 1,
      "explanation": "$\\operatorname{Var}(\\bar X_n)=\\sigma^2/n$, then Chebyshev.",
@@ -418,7 +418,7 @@
       "Applies Chebyshev correctly",
       "Solves bound for n giving n at least 10000"
      ],
-     "solution": "$\\operatorname{Var}(\\bar X_n)=1/n$ by independence, so $P(|\\bar X_n-\\mu|\\ge0.1)\\le1/(n\\cdot0.01)=100/n$. Requiring $100/n\\le0.01$ gives $n\\ge10000$. The bound tends to zero, proving convergence in probability.",
+     "solution": "By independence, $\\operatorname{Var}(\\bar X_n)=\\sigma^2/n$, so Chebyshev gives, for every fixed $\\varepsilon>0$, $P(|\\bar X_n-\\mu|\\ge\\varepsilon)\\le\\sigma^2/(n\\varepsilon^2)\\to0$ as $n\\to\\infty$; that is convergence in probability, the weak law under finite variance. Specializing to $\\sigma^2=1$ and $\\varepsilon=0.1$: $P(|\\bar X_n-\\mu|\\ge0.1)\\le1/(n\\cdot0.01)=100/n$, and requiring $100/n\\le0.01$ gives $n\\ge10000$, so then $P(|\\bar X_n-\\mu|<0.1)\\ge0.99$.",
      "sourceRefs": [
       {
        "source": "ross-first-course",
@@ -434,7 +434,7 @@
       "Arithmetic gives about 0.1167",
       "Notes bound is conservative versus normal approximation"
      ],
-     "solution": "Bound $=(35/12)/(400\\cdot0.0625)=(35/12)/25\\approx0.1167$. A normal approximation gives standard deviation $\\sqrt{(35/12)/400}\\approx0.0854$, so $0.25$ is $2.93$ standard deviations and the true two-sided probability is about $0.0034$, far below the Chebyshev bound.",
+     "solution": "Bound $=(35/12)/(400\\cdot0.0625)=(35/12)/25\\approx0.1167$. A normal approximation gives standard deviation $\\sqrt{(35/12)/400}\\approx0.0854$, so $0.25$ is about $2.93$ standard deviations and the uncorrected normal approximation to the two-sided probability is about $0.0034$ (exact convolution of 400 dice gives $0.0035536\\ldots$, i.e. about $0.0036$), far below the Chebyshev bound.",
      "sourceRefs": [
       {
        "synthesis": "Original computation; normal value recomputed."
@@ -461,7 +461,7 @@
      ]
     }
    ],
-   "codeNote": "Python simulation of running means (die, Pareto, Cauchy) is the natural computational companion; with a fixed seed and a fixed Python version the printed values are reproducible digit by digit, and across seeds their spread shrinks at the predicted rate.",
+   "codeNote": "Python simulation of running means (die, Pareto, Cauchy) is the natural computational companion; with a fixed seed and a fixed Python version the printed values are reproducible digit by digit. Across seeds the three behave differently: die means concentrate at the $1/\\sqrt n$ finite-variance rate; Pareto (tail index $1.5$) means still converge to the finite mean but with no finite-variance $n^{-1/2}$ error scale and occasional large jumps; Cauchy running means do not concentrate at all, remaining standard Cauchy at every sample size.",
    "lecture": {
     "shortOutline": [
      "Why averages settle",
@@ -496,7 +496,7 @@
     "laws-of-large-numbers",
     "moment-generating-and-characteristic-functions"
    ],
-   "entry": "Add up many small independent random contributions, none of them dominating, and the total tends to look like a bell curve, whatever the individual contributions looked like. Dice sums, measurement errors, heights influenced by many small effects, and averages in surveys all show this pattern. The central limit theorem explains why the normal distribution appears everywhere and lets us approximate probabilities for sums and averages using only a mean and a variance. It also tells us the size of typical fluctuations: they grow like the square root of the number of terms, so averages fluctuate on the scale of one over that square root.",
+   "entry": "Add up many small independent random contributions, none of them dominating, and the total tends to look like a bell curve, whatever the individual contributions looked like. The classical version of this statement concerns i.i.d. summands with finite positive variance; the unit states those hypotheses exactly and examines what replaces the bell curve when they fail. Dice sums, measurement errors, heights influenced by many small effects, and averages in surveys all show this pattern. The central limit theorem explains why the normal distribution appears everywhere and lets us approximate probabilities for sums and averages using only a mean and a variance. It also tells us the size of typical fluctuations: they grow like the square root of the number of terms, so averages fluctuate on the scale of one over that square root.",
    "objectives": [
     "State the Lindeberg-Levy CLT with exact scaling",
     "Approximate binomial and sum probabilities with and without continuity correction",
@@ -510,7 +510,7 @@
     },
     {
      "type": "para",
-     "text": "The LLN says $\\bar X_n$ concentrates at $\\mu$. The CLT describes the remaining fluctuation: $\\sqrt n(\\bar X_n-\\mu)$ has a non-degenerate limit, normal with variance $\\sigma^2$. Equivalently $(S_n-n\\mu)/(\\sigma\\sqrt n)$ converges in distribution to standard normal, where $S_n=X_1+\\cdots+X_n$.",
+     "text": "For i.i.d. summands with mean $\\mu$ and finite positive variance $\\sigma^2$, the LLN says $\\bar X_n$ concentrates at $\\mu$. The CLT describes the remaining fluctuation: $\\sqrt n(\\bar X_n-\\mu)$ has a non-degenerate limit, normal with variance $\\sigma^2$. Equivalently $(S_n-n\\mu)/(\\sigma\\sqrt n)$ converges in distribution to standard normal, where $S_n=X_1+\\cdots+X_n$.",
      "sourceRefs": [
       {
        "source": "grinstead-snell",
@@ -590,7 +590,7 @@
     {
      "type": "counterexample",
      "title": "Infinite variance: the classical CLT breaks, limits vary",
-     "text": "Finite variance is essential for the classical $\\sqrt n$ CLT, but infinite variance does not by itself force a non-normal limit. If $X_i$ are i.i.d. standard Cauchy, $S_n/n$ is standard Cauchy for every $n$, so no centering and $\\sqrt n$ scaling produces a normal limit. More generally, when tails are regularly varying with index $\\alpha<2$, $P(|X|>x)\\sim x^{-\\alpha}L(x)$ with balanced upper and lower tails, suitably centered sums (centering is needed when $\\alpha>1$) converge under $n^{1/\\alpha}$-type scaling to an $\\alpha$-stable, non-normal limit. But borderline infinite variance can still be normal: a symmetric law with $P(|X|>x)=x^{-2}$ for $x\\ge1$ has infinite variance yet $S_n/\\sqrt{n\\log n}$ converges to a normal limit. The tail shape, not merely infinite variance, decides.",
+     "text": "Finite variance is essential for the classical $\\sqrt n$ CLT, but infinite variance does not by itself force a non-normal limit. If $X_i$ are i.i.d. standard Cauchy, $S_n/n$ is standard Cauchy for every $n$, so no centering and $\\sqrt n$ scaling produces a normal limit. More generally, when tails are regularly varying with index $0<\\alpha<2$, $P(|X|>x)\\sim x^{-\\alpha}L(x)$, and the upper and lower tails have limiting balance proportions (regular variation of the absolute tail alone does not determine which stable law, if any, attracts the sums), suitably centered sums converge under $n^{1/\\alpha}$-type scaling to an $\\alpha$-stable, non-normal limit. Centering is needed when $\\alpha>1$, and at $\\alpha=1$ it may require a truncated-mean correction rather than a fixed mean. But borderline infinite variance can still be normal: a symmetric law with $P(|X|>x)=x^{-2}$ for $x\\ge1$ has infinite variance yet $S_n/\\sqrt{n\\log n}$ converges to a normal limit. The tail shape, not merely infinite variance, decides.",
      "sourceRefs": [
       {
        "source": "durrett-probability",
@@ -605,7 +605,7 @@
     {
      "type": "warning",
      "title": "Common error",
-     "text": "The CLT approximates the distribution of a sum or average; it does not say individual observations become normal, and it is a statement for fixed standardized cutoffs as $n\\to\\infty$, not a guarantee about far-tail relative error. For $P(S_n\\ge n\\mu+cn)$ with fixed $c>0$, use large-deviation bounds instead."
+     "text": "The CLT approximates the distribution of a sum or average; it does not say individual observations become normal, and it is a statement for fixed standardized cutoffs as $n\\to\\infty$, not a guarantee about far-tail relative error. For $P(S_n\\ge n\\mu+cn)$ with fixed $c>0$, use large-deviation methods instead, bearing in mind that exponential large-deviation bounds need exponential-moment (light-tail) assumptions; under heavy tails such probabilities can decay polynomially even when the CLT holds."
     },
     {
      "type": "diagram",
@@ -626,10 +626,10 @@
     {
      "type": "list",
      "items": [
-      "Standardize: subtract $n\\mu$, divide by $\\sigma\\sqrt n$ (sums) or use $\\sigma/\\sqrt n$ (means).",
-      "Use continuity correction for integer-valued sums.",
+      "Standardize sums as $(S_n-n\\mu)/(\\sigma\\sqrt n)$ and means as $(\\bar X_n-\\mu)/(\\sigma/\\sqrt n)$.",
+      "Use continuity correction for lattice-valued sums: shift by half the lattice spacing ($0.5$ only for unit spacing).",
       "Check skewness, dependence, and whether one term dominates.",
-      "For far tails or rare events, switch to Poisson or large-deviation methods."
+      "For far tails or rare events, switch to Poisson or large-deviation methods; exponential bounds need light tails, heavy tails may give polynomial decay."
      ]
     }
    ],
@@ -666,7 +666,7 @@
     },
     {
      "front": "When is continuity correction used?",
-     "back": "For integer-valued sums: P(S at most k) is approximated at k+0.5, shifting by half a lattice spacing.",
+     "back": "For sums on a lattice with spacing $h$ (unit spacing $h=1$ for consecutive integers): approximate $P(S\\le k)$ at the midpoint $k+h/2$ — so $k+0.5$ only when the spacing is $1$, not for e.g. even-integer-valued sums with spacing $2$.",
      "sourceRefs": [
       {
        "source": "grinstead-snell",
@@ -686,7 +686,7 @@
     },
     {
      "front": "CLT failure example?",
-     "back": "I.i.d. Cauchy variables: averages stay Cauchy. Infinite variance breaks the classical $\\sqrt n$ CLT; regularly varying tails with index $\\alpha<2$ give $\\alpha$-stable limits, while borderline tails such as $P(|X|>x)=x^{-2}$ can still give a normal limit under stronger scaling.",
+     "back": "I.i.d. Cauchy variables: averages stay Cauchy. Infinite variance breaks the classical $\\sqrt n$ CLT; regularly varying tails with index $0<\\alpha<2$ and limiting tail balance give $\\alpha$-stable limits (with truncated-mean centering possibly needed at $\\alpha=1$), while borderline tails such as $P(|X|>x)=x^{-2}$ can still give a normal limit under stronger scaling.",
      "sourceRefs": [
       {
        "source": "durrett-probability",
@@ -696,7 +696,7 @@
     },
     {
      "front": "CLT versus large deviations?",
-     "back": "CLT handles fluctuations of order sqrt(n); probabilities of order-n deviations need exponential large-deviation bounds.",
+     "back": "CLT handles fluctuations of order sqrt(n). Probabilities of order-n deviations are a large-deviation question: exponential bounds require suitable exponential moments (light tails); finite-variance heavy-tailed variables can satisfy the CLT while order-n deviation probabilities decay only polynomially.",
      "sourceRefs": [
       {
        "synthesis": "Synthesis contrasting CLT and Chernoff regimes."
@@ -722,7 +722,7 @@
      ]
     },
     {
-     "q": "For $\\bar X_n$ with $\\sigma=2$, $n=64$, $\\mu=5$: $P(\\bar X_{64}<5.5)$ is about:",
+     "q": "For the mean $\\bar X_n$ of i.i.d. variables with $\\sigma=2$, $n=64$, $\\mu=5$, the CLT approximation to $P(\\bar X_{64}<5.5)$ is about:",
      "options": [
       "0.691, since 5.5 is half a standard error above",
       "0.841, since 5.5 is one standard error above",
@@ -755,7 +755,7 @@
      ]
     },
     {
-     "q": "Continuity correction for $P(S\\le380)$, $S$ integer-valued, uses:",
+     "q": "Continuity correction for $P(S\\le380)$, where $S$ takes consecutive integer values (unit lattice spacing), uses:",
      "options": [
       "standardize the cutoff $381$, then apply $\\Phi$",
       "standardize the cutoff $380.5$, then apply $\\Phi$",
@@ -763,7 +763,7 @@
       "standardize the cutoff $379.5$, then apply $\\Phi$"
      ],
      "answer": 1,
-     "explanation": "For integer-valued $S$, $P(S\\le380)=P(S<380.5)$; standardize $380.5$ and then apply $\\Phi$.",
+     "explanation": "For unit-spaced integer-valued $S$, $P(S\\le380)=P(S<380.5)$; standardize $380.5$ and then apply $\\Phi$.",
      "sourceRefs": [
       {
        "source": "grinstead-snell",
@@ -776,7 +776,7 @@
      "options": [
       "Sum of 200 fair coin flips, central probability",
       "Sum of 50 dice, probability near the mean value",
-      "Mean of 100 bounded survey responses, near center",
+      "Mean of 100 independent survey responses with moderate success probability, near center",
       "Count of rare defects, mean 0.8, far right tail"
      ],
      "answer": 3,
@@ -788,7 +788,7 @@
      ]
     },
     {
-     "q": "$\\sqrt n(\\bar X_n-\\mu)$ converges in distribution to:",
+     "q": "In the classical i.i.d. CLT with $0<\\sigma^2<\\infty$, $\\sqrt n(\\bar X_n-\\mu)$ converges in distribution to:",
      "options": [
       "$N(\\mu,\\sigma^2)$, centered at the population mean",
       "$N(0,\\sigma^2)$, capturing the fluctuation scale",
@@ -923,7 +923,7 @@
     },
     {
      "type": "para",
-     "text": "Concentration bounds are finite-$n$ statements: $P(|\\bar X_n-\\mu|\\ge\\varepsilon)\\le f(n,\\varepsilon)$ with explicit $f$. Stronger assumptions give faster decay: Markov uses a mean, Chebyshev a variance and gives $1/n$ decay, and exponential methods (Chernoff, Hoeffding, Bernstein) give $e^{-cn}$ decay under boundedness or light tails.",
+     "text": "Concentration bounds are finite-$n$ statements: $P(|\\bar X_n-\\mu|\\ge\\varepsilon)\\le f(n,\\varepsilon)$ with explicit $f$. Stronger assumptions give faster decay: Markov uses a mean, Chebyshev a variance and gives $1/n$ decay for means of independent (or uncorrelated) observations with common finite variance, and exponential methods (Chernoff, Hoeffding, Bernstein) give $e^{-cn}$ decay under boundedness or light tails.",
      "sourceRefs": [
       {
        "source": "durrett-probability",
@@ -938,7 +938,7 @@
     {
      "type": "theorem",
      "title": "Markov and Chebyshev inequalities",
-     "text": "If $Y\\ge0$ and $a>0$, then $P(Y\\ge a)\\le E[Y]/a$. If $\\operatorname{Var}(X)=\\sigma^2<\\infty$, then $P(|X-\\mu|\\ge\\varepsilon)\\le\\sigma^2/\\varepsilon^2$.",
+     "text": "If $Y\\ge0$ and $a>0$, then $P(Y\\ge a)\\le E[Y]/a$. If $\\operatorname{Var}(X)=\\sigma^2<\\infty$ and $\\varepsilon>0$, then $P(|X-\\mu|\\ge\\varepsilon)\\le\\sigma^2/\\varepsilon^2$.",
      "proof": "$E[Y]\\ge E[Y\\mathbf 1_{\\{Y\\ge a\\}}]\\ge aP(Y\\ge a)$. Chebyshev is Markov applied to $Y=(X-\\mu)^2$ with $a=\\varepsilon^2$.",
      "sourceRefs": [
       {
@@ -954,7 +954,7 @@
     {
      "type": "theorem",
      "title": "Chernoff bound",
-     "text": "For any random variable $X$ and $t>0$, $P(X\\ge a)\\le e^{-ta}E[e^{tX}]$ whenever the expectation is finite; optimize over $t$. For $S_n\\sim\\operatorname{Bin}(n,p)$ and $q>p$, $P(S_n\\ge qn)\\le e^{-nD(q\\|p)}$, where $D(q\\|p)=q\\log(q/p)+(1-q)\\log((1-q)/(1-p))$ is the relative entropy.",
+     "text": "For any random variable $X$ and $t>0$, $P(X\\ge a)\\le e^{-ta}E[e^{tX}]$ whenever the expectation is finite; optimize over $t$. For $S_n\\sim\\operatorname{Bin}(n,p)$ and $0<p<q<1$, $P(S_n\\ge qn)\\le e^{-nD(q\\|p)}$, where $D(q\\|p)=q\\log(q/p)+(1-q)\\log((1-q)/(1-p))$ is the relative entropy. The endpoint cases are separate: $q=1$ gives $P(S_n=n)=p^n$ (the optimizing parameter escapes to $t\\to\\infty$), and $q>1$ is impossible, so the probability is $0$ and the logarithm formula does not apply.",
      "proof": "Apply Markov to $e^{tX}$: $P(X\\ge a)=P(e^{tX}\\ge e^{ta})\\le e^{-ta}E[e^{tX}]$. For binomial sums the moment generating function is $(1-p+pe^t)^n$; optimizing $t$ gives the relative-entropy exponent.",
      "sourceRefs": [
       {
@@ -970,7 +970,7 @@
     {
      "type": "example",
      "title": "Chernoff versus exact: 60 heads in 100 flips",
-     "text": "$D(0.6\\|0.5)=0.6\\log1.2+0.4\\log0.8\\approx0.02014$, so $P(S_{100}\\ge60)\\le e^{-100\\cdot0.02014}\\approx0.134$. The exact binomial probability is about $0.0284$. The bound has the right exponential rate in $n$, but it is not merely a constant factor loose: the exact tail is asymptotic to a constant times $n^{-1/2}e^{-nD(0.6\\|0.5)}$, so the ratio of bound to exact probability grows like $\\sqrt n$ (here already about $0.134/0.0284\\approx4.7$); Chebyshev here gives $25/100=0.25$ for the two-sided deviation, weaker still.",
+     "text": "$D(0.6\\|0.5)=0.6\\log1.2+0.4\\log0.8\\approx0.02014$, so $P(S_{100}\\ge60)\\le e^{-100\\cdot0.02014}\\approx0.134$. The exact binomial probability is about $0.0284$. The bound has the right exponential rate in $n$, but it is not merely a constant factor loose: the exact tail is $\\Theta(n^{-1/2}e^{-nD(0.6\\|0.5)})$ as $n\\to\\infty$ through all integers — a single constant in an asymptotic equivalence holds only along a fixed residue class such as multiples of $5$, because the cutoff $\\lceil0.6n\\rceil$ rounds differently with $n\\bmod 5$ and changes the leading factor — so the ratio of bound to exact probability grows like $\\sqrt n$ up to bounded lattice factors (here already about $0.134/0.0284\\approx4.7$); Chebyshev here gives $25/100=0.25$ for the two-sided deviation, weaker still.",
      "sourceRefs": [
       {
        "synthesis": "Original numeric example; bound and exact value recomputed."
@@ -980,7 +980,7 @@
     {
      "type": "theorem",
      "title": "Hoeffding and Bernstein inequalities",
-     "text": "If $X_i$ are independent with $a_i\\le X_i\\le b_i$, then, with $\\mu=E[\\bar X_n]=(1/n)\\sum_i E[X_i]$ (the common mean in the identically distributed case), $P(|\\bar X_n-\\mu|\\ge\\varepsilon)\\le2\\exp(-2n^2\\varepsilon^2/\\sum(b_i-a_i)^2)$; for variables in $[0,1]$ this is $2e^{-2n\\varepsilon^2}$. Bernstein's inequality refines this using variance: for independent mean-zero $|X_i|\\le M$, $P(\\sum X_i\\ge t)\\le\\exp(-t^2/(2(\\sum\\operatorname{Var}(X_i)+Mt/3)))$, near-Gaussian for small $t$ and exponential for large $t$.",
+     "text": "If $X_i$ are independent with $a_i\\le X_i\\le b_i$, then, with $\\mu=E[\\bar X_n]=(1/n)\\sum_i E[X_i]$ (the common mean in the identically distributed case), $P(|\\bar X_n-\\mu|\\ge\\varepsilon)\\le2\\exp(-2n^2\\varepsilon^2/\\sum(b_i-a_i)^2)$ for $\\varepsilon>0$ (with the convention that if every $b_i=a_i$ the mean is deterministic and the deviation probability is $0$ for $\\varepsilon>0$); for variables in $[0,1]$ this is $2e^{-2n\\varepsilon^2}$. Bernstein's inequality refines this using variance: for independent mean-zero $|X_i|\\le M$, $P(\\sum X_i\\ge t)\\le\\exp(-t^2/(2(\\sum\\operatorname{Var}(X_i)+Mt/3)))$ for $t>0$, near-Gaussian for small $t$ and exponential for large $t$. (Positive thresholds are essential in all three bounds: for $\\varepsilon\\le0$ or $t\\le0$ the deviation event can be certain while the displayed bound is below $1$.)",
      "proof": "Proof sketch: Hoeffding bounds each centered moment generating function by a Gaussian one (Hoeffding's lemma), then applies the Chernoff method. Bernstein uses a sharper moment generating bound incorporating variance.",
      "sourceRefs": [
       {
@@ -1005,7 +1005,7 @@
     {
      "type": "counterexample",
      "title": "Heavy tails defeat exponential bounds",
-     "text": "If $X$ has a Pareto tail $P(X>x)\\sim x^{-\\alpha}$ with $\\alpha$ slightly above $1$, then $E[e^{tX}]=\\infty$ for all $t>0$ and Chernoff's method is vacuous. Indeed $P(\\bar X_n-\\mu\\ge\\varepsilon)$ decays only polynomially, dominated by one huge observation. Exponential concentration is a light-tail phenomenon, not a universal one.",
+     "text": "Let $X_i$ be i.i.d. copies of a nonnegative variable with Pareto-type right tail $P(X>x)\\sim x^{-\\alpha}$, $\\alpha$ slightly above $1$, so the mean $\\mu$ is finite. Then $E[e^{tX}]=\\infty$ for all $t>0$ and Chernoff's method is vacuous. Indeed, for fixed $\\varepsilon>0$, $P(\\bar X_n-\\mu\\ge\\varepsilon)$ decays only polynomially, dominated by one huge observation (the one-big-jump mechanism); independence, nonnegativity, finite mean, and the fixed threshold are all part of that claim. Exponential concentration is a light-tail phenomenon, not a universal one.",
      "sourceRefs": [
       {
        "source": "durrett-probability",
@@ -1019,7 +1019,7 @@
     {
      "type": "warning",
      "title": "Common error",
-     "text": "Bounds are not approximations: a Chernoff bound of $0.134$ does not mean the probability is near $0.134$. Also check one-sided versus two-sided forms (the factor $2$), and never apply Hoeffding to dependent or unbounded variables without modification such as Azuma's inequality for martingale differences."
+     "text": "Bounds are not approximations: a Chernoff bound of $0.134$ does not mean the probability is near $0.134$. Also check one-sided versus two-sided forms (the factor $2$), and never apply Hoeffding to dependent or unbounded variables without modification such as Azuma-Hoeffding for martingale differences with bounded increments (martingale-difference structure alone, without bounded increments, is not enough)."
     },
     {
      "type": "diagram",
@@ -1040,10 +1040,10 @@
     {
      "type": "list",
      "items": [
-      "Only $E[Y]$, $Y\\ge0$: Markov. Mean and variance: Chebyshev, $1/n$ decay.",
+      "Only $E[Y]$, $Y\\ge0$: Markov. Mean and variance of independent (or uncorrelated) observations: Chebyshev for the mean, $1/n$ decay.",
       "Bounded independent summands: Hoeffding; add variance information: Bernstein.",
       "Known moment generating function: Chernoff with optimized $t$.",
-      "Dependent but martingale-difference structure: Azuma-Hoeffding (martingales unit)."
+      "Dependent with martingale-difference structure and bounded increments: Azuma-Hoeffding (martingales unit)."
      ]
     }
    ],
@@ -1080,7 +1080,7 @@
     },
     {
      "front": "Binomial Chernoff exponent?",
-     "back": "$P(S_n\\ge qn)\\le e^{-nD(q\\|p)}$ for $q>p$, with $D$ the relative entropy.",
+     "back": "$P(S_n\\ge qn)\\le e^{-nD(q\\|p)}$ for $0<p<q<1$, with $D$ the relative entropy ($q=1$ and $q>1$ are handled separately).",
      "sourceRefs": [
       {
        "source": "ross-first-course",
@@ -1090,10 +1090,11 @@
     },
     {
      "front": "Hoeffding for $[0,1]$ variables?",
-     "back": "$P(|\\bar X_n-\\mu|\\ge\\varepsilon)\\le2e^{-2n\\varepsilon^2}$, no variance assumption needed.",
+     "back": "For independent variables in $[0,1]$ with mean $\\mu$ and $\\varepsilon>0$, $P(|\\bar X_n-\\mu|\\ge\\varepsilon)\\le2e^{-2n\\varepsilon^2}$; no variance assumption is needed, but independence is essential.",
      "sourceRefs": [
       {
-       "synthesis": "Hoeffding bound stated in standard synthesis form."
+       "source": "boucheron-lugosi-massart",
+       "locator": "ch. 2"
       }
      ]
     },
@@ -1102,13 +1103,14 @@
      "back": "Bernstein uses actual variance, giving near-Gaussian small-deviation behavior; Hoeffding uses only ranges and can be loose for low-variance variables.",
      "sourceRefs": [
       {
-       "synthesis": "Synthesis comparison of standard bounds."
+       "source": "boucheron-lugosi-massart",
+       "locator": "ch. 2"
       }
      ]
     },
     {
      "front": "Why do heavy tails break Chernoff?",
-     "back": "$E[e^{tX}]=\\infty$ for Pareto-type tails, and one big jump dominates the deviation, giving polynomial decay.",
+     "back": "For i.i.d. nonnegative Pareto-type variables with finite mean, $E[e^{tX}]=\\infty$ for $t>0$, and at any fixed deviation threshold one big jump dominates, giving polynomial rather than exponential decay.",
      "sourceRefs": [
       {
        "source": "durrett-probability",
@@ -1135,7 +1137,7 @@
      ]
     },
     {
-     "q": "Hoeffding with $n=200$, $\\varepsilon=0.1$, variables in $[0,1]$, gives bound:",
+     "q": "Hoeffding with $n=200$, $\\varepsilon=0.1$, independent variables in $[0,1]$, gives bound:",
      "options": [
       "$2e^{-0.4}\\approx1.34$, a useless bound in this case",
       "$2e^{-4}\\approx0.037$ for the two-sided deviation",
@@ -1212,20 +1214,21 @@
      "explanation": "Variance-aware bound: Gaussian regime for small deviations.",
      "sourceRefs": [
       {
-       "synthesis": "Synthesis item."
+       "source": "boucheron-lugosi-massart",
+       "locator": "ch. 2"
       }
      ]
     },
     {
-     "q": "Chebyshev decay in $n$ for $P(|\\bar X_n-\\mu|\\ge\\varepsilon)$ is:",
+     "q": "For i.i.d. observations with finite variance $\\sigma^2$, Chebyshev decay in $n$ for $P(|\\bar X_n-\\mu|\\ge\\varepsilon)$ ($\\varepsilon>0$) is:",
      "options": [
       "polynomial, like $\\sigma^2/(n\\varepsilon^2)$ overall",
-      "constant, since variance does not shrink with $n$",
+      "constant, since variance does not shrink with $n$ at all",
       "exponential, like $e^{-cn}$ for some $c>0$",
-      "logarithmic, like $1/\\log n$ as $n$ grows large"
+      "logarithmic, like $1/\\log n$ as $n$ grows large without bound"
      ],
      "answer": 0,
-     "explanation": "Variance of the mean is sigma^2/n, giving 1/n decay.",
+     "explanation": "Independence gives variance of the mean $\\sigma^2/n$, hence $1/n$ decay; without independence or a covariance condition that identity can fail.",
      "sourceRefs": [
       {
        "source": "ross-first-course",
@@ -1237,13 +1240,13 @@
    "practice": [
     {
      "kind": "proof",
-     "prompt": "Derive the Chernoff bound $P(S_n\\ge qn)\\le e^{-nD(q\\|p)}$ for $S_n\\sim\\operatorname{Bin}(n,p)$, $q>p$, optimizing $t$.",
+     "prompt": "Derive the Chernoff bound $P(S_n\\ge qn)\\le e^{-nD(q\\|p)}$ for $S_n\\sim\\operatorname{Bin}(n,p)$, $0<p<q<1$, optimizing $t$.",
      "rubric": [
       "Writes mgf (1-p+pe^t)^n",
       "Optimizes t giving e^t = q(1-p)/(p(1-q))",
       "Simplifies exponent to -nD(q||p)"
      ],
-     "solution": "$P(S_n\\ge qn)\\le e^{-tqn}(1-p+pe^t)^n$. Minimizing over $t>0$ gives $e^t=q(1-p)/(p(1-q))$. Substituting, the bound becomes $\\exp(-n[q\\log(q/p)+(1-q)\\log((1-q)/(1-p))])=e^{-nD(q\\|p)}$.",
+     "solution": "$P(S_n\\ge qn)\\le e^{-tqn}(1-p+pe^t)^n$. Minimizing over $t>0$ gives the finite optimizer $e^t=q(1-p)/(p(1-q))$, which is where $0<p<q<1$ is used. Substituting, the bound becomes $\\exp(-n[q\\log(q/p)+(1-q)\\log((1-q)/(1-p))])=e^{-nD(q\\|p)}$.",
      "sourceRefs": [
       {
        "source": "ross-first-course",
@@ -1253,13 +1256,13 @@
     },
     {
      "kind": "computation",
-     "prompt": "A proportion is estimated from $n$ responses in $[0,1]$. Use Hoeffding to find $n$ guaranteeing error below $0.03$ with probability at least $0.95$.",
+     "prompt": "A proportion is estimated from $n$ independent responses in $[0,1]$. Use Hoeffding to find $n$ guaranteeing error below $0.03$ with probability at least $0.95$.",
      "rubric": [
       "Sets 2exp(-2n*0.0009) at most 0.05",
       "Solves logarithm correctly",
       "Gets n at least about 2050"
      ],
-     "solution": "Require $2e^{-2n(0.03)^2}\\le0.05$, i.e. $e^{-0.0018n}\\le0.025$, so $n\\ge\\log(40)/0.0018\\approx2049.4$. Thus $n=2050$ responses suffice by Hoeffding.",
+     "solution": "Require $2e^{-2n(0.03)^2}\\le0.05$, i.e. $e^{-0.0018n}\\le0.025$, so $n\\ge\\log(40)/0.0018\\approx2049.4$. Thus $n=2050$ independent responses suffice by Hoeffding; without independence no such guarantee follows from boundedness alone.",
      "sourceRefs": [
       {
        "synthesis": "Original computation."
@@ -1392,7 +1395,7 @@
      "type": "theorem",
      "title": "Convergence to stationarity",
      "text": "For a finite irreducible aperiodic chain there is a unique stationary distribution $\\pi$ with $\\pi_i>0$, and $(P^n)_{ij}\\to\\pi_j$ for every starting state $i$. Moreover $\\pi_j=1/E_j[T_j]$, the reciprocal of the mean return time to $j$, and empirical state frequencies converge to $\\pi$ almost surely.",
-     "proof": "Proof sketch: some power $P^m$ has all entries positive (irreducible plus aperiodic), making $P^m$ a contraction on probability vectors in total variation; the fixed point is $\\pi$ and convergence is geometric.",
+     "proof": "Proof sketch: some power $P^m$ has all entries positive (irreducible plus aperiodic), making $P^m$ a contraction on probability vectors in total variation; the fixed point is $\\pi$ and convergence is geometric. The remaining conclusions are ergodic-theorem statements, sketched by regeneration: successive return cycles to a state $j$ are i.i.d. with mean length $E_j[T_j]$, so by the strong law the long-run fraction of visits to $j$ is $1/E_j[T_j]$ almost surely; identifying that fraction with $\\pi_j$ (the limit of $(P^n)_{ij}$ averaged over time) gives $\\pi_j=1/E_j[T_j]$ and almost-sure convergence of empirical frequencies to $\\pi$.",
      "sourceRefs": [
       {
        "source": "durrett-probability",
@@ -1435,7 +1438,7 @@
     {
      "type": "warning",
      "title": "Common error",
-     "text": "Stationary does not mean the chain stops moving; it means the distribution is unchanged by a step while the state keeps changing. Also $\\pi P=\\pi$ uses row vectors: transposing the convention silently produces wrong answers."
+     "text": "Stationary describes the distribution, not the sample path: $\\pi P=\\pi$ means the distribution is unchanged by a step. The chain itself may keep moving (typical irreducible chains), stay put (an absorbing state, or the identity chain), or move deterministically (the flip chain) — invariance of $\\pi$ alone says nothing about path motion. Also $\\pi P=\\pi$ uses row vectors: transposing the convention silently produces wrong answers."
     },
     {
      "type": "diagram",
@@ -1517,7 +1520,7 @@
     },
     {
      "front": "Stationary probability and return time?",
-     "back": "$\\pi_j=1/E_j[T_j]$: long-run frequency is reciprocal mean return time.",
+     "back": "For an irreducible positive recurrent chain (in particular a finite irreducible chain) with stationary distribution $\\pi$, $\\pi_j=1/E_j[T_j]$: long-run frequency is reciprocal mean return time. Without irreducibility this can fail, e.g. the identity chain with $\\pi=(1/2,1/2)$ has return times $1$ but stationary masses $1/2$.",
      "sourceRefs": [
       {
        "source": "durrett-probability",
@@ -1527,7 +1530,7 @@
     },
     {
      "front": "Periodic chain example and effect?",
-     "back": "Deterministic two-state flip: stationary $(1/2,1/2)$ exists but $P^n$ oscillates; no convergence of distributions.",
+     "back": "Deterministic two-state flip: stationary $(1/2,1/2)$ exists but $P^n$ oscillates from a point start, so distributions from a fixed starting state do not converge (starting in the stationary distribution itself, of course, stays there).",
      "sourceRefs": [
       {
        "synthesis": "Original counterexample."
@@ -1824,7 +1827,7 @@
     {
      "type": "definition",
      "title": "Continuous-time Markov chain and generator",
-     "text": "A CTMC jumps between states with exponential holding times: in state $i$ it waits an exponential time with rate $q_i$, then jumps to $j\\ne i$ with probability $q_{ij}/q_i$. The generator $Q=(q_{ij})$ has $q_{ij}\\ge0$ off-diagonal and row sums $0$, so $q_{ii}=-q_i$. For a finite state space, or more generally when holding rates are bounded, transition probabilities satisfy $P(t)=e^{Qt}$ (the matrix exponential); with unbounded rates on an infinite state space this formula and even uniqueness of the process need extra care.",
+     "text": "A CTMC jumps between states with exponential holding times: in a state $i$ with total exit rate $q_i>0$ it waits an exponential time with rate $q_i$, then jumps to $j\\ne i$ with probability $q_{ij}/q_i$. If $q_i=0$ the state is absorbing: the holding time is infinite, there is no next jump, and the destination formula $q_{ij}/q_i$ does not apply. The generator $Q=(q_{ij})$ has $q_{ij}\\ge0$ off-diagonal and row sums $0$, so $q_{ii}=-q_i$. For a finite state space, or more generally when holding rates are bounded, transition probabilities satisfy $P(t)=e^{Qt}$ (the matrix exponential); with unbounded rates on an infinite state space this formula and even uniqueness of the process need extra care.",
      "sourceRefs": [
       {
        "source": "ross-stochastic-processes",
@@ -1835,8 +1838,8 @@
     {
      "type": "theorem",
      "title": "Stationary distribution via balance equations",
-     "text": "For an irreducible CTMC with stationary distribution $\\pi$, $\\pi Q=0$ and $\\sum_i\\pi_i=1$: rate out of each state equals rate in, $\\pi_i q_i=\\sum_{j\\ne i}\\pi_j q_{ji}$. Under positive recurrence — the mean return time to a state (hence, in an irreducible chain, to every state) is finite — this $\\pi$ is unique and gives long-run state frequencies; the embedded jump chain has stationary weights proportional to $\\pi_i q_i$. A stronger pairwise condition is detailed balance, $\\pi_i q_{ij}=\\pi_j q_{ji}$ for all $i,j$, which implies $\\pi Q=0$ but is not necessary in general.",
-     "proof": "Proof sketch: differentiate $\\pi P(t)=\\pi$ at $t=0$ using $P'(0)=Q$. Long-run frequencies follow from the discrete-time ergodic theorem applied with holding-time weighting.",
+     "text": "For an irreducible CTMC with stationary distribution $\\pi$, $\\pi Q=0$ and $\\sum_i\\pi_i=1$: rate out of each state equals rate in, $\\pi_i q_i=\\sum_{j\\ne i}\\pi_j q_{ji}$. Under positive recurrence — the mean return time to a state (hence, in an irreducible chain, to every state) is finite — this $\\pi$ is unique and gives long-run state frequencies; the embedded jump chain has invariant weights proportional to $\\pi_i q_i$; these are stationary probabilities only after normalization, which requires $\\sum_i\\pi_i q_i<\\infty$ (automatic for finite state spaces, but a real condition on infinite ones). A stronger pairwise condition is detailed balance, $\\pi_i q_{ij}=\\pi_j q_{ji}$ for all $i,j$, which implies $\\pi Q=0$ but is not necessary in general.",
+     "proof": "Proof sketch (finite state space, or under regularity conditions justifying term-by-term differentiation on infinite ones): differentiate $\\pi P(t)=\\pi$ at $t=0$ using $P'(0)=Q$. Long-run frequencies follow from the discrete-time ergodic theorem applied with holding-time weighting.",
      "sourceRefs": [
       {
        "source": "ross-stochastic-processes",
@@ -1950,7 +1953,7 @@
     },
     {
      "front": "Superposition and thinning?",
-     "back": "Merging independent Poisson processes adds rates; keeping arrivals with probability $p$ gives rate $p\\lambda$, independent of the rest.",
+     "back": "Merging independent Poisson processes adds rates. Thinning: if each arrival is retained independently with probability $p$, by decisions independent of the process and of each other, the retained stream is Poisson with rate $p\\lambda$ and independent of the discarded stream. A shared retention decision (keep all or discard all) would not suffice.",
      "sourceRefs": [
       {
        "source": "ross-stochastic-processes",
@@ -1960,7 +1963,7 @@
     },
     {
      "front": "CTMC generator properties?",
-     "back": "Off-diagonal $q_{ij}\\ge0$, row sums zero, $q_{ii}=-q_i$ the total exit rate; $P(t)=e^{Qt}$. (finite state space or bounded rates).",
+     "back": "Off-diagonal $q_{ij}\\ge0$, row sums zero, and $q_i=-q_{ii}\\ge0$ is the total exit rate from $i$ (the diagonal entry $q_{ii}$ is its negative; $q_i=0$ means absorbing); $P(t)=e^{Qt}$ (finite state space or bounded rates).",
      "sourceRefs": [
       {
        "source": "ross-stochastic-processes",
@@ -2024,15 +2027,15 @@
      ]
     },
     {
-     "q": "Thinning a rate-$\\lambda$ Poisson process with keep-probability $p$ gives:",
+     "q": "Thinning a rate-$\\lambda$ Poisson process by retaining each arrival independently with probability $p$ (decisions independent of the process) gives:",
      "options": [
-      "a Poisson process of rate $\\lambda/p$ overall",
-      "a renewal process that is no longer Poisson type",
-      "a Poisson process of rate $\\lambda$ with fewer events",
-      "a Poisson process of rate $p\\lambda$, independent of discards"
+      "a Poisson process of rate $\\lambda/p$",
+      "a renewal process, not of Poisson type",
+      "a Poisson process of rate $\\lambda$",
+      "a Poisson process of rate $p\\lambda$"
      ],
      "answer": 3,
-     "explanation": "Thinning scales the rate and splits into independent streams.",
+     "explanation": "Independent thinning scales the rate to $p\\lambda$; separately, the retained and discarded streams are independent Poisson processes.",
      "sourceRefs": [
       {
        "source": "ross-stochastic-processes",
@@ -2073,9 +2076,9 @@
      ]
     },
     {
-     "q": "The inspection paradox says the gap containing a randomly chosen time has mean:",
+     "q": "In the long-run (stationary) regime, well after a Poisson process starts, the inspection paradox says the gap containing a randomly chosen time has mean:",
      "options": [
-      "$2/\\lambda$, because long gaps are length-biased samples",
+      "$2/\\lambda$ in the long-run regime",
       "$1/\\lambda$, the same as a typical gap in the process",
       "infinite mean, due to the exponential tail behavior",
       "$1/(2\\lambda)$, because sampling splits gaps in half"
@@ -2206,7 +2209,7 @@
     {
      "type": "definition",
      "title": "Filtration and martingale",
-     "text": "A filtration $\\mathcal F_0\\subseteq\\mathcal F_1\\subseteq\\cdots$ represents accumulating information. An adapted integrable sequence $X_n$ (each $X_n$ determined by $\\mathcal F_n$) is a martingale if $E[X_{n+1}\\mid\\mathcal F_n]=X_n$ for all $n$; supermartingale and submartingale replace equality by $\\le$ and $\\ge$. Here $E[X_{n+1}\\mid\\mathcal F_n]$ is conditional expectation given the information in $\\mathcal F_n$: the best forecast of $X_{n+1}$ using that information, characterized precisely in the measure-theoretic unit. In particular $E[X_n]=E[X_0]$ for all $n$. A stopping time $\\tau$ is a random time whose occurrence by time $n$ is decidable from $\\mathcal F_n$, that is, $\\{\\tau\\le n\\}\\in\\mathcal F_n$ for every $n$.",
+     "text": "A filtration $\\mathcal F_0\\subseteq\\mathcal F_1\\subseteq\\cdots$ represents accumulating information. An adapted integrable sequence $X_n$ (each $X_n$ determined by $\\mathcal F_n$) is a martingale if $E[X_{n+1}\\mid\\mathcal F_n]=X_n$ for all $n$; supermartingale and submartingale replace equality by $\\le$ and $\\ge$. Here $E[X_{n+1}\\mid\\mathcal F_n]$ is conditional expectation given the information in $\\mathcal F_n$: the best forecast of $X_{n+1}$ using that information, characterized precisely in the measure-theoretic unit. In particular $E[X_n]=E[X_0]$ for all $n$. Notation used in this unit: integrable means $E|X|<\\infty$; $X\\in L^p$ means $E|X|^p<\\infty$ (so $L^1$ is integrability and $L^2$ is finite second moment); adapted means $X_n$ is determined by the information $\\mathcal F_n$; almost-sure convergence is pathwise convergence with probability one, while $L^1$ convergence is $E|X_n-X|\\to0$, a statement about average error — neither implies the other in general. A stopping time $\\tau$ is a random time whose occurrence by time $n$ is decidable from $\\mathcal F_n$, that is, $\\{\\tau\\le n\\}\\in\\mathcal F_n$ for every $n$.",
      "sourceRefs": [
       {
        "source": "durrett-probability",
@@ -2341,10 +2344,11 @@
      "text": "Azuma-Hoeffding extends concentration to martingale differences with bounded increments: $P(|X_n-X_0|\\ge t)\\le2\\exp(-t^2/(2\\sum c_i^2))$ when $|X_i-X_{i-1}|\\le c_i$. This is how concentration survives dependence, provided conditional means vanish.",
      "sourceRefs": [
       {
-       "synthesis": "Azuma-Hoeffding stated in standard synthesis form."
+       "source": "boucheron-lugosi-massart",
+       "locator": "martingale method (bounded differences)"
       },
       {
-       "synthesis": "Synthesis link to concentration unit."
+       "synthesis": "Link to concentration unit."
       }
      ]
     }
@@ -2412,7 +2416,7 @@
     },
     {
      "front": "Likelihood ratio martingale?",
-     "back": "Product of density ratios is a nonnegative martingale with mean 1 under the null, provided the alternative density is supported where the null density is; it converges a.s., often to 0.",
+     "back": "For i.i.d. observations under the null, with the natural filtration $\\mathcal F_n=\\sigma(X_1,\\dots,X_n)$, the product of density ratios $\\prod_{i=1}^n f_1(X_i)/f_0(X_i)$ is a nonnegative martingale with mean $1$ under the null, provided $f_1$ is supported where $f_0$ is; it converges a.s., often to $0$. (For dependent data one must use successive conditional density ratios instead.)",
      "sourceRefs": [
       {
        "synthesis": "Synthesis of standard example."
@@ -2532,7 +2536,8 @@
      "explanation": "Bounded martingale differences concentrate exponentially.",
      "sourceRefs": [
       {
-       "synthesis": "Synthesis item."
+       "source": "boucheron-lugosi-massart",
+       "locator": "martingale method (bounded differences)"
       }
      ]
     }
@@ -2630,7 +2635,7 @@
     "martingales-preview",
     "laws-of-large-numbers"
    ],
-   "entry": "Elementary probability assigns probabilities to events and expectations to random variables, but quietly assumes every set is an event and every function has an expectation. Both assumptions fail: some subsets of the real line cannot consistently be assigned a length, and limits of random variables need care about which sets have probability zero. Measure theory supplies the rigorous foundation: probability spaces, measurable functions, and integration built from simple functions. This preview maps the key ideas, sigma-algebras, Lebesgue integration, convergence theorems, and conditional expectation, so later courses in analysis and stochastic processes have a firm base.",
+   "entry": "Earlier units introduced sigma-algebras, restricted attention to events, and met infinite and undefined expectations, but mostly in finite, countable, or density-based models where measurability is automatic and integration is a sum or a Riemann integral. General probability spaces need those notions made precise: which sets are events, which functions are random variables, and when expectations and limits of expectations are legitimate. The need is real: some subsets of the real line cannot consistently be assigned a length, and limits of random variables need care about which sets have probability zero. Measure theory supplies the rigorous foundation: probability spaces, measurable functions, and integration built from simple functions. This preview maps the key ideas, sigma-algebras, Lebesgue integration, convergence theorems, and conditional expectation, so later courses in analysis and stochastic processes have a firm base.",
    "objectives": [
     "Define probability spaces, sigma-algebras, and measurable random variables",
     "Explain Lebesgue integration and why it extends Riemann integration",
@@ -2702,7 +2707,7 @@
     {
      "type": "theorem",
      "title": "Convergence theorems",
-     "text": "Monotone convergence: if $0\\le X_n\\uparrow X$ then $E[X_n]\\uparrow E[X]$. Fatou: if $X_n\\ge0$ then $E[\\liminf X_n]\\le\\liminf E[X_n]$. Dominated convergence: if $X_n\\to X$ a.s. and $|X_n|\\le Y$ with $E[Y]<\\infty$, then $E[X_n]\\to E[X]$. Each hypothesis is essential. Bounded convergence — $X_n\\to X$ a.s. with $|X_n|\\le C$ implies $E[X_n]\\to E[X]$ — is the special case of dominated convergence with the constant dominating bound $C$, which is integrable on a probability space.",
+     "text": "Monotone convergence: if $0\\le X_n\\uparrow X$ then $E[X_n]\\uparrow E[X]$. Fatou: if $X_n\\ge0$ then $E[\\liminf X_n]\\le\\liminf E[X_n]$. Dominated convergence: if $X_n\\to X$ a.s. and $|X_n|\\le Y$ with $E[Y]<\\infty$, then $E[X_n]\\to E[X]$. These hypotheses are standard sufficient conditions, and simply dropping them can invalidate the conclusions (several can be weakened or replaced — for instance monotone convergence extends to increasing sequences with an integrable lower bound — but some control of this kind is needed). Bounded convergence — $X_n\\to X$ a.s. with $|X_n|\\le C$ implies $E[X_n]\\to E[X]$ — is the special case of dominated convergence with the constant dominating bound $C$, which is integrable on a probability space.",
      "proof": "Proof sketch: monotone convergence is built into the integral's construction via simple-function approximation; Fatou follows by applying monotone convergence to infima; dominated convergence follows from Fatou applied to $Y\\pm X_n$.",
      "sourceRefs": [
       {
@@ -2731,7 +2736,7 @@
     {
      "type": "definition",
      "title": "Conditional expectation and Radon-Nikodym",
-     "text": "For integrable $X$ and sub-$\\sigma$-algebra $\\mathcal G$, $E[X\\mid\\mathcal G]$ is the a.s.-unique $\\mathcal G$-measurable random variable with $E[E[X\\mid\\mathcal G]\\mathbf 1_A]=E[X\\mathbf 1_A]$ for all $A\\in\\mathcal G$: the best mean-square predictor of $X$ given the information in $\\mathcal G$ when $X\\in L^2$. Equivalently, $E[X\\mid\\mathcal G]$ is the Radon-Nikodym density on $\\mathcal G$ of the signed measure $A\\mapsto E[X\\mathbf 1_A]$ with respect to $P$ restricted to $\\mathcal G$. More generally, if measure $Q$ is absolutely continuous w.r.t. $P$, the Radon-Nikodym theorem gives a density $dQ/dP$ with $Q(A)=\\int_A (dQ/dP)\\,dP$; likelihood ratios are such densities.",
+     "text": "For integrable $X$ and sub-$\\sigma$-algebra $\\mathcal G$, $E[X\\mid\\mathcal G]$ is the a.s.-unique $\\mathcal G$-measurable random variable with $E[E[X\\mid\\mathcal G]\\mathbf 1_A]=E[X\\mathbf 1_A]$ for all $A\\in\\mathcal G$: the best mean-square predictor of $X$ given the information in $\\mathcal G$ when $X\\in L^2$. Here $L^2$ is the space of variables with $E[X^2]<\\infty$, and the projection statement is the mean-square one: among $\\mathcal G$-measurable predictors in $L^2$, $E[X\\mid\\mathcal G]$ minimizes $E[(X-Z)^2]$. Equivalently, $E[X\\mid\\mathcal G]$ is the Radon-Nikodym density on $\\mathcal G$ of the signed measure $A\\mapsto E[X\\mathbf 1_A]$ — a signed measure being a real-valued, countably additive set function, allowed negative values — with respect to $P$ restricted to $\\mathcal G$. More generally, a measure $Q$ is absolutely continuous with respect to $P$, written $Q\\ll P$, if $P(A)=0$ implies $Q(A)=0$; the Radon-Nikodym theorem then gives a density $dQ/dP\\ge0$ with $Q(A)=\\int_A (dQ/dP)\\,dP$ for all events $A$, and likelihood ratios are such densities.",
      "sourceRefs": [
       {
        "source": "durrett-probability",
@@ -2794,7 +2799,7 @@
     },
     {
      "type": "para",
-     "text": "Modes of convergence organize the theory: almost-sure convergence implies convergence in probability, which implies convergence in distribution; $L^p$ convergence implies convergence in probability. The reverse implications fail in general, and different extra conditions repair different steps. Uniform integrability of $|X_n-X|^p$ (in particular domination) upgrades convergence in probability, or almost-sure convergence, to $L^p$ convergence; it does not by itself upgrade convergence in probability to almost-sure convergence. Summable tail probabilities, $\\sum_n P(|X_n-X|>\\varepsilon)<\\infty$ for each $\\varepsilon>0$, do give almost-sure convergence, by Borel-Cantelli. Convergence in distribution to a constant upgrades to convergence in probability, but in general no integrability or domination condition turns convergence in distribution into convergence in probability on the original space (Skorokhod representation gives almost-sure convergence only for copies on another space). The weak law of large numbers is convergence in probability, the strong law and martingale convergence are almost-sure statements, and the central limit theorem is convergence in distribution, which is why their hypotheses and conclusions differ.",
+     "text": "Modes of convergence organize the theory: almost-sure convergence implies convergence in probability, which implies convergence in distribution; $L^p$ convergence — $E|X_n-X|^p\\to0$ for $p\\ge1$, requiring the variables to lie in $L^p$ — implies convergence in probability. The reverse implications fail in general, and different extra conditions repair different steps. Uniform integrability of $|X_n-X|^p$ (in particular domination) upgrades convergence in probability, or almost-sure convergence, to $L^p$ convergence; it does not by itself upgrade convergence in probability to almost-sure convergence. Summable tail probabilities, $\\sum_n P(|X_n-X|>\\varepsilon)<\\infty$ for each $\\varepsilon>0$, do give almost-sure convergence, by Borel-Cantelli. Convergence in distribution to a constant upgrades to convergence in probability, but in general no integrability or domination condition turns convergence in distribution into convergence in probability on the original space (Skorokhod representation gives almost-sure convergence only for copies on another space). The weak law of large numbers is convergence in probability, the strong law and martingale convergence are almost-sure statements, and the central limit theorem is convergence in distribution, which is why their hypotheses and conclusions differ.",
      "sourceRefs": [
       {
        "source": "durrett-probability",
@@ -2869,7 +2874,7 @@
     },
     {
      "front": "Conditional expectation characterization?",
-     "back": "$\\mathcal G$-measurable, and matches $E[X\\mathbf 1_A]$ on every $A\\in\\mathcal G$; $L^2$ projection onto $\\mathcal G$-measurable variables.",
+     "back": "For integrable $X$: $\\mathcal G$-measurable, and matches $E[X\\mathbf 1_A]$ on every $A\\in\\mathcal G$. When additionally $X\\in L^2$, it is the $L^2$ projection of $X$ onto the $\\mathcal G$-measurable variables in $L^2$ (the mean-square-optimal predictor); an integrable $X$ without finite second moment still has a conditional expectation but no such projection characterization.",
      "sourceRefs": [
       {
        "source": "durrett-probability",
@@ -3050,7 +3055,7 @@
       "Matches integrals over A_i",
       "Gets sum of conditional means times indicators"
      ],
-     "solution": "A $\\mathcal G$-measurable variable is constant $c_i$ on $A_i$. The defining identity on $A_i$ gives $c_iP(A_i)=E[X\\mathbf1_{A_i}]$, so $c_i=E[X\\mid A_i]$ and $E[X\\mid\\mathcal G]=\\sum_i E[X\\mid A_i]\\mathbf1_{A_i}$, recovering elementary conditioning.",
+     "solution": "A $\\mathcal G$-measurable variable is constant $c_i$ on $A_i$. The defining identity on $A_i$ gives $c_iP(A_i)=E[X\\mathbf1_{A_i}]$, so $c_i=E[X\\mid A_i]$ and $E[X\\mid\\mathcal G]=\\sum_i E[X\\mid A_i]\\mathbf1_{A_i}$, recovering elementary conditioning. When $X\\in L^2$ this is also the mean-square projection interpretation concretely: on each $A_i$ the constant minimizing $E[(X-c)^2\\mathbf 1_{A_i}]$ is the conditional mean $E[X\\mid A_i]$, so $E[X\\mid\\mathcal G]$ is the best $\\mathcal G$-measurable predictor of $X$ in mean square.",
      "sourceRefs": [
       {
        "source": "durrett-probability",

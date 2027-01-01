@@ -43,6 +43,20 @@
    "author": "Christopher M. Bishop",
    "kind": "textbook",
    "publisher": "Springer"
+  },
+  {
+   "id": "lee-smooth-manifolds",
+   "title": "Introduction to Smooth Manifolds (2nd edition)",
+   "author": "John M. Lee",
+   "kind": "textbook",
+   "publisher": "Springer"
+  },
+  {
+   "id": "vaswani-attention-is-all-you-need",
+   "title": "Attention Is All You Need",
+   "author": "Ashish Vaswani et al.",
+   "kind": "paper",
+   "publisher": "Advances in Neural Information Processing Systems 30 (2017)"
   }
  ],
  "units": [
@@ -84,7 +98,7 @@
     {
      "type": "definition",
      "title": "Orthonormal set and QR factorization",
-     "text": "Vectors $q_1,\\dots,q_n$ are orthonormal when $q_i^Tq_j=1$ for $i=j$ and $0$ otherwise, equivalently $Q^TQ=I$ for $Q=[q_1\\ \\cdots\\ q_n]$. A QR factorization of an $m\\times n$ matrix $A$ writes $A=QR$ with $Q$ having orthonormal columns and $R$ upper triangular; in the reduced form $Q$ is $m\\times n$ and $R$ is $n\\times n$.",
+     "text": "Vectors $q_1,\\dots,q_n$ are orthonormal when $q_i^Tq_j=1$ for $i=j$ and $0$ otherwise, equivalently $Q^TQ=I$ for $Q=[q_1\\ \\cdots\\ q_n]$. A QR factorization of an $m\\times n$ matrix $A$ writes $A=QR$ with $Q$ having orthonormal columns and $R$ upper triangular; in the reduced form, with $p=\\min(m,n)$, $Q$ is $m\\times p$ and $R$ is $p\\times n$; in particular for tall or square $A$ ($m\\ge n$) $Q$ is $m\\times n$ and $R$ is $n\\times n$.",
      "sourceRefs": [
       {
        "source": "strang-introduction-to-linear-algebra",
@@ -145,7 +159,7 @@
     {
      "type": "warning",
      "title": "Common error",
-     "text": "Projecting onto the original $a_j$ instead of the finished orthonormal $q_j$, or forgetting to normalize the remainder $v_k$ before using it as $q_k$, breaks orthogonality. Rescaling an input $a_k$ by a nonzero constant before its step is harmless: it rescales the remainder by the same constant and normalization removes it. Subtract projections onto orthonormal vectors, then normalize the remainder; check $Q^TQ=I$ numerically rather than trusting the algebra."
+     "text": "Projecting onto the original $a_j$ instead of the finished orthonormal $q_j$, or forgetting to normalize the remainder $v_k$ before using it as $q_k$, breaks orthogonality. Rescaling an input $a_k$ by a nonzero constant $c$ before its step rescales the remainder by $c$; normalization removes the magnitude but not the sign: for $c<0$ the resulting $q_k$ flips sign, and the corresponding row of $R$ flips with it, leaving the span and $QR$ unchanged. Subtract projections onto orthonormal vectors, then normalize the remainder; check $Q^TQ=I$ numerically rather than trusting the algebra."
     },
     {
      "type": "counterexample",
@@ -165,7 +179,7 @@
     {
      "type": "diagram",
      "kind": "geometry",
-     "caption": "Two orthonormal directions in the plane: equal length, perpendicular, spanning the same space as any basis they came from.",
+     "caption": "Two orthonormal directions in the plane, with coordinates $\\pm1/\\sqrt2$: equal length, perpendicular, spanning the same space as any basis they came from.",
      "data": {
       "points": {
        "O": [
@@ -173,12 +187,12 @@
         0
        ],
        "Q1": [
-        0.707,
-        0.707
+        0.7071067811865476,
+        0.7071067811865476
        ],
        "Q2": [
-        0.707,
-        -0.707
+        0.7071067811865476,
+        -0.7071067811865476
        ]
       },
       "segments": [
@@ -434,7 +448,7 @@
      ]
     },
     {
-     "q": "If $R$ has a zero diagonal entry, then $A$:",
+     "q": "In a reduced QR factorization of a tall or square $A$ (so $R$ is square upper triangular), if $R$ has a zero diagonal entry, then $A$:",
      "options": [
       "has orthonormal columns",
       "is necessarily square",
@@ -442,7 +456,7 @@
       "has dependent columns"
      ],
      "answer": 3,
-     "explanation": "A zero $r_{kk}$ means column $k$ added no new direction, so columns are dependent.",
+     "explanation": "A square upper-triangular $R$ with a zero diagonal entry is singular, so $A=QR$ has dependent columns. (Reading $r_{kk}=0$ as 'column $k$ added no new direction' is valid only at a Gram-Schmidt step whose earlier columns were independent.)",
      "sourceRefs": [
       {
        "source": "strang-introduction-to-linear-algebra",
@@ -503,10 +517,10 @@
      "rubric": [
       "Fixed seed and correct shapes",
       "Both residuals printed",
-      "Residuals near machine precision, not exactly zero",
+      "Residuals near machine precision (exactly zero is also acceptable if it occurs)",
       "Sign convention explained"
      ],
-     "solution": "Example: seed 0, $A$ from standard normal entries, $Q,R$ from numpy.linalg.qr. Both residuals should be around $10^{-16}$ to $10^{-15}$, because floating-point arithmetic rounds. Flipping the sign of a column of $Q$ and the matching row of $R$ leaves $QR$ unchanged, so signs need not match a hand computation; requiring positive diagonal of $R$ removes that freedom.",
+     "solution": "Example run: `rng = np.random.default_rng(0); A = rng.standard_normal((6,3)); Q, R = np.linalg.qr(A); print(Q.shape, R.shape); print(np.linalg.norm(Q.T@Q - np.eye(3)), np.linalg.norm(Q@R - A))` prints shapes $(6,3)$ and $(3,3)$ — $Q$ has three orthonormal columns spanning the column space of the $6\\times3$ matrix, $R$ is square upper triangular — and residuals $2.64\\times10^{-16}$ and $5.09\\times10^{-16}$, around machine precision because floating-point arithmetic rounds (an exactly zero residual, if it occurs, is equally acceptable). Flipping the sign of a column of $Q$ and the matching row of $R$ leaves $QR$ unchanged, so signs need not match a hand computation; requiring positive diagonal of $R$ removes that freedom.",
      "sourceRefs": [
       {
        "source": "golub-van-loan-matrix-computations",
@@ -695,7 +709,7 @@
     },
     {
      "type": "para",
-     "text": "With $A=QR$ and $A$ of full column rank, so that $R$ is invertible, the normal equations become $R\\hat x=Q^Tb$, solved by back substitution without forming $A^TA$; if the columns are dependent, $R$ is singular and that triangular solve is unavailable. With the SVD (the singular value decomposition, defined two units later), tiny singular values can be truncated or damped, which is how rank-deficient and noisy fits are handled. Weighted least squares replaces the dot product by $x^TWy$ for a positive definite weight matrix $W$, giving $A^TW A\\hat x=A^TWb$; the geometry is identical in the weighted inner product.",
+     "text": "For tall or square $A$ with $A=QR$ in reduced form and $A$ of full column rank, $R$ is square and invertible, and the normal equations become $R\\hat x=Q^Tb$, solved by back substitution without forming $A^TA$; if the columns of such an $A$ are dependent, $R$ is singular and that triangular solve is unavailable. Wide matrices ($m<n$) are the underdetermined case instead: reduced $R$ is rectangular ($m\\times n$), exact solutions typically exist, and one usually selects among them (for example the minimum-norm solution) rather than solving a square triangular system. With the SVD (the singular value decomposition, defined two units later), tiny singular values can be truncated or damped, which is how rank-deficient and noisy fits are handled. Weighted least squares replaces the dot product by $x^TWy$ for a positive definite weight matrix $W$, giving $A^TW A\\hat x=A^TWb$; the geometry is identical in the weighted inner product.",
      "sourceRefs": [
       {
        "source": "golub-van-loan-matrix-computations",
@@ -781,7 +795,7 @@
     },
     {
      "front": "How does QR solve least squares?",
-     "back": "When $A$ has independent columns, $R$ is invertible: from $A=QR$, solve $R\\hat x=Q^Tb$ by back substitution, avoiding $A^TA$. With dependent columns $R$ is singular, so use column-pivoted QR or the SVD.",
+     "back": "For tall or square $A$ with independent columns, reduced $R$ is square and invertible: from $A=QR$, solve $R\\hat x=Q^Tb$ by back substitution, avoiding $A^TA$. With dependent columns that $R$ is singular, so use column-pivoted QR or the SVD; wide $A$ is underdetermined, with rectangular reduced $R$.",
      "sourceRefs": [
       {
        "source": "golub-van-loan-matrix-computations",
@@ -995,14 +1009,14 @@
     },
     {
      "kind": "code",
-     "prompt": "Use NumPy lstsq to fit a quadratic $y=c+dt+et^2$ to points $(t,t^2+1)$ for $t=0,1,2,3$ with the last $y$ perturbed to $11$. Report coefficients and residuals, and check $A^T r$ is near zero.",
+     "prompt": "Use NumPy lstsq to fit a quadratic $y=c+dt+et^2$ to points $(t,t^2+1)$ for $t=0,1,2,3$ with the last $y$ perturbed to $11$. Report coefficients and residuals, check $A^T r$ is near zero, and comment on the effect of the perturbation.",
      "rubric": [
       "Design matrix with columns $1,t,t^2$",
       "Coefficients and residuals reported",
       "Orthogonality check near machine precision",
       "Perturbation effect commented on"
      ],
-     "solution": "One correct run gives coefficients $(1.05,-0.45,1.25)$ and residuals $(-0.05,0.15,-0.15,0.05)$; $A^Tr$ is near zero up to rounding. The single perturbed point pulls all three coefficients away from $(1,0,1)$, showing least squares spreads one outlier's error across the fit.",
+     "solution": "One correct run — `t = np.arange(4.); y = t**2 + 1; y[-1] = 11; A = np.column_stack([np.ones(4), t, t**2]); c, *_ = np.linalg.lstsq(A, y, rcond=None); r = y - A@c; print(c, r, A.T@r)` — gives coefficients $(1.05,-0.45,1.25)$ and residuals $r=(-0.05,0.15,-0.15,0.05)$, with $A^Tr\\approx(-1.2\\times10^{-14},\\,-2.9\\times10^{-14},\\,-7.5\\times10^{-14})$, near zero up to rounding. The single perturbed point pulls all three coefficients away from $(1,0,1)$, showing least squares spreads one outlier's error across the fit.",
      "sourceRefs": [
       {
        "synthesis": "Original numeric exercise; method from Strang ch. 4 and Golub-Van Loan ch. 5"
@@ -1137,7 +1151,7 @@
     {
      "type": "example",
      "title": "Rayleigh quotient bounds",
-     "text": "For the same $A$, $x^TAx/\\|x\\|^2$ always lies between $1$ and $6$. At $x=(1,0)$ the quotient is $5$; at $x=(0,1)$ it is $2$; the extremes occur exactly at the eigenvectors $(2,1)$ and $(1,-2)$. So the largest eigenvalue is the maximum stretch of the quadratic form on unit vectors.",
+     "text": "For the same $A$, $x^TAx/\\|x\\|^2$ always lies between $1$ and $6$. At $x=(1,0)$ the quotient is $5$; at $x=(0,1)$ it is $2$; the extremes occur exactly along the corresponding eigendirections, spanned by $(2,1)$ and $(1,-2)$ (every nonzero multiple of each attains the extreme, since the quotient is scale-invariant). So the largest eigenvalue is the maximum stretch of the quadratic form on unit vectors.",
      "sourceRefs": [
       {
        "source": "axler-linear-algebra-done-right",
@@ -1472,7 +1486,7 @@
      ]
     },
     {
-     "q": "If $A=Q\\Lambda Q^T$ is symmetric, $A^2$ equals:",
+     "q": "If $A=Q\\Lambda Q^T$ with $Q$ orthogonal and $\\Lambda$ diagonal, $A^2$ equals:",
      "options": [
       "$Q\\Lambda Q^T$ unchanged",
       "$\\Lambda^2$ in the original basis",
@@ -1480,7 +1494,7 @@
       "$Q^2\\Lambda^2(Q^T)^2$ only"
      ],
      "answer": 2,
-     "explanation": "Middle factors cancel: $Q^TQ=I$.",
+     "explanation": "Orthogonality of $Q$ makes the middle factors cancel: $Q^TQ=I$, so $A^2=Q\\Lambda(Q^TQ)\\Lambda Q^T=Q\\Lambda^2Q^T$.",
      "sourceRefs": [
       {
        "source": "axler-linear-algebra-done-right",
@@ -1573,7 +1587,7 @@
       "Orthonormality and reconstruction residuals small",
       "Comparison with general eigensolver reported"
      ],
-     "solution": "Residuals $\\|Q^TQ-I\\|$ and $\\|Q\\Lambda Q^T-A\\|$ should be near $10^{-15}$. General eigvals returns the same real values up to rounding, possibly with tiny imaginary parts and in arbitrary order; eigh exploits symmetry for speed, reality, and orthonormal vectors.",
+     "solution": "Example run: `rng = np.random.default_rng(0); M = rng.standard_normal((5,5)); A = (M + M.T)/2; w, Q = np.linalg.eigh(A)` gives eigenvalues approximately $(-2.651,-0.239,0.042,1.218,2.048)$ in ascending order, with residuals $\\|Q^TQ-I\\|\\approx1.11\\times10^{-15}$ and $\\|Q\\operatorname{diag}(w)Q^T-A\\|\\approx2.73\\times10^{-15}$. Sorting `np.linalg.eigvals(A)` gives the same real values, differing by at most about $1.33\\times10^{-15}$ in this run (in general eigvals may return tiny imaginary parts and arbitrary order); eigh exploits symmetry for speed, reality, and orthonormal vectors.",
      "sourceRefs": [
       {
        "source": "golub-van-loan-matrix-computations",
@@ -1632,7 +1646,7 @@
     },
     {
      "type": "para",
-     "text": "For any real $m\\times n$ matrix $A$ there are orthonormal bases in which $A$ acts diagonally: $A=U\\Sigma V^T$, where $U$ and $V$ have orthonormal columns, $\\Sigma$ is diagonal with singular values $\\sigma_1\\ge\\sigma_2\\ge\\cdots\\ge0$, and $Av_i=\\sigma_iu_i$. The $v_i$ are eigenvectors of $A^TA$ with eigenvalues $\\sigma_i^2$; the $u_i$ are eigenvectors of $AA^T$.",
+     "text": "For any real $m\\times n$ matrix $A$ there are orthonormal bases in which $A$ acts diagonally: $A=U\\Sigma V^T$, where $U$ and $V$ have orthonormal columns and $\\Sigma$ is $m\\times n$ diagonal with the $p=\\min(m,n)$ singular values $\\sigma_1\\ge\\cdots\\ge\\sigma_p\\ge0$ on its diagonal. For $1\\le i\\le p$, $Av_i=\\sigma_iu_i$; any further columns of $V$ (when $n>p$) span directions in the null space of $A$, and any further columns of $U$ (when $m>p$) span directions in the null space of $A^T$. The $v_i$ are eigenvectors of $A^TA$ with eigenvalues $\\sigma_i^2$ for $i\\le p$ (and eigenvalue $0$ beyond); the $u_i$ are eigenvectors of $AA^T$ similarly.",
      "sourceRefs": [
       {
        "source": "strang-introduction-to-linear-algebra",
@@ -1651,7 +1665,7 @@
     {
      "type": "definition",
      "title": "Singular values and rank",
-     "text": "The singular values of $A$ are the nonnegative square roots of the eigenvalues of $A^TA$, sorted decreasingly. The number of strictly positive singular values equals the rank of $A$. For a full-column-rank matrix $A$ — in particular for invertible square $A$ — the condition number is $\\kappa(A)=\\sigma_{\\max}/\\sigma_{\\min}$, where $\\sigma_{\\min}$ is the smallest of its $n$ singular values, hence positive; this is the definition the least-squares unit uses for tall matrices, and it gives $\\kappa(A^TA)=\\kappa(A)^2$ because the eigenvalues of $A^TA$ are the $\\sigma_i^2$. A rank-deficient matrix has $\\sigma_{\\min}=0$ and condition number $\\infty$ by convention. Two matrix norms recur below: the Frobenius norm $\\|A\\|_F=\\sqrt{\\sum_{i,j}a_{ij}^2}=\\sqrt{\\sum_i\\sigma_i^2}$, the root-sum-square of all entries, and the operator norm $\\|A\\|_2=\\max_{\\|x\\|=1}\\|Ax\\|=\\sigma_1$, the largest stretch applied to any unit vector.",
+     "text": "With $p=\\min(m,n)$, the singular values of $A$ are the $p$ numbers $\\sigma_1\\ge\\cdots\\ge\\sigma_p\\ge0$ given by the square roots of the $p$ largest eigenvalues of $A^TA$; when $n>m$, the remaining $n-p$ eigenvalues of $A^TA$ are $0$ and correspond to null-space directions, not to extra singular values. The number of strictly positive singular values equals the rank of $A$. For a full-column-rank matrix $A$ — in particular for invertible square $A$ — the condition number is $\\kappa(A)=\\sigma_{\\max}/\\sigma_{\\min}$, where $\\sigma_{\\min}$ is the smallest of its $n=p$ singular values, hence positive; this is the definition the least-squares unit uses for tall matrices, and it gives $\\kappa(A^TA)=\\kappa(A)^2$ because the relevant eigenvalues of $A^TA$ are the $\\sigma_i^2$. In general $\\kappa(A)=\\sigma_1/\\sigma_p$ when $\\sigma_p>0$, and $\\kappa(A)=\\infty$ by convention when the smallest singular value $\\sigma_p$ is $0$ (rank below $p$). Two matrix norms recur below: the Frobenius norm $\\|A\\|_F=\\sqrt{\\sum_{i,j}a_{ij}^2}=\\sqrt{\\sum_i\\sigma_i^2}$, the root-sum-square of all entries, and the operator norm $\\|A\\|_2=\\max_{\\|x\\|=1}\\|Ax\\|=\\sigma_1$, the largest stretch applied to any unit vector.",
      "sourceRefs": [
       {
        "source": "strang-introduction-to-linear-algebra",
@@ -1674,8 +1688,8 @@
     {
      "type": "theorem",
      "title": "Existence of the SVD and Eckart-Young",
-     "text": "Every real matrix has an SVD $A=U\\Sigma V^T$ as above. For each $k$, the truncated sum $A_k=\\sum_{i\\le k}\\sigma_iu_iv_i^T$ is a best rank-at-most-$k$ approximation to $A$ in both Frobenius and operator norm, with errors $\\|A-A_k\\|_F=\\sqrt{\\sum_{i>k}\\sigma_i^2}$ and $\\|A-A_k\\|_2=\\sigma_{k+1}$.",
-     "proof": "Apply the spectral theorem to symmetric $A^TA$ to get orthonormal $v_i$ and $\\sigma_i^2\\ge0$; for $\\sigma_i>0$ set $u_i=Av_i/\\sigma_i$, which are orthonormal since $u_i^Tu_j=v_i^TA^TAv_j/(\\sigma_i\\sigma_j)=\\delta_{ij}$, then extend to bases. Eckart-Young follows because any rank-$k$ matrix annihilates some unit vector in the span of $v_1,\\dots,v_{k+1}$, forcing error at least $\\sigma_{k+1}$ in operator norm, and a dimension-counting version gives the Frobenius bound; truncation attains both.",
+     "text": "Every real matrix has an SVD $A=U\\Sigma V^T$ as above. For each $0\\le k\\le p$ (where $p=\\min(m,n)$), the truncated sum $A_k=\\sum_{i\\le k}\\sigma_iu_iv_i^T$ is a best rank-at-most-$k$ approximation to $A$ in both Frobenius and operator norm, with errors $\\|A-A_k\\|_F=\\sqrt{\\sum_{i>k}\\sigma_i^2}$ and $\\|A-A_k\\|_2=\\sigma_{k+1}$, using the convention $\\sigma_{p+1}=0$. Note 'rank at most $k$': the truncation itself can have rank below $k$ when some retained singular values are zero.",
+     "proof": "Apply the spectral theorem to symmetric $A^TA$ to get orthonormal $v_i$ and $\\sigma_i^2\\ge0$; for $\\sigma_i>0$ set $u_i=Av_i/\\sigma_i$, which are orthonormal since $u_i^Tu_j=v_i^TA^TAv_j/(\\sigma_i\\sigma_j)=\\delta_{ij}$, then extend to bases. For Eckart-Young this is a proof sketch: any rank-at-most-$k$ matrix annihilates some unit vector in the span of $v_1,\\dots,v_{k+1}$, forcing error at least $\\sigma_{k+1}$ in operator norm, and truncation attains that bound. The Frobenius-norm optimality needs an additional dimension-counting argument (comparing squared errors across an orthonormal basis of the discarded directions), which is omitted here; truncation attains the stated Frobenius error as well.",
      "sourceRefs": [
       {
        "source": "strang-introduction-to-linear-algebra",
@@ -1809,7 +1823,7 @@
      "type": "list",
      "items": [
       "$A=\\sum\\sigma_iu_iv_i^T$: independent rank-one layers, ordered by importance.",
-      "Positive singular values count the rank; their ratio is the condition number.",
+      "Positive singular values count the rank. When the smallest singular value $\\sigma_p$ ($p=\\min(m,n)$) is positive, $\\sigma_1/\\sigma_p$ is the condition number; if $\\sigma_p=0$ the condition number is $\\infty$ by convention, whatever the ratio of the positive singular values alone would give.",
       "Truncation is optimal, not heuristic, in Frobenius and operator norm."
      ]
     }
@@ -1817,7 +1831,7 @@
    "cards": [
     {
      "front": "State the SVD.",
-     "back": "$A=U\\Sigma V^T$ with orthonormal columns in $U,V$ and diagonal $\\Sigma$ holding $\\sigma_1\\ge\\cdots\\ge0$; $Av_i=\\sigma_iu_i$.",
+     "back": "$A=U\\Sigma V^T$ with orthonormal columns in $U,V$ and $m\\times n$ diagonal $\\Sigma$ holding the $p=\\min(m,n)$ singular values $\\sigma_1\\ge\\cdots\\ge\\sigma_p\\ge0$; $Av_i=\\sigma_iu_i$ for $1\\le i\\le p$.",
      "sourceRefs": [
       {
        "source": "strang-introduction-to-linear-algebra",
@@ -1835,7 +1849,7 @@
     },
     {
      "front": "How are singular values computed from $A^TA$?",
-     "back": "They are square roots of its eigenvalues; right singular vectors are its eigenvectors.",
+     "back": "The $p=\\min(m,n)$ singular values are square roots of the $p$ largest eigenvalues of $A^TA$ (extra zero eigenvalues, when $n>m$, are null-space directions, not extra singular values); right singular vectors are its eigenvectors.",
      "sourceRefs": [
       {
        "source": "strang-introduction-to-linear-algebra",
@@ -1853,7 +1867,7 @@
     },
     {
      "front": "Eckart-Young theorem in one line?",
-     "back": "Truncating the SVD after $k$ terms gives the best rank-$k$ approximation in Frobenius and operator norm.",
+     "back": "Truncating the SVD after $k$ terms gives the best rank-at-most-$k$ approximation in Frobenius and operator norm.",
      "sourceRefs": [
       {
        "source": "strang-introduction-to-linear-algebra",
@@ -2022,7 +2036,7 @@
       "$A^{-1}$"
      ],
      "answer": 0,
-     "explanation": "$A^TA=V\\Sigma^2V^T$ by direct multiplication.",
+     "explanation": "$A^TA=V\\Sigma^T\\Sigma V^T$ by direct multiplication (for rectangular $\\Sigma$, $\\Sigma^2$ need not even be defined).",
      "sourceRefs": [
       {
        "source": "strang-introduction-to-linear-algebra",
@@ -2064,7 +2078,7 @@
      ]
     },
     {
-     "q": "Truncating the SVD is optimal among rank-$k$ matrices in:",
+     "q": "Truncating the SVD after $k$ terms is optimal among rank-at-most-$k$ matrices in:",
      "options": [
       "the determinant",
       "entrywise maximum norm and no other norm",
@@ -2148,7 +2162,7 @@
       "Uses orthonormality of $u_i$",
       "Identifies maxima and sums correctly"
      ],
-     "solution": "Write $x=\\sum c_iv_i$ with $\\sum c_i^2=\\|x\\|^2$. Then $Ax=\\sum\\sigma_ic_iu_i$, so $\\|Ax\\|^2=\\sum\\sigma_i^2c_i^2\\le\\sigma_1^2\\|x\\|^2$, with equality at $x=v_1$; hence $\\|A\\|_2=\\sigma_1$. Also $\\|A\\|_F^2=\\operatorname{tr}(A^TA)=\\operatorname{tr}(V\\Sigma^2V^T)=\\sum\\sigma_i^2$, since trace is unchanged by orthogonal conjugation.",
+     "solution": "Write $x=\\sum c_iv_i$ with $\\sum c_i^2=\\|x\\|^2$. Then $Ax=\\sum\\sigma_ic_iu_i$, so $\\|Ax\\|^2=\\sum\\sigma_i^2c_i^2\\le\\sigma_1^2\\|x\\|^2$, with equality at $x=v_1$; hence $\\|A\\|_2=\\sigma_1$. Also $\\|A\\|_F^2=\\operatorname{tr}(A^TA)=\\operatorname{tr}(V\\Sigma^T\\Sigma V^T)=\\sum\\sigma_i^2$ (writing $\\Sigma^T\\Sigma$, since a rectangular $\\Sigma$ cannot be squared), since trace is unchanged by orthogonal conjugation.",
      "sourceRefs": [
       {
        "source": "golub-van-loan-matrix-computations",
@@ -2209,7 +2223,7 @@
     "spectral-theorem",
     "least-squares-and-projections"
    ],
-   "entry": "A bowl shape has a single lowest point, and near any smooth minimum a function looks like a bowl. Positive definite matrices are the algebra of bowls: they turn a vector into a positive energy value, zero only at the origin. That one property guarantees unique minimizers in optimization, valid covariance matrices in statistics (the tables of variances and covariances of random quantities), stable equilibria in physics, and factorizations that never break down in exact arithmetic, with clear warning signs when data is nearly degenerate. This unit connects the energy viewpoint, eigenvalues, elimination pivots (the diagonal entries that appear when a matrix is reduced to triangular form), and the Cholesky factorization (writing the matrix as a triangular factor times its transpose), and shows how indefinite forms, shaped like saddles, behave differently.",
+   "entry": "A bowl shape has a single lowest point, and near a nondegenerate smooth minimum — one where the Hessian is positive definite — a function looks locally like a bowl; flatter minima exist (for example $x^4$ at $0$, whose Hessian vanishes), and those need finer analysis. Positive definite matrices are the algebra of bowls: they turn a vector into a positive energy value, zero only at the origin. That one property guarantees unique minimizers in optimization, valid covariance matrices in statistics (the tables of variances and covariances of random quantities), stable equilibria in physics, and factorizations that never break down in exact arithmetic, with clear warning signs when data is nearly degenerate. This unit connects the energy viewpoint, eigenvalues, elimination pivots (the diagonal entries that appear when a matrix is reduced to triangular form), and the Cholesky factorization (writing the matrix as a triangular factor times its transpose), and shows how indefinite forms, shaped like saddles, behave differently.",
    "objectives": [
     "Test positive definiteness by eigenvalues, pivots, minors, and Cholesky",
     "Write and analyze quadratic forms, including completing the square",
@@ -2319,7 +2333,7 @@
     {
      "type": "theorem",
      "title": "Positive definiteness and strict convexity",
-     "text": "For symmetric $A$, the quadratic $f(x)=x^TAx-2b^Tx$ satisfies $f(tx+(1-t)y)=tf(x)+(1-t)f(y)-t(1-t)(x-y)^TA(x-y)$ for $0<t<1$. So when $A$ is positive definite and $x\\ne y$, the subtracted term is positive and $f$ is strictly convex: its graph lies strictly below every chord, it has at most one minimizer, and completing the square shows the minimizer $A^{-1}b$ exists, so it is unique. Positive semidefinite $A$ gives convexity without strictness, matching the flat valley direction. Strict convexity alone does not guarantee a minimizer for a general function — $e^x$ is strictly convex with positive second derivative everywhere and has none — which is why the quadratic case uses completing the square, not convexity alone, for existence.",
+     "text": "For symmetric $A$, the quadratic $f(x)=x^TAx-2b^Tx$ satisfies $f(tx+(1-t)y)=tf(x)+(1-t)f(y)-t(1-t)(x-y)^TA(x-y)$ for $0<t<1$. So when $A$ is positive definite and $x\\ne y$, the subtracted term is positive and $f$ is strictly convex: its graph lies strictly below every chord, it has at most one minimizer, and completing the square shows the minimizer $A^{-1}b$ exists, so it is unique. If $A$ is positive semidefinite but singular, $f$ is convex but not strictly: along null directions of $A$ the quadratic term is flat, and whether a minimizer exists depends on the linear term — minimizers exist exactly when $b\\in\\operatorname{range}(A)$, in which case they form a flat valley (a coset of the null space); if $b\\notin\\operatorname{range}(A)$, $f$ is unbounded below along a null direction. Strict convexity alone does not guarantee a minimizer for a general function — $e^x$ is strictly convex with positive second derivative everywhere and has none — which is why the quadratic case uses completing the square, not convexity alone, for existence.",
      "proof": "Expand both sides using symmetry of $A$: the linear terms $-2b^Tx$ agree exactly, and for the quadratic part $q(x)=x^TAx$ one checks $q(tx+(1-t)y)=tq(x)+(1-t)q(y)-t(1-t)q(x-y)$ by collecting the coefficients of $x^TAx$, $y^TAy$, and $x^TAy$. Positive definiteness makes $q(x-y)>0$ when $x\\ne y$.",
      "sourceRefs": [
       {
@@ -2339,7 +2353,7 @@
     {
      "type": "counterexample",
      "title": "A saddle from an indefinite form",
-     "text": "For $A=\\begin{bmatrix}1&2\\\\2&1\\end{bmatrix}$, eigenvalues are $3$ and $-1$, and $q(x,y)=x^2+4xy+y^2$. Along $(1,1)$, $q=6>0$; along $(1,-1)$, $q=-2<0$. Level sets are hyperbolas and the origin is a saddle of $q$, not a minimum, even though both diagonal entries are positive.",
+     "text": "For $A=\\begin{bmatrix}1&2\\\\2&1\\end{bmatrix}$, eigenvalues are $3$ and $-1$, and $q(x,y)=x^2+4xy+y^2$. Along $(1,1)$, $q=6>0$; along $(1,-1)$, $q=-2<0$. Nonzero level sets are hyperbolas, the zero level set is the degenerate conic given by the two intersecting lines $x=(-2\\pm\\sqrt3)y$, and the origin is a saddle of $q$, not a minimum, even though both diagonal entries are positive.",
      "sourceRefs": [
       {
        "source": "strang-introduction-to-linear-algebra",
@@ -2401,7 +2415,7 @@
     },
     {
      "type": "para",
-     "text": "Gram matrices $A^TA$ are always positive semidefinite, and definite exactly when $A$ has independent columns. Least-squares normal equations are always solvable, as the least-squares unit proved; independent columns are what make the solution unique, because then $A^TA$ is invertible. Covariance matrices are semidefinite for the same reason. In optimization, the Hessian of a function — its matrix of second partial derivatives — being positive definite at a critical point (where the gradient vanishes) certifies a strict local minimum — the critical-point hypothesis is essential, since $f(x)=x^2$ at $x=1$ has positive second derivative but no minimum there, and $e^x$ has positive second derivative everywhere with no minimizer at all — and where the gradient is nonzero it makes the Newton direction, the step $d$ solving $Hd=-\\nabla f$ for Hessian $H$, a descent direction; Cholesky solves such systems at about half the cost of general LU.",
+     "text": "Gram matrices $A^TA$ are always positive semidefinite, and definite exactly when $A$ has independent columns. Least-squares normal equations are always solvable, as the least-squares unit proved; independent columns are what make the solution unique, because then $A^TA$ is invertible. Covariance matrices are semidefinite for the same reason. In optimization, the Hessian of a twice-differentiable function (for instance $C^2$ in a neighborhood) — its matrix of second partial derivatives — being positive definite at a critical point (where the gradient vanishes) certifies a strict local minimum; mere existence of second partial derivatives at the point does not suffice — the critical-point hypothesis is essential, since $f(x)=x^2$ at $x=1$ has positive second derivative but no minimum there, and $e^x$ has positive second derivative everywhere with no minimizer at all — and where the gradient is nonzero it makes the Newton direction, the step $d$ solving $Hd=-\\nabla f$ for Hessian $H$, a descent direction; Cholesky solves such systems at about half the cost of general LU.",
      "sourceRefs": [
       {
        "source": "golub-van-loan-matrix-computations",
@@ -2424,7 +2438,7 @@
      "items": [
       "Definiteness is a statement about every direction, checked by eigenvalues, minors, pivots, or Cholesky.",
       "Quadratic forms diagonalize in an orthonormal eigenbasis: $q=\\sum\\lambda_i y_i^2$.",
-      "For a quadratic, a positive definite (constant) Hessian (second-derivative matrix) means a strictly convex bowl with a unique global minimizer and stable solves; for a general function, a positive definite Hessian at a critical point gives only a strict local minimum."
+      "For a quadratic, a positive definite (constant) Hessian (second-derivative matrix) means a strictly convex bowl with a unique global minimizer. Positive definiteness does not by itself make solves well conditioned — $\\operatorname{diag}(1,10^{-16})$ is positive definite yet extremely ill-conditioned; algorithmic (backward) stability and sensitivity to input error are separate questions. for a general twice-differentiable function, a positive definite Hessian at a critical point gives only a strict local minimum."
      ]
     }
    ],
@@ -2530,7 +2544,7 @@
      ]
     },
     {
-     "front": "Positive definite Hessian at a critical point implies?",
+     "front": "For a twice-differentiable function, a positive definite Hessian at a critical point implies?",
      "back": "A strict local minimum (the Hessian is the matrix of second partial derivatives); for a quadratic, the unique global minimum.",
      "sourceRefs": [
       {
@@ -2871,7 +2885,7 @@
     {
      "type": "example",
      "title": "A functional and its representing vector",
-     "text": "The functional $\\varphi(x,y)=3x-y$ satisfies $\\varphi(2,3)=3$. With the standard inner product it is represented by $a=(3,-1)$ since $\\varphi(x)=a^Tx$. Change the inner product and the representing vector changes, while $\\varphi$ itself, a measurement rule, does not. This is the practical content of distinguishing $V$ from $V^*$.",
+     "text": "The functional $\\varphi(x,y)=3x-y$ satisfies $\\varphi(2,3)=3$. With the standard inner product it is represented by $a=(3,-1)$ since $\\varphi(x)=a^Tx$. Changing the inner product can change the representing vector (it need not for every change), while $\\varphi$ itself, a measurement rule, does not. This is the practical content of distinguishing $V$ from $V^*$.",
      "sourceRefs": [
       {
        "source": "axler-linear-algebra-done-right",
@@ -2887,21 +2901,22 @@
     {
      "type": "definition",
      "title": "Tensor product and tensor types",
-     "text": "The tensor product $V\\otimes W$ is spanned by symbols $v\\otimes w$ subject to bilinearity: $(v_1+v_2)\\otimes w=v_1\\otimes w+v_2\\otimes w$, and similarly in the second slot, with scalars moving freely across $\\otimes$. A tensor of type $(r,s)$ lives in $V^{\\otimes r}\\otimes (V^*)^{\\otimes s}$ and can be viewed as a multilinear machine eating $r$ functionals and $s$ vectors and returning a number. A linear operator is type $(1,1)$; a bilinear form is type $(0,2)$; a vector is type $(1,0)$ and a functional is type $(0,1)$; an outer product $u\\otimes w$ of two vectors is type $(2,0)$. One numerical array can represent a $(2,0)$, $(1,1)$, or $(0,2)$ tensor — what distinguishes them is the transformation law of each slot under change of basis, not the entries.",
+     "text": "The tensor product $V\\otimes W$ is spanned by symbols $v\\otimes w$ subject to bilinearity: $(v_1+v_2)\\otimes w=v_1\\otimes w+v_2\\otimes w$, and similarly in the second slot, with scalars moving freely across $\\otimes$. A tensor of type $(r,s)$ lives in $V^{\\otimes r}\\otimes (V^*)^{\\otimes s}$ and can be viewed as a multilinear machine eating $r$ functionals and $s$ vectors and returning a number. In finite dimensions a linear operator is type $(1,1)$, identified with an element of $V\\otimes V^*$ (in infinite dimensions algebraic tensors in $V\\otimes V^*$ give only finite-rank operators, so the identity, for instance, is not among them); a bilinear form is type $(0,2)$; a vector is type $(1,0)$ and a functional is type $(0,1)$; an outer product $u\\otimes w$ of two vectors is type $(2,0)$. One numerical array can represent a $(2,0)$, $(1,1)$, or $(0,2)$ tensor — what distinguishes them is the transformation law of each slot under change of basis, not the entries.",
      "sourceRefs": [
       {
        "source": "axler-linear-algebra-done-right",
        "locator": "ch. 9, §9D"
       },
       {
-       "synthesis": "Standard tensor type conventions, preview level"
+       "source": "lee-smooth-manifolds",
+       "locator": "ch. 12, tensors (tensor product, variance, and contraction)"
       }
      ]
     },
     {
      "type": "example",
-     "title": "Outer products are rank-one tensors",
-     "text": "For $u=(1,2)$ and $w=(3,-1)$, the tensor $u\\otimes w$ has type $(2,0)$, since both factors are vectors. In the standard basis its components form the matrix $uw^T=\\begin{bmatrix}3&-1\\\\6&-2\\end{bmatrix}$, which has rank one and determinant $0$. Reading that matrix as a linear operator — a $(1,1)$ tensor — additionally uses the standard inner product to identify the second vector slot with the functional $w^T$; that identification is extra structure, not part of the $(2,0)$ tensor itself. A general tensor is a sum of such rank-one pieces; the fewest pieces needed is its tensor rank. Already for matrices this is ordinary rank, but for three-way arrays tensor rank is subtler and generally hard to compute.",
+     "title": "Nonzero outer products are rank-one tensors",
+     "text": "For $u=(1,2)$ and $w=(3,-1)$, the tensor $u\\otimes w$ has type $(2,0)$, since both factors are vectors. In the standard basis its components form the matrix $uw^T=\\begin{bmatrix}3&-1\\\\6&-2\\end{bmatrix}$, which has rank one (both factors are nonzero; a zero factor would give rank zero) and determinant $0$. Reading that matrix as a linear operator — a $(1,1)$ tensor — additionally uses the standard inner product to identify the second vector slot with the functional $w^T$; that identification is extra structure, not part of the $(2,0)$ tensor itself. A general tensor is a sum of such rank-one pieces; the fewest pieces needed is its tensor rank. Already for matrices this is ordinary rank; for three-way arrays tensor rank is a subtler notion, beyond this preview.",
      "sourceRefs": [
       {
        "synthesis": "Original numeric example of an outer product"
@@ -2939,7 +2954,8 @@
      "text": "Contraction pairs one vector slot with one functional slot and sums, reducing type $(r,s)$ to $(r-1,s-1)$; the trace of a linear operator — a matrix in a chosen basis — is the contraction of its $(1,1)$ tensor, which is why trace is basis-independent. In data science, multi-way arrays, attention score tables, and covariance-like objects are manipulated with the same slot discipline even when no basis change is intended.",
      "sourceRefs": [
       {
-       "synthesis": "Synthesis of contraction and trace at preview level"
+       "source": "lee-smooth-manifolds",
+       "locator": "ch. 12, tensors (tensor product, variance, and contraction)"
       }
      ]
     },
@@ -2990,8 +3006,8 @@
      ]
     },
     {
-     "front": "Why is $V\\cong V^{**}$ canonical but $V\\cong V^*$ not?",
-     "back": "Evaluation needs no choices; identifying vectors with functionals needs an inner product or basis.",
+     "front": "In finite dimensions, why is $V\\cong V^{**}$ canonical but $V\\cong V^*$ not?",
+     "back": "Evaluation needs no choices and is always injective; it is an isomorphism in finite dimensions, but need not be surjective in infinite dimensions. Identifying vectors with functionals needs an inner product or basis.",
      "sourceRefs": [
       {
        "source": "axler-linear-algebra-done-right",
@@ -3013,7 +3029,8 @@
      "back": "Type $(0,2)$: it eats two vectors and returns a number, linearly in each.",
      "sourceRefs": [
       {
-       "synthesis": "Tensor type conventions"
+       "source": "lee-smooth-manifolds",
+       "locator": "ch. 12, tensors (tensor product, variance, and contraction)"
       }
      ]
     },
@@ -3022,7 +3039,8 @@
      "back": "Pairing one vector slot with one functional slot and summing, as trace does for matrices.",
      "sourceRefs": [
       {
-       "synthesis": "Contraction at preview level"
+       "source": "lee-smooth-manifolds",
+       "locator": "ch. 12, tensors (tensor product, variance, and contraction)"
       }
      ]
     }
@@ -3088,7 +3106,7 @@
       "zero"
      ],
      "answer": 2,
-     "explanation": "Outer products are rank-one tensors.",
+     "explanation": "An outer product of two nonzero vectors is a rank-one tensor (a zero factor would give rank zero).",
      "sourceRefs": [
       {
        "synthesis": "Outer product rank"
@@ -3136,7 +3154,7 @@
       "the chosen inner product"
      ],
      "answer": 3,
-     "explanation": "The functional is fixed, but which vector represents it through an inner product changes when the inner product changes.",
+     "explanation": "The functional is fixed, but which vector represents it through an inner product depends on that inner product and may change when it changes.",
      "sourceRefs": [
       {
        "source": "axler-linear-algebra-done-right",
@@ -3170,7 +3188,7 @@
       "Linearity noted",
       "Dimension count finishes finite case"
      ],
-     "solution": "If $v\\ne0$, extend $\\{v\\}$ to a basis and let $\\varphi$ be the coordinate functional with $\\varphi(v)=1$; then evaluation at $v$ is a nonzero functional on $V^*$, so the map has trivial kernel and is injective. In finite dimensions $\\dim V=\\dim V^*=\\dim V^{**}$, so an injective linear map between equal finite dimensions is an isomorphism.",
+     "solution": "If $v\\ne0$, extend $\\{v\\}$ to a basis — in finite dimensions by the extension process of the basis unit; for a general vector space this step uses the basis-extension theorem, whose proof requires Zorn's lemma and is taken here as a stated assumption — and let $\\varphi$ be the coordinate functional with $\\varphi(v)=1$; then evaluation at $v$ is a nonzero functional on $V^*$, so the map has trivial kernel and is injective. In finite dimensions $\\dim V=\\dim V^*=\\dim V^{**}$, so an injective linear map between equal finite dimensions is an isomorphism.",
      "sourceRefs": [
       {
        "source": "axler-linear-algebra-done-right",
@@ -3502,7 +3520,7 @@
      ]
     },
     {
-     "q": "Unpivoted LU fails but the matrix is invertible when:",
+     "q": "For an invertible square matrix, unpivoted LU fails when:",
      "options": [
       "the matrix is symmetric with positive diagonal",
       "a leading principal minor is zero",
@@ -3525,13 +3543,13 @@
     {
      "q": "For rank-deficient least squares, the safest default is:",
      "options": [
-      "Cholesky of $A$ itself",
-      "normal equations",
-      "SVD with truncation",
-      "unpivoted LU"
+      "Cholesky factorization of $A$ itself",
+      "normal equations formed directly",
+      "SVD pseudoinverse solution",
+      "unpivoted LU factorization alone"
      ],
      "answer": 2,
-     "explanation": "SVD exposes tiny singular values and gives minimum-norm style solutions.",
+     "explanation": "The SVD pseudoinverse — inverting the nonzero singular values and treating only the genuinely zero ones as zero — gives the minimum-norm least-squares solution and exposes the rank. Deliberately discarding small but nonzero singular values (truncated SVD) is a further regularization choice with a threshold to justify, not the same default.",
      "sourceRefs": [
       {
        "source": "golub-van-loan-matrix-computations",
@@ -3664,10 +3682,10 @@
      "rubric": [
       "Same matrices across methods where applicable",
       "Residuals reported alongside timings",
-      "Cubic scaling commented on",
+      "Cubic scaling ratios computed from the timings and commented on",
       "Definite construction correct"
      ],
-     "solution": "Timings vary by machine, and doubling the size should multiply dense factorization time by roughly eight (cubic scaling). Report two different quantities, not one blurred \"residual\": for a backward stable solve the scaled residual $\\|b-A\\hat x\\|/(\\|A\\|\\|\\hat x\\|)$ stays near machine precision whatever the condition number $\\kappa(A)$ is, while the relative solution error $\\|\\hat x-x\\|/\\|x\\|$ is what can grow like $\\kappa(A)$ times machine precision. If the residual is instead scaled by $\\|b\\|$, the bound $\\|\\hat x-x\\|/\\|x\\|\\le\\kappa(A)\\,\\|b-A\\hat x\\|/\\|b\\|$ is only a worst case. So a tiny residual does not by itself certify an accurate solution on an ill-conditioned matrix. Cholesky should beat general LU on the definite matrix, and SVD should be slowest while returning the most information.",
+     "solution": "Example code:\n```python\nimport time, numpy as np\nfrom scipy.linalg import cho_factor, cho_solve, svd\nrng = np.random.default_rng(0)\nfor n in (200, 400, 800):\n    A = rng.standard_normal((n, n)); x = rng.standard_normal(n); b = A @ x\n    S = A @ A.T + n*np.eye(n); bS = S @ x  # positive definite\n    jobs = [('solve', lambda: np.linalg.solve(A, b), A, b),\n            ('cholesky', lambda: cho_solve(cho_factor(S), bS), S, bS),\n            ('qr-lstsq', lambda: np.linalg.lstsq(A, b, rcond=None)[0], A, b)]\n    for name, fn, M, rhs in jobs:\n        t0 = time.perf_counter(); xh = fn(); dt = time.perf_counter() - t0\n        print(n, name, round(dt, 3), np.linalg.norm(rhs - M@xh)/(np.linalg.norm(M)*np.linalg.norm(xh)))\n    t0 = time.perf_counter(); U, s, Vt = svd(A); dt = time.perf_counter() - t0\n    print(n, 'svd', round(dt, 3), np.linalg.norm(U@np.diag(s)@Vt - A)/np.linalg.norm(A))\n```\n(Repeat each timing and take the minimum or median for stabler ratios.) One example run gave, in seconds (solve / Cholesky / QR-lstsq / SVD): $n=200$: $0.003/0.002/0.020/0.071$; $n=400$: $0.072/0.021/0.274/0.711$; $n=800$: $0.386/0.277/2.119/3.671$, with scaled residuals between about $5\\times10^{-17}$ and $5\\times10^{-15}$ throughout. Absolute times and the small-size ratios vary substantially with hardware, BLAS threading, and warm-up; the robust pattern is the ordering (Cholesky fastest on the definite problem, SVD slowest and most informative) and growth approaching the cubic factor of about eight per doubling at larger sizes. Report two different quantities, not one blurred \"residual\": for a backward stable solve the scaled residual $\\|b-A\\hat x\\|/(\\|A\\|\\|\\hat x\\|)$ stays near machine precision whatever the condition number $\\kappa(A)$ is, while the relative solution error $\\|\\hat x-x\\|/\\|x\\|$ is what can grow like $\\kappa(A)$ times machine precision. If the residual is instead scaled by $\\|b\\|$, the bound $\\|\\hat x-x\\|/\\|x\\|\\le\\kappa(A)\\,\\|b-A\\hat x\\|/\\|b\\|$ is only a worst case. So a tiny residual does not by itself certify an accurate solution on an ill-conditioned matrix. Cholesky should beat general LU on the definite matrix, and SVD should be slowest while returning the most information.",
      "sourceRefs": [
       {
        "synthesis": "Original benchmarking exercise; cost model from Golub-Van Loan"
@@ -3713,7 +3731,7 @@
     "least-squares-and-projections",
     "positive-definite-matrices-and-quadratic-forms"
    ],
-   "entry": "A dataset is a matrix: rows are examples, columns are features. Almost every classical machine-learning method is linear algebra applied to that matrix. Regression projects labels onto feature space, principal component analysis finds the directions where data varies most, embeddings place words or users in a geometry where dot products mean similarity, and neural networks stack matrix multiplications with simple nonlinearities. This capstone unit ties the section together, showing how projections, spectra, and singular values become algorithms, and where conditioning, scaling, and careful validation decide whether those algorithms actually work on real, messy data rather than only on textbook examples.",
+   "entry": "A dataset is a matrix: rows are examples, columns are features. Almost every classical machine-learning method is linear algebra applied to that matrix. Regression projects the label vector onto the column space of the data matrix (a subspace of $\\mathbb{R}^n$, the space of label vectors, not the feature-coordinate space $\\mathbb{R}^d$), principal component analysis finds the directions where data varies most, embeddings place words or users in a geometry where dot products mean similarity, and neural networks stack matrix multiplications with simple nonlinearities. This capstone unit ties the section together, showing how projections, spectra, and singular values become algorithms, and where conditioning, scaling, and careful validation decide whether those algorithms actually work on real, messy data rather than only on textbook examples.",
    "objectives": [
     "Formulate regression, PCA, and embedding similarity in matrix terms",
     "Compute PCA from SVD and interpret variance explained",
@@ -3727,7 +3745,7 @@
     },
     {
      "type": "para",
-     "text": "Let $X$ be an $n\\times d$ data matrix with examples as rows. A linear model predicts $Xw$; least squares projects the label vector onto the column space of $X$. Centering columns makes the covariance matrix proportional to $X^TX$, whose eigenvectors are principal component directions and whose eigenvalues are variances along them. The SVD of centered $X$ gives both at once.",
+     "text": "Let $X$ be an $n\\times d$ data matrix with examples as rows. A linear model predicts $Xw$; least squares projects the label vector onto the column space of $X$. After centering columns (and with $n\\ge2$ examples), the sample covariance matrix is $X^TX/(n-1)$: its eigenvectors are principal component directions, and its eigenvalues — the eigenvalues of $X^TX$ divided by $n-1$ — are the sample variances along them. The SVD of centered $X$ gives both at once.",
      "sourceRefs": [
       {
        "source": "strang-introduction-to-linear-algebra",
@@ -3742,7 +3760,7 @@
     {
      "type": "definition",
      "title": "Principal components and variance explained",
-     "text": "For centered $X$ with SVD $X=U\\Sigma V^T$, columns of $V$ are principal component directions, scores are $XV=U\\Sigma$, and variance along component $i$ is $\\sigma_i^2/(n-1)$. The fraction of variance explained by the top $k$ components is $\\sum_{i\\le k}\\sigma_i^2/\\sum_i\\sigma_i^2$.",
+     "text": "For centered $X$ with SVD $X=U\\Sigma V^T$, columns of $V$ are principal component directions, scores are $XV=U\\Sigma$, and variance along component $i$ is $\\sigma_i^2/(n-1)$ (this sample-variance formula requires $n\\ge2$). The fraction of variance explained by the top $k$ components is $\\sum_{i\\le k}\\sigma_i^2/\\sum_i\\sigma_i^2$, which requires nonzero total centered variance: for constant data the centered matrix is zero and the ratio is the undefined $0/0$, so explained variance is not defined there.",
      "sourceRefs": [
       {
        "source": "strang-introduction-to-linear-algebra",
@@ -3799,19 +3817,19 @@
     {
      "type": "warning",
      "title": "Common error",
-     "text": "Feature scaling changes the geometry. PCA and ridge penalize directions according to raw units, so a feature measured in millimetres dominates one measured in kilometres for no substantive reason. Standardize deliberately, and remember that centering is required for PCA variance interpretation."
+     "text": "Feature scaling changes the geometry. PCA and ridge penalize directions according to raw units, so a feature whose numerical spread is large merely because of its units (say millimetres rather than kilometres) can dominate one whose spread is numerically small, for no substantive reason; what matters is the observed numerical spread, not the unit name alone. Standardize deliberately, and remember that centering is required for PCA variance interpretation."
     },
     {
      "type": "counterexample",
      "title": "Perfect fit can mean pure memorization",
-     "text": "With $n$ examples and $d\\ge n$ generic features, $Xw=y$ usually has exact solutions, including for random labels. Zero training error then certifies nothing about generalization; rank, regularization, and held-out evaluation, not residual size alone, decide whether a model learned structure.",
+     "text": "With $n$ examples and $d\\ge n$ generic features, $X$ has full row rank $n$, so its column space is all of $\\mathbb{R}^n$ (rank-nullity applied to $X^T$, or directly: $n$ independent columns of $X$ already span $\\mathbb{R}^n$); hence $Xw=y$ has exact solutions for every $y$, including random labels and including the square invertible case $d=n$. Zero training error then certifies nothing about generalization; rank, regularization, and held-out evaluation, not residual size alone, decide whether a model learned structure.",
      "sourceRefs": [
       {
        "source": "bishop-pattern-recognition-and-machine-learning",
        "locator": "ch. 3, §3.2"
       },
       {
-       "synthesis": "Overparameterized interpolation as a cautionary example"
+       "synthesis": "Derivation in the text: full row rank makes the column space all of R^n, so Xw=y is always solvable; generalization caution per Bishop §3.2"
       }
      ]
     },
@@ -3852,6 +3870,10 @@
       },
       {
        "synthesis": "Synthesis connecting embeddings and attention to dot-product geometry; attention itself postdates the cited sources"
+      },
+      {
+       "source": "vaswani-attention-is-all-you-need",
+       "locator": "§3.2, scaled dot-product attention"
       }
      ]
     },
@@ -3887,7 +3909,7 @@
     },
     {
      "front": "Variance explained by top $k$ components?",
-     "back": "$\\sum_{i\\le k}\\sigma_i^2/\\sum_i\\sigma_i^2$ using singular values of centered $X$.",
+     "back": "$\\sum_{i\\le k}\\sigma_i^2/\\sum_i\\sigma_i^2$ using singular values of centered $X$ with $n\\ge2$ examples and nonzero total centered variance (constant data gives $0/0$: undefined).",
      "sourceRefs": [
       {
        "source": "strang-introduction-to-linear-algebra",
@@ -3920,7 +3942,7 @@
     },
     {
      "front": "Cosine similarity of $u$ and $v$?",
-     "back": "$u^Tv/(\\|u\\|\\|v\\|)$, the cosine of the angle between embedding vectors.",
+     "back": "For nonzero $u$ and $v$: $u^Tv/(\\|u\\|\\|v\\|)$, the cosine of the angle between embedding vectors (undefined if either vector is zero).",
      "sourceRefs": [
       {
        "synthesis": "Cosine similarity as normalized dot product, applied to embeddings"
@@ -3929,7 +3951,7 @@
     },
     {
      "front": "Why center before PCA?",
-     "back": "So covariance measures variation around the mean; otherwise the first component chases the mean offset.",
+     "back": "So covariance measures variation around the mean; without centering, the first component can be pulled toward the mean offset instead of describing variation.",
      "sourceRefs": [
       {
        "source": "strang-introduction-to-linear-algebra",
@@ -4016,7 +4038,7 @@
      ]
     },
     {
-     "q": "Cosine similarity is unchanged when a vector is:",
+     "q": "For nonzero vectors, cosine similarity is unchanged when one vector is:",
      "options": [
       "negated, reversing its direction entirely",
       "scaled by a positive constant",
@@ -4040,14 +4062,14 @@
       "fit labels exactly, even random ones"
      ],
      "answer": 3,
-     "explanation": "More unknowns than equations generically allows exact interpolation.",
+     "explanation": "With $d\\ge n$ and generic $X$ of full row rank, the column space is all of $\\mathbb{R}^n$, so $Xw=y$ is solvable for every label vector $y$ — exact interpolation, including the square invertible case $d=n$.",
      "sourceRefs": [
       {
        "source": "bishop-pattern-recognition-and-machine-learning",
        "locator": "ch. 3, §3.2"
       },
       {
-       "synthesis": "Overparameterized interpolation"
+       "synthesis": "Derivation: generic full row rank gives column space R^n, hence exact interpolation (see the unit text)"
       }
      ]
     },
@@ -4064,6 +4086,10 @@
      "sourceRefs": [
       {
        "synthesis": "Attention scores as scaled dot products; synthesis connecting transformers to the dot-product geometry of this section"
+      },
+      {
+       "source": "vaswani-attention-is-all-you-need",
+       "locator": "§3.2, scaled dot-product attention"
       }
      ]
     },
@@ -4092,14 +4118,14 @@
    "practice": [
     {
      "kind": "computation",
-     "prompt": "For centered points $(3,0),(0,2),(-3,0),(0,-2)$, compute covariance, principal components, variance shares, and rank-one reconstruction error.",
+     "prompt": "For centered points $(3,0),(0,2),(-3,0),(0,-2)$, compute covariance, principal components, variance shares, and squared Frobenius rank-one reconstruction error.",
      "rubric": [
       "Covariance matrix correct",
       "Components along coordinate axes",
       "Shares $9/13$ and $4/13$",
       "Squared error equals discarded $\\sigma_2^2=8$"
      ],
-     "solution": "Rows form $X$ with $X^TX=\\operatorname{diag}(18,8)$, so covariance with $1/(n-1)=1/3$ scaling is $\\operatorname{diag}(6,8/3)$. Principal components are the coordinate axes, singular values $\\sqrt{18}=3\\sqrt2$ and $\\sqrt8=2\\sqrt2$, variance shares $18/26=9/13$ and $8/26=4/13$. Rank-one reconstruction keeps the $x$-coordinates and has squared Frobenius error $\\sigma_2^2=8$.",
+     "solution": "Rows form $X$ with $X^TX=\\operatorname{diag}(18,8)$, so covariance with $1/(n-1)=1/3$ scaling is $\\operatorname{diag}(6,8/3)$. Principal components are the coordinate axes, singular values $\\sqrt{18}=3\\sqrt2$ and $\\sqrt8=2\\sqrt2$, variance shares $18/26=9/13$ and $8/26=4/13$. Rank-one reconstruction keeps the $x$-coordinates and has squared Frobenius error $\\sigma_2^2=8$ (so the Frobenius error itself is $2\\sqrt2$).",
      "sourceRefs": [
       {
        "source": "strang-introduction-to-linear-algebra",
