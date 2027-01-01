@@ -35,27 +35,39 @@ node scripts/geography-sync-content.mjs [--from <dir>]
 ```
 
 merges split section files by slug, validates with the gates,
-copies into `src/lib/geography/content/`, and regenerates the
-registry index. On any gate error nothing is written and the
-previous registry (fixture until first sync) stays live.
-Counts, plans (Normal = all units, Accelerated = subset),
-hours, and navigation derive from the registry at render.
+copies into `public/geography-content/` (static assets, loaded
+server-side via the Workers ASSETS binding through
+`src/lib/content-store.ts` — never imported, Worker bundle
+limit; Physics PR #206 / Biology PR #215 pattern), and
+regenerates the metadata registry + content pin
+(`src/lib/geography/meta.ts`, via
+`scripts/generate-geography-registry.mjs`). On any gate error
+nothing is written and the previous corpus stays live. The raw
+corpus is never served publicly (`run_worker_first` +
+middleware + `/geography-content/[...path]` 404 it). Counts,
+plans (Normal = all units, Accelerated = subset), hours, and
+navigation derive from the metadata registry at render; full
+units load per section in `src/lib/geography/unit-data.ts`.
 
 Gates (`node scripts/geography-gates.mjs --self-test`, also in
 `tests/geography.spec.ts`): schema/counts, citation coverage and
 resolution, entry readability budgets, quiz longest-answer and
 answer-position cueing, example-geography balance, map manifest
 + license allowlist + highlight resolution, lecture fingerprint
-freshness, and absence gates (review-status disclosure, banned
-boundary dataset, main-nav entry). Every gate is mutation-proven
+freshness, content-pin verification, and absence gates
+(review-status disclosure, banned boundary dataset, main-nav
+entry, no corpus JSON under `src/lib/geography`). Every gate is mutation-proven
 by the self-test.
 
 ## Maps
 
 Static SVG only — no tiles, no keys, no paid providers.
 Basemap: Natural Earth 110m Admin 0 Countries (public domain),
-simplified into `src/lib/geography/basemap.json` by
-`scripts/geography-build-basemap.mjs`. The renderer implements
+simplified into the `basemap` key of
+`public/geography-content/map-data.json` (the externalized map
+pool object, with the contested overlay + region
+aliases/points; loaded server-side and passed to MapFigure as
+props) by `scripts/geography-build-basemap.mjs`. The renderer implements
 the projection named in each spec — Equal Earth (incl. 10°E and
 Pacific 180° centres), Natural Earth, regional Albers equal-area
 conic (parallels/central meridian derived from the highlighted
@@ -66,7 +78,7 @@ projection side by side. Each map spec carries data source,
 license, attribution, projection, normalization, class breaks,
 and the claim it supports; highlight regions and pointMarkers
 resolve against basemap country/continent/subregion names (plus
-`region-aliases.json` and `region-points.json` for small states
+the `aliases`/`points` keys of `map-data.json` for small states
 absent from 110m polygons) — an unresolvable name fails the
 gates and throws at render, never silently drops. displayNames
 / highlightDisplayNames supply reader-facing labels over the
@@ -84,7 +96,7 @@ Earth de facto depiction (public domain, dataset version not
 recorded; identity pinned by sha256 in the spec), no United
 Nations map geometry is used and no United Nations
 presentation is claimed. The overlay registry
-`src/lib/geography/contested.json` adds dashed outline +
+the `contested` key of `map-data.json` adds dashed outline +
 hatching on contested-status polygons (Western Sahara,
 Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo);
 Somaliland/Northern Cyprus highlights follow Somalia/Cyprus,
