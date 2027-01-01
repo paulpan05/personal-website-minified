@@ -1,6 +1,7 @@
 import type { MetadataRoute } from 'next'
 import { headers } from 'next/headers'
 import {
+  isArtHost,
   isCookingHost,
   isEtchHost,
   isMathHost,
@@ -26,7 +27,8 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     isEtchHost(host) ||
     isCookingHost(host) ||
     isMathHost(host) ||
-    isLiteratureHost(host)
+    isLiteratureHost(host) ||
+    isArtHost(host)
   )
     return []
   const { domain } = mainSiteForHost(host)

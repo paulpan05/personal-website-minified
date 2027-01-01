@@ -5,6 +5,7 @@ import { publicSurfacesForHost } from '@/lib/surfaces'
 import { SITE_OG_IMAGE } from '@/lib/site'
 import {
   isApologeticsHost,
+  isArtHost,
   isCookingHost,
   isEtchHost,
   isMathHost,
@@ -51,6 +52,7 @@ export default async function SitesHubPage() {
     isWritingHost(host) ||
     isApologeticsHost(host) ||
     isMathHost(host) ||
+    isArtHost(host) ||
     isTravelHost(host)
   ) {
     notFound()

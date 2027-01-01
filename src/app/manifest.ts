@@ -2,6 +2,7 @@ import type { MetadataRoute } from 'next'
 import { headers } from 'next/headers'
 import {
   isApologeticsHost,
+  isArtHost,
   isCookingHost,
   isEtchHost,
   isStudyHost,
@@ -25,7 +26,9 @@ export default async function manifest(): Promise<MetadataRoute.Manifest> {
         ? 'Etch'
         : isApologeticsHost(host)
           ? 'Apologetics'
-          : isStudyHost(host)
+            : isArtHost(host)
+              ? 'Art'
+              : isStudyHost(host)
             ? 'Study Hub'
             : isTravelHost(host)
               ? 'Travel'
