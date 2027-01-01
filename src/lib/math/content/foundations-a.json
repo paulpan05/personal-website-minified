@@ -1,0 +1,2805 @@
+{
+  "section": {
+    "id": "foundations",
+    "number": 1,
+    "title": "Foundations & Proof",
+    "tagline": "Logic, sets, and the craft of proof: the language every later section is written in.",
+    "overview": "This section builds the foundations of university mathematics: logic and quantifiers, sets and functions, induction, and the main proof techniques, followed by cardinality, order, the axiomatic method, mathematical writing, counterexamples, and a formal-proof capstone with Lean. The emphasis throughout is on precise statements and checkable arguments that transfer to every later topic.",
+    "normalWeeks": 6,
+    "acceleratedWeeks": 3
+  },
+  "sources": [
+    {
+      "id": "hammack-book-of-proof",
+      "title": "Book of Proof (3rd edition)",
+      "author": "Richard Hammack",
+      "kind": "open-textbook",
+      "publisher": "Virginia Commonwealth University (open edition)"
+    },
+    {
+      "id": "sundstrom-mathematical-reasoning",
+      "title": "Mathematical Reasoning: Writing and Proof (Version 2.1)",
+      "author": "Ted Sundstrom",
+      "kind": "open-textbook",
+      "publisher": "Grand Valley State University (open edition)"
+    },
+    {
+      "id": "velleman-how-to-prove-it",
+      "title": "How to Prove It: A Structured Approach (3rd edition)",
+      "author": "Daniel J. Velleman",
+      "kind": "textbook",
+      "publisher": "Cambridge University Press"
+    },
+    {
+      "id": "mit-6042j",
+      "title": "Mathematics for Computer Science (6.042J, Spring 2015 notes)",
+      "author": "Eric Lehman, F. Thomson Leighton, and Albert R. Meyer",
+      "kind": "university-course",
+      "publisher": "Massachusetts Institute of Technology"
+    }
+  ],
+  "units": [
+    {
+      "id": "logic-and-quantifiers",
+      "title": "Logic & quantifiers",
+      "minutes": 160,
+      "accelerated": true,
+      "prereqs": [],
+      "entry": "Mathematics runs on statements that are either true or false, and on careful rules for combining them. This unit teaches that grammar. You will learn what it means to say that something happens for every case, or that at least one case exists, and how those two ideas swap when you negate a claim. The payoff is immediate and practical: a vague sentence like every test passed becomes a precise claim you can prove, refute with one counterexample, or translate into code without quietly changing its meaning. Almost every later proof is built from these moves.",
+      "objectives": [
+        "Translate statements between English and symbolic form using connectives and quantifiers",
+        "Negate quantified statements correctly, including nested quantifiers",
+        "Distinguish an implication from its converse, inverse, and contrapositive",
+        "Refute a universal claim with a counterexample and support an existential claim with a witness"
+      ],
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "Statements and connectives"
+        },
+        {
+          "type": "para",
+          "text": "A statement (or proposition) is a declarative sentence with a definite truth value, true or false. Questions and commands are not statements, and neither is an open sentence such as $x>3$ until $x$ is given a value or bound by a quantifier. Connectives build new statements from old ones: negation $\\neg P$, conjunction $P\\land Q$, disjunction $P\\lor Q$, implication $P\\Rightarrow Q$, and biconditional $P\\Leftrightarrow Q$.",
+          "sourceRefs": [
+            {
+              "source": "hammack-book-of-proof",
+              "locator": "ch. 2, §2.1-2.3"
+            },
+            {
+              "source": "velleman-how-to-prove-it",
+              "locator": "ch. 1, §1.1, §1.5"
+            }
+          ]
+        },
+        {
+          "type": "definition",
+          "title": "Implication",
+          "text": "For statements $P$ and $Q$, the implication $P\\Rightarrow Q$ (read: if $P$ then $Q$) is false in exactly one case: $P$ true and $Q$ false. In the other three cases it is true. $P$ is the hypothesis and $Q$ is the conclusion.",
+          "sourceRefs": [
+            {
+              "source": "hammack-book-of-proof",
+              "locator": "ch. 2, §2.3"
+            },
+            {
+              "source": "sundstrom-mathematical-reasoning",
+              "locator": "ch. 1, §1.1; ch. 2, §2.1"
+            }
+          ]
+        },
+        {
+          "type": "diagram",
+          "kind": "table",
+          "caption": "Truth table for the main connectives. Note the single false row for implication.",
+          "data": {
+            "headers": [
+              "P",
+              "Q",
+              "not P",
+              "P and Q",
+              "P or Q",
+              "P implies Q",
+              "P iff Q"
+            ],
+            "rows": [
+              [
+                "T",
+                "T",
+                "F",
+                "T",
+                "T",
+                "T",
+                "T"
+              ],
+              [
+                "T",
+                "F",
+                "F",
+                "F",
+                "T",
+                "F",
+                "F"
+              ],
+              [
+                "F",
+                "T",
+                "T",
+                "F",
+                "T",
+                "T",
+                "F"
+              ],
+              [
+                "F",
+                "F",
+                "T",
+                "F",
+                "F",
+                "T",
+                "T"
+              ]
+            ]
+          }
+        },
+        {
+          "type": "example",
+          "title": "A vacuously true implication",
+          "text": "Consider: if $2$ is odd, then $2$ is prime. The hypothesis is false, so the implication is true regardless of the conclusion. This feels odd in everyday speech, but it is exactly what makes universal claims work: for every integer $n$, if $n$ is a multiple of $4$ then $n$ is even must stay true at $n=5$, where the hypothesis and the conclusion are both false: $5$ is not a multiple of $4$ and $5$ is not even, yet the implication at $n=5$ is true.",
+          "sourceRefs": [
+            {
+              "synthesis": "Original example illustrating vacuous truth, a standard point in the cited logic chapters."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Quantifiers"
+        },
+        {
+          "type": "definition",
+          "title": "Universal and existential quantifiers",
+          "text": "Let $P(x)$ be a predicate, a statement about $x$ that becomes true or false once $x$ is specified, and let $D$ be a domain. The universal statement $\\forall x\\in D,\\ P(x)$ says $P(x)$ holds for every $x$ in $D$. The existential statement $\\exists x\\in D,\\ P(x)$ says $P(x)$ holds for at least one $x$ in $D$.",
+          "sourceRefs": [
+            {
+              "source": "hammack-book-of-proof",
+              "locator": "ch. 2, §2.7"
+            },
+            {
+              "source": "velleman-how-to-prove-it",
+              "locator": "ch. 2, §2.1"
+            }
+          ]
+        },
+        {
+          "type": "theorem",
+          "title": "Negating quantified statements",
+          "text": "For any predicate $P(x)$ on a domain $D$: $\\neg(\\forall x\\in D,\\ P(x))$ is equivalent to $\\exists x\\in D,\\ \\neg P(x)$, and $\\neg(\\exists x\\in D,\\ P(x))$ is equivalent to $\\forall x\\in D,\\ \\neg P(x)$. In words, negation swaps for-all with there-exists and negates the inner statement.",
+          "proof": "If the universal claim fails, some element of $D$ must violate $P$, and that element witnesses the existential claim; conversely any such witness makes the universal claim false. The second equivalence is the same argument with $P$ replaced by its negation.",
+          "sourceRefs": [
+            {
+              "source": "hammack-book-of-proof",
+              "locator": "ch. 2, §2.7, §2.10"
+            },
+            {
+              "source": "velleman-how-to-prove-it",
+              "locator": "ch. 2, §2.2"
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "title": "Negating a nested claim",
+          "text": "Negate: for every real $x$ there is a real $y$ with $y>x$. Push the negation inward, swapping each quantifier: there is a real $x$ such that for every real $y$, $y\\le x$. The original is true (take $y=x+1$), so the negation is false, which matches: no real number bounds all reals above.",
+          "sourceRefs": [
+            {
+              "synthesis": "Original worked negation of a two-quantifier statement."
+            }
+          ]
+        },
+        {
+          "type": "counterexample",
+          "title": "Order of quantifiers matters",
+          "text": "The statements $\\forall x\\in\\mathbb{R}\\ \\exists y\\in\\mathbb{R},\\ y>x$ and $\\exists y\\in\\mathbb{R}\\ \\forall x\\in\\mathbb{R},\\ y>x$ differ only in quantifier order. The first is true because $y$ may depend on $x$. The second is false because one fixed $y$ would have to exceed every real, including itself. Swapping quantifiers of different types changes the claim.",
+          "sourceRefs": [
+            {
+              "source": "velleman-how-to-prove-it",
+              "locator": "ch. 2, §2.1"
+            },
+            {
+              "source": "mit-6042j",
+              "locator": "notes ch. 3, §3.6"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Converse, inverse, contrapositive"
+        },
+        {
+          "type": "para",
+          "text": "From $P\\Rightarrow Q$ one can form the converse $Q\\Rightarrow P$, the inverse $\\neg P\\Rightarrow\\neg Q$, and the contrapositive $\\neg Q\\Rightarrow\\neg P$. Only the contrapositive is logically equivalent to the original; the converse and inverse are equivalent to each other but not to the original. Checking the four truth-table rows confirms both equivalences.",
+          "sourceRefs": [
+            {
+              "source": "hammack-book-of-proof",
+              "locator": "ch. 2, §2.4, §2.6"
+            },
+            {
+              "source": "sundstrom-mathematical-reasoning",
+              "locator": "ch. 2, §2.2"
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "title": "Sorting the variants",
+          "text": "Take: if $n$ is a multiple of $6$ then $n$ is even. Converse: if $n$ is even then $n$ is a multiple of $6$, false at $n=4$. Inverse: if $n$ is not a multiple of $6$ then $n$ is not even, also false at $n=4$. Contrapositive: if $n$ is not even then $n$ is not a multiple of $6$, true, as it must be.",
+          "sourceRefs": [
+            {
+              "synthesis": "Original example separating converse, inverse, and contrapositive."
+            }
+          ]
+        },
+        {
+          "type": "warning",
+          "title": "Common error",
+          "text": "Reading \"or\" as exclusive, or \"if\" as \"if and only if\". In mathematics $P\\lor Q$ allows both to be true, and $P\\Rightarrow Q$ says nothing about what happens when $P$ is false. Many false proofs quietly assume the converse of a true implication."
+        }
+      ],
+      "cards": [
+        {
+          "front": "When is $P\\Rightarrow Q$ false?",
+          "back": "Only when $P$ is true and $Q$ is false. In all other cases the implication is true.",
+          "sourceRefs": [
+            {
+              "source": "hammack-book-of-proof",
+              "locator": "ch. 2, §2.3"
+            }
+          ]
+        },
+        {
+          "front": "Negate $\\forall x\\in D,\\ P(x)$.",
+          "back": "$\\exists x\\in D,\\ \\neg P(x)$: some element of $D$ fails $P$.",
+          "sourceRefs": [
+            {
+              "source": "hammack-book-of-proof",
+              "locator": "ch. 2, §2.10"
+            }
+          ]
+        },
+        {
+          "front": "Negate $\\exists x\\in D,\\ P(x)$.",
+          "back": "$\\forall x\\in D,\\ \\neg P(x)$: every element of $D$ fails $P$.",
+          "sourceRefs": [
+            {
+              "source": "velleman-how-to-prove-it",
+              "locator": "ch. 2, §2.2"
+            }
+          ]
+        },
+        {
+          "front": "Which variant of $P\\Rightarrow Q$ is equivalent to it?",
+          "back": "The contrapositive $\\neg Q\\Rightarrow\\neg P$. The converse and inverse are not equivalent in general.",
+          "sourceRefs": [
+            {
+              "source": "sundstrom-mathematical-reasoning",
+              "locator": "ch. 2, §2.2"
+            }
+          ]
+        },
+        {
+          "front": "How do you refute a universal statement?",
+          "back": "Give one counterexample: a single element of the domain for which the predicate fails.",
+          "sourceRefs": [
+            {
+              "source": "hammack-book-of-proof",
+              "locator": "ch. 9, §9.1"
+            }
+          ]
+        },
+        {
+          "front": "How do you prove an existential statement?",
+          "back": "Give one witness and verify the predicate holds for that witness.",
+          "sourceRefs": [
+            {
+              "source": "velleman-how-to-prove-it",
+              "locator": "ch. 2, §2.1"
+            }
+          ]
+        },
+        {
+          "front": "Why does quantifier order matter?",
+          "back": "In $\\forall x\\ \\exists y$ the choice of $y$ may depend on $x$; in $\\exists y\\ \\forall x$ one fixed $y$ must work for all $x$.",
+          "sourceRefs": [
+            {
+              "source": "mit-6042j",
+              "locator": "notes ch. 3, §3.6"
+            }
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "q": "The implication $P\\Rightarrow Q$ is false exactly when:",
+          "options": [
+            "$P$ is true and $Q$ is false",
+            "$P$ is false and $Q$ is true",
+            "$P$ is false and $Q$ is false",
+            "$P$ is true and $Q$ is true"
+          ],
+          "answer": 0,
+          "explanation": "Implication fails only when the hypothesis holds but the conclusion does not.",
+          "sourceRefs": [
+            {
+              "source": "hammack-book-of-proof",
+              "locator": "ch. 2, §2.3"
+            }
+          ]
+        },
+        {
+          "q": "The negation of: every prime larger than $2$ is odd, is:",
+          "options": [
+            "Every prime larger than $2$ is even",
+            "Some even number larger than 2 is prime",
+            "Some prime larger than $2$ is even",
+            "Some prime larger than $2$ is odd"
+          ],
+          "answer": 2,
+          "explanation": "Negation turns for-all into there-exists and negates odd to even (for an integer).",
+          "sourceRefs": [
+            {
+              "source": "hammack-book-of-proof",
+              "locator": "ch. 2, §2.10"
+            }
+          ]
+        },
+        {
+          "q": "Which statement is equivalent to: if $n$ is divisible by $9$ then $n$ is divisible by $3$?",
+          "options": [
+            "If $n$ is divisible by $3$ then $n$ is divisible by $9$",
+            "If $n$ is not divisible by $3$ then $n$ is not divisible by $9$",
+            "If $n$ is not divisible by $9$ then $n$ is not divisible by $3$",
+            "$n$ is divisible by $9$ and $n$ is divisible by $3$"
+          ],
+          "answer": 1,
+          "explanation": "That is the contrapositive, the variant equivalent to the original.",
+          "sourceRefs": [
+            {
+              "source": "sundstrom-mathematical-reasoning",
+              "locator": "ch. 2, §2.2"
+            }
+          ]
+        },
+        {
+          "q": "Over the reals, $\\exists y\\ \\forall x,\\ y>x$ is:",
+          "options": [
+            "True, with witness $y$ very large",
+            "True, by taking $y=x+1$",
+            "False, since reals are unbounded below",
+            "False, since $y$ must also exceed itself"
+          ],
+          "answer": 3,
+          "explanation": "A single $y$ exceeding every real would have to exceed $y$ itself, impossible.",
+          "sourceRefs": [
+            {
+              "source": "velleman-how-to-prove-it",
+              "locator": "ch. 2, §2.1"
+            }
+          ]
+        },
+        {
+          "q": "To disprove $\\forall x\\in\\mathbb{R},\\ x^2\\ge x$, it suffices to:",
+          "options": [
+            "Check many values of $x$ numerically",
+            "Give $x=1/2$, since $1/4<1/2$",
+            "Prove the statement for integers",
+            "Check only the boundary values $x=0$ and $x=1$"
+          ],
+          "answer": 1,
+          "explanation": "One counterexample refutes a universal claim, and $1/2$ is one.",
+          "sourceRefs": [
+            {
+              "source": "hammack-book-of-proof",
+              "locator": "ch. 9, §9.1"
+            }
+          ]
+        },
+        {
+          "q": "The negation of $\\exists x\\in\\mathbb{Z},\\ x^2=2$ is:",
+          "options": [
+            "$\\forall x\\in\\mathbb{Z},\\ x^2\\ne 2$",
+            "$\\exists x\\in\\mathbb{Z},\\ x^2\\ne 2$",
+            "$\\forall x\\in\\mathbb{Z},\\ x^2=2$",
+            "$\\neg\\exists x\\in\\mathbb{R},\\ x^2=2$"
+          ],
+          "answer": 0,
+          "explanation": "Swap exists to for-all and negate the inner equation; the domain stays $\\mathbb{Z}$.",
+          "sourceRefs": [
+            {
+              "source": "velleman-how-to-prove-it",
+              "locator": "ch. 2, §2.2"
+            }
+          ]
+        },
+        {
+          "q": "In mathematics, $P\\lor Q$ is true exactly when:",
+          "options": [
+            "Exactly one of $P$ and $Q$ is true, not both",
+            "$P$ is true and $Q$ is false",
+            "Both $P$ and $Q$ are true",
+            "At least one of $P$, $Q$ is true"
+          ],
+          "answer": 3,
+          "explanation": "Mathematical or is inclusive: one or both.",
+          "sourceRefs": [
+            {
+              "source": "hammack-book-of-proof",
+              "locator": "ch. 2, §2.2"
+            }
+          ]
+        }
+      ],
+      "practice": [
+        {
+          "kind": "proof",
+          "prompt": "Write the negation of: for every real $\\varepsilon>0$ there exists a real $\\delta>0$ such that for every real $x$, if $|x|<\\delta$ then $|x^2|<\\varepsilon$. Simplify the negated implication.",
+          "rubric": [
+            "Quantifiers swapped at each level: for-all to exists, exists to for-all, for-all to exists",
+            "Negated implication written as hypothesis and negated conclusion",
+            "Domains and positivity conditions preserved"
+          ],
+          "solution": "Negation: there exists a real $\\varepsilon>0$ such that for every real $\\delta>0$ there exists a real $x$ with $|x|<\\delta$ and $|x^2|\\ge\\varepsilon$. Each quantifier swaps, and the implication if $|x|<\\delta$ then $|x^2|<\\varepsilon$ negates to $|x|<\\delta$ and $|x^2|\\ge\\varepsilon$, since an implication fails exactly when its hypothesis holds and its conclusion fails.",
+          "sourceRefs": [
+            {
+              "source": "velleman-how-to-prove-it",
+              "locator": "ch. 2, §2.2"
+            }
+          ]
+        },
+        {
+          "kind": "proof",
+          "prompt": "Prove or disprove: for every integer $n$, if $n^2$ is even then $n$ is even. State which quantifier move your argument uses.",
+          "rubric": [
+            "Verdict stated with correct justification",
+            "Counterexample given, or arbitrary-element argument with no special assumption",
+            "Quantifier move named correctly"
+          ],
+          "solution": "True. Let $n$ be an arbitrary integer and assume $n^2$ is even. By the contrapositive, if $n$ were odd then $n^2$ would be odd (write $n=2k+1$, so $n^2=2(2k^2+2k)+1$), contradicting $n^2$ even; hence $n$ is even. The quantifier move is proving a universal claim by taking an arbitrary element; no counterexample exists.",
+          "sourceRefs": [
+            {
+              "source": "hammack-book-of-proof",
+              "locator": "ch. 5, §5.1"
+            }
+          ]
+        },
+        {
+          "kind": "code",
+          "prompt": "Write Python that checks, over integers from $-50$ to $50$, whether every multiple of $6$ in that range is even, and prints a counterexample if one exists. State what a passing check does and does not prove.",
+          "rubric": [
+            "Code iterates the stated finite range",
+            "Implication tested as not hypothesis or conclusion, or equivalently by searching for hypothesis and not conclusion",
+            "Output correctly reports no counterexample in range",
+            "Explanation notes finite check is not a proof over all integers"
+          ],
+          "solution": "```python\nbad = [n for n in range(-50, 51) if n % 6 == 0 and n % 2 != 0]\nprint(bad)  # []\n```\nThe list comprehension searches for the one failing pattern, hypothesis true and conclusion false; equivalently, the implication itself is not hypothesis or conclusion. It prints an empty list: no counterexample in range. This does not prove the claim over all integers, since infinitely many integers lie outside the checked range; a proof needs the arbitrary-element argument: a multiple of $6$ is $6k=2(3k)$, hence even.",
+          "sourceRefs": [
+            {
+              "synthesis": "Original coding exercise translating a quantified implication into a finite check."
+            }
+          ]
+        }
+      ],
+      "codeNote": "Python exercise included: finite checks of quantified claims, with the limit that a finite check never proves a claim over an infinite domain.",
+      "lecture": {
+        "shortOutline": [
+          "Statements and truth values",
+          "Connectives and the truth table",
+          "Implication and vacuous truth",
+          "For-all versus there-exists",
+          "Negating quantified claims",
+          "Converse, inverse, contrapositive",
+          "Counterexamples and witnesses"
+        ],
+        "deepOutline": [
+          "Why mathematics needs a grammar",
+          "Statements, predicates, and domains",
+          "Negation, conjunction, disjunction",
+          "Implication: the one false row",
+          "Vacuous truth in universal claims",
+          "The universal quantifier",
+          "The existential quantifier",
+          "Negation swaps quantifiers",
+          "Nested quantifiers and dependence",
+          "Order of quantifiers",
+          "Converse and inverse traps",
+          "Contrapositive equivalence",
+          "Proving and refuting quantified claims"
+        ]
+      }
+    },
+    {
+      "id": "sets-and-functions",
+      "title": "Sets & functions",
+      "minutes": 170,
+      "accelerated": true,
+      "prereqs": [
+        "logic-and-quantifiers"
+      ],
+      "entry": "A set is a collection considered as a single object, and a function is a rule that assigns exactly one output to each allowed input. These two ideas are the nouns and verbs of mathematics: number systems, solution sets, databases, and program state are sets, while formulas, algorithms, and measurements are functions. This unit makes both precise, including when two sets or two functions count as equal, how to combine sets, and how to tell whether a function loses information or misses outputs. That vocabulary is used in every later unit, often without comment.",
+      "objectives": [
+        "Use set-builder notation, subsets, union, intersection, difference, and complement correctly",
+        "Prove set equality by double inclusion or by element-chasing with logic",
+        "Determine domain, codomain, and range of a function and compose functions",
+        "Decide whether a function is injective, surjective, or bijective, with proof or counterexample"
+      ],
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "Sets and membership"
+        },
+        {
+          "type": "definition",
+          "title": "Set, element, subset",
+          "text": "A set is a collection of objects called its elements. We write $x\\in A$ when $x$ is an element of $A$ and $x\\notin A$ otherwise. $A$ is a subset of $B$, written $A\\subseteq B$, when every element of $A$ is an element of $B$: $\\forall x,\\ (x\\in A\\Rightarrow x\\in B)$. Two sets are equal when they have exactly the same elements.",
+          "sourceRefs": [
+            {
+              "source": "hammack-book-of-proof",
+              "locator": "ch. 1, §1.1, §1.3"
+            },
+            {
+              "source": "sundstrom-mathematical-reasoning",
+              "locator": "ch. 5, §5.1"
+            }
+          ]
+        },
+        {
+          "type": "para",
+          "text": "Set-builder notation names a set by a property: $\\{x\\in\\mathbb{Z}: x>0\\}$ is the set of positive integers. Standard number sets are $\\mathbb{N}$ (here $\\{0,1,2,\\dots\\}$ unless stated otherwise), $\\mathbb{Z}$, $\\mathbb{Q}$, and $\\mathbb{R}$. An ordered pair $(a,b)$ records two objects in order, so $(a,b)$ and $(b,a)$ differ unless $a=b$. The Cartesian product $A\\times B=\\{(a,b): a\\in A,\\ b\\in B\\}$ is the set of all ordered pairs with first entry in $A$ and second in $B$. The empty set $\\varnothing$ has no elements and is a subset of every set, vacuously: there is no element of $\\varnothing$ that could fail to lie in $A$.",
+          "sourceRefs": [
+            {
+              "source": "hammack-book-of-proof",
+              "locator": "ch. 1, §1.2, §1.9"
+            },
+            {
+              "source": "velleman-how-to-prove-it",
+              "locator": "ch. 1, §1.3"
+            }
+          ]
+        },
+        {
+          "type": "definition",
+          "title": "Union, intersection, difference, complement",
+          "text": "For sets $A$ and $B$: $A\\cup B=\\{x: x\\in A\\lor x\\in B\\}$, $A\\cap B=\\{x: x\\in A\\land x\\in B\\}$, and $A\\setminus B=\\{x: x\\in A\\land x\\notin B\\}$. Relative to a fixed universal set $U$, the complement of $A$ is $A^c=U\\setminus A$. The power set $\\mathcal{P}(A)$ is the set of all subsets of $A$.",
+          "sourceRefs": [
+            {
+              "source": "hammack-book-of-proof",
+              "locator": "ch. 1, §1.4-1.6"
+            },
+            {
+              "source": "sundstrom-mathematical-reasoning",
+              "locator": "ch. 5, §5.1"
+            }
+          ]
+        },
+        {
+          "type": "theorem",
+          "title": "De Morgan laws for sets",
+          "text": "For subsets $A,B$ of a universal set $U$: $(A\\cup B)^c=A^c\\cap B^c$ and $(A\\cap B)^c=A^c\\cup B^c$.",
+          "proof": "An element $x$ lies in $(A\\cup B)^c$ exactly when $x\\notin A\\cup B$, that is, when $x\\notin A$ and $x\\notin B$ by the logic of negating a disjunction, which says $x\\in A^c\\cap B^c$. The second law is the same argument negating a conjunction.",
+          "sourceRefs": [
+            {
+              "source": "hammack-book-of-proof",
+              "locator": "ch. 8, §8.3"
+            },
+            {
+              "source": "velleman-how-to-prove-it",
+              "locator": "ch. 1, §1.4"
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "title": "Proving a set identity by elements",
+          "text": "Claim: $A\\setminus(B\\cup C)=(A\\setminus B)\\cap(A\\setminus C)$. Take any $x$. Then $x$ is in the left side exactly when $x\\in A$ and $x\\notin B\\cup C$, i.e. $x\\in A$, $x\\notin B$, and $x\\notin C$. That is exactly the condition for $x$ to lie in both $A\\setminus B$ and $A\\setminus C$. Since $x$ was arbitrary, the sets have the same elements and are equal.",
+          "sourceRefs": [
+            {
+              "synthesis": "Original element-chasing proof of a set identity."
+            }
+          ]
+        },
+        {
+          "type": "counterexample",
+          "title": "Membership is not subset",
+          "text": "Let $A=\\{1,2\\}$ and $B=\\{\\{1,2\\},3\\}$. Then $A\\in B$, because $A$ itself is listed as an element of $B$. But $A\\nsubseteq B$, since $1\\in A$ while $1\\notin B$. Confusing $\\in$ with $\\subseteq$ mixes up two different relationships: $\\in$ relates an element to a set, while $\\subseteq$ relates two sets by comparing their elements. Both statements are meaningful here; they simply say different things, and in this example one is true and the other false.",
+          "sourceRefs": [
+            {
+              "source": "hammack-book-of-proof",
+              "locator": "ch. 1, §1.1, §1.3"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Functions"
+        },
+        {
+          "type": "definition",
+          "title": "Function, domain, codomain, range",
+          "text": "A function $f$ from a set $A$ to a set $B$, written $f:A\\to B$, assigns to each element $a\\in A$ exactly one element $f(a)\\in B$. $A$ is the domain, $B$ is the codomain, and the range (or image) is $\\{f(a):a\\in A\\}$, the set of outputs actually attained. The range is always a subset of the codomain, possibly a proper one. Two functions count as equal when they have the same domain, the same codomain, and the same output at every input: $f=g$ exactly when $f(a)=g(a)$ for all $a$ in the shared domain. (Some conventions compare only domain and values, ignoring the codomain; this unit treats the codomain as part of the function, since surjectivity depends on it.)",
+          "sourceRefs": [
+            {
+              "source": "hammack-book-of-proof",
+              "locator": "ch. 12, §12.1"
+            },
+            {
+              "source": "velleman-how-to-prove-it",
+              "locator": "ch. 5, §5.1"
+            }
+          ]
+        },
+        {
+          "type": "definition",
+          "title": "Injective, surjective, bijective",
+          "text": "$f:A\\to B$ is injective (one-to-one) when distinct inputs give distinct outputs: $\\forall a_1,a_2\\in A,\\ (f(a_1)=f(a_2)\\Rightarrow a_1=a_2)$. It is surjective (onto) when every element of $B$ is attained: $\\forall b\\in B\\ \\exists a\\in A,\\ f(a)=b$. It is bijective when it is both, in which case an inverse function $f^{-1}:B\\to A$ exists, defined by: $f^{-1}(b)$ is the unique $a\\in A$ with $f(a)=b$. Uniqueness comes from injectivity and existence from surjectivity, so $f^{-1}$ undoes $f$: $f^{-1}(f(a))=a$ and $f(f^{-1}(b))=b$.",
+          "sourceRefs": [
+            {
+              "source": "hammack-book-of-proof",
+              "locator": "ch. 12, §12.2"
+            },
+            {
+              "source": "sundstrom-mathematical-reasoning",
+              "locator": "ch. 6, §6.3"
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "title": "Classifying a quadratic",
+          "text": "Let $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=x^2$. It is not injective, since $f(-2)=f(2)=4$ with $-2\\ne2$. It is not surjective, since $-1$ is never a square of a real number. Restrict to $g:[0,\\infty)\\to[0,\\infty)$, $g(x)=x^2$: now $g$ is bijective, with inverse $g^{-1}(y)=\\sqrt{y}$. Domain and codomain are part of the function, not decoration.",
+          "sourceRefs": [
+            {
+              "synthesis": "Original classification example showing domain and codomain matter."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "title": "Composition order",
+          "text": "Let $f(x)=x+1$ and $g(x)=x^2$ on $\\mathbb{R}$. Then $(g\\circ f)(x)=g(f(x))=(x+1)^2$, while $(f\\circ g)(x)=f(g(x))=x^2+1$. At $x=2$ these give $9$ and $5$. Composition is associative but not commutative: read $g\\circ f$ as first $f$, then $g$.",
+          "sourceRefs": [
+            {
+              "source": "hammack-book-of-proof",
+              "locator": "ch. 12, §12.4"
+            }
+          ]
+        },
+        {
+          "type": "warning",
+          "title": "Common error",
+          "text": "Declaring a function by a formula alone. The formula $1/x$ does not define a function $\\mathbb{R}\\to\\mathbb{R}$, because $0$ has no assigned output. Always check every domain element gets exactly one output in the codomain."
+        },
+        {
+          "type": "diagram",
+          "kind": "plot",
+          "caption": "The parabola y = x^2: horizontal lines above the axis meet it twice, so it is not injective on the reals.",
+          "data": {
+            "fn": "x^2",
+            "xMin": -3,
+            "xMax": 3
+          }
+        }
+      ],
+      "cards": [
+        {
+          "front": "When are two sets equal?",
+          "back": "When they have exactly the same elements; equivalently each is a subset of the other.",
+          "sourceRefs": [
+            {
+              "source": "hammack-book-of-proof",
+              "locator": "ch. 1, §1.1"
+            }
+          ]
+        },
+        {
+          "front": "State De Morgan's laws for sets.",
+          "back": "$(A\\cup B)^c=A^c\\cap B^c$ and $(A\\cap B)^c=A^c\\cup B^c$.",
+          "sourceRefs": [
+            {
+              "source": "hammack-book-of-proof",
+              "locator": "ch. 8, §8.3"
+            }
+          ]
+        },
+        {
+          "front": "Difference between codomain and range?",
+          "back": "The codomain is the declared target set; the range is the subset of outputs actually attained.",
+          "sourceRefs": [
+            {
+              "source": "hammack-book-of-proof",
+              "locator": "ch. 12, §12.1"
+            }
+          ]
+        },
+        {
+          "front": "Define injective.",
+          "back": "$f(a_1)=f(a_2)$ implies $a_1=a_2$: distinct inputs give distinct outputs.",
+          "sourceRefs": [
+            {
+              "source": "sundstrom-mathematical-reasoning",
+              "locator": "ch. 6, §6.3"
+            }
+          ]
+        },
+        {
+          "front": "Define surjective.",
+          "back": "Every element of the codomain is $f(a)$ for at least one input $a$.",
+          "sourceRefs": [
+            {
+              "source": "hammack-book-of-proof",
+              "locator": "ch. 12, §12.2"
+            }
+          ]
+        },
+        {
+          "front": "When does $f^{-1}$ exist as a function?",
+          "back": "Exactly when $f$ is bijective: injective and surjective. Then $f^{-1}(b)$ is the unique $a$ with $f(a)=b$.",
+          "sourceRefs": [
+            {
+              "source": "velleman-how-to-prove-it",
+              "locator": "ch. 5, §5.3"
+            }
+          ]
+        },
+        {
+          "front": "What is $\\mathcal{P}(A)$?",
+          "back": "The power set: the set of all subsets of $A$, including $\\varnothing$ and $A$ itself.",
+          "sourceRefs": [
+            {
+              "source": "hammack-book-of-proof",
+              "locator": "ch. 1, §1.4"
+            }
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "q": "If $A=\\{1,2,3\\}$ and $B=\\{2,3,4\\}$, then $A\\setminus B$ is:",
+          "options": [
+            "$\\{4\\}$",
+            "$\\{2,3\\}$",
+            "$\\{1\\}$",
+            "$\\{1,4\\}$"
+          ],
+          "answer": 2,
+          "explanation": "Keep elements of $A$ that are not in $B$: only $1$.",
+          "sourceRefs": [
+            {
+              "source": "hammack-book-of-proof",
+              "locator": "ch. 1, §1.5"
+            }
+          ]
+        },
+        {
+          "q": "The empty set $\\varnothing$ is a subset of:",
+          "options": [
+            "No set at all",
+            "Only itself",
+            "Only nonempty sets",
+            "Every set"
+          ],
+          "answer": 3,
+          "explanation": "Vacuously: no element of $\\varnothing$ can fail to be in the other set.",
+          "sourceRefs": [
+            {
+              "source": "hammack-book-of-proof",
+              "locator": "ch. 1, §1.3"
+            }
+          ]
+        },
+        {
+          "q": "Which function $\\mathbb{R}\\to\\mathbb{R}$ is injective?",
+          "options": [
+            "$f(x)=x^2$",
+            "$f(x)=x^3$",
+            "$f(x)=|x|$",
+            "$f(x)=\\sin x$"
+          ],
+          "answer": 1,
+          "explanation": "Cubing is strictly increasing, so equal outputs force equal inputs; the others repeat values.",
+          "sourceRefs": [
+            {
+              "synthesis": "Original item applying the injectivity definition to standard functions."
+            }
+          ]
+        },
+        {
+          "q": "For $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=x^2+1$, the range is:",
+          "options": [
+            "$[1,\\infty)$",
+            "$[0,\\infty)$",
+            "All of $\\mathbb{R}$",
+            "$(1,\\infty)$"
+          ],
+          "answer": 0,
+          "explanation": "$x^2\\ge0$, so no output is below $1$; and every $y\\ge1$ is attained, at $x=\\sqrt{y-1}$ (for instance $1$ at $x=0$). So the range is all of $[1,\\infty)$.",
+          "sourceRefs": [
+            {
+              "synthesis": "Original range computation for a shifted quadratic."
+            }
+          ]
+        },
+        {
+          "q": "If $f(x)=2x$ and $g(x)=x+3$, then $(f\\circ g)(1)$ equals:",
+          "options": [
+            "$5$",
+            "$6$",
+            "$8$",
+            "$7$"
+          ],
+          "answer": 2,
+          "explanation": "First $g(1)=4$, then $f(4)=8$.",
+          "sourceRefs": [
+            {
+              "source": "hammack-book-of-proof",
+              "locator": "ch. 12, §12.4"
+            }
+          ]
+        },
+        {
+          "q": "A function $f:A\\to B$ is surjective exactly when:",
+          "options": [
+            "Distinct inputs give distinct outputs",
+            "Its domain equals its codomain",
+            "Its range equals its codomain",
+            "Every input has exactly one output"
+          ],
+          "answer": 2,
+          "explanation": "Surjectivity says every codomain element is attained, i.e. range equals codomain.",
+          "sourceRefs": [
+            {
+              "source": "hammack-book-of-proof",
+              "locator": "ch. 12, §12.2"
+            }
+          ]
+        },
+        {
+          "q": "How many elements does $\\mathcal{P}(\\{a,b,c\\})$ have?",
+          "options": [
+            "$6$",
+            "$9$",
+            "$3$",
+            "$8$"
+          ],
+          "answer": 3,
+          "explanation": "Each of the three elements is independently in or out: $2^3=8$ subsets.",
+          "sourceRefs": [
+            {
+              "source": "hammack-book-of-proof",
+              "locator": "ch. 1, §1.4"
+            }
+          ]
+        }
+      ],
+      "practice": [
+        {
+          "kind": "proof",
+          "prompt": "Prove that for sets $A,B,C$: $A\\cap(B\\cup C)=(A\\cap B)\\cup(A\\cap C)$, by element-chasing.",
+          "rubric": [
+            "Arbitrary element introduced",
+            "Membership in each side unfolded with and/or correctly",
+            "Logical distributivity applied explicitly",
+            "Conclusion: same elements, hence equal sets"
+          ],
+          "solution": "Let $x$ be arbitrary. Then $x\\in A\\cap(B\\cup C)$ exactly when $x\\in A$ and ($x\\in B$ or $x\\in C$). By distributivity of and over or, this is exactly when ($x\\in A$ and $x\\in B$) or ($x\\in A$ and $x\\in C$), i.e. when $x\\in(A\\cap B)\\cup(A\\cap C)$. Since $x$ was arbitrary, the two sets have the same elements and are equal.",
+          "sourceRefs": [
+            {
+              "source": "hammack-book-of-proof",
+              "locator": "ch. 8, §8.3"
+            }
+          ]
+        },
+        {
+          "kind": "proof",
+          "prompt": "Let $f:\\mathbb{Z}\\to\\mathbb{Z}$, $f(n)=2n+1$. Decide whether $f$ is injective and whether it is surjective, with proof or counterexample for each.",
+          "rubric": [
+            "Injectivity proved from $2a+1=2b+1$",
+            "Surjectivity verdict correct with a missed value or a preimage construction",
+            "Domain and codomain used, not just the formula"
+          ],
+          "solution": "Injective: if $f(a)=f(b)$ then $2a+1=2b+1$, so $a=b$. Not surjective: every output $2n+1$ is odd, so the even integer $0$ in the codomain $\\mathbb{Z}$ is never attained. The same formula with codomain restricted to odd integers would be bijective.",
+          "sourceRefs": [
+            {
+              "source": "sundstrom-mathematical-reasoning",
+              "locator": "ch. 6, §6.3"
+            }
+          ]
+        },
+        {
+          "kind": "code",
+          "prompt": "Write Python that, given a finite domain list and a function, reports whether the function is injective on that domain and lists any collision. Test it on squaring over $[-3,3]$ integers.",
+          "rubric": [
+            "Collision detection compares outputs of distinct inputs",
+            "Test case reports the collisions at $-1,1$ etc. or at least one",
+            "Output matches a hand check"
+          ],
+          "solution": "```python\ndef find_collisions(domain, f):\n    seen = {}\n    collisions = []\n    for x in domain:\n        y = f(x)\n        if y in seen and seen[y] != x:  # distinct inputs only\n            collisions.append((seen[y], x, y))\n        else:\n            seen[y] = x\n    return collisions\n\ncollisions = find_collisions(list(range(-3, 4)), lambda x: x * x)\nprint(collisions)          # [(-1, 1, 1), (-2, 2, 4), (-3, 3, 9)]\nprint(not collisions)      # False: squaring is not injective here\n```\nThe function takes the domain and the function as inputs, as the prompt requires. Squaring on the integers from $-3$ to $3$ is not injective: the collisions are $(-1,1,1)$, $(-2,2,4)$, and $(-3,3,9)$, each pair of distinct inputs having equal squares, as a hand check confirms. Repeated inputs are not collisions: the `seen[y] != x` check ensures only distinct inputs are reported, so a domain listing $1$ twice yields no collision for the identity function. This implementation stores outputs as dictionary keys, so outputs must be hashable (numbers, strings, and tuples qualify; lists do not).",
+          "sourceRefs": [
+            {
+              "synthesis": "Original coding exercise for injectivity on a finite domain."
+            }
+          ]
+        }
+      ],
+      "codeNote": "Python exercise included: finite-domain injectivity checking, the computational shadow of the definition.",
+      "lecture": {
+        "shortOutline": [
+          "Sets, elements, subsets",
+          "Union, intersection, difference",
+          "De Morgan laws",
+          "Functions: domain to codomain",
+          "Injective, surjective, bijective",
+          "Composition and inverses"
+        ],
+        "deepOutline": [
+          "Sets as single objects",
+          "Membership versus subset",
+          "Set-builder notation and number sets",
+          "Empty set and vacuous subset",
+          "Combining sets: union and intersection",
+          "Difference, complement, power set",
+          "De Morgan laws by element-chasing",
+          "What a function is",
+          "Domain, codomain, range",
+          "Injectivity: no information loss",
+          "Surjectivity: no missed outputs",
+          "Bijections and inverse functions",
+          "Composition order matters"
+        ]
+      }
+    },
+    {
+      "id": "relations-and-equivalence",
+      "title": "Relations & equivalence",
+      "minutes": 150,
+      "accelerated": false,
+      "prereqs": [
+        "sets-and-functions"
+      ],
+      "entry": "A relation is a way of saying which pairs of objects are linked: less-than links numbers, divides links integers, and has-the-same-remainder links integers that behave alike for divisibility questions. When a relation behaves like equality in three specific ways, it sorts a set into tidy groups whose members can be swapped for each other in any question that respects the relation, though not in every question: $2$ and $7$ are interchangeable modulo $5$, but only one of them is even. That sorting idea, called an equivalence relation, quietly powers modular arithmetic, fractions, angles, and data structures that group equivalent items. This unit defines the three properties, builds the groups, and shows how to check examples.",
+      "objectives": [
+        "Represent a relation as a set of ordered pairs and test reflexivity, symmetry, and transitivity",
+        "Recognize and prove that a relation is an equivalence relation",
+        "Compute equivalence classes and explain how they partition a set",
+        "Use congruence modulo n as the running example of equivalence classes"
+      ],
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "Relations as sets of pairs"
+        },
+        {
+          "type": "definition",
+          "title": "Relation",
+          "text": "Recall that an ordered pair $(a,b)$ records its entries in order, and the Cartesian product $A\\times A=\\{(a,b): a,b\\in A\\}$ is the set of all ordered pairs of elements of $A$. A relation on a set $A$ is a subset $R\\subseteq A\\times A$ of this Cartesian product. We write $a\\sim b$ (or $a\\,R\\,b$) when $(a,b)\\in R$. Examples: $\\le$ on $\\mathbb{R}$, divides on $\\mathbb{Z}$, and congruence modulo $n$ on $\\mathbb{Z}$.",
+          "sourceRefs": [
+            {
+              "source": "hammack-book-of-proof",
+              "locator": "ch. 11, §11.1"
+            },
+            {
+              "source": "velleman-how-to-prove-it",
+              "locator": "ch. 4, §4.1-4.2"
+            }
+          ]
+        },
+        {
+          "type": "definition",
+          "title": "Reflexive, symmetric, transitive",
+          "text": "A relation $\\sim$ on $A$ is reflexive when $\\forall a\\in A,\\ a\\sim a$; symmetric when $\\forall a,b\\in A,\\ (a\\sim b\\Rightarrow b\\sim a)$; and transitive when $\\forall a,b,c\\in A,\\ ((a\\sim b\\land b\\sim c)\\Rightarrow a\\sim c)$. An equivalence relation is a relation with all three properties.",
+          "sourceRefs": [
+            {
+              "source": "hammack-book-of-proof",
+              "locator": "ch. 11, §11.2-11.3"
+            },
+            {
+              "source": "sundstrom-mathematical-reasoning",
+              "locator": "ch. 7, §7.2"
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "title": "Checking the three properties",
+          "text": "On $\\mathbb{Z}$, define $a\\sim b$ when $a-b$ is even. Reflexive: $a-a=0$ is even. Symmetric: if $a-b$ is even then $b-a=-(a-b)$ is even. Transitive: if $a-b$ and $b-c$ are even, their sum $a-c$ is even. So $\\sim$ is an equivalence relation, and it sorts integers into evens and odds.",
+          "sourceRefs": [
+            {
+              "synthesis": "Original verification of the three properties for parity."
+            }
+          ]
+        },
+        {
+          "type": "counterexample",
+          "title": "Two properties are not enough",
+          "text": "On $\\mathbb{R}$, define $a\\sim b$ when $|a-b|<1$. It is reflexive ($|a-a|=0<1$) and symmetric ($|a-b|=|b-a|$), but not transitive: $0\\sim0.9$ and $0.9\\sim1.8$, yet $|0-1.8|=1.8\\ge1$, so $0\\not\\sim1.8$. Nearness chains drift, so it does not sort numbers into clean groups.",
+          "sourceRefs": [
+            {
+              "synthesis": "Original counterexample showing transitivity can fail alone."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Equivalence classes and partitions"
+        },
+        {
+          "type": "definition",
+          "title": "Equivalence class",
+          "text": "For an equivalence relation $\\sim$ on $A$ and $a\\in A$, the equivalence class of $a$ is $[a]=\\{b\\in A: b\\sim a\\}$, the set of everything equivalent to $a$. A partition of $A$ is a collection of nonempty, pairwise disjoint subsets whose union is $A$.",
+          "sourceRefs": [
+            {
+              "source": "hammack-book-of-proof",
+              "locator": "ch. 11, §11.4"
+            },
+            {
+              "source": "velleman-how-to-prove-it",
+              "locator": "ch. 4, §4.5"
+            }
+          ]
+        },
+        {
+          "type": "theorem",
+          "title": "Classes partition the set",
+          "text": "Let $\\sim$ be an equivalence relation on $A$. Then the equivalence classes form a partition of $A$: every element lies in its own class, and any two classes are either identical or disjoint. Moreover $[a]=[b]$ exactly when $a\\sim b$.",
+          "proof": "Reflexivity gives $a\\in[a]$, so classes cover $A$. Suppose $c\\in[a]\\cap[b]$, so $c\\sim a$ and $c\\sim b$. By symmetry $a\\sim c$, and by transitivity $a\\sim b$. Then for any $x\\in[a]$, $x\\sim a$ and $a\\sim b$ give $x\\sim b$, so $[a]\\subseteq[b]$, and symmetrically $[b]\\subseteq[a]$. Hence overlapping classes are equal, and $[a]=[b]$ holds exactly when $a\\sim b$ (one direction by $a\\in[a]=[b]$, the other by the argument just given).",
+          "sourceRefs": [
+            {
+              "source": "hammack-book-of-proof",
+              "locator": "ch. 11, §11.4"
+            },
+            {
+              "source": "sundstrom-mathematical-reasoning",
+              "locator": "ch. 7, §7.3"
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "title": "Congruence modulo 5",
+          "text": "For an integer $n\\ge1$, define $a\\equiv b\\pmod n$ when $n$ divides $a-b$, written $n\\mid a-b$. This is an equivalence relation on $\\mathbb{Z}$ for every such $n$: reflexive since $n\\mid a-a=0$; symmetric since $n\\mid a-b$ implies $n\\mid b-a=-(a-b)$; and transitive since $n\\mid a-b$ and $n\\mid b-c$ imply $n\\mid (a-b)+(b-c)=a-c$. It has exactly $n$ classes, those of the remainders $0,1,\\dots,n-1$ on division by $n$. For $n=5$ the five classes are $[0]=\\{\\dots,-5,0,5,10,\\dots\\}$, $[1]$, $[2]$, $[3]$, $[4]$, and every integer lies in exactly one of them. Note $[7]=[2]$ and $[-3]=[2]$, since $7-2=5$ and $-3-2=-5$ are divisible by $5$.",
+          "sourceRefs": [
+            {
+              "source": "hammack-book-of-proof",
+              "locator": "ch. 11, §11.5"
+            },
+            {
+              "source": "mit-6042j",
+              "locator": "notes §8.6-8.9"
+            }
+          ]
+        },
+        {
+          "type": "diagram",
+          "kind": "table",
+          "caption": "Remainder classes modulo 5 for small integers: each row is one equivalence class.",
+          "data": {
+            "headers": [
+              "Class",
+              "Members in range -5 to 10"
+            ],
+            "rows": [
+              [
+                "[0]",
+                "-5, 0, 5, 10"
+              ],
+              [
+                "[1]",
+                "-4, 1, 6"
+              ],
+              [
+                "[2]",
+                "-3, 2, 7"
+              ],
+              [
+                "[3]",
+                "-2, 3, 8"
+              ],
+              [
+                "[4]",
+                "-1, 4, 9"
+              ]
+            ]
+          }
+        },
+        {
+          "type": "example",
+          "title": "Fractions as classes",
+          "text": "Pairs $(p,q)$ of integers with $q\\ne0$ represent fractions, but $(1,2)$, $(2,4)$, and $(-3,-6)$ should count as the same rational number. Declare $(p,q)\\sim(r,s)$ when $ps=qr$. Checking the three properties shows this is an equivalence relation, and a rational number can be defined as one of its classes. Equivalence relations are how mathematics builds new objects by declaring when representations count as the same.",
+          "sourceRefs": [
+            {
+              "synthesis": "Original synthesis: rationals as equivalence classes of pairs."
+            }
+          ]
+        },
+        {
+          "type": "warning",
+          "title": "Common error",
+          "text": "Assuming a relation that feels like sameness is automatically transitive. Approximate equality, similarity scores above a threshold, and near-duplicate detection all fail transitivity in general, so grouping by chaining pairwise matches can merge items that are not equivalent. (Geometric similarity of figures is a different, exact notion, and it is an equivalence relation.)"
+        },
+        {
+          "type": "list",
+          "items": [
+            "To prove equivalence: verify reflexivity, symmetry, transitivity separately, each from the definition.",
+            "To refute one property: give concrete elements witnessing the failure.",
+            "Classes are equal or disjoint; there is no partial overlap."
+          ]
+        }
+      ],
+      "cards": [
+        {
+          "front": "What is a relation on $A$?",
+          "back": "A subset of $A\\times A$: a set of ordered pairs declaring which elements are related.",
+          "sourceRefs": [
+            {
+              "source": "hammack-book-of-proof",
+              "locator": "ch. 11, §11.1"
+            }
+          ]
+        },
+        {
+          "front": "Three properties of an equivalence relation?",
+          "back": "Reflexive, symmetric, and transitive.",
+          "sourceRefs": [
+            {
+              "source": "hammack-book-of-proof",
+              "locator": "ch. 11, §11.2"
+            }
+          ]
+        },
+        {
+          "front": "Define the class $[a]$.",
+          "back": "$[a]=\\{b\\in A: b\\sim a\\}$, everything equivalent to $a$.",
+          "sourceRefs": [
+            {
+              "source": "sundstrom-mathematical-reasoning",
+              "locator": "ch. 7, §7.3"
+            }
+          ]
+        },
+        {
+          "front": "When is $[a]=[b]$?",
+          "back": "Exactly when $a\\sim b$; otherwise the classes are disjoint.",
+          "sourceRefs": [
+            {
+              "source": "hammack-book-of-proof",
+              "locator": "ch. 11, §11.4"
+            }
+          ]
+        },
+        {
+          "front": "For a positive integer $n$, how many classes does congruence mod $n$ have on $\\mathbb{Z}$?",
+          "back": "Exactly $n$, for $n\\ge1$: the classes of remainders $0,1,\\dots,n-1$.",
+          "sourceRefs": [
+            {
+              "source": "mit-6042j",
+              "locator": "notes §8.6-8.9"
+            }
+          ]
+        },
+        {
+          "front": "Is $\\le$ on $\\mathbb{R}$ an equivalence relation?",
+          "back": "No. It is reflexive and transitive but not symmetric: $1\\le2$ yet not $2\\le1$.",
+          "sourceRefs": [
+            {
+              "synthesis": "Original card applying the three-property check to an order relation."
+            }
+          ]
+        },
+        {
+          "front": "What is a partition?",
+          "back": "A collection of nonempty, pairwise disjoint subsets whose union is the whole set.",
+          "sourceRefs": [
+            {
+              "source": "velleman-how-to-prove-it",
+              "locator": "ch. 4, §4.5"
+            }
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Which relation on $\\mathbb{Z}$ is an equivalence relation?",
+          "options": [
+            "$a\\sim b$ when $a-b$ is divisible by $3$",
+            "$a\\sim b$ when $a<b$",
+            "$a\\sim b$ when $a$ divides $b$",
+            "$a\\sim b$ when $|a-b|\\le2$"
+          ],
+          "answer": 0,
+          "explanation": "Congruence modulo $3$ is reflexive, symmetric, and transitive; the others each fail a property.",
+          "sourceRefs": [
+            {
+              "source": "hammack-book-of-proof",
+              "locator": "ch. 11, §11.3"
+            }
+          ]
+        },
+        {
+          "q": "The relation $a\\sim b$ iff $|a-b|<1$ on $\\mathbb{R}$ fails to be:",
+          "options": [
+            "Reflexive",
+            "Transitive",
+            "Symmetric",
+            "A relation at all"
+          ],
+          "answer": 1,
+          "explanation": "Nearness chains drift: $0\\sim0.9\\sim1.8$ but $0\\not\\sim1.8$.",
+          "sourceRefs": [
+            {
+              "synthesis": "Original item on the transitivity counterexample."
+            }
+          ]
+        },
+        {
+          "q": "Modulo $5$, the class $[7]$ equals:",
+          "options": [
+            "$[2]$",
+            "$[0]$",
+            "$[3]$",
+            "$[4]$"
+          ],
+          "answer": 0,
+          "explanation": "$7-2=5$ is divisible by $5$, so $7\\equiv2\\pmod5$.",
+          "sourceRefs": [
+            {
+              "source": "mit-6042j",
+              "locator": "notes §8.6-8.9"
+            }
+          ]
+        },
+        {
+          "q": "If $[a]$ and $[b]$ share an element, then:",
+          "options": [
+            "$[a]$ is a proper subset of $[b]$",
+            "The relation is not transitive",
+            "$a=b$ as elements",
+            "$[a]=[b]$"
+          ],
+          "answer": 3,
+          "explanation": "Classes are identical or disjoint; sharing an element forces equality, though $a$ and $b$ may differ.",
+          "sourceRefs": [
+            {
+              "source": "hammack-book-of-proof",
+              "locator": "ch. 11, §11.4"
+            }
+          ]
+        },
+        {
+          "q": "Divides on positive integers is:",
+          "options": [
+            "An equivalence relation",
+            "Symmetric and transitive, not reflexive",
+            "Reflexive and transitive, not symmetric",
+            "None of the three properties"
+          ],
+          "answer": 2,
+          "explanation": "$a$ divides $a$, and divisibility chains compose, but $2$ divides $4$ while $4$ does not divide $2$.",
+          "sourceRefs": [
+            {
+              "synthesis": "Original item classifying the divides relation."
+            }
+          ]
+        },
+        {
+          "q": "How many equivalence classes does parity (same evenness) give on $\\mathbb{Z}$?",
+          "options": [
+            "One",
+            "Two",
+            "Infinitely many",
+            "Four"
+          ],
+          "answer": 1,
+          "explanation": "The evens and the odds: two classes.",
+          "sourceRefs": [
+            {
+              "synthesis": "Original item on the parity relation."
+            }
+          ]
+        },
+        {
+          "q": "A partition of $A$ requires the pieces to be:",
+          "options": [
+            "Singletons whose union is $A$",
+            "Finite, disjoint, and covering $A$",
+            "Nonempty, overlapping, and covering $A$",
+            "Nonempty, disjoint, and covering $A$"
+          ],
+          "answer": 3,
+          "explanation": "That is the definition; finiteness and singletons are not required.",
+          "sourceRefs": [
+            {
+              "source": "velleman-how-to-prove-it",
+              "locator": "ch. 4, §4.5"
+            }
+          ]
+        }
+      ],
+      "practice": [
+        {
+          "kind": "proof",
+          "prompt": "On $\\mathbb{Z}$, define $a\\sim b$ when $a+b$ is even. Prove $\\sim$ is an equivalence relation and describe its classes.",
+          "rubric": [
+            "Each of the three properties proved from parity of sums",
+            "Classes identified as evens and odds with justification",
+            "No property merely asserted"
+          ],
+          "solution": "Reflexive: $a+a=2a$ is even. Symmetric: $a+b=b+a$, so if $a+b$ is even then $b+a$ is even. Transitive: if $a+b$ and $b+c$ are even, then $(a+b)+(b+c)=a+c+2b$ is even, and subtracting the even number $2b$ shows $a+c$ is even. Classes: $a\\sim b$ exactly when $a$ and $b$ have the same parity, so the classes are the evens $[0]$ and the odds $[1]$.",
+          "sourceRefs": [
+            {
+              "source": "sundstrom-mathematical-reasoning",
+              "locator": "ch. 7, §7.2"
+            }
+          ]
+        },
+        {
+          "kind": "proof",
+          "prompt": "Define a relation on $\\mathbb{R}$ by $x\\sim y$ when $x^2=y^2$. Prove it is an equivalence relation and find $[3]$ and $[0]$.",
+          "rubric": [
+            "Reflexivity, symmetry, transitivity each verified",
+            "$[3]=\\{-3,3\\}$ and $[0]=\\{0\\}$ with reasoning",
+            "Classes described in general or for the asked cases"
+          ],
+          "solution": "Reflexive: $x^2=x^2$. Symmetric: $x^2=y^2$ implies $y^2=x^2$. Transitive: $x^2=y^2$ and $y^2=z^2$ give $x^2=z^2$. So it is an equivalence relation. $[3]=\\{-3,3\\}$ since $y^2=9$ exactly when $y=3$ or $y=-3$, and $[0]=\\{0\\}$ since $y^2=0$ exactly when $y=0$. In general $[x]=\\{x,-x\\}$.",
+          "sourceRefs": [
+            {
+              "synthesis": "Original practice on a squaring relation."
+            }
+          ]
+        },
+        {
+          "kind": "code",
+          "prompt": "Write Python using union-find or dictionaries to group the integers $0$ to $19$ by remainder modulo $4$, and print each class. Verify the classes are disjoint and cover the range.",
+          "rubric": [
+            "Grouping key is remainder modulo $4$",
+            "Four classes printed with correct members",
+            "Disjointness and coverage checked in code or by inspection"
+          ],
+          "solution": "```python\ngroups = {r: [] for r in range(4)}\nfor n in range(20):\n    groups[n % 4].append(n)\nfor r in range(4):\n    print(r, groups[r])\nflat = sorted(n for members in groups.values() for n in members)\nassert flat == list(range(20))          # coverage, and no repeats\nassert sum(len(m) for m in groups.values()) == 20\nprint(\"disjoint and covering: True\")\n```\nThis prints the four classes $[0,4,8,12,16]$, $[1,5,9,13,17]$, $[2,6,10,14,18]$, and $[3,7,11,15,19]$. The assertions verify coverage and disjointness in code: the flattened sorted list is exactly $0$ through $19$ with no repeats, matching the fact that each integer has exactly one remainder modulo $4$.",
+          "sourceRefs": [
+            {
+              "synthesis": "Original coding exercise grouping by equivalence class."
+            }
+          ]
+        }
+      ],
+      "codeNote": "Python exercise included: grouping finite data by equivalence class, as in deduplication and union-find.",
+      "lecture": {
+        "shortOutline": [
+          "Relations as sets of pairs",
+          "Reflexive, symmetric, transitive",
+          "Checking examples and failures",
+          "Equivalence classes",
+          "Classes partition the set",
+          "Congruence modulo n"
+        ],
+        "deepOutline": [
+          "Why sameness needs a definition",
+          "Ordered pairs and Cartesian products",
+          "Relations: less-than, divides, congruence",
+          "Reflexivity",
+          "Symmetry",
+          "Transitivity and drifting nearness",
+          "Equivalence relations defined",
+          "Equivalence classes",
+          "Equal or disjoint: the partition theorem",
+          "Congruence classes modulo n",
+          "Fractions as classes of pairs",
+          "Grouping equivalent data in code"
+        ]
+      }
+    },
+    {
+      "id": "induction-and-recursion",
+      "title": "Induction & recursion",
+      "minutes": 170,
+      "accelerated": true,
+      "prereqs": [
+        "logic-and-quantifiers",
+        "sets-and-functions"
+      ],
+      "entry": "Many claims say something holds for every natural number: every sum of the first n odd numbers is a perfect square, every amount of postage above some point can be formed from $4$- and $5$-unit stamps (the denominations matter: $4$- and $6$-unit stamps can never form an odd amount). Checking cases one by one never finishes. Induction finishes by showing two things: the claim starts true, and truth at one stage forces truth at the next, like dominoes spaced so each knocks over the following one. Its partner, recursion, defines objects stage by stage the same way. Together they are the engine behind proofs about sequences, trees, algorithms, and data structures.",
+      "objectives": [
+        "Prove statements about natural numbers by ordinary and strong induction",
+        "Identify base case and inductive step, and state the inductive hypothesis precisely",
+        "Define sequences and sets recursively and compute initial terms",
+        "Recognize when strong induction or a strengthened hypothesis is needed"
+      ],
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "The induction principle"
+        },
+        {
+          "type": "theorem",
+          "title": "Principle of mathematical induction",
+          "text": "Let $P(n)$ be a statement about natural numbers. If $P(0)$ is true (base case) and for every $k\\ge0$, $P(k)$ implies $P(k+1)$ (inductive step), then $P(n)$ is true for every natural number $n$. The same holds starting at any base $n_0$: if $P(n_0)$ holds and $P(k)\\Rightarrow P(k+1)$ for all $k\\ge n_0$, then $P(n)$ holds for all $n\\ge n_0$.",
+          "proof": "This is an axiom characterizing the natural numbers, equivalent to well-ordering: every nonempty set of naturals has a least element. If some $P(n)$ failed, the least failing $n$ could not be the base, and its predecessor would satisfy $P$ while $n$ does not, contradicting the step.",
+          "sourceRefs": [
+            {
+              "source": "hammack-book-of-proof",
+              "locator": "ch. 10, §10.1"
+            },
+            {
+              "source": "mit-6042j",
+              "locator": "notes ch. 5, §5.1"
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "title": "Sum of the first n odd numbers",
+          "text": "Claim: for $n\\ge1$, $1+3+5+\\cdots+(2n-1)=n^2$. Base $n=1$: the sum is $1=1^2$. Step: assume the sum of the first $k$ odd numbers is $k^2$. Adding the next odd number $2k+1$ gives $k^2+2k+1=(k+1)^2$, which is the claim for $k+1$. By induction the formula holds for all $n\\ge1$. Check: $1+3+5+7=16=4^2$.",
+          "sourceRefs": [
+            {
+              "synthesis": "Original induction proof of the odd-number sum formula."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "title": "An inequality by induction",
+          "text": "Claim: $2^n>n$ for all $n\\ge0$. Base: $2^0=1>0$. Step: assume $2^k>k$. Then $2^{k+1}=2\\cdot2^k>2k=k+k\\ge k+1$ when $k\\ge1$; the case $k=0$ is checked directly since $2^1=2>1$. So the claim holds for $k+1$, and by induction for all $n$.",
+          "sourceRefs": [
+            {
+              "synthesis": "Original induction proof of an exponential lower bound."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "title": "Strengthening the induction hypothesis",
+          "text": "Sometimes the statement as given is too weak to carry its own step, and the fix is a strengthened hypothesis: prove a stronger statement whose extra margin makes the step work. Direct induction on $\\sum_{i=1}^{n}1/i^2<2$ stalls, because the hypothesis leaves no known room for the next term. Strengthen it to $\\sum_{i=1}^{n}1/i^2\\le 2-1/n$: the base $n=1$ gives $1\\le1$, and the step adds $1/(k+1)^2$, which is at most the margin gained, $1/k-1/(k+1)=1/(k(k+1))$, since $1/(k+1)^2\\le1/(k(k+1))$. The stronger statement therefore holds for all $n\\ge1$, and it implies the original bound, since $2-1/n<2$.",
+          "sourceRefs": [
+            {
+              "synthesis": "Original strengthened-induction example (reciprocal-squares bound)."
+            }
+          ]
+        },
+        {
+          "type": "warning",
+          "title": "Common error",
+          "text": "Proving the step by assuming the conclusion. The inductive hypothesis is $P(k)$ for a fixed but arbitrary $k$; the goal is $P(k+1)$. Writing \"assume the formula holds for all $n$\" and then deriving it is circular. Also check the base: a correct step with a false or missing base proves nothing, as the false claim every natural number is at least $5$ shows: its step is fine, its base fails."
+        },
+        {
+          "type": "heading",
+          "text": "Strong induction"
+        },
+        {
+          "type": "para",
+          "text": "In strong induction, the step assumes $P(0),P(1),\\dots,P(k)$ all hold and proves $P(k+1)$. It is logically equivalent to ordinary induction but far more convenient when the next case depends on several earlier ones, as with prime factorization or recursively defined sequences. Base cases must cover every starting point the step cannot reach.",
+          "sourceRefs": [
+            {
+              "source": "hammack-book-of-proof",
+              "locator": "ch. 10, §10.2"
+            },
+            {
+              "source": "sundstrom-mathematical-reasoning",
+              "locator": "ch. 4, §4.2"
+            }
+          ]
+        },
+        {
+          "type": "theorem",
+          "title": "Every integer above 1 has a prime divisor",
+          "text": "Every integer $n\\ge2$ has at least one prime divisor.",
+          "proof": "Strong induction on $n$. Base $n=2$ is prime, so it is its own prime divisor. For the step, consider $n+1\\ge3$. If $n+1$ is prime, done. Otherwise $n+1=ab$ with $2\\le a\\le n$, and by the strong hypothesis $a$ has a prime divisor $p$; then $p$ divides $a$ and $a$ divides $n+1$, so $p$ divides $n+1$.",
+          "sourceRefs": [
+            {
+              "source": "mit-6042j",
+              "locator": "notes ch. 5, §5.2"
+            },
+            {
+              "source": "sundstrom-mathematical-reasoning",
+              "locator": "ch. 4, §4.2"
+            }
+          ]
+        },
+        {
+          "type": "counterexample",
+          "title": "A broken induction: all horses one color",
+          "text": "A classic fallacy claims any $n$ horses share a color. The step argues that in a group of $k+1$ horses, the first $k$ share a color and the last $k$ share a color, and the overlap forces all $k+1$ to match. The overlap is empty when $k=1$: going from $1$ horse to $2$ horses, the two subgroups share no horse. The step fails at the first transition, so nothing propagates. Always test the step at the smallest $k$.",
+          "sourceRefs": [
+            {
+              "source": "mit-6042j",
+              "locator": "notes ch. 5, §5.1-5.3"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Recursion: defining by stages"
+        },
+        {
+          "type": "definition",
+          "title": "Recursive definition",
+          "text": "A recursive definition of a sequence gives initial values (base cases) and a rule producing each later term from earlier ones. The Fibonacci numbers: $F_0=0$, $F_1=1$, and $F_{n}=F_{n-1}+F_{n-2}$ for $n\\ge2$, giving $0,1,1,2,3,5,8,13,\\dots$ Sets can be defined recursively too. A recursive set definition gives base elements, constructor rules building new elements from old ones, and the closing clause that nothing else is in the set. For example, let $S$ be the smallest set of integers with $0\\in S$ and $n+3\\in S$ whenever $n\\in S$; then $S=\\{0,3,6,9,\\ldots\\}$, and properties of all elements of $S$ are proved by structural induction: check the base elements, then show each constructor preserves the property. Binary trees are defined the same way: a binary tree is either empty, or a root with two binary subtrees, and nothing else is a binary tree.",
+          "sourceRefs": [
+            {
+              "source": "hammack-book-of-proof",
+              "locator": "ch. 10, §10.5"
+            },
+            {
+              "source": "mit-6042j",
+              "locator": "notes ch. 6"
+            }
+          ]
+        },
+        {
+          "type": "code",
+          "language": "python",
+          "code": "def fib(n):\n    a, b = 0, 1\n    for _ in range(n):\n        a, b = b, a + b\n    return a\n\nprint([fib(n) for n in range(10)])",
+          "caption": "Iterative Fibonacci from the recursive definition. Expected output: [0, 1, 1, 2, 3, 5, 8, 13, 21, 34]."
+        },
+        {
+          "type": "example",
+          "title": "Proving a recursive bound",
+          "text": "Claim: $F_n\\le2^n$ for all $n\\ge0$. Strong induction: $F_0=0\\le1$ and $F_1=1\\le2$. For $n\\ge2$, $F_n=F_{n-1}+F_{n-2}\\le2^{n-1}+2^{n-2}=3\\cdot2^{n-2}\\le4\\cdot2^{n-2}=2^n$. Two base cases are needed because the recurrence reaches back two steps.",
+          "sourceRefs": [
+            {
+              "synthesis": "Original strong-induction bound for Fibonacci numbers."
+            }
+          ]
+        },
+        {
+          "type": "diagram",
+          "kind": "tree",
+          "caption": "Recursion tree for computing F(5) naively: repeated subproblems F(3) and F(2) show why memoization helps.",
+          "data": {
+            "root": "F(5)",
+            "children": [
+              {
+                "root": "F(4)",
+                "children": [
+                  {
+                    "root": "F(3)",
+                    "children": [
+                      {
+                        "root": "F(2)",
+                        "children": [
+                          "F(1)",
+                          "F(0)"
+                        ]
+                      },
+                      "F(1)"
+                    ]
+                  },
+                  {
+                    "root": "F(2)",
+                    "children": [
+                      "F(1)",
+                      "F(0)"
+                    ]
+                  }
+                ]
+              },
+              {
+                "root": "F(3)",
+                "children": [
+                  {
+                    "root": "F(2)",
+                    "children": [
+                      "F(1)",
+                      "F(0)"
+                    ]
+                  },
+                  {
+                    "root": "F(1)",
+                    "children": []
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "cards": [
+        {
+          "front": "State the induction principle.",
+          "back": "Base case $P(n_0)$ plus step $P(k)\\Rightarrow P(k+1)$ for all $k\\ge n_0$ gives $P(n)$ for all $n\\ge n_0$.",
+          "sourceRefs": [
+            {
+              "source": "hammack-book-of-proof",
+              "locator": "ch. 10, §10.1"
+            }
+          ]
+        },
+        {
+          "front": "What is the inductive hypothesis?",
+          "back": "The assumed statement $P(k)$ for a fixed arbitrary $k$ (or $P$ up to $k$ in strong induction), used to prove $P(k+1)$.",
+          "sourceRefs": [
+            {
+              "source": "sundstrom-mathematical-reasoning",
+              "locator": "ch. 4, §4.1"
+            }
+          ]
+        },
+        {
+          "front": "When is strong induction preferable?",
+          "back": "When $P(k+1)$ depends on several earlier cases, not just $P(k)$, as in factorization or two-step recurrences.",
+          "sourceRefs": [
+            {
+              "source": "hammack-book-of-proof",
+              "locator": "ch. 10, §10.2"
+            }
+          ]
+        },
+        {
+          "front": "Why can a correct step still prove nothing?",
+          "back": "If the base case is false or missing, truth never starts propagating.",
+          "sourceRefs": [
+            {
+              "source": "mit-6042j",
+              "locator": "notes ch. 5, §5.1-5.3"
+            }
+          ]
+        },
+        {
+          "front": "Define the Fibonacci numbers recursively.",
+          "back": "$F_0=0$, $F_1=1$, $F_n=F_{n-1}+F_{n-2}$ for $n\\ge2$.",
+          "sourceRefs": [
+            {
+              "source": "hammack-book-of-proof",
+              "locator": "ch. 10, §10.5"
+            }
+          ]
+        },
+        {
+          "front": "Induction is equivalent to which principle?",
+          "back": "Well-ordering: every nonempty set of natural numbers has a least element.",
+          "sourceRefs": [
+            {
+              "source": "mit-6042j",
+              "locator": "notes ch. 2, §2.1-2.3; ch. 5, §5.3"
+            }
+          ]
+        },
+        {
+          "front": "What are the parts of a recursive definition?",
+          "back": "Base cases plus a rule building later cases from earlier ones: two base cases for a two-step recurrence, and for a recursively defined set, base elements, constructor rules, and a closing clause that nothing else is included.",
+          "sourceRefs": [
+            {
+              "synthesis": "Original card on base cases for recurrences."
+            }
+          ]
+        },
+        {
+          "front": "What is a strengthened induction hypothesis, and when is it used?",
+          "back": "A stronger statement proved in place of the target when the target is too weak to carry its own step; the extra margin makes the step work, as in proving $\\sum_{i=1}^{n}1/i^2\\le2-1/n$ instead of merely $<2$.",
+          "sourceRefs": [
+            {
+              "source": "hammack-book-of-proof",
+              "locator": "ch. 10, §10.1"
+            },
+            {
+              "synthesis": "Original card on strengthening an induction hypothesis."
+            }
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "q": "In an ordinary induction proof, the inductive step must show:",
+          "options": [
+            "$P(k)\\Rightarrow P(k+1)$ for arbitrary $k$ in range",
+            "$P(k)$ is true for one specific $k$, verified directly",
+            "$P(n)$ for every $n$ simultaneously, in a single check",
+            "The base case together with the final, largest case"
+          ],
+          "answer": 0,
+          "explanation": "The step is a general implication from an arbitrary case to the next.",
+          "sourceRefs": [
+            {
+              "source": "hammack-book-of-proof",
+              "locator": "ch. 10, §10.1"
+            }
+          ]
+        },
+        {
+          "q": "The sum $1+3+5+\\cdots+(2n-1)$ equals:",
+          "options": [
+            "$n(n+1)/2$",
+            "$n^2$",
+            "$2n-1$",
+            "$n^2+1$"
+          ],
+          "answer": 1,
+          "explanation": "For $n=4$: $1+3+5+7=16=4^2$, and induction proves the general formula.",
+          "sourceRefs": [
+            {
+              "synthesis": "Original item on the odd-number sum."
+            }
+          ]
+        },
+        {
+          "q": "Strong induction differs from ordinary induction in that the step may assume:",
+          "options": [
+            "Only the base case",
+            "The case $k+1$ itself",
+            "All cases up to $k$",
+            "No earlier cases at all"
+          ],
+          "answer": 2,
+          "explanation": "Strong induction assumes $P(0)$ through $P(k)$ to prove $P(k+1)$.",
+          "sourceRefs": [
+            {
+              "source": "hammack-book-of-proof",
+              "locator": "ch. 10, §10.2"
+            }
+          ]
+        },
+        {
+          "q": "A proof with a valid step but no base case establishes:",
+          "options": [
+            "The claim for all sufficiently large $n$ only",
+            "Nothing about any specific $n$",
+            "The claim for all $n$ anyway",
+            "The claim except at the base"
+          ],
+          "answer": 1,
+          "explanation": "Without a starting truth, the chain of implications has nothing to propagate.",
+          "sourceRefs": [
+            {
+              "source": "mit-6042j",
+              "locator": "notes ch. 5, §5.1-5.3"
+            }
+          ]
+        },
+        {
+          "q": "With $F_0=0$, $F_1=1$, $F_n=F_{n-1}+F_{n-2}$, the value $F_7$ is:",
+          "options": [
+            "$11$",
+            "$8$",
+            "$21$",
+            "$13$"
+          ],
+          "answer": 3,
+          "explanation": "The sequence runs $0,1,1,2,3,5,8,13$, so $F_7=13$.",
+          "sourceRefs": [
+            {
+              "source": "hammack-book-of-proof",
+              "locator": "ch. 10, §10.5"
+            }
+          ]
+        },
+        {
+          "q": "To prove $P(n)$ for all $n\\ge5$ by induction, the base case is:",
+          "options": [
+            "$P(5)$",
+            "$P(1)$",
+            "$P(0)$",
+            "$P(6)$"
+          ],
+          "answer": 0,
+          "explanation": "Induction can start at any base; here the first claimed case is $n=5$.",
+          "sourceRefs": [
+            {
+              "source": "sundstrom-mathematical-reasoning",
+              "locator": "ch. 4, §4.1"
+            }
+          ]
+        },
+        {
+          "q": "The all-horses fallacy breaks because, at the first step, the two subgroups:",
+          "options": [
+            "Have different sizes from each other",
+            "Contain a horse twice",
+            "Share no horse in common",
+            "Are both empty"
+          ],
+          "answer": 2,
+          "explanation": "Going from one horse to two, the overlapping middle is empty, so colors need not match.",
+          "sourceRefs": [
+            {
+              "source": "mit-6042j",
+              "locator": "notes ch. 5, §5.1-5.3"
+            }
+          ]
+        },
+        {
+          "q": "Direct induction on $\\sum_{i=1}^{n}1/i^2<2$ stalls, and strengthening to $\\le2-1/n$ helps, because:",
+          "options": [
+            "The base case is false at the first value of $n$",
+            "The terms of the sum are not rational numbers at all",
+            "The hypothesis gives no margin to absorb the next term",
+            "Strong induction cannot be used for inequalities of this form"
+          ],
+          "answer": 2,
+          "explanation": "Knowing only that the partial sum is below 2 leaves no measured room for the next positive term. The strengthened bound tracks the remaining margin $1/n$, which shrinks by enough to absorb each new term.",
+          "sourceRefs": [
+            {
+              "synthesis": "Original item on strengthened induction hypotheses."
+            }
+          ]
+        }
+      ],
+      "practice": [
+        {
+          "kind": "proof",
+          "prompt": "Prove by induction that for $n\\ge1$: $1+2+\\cdots+n=n(n+1)/2$.",
+          "rubric": [
+            "Base case $n=1$ verified",
+            "Inductive hypothesis stated for arbitrary $k$",
+            "Algebra: $k(k+1)/2+(k+1)=(k+1)(k+2)/2$ shown",
+            "Conclusion stated for all $n\\ge1$"
+          ],
+          "solution": "Base $n=1$: the sum is $1$ and $1\\cdot2/2=1$. Step: fix arbitrary $k\\ge1$ and assume $1+\\cdots+k=k(k+1)/2$. Adding $k+1$ to both sides gives $1+\\cdots+k+(k+1)=k(k+1)/2+(k+1)=(k+1)(k+2)/2$, which is the formula at $k+1$. By induction the formula holds for all $n\\ge1$.",
+          "sourceRefs": [
+            {
+              "source": "hammack-book-of-proof",
+              "locator": "ch. 10, §10.1"
+            }
+          ]
+        },
+        {
+          "kind": "proof",
+          "prompt": "Prove by strong induction that every integer $n\\ge2$ is a product of primes (a single prime counts as a product of one).",
+          "rubric": [
+            "Base case handled",
+            "Composite case split into smaller factors at least $2$",
+            "Strong hypothesis applied to the factors",
+            "Prime case handled separately"
+          ],
+          "solution": "Strong induction on $n\\ge2$. Base: $2$ is prime, a product of one prime. Step: let $n>2$ and assume every integer from $2$ to $n-1$ is a product of primes. If $n$ is prime, done. Otherwise $n=ab$ with $2\\le a,b\\le n-1$; by the strong hypothesis $a$ and $b$ are each products of primes, and concatenating the two products expresses $n$ as a product of primes.",
+          "sourceRefs": [
+            {
+              "source": "mit-6042j",
+              "locator": "notes ch. 5, §5.2"
+            }
+          ]
+        },
+        {
+          "kind": "code",
+          "prompt": "Implement the recurrence $a_0=1$, $a_n=2a_{n-1}+1$ in Python, print the first eight terms, and check the guess $a_n=2^{n+1}-1$ on those terms. State why the check is not yet a proof.",
+          "rubric": [
+            "Recurrence implemented as defined",
+            "Terms printed match hand computation: 1, 3, 7, 15, ...",
+            "Formula checked on the printed range",
+            "Finite check versus proof distinction stated"
+          ],
+          "solution": "```python\na = 1\nterms = [a]\nfor _ in range(7):\n    a = 2 * a + 1\n    terms.append(a)\nprint(terms)  # [1, 3, 7, 15, 31, 63, 127, 255]\nprint(all(terms[n] == 2 ** (n + 1) - 1 for n in range(8)))  # True\n```\nThe printed terms match $2^{n+1}-1$ for $n=0$ to $7$, and the second line checks the guess on exactly those terms. Checking finitely many terms is not a proof for all $n$; induction is: base $a_0=1=2^1-1$, and if $a_k=2^{k+1}-1$ then $a_{k+1}=2(2^{k+1}-1)+1=2^{k+2}-1$.",
+          "sourceRefs": [
+            {
+              "synthesis": "Original coding exercise on a first-order recurrence."
+            }
+          ]
+        },
+        {
+          "kind": "proof",
+          "prompt": "Let $S$ be the smallest set of integers such that $0\\in S$ and $n+3\\in S$ whenever $n\\in S$. List the first five elements of $S$, and prove by structural induction that every element of $S$ is a multiple of $3$.",
+          "rubric": [
+            "First elements listed: 0, 3, 6, 9, 12",
+            "Base element 0 shown to be a multiple of 3",
+            "Constructor step: if n is a multiple of 3 then n+3 is",
+            "Closing clause invoked: base and constructor cases cover all of S"
+          ],
+          "solution": "Applying the constructor repeatedly from $0$ gives $0,3,6,9,12,\\ldots$ Structural induction: the base element $0=3\\cdot0$ is a multiple of $3$. If $n=3k$ is a multiple of $3$, then the constructor produces $n+3=3k+3=3(k+1)$, also a multiple of $3$. Since $S$ contains nothing beyond what the base element and constructor produce, every element of $S$ is a multiple of $3$.",
+          "sourceRefs": [
+            {
+              "source": "mit-6042j",
+              "locator": "notes ch. 6"
+            },
+            {
+              "synthesis": "Original structural-induction exercise on a recursively defined set."
+            }
+          ]
+        }
+      ],
+      "codeNote": "Python exercises included: computing recursively defined sequences and checking closed forms on finite ranges.",
+      "lecture": {
+        "shortOutline": [
+          "Claims about every natural number",
+          "Base case and inductive step",
+          "A first induction proof",
+          "Strong induction",
+          "Recursive definitions",
+          "Induction pitfalls"
+        ],
+        "deepOutline": [
+          "Why checking cases never finishes",
+          "The induction principle",
+          "Dominoes and well-ordering",
+          "Sum of odd numbers, proved",
+          "An exponential inequality",
+          "The missing-base trap",
+          "Strong induction",
+          "Prime divisors by strong induction",
+          "The all-horses fallacy",
+          "Defining sequences recursively",
+          "Recursively defined sets and structural induction",
+          "Fibonacci numbers and bounds",
+          "Recursion trees and repeated work"
+        ]
+      }
+    },
+    {
+      "id": "proof-techniques-i",
+      "title": "Proof techniques I (direct/contrapositive/contradiction)",
+      "minutes": 180,
+      "accelerated": true,
+      "prereqs": [
+        "logic-and-quantifiers"
+      ],
+      "entry": "A proof is an argument that leaves no room for the claim to be false, built step by step from definitions and earlier results. This unit teaches the three workhorse strategies for proving if-then claims. A direct proof walks from hypothesis to conclusion. A contrapositive proof proves the flipped, negated version, which is often easier because the negated conclusion hands you something concrete. A proof by contradiction assumes the claim fails and derives an impossibility. Knowing which door to try first, and how to open each one cleanly, is most of early proof craft.",
+      "objectives": [
+        "Write a direct proof of an implication from definitions, with an arbitrary element",
+        "Convert an implication to its contrapositive and prove that instead when it is easier",
+        "Structure a proof by contradiction and identify the contradiction explicitly",
+        "Choose among the three strategies based on the shape of the hypothesis and conclusion"
+      ],
+      "blocks": [
+        {
+          "type": "para",
+          "text": "To prove $\\forall x,\\ (P(x)\\Rightarrow Q(x))$, the standard opening is: let $x$ be arbitrary, assume $P(x)$, and derive $Q(x)$ using definitions, algebra, and known results. Every step must follow from previous steps; examples can guide intuition but never substitute for the general argument. Definitions are unfolded at the start (asking \"what does even mean?\") and folded back at the end (concluding \"so the result is even\").",
+          "sourceRefs": [
+            {
+              "source": "hammack-book-of-proof",
+              "locator": "ch. 4, §4.3"
+            },
+            {
+              "source": "sundstrom-mathematical-reasoning",
+              "locator": "ch. 3, §3.1"
+            }
+          ]
+        },
+        {
+          "type": "definition",
+          "title": "Even, odd, divides",
+          "text": "An integer $n$ is even when $n=2k$ for some integer $k$, and odd when $n=2k+1$ for some integer $k$. For integers $a$ and $b$ with $a\\ne0$, $a$ divides $b$, written $a\\mid b$, when $b=ak$ for some integer $k$. Every integer is exactly one of even or odd.",
+          "sourceRefs": [
+            {
+              "source": "hammack-book-of-proof",
+              "locator": "ch. 4, §4.2"
+            },
+            {
+              "source": "sundstrom-mathematical-reasoning",
+              "locator": "ch. 1, §1.1-1.2"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Direct proof"
+        },
+        {
+          "type": "example",
+          "title": "Direct: even plus even is even",
+          "text": "Claim: the sum of two even integers is even. Let $a$ and $b$ be even, so $a=2k$ and $b=2m$ for integers $k,m$. Then $a+b=2k+2m=2(k+m)$, and $k+m$ is an integer, so $a+b$ is even by definition. The proof is short because unfolding the definition immediately supplies the witness $k+m$.",
+          "sourceRefs": [
+            {
+              "synthesis": "Original direct proof from the definition of even."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "title": "Direct: divisibility is transitive",
+          "text": "Claim: if $a\\mid b$ and $b\\mid c$ then $a\\mid c$. By definition $b=ak$ and $c=bm$ for integers $k,m$. Substituting, $c=(ak)m=a(km)$, and $km$ is an integer, so $a\\mid c$.",
+          "sourceRefs": [
+            {
+              "source": "hammack-book-of-proof",
+              "locator": "ch. 4, §4.3"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Contrapositive proof"
+        },
+        {
+          "type": "example",
+          "title": "Contrapositive: square even implies base even",
+          "text": "Claim: if $n^2$ is even then $n$ is even. Direct proof stalls: $n^2=2k$ does not directly exhibit $n$ as twice something. Contrapositive: if $n$ is odd then $n^2$ is odd. Write $n=2k+1$; then $n^2=4k^2+4k+1=2(2k^2+2k)+1$, which is odd. Hence the contrapositive, and therefore the original, holds.",
+          "sourceRefs": [
+            {
+              "source": "hammack-book-of-proof",
+              "locator": "ch. 5, §5.1"
+            },
+            {
+              "source": "sundstrom-mathematical-reasoning",
+              "locator": "ch. 3, §3.2"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Proof by contradiction"
+        },
+        {
+          "type": "para",
+          "text": "To prove a statement $S$ by contradiction, assume $\\neg S$ and derive a falsehood: a statement and its negation, or a known false fact. Since the assumption leads to impossibility, $\\neg S$ is false and $S$ is true. For an implication $P\\Rightarrow Q$, the assumption is $P$ together with $\\neg Q$. Contradiction is the natural tool for nonexistence claims and for statements whose negation gives strong structure.",
+          "sourceRefs": [
+            {
+              "source": "hammack-book-of-proof",
+              "locator": "ch. 6, §6.1"
+            },
+            {
+              "source": "velleman-how-to-prove-it",
+              "locator": "ch. 3, §3.2"
+            }
+          ]
+        },
+        {
+          "type": "theorem",
+          "title": "The square root of 2 is irrational",
+          "text": "There is no rational number whose square is $2$; equivalently, $\\sqrt{2}$ is irrational.",
+          "proof": "Suppose for contradiction that $\\sqrt{2}=p/q$ with integers $p,q$, $q>0$, and the fraction in lowest terms, so $p$ and $q$ share no common factor above $1$. Then $p^2=2q^2$, so $p^2$ is even, hence $p$ is even by the contrapositive result above; write $p=2r$. Substituting gives $4r^2=2q^2$, so $q^2=2r^2$ is even and $q$ is even too. Then $2$ divides both $p$ and $q$, contradicting lowest terms. The assumption is impossible, so $\\sqrt{2}$ is irrational.",
+          "sourceRefs": [
+            {
+              "source": "hammack-book-of-proof",
+              "locator": "ch. 6, §6.1"
+            },
+            {
+              "source": "mit-6042j",
+              "locator": "notes §1.7-1.9"
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "title": "Contradiction: no largest integer",
+          "text": "Claim: there is no largest integer. Suppose $N$ were the largest integer. Then $N+1$ is an integer larger than $N$, contradicting maximality. So no largest integer exists. The proof is tiny because the negated claim hands over a concrete object, $N$, to build a bigger one from.",
+          "sourceRefs": [
+            {
+              "synthesis": "Original short proof by contradiction."
+            }
+          ]
+        },
+        {
+          "type": "counterexample",
+          "title": "Proof by example is not a proof",
+          "text": "Checking many cases does not prove a claim about all integers, and a pattern can hold for a long run and then fail. The polynomial $f(n)=n^2+n+41$ takes prime values for $n=0,1,\\ldots,39$, which invites the conjecture that it always does; but $f(40)=1600+40+41=1681=41^2$ is composite. Nonexhaustive examples refute universal claims (one counterexample suffices) but cannot prove them; the exception is exhaustive verification over a finite domain, where checking every case really is a proof, a method later units use deliberately. The asymmetry comes straight from the quantifiers in the logic unit.",
+          "sourceRefs": [
+            {
+              "source": "mit-6042j",
+              "locator": "notes §1.1 (Proposition 1.1.3)"
+            }
+          ]
+        },
+        {
+          "type": "warning",
+          "title": "Common error",
+          "text": "Circular reasoning and assuming the conclusion. Beginning a proof of $P\\Rightarrow Q$ by supposing $Q$ as well, or restating the goal in algebraic disguise and deriving a truth, proves nothing. Track what is assumed, what is known, and what remains to show."
+        },
+        {
+          "type": "diagram",
+          "kind": "flow",
+          "caption": "Choosing a strategy: start direct; if the hypothesis is unusable, try the contrapositive; if the claim is a nonexistence statement, try contradiction.",
+          "data": {
+            "nodes": [
+              "State goal P implies Q",
+              "Try direct: assume P, derive Q",
+              "Stuck? Assume not Q, derive not P",
+              "Nonexistence claim? Assume it exists, derive falsehood"
+            ],
+            "edges": [
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                2
+              ],
+              [
+                0,
+                3
+              ]
+            ]
+          }
+        }
+      ],
+      "cards": [
+        {
+          "front": "Opening move for $\\forall x,\\ (P(x)\\Rightarrow Q(x))$?",
+          "back": "Let $x$ be arbitrary, assume $P(x)$, and derive $Q(x)$ from definitions and known results.",
+          "sourceRefs": [
+            {
+              "source": "hammack-book-of-proof",
+              "locator": "ch. 4, §4.3"
+            }
+          ]
+        },
+        {
+          "front": "When is the contrapositive easier?",
+          "back": "When $\\neg Q$ is concrete and usable while $P$ is awkward, e.g. $P$ says something is not of a form.",
+          "sourceRefs": [
+            {
+              "source": "hammack-book-of-proof",
+              "locator": "ch. 5, §5.1"
+            }
+          ]
+        },
+        {
+          "front": "Structure of proof by contradiction?",
+          "back": "Assume the negation of the goal, derive a falsehood, conclude the goal holds.",
+          "sourceRefs": [
+            {
+              "source": "hammack-book-of-proof",
+              "locator": "ch. 6, §6.1"
+            }
+          ]
+        },
+        {
+          "front": "Key step in proving $\\sqrt{2}$ irrational?",
+          "back": "From $p^2=2q^2$ in lowest terms, both $p$ and $q$ turn out even, contradicting lowest terms.",
+          "sourceRefs": [
+            {
+              "source": "hammack-book-of-proof",
+              "locator": "ch. 6, §6.1"
+            }
+          ]
+        },
+        {
+          "front": "Define $a\\mid b$.",
+          "back": "$b=ak$ for some integer $k$ (with $a\\ne0$).",
+          "sourceRefs": [
+            {
+              "source": "sundstrom-mathematical-reasoning",
+              "locator": "ch. 3, §3.1"
+            }
+          ]
+        },
+        {
+          "front": "Why do nonexhaustive examples not prove universal claims?",
+          "back": "Unchecked cases remain, and one of them may fail; examples then refute, via a single counterexample. Checking every case of a finite domain is different: that exhaustive check is a proof.",
+          "sourceRefs": [
+            {
+              "source": "hammack-book-of-proof",
+              "locator": "ch. 9, §9.1"
+            }
+          ]
+        },
+        {
+          "front": "What do you assume to prove $P\\Rightarrow Q$ by contradiction?",
+          "back": "$P$ and $\\neg Q$ together, then derive a falsehood.",
+          "sourceRefs": [
+            {
+              "source": "velleman-how-to-prove-it",
+              "locator": "ch. 3, §3.2"
+            }
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "q": "To prove: if $n$ is odd then $n^2$ is odd, a direct proof begins by writing:",
+          "options": [
+            "$n=2k$ for some integer $k$",
+            "$n^2=2k+1$ for some integer $k$",
+            "$n=2k+1$ for some integer $k$",
+            "$n$ as a fraction $p/q$"
+          ],
+          "answer": 2,
+          "explanation": "Unfold the definition of odd for the hypothesis: $n=2k+1$.",
+          "sourceRefs": [
+            {
+              "source": "hammack-book-of-proof",
+              "locator": "ch. 4, §4.2-4.3"
+            }
+          ]
+        },
+        {
+          "q": "The contrapositive of: if $n^2$ is odd then $n$ is odd, is:",
+          "options": [
+            "If $n$ is even then $n^2$ is even",
+            "If $n$ is odd then $n^2$ is odd",
+            "If $n^2$ is even then $n$ is even",
+            "If $n$ is not odd then $n^2$ is odd"
+          ],
+          "answer": 0,
+          "explanation": "Negate and swap: $n$ not odd (even) implies $n^2$ not odd (even).",
+          "sourceRefs": [
+            {
+              "source": "hammack-book-of-proof",
+              "locator": "ch. 5, §5.1"
+            }
+          ]
+        },
+        {
+          "q": "In the proof that $\\sqrt{2}$ is irrational, the contradiction is that:",
+          "options": [
+            "$p$ and $q$ are both odd, against lowest terms",
+            "$q$ must equal zero, against lowest terms",
+            "$p^2$ is odd while $2q^2$ is even, against lowest terms",
+            "$2$ divides both $p$ and $q$, against lowest terms"
+          ],
+          "answer": 3,
+          "explanation": "Both numerator and denominator come out even, contradicting the fraction being reduced.",
+          "sourceRefs": [
+            {
+              "source": "hammack-book-of-proof",
+              "locator": "ch. 6, §6.1"
+            }
+          ]
+        },
+        {
+          "q": "Proof by contradiction of a statement $S$ assumes:",
+          "options": [
+            "$S$ and derives $S$",
+            "$\\neg S$ and derives a falsehood",
+            "$S$ and derives a falsehood",
+            "Neither $S$ nor $\\neg S$"
+          ],
+          "answer": 1,
+          "explanation": "The negation is assumed and shown impossible, so $S$ holds.",
+          "sourceRefs": [
+            {
+              "source": "velleman-how-to-prove-it",
+              "locator": "ch. 3, §3.2"
+            }
+          ]
+        },
+        {
+          "q": "If $a\\mid b$ and $a\\mid c$, then $a$ divides:",
+          "options": [
+            "$b/c$ in general",
+            "Only the product $bc$",
+            "Neither sum nor difference",
+            "$b+c$ and $b-c$"
+          ],
+          "answer": 3,
+          "explanation": "Write $b=ak$, $c=am$; then $b+c=a(k+m)$ and $b-c=a(k-m)$.",
+          "sourceRefs": [
+            {
+              "synthesis": "Original item on divisibility of sums."
+            }
+          ]
+        },
+        {
+          "q": "Which claim is most naturally proved by contradiction?",
+          "options": [
+            "The sum of two odds is even",
+            "If $n$ is even then $n+2$ is even",
+            "There is no smallest positive rational",
+            "Divisibility is transitive"
+          ],
+          "answer": 2,
+          "explanation": "Nonexistence claims: assume a smallest positive rational exists and halve it for a contradiction.",
+          "sourceRefs": [
+            {
+              "synthesis": "Original item on strategy choice."
+            }
+          ]
+        },
+        {
+          "q": "A direct proof that the product of two odd integers is odd computes:",
+          "options": [
+            "$(2k)(2m)=4km$",
+            "$(2k+1)(2m+1)=2(2km+k+m)+1$",
+            "$(2k+1)+(2m+1)=2(k+m+1)$",
+            "$(2k+1)^2=4k^2+4k+1$ only"
+          ],
+          "answer": 1,
+          "explanation": "Expanding gives twice an integer plus one, which is the definition of odd.",
+          "sourceRefs": [
+            {
+              "synthesis": "Original item on a direct parity proof."
+            }
+          ]
+        }
+      ],
+      "practice": [
+        {
+          "kind": "proof",
+          "prompt": "Prove directly: if $a\\mid b$ and $a\\mid c$ then $a\\mid(b+c)$.",
+          "rubric": [
+            "Definitions unfolded with witnesses",
+            "Sum factored as $a$ times an integer",
+            "Conclusion folded back to divisibility"
+          ],
+          "solution": "Since $a\\mid b$ and $a\\mid c$, write $b=ak$ and $c=am$ for integers $k,m$. Then $b+c=ak+am=a(k+m)$, and $k+m$ is an integer, so $a\\mid(b+c)$ by definition.",
+          "sourceRefs": [
+            {
+              "source": "hammack-book-of-proof",
+              "locator": "ch. 4, §4.3"
+            }
+          ]
+        },
+        {
+          "kind": "proof",
+          "prompt": "Prove by contrapositive: for an integer $n$, if $3n+2$ is odd then $n$ is odd.",
+          "rubric": [
+            "Contrapositive stated correctly",
+            "Even case written as $n=2k$ and substituted",
+            "Result shown even, conclusion drawn"
+          ],
+          "solution": "Contrapositive: if $n$ is even then $3n+2$ is even. Write $n=2k$; then $3n+2=6k+2=2(3k+1)$, which is even. The contrapositive holds, so the original implication holds: if $3n+2$ is odd then $n$ is odd.",
+          "sourceRefs": [
+            {
+              "source": "sundstrom-mathematical-reasoning",
+              "locator": "ch. 3, §3.2"
+            }
+          ]
+        },
+        {
+          "kind": "proof",
+          "prompt": "Prove by contradiction: there is no smallest positive rational number.",
+          "rubric": [
+            "Negation assumed: a smallest positive rational exists",
+            "A smaller positive rational constructed, e.g. half of it",
+            "Contradiction identified explicitly"
+          ],
+          "solution": "Suppose for contradiction that $r$ is a smallest positive rational. Then $r/2$ is rational (half of a rational) and positive, and $r/2<r$ since $r>0$. This contradicts the minimality of $r$. Hence no smallest positive rational exists.",
+          "sourceRefs": [
+            {
+              "synthesis": "Original practice: nonexistence by contradiction."
+            }
+          ]
+        }
+      ],
+      "codeNote": "n/a: pure proof unit — the strategies are logical, not computational; finite checks cannot replace any of the three proof forms, so no code exercise is assigned.",
+      "lecture": {
+        "shortOutline": [
+          "What a proof must do",
+          "Direct proof from definitions",
+          "Contrapositive proof",
+          "Proof by contradiction",
+          "The irrationality of root two",
+          "Choosing a strategy"
+        ],
+        "deepOutline": [
+          "Proofs versus examples",
+          "Unfolding and folding definitions",
+          "Even, odd, and divides",
+          "Direct proof: parity and divisibility",
+          "When direct proof stalls",
+          "Contrapositive: flipping the goal",
+          "Square even implies base even",
+          "Proof by contradiction",
+          "Root two is irrational",
+          "Nonexistence claims",
+          "Circular reasoning traps",
+          "Strategy selection guide"
+        ]
+      }
+    },
+    {
+      "id": "proof-techniques-ii",
+      "title": "Proof techniques II (cases, extremal, invariants)",
+      "minutes": 170,
+      "accelerated": false,
+      "prereqs": [
+        "proof-techniques-i",
+        "induction-and-recursion"
+      ],
+      "entry": "Some claims resist a single straight-line argument but yield to structure. Proof by cases splits the possibilities into a few kinds and settles each kind separately, like checking even and odd. Extremal arguments pick the largest or smallest object of some sort and show it must have the desired property, because anything else could be improved. Invariant arguments find a quantity that never changes while a process runs, which rules out outcomes where that quantity differs. These three moves recur across combinatorics, algorithms, geometry, and puzzle-like problems, and each has a characteristic failure mode to avoid.",
+      "objectives": [
+        "Split a proof into exhaustive cases and verify each case, including boundary cases",
+        "Use an extremal choice (maximum or minimum) and justify that it exists",
+        "Find an invariant or monovariant for a process and use it to rule out outcomes",
+        "Recognize which of the three techniques fits a problem's structure"
+      ],
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "Proof by cases"
+        },
+        {
+          "type": "example",
+          "title": "Cases: n squared plus n is even",
+          "text": "Claim: for every integer $n$, $n^2+n$ is even. Case 1, $n$ even: $n=2k$, so $n^2+n=4k^2+2k=2(2k^2+k)$, even. Case 2, $n$ odd: $n=2k+1$, so $n^2+n=(4k^2+4k+1)+(2k+1)=4k^2+6k+2=2(2k^2+3k+1)$, even. Every integer is even or odd, so the cases are exhaustive and the claim holds. Equivalently, $n^2+n=n(n+1)$ is a product of consecutive integers, one of which is even.",
+          "sourceRefs": [
+            {
+              "synthesis": "Original proof by parity cases."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "title": "Cases: absolute value inequality",
+          "text": "Claim: $|x+y|\\le|x|+|y|$ for all reals $x,y$. If $x+y\\ge0$, then $|x+y|=x+y\\le|x|+|y|$ since $x\\le|x|$ and $y\\le|y|$. If $x+y<0$, then $|x+y|=-(x+y)=(-x)+(-y)\\le|x|+|y|$ since $-x\\le|x|$ and $-y\\le|y|$. The two cases cover all possibilities, proving the triangle inequality for reals.",
+          "sourceRefs": [
+            {
+              "synthesis": "Original case proof of the triangle inequality on the line."
+            }
+          ]
+        },
+        {
+          "type": "warning",
+          "title": "Common error",
+          "text": "Missing a case, especially a boundary case. Splitting into positive and negative forgets zero; splitting into even and odd is safe for integers but meaningless for reals. State why the cases cover everything before proving each one."
+        },
+        {
+          "type": "heading",
+          "text": "Extremal arguments"
+        },
+        {
+          "type": "para",
+          "text": "An extremal argument chooses an object that maximizes or minimizes some quantity, then uses optimality to force structure: if the chosen object lacked the desired property, a better one could be built, contradicting the choice. The choice must be legitimate: a maximum over a finite nonempty set always exists, and a minimum over a nonempty set of natural numbers exists by well-ordering. Over infinite sets of reals, a supremum need not be attained, so extremal choices there need extra care.",
+          "sourceRefs": [
+            {
+              "source": "mit-6042j",
+              "locator": "notes ch. 2, §2.1-2.3"
+            },
+            {
+              "synthesis": "General extremal-optimization method, original exposition; the least-counterexample special case is the subject of Hammack ch. 10, §10.3, and the broader method is a generalization of it."
+            }
+          ]
+        },
+        {
+          "type": "theorem",
+          "title": "Closest pair among finitely many points",
+          "text": "Among any finite set of at least two points in the plane, there exist two distinct points whose distance is minimal among all pairs.",
+          "proof": "There are finitely many pairs of distinct points, hence finitely many distances, a nonempty finite set of nonnegative reals. A finite nonempty set of reals has a least element, and any pair attaining it is a closest pair.",
+          "sourceRefs": [
+            {
+              "synthesis": "Original synthesis: extremal choice over a finite set of distances."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "title": "Extremal: a shortest walk has no repeated vertex",
+          "text": "A graph is a set of vertices (points) together with edges joining pairs of vertices; two vertices are connected if some sequence of edges leads from one to the other. A walk in a graph is a sequence of vertices joined by edges, with repeats allowed; a path, in standard terminology, already forbids repeated vertices, so the extremal claim is about walks. In a finite graph, consider a shortest walk (fewest edges) between two connected vertices $u$ and $v$; one exists because walk lengths are natural numbers and at least one walk exists. Claim it repeats no vertex. If some vertex appeared twice, deleting the loop between the two occurrences would give a strictly shorter $u$ to $v$ walk, contradicting minimality. Optimality alone forces the structure, and the shortest walk is therefore a path.",
+          "sourceRefs": [
+            {
+              "synthesis": "Original extremal argument about shortest walks."
+            }
+          ]
+        },
+        {
+          "type": "counterexample",
+          "title": "Extremal choice that does not exist",
+          "text": "There is no smallest positive real number: for any candidate $x>0$, the number $x/2$ is positive and smaller. An argument beginning choose the smallest positive real satisfying some property is invalid unless existence is proved, for instance by finiteness or by restricting to natural numbers. Contrast: there is a smallest positive integer, namely $1$.",
+          "sourceRefs": [
+            {
+              "source": "mit-6042j",
+              "locator": "notes ch. 2, §2.1-2.3"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Invariants and monovariants"
+        },
+        {
+          "type": "definition",
+          "title": "Invariant and monovariant",
+          "text": "An invariant of a process is a quantity that stays the same at every step. A monovariant is a quantity that moves in only one direction, for instance a natural number that strictly decreases at every step. Invariants rule out unreachable states: if the quantity differs between start and target, the target cannot be reached. A strictly decreasing natural-number monovariant proves a process must terminate.",
+          "sourceRefs": [
+            {
+              "source": "mit-6042j",
+              "locator": "notes ch. 5, §5.4"
+            },
+            {
+              "synthesis": "Standard invariant and monovariant terminology, synthesized for this unit."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "title": "Invariant: coloring a chessboard",
+          "text": "A standard chessboard has $32$ black and $32$ white squares. Remove two opposite corners; both are the same color, say white, leaving $32$ black and $30$ white squares. A domino always covers one black and one white square, so any tiling by dominoes covers equal numbers of each color. The difference between black and white counts is invariant under placing dominoes, and it is $2$, not $0$, so the mutilated board cannot be tiled by dominoes.",
+          "sourceRefs": [
+            {
+              "synthesis": "Original presentation of the classic chessboard coloring invariant."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "title": "Invariant and monovariant: a conserved parity and a shrinking total",
+          "text": "A process acts on a list of integers: a move picks two entries $a$ and $b$ and replaces them by $a+1$ and $b-1$. The total sum is invariant, since $(a+1)+(b-1)=a+b$ and all other entries are untouched. So a list starting as $[3,0,0]$, with total $3$, can never become $[2,2,2]$, with total $6$, no matter how moves are chosen. A monovariant at work: start with a list of nonnegative integers and repeatedly pick two positive entries $a$ and $b$, replacing them by $|a-b|$ and $0$. The parity of the total is invariant, since $|a-b|$ has the same parity as $a+b$. The total itself is a monovariant: when both entries are positive, $|a-b|<a+b$, so the total strictly decreases. A nonnegative integer cannot decrease forever, so the process must stop, with at most one positive entry left, and that entry has the same parity as the starting total. Before using any candidate invariant, verify it on one generic step exactly as here, with arbitrary values rather than a numeric trial.",
+          "sourceRefs": [
+            {
+              "synthesis": "Original invariant example with a conserved total."
+            }
+          ]
+        },
+        {
+          "type": "diagram",
+          "kind": "table",
+          "caption": "The three techniques at a glance.",
+          "data": {
+            "headers": [
+              "Technique",
+              "Opening move",
+              "Typical failure"
+            ],
+            "rows": [
+              [
+                "Cases",
+                "Split into exhaustive kinds",
+                "A missing or boundary case"
+              ],
+              [
+                "Extremal",
+                "Choose a largest or smallest object",
+                "The extremum does not exist"
+              ],
+              [
+                "Invariant",
+                "Find a quantity never changing",
+                "Quantity actually changes on some step"
+              ]
+            ]
+          }
+        }
+      ],
+      "cards": [
+        {
+          "front": "What must a case split satisfy?",
+          "back": "The cases must be exhaustive: every object lies in at least one case. Overlap is allowed, gaps are not.",
+          "sourceRefs": [
+            {
+              "source": "hammack-book-of-proof",
+              "locator": "ch. 4, §4.4"
+            }
+          ]
+        },
+        {
+          "front": "Why does an extremal choice need justification?",
+          "back": "A maximum or minimum may not exist, e.g. there is no smallest positive real. A nonempty finite set of reals (more generally, a nonempty finite totally ordered set) always has both, and well-ordering guarantees a minimum for every nonempty subset of $\\mathbb{N}$. An empty set has neither, and a finite partially ordered set may have neither a maximum nor a minimum.",
+          "sourceRefs": [
+            {
+              "source": "mit-6042j",
+              "locator": "notes ch. 2, §2.1-2.3"
+            }
+          ]
+        },
+        {
+          "front": "Define an invariant.",
+          "back": "A quantity unchanged by every step of a process; differing values at start and target prove the target unreachable.",
+          "sourceRefs": [
+            {
+              "source": "mit-6042j",
+              "locator": "notes ch. 5, §5.4"
+            }
+          ]
+        },
+        {
+          "front": "What does a decreasing natural monovariant prove?",
+          "back": "Termination: a natural number cannot strictly decrease forever.",
+          "sourceRefs": [
+            {
+              "synthesis": "Original card on monovariants and termination."
+            }
+          ]
+        },
+        {
+          "front": "Chessboard invariant: why can a board with two opposite corners removed not be tiled by dominoes?",
+          "back": "Dominoes cover one square of each color, but removing two same-color corners leaves unequal color counts.",
+          "sourceRefs": [
+            {
+              "synthesis": "Original card on the coloring invariant."
+            }
+          ]
+        },
+        {
+          "front": "Extremal idea in one sentence?",
+          "back": "Choose an optimal object; if it lacked the desired property, a better object would exist, contradicting optimality.",
+          "sourceRefs": [
+            {
+              "synthesis": "General extremal-choice idea, original exposition, generalizing the least-counterexample method of Hammack ch. 10, §10.3."
+            },
+            {
+              "synthesis": "Original card on extremal choice."
+            }
+          ]
+        },
+        {
+          "front": "First check before using a candidate invariant?",
+          "back": "Verify it is unchanged on one generic step of the process, with arbitrary values.",
+          "sourceRefs": [
+            {
+              "synthesis": "Original card on verifying invariants."
+            }
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "q": "A proof by cases is valid only if the cases:",
+          "options": [
+            "Together cover all possibilities",
+            "Are pairwise disjoint",
+            "Are each infinite",
+            "Number exactly two"
+          ],
+          "answer": 0,
+          "explanation": "Exhaustiveness is required; disjointness and the count of cases are not.",
+          "sourceRefs": [
+            {
+              "source": "hammack-book-of-proof",
+              "locator": "ch. 4, §4.4"
+            }
+          ]
+        },
+        {
+          "q": "For every integer $n$, $n(n+1)$ is:",
+          "options": [
+            "Always even",
+            "Always odd",
+            "Even only for even $n$",
+            "A perfect square"
+          ],
+          "answer": 0,
+          "explanation": "One of two consecutive integers is even, so their product is even.",
+          "sourceRefs": [
+            {
+              "synthesis": "Original item on consecutive integers."
+            }
+          ]
+        },
+        {
+          "q": "Which extremal choice is always legitimate?",
+          "options": [
+            "Smallest positive real in a nonempty set of reals",
+            "Largest element of a finite nonempty set of reals",
+            "Smallest element of a nonempty open interval of reals",
+            "Largest prime in the nonempty set of all primes"
+          ],
+          "answer": 1,
+          "explanation": "Finite nonempty sets of reals attain their maximum and minimum. Each alternative drops a needed hypothesis: finiteness, or a set that actually attains its bound.",
+          "sourceRefs": [
+            {
+              "source": "mit-6042j",
+              "locator": "notes ch. 2, §2.1-2.3"
+            }
+          ]
+        },
+        {
+          "q": "Removing two opposite corners of a chessboard leaves color counts:",
+          "options": [
+            "$31$ and $31$",
+            "$32$ and $32$",
+            "$30$ and $30$",
+            "$32$ and $30$"
+          ],
+          "answer": 3,
+          "explanation": "Opposite corners share a color, so one color loses two squares: $32$ versus $30$.",
+          "sourceRefs": [
+            {
+              "synthesis": "Original item on the chessboard invariant."
+            }
+          ]
+        },
+        {
+          "q": "If a quantity is invariant under every move and differs between start and target, then:",
+          "options": [
+            "The target is reachable in many moves",
+            "The process must terminate",
+            "The target is unreachable",
+            "The quantity was miscomputed"
+          ],
+          "answer": 2,
+          "explanation": "Reaching the target would require the invariant to change, which no move allows.",
+          "sourceRefs": [
+            {
+              "source": "mit-6042j",
+              "locator": "notes ch. 5, §5.4"
+            }
+          ]
+        },
+        {
+          "q": "A shortest walk between two vertices repeats no vertex because:",
+          "options": [
+            "Walks are defined that way, with repeated vertices already forbidden",
+            "Deleting a loop would give a shorter walk",
+            "Vertices have finite degree",
+            "The graph is finite"
+          ],
+          "answer": 1,
+          "explanation": "Walks may repeat vertices by definition. A repeated vertex in a shortest walk creates a deletable loop, contradicting minimality.",
+          "sourceRefs": [
+            {
+              "synthesis": "Original item on the extremal path argument."
+            }
+          ]
+        },
+        {
+          "q": "Splitting reals into positive and negative cases forgets:",
+          "options": [
+            "Zero",
+            "The rationals",
+            "The integers",
+            "Large values"
+          ],
+          "answer": 0,
+          "explanation": "Zero is neither positive nor negative, so the split is not exhaustive.",
+          "sourceRefs": [
+            {
+              "synthesis": "Original item on missing boundary cases."
+            }
+          ]
+        },
+        {
+          "q": "A process acts on a finite list of nonnegative integers, repeatedly replacing two positive entries $a$ and $b$ by $|a-b|$ and $0$. Which quantity proves the process must terminate?",
+          "options": [
+            "The parity of the total, which stays fixed at every step of the process",
+            "The number of distinct values appearing in the list at each step",
+            "The largest entry, which strictly drops at every single step",
+            "The total sum, which strictly decreases at every step"
+          ],
+          "answer": 3,
+          "explanation": "With $a,b$ positive, $|a-b|<a+b$, so the total strictly decreases and, being a nonnegative integer, cannot decrease forever. Parity is an invariant, not a termination measure, and the largest entry need not drop when the chosen pair lies elsewhere.",
+          "sourceRefs": [
+            {
+              "synthesis": "Original item on monovariants and termination."
+            }
+          ]
+        }
+      ],
+      "practice": [
+        {
+          "kind": "proof",
+          "prompt": "Prove by cases that for every integer $n$, $n^2$ leaves remainder $0$ or $1$ on division by $4$.",
+          "rubric": [
+            "Cases cover all integers, e.g. even and odd",
+            "Even case: $(2k)^2=4k^2$, remainder $0$",
+            "Odd case: $(2k+1)^2=4(k^2+k)+1$, remainder $1$"
+          ],
+          "solution": "Every integer is even or odd. If $n=2k$ is even, $n^2=4k^2$, remainder $0$ on division by $4$. If $n=2k+1$ is odd, $n^2=4k^2+4k+1=4(k^2+k)+1$, remainder $1$. The cases are exhaustive, so every square leaves remainder $0$ or $1$ modulo $4$; in particular no square leaves remainder $2$ or $3$.",
+          "sourceRefs": [
+            {
+              "synthesis": "Original practice: squares modulo 4 by cases."
+            }
+          ]
+        },
+        {
+          "kind": "proof",
+          "prompt": "Use an extremal argument to prove: in any finite set of integers with at least two elements, there are two distinct elements whose difference is minimal in absolute value among all pairs, and that difference is at most the spread divided by one less than the number of elements. You may prove only existence of a closest pair if the bound is too much; state which you proved.",
+          "rubric": [
+            "Finiteness used to guarantee a minimum exists",
+            "Closest pair identified from the minimum",
+            "Bound, if attempted, argued via sorted gaps summing to the spread"
+          ],
+          "solution": "Existence: there are finitely many pairs of distinct elements, hence finitely many absolute differences, a nonempty finite set of nonnegative integers, which has a least element; any pair attaining it is a closest pair. Bound: sort the elements $x_1<\\cdots<x_m$. The $m-1$ gaps $x_{i+1}-x_i$ sum to the spread $x_m-x_1$, so the smallest gap is at most the spread divided by $m-1$ (otherwise every gap would exceed that average and the sum would exceed the spread). Adjacent elements in sorted order attain a difference no larger than any nonadjacent pair, so the closest-pair difference obeys the bound.",
+          "sourceRefs": [
+            {
+              "synthesis": "Original practice: extremal closest pair."
+            }
+          ]
+        },
+        {
+          "kind": "code",
+          "prompt": "Write Python that simulates this process on a list of nonnegative integers: while at least two entries are positive, pick two positive entries $a$ and $b$ and replace them by $|a-b|$ and $0$. Track the total and its parity at each step, report the final list, and prove that the parity never changes and that the process terminates.",
+          "rubric": [
+            "Simulation implements the stated move on two positive entries",
+            "Total and its parity are reported at each step, with parity constant",
+            "Parity invariance proved on a generic step, not just observed",
+            "Termination proved from the strictly decreasing total (a monovariant)"
+          ],
+          "solution": "```python\nvalues = [8, 3, 5, 2]\nwhile sum(1 for v in values if v > 0) >= 2:\n    i, j = [k for k, v in enumerate(values) if v > 0][:2]\n    a, b = values[i], values[j]\n    values[i], values[j] = abs(a - b), 0\n    print(values, \"total\", sum(values), \"parity\", sum(values) % 2)\nprint(\"final\", values)  # [0, 0, 0, 2]\n```\nThis prints $[5,0,5,2]$ with total $12$, then $[0,0,0,2]$ with total $2$; the parity stays even throughout. Proof: $|a-b|$ has the same parity as $a+b$, because $|a-b|$ equals $a-b$ or $b-a$, and both are congruent to $a+b$ modulo $2$; so replacing $a,b$ by $|a-b|,0$ preserves the parity of the total. Termination: both entries are positive, so $|a-b|<a+b$ and the total, a nonnegative integer, strictly decreases at every step; it cannot decrease forever. The simulation illustrates the invariant and the monovariant, but the generic-step arguments are the proof.",
+          "sourceRefs": [
+            {
+              "synthesis": "Original coding exercise probing candidate invariants."
+            }
+          ]
+        }
+      ],
+      "codeNote": "Python exercise included: probing candidate invariants by simulation before attempting proof.",
+      "lecture": {
+        "shortOutline": [
+          "Proof by cases",
+          "Exhaustiveness and boundary cases",
+          "Extremal choice",
+          "When extrema do not exist",
+          "Invariants and unreachable states",
+          "Monovariants and termination"
+        ],
+        "deepOutline": [
+          "Three structural techniques",
+          "Cases: parity split",
+          "Cases: absolute value",
+          "Missing-case failures",
+          "Extremal arguments",
+          "Closest pairs and shortest walks",
+          "Nonexistent extrema",
+          "Invariants defined",
+          "The mutilated chessboard",
+          "Verifying a candidate invariant",
+          "Monovariants and termination",
+          "Choosing among the three"
+        ]
+      }
+    }
+  ]
+}

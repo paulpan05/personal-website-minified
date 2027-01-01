@@ -1,0 +1,3026 @@
+{
+ "section": {
+  "id": "calculus-2",
+  "number": 4,
+  "title": "Calculus II — Multivariable & Vector",
+  "tagline": "Derivatives, integrals, and fields in several variables",
+  "overview": "This section extends calculus from one variable to several: partial derivatives and the gradient describe how functions change across space, multiple integrals accumulate over regions and solids, and line and surface integrals accumulate along curves and across surfaces. Vector fields tie the story together through work, circulation, and flux, and the Green, Stokes, and divergence theorems connect boundary integrals to interior ones. It closes with Taylor approximation, implicit and inverse function theorems, a first look at manifolds, and the language physics and engineering use daily.",
+  "normalWeeks": 7,
+  "acceleratedWeeks": 4
+ },
+ "sources": [
+  {
+   "id": "openstax-calculus-vol-3",
+   "title": "Calculus Volume 3",
+   "author": "Edwin Herman and Gilbert Strang",
+   "kind": "open-textbook",
+   "publisher": "OpenStax, Rice University"
+  },
+  {
+   "id": "apostol-calculus",
+   "title": "Calculus, Vol. II: Multi-Variable Calculus and Linear Algebra with Applications",
+   "author": "Tom M. Apostol",
+   "kind": "textbook",
+   "publisher": "John Wiley & Sons"
+  },
+  {
+   "id": "mit-18-02sc",
+   "title": "Multivariable Calculus (18.02SC)",
+   "author": "MIT OpenCourseWare",
+   "kind": "university-course",
+   "publisher": "Massachusetts Institute of Technology"
+  },
+  {
+   "id": "rudin-principles",
+   "title": "Principles of Mathematical Analysis",
+   "author": "Walter Rudin",
+   "kind": "textbook",
+   "publisher": "McGraw-Hill"
+  }
+ ],
+ "units": [
+  {
+   "id": "partial-derivatives-and-gradient",
+   "title": "Partial derivatives & gradient",
+   "minutes": 150,
+   "accelerated": true,
+   "prereqs": [
+    "derivatives-and-rules",
+    "limits-and-continuity",
+    "vectors-and-geometry-in-r-n"
+   ],
+   "entry": "Many real quantities depend on several inputs at once: the temperature in a room depends on where you stand, and the cost of a product depends on labor, materials, and energy prices. A partial derivative measures how such a quantity responds when one input changes and the others are held fixed, exactly like an ordinary derivative along one slice. The gradient packages all of these responses into a single arrow. That arrow points in the direction of fastest increase, and its length tells how steep that increase is. This one idea drives optimization, machine learning, physics, and the geometry of surfaces throughout this section.",
+   "objectives": [
+    "Compute partial derivatives of functions of two or three variables, including at a point.",
+    "Decide differentiability questions and distinguish it from mere existence of partials.",
+    "Use the gradient to find directional derivatives and directions of fastest increase or decrease.",
+    "Write tangent-plane and linear-approximation formulas and relate the gradient to level curves."
+   ],
+   "blocks": [
+    {
+     "type": "heading",
+     "text": "Slicing a surface one variable at a time"
+    },
+    {
+     "type": "para",
+     "text": "For $f(x,y)$, freezing $y=b$ gives a one-variable function $x\\mapsto f(x,b)$ whose graph is the slice of the surface $z=f(x,y)$ by the plane $y=b$. The partial derivative $f_x(a,b)$ is the slope of that slice at $x=a$. Everything from single-variable calculus applies along each slice; the new content is how the slices fit together.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-3",
+       "locator": "ch. 4, §4.3"
+      }
+     ]
+    },
+    {
+     "type": "definition",
+     "title": "Partial derivative",
+     "text": "The partial derivative of $f$ with respect to $x$ at $(a,b)$ is $f_x(a,b)=\\lim_{h\\to0}\\frac{f(a+h,b)-f(a,b)}{h}$ when this limit exists. The definition of $f_y(a,b)$ is the same with the roles of the variables exchanged, and the notation extends to any number of variables. To compute $f_x$, treat every other variable as a constant and differentiate as usual.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-3",
+       "locator": "ch. 4, §4.3"
+      },
+      {
+       "source": "mit-18-02sc",
+       "locator": "Unit 2, Session 26 (partial derivatives)"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "title": "Partials and a directional derivative",
+     "text": "Let $f(x,y)=x^2y+3xy^2$. Holding $y$ fixed, $f_x=2xy+3y^2$; holding $x$ fixed, $f_y=x^2+6xy$. At $(1,2)$ these give $f_x=4+12=16$ and $f_y=1+12=13$. The rate of change in the unit direction $\\mathbf{u}=(3/5,4/5)$ is $D_{\\mathbf{u}}f(1,2)=16\\cdot\\frac35+13\\cdot\\frac45=\\frac{48+52}{5}=20$. Three variables work the same way, one frozen pair at a time: for $g(x,y,z)=x^2yz^3$, $g_x=2xyz^3$, $g_y=x^2z^3$, and $g_z=3x^2yz^2$, so at $(1,2,-1)$ the three partials are $g_x=-4$, $g_y=-1$, and $g_z=6$.",
+     "sourceRefs": [
+      {
+       "synthesis": "original worked example; arithmetic recomputed"
+      }
+     ]
+    },
+    {
+     "type": "definition",
+     "title": "Gradient and directional derivative",
+     "text": "The gradient of $f$ at a point is the vector of its partial derivatives, $\\nabla f=(f_x,f_y)$ in two variables and $\\nabla f=(f_x,f_y,f_z)$ in three. The directional derivative $D_{\\mathbf{u}}f$ in a unit direction $\\mathbf{u}$ is the rate of change of $f$ along the line through the point in direction $\\mathbf{u}$, defined by the one-variable limit along that line.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-3",
+       "locator": "ch. 4, §4.6"
+      }
+     ]
+    },
+    {
+     "type": "theorem",
+     "title": "Gradient formula and steepest ascent",
+     "text": "If $f$ is differentiable at a point $P$, then for every unit vector $\\mathbf{u}$, $D_{\\mathbf{u}}f(P)=\\nabla f(P)\\cdot\\mathbf{u}$. Consequently $D_{\\mathbf{u}}f(P)$ itself (without absolute value) is largest when $\\mathbf{u}$ points along $\\nabla f(P)$ (if $\\nabla f(P)\\ne\\mathbf{0}$), the maximum rate is $|\\nabla f(P)|$, the minimum rate is $-|\\nabla f(P)|$ in the opposite direction, where $|D_{\\mathbf{u}}f(P)|$ is equally large, and the rate is zero in directions perpendicular to $\\nabla f(P)$.",
+     "proof": "Differentiability gives $f(P+h\\mathbf{u})=f(P)+h\\,\\nabla f(P)\\cdot\\mathbf{u}+o(h)$; where $o(h)$ denotes an error term whose ratio to $h$ tends to $0$ as $h\\to0$; dividing by $h$ and letting $h\\to0$ gives the formula. The extremal claims follow from $\\nabla f\\cdot\\mathbf{u}=|\\nabla f|\\cos\\theta$, where $\\theta$ is the angle between the vectors.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-3",
+       "locator": "ch. 4, §4.6"
+      },
+      {
+       "source": "apostol-calculus",
+       "locator": "vol. II, §8.12 (gradient of a scalar field)"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "title": "Steepest descent on a temperature field",
+     "text": "Suppose $T(x,y)=100-x^2-4y^2$. Then $\\nabla T=(-2x,-8y)$, so at $(2,1)$ the gradient is $(-4,-8)$ with length $\\sqrt{16+64}=\\sqrt{80}=4\\sqrt5\\approx8.94$. Temperature increases fastest in the direction $(-1/\\sqrt5,-2/\\sqrt5)$, decreases fastest in the opposite direction $(1/\\sqrt5,2/\\sqrt5)$, and is momentarily constant along the level curve $x^2+4y^2=8$. A tangent direction there must be perpendicular to the gradient $(-4,-8)$ (the rate of change along it is zero), and $(2,-1)$ qualifies since $(-4)(2)+(-8)(-1)=0$; so the level curve's tangent slope at $(2,1)$ is $-1/2$.",
+     "sourceRefs": [
+      {
+       "synthesis": "original worked example; arithmetic recomputed"
+      }
+     ]
+    },
+    {
+     "type": "heading",
+     "text": "Differentiability, tangent planes, and mixed partials"
+    },
+    {
+     "type": "para",
+     "text": "A function is differentiable at $P$ when it is well approximated by a linear function near $P$: $f(P+\\mathbf{h})=f(P)+\\nabla f(P)\\cdot\\mathbf{h}+o(|\\mathbf{h}|)$, where $o(|\\mathbf{h}|)$ is an error whose ratio to the distance $|\\mathbf{h}|$ tends to $0$ as $\\mathbf{h}\\to\\mathbf{0}$. The graph of that linear approximation is the tangent plane $z=f(a,b)+f_x(a,b)(x-a)+f_y(a,b)(y-b)$. For $f(x,y)=x^2+y^2$ at $(1,2)$ this is $z=5+2(x-1)+4(y-2)=2x+4y-5$. Continuous partial derivatives near $P$ are enough to guarantee differentiability at $P$.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-3",
+       "locator": "ch. 4, §4.4"
+      }
+     ]
+    },
+    {
+     "type": "counterexample",
+     "title": "Partials can exist without continuity",
+     "text": "Let $f(x,y)=\\frac{xy}{x^2+y^2}$ for $(x,y)\\ne(0,0)$ and $f(0,0)=0$. Along either axis $f$ is identically $0$, so $f_x(0,0)=f_y(0,0)=0$. But along the line $y=x$ with $x\\ne0$, $f(x,x)=\\frac{x^2}{2x^2}=\\frac12$, so $f$ is not continuous at the origin, hence not differentiable there. Existence of partials alone is far weaker than differentiability.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-3",
+       "locator": "ch. 4, §4.2-4.3"
+      }
+     ]
+    },
+    {
+     "type": "theorem",
+     "title": "Clairaut's theorem on mixed partials",
+     "text": "If $f_{xy}$ and $f_{yx}$ are both continuous on an open disk around $(a,b)$, then $f_{xy}(a,b)=f_{yx}(a,b)$. In words, for sufficiently smooth functions the order of mixed differentiation does not matter.",
+     "proof": "Both mixed partials equal the limit of the symmetric second difference quotient $\\frac{f(a+h,b+k)-f(a+h,b)-f(a,b+k)+f(a,b)}{hk}$ as $(h,k)\\to(0,0)$, by applying the mean value theorem once in each variable; continuity makes the two iterated limits agree.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-3",
+       "locator": "ch. 4, §4.3"
+      },
+      {
+       "source": "apostol-calculus",
+       "locator": "vol. II, §8.23 (sufficient conditions for equality of mixed partial derivatives)"
+      }
+     ]
+    },
+    {
+     "type": "warning",
+     "title": "Common error: forgetting the unit vector",
+     "text": "The formula $D_{\\mathbf{u}}f=\\nabla f\\cdot\\mathbf{u}$ requires $\\mathbf{u}$ to be a unit vector. If a direction is given by a non-unit vector $\\mathbf{v}$, first divide by $|\\mathbf{v}|$; otherwise the answer is scaled by $|\\mathbf{v}|$ and is not a rate per unit distance."
+    },
+    {
+     "type": "diagram",
+     "kind": "geometry",
+     "caption": "At $P=(2,1)$ for $T=100-x^2-4y^2$, the scaled gradient arrow points toward decreasing $x$ and $y$, perpendicular to the elliptical level curve through $P$; segment $AB$ shows the tangent direction (the ellipse itself is not drawn).",
+     "data": {
+      "points": {
+       "P": [
+        2,
+        1
+       ],
+       "G": [
+        0,
+        -3
+       ],
+       "A": [
+        3,
+        0.5
+       ],
+       "B": [
+        1,
+        1.5
+       ]
+      },
+      "segments": [
+       [
+        "P",
+        "G"
+       ],
+       [
+        "A",
+        "B"
+       ]
+      ]
+     }
+    },
+    {
+     "type": "code",
+     "language": "python",
+     "code": "import sympy as sp\nx, y = sp.symbols('x y')\nf = x**2*y + 3*x*y**2\nprint(sp.diff(f, x).subs({x:1, y:2}), sp.diff(f, y).subs({x:1, y:2}))",
+     "caption": "Symbolic check of the first worked example; expected output: 16 13"
+    }
+   ],
+   "cards": [
+    {
+     "front": "What is $f_x(a,b)$, in words and as a limit?",
+     "back": "The slope of the slice $y=b$ at $x=a$: $f_x(a,b)=\\lim_{h\\to0}\\frac{f(a+h,b)-f(a,b)}{h}$, with $y$ held fixed.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-3",
+       "locator": "ch. 4, §4.3"
+      }
+     ]
+    },
+    {
+     "front": "How do you compute a partial derivative in practice?",
+     "back": "Treat every other variable as a constant and use ordinary one-variable differentiation rules.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-3",
+       "locator": "ch. 4, §4.3"
+      }
+     ]
+    },
+    {
+     "front": "What is the gradient $\\nabla f$, and what does it point toward?",
+     "back": "The vector of partial derivatives; for $f$ differentiable at the point, when the gradient is nonzero it points in the direction of fastest increase of $f$, perpendicular to the level curve or surface. If the gradient is zero, every directional derivative is zero and there is no distinguished steepest direction.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-3",
+       "locator": "ch. 4, §4.6"
+      }
+     ]
+    },
+    {
+     "front": "State the directional derivative formula and its hypothesis.",
+     "back": "If $f$ is differentiable at $P$ and $\\mathbf{u}$ is a unit vector, $D_{\\mathbf{u}}f(P)=\\nabla f(P)\\cdot\\mathbf{u}=|\\nabla f(P)|\\cos\\theta$.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-3",
+       "locator": "ch. 4, §4.6"
+      }
+     ]
+    },
+    {
+     "front": "What are the maximum and minimum rates of change of $f$ at $P$?",
+     "back": "For $f$ differentiable at $P$: $|\\nabla f(P)|$ in the gradient direction and $-|\\nabla f(P)|$ in the opposite direction; zero perpendicular to the gradient. If $\\nabla f(P)=\\mathbf{0}$, all directional rates are $0$.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-3",
+       "locator": "ch. 4, §4.6"
+      }
+     ]
+    },
+    {
+     "front": "Does existence of both partials at a point imply continuity there?",
+     "back": "No. $f(x,y)=xy/(x^2+y^2)$ with $f(0,0)=0$ has both partials equal to $0$ at the origin but equals $1/2$ along $y=x$.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-3",
+       "locator": "ch. 4, §4.2-4.3"
+      }
+     ]
+    },
+    {
+     "front": "When do mixed partials commute, and what is the tangent plane formula?",
+     "back": "$f_{xy}=f_{yx}$ when both mixed partials are continuous near the point (Clairaut). Tangent plane: $z=f(a,b)+f_x(a,b)(x-a)+f_y(a,b)(y-b)$.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-3",
+       "locator": "ch. 4, §4.3-4.4"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "If $f(x,y)=x^3y^2-5y$, what is $f_x(1,2)$?",
+     "options": [
+      "$-8$",
+      "$24$",
+      "$4$",
+      "$12$"
+     ],
+     "answer": 3,
+     "explanation": "$f_x=3x^2y^2$, so $f_x(1,2)=3\\cdot1\\cdot4=12$. The $-5y$ term is constant with respect to $x$.",
+     "sourceRefs": [
+      {
+       "synthesis": "original exercise; recomputed"
+      }
+     ]
+    },
+    {
+     "q": "For $f(x,y)=e^{xy}$, the partial derivative $f_y$ equals which expression?",
+     "options": [
+      "$xye^{xy}$",
+      "$xe^{xy}$",
+      "$ye^{xy}$",
+      "$e^{xy}$"
+     ],
+     "answer": 1,
+     "explanation": "Holding $x$ fixed, the exponent $xy$ has derivative $x$ with respect to $y$, so $f_y=xe^{xy}$ by the chain rule.",
+     "sourceRefs": [
+      {
+       "synthesis": "original exercise; recomputed"
+      }
+     ]
+    },
+    {
+     "q": "Suppose $f$ is differentiable at $P$ and $\\nabla f(P)=(6,8)$, what is the maximum rate of change of $f$ at $P$?",
+     "options": [
+      "$48$",
+      "$100$",
+      "$10$",
+      "$14$"
+     ],
+     "answer": 2,
+     "explanation": "The maximum rate is $|\\nabla f(P)|=\\sqrt{36+64}=10$, attained in the gradient direction.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-3",
+       "locator": "ch. 4, §4.6"
+      }
+     ]
+    },
+    {
+     "q": "Suppose $f$ is differentiable at $P$ and $\\nabla f(P)=(6,8)$, in which unit direction does $f$ decrease fastest at $P$?",
+     "options": [
+      "$(-4/5,3/5)$",
+      "$(-3/5,-4/5)$",
+      "$(4/5,-3/5)$",
+      "$(3/5,4/5)$"
+     ],
+     "answer": 1,
+     "explanation": "Fastest decrease is opposite the gradient: $-(6,8)/10=(-3/5,-4/5)$.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-3",
+       "locator": "ch. 4, §4.6"
+      }
+     ]
+    },
+    {
+     "q": "Which statement about partial derivatives at a point is correct?",
+     "options": [
+      "Partials existing forces all directional rates to vanish",
+      "Partials existing forces $f$ to be continuous there",
+      "Partials existing forces a tangent plane to exist",
+      "Partials can exist while $f$ is discontinuous there"
+     ],
+     "answer": 3,
+     "explanation": "The function $xy/(x^2+y^2)$ with value $0$ at the origin has both partials $0$ there but is discontinuous, so the other claims fail.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-3",
+       "locator": "ch. 4, §4.2-4.3"
+      }
+     ]
+    },
+    {
+     "q": "The tangent plane to $z=x^2+y^2$ at $(1,2)$ has which equation?",
+     "options": [
+      "$z=2x+4y+5$",
+      "$z=2x+4y$",
+      "$z=x+2y+1$",
+      "$z=2x+4y-5$"
+     ],
+     "answer": 3,
+     "explanation": "$f(1,2)=5$, $f_x=2$, $f_y=4$, so $z=5+2(x-1)+4(y-2)=2x+4y-5$.",
+     "sourceRefs": [
+      {
+       "synthesis": "original exercise; recomputed"
+      }
+     ]
+    },
+    {
+     "q": "Under Clairaut's theorem, $f_{xy}(a,b)=f_{yx}(a,b)$ is guaranteed when what holds?",
+     "options": [
+      "Both mixed partials are continuous near $(a,b)$",
+      "$f$ is merely continuous near $(a,b)$",
+      "Both first partials exist at $(a,b)$ only",
+      "$f(a,b)$ happens to equal zero at the point"
+     ],
+     "answer": 0,
+     "explanation": "Continuity of the mixed partials on an open disk around the point is the standard sufficient hypothesis.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-3",
+       "locator": "ch. 4, §4.3"
+      }
+     ]
+    }
+   ],
+   "practice": [
+    {
+     "kind": "computation",
+     "prompt": "Let $f(x,y)=x^2\\sin y+ye^x$. Compute $\\nabla f(0,\\pi/2)$ and the directional derivative there in the direction of the vector $(1,1)$.",
+     "rubric": [
+      "Both partial derivatives computed correctly",
+      "Gradient evaluated at the point correctly",
+      "Direction vector normalized before taking the dot product",
+      "Directional derivative evaluated as $(\\pi/2+1)/\\sqrt2$"
+     ],
+     "solution": "$f_x=2x\\sin y+ye^x$ and $f_y=x^2\\cos y+e^x$. At $(0,\\pi/2)$: $f_x=0+(\\pi/2)(1)=\\pi/2$ and $f_y=0+1=1$, so $\\nabla f=(\\pi/2,1)$. The unit direction is $(1/\\sqrt2,1/\\sqrt2)$, giving $D_{\\mathbf{u}}f=(\\pi/2+1)/\\sqrt2$.",
+     "sourceRefs": [
+      {
+       "synthesis": "original exercise; recomputed"
+      }
+     ]
+    },
+    {
+     "kind": "proof",
+     "prompt": "Prove that if $f$ is differentiable at $P$ and $\\nabla f(P)=\\mathbf{0}$, then every directional derivative at $P$ is zero. Give an example showing this implication can fail if differentiability is dropped, even though both partial derivatives at $P$ are zero.",
+     "rubric": [
+      "Uses the gradient formula for directional derivatives",
+      "Example has both partial derivatives equal to zero at $P$, verified from the limit definition",
+      "Example shows a directional derivative at $P$ that is nonzero or does not exist (for instance a difference quotient that diverges), not merely that $f$ is discontinuous or not differentiable"
+     ],
+     "solution": "By the gradient formula $D_{\\mathbf{u}}f(P)=\\nabla f(P)\\cdot\\mathbf{u}=\\mathbf{0}\\cdot\\mathbf{u}=0$ for every unit $\\mathbf{u}$. Without differentiability this implication can fail. Let $f(x,y)=xy/(x^2+y^2)$ for $(x,y)\\ne(0,0)$ and $f(0,0)=0$. On each axis $f$ is identically $0$, so $f_x(0,0)=f_y(0,0)=0$ and $\\nabla f(0,0)=\\mathbf{0}$. But in the unit direction $\\mathbf{u}=(1,1)/\\sqrt2$, for $h\\ne0$ the point $h\\mathbf{u}$ has $f(h\\mathbf{u})=1/2$, so the difference quotient is $(f(h\\mathbf{u})-f(0,0))/h=(1/2)/h$, which diverges as $h\\to0$. Hence $D_{\\mathbf{u}}f(0,0)$ does not exist, although the gradient is zero. (The converse direction needs no differentiability: partial derivatives are directional derivatives along the coordinate directions, so if every directional derivative is zero then $\\nabla f(P)=\\mathbf{0}$.)",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-3",
+       "locator": "ch. 4, §4.6"
+      }
+     ]
+    },
+    {
+     "kind": "code",
+     "prompt": "Write Python code that estimates $\\nabla f(1,2)$ for $f(x,y)=x^2y+3xy^2$ by central differences with step $10^{-5}$ in each variable, and compare with the exact values from the worked example.",
+     "rubric": [
+      "Central-difference formula used in each variable separately",
+      "Printed values agree with $16$ and $13$ to at least four decimal places"
+     ],
+     "solution": "Define f(x,y) and compute (f(1+h,2)-f(1-h,2))/(2h) and (f(1,2+h)-f(1,2-h))/(2h) with h=1e-5. The outputs are approximately 16.000000 and 13.000000, matching $f_x(1,2)=16$ and $f_y(1,2)=13$; central differences have error of order $h^2$, so agreement is very close.\nModel code:\ndef f(x, y):\n    return x**2*y + 3*x*y**2\nh = 1e-5\nfx = (f(1+h, 2) - f(1-h, 2)) / (2*h)\nfy = (f(1, 2+h) - f(1, 2-h)) / (2*h)\nprint(f\"{fx:.6f} {fy:.6f}\")\nExpected output: 16.000000 13.000000.",
+     "sourceRefs": [
+      {
+       "synthesis": "original computational exercise"
+      }
+     ]
+    }
+   ],
+   "codeNote": "Python exercise included: central-difference estimation of a gradient, checked against exact symbolic values.",
+   "lecture": {
+    "shortOutline": [
+     "Why several variables change everything",
+     "Partial derivatives as slice slopes",
+     "Computing partials",
+     "The gradient vector",
+     "Directional derivatives",
+     "Steepest ascent and level curves",
+     "Tangent planes and pitfalls"
+    ],
+    "deepOutline": [
+     "Functions of several variables and slices",
+     "The limit definition of partial derivatives",
+     "Computing partials in two and three variables",
+     "Higher and mixed partials",
+     "Clairaut's theorem",
+     "Differentiability versus existence of partials",
+     "A discontinuous function with both partials",
+     "Tangent planes and linear approximation",
+     "The gradient and directional derivatives",
+     "Proof of the gradient formula",
+     "Steepest ascent, descent, and level sets",
+     "Applications and common errors"
+    ]
+   }
+  },
+  {
+   "id": "chain-rule-and-jacobians",
+   "title": "Chain rule & Jacobians",
+   "minutes": 150,
+   "accelerated": true,
+   "prereqs": [
+    "partial-derivatives-and-gradient",
+    "linear-maps-and-matrices"
+   ],
+   "entry": "Suppose a weather station reports temperature as a function of position, while a hiker's position changes with time. How fast does the temperature the hiker feels change? The answer combines how temperature varies across space with how fast the hiker moves, and the multivariable chain rule is the bookkeeping system for exactly this kind of layered dependence. The Jacobian matrix generalizes the idea: it is the best linear approximation to a transformation, the multivariable analogue of a derivative. Its determinant measures how the transformation stretches area or volume, which becomes essential when changing variables in integrals.",
+   "objectives": [
+    "Apply the chain rule for functions along a curve and for nested multivariable functions.",
+    "Compute Jacobian matrices and determinants of transformations between planes or spaces.",
+    "Interpret the Jacobian determinant as a local area or volume scaling factor, including its sign.",
+    "Use the chain rule for implicit differentiation and for derivatives in polar-type coordinates."
+   ],
+   "blocks": [
+    {
+     "type": "heading",
+     "text": "Layered dependence"
+    },
+    {
+     "type": "para",
+     "text": "When $z=f(x,y)$ and both $x$ and $y$ depend on $t$, the composite $z(t)$ changes through two channels: through $x$ and through $y$. The chain rule adds the contribution of each channel, each being a partial derivative of the outer function times the rate of the inner variable. With more intermediate variables there are simply more channels, and matrix multiplication organizes them all.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-3",
+       "locator": "ch. 4, §4.5"
+      }
+     ]
+    },
+    {
+     "type": "theorem",
+     "title": "Chain rule along a curve and in matrix form",
+     "text": "If $f$ is differentiable at $(x(t_0),y(t_0))$ and $x,y$ are differentiable at $t_0$, then $\\frac{dz}{dt}=f_x\\frac{dx}{dt}+f_y\\frac{dy}{dt}$ at $t_0$, equivalently $\\frac{dz}{dt}=\\nabla f\\cdot\\mathbf{r}'(t)$ for $\\mathbf{r}(t)=(x(t),y(t))$. In general, if $\\mathbf{F}$ and $\\mathbf{G}$ are differentiable maps between Euclidean spaces, the derivative (Jacobian matrix) of the composite at a point $\\mathbf{a}$ satisfies $D(\\mathbf{F}\\circ\\mathbf{G})(\\mathbf{a})=D\\mathbf{F}(\\mathbf{G}(\\mathbf{a}))\\,D\\mathbf{G}(\\mathbf{a})$, matrix product in that order, with the outer derivative evaluated at $\\mathbf{G}(\\mathbf{a})$.",
+     "proof": "Write the increment of the outer function using differentiability, substitute the increments of the inner variables, and divide by the increment in $t$; the error terms vanish in the limit. The matrix form is the same computation entry by entry.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-3",
+       "locator": "ch. 4, §4.5"
+      },
+      {
+       "source": "mit-18-02sc",
+       "locator": "Unit 2, Sessions 32-34 (total differentials and the chain rule)"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "title": "A composite along a curve",
+     "text": "Let $z=x^2y$ with $x=t^2$ and $y=\\sin t$. Then $z_x=2xy$ and $z_y=x^2$, so $\\frac{dz}{dt}=2xy\\cdot2t+x^2\\cos t=4t^3\\sin t+t^4\\cos t$. At $t=\\pi/2$ this is $4\\cdot\\frac{\\pi^3}{8}\\cdot1+0=\\frac{\\pi^3}{2}\\approx15.50$. Direct substitution gives $z=t^4\\sin t$, whose derivative $4t^3\\sin t+t^4\\cos t$ agrees.",
+     "sourceRefs": [
+      {
+       "synthesis": "original worked example; recomputed symbolically"
+      }
+     ]
+    },
+    {
+     "type": "definition",
+     "title": "Jacobian matrix and determinant",
+     "text": "For a transformation $T(u,v)=(x(u,v),y(u,v))$, the Jacobian matrix is $DT=\\begin{pmatrix}x_u&x_v\\\\ y_u&y_v\\end{pmatrix}$, whose columns are the images of the coordinate directions under the linear approximation to $T$. Its determinant $\\frac{\\partial(x,y)}{\\partial(u,v)}=x_uy_v-x_vy_u$ is called the Jacobian determinant. The definitions extend to three variables with a $3\\times3$ matrix.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-3",
+       "locator": "ch. 5, §5.7"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "title": "Linear map: constant area scaling",
+     "text": "For $x=2u+v$, $y=u-3v$, the Jacobian matrix is $\\begin{pmatrix}2&1\\\\1&-3\\end{pmatrix}$ with determinant $2(-3)-1\\cdot1=-7$. Every small region's area is multiplied by $|-7|=7$, and the negative sign says orientation is reversed: a counterclockwise loop in the $uv$-plane maps to a clockwise loop in the $xy$-plane. The unit square maps to a parallelogram of area $7$.",
+     "sourceRefs": [
+      {
+       "synthesis": "original worked example; recomputed"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "title": "Polar coordinates Jacobian",
+     "text": "For $x=r\\cos\\theta$, $y=r\\sin\\theta$, the Jacobian matrix is $\\begin{pmatrix}\\cos\\theta&-r\\sin\\theta\\\\ \\sin\\theta&r\\cos\\theta\\end{pmatrix}$, with determinant $r\\cos^2\\theta+r\\sin^2\\theta=r$. A small rectangle $dr\\times d\\theta$ at radius $r$ becomes a patch of approximate area $r\\,dr\\,d\\theta$: the angular side has length about $r\\,d\\theta$, which is why the factor $r$ appears in polar integrals.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-3",
+       "locator": "ch. 5, §5.3"
+      },
+      {
+       "source": "openstax-calculus-vol-3",
+       "locator": "ch. 5, §5.7"
+      }
+     ]
+    },
+    {
+     "type": "heading",
+     "text": "Implicit differentiation and local invertibility"
+    },
+    {
+     "type": "para",
+     "text": "If $F$ is continuously differentiable near a point where $F(x,y,z)=0$ and $F_z\\ne0$, so that the equation locally defines $z$ as a differentiable function of $x$ and $y$, differentiating the identity with the chain rule gives $F_x+F_z z_x=0$ and $F_y+F_z z_y=0$, so $z_x=-F_x/F_z$ and $z_y=-F_y/F_z$. For the sphere $x^2+y^2+z^2=9$ this gives $z_x=-x/z$ and $z_y=-y/z$, valid on either hemisphere away from the equator $z=0$.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-3",
+       "locator": "ch. 4, §4.5"
+      }
+     ]
+    },
+    {
+     "type": "theorem",
+     "title": "Jacobian determinant and local behavior",
+     "text": "If $T$ is continuously differentiable near a point $P$ and $\\det DT(P)\\ne0$, then $T$ is one-to-one on some neighborhood of $P$ and has a differentiable inverse there (inverse function theorem, stated fully in a later unit). Near $P$, areas scale by approximately $|\\det DT(P)|$. If $\\det DT(P)=0$, the linear approximation collapses area, but $T$ itself may still be one-to-one.",
+     "proof": "The area statement follows because the linear map $DT(P)$ sends a small square to a parallelogram whose area is $|\\det DT(P)|$ times the square's area, and differentiability makes the nonlinear error negligible at small scales. The invertibility statement is the inverse function theorem.",
+     "sourceRefs": [
+      {
+       "source": "rudin-principles",
+       "locator": "ch. 9, inverse function theorem (Thm. 9.24)"
+      },
+      {
+       "source": "openstax-calculus-vol-3",
+       "locator": "ch. 5, §5.7 (Jacobian determinant and area scaling)"
+      }
+     ]
+    },
+    {
+     "type": "counterexample",
+     "title": "Zero Jacobian need not mean non-invertible; nonzero need not mean globally invertible",
+     "text": "The map $T(u,v)=(u^3,v)$ has Jacobian determinant $3u^2$, which is $0$ along $u=0$, yet $T$ is one-to-one on the whole plane with inverse $(x^{1/3},y)$. Conversely $T(u,v)=(e^u\\cos v,e^u\\sin v)$ has Jacobian determinant $e^{2u}>0$ everywhere, so it is locally invertible everywhere, but $T(u,v+2\\pi)=T(u,v)$, so it is not globally one-to-one. Jacobian conditions are local statements.",
+     "sourceRefs": [
+      {
+       "synthesis": "original counterexample pair; determinants recomputed"
+      }
+     ]
+    },
+    {
+     "type": "warning",
+     "title": "Common error: dropping a channel or reversing matrix order",
+     "text": "Every intermediate variable contributes one term to the chain rule; omitting the $y$-channel because $y$ 'looks constant' is a frequent slip. In matrix form the order matters: $D(\\mathbf{F}\\circ\\mathbf{G})(\\mathbf{a})=D\\mathbf{F}(\\mathbf{G}(\\mathbf{a}))\\,D\\mathbf{G}(\\mathbf{a})$, outer derivative on the left and evaluated at $\\mathbf{G}(\\mathbf{a})$, matching function composition order."
+    },
+    {
+     "type": "diagram",
+     "kind": "tree",
+     "caption": "Dependency tree for $z=f(x,y)$ with $x=x(t)$ and $y=y(t)$: each path from $z$ down to $t$ contributes one product term to $dz/dt$.",
+     "data": {
+      "root": "z = f(x, y)",
+      "children": [
+       {
+        "root": "x(t)",
+        "children": [
+         "t"
+        ]
+       },
+       {
+        "root": "y(t)",
+        "children": [
+         "t"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "type": "code",
+     "language": "python",
+     "code": "import sympy as sp\nr, th = sp.symbols('r theta', real=True)\nx, y = r*sp.cos(th), r*sp.sin(th)\nJ = sp.Matrix([[sp.diff(x, r), sp.diff(x, th)],[sp.diff(y, r), sp.diff(y, th)]])\nprint(sp.simplify(J.det()))",
+     "caption": "Symbolic polar Jacobian determinant; expected output: r"
+    }
+   ],
+   "cards": [
+    {
+     "front": "State the chain rule for $z=f(x,y)$, $x=x(t)$, $y=y(t)$.",
+     "back": "$\\frac{dz}{dt}=f_x\\frac{dx}{dt}+f_y\\frac{dy}{dt}=\\nabla f\\cdot\\mathbf{r}'(t)$, one term per intermediate variable.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-3",
+       "locator": "ch. 4, §4.5"
+      }
+     ]
+    },
+    {
+     "front": "What is the Jacobian matrix of $T(u,v)=(x(u,v),y(u,v))$?",
+     "back": "$DT=\\begin{pmatrix}x_u&x_v\\\\y_u&y_v\\end{pmatrix}$; it is the matrix of the best linear approximation to $T$.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-3",
+       "locator": "ch. 5, §5.7"
+      }
+     ]
+    },
+    {
+     "front": "What does $|\\det DT(P)|$ measure?",
+     "back": "The approximate factor by which $T$ scales sufficiently small areas near $P$ (volumes in three dimensions).",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-3",
+       "locator": "ch. 5, §5.7"
+      }
+     ]
+    },
+    {
+     "front": "What does a negative Jacobian determinant indicate?",
+     "back": "Orientation reversal: counterclockwise loops map to clockwise loops near that point.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-3",
+       "locator": "ch. 5, §5.7"
+      }
+     ]
+    },
+    {
+     "front": "What is the Jacobian determinant of polar coordinates, and why geometrically?",
+     "back": "$r$, because a patch $dr\\times d\\theta$ at radius $r$ has angular side of length about $r\\,d\\theta$, hence area about $r\\,dr\\,d\\theta$.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-3",
+       "locator": "ch. 5, §5.3"
+      }
+     ]
+    },
+    {
+     "front": "If $F$ is $C^1$ near a point with $F(x,y,z)=0$ and $F_z\\ne0$, defining $z(x,y)$ locally, what are $z_x$ and $z_y$?",
+     "back": "$z_x=-F_x/F_z$ and $z_y=-F_y/F_z$, from differentiating the identity by the chain rule.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-3",
+       "locator": "ch. 4, §4.5"
+      }
+     ]
+    },
+    {
+     "front": "Does $\\det DT(P)=0$ imply $T$ is not one-to-one near $P$?",
+     "back": "No: $T(u,v)=(u^3,v)$ has determinant $3u^2=0$ at $u=0$ yet is globally one-to-one. Nonzero determinant gives local, not global, invertibility.",
+     "sourceRefs": [
+      {
+       "synthesis": "original counterexample; determinant recomputed"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "If $z=f(x,y)$ with $x,y$ functions of $t$, then $dz/dt$ equals which expression?",
+     "options": [
+      "$f_x x'(t)$ alone, since $y$ is held fixed",
+      "$f_{xy}x'(t)y'(t)$ as a single product",
+      "$f_x x'(t)+f_y y'(t)$, summed over channels",
+      "$f_x+f_y$ times $x'(t)+y'(t)$ combined"
+     ],
+     "answer": 2,
+     "explanation": "Each intermediate variable contributes one term: $dz/dt=f_x x'(t)+f_y y'(t)$.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-3",
+       "locator": "ch. 4, §4.5"
+      }
+     ]
+    },
+    {
+     "q": "For $x=u+v$, $y=u-v$, the Jacobian determinant $\\partial(x,y)/\\partial(u,v)$ is what?",
+     "options": [
+      "$2$",
+      "$0$",
+      "$-2$",
+      "$-1$"
+     ],
+     "answer": 2,
+     "explanation": "$\\det\\begin{pmatrix}1&1\\\\1&-1\\end{pmatrix}=-1-1=-2$; areas scale by $2$ and orientation reverses.",
+     "sourceRefs": [
+      {
+       "synthesis": "original exercise; recomputed"
+      }
+     ]
+    },
+    {
+     "q": "A transformation has Jacobian determinant $-3$ at a point. Near that point it does what to small regions?",
+     "options": [
+      "Approximately triples small areas, reversing orientation",
+      "Divides area by three, reversing orientation",
+      "Preserves area but rotates every region",
+      "Approximately triples small areas, preserving orientation"
+     ],
+     "answer": 0,
+     "explanation": "Sufficiently small areas scale by approximately $|-3|=3$ (exactly in the infinitesimal limit) and the negative sign means orientation is reversed.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-3",
+       "locator": "ch. 5, §5.7"
+      }
+     ]
+    },
+    {
+     "q": "If $z=x^2y$, $x=t$, $y=t^2$, then $dz/dt$ at $t=1$ equals what?",
+     "options": [
+      "$6$",
+      "$2$",
+      "$4$",
+      "$3$"
+     ],
+     "answer": 2,
+     "explanation": "$z=t^4$, so $dz/dt=4t^3=4$ at $t=1$. By channels: $2xy\\cdot1+x^2\\cdot2t=2+2=4$.",
+     "sourceRefs": [
+      {
+       "synthesis": "original exercise; recomputed"
+      }
+     ]
+    },
+    {
+     "q": "On the sphere $x^2+y^2+z^2=9$, treating $z$ as a function of $x,y$ where $z\\ne0$, $z_x$ equals what?",
+     "options": [
+      "$z/x$",
+      "$-x/z$",
+      "$-z/x$",
+      "$x/z$"
+     ],
+     "answer": 1,
+     "explanation": "Differentiating gives $2x+2z z_x=0$, so $z_x=-x/z$.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-3",
+       "locator": "ch. 4, §4.5"
+      }
+     ]
+    },
+    {
+     "q": "Which map has Jacobian determinant zero somewhere yet is one-to-one everywhere?",
+     "options": [
+      "$T(u,v)=(u^3,v)$ on the whole plane",
+      "$T(u,v)=(e^u\\cos v,e^u\\sin v)$ everywhere",
+      "$T(u,v)=(u+v,u+v)$ on the whole plane",
+      "$T(u,v)=(u^2,v)$ on the whole plane"
+     ],
+     "answer": 0,
+     "explanation": "$T(u,v)=(u^3,v)$ has determinant $3u^2$, zero at $u=0$, but inverse $(x^{1/3},y)$ exists globally. The others fail injectivity.",
+     "sourceRefs": [
+      {
+       "synthesis": "original exercise; determinants recomputed"
+      }
+     ]
+    },
+    {
+     "q": "In matrix form, the derivative of a composite $\\mathbf{F}\\circ\\mathbf{G}$ at $\\mathbf{a}$ is which product?",
+     "options": [
+      "$D\\mathbf{F}(\\mathbf{G}(\\mathbf{a}))\\,D\\mathbf{G}(\\mathbf{a})$",
+      "$D\\mathbf{G}(\\mathbf{F}(\\mathbf{a}))\\,D\\mathbf{F}(\\mathbf{a})$",
+      "The sum $D\\mathbf{F}(\\mathbf{a})+D\\mathbf{G}(\\mathbf{a})$",
+      "The entrywise product of the two matrices"
+     ],
+     "answer": 0,
+     "explanation": "Matrix order matches composition order and evaluation points matter: $D(\\mathbf{F}\\circ\\mathbf{G})(\\mathbf{a})=D\\mathbf{F}(\\mathbf{G}(\\mathbf{a}))\\,D\\mathbf{G}(\\mathbf{a})$, outer derivative on the left, evaluated at the inner output.",
+     "sourceRefs": [
+      {
+       "source": "apostol-calculus",
+       "locator": "vol. II, §§8.20-8.21 (chain rule for vector fields; matrix form)"
+      }
+     ]
+    }
+   ],
+   "practice": [
+    {
+     "kind": "computation",
+     "prompt": "Let $w=f(x,y)$ where $x=r\\cos\\theta$, $y=r\\sin\\theta$. Assuming $f$ is differentiable, derive formulas for $w_r$ and $w_\\theta$ in terms of $f_x,f_y,r,\\theta$, and verify that $w_r^2+\\frac{1}{r^2}w_\\theta^2=f_x^2+f_y^2$ for $r>0$.",
+     "rubric": [
+      "Both chain-rule formulas correct with all channels present",
+      "Algebraic verification carried out, cross terms cancelling"
+     ],
+     "solution": "$w_r=f_x\\cos\\theta+f_y\\sin\\theta$ and $w_\\theta=-rf_x\\sin\\theta+rf_y\\cos\\theta$. Then $w_r^2+\\frac1{r^2}w_\\theta^2=(f_x\\cos\\theta+f_y\\sin\\theta)^2+(-f_x\\sin\\theta+f_y\\cos\\theta)^2=f_x^2(\\cos^2\\theta+\\sin^2\\theta)+f_y^2(\\sin^2\\theta+\\cos^2\\theta)=f_x^2+f_y^2$, since the cross terms $2f_xf_y\\cos\\theta\\sin\\theta$ cancel. This says $|\\nabla f|$ is the same computed in either coordinate system.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-3",
+       "locator": "ch. 4, §4.5"
+      }
+     ]
+    },
+    {
+     "kind": "computation",
+     "prompt": "Compute the Jacobian determinant of cylindrical coordinates $x=r\\cos\\theta$, $y=r\\sin\\theta$, $z=z$ as a map from $(r,\\theta,z)$ to $(x,y,z)$, and interpret it.",
+     "rubric": [
+      "Jacobian matrix written with correct entries",
+      "Determinant simplified to $r$ with a volume interpretation"
+     ],
+     "solution": "The Jacobian matrix is $\\begin{pmatrix}\\cos\\theta&-r\\sin\\theta&0\\\\ \\sin\\theta&r\\cos\\theta&0\\\\0&0&1\\end{pmatrix}$. Expanding along the last row gives the polar determinant $r\\cos^2\\theta+r\\sin^2\\theta=r$. Small boxes $dr\\,d\\theta\\,dz$ map to volume elements of size about $r\\,dr\\,d\\theta\\,dz$.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-3",
+       "locator": "ch. 5, §5.5"
+      }
+     ]
+    },
+    {
+     "kind": "code",
+     "prompt": "Write Python code that numerically estimates the Jacobian matrix of $T(u,v)=(u^2-v,uv)$ at $(1,2)$ by central differences, and compare with the exact matrix and determinant.",
+     "rubric": [
+      "Each column estimated by perturbing one input variable",
+      "Estimate matches exact matrix $\\begin{pmatrix}2&-1\\\\2&1\\end{pmatrix}$ and determinant $4$ closely"
+     ],
+     "solution": "Perturb $u$ and $v$ separately with step $10^{-6}$ and form difference quotients of the output vector. The estimated matrix is approximately [[2, -1], [2, 1]], matching $DT=\\begin{pmatrix}2u&-1\\\\v&u\\end{pmatrix}$ at $(1,2)$, and its determinant is approximately $4=2\\cdot1-(-1)\\cdot2$.\nModel code:\ndef T(u, v):\n    return (u**2 - v, u*v)\nh = 1e-6\nu, v = 1.0, 2.0\ncol_u = [(a-b)/(2*h) for a, b in zip(T(u+h, v), T(u-h, v))]\ncol_v = [(a-b)/(2*h) for a, b in zip(T(u, v+h), T(u, v-h))]\nJ = [[col_u[0], col_v[0]], [col_u[1], col_v[1]]]\nprint([[round(x, 6) for x in row] for row in J])\nprint(round(J[0][0]*J[1][1] - J[0][1]*J[1][0], 6))\nExpected output: [[2.0, -1.0], [2.0, 1.0]] then 4.0.",
+     "sourceRefs": [
+      {
+       "synthesis": "original computational exercise; exact values recomputed"
+      }
+     ]
+    }
+   ],
+   "codeNote": "Python exercise included: numerical Jacobian estimation by central differences, checked against the exact matrix.",
+   "lecture": {
+    "shortOutline": [
+     "Layered dependence and channels",
+     "Chain rule along a curve",
+     "Jacobian matrices",
+     "Determinants as area scaling",
+     "Polar coordinates",
+     "Implicit differentiation",
+     "Local versus global invertibility"
+    ],
+    "deepOutline": [
+     "Composites of multivariable functions",
+     "Dependency trees and channel bookkeeping",
+     "Chain rule along a curve, with proof idea",
+     "Matrix form of the chain rule",
+     "Jacobian matrices as linear approximations",
+     "Determinant as signed area scaling",
+     "Linear maps and parallelograms",
+     "Polar and cylindrical Jacobians",
+     "Implicit differentiation from the chain rule",
+     "Local invertibility and the inverse function theorem",
+     "Counterexamples: zero and nonzero determinants",
+     "Common errors and applications"
+    ]
+   }
+  },
+  {
+   "id": "optimization-and-lagrange-multipliers",
+   "title": "Optimization & Lagrange multipliers",
+   "minutes": 170,
+   "accelerated": false,
+   "prereqs": [
+    "partial-derivatives-and-gradient",
+    "chain-rule-and-jacobians"
+   ],
+   "entry": "Finding the best design, the cheapest route, or the strongest structure usually means maximizing or minimizing a quantity that depends on several variables, often while obeying a constraint such as a fixed budget or a fixed amount of material. In one variable, optima hide where the derivative vanishes or at endpoints. In several variables the gradient takes over that role: at an interior optimum where the function is differentiable it must vanish (nondifferentiable points are candidates too), and under a constraint, when both functions are differentiable and the constraint gradient is nonzero, it must line up with the constraint's gradient. That alignment condition, packaged with an extra unknown called a Lagrange multiplier, turns constrained optimization into a system of equations.",
+   "objectives": [
+    "Find and classify critical points using the second derivative test, including its inconclusive case.",
+    "Locate global extrema on closed bounded regions by checking interior and boundary.",
+    "Set up and solve Lagrange multiplier systems for equality-constrained problems.",
+    "Interpret the multiplier as a rate of change of the optimal value with respect to the constraint."
+   ],
+   "blocks": [
+    {
+     "type": "heading",
+     "text": "Interior optima and critical points"
+    },
+    {
+     "type": "para",
+     "text": "At an interior local maximum or minimum of a differentiable function, every directional derivative must vanish, so the gradient is zero. Points where $\\nabla f=\\mathbf{0}$, or where $f$ is not differentiable, are called critical points; interior extrema can only occur there. The converse is false: a critical point can be a saddle, rising in some directions and falling in others.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-3",
+       "locator": "ch. 4, §4.7"
+      }
+     ]
+    },
+    {
+     "type": "theorem",
+     "title": "Second derivative test",
+     "text": "Let $(a,b)$ be a critical point of $f$ with continuous second partials nearby, and let $D=f_{xx}f_{yy}-f_{xy}^2$ at $(a,b)$. If $D>0$ and $f_{xx}>0$, $f$ has a local minimum; if $D>0$ and $f_{xx}<0$, a local maximum; if $D<0$, a saddle point; if $D=0$ the test is inconclusive.",
+     "proof": "At the critical point the change in value satisfies $f(a+h,b+k)-f(a,b)=\\frac12(f_{xx}h^2+2f_{xy}hk+f_{yy}k^2)+o(h^2+k^2)$; the quadratic term approximates the change, not the value itself. Here positive definite means the form is positive for every nonzero displacement $(h,k)$, negative definite means always negative, and indefinite means it takes both signs; the Taylor expansion behind this, and definiteness of the Hessian matrix, are developed in the later unit on Taylor expansions in several variables. The form is positive definite exactly when $D>0$ and $f_{xx}>0$, negative definite when $D>0$ and $f_{xx}<0$, and indefinite when $D<0$. In the definite cases the form has one sign for every nonzero displacement and dominates the $o(h^2+k^2)$ remainder for small displacements, fixing the sign of the change. In the indefinite case the form need not dominate along directions where it vanishes, so instead choose two fixed directions where it is respectively positive and negative; along each, the quadratic term dominates the remainder for small displacements, giving changes of both signs, hence a saddle.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-3",
+       "locator": "ch. 4, §4.7"
+      },
+      {
+       "source": "mit-18-02sc",
+       "locator": "Unit 2, Session 30 (second derivative test)"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "title": "Classifying a critical point",
+     "text": "For $f(x,y)=x^2+xy+y^2-3x-3y$, the equations $f_x=2x+y-3=0$ and $f_y=x+2y-3=0$ give $x=y=1$. There $f_{xx}=2$, $f_{yy}=2$, $f_{xy}=1$, so $D=4-1=3>0$ with $f_{xx}>0$: a local minimum, with value $f(1,1)=1+1+1-3-3=-3$. Since the quadratic part grows in every direction, this is in fact the global minimum.",
+     "sourceRefs": [
+      {
+       "synthesis": "original worked example; recomputed"
+      }
+     ]
+    },
+    {
+     "type": "counterexample",
+     "title": "The inconclusive case really is inconclusive",
+     "text": "At the origin, $f(x,y)=x^4+y^4$ has a strict global minimum, $g(x,y)=x^4-y^4$ has a saddle, and $h(x,y)=-x^4-y^4$ has a strict global maximum. All three have $\\nabla f=\\mathbf{0}$ and $D=0$ at the origin, since all second partials vanish there. When $D=0$, behavior must be examined directly, for instance along curves through the point.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-3",
+       "locator": "ch. 4, §4.7"
+      }
+     ]
+    },
+    {
+     "type": "heading",
+     "text": "Global extrema and constraints"
+    },
+    {
+     "type": "para",
+     "text": "A continuous function on a closed bounded region attains a global maximum and minimum. Candidates are interior critical points plus extrema on the boundary, and the boundary is itself an optimization problem in fewer variables. Forgetting the boundary is the most common way to miss a global extremum; on unbounded regions, behavior at infinity must also be checked, and extrema may fail to exist.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-3",
+       "locator": "ch. 4, §4.7"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "title": "Global extrema on a closed bounded region",
+     "text": "Find the global maximum and minimum of $f(x,y)=x^2+y^2-2x-2y$ on the square $[0,3]\\times[0,3]$. Interior critical points satisfy $f_x=2x-2=0$ and $f_y=2y-2=0$, giving $(1,1)$ with $f(1,1)=-2$. On the boundary, each edge is a one-variable problem: on $x=0$, $f=y^2-2y$ ranges from $-1$ at $y=1$ to $3$ at $y=3$; on $x=3$, $f=3+y^2-2y$ ranges from $2$ at $y=1$ to $6$ at $y=3$; the edges $y=0$ and $y=3$ are symmetric, with ranges $[-1,3]$ and $[2,6]$. Comparing all candidates, the global minimum is $-2$ at the interior point $(1,1)$ and the global maximum is $6$ at the corner $(3,3)$: the maximum is invisible if only interior critical points are checked.",
+     "sourceRefs": [
+      {
+       "synthesis": "original worked example; candidate values recomputed"
+      }
+     ]
+    },
+    {
+     "type": "theorem",
+     "title": "Lagrange multipliers",
+     "text": "Suppose $f$ and $g$ are continuously differentiable ($C^1$) near $P$, and $f$ restricted to the constraint curve or surface $g(x,y)=c$ (respectively $g(x,y,z)=c$) has a local extremum at a point $P$ where $\\nabla g(P)\\ne\\mathbf{0}$. Then there is a number $\\lambda$ with $\\nabla f(P)=\\lambda\\nabla g(P)$. The number $\\lambda$ is the Lagrange multiplier.",
+     "proof": "Because $g$ is $C^1$ and $\\nabla g(P)\\ne\\mathbf{0}$, the constraint near $P$ is a smooth curve or surface with a well-defined tangent line or plane, and moving along it $f$ is stationary, so $\\nabla f$ is perpendicular to every tangent direction of the constraint. The gradient $\\nabla g$ is also perpendicular to the constraint (it is normal to its level set), and in the plane or in space the normal direction is unique up to scale, so $\\nabla f$ is a scalar multiple of $\\nabla g$.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-3",
+       "locator": "ch. 4, §4.8"
+      },
+      {
+       "source": "mit-18-02sc",
+       "locator": "Unit 2, Sessions 39-40 (Lagrange multipliers and proof)"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "title": "Product on a circle",
+     "text": "Maximize $f(x,y)=xy$ subject to $x^2+y^2=8$. The Lagrange equations are $y=2\\lambda x$ and $x=2\\lambda y$. Substituting gives $x=4\\lambda^2x$; $x=0$ would force $y=0$, contradicting the constraint, so $\\lambda^2=1/4$. If $\\lambda=1/2$ then $y=x$ and $2x^2=8$, giving $(2,2)$ and $(-2,-2)$ with $f=4$. If $\\lambda=-1/2$ then $y=-x$, giving $(2,-2)$ and $(-2,2)$ with $f=-4$. The maximum is $4$ and the minimum is $-4$, consistent with $|xy|\\le(x^2+y^2)/2=4$.",
+     "sourceRefs": [
+      {
+       "synthesis": "original worked example; recomputed"
+      }
+     ]
+    },
+    {
+     "type": "para",
+     "text": "The multiplier has a meaning: if the constraint level $c$ changes slightly, the optimal value changes at rate approximately $\\lambda$ per unit change in $c$, with the sign convention $\\nabla f=\\lambda\\nabla g$. Economists call this a shadow price: it prices the constraint itself. This interpretation requires the optimum to vary smoothly with $c$ and is a local statement.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-3",
+       "locator": "ch. 4, §4.8"
+      }
+     ]
+    },
+    {
+     "type": "warning",
+     "title": "Common error: solving only the Lagrange equations",
+     "text": "The Lagrange condition is necessary, not sufficient, and it assumes $\\nabla g\\ne\\mathbf{0}$ at the optimum. Candidates must still be compared by evaluating $f$, constraint points where $\\nabla g=\\mathbf{0}$ must be checked separately, and on non-compact constraint sets one must confirm an extremum exists at all before concluding a candidate is optimal."
+    },
+    {
+     "type": "diagram",
+     "kind": "table",
+     "caption": "Second derivative test summary at a critical point, with $D=f_{xx}f_{yy}-f_{xy}^2$.",
+     "data": {
+      "headers": [
+       "Sign of D",
+       "Sign of f_xx",
+       "Conclusion"
+      ],
+      "rows": [
+       [
+        "D > 0",
+        "f_xx > 0",
+        "local minimum"
+       ],
+       [
+        "D > 0",
+        "f_xx < 0",
+        "local maximum"
+       ],
+       [
+        "D < 0",
+        "any (including 0)",
+        "saddle point"
+       ],
+       [
+        "D = 0",
+        "any (including 0)",
+        "inconclusive"
+       ]
+      ]
+     }
+    },
+    {
+     "type": "code",
+     "language": "python",
+     "code": "best = None\nfor i in range(-40, 41):\n    for j in range(-40, 41):\n        x, y = i/10, j/10\n        v = x*x + x*y + y*y - 3*x - 3*y\n        if best is None or v < best[0]:\n            best = (v, x, y)\nprint(best)",
+     "caption": "Grid search confirming the worked example minimum; expected output: (-3.0, 1.0, 1.0)"
+    }
+   ],
+   "cards": [
+    {
+     "front": "Where can an interior local extremum of $f$ occur?",
+     "back": "Only at a critical point, where $\\nabla f=\\mathbf{0}$ (or where $f$ is not differentiable).",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-3",
+       "locator": "ch. 4, §4.7"
+      }
+     ]
+    },
+    {
+     "front": "State the second derivative test quantities and cases.",
+     "back": "$D=f_{xx}f_{yy}-f_{xy}^2$ at the critical point: $D>0,f_{xx}>0$ minimum; $D>0,f_{xx}<0$ maximum; $D<0$ saddle; $D=0$ inconclusive.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-3",
+       "locator": "ch. 4, §4.7"
+      }
+     ]
+    },
+    {
+     "front": "What is a saddle point?",
+     "back": "A critical point that is neither a local maximum nor a local minimum: $f$ rises in some directions and falls in others, as $x^2-y^2$ does at the origin.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-3",
+       "locator": "ch. 4, §4.7"
+      }
+     ]
+    },
+    {
+     "front": "How are global extrema on a closed bounded region found?",
+     "back": "Compare values at interior critical points and at extrema on the boundary; continuity on a closed bounded region guarantees extrema exist.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-3",
+       "locator": "ch. 4, §4.7"
+      }
+     ]
+    },
+    {
+     "front": "State the Lagrange multiplier condition and its key hypothesis.",
+     "back": "At a constrained local extremum of $f$ on $g=c$ with $\\nabla g\\ne\\mathbf{0}$, there is $\\lambda$ with $\\nabla f=\\lambda\\nabla g$, together with the constraint equation itself.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-3",
+       "locator": "ch. 4, §4.8"
+      }
+     ]
+    },
+    {
+     "front": "Why geometrically must $\\nabla f$ be parallel to $\\nabla g$ at a constrained optimum?",
+     "back": "Both are perpendicular to the constraint curve or surface there: $\\nabla g$ is normal to its level set, and $\\nabla f$ must have no component along the constraint or $f$ could still improve.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-3",
+       "locator": "ch. 4, §4.8"
+      }
+     ]
+    },
+    {
+     "front": "What does the multiplier $\\lambda$ mean?",
+     "back": "Approximately the rate at which the optimal value changes when the constraint level $c$ increases, under the convention $\\nabla f=\\lambda\\nabla g$. This assumes the optimum varies smoothly with $c$.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-3",
+       "locator": "ch. 4, §4.8"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "For $f(x,y)=x^2-y^2$, the origin is which kind of critical point?",
+     "options": [
+      "A saddle point of the function",
+      "A local minimum of the function",
+      "A local maximum of the function",
+      "Not a critical point at all"
+     ],
+     "answer": 0,
+     "explanation": "$f$ increases along the $x$-axis and decreases along the $y$-axis near the origin, so it is a saddle; $D=(2)(-2)-0=-4<0$.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-3",
+       "locator": "ch. 4, §4.7"
+      }
+     ]
+    },
+    {
+     "q": "At a critical point $D=9$ and $f_{xx}=-2$. The point is which of these?",
+     "options": [
+      "Inconclusive by the test",
+      "A local maximum",
+      "A local minimum",
+      "A saddle point"
+     ],
+     "answer": 1,
+     "explanation": "$D>0$ with $f_{xx}<0$ gives a local maximum by the second derivative test.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-3",
+       "locator": "ch. 4, §4.7"
+      }
+     ]
+    },
+    {
+     "q": "When $D=0$ at a critical point, the correct conclusion is what?",
+     "options": [
+      "Inconclusive; examine $f$ directly near the point",
+      "Always a saddle; examine $f$ directly near the point",
+      "Always a minimum; examine $f$ directly near the point",
+      "Never critical; examine $f$ directly near the point"
+     ],
+     "answer": 0,
+     "explanation": "$x^4+y^4$, $x^4-y^4$, and $-x^4-y^4$ all have $D=0$ at the origin with minimum, saddle, and maximum respectively.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-3",
+       "locator": "ch. 4, §4.7"
+      }
+     ]
+    },
+    {
+     "q": "To find global extrema of a continuous $f$ on a closed disk, one must check what?",
+     "options": [
+      "Boundary circle points only, with no interior check",
+      "Interior critical points and the boundary circle",
+      "Interior points only, with no boundary check",
+      "Center point and boundary circle points only"
+     ],
+     "answer": 1,
+     "explanation": "Extrema exist by compactness and occur either at interior critical points or on the boundary, which must be optimized separately.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-3",
+       "locator": "ch. 4, §4.7"
+      }
+     ]
+    },
+    {
+     "q": "The Lagrange condition $\\nabla f=\\lambda\\nabla g$ at an optimum of $f$ on $g=c$ requires which hypothesis?",
+     "options": [
+      "$f$ must be a quadratic polynomial",
+      "The constraint set must be a straight line",
+      "$\\lambda$ must be a positive number",
+      "$\\nabla g$ must be nonzero at the optimum"
+     ],
+     "answer": 3,
+     "explanation": "If $\\nabla g=\\mathbf{0}$ at the optimum, the parallelism argument fails and such points need separate checking.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-3",
+       "locator": "ch. 4, §4.8"
+      }
+     ]
+    },
+    {
+     "q": "The maximum of $xy$ subject to $x^2+y^2=18$ equals which value?",
+     "options": [
+      "$18$",
+      "$36$",
+      "$9$",
+      "$3$"
+     ],
+     "answer": 2,
+     "explanation": "Lagrange equations give $(3,3)$ and $(-3,-3)$ as maximizers with value $9$, matching $|xy|\\le(x^2+y^2)/2=9$.",
+     "sourceRefs": [
+      {
+       "synthesis": "original exercise; recomputed"
+      }
+     ]
+    },
+    {
+     "q": "If a Lagrange multiplier is $\\lambda=3$ for constraint $g=c$, and the optimum varies smoothly with $c$, increasing $c$ slightly changes the optimal value how?",
+     "options": [
+      "It stays exactly constant for all larger values of $c$",
+      "It increases at about $3$ units per unit increase in $c$",
+      "It decreases at about $3$ units per unit increase in $c$",
+      "It increases at about $1/3$ unit per unit increase in $c$"
+     ],
+     "answer": 1,
+     "explanation": "Under $\\nabla f=\\lambda\\nabla g$, $\\lambda$ is the local rate of change of the optimal value with respect to the constraint level. This shadow-price reading assumes the optimum varies smoothly with $c$; competing optimal branches can break it.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-3",
+       "locator": "ch. 4, §4.8"
+      }
+     ]
+    }
+   ],
+   "practice": [
+    {
+     "kind": "computation",
+     "prompt": "Find the point on the line $x+2y=5$ closest to the origin, using Lagrange multipliers, and give the minimum distance.",
+     "rubric": [
+      "Objective and constraint identified, Lagrange system set up",
+      "Solution point and distance both correct"
+     ],
+     "solution": "Minimize $f=x^2+y^2$ subject to $g=x+2y=5$. The equations $2x=\\lambda$, $2y=2\\lambda$ give $y=2x$; the constraint then gives $x+4x=5$, so $x=1$, $y=2$. The closest point is $(1,2)$, at distance $\\sqrt{1+4}=\\sqrt5$ from the origin. Since distance grows without bound along the line, this critical point gives the global minimum.",
+     "sourceRefs": [
+      {
+       "synthesis": "original exercise; recomputed"
+      }
+     ]
+    },
+    {
+     "kind": "computation",
+     "prompt": "Find and classify all critical points of $f(x,y)=x^3-3x+y^2$.",
+     "rubric": [
+      "Critical points found by solving both partial equations",
+      "Each point classified with $D$ computed correctly"
+     ],
+     "solution": "$f_x=3x^2-3=0$ gives $x=\\pm1$ and $f_y=2y=0$ gives $y=0$, so the critical points are $(1,0)$ and $(-1,0)$. With $f_{xx}=6x$, $f_{yy}=2$, $f_{xy}=0$, $D=12x$. At $(1,0)$, $D=12>0$ and $f_{xx}=6>0$: local minimum, value $-2$. At $(-1,0)$, $D=-12<0$: saddle point, value $2$.",
+     "sourceRefs": [
+      {
+       "synthesis": "original exercise; recomputed"
+      }
+     ]
+    },
+    {
+     "kind": "proof",
+     "prompt": "Prove that $f(x,y)=x^2+xy+y^2$ has a global minimum at the origin, without using the second derivative test, by writing $f$ as a sum of squares.",
+     "rubric": [
+      "Valid sum-of-squares decomposition given",
+      "Argument shows $f\\ge0$ everywhere with equality only at the origin"
+     ],
+     "solution": "Complete the square: $x^2+xy+y^2=(x+\\frac{y}{2})^2+\\frac34y^2$. Both terms are squares, hence nonnegative, so $f(x,y)\\ge0=f(0,0)$ for all $(x,y)$. Equality requires $y=0$ and $x+y/2=0$, i.e. $(x,y)=(0,0)$. So the origin is the unique global minimizer.",
+     "sourceRefs": [
+      {
+       "synthesis": "original exercise; decomposition verified by expansion"
+      }
+     ]
+    }
+   ],
+   "codeNote": "Python grid-search check included in the study layer; practice is analytic optimization, with computation used only for verification.",
+   "lecture": {
+    "shortOutline": [
+     "Critical points and saddles",
+     "The second derivative test",
+     "Global extrema and boundaries",
+     "Constraints change the question",
+     "Lagrange multipliers, geometrically",
+     "Solving Lagrange systems",
+     "Meaning of the multiplier"
+    ],
+    "deepOutline": [
+     "Interior extrema and vanishing gradients",
+     "Saddle points",
+     "Quadratic approximation at a critical point",
+     "The second derivative test and its proof idea",
+     "The inconclusive case $D=0$",
+     "Global extrema on closed bounded regions",
+     "Boundary optimization",
+     "Equality constraints and tangent directions",
+     "Deriving the Lagrange condition",
+     "Worked constrained problems",
+     "Shadow prices: interpreting lambda",
+     "Failure modes and existence checks"
+    ]
+   }
+  },
+  {
+   "id": "multiple-integrals",
+   "title": "Multiple integrals",
+   "minutes": 180,
+   "accelerated": true,
+   "prereqs": [
+    "riemann-integral",
+    "fundamental-theorem",
+    "partial-derivatives-and-gradient"
+   ],
+   "entry": "A single integral accumulates a quantity along a line: area under a curve, distance from speed. Many accumulations happen over regions instead: the mass of a plate with varying density, the volume under a surface, the total rainfall over a county. A double integral chops the region into tiny rectangles, multiplies the function's value on each by the rectangle's area, and adds everything up. Triple integrals do the same over solid regions with tiny boxes. The practical skill is turning these limits into iterated one-variable integrals, choosing an order and limits that match the region's shape.",
+   "objectives": [
+    "Interpret double and triple integrals as limits of Riemann sums with physical meanings.",
+    "Evaluate iterated integrals over rectangles and general regions in either order.",
+    "Describe regions with correct limits, and reverse the order of integration when useful.",
+    "Compute volumes, masses, and averages using multiple integrals."
+   ],
+   "blocks": [
+    {
+     "type": "heading",
+     "text": "From sums over rectangles to iterated integrals"
+    },
+    {
+     "type": "para",
+     "text": "The double integral $\\iint_R f\\,dA$ over a rectangle is the limit of sums $\\sum f(x_i^*,y_j^*)\\,\\Delta x\\,\\Delta y$ as the grid refines. If $f\\ge0$ it is the volume under the surface $z=f(x,y)$ over $R$; if $f$ is a density, it is total mass; in general it is signed accumulation. Triple integrals $\\iiint_E f\\,dV$ are the analogous limits over boxes in a solid region.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-3",
+       "locator": "ch. 5, §5.1"
+      },
+      {
+       "source": "openstax-calculus-vol-3",
+       "locator": "ch. 5, §5.4"
+      }
+     ]
+    },
+    {
+     "type": "theorem",
+     "title": "Fubini's theorem",
+     "text": "If $f$ is continuous on the rectangle $R=[a,b]\\times[c,d]$, then $\\iint_R f\\,dA=\\int_a^b\\int_c^d f(x,y)\\,dy\\,dx=\\int_c^d\\int_a^b f(x,y)\\,dx\\,dy$. More generally the iterated integrals agree whenever $f$ is integrable and the iterated integrals exist, with the same conclusion for triple integrals over boxes.",
+     "proof": "Grouping the Riemann sum by columns gives one iterated integral and grouping by rows gives the other; continuity makes both groupings converge to the double integral. A full proof uses uniform continuity on the rectangle.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-3",
+       "locator": "ch. 5, §5.1"
+      },
+      {
+       "source": "apostol-calculus",
+       "locator": "vol. II, §§11.4-11.6 (double integral; evaluation by repeated integration)"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "title": "Double integral over a rectangle",
+     "text": "Compute $\\iint_R (x+2y)\\,dA$ for $R=[0,1]\\times[0,2]$. Integrating in $y$ first: $\\int_0^1\\int_0^2(x+2y)\\,dy\\,dx=\\int_0^1[xy+y^2]_{y=0}^{2}\\,dx=\\int_0^1(2x+4)\\,dx=[x^2+4x]_0^1=5$. The average value of $x+2y$ over $R$ is $5$ divided by the area $2$, namely $2.5$, matching the value at the center $(0.5,1)$ as expected for a linear function.",
+     "sourceRefs": [
+      {
+       "synthesis": "original worked example; recomputed"
+      }
+     ]
+    },
+    {
+     "type": "heading",
+     "text": "General regions: describing before integrating"
+    },
+    {
+     "type": "para",
+     "text": "For a region described as $a\\le x\\le b$, $g_1(x)\\le y\\le g_2(x)$ (a Type I region), the double integral is $\\int_a^b\\int_{g_1(x)}^{g_2(x)}f\\,dy\\,dx$: the inner limits may depend on the outer variable, never the reverse. Type II regions swap the roles. Choosing the description that makes both the limits and the integrand simplest is the main strategic decision; sometimes one order is elementary and the other is not.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-3",
+       "locator": "ch. 5, §5.2"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "title": "Integral over a region under a parabola",
+     "text": "Let $D$ be the region $0\\le x\\le1$, $0\\le y\\le x^2$. Then $\\iint_D x\\,dA=\\int_0^1\\int_0^{x^2}x\\,dy\\,dx=\\int_0^1x\\cdot x^2\\,dx=\\int_0^1x^3\\,dx=\\frac14$. As a check, the area of $D$ is $\\int_0^1x^2dx=1/3$, and since $0\\le x\\le1$ on $D$, the integral of $x$ should be somewhat less than the area, as $1/4<1/3$ confirms.",
+     "sourceRefs": [
+      {
+       "synthesis": "original worked example; recomputed"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "title": "Triple integral over a tetrahedron",
+     "text": "Let $E$ be the tetrahedron $x,y,z\\ge0$, $x+y+z\\le1$. Its volume is $\\int_0^1\\int_0^{1-x}\\int_0^{1-x-y}dz\\,dy\\,dx=\\int_0^1\\frac{(1-x)^2}{2}\\,dx=\\frac16$. The first moment $\\iiint_E z\\,dV=\\int_0^1\\int_0^{1-x}\\frac{(1-x-y)^2}{2}\\,dy\\,dx=\\int_0^1\\frac{(1-x)^3}{6}\\,dx=\\frac1{24}$, so the centroid has $\\bar z=\\frac{1/24}{1/6}=\\frac14$, and by symmetry the centroid is $(1/4,1/4,1/4)$.",
+     "sourceRefs": [
+      {
+       "synthesis": "original worked example; recomputed"
+      }
+     ]
+    },
+    {
+     "type": "warning",
+     "title": "Common error: swapping limits without redrawing the region",
+     "text": "Reversing the order of integration is not swapping symbols. The region must be redescribed: inner limits become functions of the new outer variable, and a region that is simple in one order may split into pieces in the other. Always sketch the region and read the new limits off the sketch."
+    },
+    {
+     "type": "counterexample",
+     "title": "Order can matter when integrability fails",
+     "text": "On the unit square with the origin removed, $f(x,y)=\\frac{x^2-y^2}{(x^2+y^2)^2}$ has iterated integrals $\\int_0^1\\int_0^1 f\\,dy\\,dx=\\frac{\\pi}{4}$ and $\\int_0^1\\int_0^1 f\\,dx\\,dy=-\\frac{\\pi}{4}$ in the improper sense, because $f$ is not absolutely integrable near the origin and Fubini's hypotheses fail. For continuous functions on closed bounded regions this pathology cannot occur. Concretely, for $x>0$ an antiderivative in $y$ is $y/(x^2+y^2)$, so the inner integral is $1/(1+x^2)$ and the outer improper integral is $\\lim_{\\varepsilon\\to0^+}\\int_\\varepsilon^1 dx/(1+x^2)=\\pi/4$; the slice $x=0$ itself is exceptional (the inner integral diverges there) and is excluded by that limit. The other order similarly gives $-1/(1+y^2)$ for $y>0$ and hence $-\\pi/4$.",
+     "sourceRefs": [
+      {
+       "source": "apostol-calculus",
+       "locator": "vol. II, §§11.6, 11.10-11.11 (repeated integration; integrability conditions)"
+      }
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "Volume under $z=f(x,y)\\ge0$ over $D$: $\\iint_D f\\,dA$.",
+      "Mass of a plate with density $\\rho(x,y)$: $\\iint_D\\rho\\,dA$; center of mass from first moments divided by mass.",
+      "Average value of $f$ over $D$: $\\frac{1}{\\text{area}(D)}\\iint_D f\\,dA$.",
+      "Volume of a solid $E$: $\\iiint_E 1\\,dV$; mass with density $\\rho$: $\\iiint_E\\rho\\,dV$."
+     ]
+    },
+    {
+     "type": "diagram",
+     "kind": "geometry",
+     "caption": "The triangular region with vertices $(0,0)$, $(1,0)$, $(0,1)$ can be described as $0\\le x\\le1$, $0\\le y\\le1-x$, or with the variables exchanged.",
+     "data": {
+      "points": {
+       "A": [
+        0,
+        0
+       ],
+       "B": [
+        1,
+        0
+       ],
+       "C": [
+        0,
+        1
+       ]
+      },
+      "segments": [
+       [
+        "A",
+        "B"
+       ],
+       [
+        "B",
+        "C"
+       ],
+       [
+        "C",
+        "A"
+       ]
+      ]
+     }
+    },
+    {
+     "type": "code",
+     "language": "python",
+     "code": "n = 400\ndx = 1.0/n\ndy = 2.0/n\ntotal = 0.0\nfor i in range(n):\n    x = (i + 0.5)*dx\n    for j in range(n):\n        y = (j + 0.5)*dy\n        total += (x + 2*y)*dx*dy\nprint(round(total, 6))",
+     "caption": "Midpoint Riemann sum for the rectangle example; expected output: 5.0"
+    }
+   ],
+   "cards": [
+    {
+     "front": "What is $\\iint_R f\\,dA$ as a limit, and what does it mean if $f\\ge0$?",
+     "back": "The limit of Riemann sums $\\sum f(x_i^*,y_j^*)\\Delta x\\Delta y$; for $f\\ge0$ it is the volume under $z=f(x,y)$ over $R$.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-3",
+       "locator": "ch. 5, §5.1"
+      }
+     ]
+    },
+    {
+     "front": "State Fubini's theorem for a rectangle.",
+     "back": "For $f$ continuous on $[a,b]\\times[c,d]$, the double integral equals both iterated integrals, in either order.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-3",
+       "locator": "ch. 5, §5.1"
+      }
+     ]
+    },
+    {
+     "front": "In $\\int_a^b\\int_{g_1(x)}^{g_2(x)}f\\,dy\\,dx$, what may the inner limits depend on?",
+     "back": "Only on the outer variable $x$ (and constants), never on the inner variable $y$.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-3",
+       "locator": "ch. 5, §5.2"
+      }
+     ]
+    },
+    {
+     "front": "How do you reverse the order of integration correctly?",
+     "back": "Sketch the region, redescribe it with the other variable as outer, and read off new limits; the region may need to split into pieces.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-3",
+       "locator": "ch. 5, §5.2"
+      }
+     ]
+    },
+    {
+     "front": "What are the formulas for mass and average value over a region $D$?",
+     "back": "Mass $=\\iint_D\\rho\\,dA$ for density $\\rho$; average of $f$ is $\\frac{1}{\\text{area}(D)}\\iint_D f\\,dA$.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-3",
+       "locator": "ch. 5, §5.6"
+      },
+      {
+       "source": "openstax-calculus-vol-3",
+       "locator": "ch. 5, §5.1-5.2"
+      }
+     ]
+    },
+    {
+     "front": "What is a triple integral $\\iiint_E f\\,dV$ and how is it evaluated?",
+     "back": "A limit of sums over small boxes in $E$; evaluated as three nested one-variable integrals with limits describing $E$.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-3",
+       "locator": "ch. 5, §5.4"
+      }
+     ]
+    },
+    {
+     "front": "When can the two iterated integrals disagree?",
+     "back": "When Fubini's hypotheses fail, e.g. $f$ not absolutely integrable near a singularity; not for continuous $f$ on closed bounded regions.",
+     "sourceRefs": [
+      {
+       "source": "apostol-calculus",
+       "locator": "vol. II, §§11.6, 11.10-11.11 (repeated integration; integrability conditions)"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "The double integral $\\iint_R f\\,dA$ with $f\\ge0$ represents which quantity?",
+     "options": [
+      "The maximum value of $f$ inside $R$",
+      "The surface area of the graph of $f$",
+      "The volume under $z=f(x,y)$ over $R$",
+      "The length of the boundary curve of $R$"
+     ],
+     "answer": 2,
+     "explanation": "Riemann sums approximate boxes of height $f$ over small rectangles, converging to the volume under the surface.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-3",
+       "locator": "ch. 5, §5.1"
+      }
+     ]
+    },
+    {
+     "q": "$\\int_0^2\\int_0^1(x+2y)\\,dy\\,dx$ equals which value?",
+     "options": [
+      "$5$",
+      "$3$",
+      "$4$",
+      "$6$"
+     ],
+     "answer": 2,
+     "explanation": "The inner integral is $[xy+y^2]_0^1=x+1$, and $\\int_0^2(x+1)dx=2+2=4$.",
+     "sourceRefs": [
+      {
+       "synthesis": "original exercise; recomputed"
+      }
+     ]
+    },
+    {
+     "q": "In an iterated integral, the inner limits may depend on what?",
+     "options": [
+      "Both variables freely",
+      "The outer variable only",
+      "The inner variable only",
+      "Neither variable at all"
+     ],
+     "answer": 1,
+     "explanation": "Inner limits are functions of the outer variable (or constants); depending on the inner variable would be meaningless.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-3",
+       "locator": "ch. 5, §5.2"
+      }
+     ]
+    },
+    {
+     "q": "The volume of the tetrahedron $x,y,z\\ge0$, $x+y+z\\le2$ is which value?",
+     "options": [
+      "$4/3$",
+      "$2/3$",
+      "$1/3$",
+      "$8$"
+     ],
+     "answer": 0,
+     "explanation": "Scaling the unit tetrahedron (volume $1/6$) by a factor of $2$ in each direction multiplies volume by $2^3=8$, giving $8/6=4/3$; iterating directly gives the same value.",
+     "sourceRefs": [
+      {
+       "synthesis": "original exercise; recomputed"
+      }
+     ]
+    },
+    {
+     "q": "Which is the general hypothesis on $f$ in the stated Fubini theorem for a closed rectangle, guaranteeing that the two iterated integrals agree?",
+     "options": [
+      "The region is symmetric about both axes",
+      "$f$ changes sign only finitely often",
+      "$f$ is continuous on the closed rectangle",
+      "$f$ attains a maximum somewhere on it"
+     ],
+     "answer": 2,
+     "explanation": "Continuity on the closed bounded rectangle is the hypothesis in the stated theorem. (Tonelli gives a separate route for nonnegative measurable functions, but sign or symmetry conditions alone, without integrability hypotheses, are not the stated hypothesis.)",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-3",
+       "locator": "ch. 5, §5.1"
+      }
+     ]
+    },
+    {
+     "q": "The average value of $f$ over a region $D$ is defined as which expression?",
+     "options": [
+      "The value of $f$ at the centroid in all cases",
+      "$\\frac{1}{\\text{area}(D)}\\iint_D f\\,dA$ over the region",
+      "Half the sum of maximum and minimum of $f$",
+      "$\\iint_D f\\,dA$ divided by the perimeter of $D$"
+     ],
+     "answer": 1,
+     "explanation": "Average value is total accumulation divided by area; it equals the centroid value only for special functions such as linear ones.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-3",
+       "locator": "ch. 5, §5.1-5.2"
+      }
+     ]
+    },
+    {
+     "q": "Reversing integration order over a triangular region requires doing what?",
+     "options": [
+      "Negating the value of the integral",
+      "Replacing $f$ by its partial derivatives",
+      "Swapping the limit symbols in place",
+      "Redescribing the region with new limits"
+     ],
+     "answer": 3,
+     "explanation": "The region must be sketched and redescribed; limits in the new order are read from the geometry, not by swapping symbols.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-3",
+       "locator": "ch. 5, §5.2"
+      }
+     ]
+    }
+   ],
+   "practice": [
+    {
+     "kind": "computation",
+     "prompt": "Evaluate $\\iint_D y\\,dA$ where $D$ is the triangular region with vertices $(0,0)$, $(1,0)$, $(0,1)$, and interpret the result as a centroid coordinate.",
+     "rubric": [
+      "Region described with correct limits in some order",
+      "Integral evaluated correctly",
+      "Centroid interpretation uses area $1/2$"
+     ],
+     "solution": "Describe $D$ as $0\\le x\\le1$, $0\\le y\\le1-x$. Then $\\iint_D y\\,dA=\\int_0^1\\int_0^{1-x}y\\,dy\\,dx=\\int_0^1\\frac{(1-x)^2}{2}dx=\\frac16$. The area of $D$ is $1/2$, so $\\bar y=\\frac{1/6}{1/2}=\\frac13$, and by symmetry the centroid is $(1/3,1/3)$.",
+     "sourceRefs": [
+      {
+       "synthesis": "original exercise; recomputed"
+      }
+     ]
+    },
+    {
+     "kind": "computation",
+     "prompt": "Evaluate $\\int_0^1\\int_y^1 e^{x^2}\\,dx\\,dy$ by reversing the order of integration.",
+     "rubric": [
+      "Region sketched or described analytically and redescribed correctly",
+      "Reversed integral evaluated with the factor from the inner integral"
+     ],
+     "solution": "The region is $0\\le y\\le1$, $y\\le x\\le1$, the triangle below the diagonal in the unit square. Redescribed: $0\\le x\\le1$, $0\\le y\\le x$. The integral becomes $\\int_0^1\\int_0^x e^{x^2}dy\\,dx=\\int_0^1 x e^{x^2}dx=\\left[\\frac12e^{x^2}\\right]_0^1=\\frac{e-1}{2}$. The original order has no elementary antiderivative in $x$, which is why reversing helps.",
+     "sourceRefs": [
+      {
+       "synthesis": "original exercise; recomputed"
+      }
+     ]
+    },
+    {
+     "kind": "code",
+     "prompt": "Write Python code estimating $\\iint_D x\\,dA$ over $D$: $0\\le x\\le1$, $0\\le y\\le x^2$, by a midpoint Riemann sum with $n=200$ subdivisions in $x$ and the exact inner integral in $y$, or by a two-dimensional grid with an inside-region test. Compare with the exact value $1/4$.",
+     "rubric": [
+      "Region test or inner-limit handling is correct",
+      "Estimate agrees with $0.25$ to within about $0.01$"
+     ],
+     "solution": "One approach: sum over grid cell centers $(x,y)$ in the unit square with $y\\le x^2$, adding $x\\,\\Delta x\\Delta y$. With $n=200$ the estimate is approximately $0.250$, matching the exact $\\int_0^1x^3dx=1/4$ from the worked example.\nModel code:\nn = 200\ndx = dy = 1.0/n\ntotal = 0.0\nfor i in range(n):\n    x = (i + 0.5)*dx\n    for j in range(n):\n        y = (j + 0.5)*dy\n        if y <= x**2:\n            total += x*dx*dy\nprint(round(total, 6))\nExpected output: 0.250081.",
+     "sourceRefs": [
+      {
+       "synthesis": "original computational exercise"
+      }
+     ]
+    }
+   ],
+   "codeNote": "Python exercises included: midpoint Riemann sums over rectangles and curved regions, checked against exact values.",
+   "lecture": {
+    "shortOutline": [
+     "Accumulation over regions",
+     "Riemann sums in two variables",
+     "Fubini's theorem",
+     "Regions and iterated limits",
+     "Reversing the order",
+     "Triple integrals",
+     "Mass, volume, and averages"
+    ],
+    "deepOutline": [
+     "Why accumulation over regions matters",
+     "Double Riemann sums and volume",
+     "Fubini's theorem and its hypotheses",
+     "Rectangles: worked computations",
+     "Type I and Type II regions",
+     "Choosing and reversing the order",
+     "When order matters: a pathology",
+     "Triple integrals over solids",
+     "Tetrahedron volume and centroid",
+     "Mass, moments, and centers of mass",
+     "Average values",
+     "Numerical approximation by Riemann sums"
+    ]
+   }
+  },
+  {
+   "id": "change-of-variables",
+   "title": "Change of variables",
+   "minutes": 160,
+   "accelerated": true,
+   "prereqs": [
+    "multiple-integrals",
+    "chain-rule-and-jacobians"
+   ],
+   "entry": "Some regions and integrands are awkward in rectangular coordinates but simple in coordinates adapted to their symmetry: a disk begs for polar coordinates, a ball for spherical ones, a slanted parallelogram for coordinates along its sides. Changing variables in a multiple integral is the multivariable version of substitution. The new coordinates distort small patches of area or volume, and the Jacobian determinant exactly measures that distortion. Forgetting it is like converting currency without the exchange rate. With it, hard integrals over round or slanted regions become routine iterated integrals over rectangles.",
+   "objectives": [
+    "Apply the change of variables formula with the absolute Jacobian determinant.",
+    "Set up and evaluate integrals in polar, cylindrical, and spherical coordinates.",
+    "Choose coordinates adapted to a region's symmetry or boundary shape.",
+    "Use linear transformations to integrate over parallelograms and ellipses."
+   ],
+   "blocks": [
+    {
+     "type": "heading",
+     "text": "Substitution with a distortion factor"
+    },
+    {
+     "type": "para",
+     "text": "In one variable there are two distinct substitution conventions, and mixing them gives wrong signs. With oriented limits, substituting $x=g(u)$ replaces $dx$ by $g'(u)\\,du$ and the limits become the $u$-values corresponding to the endpoints, in that order: for $x=-u$, $\\int_0^1 dx=\\int_0^{-1}(-1)\\,du=1$. With an unoriented interval (a region, where direction does not matter), the length element instead picks up $|g'(u)|\\,du$ and the $u$-interval is taken in increasing order. Multiple integrals over regions are of the second, unoriented kind: the single factor $|g'|$ becomes $|\\det DT|$, the local area or volume scaling of the transformation $T$ from new coordinates to old, and the absolute value appears because area and volume are positive quantities regardless of orientation.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-3",
+       "locator": "ch. 5, §5.7"
+      }
+     ]
+    },
+    {
+     "type": "theorem",
+     "title": "Change of variables formula",
+     "text": "Let $S$ and $R$ be bounded regions with suitably regular (piecewise smooth) boundaries, and let $T$ be continuously differentiable on a neighborhood of the closure of $S$, mapping $S$ one-to-one onto $R$, except possibly on boundary sets of area zero, with $\\det DT\\ne0$ on the interior of $S$. For $f$ continuous on the closure of $R$ (so both integrals below exist), $\\iint_R f(x,y)\\,dA=\\iint_S f(x(u,v),y(u,v))\\,|\\det DT|\\,du\\,dv$. The triple-integral version is identical with volumes and a $3\\times3$ Jacobian.",
+     "proof": "Partition $S$ into small rectangles; each maps to a small curvilinear patch of area approximately $|\\det DT|$ times the rectangle's area, by the linear approximation. Summing $f$ times patch areas and passing to the limit gives the formula.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-3",
+       "locator": "ch. 5, §5.7"
+      },
+      {
+       "source": "apostol-calculus",
+       "locator": "vol. II, §§11.26-11.27, 11.31-11.32 (change of variables in double and n-fold integrals)"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "title": "Area of a disk in polar coordinates",
+     "text": "The disk of radius $3$ is $0\\le r\\le3$, $0\\le\\theta\\le2\\pi$ in polar coordinates, with $dA=r\\,dr\\,d\\theta$. Its area is $\\int_0^{2\\pi}\\int_0^3 r\\,dr\\,d\\theta=\\int_0^{2\\pi}\\frac{9}{2}\\,d\\theta=9\\pi$, agreeing with $\\pi R^2$ for $R=3$. Omitting the Jacobian factor $r$ would give $\\int_0^{2\\pi}\\int_0^3dr\\,d\\theta=6\\pi$, which is wrong; the factor accounts for patches growing with radius.",
+     "sourceRefs": [
+      {
+       "synthesis": "original worked example; recomputed"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "title": "An elliptical region by scaling",
+     "text": "Let $E$ be the ellipse $\\frac{x^2}{4}+\\frac{y^2}{9}\\le1$. Substitute $x=2u$, $y=3v$, mapping the unit disk $u^2+v^2\\le1$ onto $E$ with Jacobian determinant $6$. Then $\\iint_E\\left(1-\\frac{x^2}{4}-\\frac{y^2}{9}\\right)dA=6\\iint_{u^2+v^2\\le1}(1-u^2-v^2)\\,du\\,dv$. In polar coordinates the disk integral is $2\\pi\\int_0^1(1-r^2)r\\,dr=2\\pi\\left(\\frac12-\\frac14\\right)=\\frac{\\pi}{2}$, so the answer is $6\\cdot\\frac{\\pi}{2}=3\\pi$.",
+     "sourceRefs": [
+      {
+       "synthesis": "original worked example; recomputed"
+      }
+     ]
+    },
+    {
+     "type": "heading",
+     "text": "The standard coordinate systems"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Polar: $x=r\\cos\\theta$, $y=r\\sin\\theta$, $dA=r\\,dr\\,d\\theta$. Best for disks, annuli, and integrands involving $x^2+y^2$.",
+      "Cylindrical: $x=r\\cos\\theta$, $y=r\\sin\\theta$, $z=z$, $dV=r\\,dr\\,d\\theta\\,dz$. Best for solids with a symmetry axis.",
+      "Spherical: $x=\\rho\\sin\\varphi\\cos\\theta$, $y=\\rho\\sin\\varphi\\sin\\theta$, $z=\\rho\\cos\\varphi$, $dV=\\rho^2\\sin\\varphi\\,d\\rho\\,d\\varphi\\,d\\theta$, with $\\varphi$ measured from the positive $z$-axis. Best for balls and cones."
+     ]
+    },
+    {
+     "type": "example",
+     "title": "Volume of a ball in spherical coordinates",
+     "text": "The ball of radius $R$ is $0\\le\\rho\\le R$, $0\\le\\varphi\\le\\pi$, $0\\le\\theta\\le2\\pi$. Its volume is $\\int_0^{2\\pi}\\int_0^{\\pi}\\int_0^R\\rho^2\\sin\\varphi\\,d\\rho\\,d\\varphi\\,d\\theta=2\\pi\\cdot\\left[-\\cos\\varphi\\right]_0^{\\pi}\\cdot\\frac{R^3}{3}=2\\pi\\cdot2\\cdot\\frac{R^3}{3}=\\frac{4\\pi R^3}{3}$, recovering the classical formula.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-3",
+       "locator": "ch. 5, §5.5"
+      }
+     ]
+    },
+    {
+     "type": "warning",
+     "title": "Common error: dropping or misplacing the Jacobian factor",
+     "text": "The three classic slips are omitting $r$ in polar coordinates, omitting $\\sin\\varphi$ in spherical coordinates, and using $\\det DT$ without absolute value when the transformation reverses orientation. A quick sanity check helps: test the setup on the constant integrand $1$ and confirm it returns a plausible area or volume."
+    },
+    {
+     "type": "counterexample",
+     "title": "A transformation that folds the region",
+     "text": "The map $T(u,v)=(u^2,v)$ sends the rectangle $-1\\le u\\le1$, $0\\le v\\le1$ onto the unit square, but each interior point is hit twice, once with $u>0$ and once with $u<0$, and $\\det DT=2u$ changes sign. Applying the formula naively over the whole rectangle double-counts. Restricting to $0\\le u\\le1$, where $T$ is one-to-one, gives the correct single cover. One-to-one-ness, up to boundary sets, is a real hypothesis, not a technicality.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-3",
+       "locator": "ch. 5, §5.7"
+      }
+     ]
+    },
+    {
+     "type": "diagram",
+     "kind": "table",
+     "caption": "Standard coordinate systems and their volume or area elements.",
+     "data": {
+      "headers": [
+       "Coordinates",
+       "Element",
+       "Suited to"
+      ],
+      "rows": [
+       [
+        "polar (r, theta)",
+        "r dr dtheta",
+        "disks and annuli"
+       ],
+       [
+        "cylindrical (r, theta, z)",
+        "r dr dtheta dz",
+        "solids with an axis"
+       ],
+       [
+        "spherical (rho, phi, theta)",
+        "rho^2 sin(phi) drho dphi dtheta",
+        "balls and cones"
+       ]
+      ]
+     }
+    },
+    {
+     "type": "code",
+     "language": "python",
+     "code": "import sympy as sp\nrho, phi, th = sp.symbols('rho phi theta', real=True)\nx = rho*sp.sin(phi)*sp.cos(th)\ny = rho*sp.sin(phi)*sp.sin(th)\nz = rho*sp.cos(phi)\nJ = sp.Matrix([[sp.diff(c, v) for v in (rho, phi, th)] for c in (x, y, z)])\nprint(sp.simplify(J.det()))",
+     "caption": "Symbolic spherical Jacobian determinant; expected output: rho^2*sin(phi) (printed by SymPy with a double asterisk)"
+    }
+   ],
+   "cards": [
+    {
+     "front": "State the change of variables formula for double integrals.",
+     "back": "$\\iint_R f\\,dA=\\iint_S f(T(u,v))\\,|\\det DT|\\,du\\,dv$ when $T$ maps $S$ one-to-one onto $R$ (up to boundary sets) with nonzero Jacobian inside.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-3",
+       "locator": "ch. 5, §5.7"
+      }
+     ]
+    },
+    {
+     "front": "Why the absolute value on the Jacobian determinant?",
+     "back": "Area and volume are positive; the sign of $\\det DT$ records orientation, which integration over a region ignores.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-3",
+       "locator": "ch. 5, §5.7"
+      }
+     ]
+    },
+    {
+     "front": "What are $dA$ in polar and $dV$ in cylindrical coordinates?",
+     "back": "$dA=r\\,dr\\,d\\theta$ and $dV=r\\,dr\\,d\\theta\\,dz$; the factor $r$ is the Jacobian determinant.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-3",
+       "locator": "ch. 5, §5.3"
+      },
+      {
+       "source": "openstax-calculus-vol-3",
+       "locator": "ch. 5, §5.5"
+      }
+     ]
+    },
+    {
+     "front": "What is $dV$ in spherical coordinates, and from where is $\\varphi$ measured?",
+     "back": "$dV=\\rho^2\\sin\\varphi\\,d\\rho\\,d\\varphi\\,d\\theta$, with $\\varphi$ the angle from the positive $z$-axis, ranging over $[0,\\pi]$.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-3",
+       "locator": "ch. 5, §5.5"
+      }
+     ]
+    },
+    {
+     "front": "How does a linear map with determinant $6$ affect areas?",
+     "back": "Every region's area is multiplied by $|6|=6$; ellipses from disks by axis scaling are the standard example.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-3",
+       "locator": "ch. 5, §5.7"
+      }
+     ]
+    },
+    {
+     "front": "What goes wrong if the transformation is not one-to-one on the region?",
+     "back": "Parts of the target region are covered multiple times and the integral overcounts, as with $T(u,v)=(u^2,v)$ on $-1\\le u\\le1$.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-3",
+       "locator": "ch. 5, §5.7"
+      }
+     ]
+    },
+    {
+     "front": "Which coordinates suit a ball, a cylinder, and an annulus respectively?",
+     "back": "Spherical for the ball, cylindrical for the cylinder, polar for the annulus: match coordinates to the symmetry.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-3",
+       "locator": "ch. 5, §5.5"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "In polar coordinates, the area element $dA$ equals which expression?",
+     "options": [
+      "$dr\\,d\\theta$",
+      "$r^2\\,dr\\,d\\theta$",
+      "$\\sin\\theta\\,dr\\,d\\theta$",
+      "$r\\,dr\\,d\\theta$"
+     ],
+     "answer": 3,
+     "explanation": "The polar Jacobian determinant is $r$, so $dA=r\\,dr\\,d\\theta$.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-3",
+       "locator": "ch. 5, §5.3"
+      }
+     ]
+    },
+    {
+     "q": "$\\iint_D e^{-(x^2+y^2)}\\,dA$ over the unit disk equals which value?",
+     "options": [
+      "$\\pi(1-e^{-1})$",
+      "$2\\pi(1-e^{-1})$",
+      "$\\pi e^{-1}$",
+      "$1-e^{-1}$"
+     ],
+     "answer": 0,
+     "explanation": "In polar coordinates: $\\int_0^{2\\pi}\\int_0^1 e^{-r^2}r\\,dr\\,d\\theta=2\\pi\\cdot\\frac{1-e^{-1}}{2}=\\pi(1-e^{-1})$.",
+     "sourceRefs": [
+      {
+       "synthesis": "original exercise; recomputed"
+      }
+     ]
+    },
+    {
+     "q": "A linear transformation has determinant $-6$. It multiplies areas by what factor?",
+     "options": [
+      "$-6$, keeping the negative sign",
+      "$6$, the absolute value of the determinant",
+      "$1/6$, the reciprocal of the determinant",
+      "$36$, the square of the determinant"
+     ],
+     "answer": 1,
+     "explanation": "Areas scale by $|\\det|=6$; the sign only records orientation reversal.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-3",
+       "locator": "ch. 5, §5.7"
+      }
+     ]
+    },
+    {
+     "q": "In spherical coordinates, $\\varphi$ is measured from which direction?",
+     "options": [
+      "The direction of the position vector's shadow",
+      "The $xy$-plane, like a latitude angle",
+      "The positive $x$-axis in the plane",
+      "The positive $z$-axis, like a polar angle"
+     ],
+     "answer": 3,
+     "explanation": "$\\varphi\\in[0,\\pi]$ is the angle from the positive $z$-axis, which is why $z=\\rho\\cos\\varphi$ and $dV$ carries $\\sin\\varphi$.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-3",
+       "locator": "ch. 5, §5.5"
+      }
+     ]
+    },
+    {
+     "q": "The substitution $x=2u$, $y=3v$ maps the unit disk onto which region, with what Jacobian?",
+     "options": [
+      "A rectangle $2$ by $3$, Jacobian $6$",
+      "A disk of radius $6$, Jacobian $5$",
+      "An ellipse with semi-axes $4$ and $9$, Jacobian $36$",
+      "An ellipse with semi-axes $2$ and $3$, Jacobian $6$"
+     ],
+     "answer": 3,
+     "explanation": "$x^2/4+y^2/9=u^2+v^2\\le1$ is the ellipse with semi-axes $2,3$, and $\\det\\mathrm{diag}(2,3)=6$.",
+     "sourceRefs": [
+      {
+       "synthesis": "original exercise; recomputed"
+      }
+     ]
+    },
+    {
+     "q": "Which hypothesis of the change of variables formula does $T(u,v)=(u^2,v)$ violate on $-1\\le u\\le1$, $0\\le v\\le1$?",
+     "options": [
+      "Boundedness of the target region in the plane",
+      "Continuity of the integrand on the region",
+      "One-to-one-ness of $T$ on the source region",
+      "Differentiability of the transformation map"
+     ],
+     "answer": 2,
+     "explanation": "Each point with $x>0$ has two preimages $u=\\pm\\sqrt{x}$, so the formula would double-count.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-3",
+       "locator": "ch. 5, §5.7"
+      }
+     ]
+    },
+    {
+     "q": "Using spherical coordinates, the volume of a ball of radius $R$ comes out as which expression?",
+     "options": [
+      "$2\\pi R^3/3$ for the ball",
+      "$4\\pi R^2$ for the ball",
+      "$\\pi R^3$ for the ball",
+      "$4\\pi R^3/3$ for the ball"
+     ],
+     "answer": 3,
+     "explanation": "$2\\pi\\cdot2\\cdot R^3/3=4\\pi R^3/3$; $4\\pi R^2$ is the surface area, a common confusion.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-3",
+       "locator": "ch. 5, §5.5"
+      }
+     ]
+    }
+   ],
+   "practice": [
+    {
+     "kind": "computation",
+     "prompt": "Let $T(u,v)=(u+v,u-v)$ map the unit square $0\\le u,v\\le1$ to a parallelogram $R$. Compute $\\iint_R x\\,dA$ by changing variables.",
+     "rubric": [
+      "Jacobian determinant computed and absolute value taken",
+      "Integrand rewritten in $u,v$ and integral evaluated"
+     ],
+     "solution": "$\\det DT=\\det\\begin{pmatrix}1&1\\\\1&-1\\end{pmatrix}=-2$, so $dA=2\\,du\\,dv$ and $x=u+v$. Then $\\iint_R x\\,dA=2\\int_0^1\\int_0^1(u+v)\\,dv\\,du=2\\left(\\frac12+\\frac12\\right)=2$. As a check, $R$ has area $2$ and its centroid has $x$-coordinate $1$, giving $2\\cdot1=2$.",
+     "sourceRefs": [
+      {
+       "synthesis": "original exercise; recomputed"
+      }
+     ]
+    },
+    {
+     "kind": "computation",
+     "prompt": "Compute the volume of the solid inside the cylinder $x^2+y^2\\le9$ and between the planes $z=0$ and $z=2$, using cylindrical coordinates, and state what value omitting the Jacobian factor would give.",
+     "rubric": [
+      "Cylindrical limits correct for radius $3$ and height $2$",
+      "Volume $18\\pi$ obtained with the factor $r$ included, and the no-Jacobian value $12\\pi$ identified as wrong"
+     ],
+     "solution": "In cylindrical coordinates the solid is $0\\le r\\le3$, $0\\le\\theta\\le2\\pi$, $0\\le z\\le2$, with $dV=r\\,dr\\,d\\theta\\,dz$. Writing the iterated integral so each differential matches its limits, the volume is $\\int_0^{2\\pi}\\int_0^2\\int_0^3 r\\,dr\\,dz\\,d\\theta=2\\pi\\cdot2\\cdot\\frac{9}{2}=18\\pi$, matching base area $9\\pi$ times height $2$. Omitting the Jacobian factor $r$ would give $\\int_0^{2\\pi}\\int_0^2\\int_0^3 dr\\,dz\\,d\\theta=2\\pi\\cdot2\\cdot3=12\\pi$. In general, dropping $r$ for a cylinder of radius $R$ and height $h$ gives $2\\pi Rh$ instead of the correct $\\pi R^2h$: it undercounts when $R>2$ (as here, $R=3$) and would overcount when $R<2$, because the factor $r$ weights outer shells, which have more volume, more heavily than inner ones.",
+     "sourceRefs": [
+      {
+       "synthesis": "original exercise; recomputed"
+      }
+     ]
+    },
+    {
+     "kind": "proof",
+     "prompt": "Explain, using small rectangles and the linear approximation, why the factor $|\\det DT|$ must appear in the change of variables formula. Your explanation should say what happens to one small rectangle and why errors vanish in the limit.",
+     "rubric": [
+      "Small rectangle maps to approximate parallelogram with area $|\\det DT|$ times original",
+      "Limit argument connects the sum to the stated integral"
+     ],
+     "solution": "A small rectangle in $uv$-space with sides $\\Delta u,\\Delta v$ based at $P$ is mapped by $T$ to a curvilinear patch whose edges are approximately the vectors $T_u(P)\\Delta u$ and $T_v(P)\\Delta v$, the columns of $DT(P)$ scaled. The parallelogram they span has area $|\\det DT(P)|\\Delta u\\Delta v$. Since $T$ is continuously differentiable on the compact closure of the region, the absolute error in this area approximation is $o(\\Delta u\\Delta v)$ uniformly over cells as they shrink, so the total error over all cells tends to zero. (A uniform relative-error statement would need $|\\det DT|$ bounded away from zero; where the Jacobian degenerates, relative error need not vanish even though the absolute error does.) Summing $f$ at sample points times patch areas gives a Riemann sum for $\\iint_S f(T(u,v))|\\det DT|\\,du\\,dv$, while the same sum approximates $\\iint_R f\\,dA$; the limits agree.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-3",
+       "locator": "ch. 5, §5.7"
+      }
+     ]
+    }
+   ],
+   "codeNote": "Symbolic Jacobian verification included in the study layer; practice emphasizes coordinate choice and the distortion factor.",
+   "lecture": {
+    "shortOutline": [
+     "Substitution in several variables",
+     "The Jacobian as distortion factor",
+     "Polar coordinates",
+     "Scaling and ellipses",
+     "Cylindrical coordinates",
+     "Spherical coordinates",
+     "When transformations fold"
+    ],
+    "deepOutline": [
+     "From one-variable substitution to several",
+     "Small rectangles and parallelograms",
+     "The change of variables formula",
+     "Orientation and the absolute value",
+     "Polar coordinates and the factor r",
+     "Gaussian-type integrals over disks",
+     "Linear maps, parallelograms, and ellipses",
+     "Cylindrical coordinates",
+     "Spherical coordinates and the sine factor",
+     "Volume of a ball",
+     "Folding maps and one-to-one-ness",
+     "Choosing coordinates by symmetry"
+    ]
+   }
+  },
+  {
+   "id": "line-integrals",
+   "title": "Line integrals",
+   "minutes": 170,
+   "accelerated": true,
+   "prereqs": [
+    "multiple-integrals",
+    "partial-derivatives-and-gradient"
+   ],
+   "entry": "Integrals so far accumulated over regions. But many quantities accumulate along a path: the work done by a force as an object moves along a curve, the mass of a wire with varying density, the total flow along a channel. A line integral chops the curve into tiny pieces and adds up contributions piece by piece. There are two flavors. Scalar line integrals weight each piece by its length and ignore direction, like weighing a wire. Vector line integrals also ask how much a field points along the direction of travel, like computing work, and reversing the path reverses the sign.",
+   "objectives": [
+    "Parametrize curves and compute scalar line integrals with respect to arc length.",
+    "Compute vector line integrals (work integrals) from a parametrization.",
+    "Explain how orientation and reparametrization affect each type of line integral.",
+    "Interpret line integrals as mass, work, and circulation, with correct signs."
+   ],
+   "blocks": [
+    {
+     "type": "heading",
+     "text": "Accumulation along a curve"
+    },
+    {
+     "type": "para",
+     "text": "A vector field $\\mathbf{F}$ assigns a vector to every point of its domain, for instance a force or a fluid velocity at each point; in coordinates $\\mathbf{F}(x,y)=(P(x,y),Q(x,y))$ in the plane and $\\mathbf{F}(x,y,z)=(P,Q,R)$ in space. A curve $C$ given by $\\mathbf{r}(t)$, $a\\le t\\le b$, is chopped into small pieces of length $\\Delta s\\approx|\\mathbf{r}'(t)|\\Delta t$. A scalar line integral $\\int_C f\\,ds$ is the limit of $\\sum f(P_i)\\Delta s_i$: if $f$ is the linear density of a wire shaped like $C$, the integral is its mass. The factor $|\\mathbf{r}'(t)|$ converts parameter steps into actual lengths.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-3",
+       "locator": "ch. 6, §6.2"
+      }
+     ]
+    },
+    {
+     "type": "definition",
+     "title": "Scalar and vector line integrals",
+     "text": "For a smooth parametrization $\\mathbf{r}(t)$, $a\\le t\\le b$, the scalar line integral is $\\int_C f\\,ds=\\int_a^b f(\\mathbf{r}(t))\\,|\\mathbf{r}'(t)|\\,dt$. For a vector field $\\mathbf{F}$, the vector line integral is $\\int_C\\mathbf{F}\\cdot d\\mathbf{r}=\\int_a^b\\mathbf{F}(\\mathbf{r}(t))\\cdot\\mathbf{r}'(t)\\,dt$, also written $\\int_C P\\,dx+Q\\,dy+R\\,dz$ when $\\mathbf{F}=(P,Q,R)$. It measures the accumulated component of $\\mathbf{F}$ along the direction of travel.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-3",
+       "locator": "ch. 6, §6.2"
+      },
+      {
+       "source": "mit-18-02sc",
+       "locator": "Unit 3, Sessions 57-58 (work and line integrals)"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "title": "Mass of a straight wire",
+     "text": "Let $C$ be the segment from $(0,0)$ to $(1,1)$ with density $f(x,y)=x+y$. Parametrize $\\mathbf{r}(t)=(t,t)$, $0\\le t\\le1$, so $|\\mathbf{r}'(t)|=\\sqrt2$ and $f(\\mathbf{r}(t))=2t$. The mass is $\\int_0^1 2t\\sqrt2\\,dt=\\sqrt2$. Sanity check: the wire has length $\\sqrt2$ and average density $1$ (the value at the midpoint), so mass $\\sqrt2$ is exactly right.",
+     "sourceRefs": [
+      {
+       "synthesis": "original worked example; recomputed"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "title": "Work around a circle",
+     "text": "Let $\\mathbf{F}(x,y)=(-y,x)$, a field tangent to circles centered at the origin, and let $C$ be the unit circle traversed counterclockwise. With $\\mathbf{r}(t)=(\\cos t,\\sin t)$, $0\\le t\\le2\\pi$, we have $\\mathbf{F}(\\mathbf{r}(t))=(-\\sin t,\\cos t)=\\mathbf{r}'(t)$, so $\\int_C\\mathbf{F}\\cdot d\\mathbf{r}=\\int_0^{2\\pi}1\\,dt=2\\pi$. The field pushes along the motion everywhere, so the work is positive and equals the circumference times the unit tangential component.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-3",
+       "locator": "ch. 6, §6.2"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "title": "Work along a parabola",
+     "text": "Let $\\mathbf{F}(x,y)=(x^2,xy)$ and $C$ the parabola $y=x^2$ from $(0,0)$ to $(1,1)$. With $\\mathbf{r}(t)=(t,t^2)$, $0\\le t\\le1$, $\\mathbf{r}'(t)=(1,2t)$ and $\\mathbf{F}(\\mathbf{r}(t))=(t^2,t^3)$, so the integrand is $t^2+2t^4$ and the work is $\\int_0^1(t^2+2t^4)dt=\\frac13+\\frac25=\\frac{11}{15}$.",
+     "sourceRefs": [
+      {
+       "synthesis": "original worked example; recomputed"
+      }
+     ]
+    },
+    {
+     "type": "theorem",
+     "title": "Reparametrization and orientation",
+     "text": "The scalar line integral $\\int_C f\\,ds$ is unchanged by any smooth monotone bijective reparametrization (a one-to-one change of parameter with nowhere-zero derivative), including reversing direction; retracing part of the curve is not a reparametrization in this sense and does change the accumulated value. The vector line integral $\\int_C\\mathbf{F}\\cdot d\\mathbf{r}$ is unchanged by orientation-preserving reparametrizations and changes sign when the direction of traversal is reversed. For piecewise smooth curves, both integrals are sums over the pieces.",
+     "proof": "Under a reparametrization $t=\\phi(u)$, the chain rule gives $\\mathbf{r}'(t)\\phi'(u)$ for the new velocity; the substitution rule in the parameter integral then shows the value is preserved when $\\phi'>0$. For scalar integrals $|\\phi'(u)|$ appears, cancelling the sign; for vector integrals the sign of $\\phi'$ survives, so reversal negates the result.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-3",
+       "locator": "ch. 6, §6.2"
+      },
+      {
+       "source": "apostol-calculus",
+       "locator": "vol. II, §§10.2-10.4, 10.7 (paths and line integrals; arc length)"
+      }
+     ]
+    },
+    {
+     "type": "para",
+     "text": "When $C$ is a closed curve, $\\oint_C\\mathbf{F}\\cdot d\\mathbf{r}$ is called the circulation of $\\mathbf{F}$ around $C$: the net tendency of the field to push fluid or charge around the loop. The circle example has circulation $2\\pi$, reflecting steady rotation. A later unit relates circulation to the curl of the field inside the loop.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-3",
+       "locator": "ch. 6, §6.2"
+      }
+     ]
+    },
+    {
+     "type": "warning",
+     "title": "Common error: confusing $ds$ with $dt$, and losing the direction",
+     "text": "In scalar integrals the factor $|\\mathbf{r}'(t)|$ is essential unless the curve is parametrized by arc length; omitting it computes an integral over parameter time, not length. In vector integrals, state the direction of traversal explicitly: the same geometric curve traversed backwards gives the negative answer, and graders and physics both care."
+    },
+    {
+     "type": "diagram",
+     "kind": "geometry",
+     "caption": "The segment from $(0,0)$ to $(1,1)$ used in the wire example, with midpoint marked where the density equals its average value $1$.",
+     "data": {
+      "points": {
+       "A": [
+        0,
+        0
+       ],
+       "M": [
+        0.5,
+        0.5
+       ],
+       "B": [
+        1,
+        1
+       ]
+      },
+      "segments": [
+       [
+        "A",
+        "B"
+       ]
+      ]
+     }
+    },
+    {
+     "type": "code",
+     "language": "python",
+     "code": "import sympy as sp\nt = sp.symbols('t', real=True)\nintegrand = t**2 + 2*t**4\nprint(sp.integrate(integrand, (t, 0, 1)))",
+     "caption": "Symbolic check of the parabola work example; expected output: 11/15"
+    }
+   ],
+   "cards": [
+    {
+     "front": "What does $\\int_C f\\,ds$ measure, and how is it computed from $\\mathbf{r}(t)$?",
+     "back": "Accumulation of $f$ per unit length along $C$ (mass for a density); $\\int_a^b f(\\mathbf{r}(t))|\\mathbf{r}'(t)|dt$.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-3",
+       "locator": "ch. 6, §6.2"
+      }
+     ]
+    },
+    {
+     "front": "What does $\\int_C\\mathbf{F}\\cdot d\\mathbf{r}$ measure, and how is it computed?",
+     "back": "Work or circulation: accumulated tangential component of $\\mathbf{F}$; $\\int_a^b\\mathbf{F}(\\mathbf{r}(t))\\cdot\\mathbf{r}'(t)dt$.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-3",
+       "locator": "ch. 6, §6.2"
+      }
+     ]
+    },
+    {
+     "front": "How does reversing direction affect scalar and vector line integrals?",
+     "back": "Scalar: unchanged. Vector: sign flips, because the tangential component relative to travel reverses.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-3",
+       "locator": "ch. 6, §6.2"
+      }
+     ]
+    },
+    {
+     "front": "What is $ds$ in terms of a parametrization, and when is $ds=dt$?",
+     "back": "$ds=|\\mathbf{r}'(t)|dt$; $ds=dt$ exactly when the parametrization has unit speed, i.e. $t$ is arc length.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-3",
+       "locator": "ch. 6, §6.2"
+      }
+     ]
+    },
+    {
+     "front": "What is circulation, and what was it for $\\mathbf{F}=(-y,x)$ on the unit circle?",
+     "back": "Circulation is $\\oint_C\\mathbf{F}\\cdot d\\mathbf{r}$ around a closed curve; for that field counterclockwise it is $2\\pi$.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-3",
+       "locator": "ch. 6, §6.2"
+      }
+     ]
+    },
+    {
+     "front": "How are line integrals over piecewise smooth curves handled?",
+     "back": "Split at the corners and add the integrals over each smooth piece, keeping a consistent direction for vector integrals.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-3",
+       "locator": "ch. 6, §6.2"
+      }
+     ]
+    },
+    {
+     "front": "In coordinates, $\\int_C\\mathbf{F}\\cdot d\\mathbf{r}$ for $\\mathbf{F}=(P,Q,R)$ is written how?",
+     "back": "$\\int_C P\\,dx+Q\\,dy+R\\,dz$, where $dx,dy,dz$ come from the parametrization's derivatives.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-3",
+       "locator": "ch. 6, §6.2"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "For $\\mathbf{r}(t)=(t,t)$, $0\\le t\\le1$, the arc length element $ds$ equals what?",
+     "options": [
+      "$dt/\\sqrt2$, from the slope",
+      "$\\sqrt2\\,dt$, from the speed",
+      "$2\\,dt$, from the density",
+      "$dt$ exactly, with no factor"
+     ],
+     "answer": 1,
+     "explanation": "$|\\mathbf{r}'(t)|=|(1,1)|=\\sqrt2$, so $ds=\\sqrt2\\,dt$.",
+     "sourceRefs": [
+      {
+       "synthesis": "original exercise; recomputed"
+      }
+     ]
+    },
+    {
+     "q": "Reversing the direction of traversal does what to $\\int_C\\mathbf{F}\\cdot d\\mathbf{r}$?",
+     "options": [
+      "Doubles its numerical value",
+      "Leaves it exactly unchanged",
+      "Multiplies its value by $-1$",
+      "Makes it equal to zero always"
+     ],
+     "answer": 2,
+     "explanation": "The tangential component relative to the direction of travel flips sign, so the vector line integral negates.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-3",
+       "locator": "ch. 6, §6.2"
+      }
+     ]
+    },
+    {
+     "q": "Reversing direction does what to the scalar integral $\\int_C f\\,ds$?",
+     "options": [
+      "Leaves it exactly unchanged",
+      "Makes it depend on parametrization",
+      "Doubles its numerical value",
+      "Changes its sign to the negative"
+     ],
+     "answer": 0,
+     "explanation": "Arc length is positive regardless of direction, so scalar line integrals are orientation-independent.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-3",
+       "locator": "ch. 6, §6.2"
+      }
+     ]
+    },
+    {
+     "q": "The work of $\\mathbf{F}=(-y,x)$ around the circle of radius $2$ counterclockwise is what?",
+     "options": [
+      "$8\\pi$",
+      "$-8\\pi$",
+      "$4\\pi$",
+      "$2\\pi$"
+     ],
+     "answer": 0,
+     "explanation": "With $\\mathbf{r}(t)=(2\\cos t,2\\sin t)$, $\\mathbf{F}(\\mathbf{r}(t))=(-2\\sin t,2\\cos t)=\\mathbf{r}'(t)$, so $\\mathbf{F}\\cdot\\mathbf{r}'=4$ and the integral is $\\int_0^{2\\pi}4\\,dt=8\\pi$.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-3",
+       "locator": "ch. 6, §6.2"
+      }
+     ]
+    },
+    {
+     "q": "A wire shaped like $C$ with linear density $\\rho$ has mass given by which integral?",
+     "options": [
+      "$\\iint_C\\rho\\,dA$ over the wire",
+      "$\\oint_C\\rho\\,dx$ around the wire",
+      "$\\int_C\\rho\\,ds$ over arc length",
+      "$\\int_C\\rho\\,dt$ over parameter time"
+     ],
+     "answer": 2,
+     "explanation": "Mass accumulates density times length of each piece: $\\int_C\\rho\\,ds$.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-3",
+       "locator": "ch. 6, §6.2"
+      }
+     ]
+    },
+    {
+     "q": "For $\\mathbf{F}=(x^2,xy)$ along $y=x^2$ from $(0,0)$ to $(2,4)$, the work equals what?",
+     "options": [
+      "$232/15$",
+      "$8/3$",
+      "$64/5$",
+      "$40/3$"
+     ],
+     "answer": 0,
+     "explanation": "With $\\mathbf{r}(t)=(t,t^2)$, $0\\le t\\le2$, the integrand is $t^2+2t^4$, integrating to $8/3+64/5=232/15$.",
+     "sourceRefs": [
+      {
+       "synthesis": "original exercise; recomputed"
+      }
+     ]
+    },
+    {
+     "q": "Circulation of a field $\\mathbf{F}$ around a closed curve $C$ is defined as what?",
+     "options": [
+      "$\\int_C|\\mathbf{F}|\\,ds$ along the curve",
+      "The flux of $\\mathbf{F}$ across the curve",
+      "$\\oint_C\\mathbf{F}\\cdot d\\mathbf{r}$ around the curve",
+      "The average of $\\mathbf{F}$ over the enclosed region"
+     ],
+     "answer": 2,
+     "explanation": "Circulation is the vector line integral around a closed loop, measuring net tangential push.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-3",
+       "locator": "ch. 6, §6.2"
+      }
+     ]
+    }
+   ],
+   "practice": [
+    {
+     "kind": "computation",
+     "prompt": "Compute $\\int_C z\\,ds$ where $C$ is the helix $\\mathbf{r}(t)=(\\cos t,\\sin t,t)$, $0\\le t\\le2\\pi$.",
+     "rubric": [
+      "Speed $|\\mathbf{r}'(t)|$ computed correctly as $\\sqrt2$",
+      "Integral evaluated to $2\\sqrt2\\,\\pi^2$"
+     ],
+     "solution": "$\\mathbf{r}'(t)=(-\\sin t,\\cos t,1)$ has length $\\sqrt{\\sin^2t+\\cos^2t+1}=\\sqrt2$. Hence $\\int_C z\\,ds=\\int_0^{2\\pi}t\\sqrt2\\,dt=\\sqrt2\\cdot\\frac{(2\\pi)^2}{2}=2\\sqrt2\\,\\pi^2$.",
+     "sourceRefs": [
+      {
+       "synthesis": "original exercise; recomputed"
+      }
+     ]
+    },
+    {
+     "kind": "computation",
+     "prompt": "Compute the work of $\\mathbf{F}(x,y)=(y,0)$ along the segment from $(0,0)$ to $(2,2)$, and then along the path that goes from $(0,0)$ to $(2,0)$ and then to $(2,2)$. What do you conclude?",
+     "rubric": [
+      "Both path integrals computed correctly",
+      "Conclusion states work here depends on the path"
+     ],
+     "solution": "On the diagonal $\\mathbf{r}(t)=(t,t)$, $0\\le t\\le2$: $\\mathbf{F}\\cdot\\mathbf{r}'=t$, so work $=\\int_0^2t\\,dt=2$. On the two-segment path: along $y=0$, $\\mathbf{F}=(0,0)$, work $0$; along $x=2$ upward, $\\mathbf{r}'=(0,1)$ and $\\mathbf{F}\\cdot\\mathbf{r}'=0$, work $0$. The same endpoints give different work, $2$ versus $0$, so this field's work is path-dependent.",
+     "sourceRefs": [
+      {
+       "synthesis": "original exercise; recomputed"
+      }
+     ]
+    },
+    {
+     "kind": "code",
+     "prompt": "Write Python code that numerically approximates $\\oint_C\\mathbf{F}\\cdot d\\mathbf{r}$ for $\\mathbf{F}=(-y,x)$ on the unit circle by summing $\\mathbf{F}(\\mathbf{r}(t_i))\\cdot\\mathbf{r}'(t_i)\\Delta t$ over $n=1000$ equal subintervals, and compare with $2\\pi$.",
+     "rubric": [
+      "Parametrization and derivative used correctly",
+      "Approximation agrees with $2\\pi\\approx6.283$ to several digits"
+     ],
+     "solution": "With $\\mathbf{r}(t)=(\\cos t,\\sin t)$ the integrand $\\mathbf{F}(\\mathbf{r}(t))\\cdot\\mathbf{r}'(t)$ is identically $1$, so the sum is $n\\cdot(2\\pi/n)=2\\pi$ exactly up to floating-point rounding, printing about $6.283185$.\nModel code:\nimport math\nn = 1000\ndt = 2*math.pi/n\ntotal = 0.0\nfor i in range(n):\n    t = (i + 0.5)*dt\n    F = (-math.sin(t), math.cos(t))\n    rp = (-math.sin(t), math.cos(t))\n    total += (F[0]*rp[0] + F[1]*rp[1])*dt\nprint(round(total, 6))\nExpected output: 6.283185.",
+     "sourceRefs": [
+      {
+       "synthesis": "original computational exercise"
+      }
+     ]
+    }
+   ],
+   "codeNote": "Python exercises included: numerical line-integral approximation checked against the exact circulation.",
+   "lecture": {
+    "shortOutline": [
+     "Accumulation along paths",
+     "Scalar line integrals and mass",
+     "Parametrization and arc length",
+     "Vector line integrals and work",
+     "Orientation and reparametrization",
+     "Circulation around loops",
+     "Path dependence preview"
+    ],
+    "deepOutline": [
+     "Why paths need their own integral",
+     "Chopping a curve into pieces",
+     "Scalar line integrals: definition",
+     "Mass of a wire, worked",
+     "Vector fields along a curve",
+     "Work integrals: definition",
+     "Work around a circle",
+     "Work along a parabola",
+     "Reparametrization invariance",
+     "Orientation: scalar versus vector",
+     "Circulation and rotation",
+     "Piecewise curves and path dependence"
+    ]
+   }
+  },
+  {
+   "id": "surface-integrals",
+   "title": "Surface integrals",
+   "minutes": 180,
+   "accelerated": true,
+   "prereqs": [
+    "line-integrals",
+    "change-of-variables",
+    "vectors-and-geometry-in-r-n"
+   ],
+   "entry": "Line integrals accumulate along curves; surface integrals accumulate over surfaces. A scalar surface integral can total the mass of a thin shell with varying density, or simply measure area. A flux integral answers a different question: how much of a flowing field passes through the surface, like air through a vent or water through a net. Only the component of flow perpendicular to the surface gets through, so orientation matters: flipping which side counts as outward flips the sign. Parametrizations and normal vectors are the tools that make both kinds computable.",
+   "objectives": [
+    "Parametrize surfaces and compute scalar surface integrals, including surface area.",
+    "Compute flux integrals using normal vectors from parametrizations and graphs.",
+    "Handle orientation correctly, including outward normals on closed surfaces.",
+    "Use symmetry to evaluate flux and scalar integrals over spheres and cylinders."
+   ],
+   "blocks": [
+    {
+     "type": "heading",
+     "text": "Parametrizing a surface"
+    },
+    {
+     "type": "para",
+     "text": "A parametrized surface $\\mathbf{r}(u,v)$ sweeps out a surface as $(u,v)$ ranges over a region in the parameter plane. Small parameter rectangles map to small surface patches spanned approximately by $\\mathbf{r}_u\\Delta u$ and $\\mathbf{r}_v\\Delta v$, whose area is $|\\mathbf{r}_u\\times\\mathbf{r}_v|\\Delta u\\Delta v$. Recall the cross product of $\\mathbf{a}=(a_1,a_2,a_3)$ and $\\mathbf{b}=(b_1,b_2,b_3)$ is $\\mathbf{a}\\times\\mathbf{b}=(a_2b_3-a_3b_2,\\ a_3b_1-a_1b_3,\\ a_1b_2-a_2b_1)$, a vector perpendicular to both whose length is the area of the parallelogram they span. The cross product thus plays the role for surfaces that speed $|\\mathbf{r}'(t)|$ plays for curves, and its direction gives a normal vector.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-3",
+       "locator": "ch. 6, §6.6"
+      }
+     ]
+    },
+    {
+     "type": "definition",
+     "title": "Scalar surface integral and flux",
+     "text": "For a regular smooth parametrization $\\mathbf{r}(u,v)$ (so $\\mathbf{r}_u\\times\\mathbf{r}_v\\ne\\mathbf{0}$ except possibly on negligible exceptional sets) over a parameter region $D$ that covers the surface $S$ exactly once, apart from allowable seams, the scalar surface integral is $\\iint_S f\\,dS=\\iint_D f(\\mathbf{r}(u,v))\\,|\\mathbf{r}_u\\times\\mathbf{r}_v|\\,du\\,dv$; with $f=1$ it gives surface area. For a vector field $\\mathbf{F}$, the flux through $S$ in the direction of the normal $\\mathbf{r}_u\\times\\mathbf{r}_v$ is $\\iint_S\\mathbf{F}\\cdot\\mathbf{n}\\,dS=\\iint_D\\mathbf{F}(\\mathbf{r}(u,v))\\cdot(\\mathbf{r}_u\\times\\mathbf{r}_v)\\,du\\,dv$, where $\\mathbf{n}$ is the corresponding unit normal. Note the flux formula needs no separate normalization: $|\\mathbf{r}_u\\times\\mathbf{r}_v|$ cancels against the unit normal's denominator. A parametrization that covers part of $S$ several times counts that part with multiplicity, so single coverage is part of the definition, not a technicality.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-3",
+       "locator": "ch. 6, §6.6"
+      },
+      {
+       "source": "mit-18-02sc",
+       "locator": "Unit 4, Sessions 80-81 (flux through a surface; calculating flux)"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "title": "Area of a slanted plane piece",
+     "text": "Let $S$ be the part of the plane $z=2x+y$ over the rectangle $0\\le x\\le1$, $0\\le y\\le2$. For a graph $z=g(x,y)$ the area element is $\\sqrt{1+g_x^2+g_y^2}\\,dx\\,dy=\\sqrt{1+4+1}\\,dx\\,dy=\\sqrt6\\,dx\\,dy$. The rectangle has area $2$, so the surface area is $2\\sqrt6\\approx4.90$, larger than the flat shadow area $2$ because the plane is tilted.",
+     "sourceRefs": [
+      {
+       "synthesis": "original worked example; recomputed"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "title": "Flux of a radial field through a sphere",
+     "text": "Let $\\mathbf{F}(x,y,z)=(x,y,z)$ and $S$ the sphere of radius $R$ with outward normal. On $S$ the unit outward normal is $\\mathbf{n}=(x,y,z)/R$, so $\\mathbf{F}\\cdot\\mathbf{n}=(x^2+y^2+z^2)/R=R$ everywhere. The flux is therefore $R$ times the surface area $4\\pi R^2$, giving $4\\pi R^3$. No parametrization is needed when symmetry makes $\\mathbf{F}\\cdot\\mathbf{n}$ constant.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-3",
+       "locator": "ch. 6, §6.6"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "title": "Flux through a cylindrical side",
+     "text": "Let $\\mathbf{F}(x,y,z)=(x,y,0)$ and $S$ the lateral surface of the cylinder $x^2+y^2=4$, $0\\le z\\le3$, with outward normal (caps excluded). On $S$, $\\mathbf{n}=(x,y,0)/2$, so $\\mathbf{F}\\cdot\\mathbf{n}=(x^2+y^2)/2=2$ constantly. The lateral area is circumference times height, $4\\pi\\cdot3=12\\pi$, so the flux is $2\\cdot12\\pi=24\\pi$.",
+     "sourceRefs": [
+      {
+       "synthesis": "original worked example; recomputed"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "title": "Parametrizing a cylinder and computing the cross product",
+     "text": "The same cylindrical side, now computed from a parametrization rather than by symmetry. Let $\\mathbf{r}(\\theta,z)=(2\\cos\\theta,2\\sin\\theta,z)$ for $0\\le\\theta\\le2\\pi$, $0\\le z\\le3$. Then $\\mathbf{r}_\\theta=(-2\\sin\\theta,2\\cos\\theta,0)$ and $\\mathbf{r}_z=(0,0,1)$, so $\\mathbf{r}_\\theta\\times\\mathbf{r}_z=(2\\cos\\theta,2\\sin\\theta,0)$: it points radially outward (the order $\\theta$ then $z$ fixes that orientation) and has length $2$, so $dS=2\\,d\\theta\\,dz$. For $\\mathbf{F}=(x,y,0)$ we get $\\mathbf{F}(\\mathbf{r}(\\theta,z))=(2\\cos\\theta,2\\sin\\theta,0)$, whose dot product with the cross product is $4\\cos^2\\theta+4\\sin^2\\theta=4$. The flux is $\\int_0^3\\int_0^{2\\pi}4\\,d\\theta\\,dz=4\\cdot2\\pi\\cdot3=24\\pi$, matching the symmetry computation. Note the cross product was left unnormalized: its length $2$ is exactly the area factor.",
+     "sourceRefs": [
+      {
+       "synthesis": "original worked example; cross product and flux recomputed"
+      }
+     ]
+    },
+    {
+     "type": "theorem",
+     "title": "Graph formulas",
+     "text": "For a surface given as a graph $z=g(x,y)$ over a region $D$ in the plane, with $g$ continuously differentiable, $\\iint_S f\\,dS=\\iint_D f(x,y,g(x,y))\\sqrt{1+g_x^2+g_y^2}\\,dx\\,dy$. The upward flux of $\\mathbf{F}=(P,Q,R)$ is $\\iint_D(-Pg_x-Qg_y+R)\\,dx\\,dy$ with $P,Q,R$ evaluated on the surface; downward flux is its negative.",
+     "proof": "Parametrize by $\\mathbf{r}(x,y)=(x,y,g(x,y))$. Then $\\mathbf{r}_x\\times\\mathbf{r}_y=(-g_x,-g_y,1)$, whose length is $\\sqrt{1+g_x^2+g_y^2}$ and which points upward, and the formulas follow from the definitions.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-3",
+       "locator": "ch. 6, §6.6"
+      },
+      {
+       "source": "apostol-calculus",
+       "locator": "vol. II, §§12.5, 12.7 (area of a parametric surface; surface integrals)"
+      }
+     ]
+    },
+    {
+     "type": "para",
+     "text": "Orientation is a choice of side. For a closed surface bounding a solid, the standard choice is the outward normal, and flux then measures net outflow. For an open surface, the problem must specify a side, directly or through a parametrization order: swapping $u$ and $v$ reverses $\\mathbf{r}_u\\times\\mathbf{r}_v$ and hence the flux sign, while scalar surface integrals are unaffected.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-3",
+       "locator": "ch. 6, §6.6"
+      }
+     ]
+    },
+    {
+     "type": "warning",
+     "title": "Common error: normalizing when you should not, or not when you should",
+     "text": "In the parametrized flux formula $\\iint\\mathbf{F}\\cdot(\\mathbf{r}_u\\times\\mathbf{r}_v)\\,du\\,dv$, do not normalize the cross product; its magnitude is the area factor. But in $\\iint\\mathbf{F}\\cdot\\mathbf{n}\\,dS$ computed by symmetry, $\\mathbf{n}$ must be a unit vector. Mixing the two conventions is the most common source of wrong flux values."
+    },
+    {
+     "type": "diagram",
+     "kind": "table",
+     "caption": "Common parametrizations, their normal vectors, and where each is used.",
+     "data": {
+      "headers": [
+       "Surface",
+       "Parametrization",
+       "Normal direction",
+       "Where it is used"
+      ],
+      "rows": [
+       [
+        "graph z = g(x,y)",
+        "(x, y, g(x,y))",
+        "(-g_x, -g_y, 1), upward",
+        "area and flux over a shadow region"
+       ],
+       [
+        "sphere radius R",
+        "spherical angles",
+        "radially outward",
+        "radial symmetry, spheres and shells"
+       ],
+       [
+        "cylinder side radius a",
+        "(a cos t, a sin t, z)",
+        "radially outward, horizontal",
+        "pipes, tanks, and lateral sides"
+       ],
+       [
+        "plane piece",
+        "linear in (u, v)",
+        "constant normal",
+        "tilted flat pieces with constant normal"
+       ]
+      ]
+     }
+    },
+    {
+     "type": "code",
+     "language": "python",
+     "code": "import sympy as sp\nx, y = sp.symbols('x y', real=True)\ng = 2*x + y\nfactor = sp.sqrt(1 + sp.diff(g, x)**2 + sp.diff(g, y)**2)\nprint(sp.simplify(factor), float(2*factor))",
+     "caption": "Graph area factor for the plane example; expected output: sqrt(6) 4.898979485566356"
+    }
+   ],
+   "cards": [
+    {
+     "front": "What does $\\iint_S f\\,dS$ measure, and what is it when $f=1$?",
+     "back": "Accumulation of $f$ per unit area over the surface (mass for a density); with $f=1$ it is the surface area.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-3",
+       "locator": "ch. 6, §6.6"
+      }
+     ]
+    },
+    {
+     "front": "How is a scalar surface integral computed from $\\mathbf{r}(u,v)$?",
+     "back": "$\\iint_D f(\\mathbf{r}(u,v))|\\mathbf{r}_u\\times\\mathbf{r}_v|\\,du\\,dv$ over the parameter region, for a regular parametrization covering $S$ once (apart from seams).",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-3",
+       "locator": "ch. 6, §6.6"
+      }
+     ]
+    },
+    {
+     "front": "What is flux, and how is it computed from a parametrization?",
+     "back": "Net flow through the surface, $\\iint_S\\mathbf{F}\\cdot\\mathbf{n}\\,dS=\\iint_D\\mathbf{F}\\cdot(\\mathbf{r}_u\\times\\mathbf{r}_v)\\,du\\,dv$ with matching orientation. The parametrization should be regular and cover $S$ once, apart from seams; multiple coverage counts with multiplicity.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-3",
+       "locator": "ch. 6, §6.6"
+      }
+     ]
+    },
+    {
+     "front": "Why is there no normalization in the parametrized flux formula?",
+     "back": "The magnitude $|\\mathbf{r}_u\\times\\mathbf{r}_v|$ is the area factor $dS$; dividing to get a unit normal and multiplying by $dS$ cancels it.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-3",
+       "locator": "ch. 6, §6.6"
+      }
+     ]
+    },
+    {
+     "front": "For a graph $z=g(x,y)$, what is $dS$ and the upward normal direction?",
+     "back": "$dS=\\sqrt{1+g_x^2+g_y^2}\\,dx\\,dy$, with normal direction $(-g_x,-g_y,1)$ pointing upward.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-3",
+       "locator": "ch. 6, §6.6"
+      }
+     ]
+    },
+    {
+     "front": "How does reversing orientation affect scalar and flux integrals?",
+     "back": "Scalar surface integrals are unchanged; flux changes sign, since $\\mathbf{n}$ is replaced by $-\\mathbf{n}$.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-3",
+       "locator": "ch. 6, §6.6"
+      }
+     ]
+    },
+    {
+     "front": "What is the standard orientation for a closed surface, and what does flux then mean?",
+     "back": "The outward normal; flux is then the net outflow of the field from the enclosed solid.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-3",
+       "locator": "ch. 6, §6.6"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "With $f=1$, the scalar surface integral $\\iint_S f\\,dS$ gives which quantity?",
+     "options": [
+      "The length of the boundary of $S$",
+      "The area of the surface $S$ itself",
+      "The flux through the surface $S$",
+      "The volume enclosed by the surface"
+     ],
+     "answer": 1,
+     "explanation": "Integrating $1$ per unit area totals the surface area.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-3",
+       "locator": "ch. 6, §6.6"
+      }
+     ]
+    },
+    {
+     "q": "The flux of $\\mathbf{F}=2(x,y,z)$ outward through a sphere of radius $R$ equals what?",
+     "options": [
+      "$8\\pi R^2$",
+      "$8\\pi R^3/3$",
+      "$0$ by symmetry",
+      "$8\\pi R^3$"
+     ],
+     "answer": 3,
+     "explanation": "$\\mathbf{F}\\cdot\\mathbf{n}=2R$ on the sphere, times area $4\\pi R^2$ gives $8\\pi R^3$. The $8\\pi R^3/3$ option is twice the volume.",
+     "sourceRefs": [
+      {
+       "synthesis": "original exercise; recomputed"
+      }
+     ]
+    },
+    {
+     "q": "Reversing the orientation of $S$ does what to the flux $\\iint_S\\mathbf{F}\\cdot\\mathbf{n}\\,dS$?",
+     "options": [
+      "Leaves it exactly unchanged",
+      "Multiplies its value by $-1$",
+      "Makes it equal to the surface area",
+      "Doubles its numerical value"
+     ],
+     "answer": 1,
+     "explanation": "The unit normal flips to $-\\mathbf{n}$, so every integrand value $\\mathbf{F}\\cdot\\mathbf{n}$ negates.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-3",
+       "locator": "ch. 6, §6.6"
+      }
+     ]
+    },
+    {
+     "q": "For the graph $z=2x+2y$ over the rectangle $0\\le x\\le1$, $0\\le y\\le3$, the surface area equals what?",
+     "options": [
+      "$3$",
+      "$6$",
+      "$9$",
+      "$18$"
+     ],
+     "answer": 2,
+     "explanation": "$dS=\\sqrt{1+4+4}\\,dx\\,dy=3\\,dx\\,dy$, and the rectangle area is $3$, giving $9$.",
+     "sourceRefs": [
+      {
+       "synthesis": "original exercise; recomputed"
+      }
+     ]
+    },
+    {
+     "q": "In $\\iint_D\\mathbf{F}\\cdot(\\mathbf{r}_u\\times\\mathbf{r}_v)\\,du\\,dv$, the cross product should be what?",
+     "options": [
+      "Replaced by its own length as a scalar",
+      "Differentiated once more in each variable",
+      "Normalized to unit length first",
+      "Left unnormalized, as computed"
+     ],
+     "answer": 3,
+     "explanation": "Its magnitude supplies $dS$; normalizing would drop the area factor and give a wrong flux.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-3",
+       "locator": "ch. 6, §6.6"
+      }
+     ]
+    },
+    {
+     "q": "The upward normal direction for a graph $z=g(x,y)$ is given by which vector?",
+     "options": [
+      "$(g_x,g_y,-1)$",
+      "$(g_x,g_y,1)$",
+      "$(-g_x,-g_y,1)$",
+      "$(1,g_x,g_y)$"
+     ],
+     "answer": 2,
+     "explanation": "$\\mathbf{r}_x\\times\\mathbf{r}_y=(-g_x,-g_y,1)$ for $\\mathbf{r}(x,y)=(x,y,g(x,y))$, and its positive $z$-component makes it upward.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-3",
+       "locator": "ch. 6, §6.6"
+      }
+     ]
+    },
+    {
+     "q": "Flux through the lateral surface $x^2+y^2=9$, $0\\le z\\le2$, of $\\mathbf{F}=(x,y,0)$ outward equals what?",
+     "options": [
+      "$36\\pi$",
+      "$24\\pi$",
+      "$18\\pi$",
+      "$0$"
+     ],
+     "answer": 0,
+     "explanation": "$\\mathbf{F}\\cdot\\mathbf{n}=3$ on the side (radius $3$) and the lateral area is circumference times height, $6\\pi\\cdot2=12\\pi$, so flux is $36\\pi$; caps are excluded.",
+     "sourceRefs": [
+      {
+       "synthesis": "original exercise; recomputed"
+      }
+     ]
+    }
+   ],
+   "practice": [
+    {
+     "kind": "computation",
+     "prompt": "Compute $\\iint_S (x^2+y^2+z^2)\\,dS$ where $S$ is the sphere $x^2+y^2+z^2=4$ of radius $2$ centered at the origin.",
+     "rubric": [
+      "Integrand recognized as constant on the sphere",
+      "Result $64\\pi$ from constant times area"
+     ],
+     "solution": "On $S$, $x^2+y^2+z^2=4$ constantly. The sphere's area is $4\\pi(2)^2=16\\pi$, so the integral is $4\\cdot16\\pi=64\\pi$.",
+     "sourceRefs": [
+      {
+       "synthesis": "original exercise; recomputed"
+      }
+     ]
+    },
+    {
+     "kind": "computation",
+     "prompt": "Compute the upward flux of $\\mathbf{F}(x,y,z)=(0,0,1)$ through the part of the plane $z=2x+y$ over the rectangle $0\\le x\\le1$, $0\\le y\\le2$.",
+     "rubric": [
+      "Graph flux formula applied with correct signs",
+      "Result equals the rectangle area, $2$, with geometric explanation"
+     ],
+     "solution": "For a graph, upward flux is $\\iint_D(-Pg_x-Qg_y+R)\\,dx\\,dy=\\iint_D(0+0+1)\\,dx\\,dy$, which is the rectangle's area, $2$. Geometrically, vertical flow through a tilted plane piece equals flow through its horizontal shadow, since only the projected area intercepts vertical lines.",
+     "sourceRefs": [
+      {
+       "synthesis": "original exercise; recomputed"
+      }
+     ]
+    },
+    {
+     "kind": "code",
+     "prompt": "Write Python code approximating the area of the unit sphere by summing $|\\mathbf{r}_\\varphi\\times\\mathbf{r}_\\theta|\\Delta\\varphi\\Delta\\theta$ over a grid in spherical angles, using the analytic magnitude $\\sin\\varphi$, and compare with $4\\pi$.",
+     "rubric": [
+      "Grid over $\\varphi\\in[0,\\pi]$ and $\\theta\\in[0,2\\pi]$ set up correctly",
+      "Approximation agrees with $4\\pi\\approx12.566$ closely"
+     ],
+     "solution": "For the unit sphere $|\\mathbf{r}_\\varphi\\times\\mathbf{r}_\\theta|=\\sin\\varphi$. Summing $\\sin\\varphi_i\\,\\Delta\\varphi\\Delta\\theta$ over, say, $200\\times400$ cells gives approximately $12.566$, matching $4\\pi$; the $\\theta$ sum contributes the factor $2\\pi$ and the $\\varphi$ sum approximates $\\int_0^\\pi\\sin\\varphi\\,d\\varphi=2$.\nModel code:\nimport math\nnphi, nth = 200, 400\ndphi, dth = math.pi/nphi, 2*math.pi/nth\ntotal = 0.0\nfor i in range(nphi):\n    phi = (i + 0.5)*dphi\n    total += math.sin(phi)*dphi*dth*nth\nprint(round(total, 6))\nExpected output: 12.5665.",
+     "sourceRefs": [
+      {
+       "synthesis": "original computational exercise"
+      }
+     ]
+    }
+   ],
+   "codeNote": "Python exercises included: numerical surface-area approximation over a parameter grid, checked against $4\\pi$.",
+   "lecture": {
+    "shortOutline": [
+     "Accumulation over surfaces",
+     "Parametrizations and normals",
+     "Scalar surface integrals and area",
+     "Flux: flow through a surface",
+     "Graph formulas",
+     "Orientation and outward normals",
+     "Symmetry shortcuts"
+    ],
+    "deepOutline": [
+     "From curves to surfaces",
+     "Parametrized surfaces and patches",
+     "The cross product as area factor",
+     "Scalar surface integrals",
+     "Area of a tilted plane piece",
+     "Flux and unit normals",
+     "Why normalization cancels",
+     "Flux through a sphere by symmetry",
+     "Flux through a cylinder side",
+     "Cylinder parametrization: cross product computed",
+     "Graph formulas for area and flux",
+     "Orientation: open and closed surfaces",
+     "Common errors and checks"
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,2862 @@
+{
+  "section": {
+    "id": "foundations",
+    "number": 1,
+    "title": "Foundations & Proof",
+    "tagline": "Logic, sets, and the craft of proof: the language every later section is written in.",
+    "overview": "This section builds the foundations of university mathematics: logic and quantifiers, sets and functions, induction, and the main proof techniques, followed by cardinality, order, the axiomatic method, mathematical writing, counterexamples, and a formal-proof capstone with Lean. The emphasis throughout is on precise statements and checkable arguments that transfer to every later topic.",
+    "normalWeeks": 6,
+    "acceleratedWeeks": 3
+  },
+  "sources": [
+    {
+      "id": "hammack-book-of-proof",
+      "title": "Book of Proof (3rd edition)",
+      "author": "Richard Hammack",
+      "kind": "open-textbook",
+      "publisher": "Virginia Commonwealth University (open edition)"
+    },
+    {
+      "id": "sundstrom-mathematical-reasoning",
+      "title": "Mathematical Reasoning: Writing and Proof (Version 2.1)",
+      "author": "Ted Sundstrom",
+      "kind": "open-textbook",
+      "publisher": "Grand Valley State University (open edition)"
+    },
+    {
+      "id": "velleman-how-to-prove-it",
+      "title": "How to Prove It: A Structured Approach (3rd edition)",
+      "author": "Daniel J. Velleman",
+      "kind": "textbook",
+      "publisher": "Cambridge University Press"
+    },
+    {
+      "id": "mit-6042j",
+      "title": "Mathematics for Computer Science (6.042J, Spring 2015 notes)",
+      "author": "Eric Lehman, F. Thomson Leighton, and Albert R. Meyer",
+      "kind": "university-course",
+      "publisher": "Massachusetts Institute of Technology"
+    },
+    {
+      "id": "theorem-proving-in-lean-4",
+      "title": "Theorem Proving in Lean 4",
+      "author": "Jeremy Avigad, Leonardo de Moura, Soonho Kong, and Sebastian Ullrich",
+      "kind": "official-reference",
+      "publisher": "Lean project (lean-lang.org)"
+    },
+    {
+      "id": "judson-abstract-algebra",
+      "title": "Abstract Algebra: Theory and Applications",
+      "author": "Thomas W. Judson",
+      "kind": "open-textbook",
+      "publisher": "Orthogonal Publishing (open edition)"
+    },
+    {
+      "id": "greenberg-geometries",
+      "title": "Euclidean and Non-Euclidean Geometries: Development and History (4th edition)",
+      "author": "Marvin J. Greenberg",
+      "kind": "textbook",
+      "publisher": "W. H. Freeman / Macmillan"
+    },
+    {
+      "id": "halmos-naive-set-theory",
+      "title": "Naive Set Theory",
+      "author": "Paul R. Halmos",
+      "kind": "textbook",
+      "publisher": "Springer (Undergraduate Texts in Mathematics)"
+    }
+  ],
+  "units": [
+    {
+      "id": "cardinality-and-countability",
+      "title": "Cardinality & countability",
+      "minutes": 180,
+      "accelerated": true,
+      "prereqs": [
+        "sets-and-functions",
+        "induction-and-recursion"
+      ],
+      "entry": "Counting works by matching objects with the numbers $1,2,3,\\ldots$ until nothing is left over. This unit asks what happens when the collection never ends. Can the integers be matched one-to-one with the natural numbers, even though there seem to be twice as many? What about all fractions, or all real numbers on a line? The answers are surprising: some infinite collections match perfectly, while others are provably too large to list, no matter how clever the listing. This idea of comparing sizes by matching, rather than by counting to the end, underlies probability, computing, and the very notion of how many real numbers exist.",
+      "objectives": [
+        "Define same cardinality, finite, countably infinite, countable, and uncountable, and test examples against the definitions",
+        "Construct explicit bijections showing the integers and rationals are countable",
+        "Reproduce Cantor's diagonal argument that the real numbers are uncountable",
+        "State Cantor's theorem on power sets and explain why there is no largest infinity",
+        "Distinguish a proper subset from a strictly smaller cardinality for infinite sets"
+      ],
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "Comparing sizes by matching"
+        },
+        {
+          "type": "para",
+          "text": "For finite sets, size is a number. For infinite sets there is no final count, so mathematics compares sets by whether their elements can be paired off exactly. A pairing with nothing left over on either side is a bijection: a function that is injective (no two inputs share an output) and surjective (every output is hit). Matching, not counting, is the definition that survives the passage to infinity.",
+          "sourceRefs": [
+            {
+              "source": "hammack-book-of-proof",
+              "locator": "ch. 14, §14.1"
+            },
+            {
+              "source": "velleman-how-to-prove-it",
+              "locator": "ch. 8, §8.1"
+            }
+          ]
+        },
+        {
+          "type": "definition",
+          "title": "Same cardinality; countable; uncountable",
+          "text": "Sets $A$ and $B$ have the same cardinality, written $|A|=|B|$, if there is a bijection $f:A\\to B$. A set is finite if it is empty or has the same cardinality as $\\{1,\\ldots,n\\}$ for some natural number $n$. A set is countably infinite if it has the same cardinality as $\\mathbb{N}=\\{1,2,3,\\ldots\\}$. We write $|A|<|B|$ (equivalently $|B|>|A|$) when there is an injection from $A$ into $B$ but no bijection between them: $A$ fits inside $B$ yet cannot be matched with all of $B$. A set is countable if it is finite or countably infinite, and uncountable otherwise. In this unit $\\mathbb{N}=\\{1,2,3,\\ldots\\}$ is used for listing; dropping or adding the single element $0$ does not change any cardinality here. Some authors use countable to mean countably infinite only, so check the convention in any text you read; this unit uses the finite-or-countably-infinite convention.",
+          "sourceRefs": [
+            {
+              "source": "hammack-book-of-proof",
+              "locator": "ch. 14, §14.1-14.2"
+            },
+            {
+              "source": "velleman-how-to-prove-it",
+              "locator": "ch. 8, §8.1-8.2"
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "title": "The even natural numbers are countably infinite",
+          "text": "Let $E=\\{2,4,6,\\ldots\\}$. Define $f:\\mathbb{N}\\to E$ by $f(n)=2n$. It is injective because $2a=2b$ implies $a=b$, and surjective because every element of $E$ is $2n$ for its half $n$. So $|E|=|\\mathbb{N}|$ even though $E$ is a proper subset of $\\mathbb{N}$. For infinite sets, a part can be as large as the whole; this is impossible for finite sets. Matching a proper subset of itself is called Dedekind-infinitude: it is a demonstrated property of $\\mathbb{N}$ here, and that every infinite set (in the not-finite sense) has this property requires a weak form of the axiom of choice, which a later unit discusses, so it is not used as the definition of infinite.",
+          "sourceRefs": [
+            {
+              "source": "hammack-book-of-proof",
+              "locator": "ch. 14, §14.1"
+            }
+          ]
+        },
+        {
+          "type": "theorem",
+          "title": "The integers and rationals are countable",
+          "text": "Both $\\mathbb{Z}$ and $\\mathbb{Q}$ are countably infinite.",
+          "proof": "For $\\mathbb{Z}$, list $0,1,-1,2,-2,3,-3,\\ldots$; every integer appears exactly once, which defines a bijection with $\\mathbb{N}$. For $\\mathbb{Q}$, first list positive rationals by scanning fractions $p/q$ in order of increasing $p+q$ (and, within one sum, increasing $p$), skipping any fraction whose value already appeared, such as $2/2$ after $1/1$. Every positive rational $p/q$ is reached when the scan reaches sum $p+q$, and skipping duplicates makes the list a bijection with $\\mathbb{N}$. Then interleave $0$ and the negatives as with $\\mathbb{Z}$ to enumerate all of $\\mathbb{Q}$.",
+          "sourceRefs": [
+            {
+              "source": "hammack-book-of-proof",
+              "locator": "ch. 14, §14.1-14.2"
+            },
+            {
+              "source": "velleman-how-to-prove-it",
+              "locator": "ch. 8, §8.2"
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "title": "An interval has as many points as the whole line",
+          "text": "The open interval $(0,1)$ and $\\mathbb{R}$ have the same cardinality. The function $f(x)=\\tan(\\pi x-\\pi/2)$ maps $(0,1)$ onto $\\mathbb{R}$: as $x$ runs from $0$ to $1$, the angle runs from $-\\pi/2$ to $\\pi/2$, where tangent increases strictly from $-\\infty$ to $+\\infty$, hitting each real value exactly once. Length and cardinality are different notions of size; shrinking an interval does not reduce how many points it contains.",
+          "sourceRefs": [
+            {
+              "synthesis": "standard tangent bijection, original exposition"
+            }
+          ]
+        },
+        {
+          "type": "theorem",
+          "title": "Cantor: the real numbers are uncountable",
+          "text": "There is no bijection between $\\mathbb{N}$ and $\\mathbb{R}$; equivalently, no list $r_1,r_2,r_3,\\ldots$ contains every real number.",
+          "proof": "It suffices to show $(0,1)$ is uncountable, since a subset of a countable set is countable and $(0,1)$ sits inside $\\mathbb{R}$ while also matching $\\mathbb{R}$ in size by the previous example. Suppose $r_1,r_2,\\ldots$ listed all of $(0,1)$, writing each $r_i$ in decimal form $0.d_{i1}d_{i2}d_{i3}\\ldots$ with the expansion that does not end in infinitely many $9$s. Build a number $x=0.e_1e_2e_3\\ldots$ whose $i$-th digit $e_i$ differs from $d_{ii}$ and is never $0$ or $9$ (for instance $e_i=5$ if $d_{ii}\\ne5$, else $e_i=6$). Then $x$ lies in $(0,1)$ but differs from $r_i$ in the $i$-th digit for every $i$, so $x$ is missing from the list, a contradiction. Avoiding $9$ (together with the listed expansions not ending in $9$s) prevents the ambiguity $0.4999\\ldots=0.5000\\ldots$ from rescuing the list, and avoiding $0$ keeps $x$ nonzero, hence in $(0,1)$; the digits $5$ and $6$ are one convenient sufficient choice, not the only one.",
+          "sourceRefs": [
+            {
+              "source": "hammack-book-of-proof",
+              "locator": "ch. 14, §14.1"
+            },
+            {
+              "source": "velleman-how-to-prove-it",
+              "locator": "ch. 8, §8.2"
+            },
+            {
+              "source": "mit-6042j",
+              "locator": "notes ch. 7"
+            }
+          ]
+        },
+        {
+          "type": "diagram",
+          "kind": "table",
+          "caption": "Diagonal construction: the new number differs from row i in column i (digits shown are one possible instance).",
+          "data": {
+            "headers": [
+              "row",
+              "digit 1",
+              "digit 2",
+              "digit 3",
+              "digit 4",
+              "new digit"
+            ],
+            "rows": [
+              [
+                "r1",
+                "3",
+                "1",
+                "4",
+                "1",
+                "5"
+              ],
+              [
+                "r2",
+                "2",
+                "7",
+                "1",
+                "8",
+                "5"
+              ],
+              [
+                "r3",
+                "1",
+                "4",
+                "1",
+                "4",
+                "5"
+              ],
+              [
+                "r4",
+                "6",
+                "0",
+                "2",
+                "9",
+                "5"
+              ],
+              [
+                "x",
+                "5",
+                "5",
+                "5",
+                "5",
+                "differs on diagonal"
+              ]
+            ]
+          }
+        },
+        {
+          "type": "theorem",
+          "title": "Cantor's theorem: power sets are strictly larger",
+          "text": "For every set $A$, there is an injection $A\\to\\mathcal{P}(A)$ but no surjection $A\\to\\mathcal{P}(A)$, where $\\mathcal{P}(A)$ is the set of all subsets of $A$. Hence there is an injection $A\\to\\mathcal{P}(A)$ and no bijection $A\\to\\mathcal{P}(A)$ (a bijection would in particular be a surjection), which is exactly $|A|<|\\mathcal{P}(A)|$ in the sense defined above.",
+          "proof": "The map $a\\mapsto\\{a\\}$ is injective. Suppose $f:A\\to\\mathcal{P}(A)$ were surjective and consider $D=\\{a\\in A : a\\notin f(a)\\}$. Surjectivity gives some $d$ with $f(d)=D$. Then $d\\in D$ exactly when $d\\notin f(d)=D$, a contradiction. So no surjection exists. Applying this repeatedly to $\\mathbb{N}$, $\\mathcal{P}(\\mathbb{N})$, $\\mathcal{P}(\\mathcal{P}(\\mathbb{N}))$, and so on gives infinitely many distinct infinite cardinalities; there is no largest infinity.",
+          "sourceRefs": [
+            {
+              "source": "hammack-book-of-proof",
+              "locator": "ch. 14, §14.3"
+            },
+            {
+              "source": "velleman-how-to-prove-it",
+              "locator": "ch. 8, §8.1-8.2"
+            }
+          ]
+        },
+        {
+          "type": "counterexample",
+          "title": "Denser does not mean larger",
+          "text": "The rationals are dense in $\\mathbb{R}$: between any two reals there is a rational, and between any two rationals another rational. Yet $\\mathbb{Q}$ is countable and $\\mathbb{R}$ is not, so almost all real numbers, in the cardinality sense, are irrational. Density describes order and approximation, not how many elements a set has. Similarly, $(0,1)$ and $(0,2)$ differ in length but not in cardinality.",
+          "sourceRefs": [
+            {
+              "synthesis": "contrast of density and cardinality, original synthesis"
+            }
+          ]
+        },
+        {
+          "type": "warning",
+          "title": "Common error: listing means a formula for the nth term",
+          "text": "To prove countability you do not need a closed formula for the $n$-th element. An explicit scanning procedure that provably reaches every element, with duplicates removed, gives a listing of the set: if the listing has infinitely many distinct terms it defines a bijection with $\\mathbb{N}$, so the set is countably infinite, while a listing that stops after finitely many terms shows the set is finite. Either way the set is countable in this unit's convention, but only the infinite listing is a bijection with $\\mathbb{N}$; scanning $\\{1,2\\}$, for instance, reaches every element without matching the set to all of $\\mathbb{N}$. Conversely, writing three terms and an ellipsis is not a proof unless the rule generating the list is stated and shown to reach everything."
+        },
+        {
+          "type": "code",
+          "language": "python",
+          "code": "def diagonal(rows):\n    # rows: list of digit strings, a finite shadow of Cantor's argument\n    out = []\n    for i, row in enumerate(rows):\n        out.append('5' if row[i] != '5' else '6')\n    return '0.' + ''.join(out)\n\nrows = ['3141', '2718', '1414', '6029']\nx = diagonal(rows)\nprint(x)  # 0.5555\nprint(all(x[2+i] != rows[i][i] for i in range(4)))  # True",
+          "caption": "Finite illustration of the diagonal step. It shows the construction on four rows; the proof needs the same step at every position i, which no finite run can display."
+        }
+      ],
+      "cards": [
+        {
+          "front": "What does $|A|=|B|$ mean?",
+          "back": "There is a bijection from A to B: an injective and surjective function pairing elements with none left over on either side.",
+          "sourceRefs": [
+            {
+              "source": "hammack-book-of-proof",
+              "locator": "ch. 14, §14.1"
+            }
+          ]
+        },
+        {
+          "front": "What is a countably infinite set?",
+          "back": "A set with the same cardinality as the natural numbers; equivalently, one whose elements can be listed as a sequence with each element appearing exactly once.",
+          "sourceRefs": [
+            {
+              "source": "velleman-how-to-prove-it",
+              "locator": "ch. 8, §8.2"
+            }
+          ]
+        },
+        {
+          "front": "Why is $\\{2,4,6,\\ldots\\}$ the same size as $\\mathbb{N}$?",
+          "back": "The map $n\\mapsto 2n$ is a bijection from $\\mathbb{N}$ onto the even natural numbers, so a proper subset of an infinite set can match the whole set.",
+          "sourceRefs": [
+            {
+              "source": "hammack-book-of-proof",
+              "locator": "ch. 14, §14.1"
+            }
+          ]
+        },
+        {
+          "front": "How is $\\mathbb{Q}$ shown countable?",
+          "back": "List positive fractions by increasing numerator-plus-denominator, skipping values already seen, then interleave zero and the negatives. Every rational is reached and listed once.",
+          "sourceRefs": [
+            {
+              "source": "hammack-book-of-proof",
+              "locator": "ch. 14, §14.2"
+            }
+          ]
+        },
+        {
+          "front": "State Cantor's diagonal idea in one sentence.",
+          "back": "Given any proposed list of reals in $(0,1)$, write each in its canonical decimal expansion (not ending in infinitely many $9$s) and build a number whose $i$-th digit is $5$ or $6$, differing from the $i$-th digit of the $i$-th listed number; using only $5$s and $6$s avoids the $0.4999\\ldots=0.5000\\ldots$ ambiguity, so the new number is genuinely absent from the list.",
+          "sourceRefs": [
+            {
+              "source": "velleman-how-to-prove-it",
+              "locator": "ch. 8, §8.2"
+            }
+          ]
+        },
+        {
+          "front": "What does Cantor's theorem say about $\\mathcal{P}(A)$?",
+          "back": "No function from $A$ onto $\\mathcal{P}(A)$ exists, while $a\\mapsto\\{a\\}$ injects $A$ into $\\mathcal{P}(A)$; so the power set is strictly larger for every set $A$.",
+          "sourceRefs": [
+            {
+              "source": "hammack-book-of-proof",
+              "locator": "ch. 14, §14.3"
+            }
+          ]
+        },
+        {
+          "front": "Does density imply uncountability?",
+          "back": "No. The rationals are dense in the reals yet countable; density concerns approximation and order, not cardinality.",
+          "sourceRefs": [
+            {
+              "synthesis": "density versus cardinality contrast"
+            }
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Which function is a bijection from $\\mathbb{N}=\\{1,2,\\ldots\\}$ onto the odd natural numbers?",
+          "options": [
+            "$n\\mapsto n+1$ for odd $n$ only",
+            "$n\\mapsto 2n+1$",
+            "$n\\mapsto 2n-1$",
+            "$n\\mapsto 2n$ when $n$ is odd"
+          ],
+          "answer": 2,
+          "explanation": "$2n-1$ takes values $1,3,5,\\ldots$, each odd number exactly once. The map $2n+1$ misses $1$, and the other options are not functions defined on all of $\\mathbb{N}$ with the stated codomain behavior.",
+          "sourceRefs": [
+            {
+              "source": "hammack-book-of-proof",
+              "locator": "ch. 14, §14.1"
+            }
+          ]
+        },
+        {
+          "q": "A set is uncountable when it is:",
+          "options": [
+            "infinite but has no bijection with the natural numbers",
+            "too large to write down element by element in practice, however long one spends",
+            "dense in the real line, like the rational numbers are",
+            "a proper subset of some countably infinite set"
+          ],
+          "answer": 0,
+          "explanation": "Uncountable means neither finite nor in bijection with N. Density does not imply it, as Q shows, and subsets of countable sets are countable.",
+          "sourceRefs": [
+            {
+              "source": "velleman-how-to-prove-it",
+              "locator": "ch. 8, §8.2"
+            }
+          ]
+        },
+        {
+          "q": "In the diagonal argument, what does choosing the constructed digits to avoid $0$ and $9$ accomplish?",
+          "options": [
+            "To make the constructed number differ from every listed number in every digit position",
+            "To ensure each listed number is used exactly one time",
+            "To make the constructed number a rational number as well",
+            "To avoid two decimal expansions naming the same real number"
+          ],
+          "answer": 3,
+          "explanation": "Expansions ending in infinitely many 9s coincide with terminating ones, such as 0.4999... = 0.5000.... Since the listed expansions are chosen not to end in 9s, avoiding 9 makes digitwise difference guarantee a different number, and avoiding 0 keeps the constructed number nonzero and in (0,1). This is a sufficient convenience, not a necessity: digits 5 and 6 are just one safe choice.",
+          "sourceRefs": [
+            {
+              "source": "hammack-book-of-proof",
+              "locator": "ch. 14, §14.1"
+            }
+          ]
+        },
+        {
+          "q": "Which set is countable?",
+          "options": [
+            "$\\mathbb{R}\\setminus\\mathbb{Q}$, the irrationals",
+            "$\\mathbb{Q}$, the rational numbers",
+            "$\\mathcal{P}(\\mathbb{N})$, all subsets of $\\mathbb{N}$",
+            "$(0,1)$, the open unit interval"
+          ],
+          "answer": 1,
+          "explanation": "Q can be enumerated by scanning fractions. The irrationals and (0,1) are uncountable, and P(N) is strictly larger than N by Cantor's theorem.",
+          "sourceRefs": [
+            {
+              "source": "hammack-book-of-proof",
+              "locator": "ch. 14, §14.2"
+            }
+          ]
+        },
+        {
+          "q": "Suppose $f:A\\to\\mathcal{P}(A)$ and $D=\\{a: a\\notin f(a)\\}$. Cantor's proof uses $D$ to show:",
+          "options": [
+            "D is empty whenever f is injective as a function",
+            "no such f can be surjective onto the power set",
+            "D must equal f(d) for the element d inside D",
+            "every subset of A appears twice among values of f"
+          ],
+          "answer": 1,
+          "explanation": "If f(d) = D then d is in D exactly when d is not in f(d) = D, a contradiction; so D is never a value of f and f is not surjective.",
+          "sourceRefs": [
+            {
+              "source": "velleman-how-to-prove-it",
+              "locator": "ch. 8, §8.1-8.2"
+            }
+          ]
+        },
+        {
+          "q": "The intervals $(0,1)$ and $(0,2)$ have:",
+          "options": [
+            "different cardinalities, since one interval is twice as long as the other",
+            "the same length but different numbers of points",
+            "cardinalities that cannot be compared at all",
+            "the same cardinality, via scaling by a factor of two"
+          ],
+          "answer": 3,
+          "explanation": "Multiplication by 2 is a bijection from (0,1) onto (0,2). Length and cardinality measure different things.",
+          "sourceRefs": [
+            {
+              "synthesis": "scaling bijection between intervals"
+            }
+          ]
+        },
+        {
+          "q": "Which statement about infinite sets is correct?",
+          "options": [
+            "Some infinite sets match a proper subset of themselves",
+            "Every infinite subset of the rationals is uncountable",
+            "A proper subset is always strictly smaller in cardinality",
+            "All infinite sets have the same cardinality as the reals"
+          ],
+          "answer": 0,
+          "explanation": "The evens match N via doubling. Subsets of Q are countable, and Cantor's theorem gives many distinct infinite cardinalities.",
+          "sourceRefs": [
+            {
+              "source": "hammack-book-of-proof",
+              "locator": "ch. 14, §14.1"
+            }
+          ]
+        }
+      ],
+      "practice": [
+        {
+          "kind": "proof",
+          "prompt": "Prove that $\\mathbb{Z}$ is countably infinite by giving an explicit bijection $f:\\mathbb{N}\\to\\mathbb{Z}$ with $\\mathbb{N}=\\{1,2,\\ldots\\}$, and verify injectivity and surjectivity.",
+          "rubric": [
+            "Defines f for every natural number, splitting into cases if needed",
+            "Shows distinct inputs give distinct outputs",
+            "Shows every integer, including 0 and negatives, is hit",
+            "States the conclusion that Z is countably infinite"
+          ],
+          "solution": "Define $f(1)=0$, $f(2k)=k$ for $k\\ge1$, and $f(2k+1)=-k$ for $k\\ge1$. The values are $0,1,-1,2,-2,\\ldots$. Positive integers occur only at even inputs $2k$, negative integers only at odd inputs $2k+1\\ge3$, and $0$ only at input $1$, so no value repeats: $f$ is injective. Every integer is $0$, some $k\\ge1$, or some $-k$, so every integer is hit: $f$ is surjective. Hence $f$ is a bijection and $\\mathbb{Z}$ is countably infinite.",
+          "sourceRefs": [
+            {
+              "source": "hammack-book-of-proof",
+              "locator": "ch. 14, §14.1"
+            }
+          ]
+        },
+        {
+          "kind": "proof",
+          "prompt": "Assuming $\\mathbb{Q}$ is countable and $\\mathbb{R}$ is uncountable, prove that the irrationals $\\mathbb{R}\\setminus\\mathbb{Q}$ are uncountable. You may use the fact that a union of two countable sets is countable, but say where you use it.",
+          "rubric": [
+            "Argues by contradiction or contrapositive from countability of irrationals",
+            "Writes R as the union of Q and the irrationals",
+            "Invokes the two-countable-union fact explicitly",
+            "Derives a contradiction with uncountability of R"
+          ],
+          "solution": "Suppose the irrationals were countable. Every real number is rational or irrational, so $\\mathbb{R}=\\mathbb{Q}\\cup(\\mathbb{R}\\setminus\\mathbb{Q})$. By assumption both pieces are countable, and a union of two countable sets is countable (interleave their lists), so $\\mathbb{R}$ would be countable. This contradicts Cantor's theorem. Therefore the irrationals are uncountable.",
+          "sourceRefs": [
+            {
+              "source": "velleman-how-to-prove-it",
+              "locator": "ch. 8, §8.2"
+            }
+          ]
+        },
+        {
+          "kind": "code",
+          "prompt": "The Cantor pairing function $\\pi(m,n)=\\frac{(m+n)(m+n+1)}{2}+n$ pairs natural numbers (starting at $0$) with natural numbers. Write Python that computes $\\pi$ on a grid and checks the values are all distinct, then explain why a finite check is evidence but not a proof of bijectivity.",
+          "rubric": [
+            "Code computes pi with integer arithmetic, no floating point",
+            "Checks distinctness on a stated finite grid",
+            "Explains that finitely many cases cannot prove a claim about all pairs",
+            "Identifies what a proof would still need: injectivity and surjectivity in general"
+          ],
+          "solution": "```python\ndef pi(m, n):\n    s = m + n\n    return s * (s + 1) // 2 + n\n\nvals = [pi(m, n) for m in range(50) for n in range(50)]\nprint(len(vals), len(set(vals)))  # 2500 2500\n```\nThe check confirms distinctness on 2500 pairs, which can catch a wrong formula but cannot cover the infinitely many remaining pairs. A proof must show in general that equal outputs force equal inputs, and that every natural number arises, for instance by locating it between consecutive triangular numbers.",
+          "sourceRefs": [
+            {
+              "synthesis": "original coding exercise on the pairing function"
+            }
+          ]
+        }
+      ],
+      "codeNote": "Python is used to illustrate the diagonal step and the pairing function on finite cases; the proofs themselves are infinitary and are done in prose.",
+      "lecture": {
+        "shortOutline": [
+          "Size as matching",
+          "Countable sets defined",
+          "Integers and rationals listed",
+          "Diagonal argument",
+          "Power sets and larger infinities",
+          "Density is not size"
+        ],
+        "deepOutline": [
+          "Why counting fails for infinite sets",
+          "Bijections as the size comparison",
+          "Finite, countably infinite, countable",
+          "Evens match naturals",
+          "Enumerating the integers",
+          "Enumerating the rationals without duplicates",
+          "Intervals match the real line",
+          "Cantor diagonalization step by step",
+          "The decimal-expansion trap",
+          "Cantor's theorem and the set D",
+          "No largest infinity",
+          "Density versus cardinality",
+          "Common errors and recap"
+        ]
+      }
+    },
+    {
+      "id": "order-and-well-ordering",
+      "title": "Order & well-ordering",
+      "minutes": 150,
+      "accelerated": false,
+      "prereqs": [
+        "relations-and-equivalence",
+        "induction-and-recursion"
+      ],
+      "entry": "Many collections come with a notion of coming before: numbers by size, tasks by dependency, folders by containment, words by dictionary order. This unit studies such orderings in general. When can every two elements be compared, and when are some simply incomparable, like two unrelated tasks neither of which must precede the other? When does every nonempty collection have a first element, so that arguments can start from a smallest case? That last property, well-ordering, is what makes induction work, and recognizing where it holds and where it fails is a recurring skill across algebra, analysis, and computer science.",
+      "objectives": [
+        "Define partial order, total order, and well-order, and verify or refute them for given relations",
+        "Distinguish minimal from minimum and maximal from maximum, with examples",
+        "Use upper bounds, suprema, and infima correctly in ordered sets",
+        "State the well-ordering principle for the natural numbers and connect it to induction",
+        "Explain what Zorn's lemma asserts and why it is used for existence proofs"
+      ],
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "Orders: comparing some or all pairs"
+        },
+        {
+          "type": "definition",
+          "title": "Partial order and total order",
+          "text": "A partial order on a set $P$ is a relation $\\le$ that is reflexive ($a\\le a$), antisymmetric (if $a\\le b$ and $b\\le a$ then $a=b$), and transitive (if $a\\le b$ and $b\\le c$ then $a\\le c$). A set with a partial order is a partially ordered set, or poset. The order is total (or linear) if every two elements are comparable: for all $a,b$, either $a\\le b$ or $b\\le a$. Elements with neither $a\\le b$ nor $b\\le a$ are incomparable.",
+          "sourceRefs": [
+            {
+              "source": "velleman-how-to-prove-it",
+              "locator": "ch. 4, §4.4"
+            },
+            {
+              "source": "hammack-book-of-proof",
+              "locator": "ch. 11, §11.2"
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "title": "Three orders, only one total",
+          "text": "Usual $\\le$ on $\\mathbb{R}$ is a total order. Divisibility on positive integers, $a\\le b$ meaning $a$ divides $b$, is a partial order: $2$ and $3$ are incomparable since neither divides the other. Subset inclusion $\\subseteq$ on the power set of $\\{1,2\\}$ is a partial order where $\\{1\\}$ and $\\{2\\}$ are incomparable, while $\\emptyset$ is below everything and $\\{1,2\\}$ above everything. Incomparability is the normal situation in dependency and containment orders.",
+          "sourceRefs": [
+            {
+              "source": "hammack-book-of-proof",
+              "locator": "ch. 11, §11.2"
+            },
+            {
+              "source": "velleman-how-to-prove-it",
+              "locator": "ch. 4, §4.4"
+            }
+          ]
+        },
+        {
+          "type": "definition",
+          "title": "Minimal versus minimum; bounds and suprema",
+          "text": "In a poset, an element $m$ of a subset $S$ is minimal in $S$ if no element of $S$ is strictly below it, and a minimum if $m\\le s$ for every $s\\in S$. Maximal and maximum are the mirror notions. An upper bound of $S$ is an element $u$ (not necessarily in $S$) with $s\\le u$ for all $s\\in S$; the supremum $\\sup S$ is the least such upper bound, if one exists. The infimum $\\inf S$ is the greatest lower bound. A minimum, when it exists, is the unique minimal element, but minimal elements need not be unique and need not be minima.",
+          "sourceRefs": [
+            {
+              "source": "velleman-how-to-prove-it",
+              "locator": "ch. 4, §4.4"
+            }
+          ]
+        },
+        {
+          "type": "counterexample",
+          "title": "Minimal elements with no minimum",
+          "text": "Order $\\{6,10,15\\}$ by divisibility. No one of them divides another, so all three are minimal (and also maximal), yet there is no minimum, because a minimum would have to divide all three. In $(0,1)$ with the usual order there are no minimal or maximal elements at all: below any $x$ in the interval sits $x/2$, and above it sits $(x+1)/2$, both still in $(0,1)$. Viewed inside the ambient order $\\mathbb{R}$, the interval's supremum is $1$ and its infimum is $0$, neither of which belongs to the interval; viewed as a poset in its own right it has no upper or lower bounds at all. Either way, bounds need not be attained inside the set.",
+          "sourceRefs": [
+            {
+              "synthesis": "original divisibility and interval examples"
+            }
+          ]
+        },
+        {
+          "type": "diagram",
+          "kind": "table",
+          "caption": "Divisibility order on {1,2,3,4,6,12}: entry shows whether the row element divides the column element.",
+          "data": {
+            "headers": [
+              "divides",
+              "1",
+              "2",
+              "3",
+              "4",
+              "6",
+              "12"
+            ],
+            "rows": [
+              [
+                1,
+                "yes",
+                "yes",
+                "yes",
+                "yes",
+                "yes",
+                "yes"
+              ],
+              [
+                2,
+                "no",
+                "yes",
+                "no",
+                "yes",
+                "yes",
+                "yes"
+              ],
+              [
+                3,
+                "no",
+                "no",
+                "yes",
+                "no",
+                "yes",
+                "yes"
+              ],
+              [
+                4,
+                "no",
+                "no",
+                "no",
+                "yes",
+                "no",
+                "yes"
+              ],
+              [
+                6,
+                "no",
+                "no",
+                "no",
+                "no",
+                "yes",
+                "yes"
+              ],
+              [
+                12,
+                "no",
+                "no",
+                "no",
+                "no",
+                "no",
+                "yes"
+              ]
+            ]
+          }
+        },
+        {
+          "type": "theorem",
+          "title": "Finite posets have minimal elements",
+          "text": "Every nonempty finite poset has at least one minimal element and at least one maximal element.",
+          "proof": "Start at any element $x_0$. If it is not minimal, some $x_1$ in the poset satisfies $x_1<x_0$ (meaning $x_1\\le x_0$ and $x_1\\ne x_0$). Repeat: while the current element is not minimal, move to a strictly smaller one. The elements visited are all distinct: if $x_j=x_i$ for some $j>i$, transitivity along the chain gives $x_j\\le x_{i+1}\\le x_i=x_j$, so $x_{i+1}\\le x_i$ and $x_i\\le x_{i+1}$; antisymmetry then forces $x_{i+1}=x_i$, contradicting the strict decrease $x_{i+1}<x_i$. A finite set has only finitely many elements, so the process must stop, and it stops exactly at a minimal element. The maximal case is symmetric.",
+          "sourceRefs": [
+            {
+              "synthesis": "standard finite-poset argument, original exposition"
+            }
+          ]
+        },
+        {
+          "type": "definition",
+          "title": "Well-order",
+          "text": "A total order on a set $W$ is a well-order if every nonempty subset of $W$ has a minimum (least element). Throughout this unit $\\mathbb{N}=\\{0,1,2,\\ldots\\}$, as fixed earlier in this section. The usual order on $\\mathbb{N}$ is a well-order. The usual order on $\\mathbb{Z}$ is not: the set of negative integers has no least element. The usual order on $\\mathbb{Q}$ and on $\\mathbb{R}$ is not a well-order either, since $(0,1)$ has no least element. Lexicographic (dictionary) order on pairs of natural numbers is a well-order: compare first coordinates, then second.",
+          "sourceRefs": [
+            {
+              "source": "velleman-how-to-prove-it",
+              "locator": "ch. 4, §4.4"
+            },
+            {
+              "source": "mit-6042j",
+              "locator": "notes ch. 2, §2.1-2.3"
+            }
+          ]
+        },
+        {
+          "type": "theorem",
+          "title": "Well-ordering principle and induction",
+          "text": "Every nonempty subset of $\\mathbb{N}$ has a least element. This principle is equivalent to the principle of mathematical induction: each can be derived from the other.",
+          "proof": "Proof sketch, well-ordering from induction: suppose $S\\subseteq\\mathbb{N}$ is nonempty with no least element. Prove by strong induction that no natural number lies in $S$: if all numbers below $n$ are outside $S$ and $n$ were in $S$, then $n$ would be the least element of $S$, contrary to assumption; so $n\\notin S$. Hence $S$ is empty, a contradiction. Conversely, induction from well-ordering: if a property holds at $0$ and is preserved from $n$ to $n+1$ yet fails somewhere, the set of counterexamples has a least element $m$; $m\\ne0$, so $m-1$ is a natural number satisfying the property, and preservation gives the property at $m$, a contradiction. Least-counterexample arguments are well-ordering in action.",
+          "sourceRefs": [
+            {
+              "source": "hammack-book-of-proof",
+              "locator": "ch. 10, §10.1, §10.3"
+            },
+            {
+              "source": "mit-6042j",
+              "locator": "notes ch. 2, §2.1-2.3"
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "title": "Least counterexample at work",
+          "text": "Claim: every integer $n\\ge2$ has a prime divisor. Suppose not, and let $n$ be the least integer $\\ge2$ with no prime divisor, using well-ordering. The number $n$ is not prime (a prime divides itself), so $n=ab$ with $2\\le a<n$. By minimality, $a$ has a prime divisor $p$, and $p$ divides $a$, which divides $n$, so $p$ divides $n$, contradicting the choice of $n$. The whole proof is powered by the existence of a smallest bad case.",
+          "sourceRefs": [
+            {
+              "source": "hammack-book-of-proof",
+              "locator": "ch. 10, §10.3"
+            },
+            {
+              "synthesis": "least-counterexample prime divisor proof, original exposition"
+            }
+          ]
+        },
+        {
+          "type": "para",
+          "text": "For arbitrary sets, a well-order need not be the familiar one, and asserting that every set can be well-ordered is equivalent to the axiom of choice: for every family of nonempty sets, there is a choice function selecting one element from each set in the family. A working form is Zorn's lemma: if a poset has the property that every chain (totally ordered subset) has an upper bound, then the poset has a maximal element. This is the standard engine for existence proofs of maximal objects: collect all objects with a desired property, order them by inclusion, and a maximal one often turns out to have the full property wanted. Familiar instances, met in later sections, are that every vector space has a basis (a set from which every vector is built uniquely as a finite combination) and every nonzero ring with $1$ (a number-like system with addition and multiplication, with a multiplicative identity $1\\ne0$) has a maximal ideal (a proper ideal not contained in any larger proper ideal, where an ideal is a nonempty subset closed under addition and subtraction and absorbing multiplication by ring elements — equivalently, an additive subgroup with that absorption property; nonemptiness matters, since the empty set vacuously satisfies the closure conditions). Zorn's lemma is not proved from the other axioms of set theory; it is adopted as an assumption equivalent to choice.",
+          "sourceRefs": [
+            {
+              "source": "halmos-naive-set-theory",
+              "locator": "§15-17 (choice, Zorn's lemma, well ordering)"
+            },
+            {
+              "source": "judson-abstract-algebra",
+              "locator": "ch. 16, §16.4 (maximal ideals)"
+            },
+            {
+              "synthesis": "statement of Zorn's lemma and standard applications, original exposition"
+            }
+          ]
+        },
+        {
+          "type": "warning",
+          "title": "Common error: maximal means maximum",
+          "text": "A maximal element merely has nothing strictly above it; other elements may be incomparable with it, so it need not bound the whole set. Zorn's lemma delivers maximal elements, not maxima, and many existence proofs work precisely because a maximal object with a desired property can be shown to be as good as a largest one."
+        },
+        {
+          "type": "code",
+          "language": "python",
+          "code": "def is_partial_order(elems, le):\n    refl = all(le(a, a) for a in elems)\n    antisym = all(not (le(a, b) and le(b, a)) or a == b\n                  for a in elems for b in elems)\n    trans = all(not (le(a, b) and le(b, c)) or le(a, c)\n                for a in elems for b in elems for c in elems)\n    return refl and antisym and trans\n\ndivides = lambda a, b: b % a == 0\nprint(is_partial_order([1, 2, 3, 4, 6, 12], divides))  # True\nprint(is_partial_order([1, 2, 3], lambda a, b: a != b))  # False",
+          "caption": "Checking the three partial-order axioms on a finite set by brute force. Finite checks verify a given finite relation completely, unlike claims over infinite sets."
+        }
+      ],
+      "cards": [
+        {
+          "front": "What three properties define a partial order?",
+          "back": "Reflexivity, antisymmetry, and transitivity. It is a total order when additionally every two elements are comparable.",
+          "sourceRefs": [
+            {
+              "source": "velleman-how-to-prove-it",
+              "locator": "ch. 4, §4.4"
+            }
+          ]
+        },
+        {
+          "front": "Minimal element versus minimum: what is the difference?",
+          "back": "A minimal element has nothing strictly below it in the set; a minimum is below or equal to every element. Minimal elements can be several; a minimum is unique when it exists.",
+          "sourceRefs": [
+            {
+              "source": "velleman-how-to-prove-it",
+              "locator": "ch. 4, §4.4"
+            }
+          ]
+        },
+        {
+          "front": "What are $\\sup(0,1)$ and $\\inf(0,1)$, and are they attained?",
+          "back": "$\\sup(0,1)=1$ and $\\inf(0,1)=0$, the least upper and greatest lower bounds. Neither belongs to $(0,1)$, so the interval has no maximum or minimum.",
+          "sourceRefs": [
+            {
+              "synthesis": "interval bounds example"
+            }
+          ]
+        },
+        {
+          "front": "Define a well-order.",
+          "back": "A total order in which every nonempty subset has a least element. The usual order on N is a well-order; the usual orders on Z, Q, and R are not.",
+          "sourceRefs": [
+            {
+              "source": "mit-6042j",
+              "locator": "notes ch. 2, §2.1-2.3"
+            }
+          ]
+        },
+        {
+          "front": "How are well-ordering and induction related?",
+          "back": "They are equivalent for the natural numbers: each principle can be derived from the other. Least-counterexample proofs are well-ordering applied directly.",
+          "sourceRefs": [
+            {
+              "source": "hammack-book-of-proof",
+              "locator": "ch. 10, §10.1, §10.3"
+            }
+          ]
+        },
+        {
+          "front": "What does Zorn's lemma assert?",
+          "back": "If every chain in a poset has an upper bound, then the poset has a maximal element. It is equivalent to the axiom of choice and powers existence proofs such as bases for vector spaces.",
+          "sourceRefs": [
+            {
+              "source": "halmos-naive-set-theory",
+              "locator": "§16 (Zorn's lemma)"
+            },
+            {
+              "synthesis": "statement of Zorn's lemma"
+            }
+          ]
+        },
+        {
+          "front": "Give incomparable elements in the divisibility order.",
+          "back": "2 and 3: neither divides the other, so they are incomparable even though both divide 6.",
+          "sourceRefs": [
+            {
+              "source": "velleman-how-to-prove-it",
+              "locator": "ch. 4, §4.4"
+            }
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Which relation is a partial order on the positive integers?",
+          "options": [
+            "a precedes b when a is a proper divisor of b",
+            "a precedes b when a and b share a common factor",
+            "a precedes b when a divides b, allowing a equal to b",
+            "a precedes b when a is at most twice the value of b, for positive integers a and b"
+          ],
+          "answer": 2,
+          "explanation": "Divisibility including equality is reflexive, antisymmetric, and transitive on positive integers. Proper divisibility fails reflexivity; the others fail transitivity or antisymmetry.",
+          "sourceRefs": [
+            {
+              "source": "velleman-how-to-prove-it",
+              "locator": "ch. 4, §4.4"
+            }
+          ]
+        },
+        {
+          "q": "In $\\{6,10,15\\}$ ordered by divisibility, the minimal elements are:",
+          "options": [
+            "only 6, since it is the smallest of the three numbers",
+            "only 15, since it has the most divisors of the three",
+            "none, because the set has no minimum element at all",
+            "6, 10, and 15, since none of them divides another"
+          ],
+          "answer": 3,
+          "explanation": "No element divides a different one, so each has nothing strictly below it in the set: all three are minimal, yet there is no minimum.",
+          "sourceRefs": [
+            {
+              "synthesis": "divisibility minimal elements example"
+            }
+          ]
+        },
+        {
+          "q": "For $S=(0,1)$ in $\\mathbb{R}$, which statement is correct?",
+          "options": [
+            "$\\sup S$ does not exist, because the endpoint $1$ is not an element of $S$",
+            "$\\sup S = 1$ and $S$ has no maximum element",
+            "$\\max S = 1$ and $\\min S = 0$ for this set",
+            "$\\inf S = 1$ and $\\sup S = 0$ for this set"
+          ],
+          "answer": 1,
+          "explanation": "1 is the least upper bound but is not in S, so there is no maximum; similarly inf S = 0 with no minimum.",
+          "sourceRefs": [
+            {
+              "source": "velleman-how-to-prove-it",
+              "locator": "ch. 4, §4.4"
+            }
+          ]
+        },
+        {
+          "q": "Which ordered set is well-ordered under its usual order?",
+          "options": [
+            "The integers, since every integer has a successor",
+            "The rationals in the interval from zero to one",
+            "The natural numbers with their usual ordering",
+            "The reals, since any two of them can be compared"
+          ],
+          "answer": 2,
+          "explanation": "Every nonempty set of naturals has a least element. Z has no least element overall, and (0,1) in Q or R has none either; comparability alone is not well-ordering.",
+          "sourceRefs": [
+            {
+              "source": "mit-6042j",
+              "locator": "notes ch. 2, §2.1-2.3"
+            }
+          ]
+        },
+        {
+          "q": "Which property directly guarantees that a least counterexample exists, whenever counterexamples exist at all?",
+          "options": [
+            "the set of counterexamples, if nonempty, has a least element",
+            "counterexamples are always finitely many, so they can be checked one by one",
+            "the smallest counterexample is always equal to one",
+            "induction hypotheses apply only to the smallest case"
+          ],
+          "answer": 0,
+          "explanation": "Well-ordering of N gives a smallest bad case; deriving a smaller bad case, or showing the smallest cannot be bad, gives the contradiction.",
+          "sourceRefs": [
+            {
+              "source": "hammack-book-of-proof",
+              "locator": "ch. 10, §10.3"
+            }
+          ]
+        },
+        {
+          "q": "Zorn's lemma concludes the existence of:",
+          "options": [
+            "a maximal element, given bounds for all chains",
+            "a well-ordering of the underlying set of the poset",
+            "a maximum element bounding every element of the poset",
+            "a least element in every nonempty subset of the poset"
+          ],
+          "answer": 0,
+          "explanation": "Zorn's lemma gives a maximal element under the chain-bound hypothesis. Maximal is weaker than maximum: other elements may be incomparable with it.",
+          "sourceRefs": [
+            {
+              "source": "halmos-naive-set-theory",
+              "locator": "§16 (Zorn's lemma)"
+            },
+            {
+              "synthesis": "statement of Zorn's lemma"
+            }
+          ]
+        },
+        {
+          "q": "Lexicographic order on pairs $(a,b)$ of naturals compares:",
+          "options": [
+            "the sums a + b first, then the products a times b",
+            "second coordinates first, then first coordinates",
+            "first coordinates first, then second coordinates",
+            "the larger coordinate of each pair first of all"
+          ],
+          "answer": 2,
+          "explanation": "Dictionary order compares first coordinates and breaks ties with second coordinates; on pairs of naturals this is a well-order.",
+          "sourceRefs": [
+            {
+              "source": "velleman-how-to-prove-it",
+              "locator": "ch. 4, §4.4"
+            }
+          ]
+        }
+      ],
+      "practice": [
+        {
+          "kind": "proof",
+          "prompt": "Let $P$ be the set of subsets of $\\{1,2,3\\}$ ordered by inclusion. List all minimal and maximal elements of the subcollection $S=\\{\\{1,2\\},\\{2,3\\},\\{1,3\\},\\{1,2,3\\}\\}$, and determine whether $S$ has a minimum or maximum. Justify each answer from the definitions.",
+          "rubric": [
+            "Identifies minimal elements by checking no member of S is strictly below them",
+            "Identifies maximal elements similarly",
+            "Decides minimum and maximum separately from minimal and maximal",
+            "Justifies with explicit inclusions or non-inclusions"
+          ],
+          "solution": "The three two-element sets are pairwise incomparable under inclusion, and each is strictly contained in $\\{1,2,3\\}$. So the minimal elements of $S$ are $\\{1,2\\}$, $\\{2,3\\}$, and $\\{1,3\\}$: nothing in $S$ lies strictly below any of them. The only maximal element is $\\{1,2,3\\}$, since it contains every member of $S$ and nothing in $S$ strictly contains it. Because $\\{1,2,3\\}$ contains all members, it is also the maximum of $S$. There is no minimum: a minimum would have to be contained in all three two-element sets, hence contained in their intersection $\\emptyset$, but $\\emptyset\\notin S$; directly, each candidate fails to be contained in some member.",
+          "sourceRefs": [
+            {
+              "synthesis": "original inclusion-order exercise"
+            }
+          ]
+        },
+        {
+          "kind": "proof",
+          "prompt": "Prove that every nonempty subset of $\\mathbb{N}$ that is bounded above has a maximum. Hint: consider the set of upper bounds, or use well-ordering on a shifted set.",
+          "rubric": [
+            "Uses well-ordering or an equivalent least-element step explicitly",
+            "Shows the candidate maximum actually belongs to the set",
+            "Handles the boundedness hypothesis where it is needed",
+            "Concludes with existence of a maximum, not just a supremum"
+          ],
+          "solution": "Let $S\\subseteq\\mathbb{N}=\\{0,1,2,\\ldots\\}$ be nonempty and bounded above. Choose a natural number $B$ that bounds $S$ above — if the given upper bound is a real number, take its ceiling, or any natural number at least as large — so $s\\le B$ for every $s\\in S$. Consider $T=\\{B-s : s\\in S\\}$, a nonempty set of natural numbers (each $B-s\\ge0$ since $s\\le B$). By well-ordering, $T$ has a least element, say $B-m$ with $m\\in S$. For any $s\\in S$, $B-m\\le B-s$, so $s\\le m$. Thus $m$ is an element of $S$ at least as large as every element of $S$: $m$ is the maximum of $S$. Boundedness was used to keep $T$ inside $\\mathbb{N}$.",
+          "sourceRefs": [
+            {
+              "source": "mit-6042j",
+              "locator": "notes ch. 2, §2.1-2.3"
+            }
+          ]
+        },
+        {
+          "kind": "code",
+          "prompt": "Write Python that, given a finite list of elements and a comparison function le(a, b), returns the minimal elements and decides whether a minimum exists. Test it on divisibility over [6, 10, 15, 30] and report the output.",
+          "rubric": [
+            "Code computes minimal elements from the definition, not by sorting numerically",
+            "Minimum test checks the candidate against every element",
+            "Test case output is correct: minimal elements 6, 10, 15 and no minimum",
+            "Notes that 30 is the maximum of this particular set, if mentioned"
+          ],
+          "solution": "```python\ndef minimals(elems, le):\n    return [x for x in elems\n            if not any(y != x and le(y, x) for y in elems)]\n\ndef minimum(elems, le):\n    # returns (True, m) if a minimum m exists, else (False, None);\n    # the flag keeps 'no minimum' distinct from a minimum that is None\n    for x in elems:\n        if all(le(x, y) for y in elems):\n            return (True, x)\n    return (False, None)\n\ndivides = lambda a, b: b % a == 0\nprint(minimals([6, 10, 15, 30], divides))  # [6, 10, 15]\nprint(minimum([6, 10, 15, 30], divides))   # (False, None)\n```\nEach of 6, 10, 15 has nothing in the list strictly dividing it, while 30 is above all of them and is the maximum; no element divides all the others, so there is no minimum. The existence flag matters in general: returning bare `None` for failure would be indistinguishable from the case where `None` itself is an element and is the minimum, as in `[None]` under equality.",
+          "sourceRefs": [
+            {
+              "synthesis": "original coding exercise on posets"
+            }
+          ]
+        }
+      ],
+      "codeNote": "Python brute-force checks of order axioms and minimal elements on finite sets, where exhaustive checking is a complete verification.",
+      "lecture": {
+        "shortOutline": [
+          "Partial versus total order",
+          "Minimal is not minimum",
+          "Bounds, suprema, infima",
+          "Well-ordering the naturals",
+          "Least counterexamples",
+          "Zorn's lemma in one slide"
+        ],
+        "deepOutline": [
+          "Why orders appear everywhere",
+          "The three axioms of a partial order",
+          "Divisibility and inclusion as posets",
+          "Incomparability",
+          "Minimal, maximal, minimum, maximum",
+          "Upper bounds and suprema",
+          "Finite posets have minimal elements",
+          "Well-orders defined",
+          "Well-ordering equals induction",
+          "Prime divisors by least counterexample",
+          "Lexicographic order",
+          "Zorn's lemma and choice",
+          "Common errors and recap"
+        ]
+      }
+    },
+    {
+      "id": "axiomatic-method-and-structures",
+      "title": "Axiomatic method & structures",
+      "minutes": 165,
+      "accelerated": false,
+      "prereqs": [
+        "logic-and-quantifiers",
+        "relations-and-equivalence",
+        "order-and-well-ordering"
+      ],
+      "entry": "Geometry begins with points and lines that are never defined, only constrained by rules called axioms. Modern mathematics uses this pattern everywhere: state a short list of rules, then prove consequences that hold in every system obeying them. A group, a field, and an ordered set are all defined this way, so one proof about groups instantly covers symmetries, number systems, and clock arithmetic. This unit explains how axioms, definitions, and models fit together, what it means for axioms to be consistent or independent, and how to recognize a structure and verify that a concrete example satisfies its rules.",
+      "objectives": [
+        "Explain the roles of undefined terms, axioms, definitions, and theorems in a theory",
+        "Verify that a concrete system satisfies a given set of axioms, or find the failing axiom",
+        "Derive basic consequences, such as uniqueness of identity and inverses, from group axioms alone",
+        "Distinguish consistency, independence, and completeness of an axiom system, using models that disagree on a sentence",
+        "Use models and isomorphisms to show two structures are the same or genuinely different"
+      ],
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "Rules first, examples second"
+        },
+        {
+          "type": "para",
+          "text": "An axiomatic theory starts with primitive (undefined) terms and axioms: statements about those terms that are assumed without proof. Definitions then introduce new terms as abbreviations, and theorems are statements derived from the axioms by logic. A model, or interpretation, assigns concrete objects and operations to the primitive terms so that every axiom becomes true. The payoff is generality: a theorem proved from the axioms holds in every model at once, including models the author never imagined.",
+          "sourceRefs": [
+            {
+              "source": "greenberg-geometries",
+              "locator": "ch. 1-2"
+            },
+            {
+              "synthesis": "axiomatic method: primitive terms, axioms, and models, original exposition"
+            }
+          ]
+        },
+        {
+          "type": "definition",
+          "title": "Group",
+          "text": "A group is a set $G$ with a binary operation on $G$ (written by juxtaposition): closure is built into the phrase \"on $G$\", meaning $ab\\in G$ for every $a,b\\in G$, so the operation never produces an element outside the set. It must satisfy three axioms: associativity, $(ab)c=a(bc)$ for all $a,b,c\\in G$; identity, there is an element $e\\in G$ with $ea=ae=a$ for all $a$; and inverses, for each $a\\in G$ there is $a^{-1}\\in G$ with $aa^{-1}=a^{-1}a=e$. If also $ab=ba$ for all $a,b$, the group is abelian (commutative). Nothing in the axioms says what the elements are; numbers, symmetries, and matrices can all model them.",
+          "sourceRefs": [
+            {
+              "source": "judson-abstract-algebra",
+              "locator": "ch. 3, §3.2"
+            },
+            {
+              "synthesis": "standard group axioms, original exposition"
+            }
+          ]
+        },
+        {
+          "type": "theorem",
+          "title": "Identity and inverses are unique in any group",
+          "text": "In a group, the identity element is unique, and each element has exactly one inverse.",
+          "proof": "If $e$ and $e'$ both act as identities, then $e=ee'=e'$, where the first equality uses $e'$ as identity and the second uses $e$ as identity. If $b$ and $c$ are both inverses of $a$, then $b=be=b(ac)=(ba)c=ec=c$, using associativity in the middle step. Notice the proof uses only the axioms, so it holds in every group simultaneously; that is the axiomatic method at work.",
+          "sourceRefs": [
+            {
+              "source": "judson-abstract-algebra",
+              "locator": "ch. 3, §3.2"
+            },
+            {
+              "synthesis": "standard uniqueness argument from group axioms"
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "title": "Two models of the group axioms, one failure",
+          "text": "The integers under addition form an abelian group: addition is associative, $0$ is the identity, and $-a$ inverts $a$. The nonzero reals under multiplication form an abelian group with identity $1$ and inverse $1/a$. The natural numbers $\\mathbb{N}=\\{0,1,2,\\ldots\\}$ under addition fail: $0$ is an identity, but $1$ has no additive inverse inside $\\mathbb{N}$. Checking axioms means checking each one, and a single failure disqualifies the candidate.",
+          "sourceRefs": [
+            {
+              "source": "judson-abstract-algebra",
+              "locator": "ch. 3, §3.2"
+            },
+            {
+              "synthesis": "original model-checking examples"
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "title": "A finite field from two elements",
+          "text": "A field is a set with two operations on the set, addition and multiplication, each closed (always returning an element of the set), such that: both operations are associative and commutative; multiplication distributes over addition; there are identities $0$ for addition and $1$ for multiplication with $0\\ne1$; every element has an additive inverse; and every nonzero element has a multiplicative inverse. The set $\\mathbb{F}_2=\\{0,1\\}$ with addition and multiplication modulo $2$ is a field. Both operations are associative and commutative and multiplication distributes over addition, as the tables below let you verify case by case; $0$ and $1$ are the respective identities and $0\\ne1$; additive inverses exist, since $-0=0$ and $-1=1$ because $1+1=0$ modulo $2$; and the only nonzero element, $1$, is its own multiplicative inverse. Finite fields like this one underpin error-correcting codes and much of cryptography, and they satisfy the same field axioms as $\\mathbb{Q}$ and $\\mathbb{R}$, so every theorem proved from those axioms applies to them too.",
+          "sourceRefs": [
+            {
+              "source": "judson-abstract-algebra",
+              "locator": "ch. 16, §16.2; ch. 22"
+            },
+            {
+              "synthesis": "two-element field, original exposition"
+            }
+          ]
+        },
+        {
+          "type": "diagram",
+          "kind": "table",
+          "caption": "Addition and multiplication tables for the field with two elements, arithmetic modulo 2.",
+          "data": {
+            "headers": [
+              "operation",
+              "0 with 0",
+              "0 with 1",
+              "1 with 0",
+              "1 with 1"
+            ],
+            "rows": [
+              [
+                "addition",
+                "0",
+                "1",
+                "1",
+                "0"
+              ],
+              [
+                "multiplication",
+                "0",
+                "0",
+                "0",
+                "1"
+              ]
+            ]
+          }
+        },
+        {
+          "type": "definition",
+          "title": "Consistency, independence, completeness",
+          "text": "An axiom system is consistent if no contradiction can be derived from it; exhibiting a model proves consistency relative to whatever theory the model was built in. An axiom is independent of the others if it cannot be derived from them, shown by a model of the others where it fails. A theory is complete (in one common sense) if every statement in its language is either provable or refutable from the axioms. These are properties of axiom systems themselves, studied by logic. The group axioms, for example, are incomplete: the sentence 'multiplication is commutative' is neither provable nor refutable from them, since abelian groups are models where it holds and nonabelian groups are models where it fails, so neither it nor its negation follows. Note that having many non-isomorphic models does not by itself imply incompleteness — a complete theory can still have non-isomorphic models; what matters is whether some sentence is left undecided, as commutativity is here.",
+          "sourceRefs": [
+            {
+              "source": "greenberg-geometries",
+              "locator": "ch. 2, ch. 7"
+            },
+            {
+              "synthesis": "consistency and independence via models, original exposition"
+            }
+          ]
+        },
+        {
+          "type": "counterexample",
+          "title": "The parallel postulate is independent",
+          "text": "Euclid's parallel postulate says that through a point not on a given line there is exactly one line parallel to the given line. For two thousand years mathematicians tried to derive it from the other axioms of geometry. The resolution was a model: in hyperbolic geometry, built inside ordinary Euclidean geometry, the remaining axioms hold while the parallel postulate fails, because through such a point there are many parallels to the given line. A model of the remaining axioms where the target statement fails is a proof that the statement cannot be derived from them. Spherical geometry, where there are no parallels, is not such a model: Euclid's other axioms already imply that parallels exist, and on a sphere antipodal points lie on many common great circles, so further axioms must be changed there. Independence is established by building worlds, not by failing to find a proof.",
+          "sourceRefs": [
+            {
+              "source": "greenberg-geometries",
+              "locator": "ch. 5-7"
+            },
+            {
+              "synthesis": "parallel postulate independence, standard account"
+            }
+          ]
+        },
+        {
+          "type": "definition",
+          "title": "Isomorphism: same structure, different clothing",
+          "text": "Two structures of the same kind are isomorphic if there is a bijection $f$ between their underlying sets that preserves all the operations and preserves and reflects all the relations. For operations, applying the operation then mapping equals mapping then applying the operation. For each relation $R$, relatedness must hold on one side exactly when it holds on the other: $R_A(a_1,\\dots,a_k)$ if and only if $R_B(f(a_1),\\dots,f(a_k))$. Preservation alone is not enough: the identity map from a two-element set with the empty relation to the same set with the universal relation preserves related pairs vacuously, yet the structures are not isomorphic, because relatedness is not reflected. Isomorphic structures satisfy exactly the same statements expressible in the language of the axioms, so for structural purposes they are identical. Clock arithmetic modulo $12$ and the rotation symmetries of a regular $12$-gon are isomorphic groups; $\\mathbb{Z}$ under addition and the even integers under addition are also isomorphic, via $n\\mapsto2n$, despite one being a proper subset of the other. To show two structures are genuinely different, find a structural property one has and the other lacks. Compare the residues $\\mathbb{Z}_4=\\{0,1,2,3\\}$ under addition modulo $4$ with pairs of residues $\\mathbb{Z}_2\\times\\mathbb{Z}_2$ added coordinatewise modulo $2$: both are four-element abelian groups. But in $\\mathbb{Z}_4$ the element $1$ has order $4$ (its multiples are $1,2,3,0$), while in $\\mathbb{Z}_2\\times\\mathbb{Z}_2$ doubling any element gives $(0,0)$, so no element has order $4$. An isomorphism would carry an element of order $4$ to an element of order $4$, so no isomorphism exists: the two groups are not isomorphic, despite having the same number of elements.",
+          "sourceRefs": [
+            {
+              "source": "judson-abstract-algebra",
+              "locator": "ch. 9, §9.1"
+            },
+            {
+              "synthesis": "isomorphism of structures and element-order non-isomorphism example, original exposition"
+            }
+          ]
+        },
+        {
+          "type": "warning",
+          "title": "Common error: proving from a picture of one model",
+          "text": "A proof from axioms may use only the axioms and previously derived theorems, never extra features of a favorite model. From the group axioms alone you cannot conclude $ab=ba$: that holds in $\\mathbb{Z}$ but fails for matrix groups. When a proof step feels obvious, ask which axiom or earlier theorem licenses it; if the answer is a picture or a number example, the step is a gap."
+        },
+        {
+          "type": "list",
+          "items": [
+            "To test a candidate structure, list the axioms and verify each one for all elements, or produce one failing instance.",
+            "To show an axiom is not derivable from others, build a model of the others where it fails.",
+            "To transfer a theorem between structures, check that both satisfy the axioms the theorem was proved from.",
+            "Definitions are abbreviations, not claims: they need no proof, but they must not smuggle in unproved existence."
+          ]
+        },
+        {
+          "type": "code",
+          "language": "python",
+          "code": "def is_group(elems, op):\n    # closure\n    if any(op(a, b) not in elems for a in elems for b in elems):\n        return False\n    # associativity\n    if any(op(op(a, b), c) != op(a, op(b, c))\n           for a in elems for b in elems for c in elems):\n        return False\n    # identity and inverses\n    for e in elems:\n        if all(op(e, a) == a and op(a, e) == a for a in elems):\n            return all(any(op(a, b) == e and op(b, a) == e\n                           for b in elems) for a in elems)\n    return False\n\nxor = lambda a, b: a ^ b\nprint(is_group([0, 1], xor))          # True: F2 under addition\nprint(is_group([0, 1, 2], lambda a, b: (a + b) % 3))  # True\nprint(is_group([0, 1], lambda a, b: a))                # False",
+          "caption": "Exhaustive axiom checking for finite candidate groups. For finite structures this is a complete verification, not a sample."
+        }
+      ],
+      "cards": [
+        {
+          "front": "What are primitive terms and axioms?",
+          "back": "Primitive terms are undefined starting notions; axioms are assumed statements about them. Definitions abbreviate, theorems are derived, and models interpret the primitives so all axioms hold.",
+          "sourceRefs": [
+            {
+              "source": "greenberg-geometries",
+              "locator": "ch. 1-2"
+            },
+            {
+              "synthesis": "primitive terms and axioms, original exposition"
+            }
+          ]
+        },
+        {
+          "front": "State the group axioms.",
+          "back": "Closure: the operation on $G$ always returns an element of $G$. Associativity of the operation; an identity element e with ea = ae = a for all a; and an inverse for each element. Commutativity is extra and defines abelian groups.",
+          "sourceRefs": [
+            {
+              "source": "judson-abstract-algebra",
+              "locator": "ch. 3, §3.2"
+            },
+            {
+              "synthesis": "standard group axioms"
+            }
+          ]
+        },
+        {
+          "front": "Why are identity and inverses unique in a group?",
+          "back": "If e and e' are identities then e = ee' = e'. If b and c invert a then b = be = b(ac) = (ba)c = ec = c, using only the axioms.",
+          "sourceRefs": [
+            {
+              "source": "judson-abstract-algebra",
+              "locator": "ch. 3, §3.2"
+            },
+            {
+              "synthesis": "uniqueness from group axioms"
+            }
+          ]
+        },
+        {
+          "front": "How do you prove an axiom independent of the others?",
+          "back": "Exhibit a model where the other axioms hold but the target axiom fails, as hyperbolic geometry does for the parallel postulate.",
+          "sourceRefs": [
+            {
+              "source": "greenberg-geometries",
+              "locator": "ch. 7"
+            },
+            {
+              "synthesis": "independence via models"
+            }
+          ]
+        },
+        {
+          "front": "What does exhibiting a model prove about consistency?",
+          "back": "That the axioms are consistent relative to the theory in which the model was constructed: a contradiction from the axioms would transfer to the model.",
+          "sourceRefs": [
+            {
+              "source": "greenberg-geometries",
+              "locator": "ch. 2, ch. 7"
+            },
+            {
+              "synthesis": "models and relative consistency, original exposition"
+            }
+          ]
+        },
+        {
+          "front": "What is an isomorphism of structures?",
+          "back": "A bijection preserving all operations and preserving and reflecting all relations: $R_A(\\mathbf{a})$ holds exactly when $R_B(f(\\mathbf{a}))$ does. Isomorphic structures satisfy the same statements in the language of the axioms.",
+          "sourceRefs": [
+            {
+              "source": "judson-abstract-algebra",
+              "locator": "ch. 9, §9.1"
+            },
+            {
+              "synthesis": "isomorphism definition"
+            }
+          ]
+        },
+        {
+          "front": "Why is $(\\mathbb{N},+)$ with $\\mathbb{N}=\\{0,1,2,\\ldots\\}$ not a group?",
+          "back": "The identity $0$ is present, but nonzero elements such as $1$ lack additive inverses inside $\\mathbb{N}$. One failed axiom disqualifies the candidate.",
+          "sourceRefs": [
+            {
+              "source": "judson-abstract-algebra",
+              "locator": "ch. 3, §3.2"
+            },
+            {
+              "synthesis": "model-checking example"
+            }
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "q": "A theorem proved from the group axioms alone is guaranteed to hold in:",
+          "options": [
+            "only groups whose elements are numbers or matrices",
+            "every group, including ones not yet discovered",
+            "only in abelian groups, since commutativity is usually assumed",
+            "only in finite groups, where the axioms can be checked by hand"
+          ],
+          "answer": 1,
+          "explanation": "Derivation from axioms transfers to every model of those axioms. Commutativity is not a group axiom, and finiteness is irrelevant to validity. The theorem therefore also holds in abelian and finite groups, but not only there.",
+          "sourceRefs": [
+            {
+              "source": "judson-abstract-algebra",
+              "locator": "ch. 3, §3.2"
+            },
+            {
+              "synthesis": "axiomatic generality"
+            }
+          ]
+        },
+        {
+          "q": "Which candidate is a group under the stated operation?",
+          "options": [
+            "$(\\mathbb{Z},-)$, integers under subtraction",
+            "$(\\mathbb{N},+)$ with $\\mathbb{N}=\\{0,1,2,\\ldots\\}$",
+            "$(\\mathbb{R},\\cdot)$, reals under multiplication",
+            "$(\\mathbb{Z},+)$, integers under addition"
+          ],
+          "answer": 3,
+          "explanation": "Integers under addition satisfy all axioms. N lacks additive inverses, 0 has no multiplicative inverse in R, and subtraction is not associative.",
+          "sourceRefs": [
+            {
+              "source": "judson-abstract-algebra",
+              "locator": "ch. 3, §3.2"
+            },
+            {
+              "synthesis": "model-checking examples"
+            }
+          ]
+        },
+        {
+          "q": "To show a statement cannot be derived from a set of axioms, one should:",
+          "options": [
+            "search for a derivation for a long time without success",
+            "check the statement on many numerical examples by hand",
+            "exhibit a model of the axioms where the statement fails",
+            "add the statement as a new axiom and check consistency"
+          ],
+          "answer": 2,
+          "explanation": "A model of the axioms where the statement fails proves underivability, since derivations preserve truth in every model. Failed search proves nothing.",
+          "sourceRefs": [
+            {
+              "source": "greenberg-geometries",
+              "locator": "ch. 7"
+            },
+            {
+              "synthesis": "independence via models"
+            }
+          ]
+        },
+        {
+          "q": "Which is true of the equation $ax=b$ in every group?",
+          "options": [
+            "no solution unless $a$ and $b$ commute",
+            "$x=ba^{-1}$, and this solution is unique in every group",
+            "$x=b^{-1}a$, and this solution is unique in every group",
+            "$x=a^{-1}b$, and this solution is unique"
+          ],
+          "answer": 3,
+          "explanation": "Multiplying ax = b on the left by a inverse gives x = a^{-1}b, and substitution confirms it works; uniqueness follows from the derivation. Order matters in nonabelian groups.",
+          "sourceRefs": [
+            {
+              "source": "judson-abstract-algebra",
+              "locator": "ch. 3, §3.2"
+            },
+            {
+              "synthesis": "solving equations from group axioms"
+            }
+          ]
+        },
+        {
+          "q": "An axiom system with a model built inside ordinary set theory is:",
+          "options": [
+            "complete, in the sense that every statement is decidable",
+            "consistent relative to set theory, by that model",
+            "independent of set theory in all of its axioms",
+            "categorical, with all of its models isomorphic"
+          ],
+          "answer": 1,
+          "explanation": "A model shows consistency relative to the background theory. It says nothing about completeness or categoricity; group axioms, for instance, have non-isomorphic models.",
+          "sourceRefs": [
+            {
+              "source": "greenberg-geometries",
+              "locator": "ch. 2, ch. 7"
+            },
+            {
+              "synthesis": "relative consistency via a model, original exposition"
+            }
+          ]
+        },
+        {
+          "q": "Clock arithmetic (addition mod $12$) and rotations of a regular $12$-gon are:",
+          "options": [
+            "isomorphic groups with the same structural properties",
+            "unrelated, since one uses numbers and one uses geometry",
+            "non-isomorphic groups, since one is finite and the other is not",
+            "both fields, since every nonzero element has an inverse"
+          ],
+          "answer": 0,
+          "explanation": "Mapping each hour to the corresponding rotation is a bijection preserving the operation: an isomorphism. Both groups are finite with $12$ elements, and neither is a field under a single operation.",
+          "sourceRefs": [
+            {
+              "source": "judson-abstract-algebra",
+              "locator": "ch. 9, §9.1"
+            },
+            {
+              "synthesis": "isomorphism example"
+            }
+          ]
+        },
+        {
+          "q": "Which step in a proof from group axioms is unjustified?",
+          "options": [
+            "$b=be$ where $e$ is the identity element",
+            "$ab=ba$ because multiplication usually commutes",
+            "$(ba)c=b(ac)$ by the associativity axiom",
+            "$aa^{-1}=e$ by the inverse axiom for $a$"
+          ],
+          "answer": 1,
+          "explanation": "Commutativity is not among the group axioms and fails in matrix groups. The other steps cite axioms directly.",
+          "sourceRefs": [
+            {
+              "source": "judson-abstract-algebra",
+              "locator": "ch. 3, §3.2"
+            },
+            {
+              "synthesis": "proof from axioms only"
+            }
+          ]
+        }
+      ],
+      "practice": [
+        {
+          "kind": "proof",
+          "prompt": "Using only the group axioms, prove the cancellation law: if $ab=ac$ in a group, then $b=c$. Also prove $(ab)^{-1}=b^{-1}a^{-1}$, justifying each step by an axiom or a previously proved fact.",
+          "rubric": [
+            "Multiplies by the inverse of a on the correct side",
+            "Cites associativity and identity explicitly",
+            "For the product inverse, verifies it acts as an inverse and invokes uniqueness",
+            "Never assumes commutativity"
+          ],
+          "solution": "From $ab=ac$, multiply on the left by $a^{-1}$: $a^{-1}(ab)=a^{-1}(ac)$. By associativity, $(a^{-1}a)b=(a^{-1}a)c$, so $eb=ec$, and applying the identity axiom ($eb=b$ and $ec=c$) gives $b=c$. For the product, compute $(ab)(b^{-1}a^{-1})=a(bb^{-1})a^{-1}=aea^{-1}=aa^{-1}=e$, using associativity to regroup, the inverse axiom for $bb^{-1}=e$ and $aa^{-1}=e$, and the identity axiom for $ae=a$; similarly $(b^{-1}a^{-1})(ab)=e$ by the same axioms. So $b^{-1}a^{-1}$ is an inverse of $ab$, and by uniqueness of inverses it equals $(ab)^{-1}$. The order reverses, which matters when the group is not abelian.",
+          "sourceRefs": [
+            {
+              "source": "judson-abstract-algebra",
+              "locator": "ch. 3, §3.2"
+            },
+            {
+              "synthesis": "cancellation and product inverse from axioms"
+            }
+          ]
+        },
+        {
+          "kind": "proof",
+          "prompt": "Determine whether the set $\\{1,-1\\}$ under multiplication is a group, and whether $\\{0,1,-1\\}$ under multiplication is a group. For each, verify all axioms or name a failing one with a witness.",
+          "rubric": [
+            "Checks closure, associativity, identity, and inverses separately",
+            "Identifies 1 as identity in both candidates",
+            "Finds that 0 has no inverse in the second candidate",
+            "States a definite verdict for each candidate"
+          ],
+          "solution": "For $\\{1,-1\\}$ under multiplication: products stay in the set ($(-1)(-1)=1$), multiplication of reals is associative, $1$ is an identity, and each element is its own inverse. It is an abelian group. For $\\{0,1,-1\\}$: closure, associativity, and identity $1$ still hold, but $0$ has no inverse, since $0\\cdot x=0\\ne1$ for every $x$. One failed axiom suffices: it is not a group.",
+          "sourceRefs": [
+            {
+              "source": "judson-abstract-algebra",
+              "locator": "ch. 3, §3.2"
+            },
+            {
+              "synthesis": "original axiom-checking exercise"
+            }
+          ]
+        },
+        {
+          "kind": "code",
+          "prompt": "Write Python that tests whether the nonzero residues modulo 7 under multiplication form a group, and whether the nonzero residues modulo 6 do. Report both verdicts and explain the difference mathematically.",
+          "rubric": [
+            "Code checks closure, associativity, identity, and inverses exhaustively",
+            "Reports True for mod 7 nonzero residues and False for mod 6",
+            "Explains failure mod 6 by a non-invertible element such as 2 or 3, or closure failure 2 times 3 = 0 mod 6",
+            "Connects the difference to 7 being prime"
+          ],
+          "solution": "```python\ndef is_group(elems, op):\n    elems = list(elems)\n    if any(op(a, b) not in elems for a in elems for b in elems):\n        return False\n    if any(op(op(a, b), c) != op(a, op(b, c))\n           for a in elems for b in elems for c in elems):\n        return False\n    for e in elems:\n        if all(op(e, a) == a and op(a, e) == a for a in elems):\n            return all(any(op(a, b) == e and op(b, a) == e\n                           for b in elems) for a in elems)\n    return False\n\nprint(is_group([1,2,3,4,5,6], lambda a,b: (a*b) % 7))  # True\nprint(is_group([1,2,3,4,5],   lambda a,b: (a*b) % 6))  # False\n```\nModulo 7 every nonzero residue has an inverse because 7 is prime. Modulo 6, closure already fails: 2 times 3 is 0 mod 6, which is not in the set, and 2 has no inverse.",
+          "sourceRefs": [
+            {
+              "source": "judson-abstract-algebra",
+              "locator": "ch. 3, §3.2"
+            },
+            {
+              "synthesis": "original coding exercise on finite groups"
+            }
+          ]
+        }
+      ],
+      "codeNote": "Python exhaustively verifies group axioms for finite candidates, where checking all cases is a complete proof for that candidate.",
+      "lecture": {
+        "shortOutline": [
+          "Undefined terms and axioms",
+          "Models of an axiom system",
+          "Groups as a running example",
+          "Uniqueness from axioms alone",
+          "Consistency and independence",
+          "Isomorphism: same structure"
+        ],
+        "deepOutline": [
+          "Geometry's undefined terms",
+          "Axioms, definitions, theorems, models",
+          "The group axioms",
+          "Identity and inverses are unique",
+          "Models: integers, nonzero reals",
+          "Non-models: where axioms fail",
+          "A field with two elements",
+          "Consistency via models",
+          "Independence and the parallel postulate",
+          "Completeness, deliberately absent",
+          "Isomorphism and transfer of theorems",
+          "The picture-proof trap",
+          "Checking axioms by computer"
+        ]
+      }
+    },
+    {
+      "id": "mathematical-writing",
+      "title": "Mathematical writing",
+      "minutes": 135,
+      "accelerated": false,
+      "prereqs": [
+        "logic-and-quantifiers",
+        "sets-and-functions",
+        "proof-techniques-i"
+      ],
+      "entry": "A proof is not only a chain of correct steps; it is a piece of writing meant to convince a reader. Many correct ideas fail on the page because the statement is ambiguous, a variable appears from nowhere, or the reader cannot tell what is assumed and what must be shown. This unit treats mathematical writing as a craft with checkable habits: state claims with quantifiers in the right order, introduce every symbol, signpost the strategy, and revise for a reader who was not present when you found the argument. Engineers will recognize the same discipline in specifications and design documents.",
+      "objectives": [
+        "State claims precisely, with quantifiers, hypotheses, and conclusions in the right places",
+        "Structure a proof with an opening strategy, justified steps, and an explicit conclusion",
+        "Introduce notation before use and keep variables, cases, and directions clearly separated",
+        "Diagnose and repair common writing faults: circularity, proof by example, ambiguous pronouns, hidden assumptions",
+        "Revise a flawed argument into a correct, readable proof without changing the claim"
+      ],
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "Writing is part of the proof"
+        },
+        {
+          "type": "para",
+          "text": "A mathematical text has two jobs: to be correct, and to make its correctness checkable by a reader. The reader should always know what is being claimed, what is currently assumed, which variables are fixed and which are arbitrary, and why each step follows. Most writing failures are failures of that bookkeeping, not of insight. The habits in this unit are mechanical enough to apply on every proof, including under exam conditions.",
+          "sourceRefs": [
+            {
+              "source": "sundstrom-mathematical-reasoning",
+              "locator": "Appendix A"
+            },
+            {
+              "source": "hammack-book-of-proof",
+              "locator": "ch. 5, §5.3"
+            }
+          ]
+        },
+        {
+          "type": "definition",
+          "title": "Anatomy of a theorem statement",
+          "text": "A precise statement names its objects, its hypotheses, and its conclusion, with quantifiers in an explicit order: for every real $x$ there exists a real $y$ with $y>x$ is a different claim from there exists a real $y$ such that for every real $x$, $y>x$ (the first is true, the second false). Words like large, eventually, and essentially have no place in a statement unless defined. When you write a claim, read it back asking: for which objects, under what conditions, exactly what is asserted?",
+          "sourceRefs": [
+            {
+              "source": "velleman-how-to-prove-it",
+              "locator": "ch. 2, §2.1"
+            },
+            {
+              "source": "sundstrom-mathematical-reasoning",
+              "locator": "ch. 2, §2.4"
+            }
+          ]
+        },
+        {
+          "type": "theorem",
+          "title": "Structure of an if-and-only-if proof",
+          "text": "To prove $P\\iff Q$, prove the two implications $P\\Rightarrow Q$ and $Q\\Rightarrow P$ separately, labeling each direction. Neither direction follows from the other in general.",
+          "proof": "By definition $P\\iff Q$ is the conjunction of the two implications, so a proof must establish both. In writing, announce the split, prove one direction under its own heading or opening sentence (Suppose $P$; we show $Q$), then the other. A frequent fault is proving one direction twice in disguised forms, or assuming $Q$ while proving $P\\Rightarrow Q$. Labeling directions makes such circularity visible to writer and reader alike.",
+          "sourceRefs": [
+            {
+              "source": "hammack-book-of-proof",
+              "locator": "ch. 7, §7.1"
+            },
+            {
+              "source": "velleman-how-to-prove-it",
+              "locator": "ch. 3, §3.4"
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "title": "Repairing a vague claim",
+          "text": "Vague: squaring makes numbers bigger. This is false as stated ($0.5^2=0.25<0.5$) and unclear about which numbers are meant. Precise versions split into cases: for every real $x$ with $x>1$, $x^2>x$; for every real $x$ with $0<x<1$, $x^2<x$. Each version can be proved in one line by factoring $x^2-x=x(x-1)$ and reading the sign. The writing work came first: finding the true statement hidden inside the slogan.",
+          "sourceRefs": [
+            {
+              "synthesis": "original statement-repair example"
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "title": "A proof with signposts",
+          "text": "Claim: if $n^2$ is even then $n$ is even, for an integer $n$. Proof: we prove the contrapositive. Suppose $n$ is odd; we show $n^2$ is odd. Write $n=2k+1$ for an integer $k$, using the definition of odd. Then $n^2=4k^2+4k+1=2(2k^2+2k)+1$, which has the form twice an integer plus one, so $n^2$ is odd by definition. This proves the contrapositive, hence the original claim. Every sentence does one job: announce strategy, state the assumption, unpack a definition, compute, repack a definition, conclude.",
+          "sourceRefs": [
+            {
+              "source": "hammack-book-of-proof",
+              "locator": "ch. 5, §5.1"
+            },
+            {
+              "synthesis": "signposted proof, original exposition"
+            }
+          ]
+        },
+        {
+          "type": "diagram",
+          "kind": "flow",
+          "caption": "The recurring anatomy of a written proof.",
+          "data": {
+            "nodes": [
+              "State the claim",
+              "Announce the strategy",
+              "Assume and unpack definitions",
+              "Justify each step",
+              "Repack definitions",
+              "Conclude the claim"
+            ],
+            "edges": [
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                2
+              ],
+              [
+                2,
+                3
+              ],
+              [
+                3,
+                4
+              ],
+              [
+                4,
+                5
+              ]
+            ]
+          }
+        },
+        {
+          "type": "list",
+          "items": [
+            "Introduce every symbol at first use: Let n be an arbitrary integer, not a bare n appearing in a formula.",
+            "Use Let for naming objects, Suppose for assumptions, and Therefore or Hence for conclusions; the verbs carry logical meaning.",
+            "Replace pronouns with nouns when two objects could be meant: this number, that set, the function f.",
+            "One assertion per sentence in dense arguments; a sentence with three claims hides which one a justification supports.",
+            "End by restating what was proved, especially after cases or two directions, so the reader sees the claim discharged."
+          ]
+        },
+        {
+          "type": "counterexample",
+          "title": "A correct idea, an unreadable proof",
+          "text": "Consider this attempt: It is even because if it were odd its square would be odd too since odd times odd, contradiction. The idea is the contrapositive argument above, but the writing leaves the reader to supply the subject of it, the reason odd times odd is odd, and which statement the contradiction refutes. In grading and in research, the burden of clarity is on the writer. Expanding each compressed step until a skeptical reader needs no guesswork is the difference between a sketch and a proof.",
+          "sourceRefs": [
+            {
+              "synthesis": "original compressed-proof critique"
+            }
+          ]
+        },
+        {
+          "type": "warning",
+          "title": "Common error: proof by example and circularity",
+          "text": "Checking $n=2,4,6$ does not prove a claim about all even $n$; examples illustrate and can refute, but a universal claim needs an argument about an arbitrary instance. Circularity is subtler: assuming a reformulation of the conclusion as if it were known. Defenses are bookkeeping: write the goal explicitly, and check that no step uses the goal or an unproved equivalent of it."
+        },
+        {
+          "type": "para",
+          "text": "Revision is where writing quality is actually produced. A practical pass: read only the first sentence of each paragraph and check the skeleton makes sense; then read for undefined symbols; then check each therefore by asking what licenses it; finally check the last sentence proves the stated claim, not a nearby one. Reading aloud catches missing words and ambiguous pronouns that silent reading repairs automatically. These passes are cheap and catch most faults before a reader does.",
+          "sourceRefs": [
+            {
+              "source": "sundstrom-mathematical-reasoning",
+              "locator": "Appendix A"
+            },
+            {
+              "synthesis": "revision checklist, original synthesis"
+            }
+          ]
+        },
+        {
+          "type": "code",
+          "language": "python",
+          "code": "import re\n\ndef undefined_symbols(text, defined):\n    segments = re.findall(r'\\$([^$]*)\\$', text)\n    used = set(''.join(segments)) & set('abcdefghijklmnopqrstuvwxyz')\n    return sorted(used - set(defined))\n\nproof = 'Let $n$ be odd, so $n = 2k + 1$ and $n^2$ is odd.'\nprint(undefined_symbols(proof, ['n']))  # ['k'] flags the gap",
+          "caption": "A toy lint for proof drafts: symbols used in formulas but never introduced. Real checking is done by reading, but the habit of auditing symbols is the point."
+        }
+      ],
+      "cards": [
+        {
+          "front": "What two jobs does mathematical writing have?",
+          "back": "To be correct, and to make correctness checkable: the reader always knows the claim, the assumptions, the status of variables, and the license for each step.",
+          "sourceRefs": [
+            {
+              "source": "sundstrom-mathematical-reasoning",
+              "locator": "Appendix A"
+            }
+          ]
+        },
+        {
+          "front": "Why does quantifier order matter in a statement?",
+          "back": "For every x there is a y with y > x is true over the reals, while there is a y exceeding every x is false. Swapping quantifiers changes the claim.",
+          "sourceRefs": [
+            {
+              "source": "velleman-how-to-prove-it",
+              "locator": "ch. 2, §2.1"
+            }
+          ]
+        },
+        {
+          "front": "How is an if-and-only-if claim proved in writing?",
+          "back": "Split it into two labeled implications and prove each direction separately, announcing which assumption is in force in each part.",
+          "sourceRefs": [
+            {
+              "source": "hammack-book-of-proof",
+              "locator": "ch. 7, §7.1"
+            }
+          ]
+        },
+        {
+          "front": "What do Let, Suppose, and Therefore signal?",
+          "back": "Let names a new object, Suppose introduces an assumption, and Therefore marks a conclusion drawn from previous steps. The verbs carry logical status.",
+          "sourceRefs": [
+            {
+              "source": "sundstrom-mathematical-reasoning",
+              "locator": "Appendix A"
+            }
+          ]
+        },
+        {
+          "front": "Why is proof by example invalid for universal claims?",
+          "back": "Finitely many instances cannot cover infinitely many cases. Examples can refute a universal claim or illustrate a proof, but the proof must handle an arbitrary instance.",
+          "sourceRefs": [
+            {
+              "source": "hammack-book-of-proof",
+              "locator": "ch. 9, §9.1"
+            }
+          ]
+        },
+        {
+          "front": "What is circular reasoning in a proof?",
+          "back": "Assuming the conclusion, or an unproved equivalent of it, as a step. Writing the goal explicitly and auditing each step against it exposes circularity.",
+          "sourceRefs": [
+            {
+              "synthesis": "circularity diagnosis"
+            }
+          ]
+        },
+        {
+          "front": "Name three revision passes for a proof draft.",
+          "back": "Check the paragraph skeleton, audit undefined symbols, and verify each therefore has a license; then confirm the final sentence matches the stated claim.",
+          "sourceRefs": [
+            {
+              "synthesis": "revision checklist"
+            }
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Which statement is precise and true over the real numbers?",
+          "options": [
+            "For every real x greater than 1, x squared exceeds x",
+            "Squaring a number always makes the number bigger",
+            "Large numbers grow when squared, unlike small ones",
+            "Numbers essentially increase under squaring in general"
+          ],
+          "answer": 0,
+          "explanation": "Only the first option names its objects, hypothesis, and conclusion exactly, and it is true since x squared minus x equals x(x-1), positive for x > 1. The second option is a false slogan, since squaring shrinks numbers between 0 and 1.",
+          "sourceRefs": [
+            {
+              "synthesis": "statement precision example"
+            }
+          ]
+        },
+        {
+          "q": "In a proof, the sentence Suppose n is odd signals that:",
+          "options": [
+            "n has been proved odd in an earlier part of the proof",
+            "the conclusion of the proof is that n must be odd",
+            "n is a specific odd number chosen for an example",
+            "oddness of n is an assumption now in force"
+          ],
+          "answer": 3,
+          "explanation": "Suppose introduces an assumption whose consequences are being explored, as in a contrapositive or contradiction argument.",
+          "sourceRefs": [
+            {
+              "source": "sundstrom-mathematical-reasoning",
+              "locator": "Appendix A"
+            }
+          ]
+        },
+        {
+          "q": "A proof of P if and only if Q is incomplete when it:",
+          "options": [
+            "labels the two directions and proves each one separately",
+            "announces the split before proving either of the directions",
+            "proves P implies Q and then restates it in other words",
+            "ends by restating the equivalence that was just established"
+          ],
+          "answer": 2,
+          "explanation": "Restating one direction does not prove the other. Both implications must be established, and labeling them prevents this fault.",
+          "sourceRefs": [
+            {
+              "source": "hammack-book-of-proof",
+              "locator": "ch. 7, §7.1"
+            }
+          ]
+        },
+        {
+          "q": "Which opening best sets up a direct proof of a claim about all even integers?",
+          "options": [
+            "Check n = 2, 4, 6; the pattern is clear from these cases",
+            "Suppose the claim fails for some even integer n, and derive a contradiction",
+            "Even integers are exactly the ones divisible by two, obviously",
+            "Let n be an arbitrary even integer, so n = 2k for some integer k"
+          ],
+          "answer": 3,
+          "explanation": "An arbitrary instance with the definition unpacked is the standard opening for a direct proof of a universal claim. Assuming failure for some even integer is a legitimate opening too, but for a proof by contradiction, not a direct proof; nonexhaustive examples prove nothing universal.",
+          "sourceRefs": [
+            {
+              "source": "hammack-book-of-proof",
+              "locator": "ch. 4, §4.3"
+            }
+          ]
+        },
+        {
+          "q": "The main writing fault in: It is even because odd squared is odd, is:",
+          "options": [
+            "the underlying mathematical idea is actually false",
+            "the proof uses the contrapositive instead of direct proof",
+            "the subject and justifications are left for the reader",
+            "the statement being proved is not a universal claim"
+          ],
+          "answer": 2,
+          "explanation": "The idea is sound but compressed past readability: pronouns lack antecedents and key steps lack justification. Clarity is the writer's burden.",
+          "sourceRefs": [
+            {
+              "synthesis": "compressed-proof critique"
+            }
+          ]
+        },
+        {
+          "q": "Reading only the first sentence of each paragraph checks:",
+          "options": [
+            "whether the argument skeleton is coherent on its own",
+            "whether every symbol was introduced before its first use",
+            "whether each algebraic manipulation is arithmetically right",
+            "whether the final sentence restates the original claim"
+          ],
+          "answer": 0,
+          "explanation": "Topic sentences should trace the logical skeleton. Symbol audits and step licenses are separate revision passes.",
+          "sourceRefs": [
+            {
+              "synthesis": "revision checklist"
+            }
+          ]
+        },
+        {
+          "q": "Which sentence introduces notation correctly?",
+          "options": [
+            "Then f(x) = x squared, where f was the function from before",
+            "Let f be the function from R to R defined by f(x) = x squared",
+            "The function, call it whatever, squares its input value",
+            "Squaring gives f, which we use in the next line of proof"
+          ],
+          "answer": 1,
+          "explanation": "The correct version names the function, its domain and codomain, and its rule before any use. The others use or gesture at undefined notation.",
+          "sourceRefs": [
+            {
+              "source": "sundstrom-mathematical-reasoning",
+              "locator": "Appendix A"
+            }
+          ]
+        }
+      ],
+      "practice": [
+        {
+          "kind": "proof",
+          "prompt": "Rewrite the vague claim Products of large numbers are large into two precise true statements with explicit hypotheses, and prove one of them. Explain what was ambiguous in the original.",
+          "rubric": [
+            "Identifies ambiguity: which numbers, and large compared to what",
+            "States precise claims with quantifiers and hypotheses",
+            "Proves the chosen claim for an arbitrary instance",
+            "Uses definitions or algebra with each step justified"
+          ],
+          "solution": "The original is ambiguous about the domain (integers? reals?), the threshold for large, and the comparison (large relative to the factors, or exceeding any bound named in advance?). Precise versions: (1) For all reals $a,b>1$, $ab>a$ and $ab>b$: the product exceeds each factor. (2) For every real $M$ there is a real $N$ such that for all reals $a,b>N$, $ab>M$: products of sufficiently large numbers exceed any bound named in advance. Proof of (1): since $b>1$ and $a>0$, multiplying $b>1$ by $a$ gives $ab>a$; symmetrically $ab>b$. The hypotheses do the work that the word large was hiding.",
+          "sourceRefs": [
+            {
+              "synthesis": "original statement-repair exercise"
+            }
+          ]
+        },
+        {
+          "kind": "proof",
+          "prompt": "Critique and rewrite this proof. Claim: the sum of two odd integers is even. Attempt: Odd plus odd is even because examples like $3+5=8$ and $7+9=16$ show the pattern, and in general the extra ones cancel. Produce a correct proof and name the faults in the attempt.",
+          "rubric": [
+            "Names proof by example as a fault",
+            "Names the unexplained phrase about extra ones as a gap",
+            "Rewrites using the definition of odd with arbitrary integers",
+            "Concludes by matching the definition of even"
+          ],
+          "solution": "Faults: two examples cannot prove a claim about all odd integers, and the extra ones cancel is a gesture, not a justification. Correct proof: let $m$ and $n$ be arbitrary odd integers. By definition $m=2a+1$ and $n=2b+1$ for integers $a,b$. Then $m+n=2a+2b+2=2(a+b+1)$, which is twice the integer $a+b+1$, so $m+n$ is even by definition. Since $m$ and $n$ were arbitrary, the claim holds for all odd integers.",
+          "sourceRefs": [
+            {
+              "source": "hammack-book-of-proof",
+              "locator": "ch. 4, §4.3"
+            }
+          ]
+        },
+        {
+          "kind": "proof",
+          "prompt": "Write a complete proof, with signposts, that an integer $n$ is even if and only if $n+1$ is odd. Label both directions and state where definitions are unpacked and repacked.",
+          "rubric": [
+            "Splits the equivalence into two labeled directions",
+            "Unpacks even and odd definitions in each direction",
+            "Repacks the target definition to conclude each direction",
+            "Ends by restating the equivalence proved"
+          ],
+          "solution": "Forward direction: suppose $n$ is even. Unpacking the definition, $n=2k$ for an integer $k$. Then $n+1=2k+1$, which matches the definition of odd, so $n+1$ is odd. Reverse direction: suppose $n+1$ is odd. Unpacking, $n+1=2k+1$ for an integer $k$, so $n=2k$, which matches the definition of even. Both directions hold, therefore $n$ is even if and only if $n+1$ is odd.",
+          "sourceRefs": [
+            {
+              "source": "hammack-book-of-proof",
+              "locator": "ch. 7, §7.1"
+            }
+          ]
+        }
+      ],
+      "codeNote": "A small Python lint illustrates auditing a draft for unintroduced symbols; the unit's core work is prose revision, with code as a checking aid only.",
+      "lecture": {
+        "shortOutline": [
+          "Correct and checkable",
+          "Precise statements",
+          "Anatomy of a proof",
+          "Signposts and notation",
+          "Faults: examples and circularity",
+          "Revision passes"
+        ],
+        "deepOutline": [
+          "Writing as part of correctness",
+          "Quantifier order changes meaning",
+          "Hypotheses, conclusion, domain",
+          "If and only if: two directions",
+          "Repairing a vague claim",
+          "A signposted proof dissected",
+          "Let, suppose, therefore",
+          "Pronouns and ambiguous reference",
+          "Proof by example",
+          "Circular reasoning",
+          "Compressed versus complete proofs",
+          "Revision: skeleton, symbols, licenses",
+          "Writing for a skeptical reader"
+        ]
+      }
+    },
+    {
+      "id": "counterexamples-and-sharpness",
+      "title": "Counterexamples & sharpness",
+      "minutes": 150,
+      "accelerated": false,
+      "prereqs": [
+        "logic-and-quantifiers",
+        "mathematical-writing"
+      ],
+      "entry": "A single well-chosen example can destroy a claim that survived a thousand confirming cases. Finding such counterexamples is a skill: test the smallest cases, the boundary cases, and the degenerate cases where objects collapse or coincide. The companion skill is sharpness: when a bound or hypothesis cannot be improved, an extremal example proves it. Together they tell you not only whether a statement is true, but exactly where its truth ends. That boundary knowledge is what separates using a theorem safely from applying it one step beyond its validity, in mathematics and in engineering alike.",
+      "objectives": [
+        "Refute a universal claim with one verified counterexample, and recognize claims that need more",
+        "Search systematically for counterexamples using small, boundary, and degenerate cases",
+        "Prove a bound is sharp by showing no better constant works, certified by a nonzero equality case or by a ratio approaching the proposed best constant",
+        "Show a hypothesis is necessary by dropping it and producing a failure",
+        "Negate quantified statements correctly to identify what a counterexample must look like"
+      ],
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "One example can end an argument"
+        },
+        {
+          "type": "para",
+          "text": "A universal claim, for every $x$ in some class, $P(x)$ holds, is refuted by a single object in the class for which $P$ fails: a counterexample. No amount of confirming instances outweighs one verified failure. The dual task, refuting an existence claim, is harder: there exists $x$ with $P(x)$ is refuted only by showing every candidate fails. Knowing which task you face starts with negating the claim correctly.",
+          "sourceRefs": [
+            {
+              "source": "hammack-book-of-proof",
+              "locator": "ch. 9, §9.1"
+            },
+            {
+              "source": "velleman-how-to-prove-it",
+              "locator": "ch. 3, §3.3"
+            }
+          ]
+        },
+        {
+          "type": "definition",
+          "title": "Counterexample and sharpness",
+          "text": "A counterexample to a claim is an instance satisfying the claim's hypotheses but not its conclusion. A bound is sharp (best possible) when no better bound of the same form works for all instances: for an upper bound no smaller constant works, and for a lower bound no larger constant works. For a bound of the form $|f|\\le C|g|$, sharpness of the constant $C$ is certified by an instance where equality holds with both sides nonzero, or by instances with $|g|$ nonzero along which the ratio $|f|/|g|$ approaches $C$. Equality alone does not certify sharpness: with $h(x)=x/(1+|x|)$, the bound $|h(x)|\\le2|x|$ has equality at $x=0$, yet the constant $2$ is not best possible, since for $x\\ne0$ the ratio $|h(x)|/|x|=1/(1+|x|)$ approaches $1$, not $2$, as $x$ approaches $0$, and indeed $|h(x)|\\le|x|$ holds with constant $1$ best possible. A hypothesis is necessary (cannot be dropped) if the statement becomes false without it, witnessed by a counterexample satisfying the remaining hypotheses.",
+          "sourceRefs": [
+            {
+              "source": "hammack-book-of-proof",
+              "locator": "ch. 9, §9.1"
+            },
+            {
+              "synthesis": "sharpness and necessity definitions, original exposition"
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "title": "A prime-generating polynomial that fails",
+          "text": "The polynomial $f(n)=n^2+n+41$ takes prime values for $n=0,1,\\ldots,39$, which invites the conjecture that it always does. But $f(40)=1600+40+41=1681=41^2$, which is composite. One evaluation refutes the universal claim, and the failure is no accident: $f(40)=40\\cdot41+41=41(40+1)$. Long runs of confirming cases are evidence, never proof, and structured search beats random testing: here the constant term $41$ hints where to look.",
+          "sourceRefs": [
+            {
+              "source": "mit-6042j",
+              "locator": "notes §1.1 (Proposition 1.1.3)"
+            },
+            {
+              "synthesis": "Euler prime polynomial counterexample, original exposition"
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "title": "Injective need not mean surjective",
+          "text": "Claim: every injective function $f:\\mathbb{R}\\to\\mathbb{R}$ is surjective. This holds for functions from a finite set to itself, which makes it plausible. It fails in general: $f(x)=e^x$ is injective, since $e^a=e^b$ implies $a=b$, but never takes the value $-1$ or $0$, so it is not surjective. The counterexample also teaches where the claim's truth ends: finiteness was the hidden load-bearing hypothesis.",
+          "sourceRefs": [
+            {
+              "synthesis": "exponential counterexample, original exposition"
+            }
+          ]
+        },
+        {
+          "type": "theorem",
+          "title": "AM-GM is sharp, with equality exactly at a = b",
+          "text": "For nonnegative reals $a,b$, $\\frac{a+b}{2}\\ge\\sqrt{ab}$, and the constant implicit in this bound cannot be improved: equality holds when $a=b$, so no stronger inequality of the same form holds for all $a,b$.",
+          "proof": "The inequality rearranges to $\\frac{1}{2}(a+b-2\\sqrt{ab})=\\frac{1}{2}(\\sqrt{a}-\\sqrt{b})^2\\ge0$, since a square is nonnegative. Equality holds exactly when $\\sqrt{a}=\\sqrt{b}$, that is $a=b$. Because equality is attained, for instance at $a=b=1$, any claimed improvement such as $\\frac{a+b}{2}\\ge c\\sqrt{ab}$ with $c>1$ fails at that instance. The attaining example is the sharpness certificate.",
+          "sourceRefs": [
+            {
+              "synthesis": "AM-GM for two variables with equality case"
+            }
+          ]
+        },
+        {
+          "type": "diagram",
+          "kind": "plot",
+          "caption": "The AM-GM gap for b = 1: (x+1)/2 - sqrt(x), which touches zero exactly at x = 1, certifying sharpness.",
+          "data": {
+            "fn": "(x+1)/2-sqrt(x)",
+            "xMin": 0,
+            "xMax": 4
+          }
+        },
+        {
+          "type": "list",
+          "items": [
+            "Small cases first: test the claim on the smallest objects in the class, where structure is visible.",
+            "Boundary cases: equality cases, endpoints, zero, empty, and degenerate configurations where points coincide.",
+            "Extreme cases: very large, very asymmetric, or nearly degenerate instances stress inequalities hardest.",
+            "Drop one hypothesis at a time: a failure shows that hypothesis was necessary; survival suggests a stronger theorem.",
+            "Negate first: write exactly what a counterexample must satisfy before searching for one."
+          ]
+        },
+        {
+          "type": "counterexample",
+          "title": "Differentiable does not imply a continuous derivative",
+          "text": "Optional calculus illustration, which can be skipped until derivatives are familiar; it assumes the standard differentiation rules (product and chain rules, derivative of sine) and boundedness of sine to evaluate $f'(0)$. Claim: if $f$ is differentiable everywhere, then $f'$ is continuous. The function $f(x)=x^2\\sin(1/x)$ for $x\\ne0$, with $f(0)=0$, refutes it. It is differentiable everywhere, with $f'(0)=0$, but for $x\\ne0$, $f'(x)=2x\\sin(1/x)-\\cos(1/x)$, and the cosine term oscillates between $-1$ and $1$ near $0$, so $f'$ has no limit at $0$ and is discontinuous there. The example is a standard boundary marker: differentiability controls $f$, not the regularity of $f'$.",
+          "sourceRefs": [
+            {
+              "synthesis": "standard differentiable-with-discontinuous-derivative example; assumes standard differentiation rules and boundedness of sine, as flagged in the text"
+            }
+          ]
+        },
+        {
+          "type": "theorem",
+          "title": "Sharpness without attainment: the sine bound",
+          "text": "For all real $x$, $|\\sin x|\\le|x|$, and the constant $1$ is best possible even though equality for nonzero $x$ never occurs.",
+          "proof": "Using calculus, which is optional here since the inequality may be taken as known until derivatives are familiar — the assumed external facts are the derivatives of sine and cosine and the limit $|\\sin x|/|x|\\to1$ as $x\\to0$: for $x\\ge0$, the function $x-\\sin x$ has derivative $1-\\cos x\\ge0$ and value $0$ at $0$, so $\\sin x\\le x$; also $x+\\sin x$ has derivative $1+\\cos x\\ge0$ and value $0$ at $0$, so $-x\\le\\sin x$. Together these give $|\\sin x|\\le x$ for $x\\ge0$, and the case $x<0$ follows by oddness of sine. The inequality is strict for nonzero $x$: for $x>0$, $x-\\sin x$ is strictly increasing on $[0,\\min(x,2\\pi)]$ because its derivative $1-\\cos t$ is positive on $(0,2\\pi)$, and nondecreasing thereafter, so $x-\\sin x>0$; similarly $x+\\sin x$ is strictly increasing on $[0,\\min(x,\\pi)]$ because its derivative $1+\\cos t$ is positive on $(0,\\pi)$, and nondecreasing thereafter, so $-x<\\sin x$. Hence $|\\sin x|<|x|$ for $x\\ne0$, and equality holds only at $x=0$. For sharpness, $|\\sin x|/|x|\\to1$ as $x\\to0$, so for any constant $c<1$ there are small nonzero $x$ with $|\\sin x|>c|x|$. No attaining instance is needed: a sequence of near-equality cases approaching the boundary certifies that the constant cannot be reduced. Sharpness is about the best constant, not about attainment; equality at $x=0$ alone would certify nothing, as the weaker bound $|\\sin x|\\le2|x|$ shows.",
+          "sourceRefs": [
+            {
+              "synthesis": "sine bound and asymptotic sharpness; assumes derivatives of sine and cosine and the limit |sin x|/|x| -> 1 as x -> 0, as flagged in the proof"
+            }
+          ]
+        },
+        {
+          "type": "warning",
+          "title": "Common error: a near-miss is not a counterexample",
+          "text": "A counterexample must satisfy every hypothesis exactly and fail the conclusion exactly. An instance that almost satisfies a hypothesis, or fails the conclusion only approximately, refutes nothing. Verify the candidate against the statement as written, including domain restrictions and quantifier order; many alleged counterexamples refute a nearby claim the author never made."
+        },
+        {
+          "type": "code",
+          "language": "python",
+          "code": "def is_prime(n):\n    if n < 2:\n        return False\n    d = 2\n    while d * d <= n:\n        if n % d == 0:\n            return False\n        d += 1\n    return True\n\nf = lambda n: n * n + n + 41\nbad = [n for n in range(200) if not is_prime(f(n))]\nprint(bad[:5])       # [40, 41, 44, 49, 56]\nprint(f(40), 41**2)  # 1681 1681",
+          "caption": "Computer search finds the first failure of the prime polynomial. Search is a discovery tool; the counterexample itself is verified by the single exact computation f(40) = 41 squared."
+        }
+      ],
+      "cards": [
+        {
+          "front": "What refutes a universal claim?",
+          "back": "One verified counterexample: an instance meeting all hypotheses but failing the conclusion. Confirming instances, however many, do not outweigh it.",
+          "sourceRefs": [
+            {
+              "source": "hammack-book-of-proof",
+              "locator": "ch. 9, §9.1"
+            }
+          ]
+        },
+        {
+          "front": "Why is refuting an existence claim harder?",
+          "back": "There exists x with P(x) fails only if every candidate fails P, which usually requires a general proof rather than one example.",
+          "sourceRefs": [
+            {
+              "source": "velleman-how-to-prove-it",
+              "locator": "ch. 3, §3.3"
+            }
+          ]
+        },
+        {
+          "front": "What does it mean for a bound to be sharp?",
+          "back": "No better bound of the same form works for all instances: no smaller constant for an upper bound, no larger constant for a lower bound. It is certified by equality at an instance where both sides are nonzero, or by a ratio approaching the constant; equality at a trivial instance such as $x=0$ in $|x/(1+|x|)|\\le2|x|$ certifies nothing, since the ratio there approaches $1$, not $2$.",
+          "sourceRefs": [
+            {
+              "synthesis": "sharpness definition"
+            }
+          ]
+        },
+        {
+          "front": "How do you show a hypothesis is necessary?",
+          "back": "Drop it and exhibit a counterexample satisfying the remaining hypotheses but not the conclusion.",
+          "sourceRefs": [
+            {
+              "synthesis": "necessity of hypotheses"
+            }
+          ]
+        },
+        {
+          "front": "Where does $n^2+n+41$ first fail to be prime?",
+          "back": "At $n=40$: $f(40)=1681=41^2$. The constant term hints at the failure point, since $f(40)=40\\cdot41+41$.",
+          "sourceRefs": [
+            {
+              "synthesis": "Euler polynomial counterexample"
+            }
+          ]
+        },
+        {
+          "front": "Give an injective function R to R that is not surjective.",
+          "back": "The exponential function: e to the x is injective but never takes nonpositive values, so it is not surjective. Finiteness is the missing hypothesis.",
+          "sourceRefs": [
+            {
+              "synthesis": "exponential counterexample"
+            }
+          ]
+        },
+        {
+          "front": "Why is the constant in $|x/(1+|x|)|\\le|x|$ best possible?",
+          "back": "Because for $x\\ne0$ the ratio $|x/(1+|x|)|/|x|=1/(1+|x|)$ approaches $1$ as $x$ approaches $0$, any smaller constant fails for sufficiently small nonzero $x$, even though equality holds only at $x=0$.",
+          "sourceRefs": [
+            {
+              "synthesis": "asymptotic sharpness"
+            }
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Which single fact refutes: every prime number is odd?",
+          "options": [
+            "The number 2 is prime and is not an odd number",
+            "The number 9 is odd but is not a prime number",
+            "There are infinitely many odd numbers that are prime",
+            "The number 1 is neither prime nor an even number"
+          ],
+          "answer": 0,
+          "explanation": "2 meets the hypothesis (prime) and fails the conclusion (odd). The other facts concern numbers outside the hypothesis or confirm instances.",
+          "sourceRefs": [
+            {
+              "source": "hammack-book-of-proof",
+              "locator": "ch. 9, §9.1"
+            }
+          ]
+        },
+        {
+          "q": "To refute: there exists a real x with x squared equal to -1, one must:",
+          "options": [
+            "exhibit one real number whose square is not equal to -1",
+            "show every real number has nonnegative square, hence none works",
+            "check the integers from -10 to 10 and find no solution there",
+            "note that -1 is negative while squares of integers are positive"
+          ],
+          "answer": 1,
+          "explanation": "An existence claim is refuted by proving all candidates fail. One non-example, or finitely many checks, leaves other candidates open.",
+          "sourceRefs": [
+            {
+              "source": "velleman-how-to-prove-it",
+              "locator": "ch. 3, §3.3"
+            }
+          ]
+        },
+        {
+          "q": "The bound $\\frac{a+b}{2}\\ge\\sqrt{ab}$ for $a,b\\ge0$ is sharp because:",
+          "options": [
+            "the inequality is strict whenever a and b are both positive",
+            "the square root function is concave on the nonnegative reals",
+            "both sides grow without bound as a and b increase together",
+            "equality at $a=b=1$ blocks any stronger constant"
+          ],
+          "answer": 3,
+          "explanation": "At $a=b=1$ both sides equal $1$, a nonzero value, so any claimed improvement of the constant would fail at that instance. Equality at a trivial instance alone would not certify sharpness.",
+          "sourceRefs": [
+            {
+              "synthesis": "AM-GM sharpness"
+            }
+          ]
+        },
+        {
+          "q": "A good first place to hunt for counterexamples is:",
+          "options": [
+            "random large instances, since small ones are usually special",
+            "instances already known to satisfy the conclusion of the claim",
+            "boundary and degenerate cases, where hypotheses are tightest",
+            "cases where the hypotheses fail, to see how the claim breaks"
+          ],
+          "answer": 2,
+          "explanation": "Boundary, degenerate, and extreme cases stress a claim hardest. Instances violating hypotheses cannot be counterexamples at all.",
+          "sourceRefs": [
+            {
+              "synthesis": "counterexample search strategy"
+            }
+          ]
+        },
+        {
+          "q": "Can finiteness be dropped from the claim that injective self-maps are surjective?",
+          "options": [
+            "Yes, since the claim holds for all sets whatsoever",
+            "Yes, since the identity map on $\\mathbb{R}$ is bijective",
+            "No: the exponential map on $\\mathbb{R}$ is injective, not surjective",
+            "No, since injectivity already implies surjectivity for every self-map in general"
+          ],
+          "answer": 2,
+          "explanation": "The exponential map is injective but not surjective on $\\mathbb{R}$, so the claim fails without finiteness: the hypothesis cannot be dropped from the general claim, even though particular infinite self-maps such as the identity are bijective.",
+          "sourceRefs": [
+            {
+              "synthesis": "necessity via exponential"
+            }
+          ]
+        },
+        {
+          "q": "An alleged counterexample fails to refute a claim when it:",
+          "options": [
+            "satisfies all hypotheses and also satisfies the conclusion",
+            "satisfies the hypotheses exactly but not the conclusion",
+            "is verified by an exact computation rather than numerically",
+            "was found by computer search over a finite range of cases"
+          ],
+          "answer": 0,
+          "explanation": "If the conclusion also holds, the instance confirms rather than refutes. Exact verification, however found, is what counts.",
+          "sourceRefs": [
+            {
+              "source": "hammack-book-of-proof",
+              "locator": "ch. 9, §9.1"
+            }
+          ]
+        },
+        {
+          "q": "Sharpness of $|x/(1+|x|)|\\le|x|$ is certified by:",
+          "options": [
+            "equality holding at every sufficiently small nonzero x",
+            "the ratio $1/(1+|x|)$ approaching $1$ as $x$ tends to $0$",
+            "the denominator $1+|x|$ being at least $1$ for every real $x$",
+            "the function $x/(1+|x|)$ being odd and bounded on the reals"
+          ],
+          "answer": 1,
+          "explanation": "For nonzero x the ratio of the two sides is 1/(1+|x|), which approaches 1 near 0, so any smaller constant fails there. Equality at nonzero x never occurs, so attainment is not the mechanism; the denominator bound alone proves the inequality but not sharpness.",
+          "sourceRefs": [
+            {
+              "synthesis": "asymptotic sharpness"
+            }
+          ]
+        }
+      ],
+      "practice": [
+        {
+          "kind": "proof",
+          "prompt": "Disprove the claim: for every real $x$, $x^2>x$. Then state and prove the corrected claim for $x>1$, and identify exactly the set of reals where $x^2>x$ holds.",
+          "rubric": [
+            "Gives one explicit counterexample with verification",
+            "Proves the corrected claim for arbitrary x > 1",
+            "Determines the exact solution set, including boundary points",
+            "Distinguishes refuting the claim from repairing it"
+          ],
+          "solution": "The claim is false: at $x=\\frac{1}{2}$, $x^2=\\frac{1}{4}<\\frac{1}{2}=x$. Corrected claim: if $x>1$ then $x^2>x$, since $x^2-x=x(x-1)$ is a product of positive numbers. In full, $x^2>x$ exactly when $x(x-1)>0$, which holds for $x<0$ or $x>1$; equality holds at $x=0$ and $x=1$, and the reverse inequality holds for $0<x<1$. The counterexample at $x=\\frac{1}{2}$ lies strictly inside the failure interval $(0,1)$; the boundary points $0$ and $1$, where equality holds, come from the factorization, which maps the whole truth set.",
+          "sourceRefs": [
+            {
+              "synthesis": "original disprove-and-repair exercise"
+            }
+          ]
+        },
+        {
+          "kind": "proof",
+          "prompt": "Prove that for nonnegative $a,b$, $(a+b)^2\\le2(a^2+b^2)$, and prove the constant $2$ is best possible. Then show the hypothesis that $a,b$ are nonnegative is in fact unnecessary.",
+          "rubric": [
+            "Proves the inequality by rearranging to a square or equivalent",
+            "Certifies sharpness with a nonzero equality instance (such as $a=b=1$), not merely the trivial case $a=b=0$",
+            "Tests dropping nonnegativity rather than assuming it is needed",
+            "States clearly which hypotheses are necessary and which are not"
+          ],
+          "solution": "Compute $2(a^2+b^2)-(a+b)^2=a^2-2ab+b^2=(a-b)^2\\ge0$, which proves the inequality. Equality holds when $a=b$, for instance $a=b=1$ gives $4=4$, so any constant smaller than $2$ fails at that instance: $2$ is best possible. The proof never used nonnegativity, only that a square is nonnegative, so the inequality holds for all reals $a,b$; that hypothesis was unnecessary, unlike the constant, which is sharp.",
+          "sourceRefs": [
+            {
+              "synthesis": "original sharpness exercise"
+            }
+          ]
+        },
+        {
+          "kind": "code",
+          "prompt": "Write Python to search for a counterexample to the claim: for every prime $p$, $2^p-1$ is prime, searching primes $p$ up to $100$. Report the first counterexample and verify it exactly, and explain what the search does and does not prove about other claims of the same shape.",
+          "rubric": [
+            "Code implements a correct primality test for the range searched and restricts to prime exponents $p$",
+            "Reports $p = 11$ as the first counterexample",
+            "Verifies $2^{11}-1 = 2047 = 23 \\times 89$ exactly",
+            "Explains that finding none in a range would not prove a universal claim"
+          ],
+          "solution": "```python\ndef is_prime(n):\n    if n < 2:\n        return False\n    d = 2\n    while d * d <= n:\n        if n % d == 0:\n            return False\n        d += 1\n    return True\n\nfirst = next(p for p in range(2, 101)\n             if is_prime(p) and not is_prime(2**p - 1))\nprint(first, 2**first - 1)  # 11 2047 = 23 * 89\n```\nThe earlier prime exponents work: $2^2-1=3$, $2^3-1=7$, $2^5-1=31$, and $2^7-1=127$ are prime, but $2^{11}-1=2047=23\\times89$ is composite. The search discovers the counterexample; the exact factorization is the proof of refutation. Had the search found nothing up to $100$, that would be evidence only: a universal claim over infinitely many primes is never proved by a finite search.",
+          "sourceRefs": [
+            {
+              "synthesis": "original search-for-counterexample exercise"
+            }
+          ]
+        }
+      ],
+      "codeNote": "Python search is used for discovering counterexamples; each reported counterexample is then verified by exact computation.",
+      "lecture": {
+        "shortOutline": [
+          "One failure beats many successes",
+          "Negate before searching",
+          "Where to hunt: boundaries",
+          "Sharp bounds and equality cases",
+          "Necessary hypotheses",
+          "Near-misses refute nothing"
+        ],
+        "deepOutline": [
+          "Universal versus existence claims",
+          "What a counterexample must satisfy",
+          "The prime polynomial that fails at 40",
+          "Injective but not surjective",
+          "Search strategy: small, boundary, degenerate",
+          "Dropping hypotheses one at a time",
+          "Sharpness defined",
+          "AM-GM and its equality case",
+          "Sharpness without attainment: sine",
+          "Differentiable with discontinuous derivative",
+          "Verifying candidates exactly",
+          "Computer search as discovery",
+          "Mapping where truth ends"
+        ]
+      }
+    },
+    {
+      "id": "formal-proof-and-lean",
+      "title": "Formal proof & Lean (capstone)",
+      "minutes": 210,
+      "accelerated": false,
+      "prereqs": [
+        "logic-and-quantifiers",
+        "axiomatic-method-and-structures",
+        "mathematical-writing"
+      ],
+      "entry": "Until now, the proofs in this section have been arguments a human reader checks line by line. A proof assistant such as Lean checks proofs by computer: you state a claim in a precise formal language, build a proof step by step, and a small trusted program called the kernel verifies that each step follows the rules. This capstone explains what formalization adds and what it does not. The computer guarantees the argument is valid, but you remain responsible for stating the claim you actually mean. Seeing a familiar proof become a formal object ties together logic, axioms, and writing.",
+      "objectives": [
+        "Explain the roles of formal statements, proof terms, tactics, elaboration, and the kernel",
+        "Read and write short Lean proofs using intro, exact, apply, constructor, obtain, and ring or omega where appropriate",
+        "Translate informal claims into formal statements, watching quantifiers, domains, and conventions",
+        "Identify formalization gaps: wrong statements that compile, placeholder proofs, and convention mismatches",
+        "Describe what kernel checking does and does not guarantee about a formalized result"
+      ],
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "Proofs a computer can check"
+        },
+        {
+          "type": "para",
+          "text": "A proof assistant is software for building and checking formal proofs. Lean is one such system, widely used for formalizing mathematics, with a large library called Mathlib. You write definitions and theorem statements in Lean's formal language, then supply proofs. Lean elaborates your input into fully explicit terms, and its kernel, a comparatively small checker, verifies that the proof term really has the claimed type. The snippets in this unit that use Mathlib notions and tactics such as Even, Odd, use, ring, and positivity assume the line import Mathlib at the top of the file. Trust concentrates in the kernel and in the statement you wrote, rather than in every step of a long human argument.",
+          "sourceRefs": [
+            {
+              "source": "theorem-proving-in-lean-4",
+              "locator": "ch. 1"
+            },
+            {
+              "synthesis": "proof assistants and Lean, original exposition"
+            }
+          ]
+        },
+        {
+          "type": "definition",
+          "title": "Propositions as types, proofs as terms",
+          "text": "In Lean's foundations, a proposition is a type, and a proof of it is a term (an element) of that type. An implication $P\\to Q$ is the type of functions turning proofs of $P$ into proofs of $Q$; a proof of a conjunction is a pair of proofs; a proof of a universal statement $\\forall x, P(x)$ is a function assigning to each $x$ a proof of $P(x)$. This correspondence, often called Curry-Howard, is why checking a proof reduces to type checking, a mechanical task a kernel can perform.",
+          "sourceRefs": [
+            {
+              "source": "theorem-proving-in-lean-4",
+              "locator": "ch. 3"
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "title": "A first Lean proof",
+          "text": "The theorem that addition of natural numbers commutes can be proved by citing a library lemma or by automation. In Lean syntax: theorem add_comm_example (a b : Nat) : a + b = b + a := by omega. Here Nat is the type of natural numbers including $0$, the colon introduces the claim, and the tactic omega discharges linear arithmetic goals over integers and naturals. The same proof as a term is Nat.add_comm a b. This snippet needs no Mathlib import; later snippets using Even, Odd, use, ring, or positivity do, as noted above. Tactics are instructions for building a proof term; the kernel checks the resulting term, not the tactic script.",
+          "sourceRefs": [
+            {
+              "source": "theorem-proving-in-lean-4",
+              "locator": "ch. 5"
+            },
+            {
+              "synthesis": "introductory Lean example, original code"
+            }
+          ]
+        },
+        {
+          "type": "code",
+          "language": "lean",
+          "code": "import Mathlib\n\ntheorem add_comm_example (a b : Nat) : a + b = b + a := by\n  omega\n\ntheorem and_swap {P Q : Prop} (h : P ∧ Q) : Q ∧ P := by\n  constructor\n  · exact h.2\n  · exact h.1\n\ntheorem forall_at_three {P : Nat → Prop} (h : ∀ n, P n) : P 3 := by\n  exact h 3\n\ntheorem imp_trans {P Q R : Prop} (h1 : P → Q) (h2 : Q → R) :\n    P → R := by\n  intro hp\n  apply h2\n  apply h1\n  exact hp",
+          "caption": "Four small Lean proofs, in a file beginning with import Mathlib: arithmetic by omega, conjunction swap by constructor and projections, universal instantiation by applying the hypothesis, and implication transitivity by intro (assume the hypothesis) and apply (reduce the goal to a lemma's premise). Each tactic block builds a proof term for the kernel to check."
+        },
+        {
+          "type": "example",
+          "title": "Formalizing the converse: even numbers have even squares",
+          "text": "Earlier in this section we proved in prose, via the contrapositive, that for an integer $n$, if $n^2$ is even then $n$ is even. The formal version below differs from that statement in two ways, not one: it proves the converse direction, if $n$ is even then $n^2$ is even, and it restricts the domain from integers to natural numbers (`Nat`). It is proved directly; keeping both the direction and the domain distinct is exactly the statement-fidelity discipline of this unit. Assuming import Mathlib at the top of the file: theorem even_sq {n : Nat} (h : Even n) : Even (n ^ 2) := by obtain ⟨k, hk⟩ := h; use 2 * k ^ 2; rw [hk]; ring. The obtain tactic unpacks the definition of Even, giving $n=k+k$; use supplies the witness for the existential goal; rw rewrites with the hypothesis; ring closes the resulting algebra identity. Each prose move in this converse proof, unpack, witness, compute, has a tactic counterpart; it does not formalize the earlier contrapositive argument, and the distinction is the point.",
+          "sourceRefs": [
+            {
+              "source": "theorem-proving-in-lean-4",
+              "locator": "ch. 4-5"
+            },
+            {
+              "synthesis": "formalizing the even-square converse (obtain is a core Lean tactic, use is a Mathlib tactic), original code"
+            }
+          ]
+        },
+        {
+          "type": "theorem",
+          "title": "What kernel checking guarantees",
+          "text": "If Lean's kernel accepts a proof term as having type $P$, then $P$ is derivable from Lean's axioms and the definitions in scope, assuming the kernel implementation is correct. It does not by itself guarantee that $P$ expresses the informal claim you intended.",
+          "proof": "Kernel checking is type checking against the formal rules: acceptance means the term is a valid derivation in the formal system, relative to its axioms, whose standard instances in Lean are propositional extensionality (propext), Classical.choice, and Quot.sound, the soundness of quotients. The gap between $P$ and your intended claim is not a formal object the kernel can inspect; it is bridged only by human reading of the statement, definitions, and conventions. Formalization therefore splits trust: validity is mechanized, fidelity of the statement remains a human responsibility.",
+          "sourceRefs": [
+            {
+              "source": "theorem-proving-in-lean-4",
+              "locator": "ch. 12"
+            },
+            {
+              "synthesis": "scope of kernel checking, original exposition"
+            }
+          ]
+        },
+        {
+          "type": "diagram",
+          "kind": "flow",
+          "caption": "From informal claim to checked proof, with the human responsibility at the statement step.",
+          "data": {
+            "nodes": [
+              "Informal claim",
+              "Formal statement (human-checked)",
+              "Tactic proof script",
+              "Elaborated proof term",
+              "Kernel type check",
+              "Accepted theorem"
+            ],
+            "edges": [
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                2
+              ],
+              [
+                2,
+                3
+              ],
+              [
+                3,
+                4
+              ],
+              [
+                4,
+                5
+              ]
+            ]
+          }
+        },
+        {
+          "type": "counterexample",
+          "title": "Compiles, but proves the wrong thing",
+          "text": "Suppose you intend: every even natural has an even square. Writing theorem wrong : ∃ n : Nat, Even n ∧ Even (n ^ 2) and proving it with $n=0$ compiles perfectly and proves almost nothing: an existential was formalized where a universal was intended. Convention mismatches are quieter: natural subtraction in Lean truncates, so $2-5=0$ in Nat, and division by zero is defined as $0$ by convention. A proof about Nat subtraction is not automatically a proof about integer subtraction. The kernel cannot catch any of these; only reading the statement can.",
+          "sourceRefs": [
+            {
+              "source": "theorem-proving-in-lean-4",
+              "locator": "ch. 4"
+            },
+            {
+              "synthesis": "formalization gap examples, original exposition; the Nat conventions stated are Lean core definitions — Nat subtraction truncates at zero and Nat division by zero is defined to be zero — not conventions of the quantifier chapter cited for the existential-versus-universal point"
+            }
+          ]
+        },
+        {
+          "type": "warning",
+          "title": "Common error: sorry and unchecked placeholders",
+          "text": "Lean's sorry tactic closes any goal by fiat, producing a proof that depends on a special placeholder axiom. Code containing sorry compiles with a warning and proves nothing until the placeholders are removed. Auditing a formalization includes checking that no sorry remains and inspecting which axioms the final theorem depends on, which Lean can report. Automation has the same moral: omega and ring are trustworthy because they produce proof terms the kernel checks, not because their output looks plausible."
+        },
+        {
+          "type": "list",
+          "items": [
+            "intro: assume a hypothesis or fix a variable, turning an implication or universal goal into its body.",
+            "exact: close the goal with a term whose type matches it exactly.",
+            "apply: reduce the goal to the premises of a lemma whose conclusion matches.",
+            "constructor: split a conjunction or similar goal into its components.",
+            "obtain: unpack an existential or conjunction hypothesis into named pieces.",
+            "use: supply a witness for an existential goal; ring and omega: close algebra and linear arithmetic goals."
+          ]
+        },
+        {
+          "type": "para",
+          "text": "Formalization pays off where human checking is weakest: very long arguments, case explosions, and results others will build on. It costs effort in translating statements and filling steps prose would skip. For this course the capstone lesson is structural: the logic of the first unit, the axioms of the ninth, and the writing discipline of the tenth are exactly the components a proof assistant mechanizes. A formal proof is mathematical writing with a kernel as its most literal reader.",
+          "sourceRefs": [
+            {
+              "source": "theorem-proving-in-lean-4",
+              "locator": "ch. 1"
+            },
+            {
+              "synthesis": "capstone synthesis, original exposition"
+            }
+          ]
+        }
+      ],
+      "cards": [
+        {
+          "front": "What does Lean's kernel do?",
+          "back": "It type-checks the fully elaborated proof term against the claimed proposition. Acceptance means the proof is a valid derivation from the axioms and definitions in scope.",
+          "sourceRefs": [
+            {
+              "source": "theorem-proving-in-lean-4",
+              "locator": "ch. 12"
+            }
+          ]
+        },
+        {
+          "front": "What is the Curry-Howard correspondence?",
+          "back": "Propositions are types and proofs are terms of those types: implication is function type, conjunction is pairs, universal quantification is dependent functions. Proof checking becomes type checking.",
+          "sourceRefs": [
+            {
+              "source": "theorem-proving-in-lean-4",
+              "locator": "ch. 3"
+            }
+          ]
+        },
+        {
+          "front": "Tactics versus proof terms: which does the kernel check?",
+          "back": "The kernel checks the proof term that tactics build. The tactic script itself is not trusted; omega and ring are safe because they emit checkable terms.",
+          "sourceRefs": [
+            {
+              "source": "theorem-proving-in-lean-4",
+              "locator": "ch. 5"
+            }
+          ]
+        },
+        {
+          "front": "What does sorry do, and why is it dangerous?",
+          "back": "It closes any goal by placeholder axiom, so the file compiles while proving nothing. Audits must confirm no sorry remains and inspect axiom dependencies.",
+          "sourceRefs": [
+            {
+              "source": "theorem-proving-in-lean-4",
+              "locator": "ch. 3, ch. 8"
+            }
+          ]
+        },
+        {
+          "front": "Name two formalization gaps the kernel cannot catch.",
+          "back": "A statement formalizing the wrong claim, such as existential for universal, and convention mismatches such as truncated natural subtraction or division by zero defined as zero.",
+          "sourceRefs": [
+            {
+              "synthesis": "formalization gaps"
+            }
+          ]
+        },
+        {
+          "front": "What do intro, obtain, and use do?",
+          "back": "intro assumes a hypothesis or fixes a variable; obtain unpacks an existential or conjunction hypothesis; use supplies a witness for an existential goal.",
+          "sourceRefs": [
+            {
+              "source": "theorem-proving-in-lean-4",
+              "locator": "ch. 5"
+            },
+            {
+              "synthesis": "obtain is a core Lean tactic and use is a Mathlib tactic; their descriptions here are original exposition"
+            }
+          ]
+        },
+        {
+          "front": "What remains a human responsibility after formalization?",
+          "back": "Fidelity of the formal statement to the intended claim: quantifiers, domains, definitions, and conventions must be read and checked by people.",
+          "sourceRefs": [
+            {
+              "synthesis": "statement fidelity"
+            }
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "q": "In Lean, a proof of an implication P to Q is, at kernel level:",
+          "options": [
+            "a list of tactics recorded from the proof script",
+            "a pair consisting of a proof of P and of Q",
+            "a decision procedure that tests P and then Q",
+            "a function turning proofs of P into proofs of Q"
+          ],
+          "answer": 3,
+          "explanation": "By Curry-Howard, implication is a function type. Pairs prove conjunctions, and tactic scripts are not what the kernel checks.",
+          "sourceRefs": [
+            {
+              "source": "theorem-proving-in-lean-4",
+              "locator": "ch. 3"
+            }
+          ]
+        },
+        {
+          "q": "The omega tactic is trustworthy in a checked proof because:",
+          "options": [
+            "it is part of Lean and therefore cannot contain any bugs",
+            "it produces a proof term that the kernel then verifies",
+            "it only handles goals that are obviously true anyway",
+            "its output is printed for a human to inspect manually"
+          ],
+          "answer": 1,
+          "explanation": "Tactics build proof terms; trust rests on kernel verification of the term, not on the tactic's own correctness.",
+          "sourceRefs": [
+            {
+              "source": "theorem-proving-in-lean-4",
+              "locator": "ch. 5"
+            }
+          ]
+        },
+        {
+          "q": "A formalized theorem compiles and is kernel-checked. This guarantees:",
+          "options": [
+            "the formal statement matches the informal claim intended",
+            "the result can be applied over the integers unchanged",
+            "no placeholder axioms were used anywhere in the proof",
+            "the proof is valid relative to the axioms and definitions"
+          ],
+          "answer": 3,
+          "explanation": "Kernel acceptance certifies derivability of the formal statement. Statement fidelity, sorry-freedom, and domain conventions need separate human audit.",
+          "sourceRefs": [
+            {
+              "source": "theorem-proving-in-lean-4",
+              "locator": "ch. 12"
+            }
+          ]
+        },
+        {
+          "q": "Which formal statement expresses: every even natural has an even square?",
+          "options": [
+            "∃ n : Nat, Even n ∧ Even (n ^ 2) as the full claim",
+            "∀ n : Nat, Even (n ^ 2) ∧ Even n as the full claim",
+            "∀ n : Nat, Even n → Even (n ^ 2) as the full claim",
+            "∀ n : Nat, Even (n ^ 2) → Even n as the full claim"
+          ],
+          "answer": 2,
+          "explanation": "The universal quantifier with an implication matches the claim. The existential version is far weaker, the conjunction version asserts every natural is even, and the last option reverses the implication.",
+          "sourceRefs": [
+            {
+              "source": "theorem-proving-in-lean-4",
+              "locator": "ch. 4"
+            }
+          ]
+        },
+        {
+          "q": "In Lean, $2-5$ computed in Nat equals $0$ because:",
+          "options": [
+            "natural subtraction is truncated at zero by definition",
+            "the kernel simplifies all arithmetic goals to zero",
+            "subtraction is not defined for natural numbers at all",
+            "omega rewrites the goal before the kernel sees it"
+          ],
+          "answer": 0,
+          "explanation": "Nat subtraction is defined to truncate: a - b is 0 when b exceeds a. Proofs about it do not transfer automatically to integer subtraction.",
+          "sourceRefs": [
+            {
+              "synthesis": "Lean core definition of Nat subtraction (truncation at zero: a - b = 0 when b exceeds a), original exposition"
+            }
+          ]
+        },
+        {
+          "q": "The obtain tactic is used to:",
+          "options": [
+            "supply a witness for an existential goal in the proof",
+            "split a conjunction goal into its two component goals",
+            "close an arithmetic goal by linear arithmetic reasoning",
+            "unpack an existential or conjunction hypothesis into pieces"
+          ],
+          "answer": 3,
+          "explanation": "obtain destructures hypotheses. Supplying witnesses is use, splitting goals is constructor, and arithmetic is omega or ring.",
+          "sourceRefs": [
+            {
+              "source": "theorem-proving-in-lean-4",
+              "locator": "ch. 5"
+            },
+            {
+              "synthesis": "obtain is a core Lean tactic; description is original exposition"
+            }
+          ]
+        },
+        {
+          "q": "A file containing sorry in a proof should be regarded as:",
+          "options": [
+            "complete, since Lean accepted the file without errors",
+            "incomplete: the placeholder must be replaced by a real proof",
+            "valid provided the statement itself was written carefully",
+            "checked by the kernel with the same force as other proofs"
+          ],
+          "answer": 1,
+          "explanation": "sorry introduces a placeholder axiom; the theorem depends on it and is not established until every sorry is eliminated.",
+          "sourceRefs": [
+            {
+              "source": "theorem-proving-in-lean-4",
+              "locator": "ch. 3, ch. 8"
+            }
+          ]
+        }
+      ],
+      "practice": [
+        {
+          "kind": "code",
+          "prompt": "Assuming import Mathlib at the top of the file, complete the Lean proof: theorem sum_odd {m n : Nat} (hm : Odd m) (hn : Odd n) : Even (m + n). You may use obtain, use, and ring. State what Odd and Even unfold to and why your witness works.",
+          "rubric": [
+            "Unpacks both Odd hypotheses into witnesses",
+            "Supplies an explicit witness for the Even goal",
+            "Closes the algebra with ring or equivalent rewriting",
+            "Contains no sorry and does not change the statement",
+            "States what Odd and Even unfold to and explains why the supplied witness works"
+          ],
+          "solution": "Odd m means m = 2k + 1 for some k, and Even x means x = r + r for some r (equivalently x = 2r up to the library's formulation). One completion:\n```lean\ntheorem sum_odd {m n : Nat} (hm : Odd m) (hn : Odd n) :\n    Even (m + n) := by\n  obtain ⟨a, ha⟩ := hm\n  obtain ⟨b, hb⟩ := hn\n  use a + b + 1\n  rw [ha, hb]\n  ring\n```\nWith m = 2a + 1 and n = 2b + 1, the sum is 2(a + b + 1), so a + b + 1 is the required witness and ring verifies the identity after rewriting.",
+          "sourceRefs": [
+            {
+              "source": "theorem-proving-in-lean-4",
+              "locator": "ch. 4-5"
+            },
+            {
+              "synthesis": "original Lean exercise (obtain is a core Lean tactic, use is a Mathlib tactic)"
+            }
+          ]
+        },
+        {
+          "kind": "proof",
+          "prompt": "Translate into a formal Lean statement, then critique: every integer that is a perfect square is nonnegative. Your statement should quantify over integers, define perfect square via an existential, and you should note one way a careless formalization could prove something weaker or different.",
+          "rubric": [
+            "Quantifies over Int, not Nat, with the quantifier explicit",
+            "Expresses perfect square as existence of a root with n = k^2 or n = k*k",
+            "States nonnegativity as 0 ≤ n in the conclusion",
+            "Identifies a fidelity risk, such as quantifying over Nat where nonnegativity is automatic"
+          ],
+          "solution": "One faithful statement, again assuming import Mathlib at the top of the file (positivity is a Mathlib tactic):\n```lean\ntheorem square_nonneg : ∀ n : Int, (∃ k : Int, n = k ^ 2) → 0 ≤ n := by\n  intro n hn\n  obtain ⟨k, hk⟩ := hn\n  rw [hk]\n  positivity\n```\nQuantifying over Nat instead would make the conclusion automatic for every natural number, so the theorem would be trivial and would say nothing about negative integers; it would not be vacuous in the sense of the logic unit, since its hypothesis can hold, as $n=4$ shows. The statement would simply be about the wrong domain; omitting the existential and writing n = n^2 would change the claim entirely. The kernel checks whichever statement is written, so the translation step carries the mathematical content.",
+          "sourceRefs": [
+            {
+              "source": "theorem-proving-in-lean-4",
+              "locator": "ch. 4-5"
+            },
+            {
+              "synthesis": "original formalization exercise (obtain is a core Lean tactic; positivity is a Mathlib tactic)"
+            }
+          ]
+        },
+        {
+          "kind": "proof",
+          "prompt": "A colleague formalizes: there are infinitely many primes, as theorem primes : ∃ p : Nat, Nat.Prime p, proves it with $p=2$, and claims the result is formalized. Explain exactly what was proved, why it falls short, and write a statement that faithfully expresses infinitude (for instance: for every natural bound there is a prime above it).",
+          "rubric": [
+            "States precisely what the existential statement asserts",
+            "Explains why one prime does not express infinitude",
+            "Writes a faithful unboundedness statement with correct quantifiers",
+            "Notes the kernel checked the written statement, not the intended one"
+          ],
+          "solution": "The proved statement asserts only that some natural number is prime, witnessed by $2$. Infinitude says primes are unbounded, which no single witness expresses. A faithful version: theorem primes_unbounded : ∀ N : Nat, ∃ p : Nat, N < p ∧ Nat.Prime p. Proving that is Euclid's argument, not a one-line witness. The kernel correctly verified the weak statement; the failure was in translation, which is the human side of formalization.",
+          "sourceRefs": [
+            {
+              "source": "theorem-proving-in-lean-4",
+              "locator": "ch. 4"
+            },
+            {
+              "synthesis": "original formalization-gap exercise"
+            }
+          ]
+        }
+      ],
+      "codeNote": "Lean code is the subject of this capstone; snippets are short tactic proofs whose proof terms the kernel would check. No Python is used because formal proof, not computation, is the point.",
+      "lecture": {
+        "shortOutline": [
+          "Proof assistants and Lean",
+          "Propositions as types",
+          "Tactics build terms",
+          "Kernel checking",
+          "The statement-fidelity gap",
+          "Capstone synthesis"
+        ],
+        "deepOutline": [
+          "Why mechanize checking",
+          "Lean and Mathlib in brief",
+          "Curry-Howard: proofs as terms",
+          "First proofs: omega and constructor",
+          "Unpacking definitions with obtain",
+          "Even squares: the converse formalized",
+          "Elaboration and the kernel",
+          "What acceptance guarantees",
+          "Wrong statements that compile",
+          "Conventions: Nat subtraction, division by zero",
+          "sorry and axiom audits",
+          "When formalization pays",
+          "Logic, axioms, writing: the capstone loop"
+        ]
+      }
+    }
+  ]
+}

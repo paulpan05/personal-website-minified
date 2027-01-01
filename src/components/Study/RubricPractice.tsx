@@ -16,12 +16,20 @@ import { rubricDraftKind } from '@/lib/study/draft-logic'
 import type { StudySection } from '@/lib/study/sections'
 
 /** Rubric sections: Study sections plus apologetics (own hosts). */
-export type RubricSectionId = StudySection | 'apologetics'
+export type RubricSectionId =
+  | StudySection
+  | 'apologetics'
+  | 'history'
+  | 'literature'
 
 function defaultPromptHref(section: RubricSectionId, promptId: string): string {
   return section === 'apologetics'
     ? `/apologetics/practice/${promptId}`
-    : practiceRoute(section, promptId)
+    : section === 'history'
+      ? `/history/practice/${promptId}`
+    : section === 'literature'
+      ? `/literature/practice/${promptId}`
+      : practiceRoute(section, promptId)
 }
 import {
   promptAnswerSections,
@@ -319,7 +327,7 @@ export function RubricAttemptView({
             onChange={(e) => patch({ targetMin: Number(e.target.value) })}
             aria-label="Target minutes"
           >
-            {[30, 45, 60, 90].map((m) => (
+            {[2, 5, 10, 15, 30, 45, 60, 90].map((m) => (
               <option key={m} value={m}>{m} min</option>
             ))}
           </select>

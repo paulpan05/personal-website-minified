@@ -1,0 +1,3163 @@
+{
+  "section": {
+    "id": "algebra-functions",
+    "number": 2,
+    "title": "Algebra, Functions & Trigonometry",
+    "tagline": "The working language of functions: order, polynomials, exponentials, waves, vectors, curves, and limits.",
+    "overview": "This section builds fluency with the function families that calculus and beyond take for granted, from number systems, inequalities, polynomials, exponentials, and trigonometry to complex numbers in polar form and an intuitive first meeting with sequences and limits. It also develops how functions transform and invert, how systems, matrices, and vectors organise many conditions and directions at once, and how conic, parametric, polar, and spherical descriptions capture geometry, closing with the AM-GM and Cauchy-Schwarz bounds.",
+    "normalWeeks": 7,
+    "acceleratedWeeks": 4
+  },
+  "sources": [
+    {
+      "id": "openstax-algebra-trigonometry",
+      "title": "Algebra and Trigonometry 2e",
+      "author": "Jay Abramson",
+      "kind": "open-textbook",
+      "publisher": "OpenStax, Rice University"
+    },
+    {
+      "id": "openstax-precalculus",
+      "title": "Precalculus (1st edition)",
+      "author": "Jay Abramson",
+      "kind": "open-textbook",
+      "publisher": "OpenStax, Rice University"
+    },
+    {
+      "id": "axler-precalculus",
+      "title": "Precalculus: A Prelude to Calculus (3rd edition)",
+      "author": "Sheldon Axler",
+      "kind": "textbook",
+      "publisher": "Wiley"
+    }
+  ],
+  "units": [
+    {
+      "id": "number-systems-and-inequalities",
+      "title": "Number systems & inequalities",
+      "minutes": 135,
+      "accelerated": false,
+      "prereqs": [],
+      "entry": "Almost every later topic in this course is a statement about numbers: which numbers make an equation true, which make a quantity positive, and how far apart two values lie. This unit organises the familiar kinds of number, from counting numbers through fractions to the full real number line, and then studies inequalities, the language for saying one quantity is smaller than another. The concrete hook is distance: the absolute value $|x-3|$ measures how far $x$ sits from $3$, so a condition like $|x-3|<5$ describes every point within five units of $3$. Mastering order, intervals, and sign changes here prevents errors everywhere else.",
+      "objectives": [
+        "Classify a given number as natural, integer, rational, irrational, or real, and justify the classification.",
+        "Solve linear and absolute-value inequalities and report the solution set in interval notation.",
+        "Apply the order properties correctly, including the sign reversal when multiplying by a negative number.",
+        "Determine where a product or quotient of linear factors is positive, negative, or zero using a sign chart."
+      ],
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "The number systems"
+        },
+        {
+          "type": "para",
+          "text": "The number systems nest inside one another: $\\mathbb{N} \\subset \\mathbb{Z} \\subset \\mathbb{Q} \\subset \\mathbb{R}$. The natural numbers $\\mathbb{N}=\\{1,2,3,\\dots\\}$ count; the integers $\\mathbb{Z}$ add zero and negatives; the rationals $\\mathbb{Q}$ are ratios $p/q$ with $p,q\\in\\mathbb{Z}$ and $q\\ne 0$; and the reals $\\mathbb{R}$ fill the whole number line, including irrationals such as $\\sqrt{2}$ and $\\pi$ that no ratio of integers equals. Every rational has a decimal expansion that terminates or eventually repeats, and every such decimal is rational.",
+          "sourceRefs": [
+            {
+              "source": "openstax-algebra-trigonometry",
+              "locator": "ch. 1"
+            },
+            {
+              "source": "axler-precalculus",
+              "locator": "ch. 0, §0.1"
+            }
+          ]
+        },
+        {
+          "type": "diagram",
+          "kind": "table",
+          "caption": "The nested number systems, with a member and a non-member of each.",
+          "data": {
+            "headers": [
+              "System",
+              "Typical members",
+              "Not a member"
+            ],
+            "rows": [
+              [
+                "Natural",
+                "1, 2, 3",
+                "0 and -4"
+              ],
+              [
+                "Integer",
+                "-4, 0, 7",
+                "3/2"
+              ],
+              [
+                "Rational",
+                "-3/4, 0.125, 5",
+                "sqrt(2)"
+              ],
+              [
+                "Real",
+                "sqrt(2), pi, -1.7",
+                "sqrt(-1)"
+              ]
+            ]
+          }
+        },
+        {
+          "type": "definition",
+          "title": "Interval notation",
+          "text": "For real endpoints $a<b$, the open interval $(a,b)$ is the set of $x$ with $a<x<b$, and the closed interval $[a,b]$ allows equality at both ends. Mixed brackets such as $[a,b)$ include one endpoint only. Infinity is never included: $[2,\\infty)$ means $x\\ge 2$, and $(-\\infty,0)$ means $x<0$.",
+          "sourceRefs": [
+            {
+              "source": "openstax-algebra-trigonometry",
+              "locator": "ch. 2, §2.7"
+            },
+            {
+              "source": "openstax-precalculus",
+              "locator": "ch. 1"
+            }
+          ]
+        },
+        {
+          "type": "theorem",
+          "title": "Order properties",
+          "text": "For real numbers, adding the same quantity to both sides of an inequality preserves it: if $a<b$ then $a+c<b+c$ for every real $c$. Multiplying by a positive number preserves it, while multiplying by a negative number reverses it: if $a<b$ and $c<0$, then $ac>bc$.",
+          "proof": "Both claims follow from the sign of the difference. If $a<b$ then $b-a>0$. Adding $c$ leaves the difference $(b+c)-(a+c)=b-a$ unchanged, so the order is unchanged. Multiplying gives $bc-ac=c(b-a)$; this is positive when $c>0$ and negative when $c<0$, which is exactly preservation in the first case and reversal in the second.",
+          "sourceRefs": [
+            {
+              "source": "openstax-algebra-trigonometry",
+              "locator": "ch. 2"
+            },
+            {
+              "source": "axler-precalculus",
+              "locator": "ch. 0, §0.3"
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "title": "Solving a linear inequality",
+          "text": "Solve $3-2x\\le 7$. Subtracting $3$ gives $-2x\\le 4$. Dividing by $-2$ reverses the inequality, so $x\\ge -2$. In interval notation the solution set is $[-2,\\infty)$. A quick check confirms the boundary and the direction: $x=-2$ gives $3-2(-2)=7$, and $x=0$ gives $3\\le 7$, while $x=-3$ gives $9\\le 7$, which fails.",
+          "sourceRefs": [
+            {
+              "synthesis": "Original worked example applying the order properties."
+            }
+          ]
+        },
+        {
+          "type": "definition",
+          "title": "Absolute value as distance",
+          "text": "The absolute value $|x|$ is the distance from $x$ to $0$ on the number line: $|x|=x$ when $x\\ge 0$ and $|x|=-x$ when $x<0$. More generally $|x-a|$ is the distance between $x$ and $a$. For $r>0$, the condition $|x-a|<r$ is equivalent to $a-r<x<a+r$.",
+          "sourceRefs": [
+            {
+              "source": "openstax-algebra-trigonometry",
+              "locator": "ch. 2"
+            },
+            {
+              "source": "openstax-precalculus",
+              "locator": "ch. 1"
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "title": "An absolute-value inequality",
+          "text": "Solve $|x-3|<5$. Reading it as distance, $x$ lies within $5$ units of $3$, so $3-5<x<3+5$, that is $-2<x<8$, or $(-2,8)$ in interval notation. The endpoints are excluded because the inequality is strict: at $x=8$ the distance is exactly $5$, not less than $5$.",
+          "sourceRefs": [
+            {
+              "synthesis": "Original worked example using the distance reading of absolute value."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "title": "A quadratic inequality by sign chart",
+          "text": "Solve $(x-1)(x+2)>0$. The factors vanish at $x=1$ and $x=-2$, splitting the line into three regions. Testing one point per region: at $x=-3$ the product is $(-4)(-1)=4>0$; at $x=0$ it is $(-1)(2)=-2<0$; at $x=2$ it is $(1)(4)=4>0$. The product is positive exactly on $(-\\infty,-2)\\cup(1,\\infty)$, and zero at the two roots, which the strict inequality excludes.",
+          "sourceRefs": [
+            {
+              "synthesis": "Original worked example; sign-chart method synthesised for this unit."
+            },
+            {
+              "source": "axler-precalculus",
+              "locator": "ch. 0, §0.3"
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "title": "A quotient inequality by sign chart",
+          "text": "Solve $\\dfrac{x-1}{x+2}\\ge 0$. The quotient is zero at $x=1$ and undefined at $x=-2$, so these points split the line into three regions. Testing one point per region: at $x=-3$ the value is $(-4)/(-1)=4>0$; at $x=0$ it is $-1/2<0$; at $x=2$ it is $1/4>0$. The solution set is $(-\\infty,-2)\\cup[1,\\infty)$: $x=1$ is included because the inequality allows equality, while $x=-2$ is excluded because the quotient is undefined there. A denominator zero is never included, even for a non-strict inequality.",
+          "sourceRefs": [
+            {
+              "synthesis": "Original worked example extending the sign-chart method to quotients."
+            }
+          ]
+        },
+        {
+          "type": "counterexample",
+          "title": "Squaring does not preserve order",
+          "text": "It is tempting to square both sides of $a<b$ and expect $a^2<b^2$, but this fails when negative numbers are involved: $-3<2$, yet $(-3)^2=9>4=2^2$. Squaring is guaranteed to preserve order when both sides are nonnegative (on $[0,\\infty)$ the function $x\\mapsto x^2$ is increasing); outside that region it may preserve or reverse order, so it cannot be applied blindly. Reciprocals need similar care: for $a<b$ with $a,b$ nonzero, order reverses when $a,b$ have the same sign, but is preserved when $a<0<b$, since then $1/a<0<1/b$.",
+          "sourceRefs": [
+            {
+              "synthesis": "Original counterexample to a common overgeneralisation."
+            }
+          ]
+        },
+        {
+          "type": "warning",
+          "title": "Common error",
+          "text": "Dividing an inequality by an expression whose sign is unknown is the most frequent source of wrong solution sets. Either split into cases according to the sign of the divisor, or move everything to one side and use a sign chart, which never requires dividing by an unknown quantity."
+        },
+        {
+          "type": "list",
+          "items": [
+            "To solve an inequality, first find where each factor is zero or undefined; these points bound the regions to test.",
+            "Test one point in each region rather than guessing the sign pattern.",
+            "Include a boundary point only when the inequality allows equality and the expression is defined there."
+          ]
+        },
+        {
+          "type": "code",
+          "language": "python",
+          "code": "def sign_regions(roots, test_points):\n    for x in test_points:\n        value = 1\n        for r in roots:\n            value *= (x - r)\n        print(x, value)\n\nsign_regions([1, -2], [-3, 0, 2])",
+          "caption": "Samples one point in each region for (x-1)(x+2); expected values 4, -2, 4, matching the sign chart above."
+        }
+      ],
+      "cards": [
+        {
+          "front": "Which of $\\sqrt{2}$, $0.\\overline{3}$, $-7$, and $\\pi$ are rational?",
+          "back": "Only $0.\\overline{3}=1/3$ and $-7=-7/1$ are rational. $\\sqrt{2}$ and $\\pi$ are irrational real numbers.",
+          "sourceRefs": [
+            {
+              "source": "openstax-algebra-trigonometry",
+              "locator": "ch. 1"
+            }
+          ]
+        },
+        {
+          "front": "Write $x\\ge -2$ in interval notation.",
+          "back": "$[-2,\\infty)$. The bracket includes $-2$; infinity always takes a parenthesis.",
+          "sourceRefs": [
+            {
+              "source": "openstax-precalculus",
+              "locator": "ch. 1"
+            }
+          ]
+        },
+        {
+          "front": "What happens to $a<b$ when both sides are multiplied by $-3$?",
+          "back": "The inequality reverses: $-3a>-3b$. Multiplying by any negative number flips the direction.",
+          "sourceRefs": [
+            {
+              "source": "openstax-algebra-trigonometry",
+              "locator": "ch. 2"
+            }
+          ]
+        },
+        {
+          "front": "Solve $|x+1|\\le 4$.",
+          "back": "Distance from $-1$ at most $4$: $-5\\le x\\le 3$, i.e. $[-5,3]$.",
+          "sourceRefs": [
+            {
+              "synthesis": "Original drill on the distance reading."
+            }
+          ]
+        },
+        {
+          "front": "When is a product of two real factors positive?",
+          "back": "Exactly when the factors have the same sign: both positive or both negative. It is negative when the signs differ and zero when either factor is zero.",
+          "sourceRefs": [
+            {
+              "source": "axler-precalculus",
+              "locator": "ch. 0, §0.3"
+            }
+          ]
+        },
+        {
+          "front": "True or false: $a<b$ implies $a^2<b^2$.",
+          "back": "False in general: $-3<2$ but $9>4$. It holds when $0\\le a<b$.",
+          "sourceRefs": [
+            {
+              "synthesis": "Original check of a common overgeneralisation."
+            }
+          ]
+        },
+        {
+          "front": "How is $|x-a|$ interpreted geometrically?",
+          "back": "It is the distance between the points $x$ and $a$ on the number line, always nonnegative, and zero only when $x=a$.",
+          "sourceRefs": [
+            {
+              "source": "openstax-algebra-trigonometry",
+              "locator": "ch. 2"
+            }
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Which number is irrational?",
+          "options": [
+            "$0.\\overline{27}$",
+            "$0.625$",
+            "$-\\dfrac{11}{4}$",
+            "$\\sqrt{3}$"
+          ],
+          "answer": 3,
+          "explanation": "$\\sqrt{3}$ cannot be written as a ratio of integers. The others are rational: a repeating decimal, a ratio, and a terminating decimal.",
+          "sourceRefs": [
+            {
+              "source": "openstax-algebra-trigonometry",
+              "locator": "ch. 1"
+            }
+          ]
+        },
+        {
+          "q": "The solution set of $5-3x>11$ is:",
+          "options": [
+            "$x>-2$",
+            "$x<2$",
+            "$x<-2$",
+            "$x>2$"
+          ],
+          "answer": 2,
+          "explanation": "Subtracting $5$ gives $-3x>6$; dividing by $-3$ reverses the inequality, giving $x<-2$.",
+          "sourceRefs": [
+            {
+              "synthesis": "Original item on sign reversal."
+            }
+          ]
+        },
+        {
+          "q": "In interval notation, $-1<x\\le 4$ is:",
+          "options": [
+            "$(-1,4]$",
+            "$[-1,4)$",
+            "$(-1,4)$",
+            "$[-1,4]$"
+          ],
+          "answer": 0,
+          "explanation": "The left endpoint is excluded (parenthesis) and the right endpoint is included (bracket), giving $(-1,4]$.",
+          "sourceRefs": [
+            {
+              "source": "openstax-precalculus",
+              "locator": "ch. 1"
+            }
+          ]
+        },
+        {
+          "q": "The solution set of $|x-2|\\ge 3$ is:",
+          "options": [
+            "$[-1,5]$",
+            "$(-\\infty,-1]\\cup[5,\\infty)$",
+            "$(-1,5)$",
+            "$(-\\infty,-1)\\cup(5,\\infty)$"
+          ],
+          "answer": 1,
+          "explanation": "Points at distance at least $3$ from $2$ satisfy $x\\le -1$ or $x\\ge 5$; the endpoints $-1$ and $5$ are included because the inequality is $\\ge$, not $>$.",
+          "sourceRefs": [
+            {
+              "source": "openstax-algebra-trigonometry",
+              "locator": "ch. 2"
+            }
+          ]
+        },
+        {
+          "q": "If $0<a<b$, which statement must hold?",
+          "options": [
+            "$\\dfrac{1}{a}<\\dfrac{1}{b}$",
+            "$a^2>b^2$",
+            "$\\dfrac{1}{b}<\\dfrac{1}{a}$",
+            "$-a<-b$"
+          ],
+          "answer": 2,
+          "explanation": "For positive numbers, taking reciprocals reverses order, so $1/b<1/a$. The other statements each reverse a true inequality.",
+          "sourceRefs": [
+            {
+              "source": "axler-precalculus",
+              "locator": "ch. 0, §0.3"
+            }
+          ]
+        },
+        {
+          "q": "The product $(x+4)(x-1)$ is negative exactly when:",
+          "options": [
+            "$x<-4$ or $x>1$",
+            "$-4<x<1$",
+            "$x<-1$ or $x>4$",
+            "$-1<x<4$"
+          ],
+          "answer": 1,
+          "explanation": "The factors have opposite signs only between the roots $-4$ and $1$.",
+          "sourceRefs": [
+            {
+              "synthesis": "Original sign-chart item."
+            }
+          ]
+        },
+        {
+          "q": "Which implication is valid for all real $a$ and $b$?",
+          "options": [
+            "$a<b$ implies $a^2<b^2$",
+            "$a<b$ implies $-a<-b$",
+            "$a<b$ implies $1/a>1/b$",
+            "$a<b$ implies $2a<2b$"
+          ],
+          "answer": 3,
+          "explanation": "Multiplying by the positive number $2$ preserves order. Squaring, reciprocals across zero, and negation can each reverse or break it.",
+          "sourceRefs": [
+            {
+              "source": "openstax-algebra-trigonometry",
+              "locator": "ch. 2"
+            }
+          ]
+        }
+      ],
+      "practice": [
+        {
+          "kind": "proof",
+          "prompt": "Prove that if $0<a<b$ then $\\dfrac{1}{b}<\\dfrac{1}{a}$.",
+          "rubric": [
+            "Uses positivity of $ab$ explicitly.",
+            "Divides or multiplies by a positive quantity only, so no sign reversal is mishandled.",
+            "Concludes with the claimed inequality in the correct direction."
+          ],
+          "solution": "Since $a$ and $b$ are positive, $ab>0$, so $1/(ab)$ is also positive. Multiplying both sides of $a<b$ by the positive number $1/(ab)$ preserves the inequality and gives $a/(ab)<b/(ab)$, which simplifies to $1/b<1/a$, as claimed.",
+          "sourceRefs": [
+            {
+              "source": "axler-precalculus",
+              "locator": "ch. 0, §0.3"
+            }
+          ]
+        },
+        {
+          "kind": "computation",
+          "prompt": "Solve $|2x+1|\\ge 5$ and give the answer in interval notation.",
+          "rubric": [
+            "Splits into the two cases $2x+1\\ge 5$ and $2x+1\\le -5$.",
+            "Obtains $x\\ge 2$ and $x\\le -3$.",
+            "Reports $(-\\infty,-3]\\cup[2,\\infty)$ with closed endpoints."
+          ],
+          "solution": "The absolute value is at least $5$ when $2x+1\\ge 5$, giving $x\\ge 2$, or when $2x+1\\le -5$, giving $x\\le -3$. The solution set is $(-\\infty,-3]\\cup[2,\\infty)$; endpoints are included because the inequality allows equality.",
+          "sourceRefs": [
+            {
+              "synthesis": "Original computation exercise."
+            }
+          ]
+        },
+        {
+          "kind": "code",
+          "prompt": "Write a short Python function that, given a list of roots of a factored polynomial and a list of test points, prints the sign of the product at each test point. Test it on the roots $-2$ and $1$ with test points $-3$, $0$, and $2$, and state how the output identifies the solution set of $(x+2)(x-1)>0$.",
+          "rubric": [
+            "Code multiplies the factors $(x-r)$ for each root rather than hard-coding values.",
+            "Output shows positive, negative, positive at $-3$, $0$, $2$ respectively.",
+            "Explanation connects positive regions to $(-\\infty,-2)\\cup(1,\\infty)$."
+          ],
+          "solution": "```python\ndef sign_regions(roots, test_points):\n    for x in test_points:\n        value = 1\n        for r in roots:\n            value *= (x - r)\n        sign = \"positive\" if value > 0 else \"negative\" if value < 0 else \"zero\"\n        print(x, sign)\n\nsign_regions([-2, 1], [-3, 0, 2])\n```\nThe output reports positive, negative, positive at $-3$, $0$, $2$ respectively (the product values are $4$, $-2$, $4$). So $(x+2)(x-1)>0$ exactly on the outer regions $(-\\infty,-2)\\cup(1,\\infty)$, with the roots themselves excluded by the strict inequality.",
+          "sourceRefs": [
+            {
+              "synthesis": "Original coding exercise mirroring the sign-chart method."
+            }
+          ]
+        }
+      ],
+      "codeNote": "Python exercise: sample sign charts numerically (see practice) to check hand-derived solution sets; sampling supports, but does not replace, the region argument.",
+      "lecture": {
+        "shortOutline": [
+          "Why order and distance come first",
+          "The nested number systems",
+          "Interval notation",
+          "Order properties and sign reversal",
+          "Absolute value as distance",
+          "Sign charts for products and quotients",
+          "Common errors and checks"
+        ],
+        "deepOutline": [
+          "The number line and nested systems",
+          "Rational decimals: terminating or repeating",
+          "Irrational numbers on the line",
+          "Intervals, endpoints, and infinity",
+          "Proving the order properties",
+          "Linear inequalities step by step",
+          "Absolute value as distance",
+          "Two-sided absolute-value conditions",
+          "Sign charts for products and quotients",
+          "Why squaring and reciprocals mislead",
+          "Checking a solution set by test points",
+          "Summary and bridge to functions"
+        ]
+      }
+    },
+    {
+      "id": "polynomials-and-rational-functions",
+      "title": "Polynomials & rational functions",
+      "minutes": 165,
+      "accelerated": true,
+      "prereqs": [
+        "sets-and-functions",
+        "number-systems-and-inequalities"
+      ],
+      "entry": "A polynomial is built from a variable using only addition, multiplication, and whole-number powers, which makes polynomials the tamest functions in mathematics: they are defined everywhere and their graphs have no breaks. A rational function is a ratio of two polynomials, and dividing introduces the interesting behaviour: inputs that make the denominator zero are forbidden, and near them the graph can shoot upward or downward without bound. This unit studies roots, factoring, and end behaviour for polynomials, then asymptotes and holes for rational functions. The hook is prediction: from the factored form alone you can sketch where a graph crosses the axis and where it blows up, before plotting a single point.",
+      "objectives": [
+        "Identify the degree, leading coefficient, and end behaviour of a polynomial.",
+        "Use the factor and remainder theorems to test and extract roots, including multiplicities.",
+        "Find the domain, holes, and vertical and horizontal asymptotes of a rational function.",
+        "Sketch a rational function from its factored form and verify key features numerically."
+      ],
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "Polynomials: form, degree, and roots"
+        },
+        {
+          "type": "definition",
+          "title": "Polynomial and degree",
+          "text": "A nonzero polynomial in $x$ is an expression $a_nx^n+a_{n-1}x^{n-1}+\\dots+a_1x+a_0$ with real coefficients and $a_n\\ne 0$; the exponent $n$ is its degree and $a_n$ its leading coefficient. The zero polynomial, with every coefficient $0$, is also a polynomial, but it has no leading term and is assigned no ordinary finite degree. A root (or zero) is an input $r$ with $p(r)=0$; geometrically, the graph meets the $x$-axis at $(r,0)$.",
+          "sourceRefs": [
+            {
+              "source": "openstax-precalculus",
+              "locator": "ch. 3"
+            },
+            {
+              "source": "openstax-algebra-trigonometry",
+              "locator": "ch. 5"
+            }
+          ]
+        },
+        {
+          "type": "theorem",
+          "title": "Factor and remainder theorems",
+          "text": "Dividing a polynomial $p(x)$ by $(x-a)$ leaves remainder $p(a)$. In particular, $(x-a)$ is a factor of $p(x)$ exactly when $a$ is a root of $p$.",
+          "proof": "Polynomial division gives $p(x)=(x-a)q(x)+r$ where the remainder $r$ is a constant, since its degree is smaller than the divisor's. Substituting $x=a$ yields $p(a)=r$. The remainder is zero exactly when $p(a)=0$, and then $p(x)=(x-a)q(x)$, so $(x-a)$ is a factor.",
+          "sourceRefs": [
+            {
+              "source": "openstax-precalculus",
+              "locator": "ch. 3"
+            },
+            {
+              "source": "axler-precalculus",
+              "locator": "ch. 2, §2.4"
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "title": "Factoring a cubic from one root",
+          "text": "Factor $p(x)=x^3-2x^2-5x+6$. Testing $x=1$ gives $1-2-5+6=0$, so $(x-1)$ is a factor. Dividing yields $p(x)=(x-1)(x^2-x-6)=(x-1)(x-3)(x+2)$. The roots are $1$, $3$, and $-2$, each of multiplicity one, so the graph crosses the axis at each of them. The leading term $x^3$ sends the graph down to the left and up to the right.",
+          "sourceRefs": [
+            {
+              "synthesis": "Original worked example using the factor theorem."
+            }
+          ]
+        },
+        {
+          "type": "para",
+          "text": "Multiplicity controls the local picture at a root. If $(x-a)$ appears to an even power, the factor does not change sign at $a$ and the graph touches the axis and turns around; if the power is odd, the factor changes sign and the graph crosses. End behaviour is governed by the leading term alone: for large $|x|$, $p(x)$ behaves like $a_nx^n$, so the sign of $a_n$ and the parity of $n$ decide the two ends.",
+          "sourceRefs": [
+            {
+              "source": "openstax-precalculus",
+              "locator": "ch. 3"
+            },
+            {
+              "source": "openstax-algebra-trigonometry",
+              "locator": "ch. 5"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Rational functions: holes and asymptotes"
+        },
+        {
+          "type": "definition",
+          "title": "Rational function, hole, asymptote",
+          "text": "A rational function is $f(x)=p(x)/q(x)$ with $p,q$ polynomials and $q$ not identically zero; its domain excludes every root of $q$. Cancel all common factors of numerator and denominator. If the reduced denominator is nonzero at an excluded input $a$, the graph has a hole at $x=a$ (a single missing point whose height is the reduced value). If the reduced denominator still vanishes at $a$, the line $x=a$ is a vertical asymptote instead; cancelling one copy of $(x-a)$ is not enough when another copy survives in the denominator, as in $(x-1)/(x-1)^2$ at $x=1$. A horizontal asymptote $y=L$ describes the values $f(x)$ approaches as $|x|$ grows.",
+          "sourceRefs": [
+            {
+              "source": "openstax-precalculus",
+              "locator": "ch. 3"
+            },
+            {
+              "source": "openstax-algebra-trigonometry",
+              "locator": "ch. 5"
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "title": "Reading a rational function from its factors",
+          "text": "Let $f(x)=\\dfrac{x^2-4}{x^2-x-2}=\\dfrac{(x-2)(x+2)}{(x-2)(x+1)}$. The domain excludes $x=2$ and $x=-1$. The factor $(x-2)$ cancels, leaving a hole at $x=2$; the missing point would have height $(2+2)/(2+1)=4/3$. The remaining denominator vanishes at $x=-1$, so $x=-1$ is a vertical asymptote. Numerator and denominator have equal degree with leading coefficients $1$ and $1$, so $y=1$ is a horizontal asymptote.",
+          "sourceRefs": [
+            {
+              "synthesis": "Original worked example distinguishing a hole from an asymptote."
+            }
+          ]
+        },
+        {
+          "type": "diagram",
+          "kind": "plot",
+          "caption": "Graph of $f(x)=(x^2-4)/(x^2-x-2)$: vertical asymptote at $x=-1$, hole at $x=2$ (open circle at $(2,4/3)$, the missing point), horizontal asymptote $y=1$.",
+          "data": {
+            "fn": "(x^2-4)/(x^2-x-2)",
+            "xMin": -4,
+            "xMax": 5,
+            "annotations": [
+              {
+                "type": "open-circle",
+                "x": 2,
+                "y": 1.3333333333333333,
+                "label": "hole (2, 4/3)"
+              }
+            ]
+          }
+        },
+        {
+          "type": "example",
+          "title": "Sketching a rational function from its factors",
+          "text": "Sketch $f(x)=\\dfrac{(x-2)(x+1)}{(x-3)(x+4)}$ from the factored form. (1) Domain and asymptotes: no factor cancels, so $x=-4$ and $x=3$ are vertical asymptotes; numerator and denominator have equal degree with leading coefficients $1$ and $1$, so $y=1$ is the horizontal asymptote. (2) Intercepts: the numerator vanishes at $x=-1$ and $x=2$, giving $x$-intercepts $(-1,0)$ and $(2,0)$, and $f(0)=\\dfrac{(-2)(1)}{(-3)(4)}=\\dfrac16$, giving the $y$-intercept $(0,1/6)$. (3) Signs: the breaks $-4,-1,2,3$ split the line into five intervals, and since every factor is simple the sign flips at each break; testing $x=0$ gives a positive value on $(-1,2)$, so the signs on $(-\\infty,-4)$, $(-4,-1)$, $(-1,2)$, $(2,3)$, $(3,\\infty)$ are $+,-,+,-,+$. (4) Draw branch by branch: on each interval the graph stays on its side of the axis, crosses at $-1$ and $2$, and blows up with the recorded sign on each side of $x=-4$ and $x=3$, settling toward $y=1$ at both ends. (5) Verify numerically: $f(0)=1/6$ matches the sign chart, $f(4)=\\dfrac{(2)(5)}{(1)(8)}=\\dfrac54$ is above the horizontal asymptote and approaching it, and $f(5)=\\dfrac{(3)(6)}{(2)(9)}=1$, so the graph crosses $y=1$ at $x=5$, as a horizontal asymptote permits.",
+          "sourceRefs": [
+            {
+              "synthesis": "Original worked sketch: intercepts, sign chart, asymptotes, numeric check."
+            }
+          ]
+        },
+        {
+          "type": "counterexample",
+          "title": "Cancelling changes the function",
+          "text": "The functions $f(x)=\\dfrac{x^2-1}{x-1}$ and $g(x)=x+1$ agree at every input where both are defined, but they are not the same function: $f$ is undefined at $x=1$ while $g(1)=2$. Cancelling a factor is valid algebra for computing values, yet the cancelled input stays excluded from the domain. Forgetting this turns a hole into a phantom point on the graph.",
+          "sourceRefs": [
+            {
+              "source": "openstax-precalculus",
+              "locator": "ch. 3"
+            }
+          ]
+        },
+        {
+          "type": "warning",
+          "title": "Common error",
+          "text": "A vertical asymptote is not automatic at every excluded input. Always cancel all common factors first: an excluded input gives a hole only when the reduced denominator is nonzero there, and only the surviving denominator roots give vertical asymptotes. Similarly, a horizontal asymptote is about far-away behaviour; the graph is allowed to cross it at finite inputs."
+        },
+        {
+          "type": "list",
+          "items": [
+            "Degree of numerator below denominator: horizontal asymptote $y=0$.",
+            "Degrees equal: horizontal asymptote $y=a_n/b_n$, the ratio of leading coefficients.",
+            "Degree of numerator above denominator: no horizontal asymptote; the function grows without bound in magnitude at the ends."
+          ]
+        },
+        {
+          "type": "code",
+          "language": "python",
+          "code": "def f(x):\n    return (x**2 - 4) / (x**2 - x - 2)\n\nfor x in [1.9, 1.99, 2.01, 2.1, 100, 1000]:\n    print(x, round(f(x), 6))",
+          "caption": "Values near x=2 approach 4/3 (the hole height) and large inputs approach 1 (the horizontal asymptote)."
+        }
+      ],
+      "cards": [
+        {
+          "front": "What does the multiplicity of a root tell you about the graph?",
+          "back": "Even multiplicity: the graph touches the axis and turns around. Odd multiplicity: the graph crosses the axis. The root itself is where the graph meets the axis either way.",
+          "sourceRefs": [
+            {
+              "source": "openstax-precalculus",
+              "locator": "ch. 3"
+            }
+          ]
+        },
+        {
+          "front": "State the factor theorem.",
+          "back": "$(x-a)$ is a factor of $p(x)$ exactly when $p(a)=0$. More generally, dividing $p(x)$ by $(x-a)$ leaves remainder $p(a)$.",
+          "sourceRefs": [
+            {
+              "source": "axler-precalculus",
+              "locator": "ch. 2, §2.4"
+            }
+          ]
+        },
+        {
+          "front": "How do you distinguish a hole from a vertical asymptote?",
+          "back": "Cancel all common factors first. An excluded input $a$ is a hole only if the reduced denominator is nonzero at $a$; a denominator root that survives full cancellation gives a vertical asymptote $x=a$.",
+          "sourceRefs": [
+            {
+              "source": "openstax-algebra-trigonometry",
+              "locator": "ch. 5"
+            }
+          ]
+        },
+        {
+          "front": "Find the horizontal asymptote of $\\dfrac{3x^2+1}{x^2-5}$.",
+          "back": "$y=3$: equal degrees, so the asymptote is the ratio $3/1$ of leading coefficients.",
+          "sourceRefs": [
+            {
+              "synthesis": "Original drill on end behaviour."
+            }
+          ]
+        },
+        {
+          "front": "What are the roots of $(x+2)^2(x-5)$ and their multiplicities?",
+          "back": "$x=-2$ with multiplicity $2$ (graph touches and turns) and $x=5$ with multiplicity $1$ (graph crosses).",
+          "sourceRefs": [
+            {
+              "synthesis": "Original drill on multiplicity."
+            }
+          ]
+        },
+        {
+          "front": "Why is $\\dfrac{x^2-1}{x-1}$ not the same function as $x+1$?",
+          "back": "They agree wherever both are defined, but the ratio is undefined at $x=1$ while $x+1$ equals $2$ there. Equal functions need equal domains.",
+          "sourceRefs": [
+            {
+              "source": "openstax-precalculus",
+              "locator": "ch. 3"
+            }
+          ]
+        },
+        {
+          "front": "What decides the end behaviour of a polynomial?",
+          "back": "The leading term $a_nx^n$ alone: the parity of $n$ decides whether the ends go the same or opposite ways, and the sign of $a_n$ decides which way.",
+          "sourceRefs": [
+            {
+              "source": "openstax-algebra-trigonometry",
+              "locator": "ch. 5"
+            }
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "q": "The degree and leading coefficient of $4x^5-2x^2+7$ are:",
+          "options": [
+            "degree $2$, leading coefficient $-2$",
+            "degree $5$, leading coefficient $4$",
+            "degree $5$, leading coefficient $7$",
+            "degree $7$, leading coefficient $4$"
+          ],
+          "answer": 1,
+          "explanation": "The highest power is $x^5$ with coefficient $4$, so the degree is $5$ and the leading coefficient is $4$.",
+          "sourceRefs": [
+            {
+              "source": "openstax-precalculus",
+              "locator": "ch. 3"
+            }
+          ]
+        },
+        {
+          "q": "If $p(3)=0$ for a polynomial $p$, then:",
+          "options": [
+            "$(x+3)$ is a factor of $p$",
+            "$p$ has degree $3$",
+            "$(x-3)$ is a factor of $p$",
+            "$p(0)=3$"
+          ],
+          "answer": 2,
+          "explanation": "By the factor theorem, $p(a)=0$ exactly when $(x-a)$ is a factor; here $a=3$.",
+          "sourceRefs": [
+            {
+              "source": "axler-precalculus",
+              "locator": "ch. 2, §2.4"
+            }
+          ]
+        },
+        {
+          "q": "The graph of $f(x)=\\dfrac{x+1}{x^2-1}$ has:",
+          "options": [
+            "a hole at $x=-1$ and asymptote $x=1$",
+            "asymptotes at $x=-1$ and $x=1$",
+            "a hole at $x=1$ and asymptote $x=-1$",
+            "no excluded inputs at all"
+          ],
+          "answer": 0,
+          "explanation": "Factoring gives $(x+1)/((x-1)(x+1))$; the factor $(x+1)$ cancels (hole at $-1$) and $x=1$ remains in the denominator (asymptote).",
+          "sourceRefs": [
+            {
+              "synthesis": "Original item on holes versus asymptotes."
+            }
+          ]
+        },
+        {
+          "q": "As $x\\to\\infty$, $\\dfrac{2x+1}{x^2+3}$ approaches:",
+          "options": [
+            "$2$",
+            "$\\dfrac{1}{3}$",
+            "$\\infty$",
+            "$0$"
+          ],
+          "answer": 3,
+          "explanation": "The denominator has higher degree, so the ratio shrinks toward $0$.",
+          "sourceRefs": [
+            {
+              "source": "openstax-algebra-trigonometry",
+              "locator": "ch. 5"
+            }
+          ]
+        },
+        {
+          "q": "At a root of even multiplicity, a polynomial graph:",
+          "options": [
+            "crosses the axis and keeps going",
+            "is undefined at that input",
+            "has a vertical asymptote there",
+            "touches the axis and turns around"
+          ],
+          "answer": 3,
+          "explanation": "An even power does not change sign across the root, so the graph touches the axis and turns back.",
+          "sourceRefs": [
+            {
+              "source": "openstax-precalculus",
+              "locator": "ch. 3"
+            }
+          ]
+        },
+        {
+          "q": "The roots of $x^3-2x^2-5x+6$ are:",
+          "options": [
+            "$1$, $2$, and $3$",
+            "$-1$, $2$, and $-3$",
+            "$1$, $3$, and $-2$",
+            "$-1$, $-3$, and $2$"
+          ],
+          "answer": 2,
+          "explanation": "It factors as $(x-1)(x-3)(x+2)$, so the roots are $1$, $3$, and $-2$.",
+          "sourceRefs": [
+            {
+              "synthesis": "Original factoring item."
+            }
+          ]
+        },
+        {
+          "q": "A polynomial with positive leading coefficient and odd degree:",
+          "options": [
+            "rises at both ends of the graph",
+            "falls at both ends of the graph",
+            "falls left and rises right",
+            "rises left and falls right"
+          ],
+          "answer": 2,
+          "explanation": "Like $x^3$, an odd-degree polynomial with positive leading coefficient goes down on the left and up on the right.",
+          "sourceRefs": [
+            {
+              "source": "openstax-algebra-trigonometry",
+              "locator": "ch. 5"
+            }
+          ]
+        }
+      ],
+      "practice": [
+        {
+          "kind": "computation",
+          "prompt": "Factor $p(x)=x^3+2x^2-5x-6$ completely over the reals, given that $x=2$ is a root. State each root and whether the graph crosses or touches the axis there.",
+          "rubric": [
+            "Divides by $(x-2)$ to get a quadratic quotient.",
+            "Factors the quotient as $(x+1)(x+3)$.",
+            "Lists roots $2$, $-1$, $-3$, each of multiplicity one, so the graph crosses at each."
+          ],
+          "solution": "Dividing by $(x-2)$ gives quotient $x^2+4x+3=(x+1)(x+3)$, so $p(x)=(x-2)(x+1)(x+3)$. The roots are $2$, $-1$, and $-3$, each with multiplicity one, and the graph crosses the $x$-axis at each of them.",
+          "sourceRefs": [
+            {
+              "synthesis": "Original factoring exercise."
+            }
+          ]
+        },
+        {
+          "kind": "computation",
+          "prompt": "For $f(x)=\\dfrac{x^2-9}{x^2+2x-3}$, find the domain, any holes (with the missing point's coordinates), and all asymptotes.",
+          "rubric": [
+            "Factors numerator and denominator correctly.",
+            "States the domain $\\mathbb{R}\\setminus\\{-3,1\\}$.",
+            "Identifies the hole at $x=-3$ with height $3/2$.",
+            "Identifies vertical asymptote $x=1$ and horizontal asymptote $y=1$."
+          ],
+          "solution": "Factoring, $f(x)=\\dfrac{(x-3)(x+3)}{(x+3)(x-1)}$, so the domain excludes $x=-3$ and $x=1$. The cancelled factor is $(x+3)$, giving a hole at $x=-3$ whose height is $(-3-3)/(-3-1)=3/2$. The surviving denominator root $x=1$ gives a vertical asymptote, and equal degrees with leading coefficients $1$ and $1$ give the horizontal asymptote $y=1$.",
+          "sourceRefs": [
+            {
+              "synthesis": "Original rational-function analysis exercise."
+            }
+          ]
+        },
+        {
+          "kind": "code",
+          "prompt": "Write Python code that evaluates $f(x)=\\dfrac{x^2-4}{x^2-x-2}$ at inputs approaching $2$ from both sides and at large inputs, and use the output to confirm the hole height and horizontal asymptote found in this unit. Explain why the code must not evaluate at $x=2$ itself.",
+          "rubric": [
+            "Code evaluates at points near but not equal to $2$, on both sides.",
+            "Output approaches $4/3$ near $2$ and $1$ for large inputs.",
+            "Explanation notes $f(2)$ is undefined (division by zero), which is exactly the hole."
+          ],
+          "solution": "```python\ndef f(x):\n    return (x**2 - 4) / (x**2 - x - 2)\n\nfor x in [1.9, 1.99, 2.01, 2.1, 100, 1000]:\n    print(x, round(f(x), 6))\n```\nThe values near $2$ close in on $4/3$ from both sides, and the values at $100$ and $1000$ close in on $1$, confirming the hole height and horizontal asymptote. Evaluating at $x=2$ raises a division-by-zero error because the original denominator vanishes there; the function has no value at the hole even though nearby values settle down.",
+          "sourceRefs": [
+            {
+              "synthesis": "Original coding exercise on numerical confirmation."
+            }
+          ]
+        },
+        {
+          "kind": "computation",
+          "prompt": "Sketch $g(x)=\\dfrac{(x-1)(x+3)}{(x-2)(x+5)}$ from its factored form: give the domain, intercepts, vertical and horizontal asymptotes, and the sign of $g$ on each interval between consecutive breaks, and verify one value numerically.",
+          "rubric": [
+            "Excludes $x=-5$ and $x=2$ from the domain and identifies both as vertical asymptotes (no factor cancels)",
+            "Gives $x$-intercepts $(-3,0)$ and $(1,0)$, $y$-intercept $(0,3/10)$, and horizontal asymptote $y=1$",
+            "Gives signs $+,-,+,-,+$ on $(-\\infty,-5)$, $(-5,-3)$, $(-3,1)$, $(1,2)$, $(2,\\infty)$",
+            "Verifies a value numerically, e.g. $g(0)=3/10$ or $g(3)=3/2$"
+          ],
+          "solution": "No factor cancels, so the domain excludes $x=-5$ and $x=2$, and both are vertical asymptotes. The numerator vanishes at $x=-3$ and $x=1$, so the $x$-intercepts are $(-3,0)$ and $(1,0)$; $g(0)=\\dfrac{(-1)(3)}{(-2)(5)}=\\dfrac{3}{10}$, so the $y$-intercept is $(0,3/10)$. Numerator and denominator have equal degree with leading coefficients $1$ and $1$, so $y=1$ is the horizontal asymptote. The breaks $-5,-3,1,2$ are all simple factors, so the sign flips at each; since $g(0)=3/10>0$ on $(-3,1)$, the signs on $(-\\infty,-5)$, $(-5,-3)$, $(-3,1)$, $(1,2)$, $(2,\\infty)$ are $+,-,+,-,+$. Each branch therefore crosses the axis only at $-3$ and $1$, blows up with the recorded sign beside $x=-5$ and $x=2$, and settles toward $y=1$ at both ends. Numeric check: $g(3)=\\dfrac{(2)(6)}{(1)(8)}=\\dfrac32$, positive and above $1$, matching the sign chart. That point lies above the asymptote, but the branch does not stay there: $g(x)-1=\\dfrac{7-x}{(x-2)(x+5)}$, so $g(7)=1$ and for $x>7$ the right-hand branch approaches $y=1$ from below (for example $g(8)=77/78<1$).",
+          "sourceRefs": [
+            {
+              "synthesis": "Original sketching exercise from factored form."
+            }
+          ]
+        }
+      ],
+      "codeNote": "Python exercise: evaluate rational functions near excluded inputs and at large inputs to confirm holes and asymptotes numerically.",
+      "lecture": {
+        "shortOutline": [
+          "Polynomials and degree",
+          "Roots and the factor theorem",
+          "Multiplicity and crossing behaviour",
+          "End behaviour from the leading term",
+          "Rational functions and domains",
+          "Holes versus vertical asymptotes",
+          "Horizontal asymptotes and sketching"
+        ],
+        "deepOutline": [
+          "What makes a polynomial tame",
+          "Degree and leading coefficient",
+          "Division and the remainder theorem",
+          "The factor theorem in both directions",
+          "Factoring a cubic from one root",
+          "Multiplicity: touch or cross",
+          "End behaviour and the leading term",
+          "Rational functions and excluded inputs",
+          "Holes versus surviving denominator roots",
+          "Vertical asymptotes and blow-up",
+          "Horizontal asymptotes by degree comparison",
+          "Sketching from factored form, checked numerically"
+        ]
+      }
+    },
+    {
+      "id": "exponentials-and-logarithms",
+      "title": "Exponentials & logarithms",
+      "minutes": 165,
+      "accelerated": true,
+      "prereqs": [
+        "polynomials-and-rational-functions",
+        "function-transformations-and-inverses"
+      ],
+      "entry": "Many quantities grow by a fixed percentage rather than a fixed amount: a population, a bank balance earning compound interest, or a radioactive sample decaying. Exponential functions model exactly this repeated multiplication, and logarithms are their inverses, answering the question of how many multiplications it takes to reach a target. That inverse relationship is why logarithms turn multiplication into addition and powers into products, which made them a computing tool long before calculators. This unit defines both families, proves the logarithm laws from the exponent laws, and solves equations involving each. The hook is doubling time: for exponential growth from a positive starting amount, the time to double is the same whatever that starting amount is.",
+      "objectives": [
+        "Evaluate and graph exponential functions, identifying growth versus decay from the base.",
+        "Convert between exponential and logarithmic form and evaluate logarithms exactly where possible.",
+        "Apply the product, quotient, and power laws of logarithms, respecting domain restrictions.",
+        "Solve exponential and logarithmic equations, rejecting solutions outside the domain."
+      ],
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "Exponential functions"
+        },
+        {
+          "type": "definition",
+          "title": "Exponential function",
+          "text": "For a base $a>0$ with $a\\ne 1$, the exponential function is $f(x)=a^x$, defined for every real $x$. Its values are always positive. When $a>1$ the function grows, multiplying by $a$ for each unit increase in $x$; when $0<a<1$ it decays toward zero. The graph passes through $(0,1)$ and has the $x$-axis as a horizontal asymptote on one side.",
+          "sourceRefs": [
+            {
+              "source": "openstax-precalculus",
+              "locator": "ch. 4"
+            },
+            {
+              "source": "openstax-algebra-trigonometry",
+              "locator": "ch. 6"
+            }
+          ]
+        },
+        {
+          "type": "para",
+          "text": "The exponent laws $a^{x+y}=a^xa^y$, $(a^x)^y=a^{xy}$, and $a^{-x}=1/a^x$ are what make exponentials computable. A special base is $e\\approx 2.71828$, chosen so that $e^x$ is its own rate of change, a fact calculus will exploit; its inverse is the natural logarithm $\\ln x$. Base $10$ gives the common logarithm $\\log x$.",
+          "sourceRefs": [
+            {
+              "source": "openstax-precalculus",
+              "locator": "ch. 4"
+            },
+            {
+              "source": "axler-precalculus",
+              "locator": "ch. 3, §3.5"
+            }
+          ]
+        },
+        {
+          "type": "diagram",
+          "kind": "plot",
+          "caption": "Graph of $y=2^x$: through $(0,1)$, doubling at each integer step, approaching the $x$-axis on the left.",
+          "data": {
+            "fn": "2^x",
+            "xMin": -3,
+            "xMax": 4
+          }
+        },
+        {
+          "type": "heading",
+          "text": "Logarithms as inverses"
+        },
+        {
+          "type": "definition",
+          "title": "Logarithm",
+          "text": "For $a>0$, $a\\ne 1$, and $y>0$, the logarithm $\\log_a y$ is the exponent $x$ such that $a^x=y$. So $\\log_a y=x$ and $a^x=y$ say the same thing, and the two operations undo each other: $a^{\\log_a y}=y$ for $y>0$ and $\\log_a(a^x)=x$ for all real $x$. Logarithms of zero or negative numbers are undefined in the reals, because $a^x$ is always positive.",
+          "sourceRefs": [
+            {
+              "source": "openstax-precalculus",
+              "locator": "ch. 4"
+            },
+            {
+              "source": "openstax-algebra-trigonometry",
+              "locator": "ch. 6"
+            }
+          ]
+        },
+        {
+          "type": "theorem",
+          "title": "Logarithm laws",
+          "text": "For $a>0$, $a\\ne 1$, and positive $u$ and $v$: $\\log_a(uv)=\\log_a u+\\log_a v$, $\\log_a(u/v)=\\log_a u-\\log_a v$, and $\\log_a(u^r)=r\\log_a u$ for any real $r$.",
+          "proof": "Write $u=a^s$ and $v=a^t$, so $s=\\log_a u$ and $t=\\log_a v$. Then $uv=a^{s+t}$, so $\\log_a(uv)=s+t=\\log_a u+\\log_a v$. The quotient law follows from $u/v=a^{s-t}$, and the power law from $u^r=(a^s)^r=a^{sr}$, giving $\\log_a(u^r)=sr=r\\log_a u$.",
+          "sourceRefs": [
+            {
+              "source": "openstax-precalculus",
+              "locator": "ch. 4"
+            },
+            {
+              "source": "axler-precalculus",
+              "locator": "ch. 3, §3.3"
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "title": "Solving an exponential equation",
+          "text": "Solve $3^{2x}=81$. Since $81=3^4$, the equation reads $3^{2x}=3^4$, and equal powers of the same base have equal exponents, so $2x=4$ and $x=2$. When the two sides cannot be written with a common base, take logarithms of both sides instead: $2^{x}=10$ gives $x\\ln 2=\\ln 10$, so $x=\\ln 10/\\ln 2\\approx 3.32$.",
+          "sourceRefs": [
+            {
+              "synthesis": "Original worked example, exact and logarithmic routes."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "title": "Solving a logarithmic equation",
+          "text": "Solve $\\log_2 x+\\log_2(x-2)=3$. The domain requires $x>2$. Combining with the product law gives $\\log_2(x(x-2))=3$, so $x(x-2)=2^3=8$, that is $x^2-2x-8=0$, with roots $x=4$ and $x=-2$. Only $x=4$ lies in the domain, so it is the sole solution; checking, $\\log_2 4+\\log_2 2=2+1=3$.",
+          "sourceRefs": [
+            {
+              "synthesis": "Original worked example with a rejected root."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "title": "Doubling time",
+          "text": "A quantity grows as $P(t)=P_0\\cdot 2^{t/5}$, doubling every $5$ time units. To find when it reaches ten times its start, solve $2^{t/5}=10$: taking $\\log_2$ of both sides gives $t/5=\\log_2 10\\approx 3.32$, so $t\\approx 16.6$ time units, for any positive starting amount $P_0>0$ (a zero starting amount stays zero and has no such growth time). This independence from the starting amount is the signature of exponential growth.",
+          "sourceRefs": [
+            {
+              "source": "openstax-algebra-trigonometry",
+              "locator": "ch. 6"
+            }
+          ]
+        },
+        {
+          "type": "counterexample",
+          "title": "Logarithms do not distribute over sums",
+          "text": "The identity $\\log_a(u+v)=\\log_a u+\\log_a v$ is false. With $a=2$, $u=4$, $v=4$: the left side is $\\log_2 8=3$, while the right side is $2+2=4$. The product law works because exponents add when powers multiply; nothing similar happens for a sum inside the logarithm.",
+          "sourceRefs": [
+            {
+              "synthesis": "Original counterexample with explicit numbers."
+            }
+          ]
+        },
+        {
+          "type": "warning",
+          "title": "Common error",
+          "text": "Every logarithm in an equation imposes a domain condition: its argument must be positive. Combining logarithms can produce algebraic roots that violate the original domain, as in the worked example above, so candidate solutions must always be checked against the original equation, not the combined one."
+        },
+        {
+          "type": "list",
+          "items": [
+            "Change of base: $\\log_a y=\\dfrac{\\ln y}{\\ln a}$, which lets any logarithm be computed from natural logarithms.",
+            "$\\log_a 1=0$ and $\\log_a a=1$ for every valid base.",
+            "Growth with base above $1$ eventually outruns every polynomial; decay with base below $1$ approaches zero but never reaches it."
+          ]
+        },
+        {
+          "type": "code",
+          "language": "python",
+          "code": "import math\n\nprint(math.log(10) / math.log(2))  # log base 2 of 10\nprint(2 ** (math.log(10) / math.log(2)))  # back to 10\nfor t in [0, 5, 10, 15]:\n    print(t, 2 ** (t / 5))",
+          "caption": "Change of base gives log2(10) near 3.3219, exponentiating returns approximately 10 (floating-point rounding gives 10.000000000000002), and the growth factor doubles every 5 units."
+        }
+      ],
+      "cards": [
+        {
+          "front": "Convert $\\log_3 81=4$ to exponential form.",
+          "back": "$3^4=81$. The logarithm is the exponent to which the base must be raised.",
+          "sourceRefs": [
+            {
+              "source": "openstax-precalculus",
+              "locator": "ch. 4"
+            }
+          ]
+        },
+        {
+          "front": "State the three logarithm laws.",
+          "back": "For positive arguments: $\\log_a(uv)=\\log_a u+\\log_a v$, $\\log_a(u/v)=\\log_a u-\\log_a v$, and $\\log_a(u^r)=r\\log_a u$.",
+          "sourceRefs": [
+            {
+              "source": "openstax-algebra-trigonometry",
+              "locator": "ch. 6"
+            }
+          ]
+        },
+        {
+          "front": "Why is $\\log_a 0$ undefined?",
+          "back": "Because $a^x$ is positive for every real $x$, no exponent produces $0$ (or any negative number).",
+          "sourceRefs": [
+            {
+              "source": "axler-precalculus",
+              "locator": "ch. 3, §3.1"
+            }
+          ]
+        },
+        {
+          "front": "Solve $5^x=125$.",
+          "back": "$125=5^3$, so $x=3$.",
+          "sourceRefs": [
+            {
+              "synthesis": "Original exact-value drill."
+            }
+          ]
+        },
+        {
+          "front": "What is $\\ln(e^7)$, and what is $e^{\\ln 7}$?",
+          "back": "Both equal $7$: $\\ln(e^7)=7$ and $e^{\\ln 7}=7$, since $\\ln$ and $e^x$ are inverses.",
+          "sourceRefs": [
+            {
+              "source": "openstax-precalculus",
+              "locator": "ch. 4"
+            }
+          ]
+        },
+        {
+          "front": "How is $\\log_7 20$ computed with natural logarithms?",
+          "back": "By change of base: $\\log_7 20=\\ln 20/\\ln 7$.",
+          "sourceRefs": [
+            {
+              "source": "openstax-algebra-trigonometry",
+              "locator": "ch. 6"
+            }
+          ]
+        },
+        {
+          "front": "A quantity decays as $Q(t)=Q_0(1/2)^{t/3}$. What is its half-life?",
+          "back": "$3$ time units: at $t=3$ the factor is $(1/2)^1=1/2$, halving the quantity regardless of $Q_0$.",
+          "sourceRefs": [
+            {
+              "synthesis": "Original half-life drill."
+            }
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "q": "$\\log_2 32$ equals:",
+          "options": [
+            "$4$",
+            "$5$",
+            "$6$",
+            "$16$"
+          ],
+          "answer": 1,
+          "explanation": "$2^5=32$, so the exponent needed is $5$.",
+          "sourceRefs": [
+            {
+              "source": "openstax-precalculus",
+              "locator": "ch. 4"
+            }
+          ]
+        },
+        {
+          "q": "The solution of $2^{x+1}=16$ is:",
+          "options": [
+            "$x=2$",
+            "$x=4$",
+            "$x=3$",
+            "$x=8$"
+          ],
+          "answer": 2,
+          "explanation": "$16=2^4$, so $x+1=4$ and $x=3$.",
+          "sourceRefs": [
+            {
+              "synthesis": "Original exponential-equation item."
+            }
+          ]
+        },
+        {
+          "q": "For $a>0$, $a\\ne1$ and $u,v>0$, $\\log_a(u^3v)$ expands to:",
+          "options": [
+            "$3\\log_a u+\\log_a v$",
+            "$\\log_a u^3\\cdot\\log_a v$",
+            "$3(\\log_a u+\\log_a v)$",
+            "$\\log_a u+3\\log_a v$"
+          ],
+          "answer": 0,
+          "explanation": "The product law splits $u^3v$ into $\\log_a(u^3)+\\log_a v$, and the power law turns $\\log_a(u^3)$ into $3\\log_a u$. The hypotheses $a>0$, $a\\ne1$, $u,v>0$ are what licence these laws over the reals.",
+          "sourceRefs": [
+            {
+              "source": "openstax-algebra-trigonometry",
+              "locator": "ch. 6"
+            }
+          ]
+        },
+        {
+          "q": "Which value is in the domain of $\\log(x-3)$?",
+          "options": [
+            "$x=3$",
+            "$x=0$",
+            "$x=2$",
+            "$x=4$"
+          ],
+          "answer": 3,
+          "explanation": "The argument must be positive: $x-3>0$ means $x>3$, and only $4$ qualifies.",
+          "sourceRefs": [
+            {
+              "source": "axler-precalculus",
+              "locator": "ch. 3, §3.1"
+            }
+          ]
+        },
+        {
+          "q": "If $e^{2x}=e^{x+3}$, then $x$ equals:",
+          "options": [
+            "$3$",
+            "$-3$",
+            "$1$",
+            "$0$"
+          ],
+          "answer": 0,
+          "explanation": "Equal powers of the same base have equal exponents: $2x=x+3$ gives $x=3$.",
+          "sourceRefs": [
+            {
+              "synthesis": "Original equal-bases item."
+            }
+          ]
+        },
+        {
+          "q": "A culture doubles every hour from $500$ cells. After $4$ hours it has:",
+          "options": [
+            "$2000$ cells",
+            "$4000$ cells",
+            "$8000$ cells",
+            "$2500$ cells"
+          ],
+          "answer": 2,
+          "explanation": "Four doublings multiply by $2^4=16$, and $500\\cdot 16=8000$.",
+          "sourceRefs": [
+            {
+              "source": "openstax-algebra-trigonometry",
+              "locator": "ch. 6"
+            }
+          ]
+        },
+        {
+          "q": "The equation $\\log_2 x+\\log_2(x-2)=3$ has solutions:",
+          "options": [
+            "$x=4$ and $x=-2$",
+            "no real solutions",
+            "$x=-2$ only",
+            "$x=4$ only"
+          ],
+          "answer": 3,
+          "explanation": "Combining gives roots $4$ and $-2$, but the domain requires $x>2$, leaving only $x=4$.",
+          "sourceRefs": [
+            {
+              "synthesis": "Original domain-rejection item."
+            }
+          ]
+        }
+      ],
+      "practice": [
+        {
+          "kind": "proof",
+          "prompt": "Prove the quotient law $\\log_a(u/v)=\\log_a u-\\log_a v$ for $a>0$, $a\\ne 1$, and $u,v>0$, starting from the definition of logarithm.",
+          "rubric": [
+            "Writes $u=a^s$ and $v=a^t$ with $s=\\log_a u$, $t=\\log_a v$.",
+            "Uses the exponent law $a^s/a^t=a^{s-t}$.",
+            "Concludes $\\log_a(u/v)=s-t$ as required."
+          ],
+          "solution": "Let $s=\\log_a u$ and $t=\\log_a v$, so $u=a^s$ and $v=a^t$ by the definition of logarithm. Then $u/v=a^s/a^t=a^{s-t}$ by the exponent laws, so the exponent that produces $u/v$ from base $a$ is $s-t$. That is, $\\log_a(u/v)=s-t=\\log_a u-\\log_a v$.",
+          "sourceRefs": [
+            {
+              "source": "axler-precalculus",
+              "locator": "ch. 3, §3.3"
+            }
+          ]
+        },
+        {
+          "kind": "computation",
+          "prompt": "Solve $4^{x-1}=8^{x}$ exactly.",
+          "rubric": [
+            "Rewrites both sides as powers of $2$: $2^{2x-2}=2^{3x}$.",
+            "Equates exponents: $2x-2=3x$.",
+            "Obtains $x=-2$ and verifies by substitution."
+          ],
+          "solution": "Writing both sides with base $2$ gives $(2^2)^{x-1}=(2^3)^x$, i.e. $2^{2x-2}=2^{3x}$. Equal powers have equal exponents, so $2x-2=3x$ and $x=-2$. Checking: $4^{-3}=1/64$ and $8^{-2}=1/64$, as required.",
+          "sourceRefs": [
+            {
+              "synthesis": "Original common-base exercise."
+            }
+          ]
+        },
+        {
+          "kind": "code",
+          "prompt": "Using Python, tabulate a balance of $1000$ growing at $5\\%$ per year, compounded yearly, for years $0$ through $10$, and find the first year the balance exceeds $1500$. Compare with solving $1000(1.05)^t=1500$ using logarithms.",
+          "rubric": [
+            "Code computes $1000(1.05)^t$ for integer years and identifies the first year above $1500$.",
+            "Logarithm solution gives $t=\\ln(1.5)/\\ln(1.05)\\approx 8.31$.",
+            "Explanation reconciles the two: the balance first exceeds $1500$ at year $9$."
+          ],
+          "solution": "```python\nimport math\n\nfor t in range(11):\n    balance = 1000 * 1.05**t\n    print(t, round(balance, 2))\nprint(\"crossing time:\", math.log(1.5) / math.log(1.05))\n```\nThe balance at year $8$ is about $1477.46$ and at year $9$ about $1551.33$, so year $9$ is the first above $1500$. Solving exactly, $t=\\ln(1.5)/\\ln(1.05)\\approx 8.31$ years, which lies between years $8$ and $9$, consistent with the table.",
+          "sourceRefs": [
+            {
+              "synthesis": "Original coding exercise on compound growth."
+            }
+          ]
+        }
+      ],
+      "codeNote": "Python exercise: tabulate compound growth and compare the first crossing year with the exact logarithmic solution.",
+      "lecture": {
+        "shortOutline": [
+          "Repeated multiplication as a function",
+          "Growth, decay, and the base",
+          "Logarithms as inverse exponents",
+          "The three logarithm laws",
+          "Solving exponential equations",
+          "Solving logarithmic equations safely",
+          "Doubling time and half-life"
+        ],
+        "deepOutline": [
+          "From repeated addition to repeated multiplication",
+          "Exponential functions and their graphs",
+          "Exponent laws as computing rules",
+          "The base e and natural logarithm",
+          "Logarithms defined as inverse exponents",
+          "Domain: why arguments must be positive",
+          "Proving the logarithm laws",
+          "Change of base",
+          "Exponential equations: common base or logarithms",
+          "Logarithmic equations and rejected roots",
+          "Doubling time independent of the start",
+          "Growth models and their limits"
+        ]
+      }
+    },
+    {
+      "id": "trigonometric-functions",
+      "title": "Trigonometric functions",
+      "minutes": 180,
+      "accelerated": true,
+      "prereqs": [
+        "exponentials-and-logarithms",
+        "function-transformations-and-inverses"
+      ],
+      "entry": "Trigonometry begins with a simple question: given an angle, what are the coordinates of the point you reach by rotating around a circle? The sine and cosine functions answer it, and because rotation repeats every full turn, they are the natural language for anything periodic: tides, sound waves, alternating current, and circular motion. This unit defines sine, cosine, and tangent on the unit circle, measures angles in radians, and reads off exact values at special angles. It then stretches and shifts the basic waves to model real oscillations. The hook is that a single point walking around a circle generates both the sine and cosine waves at once.",
+      "objectives": [
+        "Define sine and cosine for any real angle, and tangent where it is defined, using the unit circle, in radians.",
+        "Evaluate the trigonometric functions exactly at the standard special angles.",
+        "Determine the sign of each function by quadrant and use reference angles for large or negative angles.",
+        "Read amplitude, period, phase shift, and midline from a transformed sine or cosine formula."
+      ],
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "Angles, radians, and the unit circle"
+        },
+        {
+          "type": "definition",
+          "title": "Radian measure",
+          "text": "An angle in radians is measured by arc length on a circle of radius $1$: rotating through $\\theta$ radians travels arc length $|\\theta|$ along the unit circle. A full turn is $2\\pi$ radians, a half turn is $\\pi$, and a quarter turn is $\\pi/2$. To convert, multiply degrees by $\\pi/180$ to get radians and multiply radians by $180/\\pi$ to get degrees; for example $135$ degrees is $135\\cdot\\pi/180=3\\pi/4$ radians. Radians are the default in higher mathematics because formulas such as arc length $s=r\\theta$ need no conversion factor.",
+          "sourceRefs": [
+            {
+              "source": "openstax-precalculus",
+              "locator": "ch. 5"
+            },
+            {
+              "source": "openstax-algebra-trigonometry",
+              "locator": "ch. 7"
+            }
+          ]
+        },
+        {
+          "type": "definition",
+          "title": "Sine, cosine, tangent",
+          "text": "For a real angle $\\theta$, let $P$ be the point reached by rotating $(1,0)$ around the unit circle through $\\theta$ radians, counterclockwise for positive $\\theta$. Then $\\cos\\theta$ is the $x$-coordinate of $P$ and $\\sin\\theta$ is its $y$-coordinate. The tangent is $\\tan\\theta=\\sin\\theta/\\cos\\theta$, defined whenever $\\cos\\theta\\ne 0$. The reciprocal functions are $\\sec\\theta=1/\\cos\\theta$, defined whenever $\\cos\\theta\\ne 0$, and $\\csc\\theta=1/\\sin\\theta$ and $\\cot\\theta=\\cos\\theta/\\sin\\theta$, each defined whenever $\\sin\\theta\\ne 0$.",
+          "sourceRefs": [
+            {
+              "source": "openstax-precalculus",
+              "locator": "ch. 5"
+            },
+            {
+              "source": "axler-precalculus",
+              "locator": "ch. 4, §4.3"
+            }
+          ]
+        },
+        {
+          "type": "diagram",
+          "kind": "geometry",
+          "caption": "The unit circle point $P=(\\cos\\theta,\\sin\\theta)$ at $\\theta=\\pi/6$, with its projections onto the axes.",
+          "data": {
+            "points": {
+              "O": [
+                0,
+                0
+              ],
+              "A": [
+                1,
+                0
+              ],
+              "P": [
+                0.866,
+                0.5
+              ],
+              "X": [
+                0.866,
+                0
+              ],
+              "Y": [
+                0,
+                0.5
+              ]
+            },
+            "segments": [
+              [
+                "O",
+                "A"
+              ],
+              [
+                "O",
+                "P"
+              ],
+              [
+                "P",
+                "X"
+              ],
+              [
+                "P",
+                "Y"
+              ]
+            ]
+          }
+        },
+        {
+          "type": "theorem",
+          "title": "Pythagorean identity and periodicity",
+          "text": "For every real $\\theta$, $\\sin^2\\theta+\\cos^2\\theta=1$. Sine and cosine repeat with period $2\\pi$: $\\sin(\\theta+2\\pi)=\\sin\\theta$ and $\\cos(\\theta+2\\pi)=\\cos\\theta$. Tangent repeats with period $\\pi$.",
+          "proof": "The point $P=(\\cos\\theta,\\sin\\theta)$ lies on the unit circle $x^2+y^2=1$, which is exactly the identity. Adding $2\\pi$ is one extra full turn, returning to the same point, so both coordinates repeat. Adding $\\pi$ moves $P$ to the opposite point $(-\\cos\\theta,-\\sin\\theta)$, and the ratio $\\sin/\\cos$ is unchanged, so tangent has period $\\pi$.",
+          "sourceRefs": [
+            {
+              "source": "openstax-precalculus",
+              "locator": "ch. 5"
+            },
+            {
+              "source": "openstax-algebra-trigonometry",
+              "locator": "ch. 7"
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "title": "Exact values at a special angle",
+          "text": "At $\\theta=\\pi/6$ ($30$ degrees), the unit-circle point is $P=(\\sqrt{3}/2,\\,1/2)$, so $\\cos(\\pi/6)=\\sqrt{3}/2$, $\\sin(\\pi/6)=1/2$, and $\\tan(\\pi/6)=(1/2)/(\\sqrt{3}/2)=1/\\sqrt{3}$. At $\\theta=\\pi/4$ the coordinates are equal, $P=(\\sqrt{2}/2,\\,\\sqrt{2}/2)$, giving $\\tan(\\pi/4)=1$. These exact values come from the geometry of the $30$-$60$-$90$ and $45$-$45$-$90$ triangles.",
+          "sourceRefs": [
+            {
+              "source": "openstax-precalculus",
+              "locator": "ch. 5"
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "title": "Using a reference angle",
+          "text": "Evaluate $\\sin(7\\pi/6)$. The angle $7\\pi/6=\\pi+\\pi/6$ points into the third quadrant, opposite the point at $\\pi/6$, so both coordinates change sign: $\\sin(7\\pi/6)=-\\sin(\\pi/6)=-1/2$ and $\\cos(7\\pi/6)=-\\sqrt{3}/2$. In general, the reference angle (the acute angle to the $x$-axis) gives the magnitude, and the quadrant gives the sign: sine is positive in quadrants I and II, cosine in I and IV, tangent in I and III. For a large or negative angle, first reduce by whole revolutions: $-13\\pi/6+2\\pi=-\\pi/6$, so $\\sin(-13\\pi/6)=-1/2$ and $\\cos(-13\\pi/6)=\\sqrt{3}/2$; likewise $25\\pi/3-8\\pi=\\pi/3$, so $\\sin(25\\pi/3)=\\sqrt{3}/2$.",
+          "sourceRefs": [
+            {
+              "synthesis": "Original worked example on reference angles and signs."
+            }
+          ]
+        },
+        {
+          "type": "para",
+          "text": "The formula $y=A\\sin(B(x-D))+C$ with $A\\ne0$ and $B\\ne0$ describes a wave with amplitude $|A|$ (half the distance from peak to trough), least positive period $2\\pi/|B|$, phase shift $D$ (the graph shifts right when $D>0$), and midline $y=C$. (If $A=0$ or $B=0$ the function is constant and has no least positive period.) The same reading applies with cosine in place of sine. Every parameter has a direct geometric meaning, which is why this form is used to model tides, sound, and seasonal cycles.",
+          "sourceRefs": [
+            {
+              "source": "openstax-precalculus",
+              "locator": "ch. 6"
+            },
+            {
+              "source": "openstax-algebra-trigonometry",
+              "locator": "ch. 8"
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "title": "Reading a transformed wave",
+          "text": "For $y=3\\sin(2(x-\\pi/4))+1$: the amplitude is $3$, the period is $2\\pi/2=\\pi$, the phase shift is $\\pi/4$ to the right, and the midline is $y=1$. The maximum value is $1+3=4$ and the minimum is $1-3=-2$. One full cycle fits in any interval of length $\\pi$, for instance from $x=\\pi/4$ to $x=5\\pi/4$.",
+          "sourceRefs": [
+            {
+              "synthesis": "Original worked example reading wave parameters."
+            }
+          ]
+        },
+        {
+          "type": "diagram",
+          "kind": "plot",
+          "caption": "Graph of $y=\\sin x$ over two periods: amplitude $1$, period $2\\pi$, zeros at multiples of $\\pi$.",
+          "data": {
+            "fn": "sin(x)",
+            "xMin": -6.283,
+            "xMax": 6.283
+          }
+        },
+        {
+          "type": "counterexample",
+          "title": "Sine is not one-to-one",
+          "text": "Knowing $\\sin\\theta=1/2$ does not determine $\\theta$: both $\\theta=\\pi/6$ and $\\theta=5\\pi/6$ give sine $1/2$, as do all angles differing from these by full turns. Sine is therefore not one-to-one on $\\mathbb{R}$, so its domain must be restricted (conventionally to $[-\\pi/2,\\pi/2]$) before an inverse sine can be defined. Solving a trigonometric equation can accordingly give a repeating family of solutions, as here, or none at all: $\\sin\\theta=2$ has no solution because sine never exceeds $1$.",
+          "sourceRefs": [
+            {
+              "source": "openstax-precalculus",
+              "locator": "ch. 6"
+            }
+          ]
+        },
+        {
+          "type": "warning",
+          "title": "Common error",
+          "text": "Check whether an angle is in radians or degrees before evaluating. In this course angles are in radians unless stated otherwise: $\\sin(\\pi/2)=1$, but $\\sin(90)$ with $90$ radians is approximately $0.894$, not $1$. Code libraries such as Python's math module use radians, but many handheld calculators start in degree mode, so check the mode indicator rather than assuming."
+        },
+        {
+          "type": "list",
+          "items": [
+            "Even and odd symmetry: $\\cos(-\\theta)=\\cos\\theta$ and $\\sin(-\\theta)=-\\sin\\theta$, visible from reflecting the unit-circle point across the $x$-axis.",
+            "Tangent is undefined at $\\theta=\\pi/2+k\\pi$ for integers $k$, where cosine vanishes and the graph has vertical asymptotes.",
+            "Sine and cosine outputs always lie in $[-1,1]$; tangent takes every real value."
+          ]
+        },
+        {
+          "type": "code",
+          "language": "python",
+          "code": "import math\n\nfor deg in [0, 30, 45, 60, 90]:\n    t = math.radians(deg)\n    print(deg, round(math.cos(t), 6), round(math.sin(t), 6))",
+          "caption": "Cosine and sine at the special angles; compare with the exact values sqrt(3)/2, sqrt(2)/2, 1/2."
+        }
+      ],
+      "cards": [
+        {
+          "front": "What are $\\sin\\theta$ and $\\cos\\theta$ on the unit circle?",
+          "back": "If rotating $(1,0)$ by $\\theta$ radians reaches $P$, then $\\cos\\theta$ is the $x$-coordinate of $P$ and $\\sin\\theta$ is the $y$-coordinate.",
+          "sourceRefs": [
+            {
+              "source": "openstax-precalculus",
+              "locator": "ch. 5"
+            }
+          ]
+        },
+        {
+          "front": "Give $\\sin(\\pi/3)$, $\\cos(\\pi/3)$, and $\\tan(\\pi/3)$.",
+          "back": "$\\sin(\\pi/3)=\\sqrt{3}/2$, $\\cos(\\pi/3)=1/2$, $\\tan(\\pi/3)=\\sqrt{3}$.",
+          "sourceRefs": [
+            {
+              "source": "openstax-algebra-trigonometry",
+              "locator": "ch. 7"
+            }
+          ]
+        },
+        {
+          "front": "In which quadrants is tangent positive?",
+          "back": "Quadrants I and III, where sine and cosine have the same sign.",
+          "sourceRefs": [
+            {
+              "synthesis": "Original sign-rule drill."
+            }
+          ]
+        },
+        {
+          "front": "What is the period of $y=\\sin(3x)$?",
+          "back": "$2\\pi/3$: the period is $2\\pi/|B|$ with $B=3$.",
+          "sourceRefs": [
+            {
+              "source": "openstax-precalculus",
+              "locator": "ch. 6"
+            }
+          ]
+        },
+        {
+          "front": "State the Pythagorean identity and where it comes from.",
+          "back": "$\\sin^2\\theta+\\cos^2\\theta=1$, because $(\\cos\\theta,\\sin\\theta)$ lies on the unit circle $x^2+y^2=1$.",
+          "sourceRefs": [
+            {
+              "source": "axler-precalculus",
+              "locator": "ch. 4, §4.3"
+            }
+          ]
+        },
+        {
+          "front": "Evaluate $\\cos(\\pi)$ and $\\sin(\\pi)$.",
+          "back": "A half turn reaches $(-1,0)$, so $\\cos\\pi=-1$ and $\\sin\\pi=0$.",
+          "sourceRefs": [
+            {
+              "synthesis": "Original exact-value drill."
+            }
+          ]
+        },
+        {
+          "front": "For $y=-2\\cos(x)+5$, what are the amplitude and midline?",
+          "back": "Amplitude $2$ (the negative sign flips the wave) and midline $y=5$, so values range from $3$ to $7$.",
+          "sourceRefs": [
+            {
+              "source": "openstax-algebra-trigonometry",
+              "locator": "ch. 8"
+            }
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "q": "$\\sin(\\pi/2)$ equals:",
+          "options": [
+            "$0$",
+            "$1$",
+            "$-1$",
+            "$\\dfrac{\\sqrt{2}}{2}$"
+          ],
+          "answer": 1,
+          "explanation": "A quarter turn reaches $(0,1)$, whose $y$-coordinate is $1$.",
+          "sourceRefs": [
+            {
+              "source": "openstax-precalculus",
+              "locator": "ch. 5"
+            }
+          ]
+        },
+        {
+          "q": "An angle of $\\dfrac{3\\pi}{4}$ radians is, in degrees:",
+          "options": [
+            "$120$ degrees",
+            "$150$ degrees",
+            "$135$ degrees",
+            "$225$ degrees"
+          ],
+          "answer": 2,
+          "explanation": "Multiplying by $180/\\pi$ gives $3\\cdot 180/4=135$ degrees.",
+          "sourceRefs": [
+            {
+              "source": "openstax-algebra-trigonometry",
+              "locator": "ch. 7"
+            }
+          ]
+        },
+        {
+          "q": "In quadrant III, the signs of sine and cosine are:",
+          "options": [
+            "both positive",
+            "sine positive, cosine negative",
+            "sine negative, cosine positive",
+            "both negative"
+          ],
+          "answer": 3,
+          "explanation": "Quadrant III points have negative $x$- and $y$-coordinates, so both cosine and sine are negative.",
+          "sourceRefs": [
+            {
+              "synthesis": "Original quadrant-sign item."
+            }
+          ]
+        },
+        {
+          "q": "The least positive period of $y=4\\sin(2x)$ is:",
+          "options": [
+            "$\\pi$",
+            "$2\\pi$",
+            "$4\\pi$",
+            "$\\dfrac{\\pi}{2}$"
+          ],
+          "answer": 0,
+          "explanation": "The least positive period is $2\\pi/|B|=2\\pi/2=\\pi$ (multiples such as $2\\pi$ are also periods, but not the least); the amplitude $4$ does not affect it.",
+          "sourceRefs": [
+            {
+              "source": "openstax-precalculus",
+              "locator": "ch. 6"
+            }
+          ]
+        },
+        {
+          "q": "$\\tan\\theta$ is undefined when:",
+          "options": [
+            "$\\sin\\theta=0$",
+            "$\\theta=\\pi$",
+            "$\\theta=0$",
+            "$\\cos\\theta=0$"
+          ],
+          "answer": 3,
+          "explanation": "Tangent is $\\sin\\theta/\\cos\\theta$, undefined exactly where the denominator $\\cos\\theta$ vanishes.",
+          "sourceRefs": [
+            {
+              "source": "axler-precalculus",
+              "locator": "ch. 4, §4.4"
+            }
+          ]
+        },
+        {
+          "q": "If $\\sin\\theta=3/5$ and $\\theta$ is in quadrant II, then $\\cos\\theta$ is:",
+          "options": [
+            "$4/5$",
+            "$-3/5$",
+            "$-4/5$",
+            "$3/4$"
+          ],
+          "answer": 2,
+          "explanation": "The identity gives $\\cos^2\\theta=1-9/25=16/25$, and cosine is negative in quadrant II, so $\\cos\\theta=-4/5$.",
+          "sourceRefs": [
+            {
+              "synthesis": "Original identity-and-quadrant item."
+            }
+          ]
+        },
+        {
+          "q": "The maximum value of $y=2\\sin(x)-3$ is:",
+          "options": [
+            "$-1$",
+            "$2$",
+            "$5$",
+            "$-3$"
+          ],
+          "answer": 0,
+          "explanation": "Sine peaks at $1$, so the maximum is $2\\cdot 1-3=-1$.",
+          "sourceRefs": [
+            {
+              "source": "openstax-algebra-trigonometry",
+              "locator": "ch. 8"
+            }
+          ]
+        }
+      ],
+      "practice": [
+        {
+          "kind": "computation",
+          "prompt": "Evaluate $\\sin(5\\pi/4)$, $\\cos(5\\pi/4)$, and $\\tan(5\\pi/4)$ exactly, explaining the reference angle and quadrant signs.",
+          "rubric": [
+            "Identifies reference angle $\\pi/4$ in quadrant III.",
+            "Gives $\\sin(5\\pi/4)=\\cos(5\\pi/4)=-\\sqrt{2}/2$.",
+            "Gives $\\tan(5\\pi/4)=1$ as the ratio of two equal negatives."
+          ],
+          "solution": "The angle $5\\pi/4=\\pi+\\pi/4$ lies in quadrant III with reference angle $\\pi/4$, so both coordinates are negative with magnitude $\\sqrt{2}/2$: $\\sin(5\\pi/4)=-\\sqrt{2}/2$ and $\\cos(5\\pi/4)=-\\sqrt{2}/2$. Their ratio is $\\tan(5\\pi/4)=1$.",
+          "sourceRefs": [
+            {
+              "synthesis": "Original exact-value exercise."
+            }
+          ]
+        },
+        {
+          "kind": "computation",
+          "prompt": "A tide height is modelled by $h(t)=2.5\\sin\\left(\\dfrac{\\pi}{6}(t-3)\\right)+4$ metres, with $t$ in hours. Find the period, the maximum and minimum heights, and the height at $t=3$.",
+          "rubric": [
+            "Period $2\\pi/(\\pi/6)=12$ hours.",
+            "Maximum $6.5$ m and minimum $1.5$ m from midline $4$ and amplitude $2.5$.",
+            "At $t=3$ the sine term vanishes, so $h(3)=4$ m."
+          ],
+          "solution": "The period is $2\\pi/(\\pi/6)=12$ hours. The midline is $4$ and the amplitude is $2.5$, so heights range from $1.5$ m to $6.5$ m. At $t=3$ the argument of sine is $0$, so $h(3)=4$ m, the midline height, on the way up.",
+          "sourceRefs": [
+            {
+              "synthesis": "Original modelling exercise with wave parameters."
+            }
+          ]
+        },
+        {
+          "kind": "proof",
+          "prompt": "Prove that $\\cos(-\\theta)=\\cos\\theta$ and $\\sin(-\\theta)=-\\sin\\theta$ for every real $\\theta$, using the unit circle.",
+          "rubric": [
+            "Describes the points for $\\theta$ and $-\\theta$ as reflections across the $x$-axis.",
+            "Notes the $x$-coordinate is unchanged and the $y$-coordinate changes sign.",
+            "Concludes both identities for all real $\\theta$."
+          ],
+          "solution": "Rotating $(1,0)$ by $-\\theta$ instead of $\\theta$ reflects the endpoint across the $x$-axis: if $P=(\\cos\\theta,\\sin\\theta)$ is the point for $\\theta$, the point for $-\\theta$ is $(\\cos\\theta,-\\sin\\theta)$. Reading off coordinates gives $\\cos(-\\theta)=\\cos\\theta$ and $\\sin(-\\theta)=-\\sin\\theta$.",
+          "sourceRefs": [
+            {
+              "source": "axler-precalculus",
+              "locator": "ch. 4, §4.3"
+            }
+          ]
+        }
+      ],
+      "codeNote": "Python exercise: evaluate sine and cosine at special angles with math.radians and compare against exact values; all library trig functions take radians.",
+      "lecture": {
+        "shortOutline": [
+          "Rotation and the unit circle",
+          "Radians as arc length",
+          "Sine, cosine, tangent defined",
+          "Special angles and exact values",
+          "Quadrant signs and reference angles",
+          "Periodicity and the Pythagorean identity",
+          "Amplitude, period, phase, midline"
+        ],
+        "deepOutline": [
+          "Why periodic phenomena need new functions",
+          "Radians: angle as arc length",
+          "The unit circle definition",
+          "Tangent and the reciprocal functions",
+          "Exact values from special triangles",
+          "Reference angles and quadrant signs",
+          "The Pythagorean identity",
+          "Periodicity of sine, cosine, tangent",
+          "Even and odd symmetry",
+          "Transformed waves and their parameters",
+          "Modelling a tide",
+          "Radians versus degrees in computation"
+        ]
+      }
+    },
+    {
+      "id": "trig-identities-and-equations",
+      "title": "Trig identities & equations",
+      "minutes": 180,
+      "accelerated": false,
+      "prereqs": [
+        "trigonometric-functions"
+      ],
+      "entry": "An identity is an equation that holds for every input where both sides are defined, while an equation in the usual sense holds only for particular inputs that we must find. Trigonometry has a rich stock of identities because sine and cosine are coordinates of a point on a circle, so geometry forces many relations among them. This unit proves the key identities, uses them to simplify expressions and compute exact values, and then solves trigonometric equations, where periodicity means solutions come in repeating families. The hook is compression: a sum of two sinusoidal waves of the same frequency is always a single sinusoidal wave (possibly of zero amplitude, when they cancel), and the sum formulas are what make that visible.",
+      "objectives": [
+        "Distinguish an identity from a conditional equation and prove simple identities from known ones.",
+        "Apply the sum, difference, and double-angle formulas to compute exact values.",
+        "Solve trigonometric equations on a given interval and describe all solutions using periodicity.",
+        "Avoid losing or inventing solutions when dividing, squaring, or taking square roots."
+      ],
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "Identities versus equations"
+        },
+        {
+          "type": "definition",
+          "title": "Identity and conditional equation",
+          "text": "A trigonometric identity is an equality that holds for every angle where both sides are defined, such as $\\sin^2\\theta+\\cos^2\\theta=1$. A conditional equation, such as $\\sin\\theta=1/2$, holds only for specific angles. Proving an identity means transforming one side into the other using known identities; solving an equation means finding all angles that satisfy it.",
+          "sourceRefs": [
+            {
+              "source": "openstax-precalculus",
+              "locator": "ch. 7"
+            },
+            {
+              "source": "openstax-algebra-trigonometry",
+              "locator": "ch. 9"
+            }
+          ]
+        },
+        {
+          "type": "theorem",
+          "title": "Sum and difference formulas",
+          "text": "For all real $\\alpha$ and $\\beta$: $\\sin(\\alpha+\\beta)=\\sin\\alpha\\cos\\beta+\\cos\\alpha\\sin\\beta$ and $\\cos(\\alpha+\\beta)=\\cos\\alpha\\cos\\beta-\\sin\\alpha\\sin\\beta$. Replacing $\\beta$ by $-\\beta$ gives the difference formulas, and setting $\\beta=\\alpha$ gives the double-angle formulas $\\sin(2\\alpha)=2\\sin\\alpha\\cos\\alpha$ and $\\cos(2\\alpha)=\\cos^2\\alpha-\\sin^2\\alpha=2\\cos^2\\alpha-1=1-2\\sin^2\\alpha$.",
+          "proof": "One proof compares chord lengths on the unit circle: the distance between the points at angles $\\alpha+\\beta$ and $0$ equals the distance between the points at angles $\\alpha$ and $-\\beta$, since both pairs are separated by the same angle. Expanding both squared distances with the coordinate definitions and simplifying with $\\sin^2+\\cos^2=1$ yields the cosine sum formula; the sine formula follows from $\\sin t=\\cos(\\pi/2-t)$ and the cosine formula. The difference and double-angle versions are then substitutions, using evenness of cosine and oddness of sine.",
+          "sourceRefs": [
+            {
+              "source": "openstax-precalculus",
+              "locator": "ch. 7"
+            },
+            {
+              "source": "axler-precalculus",
+              "locator": "ch. 5, §5.6"
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "title": "An exact value from a difference formula",
+          "text": "Compute $\\cos(\\pi/12)$ exactly. Write $\\pi/12=\\pi/3-\\pi/4$ and apply the cosine difference formula: $\\cos(\\pi/3)\\cos(\\pi/4)+\\sin(\\pi/3)\\sin(\\pi/4)=(1/2)(\\sqrt{2}/2)+(\\sqrt{3}/2)(\\sqrt{2}/2)=(\\sqrt{2}+\\sqrt{6})/4\\approx 0.966$. The decimal matches $\\cos(15^\\circ)$, a useful sanity check.",
+          "sourceRefs": [
+            {
+              "synthesis": "Original worked example using a difference formula."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "title": "Proving an identity",
+          "text": "Prove $\\dfrac{1-\\cos^2\\theta}{\\sin\\theta}=\\sin\\theta$ wherever the left side is defined. The numerator is $\\sin^2\\theta$ by the Pythagorean identity, so the left side is $\\sin^2\\theta/\\sin\\theta=\\sin\\theta$, valid whenever $\\sin\\theta\\ne 0$, which is exactly where the original expression is defined. The proof transforms one side only, rather than assuming what is to be proved.",
+          "sourceRefs": [
+            {
+              "source": "openstax-algebra-trigonometry",
+              "locator": "ch. 9"
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "title": "Two waves of one frequency sum to one wave",
+          "text": "The sum formula read backwards compresses $3\\sin\\theta+4\\cos\\theta$ into a single wave. Seek $R$ and $\\phi$ with $R\\sin(\\theta+\\phi)=R\\cos\\phi\\sin\\theta+R\\sin\\phi\\cos\\theta$, so $R\\cos\\phi=3$ and $R\\sin\\phi=4$. Squaring and adding gives $R^2=9+16=25$, so $R=5$, and $\\phi$ is the angle with $\\cos\\phi=3/5$ and $\\sin\\phi=4/5$. Hence $3\\sin\\theta+4\\cos\\theta=5\\sin(\\theta+\\phi)$: one wave of amplitude $5$, shifted left by $\\phi$ relative to $\\sin\\theta$ (in the $\\sin(\\theta-D)$ convention of the previous unit, the phase shift is $D=-\\phi$). The same computation works for any $A\\sin\\theta+B\\cos\\theta$ with $R=\\sqrt{A^2+B^2}$.",
+          "sourceRefs": [
+            {
+              "synthesis": "Original worked example deriving the single-wave form from the sum formula."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Solving trigonometric equations"
+        },
+        {
+          "type": "para",
+          "text": "Because sine and cosine repeat every $2\\pi$, a trigonometric equation typically has infinitely many solutions arranged in families. The standard method is to find all solutions in one period, usually $[0,2\\pi)$, using reference angles and quadrant signs, and then add integer multiples of the period. Algebraic techniques from earlier units still apply: many equations become quadratic equations in $\\sin\\theta$ or $\\cos\\theta$ after using an identity.",
+          "sourceRefs": [
+            {
+              "source": "openstax-precalculus",
+              "locator": "ch. 7"
+            },
+            {
+              "source": "openstax-algebra-trigonometry",
+              "locator": "ch. 9"
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "title": "A quadratic in sine",
+          "text": "Solve $2\\sin^2\\theta-\\sin\\theta-1=0$ on $[0,2\\pi)$. Factoring with $s=\\sin\\theta$ gives $(2s+1)(s-1)=0$, so $\\sin\\theta=1$ or $\\sin\\theta=-1/2$. The first gives $\\theta=\\pi/2$; the second, with sine negative in quadrants III and IV and reference angle $\\pi/6$, gives $\\theta=7\\pi/6$ and $\\theta=11\\pi/6$. All solutions are these three angles plus integer multiples of $2\\pi$.",
+          "sourceRefs": [
+            {
+              "synthesis": "Original worked example, quadratic in sine."
+            }
+          ]
+        },
+        {
+          "type": "diagram",
+          "kind": "table",
+          "caption": "Checking $\\sin(2\\theta)=2\\sin\\theta\\cos\\theta$ numerically at sample angles (values rounded).",
+          "data": {
+            "headers": [
+              "theta",
+              "sin(2 theta)",
+              "2 sin(theta) cos(theta)"
+            ],
+            "rows": [
+              [
+                0.3,
+                0.565,
+                0.565
+              ],
+              [
+                1.0,
+                0.909,
+                0.909
+              ],
+              [
+                2.2,
+                -0.952,
+                -0.952
+              ]
+            ]
+          }
+        },
+        {
+          "type": "counterexample",
+          "title": "Square roots need absolute values",
+          "text": "From $\\sin^2\\theta=1-\\cos^2\\theta$ it does not follow that $\\sin\\theta=\\sqrt{1-\\cos^2\\theta}$: at $\\theta=7\\pi/6$ the left side is $-1/2$ while the square root is $+1/2$. The correct conclusion is $|\\sin\\theta|=\\sqrt{1-\\cos^2\\theta}$, with the sign of $\\sin\\theta$ decided by the quadrant. Dropping the absolute value silently discards half the circle.",
+          "sourceRefs": [
+            {
+              "synthesis": "Original counterexample on sign loss."
+            }
+          ]
+        },
+        {
+          "type": "warning",
+          "title": "Common error",
+          "text": "Dividing both sides of an equation by a trigonometric factor can delete solutions. In $\\sin\\theta\\cos\\theta=2\\cos\\theta$ on $[0,2\\pi)$, dividing by $\\cos\\theta$ — a step valid only where $\\cos\\theta\\ne0$ — leaves $\\sin\\theta=2$, which has no solutions at all; the actual solutions $\\theta=\\pi/2$ and $\\theta=3\\pi/2$, where $\\cos\\theta=0$, were deleted by the division. Factoring instead gives $\\cos\\theta(\\sin\\theta-2)=0$ and keeps both. Even when a simplified equation happens to return a value where the divisor vanishes, that value was not justified by the division step and must be checked separately in the original equation. Factor, do not divide, unless the factor is known to be nonzero. Squaring can invent solutions instead: squaring $\\sin\\theta=\\cos\\theta$ on $[0,2\\pi)$ gives $\\sin^2\\theta=\\cos^2\\theta$, whose solutions $\\pi/4$, $3\\pi/4$, $5\\pi/4$, $7\\pi/4$ include $3\\pi/4$ and $7\\pi/4$, where $\\sin\\theta=-\\cos\\theta$; only $\\pi/4$ and $5\\pi/4$ satisfy the original equation. After squaring, test every candidate in the unsquared equation."
+        },
+        {
+          "type": "list",
+          "items": [
+            "To prove an identity, transform the more complicated side toward the simpler one using known identities.",
+            "Convert everything to sine and cosine when stuck; most identities become algebra plus $\\sin^2\\theta+\\cos^2\\theta=1$.",
+            "After solving on one period, state the full solution family by adding integer multiples of the period."
+          ]
+        },
+        {
+          "type": "code",
+          "language": "python",
+          "code": "import math\n\nfor t in [0.3, 1.0, 2.2]:\n    print(t, round(math.sin(2*t), 6), round(2*math.sin(t)*math.cos(t), 6))",
+          "caption": "Both sides of the double-angle identity agree at the sample angles; sampling supports but does not prove an identity."
+        }
+      ],
+      "cards": [
+        {
+          "front": "What distinguishes an identity from a conditional equation?",
+          "back": "An identity holds for every input where both sides are defined; a conditional equation holds only for specific inputs, which solving must find.",
+          "sourceRefs": [
+            {
+              "source": "openstax-precalculus",
+              "locator": "ch. 7"
+            }
+          ]
+        },
+        {
+          "front": "State the sine and cosine sum formulas.",
+          "back": "$\\sin(\\alpha+\\beta)=\\sin\\alpha\\cos\\beta+\\cos\\alpha\\sin\\beta$ and $\\cos(\\alpha+\\beta)=\\cos\\alpha\\cos\\beta-\\sin\\alpha\\sin\\beta$.",
+          "sourceRefs": [
+            {
+              "source": "openstax-algebra-trigonometry",
+              "locator": "ch. 9"
+            }
+          ]
+        },
+        {
+          "front": "Give the double-angle formulas for sine and cosine.",
+          "back": "$\\sin(2\\alpha)=2\\sin\\alpha\\cos\\alpha$ and $\\cos(2\\alpha)=\\cos^2\\alpha-\\sin^2\\alpha=2\\cos^2\\alpha-1=1-2\\sin^2\\alpha$.",
+          "sourceRefs": [
+            {
+              "source": "axler-precalculus",
+              "locator": "ch. 5, §5.5"
+            }
+          ]
+        },
+        {
+          "front": "Solve $\\cos\\theta=0$ on $[0,2\\pi)$.",
+          "back": "$\\theta=\\pi/2$ and $\\theta=3\\pi/2$, where the unit-circle point has $x$-coordinate $0$.",
+          "sourceRefs": [
+            {
+              "synthesis": "Original solving drill."
+            }
+          ]
+        },
+        {
+          "front": "Why factor rather than divide when solving $\\sin\\theta\\cos\\theta=2\\cos\\theta$?",
+          "back": "Dividing by $\\cos\\theta$ is valid only where $\\cos\\theta\\ne0$ and deletes the solutions $\\theta=\\pi/2$ and $\\theta=3\\pi/2$ where it vanishes, leaving the impossible $\\sin\\theta=2$. Factoring as $\\cos\\theta(\\sin\\theta-2)=0$ keeps every solution.",
+          "sourceRefs": [
+            {
+              "synthesis": "Original warning drill."
+            }
+          ]
+        },
+        {
+          "front": "Express $1-\\sin^2\\theta$ in terms of cosine.",
+          "back": "$\\cos^2\\theta$, by rearranging the Pythagorean identity.",
+          "sourceRefs": [
+            {
+              "source": "openstax-precalculus",
+              "locator": "ch. 7"
+            }
+          ]
+        },
+        {
+          "front": "How are all solutions of a trigonometric equation obtained from solutions in one period?",
+          "back": "Find the actual period $T$ of the equation — not just of sine or cosine alone: $\\sin(\\theta/2)=1$ has period $4\\pi$, with solutions $\\pi+4\\pi k$, and adding $2\\pi$ would invent false solutions. Solve completely over one full period interval of length $T$, then add integer multiples of $T$ to each solution. The familiar $2\\pi$ (or $\\pi$ for tangent) applies only when that is genuinely the equation's period.",
+          "sourceRefs": [
+            {
+              "source": "openstax-algebra-trigonometry",
+              "locator": "ch. 9"
+            }
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "q": "$\\sin(\\alpha-\\beta)$ equals:",
+          "options": [
+            "$\\sin\\alpha\\cos\\beta-\\cos\\alpha\\sin\\beta$",
+            "$\\sin\\alpha\\cos\\beta+\\cos\\alpha\\sin\\beta$",
+            "$\\sin\\alpha-\\sin\\beta$",
+            "$\\cos\\alpha\\cos\\beta+\\sin\\alpha\\sin\\beta$"
+          ],
+          "answer": 0,
+          "explanation": "The difference formula is the sum formula with $\\beta$ replaced by $-\\beta$, flipping the sign of the second term.",
+          "sourceRefs": [
+            {
+              "source": "openstax-precalculus",
+              "locator": "ch. 7"
+            }
+          ]
+        },
+        {
+          "q": "$\\cos(2\\alpha)$ is equal to:",
+          "options": [
+            "$2\\cos\\alpha$",
+            "$\\cos^2\\alpha+\\sin^2\\alpha$",
+            "$1-2\\sin^2\\alpha$",
+            "$2\\sin\\alpha\\cos\\alpha$"
+          ],
+          "answer": 2,
+          "explanation": "From $\\cos^2\\alpha-\\sin^2\\alpha$ and the Pythagorean identity, $\\cos(2\\alpha)=1-2\\sin^2\\alpha$. The last option is $\\sin(2\\alpha)$.",
+          "sourceRefs": [
+            {
+              "source": "openstax-algebra-trigonometry",
+              "locator": "ch. 9"
+            }
+          ]
+        },
+        {
+          "q": "Solutions of $\\sin\\theta=1/2$ on $[0,2\\pi)$ are:",
+          "options": [
+            "$\\pi/6$ only",
+            "$\\pi/6$ and $5\\pi/6$",
+            "$\\pi/6$ and $7\\pi/6$",
+            "$5\\pi/6$ and $11\\pi/6$"
+          ],
+          "answer": 1,
+          "explanation": "Sine equals $1/2$ in quadrants I and II with reference angle $\\pi/6$, giving $\\pi/6$ and $\\pi-\\pi/6=5\\pi/6$.",
+          "sourceRefs": [
+            {
+              "synthesis": "Original solving item."
+            }
+          ]
+        },
+        {
+          "q": "$\\dfrac{\\sin^2\\theta}{1-\\cos\\theta}$ simplifies, where defined, to:",
+          "options": [
+            "$1-\\cos\\theta$",
+            "$\\cos\\theta$",
+            "$\\sin\\theta$",
+            "$1+\\cos\\theta$"
+          ],
+          "answer": 3,
+          "explanation": "The numerator is $1-\\cos^2\\theta=(1-\\cos\\theta)(1+\\cos\\theta)$; cancelling leaves $1+\\cos\\theta$.",
+          "sourceRefs": [
+            {
+              "source": "axler-precalculus",
+              "locator": "ch. 4, §4.6"
+            }
+          ]
+        },
+        {
+          "q": "Dividing an equation by $\\cos\\theta$ is risky because:",
+          "options": [
+            "it can introduce extra solutions where $\\cos\\theta=0$",
+            "it changes the period of the equation",
+            "it can delete solutions with $\\cos\\theta=0$",
+            "it can delete solutions with $\\sin\\theta=0$"
+          ],
+          "answer": 2,
+          "explanation": "Any solution with $\\cos\\theta=0$ is lost when both sides are divided by $\\cos\\theta$; factoring keeps those solutions. Division does not introduce extra solutions; it can lose them.",
+          "sourceRefs": [
+            {
+              "synthesis": "Original lost-solution item."
+            }
+          ]
+        },
+        {
+          "q": "$\\sin(\\pi/2-\\theta)$ equals:",
+          "options": [
+            "$-\\cos\\theta$",
+            "$\\sin\\theta$",
+            "$-\\sin\\theta$",
+            "$\\cos\\theta$"
+          ],
+          "answer": 3,
+          "explanation": "By the difference formula, $\\sin(\\pi/2)\\cos\\theta-\\cos(\\pi/2)\\sin\\theta=\\cos\\theta$.",
+          "sourceRefs": [
+            {
+              "source": "openstax-precalculus",
+              "locator": "ch. 7"
+            }
+          ]
+        },
+        {
+          "q": "On $[0,2\\pi)$, $2\\cos\\theta-1=0$ has solutions:",
+          "options": [
+            "$\\pi/3$ and $5\\pi/3$",
+            "$\\pi/3$ only",
+            "$\\pi/6$ and $11\\pi/6$",
+            "$2\\pi/3$ and $4\\pi/3$"
+          ],
+          "answer": 0,
+          "explanation": "$\\cos\\theta=1/2$ in quadrants I and IV with reference angle $\\pi/3$, giving $\\pi/3$ and $2\\pi-\\pi/3=5\\pi/3$.",
+          "sourceRefs": [
+            {
+              "synthesis": "Original solving item."
+            }
+          ]
+        }
+      ],
+      "practice": [
+        {
+          "kind": "proof",
+          "prompt": "Prove the identity $\\dfrac{\\sin\\theta}{1+\\cos\\theta}+\\dfrac{1+\\cos\\theta}{\\sin\\theta}=\\dfrac{2}{\\sin\\theta}$ wherever both sides are defined.",
+          "rubric": [
+            "Combines over the common denominator $\\sin\\theta(1+\\cos\\theta)$.",
+            "Simplifies the numerator using $\\sin^2\\theta+\\cos^2\\theta=1$ to $2(1+\\cos\\theta)$.",
+            "Cancels $(1+\\cos\\theta)$, noting it is nonzero where the original expression is defined with $\\sin\\theta\\ne 0$."
+          ],
+          "solution": "Combining over the common denominator gives numerator $\\sin^2\\theta+(1+\\cos\\theta)^2=\\sin^2\\theta+1+2\\cos\\theta+\\cos^2\\theta=2+2\\cos\\theta=2(1+\\cos\\theta)$, using the Pythagorean identity. The expression is therefore $\\dfrac{2(1+\\cos\\theta)}{\\sin\\theta(1+\\cos\\theta)}=\\dfrac{2}{\\sin\\theta}$, where cancelling is legitimate because $\\sin\\theta\\ne 0$ forces $\\cos\\theta\\ne -1$ on the domain.",
+          "sourceRefs": [
+            {
+              "synthesis": "Original identity-proof exercise."
+            }
+          ]
+        },
+        {
+          "kind": "computation",
+          "prompt": "Solve $\\sin(2\\theta)=\\cos\\theta$ on $[0,2\\pi)$.",
+          "rubric": [
+            "Uses $\\sin(2\\theta)=2\\sin\\theta\\cos\\theta$ and factors as $\\cos\\theta(2\\sin\\theta-1)=0$.",
+            "From $\\cos\\theta=0$: $\\pi/2$ and $3\\pi/2$.",
+            "From $\\sin\\theta=1/2$: $\\pi/6$ and $5\\pi/6$; lists all four solutions."
+          ],
+          "solution": "Using the double-angle formula, the equation becomes $2\\sin\\theta\\cos\\theta=\\cos\\theta$, i.e. $\\cos\\theta(2\\sin\\theta-1)=0$. From $\\cos\\theta=0$ come $\\theta=\\pi/2$ and $\\theta=3\\pi/2$; from $\\sin\\theta=1/2$ come $\\theta=\\pi/6$ and $\\theta=5\\pi/6$. These four angles are all the solutions in $[0,2\\pi)$.",
+          "sourceRefs": [
+            {
+              "synthesis": "Original equation-solving exercise."
+            }
+          ]
+        },
+        {
+          "kind": "code",
+          "prompt": "Write Python code that samples many angles and reports the largest absolute difference between the two sides of $\\cos(2\\theta)=1-2\\sin^2\\theta$. Explain why a tiny largest difference supports the identity but does not prove it.",
+          "rubric": [
+            "Code samples a range of angles, not just special ones.",
+            "Reports a largest difference at floating-point rounding scale.",
+            "Explanation notes finitely many samples cannot cover all real angles, so a proof is still required."
+          ],
+          "solution": "```python\nimport math\n\nworst = 0.0\nfor k in range(-2000, 2001):\n    t = k / 200  # angles from -10 to 10 radians\n    worst = max(worst, abs(math.cos(2*t) - (1 - 2*math.sin(t)**2)))\nprint(worst)\n```\nThe largest absolute difference comes out around $10^{-16}$, the scale of floating-point rounding. That is strong numerical evidence, but an identity claims equality at every real angle, and no finite sample can check them all; the proof from the sum formula is what establishes it.",
+          "sourceRefs": [
+            {
+              "synthesis": "Original coding exercise on numerical identity checks."
+            }
+          ]
+        }
+      ],
+      "codeNote": "Python exercise: sample both sides of an identity over many angles and interpret the residual; numerical agreement supports, never proves, an identity.",
+      "lecture": {
+        "shortOutline": [
+          "Identities versus conditional equations",
+          "The sum and difference formulas",
+          "Double-angle formulas",
+          "Exact values from known angles",
+          "Proving identities by transformation",
+          "Two waves sum to one wave",
+          "Solving equations on one period",
+          "Lost and invented solutions"
+        ],
+        "deepOutline": [
+          "What an identity claims",
+          "Geometry behind the sum formulas",
+          "Difference formulas by substitution",
+          "Double-angle formulas and their variants",
+          "Exact values: pi over twelve",
+          "Proving identities one side at a time",
+          "Compressing A sin plus B cos to one wave",
+          "Converting to sine and cosine",
+          "Equations as quadratics in sine",
+          "Reference angles and solution families",
+          "Factoring instead of dividing",
+          "Square roots and absolute values",
+          "Numerical checks and their limits"
+        ]
+      }
+    },
+    {
+      "id": "complex-numbers-i-polar-form",
+      "title": "Complex numbers I (polar form)",
+      "minutes": 150,
+      "accelerated": false,
+      "prereqs": [
+        "trigonometric-functions",
+        "trig-identities-and-equations"
+      ],
+      "entry": "Complex numbers extend the real line to a plane: a number $a+bi$ is a point with horizontal coordinate $a$ and vertical coordinate $b$, where $i$ satisfies $i^2=-1$. Addition is then just vector addition, but multiplication is where the geometry appears: multiplying complex numbers multiplies their distances from the origin and adds their angles. Writing a complex number by distance and angle instead of by coordinates is its polar form, and it turns powers and roots, painful in coordinates, into simple arithmetic on angles. The hook is that rotating a point by a quarter turn is nothing but multiplying by $i$.",
+      "objectives": [
+        "Add, multiply, and divide complex numbers in rectangular form, using conjugates for division.",
+        "Convert between rectangular form $a+bi$ and polar form $r(\\cos\\theta+i\\sin\\theta)$.",
+        "Multiply, divide, and raise to powers in polar form, including De Moivre's theorem.",
+        "Find all $n$-th roots of a complex number and describe their geometric arrangement."
+      ],
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "Rectangular form and arithmetic"
+        },
+        {
+          "type": "definition",
+          "title": "Complex number, modulus, conjugate",
+          "text": "A complex number is $z=a+bi$ with real $a,b$ and $i^2=-1$; $a$ is the real part and $b$ the imaginary part. Its conjugate is $\\overline{z}=a-bi$, and its modulus is $|z|=\\sqrt{a^2+b^2}$, the distance from the origin in the complex plane. Addition and multiplication follow from $i^2=-1$: $(a+bi)+(c+di)=(a+c)+(b+d)i$ and $(a+bi)(c+di)=(ac-bd)+(ad+bc)i$. Note $z\\overline{z}=a^2+b^2=|z|^2$, which is how division is done: multiply numerator and denominator by the conjugate of the denominator.",
+          "sourceRefs": [
+            {
+              "source": "openstax-precalculus",
+              "locator": "ch. 3, §3.1"
+            },
+            {
+              "source": "openstax-algebra-trigonometry",
+              "locator": "ch. 2, §2.4"
+            },
+            {
+              "source": "openstax-precalculus",
+              "locator": "ch. 8"
+            },
+            {
+              "source": "openstax-algebra-trigonometry",
+              "locator": "ch. 10"
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "title": "Division using the conjugate",
+          "text": "Compute $\\dfrac{3+4i}{1-2i}$. Multiplying top and bottom by the conjugate $1+2i$ gives $\\dfrac{(3+4i)(1+2i)}{(1-2i)(1+2i)}=\\dfrac{3+6i+4i+8i^2}{1+4}=\\dfrac{-5+10i}{5}=-1+2i$. The denominator became the real number $|1-2i|^2=5$, as the method promises.",
+          "sourceRefs": [
+            {
+              "synthesis": "Original worked example of complex division."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Polar form"
+        },
+        {
+          "type": "definition",
+          "title": "Polar form and argument",
+          "text": "Writing the point $(a,b)$ by its distance $r=|z|$ from the origin and its angle $\\theta$ from the positive real axis gives the polar form $z=r(\\cos\\theta+i\\sin\\theta)$. The angle $\\theta$ is called an argument of $z$; for $z\\ne 0$ it is determined only up to adding full turns $2\\pi$, while $0$ has modulus $0$ and no well-defined argument, since $0(\\cos\\theta+i\\sin\\theta)=0$ for every $\\theta$. With Euler's formula $e^{i\\theta}=\\cos\\theta+i\\sin\\theta$, polar form is also written $z=re^{i\\theta}$.",
+          "sourceRefs": [
+            {
+              "source": "openstax-precalculus",
+              "locator": "ch. 8"
+            },
+            {
+              "source": "axler-precalculus",
+              "locator": "ch. 7, §7.4"
+            }
+          ]
+        },
+        {
+          "type": "diagram",
+          "kind": "geometry",
+          "caption": "Points $1+i$ (modulus $\\sqrt{2}$, argument $\\pi/4$) and its square $2i$ (modulus $2$, argument $\\pi/2$) in the complex plane.",
+          "data": {
+            "points": {
+              "O": [
+                0,
+                0
+              ],
+              "Z": [
+                1,
+                1
+              ],
+              "W": [
+                0,
+                2
+              ]
+            },
+            "segments": [
+              [
+                "O",
+                "Z"
+              ],
+              [
+                "O",
+                "W"
+              ]
+            ]
+          }
+        },
+        {
+          "type": "theorem",
+          "title": "Multiplication in polar form and De Moivre's theorem",
+          "text": "If $z=r(\\cos\\theta+i\\sin\\theta)$ and $w=s(\\cos\\phi+i\\sin\\phi)$, then $zw=rs(\\cos(\\theta+\\phi)+i\\sin(\\theta+\\phi))$: moduli multiply and arguments add. If $w\\ne 0$, division subtracts arguments: $z/w=(r/s)(\\cos(\\theta-\\phi)+i\\sin(\\theta-\\phi))$. Consequently $z^n=r^n(\\cos(n\\theta)+i\\sin(n\\theta))$ (De Moivre's theorem) for every positive integer $n$ and every $z$, and also for nonpositive integers $n$ provided $z\\ne 0$.",
+          "proof": "Expanding the product and grouping real and imaginary parts gives real part $rs(\\cos\\theta\\cos\\phi-\\sin\\theta\\sin\\phi)$ and imaginary part $rs(\\sin\\theta\\cos\\phi+\\cos\\theta\\sin\\phi)$. By the sum formulas these are $rs\\cos(\\theta+\\phi)$ and $rs\\sin(\\theta+\\phi)$. Repeated multiplication gives the power formula for positive integers $n$. For $z\\ne 0$, $1/z$ has modulus $1/r$ and argument $-\\theta$, which gives the division formula (with $w$ in place of $z$) and, applying the positive-power case to $1/z$, the formula for negative integers $n$; $n=0$ gives $1$ on both sides. Division by $w=0$ is undefined, hence the hypothesis $w\\ne 0$.",
+          "sourceRefs": [
+            {
+              "source": "openstax-precalculus",
+              "locator": "ch. 8"
+            },
+            {
+              "source": "openstax-algebra-trigonometry",
+              "locator": "ch. 10"
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "title": "A power via De Moivre",
+          "text": "Compute $(1+i)^8$. In polar form $1+i=\\sqrt{2}(\\cos(\\pi/4)+i\\sin(\\pi/4))$, so $(1+i)^8=(\\sqrt{2})^8(\\cos(2\\pi)+i\\sin(2\\pi))=16\\cdot 1=16$. Eight eighth-turns make a full turn, and the modulus $\\sqrt{2}$ raised to the eighth power is $16$; the result is a plain real number.",
+          "sourceRefs": [
+            {
+              "synthesis": "Original worked example using De Moivre's theorem."
+            }
+          ]
+        },
+        {
+          "type": "theorem",
+          "title": "The $n$-th roots of a complex number",
+          "text": "Let $z=r(\\cos\\theta+i\\sin\\theta)$ with $r>0$ and let $n$ be a positive integer. Then $z$ has exactly $n$ distinct $n$-th roots, namely $w_k=r^{1/n}\\left(\\cos\\frac{\\theta+2\\pi k}{n}+i\\sin\\frac{\\theta+2\\pi k}{n}\\right)$ for $k=0,1,\\dots,n-1$, where $r^{1/n}$ is the positive real $n$-th root of $r$. They lie equally spaced by angle $2\\pi/n$ on the circle of radius $r^{1/n}$. (For $z=0$ the only $n$-th root is $0$.)",
+          "proof": "By De Moivre's theorem, $w_k^n=r\\left(\\cos(\\theta+2\\pi k)+i\\sin(\\theta+2\\pi k)\\right)=r(\\cos\\theta+i\\sin\\theta)=z$, so each $w_k$ is an $n$-th root, and the $n$ arguments $(\\theta+2\\pi k)/n$ differ by multiples of $2\\pi/n$ less than a full turn, so the roots are distinct. Conversely, if $w=s(\\cos\\alpha+i\\sin\\alpha)$ with $s\\ge 0$ satisfies $w^n=z$, then $w\\ne 0$ and De Moivre gives $s^n=r$, so $s=r^{1/n}$, and $n\\alpha$ must be an argument of $z$, so $n\\alpha=\\theta+2\\pi k$ for some integer $k$; reducing $k$ modulo $n$ puts $w$ in the list. Hence there are no others.",
+          "sourceRefs": [
+            {
+              "source": "openstax-precalculus",
+              "locator": "ch. 8, §8.5"
+            },
+            {
+              "source": "openstax-algebra-trigonometry",
+              "locator": "ch. 10, §10.5"
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "title": "Cube roots of $8$",
+          "text": "Find all $z$ with $z^3=8$. Write $8=8(\\cos 0+i\\sin 0)$; a cube root has modulus $\\sqrt[3]{8}=2$ and argument $\\theta$ with $3\\theta$ equal to $0$, $2\\pi$, or $4\\pi$ (further turns repeat), so $\\theta=0$, $2\\pi/3$, or $4\\pi/3$. The roots are $2$, $2(\\cos(2\\pi/3)+i\\sin(2\\pi/3))=-1+i\\sqrt{3}$, and $-1-i\\sqrt{3}$: three points equally spaced on the circle of radius $2$.",
+          "sourceRefs": [
+            {
+              "source": "openstax-precalculus",
+              "locator": "ch. 8"
+            }
+          ]
+        },
+        {
+          "type": "counterexample",
+          "title": "The square-root product rule fails for negatives",
+          "text": "For nonnegative reals, $\\sqrt{uv}=\\sqrt{u}\\sqrt{v}$, but extending it blindly gives $\\sqrt{-1}\\sqrt{-1}=\\sqrt{(-1)(-1)}=\\sqrt{1}=1$, whereas $i\\cdot i=-1$. The product rule for roots is a theorem about nonnegative inputs. For complex numbers a square root is not unique — every nonzero complex number has two square roots, opposite each other — so a root symbol means nothing until a choice of root (a branch, such as the principal square root, under which $\\sqrt{-1}=i$ above) is specified, and product rules then hold only with care about those choices. Polar form is a convenient way to make the choice explicit, through the argument; it is not the only route.",
+          "sourceRefs": [
+            {
+              "synthesis": "Original counterexample on root rules."
+            }
+          ]
+        },
+        {
+          "type": "warning",
+          "title": "Common error",
+          "text": "Recovering the argument from $\\arctan(b/a)$ alone loses the quadrant, because tangent has period $\\pi$. For $z=-1-i$, $\\arctan((-1)/(-1))=\\arctan 1=\\pi/4$, but the point is in the third quadrant and a correct argument is $-3\\pi/4$ (or $5\\pi/4$). Always check the signs of $a$ and $b$ separately."
+        },
+        {
+          "type": "list",
+          "items": [
+            "Multiplying by $i$ rotates a point by a quarter turn counterclockwise; multiplying by $e^{i\\theta}$ rotates by $\\theta$.",
+            "The $n$ distinct $n$-th roots of a nonzero complex number lie equally spaced on a circle, separated by angle $2\\pi/n$.",
+            "Conjugation reflects across the real axis, negating the argument while keeping the modulus."
+          ]
+        },
+        {
+          "type": "code",
+          "language": "python",
+          "code": "import cmath, math\n\nz = 1 + 1j\nprint(abs(z), cmath.phase(z))  # sqrt(2), pi/4\nroots = [2 * cmath.exp(2j * math.pi * k / 3) for k in range(3)]\nfor w in roots:\n    print(w, w**3)",
+          "caption": "Modulus and argument of 1+i, then the three cube roots of 8, each cubing back to 8 up to rounding."
+        }
+      ],
+      "cards": [
+        {
+          "front": "What are the modulus and conjugate of $3-4i$?",
+          "back": "Modulus $|3-4i|=\\sqrt{9+16}=5$; conjugate $3+4i$. Their product $z\\overline{z}=25=|z|^2$.",
+          "sourceRefs": [
+            {
+              "source": "openstax-precalculus",
+              "locator": "ch. 3, §3.1"
+            },
+            {
+              "source": "openstax-algebra-trigonometry",
+              "locator": "ch. 2, §2.4"
+            },
+            {
+              "source": "openstax-precalculus",
+              "locator": "ch. 8"
+            }
+          ]
+        },
+        {
+          "front": "Write $1+i$ in polar form.",
+          "back": "$\\sqrt{2}(\\cos(\\pi/4)+i\\sin(\\pi/4))$: modulus $\\sqrt{2}$, argument $\\pi/4$.",
+          "sourceRefs": [
+            {
+              "source": "openstax-algebra-trigonometry",
+              "locator": "ch. 10"
+            }
+          ]
+        },
+        {
+          "front": "How do moduli and arguments behave under multiplication?",
+          "back": "Moduli multiply and arguments add: $|zw|=|z||w|$ and an argument of $zw$ is the sum of arguments of $z$ and $w$.",
+          "sourceRefs": [
+            {
+              "source": "axler-precalculus",
+              "locator": "ch. 7, §7.4"
+            }
+          ]
+        },
+        {
+          "front": "State De Moivre's theorem.",
+          "back": "For a positive integer $n$, $(r(\\cos\\theta+i\\sin\\theta))^n=r^n(\\cos(n\\theta)+i\\sin(n\\theta))$; the same formula holds for nonpositive integers $n$ provided $z\\ne 0$.",
+          "sourceRefs": [
+            {
+              "source": "openstax-precalculus",
+              "locator": "ch. 8"
+            }
+          ]
+        },
+        {
+          "front": "How many distinct cube roots does a nonzero complex number have, and where do they lie?",
+          "back": "Three, equally spaced by angle $2\\pi/3$ on the circle whose radius is the real cube root of the modulus.",
+          "sourceRefs": [
+            {
+              "synthesis": "Original roots drill."
+            }
+          ]
+        },
+        {
+          "front": "What is $i^{10}$?",
+          "back": "$i^4=1$, so $i^{10}=(i^4)^2\\cdot i^2=-1$. Equivalently, ten quarter turns end pointing in the negative real direction.",
+          "sourceRefs": [
+            {
+              "synthesis": "Original powers-of-i drill."
+            }
+          ]
+        },
+        {
+          "front": "Why is $\\arctan(b/a)$ not always the argument of $a+bi$?",
+          "back": "Tangent has period $\\pi$, so the ratio $b/a$ cannot distinguish opposite quadrants; the signs of $a$ and $b$ must be checked separately.",
+          "sourceRefs": [
+            {
+              "source": "openstax-algebra-trigonometry",
+              "locator": "ch. 10"
+            }
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "q": "$|{-3+4i}|$ equals:",
+          "options": [
+            "$7$",
+            "$5$",
+            "$25$",
+            "$1$"
+          ],
+          "answer": 1,
+          "explanation": "The modulus is $\\sqrt{(-3)^2+4^2}=\\sqrt{25}=5$.",
+          "sourceRefs": [
+            {
+              "source": "openstax-precalculus",
+              "locator": "ch. 8"
+            }
+          ]
+        },
+        {
+          "q": "$(2+3i)(1-i)$ equals:",
+          "options": [
+            "$5+i$",
+            "$-1+5i$",
+            "$5+5i$",
+            "$2-3i$"
+          ],
+          "answer": 0,
+          "explanation": "Expanding: $2-2i+3i-3i^2=2+i+3=5+i$.",
+          "sourceRefs": [
+            {
+              "synthesis": "Original multiplication item."
+            }
+          ]
+        },
+        {
+          "q": "An argument of $-1-i$ is:",
+          "options": [
+            "$\\pi/4$",
+            "$3\\pi/4$",
+            "$-3\\pi/4$",
+            "$-\\pi/4$"
+          ],
+          "answer": 2,
+          "explanation": "The point is in the third quadrant on the line $y=x$, at angle $-3\\pi/4$ from the positive real axis.",
+          "sourceRefs": [
+            {
+              "source": "openstax-algebra-trigonometry",
+              "locator": "ch. 10"
+            }
+          ]
+        },
+        {
+          "q": "If $|z|=2$ and $|w|=3$, then $|zw|$ is:",
+          "options": [
+            "$5$",
+            "$6$",
+            "$\\sqrt{13}$",
+            "$1$"
+          ],
+          "answer": 1,
+          "explanation": "Moduli multiply under complex multiplication, giving $2\\cdot 3=6$.",
+          "sourceRefs": [
+            {
+              "source": "axler-precalculus",
+              "locator": "ch. 7, §7.4"
+            }
+          ]
+        },
+        {
+          "q": "$(\\cos(\\pi/6)+i\\sin(\\pi/6))^6$ equals:",
+          "options": [
+            "$1$",
+            "$i$",
+            "$-1$",
+            "$-i$"
+          ],
+          "answer": 2,
+          "explanation": "By De Moivre the argument becomes $6\\cdot\\pi/6=\\pi$, and $\\cos\\pi+i\\sin\\pi=-1$.",
+          "sourceRefs": [
+            {
+              "synthesis": "Original De Moivre item."
+            }
+          ]
+        },
+        {
+          "q": "The cube roots of $8$ are:",
+          "options": [
+            "$2$ only",
+            "$2$, $-1+i\\sqrt{3}$, $-1-i\\sqrt{3}$",
+            "$2$, $-2$, $2i$",
+            "$2$, $1+i\\sqrt{3}$, $1-i\\sqrt{3}$"
+          ],
+          "answer": 1,
+          "explanation": "Modulus $2$ with arguments $0$, $2\\pi/3$, $4\\pi/3$ gives $2$ and $-1\\pm i\\sqrt{3}$.",
+          "sourceRefs": [
+            {
+              "source": "openstax-precalculus",
+              "locator": "ch. 8"
+            }
+          ]
+        },
+        {
+          "q": "Multiplying a complex number by $i$ has the geometric effect of:",
+          "options": [
+            "reflecting across the real axis",
+            "rotating a quarter turn clockwise",
+            "scaling the modulus by a factor of two",
+            "rotating a quarter turn anticlockwise"
+          ],
+          "answer": 3,
+          "explanation": "$i$ has modulus $1$ and argument $\\pi/2$, so multiplication rotates by a quarter turn anticlockwise without changing distance from the origin; clockwise would be multiplication by $-i$.",
+          "sourceRefs": [
+            {
+              "synthesis": "Original geometric-effect item."
+            }
+          ]
+        }
+      ],
+      "practice": [
+        {
+          "kind": "computation",
+          "prompt": "Express $z=-\\sqrt{3}+i$ in polar form, and compute $z^6$ exactly.",
+          "rubric": [
+            "Modulus $2$ and argument $5\\pi/6$ (second quadrant).",
+            "Applies De Moivre: modulus $2^6=64$, argument $6\\cdot 5\\pi/6=5\\pi$.",
+            "Concludes $z^6=64(\\cos 5\\pi+i\\sin 5\\pi)=-64$."
+          ],
+          "solution": "The modulus is $\\sqrt{3+1}=2$, and the point is in the second quadrant with reference angle $\\pi/6$, so an argument is $5\\pi/6$ and $z=2(\\cos(5\\pi/6)+i\\sin(5\\pi/6))$. By De Moivre, $z^6=2^6(\\cos(5\\pi)+i\\sin(5\\pi))=64(-1+0i)=-64$.",
+          "sourceRefs": [
+            {
+              "synthesis": "Original polar-power exercise."
+            }
+          ]
+        },
+        {
+          "kind": "proof",
+          "prompt": "Prove that $|zw|=|z||w|$ for all complex numbers $z$ and $w$, using conjugates.",
+          "rubric": [
+            "Uses $|u|^2=u\\overline{u}$ for each of $z$, $w$, and $zw$.",
+            "Uses $\\overline{zw}=\\overline{z}\\,\\overline{w}$, verified from rectangular form or stated with justification.",
+            "Takes square roots of nonnegative reals to finish."
+          ],
+          "solution": "For any complex $u$, $|u|^2=u\\overline{u}$. Hence $|zw|^2=(zw)\\overline{zw}=(zw)(\\overline{z}\\,\\overline{w})=(z\\overline{z})(w\\overline{w})=|z|^2|w|^2$, where $\\overline{zw}=\\overline{z}\\,\\overline{w}$ follows by expanding both sides in rectangular form. Taking square roots of the nonnegative quantities gives $|zw|=|z||w|$.",
+          "sourceRefs": [
+            {
+              "source": "axler-precalculus",
+              "locator": "ch. 7, §7.3"
+            }
+          ]
+        },
+        {
+          "kind": "code",
+          "prompt": "Using Python's cmath module, compute all fourth roots of $-16$ and verify numerically that each root raised to the fourth power returns $-16$. Describe where the roots lie geometrically.",
+          "rubric": [
+            "Code constructs roots with modulus $2$ and arguments $\\pi/4+k\\pi/2$.",
+            "Verification shows each fourth power equals $-16$ up to rounding.",
+            "Description: four points equally spaced on the circle of radius $2$, at diagonal angles."
+          ],
+          "solution": "```python\nimport cmath, math\n\nroots = [2 * cmath.exp(1j * (math.pi/4 + k*math.pi/2)) for k in range(4)]\nfor w in roots:\n    print(w, w**4)\n```\nSince $-16=16(\\cos\\pi+i\\sin\\pi)$, its fourth roots have modulus $\\sqrt[4]{16}=2$ and arguments $(\\pi+2k\\pi)/4$ for $k=0,1,2,3$, namely $\\pi/4$, $3\\pi/4$, $5\\pi/4$, $7\\pi/4$. Each printed fourth power returns $-16$ up to floating-point rounding. Geometrically the roots are four equally spaced points on the circle of radius $2$, on the diagonal lines $y=\\pm x$.",
+          "sourceRefs": [
+            {
+              "synthesis": "Original coding exercise on complex roots."
+            }
+          ]
+        }
+      ],
+      "codeNote": "Python exercise: use cmath for modulus, argument, and roots, verifying powers numerically; watch the principal argument range.",
+      "lecture": {
+        "shortOutline": [
+          "The complex plane and rectangular form",
+          "Conjugates and division",
+          "Modulus and argument",
+          "Polar form and Euler's formula",
+          "Multiplication adds angles",
+          "De Moivre's theorem and powers",
+          "Roots equally spaced on a circle"
+        ],
+        "deepOutline": [
+          "Why extend the number line to a plane",
+          "Rectangular arithmetic and i squared",
+          "Conjugate, modulus, and division",
+          "Polar coordinates for complex numbers",
+          "Argument and its quadrant trap",
+          "Euler's formula as notation for rotation",
+          "Multiplication: moduli multiply, angles add",
+          "Proof from the sum formulas",
+          "De Moivre's theorem",
+          "Powers that land on the real axis",
+          "All n-th roots on a circle",
+          "Where real root rules break"
+        ]
+      }
+    },
+    {
+      "id": "sequences-and-limits-intuitive",
+      "title": "Sequences & limits (intuitive)",
+      "minutes": 150,
+      "accelerated": true,
+      "prereqs": [
+        "exponentials-and-logarithms"
+      ],
+      "entry": "A sequence is an endless list of numbers in a definite order, such as the fractions $1, 1/2, 1/3, 1/4, \\dots$ or the balances of an account after each year. The central question is what happens far out in the list: do the terms settle near some value, grow beyond every bound, or keep oscillating? A limit is the precise version of settling: the terms eventually stay as close to the limiting value as anyone demands. This unit builds that idea intuitively, computes limits of common sequences, and sums geometric series. The hook is that adding infinitely many positive numbers can give a finite total, as $1+1/2+1/4+\\dots$ sums to exactly $2$.",
+      "objectives": [
+        "Generate terms of a sequence from an explicit formula or a recurrence, and recognise arithmetic and geometric patterns.",
+        "Determine intuitively whether a sequence converges or diverges — and if it diverges, whether by unbounded growth, persistent oscillation, or both — with justification.",
+        "Compute limits of rational expressions in $n$ and of geometric terms $r^n$.",
+        "Sum a convergent geometric series and explain why terms tending to zero is not enough for a series to converge."
+      ],
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "Sequences and their behaviour"
+        },
+        {
+          "type": "definition",
+          "title": "Sequence and limit (intuitive)",
+          "text": "A sequence is a function from the positive integers to the reals, written $a_1,a_2,a_3,\\dots$ or $(a_n)$. We say $a_n$ tends to a limit $L$, written $a_n\\to L$, if the terms eventually stay within any prescribed distance of $L$: however small a tolerance is demanded, all sufficiently late terms meet it. If no such $L$ exists the sequence diverges. Divergence can take different forms — growing beyond every bound, oscillating persistently without settling, or both at once, as $(-2)^n$ does — and oscillation by itself does not imply divergence: $(-1)^n/n$ oscillates in sign yet tends to $0$.",
+          "sourceRefs": [
+            {
+              "source": "openstax-precalculus",
+              "locator": "ch. 11, §11.1"
+            },
+            {
+              "source": "axler-precalculus",
+              "locator": "ch. 6, §6.3"
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "title": "Terms settling down",
+          "text": "The sequence $a_n=1/n$ gives $1, 1/2, 1/3, 1/4, \\dots$ and tends to $0$: given any tolerance, say $0.001$, every term with $n>1000$ is within that tolerance of $0$. The sequence $b_n=(n+1)/n=1+1/n$ similarly tends to $1$. Neither sequence ever reaches its limit, which is allowed: a limit describes eventual closeness, not arrival.",
+          "sourceRefs": [
+            {
+              "synthesis": "Original worked example of convergence."
+            }
+          ]
+        },
+        {
+          "type": "diagram",
+          "kind": "plot",
+          "caption": "Terms of $a_n=1/n$ for the first several $n$, settling toward the limit $0$.",
+          "data": {
+            "points": [
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                0.5
+              ],
+              [
+                3,
+                0.333
+              ],
+              [
+                4,
+                0.25
+              ],
+              [
+                5,
+                0.2
+              ],
+              [
+                6,
+                0.167
+              ],
+              [
+                8,
+                0.125
+              ],
+              [
+                10,
+                0.1
+              ]
+            ],
+            "xMin": 0,
+            "xMax": 11
+          }
+        },
+        {
+          "type": "theorem",
+          "title": "Limit laws and geometric terms",
+          "text": "If $a_n\\to A$ and $b_n\\to B$, then $a_n+b_n\\to A+B$, $a_nb_n\\to AB$, and $a_n/b_n\\to A/B$ provided $B\\ne 0$. For a fixed ratio $r$, $r^n\\to 0$ when $|r|<1$, while $|r|^n$ grows beyond every bound when $|r|>1$.",
+          "proof": "The laws say that eventual closeness is preserved by arithmetic: once $a_n$ is near $A$ and $b_n$ is near $B$, their sum and product are near $A+B$ and $AB$, with the quotient needing $B\\ne 0$ so the denominator stays away from zero. For $|r|<1$, each multiplication by $r$ shrinks the magnitude by a fixed factor, driving $r^n$ below any tolerance eventually; for $|r|>1$ the same argument with $1/r$ shows growth beyond every bound. A rigorous version of these statements belongs to analysis; here they are used as reliable rules.",
+          "sourceRefs": [
+            {
+              "source": "axler-precalculus",
+              "locator": "ch. 6, §6.3"
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "title": "A rational expression in n",
+          "text": "Find the limit of $a_n=\\dfrac{3n+1}{n+2}$. Dividing numerator and denominator by $n$ gives $\\dfrac{3+1/n}{1+2/n}$. Since $1/n\\to 0$ and $2/n\\to 0$, the limit laws give $\\dfrac{3+0}{1+0}=3$. The same trick handles any ratio of polynomials in $n$, provided we divide by the highest power of $n$ in the denominator: lower terms then become negligible, and comparing degrees decides the outcome. If the numerator has the larger degree the ratio is unbounded — for $(n^2+1)/(n+2)$, dividing by $n$ gives $\\dfrac{n+1/n}{1+2/n}$, whose numerator grows beyond every bound while its denominator tends to $1$.",
+          "sourceRefs": [
+            {
+              "synthesis": "Original worked example using the limit laws."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Series: adding infinitely many terms"
+        },
+        {
+          "type": "definition",
+          "title": "Series and partial sums",
+          "text": "A series $a_1+a_2+\\dots$ is studied through its partial sums $S_N=a_1+\\dots+a_N$. The series converges to $S$ if the sequence of partial sums tends to $S$, and diverges otherwise. A geometric series has terms $a, ar, ar^2, \\dots$ with fixed ratio $r$; an arithmetic sequence instead adds a fixed difference each step and its terms grow linearly unless the difference is zero.",
+          "sourceRefs": [
+            {
+              "source": "openstax-precalculus",
+              "locator": "ch. 11, §11.4"
+            },
+            {
+              "source": "openstax-algebra-trigonometry",
+              "locator": "ch. 13"
+            }
+          ]
+        },
+        {
+          "type": "theorem",
+          "title": "Geometric series sum",
+          "text": "If $|r|<1$, the geometric series $a+ar+ar^2+\\dots$ converges to $\\dfrac{a}{1-r}$. If $|r|\\ge 1$ and $a\\ne 0$, it diverges.",
+          "proof": "If $r=1$, every term equals $a$ and $S_N=Na$ directly, so the series converges only when $a=0$; the quotient formula below requires $r\\ne1$. For $r\\ne1$, the partial sum satisfies $S_N=a+ar+\\dots+ar^{N-1}$, and multiplying by $(1-r)$ telescopes: $(1-r)S_N=a(1-r^N)$, so $S_N=a(1-r^N)/(1-r)$. When $|r|<1$, $r^N\\to 0$ and $S_N\\to a/(1-r)$. When $|r|\\ge 1$ and $a\\ne0$ the terms do not tend to zero, so the partial sums cannot settle.",
+          "sourceRefs": [
+            {
+              "source": "openstax-precalculus",
+              "locator": "ch. 11, §11.4"
+            },
+            {
+              "source": "axler-precalculus",
+              "locator": "ch. 6, §6.2"
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "title": "Halving forever",
+          "text": "The series $1+1/2+1/4+1/8+\\dots$ is geometric with $a=1$ and $r=1/2$, so its sum is $1/(1-1/2)=2$. The partial sums $1$, $1.5$, $1.75$, $1.875$ climb toward $2$, each step covering half the remaining distance. Infinitely many positive terms give a finite total because the terms shrink fast enough.",
+          "sourceRefs": [
+            {
+              "synthesis": "Original worked example of a geometric sum."
+            }
+          ]
+        },
+        {
+          "type": "counterexample",
+          "title": "Terms tending to zero is not enough",
+          "text": "The harmonic series $1+1/2+1/3+1/4+\\dots$ has terms tending to $0$, yet its partial sums grow beyond every bound: grouping terms, $1/3+1/4>1/2$, $1/5+\\dots+1/8>1/2$, and each subsequent block of doubling length also exceeds $1/2$, so the sum passes any target. Terms tending to zero is necessary for convergence but not sufficient; how fast they shrink matters.",
+          "sourceRefs": [
+            {
+              "source": "axler-precalculus",
+              "locator": "ch. 6, §6.3"
+            },
+            {
+              "synthesis": "Grouping proof given in this unit."
+            }
+          ]
+        },
+        {
+          "type": "warning",
+          "title": "Common error",
+          "text": "A sequence can be bounded without converging: $(-1)^n$ alternates between $-1$ and $1$ forever, staying within fixed bounds but never settling. Boundedness and convergence are different properties. Persistent oscillation that never settles is one way to diverge, but oscillation and unbounded growth are not exclusive alternatives — $(-2)^n$ does both — and damped oscillation such as $(-1)^n/n$ still converges."
+        },
+        {
+          "type": "list",
+          "items": [
+            "Recurrences define later terms from earlier ones, as in $a_{n+1}=a_n/2$ with $a_1=1$, which produces the halving sequence.",
+            "To find a limit of a ratio of polynomials in $n$, divide numerator and denominator by the highest power of $n$ in the denominator. If the numerator has the larger degree the ratio is unbounded; if the degrees are equal it tends to the ratio of leading coefficients; if the numerator has the smaller degree it tends to $0$.",
+            "Before summing a geometric series, check $|r|<1$; when $|r|\\ge1$ and $a\\ne0$ the series diverges and $a/(1-r)$ is not its sum. (The trivial case $a=0$ sums to $0$ for every $r$.)"
+          ]
+        },
+        {
+          "type": "code",
+          "language": "python",
+          "code": "s = 0.0\nfor n in range(1, 11):\n    s += 0.5 ** (n - 1)\n    print(n, s)\n\nh = sum(1 / n for n in range(1, 10001))\nprint('harmonic partial sum:', h)",
+          "caption": "Geometric partial sums climb toward 2; the harmonic sum after 10000 terms already exceeds 9 and keeps growing."
+        }
+      ],
+      "cards": [
+        {
+          "front": "What does $a_n\\to L$ mean intuitively?",
+          "back": "The terms eventually stay within any prescribed distance of $L$: however small the tolerance, all sufficiently late terms meet it. The terms need not ever equal $L$.",
+          "sourceRefs": [
+            {
+              "source": "axler-precalculus",
+              "locator": "ch. 6, §6.3"
+            }
+          ]
+        },
+        {
+          "front": "Find the limit of $\\dfrac{5n-2}{2n+7}$.",
+          "back": "Dividing by $n$ gives $(5-2/n)/(2+7/n)\\to 5/2$.",
+          "sourceRefs": [
+            {
+              "synthesis": "Original limit drill."
+            }
+          ]
+        },
+        {
+          "front": "When does $r^n$ tend to $0$?",
+          "back": "Exactly when $|r|<1$. For $|r|>1$ the magnitude grows beyond every bound; $r=1$ stays at $1$ and $r=-1$ oscillates.",
+          "sourceRefs": [
+            {
+              "source": "axler-precalculus",
+              "locator": "ch. 6, §6.3"
+            }
+          ]
+        },
+        {
+          "front": "Sum $3+3/2+3/4+\\dots$.",
+          "back": "Geometric with $a=3$, $r=1/2$: sum $=3/(1-1/2)=6$.",
+          "sourceRefs": [
+            {
+              "synthesis": "Original series drill."
+            }
+          ]
+        },
+        {
+          "front": "Give a bounded sequence that does not converge.",
+          "back": "$(-1)^n$, alternating between $-1$ and $1$ forever.",
+          "sourceRefs": [
+            {
+              "source": "axler-precalculus",
+              "locator": "ch. 6, §6.3"
+            }
+          ]
+        },
+        {
+          "front": "Why does the harmonic series diverge although its terms tend to $0$?",
+          "back": "Blocks of terms between successive powers of two each sum to at least $1/2$ (the first block is the single term $1/2$), so partial sums pass every bound. Terms tending to zero is necessary but not sufficient.",
+          "sourceRefs": [
+            {
+              "source": "axler-precalculus",
+              "locator": "ch. 6, §6.3"
+            },
+            {
+              "synthesis": "Grouping argument given in this unit."
+            }
+          ]
+        },
+        {
+          "front": "What is a partial sum, and how does it define a series sum?",
+          "back": "$S_N=a_1+\\dots+a_N$; the series converges to $S$ exactly when the sequence $(S_N)$ tends to $S$.",
+          "sourceRefs": [
+            {
+              "source": "openstax-algebra-trigonometry",
+              "locator": "ch. 13"
+            }
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "q": "The limit of $a_n=\\dfrac{n}{n+5}$ is:",
+          "options": [
+            "$0$",
+            "$1$",
+            "$5$",
+            "does not exist"
+          ],
+          "answer": 1,
+          "explanation": "Dividing by $n$ gives $1/(1+5/n)\\to 1/1=1$.",
+          "sourceRefs": [
+            {
+              "synthesis": "Original limit item."
+            }
+          ]
+        },
+        {
+          "q": "Which sequence converges?",
+          "options": [
+            "$a_n=(-1)^n$",
+            "$a_n=n^2$",
+            "$a_n=(1/3)^n$",
+            "$a_n=(-2)^n$"
+          ],
+          "answer": 2,
+          "explanation": "$(1/3)^n\\to 0$ since $|1/3|<1$; $(-1)^n$ oscillates between $-1$ and $1$, $n^2$ grows without bound, and $(-2)^n$ oscillates with growing magnitude.",
+          "sourceRefs": [
+            {
+              "source": "axler-precalculus",
+              "locator": "ch. 6, §6.3"
+            }
+          ]
+        },
+        {
+          "q": "The sum $1+1/3+1/9+\\dots$ equals:",
+          "options": [
+            "$3/2$",
+            "$4/3$",
+            "$2$",
+            "$1$"
+          ],
+          "answer": 0,
+          "explanation": "Geometric with $a=1$, $r=1/3$: sum $=1/(1-1/3)=3/2$.",
+          "sourceRefs": [
+            {
+              "source": "openstax-algebra-trigonometry",
+              "locator": "ch. 13"
+            }
+          ]
+        },
+        {
+          "q": "If $a_n\\to 2$ and $b_n\\to 3$, then $a_nb_n$ tends to:",
+          "options": [
+            "$5$",
+            "$6$",
+            "$1$",
+            "$2/3$"
+          ],
+          "answer": 1,
+          "explanation": "By the product law for limits, $a_nb_n\\to 2\\cdot 3=6$.",
+          "sourceRefs": [
+            {
+              "source": "axler-precalculus",
+              "locator": "ch. 6, §6.3"
+            }
+          ]
+        },
+        {
+          "q": "A necessary condition for $a_1+a_2+\\dots$ to converge is:",
+          "options": [
+            "terms are positive",
+            "terms tend to zero",
+            "terms decrease",
+            "partial sums are bounded by $1$"
+          ],
+          "answer": 1,
+          "explanation": "If the partial sums settle, consecutive partial sums get arbitrarily close, so the terms $a_n=S_n-S_{n-1}$ tend to zero. It is not sufficient, as the harmonic series shows.",
+          "sourceRefs": [
+            {
+              "source": "axler-precalculus",
+              "locator": "ch. 6, §6.3"
+            }
+          ]
+        },
+        {
+          "q": "The sequence defined by $a_1=2$, $a_{n+1}=a_n+3$ is:",
+          "options": [
+            "geometric with ratio $3$",
+            "oscillating between values",
+            "convergent to $3$",
+            "arithmetic with difference $3$"
+          ],
+          "answer": 3,
+          "explanation": "Each term adds the fixed difference $3$, giving $2,5,8,11,\\dots$, an arithmetic sequence.",
+          "sourceRefs": [
+            {
+              "synthesis": "Original recurrence item."
+            }
+          ]
+        },
+        {
+          "q": "As $n$ grows, $\\dfrac{2^n}{3^n}$ tends to:",
+          "options": [
+            "$0$",
+            "$1$",
+            "$\\infty$",
+            "$2/3$"
+          ],
+          "answer": 0,
+          "explanation": "The ratio equals $(2/3)^n$, and $|2/3|<1$, so it tends to $0$.",
+          "sourceRefs": [
+            {
+              "source": "axler-precalculus",
+              "locator": "ch. 6, §6.3"
+            }
+          ]
+        }
+      ],
+      "practice": [
+        {
+          "kind": "computation",
+          "prompt": "Find the limit of $a_n=\\dfrac{4n^2-3n}{2n^2+5}$ and justify each step with the limit laws.",
+          "rubric": [
+            "Divides numerator and denominator by $n^2$.",
+            "Uses $1/n\\to 0$ and $1/n^2\\to 0$.",
+            "Obtains $(4-0)/(2+0)=2$."
+          ],
+          "solution": "Dividing numerator and denominator by $n^2$ gives $a_n=\\dfrac{4-3/n}{2+5/n^2}$. Since $1/n\\to 0$, also $3/n\\to 0$ and $5/n^2\\to 0$ by the limit laws, so $a_n\\to\\dfrac{4-0}{2+0}=2$.",
+          "sourceRefs": [
+            {
+              "synthesis": "Original limit computation exercise."
+            }
+          ]
+        },
+        {
+          "kind": "proof",
+          "prompt": "Prove that the partial sums of $1+1/2+1/3+\\dots$ exceed every bound, by grouping terms between successive powers of two.",
+          "rubric": [
+            "Shows the block $1/(2^{k-1}+1)+\\dots+1/2^k$ has $2^{k-1}$ terms each at least $1/2^k$.",
+            "Concludes each block sums to at least $1/2$.",
+            "Notes enough blocks exceed any given bound, so the series diverges."
+          ],
+          "solution": "Group the terms as $1+(1/2)+(1/3+1/4)+(1/5+\\dots+1/8)+\\dots$. The block ending at $1/2^k$ contains $2^{k-1}$ terms, each at least $1/2^k$, so the block sums to at least $2^{k-1}/2^k=1/2$. With $m$ such blocks the partial sum exceeds $m/2$, and since $m$ can be arbitrarily large, the partial sums exceed every bound; the series diverges.",
+          "sourceRefs": [
+            {
+              "source": "axler-precalculus",
+              "locator": "ch. 6, §6.3"
+            },
+            {
+              "synthesis": "Original grouping proof exercise."
+            }
+          ]
+        },
+        {
+          "kind": "code",
+          "prompt": "Write Python code that prints partial sums of $1+1/2+1/4+\\dots$ and of the harmonic series $1+1/2+1/3+\\dots$ at $N=10$, $100$, $1000$, and $10000$ terms. Explain what the output suggests about each series and why output alone cannot settle convergence.",
+          "rubric": [
+            "Code computes both partial sums at the requested values of $N$.",
+            "Geometric sums approach $2$; harmonic sums keep growing, passing $9$ by $N=10000$.",
+            "Explanation notes finite computation cannot rule out later behaviour; proofs decide convergence."
+          ],
+          "solution": "```python\nfor n_terms in [10, 100, 1000, 10000]:\n    geometric = sum(0.5**k for k in range(n_terms))\n    harmonic = sum(1 / k for k in range(1, n_terms + 1))\n    print(n_terms, geometric, harmonic)\n```\nThe geometric partial sums rapidly approach $2$ and are indistinguishable from it at large $N$, while the harmonic partial sums grow from about $2.93$ at $N=10$ to about $9.79$ at $N=10000$, increasing by roughly $\\ln 10$ per tenfold increase in $N$. This suggests convergence to $2$ in one case and slow divergence in the other, but no finite table can prove either: convergence is a claim about all sufficiently large $N$, which is why the grouping proof and the geometric sum formula are needed.",
+          "sourceRefs": [
+            {
+              "synthesis": "Original coding exercise comparing series behaviour."
+            }
+          ]
+        }
+      ],
+      "codeNote": "Python exercise: tabulate geometric and harmonic partial sums at growing $N$ and interpret the contrast; computation suggests, proofs decide.",
+      "lecture": {
+        "shortOutline": [
+          "Sequences as endless lists",
+          "What settling to a limit means",
+          "Limit laws as reliable rules",
+          "Ratios of polynomials in n",
+          "Geometric terms and decay",
+          "Series through partial sums",
+          "The geometric sum and the harmonic warning"
+        ],
+        "deepOutline": [
+          "Lists, formulas, and recurrences",
+          "Arithmetic versus geometric patterns",
+          "The intuitive meaning of a limit",
+          "Tolerance and eventual closeness",
+          "Limit laws for sums, products, quotients",
+          "When r to the n decays or explodes",
+          "Rational expressions in n",
+          "Series and partial sums",
+          "Deriving the geometric sum formula",
+          "Halving forever sums to two",
+          "The harmonic series grouping argument",
+          "Bounded but oscillating sequences"
+        ]
+      }
+    }
+  ]
+}

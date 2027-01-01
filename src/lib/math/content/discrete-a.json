@@ -1,0 +1,3536 @@
+{
+ "section": {
+  "id": "discrete",
+  "number": 7,
+  "title": "Discrete Mathematics & Combinatorics",
+  "tagline": "Counting, graphs, and the structures that force order",
+  "overview": "This section builds the discrete toolkit: counting and graph theory first, then the probabilistic and extremal methods that prove structure must appear. It closes with coding theory, computability, and discrete optimization, where discrete mathematics meets computing directly.",
+  "normalWeeks": 7,
+  "acceleratedWeeks": 4
+ },
+ "sources": [
+  {
+   "id": "levin-discrete-mathematics",
+   "title": "Discrete Mathematics: An Open Introduction (3rd edition)",
+   "author": "Oscar Levin",
+   "kind": "open-textbook",
+   "publisher": "Open textbook (AIM-approved)"
+  },
+  {
+   "id": "rosen-discrete-mathematics",
+   "title": "Discrete Mathematics and Its Applications (8th edition)",
+   "author": "Kenneth H. Rosen",
+   "kind": "textbook",
+   "publisher": "McGraw Hill"
+  },
+  {
+   "id": "mit-6-042j",
+   "title": "Mathematics for Computer Science (6.042J)",
+   "author": "MIT OpenCourseWare",
+   "kind": "university-course",
+   "publisher": "Massachusetts Institute of Technology"
+  }
+ ],
+ "units": [
+  {
+   "id": "counting-principles",
+   "title": "Counting principles",
+   "minutes": 150,
+   "accelerated": true,
+   "prereqs": [
+    "sets-and-functions"
+   ],
+   "entry": "Counting principles answer a deceptively simple question: how many possibilities are there, without listing them all? A password rule, a committee choice, and a route through a grid all hide the same structure. You break a choice into stages, decide whether stages combine by adding or by multiplying, and check whether order matters or repetition is allowed. Those few decisions turn an impossible enumeration into a short calculation. They also prevent the most common error in probability and algorithm analysis, which is counting the same outcome several times or missing some outcomes entirely. This unit builds that discipline from first principles, with small cases you can verify by hand before trusting the formulas.",
+   "objectives": [
+    "Apply the sum and product rules to staged choices and justify which applies",
+    "Distinguish permutations from combinations and compute each correctly",
+    "Count with repetition allowed or forbidden, including stars-and-bars counts",
+    "Use bijections and complement counting to simplify a count"
+   ],
+   "blocks": [
+    {
+     "type": "para",
+     "text": "Almost every elementary count is a sequence of decisions. The key questions are whether the alternatives are disjoint cases, which you add, or successive stages, which you multiply, and whether two different decision sequences can produce the same final outcome. If they can, the staged count overcounts and must be corrected, usually by dividing by the number of sequences per outcome or by redesigning the stages.",
+     "sourceRefs": [
+      {
+       "source": "levin-discrete-mathematics",
+       "locator": "ch. 1, §1.1, Additive and Multiplicative Principles"
+      },
+      {
+       "source": "rosen-discrete-mathematics",
+       "locator": "ch. 6, §6.1"
+      }
+     ]
+    },
+    {
+     "type": "definition",
+     "title": "Sum and product rules",
+     "text": "If a choice is made from one of two disjoint sets of sizes $m$ and $n$, there are $m+n$ outcomes. If a procedure has a first stage with $m$ outcomes and, for each of them, a second stage with $n$ outcomes, there are $m \\cdot n$ combined outcomes. Both rules extend to any finite number of cases or stages.",
+     "sourceRefs": [
+      {
+       "source": "levin-discrete-mathematics",
+       "locator": "ch. 1, §1.1, Additive and Multiplicative Principles"
+      },
+      {
+       "source": "rosen-discrete-mathematics",
+       "locator": "ch. 6, §6.1"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "title": "License plates",
+     "text": "A plate consists of two letters followed by three digits, repetition allowed. The stages have $26, 26, 10, 10, 10$ outcomes, so there are $26^2 \\cdot 10^3 = 676{,}000$ plates. If letters must differ and digits must differ, the stage counts become $26, 25, 10, 9, 8$, giving $26 \\cdot 25 \\cdot 10 \\cdot 9 \\cdot 8 = 468{,}000$ plates. Note that the second stage count depends on the first choice only through how many options remain, not through which option was taken, so the product rule still applies.",
+     "sourceRefs": [
+      {
+       "source": "rosen-discrete-mathematics",
+       "locator": "ch. 6, §6.1"
+      }
+     ]
+    },
+    {
+     "type": "definition",
+     "title": "Permutations and combinations",
+     "text": "A permutation of $r$ objects chosen from $n$ distinct objects is an ordered selection without repetition; their number is $P(n,r) = n(n-1)\\cdots(n-r+1) = \\frac{n!}{(n-r)!}$. A combination is an unordered selection of $r$ distinct objects from $n$; their number is $\\binom{n}{r} = \\frac{n!}{r!(n-r)!}$.",
+     "sourceRefs": [
+      {
+       "source": "levin-discrete-mathematics",
+       "locator": "ch. 1, §1.3, Combinations and Permutations"
+      },
+      {
+       "source": "rosen-discrete-mathematics",
+       "locator": "ch. 6, §6.3"
+      }
+     ]
+    },
+    {
+     "type": "theorem",
+     "title": "From permutations to combinations",
+     "text": "For $0 \\le r \\le n$, $P(n,r) = \\binom{n}{r} \\cdot r!$.",
+     "proof": "Count ordered selections in two stages: first choose the unordered set of $r$ objects in $\\binom{n}{r}$ ways, then arrange them in $r!$ orders. Every ordered selection arises exactly once, so the product equals $P(n,r)$. Dividing gives the combination formula.",
+     "sourceRefs": [
+      {
+       "source": "levin-discrete-mathematics",
+       "locator": "ch. 1, §1.2–§1.3, Binomial Coefficients; Combinations and Permutations"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "title": "Podium versus committee",
+     "text": "From $10$ runners, gold, silver, and bronze medals can be awarded in $P(10,3) = 10 \\cdot 9 \\cdot 8 = 720$ ways, because swapping two medalists gives a different outcome. A three-person committee from the same $10$ people can be chosen in $\\binom{10}{3} = 120$ ways, because the same three people in a different order form the same committee. The ratio is $3! = 6$, as the theorem predicts.",
+     "sourceRefs": [
+      {
+       "source": "rosen-discrete-mathematics",
+       "locator": "ch. 6, §6.3"
+      }
+     ]
+    },
+    {
+     "type": "diagram",
+     "kind": "tree",
+     "caption": "One schematic branch of the decision tree for ordered selections: each level is a stage, and in the full tree each leaf is an outcome. Stage counts multiply along a path.",
+     "data": {
+      "root": "start",
+      "children": [
+       {
+        "root": "first choice (10 ways)",
+        "children": [
+         {
+          "root": "second choice (9 ways)",
+          "children": [
+           {
+            "root": "third choice (8 ways)",
+            "children": []
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "type": "definition",
+     "title": "Selections with repetition",
+     "text": "An ordered selection of $r$ objects from $n$ types with repetition allowed has $n^r$ outcomes. An unordered selection with repetition, equivalently a solution of $x_1 + \\cdots + x_n = r$ in nonnegative integers, has $\\binom{n+r-1}{r}$ outcomes.",
+     "sourceRefs": [
+      {
+       "source": "levin-discrete-mathematics",
+       "locator": "ch. 1, §1.5, Stars and Bars"
+      },
+      {
+       "source": "rosen-discrete-mathematics",
+       "locator": "ch. 6, §6.5"
+      }
+     ]
+    },
+    {
+     "type": "theorem",
+     "title": "Stars and bars",
+     "text": "The number of solutions of $x_1 + \\cdots + x_n = r$ with each $x_i \\ge 0$ an integer is $\\binom{n+r-1}{n-1}$.",
+     "proof": "Encode a solution as $r$ stars separated into $n$ groups by $n-1$ bars; group $i$ contains $x_i$ stars. This encoding is a bijection between solutions and sequences of $r$ stars and $n-1$ bars. Such a sequence is determined by choosing which $n-1$ of its $n+r-1$ positions hold bars, giving $\\binom{n+r-1}{n-1}$.",
+     "sourceRefs": [
+      {
+       "source": "rosen-discrete-mathematics",
+       "locator": "ch. 6, §6.5"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "title": "Distributing identical tokens",
+     "text": "The equation $x_1+x_2+x_3=10$ in nonnegative integers has $\\binom{12}{2}=66$ solutions. If each variable must be at least $1$, substitute $y_i=x_i-1$; then $y_1+y_2+y_3=7$ with $y_i\\ge 0$, giving $\\binom{9}{2}=36$ solutions. The substitution, not a new formula, handles lower bounds.",
+     "sourceRefs": [
+      {
+       "source": "levin-discrete-mathematics",
+       "locator": "ch. 1, §1.5, Stars and Bars"
+      }
+     ]
+    },
+    {
+     "type": "warning",
+     "title": "Common error: dividing without uniformity",
+     "text": "Dividing by $r!$ is valid only when every unordered outcome corresponds to exactly $r!$ ordered ones. With repetition allowed this fails: the multiset with all entries equal has one ordering, while one with distinct entries has $r!$. Check uniformity before dividing any count."
+    },
+    {
+     "type": "counterexample",
+     "title": "Why $n^r / r!$ is not a formula",
+     "text": "Unordered selections of $2$ items from types $A$ and $B$ with repetition are $AA$, $AB$, $BB$: three outcomes. The ordered count is $2^2=4$, and $4/2!=2$, which is wrong because $AA$ and $BB$ each have only one ordering while $AB$ has two. Stars and bars gives $\\binom{2+2-1}{2}=3$, correctly.",
+     "sourceRefs": [
+      {
+       "source": "levin-discrete-mathematics",
+       "locator": "ch. 1, §1.5, Stars and Bars"
+      }
+     ]
+    },
+    {
+     "type": "para",
+     "text": "Two counting shortcuts recur throughout combinatorics. A bijection argument shows two sets have the same size by pairing their elements, often converting a hard count into an easy one, as stars and bars does. Complement counting computes a desired count as a total minus an easier unwanted count, which suits conditions phrased with at least one. Both require care that the pairing or the partition is exact, with nothing missed or double-counted.",
+     "sourceRefs": [
+      {
+       "source": "mit-6-042j",
+       "locator": "Unit 3.3, Counting with Bijections"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "title": "At least one woman on a committee",
+     "text": "Choose a committee of $5$ from $8$ women and $6$ men with at least one woman. The total is $\\binom{14}{5}=2002$; committees with no women number $\\binom{6}{5}=6$. The answer is $2002-6=1996$. Direct casework on the number of women also works but takes five terms.",
+     "sourceRefs": [
+      {
+       "source": "rosen-discrete-mathematics",
+       "locator": "ch. 6, §6.3"
+      }
+     ]
+    }
+   ],
+   "cards": [
+    {
+     "front": "When do you add counts and when do you multiply?",
+     "back": "Add for disjoint alternative cases; multiply for successive stages where each first-stage outcome admits the same number of completions.",
+     "sourceRefs": [
+      {
+       "source": "levin-discrete-mathematics",
+       "locator": "ch. 1, §1.1, Additive and Multiplicative Principles"
+      },
+      {
+       "source": "rosen-discrete-mathematics",
+       "locator": "ch. 6, §6.1"
+      }
+     ]
+    },
+    {
+     "front": "Formula for $P(n,r)$, ordered selection without repetition?",
+     "back": "$P(n,r)=n(n-1)\\cdots(n-r+1)=n!/(n-r)!$.",
+     "sourceRefs": [
+      {
+       "source": "rosen-discrete-mathematics",
+       "locator": "ch. 6, §6.3"
+      }
+     ]
+    },
+    {
+     "front": "Formula for $\\binom{n}{r}$ and why the $r!$ appears?",
+     "back": "$\\binom{n}{r}=n!/(r!(n-r)!)$; each unordered set of $r$ distinct objects has exactly $r!$ orderings, so divide $P(n,r)$ by $r!$.",
+     "sourceRefs": [
+      {
+       "source": "levin-discrete-mathematics",
+       "locator": "ch. 1, §1.2–§1.3, Binomial Coefficients; Combinations and Permutations"
+      }
+     ]
+    },
+    {
+     "front": "Ordered selections of $r$ from $n$ types with repetition?",
+     "back": "$n^r$: each of the $r$ positions independently has $n$ choices.",
+     "sourceRefs": [
+      {
+       "source": "rosen-discrete-mathematics",
+       "locator": "ch. 6, §6.5"
+      }
+     ]
+    },
+    {
+     "front": "Solutions of $x_1+\\cdots+x_n=r$ in nonnegative integers?",
+     "back": "$\\binom{n+r-1}{n-1}$ by stars and bars: $r$ stars, $n-1$ bars, choose bar positions.",
+     "sourceRefs": [
+      {
+       "source": "rosen-discrete-mathematics",
+       "locator": "ch. 6, §6.5"
+      }
+     ]
+    },
+    {
+     "front": "How are lower bounds $x_i \\ge c_i$ handled in stars and bars?",
+     "back": "Substitute $y_i = x_i - c_i$, reduce the total by $\\sum c_i$, and count nonnegative solutions for the $y_i$.",
+     "sourceRefs": [
+      {
+       "source": "levin-discrete-mathematics",
+       "locator": "ch. 1, §1.5, Stars and Bars"
+      }
+     ]
+    },
+    {
+     "front": "What must hold before dividing a count by a symmetry factor?",
+     "back": "Every outcome must be produced exactly the same number of times by the staged count; otherwise division under- or over-counts.",
+     "sourceRefs": [
+      {
+       "source": "mit-6-042j",
+       "locator": "Unit 3.3, Counting with Bijections"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "A code has 3 letters then 2 digits, repetition allowed. How many codes are there?",
+     "options": [
+      "$26^3 \\cdot 10^2$",
+      "$26 \\cdot 25 \\cdot 24 \\cdot 10 \\cdot 9$",
+      "$\\binom{26}{3}\\binom{10}{2}$",
+      "$26^3 + 10^2$"
+     ],
+     "answer": 0,
+     "explanation": "Stages multiply and repetition keeps each stage count fixed: $26^3 \\cdot 10^2$.",
+     "sourceRefs": [
+      {
+       "source": "rosen-discrete-mathematics",
+       "locator": "ch. 6, §6.1"
+      }
+     ]
+    },
+    {
+     "q": "How many ways can a president and a vice-president be chosen from 12 people?",
+     "options": [
+      "$66$",
+      "$144$",
+      "$132$",
+      "$24$"
+     ],
+     "answer": 2,
+     "explanation": "The roles are distinct, so $P(12,2)=12 \\cdot 11=132$.",
+     "sourceRefs": [
+      {
+       "source": "rosen-discrete-mathematics",
+       "locator": "ch. 6, §6.3"
+      }
+     ]
+    },
+    {
+     "q": "How many 4-person committees can be formed from 9 people?",
+     "options": [
+      "$3024$",
+      "$126$",
+      "$256$",
+      "$36$"
+     ],
+     "answer": 1,
+     "explanation": "Order does not matter: $\\binom{9}{4}=126$.",
+     "sourceRefs": [
+      {
+       "source": "levin-discrete-mathematics",
+       "locator": "ch. 1, §1.3, Combinations and Permutations"
+      }
+     ]
+    },
+    {
+     "q": "How many solutions does $x_1+x_2+x_3+x_4=6$ have in nonnegative integers?",
+     "options": [
+      "$56$",
+      "$126$",
+      "$210$",
+      "$84$"
+     ],
+     "answer": 3,
+     "explanation": "Stars and bars: $\\binom{6+4-1}{3}=\\binom{9}{3}=84$.",
+     "sourceRefs": [
+      {
+       "source": "rosen-discrete-mathematics",
+       "locator": "ch. 6, §6.5"
+      }
+     ]
+    },
+    {
+     "q": "A shelf holds 5 distinct books. In how many orders can 3 of them be arranged in a row?",
+     "options": [
+      "$10$",
+      "$15$",
+      "$60$",
+      "$125$"
+     ],
+     "answer": 2,
+     "explanation": "Ordered selection without repetition: $P(5,3)=5\\cdot4\\cdot3=60$.",
+     "sourceRefs": [
+      {
+       "source": "levin-discrete-mathematics",
+       "locator": "ch. 1, §1.3, Combinations and Permutations"
+      }
+     ]
+    },
+    {
+     "q": "How many binary strings of length 8 contain at least one 1?",
+     "options": [
+      "$256$",
+      "$128$",
+      "$255$",
+      "$254$"
+     ],
+     "answer": 2,
+     "explanation": "Complement counting: $2^8-1=255$, excluding the all-zero string.",
+     "sourceRefs": [
+      {
+       "source": "mit-6-042j",
+       "locator": "Unit 3.3, Counting with Bijections"
+      }
+     ]
+    },
+    {
+     "q": "Why is $2^2/2!$ not the number of unordered pairs with repetition from two types?",
+     "options": [
+      "Because $2!$ exceeds $2^2$",
+      "Because order never matters here",
+      "Because repetition forbids pairs",
+      "Because some outcomes have fewer orderings"
+     ],
+     "answer": 3,
+     "explanation": "$AA$ and $BB$ have one ordering each while $AB$ has two, so division by $2!$ is not uniform.",
+     "sourceRefs": [
+      {
+       "source": "levin-discrete-mathematics",
+       "locator": "ch. 1, §1.5, Stars and Bars"
+      }
+     ]
+    }
+   ],
+   "practice": [
+    {
+     "kind": "computation",
+     "prompt": "A password consists of 4 distinct lowercase letters followed by 2 distinct digits. How many passwords are there? Then count those with repetition allowed in both parts.",
+     "rubric": [
+      "Uses $P(26,4)$ and $P(10,2)$ and multiplies",
+      "Gives $26^4 \\cdot 10^2$ for the repetition case",
+      "States both numeric values correctly"
+     ],
+     "solution": "$P(26,4)=26\\cdot25\\cdot24\\cdot23=358{,}800$ and $P(10,2)=90$, so there are $358{,}800 \\cdot 90 = 32{,}292{,}000$ passwords without repetition. With repetition, $26^4 \\cdot 10^2 = 456{,}976 \\cdot 100 = 45{,}697{,}600$.",
+     "sourceRefs": [
+      {
+       "source": "rosen-discrete-mathematics",
+       "locator": "ch. 6, §6.1"
+      }
+     ]
+    },
+    {
+     "kind": "proof",
+     "prompt": "Prove that the number of subsets of an $n$-element set is $2^n$, in two ways: by the product rule and by summing $\\binom{n}{k}$ over $k$.",
+     "rubric": [
+      "Product-rule argument: each element is in or out, independently",
+      "Sum argument: subsets partitioned by size $k$",
+      "Sum evaluated independently (for example Pascal's identity giving $S(n)=2S(n-1)$), so both arguments conclude $2^n$"
+     ],
+     "solution": "Product rule: for each of the $n$ elements decide independently whether it belongs to the subset; two choices per element give $2^n$ subsets. By size: a subset has some size $k$ between $0$ and $n$, and there are $\\binom{n}{k}$ subsets of size $k$, so the total is $\\sum_{k=0}^{n}\\binom{n}{k}$. Evaluate this sum independently: let $S(n)=\\sum_k \\binom{n}{k}$. Splitting $k$-subsets of an $n$-set by whether they contain a fixed element gives Pascal's identity $\\binom{n}{k}=\\binom{n-1}{k-1}+\\binom{n-1}{k}$, and summing over $k$ gives $S(n)=2S(n-1)$. With $S(0)=1$, induction gives $S(n)=2^n$, so the size-by-size count also concludes $2^n$.",
+     "sourceRefs": [
+      {
+       "source": "levin-discrete-mathematics",
+       "locator": "ch. 1, §1.1–§1.2, Additive and Multiplicative Principles; Binomial Coefficients"
+      }
+     ]
+    },
+    {
+     "kind": "computation",
+     "prompt": "How many solutions does $x_1+x_2+x_3=12$ have with $x_1\\ge 2$, $x_2\\ge 1$, $x_3\\ge 0$ integers?",
+     "rubric": [
+      "Substitutes to remove lower bounds",
+      "Reduces total from 12 to 9",
+      "Applies stars and bars to get $\\binom{11}{2}=55$"
+     ],
+     "solution": "Set $y_1=x_1-2$, $y_2=x_2-1$, $y_3=x_3$. Then $y_1+y_2+y_3=9$ with $y_i\\ge0$, which has $\\binom{9+3-1}{2}=\\binom{11}{2}=55$ solutions, in bijection with the original ones.",
+     "sourceRefs": [
+      {
+       "source": "rosen-discrete-mathematics",
+       "locator": "ch. 6, §6.5"
+      }
+     ]
+    }
+   ],
+   "codeNote": "Python exercise: brute-force small counts with itertools and compare against the formulas; enumeration validates formulas only on small cases.",
+   "lecture": {
+    "shortOutline": [
+     "Why counting needs structure",
+     "Sum rule versus product rule",
+     "Permutations: order matters",
+     "Combinations: order does not",
+     "Stars and bars",
+     "Complements and bijections",
+     "Common overcounting errors"
+    ],
+    "deepOutline": [
+     "Counting without listing",
+     "Disjoint cases and the sum rule",
+     "Staged choices and the product rule",
+     "Factorials and permutations",
+     "Dividing by uniform symmetry",
+     "Combinations and committees",
+     "Repetition in ordered selections",
+     "Stars and bars encoding",
+     "Lower bounds by substitution",
+     "Bijection arguments",
+     "Complement counting",
+     "When division fails",
+     "Verifying counts by brute force"
+    ]
+   }
+  },
+  {
+   "id": "binomial-and-multinomial",
+   "title": "Binomial & multinomial",
+   "minutes": 150,
+   "accelerated": true,
+   "prereqs": [
+    "counting-principles"
+   ],
+   "entry": "Expanding a product such as $(x+y)^{10}$ by brute force means multiplying out a thousand terms, yet the result has only eleven distinct powers. The binomial theorem explains the pattern: each coefficient counts the ways to choose which factors contribute an $x$ and which contribute a $y$, so algebra and counting become the same activity. The multinomial theorem extends this to several variables, and the same coefficients count rearrangements of words with repeated letters. These identities are working tools in probability, where they give the distribution of successes in repeated trials, and in analysis, where they justify estimates. This unit proves the main identities combinatorially, so each one is a counting argument in disguise.",
+   "objectives": [
+    "State and prove the binomial theorem and extract individual coefficients",
+    "Prove Pascal's identity, symmetry, and the hockey-stick identity combinatorially",
+    "Apply the multinomial theorem to expansions and repeated-letter arrangements",
+    "Use Vandermonde's identity and sign arguments to evaluate binomial sums"
+   ],
+   "blocks": [
+    {
+     "type": "theorem",
+     "title": "Binomial theorem",
+     "text": "For any numbers $x, y$ and nonnegative integer $n$, $$(x+y)^n = \\sum_{k=0}^{n} \\binom{n}{k} x^{n-k} y^k.$$",
+     "proof": "Expand the product of $n$ factors $(x+y)$. A term $x^{n-k}y^k$ arises by choosing which $k$ factors contribute $y$ and letting the rest contribute $x$; there are $\\binom{n}{k}$ such choices, and every term arises this way exactly once. Collecting like terms gives the formula.",
+     "sourceRefs": [
+      {
+       "source": "levin-discrete-mathematics",
+       "locator": "ch. 1, §1.2, Binomial Coefficients"
+      },
+      {
+       "source": "rosen-discrete-mathematics",
+       "locator": "ch. 6, §6.4"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "title": "Extracting one coefficient",
+     "text": "The coefficient of $x^3$ in $(2x-1)^7$ comes from choosing $x$ from $3$ factors and $-1$ from $4$: $\\binom{7}{3}(2x)^3(-1)^4 = 35 \\cdot 8 x^3 = 280x^3$. The coefficient is $280$. Tracking which factor contributes what prevents sign and power errors.",
+     "sourceRefs": [
+      {
+       "source": "rosen-discrete-mathematics",
+       "locator": "ch. 6, §6.4"
+      }
+     ]
+    },
+    {
+     "type": "definition",
+     "title": "Pascal's triangle",
+     "text": "Pascal's triangle lists $\\binom{n}{k}$ for $k=0,\\dots,n$ in row $n$. Each interior entry is the sum of the two entries above it, which is Pascal's identity in picture form.",
+     "sourceRefs": [
+      {
+       "source": "levin-discrete-mathematics",
+       "locator": "ch. 1, §1.2, Binomial Coefficients"
+      }
+     ]
+    },
+    {
+     "type": "diagram",
+     "kind": "table",
+     "caption": "First rows of Pascal's triangle. Each entry is the sum of the two above it; row sums double each time.",
+     "data": {
+      "headers": [
+       "n",
+       "row entries"
+      ],
+      "rows": [
+       [
+        0,
+        "1"
+       ],
+       [
+        1,
+        "1 1"
+       ],
+       [
+        2,
+        "1 2 1"
+       ],
+       [
+        3,
+        "1 3 3 1"
+       ],
+       [
+        4,
+        "1 4 6 4 1"
+       ],
+       [
+        5,
+        "1 5 10 10 5 1"
+       ]
+      ]
+     }
+    },
+    {
+     "type": "theorem",
+     "title": "Pascal's identity and symmetry",
+     "text": "For $1 \\le k \\le n-1$, $\\binom{n}{k} = \\binom{n-1}{k-1} + \\binom{n-1}{k}$, and for $0 \\le k \\le n$, $\\binom{n}{k} = \\binom{n}{n-k}$.",
+     "proof": "Fix one distinguished element of an $n$-set. A $k$-subset either contains it, leaving $k-1$ elements to choose from the other $n-1$, or excludes it, leaving $k$ to choose from $n-1$; the cases are disjoint and exhaustive. Symmetry follows because choosing a $k$-subset is equivalent to choosing its complement, an $(n-k)$-subset.",
+     "sourceRefs": [
+      {
+       "source": "levin-discrete-mathematics",
+       "locator": "ch. 1, §1.2, Binomial Coefficients"
+      },
+      {
+       "source": "rosen-discrete-mathematics",
+       "locator": "ch. 6, §6.4"
+      }
+     ]
+    },
+    {
+     "type": "theorem",
+     "title": "Hockey-stick identity",
+     "text": "For $0 \\le r \\le n$, $\\sum_{k=r}^{n} \\binom{k}{r} = \\binom{n+1}{r+1}$.",
+     "proof": "Count $(r+1)$-subsets of $\\{0, 1, \\dots, n\\}$ by their largest element. If the largest element is $k$, where $r \\le k \\le n$, the remaining $r$ elements are chosen from the $k$ smaller elements in $\\binom{k}{r}$ ways. Summing over $k$ counts all $\\binom{n+1}{r+1}$ subsets exactly once.",
+     "sourceRefs": [
+      {
+       "source": "levin-discrete-mathematics",
+       "locator": "ch. 1, §1.4, Combinatorial Proofs"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "title": "Hockey stick numerically",
+     "text": "$\\binom{2}{2}+\\binom{3}{2}+\\binom{4}{2}+\\binom{5}{2}+\\binom{6}{2} = 1+3+6+10+15 = 35 = \\binom{7}{3}$. The identity replaces a sum with a single coefficient, a pattern worth recognizing whenever binomial coefficients share a fixed lower index.",
+     "sourceRefs": [
+      {
+       "source": "rosen-discrete-mathematics",
+       "locator": "ch. 6, §6.4"
+      }
+     ]
+    },
+    {
+     "type": "theorem",
+     "title": "Vandermonde's identity",
+     "text": "For nonnegative integers $m, n, r$, $\\binom{m+n}{r} = \\sum_{k=0}^{r} \\binom{m}{k}\\binom{n}{r-k}$, where terms with impossible indices are zero.",
+     "proof": "Split an $(m+n)$-set into parts of sizes $m$ and $n$. An $r$-subset contains some number $k$ of elements from the first part and $r-k$ from the second; for fixed $k$ there are $\\binom{m}{k}\\binom{n}{r-k}$ such subsets. Summing over $k$ counts every $r$-subset once.",
+     "sourceRefs": [
+      {
+       "source": "rosen-discrete-mathematics",
+       "locator": "ch. 6, §6.4"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "title": "Alternating sum",
+     "text": "Setting $x=1$, $y=-1$ in the binomial theorem gives $0 = (1-1)^n = \\sum_{k=0}^n (-1)^k \\binom{n}{k}$ for $n \\ge 1$. So a set with at least one element has equally many even-sized and odd-sized subsets. For $n=4$: $1-4+6-4+1=0$. The case $n=0$ is exceptional, since the sum is $1$.",
+     "sourceRefs": [
+      {
+       "source": "levin-discrete-mathematics",
+       "locator": "ch. 1, §1.2, Binomial Coefficients"
+      }
+     ]
+    },
+    {
+     "type": "warning",
+     "title": "Common error: binomial coefficients with the wrong total",
+     "text": "In $(2x-1)^7$ the exponents in each term sum to $7$, not to the exponent you are extracting. Choosing $x$ from $3$ factors forces $-1$ from the other $4$; forgetting the $(-1)^4$ and the $2^3$ are the two standard slips. Write the general term $\\binom{7}{k}(2x)^k(-1)^{7-k}$ first, then set $k$."
+    },
+    {
+     "type": "theorem",
+     "title": "Multinomial theorem",
+     "text": "For nonnegative integer $n$, $$(x_1+\\cdots+x_m)^n = \\sum_{k_1+\\cdots+k_m=n} \\frac{n!}{k_1! \\cdots k_m!} x_1^{k_1}\\cdots x_m^{k_m},$$ summed over nonnegative integers $k_i$ totaling $n$.",
+     "proof": "A term $x_1^{k_1}\\cdots x_m^{k_m}$ arises by choosing which $k_1$ of the $n$ factors contribute $x_1$, which $k_2$ of the rest contribute $x_2$, and so on. The number of ways is $\\binom{n}{k_1}\\binom{n-k_1}{k_2}\\cdots = n!/(k_1!\\cdots k_m!)$ after cancellation.",
+     "sourceRefs": [
+      {
+       "source": "rosen-discrete-mathematics",
+       "locator": "ch. 6, §6.5"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "title": "Rearranging a word with repeated letters",
+     "text": "The distinct rearrangements of MISSISSIPPI number $\\frac{11!}{4!\\,4!\\,2!\\,1!} = 34{,}650$, since the letter counts are I:4, S:4, P:2, M:1. Equivalently, choose positions for each letter in turn; the multinomial coefficient is exactly that product of binomial coefficients. Treating repeated letters as distinct would overcount by $4!\\,4!\\,2!$.",
+     "sourceRefs": [
+      {
+       "source": "levin-discrete-mathematics",
+       "locator": "ch. 1, §1.3, Combinations and Permutations"
+      },
+      {
+       "source": "rosen-discrete-mathematics",
+       "locator": "ch. 6, §6.5"
+      }
+     ]
+    },
+    {
+     "type": "counterexample",
+     "title": "Multinomial coefficients are not products of binomial rows",
+     "text": "The coefficient of $x^2yz$ in $(x+y+z)^4$ is $4!/(2!1!1!) = 12$, not $\\binom{4}{2}\\binom{4}{1}\\binom{4}{1} = 96$. The choices are not independent: after choosing positions for $x$, only $2$ positions remain for $y$ and $z$. Sequential choice from the remaining pool is the correct picture.",
+     "sourceRefs": [
+      {
+       "source": "rosen-discrete-mathematics",
+       "locator": "ch. 6, §6.5"
+      }
+     ]
+    },
+    {
+     "type": "code",
+     "language": "python",
+     "code": "import math\nprint([math.comb(5, k) for k in range(6)])\nprint(math.factorial(11)//(math.factorial(4)*math.factorial(4)*math.factorial(2)))\n# Expected output: [1, 5, 10, 10, 5, 1] and then 34650",
+     "caption": "Pascal row and multinomial count computed directly."
+    }
+   ],
+   "cards": [
+    {
+     "front": "Binomial theorem statement?",
+     "back": "$(x+y)^n = \\sum_{k=0}^n \\binom{n}{k} x^{n-k} y^k$; the coefficient counts choices of which factors contribute $y$.",
+     "sourceRefs": [
+      {
+       "source": "levin-discrete-mathematics",
+       "locator": "ch. 1, §1.2, Binomial Coefficients"
+      },
+      {
+       "source": "rosen-discrete-mathematics",
+       "locator": "ch. 6, §6.4"
+      }
+     ]
+    },
+    {
+     "front": "Pascal's identity and its counting proof idea?",
+     "back": "$\\binom{n}{k}=\\binom{n-1}{k-1}+\\binom{n-1}{k}$; split $k$-subsets by whether they contain a fixed element.",
+     "sourceRefs": [
+      {
+       "source": "levin-discrete-mathematics",
+       "locator": "ch. 1, §1.2, Binomial Coefficients"
+      }
+     ]
+    },
+    {
+     "front": "Why is $\\binom{n}{k}=\\binom{n}{n-k}$?",
+     "back": "Choosing a $k$-subset is equivalent to choosing its complement, an $(n-k)$-subset.",
+     "sourceRefs": [
+      {
+       "source": "rosen-discrete-mathematics",
+       "locator": "ch. 6, §6.4"
+      }
+     ]
+    },
+    {
+     "front": "Hockey-stick identity?",
+     "back": "$\\sum_{k=r}^n \\binom{k}{r} = \\binom{n+1}{r+1}$, proved by classifying subsets by largest element.",
+     "sourceRefs": [
+      {
+       "source": "levin-discrete-mathematics",
+       "locator": "ch. 1, §1.4, Combinatorial Proofs"
+      }
+     ]
+    },
+    {
+     "front": "Vandermonde's identity?",
+     "back": "$\\binom{m+n}{r}=\\sum_k \\binom{m}{k}\\binom{n}{r-k}$; split the set into parts of sizes $m$ and $n$.",
+     "sourceRefs": [
+      {
+       "source": "rosen-discrete-mathematics",
+       "locator": "ch. 6, §6.4"
+      }
+     ]
+    },
+    {
+     "front": "Multinomial coefficient for exponents $k_1,\\dots,k_m$ summing to $n$?",
+     "back": "$n!/(k_1!\\cdots k_m!)$, counting assignments of the $n$ factors to variables.",
+     "sourceRefs": [
+      {
+       "source": "rosen-discrete-mathematics",
+       "locator": "ch. 6, §6.5"
+      }
+     ]
+    },
+    {
+     "front": "Rearrangements of a word with letter counts $k_1,\\dots,k_m$?",
+     "back": "$n!/(k_1!\\cdots k_m!)$ where $n$ is the total number of letters; repeated letters are indistinguishable.",
+     "sourceRefs": [
+      {
+       "source": "levin-discrete-mathematics",
+       "locator": "ch. 1, §1.3, Combinations and Permutations"
+      },
+      {
+       "source": "rosen-discrete-mathematics",
+       "locator": "ch. 6, §6.5"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "What is the coefficient of $x^2y^3$ in $(x+y)^5$?",
+     "options": [
+      "$10$",
+      "$5$",
+      "$20$",
+      "$60$"
+     ],
+     "answer": 0,
+     "explanation": "Choose which $3$ factors contribute $y$: $\\binom{5}{3}=10$.",
+     "sourceRefs": [
+      {
+       "source": "rosen-discrete-mathematics",
+       "locator": "ch. 6, §6.4"
+      }
+     ]
+    },
+    {
+     "q": "What is $\\sum_{k=0}^{10} \\binom{10}{k}$?",
+     "options": [
+      "$100$",
+      "$512$",
+      "$1024$",
+      "$2048$"
+     ],
+     "answer": 2,
+     "explanation": "Set $x=y=1$: the sum is $2^{10}=1024$.",
+     "sourceRefs": [
+      {
+       "source": "levin-discrete-mathematics",
+       "locator": "ch. 1, §1.2, Binomial Coefficients"
+      }
+     ]
+    },
+    {
+     "q": "How many distinct rearrangements does the word LEVEL have?",
+     "options": [
+      "$30$",
+      "$60$",
+      "$120$",
+      "$20$"
+     ],
+     "answer": 0,
+     "explanation": "Letter counts are L:2, E:2, V:1, giving $5!/(2!2!)=30$.",
+     "sourceRefs": [
+      {
+       "source": "rosen-discrete-mathematics",
+       "locator": "ch. 6, §6.5"
+      }
+     ]
+    },
+    {
+     "q": "What is $\\binom{6}{2}+\\binom{6}{3}+\\binom{6}{4}$?",
+     "options": [
+      "$60$",
+      "$50$",
+      "$64$",
+      "$42$"
+     ],
+     "answer": 1,
+     "explanation": "$15+20+15=50$.",
+     "sourceRefs": [
+      {
+       "source": "levin-discrete-mathematics",
+       "locator": "ch. 1, §1.2, Binomial Coefficients"
+      }
+     ]
+    },
+    {
+     "q": "The coefficient of $x^2yz$ in $(x+y+z)^4$ is:",
+     "options": [
+      "$24$",
+      "$6$",
+      "$12$",
+      "$4$"
+     ],
+     "answer": 2,
+     "explanation": "Multinomial: $4!/(2!1!1!)=12$.",
+     "sourceRefs": [
+      {
+       "source": "rosen-discrete-mathematics",
+       "locator": "ch. 6, §6.5"
+      }
+     ]
+    },
+    {
+     "q": "For $n\\ge1$, $\\sum_k (-1)^k\\binom{n}{k}$ equals:",
+     "options": [
+      "$2^n$",
+      "$(-1)^n$",
+      "$1$",
+      "$0$"
+     ],
+     "answer": 3,
+     "explanation": "This is $(1-1)^n=0$ by the binomial theorem.",
+     "sourceRefs": [
+      {
+       "source": "levin-discrete-mathematics",
+       "locator": "ch. 1, §1.2, Binomial Coefficients"
+      }
+     ]
+    },
+    {
+     "q": "Which identity is proved by classifying subsets by their largest element?",
+     "options": [
+      "Pascal's identity",
+      "Vandermonde's identity",
+      "Hockey-stick identity",
+      "Symmetry identity"
+     ],
+     "answer": 2,
+     "explanation": "Fixing the largest element $k$ leaves $\\binom{k}{r}$ choices, and summing gives hockey stick.",
+     "sourceRefs": [
+      {
+       "source": "levin-discrete-mathematics",
+       "locator": "ch. 1, §1.4, Combinatorial Proofs"
+      }
+     ]
+    }
+   ],
+   "practice": [
+    {
+     "kind": "computation",
+     "prompt": "Find the coefficient of $x^4$ in $(3x+2)^6$ and the coefficient of $x^2y^2z$ in $(x+y+z)^5$.",
+     "rubric": [
+      "Writes the general binomial term before substituting",
+      "Gets $\\binom{6}{4}3^4 2^2 = 4860$",
+      "Gets $5!/(2!2!1!) = 30$ for the multinomial coefficient"
+     ],
+     "solution": "The general term of $(3x+2)^6$ is $\\binom{6}{k}(3x)^k 2^{6-k}$; with $k=4$ this is $15 \\cdot 81 \\cdot 4 = 4860$. The multinomial coefficient is $5!/(2!\\,2!\\,1!) = 120/4 = 30$.",
+     "sourceRefs": [
+      {
+       "source": "rosen-discrete-mathematics",
+       "locator": "ch. 6, §6.4"
+      },
+      {
+       "source": "rosen-discrete-mathematics",
+       "locator": "ch. 6, §6.5"
+      }
+     ]
+    },
+    {
+     "kind": "proof",
+     "prompt": "Prove that $\\sum_{k=0}^n k\\binom{n}{k} = n2^{n-1}$ for $n\\ge1$, by counting pairs $(S, a)$ where $S$ is a subset of an $n$-set and $a \\in S$.",
+     "rubric": [
+      "Counts pairs by size of $S$ to get the left side",
+      "Counts pairs by choosing $a$ first, then any subset of the rest",
+      "Concludes both counts equal $n2^{n-1}$"
+     ],
+     "solution": "Counting by $|S|=k$: there are $\\binom{n}{k}$ choices of $S$ and $k$ choices of $a\\in S$, giving $\\sum_k k\\binom{n}{k}$ pairs. Counting differently: choose $a$ in $n$ ways, then choose $S$ to be $a$ together with any subset of the remaining $n-1$ elements, $2^{n-1}$ ways. Hence the sum equals $n2^{n-1}$.",
+     "sourceRefs": [
+      {
+       "source": "levin-discrete-mathematics",
+       "locator": "ch. 1, §1.4, Combinatorial Proofs"
+      }
+     ]
+    },
+    {
+     "kind": "computation",
+     "prompt": "A committee of 4 is chosen from 5 women and 4 men. Use Vandermonde's identity to compute the number of committees, grouped by the number of women.",
+     "rubric": [
+      "Writes the sum over $k=0$ to $4$ of $\\binom{5}{k}\\binom{4}{4-k}$",
+      "Evaluates terms $1, 20, 60, 40, 5$",
+      "Totals $126 = \\binom{9}{4}$"
+     ],
+     "solution": "Grouping by the number $k$ of women: $\\binom{5}{0}\\binom{4}{4}+\\binom{5}{1}\\binom{4}{3}+\\binom{5}{2}\\binom{4}{2}+\\binom{5}{3}\\binom{4}{1}+\\binom{5}{4}\\binom{4}{0} = 1+20+60+40+5 = 126$, matching $\\binom{9}{4}=126$.",
+     "sourceRefs": [
+      {
+       "source": "rosen-discrete-mathematics",
+       "locator": "ch. 6, §6.4"
+      }
+     ]
+    }
+   ],
+   "codeNote": "Python exercise: generate Pascal's triangle by the recurrence and verify row sums and the hockey-stick identity numerically for small rows.",
+   "lecture": {
+    "shortOutline": [
+     "Expansion as choosing factors",
+     "The binomial theorem",
+     "Pascal's triangle and identity",
+     "Counting twice: hockey stick",
+     "Vandermonde and sign sums",
+     "Multinomial coefficients",
+     "Repeated letters"
+    ],
+    "deepOutline": [
+     "Why coefficients are counts",
+     "Proof of the binomial theorem",
+     "Extracting a single coefficient",
+     "Symmetry by complementation",
+     "Pascal's identity by cases",
+     "Row sums and alternating sums",
+     "Hockey stick by largest element",
+     "Vandermonde by splitting the set",
+     "Weighted sums by double counting",
+     "The multinomial theorem",
+     "Words with repeated letters",
+     "Sequential choice pitfalls",
+     "Identities as probability tools"
+    ]
+   }
+  },
+  {
+   "id": "inclusion-exclusion-and-pigeonhole",
+   "title": "Inclusion–exclusion & pigeonhole",
+   "minutes": 150,
+   "accelerated": false,
+   "prereqs": [
+    "counting-principles",
+    "binomial-and-multinomial"
+   ],
+   "entry": "Two ideas in this unit handle situations where direct counting double-counts or where existence is guaranteed without construction. Inclusion-exclusion counts a union of overlapping sets by adding the pieces, subtracting the overlaps that were counted twice, adding back triple overlaps, and so on; it is the systematic fix for overcounting. The pigeonhole principle says that if more objects are placed into fewer boxes, some box contains at least two, and its generalizations force collisions, repetitions, and shared structure in surprisingly strong ways. Together they answer questions such as how many integers avoid a list of divisors, how many arrangements have nothing in its original place, and why among any group of people two share a birthday month once the group is large enough.",
+   "objectives": [
+    "Apply inclusion-exclusion to unions of two, three, and general finite sets",
+    "Count objects avoiding all of a list of properties, including derangements",
+    "Apply the pigeonhole principle and its generalized form to existence proofs",
+    "Recognize when a bound from pigeonhole is sharp by giving an extremal example"
+   ],
+   "blocks": [
+    {
+     "type": "theorem",
+     "title": "Inclusion-exclusion, two and three sets",
+     "text": "For finite sets $A$ and $B$, $|A \\cup B| = |A| + |B| - |A \\cap B|$. For three sets, $$|A\\cup B\\cup C| = |A|+|B|+|C| - |A\\cap B|-|A\\cap C|-|B\\cap C| + |A\\cap B\\cap C|.$$",
+     "proof": "In $|A|+|B|$, elements in exactly one set are counted once and elements in both are counted twice; subtracting $|A\\cap B|$ corrects the double count. For three sets, an element in exactly two sets is counted twice in the singles and once in the pairwise terms, net once; an element in all three is counted $3$ times in singles, $3$ times in pairs, and once in the triple term, net $3-3+1=1$. Every element of the union is counted exactly once.",
+     "sourceRefs": [
+      {
+       "source": "levin-discrete-mathematics",
+       "locator": "ch. 1, §1.1, Additive and Multiplicative Principles"
+      },
+      {
+       "source": "rosen-discrete-mathematics",
+       "locator": "ch. 8, §8.5"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "title": "Divisible by 2, 3, or 5",
+     "text": "Count integers from $1$ to $100$ divisible by $2$, $3$, or $5$. The counts are $50$, $33$, $20$; pairwise intersections are divisibility by $6$, $10$, $15$, giving $16$, $10$, $6$; the triple intersection is divisibility by $30$, giving $3$. The union has $50+33+20-16-10-6+3 = 74$ elements. Using floors, such as $\\lfloor 100/3 \\rfloor = 33$, is the reliable way to get each term.",
+     "sourceRefs": [
+      {
+       "source": "rosen-discrete-mathematics",
+       "locator": "ch. 8, §8.5"
+      }
+     ]
+    },
+    {
+     "type": "definition",
+     "title": "General inclusion-exclusion",
+     "text": "For finite sets $A_1,\\dots,A_n$, the size of the union is the sum over all nonempty subsets $S$ of $\\{1,\\dots,n\\}$ of $(-1)^{|S|+1} \\left|\\bigcap_{i\\in S} A_i\\right|$: add singles, subtract pairs, add triples, alternating. Equivalently, the number of elements in none of the sets is $\\sum_{S} (-1)^{|S|} |\\bigcap_{i\\in S} A_i|$ with the empty intersection interpreted as the whole universe.",
+     "sourceRefs": [
+      {
+       "source": "levin-discrete-mathematics",
+       "locator": "ch. 1, §1.6, Advanced Counting Using PIE"
+      },
+      {
+       "source": "rosen-discrete-mathematics",
+       "locator": "ch. 8, §8.5"
+      }
+     ]
+    },
+    {
+     "type": "theorem",
+     "title": "Why the alternating sum works",
+     "text": "In the general inclusion-exclusion formula, every element of the union contributes exactly $1$ to the total.",
+     "proof": "An element belonging to exactly $m \\ge 1$ of the sets is counted $\\binom{m}{k}$ times among the $k$-fold intersections, with sign $(-1)^{k+1}$. Its total contribution is $\\sum_{k=1}^{m} (-1)^{k+1}\\binom{m}{k} = 1 - (1-1)^m = 1$ by the binomial theorem. Elements outside the union contribute $0$.",
+     "sourceRefs": [
+      {
+       "source": "mit-6-042j",
+       "locator": "Unit 3.5, Pigeonhole Principle, Inclusion-Exclusion"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "title": "Surjective functions",
+     "text": "The number of onto functions from a $4$-element set to a $3$-element set is $3^4 - \\binom{3}{1}2^4 + \\binom{3}{2}1^4 = 81 - 48 + 3 = 36$. Here $A_i$ is the set of functions missing value $i$; an intersection of $k$ such sets consists of functions into the remaining $3-k$ values. Inclusion-exclusion over the missed values counts functions missing none.",
+     "sourceRefs": [
+      {
+       "source": "rosen-discrete-mathematics",
+       "locator": "ch. 8, §8.6"
+      }
+     ]
+    },
+    {
+     "type": "diagram",
+     "kind": "table",
+     "caption": "Inclusion-exclusion bookkeeping for three sets: each region type contributes exactly once after signs.",
+     "data": {
+      "headers": [
+       "element in exactly",
+       "singles",
+       "pairs",
+       "triple",
+       "net"
+      ],
+      "rows": [
+       [
+        1,
+        1,
+        0,
+        0,
+        1
+       ],
+       [
+        2,
+        2,
+        1,
+        0,
+        1
+       ],
+       [
+        3,
+        3,
+        3,
+        1,
+        1
+       ]
+      ]
+     }
+    },
+    {
+     "type": "definition",
+     "title": "Derangement",
+     "text": "A derangement of $n$ distinct objects is a permutation in which no object is in its original position. The number of derangements is denoted $D_n$ or $!n$.",
+     "sourceRefs": [
+      {
+       "source": "levin-discrete-mathematics",
+       "locator": "ch. 1, §1.6, Advanced Counting Using PIE"
+      }
+     ]
+    },
+    {
+     "type": "theorem",
+     "title": "Derangement formula",
+     "text": "$D_n = n! \\sum_{k=0}^{n} \\frac{(-1)^k}{k!} = \\sum_{k=0}^n (-1)^k \\binom{n}{k}(n-k)!$.",
+     "proof": "Let $A_i$ be the permutations fixing object $i$. An intersection of $k$ specified such sets fixes those $k$ objects and permutes the rest freely, giving $(n-k)!$ permutations, and there are $\\binom{n}{k}$ ways to specify them. Inclusion-exclusion over the $A_i$ counts permutations fixing none, giving the formula.",
+     "sourceRefs": [
+      {
+       "source": "rosen-discrete-mathematics",
+       "locator": "ch. 8, §8.6"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "title": "Four letters, wrong envelopes",
+     "text": "$D_4 = 24 - 24 + 12 - 4 + 1 = 9$. So of the $24$ ways to stuff four letters into addressed envelopes, $9$ put every letter in a wrong envelope. The proportion $9/24 = 0.375$ is already close to the limiting value $1/e \\approx 0.368$.",
+     "sourceRefs": [
+      {
+       "source": "levin-discrete-mathematics",
+       "locator": "ch. 1, §1.6, Advanced Counting Using PIE"
+      }
+     ]
+    },
+    {
+     "type": "warning",
+     "title": "Common error: stopping inclusion-exclusion early",
+     "text": "Truncating after pairwise terms gives an approximation, not the count, and the error alternates in sign. With three sets the triple term is essential whenever all three overlap; in the divisibility example omitting it gives $71$ instead of $74$. Either include every term or use a proven bound for the truncation error."
+    },
+    {
+     "type": "theorem",
+     "title": "Pigeonhole principle and generalization",
+     "text": "If $n+1$ objects are placed into $n$ boxes, some box contains at least two objects. More generally, if $N$ objects are placed into $n$ boxes, some box contains at least $\\lceil N/n \\rceil$ objects.",
+     "proof": "If every box contained at most one object, the total would be at most $n$, contradicting $N = n+1$. In general, if every box contained at most $\\lceil N/n \\rceil - 1 < N/n$ objects, the total would be less than $N$, a contradiction. Both are proofs by contradiction against a counting bound.",
+     "sourceRefs": [
+      {
+       "source": "levin-discrete-mathematics",
+       "locator": "ch. 3, §3.2, Proofs"
+      },
+      {
+       "source": "rosen-discrete-mathematics",
+       "locator": "ch. 6, §6.2"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "title": "Shared birthdays and birth months",
+     "text": "Among $367$ people, two share a birthday, since there are at most $366$ possible birthdays including February 29. The generalized form is stronger: among $13$ people, two share a birth month, and among $25$ people, three share a birth month because $\\lceil 25/12 \\rceil = 3$. The work is always identifying the right boxes.",
+     "sourceRefs": [
+      {
+       "source": "rosen-discrete-mathematics",
+       "locator": "ch. 6, §6.2"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "title": "A pigeonhole proof with structure",
+     "text": "Among any $5$ integers, two have the same remainder modulo $4$, so their difference is divisible by $4$. The boxes are the four residue classes; five integers force a collision. Most applications have this shape: define boxes so that a collision yields the desired conclusion.",
+     "sourceRefs": [
+      {
+       "source": "mit-6-042j",
+       "locator": "Unit 3.5, Pigeonhole Principle, Inclusion-Exclusion"
+      }
+     ]
+    },
+    {
+     "type": "counterexample",
+     "title": "Sharpness: the bound cannot be improved in general",
+     "text": "With $12$ people, it is possible that no two share a birth month, by assigning one person to each month. So $13$ is the smallest number forcing a shared month. A pigeonhole bound is only as good as its extremal example; checking sharpness separates a tight result from a lazy estimate.",
+     "sourceRefs": [
+      {
+       "source": "levin-discrete-mathematics",
+       "locator": "ch. 3, §3.2, Proofs"
+      }
+     ]
+    }
+   ],
+   "cards": [
+    {
+     "front": "Inclusion-exclusion for two sets?",
+     "back": "$|A\\cup B| = |A|+|B|-|A\\cap B|$; the intersection was counted twice.",
+     "sourceRefs": [
+      {
+       "source": "levin-discrete-mathematics",
+       "locator": "ch. 1, §1.1, Additive and Multiplicative Principles"
+      },
+      {
+       "source": "rosen-discrete-mathematics",
+       "locator": "ch. 8, §8.5"
+      }
+     ]
+    },
+    {
+     "front": "Sign pattern in general inclusion-exclusion?",
+     "back": "Add singles, subtract pairwise intersections, add triple intersections, alternating by $(-1)^{|S|+1}$.",
+     "sourceRefs": [
+      {
+       "source": "rosen-discrete-mathematics",
+       "locator": "ch. 8, §8.5"
+      }
+     ]
+    },
+    {
+     "front": "Why does each element contribute exactly 1 in inclusion-exclusion?",
+     "back": "An element in exactly $m$ sets contributes $\\sum_{k=1}^m (-1)^{k+1}\\binom{m}{k} = 1-(1-1)^m = 1$.",
+     "sourceRefs": [
+      {
+       "source": "mit-6-042j",
+       "locator": "Unit 3.5, Pigeonhole Principle, Inclusion-Exclusion"
+      }
+     ]
+    },
+    {
+     "front": "Derangement formula?",
+     "back": "$D_n = \\sum_{k=0}^n (-1)^k \\binom{n}{k}(n-k)! = n!\\sum_{k=0}^n (-1)^k/k!$.",
+     "sourceRefs": [
+      {
+       "source": "rosen-discrete-mathematics",
+       "locator": "ch. 8, §8.6"
+      }
+     ]
+    },
+    {
+     "front": "Pigeonhole principle statement?",
+     "back": "$n+1$ objects in $n$ boxes force some box to contain at least two objects.",
+     "sourceRefs": [
+      {
+       "source": "levin-discrete-mathematics",
+       "locator": "ch. 3, §3.2, Proofs"
+      }
+     ]
+    },
+    {
+     "front": "Generalized pigeonhole bound?",
+     "back": "$N$ objects in $n$ boxes force some box to contain at least $\\lceil N/n \\rceil$ objects.",
+     "sourceRefs": [
+      {
+       "source": "rosen-discrete-mathematics",
+       "locator": "ch. 6, §6.2"
+      }
+     ]
+    },
+    {
+     "front": "How do you show a pigeonhole bound is sharp?",
+     "back": "Exhibit an arrangement with one fewer object in which the forced conclusion does not occur.",
+     "sourceRefs": [
+      {
+       "source": "levin-discrete-mathematics",
+       "locator": "ch. 3, §3.2, Proofs"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "If $|A|=10$, $|B|=8$, and $|A\\cap B|=3$, then $|A\\cup B|$ is:",
+     "options": [
+      "$21$",
+      "$15$",
+      "$18$",
+      "$11$"
+     ],
+     "answer": 1,
+     "explanation": "$10+8-3=15$.",
+     "sourceRefs": [
+      {
+       "source": "rosen-discrete-mathematics",
+       "locator": "ch. 8, §8.5"
+      }
+     ]
+    },
+    {
+     "q": "How many integers from 1 to 30 are divisible by 2 or by 3?",
+     "options": [
+      "$15$",
+      "$25$",
+      "$20$",
+      "$10$"
+     ],
+     "answer": 2,
+     "explanation": "$15+10-5=20$, subtracting multiples of $6$.",
+     "sourceRefs": [
+      {
+       "source": "levin-discrete-mathematics",
+       "locator": "ch. 1, §1.1, Additive and Multiplicative Principles"
+      }
+     ]
+    },
+    {
+     "q": "The number of derangements of 3 objects is:",
+     "options": [
+      "$6$",
+      "$2$",
+      "$3$",
+      "$4$"
+     ],
+     "answer": 1,
+     "explanation": "$D_3 = 6-6+3-1=2$: the two cyclic shifts.",
+     "sourceRefs": [
+      {
+       "source": "rosen-discrete-mathematics",
+       "locator": "ch. 8, §8.6"
+      }
+     ]
+    },
+    {
+     "q": "What is the smallest number of people that forces two to share a birth month?",
+     "options": [
+      "$12$",
+      "$13$",
+      "$24$",
+      "$7$"
+     ],
+     "answer": 1,
+     "explanation": "Twelve boxes and thirteen people force a collision; twelve people can all differ.",
+     "sourceRefs": [
+      {
+       "source": "levin-discrete-mathematics",
+       "locator": "ch. 3, §3.2, Proofs"
+      }
+     ]
+    },
+    {
+     "q": "Placing 50 objects into 7 boxes, what is the largest number of objects some box is guaranteed to contain?",
+     "options": [
+      "$7$",
+      "$6$",
+      "$9$",
+      "$8$"
+     ],
+     "answer": 3,
+     "explanation": "$\\lceil 50/7 \\rceil = 8$.",
+     "sourceRefs": [
+      {
+       "source": "rosen-discrete-mathematics",
+       "locator": "ch. 6, §6.2"
+      }
+     ]
+    },
+    {
+     "q": "Onto functions from a 3-element set to a 2-element set number:",
+     "options": [
+      "$8$",
+      "$7$",
+      "$4$",
+      "$6$"
+     ],
+     "answer": 3,
+     "explanation": "$2^3 - 2 = 6$, excluding the two constant functions.",
+     "sourceRefs": [
+      {
+       "source": "rosen-discrete-mathematics",
+       "locator": "ch. 8, §8.6"
+      }
+     ]
+    },
+    {
+     "q": "In inclusion-exclusion, an element in exactly 2 of 3 sets has net contribution:",
+     "options": [
+      "$2$",
+      "$1$",
+      "$0$",
+      "$3$"
+     ],
+     "answer": 1,
+     "explanation": "Counted twice in singles and once in pairs: $2-1=1$.",
+     "sourceRefs": [
+      {
+       "source": "mit-6-042j",
+       "locator": "Unit 3.5, Pigeonhole Principle, Inclusion-Exclusion"
+      }
+     ]
+    }
+   ],
+   "practice": [
+    {
+     "kind": "computation",
+     "prompt": "How many integers from 1 to 1000 are divisible by none of 2, 3, and 5?",
+     "rubric": [
+      "Computes all single, pair, and triple floor counts",
+      "Applies inclusion-exclusion to the union, getting 734",
+      "Subtracts from 1000 to get 266"
+     ],
+     "solution": "Singles: $500+333+200=1033$. Pairs (divisible by $6,10,15$): $166+100+66=332$. Triple (by $30$): $33$. The union has $1033-332+33=734$ elements, so $1000-734=266$ integers are divisible by none of $2,3,5$.",
+     "sourceRefs": [
+      {
+       "source": "rosen-discrete-mathematics",
+       "locator": "ch. 8, §8.5"
+      }
+     ]
+    },
+    {
+     "kind": "proof",
+     "prompt": "Prove that among any 6 integers there are two whose difference is divisible by 5, and that 6 is best possible.",
+     "rubric": [
+      "Uses the five residue classes modulo 5 as boxes",
+      "A collision gives equal residues, hence difference divisible by 5",
+      "Sharpness: five integers with distinct residues, such as 0,1,2,3,4"
+     ],
+     "solution": "There are five possible residues modulo $5$ and six integers, so two integers share a residue; their difference is divisible by $5$. With five integers this can fail, for example $0,1,2,3,4$ have all distinct residues and no two differ by a multiple of $5$ except trivially, since differences lie between $-4$ and $4$ and are nonzero. So $6$ is best possible.",
+     "sourceRefs": [
+      {
+       "source": "levin-discrete-mathematics",
+       "locator": "ch. 3, §3.2, Proofs"
+      }
+     ]
+    },
+    {
+     "kind": "computation",
+     "prompt": "Compute $D_5$ from the derangement formula and the proportion $D_5/5!$.",
+     "rubric": [
+      "Writes the alternating sum with correct terms",
+      "Gets $120-120+60-20+5-1=44$",
+      "Proportion $44/120 \\approx 0.367$"
+     ],
+     "solution": "$D_5 = \\sum_{k=0}^5 (-1)^k \\binom{5}{k}(5-k)! = 120-120+60-20+5-1 = 44$. The proportion is $44/120 \\approx 0.367$, close to $1/e$.",
+     "sourceRefs": [
+      {
+       "source": "rosen-discrete-mathematics",
+       "locator": "ch. 8, §8.6"
+      }
+     ]
+    }
+   ],
+   "codeNote": "Python exercise: compute derangements by the formula and by brute-force permutation filtering for small n, and compare.",
+   "lecture": {
+    "shortOutline": [
+     "Overcounting and its correction",
+     "Two and three sets",
+     "General inclusion-exclusion",
+     "Derangements",
+     "Pigeonhole principle",
+     "Generalized pigeonhole",
+     "Sharpness of bounds"
+    ],
+    "deepOutline": [
+     "When counts overlap",
+     "Two-set inclusion-exclusion",
+     "Three sets and region bookkeeping",
+     "The general alternating sum",
+     "Why each element counts once",
+     "Counting onto functions",
+     "Derangements and wrong envelopes",
+     "The $1/e$ limit",
+     "Pigeonhole as contradiction",
+     "Choosing the right boxes",
+     "Generalized pigeonhole bound",
+     "Residue-class collisions",
+     "Extremal examples and sharpness"
+    ]
+   }
+  },
+  {
+   "id": "recurrences-and-generating-functions",
+   "title": "Recurrences & generating functions",
+   "minutes": 180,
+   "accelerated": true,
+   "prereqs": [
+    "counting-principles",
+    "induction-and-recursion"
+   ],
+   "entry": "Many counting problems are naturally recursive: a structure of size $n$ is built from smaller structures, so its count satisfies an equation relating it to earlier counts. Such an equation is a recurrence, and solving it means finding a direct formula. Generating functions take a different route, packing the whole sequence into the coefficients of a power series so that recurrence relations become algebra. The Fibonacci numbers, ways to tile a strip, and ways to parenthesize a product all yield to these methods. They are also the mathematics behind analyzing recursive algorithms, where the cost of a program is exactly a recurrence. This unit covers linear recurrences with constant coefficients, the characteristic-root method, and ordinary generating functions.",
+   "objectives": [
+    "Model counting problems as recurrences with correct initial conditions",
+    "Solve linear homogeneous recurrences via characteristic roots, including repeated roots",
+    "Handle nonhomogeneous terms by particular solutions, including the resonance correction when the forcing term matches a homogeneous solution",
+    "Set up and manipulate ordinary generating functions to extract coefficients"
+   ],
+   "blocks": [
+    {
+     "type": "definition",
+     "title": "Recurrence relation",
+     "text": "A recurrence relation expresses the $n$-th term $a_n$ of a sequence in terms of earlier terms. Together with enough initial conditions to determine the first terms, it defines the sequence uniquely. A recurrence is linear with constant coefficients if $a_n = c_1 a_{n-1} + \\cdots + c_k a_{n-k} + f(n)$ with constants $c_i$; it is homogeneous if $f(n)=0$.",
+     "sourceRefs": [
+      {
+       "source": "levin-discrete-mathematics",
+       "locator": "ch. 2, §2.1, Describing Sequences"
+      },
+      {
+       "source": "rosen-discrete-mathematics",
+       "locator": "ch. 8, §8.1"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "title": "Tiling a strip",
+     "text": "Let $a_n$ be the number of ways to tile a $2 \\times n$ strip with $2\\times1$ dominoes. Looking at the leftmost column: either one vertical domino, leaving a $2\\times(n-1)$ strip, or two horizontal dominoes stacked, leaving $2\\times(n-2)$. Hence $a_n = a_{n-1} + a_{n-2}$ with $a_0 = 1$ (empty tiling) and $a_1 = 1$. This is the Fibonacci recurrence shifted: $a_n = F_{n+1}$ where $F_1=F_2=1$. Let $b_n$ count binary strings of length $n$ with no two consecutive $1$s. If the first bit is $0$, the rest is any valid string of length $n-1$; if it is $1$, the second bit must be $0$ and the rest is valid of length $n-2$. So $b_n = b_{n-1}+b_{n-2}$ with $b_0=1$, $b_1=2$, giving $b_8 = 55$. The case split on the first symbol is the standard modeling move.",
+     "sourceRefs": [
+      {
+       "source": "levin-discrete-mathematics",
+       "locator": "ch. 2, §2.1, Describing Sequences"
+      }
+     ]
+    },
+    {
+     "type": "diagram",
+     "kind": "table",
+     "caption": "Fibonacci numbers: each term is the sum of the two before it. Closed forms must reproduce these values.",
+     "data": {
+      "headers": [
+       "n",
+       "0",
+       "1",
+       "2",
+       "3",
+       "4",
+       "5",
+       "6",
+       "7",
+       "8"
+      ],
+      "rows": [
+       [
+        "F_n",
+        0,
+        1,
+        1,
+        2,
+        3,
+        5,
+        8,
+        13,
+        21
+       ]
+      ]
+     }
+    },
+    {
+     "type": "theorem",
+     "title": "Linear homogeneous recurrences",
+     "text": "For $a_n = c_1 a_{n-1} + \\cdots + c_k a_{n-k}$ with $c_k \\ne 0$ (so the order really is $k$ and $0$ is not a characteristic root), trying $a_n = r^n$ gives the characteristic equation $r^k = c_1 r^{k-1} + \\cdots + c_k$. If the roots $r_1,\\dots,r_k$ are distinct, the general solution is $a_n = A_1 r_1^n + \\cdots + A_k r_k^n$, with constants fixed by the initial conditions. A root of multiplicity $m$ contributes terms $r^n, n r^n, \\dots, n^{m-1} r^n$.",
+     "proof": "Substituting $a_n=r^n$ with $r\\ne0$ and dividing by $r^{n-k}$ gives the characteristic equation, so each root yields a solution. Linear combinations of solutions are solutions, and $k$ distinct roots give $k$ independent solutions, matching the $k$ initial conditions needed. For a root of multiplicity $m$, differentiating the identity with respect to $r$ produces the extra solutions $nr^n, \\dots, n^{m-1}r^n$.",
+     "sourceRefs": [
+      {
+       "source": "levin-discrete-mathematics",
+       "locator": "ch. 2, §2.4, Solving Recurrence Relations"
+      },
+      {
+       "source": "rosen-discrete-mathematics",
+       "locator": "ch. 8, §8.2"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "title": "Solving a second-order recurrence",
+     "text": "Solve $a_n = 3a_{n-1} - 2a_{n-2}$ with $a_0=1$, $a_1=3$. The characteristic equation $r^2 - 3r + 2 = 0$ has roots $1$ and $2$, so $a_n = A + B\\cdot 2^n$. Initial conditions give $A+B=1$ and $A+2B=3$, hence $B=2$, $A=-1$, and $a_n = 2^{n+1}-1$. Check: $a_2 = 7$, and indeed $3\\cdot3-2\\cdot1=7$. For $a_n = 4a_{n-1} - 4a_{n-2}$ with $a_0=1$, $a_1=4$, the characteristic equation $(r-2)^2=0$ has the double root $2$, so $a_n = (A+Bn)2^n$. Then $A=1$ and $(1+B)\\cdot2=4$ gives $B=1$, so $a_n=(n+1)2^n$. Check $a_2=12$ against $4\\cdot4-4\\cdot1=12$. Omitting the $n2^n$ term would make the initial conditions unsatisfiable in general.",
+     "sourceRefs": [
+      {
+       "source": "rosen-discrete-mathematics",
+       "locator": "ch. 8, §8.2"
+      }
+     ]
+    },
+    {
+     "type": "theorem",
+     "title": "Binet's formula",
+     "text": "The Fibonacci numbers $F_0=0$, $F_1=1$, $F_n=F_{n-1}+F_{n-2}$ satisfy $F_n = \\frac{\\varphi^n - \\psi^n}{\\sqrt{5}}$, where $\\varphi = \\frac{1+\\sqrt5}{2}$ and $\\psi = \\frac{1-\\sqrt5}{2}$.",
+     "proof": "The characteristic equation $r^2=r+1$ has roots $\\varphi$ and $\\psi$, so $F_n = A\\varphi^n + B\\psi^n$. The conditions $F_0=0$ and $F_1=1$ give $B=-A$ and $A(\\varphi-\\psi)=1$; since $\\varphi-\\psi=\\sqrt5$, $A=1/\\sqrt5$. Cancelling irrational parts shows the value is rational; that it is an integer follows because the formula satisfies the same recurrence and initial values as $F_n$, which are integers.",
+     "sourceRefs": [
+      {
+       "source": "levin-discrete-mathematics",
+       "locator": "ch. 2, §2.4, Solving Recurrence Relations"
+      }
+     ]
+    },
+    {
+     "type": "para",
+     "text": "For $a_n = c_1a_{n-1}+\\cdots+c_ka_{n-k}+f(n)$, the general solution is a particular solution plus the general homogeneous solution. When $f(n)$ is a polynomial times an exponential $s^n$, try a particular solution of the same shape, multiplied by $n^m$ if $s$ is a characteristic root of multiplicity $m$. This resonance correction is the most commonly missed step.",
+     "sourceRefs": [
+      {
+       "source": "rosen-discrete-mathematics",
+       "locator": "ch. 8, §8.2"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "title": "Resonance: when the trial solution already solves the homogeneous equation",
+     "text": "Solve $a_n=2a_{n-1}+2^n$ with $a_0=0$. The homogeneous solution is $A\\cdot2^n$, so the naive trial $C\\cdot2^n$ cannot work: substituting it gives $C2^n=2\\cdot C2^{n-1}+2^n=C2^n+2^n$, a contradiction. Because $2$ is a characteristic root (of multiplicity $1$), multiply the trial by $n$: try $Cn2^n$. Then $Cn2^n=2\\cdot C(n-1)2^{n-1}+2^n=C(n-1)2^n+2^n$, so $C=1$ and a particular solution is $n2^n$. The general solution is $(A+n)2^n$, and $a_0=0$ gives $A=0$, hence $a_n=n2^n$. Check: $a_1=2$, $a_2=8$, and indeed $2a_1+2^2=4+4=8$. Omitting the extra factor of $n$ is exactly the resonance error.",
+     "sourceRefs": [
+      {
+       "source": "rosen-discrete-mathematics",
+       "locator": "ch. 8, §8.2"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "title": "Tower of Hanoi recurrence",
+     "text": "Moving a tower of $n$ disks takes $a_n = 2a_{n-1}+1$ moves with $a_0=0$: move $n-1$ disks aside, move the largest, restack. A constant particular solution $a_n=c$ gives $c=2c+1$, so $c=-1$; the homogeneous solution is $A\\cdot2^n$. From $a_0=0$, $A=1$, hence $a_n=2^n-1$. For $n=10$ this is $1023$ moves.",
+     "sourceRefs": [
+      {
+       "source": "levin-discrete-mathematics",
+       "locator": "ch. 2, §2.4, Solving Recurrence Relations"
+      },
+      {
+       "source": "rosen-discrete-mathematics",
+       "locator": "ch. 8, §8.1"
+      }
+     ]
+    },
+    {
+     "type": "warning",
+     "title": "Common error: too few initial conditions",
+     "text": "A recurrence of order $k$ needs $k$ initial conditions to pin down one sequence. Solving $a_n=a_{n-1}+a_{n-2}$ with only $a_0$ given leaves a one-parameter family; answers that silently assume $a_1$ are wrong for other starting values. Count the order before solving."
+    },
+    {
+     "type": "definition",
+     "title": "Ordinary generating function",
+     "text": "The ordinary generating function of a sequence $a_0, a_1, a_2, \\dots$ is the formal power series $A(x) = \\sum_{n\\ge0} a_n x^n$. Addition and multiplication of series correspond to addition and convolution of sequences; the series is manipulated algebraically whether or not it converges.",
+     "sourceRefs": [
+      {
+       "source": "levin-discrete-mathematics",
+       "locator": "ch. 5, §5.1, Generating Functions"
+      },
+      {
+       "source": "rosen-discrete-mathematics",
+       "locator": "ch. 8, §8.4"
+      }
+     ]
+    },
+    {
+     "type": "theorem",
+     "title": "Two workhorse series",
+     "text": "As formal power series, $\\frac{1}{1-x} = \\sum_{n\\ge0} x^n$ and $\\frac{1}{(1-x)^k} = \\sum_{n\\ge0} \\binom{n+k-1}{k-1} x^n$. More generally $\\frac{1}{1-cx} = \\sum_{n\\ge0} c^n x^n$.",
+     "proof": "The first identity is the geometric series. The coefficient in the second counts solutions of $x_1+\\cdots+x_k=n$ in nonnegative integers, which is $\\binom{n+k-1}{k-1}$ by stars and bars, because multiplying $k$ copies of $\\sum x^n$ convolves the constant sequence with itself. Replacing $x$ by $cx$ gives the third.",
+     "sourceRefs": [
+      {
+       "source": "rosen-discrete-mathematics",
+       "locator": "ch. 8, §8.4"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "title": "Extracting a coefficient",
+     "text": "The coefficient of $x^5$ in $1/(1-x)^3$ is $\\binom{5+3-1}{2} = \\binom{7}{2} = 21$. Interpreted combinatorially, there are $21$ solutions of $x_1+x_2+x_3=5$ in nonnegative integers, matching stars and bars directly.",
+     "sourceRefs": [
+      {
+       "source": "levin-discrete-mathematics",
+       "locator": "ch. 5, §5.1, Generating Functions"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "title": "Generating function for Fibonacci",
+     "text": "Let $F(x)=\\sum_{n\\ge0} F_n x^n$ with $F_0=0$, $F_1=1$. The recurrence $F_n=F_{n-1}+F_{n-2}$ for $n\\ge2$ gives $F(x)-x = xF(x) + x^2F(x)$, so $F(x) = \\frac{x}{1-x-x^2}$. Partial fractions over the roots $\\varphi, \\psi$ then recover Binet's formula, showing the two methods agree.",
+     "sourceRefs": [
+      {
+       "source": "levin-discrete-mathematics",
+       "locator": "ch. 5, §5.1, Generating Functions"
+      },
+      {
+       "source": "rosen-discrete-mathematics",
+       "locator": "ch. 8, §8.4"
+      }
+     ]
+    },
+    {
+     "type": "counterexample",
+     "title": "A generating function is not a function of a number",
+     "text": "Substituting $x=2$ into $\\sum F_n x^n$ diverges, yet the identity $F(x)=x/(1-x-x^2)$ is still valid as formal power series and every coefficient extraction from it is correct. Treating convergence as required would discard a valid algebraic tool. The caution runs the other way only where the series diverges: evaluating the rational form at such a point says nothing about the series there. Inside the radius of convergence the two agree, for example at $x=1/2$ both the series and $\\frac{1/2}{1-1/2-1/4}$ equal $2$.",
+     "sourceRefs": [
+      {
+       "source": "rosen-discrete-mathematics",
+       "locator": "ch. 8, §8.4"
+      }
+     ]
+    }
+   ],
+   "cards": [
+    {
+     "front": "What data define a sequence by a recurrence of order $k$?",
+     "back": "The recurrence plus $k$ initial conditions.",
+     "sourceRefs": [
+      {
+       "source": "levin-discrete-mathematics",
+       "locator": "ch. 2, §2.1, Describing Sequences"
+      },
+      {
+       "source": "rosen-discrete-mathematics",
+       "locator": "ch. 8, §8.1"
+      }
+     ]
+    },
+    {
+     "front": "How are characteristic roots found and used?",
+     "back": "Try $a_n=r^n$; each root $r$ gives a solution $r^n$, and distinct roots combine linearly with constants from initial conditions.",
+     "sourceRefs": [
+      {
+       "source": "rosen-discrete-mathematics",
+       "locator": "ch. 8, §8.2"
+      }
+     ]
+    },
+    {
+     "front": "What does a root of multiplicity $m$ contribute?",
+     "back": "Terms $r^n, nr^n, \\dots, n^{m-1}r^n$.",
+     "sourceRefs": [
+      {
+       "source": "rosen-discrete-mathematics",
+       "locator": "ch. 8, §8.2"
+      }
+     ]
+    },
+    {
+     "front": "Structure of solutions to a nonhomogeneous recurrence?",
+     "back": "One particular solution plus the general homogeneous solution.",
+     "sourceRefs": [
+      {
+       "source": "rosen-discrete-mathematics",
+       "locator": "ch. 8, §8.2"
+      }
+     ]
+    },
+    {
+     "front": "Binet's formula?",
+     "back": "$F_n = (\\varphi^n-\\psi^n)/\\sqrt5$ with $\\varphi,\\psi=(1\\pm\\sqrt5)/2$.",
+     "sourceRefs": [
+      {
+       "source": "levin-discrete-mathematics",
+       "locator": "ch. 2, §2.4, Solving Recurrence Relations"
+      }
+     ]
+    },
+    {
+     "front": "Generating function of the constant sequence $1,1,1,\\dots$?",
+     "back": "$1/(1-x) = \\sum_{n\\ge0} x^n$ as a formal power series.",
+     "sourceRefs": [
+      {
+       "source": "rosen-discrete-mathematics",
+       "locator": "ch. 8, §8.4"
+      }
+     ]
+    },
+    {
+     "front": "Coefficient of $x^n$ in $1/(1-x)^k$?",
+     "back": "$\\binom{n+k-1}{k-1}$, the stars-and-bars count.",
+     "sourceRefs": [
+      {
+       "source": "levin-discrete-mathematics",
+       "locator": "ch. 5, §5.1, Generating Functions"
+      }
+     ]
+    },
+    {
+     "front": "Generating function for Fibonacci numbers?",
+     "back": "$F(x) = x/(1-x-x^2)$ for $F_0=0$, $F_1=1$.",
+     "sourceRefs": [
+      {
+       "source": "levin-discrete-mathematics",
+       "locator": "ch. 5, §5.1, Generating Functions"
+      },
+      {
+       "source": "rosen-discrete-mathematics",
+       "locator": "ch. 8, §8.4"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "The recurrence $a_n=5a_{n-1}-6a_{n-2}$ has characteristic roots:",
+     "options": [
+      "$2$ and $3$",
+      "$5$ and $-6$",
+      "$1$ and $6$",
+      "$-2$ and $-3$"
+     ],
+     "answer": 0,
+     "explanation": "$r^2-5r+6=(r-2)(r-3)$.",
+     "sourceRefs": [
+      {
+       "source": "rosen-discrete-mathematics",
+       "locator": "ch. 8, §8.2"
+      }
+     ]
+    },
+    {
+     "q": "If $a_n=2a_{n-1}+1$ and $a_0=1$, then $a_4$ is:",
+     "options": [
+      "$15$",
+      "$63$",
+      "$16$",
+      "$31$"
+     ],
+     "answer": 3,
+     "explanation": "The solution is $a_n=2^{n+1}-1$, so $a_4=31$.",
+     "sourceRefs": [
+      {
+       "source": "levin-discrete-mathematics",
+       "locator": "ch. 2, §2.4, Solving Recurrence Relations"
+      }
+     ]
+    },
+    {
+     "q": "Binary strings of length 6 with no consecutive 1s number:",
+     "options": [
+      "$64$",
+      "$21$",
+      "$34$",
+      "$13$"
+     ],
+     "answer": 1,
+     "explanation": "The count satisfies the Fibonacci recurrence with $b_0=1$, $b_1=2$, giving $b_6=21$.",
+     "sourceRefs": [
+      {
+       "source": "rosen-discrete-mathematics",
+       "locator": "ch. 8, §8.1"
+      }
+     ]
+    },
+    {
+     "q": "The coefficient of $x^4$ in $1/(1-x)^2$ is:",
+     "options": [
+      "$5$",
+      "$4$",
+      "$6$",
+      "$16$"
+     ],
+     "answer": 0,
+     "explanation": "$\\binom{4+2-1}{1}=5$.",
+     "sourceRefs": [
+      {
+       "source": "rosen-discrete-mathematics",
+       "locator": "ch. 8, §8.4"
+      }
+     ]
+    },
+    {
+     "q": "A double characteristic root $r=3$ contributes which terms?",
+     "options": [
+      "$3^n$ only",
+      "$3^n$ and $3^{2n}$",
+      "$n^3$ and $3^n$",
+      "$3^n$ and $n3^n$"
+     ],
+     "answer": 3,
+     "explanation": "Multiplicity two gives $3^n$ and $n3^n$.",
+     "sourceRefs": [
+      {
+       "source": "rosen-discrete-mathematics",
+       "locator": "ch. 8, §8.2"
+      }
+     ]
+    },
+    {
+     "q": "The generating function of $1,2,4,8,\\dots$ is:",
+     "options": [
+      "$1/(1-x)$",
+      "$1/(1-2x)$",
+      "$x/(1-2x)$",
+      "$1/(2-x)$"
+     ],
+     "answer": 1,
+     "explanation": "$\\sum 2^n x^n = 1/(1-2x)$.",
+     "sourceRefs": [
+      {
+       "source": "levin-discrete-mathematics",
+       "locator": "ch. 5, §5.1, Generating Functions"
+      }
+     ]
+    },
+    {
+     "q": "How many initial conditions does $a_n=a_{n-1}+a_{n-3}$ require?",
+     "options": [
+      "$1$",
+      "$2$",
+      "$3$",
+      "$4$"
+     ],
+     "answer": 2,
+     "explanation": "The order is $3$, so three initial conditions are needed.",
+     "sourceRefs": [
+      {
+       "source": "rosen-discrete-mathematics",
+       "locator": "ch. 8, §8.1"
+      }
+     ]
+    }
+   ],
+   "practice": [
+    {
+     "kind": "computation",
+     "prompt": "Solve $a_n = 5a_{n-1} - 6a_{n-2}$ with $a_0=0$, $a_1=1$, and verify $a_3$ two ways.",
+     "rubric": [
+      "Characteristic roots 2 and 3",
+      "Constants give $a_n = 3^n - 2^n$",
+      "Checks $a_3=19$ from formula and recurrence"
+     ],
+     "solution": "Roots are $2$ and $3$, so $a_n=A2^n+B3^n$. From $a_0=0$, $B=-A$; from $a_1=1$, $2A+3B=1$ gives $A=-1$, $B=1$. Hence $a_n=3^n-2^n$ and $a_3=27-8=19$. By recurrence: $a_2=5$, $a_3=5\\cdot5-6\\cdot1=19$.",
+     "sourceRefs": [
+      {
+       "source": "rosen-discrete-mathematics",
+       "locator": "ch. 8, §8.2"
+      }
+     ]
+    },
+    {
+     "kind": "proof",
+     "prompt": "Let $a_n$ count tilings of a $2\\times n$ strip by dominoes. Prove $a_n=a_{n-1}+a_{n-2}$ and compute $a_6$.",
+     "rubric": [
+      "Case split on the leftmost column is exhaustive and disjoint",
+      "Initial values $a_0=1$, $a_1=1$ stated",
+      "Computes $a_6=13$"
+     ],
+     "solution": "The leftmost column is covered either by a vertical domino, leaving a $2\\times(n-1)$ strip, or by two stacked horizontal dominoes, leaving $2\\times(n-2)$; these cases are disjoint and exhaustive, so $a_n=a_{n-1}+a_{n-2}$. With $a_0=a_1=1$: $1,1,2,3,5,8,13$, so $a_6=13$.",
+     "sourceRefs": [
+      {
+       "source": "levin-discrete-mathematics",
+       "locator": "ch. 2, §2.1, Describing Sequences"
+      }
+     ]
+    },
+    {
+     "kind": "computation",
+     "prompt": "Find the coefficient of $x^6$ in $x^2/(1-x)^3$ using known series.",
+     "rubric": [
+      "Factors out $x^2$, reducing to coefficient of $x^4$ in $1/(1-x)^3$",
+      "Applies $\\binom{n+k-1}{k-1}$ with $n=4$, $k=3$",
+      "Gets $\\binom{6}{2}=15$"
+     ],
+     "solution": "The coefficient of $x^6$ in $x^2/(1-x)^3$ equals the coefficient of $x^4$ in $1/(1-x)^3$, which is $\\binom{4+3-1}{2}=\\binom{6}{2}=15$.",
+     "sourceRefs": [
+      {
+       "source": "rosen-discrete-mathematics",
+       "locator": "ch. 8, §8.4"
+      }
+     ]
+    },
+    {
+     "kind": "computation",
+     "prompt": "Solve $a_n=3a_{n-1}+3^n$ with $a_0=0$. The forcing term $3^n$ is itself a homogeneous solution, so a trial particular solution $A\\cdot3^n$ cannot work; find the resonance correction and verify $a_2$ two ways.",
+     "rubric": [
+      "Explains why $A\\cdot3^n$ fails: it is annihilated by the homogeneous operator",
+      "Uses the corrected trial $An3^n$ and finds $A=1$",
+      "Gets $a_n=n3^n$ and checks $a_2=18$ from formula and recurrence"
+     ],
+     "solution": "The homogeneous solution is $C\\cdot3^n$, so a particular trial $A\\cdot3^n$ gives $A3^n-3\\cdot A3^{n-1}=0$, never $3^n$: this is resonance. Multiply the trial by $n$: try $An3^n$. Then $An3^n-3\\cdot A(n-1)3^{n-1}=A3^n$, so $A=1$ and a particular solution is $n3^n$. Hence $a_n=(C+n)3^n$, and $a_0=0$ gives $C=0$, so $a_n=n3^n$. Check: $a_2=2\\cdot9=18$, and by recurrence $a_1=3$, $a_2=3\\cdot3+9=18$.",
+     "sourceRefs": [
+      {
+       "source": "rosen-discrete-mathematics",
+       "locator": "ch. 8, §8.2"
+      }
+     ]
+    }
+   ],
+   "codeNote": "Python exercise: iterate a recurrence and compare against its closed form for many n; agreement on tested values is evidence, and the proof supplies certainty.",
+   "lecture": {
+    "shortOutline": [
+     "Recurrences as models",
+     "Tiling and string counts",
+     "Characteristic roots",
+     "Repeated roots and Binet",
+     "Nonhomogeneous terms",
+     "Generating functions",
+     "Extracting coefficients"
+    ],
+    "deepOutline": [
+     "Recursive structure in counting",
+     "Modeling by first-symbol cases",
+     "Order and initial conditions",
+     "Trying exponential solutions",
+     "Distinct characteristic roots",
+     "Repeated roots",
+     "Binet's formula",
+     "Particular solutions and resonance",
+     "Tower of Hanoi",
+     "Formal power series",
+     "Workhorse series and stars and bars",
+     "Fibonacci generating function",
+     "Formal versus convergent series"
+    ]
+   }
+  },
+  {
+   "id": "graph-theory-i-paths-trees",
+   "title": "Graph theory I (paths, trees)",
+   "minutes": 180,
+   "accelerated": true,
+   "prereqs": [
+    "sets-and-functions"
+   ],
+   "entry": "A graph is a set of vertices joined by edges, and that spare definition models road networks, social connections, dependencies between tasks, and the wiring of a circuit. This unit builds the basic vocabulary: degrees, paths, cycles, connectedness, and trees, which are connected graphs with no cycles. Trees turn out to be exactly the minimally connected networks, and several equivalent characterizations make them easy to recognize and count. Two classical traversal questions also appear: when can every edge be used exactly once, and when can every vertex be visited exactly once? The first has a clean degree criterion; the second is genuinely hard in general, an early hint that some graph questions resist simple answers.",
+   "objectives": [
+    "Use degree, path, cycle, and connectedness vocabulary precisely",
+    "Prove the handshaking lemma and basic degree consequences",
+    "Characterize trees by equivalent conditions and use them in counting",
+    "Apply Euler's theorem on trails and distinguish it from Hamiltonian questions"
+   ],
+   "blocks": [
+    {
+     "type": "definition",
+     "title": "Graph, degree, walk, trail, path, cycle",
+     "text": "A simple graph consists of a finite set of vertices and a set of edges, each edge an unordered pair of distinct vertices. The degree of a vertex is the number of edges incident to it. A walk is a sequence of vertices with consecutive pairs joined by edges; a trail is a walk with no repeated edges (vertices may repeat); a path is a walk with no repeated vertices; a cycle is a closed walk with no repeated vertices except start and end, of length at least $3$. A graph is connected if every pair of vertices is joined by a path. A component (connected component) of a graph is a maximal connected subgraph: two vertices lie in the same component exactly when a path joins them, so the components partition the vertex set.",
+     "sourceRefs": [
+      {
+       "source": "levin-discrete-mathematics",
+       "locator": "ch. 4, §4.1, Definitions"
+      },
+      {
+       "source": "rosen-discrete-mathematics",
+       "locator": "ch. 10, §10.1"
+      }
+     ]
+    },
+    {
+     "type": "theorem",
+     "title": "Handshaking lemma",
+     "text": "In any finite graph, the sum of the vertex degrees equals twice the number of edges: $\\sum_v \\deg(v) = 2|E|$. Consequently the number of vertices of odd degree is even.",
+     "proof": "Each edge contributes $1$ to the degree of each of its two endpoints, so counting incident vertex-edge pairs by vertices gives $\\sum \\deg(v)$ and by edges gives $2|E|$. The sum is even, and a sum of integers is even only if the number of odd summands is even.",
+     "sourceRefs": [
+      {
+       "source": "levin-discrete-mathematics",
+       "locator": "ch. 4, §4.1, Definitions"
+      },
+      {
+       "source": "rosen-discrete-mathematics",
+       "locator": "ch. 10, §10.2"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "title": "Degrees in a small graph",
+     "text": "Consider the graph with vertices $A,B,C,D,E$ and edges $AB, BC, CA, CD, DE$. Degrees are $\\deg A=2$, $\\deg B=2$, $\\deg C=3$, $\\deg D=2$, $\\deg E=1$, summing to $10 = 2\\cdot5$. Exactly two vertices, $C$ and $E$, have odd degree, as the lemma requires. A claimed degree sequence with an odd number of odd entries, such as $3,3,3,1,1$ summing to $11$, cannot occur in any graph.",
+     "sourceRefs": [
+      {
+       "source": "levin-discrete-mathematics",
+       "locator": "ch. 4, §4.1, Definitions"
+      }
+     ]
+    },
+    {
+     "type": "diagram",
+     "kind": "geometry",
+     "caption": "A triangle A-B-C with a path C-D-E attached. Degrees are 2, 2, 3, 2, 1.",
+     "data": {
+      "points": {
+       "A": [
+        0,
+        1
+       ],
+       "B": [
+        1,
+        1
+       ],
+       "C": [
+        0.5,
+        0.2
+       ],
+       "D": [
+        1.5,
+        0.2
+       ],
+       "E": [
+        2.2,
+        0.2
+       ]
+      },
+      "segments": [
+       [
+        "A",
+        "B"
+       ],
+       [
+        "B",
+        "C"
+       ],
+       [
+        "C",
+        "A"
+       ],
+       [
+        "C",
+        "D"
+       ],
+       [
+        "D",
+        "E"
+       ]
+      ]
+     }
+    },
+    {
+     "type": "definition",
+     "title": "Complete, bipartite, and path graphs",
+     "text": "The complete graph $K_n$ has $n$ vertices with every pair joined by an edge, hence $\\binom{n}{2}$ edges. A graph is bipartite if its vertices split into two parts with every edge joining vertices in different parts; $K_{m,n}$ is the complete bipartite graph with parts of sizes $m$ and $n$ and $mn$ edges. The path graph $P_n$ and cycle graph $C_n$ are a path and a cycle on $n$ vertices. $C_4$ is bipartite: alternate the two parts around the cycle. $C_5$ is not: alternating around an odd cycle forces two adjacent vertices into the same part. In general a graph is bipartite if and only if it contains no cycle of odd length. To see why: if the graph is bipartite, every cycle alternates between the parts and so has even length. Conversely, in each component pick a root and color a vertex by the parity of the length of a path from the root to it; this is well defined when there is no odd cycle, because two root-to-vertex paths of opposite parity would together form an odd closed walk, which contains an odd cycle. Adjacent vertices then differ in parity, giving a bipartition.",
+     "sourceRefs": [
+      {
+       "source": "rosen-discrete-mathematics",
+       "locator": "ch. 10, §10.2"
+      }
+     ]
+    },
+    {
+     "type": "definition",
+     "title": "Tree and forest",
+     "text": "A tree is a connected graph with no cycles. A forest is a graph with no cycles, so each of its connected components is a tree. Vertices of degree $1$ in a tree with at least two vertices are called leaves. A spanning tree of a connected graph is a subgraph that includes every vertex and is itself a tree; every connected graph has one, obtained by repeatedly deleting an edge that lies on a cycle (which keeps the graph connected) until no cycles remain.",
+     "sourceRefs": [
+      {
+       "source": "levin-discrete-mathematics",
+       "locator": "ch. 4, §4.2, Trees"
+      },
+      {
+       "source": "rosen-discrete-mathematics",
+       "locator": "ch. 11, §11.1"
+      }
+     ]
+    },
+    {
+     "type": "theorem",
+     "title": "Characterizations of trees",
+     "text": "For a graph $T$ on $n \\ge 1$ vertices, the following are equivalent: $T$ is a tree; $T$ is connected with $n-1$ edges; $T$ has no cycles and has $n-1$ edges; there is a unique path between every pair of vertices.",
+     "proof": "First, a tree on $n$ vertices has exactly $n-1$ edges, by induction on $n$: for $n=1$ there are no edges, and for $n\\ge2$ a longest path ends at a leaf (an extra neighbor would extend the path or close a cycle), so removing that leaf and its one edge leaves a tree on $n-1$ vertices, which has $n-2$ edges by induction; restoring the leaf gives $n-1$. Next, a connected graph with $n-1$ edges is acyclic: if it had a cycle, deleting a cycle edge would keep it connected, and repeating would produce a tree with fewer than $n-1$ edges, contradicting the first part. Conversely, an acyclic graph with $n-1$ edges is connected: its components are trees, so if there are $c$ components with $n_i$ vertices each, the edge count is $\\sum (n_i-1)=n-c$, and $n-c=n-1$ forces $c=1$. Finally, a tree has a unique path between every pair of vertices: connectedness gives at least one path, and two distinct paths between the same pair would enclose a cycle. Conversely, unique paths give connectedness directly, and a cycle would give two distinct paths between two of its vertices, so the graph is acyclic. Each condition is therefore equivalent to being a tree.",
+     "sourceRefs": [
+      {
+       "source": "rosen-discrete-mathematics",
+       "locator": "ch. 11, §11.1"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "title": "Counting edges in a tree network",
+     "text": "A network connecting $12$ offices with no redundant links, in the sense that removing any link disconnects it, is a tree and has exactly $11$ links. Adding any twelfth link between existing offices creates exactly one cycle, the unique path between its endpoints plus the new edge. This is why minimally connected infrastructure always has one fewer link than nodes.",
+     "sourceRefs": [
+      {
+       "source": "levin-discrete-mathematics",
+       "locator": "ch. 4, §4.2, Trees"
+      }
+     ]
+    },
+    {
+     "type": "theorem",
+     "title": "Every tree has a leaf",
+     "text": "Every tree on at least two vertices has at least two leaves.",
+     "proof": "Take a longest path in the tree. Its endpoints cannot have a neighbor outside the path, or the path could be extended, and cannot have a neighbor elsewhere on the path, or a cycle would form. So each endpoint has degree $1$. The two endpoints are distinct since the tree has at least two vertices and is connected.",
+     "sourceRefs": [
+      {
+       "source": "mit-6-042j",
+       "locator": "Unit 2.10, Trees"
+      }
+     ]
+    },
+    {
+     "type": "theorem",
+     "title": "Cayley's formula (statement)",
+     "text": "The number of trees on a labeled vertex set of size $n$ is $n^{n-2}$ for $n \\ge 2$.",
+     "proof": "This is proved by the Pruefer sequence bijection: repeatedly delete the smallest-labeled leaf and record its neighbor, producing a sequence of length $n-2$ over the labels, and every such sequence arises from exactly one tree. Hence trees correspond to $n^{n-2}$ sequences. For $n=5$ there are $5^3=125$ labeled trees.",
+     "sourceRefs": [
+      {
+       "source": "rosen-discrete-mathematics",
+       "locator": "ch. 11, §11.1"
+      }
+     ]
+    },
+    {
+     "type": "warning",
+     "title": "Common error: connected plus acyclic checked on the wrong graph",
+     "text": "Both conditions must hold for the same graph. A graph can be acyclic but disconnected (a forest) or connected with cycles; neither is a tree. Counting edges is the fast check: a tree on $n$ vertices has exactly $n-1$ edges, so any other edge count settles the question immediately."
+    },
+    {
+     "type": "theorem",
+     "title": "Euler's theorem",
+     "text": "A connected graph has a trail using every edge exactly once, an Eulerian trail, if and only if it has zero or two vertices of odd degree. The trail is closed, an Eulerian circuit, exactly in the zero case.",
+     "proof": "Necessity: in such a trail, each time it passes through a vertex it uses two incident edges, so interior vertices have even degree; only the start and end can be odd, and they coincide for a circuit. Sufficiency is constructive: follow unused edges until stuck, which can only happen at the start when all degrees are even, then splice in circuits from unused edges at shared vertices until all edges are used; connectedness guarantees this is possible. The two-odd case reduces by adding an edge between the odd vertices and then removing it from the resulting circuit; if those vertices are already adjacent, as in the practice graph below, the added edge is a parallel edge, so this step is carried out in a multigraph, where the same argument applies (equivalently, subdivide the new edge with a new vertex of degree $2$).",
+     "sourceRefs": [
+      {
+       "source": "levin-discrete-mathematics",
+       "locator": "ch. 4, §4.5, Euler Paths and Circuits"
+      },
+      {
+       "source": "rosen-discrete-mathematics",
+       "locator": "ch. 10, §10.5"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "title": "Drawing without lifting the pen",
+     "text": "The graph with edges $AB, BC, CA, CD, DE$ from earlier has odd-degree vertices $C$ and $E$, so it has an Eulerian trail from $C$ to $E$ but no Eulerian circuit. One such trail is $C, A, B, C, D, E$, using each edge once. A house-shaped figure with a square and a triangular roof has exactly two odd vertices, which is why it can be drawn in one stroke but not returning to the start.",
+     "sourceRefs": [
+      {
+       "source": "levin-discrete-mathematics",
+       "locator": "ch. 4, §4.5, Euler Paths and Circuits"
+      }
+     ]
+    },
+    {
+     "type": "counterexample",
+     "title": "Hamiltonian cycles have no degree criterion",
+     "text": "A Hamiltonian cycle visits every vertex exactly once and returns to the start. Unlike the Eulerian question, no simple degree condition decides existence: $K_{2,3}$ has minimum degree $2$ but no Hamiltonian cycle, since a bipartite graph with unequal parts cannot alternate around a cycle covering all vertices, while $C_5$ has minimum degree $2$ and is itself a Hamiltonian cycle. Same minimum degree, opposite answers, so finer structure matters.",
+     "sourceRefs": [
+      {
+       "source": "rosen-discrete-mathematics",
+       "locator": "ch. 10, §10.5"
+      }
+     ]
+    }
+   ],
+   "cards": [
+    {
+     "front": "Handshaking lemma and its parity corollary?",
+     "back": "$\\sum_v \\deg(v) = 2|E|$; hence the number of odd-degree vertices is even.",
+     "sourceRefs": [
+      {
+       "source": "levin-discrete-mathematics",
+       "locator": "ch. 4, §4.1, Definitions"
+      },
+      {
+       "source": "rosen-discrete-mathematics",
+       "locator": "ch. 10, §10.2"
+      }
+     ]
+    },
+    {
+     "front": "Edges in $K_n$ and in $K_{m,n}$?",
+     "back": "$K_n$ has $\\binom{n}{2}$ edges; $K_{m,n}$ has $mn$ edges.",
+     "sourceRefs": [
+      {
+       "source": "rosen-discrete-mathematics",
+       "locator": "ch. 10, §10.2"
+      }
+     ]
+    },
+    {
+     "front": "When is a graph bipartite?",
+     "back": "Exactly when it contains no cycle of odd length.",
+     "sourceRefs": [
+      {
+       "source": "levin-discrete-mathematics",
+       "locator": "ch. 4, §4.4, Coloring"
+      }
+     ]
+    },
+    {
+     "front": "Equivalent characterizations of a tree on $n$ vertices?",
+     "back": "Connected and acyclic; connected with $n-1$ edges; acyclic with $n-1$ edges; unique path between every pair.",
+     "sourceRefs": [
+      {
+       "source": "rosen-discrete-mathematics",
+       "locator": "ch. 11, §11.1"
+      }
+     ]
+    },
+    {
+     "front": "Why does every tree with at least two vertices have a leaf?",
+     "back": "Endpoints of a longest path cannot have extra neighbors without extending the path or forming a cycle, so they have degree $1$.",
+     "sourceRefs": [
+      {
+       "source": "mit-6-042j",
+       "locator": "Unit 2.10, Trees"
+      }
+     ]
+    },
+    {
+     "front": "Cayley's formula?",
+     "back": "Labeled trees on $n$ vertices number $n^{n-2}$, via Pruefer sequences.",
+     "sourceRefs": [
+      {
+       "source": "rosen-discrete-mathematics",
+       "locator": "ch. 11, §11.1"
+      }
+     ]
+    },
+    {
+     "front": "Euler's theorem on trails using every edge once?",
+     "back": "A connected graph has an Eulerian trail iff it has zero or two odd-degree vertices; closed iff zero.",
+     "sourceRefs": [
+      {
+       "source": "levin-discrete-mathematics",
+       "locator": "ch. 4, §4.5, Euler Paths and Circuits"
+      },
+      {
+       "source": "rosen-discrete-mathematics",
+       "locator": "ch. 10, §10.5"
+      }
+     ]
+    },
+    {
+     "front": "Eulerian trail versus Hamiltonian cycle: what is being used exactly once?",
+     "back": "An Eulerian trail uses every edge exactly once and is decided by odd-degree parity. A Hamiltonian cycle visits every vertex exactly once and returns to the start; no comparably simple degree criterion decides it.",
+     "sourceRefs": [
+      {
+       "source": "levin-discrete-mathematics",
+       "locator": "ch. 4, §4.5, Euler Paths and Circuits"
+      },
+      {
+       "source": "rosen-discrete-mathematics",
+       "locator": "ch. 10, §10.5"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "A graph has degree sequence 3, 3, 2, 2, 2. How many edges does it have?",
+     "options": [
+      "$12$",
+      "$5$",
+      "$6$",
+      "$10$"
+     ],
+     "answer": 2,
+     "explanation": "Degrees sum to $12$, so edges number $12/2=6$.",
+     "sourceRefs": [
+      {
+       "source": "rosen-discrete-mathematics",
+       "locator": "ch. 10, §10.2"
+      }
+     ]
+    },
+    {
+     "q": "Which degree sequence is impossible in any graph?",
+     "options": [
+      "$2,2,2,2$",
+      "$3,3,3,3$",
+      "$3,3,2,1$",
+      "$1,1,2,2$"
+     ],
+     "answer": 2,
+     "explanation": "Its degrees sum to $9$, an odd number, but the handshaking lemma forces an even sum.",
+     "sourceRefs": [
+      {
+       "source": "levin-discrete-mathematics",
+       "locator": "ch. 4, §4.1, Definitions"
+      }
+     ]
+    },
+    {
+     "q": "A tree on 20 vertices has how many edges?",
+     "options": [
+      "$20$",
+      "$19$",
+      "$21$",
+      "$18$"
+     ],
+     "answer": 1,
+     "explanation": "A tree on $n$ vertices has $n-1$ edges.",
+     "sourceRefs": [
+      {
+       "source": "rosen-discrete-mathematics",
+       "locator": "ch. 11, §11.1"
+      }
+     ]
+    },
+    {
+     "q": "How many edges does $K_{4,5}$ have?",
+     "options": [
+      "$9$",
+      "$40$",
+      "$36$",
+      "$20$"
+     ],
+     "answer": 3,
+     "explanation": "Complete bipartite: $4 \\cdot 5 = 20$ edges.",
+     "sourceRefs": [
+      {
+       "source": "rosen-discrete-mathematics",
+       "locator": "ch. 10, §10.2"
+      }
+     ]
+    },
+    {
+     "q": "Which graph has an Eulerian circuit?",
+     "options": [
+      "$C_6$",
+      "$K_4$",
+      "$K_{2,3}$",
+      "$P_4$"
+     ],
+     "answer": 0,
+     "explanation": "Every vertex of $C_6$ has degree $2$, so Euler's theorem gives a circuit; the others have odd-degree vertices.",
+     "sourceRefs": [
+      {
+       "source": "levin-discrete-mathematics",
+       "locator": "ch. 4, §4.5, Euler Paths and Circuits"
+      }
+     ]
+    },
+    {
+     "q": "Labeled trees on 4 vertices number:",
+     "options": [
+      "$8$",
+      "$64$",
+      "$12$",
+      "$16$"
+     ],
+     "answer": 3,
+     "explanation": "Cayley: $4^{4-2}=16$.",
+     "sourceRefs": [
+      {
+       "source": "rosen-discrete-mathematics",
+       "locator": "ch. 11, §11.1"
+      }
+     ]
+    },
+    {
+     "q": "Which graph is not bipartite?",
+     "options": [
+      "$C_6$",
+      "$C_7$",
+      "$K_{3,3}$",
+      "$P_7$"
+     ],
+     "answer": 1,
+     "explanation": "$C_7$ is an odd cycle, so it is not bipartite.",
+     "sourceRefs": [
+      {
+       "source": "levin-discrete-mathematics",
+       "locator": "ch. 4, §4.4, Coloring"
+      }
+     ]
+    }
+   ],
+   "practice": [
+    {
+     "kind": "proof",
+     "prompt": "Prove that a connected graph in which every vertex has degree at least 2 contains a cycle.",
+     "rubric": [
+      "Starts a maximal path and examines an endpoint",
+      "Endpoint has a neighbor on the path besides its predecessor",
+      "That neighbor closes a cycle"
+     ],
+     "solution": "Take a longest path $v_0, v_1, \\dots, v_k$. The endpoint $v_0$ has degree at least $2$, and all its neighbors lie on the path, or the path could be extended. So $v_0$ is adjacent to some $v_i$ with $i \\ge 2$, and $v_0, v_1, \\dots, v_i, v_0$ is a cycle.",
+     "sourceRefs": [
+      {
+       "source": "levin-discrete-mathematics",
+       "locator": "ch. 4, §4.1, Definitions"
+      }
+     ]
+    },
+    {
+     "kind": "computation",
+     "prompt": "A connected graph has 9 vertices and 12 edges. How many edges must be removed to obtain a spanning tree, and why does removing cycle edges preserve connectedness?",
+     "rubric": [
+      "Spanning tree has 8 edges, so remove 4",
+      "Removing an edge on a cycle leaves its endpoints connected by the rest of the cycle",
+      "Repeating reaches an acyclic connected spanning subgraph"
+     ],
+     "solution": "A spanning tree on $9$ vertices has $8$ edges, so $12-8=4$ edges are removed. While a cycle remains, deleting one of its edges keeps the graph connected because any path using that edge can reroute around the rest of the cycle. Repeating until no cycles remain yields a connected acyclic spanning subgraph, a spanning tree.",
+     "sourceRefs": [
+      {
+       "source": "rosen-discrete-mathematics",
+       "locator": "ch. 11, §11.1"
+      }
+     ]
+    },
+    {
+     "kind": "computation",
+     "prompt": "Determine whether the graph with edges AB, BC, CD, DA, AC has an Eulerian trail or circuit, and exhibit one if it exists.",
+     "rubric": [
+      "Computes degrees: A and C have degree 3, B and D degree 2",
+      "Exactly two odd vertices, so a trail exists but no circuit",
+      "Exhibits a trail using all five edges, such as A-B-C-D-A-C"
+     ],
+     "solution": "Degrees are $\\deg A = \\deg C = 3$ and $\\deg B = \\deg D = 2$. Exactly two vertices are odd, so by Euler's theorem there is an Eulerian trail from $A$ to $C$ and no Eulerian circuit. One trail is $A, B, C, D, A, C$, using edges $AB, BC, CD, DA, AC$ each once.",
+     "sourceRefs": [
+      {
+       "source": "levin-discrete-mathematics",
+       "locator": "ch. 4, §4.5, Euler Paths and Circuits"
+      }
+     ]
+    }
+   ],
+   "codeNote": "Python exercise: represent graphs as edge lists or adjacency sets and verify degree sums, tree edge counts, and odd-degree parity on examples.",
+   "lecture": {
+    "shortOutline": [
+     "Graphs and degrees",
+     "Handshaking lemma",
+     "Paths, cycles, bipartite graphs",
+     "Trees and their characterizations",
+     "Leaves and Cayley's formula",
+     "Eulerian trails",
+     "Hamiltonian contrast"
+    ],
+    "deepOutline": [
+     "Why graphs model networks",
+     "Vertices, edges, and degree",
+     "Counting incident pairs two ways",
+     "Walks, paths, and cycles",
+     "Complete and bipartite graphs",
+     "Odd cycles and bipartiteness",
+     "Trees as minimal connection",
+     "Equivalent tree characterizations",
+     "Leaves from longest paths",
+     "Pruefer sequences and Cayley",
+     "Euler's theorem, necessity",
+     "Euler's theorem, construction",
+     "Why Hamiltonian is harder"
+    ]
+   }
+  },
+  {
+   "id": "graph-theory-ii-planarity-coloring",
+   "title": "Graph theory II (planarity, coloring)",
+   "minutes": 180,
+   "accelerated": false,
+   "prereqs": [
+    "graph-theory-i-paths-trees"
+   ],
+   "entry": "Can a network be drawn on paper with no edges crossing? Can a map be colored so neighboring regions differ, and how few colors suffice? These questions launched two deep branches of graph theory. Planarity is governed by Euler's formula relating vertices, edges, and faces, which yields counting bounds strong enough to prove that the complete graph on five vertices and the utility graph on six cannot be drawn without crossings. Coloring connects to scheduling, register allocation in compilers, and frequency assignment, where conflicts become edges and colors become time slots or registers. This unit develops both: Euler's formula and its corollaries; Kuratowski's characterization, which says planarity fails exactly when the graph contains a subdivision of one of those two graphs — the complete graph on five vertices ($K_5$) or the utility graph on six ($K_{3,3}$) — where a subdivision replaces edges by paths through new vertices; chromatic numbers, the fewest colors needed so adjacent vertices differ; and the greedy and degeneracy bounds that estimate them, where degeneracy measures how sparse every subgraph is.",
+   "objectives": [
+    "Apply Euler's formula to planar embeddings and count faces",
+    "Use edge bounds to prove specific graphs nonplanar",
+    "State Kuratowski's theorem and recognize subdivisions of $K_5$ and $K_{3,3}$",
+    "Bound chromatic numbers by cliques, greedy coloring, and degeneracy"
+   ],
+   "blocks": [
+    {
+     "type": "definition",
+     "title": "Planar graph and faces",
+     "text": "A graph is planar if it can be drawn in the plane with edges as curves meeting only at shared endpoints. Such a drawing is a planar embedding; its faces are the connected regions of the plane left after removing the drawing, including the unbounded outer face.",
+     "sourceRefs": [
+      {
+       "source": "levin-discrete-mathematics",
+       "locator": "ch. 4, §4.3, Planar Graphs"
+      },
+      {
+       "source": "rosen-discrete-mathematics",
+       "locator": "ch. 10, §10.7"
+      }
+     ]
+    },
+    {
+     "type": "theorem",
+     "title": "Euler's formula",
+     "text": "For a connected planar embedding with $V$ vertices, $E$ edges, and $F$ faces, $V - E + F = 2$.",
+     "proof": "Induct on $E$. A tree has $E = V-1$ and one face, so $V-(V-1)+1=2$. Adding an edge between existing vertices inside a face splits that face into two, increasing $E$ and $F$ each by $1$ and leaving $V-E+F$ unchanged. Every connected planar graph is built from a spanning tree by such additions, so the formula holds throughout.",
+     "sourceRefs": [
+      {
+       "source": "levin-discrete-mathematics",
+       "locator": "ch. 4, §4.3, Planar Graphs"
+      },
+      {
+       "source": "rosen-discrete-mathematics",
+       "locator": "ch. 10, §10.7"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "title": "Counting faces of a cube drawing",
+     "text": "A cube graph has $8$ vertices and $12$ edges and is connected and planar, so $F = 2 - V + E = 2 - 8 + 12 = 6$ faces: five bounded faces in a typical drawing plus the outer face, corresponding to the six faces of the cube. Euler's formula counts faces without inspecting the drawing.",
+     "sourceRefs": [
+      {
+       "source": "rosen-discrete-mathematics",
+       "locator": "ch. 10, §10.7"
+      }
+     ]
+    },
+    {
+     "type": "diagram",
+     "kind": "geometry",
+     "caption": "The utility graph K_{3,3}: three houses A, B, C each joined to three utilities X, Y, Z. It is not planar.",
+     "data": {
+      "points": {
+       "A": [
+        0,
+        1
+       ],
+       "B": [
+        1,
+        1
+       ],
+       "C": [
+        2,
+        1
+       ],
+       "X": [
+        0,
+        0
+       ],
+       "Y": [
+        1,
+        0
+       ],
+       "Z": [
+        2,
+        0
+       ]
+      },
+      "segments": [
+       [
+        "A",
+        "X"
+       ],
+       [
+        "A",
+        "Y"
+       ],
+       [
+        "A",
+        "Z"
+       ],
+       [
+        "B",
+        "X"
+       ],
+       [
+        "B",
+        "Y"
+       ],
+       [
+        "B",
+        "Z"
+       ],
+       [
+        "C",
+        "X"
+       ],
+       [
+        "C",
+        "Y"
+       ],
+       [
+        "C",
+        "Z"
+       ]
+      ]
+     }
+    },
+    {
+     "type": "theorem",
+     "title": "Edge bounds for planar graphs",
+     "text": "A connected planar simple graph with $V \\ge 3$ vertices has $E \\le 3V - 6$. If it is also bipartite, then $E \\le 2V - 4$.",
+     "proof": "Count boundary-walk lengths of faces. Traverse the boundary of each face as a closed walk, counting a bridge twice, once for each side; every edge is then counted exactly twice in total, so the face boundary lengths sum to $2E$. Each boundary walk has length at least $3$: length $1$ would need a loop and length $2$ would need parallel edges or a single edge traversed forth and back as the whole graph, all excluded for a connected simple graph with $V\\ge3$. Hence $3F\\le 2E$, and substituting $F=2-V+E$ gives $3(2-V+E)\\le2E$, so $E\\le3V-6$. If the graph is bipartite, every closed walk has even length, so each boundary walk has length at least $4$, giving $4F\\le2E$ and the same substitution yields $E\\le2V-4$. Note a face need not be bounded by a cycle: a tree has one face whose boundary walk traverses each edge twice.",
+     "sourceRefs": [
+      {
+       "source": "rosen-discrete-mathematics",
+       "locator": "ch. 10, §10.7"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "title": "Two classic nonplanar graphs",
+     "text": "$K_5$ has $V=5$ and $E=10 > 3\\cdot5-6=9$, so $K_5$ is not planar. $K_{3,3}$ has $V=6$ and $E=9$; the general bound allows up to $12$, but $K_{3,3}$ is bipartite, and $9 > 2\\cdot6-4=8$, so $K_{3,3}$ is not planar either. The bipartite refinement is essential for the second conclusion.",
+     "sourceRefs": [
+      {
+       "source": "levin-discrete-mathematics",
+       "locator": "ch. 4, §4.3, Planar Graphs"
+      },
+      {
+       "source": "rosen-discrete-mathematics",
+       "locator": "ch. 10, §10.7"
+      }
+     ]
+    },
+    {
+     "type": "theorem",
+     "title": "Kuratowski's theorem (statement)",
+     "text": "A finite graph is planar if and only if it contains no subdivision of $K_5$ or $K_{3,3}$ as a subgraph, where a subdivision replaces edges by paths with new internal vertices.",
+     "proof": "The forward direction follows because subdividing edges does not affect planarity and $K_5$, $K_{3,3}$ are nonplanar. The converse is deep and is stated here without proof; it converts planarity into a forbidden-substructure property. Practical linear-time planarity tests usually work differently, by building a planar embedding incrementally; a Kuratowski subgraph then serves mainly as a certificate witnessing nonplanarity when a test fails.",
+     "sourceRefs": [
+      {
+       "source": "rosen-discrete-mathematics",
+       "locator": "ch. 10, §10.7"
+      }
+     ]
+    },
+    {
+     "type": "warning",
+     "title": "Common error: the edge bound is necessary, not sufficient",
+     "text": "Satisfying $E \\le 3V-6$ does not prove a graph planar. Subdividing one edge of $K_5$ gives $V=6$, $E=11 \\le 12$, yet the graph is still nonplanar by Kuratowski's theorem. Use the bound only to prove nonplanarity, never planarity."
+    },
+    {
+     "type": "definition",
+     "title": "Proper coloring and chromatic number",
+     "text": "A proper coloring assigns colors to vertices so adjacent vertices receive different colors. The chromatic number $\\chi(G)$ is the smallest number of colors in a proper coloring of $G$. A clique is a set of pairwise adjacent vertices; its size is a lower bound for $\\chi(G)$.",
+     "sourceRefs": [
+      {
+       "source": "levin-discrete-mathematics",
+       "locator": "ch. 4, §4.4, Coloring"
+      },
+      {
+       "source": "rosen-discrete-mathematics",
+       "locator": "ch. 10, §10.8"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "title": "Chromatic numbers of familiar graphs",
+     "text": "$\\chi(K_n)=n$ since every pair is adjacent. A bipartite graph with at least one edge has $\\chi=2$. An odd cycle has $\\chi=3$: two colors cannot alternate around an odd cycle, and three suffice. The Petersen graph has $\\chi=3$ despite containing no triangles, showing the clique bound is not always tight.",
+     "sourceRefs": [
+      {
+       "source": "levin-discrete-mathematics",
+       "locator": "ch. 4, §4.4, Coloring"
+      }
+     ]
+    },
+    {
+     "type": "theorem",
+     "title": "Greedy and degeneracy bounds",
+     "text": "Coloring vertices greedily in any order uses at most $\\Delta+1$ colors, where $\\Delta$ is the maximum degree. The degeneracy of a graph is the smallest $d$ such that every subgraph has a vertex of degree at most $d$ (degrees measured inside the subgraph); a graph with degeneracy at most $d$ is called $d$-degenerate. More strongly, if $G$ is $d$-degenerate, then $\\chi(G) \\le d+1$; in particular every planar graph has a vertex of degree at most $5$ and is $6$-colorable by this argument alone.",
+     "proof": "Greedy: when a vertex is colored, at most $\\Delta$ colors are forbidden by its neighbors, so one of $\\Delta+1$ colors is available. For the stronger bound, order vertices by repeatedly removing a vertex of degree at most $d$ and color in reverse order; each vertex then has at most $d$ already-colored neighbors. A connected planar graph with $V\\ge3$ has average degree $2E/V \\le 6 - 12/V < 6$, so some vertex has degree at most $5$; applying this componentwise, every planar graph and every subgraph of one has such a vertex.",
+     "sourceRefs": [
+      {
+       "source": "rosen-discrete-mathematics",
+       "locator": "ch. 10, §10.8"
+      }
+     ]
+    },
+    {
+     "type": "theorem",
+     "title": "Four color theorem (statement)",
+     "text": "Every planar graph is $4$-colorable: $\\chi(G) \\le 4$ for planar $G$.",
+     "proof": "This is stated without proof; its known proofs combine a large case analysis with computer verification. The elementary degeneracy argument above gives $6$ colors, and a more careful induction gives $5$; closing the gap to $4$ required the full machinery. Map coloring is the special case where regions are vertices and shared borders are edges.",
+     "sourceRefs": [
+      {
+       "source": "levin-discrete-mathematics",
+       "locator": "ch. 4, §4.4, Coloring"
+      }
+     ]
+    },
+    {
+     "type": "counterexample",
+     "title": "Greedy coloring can waste colors",
+     "text": "The crown graph on $2n$ vertices is $K_{n,n}$ with a perfect matching removed: parts $\\{a_1,\\dots,a_n\\}$ and $\\{b_1,\\dots,b_n\\}$, with $a_i$ adjacent to every $b_j$ for $j\\ne i$. It is bipartite, so its chromatic number is $2$. But greedy coloring in the order $a_1, b_1, a_2, b_2, \\dots$ uses $n$ colors: $a_1$ and $b_1$ both get color $1$ since they are nonadjacent, then $a_2$ is adjacent to $b_1$ and gets color $2$, $b_2$ is adjacent to $a_1$ and gets color $2$, and inductively $a_k, b_k$ get color $k$. Vertex order, not the graph, causes the waste.",
+     "sourceRefs": [
+      {
+       "source": "rosen-discrete-mathematics",
+       "locator": "ch. 10, §10.8"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "title": "Coloring as scheduling",
+     "text": "Exam scheduling: vertices are exams, edges join exams sharing a student, colors are time slots. A clique of $5$ pairwise-conflicting exams forces at least $5$ slots; a greedy coloring of the conflict graph gives a feasible schedule, possibly with more slots than optimal. The same model assigns radio frequencies and compiler registers.",
+     "sourceRefs": [
+      {
+       "source": "levin-discrete-mathematics",
+       "locator": "ch. 4, §4.4, Coloring"
+      }
+     ]
+    }
+   ],
+   "cards": [
+    {
+     "front": "Euler's formula for connected planar embeddings?",
+     "back": "$V - E + F = 2$, counting the outer face.",
+     "sourceRefs": [
+      {
+       "source": "levin-discrete-mathematics",
+       "locator": "ch. 4, §4.3, Planar Graphs"
+      },
+      {
+       "source": "rosen-discrete-mathematics",
+       "locator": "ch. 10, §10.7"
+      }
+     ]
+    },
+    {
+     "front": "Edge bound for connected planar simple graphs, $V\\ge3$?",
+     "back": "$E \\le 3V-6$, from $3F \\le 2E$ (face boundary-walk lengths, bridges counted twice) and Euler's formula.",
+     "sourceRefs": [
+      {
+       "source": "rosen-discrete-mathematics",
+       "locator": "ch. 10, §10.7"
+      }
+     ]
+    },
+    {
+     "front": "Stronger edge bound for bipartite planar graphs?",
+     "back": "$E \\le 2V-4$: face boundary walks (bridges counted twice) have even length at least $4$ in a bipartite graph, so $4F\\le2E$.",
+     "sourceRefs": [
+      {
+       "source": "rosen-discrete-mathematics",
+       "locator": "ch. 10, §10.7"
+      }
+     ]
+    },
+    {
+     "front": "Why are $K_5$ and $K_{3,3}$ nonplanar?",
+     "back": "$K_5$: $10 > 3\\cdot5-6=9$. $K_{3,3}$: bipartite with $9 > 2\\cdot6-4=8$.",
+     "sourceRefs": [
+      {
+       "source": "levin-discrete-mathematics",
+       "locator": "ch. 4, §4.3, Planar Graphs"
+      }
+     ]
+    },
+    {
+     "front": "Kuratowski's theorem?",
+     "back": "A graph is planar iff it contains no subdivision of $K_5$ or $K_{3,3}$.",
+     "sourceRefs": [
+      {
+       "source": "rosen-discrete-mathematics",
+       "locator": "ch. 10, §10.7"
+      }
+     ]
+    },
+    {
+     "front": "Chromatic number and the clique lower bound?",
+     "back": "$\\chi(G)$ is the fewest colors in a proper coloring; any clique of size $k$ forces $\\chi(G)\\ge k$.",
+     "sourceRefs": [
+      {
+       "source": "levin-discrete-mathematics",
+       "locator": "ch. 4, §4.4, Coloring"
+      }
+     ]
+    },
+    {
+     "front": "Greedy coloring bound?",
+     "back": "At most $\\Delta+1$ colors, where $\\Delta$ is maximum degree; if $G$ is $d$-degenerate, a degeneracy ordering uses at most $d+1$ colors, which is better when $d<\\Delta$.",
+     "sourceRefs": [
+      {
+       "source": "rosen-discrete-mathematics",
+       "locator": "ch. 10, §10.8"
+      }
+     ]
+    },
+    {
+     "front": "Four color theorem?",
+     "back": "Every planar graph has $\\chi(G)\\le4$; known proofs use computer-assisted case analysis.",
+     "sourceRefs": [
+      {
+       "source": "levin-discrete-mathematics",
+       "locator": "ch. 4, §4.4, Coloring"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "A connected planar graph has 10 vertices and 15 edges. Its faces number:",
+     "options": [
+      "$7$",
+      "$5$",
+      "$9$",
+      "$25$"
+     ],
+     "answer": 0,
+     "explanation": "Euler: $F = 2 - 10 + 15 = 7$.",
+     "sourceRefs": [
+      {
+       "source": "rosen-discrete-mathematics",
+       "locator": "ch. 10, §10.7"
+      }
+     ]
+    },
+    {
+     "q": "Which graph is nonplanar by the bound $E \\le 3V-6$ alone?",
+     "options": [
+      "$K_4$",
+      "$K_{3,3}$",
+      "$C_6$",
+      "$K_5$"
+     ],
+     "answer": 3,
+     "explanation": "$K_5$ has $10$ edges exceeding $9$; $K_{3,3}$ needs the bipartite bound.",
+     "sourceRefs": [
+      {
+       "source": "levin-discrete-mathematics",
+       "locator": "ch. 4, §4.3, Planar Graphs"
+      }
+     ]
+    },
+    {
+     "q": "The chromatic number of an odd cycle $C_9$ is:",
+     "options": [
+      "$3$",
+      "$2$",
+      "$4$",
+      "$9$"
+     ],
+     "answer": 0,
+     "explanation": "Two colors cannot alternate around an odd cycle; three suffice.",
+     "sourceRefs": [
+      {
+       "source": "levin-discrete-mathematics",
+       "locator": "ch. 4, §4.4, Coloring"
+      }
+     ]
+    },
+    {
+     "q": "A graph with maximum degree 4: what bound on the number of colors does greedy coloring guarantee, in terms of the maximum degree?",
+     "options": [
+      "$5$",
+      "$4$",
+      "$6$",
+      "$3$"
+     ],
+     "answer": 0,
+     "explanation": "Greedy guarantees at most $\\Delta+1 = 5$ colors; larger numbers are also upper bounds, but $\\Delta+1$ is the bound the argument gives.",
+     "sourceRefs": [
+      {
+       "source": "rosen-discrete-mathematics",
+       "locator": "ch. 10, §10.8"
+      }
+     ]
+    },
+    {
+     "q": "What is the smallest bound $d$ such that every planar graph has a vertex of degree at most $d$?",
+     "options": [
+      "$3$",
+      "$4$",
+      "$6$",
+      "$5$"
+     ],
+     "answer": 3,
+     "explanation": "Average degree is below $6$, so some vertex has degree at most $5$, giving $d\\le5$. The bound is sharp: the icosahedron graph is planar and $5$-regular (every vertex has degree $5$), so $d=4$ fails. Hence the smallest such $d$ is $5$.",
+     "sourceRefs": [
+      {
+       "source": "rosen-discrete-mathematics",
+       "locator": "ch. 10, §10.7"
+      }
+     ]
+    },
+    {
+     "q": "What is the best lower bound on the chromatic number of a graph containing a clique of size 6?",
+     "options": [
+      "$5$",
+      "$6$",
+      "$7$",
+      "$3$"
+     ],
+     "answer": 1,
+     "explanation": "Clique vertices are pairwise adjacent, so all need distinct colors.",
+     "sourceRefs": [
+      {
+       "source": "levin-discrete-mathematics",
+       "locator": "ch. 4, §4.4, Coloring"
+      }
+     ]
+    },
+    {
+     "q": "Subdividing an edge of $K_5$ produces a graph that is:",
+     "options": [
+      "planar",
+      "bipartite",
+      "a tree",
+      "nonplanar"
+     ],
+     "answer": 3,
+     "explanation": "Subdivision preserves nonplanarity, by Kuratowski's theorem.",
+     "sourceRefs": [
+      {
+       "source": "rosen-discrete-mathematics",
+       "locator": "ch. 10, §10.7"
+      }
+     ]
+    }
+   ],
+   "practice": [
+    {
+     "kind": "proof",
+     "prompt": "Prove that $K_{3,3}$ is not planar, and explain why the general bound $E\\le3V-6$ does not suffice.",
+     "rubric": [
+      "Counts $V=6$, $E=9$",
+      "Notes $9 \\le 12$, so the general bound is inconclusive",
+      "Uses bipartiteness: $9 > 2\\cdot6-4=8$, contradiction"
+     ],
+     "solution": "$K_{3,3}$ has $6$ vertices and $9$ edges. The general bound permits up to $3\\cdot6-6=12$ edges, so it gives no contradiction. But $K_{3,3}$ is bipartite, so planarity would force $E \\le 2V-4 = 8$, contradicting $E=9$. Hence $K_{3,3}$ is not planar.",
+     "sourceRefs": [
+      {
+       "source": "rosen-discrete-mathematics",
+       "locator": "ch. 10, §10.7"
+      }
+     ]
+    },
+    {
+     "kind": "computation",
+     "prompt": "A connected planar graph has 20 vertices, each of degree 3. Find the number of edges and faces.",
+     "rubric": [
+      "Handshaking: degree sum 60, so 30 edges",
+      "Euler: $F = 2-20+30=12$",
+      "States both values"
+     ],
+     "solution": "The degree sum is $20\\cdot3=60$, so $E=30$ by the handshaking lemma. Euler's formula gives $F = 2 - V + E = 2 - 20 + 30 = 12$ faces.",
+     "sourceRefs": [
+      {
+       "source": "levin-discrete-mathematics",
+       "locator": "ch. 4, §4.3, Planar Graphs"
+      }
+     ]
+    },
+    {
+     "kind": "proof",
+     "prompt": "Prove that every tree with at least one edge has chromatic number 2.",
+     "rubric": [
+      "Trees are bipartite or two-color by distance parity from a root",
+      "Adjacent vertices have opposite parity of distance",
+      "At least one edge forces two colors"
+     ],
+     "solution": "Root the tree anywhere and color each vertex by the parity of its distance from the root. Adjacent vertices differ in distance by exactly one in a tree, since the unique path to the root extends or shortens by one edge, so they receive opposite colors. One edge needs two colors, so $\\chi=2$.",
+     "sourceRefs": [
+      {
+       "source": "levin-discrete-mathematics",
+       "locator": "ch. 4, §4.4, Coloring"
+      }
+     ]
+    }
+   ],
+   "codeNote": "Python exercise: implement greedy coloring and test it on paths, odd cycles, and complete graphs; observe order dependence on a crown graph.",
+   "lecture": {
+    "shortOutline": [
+     "Planar embeddings and faces",
+     "Euler's formula",
+     "Edge bounds and nonplanarity",
+     "Kuratowski's theorem",
+     "Chromatic number",
+     "Greedy and degeneracy bounds",
+     "Four colors"
+    ],
+    "deepOutline": [
+     "Drawing without crossings",
+     "Faces and the outer face",
+     "Euler's formula by induction",
+     "Counting faces from vertices and edges",
+     "Incidence counting for edge bounds",
+     "The bipartite refinement",
+     "$K_5$ and $K_{3,3}$",
+     "Subdivisions and Kuratowski",
+     "Proper colorings and cliques",
+     "Odd cycles need three colors",
+     "Greedy coloring and its waste",
+     "Degeneracy and six-colorability",
+     "Four color theorem and scheduling"
+    ]
+   }
+  },
+  {
+   "id": "matchings-and-flows",
+   "title": "Matchings & flows",
+   "minutes": 180,
+   "accelerated": false,
+   "prereqs": [
+    "graph-theory-i-paths-trees"
+   ],
+   "entry": "Assigning workers to jobs they can do, pairing students with projects, and routing as much water as possible through a pipe network look like different problems, but they share a common theory. A matching is a set of edges no two sharing a vertex, and Hall's theorem gives an exact condition for when everyone on one side can be matched. A flow pushes quantity from a source to a sink through capacitated edges, and the max-flow min-cut theorem says the best achievable flow equals the capacity of the cheapest bottleneck separating source from sink. Matchings are flows in disguise, and both theories rest on augmenting paths: local improvements that, when none remain, certify global optimality.",
+   "objectives": [
+    "Define matchings, vertex covers, and augmenting paths, and use Berge's theorem",
+    "Apply Hall's condition to decide whether a matching saturating one side exists",
+    "Model assignment problems as flows in a network",
+    "Compute max flows using residual graphs and flow cancellation, and certify optimality with a minimum cut"
+   ],
+   "blocks": [
+    {
+     "type": "definition",
+     "title": "Matching, saturation, vertex cover",
+     "text": "A matching in a graph is a set of edges no two sharing an endpoint. A vertex is saturated by a matching if some edge of the matching touches it; a matching is perfect if it saturates every vertex. A vertex cover is a set of vertices meeting every edge. Every matching edge needs a distinct cover vertex, so the size of any matching is at most the size of any vertex cover.",
+     "sourceRefs": [
+      {
+       "source": "levin-discrete-mathematics",
+       "locator": "ch. 4, §4.6, Matching in Bipartite Graphs"
+      },
+      {
+       "source": "rosen-discrete-mathematics",
+       "locator": "ch. 10, §10.2"
+      }
+     ]
+    },
+    {
+     "type": "definition",
+     "title": "Alternating and augmenting paths",
+     "text": "Given a matching $M$, an alternating path alternates between edges outside $M$ and edges in $M$. An augmenting path is an alternating path whose two endpoints are unsaturated. Flipping which edges of such a path belong to $M$ increases the matching size by one, since the path has one more non-matching edge than matching edge.",
+     "sourceRefs": [
+      {
+       "source": "levin-discrete-mathematics",
+       "locator": "ch. 4, §4.6, Matching in Bipartite Graphs"
+      }
+     ]
+    },
+    {
+     "type": "theorem",
+     "title": "Berge's theorem",
+     "text": "A matching $M$ is maximum if and only if there is no augmenting path with respect to $M$.",
+     "proof": "If an augmenting path exists, flipping it enlarges $M$, so $M$ is not maximum. Conversely, if a larger matching $M'$ exists, consider the symmetric difference of $M$ and $M'$: its components are alternating paths and cycles, and since $M'$ has more edges, some component contains more $M'$ edges than $M$ edges, which must be an augmenting path for $M$.",
+     "sourceRefs": [
+      {
+       "synthesis": "Berge/Koenig matching theorem; no source in the vetted pool states it in this form, so the proof is given in full in this unit."
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "title": "Augmenting a matching",
+     "text": "Workers $1,2,3$ can do jobs: $1$ can do $a$; $2$ can do $a$ or $b$; $3$ can do $b$ or $c$. Start with matching $\\{2a\\}$. The path $1, a, 2, b$ alternates non-matching, matching, non-matching edges with unsaturated endpoints $1$ and $b$, so flipping gives $\\{1a, 2b\\}$. Then $3$ can take $c$ directly, giving a perfect matching $\\{1a, 2b, 3c\\}$. Each augmentation grows the matching by one.",
+     "sourceRefs": [
+      {
+       "source": "levin-discrete-mathematics",
+       "locator": "ch. 4, §4.6, Matching in Bipartite Graphs"
+      }
+     ]
+    },
+    {
+     "type": "theorem",
+     "title": "Hall's marriage theorem",
+     "text": "Let $G$ be bipartite with parts $X$ and $Y$. There is a matching saturating every vertex of $X$ if and only if for every subset $S \\subseteq X$, the neighbor set $N(S)$ in $Y$ satisfies $|N(S)| \\ge |S|$.",
+     "proof": "Necessity is immediate: matched partners of $S$ are distinct neighbors. Sufficiency is by induction on $|X|$. If some proper nonempty $S$ is tight, $|N(S)|=|S|$, match $S$ inside $N(S)$ and the rest outside it by induction, checking Hall's condition in each part. Otherwise every proper nonempty $S$ has $|N(S)| \\ge |S|+1$; match any $x \\in X$ to any neighbor, delete both, and Hall's condition persists for the remainder, so induction completes the matching.",
+     "sourceRefs": [
+      {
+       "source": "levin-discrete-mathematics",
+       "locator": "ch. 4, §4.6, Matching in Bipartite Graphs"
+      },
+      {
+       "source": "rosen-discrete-mathematics",
+       "locator": "ch. 10, §10.2"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "title": "When Hall's condition fails",
+     "text": "Workers $1, 2, 3$ can do jobs: $1$ and $2$ can only do $a$, while $3$ can do $a$ or $b$. For $S=\\{1,2\\}$, $N(S)=\\{a\\}$ has size $1 < 2$, so no matching saturates all workers; at most two of the three can be assigned. The failing subset is a certificate: it names exactly where the bottleneck is.",
+     "sourceRefs": [
+      {
+       "source": "rosen-discrete-mathematics",
+       "locator": "ch. 10, §10.2"
+      }
+     ]
+    },
+    {
+     "type": "theorem",
+     "title": "Koenig's theorem",
+     "text": "In a bipartite graph, the size of a maximum matching equals the size of a minimum vertex cover.",
+     "proof": "The inequality matching $\\le$ cover holds in all graphs. For the reverse, let $M$ be a maximum matching in the bipartite graph with parts $X$ and $Y$, and let $Z$ be the set of vertices reachable by alternating paths (edges alternating outside $M$, in $M$, outside $M$, and so on) starting at an unsaturated vertex of $X$. Set $C=(X\\setminus Z)\\cup(Y\\cap Z)$; we show $C$ is a vertex cover with $|C|=|M|$. First, no unsaturated vertex of $Y$ lies in $Z$: an alternating path from an unsaturated vertex of $X$ to one of $Y$ would be an augmenting path, contradicting maximality of $M$ by Berge's theorem. Next, for each matched edge $xy$ with $x\\in X$, $y\\in Y$, we have $x\\in Z$ if and only if $y\\in Z$. Indeed, a matched $x\\in Z$ is reached by an alternating path whose last edge is its matching edge, so $y$ appears just before $x$ on that path and $y\\in Z$; conversely, if $y\\in Z$, appending the matching edge $yx$ to an alternating path to $y$ (which ends with a non-matching edge) gives an alternating path to $x$, unless $x$ was already on the path, and either way $x\\in Z$. Hence exactly one endpoint of each matched edge lies in $C$: if $x,y\\in Z$ then $y\\in C$ and $x\\notin C$, and if $x,y\\notin Z$ then $x\\in C$ and $y\\notin C$. Unsaturated vertices of $X$ lie in $Z$ and unsaturated vertices of $Y$ lie outside $Z$, so none of them is in $C$. Therefore $|C|=|M|$. Finally, $C$ covers every edge $xy$: if $x\\notin C$ then $x\\in Z$, and appending $xy$ to an alternating path to $x$ (the empty path if $x$ is unsaturated, otherwise a path ending with a matching edge) shows $y\\in Z$ — directly if $xy\\notin M$, and by the claim above if $xy\\in M$ — so $y\\in C$. Thus $C$ is a vertex cover of size $|M|$, proving equality. In the failing example above, a maximum matching has size $2$ and $\\{a, b\\}$ is a vertex cover of size $2$.",
+     "sourceRefs": [
+      {
+       "synthesis": "Berge/Koenig matching theorem; no source in the vetted pool states it in this form, so the proof is given in full in this unit."
+      }
+     ]
+    },
+    {
+     "type": "counterexample",
+     "title": "Koenig's theorem fails outside bipartite graphs",
+     "text": "In a triangle, a maximum matching has size $1$ but a minimum vertex cover has size $2$, since one vertex leaves the opposite edge uncovered. Bipartiteness is essential; general-graph matching needs the more elaborate theory of Tutte and Edmonds, where odd sets create obstructions beyond Hall's condition.",
+     "sourceRefs": [
+      {
+       "synthesis": "Original triangle counterexample to Koenig's theorem outside bipartite graphs."
+      }
+     ]
+    },
+    {
+     "type": "definition",
+     "title": "Flow network, flow, cut",
+     "text": "A flow network is a directed graph with a source $s$, a sink $t$, and a nonnegative capacity $c(e)$ on each edge. A flow assigns each edge a value $f(e)$ with $0 \\le f(e) \\le c(e)$, such that at every vertex except $s$ and $t$, inflow equals outflow. The value of the flow is the net outflow from $s$. An $s$-$t$ cut is a partition of vertices into $S$ containing $s$ and $T$ containing $t$; its capacity is the sum of capacities of edges from $S$ to $T$. Given a flow $f$, its residual graph has, for each edge $u\\to v$, a forward residual edge $u\\to v$ of capacity $c(e)-f(e)$ (room to send more) when $f(e)<c(e)$, and a backward residual edge $v\\to u$ of capacity $f(e)$ (room to cancel flow already sent) when $f(e)>0$. Augmenting along a residual $s$-$t$ path increases the flow value by the path's bottleneck residual capacity, cancelling flow on any backward edges it uses.",
+     "sourceRefs": [
+      {
+       "synthesis": "Max-flow min-cut material; no source in the vetted pool covers flows, so the statement and proof are given in full in this unit."
+      }
+     ]
+    },
+    {
+     "type": "theorem",
+     "title": "Max-flow min-cut theorem",
+     "text": "In any flow network, the maximum value of an $s$-$t$ flow equals the minimum capacity of an $s$-$t$ cut. If all capacities are integers, there is a maximum flow taking integer values on every edge.",
+     "proof": "Any flow's value equals net flow across any cut, hence is at most that cut's capacity, giving max flow $\\le$ min cut. For equality, first note a maximum flow exists: flows form a closed bounded set (each $0\\le f(e)\\le c(e)$ with linear conservation constraints) and the value is continuous, so the maximum is attained even for irrational capacities, where naive augmentation need not terminate. Take a maximum flow and consider its residual graph, where unused capacity allows increasing flow and existing flow allows cancellation. If the sink were reachable from the source in the residual graph, augmenting along that path by a small positive amount would increase the value, contradicting maximality. So the vertices reachable from the source form a cut $S$: every edge from $S$ to its complement is saturated and every edge back carries no flow, or a residual edge would cross. That cut's capacity therefore equals the flow value, so both are optimal. For integer capacities, start from the zero flow and augment by integer bottleneck amounts; the value rises by at least $1$ each time and is bounded by any cut capacity, so this terminates at a flow with no residual source-sink path, which is maximum by the same cut argument and integer-valued throughout.",
+     "sourceRefs": [
+      {
+       "synthesis": "Max-flow min-cut material; no source in the vetted pool covers flows, so the statement and proof are given in full in this unit."
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "title": "A flow meeting its cut bound",
+     "text": "Network: $s\\to a$ capacity $3$, $s\\to b$ capacity $2$, $a\\to b$ capacity $1$, $a\\to t$ capacity $2$, $b\\to t$ capacity $3$. Send $3$ units into $a$, of which $2$ go to $t$ and $1$ to $b$; send $2$ units $s\\to b$, so $b$ forwards $3$ to $t$. The flow value is $5$. The cut $\\{s\\}$ versus the rest has capacity $3+2=5$, so no flow can exceed $5$ and this flow is maximum. Exhibiting a flow and a cut of equal value certifies optimality with no further search.",
+     "sourceRefs": [
+      {
+       "synthesis": "Max-flow min-cut material; no source in the vetted pool covers flows, so the statement and proof are given in full in this unit."
+      }
+     ]
+    },
+    {
+     "type": "diagram",
+     "kind": "flow",
+     "caption": "Flow network of the worked example. Edge labels are capacities; the cut separating s alone has capacity 5.",
+     "data": {
+      "nodes": [
+       "s",
+       "a",
+       "b",
+       "t"
+      ],
+      "edges": [
+       [
+        "s",
+        "a",
+        3
+       ],
+       [
+        "s",
+        "b",
+        2
+       ],
+       [
+        "a",
+        "b",
+        1
+       ],
+       [
+        "a",
+        "t",
+        2
+       ],
+       [
+        "b",
+        "t",
+        3
+       ]
+      ]
+     }
+    },
+    {
+     "type": "example",
+     "title": "Residual cancellation and an interior minimum cut",
+     "text": "Network: $s\\to a$ capacity $4$, $s\\to b$ capacity $4$, $a\\to b$ capacity $4$, $a\\to t$ capacity $3$, $b\\to t$ capacity $3$. Suppose we first send $3$ units along $s\\to a\\to b\\to t$ and $1$ unit along $s\\to a\\to t$, for a flow of value $4$. Now $b\\to t$ is saturated and $s\\to a$ is saturated, so no $s$-$t$ path in the original network can add flow — yet this flow is not maximum. In the residual graph there is a path $s\\to b$ (unused capacity $4$), then the backward edge $b\\to a$ (cancelling up to $3$ units of the $a\\to b$ flow), then $a\\to t$ (unused capacity $2$). Augmenting $2$ units along it cancels $2$ units on $a\\to b$ (leaving $1$), raises $a\\to t$ to $3$ and $s\\to b$ to $2$, and gives value $6$: $a$ forwards $3$ to $t$ and $1$ to $b$, while $b$ forwards its $2+1=3$ units to $t$. The cut $\\{s,a,b\\}$ versus $\\{t\\}$ has capacity $3+3=6$, so this flow is maximum and that cut is minimum — note the minimum cut is not $\\{s\\}$, whose capacity is $8$. Cancellation is what lets a greedy choice be undone.",
+     "sourceRefs": [
+      {
+       "synthesis": "Max-flow min-cut material; no source in the vetted pool covers flows, so the statement and proof are given in full in this unit."
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "title": "Matchings as flows",
+     "text": "To match workers $X$ to jobs $Y$, build a network with source $s$ joined to each worker with capacity $1$, each job joined to sink $t$ with capacity $1$, and worker-to-job edges of capacity $1$ for acceptable assignments. An integer flow of value $k$ corresponds exactly to a matching of size $k$, since unit capacities force each worker and job to be used at most once. Max-flow algorithms therefore solve bipartite matching, and min cuts recover Hall-type obstructions.",
+     "sourceRefs": [
+      {
+       "synthesis": "Max-flow min-cut material; no source in the vetted pool covers flows, so the statement and proof are given in full in this unit."
+      }
+     ]
+    },
+    {
+     "type": "warning",
+     "title": "Common error: counting cut edges in both directions",
+     "text": "Cut capacity counts only edges directed from the source side to the sink side. Edges directed back across the cut do not add capacity; in the flow-value identity they subtract. Including them inflates the bound, so a valid certificate can look wrong: a flow whose value equals the true cut capacity appears to fall short of the inflated one. It cannot make a non-optimal flow look certified, since flow value is at most the true capacity, which is at most the inflated capacity."
+    }
+   ],
+   "cards": [
+    {
+     "front": "Matching and vertex cover size relation?",
+     "back": "Any matching has size at most any vertex cover, since matching edges need distinct cover vertices.",
+     "sourceRefs": [
+      {
+       "source": "levin-discrete-mathematics",
+       "locator": "ch. 4, §4.6, Matching in Bipartite Graphs"
+      },
+      {
+       "source": "rosen-discrete-mathematics",
+       "locator": "ch. 10, §10.2"
+      }
+     ]
+    },
+    {
+     "front": "What is an augmenting path and what does flipping it do?",
+     "back": "An alternating path between two unsaturated vertices; flipping its edges grows the matching by one.",
+     "sourceRefs": [
+      {
+       "source": "levin-discrete-mathematics",
+       "locator": "ch. 4, §4.6, Matching in Bipartite Graphs"
+      }
+     ]
+    },
+    {
+     "front": "Berge's theorem?",
+     "back": "A matching is maximum iff no augmenting path exists for it.",
+     "sourceRefs": [
+      {
+       "synthesis": "Berge/Koenig matching theorem; no source in the vetted pool states it in this form, so the proof is given in full in this unit."
+      }
+     ]
+    },
+    {
+     "front": "Hall's condition for saturating $X$ in a bipartite graph?",
+     "back": "Every $S \\subseteq X$ satisfies $|N(S)| \\ge |S|$; this is necessary and sufficient.",
+     "sourceRefs": [
+      {
+       "source": "levin-discrete-mathematics",
+       "locator": "ch. 4, §4.6, Matching in Bipartite Graphs"
+      },
+      {
+       "source": "rosen-discrete-mathematics",
+       "locator": "ch. 10, §10.2"
+      }
+     ]
+    },
+    {
+     "front": "Koenig's theorem and its scope?",
+     "back": "In bipartite graphs, maximum matching size equals minimum vertex cover size; false for general graphs, as a triangle shows.",
+     "sourceRefs": [
+      {
+       "synthesis": "Berge/Koenig matching theorem; no source in the vetted pool states it in this form, so the proof is given in full in this unit."
+      }
+     ]
+    },
+    {
+     "front": "Flow conservation and flow value?",
+     "back": "Inflow equals outflow at every vertex except source and sink; value is net outflow from the source.",
+     "sourceRefs": [
+      {
+       "synthesis": "Max-flow min-cut material; no source in the vetted pool covers flows, so the statement and proof are given in full in this unit."
+      }
+     ]
+    },
+    {
+     "front": "Max-flow min-cut theorem?",
+     "back": "Maximum flow value equals minimum $s$-$t$ cut capacity; a flow is maximum exactly when its residual graph has no $s$-$t$ path. Integer capacities admit an integer maximum flow.",
+     "sourceRefs": [
+      {
+       "synthesis": "Max-flow min-cut material; no source in the vetted pool covers flows, so the statement and proof are given in full in this unit."
+      }
+     ]
+    },
+    {
+     "front": "How is bipartite matching modeled as flow?",
+     "back": "Source to workers and jobs to sink with capacity $1$, worker-job edges capacity $1$; integer flows are matchings.",
+     "sourceRefs": [
+      {
+       "synthesis": "Max-flow min-cut material; no source in the vetted pool covers flows, so the statement and proof are given in full in this unit."
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "In a bipartite graph, maximum matching size equals:",
+     "options": [
+      "minimum vertex cover size",
+      "number of vertices",
+      "maximum degree",
+      "minimum edge cover size"
+     ],
+     "answer": 0,
+     "explanation": "This is Koenig's theorem for bipartite graphs.",
+     "sourceRefs": [
+      {
+       "synthesis": "Berge/Koenig matching theorem; no source in the vetted pool states it in this form, so the proof is given in full in this unit."
+      }
+     ]
+    },
+    {
+     "q": "Workers $A,B,C$ can only do job $x$; worker $D$ can do $x$ or $y$. A matching saturating all four workers:",
+     "options": [
+      "does not exist",
+      "exists",
+      "exists only fractionally",
+      "needs job c"
+     ],
+     "answer": 0,
+     "explanation": "Hall fails for $S=\\{A,B,C\\}$ since $|N(S)|=|\\{x\\}|=1<3$: three workers compete for one job.",
+     "sourceRefs": [
+      {
+       "source": "rosen-discrete-mathematics",
+       "locator": "ch. 10, §10.2"
+      }
+     ]
+    },
+    {
+     "q": "Flipping an augmenting path changes matching size by:",
+     "options": [
+      "$+1$",
+      "$-1$",
+      "$0$",
+      "$+2$"
+     ],
+     "answer": 0,
+     "explanation": "The path has one more non-matching edge than matching edge.",
+     "sourceRefs": [
+      {
+       "source": "levin-discrete-mathematics",
+       "locator": "ch. 4, §4.6, Matching in Bipartite Graphs"
+      }
+     ]
+    },
+    {
+     "q": "A flow of value 7 and a cut of capacity 7 together prove:",
+     "options": [
+      "capacities are integral",
+      "the cut is not minimum",
+      "the flow is maximum",
+      "the network is bipartite"
+     ],
+     "answer": 2,
+     "explanation": "Flow value never exceeds cut capacity, so equality certifies both optimal.",
+     "sourceRefs": [
+      {
+       "synthesis": "Original item on the flow material proved in this unit; no source in the vetted pool covers flows."
+      }
+     ]
+    },
+    {
+     "q": "In a $5$-cycle $C_5$, maximum matching and minimum vertex cover sizes are:",
+     "options": [
+      "$2$ and $2$",
+      "$2$ and $4$",
+      "$2$ and $3$",
+      "$3$ and $3$"
+     ],
+     "answer": 2,
+     "explanation": "A matching uses distinct vertices, so at most $\\lfloor5/2\\rfloor=2$ edges, and $2$ is attainable. Two vertices cover at most $4$ of the $5$ edges, so a cover needs at least $3$ vertices, and $3$ suffice. The gap shows Koenig equality is special to bipartite graphs, and $C_5$ is not bipartite.",
+     "sourceRefs": [
+      {
+       "synthesis": "Original instance: the odd cycle $C_5$ as a non-bipartite gap example for Koenig's theorem."
+      }
+     ]
+    },
+    {
+     "q": "Cut capacity counts edges directed:",
+     "options": [
+      "from source side to sink side",
+      "from sink side to source side",
+      "both ways across the cut",
+      "inside the source side"
+     ],
+     "answer": 0,
+     "explanation": "Only source-side to sink-side edges contribute to cut capacity.",
+     "sourceRefs": [
+      {
+       "synthesis": "Original item on the flow material proved in this unit; no source in the vetted pool covers flows."
+      }
+     ]
+    },
+    {
+     "q": "Integer capacities in a flow network guarantee:",
+     "options": [
+      "a unique maximum flow",
+      "an integer-valued maximum flow",
+      "all cuts have equal capacity",
+      "flow equals matching size"
+     ],
+     "answer": 1,
+     "explanation": "Augmenting by integer amounts preserves integrality, giving an integer maximum flow.",
+     "sourceRefs": [
+      {
+       "synthesis": "Original item on the flow material proved in this unit; no source in the vetted pool covers flows."
+      }
+     ]
+    }
+   ],
+   "practice": [
+    {
+     "kind": "computation",
+     "prompt": "Workers 1,2,3,4 can do jobs: 1:{a,b}, 2:{a}, 3:{b,c}, 4:{c,d}. Find a matching saturating all workers, or prove none exists.",
+     "rubric": [
+      "Exhibits four disjoint acceptable assignments",
+      "Checks each worker and job used once",
+      "Concludes a saturating matching exists"
+     ],
+     "solution": "Assign $2\\to a$, $1\\to b$, $3\\to c$, $4\\to d$. Each assignment is acceptable, workers are distinct, and jobs are distinct, so this is a matching saturating all four workers. Hall's condition holds, as the matching itself certifies.",
+     "sourceRefs": [
+      {
+       "source": "levin-discrete-mathematics",
+       "locator": "ch. 4, §4.6, Matching in Bipartite Graphs"
+      }
+     ]
+    },
+    {
+     "kind": "computation",
+     "prompt": "Network capacities: s-a 6, s-b 4, a-b 3, a-t 4, b-t 4 (all directed left to right). Find a maximum flow and a minimum cut certifying it. (The minimum cut is not {s}.)",
+     "rubric": [
+      "Exhibits a feasible flow with value 8",
+      "Cut {s,a,b} has capacity 8, while {s} has capacity 10",
+      "Equality certifies optimality by max-flow min-cut"
+     ],
+     "solution": "Send $5$ units $s\\to a$: $4$ continue $a\\to t$ and $1$ goes $a\\to b$. Send $3$ units $s\\to b$; then $b$ forwards $3+1=4$ units $b\\to t$. The flow value is $4+4=8$. The cut $\\{s,a,b\\}$ versus $\\{t\\}$ has capacity $4+4=8$, so by max-flow min-cut the flow is maximum and the cut minimum. By contrast the cut $\\{s\\}$ has capacity $6+4=10$, so the bottleneck here is at the sink side, not the source side.",
+     "sourceRefs": [
+      {
+       "synthesis": "Original item on the flow material proved in this unit; no source in the vetted pool covers flows."
+      }
+     ]
+    },
+    {
+     "kind": "proof",
+     "prompt": "Prove that in any graph, the size of a maximum matching is at most the size of a minimum vertex cover, and give a non-bipartite example where the inequality is strict.",
+     "rubric": [
+      "Each matching edge needs a distinct cover vertex",
+      "Concludes matching size at most cover size",
+      "Triangle: matching 1, cover 2, strict"
+     ],
+     "solution": "Let $M$ be a matching and $C$ a vertex cover. Each edge of $M$ contains a vertex of $C$, and distinct edges of $M$ are disjoint, so they require distinct vertices of $C$; hence $|M| \\le |C|$. In a triangle, a maximum matching has size $1$ while a minimum vertex cover has size $2$, so the inequality can be strict without bipartiteness.",
+     "sourceRefs": [
+      {
+       "synthesis": "Original proof of the matching-cover inequality, with the triangle as the strict example."
+      }
+     ]
+    }
+   ],
+   "codeNote": "Python exercise: implement augmenting-path matching for bipartite graphs and verify Hall obstructions on small examples by brute force over subsets.",
+   "lecture": {
+    "shortOutline": [
+     "Matchings and covers",
+     "Augmenting paths and Berge",
+     "Hall's theorem",
+     "Koenig's theorem",
+     "Flow networks",
+     "Max-flow min-cut",
+     "Matching as flow"
+    ],
+    "deepOutline": [
+     "Assignment problems as graphs",
+     "Matchings and saturation",
+     "Alternating paths",
+     "Augmentation grows matchings",
+     "Berge's characterization",
+     "Hall's condition and bottlenecks",
+     "Proof of Hall by induction",
+     "Koenig and the triangle warning",
+     "Capacities, flows, conservation",
+     "Cuts and the easy inequality",
+     "Residual graphs and augmentation",
+     "Integrality of maximum flows",
+     "Bipartite matching as flow"
+    ]
+   }
+  }
+ ]
+}

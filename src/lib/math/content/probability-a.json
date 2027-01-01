@@ -1,0 +1,3381 @@
+{
+ "section": {
+  "id": "probability",
+  "number": 12,
+  "title": "Probability",
+  "tagline": "Randomness made precise: distributions, limits, dependence, and processes in time.",
+  "overview": "This section builds probability from sample spaces and conditioning through distributions and expectation to the limit theorems that govern large samples. It then turns to dependent and time-evolving randomness with Markov chains, Poisson processes, and martingales, closing with the measure-theoretic foundation beneath it all.",
+  "normalWeeks": 7,
+  "acceleratedWeeks": 4
+ },
+ "sources": [
+  {
+   "id": "grinstead-snell",
+   "title": "Introduction to Probability (2nd edition, open version)",
+   "author": "Charles M. Grinstead and J. Laurie Snell",
+   "kind": "open-textbook",
+   "publisher": "American Mathematical Society (open edition)"
+  },
+  {
+   "id": "ross-first-course",
+   "title": "A First Course in Probability (10th edition)",
+   "author": "Sheldon Ross",
+   "kind": "textbook",
+   "publisher": "Pearson"
+  },
+  {
+   "id": "durrett-probability",
+   "title": "Probability: Theory and Examples (5th edition)",
+   "author": "Rick Durrett",
+   "kind": "textbook",
+   "publisher": "Cambridge University Press"
+  },
+  {
+   "id": "mit-18600",
+   "title": "MIT 18.600 Probability and Random Variables (Fall 2019)",
+   "author": "Massachusetts Institute of Technology",
+   "kind": "university-course",
+   "publisher": "MIT OpenCourseWare"
+  }
+ ],
+ "units": [
+  {
+   "id": "sample-spaces-and-axioms",
+   "title": "Sample spaces & axioms",
+   "minutes": 150,
+   "accelerated": true,
+   "prereqs": [
+    "counting-principles"
+   ],
+   "entry": "Probability begins by naming every outcome that could happen, then assigning numbers to collections of outcomes in a way that cannot contradict itself. A coin toss, a medical test, and the lifetime of a machine look different, yet each can be described by a set of possible outcomes and rules for measuring how likely parts of that set are. Those rules let us compute chances of complicated events from simpler ones, compare risks honestly, and spot when an intuitive answer double-counts outcomes. Rolling two dice is a useful first model: the outcomes are ordered pairs, and careful counting turns questions about sums into exact fractions.",
+   "objectives": [
+    "Construct a sample space and event algebra for a described experiment",
+    "Apply the probability axioms to derive complement, monotonicity, and union formulas",
+    "Compute probabilities in finite equally likely models by counting",
+    "Use inclusion-exclusion and the union bound correctly"
+   ],
+   "blocks": [
+    {
+     "type": "heading",
+     "text": "Outcomes before numbers"
+    },
+    {
+     "type": "para",
+     "text": "A probability model starts with an experiment whose result is not known in advance. The sample space $\\Omega$ lists the possible outcomes $\\omega$. An event is a set of outcomes, such as the event that two dice sum to seven. Choosing $\\Omega$ well is modeling, not bookkeeping: ordered pairs $(1,6)$ and $(6,1)$ are different outcomes for two dice, and that distinction is what makes counting work.",
+     "sourceRefs": [
+      {
+       "source": "ross-first-course",
+       "locator": "ch. 2, §2.2"
+      },
+      {
+       "source": "mit-18600",
+       "locator": "Fall 2019 Lectures 3-4 (sample spaces; axioms of probability)"
+      }
+     ]
+    },
+    {
+     "type": "definition",
+     "title": "Sample space, event, probability space",
+     "text": "A sample space $\\Omega$ is the set of all possible outcomes of an experiment. Events form a collection $\\mathcal{F}$ of subsets of $\\Omega$ containing $\\Omega$ and closed under complements and countable unions (a sigma-algebra). A probability measure $P$ assigns a number $P(A)$ to each event $A\\in\\mathcal{F}$. The triple $(\\Omega,\\mathcal{F},P)$ is a probability space. In finite models $\\mathcal{F}$ is usually all subsets of $\\Omega$.",
+     "sourceRefs": [
+      {
+       "source": "ross-first-course",
+       "locator": "ch. 2, §2.3"
+      }
+     ]
+    },
+    {
+     "type": "definition",
+     "title": "Kolmogorov axioms",
+     "text": "A probability measure satisfies: (i) $P(A)\\ge 0$ for every event $A$; (ii) $P(\\Omega)=1$; (iii) if $A_1,A_2,\\ldots$ are pairwise disjoint events, then $P(\\bigcup_i A_i)=\\sum_i P(A_i)$. Axiom (iii) is countable additivity.",
+     "sourceRefs": [
+      {
+       "source": "ross-first-course",
+       "locator": "ch. 2, §2.3"
+      },
+      {
+       "source": "mit-18600",
+       "locator": "Fall 2019 Lecture 4 (axioms of probability)"
+      }
+     ]
+    },
+    {
+     "type": "theorem",
+     "title": "Basic consequences of the axioms",
+     "text": "For events $A$ and $B$: $P(\\emptyset)=0$; $P(A^c)=1-P(A)$; if $A\\subseteq B$ then $P(A)\\le P(B)$ and $P(B\\setminus A)=P(B)-P(A)$; and $P(A\\cup B)=P(A)+P(B)-P(A\\cap B)$.",
+     "proof": "Apply axiom (iii) to the disjoint sequence $\\Omega,\\emptyset,\\emptyset,\\ldots$, whose union is $\\Omega$: $1=P(\\Omega)=P(\\Omega)+P(\\emptyset)+P(\\emptyset)+\\cdots$, forcing $P(\\emptyset)=0$. Padding finite disjoint unions with empty sets then gives finite additivity from (iii). Since $A$ and $A^c$ are disjoint with union $\\Omega$, $P(A)+P(A^c)=1$. If $A\\subseteq B$, write $B=A\\cup(B\\setminus A)$ disjointly, so $P(B)=P(A)+P(B\\setminus A)\\ge P(A)$. Finally $A\\cup B=A\\cup(B\\setminus A)$ disjointly and $P(B\\setminus A)=P(B)-P(A\\cap B)$, giving inclusion-exclusion for two events.",
+     "sourceRefs": [
+      {
+       "source": "ross-first-course",
+       "locator": "ch. 2, §2.4"
+      },
+      {
+       "source": "grinstead-snell",
+       "locator": "ch. 1, §1.2"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "title": "Two dice sum to seven",
+     "text": "Take $\\Omega=\\{(i,j):1\\le i,j\\le 6\\}$ with all $36$ ordered pairs equally likely, so each has probability $1/36$. The event of sum seven is $\\{(1,6),(2,5),(3,4),(4,3),(5,2),(6,1)\\}$, with $6$ outcomes. Hence $P(\\text{sum }7)=6/36=1/6\\approx0.1667$. The same counting gives $P(\\text{sum }2)=1/36$, so sums are not equally likely even though pairs are.",
+     "sourceRefs": [
+      {
+       "source": "grinstead-snell",
+       "locator": "ch. 1, §1.1"
+      },
+      {
+       "source": "ross-first-course",
+       "locator": "ch. 2, §2.5"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "title": "Ace or heart",
+     "text": "Draw one card uniformly from a standard deck. Let $A$ be ace and $H$ be heart. Then $|A|=4$, $|H|=13$, and $|A\\cap H|=1$ (the ace of hearts). Inclusion-exclusion gives $P(A\\cup H)=(4+13-1)/52=16/52=4/13\\approx0.3077$. Adding $4/52+13/52$ without subtracting would count the ace of hearts twice.",
+     "sourceRefs": [
+      {
+       "source": "ross-first-course",
+       "locator": "ch. 2, §2.4"
+      },
+      {
+       "source": "grinstead-snell",
+       "locator": "ch. 1, §1.2"
+      }
+     ]
+    },
+    {
+     "type": "theorem",
+     "title": "Union bound and inclusion-exclusion",
+     "text": "For any events $A_1,\\ldots,A_n$, $P(\\bigcup_{i=1}^n A_i)\\le\\sum_{i=1}^n P(A_i)$. More exactly, $P(\\bigcup_i A_i)=\\sum_i P(A_i)-\\sum_{i<j}P(A_i\\cap A_j)+\\sum_{i<j<k}P(A_i\\cap A_j\\cap A_k)-\\cdots+(-1)^{n+1}P(A_1\\cap\\cdots\\cap A_n)$.",
+     "proof": "The union bound follows by induction from $P(A\\cup B)\\le P(A)+P(B)$, or by replacing each $A_i$ with the disjoint piece $A_i\\setminus\\bigcup_{j<i}A_j$, whose probability is at most $P(A_i)$. Inclusion-exclusion is proved by induction on $n$ using the two-event formula, or by checking that an outcome in exactly $m\\ge1$ of the events is counted $\\sum_{k=1}^m(-1)^{k+1}\\binom{m}{k}=1$ times.",
+     "sourceRefs": [
+      {
+       "source": "ross-first-course",
+       "locator": "ch. 2, §2.4"
+      },
+      {
+       "source": "mit-18600",
+       "locator": "Fall 2019 Lectures 1-2 (counting) and 4 (axioms of probability)"
+      }
+     ]
+    },
+    {
+     "type": "counterexample",
+     "title": "Equally likely cannot be assumed on infinite sets",
+     "text": "There is no probability measure on the positive integers assigning the same probability $c$ to every singleton $\\{n\\}$. If $c>0$, countable additivity gives $P(\\mathbb{N})=\\sum_n c=\\infty$, contradicting $P(\\mathbb{N})=1$; if $c=0$, the sum is $0$, also a contradiction. Uniform choice from an infinite list needs a different structure, such as a density or a limit of finite models.",
+     "sourceRefs": [
+      {
+       "source": "ross-first-course",
+       "locator": "ch. 2, §2.3"
+      },
+      {
+       "synthesis": "standard consequence of countable additivity, derived here"
+      }
+     ]
+    },
+    {
+     "type": "warning",
+     "title": "Common error",
+     "text": "Do not assign equal probabilities to descriptions merely because they are listed side by side. Sums of two dice, numbers of heads in several tosses, and waiting times are aggregates of unequal numbers of equally likely outcomes. First refine to a sample space where symmetry justifies equal weights, or assign weights from a stated model."
+    },
+    {
+     "type": "diagram",
+     "kind": "table",
+     "caption": "Number of ordered pairs for each sum of two fair dice; dividing by 36 gives the probability.",
+     "data": {
+      "headers": [
+       "Sum",
+       "2",
+       "3",
+       "4",
+       "5",
+       "6",
+       "7",
+       "8",
+       "9",
+       "10",
+       "11",
+       "12"
+      ],
+      "rows": [
+       [
+        "Pairs",
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        5,
+        4,
+        3,
+        2,
+        1
+       ]
+      ]
+     }
+    },
+    {
+     "type": "code",
+     "language": "python",
+     "code": "import random\nrandom.seed(7)\nn=200000\nhits=sum(random.randint(1,6)+random.randint(1,6)==7 for _ in range(n))\nprint(hits/n)  # near 1/6 = 0.1667",
+     "caption": "Simulating two dice estimates P(sum 7); the printed value should be close to 0.1667."
+    },
+    {
+     "type": "para",
+     "text": "Countable additivity also gives continuity: if $A_n$ increases to $A$, then $P(A_n)\\to P(A)$, and if $A_n$ decreases to $A$, then $P(A_n)\\to P(A)$. These limits justify passing from finite approximations to infinite-horizon events such as ever hitting a state or eventually succeeding.",
+     "sourceRefs": [
+      {
+       "source": "ross-first-course",
+       "locator": "ch. 2, §2.6"
+      },
+      {
+       "source": "mit-18600",
+       "locator": "Fall 2019 Lecture 4 (axioms of probability)"
+      }
+     ]
+    }
+   ],
+   "cards": [
+    {
+     "front": "What are the three parts of a probability space?",
+     "back": "$(\\Omega,\\mathcal{F},P)$: sample space, event sigma-algebra, and probability measure.",
+     "sourceRefs": [
+      {
+       "source": "ross-first-course",
+       "locator": "ch. 2, §2.3"
+      }
+     ]
+    },
+    {
+     "front": "State the three probability axioms.",
+     "back": "Nonnegativity, $P(\\Omega)=1$, and countable additivity over pairwise disjoint events.",
+     "sourceRefs": [
+      {
+       "source": "ross-first-course",
+       "locator": "ch. 2, §2.3"
+      }
+     ]
+    },
+    {
+     "front": "Why is $P(A^c)=1-P(A)$?",
+     "back": "$A$ and $A^c$ are disjoint and their union is $\\Omega$, so their probabilities sum to $1$.",
+     "sourceRefs": [
+      {
+       "source": "ross-first-course",
+       "locator": "ch. 2, §2.4"
+      }
+     ]
+    },
+    {
+     "front": "When is counting outcomes divided by total outcomes valid?",
+     "back": "When the sample space is finite and symmetry or the model makes every outcome equally likely.",
+     "sourceRefs": [
+      {
+       "source": "grinstead-snell",
+       "locator": "ch. 1, §1.1"
+      }
+     ]
+    },
+    {
+     "front": "State $P(A\\cup B)$ in terms of $P(A)$, $P(B)$, and overlap.",
+     "back": "$P(A\\cup B)=P(A)+P(B)-P(A\\cap B)$.",
+     "sourceRefs": [
+      {
+       "source": "ross-first-course",
+       "locator": "ch. 2, §2.4"
+      }
+     ]
+    },
+    {
+     "front": "What does the union bound say?",
+     "back": "$P(\\bigcup_i A_i)\\le\\sum_i P(A_i)$; it is an upper bound, exact only with essentially no overlap.",
+     "sourceRefs": [
+      {
+       "source": "mit-18600",
+       "locator": "Fall 2019 Lectures 1-2 (counting) and 4 (axioms of probability)"
+      }
+     ]
+    },
+    {
+     "front": "Can every positive integer be equally likely?",
+     "back": "No. A common singleton probability $c$ gives total $0$ if $c=0$ and infinity if $c>0$, never $1$.",
+     "sourceRefs": [
+      {
+       "source": "ross-first-course",
+       "locator": "ch. 2, §2.3"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Two fair dice are rolled. What is the probability the sum is 7?",
+     "options": [
+      "$1/12$",
+      "$1/7$",
+      "$1/6$",
+      "$7/36$"
+     ],
+     "answer": 2,
+     "explanation": "Six of the $36$ ordered pairs sum to $7$, and $6/36=1/6$.",
+     "sourceRefs": [
+      {
+       "source": "grinstead-snell",
+       "locator": "ch. 1, §1.1"
+      }
+     ]
+    },
+    {
+     "q": "If $P(A)=0.3$ and $P(B)=0.5$ and $P(A\\cap B)=0.2$, what is $P(A\\cup B)$?",
+     "options": [
+      "0.4",
+      "0.6",
+      "1.0",
+      "0.8"
+     ],
+     "answer": 1,
+     "explanation": "$0.3+0.5-0.2=0.6$ by inclusion-exclusion.",
+     "sourceRefs": [
+      {
+       "source": "ross-first-course",
+       "locator": "ch. 2, §2.4"
+      }
+     ]
+    },
+    {
+     "q": "Which statement follows directly from $A\\subseteq B$?",
+     "options": [
+      "$P(A\\cap B)=0$ always",
+      "$P(A)=P(B)$ always",
+      "$P(A)\\le P(B)$ always",
+      "$P(A)\\ge P(B)$ always"
+     ],
+     "answer": 2,
+     "explanation": "Monotonicity: $B$ is $A$ plus a disjoint remainder of nonnegative probability.",
+     "sourceRefs": [
+      {
+       "source": "ross-first-course",
+       "locator": "ch. 2, §2.4"
+      }
+     ]
+    },
+    {
+     "q": "A card is drawn uniformly. What is the probability it is an ace or a heart?",
+     "options": [
+      "$4/13$",
+      "$1/4$",
+      "$1/13$",
+      "$17/52$"
+     ],
+     "answer": 0,
+     "explanation": "$(4+13-1)/52=16/52=4/13$, subtracting the ace of hearts once.",
+     "sourceRefs": [
+      {
+       "source": "grinstead-snell",
+       "locator": "ch. 1, §1.2"
+      }
+     ]
+    },
+    {
+     "q": "Which collection must an event sigma-algebra be closed under?",
+     "options": [
+      "Only finite intersections of events",
+      "Subsets of every single event",
+      "Complements of the empty set only",
+      "Complements and countable unions"
+     ],
+     "answer": 3,
+     "explanation": "Closure under complements and countable unions is part of the definition; intersections then follow by De Morgan.",
+     "sourceRefs": [
+      {
+       "source": "ross-first-course",
+       "locator": "ch. 2, §2.3"
+      }
+     ]
+    },
+    {
+     "q": "If events $A_1,\\ldots,A_n$ are pairwise disjoint, $P(\\bigcup_i A_i)$ equals what?",
+     "options": [
+      "$\\max_i P(A_i)$",
+      "$\\prod_i P(A_i)$",
+      "$1-\\sum_i P(A_i)$",
+      "$\\sum_i P(A_i)$"
+     ],
+     "answer": 3,
+     "explanation": "This is finite additivity, a special case of countable additivity.",
+     "sourceRefs": [
+      {
+       "source": "grinstead-snell",
+       "locator": "ch. 1, §1.2"
+      }
+     ]
+    },
+    {
+     "q": "Why are dice sums 2 through 12 not equally likely?",
+     "options": [
+      "Different sums contain different pair counts",
+      "Some sums cannot occur on fair dice",
+      "Ordered pairs have unequal probabilities",
+      "The dice are not independent of each other"
+     ],
+     "answer": 0,
+     "explanation": "Sum 7 contains six ordered pairs while sum 2 contains one, although pairs are equally likely.",
+     "sourceRefs": [
+      {
+       "source": "mit-18600",
+       "locator": "Fall 2019 Lecture 5 (probability and equal likelihood)"
+      }
+     ]
+    }
+   ],
+   "practice": [
+    {
+     "kind": "computation",
+     "prompt": "Three fair coins are tossed. Compute $P(\\text{at least two heads})$ and $P(\\text{exactly two heads})$, listing the sample space reasoning explicitly.",
+     "rubric": [
+      "Uses 8 equally likely ordered outcomes",
+      "Counts 4 outcomes with at least two heads",
+      "Counts 3 outcomes with exactly two heads",
+      "Gives probabilities 1/2 and 3/8"
+     ],
+     "solution": "There are $2^3=8$ equally likely sequences. At least two heads: $HHH,HHT,HTH,THH$, so probability $4/8=1/2$. Exactly two heads: $HHT,HTH,THH$, so probability $3/8$.",
+     "sourceRefs": [
+      {
+       "source": "grinstead-snell",
+       "locator": "ch. 1, §1.1"
+      }
+     ]
+    },
+    {
+     "kind": "proof",
+     "prompt": "Prove from the axioms that if $A_n$ is an increasing sequence of events with union $A$, then $P(A_n)\\to P(A)$.",
+     "rubric": [
+      "Writes A as disjoint union of increments",
+      "Applies countable additivity",
+      "Identifies partial sums with P(A_n)",
+      "Takes the limit of the series"
+     ],
+     "solution": "Let $B_1=A_1$ and $B_n=A_n\\setminus A_{n-1}$ for $n\\ge2$. The $B_n$ are disjoint and $\\bigcup_n B_n=A$. By countable additivity $P(A)=\\sum_{n=1}^{\\infty}P(B_n)$. The partial sum through $N$ equals $P(A_N)$ by finite additivity, so $P(A_N)\\to P(A)$ as $N\\to\\infty$.",
+     "sourceRefs": [
+      {
+       "source": "ross-first-course",
+       "locator": "ch. 2, §2.6"
+      }
+     ]
+    },
+    {
+     "kind": "code",
+     "prompt": "Write Python to enumerate all ordered outcomes of two dice and print the exact probability distribution of the sum as fractions.",
+     "rubric": [
+      "Enumerates 36 ordered pairs",
+      "Counts each sum correctly",
+      "Prints fractions with denominator dividing 36",
+      "Probabilities sum to 1"
+     ],
+     "solution": "```python\nfrom collections import Counter\nfrom fractions import Fraction\ncounts = Counter(i + j for i in range(1, 7) for j in range(1, 7))\ntotal = Fraction(0)\nfor s in range(2, 13):\n    p = Fraction(counts[s], 36)\n    total += p\n    print(s, counts[s], p)\nprint('total', total)\n```\nOutput: counts $1,2,3,4,5,6,5,4,3,2,1$ for sums $2$ to $12$, fractions $1/36,1/18,1/12,1/9,5/36,1/6,5/36,1/9,1/12,1/18,1/36$, and total $1$.",
+     "sourceRefs": [
+      {
+       "synthesis": "original coding exercise applying finite equally likely models"
+      }
+     ]
+    }
+   ],
+   "codeNote": "Python enumeration and simulation check counting models; exact fractions come from enumeration, simulation only estimates.",
+   "lecture": {
+    "shortOutline": [
+     "Why outcomes come first",
+     "Sample spaces and events",
+     "The three axioms",
+     "Complements and monotonicity",
+     "Inclusion-exclusion",
+     "Equally likely counting",
+     "Two dice and a deck of cards",
+     "Warnings about false symmetry"
+    ],
+    "deepOutline": [
+     "Experiments and models",
+     "Ordered versus unordered outcomes",
+     "Sigma-algebras in finite models",
+     "Kolmogorov axioms",
+     "Deriving basic rules",
+     "Inclusion-exclusion in general",
+     "The union bound",
+     "Continuity of probability",
+     "Infinite sample spaces",
+     "No uniform law on the integers",
+     "Simulation versus exact counting",
+     "Modeling checklist"
+    ]
+   }
+  },
+  {
+   "id": "conditional-probability-and-bayes",
+   "title": "Conditional probability & Bayes",
+   "minutes": 165,
+   "accelerated": true,
+   "prereqs": [
+    "sample-spaces-and-axioms"
+   ],
+   "entry": "New information changes probabilities, and conditional probability is the disciplined way to update them. If a test comes back positive, the relevant question is not how accurate the test sounds in isolation, but how common the condition was before testing and how often positives arise for other reasons. The same idea explains why a second card drawn from a deck depends on the first, why weather forecasts revise as data arrive, and why rare-event alarms are often false. Bayes rule reverses a conditional probability, turning the chance of evidence given a cause into the chance of that cause given the evidence we actually saw.",
+   "objectives": [
+    "Compute conditional probabilities by restricting the sample space",
+    "Apply the multiplication rule and law of total probability",
+    "Use Bayes rule with explicit priors and likelihoods",
+    "Recognize base-rate and conditioning errors"
+   ],
+   "blocks": [
+    {
+     "type": "heading",
+     "text": "Updating with information"
+    },
+    {
+     "type": "para",
+     "text": "Conditioning on $B$ means discarding outcomes outside $B$ and rescaling the remaining probabilities so they again sum to one. This is why conditional probabilities can be much larger or smaller than unconditional ones: the reference population has changed.",
+     "sourceRefs": [
+      {
+       "source": "ross-first-course",
+       "locator": "ch. 3, §3.2"
+      },
+      {
+       "source": "mit-18600",
+       "locator": "Fall 2019 Lecture 6 (conditional probabilities)"
+      }
+     ]
+    },
+    {
+     "type": "definition",
+     "title": "Conditional probability",
+     "text": "For events $A$ and $B$ with $P(B)>0$, the conditional probability of $A$ given $B$ is $P(A\\mid B)=P(A\\cap B)/P(B)$. For fixed $B$, $P(\\cdot\\mid B)$ is itself a probability measure.",
+     "sourceRefs": [
+      {
+       "source": "ross-first-course",
+       "locator": "ch. 3, §3.2"
+      },
+      {
+       "source": "grinstead-snell",
+       "locator": "ch. 4, §4.1"
+      }
+     ]
+    },
+    {
+     "type": "theorem",
+     "title": "Multiplication rule and law of total probability",
+     "text": "$P(A\\cap B)=P(B)P(A\\mid B)=P(A)P(B\\mid A)$ when the conditioning events have positive probability. If $B_1,\\ldots,B_n$ partition $\\Omega$ into events of positive probability, then $P(A)=\\sum_i P(B_i)P(A\\mid B_i)$.",
+     "proof": "The first identity rearranges the definition. For the second, $A$ is the disjoint union of $A\\cap B_i$, so $P(A)=\\sum_i P(A\\cap B_i)=\\sum_i P(B_i)P(A\\mid B_i)$.",
+     "sourceRefs": [
+      {
+       "source": "ross-first-course",
+       "locator": "ch. 3, §3.3"
+      },
+      {
+       "source": "grinstead-snell",
+       "locator": "ch. 4, §4.1"
+      }
+     ]
+    },
+    {
+     "type": "theorem",
+     "title": "Bayes rule",
+     "text": "If $B_1,\\ldots,B_n$ partition $\\Omega$ into events with $P(B_i)>0$ for each $i$, and $P(A)>0$, then $P(B_j\\mid A)=\\dfrac{P(B_j)P(A\\mid B_j)}{\\sum_i P(B_i)P(A\\mid B_i)}$. The numerator is prior times likelihood; the denominator is the total probability of the evidence.",
+     "proof": "$P(B_j\\mid A)=P(B_j\\cap A)/P(A)=P(B_j)P(A\\mid B_j)/P(A)$, and the law of total probability expands $P(A)$ in the denominator.",
+     "sourceRefs": [
+      {
+       "source": "ross-first-course",
+       "locator": "ch. 3, §3.3"
+      },
+      {
+       "source": "mit-18600",
+       "locator": "Fall 2019 Lecture 7 (Bayes' formula and independent events)"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "title": "A positive test for a rare condition",
+     "text": "Suppose prevalence is $P(D)=0.01$, sensitivity is $P(+\\mid D)=0.99$, and the false-positive rate is $P(+\\mid D^c)=0.05$. Then $P(+)=0.01(0.99)+0.99(0.05)=0.0099+0.0495=0.0594$. Bayes rule gives $P(D\\mid +)=0.0099/0.0594=1/6\\approx0.1667$. Most positives are false positives because the condition is rare, even though the test detects almost all true cases.",
+     "sourceRefs": [
+      {
+       "source": "ross-first-course",
+       "locator": "ch. 3, §3.3"
+      },
+      {
+       "source": "grinstead-snell",
+       "locator": "ch. 4, §4.1"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "title": "Dice given an even sum",
+     "text": "Roll two fair dice and learn the sum is even. There are $18$ ordered pairs with even sum: $9$ with both dice odd and $9$ with both even. Therefore $P(\\text{both odd}\\mid\\text{sum even})=9/18=1/2$. Conditioning restricted attention to the even-sum pairs and rescaled.",
+     "sourceRefs": [
+      {
+       "source": "grinstead-snell",
+       "locator": "ch. 4, §4.1"
+      },
+      {
+       "synthesis": "original worked example"
+      }
+     ]
+    },
+    {
+     "type": "definition",
+     "title": "Independence of events",
+     "text": "Events $A$ and $B$ are independent if $P(A\\cap B)=P(A)P(B)$. When $P(B)>0$ this is equivalent to $P(A\\mid B)=P(A)$: learning $B$ does not change the probability of $A$. A collection of events is mutually independent if every subcollection satisfies the product formula for its intersection.",
+     "sourceRefs": [
+      {
+       "source": "ross-first-course",
+       "locator": "ch. 3, §3.4"
+      },
+      {
+       "source": "mit-18600",
+       "locator": "Fall 2019 Lecture 7 (Bayes' formula and independent events)"
+      }
+     ]
+    },
+    {
+     "type": "counterexample",
+     "title": "Pairwise independence is not mutual independence",
+     "text": "Toss two fair coins. Let $A$ be first coin heads, $B$ second coin heads, and $C$ the coins agree. Each pair is independent: for instance $P(A\\cap C)=P(HH)=1/4=(1/2)(1/2)$. But $P(A\\cap B\\cap C)=P(HH)=1/4\\ne(1/2)^3=1/8$, so the three are not mutually independent. Checking pairs alone is insufficient.",
+     "sourceRefs": [
+      {
+       "source": "ross-first-course",
+       "locator": "ch. 3, §3.4"
+      },
+      {
+       "source": "grinstead-snell",
+       "locator": "ch. 4, §4.1"
+      }
+     ]
+    },
+    {
+     "type": "warning",
+     "title": "Common error",
+     "text": "Never confuse $P(+\\mid D)$ with $P(D\\mid +)$. The first is a property of the test among people with the condition; the second depends also on prevalence. This transposed-conditional error is the base-rate fallacy in medical, legal, and security settings."
+    },
+    {
+     "type": "diagram",
+     "kind": "tree",
+     "caption": "Tree for the testing example: prior branches first, then test result, with joint probabilities at the leaves.",
+     "data": {
+      "root": "Person",
+      "children": [
+       {
+        "label": "D (0.01)",
+        "children": [
+         {
+          "label": "+ joint 0.0099"
+         },
+         {
+          "label": "- joint 0.0001"
+         }
+        ]
+       },
+       {
+        "label": "No D (0.99)",
+        "children": [
+         {
+          "label": "+ joint 0.0495"
+         },
+         {
+          "label": "- joint 0.9405"
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "type": "code",
+     "language": "python",
+     "code": "prior, sens, fpr = 0.01, 0.99, 0.05\nposterior = prior*sens/(prior*sens+(1-prior)*fpr)\nprint(posterior)  # 0.166666...",
+     "caption": "Bayes update for the testing example; the posterior is 1/6."
+    },
+    {
+     "type": "para",
+     "text": "Odds form is often clearer: posterior odds equal prior odds times the likelihood ratio $P(A\\mid B)/P(A\\mid B^c)$. Evidence with likelihood ratio near one barely moves belief, however dramatic it sounds; evidence many times more likely under one hypothesis than another moves it a lot.",
+     "sourceRefs": [
+      {
+       "source": "mit-18600",
+       "locator": "Fall 2019 Lecture 7 (Bayes' formula and independent events)"
+      },
+      {
+       "synthesis": "odds form derived from Bayes rule"
+      }
+     ]
+    }
+   ],
+   "cards": [
+    {
+     "front": "Define $P(A\\mid B)$ and its requirement.",
+     "back": "$P(A\\mid B)=P(A\\cap B)/P(B)$, requiring $P(B)>0$.",
+     "sourceRefs": [
+      {
+       "source": "ross-first-course",
+       "locator": "ch. 3, §3.2"
+      }
+     ]
+    },
+    {
+     "front": "State the law of total probability.",
+     "back": "If $B_i$ partition the sample space, $P(A)=\\sum_i P(B_i)P(A\\mid B_i)$.",
+     "sourceRefs": [
+      {
+       "source": "grinstead-snell",
+       "locator": "ch. 4, §4.1"
+      }
+     ]
+    },
+    {
+     "front": "State Bayes rule in words.",
+     "back": "Posterior is proportional to prior times likelihood, normalized by total probability of the evidence.",
+     "sourceRefs": [
+      {
+       "source": "ross-first-course",
+       "locator": "ch. 3, §3.3"
+      }
+     ]
+    },
+    {
+     "front": "What is the base-rate fallacy?",
+     "back": "Ignoring how rare a condition is when interpreting evidence such as a positive test.",
+     "sourceRefs": [
+      {
+       "source": "mit-18600",
+       "locator": "Fall 2019 Lecture 7 (Bayes' formula and independent events)"
+      }
+     ]
+    },
+    {
+     "front": "Define independence of two events.",
+     "back": "$P(A\\cap B)=P(A)P(B)$, equivalently conditioning on one does not change the other probability.",
+     "sourceRefs": [
+      {
+       "source": "ross-first-course",
+       "locator": "ch. 3, §3.4"
+      }
+     ]
+    },
+    {
+     "front": "Does pairwise independence imply mutual independence?",
+     "back": "No. Two coins with first heads, second heads, and coins agree are pairwise but not mutually independent.",
+     "sourceRefs": [
+      {
+       "source": "grinstead-snell",
+       "locator": "ch. 4, §4.1"
+      }
+     ]
+    },
+    {
+     "front": "What is a likelihood ratio?",
+     "back": "$P(\\text{evidence}\\mid H)/P(\\text{evidence}\\mid H^c)$; posterior odds equal prior odds times this ratio.",
+     "sourceRefs": [
+      {
+       "synthesis": "derived from Bayes rule in odds form"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "If $P(A\\cap B)=0.12$ and $P(B)=0.4$, what is $P(A\\mid B)$?",
+     "options": [
+      "0.048",
+      "0.16",
+      "0.3",
+      "0.52"
+     ],
+     "answer": 2,
+     "explanation": "$0.12/0.4=0.3$ by definition.",
+     "sourceRefs": [
+      {
+       "source": "ross-first-course",
+       "locator": "ch. 3, §3.2"
+      }
+     ]
+    },
+    {
+     "q": "In the testing example with prevalence 0.01, sensitivity 0.99, false-positive rate 0.05, P(disease | positive) is closest to what?",
+     "options": [
+      "0.950",
+      "0.167",
+      "0.500",
+      "0.990"
+     ],
+     "answer": 1,
+     "explanation": "$0.0099/(0.0099+0.0495)=1/6\\approx0.167$.",
+     "sourceRefs": [
+      {
+       "source": "ross-first-course",
+       "locator": "ch. 3, §3.3"
+      }
+     ]
+    },
+    {
+     "q": "Events $A$ and $B$ are independent exactly when which holds?",
+     "options": [
+      "$P(A\\cup B)=P(A)+P(B)$",
+      "$P(A\\mid B)=P(B\\mid A)$ always",
+      "$P(A\\cap B)=P(A)P(B)$",
+      "$P(A\\cap B)=0$ in all cases"
+     ],
+     "answer": 2,
+     "explanation": "The product formula is the definition of independence.",
+     "sourceRefs": [
+      {
+       "source": "grinstead-snell",
+       "locator": "ch. 4, §4.1"
+      }
+     ]
+    },
+    {
+     "q": "A partition B1, B2 has probabilities 0.25 and 0.75, with P(A|B1)=0.8 and P(A|B2)=0.4. What is P(A)?",
+     "options": [
+      "0.30",
+      "0.50",
+      "0.45",
+      "0.60"
+     ],
+     "answer": 1,
+     "explanation": "$0.25(0.8)+0.75(0.4)=0.20+0.30=0.50$.",
+     "sourceRefs": [
+      {
+       "source": "ross-first-course",
+       "locator": "ch. 3, §3.3"
+      }
+     ]
+    },
+    {
+     "q": "A partition $B_1,B_2$ has probabilities $0.25$ and $0.75$, with $P(A\\mid B_1)=0.8$ and $P(A\\mid B_2)=0.4$. What is $P(B_1\\mid A)$?",
+     "options": [
+      "0.40",
+      "0.20",
+      "0.80",
+      "0.25"
+     ],
+     "answer": 0,
+     "explanation": "$P(B_1\\mid A)=0.25(0.8)/0.50=0.40$ by Bayes rule.",
+     "sourceRefs": [
+      {
+       "source": "ross-first-course",
+       "locator": "ch. 3, §3.3"
+      }
+     ]
+    },
+    {
+     "q": "Two fair dice show an even sum. What is the probability both dice are odd?",
+     "options": [
+      "1/2",
+      "1/3",
+      "1/4",
+      "2/3"
+     ],
+     "answer": 0,
+     "explanation": "Nine of the $18$ even-sum ordered pairs have both dice odd.",
+     "sourceRefs": [
+      {
+       "source": "grinstead-snell",
+       "locator": "ch. 4, §4.1"
+      }
+     ]
+    },
+    {
+     "q": "Which error confuses P(positive | disease) with P(disease | positive)?",
+     "options": [
+      "Union bound error",
+      "Inclusion-exclusion error",
+      "Pairwise independence",
+      "Transposed conditional"
+     ],
+     "answer": 3,
+     "explanation": "Reversing the conditioning without Bayes rule and the base rate is the transposed-conditional error.",
+     "sourceRefs": [
+      {
+       "source": "mit-18600",
+       "locator": "Fall 2019 Lecture 7 (Bayes' formula and independent events)"
+      }
+     ]
+    }
+   ],
+   "practice": [
+    {
+     "kind": "computation",
+     "prompt": "Urn I has 3 red and 2 blue balls; urn II has 1 red and 4 blue. An urn is chosen with equal probability, then a ball is drawn. Compute P(red) and P(urn I | red).",
+     "rubric": [
+      "Applies total probability over urns",
+      "Computes P(red)=0.4",
+      "Applies Bayes rule",
+      "Gets P(urn I | red)=0.75"
+     ],
+     "solution": "$P(R)=\\tfrac12\\cdot\\tfrac35+\\tfrac12\\cdot\\tfrac15=0.3+0.1=0.4$. Then $P(I\\mid R)=(0.5\\cdot0.6)/0.4=0.3/0.4=0.75$.",
+     "sourceRefs": [
+      {
+       "source": "ross-first-course",
+       "locator": "ch. 3, §3.3"
+      }
+     ]
+    },
+    {
+     "kind": "proof",
+     "prompt": "Prove that if $P(B)>0$ then $P(\\cdot\\mid B)$ satisfies the probability axioms.",
+     "rubric": [
+      "Checks nonnegativity",
+      "Checks P(Omega | B)=1",
+      "Checks countable additivity",
+      "Uses disjointness preserved under intersection with B"
+     ],
+     "solution": "Nonnegativity is clear since numerator and denominator are nonnegative with positive denominator. $P(\\Omega\\mid B)=P(B)/P(B)=1$. If $A_i$ are disjoint, so are $A_i\\cap B$, hence $P(\\bigcup_i A_i\\mid B)=P(\\bigcup_i(A_i\\cap B))/P(B)=\\sum_i P(A_i\\cap B)/P(B)=\\sum_i P(A_i\\mid B)$.",
+     "sourceRefs": [
+      {
+       "source": "ross-first-course",
+       "locator": "ch. 3, §3.2"
+      }
+     ]
+    },
+    {
+     "kind": "computation",
+     "prompt": "A disease has prevalence $0.001$, sensitivity $0.99$, and false-positive rate $0.01$. Compute the posterior after one positive test, and after two independent positive tests with the same characteristics given disease status.",
+     "rubric": [
+      "Computes first posterior about 0.09",
+      "Uses posterior as new prior or joint likelihoods",
+      "Computes second posterior about 0.91",
+      "States conditional independence assumption"
+     ],
+     "solution": "One positive: $(0.001\\cdot0.99)/(0.001\\cdot0.99+0.999\\cdot0.01)=0.00099/0.01098\\approx0.0902$. Two positives, assuming tests conditionally independent given status: numerator $0.001(0.99)^2=0.0009801$; false term $0.999(0.01)^2=0.0000999$; posterior $0.0009801/0.00108\\approx0.9075$.",
+     "sourceRefs": [
+      {
+       "synthesis": "original computation applying Bayes rule twice"
+      }
+     ]
+    }
+   ],
+   "codeNote": "Python evaluates Bayes updates and sensitivity to the prior; exact fractions should be reported alongside decimals.",
+   "lecture": {
+    "shortOutline": [
+     "Information changes the reference set",
+     "Defining conditional probability",
+     "Multiplication rule",
+     "Partitions and total probability",
+     "Bayes rule",
+     "The rare-condition test",
+     "Independence",
+     "Base-rate warnings"
+    ],
+    "deepOutline": [
+     "Restricting the sample space",
+     "Conditional probability as a measure",
+     "Chain rule for several events",
+     "Law of total probability",
+     "Bayes rule derivation",
+     "Priors, likelihoods, posteriors",
+     "Odds and likelihood ratios",
+     "Sequential updating",
+     "Independence of events",
+     "Pairwise versus mutual independence",
+     "Transposed conditionals",
+     "Worked diagnostic example"
+    ]
+   }
+  },
+  {
+   "id": "discrete-distributions",
+   "title": "Discrete distributions",
+   "minutes": 180,
+   "accelerated": true,
+   "prereqs": [
+    "conditional-probability-and-bayes",
+    "binomial-and-multinomial"
+   ],
+   "entry": "Many random quantities take separated values: the number of heads in ten tosses, the number of calls arriving in an hour, or how many attempts pass before the first success. Discrete distributions are named patterns for such counts, each arising from a recognizable mechanism. Learning them means learning to recognize the mechanism, not memorizing formulas in isolation. Repeated independent trials with the same success chance lead to binomial counts; rare events arriving at a steady rate lead to Poisson counts; waiting for a first success leads to geometric counts. Once the mechanism is identified, probabilities, typical values, and variability follow from a small set of parameters.",
+   "objectives": [
+    "Recognize Bernoulli, binomial, geometric, Poisson, and hypergeometric mechanisms",
+    "Compute probabilities from pmfs and cumulative sums",
+    "State supports, means, and variances of standard discrete laws",
+    "Explain geometric memorylessness and Poisson approximation conditions"
+   ],
+   "blocks": [
+    {
+     "type": "heading",
+     "text": "Counts from mechanisms"
+    },
+    {
+     "type": "definition",
+     "title": "Random variable and pmf",
+     "text": "A random variable $X$ is a function from $\\Omega$ to the real numbers. It is discrete if it takes values in a countable set. Its probability mass function (pmf) is $p_X(x)=P(X=x)$, satisfying $p_X(x)\\ge0$ and $\\sum_x p_X(x)=1$. Probabilities of sets are sums of pmf values over the set.",
+     "sourceRefs": [
+      {
+       "source": "ross-first-course",
+       "locator": "ch. 4, §4.2"
+      },
+      {
+       "source": "grinstead-snell",
+       "locator": "ch. 1, §1.2"
+      }
+     ]
+    },
+    {
+     "type": "definition",
+     "title": "Bernoulli and binomial",
+     "text": "$X\\sim\\mathrm{Bernoulli}(p)$ takes value $1$ with probability $p$ and $0$ with probability $1-p$. If $X$ counts successes in $n$ independent trials each with success probability $p$, then $X\\sim\\mathrm{Binomial}(n,p)$ with $P(X=k)=\\binom{n}{k}p^k(1-p)^{n-k}$ for $k=0,\\ldots,n$. Means and variances, stated here for reference (mean and variance are defined in the expectation unit, where linearity applied to indicator sums yields the binomial mean; the binomial mgf listed in the transform unit yields both moments by differentiation): Bernoulli has mean $p$ and variance $p(1-p)$; Binomial$(n,p)$ has mean $np$ and variance $np(1-p)$.",
+     "sourceRefs": [
+      {
+       "source": "ross-first-course",
+       "locator": "ch. 4, §4.6"
+      },
+      {
+       "source": "grinstead-snell",
+       "locator": "ch. 5, §5.1"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "title": "Binomial probability",
+     "text": "Let $X\\sim\\mathrm{Binomial}(10,0.3)$. Then $P(X=3)=\\binom{10}{3}(0.3)^3(0.7)^7=120(0.027)(0.0823543)\\approx0.2668$. The binomial coefficient counts which three trials succeed; independence supplies the product $(0.3)^3(0.7)^7$ for each such pattern.",
+     "sourceRefs": [
+      {
+       "source": "ross-first-course",
+       "locator": "ch. 4, §4.6"
+      },
+      {
+       "synthesis": "original numeric example, recomputed"
+      }
+     ]
+    },
+    {
+     "type": "definition",
+     "title": "Geometric and negative binomial",
+     "text": "With independent trials of success probability $p$, let $X$ be the trial number of the first success. Then $X$ is geometric with $P(X=k)=(1-p)^{k-1}p$ for $k=1,2,\\ldots$ in the trials convention used here. The trial number of the $r$-th success is negative binomial: $P(X=k)=\\binom{k-1}{r-1}p^r(1-p)^{k-r}$ for $k\\ge r$. The geometric law here has mean $1/p$ and variance $(1-p)/p^2$; the negative binomial (trial of the $r$-th success) has mean $r/p$ and variance $r(1-p)/p^2$.",
+     "sourceRefs": [
+      {
+       "source": "ross-first-course",
+       "locator": "ch. 4, §4.8"
+      },
+      {
+       "source": "grinstead-snell",
+       "locator": "ch. 5, §5.1"
+      }
+     ]
+    },
+    {
+     "type": "theorem",
+     "title": "Geometric memorylessness",
+     "text": "If $X$ is geometric in the trials convention with parameter $p\\in(0,1)$, then for nonnegative integers $m,n$, $P(X>m+n\\mid X>m)=P(X>n)$.",
+     "proof": "$P(X>m)=(1-p)^m$, since the first $m$ trials must fail. Hence $P(X>m+n\\mid X>m)=(1-p)^{m+n}/(1-p)^m=(1-p)^n=P(X>n)$. Past failures do not change the remaining wait.",
+     "sourceRefs": [
+      {
+       "source": "ross-first-course",
+       "locator": "ch. 4, §4.8"
+      },
+      {
+       "source": "mit-18600",
+       "locator": "Fall 2019 Lecture 14 (more discrete random variables)"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "title": "Waiting for a success",
+     "text": "With $p=0.2$, $P(X=3)=(0.8)^2(0.2)=0.128$, while $P(X>3)=(0.8)^3=0.512$. Given three failures already, memorylessness says the chance of needing more than two further trials is $P(X>2)=(0.8)^2=0.64$, the same as at the start.",
+     "sourceRefs": [
+      {
+       "source": "grinstead-snell",
+       "locator": "ch. 5, §5.1"
+      },
+      {
+       "synthesis": "original numeric example, recomputed"
+      }
+     ]
+    },
+    {
+     "type": "definition",
+     "title": "Poisson distribution",
+     "text": "$X\\sim\\mathrm{Poisson}(\\lambda)$, $\\lambda>0$, counts events in a fixed interval or region, where $\\lambda$ is the expected count in that interval or region (an event rate per unit times the interval length or region size), with counts in disjoint regions independent. Its pmf is $P(X=k)=e^{-\\lambda}\\lambda^k/k!$ for $k=0,1,2,\\ldots$.",
+     "sourceRefs": [
+      {
+       "source": "ross-first-course",
+       "locator": "ch. 4, §4.7"
+      },
+      {
+       "source": "grinstead-snell",
+       "locator": "ch. 5, §5.1"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "title": "Poisson count",
+     "text": "If calls arrive as a Poisson count with mean $\\lambda=3$ per hour, $P(X=2)=e^{-3}3^2/2!=4.5e^{-3}\\approx0.2240$, and $P(X=0)=e^{-3}\\approx0.0498$. The parameter $\\lambda$ is both the mean and the variance: $E[X]=\\mathrm{Var}(X)=\\lambda$ (derived via the mgf in the transform unit and tabulated in the expectation unit).",
+     "sourceRefs": [
+      {
+       "source": "ross-first-course",
+       "locator": "ch. 4, §4.7"
+      },
+      {
+       "synthesis": "original numeric example, recomputed"
+      }
+     ]
+    },
+    {
+     "type": "theorem",
+     "title": "Poisson limit of binomial counts",
+     "text": "If $X_n\\sim\\mathrm{Binomial}(n,\\lambda/n)$ with fixed $\\lambda>0$, then for each fixed $k$, $P(X_n=k)\\to e^{-\\lambda}\\lambda^k/k!$ as $n\\to\\infty$.",
+     "proof": "$\\binom{n}{k}(\\lambda/n)^k(1-\\lambda/n)^{n-k}=\\frac{\\lambda^k}{k!}\\cdot\\frac{n(n-1)\\cdots(n-k+1)}{n^k}\\cdot(1-\\lambda/n)^n\\cdot(1-\\lambda/n)^{-k}$. The middle factors tend to $1$, $e^{-\\lambda}$, and $1$ respectively.",
+     "sourceRefs": [
+      {
+       "source": "ross-first-course",
+       "locator": "ch. 4, §4.7"
+      },
+      {
+       "source": "mit-18600",
+       "locator": "Fall 2019 Lecture 12 (Poisson random variables)"
+      }
+     ]
+    },
+    {
+     "type": "definition",
+     "title": "Hypergeometric distribution",
+     "text": "Drawing $n$ items without replacement from a population of $N$ containing $K$ successes gives a hypergeometric count: $P(X=k)=\\binom{K}{k}\\binom{N-K}{n-k}/\\binom{N}{n}$ for feasible $k$. Unlike binomial sampling, draws are dependent because the population composition changes. Its mean is $nK/N$ and its variance is $n(K/N)(1-K/N)(N-n)/(N-1)$, the binomial variance shrunk by the finite-population factor $(N-n)/(N-1)$.",
+     "sourceRefs": [
+      {
+       "source": "ross-first-course",
+       "locator": "ch. 4, §4.8"
+      },
+      {
+       "source": "grinstead-snell",
+       "locator": "ch. 5, §5.1"
+      }
+     ]
+    },
+    {
+     "type": "warning",
+     "title": "Common error",
+     "text": "Check the geometric convention before using a formula. Some sources count failures before the first success, with support $0,1,2,\\ldots$ and mean $(1-p)/p$; this unit counts trials, support $1,2,\\ldots$, mean $1/p$. Also check whether sampling is with replacement (binomial) or without (hypergeometric)."
+    },
+    {
+     "type": "diagram",
+     "kind": "plot",
+     "caption": "Binomial(8, 0.4) pmf values at k = 0 to 8, computed from the pmf formula.",
+     "data": {
+      "points": [
+       [
+        0,
+        0.0168
+       ],
+       [
+        1,
+        0.0896
+       ],
+       [
+        2,
+        0.209
+       ],
+       [
+        3,
+        0.2787
+       ],
+       [
+        4,
+        0.2322
+       ],
+       [
+        5,
+        0.1239
+       ],
+       [
+        6,
+        0.0413
+       ],
+       [
+        7,
+        0.0079
+       ],
+       [
+        8,
+        0.0007
+       ]
+      ],
+      "xMin": 0,
+      "xMax": 8
+     }
+    },
+    {
+     "type": "code",
+     "language": "python",
+     "code": "from math import comb\nfor k in range(9):\n    print(k, round(comb(8,k)*0.4**k*0.6**(8-k),4))",
+     "caption": "Prints the Binomial(8, 0.4) pmf shown in the diagram; values sum to 1 up to rounding."
+    }
+   ],
+   "cards": [
+    {
+     "front": "What must a pmf satisfy?",
+     "back": "$p_X(x)\\ge0$ for all $x$ and $\\sum_x p_X(x)=1$ over the support.",
+     "sourceRefs": [
+      {
+       "source": "ross-first-course",
+       "locator": "ch. 4, §4.2"
+      }
+     ]
+    },
+    {
+     "front": "When is a count binomial?",
+     "back": "Fixed number of independent trials, each success with the same probability $p$.",
+     "sourceRefs": [
+      {
+       "source": "grinstead-snell",
+       "locator": "ch. 5, §5.1"
+      }
+     ]
+    },
+    {
+     "front": "State the Binomial$(n,p)$ pmf.",
+     "back": "$P(X=k)=\\binom{n}{k}p^k(1-p)^{n-k}$ for $k=0,\\ldots,n$.",
+     "sourceRefs": [
+      {
+       "source": "ross-first-course",
+       "locator": "ch. 4, §4.6"
+      }
+     ]
+    },
+    {
+     "front": "What does geometric memorylessness say?",
+     "back": "Given no success yet, the remaining wait has the same distribution as the original wait.",
+     "sourceRefs": [
+      {
+       "source": "ross-first-course",
+       "locator": "ch. 4, §4.8"
+      }
+     ]
+    },
+    {
+     "front": "State the Poisson$(\\lambda)$ pmf.",
+     "back": "$P(X=k)=e^{-\\lambda}\\lambda^k/k!$ for $k=0,1,2,\\ldots$.",
+     "sourceRefs": [
+      {
+       "source": "grinstead-snell",
+       "locator": "ch. 5, §5.1"
+      }
+     ]
+    },
+    {
+     "front": "When does Poisson approximate binomial?",
+     "back": "When $n$ is large, $p$ is small, and $np$ is moderate, with $\\lambda=np$.",
+     "sourceRefs": [
+      {
+       "source": "ross-first-course",
+       "locator": "ch. 4, §4.7"
+      }
+     ]
+    },
+    {
+     "front": "Binomial versus hypergeometric sampling?",
+     "back": "Binomial: independent trials or sampling with replacement. Hypergeometric: sampling without replacement from a finite population.",
+     "sourceRefs": [
+      {
+       "source": "ross-first-course",
+       "locator": "ch. 4, §4.8"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "If $X\\sim\\mathrm{Binomial}(10,0.3)$, $P(X=3)$ is closest to what?",
+     "options": [
+      "0.200",
+      "0.267",
+      "0.120",
+      "0.350"
+     ],
+     "answer": 1,
+     "explanation": "$\\binom{10}{3}(0.3)^3(0.7)^7\\approx0.2668$.",
+     "sourceRefs": [
+      {
+       "source": "ross-first-course",
+       "locator": "ch. 4, §4.6"
+      }
+     ]
+    },
+    {
+     "q": "With success probability $0.2$ per trial, $P(\\text{first success on trial }3)$ equals what?",
+     "options": [
+      "0.008",
+      "0.200",
+      "0.128",
+      "0.032"
+     ],
+     "answer": 2,
+     "explanation": "Two failures then a success: $(0.8)^2(0.2)=0.128$.",
+     "sourceRefs": [
+      {
+       "source": "grinstead-snell",
+       "locator": "ch. 5, §5.1"
+      }
+     ]
+    },
+    {
+     "q": "If $X\\sim\\mathrm{Poisson}(3)$, $P(X=0)$ equals what?",
+     "options": [
+      "$1/3$ exactly",
+      "$3e^{-3}$",
+      "$e^{-3}$",
+      "$e^{3}/3$"
+     ],
+     "answer": 2,
+     "explanation": "$e^{-3}3^0/0!=e^{-3}\\approx0.0498$.",
+     "sourceRefs": [
+      {
+       "source": "ross-first-course",
+       "locator": "ch. 4, §4.7"
+      }
+     ]
+    },
+    {
+     "q": "Which mechanism gives a hypergeometric count?",
+     "options": [
+      "Events arriving at a steady rate",
+      "Independent trials with constant p",
+      "Waiting time until the first success",
+      "Draws without replacement, finite pool"
+     ],
+     "answer": 3,
+     "explanation": "Sampling without replacement from a finite population is hypergeometric.",
+     "sourceRefs": [
+      {
+       "source": "ross-first-course",
+       "locator": "ch. 4, §4.8"
+      }
+     ]
+    },
+    {
+     "q": "Geometric $X$ (trials convention) has $P(X>5\\mid X>2)$ equal to what?",
+     "options": [
+      "$P(X=3)$",
+      "$P(X>5)$",
+      "$P(X>2)$",
+      "$P(X>3)$"
+     ],
+     "answer": 3,
+     "explanation": "Memorylessness: the remaining wait beyond two failures behaves like a fresh wait beyond three more trials.",
+     "sourceRefs": [
+      {
+       "source": "mit-18600",
+       "locator": "Fall 2019 Lecture 14 (more discrete random variables)"
+      }
+     ]
+    },
+    {
+     "q": "For $X\\sim\\mathrm{Binomial}(12,0.5)$, the support, mean, and variance are which triple?",
+     "options": [
+      "$\\{0,1,2,\\ldots\\}$ unbounded, mean $6$, variance $6$",
+      "$\\{0,\\ldots,12\\}$, mean $6$, variance $3$",
+      "$\\{1,\\ldots,12\\}$, mean $6$, variance $3$",
+      "all real numbers in $[0,12]$, mean $6$, variance $3$"
+     ],
+     "answer": 1,
+     "explanation": "Support $0$ to $12$; mean $np=12(0.5)=6$; variance $np(1-p)=12(0.5)(0.5)=3$.",
+     "sourceRefs": [
+      {
+       "source": "grinstead-snell",
+       "locator": "ch. 5, §5.1"
+      }
+     ]
+    },
+    {
+     "q": "Poisson approximation to Binomial(n,p) is appropriate when what holds?",
+     "options": [
+      "n large, p small, np moderate",
+      "p changes greatly across trials",
+      "n small, p near one half",
+      "Trials are strongly dependent"
+     ],
+     "answer": 0,
+     "explanation": "The Poisson limit takes $p=\\lambda/n$ with $n$ large and $\\lambda=np$ fixed.",
+     "sourceRefs": [
+      {
+       "source": "ross-first-course",
+       "locator": "ch. 4, §4.7"
+      }
+     ]
+    }
+   ],
+   "practice": [
+    {
+     "kind": "computation",
+     "prompt": "A quality check samples $5$ items without replacement from a lot of $20$ containing $4$ defectives. Compute the probability of exactly one defective, and compare with the binomial approximation using $p=0.2$.",
+     "rubric": [
+      "Uses hypergeometric pmf",
+      "Computes exact value about 0.470",
+      "Computes binomial value about 0.410",
+      "Comments on sampling without replacement"
+     ],
+     "solution": "Hypergeometric: $\\binom41\\binom{16}4/\\binom{20}5=(4\\cdot1820)/15504=7280/15504\\approx0.4696$. Binomial: $\\binom51(0.2)(0.8)^4=5(0.2)(0.4096)=0.4096$. The approximation is rough because the sample is a quarter of the population.",
+     "sourceRefs": [
+      {
+       "source": "ross-first-course",
+       "locator": "ch. 4, §4.8"
+      }
+     ]
+    },
+    {
+     "kind": "proof",
+     "prompt": "Prove that the Poisson pmf sums to one and that $P(X\\ge1)=1-e^{-\\lambda}$ for $X\\sim\\mathrm{Poisson}(\\lambda)$.",
+     "rubric": [
+      "Uses exponential series",
+      "Factors out e^{-lambda}",
+      "Identifies P(X=0)",
+      "Uses complement rule"
+     ],
+     "solution": "$\\sum_{k=0}^{\\infty}e^{-\\lambda}\\lambda^k/k!=e^{-\\lambda}\\sum_k\\lambda^k/k!=e^{-\\lambda}e^{\\lambda}=1$. Also $P(X=0)=e^{-\\lambda}$, so $P(X\\ge1)=1-e^{-\\lambda}$.",
+     "sourceRefs": [
+      {
+       "source": "grinstead-snell",
+       "locator": "ch. 5, §5.1"
+      }
+     ]
+    },
+    {
+     "kind": "code",
+     "prompt": "Write Python to compute P(X >= 8) for X ~ Binomial(20, 0.25) by summing the pmf, and print it to four decimal places.",
+     "rubric": [
+      "Sums pmf from 8 to 20",
+      "Uses binomial coefficients correctly",
+      "Prints about 0.1018",
+      "Checks total probability near 1"
+     ],
+     "solution": "```python\nfrom math import comb\npmf = lambda k: comb(20, k) * 0.25**k * 0.75**(20 - k)\nprint(f\"P(X >= 8) = {sum(pmf(k) for k in range(8, 21)):.4f}\")\nprint(f\"total = {sum(pmf(k) for k in range(21)):.4f}\")\n```\nOutput: `P(X >= 8) = 0.1018` and `total = 1.0000`, the total checking the pmf sum.",
+     "sourceRefs": [
+      {
+       "synthesis": "original coding exercise on binomial tails"
+      }
+     ]
+    }
+   ],
+   "codeNote": "Python sums pmfs exactly for tails; simulation is a check, not a substitute for the pmf sum.",
+   "lecture": {
+    "shortOutline": [
+     "Counts and pmfs",
+     "Bernoulli trials",
+     "Binomial counts",
+     "Waiting for successes",
+     "Memorylessness",
+     "Poisson counts",
+     "Poisson limit",
+     "Sampling without replacement"
+    ],
+    "deepOutline": [
+     "Random variables as functions",
+     "Probability mass functions",
+     "Bernoulli and indicator variables",
+     "Binomial mechanism and pmf",
+     "Geometric waiting times",
+     "Negative binomial extension",
+     "Memorylessness proof",
+     "Poisson mechanism",
+     "Poisson limit of binomial",
+     "Hypergeometric sampling",
+     "Choosing among count models",
+     "Convention and replacement warnings"
+    ]
+   }
+  },
+  {
+   "id": "continuous-distributions",
+   "title": "Continuous distributions",
+   "minutes": 180,
+   "accelerated": true,
+   "prereqs": [
+    "discrete-distributions",
+    "riemann-integral"
+   ],
+   "entry": "Measurements such as waiting times, lengths, and errors do not fall on separated values; they can land anywhere in an interval. For such quantities, probability is area under a curve rather than mass at points. A density describes where probability concentrates, and the chance of landing in an interval is the area over that interval. This explains a first surprise: the probability of any single exact value is zero, yet intervals around it have positive probability. Uniform, exponential, and normal distributions are the basic shapes: flat over an interval, decaying waiting times, and the bell curve that arises when many small effects add together.",
+   "objectives": [
+    "Use pdfs and cdfs to compute interval probabilities",
+    "Recognize uniform, exponential, normal, gamma, and beta mechanisms",
+    "Standardize normal variables and use symmetry",
+    "Explain why point probabilities vanish and densities can exceed one"
+   ],
+   "blocks": [
+    {
+     "type": "heading",
+     "text": "Probability as area"
+    },
+    {
+     "type": "definition",
+     "title": "Cumulative distribution function",
+     "text": "The cdf of a random variable $X$ is $F_X(x)=P(X\\le x)$ for real $x$. Every cdf is nondecreasing, right-continuous, with limits $0$ as $x\\to-\\infty$ and $1$ as $x\\to\\infty$. Also $P(a<X\\le b)=F_X(b)-F_X(a)$.",
+     "sourceRefs": [
+      {
+       "source": "ross-first-course",
+       "locator": "ch. 4, §4.10"
+      },
+      {
+       "source": "grinstead-snell",
+       "locator": "ch. 2, §2.2"
+      }
+     ]
+    },
+    {
+     "type": "definition",
+     "title": "Density",
+     "text": "$X$ is continuous (absolutely continuous) if there is a nonnegative function $f_X$ with $F_X(x)=\\int_{-\\infty}^x f_X(t)\\,dt$ for all $x$. Then $f_X$ is a probability density function (pdf), $\\int_{-\\infty}^{\\infty}f_X(t)\\,dt=1$, and $P(a\\le X\\le b)=\\int_a^b f_X(t)\\,dt$. At every continuity point $x$ of $f_X$, $F_X$ is differentiable with $F_X'(x)=f_X(x)$; in general $F_X'=f_X$ almost everywhere, and $f_X$ is only determined up to changes on measure-zero sets.",
+     "sourceRefs": [
+      {
+       "source": "ross-first-course",
+       "locator": "ch. 5, §5.1"
+      },
+      {
+       "source": "mit-18600",
+       "locator": "Fall 2019 Lecture 17 (continuous random variables)"
+      }
+     ]
+    },
+    {
+     "type": "counterexample",
+     "title": "Density is not probability",
+     "text": "If $X\\sim\\mathrm{Uniform}(0,1/2)$, its density is $f_X(x)=2$ on $(0,1/2)$, which exceeds one, while every probability is at most one. Density is probability per unit length: $P(0.1\\le X\\le0.2)=2(0.1)=0.2$. Also $P(X=0.25)=0$, since a single point has zero length.",
+     "sourceRefs": [
+      {
+       "source": "ross-first-course",
+       "locator": "ch. 5, §5.1"
+      },
+      {
+       "synthesis": "original counterexample"
+      }
+     ]
+    },
+    {
+     "type": "definition",
+     "title": "Uniform and exponential",
+     "text": "$X\\sim\\mathrm{Uniform}(a,b)$ has density $1/(b-a)$ on $(a,b)$. $X\\sim\\mathrm{Exponential}(\\lambda)$, $\\lambda>0$, has density $\\lambda e^{-\\lambda x}$ for $x\\ge0$ and cdf $F(x)=1-e^{-\\lambda x}$ for $x\\ge0$. The exponential models waiting time until the next event in a Poisson process with rate $\\lambda$. Here “mean” is used ahead of its formal definition in the next unit: the mean of $X$ is its probability-weighted average $E[X]=\\int x f_X(x)\\,dx$ when that integral is finite, and for $\\mathrm{Exponential}(\\lambda)$ it equals $1/\\lambda$.",
+     "sourceRefs": [
+      {
+       "source": "ross-first-course",
+       "locator": "ch. 5, §5.3, §5.5"
+      },
+      {
+       "source": "grinstead-snell",
+       "locator": "ch. 5, §5.2"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "title": "Exponential waiting time",
+     "text": "With rate $\\lambda=2$ per hour, $P(X>1)=e^{-2}\\approx0.1353$ and $P(X\\le0.5)=1-e^{-1}\\approx0.6321$. The median solves $1-e^{-2m}=1/2$, giving $m=(\\ln2)/2\\approx0.3466$ hours, less than the mean $1/\\lambda=0.5$ hours because the distribution is right-skewed.",
+     "sourceRefs": [
+      {
+       "source": "ross-first-course",
+       "locator": "ch. 5, §5.5"
+      },
+      {
+       "synthesis": "original numeric example, recomputed"
+      }
+     ]
+    },
+    {
+     "type": "theorem",
+     "title": "Exponential memorylessness",
+     "text": "If $X\\sim\\mathrm{Exponential}(\\lambda)$, then for $s,t\\ge0$, $P(X>s+t\\mid X>s)=P(X>t)$. Among continuous distributions on $[0,\\infty)$ with a density positive throughout, the exponential is the memoryless one.",
+     "proof": "$P(X>u)=e^{-\\lambda u}$, so $P(X>s+t\\mid X>s)=e^{-\\lambda(s+t)}/e^{-\\lambda s}=e^{-\\lambda t}=P(X>t)$. For uniqueness, the survival function $G(u)=P(X>u)$ satisfies $G(s+t)=G(s)G(t)$; with monotonicity this functional equation forces $G(u)=e^{-\\lambda u}$ for some $\\lambda\\ge0$. The case $\\lambda=0$ would give $G(u)=1$ for every $u$, but a density on $[0,\\infty)$ has tail $G(u)=P(X>u)\\to0$ as $u\\to\\infty$, so $\\lambda=0$ is excluded and $\\lambda>0$.",
+     "sourceRefs": [
+      {
+       "source": "ross-first-course",
+       "locator": "ch. 5, §5.5"
+      },
+      {
+       "source": "mit-18600",
+       "locator": "Fall 2019 Lecture 19 (exponential random variables)"
+      }
+     ]
+    },
+    {
+     "type": "definition",
+     "title": "Normal distribution",
+     "text": "$X\\sim N(\\mu,\\sigma^2)$ with $\\sigma>0$ has density $f_X(x)=\\frac{1}{\\sigma\\sqrt{2\\pi}}\\exp\\left(-\\frac{(x-\\mu)^2}{2\\sigma^2}\\right)$. The standard normal $Z\\sim N(0,1)$ has cdf $\\Phi(z)=\\int_{-\\infty}^z\\frac{1}{\\sqrt{2\\pi}}e^{-t^2/2}\\,dt$, evaluated numerically. Standardization: $(X-\\mu)/\\sigma\\sim N(0,1)$.",
+     "sourceRefs": [
+      {
+       "source": "ross-first-course",
+       "locator": "ch. 5, §5.4"
+      },
+      {
+       "source": "grinstead-snell",
+       "locator": "ch. 5, §5.2"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "title": "Normal interval probabilities",
+     "text": "For $Z\\sim N(0,1)$, $P(-1<Z<1)=2\\Phi(1)-1\\approx0.6827$ and $P(Z>1.96)=1-\\Phi(1.96)\\approx0.0250$. If $X\\sim N(100,15^2)$, then $P(X>130)=P(Z>2)\\approx0.0228$, since $(130-100)/15=2$.",
+     "sourceRefs": [
+      {
+       "source": "ross-first-course",
+       "locator": "ch. 5, §5.4"
+      },
+      {
+       "synthesis": "original numeric example, recomputed"
+      }
+     ]
+    },
+    {
+     "type": "definition",
+     "title": "Gamma and beta families",
+     "text": "Here $\\Gamma(\\alpha)=\\int_0^{\\infty}t^{\\alpha-1}e^{-t}\\,dt$ for $\\alpha>0$ is the gamma function, with $\\Gamma(k)=(k-1)!$ for integers $k\\ge1$. The gamma distribution with shape $\\alpha>0$ and rate $\\lambda>0$ has density $\\lambda^{\\alpha}x^{\\alpha-1}e^{-\\lambda x}/\\Gamma(\\alpha)$ for $x>0$; integer shape $k$ gives the waiting time for the $k$-th Poisson event. The beta distribution with parameters $\\alpha,\\beta>0$ has density proportional to $x^{\\alpha-1}(1-x)^{\\beta-1}$ on $(0,1)$ and models proportions and probabilities themselves.",
+     "sourceRefs": [
+      {
+       "source": "ross-first-course",
+       "locator": "ch. 5, §5.6"
+      },
+      {
+       "source": "grinstead-snell",
+       "locator": "ch. 5, §5.2 (gamma); ch. 4, §4.2 (beta)"
+      }
+     ]
+    },
+    {
+     "type": "warning",
+     "title": "Common error",
+     "text": "Do not read $f_X(x)$ as $P(X=x)$; for continuous $X$ the latter is always zero. Also distinguish rate and scale parameterizations of the exponential and gamma: this unit uses rate $\\lambda$ with mean $1/\\lambda$ for the exponential, while some software uses scale $1/\\lambda$."
+    },
+    {
+     "type": "diagram",
+     "kind": "plot",
+     "caption": "Standard normal density, the bell curve with total area one.",
+     "data": {
+      "fn": "exp(-x^2/2)/sqrt(2*pi)",
+      "xMin": -4,
+      "xMax": 4
+     }
+    },
+    {
+     "type": "code",
+     "language": "python",
+     "code": "import mpmath as mp\nf=lambda x: mp.e**(-x**2/2)/mp.sqrt(2*mp.pi)\nprint(mp.quad(f,[-1,1]))  # 0.682689...",
+     "caption": "Numerical integration of the standard normal density between -1 and 1 gives about 0.6827."
+    },
+    {
+     "type": "para",
+     "text": "Quantiles invert the cdf: the $p$-quantile $q_p$ satisfies $F(q_p)=p$ when $F$ is continuous and strictly increasing. Medians, quartiles, and value-at-risk style thresholds are quantiles, and transforming a uniform variable through an inverse cdf is a standard way to simulate other distributions.",
+     "sourceRefs": [
+      {
+       "source": "mit-18600",
+       "locator": "Fall 2019 Lecture 17 (continuous random variables)"
+      },
+      {
+       "synthesis": "quantiles and inverse-transform sampling"
+      }
+     ]
+    }
+   ],
+   "cards": [
+    {
+     "front": "Define the cdf of X.",
+     "back": "$F_X(x)=P(X\\le x)$; interval probabilities are differences of cdf values.",
+     "sourceRefs": [
+      {
+       "source": "ross-first-course",
+       "locator": "ch. 4, §4.10"
+      }
+     ]
+    },
+    {
+     "front": "How is P(a <= X <= b) computed from a density?",
+     "back": "As the integral of the density over $[a,b]$, the area under the curve.",
+     "sourceRefs": [
+      {
+       "source": "ross-first-course",
+       "locator": "ch. 5, §5.1"
+      }
+     ]
+    },
+    {
+     "front": "Why can a density exceed one?",
+     "back": "Density is probability per unit length; a short support forces a tall density so total area is one.",
+     "sourceRefs": [
+      {
+       "source": "ross-first-course",
+       "locator": "ch. 5, §5.1"
+      }
+     ]
+    },
+    {
+     "front": "State the Exponential$(\\lambda)$ survival function.",
+     "back": "$P(X>t)=e^{-\\lambda t}$ for $t\\ge0$.",
+     "sourceRefs": [
+      {
+       "source": "grinstead-snell",
+       "locator": "ch. 5, §5.2"
+      }
+     ]
+    },
+    {
+     "front": "What is exponential memorylessness?",
+     "back": "Given survival to time $s$, the remaining wait has the original exponential distribution.",
+     "sourceRefs": [
+      {
+       "source": "mit-18600",
+       "locator": "Fall 2019 Lecture 19 (exponential random variables)"
+      }
+     ]
+    },
+    {
+     "front": "How do you standardize a normal variable?",
+     "back": "$Z=(X-\\mu)/\\sigma$ is standard normal when $X\\sim N(\\mu,\\sigma^2)$.",
+     "sourceRefs": [
+      {
+       "source": "ross-first-course",
+       "locator": "ch. 5, §5.4"
+      }
+     ]
+    },
+    {
+     "front": "What does a beta distribution model?",
+     "back": "A proportion or probability in $(0,1)$, with density proportional to $x^{\\alpha-1}(1-x)^{\\beta-1}$.",
+     "sourceRefs": [
+      {
+       "source": "grinstead-snell",
+       "locator": "ch. 4, §4.2"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "If $X\\sim\\mathrm{Uniform}(0,4)$, what is $P(1<X<3)$?",
+     "options": [
+      "0.25",
+      "1.00",
+      "0.75",
+      "0.50"
+     ],
+     "answer": 3,
+     "explanation": "Density $1/4$ over length $2$ gives area $1/2$.",
+     "sourceRefs": [
+      {
+       "source": "ross-first-course",
+       "locator": "ch. 5, §5.3"
+      }
+     ]
+    },
+    {
+     "q": "If $X\\sim\\mathrm{Exponential}(2)$, $P(X>1)$ equals what?",
+     "options": [
+      "$e^{-2}$",
+      "$e^{-1/2}$",
+      "$2e^{-1}$",
+      "$1-e^{-2}$"
+     ],
+     "answer": 0,
+     "explanation": "The survival function is $e^{-\\lambda t}=e^{-2}$.",
+     "sourceRefs": [
+      {
+       "source": "grinstead-snell",
+       "locator": "ch. 5, §5.2"
+      }
+     ]
+    },
+    {
+     "q": "For continuous X, P(X = 3) is always what?",
+     "options": [
+      "Equal to the density at 3",
+      "Exactly zero for any point",
+      "Positive but very small",
+      "Equal to F(3) minus F(2)"
+     ],
+     "answer": 1,
+     "explanation": "A single point has zero length, so its integral is zero.",
+     "sourceRefs": [
+      {
+       "source": "ross-first-course",
+       "locator": "ch. 5, §5.1"
+      }
+     ]
+    },
+    {
+     "q": "$P(-1<Z<1)$ for standard normal $Z$ is closest to what?",
+     "options": [
+      "0.683",
+      "0.954",
+      "0.500",
+      "0.317"
+     ],
+     "answer": 0,
+     "explanation": "$2\\Phi(1)-1\\approx0.6827$.",
+     "sourceRefs": [
+      {
+       "source": "ross-first-course",
+       "locator": "ch. 5, §5.4"
+      }
+     ]
+    },
+    {
+     "q": "If $X\\sim N(100,15^2)$, $P(X>130)$ equals which standard normal tail?",
+     "options": [
+      "$P(Z>1)$",
+      "$P(Z>30)$",
+      "$P(Z>2)$",
+      "$P(Z>3)$"
+     ],
+     "answer": 2,
+     "explanation": "$(130-100)/15=2$, so the tail is $P(Z>2)$.",
+     "sourceRefs": [
+      {
+       "source": "grinstead-snell",
+       "locator": "ch. 5, §5.2"
+      }
+     ]
+    },
+    {
+     "q": "Which distribution is the continuous memoryless waiting-time law?",
+     "options": [
+      "Normal bell curve",
+      "Uniform on an interval",
+      "Exponential distribution",
+      "Beta on the unit interval"
+     ],
+     "answer": 2,
+     "explanation": "The exponential survival function satisfies the memoryless identity.",
+     "sourceRefs": [
+      {
+       "source": "mit-18600",
+       "locator": "Fall 2019 Lecture 19 (exponential random variables)"
+      }
+     ]
+    },
+    {
+     "q": "Which pairing correctly matches the gamma and beta families to a mechanism and support?",
+     "options": [
+      "Gamma: a proportion on the unit interval, support $(0,1)$; beta: waiting time for the $k$-th Poisson event, support $(0,\\infty)$",
+      "Gamma: waiting time for the $k$-th Poisson event, support $(0,\\infty)$; beta: a proportion, support $(0,1)$",
+      "Gamma: bell-shaped measurement error on $\\mathbb R$; beta: count of rare events in a fixed time interval",
+      "Gamma: count of successes in a fixed number of trials; beta: an unbounded waiting time on $[0,\\infty)$"
+     ],
+     "answer": 1,
+     "explanation": "Integer-shape gamma is the waiting time for the $k$-th Poisson event on $(0,\\infty)$; beta lives on $(0,1)$ and models proportions.",
+     "sourceRefs": [
+      {
+       "source": "ross-first-course",
+       "locator": "ch. 5, §5.6"
+      },
+      {
+       "source": "grinstead-snell",
+       "locator": "ch. 5, §5.2 (gamma); ch. 4, §4.2 (beta)"
+      }
+     ]
+    }
+   ],
+   "practice": [
+    {
+     "kind": "computation",
+     "prompt": "Let $X$ have density $f(x)=cx^2$ on $[0,2]$ and zero elsewhere. Find $c$, the cdf, and $P(X>1)$.",
+     "rubric": [
+      "Integrates density to find c=3/8",
+      "Gives cdf x^3/8 on [0,2]",
+      "Computes P(X>1)=7/8",
+      "States cdf outside interval"
+     ],
+     "solution": "$1=\\int_0^2 cx^2dx=8c/3$, so $c=3/8$. For $0\\le x\\le2$, $F(x)=\\int_0^x(3/8)t^2dt=x^3/8$; $F(x)=0$ for $x<0$ and $1$ for $x>2$. Thus $P(X>1)=1-1/8=7/8$.",
+     "sourceRefs": [
+      {
+       "source": "ross-first-course",
+       "locator": "ch. 5, §5.1"
+      }
+     ]
+    },
+    {
+     "kind": "computation",
+     "prompt": "Waiting time is exponential with mean $10$ minutes. Find the probability the wait exceeds $15$ minutes, and given $10$ minutes have passed, the probability of waiting at least $15$ more.",
+     "rubric": [
+      "Identifies rate 0.1 per minute",
+      "Computes e^{-1.5} about 0.223",
+      "Applies memorylessness",
+      "Second probability also e^{-1.5}"
+     ],
+     "solution": "Rate $\\lambda=1/10$ per minute. $P(X>15)=e^{-1.5}\\approx0.2231$. By memorylessness $P(X>25\\mid X>10)=P(X>15)=e^{-1.5}\\approx0.2231$.",
+     "sourceRefs": [
+      {
+       "source": "grinstead-snell",
+       "locator": "ch. 5, §5.2"
+      }
+     ]
+    },
+    {
+     "kind": "code",
+     "prompt": "Use Python numerical integration or the error function to compute P(0 < Z < 1.5) for standard normal Z, and verify symmetry P(Z < -1.5) = P(Z > 1.5).",
+     "rubric": [
+      "Computes about 0.4332 for the interval",
+      "Uses Phi via erf or integration",
+      "Verifies both tails about 0.0668",
+      "Reports values to sensible precision"
+     ],
+     "solution": "```python\nfrom math import erf, sqrt\nPhi = lambda z: 0.5 * (1 + erf(z / sqrt(2)))\nprint(f\"P(0 < Z < 1.5) = {Phi(1.5) - Phi(0):.4f}\")\nprint(f\"P(Z < -1.5) = {Phi(-1.5):.4f}\")\nprint(f\"P(Z > 1.5) = {1 - Phi(1.5):.4f}\")\n```\nOutput: `P(0 < Z < 1.5) = 0.4332`, and both tails `0.0668`, verifying symmetry. Here $\\Phi(z)=\\tfrac12(1+\\operatorname{erf}(z/\\sqrt2))$, so $P(0<Z<1.5)=\\Phi(1.5)-0.5\\approx0.9332-0.5=0.4332$.",
+     "sourceRefs": [
+      {
+       "synthesis": "original coding exercise on normal probabilities"
+      }
+     ]
+    }
+   ],
+   "codeNote": "Python numerical integration and erf evaluate normal probabilities; report the method and precision.",
+   "lecture": {
+    "shortOutline": [
+     "Probability as area",
+     "Cdfs and densities",
+     "Uniform distributions",
+     "Exponential waiting times",
+     "Memorylessness",
+     "Normal distributions",
+     "Standardization",
+     "Quantiles"
+    ],
+    "deepOutline": [
+     "From mass to area",
+     "Cumulative distribution functions",
+     "Densities and interval probability",
+     "Density is not probability",
+     "Uniform models",
+     "Exponential models",
+     "Memoryless characterization",
+     "Normal density and symmetry",
+     "Standard normal table logic",
+     "Gamma waiting times",
+     "Beta proportions",
+     "Parameterization warnings"
+    ]
+   }
+  },
+  {
+   "id": "expectation-and-variance",
+   "title": "Expectation & variance",
+   "minutes": 180,
+   "accelerated": true,
+   "prereqs": [
+    "discrete-distributions",
+    "continuous-distributions"
+   ],
+   "entry": "A distribution contains more information than any single summary, but decisions often need summaries: what value is typical, and how much does the outcome spread around it? Expectation is the long-run average, weighting each value by its probability. Variance measures spread by averaging squared distances from that average. These two numbers explain why a fair game can still be risky, why insurance pools many policies, and why an average of many independent measurements is steadier than each measurement alone. They also have traps: averages of nonlinear functions are not functions of averages, and some distributions are so heavy-tailed that the average does not settle down at all.",
+   "objectives": [
+    "Compute expectations for discrete and continuous variables",
+    "Use linearity of expectation with indicator variables",
+    "Compute variance and standard deviation and use scaling rules",
+    "Apply Markov and Chebyshev inequalities and recognize infinite expectation"
+   ],
+   "blocks": [
+    {
+     "type": "heading",
+     "text": "Averages and spread"
+    },
+    {
+     "type": "definition",
+     "title": "Expectation",
+     "text": "For discrete $X$ with pmf $p_X$, $E[X]=\\sum_x x\\,p_X(x)$ when $\\sum_x|x|p_X(x)<\\infty$. For continuous $X$ with density $f_X$, $E[X]=\\int_{-\\infty}^{\\infty}x f_X(x)\\,dx$ when $\\int|x|f_X(x)\\,dx<\\infty$. If the absolute sum or integral diverges, the expectation is undefined or infinite rather than a finite average.",
+     "sourceRefs": [
+      {
+       "source": "ross-first-course",
+       "locator": "ch. 4, §4.3"
+      },
+      {
+       "source": "grinstead-snell",
+       "locator": "ch. 6, §6.1"
+      }
+     ]
+    },
+    {
+     "type": "theorem",
+     "title": "Law of the unconscious statistician and linearity",
+     "text": "For a function $g$ with $E|g(X)|<\\infty$, $E[g(X)]=\\sum_x g(x)p_X(x)$ in the discrete case and $\\int g(x)f_X(x)\\,dx$ in the continuous case. Expectation is linear: $E[aX+bY+c]=aE[X]+bE[Y]+c$ whenever the expectations exist, with no independence requirement.",
+     "proof": "Proof sketch: the discrete case regroups outcomes by the value of $g(X)$. For the continuous case, first check indicator functions $g=\\mathbf 1_A$: $E[\\mathbf 1_A(X)]=P(X\\in A)=\\int_A f_X(x)\\,dx=\\int \\mathbf 1_A(x)f_X(x)\\,dx$. Linearity extends this to simple functions, and approximating a nonnegative $g$ increasingly by simple functions extends it to $g\\ge0$; the limit step is monotone convergence, formalized in the measure-theoretic preview, which is why this is a sketch. Splitting $g=g^+-g^-$ under $E|g(X)|<\\infty$ gives the general case. Linearity itself follows by splitting the defining sum or integral into pieces; absolute integrability justifies the rearrangement.",
+     "sourceRefs": [
+      {
+       "source": "ross-first-course",
+       "locator": "ch. 4, §4.4; ch. 7, §7.2"
+      },
+      {
+       "source": "mit-18600",
+       "locator": "Fall 2019 Lectures 9 (expectations of discrete random variables) and 23 (expectation of sums)"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "title": "Expected fixed points of a random permutation",
+     "text": "Shuffle $n$ cards uniformly and let $X$ count cards in their original positions. Write $X=\\sum_{i=1}^n I_i$ where $I_i$ indicates card $i$ is fixed. Each $E[I_i]=P(I_i=1)=1/n$, so linearity gives $E[X]=n(1/n)=1$ for every $n$, although the indicators are dependent.",
+     "sourceRefs": [
+      {
+       "source": "ross-first-course",
+       "locator": "ch. 7, §7.2"
+      },
+      {
+       "synthesis": "original worked example using indicators"
+      }
+     ]
+    },
+    {
+     "type": "definition",
+     "title": "Variance and standard deviation",
+     "text": "$\\mathrm{Var}(X)=E[(X-E[X])^2]$ when the second moment is finite. The standard deviation is $\\mathrm{SD}(X)=\\sqrt{\\mathrm{Var}(X)}$, in the same units as $X$. Equivalently $\\mathrm{Var}(X)=E[X^2]-(E[X])^2$.",
+     "sourceRefs": [
+      {
+       "source": "ross-first-course",
+       "locator": "ch. 4, §4.5"
+      },
+      {
+       "source": "grinstead-snell",
+       "locator": "ch. 6, §6.2"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "title": "Mean and variance of one die",
+     "text": "For a fair die, $E[X]=(1+2+3+4+5+6)/6=3.5$ and $E[X^2]=(1+4+9+16+25+36)/6=91/6$. Hence $\\mathrm{Var}(X)=91/6-12.25=35/12\\approx2.9167$ and $\\mathrm{SD}(X)\\approx1.7078$.",
+     "sourceRefs": [
+      {
+       "source": "grinstead-snell",
+       "locator": "ch. 6, §6.2"
+      },
+      {
+       "synthesis": "original numeric example, recomputed"
+      }
+     ]
+    },
+    {
+     "type": "theorem",
+     "title": "Scaling and sums",
+     "text": "Write $\\mathrm{Cov}(X,Y)=E[(X-E[X])(Y-E[Y])]$ for the covariance of $X$ and $Y$ (developed fully in the next unit), and call $X$ and $Y$ independent, previewing the next unit, when joint probabilities factor: $P(X\\in A,Y\\in B)=P(X\\in A)P(Y\\in B)$. Then $\\mathrm{Var}(aX+b)=a^2\\mathrm{Var}(X)$. If $X$ and $Y$ are independent with finite variances, $\\mathrm{Var}(X+Y)=\\mathrm{Var}(X)+\\mathrm{Var}(Y)$. In general $\\mathrm{Var}(X+Y)=\\mathrm{Var}(X)+\\mathrm{Var}(Y)+2\\mathrm{Cov}(X,Y)$.",
+     "proof": "Centering removes $b$ and factors $a^2$ out of the squared deviation. For the sum, expand $E[((X-\\mu_X)+(Y-\\mu_Y))^2]$; the cross term is $2\\mathrm{Cov}(X,Y)$, which vanishes under independence since $E[(X-\\mu_X)(Y-\\mu_Y)]=E[X-\\mu_X]E[Y-\\mu_Y]=0$.",
+     "sourceRefs": [
+      {
+       "source": "ross-first-course",
+       "locator": "ch. 7, §7.4"
+      },
+      {
+       "source": "mit-18600",
+       "locator": "Fall 2019 Lectures 10 (variance) and 24 (covariance)"
+      }
+     ]
+    },
+    {
+     "type": "theorem",
+     "title": "Markov and Chebyshev inequalities",
+     "text": "If $X\\ge0$ and $a>0$, $P(X\\ge a)\\le E[X]/a$. If $\\mathrm{Var}(X)$ is finite and $k>0$, $P(|X-E[X]|\\ge k)\\le\\mathrm{Var}(X)/k^2$.",
+     "proof": "For Markov, $E[X]\\ge E[X\\mathbf{1}_{\\{X\\ge a\\}}]\\ge aP(X\\ge a)$. Chebyshev applies Markov to the nonnegative variable $(X-E[X])^2$ with threshold $k^2$.",
+     "sourceRefs": [
+      {
+       "source": "ross-first-course",
+       "locator": "ch. 8, §8.2"
+      },
+      {
+       "source": "grinstead-snell",
+       "locator": "ch. 8, §8.1"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "title": "Chebyshev bound for a die",
+     "text": "For one fair die, $P(|X-3.5|\\ge2.5)=P(X\\in\\{1,6\\})=1/3\\approx0.333$. Chebyshev gives the bound $(35/12)/2.5^2=0.4667$, which is valid but not sharp: it uses only mean and variance, not the full distribution.",
+     "sourceRefs": [
+      {
+       "source": "grinstead-snell",
+       "locator": "ch. 8, §8.1"
+      },
+      {
+       "synthesis": "original numeric example, recomputed"
+      }
+     ]
+    },
+    {
+     "type": "counterexample",
+     "title": "Infinite expectation: St Petersburg payoff",
+     "text": "Toss a fair coin until the first head on toss $k$ and pay $2^k$ dollars. Each outcome has probability $2^{-k}$, so expected payoff is $\\sum_k2^k2^{-k}=\\sum_k1=\\infty$. No finite entry fee makes the game fair in expectation, which is why utility, bankroll limits, and truncation matter in real decisions.",
+     "sourceRefs": [
+      {
+       "source": "grinstead-snell",
+       "locator": "ch. 6, §6.1"
+      },
+      {
+       "synthesis": "classic example recomputed here"
+      }
+     ]
+    },
+    {
+     "type": "warning",
+     "title": "Common error",
+     "text": "$E[g(X)]$ is generally not $g(E[X])$. For convex $g$, Jensen inequality gives $E[g(X)]\\ge g(E[X])$; for example $E[X^2]\\ge(E[X])^2$, with equality only when $X$ is constant with probability one. Variance also has squared units, so report standard deviation when units matter."
+    },
+    {
+     "type": "diagram",
+     "kind": "table",
+     "caption": "Standard discrete and continuous laws with means and variances (geometric in trials convention).",
+     "data": {
+      "headers": [
+       "Law",
+       "Mean",
+       "Variance"
+      ],
+      "rows": [
+       [
+        "Bernoulli(p)",
+        "p",
+        "p(1-p)"
+       ],
+       [
+        "Binomial(n,p)",
+        "np",
+        "np(1-p)"
+       ],
+       [
+        "Geometric(p)",
+        "1/p",
+        "(1-p)/p^2"
+       ],
+       [
+        "Poisson(lambda)",
+        "lambda",
+        "lambda"
+       ],
+       [
+        "Uniform(a,b)",
+        "(a+b)/2",
+        "(b-a)^2/12"
+       ],
+       [
+        "Exponential(lambda)",
+        "1/lambda",
+        "1/lambda^2"
+       ],
+       [
+        "Normal(mu,sigma^2)",
+        "mu",
+        "sigma^2"
+       ]
+      ]
+     }
+    },
+    {
+     "type": "code",
+     "language": "python",
+     "code": "import random, statistics\nrandom.seed(3)\nrolls=[random.randint(1,6) for _ in range(100000)]\nprint(round(statistics.mean(rolls),3), round(statistics.pvariance(rolls),3))\n# near 3.5 and 2.917",
+     "caption": "Simulation of die rolls estimates mean 3.5 and variance 35/12."
+    }
+   ],
+   "cards": [
+    {
+     "front": "Define expectation for a discrete variable.",
+     "back": "$E[X]=\\sum_x xP(X=x)$, provided $\\sum_x|x|P(X=x)$ is finite.",
+     "sourceRefs": [
+      {
+       "source": "ross-first-course",
+       "locator": "ch. 4, §4.3"
+      }
+     ]
+    },
+    {
+     "front": "Does linearity of expectation need independence?",
+     "back": "No. $E[X+Y]=E[X]+E[Y]$ whenever both expectations exist, dependent or not.",
+     "sourceRefs": [
+      {
+       "source": "ross-first-course",
+       "locator": "ch. 7, §7.2"
+      }
+     ]
+    },
+    {
+     "front": "What is an indicator variable trick?",
+     "back": "Write a count as a sum of indicators; each expectation is the probability of its event.",
+     "sourceRefs": [
+      {
+       "source": "mit-18600",
+       "locator": "Fall 2019 Lectures 9 (expectations of discrete random variables) and 23 (expectation of sums)"
+      }
+     ]
+    },
+    {
+     "front": "Give two formulas for $\\mathrm{Var}(X)$.",
+     "back": "$E[(X-E[X])^2]$ and $E[X^2]-(E[X])^2$.",
+     "sourceRefs": [
+      {
+       "source": "grinstead-snell",
+       "locator": "ch. 6, §6.2"
+      }
+     ]
+    },
+    {
+     "front": "How does variance scale under $aX+b$?",
+     "back": "$\\mathrm{Var}(aX+b)=a^2\\mathrm{Var}(X)$; shifting by $b$ does not change spread.",
+     "sourceRefs": [
+      {
+       "source": "ross-first-course",
+       "locator": "ch. 4, §4.5"
+      }
+     ]
+    },
+    {
+     "front": "State Chebyshev inequality.",
+     "back": "$P(|X-\\mu|\\ge k)\\le\\mathrm{Var}(X)/k^2$ for $k>0$.",
+     "sourceRefs": [
+      {
+       "source": "ross-first-course",
+       "locator": "ch. 8, §8.2"
+      }
+     ]
+    },
+    {
+     "front": "Mean and variance of Poisson(lambda)?",
+     "back": "Both equal $\\lambda$.",
+     "sourceRefs": [
+      {
+       "source": "grinstead-snell",
+       "locator": "ch. 6, §6.2"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "A fair die has expected value equal to what?",
+     "options": [
+      "3.0",
+      "4.0",
+      "2.5",
+      "3.5"
+     ],
+     "answer": 3,
+     "explanation": "$(1+2+3+4+5+6)/6=21/6=3.5$.",
+     "sourceRefs": [
+      {
+       "source": "grinstead-snell",
+       "locator": "ch. 6, §6.1"
+      }
+     ]
+    },
+    {
+     "q": "If $\\mathrm{Var}(X)=4$, what is $\\mathrm{Var}(3X+5)$?",
+     "options": [
+      "17",
+      "36",
+      "12",
+      "41"
+     ],
+     "answer": 1,
+     "explanation": "$3^2\\cdot4=36$; the shift by $5$ is irrelevant.",
+     "sourceRefs": [
+      {
+       "source": "ross-first-course",
+       "locator": "ch. 4, §4.5"
+      }
+     ]
+    },
+    {
+     "q": "Expected fixed points in a random permutation of 50 cards equals what?",
+     "options": [
+      "1",
+      "0",
+      "50",
+      "1/50"
+     ],
+     "answer": 0,
+     "explanation": "Each of 50 indicators has expectation 1/50, and linearity gives total 1.",
+     "sourceRefs": [
+      {
+       "source": "ross-first-course",
+       "locator": "ch. 7, §7.2"
+      }
+     ]
+    },
+    {
+     "q": "For $X\\sim\\mathrm{Binomial}(20,0.25)$, $E[X]$ and $\\mathrm{Var}(X)$ are what?",
+     "options": [
+      "4 and 3",
+      "20 and 3.75",
+      "5 and 3.75",
+      "5 and 5"
+     ],
+     "answer": 2,
+     "explanation": "$np=5$ and $np(1-p)=20(0.25)(0.75)=3.75$.",
+     "sourceRefs": [
+      {
+       "source": "grinstead-snell",
+       "locator": "ch. 6, §6.2"
+      }
+     ]
+    },
+    {
+     "q": "Markov inequality requires which condition on X?",
+     "options": [
+      "X is independent",
+      "X is nonnegative",
+      "X is normally distributed",
+      "X has finite variance"
+     ],
+     "answer": 1,
+     "explanation": "Markov applies to nonnegative variables: $P(X\\ge a)\\le E[X]/a$.",
+     "sourceRefs": [
+      {
+       "source": "ross-first-course",
+       "locator": "ch. 8, §8.2"
+      }
+     ]
+    },
+    {
+     "q": "$E[X^2]$ compared with $(E[X])^2$ is generally what?",
+     "options": [
+      "Unrelated in sign",
+      "Always smaller",
+      "At least as large",
+      "Always equal"
+     ],
+     "answer": 2,
+     "explanation": "Their difference is $\\mathrm{Var}(X)\\ge0$.",
+     "sourceRefs": [
+      {
+       "source": "grinstead-snell",
+       "locator": "ch. 6, §6.2"
+      }
+     ]
+    },
+    {
+     "q": "A fair coin is tossed until the first head, on toss $k$, and pays $2^k$ dollars. The expected payoff is what?",
+     "options": [
+      "$\\infty$, since each $k$ contributes $2^k\\cdot2^{-k}=1$ to the expectation sum",
+      "$2$ dollars, since the most likely payoff is $2$ with probability $1/2$",
+      "finite but larger than any fixed entry fee a casino would charge",
+      "$1$ dollar, since the outcome probabilities themselves sum to one"
+     ],
+     "answer": 0,
+     "explanation": "The expectation sum is $\\sum_k 2^k2^{-k}=\\sum_k1=\\infty$: infinite expectation, so no finite fee is fair.",
+     "sourceRefs": [
+      {
+       "source": "grinstead-snell",
+       "locator": "ch. 6, §6.1"
+      }
+     ]
+    }
+   ],
+   "practice": [
+    {
+     "kind": "computation",
+     "prompt": "A game pays $10$ with probability $0.1$, $2$ with probability $0.3$, and loses $1$ (payoff $-1$) with probability $0.6$. Compute expected payoff and variance.",
+     "rubric": [
+      "Computes mean 1.0",
+      "Computes E[X^2]=11.8",
+      "Subtracts squared mean",
+      "Variance 10.8"
+     ],
+     "solution": "$E[X]=10(0.1)+2(0.3)-1(0.6)=1+0.6-0.6=1.0$. $E[X^2]=100(0.1)+4(0.3)+1(0.6)=10+1.2+0.6=11.8$. $\\mathrm{Var}(X)=11.8-1=10.8$.",
+     "sourceRefs": [
+      {
+       "synthesis": "original computation"
+      }
+     ]
+    },
+    {
+     "kind": "proof",
+     "prompt": "Prove $E[X]=\\sum_{k=1}^{\\infty}P(X\\ge k)$ for a nonnegative integer-valued random variable $X$ with finite expectation.",
+     "rubric": [
+      "Writes X as sum of indicators of X>=k",
+      "Applies Tonelli's theorem to the nonnegative double sum",
+      "Justifies exchanging the sums by nonnegativity of every term, not by finite linearity",
+      "Concludes identity"
+     ],
+     "solution": "Write the expectation as a double sum over pairs $1\\le k\\le m$: $E[X]=\\sum_{m\\ge1} mP(X=m)=\\sum_{m\\ge1}\\sum_{k=1}^{m}P(X=m)$. Every term is nonnegative, so Tonelli's theorem for double sums allows exchanging the order of summation: $E[X]=\\sum_{k\\ge1}\\sum_{m\\ge k}P(X=m)=\\sum_{k\\ge1}P(X\\ge k)$. Equivalently $X=\\sum_{k\\ge1}\\mathbf 1_{\\{X\\ge k\\}}$, and nonnegativity is what licenses exchanging the infinite sum with expectation.",
+     "sourceRefs": [
+      {
+       "source": "ross-first-course",
+       "locator": "ch. 7, §7.2"
+      }
+     ]
+    },
+    {
+     "kind": "computation",
+     "prompt": "Use Chebyshev to bound $P(|X-\\mu|\\ge3\\sigma)$ and compare with the normal value $P(|Z|\\ge3)\\approx0.0027$. Explain the gap.",
+     "rubric": [
+      "Chebyshev bound 1/9 about 0.111",
+      "States bound uses only mean and variance",
+      "Normal uses full distribution",
+      "Bound is valid but conservative"
+     ],
+     "solution": "Chebyshev with $k=3\\sigma$ gives $\\sigma^2/(9\\sigma^2)=1/9\\approx0.111$. The normal tail $0.0027$ is far smaller because Chebyshev must hold for every distribution with that mean and variance, including much heavier-tailed ones.",
+     "sourceRefs": [
+      {
+       "source": "ross-first-course",
+       "locator": "ch. 8, §8.2"
+      }
+     ]
+    }
+   ],
+   "codeNote": "Python simulation estimates means and variances; exact values come from pmf or density sums and integrals.",
+   "lecture": {
+    "shortOutline": [
+     "Long-run averages",
+     "Expectation defined",
+     "Linearity and indicators",
+     "Variance and standard deviation",
+     "Scaling and independent sums",
+     "Markov and Chebyshev",
+     "Infinite expectation",
+     "Jensen warning"
+    ],
+    "deepOutline": [
+     "Summarizing distributions",
+     "Discrete expectation",
+     "Continuous expectation",
+     "Unconscious statistician",
+     "Linearity without independence",
+     "Indicator variables",
+     "Fixed points example",
+     "Variance identities",
+     "Covariance preview",
+     "Tail inequalities",
+     "Heavy tails and St Petersburg",
+     "Units and interpretation"
+    ]
+   }
+  },
+  {
+   "id": "joint-distributions-and-independence",
+   "title": "Joint distributions & independence",
+   "minutes": 195,
+   "accelerated": true,
+   "prereqs": [
+    "expectation-and-variance",
+    "multiple-integrals"
+   ],
+   "entry": "Real problems rarely involve one random quantity at a time. Height and weight, two sensors measuring the same signal, or returns on two assets all need a joint description that says how the variables move together. Marginals describe each variable alone, conditionals describe one after learning another, and covariance summarizes linear co-movement in a single number. Independence is the special case where learning one variable tells nothing about the other, and it is stronger than merely having zero covariance. Getting these distinctions right matters whenever risks are combined, because diversification, error cancellation, and worst-case exposure all depend on dependence, not just on individual distributions.",
+   "objectives": [
+    "Extract marginals and conditionals from joint pmfs and pdfs",
+    "Test independence of random variables from joint laws",
+    "Compute covariance and correlation and interpret their limits",
+    "Find distributions of sums by convolution"
+   ],
+   "blocks": [
+    {
+     "type": "heading",
+     "text": "Several variables at once"
+    },
+    {
+     "type": "definition",
+     "title": "Joint pmf and joint pdf",
+     "text": "For discrete $X,Y$, the joint pmf is $p_{X,Y}(x,y)=P(X=x,Y=y)$, nonnegative and summing to one over all pairs. For continuous $X,Y$ with joint density $f_{X,Y}$, $P((X,Y)\\in A)=\\iint_A f_{X,Y}(x,y)\\,dx\\,dy$ and the density integrates to one over the plane.",
+     "sourceRefs": [
+      {
+       "source": "ross-first-course",
+       "locator": "ch. 6, §6.1"
+      },
+      {
+       "source": "grinstead-snell",
+       "locator": "ch. 4, §4.1"
+      }
+     ]
+    },
+    {
+     "type": "definition",
+     "title": "Marginal and conditional distributions",
+     "text": "Marginals sum or integrate out the other variable: $p_X(x)=\\sum_y p_{X,Y}(x,y)$ and $f_X(x)=\\int f_{X,Y}(x,y)\\,dy$. Conditionals renormalize: $p_{Y\\mid X}(y\\mid x)=p_{X,Y}(x,y)/p_X(x)$ when $p_X(x)>0$, and $f_{Y\\mid X}(y\\mid x)=f_{X,Y}(x,y)/f_X(x)$ when $f_X(x)>0$.",
+     "sourceRefs": [
+      {
+       "source": "ross-first-course",
+       "locator": "ch. 6, §6.1, §6.4-6.5"
+      },
+      {
+       "source": "mit-18600",
+       "locator": "Fall 2019 Lecture 21 (joint distribution functions)"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "title": "A joint table",
+     "text": "Let $p(0,0)=0.1$, $p(0,1)=0.2$, $p(1,0)=0.3$, $p(1,1)=0.4$. Marginals: $P(X=1)=0.3+0.4=0.7$ and $P(Y=1)=0.2+0.4=0.6$. Conditional: $P(Y=1\\mid X=1)=0.4/0.7=4/7\\approx0.571$. Independence would require $P(X=1,Y=1)=0.7\\cdot0.6=0.42$, but the table gives $0.4$, so $X$ and $Y$ are dependent, though weakly.",
+     "sourceRefs": [
+      {
+       "source": "grinstead-snell",
+       "locator": "ch. 4, §4.1"
+      },
+      {
+       "synthesis": "original numeric example, recomputed"
+      }
+     ]
+    },
+    {
+     "type": "definition",
+     "title": "Independence of random variables",
+     "text": "$X$ and $Y$ are independent if $P(X\\in A,Y\\in B)=P(X\\in A)P(Y\\in B)$ for all reasonable sets $A,B$. Equivalently the joint pmf factors as $p_{X,Y}(x,y)=p_X(x)p_Y(y)$ for all $x,y$, or the joint density factors as $f_{X,Y}(x,y)=f_X(x)f_Y(y)$ almost everywhere, or the joint cdf factors: $F_{X,Y}(x,y)=F_X(x)F_Y(y)$.",
+     "sourceRefs": [
+      {
+       "source": "ross-first-course",
+       "locator": "ch. 6, §6.2"
+      },
+      {
+       "source": "mit-18600",
+       "locator": "Fall 2019 Lectures 21-22 (joint distribution functions; sums of independent random variables)"
+      }
+     ]
+    },
+    {
+     "type": "theorem",
+     "title": "Expectations under independence",
+     "text": "If $X$ and $Y$ are independent and $E|g(X)|,E|h(Y)|$ are finite, then $E[g(X)h(Y)]=E[g(X)]E[h(Y)]$. In particular $E[XY]=E[X]E[Y]$ and $\\mathrm{Cov}(X,Y)=0$.",
+     "proof": "In the discrete case $\\sum_{x,y}g(x)h(y)p_X(x)p_Y(y)$ factors into the product of the two sums; the continuous case factors the double integral similarly. Taking $g(x)=x-E[X]$ and $h(y)=y-E[Y]$ gives zero covariance.",
+     "sourceRefs": [
+      {
+       "source": "ross-first-course",
+       "locator": "ch. 7, §7.4"
+      },
+      {
+       "source": "grinstead-snell",
+       "locator": "ch. 6, §6.3"
+      }
+     ]
+    },
+    {
+     "type": "definition",
+     "title": "Covariance and correlation",
+     "text": "$\\mathrm{Cov}(X,Y)=E[(X-E[X])(Y-E[Y])]=E[XY]-E[X]E[Y]$. Correlation is $\\rho=\\mathrm{Cov}(X,Y)/(\\mathrm{SD}(X)\\mathrm{SD}(Y))$ when both standard deviations are positive and finite; $-1\\le\\rho\\le1$, with equality only for an exact linear relationship.",
+     "sourceRefs": [
+      {
+       "source": "ross-first-course",
+       "locator": "ch. 7, §7.4"
+      },
+      {
+       "source": "grinstead-snell",
+       "locator": "ch. 6, §6.3"
+      }
+     ]
+    },
+    {
+     "type": "counterexample",
+     "title": "Uncorrelated but dependent",
+     "text": "Let $X$ be uniform on $\\{-1,0,1\\}$ and $Y=X^2$. Then $E[X]=0$ and $E[XY]=E[X^3]=0$, so $\\mathrm{Cov}(X,Y)=0$. Yet $X$ and $Y$ are strongly dependent: $P(Y=1\\mid X=0)=0$ while $P(Y=1)=2/3$. Zero covariance rules out linear association only.",
+     "sourceRefs": [
+      {
+       "source": "ross-first-course",
+       "locator": "ch. 7, §7.4"
+      },
+      {
+       "synthesis": "standard counterexample recomputed here"
+      }
+     ]
+    },
+    {
+     "type": "theorem",
+     "title": "Convolution for sums of independent variables",
+     "text": "If $X,Y$ are independent discrete variables, $P(X+Y=s)=\\sum_x p_X(x)p_Y(s-x)$. If independent with densities, $X+Y$ has density $f_{X+Y}(s)=\\int_{-\\infty}^{\\infty}f_X(x)f_Y(s-x)\\,dx$.",
+     "proof": "Condition on the value of $X$: in the discrete case $P(X+Y=s)=\\sum_xP(X=x)P(Y=s-x)$ by independence. The continuous formula is the same conditioning argument with densities, via the cdf and differentiation.",
+     "sourceRefs": [
+      {
+       "source": "ross-first-course",
+       "locator": "ch. 6, §6.3"
+      },
+      {
+       "source": "grinstead-snell",
+       "locator": "ch. 7, §7.1"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "title": "Sum of two independent exponentials",
+     "text": "Let $X,Y$ be independent Exponential$(\\lambda)$. For $s\\ge0$, convolution gives $f_{X+Y}(s)=\\int_0^s\\lambda e^{-\\lambda x}\\lambda e^{-\\lambda(s-x)}dx=\\lambda^2e^{-\\lambda s}\\int_0^s dx=\\lambda^2 s e^{-\\lambda s}$, the gamma density with shape $2$. The mean is $2/\\lambda$, matching linearity.",
+     "sourceRefs": [
+      {
+       "source": "grinstead-snell",
+       "locator": "ch. 7, §7.2"
+      },
+      {
+       "synthesis": "original worked example"
+      }
+     ]
+    },
+    {
+     "type": "warning",
+     "title": "Common error",
+     "text": "Marginals alone do not determine the joint law. Two pairs can share identical marginals yet range from perfectly positively dependent to perfectly negatively dependent, with very different probabilities for sums and extremes. Any claim about combined risk needs a dependence assumption, stated explicitly."
+    },
+    {
+     "type": "diagram",
+     "kind": "table",
+     "caption": "Joint pmf from the worked example, with row and column marginals.",
+     "data": {
+      "headers": [
+       "",
+       "Y=0",
+       "Y=1",
+       "P(X=x)"
+      ],
+      "rows": [
+       [
+        "X=0",
+        0.1,
+        0.2,
+        0.3
+       ],
+       [
+        "X=1",
+        0.3,
+        0.4,
+        0.7
+       ],
+       [
+        "P(Y=y)",
+        0.4,
+        0.6,
+        1.0
+       ]
+      ]
+     }
+    },
+    {
+     "type": "code",
+     "language": "python",
+     "code": "p={(0,0):0.1,(0,1):0.2,(1,0):0.3,(1,1):0.4}\npx1=p[(1,0)]+p[(1,1)]; py1=p[(0,1)]+p[(1,1)]\nprint(round(px1,4),round(py1,4),round(p[(1,1)]/px1,4))  # 0.7 0.6 0.5714",
+     "caption": "Marginals and a conditional probability from the joint table."
+    },
+    {
+     "type": "para",
+     "text": "Conditional expectation $E[Y\\mid X=x]$ averages $Y$ under its conditional distribution given $X=x$, and $E[Y\\mid X]$ is the random variable obtained by plugging in the observed $X$. The tower law $E[E[Y\\mid X]]=E[Y]$ says averaging conditional averages recovers the overall average; it is the engine behind many conditioning arguments.",
+     "sourceRefs": [
+      {
+       "source": "ross-first-course",
+       "locator": "ch. 7, §7.5"
+      },
+      {
+       "source": "mit-18600",
+       "locator": "Fall 2019 Lecture 25 (conditional expectation)"
+      }
+     ]
+    }
+   ],
+   "cards": [
+    {
+     "front": "How do you get a marginal from a joint pmf?",
+     "back": "Sum the joint pmf over all values of the other variable.",
+     "sourceRefs": [
+      {
+       "source": "ross-first-course",
+       "locator": "ch. 6, §6.1"
+      }
+     ]
+    },
+    {
+     "front": "Define independence of X and Y via pmfs.",
+     "back": "$p_{X,Y}(x,y)=p_X(x)p_Y(y)$ for every pair $(x,y)$.",
+     "sourceRefs": [
+      {
+       "source": "ross-first-course",
+       "locator": "ch. 6, §6.2"
+      }
+     ]
+    },
+    {
+     "front": "Formula for $\\mathrm{Cov}(X,Y)$ in raw moments?",
+     "back": "$E[XY]-E[X]E[Y]$.",
+     "sourceRefs": [
+      {
+       "source": "grinstead-snell",
+       "locator": "ch. 6, §6.3"
+      }
+     ]
+    },
+    {
+     "front": "Range and meaning of correlation?",
+     "back": "Between $-1$ and $1$; it measures linear association, with extremes only for exact linear relationships.",
+     "sourceRefs": [
+      {
+       "source": "ross-first-course",
+       "locator": "ch. 7, §7.4"
+      }
+     ]
+    },
+    {
+     "front": "Does zero covariance imply independence?",
+     "back": "No. $X$ uniform on $\\{-1,0,1\\}$ and $Y=X^2$ are uncorrelated but dependent.",
+     "sourceRefs": [
+      {
+       "source": "ross-first-course",
+       "locator": "ch. 7, §7.4"
+      }
+     ]
+    },
+    {
+     "front": "State convolution for a sum of independent discrete variables.",
+     "back": "$P(X+Y=s)=\\sum_x p_X(x)p_Y(s-x)$.",
+     "sourceRefs": [
+      {
+       "source": "grinstead-snell",
+       "locator": "ch. 7, §7.1"
+      }
+     ]
+    },
+    {
+     "front": "State the tower law.",
+     "back": "$E[E[Y\\mid X]]=E[Y]$: averaging conditional expectations gives the unconditional expectation.",
+     "sourceRefs": [
+      {
+       "source": "ross-first-course",
+       "locator": "ch. 7, §7.5"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Joint table p(0,0)=0.1, p(0,1)=0.2, p(1,0)=0.3, p(1,1)=0.4. What is P(X=1)?",
+     "options": [
+      "0.4",
+      "0.7",
+      "0.3",
+      "0.6"
+     ],
+     "answer": 1,
+     "explanation": "$p(1,0)+p(1,1)=0.3+0.4=0.7$.",
+     "sourceRefs": [
+      {
+       "source": "grinstead-snell",
+       "locator": "ch. 4, §4.1"
+      }
+     ]
+    },
+    {
+     "q": "For the joint table $p(0,0)=0.1$, $p(0,1)=0.2$, $p(1,0)=0.3$, $p(1,1)=0.4$, $P(Y=1\\mid X=1)$ equals what?",
+     "options": [
+      "0.60",
+      "3/7",
+      "0.40",
+      "4/7"
+     ],
+     "answer": 3,
+     "explanation": "$p(1,1)/P(X=1)=0.4/0.7=4/7$.",
+     "sourceRefs": [
+      {
+       "source": "ross-first-course",
+       "locator": "ch. 6, §6.4"
+      }
+     ]
+    },
+    {
+     "q": "X and Y independent implies which identity?",
+     "options": [
+      "E[XY] = E[X]E[Y]",
+      "E[XY] equals zero",
+      "Var(X+Y) is zero",
+      "Cov(X,Y) is positive"
+     ],
+     "answer": 0,
+     "explanation": "Independence factors expectations of products, so covariance is zero.",
+     "sourceRefs": [
+      {
+       "source": "ross-first-course",
+       "locator": "ch. 7, §7.4"
+      }
+     ]
+    },
+    {
+     "q": "X uniform on {-1,0,1}, Y = X^2. Cov(X,Y) equals what?",
+     "options": [
+      "-1",
+      "1",
+      "0",
+      "2/3"
+     ],
+     "answer": 2,
+     "explanation": "$E[X]=0$ and $E[XY]=E[X^3]=0$, so covariance is $0$ despite dependence.",
+     "sourceRefs": [
+      {
+       "source": "ross-first-course",
+       "locator": "ch. 7, §7.4"
+      }
+     ]
+    },
+    {
+     "q": "Correlation equal to 1 indicates what?",
+     "options": [
+      "X and Y are independent",
+      "X and Y have equal means",
+      "Joint density is constant",
+      "Exact increasing linear relation"
+     ],
+     "answer": 3,
+     "explanation": "Correlation extremes occur only for exact linear relationships, increasing for +1.",
+     "sourceRefs": [
+      {
+       "source": "grinstead-snell",
+       "locator": "ch. 6, §6.3"
+      }
+     ]
+    },
+    {
+     "q": "Sum of two independent Exponential(lambda) variables has which law?",
+     "options": [
+      "Gamma shape 2, rate lambda",
+      "Uniform on a bounded interval",
+      "Normal with mean 2/lambda",
+      "Exponential with rate 2 lambda"
+     ],
+     "answer": 0,
+     "explanation": "Convolution gives density $\\lambda^2 s e^{-\\lambda s}$, gamma with shape 2.",
+     "sourceRefs": [
+      {
+       "source": "grinstead-snell",
+       "locator": "ch. 7, §7.2"
+      }
+     ]
+    },
+    {
+     "q": "Identical marginals for two pairs guarantee what about joint behavior?",
+     "options": [
+      "Identical correlations",
+      "Identical sum distributions",
+      "Nothing about dependence",
+      "Identical joint distributions"
+     ],
+     "answer": 2,
+     "explanation": "Marginals do not determine dependence; joint laws with the same marginals can differ greatly.",
+     "sourceRefs": [
+      {
+       "source": "mit-18600",
+       "locator": "Fall 2019 Lecture 21 (joint distribution functions)"
+      }
+     ]
+    }
+   ],
+   "practice": [
+    {
+     "kind": "computation",
+     "prompt": "Let $f_{X,Y}(x,y)=2$ for $0<x<y<1$ and zero elsewhere. Find the marginal densities and $P(Y<0.5)$, and determine whether $X$ and $Y$ are independent.",
+     "rubric": [
+      "Integrates over y for f_X",
+      "Integrates over x for f_Y",
+      "Checks normalization",
+      "Computes P(Y<0.5)=0.25",
+      "Tests independence by factorization and concludes dependence"
+     ],
+     "solution": "$f_X(x)=\\int_x^1 2\\,dy=2(1-x)$ for $0<x<1$. $f_Y(y)=\\int_0^y2\\,dx=2y$ for $0<y<1$. Normalization check: $\\int_0^1 f_X(x)\\,dx=\\int_0^1 2(1-x)\\,dx=1$ (equivalently $\\int_0^1\\int_x^1 2\\,dy\\,dx=1$). Then $P(Y<0.5)=\\int_0^{0.5}2y\\,dy=0.25$. Independence would require $f_{X,Y}(x,y)=f_X(x)f_Y(y)$ almost everywhere, but $f_X(x)f_Y(y)=2(1-x)\\cdot2y=4y(1-x)\\ne2$ on the triangle (for instance at $x=0$, $y=1/4$ it equals $1$); equivalently the support $0<x<y<1$ is not a product set. So $X$ and $Y$ are dependent.",
+     "sourceRefs": [
+      {
+       "source": "ross-first-course",
+       "locator": "ch. 6, §6.1"
+      }
+     ]
+    },
+    {
+     "kind": "proof",
+     "prompt": "Prove $-1\\le\\rho\\le1$ for correlation $\\rho$ of variables with positive finite variances.",
+     "rubric": [
+      "Standardizes both variables",
+      "Uses Var(U+V) >= 0 and Var(U-V) >= 0",
+      "Relates variances to 2+2rho and 2-2rho",
+      "Concludes bounds"
+     ],
+     "solution": "Let $U=(X-\\mu_X)/\\sigma_X$ and $V=(Y-\\mu_Y)/\\sigma_Y$, so $E[U]=E[V]=0$, $\\mathrm{Var}(U)=\\mathrm{Var}(V)=1$, and $\\mathrm{Cov}(U,V)=\\rho$. Then $0\\le\\mathrm{Var}(U+V)=2+2\\rho$ gives $\\rho\\ge-1$, and $0\\le\\mathrm{Var}(U-V)=2-2\\rho$ gives $\\rho\\le1$.",
+     "sourceRefs": [
+      {
+       "source": "ross-first-course",
+       "locator": "ch. 7, §7.4"
+      }
+     ]
+    },
+    {
+     "kind": "computation",
+     "prompt": "$X$ and $Y$ are independent with $E[X]=2$, $\\mathrm{Var}(X)=3$, $E[Y]=-1$, $\\mathrm{Var}(Y)=5$. Compute $E[XY]$, $\\mathrm{Var}(X-Y)$, and $E[(X+Y)^2]$.",
+     "rubric": [
+      "Uses independence for E[XY]=-2",
+      "Var(X-Y)=8",
+      "Mean of sum is 1, variance of sum 8",
+      "E[(X+Y)^2]=9"
+     ],
+     "solution": "$E[XY]=E[X]E[Y]=-2$. $\\mathrm{Var}(X-Y)=3+5=8$. $X+Y$ has mean $1$ and variance $8$, so $E[(X+Y)^2]=8+1^2=9$.",
+     "sourceRefs": [
+      {
+       "source": "grinstead-snell",
+       "locator": "ch. 6, §6.3"
+      }
+     ]
+    }
+   ],
+   "codeNote": "Python checks joint-table marginals, conditionals, and covariance arithmetic.",
+   "lecture": {
+    "shortOutline": [
+     "Why joint laws matter",
+     "Joint pmfs and densities",
+     "Marginals and conditionals",
+     "Independence",
+     "Covariance and correlation",
+     "Uncorrelated but dependent",
+     "Convolution for sums",
+     "Dependence warnings"
+    ],
+    "deepOutline": [
+     "Pairs of random variables",
+     "Joint mass and density",
+     "Marginal distributions",
+     "Conditional distributions",
+     "Independence criteria",
+     "Products under independence",
+     "Covariance definition",
+     "Correlation bounds",
+     "Zero covariance counterexample",
+     "Sums by convolution",
+     "Exponential sum to gamma",
+     "Conditional expectation and tower law"
+    ]
+   }
+  },
+  {
+   "id": "moment-generating-and-characteristic-functions",
+   "title": "Moment generating & characteristic functions",
+   "minutes": 195,
+   "accelerated": true,
+   "prereqs": [
+    "joint-distributions-and-independence",
+    "complex-numbers-i-polar-form"
+   ],
+   "entry": "A distribution can be encoded by a single function that packages all of its moments (averages of powers of the variable, such as $E[X]$ and $E[X^2]$), and that encoding turns hard questions about sums of independent variables into multiplication. Moment generating functions do this when they exist; characteristic functions do it always, at the price of complex numbers. With them, the sum of independent Poisson counts, the stability of the normal family under addition, and eventually the central limit theorem become calculations rather than convolutions. They also identify distributions uniquely, so matching transforms is a proof that two laws agree. The main cautions are existence: some heavy-tailed laws have no moment generating function at all, even when many moments are finite.",
+   "objectives": [
+    "Compute mgfs of standard distributions and extract moments",
+    "Use mgf products to identify sums of independent variables",
+    "State uniqueness for mgfs and characteristic functions",
+    "Explain why characteristic functions always exist and mgfs may not"
+   ],
+   "blocks": [
+    {
+     "type": "heading",
+     "text": "Encoding a law by a transform"
+    },
+    {
+     "type": "definition",
+     "title": "Moment generating function",
+     "text": "The moment generating function (mgf) of $X$ is $M_X(t)=E[e^{tX}]$ for real $t$ where the expectation is finite. It is useful when $M_X(t)$ is finite for all $t$ in an open interval around $0$. Note $M_X(0)=1$ always.",
+     "sourceRefs": [
+      {
+       "source": "ross-first-course",
+       "locator": "ch. 7, §7.7"
+      },
+      {
+       "source": "grinstead-snell",
+       "locator": "ch. 10, §10.1"
+      }
+     ]
+    },
+    {
+     "type": "theorem",
+     "title": "Moments from derivatives",
+     "text": "If $M_X(t)$ is finite in an open interval around $0$, then all moments $E[X^k]$ are finite and $M_X^{(k)}(0)=E[X^k]$ for $k=1,2,\\ldots$. Equivalently $M_X(t)=\\sum_{k=0}^{\\infty}E[X^k]t^k/k!$ near zero.",
+     "proof": "Differentiating $E[e^{tX}]$ under the expectation is justified when the mgf is finite in a neighborhood of zero, since $e^{tX}$ then dominates polynomial factors. Each derivative brings down a factor of $X$, and setting $t=0$ leaves $E[X^k]$.",
+     "sourceRefs": [
+      {
+       "source": "ross-first-course",
+       "locator": "ch. 7, §7.7"
+      },
+      {
+       "source": "mit-18600",
+       "locator": "Fall 2019 Lecture 26 (moment generating functions)"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "title": "Poisson mgf and moments",
+     "text": "For $X\\sim\\mathrm{Poisson}(\\lambda)$, $M_X(t)=\\sum_k e^{tk}e^{-\\lambda}\\lambda^k/k!=e^{-\\lambda}\\sum_k(\\lambda e^t)^k/k!=\\exp(\\lambda(e^t-1))$. Then $M_X'(t)=\\lambda e^t M_X(t)$, so $E[X]=M_X'(0)=\\lambda$, and $M_X''(0)=\\lambda+\\lambda^2$, giving $\\mathrm{Var}(X)=M_X''(0)-(M_X'(0))^2=\\lambda$.",
+     "sourceRefs": [
+      {
+       "source": "grinstead-snell",
+       "locator": "ch. 10, §10.1"
+      },
+      {
+       "synthesis": "original derivation"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "title": "Normal mgf",
+     "text": "For $Z\\sim N(0,1)$, completing the square in $E[e^{tZ}]=\\int e^{tz}(2\\pi)^{-1/2}e^{-z^2/2}dz$ gives $e^{t^2/2}\\int(2\\pi)^{-1/2}e^{-(z-t)^2/2}dz=e^{t^2/2}$. Hence $X\\sim N(\\mu,\\sigma^2)$ has $M_X(t)=\\exp(\\mu t+\\sigma^2t^2/2)$, using $X=\\mu+\\sigma Z$ and $E[e^{t(\\mu+\\sigma Z)}]=e^{\\mu t}M_Z(\\sigma t)$.",
+     "sourceRefs": [
+      {
+       "source": "ross-first-course",
+       "locator": "ch. 7, §7.7"
+      },
+      {
+       "synthesis": "original derivation"
+      }
+     ]
+    },
+    {
+     "type": "theorem",
+     "title": "Products for independent sums and uniqueness",
+     "text": "If $X,Y$ are independent, $M_{X+Y}(t)=M_X(t)M_Y(t)$ wherever both sides are finite. If two distributions have mgfs finite and equal on an open interval around $0$, the distributions are identical.",
+     "proof": "$M_{X+Y}(t)=E[e^{tX}e^{tY}]=E[e^{tX}]E[e^{tY}]$ by independence. Uniqueness is a standard analytic result: the mgf determines the characteristic function near zero, and analytic continuation plus Fourier inversion recover the law; a full proof belongs to a measure-theoretic course.",
+     "sourceRefs": [
+      {
+       "source": "ross-first-course",
+       "locator": "ch. 7, §7.7"
+      },
+      {
+       "source": "mit-18600",
+       "locator": "Fall 2019 Lecture 26 (moment generating functions)"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "title": "Sum of independent Poisson counts",
+     "text": "If $X\\sim\\mathrm{Poisson}(2)$ and $Y\\sim\\mathrm{Poisson}(3)$ independently, $M_{X+Y}(t)=\\exp(2(e^t-1))\\exp(3(e^t-1))=\\exp(5(e^t-1))$, the Poisson$(5)$ mgf. By uniqueness $X+Y\\sim\\mathrm{Poisson}(5)$; for instance $P(X+Y=2)=e^{-5}25/2\\approx0.0842$.",
+     "sourceRefs": [
+      {
+       "source": "grinstead-snell",
+       "locator": "ch. 7, §7.1"
+      },
+      {
+       "synthesis": "original numeric example, recomputed"
+      }
+     ]
+    },
+    {
+     "type": "definition",
+     "title": "Characteristic function",
+     "text": "The characteristic function of $X$ is $\\varphi_X(t)=E[e^{itX}]$ for real $t$, where $i=\\sqrt{-1}$. Since $|e^{itX}|=1$, the expectation always exists and $|\\varphi_X(t)|\\le1$, with $\\varphi_X(0)=1$. Independent sums again multiply: $\\varphi_{X+Y}(t)=\\varphi_X(t)\\varphi_Y(t)$.",
+     "sourceRefs": [
+      {
+       "source": "durrett-probability",
+       "locator": "ch. 3, §3.3"
+      }
+     ]
+    },
+    {
+     "type": "theorem",
+     "title": "Uniqueness and continuity for characteristic functions",
+     "text": "A characteristic function determines its distribution uniquely. Moreover, if $\\varphi_{X_n}(t)\\to\\varphi(t)$ for every real $t$ and $\\varphi$ is continuous at $0$, then $\\varphi$ is the characteristic function of some distribution and $X_n$ converges in distribution to a variable with that law (Levy continuity theorem), where convergence in distribution means $P(X_n\\le t)\\to P(X\\le t)$ at every continuity point $t$ of the limiting cdf, a notion developed in the central limit theorem unit.",
+     "proof": "Uniqueness follows from Fourier inversion: interval probabilities are recovered as limits of integrals involving $\\varphi_X$. The continuity statement is Levy theorem, stated here without proof; it is the standard route to the central limit theorem via pointwise convergence of characteristic functions.",
+     "sourceRefs": [
+      {
+       "source": "durrett-probability",
+       "locator": "ch. 3, §3.3"
+      }
+     ]
+    },
+    {
+     "type": "counterexample",
+     "title": "No mgf: Cauchy distribution",
+     "text": "The standard Cauchy density $f(x)=1/(\\pi(1+x^2))$ has $E[e^{tX}]=\\infty$ for every $t\\ne0$, because $e^{tx}/(1+x^2)$ is not integrable on the side where $tx\\to+\\infty$. Even $E|X|$ is infinite. Yet its characteristic function exists and equals $\\varphi_X(t)=e^{-|t|}$, so transform methods still apply through $\\varphi_X$.",
+     "sourceRefs": [
+      {
+       "source": "durrett-probability",
+       "locator": "ch. 3, §3.3"
+      },
+      {
+       "synthesis": "standard example with verification sketched"
+      }
+     ]
+    },
+    {
+     "type": "warning",
+     "title": "Common error",
+     "text": "Finite moments do not guarantee an mgf. The lognormal distribution has finite moments of all orders, yet $E[e^{tX}]=\\infty$ for $t>0$, so the mgf method and its uniqueness conclusion are unavailable. Separately, moments alone need not determine a law: the lognormal is in fact moment-indeterminate, meaning a different distribution shares all its moments, but that is a further fact, not a consequence of the missing mgf. Check that an mgf is finite on an interval around zero before differentiating it or invoking uniqueness."
+    },
+    {
+     "type": "diagram",
+     "kind": "plot",
+     "caption": "Characteristic function of a variable taking values -1 and 1 with equal probability: phi(t) = cos(t).",
+     "data": {
+      "fn": "cos(x)",
+      "xMin": -6.2832,
+      "xMax": 6.2832
+     }
+    },
+    {
+     "type": "code",
+     "language": "python",
+     "code": "import mpmath as mp\n# numeric derivative of Poisson(3) mgf at 0 estimates E[X]=3\nM=lambda t: mp.e**(3*(mp.e**t-1))\nprint(mp.diff(M,0))  # 3.0",
+     "caption": "Differentiating the Poisson mgf numerically at zero recovers the mean."
+    },
+    {
+     "type": "list",
+     "items": [
+      "Bernoulli$(p)$: $M(t)=1-p+pe^t$.",
+      "Binomial$(n,p)$: $M(t)=(1-p+pe^t)^n$, a product of Bernoulli mgfs.",
+      "Exponential$(\\lambda)$: $M(t)=\\lambda/(\\lambda-t)$ for $t<\\lambda$.",
+      "Normal$(\\mu,\\sigma^2)$: $M(t)=\\exp(\\mu t+\\sigma^2t^2/2)$; sums of independent normals are normal."
+     ]
+    }
+   ],
+   "cards": [
+    {
+     "front": "Define the mgf of X.",
+     "back": "$M_X(t)=E[e^{tX}]$, useful when finite on an open interval around $0$.",
+     "sourceRefs": [
+      {
+       "source": "ross-first-course",
+       "locator": "ch. 7, §7.7"
+      }
+     ]
+    },
+    {
+     "front": "How are moments recovered from an mgf?",
+     "back": "$E[X^k]=M_X^{(k)}(0)$, the $k$-th derivative at zero.",
+     "sourceRefs": [
+      {
+       "source": "grinstead-snell",
+       "locator": "ch. 10, §10.1"
+      }
+     ]
+    },
+    {
+     "front": "Mgf of a sum of independent variables?",
+     "back": "The product of the individual mgfs, wherever they are finite.",
+     "sourceRefs": [
+      {
+       "source": "ross-first-course",
+       "locator": "ch. 7, §7.7"
+      }
+     ]
+    },
+    {
+     "front": "State the Poisson$(\\lambda)$ mgf.",
+     "back": "$\\exp(\\lambda(e^t-1))$.",
+     "sourceRefs": [
+      {
+       "source": "grinstead-snell",
+       "locator": "ch. 10, §10.1"
+      }
+     ]
+    },
+    {
+     "front": "Why does a characteristic function always exist?",
+     "back": "$|e^{itX}|=1$, so $E[e^{itX}]$ is always finite and bounded by one in absolute value.",
+     "sourceRefs": [
+      {
+       "source": "durrett-probability",
+       "locator": "ch. 3, §3.3"
+      }
+     ]
+    },
+    {
+     "front": "Give a law with no mgf away from zero.",
+     "back": "Standard Cauchy: $E[e^{tX}]=\\infty$ for $t\\ne0$, while $\\varphi_X(t)=e^{-|t|}$ exists.",
+     "sourceRefs": [
+      {
+       "source": "durrett-probability",
+       "locator": "ch. 3, §3.3"
+      }
+     ]
+    },
+    {
+     "front": "What does mgf uniqueness let you conclude?",
+     "back": "If mgfs agree on an interval around zero, the distributions are identical.",
+     "sourceRefs": [
+      {
+       "source": "ross-first-course",
+       "locator": "ch. 7, §7.7"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "For $X\\sim\\mathrm{Poisson}(\\lambda)$, $M_X(t)$ equals what?",
+     "options": [
+      "$\\lambda/(\\lambda-t)$",
+      "$(1-p+pe^t)^n$",
+      "$\\exp(\\lambda t^2/2)$",
+      "$\\exp(\\lambda(e^t-1))$"
+     ],
+     "answer": 3,
+     "explanation": "Summing the pmf against $e^{tk}$ gives $\\exp(\\lambda(e^t-1))$.",
+     "sourceRefs": [
+      {
+       "source": "grinstead-snell",
+       "locator": "ch. 10, §10.1"
+      }
+     ]
+    },
+    {
+     "q": "$M_X'(0)$ and $M_X''(0)$ give which quantities?",
+     "options": [
+      "$P(X>0)$ and $P(X<0)$",
+      "$E[X]$ and $E[X^2]$ respectively",
+      "$E[X]$ and $\\mathrm{Var}(X)$ directly",
+      "Median and mode of the law"
+     ],
+     "answer": 1,
+     "explanation": "Derivatives at zero give raw moments; variance needs $E[X^2]-(E[X])^2$.",
+     "sourceRefs": [
+      {
+       "source": "ross-first-course",
+       "locator": "ch. 7, §7.7"
+      }
+     ]
+    },
+    {
+     "q": "Independent Poisson(2) and Poisson(3) variables sum to which law?",
+     "options": [
+      "Normal with mean 5",
+      "Binomial with n equal 5",
+      "Poisson with mean 6",
+      "Poisson with mean 5"
+     ],
+     "answer": 3,
+     "explanation": "Mgfs multiply to $\\exp(5(e^t-1))$, the Poisson(5) mgf.",
+     "sourceRefs": [
+      {
+       "source": "grinstead-snell",
+       "locator": "ch. 7, §7.1"
+      }
+     ]
+    },
+    {
+     "q": "Characteristic functions exist for which distributions?",
+     "options": [
+      "Only discrete distributions",
+      "Only distributions with mgfs",
+      "Every distribution, always",
+      "Only bounded distributions"
+     ],
+     "answer": 2,
+     "explanation": "$|e^{itX}|=1$ makes $E[e^{itX}]$ finite for every law.",
+     "sourceRefs": [
+      {
+       "source": "durrett-probability",
+       "locator": "ch. 3, §3.3"
+      }
+     ]
+    },
+    {
+     "q": "Standard normal mgf $M_Z(t)$ equals what?",
+     "options": [
+      "$e^{t^2/2}$",
+      "$1/(1-t)$",
+      "$e^{|t|}$",
+      "$e^{-t^2/2}$"
+     ],
+     "answer": 0,
+     "explanation": "Completing the square in the defining integral gives $e^{t^2/2}$.",
+     "sourceRefs": [
+      {
+       "source": "ross-first-course",
+       "locator": "ch. 7, §7.7"
+      }
+     ]
+    },
+    {
+     "q": "Sum of independent N(1,4) and N(2,9) variables is what?",
+     "options": [
+      "N(3,13) by adding variances",
+      "N(3,36) by multiplying",
+      "N(3,5) by adding sds",
+      "Not normal in general"
+     ],
+     "answer": 0,
+     "explanation": "Normal mgfs multiply: means add and variances add, giving $N(3,13)$.",
+     "sourceRefs": [
+      {
+       "source": "grinstead-snell",
+       "locator": "ch. 7, §7.2"
+      }
+     ]
+    },
+    {
+     "q": "Finite moments of all orders guarantee what about the mgf?",
+     "options": [
+      "Mgf equals characteristic",
+      "Nothing; mgf may diverge",
+      "Mgf finite near zero",
+      "Mgf determines the law"
+     ],
+     "answer": 1,
+     "explanation": "The lognormal has all moments finite but no mgf for $t>0$.",
+     "sourceRefs": [
+      {
+       "source": "ross-first-course",
+       "locator": "ch. 7, §7.7"
+      }
+     ]
+    }
+   ],
+   "practice": [
+    {
+     "kind": "computation",
+     "prompt": "Derive the mgf of $X\\sim\\mathrm{Exponential}(\\lambda)$, state where it is finite, and recover $E[X]$ and $\\mathrm{Var}(X)$.",
+     "rubric": [
+      "Integrates lambda e^{-(lambda-t)x}",
+      "Finite exactly for t<lambda",
+      "M(t)=lambda/(lambda-t)",
+      "Mean 1/lambda, variance 1/lambda^2"
+     ],
+     "solution": "$M_X(t)=\\int_0^{\\infty}e^{tx}\\lambda e^{-\\lambda x}dx=\\lambda\\int_0^{\\infty}e^{-(\\lambda-t)x}dx=\\lambda/(\\lambda-t)$ for $t<\\lambda$, and the integral diverges for $t\\ge\\lambda$. $M_X'(t)=\\lambda/(\\lambda-t)^2$, so $E[X]=1/\\lambda$. $M_X''(0)=2/\\lambda^2$, so $\\mathrm{Var}(X)=2/\\lambda^2-1/\\lambda^2=1/\\lambda^2$.",
+     "sourceRefs": [
+      {
+       "source": "ross-first-course",
+       "locator": "ch. 7, §7.7"
+      }
+     ]
+    },
+    {
+     "kind": "proof",
+     "prompt": "Using mgfs, prove that the sum of independent Binomial$(n,p)$ and Binomial$(m,p)$ variables is Binomial$(n+m,p)$. Note where the common $p$ is used.",
+     "rubric": [
+      "Writes both mgfs",
+      "Multiplies to power n+m",
+      "Recognizes binomial mgf",
+      "Invokes uniqueness; common p essential"
+     ],
+     "solution": "Mgfs are $(1-p+pe^t)^n$ and $(1-p+pe^t)^m$; independence makes the sum mgf their product $(1-p+pe^t)^{n+m}$, the Binomial$(n+m,p)$ mgf. Uniqueness gives the law. With different success probabilities the bases differ and the product is not a binomial mgf.",
+     "sourceRefs": [
+      {
+       "source": "grinstead-snell",
+       "locator": "ch. 10, §10.1"
+      }
+     ]
+    },
+    {
+     "kind": "computation",
+     "prompt": "Let $X$ take values $-1$ and $1$ with probability $1/2$ each. Compute $\\varphi_X(t)$, and the characteristic function of the sum of two independent copies. Identify the sum distribution.",
+     "rubric": [
+      "phi_X(t)=cos t",
+      "Square gives cos^2 t",
+      "Sum takes -2,0,2 with probs 1/4,1/2,1/4",
+      "Matches (e^{-2it}+2+e^{2it})/4"
+     ],
+     "solution": "$\\varphi_X(t)=\\tfrac12e^{-it}+\\tfrac12e^{it}=\\cos t$. For two independent copies, $\\varphi_{X+Y}(t)=\\cos^2t=(1+\\cos2t)/2$. The sum $S$ takes $-2,0,2$ with probabilities $1/4,1/2,1/4$, and indeed $\\varphi_S(t)=\\tfrac14e^{-2it}+\\tfrac12+\\tfrac14e^{2it}=(1+\\cos2t)/2$.",
+     "sourceRefs": [
+      {
+       "synthesis": "original computation with characteristic functions"
+      }
+     ]
+    }
+   ],
+   "codeNote": "Python differentiates mgfs numerically as a check; derivations and uniqueness arguments are analytic.",
+   "lecture": {
+    "shortOutline": [
+     "Encoding laws by transforms",
+     "Mgf definition",
+     "Moments from derivatives",
+     "Poisson and normal mgfs",
+     "Independent sums multiply",
+     "Uniqueness",
+     "Characteristic functions",
+     "Existence warnings"
+    ],
+    "deepOutline": [
+     "Why transforms help",
+     "Moment generating functions",
+     "Differentiating at zero",
+     "Bernoulli to binomial",
+     "Poisson mgf derivation",
+     "Normal mgf by completing square",
+     "Products for independent sums",
+     "Mgf uniqueness",
+     "Characteristic functions",
+     "Levy continuity statement",
+     "Cauchy and lognormal warnings",
+     "Bridge to limit theorems"
+    ]
+   }
+  }
+ ]
+}

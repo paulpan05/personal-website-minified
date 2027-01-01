@@ -1,0 +1,3198 @@
+{
+ "section": {
+  "id": "calculus-1",
+  "number": 3,
+  "title": "Calculus I — Single Variable",
+  "tagline": "Limits, derivatives, and integrals of functions of one variable, from first principles through series, polar curves, and numerical methods.",
+  "overview": "This section develops single-variable calculus from the limit concept through differentiation rules and applications, the mean value theorem, optimization, and the Riemann integral, reaching the fundamental theorem, which identifies integration and differentiation as inverse operations. It then continues with integration techniques, improper integrals, sequences and series, power series and Taylor approximation, parametric and polar curves, a preview of differential equations, and numerical integration with error bounds.",
+  "normalWeeks": 7,
+  "acceleratedWeeks": 4
+ },
+ "sources": [
+  {
+   "id": "openstax-calculus-vol-2",
+   "title": "Calculus, Volume 2",
+   "author": "Gilbert Strang and Edwin Herman (OpenStax)",
+   "kind": "open-textbook",
+   "publisher": "OpenStax, Rice University"
+  },
+  {
+   "id": "active-calculus",
+   "title": "Active Calculus",
+   "author": "Matthew Boelkins, David Austin, and Steven Schlicker",
+   "kind": "open-textbook",
+   "publisher": "Grand Valley State University (open edition)"
+  },
+  {
+   "id": "spivak-calculus",
+   "title": "Calculus",
+   "author": "Michael Spivak",
+   "kind": "textbook",
+   "publisher": "Publish or Perish"
+  },
+  {
+   "id": "mit-18-01sc",
+   "title": "Single Variable Calculus (18.01SC)",
+   "author": "Massachusetts Institute of Technology",
+   "kind": "university-course",
+   "publisher": "MIT OpenCourseWare"
+  },
+  {
+   "id": "mit-es-1803",
+   "title": "Differential Equations (ES.1803)",
+   "author": "Massachusetts Institute of Technology",
+   "kind": "university-course",
+   "publisher": "MIT OpenCourseWare"
+  }
+ ],
+ "units": [
+  {
+   "id": "integration-techniques",
+   "title": "Integration techniques",
+   "minutes": 210,
+   "accelerated": true,
+   "prereqs": [
+    "fundamental-theorem",
+    "derivatives-and-rules"
+   ],
+   "entry": "Differentiation follows a short list of rules, but integration is a search problem: given a function, find another function whose derivative it is. This unit builds a toolbox for that search. Integration by parts reverses the product rule, trigonometric substitutions turn square roots into triangles, and partial fractions split a complicated rational function into simple pieces. The skill is not memorizing recipes but recognizing structure: a product suggests parts, a root such as the square root of one minus x squared suggests a sine substitution, and a quotient of polynomials suggests decomposition. Choosing well turns an apparently impossible integral into a routine one.",
+   "objectives": [
+    "Choose between substitution, parts, trigonometric methods, and partial fractions from the structure of an integrand",
+    "Apply integration by parts, including definite integrals and repeated use",
+    "Evaluate trigonometric integrals and trigonometric substitutions with correct limits",
+    "Decompose rational functions into partial fractions and integrate each term",
+    "Verify an antiderivative by differentiating it"
+   ],
+   "blocks": [
+    {
+     "type": "heading",
+     "text": "A toolbox, not a single rule"
+    },
+    {
+     "type": "para",
+     "text": "An antiderivative of $f$ is a function $F$ with $F'=f$. Substitution reverses the chain rule and parts reverses the product rule; the other methods in this unit rewrite the integrand until one of those reversals, or a standard form, applies. Always finish by differentiating the answer mentally: it is the cheapest correctness check in calculus. Substitution in formula form: if $g'$ is continuous on $[a,b]$ and $f$ is continuous on the range of $g$ there, then with $u=g(x)$, $\\int_a^b f(g(x))g'(x)\\,dx=\\int_{g(a)}^{g(b)} f(u)\\,du$, changing the limits to $u$-values; it applies whenever an inner function's derivative appears as a factor, as in $\\int 2x(x^2+1)^3\\,dx$ with $u=x^2+1$.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-2",
+       "locator": "ch. 1, §1.5"
+      },
+      {
+       "source": "openstax-calculus-vol-2",
+       "locator": "ch. 3, §3.1"
+      }
+     ]
+    },
+    {
+     "type": "theorem",
+     "title": "Integration by parts",
+     "text": "If $u$ and $v$ are differentiable on $[a,b]$ with $u'$ and $v'$ continuous there, then $$\\int_a^b u\\,dv=[uv]_a^b-\\int_a^b v\\,du.$$ Choose $u$ so that differentiating it simplifies the integrand, and $dv$ so that integrating it is easy.",
+     "proof": "The product rule gives $(uv)'=u'v+uv'$. Continuity of $u'$ and $v'$ makes both terms on the right integrable; differentiability alone does not, as $u=x^2\\sin(1/x^2)$ with $u(0)=0$ and $v=1$ on $[0,1]$ shows, where $u'$ is unbounded near $0$. Integrate both sides from $a$ to $b$ and rearrange; the fundamental theorem evaluates the left side as $[uv]_a^b$.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-2",
+       "locator": "ch. 3, §3.1"
+      },
+      {
+       "source": "mit-18-01sc",
+       "locator": "Unit 4, integration by parts"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "title": "Parts with a polynomial times an exponential",
+     "text": "Evaluate $\\int_0^1 xe^x\\,dx$. Take $u=x$ and $dv=e^x dx$, so $du=dx$ and $v=e^x$. Then the integral equals $[xe^x]_0^1-\\int_0^1 e^x dx=e-(e-1)=1$. Differentiating $xe^x-e^x$ gives $xe^x$, confirming the antiderivative.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-2",
+       "locator": "ch. 3, §3.1"
+      }
+     ]
+    },
+    {
+     "type": "heading",
+     "text": "Trigonometric integrals and substitutions"
+    },
+    {
+     "type": "para",
+     "text": "Odd powers of sine or cosine let you peel off one factor to become the differential of the other. For roots, match the form to a triangle identity: $\\sqrt{a^2-x^2}$ suggests $x=a\\sin\\theta$, $\\sqrt{a^2+x^2}$ suggests $x=a\\tan\\theta$, and $\\sqrt{x^2-a^2}$ suggests $x=a\\sec\\theta$. The needed derivative identities are $(\\tan\\theta)'=\\sec^2\\theta$ and $(\\sec\\theta)'=\\sec\\theta\\tan\\theta$. Removing the square root needs a sign restriction on $\\theta$ (take $a>0$): with $x=a\\sin\\theta$ and $\\theta\\in[-\\pi/2,\\pi/2]$, $\\sqrt{a^2-x^2}=a\\cos\\theta$ since $\\cos\\theta\\ge0$ there; with $x=a\\tan\\theta$ and $\\theta\\in(-\\pi/2,\\pi/2)$, $\\sqrt{a^2+x^2}=a\\sec\\theta$ since $\\sec\\theta>0$ there; with $x=a\\sec\\theta$, $\\sqrt{x^2-a^2}=a|\\tan\\theta|$, and the sign of $\\tan\\theta$ on the chosen branch (for instance $\\theta\\in[0,\\pi/2)$ when $x\\ge a$) decides whether the absolute value can be dropped. In a definite integral, convert the limits to the new variable instead of converting back.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-2",
+       "locator": "ch. 3, §§3.2-3.3"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "title": "An odd power of sine",
+     "text": "$\\int_0^{\\pi/2}\\sin^3 x\\,dx=\\int_0^{\\pi/2}(1-\\cos^2 x)\\sin x\\,dx$. With $u=\\cos x$, $du=-\\sin x\\,dx$, the limits become $u=1$ to $u=0$, giving $\\int_0^1(1-u^2)\\,du=1-\\frac13=\\frac23$.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-2",
+       "locator": "ch. 3, §3.2"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "title": "A root that is a quarter circle",
+     "text": "$\\int_0^1\\sqrt{1-x^2}\\,dx$ is the area of a quarter of the unit circle, so it should equal $\\pi/4$. Indeed, $x=\\sin\\theta$ gives $dx=\\cos\\theta\\,d\\theta$ and $\\sqrt{1-x^2}=\\cos\\theta$ for $\\theta$ in $[0,\\pi/2]$, so the integral is $\\int_0^{\\pi/2}\\cos^2\\theta\\,d\\theta$. The half-angle identity $\\cos^2\\theta=(1+\\cos2\\theta)/2$ gives $\\int_0^{\\pi/2}\\cos^2\\theta\\,d\\theta=\\left[\\theta/2+\\sin2\\theta/4\\right]_0^{\\pi/2}=\\pi/4$.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-2",
+       "locator": "ch. 3, §3.3"
+      },
+      {
+       "source": "spivak-calculus",
+       "locator": "ch. 19, integration in elementary terms"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "title": "Repeated parts, tangent and secant substitutions",
+     "text": "Repeated parts: $\\int_0^1x^2e^x\\,dx$ with $u=x^2$, $dv=e^xdx$ gives $[x^2e^x]_0^1-\\int_0^1 2xe^x\\,dx=e-2\\cdot1=e-2\\approx0.718$, using $\\int_0^1xe^x\\,dx=1$ from the earlier example; each application lowers the polynomial degree. Tangent substitution: in $\\int_0^1\\frac{dx}{(1+x^2)^{3/2}}$ take $x=\\tan\\theta$, so $dx=\\sec^2\\theta\\,d\\theta$ (using $(\\tan\\theta)'=\\sec^2\\theta$) and $(1+x^2)^{3/2}=\\sec^3\\theta$, with no absolute value needed because $\\sec\\theta>0$ for $\\theta$ between the limits $0$ and $\\pi/4$; the limits become $0$ to $\\pi/4$ and the integral is $\\int_0^{\\pi/4}\\cos\\theta\\,d\\theta=\\sin(\\pi/4)=1/\\sqrt{2}\\approx0.707$. Secant substitution: in $\\int_{\\sqrt{2}}^{2}\\frac{dx}{x\\sqrt{x^2-1}}$ take $x=\\sec\\theta$ for $\\theta$ in $[\\pi/4,\\pi/3]$, so $dx=\\sec\\theta\\tan\\theta\\,d\\theta$ (using $(\\sec\\theta)'=\\sec\\theta\\tan\\theta$) and $\\sqrt{x^2-1}=\\tan\\theta$, the absolute value being droppable because $\\tan\\theta\\ge0$ on $[\\pi/4,\\pi/3]$; the integrand collapses to $d\\theta$ and the value is $\\pi/3-\\pi/4=\\pi/12\\approx0.262$. Tabular bookkeeping organizes repeated parts when one factor is a polynomial: list successive derivatives of $x^2$ ($x^2$, $2x$, $2$, $0$) beside successive integrals of $e^x$ (each $e^x$), pair them diagonally with alternating signs $+,-,+$, and add: $x^2e^x-2xe^x+2e^x=e^x(x^2-2x+2)$, whose value from $0$ to $1$ is $e-2$, as above.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-2",
+       "locator": "ch. 3, §3.1"
+      },
+      {
+       "source": "openstax-calculus-vol-2",
+       "locator": "ch. 3, §3.3"
+      }
+     ]
+    },
+    {
+     "type": "heading",
+     "text": "Partial fractions"
+    },
+    {
+     "type": "definition",
+     "title": "Partial fraction decomposition",
+     "text": "A proper rational function (numerator degree below denominator degree) with a factored denominator can be written as a sum of simpler fractions. For a linear factor $(x-r)$ occurring with multiplicity $m$, include one term $A_j/(x-r)^j$ for every power $j=1,\\ldots,m$. For an irreducible quadratic factor $(x^2+px+q)$ occurring with multiplicity $m$, include one term $(A_jx+B_j)/(x^2+px+q)^j$ for every power $j=1,\\ldots,m$ — every intermediate power is needed, not just the highest. If the fraction is improper, divide first. Repeated-factor example: $\\frac{x^2+2}{(x^2+1)^2}$ needs both powers of the repeated irreducible quadratic, $\\frac{x^2+2}{(x^2+1)^2}=\\frac{Ax+B}{x^2+1}+\\frac{Cx+D}{(x^2+1)^2}$, and matching coefficients gives $A=C=0$, $B=D=1$, i.e. $\\frac{x^2+2}{(x^2+1)^2}=\\frac{1}{x^2+1}+\\frac{1}{(x^2+1)^2}$, as recombining over the common denominator $(x^2+1)^2$ confirms: $(x^2+1)+1=x^2+2$.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-2",
+       "locator": "ch. 3, §3.4"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "title": "Splitting a rational function",
+     "text": "For $\\int_0^1\\frac{2x+3}{(x+1)(x+2)}\\,dx$, write the integrand as $\\frac{A}{x+1}+\\frac{B}{x+2}$. Clearing denominators gives $2x+3=A(x+2)+B(x+1)$, so $A+B=2$ and $2A+B=3$, hence $A=B=1$. The integral is $[\\ln(x+1)+\\ln(x+2)]_0^1=\\ln 2+\\ln 3-\\ln 2=\\ln 3\\approx1.099$.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-2",
+       "locator": "ch. 3, §3.4"
+      }
+     ]
+    },
+    {
+     "type": "warning",
+     "title": "Common error",
+     "text": "Not every elementary function has an elementary antiderivative: $\\int e^{-x^2}\\,dx$ and $\\int \\frac{\\sin x}{x}\\,dx$ provably cannot be expressed with finitely many elementary functions. Failing to find a trick is sometimes a theorem, not a lack of effort; such integrals are handled numerically or defined as new special functions.",
+     "sourceRefs": [
+      {
+       "source": "spivak-calculus",
+       "locator": "ch. 19, integration in elementary terms"
+      }
+     ]
+    },
+    {
+     "type": "diagram",
+     "kind": "table",
+     "caption": "First move by integrand structure",
+     "data": {
+      "headers": [
+       "Structure",
+       "First move",
+       "Watch for"
+      ],
+      "rows": [
+       [
+        "polynomial times exp/trig",
+        "parts, polynomial as u",
+        "repeat until polynomial vanishes"
+       ],
+       [
+        "odd power of sin or cos",
+        "peel one factor, substitute",
+        "even powers need half-angle"
+       ],
+       [
+        "root of a^2-x^2",
+        "x = a sin(theta)",
+        "convert limits"
+       ],
+       [
+        "rational function",
+        "divide, then partial fractions",
+        "repeated and quadratic factors"
+       ]
+      ]
+     }
+    }
+   ],
+   "cards": [
+    {
+     "front": "State integration by parts.",
+     "back": "$\\int u\\,dv=uv-\\int v\\,du$; it reverses the product rule.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-2",
+       "locator": "ch. 3, §3.1"
+      }
+     ]
+    },
+    {
+     "front": "Which substitution fits $\\sqrt{a^2-x^2}$?",
+     "back": "$x=a\\sin\\theta$, since $1-\\sin^2\\theta=\\cos^2\\theta$.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-2",
+       "locator": "ch. 3, §3.3"
+      }
+     ]
+    },
+    {
+     "front": "Which substitution fits $\\sqrt{a^2+x^2}$?",
+     "back": "$x=a\\tan\\theta$, since $1+\\tan^2\\theta=\\sec^2\\theta$.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-2",
+       "locator": "ch. 3, §3.3"
+      }
+     ]
+    },
+    {
+     "front": "First step for an improper rational integrand?",
+     "back": "Polynomial long division, until the remainder fraction is proper.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-2",
+       "locator": "ch. 3, §3.4"
+      }
+     ]
+    },
+    {
+     "front": "How do you handle $\\sin^3 x$ in an integral?",
+     "back": "Write it as $(1-\\cos^2 x)\\sin x$ and substitute $u=\\cos x$.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-2",
+       "locator": "ch. 3, §3.2"
+      }
+     ]
+    },
+    {
+     "front": "Cheapest check of an antiderivative?",
+     "back": "Differentiate it; you must recover the integrand exactly.",
+     "sourceRefs": [
+      {
+       "synthesis": "standard verification practice for antiderivatives"
+      }
+     ]
+    },
+    {
+     "front": "Name an integrand with no elementary antiderivative.",
+     "back": "$e^{-x^2}$; its integral defines a special function instead.",
+     "sourceRefs": [
+      {
+       "source": "spivak-calculus",
+       "locator": "ch. 19, integration in elementary terms"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "$\\int_0^1 (x+1)e^x\\,dx$ equals",
+     "options": [
+      "$e-1$",
+      "$2e-1$",
+      "$e-2$",
+      "$e$"
+     ],
+     "answer": 3,
+     "explanation": "Parts with $u=x+1$ gives $[(x+1)e^x]_0^1-\\int_0^1e^x\\,dx=(2e-1)-(e-1)=e$.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-2",
+       "locator": "ch. 3, §3.1"
+      }
+     ]
+    },
+    {
+     "q": "For $\\int x^2\\ln x\\,dx$, the best choice of $u$ in parts is",
+     "options": [
+      "$1/x$",
+      "$\\ln x$",
+      "$x^2$",
+      "$x^2\\ln x$"
+     ],
+     "answer": 1,
+     "explanation": "Differentiating $\\ln x$ simplifies it to $1/x$, which cancels a power of $x$.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-2",
+       "locator": "ch. 3, §3.1"
+      }
+     ]
+    },
+    {
+     "q": "$\\int_0^{\\pi/2}\\sin^5 x\\,dx$ equals",
+     "options": [
+      "$1/2$",
+      "$1$",
+      "$3/4$",
+      "$8/15$"
+     ],
+     "answer": 3,
+     "explanation": "Write $\\sin^5x=(1-\\cos^2x)^2\\sin x$ and substitute $u=\\cos x$ to get $\\int_0^1(1-u^2)^2\\,du=1-\\frac23+\\frac15=8/15$.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-2",
+       "locator": "ch. 3, §3.2"
+      }
+     ]
+    },
+    {
+     "q": "The substitution $x=3\\tan\\theta$ is designed for integrands containing",
+     "options": [
+      "$\\sqrt{9x-x^2}$",
+      "$\\sqrt{9-x^2}$",
+      "$\\sqrt{9+x^2}$",
+      "$\\sqrt{x^2-9}$"
+     ],
+     "answer": 2,
+     "explanation": "$9+9\\tan^2\\theta=9\\sec^2\\theta$, a perfect square.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-2",
+       "locator": "ch. 3, §3.3"
+      }
+     ]
+    },
+    {
+     "q": "$\\frac{3x+5}{(x+1)(x+2)}$ decomposes as",
+     "options": [
+      "$\\frac{2}{x+1}+\\frac{1}{x+2}$",
+      "$\\frac{1}{x+1}+\\frac{2}{x+2}$",
+      "$\\frac{3}{x+1}-\\frac{1}{x+2}$",
+      "$\\frac{1}{x+1}+\\frac{1}{x+2}$"
+     ],
+     "answer": 0,
+     "explanation": "Solving $A+B=3$, $2A+B=5$ gives $A=2$, $B=1$.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-2",
+       "locator": "ch. 3, §3.4"
+      }
+     ]
+    },
+    {
+     "q": "Before partial fractions, $\\frac{x^2+1}{x-1}$ should be rewritten by",
+     "options": [
+      "integration by parts",
+      "a trig substitution",
+      "factoring the top",
+      "long division"
+     ],
+     "answer": 3,
+     "explanation": "The fraction is improper, so divide: it equals $x+1+\\frac{2}{x-1}$.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-2",
+       "locator": "ch. 3, §3.4"
+      }
+     ]
+    },
+    {
+     "q": "Which integral has no elementary antiderivative?",
+     "options": [
+      "$\\int xe^{-x^2}dx$",
+      "$\\int \\ln x\\,dx$",
+      "$\\int e^{2x}dx$",
+      "$\\int e^{-x^2}dx$"
+     ],
+     "answer": 3,
+     "explanation": "This is a known theorem of integration in elementary terms (Liouville's theory), beyond the techniques taught here: $e^{-x^2}$ has no elementary antiderivative. The missing factor of $x$ only explains why the substitution that works for $xe^{-x^2}$ fails here; by itself it does not prove non-elementarity.",
+     "sourceRefs": [
+      {
+       "source": "spivak-calculus",
+       "locator": "ch. 19, integration in elementary terms"
+      }
+     ]
+    }
+   ],
+   "practice": [
+    {
+     "kind": "computation",
+     "prompt": "Evaluate $\\int_0^{\\pi} x\\sin x\\,dx$.",
+     "rubric": [
+      "Chooses $u=x$, $dv=\\sin x\\,dx$",
+      "Boundary term evaluated correctly",
+      "Final value $\\pi$ with steps shown"
+     ],
+     "solution": "Parts: $[-x\\cos x]_0^{\\pi}+\\int_0^{\\pi}\\cos x\\,dx=\\pi+0=\\pi$.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-2",
+       "locator": "ch. 3, §3.1"
+      }
+     ]
+    },
+    {
+     "kind": "computation",
+     "prompt": "Evaluate $\\int \\frac{dx}{x^2-4}$ for $x>2$, and verify by differentiating.",
+     "rubric": [
+      "Decomposes into $\\frac14\\left(\\frac1{x-2}-\\frac1{x+2}\\right)$ or equivalent",
+      "Antiderivative $\\frac14\\ln\\left|\\frac{x-2}{x+2}\\right|+C$",
+      "Differentiation check recovers $1/(x^2-4)$"
+     ],
+     "solution": "$\\frac1{x^2-4}=\\frac14\\left(\\frac1{x-2}-\\frac1{x+2}\\right)$, so the integral is $\\frac14\\ln\\left|\\frac{x-2}{x+2}\\right|+C$. Differentiating gives $\\frac14\\left(\\frac1{x-2}-\\frac1{x+2}\\right)=\\frac14\\cdot\\frac{4}{x^2-4}$, as required.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-2",
+       "locator": "ch. 3, §3.4"
+      }
+     ]
+    },
+    {
+     "kind": "proof",
+     "prompt": "Prove the reduction formula $\\int_0^{\\pi/2}\\sin^n x\\,dx=\\frac{n-1}{n}\\int_0^{\\pi/2}\\sin^{n-2}x\\,dx$ for integers $n\\ge2$.",
+     "rubric": [
+      "Splits $\\sin^n x=\\sin^{n-1}x\\cdot\\sin x$ and applies parts",
+      "Boundary term shown to vanish",
+      "Algebra isolates the original integral"
+     ],
+     "solution": "Parts with $u=\\sin^{n-1}x$, $dv=\\sin x\\,dx$ gives $I_n=[-\\sin^{n-1}x\\cos x]_0^{\\pi/2}+(n-1)\\int_0^{\\pi/2}\\sin^{n-2}x\\cos^2x\\,dx$. The boundary term is $0$, and $\\cos^2x=1-\\sin^2x$, so $I_n=(n-1)(I_{n-2}-I_n)$, hence $nI_n=(n-1)I_{n-2}$.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-2",
+       "locator": "ch. 3, §§3.1-3.2"
+      }
+     ]
+    }
+   ],
+   "codeNote": "Python exercise: use sympy to differentiate a claimed antiderivative and confirm it simplifies to the integrand; then test a case, such as the exponential of negative x squared, where sympy returns a special function instead of an elementary form.",
+   "lecture": {
+    "shortOutline": [
+     "Why integration is a search",
+     "Parts as reversed product rule",
+     "Trigonometric integrals",
+     "Trigonometric substitution",
+     "Partial fractions",
+     "Choosing the first move",
+     "Verifying by differentiating"
+    ],
+    "deepOutline": [
+     "Antiderivatives and structure recognition",
+     "Integration by parts: statement and proof",
+     "Repeated parts and tabular bookkeeping",
+     "Odd and even powers of sine and cosine",
+     "Half-angle identities for even powers",
+     "Three root forms, three substitutions",
+     "Converting limits in definite integrals",
+     "Partial fractions: distinct linear factors",
+     "Repeated linear and irreducible quadratic factors, with every power",
+     "Improper fractions and long division",
+     "Integrals with no elementary answer",
+     "A decision procedure and verification habit"
+    ]
+   }
+  },
+  {
+   "id": "improper-integrals",
+   "title": "Improper integrals",
+   "minutes": 150,
+   "accelerated": true,
+   "prereqs": [
+    "integration-techniques",
+    "limits-and-continuity"
+   ],
+   "entry": "Some integrals stretch to infinity, or blow up at a point inside the interval, yet still enclose a finite area. A curve can run forever while hugging the axis so closely that the total area beneath it is, say, exactly one. Improper integrals make this precise by replacing the infinite or singular part with a limit of ordinary integrals. They matter far beyond calculus class: probability densities over unbounded ranges, expected values, and Laplace transforms all depend on knowing when an infinite accumulation settles to a finite number and when it grows without bound.",
+   "objectives": [
+    "Define improper integrals of both kinds as limits of proper integrals",
+    "Evaluate convergent improper integrals using antiderivatives and limits",
+    "Decide convergence of p-integrals at infinity and at a singularity",
+    "Apply comparison and limit comparison tests with valid inequalities",
+    "Split integrals correctly at interior singularities"
+   ],
+   "blocks": [
+    {
+     "type": "heading",
+     "text": "Infinity handled by limits"
+    },
+    {
+     "type": "definition",
+     "title": "Improper integral",
+     "text": "If $f$ is continuous on $[a,\\infty)$, then $\\int_a^{\\infty}f(x)\\,dx=\\lim_{b\\to\\infty}\\int_a^b f(x)\\,dx$ when that limit exists and is finite; otherwise the integral diverges. Symmetrically, if $f$ is continuous on $(-\\infty,b]$, then $\\int_{-\\infty}^b f(x)\\,dx=\\lim_{a\\to-\\infty}\\int_a^b f(x)\\,dx$ when that limit is finite. The two-sided case is defined by splitting at any convenient point $c$: $\\int_{-\\infty}^{\\infty}f(x)\\,dx=\\int_{-\\infty}^c f(x)\\,dx+\\int_c^{\\infty}f(x)\\,dx$, and it converges only when both halves converge separately — this is what makes, for example, a probability density on the whole line have a well-defined total mass. If $f$ blows up at an endpoint, say at $a$, then $\\int_a^b f(x)\\,dx=\\lim_{t\\to a^+}\\int_t^b f(x)\\,dx$, and similarly at $b$. An interior singularity must likewise be split into two one-sided pieces, and both must converge.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-2",
+       "locator": "ch. 3, §3.7"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "title": "A finite area under an endless curve",
+     "text": "$\\int_0^{\\infty}e^{-x}\\,dx=\\lim_{b\\to\\infty}[-e^{-x}]_0^b=\\lim_{b\\to\\infty}(1-e^{-b})=1$. The exponential tail decays fast enough that the total area is exactly one, which is why $e^{-x}$ on $[0,\\infty)$ is a probability density.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-2",
+       "locator": "ch. 3, §3.7"
+      }
+     ]
+    },
+    {
+     "type": "theorem",
+     "title": "The p-integral benchmarks",
+     "text": "$\\int_1^{\\infty}x^{-p}\\,dx$ converges exactly when $p>1$, and then its value is $\\frac{1}{p-1}$; it diverges for $p\\le1$, including the logarithmic case $p=1$. Near zero the inequality flips: $\\int_0^1 x^{-p}\\,dx$ converges exactly when $p<1$, and then its value is $\\frac{1}{1-p}$; it diverges for $p\\ge1$. The value formulas are the parts that require $p\\ne1$.",
+     "proof": "For $p\\ne1$ an antiderivative is $x^{1-p}/(1-p)$. At infinity this has a finite limit exactly when $1-p<0$. For $p=1$ the antiderivative is $\\ln x$, which grows without bound. The near-zero case is the same computation with the limit taken at $0$.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-2",
+       "locator": "ch. 3, §3.7"
+      },
+      {
+       "source": "spivak-calculus",
+       "locator": "ch. 14, fundamental theorem and improper integrals"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "title": "A singularity that still integrates",
+     "text": "$\\int_0^1\\frac{dx}{\\sqrt{x}}=\\lim_{t\\to0^+}[2\\sqrt{x}]_t^1=2$. The integrand is unbounded near $0$, but the spike is narrow enough that the area is finite. Compare $\\int_0^1\\frac{dx}{x}$, which diverges like $-\\ln t$.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-2",
+       "locator": "ch. 3, §3.7"
+      }
+     ]
+    },
+    {
+     "type": "heading",
+     "text": "Deciding convergence without computing"
+    },
+    {
+     "type": "theorem",
+     "title": "Comparison test",
+     "text": "Suppose $f$ and $g$ are integrable on every finite interval $[a,b]$. If $0\\le f(x)\\le g(x)$ for all sufficiently large $x$ and $\\int_a^{\\infty}g$ converges, then $\\int_a^{\\infty}f$ converges; an inequality that only holds for large $x$ is enough because integrability on $[a,b]$ already controls the initial segment. If instead $0\\le g(x)\\le f(x)$ for all sufficiently large $x$ and $\\int_a^{\\infty}g$ diverges, then $\\int_a^{\\infty}f$ diverges. The same statements hold at a finite singularity. Limit comparison version: if $f,g>0$ eventually, both are integrable on every $[a,b]$, and $\\lim_{x\\to\\infty}f(x)/g(x)=L$ with $0<L<\\infty$, then $\\int_a^{\\infty}f$ and $\\int_a^{\\infty}g$ converge or diverge together.",
+     "proof": "Comparison: choose $A$ large enough that $0\\le f(x)\\le g(x)$ holds for all $x\\ge A$; the comparison is only assumed eventually, so it cannot be applied on the whole interval $[a,\\infty)$. For $b>A$, the partial tail integral $\\int_A^b f$ is increasing in $b$ and bounded above by $\\int_A^b g\\le\\int_A^{\\infty}g$, which is finite since $\\int_a^{\\infty}g$ converges and $g$ is integrable on $[a,A]$. Hence the tail $\\int_A^{\\infty}f$ converges, and adding the finite initial piece $\\int_a^A f$ (finite by the finite-interval integrability hypothesis) gives convergence of $\\int_a^{\\infty}f$. The divergence direction is the same argument with the inequalities reversed: partial tail integrals of $f$ dominate those of $g$, which grow without bound. Limit comparison: since $f/g\\to L$ with $0<L<\\infty$, eventually $\\frac{L}{2}\\le f(x)/g(x)\\le 2L$, i.e. $\\frac{L}{2}g(x)\\le f(x)\\le 2Lg(x)$; applying the comparison statement in both directions (constant multiples do not affect convergence) shows the two integrals converge or diverge together.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-2",
+       "locator": "ch. 3, §3.7"
+      },
+      {
+       "source": "active-calculus",
+       "locator": "ch. 6, §6.5"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "title": "Comparison in action",
+     "text": "$\\int_1^{\\infty}\\frac{2+\\sin x}{x^2}\\,dx$ converges, because $0\\le\\frac{2+\\sin x}{x^2}\\le\\frac{3}{x^2}$ and $\\int_1^{\\infty}3x^{-2}\\,dx=3$ is finite. No antiderivative is needed; the bound settles the question, though not the value. Limit comparison handles cases where a clean inequality is awkward: $\\frac{x+1}{x^3+2}$ divided by $1/x^2$ tends to $1$ as $x\\to\\infty$, a positive finite limit, and $\\int_1^{\\infty}x^{-2}\\,dx$ converges, so $\\int_1^{\\infty}\\frac{x+1}{x^3+2}\\,dx$ converges too.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-2",
+       "locator": "ch. 3, §3.7"
+      }
+     ]
+    },
+    {
+     "type": "counterexample",
+     "title": "Symmetry does not rescue a singularity",
+     "text": "$\\int_{-1}^{1}\\frac{dx}{x}$ diverges, even though the symmetric principal value is $0$. Splitting at $0$ gives $\\int_{-1}^{0}\\frac{dx}{x}$ and $\\int_0^1\\frac{dx}{x}$, and each diverges logarithmically. Cancellation between two infinities is not convergence. Conditional convergence preview: an improper integral can converge through cancellation while the integral of its absolute value diverges, as $\\int_1^{\\infty}\\frac{\\sin x}{x}\\,dx$ does; such an integral is called conditionally convergent, in contrast to absolute convergence, where $\\int|f|$ is finite and then $\\int f$ converges too. The series unit develops the same distinction.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-2",
+       "locator": "ch. 3, §3.7"
+      },
+      {
+       "synthesis": "Conditional versus absolute convergence preview for improper integrals; the sine-over-x example is standard and is proved by integration by parts for convergence and by comparison on intervals where |sin x| is bounded below for divergence of the absolute integral."
+      }
+     ]
+    },
+    {
+     "type": "warning",
+     "title": "Common error",
+     "text": "Convergence of $\\int_a^{\\infty}f$ does not force $f(x)\\to0$ without extra hypotheses: narrow spikes of height $1$ and width $2^{-n}$ at each integer give a convergent integral while $f$ keeps returning to $1$. With $f$ decreasing, or uniformly continuous, the conclusion does follow.",
+     "sourceRefs": [
+      {
+       "synthesis": "Standard spike counterexample showing convergence of an improper integral does not force the integrand to tend to zero without extra hypotheses such as monotonicity or uniform continuity."
+      }
+     ]
+    },
+    {
+     "type": "diagram",
+     "kind": "plot",
+     "caption": "The tail of 1/x^2 has finite area",
+     "data": {
+      "fn": "1/x^2",
+      "xMin": 1,
+      "xMax": 6
+     }
+    }
+   ],
+   "cards": [
+    {
+     "front": "Define $\\int_a^{\\infty} f(x)\\,dx$.",
+     "back": "The limit of $\\int_a^b f$ as $b\\to\\infty$, when finite.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-2",
+       "locator": "ch. 3, §3.7"
+      }
+     ]
+    },
+    {
+     "front": "When does $\\int_1^{\\infty} x^{-p}dx$ converge?",
+     "back": "Exactly when $p>1$; the value is $1/(p-1)$.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-2",
+       "locator": "ch. 3, §3.7"
+      }
+     ]
+    },
+    {
+     "front": "When does $\\int_0^1 x^{-p}dx$ converge?",
+     "back": "Exactly when $p<1$; the value is $1/(1-p)$.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-2",
+       "locator": "ch. 3, §3.7"
+      }
+     ]
+    },
+    {
+     "front": "$\\int_0^{\\infty} e^{-x}dx$ equals?",
+     "back": "$1$, from $\\lim_{b\\to\\infty}(1-e^{-b})$.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-2",
+       "locator": "ch. 3, §3.7"
+      }
+     ]
+    },
+    {
+     "front": "Interior singularity: required procedure?",
+     "back": "Split into two one-sided integrals; both must converge.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-2",
+       "locator": "ch. 3, §3.7"
+      }
+     ]
+    },
+    {
+     "front": "Comparison test, convergence direction?",
+     "back": "If $f$ and $g$ are integrable on every finite interval $[a,b]$, $0\\le f\\le g$ for all sufficiently large $x$, and $\\int_a^{\\infty} g$ converges, then $\\int_a^{\\infty} f$ converges. The finite-interval integrability is essential: without it $f$ may have no proper integral on any initial segment.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-2",
+       "locator": "ch. 3, §3.7"
+      }
+     ]
+    },
+    {
+     "front": "Does $\\int_{-1}^1 dx/x$ converge?",
+     "back": "No. Each side diverges; principal value $0$ is not convergence.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-2",
+       "locator": "ch. 3, §3.7"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "$\\int_1^{\\infty}\\frac{dx}{x^2}$ equals",
+     "options": [
+      "$2$",
+      "$1$",
+      "$1/2$",
+      "it diverges"
+     ],
+     "answer": 1,
+     "explanation": "Antiderivative $-1/x$ gives limit $1$; this is the $p=2$ benchmark.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-2",
+       "locator": "ch. 3, §3.7"
+      }
+     ]
+    },
+    {
+     "q": "Which integral diverges?",
+     "options": [
+      "$\\int_1^{\\infty}\\frac{dx}{x^{3/2}}$",
+      "$\\int_0^1\\frac{dx}{\\sqrt{x}}$",
+      "$\\int_1^{\\infty}\\frac{dx}{x}$",
+      "$\\int_0^{\\infty}e^{-x}dx$"
+     ],
+     "answer": 2,
+     "explanation": "The $p=1$ case grows like $\\ln b$ without bound.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-2",
+       "locator": "ch. 3, §3.7"
+      }
+     ]
+    },
+    {
+     "q": "$\\int_0^1\\frac{dx}{\\sqrt{x}}$ equals",
+     "options": [
+      "$1/2$",
+      "$1$",
+      "$2$",
+      "it diverges"
+     ],
+     "answer": 2,
+     "explanation": "The limit of $2\\sqrt{x}$ from $t$ to $1$ as $t\\to0^+$ is $2$.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-2",
+       "locator": "ch. 3, §3.7"
+      }
+     ]
+    },
+    {
+     "q": "$\\int_2^{\\infty}\\frac{dx}{x(\\ln x)^2}$",
+     "options": [
+      "diverges",
+      "converges",
+      "equals zero",
+      "is undefined"
+     ],
+     "answer": 1,
+     "explanation": "Substitute $u=\\ln x$ to get $\\int_{\\ln 2}^{\\infty}u^{-2}du$, a convergent $p$-integral.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-2",
+       "locator": "ch. 3, §3.7"
+      }
+     ]
+    },
+    {
+     "q": "To show $\\int_1^{\\infty}\\frac{2+\\sin x}{x^2}dx$ converges, compare with",
+     "options": [
+      "$1/x$",
+      "$3/x^2$",
+      "$\\sin x/x^2$",
+      "$2/x$"
+     ],
+     "answer": 1,
+     "explanation": "Since $2+\\sin x\\le3$, the integrand is at most $3/x^2$, whose integral converges.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-2",
+       "locator": "ch. 3, §3.7"
+      }
+     ]
+    },
+    {
+     "q": "$\\int_{-1}^{1}\\frac{dx}{x}$ is best described as",
+     "options": [
+      "equal to zero",
+      "conditionally convergent",
+      "divergent",
+      "equal to $2\\ln 2$"
+     ],
+     "answer": 2,
+     "explanation": "Both one-sided pieces diverge logarithmically; symmetry gives only a principal value.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-2",
+       "locator": "ch. 3, §3.7"
+      }
+     ]
+    },
+    {
+     "q": "If $f$ and $g$ are integrable on every finite interval $[1,b]$, $0\\le f\\le g$ on $[1,\\infty)$, and $\\int_1^{\\infty}f$ diverges, then $\\int_1^{\\infty}g$",
+     "options": [
+      "converges",
+      "cannot be decided",
+      "equals $\\int f$",
+      "diverges"
+     ],
+     "answer": 3,
+     "explanation": "For every $b$, $\\int_1^b g\\ge\\int_1^b f$, and the right side grows without bound as $b\\to\\infty$, so $\\int_1^{\\infty}g$ diverges: a larger nonnegative integrand accumulates at least as much area.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-2",
+       "locator": "ch. 3, §3.7"
+      }
+     ]
+    }
+   ],
+   "practice": [
+    {
+     "kind": "computation",
+     "prompt": "Evaluate $\\int_0^{\\infty}xe^{-x}\\,dx$.",
+     "rubric": [
+      "Parts or known antiderivative $-(x+1)e^{-x}$",
+      "Limit at infinity handled explicitly, not by substitution of infinity",
+      "Value $1$"
+     ],
+     "solution": "An antiderivative is $-(x+1)e^{-x}$, so the integral is $\\lim_{b\\to\\infty}(1-(b+1)e^{-b})=1$, since exponentials beat polynomials.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-2",
+       "locator": "ch. 3, §3.7"
+      }
+     ]
+    },
+    {
+     "kind": "proof",
+     "prompt": "Prove that $\\int_1^{\\infty}\\frac{dx}{x^p}$ diverges for $p=1$ and converges for $p>1$, computing the value.",
+     "rubric": [
+      "Writes the integral as a limit of proper integrals",
+      "Uses $\\ln b$ for $p=1$ and $b^{1-p}$ behavior for $p>1$",
+      "Value $1/(p-1)$ stated"
+     ],
+     "solution": "For $p=1$, $\\int_1^b dx/x=\\ln b\\to\\infty$. For $p>1$, $\\int_1^b x^{-p}dx=(1-b^{1-p})/(p-1)\\to1/(p-1)$ because $1-p<0$.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-2",
+       "locator": "ch. 3, §3.7"
+      }
+     ]
+    },
+    {
+     "kind": "computation",
+     "prompt": "Decide convergence of $\\int_1^{\\infty}\\frac{x+1}{x^3+2}\\,dx$, justifying the comparison.",
+     "rubric": [
+      "Either bounds the integrand against a multiple of $1/x^2$ for large $x$, or limit-compares with $1/x^2$ obtaining a positive finite ratio limit",
+      "Justification is valid for the route chosen: correct inequality direction for a direct comparison, or a correctly computed positive finite limit for limit comparison",
+      "Conclusion: converges"
+     ],
+     "solution": "For $x\\ge1$, $0\\le\\frac{x+1}{x^3+2}\\le\\frac{2x}{x^3}=\\frac{2}{x^2}$, and $\\int_1^{\\infty}2x^{-2}dx$ converges, so the given integral converges by comparison.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-2",
+       "locator": "ch. 3, §3.7"
+      }
+     ]
+    }
+   ],
+   "codeNote": "Python exercise: numerically integrate exp(-x) on [0, b] for b = 1, 2, 4, 8 with a fine trapezoid rule and watch the values approach 1; repeat for 1/x on [1, b] and observe logarithmic growth instead.",
+   "lecture": {
+    "shortOutline": [
+     "Finite area, infinite interval",
+     "Improper integrals as limits",
+     "The p-integral benchmarks",
+     "Singularities at endpoints",
+     "Comparison tests",
+     "Principal value trap"
+    ],
+    "deepOutline": [
+     "Two kinds of improper integral",
+     "Definitions as limits of proper integrals",
+     "Exponential tails and probability densities",
+     "p-integrals at infinity: proof",
+     "p-integrals at zero: the flipped inequality",
+     "Logarithmic borderline cases",
+     "Comparison test: statement and proof idea",
+     "Limit comparison in practice",
+     "Interior singularities and splitting",
+     "Principal values versus convergence",
+     "Spikes: convergence without decay to zero",
+     "Conditional convergence preview"
+    ]
+   }
+  },
+  {
+   "id": "sequences-and-series",
+   "title": "Sequences & series",
+   "minutes": 210,
+   "accelerated": true,
+   "prereqs": [
+    "limits-and-continuity",
+    "improper-integrals"
+   ],
+   "entry": "Add up infinitely many numbers and three things can happen: the running total settles at a finite value, it grows without bound, or it oscillates forever. Sequences describe the individual terms; series describe their accumulated sum. This unit develops the tests that decide which outcome occurs, from comparing with known benchmarks to exploiting alternating signs. The ideas underpin everything from decimal expansions and compound interest to Fourier analysis and the power series of the next unit. A recurring lesson is that terms shrinking to zero is necessary but nowhere near sufficient: the harmonic series shrinks and still diverges.",
+   "objectives": [
+    "Determine limits of sequences, including monotone bounded sequences",
+    "Define series convergence through partial sums and compute telescoping and geometric sums",
+    "Apply divergence, integral, comparison, and limit comparison tests",
+    "Apply alternating series, ratio, and root tests with correct hypotheses",
+    "Distinguish absolute from conditional convergence and bound alternating remainders"
+   ],
+   "blocks": [
+    {
+     "type": "heading",
+     "text": "Terms, then totals"
+    },
+    {
+     "type": "definition",
+     "title": "Sequence convergence",
+     "text": "A sequence $a_n$ converges to $L$ if for every $\\varepsilon>0$ there is an index $N$ such that $|a_n-L|<\\varepsilon$ for all $n\\ge N$. A series $\\sum a_n$ converges if its partial sums $s_N=\\sum_{n=1}^{N}a_n$ converge; the limit is the sum of the series. For example, $a_n=(3n+1)/(n+2)$ converges to $3$: dividing numerator and denominator by $n$ gives $(3+1/n)/(1+2/n)$, and $1/n\\to0$, so the limit laws give $3/1=3$.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-2",
+       "locator": "ch. 5, §§5.1-5.2"
+      },
+      {
+       "source": "spivak-calculus",
+       "locator": "ch. 22, infinite sequences"
+      }
+     ]
+    },
+    {
+     "type": "theorem",
+     "title": "Monotone bounded sequences converge",
+     "text": "Every increasing sequence that is bounded above converges to its least upper bound; every decreasing sequence bounded below converges to its greatest lower bound.",
+     "proof": "Let $L$ be the least upper bound of the terms. For any $\\varepsilon>0$, $L-\\varepsilon$ is not an upper bound, so some term exceeds it; monotonicity keeps all later terms between that term and $L$, within $\\varepsilon$ of $L$.",
+     "sourceRefs": [
+      {
+       "source": "spivak-calculus",
+       "locator": "ch. 22, infinite sequences"
+      },
+      {
+       "source": "openstax-calculus-vol-2",
+       "locator": "ch. 5, §5.1"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "title": "A telescoping series",
+     "text": "$\\sum_{n=1}^{\\infty}\\frac{1}{n(n+1)}=\\sum_{n=1}^{\\infty}\\left(\\frac1n-\\frac1{n+1}\\right)$. The partial sum collapses to $1-\\frac{1}{N+1}$, which tends to $1$, so the series sums to $1$. The geometric series is the other sum computed exactly from partial sums: for $|r|<1$, $\\sum_{n=0}^{\\infty}ar^n=a/(1-r)$, since the partial sum $a(1-r^{N+1})/(1-r)$ tends to $a/(1-r)$; for $|r|\\ge1$ with $a\\ne0$ the terms do not tend to zero and the series diverges.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-2",
+       "locator": "ch. 5, §5.2"
+      }
+     ]
+    },
+    {
+     "type": "counterexample",
+     "title": "Terms tending to zero is not enough",
+     "text": "The harmonic series $\\sum 1/n$ diverges although $1/n\\to0$: grouping terms in blocks of doubling length, each block $\\frac{1}{2^k+1}+\\cdots+\\frac{1}{2^{k+1}}$ is at least $1/2$ (exactly $1/2$ for the first block, $k=0$), so partial sums grow without bound. The divergence test only runs one way: if $a_n\\not\\to0$, the series diverges.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-2",
+       "locator": "ch. 5, §5.3"
+      },
+      {
+       "source": "spivak-calculus",
+       "locator": "ch. 23, infinite series"
+      }
+     ]
+    },
+    {
+     "type": "heading",
+     "text": "Tests that compare and bound"
+    },
+    {
+     "type": "theorem",
+     "title": "Integral and comparison tests",
+     "text": "If $f$ is continuous, positive, and decreasing on $[1,\\infty)$ with $f(n)=a_n$, then $\\sum a_n$ and $\\int_1^{\\infty}f(x)\\,dx$ converge or diverge together. Consequently $\\sum n^{-p}$ converges exactly when $p>1$. If $0\\le a_n\\le b_n$ eventually and $\\sum b_n$ converges, then $\\sum a_n$ converges; in the divergence direction, if $0\\le b_n\\le a_n$ eventually and $\\sum b_n$ diverges, then $\\sum a_n$ diverges. Limit comparison: if $a_n,b_n>0$ eventually and $a_n/b_n$ tends to a positive finite limit, then $\\sum a_n$ and $\\sum b_n$ give the same verdict — the eventual positivity is essential, since without it cancellation can make one series converge and the other diverge despite a ratio limit of $1$.",
+     "proof": "Since $f$ is decreasing, on each interval $[n,n+1]$ we have $f(n+1)\\le f(x)\\le f(n)$, and integrating over that unit interval gives $f(n+1)\\le\\int_n^{n+1}f(x)\\,dx\\le f(n)$. Summing for $n=1,\\ldots,N$ yields $\\sum_{n=2}^{N+1}f(n)\\le\\int_1^{N+1}f(x)\\,dx\\le\\sum_{n=1}^{N}f(n)$, i.e. $S_{N+1}-f(1)\\le\\int_1^{N+1}f\\le S_N$ where $S_N$ is the $N$th partial sum. Both sides are increasing in $N$ (all terms and $f$ are positive), so the partial sums are bounded exactly when the partial integrals are, which is the claimed equivalence. For the $p$-series: if $p>0$, $f(x)=x^{-p}$ is continuous, positive, and decreasing, and $\\int_1^{\\infty}x^{-p}dx$ converges exactly when $p>1$; if $p\\le0$, the terms $n^{-p}$ do not tend to $0$, so the series diverges by the divergence test (the integral test's decreasing hypothesis fails there). Together, $\\sum n^{-p}$ converges exactly when $p>1$. The comparison statements follow from boundedness of partial sums of nonnegative terms, and limit comparison from bounding $a_n/b_n$ between positive constants eventually.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-2",
+       "locator": "ch. 5, §§5.3-5.4"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "title": "Ratio test at work",
+     "text": "For $\\sum_{n=1}^{\\infty}\\frac{n}{2^n}$, the ratio of successive terms is $\\frac{n+1}{2n}\\to\\frac12<1$, so the series converges. The ratio test settles convergence but not the value; computing the sum exactly uses term-by-term differentiation of a power series, the subject of the next unit.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-2",
+       "locator": "ch. 5, §5.6"
+      }
+     ]
+    },
+    {
+     "type": "theorem",
+     "title": "Ratio and root tests",
+     "text": "For a series $\\sum a_n$ with nonzero terms, if $L=\\lim_{n\\to\\infty}|a_{n+1}/a_n|$ exists, then $L<1$ gives absolute convergence, $L>1$ (including $L=\\infty$) gives divergence, and $L=1$ is inconclusive. The root test uses $L=\\lim_{n\\to\\infty}|a_n|^{1/n}$ (more generally the limit superior) with the same three verdicts. Both tests compare the series with a geometric series, which is why factorials and exponentials in the terms point to the ratio test and $n$th powers point to the root test.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-2",
+       "locator": "ch. 5, §5.6"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "title": "Root test at work",
+     "text": "For $\\sum_{n=1}^{\\infty}\\left(\\frac{n}{2n+1}\\right)^n$, the $n$th power in each term points to the root test: $|a_n|^{1/n}=\\frac{n}{2n+1}=\\frac{1}{2+1/n}\\to\\frac12<1$. Hence the series converges absolutely (its terms are in fact positive). The ratio test would also work here, but only after simplifying a quotient of $n$th powers; the root test reads the answer off directly.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-2",
+       "locator": "ch. 5, §5.6"
+      }
+     ]
+    },
+    {
+     "type": "theorem",
+     "title": "Alternating series test and error bound",
+     "text": "If $b_n$ decreases to $0$, then $\\sum(-1)^{n+1}b_n$ converges, and the error after $N$ terms is at most $b_{N+1}$, the first omitted term, with the sign of that term.",
+     "proof": "Even and odd partial sums form nested intervals whose lengths $b_n$ shrink to $0$, so they close on a single limit lying between consecutive partial sums; the error bound is exactly that interval length.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-2",
+       "locator": "ch. 5, §5.5"
+      }
+     ]
+    },
+    {
+     "type": "definition",
+     "title": "Absolute and conditional convergence",
+     "text": "A series converges absolutely if $\\sum|a_n|$ converges, which implies $\\sum a_n$ converges. It converges conditionally if $\\sum a_n$ converges but $\\sum|a_n|$ diverges. The alternating harmonic series $\\sum(-1)^{n+1}/n$ converges conditionally, to $\\ln 2$.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-2",
+       "locator": "ch. 5, §5.5"
+      }
+     ]
+    },
+    {
+     "type": "warning",
+     "title": "Common error",
+     "text": "Rearranging a conditionally convergent series can change its sum to any prescribed value (Riemann's theorem). Finite-sum intuition about order simply fails there; absolute convergence is the hypothesis that restores it.",
+     "sourceRefs": [
+      {
+       "source": "spivak-calculus",
+       "locator": "ch. 23, infinite series"
+      }
+     ]
+    },
+    {
+     "type": "diagram",
+     "kind": "table",
+     "caption": "Choosing a convergence test",
+     "data": {
+      "headers": [
+       "Signal in the terms",
+       "Test to try",
+       "Benchmark"
+      ],
+      "rows": [
+       [
+        "terms do not tend to 0",
+        "divergence test",
+        "none needed"
+       ],
+       [
+        "rational function of n",
+        "limit comparison",
+        "p-series"
+       ],
+       [
+        "factorials or exponentials",
+        "ratio test",
+        "geometric"
+       ],
+       [
+        "nth powers",
+        "root test",
+        "geometric"
+       ],
+       [
+        "alternating, decreasing to 0",
+        "alternating series test",
+        "error at most next term"
+       ]
+      ]
+     }
+    }
+   ],
+   "cards": [
+    {
+     "front": "When does a series converge, by definition?",
+     "back": "When its sequence of partial sums converges to a finite limit.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-2",
+       "locator": "ch. 5, §5.2"
+      }
+     ]
+    },
+    {
+     "front": "Sum of geometric series $\\sum_{n=0}^{\\infty} ar^n$, $|r|<1$?",
+     "back": "$a/(1-r)$.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-2",
+       "locator": "ch. 5, §5.2"
+      }
+     ]
+    },
+    {
+     "front": "Does $a_n\\to0$ imply $\\sum a_n$ converges?",
+     "back": "No: the harmonic series is the standard counterexample.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-2",
+       "locator": "ch. 5, §5.3"
+      }
+     ]
+    },
+    {
+     "front": "For which $p$ does $\\sum n^{-p}$ converge?",
+     "back": "Exactly $p>1$, by the integral test.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-2",
+       "locator": "ch. 5, §5.3"
+      }
+     ]
+    },
+    {
+     "front": "Alternating series error bound?",
+     "back": "For an alternating series whose term magnitudes $b_n$ decrease to $0$, the error after $N$ terms is at most the absolute value of the first omitted term, $b_{N+1}$. The decreasing-to-zero hypotheses are essential; the bound does not apply to arbitrary alternating series.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-2",
+       "locator": "ch. 5, §5.5"
+      }
+     ]
+    },
+    {
+     "front": "Ratio test: verdicts by limit $L$?",
+     "back": "$L<1$ converges absolutely, $L>1$ diverges, $L=1$ inconclusive.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-2",
+       "locator": "ch. 5, §5.6"
+      }
+     ]
+    },
+    {
+     "front": "Conditional convergence means what?",
+     "back": "$\\sum a_n$ converges but $\\sum |a_n|$ diverges.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-2",
+       "locator": "ch. 5, §5.5"
+      }
+     ]
+    },
+    {
+     "front": "Monotone bounded sequence: conclusion?",
+     "back": "It converges, to its least upper or greatest lower bound.",
+     "sourceRefs": [
+      {
+       "source": "spivak-calculus",
+       "locator": "ch. 22, infinite sequences"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "$\\sum_{n=1}^{\\infty}\\frac{1}{n(n+1)}$ equals",
+     "options": [
+      "$1$",
+      "$1/2$",
+      "$2$",
+      "it diverges"
+     ],
+     "answer": 0,
+     "explanation": "Partial sums telescope to $1-1/(N+1)$, tending to $1$.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-2",
+       "locator": "ch. 5, §5.2"
+      }
+     ]
+    },
+    {
+     "q": "Which series diverges?",
+     "options": [
+      "$\\sum \\frac{1}{n^2}$",
+      "$\\sum \\frac{(-1)^n}{n}$",
+      "$\\sum \\frac{1}{\\sqrt{n}}$",
+      "$\\sum \\frac{1}{2^n}$"
+     ],
+     "answer": 2,
+     "explanation": "It is a $p$-series with $p=1/2\\le1$ and positive terms.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-2",
+       "locator": "ch. 5, §5.3"
+      }
+     ]
+    },
+    {
+     "q": "If $\\lim a_n = 3$, then $\\sum a_n$",
+     "options": [
+      "diverges",
+      "converges absolutely",
+      "converges to $3$",
+      "may converge or diverge"
+     ],
+     "answer": 0,
+     "explanation": "Terms must tend to zero for convergence; here they tend to $3$.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-2",
+       "locator": "ch. 5, §5.3"
+      }
+     ]
+    },
+    {
+     "q": "By the ratio test, $\\sum_{n=1}^{\\infty}\\frac{n}{2^n}$",
+     "options": [
+      "is inconclusive, since the ratio limit is $1$",
+      "converges, since the ratio limit is $1/2$",
+      "diverges, since the ratio limit is $2$",
+      "diverges, since its terms grow without bound"
+     ],
+     "answer": 1,
+     "explanation": "The ratio of successive terms is $(n+1)/(2n)$, which tends to $1/2<1$, so the series converges absolutely; the test does not give the sum.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-2",
+       "locator": "ch. 5, §5.6"
+      }
+     ]
+    },
+    {
+     "q": "The alternating harmonic series $\\sum (-1)^{n+1}/n$ is",
+     "options": [
+      "absolutely convergent",
+      "conditionally convergent",
+      "convergent to $0$",
+      "divergent"
+     ],
+     "answer": 1,
+     "explanation": "Alternating test gives convergence; absolute values form the harmonic series.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-2",
+       "locator": "ch. 5, §5.5"
+      }
+     ]
+    },
+    {
+     "q": "Using 9 terms of $\\sum(-1)^{n+1}/n$, the first-omitted-term bound supplied directly by the alternating series estimate is",
+     "options": [
+      "$1/81$",
+      "$1/2$",
+      "$1/9$",
+      "$1/10$"
+     ],
+     "answer": 3,
+     "explanation": "The bound is the first omitted term, $b_{10}=1/10$.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-2",
+       "locator": "ch. 5, §5.5"
+      }
+     ]
+    },
+    {
+     "q": "A bounded increasing sequence",
+     "options": [
+      "must converge",
+      "must diverge",
+      "may oscillate forever",
+      "converges only if rational"
+     ],
+     "answer": 0,
+     "explanation": "Monotone convergence: it tends to its least upper bound.",
+     "sourceRefs": [
+      {
+       "source": "spivak-calculus",
+       "locator": "ch. 22, infinite sequences"
+      }
+     ]
+    }
+   ],
+   "practice": [
+    {
+     "kind": "computation",
+     "prompt": "Determine convergence of $\\sum_{n=1}^{\\infty}\\frac{3n+1}{n^3+2}$.",
+     "rubric": [
+      "Limit comparison with $1/n^2$ or a valid bound",
+      "Ratio limit computed as $3$ for limit comparison, or a valid direct bound by a convergent comparison series",
+      "Conclusion: converges"
+     ],
+     "solution": "Limit comparison with $1/n^2$: the ratio of terms tends to $3$, a positive finite number, and $\\sum 1/n^2$ converges, so the given series converges.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-2",
+       "locator": "ch. 5, §5.4"
+      }
+     ]
+    },
+    {
+     "kind": "proof",
+     "prompt": "Prove the harmonic series diverges by grouping terms.",
+     "rubric": [
+      "Blocks between consecutive powers of two identified",
+      "Each block shown to be at least $1/2$",
+      "Partial sums therefore unbounded"
+     ],
+     "solution": "The block from $2^k+1$ to $2^{k+1}$ has $2^k$ terms, each at least $1/2^{k+1}$, so the block sum is at least $1/2$. Partial sums exceed any multiple of $1/2$, hence diverge.",
+     "sourceRefs": [
+      {
+       "source": "spivak-calculus",
+       "locator": "ch. 23, infinite series"
+      }
+     ]
+    },
+    {
+     "kind": "computation",
+     "prompt": "What is the smallest number of terms $N$ of $\\sum(-1)^{n+1}/n^2$ that the first-omitted-term bound certifies as giving error below $0.001$? Justify.",
+     "rubric": [
+      "Uses first-omitted-term bound",
+      "Solves $1/(N+1)^2<0.001$",
+      "Answer: $N=31$ is the smallest count certified by this bound (a smaller count would need a sharper argument than the first-omitted-term estimate)"
+     ],
+     "solution": "The error is at most $1/(N+1)^2$. Requiring $1/(N+1)^2<0.001$ gives $(N+1)^2>1000$, so $N+1\\ge32$ and $N=31$ is the smallest number of terms this bound certifies. (The actual error may fall below $0.001$ with fewer terms; that would require a sharper estimate than the first-omitted-term bound.)",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-2",
+       "locator": "ch. 5, §5.5"
+      }
+     ]
+    }
+   ],
+   "codeNote": "Python exercise: compute partial sums of the harmonic series up to 10^6 terms and of the alternating harmonic series up to 10^4 terms; compare growth against ln(n) and convergence toward ln(2).",
+   "lecture": {
+    "shortOutline": [
+     "Sequences and their limits",
+     "Series as limits of partial sums",
+     "Geometric and telescoping sums",
+     "The harmonic warning",
+     "Comparison and integral tests",
+     "Alternating series and error",
+     "Ratio and root tests"
+    ],
+    "deepOutline": [
+     "Epsilon definition of sequence limits",
+     "Monotone bounded sequences",
+     "Partial sums define series convergence",
+     "Geometric series and its sum formula",
+     "Telescoping series",
+     "Divergence test and the harmonic series",
+     "Integral test and p-series",
+     "Comparison and limit comparison",
+     "Alternating series test with error bound",
+     "Absolute versus conditional convergence",
+     "Ratio and root tests",
+     "Rearrangement pathology and test selection"
+    ]
+   }
+  },
+  {
+   "id": "power-series-and-taylor",
+   "title": "Power series & Taylor",
+   "minutes": 210,
+   "accelerated": true,
+   "prereqs": [
+    "sequences-and-series",
+    "derivatives-and-rules"
+   ],
+   "entry": "A power series is an infinite polynomial: infinitely many terms, each a constant times a power of x. Remarkably, such series can represent sine, exponentials, and logarithms exactly, and truncating them gives polynomial approximations with controllable error, an idea behind some calculator and computer approximations, though many devices instead use methods such as CORDIC (a shift-and-add algorithm based on rotations) or minimax polynomials (polynomials chosen to minimize the largest error over an interval). Taylor's theorem quantifies that error using one extra derivative. This unit covers where a power series converges, how to build new series from old ones by differentiating and integrating term by term, and the standard series worth knowing cold. It also shows the limits of the idea: some perfectly smooth functions are not captured by their Taylor series at all.",
+   "objectives": [
+    "Find the radius and interval of convergence, checking endpoints separately",
+    "Differentiate and integrate power series term by term inside the radius",
+    "Write Taylor and Maclaurin polynomials with Lagrange remainder bounds",
+    "Use standard series for exp, sin, cos, log, and 1/(1-x) to build new series",
+    "Estimate approximation error and choose enough terms for a tolerance"
+   ],
+   "blocks": [
+    {
+     "type": "heading",
+     "text": "Infinite polynomials"
+    },
+    {
+     "type": "definition",
+     "title": "Power series",
+     "text": "A power series centered at $a$ is $\\sum_{n=0}^{\\infty}c_n(x-a)^n$. It always converges at $x=a$. Elsewhere there is a radius of convergence $R$ (possibly $0$ or infinite) such that it converges absolutely for $|x-a|<R$ and diverges for $|x-a|>R$; endpoints $x=a\\pm R$ must be checked individually. Worked example: for $\\sum_{n=1}^{\\infty}\\frac{(x+1)^n}{n^2 2^n}$, the ratio of successive terms has absolute value tending to $|x+1|/2$, so the series converges absolutely for $|x+1|<2$ and diverges for $|x+1|>2$; the radius is $R=2$ about the center $-1$. The endpoints are checked separately: at $x=1$ the series is $\\sum 1/n^2$, and at $x=-3$ it is $\\sum (-1)^n/n^2$, both absolutely convergent, so the interval of convergence is $[-3,1]$.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-2",
+       "locator": "ch. 6, §6.1"
+      }
+     ]
+    },
+    {
+     "type": "theorem",
+     "title": "Term-by-term calculus",
+     "text": "Inside the open interval of convergence, a power series may be differentiated and integrated term by term, and the resulting series have the same radius of convergence. The sum function is therefore infinitely differentiable inside the interval, with $c_n=f^{(n)}(a)/n!$.",
+     "proof": "Fix $r$ with $0<r<R$, where $R$ is the radius of convergence, and choose $s$ with $r<s<R$. Since $\\sum c_ns^n$ converges, its terms are bounded, say $|c_n|s^n\\le M$ for all $n$. On $|x-a|\\le r$ the derivative series then satisfies $|nc_n(x-a)^{n-1}|\\le \\frac{M}{r}\\,n\\left(\\frac{r}{s}\\right)^n$, and $\\sum n(r/s)^n$ converges since $r/s<1$; by the Weierstrass M-test the derivative series converges uniformly on $[a-r,a+r]$. It is this uniform convergence of the derivative series, together with convergence of the original series at the center $a$, that licenses term-by-term differentiation — uniform convergence of the original series alone would not. The integrated series converges uniformly on the same interval by a similar comparison, which licenses term-by-term integration. Since $r<R$ was arbitrary, both operations are valid throughout the open interval of convergence. The radius is unchanged because $n^{1/n}\\to1$ in the root test, so multiplying coefficients by $n$ or dividing by $n+1$ does not change the radius.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-2",
+       "locator": "ch. 6, §6.2"
+      },
+      {
+       "source": "spivak-calculus",
+       "locator": "ch. 24, uniform convergence and power series"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "title": "Differentiating the geometric series",
+     "text": "From $\\frac{1}{1-x}=\\sum_{n=0}^{\\infty}x^n$ for $|x|<1$, differentiate term by term: $\\frac{1}{(1-x)^2}=\\sum_{n=1}^{\\infty}nx^{n-1}$, still for $|x|<1$. Integrating instead gives $-\\ln(1-x)=\\sum_{n=1}^{\\infty}x^n/n$ for $|x|<1$. At the endpoint $x=-1$ the series is $\\sum_{n=1}^{\\infty}(-1)^n/n$; the alternating test alone would show only that it converges, not what it sums to. The value comes from a remainder estimate: $\\ln 2=\\sum_{n=1}^{N}(-1)^{n+1}/n+(-1)^N\\int_0^1\\frac{t^N}{1+t}\\,dt$ with remainder at most $1/(N+1)$, which tends to $0$, so $\\sum_{n=1}^{\\infty}(-1)^n/n=-\\ln 2$, matching $-\\ln(1-(-1))$. (Abel's theorem gives the same conclusion.) The other endpoint $x=1$ diverges, as the harmonic series.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-2",
+       "locator": "ch. 6, §6.2"
+      }
+     ]
+    },
+    {
+     "type": "heading",
+     "text": "Taylor polynomials and honest error"
+    },
+    {
+     "type": "theorem",
+     "title": "Taylor's theorem with Lagrange remainder",
+     "text": "If $f^{(n)}$ is continuous on the closed interval between $a$ and $x$ and $f^{(n+1)}$ exists on its interior, then $f(x)=P_n(x)+R_n(x)$ where $P_n(x)=\\sum_{k=0}^{n}\\frac{f^{(k)}(a)}{k!}(x-a)^k$ is the degree-$n$ Taylor polynomial at $a$ (the Maclaurin polynomial is the case $a=0$) and $R_n(x)=\\frac{f^{(n+1)}(c)}{(n+1)!}(x-a)^{n+1}$ for some $c$ between $a$ and $x$. Bounding $|f^{(n+1)}|$ on the interval bounds the error.",
+     "proof": "One route applies the Cauchy mean value theorem to $f$ minus its Taylor polynomial. Integrating $f(x)=f(a)+\\int_a^x f'(t)\\,dt$ by parts $n$ times also produces the remainder, but that route needs $f^{(n+1)}$ continuous, a stronger hypothesis than the theorem requires; under that extra assumption the integral form of the remainder has the stated mean-value form.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-2",
+       "locator": "ch. 6, §6.3"
+      },
+      {
+       "source": "mit-18-01sc",
+       "locator": "Unit 5, Taylor series"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "title": "Approximating e with a bound",
+     "text": "The degree-4 Maclaurin polynomial for $e^x$ at $x=1$ gives $1+1+\\frac12+\\frac16+\\frac1{24}=2.70833$. The remainder is $e^c/5!$ for some $c$ in $(0,1)$, at most $e/120\\approx0.0227$. The true error, $e-2.70833\\approx0.00995$, respects the bound.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-2",
+       "locator": "ch. 6, §6.3"
+      }
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "$e^x=\\sum_{n=0}^{\\infty} x^n/n!$ for all $x$",
+      "$\\sin x=\\sum_{n=0}^{\\infty} (-1)^n x^{2n+1}/(2n+1)!$ for all $x$",
+      "$\\cos x=\\sum_{n=0}^{\\infty} (-1)^n x^{2n}/(2n)!$ for all $x$",
+      "$\\ln(1+x)=\\sum_{n=1}^{\\infty} (-1)^{n+1}x^n/n$ for $-1<x\\le1$",
+      "$1/(1-x)=\\sum_{n=0}^{\\infty} x^n$ for $|x|<1$"
+     ]
+    },
+    {
+     "type": "counterexample",
+     "title": "Smooth does not imply analytic",
+     "text": "A function is called analytic at a point $a$ if it equals its Taylor series at $a$ throughout some neighborhood of $a$. The function $f(x)=e^{-1/x^2}$ for $x\\ne0$, with $f(0)=0$, has derivatives of all orders at $0$, and every one of them equals $0$. Its Maclaurin series is identically $0$, yet $f(x)>0$ for $x\\ne0$. Taylor series can converge everywhere and still fail to represent the function. So $f$ is smooth at $0$ but not analytic there.",
+     "sourceRefs": [
+      {
+       "source": "spivak-calculus",
+       "locator": "ch. 24, uniform convergence and power series"
+      }
+     ]
+    },
+    {
+     "type": "warning",
+     "title": "Common error",
+     "text": "Endpoint behavior never follows from the radius alone, and term-by-term operations are guaranteed only strictly inside the interval. The series for $\\ln(1+x)$ converges at $x=1$ but its term-by-term derivative series does not."
+    },
+    {
+     "type": "diagram",
+     "kind": "table",
+     "caption": "Maclaurin approximations to e",
+     "data": {
+      "headers": [
+       "Degree",
+       "Polynomial value at x=1",
+       "Error"
+      ],
+      "rows": [
+       [
+        1,
+        2.0,
+        0.71828
+       ],
+       [
+        2,
+        2.5,
+        0.21828
+       ],
+       [
+        3,
+        2.66667,
+        0.05162
+       ],
+       [
+        4,
+        2.70833,
+        0.00995
+       ],
+       [
+        5,
+        2.71667,
+        0.00162
+       ]
+      ]
+     }
+    }
+   ],
+   "cards": [
+    {
+     "front": "Radius of convergence: meaning?",
+     "back": "Series converges absolutely within $R$ of center, diverges beyond; endpoints checked separately.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-2",
+       "locator": "ch. 6, §6.1"
+      }
+     ]
+    },
+    {
+     "front": "Maclaurin series for $e^x$?",
+     "back": "$\\sum_{n=0}^{\\infty} x^n/n!$, valid for all $x$.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-2",
+       "locator": "ch. 6, §6.3"
+      }
+     ]
+    },
+    {
+     "front": "Series for $\\ln(1+x)$ and its interval?",
+     "back": "$\\sum_{n=1}^{\\infty} (-1)^{n+1}x^n/n$ for $-1<x\\le1$. The endpoint value at $x=1$ is $\\ln 2$, established by the finite geometric expansion with integrated remainder, $\\ln 2=\\sum_{n=1}^{N}(-1)^{n+1}/n+(-1)^N\\int_0^1\\frac{t^N}{1+t}\\,dt$ with remainder at most $1/(N+1)\\to0$ — not by the alternating test or alternating remainder estimate alone, which bound the distance to an as-yet-unidentified sum.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-2",
+       "locator": "ch. 6, §6.3"
+      }
+     ]
+    },
+    {
+     "front": "Lagrange remainder formula?",
+     "back": "$R_n(x)=f^{(n+1)}(c)(x-a)^{n+1}/(n+1)!$ for some $c$ between $a$ and $x$.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-2",
+       "locator": "ch. 6, §6.3"
+      }
+     ]
+    },
+    {
+     "front": "Effect of term-by-term differentiation on radius?",
+     "back": "Radius unchanged; endpoint behavior may change.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-2",
+       "locator": "ch. 6, §6.2"
+      }
+     ]
+    },
+    {
+     "front": "Coefficient $c_n$ in terms of $f$?",
+     "back": "$c_n=f^{(n)}(a)/n!$ for a series centered at $a$.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-2",
+       "locator": "ch. 6, §6.3"
+      }
+     ]
+    },
+    {
+     "front": "Smooth function not equal to its Taylor series?",
+     "back": "$e^{-1/x^2}$ (with $f(0)=0$): all derivatives at $0$ vanish.",
+     "sourceRefs": [
+      {
+       "source": "spivak-calculus",
+       "locator": "ch. 24, uniform convergence and power series"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "The radius of convergence of $\\sum n!x^n$ is",
+     "options": [
+      "infinite",
+      "$1$",
+      "$e$",
+      "$0$"
+     ],
+     "answer": 3,
+     "explanation": "Ratio of terms grows like $(n+1)|x|$, so convergence only at $x=0$.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-2",
+       "locator": "ch. 6, §6.1"
+      }
+     ]
+    },
+    {
+     "q": "$\\sum_{n=0}^{\\infty}\\frac{x^n}{2^n}$ converges exactly for",
+     "options": [
+      "$-2\\le x\\le2$",
+      "$-2<x<2$",
+      "$|x|<1$",
+      "all real $x$"
+     ],
+     "answer": 1,
+     "explanation": "Geometric with ratio $x/2$; endpoints give terms not tending to zero.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-2",
+       "locator": "ch. 6, §6.1"
+      }
+     ]
+    },
+    {
+     "q": "The Maclaurin series for $\\sin x$ begins",
+     "options": [
+      "$1-x^2/2+x^4/24$",
+      "$x-x^2/2+x^3/6$",
+      "$x-x^3/6+x^5/120$",
+      "$x+x^3/6+x^5/120$"
+     ],
+     "answer": 2,
+     "explanation": "Odd powers with alternating signs and factorial denominators.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-2",
+       "locator": "ch. 6, §6.3"
+      }
+     ]
+    },
+    {
+     "q": "Differentiating $\\sum x^n=1/(1-x)$ term by term gives $\\sum_{n=1}^{\\infty}nx^{n-1}$ equal to",
+     "options": [
+      "$1/(1+x)^2$",
+      "$-\\ln(1-x)$",
+      "$1/(1-x)$",
+      "$1/(1-x)^2$"
+     ],
+     "answer": 3,
+     "explanation": "Derivative of $(1-x)^{-1}$ is $(1-x)^{-2}$, valid for $|x|<1$.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-2",
+       "locator": "ch. 6, §6.2"
+      }
+     ]
+    },
+    {
+     "q": "Degree-4 Maclaurin value for $e$ is $2.70833$; the error bound given by the Lagrange remainder with $e^c\\le e$ is",
+     "options": [
+      "$e/24$",
+      "$1/24$",
+      "$e/120$",
+      "$1/720$"
+     ],
+     "answer": 2,
+     "explanation": "Remainder $e^c/5!$ with $c<1$ is at most $e/120$.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-2",
+       "locator": "ch. 6, §6.3"
+      }
+     ]
+    },
+    {
+     "q": "What is the interval of convergence of $\\sum_{n=1}^{\\infty}\\frac{x^n}{n}$?",
+     "options": [
+      "$-1<x<1$",
+      "$-1\\le x\\le1$",
+      "$-1\\le x<1$",
+      "$-1<x\\le1$"
+     ],
+     "answer": 2,
+     "explanation": "The radius is $1$. At $x=1$ the series is the harmonic series, which diverges; at $x=-1$ it is $\\sum_{n=1}^{\\infty}(-1)^n/n$, which converges by the alternating series test. So the interval is $[-1,1)$.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-2",
+       "locator": "ch. 6, §6.1"
+      }
+     ]
+    },
+    {
+     "q": "The function $f(x)=e^{-1/x^2}$ for $x\\ne0$, extended by $f(0)=0$, shows that",
+     "options": [
+      "Taylor series always diverge",
+      "series sums are never unique",
+      "derivatives need not exist",
+      "smooth need not mean analytic"
+     ],
+     "answer": 3,
+     "explanation": "All derivatives at $0$ are $0$, so its Maclaurin series is identically $0$, yet the function is positive nearby; it does not equal its Taylor series in any neighborhood of $0$, which is what analytic would require.",
+     "sourceRefs": [
+      {
+       "source": "spivak-calculus",
+       "locator": "ch. 24, uniform convergence and power series"
+      }
+     ]
+    }
+   ],
+   "practice": [
+    {
+     "kind": "computation",
+     "prompt": "Find the interval of convergence of $\\sum_{n=1}^{\\infty}\\frac{(x-2)^n}{n3^n}$.",
+     "rubric": [
+      "Ratio test gives radius $3$ about center $2$",
+      "Endpoint $x=5$: harmonic, diverges",
+      "Endpoint $x=-1$: alternating harmonic, converges; interval $[-1,5)$"
+     ],
+     "solution": "Ratio test: $|x-2|/3<1$, so $R=3$. At $x=5$ the series is $\\sum1/n$, divergent. At $x=-1$ it is $\\sum(-1)^n/n$, convergent by the alternating test. Interval: $[-1,5)$.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-2",
+       "locator": "ch. 6, §6.1"
+      }
+     ]
+    },
+    {
+     "kind": "computation",
+     "prompt": "Use a Maclaurin polynomial to approximate $\\sin(0.5)$ with error below $10^{-4}$, justifying the degree.",
+     "rubric": [
+      "Alternating or Lagrange bound applied",
+      "Degree 5 polynomial value computed, about $0.47943$",
+      "Bound shown below $10^{-4}$"
+     ],
+     "solution": "$\\sin x=x-x^3/6+x^5/120-R$ with $|R|\\le x^7/7!$ for the alternating decreasing terms. At $x=0.5$: $0.5-0.020833+0.000260=0.479427$, and the next term is $0.5^7/5040\\approx1.6\\times10^{-6}<10^{-4}$.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-2",
+       "locator": "ch. 6, §6.3"
+      }
+     ]
+    },
+    {
+     "kind": "proof",
+     "prompt": "Prove that if $\\sum c_n(x-a)^n$ converges at $x=b\\ne a$, it converges absolutely for all $x$ with $|x-a|<|b-a|$.",
+     "rubric": [
+      "Terms $c_n(b-a)^n$ bounded because they tend to zero",
+      "Comparison with geometric series of ratio $|x-a|/|b-a|<1$",
+      "Absolute convergence concluded"
+     ],
+     "solution": "Convergence at $b$ forces $c_n(b-a)^n\\to0$, so $|c_n(b-a)^n|\\le M$ for all $n$. Then $|c_n(x-a)^n|\\le M r^n$ with $r=|x-a|/|b-a|<1$, and comparison with the geometric series gives absolute convergence.",
+     "sourceRefs": [
+      {
+       "source": "spivak-calculus",
+       "locator": "ch. 24, uniform convergence and power series"
+      }
+     ]
+    }
+   ],
+   "codeNote": "Python exercise: evaluate Taylor polynomials for exp(1) of degrees 1 through 10, print the errors, and confirm each error is below the Lagrange bound e/(n+1)!.",
+   "lecture": {
+    "shortOutline": [
+     "Infinite polynomials",
+     "Radius and interval of convergence",
+     "Building series from known ones",
+     "Taylor polynomials",
+     "Remainder and error bounds",
+     "Standard series to know",
+     "When Taylor fails"
+    ],
+    "deepOutline": [
+     "Power series and centers",
+     "Radius of convergence: why an interval",
+     "Ratio and root tests for radius",
+     "Endpoints checked one by one",
+     "Term-by-term differentiation and integration",
+     "Geometric series as a factory",
+     "Logarithm series from integration",
+     "Taylor coefficients from derivatives",
+     "Lagrange remainder: statement",
+     "Error bounds in numerical practice",
+     "Standard Maclaurin series",
+     "Smooth versus analytic functions"
+    ]
+   }
+  },
+  {
+   "id": "parametric-and-polar-calculus",
+   "title": "Parametric & polar calculus",
+   "minutes": 180,
+   "accelerated": false,
+   "prereqs": [
+    "derivatives-and-rules",
+    "integration-techniques"
+   ],
+   "entry": "A function y of x cannot trace a circle, a loop, or a path that doubles back on itself. Parametric curves fix this by letting both coordinates depend on a third variable, often time, so motion along a path becomes part of the description. Polar coordinates take a different view, locating points by angle and distance from the origin, which suits spirals, petals, and orbits. This unit develops slopes, arc length, and area in both languages. The recurring theme is that familiar formulas survive, but each acquires a correction factor measuring how fast the parameter or angle sweeps.",
+   "objectives": [
+    "Convert between parametric, Cartesian, and polar descriptions of curves",
+    "Compute slopes and concavity for parametric curves",
+    "Compute arc length and surface area for parametric curves",
+    "Graph polar curves and find intersections, including the origin",
+    "Compute polar area with correct angular limits and tracing"
+   ],
+   "blocks": [
+    {
+     "type": "heading",
+     "text": "Curves as motion"
+    },
+    {
+     "type": "definition",
+     "title": "Parametric curve",
+     "text": "A parametric curve is given by $x=x(t)$, $y=y(t)$ for $t$ in an interval. The parameter records position and direction of travel, so the same geometric path can be traced at different speeds or in opposite directions. Eliminating $t$ gives a Cartesian equation but discards that motion information. Worked conversion: eliminating $t$ from $x=t^2$, $y=t^3$ gives $y^2=x^3$ with $x\\ge0$; the Cartesian equation records the path, including its cusp at the origin, but loses the direction of travel and the speed (which is zero at $t=0$).",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-2",
+       "locator": "ch. 7, §7.1"
+      }
+     ]
+    },
+    {
+     "type": "theorem",
+     "title": "Slope and arc length, parametric form",
+     "text": "If $x'(t)\\ne0$, then $\\frac{dy}{dx}=\\frac{y'(t)}{x'(t)}$. If $x'$ and $y'$ are continuous, the arc length traced as $t$ runs from $\\alpha$ to $\\beta$ is $\\int_{\\alpha}^{\\beta}\\sqrt{(x'(t))^2+(y'(t))^2}\\,dt$, provided the curve is traced once.",
+     "proof": "The slope is the chain rule: $dy/dx=(dy/dt)/(dx/dt)$. For length, approximate the curve by chords; each chord is approximately $\\sqrt{(\\Delta x)^2+(\\Delta y)^2}$, and the sum tends to the stated integral, the integral of speed.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-2",
+       "locator": "ch. 7, §7.2"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "title": "Slope on a semicubical parabola",
+     "text": "For $x=t^2$, $y=t^3$, the slope is $\\frac{3t^2}{2t}=\\frac{3t}{2}$ for $t\\ne0$. At $t=2$ the point is $(4,8)$ and the slope is $3$. At $t=0$ both derivatives vanish and the curve has a cusp, so the formula must be replaced by a limit argument.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-2",
+       "locator": "ch. 7, §7.2"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "title": "Circumference from speed",
+     "text": "The circle $x=3\\cos t$, $y=3\\sin t$, $0\\le t\\le2\\pi$, has speed $\\sqrt{9\\sin^2t+9\\cos^2t}=3$. Its length is $\\int_0^{2\\pi}3\\,dt=6\\pi$, matching $2\\pi r$ with $r=3$.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-2",
+       "locator": "ch. 7, §7.2"
+      }
+     ]
+    },
+    {
+     "type": "heading",
+     "text": "Polar coordinates"
+    },
+    {
+     "type": "definition",
+     "title": "Polar coordinates",
+     "text": "A point has polar coordinates $(r,\\theta)$ with $x=r\\cos\\theta$, $y=r\\sin\\theta$, and $r^2=x^2+y^2$. Negative $r$ means the point lies opposite the direction $\\theta$. Representations are not unique: $(r,\\theta)$, $(r,\\theta+2\\pi)$, and $(-r,\\theta+\\pi)$ are the same point, which matters when finding intersections. Worked conversions: the Cartesian point $(1,\\sqrt{3})$ has $r=\\sqrt{1+3}=2$ and $\\theta=\\pi/3$, so polar coordinates $(2,\\pi/3)$; and the polar equation $r=2\\cos\\theta$ becomes $r^2=2r\\cos\\theta$, that is $x^2+y^2=2x$, the circle of radius $1$ centered at $(1,0)$ in Cartesian form.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-2",
+       "locator": "ch. 7, §7.3"
+      }
+     ]
+    },
+    {
+     "type": "theorem",
+     "title": "Polar area and arc length",
+     "text": "If $r=f(\\theta)$ is continuous and the region is swept once as $\\theta$ runs from $\\alpha$ to $\\beta$, its area is $\\frac12\\int_{\\alpha}^{\\beta}f(\\theta)^2\\,d\\theta$. If in addition $f'$ is continuous on $[\\alpha,\\beta]$, the arc length traced once is $\\int_{\\alpha}^{\\beta}\\sqrt{f(\\theta)^2+f'(\\theta)^2}\\,d\\theta$.",
+     "proof": "Approximate the region by circular sectors of angle $\\Delta\\theta$ and radius $f(\\theta)$; each has area $\\frac12 f(\\theta)^2\\Delta\\theta$, and the sum tends to the integral. Arc length is the parametric formula applied to $x=f(\\theta)\\cos\\theta$, $y=f(\\theta)\\sin\\theta$.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-2",
+       "locator": "ch. 7, §7.4"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "title": "Area inside a cardioid",
+     "text": "For $r=1+\\cos\\theta$, traced once on $[0,2\\pi]$, the area is $\\frac12\\int_0^{2\\pi}(1+2\\cos\\theta+\\cos^2\\theta)\\,d\\theta=\\frac12(2\\pi+0+\\pi)=\\frac{3\\pi}{2}\\approx4.71$.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-2",
+       "locator": "ch. 7, §7.4"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "title": "Concavity, surface area, and graphing a polar curve",
+     "text": "Parametric concavity: $\\frac{d^2y}{dx^2}=\\frac{\\frac{d}{dt}(dy/dx)}{x'(t)}$, differentiating the slope with respect to $t$ and then dividing by $x'(t)$. For $x=t^2$, $y=t^3$ the slope is $3t/2$, so $d^2y/dx^2=(3/2)/(2t)=3/(4t)$: concave up for $t>0$ and concave down for $t<0$. Surface area: rotating a parametric curve about the $x$-axis sweeps area $2\\pi\\int |y(t)|\\sqrt{(x'(t))^2+(y'(t))^2}\\,dt$, provided the generated surface is covered exactly once apart from negligible overlaps such as seams or poles — tracing the generating curve once is not by itself enough, since different parts of the curve can sweep the same surface; the segment $x=t$, $y=t$ for $0\\le t\\le1$ generates a cone of radius $1$ and slant height $\\sqrt{2}$, and the formula gives $2\\pi\\int_0^1 t\\sqrt{2}\\,dt=\\pi\\sqrt{2}$, matching $\\pi r\\ell$ with $r=1$, $\\ell=\\sqrt{2}$. Graphing $r=1+\\cos\\theta$: at $\\theta=0,\\pi/2,\\pi,3\\pi/2,2\\pi$ the radius is $2,1,0,1,2$, the curve is symmetric about the $x$-axis since $\\cos$ is even, and it reaches the origin only at $\\theta=\\pi$, giving the cardioid's cusp. Intersections need care at the origin: $r=\\cos\\theta$ and $r=\\sin\\theta$ meet where $\\cos\\theta=\\sin\\theta$, at the Cartesian point $(x,y)=(1/2,1/2)$ (polar $r=\\sqrt{2}/2$, $\\theta=\\pi/4$), and also at the origin, reached at $\\theta=\\pi/2$ on the first curve and $\\theta=0$ on the second.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-2",
+       "locator": "ch. 7, §7.2"
+      },
+      {
+       "source": "openstax-calculus-vol-2",
+       "locator": "ch. 7, §7.3"
+      }
+     ]
+    },
+    {
+     "type": "counterexample",
+     "title": "Double tracing doubles the integral",
+     "text": "The circle $r=\\cos\\theta$ has radius $1/2$ and area $\\pi/4$, but $\\frac12\\int_0^{2\\pi}\\cos^2\\theta\\,d\\theta=\\pi/2$. The curve is traced twice on $[0,2\\pi]$; it is traced once on $[0,\\pi]$. Angular limits must match one tracing of the region.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-2",
+       "locator": "ch. 7, §7.4"
+      }
+     ]
+    },
+    {
+     "type": "warning",
+     "title": "Common error",
+     "text": "Solving $f(\\theta)=g(\\theta)$ does not find all polar intersections: the origin can be reached at different angles, and one curve may pass through a point with negative $r$ where the other uses positive $r$. Always check the origin separately."
+    },
+    {
+     "type": "diagram",
+     "kind": "geometry",
+     "caption": "Cardioid $r=1+\\cos\\theta$ approximated by straight segments joining points sampled every $\\pi/6$; the segments are a polyline approximation, not the curve itself.",
+     "data": {
+      "points": {
+       "P0": [
+        2.0,
+        0.0
+       ],
+       "P1": [
+        1.616,
+        0.933
+       ],
+       "P2": [
+        0.75,
+        1.299
+       ],
+       "P3": [
+        0.0,
+        1.0
+       ],
+       "P4": [
+        -0.25,
+        0.433
+       ],
+       "P5": [
+        -0.116,
+        0.067
+       ],
+       "P6": [
+        -0.0,
+        0.0
+       ],
+       "P7": [
+        -0.116,
+        -0.067
+       ],
+       "P8": [
+        -0.25,
+        -0.433
+       ],
+       "P9": [
+        -0.0,
+        -1.0
+       ],
+       "P10": [
+        0.75,
+        -1.299
+       ],
+       "P11": [
+        1.616,
+        -0.933
+       ]
+      },
+      "segments": [
+       [
+        "P0",
+        "P1"
+       ],
+       [
+        "P1",
+        "P2"
+       ],
+       [
+        "P2",
+        "P3"
+       ],
+       [
+        "P3",
+        "P4"
+       ],
+       [
+        "P4",
+        "P5"
+       ],
+       [
+        "P5",
+        "P6"
+       ],
+       [
+        "P6",
+        "P7"
+       ],
+       [
+        "P7",
+        "P8"
+       ],
+       [
+        "P8",
+        "P9"
+       ],
+       [
+        "P9",
+        "P10"
+       ],
+       [
+        "P10",
+        "P11"
+       ],
+       [
+        "P11",
+        "P0"
+       ]
+      ]
+     }
+    }
+   ],
+   "cards": [
+    {
+     "front": "Parametric slope formula?",
+     "back": "$dy/dx=y'(t)/x'(t)$, provided $x'(t)\\ne0$.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-2",
+       "locator": "ch. 7, §7.2"
+      }
+     ]
+    },
+    {
+     "front": "Parametric arc length formula?",
+     "back": "$\\int \\sqrt{(x')^2+(y')^2}\\,dt$, the integral of speed.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-2",
+       "locator": "ch. 7, §7.2"
+      }
+     ]
+    },
+    {
+     "front": "Convert polar to Cartesian?",
+     "back": "$x=r\\cos\\theta$, $y=r\\sin\\theta$, $r^2=x^2+y^2$.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-2",
+       "locator": "ch. 7, §7.3"
+      }
+     ]
+    },
+    {
+     "front": "Polar area formula?",
+     "back": "$\\frac12\\int_\\alpha^\\beta r^2\\,d\\theta$, region swept once.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-2",
+       "locator": "ch. 7, §7.4"
+      }
+     ]
+    },
+    {
+     "front": "Polar arc length integrand?",
+     "back": "$\\sqrt{r^2+(dr/d\\theta)^2}$.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-2",
+       "locator": "ch. 7, §7.4"
+      }
+     ]
+    },
+    {
+     "front": "Meaning of negative $r$?",
+     "back": "Point lies opposite the direction $\\theta$ from the origin.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-2",
+       "locator": "ch. 7, §7.3"
+      }
+     ]
+    },
+    {
+     "front": "Area inside $r=1+\\cos\\theta$?",
+     "back": "$3\\pi/2$.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-2",
+       "locator": "ch. 7, §7.4"
+      }
+     ]
+    },
+    {
+     "front": "Parametric concavity and surface area formulas?",
+     "back": "$d^2y/dx^2=\\frac{d/dt(dy/dx)}{x'(t)}$; rotating about the $x$-axis sweeps $2\\pi\\int|y|\\sqrt{(x')^2+(y')^2}\\,dt$, provided the surface is covered once apart from negligible overlaps (a curve traced once can still sweep a surface twice).",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-2",
+       "locator": "ch. 7, §7.2"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "For $x=t^2$, $y=t^3$, the slope $dy/dx$ at $t=2$ is",
+     "options": [
+      "$3$",
+      "$12$",
+      "$3/2$",
+      "$6$"
+     ],
+     "answer": 0,
+     "explanation": "$dy/dx=3t/2$, which at $t=2$ equals $3$.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-2",
+       "locator": "ch. 7, §7.2"
+      }
+     ]
+    },
+    {
+     "q": "The curve $x=3\\cos t$, $y=3\\sin t$ on $[0,2\\pi]$ has length",
+     "options": [
+      "$9\\pi$",
+      "$6\\pi$",
+      "$12\\pi$",
+      "$3\\pi$"
+     ],
+     "answer": 1,
+     "explanation": "Speed is constantly $3$ over an interval of length $2\\pi$.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-2",
+       "locator": "ch. 7, §7.2"
+      }
+     ]
+    },
+    {
+     "q": "The polar curve $r=2\\sin\\theta$ is a circle of radius",
+     "options": [
+      "$1$",
+      "$4$",
+      "$2$",
+      "$1/2$"
+     ],
+     "answer": 0,
+     "explanation": "Multiplying by $r$ gives $x^2+y^2=2y$, center $(0,1)$, radius $1$.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-2",
+       "locator": "ch. 7, §7.3"
+      }
+     ]
+    },
+    {
+     "q": "Area enclosed by $r=1+\\cos\\theta$ equals",
+     "options": [
+      "$3\\pi$",
+      "$2\\pi$",
+      "$\\pi$",
+      "$3\\pi/2$"
+     ],
+     "answer": 3,
+     "explanation": "Half the integral of $(1+\\cos\\theta)^2$ over a full period is $3\\pi/2$.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-2",
+       "locator": "ch. 7, §7.4"
+      }
+     ]
+    },
+    {
+     "q": "$\\frac12\\int_0^{2\\pi}\\cos^2\\theta\\,d\\theta=\\pi/2$ overstates the area of $r=\\cos\\theta$ because",
+     "options": [
+      "the circle is traced twice",
+      "the radius is negative",
+      "cosine is not continuous",
+      "area needs $r$, not $r^2$"
+     ],
+     "answer": 0,
+     "explanation": "One tracing takes $\\theta$ over an interval of length $\\pi$, not $2\\pi$.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-2",
+       "locator": "ch. 7, §7.4"
+      }
+     ]
+    },
+    {
+     "q": "Which point has no unique polar angle, even when radii are restricted to $r\\ge0$?",
+     "options": [
+      "the point $(1,0)$",
+      "large values of $r$",
+      "the origin",
+      "angles near $\\pi/2$"
+     ],
+     "answer": 2,
+     "explanation": "The origin has $r=0$ and every angle $\\theta$ represents it, which is why polar intersections at the origin can be missed by solving $f(\\theta)=g(\\theta)$: the two curves may reach the origin at different angles. A point with $r>0$, such as $(1,0)$, has a unique angle modulo $2\\pi$ once $r\\ge0$ is imposed.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-2",
+       "locator": "ch. 7, §7.3"
+      }
+     ]
+    },
+    {
+     "q": "If $x'(t_0)=0$ and $y'(t_0)\\ne0$, the tangent line is typically",
+     "options": [
+      "horizontal",
+      "vertical",
+      "at 45 degrees",
+      "nonexistent in all cases"
+     ],
+     "answer": 1,
+     "explanation": "The slope ratio $y'/x'$ blows up, indicating a vertical tangent.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-2",
+       "locator": "ch. 7, §7.2"
+      }
+     ]
+    },
+    {
+     "q": "For $x=t^2$, $y=t^3$ with $t>0$, the curve is",
+     "options": [
+      "concave up, since $d^2y/dx^2=3/(4t)>0$",
+      "concave down, since $d^2y/dx^2=-3/(4t)<0$",
+      "concave up, since $d^2y/dx^2=3t/2>0$",
+      "a straight line, since $d^2y/dx^2=0$"
+     ],
+     "answer": 0,
+     "explanation": "The slope is $dy/dx=3t/2$; differentiating in $t$ and dividing by $x'(t)=2t$ gives $d^2y/dx^2=3/(4t)$, positive for $t>0$.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-2",
+       "locator": "ch. 7, §7.2"
+      }
+     ]
+    }
+   ],
+   "practice": [
+    {
+     "kind": "computation",
+     "prompt": "Find the arc length of $x=t^3$, $y=\\frac32 t^2$ for $0\\le t\\le1$.",
+     "rubric": [
+      "Speed computed as $3t\\sqrt{t^2+1}$ or equivalent",
+      "Substitution $u=t^2+1$ applied",
+      "Value $2\\sqrt2-1\\approx1.828$"
+     ],
+     "solution": "Speed is $\\sqrt{9t^4+9t^2}=3t\\sqrt{t^2+1}$ for $t\\ge0$. With $u=t^2+1$, length $=\\frac32\\int_1^2\\sqrt{u}\\,du=\\left[u^{3/2}\\right]_1^2=2\\sqrt2-1\\approx1.828$, slightly more than the straight-line distance $\\sqrt{1+(3/2)^2}\\approx1.803$ from $(0,0)$ to $(1,3/2)$, as it must be.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-2",
+       "locator": "ch. 7, §7.2"
+      }
+     ]
+    },
+    {
+     "kind": "computation",
+     "prompt": "Find the area inside one petal of $r=\\sin(2\\theta)$.",
+     "rubric": [
+      "Petal traced for $\\theta$ in $[0,\\pi/2]$",
+      "Integral $\\frac12\\int_0^{\\pi/2}\\sin^2(2\\theta)d\\theta$ set up",
+      "Value $\\pi/8$"
+     ],
+     "solution": "One petal is traced as $\\theta$ runs from $0$ to $\\pi/2$. Area $=\\frac12\\int_0^{\\pi/2}\\sin^2(2\\theta)\\,d\\theta=\\frac14\\cdot\\frac{\\pi}{2}=\\pi/8$, using average value $1/2$ for $\\sin^2$.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-2",
+       "locator": "ch. 7, §7.4"
+      }
+     ]
+    },
+    {
+     "kind": "proof",
+     "prompt": "Derive the polar arc length formula from the parametric one.",
+     "rubric": [
+      "Writes $x=r\\cos\\theta$, $y=r\\sin\\theta$ and differentiates",
+      "Cross terms cancel to give $r^2+(r')^2$",
+      "Conclusion stated with hypotheses"
+     ],
+     "solution": "With $r=f(\\theta)$, $x'=f'\\cos\\theta-f\\sin\\theta$ and $y'=f'\\sin\\theta+f\\cos\\theta$. Squaring and adding, cross terms cancel and $\\sin^2+\\cos^2=1$ gives $(x')^2+(y')^2=(f')^2+f^2$, so length is $\\int\\sqrt{f^2+(f')^2}\\,d\\theta$. This holds under the hypotheses that $f'$ is continuous on the angular interval $[\\alpha,\\beta]$ and the curve is traced once there, so the parametric arc length formula applies to $x=f(\\theta)\\cos\\theta$, $y=f(\\theta)\\sin\\theta$.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-2",
+       "locator": "ch. 7, §7.4"
+      }
+     ]
+    }
+   ],
+   "codeNote": "Python exercise: sample the cardioid r = 1 + cos(theta) at many angles, estimate enclosed area with the shoelace formula on Cartesian points, and compare with 3*pi/2.",
+   "lecture": {
+    "shortOutline": [
+     "Why functions are not enough",
+     "Parametric slope",
+     "Arc length as integrated speed",
+     "Polar coordinates",
+     "Polar area by sectors",
+     "Tracing and intersection traps"
+    ],
+    "deepOutline": [
+     "Parametric curves as motion",
+     "Eliminating the parameter, and what is lost",
+     "Slope and concavity parametrically",
+     "Cusps and vertical tangents",
+     "Arc length from chord approximations",
+     "Polar coordinates and non-uniqueness",
+     "Graphing roses, cardioids, and spirals",
+     "Polar intersections and the origin",
+     "Area by sector approximation",
+     "Double tracing errors",
+     "Polar arc length derivation",
+     "Choosing coordinates for the problem"
+    ]
+   }
+  },
+  {
+   "id": "differential-equations-preview",
+   "title": "Differential equations preview",
+   "minutes": 180,
+   "accelerated": false,
+   "prereqs": [
+    "integration-techniques",
+    "improper-integrals"
+   ],
+   "entry": "Most laws of nature do not state where a system will be; they state how fast it is changing right now. A differential equation is exactly that: a relation between a function and its derivatives. Solving one means recovering the function from its rate of change, together with a starting condition. This preview covers the two great first-order methods, separation of variables and integrating factors, plus the logistic model of growth with a carrying capacity. It also confronts a subtle question: when does a starting condition determine the future uniquely, and when can two different futures both satisfy the same law?",
+   "objectives": [
+    "Classify differential equations by order and linearity, and verify proposed solutions",
+    "Solve separable equations, tracking equilibria lost by division",
+    "Solve first-order linear equations with an integrating factor",
+    "Analyze logistic growth, equilibria, and long-term behavior",
+    "State existence-uniqueness hypotheses and recognize a non-uniqueness example"
+   ],
+   "blocks": [
+    {
+     "type": "heading",
+     "text": "Laws stated as rates"
+    },
+    {
+     "type": "definition",
+     "title": "Differential equation and solution",
+     "text": "A differential equation relates an unknown function to its derivatives; its order is the highest derivative present. A solution is a function that satisfies the equation on an interval. An initial value problem adds a condition such as $y(0)=3$, which typically selects one solution from a family. An equation is linear if the unknown function and each of its derivatives appear only to the first power, with coefficients depending only on the independent variable, as in $y'+P(x)y=Q(x)$; $y'=y^2+x$, $y'=\\sin y$, and $yy'=x$ are nonlinear. A direction field previews solutions qualitatively: at each grid point $(x,y)$ draw a short segment of slope $f(x,y)$; solution curves are tangent to these segments wherever they pass, so equilibria, growth, and decay can be read off before any formula is found. Euler's method turns a direction field into numbers: for $y'=f(t,y)$ with step size $h$, set $t_{n+1}=t_n+h$ and $y_{n+1}=y_n+h\\,f(t_n,y_n)$, following the slope at the current point for one step. For the logistic equation $y'=y(1-y/10)$ with $y(0)=1$ and $h=0.5$, one step gives $y_1=1+0.5\\cdot1\\cdot(1-1/10)=1.45$ at $t=0.5$, below the exact value $10/(1+9e^{-0.5})\\approx1.548$; smaller steps follow the changing slope more closely.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-2",
+       "locator": "ch. 4, §4.1"
+      },
+      {
+       "source": "openstax-calculus-vol-2",
+       "locator": "ch. 4, §4.2"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "title": "Verifying a solution",
+     "text": "$y=e^{x^2}$ solves $y'=2xy$ on the whole line, since $y'=2xe^{x^2}=2xy$. Verification is always available even when solving is hard, and it is how candidate answers are checked.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-2",
+       "locator": "ch. 4, §4.1"
+      }
+     ]
+    },
+    {
+     "type": "heading",
+     "text": "Separation of variables"
+    },
+    {
+     "type": "para",
+     "text": "An equation $y'=g(x)h(y)$ is separable: where $h(y)\\ne0$, write $dy/h(y)=g(x)\\,dx$ and integrate both sides. Constant solutions with $h(y)=0$ are equilibria and must be recorded separately, because dividing by $h(y)$ discards them.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-2",
+       "locator": "ch. 4, §4.3"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "title": "Separable with an initial condition",
+     "text": "Solve $y'=2xy$, $y(0)=3$. For $y\\ne0$, $dy/y=2x\\,dx$, so $\\ln|y|=x^2+C$ and $y=Ae^{x^2}$. The initial condition gives $A=3$, hence $y=3e^{x^2}$, which indeed has derivative $6xe^{x^2}=2xy$. The same separation solves exponential growth and decay, $y'=ky$: for $y\\ne0$, $dy/y=k\\,dx$ gives $y=y_0e^{kx}$ with $y_0=y(0)$, growing when $k>0$ and decaying toward $0$ when $k<0$; $y=0$ is the equilibrium lost by dividing.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-2",
+       "locator": "ch. 4, §4.3"
+      }
+     ]
+    },
+    {
+     "type": "heading",
+     "text": "Linear equations and the logistic model"
+    },
+    {
+     "type": "theorem",
+     "title": "Integrating factor method",
+     "text": "For $y'+P(x)y=Q(x)$ with $P,Q$ continuous, multiplying by $\\mu(x)=e^{\\int P(x)dx}$ turns the left side into $(\\mu y)'$, so $y=\\mu^{-1}\\left(\\int\\mu Q\\,dx+C\\right)$ gives all solutions on the interval.",
+     "proof": "By the product rule, $(\\mu y)'=\\mu y'+\\mu' y$, and $\\mu'=P\\mu$ by construction, so $(\\mu y)'=\\mu(y'+Py)=\\mu Q$. Integrate and divide by $\\mu$, which is never zero.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-2",
+       "locator": "ch. 4, §4.5"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "title": "A linear equation solved",
+     "text": "For $y'+y=e^x$, the integrating factor is $e^x$, giving $(ye^x)'=e^{2x}$. Hence $ye^x=\\frac12e^{2x}+C$ and $y=\\frac12e^x+Ce^{-x}$. Differentiating confirms it: $y'+y=(\\frac12e^x-Ce^{-x})+(\\frac12e^x+Ce^{-x})=e^x$.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-2",
+       "locator": "ch. 4, §4.5"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "title": "Logistic growth",
+     "text": "$y'=y(1-y/10)$ with $y(0)=1$ models growth toward carrying capacity $10$. Separation and partial fractions give $y=\\frac{10}{1+9e^{-t}}$, which starts at $1$, increases, and tends to $10$ as $t\\to\\infty$. Equilibria are $y=0$ (unstable) and $y=10$ (stable for positive starts).",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-2",
+       "locator": "ch. 4, §4.4"
+      }
+     ]
+    },
+    {
+     "type": "theorem",
+     "title": "Existence and uniqueness, preview form",
+     "text": "Here $\\partial f/\\partial y$ means the derivative of $f$ with respect to its second variable $y$, holding $x$ fixed — a preview of partial derivatives from multivariable calculus. If $f(x,y)$ and $\\partial f/\\partial y$ are continuous on a rectangle around $(x_0,y_0)$, then the initial value problem $y'=f(x,y)$, $y(x_0)=y_0$ has exactly one solution on some interval around $x_0$.",
+     "proof": "Successive approximations (Picard iteration) converge to a solution, and continuity of $\\partial f/\\partial y$ gives a Lipschitz bound that forces any two solutions to coincide. Full proof belongs to a differential equations course.",
+     "sourceRefs": [
+      {
+       "source": "mit-es-1803",
+       "locator": "Topic 10, §10.5, existence and uniqueness for first-order differential equations"
+      }
+     ]
+    },
+    {
+     "type": "counterexample",
+     "title": "Non-uniqueness without the hypotheses",
+     "text": "$y'=2\\sqrt{|y|}$ with $y(0)=0$ has at least two solutions: $y=0$ everywhere, and $y=x^2$ for $x\\ge0$ (with $y=0$ for $x<0$). Here $\\partial f/\\partial y$ blows up at $y=0$, so the uniqueness theorem does not apply, and the future is genuinely not determined.",
+     "sourceRefs": [
+      {
+       "synthesis": "Standard non-uniqueness counterexample for the existence-uniqueness preview: the partial-derivative hypothesis fails at the initial point, so two solutions through it are possible."
+      }
+     ]
+    },
+    {
+     "type": "diagram",
+     "kind": "plot",
+     "caption": "Logistic growth toward capacity 10",
+     "data": {
+      "fn": "10/(1+9*exp(-x))",
+      "xMin": 0,
+      "xMax": 8
+     }
+    }
+   ],
+   "cards": [
+    {
+     "front": "Order of a differential equation?",
+     "back": "The highest derivative appearing in it.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-2",
+       "locator": "ch. 4, §4.1"
+      }
+     ]
+    },
+    {
+     "front": "Separable equation form and method?",
+     "back": "$y'=g(x)h(y)$; integrate $dy/h(y)=g(x)dx$, record equilibria.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-2",
+       "locator": "ch. 4, §4.3"
+      }
+     ]
+    },
+    {
+     "front": "Integrating factor for $y'+P(x)y=Q(x)$?",
+     "back": "$\\mu=e^{\\int P(x)dx}$, making the left side $(\\mu y)'$.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-2",
+       "locator": "ch. 4, §4.5"
+      }
+     ]
+    },
+    {
+     "front": "For $r>0$ and $K>0$, logistic equilibria for $y'=ry(1-y/K)$?",
+     "back": "With $r>0$ and $K>0$: $y=0$ is unstable and $y=K$ is stable (attracting) for positive starts. The positivity hypotheses matter: reversing the sign of $r$ reverses the stability classification.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-2",
+       "locator": "ch. 4, §4.4"
+      }
+     ]
+    },
+    {
+     "front": "Uniqueness hypotheses (preview form)?",
+     "back": "$f$ and $\\partial f/\\partial y$ continuous near the initial point. ($\\partial f/\\partial y$ differentiates in $y$ with $x$ held fixed.)",
+     "sourceRefs": [
+      {
+       "source": "mit-es-1803",
+       "locator": "Topic 10, §10.5, existence and uniqueness for first-order differential equations"
+      }
+     ]
+    },
+    {
+     "front": "Classic non-uniqueness example?",
+     "back": "$y'=2\\sqrt{|y|}$, $y(0)=0$: solutions $y=0$ and $y=x^2$ for $x\\ge0$.",
+     "sourceRefs": [
+      {
+       "synthesis": "Standard non-uniqueness counterexample for the existence-uniqueness preview: the partial-derivative hypothesis fails at the initial point, so two solutions through it are possible."
+      }
+     ]
+    },
+    {
+     "front": "What does dividing by $h(y)$ risk?",
+     "back": "Losing equilibrium solutions where $h(y)=0$.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-2",
+       "locator": "ch. 4, §4.3"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "The solution of $y'=2xy$, $y(0)=3$ is",
+     "options": [
+      "$y=x^2+3$",
+      "$y=3e^{x^2}$",
+      "$y=e^{3x^2}$",
+      "$y=3e^{2x}$"
+     ],
+     "answer": 1,
+     "explanation": "Separation gives $y=Ae^{x^2}$ and the initial condition sets $A=3$.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-2",
+       "locator": "ch. 4, §4.3"
+      }
+     ]
+    },
+    {
+     "q": "General solution of $y'+y=e^x$ is",
+     "options": [
+      "$y=xe^x+C$",
+      "$y=\\frac12e^x+Ce^{x}$",
+      "$y=\\frac12e^x+Ce^{-x}$",
+      "$y=e^x+Ce^{-x}$"
+     ],
+     "answer": 2,
+     "explanation": "Integrating factor $e^x$ gives $(ye^x)'=e^{2x}$, then integrate and divide.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-2",
+       "locator": "ch. 4, §4.5"
+      }
+     ]
+    },
+    {
+     "q": "For $y'=y(1-y/10)$, $y(0)=1$, as $t\\to\\infty$, $y$ tends to",
+     "options": [
+      "$10$",
+      "$1$",
+      "infinity",
+      "$0$"
+     ],
+     "answer": 0,
+     "explanation": "The carrying capacity $10$ attracts positive solutions.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-2",
+       "locator": "ch. 4, §4.4"
+      }
+     ]
+    },
+    {
+     "q": "Equilibria of $y'=(y-1)(y-4)$ are",
+     "options": [
+      "$y=1$ and $y=4$",
+      "$y=0$ only",
+      "there are none",
+      "$y=-1$ and $y=-4$"
+     ],
+     "answer": 0,
+     "explanation": "Constant solutions occur where the right side vanishes.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-2",
+       "locator": "ch. 4, §4.3"
+      }
+     ]
+    },
+    {
+     "q": "Which equation is linear?",
+     "options": [
+      "$yy'=x$",
+      "$y'=\\sin y$",
+      "$y'=y^2+x$",
+      "$y'+xy=\\sin x$"
+     ],
+     "answer": 3,
+     "explanation": "Linear means $y$ and $y'$ appear only to the first power, with coefficients depending on $x$.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-2",
+       "locator": "ch. 4, §4.5"
+      }
+     ]
+    },
+    {
+     "q": "$y'=2\\sqrt{|y|}$, $y(0)=0$ illustrates",
+     "options": [
+      "oscillation",
+      "failure of uniqueness",
+      "blow-up in finite time",
+      "failure of existence"
+     ],
+     "answer": 1,
+     "explanation": "Both $y=0$ and $y=x^2$ for $x\\ge0$ satisfy it; $\\partial f/\\partial y$ is not continuous at $0$.",
+     "sourceRefs": [
+      {
+       "synthesis": "Standard non-uniqueness counterexample for the existence-uniqueness preview: the partial-derivative hypothesis fails at the initial point, so two solutions through it are possible."
+      }
+     ]
+    },
+    {
+     "q": "Checking that $y=e^{x^2}$ solves $y'=2xy$ requires",
+     "options": [
+      "differentiating and comparing",
+      "a direction field",
+      "separating variables",
+      "an integrating factor"
+     ],
+     "answer": 0,
+     "explanation": "Substitution of the candidate and its derivative settles it directly.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-2",
+       "locator": "ch. 4, §4.1"
+      }
+     ]
+    }
+   ],
+   "practice": [
+    {
+     "kind": "computation",
+     "prompt": "Solve $y'=y\\cos x$, $y(0)=2$.",
+     "rubric": [
+      "Separates variables correctly",
+      "Integrates to $\\ln|y|=\\sin x+C$",
+      "Applies initial condition: $y=2e^{\\sin x}$"
+     ],
+     "solution": "$dy/y=\\cos x\\,dx$ gives $\\ln|y|=\\sin x+C$, so $y=Ae^{\\sin x}$; $y(0)=2$ gives $y=2e^{\\sin x}$.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-2",
+       "locator": "ch. 4, §4.3"
+      }
+     ]
+    },
+    {
+     "kind": "computation",
+     "prompt": "Solve $y'-2y=4$ with $y(0)=1$, and describe long-term behavior.",
+     "rubric": [
+      "Integrating factor $e^{-2x}$ or equilibrium shift used",
+      "Solution $y=3e^{2x}-2$",
+      "Notes exponential growth away from equilibrium $-2$"
+     ],
+     "solution": "Integrating factor $e^{-2x}$: $(ye^{-2x})'=4e^{-2x}$, so $y=Ce^{2x}-2$; $y(0)=1$ gives $C=3$. Thus $y=3e^{2x}-2\\to\\infty$; the equilibrium $y=-2$ is unstable.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-2",
+       "locator": "ch. 4, §4.5"
+      }
+     ]
+    },
+    {
+     "kind": "proof",
+     "prompt": "Show $y=0$ and $y=x^2$ ($x\\ge0$, $y=0$ for $x<0$) both solve $y'=2\\sqrt{|y|}$, $y(0)=0$, and identify which uniqueness hypothesis fails.",
+     "rubric": [
+      "Each candidate differentiated and substituted",
+      "Continuity at $0$ addressed",
+      "$\\partial f/\\partial y$ blow-up at $y=0$ identified"
+     ],
+     "solution": "For $y=0$ both sides are $0$. For $x>0$, $y=x^2$ gives $y'=2x$ and $2\\sqrt{y}=2x$; for $x<0$ both sides are $0$, and the function is differentiable at $0$ with derivative $0$. The hypothesis fails because for $f(x,y)=2\\sqrt{|y|}$, $\\partial f/\\partial y=1/\\sqrt{y}$ for $y>0$ and $\\partial f/\\partial y=-1/\\sqrt{|y|}$ for $y<0$; either way it is unbounded near $y=0$ and undefined at $y=0$, so it is not continuous on any rectangle around $(0,0)$.",
+     "sourceRefs": [
+      {
+       "synthesis": "Standard non-uniqueness counterexample for the existence-uniqueness preview: the partial-derivative hypothesis fails at the initial point, so two solutions through it are possible."
+      }
+     ]
+    }
+   ],
+   "codeNote": "Python exercise: implement Euler's method for y' = y(1-y/10), y(0)=1 with step sizes 0.5, 0.1, 0.01 up to t=5, and compare against the exact value 10/(1+9*exp(-5)).",
+   "lecture": {
+    "shortOutline": [
+     "Laws as rates of change",
+     "Verifying solutions",
+     "Euler's method",
+     "Separation of variables",
+     "Equilibria and stability",
+     "Integrating factors",
+     "Logistic growth",
+     "Uniqueness and its failure"
+    ],
+    "deepOutline": [
+     "Differential equations and order",
+     "Initial value problems",
+     "Direction fields as qualitative preview",
+     "Euler's method: stepping along slopes",
+     "Separable equations: method",
+     "Equilibria lost by division",
+     "Exponential growth and decay",
+     "Logistic equation and carrying capacity",
+     "First-order linear equations",
+     "Integrating factor derivation",
+     "Existence and uniqueness statement",
+     "Picard iteration idea",
+     "Non-uniqueness counterexample"
+    ]
+   }
+  },
+  {
+   "id": "numerical-integration-and-error",
+   "title": "Numerical integration & error",
+   "minutes": 150,
+   "accelerated": false,
+   "prereqs": [
+    "riemann-integral",
+    "fundamental-theorem",
+    "integration-techniques",
+    "power-series-and-taylor"
+   ],
+   "entry": "Many integrals that matter in practice have no elementary antiderivative, and many integrands are known only from measurements. Numerical integration answers with an approximation plus, crucially, a bound on how wrong it could be. This unit builds the trapezoid, midpoint, and Simpson rules from rectangles and parabolas, derives how their errors shrink as the interval is subdivided, and shows how to choose enough subdivisions to guarantee a tolerance. The error formulas also teach their own limits: they assume smoothness, and they fail exactly where the integrand misbehaves, such as at a vertical tangent.",
+   "objectives": [
+    "Compute trapezoid, midpoint, and Simpson approximations",
+    "State and apply error bounds with their smoothness hypotheses",
+    "Choose the number of subintervals to guarantee a tolerance",
+    "Compare convergence orders and predict error reduction under refinement",
+    "Recognize when error formulas fail, such as endpoint singularities"
+   ],
+   "blocks": [
+    {
+     "type": "heading",
+     "text": "Approximation with a guarantee"
+    },
+    {
+     "type": "definition",
+     "title": "Trapezoid, midpoint, and Simpson rules",
+     "text": "Divide $[a,b]$ into $n$ subintervals of width $h=(b-a)/n$. The trapezoid rule averages endpoint heights; the midpoint rule samples at subinterval centers; Simpson's rule, for even $n$, fits parabolas over pairs of subintervals with weights $1,4,2,4,\\ldots,4,1$ times $h/3$.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-2",
+       "locator": "ch. 3, §3.6"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "title": "Three rules on one integral",
+     "text": "For $\\int_0^{\\pi}\\sin x\\,dx=2$ with $n=4$: the trapezoid rule gives about $1.896$, Simpson's rule about $2.005$, and the midpoint rule gives $\\frac{\\pi}{4}(\\sin\\frac{\\pi}{8}+\\sin\\frac{3\\pi}{8}+\\sin\\frac{5\\pi}{8}+\\sin\\frac{7\\pi}{8})\\approx2.052$, all with the same $n=4$. Simpson is already accurate to about $0.005$ with four subintervals.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-2",
+       "locator": "ch. 3, §3.6"
+      }
+     ]
+    },
+    {
+     "type": "theorem",
+     "title": "Error bounds",
+     "text": "If $|f''(x)|\\le K$ on $[a,b]$, trapezoid and midpoint errors are at most $\\frac{K(b-a)^3}{12n^2}$ and $\\frac{K(b-a)^3}{24n^2}$ respectively. If $|f^{(4)}(x)|\\le K$ and $n$ is even, Simpson's error is at most $\\frac{K(b-a)^5}{180n^4}$.",
+     "proof": "On one subinterval, Taylor expansion with remainder shows the local trapezoid error involves $f''$ times $h^3$; summing $n$ subintervals with $h=(b-a)/n$ gives the $1/n^2$ rate. Simpson's rule is exact for cubics, so its error involves the fourth derivative and improves to $1/n^4$.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-2",
+       "locator": "ch. 3, §3.6"
+      },
+      {
+       "source": "active-calculus",
+       "locator": "ch. 5, §5.6"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "title": "Checking the bound against reality",
+     "text": "For $\\sin x$ on $[0,\\pi]$, $|f''|\\le1$, so with $n=4$ the trapezoid bound is $\\pi^3/(12\\cdot16)\\approx0.161$; the actual error is $2-1.896\\approx0.104$, inside the bound. Simpson's bound is $\\pi^5/(180\\cdot256)\\approx0.0066$, and the actual error is about $0.0046$. Bounds are guarantees, not predictions.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-2",
+       "locator": "ch. 3, §3.6"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "title": "Designing for a tolerance",
+     "text": "To approximate $\\int_0^1 e^{-x^2}dx$ within $10^{-4}$ by the trapezoid rule: $|f''|=|(4x^2-2)e^{-x^2}|\\le2$ on $[0,1]$, so it suffices that $\\frac{2}{12n^2}\\le10^{-4}$, i.e. $n^2\\ge1666.7$, so $n=41$ subintervals guarantee the tolerance. Simpson would need far fewer, since its error falls like $1/n^4$.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-2",
+       "locator": "ch. 3, §3.6"
+      }
+     ]
+    },
+    {
+     "type": "counterexample",
+     "title": "Where the formulas break",
+     "text": "For $\\int_0^1\\sqrt{x}\\,dx=2/3$, $f''(x)=-1/(4x^{3/2})$ is unbounded near $0$, so no finite $K$ exists and the standard bounds say nothing. The rules still converge, but more slowly than $1/n^2$; endpoint singularities need graded meshes or a substitution such as $x=u^2$.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-2",
+       "locator": "ch. 3, §3.6"
+      },
+      {
+       "synthesis": "Endpoint-singularity behavior beyond OpenStax Calculus Volume 2 §3.6: convergence of the rules for sqrt(x), its slower-than-1/n^2 rate, graded meshes, and the substitution remedy are standard numerical-analysis material, stated here as synthesis."
+      }
+     ]
+    },
+    {
+     "type": "warning",
+     "title": "Common error",
+     "text": "Simpson's rule requires an even number of subintervals, and its $1,4,2$ weight pattern must start and end with $1$. Applying it with odd $n$ or shifted weights silently destroys the $1/n^4$ accuracy."
+    },
+    {
+     "type": "para",
+     "text": "Doubling $n$ divides the standard trapezoid and midpoint error bounds by $4$, and the Simpson bound by $16$. Actual errors typically shrink by about those factors once $n$ is large enough for the leading asymptotic error term to dominate, provided that leading term does not vanish for the integrand at hand. Comparing approximations at $n$ and $2n$ therefore estimates the error of the finer one, the idea behind Richardson extrapolation and adaptive quadrature.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-2",
+       "locator": "ch. 3, §3.6"
+      },
+      {
+       "synthesis": "Richardson extrapolation and adaptive quadrature are standard numerical-analysis ideas beyond OpenStax Calculus Volume 2 §3.6, stated here as synthesis from the error rates proved in this unit."
+      }
+     ]
+    },
+    {
+     "type": "code",
+     "language": "python",
+     "code": "import math\ndef simpson(f,a,b,n):\n    h=(b-a)/n\n    s=f(a)+f(b)+sum((4 if i%2 else 2)*f(a+i*h) for i in range(1,n))\n    return s*h/3\nprint(simpson(math.sin,0,math.pi,4))  # about 2.0046\nprint(simpson(lambda x: math.exp(-x*x),0,1,100))  # about 0.746824",
+     "caption": "Simpson's rule in a few lines; the second value approximates an integral with no elementary antiderivative."
+    },
+    {
+     "type": "diagram",
+     "kind": "table",
+     "caption": "Approximations under refinement for sin on [0, pi] (exact value 2)",
+     "data": {
+      "headers": [
+       "n",
+       "Trapezoid",
+       "Simpson"
+      ],
+      "rows": [
+       [
+        2,
+        1.5708,
+        2.0944
+       ],
+       [
+        4,
+        1.8961,
+        2.0046
+       ],
+       [
+        8,
+        1.9742,
+        2.0003
+       ]
+      ]
+     }
+    }
+   ],
+   "cards": [
+    {
+     "front": "Trapezoid error bound and rate?",
+     "back": "At most $K(b-a)^3/(12n^2)$ if $|f''|\\le K$; rate $1/n^2$.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-2",
+       "locator": "ch. 3, §3.6"
+      }
+     ]
+    },
+    {
+     "front": "Simpson error bound and rate?",
+     "back": "At most $K(b-a)^5/(180n^4)$ if $|f^{(4)}|\\le K$, $n$ even; rate $1/n^4$.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-2",
+       "locator": "ch. 3, §3.6"
+      }
+     ]
+    },
+    {
+     "front": "Simpson weights pattern?",
+     "back": "$1,4,2,4,\\ldots,4,1$ times $h/3$, with $n$ even.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-2",
+       "locator": "ch. 3, §3.6"
+      }
+     ]
+    },
+    {
+     "front": "Midpoint bound versus trapezoid?",
+     "back": "Same form with $24$ instead of $12$: about half the bound.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-2",
+       "locator": "ch. 3, §3.6"
+      }
+     ]
+    },
+    {
+     "front": "Effect of doubling $n$ on Simpson error?",
+     "back": "Divides it by about $16$, in the asymptotic regime.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-2",
+       "locator": "ch. 3, §3.6"
+      }
+     ]
+    },
+    {
+     "front": "Why do bounds fail for $\\sqrt{x}$ on $[0,1]$?",
+     "back": "$f''$ is unbounded near $0$, so no finite $K$ exists.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-2",
+       "locator": "ch. 3, §3.6"
+      }
+     ]
+    },
+    {
+     "front": "Simpson exact for which polynomials?",
+     "back": "All cubics, despite being built from parabolas.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-2",
+       "locator": "ch. 3, §3.6"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Simpson's rule with $n=2$ for $\\int_0^{\\pi}\\sin x\\,dx$ gives about",
+     "options": [
+      "$1.571$",
+      "$2.221$",
+      "$2.094$",
+      "$1.896$"
+     ],
+     "answer": 2,
+     "explanation": "Weights $1,4,1$ with $h=\\pi/2$ give $\\frac{h}{3}(0+4\\cdot1+0)=2\\pi/3\\approx2.094$.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-2",
+       "locator": "ch. 3, §3.6"
+      }
+     ]
+    },
+    {
+     "q": "When $n$ doubles, the standard trapezoid error bound is divided by",
+     "options": [
+      "$4$",
+      "$8$",
+      "$16$",
+      "$2$"
+     ],
+     "answer": 0,
+     "explanation": "The standard bound is proportional to $1/n^2$, so doubling $n$ divides the bound by $4$. This is a statement about the bound, not a guarantee about the actual error, which can shrink faster for special integrands.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-2",
+       "locator": "ch. 3, §3.6"
+      }
+     ]
+    },
+    {
+     "q": "Simpson's rule requires $n$ to be",
+     "options": [
+      "greater than ten",
+      "even",
+      "a multiple of three",
+      "odd"
+     ],
+     "answer": 1,
+     "explanation": "Parabolas span pairs of subintervals, so subintervals come in pairs.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-2",
+       "locator": "ch. 3, §3.6"
+      }
+     ]
+    },
+    {
+     "q": "With $|f''|\\le3$ on $[0,2]$, the smallest integer $n$ for which the standard trapezoid error bound guarantees error $\\le10^{-3}$ is",
+     "options": [
+      "$129$",
+      "$21$",
+      "$45$",
+      "$13$"
+     ],
+     "answer": 2,
+     "explanation": "The bound is $3\\cdot2^3/(12n^2)=2/n^2\\le10^{-3}$, giving $n^2\\ge2000$, so the smallest such integer is $n=45$ (larger $n$ also satisfy the bound, but $45$ is the minimum it certifies).",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-2",
+       "locator": "ch. 3, §3.6"
+      }
+     ]
+    },
+    {
+     "q": "The midpoint rule's error bound has denominator constant",
+     "options": [
+      "$6$",
+      "$12$",
+      "$180$",
+      "$24$"
+     ],
+     "answer": 3,
+     "explanation": "Midpoint bound is $K(b-a)^3/(24n^2)$, half the trapezoid bound.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-2",
+       "locator": "ch. 3, §3.6"
+      }
+     ]
+    },
+    {
+     "q": "For $\\int_0^1\\sqrt{x}dx$, standard error bounds fail because",
+     "options": [
+      "the integral diverges",
+      "$f''$ is unbounded near $0$",
+      "$f$ is discontinuous",
+      "Simpson needs odd $n$"
+     ],
+     "answer": 1,
+     "explanation": "The derivative blows up at the endpoint, so no finite $K$ bounds $f''$.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-2",
+       "locator": "ch. 3, §3.6"
+      }
+     ]
+    },
+    {
+     "q": "Simpson's rule is exact for polynomials up to degree",
+     "options": [
+      "$3$",
+      "$1$",
+      "$2$",
+      "$5$"
+     ],
+     "answer": 0,
+     "explanation": "Symmetry makes the cubic error term cancel as well.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-2",
+       "locator": "ch. 3, §3.6"
+      }
+     ]
+    }
+   ],
+   "practice": [
+    {
+     "kind": "computation",
+     "prompt": "Approximate $\\int_0^1 e^x dx$ by Simpson's rule with $n=2$ and compare with the exact value $e-1$.",
+     "rubric": [
+      "Weights $1,4,1$ with $h=0.5$ applied",
+      "Value about $1.71886$",
+      "Exact $1.71828$; error about $0.00058$"
+     ],
+     "solution": "Simpson: $\\frac{0.5}{3}(1+4e^{0.5}+e)=\\frac16(1+6.5949+2.7183)\\approx1.71886$. Exact value $e-1\\approx1.71828$, so the error is about $0.00058$.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-2",
+       "locator": "ch. 3, §3.6"
+      }
+     ]
+    },
+    {
+     "kind": "computation",
+     "prompt": "How large must $n$ be for the midpoint rule to approximate $\\int_0^{\\pi}\\sin x\\,dx$ within $10^{-3}$, guaranteed by the bound?",
+     "rubric": [
+      "Uses $|f''|\\le1$ and bound $\\pi^3/(24n^2)$",
+      "Solves $n^2\\ge\\pi^3/(24\\times10^{-3})$",
+      "Answer $n\\ge36$"
+     ],
+     "solution": "Bound: $\\pi^3/(24n^2)\\le10^{-3}$ requires $n^2\\ge\\pi^3/0.024\\approx1292$, so $n\\ge36$ subintervals guarantee the tolerance.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-2",
+       "locator": "ch. 3, §3.6"
+      }
+     ]
+    },
+    {
+     "kind": "code",
+     "prompt": "Write Python implementing trapezoid and Simpson rules, apply both to $\\int_0^1 e^{-x^2}dx$ for $n=10,20,40$, and report how the values change.",
+     "rubric": [
+      "Both rules implemented with correct weights",
+      "Simpson requires and uses even $n$",
+      "Values converge near $0.746824$ with Simpson stabilizing faster"
+     ],
+     "solution": "```python\nimport math\n\ndef trapezoid(f, a, b, n):\n    h = (b - a) / n\n    return h * (0.5*f(a) + 0.5*f(b) + sum(f(a + i*h) for i in range(1, n)))\n\ndef simpson(f, a, b, n):\n    h = (b - a) / n\n    s = f(a) + f(b)\n    s += 4 * sum(f(a + i*h) for i in range(1, n, 2))\n    s += 2 * sum(f(a + i*h) for i in range(2, n, 2))\n    return s * h / 3\n\nf = lambda x: math.exp(-x*x)\nfor n in (10, 20, 40):\n    print(n, trapezoid(f, 0, 1, n), simpson(f, 0, 1, n))\n```\nThe trapezoid values at $n=10,20,40$ are about $0.746211$, $0.746671$, and $0.746786$, while the Simpson values are about $0.746825$, $0.746824$, and $0.746824$. Both approach the reference value $\\int_0^1 e^{-x^2}dx=\\frac{\\sqrt{\\pi}}{2}\\operatorname{erf}(1)\\approx0.7468241328$, Simpson stabilizing far faster, consistent with $1/n^4$ versus $1/n^2$ error-bound decay.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-2",
+       "locator": "ch. 3, §3.6"
+      }
+     ]
+    }
+   ],
+   "codeNote": "Python exercise: implement trapezoid, midpoint, and Simpson rules; tabulate errors for sin on [0, pi] at n = 4, 8, 16, 32 and verify the error ratios approach 4, 4, and 16 respectively.",
+   "lecture": {
+    "shortOutline": [
+     "When antiderivatives do not exist",
+     "Trapezoid and midpoint rules",
+     "Simpson's rule from parabolas",
+     "Error bounds and hypotheses",
+     "Choosing n for a tolerance",
+     "Failure at singularities"
+    ],
+    "deepOutline": [
+     "Motivation: data and non-elementary integrals",
+     "Riemann sums revisited",
+     "Trapezoid rule construction",
+     "Midpoint rule and its advantage",
+     "Simpson's rule and cubic exactness",
+     "Local error from Taylor expansion",
+     "Global bounds: 1/n^2 versus 1/n^4",
+     "Designing n for a guaranteed tolerance",
+     "Richardson extrapolation idea",
+     "Adaptive quadrature preview",
+     "Endpoint singularities and slow convergence",
+     "Remedies: substitution and graded meshes"
+    ]
+   }
+  }
+ ]
+}

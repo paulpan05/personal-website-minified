@@ -554,10 +554,14 @@ Workers via OpenNext. Canonical origin:
   alt + long description, six protocol screens; flagged screen
   needs a recorded resolution, describe-and-link hosts nothing),
   derivatives in private R2 `art/images/<id>/` via
-  `/api/art-image`, graceful fallback before upload; no hotlinks,
+  `/api/art-image` (WebP thumb/zoom, JPEG display; Wave A 56
+  records in generated `image-records.ts`, uploaded+verified
+  before landing), graceful fallback on missing objects; no hotlinks,
   no stand-in imagery for in-copyright works. Lectures: manifest
-  + source fingerprint in `src/lib/art/lecture.ts` (extends to
-  image records), `/api/art-lecture` token-gated like Study;
+  (generated `lecture-manifest.ts`; Wave A 72 units short+deep,
+  sections 1/2/3/4/10) + source fingerprint in
+  `src/lib/art/lecture.ts` (extends to image records),
+  `/api/art-lecture` token-gated like Study;
   no manifest entry = explicit outline slot, never a placeholder
   player. Gates in `tests/art.spec.ts` (counts, citation XOR,
   quiz cue, disclosure absence, image rights, alt, host guards,
