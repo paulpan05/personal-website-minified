@@ -62,7 +62,22 @@ import {
   QUIZ as PLATFORM_QUIZ,
   UNITS as PLATFORM_UNITS,
 } from '@/lib/study/agentic-platforms/content'
-import { BIG_IDEAS_LESSONS } from '@/lib/big-ideas/tracks'
+import { readFileSync } from 'node:fs'
+import { join } from 'node:path'
+import { BIG_IDEAS_TRACKS } from '@/lib/big-ideas/tracks'
+import type { VisualLesson } from '@/lib/big-ideas/types'
+
+// Etch corpus ships as static assets; this module is imported
+// only by tests/scripts, so read the track files directly.
+const BIG_IDEAS_LESSONS: VisualLesson[] = BIG_IDEAS_TRACKS.flatMap(
+  (track) =>
+    JSON.parse(
+      readFileSync(
+        join(process.cwd(), 'public/etch-content', `${track.id}.json`),
+        'utf8',
+      ),
+    ).lessons,
+)
 import { APOLOGETICS_UNITS } from '@/lib/apologetics/content'
 import type { HistoryUnit } from '@/lib/history/types'
 import type { CitationGroup, CitationItem } from '@/lib/study/citations'

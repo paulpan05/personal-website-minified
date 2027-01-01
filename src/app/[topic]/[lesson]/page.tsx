@@ -7,6 +7,7 @@ import { biologyUnitMeta, biologyUnitNav } from '@/lib/biology/registry'
 import { loadBiologyUnit } from '@/lib/biology/unit-data'
 import { biologyLecturesFor } from '@/lib/biology/lecture'
 import { findLesson } from '@/lib/big-ideas/tracks'
+import { loadEtchLesson } from '@/lib/big-ideas/unit-data'
 import { headers } from 'next/headers'
 import { assertEtchHost } from '@/lib/study/host-guard'
 import {
@@ -120,7 +121,8 @@ export default async function Page({
     )
   }
   await assertEtchHost()
-  const lesson = findLesson(topic, lessonId)
+  if (!findLesson(topic, lessonId)) notFound()
+  const lesson = await loadEtchLesson(topic, lessonId)
   if (!lesson) notFound()
   return (
     <Suspense fallback={<p>Loading…</p>}>

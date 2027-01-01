@@ -1,4 +1,4 @@
-import type { VisualLesson } from './types'
+import type { QuizPoolLesson } from './content'
 
 /**
  * In-progress quiz run persistence (Etch re-audit Dec 30, 2026:
@@ -22,9 +22,9 @@ import type { VisualLesson } from './types'
  * to different questions that share a bare id.
  */
 
-export interface QuizEntry {
-  lesson: VisualLesson
-  item: VisualLesson['quiz'][number]
+export interface QuizEntry<L extends QuizPoolLesson = QuizPoolLesson> {
+  lesson: L
+  item: L['quiz'][number]
 }
 
 export function questionKey(lessonId: string, itemId: string): string {
@@ -83,9 +83,9 @@ export function parseStoredQuizRun(raw: string | null): StoredQuizRun | null {
   }
 }
 
-export interface ResolvedQuizRun {
+export interface ResolvedQuizRun<L extends QuizPoolLesson = QuizPoolLesson> {
   /** Questions to play: the snapshot when adopted, else the draw. */
-  items: QuizEntry[]
+  items: QuizEntry<L>[]
   position: number
   picks: Array<number | null>
   recorded: boolean
@@ -93,7 +93,7 @@ export interface ResolvedQuizRun {
   restored: boolean
 }
 
-function freshRun(items: QuizEntry[]): ResolvedQuizRun {
+function freshRun<L extends QuizPoolLesson>(items: QuizEntry<L>[]): ResolvedQuizRun<L> {
   return {
     items,
     position: 0,
@@ -103,10 +103,10 @@ function freshRun(items: QuizEntry[]): ResolvedQuizRun {
   }
 }
 
-function adoptedRun(
-  items: QuizEntry[],
+function adoptedRun<L extends QuizPoolLesson>(
+  items: QuizEntry<L>[],
   saved: StoredQuizRun,
-): ResolvedQuizRun {
+): ResolvedQuizRun<L> {
   return {
     items,
     position: Math.min(Math.max(saved.position, 0), items.length),
@@ -126,15 +126,15 @@ function adoptedRun(
  *   still resolve in the registry. A legacy bare-id daily run is
  *   adopted only on exact sequence match with today's draw.
  */
-export function resolveQuizRun(args: {
+export function resolveQuizRun<L extends QuizPoolLesson>(args: {
   scope: string
-  lesson: VisualLesson | undefined
+  lesson: L | undefined
   /** Computed draw for today (daily) or the lesson's items. */
-  draw: QuizEntry[]
+  draw: QuizEntry<L>[]
   saved: StoredQuizRun | null
   today: string
-  registry: VisualLesson[]
-}): ResolvedQuizRun {
+  registry: L[]
+}): ResolvedQuizRun<L> {
   const { scope, lesson, draw, saved, today, registry } = args
   if (!saved) return freshRun(draw)
 

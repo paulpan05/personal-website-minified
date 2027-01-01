@@ -1,0 +1,3146 @@
+{
+ "id": "psychology",
+ "title": "Psychology",
+ "summary": "Judgment and bias through the actual experiments — with each effect’s replication status stated, robust or fragile.",
+ "lessons": [
+  {
+   "id": "anchoring",
+   "title": "Anchoring: the first number pulls",
+   "trackId": "psychology",
+   "topic": "Psychology",
+   "summary": "A random wheel moved estimates by twenty points. A two-minute map of one experiment and its limits, not a substitute for the paper.",
+   "sources": [
+    {
+     "title": "Judgment under Uncertainty: Heuristics and Biases (Tversky & Kahneman, Science 1974)",
+     "url": "https://doi.org/10.1126/science.185.4157.1124",
+     "kind": "paper"
+    },
+    {
+     "title": "Investigating Variation in Replicability: A “Many Labs” Replication Project (Klein et al. 2014)",
+     "url": "https://doi.org/10.1027/1864-9335/a000178",
+     "kind": "paper (replication)"
+    }
+   ],
+   "cards": [
+    {
+     "id": "wheel",
+     "title": "A wheel of fortune",
+     "text": "Tversky and Kahneman spun a wheel in front of participants. It stopped at 10 for one group, 65 for another — visibly random.",
+     "visual": {
+      "kind": "bars",
+      "ariaLabel": "The wheel stopped at 10 for one group and 65 for the other.",
+      "valueFormat": "index",
+      "bars": [
+       {
+        "tone": "teal",
+        "label": "Group A wheel",
+        "value": 10
+       },
+       {
+        "tone": "amber",
+        "label": "Group B wheel",
+        "value": 65
+       }
+      ],
+      "note": "Wheel numbers, 0–100. Nothing to do with the question."
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "tversky-kahneman-1974",
+       "locator": "anchoring section, wheel-of-fortune experiment"
+      }
+     ]
+    },
+    {
+     "id": "question",
+     "title": "Higher or lower, then estimate",
+     "text": "Each group judged whether African countries exceeded that share of UN members, then gave their own percentage estimate.",
+     "visual": {
+      "kind": "argument",
+      "ariaLabel": "Procedure: compare the quantity with the wheel number, then estimate the quantity.",
+      "premises": [
+       {
+        "label": "Is the share above the wheel number?"
+       },
+       {
+        "label": "Now estimate the share yourself"
+       }
+      ],
+      "conclusion": {
+       "label": "The random number is now the starting point"
+      }
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "tversky-kahneman-1974",
+       "locator": "anchoring section, procedure"
+      }
+     ]
+    },
+    {
+     "id": "medians",
+     "title": "Medians: 25% versus 45%",
+     "text": "The group that saw 10 gave a median estimate of 25%. The group that saw 65 gave 45%. Same question, twenty points apart.",
+     "visual": {
+      "kind": "bars",
+      "ariaLabel": "Median estimates: 25 percent after a wheel value of 10, 45 percent after 65. Ticks mark the wheel values.",
+      "valueFormat": "percent",
+      "bars": [
+       {
+        "tone": "teal",
+        "label": "Saw 10",
+        "value": 0.25,
+        "markerValue": 0.1,
+        "markerLabel": "wheel 10"
+       },
+       {
+        "tone": "amber",
+        "label": "Saw 65",
+        "value": 0.45,
+        "markerValue": 0.65,
+        "markerLabel": "wheel 65"
+       }
+      ],
+      "note": "Ticks: the wheel values each group saw."
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "tversky-kahneman-1974",
+       "locator": "anchoring section, median estimates 25 and 45"
+      }
+     ]
+    },
+    {
+     "id": "adjustment",
+     "title": "Adjustment stops too soon",
+     "text": "Their account: people start from an initial value and adjust, but adjustment is typically insufficient, so estimates stay biased toward the start.",
+     "visual": {
+      "kind": "argument",
+      "ariaLabel": "Anchoring account: start from the initial value, adjust insufficiently, land biased toward the start.",
+      "premises": [
+       {
+        "label": "Start from the first number"
+       },
+       {
+        "label": "Adjust toward plausibility, then stop"
+       }
+      ],
+      "conclusion": {
+       "label": "Estimate remains pulled toward the anchor"
+      }
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "tversky-kahneman-1974",
+       "locator": "anchoring section, insufficient adjustment"
+      }
+     ]
+    },
+    {
+     "id": "payoffs",
+     "title": "Paying for accuracy did not fix it",
+     "text": "The paper reports that payoffs for accuracy did not reduce the anchoring effect. Knowing the number was random did not either.",
+     "visual": {
+      "kind": "argument",
+      "ariaLabel": "Neither accuracy payoffs nor the anchor being visibly random removed the effect.",
+      "premises": [
+       {
+        "label": "Anchor visibly random"
+       },
+       {
+        "label": "Accuracy rewarded"
+       }
+      ],
+      "conclusion": {
+       "label": "Estimates still pulled toward the anchor"
+      }
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "tversky-kahneman-1974",
+       "locator": "anchoring section, payoffs for accuracy"
+      }
+     ]
+    },
+    {
+     "id": "mechanism",
+     "title": "Why it works is debated",
+     "text": "Insufficient adjustment is one account. Later work argues comparing against an anchor brings anchor-consistent knowledge to mind. The effect outlived the debate.",
+     "visual": {
+      "kind": "argument",
+      "ariaLabel": "Two mechanisms proposed: insufficient adjustment, or anchor-consistent knowledge becoming accessible.",
+      "premises": [
+       {
+        "label": "Adjust too little from the start?"
+       },
+       {
+        "label": "Or test “is it near the anchor?”"
+       }
+      ],
+      "conclusion": {
+       "label": "Mechanism debated; pull itself is not"
+      }
+     },
+     "synthesis": {
+      "justification": "status judgment across the anchoring literature; the two named mechanisms are the standard competing accounts, neither asserted as settled."
+     }
+    },
+    {
+     "id": "replication",
+     "title": "Replication status: robust",
+     "text": "Many Labs 1 repeated anchoring questions across 36 samples and 6,344 participants. Anchoring was among the largest, most consistent effects.",
+     "visual": {
+      "kind": "argument",
+      "ariaLabel": "Many Labs replication: anchoring effects were large and consistent across samples.",
+      "premises": [
+       {
+        "label": "36 samples, 6,344 participants"
+       },
+       {
+        "label": "Anchoring among largest effects"
+       }
+      ],
+      "conclusion": {
+       "label": "Comparative anchoring replicates robustly"
+      }
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "klein-many-labs-2014",
+       "locator": "abstract and results: 13 effects, 36 samples; anchoring replicated"
+      }
+     ]
+    },
+    {
+     "id": "limits",
+     "title": "Honest limits",
+     "text": "Robust does not mean any number anywhere controls you. The strong form needs a comparison against the anchor; incidental numbers are a weaker, separate claim.",
+     "visual": {
+      "kind": "argument",
+      "ariaLabel": "Limit: the robust effect is comparative anchoring; incidental exposure is a weaker claim.",
+      "premises": [
+       {
+        "label": "Compared against the number: strong"
+       },
+       {
+        "label": "Merely seen nearby: weaker claim"
+       }
+      ],
+      "conclusion": {
+       "label": "Do not inflate anchoring into mind control"
+      }
+     },
+     "synthesis": {
+      "justification": "scope judgment distinguishing the replicated comparative paradigm from weaker incidental-anchor claims."
+     }
+    }
+   ],
+   "quiz": [
+    {
+     "id": "anchoring-q1",
+     "question": "In the wheel experiment, what were the median estimates?",
+     "options": [
+      "25% and 45%",
+      "10% and 65%",
+      "Both about 35%",
+      "45% and 25%, reversed"
+     ],
+     "correct": 0,
+     "explanation": "Seeing 10 gave a median of 25%; seeing 65 gave 45%.",
+     "sourceRefs": [
+      {
+       "sourceId": "tversky-kahneman-1974",
+       "locator": "anchoring section, median estimates"
+      }
+     ]
+    },
+    {
+     "id": "anchoring-q2",
+     "question": "Why is the wheel result striking?",
+     "options": [
+      "Participants were paid to agree with the wheel's number",
+      "The anchor was visibly random, yet still moved estimates",
+      "The wheel secretly encoded the correct answer somehow",
+      "The participants tested were experts in the domain"
+     ],
+     "correct": 1,
+     "explanation": "Everyone could see the number came from a wheel; it moved answers anyway.",
+     "sourceRefs": [
+      {
+       "sourceId": "tversky-kahneman-1974",
+       "locator": "anchoring section, wheel-of-fortune experiment"
+      }
+     ]
+    },
+    {
+     "id": "anchoring-q3",
+     "question": "What did accuracy payoffs do to the effect?",
+     "options": [
+      "Removed it entirely",
+      "Reversed its direction",
+      "Did not reduce it",
+      "Doubled its strength"
+     ],
+     "correct": 2,
+     "explanation": "The paper reports payoffs for accuracy did not reduce anchoring.",
+     "sourceRefs": [
+      {
+       "sourceId": "tversky-kahneman-1974",
+       "locator": "anchoring section, payoffs for accuracy"
+      }
+     ]
+    },
+    {
+     "id": "anchoring-q4",
+     "question": "How did anchoring fare in Many Labs 1?",
+     "options": [
+      "Among the largest, most consistent effects found",
+      "Failed to replicate across the samples tested",
+      "Was not included among the effects tested",
+      "Replicated in online samples but not in labs"
+     ],
+     "correct": 0,
+     "explanation": "Across 36 samples, anchoring was among the largest effects.",
+     "sourceRefs": [
+      {
+       "sourceId": "klein-many-labs-2014",
+       "locator": "results: anchoring replicated consistently"
+      }
+     ]
+    },
+    {
+     "id": "anchoring-q5",
+     "question": "Which claim goes beyond the robust evidence?",
+     "options": [
+      "Comparing against a number pulls estimates toward it",
+      "Any number seen anywhere strongly controls later choices",
+      "Adjustment from a starting value is often insufficient",
+      "Random anchors can shift median estimates substantially"
+     ],
+     "correct": 1,
+     "explanation": "The strong evidence is comparative anchoring, not incidental exposure.",
+     "synthesis": {
+      "justification": "scope judgment taught on the limits card."
+     }
+    }
+   ],
+   "coverage": [
+    {
+     "claim": "Wheel stopped at 10 vs 65, visibly random",
+     "cardId": "wheel",
+     "quizItemIds": [
+      "anchoring-q2"
+     ]
+    },
+    {
+     "claim": "Compare-then-estimate procedure",
+     "cardId": "question",
+     "quizItemIds": [],
+     "notAssessedReason": "Procedure step; assessed claims cover its outcome (medians, payoffs)."
+    },
+    {
+     "claim": "Median estimates 25% vs 45%",
+     "cardId": "medians",
+     "quizItemIds": [
+      "anchoring-q1"
+     ]
+    },
+    {
+     "claim": "Insufficient adjustment account",
+     "cardId": "adjustment",
+     "quizItemIds": [],
+     "notAssessedReason": "Mechanism account; quiz assesses the debated-mechanism scope instead."
+    },
+    {
+     "claim": "Accuracy payoffs did not reduce the effect",
+     "cardId": "payoffs",
+     "quizItemIds": [
+      "anchoring-q3"
+     ]
+    },
+    {
+     "claim": "Mechanism debated, effect not",
+     "cardId": "mechanism",
+     "quizItemIds": [],
+     "notAssessedReason": "Interpretive status; the limits claim carries the assessable scope judgment."
+    },
+    {
+     "claim": "Many Labs: anchoring large and consistent",
+     "cardId": "replication",
+     "quizItemIds": [
+      "anchoring-q4"
+     ]
+    },
+    {
+     "claim": "Incidental anchors are a weaker claim",
+     "cardId": "limits",
+     "quizItemIds": [
+      "anchoring-q5"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "availability",
+   "title": "Availability: easy to recall, judged common",
+   "trackId": "psychology",
+   "topic": "Psychology",
+   "summary": "Frequency judged by how easily examples come to mind. A two-minute map of one experiment and its limits, not a substitute for the paper.",
+   "sources": [
+    {
+     "title": "Availability: A Heuristic for Judging Frequency and Probability (Tversky & Kahneman 1973)",
+     "url": "https://doi.org/10.1016/0010-0285(73)90033-9",
+     "kind": "paper"
+    },
+    {
+     "title": "Judgment under Uncertainty: Heuristics and Biases (Tversky & Kahneman, Science 1974)",
+     "url": "https://doi.org/10.1126/science.185.4157.1124",
+     "kind": "paper"
+    }
+   ],
+   "cards": [
+    {
+     "id": "heuristic",
+     "title": "Ease stands in for frequency",
+     "text": "People assess how frequent or probable something is by the ease with which instances come to mind. That shortcut is the availability heuristic.",
+     "visual": {
+      "kind": "argument",
+      "ariaLabel": "Availability: ease of recall is used as a stand-in for frequency or probability.",
+      "premises": [
+       {
+        "label": "How common is it?"
+       },
+       {
+        "label": "How easily do examples come?"
+       }
+      ],
+      "conclusion": {
+       "label": "Ease of recall answers for frequency"
+      }
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "tversky-kahneman-1974",
+       "locator": "availability section, definition"
+      }
+     ]
+    },
+    {
+     "id": "letter-k",
+     "title": "The letter-K question",
+     "text": "Is K more likely as a word’s first letter or its third? Of 152 people asked such questions, 105 judged the first position more probable.",
+     "visual": {
+      "kind": "bars",
+      "ariaLabel": "Of 152 participants, 105 judged the first position more probable: about 69 percent.",
+      "valueFormat": "percent",
+      "bars": [
+       {
+        "tone": "amber",
+        "label": "Said first",
+        "value": 0.6907894736842105
+       },
+       {
+        "tone": "teal",
+        "label": "Said third",
+        "value": 0.3092105263157895
+       }
+      ],
+      "note": "105 of 152 participants, five letters tested."
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "tversky-kahneman-1974",
+       "locator": "availability section, letter-position experiment (105 of 152)"
+      }
+     ]
+    },
+    {
+     "id": "reality",
+     "title": "Reality ran the other way",
+     "text": "For the letters tested, typical English text has roughly twice as many words with the letter third as words beginning with it.",
+     "visual": {
+      "kind": "bars",
+      "ariaLabel": "Relative frequency in text: third position about twice the first, shown as a 2-to-1 ratio.",
+      "valueFormat": "index",
+      "bars": [
+       {
+        "tone": "amber",
+        "label": "First letter",
+        "value": 1
+       },
+       {
+        "tone": "teal",
+        "label": "Third letter",
+        "value": 2
+       }
+      ],
+      "note": "Ratio in typical text, letters K, L, N, R, V."
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "tversky-kahneman-1974",
+       "locator": "availability section, actual letter frequencies"
+      }
+     ]
+    },
+    {
+     "id": "search",
+     "title": "Memory searches by first letter",
+     "text": "Words beginning with K come easily; words with K third do not, because retrieval is organized by beginnings. Ease misreports frequency.",
+     "visual": {
+      "kind": "argument",
+      "ariaLabel": "Retrieval asymmetry: first-letter words are easy to generate, third-letter words are not.",
+      "premises": [
+       {
+        "label": "Search memory by word beginning"
+       },
+       {
+        "label": "Third-position examples stay hidden"
+       }
+      ],
+      "conclusion": {
+       "label": "Judged frequency follows search ease"
+      }
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "tversky-kahneman-availability-1973",
+       "locator": "letter-position studies, retrieval explanation"
+      }
+     ]
+    },
+    {
+     "id": "useful",
+     "title": "Usually a useful cue",
+     "text": "Availability is not a defect bolted on: frequent things usually are easier to recall. The heuristic fails when ease and frequency come apart.",
+     "visual": {
+      "kind": "argument",
+      "ariaLabel": "Availability normally correlates with real frequency; it misleads when the two come apart.",
+      "premises": [
+       {
+        "label": "Frequent things: easier to recall"
+       },
+       {
+        "label": "But vivid or recent things too"
+       }
+      ],
+      "conclusion": {
+       "label": "Useful cue, predictable failures"
+      }
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "tversky-kahneman-availability-1973",
+       "locator": "abstract/introduction: availability correlated with ecological frequency"
+      }
+     ]
+    },
+    {
+     "id": "distortions",
+     "title": "Vivid and recent loom larger",
+     "text": "Anything that makes instances easier to bring to mind — vividness, recency, emotional charge — can inflate judged frequency without changing reality.",
+     "visual": {
+      "kind": "argument",
+      "ariaLabel": "Vividness, recency, and salience raise ease of recall without raising real frequency.",
+      "premises": [
+       {
+        "label": "Vivid, recent, emotional examples"
+       },
+       {
+        "label": "Same real frequency as before"
+       }
+      ],
+      "conclusion": {
+       "label": "Judged frequency inflates anyway"
+      }
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "tversky-kahneman-1974",
+       "locator": "availability section, biases of retrievability"
+      }
+     ]
+    },
+    {
+     "id": "status",
+     "title": "Replication status: description robust",
+     "text": "The classic demonstrations hold up as descriptions of judgment. What remains debated is the exact process: felt ease, or the biased sample recalled.",
+     "visual": {
+      "kind": "argument",
+      "ariaLabel": "Status: availability describes judgment robustly; the underlying process is still debated.",
+      "premises": [
+       {
+        "label": "Ease-of-recall effects: reliable"
+       },
+       {
+        "label": "Felt ease vs recalled sample: open"
+       }
+      ],
+      "conclusion": {
+       "label": "Trust the pattern, not one mechanism"
+      }
+     },
+     "synthesis": {
+      "justification": "status judgment distinguishing the robust judgment pattern from the debated process account."
+     }
+    },
+    {
+     "id": "limits",
+     "title": "Honest limits",
+     "text": "Availability explains some frequency errors, not every wrong estimate. And a memorable example is sometimes memorable because it really is common.",
+     "visual": {
+      "kind": "argument",
+      "ariaLabel": "Limit: availability is one cause of frequency error among others, and ease sometimes tracks truth.",
+      "premises": [
+       {
+        "label": "Other causes of error exist"
+       },
+       {
+        "label": "Memorable can mean genuinely common"
+       }
+      ],
+      "conclusion": {
+       "label": "One heuristic, not a universal solvent"
+      }
+     },
+     "synthesis": {
+      "justification": "scope judgment; no single-cause claim is made by the cited papers."
+     }
+    }
+   ],
+   "quiz": [
+    {
+     "id": "availability-q1",
+     "question": "What does the availability heuristic substitute?",
+     "options": [
+      "Ease of recall for frequency",
+      "Base rates for group stereotypes",
+      "Losses for equivalent gains",
+      "Anchors for numerical estimates"
+     ],
+     "correct": 0,
+     "explanation": "Frequency is judged by how easily instances come to mind.",
+     "sourceRefs": [
+      {
+       "sourceId": "tversky-kahneman-1974",
+       "locator": "availability section, definition"
+      }
+     ]
+    },
+    {
+     "id": "availability-q2",
+     "question": "In the letter experiment, most participants said…",
+     "options": [
+      "K is more common third — correctly, as it happens",
+      "Both positions are about equally common for K",
+      "K is more common first — incorrectly, as it happens",
+      "They refused to guess between the two positions"
+     ],
+     "correct": 2,
+     "explanation": "105 of 152 judged the first position more probable; reality is reversed.",
+     "sourceRefs": [
+      {
+       "sourceId": "tversky-kahneman-1974",
+       "locator": "availability section, 105 of 152"
+      }
+     ]
+    },
+    {
+     "id": "availability-q3",
+     "question": "Why did first-letter words win?",
+     "options": [
+      "They really are more frequent in English text",
+      "Participants were paid for each word recalled",
+      "K is a rare letter overall in English words",
+      "Memory search is organized by word beginnings"
+     ],
+     "correct": 3,
+     "explanation": "Retrieval by beginnings makes first-letter examples easy to generate.",
+     "sourceRefs": [
+      {
+       "sourceId": "tversky-kahneman-availability-1973",
+       "locator": "letter-position studies, retrieval explanation"
+      }
+     ]
+    },
+    {
+     "id": "availability-q4",
+     "question": "When is availability a good cue?",
+     "options": [
+      "When ease of recall tracks real frequency, as often",
+      "Never — ease of recall is a misleading cue",
+      "For vivid, dramatic events that dominate the news",
+      "Under time pressure, when deliberation is impossible"
+     ],
+     "correct": 0,
+     "explanation": "Frequent things usually are easier to recall; failures come when ease and frequency separate.",
+     "sourceRefs": [
+      {
+       "sourceId": "tversky-kahneman-availability-1973",
+       "locator": "availability correlated with ecological frequency"
+      }
+     ]
+    },
+    {
+     "id": "availability-q5",
+     "question": "What is still debated about availability?",
+     "options": [
+      "Whether the letter-position result actually happened",
+      "Whether felt ease or the recalled sample drives judgment",
+      "Whether frequency can be judged by people at all",
+      "Whether the letter K occurs in English words"
+     ],
+     "correct": 1,
+     "explanation": "The pattern is robust; the exact process remains open.",
+     "synthesis": {
+      "justification": "status judgment taught on the replication-status card."
+     }
+    }
+   ],
+   "coverage": [
+    {
+     "claim": "Ease of recall stands in for frequency",
+     "cardId": "heuristic",
+     "quizItemIds": [
+      "availability-q1"
+     ]
+    },
+    {
+     "claim": "105 of 152 judged first position more probable",
+     "cardId": "letter-k",
+     "quizItemIds": [
+      "availability-q2"
+     ]
+    },
+    {
+     "claim": "Third position roughly twice as frequent in text",
+     "cardId": "reality",
+     "quizItemIds": [],
+     "notAssessedReason": "Figure is the foil for the letter judgment; quiz assesses the judgment and its cause."
+    },
+    {
+     "claim": "Retrieval organized by beginnings",
+     "cardId": "search",
+     "quizItemIds": [
+      "availability-q3"
+     ]
+    },
+    {
+     "claim": "Availability usually correlates with real frequency",
+     "cardId": "useful",
+     "quizItemIds": [
+      "availability-q4"
+     ]
+    },
+    {
+     "claim": "Vivid/recent instances inflate judged frequency",
+     "cardId": "distortions",
+     "quizItemIds": [],
+     "notAssessedReason": "Extension of the definition; assessed via the substitution claim."
+    },
+    {
+     "claim": "Pattern robust, process debated",
+     "cardId": "status",
+     "quizItemIds": [
+      "availability-q5"
+     ]
+    },
+    {
+     "claim": "Availability is not a universal explanation",
+     "cardId": "limits",
+     "quizItemIds": [],
+     "notAssessedReason": "Scope caution; no distinct assessable claim beyond the status card."
+    }
+   ]
+  },
+  {
+   "id": "representativeness-base-rates",
+   "title": "Representativeness and base rates",
+   "trackId": "psychology",
+   "topic": "Psychology",
+   "summary": "Judged by resemblance, with prior probability left out. A two-minute map of one experiment and its limits, not a substitute for the paper.",
+   "sources": [
+    {
+     "title": "On the Psychology of Prediction (Kahneman & Tversky, Psychological Review 1973)",
+     "url": "https://doi.org/10.1037/h0034747",
+     "kind": "paper"
+    },
+    {
+     "title": "Judgment under Uncertainty: Heuristics and Biases (Tversky & Kahneman, Science 1974)",
+     "url": "https://doi.org/10.1126/science.185.4157.1124",
+     "kind": "paper"
+    }
+   ],
+   "cards": [
+    {
+     "id": "resemblance",
+     "title": "Probability judged by resemblance",
+     "text": "Representativeness: the probability that something belongs to a class is judged by how much it resembles that class’s stereotype.",
+     "visual": {
+      "kind": "argument",
+      "ariaLabel": "Representativeness: class probability judged by resemblance to the stereotype.",
+      "premises": [
+       {
+        "label": "Does he resemble an engineer?"
+       },
+       {
+        "label": "Resemblance feels like probability"
+       }
+      ],
+      "conclusion": {
+       "label": "Similarity answers for likelihood"
+      }
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "tversky-kahneman-1974",
+       "locator": "representativeness section, definition"
+      }
+     ]
+    },
+    {
+     "id": "setup",
+     "title": "Seventy engineers, thirty lawyers",
+     "text": "Participants read personality sketches drawn from 100 professionals: 70 engineers and 30 lawyers — or, for another group, the reverse.",
+     "visual": {
+      "kind": "stack",
+      "ariaLabel": "Two pools of 100: 70 engineers and 30 lawyers, or 30 engineers and 70 lawyers.",
+      "valueFormat": "index",
+      "bars": [
+       {
+        "label": "Pool A",
+        "segments": [
+         {
+          "label": "Engineers 70",
+          "value": 70,
+          "tone": "teal"
+         },
+         {
+          "label": "Lawyers 30",
+          "value": 30,
+          "tone": "amber"
+         }
+        ]
+       },
+       {
+        "label": "Pool B",
+        "segments": [
+         {
+          "label": "Engineers 30",
+          "value": 30,
+          "tone": "teal"
+         },
+         {
+          "label": "Lawyers 70",
+          "value": 70,
+          "tone": "amber"
+         }
+        ]
+       }
+      ],
+      "note": "Same sketches, opposite base rates."
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "kahneman-tversky-prediction-1973",
+       "locator": "engineer–lawyer experiment, 70/30 pools"
+      }
+     ]
+    },
+    {
+     "id": "same-judgments",
+     "title": "Judgments barely moved",
+     "text": "The two groups gave essentially the same probability judgments for each sketch. The base rate — 70% or 30% engineers — was largely ignored.",
+     "visual": {
+      "kind": "argument",
+      "ariaLabel": "Same sketches, opposite base rates, essentially the same judgments.",
+      "premises": [
+       {
+        "label": "Pool: 70% engineers"
+       },
+       {
+        "label": "Pool: 30% engineers"
+       }
+      ],
+      "conclusion": {
+       "label": "Judgments tracked the sketch, not the pool"
+      }
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "tversky-kahneman-1974",
+       "locator": "representativeness section, insensitivity to prior probability"
+      }
+     ]
+    },
+    {
+     "id": "dick",
+     "title": "The empty sketch: 50% either way",
+     "text": "One sketch was deliberately uninformative. It was judged 50% likely an engineer in both pools — though the pools said 70% and 30%.",
+     "visual": {
+      "kind": "bars",
+      "ariaLabel": "Uninformative sketch judged 50 percent engineer in both pools; ticks mark the pool base rates, 70 and 30 percent.",
+      "valueFormat": "percent",
+      "bars": [
+       {
+        "tone": "teal",
+        "label": "70% pool",
+        "value": 0.5,
+        "markerValue": 0.7,
+        "markerLabel": "base 70%"
+       },
+       {
+        "tone": "amber",
+        "label": "30% pool",
+        "value": 0.5,
+        "markerValue": 0.3,
+        "markerLabel": "base 30%"
+       }
+      ],
+      "note": "Ticks: what the pool composition implied."
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "tversky-kahneman-1974",
+       "locator": "representativeness section, uninformative description judged .5"
+      }
+     ]
+    },
+    {
+     "id": "no-sketch",
+     "title": "No sketch, base rate used",
+     "text": "With no description at all, participants used the pool proportions correctly. Worthless evidence displaced good prior information.",
+     "visual": {
+      "kind": "bars",
+      "ariaLabel": "With no sketch, judged probability matched the pool: 70 percent in one pool, 30 in the other.",
+      "valueFormat": "percent",
+      "bars": [
+       {
+        "tone": "teal",
+        "label": "70% pool",
+        "value": 0.7
+       },
+       {
+        "tone": "amber",
+        "label": "30% pool",
+        "value": 0.3
+       }
+      ],
+      "note": "No description: priors used correctly."
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "tversky-kahneman-1974",
+       "locator": "representativeness section, prior used when no evidence given"
+      }
+     ]
+    },
+    {
+     "id": "bayes",
+     "title": "What Bayes required",
+     "text": "Odds should have differed between pools by a factor of about 5.4 — the ratio of 70/30 to 30/70 — for every sketch, informative or not.",
+     "visual": {
+      "kind": "bars",
+      "ariaLabel": "Bayesian odds ratio between pools: about 5.4, derived from 70/30 divided by 30/70.",
+      "valueFormat": "index",
+      "bars": [
+       {
+        "tone": "accent",
+        "label": "Required",
+        "value": 5.44
+       },
+       {
+        "tone": "dim",
+        "label": "Observed",
+        "value": 1
+       }
+      ],
+      "note": "Odds ratio across pools: required vs roughly observed."
+     },
+     "synthesis": {
+      "justification": "arithmetic derived from the stated 70/30 pools ((70/30)/(30/70) = 5.44); observed ratio is the qualitative “essentially the same judgments” from the paper, shown as 1."
+     }
+    },
+    {
+     "id": "status",
+     "title": "Replication status: paradigm-robust",
+     "text": "Base-rate neglect in this paradigm is a durable finding. It is not proof people always ignore base rates — format and task change how much priors are used.",
+     "visual": {
+      "kind": "argument",
+      "ariaLabel": "Status: neglect is robust in this paradigm; base-rate use varies with task format.",
+      "premises": [
+       {
+        "label": "Sketch present: priors neglected"
+       },
+       {
+        "label": "No sketch, or other formats: priors used"
+       }
+      ],
+      "conclusion": {
+       "label": "A conditional finding, not a law of mind"
+      }
+     },
+     "synthesis": {
+      "justification": "status judgment; the no-sketch condition in the original paper already shows base-rate use is conditional."
+     }
+    },
+    {
+     "id": "limits",
+     "title": "Honest limits",
+     "text": "Resemblance is not worthless evidence — stereotypes sometimes track real differences. The error is letting resemblance silence the prior entirely.",
+     "visual": {
+      "kind": "argument",
+      "ariaLabel": "Limit: resemblance can carry real information; the failure is dropping the prior, not using the sketch.",
+      "premises": [
+       {
+        "label": "Sketch may genuinely inform"
+       },
+       {
+        "label": "Prior still sets the starting odds"
+       }
+      ],
+      "conclusion": {
+       "label": "Combine both; neither alone suffices"
+      }
+     },
+     "synthesis": {
+      "justification": "scope judgment consistent with the Bayesian framing of the original experiment."
+     }
+    }
+   ],
+   "quiz": [
+    {
+     "id": "representativeness-q1",
+     "question": "Representativeness judges probability by…",
+     "options": [
+      "Prior frequency in the population",
+      "Resemblance to a stereotype",
+      "Ease of recalling instances",
+      "The first number encountered"
+     ],
+     "correct": 1,
+     "explanation": "Similarity to the class stereotype stands in for likelihood.",
+     "sourceRefs": [
+      {
+       "sourceId": "tversky-kahneman-1974",
+       "locator": "representativeness section, definition"
+      }
+     ]
+    },
+    {
+     "id": "representativeness-q2",
+     "question": "When the pool flipped from 70% to 30% engineers, judgments…",
+     "options": [
+      "Flipped with it",
+      "Became exactly Bayesian",
+      "Were refused",
+      "Barely moved"
+     ],
+     "correct": 3,
+     "explanation": "Essentially the same judgments in both pools.",
+     "sourceRefs": [
+      {
+       "sourceId": "tversky-kahneman-1974",
+       "locator": "insensitivity to prior probability"
+      }
+     ]
+    },
+    {
+     "id": "representativeness-q3",
+     "question": "The uninformative sketch was judged…",
+     "options": [
+      "50% in both pools",
+      "70% in both pools",
+      "30% in both pools",
+      "At the pool base rate"
+     ],
+     "correct": 0,
+     "explanation": "50% either way, ignoring the 70/30 and 30/70 pools.",
+     "sourceRefs": [
+      {
+       "sourceId": "tversky-kahneman-1974",
+       "locator": "uninformative description judged .5"
+      }
+     ]
+    },
+    {
+     "id": "representativeness-q4",
+     "question": "With no sketch at all, participants…",
+     "options": [
+      "Guessed 50% for every sketch presented",
+      "Refused to answer without a sketch",
+      "Used the pool proportions correctly",
+      "Chose lawyers for nearly every sketch"
+     ],
+     "correct": 2,
+     "explanation": "Priors were used properly until worthless evidence arrived.",
+     "sourceRefs": [
+      {
+       "sourceId": "tversky-kahneman-1974",
+       "locator": "prior used when no evidence given"
+      }
+     ]
+    },
+    {
+     "id": "representativeness-q5",
+     "question": "The careful conclusion is…",
+     "options": [
+      "People disregard base rates in every judgment task",
+      "Stereotypes used in such judgments are typically false",
+      "Bayes' rule itself is the wrong standard for judgment",
+      "Base-rate neglect is robust here but conditional on task"
+     ],
+     "correct": 3,
+     "explanation": "Neglect here is durable; base-rate use elsewhere varies with format.",
+     "synthesis": {
+      "justification": "status judgment taught on the replication-status card."
+     }
+    }
+   ],
+   "coverage": [
+    {
+     "claim": "Probability judged by resemblance to stereotype",
+     "cardId": "resemblance",
+     "quizItemIds": [
+      "representativeness-q1"
+     ]
+    },
+    {
+     "claim": "70/30 vs 30/70 engineer–lawyer pools",
+     "cardId": "setup",
+     "quizItemIds": [],
+     "notAssessedReason": "Setup; assessed through the judgment outcomes."
+    },
+    {
+     "claim": "Judgments essentially identical across pools",
+     "cardId": "same-judgments",
+     "quizItemIds": [
+      "representativeness-q2"
+     ]
+    },
+    {
+     "claim": "Uninformative sketch judged 50% in both pools",
+     "cardId": "dick",
+     "quizItemIds": [
+      "representativeness-q3"
+     ]
+    },
+    {
+     "claim": "No sketch: base rates used correctly",
+     "cardId": "no-sketch",
+     "quizItemIds": [
+      "representativeness-q4"
+     ]
+    },
+    {
+     "claim": "Bayesian odds ratio about 5.4 across pools",
+     "cardId": "bayes",
+     "quizItemIds": [],
+     "notAssessedReason": "Derived arithmetic shown for scale; quiz assesses the qualitative neglect."
+    },
+    {
+     "claim": "Neglect paradigm-robust but conditional",
+     "cardId": "status",
+     "quizItemIds": [
+      "representativeness-q5"
+     ]
+    },
+    {
+     "claim": "Resemblance can inform; prior must not be silenced",
+     "cardId": "limits",
+     "quizItemIds": [],
+     "notAssessedReason": "Scope caution, folded into the status claim."
+    }
+   ]
+  },
+  {
+   "id": "confirmation-bias",
+   "title": "Confirmation bias: testing to agree",
+   "trackId": "psychology",
+   "topic": "Psychology",
+   "summary": "Evidence sought and read partial to what we already think. A two-minute map of one experiment and its limits, not a substitute for the paper.",
+   "sources": [
+    {
+     "title": "On the Failure to Eliminate Hypotheses in a Conceptual Task (Wason 1960)",
+     "url": "https://doi.org/10.1080/17470216008416717",
+     "kind": "paper"
+    },
+    {
+     "title": "Confirmation Bias: A Ubiquitous Phenomenon in Many Guises (Nickerson 1998)",
+     "url": "https://doi.org/10.1037/1089-2680.2.2.175",
+     "kind": "review paper"
+    },
+    {
+     "title": "Feeling Validated Versus Being Correct: A Meta-Analysis of Selective Exposure (Hart et al. 2009)",
+     "url": "https://doi.org/10.1037/a0015701",
+     "kind": "meta-analysis"
+    }
+   ],
+   "cards": [
+    {
+     "id": "definition",
+     "title": "Partial to the hypothesis in hand",
+     "text": "Nickerson’s definition: seeking or interpreting evidence in ways partial to existing beliefs, expectations, or a hypothesis in hand.",
+     "visual": {
+      "kind": "argument",
+      "ariaLabel": "Definition: evidence sought or interpreted partial to existing beliefs.",
+      "premises": [
+       {
+        "label": "Belief or hypothesis in hand"
+       },
+       {
+        "label": "Evidence sought, read, remembered"
+       }
+      ],
+      "conclusion": {
+       "label": "Each stage can lean toward agreement"
+      }
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "nickerson-1998",
+       "locator": "definition, abstract and introduction"
+      }
+     ]
+    },
+    {
+     "id": "wason-setup",
+     "title": "Wason’s 2–4–6 task",
+     "text": "Wason told students 2–4–6 fit a rule. They proposed triples, heard yes or no, and announced the rule when confident. The rule: any ascending numbers.",
+     "visual": {
+      "kind": "argument",
+      "ariaLabel": "The 2-4-6 task: propose triples, get yes or no, announce the rule when confident.",
+      "premises": [
+       {
+        "label": "2–4–6 fits the hidden rule"
+       },
+       {
+        "label": "Propose triples; hear yes or no"
+       }
+      ],
+      "conclusion": {
+       "label": "Announce the rule when confident"
+      }
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "wason-1960",
+       "locator": "task procedure and rule"
+      }
+     ]
+    },
+    {
+     "id": "wason-results",
+     "title": "Only 6 of 29, cleanly",
+     "text": "Of 29 students, 6 found the rule without first announcing a wrong one. Thirteen announced one wrong rule; nine, two or more.",
+     "visual": {
+      "kind": "bars",
+      "ariaLabel": "Wason outcomes among 29 students: 6 clean solves, 13 one wrong announcement, 9 two or more, 1 none.",
+      "valueFormat": "index",
+      "bars": [
+       {
+        "tone": "teal",
+        "label": "Clean solve",
+        "value": 6
+       },
+       {
+        "tone": "amber",
+        "label": "One wrong",
+        "value": 13
+       },
+       {
+        "tone": "red",
+        "label": "Two+ wrong",
+        "value": 9
+       },
+       {
+        "tone": "dim",
+        "label": "No rule",
+        "value": 1
+       }
+      ],
+      "note": "Students by outcome, N = 29."
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "wason-1960",
+       "locator": "results: 6 / 13 / 9 / 1 of 29"
+      }
+     ]
+    },
+    {
+     "id": "positive-tests",
+     "title": "Tests that can only say yes",
+     "text": "A narrow guess like “even, +2” is tested with 8–10–12, which also fits the true rule. Confirming tests cannot expose a too-narrow guess.",
+     "visual": {
+      "kind": "argument",
+      "ariaLabel": "Positive tests: triples fitting the narrow guess also fit the broader true rule, so they only return yes.",
+      "premises": [
+       {
+        "label": "Guess: even numbers, plus two"
+       },
+       {
+        "label": "Test: 8–10–12 — fits both rules"
+       }
+      ],
+      "conclusion": {
+       "label": "Yes, yes, yes — and still wrong"
+      }
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "wason-1960",
+       "locator": "failure to eliminate hypotheses, discussion"
+      }
+     ]
+    },
+    {
+     "id": "selective-exposure",
+     "title": "Choosing agreeable information",
+     "text": "Hart’s meta-analysis pooled selective-exposure studies: a moderate preference for congenial over uncongenial information, d = 0.36.",
+     "visual": {
+      "kind": "bars",
+      "ariaLabel": "Meta-analytic preference for congenial information: d equals 0.36, a moderate effect.",
+      "valueFormat": "index",
+      "bars": [
+       {
+        "tone": "amber",
+        "label": "Congeniality",
+        "value": 0.36
+       },
+       {
+        "tone": "dim",
+        "label": "No preference",
+        "value": 0
+       }
+      ],
+      "note": "Effect size d, Hart et al. meta-analysis."
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "hart-selective-exposure-2009",
+       "locator": "abstract: moderate preference, d = 0.36"
+      }
+     ]
+    },
+    {
+     "id": "interpretation",
+     "title": "Scrutiny leans too",
+     "text": "Nickerson’s review: people question conflicting information harder than consistent information, and read ambiguous evidence as supportive.",
+     "visual": {
+      "kind": "argument",
+      "ariaLabel": "Interpretation bias: conflicting evidence gets harder scrutiny than consistent evidence.",
+      "premises": [
+       {
+        "label": "Consistent study: accepted readily"
+       },
+       {
+        "label": "Conflicting study: methods attacked"
+       }
+      ],
+      "conclusion": {
+       "label": "Same standards, unevenly applied"
+      }
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "nickerson-1998",
+       "locator": "review of interpretation and scrutiny findings"
+      }
+     ]
+    },
+    {
+     "id": "positive-test-defense",
+     "title": "The fair objection",
+     "text": "Testing where you expect an effect is often sensible strategy, not bias. It misleads when the true rule is broader than your guess — as in 2–4–6.",
+     "visual": {
+      "kind": "argument",
+      "ariaLabel": "Objection: positive testing is often reasonable; it misleads when the true rule is broader than the guess.",
+      "premises": [
+       {
+        "label": "Positive tests often find real effects"
+       },
+       {
+        "label": "But cannot rule out broader rules"
+       }
+      ],
+      "conclusion": {
+       "label": "Strategy, not stupidity — with a blind spot"
+      }
+     },
+     "synthesis": {
+      "justification": "standard qualification of the Wason result (positive-test strategy account), stated without asserting it dissolves the bias."
+     }
+    },
+    {
+     "id": "status",
+     "title": "Replication status: core robust, label broad",
+     "text": "The preference for belief-consistent information is meta-analytically solid. “Confirmation bias” as one single mechanism is not — it names several distinct habits.",
+     "visual": {
+      "kind": "argument",
+      "ariaLabel": "Status: congeniality preference is solid; confirmation bias as a single mechanism is an umbrella label.",
+      "premises": [
+       {
+        "label": "Selective exposure: d = 0.36 pooled"
+       },
+       {
+        "label": "Search, reading, memory: distinct habits"
+       }
+      ],
+      "conclusion": {
+       "label": "Robust pattern, umbrella term"
+      }
+     },
+     "synthesis": {
+      "justification": "status judgment combining the Hart meta-analysis with Nickerson’s many-guises framing."
+     }
+    }
+   ],
+   "quiz": [
+    {
+     "id": "confirmation-q1",
+     "question": "Nickerson defines confirmation bias as evidence handled…",
+     "options": [
+      "Partial to existing beliefs or a hypothesis in hand",
+      "Randomly, with no systematic direction",
+      "Carefully, by trained experts in the relevant field",
+      "Without any hypothesis guiding the search at all"
+     ],
+     "correct": 0,
+     "explanation": "Seeking or interpreting evidence partial to what is already believed.",
+     "sourceRefs": [
+      {
+       "sourceId": "nickerson-1998",
+       "locator": "definition"
+      }
+     ]
+    },
+    {
+     "id": "confirmation-q2",
+     "question": "In Wason’s task, the hidden rule was…",
+     "options": [
+      "Even numbers increasing by two",
+      "Multiples of two",
+      "Any three ascending numbers",
+      "Prime numbers"
+     ],
+     "correct": 2,
+     "explanation": "Any ascending triple fit — far broader than most guesses.",
+     "sourceRefs": [
+      {
+       "sourceId": "wason-1960",
+       "locator": "task rule"
+      }
+     ]
+    },
+    {
+     "id": "confirmation-q3",
+     "question": "How many of Wason’s 29 students solved it cleanly?",
+     "options": [
+      "13",
+      "22",
+      "29",
+      "6"
+     ],
+     "correct": 3,
+     "explanation": "Six announced the correct rule without a prior wrong one.",
+     "sourceRefs": [
+      {
+       "sourceId": "wason-1960",
+       "locator": "results: 6 of 29"
+      }
+     ]
+    },
+    {
+     "id": "confirmation-q4",
+     "question": "Why can’t testing 8–10–12 expose the guess “even, +2”?",
+     "options": [
+      "It breaks the true rule Wason had in mind",
+      "Wason refused to answer such triples in the task",
+      "It fits both guess and true rule, so it returns yes",
+      "It is not an ascending triple of numbers"
+     ],
+     "correct": 2,
+     "explanation": "Confirming instances of a narrow guess are also instances of the broader rule.",
+     "sourceRefs": [
+      {
+       "sourceId": "wason-1960",
+       "locator": "failure to eliminate hypotheses"
+      }
+     ]
+    },
+    {
+     "id": "confirmation-q5",
+     "question": "Hart’s meta-analysis found the congeniality preference to be…",
+     "options": [
+      "Zero, d = 0.00",
+      "Moderate, d = 0.36",
+      "Enormous, d = 2.0",
+      "Reversed, d = -0.36"
+     ],
+     "correct": 1,
+     "explanation": "A moderate preference for congenial information, d = 0.36.",
+     "sourceRefs": [
+      {
+       "sourceId": "hart-selective-exposure-2009",
+       "locator": "abstract: d = 0.36"
+      }
+     ]
+    }
+   ],
+   "coverage": [
+    {
+     "claim": "Definition: evidence partial to existing beliefs",
+     "cardId": "definition",
+     "quizItemIds": [
+      "confirmation-q1"
+     ]
+    },
+    {
+     "claim": "2–4–6 task; rule is any ascending numbers",
+     "cardId": "wason-setup",
+     "quizItemIds": [
+      "confirmation-q2"
+     ]
+    },
+    {
+     "claim": "6 of 29 solved without a prior wrong announcement",
+     "cardId": "wason-results",
+     "quizItemIds": [
+      "confirmation-q3"
+     ]
+    },
+    {
+     "claim": "Positive tests cannot expose a too-narrow guess",
+     "cardId": "positive-tests",
+     "quizItemIds": [
+      "confirmation-q4"
+     ]
+    },
+    {
+     "claim": "Selective exposure d = 0.36 meta-analytic",
+     "cardId": "selective-exposure",
+     "quizItemIds": [
+      "confirmation-q5"
+     ]
+    },
+    {
+     "claim": "Uneven scrutiny of conflicting evidence",
+     "cardId": "interpretation",
+     "quizItemIds": [],
+     "notAssessedReason": "Review-level pattern; quiz assesses definition and meta-analytic core."
+    },
+    {
+     "claim": "Positive testing often reasonable strategy",
+     "cardId": "positive-test-defense",
+     "quizItemIds": [],
+     "notAssessedReason": "Qualification card; assessed indirectly via the positive-test claim."
+    },
+    {
+     "claim": "Core robust, single-mechanism label not",
+     "cardId": "status",
+     "quizItemIds": [],
+     "notAssessedReason": "Status synthesis; its empirical half is assessed by the Hart item."
+    }
+   ]
+  },
+  {
+   "id": "framing-prospect-theory",
+   "title": "Framing and prospect theory",
+   "trackId": "psychology",
+   "topic": "Psychology",
+   "summary": "Same outcomes, opposite choices, depending on the frame. A two-minute map of one experiment and its limits, not a substitute for the paper.",
+   "sources": [
+    {
+     "title": "Prospect Theory: An Analysis of Decision under Risk (Kahneman & Tversky, Econometrica 1979)",
+     "url": "https://doi.org/10.2307/1914185",
+     "kind": "paper"
+    },
+    {
+     "title": "The Framing of Decisions and the Psychology of Choice (Tversky & Kahneman, Science 1981)",
+     "url": "https://doi.org/10.1126/science.7455683",
+     "kind": "paper"
+    },
+    {
+     "title": "Investigating Variation in Replicability: A “Many Labs” Replication Project (Klein et al. 2014)",
+     "url": "https://doi.org/10.1027/1864-9335/a000178",
+     "kind": "paper (replication)"
+    }
+   ],
+   "cards": [
+    {
+     "id": "reference-point",
+     "title": "Outcomes judged from a reference point",
+     "text": "Prospect theory: people evaluate gains and losses relative to a reference point, not final wealth. Where the point sits changes the choice.",
+     "visual": {
+      "kind": "argument",
+      "ariaLabel": "Prospect theory: outcomes evaluated as gains or losses from a reference point.",
+      "premises": [
+       {
+        "label": "Same final outcomes"
+       },
+       {
+        "label": "Different reference point"
+       }
+      ],
+      "conclusion": {
+       "label": "Gains in one frame, losses in another"
+      }
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "kahneman-tversky-prospect-1979",
+       "locator": "value function and reference dependence"
+      }
+     ]
+    },
+    {
+     "id": "disease-gain",
+     "title": "“200 will be saved”: 72% chose certainty",
+     "text": "A disease threatens 600. Framed as lives saved, 72% chose saving 200 for sure over a one-third chance of saving all 600.",
+     "visual": {
+      "kind": "bars",
+      "ariaLabel": "Gain frame: 72 percent chose the certain program, 28 percent the gamble.",
+      "valueFormat": "percent",
+      "bars": [
+       {
+        "tone": "teal",
+        "label": "Certain",
+        "value": 0.72
+       },
+       {
+        "tone": "dim",
+        "label": "Gamble",
+        "value": 0.28
+       }
+      ],
+      "note": "“200 saved” frame, 152 participants."
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "tversky-kahneman-framing-1981",
+       "locator": "Asian disease problem, gain frame 72%"
+      }
+     ]
+    },
+    {
+     "id": "disease-loss",
+     "title": "“400 will die”: 78% chose the gamble",
+     "text": "Identical programs framed as deaths: 400 die for sure, or a one-third chance nobody dies. Now 78% chose the gamble.",
+     "visual": {
+      "kind": "bars",
+      "ariaLabel": "Loss frame: 78 percent chose the gamble, 22 percent the certain program.",
+      "valueFormat": "percent",
+      "bars": [
+       {
+        "tone": "teal",
+        "label": "Certain",
+        "value": 0.22
+       },
+       {
+        "tone": "amber",
+        "label": "Gamble",
+        "value": 0.78
+       }
+      ],
+      "note": "“400 die” frame, 155 participants."
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "tversky-kahneman-framing-1981",
+       "locator": "Asian disease problem, loss frame 78%"
+      }
+     ]
+    },
+    {
+     "id": "same-outcomes",
+     "title": "The outcomes never changed",
+     "text": "Saving 200 of 600 is losing 400 of 600. The gamble is the same gamble. Only the description — the frame — reversed the majority.",
+     "visual": {
+      "kind": "stack",
+      "ariaLabel": "Certain program either way: 200 saved and 400 lost of 600 threatened.",
+      "valueFormat": "index",
+      "bars": [
+       {
+        "label": "Certain",
+        "segments": [
+         {
+          "label": "Saved 200",
+          "value": 200,
+          "tone": "teal"
+         },
+         {
+          "label": "Lost 400",
+          "value": 400,
+          "tone": "red"
+         }
+        ]
+       }
+      ],
+      "note": "One program, two descriptions."
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "tversky-kahneman-framing-1981",
+       "locator": "equivalence of the two frames"
+      }
+     ]
+    },
+    {
+     "id": "value-function",
+     "title": "The value function bends",
+     "text": "Schematic: value rises steeply then flattens for gains, and falls steeper for losses. Sure gains attract; sure losses repel.",
+     "visual": {
+      "kind": "curve",
+      "ariaLabel": "Schematic prospect-theory value function: concave for gains, convex and steeper for losses, kinked at the reference point.",
+      "xMax": 10,
+      "xLabel": "loss ← outcome → gain",
+      "yFormat": "index",
+      "series": [
+       {
+        "label": "Subjective value",
+        "tone": "accent",
+        "points": [
+         [
+          0,
+          -4
+         ],
+         [
+          2.5,
+          -2.4
+         ],
+         [
+          5,
+          0
+         ],
+         [
+          7.5,
+          1.5
+         ],
+         [
+          10,
+          2.2
+         ]
+        ]
+       }
+      ]
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "kahneman-tversky-prospect-1979",
+       "locator": "value function: concave gains, convex losses, steeper for losses"
+      }
+     ]
+    },
+    {
+     "id": "loss-aversion",
+     "title": "Losses loom larger",
+     "text": "The loss side is steeper: losing a given amount hurts more than gaining the same amount pleases. That asymmetry is loss aversion.",
+     "visual": {
+      "kind": "argument",
+      "ariaLabel": "Loss aversion: the value function is steeper for losses than for equal gains.",
+      "premises": [
+       {
+        "label": "Gain of X: modest pleasure"
+       },
+       {
+        "label": "Loss of X: larger pain"
+       }
+      ],
+      "conclusion": {
+       "label": "People pay to avoid sure losses"
+      }
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "kahneman-tversky-prospect-1979",
+       "locator": "loss aversion, steeper loss branch"
+      }
+     ]
+    },
+    {
+     "id": "status",
+     "title": "Replication status: robust",
+     "text": "Gain–loss framing was among the effects that replicated consistently in Many Labs 1, across 36 samples. This one survived the audit.",
+     "visual": {
+      "kind": "argument",
+      "ariaLabel": "Many Labs: gain-loss framing replicated consistently across samples.",
+      "premises": [
+       {
+        "label": "36 samples, 6,344 participants"
+       },
+       {
+        "label": "Framing among replicated effects"
+       }
+      ],
+      "conclusion": {
+       "label": "Framing is a robust finding"
+      }
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "klein-many-labs-2014",
+       "locator": "results: gain–loss framing replicated"
+      }
+     ]
+    },
+    {
+     "id": "limits",
+     "title": "Honest limits",
+     "text": "Prospect theory describes choices; it does not bless them. And framing is not hypnosis — stakes, expertise, and wording details all move the size.",
+     "visual": {
+      "kind": "argument",
+      "ariaLabel": "Limits: prospect theory is descriptive, and framing size varies with stakes and wording.",
+      "premises": [
+       {
+        "label": "Describes choice, not correctness"
+       },
+       {
+        "label": "Effect size is context-dependent"
+       }
+      ],
+      "conclusion": {
+       "label": "A model of judgment, not a spell"
+      }
+     },
+     "synthesis": {
+      "justification": "scope judgment; the original papers present a descriptive model, not a normative one."
+     }
+    }
+   ],
+   "quiz": [
+    {
+     "id": "framing-q1",
+     "question": "In the “200 saved” frame, most participants chose…",
+     "options": [
+      "The gamble on saving everyone",
+      "Neither program presented to them",
+      "To delay choosing between programs",
+      "The certain program saving 200"
+     ],
+     "correct": 3,
+     "explanation": "72% chose saving 200 for sure.",
+     "sourceRefs": [
+      {
+       "sourceId": "tversky-kahneman-framing-1981",
+       "locator": "gain frame 72% certain"
+      }
+     ]
+    },
+    {
+     "id": "framing-q2",
+     "question": "In the “400 die” frame, most chose…",
+     "options": [
+      "The certain program",
+      "Neither",
+      "To delay",
+      "The gamble"
+     ],
+     "correct": 3,
+     "explanation": "78% gambled to avoid a certain loss of 400.",
+     "sourceRefs": [
+      {
+       "sourceId": "tversky-kahneman-framing-1981",
+       "locator": "loss frame 78% gamble"
+      }
+     ]
+    },
+    {
+     "id": "framing-q3",
+     "question": "How do the two frames’ outcomes compare?",
+     "options": [
+      "The loss frame is objectively worse for those affected",
+      "They are identical; only the description differs",
+      "The gain frame saves more people than the loss frame",
+      "The gambles carry different odds in the two frames"
+     ],
+     "correct": 1,
+     "explanation": "200 saved of 600 is 400 lost of 600; the gamble is unchanged.",
+     "sourceRefs": [
+      {
+       "sourceId": "tversky-kahneman-framing-1981",
+       "locator": "equivalence of frames"
+      }
+     ]
+    },
+    {
+     "id": "framing-q4",
+     "question": "Loss aversion means…",
+     "options": [
+      "A loss hurts more than an equal gain pleases",
+      "Losses are largely ignored in risky choice",
+      "People love risk when outcomes are framed as gains",
+      "Gains are discounted to zero next to losses"
+     ],
+     "correct": 0,
+     "explanation": "The value function is steeper on the loss side.",
+     "sourceRefs": [
+      {
+       "sourceId": "kahneman-tversky-prospect-1979",
+       "locator": "steeper loss branch"
+      }
+     ]
+    },
+    {
+     "id": "framing-q5",
+     "question": "How did framing fare in Many Labs 1?",
+     "options": [
+      "Failed to replicate",
+      "Was not tested there",
+      "Replicated consistently",
+      "Reversed in direction"
+     ],
+     "correct": 2,
+     "explanation": "Gain–loss framing was among the consistently replicated effects.",
+     "sourceRefs": [
+      {
+       "sourceId": "klein-many-labs-2014",
+       "locator": "framing replicated"
+      }
+     ]
+    }
+   ],
+   "coverage": [
+    {
+     "claim": "Outcomes judged relative to a reference point",
+     "cardId": "reference-point",
+     "quizItemIds": [],
+     "notAssessedReason": "Theory setup; assessed through the disease-problem outcomes."
+    },
+    {
+     "claim": "Gain frame: 72% chose certainty",
+     "cardId": "disease-gain",
+     "quizItemIds": [
+      "framing-q1"
+     ]
+    },
+    {
+     "claim": "Loss frame: 78% chose the gamble",
+     "cardId": "disease-loss",
+     "quizItemIds": [
+      "framing-q2"
+     ]
+    },
+    {
+     "claim": "Frames describe identical outcomes",
+     "cardId": "same-outcomes",
+     "quizItemIds": [
+      "framing-q3"
+     ]
+    },
+    {
+     "claim": "Value function concave gains, convex losses",
+     "cardId": "value-function",
+     "quizItemIds": [],
+     "notAssessedReason": "Schematic shape; its assessable content is loss aversion."
+    },
+    {
+     "claim": "Losses loom larger than equal gains",
+     "cardId": "loss-aversion",
+     "quizItemIds": [
+      "framing-q4"
+     ]
+    },
+    {
+     "claim": "Framing replicated in Many Labs 1",
+     "cardId": "status",
+     "quizItemIds": [
+      "framing-q5"
+     ]
+    },
+    {
+     "claim": "Descriptive model; size context-dependent",
+     "cardId": "limits",
+     "quizItemIds": [],
+     "notAssessedReason": "Scope caution, not a separate empirical claim."
+    }
+   ]
+  },
+  {
+   "id": "overconfidence-calibration",
+   "title": "Overconfidence and calibration",
+   "trackId": "psychology",
+   "topic": "Psychology",
+   "summary": "Confidence outrunning accuracy — in three distinct ways. A two-minute map of one experiment and its limits, not a substitute for the paper.",
+   "sources": [
+    {
+     "title": "The Trouble with Overconfidence (Moore & Healy, Psychological Review 2008)",
+     "url": "https://doi.org/10.1037/0033-295X.115.2.502",
+     "kind": "paper"
+    },
+    {
+     "title": "Judgment under Uncertainty: Heuristics and Biases (Tversky & Kahneman, Science 1974)",
+     "url": "https://doi.org/10.1126/science.185.4157.1124",
+     "kind": "paper"
+    }
+   ],
+   "cards": [
+    {
+     "id": "three-faces",
+     "title": "Three different overconfidences",
+     "text": "Moore and Healy separate overestimation (better than you are), overplacement (better than others), and overprecision (surer than warranted).",
+     "visual": {
+      "kind": "stack",
+      "ariaLabel": "Schematic stack of the three forms: overestimation, overplacement, overprecision.",
+      "valueFormat": "index",
+      "bars": [
+       {
+        "label": "Three forms",
+        "segments": [
+         {
+          "label": "Overestimate",
+          "value": 1,
+          "tone": "amber"
+         },
+         {
+          "label": "Overplace",
+          "value": 1,
+          "tone": "teal"
+         },
+         {
+          "label": "Overprecise",
+          "value": 1,
+          "tone": "accent"
+         }
+        ]
+       }
+      ],
+      "note": "Schematic: three claims, not one."
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "moore-healy-2008",
+       "locator": "abstract: three definitions of overconfidence"
+      }
+     ]
+    },
+    {
+     "id": "calibration",
+     "title": "Calibration: sure, and right as often",
+     "text": "A calibrated 90% range contains the truth about 90% of the time. Calibration compares stated confidence with actual hit rate.",
+     "visual": {
+      "kind": "argument",
+      "ariaLabel": "Calibration: stated confidence should match the actual hit rate.",
+      "premises": [
+       {
+        "label": "“90% sure” ranges given"
+       },
+       {
+        "label": "Truth inside about 90% of them?"
+       }
+      ],
+      "conclusion": {
+       "label": "Match means calibrated; mismatch, not"
+      }
+     },
+     "synthesis": {
+      "justification": "definition of calibration as used in the cited overprecision literature."
+     }
+    },
+    {
+     "id": "ranges-miss",
+     "title": "Ranges miss far too often",
+     "text": "Tversky and Kahneman report true values falling outside people’s 1st-to-99th percentile ranges about 30% of the time. Calibrated, it would be 2%.",
+     "visual": {
+      "kind": "bars",
+      "ariaLabel": "True values outside stated 98 percent ranges: about 30 percent observed, versus 2 percent if calibrated.",
+      "valueFormat": "percent",
+      "bars": [
+       {
+        "tone": "red",
+        "label": "Observed",
+        "value": 0.3
+       },
+       {
+        "tone": "teal",
+        "label": "Calibrated",
+        "value": 0.02
+       }
+      ],
+      "note": "Misses outside 1st–99th percentile ranges."
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "tversky-kahneman-1974",
+       "locator": "anchoring section, confidence ranges and miss rate"
+      }
+     ]
+    },
+    {
+     "id": "anchored-ranges",
+     "title": "Ranges anchor on the best guess",
+     "text": "A range is often built by stretching a best guess a little each way — anchoring again — instead of sizing real uncertainty.",
+     "visual": {
+      "kind": "argument",
+      "ariaLabel": "Ranges built by stretching a best guess inherit anchoring: adjustment is insufficient.",
+      "premises": [
+       {
+        "label": "Best guess comes first"
+       },
+       {
+        "label": "Stretch a little each way"
+       }
+      ],
+      "conclusion": {
+       "label": "Range too narrow for the uncertainty"
+      }
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "tversky-kahneman-1974",
+       "locator": "anchoring section, ranges anchored on best estimates"
+      }
+     ]
+    },
+    {
+     "id": "hard-easy",
+     "title": "Hard tasks flip the pattern",
+     "text": "On difficult tasks people overestimate their score yet think they rank below others. On easy tasks, both patterns reverse.",
+     "visual": {
+      "kind": "argument",
+      "ariaLabel": "Hard-easy reversal: difficult tasks bring overestimation with underplacement; easy tasks reverse both.",
+      "premises": [
+       {
+        "label": "Hard task: score overestimated"
+       },
+       {
+        "label": "Yet rank underestimated"
+       }
+      ],
+      "conclusion": {
+       "label": "Two faces can point opposite ways"
+      }
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "moore-healy-2008",
+       "locator": "abstract: hard/easy reversals"
+      }
+     ]
+    },
+    {
+     "id": "overprecision-persistent",
+     "title": "Overprecision is the stubborn one",
+     "text": "Moore and Healy: overprecision appears more persistent than overestimation or overplacement, which come and go with task difficulty.",
+     "visual": {
+      "kind": "argument",
+      "ariaLabel": "Overprecision persists across tasks while the other two forms reverse with difficulty.",
+      "premises": [
+       {
+        "label": "Overestimation: reverses"
+       },
+       {
+        "label": "Overprecision: persists"
+       }
+      ],
+      "conclusion": {
+       "label": "Too-narrow ranges are the robust core"
+      }
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "moore-healy-2008",
+       "locator": "abstract: overprecision more persistent"
+      }
+     ]
+    },
+    {
+     "id": "status",
+     "title": "Replication status: split verdict",
+     "text": "“People are overconfident” is too crude. Overprecision is robust; blanket better-than-average claims depend on the task and can reverse.",
+     "visual": {
+      "kind": "argument",
+      "ariaLabel": "Status: overprecision robust; blanket overconfidence claims are task-dependent.",
+      "premises": [
+       {
+        "label": "Narrow ranges: reliable"
+       },
+       {
+        "label": "Better-than-average: conditional"
+       }
+      ],
+      "conclusion": {
+       "label": "Ask which overconfidence is meant"
+      }
+     },
+     "synthesis": {
+      "justification": "status judgment following Moore & Healy’s three-way distinction."
+     }
+    },
+    {
+     "id": "limits",
+     "title": "Honest limits",
+     "text": "Calibration can be good where feedback is fast and repeated. Overconfidence findings come largely from one-shot judgments without feedback.",
+     "visual": {
+      "kind": "argument",
+      "ariaLabel": "Limit: fast repeated feedback can calibrate judgment; one-shot tasks show the bias most.",
+      "premises": [
+       {
+        "label": "Repeated feedback: calibration improves"
+       },
+       {
+        "label": "One-shot judgment: bias shows"
+       }
+      ],
+      "conclusion": {
+       "label": "Context decides how large the gap is"
+      }
+     },
+     "synthesis": {
+      "justification": "scope judgment; the cited work studies judgment tasks, not every expert domain."
+     }
+    }
+   ],
+   "quiz": [
+    {
+     "id": "overconfidence-q1",
+     "question": "Overprecision is…",
+     "options": [
+      "Ranking yourself above others in ability",
+      "Being surer than warranted — ranges too narrow",
+      "Scoring above your own earlier estimate",
+      "Refusing to give an estimate when asked"
+     ],
+     "correct": 1,
+     "explanation": "Excessive precision in one’s beliefs: certainty outruns accuracy.",
+     "sourceRefs": [
+      {
+       "sourceId": "moore-healy-2008",
+       "locator": "abstract: excessive precision"
+      }
+     ]
+    },
+    {
+     "id": "overconfidence-q2",
+     "question": "A calibrated 90% range should contain the truth…",
+     "options": [
+      "About 90% of the time overall",
+      "Every single time, without exception",
+      "About half of the time overall",
+      "Twice in a row, at the very most"
+     ],
+     "correct": 0,
+     "explanation": "Stated confidence matching hit rate is calibration.",
+     "synthesis": {
+      "justification": "definition taught on the calibration card."
+     }
+    },
+    {
+     "id": "overconfidence-q3",
+     "question": "True values fell outside 1st–99th percentile ranges about…",
+     "options": [
+      "2% of the time",
+      "98% of the time",
+      "Never",
+      "30% of the time"
+     ],
+     "correct": 3,
+     "explanation": "About 30% misses where calibration predicts 2%.",
+     "sourceRefs": [
+      {
+       "sourceId": "tversky-kahneman-1974",
+       "locator": "confidence ranges miss rate"
+      }
+     ]
+    },
+    {
+     "id": "overconfidence-q4",
+     "question": "On difficult tasks, Moore and Healy find people…",
+     "options": [
+      "Overestimate both score and rank placement",
+      "Underestimate both score and rank placement",
+      "Judge both score and rank accurately overall",
+      "Overestimate score but underplace their rank"
+     ],
+     "correct": 3,
+     "explanation": "Hard tasks: own score overestimated, rank underestimated.",
+     "sourceRefs": [
+      {
+       "sourceId": "moore-healy-2008",
+       "locator": "abstract: hard-task pattern"
+      }
+     ]
+    },
+    {
+     "id": "overconfidence-q5",
+     "question": "Which form is most persistent?",
+     "options": [
+      "Overplacement",
+      "Overestimation",
+      "Overprecision",
+      "All equally"
+     ],
+     "correct": 2,
+     "explanation": "Overprecision persists while the others reverse with difficulty.",
+     "sourceRefs": [
+      {
+       "sourceId": "moore-healy-2008",
+       "locator": "abstract: overprecision more persistent"
+      }
+     ]
+    }
+   ],
+   "coverage": [
+    {
+     "claim": "Three forms: overestimation, overplacement, overprecision",
+     "cardId": "three-faces",
+     "quizItemIds": [
+      "overconfidence-q1"
+     ]
+    },
+    {
+     "claim": "Calibration defined as confidence matching hit rate",
+     "cardId": "calibration",
+     "quizItemIds": [
+      "overconfidence-q2"
+     ]
+    },
+    {
+     "claim": "About 30% misses outside 98% ranges vs 2% calibrated",
+     "cardId": "ranges-miss",
+     "quizItemIds": [
+      "overconfidence-q3"
+     ]
+    },
+    {
+     "claim": "Ranges anchored on best guess, stretched too little",
+     "cardId": "anchored-ranges",
+     "quizItemIds": [],
+     "notAssessedReason": "Mechanism link to anchoring; assessed via miss-rate claim."
+    },
+    {
+     "claim": "Hard/easy reversal of estimation and placement",
+     "cardId": "hard-easy",
+     "quizItemIds": [
+      "overconfidence-q4"
+     ]
+    },
+    {
+     "claim": "Overprecision more persistent than the other forms",
+     "cardId": "overprecision-persistent",
+     "quizItemIds": [
+      "overconfidence-q5"
+     ]
+    },
+    {
+     "claim": "Split verdict: robust core, conditional blanket claim",
+     "cardId": "status",
+     "quizItemIds": [],
+     "notAssessedReason": "Status synthesis of the persistence claim."
+    },
+    {
+     "claim": "Feedback context limits the bias",
+     "cardId": "limits",
+     "quizItemIds": [],
+     "notAssessedReason": "Scope caution, not separately assessed."
+    }
+   ]
+  },
+  {
+   "id": "regression-to-the-mean",
+   "title": "Regression to the mean",
+   "trackId": "psychology",
+   "topic": "Psychology",
+   "summary": "Extreme results are followed by ordinary ones — arithmetic, not magic. A two-minute map of one experiment and its limits, not a substitute for the paper.",
+   "sources": [
+    {
+     "title": "Regression towards Mediocrity in Hereditary Stature (Galton 1886)",
+     "url": "https://doi.org/10.2307/2841583",
+     "kind": "paper"
+    },
+    {
+     "title": "Judgment under Uncertainty: Heuristics and Biases (Tversky & Kahneman, Science 1974)",
+     "url": "https://doi.org/10.1126/science.185.4157.1124",
+     "kind": "paper"
+    }
+   ],
+   "cards": [
+    {
+     "id": "extreme-selection",
+     "title": "Selected for being extreme",
+     "text": "Pick cases because they were unusually high or low, measure again, and the second measurement is usually less extreme. That is regression to the mean.",
+     "visual": {
+      "kind": "argument",
+      "ariaLabel": "Regression: cases selected for extremity are usually less extreme when measured again.",
+      "premises": [
+       {
+        "label": "Selected: unusually high or low"
+       },
+       {
+        "label": "Measured again later"
+       }
+      ],
+      "conclusion": {
+       "label": "Second result closer to average"
+      }
+     },
+     "synthesis": {
+      "justification": "definition of the statistical phenomenon Galton described and Tversky & Kahneman applied to judgment."
+     }
+    },
+    {
+     "id": "galton",
+     "title": "Galton’s heights: two-thirds",
+     "text": "Galton found children’s height deviation from average was, on average, two-thirds of their mid-parent deviation. Tall parents, less-tall children.",
+     "visual": {
+      "kind": "bars",
+      "ariaLabel": "Galton ratio: child deviation about two-thirds of mid-parent deviation, shown as 2 against 3.",
+      "valueFormat": "index",
+      "bars": [
+       {
+        "tone": "amber",
+        "label": "Parents",
+        "value": 3
+       },
+       {
+        "tone": "teal",
+        "label": "Children",
+        "value": 2
+       }
+      ],
+      "note": "Deviation from average, ratio 3 to 2."
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "galton-1886",
+       "locator": "offspring deviation two-thirds of mid-parent deviation"
+      }
+     ]
+    },
+    {
+     "id": "skill-luck",
+     "title": "Extreme = skill plus luck",
+     "text": "An extreme result mixes real quality with favorable noise. The quality persists; the noise does not repeat on schedule.",
+     "visual": {
+      "kind": "stack",
+      "ariaLabel": "Schematic decomposition of an extreme result into persistent quality and transient noise.",
+      "valueFormat": "index",
+      "bars": [
+       {
+        "label": "Extreme",
+        "segments": [
+         {
+          "label": "Quality",
+          "value": 2,
+          "tone": "teal"
+         },
+         {
+          "label": "Noise",
+          "value": 1,
+          "tone": "amber"
+         }
+        ]
+       }
+      ],
+      "note": "Schematic: only the quality carries over."
+     },
+     "synthesis": {
+      "justification": "standard decomposition explaining why extremes regress; proportions schematic, not measured."
+     }
+    },
+    {
+     "id": "formula",
+     "title": "Prediction shrinks by correlation",
+     "text": "With correlation r between measurements, the best prediction of the second deviation is r times the first. Imperfect correlation means shrinkage.",
+     "visual": {
+      "kind": "curve",
+      "ariaLabel": "Derived prediction lines: with perfect correlation the second deviation equals the first; with correlation one-half it is half as large.",
+      "xMax": 2,
+      "xLabel": "first deviation",
+      "yFormat": "index",
+      "series": [
+       {
+        "label": "If r = 1 (no regression)",
+        "tone": "dim",
+        "dashed": true,
+        "points": [
+         [
+          0,
+          0
+         ],
+         [
+          2,
+          2
+         ]
+        ]
+       },
+       {
+        "label": "If r = 0.5",
+        "tone": "accent",
+        "points": [
+         [
+          0,
+          0
+         ],
+         [
+          2,
+          1
+         ]
+        ]
+       }
+      ]
+     },
+     "synthesis": {
+      "justification": "derived from the standard linear prediction E[z2] = r·z1 for standardized measurements; r values illustrative."
+     }
+    },
+    {
+     "id": "flight-instructors",
+     "title": "Praise “fails”, shouting “works”",
+     "text": "Flight instructors noticed praised cadets got worse and scolded cadets improved. Regression predicts both patterns with no effect of praise or blame.",
+     "visual": {
+      "kind": "argument",
+      "ariaLabel": "Flight-instructor pattern: praise follows extremes that regress down; scolding follows extremes that regress up.",
+      "premises": [
+       {
+        "label": "Superb flight, then praise"
+       },
+       {
+        "label": "Terrible flight, then scolding"
+       }
+      ],
+      "conclusion": {
+       "label": "Regression mimics both lessons"
+      }
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "tversky-kahneman-1974",
+       "locator": "representativeness section, regression and flight training"
+      }
+     ]
+    },
+    {
+     "id": "not-a-force",
+     "title": "Not a force pulling to average",
+     "text": "Nothing pulls anyone toward mediocrity. Population spread stays put; only the selected extremes’ next measurements move, because selection was the trick.",
+     "visual": {
+      "kind": "argument",
+      "ariaLabel": "Regression is selection arithmetic, not a force: population spread is unchanged.",
+      "premises": [
+       {
+        "label": "Population spread: unchanged"
+       },
+       {
+        "label": "Selected extremes: re-measured"
+       }
+      ],
+      "conclusion": {
+       "label": "Averages move; nobody is pulled"
+      }
+     },
+     "synthesis": {
+      "justification": "standard clarification of the phenomenon Galton named."
+     }
+    },
+    {
+     "id": "intervention-trap",
+     "title": "The intervention trap",
+     "text": "Give help to the worst performers and they improve — partly regression. Without a comparison group, useless interventions collect the credit.",
+     "visual": {
+      "kind": "argument",
+      "ariaLabel": "Intervention trap: worst performers improve partly by regression, crediting whatever was done.",
+      "premises": [
+       {
+        "label": "Worst group selected"
+       },
+       {
+        "label": "Help given; scores improve"
+       }
+      ],
+      "conclusion": {
+       "label": "Credit claimed; regression did some"
+      }
+     },
+     "synthesis": {
+      "justification": "direct application of the selection principle to before–after evaluation."
+     }
+    },
+    {
+     "id": "status",
+     "title": "Status: arithmetic, not a bias finding",
+     "text": "Regression needs no replication: it follows from imperfect correlation. The empirical claim is only that people overlook it when explaining change.",
+     "visual": {
+      "kind": "argument",
+      "ariaLabel": "Status: regression itself is arithmetic; overlooking it is the psychological finding.",
+      "premises": [
+       {
+        "label": "Imperfect correlation: given"
+       },
+       {
+        "label": "People explain change causally"
+       }
+      ],
+      "conclusion": {
+       "label": "Math is certain; neglect is observed"
+      }
+     },
+     "synthesis": {
+      "justification": "status judgment separating the statistical identity from the judgment claim in Tversky & Kahneman."
+     }
+    }
+   ],
+   "quiz": [
+    {
+     "id": "regression-q1",
+     "question": "Regression to the mean happens when…",
+     "options": [
+      "Cases selected for extremity are measured again",
+      "A force pulls people toward being average",
+      "Skill decays gradually over time with disuse",
+      "Averages are computed wrongly by researchers"
+     ],
+     "correct": 0,
+     "explanation": "Selection on extremity plus imperfect correlation produces it.",
+     "synthesis": {
+      "justification": "definition taught on the first card."
+     }
+    },
+    {
+     "id": "regression-q2",
+     "question": "Galton found children’s height deviation was about…",
+     "options": [
+      "Equal to their parents' deviation",
+      "Two-thirds of mid-parent deviation",
+      "Double their parents' deviation",
+      "Zero, regardless of the parents"
+     ],
+     "correct": 1,
+     "explanation": "Offspring deviation averaged two-thirds of mid-parent deviation.",
+     "sourceRefs": [
+      {
+       "sourceId": "galton-1886",
+       "locator": "two-thirds ratio"
+      }
+     ]
+    },
+    {
+     "id": "regression-q3",
+     "question": "If correlation between measurements is 0.5, a first deviation of 2 predicts…",
+     "options": [
+      "2",
+      "0",
+      "1",
+      "4"
+     ],
+     "correct": 2,
+     "explanation": "Predicted second deviation is r times the first: 0.5 × 2 = 1.",
+     "synthesis": {
+      "justification": "derived from E[z2] = r·z1 as taught on the formula card."
+     }
+    },
+    {
+     "id": "regression-q4",
+     "question": "The flight instructors’ pattern is explained by…",
+     "options": [
+      "Praise harming cadets' subsequent skill",
+      "Regression after extreme flights, whatever was said",
+      "Cadets fearing their instructors' reactions",
+      "Weather patterns varying between flight days"
+     ],
+     "correct": 1,
+     "explanation": "Extremes regress; praise and scolding were riding the selection.",
+     "sourceRefs": [
+      {
+       "sourceId": "tversky-kahneman-1974",
+       "locator": "regression and flight training"
+      }
+     ]
+    },
+    {
+     "id": "regression-q5",
+     "question": "Why is regression not itself an empirical bias finding?",
+     "options": [
+      "It was not observed in Galton's height data",
+      "Galton fabricated the pattern in his reports",
+      "It applies to height but not to other measures",
+      "It follows arithmetically from imperfect correlation"
+     ],
+     "correct": 3,
+     "explanation": "The math is an identity; overlooking it is the psychology.",
+     "synthesis": {
+      "justification": "status judgment taught on the final card."
+     }
+    }
+   ],
+   "coverage": [
+    {
+     "claim": "Extremes less extreme on re-measurement",
+     "cardId": "extreme-selection",
+     "quizItemIds": [
+      "regression-q1"
+     ]
+    },
+    {
+     "claim": "Galton two-thirds offspring deviation",
+     "cardId": "galton",
+     "quizItemIds": [
+      "regression-q2"
+     ]
+    },
+    {
+     "claim": "Extreme result mixes quality and noise",
+     "cardId": "skill-luck",
+     "quizItemIds": [],
+     "notAssessedReason": "Schematic decomposition; assessed via the prediction claim."
+    },
+    {
+     "claim": "Predicted deviation is r times the first",
+     "cardId": "formula",
+     "quizItemIds": [
+      "regression-q3"
+     ]
+    },
+    {
+     "claim": "Praise/scolding pattern explained by regression",
+     "cardId": "flight-instructors",
+     "quizItemIds": [
+      "regression-q4"
+     ]
+    },
+    {
+     "claim": "Not a force; population spread unchanged",
+     "cardId": "not-a-force",
+     "quizItemIds": [],
+     "notAssessedReason": "Clarification of the definition claim."
+    },
+    {
+     "claim": "Interventions to worst groups collect regression credit",
+     "cardId": "intervention-trap",
+     "quizItemIds": [],
+     "notAssessedReason": "Application of the selection principle; core assessed directly."
+    },
+    {
+     "claim": "Arithmetic identity; neglect is the finding",
+     "cardId": "status",
+     "quizItemIds": [
+      "regression-q5"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "priming-replication-crisis",
+   "title": "Priming and the replication crisis",
+   "trackId": "psychology",
+   "topic": "Psychology",
+   "summary": "What survived large-scale replication, and what did not. A two-minute map of one experiment and its limits, not a substitute for the paper.",
+   "sources": [
+    {
+     "title": "Automaticity of Social Behavior (Bargh, Chen & Burrows 1996)",
+     "url": "https://doi.org/10.1037/0022-3514.71.2.230",
+     "kind": "paper"
+    },
+    {
+     "title": "Behavioral Priming: It’s All in the Mind, but Whose Mind? (Doyen et al. 2012)",
+     "url": "https://doi.org/10.1371/journal.pone.0029081",
+     "kind": "paper (replication)"
+    },
+    {
+     "title": "Estimating the Reproducibility of Psychological Science (Open Science Collaboration 2015)",
+     "url": "https://doi.org/10.1126/science.aac4716",
+     "kind": "paper (replication)"
+    },
+    {
+     "title": "A Multilab Preregistered Replication of the Ego-Depletion Effect (Hagger et al. 2016)",
+     "url": "https://doi.org/10.1177/1745691616652873",
+     "kind": "paper (replication)"
+    }
+   ],
+   "cards": [
+    {
+     "id": "two-primings",
+     "title": "One word, two literatures",
+     "text": "Semantic priming — related words recognized faster — is sturdy. Social priming — incidental cues steering behavior — is where claims collapsed.",
+     "visual": {
+      "kind": "argument",
+      "ariaLabel": "Two priming literatures: semantic priming sturdy, social-behavioral priming fragile.",
+      "premises": [
+       {
+        "label": "Word recognition priming: sturdy"
+       },
+       {
+        "label": "Behavior steering priming: fragile"
+       }
+      ],
+      "conclusion": {
+       "label": "Same word, opposite track records"
+      }
+     },
+     "synthesis": {
+      "justification": "status distinction across the priming literatures; the social-priming side is documented by the replication cards that follow."
+     }
+    },
+    {
+     "id": "bargh-claim",
+     "title": "The elderly-walking claim",
+     "text": "Bargh and colleagues reported that unscrambling sentences with old-age words made students walk more slowly leaving the laboratory.",
+     "visual": {
+      "kind": "argument",
+      "ariaLabel": "Original claim: old-age word primes slowed students’ walking after the task.",
+      "premises": [
+       {
+        "label": "Sentences with old-age words"
+       },
+       {
+        "label": "Walk to the next room, timed"
+       }
+      ],
+      "conclusion": {
+       "label": "Primed students reportedly slower"
+      }
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "bargh-chen-burrows-1996",
+       "locator": "elderly stereotype priming experiment"
+      }
+     ]
+    },
+    {
+     "id": "doyen",
+     "title": "Automated timing: no slowing",
+     "text": "Doyen’s team repeated it larger, with automated timing. Primed and unprimed students walked at essentially the same speed.",
+     "visual": {
+      "kind": "bars",
+      "ariaLabel": "Doyen replication walking times: about 6.3 seconds primed and 6.4 unprimed, no meaningful slowing.",
+      "valueFormat": "index",
+      "bars": [
+       {
+        "tone": "amber",
+        "label": "Primed",
+        "value": 6.27
+       },
+       {
+        "tone": "teal",
+        "label": "Unprimed",
+        "value": 6.39
+       }
+      ],
+      "note": "Seconds to walk the corridor, Experiment 1."
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "doyen-2012",
+       "locator": "Experiment 1: automated timing, no priming effect"
+      }
+     ]
+    },
+    {
+     "id": "expectancy",
+     "title": "Expectations produced the effect",
+     "text": "When experimenters were led to expect slowing, slowing appeared. Doyen concluded expectations, not just primes, were doing the work.",
+     "visual": {
+      "kind": "argument",
+      "ariaLabel": "Experimenter expectancy: slowing appeared only when experimenters expected it.",
+      "premises": [
+       {
+        "label": "Experimenters expect slowing"
+       },
+       {
+        "label": "Slowing appears in their sessions"
+       }
+      ],
+      "conclusion": {
+       "label": "Whose mind was primed?"
+      }
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "doyen-2012",
+       "locator": "Experiment 2: experimenter beliefs manipulated"
+      }
+     ]
+    },
+    {
+     "id": "ego-depletion",
+     "title": "Ego depletion: d = 0.04",
+     "text": "Twenty-three labs, 2,141 participants, preregistered: the ego-depletion effect was d = 0.04, its confidence interval including zero.",
+     "visual": {
+      "kind": "bars",
+      "ariaLabel": "Ego-depletion multilab effect size d equals 0.04, near zero, confidence interval including zero.",
+      "valueFormat": "index",
+      "bars": [
+       {
+        "tone": "red",
+        "label": "Effect d",
+        "value": 0.04
+       },
+       {
+        "tone": "dim",
+        "label": "Zero",
+        "value": 0
+       }
+      ],
+      "note": "23 labs, N = 2,141, preregistered."
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "hagger-ego-depletion-2016",
+       "locator": "abstract: k = 23, N = 2,141, d = 0.04, CI includes zero"
+      }
+     ]
+    },
+    {
+     "id": "osc",
+     "title": "One hundred studies, re-run",
+     "text": "The Open Science Collaboration replicated 100 published studies. Originals were 97% significant; replications, 36%. Effects averaged half the original size.",
+     "visual": {
+      "kind": "bars",
+      "ariaLabel": "Significant results: 97 percent of originals versus 36 percent of replications.",
+      "valueFormat": "percent",
+      "bars": [
+       {
+        "tone": "amber",
+        "label": "Originals",
+        "value": 0.97
+       },
+       {
+        "tone": "teal",
+        "label": "Replications",
+        "value": 0.36
+       }
+      ],
+      "note": "100 studies, three journals, 2008 articles."
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "open-science-collaboration-2015",
+       "locator": "abstract: 100 studies, 97% vs 36%, effects half size"
+      }
+     ]
+    },
+    {
+     "id": "many-labs-verdict",
+     "title": "What survived the audit",
+     "text": "Many Labs 1: ten of thirteen effects replicated — anchoring and framing among them. The two failures were both social-priming effects.",
+     "visual": {
+      "kind": "bars",
+      "ariaLabel": "Many Labs 1 outcomes: 10 effects replicated, 1 weak, 2 failed; both failures were priming effects.",
+      "valueFormat": "index",
+      "bars": [
+       {
+        "tone": "teal",
+        "label": "Replicated",
+        "value": 10
+       },
+       {
+        "tone": "amber",
+        "label": "Weak",
+        "value": 1
+       },
+       {
+        "tone": "red",
+        "label": "Failed",
+        "value": 2
+       }
+      ],
+      "note": "13 effects, 36 samples, 6,344 participants."
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "klein-many-labs-2014",
+       "locator": "abstract: 10 replicated, 1 weak, flag and currency priming failed"
+      }
+     ]
+    },
+    {
+     "id": "limits",
+     "title": "Honest limits",
+     "text": "A failed replication does not prove an effect is exactly zero, and 100 studies from three journals are not all of psychology. Shrinkage is the lesson.",
+     "visual": {
+      "kind": "argument",
+      "ariaLabel": "Limits: failed replication is not proof of exact zero; the sample was three journals’ 2008 articles.",
+      "premises": [
+       {
+        "label": "Failure ≠ exactly zero"
+       },
+       {
+        "label": "Sample ≠ all of psychology"
+       }
+      ],
+      "conclusion": {
+       "label": "Effects shrink; certainty should too"
+      }
+     },
+     "synthesis": {
+      "justification": "scope judgment on the cited replication reports’ own stated limits."
+     }
+    },
+    {
+     "id": "reading-rule",
+     "title": "How to read a bias claim now",
+     "text": "Ask: preregistered? Many labs? Effect size after replication, not before? This track labeled each lesson that way — robust, conditional, or fragile.",
+     "visual": {
+      "kind": "argument",
+      "ariaLabel": "Reading rule: ask about preregistration, multilab evidence, and post-replication effect size.",
+      "premises": [
+       {
+        "label": "Preregistered, many labs?"
+       },
+       {
+        "label": "Effect size after replication?"
+       }
+      ],
+      "conclusion": {
+       "label": "Grade the evidence, not the story"
+      }
+     },
+     "synthesis": {
+      "justification": "methodological guidance distilled from the replication reports cited in this lesson."
+     }
+    }
+   ],
+   "quiz": [
+    {
+     "id": "priming-q1",
+     "question": "Which priming literature is sturdy?",
+     "options": [
+      "Semantic word-recognition priming",
+      "Social-behavioral priming of conduct",
+      "Flag priming of political attitudes",
+      "Currency priming of self-reliance"
+     ],
+     "correct": 0,
+     "explanation": "Semantic priming holds up; social priming claims collapsed.",
+     "synthesis": {
+      "justification": "distinction taught on the first card."
+     }
+    },
+    {
+     "id": "priming-q2",
+     "question": "Doyen’s automated-timing replication found…",
+     "options": [
+      "Stronger slowing",
+      "Faster walking when primed",
+      "No participants",
+      "Essentially no slowing"
+     ],
+     "correct": 3,
+     "explanation": "Primed and unprimed walked at about the same speed.",
+     "sourceRefs": [
+      {
+       "sourceId": "doyen-2012",
+       "locator": "Experiment 1 null result"
+      }
+     ]
+    },
+    {
+     "id": "priming-q3",
+     "question": "The ego-depletion multilab replication found d of about…",
+     "options": [
+      "0.62, clearly nonzero effect",
+      "1.04, a very large effect",
+      "0.04, interval including zero",
+      "Exactly 2.0, an enormous effect"
+     ],
+     "correct": 2,
+     "explanation": "23 labs, N = 2,141: d = 0.04, confidence interval including zero.",
+     "sourceRefs": [
+      {
+       "sourceId": "hagger-ego-depletion-2016",
+       "locator": "abstract: d = 0.04"
+      }
+     ]
+    },
+    {
+     "id": "priming-q4",
+     "question": "In the 100-study replication project, significant results went from…",
+     "options": [
+      "36% of originals to 97% of replications",
+      "97% of originals to 36% of replications",
+      "50% of originals to 50% of replications",
+      "100% of originals to 0% of replications"
+     ],
+     "correct": 1,
+     "explanation": "97% significant originally, 36% on replication; effects halved.",
+     "sourceRefs": [
+      {
+       "sourceId": "open-science-collaboration-2015",
+       "locator": "abstract: 97% vs 36%"
+      }
+     ]
+    },
+    {
+     "id": "priming-q5",
+     "question": "Many Labs 1’s two failed effects were…",
+     "options": [
+      "Flag and currency priming",
+      "Anchoring and framing",
+      "Sunk cost and reciprocity",
+      "Math attitudes"
+     ],
+     "correct": 0,
+     "explanation": "Both failures were social-priming effects; anchoring and framing replicated.",
+     "sourceRefs": [
+      {
+       "sourceId": "klein-many-labs-2014",
+       "locator": "abstract: flag and currency priming did not replicate"
+      }
+     ]
+    }
+   ],
+   "coverage": [
+    {
+     "claim": "Semantic priming sturdy, social priming fragile",
+     "cardId": "two-primings",
+     "quizItemIds": [
+      "priming-q1"
+     ]
+    },
+    {
+     "claim": "Bargh elderly-walking claim",
+     "cardId": "bargh-claim",
+     "quizItemIds": [],
+     "notAssessedReason": "Original claim; assessed through its replication outcome."
+    },
+    {
+     "claim": "Doyen automated timing: no slowing",
+     "cardId": "doyen",
+     "quizItemIds": [
+      "priming-q2"
+     ]
+    },
+    {
+     "claim": "Experimenter expectancy produced slowing",
+     "cardId": "expectancy",
+     "quizItemIds": [],
+     "notAssessedReason": "Mechanism card; quiz assesses the null replication itself."
+    },
+    {
+     "claim": "Ego depletion d = 0.04 across 23 labs",
+     "cardId": "ego-depletion",
+     "quizItemIds": [
+      "priming-q3"
+     ]
+    },
+    {
+     "claim": "OSC: 97% to 36% significant, effects halved",
+     "cardId": "osc",
+     "quizItemIds": [
+      "priming-q4"
+     ]
+    },
+    {
+     "claim": "Many Labs: 10 replicated, priming effects failed",
+     "cardId": "many-labs-verdict",
+     "quizItemIds": [
+      "priming-q5"
+     ]
+    },
+    {
+     "claim": "Failure is not proof of exact zero; sample limits",
+     "cardId": "limits",
+     "quizItemIds": [],
+     "notAssessedReason": "Scope caution on the replication claims."
+    },
+    {
+     "claim": "Reading rule: preregistration, multilab, shrunk effects",
+     "cardId": "reading-rule",
+     "quizItemIds": [],
+     "notAssessedReason": "Guidance synthesis, not an empirical claim to assess."
+    }
+   ]
+  }
+ ]
+}

@@ -219,12 +219,12 @@ Workers via OpenNext. Canonical origin:
   Progress reuses section-keyed state under internal key
   `big-ideas` (assessment section only — never in Study nav/hub/
   registry); `/api/state` is surface-scoped (etch hosts serve only
-  `big-ideas`, study hosts 404 it). Lessons are typed data in
-  `src/lib/big-ideas/` with per-card citations and coverage-derived
+  `big-ideas`, study hosts 404 it). Lessons ship as static assets in
+  `public/etch-content/` (metadata in `src/lib/big-ideas/`) with per-card citations and coverage-derived
   quiz items; diagram figures computed in code, never hand-typed.
-  Tracks are registry-driven (`src/lib/big-ideas/tracks.ts`):
-  adding a track (Philosophy added Dec 25, 2026; then Psychology/History/
-  Science) is pure content — registry entry + lessons + sources;
+  Tracks are registry-driven (`src/lib/big-ideas/tracks.ts`
+  metadata + pin): adding a track is pure content — track JSON
+  in `public/etch-content/` + `scripts/generate-etch-meta.mjs` + sources;
   home, track index, routes, citation groups, clipping gate, and
   quiz pool derive. Lesson ids unique across tracks (progress
   keys). The `[topic]` segment dispatches by host: Etch track

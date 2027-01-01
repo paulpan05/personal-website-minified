@@ -1,9 +1,9 @@
 import { expect, test, type Page } from "@playwright/test";
+import { lessonPath } from "../src/lib/big-ideas/tracks";
 import {
-	BIG_IDEAS_LESSONS,
-	BIG_IDEAS_TRACKS,
-	lessonPath,
-} from "../src/lib/big-ideas/tracks";
+	BIG_IDEAS_FULL_LESSONS as BIG_IDEAS_LESSONS,
+	BIG_IDEAS_FULL_TRACKS as BIG_IDEAS_TRACKS,
+} from "./etch-content";
 import {
 	entryKey,
 	questionKey,

@@ -1,0 +1,3318 @@
+{
+ "id": "science",
+ "title": "Science",
+ "summary": "How we know: measurement and experiments first, then settled cores with honest frontiers — evolution to climate attribution.",
+ "lessons": [
+  {
+   "id": "measurement-error",
+   "title": "Measurement and error: numbers with honest ranges",
+   "trackId": "science",
+   "topic": "Science",
+   "summary": "Every measurement is a value plus an uncertainty; the range is part of the result, not an admission of failure. A two-minute map of what is settled and what is frontier, not a substitute for the science.",
+   "sources": [
+    {
+     "title": "Measurement Uncertainty (NIST)",
+     "url": "https://www.nist.gov/itl/sed/topic-areas/measurement-uncertainty",
+     "kind": "official-doc"
+    },
+    {
+     "title": "Evaluation of measurement data — Guide to the expression of uncertainty in measurement (JCGM 100:2008)",
+     "url": "https://www.bipm.org/documents/20126/2071204/JCGM_100_2008_E.pdf",
+     "kind": "official-doc"
+    }
+   ],
+   "cards": [
+    {
+     "id": "value-plus-range",
+     "title": "A result is value plus range (settled)",
+     "text": "Measurement uncertainty characterizes the dispersion of values that could reasonably be attributed to the thing measured. A bare number hides that dispersion.",
+     "visual": {
+      "kind": "bars",
+      "ariaLabel": "Same measured value with three uncertainty widths: narrow, medium, wide intervals around one center.",
+      "valueFormat": "index",
+      "bars": [
+       {
+        "tone": "teal",
+        "label": "Narrow ±",
+        "value": 1
+       },
+       {
+        "tone": "accent",
+        "label": "Medium ±",
+        "value": 2
+       },
+       {
+        "tone": "amber",
+        "label": "Wide ±",
+        "value": 4
+       }
+      ],
+      "note": "Schematic widths; definition: NIST/GUM."
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "nist-measurement-uncertainty",
+       "locator": "GUM definition of measurement uncertainty"
+      }
+     ]
+    },
+    {
+     "id": "error-vs-uncertainty",
+     "title": "Error is unknown; uncertainty is stated",
+     "text": "Error is the unknown gap from the true value. Uncertainty is our stated, quantified incomplete knowledge — the honest part we can publish.",
+     "visual": {
+      "kind": "argument",
+      "ariaLabel": "Error versus uncertainty: the true value is not known exactly, so we state a dispersion instead of pretending the error is zero.",
+      "premises": [
+       {
+        "label": "True value not known exactly"
+       },
+       {
+        "label": "Dispersion can be quantified"
+       }
+      ],
+      "conclusion": {
+       "label": "Publish value ± uncertainty"
+      }
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "nist-measurement-uncertainty",
+       "locator": "uncertainty expresses incomplete knowledge"
+      }
+     ]
+    },
+    {
+     "id": "standard-uncertainty",
+     "title": "One standard deviation (settled)",
+     "text": "Standard uncertainty expresses uncertainty as a standard deviation. For a normal distribution, about 68% of probability lies within one standard uncertainty.",
+     "visual": {
+      "kind": "bars",
+      "ariaLabel": "Normal coverage: about 68 percent within one standard uncertainty, about 95 percent within two.",
+      "valueFormat": "index",
+      "bars": [
+       {
+        "tone": "teal",
+        "label": "Within 1u",
+        "value": 68
+       },
+       {
+        "tone": "accent",
+        "label": "Within 2u",
+        "value": 95
+       }
+      ],
+      "note": "Percent, normal distribution."
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "nist-measurement-uncertainty",
+       "locator": "standard uncertainty; 68% within u for Gaussian"
+      }
+     ]
+    },
+    {
+     "id": "expanded",
+     "title": "Expanded uncertainty: k = 2",
+     "text": "Multiply standard uncertainty by a coverage factor. k = 2 gives an interval encompassing a large fraction — about 95% if roughly normal.",
+     "visual": {
+      "kind": "bars",
+      "ariaLabel": "Expanded uncertainty U equals k times u: k of 1, 2, and 3 scale the interval width proportionally.",
+      "valueFormat": "index",
+      "bars": [
+       {
+        "tone": "dim",
+        "label": "k = 1",
+        "value": 1
+       },
+       {
+        "tone": "accent",
+        "label": "k = 2",
+        "value": 2
+       },
+       {
+        "tone": "amber",
+        "label": "k = 3",
+        "value": 3
+       }
+      ],
+      "note": "Interval half-width in units of u."
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "jcgm-gum-2008",
+       "locator": "§2.3.5 expanded uncertainty; Annex G coverage"
+      }
+     ]
+    },
+    {
+     "id": "budget",
+     "title": "Uncertainties add in quadrature",
+     "text": "Independent uncertainty components combine as a square root of squares: components of 3 and 4 combine to 5, not 7. The largest dominates.",
+     "visual": {
+      "kind": "bars",
+      "ariaLabel": "Uncertainty budget: components 3 and 4 combine in quadrature to 5, less than their sum 7.",
+      "valueFormat": "index",
+      "bars": [
+       {
+        "tone": "teal",
+        "label": "Component A",
+        "value": 3
+       },
+       {
+        "tone": "amber",
+        "label": "Component B",
+        "value": 4
+       },
+       {
+        "tone": "accent",
+        "label": "Combined",
+        "value": 5
+       },
+       {
+        "tone": "dim",
+        "label": "Naive sum",
+        "value": 7
+       }
+      ],
+      "note": "sqrt(3² + 4²) = 5."
+     },
+     "synthesis": {
+      "justification": "Quadrature arithmetic on stated components."
+     }
+    },
+    {
+     "id": "averaging",
+     "title": "Averaging beats down random error",
+     "text": "The standard error of a mean falls as 1/√n. Quadrupling readings only halves random uncertainty; systematic bias does not average away.",
+     "visual": {
+      "kind": "curve",
+      "ariaLabel": "Standard error versus number of readings: falls as one over square root of n, from 1 at n=1 to 0.1 at n=100.",
+      "xMax": 100,
+      "xLabel": "Readings n",
+      "yFormat": "index",
+      "series": [
+       {
+        "label": "1/√n",
+        "tone": "accent",
+        "points": [
+         [
+          1,
+          1
+         ],
+         [
+          4,
+          0.5
+         ],
+         [
+          25,
+          0.2
+         ],
+         [
+          100,
+          0.1
+         ]
+        ]
+       }
+      ]
+     },
+     "synthesis": {
+      "justification": "Standard-error formula s/√n applied to the stated readings; derived arithmetic, not a quoted result."
+     }
+    },
+    {
+     "id": "systematic",
+     "title": "Systematic error survives repetition",
+     "text": "A miscalibrated instrument repeats its bias faithfully. Repetition shrinks scatter around the wrong value; calibration and method changes attack bias itself.",
+     "visual": {
+      "kind": "argument",
+      "ariaLabel": "Systematic error: repetition reduces scatter but not a fixed calibration bias, so accuracy needs calibration, not just more readings.",
+      "premises": [
+       {
+        "label": "Bias repeats every reading"
+       },
+       {
+        "label": "Averaging shrinks scatter only"
+       }
+      ],
+      "conclusion": {
+       "label": "Calibrate to fix bias"
+      }
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "jcgm-gum-2008",
+       "locator": "§3.2 correcting systematic effects"
+      }
+     ]
+    },
+    {
+     "id": "sig-figs",
+     "title": "Digits are claims (settled)",
+     "text": "Reporting 9.8100 claims knowledge to the ten-thousandth. Significant figures must match the uncertainty; extra digits are false precision, not rigor.",
+     "visual": {
+      "kind": "bars",
+      "ariaLabel": "Decimal places claimed: 9.81 claims hundredths, 9.8100 claims ten-thousandths — a hundredfold finer claim.",
+      "valueFormat": "index",
+      "bars": [
+       {
+        "tone": "teal",
+        "label": "9.81 claim",
+        "value": 2
+       },
+       {
+        "tone": "amber",
+        "label": "9.8100 claim",
+        "value": 4
+       }
+      ],
+      "note": "Decimal places reported."
+     },
+     "synthesis": {
+      "justification": "Reporting convention tied to uncertainty."
+     }
+    }
+   ],
+   "quiz": [
+    {
+     "id": "q1",
+     "question": "What does measurement uncertainty characterize?",
+     "options": [
+      "Dispersion of reasonably attributable values",
+      "The known error in the instrument reading",
+      "The price of the measuring instrument used",
+      "The number of digits in the reported value"
+     ],
+     "correct": 0,
+     "explanation": "GUM: dispersion of values reasonably attributed to the measurand.",
+     "sourceRefs": [
+      {
+       "sourceId": "nist-measurement-uncertainty",
+       "locator": "GUM definition"
+      }
+     ]
+    },
+    {
+     "id": "q2",
+     "question": "Components 3 and 4, independent, combine to…",
+     "options": [
+      "7",
+      "5",
+      "12",
+      "1"
+     ],
+     "correct": 1,
+     "explanation": "Quadrature: √(9+16)=5.",
+     "synthesis": {
+      "justification": "Quadrature arithmetic on the stated components; derived here rather than quoted from a source."
+     }
+    },
+    {
+     "id": "q3",
+     "question": "To halve random uncertainty of a mean, multiply readings by…",
+     "options": [
+      "2",
+      "10",
+      "100",
+      "4"
+     ],
+     "correct": 3,
+     "explanation": "Standard error scales as 1/√n; √4=2.",
+     "synthesis": {
+      "justification": "Arithmetic from the standard-error formula s/√n; no source states this exact quiz form."
+     }
+    },
+    {
+     "id": "q4",
+     "question": "Repeating with a miscalibrated instrument…",
+     "options": [
+      "Removes the calibration bias entirely",
+      "Doubles the accuracy of the result",
+      "Shrinks scatter, keeps the bias",
+      "Proves the measured value is correct"
+     ],
+     "correct": 2,
+     "explanation": "Systematic bias repeats; averaging cannot remove it.",
+     "sourceRefs": [
+      {
+       "sourceId": "jcgm-gum-2008",
+       "locator": "§3.2 systematic effects"
+      }
+     ]
+    },
+    {
+     "id": "q5",
+     "question": "k = 2 expanded uncertainty covers about…",
+     "options": [
+      "About 50% of the distribution",
+      "About 95% if roughly normal",
+      "About 68% of the distribution",
+      "About 100% of the distribution"
+     ],
+     "correct": 1,
+     "explanation": "About 95% for an approximately normal distribution.",
+     "sourceRefs": [
+      {
+       "sourceId": "jcgm-gum-2008",
+       "locator": "Annex G coverage factor"
+      }
+     ]
+    }
+   ],
+   "coverage": [
+    {
+     "claim": "A result is value plus range (settled)",
+     "cardId": "value-plus-range",
+     "quizItemIds": [
+      "q1"
+     ]
+    },
+    {
+     "claim": "Error is unknown; uncertainty is stated",
+     "cardId": "error-vs-uncertainty",
+     "quizItemIds": [],
+     "notAssessedReason": "Orientation claim; not directly assessed to keep quiz coverage-derived."
+    },
+    {
+     "claim": "One standard deviation (settled)",
+     "cardId": "standard-uncertainty",
+     "quizItemIds": [],
+     "notAssessedReason": "Orientation claim; not directly assessed to keep quiz coverage-derived."
+    },
+    {
+     "claim": "Expanded uncertainty: k = 2",
+     "cardId": "expanded",
+     "quizItemIds": [
+      "q5"
+     ]
+    },
+    {
+     "claim": "Uncertainties add in quadrature",
+     "cardId": "budget",
+     "quizItemIds": [
+      "q2"
+     ]
+    },
+    {
+     "claim": "Averaging beats down random error",
+     "cardId": "averaging",
+     "quizItemIds": [
+      "q3"
+     ]
+    },
+    {
+     "claim": "Systematic error survives repetition",
+     "cardId": "systematic",
+     "quizItemIds": [
+      "q4"
+     ]
+    },
+    {
+     "claim": "Digits are claims (settled)",
+     "cardId": "sig-figs",
+     "quizItemIds": [],
+     "notAssessedReason": "Orientation claim; not directly assessed to keep quiz coverage-derived."
+    }
+   ]
+  },
+  {
+   "id": "controlled-experiments",
+   "title": "Controlled experiments: designing away confounding",
+   "trackId": "science",
+   "topic": "Science",
+   "summary": "Randomization, concealment, and blinding are not rituals; each blocks a named way comparisons lie. A two-minute map of what is settled and what is frontier, not a substitute for the science.",
+   "sources": [
+    {
+     "title": "Empirical evidence of bias (Schulz et al., JAMA 1995)",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/7823387/",
+     "kind": "paper"
+    },
+    {
+     "title": "The Design of Experiments (Fisher, 1935)",
+     "url": "https://archive.org/details/in.ernet.dli.2015.502684",
+     "kind": "academic-book"
+    }
+   ],
+   "cards": [
+    {
+     "id": "counterfactual",
+     "title": "The missing counterfactual (settled)",
+     "text": "We never see the same person both treated and untreated. A control group estimates the untreated outcome for comparable people.",
+     "visual": {
+      "kind": "argument",
+      "ariaLabel": "Counterfactual logic: one unit cannot show both outcomes, so a comparable control group estimates the missing one.",
+      "premises": [
+       {
+        "label": "Same unit, one outcome only"
+       },
+       {
+        "label": "Controls estimate the other"
+       }
+      ],
+      "conclusion": {
+       "label": "Comparison needs a control"
+      }
+     },
+     "synthesis": {
+      "justification": "Potential-outcomes framing of controlled comparison."
+     }
+    },
+    {
+     "id": "confounding",
+     "title": "Confounders fake effects",
+     "text": "If treated people differ before treatment — sicker, richer, younger — outcome gaps may reflect those differences, not the treatment itself.",
+     "visual": {
+      "kind": "stack",
+      "ariaLabel": "Schematic outcome gap decomposed: part treatment effect, part pre-existing group difference labeled confounding.",
+      "valueFormat": "index",
+      "bars": [
+       {
+        "label": "Observed gap",
+        "segments": [
+         {
+          "label": "Treatment",
+          "value": 40,
+          "tone": "teal"
+         },
+         {
+          "label": "Confounding",
+          "value": 60,
+          "tone": "red"
+         }
+        ]
+       }
+      ],
+      "note": "Schematic split, not data."
+     },
+     "synthesis": {
+      "justification": "Definition of confounding as used in the lesson; no single source states this exact framing."
+     }
+    },
+    {
+     "id": "randomization",
+     "title": "Randomization balances the unknown",
+     "text": "Assigning by chance balances known and unknown confounders in expectation. No adjustment list can promise that for unmeasured differences.",
+     "visual": {
+      "kind": "argument",
+      "ariaLabel": "Randomization: chance assignment balances measured and unmeasured differences in expectation, which covariate adjustment cannot guarantee.",
+      "premises": [
+       {
+        "label": "Chance assigns treatment"
+       },
+       {
+        "label": "Groups differ only by luck"
+       }
+      ],
+      "conclusion": {
+       "label": "Confounding broken in expectation"
+      }
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "fisher-design-experiments-1935",
+       "locator": "Ch. II, randomization"
+      }
+     ]
+    },
+    {
+     "id": "concealment",
+     "title": "Concealment matters: +41% (settled)",
+     "text": "In 250 trials, inadequately concealed allocation exaggerated odds ratios by 41%; unclear concealment by 30%, versus adequately concealed trials.",
+     "visual": {
+      "kind": "bars",
+      "ariaLabel": "Treatment-effect exaggeration by allocation concealment: adequate 100 index, unclear 130, inadequate 141.",
+      "valueFormat": "index",
+      "bars": [
+       {
+        "tone": "teal",
+        "label": "Adequate",
+        "value": 100
+       },
+       {
+        "tone": "amber",
+        "label": "Unclear",
+        "value": 130
+       },
+       {
+        "tone": "red",
+        "label": "Inadequate",
+        "value": 141
+       }
+      ],
+      "note": "Index; Schulz et al. 1995, 250 trials."
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "schulz-bias-1995",
+       "locator": "results: 41% and 30% exaggeration"
+      }
+     ]
+    },
+    {
+     "id": "blinding",
+     "title": "Blinding blocks expectation effects",
+     "text": "Trials that were not double-blind exaggerated odds ratios by 17% in the same study. Knowledge of assignment changes care, reporting, and assessment.",
+     "visual": {
+      "kind": "bars",
+      "ariaLabel": "Exaggeration index: double-blind 100 versus not double-blind 117.",
+      "valueFormat": "index",
+      "bars": [
+       {
+        "tone": "teal",
+        "label": "Double-blind",
+        "value": 100
+       },
+       {
+        "tone": "amber",
+        "label": "Not blinded",
+        "value": 117
+       }
+      ],
+      "note": "Index; Schulz et al. 1995."
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "schulz-bias-1995",
+       "locator": "results: 17% exaggeration without double-blinding"
+      }
+     ]
+    },
+    {
+     "id": "placebo",
+     "title": "Placebo is a control, not a trick",
+     "text": "A placebo control separates the treatment's specific effect from attention, expectation, and natural recovery that accompany any intervention.",
+     "visual": {
+      "kind": "stack",
+      "ariaLabel": "Schematic improvement decomposed into natural recovery, expectation effects, and specific treatment effect.",
+      "valueFormat": "index",
+      "bars": [
+       {
+        "label": "Improvement",
+        "segments": [
+         {
+          "label": "Natural course",
+          "value": 35,
+          "tone": "dim"
+         },
+         {
+          "label": "Expectation",
+          "value": 25,
+          "tone": "amber"
+         },
+         {
+          "label": "Specific effect",
+          "value": 40,
+          "tone": "teal"
+         }
+        ]
+       }
+      ],
+      "note": "Schematic split, not data."
+     },
+     "synthesis": {
+      "justification": "Rationale for placebo controls."
+     }
+    },
+    {
+     "id": "limits",
+     "title": "Randomized ≠ automatically true (majority)",
+     "text": "Small samples, selective reporting, and unrepresentative volunteers still mislead. Randomization fixes confounding, not every other failure mode.",
+     "visual": {
+      "kind": "argument",
+      "ariaLabel": "Limits of randomization: it breaks confounding but leaves sampling noise, reporting bias, and generalizability untouched.",
+      "premises": [
+       {
+        "label": "Confounding broken"
+       },
+       {
+        "label": "Noise and selection remain"
+       }
+      ],
+      "conclusion": {
+       "label": "Design is necessary, not sufficient"
+      }
+     },
+     "synthesis": {
+      "justification": "Scope of what randomization guarantees."
+     }
+    },
+    {
+     "id": "observational",
+     "title": "When experiments are impossible",
+     "text": "Smoking and lung cancer could not be randomized ethically. Converging observational designs, dose-response, and mechanism carried that conclusion instead.",
+     "visual": {
+      "kind": "argument",
+      "ariaLabel": "Observational inference: when randomization is unethical, converging designs plus dose-response and mechanism substitute.",
+      "premises": [
+       {
+        "label": "Randomizing harm is unethical"
+       },
+       {
+        "label": "Designs converge instead"
+       }
+      ],
+      "conclusion": {
+       "label": "Causation without an RCT"
+      }
+     },
+     "synthesis": {
+      "justification": "Triangulation across study designs."
+     }
+    }
+   ],
+   "quiz": [
+    {
+     "id": "q1",
+     "question": "Randomization's unique power is balancing…",
+     "options": [
+      "Age and other measured traits of participants",
+      "Outcomes exactly, group by group, in advance",
+      "Sample sizes across the treatment arms used",
+      "Known and unknown confounders in expectation"
+     ],
+     "correct": 3,
+     "explanation": "Chance assignment balances unmeasured differences too, in expectation.",
+     "sourceRefs": [
+      {
+       "sourceId": "fisher-design-experiments-1935",
+       "locator": "Ch. II, randomization"
+      }
+     ]
+    },
+    {
+     "id": "q2",
+     "question": "Inadequate allocation concealment exaggerated effects by…",
+     "options": [
+      "4%",
+      "41%",
+      "17%",
+      "140%"
+     ],
+     "correct": 1,
+     "explanation": "Schulz 1995: 41% for inadequate, 30% unclear concealment.",
+     "sourceRefs": [
+      {
+       "sourceId": "schulz-bias-1995",
+       "locator": "results"
+      }
+     ]
+    },
+    {
+     "id": "q3",
+     "question": "Not double-blind trials exaggerated by…",
+     "options": [
+      "41%",
+      "0%",
+      "17%",
+      "90%"
+     ],
+     "correct": 2,
+     "explanation": "17% in Schulz et al. 1995.",
+     "sourceRefs": [
+      {
+       "sourceId": "schulz-bias-1995",
+       "locator": "results"
+      }
+     ]
+    },
+    {
+     "id": "q4",
+     "question": "A confounder is a pre-treatment difference that…",
+     "options": [
+      "Cannot affect the outcome being measured",
+      "Is measured and adjusted for in analysis",
+      "Randomization creates between the two groups",
+      "Also affects the outcome being measured"
+     ],
+     "correct": 3,
+     "explanation": "It correlates with assignment and outcome, faking or masking effects.",
+     "synthesis": {
+      "justification": "Definition of confounding as used in the lesson; no single source states this exact framing."
+     }
+    },
+    {
+     "id": "q5",
+     "question": "Randomization does not by itself fix…",
+     "options": [
+      "Selective reporting of the trial results",
+      "Confounding between the treatment groups",
+      "Group imbalance in measured baseline traits",
+      "Assignment bias in who gets the treatment"
+     ],
+     "correct": 0,
+     "explanation": "Reporting, noise, and generalizability need separate safeguards.",
+     "synthesis": {
+      "justification": "Scope of what randomization guarantees, synthesized from the design discussion in this lesson."
+     }
+    }
+   ],
+   "coverage": [
+    {
+     "claim": "The missing counterfactual (settled)",
+     "cardId": "counterfactual",
+     "quizItemIds": [],
+     "notAssessedReason": "Orientation claim; not directly assessed to keep quiz coverage-derived."
+    },
+    {
+     "claim": "Confounders fake effects",
+     "cardId": "confounding",
+     "quizItemIds": [
+      "q4"
+     ]
+    },
+    {
+     "claim": "Randomization balances the unknown",
+     "cardId": "randomization",
+     "quizItemIds": [
+      "q1"
+     ]
+    },
+    {
+     "claim": "Concealment matters: +41% (settled)",
+     "cardId": "concealment",
+     "quizItemIds": [
+      "q2"
+     ]
+    },
+    {
+     "claim": "Blinding blocks expectation effects",
+     "cardId": "blinding",
+     "quizItemIds": [
+      "q3"
+     ]
+    },
+    {
+     "claim": "Placebo is a control, not a trick",
+     "cardId": "placebo",
+     "quizItemIds": [],
+     "notAssessedReason": "Orientation claim; not directly assessed to keep quiz coverage-derived."
+    },
+    {
+     "claim": "Randomized ≠ automatically true (majority)",
+     "cardId": "limits",
+     "quizItemIds": [
+      "q5"
+     ]
+    },
+    {
+     "claim": "When experiments are impossible",
+     "cardId": "observational",
+     "quizItemIds": [],
+     "notAssessedReason": "Orientation claim; not directly assessed to keep quiz coverage-derived."
+    }
+   ]
+  },
+  {
+   "id": "evolution",
+   "title": "Evolution: descent with modification, observed",
+   "trackId": "science",
+   "topic": "Science",
+   "summary": "Common descent and natural selection are settled science; the open questions concern tempo, pathways, and relative weights. A two-minute map of what is settled and what is frontier, not a substitute for the science.",
+   "sources": [
+    {
+     "title": "Teaching About Evolution and the Nature of Science (National Academy of Sciences, 1998)",
+     "url": "https://www.nationalacademies.org/read/5787/chapter/2",
+     "kind": "academic-book"
+    },
+    {
+     "title": "Revisiting the Design of the Long-Term Evolution Experiment (Lenski, J Mol Evol 2023)",
+     "url": "https://doi.org/10.1007/s00239-023-10095-3",
+     "kind": "paper"
+    }
+   ],
+   "cards": [
+    {
+     "id": "descent",
+     "title": "Descent with modification (settled)",
+     "text": "Living things share common ancestors; over generations, heritable differences accumulate and populations diverge into new species. Darwin's phrase still defines it.",
+     "visual": {
+      "kind": "argument",
+      "ariaLabel": "Common descent: shared ancestry plus accumulated heritable change explains relatedness and diversity together.",
+      "premises": [
+       {
+        "label": "Shared common ancestors"
+       },
+       {
+        "label": "Heritable change accumulates"
+       }
+      ],
+      "conclusion": {
+       "label": "Relatedness with divergence"
+      }
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "nas-teaching-evolution-1998",
+       "locator": "Ch. 1, descent with modification"
+      }
+     ]
+    },
+    {
+     "id": "selection",
+     "title": "Selection needs three ingredients",
+     "text": "More offspring than survive, heritable variation, and differential success. Given those, advantageous traits spread — no foresight required.",
+     "visual": {
+      "kind": "argument",
+      "ariaLabel": "Natural selection: overproduction, heritable variation, and differential survival together spread advantageous traits.",
+      "premises": [
+       {
+        "label": "Overproduction"
+       },
+       {
+        "label": "Heritable variation"
+       },
+       {
+        "label": "Differential survival"
+       }
+      ],
+      "conclusion": {
+       "label": "Traits spread without foresight"
+      }
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "nas-teaching-evolution-1998",
+       "locator": "Ch. 1, natural selection mechanism"
+      }
+     ]
+    },
+    {
+     "id": "evidence-lines",
+     "title": "Independent lines converge (settled)",
+     "text": "Fossils, comparative anatomy, biogeography, embryology, biochemistry, and molecular genetics independently support common descent. Consilience, not one proof.",
+     "visual": {
+      "kind": "bars",
+      "ariaLabel": "Evidence lines for common descent listed by the National Academy: six independent disciplines.",
+      "valueFormat": "index",
+      "bars": [
+       {
+        "tone": "teal",
+        "label": "Fossils",
+        "value": 1
+       },
+       {
+        "tone": "teal",
+        "label": "Anatomy",
+        "value": 1
+       },
+       {
+        "tone": "accent",
+        "label": "Biogeography",
+        "value": 1
+       },
+       {
+        "tone": "accent",
+        "label": "Embryology",
+        "value": 1
+       },
+       {
+        "tone": "amber",
+        "label": "Biochemistry",
+        "value": 1
+       },
+       {
+        "tone": "amber",
+        "label": "Molecular",
+        "value": 1
+       }
+      ],
+      "note": "One bar per discipline named."
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "nas-teaching-evolution-1998",
+       "locator": "Ch. 2, supporting evidence disciplines"
+      }
+     ]
+    },
+    {
+     "id": "ltee",
+     "title": "Evolution in flasks: 75,000 generations",
+     "text": "Since 1988, twelve E. coli populations evolved in identical flasks, reaching 75,000 generations by 2022 — adaptation watched, frozen, and replayed.",
+     "visual": {
+      "kind": "timeline",
+      "ariaLabel": "Long-term evolution experiment timeline 1988 to 2022: twelve populations, citrate innovation near generation 31000, 75000 generations by transfer.",
+      "xMax": 34,
+      "xLabel": "Years after 1988",
+      "rows": [
+       {
+        "label": "12 populations",
+        "spans": [
+         {
+          "from": 0,
+          "to": 34,
+          "tone": "accent",
+          "label": "continuous"
+         }
+        ],
+        "outcome": "75k gen"
+       },
+       {
+        "label": "Citrate evolves",
+        "spans": [
+         {
+          "from": 11,
+          "to": 19,
+          "tone": "amber",
+          "label": "c.2003"
+         }
+        ],
+        "outcome": "1 of 12"
+       },
+       {
+        "label": "Frozen archive",
+        "spans": [
+         {
+          "from": 0,
+          "to": 34,
+          "tone": "teal",
+          "label": "every 500 gen"
+         }
+        ],
+        "outcome": "replay"
+       }
+      ],
+      "note": "Lenski 2023; MSU/UT Austin record."
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "lenski-ltee-2023",
+       "locator": "abstract: 12 populations, 75,000 generations"
+      }
+     ]
+    },
+    {
+     "id": "citrate",
+     "title": "A new function, once in twelve",
+     "text": "Around generation 31,000, one population evolved citrate use; the other eleven never did. Innovation can depend on contingent prior mutations.",
+     "visual": {
+      "kind": "bars",
+      "ariaLabel": "Citrate use evolved in one of twelve long-term populations; eleven did not evolve it.",
+      "valueFormat": "index",
+      "bars": [
+       {
+        "tone": "teal",
+        "label": "Citrate yes",
+        "value": 1
+       },
+       {
+        "tone": "dim",
+        "label": "Did not",
+        "value": 11
+       }
+      ],
+      "note": "Populations of twelve."
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "lenski-ltee-2023",
+       "locator": "citrate innovation in one population"
+      }
+     ]
+    },
+    {
+     "id": "resistance",
+     "title": "Resistance is selection, fast",
+     "text": "Antibiotic resistance evolves within years because bacterial generations are short and selection is brutal. The mechanism is the same; the clock differs.",
+     "visual": {
+      "kind": "argument",
+      "ariaLabel": "Antibiotic resistance: short generations plus strong selection produce observable evolution within years.",
+      "premises": [
+       {
+        "label": "Short generations"
+       },
+       {
+        "label": "Brutal selection"
+       }
+      ],
+      "conclusion": {
+       "label": "Evolution on human timescales"
+      }
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "nas-teaching-evolution-1998",
+       "locator": "Ch. 5, antibiotic resistance observed"
+      }
+     ]
+    },
+    {
+     "id": "theory",
+     "title": "'Theory' means framework (settled)",
+     "text": "In science a theory is a well-tested explanatory framework, like germ theory or plate tectonics — not a guess awaiting promotion to fact.",
+     "visual": {
+      "kind": "argument",
+      "ariaLabel": "Scientific theory: a tested explanatory framework unifying evidence, not an untested guess.",
+      "premises": [
+       {
+        "label": "Unifies many observations"
+       },
+       {
+        "label": "Survived repeated tests"
+       }
+      ],
+      "conclusion": {
+       "label": "Theory ≠ guess"
+      }
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "nas-teaching-evolution-1998",
+       "locator": "Ch. 5, nature of science"
+      }
+     ]
+    },
+    {
+     "id": "frontier",
+     "title": "What remains open (frontier)",
+     "text": "Relative weights of selection, drift, and contingency; pathways of complex traits; origins of life itself. Frontier questions sit atop a settled core.",
+     "visual": {
+      "kind": "stack",
+      "ariaLabel": "Schematic knowledge structure: large settled core of common descent and selection, smaller frontier of open mechanisms.",
+      "valueFormat": "index",
+      "bars": [
+       {
+        "label": "Knowledge",
+        "segments": [
+         {
+          "label": "Settled core",
+          "value": 75,
+          "tone": "teal"
+         },
+         {
+          "label": "Frontier",
+          "value": 25,
+          "tone": "amber"
+         }
+        ]
+       }
+      ],
+      "note": "Schematic proportions, not measured."
+     },
+     "synthesis": {
+      "justification": "Settled core versus open questions."
+     }
+    }
+   ],
+   "quiz": [
+    {
+     "id": "q1",
+     "question": "Natural selection requires…",
+     "options": [
+      "Foresight about future environments",
+      "New species appearing in a single step",
+      "Heritable variation and differential success",
+      "Deliberate breeding by human selection"
+     ],
+     "correct": 2,
+     "explanation": "Overproduction, heritable variation, differential survival.",
+     "sourceRefs": [
+      {
+       "sourceId": "nas-teaching-evolution-1998",
+       "locator": "Ch. 1"
+      }
+     ]
+    },
+    {
+     "id": "q2",
+     "question": "The LTEE ran twelve populations to…",
+     "options": [
+      "750 generations in total",
+      "7,500 generations in total",
+      "750,000 generations in total",
+      "75,000 generations in total"
+     ],
+     "correct": 3,
+     "explanation": "75,000 generations by 2022 transfer.",
+     "sourceRefs": [
+      {
+       "sourceId": "lenski-ltee-2023",
+       "locator": "abstract"
+      }
+     ]
+    },
+    {
+     "id": "q3",
+     "question": "Citrate use evolved in how many populations?",
+     "options": [
+      "All twelve",
+      "Six",
+      "None",
+      "One"
+     ],
+     "correct": 3,
+     "explanation": "One of twelve, around generation 31,000.",
+     "sourceRefs": [
+      {
+       "sourceId": "lenski-ltee-2023",
+       "locator": "citrate innovation"
+      }
+     ]
+    },
+    {
+     "id": "q4",
+     "question": "Common descent rests on…",
+     "options": [
+      "A single well-preserved fossil find",
+      "Darwin's authority as a naturalist",
+      "Independent converging lines of evidence",
+      "A vote among biologists in the field"
+     ],
+     "correct": 2,
+     "explanation": "Fossils, anatomy, biogeography, molecular and more converge.",
+     "sourceRefs": [
+      {
+       "sourceId": "nas-teaching-evolution-1998",
+       "locator": "Ch. 2"
+      }
+     ]
+    },
+    {
+     "id": "q5",
+     "question": "A scientific theory is…",
+     "options": [
+      "A tested explanatory framework",
+      "A guess awaiting any real testing",
+      "A law that has not matured yet",
+      "An opinion held by most scientists"
+     ],
+     "correct": 0,
+     "explanation": "Well-tested framework, not a hunch.",
+     "sourceRefs": [
+      {
+       "sourceId": "nas-teaching-evolution-1998",
+       "locator": "Ch. 5"
+      }
+     ]
+    }
+   ],
+   "coverage": [
+    {
+     "claim": "Descent with modification (settled)",
+     "cardId": "descent",
+     "quizItemIds": [],
+     "notAssessedReason": "Orientation claim; not directly assessed to keep quiz coverage-derived."
+    },
+    {
+     "claim": "Selection needs three ingredients",
+     "cardId": "selection",
+     "quizItemIds": [
+      "q1"
+     ]
+    },
+    {
+     "claim": "Independent lines converge (settled)",
+     "cardId": "evidence-lines",
+     "quizItemIds": [
+      "q4"
+     ]
+    },
+    {
+     "claim": "Evolution in flasks: 75,000 generations",
+     "cardId": "ltee",
+     "quizItemIds": [
+      "q2"
+     ]
+    },
+    {
+     "claim": "A new function, once in twelve",
+     "cardId": "citrate",
+     "quizItemIds": [
+      "q3"
+     ]
+    },
+    {
+     "claim": "Resistance is selection, fast",
+     "cardId": "resistance",
+     "quizItemIds": [],
+     "notAssessedReason": "Orientation claim; not directly assessed to keep quiz coverage-derived."
+    },
+    {
+     "claim": "'Theory' means framework (settled)",
+     "cardId": "theory",
+     "quizItemIds": [
+      "q5"
+     ]
+    },
+    {
+     "claim": "What remains open (frontier)",
+     "cardId": "frontier",
+     "quizItemIds": [],
+     "notAssessedReason": "Orientation claim; not directly assessed to keep quiz coverage-derived."
+    }
+   ]
+  },
+  {
+   "id": "central-dogma",
+   "title": "DNA to protein: the central dogma, precisely",
+   "trackId": "science",
+   "topic": "Science",
+   "summary": "Sequence information flows from nucleic acid to protein and never back out of protein — the slogan is narrower than Crick's claim. A two-minute map of what is settled and what is frontier, not a substitute for the science.",
+   "sources": [
+    {
+     "title": "Central Dogma of Molecular Biology (Crick, Nature 1970)",
+     "url": "https://doi.org/10.1038/227561a0",
+     "kind": "paper"
+    },
+    {
+     "title": "Talking Glossary of Genetic Terms (NHGRI)",
+     "url": "https://www.genome.gov/genetics-glossary",
+     "kind": "official-doc"
+    }
+   ],
+   "cards": [
+    {
+     "id": "double-helix",
+     "title": "A copyable archive (settled)",
+     "text": "DNA's paired strands template their own copying: each strand specifies its complement. Structure, published 1953, immediately suggested the copying mechanism.",
+     "visual": {
+      "kind": "argument",
+      "ariaLabel": "Double helix: complementary strands each template a new partner, so the molecule carries its own copying instructions.",
+      "premises": [
+       {
+        "label": "Paired complementary strands"
+       },
+       {
+        "label": "Each templates its partner"
+       }
+      ],
+      "conclusion": {
+       "label": "Copying built into structure"
+      }
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "watson-crick-1953",
+       "locator": "structure and copying suggestion, 1953"
+      }
+     ]
+    },
+    {
+     "id": "dogma-precise",
+     "title": "Crick's actual claim (settled)",
+     "text": "Sequential information cannot be transferred back from protein to protein or nucleic acid. That prohibition — not the slogan — is the dogma.",
+     "visual": {
+      "kind": "argument",
+      "ariaLabel": "Central dogma: sequence information may flow into protein but never back out of protein to nucleic acid or protein.",
+      "premises": [
+       {
+        "label": "Into protein: allowed"
+       },
+       {
+        "label": "Out of protein: forbidden"
+       }
+      ],
+      "conclusion": {
+       "label": "One-way out of protein"
+      }
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "crick-central-dogma-1970",
+       "locator": "abstract statement of the dogma"
+      }
+     ]
+    },
+    {
+     "id": "general-transfers",
+     "title": "Three general transfers",
+     "text": "DNA→DNA replication, DNA→RNA transcription, RNA→protein translation occur in all cells. These are Crick's general transfers.",
+     "visual": {
+      "kind": "bars",
+      "ariaLabel": "Three general transfers occurring in all cells: replication, transcription, translation.",
+      "valueFormat": "index",
+      "bars": [
+       {
+        "tone": "teal",
+        "label": "DNA→DNA",
+        "value": 1
+       },
+       {
+        "tone": "accent",
+        "label": "DNA→RNA",
+        "value": 1
+       },
+       {
+        "tone": "amber",
+        "label": "RNA→protein",
+        "value": 1
+       }
+      ],
+      "note": "One bar per general transfer."
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "crick-central-dogma-1970",
+       "locator": "classification of transfers"
+      }
+     ]
+    },
+    {
+     "id": "special-transfers",
+     "title": "Reverse transcription fits",
+     "text": "RNA→DNA in retroviruses startled textbook slogans, not Crick: special transfers from nucleic acid were always allowed. Only protein-sourced flow is banned.",
+     "visual": {
+      "kind": "argument",
+      "ariaLabel": "Reverse transcription: RNA to DNA starts from nucleic acid, so it fits Crick's scheme; only protein-sourced transfers are prohibited.",
+      "premises": [
+       {
+        "label": "RNA→DNA observed"
+       },
+       {
+        "label": "Source is nucleic acid"
+       }
+      ],
+      "conclusion": {
+       "label": "Dogma intact"
+      }
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "crick-central-dogma-1970",
+       "locator": "special transfers discussion"
+      }
+     ]
+    },
+    {
+     "id": "codons",
+     "title": "Why triplets: 4³ = 64",
+     "text": "Four bases in pairs give 16 words — too few for 20 amino acids. Triplets give 64 codons: 61 specify amino acids, 3 stop.",
+     "visual": {
+      "kind": "bars",
+      "ariaLabel": "Code capacity by word length: one base 4, two bases 16, three bases 64 codons.",
+      "valueFormat": "index",
+      "bars": [
+       {
+        "tone": "dim",
+        "label": "1 base",
+        "value": 4
+       },
+       {
+        "tone": "amber",
+        "label": "2 bases",
+        "value": 16
+       },
+       {
+        "tone": "teal",
+        "label": "3 bases",
+        "value": 64
+       }
+      ],
+      "note": "Possible words; 20 amino acids needed."
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "nhgri-genetic-glossary",
+       "locator": "codon: 64 codons, 61 amino acid, 3 stop"
+      }
+     ]
+    },
+    {
+     "id": "redundancy",
+     "title": "Redundant but unambiguous",
+     "text": "Most amino acids have several codons, so some mutations are silent. Each codon still specifies at most one amino acid.",
+     "visual": {
+      "kind": "stack",
+      "ariaLabel": "Sixty-four codons split into sixty-one amino-acid codons and three stop codons.",
+      "valueFormat": "index",
+      "bars": [
+       {
+        "label": "64 codons",
+        "segments": [
+         {
+          "label": "Amino acid",
+          "value": 61,
+          "tone": "teal"
+         },
+         {
+          "label": "Stop",
+          "value": 3,
+          "tone": "red"
+         }
+        ]
+       }
+      ],
+      "note": "NHGRI glossary counts."
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "nhgri-genetic-glossary",
+       "locator": "codon entry counts"
+      }
+     ]
+    },
+    {
+     "id": "regulation",
+     "title": "Flow is not control (majority)",
+     "text": "The dogma governs sequence transfer, not regulation: proteins constantly control which genes are transcribed without rewriting sequence information backward.",
+     "visual": {
+      "kind": "argument",
+      "ariaLabel": "Regulation versus dogma: proteins control gene expression without transferring sequence information out of protein.",
+      "premises": [
+       {
+        "label": "Proteins regulate transcription"
+       },
+       {
+        "label": "No sequence flows backward"
+       }
+      ],
+      "conclusion": {
+       "label": "Control ≠ information transfer"
+      }
+     },
+     "synthesis": {
+      "justification": "Scope distinction in Crick's formulation."
+     }
+    },
+    {
+     "id": "prions",
+     "title": "Prions test the boundary",
+     "text": "Prions propagate protein shape, not sequence: no amino-acid order is copied from protein template. The dogma, precisely read, survives them.",
+     "visual": {
+      "kind": "argument",
+      "ariaLabel": "Prions: shape propagates between proteins but sequence is not templated, so Crick's prohibition is untouched.",
+      "premises": [
+       {
+        "label": "Shape propagates"
+       },
+       {
+        "label": "Sequence not copied"
+       }
+      ],
+      "conclusion": {
+       "label": "Boundary case, dogma intact"
+      }
+     },
+     "synthesis": {
+      "justification": "Prion propagation versus sequence transfer."
+     }
+    }
+   ],
+   "quiz": [
+    {
+     "id": "q1",
+     "question": "The central dogma forbids sequence flow…",
+     "options": [
+      "Out of protein, to nucleic acid",
+      "DNA to RNA, in transcription",
+      "RNA to DNA, in reverse transcription",
+      "DNA to DNA, in replication"
+     ],
+     "correct": 0,
+     "explanation": "Protein to protein/nucleic acid is the prohibited class.",
+     "sourceRefs": [
+      {
+       "sourceId": "crick-central-dogma-1970",
+       "locator": "abstract"
+      }
+     ]
+    },
+    {
+     "id": "q2",
+     "question": "Reverse transcription…",
+     "options": [
+      "Is an allowed special transfer",
+      "Breaks Crick's dogma outright",
+      "Does not occur in living cells",
+      "Copies protein sequence into DNA"
+     ],
+     "correct": 0,
+     "explanation": "RNA→DNA starts from nucleic acid; Crick allowed special transfers.",
+     "sourceRefs": [
+      {
+       "sourceId": "crick-central-dogma-1970",
+       "locator": "special transfers"
+      }
+     ]
+    },
+    {
+     "id": "q3",
+     "question": "Triplet codons number…",
+     "options": [
+      "16",
+      "64",
+      "20",
+      "61"
+     ],
+     "correct": 1,
+     "explanation": "4³=64; 61 sense plus 3 stop.",
+     "sourceRefs": [
+      {
+       "sourceId": "nhgri-genetic-glossary",
+       "locator": "codon entry"
+      }
+     ]
+    },
+    {
+     "id": "q4",
+     "question": "General transfers occur…",
+     "options": [
+      "Only in viruses",
+      "In all cells",
+      "Never",
+      "Only in vitro"
+     ],
+     "correct": 1,
+     "explanation": "Replication, transcription, translation in all cells.",
+     "sourceRefs": [
+      {
+       "sourceId": "crick-central-dogma-1970",
+       "locator": "classification"
+      }
+     ]
+    },
+    {
+     "id": "q5",
+     "question": "Proteins regulating transcription…",
+     "options": [
+      "Violates the dogma as Crick stated it",
+      "Rewrites the DNA sequence it regulates",
+      "Is impossible without sequence transfer",
+      "Is control, not sequence transfer"
+     ],
+     "correct": 3,
+     "explanation": "Regulation does not move sequence information out of protein.",
+     "synthesis": {
+      "justification": "Scope distinction drawn from Crick formulation; original quiz wording."
+     }
+    }
+   ],
+   "coverage": [
+    {
+     "claim": "A copyable archive (settled)",
+     "cardId": "double-helix",
+     "quizItemIds": [],
+     "notAssessedReason": "Orientation claim; not directly assessed to keep quiz coverage-derived."
+    },
+    {
+     "claim": "Crick's actual claim (settled)",
+     "cardId": "dogma-precise",
+     "quizItemIds": [
+      "q1"
+     ]
+    },
+    {
+     "claim": "Three general transfers",
+     "cardId": "general-transfers",
+     "quizItemIds": [
+      "q4"
+     ]
+    },
+    {
+     "claim": "Reverse transcription fits",
+     "cardId": "special-transfers",
+     "quizItemIds": [
+      "q2"
+     ]
+    },
+    {
+     "claim": "Why triplets: 4³ = 64",
+     "cardId": "codons",
+     "quizItemIds": [
+      "q3"
+     ]
+    },
+    {
+     "claim": "Redundant but unambiguous",
+     "cardId": "redundancy",
+     "quizItemIds": [],
+     "notAssessedReason": "Orientation claim; not directly assessed to keep quiz coverage-derived."
+    },
+    {
+     "claim": "Flow is not control (majority)",
+     "cardId": "regulation",
+     "quizItemIds": [
+      "q5"
+     ]
+    },
+    {
+     "claim": "Prions test the boundary",
+     "cardId": "prions",
+     "quizItemIds": [],
+     "notAssessedReason": "Orientation claim; not directly assessed to keep quiz coverage-derived."
+    }
+   ]
+  },
+  {
+   "id": "plate-tectonics",
+   "title": "Plate tectonics: consilience moves continents",
+   "trackId": "science",
+   "topic": "Science",
+   "summary": "Continents drift centimeters per year; magnetic stripes, earthquakes, and GPS independently measure the same motion. A two-minute map of what is settled and what is frontier, not a substitute for the science.",
+   "sources": [
+    {
+     "title": "This Dynamic Earth: The Story of Plate Tectonics (USGS)",
+     "url": "https://pubs.usgs.gov/gip/dynamic/understanding.html",
+     "kind": "official-doc"
+    },
+    {
+     "title": "Magnetic anomalies over ocean ridges (Vine & Matthews, Nature 1963)",
+     "url": "https://doi.org/10.1038/199947a0",
+     "kind": "paper"
+    }
+   ],
+   "cards": [
+    {
+     "id": "plates",
+     "title": "Rigid plates, moving (settled)",
+     "text": "Earth's rigid outer shell is a mosaic of plates that spread apart, collide, or slide past each other, averaging a few centimeters per year.",
+     "visual": {
+      "kind": "bars",
+      "ariaLabel": "Typical plate motion a few centimeters per year, comparable to fingernail growth.",
+      "valueFormat": "index",
+      "bars": [
+       {
+        "tone": "dim",
+        "label": "Slow plates",
+        "value": 1
+       },
+       {
+        "tone": "accent",
+        "label": "Typical",
+        "value": 3
+       },
+       {
+        "tone": "amber",
+        "label": "Fast plates",
+        "value": 15
+       }
+      ],
+      "note": "cm/yr range, USGS."
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "usgs-dynamic-earth",
+       "locator": "plate motions average a few cm/yr"
+      }
+     ]
+    },
+    {
+     "id": "mid-atlantic",
+     "title": "Atlantic widening: 2.5 cm/yr",
+     "text": "The Mid-Atlantic Ridge spreads about 2.5 centimeters per year — 25 kilometers per million years of ocean opening between the Americas and Europe-Africa.",
+     "visual": {
+      "kind": "bars",
+      "ariaLabel": "Mid-Atlantic spreading 2.5 cm per year equals 25 km per million years.",
+      "valueFormat": "index",
+      "bars": [
+       {
+        "tone": "teal",
+        "label": "cm/yr",
+        "value": 2.5
+       },
+       {
+        "tone": "accent",
+        "label": "km/Myr",
+        "value": 25
+       }
+      ],
+      "note": "USGS rate and its million-year product."
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "usgs-dynamic-earth",
+       "locator": "Mid-Atlantic Ridge 2.5 cm/yr, 25 km/Myr"
+      }
+     ]
+    },
+    {
+     "id": "stripes",
+     "title": "Magnetic stripes record reversals",
+     "text": "New ocean crust records Earth's magnetic polarity as it cools. Symmetric stripes either side of ridges date the spreading — Vine and Matthews, 1963.",
+     "visual": {
+      "kind": "argument",
+      "ariaLabel": "Magnetic stripes: crust records polarity at formation, symmetric stripes around ridges confirm seafloor spreading.",
+      "premises": [
+       {
+        "label": "Crust records polarity"
+       },
+       {
+        "label": "Stripes mirror across ridge"
+       }
+      ],
+      "conclusion": {
+       "label": "Spreading confirmed"
+      }
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "vine-matthews-1963",
+       "locator": "magnetic anomalies over ocean ridges"
+      }
+     ]
+    },
+    {
+     "id": "boundaries",
+     "title": "Boundaries explain the map",
+     "text": "Earthquakes, volcanoes, and mountain ranges concentrate at plate boundaries. The theory predicts where geology happens, not just that continents moved.",
+     "visual": {
+      "kind": "argument",
+      "ariaLabel": "Plate boundaries: spreading, colliding, and sliding edges localize earthquakes, volcanoes, and mountains.",
+      "premises": [
+       {
+        "label": "Three boundary types"
+       },
+       {
+        "label": "Hazards cluster at edges"
+       }
+      ],
+      "conclusion": {
+       "label": "Geography explained"
+      }
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "usgs-dynamic-earth",
+       "locator": "boundary types and associated phenomena"
+      }
+     ]
+    },
+    {
+     "id": "san-andreas",
+     "title": "San Andreas: 5 cm/yr sideways",
+     "text": "Pacific and North American plates slide past each other about 5 centimeters per year along the San Andreas system — transform motion, measured today.",
+     "visual": {
+      "kind": "bars",
+      "ariaLabel": "Relative plate rates: Mid-Atlantic spreading 2.5, San Andreas sliding about 5, East Pacific Rise over 15 cm per year.",
+      "valueFormat": "index",
+      "bars": [
+       {
+        "tone": "teal",
+        "label": "Mid-Atlantic",
+        "value": 2.5
+       },
+       {
+        "tone": "accent",
+        "label": "San Andreas",
+        "value": 5
+       },
+       {
+        "tone": "amber",
+        "label": "E Pacific",
+        "value": 15
+       }
+      ],
+      "note": "cm/yr, USGS."
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "usgs-dynamic-earth",
+       "locator": "San Andreas about 5 cm/yr; fastest spreading >15"
+      }
+     ]
+    },
+    {
+     "id": "gps",
+     "title": "GPS measures it directly (settled)",
+     "text": "Satellite geodesy now measures plate motion within millimeters per year, matching rates inferred from magnetic stripes over geologic time.",
+     "visual": {
+      "kind": "argument",
+      "ariaLabel": "Consilience: GPS measures present motion directly and agrees with geologic rates from magnetic stripes.",
+      "premises": [
+       {
+        "label": "GPS: mm/yr precision"
+       },
+       {
+        "label": "Stripes: geologic average"
+       }
+      ],
+      "conclusion": {
+       "label": "Independent methods agree"
+      }
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "usgs-dynamic-earth",
+       "locator": "measuring present plate motion"
+      }
+     ]
+    },
+    {
+     "id": "wegener",
+     "title": "Right idea, wrong mechanism",
+     "text": "Wegener's continental drift (1912) fit coastlines and fossils but proposed impossible forces. Seafloor spreading supplied the mechanism decades later.",
+     "visual": {
+      "kind": "timeline",
+      "ariaLabel": "Continental drift timeline: Wegener 1912, magnetic stripes 1963, plate tectonics synthesis late 1960s.",
+      "xMax": 60,
+      "xLabel": "Years after 1912",
+      "rows": [
+       {
+        "label": "Drift proposed",
+        "spans": [
+         {
+          "from": 0,
+          "to": 10,
+          "tone": "amber",
+          "label": "1912"
+         }
+        ],
+        "outcome": "no mech."
+       },
+       {
+        "label": "Stripes found",
+        "spans": [
+         {
+          "from": 44,
+          "to": 56,
+          "tone": "teal",
+          "label": "1963"
+         }
+        ],
+        "outcome": "mechanism"
+       },
+       {
+        "label": "Synthesis",
+        "spans": [
+         {
+          "from": 40,
+          "to": 60,
+          "tone": "accent",
+          "label": "late 1960s"
+         }
+        ],
+        "outcome": "accepted"
+       }
+      ],
+      "note": "USGS historical account."
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "usgs-dynamic-earth",
+       "locator": "history of plate tectonics theory"
+      }
+     ]
+    },
+    {
+     "id": "frontier",
+     "title": "Driving forces debated (majority)",
+     "text": "Plate motions are measured precisely; the exact balance of slab pull, ridge push, and mantle flow driving them remains actively modeled.",
+     "visual": {
+      "kind": "stack",
+      "ariaLabel": "Schematic certainty structure: plate kinematics settled and measured, driving-force balance still modeled.",
+      "valueFormat": "index",
+      "bars": [
+       {
+        "label": "Knowledge",
+        "segments": [
+         {
+          "label": "Kinematics settled",
+          "value": 70,
+          "tone": "teal"
+         },
+         {
+          "label": "Forces modeled",
+          "value": 30,
+          "tone": "amber"
+         }
+        ]
+       }
+      ],
+      "note": "Schematic proportions, not measured."
+     },
+     "synthesis": {
+      "justification": "Kinematics versus dynamics certainty."
+     }
+    }
+   ],
+   "quiz": [
+    {
+     "id": "q1",
+     "question": "Mid-Atlantic spreading is about…",
+     "options": [
+      "2.5 cm/yr",
+      "2.5 mm/yr",
+      "2.5 m/yr",
+      "25 cm/yr"
+     ],
+     "correct": 0,
+     "explanation": "2.5 cm/yr, or 25 km per million years.",
+     "sourceRefs": [
+      {
+       "sourceId": "usgs-dynamic-earth",
+       "locator": "Mid-Atlantic rate"
+      }
+     ]
+    },
+    {
+     "id": "q2",
+     "question": "Magnetic stripes confirmed…",
+     "options": [
+      "Continents fixed in their positions",
+      "Seafloor spreading at ocean ridges",
+      "A young Earth with recent oceans",
+      "An absence of magnetic field reversals"
+     ],
+     "correct": 1,
+     "explanation": "Symmetric polarity stripes record spreading crust.",
+     "sourceRefs": [
+      {
+       "sourceId": "vine-matthews-1963",
+       "locator": "1963 paper"
+      }
+     ]
+    },
+    {
+     "id": "q3",
+     "question": "San Andreas motion is mainly…",
+     "options": [
+      "Spreading apart at a ridge",
+      "Colliding head-on at a boundary",
+      "Sinking down into the mantle",
+      "Sliding past (transform motion)"
+     ],
+     "correct": 3,
+     "explanation": "Plates slide horizontally past each other.",
+     "sourceRefs": [
+      {
+       "sourceId": "usgs-dynamic-earth",
+       "locator": "boundary types"
+      }
+     ]
+    },
+    {
+     "id": "q4",
+     "question": "Wegener's drift initially failed because…",
+     "options": [
+      "The coastlines did not fit together",
+      "No plausible mechanism was available",
+      "GPS measurements disproved the drift",
+      "Fossil evidence opposed continental drift"
+     ],
+     "correct": 1,
+     "explanation": "Fit was suggestive; forces were impossible.",
+     "sourceRefs": [
+      {
+       "sourceId": "usgs-dynamic-earth",
+       "locator": "history"
+      }
+     ]
+    },
+    {
+     "id": "q5",
+     "question": "GPS plate measurements…",
+     "options": [
+      "Contradict the magnetic stripe record",
+      "Show plates are not actually moving",
+      "Match the geologic spreading rates",
+      "Work on land but not on the seafloor"
+     ],
+     "correct": 2,
+     "explanation": "Present-day geodesy agrees with stripe-derived rates.",
+     "sourceRefs": [
+      {
+       "sourceId": "usgs-dynamic-earth",
+       "locator": "measuring motion"
+      }
+     ]
+    }
+   ],
+   "coverage": [
+    {
+     "claim": "Rigid plates, moving (settled)",
+     "cardId": "plates",
+     "quizItemIds": [],
+     "notAssessedReason": "Orientation claim; not directly assessed to keep quiz coverage-derived."
+    },
+    {
+     "claim": "Atlantic widening: 2.5 cm/yr",
+     "cardId": "mid-atlantic",
+     "quizItemIds": [
+      "q1"
+     ]
+    },
+    {
+     "claim": "Magnetic stripes record reversals",
+     "cardId": "stripes",
+     "quizItemIds": [
+      "q2"
+     ]
+    },
+    {
+     "claim": "Boundaries explain the map",
+     "cardId": "boundaries",
+     "quizItemIds": [],
+     "notAssessedReason": "Orientation claim; not directly assessed to keep quiz coverage-derived."
+    },
+    {
+     "claim": "San Andreas: 5 cm/yr sideways",
+     "cardId": "san-andreas",
+     "quizItemIds": [
+      "q3"
+     ]
+    },
+    {
+     "claim": "GPS measures it directly (settled)",
+     "cardId": "gps",
+     "quizItemIds": [
+      "q5"
+     ]
+    },
+    {
+     "claim": "Right idea, wrong mechanism",
+     "cardId": "wegener",
+     "quizItemIds": [
+      "q4"
+     ]
+    },
+    {
+     "claim": "Driving forces debated (majority)",
+     "cardId": "frontier",
+     "quizItemIds": [],
+     "notAssessedReason": "Orientation claim; not directly assessed to keep quiz coverage-derived."
+    }
+   ]
+  },
+  {
+   "id": "relativity",
+   "title": "Relativity: time is local, predictions are exact",
+   "trackId": "science",
+   "topic": "Science",
+   "summary": "Simultaneity is frame-dependent and gravity curves spacetime — claims tested from eclipse plates to GPS clocks to gravitational waves. A two-minute map of what is settled and what is frontier, not a substitute for the science.",
+   "sources": [
+    {
+     "title": "Relativity in the Global Positioning System (Ashby, Living Reviews in Relativity 2003)",
+     "url": "https://doi.org/10.12942/lrr-2003-1",
+     "kind": "paper"
+    },
+    {
+     "title": "Observation of Gravitational Waves from a Binary Black Hole Merger (LIGO/Virgo, PRL 2016)",
+     "url": "https://ligo.org/detections/GW150914/",
+     "kind": "paper"
+    }
+   ],
+   "cards": [
+    {
+     "id": "light-speed",
+     "title": "One speed for everyone (settled)",
+     "text": "Light in vacuum travels at c for every inertial observer. Einstein built special relativity (1905) on that invariance plus frame equivalence.",
+     "visual": {
+      "kind": "argument",
+      "ariaLabel": "Special relativity postulates: physical laws and light speed are the same in every inertial frame, forcing time and length to adjust.",
+      "premises": [
+       {
+        "label": "Laws frame-invariant"
+       },
+       {
+        "label": "c invariant"
+       }
+      ],
+      "conclusion": {
+       "label": "Time becomes frame-dependent"
+      }
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "einstein-relativity-1905",
+       "locator": "1905 electrodynamics paper postulates"
+      }
+     ]
+    },
+    {
+     "id": "simultaneity",
+     "title": "Simultaneity is relative",
+     "text": "Events simultaneous in one frame occur at different times in another moving frame. 'Now' across distance is a frame choice, not a fact.",
+     "visual": {
+      "kind": "argument",
+      "ariaLabel": "Relativity of simultaneity: synchronizing distant clocks depends on frame, so distant 'now' is not absolute.",
+      "premises": [
+       {
+        "label": "Distant clocks sync by signals"
+       },
+       {
+        "label": "Frames disagree on sync"
+       }
+      ],
+      "conclusion": {
+       "label": "No universal now"
+      }
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "einstein-relativity-1905",
+       "locator": "1905, simultaneity analysis"
+      }
+     ]
+    },
+    {
+     "id": "time-dilation",
+     "title": "Moving clocks run slow",
+     "text": "A clock moving relative to you ticks slower by the Lorentz factor. At 0.8c, it ticks at 0.6 of your rate — arithmetic, not metaphor.",
+     "visual": {
+      "kind": "bars",
+      "ariaLabel": "Clock rate by speed: stationary 1.0, 0.6c gives 0.8, 0.8c gives 0.6 of stationary rate.",
+      "valueFormat": "index",
+      "bars": [
+       {
+        "tone": "dim",
+        "label": "At rest",
+        "value": 1
+       },
+       {
+        "tone": "accent",
+        "label": "0.6c",
+        "value": 0.8
+       },
+       {
+        "tone": "teal",
+        "label": "0.8c",
+        "value": 0.6
+       }
+      ],
+      "note": "Lorentz factor reciprocal."
+     },
+     "synthesis": {
+      "justification": "Lorentz factor arithmetic at the stated speed; computed here from the standard formula."
+     }
+    },
+    {
+     "id": "gravity-curvature",
+     "title": "Gravity as curvature (1915)",
+     "text": "General relativity replaces gravitational force with curved spacetime: mass-energy tells spacetime how to curve; curvature tells matter how to move.",
+     "visual": {
+      "kind": "argument",
+      "ariaLabel": "General relativity: mass-energy curves spacetime and objects follow curved paths, replacing force at a distance.",
+      "premises": [
+       {
+        "label": "Mass-energy curves spacetime"
+       },
+       {
+        "label": "Matter follows curvature"
+       }
+      ],
+      "conclusion": {
+       "label": "Gravity geometrized"
+      }
+     },
+     "synthesis": {
+      "justification": "Einstein field-equation summary."
+     }
+    },
+    {
+     "id": "gps",
+     "title": "GPS needs Einstein daily",
+     "text": "Satellite clocks gain about 45 μs/day from weaker gravity, lose about 7 from motion: net +38 μs/day, corrected before launch.",
+     "visual": {
+      "kind": "bars",
+      "ariaLabel": "GPS clock budget microseconds per day: gravity gain about 45, motion loss about 7, net gain about 38.",
+      "valueFormat": "index",
+      "bars": [
+       {
+        "tone": "teal",
+        "label": "Gravity gain",
+        "value": 45
+       },
+       {
+        "tone": "red",
+        "label": "Motion loss",
+        "value": 7
+       },
+       {
+        "tone": "accent",
+        "label": "Net gain",
+        "value": 38
+       }
+      ],
+      "note": "μs/day, Ashby 2003."
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "ashby-gps-relativity-2003",
+       "locator": "GPS relativistic frequency shifts"
+      }
+     ]
+    },
+    {
+     "id": "eclipse-mercury",
+     "title": "Early tests: Mercury and starlight",
+     "text": "General relativity explained Mercury's anomalous perihelion precession — the slow swivel of its orbit's closest point to the Sun, beyond Newton's prediction — and predicted starlight bending, confirmed in 1919.",
+     "visual": {
+      "kind": "timeline",
+      "ariaLabel": "Relativity tests timeline: special relativity 1905, general relativity 1915, eclipse confirmation 1919, gravitational waves 2015.",
+      "xMax": 110,
+      "xLabel": "Years after 1905",
+      "rows": [
+       {
+        "label": "Special relativity",
+        "spans": [
+         {
+          "from": 0,
+          "to": 14,
+          "tone": "accent",
+          "label": "1905"
+         }
+        ],
+        "outcome": "SR"
+       },
+       {
+        "label": "General relativity",
+        "spans": [
+         {
+          "from": 8,
+          "to": 22,
+          "tone": "teal",
+          "label": "1915"
+         }
+        ],
+        "outcome": "GR"
+       },
+       {
+        "label": "Eclipse test",
+        "spans": [
+         {
+          "from": 14,
+          "to": 28,
+          "tone": "amber",
+          "label": "1919"
+         }
+        ],
+        "outcome": "confirmed"
+       },
+       {
+        "label": "Grav waves",
+        "spans": [
+         {
+          "from": 94,
+          "to": 110,
+          "tone": "teal",
+          "label": "2015"
+         }
+        ],
+        "outcome": "detected"
+       }
+      ],
+      "note": "Historical record."
+     },
+     "synthesis": {
+      "justification": "Dated test milestones assembled from the historical record; the selection is the lesson framing."
+     }
+    },
+    {
+     "id": "ligo",
+     "title": "Gravitational waves detected (settled)",
+     "text": "On 14 September 2015 LIGO detected ripples from two ~30-solar-mass black holes merging 1.3 billion light-years away — a 1916 prediction, directly observed.",
+     "visual": {
+      "kind": "bars",
+      "ariaLabel": "GW150914 black hole masses about 36 and 29 solar masses, merging 1.3 billion light-years away.",
+      "valueFormat": "index",
+      "bars": [
+       {
+        "tone": "accent",
+        "label": "Black hole 1",
+        "value": 36
+       },
+       {
+        "tone": "teal",
+        "label": "Black hole 2",
+        "value": 29
+       }
+      ],
+      "note": "Solar masses, LIGO 2016."
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "ligo-gw150914-2016",
+       "locator": "GW150914 masses and distance"
+      }
+     ]
+    },
+    {
+     "id": "frontier",
+     "title": "Where relativity strains (frontier)",
+     "text": "Singularities, dark energy, and reconciliation with quantum mechanics remain open. The theory is exact where tested and incomplete where extremes meet.",
+     "visual": {
+      "kind": "stack",
+      "ariaLabel": "Schematic certainty: relativistic predictions settled across tested regimes, quantum-gravity frontier unresolved.",
+      "valueFormat": "index",
+      "bars": [
+       {
+        "label": "Knowledge",
+        "segments": [
+         {
+          "label": "Tested regimes",
+          "value": 80,
+          "tone": "teal"
+         },
+         {
+          "label": "Frontier",
+          "value": 20,
+          "tone": "amber"
+         }
+        ]
+       }
+      ],
+      "note": "Schematic proportions, not measured."
+     },
+     "synthesis": {
+      "justification": "Tested domain versus open problems."
+     }
+    }
+   ],
+   "quiz": [
+    {
+     "id": "q1",
+     "question": "GPS satellite clocks net gain about…",
+     "options": [
+      "38 μs/day net",
+      "7 μs/day net",
+      "45 μs/day net",
+      "0 μs/day net"
+     ],
+     "correct": 0,
+     "explanation": "+45 gravity minus 7 motion ≈ +38 μs/day.",
+     "sourceRefs": [
+      {
+       "sourceId": "ashby-gps-relativity-2003",
+       "locator": "frequency shifts"
+      }
+     ]
+    },
+    {
+     "id": "q2",
+     "question": "At 0.8c a moving clock ticks at…",
+     "options": [
+      "0.8 rate",
+      "1.25 rate",
+      "0.6 rate",
+      "Same rate"
+     ],
+     "correct": 2,
+     "explanation": "√(1−0.64)=0.6.",
+     "synthesis": {
+      "justification": "Lorentz arithmetic at 0.8c; computed here from the standard time-dilation formula."
+     }
+    },
+    {
+     "id": "q3",
+     "question": "Simultaneity of distant events is…",
+     "options": [
+      "Absolute",
+      "Illusory entirely",
+      "Set by gravity",
+      "Frame-dependent"
+     ],
+     "correct": 3,
+     "explanation": "Frames disagree on distant 'now'.",
+     "sourceRefs": [
+      {
+       "sourceId": "einstein-relativity-1905",
+       "locator": "simultaneity"
+      }
+     ]
+    },
+    {
+     "id": "q4",
+     "question": "GW150914 was detected in…",
+     "options": [
+      "1919",
+      "2015",
+      "1974",
+      "2022"
+     ],
+     "correct": 1,
+     "explanation": "14 September 2015, announced 2016.",
+     "sourceRefs": [
+      {
+       "sourceId": "ligo-gw150914-2016",
+       "locator": "detection date"
+      }
+     ]
+    },
+    {
+     "id": "q5",
+     "question": "General relativity describes gravity as…",
+     "options": [
+      "A pull acting at a distance",
+      "A form of magnetism in matter",
+      "Curved spacetime geometry",
+      "Flow through a luminiferous ether"
+     ],
+     "correct": 2,
+     "explanation": "Mass-energy curves spacetime; matter follows curvature.",
+     "synthesis": {
+      "justification": "Standard summary of general relativity; original quiz wording."
+     }
+    }
+   ],
+   "coverage": [
+    {
+     "claim": "One speed for everyone (settled)",
+     "cardId": "light-speed",
+     "quizItemIds": [],
+     "notAssessedReason": "Orientation claim; not directly assessed to keep quiz coverage-derived."
+    },
+    {
+     "claim": "Simultaneity is relative",
+     "cardId": "simultaneity",
+     "quizItemIds": [
+      "q3"
+     ]
+    },
+    {
+     "claim": "Moving clocks run slow",
+     "cardId": "time-dilation",
+     "quizItemIds": [
+      "q2"
+     ]
+    },
+    {
+     "claim": "Gravity as curvature (1915)",
+     "cardId": "gravity-curvature",
+     "quizItemIds": [
+      "q5"
+     ]
+    },
+    {
+     "claim": "GPS needs Einstein daily",
+     "cardId": "gps",
+     "quizItemIds": [
+      "q1"
+     ]
+    },
+    {
+     "claim": "Early tests: Mercury and starlight",
+     "cardId": "eclipse-mercury",
+     "quizItemIds": [],
+     "notAssessedReason": "Orientation claim; not directly assessed to keep quiz coverage-derived."
+    },
+    {
+     "claim": "Gravitational waves detected (settled)",
+     "cardId": "ligo",
+     "quizItemIds": [
+      "q4"
+     ]
+    },
+    {
+     "claim": "Where relativity strains (frontier)",
+     "cardId": "frontier",
+     "quizItemIds": [],
+     "notAssessedReason": "Orientation claim; not directly assessed to keep quiz coverage-derived."
+    }
+   ]
+  },
+  {
+   "id": "quantum",
+   "title": "Quantum mechanics: exact predictions, contested meaning",
+   "trackId": "science",
+   "topic": "Science",
+   "summary": "Superposition and entanglement are experimentally settled; what the wavefunction is remains genuinely contested among interpretations. A two-minute map of what is settled and what is frontier, not a substitute for the science.",
+   "sources": [
+    {
+     "title": "The Nobel Prize in Physics 2022: entangled photons and Bell inequalities",
+     "url": "https://www.nobelprize.org/prizes/physics/2022/popular-information/",
+     "kind": "official-doc"
+    },
+    {
+     "title": "Copenhagen Interpretation of Quantum Mechanics (Stanford Encyclopedia of Philosophy)",
+     "url": "https://plato.stanford.edu/archives/sum2019/entries/qm-copenhagen/",
+     "kind": "university encyclopedia"
+    }
+   ],
+   "cards": [
+    {
+     "id": "superposition",
+     "title": "Superposition is not ignorance",
+     "text": "A quantum system can be in a superposition of states; interference proves both amplitudes contribute, unlike classical uncertainty about a definite state.",
+     "visual": {
+      "kind": "argument",
+      "ariaLabel": "Superposition: interference between amplitudes shows the system is not merely in one unknown definite state.",
+      "premises": [
+       {
+        "label": "Amplitudes interfere"
+       },
+       {
+        "label": "Classical ignorance cannot"
+       }
+      ],
+      "conclusion": {
+       "label": "Superposition is physical"
+      }
+     },
+     "synthesis": {
+      "justification": "Interference as superposition evidence."
+     }
+    },
+    {
+     "id": "born-rule",
+     "title": "Probabilities from amplitudes",
+     "text": "Measurement outcomes occur with probability given by squared amplitude — the Born rule. Individual outcomes are unpredictable; distributions are exact.",
+     "visual": {
+      "kind": "bars",
+      "ariaLabel": "Born rule example: amplitudes 0.6 and 0.8 give probabilities 36 and 64 percent.",
+      "valueFormat": "index",
+      "bars": [
+       {
+        "tone": "teal",
+        "label": "Outcome A",
+        "value": 36
+       },
+       {
+        "tone": "accent",
+        "label": "Outcome B",
+        "value": 64
+       }
+      ],
+      "note": "Percent; squares of amplitudes."
+     },
+     "synthesis": {
+      "justification": "Born-rule arithmetic on the stated amplitudes; derived by squaring, not quoted from a source."
+     }
+    },
+    {
+     "id": "entanglement",
+     "title": "Entanglement: joint states",
+     "text": "Entangled particles behave as a single unit even when separated; neither has its own definite state, only the pair does.",
+     "visual": {
+      "kind": "argument",
+      "ariaLabel": "Entanglement: the pair has a definite joint state while individual particles lack definite states of their own.",
+      "premises": [
+       {
+        "label": "Joint state definite"
+       },
+       {
+        "label": "Individual states indefinite"
+       }
+      ],
+      "conclusion": {
+       "label": "Wholes before parts"
+      }
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "nobel-physics-2022",
+       "locator": "entangled states behave as single unit"
+      }
+     ]
+    },
+    {
+     "id": "bell",
+     "title": "Bell made it testable (1964)",
+     "text": "Bell derived an inequality any local hidden-variable theory must obey. Quantum mechanics predicts violations — philosophy became an experiment.",
+     "visual": {
+      "kind": "argument",
+      "ariaLabel": "Bell inequality: local hidden variables bound correlations; quantum predictions exceed the bound, so experiment can decide.",
+      "premises": [
+       {
+        "label": "Local realism bounds S"
+       },
+       {
+        "label": "Quantum exceeds bound"
+       }
+      ],
+      "conclusion": {
+       "label": "Testable at last"
+      }
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "bell-epr-1964",
+       "locator": "1964 inequality derivation"
+      }
+     ]
+    },
+    {
+     "id": "violations",
+     "title": "Violations observed (settled)",
+     "text": "Clauser (1972) and Aspect (1982) violated Bell inequalities; Zeilinger's group reached S = 2.508 ± 0.037 over 144 km — local realism fails.",
+     "visual": {
+      "kind": "bars",
+      "ariaLabel": "CHSH statistic S: local-realist bound 2.0 versus measured 2.508 plus or minus 0.037.",
+      "valueFormat": "index",
+      "bars": [
+       {
+        "tone": "dim",
+        "label": "Local bound",
+        "value": 2
+       },
+       {
+        "tone": "teal",
+        "label": "Measured S",
+        "value": 2.508
+       }
+      ],
+      "note": "S value; Nobel scientific background."
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "nobel-physics-2022",
+       "locator": "S = 2.508±0.037, 144 km link"
+      }
+     ]
+    },
+    {
+     "id": "no-signaling",
+     "title": "Entanglement cannot signal",
+     "text": "Correlations are stronger than local realism allows, yet outcomes stay random locally: no usable faster-than-light message hides in entanglement.",
+     "visual": {
+      "kind": "argument",
+      "ariaLabel": "No-signaling: entangled outcomes are locally random, so correlations cannot carry a controllable message.",
+      "premises": [
+       {
+        "label": "Local outcomes random"
+       },
+       {
+        "label": "Correlations only in comparison"
+       }
+      ],
+      "conclusion": {
+       "label": "No FTL telephone"
+      }
+     },
+     "synthesis": {
+      "justification": "No-signaling property of quantum mechanics, stated here in the lesson's own framing."
+     }
+    },
+    {
+     "id": "interpretations",
+     "title": "Interpretations contested",
+     "text": "Copenhagen, many-worlds, Bohmian, and collapse accounts reproduce the same predictions while disagreeing on what exists. Experiment has not chosen among them.",
+     "visual": {
+      "kind": "bars",
+      "ariaLabel": "Four major interpretation families share predictions: Copenhagen, many-worlds, Bohmian, collapse — none experimentally selected.",
+      "valueFormat": "index",
+      "bars": [
+       {
+        "tone": "accent",
+        "label": "Copenhagen",
+        "value": 1
+       },
+       {
+        "tone": "teal",
+        "label": "Many-worlds",
+        "value": 1
+       },
+       {
+        "tone": "amber",
+        "label": "Bohmian",
+        "value": 1
+       },
+       {
+        "tone": "dim",
+        "label": "Collapse",
+        "value": 1
+       }
+      ],
+      "note": "One bar per family named."
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "sep-qm-copenhagen",
+       "locator": "alternative interpretations after Copenhagen"
+      }
+     ]
+    },
+    {
+     "id": "frontier",
+     "title": "Quantum gravity frontier",
+     "text": "Reconciling quantum mechanics with general relativity, and why measurement yields one outcome, remain open. Predictions settle; ontology does not.",
+     "visual": {
+      "kind": "stack",
+      "ariaLabel": "Schematic certainty: quantum predictions settled to extreme precision, interpretation and quantum gravity contested.",
+      "valueFormat": "index",
+      "bars": [
+       {
+        "label": "Knowledge",
+        "segments": [
+         {
+          "label": "Predictions settled",
+          "value": 85,
+          "tone": "teal"
+         },
+         {
+          "label": "Meaning contested",
+          "value": 15,
+          "tone": "amber"
+         }
+        ]
+       }
+      ],
+      "note": "Schematic proportions, not measured."
+     },
+     "synthesis": {
+      "justification": "Predictive versus interpretive certainty."
+     }
+    }
+   ],
+   "quiz": [
+    {
+     "id": "q1",
+     "question": "Bell inequalities test…",
+     "options": [
+      "Local hidden variable theories",
+      "Gravity at microscopic scales",
+      "Relativity of distant simultaneity",
+      "Thermodynamics of small systems"
+     ],
+     "correct": 0,
+     "explanation": "Local realist theories must obey the bound.",
+     "sourceRefs": [
+      {
+       "sourceId": "bell-epr-1964",
+       "locator": "1964"
+      }
+     ]
+    },
+    {
+     "id": "q2",
+     "question": "Measured S = 2.508 versus bound 2.0 means…",
+     "options": [
+      "Local realism holds within the bound",
+      "Experimental error in the measurement",
+      "Violation; local realism fails here",
+      "Faster-than-light signaling is possible"
+     ],
+     "correct": 2,
+     "explanation": "Exceeding 2 violates the CHSH bound.",
+     "sourceRefs": [
+      {
+       "sourceId": "nobel-physics-2022",
+       "locator": "scientific background"
+      }
+     ]
+    },
+    {
+     "id": "q3",
+     "question": "Entanglement allows…",
+     "options": [
+      "Correlations without any signaling",
+      "Faster-than-light messaging between parties",
+      "Cloning of unknown quantum states",
+      "Definite local states for each particle"
+     ],
+     "correct": 0,
+     "explanation": "Local outcomes random; no controllable signal.",
+     "synthesis": {
+      "justification": "No-signaling property of quantum mechanics; original quiz wording."
+     }
+    },
+    {
+     "id": "q4",
+     "question": "Amplitudes 0.6 and 0.8 give probabilities…",
+     "options": [
+      "60/80",
+      "36/64",
+      "50/50",
+      "6/8"
+     ],
+     "correct": 1,
+     "explanation": "Born rule squares amplitudes.",
+     "synthesis": {
+      "justification": "Arithmetic applying the Born rule to stated amplitudes."
+     }
+    },
+    {
+     "id": "q5",
+     "question": "Interpretations of quantum mechanics are…",
+     "options": [
+      "Settled by Bell test experiments",
+      "Disproven, apart from one survivor",
+      "Experimentally indistinguishable so far",
+      "Identical claims in different words"
+     ],
+     "correct": 2,
+     "explanation": "Same predictions, different ontology.",
+     "sourceRefs": [
+      {
+       "sourceId": "sep-qm-copenhagen",
+       "locator": "alternatives"
+      }
+     ]
+    }
+   ],
+   "coverage": [
+    {
+     "claim": "Superposition is not ignorance",
+     "cardId": "superposition",
+     "quizItemIds": [],
+     "notAssessedReason": "Orientation claim; not directly assessed to keep quiz coverage-derived."
+    },
+    {
+     "claim": "Probabilities from amplitudes",
+     "cardId": "born-rule",
+     "quizItemIds": [
+      "q4"
+     ]
+    },
+    {
+     "claim": "Entanglement: joint states",
+     "cardId": "entanglement",
+     "quizItemIds": [],
+     "notAssessedReason": "Orientation claim; not directly assessed to keep quiz coverage-derived."
+    },
+    {
+     "claim": "Bell made it testable (1964)",
+     "cardId": "bell",
+     "quizItemIds": [
+      "q1"
+     ]
+    },
+    {
+     "claim": "Violations observed (settled)",
+     "cardId": "violations",
+     "quizItemIds": [
+      "q2"
+     ]
+    },
+    {
+     "claim": "Entanglement cannot signal",
+     "cardId": "no-signaling",
+     "quizItemIds": [
+      "q3"
+     ]
+    },
+    {
+     "claim": "Interpretations contested",
+     "cardId": "interpretations",
+     "quizItemIds": [
+      "q5"
+     ]
+    },
+    {
+     "claim": "Quantum gravity frontier",
+     "cardId": "frontier",
+     "quizItemIds": [],
+     "notAssessedReason": "Orientation claim; not directly assessed to keep quiz coverage-derived."
+    }
+   ]
+  },
+  {
+   "id": "climate-attribution",
+   "title": "Climate: attribution with graded confidence",
+   "trackId": "science",
+   "topic": "Science",
+   "summary": "Human-caused warming is unequivocal in IPCC's graded language; regional and future details carry wider, stated uncertainty. A two-minute map of what is settled and what is frontier, not a substitute for the science.",
+   "sources": [
+    {
+     "title": "Climate Change 2023: Synthesis Report, Summary for Policymakers (IPCC AR6)",
+     "url": "https://www.ipcc.ch/report/ar6/syr/summary-for-policymakers/",
+     "kind": "official-doc"
+    },
+    {
+     "title": "Evidence: How Do We Know Earth Is Warming? (NASA Science)",
+     "url": "https://science.nasa.gov/climate-change/evidence/",
+     "kind": "official-doc"
+    },
+    {
+     "title": "What evidence exists that Earth is warming and that humans are the main cause? (NOAA Climate.gov)",
+     "url": "https://www.climate.gov/news-features/climate-qa/what-evidence-exists-earth-warming-and-humans-are-main-cause",
+     "kind": "official-doc"
+    },
+    {
+     "title": "Climate Change: Evidence and Causes: Update 2020 (National Academies / Royal Society)",
+     "url": "https://www.nationalacademies.org/read/25733/chapter/10",
+     "kind": "official-doc"
+    }
+   ],
+   "cards": [
+    {
+     "id": "greenhouse",
+     "title": "Greenhouse gases trap heat (settled)",
+     "text": "CO₂, methane, and nitrous oxide absorb outgoing infrared. Their concentrations since about 1750 rose unequivocally because of human emissions.",
+     "visual": {
+      "kind": "bars",
+      "ariaLabel": "Atmospheric CO2 concentration: about 280 ppm in 1750 rising to 410 ppm in 2019.",
+      "valueFormat": "index",
+      "bars": [
+       {
+        "tone": "dim",
+        "label": "1750 CO₂",
+        "value": 280
+       },
+       {
+        "tone": "red",
+        "label": "2019 CO₂",
+        "value": 410
+       }
+      ],
+      "note": "ppm, IPCC AR6."
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "ipcc-ar6-syr-2023",
+       "locator": "A.1.1 concentrations 410 ppm in 2019"
+      }
+     ]
+    },
+    {
+     "id": "observed-warming",
+     "title": "1.09°C warmer (settled)",
+     "text": "Global surface temperature in 2011–2020 was 1.09°C [0.95 to 1.20] above 1850–1900 — land 1.59°C, ocean 0.88°C. Ranges are part of the claim.",
+     "visual": {
+      "kind": "bars",
+      "ariaLabel": "Warming 2011-2020 versus 1850-1900: global 1.09, land 1.59, ocean 0.88 degrees Celsius.",
+      "valueFormat": "index",
+      "bars": [
+       {
+        "tone": "accent",
+        "label": "Global",
+        "value": 1.09
+       },
+       {
+        "tone": "red",
+        "label": "Land",
+        "value": 1.59
+       },
+       {
+        "tone": "teal",
+        "label": "Ocean",
+        "value": 0.88
+       }
+      ],
+      "note": "°C, IPCC AR6 SYR A.1.1."
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "ipcc-ar6-syr-2023",
+       "locator": "A.1.1 temperature increases with ranges"
+      }
+     ]
+    },
+    {
+     "id": "attribution",
+     "title": "Attribution: unequivocal (settled)",
+     "text": "It is unequivocal that human influence warmed atmosphere, ocean, and land. 'Unequivocal' is IPCC's strongest calibrated term, not rhetoric.",
+     "visual": {
+      "kind": "argument",
+      "ariaLabel": "Attribution: observed warming, greenhouse physics, and fingerprint patterns together make human causation unequivocal in IPCC language.",
+      "premises": [
+       {
+        "label": "Warming observed"
+       },
+       {
+        "label": "GHG rise human-caused"
+       },
+       {
+        "label": "Fingerprints match"
+       }
+      ],
+      "conclusion": {
+       "label": "Human influence unequivocal"
+      }
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "ipcc-ar6-syr-2023",
+       "locator": "A.2.1 unequivocal human influence"
+      }
+     ]
+    },
+    {
+     "id": "fingerprints",
+     "title": "Fingerprints distinguish causes",
+     "text": "Greenhouse warming heats the troposphere while cooling the stratosphere; solar changes would warm both. The vertical pattern identifies the driver.",
+     "visual": {
+      "kind": "argument",
+      "ariaLabel": "Fingerprint: greenhouse gases warm lower atmosphere and cool stratosphere, unlike solar forcing which warms both.",
+      "premises": [
+       {
+        "label": "Troposphere warms"
+       },
+       {
+        "label": "Stratosphere cools"
+       }
+      ],
+      "conclusion": {
+       "label": "GHG fingerprint, not solar"
+      }
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "ipcc-ar6-syr-2023",
+       "locator": "A.2.1 tropospheric/stratospheric drivers"
+      }
+     ]
+    },
+    {
+     "id": "ocean-heat",
+     "title": "Oceans take the heat",
+     "text": "Ocean warming accounted for 91% of heating in the climate system; land, ice loss, and atmosphere share the rest. Surface air is the small visible part.",
+     "visual": {
+      "kind": "stack",
+      "ariaLabel": "Climate system heating shares: ocean 91 percent, land about 5, ice loss about 3, atmosphere about 1.",
+      "valueFormat": "index",
+      "bars": [
+       {
+        "label": "Heating",
+        "segments": [
+         {
+          "label": "Ocean",
+          "value": 91,
+          "tone": "teal"
+         },
+         {
+          "label": "Land",
+          "value": 5,
+          "tone": "amber"
+         },
+         {
+          "label": "Ice loss",
+          "value": 3,
+          "tone": "accent"
+         },
+         {
+          "label": "Air",
+          "value": 1,
+          "tone": "dim"
+         }
+        ]
+       }
+      ],
+      "note": "Percent, IPCC AR6."
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "ipcc-ar6-syr-2023",
+       "locator": "ocean 91% of climate-system heating"
+      }
+     ]
+    },
+    {
+     "id": "sea-level",
+     "title": "Sea level rise is accelerating",
+     "text": "Global mean sea level rose 0.20 m [0.15 to 0.25] from 1901 to 2018; the rate grew from 1.3 to 3.7 mm/yr across successive periods.",
+     "visual": {
+      "kind": "bars",
+      "ariaLabel": "Sea level rise rate millimeters per year: 1.3 for 1901-1971, 1.9 for 1971-2006, 3.7 for 2006-2018.",
+      "valueFormat": "index",
+      "bars": [
+       {
+        "tone": "dim",
+        "label": "1901–1971",
+        "value": 1.3
+       },
+       {
+        "tone": "accent",
+        "label": "1971–2006",
+        "value": 1.9
+       },
+       {
+        "tone": "red",
+        "label": "2006–2018",
+        "value": 3.7
+       }
+      ],
+      "note": "mm/yr, IPCC AR6."
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "ipcc-ar6-syr-2023",
+       "locator": "A.2.1 sea level rates"
+      }
+     ]
+    },
+    {
+     "id": "sinks",
+     "title": "Sinks absorb about 56%",
+     "text": "Land and ocean took up about 56% of human CO₂ emissions per year over six decades. The airborne remainder accumulates; sinks are not infinite.",
+     "visual": {
+      "kind": "stack",
+      "ariaLabel": "Human CO2 emissions fate: about 56 percent taken up by land and ocean sinks, remainder accumulates in atmosphere.",
+      "valueFormat": "index",
+      "bars": [
+       {
+        "label": "Emissions",
+        "segments": [
+         {
+          "label": "Sinks absorb",
+          "value": 56,
+          "tone": "teal"
+         },
+         {
+          "label": "Airborne",
+          "value": 44,
+          "tone": "red"
+         }
+        ]
+       }
+      ],
+      "note": "Percent per year, IPCC AR6."
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "ipcc-ar6-syr-2023",
+       "locator": "56% uptake by land/ocean sinks"
+      }
+     ]
+    },
+    {
+     "id": "uncertainty",
+     "title": "Where uncertainty lives (majority)",
+     "text": "Cloud feedbacks, regional extremes, ice-sheet rates, and future emissions dominate uncertainty — not whether humans caused observed warming.",
+     "visual": {
+      "kind": "stack",
+      "ariaLabel": "Schematic certainty: human causation of observed warming settled; regional and future magnitudes carry wider uncertainty.",
+      "valueFormat": "index",
+      "bars": [
+       {
+        "label": "Knowledge",
+        "segments": [
+         {
+          "label": "Causation settled",
+          "value": 70,
+          "tone": "teal"
+         },
+         {
+          "label": "Magnitudes uncertain",
+          "value": 30,
+          "tone": "amber"
+         }
+        ]
+       }
+      ],
+      "note": "Schematic proportions, not measured."
+     },
+     "synthesis": {
+      "justification": "Attribution certainty versus projection uncertainty."
+     }
+    }
+   ],
+   "quiz": [
+    {
+     "id": "q1",
+     "question": "2011–2020 warming above 1850–1900 was…",
+     "options": [
+      "0.20°C",
+      "2.50°C",
+      "1.09°C",
+      "4.00°C"
+     ],
+     "correct": 2,
+     "explanation": "1.09°C [0.95 to 1.20], IPCC AR6.",
+     "sourceRefs": [
+      {
+       "sourceId": "ipcc-ar6-syr-2023",
+       "locator": "A.1.1"
+      }
+     ]
+    },
+    {
+     "id": "q2",
+     "question": "CO₂ in 2019 reached…",
+     "options": [
+      "410 ppm",
+      "280 ppm",
+      "350 ppm",
+      "560 ppm"
+     ],
+     "correct": 0,
+     "explanation": "410 ppm, up from about 280 preindustrial.",
+     "sourceRefs": [
+      {
+       "sourceId": "ipcc-ar6-syr-2023",
+       "locator": "concentrations"
+      }
+     ]
+    },
+    {
+     "id": "q3",
+     "question": "Ocean share of climate-system heating…",
+     "options": [
+      "About 9%",
+      "About 50%",
+      "About 100%",
+      "About 91%"
+     ],
+     "correct": 3,
+     "explanation": "91%, with land/ice/air sharing the rest.",
+     "sourceRefs": [
+      {
+       "sourceId": "ipcc-ar6-syr-2023",
+       "locator": "heating shares"
+      }
+     ]
+    },
+    {
+     "id": "q4",
+     "question": "Stratospheric cooling with tropospheric warming fingerprints…",
+     "options": [
+      "Increased solar output",
+      "Volcanic eruptions alone",
+      "Ocean circulation cycles",
+      "Greenhouse gas forcing"
+     ],
+     "correct": 3,
+     "explanation": "GHG forcing produces that vertical pattern.",
+     "sourceRefs": [
+      {
+       "sourceId": "ipcc-ar6-syr-2023",
+       "locator": "drivers"
+      }
+     ]
+    },
+    {
+     "id": "q5",
+     "question": "IPCC calls human influence…",
+     "options": [
+      "Unequivocal, in IPCC wording",
+      "Possible, on current evidence",
+      "Likely, on current evidence",
+      "Unknown, on current evidence"
+     ],
+     "correct": 0,
+     "explanation": "'Unequivocal' is its strongest calibrated term.",
+     "sourceRefs": [
+      {
+       "sourceId": "ipcc-ar6-syr-2023",
+       "locator": "A.2.1"
+      }
+     ]
+    }
+   ],
+   "coverage": [
+    {
+     "claim": "Greenhouse gases trap heat (settled)",
+     "cardId": "greenhouse",
+     "quizItemIds": [
+      "q2"
+     ]
+    },
+    {
+     "claim": "1.09°C warmer (settled)",
+     "cardId": "observed-warming",
+     "quizItemIds": [
+      "q1"
+     ]
+    },
+    {
+     "claim": "Attribution: unequivocal (settled)",
+     "cardId": "attribution",
+     "quizItemIds": [
+      "q5"
+     ]
+    },
+    {
+     "claim": "Fingerprints distinguish causes",
+     "cardId": "fingerprints",
+     "quizItemIds": [
+      "q4"
+     ]
+    },
+    {
+     "claim": "Oceans take the heat",
+     "cardId": "ocean-heat",
+     "quizItemIds": [
+      "q3"
+     ]
+    },
+    {
+     "claim": "Sea level rise is accelerating",
+     "cardId": "sea-level",
+     "quizItemIds": [],
+     "notAssessedReason": "Orientation claim; not directly assessed to keep quiz coverage-derived."
+    },
+    {
+     "claim": "Sinks absorb about 56%",
+     "cardId": "sinks",
+     "quizItemIds": [],
+     "notAssessedReason": "Orientation claim; not directly assessed to keep quiz coverage-derived."
+    },
+    {
+     "claim": "Where uncertainty lives (majority)",
+     "cardId": "uncertainty",
+     "quizItemIds": [],
+     "notAssessedReason": "Orientation claim; not directly assessed to keep quiz coverage-derived."
+    }
+   ]
+  }
+ ]
+}

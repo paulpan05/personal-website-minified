@@ -1,0 +1,3197 @@
+{
+ "id": "internet-computing",
+ "title": "Internet & Computing",
+ "summary": "How bits, programs, packets, and keys actually work — representation to trust, from the RFCs and primary papers.",
+ "lessons": [
+  {
+   "id": "bits-and-encoding",
+   "title": "Everything is numbers: bits and encoding",
+   "trackId": "internet-computing",
+   "topic": "Internet & Computing",
+   "summary": "Bits mean nothing without an agreed encoding; Unicode and UTF-8 are that agreement for text. A two-minute map of the mechanism, not a substitute for the RFCs and papers.",
+   "sources": [
+    {
+     "title": "UTF-8, a transformation format of ISO 10646 (RFC 3629)",
+     "url": "https://datatracker.ietf.org/doc/html/rfc3629",
+     "kind": "official-doc"
+    },
+    {
+     "title": "UTF-8, UTF-16, UTF-32 & BOM (Unicode Consortium FAQ)",
+     "url": "https://www.unicode.org/faq/utf_bom.html",
+     "kind": "official-doc"
+    }
+   ],
+   "cards": [
+    {
+     "id": "bit-choice",
+     "title": "A bit is a two-way choice",
+     "text": "One bit distinguishes two states. Each added bit doubles the states: n bits distinguish 2 to the n possibilities.",
+     "visual": {
+      "kind": "curve",
+      "ariaLabel": "States versus bits: 2, 4, 8, 16, 32 as bits go 1 to 5, derived arithmetic.",
+      "xMax": 5,
+      "xLabel": "bits",
+      "yFormat": "index",
+      "series": [
+       {
+        "label": "2^n states",
+        "tone": "accent",
+        "points": [
+         [
+          1,
+          2
+         ],
+         [
+          2,
+          4
+         ],
+         [
+          3,
+          8
+         ],
+         [
+          4,
+          16
+         ],
+         [
+          5,
+          32
+         ]
+        ]
+       }
+      ]
+     },
+     "synthesis": {
+      "justification": "Counting arithmetic, 2^n states for n bits."
+     }
+    },
+    {
+     "id": "encoding-agreement",
+     "title": "Bits need an agreement",
+     "text": "The same bits are text, image, or sound under different encodings. Meaning lives in the agreement, not the bits.",
+     "visual": {
+      "kind": "stack",
+      "ariaLabel": "Same bits interpreted three ways under three encodings.",
+      "valueFormat": "index",
+      "bars": [
+       {
+        "label": "Same bits",
+        "segments": [
+         {
+          "label": "As text",
+          "value": 1,
+          "tone": "teal"
+         },
+         {
+          "label": "As image",
+          "value": 1,
+          "tone": "amber"
+         },
+         {
+          "label": "As sound",
+          "value": 1,
+          "tone": "accent"
+         }
+        ]
+       }
+      ],
+      "note": "Schematic interpretations, not shares."
+     },
+     "synthesis": {
+      "justification": "Definition of encoding as shared convention."
+     }
+    },
+    {
+     "id": "code-points",
+     "title": "Unicode assigns code points",
+     "text": "Unicode gives each character a code point, from U+0000 to U+10FFFF. A code point is an identity, not yet bytes.",
+     "visual": {
+      "kind": "bars",
+      "ariaLabel": "Code point space ends at U+10FFFF, over a million positions.",
+      "valueFormat": "index",
+      "bars": [
+       {
+        "tone": "teal",
+        "label": "ASCII range",
+        "value": 128
+       },
+       {
+        "tone": "accent",
+        "label": "All planes",
+        "value": 1114112
+       }
+      ],
+      "note": "Code points; Unicode FAQ range."
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "unicode-utf-faq",
+       "locator": "code point range U+0000..U+10FFFF"
+      }
+     ]
+    },
+    {
+     "id": "utf8-bytes",
+     "title": "UTF-8 uses 1–4 bytes",
+     "text": "UTF-8 encodes a code point in one to four bytes, depending on its range. Common characters stay short.",
+     "visual": {
+      "kind": "bars",
+      "ariaLabel": "UTF-8 bytes by code point range: 1, 2, 3, then 4 bytes.",
+      "valueFormat": "index",
+      "bars": [
+       {
+        "tone": "teal",
+        "label": "U+0000–7F",
+        "value": 1
+       },
+       {
+        "tone": "accent",
+        "label": "U+0080–7FF",
+        "value": 2
+       },
+       {
+        "tone": "amber",
+        "label": "U+0800–FFFF",
+        "value": 3
+       },
+       {
+        "tone": "red",
+        "label": "Above",
+        "value": 4
+       }
+      ],
+      "note": "Bytes per code point, RFC 3629."
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "rfc3629-utf8",
+       "locator": "§3 UTF-8 definition table"
+      }
+     ]
+    },
+    {
+     "id": "ascii-compatible",
+     "title": "ASCII is already UTF-8",
+     "text": "UTF-8 preserves ASCII exactly: plain ASCII text is valid UTF-8 unchanged. Compatibility was designed in, not bolted on.",
+     "visual": {
+      "kind": "argument",
+      "ariaLabel": "ASCII compatibility: UTF-8 encodes U+0000 to U+007F as the same single bytes as ASCII.",
+      "premises": [
+       {
+        "label": "ASCII bytes unchanged in UTF-8"
+       },
+       {
+        "label": "Old text stays valid"
+       }
+      ],
+      "conclusion": {
+       "label": "No conversion needed"
+      }
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "rfc3629-utf8",
+       "locator": "§1 ASCII compatibility"
+      }
+     ]
+    },
+    {
+     "id": "char-vs-byte",
+     "title": "Character ≠ code point ≠ byte",
+     "text": "One visible character can be several code points and more bytes. Counting bytes as characters is the classic text bug.",
+     "visual": {
+      "kind": "stack",
+      "ariaLabel": "One visible character decomposed into code points then UTF-8 bytes, schematic.",
+      "valueFormat": "index",
+      "bars": [
+       {
+        "label": "Layers",
+        "segments": [
+         {
+          "label": "Character",
+          "value": 1,
+          "tone": "teal"
+         },
+         {
+          "label": "Code points",
+          "value": 2,
+          "tone": "amber"
+         },
+         {
+          "label": "Bytes",
+          "value": 5,
+          "tone": "red"
+         }
+        ]
+       }
+      ],
+      "note": "Schematic counts for one example."
+     },
+     "synthesis": {
+      "justification": "Layer distinction from Unicode model."
+     }
+    },
+    {
+     "id": "self-synchronizing",
+     "title": "UTF-8 resynchronizes",
+     "text": "UTF-8 byte patterns reveal where each character starts, so a decoder can resynchronize after corruption instead of garbling everything after.",
+     "visual": {
+      "kind": "argument",
+      "ariaLabel": "Self-synchronization: leading byte patterns mark character boundaries, enabling resync after errors.",
+      "premises": [
+       {
+        "label": "Byte prefixes mark boundaries"
+       },
+       {
+        "label": "Decoder finds next start"
+       }
+      ],
+      "conclusion": {
+       "label": "Damage stays local"
+      }
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "unicode-utf-faq",
+       "locator": "UTF-8 self-synchronizing property"
+      }
+     ]
+    },
+    {
+     "id": "limits",
+     "title": "Honest limits",
+     "text": "Encoding settles identity, not rendering: fonts, shaping, and normalization still decide what readers actually see.",
+     "visual": {
+      "kind": "argument",
+      "ariaLabel": "Limits: correct encoding does not guarantee correct rendering or normalization.",
+      "premises": [
+       {
+        "label": "Identity encoded correctly"
+       },
+       {
+        "label": "Rendering is separate"
+       }
+      ],
+      "conclusion": {
+       "label": "Text bugs survive encoding"
+      }
+     },
+     "synthesis": {
+      "justification": "Scope of encoding standards: identity is settled, rendering is not; framing is original."
+     }
+    }
+   ],
+   "quiz": [
+    {
+     "id": "q1",
+     "question": "How many states do 5 bits distinguish?",
+     "options": [
+      "10",
+      "32",
+      "25",
+      "64"
+     ],
+     "correct": 1,
+     "explanation": "2^5 = 32.",
+     "synthesis": {
+      "justification": "Counting arithmetic, 2^n states for n bits; derived here rather than quoted from a source."
+     }
+    },
+    {
+     "id": "q2",
+     "question": "UTF-8 encodes a code point in…",
+     "options": [
+      "1–4 bytes",
+      "Exactly 1 byte",
+      "Exactly 4 bytes",
+      "Exactly 8 bytes"
+     ],
+     "correct": 0,
+     "explanation": "One to four bytes by range, RFC 3629.",
+     "sourceRefs": [
+      {
+       "sourceId": "rfc3629-utf8",
+       "locator": "§3 definition"
+      }
+     ]
+    },
+    {
+     "id": "q3",
+     "question": "Plain ASCII text in UTF-8 is…",
+     "options": [
+      "Invalid under UTF-8 rules",
+      "Doubled in size by the encoding",
+      "Valid, unchanged byte for byte",
+      "Reversed in byte order overall"
+     ],
+     "correct": 2,
+     "explanation": "ASCII is preserved exactly.",
+     "sourceRefs": [
+      {
+       "sourceId": "rfc3629-utf8",
+       "locator": "§1 ASCII compatibility"
+      }
+     ]
+    },
+    {
+     "id": "q4",
+     "question": "A code point is…",
+     "options": [
+      "A character identity number",
+      "A single byte of encoded text",
+      "A glyph drawn by a font file",
+      "A pixel in a rendered image"
+     ],
+     "correct": 0,
+     "explanation": "Identity first; bytes come from encoding.",
+     "sourceRefs": [
+      {
+       "sourceId": "unicode-utf-faq",
+       "locator": "code points"
+      }
+     ]
+    },
+    {
+     "id": "q5",
+     "question": "Meaning of bits comes from…",
+     "options": [
+      "The bits themselves, read directly",
+      "The cable carrying the signal",
+      "The agreed encoding scheme",
+      "The voltage levels on the wire"
+     ],
+     "correct": 2,
+     "explanation": "Same bits, different agreements, different meanings.",
+     "synthesis": {
+      "justification": "Encoding as shared convention, defined here for the lesson rather than quoted verbatim."
+     }
+    }
+   ],
+   "coverage": [
+    {
+     "claim": "A bit is a two-way choice",
+     "cardId": "bit-choice",
+     "quizItemIds": [
+      "q1"
+     ]
+    },
+    {
+     "claim": "Bits need an agreement",
+     "cardId": "encoding-agreement",
+     "quizItemIds": [
+      "q5"
+     ]
+    },
+    {
+     "claim": "Unicode assigns code points",
+     "cardId": "code-points",
+     "quizItemIds": [
+      "q4"
+     ]
+    },
+    {
+     "claim": "UTF-8 uses 1–4 bytes",
+     "cardId": "utf8-bytes",
+     "quizItemIds": [
+      "q2"
+     ]
+    },
+    {
+     "claim": "ASCII is already UTF-8",
+     "cardId": "ascii-compatible",
+     "quizItemIds": [
+      "q3"
+     ]
+    },
+    {
+     "claim": "Character ≠ code point ≠ byte",
+     "cardId": "char-vs-byte",
+     "quizItemIds": [],
+     "notAssessedReason": "Orientation claim; quiz already covers layer distinction via q4."
+    },
+    {
+     "claim": "UTF-8 resynchronizes",
+     "cardId": "self-synchronizing",
+     "quizItemIds": [],
+     "notAssessedReason": "Orientation claim; not directly assessed."
+    },
+    {
+     "claim": "Honest limits",
+     "cardId": "limits",
+     "quizItemIds": [],
+     "notAssessedReason": "Limits claim; not directly assessed."
+    }
+   ]
+  },
+  {
+   "id": "universal-machine",
+   "title": "One machine, any program",
+   "trackId": "internet-computing",
+   "topic": "Internet & Computing",
+   "summary": "Programs as data, one universal machine, and hard limits on what any program can decide. A two-minute map of the mechanism, not a substitute for the RFCs and papers.",
+   "sources": [
+    {
+     "title": "Turing Machines (Stanford Encyclopedia of Philosophy)",
+     "url": "https://plato.stanford.edu/entries/turing-machine/",
+     "kind": "university encyclopedia"
+    }
+   ],
+   "cards": [
+    {
+     "id": "program-as-data",
+     "title": "Programs can be data",
+     "text": "A machine description can itself be encoded as symbols. Once programs are data, one machine can read another machine.",
+     "visual": {
+      "kind": "stack",
+      "ariaLabel": "Universal machine inputs: a program description plus its input data.",
+      "valueFormat": "index",
+      "bars": [
+       {
+        "label": "Inputs",
+        "segments": [
+         {
+          "label": "Program",
+          "value": 1,
+          "tone": "accent"
+         },
+         {
+          "label": "Data",
+          "value": 1,
+          "tone": "teal"
+         }
+        ]
+       }
+      ],
+      "note": "Schematic parts, not sizes."
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "sep-turing-machine",
+       "locator": "universal Turing machine"
+      }
+     ]
+    },
+    {
+     "id": "universal",
+     "title": "The universal machine",
+     "text": "A universal Turing machine simulates any other Turing machine given its description. One machine, every computable behavior.",
+     "visual": {
+      "kind": "argument",
+      "ariaLabel": "Universality: given a description and input, the universal machine mimics the described machine.",
+      "premises": [
+       {
+        "label": "Description supplied as data"
+       },
+       {
+        "label": "Simulation follows its rules"
+       }
+      ],
+      "conclusion": {
+       "label": "Any machine, simulated"
+      }
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "sep-turing-machine",
+       "locator": "§ universal machine"
+      }
+     ]
+    },
+    {
+     "id": "thesis",
+     "title": "A thesis, not a theorem",
+     "text": "Church–Turing claims this model captures intuitive computability. That is a thesis about an informal notion, not a proof.",
+     "visual": {
+      "kind": "argument",
+      "ariaLabel": "Church-Turing thesis: informal computability equals Turing computability, asserted not proven.",
+      "premises": [
+       {
+        "label": "Informal notion on one side"
+       },
+       {
+        "label": "Formal model on other"
+       }
+      ],
+      "conclusion": {
+       "label": "Thesis, not theorem"
+      }
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "sep-turing-machine",
+       "locator": "Church-Turing thesis"
+      }
+     ]
+    },
+    {
+     "id": "halting",
+     "title": "Some questions are undecidable",
+     "text": "No program decides, for every program and input, whether it halts. The limit is logical, not engineering.",
+     "visual": {
+      "kind": "argument",
+      "ariaLabel": "Halting problem: a universal halting decider leads to contradiction, so none exists.",
+      "premises": [
+       {
+        "label": "Assume a halting decider"
+       },
+       {
+        "label": "Self-reference contradicts it"
+       }
+      ],
+      "conclusion": {
+       "label": "No such program exists"
+      }
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "sep-turing-machine",
+       "locator": "halting problem"
+      }
+     ]
+    },
+    {
+     "id": "stored-program",
+     "title": "Your computer is this idea",
+     "text": "Stored-program computers keep instructions and data in one memory. Swapping software swaps the machine being simulated.",
+     "visual": {
+      "kind": "stack",
+      "ariaLabel": "Stored program: instructions and data share one memory.",
+      "valueFormat": "index",
+      "bars": [
+       {
+        "label": "Memory",
+        "segments": [
+         {
+          "label": "Instructions",
+          "value": 1,
+          "tone": "accent"
+         },
+         {
+          "label": "Data",
+          "value": 1,
+          "tone": "teal"
+         }
+        ]
+       }
+      ],
+      "note": "Schematic parts, not sizes."
+     },
+     "synthesis": {
+      "justification": "Stored-program architecture as universality in hardware."
+     }
+    },
+    {
+     "id": "finite",
+     "title": "Finite time, finite memory",
+     "text": "Real machines approximate the ideal within finite time and memory. Computable in principle can still be infeasible in practice.",
+     "visual": {
+      "kind": "bars",
+      "ariaLabel": "Schematic resources: ideal machine unbounded, real machine bounded.",
+      "valueFormat": "index",
+      "bars": [
+       {
+        "tone": "dim",
+        "label": "Ideal",
+        "value": 10
+       },
+       {
+        "tone": "amber",
+        "label": "Real",
+        "value": 3
+       }
+      ],
+      "note": "Schematic, not measured capacity."
+     },
+     "synthesis": {
+      "justification": "Idealization gap between Turing model and finite hardware; no single locator states this contrast."
+     }
+    },
+    {
+     "id": "decidable-vs-feasible",
+     "title": "Decidable ≠ feasible",
+     "text": "Some decidable problems need astronomical time. Computability asks possible at all; complexity asks possible in practice.",
+     "visual": {
+      "kind": "argument",
+      "ariaLabel": "Decidable versus feasible: existence of an algorithm does not make it usable.",
+      "premises": [
+       {
+        "label": "Algorithm exists"
+       },
+       {
+        "label": "Runtime may explode"
+       }
+      ],
+      "conclusion": {
+       "label": "Possible ≠ practical"
+      }
+     },
+     "synthesis": {
+      "justification": "Computability versus complexity distinction."
+     }
+    },
+    {
+     "id": "limits",
+     "title": "Honest limits",
+     "text": "The model says nothing about speed, energy, or interaction. It bounds the possible, not the wise design.",
+     "visual": {
+      "kind": "argument",
+      "ariaLabel": "Limits of the model: silent on performance, energy, and interaction.",
+      "premises": [
+       {
+        "label": "Bounds possibility"
+       },
+       {
+        "label": "Silent on design quality"
+       }
+      ],
+      "conclusion": {
+       "label": "Use with other tools"
+      }
+     },
+     "synthesis": {
+      "justification": "Scope of computability theory."
+     }
+    }
+   ],
+   "quiz": [
+    {
+     "id": "q1",
+     "question": "A universal machine simulates another given…",
+     "options": [
+      "Its physical hardware, rebuilt",
+      "Its description supplied as data",
+      "Its inventor's original design notes",
+      "More memory than the original had"
+     ],
+     "correct": 1,
+     "explanation": "Description plus input drives simulation.",
+     "sourceRefs": [
+      {
+       "sourceId": "sep-turing-machine",
+       "locator": "universal machine"
+      }
+     ]
+    },
+    {
+     "id": "q2",
+     "question": "Church–Turing is best described as…",
+     "options": [
+      "A proven mathematical theorem",
+      "A thesis about informal computability",
+      "A hardware specification document",
+      "A programming language standard"
+     ],
+     "correct": 1,
+     "explanation": "It links informal and formal notions.",
+     "sourceRefs": [
+      {
+       "sourceId": "sep-turing-machine",
+       "locator": "thesis"
+      }
+     ]
+    },
+    {
+     "id": "q3",
+     "question": "The halting problem shows…",
+     "options": [
+      "Computers are simply too slow today",
+      "Programs eventually halt if waited on",
+      "Memory is effectively infinite in practice",
+      "No universal halting decider exists"
+     ],
+     "correct": 3,
+     "explanation": "A logical limit, not engineering.",
+     "sourceRefs": [
+      {
+       "sourceId": "sep-turing-machine",
+       "locator": "halting"
+      }
+     ]
+    },
+    {
+     "id": "q4",
+     "question": "Stored-program means instructions and data…",
+     "options": [
+      "Live in separate worlds",
+      "Share memory",
+      "Cannot change",
+      "Are analog"
+     ],
+     "correct": 1,
+     "explanation": "One memory holds both.",
+     "synthesis": {
+      "justification": "Stored-program definition as used in this lesson; no single locator states this exact form."
+     }
+    },
+    {
+     "id": "q5",
+     "question": "Decidable but infeasible means…",
+     "options": [
+      "Impossible for any machine to solve",
+      "Already solved for practical inputs",
+      "Undecidable by any algorithm at all",
+      "Algorithm exists, runtime impractical"
+     ],
+     "correct": 3,
+     "explanation": "Possible in principle, not practice.",
+     "synthesis": {
+      "justification": "Computability versus complexity distinction, framed here for the lesson's contrast."
+     }
+    }
+   ],
+   "coverage": [
+    {
+     "claim": "Programs can be data",
+     "cardId": "program-as-data",
+     "quizItemIds": [
+      "q1"
+     ]
+    },
+    {
+     "claim": "The universal machine",
+     "cardId": "universal",
+     "quizItemIds": [
+      "q1"
+     ]
+    },
+    {
+     "claim": "A thesis, not a theorem",
+     "cardId": "thesis",
+     "quizItemIds": [
+      "q2"
+     ]
+    },
+    {
+     "claim": "Some questions are undecidable",
+     "cardId": "halting",
+     "quizItemIds": [
+      "q3"
+     ]
+    },
+    {
+     "claim": "Your computer is this idea",
+     "cardId": "stored-program",
+     "quizItemIds": [
+      "q4"
+     ]
+    },
+    {
+     "claim": "Finite time, finite memory",
+     "cardId": "finite",
+     "quizItemIds": [],
+     "notAssessedReason": "Orientation claim; not directly assessed."
+    },
+    {
+     "claim": "Decidable ≠ feasible",
+     "cardId": "decidable-vs-feasible",
+     "quizItemIds": [
+      "q5"
+     ]
+    },
+    {
+     "claim": "Honest limits",
+     "cardId": "limits",
+     "quizItemIds": [],
+     "notAssessedReason": "Limits claim; not directly assessed."
+    }
+   ]
+  },
+  {
+   "id": "entropy-and-compression",
+   "title": "Entropy: the floor under compression",
+   "trackId": "internet-computing",
+   "topic": "Internet & Computing",
+   "summary": "Shannon entropy measures predictability, and no lossless code beats it on average. A two-minute map of the mechanism, not a substitute for the RFCs and papers.",
+   "sources": [
+    {
+     "title": "A Mathematical Theory of Communication (Shannon, 1948)",
+     "url": "https://doi.org/10.1002/j.1538-7305.1948.tb01338.x",
+     "kind": "paper"
+    },
+    {
+     "title": "Huffman code (Encyclopedia of Mathematics)",
+     "url": "https://encyclopediaofmath.org/wiki/Huffman_code",
+     "kind": "university encyclopedia"
+    }
+   ],
+   "cards": [
+    {
+     "id": "uncertainty",
+     "title": "Entropy measures uncertainty",
+     "text": "Shannon entropy averages surprise: certain outcomes carry none, equally likely outcomes carry the most.",
+     "visual": {
+      "kind": "curve",
+      "ariaLabel": "Binary entropy versus probability, peaking at one half, derived from Shannon formula.",
+      "xMax": 1,
+      "xLabel": "p (derived)",
+      "yFormat": "index",
+      "series": [
+       {
+        "label": "H(p) bits",
+        "tone": "accent",
+        "points": [
+         [
+          0.01,
+          0.08
+         ],
+         [
+          0.25,
+          0.81
+         ],
+         [
+          0.5,
+          1
+         ],
+         [
+          0.75,
+          0.81
+         ],
+         [
+          0.99,
+          0.08
+         ]
+        ]
+       }
+      ]
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "shannon-1948",
+       "locator": "entropy definition"
+      }
+     ]
+    },
+    {
+     "id": "formula",
+     "title": "The formula",
+     "text": "H equals minus the sum of p log2 p over outcomes. Rare outcomes surprise more; frequent ones, less.",
+     "visual": {
+      "kind": "bars",
+      "ariaLabel": "Surprise in bits: probability one half gives 1, one quarter gives 2, one eighth gives 3.",
+      "valueFormat": "index",
+      "bars": [
+       {
+        "tone": "teal",
+        "label": "p = 1/2",
+        "value": 1
+       },
+       {
+        "tone": "accent",
+        "label": "p = 1/4",
+        "value": 2
+       },
+       {
+        "tone": "amber",
+        "label": "p = 1/8",
+        "value": 3
+       }
+      ],
+      "note": "Bits, derived: -log2 p."
+     },
+     "synthesis": {
+      "justification": "Arithmetic from Shannon formula."
+     }
+    },
+    {
+     "id": "floor",
+     "title": "No lossless code beats entropy",
+     "text": "On average, lossless coding cannot use fewer bits per symbol than entropy. Compression exploits predictability only.",
+     "visual": {
+      "kind": "argument",
+      "ariaLabel": "Source coding floor: average code length is bounded below by entropy.",
+      "premises": [
+       {
+        "label": "Predictability is finite"
+       },
+       {
+        "label": "Codes must stay decodable"
+       }
+      ],
+      "conclusion": {
+       "label": "Entropy is the floor"
+      }
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "shannon-1948",
+       "locator": "source coding theorem"
+      }
+     ]
+    },
+    {
+     "id": "huffman",
+     "title": "Huffman: short codes, likely symbols",
+     "text": "Huffman coding gives probable symbols shorter codewords and is optimal among prefix codes for known probabilities.",
+     "visual": {
+      "kind": "bars",
+      "ariaLabel": "Hypothetical codeword lengths: likely symbol 1 bit, unlikely 4 bits.",
+      "valueFormat": "index",
+      "bars": [
+       {
+        "tone": "teal",
+        "label": "Likely",
+        "value": 1
+       },
+       {
+        "tone": "accent",
+        "label": "Medium",
+        "value": 2
+       },
+       {
+        "tone": "amber",
+        "label": "Unlikely",
+        "value": 4
+       }
+      ],
+      "note": "Hypothetical example lengths."
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "huffman-code-eom",
+       "locator": "optimality of Huffman code"
+      }
+     ]
+    },
+    {
+     "id": "prefix",
+     "title": "Prefix codes decode unambiguously",
+     "text": "No codeword is a prefix of another, so concatenated codewords parse one way only. Decodability constrains cleverness.",
+     "visual": {
+      "kind": "argument",
+      "ariaLabel": "Prefix property: no codeword prefixes another, so parsing is unique.",
+      "premises": [
+       {
+        "label": "Boundaries recoverable"
+       },
+       {
+        "label": "No ambiguity allowed"
+       }
+      ],
+      "conclusion": {
+       "label": "Unique decoding"
+      }
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "huffman-code-eom",
+       "locator": "prefix code definition"
+      }
+     ]
+    },
+    {
+     "id": "random",
+     "title": "Random data will not shrink",
+     "text": "Truly random data has maximal entropy. Any scheme shrinking some strings must expand others; counting forbids free lunch.",
+     "visual": {
+      "kind": "argument",
+      "ariaLabel": "Counting argument: fewer short strings than long ones, so universal shrinkage is impossible.",
+      "premises": [
+       {
+        "label": "Short strings are scarce"
+       },
+       {
+        "label": "All inputs need codes"
+       }
+      ],
+      "conclusion": {
+       "label": "Some data expands"
+      }
+     },
+     "synthesis": {
+      "justification": "Counting argument over finite strings; derived, no source states this quiz form directly."
+     }
+    },
+    {
+     "id": "lossy",
+     "title": "Lossy is a different bargain",
+     "text": "Photos and audio discard detail permanently to shrink far below lossless floors. The floor applies only when exact recovery matters.",
+     "visual": {
+      "kind": "stack",
+      "ariaLabel": "Schematic file: kept detail versus discarded detail in lossy coding.",
+      "valueFormat": "index",
+      "bars": [
+       {
+        "label": "Original",
+        "segments": [
+         {
+          "label": "Kept",
+          "value": 3,
+          "tone": "teal"
+         },
+         {
+          "label": "Discarded",
+          "value": 7,
+          "tone": "dim"
+         }
+        ]
+       }
+      ],
+      "note": "Schematic split, not data."
+     },
+     "synthesis": {
+      "justification": "Lossy versus lossless scope: the entropy floor binds exact recovery only; framing is original."
+     }
+    },
+    {
+     "id": "limits",
+     "title": "Honest limits",
+     "text": "Entropy depends on the probability model. Wrong model, wrong floor estimate; real compressors also pay model overhead.",
+     "visual": {
+      "kind": "argument",
+      "ariaLabel": "Limits: entropy is model-relative and practical coders pay overhead.",
+      "premises": [
+       {
+        "label": "Model may mismatch data"
+       },
+       {
+        "label": "Overhead costs bits"
+       }
+      ],
+      "conclusion": {
+       "label": "Floor is idealized"
+      }
+     },
+     "synthesis": {
+      "justification": "Entropy is defined relative to a probability model; practical overhead framing is original."
+     }
+    }
+   ],
+   "quiz": [
+    {
+     "id": "q1",
+     "question": "Binary entropy peaks when outcomes are…",
+     "options": [
+      "Equally likely",
+      "Certain to occur",
+      "Impossible to occur",
+      "Rare but possible"
+     ],
+     "correct": 0,
+     "explanation": "Maximum uncertainty at p = 0.5.",
+     "sourceRefs": [
+      {
+       "sourceId": "shannon-1948",
+       "locator": "entropy"
+      }
+     ]
+    },
+    {
+     "id": "q2",
+     "question": "Surprise of p = 1/8 is…",
+     "options": [
+      "3 bits",
+      "1 bit",
+      "2 bits",
+      "8 bits"
+     ],
+     "correct": 0,
+     "explanation": "-log2(1/8) = 3.",
+     "synthesis": {
+      "justification": "Arithmetic from -log2 p; no source states this exact quiz form."
+     }
+    },
+    {
+     "id": "q3",
+     "question": "Lossless average length cannot go below…",
+     "options": [
+      "Zero",
+      "File size",
+      "Entropy",
+      "One byte"
+     ],
+     "correct": 2,
+     "explanation": "Shannon floor.",
+     "sourceRefs": [
+      {
+       "sourceId": "shannon-1948",
+       "locator": "source coding"
+      }
+     ]
+    },
+    {
+     "id": "q4",
+     "question": "Huffman coding is optimal among…",
+     "options": [
+      "Prefix codes for known probabilities",
+      "Lossy codes of every description",
+      "Encryption schemes with secret keys",
+      "Checksum codes for error detection"
+     ],
+     "correct": 0,
+     "explanation": "Minimum average prefix length.",
+     "sourceRefs": [
+      {
+       "sourceId": "huffman-code-eom",
+       "locator": "optimality"
+      }
+     ]
+    },
+    {
+     "id": "q5",
+     "question": "Truly random data compresses…",
+     "options": [
+      "To nothing at all, reliably",
+      "By half, whatever the input data",
+      "Not reliably; some expands",
+      "Losslessly down to a single bit"
+     ],
+     "correct": 2,
+     "explanation": "Counting forbids universal shrinkage.",
+     "synthesis": {
+      "justification": "Counting argument; derived, no source states this exact form."
+     }
+    }
+   ],
+   "coverage": [
+    {
+     "claim": "Entropy measures uncertainty",
+     "cardId": "uncertainty",
+     "quizItemIds": [
+      "q1"
+     ]
+    },
+    {
+     "claim": "The formula",
+     "cardId": "formula",
+     "quizItemIds": [
+      "q2"
+     ]
+    },
+    {
+     "claim": "No lossless code beats entropy",
+     "cardId": "floor",
+     "quizItemIds": [
+      "q3"
+     ]
+    },
+    {
+     "claim": "Huffman: short codes, likely symbols",
+     "cardId": "huffman",
+     "quizItemIds": [
+      "q4"
+     ]
+    },
+    {
+     "claim": "Prefix codes decode unambiguously",
+     "cardId": "prefix",
+     "quizItemIds": [],
+     "notAssessedReason": "Orientation claim; not directly assessed."
+    },
+    {
+     "claim": "Random data will not shrink",
+     "cardId": "random",
+     "quizItemIds": [
+      "q5"
+     ]
+    },
+    {
+     "claim": "Lossy is a different bargain",
+     "cardId": "lossy",
+     "quizItemIds": [],
+     "notAssessedReason": "Orientation claim; not directly assessed."
+    },
+    {
+     "claim": "Honest limits",
+     "cardId": "limits",
+     "quizItemIds": [],
+     "notAssessedReason": "Limits claim; not directly assessed."
+    }
+   ]
+  },
+  {
+   "id": "error-correction",
+   "title": "Redundancy that repairs: error correction",
+   "trackId": "internet-computing",
+   "topic": "Internet & Computing",
+   "summary": "Check bits locate and fix errors; Shannon showed exact bits over noisy media is a theorem. A two-minute map of the mechanism, not a substitute for the RFCs and papers.",
+   "sources": [
+    {
+     "title": "Error Detecting and Error Correcting Codes (Hamming, 1950)",
+     "url": "https://archive.org/stream/bstj29-2-147/bstj29-2-147_djvu.txt",
+     "kind": "paper"
+    },
+    {
+     "title": "A Mathematical Theory of Communication (Shannon, 1948)",
+     "url": "https://doi.org/10.1002/j.1538-7305.1948.tb01338.x",
+     "kind": "paper"
+    }
+   ],
+   "cards": [
+    {
+     "id": "parity",
+     "title": "Parity detects, cannot locate",
+     "text": "One parity bit flags a single-bit error by breaking evenness. It says something flipped, never which bit.",
+     "visual": {
+      "kind": "bars",
+      "ariaLabel": "Parity: even count passes, odd count after one flip fails.",
+      "valueFormat": "index",
+      "bars": [
+       {
+        "tone": "teal",
+        "label": "Even: pass",
+        "value": 1
+       },
+       {
+        "tone": "red",
+        "label": "Odd: fail",
+        "value": 0
+       }
+      ],
+      "note": "Schematic: 1 = pass, 0 = fail."
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "hamming-1950",
+       "locator": "single error detecting codes"
+      }
+     ]
+    },
+    {
+     "id": "hamming74",
+     "title": "Hamming (7,4): 4 + 3",
+     "text": "Four data bits plus three check bits make seven. The code corrects any single-bit error in the block.",
+     "visual": {
+      "kind": "stack",
+      "ariaLabel": "Hamming codeword: 4 data bits and 3 check bits.",
+      "valueFormat": "index",
+      "bars": [
+       {
+        "label": "Codeword",
+        "segments": [
+         {
+          "label": "Data",
+          "value": 4,
+          "tone": "teal"
+         },
+         {
+          "label": "Check",
+          "value": 3,
+          "tone": "amber"
+         }
+        ]
+       }
+      ],
+      "note": "Bits, Hamming 1950."
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "hamming-1950",
+       "locator": "single error correcting codes"
+      }
+     ]
+    },
+    {
+     "id": "syndrome",
+     "title": "Failing checks name the position",
+     "text": "Which checks fail, read as a binary number, identifies the erroneous position. Diagnosis is built into the redundancy.",
+     "visual": {
+      "kind": "argument",
+      "ariaLabel": "Syndrome: pattern of failing checks encodes the error position.",
+      "premises": [
+       {
+        "label": "Checks overlap by design"
+       },
+       {
+        "label": "Failure pattern is an address"
+       }
+      ],
+      "conclusion": {
+       "label": "Flip that bit back"
+      }
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "hamming-1950",
+       "locator": "check positions construction"
+      }
+     ]
+    },
+    {
+     "id": "distance",
+     "title": "Distance buys correction",
+     "text": "Valid codewords kept far apart leave room to recognize corrupted words. Correction power is geometry in bit space.",
+     "visual": {
+      "kind": "bars",
+      "ariaLabel": "Schematic Hamming distance needed: detect 1 error needs distance 2, correct 1 needs 3.",
+      "valueFormat": "index",
+      "bars": [
+       {
+        "tone": "accent",
+        "label": "Detect 1",
+        "value": 2
+       },
+       {
+        "tone": "teal",
+        "label": "Correct 1",
+        "value": 3
+       }
+      ],
+      "note": "Minimum distance, derived."
+     },
+     "synthesis": {
+      "justification": "Hamming distance arithmetic on the stated code; derived here rather than quoted from a source."
+     }
+    },
+    {
+     "id": "rate",
+     "title": "Redundancy costs capacity",
+     "text": "Check bits lower effective rate: seven transmitted bits carry four data bits here. Reliability is bought with bandwidth.",
+     "visual": {
+      "kind": "bars",
+      "ariaLabel": "Rate of Hamming code: 4 data of 7 transmitted, about 57 percent.",
+      "valueFormat": "index",
+      "bars": [
+       {
+        "tone": "teal",
+        "label": "Data share",
+        "value": 57
+       },
+       {
+        "tone": "amber",
+        "label": "Check share",
+        "value": 43
+       }
+      ],
+      "note": "Percent, derived 4/7."
+     },
+     "synthesis": {
+      "justification": "Rate arithmetic 4/7 from Hamming figures; derived, not stated in source."
+     }
+    },
+    {
+     "id": "scaling",
+     "title": "Bigger blocks, cheaper checks",
+     "text": "Longer Hamming blocks need proportionally fewer check bits. One extra check roughly doubles correctable block length.",
+     "visual": {
+      "kind": "bars",
+      "ariaLabel": "Check bits for data blocks: 4 data needs 3, 11 needs 4, 26 needs 5.",
+      "valueFormat": "index",
+      "bars": [
+       {
+        "tone": "amber",
+        "label": "4 data",
+        "value": 3
+       },
+       {
+        "tone": "accent",
+        "label": "11 data",
+        "value": 4
+       },
+       {
+        "tone": "teal",
+        "label": "26 data",
+        "value": 5
+       }
+      ],
+      "note": "Check bits, Hamming table."
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "hamming-1950",
+       "locator": "Table I parameters"
+      }
+     ]
+    },
+    {
+     "id": "capacity",
+     "title": "Shannon: reliable below capacity",
+     "text": "Below channel capacity, suitable coding makes error probability arbitrarily small despite noise. Exactness is achievable, not lucky.",
+     "visual": {
+      "kind": "argument",
+      "ariaLabel": "Channel coding: below capacity, coding drives error toward zero.",
+      "premises": [
+       {
+        "label": "Noise present"
+       },
+       {
+        "label": "Rate below capacity"
+       }
+      ],
+      "conclusion": {
+       "label": "Reliability achievable"
+      }
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "shannon-1948",
+       "locator": "noisy channel theorem"
+      }
+     ]
+    },
+    {
+     "id": "limits",
+     "title": "Honest limits",
+     "text": "Codes correct only the errors they were designed for. Burst damage, synchronization loss, and adversarial flips need other defenses.",
+     "visual": {
+      "kind": "argument",
+      "ariaLabel": "Limits: designed error patterns only; bursts and attacks differ.",
+      "premises": [
+       {
+        "label": "Assumed error model"
+       },
+       {
+        "label": "Reality may violate it"
+       }
+      ],
+      "conclusion": {
+       "label": "Match code to channel"
+      }
+     },
+     "synthesis": {
+      "justification": "Codes guarantee only their designed error model; scope framing is original."
+     }
+    }
+   ],
+   "quiz": [
+    {
+     "id": "q1",
+     "question": "One parity bit can…",
+     "options": [
+      "Correct any single-bit error",
+      "Detect a single-bit error",
+      "Locate the erroneous bit exactly",
+      "Encrypt the data against reading"
+     ],
+     "correct": 1,
+     "explanation": "Detection without location.",
+     "sourceRefs": [
+      {
+       "sourceId": "hamming-1950",
+       "locator": "detecting codes"
+      }
+     ]
+    },
+    {
+     "id": "q2",
+     "question": "Hamming (7,4) carries data bits…",
+     "options": [
+      "7",
+      "3",
+      "11",
+      "4"
+     ],
+     "correct": 3,
+     "explanation": "Four data, three check.",
+     "sourceRefs": [
+      {
+       "sourceId": "hamming-1950",
+       "locator": "correcting codes"
+      }
+     ]
+    },
+    {
+     "id": "q3",
+     "question": "The syndrome identifies…",
+     "options": [
+      "The sender of the message",
+      "The error position in the word",
+      "The file size in bytes sent",
+      "The checksum key for the block"
+     ],
+     "correct": 1,
+     "explanation": "Failing checks encode position.",
+     "sourceRefs": [
+      {
+       "sourceId": "hamming-1950",
+       "locator": "construction"
+      }
+     ]
+    },
+    {
+     "id": "q4",
+     "question": "Rate of (7,4) code is about…",
+     "options": [
+      "100%",
+      "25%",
+      "57%",
+      "7%"
+     ],
+     "correct": 2,
+     "explanation": "4/7 ≈ 57%.",
+     "synthesis": {
+      "justification": "Arithmetic from -log2 p; no source states this exact quiz form."
+     }
+    },
+    {
+     "id": "q5",
+     "question": "Below channel capacity, Shannon says reliability…",
+     "options": [
+      "Is impossible over noisy channels",
+      "Needs no redundancy in transmission",
+      "Requires silence on the channel",
+      "Can approach certainty with coding"
+     ],
+     "correct": 3,
+     "explanation": "Noisy-channel theorem.",
+     "sourceRefs": [
+      {
+       "sourceId": "shannon-1948",
+       "locator": "channel theorem"
+      }
+     ]
+    }
+   ],
+   "coverage": [
+    {
+     "claim": "Parity detects, cannot locate",
+     "cardId": "parity",
+     "quizItemIds": [
+      "q1"
+     ]
+    },
+    {
+     "claim": "Hamming (7,4): 4 + 3",
+     "cardId": "hamming74",
+     "quizItemIds": [
+      "q2"
+     ]
+    },
+    {
+     "claim": "Failing checks name the position",
+     "cardId": "syndrome",
+     "quizItemIds": [
+      "q3"
+     ]
+    },
+    {
+     "claim": "Distance buys correction",
+     "cardId": "distance",
+     "quizItemIds": [],
+     "notAssessedReason": "Orientation claim; not directly assessed."
+    },
+    {
+     "claim": "Redundancy costs capacity",
+     "cardId": "rate",
+     "quizItemIds": [
+      "q4"
+     ]
+    },
+    {
+     "claim": "Bigger blocks, cheaper checks",
+     "cardId": "scaling",
+     "quizItemIds": [],
+     "notAssessedReason": "Orientation claim; not directly assessed."
+    },
+    {
+     "claim": "Shannon: reliable below capacity",
+     "cardId": "capacity",
+     "quizItemIds": [
+      "q5"
+     ]
+    },
+    {
+     "claim": "Honest limits",
+     "cardId": "limits",
+     "quizItemIds": [],
+     "notAssessedReason": "Limits claim; not directly assessed."
+    }
+   ]
+  },
+  {
+   "id": "packet-switching-end-to-end",
+   "title": "Packets and the end-to-end bet",
+   "trackId": "internet-computing",
+   "topic": "Internet & Computing",
+   "summary": "Split messages into packets, keep the core simple, put correctness at the ends. A two-minute map of the mechanism, not a substitute for the RFCs and papers.",
+   "sources": [
+    {
+     "title": "A Protocol for Packet Network Intercommunication (Cerf & Kahn, 1974)",
+     "url": "https://doi.org/10.1109/TCOM.1974.1092259",
+     "kind": "paper"
+    },
+    {
+     "title": "End-To-End Arguments in System Design (Saltzer, Reed & Clark, 1984)",
+     "url": "https://web.mit.edu/saltzer/www/publications/endtoend/endtoend.txt",
+     "kind": "paper"
+    }
+   ],
+   "cards": [
+    {
+     "id": "packets",
+     "title": "Messages travel as packets",
+     "text": "Data splits into packets, forwarded node to node, rejoined at the destination. No dedicated circuit is reserved.",
+     "visual": {
+      "kind": "stack",
+      "ariaLabel": "Message split into packets for separate forwarding, schematic.",
+      "valueFormat": "index",
+      "bars": [
+       {
+        "label": "Message",
+        "segments": [
+         {
+          "label": "Packet 1",
+          "value": 1,
+          "tone": "teal"
+         },
+         {
+          "label": "Packet 2",
+          "value": 1,
+          "tone": "accent"
+         },
+         {
+          "label": "Packet 3",
+          "value": 1,
+          "tone": "amber"
+         }
+        ]
+       }
+      ],
+      "note": "Schematic packets, equal widths."
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "cerf-kahn-1974",
+       "locator": "packet switching networks"
+      }
+     ]
+    },
+    {
+     "id": "store-forward",
+     "title": "Store, forward, reroute",
+     "text": "Each node stores a packet then forwards it onward. Packets can route around failures instead of dying with one path.",
+     "visual": {
+      "kind": "argument",
+      "ariaLabel": "Store-and-forward: intermediate nodes relay packets and can choose alternate paths.",
+      "premises": [
+       {
+        "label": "Nodes relay packets"
+       },
+       {
+        "label": "Paths can change"
+       }
+      ],
+      "conclusion": {
+       "label": "Failure need not be fatal"
+      }
+     },
+     "synthesis": {
+      "justification": "Packet switching mechanics summarized from the store-and-forward model used in this lesson."
+     }
+    },
+    {
+     "id": "gateways",
+     "title": "Gateways join unlike networks",
+     "text": "Cerf and Kahn joined different packet networks through gateways under one common internetwork protocol.",
+     "visual": {
+      "kind": "argument",
+      "ariaLabel": "Internetworking: gateways interconnect dissimilar networks via a common protocol.",
+      "premises": [
+       {
+        "label": "Networks differ internally"
+       },
+       {
+        "label": "Common protocol above them"
+       }
+      ],
+      "conclusion": {
+       "label": "One internetwork"
+      }
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "cerf-kahn-1974",
+       "locator": "abstract; gateway role"
+      }
+     ]
+    },
+    {
+     "id": "best-effort",
+     "title": "The core promises little",
+     "text": "The network offers best-effort delivery: packets may be lost, duplicated, or reordered. Endpoints must cope.",
+     "visual": {
+      "kind": "bars",
+      "ariaLabel": "Schematic core guarantees: delivery, order, uniqueness all unpromised.",
+      "valueFormat": "index",
+      "bars": [
+       {
+        "tone": "red",
+        "label": "Delivery",
+        "value": 0
+       },
+       {
+        "tone": "red",
+        "label": "Order",
+        "value": 0
+       },
+       {
+        "tone": "red",
+        "label": "Uniqueness",
+        "value": 0
+       }
+      ],
+      "note": "Schematic: 0 = not promised."
+     },
+     "synthesis": {
+      "justification": "Best-effort service model as defined for this lesson; no single locator states this exact form."
+     }
+    },
+    {
+     "id": "end-to-end",
+     "title": "Correctness lives at the ends",
+     "text": "A function is completely correct only with endpoint knowledge. The file-transfer example: only ends can verify the file.",
+     "visual": {
+      "kind": "argument",
+      "ariaLabel": "End-to-end argument: complete correctness needs endpoint knowledge and participation.",
+      "premises": [
+       {
+        "label": "Ends know the goal"
+       },
+       {
+        "label": "Core cannot verify it"
+       }
+      ],
+      "conclusion": {
+       "label": "Implement at ends"
+      }
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "saltzer-reed-clark-1984",
+       "locator": "end-to-end argument"
+      }
+     ]
+    },
+    {
+     "id": "performance",
+     "title": "Core help is for performance",
+     "text": "Low-level reliability can still help as a performance enhancement, never as a substitute for end-to-end checks.",
+     "visual": {
+      "kind": "argument",
+      "ariaLabel": "In-network functions justified as performance enhancements, not correctness substitutes.",
+      "premises": [
+       {
+        "label": "Core retry may help speed"
+       },
+       {
+        "label": "Ends still verify"
+       }
+      ],
+      "conclusion": {
+       "label": "Enhancement, not replacement"
+      }
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "saltzer-reed-clark-1984",
+       "locator": "performance justification"
+      }
+     ]
+    },
+    {
+     "id": "encapsulation",
+     "title": "Encapsulation nests headers",
+     "text": "Application data rides inside transport, inside IP, inside a link frame. Each layer reads only its own header.",
+     "visual": {
+      "kind": "stack",
+      "ariaLabel": "Encapsulation layers around application data, schematic.",
+      "valueFormat": "index",
+      "bars": [
+       {
+        "label": "Packet",
+        "segments": [
+         {
+          "label": "Link",
+          "value": 1,
+          "tone": "dim"
+         },
+         {
+          "label": "IP",
+          "value": 1,
+          "tone": "amber"
+         },
+         {
+          "label": "Transport",
+          "value": 1,
+          "tone": "accent"
+         },
+         {
+          "label": "Data",
+          "value": 3,
+          "tone": "teal"
+         }
+        ]
+       }
+      ],
+      "note": "Schematic layer shares."
+     },
+     "synthesis": {
+      "justification": "Layered encapsulation model summarized here; the layering picture is the lesson framing."
+     }
+    },
+    {
+     "id": "limits",
+     "title": "Honest limits",
+     "text": "A simple core pushes complexity to every endpoint, including weak devices. The bet trades core simplicity for edge burden.",
+     "visual": {
+      "kind": "argument",
+      "ariaLabel": "Limits: end-to-end burden falls on all endpoints, however weak.",
+      "premises": [
+       {
+        "label": "Core stays simple"
+       },
+       {
+        "label": "Edges carry complexity"
+       }
+      ],
+      "conclusion": {
+       "label": "Tradeoff, not free lunch"
+      }
+     },
+     "synthesis": {
+      "justification": "Architectural tradeoff between in-network help and end-to-end correctness; framing is original."
+     }
+    }
+   ],
+   "quiz": [
+    {
+     "id": "q1",
+     "question": "Packet switching reserves…",
+     "options": [
+      "A dedicated circuit end to end",
+      "No circuit; packets forward independently",
+      "One reserved frequency channel",
+      "The whole network for the call"
+     ],
+     "correct": 1,
+     "explanation": "Store-and-forward packets.",
+     "sourceRefs": [
+      {
+       "sourceId": "cerf-kahn-1974",
+       "locator": "packet networks"
+      }
+     ]
+    },
+    {
+     "id": "q2",
+     "question": "Gateways exist to…",
+     "options": [
+      "Encrypt everything passing through",
+      "Join unlike networks together",
+      "Replace the endpoints' functions",
+      "Assign names to hosts and services"
+     ],
+     "correct": 1,
+     "explanation": "Internetworking dissimilar networks.",
+     "sourceRefs": [
+      {
+       "sourceId": "cerf-kahn-1974",
+       "locator": "gateway"
+      }
+     ]
+    },
+    {
+     "id": "q3",
+     "question": "Best-effort means packets may be…",
+     "options": [
+      "Guaranteed ordered and delivered",
+      "Delivered instantly on arrival",
+      "Lost, duplicated, or reordered",
+      "Encrypted against eavesdroppers"
+     ],
+     "correct": 2,
+     "explanation": "Endpoints cope with all three.",
+     "synthesis": {
+      "justification": "Best-effort definition as used in this lesson, covering loss, duplication, and reordering."
+     }
+    },
+    {
+     "id": "q4",
+     "question": "End-to-end argument places complete correctness…",
+     "options": [
+      "In the routers along the path",
+      "At the communicating endpoints",
+      "In the cables between networks",
+      "Nowhere in the system at all"
+     ],
+     "correct": 1,
+     "explanation": "Only ends know the goal.",
+     "sourceRefs": [
+      {
+       "sourceId": "saltzer-reed-clark-1984",
+       "locator": "argument"
+      }
+     ]
+    },
+    {
+     "id": "q5",
+     "question": "In-network reliability is justified as…",
+     "options": [
+      "A substitute for end correctness",
+      "A security mechanism for traffic",
+      "A naming service for endpoints",
+      "A performance enhancement only"
+     ],
+     "correct": 3,
+     "explanation": "Helpful, never sufficient.",
+     "sourceRefs": [
+      {
+       "sourceId": "saltzer-reed-clark-1984",
+       "locator": "performance"
+      }
+     ]
+    }
+   ],
+   "coverage": [
+    {
+     "claim": "Messages travel as packets",
+     "cardId": "packets",
+     "quizItemIds": [
+      "q1"
+     ]
+    },
+    {
+     "claim": "Store, forward, reroute",
+     "cardId": "store-forward",
+     "quizItemIds": [],
+     "notAssessedReason": "Orientation claim; not directly assessed."
+    },
+    {
+     "claim": "Gateways join unlike networks",
+     "cardId": "gateways",
+     "quizItemIds": [
+      "q2"
+     ]
+    },
+    {
+     "claim": "The core promises little",
+     "cardId": "best-effort",
+     "quizItemIds": [
+      "q3"
+     ]
+    },
+    {
+     "claim": "Correctness lives at the ends",
+     "cardId": "end-to-end",
+     "quizItemIds": [
+      "q4"
+     ]
+    },
+    {
+     "claim": "Core help is for performance",
+     "cardId": "performance",
+     "quizItemIds": [
+      "q5"
+     ]
+    },
+    {
+     "claim": "Encapsulation nests headers",
+     "cardId": "encapsulation",
+     "quizItemIds": [],
+     "notAssessedReason": "Orientation claim; not directly assessed."
+    },
+    {
+     "claim": "Honest limits",
+     "cardId": "limits",
+     "quizItemIds": [],
+     "notAssessedReason": "Limits claim; not directly assessed."
+    }
+   ]
+  },
+  {
+   "id": "ip-addressing-and-routing",
+   "title": "Addresses, prefixes, and routing between networks",
+   "trackId": "internet-computing",
+   "topic": "Internet & Computing",
+   "summary": "IP addresses name interfaces, prefixes aggregate destinations, BGP routes by policy between networks. A two-minute map of the mechanism, not a substitute for the RFCs and papers.",
+   "sources": [
+    {
+     "title": "Internet Protocol, Version 6 (IPv6) Specification (RFC 8200)",
+     "url": "https://datatracker.ietf.org/doc/html/rfc8200",
+     "kind": "official-doc"
+    },
+    {
+     "title": "A Border Gateway Protocol 4 (BGP-4) (RFC 4271)",
+     "url": "https://datatracker.ietf.org/doc/html/rfc4271",
+     "kind": "official-doc"
+    }
+   ],
+   "cards": [
+    {
+     "id": "interface",
+     "title": "Addresses name interfaces",
+     "text": "An IP address identifies an interface, not a person or machine. Routers forward packets not addressed to themselves.",
+     "visual": {
+      "kind": "argument",
+      "ariaLabel": "Addressing: packets target interfaces; routers forward what is not theirs.",
+      "premises": [
+       {
+        "label": "Destination is an interface"
+       },
+       {
+        "label": "Routers relay onward"
+       }
+      ],
+      "conclusion": {
+       "label": "Forward toward destination"
+      }
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "rfc8200-ipv6",
+       "locator": "§2 terminology"
+      }
+     ]
+    },
+    {
+     "id": "128-bits",
+     "title": "IPv6: 32 bits became 128",
+     "text": "IPv6 expanded addresses from 32 to 128 bits, allowing more hierarchy and vastly more addressable nodes.",
+     "visual": {
+      "kind": "bars",
+      "ariaLabel": "Address length in bits: IPv4 32 versus IPv6 128.",
+      "valueFormat": "index",
+      "bars": [
+       {
+        "tone": "dim",
+        "label": "IPv4",
+        "value": 32
+       },
+       {
+        "tone": "accent",
+        "label": "IPv6",
+        "value": 128
+       }
+      ],
+      "note": "Bits; counts grow as 2^bits."
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "rfc8200-ipv6",
+       "locator": "§1 address expansion"
+      }
+     ]
+    },
+    {
+     "id": "prefix",
+     "title": "Prefixes aggregate destinations",
+     "text": "Routes advertise prefixes covering many addresses at once. Aggregation keeps routing tables smaller than destination count.",
+     "visual": {
+      "kind": "stack",
+      "ariaLabel": "Prefix hierarchy: network, subnet, interface, schematic.",
+      "valueFormat": "index",
+      "bars": [
+       {
+        "label": "Address",
+        "segments": [
+         {
+          "label": "Prefix",
+          "value": 2,
+          "tone": "accent"
+         },
+         {
+          "label": "Subnet",
+          "value": 1,
+          "tone": "amber"
+         },
+         {
+          "label": "Interface",
+          "value": 1,
+          "tone": "teal"
+         }
+        ]
+       }
+      ],
+      "note": "Schematic field widths."
+     },
+     "synthesis": {
+      "justification": "CIDR prefix aggregation mechanics, summarized here rather than quoted from a single source."
+     }
+    },
+    {
+     "id": "longest-match",
+     "title": "Longest match wins",
+     "text": "When prefixes overlap, the most specific matching prefix decides forwarding. Specificity beats generality in route lookup.",
+     "visual": {
+      "kind": "bars",
+      "ariaLabel": "Schematic prefix specificity: shorter prefix less specific than longer.",
+      "valueFormat": "index",
+      "bars": [
+       {
+        "tone": "dim",
+        "label": "/16",
+        "value": 16
+       },
+       {
+        "tone": "accent",
+        "label": "/24",
+        "value": 24
+       },
+       {
+        "tone": "teal",
+        "label": "/32",
+        "value": 32
+       }
+      ],
+      "note": "Prefix length in bits."
+     },
+     "synthesis": {
+      "justification": "Longest-prefix-match rule for overlapping prefixes, stated here in the lesson's own words."
+     }
+    },
+    {
+     "id": "autonomous",
+     "title": "Networks are autonomous systems",
+     "text": "The Internet is networks of networks. Each autonomous system routes internally its own way and peers at borders.",
+     "visual": {
+      "kind": "argument",
+      "ariaLabel": "Autonomous systems: independent networks interconnect without central control.",
+      "premises": [
+       {
+        "label": "Each network self-governs"
+       },
+       {
+        "label": "Borders exchange routes"
+       }
+      ],
+      "conclusion": {
+       "label": "No central router"
+      }
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "rfc4271-bgp4",
+       "locator": "abstract; autonomous systems"
+      }
+     ]
+    },
+    {
+     "id": "bgp-path",
+     "title": "BGP carries the path",
+     "text": "BGP advertisements include the autonomous-system path traversed. Loops become visible and can be pruned.",
+     "visual": {
+      "kind": "stack",
+      "ariaLabel": "Advertised path through autonomous systems, schematic.",
+      "valueFormat": "index",
+      "bars": [
+       {
+        "label": "AS path",
+        "segments": [
+         {
+          "label": "AS A",
+          "value": 1,
+          "tone": "teal"
+         },
+         {
+          "label": "AS B",
+          "value": 1,
+          "tone": "accent"
+         },
+         {
+          "label": "AS C",
+          "value": 1,
+          "tone": "amber"
+         }
+        ]
+       }
+      ],
+      "note": "Schematic path segments."
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "rfc4271-bgp4",
+       "locator": "AS path attribute"
+      }
+     ]
+    },
+    {
+     "id": "policy",
+     "title": "Routing is policy, not just distance",
+     "text": "Between networks, business and policy preferences shape chosen paths. Shortest is only one input among many.",
+     "visual": {
+      "kind": "argument",
+      "ariaLabel": "Inter-domain routing: policy filters and ranks paths beyond hop count.",
+      "premises": [
+       {
+        "label": "Paths have costs and rules"
+       },
+       {
+        "label": "Operators set preferences"
+       }
+      ],
+      "conclusion": {
+       "label": "Policy chooses"
+      }
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "rfc4271-bgp4",
+       "locator": "policy-based routing"
+      }
+     ]
+    },
+    {
+     "id": "limits",
+     "title": "Honest limits",
+     "text": "BGP trusts advertisements from peers, so misconfiguration and hijacks propagate. The protocol assumes cooperative operators.",
+     "visual": {
+      "kind": "argument",
+      "ariaLabel": "Limits: BGP trust model lets bad announcements spread.",
+      "premises": [
+       {
+        "label": "Peers trusted by default"
+       },
+       {
+        "label": "Errors propagate globally"
+       }
+      ],
+      "conclusion": {
+       "label": "Trust is the weak point"
+      }
+     },
+     "synthesis": {
+      "justification": "BGP trust limitation: path advertisements are believed, not verified; framing is original."
+     }
+    }
+   ],
+   "quiz": [
+    {
+     "id": "q1",
+     "question": "An IP address identifies…",
+     "options": [
+      "A person using the network",
+      "An interface on a host",
+      "A website being visited",
+      "A cable between two devices"
+     ],
+     "correct": 1,
+     "explanation": "Interfaces, not people.",
+     "sourceRefs": [
+      {
+       "sourceId": "rfc8200-ipv6",
+       "locator": "terminology"
+      }
+     ]
+    },
+    {
+     "id": "q2",
+     "question": "IPv6 address length is…",
+     "options": [
+      "32 bits",
+      "64 bits",
+      "256 bits",
+      "128 bits"
+     ],
+     "correct": 3,
+     "explanation": "Expanded from 32 to 128.",
+     "sourceRefs": [
+      {
+       "sourceId": "rfc8200-ipv6",
+       "locator": "§1 address expansion"
+      }
+     ]
+    },
+    {
+     "id": "q3",
+     "question": "Prefix aggregation helps by…",
+     "options": [
+      "Encrypting routes between networks",
+      "Covering many destinations in one route",
+      "Removing routers from the topology",
+      "Naming hosts in a readable form"
+     ],
+     "correct": 1,
+     "explanation": "One announcement, many addresses.",
+     "synthesis": {
+      "justification": "Prefix aggregation definition; framing original, mechanism standard CIDR practice."
+     }
+    },
+    {
+     "id": "q4",
+     "question": "Overlapping prefixes resolve by…",
+     "options": [
+      "Longest match",
+      "Shortest match",
+      "Alphabetical",
+      "Random"
+     ],
+     "correct": 0,
+     "explanation": "Most specific wins.",
+     "synthesis": {
+      "justification": "Longest-prefix match rule applied to the overlapping prefixes in this question."
+     }
+    },
+    {
+     "id": "q5",
+     "question": "BGP path advertisements help prune…",
+     "options": [
+      "Encryption",
+      "Loops",
+      "Names",
+      "Packets"
+     ],
+     "correct": 1,
+     "explanation": "Visible AS path exposes loops.",
+     "sourceRefs": [
+      {
+       "sourceId": "rfc4271-bgp4",
+       "locator": "AS path"
+      }
+     ]
+    }
+   ],
+   "coverage": [
+    {
+     "claim": "Addresses name interfaces",
+     "cardId": "interface",
+     "quizItemIds": [
+      "q1"
+     ]
+    },
+    {
+     "claim": "IPv6: 32 bits became 128",
+     "cardId": "128-bits",
+     "quizItemIds": [
+      "q2"
+     ]
+    },
+    {
+     "claim": "Prefixes aggregate destinations",
+     "cardId": "prefix",
+     "quizItemIds": [
+      "q3"
+     ]
+    },
+    {
+     "claim": "Longest match wins",
+     "cardId": "longest-match",
+     "quizItemIds": [
+      "q4"
+     ]
+    },
+    {
+     "claim": "Networks are autonomous systems",
+     "cardId": "autonomous",
+     "quizItemIds": [],
+     "notAssessedReason": "Orientation claim; not directly assessed."
+    },
+    {
+     "claim": "BGP carries the path",
+     "cardId": "bgp-path",
+     "quizItemIds": [
+      "q5"
+     ]
+    },
+    {
+     "claim": "Routing is policy, not just distance",
+     "cardId": "policy",
+     "quizItemIds": [],
+     "notAssessedReason": "Orientation claim; not directly assessed."
+    },
+    {
+     "claim": "Honest limits",
+     "cardId": "limits",
+     "quizItemIds": [],
+     "notAssessedReason": "Limits claim; not directly assessed."
+    }
+   ]
+  },
+  {
+   "id": "tcp-reliability-and-congestion",
+   "title": "TCP: reliability and congestion as feedback",
+   "trackId": "internet-computing",
+   "topic": "Internet & Computing",
+   "summary": "Sequence numbers and acknowledgements repair loss; congestion windows probe capacity and back off. A two-minute map of the mechanism, not a substitute for the RFCs and papers.",
+   "sources": [
+    {
+     "title": "Transmission Control Protocol (TCP) (RFC 9293)",
+     "url": "https://datatracker.ietf.org/doc/html/rfc9293",
+     "kind": "official-doc"
+    },
+    {
+     "title": "TCP Congestion Control (RFC 5681)",
+     "url": "https://datatracker.ietf.org/doc/html/rfc5681",
+     "kind": "official-doc"
+    }
+   ],
+   "cards": [
+    {
+     "id": "sequence",
+     "title": "Sequence numbers order bytes",
+     "text": "TCP numbers every byte in the stream. Receivers reassemble order and notice gaps from numbering alone.",
+     "visual": {
+      "kind": "bars",
+      "ariaLabel": "Schematic byte positions in a stream: segments carry starting sequence numbers.",
+      "valueFormat": "index",
+      "bars": [
+       {
+        "tone": "teal",
+        "label": "Seg A",
+        "value": 1
+       },
+       {
+        "tone": "accent",
+        "label": "Seg B",
+        "value": 2
+       },
+       {
+        "tone": "amber",
+        "label": "Seg C",
+        "value": 3
+       }
+      ],
+      "note": "Schematic sequence order."
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "rfc9293-tcp",
+       "locator": "sequence numbers"
+      }
+     ]
+    },
+    {
+     "id": "ack",
+     "title": "Acknowledgements confirm receipt",
+     "text": "Receivers acknowledge bytes received. Senders keep unacknowledged data ready to send again.",
+     "visual": {
+      "kind": "argument",
+      "ariaLabel": "Acknowledgement: receiver confirms contiguous bytes, sender can release copies.",
+      "premises": [
+       {
+        "label": "Bytes arrive in order"
+       },
+       {
+        "label": "ACK names next expected"
+       }
+      ],
+      "conclusion": {
+       "label": "Sender advances"
+      }
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "rfc9293-tcp",
+       "locator": "acknowledgements"
+      }
+     ]
+    },
+    {
+     "id": "retransmit",
+     "title": "Timeouts trigger retransmission",
+     "text": "Missing acknowledgements suggest loss. After a timeout, the sender retransmits and the stream heals.",
+     "visual": {
+      "kind": "timeline",
+      "ariaLabel": "Loss and retransmission over schematic time.",
+      "xMax": 10,
+      "xLabel": "time",
+      "rows": [
+       {
+        "label": "Sender",
+        "spans": [
+         {
+          "from": 0,
+          "to": 2,
+          "tone": "teal",
+          "label": "send"
+         },
+         {
+          "from": 6,
+          "to": 8,
+          "tone": "amber",
+          "label": "resend"
+         }
+        ],
+        "outcome": "healed"
+       }
+      ],
+      "note": "Schematic timing."
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "rfc9293-tcp",
+       "locator": "retransmission timeout"
+      }
+     ]
+    },
+    {
+     "id": "window",
+     "title": "Windows bound data in flight",
+     "text": "A window limits unacknowledged bytes outstanding. It protects receivers and paces senders simultaneously.",
+     "visual": {
+      "kind": "bars",
+      "ariaLabel": "Hypothetical window: 4 segments allowed in flight before waiting.",
+      "valueFormat": "index",
+      "bars": [
+       {
+        "tone": "accent",
+        "label": "In flight",
+        "value": 4
+       },
+       {
+        "tone": "dim",
+        "label": "Waiting",
+        "value": 6
+       }
+      ],
+      "note": "Hypothetical segment counts."
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "rfc9293-tcp",
+       "locator": "window management"
+      }
+     ]
+    },
+    {
+     "id": "slow-start",
+     "title": "Slow start probes capacity",
+     "text": "Senders grow the congestion window quickly at first, probing unknown path capacity until loss signals the limit.",
+     "visual": {
+      "kind": "curve",
+      "ariaLabel": "Congestion window growth schematic, derived from RFC 5681 rules, not measured.",
+      "xMax": 8,
+      "xLabel": "round trips",
+      "yFormat": "index",
+      "series": [
+       {
+        "label": "Window",
+        "tone": "accent",
+        "points": [
+         [
+          0,
+          1
+         ],
+         [
+          1,
+          2
+         ],
+         [
+          2,
+          4
+         ],
+         [
+          3,
+          8
+         ],
+         [
+          4,
+          4
+         ],
+         [
+          6,
+          6
+         ],
+         [
+          8,
+          8
+         ]
+        ]
+       }
+      ]
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "rfc5681-congestion",
+       "locator": "slow start"
+      }
+     ]
+    },
+    {
+     "id": "backoff",
+     "title": "Loss means back off",
+     "text": "Loss signals congestion, so senders cut the window and grow cautiously. Shared capacity needs cooperative restraint.",
+     "visual": {
+      "kind": "bars",
+      "ariaLabel": "Hypothetical window before and after loss: halved on loss.",
+      "valueFormat": "index",
+      "bars": [
+       {
+        "tone": "teal",
+        "label": "Before",
+        "value": 8
+       },
+       {
+        "tone": "amber",
+        "label": "After",
+        "value": 4
+       }
+      ],
+      "note": "Hypothetical segments."
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "rfc5681-congestion",
+       "locator": "congestion avoidance; fast recovery"
+      }
+     ]
+    },
+    {
+     "id": "collapse",
+     "title": "Without feedback, collapse",
+     "text": "Unrestrained senders flood queues, causing loss and retransmission storms. Congestion control prevents collapse of useful throughput.",
+     "visual": {
+      "kind": "argument",
+      "ariaLabel": "Congestion collapse: overload creates retransmissions that worsen overload.",
+      "premises": [
+       {
+        "label": "Queues overflow"
+       },
+       {
+        "label": "Retries add load"
+       }
+      ],
+      "conclusion": {
+       "label": "Throughput collapses"
+      }
+     },
+     "synthesis": {
+      "justification": "Congestion collapse mechanism."
+     }
+    },
+    {
+     "id": "limits",
+     "title": "Honest limits",
+     "text": "TCP optimizes byte streams, not deadlines. Interactive media often prefers late data dropped over data delayed.",
+     "visual": {
+      "kind": "argument",
+      "ariaLabel": "Limits: reliable ordered delivery trades latency for completeness.",
+      "premises": [
+       {
+        "label": "Order enforced"
+       },
+       {
+        "label": "Late bytes block later ones"
+       }
+      ],
+      "conclusion": {
+       "label": "Wrong tool sometimes"
+      }
+     },
+     "synthesis": {
+      "justification": "Head-of-line tradeoff in ordered delivery, framed here as the lesson's scope limit."
+     }
+    }
+   ],
+   "quiz": [
+    {
+     "id": "q1",
+     "question": "TCP sequence numbers number…",
+     "options": [
+      "Packets only",
+      "Routers",
+      "Every byte",
+      "Files"
+     ],
+     "correct": 2,
+     "explanation": "Byte-stream numbering.",
+     "sourceRefs": [
+      {
+       "sourceId": "rfc9293-tcp",
+       "locator": "sequence"
+      }
+     ]
+    },
+    {
+     "id": "q2",
+     "question": "Missing ACKs eventually trigger…",
+     "options": [
+      "Encryption",
+      "Retransmission",
+      "Renaming",
+      "Shutdown always"
+     ],
+     "correct": 1,
+     "explanation": "Timeout and resend.",
+     "sourceRefs": [
+      {
+       "sourceId": "rfc9293-tcp",
+       "locator": "timeout"
+      }
+     ]
+    },
+    {
+     "id": "q3",
+     "question": "A window limits…",
+     "options": [
+      "Unacknowledged data in flight",
+      "Address size in the header",
+      "Key length for encryption",
+      "Hop count across routers"
+     ],
+     "correct": 0,
+     "explanation": "Outstanding bytes bounded.",
+     "sourceRefs": [
+      {
+       "sourceId": "rfc9293-tcp",
+       "locator": "window"
+      }
+     ]
+    },
+    {
+     "id": "q4",
+     "question": "Slow start exists to…",
+     "options": [
+      "Probe unknown path capacity",
+      "Waste spare network capacity",
+      "Avoid acknowledgments entirely",
+      "Encrypt the stream faster"
+     ],
+     "correct": 0,
+     "explanation": "Grow until signals limit.",
+     "sourceRefs": [
+      {
+       "sourceId": "rfc5681-congestion",
+       "locator": "slow start"
+      }
+     ]
+    },
+    {
+     "id": "q5",
+     "question": "On loss, congestion control…",
+     "options": [
+      "Doubles the window at once",
+      "Ignores the loss signal entirely",
+      "Closes the connection outright",
+      "Backs off the window size"
+     ],
+     "correct": 3,
+     "explanation": "Cut and grow cautiously.",
+     "sourceRefs": [
+      {
+       "sourceId": "rfc5681-congestion",
+       "locator": "fast recovery"
+      }
+     ]
+    }
+   ],
+   "coverage": [
+    {
+     "claim": "Sequence numbers order bytes",
+     "cardId": "sequence",
+     "quizItemIds": [
+      "q1"
+     ]
+    },
+    {
+     "claim": "Acknowledgements confirm receipt",
+     "cardId": "ack",
+     "quizItemIds": [],
+     "notAssessedReason": "Orientation claim; not directly assessed."
+    },
+    {
+     "claim": "Timeouts trigger retransmission",
+     "cardId": "retransmit",
+     "quizItemIds": [
+      "q2"
+     ]
+    },
+    {
+     "claim": "Windows bound data in flight",
+     "cardId": "window",
+     "quizItemIds": [
+      "q3"
+     ]
+    },
+    {
+     "claim": "Slow start probes capacity",
+     "cardId": "slow-start",
+     "quizItemIds": [
+      "q4"
+     ]
+    },
+    {
+     "claim": "Loss means back off",
+     "cardId": "backoff",
+     "quizItemIds": [
+      "q5"
+     ]
+    },
+    {
+     "claim": "Without feedback, collapse",
+     "cardId": "collapse",
+     "quizItemIds": [],
+     "notAssessedReason": "Orientation claim; not directly assessed."
+    },
+    {
+     "claim": "Honest limits",
+     "cardId": "limits",
+     "quizItemIds": [],
+     "notAssessedReason": "Limits claim; not directly assessed."
+    }
+   ]
+  },
+  {
+   "id": "public-key-cryptography",
+   "title": "Public keys: secrecy without a prior secret",
+   "trackId": "internet-computing",
+   "topic": "Internet & Computing",
+   "summary": "Split keys let strangers agree secrets and verify signatures; authenticity of keys remains separate. A two-minute map of the mechanism, not a substitute for the RFCs and papers.",
+   "sources": [
+    {
+     "title": "New Directions in Cryptography (Diffie & Hellman, 1976)",
+     "url": "https://staff.fnwi.uva.nl/c.schaffner/courses/crypto/2011/DiffieHellman76.pdf",
+     "kind": "paper"
+    },
+    {
+     "title": "A Method for Obtaining Digital Signatures and Public-Key Cryptosystems (Rivest, Shamir & Adleman, 1978)",
+     "url": "https://people.csail.mit.edu/rivest/Rsapaper.pdf",
+     "kind": "paper"
+    }
+   ],
+   "cards": [
+    {
+     "id": "distribution",
+     "title": "The key distribution problem",
+     "text": "Conventional cryptography needs a shared secret delivered securely first. Strangers online have no such channel.",
+     "visual": {
+      "kind": "argument",
+      "ariaLabel": "Key distribution: shared secrets need secure delivery before secure communication.",
+      "premises": [
+       {
+        "label": "Secret must arrive safely"
+       },
+       {
+        "label": "No safe channel exists"
+       }
+      ],
+      "conclusion": {
+       "label": "Chicken and egg"
+      }
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "diffie-hellman-1976",
+       "locator": "abstract; key distribution"
+      }
+     ]
+    },
+    {
+     "id": "split",
+     "title": "Split the key in two",
+     "text": "Public-key systems split enciphering and deciphering keys. Publishing one need not compromise the other.",
+     "visual": {
+      "kind": "stack",
+      "ariaLabel": "Key pair roles: public shared, private kept.",
+      "valueFormat": "index",
+      "bars": [
+       {
+        "label": "Key pair",
+        "segments": [
+         {
+          "label": "Public",
+          "value": 1,
+          "tone": "teal"
+         },
+         {
+          "label": "Private",
+          "value": 1,
+          "tone": "red"
+         }
+        ]
+       }
+      ],
+      "note": "Schematic parts, not sizes."
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "diffie-hellman-1976",
+       "locator": "public key cryptosystem"
+      }
+     ]
+    },
+    {
+     "id": "agreement",
+     "title": "Agreeing a secret in public",
+     "text": "Diffie–Hellman exchange lets two parties derive a shared secret from public messages neither secret travels.",
+     "visual": {
+      "kind": "argument",
+      "ariaLabel": "Key agreement: public exchange plus private values yield a shared secret.",
+      "premises": [
+       {
+        "label": "Public values exchanged"
+       },
+       {
+        "label": "Private values stay home"
+       }
+      ],
+      "conclusion": {
+       "label": "Shared secret derived"
+      }
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "diffie-hellman-1976",
+       "locator": "public key distribution"
+      }
+     ]
+    },
+    {
+     "id": "hardness",
+     "title": "Security rests on hardness",
+     "text": "Protection assumes reversing the mathematics is computationally infeasible. That is an assumption, not a proof.",
+     "visual": {
+      "kind": "argument",
+      "ariaLabel": "Hardness assumption: forward computation easy, reversal infeasible at chosen sizes.",
+      "premises": [
+       {
+        "label": "Easy forward"
+       },
+       {
+        "label": "Infeasible backward"
+       }
+      ],
+      "conclusion": {
+       "label": "Assumption, not proof"
+      }
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "diffie-hellman-1976",
+       "locator": "computational infeasibility"
+      }
+     ]
+    },
+    {
+     "id": "signatures",
+     "title": "Signatures anyone can check",
+     "text": "Private keys sign; public keys verify. A valid signature could only come from the private holder, if keys are authentic.",
+     "visual": {
+      "kind": "stack",
+      "ariaLabel": "Signature roles: private signs, public verifies.",
+      "valueFormat": "index",
+      "bars": [
+       {
+        "label": "Roles",
+        "segments": [
+         {
+          "label": "Sign",
+          "value": 1,
+          "tone": "red"
+         },
+         {
+          "label": "Verify",
+          "value": 1,
+          "tone": "teal"
+         }
+        ]
+       }
+      ],
+      "note": "Schematic roles."
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "diffie-hellman-1976",
+       "locator": "written signature equivalent"
+      },
+      {
+       "sourceId": "rivest-shamir-adleman-1978",
+       "locator": "abstract; §IV Signatures"
+      }
+     ]
+    },
+    {
+     "id": "authenticity",
+     "title": "Whose key is it?",
+     "text": "Encryption to a public key proves nothing about whose key it is. Key authenticity is a separate problem.",
+     "visual": {
+      "kind": "argument",
+      "ariaLabel": "Authenticity gap: a public key alone does not bind itself to an identity.",
+      "premises": [
+       {
+        "label": "Key received"
+       },
+       {
+        "label": "Owner unproven"
+       }
+      ],
+      "conclusion": {
+       "label": "Verify identity separately"
+      }
+     },
+     "synthesis": {
+      "justification": "Key authenticity distinction: a public key alone does not prove whose key it is."
+     }
+    },
+    {
+     "id": "mitm",
+     "title": "The intermediary attack",
+     "text": "Without authentication, an intermediary swaps keys with both sides and reads everything. Agreement alone is not enough.",
+     "visual": {
+      "kind": "argument",
+      "ariaLabel": "Man in the middle: unauthenticated exchange lets an intermediary impersonate both sides.",
+      "premises": [
+       {
+        "label": "Keys swapped silently"
+       },
+       {
+        "label": "Each side trusts wrong key"
+       }
+      ],
+      "conclusion": {
+       "label": "Secrecy fails"
+      }
+     },
+     "synthesis": {
+      "justification": "Unauthenticated exchange attack."
+     }
+    },
+    {
+     "id": "limits",
+     "title": "Honest limits",
+     "text": "Mathematics cannot protect stolen private keys or compromised endpoints. Cryptography secures channels, not careless custody.",
+     "visual": {
+      "kind": "argument",
+      "ariaLabel": "Limits: stolen keys and compromised endpoints defeat channel security.",
+      "premises": [
+       {
+        "label": "Private key stolen"
+       },
+       {
+        "label": "Endpoint compromised"
+       }
+      ],
+      "conclusion": {
+       "label": "Math cannot help"
+      }
+     },
+     "synthesis": {
+      "justification": "Endpoint security scope: protection ends where endpoints are compromised; framing is original."
+     }
+    }
+   ],
+   "quiz": [
+    {
+     "id": "q1",
+     "question": "Conventional cryptography first needs…",
+     "options": [
+      "A public directory of users",
+      "No keys of any kind at all",
+      "A securely shared secret key",
+      "A signature on the message"
+     ],
+     "correct": 2,
+     "explanation": "Key distribution problem.",
+     "sourceRefs": [
+      {
+       "sourceId": "diffie-hellman-1976",
+       "locator": "abstract"
+      }
+     ]
+    },
+    {
+     "id": "q2",
+     "question": "Public-key systems split…",
+     "options": [
+      "Enciphering and deciphering keys",
+      "Messages into separate parts",
+      "Networks into trusted segments",
+      "Passwords from user accounts"
+     ],
+     "correct": 0,
+     "explanation": "Distinct public/private roles.",
+     "sourceRefs": [
+      {
+       "sourceId": "diffie-hellman-1976",
+       "locator": "public key"
+      }
+     ]
+    },
+    {
+     "id": "q3",
+     "question": "Diffie–Hellman derives a shared secret from…",
+     "options": [
+      "A courier carrying the secret",
+      "A password shared in advance",
+      "Mutual trust between the parties",
+      "Public exchange plus private values"
+     ],
+     "correct": 3,
+     "explanation": "Secrets never travel.",
+     "sourceRefs": [
+      {
+       "sourceId": "diffie-hellman-1976",
+       "locator": "distribution"
+      }
+     ]
+    },
+    {
+     "id": "q4",
+     "question": "Security rests on…",
+     "options": [
+      "Proven impossibility of attack",
+      "Secrecy of the algorithm itself",
+      "Computational hardness assumptions",
+      "Speed of the underlying network"
+     ],
+     "correct": 2,
+     "explanation": "Assumption, not proof.",
+     "sourceRefs": [
+      {
+       "sourceId": "diffie-hellman-1976",
+       "locator": "infeasibility"
+      }
+     ]
+    },
+    {
+     "id": "q5",
+     "question": "A public key alone does not prove…",
+     "options": [
+      "Encryption works",
+      "Whose key it is",
+      "Math is hard",
+      "Signatures verify"
+     ],
+     "correct": 1,
+     "explanation": "Authenticity is separate.",
+     "synthesis": {
+      "justification": "Key-authenticity distinction; no single locator in Diffie-Hellman states it this way."
+     }
+    }
+   ],
+   "coverage": [
+    {
+     "claim": "The key distribution problem",
+     "cardId": "distribution",
+     "quizItemIds": [
+      "q1"
+     ]
+    },
+    {
+     "claim": "Split the key in two",
+     "cardId": "split",
+     "quizItemIds": [
+      "q2"
+     ]
+    },
+    {
+     "claim": "Agreeing a secret in public",
+     "cardId": "agreement",
+     "quizItemIds": [
+      "q3"
+     ]
+    },
+    {
+     "claim": "Security rests on hardness",
+     "cardId": "hardness",
+     "quizItemIds": [
+      "q4"
+     ]
+    },
+    {
+     "claim": "Signatures anyone can check",
+     "cardId": "signatures",
+     "quizItemIds": [],
+     "notAssessedReason": "Orientation claim; not directly assessed."
+    },
+    {
+     "claim": "Whose key is it?",
+     "cardId": "authenticity",
+     "quizItemIds": [
+      "q5"
+     ]
+    },
+    {
+     "claim": "The intermediary attack",
+     "cardId": "mitm",
+     "quizItemIds": [],
+     "notAssessedReason": "Orientation claim; not directly assessed."
+    },
+    {
+     "claim": "Honest limits",
+     "cardId": "limits",
+     "quizItemIds": [],
+     "notAssessedReason": "Limits claim; not directly assessed."
+    }
+   ]
+  }
+ ]
+}
