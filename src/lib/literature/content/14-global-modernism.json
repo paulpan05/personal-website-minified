@@ -377,7 +377,7 @@
      "options": [
       "They share one style and one politics across Europe",
       "They reject experiment with literary form",
-      "Their programmes conflict, so no single checklist of style or politics fits them all",
+      "They conflict too much for one checklist of style or politics",
       "They agree that museums and libraries should be preserved intact"
      ],
      "correct": 2,
@@ -404,7 +404,7 @@
       "Restricting it to London and Paris after 1910 in particular",
       "Removing politics and empire from the study of form",
       "Treating manifestos as neutral reports",
-      "Multiple modernities across regions"
+      "Recognising multiple modernities across regions"
      ],
      "correct": 3,
      "explanation": "Planetary modernisms loosens the single European period frame.",
@@ -536,7 +536,7 @@
    "code": "GM2",
    "slug": "joyce-ulysses",
    "title": "Joyce: *Dubliners* to *Ulysses*",
-   "question": "How does Joyce's stream of consciousness and mythic scaffolding remake the novel's relation to a single day and a colonial city?",
+   "question": "How do Joyce's stream of consciousness and mythic scaffolding remake the novel around one Dublin day and night in a colonial city?",
    "prereqs": [
     "LF2",
     "GM1"
@@ -546,9 +546,9 @@
    "entry": {
     "invitation": "One Dublin day, told through ordinary errands, becomes a test of how much of a life a novel can hold.",
     "whyItMatters": "Ulysses is the reference point for stream of consciousness and for the modern city novel. It also shows a colonised capital rendered from inside, street by street, rather than described from London.",
-    "shortAnswer": "Stream of consciousness means presenting a character's thoughts as they occur, with their jumps and unfinished phrases. In Dubliners, Joyce ends stories in epiphany, a sudden revelation of meaning in an ordinary moment; in The Dead, snow over Ireland closes Gabriel Conroy's self-satisfaction. Ulysses expands that method across one day, 16 June 1904, following Leopold Bloom and Stephen Dedalus through Dublin. Each episode echoes an episode of Homer's Odyssey, so a funeral, a newspaper office, and a pub gain a mythic scaffolding without ceasing to be ordinary. The styles change episode by episode, which makes style itself part of the subject. Dublin is both a real colonial city, mapped in detail, and a stage for questions about nation, religion, and belonging.",
+    "shortAnswer": "Stream of consciousness means presenting a character's thoughts as they occur, with their jumps and unfinished phrases. In Dubliners, Joyce ends stories in epiphany, a sudden revelation of meaning in an ordinary moment; in The Dead, snow over Ireland closes Gabriel Conroy's self-satisfaction. Ulysses expands that method across a single Dublin day and night, 16 June 1904 into the early hours of 17 June, following Leopold Bloom and Stephen Dedalus through Dublin. Many episodes loosely echo Homer's Odyssey, so a funeral, a walk across the city, and a homecoming gain a mythic scaffolding without ceasing to be ordinary. The parallels are not one-to-one episodes Odysseus undergoes: ‘Wandering Rocks’, for example, names a route Circe describes in Book 12 and Odysseus avoids, sailing instead past Scylla and Charybdis. The styles change episode by episode, which makes style itself part of the subject. Dublin is both a real colonial city, mapped in detail, and a stage for questions about nation, religion, and belonging.",
     "canSay": [
-     "Ulysses is set on a single day, 16 June 1904, in Dublin.",
+     "Ulysses is set chiefly on 16 June 1904 in Dublin, running into the early hours of 17 June.",
      "Homeric parallels scaffold episodes without turning Bloom into a hero of epic.",
      "Style changes by episode, so form is part of the meaning."
     ],
@@ -556,7 +556,7 @@
      "Do not claim the novel is plotless; its day has meetings, losses, and a homecoming.",
      "Do not treat the Gilbert schema as a key that unlocks every detail."
     ],
-    "sixtySeconds": "Joyce follows Bloom and Stephen through one Dublin day. Homeric parallels give ordinary errands a mythic frame. Changing styles make the telling itself part of the story."
+    "sixtySeconds": "Joyce follows Bloom and Stephen through one Dublin day and into the night that follows it. Homeric parallels give ordinary errands a mythic frame. Changing styles make the telling itself part of the story."
    },
    "primary": {
     "work": "James Joyce, The Dead from Dubliners (1914); Ulysses (1922), episodes Calypso, Hades, Wandering Rocks, Penelope in excerpt",
@@ -641,7 +641,7 @@
      "title": "Form and structure",
      "bullets": [
       {
-       "text": "Episodes correspond loosely to Odyssey episodes: Calypso to a home, Hades to a funeral, Wandering Rocks to a city in motion.",
+       "text": "Episodes correspond loosely to Homeric figures, places, and motifs, not uniformly to episodes Odysseus undergoes: Calypso to a home, Hades to a funeral, and Wandering Rocks — a passage Circe warns against and Odysseus avoids — to a city in motion.",
        "sourceRefs": [
         {
          "sourceId": "joyce-ulysses",
@@ -659,11 +659,11 @@
        ]
       },
       {
-       "text": "Each episode adopts a different technique, from newspaper headlines to catechism, so no single style owns the day.",
+       "text": "Episodes adopt sharply different techniques, from newspaper headlines in ‘Aeolus’ to catechism in ‘Ithaca’, so no single style owns the day and night.",
        "sourceRefs": [
         {
          "sourceId": "joyce-ulysses",
-         "locator": "Ulysses, named episodes (‘Calypso’, ‘Hades’, ‘Wandering Rocks’, ‘Penelope’)"
+         "locator": "Ulysses, ‘Aeolus’ (newspaper headlines) and ‘Ithaca’ (catechism), with ‘Calypso’, ‘Hades’, ‘Wandering Rocks’, and ‘Penelope’"
         }
        ]
       }
@@ -738,7 +738,7 @@
    ],
    "diagram": {
     "kind": "flow",
-    "title": "One day, Homeric scaffolding",
+    "title": "One day and night, Homeric scaffolding",
     "caption": "Ordinary errands carry epic echoes; the city is mapped as it is lived.",
     "items": [
      {
@@ -796,8 +796,8 @@
    "cards": [
     {
      "id": "GM2-C1",
-     "front": "On what date is Ulysses set?",
-     "back": "16 June 1904, in Dublin.",
+     "front": "On what date is Ulysses chiefly set?",
+     "back": "16 June 1904 in Dublin, running into the early hours of 17 June.",
      "sourceRefs": [
       {
        "sourceId": "joyce-ulysses",
@@ -869,7 +869,7 @@
       "Confirming Gabriel's superiority to his wife",
       "Resolving the party's political argument",
       "Introducing a new character at the close",
-      "From one room to living and dead"
+      "Expanding from one room to living and dead"
      ],
      "correct": 3,
      "explanation": "The passage expands to all Ireland and dissolves Gabriel's separateness.",
@@ -882,7 +882,7 @@
     },
     {
      "id": "GM2-Q2",
-     "question": "Ulysses organises its single day by which double structure?",
+     "question": "Ulysses organises its Dublin day and night by which double structure?",
      "options": [
       "Letters home plus a ship's logbook",
       "Dublin errands plus Odyssey parallels",
@@ -890,7 +890,7 @@
       "Diary entries plus newspaper reports mainly"
      ],
      "correct": 1,
-     "explanation": "Ordinary episodes echo Homeric ones throughout.",
+     "explanation": "Ordinary episodes echo Homeric figures and motifs, loosely rather than one-to-one.",
      "sourceRefs": [
       {
        "sourceId": "joyce-ulysses",
@@ -902,7 +902,7 @@
      "id": "GM2-Q3",
      "question": "Stream of consciousness in Calypso is shown mainly through what?",
      "options": [
-      "Associative jumps among present perceptions, memories, and plans",
+      "Associative jumps among present perceptions and memories",
       "A narrator summarising Bloom's whole past in order",
       "Footnotes explaining each Dublin street",
       "Dialogue in which Bloom explains himself to Stephen"
@@ -1384,7 +1384,7 @@
       "A letter Septimus writes to Clarissa",
       "Shared childhood at Bourton together",
       "A long conversation in Regent's Park",
-      "City, clocks, and news at the party"
+      "City clocks and news reaching the party"
      ],
      "correct": 3,
      "explanation": "They never meet; report and setting link them.",
@@ -1401,7 +1401,7 @@
      "options": [
       "A university degree and a patron",
       "Marriage into a literary family",
-      "Money and a room of their own",
+      "Independent income and private space",
       "Anonymous publication in most cases"
      ],
      "correct": 2,
@@ -1889,7 +1889,7 @@
      "id": "GM4-Q2",
      "question": "Eliot's notes to The Waste Land are best treated as what?",
      "options": [
-      "A performing, misleading guide",
+      "A misleading guide that performs",
       "A complete key decoding line after line and allusion",
       "A translation of foreign passages into English",
       "A later addition by his publishers"
@@ -1908,7 +1908,7 @@
      "question": "Perloff's account of the Pound tradition stresses which method?",
      "options": [
       "Confessional expression of private feeling and memory",
-      "Quotation, collage, and documentary material from many sources",
+      "Quotation and collage from documentary sources",
       "Strict imitation of Augustan couplets and diction",
       "Narrative storytelling in plain prose"
      ],
@@ -2432,7 +2432,7 @@
       "Destroy the manuscripts exactly as Kafka requested",
       "Translate the novels into Czech first",
       "Complete The Trial by writing a final chapter himself",
-      "Preserve and publish against Kafka's wishes"
+      "Preserve and publish against his wishes"
      ],
      "correct": 3,
      "explanation": "Brod disobeyed and published the manuscripts.",
@@ -2448,7 +2448,7 @@
      "question": "Corngold's reading of Kafka gives priority to what?",
      "options": [
       "Political prophecy of later regimes",
-      "Form, sentences, and structure first",
+      "Form and sentence structure first",
       "Biographical parallels in scene after scene",
       "Religious allegory with a single key"
      ],
@@ -2977,7 +2977,7 @@
       "Music criticism and art history",
       "Poetry and drama in classical French tradition",
       "Paris salons and provincial Combray",
-      "Realism of one century, modernism of the next"
+      "Nineteenth-century realism and twentieth-century modernism"
      ],
      "correct": 3,
      "explanation": "Between nineteenth-century realism and twentieth-century modernism.",
@@ -3489,7 +3489,7 @@
       "Writes in one exclusive mode throughout a career",
       "Rejects the novel form for manifesto and essay",
       "Avoids cities as settings for the fiction",
-      "Uses the other writers’ tools as well"
+      "Uses the others’ tools as well"
      ],
      "correct": 3,
      "explanation": "Modes are dominant, not exclusive.",
@@ -3999,7 +3999,7 @@
      "question": "By the 1930s, which method were Soviet writers required to follow?",
      "options": [
       "Futurist performance in streets, cabarets, and factories",
-      "Socialist realism, prescribed for writers by the Writers' Union and the state",
+      "Socialist realism prescribed by the state",
       "Formalism taught in schools",
       "Free publication of Bulgakov's novel and Akhmatova's poems"
      ],
@@ -4974,7 +4974,7 @@
      "id": "GM10-Q4",
      "question": "Blood Wedding joins folk ritual to which other element?",
      "options": [
-      "Dreamlike symbol: moon, knife, forest",
+      "Dreamlike moon, knife, and forest symbols",
       "Documentary statistics about farming and land ownership",
       "Naturalistic dialogue without song, chorus, or ritual",
       "Epic placards in Brecht's manner"
@@ -4993,7 +4993,7 @@
      "question": "Caws reads surrealism centrally through which pair?",
      "options": [
       "Economics and party organisation in Paris",
-      "Encounter and the image as organising pair",
+      "Encounter and the image",
       "Classical rhetoric and metre in verse",
       "Photography and advertising in the journals"
      ],
@@ -5012,7 +5012,7 @@
      "options": [
       "Seldom published manifestos or journals",
       "Refused contact with the press and public scandal",
-      "Edited, expelled members, and staged their spontaneity carefully",
+      "Staged their spontaneity and expelled members",
       "Worked in isolation from one another"
      ],
      "correct": 2,
@@ -5501,7 +5501,7 @@
      "id": "GM11-Q5",
      "question": "Bimala's opening narration in The Home and the World questions nationalism from which position?",
      "options": [
-      "Inside a household, as a wife drawn toward Swadeshi fervour",
+      "From inside a household, as a wife drawn toward Swadeshi fervour",
       "From a British government office in Calcutta",
       "From exile in London, writing for an English audience",
       "From a village school, teaching boycott songs to children"
@@ -5934,7 +5934,7 @@
       "A pause before the real plot begins",
       "A symbol solved by naming Godot as God himself",
       "Background to Pozzo's business career and travels",
-      "The action itself, filled with routines"
+      "The action itself and its routines"
      ],
      "correct": 3,
      "explanation": "Routines and repetition are the drama.",
@@ -5950,7 +5950,7 @@
      "question": "In the assigned Act 1 opening, the boy's message does what to the waiting?",
      "options": [
       "Ends it: Godot arrives before nightfall",
-      "Renews it: Godot will come tomorrow, so routines resume",
+      "Renews it: Godot will come tomorrow and routines resume",
       "Explains who Godot is and why he sent for them",
       "Sends Vladimir and Estragon home to separate houses"
      ],
