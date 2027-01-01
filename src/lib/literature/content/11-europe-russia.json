@@ -118,7 +118,7 @@
        ]
       },
       {
-       "text": "Epistolary narration (Pamela) restricts knowledge to the moment of writing and multiplies partial viewpoints.",
+       "text": "Epistolary narration (Pamela) restricts knowledge to the moment of writing and to Pamela's single, interested viewpoint.",
        "sourceRefs": [
         {
          "sourceId": "defoe-richardson-fielding-texts",
@@ -168,7 +168,7 @@
        "sourceRefs": [
         {
          "sourceId": "armstrong-desire-domestic",
-         "locator": "chapters on Pamela and the rise of the domestic woman"
+         "locator": "ch. 2, 'The Rise of the Domestic Woman', and ch. 3, 'The Rise of the Novel' ('Strategies of Self-Production: Pamela')"
         }
        ]
       }
@@ -352,7 +352,7 @@
      "options": [
       "A chorus commenting on the hero's fate",
       "A dreamlike uncertainty about place and time",
-      "A providential pattern imposed in hindsight",
+      "A romance plot of courtship and marriage",
       "A documented, labour-centred reality effect"
      ],
      "correct": 3,
@@ -649,7 +649,7 @@
        ]
       },
       {
-       "text": "Readers of Book IV divide: Kathleen Williams's 'hard' reading takes Gulliver's misanthropy as close to Swift's verdict, while Claude Rawson stresses energies in the satire that destabilise any single verdict.",
+       "text": "Readers of Book IV divide: Kathleen Williams's 'soft' reading argues the Houyhnhnms are no human ideal and Gulliver's misanthropy is itself satirised, while 'hard'-school critics such as R. S. Crane take Houyhnhnm reason as Swift's standard and Gulliver's verdict as close to Swift's; Claude Rawson stresses energies in the satire that destabilise any single verdict.",
        "sourceRefs": [
         {
          "sourceId": "cambridge-swift",
@@ -911,7 +911,7 @@
     },
     {
      "id": "ER2-Q6",
-     "question": "In the Williams–Rawson debate, a strong reading of Gulliver's final misanthropy is that it:",
+     "question": "In Kathleen Williams's 'soft' reading, Gulliver's final misanthropy is best described as:",
      "options": [
       "May itself be satirised rather than endorsed",
       "Shows Gulliver has become a Houyhnhnm",
@@ -919,7 +919,7 @@
       "Cancels the earlier voyages as meaningless"
      ],
      "correct": 0,
-     "explanation": "Kathleen Williams and Claude Rawson divide here: Gulliver may be a trap as well as a spokesman.",
+     "explanation": "Williams argues Gulliver, not only humanity, is satirised in Book IV; hard-school critics such as R. S. Crane read the Houyhnhnms as Swift's rational standard instead.",
      "sourceRefs": [
       {
        "sourceId": "cambridge-swift",
@@ -1169,8 +1169,8 @@
        "text": "Taylor's Victorian verse Faust gains rhyme and loses some German compression; translation comparison matters.",
        "sourceRefs": [
         {
-         "sourceId": "cambridge-goethe",
-         "locator": "essays on Faust in translation"
+         "sourceId": "goethe-texts",
+         "locator": "Faust Part I, 'Night' and 'Study' scenes, in Bayard Taylor's translation"
         }
        ]
       },
@@ -1386,8 +1386,8 @@
      "explanation": "Brown reads Gretchen's fate as where striving's cost becomes concrete and judges Faust's abstraction.",
      "sourceRefs": [
       {
-       "sourceId": "goethe-texts",
-       "locator": "Faust Part I, Gretchen scenes ('Martha's Garden' to 'Dungeon')"
+       "sourceId": "brown-goethe-faust",
+       "locator": "chapters on Faust Part I and the Gretchen tragedy"
       }
      ]
     },
@@ -1973,7 +1973,7 @@
     "modelAnswer": {
      "claim": "Wordsworth claims memory perceives moral continuity in landscape; Keats claims the urn perceives a permanence the body cannot share. Both poems build doubt into the claim — Wordsworth's 'perhaps', Keats's cold pastoral.",
      "evidence": "In 'Tintern Abbey', present waters are heard through five years of absence, and the poem tests whether that layering is gift or self-deception. In the 'Ode on a Grecian Urn', unheard melodies and unconsummated love are sweeter and emptier at once.",
-     "counter": "A historicist counter-reading says both poems displace politics and labour into private feeling. That explains what the poems omit; it does not by itself refute what their speakers perceive, but it limits the claim's scope."
+     "counter": "A historicist counter-reading, in Jerome McGann's line, says both poems displace politics and labour into private feeling. That explains what the poems omit; it does not by itself refute what their speakers perceive, but it limits the claim's scope."
     },
     "sourceRefs": [
      {
@@ -2503,7 +2503,7 @@
    "entry": {
     "invitation": "A bored aristocrat rejects a girl's letter; years later she rejects him, in verse that still dances.",
     "whyItMatters": "Pushkin is Russia's Shakespeare-sized figure: he fused spoken Russian, Church Slavonic inheritance, and European forms into a literary language. Translation shows both his music and what English cannot carry.",
-    "shortAnswer": "Alexander Pushkin (1799-1837) helped create modern Russian literary language by mixing registers that had been kept apart: colloquial speech, folk idiom, and elevated Slavonic words, all handled with apparent ease. Eugene Onegin (published in chapters, 1825-32; complete 1833), his novel in verse, follows a bored Petersburg aristocrat who rejects Tatyana Larina's candid letter, kills his friend Lensky in a duel, and returns years later to be rejected by the married Tatyana. The Onegin stanza — fourteen lines with a strict rhyme scheme ending in a couplet — lets narration, lyric, digression, and irony share one musical unit. Lyrics such as 'I loved you' and the prose tale The Queen of Spades show the same economy. Later Russian literature repeatedly defines itself for or against Pushkin. That is why Russian writers after him, even in rebellion, keep measuring themselves against Pushkin.",
+    "shortAnswer": "Alexander Pushkin (1799-1837) helped create modern Russian literary language by mixing registers that had been kept apart: colloquial speech, folk idiom, and elevated words from Church Slavonic, the older church language, all handled with apparent ease. Eugene Onegin (published in chapters, 1825-32; complete 1833), his novel in verse, follows a bored Petersburg aristocrat who rejects Tatyana Larina's candid letter, kills his friend Lensky in a duel, and returns years later to be rejected by the married Tatyana. The Onegin stanza — fourteen lines with a strict rhyme scheme ending in a couplet — lets narration, lyric, digression, and irony share one musical unit. Lyrics such as 'I loved you' and the prose tale The Queen of Spades show the same economy. Later Russian literature repeatedly defines itself for or against Pushkin. That is why Russian writers after him, even in rebellion, keep measuring themselves against Pushkin.",
     "canSay": [
      "Pushkin fused colloquial, folk, and elevated registers into literary Russian.",
      "The Onegin stanza holds narration, digression, and lyric in fourteen rhymed lines.",
@@ -2513,7 +2513,7 @@
      "Pushkin is untranslatable, so reading him in English is pointless.",
      "Onegin is only a love story with decorative verse."
     ],
-    "sixtySeconds": "Pushkin made Russian literature sound natural by artifice: strict stanzas, mixed registers, effortless tone. Onegin's plot is slight; its narration is the event. Tatyana, not Onegin, earns the novel's moral centre."
+    "sixtySeconds": "Pushkin made Russian literature sound natural by artifice: strict stanzas, mixed registers, effortless tone. Onegin's plot is slight; its narration is the event. Dostoevsky, in his 1880 Pushkin speech, called Tatyana, not Onegin, the poem's chief and morally positive figure — a judgement Belinsky had earlier resisted."
    },
    "primary": {
     "work": "Alexander Pushkin, Eugene Onegin, chapters 1, 3, 6 and 8, and The Queen of Spades (complete)",
@@ -2536,7 +2536,7 @@
        "sourceRefs": [
         {
          "sourceId": "cambridge-pushkin",
-         "locator": "essays on Pushkin and the making of literary Russian"
+         "locator": "Introduction (Andrew Kahn) and ch. 2, 'Pushkin's lyric identities' (Andrew Kahn)"
         }
        ]
       },
@@ -2545,7 +2545,7 @@
        "sourceRefs": [
         {
          "sourceId": "cambridge-pushkin",
-         "locator": "essays on Pushkin's life, censorship, and exile"
+         "locator": "ch. 1, 'Pushkin's life' (David Bethea and Sergei Davydov), and ch. 7, 'Pushkin and politics' (Oleg Proskurin)"
         }
        ]
       },
@@ -2554,7 +2554,7 @@
        "sourceRefs": [
         {
          "sourceId": "cambridge-pushkin",
-         "locator": "essays on Pushkin, Byron, and European Romanticism"
+         "locator": "ch. 3, 'Evgenii Onegin' (Marcus Levitt), on Byron and the verse novel"
         }
        ]
       }
@@ -2565,7 +2565,7 @@
      "title": "Close reading",
      "bullets": [
       {
-       "text": "Tatyana's letter breaks decorum by writing first; its sincerity exposes Onegin's performed boredom.",
+       "text": "Tatyana's letter breaks decorum by writing first; its sincerity exposes Onegin's performed boredom. The letter is the famous formal exception: Pushkin does not write it in Onegin stanzas, so it cannot be used as evidence for the stanza's closing couplet.",
        "sourceRefs": [
         {
          "sourceId": "pushkin-texts",
@@ -2635,7 +2635,7 @@
        "sourceRefs": [
         {
          "sourceId": "nabokov-onegin-commentary",
-         "locator": "translator's introduction and commentary on Eugene Onegin, ch. 3"
+         "locator": "translator's introduction and commentary on Eugene Onegin, ch. 1"
         }
        ]
       },
@@ -2648,16 +2648,20 @@
         },
         {
          "sourceId": "nabokov-onegin-commentary",
-         "locator": "translator's introduction and commentary on Eugene Onegin, ch. 3"
+         "locator": "translator's introduction and commentary on Eugene Onegin, ch. 1"
         }
        ]
       },
       {
-       "text": "Vissarion Belinsky's early criticism made Pushkin a national measure, a status later Russian writers both used and resisted.",
+       "text": "Vissarion Belinsky's early criticism made Pushkin a national measure and read Tatyana's final refusal as submission to convention; Dostoevsky's 1880 Pushkin speech answered that she, not Onegin, is the poem's chief, morally positive figure. Later Russian writers used and resisted both judgements.",
        "sourceRefs": [
         {
          "sourceId": "cambridge-history-russian-literature",
          "locator": "chapter on the age of Pushkin and Belinsky's criticism"
+        },
+        {
+         "sourceId": "cambridge-pushkin",
+         "locator": "ch. 3, 'Evgenii Onegin' (Marcus Levitt), on Belinsky and the novel's reception"
         }
        ]
       }
@@ -2671,8 +2675,12 @@
        "text": "Spalding's Victorian diction dates Pushkin in ways the Russian does not date for its readers.",
        "sourceRefs": [
         {
-         "sourceId": "cambridge-pushkin",
-         "locator": "essays on Pushkin in English translation"
+         "sourceId": "falen-onegin",
+         "locator": "translator's introduction, on recreating the Onegin stanza in modern English"
+        },
+        {
+         "sourceId": "nabokov-onegin-commentary",
+         "locator": "translator's introduction, on literal sense versus rhymed versions"
         }
        ]
       },
@@ -2681,7 +2689,7 @@
        "sourceRefs": [
         {
          "sourceId": "cambridge-pushkin",
-         "locator": "essays on Eugene Onegin's structure and narration"
+         "locator": "ch. 3, 'Evgenii Onegin' (Marcus Levitt), on structure and narration"
         }
        ]
       }
@@ -2756,7 +2764,7 @@
      "sourceRefs": [
       {
        "sourceId": "cambridge-pushkin",
-       "locator": "essays on Pushkin and the making of literary Russian"
+       "locator": "Introduction (Andrew Kahn) and ch. 2, 'Pushkin's lyric identities' (Andrew Kahn)"
       }
      ]
     },
@@ -2811,7 +2819,7 @@
      "sourceRefs": [
       {
        "sourceId": "nabokov-onegin-commentary",
-       "locator": "translator's introduction and commentary on Eugene Onegin, ch. 3"
+       "locator": "translator's introduction and commentary on Eugene Onegin, ch. 1"
       },
       {
        "sourceId": "falen-onegin",
@@ -2835,7 +2843,7 @@
      "sourceRefs": [
       {
        "sourceId": "cambridge-pushkin",
-       "locator": "essays on Pushkin and the making of literary Russian"
+       "locator": "Introduction (Andrew Kahn) and ch. 2, 'Pushkin's lyric identities' (Andrew Kahn)"
       }
      ]
     },
@@ -2877,15 +2885,15 @@
     },
     {
      "id": "ER6-Q4",
-     "question": "Lensky's death in the duel chiefly exposes:",
+     "question": "Why does Lensky challenge Onegin to the duel?",
      "options": [
-      "The superiority of French duelling pistols",
-      "Tatyana's secret plan to marry Onegin",
-      "The empty ritual of honour among bored men",
-      "A military conspiracy against the Tsar himself"
+      "A dispute over an inheritance from Lensky's father",
+      "A political conspiracy against the Tsar himself",
+      "Jealousy after Onegin flirts with Olga at the ball",
+      "Tatyana's secret plan to marry Onegin herself"
      ],
      "correct": 2,
-     "explanation": "Digression and narration judge the ritual's waste.",
+     "explanation": "Lensky is jealous, not bored: Onegin, annoyed at being taken to Tatyana's name-day ball, dances with and flirts with Olga, Lensky's fiancée. The narration then judges the honour ritual that turns that quarrel into a killing.",
      "sourceRefs": [
       {
        "sourceId": "pushkin-texts",
@@ -2925,7 +2933,7 @@
      "sourceRefs": [
       {
        "sourceId": "nabokov-onegin-commentary",
-       "locator": "translator's introduction and commentary on Eugene Onegin, ch. 3"
+       "locator": "translator's introduction and commentary on Eugene Onegin, ch. 1"
       }
      ]
     }
@@ -2933,7 +2941,7 @@
    "practice": {
     "id": "ER6-P1",
     "title": "Translation and the stanza",
-    "prompt": "Compare Spalding's public-domain Onegin with a brief passage of a modern translation. What does each preserve and sacrifice?",
+    "prompt": "Compare Spalding's public-domain Onegin with a brief passage of a modern translation, using a stanza passage from chapter 1 or chapter 8 — not Tatyana's letter, which breaks the Onegin-stanza form. What does each preserve and sacrifice?",
     "answerSections": [
      {
       "id": "claim",
@@ -2973,17 +2981,17 @@
     ],
     "modelAnswer": {
      "claim": "Spalding preserves stanza and rhyme at the cost of Victorian diction; a literal modern version preserves sense and register shifts at the cost of music. Neither is Pushkin unmediated, and naming the translator is part of reading honestly.",
-     "evidence": "In Tatyana's letter in chapter 3, Spalding's rhymed stanzas keep the closing couplet's snap, while Nabokov's literal version keeps Pushkin's plain words plain and explains the rest in commentary. The stanza's turn depends on sound arriving on schedule, and each version pays for a different part of it.",
+     "evidence": "In a chapter 1 stanza, Spalding's rhymed fourteen lines keep the closing couplet's snap, while Nabokov's literal version keeps Pushkin's plain words plain and explains the rest in commentary. Tatyana's letter in chapter 3 would prove nothing here, since Pushkin wrote it outside the Onegin stanza. The stanza's turn depends on sound arriving on schedule, and each version pays for a different part of it.",
      "counter": "A counter-argument says Falen's rhymed modern English escapes the dilemma. It narrows it admirably, but any English rhyme still forces word choices Russian did not, so comparison remains necessary."
     },
     "sourceRefs": [
      {
       "sourceId": "pushkin-texts",
-      "locator": "Eugene Onegin, chapter 3 (Tatyana's letter) in Henry Spalding's translation"
+      "locator": "Eugene Onegin, chapters 1 and 8 (Onegin-stanza passages) in Henry Spalding's translation"
      },
      {
       "sourceId": "nabokov-onegin-commentary",
-      "locator": "translator's introduction and commentary on Eugene Onegin, ch. 3"
+      "locator": "translator's introduction and commentary on Eugene Onegin, ch. 1"
      },
      {
       "sourceId": "falen-onegin",
@@ -3019,7 +3027,7 @@
     "sixtySeconds": "Balzac builds a social machine and lets characters circulate through it. Stendhal follows one climber who watches himself climb. Money, rank, and desire connect every room in both novels."
    },
    "primary": {
-    "work": "Honoré de Balzac, Père Goriot (chapters 1–2 and Vautrin's lecture to Rastignac); Stendhal, The Red and the Black, Book I and Book II salon chapters",
+    "work": "Honoré de Balzac, Père Goriot (the opening Maison Vauquer pages and Vautrin's lecture to Rastignac); Stendhal, The Red and the Black, Book I and Book II salon chapters",
     "edition": "Père Goriot trans. Ellen Marriage (public domain in the US) and The Red and the Black trans. Horace B. Samuel (1916, public domain in the US), both via Project Gutenberg; modern translations are in copyright, brief quotation only",
     "translator": "Ellen Marriage (Balzac, public domain in the US); Horace B. Samuel (Stendhal, public domain in the US)",
     "rights": "public-domain",
@@ -3027,7 +3035,7 @@
      "text": "The little town of Verrières can pass for one of the prettiest in Franche-Comté. Its white houses with their pointed red-tiled roofs stretch along the slope of a hill, whose slightest undulations are marked by groups of vigorous chestnuts.",
      "attribution": "Stendhal, The Red and the Black (1830), chapter 1, trans. Horace B. Samuel (1916, public domain)"
     },
-    "readingNote": "Read the excerpt first, then Père Goriot chapters 1–2 and Vautrin's lecture in Ellen Marriage's translation and The Red and the Black Book I with the Book II Paris salon chapters in Horace B. Samuel's translation, both at Project Gutenberg, with modern translations only in brief quotation."
+    "readingNote": "Read the excerpt first, then the opening Maison Vauquer pages of Père Goriot and Vautrin's lecture in Ellen Marriage's translation and The Red and the Black Book I with the Book II Paris salon chapters in Horace B. Samuel's translation, both at Project Gutenberg, with modern translations only in brief quotation."
    },
    "sections": [
     {
@@ -3114,7 +3122,7 @@
        "sourceRefs": [
         {
          "sourceId": "balzac-stendhal-texts",
-         "locator": "Père Goriot, chapters 1–2, in Ellen Marriage's translation"
+         "locator": "Père Goriot, opening Maison Vauquer pages, in Ellen Marriage's translation"
         }
        ]
       },
@@ -3152,15 +3160,11 @@
        ]
       },
       {
-       "text": "Victor Brombert reads Julien's final sincerity as freedom found only outside ambition; a rival emphasis, in the Cambridge Companion to the French Novel, sees performance continuing to the scaffold.",
+       "text": "Victor Brombert reads Julien's final sincerity as freedom found only outside ambition, a reading students should test against the performance Julien keeps up before his judges and visitors to the end.",
        "sourceRefs": [
         {
          "sourceId": "brombert-stendhal",
          "locator": "chapters on Julien Sorel, freedom, and ambition"
-        },
-        {
-         "sourceId": "cambridge-french-novel",
-         "locator": "essays on Stendhal and The Red and the Black"
         }
        ]
       }
@@ -3171,7 +3175,7 @@
      "title": "Limits and open questions",
      "bullets": [
       {
-       "text": "Reading Père Goriot chapters alone flattens Balzac's network effect, which needs several novels to feel.",
+       "text": "Reading only the opening pages of Père Goriot flattens Balzac's network effect, which needs several novels to feel.",
        "sourceRefs": [
         {
          "sourceId": "cambridge-french-novel",
@@ -3183,8 +3187,8 @@
        "text": "Marriage and Samuel translations can sound dated where the French still reads sharp.",
        "sourceRefs": [
         {
-         "sourceId": "cambridge-french-novel",
-         "locator": "essays on Balzac and Stendhal in English translation"
+         "sourceId": "balzac-stendhal-texts",
+         "locator": "Père Goriot in Ellen Marriage's translation; The Red and the Black in Horace B. Samuel's translation"
         }
        ]
       }
@@ -3521,7 +3525,7 @@
      "text": "She had bought herself a blotting-book, writing-case, pen-holder, and envelopes, although she had no one to write to; she dusted her what-not, looked at herself in the glass, picked up a book, and then, dreaming, between the lines, let it drop on her knees. She longed to travel or to go back to her convent.",
      "attribution": "Gustave Flaubert, Madame Bovary (1857), Part I, chapter 9, trans. Eleanor Marx-Aveling (1886, public domain)"
     },
-    "readingNote": "Read the excerpt first and ask whose language its longing is, then Madame Bovary Part I chapters 6 and 9, Part II chapter 8 and Part III chapter 8 in Eleanor Marx-Aveling's public-domain translation at Project Gutenberg or Standard Ebooks, comparing Lydia Davis's modern translation only in brief quotation. The whole novel is the extension track. Flaubert's manuscripts are openly viewable on Gallica."
+    "readingNote": "Read the excerpt first and ask whose language its longing is, then Madame Bovary Part I chapters 6 and 9, Part II chapter 8 and Part III chapter 8 in Eleanor Marx-Aveling's public-domain translation at Project Gutenberg or Standard Ebooks, comparing Lydia Davis's modern translation only in brief quotation. The whole novel is the extension track. Transcribed Madame Bovary manuscript drafts are openly viewable at the Université de Rouen manuscript site."
    },
    "sections": [
     {
@@ -3637,11 +3641,11 @@
        ]
       },
       {
-       "text": "Naomi Schor reads Emma's borrowed desires against the patriarchal scripts that supplied them; Jonathan Culler stresses instead the uncertainty that stops sympathy or contempt from settling into a verdict.",
+       "text": "Naomi Schor reads Emma's borrowed desires through her restricted access to writing and speech, against the patriarchal scripts that supplied them; Jonathan Culler stresses instead the uncertainty that stops sympathy or contempt from settling into a verdict.",
        "sourceRefs": [
         {
          "sourceId": "schor-breaking-chain",
-         "locator": "chapters on Emma Bovary, desire, and patriarchal scripts"
+         "locator": "'For a Restricted Thematics: Writing, Speech, and Difference in Madame Bovary' (opening essay)"
         },
         {
          "sourceId": "culler-flaubert-uncertainty",
@@ -3668,17 +3672,17 @@
        "text": "Marx-Aveling's translation, though public domain, can blur Flaubert's tense and rhythm effects.",
        "sourceRefs": [
         {
-         "sourceId": "cambridge-flaubert",
-         "locator": "essays on Flaubert in English translation"
+         "sourceId": "flaubert-bovary-text",
+         "locator": "Madame Bovary, Part I, chapter 9 and Part II, chapter 8, in Eleanor Marx-Aveling's translation"
         }
        ]
       },
       {
-       "text": "Reading Emma only as a symbol loses the novel's material world of debt, medicine, and goods; Flaubert's manuscripts and correspondence on Gallica show how deliberately that world was revised into place.",
+       "text": "Reading Emma only as a symbol loses the novel's material world of debt, medicine, and goods; the transcribed Madame Bovary manuscript drafts at Rouen show how deliberately that world was revised into place.",
        "sourceRefs": [
         {
-         "sourceId": "gallica-flaubert",
-         "locator": "Madame Bovary drafts and Flaubert correspondence (Gallica manuscripts)"
+         "sourceId": "rouen-flaubert-manuscripts",
+         "locator": "Madame Bovary manuscript drafts (transcriptions)"
         }
        ]
       }
@@ -3731,10 +3735,10 @@
      "kind": "academic-book"
     },
     {
-     "id": "gallica-flaubert",
-     "title": "Flaubert manuscripts and correspondence (Gallica)",
-     "author": "Bibliothèque nationale de France",
-     "publisher": "Bibliothèque nationale de France",
+     "id": "rouen-flaubert-manuscripts",
+     "title": "Madame Bovary manuscripts (transcribed drafts)",
+     "author": "Gustave Flaubert; Université de Rouen (manuscript site)",
+     "publisher": "Université de Rouen Normandie",
      "kind": "university"
     },
     {
@@ -3995,7 +3999,7 @@
    "entry": {
     "invitation": "An orphan helps a convict on the marshes and spends a novel learning what his great expectations cost.",
     "whyItMatters": "Dickens invented a mass readership and a narrative engine to hold it: instalments, cliffhangers, coincidence, and sympathy engineered at scale. Understanding him explains much of modern serial storytelling.",
-    "shortAnswer": "Charles Dickens published in serial parts — monthly for most novels, weekly for Great Expectations — writing to deadlines for readers who bought, shared, and discussed each instalment. Great Expectations (1860-61) shows the engine at its most controlled: Pip, an orphan on the Kent marshes, helps the escaped convict Magwitch, is lifted into London gentility by a mysterious benefactor, and learns the money came from Magwitch, not from the frozen Miss Havisham he assumed. First-person narration lets older Pip judge younger Pip's snobbery. Serial form rewards strong scenes, recurring characters, and withheld secrets, but Dickens also uses coincidence as moral design: hidden connections reveal a society where classes are secretly entangled. Sympathy is his politics and his technique — readers must feel for convicts, clerks, and orphans before they will judge the system that made them.",
+    "shortAnswer": "Charles Dickens published in serial parts — monthly for most novels, weekly for Great Expectations — writing to deadlines for readers who bought, shared, and discussed each instalment. Great Expectations (1860-61) shows the engine at its most controlled: Pip, an orphan on the Kent marshes, helps the escaped convict Magwitch, is lifted into London gentility by a mysterious benefactor, and learns the money came from Magwitch, not from the frozen Miss Havisham he assumed. First-person narration lets older Pip judge younger Pip's snobbery. Serial form rewards strong scenes, recurring characters, and withheld secrets, but Coincidence can also be read as moral design: hidden connections reveal a society where classes are secretly entangled. Sympathy is his politics and his technique — readers must feel for convicts, clerks, and orphans before they will judge the system that made them.",
     "canSay": [
      "Serial publication shaped cliffhangers, recaps, and withheld secrets.",
      "Pip's benefactor is Magwitch, reversing his snobbish assumptions about gentility.",
@@ -4045,8 +4049,8 @@
        "text": "Dickens edited journals and read aloud on tour, shaping prose for voice and instalment rhythm.",
        "sourceRefs": [
         {
-         "sourceId": "butt-tillotson-dickens-at-work",
-         "locator": "chapters on Dickens's journals, readings, and working methods"
+         "sourceId": "cambridge-dickens",
+         "locator": "essays on Dickens's journals, public readings, and instalment rhythm"
         }
        ]
       }
@@ -4094,7 +4098,7 @@
        "sourceRefs": [
         {
          "sourceId": "butt-tillotson-dickens-at-work",
-         "locator": "chapters on serial parts, number plans, and Dickens at work"
+         "locator": "ch. 1, 'Dickens as a Serial Novelist', and ch. 8, 'Hard Times: The Problems of a Weekly Serial'"
         }
        ]
       },
@@ -4136,16 +4140,16 @@
        "sourceRefs": [
         {
          "sourceId": "butt-tillotson-dickens-at-work",
-         "locator": "chapters on serial parts, number plans, and Dickens at work"
+         "locator": "ch. 1, 'Dickens as a Serial Novelist', and ch. 8, 'Hard Times: The Problems of a Weekly Serial'"
         }
        ]
       },
       {
-       "text": "Edward Said's Culture and Imperialism prompts a postcolonial question readers bring to Magwitch: how an Australian fortune, made inside empire, funds Pip's gentility, and what the novel does with that origin.",
+       "text": "Edward Said, in the Introduction to Culture and Imperialism, uses Great Expectations to show empire inside the domestic novel: Magwitch, transported to Australia, funds Pip's gentility, and remains unacceptable in London because the penal colony was meant for rehabilitation, not repatriation.",
        "sourceRefs": [
         {
          "sourceId": "said-culture-imperialism",
-         "locator": "ch. 1, 'Empire, Geography, and Culture', on empire and the nineteenth-century novel"
+         "locator": "Introduction, on Great Expectations, Magwitch, and Australia as a penal colony"
         }
        ]
       }
@@ -4250,8 +4254,8 @@
      "back": "In weekly serial instalments in Dickens's journal All the Year Round, 1860-61.",
      "sourceRefs": [
       {
-       "sourceId": "butt-tillotson-dickens-at-work",
-       "locator": "chapters on Great Expectations' weekly serialisation and number plans"
+       "sourceId": "cambridge-dickens",
+       "locator": "ch. 6, 'The late novels: Great Expectations and Our Mutual Friend' (Brian Cheadle), and ch. 11, 'Dickens and the form of the novel' (Nicola Bradbury), on serial publication"
       }
      ]
     },
@@ -4335,7 +4339,7 @@
      "question": "Serial publication most directly encouraged:",
      "options": [
       "Cliffhangers, recaps, and withheld secrets",
-      "Endings rewritten after readers wrote in",
+      "Chapters printed without titles or numbers",
       "Verse chapters alternating with prose letters",
       "Single-volume publication for lending libraries"
      ],
@@ -4344,7 +4348,7 @@
      "sourceRefs": [
       {
        "sourceId": "butt-tillotson-dickens-at-work",
-       "locator": "chapters on serial parts, number plans, and Dickens at work"
+       "locator": "ch. 1, 'Dickens as a Serial Novelist', and ch. 8, 'Hard Times: The Problems of a Weekly Serial'"
       }
      ]
     },
@@ -4386,7 +4390,7 @@
     },
     {
      "id": "ER9-Q5",
-     "question": "Coincidence in Dickens is best defended as:",
+     "question": "Which defence of Dickens's coincidence does the practice task ask you to test, for or against?",
      "options": [
       "Design that reveals hidden social ties",
       "Accident with no thematic function",
@@ -4394,7 +4398,7 @@
       "Borrowing from Gothic castles and ghosts"
      ],
      "correct": 0,
-     "explanation": "Connections map class interdependence.",
+     "explanation": "That is the defence to test; the practice task also permits attacking it as contrivance, so this keys the claim, not a settled verdict.",
      "sourceRefs": [
       {
        "sourceId": "dickens-texts",
@@ -4474,7 +4478,7 @@
      },
      {
       "sourceId": "butt-tillotson-dickens-at-work",
-      "locator": "chapters on Great Expectations' weekly serialisation and number plans"
+      "locator": "ch. 1, 'Dickens as a Serial Novelist', and ch. 8, 'Hard Times: The Problems of a Weekly Serial'"
      }
     ]
    }
@@ -4544,7 +4548,7 @@
        "sourceRefs": [
         {
          "sourceId": "gilbert-gubar-madwoman",
-         "locator": "chapters on Eliot, Rossetti, and women writers under constraint"
+         "locator": "chs. 13-14 on George Eliot and ch. 15, 'The Aesthetics of Renunciation' (including Christina Rossetti)"
         }
        ]
       }
@@ -4634,12 +4638,12 @@
        "sourceRefs": [
         {
          "sourceId": "gilbert-gubar-madwoman",
-         "locator": "chapters on Dorothea Brooke and Christina Rossetti"
+         "locator": "chs. 13-14 on George Eliot ('Made Keen by Loss'; 'George Eliot as the Angel of Destruction') and ch. 15, 'The Aesthetics of Renunciation'"
         }
        ]
       },
       {
-       "text": "Robert Langbaum's account of dramatic monologue stresses how far irony distances poet from speaker in each Browning monologue, a distance readers must measure case by case.",
+       "text": "Robert Langbaum's account of dramatic monologue stresses the sympathy readers extend to a Browning speaker before judgment catches up, a balance readers must measure case by case.",
        "sourceRefs": [
         {
          "sourceId": "langbaum-poetry-experience",
@@ -5166,8 +5170,8 @@
        "text": "Maude translation smooths some Tolstoyan repetition that modern versions restore.",
        "sourceRefs": [
         {
-         "sourceId": "cambridge-tolstoy",
-         "locator": "essays on Tolstoy in English translation"
+         "sourceId": "tolstoy-texts",
+         "locator": "The Death of Ivan Ilyich and Anna Karenina, Part 1, in Louise and Aylmer Maude's translation"
         }
        ]
       }
@@ -5651,8 +5655,8 @@
        "text": "Garnett smooths Dostoevsky's repetitions and abrupt registers that modern translations restore.",
        "sourceRefs": [
         {
-         "sourceId": "cambridge-dostoevskii",
-         "locator": "essays on Garnett's translations and Dostoevsky's style"
+         "sourceId": "dostoevsky-texts",
+         "locator": "Notes from Underground, Part 1, and Crime and Punishment, Part 3, chapter 5, in Constance Garnett's translation"
         }
        ]
       },
@@ -5949,7 +5953,7 @@
     ],
     "modelAnswer": {
      "claim": "Dostoevsky settles plot without settling argument: Raskolnikov confesses, but his theory is answered by pity and patience rather than refuted by syllogism. Polyphony means the losing voice remains intelligible and dangerous.",
-     "evidence": "In Part 3 chapter 5 Porfiry already knows and waits, turning detection into moral pressure; in Part 4 chapter 4 Sonya reads Lazarus instead of debating extraordinary people. Raskolnikov's article still sounds coherent in conversation, which is why confession, not counter-argument, ends the novel's action.",
+     "evidence": "In Part 3 chapter 5 Porfiry presses the article conversation and waits, turning detection into moral pressure; in Part 4 chapter 4 Sonya reads Lazarus instead of debating extraordinary people. Raskolnikov's article still sounds coherent in conversation, which is why confession, not counter-argument, ends the novel's action.",
      "counter": "A counter-reading says the epilogue imposes Christian closure and the author does win. The epilogue's haste supports unease; it announces regeneration more than it dramatises it, leaving Bakhtin's claim partly intact."
     },
     "sourceRefs": [
@@ -6150,8 +6154,8 @@
        "text": "Archer and Garnett translations date dialogue that should sound ordinary and current.",
        "sourceRefs": [
         {
-         "sourceId": "cambridge-ibsen-chekhov",
-         "locator": "essays on Ibsen and Chekhov in English translation"
+         "sourceId": "ibsen-chekhov-texts",
+         "locator": "A Doll's House, Act I, in William Archer's translation; The Cherry Orchard, Act II, in Constance Garnett's translation"
         }
        ]
       }
@@ -6448,8 +6452,8 @@
       "locator": "A Doll's House, Act II (the tarantella), in William Archer's translation"
      },
      {
-      "sourceId": "cambridge-ibsen-chekhov",
-      "locator": "essays on Nora's exit and the orchard ensemble scenes"
+      "sourceId": "ibsen-chekhov-texts",
+      "locator": "A Doll's House, Act III (Nora's exit), in William Archer's translation; The Cherry Orchard, Acts II and IV, in Constance Garnett's translation"
      }
     ]
    }
@@ -6548,7 +6552,7 @@
        ]
       },
       {
-       "text": "Rimbaud's vowel sonnet assigns colours to letters, making synaesthesia a programme for visionary poetry.",
+       "text": "Rimbaud's vowel sonnet assigns colours to letters, making synaesthesia — one sense answering another — a programme for visionary poetry.",
        "sourceRefs": [
         {
          "sourceId": "baudelaire-symbolist-texts",
@@ -6629,11 +6633,11 @@
      "title": "Limits and open questions",
      "bullets": [
       {
-       "text": "Reading Baudelaire only in translation loses alexandrine music; the French originals are therefore the assigned texts here, with English comparison in brief quotation only.",
+       "text": "Reading Baudelaire only in translation loses the music of the alexandrine, the twelve-syllable French line; the French originals are therefore the assigned texts here, with English comparison in brief quotation only.",
        "sourceRefs": [
         {
-         "sourceId": "cambridge-baudelaire",
-         "locator": "essays on Baudelaire's verse form and translation"
+         "sourceId": "baudelaire-symbolist-texts",
+         "locator": "Baudelaire, 'Correspondances' and 'Une charogne' in Les Fleurs du mal (French originals)"
         }
        ]
       },
@@ -6939,8 +6943,8 @@
       "locator": "Verlaine, 'Art poétique'; Mallarmé, 'Brise marine' and 'Un coup de dés' (French originals)"
      },
      {
-      "sourceId": "cambridge-baudelaire",
-      "locator": "essays on 'Une charogne', Verlaine, and Mallarmé"
+      "sourceId": "baudelaire-symbolist-texts",
+      "locator": "Baudelaire, 'Une charogne' in Les Fleurs du mal (French original)"
      }
     ]
    }

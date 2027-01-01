@@ -54,7 +54,7 @@
        "sourceRefs": [
         {
          "sourceId": "finnegan-oral-literature",
-         "locator": "on epic and praise"
+         "locator": "ch. 4, 'Poetry and patronage', section 'A note on epic'; ch. 5, 'Panegyric'"
         }
        ]
       },
@@ -63,7 +63,7 @@
        "sourceRefs": [
         {
          "sourceId": "johnson-son-jara",
-         "locator": "on son-Jara tradition and performance"
+         "locator": "introduction and the performance and genealogy discussions of the Son-Jara tradition"
         }
        ]
       }
@@ -87,7 +87,7 @@
        "sourceRefs": [
         {
          "sourceId": "finnegan-oral-literature",
-         "locator": "on praise poetry"
+         "locator": "ch. 5, 'Panegyric', on praise poetry's composers, occasions and delivery"
         }
        ]
       },
@@ -111,7 +111,7 @@
        "sourceRefs": [
         {
          "sourceId": "johnson-son-jara",
-         "locator": "on epic performance and occasion"
+         "locator": "the performance-occasion discussions in Johnson's introduction and notes"
         }
        ]
       },
@@ -120,7 +120,7 @@
        "sourceRefs": [
         {
          "sourceId": "conrad-suntiata",
-         "locator": "on Suntiata versions and genealogy"
+         "locator": "Conrad's introduction, on the versions, genealogy and dating"
         }
        ]
       },
@@ -129,7 +129,7 @@
        "sourceRefs": [
         {
          "sourceId": "finnegan-oral-literature",
-         "locator": "on epic performance"
+         "locator": "ch. 1, 'The oral nature of African unwritten literature', on performance; ch. 4, 'A note on epic'"
         }
        ]
       }
@@ -144,7 +144,7 @@
        "sourceRefs": [
         {
          "sourceId": "finnegan-oral-literature",
-         "locator": "on oral literature as performed literature"
+         "locator": "ch. 1, 'The oral nature of African unwritten literature', on performance, audience and occasion"
         }
        ]
       },
@@ -153,7 +153,7 @@
        "sourceRefs": [
         {
          "sourceId": "johnson-son-jara",
-         "locator": "on son-Jara tradition and performance"
+         "locator": "introduction and the performance and genealogy discussions of the Son-Jara tradition"
         }
        ]
       },
@@ -162,7 +162,7 @@
        "sourceRefs": [
         {
          "sourceId": "conrad-suntiata",
-         "locator": "on Suntiata versions and genealogy"
+         "locator": "Conrad's introduction, on the versions, genealogy and dating"
         }
        ]
       }
@@ -177,7 +177,7 @@
        "sourceRefs": [
         {
          "sourceId": "finnegan-oral-literature",
-         "locator": "on performance"
+         "locator": "ch. 1, 'The oral nature of African unwritten literature', on performance"
         }
        ]
       },
@@ -186,7 +186,7 @@
        "sourceRefs": [
         {
          "sourceId": "conrad-suntiata",
-         "locator": "on Suntiata versions and genealogy"
+         "locator": "Conrad's introduction, on the versions, genealogy and dating"
         }
        ]
       },
@@ -274,7 +274,7 @@
      "sourceRefs": [
       {
        "sourceId": "finnegan-oral-literature",
-       "locator": "on epic and praise"
+       "locator": "ch. 4, 'Poetry and patronage', section 'A note on epic'; ch. 5, 'Panegyric'"
       }
      ]
     },
@@ -296,7 +296,7 @@
      "sourceRefs": [
       {
        "sourceId": "conrad-suntiata",
-       "locator": "on Suntiata versions and genealogy"
+       "locator": "Conrad's introduction, on the versions, genealogy and dating"
       }
      ]
     },
@@ -307,7 +307,7 @@
      "sourceRefs": [
       {
        "sourceId": "johnson-son-jara",
-       "locator": "on son-Jara tradition and performance"
+       "locator": "introduction and the performance and genealogy discussions of the Son-Jara tradition"
       }
      ]
     },
@@ -318,7 +318,7 @@
      "sourceRefs": [
       {
        "sourceId": "finnegan-oral-literature",
-       "locator": "on performance"
+       "locator": "ch. 1, 'The oral nature of African unwritten literature', on performance"
       }
      ]
     },
@@ -340,16 +340,16 @@
      "question": "Sundiata is traditionally performed by whom?",
      "options": [
       "Court scribes writing in Arabic script",
+      "Hereditary griot praise-singers and historians",
       "Itinerant merchants travelling between markets",
-      "Temple priests reciting sacred liturgy",
-      "Hereditary griot praise-singers and historians"
+      "Temple priests reciting sacred liturgy"
      ],
-     "correct": 3,
+     "correct": 1,
      "explanation": "Griots hold genealogy and praise as a hereditary specialism.",
      "sourceRefs": [
       {
        "sourceId": "finnegan-oral-literature",
-       "locator": "on epic and praise"
+       "locator": "ch. 4, 'Poetry and patronage', section 'A note on epic'; ch. 5, 'Panegyric'"
       }
      ]
     },
@@ -377,7 +377,7 @@
      "options": [
       "Rank families and support legitimacy claims",
       "Record market prices and tolls",
-      "Fill time while the musicians rest and retune",
+      "List tribute owed by subject towns",
       "List the hero's weapons and horses"
      ],
      "correct": 0,
@@ -385,7 +385,7 @@
      "sourceRefs": [
       {
        "sourceId": "conrad-suntiata",
-       "locator": "on Suntiata versions and genealogy"
+       "locator": "Conrad's introduction, on the versions, genealogy and dating"
       }
      ]
     },
@@ -395,15 +395,15 @@
      "options": [
       "How Arabic sources copied the epic",
       "That one version is the true original",
-      "Which translation has fewer errors overall",
-      "Variation between performed tellings"
+      "Variation between performed tellings",
+      "Which translation has fewer errors overall"
      ],
-     "correct": 3,
+     "correct": 2,
      "explanation": "Different performers shape episodes differently; no single original emerges.",
      "sourceRefs": [
       {
        "sourceId": "johnson-son-jara",
-       "locator": "on son-Jara tradition and performance"
+       "locator": "introduction and the performance and genealogy discussions of the Son-Jara tradition"
       }
      ]
     },
@@ -412,7 +412,7 @@
      "question": "Sunjata's childhood is marked by what?",
      "options": [
       "Training as a griot musician",
-      "Exile to a distant coastal kingdom",
+      "A prophecy naming Soumaoro as his father",
       "Immediate skill with bow and spear",
       "Inability to walk, then rising with an iron rod"
      ],
@@ -439,7 +439,7 @@
      "sourceRefs": [
       {
        "sourceId": "finnegan-oral-literature",
-       "locator": "on performance"
+       "locator": "ch. 1, 'The oral nature of African unwritten literature', on performance"
       }
      ]
     }
@@ -501,7 +501,7 @@
      },
      {
       "sourceId": "finnegan-oral-literature",
-      "locator": "on epic performance"
+      "locator": "ch. 1, 'The oral nature of African unwritten literature', on performance; ch. 4, 'A note on epic'"
      }
     ]
    }
@@ -549,7 +549,7 @@
        "sourceRefs": [
         {
          "sourceId": "finnegan-oral-literature",
-         "locator": "on praise poetry"
+         "locator": "ch. 5, 'Panegyric', on praise poetry's composers, occasions and delivery"
         }
        ]
       },
@@ -558,7 +558,7 @@
        "sourceRefs": [
         {
          "sourceId": "okpewho-oral-literature",
-         "locator": "on proverb and tale"
+         "locator": "ch. 8, 'Witticisms' (proverbs, riddles); ch. 7, 'Oral Narratives'"
         }
        ]
       },
@@ -567,7 +567,7 @@
        "sourceRefs": [
         {
          "sourceId": "barber-anthropology-texts",
-         "locator": "on texts and publics"
+         "locator": "introduction and the Yoruba oriki chapters, on texts, persons and publics"
         }
        ]
       }
@@ -582,7 +582,7 @@
        "sourceRefs": [
         {
          "sourceId": "finnegan-oral-literature",
-         "locator": "on praise poetry"
+         "locator": "ch. 5, 'Panegyric', on praise poetry's composers, occasions and delivery"
         }
        ]
       },
@@ -591,7 +591,7 @@
        "sourceRefs": [
         {
          "sourceId": "okpewho-oral-literature",
-         "locator": "on folktale"
+         "locator": "ch. 7, 'Oral Narratives', on tale categories and storytelling"
         }
        ]
       },
@@ -600,7 +600,7 @@
        "sourceRefs": [
         {
          "sourceId": "barber-anthropology-texts",
-         "locator": "on proverb performance"
+         "locator": "the proverb and oriki chapters, on performance and publics"
         }
        ]
       }
@@ -615,7 +615,7 @@
        "sourceRefs": [
         {
          "sourceId": "finnegan-oral-literature",
-         "locator": "on praise poetry"
+         "locator": "ch. 5, 'Panegyric', on praise poetry's composers, occasions and delivery"
         }
        ]
       },
@@ -624,7 +624,7 @@
        "sourceRefs": [
         {
          "sourceId": "okpewho-oral-literature",
-         "locator": "on short forms"
+         "locator": "ch. 8, 'Witticisms', on proverbs, riddles, puns and tongue-twisters"
         }
        ]
       },
@@ -633,7 +633,7 @@
        "sourceRefs": [
         {
          "sourceId": "okpewho-oral-literature",
-         "locator": "on folktale"
+         "locator": "ch. 7, 'Oral Narratives', on tale categories and storytelling"
         }
        ]
       }
@@ -648,7 +648,7 @@
        "sourceRefs": [
         {
          "sourceId": "finnegan-oral-literature",
-         "locator": "on oral literature as performed literature"
+         "locator": "ch. 1, 'The oral nature of African unwritten literature', on performance, audience and occasion"
         }
        ]
       },
@@ -657,7 +657,7 @@
        "sourceRefs": [
         {
          "sourceId": "okpewho-oral-literature",
-         "locator": "on oral forms and continuity"
+         "locator": "part three, 'The Survival of Oral Literature': ch. 10, 'Oral Literature and Modern African Literature'"
         }
        ]
       },
@@ -666,7 +666,7 @@
        "sourceRefs": [
         {
          "sourceId": "barber-anthropology-texts",
-         "locator": "on oríkì and publics"
+         "locator": "the Yoruba oriki chapters, on praise names and publics"
         }
        ]
       }
@@ -681,7 +681,7 @@
        "sourceRefs": [
         {
          "sourceId": "finnegan-oral-literature",
-         "locator": "on performance"
+         "locator": "ch. 1, 'The oral nature of African unwritten literature', on performance"
         }
        ]
       },
@@ -690,7 +690,7 @@
        "sourceRefs": [
         {
          "sourceId": "barber-anthropology-texts",
-         "locator": "on archives and mediation"
+         "locator": "the chapters on archives, print and mediation"
         }
        ]
       },
@@ -699,7 +699,7 @@
        "sourceRefs": [
         {
          "sourceId": "okpewho-oral-literature",
-         "locator": "on praise poetry"
+         "locator": "ch. 6, 'Songs and Chants', on praise and salutation poetry"
         }
        ]
       }
@@ -771,7 +771,7 @@
      "sourceRefs": [
       {
        "sourceId": "finnegan-oral-literature",
-       "locator": "on praise poetry"
+       "locator": "ch. 5, 'Panegyric', on praise poetry's composers, occasions and delivery"
       }
      ]
     },
@@ -782,7 +782,7 @@
      "sourceRefs": [
       {
        "sourceId": "finnegan-oral-literature",
-       "locator": "on praise poetry"
+       "locator": "ch. 5, 'Panegyric', on praise poetry's composers, occasions and delivery"
       }
      ]
     },
@@ -793,7 +793,7 @@
      "sourceRefs": [
       {
        "sourceId": "barber-anthropology-texts",
-       "locator": "on proverb performance"
+       "locator": "the proverb and oriki chapters, on performance and publics"
       }
      ]
     },
@@ -815,7 +815,7 @@
      "sourceRefs": [
       {
        "sourceId": "finnegan-oral-literature",
-       "locator": "on performance and collecting"
+       "locator": "ch. 1, on performance; ch. 2, 'The perception of African oral literature', on early collections"
       }
      ]
     },
@@ -826,7 +826,7 @@
      "sourceRefs": [
       {
        "sourceId": "okpewho-oral-literature",
-       "locator": "on oral forms and continuity"
+       "locator": "part three, 'The Survival of Oral Literature': ch. 10, 'Oral Literature and Modern African Literature'"
       }
      ]
     }
@@ -846,7 +846,7 @@
      "sourceRefs": [
       {
        "sourceId": "finnegan-oral-literature",
-       "locator": "on praise poetry"
+       "locator": "ch. 5, 'Panegyric', on praise poetry's composers, occasions and delivery"
       }
      ]
     },
@@ -864,7 +864,7 @@
      "sourceRefs": [
       {
        "sourceId": "finnegan-oral-literature",
-       "locator": "on praise poetry"
+       "locator": "ch. 5, 'Panegyric', on praise poetry's composers, occasions and delivery"
       }
      ]
     },
@@ -875,14 +875,14 @@
       "Argue by precedent with communal authority",
       "Delay proceedings until elders arrive from neighbouring towns",
       "Translate the case into another language for the court",
-      "Show off memorised vocabulary lists and rare words"
+      "Display schooling in written rhetoric"
      ],
      "correct": 0,
      "explanation": "The proverb lends shared authority to the speaker's point.",
      "sourceRefs": [
       {
        "sourceId": "barber-anthropology-texts",
-       "locator": "on proverb performance"
+       "locator": "the proverb and oriki chapters, on performance and publics"
       }
      ]
     },
@@ -910,7 +910,7 @@
      "options": [
       "The author's praise-singer training",
       "Colonial collecting, selection, and translation",
-      "Its status as a modern novel",
+      "Its translation into French for Paris readers",
       "Its first publication in a Gold Coast newspaper for school readers"
      ],
      "correct": 1,
@@ -918,7 +918,7 @@
      "sourceRefs": [
       {
        "sourceId": "finnegan-oral-literature",
-       "locator": "on performance and collecting"
+       "locator": "ch. 1, on performance; ch. 2, 'The perception of African oral literature', on early collections"
       }
      ]
     },
@@ -936,7 +936,7 @@
      "sourceRefs": [
       {
        "sourceId": "barber-anthropology-texts",
-       "locator": "on oríkì and publics"
+       "locator": "the Yoruba oriki chapters, on praise names and publics"
       }
      ]
     }
@@ -984,17 +984,17 @@
     ],
     "modelAnswer": {
      "claim": "The Shaka izibongo praise Shaka and warn him at once: epithets that summon his deeds also set the standard he can be judged against.",
-     "evidence": "The praise lines accumulate allusive epithets for battles, generosity and terror rather than narrating one event, so the imbongi’s public performance obliges the king before the court that hears it.",
+     "evidence": "The praise lines accumulate allusive epithets for battles, ferocity and terror rather than narrating one event in order, so the imbongi's public performance obliges the king before the court that hears it.",
      "counter": "The anthology excerpt strips out music, gesture and audience response, and the performer’s name and occasion may not be recorded, so claims about this performance’s effect stay provisional."
     },
     "sourceRefs": [
      {
       "sourceId": "finnegan-oral-literature",
-      "locator": "on praise poetry"
+      "locator": "ch. 5, 'Panegyric', on praise poetry's composers, occasions and delivery"
      },
      {
       "sourceId": "barber-anthropology-texts",
-      "locator": "on oríkì and publics"
+      "locator": "the Yoruba oriki chapters, on praise names and publics"
      }
     ]
    }
@@ -1042,7 +1042,7 @@
        "sourceRefs": [
         {
          "sourceId": "mazrui-shariff-swahili",
-         "locator": "on Swahili identity and script"
+         "locator": "the chapters on ajami and Latin script and Swahili identity"
         }
        ]
       },
@@ -1060,7 +1060,7 @@
        "sourceRefs": [
         {
          "sourceId": "encyclopaedia-aethiopica",
-         "locator": "entries on Kebra Nagast and Ge’ez literature"
+         "locator": "entries 'Kebra Nagast' and 'Ge'ez literature'"
         }
        ]
       }
@@ -1084,7 +1084,7 @@
        "sourceRefs": [
         {
          "sourceId": "biersteker-kujibizana",
-         "locator": "on Muyaka bin Haji"
+         "locator": "the Muyaka bin Haji chapters, on kujibizana exchange poetry"
         }
        ]
       },
@@ -1093,7 +1093,7 @@
        "sourceRefs": [
         {
          "sourceId": "kebra-nagast-budge",
-         "locator": "chapters on Makeda, Solomon and Menelik in Budge's translation"
+         "locator": "the Makeda, Solomon and Menelik chapters in Budge's translation"
         }
        ]
       }
@@ -1117,7 +1117,7 @@
        "sourceRefs": [
         {
          "sourceId": "mazrui-shariff-swahili",
-         "locator": "on script and identity"
+         "locator": "the chapters on ajami and Latin script and Swahili identity"
         }
        ]
       },
@@ -1126,7 +1126,7 @@
        "sourceRefs": [
         {
          "sourceId": "mazrui-shariff-swahili",
-         "locator": "on modern Swahili prose"
+         "locator": "the Shaaban Robert and modern Swahili prose chapters"
         }
        ]
       }
@@ -1141,7 +1141,7 @@
        "sourceRefs": [
         {
          "sourceId": "biersteker-kujibizana",
-         "locator": "on Kiswahili poetry, language and power"
+         "locator": "introduction and the Muyaka chapters, on language and power in Kiswahili poetry"
         }
        ]
       },
@@ -1150,7 +1150,7 @@
        "sourceRefs": [
         {
          "sourceId": "mazrui-shariff-swahili",
-         "locator": "on Swahili idiom, script and identity"
+         "locator": "the chapters on Swahili idiom, script and identity"
         }
        ]
       },
@@ -1159,7 +1159,7 @@
        "sourceRefs": [
         {
          "sourceId": "encyclopaedia-aethiopica",
-         "locator": "entries on Kebra Nagast"
+         "locator": "entry 'Kebra Nagast'"
         }
        ]
       }
@@ -1174,7 +1174,7 @@
        "sourceRefs": [
         {
          "sourceId": "biersteker-kujibizana",
-         "locator": "on Kiswahili poetry, language and power"
+         "locator": "introduction and the Muyaka chapters, on language and power in Kiswahili poetry"
         }
        ]
       },
@@ -1183,20 +1183,24 @@
        "sourceRefs": [
         {
          "sourceId": "encyclopaedia-aethiopica",
-         "locator": "entries on Kebra Nagast"
+         "locator": "entry 'Kebra Nagast'"
         }
        ]
       },
       {
-       "text": "Modern Swahili and Amharic works remain under-translated, so excerpt choice skews the picture toward what translators have carried into English.",
+       "text": "Modern Swahili and Amharic works remain under-translated — Haddis Alemayehu's Fiqir Iske Meqabir reached English as Love Unto Crypt only in 2005 — so excerpt choice skews the picture toward what translators have carried into English.",
        "sourceRefs": [
         {
          "sourceId": "mazrui-shariff-swahili",
-         "locator": "on Swahili idiom, script and identity"
+         "locator": "the chapters on Swahili idiom, script and identity"
         },
         {
          "sourceId": "encyclopaedia-aethiopica",
-         "locator": "entries on Amharic literature"
+         "locator": "entry 'Amharic literature'"
+        },
+        {
+         "sourceId": "haddis-love-crypt",
+         "locator": "Love Unto Crypt, trans. Sisay Ayenew (2005), title page and opening chapters"
         }
        ]
       }
@@ -1270,7 +1274,7 @@
      "id": "haddis-love-crypt",
      "title": "Love Unto Crypt (Fiqir Iske Meqabir)",
      "author": "Haddis Alemayehu, trans. Sisay Ayenew",
-     "publisher": "AuthorHouse (2005)",
+     "publisher": "English translation, 2005",
      "kind": "primary-text"
     }
    ],
@@ -1282,7 +1286,7 @@
      "sourceRefs": [
       {
        "sourceId": "mazrui-shariff-swahili",
-       "locator": "on script and identity"
+       "locator": "the chapters on ajami and Latin script and Swahili identity"
       }
      ]
     },
@@ -1304,7 +1308,7 @@
      "sourceRefs": [
       {
        "sourceId": "biersteker-kujibizana",
-       "locator": "on Muyaka bin Haji"
+       "locator": "the Muyaka bin Haji chapters, on kujibizana exchange poetry"
       }
      ]
     },
@@ -1315,7 +1319,7 @@
      "sourceRefs": [
       {
        "sourceId": "kebra-nagast-budge",
-       "locator": "chapters on Makeda, Solomon and Menelik in Budge's translation"
+       "locator": "the Makeda, Solomon and Menelik chapters in Budge's translation"
       }
      ]
     },
@@ -1326,7 +1330,7 @@
      "sourceRefs": [
       {
        "sourceId": "encyclopaedia-aethiopica",
-       "locator": "entries on Ge’ez literature"
+       "locator": "entry 'Ge'ez literature'"
       }
      ]
     },
@@ -1337,7 +1341,7 @@
      "sourceRefs": [
       {
        "sourceId": "mazrui-shariff-swahili",
-       "locator": "on modern Swahili prose"
+       "locator": "the Shaaban Robert and modern Swahili prose chapters"
       }
      ]
     }
@@ -1375,7 +1379,7 @@
      "sourceRefs": [
       {
        "sourceId": "biersteker-kujibizana",
-       "locator": "on Muyaka bin Haji"
+       "locator": "the Muyaka bin Haji chapters, on kujibizana exchange poetry"
       }
      ]
     },
@@ -1393,7 +1397,7 @@
      "sourceRefs": [
       {
        "sourceId": "kebra-nagast-budge",
-       "locator": "chapters on Makeda, Solomon and Menelik in Budge's translation"
+       "locator": "the Makeda, Solomon and Menelik chapters in Budge's translation"
       }
      ]
     },
@@ -1411,7 +1415,7 @@
      "sourceRefs": [
       {
        "sourceId": "encyclopaedia-aethiopica",
-       "locator": "entries on Ge’ez literature"
+       "locator": "entry 'Ge'ez literature'"
       }
      ]
     },
@@ -1429,7 +1433,7 @@
      "sourceRefs": [
       {
        "sourceId": "biersteker-kujibizana",
-       "locator": "on Kiswahili poetry, language and power"
+       "locator": "introduction and the Muyaka chapters, on language and power in Kiswahili poetry"
       }
      ]
     },
@@ -1438,9 +1442,9 @@
      "question": "These traditions together disprove which claim?",
      "options": [
       "African literature begins with European print",
-      "Translation changes a text's audience",
-      "Manuscripts can survive for centuries",
-      "Poetry can be memorised, recited and sung in public"
+      "Swahili had no written literature before the Latin script",
+      "Ethiopian writing began with missionary schools",
+      "Ajami was used only for trade accounts, never poetry"
      ],
      "correct": 0,
      "explanation": "Both traditions predate European presses in Africa.",
@@ -1451,7 +1455,7 @@
       },
       {
        "sourceId": "encyclopaedia-aethiopica",
-       "locator": "entries on Kebra Nagast"
+       "locator": "entry 'Kebra Nagast'"
       }
      ]
     }
@@ -1509,7 +1513,7 @@
      },
      {
       "sourceId": "kebra-nagast-budge",
-      "locator": "chapters on Makeda, Solomon and Menelik in Budge's translation"
+      "locator": "the Makeda, Solomon and Menelik chapters in Budge's translation"
      }
     ]
    }
@@ -1541,12 +1545,12 @@
     "sixtySeconds": "Equiano published in 1789; mission presses and African newspapers built reading publics in African and European languages; Mofolo wrote a Sesotho novel of Chaka. Onitsha pamphleteers then sold cheap stories to urban readers. The famous African novel inherited these publics and genres."
    },
    "primary": {
-    "work": "Olaudah Equiano, The Interesting Narrative (1789), excerpts; Ogali A. Ogali, Veronica My Daughter (1956), excerpt via Obiechina; Thomas Mofolo, Chaka (1925), excerpt",
-    "edition": "1789 London edition (open reprints); Obiechina anthology excerpts; Heinemann edition of Kunene translation",
+    "work": "Olaudah Equiano, The Interesting Narrative (1789), excerpts; Ogali A. Ogali, Veronica My Daughter (1956), discussed by Obiechina, with an Ogali pamphlet excerpt in his anthology; Thomas Mofolo, Chaka (1925), excerpt",
+    "edition": "1789 London edition (open reprints); Onitsha Market Literature, ed. Emmanuel Obiechina (Heinemann, 1972), pamphlet excerpt; Heinemann edition of Kunene translation",
     "translator": "Daniel P. Kunene (Mofolo); Equiano and Ogali wrote in English",
     "rights": "in-copyright-brief-quote",
     "excerpt": null,
-    "readingNote": "Read the Equiano excerpt first (openly available in library and online editions; the 1789 text is public domain), then the pamphlet and Mofolo excerpts in the assigned anthology and translation. The pamphlet and Kunene translation are in copyright: quote briefly."
+    "readingNote": "Read the Equiano excerpt first (openly available in library and online editions; the 1789 text is public domain), then the Ogali pamphlet excerpt in Obiechina's Onitsha Market Literature anthology and the Mofolo excerpt in Kunene's translation. The pamphlet and Kunene translation are in copyright: quote briefly."
    },
    "sections": [
     {
@@ -1558,7 +1562,7 @@
        "sourceRefs": [
         {
          "sourceId": "equiano-narrative",
-         "locator": "opening chapters"
+         "locator": "vol. I, opening chapters: childhood, kidnapping and the Middle Passage"
         }
        ]
       },
@@ -1567,7 +1571,7 @@
        "sourceRefs": [
         {
          "sourceId": "barber-hidden-histories",
-         "locator": "chapters on print and literacy"
+         "locator": "the introduction and the newspaper and pamphlet chapters"
         }
        ]
       },
@@ -1576,7 +1580,7 @@
        "sourceRefs": [
         {
          "sourceId": "obiechina-popular-literature",
-         "locator": "on Onitsha market pamphlets"
+         "locator": "the Onitsha pamphlet chapters, incl. Ogali's Veronica My Daughter"
         }
        ]
       }
@@ -1600,7 +1604,7 @@
        "sourceRefs": [
         {
          "sourceId": "obiechina-popular-literature",
-         "locator": "on pamphlet themes"
+         "locator": "the chapters on pamphlet themes: courtship, money and advice"
         }
        ]
       },
@@ -1624,7 +1628,7 @@
        "sourceRefs": [
         {
          "sourceId": "obiechina-popular-literature",
-         "locator": "on production and sale"
+         "locator": "the chapters on pamphlet production, pricing and market sale"
         }
        ]
       },
@@ -1633,7 +1637,7 @@
        "sourceRefs": [
         {
          "sourceId": "newell-literary-culture-ghana",
-         "locator": "on newspaper culture"
+         "locator": "the Gold Coast newspaper chapters"
         }
        ]
       },
@@ -1642,7 +1646,7 @@
        "sourceRefs": [
         {
          "sourceId": "barber-hidden-histories",
-         "locator": "chapters on language and print"
+         "locator": "the chapters on African-language print and literacy"
         }
        ]
       }
@@ -1657,7 +1661,7 @@
        "sourceRefs": [
         {
          "sourceId": "obiechina-popular-literature",
-         "locator": "on Onitsha market pamphlets"
+         "locator": "the Onitsha pamphlet chapters, incl. Ogali's Veronica My Daughter"
         }
        ]
       },
@@ -1666,7 +1670,7 @@
        "sourceRefs": [
         {
          "sourceId": "newell-literary-culture-ghana",
-         "locator": "on literary culture in colonial Ghana"
+         "locator": "the newspaper and reading-club chapters on colonial Ghana"
         }
        ]
       },
@@ -1675,7 +1679,7 @@
        "sourceRefs": [
         {
          "sourceId": "barber-hidden-histories",
-         "locator": "chapters on African print cultures and literacy"
+         "locator": "introduction, 'Hidden histories of African print cultures'"
         }
        ]
       }
@@ -1690,7 +1694,7 @@
        "sourceRefs": [
         {
          "sourceId": "obiechina-popular-literature",
-         "locator": "on Onitsha market pamphlets"
+         "locator": "the Onitsha pamphlet chapters, incl. Ogali's Veronica My Daughter"
         }
        ]
       },
@@ -1699,7 +1703,7 @@
        "sourceRefs": [
         {
          "sourceId": "carretta-equiano",
-         "locator": "on Equiano biography and birthplace debate"
+         "locator": "the chapters on Equiano's birthplace and the Carretta-Lovejoy debate"
         }
        ]
       },
@@ -1794,7 +1798,7 @@
      "sourceRefs": [
       {
        "sourceId": "equiano-narrative",
-       "locator": "opening chapters"
+       "locator": "vol. I, opening chapters: childhood, kidnapping and the Middle Passage"
       }
      ]
     },
@@ -1805,7 +1809,7 @@
      "sourceRefs": [
       {
        "sourceId": "barber-hidden-histories",
-       "locator": "chapters on language and print"
+       "locator": "the chapters on African-language print and literacy"
       }
      ]
     },
@@ -1816,7 +1820,7 @@
      "sourceRefs": [
       {
        "sourceId": "obiechina-popular-literature",
-       "locator": "on pamphlet themes"
+       "locator": "the chapters on pamphlet themes: courtship, money and advice"
       }
      ]
     },
@@ -1838,7 +1842,7 @@
      "sourceRefs": [
       {
        "sourceId": "obiechina-popular-literature",
-       "locator": "on Onitsha market pamphlets"
+       "locator": "the Onitsha pamphlet chapters, incl. Ogali's Veronica My Daughter"
       }
      ]
     },
@@ -1849,7 +1853,7 @@
      "sourceRefs": [
       {
        "sourceId": "obiechina-popular-literature",
-       "locator": "on Onitsha market pamphlets"
+       "locator": "the Onitsha pamphlet chapters, incl. Ogali's Veronica My Daughter"
       }
      ]
     }
@@ -1869,7 +1873,7 @@
      "sourceRefs": [
       {
        "sourceId": "equiano-narrative",
-       "locator": "opening chapters"
+       "locator": "vol. I, opening chapters: childhood, kidnapping and the Middle Passage"
       }
      ]
     },
@@ -1887,7 +1891,7 @@
      "sourceRefs": [
       {
        "sourceId": "obiechina-popular-literature",
-       "locator": "on Onitsha market pamphlets"
+       "locator": "the Onitsha pamphlet chapters, incl. Ogali's Veronica My Daughter"
       }
      ]
     },
@@ -1914,16 +1918,16 @@
      "question": "Missionary printing affected African languages by doing what?",
      "options": [
       "Standardising spelling and dialect choice",
-      "Discouraging written use of African languages",
-      "Replacing them with Latin in mission schools",
-      "Printing chiefly in European languages for schools"
+      "Abolishing oral storytelling in mission areas",
+      "Translating every African text into Latin",
+      "Printing chiefly for European administrators"
      ],
      "correct": 0,
      "explanation": "Presses fixed orthographies as they printed readers and scripture.",
      "sourceRefs": [
       {
        "sourceId": "barber-hidden-histories",
-       "locator": "chapters on language and print"
+       "locator": "the chapters on African-language print and literacy"
       }
      ]
     },
@@ -1941,7 +1945,7 @@
      "sourceRefs": [
       {
        "sourceId": "newell-literary-culture-ghana",
-       "locator": "on literary culture in colonial Ghana"
+       "locator": "the newspaper and reading-club chapters on colonial Ghana"
       }
      ]
     },
@@ -1959,7 +1963,7 @@
      "sourceRefs": [
       {
        "sourceId": "obiechina-popular-literature",
-       "locator": "on Onitsha market pamphlets"
+       "locator": "the Onitsha pamphlet chapters, incl. Ogali's Veronica My Daughter"
       }
      ]
     }
@@ -1967,7 +1971,7 @@
    "practice": {
     "id": "AF4-P1",
     "title": "Pamphlet or novel?",
-    "prompt": "Take the Veronica My Daughter excerpt. Argue how its length, address to readers, and moralising suit market sale, and why judging it as a failed novel misses its genre.",
+    "prompt": "Take the Ogali pamphlet excerpt in Obiechina's anthology, read beside his account of Veronica My Daughter. Argue how its length, address to readers, and moralising suit market sale, and why judging it as a failed novel misses its genre.",
     "answerSections": [
      {
       "id": "claim",
@@ -2006,14 +2010,14 @@
      }
     ],
     "modelAnswer": {
-     "claim": "Veronica My Daughter is built for quick sale and shared reading, so its direct moral address is a feature, not clumsiness.",
+     "claim": "The Ogali pamphlet is built for quick sale and shared reading, so its direct moral address is a feature, not clumsiness.",
      "evidence": "Short episodes, clear stakes in courtship and money, and advice addressed to young readers suit the school-leaver and urban market buyers Obiechina describes.",
      "counter": "It still borrows courtship plotting from longer fiction, so genre boundaries stay porous."
     },
     "sourceRefs": [
      {
       "sourceId": "obiechina-popular-literature",
-      "locator": "on pamphlet themes"
+      "locator": "the chapters on pamphlet themes: courtship, money and advice"
      }
     ]
    }
@@ -2032,7 +2036,7 @@
    "entry": {
     "invitation": "In 1930s Paris, three Black students from Senegal, Martinique, and French Guiana made French carry Black pride instead of assimilation.",
     "whyItMatters": "Négritude is a founding moment of modern Black literature and a case study in reclaiming a colonial language. Its critics, including Fanon, are part of the module, not an afterthought.",
-    "shortAnswer": "Négritude emerged among Black students in Paris in the 1930s. Léopold Sédar Senghor of Senegal, Aimé Césaire of Martinique, and Léon-Gontran Damas of French Guiana rejected assimilation, the French colonial demand that colonised people become culturally French. Césaire's long poem Notebook of a Return to the Native Land, published in 1939, moves through anger, surreal imagery, and affirmation of Black identity, and it gave the movement its name in print. Senghor wrote lyric poems joining African imagery to French verse forms and later argued for a distinctive Black mode of feeling. Damas's Pigments attacked colonial respectability with irony and rhythm drawn from music. Jean-Paul Sartre praised the movement in 1948 while calling it a stage to be surpassed. Frantz Fanon and later Wole Soyinka criticised any fixed essence of Blackness. The debate itself shaped later African and Caribbean writing.",
+    "shortAnswer": "Négritude emerged among Black students in Paris in the 1930s. Léopold Sédar Senghor of Senegal, Aimé Césaire of Martinique, and Léon-Gontran Damas of French Guiana rejected assimilation, the French colonial demand that colonised people become culturally French. Césaire's long poem Notebook of a Return to the Native Land, published in 1939, moves through anger, surreal imagery, and affirmation of Black identity, and it gave the movement, whose name Césaire had first used in print in the student journal L'Étudiant noir in 1935, its central poem. Senghor wrote lyric poems joining African imagery to French verse forms and later argued for a distinctive Black mode of feeling. Damas's Pigments attacked colonial respectability with irony and rhythm drawn from music. Jean-Paul Sartre praised the movement in 1948 while calling it a stage to be surpassed. Frantz Fanon and later Wole Soyinka criticised any fixed essence of Blackness. The debate itself shaped later African and Caribbean writing.",
     "canSay": [
      "Négritude began in 1930s Paris among Senghor, Césaire, and Damas.",
      "Césaire's Notebook (1939) is the movement's central long poem.",
@@ -2062,16 +2066,16 @@
        "sourceRefs": [
         {
          "sourceId": "irele-african-experience",
-         "locator": "on Négritude"
+         "locator": "the Negritude chapters, on Senghor, Cesaire and Damas"
         }
        ]
       },
       {
-       "text": "Paris in the 1930s joined African, Caribbean, and African American writers and musicians in shared journals and salons.",
+       "text": "Paris in the 1930s joined African, Caribbean, and African American writers and musicians in shared journals and salons, among them Paulette Nardal, whose salon and journalism linked the students to Harlem Renaissance writing.",
        "sourceRefs": [
         {
          "sourceId": "edwards-practice-diaspora",
-         "locator": "on Paris and diaspora"
+         "locator": "the Paris chapters, on La Revue du monde noir and black internationalism"
         }
        ]
       },
@@ -2080,7 +2084,7 @@
        "sourceRefs": [
         {
          "sourceId": "irele-african-experience",
-         "locator": "on Francophone writing"
+         "locator": "the francophone-writing chapters, on Paris and the colonial novel"
         }
        ]
       }
@@ -2104,7 +2108,11 @@
        "sourceRefs": [
         {
          "sourceId": "irele-african-experience",
-         "locator": "on Senghor poetry and theory"
+         "locator": "the Senghor chapter, on his poetry and theory of Negritude"
+        },
+        {
+         "sourceId": "senghor-selected-poems",
+         "locator": "the Senghor poems in Reed and Wake's translation"
         }
        ]
       },
@@ -2137,7 +2145,7 @@
        "sourceRefs": [
         {
          "sourceId": "irele-african-experience",
-         "locator": "on Senghor’s poetics"
+         "locator": "the Senghor chapter, on his poetics"
         }
        ]
       },
@@ -2146,7 +2154,7 @@
        "sourceRefs": [
         {
          "sourceId": "edwards-practice-diaspora",
-         "locator": "on surrealism and diaspora"
+         "locator": "the Cesaire and surrealism chapters"
         }
        ]
       }
@@ -2161,7 +2169,7 @@
        "sourceRefs": [
         {
          "sourceId": "irele-african-experience",
-         "locator": "on Négritude"
+         "locator": "the Negritude chapters, on Senghor, Cesaire and Damas"
         }
        ]
       },
@@ -2170,7 +2178,7 @@
        "sourceRefs": [
         {
          "sourceId": "edwards-practice-diaspora",
-         "locator": "on diaspora, translation and Paris"
+         "locator": "introduction and the Paris chapters, on translation and diaspora"
         }
        ]
       },
@@ -2194,16 +2202,16 @@
        "sourceRefs": [
         {
          "sourceId": "irele-african-experience",
-         "locator": "on Senghor poetry and theory"
+         "locator": "the Senghor chapter, on his poetry and theory of Negritude"
         }
        ]
       },
       {
-       "text": "The movement centred male poet-statesmen; women writers of the period receive less attention in standard accounts.",
+       "text": "Standard accounts centre the three male founders; Paulette Nardal's salon, translation and journalism, and her sister Jane Nardal's essays, were part of the movement's making and receive less attention.",
        "sourceRefs": [
         {
          "sourceId": "irele-african-experience",
-         "locator": "on Francophone writing"
+         "locator": "the francophone-writing chapters, on Paris and the colonial novel"
         }
        ]
       },
@@ -2298,7 +2306,7 @@
      "sourceRefs": [
       {
        "sourceId": "irele-african-experience",
-       "locator": "on Négritude"
+       "locator": "the Negritude chapters, on Senghor, Cesaire and Damas"
       }
      ]
     },
@@ -2309,7 +2317,7 @@
      "sourceRefs": [
       {
        "sourceId": "irele-african-experience",
-       "locator": "on Négritude"
+       "locator": "the Negritude chapters, on Senghor, Cesaire and Damas"
       }
      ]
     },
@@ -2331,7 +2339,7 @@
      "sourceRefs": [
       {
        "sourceId": "irele-african-experience",
-       "locator": "on Négritude"
+       "locator": "the Negritude chapters, on Senghor, Cesaire and Damas"
       }
      ]
     },
@@ -2342,7 +2350,7 @@
      "sourceRefs": [
       {
        "sourceId": "irele-african-experience",
-       "locator": "on Francophone writing"
+       "locator": "the francophone-writing chapters, on Paris and the colonial novel"
       }
      ]
     },
@@ -2353,7 +2361,7 @@
      "sourceRefs": [
       {
        "sourceId": "edwards-practice-diaspora",
-       "locator": "on diaspora, translation and Paris"
+       "locator": "introduction and the Paris chapters, on translation and diaspora"
       }
      ]
     }
@@ -2373,7 +2381,7 @@
      "sourceRefs": [
       {
        "sourceId": "irele-african-experience",
-       "locator": "on Négritude"
+       "locator": "the Negritude chapters, on Senghor, Cesaire and Damas"
       }
      ]
     },
@@ -2391,7 +2399,7 @@
      "sourceRefs": [
       {
        "sourceId": "irele-african-experience",
-       "locator": "on Francophone writing"
+       "locator": "the francophone-writing chapters, on Paris and the colonial novel"
       }
      ]
     },
@@ -2409,7 +2417,7 @@
      "sourceRefs": [
       {
        "sourceId": "irele-african-experience",
-       "locator": "on Négritude"
+       "locator": "the Negritude chapters, on Senghor, Cesaire and Damas"
       }
      ]
     },
@@ -2445,7 +2453,7 @@
      "sourceRefs": [
       {
        "sourceId": "edwards-practice-diaspora",
-       "locator": "on diaspora, translation and Paris"
+       "locator": "introduction and the Paris chapters, on translation and diaspora"
       }
      ]
     },
@@ -2525,7 +2533,7 @@
      },
      {
       "sourceId": "irele-african-experience",
-      "locator": "on Négritude"
+      "locator": "the Negritude chapters, on Senghor, Cesaire and Damas"
      }
     ]
    }
@@ -2542,22 +2550,22 @@
    "hours": 11.5,
    "accelerated": true,
    "entry": {
-    "invitation": "An Igbo village is rendered from inside, in its own proverbs, before the missionaries and the District Commissioner arrive.",
+    "invitation": "Umuofia, a clan of nine Igbo villages, is rendered from inside, in its own proverbs, before the missionaries and the District Commissioner arrive.",
     "whyItMatters": "Things Fall Apart (1958) is the most widely read African novel in English. Its answer to colonial fiction is formal: whose language, whose proverbs, and whose point of view organise the story.",
-    "shortAnswer": "Chinua Achebe's Things Fall Apart, published in 1958, tells of Okonkwo, a proud Igbo wrestler and farmer in the village of Umuofia, whose fear of resembling his unsuccessful father drives him to rigidity and violence. The first part builds Igbo society from inside: farming, wrestling, marriage, the egwugwu masquerade court, proverbs, and the personal god called chi. Exile after an accidental killing forms the second part. In the third, missionaries and colonial administration divide the village, and Okonkwo's final resistance ends in his death, which his own community cannot honour. Achebe wrote against colonial novels such as Joseph Conrad's Heart of Darkness and Joyce Cary's Mister Johnson, which he argued denied Africans full humanity and interior life. His essay An Image of Africa made that charge directly. The novel answers in form: Igbo speech patterns and proverbs shape the English narration, and the closing shift to the District Commissioner's viewpoint exposes how colonial writing would shrink Okonkwo's life to a paragraph.",
+    "shortAnswer": "Chinua Achebe's Things Fall Apart, published in 1958, tells of Okonkwo, a proud Igbo wrestler and farmer in Umuofia, a clan of nine villages, whose fear of resembling his unsuccessful father drives him to rigidity and violence. The first part builds Igbo society from inside: farming, wrestling, marriage, the egwugwu masquerade court, proverbs, and the personal god called chi. Exile after an accidental killing forms the second part. In the third, missionaries and colonial administration divide the clan, and Okonkwo's final resistance ends in his suicide by hanging — an abomination in Igbo custom, so his own people cannot touch or bury his body. Achebe wrote against colonial fiction: at university in Ibadan he had read Joyce Cary's Mister Johnson and recoiled from its Nigerian protagonist as a buffoon, an experience he later recounted; separately, his 1975 lecture 'An Image of Africa: Racism in Conrad's Heart of Darkness' charged Conrad directly with racism, calling him a thoroughgoing racist whose Africa dehumanises Africans. Cary is not the subject of that essay. Critics such as Cedric Watts have defended Conrad in reply, arguing that Marlow is not Conrad and that the tale criticises racial prejudice and imperialism. The novel answers in form: Igbo speech patterns and proverbs shape the English narration, and the closing shift to the District Commissioner's viewpoint exposes how colonial writing would shrink Okonkwo's life to a paragraph.",
     "canSay": [
      "The novel's three parts move from Igbo world to exile to colonial rupture.",
      "Proverbs and Igbo speech shape Achebe's English narration.",
-     "Achebe charged Conrad with denying Africans full humanity."
+     "Achebe's 'An Image of Africa' charged Conrad with racism and dehumanising Africans; Cedric Watts defended Conrad against that charge."
     ],
     "shouldNotClaim": [
-     "Do not read Umuofia as a timeless, unchanging village.",
+     "Do not read Umuofia, a clan of nine villages, as a timeless, unchanging village, or Okonkwo's suicide as a death his community could honour.",
      "Do not treat Okonkwo as a simple hero or simple villain."
     ],
-    "sixtySeconds": "Things Fall Apart renders Igbo society from inside through proverb, ritual, and Okonkwo's driven character. Colonial arrival breaks the village and Okonkwo with it. Achebe answers Conrad and Cary in form as well as theme, ending with the District Commissioner's reductive book."
+    "sixtySeconds": "Things Fall Apart renders Igbo society from inside through proverb, ritual, and Okonkwo's driven character. Colonial arrival breaks the clan and Okonkwo with it, ending in his suicide, which Igbo custom forbids his people to bury. Achebe answers Conrad, whom his essay charged with racism, and Cary, whose Mister Johnson he had recoiled from at Ibadan, in form as well as theme, ending with the District Commissioner's reductive book."
    },
    "primary": {
-    "work": "Chinua Achebe, Things Fall Apart (1958); Achebe, An Image of Africa, excerpt; Joseph Conrad, Heart of Darkness, short excerpt",
+    "work": "Chinua Achebe, Things Fall Apart (1958); Achebe, 'An Image of Africa: Racism in Conrad's Heart of Darkness' (1975 lecture, published 1977), excerpt; Joseph Conrad, Heart of Darkness, short excerpt; Joyce Cary's Mister Johnson discussed through Achebe's Ibadan account, not assigned",
     "edition": "Norton Critical Edition, ed. Francis Abiola Irele",
     "translator": "None: Achebe and Conrad wrote in English; Norton Critical Edition edited by Francis Abiola Irele",
     "rights": "in-copyright-brief-quote",
@@ -2565,7 +2573,7 @@
      "text": "Among the Ibo the art of conversation is regarded very highly, and proverbs are the palm-oil with which words are eaten.",
      "attribution": "Chinua Achebe, Things Fall Apart (1958), part one"
     },
-    "readingNote": "Read the novel complete; the excerpt route is lesser and flagged as such. Then read the Image of Africa excerpt beside a short Heart of Darkness passage (Conrad's 1899 text is public domain). Achebe's novel and essay are in copyright: quote briefly. Library or purchased copy."
+    "readingNote": "Read the novel complete; the excerpt route is lesser and flagged as such. Then read the 'An Image of Africa' excerpt — Achebe's charge that Conrad was a thoroughgoing racist — beside a short Heart of Darkness passage (Conrad's 1899 text is public domain) and Cedric Watts's defence of Conrad. Cary's Mister Johnson is discussed, not assigned: Achebe's objection to it came from reading it at Ibadan, not from the Conrad essay, so paraphrase that account rather than quoting Cary. Achebe's novel and essay are in copyright: quote briefly. Library or purchased copy."
    },
    "sections": [
     {
@@ -2576,21 +2584,21 @@
        "text": "Achebe, an Igbo writer educated in Nigeria, published the novel in London in 1958, two years before Nigerian independence.",
        "sourceRefs": [
         {
-         "sourceId": "cambridge-companion-achebe",
-         "locator": "chapters on Achebe life, works and reception"
+         "sourceId": "cambridge-companion-african-novel",
+         "locator": "Dan Izevbaye, ch. 3, 'Chinua Achebe and the African novel'; chronology"
         }
        ]
       },
       {
-       "text": "He named Conrad's Heart of Darkness and Joyce Cary's Mister Johnson as colonial fictions his novel answered.",
+       "text": "Two distinct provocations stand behind the novel: Joyce Cary's Mister Johnson, which Achebe read at university in Ibadan and whose Nigerian protagonist struck him and his classmates as a buffoon; and Conrad's Heart of Darkness, against which Achebe later directed 'An Image of Africa' (1975), charging Conrad with racism. Cary is not discussed in that essay.",
        "sourceRefs": [
         {
-         "sourceId": "achebe-image-africa",
-         "locator": "on Conrad and colonial fiction"
+         "sourceId": "cambridge-companion-african-novel",
+         "locator": "Dan Izevbaye, ch. 3, 'Chinua Achebe and the African novel'"
         },
         {
-         "sourceId": "conrad-heart-darkness",
-         "locator": "Marlow's narration of the Congo journey"
+         "sourceId": "achebe-things-fall-apart",
+         "locator": "'An Image of Africa: Racism in Conrad's Heart of Darkness', on Conrad"
         }
        ]
       },
@@ -2598,8 +2606,8 @@
        "text": "The Heinemann African Writers Series, which Achebe helped edit, carried the novel to school and university readers across Africa.",
        "sourceRefs": [
         {
-         "sourceId": "cambridge-companion-achebe",
-         "locator": "chapters on Achebe life, works and reception"
+         "sourceId": "cambridge-companion-african-novel",
+         "locator": "Dan Izevbaye, ch. 3, 'Chinua Achebe and the African novel'; chronology"
         }
        ]
       }
@@ -2647,7 +2655,7 @@
        "sourceRefs": [
         {
          "sourceId": "gikandi-reading-achebe",
-         "locator": "on Achebe, language and ideology"
+         "locator": "the Things Fall Apart chapters, on language and ideology"
         }
        ]
       },
@@ -2656,7 +2664,7 @@
        "sourceRefs": [
         {
          "sourceId": "gikandi-reading-achebe",
-         "locator": "on Achebe, language and ideology"
+         "locator": "the Things Fall Apart chapters, on language and ideology"
         }
        ]
       },
@@ -2680,25 +2688,38 @@
        "sourceRefs": [
         {
          "sourceId": "gikandi-reading-achebe",
-         "locator": "on Achebe, language and ideology"
+         "locator": "the Things Fall Apart chapters, on language and ideology"
         }
        ]
       },
       {
-       "text": "Abiola Irele's edition and criticism stress the novel's tragic structure and its balance of sympathy and judgement toward Okonkwo.",
+       "text": "Dan Izevbaye, in The Cambridge Companion to the African Novel (edited by F. Abiola Irele), places Achebe at the head of the African novel's canon and treats the Conrad essay's arguments as less controversial than the reactions to it suggest.",
        "sourceRefs": [
         {
-         "sourceId": "cambridge-companion-achebe",
-         "locator": "chapters on Achebe life, works and reception"
+         "sourceId": "cambridge-companion-african-novel",
+         "locator": "Dan Izevbaye, ch. 3, 'Chinua Achebe and the African novel', pp. 31-50"
         }
        ]
       },
       {
-       "text": "Rhonda Cobham and later feminist critics debate Achebe’s gender politics, including the place of women in Umuofia’s portrayal and in classroom teaching of the novel.",
+       "text": "Rhonda Cobham, in 'Making Men and History: Achebe and the Politics of Revisionism', argues that Achebe selectively presents those aspects of Igbo society that coincide with Western-Christian values and pays too little attention to women's political structures within Igbo society.",
        "sourceRefs": [
         {
          "sourceId": "cobham-gender-achebe",
-         "locator": "on gender and history in teaching Achebe"
+         "locator": "'Making Men and History: Achebe and the Politics of Revisionism', pp. 91-100"
+        }
+       ]
+      },
+      {
+       "text": "Cedric Watts defended Conrad against Achebe in ''A Bloody Racist': About Achebe's View of Conrad', arguing that Heart of Darkness criticises racial prejudice and that Marlow's views cannot simply be equated with Conrad's; readers must weigh that defence against Achebe's charge that the book dehumanises Africans.",
+       "sourceRefs": [
+        {
+         "sourceId": "watts-conrad-defence",
+         "locator": "''A Bloody Racist': About Achebe's View of Conrad', Yearbook of English Studies 13 (1983), pp. 196-209"
+        },
+        {
+         "sourceId": "conrad-heart-darkness",
+         "locator": "Marlow's narration and the African figures in Heart of Darkness (1899)"
         }
        ]
       }
@@ -2713,7 +2734,7 @@
        "sourceRefs": [
         {
          "sourceId": "gikandi-reading-achebe",
-         "locator": "on Achebe, language and ideology"
+         "locator": "the Things Fall Apart chapters, on language and ideology"
         }
        ]
       },
@@ -2722,16 +2743,16 @@
        "sourceRefs": [
         {
          "sourceId": "cobham-gender-achebe",
-         "locator": "on gender and history in teaching Achebe"
+         "locator": "'Making Men and History: Achebe and the Politics of Revisionism', pp. 91-100"
         }
        ]
       },
       {
-       "text": "One village's story is often made to stand for a continent in syllabuses, which the novel itself does not claim.",
+       "text": "One Igbo clan's story — Umuofia, a group of nine villages — is often made to stand for a continent in syllabuses, which the novel itself does not claim.",
        "sourceRefs": [
         {
-         "sourceId": "cambridge-companion-achebe",
-         "locator": "chapters on Achebe life, works and reception"
+         "sourceId": "cambridge-companion-african-novel",
+         "locator": "Dan Izevbaye, ch. 3, 'Chinua Achebe and the African novel'; chronology"
         }
        ]
       }
@@ -2753,7 +2774,7 @@
      },
      {
       "label": "Part three",
-      "detail": "Return, division, violence, Okonkwo's death"
+      "detail": "Return, division, violence, Okonkwo's suicide, which his people cannot bury"
      },
      {
       "label": "Closing shift",
@@ -2761,7 +2782,7 @@
      },
      {
       "label": "Intertexts",
-      "detail": "Conrad and Cary answered in form and theme"
+      "detail": "Conrad (charged with racism in Achebe's essay) and Cary (recoiled from at Ibadan) answered in form and theme"
      }
     ]
    },
@@ -2774,31 +2795,24 @@
      "kind": "academic-book"
     },
     {
-     "id": "cambridge-companion-achebe",
-     "title": "The Cambridge Companion to Chinua Achebe",
-     "author": "Abiola Irele (ed.)",
-     "publisher": "Cambridge University Press",
+     "id": "cambridge-companion-african-novel",
+     "title": "The Cambridge Companion to the African Novel",
+     "author": "F. Abiola Irele (ed.); Dan Izevbaye, ch. 3, 'Chinua Achebe and the African novel'",
+     "publisher": "Cambridge University Press (2009)",
      "kind": "academic-book"
     },
     {
      "id": "achebe-things-fall-apart",
-     "title": "Things Fall Apart",
+     "title": "Things Fall Apart; 'An Image of Africa: Racism in Conrad's Heart of Darkness'",
      "author": "Chinua Achebe",
-     "publisher": "Norton Critical Edition, ed. Francis Abiola Irele",
+     "publisher": "Norton Critical Edition, ed. Francis Abiola Irele; Massachusetts Review (1977)",
      "kind": "primary-text"
     },
     {
      "id": "cobham-gender-achebe",
-     "title": "Problems of Gender and History in the Teaching of Things Fall Apart",
-     "author": "Rhonda Cobham, in Bernth Lindfors (ed.), Approaches to Teaching Achebe’s Things Fall Apart",
-     "publisher": "Modern Language Association",
-     "kind": "paper"
-    },
-    {
-     "id": "achebe-image-africa",
-     "title": "An Image of Africa",
-     "author": "Chinua Achebe",
-     "publisher": "Massachusetts Review (1977)",
+     "title": "Making Men and History: Achebe and the Politics of Revisionism",
+     "author": "Rhonda Cobham, in Bernth Lindfors (ed.), Approaches to Teaching Achebe's Things Fall Apart",
+     "publisher": "Modern Language Association (1991)",
      "kind": "paper"
     },
     {
@@ -2807,6 +2821,13 @@
      "author": "Joseph Conrad",
      "publisher": "Blackwood's Magazine (1899); public-domain reprints",
      "kind": "primary-text"
+    },
+    {
+     "id": "watts-conrad-defence",
+     "title": "'A Bloody Racist': About Achebe's View of Conrad",
+     "author": "Cedric Watts",
+     "publisher": "Yearbook of English Studies 13 (1983)",
+     "kind": "paper"
     }
    ],
    "cards": [
@@ -2834,19 +2855,19 @@
     },
     {
      "id": "AF6-C3",
-     "front": "Which colonial writers did Achebe answer?",
-     "back": "Joseph Conrad and Joyce Cary, named in his criticism.",
+     "front": "Which colonial writers did Achebe answer, and where?",
+     "back": "Joyce Cary, whose Mister Johnson he recoiled from at Ibadan, and Joseph Conrad, whom 'An Image of Africa' (1975) charged with racism. Cary is not the subject of that essay; Cedric Watts later defended Conrad.",
      "sourceRefs": [
       {
-       "sourceId": "achebe-image-africa",
-       "locator": "on Conrad and colonial fiction"
+       "sourceId": "achebe-things-fall-apart",
+       "locator": "'An Image of Africa', on Conrad and racism"
       }
      ]
     },
     {
      "id": "AF6-C4",
      "front": "How does the novel end, in viewpoint terms?",
-     "back": "It shifts to the District Commissioner planning a reductive book.",
+     "back": "Okonkwo hangs himself — suicide his people cannot touch or bury — and viewpoint shifts to the District Commissioner planning a reductive book.",
      "sourceRefs": [
       {
        "sourceId": "achebe-things-fall-apart",
@@ -2872,7 +2893,7 @@
      "sourceRefs": [
       {
        "sourceId": "gikandi-reading-achebe",
-       "locator": "on Achebe, language and ideology"
+       "locator": "the Things Fall Apart chapters, on language and ideology"
       }
      ]
     }
@@ -2891,8 +2912,8 @@
      "explanation": "The novel appeared in 1958; Nigeria became independent in 1960.",
      "sourceRefs": [
       {
-       "sourceId": "cambridge-companion-achebe",
-       "locator": "chapters on Achebe life, works and reception"
+       "sourceId": "cambridge-companion-african-novel",
+       "locator": "chronology; Dan Izevbaye, ch. 3, 'Chinua Achebe and the African novel'"
       }
      ]
     },
@@ -2901,11 +2922,11 @@
      "question": "Okonkwo's deepest fear is of what?",
      "options": [
       "Conversion of his son Nwoye",
-      "Resembling his unsuccessful father",
-      "Losing his wrestling championship",
+      "Losing his wrestling championship to Amalinze",
+      "Resembling his unsuccessful father Unoka",
       "Being exiled by the egwugwu masquerade court in judgement"
      ],
-     "correct": 1,
+     "correct": 2,
      "explanation": "Fear of Unoka's failure drives his rigidity.",
      "sourceRefs": [
       {
@@ -2934,19 +2955,23 @@
     },
     {
      "id": "AF6-Q4",
-     "question": "Achebe's Image of Africa essay charges Conrad with what?",
+     "question": "Achebe's 'An Image of Africa' charges Conrad with what?",
      "options": [
-      "Poor knowledge of river navigation",
-      "Denying Africans full humanity",
-      "Writing in an outdated style",
-      "Excessive sympathy for Africans"
+      "Praising Conrad's anti-imperialism without reservation",
+      "Racism: dehumanising Africans, as a thoroughgoing racist",
+      "Objecting only to Conrad's prose style and length",
+      "Copying the plot of Cary's Mister Johnson"
      ],
      "correct": 1,
-     "explanation": "Achebe argues Conrad's Africa dehumanises its people.",
+     "explanation": "Achebe called Conrad a thoroughgoing racist whose Africa dehumanises its people; Cedric Watts defended Conrad in reply. Cary is not the essay's subject.",
      "sourceRefs": [
       {
-       "sourceId": "achebe-image-africa",
-       "locator": "on Conrad and colonial fiction"
+       "sourceId": "achebe-things-fall-apart",
+       "locator": "'An Image of Africa: Racism in Conrad's Heart of Darkness'"
+      },
+      {
+       "sourceId": "watts-conrad-defence",
+       "locator": "Watts's defence of Conrad against Achebe"
       }
      ]
     },
@@ -2955,11 +2980,11 @@
      "question": "Proverbs in dialogue chiefly function to do what?",
      "options": [
       "Decorate speech without argument or judgement",
-      "Persuade and judge by shared wisdom",
       "Mark chapter endings for printers",
-      "Translate Igbo for European readers"
+      "Translate Igbo for European readers",
+      "Persuade and judge by shared wisdom"
      ],
-     "correct": 1,
+     "correct": 3,
      "explanation": "Speakers argue through proverbial precedent.",
      "sourceRefs": [
       {
@@ -2972,17 +2997,17 @@
      "id": "AF6-Q6",
      "question": "Gikandi's reading of Achebe centres on what?",
      "options": [
+      "Language as ideology in the fiction",
       "Publishing history of the London edition",
       "Biographical sources for Okonkwo's character and family",
-      "Comparisons with Greek tragedy",
-      "Language as ideology in the fiction"
+      "Comparisons with Greek tragedy"
      ],
-     "correct": 3,
+     "correct": 0,
      "explanation": "Language and ideology is Gikandi's stated frame.",
      "sourceRefs": [
       {
        "sourceId": "gikandi-reading-achebe",
-       "locator": "on Achebe, language and ideology"
+       "locator": "the Things Fall Apart chapters, on language and ideology"
       }
      ]
     }
@@ -2990,7 +3015,7 @@
    "practice": {
     "id": "AF6-P1",
     "title": "Form as answer",
-    "prompt": "Choose one formal device — proverb, episode structure, or the closing viewpoint shift — and argue how it answers colonial fiction. Use the Image of Africa excerpt as Achebe's stated position, attributed as his.",
+    "prompt": "Choose one formal device — proverb, episode structure, or the closing viewpoint shift after Okonkwo's suicide — and argue how it answers colonial fiction. Use 'An Image of Africa' as Achebe's stated charge of racism against Conrad, attributed as his, and answer Cedric Watts's defence of Conrad.",
     "answerSections": [
      {
       "id": "claim",
@@ -3030,21 +3055,21 @@
     ],
     "modelAnswer": {
      "claim": "The closing shift to the Commissioner exposes colonial writing itself, so form completes the novel's argument.",
-     "evidence": "After three parts inside Umuofia's categories, Okonkwo becomes material for a pacification book and a single paragraph — the shrinking Achebe's Image of Africa essay charges Conrad with performing on African humanity.",
-     "counter": "Achebe still writes in English for wide readership, so the answer works inside the colonial language it contests."
+     "evidence": "After three parts inside the categories of Umuofia, a clan of nine villages, Okonkwo hangs himself — a suicide his own people cannot touch or bury — and becomes material for the Commissioner's pacification book and a single paragraph: the shrinking Achebe's 'An Image of Africa' charges Conrad with performing on African humanity, in an essay that calls Conrad a thoroughgoing racist.",
+     "counter": "Cedric Watts defends Conrad: Marlow is not Conrad, and Heart of Darkness criticises racial prejudice and imperialism. That defence must be weighed, but it does not answer Achebe's formal point that Africans in Conrad are denied the interior life and proverbial speech Achebe's narration restores; and Achebe still writes in English for a wide readership, inside the colonial language he contests."
     },
     "sourceRefs": [
      {
       "sourceId": "achebe-things-fall-apart",
-      "locator": "novel, part three, closing pages"
+      "locator": "novel, part three, closing pages; 'An Image of Africa', on Conrad and racism"
      },
      {
-      "sourceId": "achebe-image-africa",
-      "locator": "on Conrad and colonial fiction"
+      "sourceId": "watts-conrad-defence",
+      "locator": "Watts's defence of Conrad against Achebe"
      },
      {
       "sourceId": "gikandi-reading-achebe",
-      "locator": "on language and ideology"
+      "locator": "the Things Fall Apart chapters, on language and ideology"
      }
     ]
    }
@@ -3096,7 +3121,7 @@
         },
         {
          "sourceId": "jeyifo-soyinka",
-         "locator": "on King's Horseman and Oyo incident"
+         "locator": "the Death and the King's Horseman chapter, on the Oyo incident"
         }
        ]
       },
@@ -3105,7 +3130,7 @@
        "sourceRefs": [
         {
          "sourceId": "gibbs-soyinka",
-         "locator": "on life and poetry"
+         "locator": "the life-and-works chapters, on Idanre and A Shuttle in the Crypt (1986, before the Nobel)"
         }
        ]
       },
@@ -3113,8 +3138,8 @@
        "text": "He received the Nobel Prize in Literature in 1986, the first Black African laureate in that category.",
        "sourceRefs": [
         {
-         "sourceId": "gibbs-soyinka",
-         "locator": "on Soyinka life and poetry"
+         "sourceId": "jeyifo-soyinka",
+         "locator": "introduction: Soyinka's career and the 1986 Nobel Prize"
         }
        ]
       }
@@ -3162,7 +3187,7 @@
        "sourceRefs": [
         {
          "sourceId": "jeyifo-soyinka",
-         "locator": "on ritual and performance in Soyinka"
+         "locator": "the ritual and performance chapters, on Ogun and tragedy"
         }
        ]
       },
@@ -3195,7 +3220,7 @@
        "sourceRefs": [
         {
          "sourceId": "jeyifo-soyinka",
-         "locator": "on Soyinka, politics and poetics"
+         "locator": "introduction and the Horseman chapter, on politics and poetics"
         }
        ]
       },
@@ -3204,7 +3229,7 @@
        "sourceRefs": [
         {
          "sourceId": "osofisan-ritual-ethos",
-         "locator": "on ritual theatre and materialist critique"
+         "locator": "'Ritual and the Revolutionary Ethos' (Okike 22, 1982), on ritual theatre and materialist critique"
         }
        ]
       },
@@ -3213,7 +3238,7 @@
        "sourceRefs": [
         {
          "sourceId": "soyinka-myth-literature",
-         "locator": "on Ogun and tragedy"
+         "locator": "the Ogun chapters and 'The Fourth Stage', on Yoruba tragedy"
         }
        ]
       }
@@ -3228,7 +3253,7 @@
        "sourceRefs": [
         {
          "sourceId": "soyinka-myth-literature",
-         "locator": "on Ogun, myth and tragedy"
+         "locator": "the Ogun chapters and 'The Fourth Stage', on Yoruba tragedy"
         }
        ]
       },
@@ -3237,7 +3262,7 @@
        "sourceRefs": [
         {
          "sourceId": "jeyifo-soyinka",
-         "locator": "on women and Iyaloja"
+         "locator": "the Horseman chapter, on Iyaloja and the market women"
         }
        ]
       },
@@ -3292,7 +3317,7 @@
      "id": "gibbs-soyinka",
      "title": "Wole Soyinka",
      "author": "James Gibbs",
-     "publisher": "Macmillan (scholarly series)",
+     "publisher": "Macmillan, Macmillan Modern Dramatists (1986)",
      "kind": "academic-book"
     },
     {
@@ -3313,7 +3338,7 @@
      "id": "osofisan-ritual-ethos",
      "title": "Ritual and the Revolutionary Ethos: The Humanist Dilemma in Contemporary Nigerian Theatre",
      "author": "Femi Osofisan",
-     "publisher": "Conference paper, University of Ibadan (1976), widely anthologised",
+     "publisher": "Paper presented at the first Ibadan Annual Literature Conference (1976); published in Okike 22 (1982), reprinted in Insidious Treasons (Opon Ifa Readers, 2001)",
      "kind": "paper"
     },
     {
@@ -3365,7 +3390,7 @@
      "sourceRefs": [
       {
        "sourceId": "soyinka-myth-literature",
-       "locator": "on Ogun and tragedy"
+       "locator": "the Ogun chapters and 'The Fourth Stage', on Yoruba tragedy"
       }
      ]
     },
@@ -3411,7 +3436,7 @@
       },
       {
        "sourceId": "jeyifo-soyinka",
-       "locator": "on King's Horseman and Oyo incident"
+       "locator": "the Death and the King's Horseman chapter, on the Oyo incident"
       }
      ]
     },
@@ -3465,7 +3490,7 @@
      "sourceRefs": [
       {
        "sourceId": "soyinka-myth-literature",
-       "locator": "on Ogun and tragedy"
+       "locator": "the Ogun chapters and 'The Fourth Stage', on Yoruba tragedy"
       }
      ]
     },
@@ -3501,7 +3526,7 @@
      "sourceRefs": [
       {
        "sourceId": "jeyifo-soyinka",
-       "locator": "on Soyinka, politics and poetics"
+       "locator": "introduction and the Horseman chapter, on politics and poetics"
       }
      ]
     }
@@ -3559,11 +3584,11 @@
      },
      {
       "sourceId": "jeyifo-soyinka",
-      "locator": "on Soyinka, politics and poetics"
+      "locator": "introduction and the Horseman chapter, on politics and poetics"
      },
      {
       "sourceId": "osofisan-ritual-ethos",
-      "locator": "on ritual theatre and materialist critique"
+      "locator": "'Ritual and the Revolutionary Ethos' (Okike 22, 1982), on ritual theatre and materialist critique"
      }
     ]
    }
@@ -3582,7 +3607,7 @@
    "entry": {
     "invitation": "A Kenyan novelist who had published acclaimed English novels announced he was saying farewell to English and would write in Gikuyu.",
     "whyItMatters": "Ngũgĩ wa Thiong'o made language choice the central question of African literature. His argument, and the complications of his own self-translation, still organise debate.",
-    "shortAnswer": "Ngũgĩ wa Thiong'o of Kenya first wrote acclaimed novels in English, including A Grain of Wheat in 1967, set around the Mau Mau emergency and independence. In 1977 he co-wrote a Gikuyu play, I Will Marry When I Want, performed by peasants and workers at Kamĩrĩĩthũ, and was detained without trial by the Kenyan government. In prison he began Devil on the Cross in Gikuyu, a satirical novel of corruption that he later translated into English himself. In Decolonising the Mind in 1986 he argued that colonial education and English-language publishing alienated African writers from their audiences, and he announced a farewell to English as his creative language. Critics replied that African writers could bend English, French, or Portuguese to African purposes, as Achebe had argued, and that African-language publishing faces small markets and many languages per country. Ngũgĩ's later practice, writing in Gikuyu and self-translating, keeps the question open in his own career.",
+    "shortAnswer": "Ngũgĩ wa Thiong'o of Kenya first wrote acclaimed novels in English, including A Grain of Wheat in 1967, set around the Mau Mau emergency and independence. In 1977 he co-wrote with Ngũgĩ wa Mirii a Gikuyu play, I Will Marry When I Want, performed by peasants and workers at Kamĩrĩĩthũ, and was detained without trial by the Kenyan government. In prison he began Devil on the Cross in Gikuyu, a satirical novel of corruption that he later translated into English himself. In Decolonising the Mind in 1986 he argued that colonial education and English-language publishing alienated African writers from their audiences, and he announced a farewell to English as his creative language. Critics replied that African writers could bend English, French, or Portuguese to African purposes, as Achebe had argued, and that African-language publishing faces small markets and many languages per country. Ngũgĩ's later practice, writing in Gikuyu and self-translating, keeps the question open in his own career.",
     "canSay": [
      "Ngũgĩ moved from English novels to Gikuyu writing after 1977.",
      "Decolonising the Mind (1986) argues language carries culture and audience.",
@@ -3612,7 +3637,7 @@
        "sourceRefs": [
         {
          "sourceId": "ngugi-grain-wheat",
-         "locator": "on A Grain of Wheat"
+         "locator": "the Mugo, Gikonyo and Mumbi chapters around uhuru"
         }
        ]
       },
@@ -3621,7 +3646,7 @@
        "sourceRefs": [
         {
          "sourceId": "gikandi-ngugi",
-         "locator": "on theatre and detention"
+         "locator": "the Kamirithu theatre and detention chapters"
         }
        ]
       },
@@ -3645,7 +3670,7 @@
        "sourceRefs": [
         {
          "sourceId": "ngugi-devil-cross",
-         "locator": "on Devil on the Cross"
+         "locator": "the Wariinga and thieves'-competition chapters, in Ngugi's self-translation"
         }
        ]
       },
@@ -3654,7 +3679,7 @@
        "sourceRefs": [
         {
          "sourceId": "ngugi-grain-wheat",
-         "locator": "on A Grain of Wheat"
+         "locator": "the Mugo, Gikonyo and Mumbi chapters around uhuru"
         }
        ]
       },
@@ -3678,7 +3703,7 @@
        "sourceRefs": [
         {
          "sourceId": "ngugi-devil-cross",
-         "locator": "on Devil on the Cross"
+         "locator": "the Wariinga and thieves'-competition chapters, in Ngugi's self-translation"
         }
        ]
       },
@@ -3687,7 +3712,7 @@
        "sourceRefs": [
         {
          "sourceId": "mwangi-africa-writes-back",
-         "locator": "on African writing back to self"
+         "locator": "the Ngugi chapters, on metafiction, gender and writing back to self"
         }
        ]
       },
@@ -3711,7 +3736,7 @@
        "sourceRefs": [
         {
          "sourceId": "gikandi-ngugi",
-         "locator": "on ngũgĩ career and language turn"
+         "locator": "the language-turn chapters, on the move to Gikuyu"
         }
        ]
       },
@@ -3720,7 +3745,7 @@
        "sourceRefs": [
         {
          "sourceId": "mwangi-africa-writes-back",
-         "locator": "on African writing back to self"
+         "locator": "the Ngugi chapters, on metafiction, gender and writing back to self"
         }
        ]
       },
@@ -3729,7 +3754,7 @@
        "sourceRefs": [
         {
          "sourceId": "achebe-english-language",
-         "locator": "on English language and African experience"
+         "locator": "'The African Writer and the English Language' (Transition, 1965), on bending English to African experience"
         }
        ]
       }
@@ -3744,7 +3769,7 @@
        "sourceRefs": [
         {
          "sourceId": "gikandi-ngugi",
-         "locator": "on ngũgĩ career and language turn"
+         "locator": "the language-turn chapters, on the move to Gikuyu"
         }
        ]
       },
@@ -3753,7 +3778,7 @@
        "sourceRefs": [
         {
          "sourceId": "mwangi-africa-writes-back",
-         "locator": "on African writing back to self"
+         "locator": "the Ngugi chapters, on metafiction, gender and writing back to self"
         }
        ]
       },
@@ -3762,7 +3787,7 @@
        "sourceRefs": [
         {
          "sourceId": "gikandi-ngugi",
-         "locator": "on ngũgĩ career and language turn"
+         "locator": "the language-turn chapters, on the move to Gikuyu"
         }
        ]
       }
@@ -3848,7 +3873,7 @@
      "sourceRefs": [
       {
        "sourceId": "gikandi-ngugi",
-       "locator": "on theatre and detention"
+       "locator": "the Kamirithu theatre and detention chapters"
       }
      ]
     },
@@ -3859,7 +3884,7 @@
      "sourceRefs": [
       {
        "sourceId": "ngugi-devil-cross",
-       "locator": "on Devil on the Cross"
+       "locator": "the Wariinga and thieves'-competition chapters, in Ngugi's self-translation"
       }
      ]
     },
@@ -3881,7 +3906,7 @@
      "sourceRefs": [
       {
        "sourceId": "achebe-english-language",
-       "locator": "on English language and African experience"
+       "locator": "'The African Writer and the English Language' (Transition, 1965), on bending English to African experience"
       }
      ]
     },
@@ -3892,7 +3917,7 @@
      "sourceRefs": [
       {
        "sourceId": "ngugi-grain-wheat",
-       "locator": "on A Grain of Wheat"
+       "locator": "the Mugo, Gikonyo and Mumbi chapters around uhuru"
       }
      ]
     },
@@ -3903,7 +3928,7 @@
      "sourceRefs": [
       {
        "sourceId": "mwangi-africa-writes-back",
-       "locator": "on African writing back to self"
+       "locator": "the Ngugi chapters, on metafiction, gender and writing back to self"
       }
      ]
     }
@@ -3913,7 +3938,7 @@
      "id": "AF8-Q1",
      "question": "Ngũgĩ's first acclaimed novels were written in which language?",
      "options": [
-      "French, learned in Paris",
+      "Portuguese, learned in exile",
       "English, the colonial language",
       "Swahili, the regional lingua franca",
       "Gikuyu, his mother tongue"
@@ -3923,7 +3948,7 @@
      "sourceRefs": [
       {
        "sourceId": "ngugi-grain-wheat",
-       "locator": "on A Grain of Wheat"
+       "locator": "the Mugo, Gikonyo and Mumbi chapters around uhuru"
       }
      ]
     },
@@ -3941,7 +3966,7 @@
      "sourceRefs": [
       {
        "sourceId": "gikandi-ngugi",
-       "locator": "on theatre and detention"
+       "locator": "the Kamirithu theatre and detention chapters"
       }
      ]
     },
@@ -3977,7 +4002,7 @@
      "sourceRefs": [
       {
        "sourceId": "ngugi-devil-cross",
-       "locator": "on Devil on the Cross"
+       "locator": "the Wariinga and thieves'-competition chapters, in Ngugi's self-translation"
       }
      ]
     },
@@ -3995,7 +4020,7 @@
      "sourceRefs": [
       {
        "sourceId": "achebe-english-language",
-       "locator": "on English language and African experience"
+       "locator": "'The African Writer and the English Language' (Transition, 1965), on bending English to African experience"
       }
      ]
     },
@@ -4013,7 +4038,7 @@
      "sourceRefs": [
       {
        "sourceId": "mwangi-africa-writes-back",
-       "locator": "on African writing back to self"
+       "locator": "the Ngugi chapters, on metafiction, gender and writing back to self"
       }
      ]
     }
@@ -4067,11 +4092,11 @@
     "sourceRefs": [
      {
       "sourceId": "ngugi-grain-wheat",
-      "locator": "on Mau Mau and independence"
+      "locator": "the detention-camp and uhuru chapters"
      },
      {
       "sourceId": "ngugi-devil-cross",
-      "locator": "on satire, song and parody"
+      "locator": "the thieves'-competition chapters, on satire, song and parody"
      },
      {
       "sourceId": "ngugi-decolonising",
@@ -4083,35 +4108,35 @@
   {
    "code": "AF9",
    "slug": "lusophone-africa",
-   "title": "Lusophone Africa: Angola, Mozambique, Cabo Verde",
-   "question": "How did Portuguese-language African literatures develop under a later, harsher colonialism and liberation wars — and why are they still under-translated?",
+   "title": "Lusophone Africa: Angola, Mozambique, Cabo Verde, Guinea-Bissau",
+   "question": "How did Portuguese-language African literatures develop under Portuguese colonial rule — which lasted until 1974-75, after liberation wars in Guinea-Bissau, Angola and Mozambique — and why does English translation still arrive slowly and unevenly?",
    "prereqs": [
     "AF5"
    ],
    "hours": 8,
    "accelerated": false,
    "entry": {
-    "invitation": "Mozambique and Angola won independence only in 1975, after long liberation wars that their literatures record from inside.",
-    "whyItMatters": "Portuguese-language Africa is the least translated of the major African literary systems. Its poetry of liberation and its later novels of war and memory reward attention precisely because syllabuses skip them.",
-    "shortAnswer": "Portugal held Angola, Mozambique, and Cabo Verde until 1975, longer than most European empires in Africa, and liberation wars in Angola and Mozambique shaped a generation of writers. In Cabo Verde, Baltasar Lopes's novel Chiquinho, published in 1947, and the Claridade journal asserted island identity in Portuguese inflected by Creole. Mozambican poets Noémia de Sousa and José Craveirinha wrote under colonial censorship about labour, race, and dignity. Angolan writer Pepetela, who fought with the MPLA, set Mayombe among guerrillas in the Cabinda forest, arguing about the revolution while waging it. Mia Couto of Mozambique, in Sleepwalking Land in 1992, braids an old man and a boy sheltering from civil war with the notebooks of a dead traveller, in Portuguese reinvented with Mozambican speech and invention. Translation into English remains thin and late, so reputations travel slowly.",
+    "invitation": "Guinea-Bissau declared independence in 1973 and Portugal recognised it in 1974; Angola, Mozambique and Cabo Verde followed in 1975, after liberation wars their literatures record from inside.",
+    "whyItMatters": "Lusophone — Portuguese-speaking — African writing reaches English readers slowly and unevenly. Its poetry of liberation and its later novels of war and memory reward attention precisely because syllabuses skip them.",
+    "shortAnswer": "Portugal held Angola, Mozambique and Cabo Verde until 1975, and liberation wars in Angola and Mozambique shaped a generation of writers. Guinea-Bissau is where the Cabo Verdean independence movement fought its war: the PAIGC (African Party for the Independence of Guinea and Cabo Verde), led by Amílcar Cabral, fought from Guinea-Bissau for both territories, which declared independence in 1973 (recognised by Portugal in 1974) and 1975 respectively; Guinea-Bissau's written literature grew from that struggle, from the 1977 anthology Mantenhas para quem luta! to Abdulai Sila's novel Eterna Paixão (1994). In Cabo Verde, Baltazar Lopes's novel Chiquinho (1947) and the Claridade journal (founded 1936) asserted island identity in Portuguese inflected by Creole; Chiquinho reached English only in 2019. Mozambican poets Noémia de Sousa and José Craveirinha wrote under colonial censorship about labour, race, and dignity. Angolan writer Pepetela, who fought with the MPLA (People's Movement for the Liberation of Angola), set Mayombe among MPLA guerrillas in the Cabinda forest, arguing about the revolution while waging it. Mia Couto of Mozambique, in Sleepwalking Land (1992), braids an old man and a boy sheltering during the civil war with the notebooks of a dead traveller, in Portuguese reinvented with Mozambican speech and invention. Translation into English remains thin and late, so reputations travel slowly.",
     "canSay": [
-     "Angola, Mozambique, and Cabo Verde became independent in 1975.",
-     "Pepetela writes the liberation war from inside the guerrilla unit.",
-     "Couto reinvents Portuguese with Mozambican speech and wordplay."
+     "Guinea-Bissau declared independence in 1973 (recognised 1974); Angola, Mozambique and Cabo Verde became independent in 1975.",
+     "The PAIGC fought in Guinea-Bissau for Guinea-Bissau and Cabo Verde together; Pepetela fought with the MPLA, the People's Movement for the Liberation of Angola.",
+     "Pepetela writes the liberation war from inside the guerrilla unit; Couto reinvents Portuguese with Mozambican speech and wordplay."
     ],
     "shouldNotClaim": [
      "Do not treat lusophone writing as a footnote to francophone Africa.",
      "Do not assume English translation availability measures importance."
     ],
-    "sixtySeconds": "Portuguese colonialism lasted until 1975, and liberation war made writers of Pepetela's generation. Cabo Verde asserted island identity earlier through Claridade and Chiquinho. Couto later reinvented Portuguese for postwar Mozambique, while English translation still lags."
+    "sixtySeconds": "Portuguese colonial rule ended in 1974-75 after liberation wars — in Guinea-Bissau the PAIGC fought for Guinea-Bissau and Cabo Verde together. Cabo Verde asserted island identity earlier through Claridade and Chiquinho, which reached English only in 2019. Pepetela wrote the Angolan war from inside an MPLA unit; Couto later reinvented Portuguese for civil-war Mozambique."
    },
    "primary": {
-    "work": "Mia Couto, Sleepwalking Land, excerpt; Pepetela, Mayombe, excerpt; Noémia de Sousa and José Craveirinha poems; Baltasar Lopes, Chiquinho, excerpt",
-    "edition": "Sleepwalking Land, trans. David Brookshaw (Serpent’s Tail); Mayombe, trans. Michael Wolfers (Heinemann); Noémia de Sousa and José Craveirinha poems in The Penguin Book of Modern African Poetry, ed. Gerald Moore and Ulli Beier; Baltasar Lopes, Chiquinho, studied through Hamilton’s account",
-    "translator": "David Brookshaw (Couto); Michael Wolfers (Pepetela); poem translators as credited in the Moore and Beier anthology. No assigned English translation of Chiquinho is named here, so paraphrase it from the secondary account",
+    "work": "Mia Couto, Sleepwalking Land, excerpt; Pepetela, Mayombe, excerpt; Noémia de Sousa and José Craveirinha poems; Baltazar Lopes, Chiquinho, excerpt",
+    "edition": "Sleepwalking Land, trans. David Brookshaw (Serpent's Tail, English 2006; Portuguese 1992); Mayombe, trans. Michael Wolfers (Heinemann; Portuguese 1980, written 1971); Noémia de Sousa and José Craveirinha poems in The Penguin Book of Modern African Poetry, ed. Gerald Moore and Ulli Beier (fourth edition, 1998); Chiquinho: A Novel of Cabo Verde, trans. Isabel P. B. Fêo Rodrigues and Carlos A. Almeida with Anna M. Klobucka, introduction by Ellen W. Sapega (Tagus Press, 2019; Portuguese 1947)",
+    "translator": "David Brookshaw (Couto); Michael Wolfers (Pepetela); Isabel P. B. Fêo Rodrigues and Carlos A. Almeida with Anna M. Klobucka (Lopes); poem translators as credited in the Moore and Beier anthology",
     "rights": "in-copyright-brief-quote",
     "excerpt": null,
-    "readingNote": "Read the Couto and Pepetela excerpts first, then the poems. Library copies; in copyright, so quote briefly. Note where translation notes flag Couto's invented words, and name each poem's translator as the anthology credits them."
+    "readingNote": "Read the Couto and Pepetela excerpts first, then the poems and the Chiquinho excerpt in the 2019 Tagus Press translation. Library copies; in copyright, so quote briefly. Note where translation notes flag Couto's invented words, and name each poem's translator as the anthology credits them."
    },
    "sections": [
     {
@@ -4119,11 +4144,28 @@
      "title": "Context and stakes",
      "bullets": [
       {
-       "text": "Portuguese rule, with forced labour and late decolonisation, ended in 1975 after liberation wars in Angola and Mozambique.",
+       "text": "Portuguese rule, with forced labour, ended in Guinea-Bissau in 1973-74 and in Angola, Mozambique and Cabo Verde in 1975, after liberation wars in Guinea-Bissau, Angola and Mozambique. Hamilton's history (1975) was researched and written before independence and is used here only for the colonial period.",
+       "sourceRefs": [
+        {
+         "sourceId": "mata-critica-poscolonial",
+         "locator": "essays on African literature and postcolonial criticism (2007), on the post-independence literary field"
+        },
+        {
+         "sourceId": "hamilton-voices-empire",
+         "locator": "Introduction (pp. 3-22) and ch. 15, 'The Case of Portuguese Guinea (Guinea-Bissau)' — a pre-independence account, 1975"
+        }
+       ]
+      },
+      {
+       "text": "In Guinea-Bissau the PAIGC (African Party for the Independence of Guinea and Cabo Verde), led by Amílcar Cabral, fought the war that won independence for both Guinea-Bissau and Cabo Verde; written literature there grew from the struggle, from Mantenhas para quem luta! (1977) to Abdulai Sila's Eterna Paixão (1994).",
        "sourceRefs": [
         {
          "sourceId": "hamilton-voices-empire",
-         "locator": "on afro-Portuguese literary history"
+         "locator": "ch. 15, 'The Case of Portuguese Guinea (Guinea-Bissau)', pp. 358-362 (1975, before Sila)"
+        },
+        {
+         "sourceId": "mata-critica-poscolonial",
+         "locator": "essays on African literature and postcolonial criticism (2007), on post-independence writing"
         }
        ]
       },
@@ -4132,16 +4174,16 @@
        "sourceRefs": [
         {
          "sourceId": "hamilton-voices-empire",
-         "locator": "on Cabo Verde"
+         "locator": "Part III, 'The Cape Verde Islands': ch. 12, 'The Birth of a Literature', and ch. 13, 'A New Poetry'"
         }
        ]
       },
       {
-       "text": "Censorship and exile shaped Mozambican poetry; Noémia de Sousa and José Craveirinha wrote under colonial surveillance.",
+       "text": "Censorship and exile shaped Mozambican poetry; Noémia de Sousa and José Craveirinha wrote under colonial surveillance, and Craveirinha was imprisoned by the colonial police in the 1960s.",
        "sourceRefs": [
         {
-         "sourceId": "owen-mother-africa",
-         "locator": "on Mozambican writing"
+         "sourceId": "hamilton-voices-empire",
+         "locator": "Part II, 'Mozambique': ch. 7, 'Mozambique's Modern Literary Climate', and ch. 9, 'Poetry and Prose from a Black Perspective'"
         }
        ]
       }
@@ -4152,20 +4194,20 @@
      "title": "Close reading",
      "bullets": [
       {
-       "text": "Couto's notebooks-within-a-journey let a dead traveller's story comment on the old man and boy sheltering from war.",
+       "text": "Couto's notebooks-within-a-journey let Kindzu, a dead traveller, comment on Tuahir and Muidinga, the old man and boy sheltering during the civil war.",
        "sourceRefs": [
         {
          "sourceId": "couto-sleepwalking",
-         "locator": "notebook chapters"
+         "locator": "Kindzu's notebook chapters, in Brookshaw's translation"
         }
        ]
       },
       {
-       "text": "Pepetela’s guerrillas in Mayombe, written during the war and published in 1980, argue about tribe, class and the revolution’s future, so the war novel debates its own cause.",
+       "text": "Pepetela's guerrillas in Mayombe, written in 1971 during the war and published in 1980, argue about tribe, class and the revolution's future, so the war novel debates its own cause.",
        "sourceRefs": [
         {
          "sourceId": "pepetela-mayombe",
-         "locator": "guerrilla viewpoint chapters in Wolfers's translation"
+         "locator": "first-person guerrilla viewpoint chapters, in Wolfers's translation"
         }
        ]
       },
@@ -4174,7 +4216,7 @@
        "sourceRefs": [
         {
          "sourceId": "penguin-modern-african-poetry",
-         "locator": "Mozambique selections: Craveirinha, 'The Seed is in Me' and 'Three Dimensions'; de Sousa, 'Appeal'"
+         "locator": "Mozambique selections: Craveirinha, 'The Seed is in Me' and 'Three Dimensions'; de Sousa, 'Appeal' and 'If You Want to Know Me'"
         }
        ]
       }
@@ -4188,17 +4230,17 @@
        "text": "Couto invents compound words and bends Portuguese syntax toward Mozambican speech, a style translators must recreate, not copy.",
        "sourceRefs": [
         {
-         "sourceId": "rothwell-couto",
-         "locator": "on Couto, orality and gender"
+         "sourceId": "couto-sleepwalking",
+         "locator": "Kindzu's notebook chapters, in Brookshaw's translation, with its rendering of Couto's invented words"
         }
        ]
       },
       {
-       "text": "Mayombe rotates viewpoints among guerrillas, refusing a single heroic narrator for the liberation war.",
+       "text": "Mayombe rotates first-person viewpoints among guerrillas, refusing a single heroic narrator for the liberation war.",
        "sourceRefs": [
         {
          "sourceId": "pepetela-mayombe",
-         "locator": "guerrilla viewpoint chapters in Wolfers's translation"
+         "locator": "first-person guerrilla viewpoint chapters, in Wolfers's translation"
         }
        ]
       },
@@ -4206,8 +4248,8 @@
        "text": "Chiquinho mixes Portuguese narration with Cabo Verdean Creole dialogue to mark island identity.",
        "sourceRefs": [
         {
-         "sourceId": "hamilton-voices-empire",
-         "locator": "on Cabo Verde"
+         "sourceId": "lopes-chiquinho",
+         "locator": "Ellen W. Sapega's introduction and the São Nicolau and São Vicente chapters, in Rodrigues and Almeida's translation with Klobucka (2019)"
         }
        ]
       }
@@ -4218,29 +4260,33 @@
      "title": "How it has been read",
      "bullets": [
       {
-       "text": "Russell G. Hamilton's histories established Afro-Portuguese literature as a field and trace its anti-colonial lineages.",
+       "text": "Russell G. Hamilton's Voices from an Empire (1975), researched before independence, established Afro-Portuguese literature as a field in English and traces its anti-colonial lineages up to the early 1970s; it cannot speak for independence or what followed.",
        "sourceRefs": [
         {
          "sourceId": "hamilton-voices-empire",
-         "locator": "on afro-Portuguese literary history"
+         "locator": "Introduction (pp. 3-22) and ch. 18, 'Unity, Diversity, and Prospects for the Future' (1975)"
         }
        ]
       },
       {
-       "text": "Phillip Rothwell reads Couto as a postmodern nationalist whose orality and gender politics rework Mozambican identity.",
+       "text": "Inocência Mata, the São Toméan critic at the University of Lisbon, argues in A Literatura Africana e a Crítica Pós-colonial (2007) that postcolonial criticism of African literatures must be reconverted — rethought from African literary systems rather than applied from Eurocentric genealogies.",
        "sourceRefs": [
         {
-         "sourceId": "rothwell-couto",
-         "locator": "on Couto, orality and gender"
+         "sourceId": "mata-critica-poscolonial",
+         "locator": "A Literatura Africana e a Crítica Pós-colonial: Reconversões (Editorial Nzila, Luanda, 2007), essays on African literature and postcolonial theory"
         }
        ]
       },
       {
-       "text": "Hilary Owen examines Mozambican women's writing against both colonial and postcolonial patriarchal scripts.",
+       "text": "Read together, Hamilton and Mata mark the field's two moments: a pre-independence history written from outside the empire's end, and a post-independence criticism, by an African scholar, arguing over how the literatures should be framed.",
        "sourceRefs": [
         {
-         "sourceId": "owen-mother-africa",
-         "locator": "on Mozambican women's writing"
+         "sourceId": "hamilton-voices-empire",
+         "locator": "Introduction (pp. 3-22) (1975)"
+        },
+        {
+         "sourceId": "mata-critica-poscolonial",
+         "locator": "essays on African literature and postcolonial criticism (2007)"
         }
        ]
       }
@@ -4251,11 +4297,15 @@
      "title": "Limits and open questions",
      "bullets": [
       {
-       "text": "English translation is sparse and late, so excerpt choice depends on a few translators' decisions.",
+       "text": "English translation is sparse and late — Chiquinho waited from 1947 to 2019, Sleepwalking Land from 1992 to 2006 — so excerpt choice depends on a few translators' decisions.",
        "sourceRefs": [
         {
-         "sourceId": "hamilton-voices-empire",
-         "locator": "on afro-Portuguese literary history"
+         "sourceId": "lopes-chiquinho",
+         "locator": "title page and Sapega's introduction: Portuguese 1947, first English translation Tagus Press, 2019"
+        },
+        {
+         "sourceId": "couto-sleepwalking",
+         "locator": "Brookshaw's English translation (2006) of the 1992 Portuguese novel"
         }
        ]
       },
@@ -4264,7 +4314,7 @@
        "sourceRefs": [
         {
          "sourceId": "pepetela-mayombe",
-         "locator": "guerrilla viewpoint chapters in Wolfers's translation"
+         "locator": "first-person guerrilla viewpoint chapters, in Wolfers's translation"
         }
        ]
       },
@@ -4272,8 +4322,12 @@
        "text": "Cabo Verdean Creole and Mozambican languages sit behind Portuguese texts that translation flattens.",
        "sourceRefs": [
         {
-         "sourceId": "rothwell-couto",
-         "locator": "on Couto, orality and gender"
+         "sourceId": "lopes-chiquinho",
+         "locator": "Sapega's introduction, on Creole in Chiquinho, in the 2019 translation"
+        },
+        {
+         "sourceId": "couto-sleepwalking",
+         "locator": "Kindzu's notebook chapters, in Brookshaw's translation"
         }
        ]
       }
@@ -4282,24 +4336,28 @@
    ],
    "diagram": {
     "kind": "compare",
-    "title": "Three lusophone literary centres",
+    "title": "Four lusophone literary centres",
     "caption": "Different colonial histories, different literary turns.",
     "items": [
      {
       "label": "Cabo Verde",
-      "detail": "Claridade, Chiquinho: island identity in Portuguese and Creole"
+      "detail": "Claridade, Chiquinho: island identity in Portuguese and Creole; English only in 2019"
+     },
+     {
+      "label": "Guinea-Bissau",
+      "detail": "PAIGC war for Guinea-Bissau and Cabo Verde; Mantenhas (1977), Abdulai Sila"
      },
      {
       "label": "Mozambique",
-      "detail": "De Sousa and Craveirinha under censorship; Couto after war"
+      "detail": "De Sousa and Craveirinha under censorship; Couto during civil war"
      },
      {
       "label": "Angola",
-      "detail": "Pepetela: guerrilla novel debating the revolution"
+      "detail": "Pepetela: MPLA guerrilla novel debating the revolution"
      },
      {
-      "label": "1975",
-      "detail": "Independence after liberation wars"
+      "label": "1973-75",
+      "detail": "Independence: Guinea-Bissau 1973-74, the rest 1975"
      },
      {
       "label": "Translation gap",
@@ -4310,44 +4368,44 @@
    "sources": [
     {
      "id": "hamilton-voices-empire",
-     "title": "Voices from an Empire: A History of Afro-Portuguese Literature",
+     "title": "Voices from an Empire: A History of Afro-Portuguese Literature (1975, pre-independence)",
      "author": "Russell G. Hamilton",
      "publisher": "University of Minnesota Press",
      "kind": "academic-book"
     },
     {
-     "id": "rothwell-couto",
-     "title": "A Postmodern Nationalist: Truth, Orality and Gender in the Work of Mia Couto",
-     "author": "Phillip Rothwell",
-     "publisher": "Bucknell University Press",
-     "kind": "academic-book"
-    },
-    {
-     "id": "owen-mother-africa",
-     "title": "Mother Africa, Father Marx: Women's Writing of Mozambique, 1948–2002",
-     "author": "Hilary Owen",
-     "publisher": "Bucknell University Press",
+     "id": "mata-critica-poscolonial",
+     "title": "A Literatura Africana e a Crítica Pós-colonial: Reconversões (2007)",
+     "author": "Inocência Mata",
+     "publisher": "Editorial Nzila, Luanda",
      "kind": "academic-book"
     },
     {
      "id": "couto-sleepwalking",
-     "title": "Sleepwalking Land",
+     "title": "Sleepwalking Land (Portuguese 1992; English 2006)",
      "author": "Mia Couto, trans. David Brookshaw",
      "publisher": "Serpent's Tail",
      "kind": "primary-text"
     },
     {
      "id": "pepetela-mayombe",
-     "title": "Mayombe",
+     "title": "Mayombe (written 1971; Portuguese 1980)",
      "author": "Pepetela, trans. Michael Wolfers",
      "publisher": "Heinemann",
      "kind": "primary-text"
     },
     {
      "id": "penguin-modern-african-poetry",
-     "title": "The Penguin Book of Modern African Poetry",
+     "title": "The Penguin Book of Modern African Poetry (fourth edition, 1998)",
      "author": "Gerald Moore and Ulli Beier (eds.)",
      "publisher": "Penguin",
+     "kind": "primary-text"
+    },
+    {
+     "id": "lopes-chiquinho",
+     "title": "Chiquinho: A Novel of Cabo Verde (Portuguese 1947; English 2019)",
+     "author": "Baltazar Lopes, trans. Isabel P. B. Fêo Rodrigues and Carlos A. Almeida with Anna M. Klobucka",
+     "publisher": "Tagus Press",
      "kind": "primary-text"
     }
    ],
@@ -4355,44 +4413,44 @@
     {
      "id": "AF9-C1",
      "front": "When did Angola and Mozambique become independent?",
-     "back": "1975, after long liberation wars against Portuguese rule.",
+     "back": "1975, after long liberation wars; Guinea-Bissau declared independence in 1973 and Portugal recognised it in 1974.",
      "sourceRefs": [
       {
-       "sourceId": "hamilton-voices-empire",
-       "locator": "on afro-Portuguese literary history"
+       "sourceId": "mata-critica-poscolonial",
+       "locator": "essays on African literature and postcolonial criticism (2007), on the post-independence field"
       }
      ]
     },
     {
      "id": "AF9-C2",
      "front": "Who wrote Mayombe, and from what experience?",
-     "back": "Pepetela, who fought with the MPLA; the novel debates the revolution from inside.",
+     "back": "Pepetela, who fought with the MPLA (People's Movement for the Liberation of Angola); the novel debates the revolution from inside.",
      "sourceRefs": [
       {
        "sourceId": "pepetela-mayombe",
-       "locator": "guerrilla viewpoint chapters in Wolfers's translation"
+       "locator": "first-person guerrilla viewpoint chapters, in Wolfers's translation"
       }
      ]
     },
     {
      "id": "AF9-C3",
      "front": "What is the frame of Sleepwalking Land?",
-     "back": "An old man and boy sheltering from civil war read a dead traveller's notebooks.",
+     "back": "Tuahir and Muidinga, an old man and boy sheltering during the civil war, read the dead traveller Kindzu's notebooks.",
      "sourceRefs": [
       {
        "sourceId": "couto-sleepwalking",
-       "locator": "notebook chapters"
+       "locator": "Kindzu's notebook chapters, in Brookshaw's translation"
       }
      ]
     },
     {
      "id": "AF9-C4",
-     "front": "What did Cabo Verde's Claridade assert?",
-     "back": "Island identity against metropolitan Portuguese cultural models.",
+     "front": "What did Cabo Verde's Claridade assert, and where was its independence war fought?",
+     "back": "Island identity against metropolitan Portuguese cultural models; the PAIGC fought for Cabo Verde from Guinea-Bissau.",
      "sourceRefs": [
       {
        "sourceId": "hamilton-voices-empire",
-       "locator": "on Cabo Verde"
+       "locator": "ch. 12, 'The Birth of a Literature', and ch. 15, 'The Case of Portuguese Guinea (Guinea-Bissau)'"
       }
      ]
     },
@@ -4402,19 +4460,23 @@
      "back": "He reinvents it with Mozambican speech, invented words, and bent syntax.",
      "sourceRefs": [
       {
-       "sourceId": "rothwell-couto",
-       "locator": "on Couto, orality and gender"
+       "sourceId": "couto-sleepwalking",
+       "locator": "Kindzu's notebook chapters, in Brookshaw's translation"
       }
      ]
     },
     {
      "id": "AF9-C6",
      "front": "Why is lusophone Africa under-read in English?",
-     "back": "Translation is sparse and late relative to francophone and anglophone writing.",
+     "back": "Translation is sparse and late: Chiquinho (1947) reached English in 2019, Sleepwalking Land (1992) in 2006.",
      "sourceRefs": [
       {
-       "sourceId": "hamilton-voices-empire",
-       "locator": "on afro-Portuguese literary history"
+       "sourceId": "lopes-chiquinho",
+       "locator": "Sapega's introduction: Portuguese 1947, first English translation 2019"
+      },
+      {
+       "sourceId": "couto-sleepwalking",
+       "locator": "Brookshaw's English translation (2006) of the 1992 novel"
       }
      ]
     }
@@ -4430,11 +4492,11 @@
       "1985, after negotiated settlement"
      ],
      "correct": 2,
-     "explanation": "Independence came in 1975.",
+     "explanation": "Independence came in 1975 (Guinea-Bissau 1973-74).",
      "sourceRefs": [
       {
-       "sourceId": "hamilton-voices-empire",
-       "locator": "on afro-Portuguese literary history"
+       "sourceId": "mata-critica-poscolonial",
+       "locator": "essays on African literature and postcolonial criticism (2007), on the post-independence field"
       }
      ]
     },
@@ -4448,11 +4510,11 @@
       "Sailors on a Lisbon-bound ship"
      ],
      "correct": 1,
-     "explanation": "The novel follows an MPLA unit in Cabinda.",
+     "explanation": "The novel follows an MPLA (People's Movement for the Liberation of Angola) unit in Cabinda.",
      "sourceRefs": [
       {
        "sourceId": "pepetela-mayombe",
-       "locator": "guerrilla viewpoint chapters in Wolfers's translation"
+       "locator": "first-person guerrilla viewpoint chapters, in Wolfers's translation"
       }
      ]
     },
@@ -4470,7 +4532,7 @@
      "sourceRefs": [
       {
        "sourceId": "couto-sleepwalking",
-       "locator": "notebook chapters"
+       "locator": "Kindzu's notebook chapters, in Brookshaw's translation"
       }
      ]
     },
@@ -4484,29 +4546,29 @@
       "Angolan liberation poetry"
      ],
      "correct": 0,
-     "explanation": "Chiquinho (1947) is a Cabo Verdean novel.",
+     "explanation": "Chiquinho (1947; English 2019) is a Cabo Verdean novel.",
      "sourceRefs": [
       {
-       "sourceId": "hamilton-voices-empire",
-       "locator": "on Cabo Verde"
+       "sourceId": "lopes-chiquinho",
+       "locator": "Sapega's introduction and opening chapters, in the 2019 Tagus Press translation"
       }
      ]
     },
     {
      "id": "AF9-Q5",
-     "question": "Rothwell reads Couto chiefly through which concerns?",
+     "question": "Inocência Mata's criticism chiefly argues what?",
      "options": [
-      "Biography of Portuguese colonial governors and settlers",
+      "Colonial censorship of Mozambican poetry",
       "Publishing history of the Lisbon editions",
       "Classical Portuguese metre and rhyme schemes",
-      "Truth, orality, gender, and nationalism"
+      "Postcolonial criticism must be rethought from African literary systems"
      ],
      "correct": 3,
-     "explanation": "Those terms frame his study of Couto.",
+     "explanation": "Her 2007 essays call for a reconversion of postcolonial criticism, not its importation unchanged.",
      "sourceRefs": [
       {
-       "sourceId": "rothwell-couto",
-       "locator": "on Couto, orality and gender"
+       "sourceId": "mata-critica-poscolonial",
+       "locator": "A Literatura Africana e a Crítica Pós-colonial: Reconversões (2007), title essays"
       }
      ]
     },
@@ -4523,8 +4585,12 @@
      "explanation": "Mozambican poets wrote under colonial repression.",
      "sourceRefs": [
       {
-       "sourceId": "owen-mother-africa",
-       "locator": "on Mozambican writing"
+       "sourceId": "hamilton-voices-empire",
+       "locator": "ch. 7, 'Mozambique's Modern Literary Climate', and ch. 9, 'Poetry and Prose from a Black Perspective' (1975)"
+      },
+      {
+       "sourceId": "penguin-modern-african-poetry",
+       "locator": "Mozambique selections: Craveirinha and de Sousa"
       }
      ]
     }
@@ -4532,7 +4598,7 @@
    "practice": {
     "id": "AF9-P1",
     "title": "War from inside, war after",
-    "prompt": "Compare the Pepetela excerpt with the Couto excerpt. Argue how each narrates war — liberation struggle versus civil-war aftermath — through viewpoint and frame, not only subject matter.",
+    "prompt": "Compare the Pepetela excerpt with the Couto excerpt. Argue how each narrates war — liberation struggle versus civil war — through viewpoint and frame, not only subject matter.",
     "answerSections": [
      {
       "id": "claim",
@@ -4571,18 +4637,18 @@
      }
     ],
     "modelAnswer": {
-     "claim": "Pepetela rotates guerrilla viewpoints to debate the revolution, while Couto frames war through a dead man's notebooks read by survivors.",
-     "evidence": "Mayombe's arguments among fighters and Sleepwalking Land's notebook chapters both refuse a single heroic narrator, for different historical moments.",
+     "claim": "Pepetela rotates first-person guerrilla viewpoints to debate the revolution, while Couto frames civil war through a dead man's notebooks read by survivors.",
+     "evidence": "Mayombe's arguments among fighters and Sleepwalking Land's Kindzu notebook chapters, read by Muidinga to Tuahir, both refuse a single heroic narrator, for different historical moments.",
      "counter": "Couto's wordplay reaches English readers through Brookshaw's recreation, so formal claims carry a translation caveat."
     },
     "sourceRefs": [
      {
       "sourceId": "pepetela-mayombe",
-      "locator": "guerrilla viewpoint chapters in Wolfers's translation"
+      "locator": "first-person guerrilla viewpoint chapters, in Wolfers's translation"
      },
      {
       "sourceId": "couto-sleepwalking",
-      "locator": "notebook chapters"
+      "locator": "Kindzu's notebook chapters, in Brookshaw's translation"
      }
     ]
    }
@@ -4600,7 +4666,7 @@
    "entry": {
     "invitation": "A white family flees to its servant's village; a disgraced professor faces a changed country; a professional mourner invents a job from grief.",
     "whyItMatters": "South Africa's literatures, in many languages, record apartheid and test what reconciliation can and cannot mean after 1994. Protest, the ordinary, and refusal all have canonical statements here.",
-    "shortAnswer": "Sol T. Plaatje's Mhudi, published in 1930, is often described as the first English novel by a Black South African, retelling nineteenth-century wars through a Tswana heroine. Under apartheid, legislated from 1948, writers faced banning, exile, and prison: Dennis Brutus's poems in Sirens, Knuckles, Boots appeared in 1963 while he was banned and later imprisoned on Robben Island. Nadine Gordimer's July's People in 1981 imagines a white liberal family fleeing civil war to the village of their servant July, where dependence reverses. After the first democratic election in 1994, J. M. Coetzee's Disgrace in 1999 follows a disgraced professor and his daughter after a violent attack, refusing easy reconciliation. Zakes Mda's Ways of Dying in 1995 makes Toloki, a professional mourner, its centre amid township funerals. Writing in Afrikaans, isiZulu, isiXhosa, and Sesotho runs alongside the English canon throughout.",
+    "shortAnswer": "Sol T. Plaatje's Mhudi, published in 1930, is often described as the first English novel by a Black South African, retelling nineteenth-century wars through a Tswana heroine. Under apartheid, the legislated system of racial segregation from 1948, writers faced banning, exile, and prison: Dennis Brutus's poems in Sirens, Knuckles, Boots appeared in 1963 while he was banned and later imprisoned on Robben Island. Nadine Gordimer's July's People in 1981 imagines a white liberal family fleeing civil war to the village of their servant July, where dependence reverses. After the first democratic election in 1994, J. M. Coetzee's Disgrace in 1999 follows a disgraced professor and his daughter after a violent attack, refusing easy reconciliation. Zakes Mda's Ways of Dying in 1995 makes Toloki, a professional mourner, its centre amid township funerals. Writing in Afrikaans, isiZulu, isiXhosa, and Sesotho runs alongside the English canon throughout.",
     "canSay": [
      "Plaatje's Mhudi (1930) precedes apartheid and the English canon.",
      "Banning, exile, and prison shaped apartheid-era writing.",
@@ -4630,7 +4696,7 @@
        "sourceRefs": [
         {
          "sourceId": "cambridge-south-african",
-         "locator": "chapters on South African literatures across languages"
+         "locator": "introduction (Attwell and Attridge) and ch. 29, 'Writing and publishing in African languages since 1948'"
         }
        ]
       },
@@ -4639,7 +4705,7 @@
        "sourceRefs": [
         {
          "sourceId": "cambridge-south-african",
-         "locator": "chapters on apartheid-era writing"
+         "locator": "part V, 'Apartheid and its Aftermath, 1948 to the Present'"
         }
        ]
       },
@@ -4648,7 +4714,7 @@
        "sourceRefs": [
         {
          "sourceId": "barnard-apartheid-beyond",
-         "locator": "on apartheid, space and place"
+         "locator": "introduction and the Gordimer and Coetzee chapters, on space and place"
         }
        ]
       }
@@ -4681,7 +4747,7 @@
        "sourceRefs": [
         {
          "sourceId": "mda-ways-dying",
-         "locator": "opening chapters"
+         "locator": "opening chapters: Toloki the professional mourner"
         }
        ]
       }
@@ -4696,7 +4762,7 @@
        "sourceRefs": [
         {
          "sourceId": "barnard-apartheid-beyond",
-         "locator": "on Gordimer and July's People"
+         "locator": "the Gordimer chapter, on July's People and place"
         }
        ]
       },
@@ -4705,7 +4771,7 @@
        "sourceRefs": [
         {
          "sourceId": "cambridge-south-african",
-         "locator": "chapters on poetry under apartheid"
+         "locator": "ch. 24, 'Black Consciousness poetry: writing against apartheid'; ch. 28, 'The lyric poem during and after apartheid'"
         }
        ]
       },
@@ -4714,7 +4780,7 @@
        "sourceRefs": [
         {
          "sourceId": "cambridge-south-african",
-         "locator": "chapters on early writing"
+         "locator": "part IV, 'Modernism and Transnational Culture, 1910-1948', incl. ch. 14 on Plaatje and the historical novel"
         }
        ]
       }
@@ -4729,7 +4795,7 @@
        "sourceRefs": [
         {
          "sourceId": "ndebele-ordinary",
-         "locator": "on ordinary life"
+         "locator": "title essay, 'Rediscovery of the Ordinary'"
         }
        ]
       },
@@ -4738,7 +4804,7 @@
        "sourceRefs": [
         {
          "sourceId": "barnard-apartheid-beyond",
-         "locator": "on apartheid, space and place"
+         "locator": "introduction and the Gordimer and Coetzee chapters, on space and place"
         }
        ]
       },
@@ -4747,7 +4813,7 @@
        "sourceRefs": [
         {
          "sourceId": "cambridge-south-african",
-         "locator": "chapters on South African literatures across languages"
+         "locator": "introduction (Attwell and Attridge) and ch. 29, 'Writing and publishing in African languages since 1948'"
         }
        ]
       }
@@ -4762,7 +4828,7 @@
        "sourceRefs": [
         {
          "sourceId": "cambridge-south-african",
-         "locator": "chapters on Afrikaans and African-language literatures"
+         "locator": "ch. 21, 'Afrikaans literature, 1948-1976'; ch. 29, 'Writing and publishing in African languages since 1948'"
         }
        ]
       },
@@ -4771,7 +4837,7 @@
        "sourceRefs": [
         {
          "sourceId": "barnard-apartheid-beyond",
-         "locator": "on Gordimer and July's People"
+         "locator": "the Gordimer chapter, on July's People and place"
         }
        ]
       },
@@ -4780,7 +4846,7 @@
        "sourceRefs": [
         {
          "sourceId": "cambridge-south-african",
-         "locator": "chapters on South African literatures across languages"
+         "locator": "introduction (Attwell and Attridge) and ch. 29, 'Writing and publishing in African languages since 1948'"
         }
        ]
       }
@@ -4866,7 +4932,7 @@
      "sourceRefs": [
       {
        "sourceId": "cambridge-south-african",
-       "locator": "chapters on early writing"
+       "locator": "part IV, 'Modernism and Transnational Culture, 1910-1948', incl. ch. 14 on Plaatje and the historical novel"
       }
      ]
     },
@@ -4888,7 +4954,7 @@
      "sourceRefs": [
       {
        "sourceId": "ndebele-ordinary",
-       "locator": "on ordinary life"
+       "locator": "title essay, 'Rediscovery of the Ordinary'"
       }
      ]
     },
@@ -4899,7 +4965,7 @@
      "sourceRefs": [
       {
        "sourceId": "mda-ways-dying",
-       "locator": "opening chapters"
+       "locator": "opening chapters: Toloki the professional mourner"
       }
      ]
     },
@@ -4910,7 +4976,7 @@
      "sourceRefs": [
       {
        "sourceId": "cambridge-south-african",
-       "locator": "chapters on poetry under apartheid"
+       "locator": "ch. 24, 'Black Consciousness poetry: writing against apartheid'; ch. 28, 'The lyric poem during and after apartheid'"
       }
      ]
     },
@@ -4941,7 +5007,7 @@
      "sourceRefs": [
       {
        "sourceId": "cambridge-south-african",
-       "locator": "chapters on early writing"
+       "locator": "part IV, 'Modernism and Transnational Culture, 1910-1948', incl. ch. 14 on Plaatje and the historical novel"
       }
      ]
     },
@@ -4970,14 +5036,14 @@
       "Historical settings before 1948",
       "Spectacular protest subjects and public events",
       "Writing in African languages",
-      "Short lyric poetry forms and traditional praise songs"
+      "Writing about township life at all"
      ],
      "correct": 1,
      "explanation": "He urges rediscovery of the ordinary.",
      "sourceRefs": [
       {
        "sourceId": "ndebele-ordinary",
-       "locator": "on ordinary life"
+       "locator": "title essay, 'Rediscovery of the Ordinary'"
       }
      ]
     },
@@ -4995,7 +5061,7 @@
      "sourceRefs": [
       {
        "sourceId": "mda-ways-dying",
-       "locator": "opening chapters"
+       "locator": "opening chapters: Toloki the professional mourner"
       }
      ]
     },
@@ -5013,7 +5079,7 @@
      "sourceRefs": [
       {
        "sourceId": "barnard-apartheid-beyond",
-       "locator": "on apartheid, space and place"
+       "locator": "introduction and the Gordimer and Coetzee chapters, on space and place"
       }
      ]
     },
@@ -5093,7 +5159,7 @@
      },
      {
       "sourceId": "barnard-apartheid-beyond",
-      "locator": "on space and place"
+      "locator": "introduction, on apartheid, space and place"
      }
     ]
    }
@@ -5145,7 +5211,7 @@
        "sourceRefs": [
         {
          "sourceId": "andrade-nation-writ-small",
-         "locator": "on women writers, language and nation"
+         "locator": "introduction, on women writers, language and the nation writ small"
         }
        ]
       },
@@ -5163,7 +5229,7 @@
        "sourceRefs": [
         {
          "sourceId": "stratton-gender",
-         "locator": "on Mother Africa"
+         "locator": "the Mother Africa trope chapters, on male writers' nation-as-woman figure"
         }
        ]
       }
@@ -5196,7 +5262,7 @@
        "sourceRefs": [
         {
          "sourceId": "dangarembga-nervous-conditions",
-         "locator": "opening chapters"
+         "locator": "opening chapters: Tambu, Nhamo's death and the mission school"
         }
        ]
       }
@@ -5211,7 +5277,7 @@
        "sourceRefs": [
         {
          "sourceId": "stratton-gender",
-         "locator": "on Mariama Bâ"
+         "locator": "the Mariama Ba discussion in the gender and nation chapters"
         }
        ]
       },
@@ -5244,20 +5310,20 @@
        "sourceRefs": [
         {
          "sourceId": "stratton-gender",
-         "locator": "on gender and Mother Africa"
+         "locator": "the Mother Africa trope chapters"
         }
        ]
       },
       {
-       "text": "African feminist critics, as Stratton and Andrade present the debate, theorise motherhood from inside the cultures concerned rather than accepting the Mother Africa symbol.",
+       "text": "Stratton and Andrade differ in emphasis: Stratton stresses dismantling the Mother Africa symbol male writing imposed, while Andrade reads the domestic plots women writers chose as national allegory at household scale, not as retreat from politics.",
        "sourceRefs": [
         {
          "sourceId": "stratton-gender",
-         "locator": "on Mother Africa"
+         "locator": "the Mother Africa trope chapters, on male writers' nation-as-woman figure"
         },
         {
          "sourceId": "andrade-nation-writ-small",
-         "locator": "on domestic plots and feminism"
+         "locator": "the Ba, Emecheta and Dangarembga chapters, on domestic plots and feminism"
         }
        ]
       },
@@ -5266,7 +5332,7 @@
        "sourceRefs": [
         {
          "sourceId": "andrade-nation-writ-small",
-         "locator": "on domestic plots and feminism"
+         "locator": "the Ba, Emecheta and Dangarembga chapters, on domestic plots and feminism"
         }
        ]
       }
@@ -5281,7 +5347,7 @@
        "sourceRefs": [
         {
          "sourceId": "andrade-nation-writ-small",
-         "locator": "on generation, language and class"
+         "locator": "the Dangarembga chapter, on generation, language and class"
         }
        ]
       },
@@ -5290,7 +5356,7 @@
        "sourceRefs": [
         {
          "sourceId": "stratton-gender",
-         "locator": "on Mariama Bâ"
+         "locator": "the Mariama Ba discussion in the gender and nation chapters"
         }
        ]
       },
@@ -5299,7 +5365,7 @@
        "sourceRefs": [
         {
          "sourceId": "andrade-nation-writ-small",
-         "locator": "on domestic plots across whole novels"
+         "locator": "the Ba and Emecheta chapters, on the domestic plot across whole novels"
         }
        ]
       }
@@ -5407,7 +5473,7 @@
      "sourceRefs": [
       {
        "sourceId": "dangarembga-nervous-conditions",
-       "locator": "opening chapters"
+       "locator": "opening chapters: Tambu, Nhamo's death and the mission school"
       }
      ]
     },
@@ -5429,7 +5495,7 @@
      "sourceRefs": [
       {
        "sourceId": "stratton-gender",
-       "locator": "on Mother Africa"
+       "locator": "the Mother Africa trope chapters, on male writers' nation-as-woman figure"
       }
      ]
     },
@@ -5440,7 +5506,7 @@
      "sourceRefs": [
       {
        "sourceId": "andrade-nation-writ-small",
-       "locator": "on domestic plots and feminism"
+       "locator": "the Ba, Emecheta and Dangarembga chapters, on domestic plots and feminism"
       }
      ]
     }
@@ -5496,7 +5562,7 @@
      "sourceRefs": [
       {
        "sourceId": "dangarembga-nervous-conditions",
-       "locator": "opening chapters"
+       "locator": "opening chapters: Tambu, Nhamo's death and the mission school"
       }
      ]
     },
@@ -5507,14 +5573,14 @@
       "Trickster figure of folklore",
       "Colonial schoolteacher figure",
       "Mother Africa, symbol of nation",
-      "Market trader of the colonial city streets and markets"
+      "Market women as comic relief"
      ],
      "correct": 2,
      "explanation": "Mother Africa is her named target.",
      "sourceRefs": [
       {
        "sourceId": "stratton-gender",
-       "locator": "on Mother Africa"
+       "locator": "the Mother Africa trope chapters, on male writers' nation-as-woman figure"
       }
      ]
     },
@@ -5550,7 +5616,7 @@
      "sourceRefs": [
       {
        "sourceId": "andrade-nation-writ-small",
-       "locator": "on domestic plots and feminism"
+       "locator": "the Ba, Emecheta and Dangarembga chapters, on domestic plots and feminism"
       }
      ]
     }
@@ -5608,11 +5674,11 @@
      },
      {
       "sourceId": "dangarembga-nervous-conditions",
-      "locator": "opening chapters"
+      "locator": "Tambudzai and Nyasha chapters"
      },
      {
       "sourceId": "stratton-gender",
-      "locator": "on Mother Africa"
+      "locator": "the Mother Africa trope chapters, on male writers' nation-as-woman figure"
      }
     ]
    }
@@ -5661,7 +5727,7 @@
        "sourceRefs": [
         {
          "sourceId": "santana-afropolitan",
-         "locator": "on Selasi coinage and Afropolitanism origins"
+         "locator": "'Exorcizing the Future' (2016), on Selasi's 2005 coinage and Afropolitanism's origins"
         }
        ]
       },
@@ -5670,7 +5736,7 @@
        "sourceRefs": [
         {
          "sourceId": "yeku-cultural-netizenship",
-         "locator": "on social media and Nigerian publics"
+         "locator": "the Nigerian social-media chapters, on cultural netizenship and publics"
         }
        ]
       },
@@ -5678,8 +5744,12 @@
        "text": "Adichie's Biafra novel and Bulawayo's Zimbabwe novel both address home histories from partly diasporic positions.",
        "sourceRefs": [
         {
-         "sourceId": "quayson-calibrations",
-         "locator": "on reading, Accra and urban context"
+         "sourceId": "adichie-yellow-sun",
+         "locator": "Ugwu, Olanna and Richard viewpoint chapters"
+        },
+        {
+         "sourceId": "bulawayo-new-names",
+         "locator": "Darling's Zimbabwe and Michigan chapters"
         }
        ]
       }
@@ -5736,7 +5806,7 @@
        "sourceRefs": [
         {
          "sourceId": "santana-afropolitan",
-         "locator": "on Selasi and Afropolitanism"
+         "locator": "'Exorcizing the Future' (2016), on Selasi and Afropolitanism"
         }
        ]
       },
@@ -5760,7 +5830,7 @@
        "sourceRefs": [
         {
          "sourceId": "santana-afropolitan",
-         "locator": "on Afropolitanism and mobile elites"
+         "locator": "'Exorcizing the Future' (2016), on Afropolitanism, mobility and elites"
         }
        ]
       },
@@ -5769,16 +5839,16 @@
        "sourceRefs": [
         {
          "sourceId": "yeku-cultural-netizenship",
-         "locator": "on social media and Nigerian publics"
+         "locator": "the Nigerian social-media chapters, on cultural netizenship and publics"
         }
        ]
       },
       {
-       "text": "Ato Quayson's work on Accra and on reading practices grounds global writing in specific urban and interpretive contexts.",
+       "text": "Ato Quayson's Oxford Street, Accra grounds global writing in one specific urban context, tracing how Accra's streets and publics mediate transnational circulation.",
        "sourceRefs": [
         {
-         "sourceId": "quayson-calibrations",
-         "locator": "on reading, Accra and urban context"
+         "sourceId": "quayson-oxford-street",
+         "locator": "the Oxford Street chapters, on Accra's urban publics"
         }
        ]
       }
@@ -5793,7 +5863,7 @@
        "sourceRefs": [
         {
          "sourceId": "yeku-cultural-netizenship",
-         "locator": "on social media and Nigerian publics"
+         "locator": "the Nigerian social-media chapters, on cultural netizenship and publics"
         }
        ]
       },
@@ -5802,16 +5872,16 @@
        "sourceRefs": [
         {
          "sourceId": "santana-afropolitan",
-         "locator": "on Afropolitanism, prizes and publishing"
+         "locator": "'Exorcizing the Future' (2016), on Afropolitanism, prizes and publishing"
         }
        ]
       },
       {
-       "text": "Afropolitan remains an argued-over label that some writers refuse for themselves.",
+       "text": "Afropolitan remains an argued-over label: Binyavanga Wainaina declared himself a Pan-Africanist, not an Afropolitan, a refusal Santana's essay examines, and some writers refuse the label for themselves.",
        "sourceRefs": [
         {
          "sourceId": "santana-afropolitan",
-         "locator": "on Afropolitan label and refusal"
+         "locator": "'Exorcizing the Future' (2016), on Wainaina's refusal of the Afropolitan label"
         }
        ]
       }
@@ -5848,9 +5918,9 @@
    "sources": [
     {
      "id": "santana-afropolitan",
-     "title": "Exorcising the Future: Afropolitanism’s Spectral Origins",
+     "title": "Exorcizing the Future: Afropolitanism's Spectral Origins",
      "author": "Stephanie Bosch Santana",
-     "publisher": "Journal of African Cultural Studies",
+     "publisher": "Journal of African Cultural Studies 28.1 (2016)",
      "kind": "paper"
     },
     {
@@ -5861,10 +5931,10 @@
      "kind": "academic-book"
     },
     {
-     "id": "quayson-calibrations",
-     "title": "Calibrations: Reading for the Social; Oxford Street, Accra",
+     "id": "quayson-oxford-street",
+     "title": "Oxford Street, Accra: City Life and the Itineraries of Transnationalism",
      "author": "Ato Quayson",
-     "publisher": "University of Minnesota Press; Duke University Press",
+     "publisher": "Duke University Press",
      "kind": "academic-book"
     },
     {
@@ -5897,7 +5967,7 @@
      "sourceRefs": [
       {
        "sourceId": "santana-afropolitan",
-       "locator": "on Selasi coinage and Afropolitanism origins"
+       "locator": "'Exorcizing the Future' (2016), on Selasi's 2005 coinage and Afropolitanism's origins"
       }
      ]
     },
@@ -5941,7 +6011,7 @@
      "sourceRefs": [
       {
        "sourceId": "santana-afropolitan",
-       "locator": "on Afropolitanism and mobile elites"
+       "locator": "'Exorcizing the Future' (2016), on Afropolitanism, mobility and elites"
       }
      ]
     },
@@ -5952,7 +6022,7 @@
      "sourceRefs": [
       {
        "sourceId": "santana-afropolitan",
-       "locator": "on Afropolitanism and mobile elites"
+       "locator": "'Exorcizing the Future' (2016), on Afropolitanism, mobility and elites"
       }
      ]
     }
@@ -5972,7 +6042,7 @@
      "sourceRefs": [
       {
        "sourceId": "santana-afropolitan",
-       "locator": "on Afropolitanism and mobile elites"
+       "locator": "'Exorcizing the Future' (2016), on Afropolitanism, mobility and elites"
       }
      ]
     },
@@ -6035,16 +6105,16 @@
      "question": "Santana's scholarship examines which debate?",
      "options": [
       "Whether Afropolitan centres mobile elites",
-      "Whether the label fits writers based in Africa",
-      "Whether prizes should reward diaspora settings",
-      "Whether global publishing flattens local idiom"
+      "Whether Selasi coined the term in a novel or a poem",
+      "Whether Ghana Must Go is set wholly in Accra",
+      "Whether prizes existed before Afropolitan writing"
      ],
      "correct": 0,
      "explanation": "Elite mobility is a central charge in the debate.",
      "sourceRefs": [
       {
        "sourceId": "santana-afropolitan",
-       "locator": "on Afropolitanism and mobile elites"
+       "locator": "'Exorcizing the Future' (2016), on Afropolitanism, mobility and elites"
       }
      ]
     },
@@ -6061,8 +6131,8 @@
      "explanation": "His work ties texts to Accra's streets and publics.",
      "sourceRefs": [
       {
-       "sourceId": "quayson-calibrations",
-       "locator": "on reading, Accra and urban context"
+       "sourceId": "quayson-oxford-street",
+       "locator": "introduction and the Oxford Street chapters, on reading Accra"
       }
      ]
     }
@@ -6111,12 +6181,12 @@
     "modelAnswer": {
      "claim": "Diaspora narration splits viewpoint and setting, so home history is told from inside and outside at once.",
      "evidence": "Adichie's rotating Biafra viewpoints and Bulawayo's child language shock both stage that double position.",
-     "counter": "Santana's elite charge bites where mobility and Western publishing set the terms; it weakens where child, servant and war viewpoints centre non-elite experience, as in Bulawayo's and Adichie's excerpts."
+     "counter": "The elite charge Santana examines — pressed by critics such as Binyavanga Wainaina — bites where mobility and Western publishing set the terms; it weakens where child, servant and war viewpoints centre non-elite experience, as in Bulawayo's and Adichie's excerpts."
     },
     "sourceRefs": [
      {
       "sourceId": "santana-afropolitan",
-      "locator": "on Afropolitanism and mobile elites"
+      "locator": "'Exorcizing the Future' (2016), on Afropolitanism, mobility and elites"
      },
      {
       "sourceId": "adichie-yellow-sun",

@@ -27,7 +27,7 @@
     "sixtySeconds": "Colonial writers argued an American self into being rather than finding one ready-made. Puritans read events as biblical signs, Franklin turned that scrutiny into self-making, and Wheatley and Occom claimed voices the settler order denied. Belonging was argued over from the first page."
    },
    "primary": {
-    "work": "Anne Bradstreet, 'To My Dear and Loving Husband'; Edward Taylor, Preparatory Meditations, First Series, Meditations 1 and 8; Jonathan Edwards, 'Sinners in the Hands of an Angry God' (1741); Mary Rowlandson, The Narrative of the Captivity and Restoration of Mrs. Mary Rowlandson (1682); Benjamin Franklin, Autobiography, Part 1; Phillis Wheatley, 'On Being Brought from Africa to America' and 'To the Right Honourable William, Earl of Dartmouth'; Samson Occom, 'A Sermon, Preached at the Execution of Moses Paul' (1772)",
+    "work": "Anne Bradstreet, 'To My Dear and Loving Husband'; Edward Taylor, Preparatory Meditations, First Series, Meditations 1 and 8; Jonathan Edwards, 'Sinners in the Hands of an Angry God' (1741); Mary Rowlandson, The Narrative of the Captivity and Restoration of Mrs. Mary Rowlandson (1682); Benjamin Franklin, Autobiography, Parts 1–2 (Part 2 for the virtue ledger); Phillis Wheatley, 'On Being Brought from Africa to America' and 'To the Right Honourable William, Earl of Dartmouth'; Samson Occom, 'A Sermon, Preached at the Execution of Moses Paul' (1772)",
     "edition": "Public-domain texts via Project Gutenberg, Standard Ebooks, and university open archives; anthologised in The Norton Anthology of American Literature, Vol. A (W. W. Norton)",
     "translator": null,
     "rights": "public-domain",
@@ -35,7 +35,7 @@
      "text": "If ever two were one, then surely we. If ever man were lov'd by wife, then thee;",
      "attribution": "Anne Bradstreet, 'To My Dear and Loving Husband' (1678), public domain"
     },
-    "readingNote": "Read the excerpt first, then Bradstreet's poem whole, Taylor's two named meditations, Edwards's sermon, Rowlandson's Narrative, Franklin's Autobiography Part 1, the two named Wheatley poems and Occom's 1772 sermon. All are public domain and readable in full at Project Gutenberg or Standard Ebooks."
+    "readingNote": "Read the excerpt first, then Bradstreet's poem whole, Taylor's two named meditations, Edwards's sermon, Rowlandson's Narrative, Franklin's Autobiography Parts 1–2, the two named Wheatley poems and Occom's 1772 sermon. All are public domain and readable in full at Project Gutenberg or Standard Ebooks."
    },
    "sections": [
     {
@@ -118,11 +118,11 @@
        ]
       },
       {
-       "text": "Franklin keeps the autobiographical frame but swaps conversion for a ledger of virtues, making form itself carry the shift from theology to self-improvement.",
+       "text": "Franklin keeps the autobiographical frame but, in Part 2, swaps conversion for a ledger of virtues, making form itself carry the shift from theology to self-improvement.",
        "sourceRefs": [
         {
          "sourceId": "us1-primary-texts",
-         "locator": "Franklin, Autobiography, Part 1 (the virtue ledger)"
+         "locator": "Franklin, Autobiography, Part 2 (the virtue ledger)"
         }
        ]
       },
@@ -253,7 +253,7 @@
     },
     {
      "id": "us1-primary-texts",
-     "title": "Named poems, sermon, captivity narrative, Autobiography Part 1 and sermon of Bradstreet, Taylor, Edwards, Rowlandson, Franklin, Wheatley and Occom",
+     "title": "Named poems, sermon, captivity narrative, Autobiography Parts 1–2 and sermon of Bradstreet, Taylor, Edwards, Rowlandson, Franklin, Wheatley and Occom",
      "author": "Anne Bradstreet; Edward Taylor; Jonathan Edwards; Mary Rowlandson; Benjamin Franklin; Phillis Wheatley; Samson Occom",
      "publisher": "Project Gutenberg / Standard Ebooks",
      "kind": "primary-text"
@@ -367,7 +367,7 @@
      "sourceRefs": [
       {
        "sourceId": "us1-primary-texts",
-       "locator": "Franklin, Autobiography, Part 1 (the virtue ledger)"
+       "locator": "Franklin, Autobiography, Part 2 (the virtue ledger)"
       }
      ]
     },
@@ -563,7 +563,7 @@
        ]
       },
       {
-       "text": "F. O. Matthiessen named this cluster the 'American Renaissance' in 1941, a label Lawrence Buell and later scholars have questioned for excluding women and Black writers of the same decades.",
+       "text": "F. O. Matthiessen named this cluster the 'American Renaissance' in 1941, a label later scholars, Jane Tompkins among them, have questioned for excluding women and Black writers of the same decades; Lawrence Buell revised it from another side, as a literary culture rather than a shelf of masterpieces.",
        "sourceRefs": [
         {
          "sourceId": "matthiessen-renaissance",
@@ -644,7 +644,7 @@
      "title": "How it has been read",
      "bullets": [
       {
-       "text": "F. O. Matthiessen's American Renaissance (1941) centred these writers and defined the period by democratic commitment, a canon-forming act Lawrence Buell and later scholars revised.",
+       "text": "F. O. Matthiessen's American Renaissance (1941) centred these writers and defined the period by democratic commitment, a canon-forming act that Lawrence Buell, Jane Tompkins, and later scholars revised from different sides.",
        "sourceRefs": [
         {
          "sourceId": "matthiessen-renaissance",
@@ -686,6 +686,10 @@
         {
          "sourceId": "cambridge-emerson",
          "locator": "essays on Emerson and the making of the American Renaissance canon"
+        },
+        {
+         "sourceId": "tompkins-sensational-designs",
+         "locator": "introduction and chapters on Stowe and the canon of American fiction"
         }
        ]
       },
@@ -759,6 +763,13 @@
      "author": "Ralph Waldo Emerson; Henry David Thoreau; Nathaniel Hawthorne",
      "publisher": "Standard Ebooks / Project Gutenberg",
      "kind": "primary-text"
+    },
+    {
+     "id": "tompkins-sensational-designs",
+     "title": "Sensational Designs: The Cultural Work of American Fiction, 1790-1860",
+     "author": "Jane Tompkins",
+     "publisher": "Oxford University Press",
+     "kind": "academic-book"
     }
    ],
    "cards": [
@@ -894,11 +905,11 @@
       "Excluding women and Black writers of the period"
      ],
      "correct": 3,
-     "explanation": "Later scholars — Lawrence Buell among the early revisers — note the canon it built sidelined Fuller, Douglass, Stowe, and others.",
+     "explanation": "Later scholars — Jane Tompkins's Sensational Designs (1985) is a landmark case — note the canon it built sidelined Fuller, Douglass, Stowe, and others.",
      "sourceRefs": [
       {
-       "sourceId": "buell-transcendentalism",
-       "locator": "chapters on the transcendentalist canon and its exclusions"
+       "sourceId": "tompkins-sensational-designs",
+       "locator": "introduction and chapters on Stowe and the canon of American fiction"
       }
      ]
     },
@@ -1351,7 +1362,7 @@
      "id": "US3-Q2",
      "question": "The cetology chapters function in the novel to...",
      "options": [
-      "Document the economics of the oil trade",
+      "Give a modern scientific taxonomy of whales",
       "Replace the chase plot with a treatise",
       "Pad the page count between chase scenes",
       "Multiply meanings and contexts for the whale"
@@ -1372,7 +1383,7 @@
       "Little read in 1851, revived after the 1919 centenary",
       "An instant classic with reviewers on publication in 1851",
       "A banned book until the twentieth century",
-      "A success in Britain, neglected in America"
+      "Published only after Melville's death in 1891"
      ],
      "correct": 0,
      "explanation": "It disappointed contemporaries; revival followed the 1919 Melville centenary and continued through the 1920s before mid-century canonisation.",
@@ -1665,7 +1676,7 @@
        ]
       },
       {
-       "text": "Martha Nell Smith and Ellen Louise Hart's edition of Dickinson's letters to Susan Huntington Dickinson helped restore her punctuation, fascicle order, and intimate addressees against early editors who regularised both.",
+       "text": "Martha Nell Smith and Ellen Louise Hart's edition of Dickinson's letters to Susan Huntington Dickinson foregrounds her punctuation and her intimate addressee Susan Huntington Dickinson, against early editors who regularised the poems and hid the letters' centrality.",
        "sourceRefs": [
         {
          "sourceId": "smith-open-me-carefully",
@@ -2017,7 +2028,7 @@
    "entry": {
     "invitation": "A boy narrates his own escape down a river in the speech of his town, and American fiction has to decide whether that voice can carry a novel.",
     "whyItMatters": "Huckleberry Finn made vernacular narration central to American literature and remains its hardest classroom case: a book against slavery told in the language of a slaveholding society.",
-    "shortAnswer": "Mark Twain's Adventures of Huckleberry Finn (1884-85) is narrated by Huck himself, in the vernacular — the everyday speech — of a Missouri river town. That choice gives a barely schooled boy authority over the story, including his moral crisis when helping Jim, an enslaved man escaping to freedom, feels to Huck like stealing. Realism and regionalism, writing centred on a particular place and its speech, around Twain, in writers such as Sarah Orne Jewett and Charles W. Chesnutt, likewise used local speech and custom to claim that particular places could bear serious fiction. Dialect is never neutral, though: who writes it, who is spelled phonetically, and who reads it as comedy or as truth are political questions the texts raise and do not escape. The river journey therefore doubles as a tour of institutions, each landing testing the boys' improvised moral code.",
+    "shortAnswer": "Mark Twain's Adventures of Huckleberry Finn (1884-85) is narrated by Huck himself, in the vernacular — the everyday speech — of a Missouri river town. That choice gives a barely schooled boy authority over the story, including his moral crisis when helping Jim, an enslaved man escaping to freedom, feels to Huck like stealing. Realism and regionalism, writing centred on a particular place and its speech, around Twain, in writers such as Sarah Orne Jewett and Charles W. Chesnutt, likewise used local speech and custom to claim that particular places could bear serious fiction. Dialect is never neutral, though: who writes it, who is spelled phonetically, and who reads it as comedy or as truth are political questions the texts raise and do not escape. The river journey therefore doubles as a tour of institutions, each landing testing Huck and Jim's improvised moral code.",
     "canSay": [
      "Huck's vernacular narration claims literary authority.",
      "Regional writing makes local speech carry serious fiction.",
@@ -2291,7 +2302,7 @@
     {
      "id": "US5-C3",
      "front": "Who is Jim and what is his goal?",
-     "back": "An enslaved man escaping downriver to freedom and to free his family; Huck's companion and moral test.",
+     "back": "An enslaved man escaping toward Cairo and the free states up the Ohio — the raft carries him past it downriver — to free his family; Huck's companion and moral test.",
      "sourceRefs": [
       {
        "sourceId": "us5-primary-texts",
@@ -2515,28 +2526,28 @@
    "entry": {
     "invitation": "A governess may or may not see ghosts; a young American heiress must learn to read Europe. In James, noticing is the plot.",
     "whyItMatters": "James turned the novel inward, making perception and misperception the action. Modern fiction's techniques — limited point of view, scene over summary — pass through his work.",
-    "shortAnswer": "Henry James, an American who lived much of his life in England, made consciousness — what a character notices, misses, and misreads — the scene of his fiction. In The Turn of the Screw (1898), a governess reports ghosts at a country house, and the text never settles whether the haunting is real or her projection. In The Portrait of a Lady, Isabel Archer's freedom is tested by how well she can read the people courting her fortune. His essay 'The Art of Fiction' argues the novel should render life through a chosen point of view rather than moralise from above. Edith Wharton, his admirer and rival, applied related methods to New York society in The Age of Innocence. Slow reading of a single scene, tracking each qualification, usually teaches more here than hurrying through plot summary.",
+    "shortAnswer": "Henry James, an American who lived much of his life in England, made consciousness — what a character notices, misses, and misreads — the scene of his fiction. In The Turn of the Screw (1898), a governess reports ghosts at a country house, and the text never settles whether the haunting is real or her projection. In The Portrait of a Lady, Isabel Archer's freedom is tested by how well she can read the people courting her fortune. His essay 'The Art of Fiction' (1884), answering Walter Besant, argues the novelist must be free: fiction is a serious art, a 'direct impression of life', not a tract bound by rules. The theory of point of view and the centre of consciousness belongs to the prefaces James wrote decades later for the New York Edition. Edith Wharton, his admirer and rival, applied related methods to New York society in The Age of Innocence. Slow reading of a single scene, tracking each qualification, usually teaches more here than hurrying through plot summary.",
     "canSay": [
      "James makes perception itself the action.",
      "The Turn of the Screw withholds a final explanation.",
-     "Point of view is a moral as well as technical choice."
+     "In the New York Edition prefaces, James theorises point of view as a moral as well as technical choice."
     ],
     "shouldNotClaim": [
      "James's difficulty is mere decoration.",
      "The governess's ghosts are proven real or imagined."
     ],
-    "sixtySeconds": "James moves the action inside consciousness: what Isabel Archer or the governess notices becomes the plot. The Turn of the Screw never settles whether its ghosts are real. Point of view, for James, is how fiction tells the truth."
+    "sixtySeconds": "James moves the action inside consciousness: what Isabel Archer or the governess notices becomes the plot. The Turn of the Screw never settles whether its ghosts are real. Point of view, as James later theorised in his New York Edition prefaces, is how fiction tells the truth."
    },
    "primary": {
     "work": "Henry James, The Turn of the Screw (complete) and 'The Art of Fiction'; The Portrait of a Lady, chapters 1-6 and 42; Edith Wharton, The Age of Innocence, chapters 1-2",
-    "edition": "Public-domain texts via Standard Ebooks and Project Gutenberg (Wharton, The Age of Innocence, 1920, public domain in the US)",
+    "edition": "Public-domain texts via Standard Ebooks and Project Gutenberg. The Portrait of a Lady is read in the revised New York Edition text (1908; first published 1881), which is the text Standard Ebooks and Project Gutenberg reproduce — not the 1881 first edition. The Turn of the Screw was serialised in Collier's Weekly, 27 January–16 April 1898. Wharton, The Age of Innocence (1920), is public domain in the US.",
     "translator": null,
     "rights": "public-domain",
     "excerpt": {
      "text": "Under certain circumstances there are few hours in life more agreeable than the hour dedicated to the ceremony known as afternoon tea.",
-     "attribution": "Henry James, The Portrait of a Lady (1881), chapter 1, public domain"
+     "attribution": "Henry James, The Portrait of a Lady (1881; New York Edition text, 1908), chapter 1, public domain"
     },
-    "readingNote": "Read the excerpt first, then 'The Art of Fiction' whole, The Turn of the Screw complete, Portrait chapters 1-6 and 42, and The Age of Innocence chapters 1-2. All named texts are public domain in the US and readable openly at Standard Ebooks or Project Gutenberg."
+    "readingNote": "Read the excerpt first, then 'The Art of Fiction' whole, The Turn of the Screw complete, Portrait chapters 1-6 and 42 in the New York Edition text (1908) named in the edition note, and The Age of Innocence chapters 1-2. All named texts are public domain in the US and readable openly at Standard Ebooks or Project Gutenberg."
    },
    "sections": [
     {
@@ -2548,25 +2559,25 @@
        "sourceRefs": [
         {
          "sourceId": "cambridge-james",
-         "locator": "essays on James, the international theme, and the magazine market"
+         "locator": "Introduction, 'The Moment of Henry James' (Jonathan Freedman), and ch. 1, 'Men, Women, and the American Way' (Martha Banta)"
         }
        ]
       },
       {
-       "text": "The Turn of the Screw appeared in a Christmas number, trading on the ghost-story market while refusing the genre's usual explanations.",
+       "text": "The Turn of the Screw was serialised in Collier's Weekly from January to April 1898 — not in a Christmas number, though its frame story is told at Christmas — trading on the ghost-story market while refusing the genre's usual explanations.",
        "sourceRefs": [
         {
          "sourceId": "cambridge-james",
-         "locator": "essays on The Turn of the Screw and the ghost story"
+         "locator": "ch. 5, 'Henry James and the Idea of Evil' (Robert Weisbuch)"
         }
        ]
       },
       {
-       "text": "Wharton learned from James and then out-sold him, applying psychological narration to the New York elite she knew from inside.",
+       "text": "Wharton knew James and learned from his psychological narration, then applied related methods to the New York elite she knew from inside in The Age of Innocence.",
        "sourceRefs": [
         {
-         "sourceId": "cambridge-james",
-         "locator": "essays on James and Wharton"
+         "sourceId": "us6-primary-texts",
+         "locator": "Wharton, The Age of Innocence, chapters 1-2"
         }
        ]
       }
@@ -2652,11 +2663,15 @@
        ]
       },
       {
-       "text": "Edmund Wilson's early psychoanalytic reading treated the ghosts as the governess's projections, starting a debate the text keeps open.",
+       "text": "Edmund Wilson's early psychoanalytic reading treated the ghosts as the governess's projections; Robert B. Heilman's apparitionist reading answered that the ghosts are real agents of evil in a Hawthorne-like allegory of good and evil. The text keeps both readings open.",
        "sourceRefs": [
         {
          "sourceId": "wilson-ambiguity-james",
          "locator": "'The Ambiguity of Henry James', Hound and Horn (1934)"
+        },
+        {
+         "sourceId": "heilman-turn-of-screw",
+         "locator": "'The Turn of the Screw as Poem', University of Kansas City Review 14 (1948)"
         }
        ]
       },
@@ -2679,8 +2694,8 @@
        "text": "James's centres of consciousness are usually leisured and literate; servants and workers appear as others perceive them.",
        "sourceRefs": [
         {
-         "sourceId": "cambridge-james",
-         "locator": "essays on James's centres of consciousness and class"
+         "sourceId": "us6-primary-texts",
+         "locator": "The Portrait of a Lady, chapters 1-6 and 42 (New York Edition text); The Turn of the Screw, prologue and governess manuscript"
         }
        ]
       },
@@ -2688,8 +2703,12 @@
        "text": "Ambiguity can become an alibi: readers must decide where withholding is art and where it evades judgment.",
        "sourceRefs": [
         {
-         "sourceId": "cambridge-james",
-         "locator": "essays on Jamesian ambiguity and judgment"
+         "sourceId": "wilson-ambiguity-james",
+         "locator": "'The Ambiguity of Henry James', Hound and Horn (1934)"
+        },
+        {
+         "sourceId": "heilman-turn-of-screw",
+         "locator": "'The Turn of the Screw as Poem', University of Kansas City Review 14 (1948)"
         }
        ]
       }
@@ -2736,7 +2755,7 @@
     },
     {
      "id": "horne-james-revision",
-     "title": "Henry James and Revision",
+     "title": "Henry James and Revision: The New York Edition",
      "author": "Philip Horne",
      "publisher": "Oxford University Press",
      "kind": "academic-book"
@@ -2753,6 +2772,13 @@
      "title": "The Ambiguity of Henry James (essay, 1934)",
      "author": "Edmund Wilson",
      "publisher": "Hound and Horn",
+     "kind": "paper"
+    },
+    {
+     "id": "heilman-turn-of-screw",
+     "title": "The Turn of the Screw as Poem (essay, 1948)",
+     "author": "Robert B. Heilman",
+     "publisher": "University of Kansas City Review",
      "kind": "paper"
     }
    ],
@@ -2782,7 +2808,7 @@
     {
      "id": "US6-C3",
      "front": "What does 'The Art of Fiction' argue?",
-     "back": "That the novel is a serious art rendering life through a chosen point of view, not a moral tract.",
+     "back": "That the novel is a serious art and the novelist must be free: fiction as a 'direct impression of life', not a tract bound by Besant's rules. Point-of-view theory comes later, in the New York Edition prefaces.",
      "sourceRefs": [
       {
        "sourceId": "us6-primary-texts",
@@ -2807,15 +2833,15 @@
      "back": "She admired and learned from his psychological method, then applied it to New York society in The Age of Innocence.",
      "sourceRefs": [
       {
-       "sourceId": "cambridge-james",
-       "locator": "essays on James, Wharton, and The Age of Innocence"
+       "sourceId": "us6-primary-texts",
+       "locator": "Wharton, The Age of Innocence, chapters 1-2"
       }
      ]
     },
     {
      "id": "US6-C6",
      "front": "What is the New York Edition?",
-     "back": "James's revised collected edition of his work, with famous prefaces theorising his own practice.",
+     "back": "James's revised collected edition (1907–09), with famous prefaces theorising his own practice; this module's Portrait text is that revised 1908 text, not the 1881 first edition.",
      "sourceRefs": [
       {
        "sourceId": "horne-james-revision",
@@ -2928,8 +2954,8 @@
      "explanation": "Psychological narration renders the code of old New York.",
      "sourceRefs": [
       {
-       "sourceId": "cambridge-james",
-       "locator": "essays on James, Wharton, and The Age of Innocence"
+       "sourceId": "us6-primary-texts",
+       "locator": "Wharton, The Age of Innocence, chapters 1-2"
       }
      ]
     }
@@ -3419,7 +3445,7 @@
      "question": "McKay writing militant sonnets shows that...",
      "options": [
       "Form and message can pull against each other",
-      "Folk forms are the authentic Black forms",
+      "Sonnets were banned from Harlem's journals",
       "He rejected English forms for folk forms",
       "Sonnets cannot carry political argument"
      ],
@@ -3505,7 +3531,7 @@
    "entry": {
     "invitation": "One Mississippi county, invented by a writer who stayed home, becomes a laboratory for how the past refuses to stay past.",
     "whyItMatters": "Faulkner's Yoknapatawpha County is American fiction's fullest test of memory as form: chronology, voice, and sentence structure all enact a history that will not settle.",
-    "shortAnswer": "William Faulkner set most of his fiction in Yoknapatawpha County, a fictional Mississippi county modelled on his home ground, and populated it across generations of families — Compsons, Sartorises, Snopeses — whose stories interlock from book to book. The county's history includes slavery, Civil War defeat, and a racial order maintained by violence, and Faulkner's forms enact how that past persists: The Sound and the Fury scrambles chronology among narrators including Benjy, whose section orders time by sensation; As I Lay Dying rotates short chapters among a family hauling a coffin. Kate Chopin's earlier The Awakening shows a Southern lineage Faulkner inherited and transformed. Memory here is not a theme added to plot; it is the syntax. A county map and a family tree, sketched by hand while reading, pay for themselves within a few chapters.",
+    "shortAnswer": "William Faulkner set most of his fiction in Yoknapatawpha County, a fictional Mississippi county modelled on his home ground, and populated it across generations of families — Compsons, Sartorises, Snopeses — whose stories interlock from book to book. The county's history includes slavery, Civil War defeat, and a racial order maintained by violence, and Faulkner's forms enact how that past persists: The Sound and the Fury scrambles chronology among narrators including Benjy, whose section orders time by sensation; As I Lay Dying rotates short chapters among a family hauling a coffin. Kate Chopin's earlier The Awakening is read beside Faulkner as an earlier Southern fiction of desire and constraint, not as a documented source for him. Memory here is not a theme added to plot; it is the syntax. A county map and a family tree, sketched by hand while reading, pay for themselves within a few chapters.",
     "canSay": [
      "Yoknapatawpha's interlocking families carry county history.",
      "Scrambled chronology enacts memory, not just difficulty.",
@@ -3589,7 +3615,7 @@
        "sourceRefs": [
         {
          "sourceId": "us8-primary-texts",
-         "locator": "The Sound and the Fury, Quentin section (2 June 1928)"
+         "locator": "The Sound and the Fury, Quentin section (2 June 1910)"
         }
        ]
       }
@@ -3705,7 +3731,7 @@
      },
      {
       "label": "Jason section",
-      "detail": "1928, present-tense resentment and money."
+      "detail": "1928, resentment, money, and pursuit of his niece Quentin."
      },
      {
       "label": "Dilsey section",
@@ -3816,7 +3842,7 @@
     {
      "id": "US8-C6",
      "front": "Why is Chopin paired with Faulkner here?",
-     "back": "The Awakening shows an earlier Southern fiction of desire and constraint that Faulkner inherited and transformed.",
+     "back": "The Awakening shows an earlier Southern fiction of desire and constraint to set beside Faulkner, without claiming he took it as a model.",
      "sourceRefs": [
       {
        "sourceId": "us8-primary-texts",
@@ -4003,7 +4029,7 @@
    "entry": {
     "invitation": "Three writers inherit the Harlem Renaissance and disagree, in public, about what Black fiction owes the truth: protest, art, or witness.",
     "whyItMatters": "Wright, Ellison, and Baldwin staged the central debate of twentieth-century African American letters. Their disagreement is itself the tradition later writers inherit.",
-    "shortAnswer": "Richard Wright's Native Son (1940) tells Bigger Thomas's story as naturalism: environment and racism so constrain a young Black Chicagoan that violence becomes, terribly, his route to feeling real. Ralph Ellison, who had known Wright in New York, answered with Invisible Man (1952), whose narrator is unseen because others refuse to see him, and whose journey through college, factory, and political movement parodies every script offered him. James Baldwin, who criticised Wright's protest novel in 'Everybody's Protest Novel', made the essay and the story instruments of witness: Notes of a Native Son and 'Sonny's Blues' test how suffering can be faced without slogans. Protest, invisibility, and witness are three rival accounts of what truth-telling requires. Reading the essays beside the fiction shows the argument happening in real time, not only in retrospect.",
+    "shortAnswer": "Richard Wright's Native Son (1940) tells Bigger Thomas's story as naturalism: environment and racism so constrain a young Black Chicagoan that violence becomes, terribly, his route to feeling real. Ralph Ellison, who had known Wright in New York, answered with Invisible Man (1952), whose narrator is unseen because others refuse to see him, and whose journey through college, factory, and political movement parodies every script offered him. James Baldwin, who criticised Wright's protest novel in 'Everybody's Protest Novel' and, directly, in 'Many Thousands Gone', made the essay and the story instruments of witness: Notes of a Native Son and 'Sonny's Blues' test how suffering can be faced without slogans. Protest, invisibility, and witness are three rival accounts of what truth-telling requires. Reading the essays beside the fiction shows the argument happening in real time, not only in retrospect.",
     "canSay": [
      "Wright's naturalism makes environment a crushing force.",
      "Ellison's invisibility is others' refusal to see.",
@@ -4016,7 +4042,7 @@
     "sixtySeconds": "Wright's Bigger Thomas is crushed by environment into violence; Ellison's narrator is invisible because others refuse to see him; Baldwin asks writing to witness suffering without slogans. Three rival duties for Black fiction, argued in the open."
    },
    "primary": {
-    "work": "Richard Wright, Native Son, Book One, 'Fear'; Ralph Ellison, Invisible Man, prologue and chapter 1; James Baldwin, Notes of a Native Son title essay, 'Everybody's Protest Novel' and 'Sonny's Blues'",
+    "work": "Richard Wright, Native Son, Book One, 'Fear'; Ralph Ellison, Invisible Man, prologue and chapter 1; James Baldwin, Notes of a Native Son title essay, 'Everybody's Protest Novel', 'Many Thousands Gone' and 'Sonny's Blues'",
     "edition": "Lawful-access editions: Wright (Harper Perennial), Ellison (Vintage), Baldwin (Beacon and Vintage), all in copyright",
     "translator": null,
     "rights": "in-copyright-brief-quote",
@@ -4024,7 +4050,7 @@
      "text": "I am an invisible man.",
      "attribution": "Ralph Ellison, Invisible Man (1952), brief quotation"
     },
-    "readingNote": "Read the excerpt, then the named chapters and essays in the library or publisher editions: Native Son Book One, Invisible Man prologue and battle royal chapter, Baldwin's title essay, 'Everybody's Protest Novel' and 'Sonny's Blues' whole. Brief quotation only in study notes."
+    "readingNote": "Read the excerpt, then the named chapters and essays in the library or publisher editions: Native Son Book One, Invisible Man prologue and battle royal chapter, Baldwin's title essay, 'Everybody's Protest Novel', 'Many Thousands Gone' and 'Sonny's Blues' whole. Brief quotation only in study notes."
    },
    "sections": [
     {
@@ -4131,15 +4157,19 @@
      "title": "How it has been read",
      "bullets": [
       {
-       "text": "Baldwin's 'Everybody's Protest Novel' criticised Native Son for reducing Bigger to a symbol, a charge Wright's defenders answer with the novel's environmental evidence.",
+       "text": "Baldwin's 'Everybody's Protest Novel' attacked the protest tradition from Uncle Tom's Cabin to Native Son, and 'Many Thousands Gone' pressed the charge against Wright directly: Bigger reduced to a symbol. Irving Howe defended Wright in 'Black Boys and Native Sons' (Dissent, 1963), praising Native Son's authentic protest and chastising Ellison and Baldwin for turning from it; Ellison answered in 'The World and the Jug' (1963), refusing Howe's demand that Black writers be protest writers first.",
        "sourceRefs": [
         {
          "sourceId": "us9-primary-texts",
-         "locator": "Baldwin, 'Everybody's Protest Novel'"
+         "locator": "Baldwin, 'Everybody's Protest Novel' and 'Many Thousands Gone'"
         },
         {
-         "sourceId": "cambridge-history-african-american",
-         "locator": "Part II, on Wright, Ellison, and Baldwin in the twentieth century"
+         "sourceId": "howe-black-boys-native-sons",
+         "locator": "'Black Boys and Native Sons', Dissent, Autumn 1963, defending Wright against Ellison and Baldwin"
+        },
+        {
+         "sourceId": "ellison-world-and-jug",
+         "locator": "'The World and the Jug', The New Leader, December 1963, reply to Howe"
         }
        ]
       },
@@ -4153,7 +4183,7 @@
        ]
       },
       {
-       "text": "Ellison's own essays defend the novel's complexity against demands for protest; Henry Louis Gates Jr.'s The Signifying Monkey later reads such revision of predecessors as a vernacular tradition.",
+       "text": "Henry Louis Gates Jr.'s The Signifying Monkey reads such revision of predecessors — Ellison and Baldwin revising Wright — as a vernacular tradition of signifying.",
        "sourceRefs": [
         {
          "sourceId": "gates-signifying-monkey",
@@ -4235,10 +4265,24 @@
     },
     {
      "id": "us9-primary-texts",
-     "title": "Native Son, Book One; Invisible Man, prologue and chapter 1; Notes of a Native Son; Sonny's Blues; Everybody's Protest Novel",
+     "title": "Native Son, Book One; Invisible Man, prologue and chapter 1; Notes of a Native Son; Sonny's Blues; Everybody's Protest Novel; Many Thousands Gone",
      "author": "Richard Wright; Ralph Ellison; James Baldwin",
      "publisher": "Harper Perennial / Vintage / Beacon (lawful-access editions)",
      "kind": "primary-text"
+    },
+    {
+     "id": "howe-black-boys-native-sons",
+     "title": "'Black Boys and Native Sons' (Dissent, Autumn 1963)",
+     "author": "Irving Howe",
+     "publisher": "Dissent",
+     "kind": "paper"
+    },
+    {
+     "id": "ellison-world-and-jug",
+     "title": "'The World and the Jug' (The New Leader, December 1963; in Shadow and Act, 1964)",
+     "author": "Ralph Ellison",
+     "publisher": "The New Leader / Random House",
+     "kind": "paper"
     }
    ],
    "cards": [
@@ -4266,7 +4310,7 @@
     },
     {
      "id": "US9-C3",
-     "front": "What did Baldwin criticise in 'Everybody's Protest Novel'?",
+     "front": "What did Baldwin criticise in 'Everybody's Protest Novel' and 'Many Thousands Gone'?",
      "back": "Protest fiction, including Native Son, for reducing characters to symbols and evading human complexity.",
      "sourceRefs": [
       {
@@ -4348,7 +4392,7 @@
     },
     {
      "id": "US9-Q3",
-     "question": "Baldwin's protest-novel critique charges Wright with...",
+     "question": "Baldwin's protest-novel critique, pressed against Wright in 'Many Thousands Gone', charges him with...",
      "options": [
       "Ignoring racism as a force in Bigger's life",
       "Using first person to narrate Bigger's story",
@@ -4360,7 +4404,7 @@
      "sourceRefs": [
       {
        "sourceId": "us9-primary-texts",
-       "locator": "Baldwin, 'Everybody's Protest Novel'"
+       "locator": "Baldwin, 'Everybody's Protest Novel' and 'Many Thousands Gone'"
       }
      ]
     },
@@ -4462,7 +4506,7 @@
     ],
     "modelAnswer": {
      "claim": "Wright and Baldwin expose each other's blind spot: Wright shows environment's weight, Baldwin shows the cost of turning a person into a symbol, and neither duty covers the other.",
-     "evidence": "Bigger's one-room trap in Native Son Book One proves Baldwin's symbol charge partly unfair, since environment is rendered in concrete detail; yet Baldwin's 'Everybody's Protest Novel' shows how that detail can still narrow Bigger into a thesis the reader is asked to pity rather than know.",
+     "evidence": "Bigger's one-room trap in Native Son Book One proves Baldwin's symbol charge partly unfair, since environment is rendered in concrete detail; yet Baldwin's 'Many Thousands Gone' shows how that detail can still narrow Bigger into a thesis the reader is asked to pity rather than know.",
      "counter": "A rival reading crowns one writer and dismisses the other; the publishing history shows Baldwin needed the predecessor he refused, making debate the tradition itself."
     },
     "sourceRefs": [
@@ -4472,7 +4516,15 @@
      },
      {
       "sourceId": "us9-primary-texts",
-      "locator": "Baldwin, 'Everybody's Protest Novel'"
+      "locator": "Baldwin, 'Everybody's Protest Novel' and 'Many Thousands Gone'"
+     },
+     {
+      "sourceId": "howe-black-boys-native-sons",
+      "locator": "'Black Boys and Native Sons', Dissent, Autumn 1963"
+     },
+     {
+      "sourceId": "ellison-world-and-jug",
+      "locator": "'The World and the Jug', The New Leader, December 1963"
      }
     ]
    }
@@ -4489,7 +4541,7 @@
    "hours": 7.5,
    "accelerated": false,
    "entry": {
-    "invitation": "A peddler becomes a manufacturer, a father begs his son for love in accented English, and the novel learns to hear America in more than one language.",
+    "invitation": "A peddler becomes a manufacturer, a son begs his father for love and help, and the novel learns to hear America in more than one language.",
     "whyItMatters": "Immigrant writing tests the national literature's ear: whose English counts as literary, and what happens to the old language inside the new one.",
     "shortAnswer": "Abraham Cahan's The Rise of David Levinsky (1917) follows a Russian Jewish immigrant who trades religious study for the garment business and succeeds at the cost of the self he brought with him. Anzia Yezierska wrote Lower East Side hunger and ambition in an English bent by Yiddish cadence. A generation later, Saul Bellow's Seize the Day (1956) and Bernard Malamud's stories show American-born sons negotiating fathers whose accents carry the old country into postwar prosperity. The module's question is linguistic as much as thematic: code-switching, meaning movement between languages or registers, and translated idiom are formal choices that decide whose speech sounds literary and whose sounds like local colour. Listening for the old language inside the new one turns small scenes — a shop, a plea, a joke — into evidence.",
     "canSay": [
@@ -4628,7 +4680,7 @@
        ]
       },
       {
-       "text": "Irving Howe's World of Our Fathers documented the immigrant generation these fictions draw on, a history later scholars have qualified on gender and labour.",
+       "text": "Irving Howe's World of Our Fathers documented the immigrant generation these fictions draw on.",
        "sourceRefs": [
         {
          "sourceId": "howe-world-our-fathers",
@@ -5110,11 +5162,11 @@
      "title": "How it has been read",
      "bullets": [
       {
-       "text": "Helen Vendler, in The Given and the Made, distinguishes what poets inherit from what they invent, a lens for Lowell and Plath alike.",
+       "text": "Helen Vendler, in The Given and the Made, distinguishes what poets inherit from what they invent, reading Lowell's drive of history as the given his later style remakes.",
        "sourceRefs": [
         {
          "sourceId": "vendler-given-made",
-         "locator": "chapters on Lowell and Plath: inherited versus invented form"
+         "locator": "the Lowell chapter, on history as the given and style as the made"
         }
        ]
       },
@@ -5393,7 +5445,7 @@
      "id": "US11-Q6",
      "question": "Life Studies (1959) is taken to open confessional poetry because Lowell...",
      "options": [
-      "Abandoned English metres for free verse",
+      "Published his poems only in Beat journals",
       "Joined the Beats in San Francisco",
       "Exposed family material in lyric poems",
       "Wrote prose memoirs instead of poems"
@@ -5659,8 +5711,8 @@
        "text": "Companion writers Robinson and Whitehead risk token pairing; each needs its own terms, not only Morrison's shadow.",
        "sourceRefs": [
         {
-         "sourceId": "cambridge-history-us-7",
-         "locator": "vol. 7, chapters on contemporary American prose: Robinson and Whitehead"
+         "sourceId": "us12-primary-texts",
+         "locator": "Robinson, Gilead, opening letter; Whitehead, The Underground Railroad, 'Georgia' chapter"
         }
        ]
       }
@@ -5695,13 +5747,6 @@
      "id": "cambridge-morrison",
      "title": "The Cambridge Companion to Toni Morrison",
      "author": "Justine Tally (editor)",
-     "publisher": "Cambridge University Press",
-     "kind": "academic-book"
-    },
-    {
-     "id": "cambridge-history-us-7",
-     "title": "The Cambridge History of American Literature, Vol. 7",
-     "author": "Sacvan Bercovitch (general editor)",
      "publisher": "Cambridge University Press",
      "kind": "academic-book"
     },

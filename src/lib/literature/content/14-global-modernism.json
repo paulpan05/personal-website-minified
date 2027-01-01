@@ -48,7 +48,7 @@
        "sourceRefs": [
         {
          "sourceId": "friedman-planetary",
-         "locator": "chapters on planetary modernisms and multiple modernities"
+         "locator": "introduction, on planetary modernisms and multiple modernities"
         }
        ]
       },
@@ -57,7 +57,7 @@
        "sourceRefs": [
         {
          "sourceId": "wollaeger-eatough-global",
-         "locator": "chapters on global modernisms by region and institution"
+         "locator": "editors' introduction, on global modernisms by region, medium, and institution"
         }
        ]
       },
@@ -66,7 +66,7 @@
        "sourceRefs": [
         {
          "sourceId": "mao-walkowitz-bad",
-         "locator": "chapters on abrasive and reactionary modernisms"
+         "locator": "editors' introduction, on abrasive and reactionary modernisms"
         }
        ]
       }
@@ -136,7 +136,7 @@
        "sourceRefs": [
         {
          "sourceId": "wollaeger-eatough-global",
-         "locator": "chapters on global modernisms by region and institution"
+         "locator": "editors' introduction, on global modernisms by region, medium, and institution"
         }
        ]
       }
@@ -151,7 +151,7 @@
        "sourceRefs": [
         {
          "sourceId": "friedman-planetary",
-         "locator": "chapters on planetary modernisms and multiple modernities"
+         "locator": "introduction, on planetary modernisms and multiple modernities"
         }
        ]
       },
@@ -160,7 +160,7 @@
        "sourceRefs": [
         {
          "sourceId": "wollaeger-eatough-global",
-         "locator": "chapters on global modernisms by region and institution"
+         "locator": "editors' introduction, on global modernisms by region, medium, and institution"
         }
        ]
       },
@@ -169,7 +169,7 @@
        "sourceRefs": [
         {
          "sourceId": "mao-walkowitz-bad",
-         "locator": "chapters on abrasive and reactionary modernisms"
+         "locator": "editors' introduction, on abrasive and reactionary modernisms"
         }
        ]
       }
@@ -184,7 +184,7 @@
        "sourceRefs": [
         {
          "sourceId": "friedman-planetary",
-         "locator": "chapters on planetary modernisms and multiple modernities"
+         "locator": "introduction, on planetary modernisms and multiple modernities"
         }
        ]
       },
@@ -193,7 +193,7 @@
        "sourceRefs": [
         {
          "sourceId": "wollaeger-eatough-global",
-         "locator": "chapters on global modernisms by region and institution"
+         "locator": "editors' introduction, on global modernisms by region, medium, and institution"
         }
        ]
       },
@@ -202,7 +202,7 @@
        "sourceRefs": [
         {
          "sourceId": "friedman-planetary",
-         "locator": "chapters on planetary modernisms and multiple modernities"
+         "locator": "introduction, on planetary modernisms and multiple modernities"
         }
        ]
       }
@@ -248,21 +248,21 @@
      "id": "friedman-planetary",
      "title": "Planetary Modernisms: Provocations on Modernity Across Time",
      "author": "Susan Stanford Friedman",
-     "publisher": "Columbia University Press",
+     "publisher": "Columbia University Press (2015)",
      "kind": "academic-book"
     },
     {
      "id": "wollaeger-eatough-global",
      "title": "The Oxford Handbook of Global Modernisms",
      "author": "Mark Wollaeger and Matt Eatough, eds.",
-     "publisher": "Oxford University Press",
+     "publisher": "Oxford University Press (2012)",
      "kind": "academic-book"
     },
     {
      "id": "mao-walkowitz-bad",
      "title": "Bad Modernisms",
      "author": "Douglas Mao and Rebecca L. Walkowitz, eds.",
-     "publisher": "Duke University Press",
+     "publisher": "Duke University Press (2006)",
      "kind": "academic-book"
     },
     {
@@ -325,7 +325,7 @@
      "sourceRefs": [
       {
        "sourceId": "friedman-planetary",
-       "locator": "chapters on planetary modernisms and multiple modernities"
+       "locator": "introduction, on planetary modernisms and multiple modernities"
       }
      ]
     },
@@ -336,7 +336,7 @@
      "sourceRefs": [
       {
        "sourceId": "friedman-planetary",
-       "locator": "chapters on centre/periphery model"
+       "locator": "introduction, on planetary modernisms and multiple modernities"
       }
      ]
     },
@@ -347,7 +347,7 @@
      "sourceRefs": [
       {
        "sourceId": "mao-walkowitz-bad",
-       "locator": "chapters on abrasive and reactionary modernisms"
+       "locator": "editors' introduction, on abrasive and reactionary modernisms"
       }
      ]
     }
@@ -411,7 +411,7 @@
      "sourceRefs": [
       {
        "sourceId": "friedman-planetary",
-       "locator": "chapters on planetary modernisms and multiple modernities"
+       "locator": "introduction, on planetary modernisms and multiple modernities"
       }
      ]
     },
@@ -469,7 +469,7 @@
      "sourceRefs": [
       {
        "sourceId": "friedman-planetary",
-       "locator": "chapters on centre/periphery model"
+       "locator": "introduction, on planetary modernisms and multiple modernities"
       }
      ]
     }
@@ -527,7 +527,7 @@
      },
      {
       "sourceId": "friedman-planetary",
-      "locator": "chapters on planetary modernisms and multiple modernities"
+      "locator": "introduction, on planetary modernisms and multiple modernities"
      }
     ]
    }
@@ -579,7 +579,7 @@
        "sourceRefs": [
         {
          "sourceId": "ellmann-joyce",
-         "locator": "chapters on joyce's life, family, and exile"
+         "locator": "biographical discussion of Joyce's life, family, exile, and Dublin"
         }
        ]
       },
@@ -588,7 +588,7 @@
        "sourceRefs": [
         {
          "sourceId": "ellmann-joyce",
-         "locator": "chapters on joyce's life, family, and exile"
+         "locator": "biographical discussion of Joyce's life, family, exile, and Dublin"
         }
        ]
       },
@@ -597,7 +597,7 @@
        "sourceRefs": [
         {
          "sourceId": "attridge-companion-joyce",
-         "locator": "chapters on joyce on language, gender, and history readings"
+         "locator": "companion essays on Joyce, language, gender, and history"
         }
        ]
       }
@@ -678,7 +678,7 @@
        "sourceRefs": [
         {
          "sourceId": "ellmann-joyce",
-         "locator": "chapters on joyce's life, family, and exile"
+         "locator": "biographical discussion of Joyce's life, family, exile, and Dublin"
         }
        ]
       },
@@ -687,7 +687,7 @@
        "sourceRefs": [
         {
          "sourceId": "kiberd-inventing-ireland",
-         "locator": "chapters on joyce, colonial Ireland, and cultural nationalism"
+         "locator": "Joyce discussion, on colonial Ireland and cultural nationalism"
         }
        ]
       },
@@ -696,7 +696,7 @@
        "sourceRefs": [
         {
          "sourceId": "attridge-companion-joyce",
-         "locator": "chapters on joyce on language, gender, and history readings"
+         "locator": "companion essays on Joyce, language, gender, and history"
         }
        ]
       }
@@ -711,7 +711,7 @@
        "sourceRefs": [
         {
          "sourceId": "ellmann-joyce",
-         "locator": "chapters on joyce's life, family, and exile"
+         "locator": "biographical discussion of the Homeric schema and Joyce's circle"
         }
        ]
       },
@@ -720,7 +720,7 @@
        "sourceRefs": [
         {
          "sourceId": "attridge-companion-joyce",
-         "locator": "chapters on joyce on language, gender, and history readings"
+         "locator": "companion essays on Joyce, language, gender, and history"
         }
        ]
       },
@@ -729,7 +729,7 @@
        "sourceRefs": [
         {
          "sourceId": "attridge-companion-joyce",
-         "locator": "chapters on penelope, Molly, and gender"
+         "locator": "companion discussion of Penelope, Molly, and gender"
         }
        ]
       }
@@ -775,21 +775,21 @@
      "id": "ellmann-joyce",
      "title": "James Joyce",
      "author": "Richard Ellmann",
-     "publisher": "Oxford University Press",
+     "publisher": "Oxford University Press (1959, revised 1982)",
      "kind": "academic-book"
     },
     {
      "id": "attridge-companion-joyce",
      "title": "The Cambridge Companion to James Joyce",
      "author": "Derek Attridge, ed.",
-     "publisher": "Cambridge University Press",
+     "publisher": "Cambridge University Press (2004)",
      "kind": "academic-book"
     },
     {
      "id": "kiberd-inventing-ireland",
      "title": "Inventing Ireland",
      "author": "Declan Kiberd",
-     "publisher": "Harvard University Press",
+     "publisher": "Harvard University Press (1996)",
      "kind": "academic-book"
     }
    ],
@@ -812,7 +812,7 @@
      "sourceRefs": [
       {
        "sourceId": "attridge-companion-joyce",
-       "locator": "chapters on epiphany and Dubliners"
+       "locator": "companion discussion of epiphany and Dubliners"
       }
      ]
     },
@@ -856,7 +856,7 @@
      "sourceRefs": [
       {
        "sourceId": "kiberd-inventing-ireland",
-       "locator": "chapters on joyce, colonial Ireland, and cultural nationalism"
+       "locator": "Joyce discussion, on colonial Ireland and cultural nationalism"
       }
      ]
     }
@@ -948,7 +948,7 @@
      "sourceRefs": [
       {
        "sourceId": "kiberd-inventing-ireland",
-       "locator": "chapters on joyce, colonial Ireland, and cultural nationalism"
+       "locator": "Joyce discussion, on colonial Ireland and cultural nationalism"
       }
      ]
     },
@@ -966,7 +966,7 @@
      "sourceRefs": [
       {
        "sourceId": "ellmann-joyce",
-       "locator": "chapters on homeric schema and Joyce circle"
+       "locator": "biographical discussion of the Homeric schema and Joyce's circle"
       }
      ]
     }
@@ -1024,7 +1024,7 @@
      },
      {
       "sourceId": "kiberd-inventing-ireland",
-      "locator": "chapters on joyce, colonial Ireland, and cultural nationalism"
+      "locator": "Joyce discussion, on colonial Ireland and cultural nationalism"
      }
     ]
    }
@@ -1076,7 +1076,7 @@
        "sourceRefs": [
         {
          "sourceId": "goldman-woolf",
-         "locator": "chapters on woolf, time, voice, and visual art"
+         "locator": "on Woolf, time, voice, and visual art"
         }
        ]
       },
@@ -1085,7 +1085,7 @@
        "sourceRefs": [
         {
          "sourceId": "lee-woolf",
-         "locator": "chapters on woolf's family, illness, and working life"
+         "locator": "biographical discussion of Woolf's family, illness, and working life"
         }
        ]
       },
@@ -1094,7 +1094,7 @@
        "sourceRefs": [
         {
          "sourceId": "snaith-woolf",
-         "locator": "chapters on woolf and public/private spheres"
+         "locator": "on Woolf, suffrage, and public/private spheres"
         }
        ]
       }
@@ -1175,7 +1175,7 @@
        "sourceRefs": [
         {
          "sourceId": "goldman-woolf",
-         "locator": "chapters on woolf, time, voice, and visual art"
+         "locator": "on Woolf, time, voice, and visual art"
         }
        ]
       },
@@ -1184,7 +1184,7 @@
        "sourceRefs": [
         {
          "sourceId": "lee-woolf",
-         "locator": "chapters on woolf's family, illness, and working life"
+         "locator": "biographical discussion of Woolf's family, illness, and working life"
         }
        ]
       },
@@ -1193,7 +1193,7 @@
        "sourceRefs": [
         {
          "sourceId": "snaith-woolf",
-         "locator": "chapters on woolf and public/private spheres"
+         "locator": "introduction, on Woolf and public/private spheres"
         }
        ]
       }
@@ -1208,7 +1208,7 @@
        "sourceRefs": [
         {
          "sourceId": "goldman-woolf",
-         "locator": "chapters on woolf, time, voice, and visual art"
+         "locator": "on Woolf, time, voice, and visual art"
         }
        ]
       },
@@ -1217,7 +1217,7 @@
        "sourceRefs": [
         {
          "sourceId": "lee-woolf",
-         "locator": "chapters on woolf's family, illness, and working life"
+         "locator": "biographical discussion of Woolf's family, illness, and working life"
         }
        ]
       },
@@ -1226,7 +1226,7 @@
        "sourceRefs": [
         {
          "sourceId": "snaith-woolf",
-         "locator": "chapters on public and private spheres"
+         "locator": "introduction, on Woolf and public/private spheres"
         }
        ]
       }
@@ -1272,21 +1272,21 @@
      "id": "goldman-woolf",
      "title": "The Cambridge Introduction to Virginia Woolf",
      "author": "Jane Goldman",
-     "publisher": "Cambridge University Press",
+     "publisher": "Cambridge University Press (2006)",
      "kind": "academic-book"
     },
     {
      "id": "lee-woolf",
      "title": "Virginia Woolf",
      "author": "Hermione Lee",
-     "publisher": "Knopf/Vintage",
+     "publisher": "Knopf/Vintage (1996)",
      "kind": "academic-book"
     },
     {
      "id": "snaith-woolf",
      "title": "Virginia Woolf: Public and Private Negotiations",
      "author": "Anna Snaith",
-     "publisher": "Palgrave Macmillan",
+     "publisher": "Palgrave Macmillan (2000)",
      "kind": "academic-book"
     }
    ],
@@ -1342,7 +1342,7 @@
      "sourceRefs": [
       {
        "sourceId": "snaith-woolf",
-       "locator": "chapters on woolf and public/private spheres"
+       "locator": "introduction, on Woolf and public/private spheres"
       }
      ]
     },
@@ -1445,7 +1445,7 @@
      "sourceRefs": [
       {
        "sourceId": "snaith-woolf",
-       "locator": "chapters on woolf and public/private spheres"
+       "locator": "introduction, on Woolf and public/private spheres"
       }
      ]
     },
@@ -1467,7 +1467,7 @@
       },
       {
        "sourceId": "lee-woolf",
-       "locator": "chapters on Woolf's illness, doctors, and working life"
+       "locator": "biographical discussion of Woolf's family, illness, and working life"
       }
      ]
     }
@@ -1525,7 +1525,7 @@
      },
      {
       "sourceId": "goldman-woolf",
-      "locator": "chapters on woolf, time, voice, and visual art"
+      "locator": "on Woolf, time, voice, and visual art"
      }
     ]
    }
@@ -1586,7 +1586,7 @@
        "sourceRefs": [
         {
          "sourceId": "moody-companion-eliot",
-         "locator": "chapters on Eliot, Pound, and The Waste Land's composition"
+         "locator": "companion discussion of Eliot, Pound, and The Waste Land's composition"
         }
        ]
       },
@@ -1595,7 +1595,7 @@
        "sourceRefs": [
         {
          "sourceId": "rainey-institutions",
-         "locator": "chapters on institutions, patrons, and modernist difficulty"
+         "locator": "introduction, on institutions, patrons, and modernist difficulty"
         }
        ]
       }
@@ -1676,7 +1676,7 @@
        "sourceRefs": [
         {
          "sourceId": "perloff-dance",
-         "locator": "chapters on quotation and collage in the Pound tradition"
+         "locator": "introduction, on quotation and collage in the Pound tradition"
         }
        ]
       },
@@ -1685,7 +1685,7 @@
        "sourceRefs": [
         {
          "sourceId": "rainey-institutions",
-         "locator": "chapters on institutions, patrons, and modernist difficulty"
+         "locator": "introduction, on institutions, patrons, and modernist difficulty"
         }
        ]
       },
@@ -1694,7 +1694,7 @@
        "sourceRefs": [
         {
          "sourceId": "moody-companion-eliot",
-         "locator": "chapters on eliot on religion, politics, and poetics readings"
+         "locator": "companion essays on Eliot, religion, politics, and poetics"
         }
        ]
       }
@@ -1709,7 +1709,7 @@
        "sourceRefs": [
         {
          "sourceId": "perloff-dance",
-         "locator": "chapters on quotation and collage in the Pound tradition"
+         "locator": "introduction, on quotation and collage in the Pound tradition"
         }
        ]
       },
@@ -1718,7 +1718,7 @@
        "sourceRefs": [
         {
          "sourceId": "feldman-pound",
-         "locator": "chapters on pound's fascist broadcasts and propaganda"
+         "locator": "on Pound's fascist broadcasts and propaganda, 1935–45"
         }
        ]
       },
@@ -1773,28 +1773,28 @@
      "id": "perloff-dance",
      "title": "The Dance of the Intellect: Studies in the Poetry of the Pound Tradition",
      "author": "Marjorie Perloff",
-     "publisher": "Cambridge University Press",
+     "publisher": "Cambridge University Press (1985)",
      "kind": "academic-book"
     },
     {
      "id": "rainey-institutions",
      "title": "Institutions of Modernism: Literary Elites and Public Culture",
      "author": "Lawrence Rainey",
-     "publisher": "Yale University Press",
+     "publisher": "Yale University Press (1998)",
      "kind": "academic-book"
     },
     {
      "id": "moody-companion-eliot",
      "title": "The Cambridge Companion to T. S. Eliot",
      "author": "A. David Moody, ed.",
-     "publisher": "Cambridge University Press",
+     "publisher": "Cambridge University Press (1994)",
      "kind": "academic-book"
     },
     {
      "id": "feldman-pound",
      "title": "Ezra Pound's Fascist Propaganda, 1935-45",
      "author": "Matthew Feldman",
-     "publisher": "Palgrave Macmillan",
+     "publisher": "Palgrave Macmillan (2013)",
      "kind": "academic-book"
     }
    ],
@@ -1839,7 +1839,7 @@
      "sourceRefs": [
       {
        "sourceId": "perloff-dance",
-       "locator": "chapters on quotation and collage in the Pound tradition"
+       "locator": "introduction, on quotation and collage in the Pound tradition"
       }
      ]
     },
@@ -1850,7 +1850,7 @@
      "sourceRefs": [
       {
        "sourceId": "rainey-institutions",
-       "locator": "chapters on institutions, patrons, and modernist difficulty"
+       "locator": "introduction, on institutions, patrons, and modernist difficulty"
       }
      ]
     },
@@ -1861,7 +1861,7 @@
      "sourceRefs": [
       {
        "sourceId": "feldman-pound",
-       "locator": "chapters on pound's fascist broadcasts and propaganda"
+       "locator": "on Pound's fascist broadcasts and propaganda, 1935–45"
       }
      ]
     }
@@ -1917,7 +1917,7 @@
      "sourceRefs": [
       {
        "sourceId": "perloff-dance",
-       "locator": "chapters on quotation and collage in the Pound tradition"
+       "locator": "introduction, on quotation and collage in the Pound tradition"
       }
      ]
     },
@@ -1935,7 +1935,7 @@
      "sourceRefs": [
       {
        "sourceId": "rainey-institutions",
-       "locator": "chapters on institutions, patrons, and modernist difficulty"
+       "locator": "introduction, on institutions, patrons, and modernist difficulty"
       }
      ]
     },
@@ -1953,7 +1953,7 @@
      "sourceRefs": [
       {
        "sourceId": "feldman-pound",
-       "locator": "chapters on pound's fascist broadcasts and propaganda"
+       "locator": "on Pound's fascist broadcasts and propaganda, 1935–45"
       }
      ]
     },
@@ -2029,7 +2029,7 @@
      },
      {
       "sourceId": "perloff-dance",
-      "locator": "chapters on quotation and collage in the Pound tradition"
+      "locator": "introduction, on quotation and collage in the Pound tradition"
      }
     ]
    }
@@ -2081,7 +2081,7 @@
        "sourceRefs": [
         {
          "sourceId": "stach-kafka",
-         "locator": "chapters on kafka's Prague, family, and work to 1915"
+         "locator": "on Kafka's Prague, family, insurance work, and early writing"
         }
        ]
       },
@@ -2090,7 +2090,7 @@
        "sourceRefs": [
         {
          "sourceId": "preece-companion-kafka",
-         "locator": "chapters on legal, theological, and biographical readings of Kafka"
+         "locator": "companion essays on legal, theological, and biographical readings of Kafka"
         }
        ]
       },
@@ -2099,7 +2099,7 @@
        "sourceRefs": [
         {
          "sourceId": "stach-kafka",
-         "locator": "chapters on Kafka's Prague, family, and insurance work to 1915"
+         "locator": "on Kafka's Prague, family, insurance work, and early writing"
         }
        ]
       }
@@ -2180,7 +2180,7 @@
        "sourceRefs": [
         {
          "sourceId": "corngold-kafka",
-         "locator": "chapters on necessity of Kafka's form"
+         "locator": "introduction, on the necessity of Kafka's form"
         }
        ]
       },
@@ -2189,7 +2189,7 @@
        "sourceRefs": [
         {
          "sourceId": "preece-companion-kafka",
-         "locator": "chapters on legal, theological, and biographical readings of Kafka"
+         "locator": "companion essays on legal, theological, and biographical readings of Kafka"
         }
        ]
       },
@@ -2198,7 +2198,7 @@
        "sourceRefs": [
         {
          "sourceId": "stach-kafka",
-         "locator": "chapters on kafka's Prague, family, and work to 1915"
+         "locator": "on Kafka's Prague, family, insurance work, and early writing"
         }
        ]
       }
@@ -2213,7 +2213,7 @@
        "sourceRefs": [
         {
          "sourceId": "corngold-kafka",
-         "locator": "chapters on necessity of Kafka's form"
+         "locator": "introduction, on the necessity of Kafka's form"
         }
        ]
       },
@@ -2222,7 +2222,7 @@
        "sourceRefs": [
         {
          "sourceId": "preece-companion-kafka",
-         "locator": "chapters on legal, theological, and biographical readings of Kafka"
+         "locator": "companion essays on legal, theological, and biographical readings of Kafka"
         }
        ]
       },
@@ -2231,7 +2231,7 @@
        "sourceRefs": [
         {
          "sourceId": "preece-companion-kafka",
-         "locator": "chapters on legal, theological, and biographical readings"
+         "locator": "companion essays on legal, theological, and biographical readings of Kafka"
         }
        ]
       }
@@ -2277,21 +2277,21 @@
      "id": "corngold-kafka",
      "title": "Franz Kafka: The Necessity of Form",
      "author": "Stanley Corngold",
-     "publisher": "Cornell University Press",
+     "publisher": "Cornell University Press (2004)",
      "kind": "academic-book"
     },
     {
      "id": "preece-companion-kafka",
      "title": "The Cambridge Companion to Kafka",
      "author": "Julian Preece, ed.",
-     "publisher": "Cambridge University Press",
+     "publisher": "Cambridge University Press (2002)",
      "kind": "academic-book"
     },
     {
      "id": "stach-kafka",
      "title": "Kafka: The Early Years",
      "author": "Reiner Stach, trans. Shelley Frisch",
-     "publisher": "Princeton University Press",
+     "publisher": "Princeton University Press (2017 English translation)",
      "kind": "academic-book"
     },
     {
@@ -2343,7 +2343,7 @@
      "sourceRefs": [
       {
        "sourceId": "preece-companion-kafka",
-       "locator": "chapters on legal, theological, and biographical readings of Kafka"
+       "locator": "companion essays on legal, theological, and biographical readings of Kafka"
       }
      ]
     },
@@ -2354,7 +2354,7 @@
      "sourceRefs": [
       {
        "sourceId": "corngold-kafka",
-       "locator": "chapters on necessity of Kafka's form"
+       "locator": "introduction, on the necessity of Kafka's form"
       }
      ]
     },
@@ -2439,7 +2439,7 @@
      "sourceRefs": [
       {
        "sourceId": "preece-companion-kafka",
-       "locator": "chapters on legal, theological, and biographical readings of Kafka"
+       "locator": "companion essays on legal, theological, and biographical readings of Kafka"
       }
      ]
     },
@@ -2457,7 +2457,7 @@
      "sourceRefs": [
       {
        "sourceId": "corngold-kafka",
-       "locator": "chapters on necessity of Kafka's form"
+       "locator": "introduction, on the necessity of Kafka's form"
       }
      ]
     },
@@ -2552,15 +2552,15 @@
    "entry": {
     "invitation": "A cake dipped in tea brings back a childhood town entire, unasked.",
     "whyItMatters": "Proust made memory the architecture of a novel. His long sentences test what translation can carry: rhythm, subordination, and the slow arrival of a thought.",
-    "shortAnswer": "Involuntary memory is recollection triggered by a sensation rather than by deliberate effort. In Swann's Way, the first volume of In Search of Lost Time, the narrator tastes a madeleine dipped in tea and the town of Combray returns with its people, gardens, and church. The novel that follows, in seven volumes, is built from such recoveries: voluntary memory gives flat facts, while sensation restores a past self. Proust's sentences run long because thought qualifies itself as it goes, with clauses nested like the layers of a memory. Translators face a choice: C. K. Scott Moncrieff, in 1922, smooths Proust into elegant English, while Lydia Davis keeps more of the French sentence's length and awkwardness. Comparing them shows translation as interpretation, not copying.",
+    "shortAnswer": "Involuntary memory is recollection triggered by a sensation rather than by deliberate effort. In Swann's Way, the first volume of In Search of Lost Time, the narrator tastes a madeleine dipped in tea and the town of Combray returns with its people, gardens, and church. The novel that follows, in seven volumes, is built from such recoveries: voluntary memory gives flat facts, while sensation restores a past self. Proust's sentences run long because thought qualifies itself as it goes, with clauses nested like the layers of a memory. Translators face a choice: Lydia Davis says she aims to reproduce Proust's word order, syntax, and awkwardness, where C. K. Scott Moncrieff's 1922 version is more flowing and elegant; the critic André Aciman disputes whether Davis's closeness keeps Proust's cadence. Comparing them shows translation as interpretation, not copying.",
     "canSay": [
      "The madeleine episode triggers Combray through taste and smell.",
      "Involuntary memory restores a past self; voluntary memory gives flat facts.",
-     "Moncrieff often smooths; Davis keeps more of the French sentence's length and awkwardness."
+     "Davis says she aims to keep French syntax and awkwardness; Aciman argues her cadence loses resonance."
     ],
     "shouldNotClaim": [
      "Do not claim the novel is only about nostalgia; it analyses society, art, and jealousy.",
-     "Do not quote Davis's translation at length; it is in copyright."
+     "Do not treat Moncrieff's flowing English as Proust's own cadence, or Davis's closeness as settled superiority; name the translator and the criterion."
     ],
     "sixtySeconds": "A madeleine in tea returns Combray unasked. Proust builds seven volumes from such recoveries. Translators choose between smoothing his sentences and keeping their length."
    },
@@ -2570,10 +2570,10 @@
     "translator": "Lydia Davis (reading translation); C. K. Scott Moncrieff (excerpt translation)",
     "rights": "in-copyright-brief-quote",
     "excerpt": {
-     "text": "For a long time I used to go to bed early. Sometimes, when I had put out my candle, my eyes would close so quickly that I had not even time to say 'I'm going to sleep.'",
-     "attribution": "Marcel Proust, Swann's Way, trans. C. K. Scott Moncrieff (1922), public domain in the United States; French original public domain."
+     "text": "The taste was that of the little crumb of madeleine which on Sunday mornings at Combray (because on those mornings I did not go out before church-time), when I went to say good day to her in her bedroom, my aunt Léonie used to give me, dipping it first in her own cup of real or of lime-flower tea.",
+     "attribution": "Marcel Proust, Swann's Way, ‘Combray’ madeleine episode, trans. C. K. Scott Moncrieff (1922), public domain in the United States; French original public domain. A genuinely long sentence: the aunt who gave the cake is delayed by a relative clause and a parenthesis."
     },
-    "readingNote": "Read the ‘Combray’ opening through the madeleine episode and the ‘Swann in Love’ opening and cattleya episode in Davis's translation from a library copy, comparing the opening sentence with Moncrieff's. The French original is public domain and open via Gallica; Davis's translation is in copyright and quoted only briefly, Moncrieff's 1922 translation is public domain in the United States."
+    "readingNote": "Read the ‘Combray’ opening through the madeleine episode and the ‘Swann in Love’ opening and cattleya episode in Davis's translation from a library copy, comparing the long madeleine sentence excerpted here in Moncrieff's 1922 translation with Davis's version of the same sentence; the novel's opening sentence is famously short and is not evidence for the long-sentence claim. The French original is public domain and open via Gallica; Davis's translation is in copyright and quoted only briefly, Moncrieff's 1922 translation is public domain in the United States."
    },
    "sections": [
     {
@@ -2585,7 +2585,7 @@
        "sourceRefs": [
         {
          "sourceId": "compagnon-proust",
-         "locator": "chapters on proust between realism and modernism"
+         "locator": "introduction, on Proust between nineteenth-century realism and modernism"
         }
        ]
       },
@@ -2594,7 +2594,7 @@
        "sourceRefs": [
         {
          "sourceId": "compagnon-proust",
-         "locator": "chapters on proust between realism and modernism"
+         "locator": "introduction, on Proust between nineteenth-century realism and modernism"
         }
        ]
       },
@@ -2603,7 +2603,7 @@
        "sourceRefs": [
         {
          "sourceId": "compagnon-proust",
-         "locator": "chapters on proust between realism and modernism"
+         "locator": "introduction, on Proust between nineteenth-century realism and modernism"
         }
        ]
       }
@@ -2618,7 +2618,7 @@
        "sourceRefs": [
         {
          "sourceId": "proust-swann",
-         "locator": "Swann’s Way, ‘Combray’ madeleine episode"
+         "locator": "Swann's Way, ‘Combray’ madeleine episode"
         }
        ]
       },
@@ -2627,7 +2627,7 @@
        "sourceRefs": [
         {
          "sourceId": "proust-swann",
-         "locator": "Swann’s Way, ‘Swann in Love’ opening and cattleya episode"
+         "locator": "Swann's Way, ‘Swann in Love’ opening and cattleya episode"
         }
        ]
       },
@@ -2647,11 +2647,11 @@
      "title": "Form and structure",
      "bullets": [
       {
-       "text": "Long sentences nest qualifications, so a perception is revised several times before the sentence releases it.",
+       "text": "Long sentences nest qualifications, so a perception is revised several times before the sentence releases it: in the excerpted madeleine sentence a relative clause and a parenthesis delay ‘my aunt Léonie used to give me’ until near the end.",
        "sourceRefs": [
         {
          "sourceId": "proust-swann",
-         "locator": "Swann’s Way, opening sentence in Davis and Moncrieff"
+         "locator": "Swann's Way, ‘Combray’ madeleine episode, long sentence excerpted here in Moncrieff, compared with Davis"
         }
        ]
       },
@@ -2665,11 +2665,11 @@
        ]
       },
       {
-       "text": "The final volume returns to the opening, revealing the book we have read as the work the narrator will write.",
+       "text": "The final volume returns to the opening as the narrator resolves to write a book from his life. Whether that projected book is identical with the novel just read is debated: he has not yet written it, and the finished text is Proust's, so the identification is an interpretation, not a plot fact.",
        "sourceRefs": [
         {
          "sourceId": "compagnon-proust",
-         "locator": "chapters on proust architecture and final-volume"
+         "locator": "on Proust's architecture and the final volume"
         }
        ]
       }
@@ -2684,16 +2684,20 @@
        "sourceRefs": [
         {
          "sourceId": "compagnon-proust",
-         "locator": "chapters on proust between realism and modernism"
+         "locator": "introduction, on Proust between nineteenth-century realism and modernism"
         }
        ]
       },
       {
-       "text": "Malcolm Bowie stresses Proust's thinking about art, stars, and metaphor as instruments of knowledge.",
+       "text": "Malcolm Bowie stresses Proust's thinking about art, stars, and metaphor as instruments of knowledge. Gilles Deleuze disagrees about the centre: in Proust and Signs the novel's unity is not memory, even involuntary memory, but an apprenticeship in signs and a search for truth oriented to the future, with memory only a means.",
        "sourceRefs": [
         {
          "sourceId": "bowie-proust",
-         "locator": "chapters on proust, art, and metaphor"
+         "locator": "on Proust, art, metaphor, and stars as instruments of knowledge"
+        },
+        {
+         "sourceId": "deleuze-proust",
+         "locator": "Deleuze, Proust and Signs, opening discussion of the search, signs, and memory as a means"
         }
        ]
       },
@@ -2702,7 +2706,7 @@
        "sourceRefs": [
         {
          "sourceId": "shattuck-proust",
-         "locator": "chapters on optics, distance, and focus in Proust"
+         "locator": "on optics, distance, and focus in Proust"
         }
        ]
       }
@@ -2717,16 +2721,20 @@
        "sourceRefs": [
         {
          "sourceId": "compagnon-proust",
-         "locator": "chapters on proust between realism and modernism"
+         "locator": "introduction, on Proust between nineteenth-century realism and modernism"
         }
        ]
       },
       {
-       "text": "Claims about Proust's sentence in English must name the translator, since Moncrieff and Davis build different sentences.",
+       "text": "Claims about Proust's sentence in English must name the translator and the critic: Davis states an aim of syntactic closeness, André Aciman argues the result loses cadence, and Moncrieff's excerpted sentence already delays its aunt clause, so length alone settles nothing.",
        "sourceRefs": [
         {
          "sourceId": "proust-swann",
-         "locator": "Swann’s Way, opening sentence in Davis and Moncrieff"
+         "locator": "Swann's Way, ‘Combray’ madeleine episode, long sentence excerpted here in Moncrieff, compared with Davis; Davis, translator's introduction"
+        },
+        {
+         "sourceId": "aciman-proust-way",
+         "locator": "Aciman, ‘Far from Proust's Way’, on Davis's cadence"
         }
        ]
       },
@@ -2735,7 +2743,7 @@
        "sourceRefs": [
         {
          "sourceId": "compagnon-proust",
-         "locator": "chapters on proust between realism and modernism"
+         "locator": "introduction, on Proust between nineteenth-century realism and modernism"
         }
        ]
       }
@@ -2765,7 +2773,7 @@
      },
      {
       "label": "Return",
-      "detail": "Final volume reveals the book to write"
+      "detail": "Final volume: narrator resolves to write; identity with this book debated"
      }
     ]
    },
@@ -2781,22 +2789,36 @@
      "id": "compagnon-proust",
      "title": "Proust Between Two Centuries",
      "author": "Antoine Compagnon, trans. Richard E. Goodkin",
-     "publisher": "Columbia University Press",
+     "publisher": "Columbia University Press (1992 English translation)",
      "kind": "academic-book"
     },
     {
      "id": "bowie-proust",
      "title": "Proust Among the Stars",
      "author": "Malcolm Bowie",
-     "publisher": "Columbia University Press",
+     "publisher": "Columbia University Press (1998)",
      "kind": "academic-book"
     },
     {
      "id": "shattuck-proust",
      "title": "Proust's Binoculars",
      "author": "Roger Shattuck",
-     "publisher": "Princeton University Press",
+     "publisher": "Princeton University Press (1963)",
      "kind": "academic-book"
+    },
+    {
+     "id": "deleuze-proust",
+     "title": "Proust and Signs",
+     "author": "Gilles Deleuze, trans. Richard Howard",
+     "publisher": "University of Minnesota Press (2000 English translation)",
+     "kind": "academic-book"
+    },
+    {
+     "id": "aciman-proust-way",
+     "title": "Far from Proust's Way",
+     "author": "André Aciman",
+     "publisher": "The New York Review of Books (15 December 2005)",
+     "kind": "academic-article"
     }
    ],
    "cards": [
@@ -2807,7 +2829,7 @@
      "sourceRefs": [
       {
        "sourceId": "proust-swann",
-       "locator": "Swann’s Way, ‘Combray’ madeleine episode"
+       "locator": "Swann's Way, ‘Combray’ madeleine episode"
       }
      ]
     },
@@ -2818,18 +2840,22 @@
      "sourceRefs": [
       {
        "sourceId": "proust-swann",
-       "locator": "Swann’s Way, ‘Combray’ madeleine episode"
+       "locator": "Swann's Way, ‘Combray’ madeleine episode"
       }
      ]
     },
     {
      "id": "GM6-C3",
      "front": "How do Moncrieff and Davis differ?",
-     "back": "Moncrieff smooths into elegant English; Davis keeps French length and awkwardness.",
+     "back": "Davis says she aims to reproduce French word order, syntax, and awkwardness; Aciman argues that closeness loses cadence and resonance.",
      "sourceRefs": [
       {
        "sourceId": "proust-swann",
-       "locator": "Swann’s Way, opening sentence in Davis and Moncrieff"
+       "locator": "Davis, translator's introduction to Swann's Way"
+      },
+      {
+       "sourceId": "aciman-proust-way",
+       "locator": "Aciman, ‘Far from Proust's Way’"
       }
      ]
     },
@@ -2840,18 +2866,18 @@
      "sourceRefs": [
       {
        "sourceId": "shattuck-proust",
-       "locator": "chapters on optics, distance, and focus in Proust"
+       "locator": "on optics, distance, and focus in Proust"
       }
      ]
     },
     {
      "id": "GM6-C5",
-     "front": "How does the final volume close the architecture?",
-     "back": "It reveals the book read as the work the narrator will write.",
+     "front": "How does the final volume close the architecture, and what is debated?",
+     "back": "The narrator resolves to write a book from his life; whether that unwritten book is identical with the novel just read is debated, not stated as fact.",
      "sourceRefs": [
       {
        "sourceId": "compagnon-proust",
-       "locator": "chapters on Proust's architecture and the final volume"
+       "locator": "on Proust's architecture and the final volume"
       }
      ]
     },
@@ -2882,7 +2908,7 @@
      "sourceRefs": [
       {
        "sourceId": "proust-swann",
-       "locator": "Swann’s Way, ‘Combray’ madeleine episode"
+       "locator": "Swann's Way, ‘Combray’ madeleine episode"
       }
      ]
     },
@@ -2900,7 +2926,7 @@
      "sourceRefs": [
       {
        "sourceId": "proust-swann",
-       "locator": "Swann’s Way, ‘Combray’ madeleine episode"
+       "locator": "Swann's Way, ‘Combray’ madeleine episode"
       }
      ]
     },
@@ -2918,25 +2944,29 @@
      "sourceRefs": [
       {
        "sourceId": "proust-swann",
-       "locator": "Swann’s Way, opening sentence in Davis and Moncrieff"
+       "locator": "Swann's Way, ‘Combray’ madeleine episode, long sentence excerpted here in Moncrieff, compared with Davis"
       }
      ]
     },
     {
      "id": "GM6-Q4",
-     "question": "Davis's translation, compared with Moncrieff's, tends to do what?",
+     "question": "André Aciman faulted Davis's translation chiefly for what, despite its closeness to French syntax?",
      "options": [
-      "Remove references to French society",
-      "Keep more French length and awkwardness",
-      "Translate the dialogue passages and summaries",
-      "Shorten sentence after sentence for clarity and modern taste"
+      "Removing references to French society and its salons",
+      "Losing cadence and resonance in the English sentence",
+      "Translating the dialogue passages and summarising the rest",
+      "Shortening sentence after sentence for clarity and modern taste"
      ],
      "correct": 1,
-     "explanation": "Davis preserves length where Moncrieff smooths.",
+     "explanation": "Davis's stated aim is closeness to word order and syntax; Aciman's objection is that the English cadence does not carry Proust's resonance.",
      "sourceRefs": [
       {
+       "sourceId": "aciman-proust-way",
+       "locator": "Aciman, ‘Far from Proust's Way’, on Davis's cadence"
+      },
+      {
        "sourceId": "proust-swann",
-       "locator": "Swann’s Way, opening sentence in Davis and Moncrieff"
+       "locator": "Davis, translator's introduction to Swann's Way"
       }
      ]
     },
@@ -2954,7 +2984,7 @@
      "sourceRefs": [
       {
        "sourceId": "compagnon-proust",
-       "locator": "chapters on proust between realism and modernism"
+       "locator": "introduction, on Proust between nineteenth-century realism and modernism"
       }
      ]
     },
@@ -2972,7 +3002,7 @@
      "sourceRefs": [
       {
        "sourceId": "compagnon-proust",
-       "locator": "chapters on proust between realism and modernism"
+       "locator": "introduction, on Proust between nineteenth-century realism and modernism"
       }
      ]
     }
@@ -3019,18 +3049,18 @@
      }
     ],
     "modelAnswer": {
-     "claim": "Davis keeps Proust's suspension and awkwardness; Moncrieff gains elegance at the cost of some hesitations, and one long sentence from the madeleine recognition shows the trade.",
-     "evidence": "Take one long sentence from the madeleine recognition and diagram its clauses in paraphrase: [sensation] → [a shudder runs through the narrator] → [subordinate clauses qualifying what the taste resembles] → [the recognition, delayed to the sentence's end]. Davis's version (read in the library copy, not quoted here) keeps that clause order and length, so the delay is felt; Moncrieff's smoother punctuation and diction release the sense sooner and gain elegance. In this passage delay is the meaning — memory arriving slowly — so Davis preserves an experience Moncrieff can shorten.",
-     "counter": "A reader who values readability over fidelity may reasonably prefer Moncrieff, whose 1922 version also has the practical advantage of being public domain in the United States while Davis's is in copyright."
+     "claim": "Davis aims to keep Proust's syntax and awkwardness; whether that preserves him better than Moncrieff is contested, because the long madeleine sentence is already delayed and nested in Moncrieff, so the real trade is cadence and diction, not length alone.",
+     "evidence": "Moncrieff's excerpted sentence, quoted here, withholds its giver: ‘The taste was that of the little crumb of madeleine which on Sunday mornings at Combray (because on those mornings I did not go out before church-time), when I went to say good day to her in her bedroom, my aunt Léonie used to give me, dipping it first in her own cup of real or of lime-flower tea.’ Diagrammed: [taste] → [relative clause: Sunday mornings, parenthesis about church-time] → [bedroom visit] → [aunt Léonie, delayed] → [dipping in tea]. Davis's version of the same sentence (library copy; in copyright, paraphrased here) follows her stated method of keeping French order and awkwardness, so recognition is likewise delayed. Delay is the meaning in both; what differs is how the English sounds while delaying.",
+     "counter": "André Aciman's counter-reading holds that Davis's closeness sacrifices cadence and resonance, so a reader may reasonably prefer Moncrieff's flowing English, which is also public domain in the United States while Davis's translation is in copyright. Against that, Davis's stated aim is fidelity to Proust's order and awkwardness; the dispute is over which fidelity counts."
     },
     "sourceRefs": [
      {
       "sourceId": "proust-swann",
-      "locator": "Swann’s Way, opening sentence in Davis and Moncrieff"
+      "locator": "Swann's Way, ‘Combray’ madeleine episode, long sentence excerpted here in Moncrieff (1922), compared with Davis; Davis, translator's introduction"
      },
      {
-      "sourceId": "compagnon-proust",
-      "locator": "chapters on proust between realism and modernism"
+      "sourceId": "aciman-proust-way",
+      "locator": "Aciman, ‘Far from Proust's Way’, on Davis's cadence"
      }
     ]
    }
@@ -3057,7 +3087,7 @@
     ],
     "shouldNotClaim": [
      "Do not treat the three as one German style with minor variations.",
-     "Do not quote the named translations at length; they are in copyright."
+     "Do not treat excerpted Döblin and Musil as evidence at full scale; both novels work by accumulation over hundreds of pages."
     ],
     "sixtySeconds": "Mann uses irony, Döblin cuts the city into montage, Musil thinks in essays inside the novel. One bourgeois crisis, three rival forms. Comparing them blocks any single story of modernism."
    },
@@ -3088,7 +3118,7 @@
        "sourceRefs": [
         {
          "sourceId": "midgley-weimar",
-         "locator": "chapters on döblin and critical realism in Weimar writing"
+         "locator": "introduction and Döblin discussion, on critical realism in Weimar writing"
         }
        ]
       },
@@ -3097,7 +3127,7 @@
        "sourceRefs": [
         {
          "sourceId": "payne-musil",
-         "locator": "chapters on musil's novel of possibility and essayism"
+         "locator": "on Musil's novel of possibility and essayism"
         }
        ]
       }
@@ -3178,7 +3208,7 @@
        "sourceRefs": [
         {
          "sourceId": "reed-mann",
-         "locator": "chapters on mann's uses of Goethe and Schopenhauer"
+         "locator": "on Mann's uses of Goethe, Schopenhauer, and tradition"
         }
        ]
       },
@@ -3187,7 +3217,7 @@
        "sourceRefs": [
         {
          "sourceId": "midgley-weimar",
-         "locator": "chapters on döblin and critical realism in Weimar writing"
+         "locator": "introduction and Döblin discussion, on critical realism in Weimar writing"
         }
        ]
       },
@@ -3196,7 +3226,7 @@
        "sourceRefs": [
         {
          "sourceId": "payne-musil",
-         "locator": "chapters on musil's novel of possibility and essayism"
+         "locator": "on Musil's novel of possibility and essayism"
         }
        ]
       }
@@ -3220,7 +3250,7 @@
        "sourceRefs": [
         {
          "sourceId": "payne-musil",
-         "locator": "chapters on musil's novel of possibility and essayism"
+         "locator": "on Musil's novel of possibility and essayism"
         }
        ]
       },
@@ -3275,21 +3305,21 @@
      "id": "reed-mann",
      "title": "Thomas Mann: The Uses of Tradition",
      "author": "T. J. Reed",
-     "publisher": "Oxford University Press",
+     "publisher": "Oxford University Press (1974)",
      "kind": "academic-book"
     },
     {
      "id": "midgley-weimar",
      "title": "Writing Weimar: Critical Realism in German Literature 1918-1933",
      "author": "David Midgley",
-     "publisher": "Oxford University Press",
+     "publisher": "Oxford University Press (2000)",
      "kind": "academic-book"
     },
     {
      "id": "payne-musil",
      "title": "Robert Musil's The Man Without Qualities: A Critical Study",
      "author": "Philip Payne",
-     "publisher": "Cambridge University Press",
+     "publisher": "Cambridge University Press (1988)",
      "kind": "academic-book"
     }
    ],
@@ -3345,7 +3375,7 @@
      "sourceRefs": [
       {
        "sourceId": "reed-mann",
-       "locator": "chapters on mann's uses of Goethe and Schopenhauer"
+       "locator": "on Mann's uses of Goethe, Schopenhauer, and tradition"
       }
      ]
     },
@@ -3448,7 +3478,7 @@
      "sourceRefs": [
       {
        "sourceId": "midgley-weimar",
-       "locator": "chapters on döblin and critical realism in Weimar writing"
+       "locator": "introduction and Döblin discussion, on critical realism in Weimar writing"
       }
      ]
     },
@@ -3524,7 +3554,7 @@
      },
      {
       "sourceId": "payne-musil",
-      "locator": "chapters on musil's novel of possibility and essayism"
+      "locator": "on Musil's novel of possibility and essayism"
      }
     ]
    }
@@ -3551,7 +3581,7 @@
     ],
     "shouldNotClaim": [
      "Do not treat formalism as apolitical technique with no historical setting.",
-     "Do not quote the named translations at length; they are in copyright."
+     "Do not treat defamiliarisation as explaining political risk; devices do not explain censorship, arrest, or memorised survival."
     ],
     "sixtySeconds": "Mayakovsky breaks lyric decorum, Shklovsky names defamiliarisation, Akhmatova mourns in memorised verse, Bulgakov satirises Moscow through a devil. Experiment meets revolution, then terror."
    },
@@ -3573,7 +3603,7 @@
        "sourceRefs": [
         {
          "sourceId": "erlich-formalism",
-         "locator": "chapters on history and doctrine of Russian Formalism"
+         "locator": "history and doctrine of Russian Formalism, its debates and suppression"
         }
        ]
       },
@@ -3582,7 +3612,7 @@
        "sourceRefs": [
         {
          "sourceId": "clark-petersburg",
-         "locator": "chapters on petersburg, avant-garde, and revolutionary culture"
+         "locator": "on Petersburg, avant-garde, and revolutionary culture"
         }
        ]
       },
@@ -3591,7 +3621,7 @@
        "sourceRefs": [
         {
          "sourceId": "moser-russian",
-         "locator": "chapters on russian literature under revolution and Stalinism"
+         "locator": "history discussion of socialist realism, Akhmatova, and Bulgakov's delayed publication"
         }
        ]
       }
@@ -3639,7 +3669,7 @@
        "sourceRefs": [
         {
          "sourceId": "janecek-look",
-         "locator": "chapters on avant-garde typography and visual experiment"
+         "locator": "on avant-garde typography and visual experiment, 1900–1930"
         }
        ]
       },
@@ -3648,7 +3678,7 @@
        "sourceRefs": [
         {
          "sourceId": "erlich-formalism",
-         "locator": "chapters on history and doctrine of Russian Formalism"
+         "locator": "history and doctrine of Russian Formalism, its debates and suppression"
         }
        ]
       },
@@ -3672,7 +3702,7 @@
        "sourceRefs": [
         {
          "sourceId": "erlich-formalism",
-         "locator": "chapters on history and doctrine of Russian Formalism"
+         "locator": "history and doctrine of Russian Formalism, its debates and suppression"
         }
        ]
       },
@@ -3681,16 +3711,16 @@
        "sourceRefs": [
         {
          "sourceId": "clark-petersburg",
-         "locator": "chapters on petersburg, avant-garde, and revolutionary culture"
+         "locator": "on Petersburg, avant-garde, and revolutionary culture"
         }
        ]
       },
       {
-       "text": "Gerald Janecek studies avant-garde visual experiment, showing typography and layout as literary meaning.",
+       "text": "Gerald Janecek studies avant-garde visual experiment in 1900–1930, showing typography and layout as literary meaning; his period ends before Requiem and Bulgakov's publication history, so he does not evidence those later cases.",
        "sourceRefs": [
         {
          "sourceId": "janecek-look",
-         "locator": "chapters on avant-garde typography and visual experiment"
+         "locator": "on avant-garde typography and visual experiment, 1900–1930"
         }
        ]
       }
@@ -3705,7 +3735,7 @@
        "sourceRefs": [
         {
          "sourceId": "moser-russian",
-         "locator": "chapters on russian literature under revolution and Stalinism"
+         "locator": "history discussion of Russian literature under revolution and Stalinism"
         }
        ]
       },
@@ -3714,7 +3744,7 @@
        "sourceRefs": [
         {
          "sourceId": "erlich-formalism",
-         "locator": "chapters on history and doctrine of Russian Formalism"
+         "locator": "history and doctrine of Russian Formalism, its debates and suppression"
         }
        ]
       },
@@ -3723,7 +3753,7 @@
        "sourceRefs": [
         {
          "sourceId": "erlich-formalism",
-         "locator": "chapters on history and doctrine of Russian Formalism"
+         "locator": "history and doctrine of Russian Formalism, its debates and suppression"
         }
        ]
       }
@@ -3769,28 +3799,28 @@
      "id": "erlich-formalism",
      "title": "Russian Formalism: History-Doctrine",
      "author": "Victor Erlich",
-     "publisher": "Yale University Press",
+     "publisher": "Yale University Press (1955, revised 1981)",
      "kind": "academic-book"
     },
     {
      "id": "clark-petersburg",
      "title": "Petersburg, Crucible of Cultural Revolution",
      "author": "Katerina Clark",
-     "publisher": "Harvard University Press",
+     "publisher": "Harvard University Press (1995)",
      "kind": "academic-book"
     },
     {
      "id": "janecek-look",
      "title": "The Look of Russian Literature: Avant-Garde Visual Experiments, 1900-1930",
      "author": "Gerald Janecek",
-     "publisher": "Princeton University Press",
+     "publisher": "Princeton University Press (1996)",
      "kind": "academic-book"
     },
     {
      "id": "moser-russian",
      "title": "The Cambridge History of Russian Literature",
      "author": "Charles A. Moser, ed.",
-     "publisher": "Cambridge University Press",
+     "publisher": "Cambridge University Press (1989, revised 1992)",
      "kind": "academic-book"
     }
    ],
@@ -3813,7 +3843,7 @@
      "sourceRefs": [
       {
        "sourceId": "moser-russian",
-       "locator": "chapters on russian literature under revolution and Stalinism"
+       "locator": "history discussion of Russian literature under revolution and Stalinism"
       }
      ]
     },
@@ -3835,7 +3865,7 @@
      "sourceRefs": [
       {
        "sourceId": "erlich-formalism",
-       "locator": "chapters on history and doctrine of Russian Formalism"
+       "locator": "history and doctrine of Russian Formalism, its debates and suppression"
       }
      ]
     },
@@ -3846,7 +3876,7 @@
      "sourceRefs": [
       {
        "sourceId": "janecek-look",
-       "locator": "chapters on avant-garde typography and visual experiment"
+       "locator": "on avant-garde typography and visual experiment, 1900–1930"
       }
      ]
     },
@@ -3857,7 +3887,7 @@
      "sourceRefs": [
       {
        "sourceId": "moser-russian",
-       "locator": "chapters on russian literature under revolution and Stalinism"
+       "locator": "history discussion of socialist realism, Akhmatova, and Bulgakov's delayed publication"
       }
      ]
     }
@@ -3931,7 +3961,7 @@
      "sourceRefs": [
       {
        "sourceId": "erlich-formalism",
-       "locator": "chapters on history and doctrine of Russian Formalism"
+       "locator": "history and doctrine of Russian Formalism, its debates and suppression"
       }
      ]
     },
@@ -3949,7 +3979,7 @@
      "sourceRefs": [
       {
        "sourceId": "janecek-look",
-       "locator": "chapters on avant-garde typography and visual experiment"
+       "locator": "on avant-garde typography and visual experiment, 1900–1930"
       }
      ]
     },
@@ -3967,7 +3997,7 @@
      "sourceRefs": [
       {
        "sourceId": "moser-russian",
-       "locator": "chapters on russian literature under revolution and Stalinism"
+       "locator": "history discussion of socialist realism, Akhmatova, and Bulgakov's delayed publication"
       }
      ]
     }
@@ -4025,7 +4055,7 @@
      },
      {
       "sourceId": "erlich-formalism",
-      "locator": "chapters on history and doctrine of Russian Formalism"
+      "locator": "history and doctrine of Russian Formalism, its debates and suppression"
      }
     ]
    }
@@ -4044,7 +4074,7 @@
    "entry": {
     "invitation": "A mother sells goods to soldiers through a war that eats her children, and the play asks you to judge, not weep.",
     "whyItMatters": "Brecht changed what theatre is for. Epic theatre, placards, songs, and direct address remain the toolkit of political performance, and the alienation effect is still misdescribed as mere coldness.",
-    "shortAnswer": "The alienation effect, or Verfremdung, makes familiar social arrangements look strange so an audience judges them instead of accepting them as natural. Epic theatre tells a story in episodes, with placards announcing scenes, songs interrupting action, and actors showing a character rather than disappearing into one. Against the Aristotelian theatre as Brecht understood it, he refuses catharsis — the purging of pity and fear through empathy — as the goal; against Stanislavski, he refuses total emotional identification by the actor. In Mother Courage and Her Children, set in the Thirty Years' War, a trader follows armies selling goods, loses her children to the war she profits from, and harnesses herself to her cart at the end. The audience is meant to see the contradiction between her business and her motherhood, and to ask what system makes them collide.",
+    "shortAnswer": "The alienation effect, or Verfremdung, makes familiar social arrangements look strange so an audience judges them instead of accepting them as natural; Brecht defines it in paragraph 42 of the Short Organum, after the earlier paragraphs on pleasure, Aristotle, and the scientific age. Epic theatre tells a story in episodes, with placards announcing scenes, songs interrupting action, and actors showing a character rather than disappearing into one (Organum paragraphs 47–53 on the actor, 65–69 on the story). Against the Aristotelian theatre as Brecht understood it, he refuses catharsis — the purging of pity and fear through empathy — as the goal; against Stanislavski, he refuses total emotional identification by the actor. In Mother Courage and Her Children, set in the Thirty Years' War, a trader follows armies selling goods, loses her children to the war she profits from, and harnesses herself to her cart at the end. Brecht intended the audience to see the contradiction between her business and her motherhood, but Zurich audiences in 1941 pitied her as a tragic mother, and he revised the play for Berlin in 1949 to sharpen her trading — where audiences still centred her suffering. That reception is part of the work's meaning, not an accident after it.",
     "canSay": [
      "Verfremdung makes the familiar strange so audiences judge it.",
      "Placards, songs, and episodes interrupt identification.",
@@ -4052,17 +4082,17 @@
     ],
     "shouldNotClaim": [
      "Do not call alienation mere emotional coldness or boredom.",
-     "Do not quote the named translations at length; the estate controls rights."
+     "Do not present ‘refusal to learn’ as a neutral fact about the ending: it is Brecht's intended reading, which tragic reception from Zurich 1941 onward has persistently resisted."
     ],
     "sixtySeconds": "Brecht interrupts illusion with placards and songs so audiences judge social arrangements. Mother Courage trades with the war that destroys her family. The contradiction, not catharsis, is the point."
    },
    "primary": {
-    "work": "Bertolt Brecht, Mother Courage and Her Children (1939), scenes 1, 3, and 12; Short Organum for the Theatre (written 1948, published 1949), paragraphs 1–25",
+    "work": "Bertolt Brecht, Mother Courage and Her Children (1939, revised for Berlin 1949), scenes 1, 3, and 12; A Short Organum for the Theatre (written 1948, published 1949), paragraphs 1–77 complete — including paragraph 42 on the alienation effect and paragraphs 47–53 on the actor",
     "edition": "Mother Courage trans. John Willett, Brecht Collected Plays (Methuen); Short Organum trans. John Willett in Brecht on Theatre (Hill and Wang)",
     "translator": "John Willett (both texts)",
     "rights": "in-copyright-brief-quote",
     "excerpt": null,
-    "readingNote": "Read Mother Courage scenes 1, 3, and 12 and Short Organum paragraphs 1–25 in Willett's translations from a library copy. No excerpt is reproduced: Brecht's work is in copyright under estate control and wording is not quoted from memory."
+    "readingNote": "Read Mother Courage scenes 1, 3, and 12 and the Short Organum complete, paragraphs 1–77, in Willett's translations from a library copy: paragraph 42 defines the alienation effect, paragraphs 47–53 give the actor's technique, and paragraphs 65–77 cover story, music, and stage. No excerpt is reproduced; Brecht's work and Willett's translation are in copyright, so quote briefly and paraphrase the rest."
    },
    "sections": [
     {
@@ -4074,7 +4104,7 @@
        "sourceRefs": [
         {
          "sourceId": "thomson-sacks-brecht",
-         "locator": "chapters on brecht's theatre, poetry, politics, and productions"
+         "locator": "on Mother Courage in Zurich (1941) and Berlin (1949) production and reception"
         }
        ]
       },
@@ -4083,7 +4113,7 @@
        "sourceRefs": [
         {
          "sourceId": "thomson-sacks-brecht",
-         "locator": "chapters on brecht's theatre, poetry, politics, and productions"
+         "locator": "companion essays on Brecht, Piscator, cabaret, and epic devices"
         }
        ]
       },
@@ -4092,7 +4122,7 @@
        "sourceRefs": [
         {
          "sourceId": "thomson-sacks-brecht",
-         "locator": "chapters on brecht's theatre, poetry, politics, and productions"
+         "locator": "on the Berliner Ensemble, staging, and production"
         }
        ]
       }
@@ -4121,11 +4151,15 @@
        ]
       },
       {
-       "text": "The final image of Courage harnessed to her cart shows survival and refusal to learn in one gesture.",
+       "text": "The final image of Courage harnessed to her cart is, in Brecht's intended reading, survival joined to refusal to learn; audiences from Zurich in 1941 onward have also read it as tragic endurance, and that rival reading is documented reception, not a misunderstanding to be corrected away.",
        "sourceRefs": [
         {
          "sourceId": "brecht-primaries",
-         "locator": "Mother Courage and Her Children, scenes 1, 3, and 12"
+         "locator": "Mother Courage and Her Children, scene 12"
+        },
+        {
+         "sourceId": "thomson-sacks-brecht",
+         "locator": "on Mother Courage in Zurich (1941) and Berlin (1949) production and reception"
         }
        ]
       }
@@ -4145,20 +4179,24 @@
        ]
       },
       {
-       "text": "Actors demonstrate a character, quoting gesture, rather than merging with the role as Stanislavski trained.",
+       "text": "Actors demonstrate a character, quoting gesture, rather than merging with the role as Stanislavski trained: the actor appears in a double role, showing the character while remaining visibly the showman.",
        "sourceRefs": [
         {
          "sourceId": "brecht-primaries",
-         "locator": "Short Organum for the Theatre, paragraphs 1–25"
+         "locator": "Short Organum for the Theatre, paragraphs 47–53 (actor's technique; double role, paragraph 49)"
         }
        ]
       },
       {
-       "text": "Half-curtain, visible lights, and direct address keep the theatre visible as theatre.",
+       "text": "Half-curtain, visible lights, and direct address in Brecht's Berliner Ensemble staging keep the theatre visible as theatre; the Organum's closing paragraphs assign music, design, and choreography their own commenting tasks rather than fusing them into illusion.",
        "sourceRefs": [
         {
          "sourceId": "brecht-primaries",
-         "locator": "Short Organum for the Theatre, paragraphs 1–25"
+         "locator": "Short Organum for the Theatre, paragraphs 70–77 (stage, music, and the sister arts)"
+        },
+        {
+         "sourceId": "thomson-sacks-brecht",
+         "locator": "on Berliner Ensemble staging and production"
         }
        ]
       }
@@ -4173,16 +4211,20 @@
        "sourceRefs": [
         {
          "sourceId": "reinelt-brecht",
-         "locator": "chapters on brecht's afterlife in British epic theatre"
+         "locator": "introduction, on Brecht's afterlife in British epic theatre"
         }
        ]
       },
       {
-       "text": "Peter Thomson and Glendyr Sacks's Cambridge Companion presents Brecht across theatre, poetry, and politics, including estate and production history.",
+       "text": "Mother Courage's reception split from the start: Zurich reviewers and audiences in 1941 pitied Courage as a suffering, tragic mother, Brecht revised the text for his 1949 Berlin production to make her trading harder to forgive, and Berlin audiences still centred her suffering over her complicity — a tragic reading he revised against but never eliminated.",
        "sourceRefs": [
         {
          "sourceId": "thomson-sacks-brecht",
-         "locator": "chapters on brecht's theatre, poetry, politics, and productions"
+         "locator": "on Mother Courage in Zurich (1941) and Berlin (1949) production and reception"
+        },
+        {
+         "sourceId": "brecht-primaries",
+         "locator": "Mother Courage and Her Children, scenes 1, 3, and 12"
         }
        ]
       },
@@ -4191,7 +4233,7 @@
        "sourceRefs": [
         {
          "sourceId": "suvin-brecht",
-         "locator": "chapters on estrangement as cognition"
+         "locator": "on estrangement as cognition in Brecht's dramaturgy"
         }
        ]
       }
@@ -4206,7 +4248,7 @@
        "sourceRefs": [
         {
          "sourceId": "reinelt-brecht",
-         "locator": "chapters on brecht's afterlife in British epic theatre"
+         "locator": "introduction, on Brecht's afterlife in British epic theatre"
         }
        ]
       },
@@ -4215,7 +4257,7 @@
        "sourceRefs": [
         {
          "sourceId": "thomson-sacks-brecht",
-         "locator": "chapters on brecht's theatre, poetry, politics, and productions"
+         "locator": "companion essays on Brecht's theatre, poetry, politics, and productions"
         }
        ]
       },
@@ -4261,7 +4303,7 @@
    "sources": [
     {
      "id": "brecht-primaries",
-     "title": "Mother Courage and Her Children scenes 1, 3, and 12; Short Organum for the Theatre paragraphs 1–25",
+     "title": "Mother Courage and Her Children scenes 1, 3, and 12; A Short Organum for the Theatre, paragraphs 1–77 complete",
      "author": "Bertolt Brecht, trans. John Willett",
      "publisher": "Methuen; Hill and Wang",
      "kind": "primary-text"
@@ -4270,21 +4312,21 @@
      "id": "reinelt-brecht",
      "title": "After Brecht: British Epic Theater",
      "author": "Janelle Reinelt",
-     "publisher": "University of Michigan Press",
+     "publisher": "University of Michigan Press (1994)",
      "kind": "academic-book"
     },
     {
      "id": "thomson-sacks-brecht",
      "title": "The Cambridge Companion to Brecht",
      "author": "Peter Thomson and Glendyr Sacks, eds.",
-     "publisher": "Cambridge University Press",
+     "publisher": "Cambridge University Press (1994)",
      "kind": "academic-book"
     },
     {
      "id": "suvin-brecht",
      "title": "To Brecht and Beyond: Soundings in Modern Dramaturgy",
      "author": "Darko Suvin",
-     "publisher": "Harvester Press",
+     "publisher": "Harvester Press (1984)",
      "kind": "academic-book"
     }
    ],
@@ -4296,7 +4338,7 @@
      "sourceRefs": [
       {
        "sourceId": "brecht-primaries",
-       "locator": "Short Organum for the Theatre, paragraphs 1–25"
+       "locator": "Short Organum for the Theatre, paragraphs 42–44 (alienation effect defined)"
       }
      ]
     },
@@ -4318,7 +4360,7 @@
      "sourceRefs": [
       {
        "sourceId": "brecht-primaries",
-       "locator": "Short Organum for the Theatre, paragraphs 1–25"
+       "locator": "Short Organum for the Theatre, paragraph 4 (Aristotle and catharsis) and paragraphs 42–44"
       }
      ]
     },
@@ -4329,7 +4371,7 @@
      "sourceRefs": [
       {
        "sourceId": "brecht-primaries",
-       "locator": "Short Organum for the Theatre, paragraphs 1–25"
+       "locator": "Short Organum for the Theatre, paragraphs 47–53 (actor shows, does not merge)"
       }
      ]
     },
@@ -4351,7 +4393,7 @@
      "sourceRefs": [
       {
        "sourceId": "suvin-brecht",
-       "locator": "chapters on estrangement as cognition"
+       "locator": "on estrangement as cognition in Brecht's dramaturgy"
       }
      ]
     }
@@ -4371,7 +4413,7 @@
      "sourceRefs": [
       {
        "sourceId": "brecht-primaries",
-       "locator": "Short Organum for the Theatre, paragraphs 1–25"
+       "locator": "Short Organum for the Theatre, paragraphs 42–44"
       }
      ]
     },
@@ -4407,13 +4449,13 @@
      "sourceRefs": [
       {
        "sourceId": "brecht-primaries",
-       "locator": "Short Organum for the Theatre, paragraphs 1–25"
+       "locator": "Short Organum for the Theatre, paragraphs 47–53"
       }
      ]
     },
     {
      "id": "GM9-Q4",
-     "question": "Mother Courage's final harnessing to her cart shows what?",
+     "question": "In Brecht's intended reading, Mother Courage's final harnessing to her cart shows what?",
      "options": [
       "Repentance and a new peaceful trade",
       "Victory over the armies she followed",
@@ -4421,11 +4463,15 @@
       "Survival joined to refusal to learn"
      ],
      "correct": 3,
-     "explanation": "She persists in the trade that destroyed her family.",
+     "explanation": "Brecht intended survival joined to refusal to learn — she persists in the trade that destroyed her family. Zurich (1941) and Berlin (1949) audiences instead pitied her as a tragic mother, the reception Brecht revised the play to resist.",
      "sourceRefs": [
       {
        "sourceId": "brecht-primaries",
-       "locator": "Mother Courage and Her Children, scenes 1, 3, and 12"
+       "locator": "Mother Courage and Her Children, scene 12"
+      },
+      {
+       "sourceId": "thomson-sacks-brecht",
+       "locator": "on Mother Courage in Zurich (1941) and Berlin (1949) reception"
       }
      ]
     },
@@ -4443,7 +4489,7 @@
      "sourceRefs": [
       {
        "sourceId": "suvin-brecht",
-       "locator": "chapters on estrangement as cognition"
+       "locator": "on estrangement as cognition in Brecht's dramaturgy"
       }
      ]
     },
@@ -4461,7 +4507,7 @@
      "sourceRefs": [
       {
        "sourceId": "reinelt-brecht",
-       "locator": "chapters on brecht's afterlife in British epic theatre"
+       "locator": "introduction, on Brecht's afterlife in British epic theatre"
       }
      ]
     }
@@ -4510,7 +4556,7 @@
     "modelAnswer": {
      "claim": "Epic staging of scene 3 exposes the trade–war contradiction; naturalistic staging centres maternal suffering and invites catharsis.",
      "evidence": "Naturalistically: dim light, a mother bargaining in whispers while her son's life hangs on the price, and the audience feels her impossible choice. Epically: a placard announces the outcome first, a song interrupts the haggling, lights stay visible, and the actor shows Courage calculating rather than merging with her grief. The first staging makes an audience notice a mother's pain; the second makes it notice the system in which haggling over a bribe is rational business, and delay kills.",
-     "counter": "Naturalistic staging can still provoke judgement, and Reinelt's account of British epic theatre shows devices becoming fashionable decoration. Placards and songs aid judgement; they do not guarantee it."
+     "counter": "Naturalistic staging can still provoke judgement, Reinelt's account of British epic theatre shows devices becoming fashionable decoration, and Mother Courage's own reception proves the point: Zurich audiences in 1941 and Berlin audiences in 1949 pitied Courage as a tragic mother despite placards, songs, and Brecht's revisions. Placards and songs aid judgement; they do not guarantee it."
     },
     "sourceRefs": [
      {
@@ -4519,7 +4565,7 @@
      },
      {
       "sourceId": "reinelt-brecht",
-      "locator": "chapters on brecht's afterlife in British epic theatre"
+      "locator": "introduction, on Brecht's afterlife in British epic theatre"
      }
     ]
    }
@@ -4547,7 +4593,7 @@
     ],
     "shouldNotClaim": [
      "Do not treat Lorca as a Paris surrealist copyist.",
-     "Do not quote the named translations at length; they are in copyright."
+     "Do not treat automatism as unedited practice; surrealists edited, expelled, and staged spontaneity."
     ],
     "sixtySeconds": "Breton frees the unconscious through automatism. Lorca bends dream images toward earth, death, and New York crowds. His theatre joins folk ritual to symbol."
    },
@@ -4569,7 +4615,7 @@
        "sourceRefs": [
         {
          "sourceId": "caws-surrealist",
-         "locator": "chapters on surrealism, encounter, and the image"
+         "locator": "introduction, on surrealism, encounter, and the image"
         }
        ]
       },
@@ -4578,7 +4624,7 @@
        "sourceRefs": [
         {
          "sourceId": "edwards-lorca",
-         "locator": "chapters on lorca's theatre, symbol, and staging"
+         "locator": "on Lorca's theatre, symbol, and staging"
         }
        ]
       },
@@ -4587,7 +4633,7 @@
        "sourceRefs": [
         {
          "sourceId": "edwards-lorca",
-         "locator": "chapters on lorca's theatre, symbol, and staging"
+         "locator": "on Lorca's theatre, symbol, and staging"
         }
        ]
       }
@@ -4668,7 +4714,7 @@
        "sourceRefs": [
         {
          "sourceId": "caws-surrealist",
-         "locator": "chapters on surrealism, encounter, and the image"
+         "locator": "introduction, on surrealism, encounter, and the image"
         }
        ]
       },
@@ -4677,7 +4723,7 @@
        "sourceRefs": [
         {
          "sourceId": "eburne-surrealism",
-         "locator": "chapters on surrealism, crime, scandal, and the press"
+         "locator": "introduction, on surrealism, crime, scandal, and the press"
         }
        ]
       },
@@ -4686,7 +4732,7 @@
        "sourceRefs": [
         {
          "sourceId": "edwards-lorca",
-         "locator": "chapters on lorca's theatre, symbol, and staging"
+         "locator": "on Lorca's theatre, symbol, and staging"
         }
        ]
       }
@@ -4701,7 +4747,7 @@
        "sourceRefs": [
         {
          "sourceId": "caws-surrealist",
-         "locator": "chapters on surrealism, encounter, and the image"
+         "locator": "introduction, on surrealism, encounter, and the image"
         }
        ]
       },
@@ -4710,7 +4756,7 @@
        "sourceRefs": [
         {
          "sourceId": "edwards-lorca",
-         "locator": "chapters on lorca's theatre, symbol, and staging"
+         "locator": "on Lorca's theatre, symbol, and staging"
         }
        ]
       },
@@ -4719,7 +4765,7 @@
        "sourceRefs": [
         {
          "sourceId": "edwards-lorca",
-         "locator": "chapters on lorca's theatre, symbol, and staging"
+         "locator": "on Lorca's theatre, symbol, and staging"
         }
        ]
       }
@@ -4765,21 +4811,21 @@
      "id": "caws-surrealist",
      "title": "The Surrealist Look: An Erotics of Encounter",
      "author": "Mary Ann Caws",
-     "publisher": "MIT Press",
+     "publisher": "MIT Press (1997)",
      "kind": "academic-book"
     },
     {
      "id": "eburne-surrealism",
      "title": "Surrealism and the Art of Crime",
      "author": "Jonathan P. Eburne",
-     "publisher": "Cornell University Press",
+     "publisher": "Cornell University Press (2008)",
      "kind": "academic-book"
     },
     {
      "id": "edwards-lorca",
      "title": "Lorca: The Theatre Beneath the Sand",
      "author": "Gwynne Edwards",
-     "publisher": "Marion Boyars",
+     "publisher": "Marion Boyars (1983)",
      "kind": "academic-book"
     },
     {
@@ -4853,7 +4899,7 @@
      "sourceRefs": [
       {
        "sourceId": "eburne-surrealism",
-       "locator": "chapters on surrealism, crime, scandal, and the press"
+       "locator": "introduction, on surrealism, crime, scandal, and the press"
       }
      ]
     }
@@ -4945,7 +4991,7 @@
      "sourceRefs": [
       {
        "sourceId": "caws-surrealist",
-       "locator": "chapters on surrealism, encounter, and the image"
+       "locator": "introduction, on surrealism, encounter, and the image"
       }
      ]
     },
@@ -4963,7 +5009,7 @@
      "sourceRefs": [
       {
        "sourceId": "caws-surrealist",
-       "locator": "chapters on surrealism, encounter, and the image"
+       "locator": "introduction, on surrealism, encounter, and the image"
       }
      ]
     }
@@ -5021,7 +5067,7 @@
      },
      {
       "sourceId": "caws-surrealist",
-      "locator": "chapters on surrealism, encounter, and the image"
+      "locator": "introduction, on surrealism, encounter, and the image"
      }
     ]
    }
@@ -5048,7 +5094,7 @@
     ],
     "shouldNotClaim": [
      "Do not treat either writer as a local copy of European modernism.",
-     "Do not quote Lovell's translation at length; it is in copyright."
+     "Do not treat Tagore's English Gitanjali as transparent access to Bengali metre or address; it is his own adaptation."
     ],
     "sixtySeconds": "Lu Xun writes vernacular fiction against a cannibal tradition. Tagore carries Bengali lyric into English and questions nationalism. Modernism fits only if their different negotiations stay visible."
    },
@@ -5073,7 +5119,7 @@
        "sourceRefs": [
         {
          "sourceId": "lee-luxun",
-         "locator": "chapters on lu Xun and the iron house"
+         "locator": "introduction, on Lu Xun, the iron house, and New Culture language reform"
         }
        ]
       },
@@ -5082,7 +5128,7 @@
        "sourceRefs": [
         {
          "sourceId": "das-indian-literature",
-         "locator": "chapters on tagore in Bengali and Indian literary systems"
+         "locator": "on Tagore in Bengali and Indian literary systems"
         }
        ]
       },
@@ -5090,8 +5136,12 @@
        "text": "Both writers circulated through translation, prizes, and lectures, so global fame shaped how they were read at home.",
        "sourceRefs": [
         {
+         "sourceId": "lee-luxun",
+         "locator": "on Lu Xun, translation, and circulation"
+        },
+        {
          "sourceId": "das-indian-literature",
-         "locator": "chapters on tagore in Bengali and Indian literary systems"
+         "locator": "on Tagore in Bengali and Indian literary systems"
         }
        ]
       }
@@ -5172,7 +5222,7 @@
        "sourceRefs": [
         {
          "sourceId": "lee-luxun",
-         "locator": "chapters on lu Xun and the iron house"
+         "locator": "introduction, on Lu Xun, the iron house, and New Culture language reform"
         }
        ]
       },
@@ -5181,7 +5231,7 @@
        "sourceRefs": [
         {
          "sourceId": "wang-fictional-realism",
-         "locator": "chapters on fictional realism in twentieth-century China"
+         "locator": "on fictional realism and competing realist programmes in twentieth-century China"
         }
        ]
       },
@@ -5190,7 +5240,7 @@
        "sourceRefs": [
         {
          "sourceId": "das-indian-literature",
-         "locator": "chapters on tagore in Bengali and Indian literary systems"
+         "locator": "on Tagore in Bengali and Indian literary systems"
         }
        ]
       }
@@ -5205,11 +5255,11 @@
        "sourceRefs": [
         {
          "sourceId": "lee-luxun",
-         "locator": "chapters on Lu Xun and the iron house"
+         "locator": "introduction, on Lu Xun, the iron house, and New Culture language reform"
         },
         {
          "sourceId": "das-indian-literature",
-         "locator": "chapters on Tagore in Bengali and Indian literary systems"
+         "locator": "on Tagore in Bengali and Indian literary systems"
         }
        ]
       },
@@ -5218,7 +5268,7 @@
        "sourceRefs": [
         {
          "sourceId": "das-indian-literature",
-         "locator": "chapters on tagore in Bengali and Indian literary systems"
+         "locator": "on Tagore in Bengali and Indian literary systems"
         }
        ]
       },
@@ -5227,7 +5277,7 @@
        "sourceRefs": [
         {
          "sourceId": "das-indian-literature",
-         "locator": "chapters on tagore in Bengali and Indian literary systems"
+         "locator": "on Tagore in Bengali and Indian literary systems"
         }
        ]
       }
@@ -5273,14 +5323,14 @@
      "id": "lee-luxun",
      "title": "Voices from the Iron House: A Study of Lu Xun",
      "author": "Leo Ou-fan Lee",
-     "publisher": "Indiana University Press",
+     "publisher": "Indiana University Press (1987)",
      "kind": "academic-book"
     },
     {
      "id": "wang-fictional-realism",
      "title": "Fictional Realism in Twentieth-Century China",
      "author": "David Der-wei Wang",
-     "publisher": "Columbia University Press",
+     "publisher": "Columbia University Press (1992)",
      "kind": "academic-book"
     },
     {
@@ -5299,7 +5349,7 @@
      "sourceRefs": [
       {
        "sourceId": "lee-luxun",
-       "locator": "chapters on Lu Xun, the iron house, and New Culture language reform"
+       "locator": "introduction, on Lu Xun, the iron house, and New Culture language reform"
       }
      ]
     },
@@ -5332,7 +5382,7 @@
      "sourceRefs": [
       {
        "sourceId": "das-indian-literature",
-       "locator": "chapters on tagore in Bengali and Indian literary systems"
+       "locator": "on Tagore in Bengali and Indian literary systems"
       }
      ]
     },
@@ -5354,7 +5404,7 @@
      "sourceRefs": [
       {
        "sourceId": "das-indian-literature",
-       "locator": "chapters on tagore in Bengali and Indian literary systems"
+       "locator": "on Tagore in Bengali and Indian literary systems"
       }
      ]
     }
@@ -5374,7 +5424,7 @@
      "sourceRefs": [
       {
        "sourceId": "lee-luxun",
-       "locator": "chapters on Lu Xun and New Culture language reform"
+       "locator": "introduction, on Lu Xun, the iron house, and New Culture language reform"
       },
       {
        "sourceId": "luxun-tagore",
@@ -5432,21 +5482,21 @@
      "sourceRefs": [
       {
        "sourceId": "das-indian-literature",
-       "locator": "chapters on tagore in Bengali and Indian literary systems"
+       "locator": "on Tagore in Bengali and Indian literary systems"
       }
      ]
     },
     {
      "id": "GM11-Q5",
-     "question": "The Home and the World questions nationalism from which position?",
+     "question": "Bimala's opening narration in The Home and the World questions nationalism from which position?",
      "options": [
-      "An army camp during the First World War in Europe",
-      "A British courtroom in colonial Calcutta during a trial",
-      "A ship travelling to England",
-      "Inside a household, in alternating voices"
+      "Inside a household, as a wife drawn toward Swadeshi fervour",
+      "From a British government office in Calcutta",
+      "From exile in London, writing for an English audience",
+      "From a village school, teaching boycott songs to children"
      ],
-     "correct": 3,
-     "explanation": "Domestic narration argues Swadeshi fervour.",
+     "correct": 0,
+     "explanation": "The assigned opening narration is Bimala's: Swadeshi nationalism is argued inside her household and marriage, not only in public politics. The novel's later alternating voices are beyond the assigned opening.",
      "sourceRefs": [
       {
        "sourceId": "luxun-tagore",
@@ -5468,11 +5518,11 @@
      "sourceRefs": [
       {
        "sourceId": "lee-luxun",
-       "locator": "chapters on Lu Xun and the iron house"
+       "locator": "introduction, on Lu Xun, the iron house, and New Culture language reform"
       },
       {
        "sourceId": "das-indian-literature",
-       "locator": "chapters on Tagore in Bengali and Indian literary systems"
+       "locator": "on Tagore in Bengali and Indian literary systems"
       }
      ]
     }
@@ -5530,7 +5580,7 @@
      },
      {
       "sourceId": "das-indian-literature",
-      "locator": "chapters on tagore in Bengali and Indian literary systems"
+      "locator": "on Tagore in Bengali and Indian literary systems"
      }
     ]
    }
@@ -5558,7 +5608,7 @@
     ],
     "shouldNotClaim": [
      "Do not claim Godot simply means God and the play is solved.",
-     "Do not quote Beckett at length; the estate controls rights."
+     "Do not treat reduction as emptiness; Beckett's routines, timing, and comedy carry the dread."
     ],
     "sixtySeconds": "Vladimir and Estragon wait for Godot, who does not come. Endgame and Molloy strip room, body, and voice to minimum. Beckett is modernism exhausted, or distilled to continuing."
    },
@@ -5583,7 +5633,7 @@
        "sourceRefs": [
         {
          "sourceId": "cohn-beckett",
-         "locator": "chapters on beckett's oeuvre survey"
+         "locator": "survey of Beckett's oeuvre across drama, fiction, and shorter texts"
         }
        ]
       },
@@ -5592,7 +5642,7 @@
        "sourceRefs": [
         {
          "sourceId": "cohn-beckett",
-         "locator": "chapters on beckett's oeuvre survey"
+         "locator": "survey of Beckett's oeuvre across drama, fiction, and shorter texts"
         }
        ]
       },
@@ -5601,7 +5651,7 @@
        "sourceRefs": [
         {
          "sourceId": "cohn-beckett",
-         "locator": "chapters on beckett's oeuvre survey"
+         "locator": "survey of Beckett's oeuvre across drama, fiction, and shorter texts"
         }
        ]
       }
@@ -5682,7 +5732,7 @@
        "sourceRefs": [
         {
          "sourceId": "cohn-beckett",
-         "locator": "chapters on beckett's oeuvre survey"
+         "locator": "survey of Beckett's oeuvre across drama, fiction, and shorter texts"
         }
        ]
       },
@@ -5691,7 +5741,7 @@
        "sourceRefs": [
         {
          "sourceId": "uhlmann-beckett",
-         "locator": "chapters on beckett, philosophy, and the image"
+         "locator": "introduction, on Beckett, philosophy, and the image"
         }
        ]
       },
@@ -5700,7 +5750,7 @@
        "sourceRefs": [
         {
          "sourceId": "gontarski-beckett",
-         "locator": "chapters on beckett and the arts, including performance"
+         "locator": "companion essays on Beckett and the arts, including performance"
         }
        ]
       }
@@ -5715,7 +5765,7 @@
        "sourceRefs": [
         {
          "sourceId": "cohn-beckett",
-         "locator": "chapters on beckett's oeuvre survey"
+         "locator": "survey of Beckett's oeuvre across drama, fiction, and shorter texts"
         }
        ]
       },
@@ -5724,7 +5774,7 @@
        "sourceRefs": [
         {
          "sourceId": "gontarski-beckett",
-         "locator": "chapters on beckett and the arts, including performance"
+         "locator": "companion essays on Beckett and the arts, including performance"
         }
        ]
       },
@@ -5733,7 +5783,7 @@
        "sourceRefs": [
         {
          "sourceId": "cohn-beckett",
-         "locator": "chapters on beckett's oeuvre survey"
+         "locator": "survey of Beckett's oeuvre across drama, fiction, and shorter texts"
         }
        ]
       }
@@ -5747,7 +5797,7 @@
     "items": [
      {
       "label": "Godot",
-      "detail": "Tree, road, two acts repeating"
+      "detail": "Tree, road, routines, and a boy's ‘tomorrow’ (Act 1 assigned)"
      },
      {
       "label": "Endgame",
@@ -5779,21 +5829,21 @@
      "id": "cohn-beckett",
      "title": "A Beckett Canon",
      "author": "Ruby Cohn",
-     "publisher": "University of Michigan Press",
+     "publisher": "University of Michigan Press (2001)",
      "kind": "academic-book"
     },
     {
      "id": "uhlmann-beckett",
      "title": "Samuel Beckett and the Philosophical Image",
      "author": "Anthony Uhlmann",
-     "publisher": "Cambridge University Press",
+     "publisher": "Cambridge University Press (1999)",
      "kind": "academic-book"
     },
     {
      "id": "gontarski-beckett",
      "title": "The Edinburgh Companion to Samuel Beckett and the Arts",
      "author": "S. E. Gontarski, ed.",
-     "publisher": "Edinburgh University Press",
+     "publisher": "Edinburgh University Press (2014)",
      "kind": "academic-book"
     }
    ],
@@ -5849,7 +5899,7 @@
      "sourceRefs": [
       {
        "sourceId": "uhlmann-beckett",
-       "locator": "chapters on beckett, philosophy, and the image"
+       "locator": "introduction, on Beckett, philosophy, and the image"
       }
      ]
     },
@@ -5886,19 +5936,19 @@
     },
     {
      "id": "GM12-Q2",
-     "question": "Godot's two acts are structured mainly by what?",
+     "question": "In the assigned Act 1 opening, the boy's message does what to the waiting?",
      "options": [
-      "Repetition with differences across acts",
-      "A journey to a distant city by road",
-      "A trial reaching a verdict at last",
-      "Flashbacks to childhood scenes in Ireland"
+      "Ends it: Godot arrives before nightfall",
+      "Renews it: Godot will come tomorrow, so routines resume",
+      "Explains who Godot is and why he sent for them",
+      "Sends Vladimir and Estragon home to separate houses"
      ],
-     "correct": 0,
-     "explanation": "The second act repeats the first, altered.",
+     "correct": 1,
+     "explanation": "The boy reports that Godot will not come this evening but surely tomorrow; waiting is renewed rather than resolved. Act 2, where the pattern repeats with differences, is beyond the assigned excerpt.",
      "sourceRefs": [
       {
        "sourceId": "beckett-primaries",
-       "locator": "Waiting for Godot, Act 1 opening through Pozzo and Lucky"
+       "locator": "Waiting for Godot, Act 1 opening through Pozzo and Lucky, and the boy's message"
       }
      ]
     },
@@ -5952,7 +6002,7 @@
      "sourceRefs": [
       {
        "sourceId": "uhlmann-beckett",
-       "locator": "chapters on beckett, philosophy, and the image"
+       "locator": "introduction, on Beckett, philosophy, and the image"
       }
      ]
     },
@@ -6028,7 +6078,7 @@
      },
      {
       "sourceId": "cohn-beckett",
-      "locator": "chapters on beckett's oeuvre survey"
+      "locator": "survey of Beckett's oeuvre across drama, fiction, and shorter texts"
      }
     ]
    }
