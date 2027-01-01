@@ -93,6 +93,13 @@ export function publicSurfacesForHost(host: string): PublicSurface[] {
 			audience: "For Christians building and governing church and mission technology.",
 		},
 		{
+			label: "Physics",
+			href: site.physicsHref,
+			blurb:
+				"College physics from foundations to advanced theory: entry explanations, derivations, computed diagrams, flashcards, quiz, and practice.",
+			audience: "For self-learners and engineers studying physics in depth.",
+		},
+		{
 			label: "Apologetics",
 			href: site.apologeticsHref,
 			blurb:

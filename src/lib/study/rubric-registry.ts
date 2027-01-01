@@ -13,6 +13,7 @@ import { APOLOGETICS_RUBRICS } from '@/lib/apologetics/content'
 import { HISTORY_RUBRICS } from '@/lib/history/content'
 import { LITERATURE_RUBRICS } from '@/lib/literature/content'
 import { ART_RUBRICS } from '@/lib/art/rubrics'
+import { PHYSICS_RUBRICS } from '@/lib/physics/rubrics'
 
 /**
  * Rubrics per section, client-safe (the practice UI renders criteria
@@ -28,6 +29,7 @@ export const RUBRICS_BY_SECTION: Record<StudySection, PromptRubric[]> & {
   history: PromptRubric[]
   literature: PromptRubric[]
   art: PromptRubric[]
+  physics: PromptRubric[]
 } = {
   'system-design': SYSTEM_DESIGN_RUBRICS,
   dsa: [],
@@ -43,6 +45,7 @@ export const RUBRICS_BY_SECTION: Record<StudySection, PromptRubric[]> & {
   history: HISTORY_RUBRICS,
   literature: LITERATURE_RUBRICS,
   art: ART_RUBRICS,
+  physics: PHYSICS_RUBRICS,
 }
 
 /** Sections whose practice is rubric-judged (Study + apologetics). */

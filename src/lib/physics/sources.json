@@ -1,0 +1,670 @@
+{
+  "arfken-math-methods": {
+    "title": "Mathematical Methods for Physicists",
+    "authors": [
+      "Arfken",
+      "Weber",
+      "Harris"
+    ],
+    "edition": "7th",
+    "year": null,
+    "licence": "Commercial textbook — cite with chapter/section locators, original synthesis/problems only; no verbatim text, figures, or problem statements (pool §1)",
+    "kind": "textbook",
+    "aliases": [],
+    "poolItem": 5,
+    "refCount": 22
+  },
+  "ashcroft-mermin": {
+    "title": "Solid State Physics",
+    "authors": [
+      "Ashcroft",
+      "Mermin"
+    ],
+    "edition": null,
+    "year": 1976,
+    "licence": "Commercial textbook — cite with chapter/section locators, original synthesis/problems only; no verbatim text, figures, or problem statements (pool §1)",
+    "kind": "textbook",
+    "aliases": [],
+    "poolItem": 39,
+    "refCount": 78
+  },
+  "bipm-si": {
+    "title": "The International System of Units (SI)",
+    "authors": [
+      "BIPM"
+    ],
+    "edition": "9th",
+    "year": 2019,
+    "licence": "Official data publication — cite values with edition/release (licence not stated in pool)",
+    "kind": "official-data",
+    "aliases": [
+      "bipm-si-brochure"
+    ],
+    "poolItem": 76,
+    "refCount": 67
+  },
+  "boas-math-methods": {
+    "title": "Mathematical Methods in the Physical Sciences",
+    "authors": [
+      "Boas"
+    ],
+    "edition": "3rd",
+    "year": null,
+    "licence": "Commercial textbook — cite with chapter/section locators, original synthesis/problems only; no verbatim text, figures, or problem statements (pool §1)",
+    "kind": "textbook",
+    "aliases": [
+      "boas-mathematical-methods"
+    ],
+    "poolItem": 4,
+    "refCount": 181
+  },
+  "carroll-spacetime-and-geometry": {
+    "title": "Spacetime and Geometry",
+    "authors": [
+      "Carroll"
+    ],
+    "edition": "Cambridge UP reissue of 2004 original",
+    "year": 2019,
+    "licence": "Commercial textbook — cite with chapter/section locators, original synthesis/problems only; no verbatim text, figures, or problem statements (pool §1)",
+    "kind": "textbook",
+    "aliases": [
+      "carroll-spacetime-geometry"
+    ],
+    "poolItem": 55,
+    "refCount": 115
+  },
+  "chen-introduction-to-plasma-physics": {
+    "title": "Introduction to Plasma Physics and Controlled Fusion",
+    "authors": [
+      "Chen"
+    ],
+    "edition": "3rd",
+    "year": 2016,
+    "licence": "Commercial textbook — cite with chapter/section locators, original synthesis/problems only; no verbatim text, figures, or problem statements (pool §1)",
+    "kind": "textbook",
+    "aliases": [
+      "chen-plasma-fusion"
+    ],
+    "poolItem": 59,
+    "refCount": 132
+  },
+  "feynman-lectures": {
+    "title": "The Feynman Lectures on Physics",
+    "authors": [
+      "Feynman",
+      "Leighton",
+      "Sands"
+    ],
+    "edition": "Caltech online edition",
+    "year": null,
+    "licence": "Free to read online only; cite/link, never reproduce (pool §1)",
+    "kind": "lecture-text",
+    "aliases": [],
+    "poolItem": 3,
+    "refCount": 12
+  },
+  "foot-atomic-physics": {
+    "title": "Atomic Physics",
+    "authors": [
+      "Foot"
+    ],
+    "edition": null,
+    "year": 2005,
+    "licence": "Commercial textbook — cite with chapter/section locators, original synthesis/problems only; no verbatim text, figures, or problem statements (pool §1)",
+    "kind": "textbook",
+    "aliases": [],
+    "poolItem": 34,
+    "refCount": 147
+  },
+  "goldstein-classical-mechanics": {
+    "title": "Classical Mechanics",
+    "authors": [
+      "Goldstein",
+      "Poole",
+      "Safko"
+    ],
+    "edition": "3rd",
+    "year": 2002,
+    "licence": "Commercial textbook — cite with chapter/section locators, original synthesis/problems only; no verbatim text, figures, or problem statements (pool §1)",
+    "kind": "textbook",
+    "aliases": [],
+    "poolItem": 9,
+    "refCount": 210
+  },
+  "griffiths-electrodynamics": {
+    "title": "Introduction to Electrodynamics",
+    "authors": [
+      "Griffiths"
+    ],
+    "edition": "5th",
+    "year": 2023,
+    "licence": "Commercial textbook — cite with chapter/section locators, original synthesis/problems only; no verbatim text, figures, or problem statements (pool §1)",
+    "kind": "textbook",
+    "aliases": [
+      "griffiths-em"
+    ],
+    "poolItem": 16,
+    "refCount": 164
+  },
+  "griffiths-elementary-particles": {
+    "title": "Introduction to Elementary Particles",
+    "authors": [
+      "Griffiths"
+    ],
+    "edition": "2nd rev.",
+    "year": 2008,
+    "licence": "Commercial textbook — cite with chapter/section locators, original synthesis/problems only; no verbatim text, figures, or problem statements (pool §1)",
+    "kind": "textbook",
+    "aliases": [],
+    "poolItem": 45,
+    "refCount": 46
+  },
+  "griffiths-qm": {
+    "title": "Introduction to Quantum Mechanics",
+    "authors": [
+      "Griffiths",
+      "Schroeter"
+    ],
+    "edition": "3rd",
+    "year": 2018,
+    "licence": "Commercial textbook — cite with chapter/section locators, original synthesis/problems only; no verbatim text, figures, or problem statements (pool §1)",
+    "kind": "textbook",
+    "aliases": [],
+    "poolItem": 28,
+    "refCount": 176
+  },
+  "hartle-gravity": {
+    "title": "Gravity: An Introduction to Einstein's General Relativity",
+    "authors": [
+      "Hartle"
+    ],
+    "edition": null,
+    "year": 2003,
+    "licence": "Commercial textbook — cite with chapter/section locators, original synthesis/problems only; no verbatim text, figures, or problem statements (pool §1)",
+    "kind": "textbook",
+    "aliases": [],
+    "poolItem": 54,
+    "refCount": 70
+  },
+  "hecht-optics": {
+    "title": "Optics",
+    "authors": [
+      "Hecht"
+    ],
+    "edition": "5th (©2022 update)",
+    "year": 2016,
+    "licence": "Commercial textbook — cite with chapter/section locators, original synthesis/problems only; no verbatim text, figures, or problem statements (pool §1)",
+    "kind": "textbook",
+    "aliases": [],
+    "poolItem": 19,
+    "refCount": 172
+  },
+  "jackson-electrodynamics": {
+    "title": "Classical Electrodynamics",
+    "authors": [
+      "Jackson"
+    ],
+    "edition": "3rd",
+    "year": "1998/99",
+    "licence": "Commercial textbook — cite with chapter/section locators, original synthesis/problems only; no verbatim text, figures, or problem statements (pool §1)",
+    "kind": "textbook",
+    "aliases": [],
+    "poolItem": 17,
+    "refCount": 80
+  },
+  "kittel-kroemer-thermal-physics": {
+    "title": "Thermal Physics",
+    "authors": [
+      "Kittel",
+      "Kroemer"
+    ],
+    "edition": "2nd",
+    "year": 1980,
+    "licence": "Commercial textbook — cite with chapter/section locators, original synthesis/problems only; no verbatim text, figures, or problem statements (pool §1)",
+    "kind": "textbook",
+    "aliases": [],
+    "poolItem": 24,
+    "refCount": 132
+  },
+  "kittel-solid-state": {
+    "title": "Introduction to Solid State Physics",
+    "authors": [
+      "Kittel"
+    ],
+    "edition": "8th",
+    "year": 2004,
+    "licence": "Commercial textbook — cite with chapter/section locators, original synthesis/problems only; no verbatim text, figures, or problem statements (pool §1)",
+    "kind": "textbook",
+    "aliases": [],
+    "poolItem": 37,
+    "refCount": 112
+  },
+  "krane-nuclear-physics": {
+    "title": "Introductory Nuclear Physics",
+    "authors": [
+      "Krane"
+    ],
+    "edition": null,
+    "year": 1988,
+    "licence": "Commercial textbook — cite with chapter/section locators, original synthesis/problems only; no verbatim text, figures, or problem statements (pool §1) Dated: decay/data values from PDG/NNDC, never Krane (pool item 42).",
+    "kind": "textbook",
+    "aliases": [],
+    "poolItem": 42,
+    "refCount": 42
+  },
+  "kundu-fluid-mechanics": {
+    "title": "Fluid Mechanics",
+    "authors": [
+      "Kundu",
+      "Cohen",
+      "Dowling",
+      "Capecelatro"
+    ],
+    "edition": "7th",
+    "year": 2024,
+    "licence": "Commercial textbook — cite with chapter/section locators, original synthesis/problems only; no verbatim text, figures, or problem statements (pool §1)",
+    "kind": "textbook",
+    "aliases": [],
+    "poolItem": 12,
+    "refCount": 162
+  },
+  "mit-ocw-8-01sc": {
+    "title": "MIT OpenCourseWare Course 8: 8.01SC",
+    "authors": [
+      "MIT OpenCourseWare"
+    ],
+    "edition": null,
+    "year": null,
+    "licence": "CC BY-NC-SA — cite/link only; original problems (pool §1)",
+    "kind": "course-material",
+    "aliases": [
+      "mit-ocw-801sc"
+    ],
+    "poolItem": 2,
+    "refCount": 14
+  },
+  "mit-ocw-8-02": {
+    "title": "MIT OpenCourseWare Course 8: 8.02",
+    "authors": [
+      "MIT OpenCourseWare"
+    ],
+    "edition": null,
+    "year": null,
+    "licence": "CC BY-NC-SA — cite/link only; original problems (pool §1)",
+    "kind": "course-material",
+    "aliases": [
+      "mit-ocw-802"
+    ],
+    "poolItem": 2,
+    "refCount": 8
+  },
+  "mit-ocw-8-03sc": {
+    "title": "MIT OpenCourseWare Course 8: 8.03SC",
+    "authors": [
+      "MIT OpenCourseWare"
+    ],
+    "edition": null,
+    "year": null,
+    "licence": "CC BY-NC-SA — cite/link only; original problems (pool §1)",
+    "kind": "course-material",
+    "aliases": [],
+    "poolItem": 2,
+    "refCount": 76
+  },
+  "mit-ocw-8-962": {
+    "title": "MIT OpenCourseWare Course 8: 8.962",
+    "authors": [
+      "MIT OpenCourseWare"
+    ],
+    "edition": null,
+    "year": null,
+    "licence": "CC BY-NC-SA — cite/link only; original problems (pool §1)",
+    "kind": "course-material",
+    "aliases": [],
+    "poolItem": 2,
+    "refCount": 12
+  },
+  "morin-classical-mechanics": {
+    "title": "Introduction to Classical Mechanics",
+    "authors": [
+      "Morin"
+    ],
+    "edition": null,
+    "year": 2008,
+    "licence": "Commercial textbook — cite with chapter/section locators, original synthesis/problems only; no verbatim text, figures, or problem statements (pool §1)",
+    "kind": "textbook",
+    "aliases": [],
+    "poolItem": 10,
+    "refCount": 60
+  },
+  "newman-computational-physics": {
+    "title": "Computational Physics",
+    "authors": [
+      "Newman"
+    ],
+    "edition": null,
+    "year": 2013,
+    "licence": "Self-published by a university physicist — cite for exercise design; methods claims cite primary numerical references, not Newman alone (pool item 62)",
+    "kind": "textbook",
+    "aliases": [],
+    "poolItem": 62,
+    "refCount": 133
+  },
+  "nielsen-chuang": {
+    "title": "Quantum Computation and Quantum Information",
+    "authors": [
+      "Nielsen",
+      "Chuang"
+    ],
+    "edition": "10th Anniversary",
+    "year": 2010,
+    "licence": "Commercial textbook — cite with chapter/section locators, original synthesis/problems only; no verbatim text, figures, or problem statements (pool §1)",
+    "kind": "textbook",
+    "aliases": [],
+    "poolItem": 33,
+    "refCount": 30
+  },
+  "nist-codata": {
+    "title": "NIST CODATA recommended values of the fundamental physical constants",
+    "authors": [
+      "NIST CODATA"
+    ],
+    "edition": "2022 adjustment",
+    "year": 2022,
+    "licence": "Official data publication — cite values with edition/release (licence not stated in pool)",
+    "kind": "official-data",
+    "aliases": [],
+    "poolItem": 74,
+    "refCount": 75
+  },
+  "openstax-up1": {
+    "title": "University Physics Volume 1",
+    "authors": [
+      "Ling",
+      "Sanny",
+      "Moebs"
+    ],
+    "edition": null,
+    "year": 2016,
+    "licence": "CC BY 4.0 (OpenStax, Rice University) — adaptation permitted with attribution",
+    "kind": "open-textbook",
+    "aliases": [],
+    "poolItem": 1,
+    "refCount": 377
+  },
+  "openstax-up2": {
+    "title": "University Physics Volume 2",
+    "authors": [
+      "Ling",
+      "Sanny",
+      "Moebs"
+    ],
+    "edition": null,
+    "year": 2016,
+    "licence": "CC BY 4.0 (OpenStax, Rice University) — adaptation permitted with attribution",
+    "kind": "open-textbook",
+    "aliases": [],
+    "poolItem": 1,
+    "refCount": 362
+  },
+  "openstax-up3": {
+    "title": "University Physics Volume 3",
+    "authors": [
+      "Ling",
+      "Sanny",
+      "Moebs"
+    ],
+    "edition": null,
+    "year": 2016,
+    "licence": "CC BY 4.0 (OpenStax, Rice University) — adaptation permitted with attribution",
+    "kind": "open-textbook",
+    "aliases": [],
+    "poolItem": 1,
+    "refCount": 219
+  },
+  "pathria-beale-statistical-mechanics": {
+    "title": "Statistical Mechanics",
+    "authors": [
+      "Pathria",
+      "Beale"
+    ],
+    "edition": "4th",
+    "year": 2021,
+    "licence": "Commercial textbook — cite with chapter/section locators, original synthesis/problems only; no verbatim text, figures, or problem statements (pool §1)",
+    "kind": "textbook",
+    "aliases": [],
+    "poolItem": 25,
+    "refCount": 67
+  },
+  "pdg-review-of-particle-physics": {
+    "title": "Review of Particle Physics",
+    "authors": [
+      "Particle Data Group"
+    ],
+    "edition": "2024 journal ed., Phys. Rev. D 110, 030001",
+    "year": 2024,
+    "licence": "Official data publication — cite values with edition/release (licence not stated in pool)",
+    "kind": "official-data",
+    "aliases": [],
+    "poolItem": 75,
+    "refCount": 87
+  },
+  "peskin-schroeder-qft": {
+    "title": "An Introduction to Quantum Field Theory",
+    "authors": [
+      "Peskin",
+      "Schroeder"
+    ],
+    "edition": "1995 original; CRC reissue 2018",
+    "year": 1995,
+    "licence": "Commercial textbook — cite with chapter/section locators, original synthesis/problems only; no verbatim text, figures, or problem statements (pool §1)",
+    "kind": "textbook",
+    "aliases": [
+      "peskin-schroeder"
+    ],
+    "poolItem": 48,
+    "refCount": 75
+  },
+  "purcell-morin": {
+    "title": "Electricity and Magnetism",
+    "authors": [
+      "Purcell",
+      "Morin"
+    ],
+    "edition": "3rd",
+    "year": 2013,
+    "licence": "Commercial textbook — cite with chapter/section locators, original synthesis/problems only; no verbatim text, figures, or problem statements (pool §1)",
+    "kind": "textbook",
+    "aliases": [],
+    "poolItem": 18,
+    "refCount": 64
+  },
+  "sakurai-napolitano": {
+    "title": "Modern Quantum Mechanics",
+    "authors": [
+      "Sakurai",
+      "Napolitano"
+    ],
+    "edition": "3rd",
+    "year": 2020,
+    "licence": "Commercial textbook — cite with chapter/section locators, original synthesis/problems only; no verbatim text, figures, or problem statements (pool §1)",
+    "kind": "textbook",
+    "aliases": [],
+    "poolItem": 29,
+    "refCount": 130
+  },
+  "saleh-teich-photonics": {
+    "title": "Fundamentals of Photonics",
+    "authors": [
+      "Saleh",
+      "Teich"
+    ],
+    "edition": "3rd, 2 vols.",
+    "year": 2019,
+    "licence": "Commercial textbook — cite with chapter/section locators, original synthesis/problems only; no verbatim text, figures, or problem statements (pool §1)",
+    "kind": "textbook",
+    "aliases": [],
+    "poolItem": 20,
+    "refCount": 75
+  },
+  "schroeder-thermal-physics": {
+    "title": "An Introduction to Thermal Physics",
+    "authors": [
+      "Schroeder"
+    ],
+    "edition": null,
+    "year": 2000,
+    "licence": "Commercial textbook — cite with chapter/section locators, original synthesis/problems only; no verbatim text, figures, or problem statements (pool §1)",
+    "kind": "textbook",
+    "aliases": [],
+    "poolItem": 23,
+    "refCount": 324
+  },
+  "schwartz-qft-standard-model": {
+    "title": "Quantum Field Theory and the Standard Model",
+    "authors": [
+      "Schwartz"
+    ],
+    "edition": null,
+    "year": 2014,
+    "licence": "Commercial textbook — cite with chapter/section locators, original synthesis/problems only; no verbatim text, figures, or problem statements (pool §1)",
+    "kind": "textbook",
+    "aliases": [],
+    "poolItem": 49,
+    "refCount": 63
+  },
+  "shankar": {
+    "title": "Principles of Quantum Mechanics",
+    "authors": [
+      "Shankar"
+    ],
+    "edition": "2nd",
+    "year": 1994,
+    "licence": "Commercial textbook — cite with chapter/section locators, original synthesis/problems only; no verbatim text, figures, or problem statements (pool §1)",
+    "kind": "textbook",
+    "aliases": [],
+    "poolItem": 30,
+    "refCount": 25
+  },
+  "simon-oxford-solid-state-basics": {
+    "title": "The Oxford Solid State Basics",
+    "authors": [
+      "Simon"
+    ],
+    "edition": null,
+    "year": 2013,
+    "licence": "Commercial textbook — cite with chapter/section locators, original synthesis/problems only; no verbatim text, figures, or problem statements (pool §1)",
+    "kind": "textbook",
+    "aliases": [],
+    "poolItem": 38,
+    "refCount": 98
+  },
+  "strogatz-nonlinear-dynamics-chaos": {
+    "title": "Nonlinear Dynamics and Chaos",
+    "authors": [
+      "Strogatz"
+    ],
+    "edition": "3rd",
+    "year": 2024,
+    "licence": "Commercial textbook — cite with chapter/section locators, original synthesis/problems only; no verbatim text, figures, or problem statements (pool §1)",
+    "kind": "textbook",
+    "aliases": [],
+    "poolItem": 11,
+    "refCount": 43
+  },
+  "taylor-classical-mechanics": {
+    "title": "Classical Mechanics",
+    "authors": [
+      "Taylor"
+    ],
+    "edition": null,
+    "year": 2005,
+    "licence": "Commercial textbook — cite with chapter/section locators, original synthesis/problems only; no verbatim text, figures, or problem statements (pool §1)",
+    "kind": "textbook",
+    "aliases": [],
+    "poolItem": 8,
+    "refCount": 241
+  },
+  "taylor-error-analysis": {
+    "title": "An Introduction to Error Analysis",
+    "authors": [
+      "Taylor"
+    ],
+    "edition": "2nd",
+    "year": 1997,
+    "licence": "Commercial textbook — cite with chapter/section locators, original synthesis/problems only; no verbatim text, figures, or problem statements (pool §1)",
+    "kind": "textbook",
+    "aliases": [],
+    "poolItem": 7,
+    "refCount": 157
+  },
+  "taylor-wheeler-spacetime-physics": {
+    "title": "Spacetime Physics",
+    "authors": [
+      "Taylor",
+      "Wheeler"
+    ],
+    "edition": "2nd",
+    "year": 1992,
+    "licence": "Commercial textbook — cite with chapter/section locators, original synthesis/problems only; no verbatim text, figures, or problem statements (pool §1)",
+    "kind": "textbook",
+    "aliases": [],
+    "poolItem": 53,
+    "refCount": 12
+  },
+  "thomson-modern-particle-physics": {
+    "title": "Modern Particle Physics",
+    "authors": [
+      "Thomson"
+    ],
+    "edition": null,
+    "year": 2013,
+    "licence": "Commercial textbook — cite with chapter/section locators, original synthesis/problems only; no verbatim text, figures, or problem statements (pool §1)",
+    "kind": "textbook",
+    "aliases": [],
+    "poolItem": 46,
+    "refCount": 49
+  },
+  "thorne-blandford": {
+    "title": "Modern Classical Physics",
+    "authors": [
+      "Thorne",
+      "Blandford"
+    ],
+    "edition": null,
+    "year": 2017,
+    "licence": "Commercial textbook — cite with chapter/section locators, original synthesis/problems only; no verbatim text, figures, or problem statements (pool §1)",
+    "kind": "textbook",
+    "aliases": [
+      "thorne-blandford-modern-classical-physics"
+    ],
+    "poolItem": 14,
+    "refCount": 196
+  },
+  "townsend": {
+    "title": "A Modern Approach to Quantum Mechanics",
+    "authors": [
+      "Townsend"
+    ],
+    "edition": "2nd",
+    "year": 2012,
+    "licence": "Commercial textbook — cite with chapter/section locators, original synthesis/problems only; no verbatim text, figures, or problem statements (pool §1)",
+    "kind": "textbook",
+    "aliases": [],
+    "poolItem": 31,
+    "refCount": 40
+  },
+  "zee-qft-nutshell": {
+    "title": "Quantum Field Theory in a Nutshell",
+    "authors": [
+      "Zee"
+    ],
+    "edition": "2nd",
+    "year": 2010,
+    "licence": "Commercial textbook — cite with chapter/section locators, original synthesis/problems only; no verbatim text, figures, or problem statements (pool §1)",
+    "kind": "textbook",
+    "aliases": [],
+    "poolItem": 50,
+    "refCount": 27
+  }
+}
