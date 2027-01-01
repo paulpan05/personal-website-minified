@@ -4,15 +4,32 @@ import { join } from "node:path";
 import {
 	ACCELERATED_PLAN,
 	ASTRONOMY_SECTIONS,
+	EARTH_ASTRONOMY_CONTENT_PIN,
+	EARTH_ASTRONOMY_UNIT_META,
 	EARTH_SECTIONS,
 	NORMAL_PLAN,
 	SECTIONS,
-	UNITS,
 	hasSource,
+	loadAllUnits,
+	loadSources,
 	normalizeSectionId,
 	sectionById,
-	unitBySlug,
+	unitMetaBySlug,
 } from "../src/lib/earth-astronomy/content";
+import type {
+	EarthAstronomySource,
+	EarthAstronomyUnit,
+} from "../src/lib/earth-astronomy/types";
+
+// Full corpus ships as static assets
+// (public/earth-astronomy-content/), loaded server-side via the
+// ASSETS binding — never imported (Worker bundle limit).
+let UNITS: EarthAstronomyUnit[] = [];
+let SOURCES: EarthAstronomySource[] = [];
+test.beforeAll(async () => {
+	UNITS = await loadAllUnits();
+	SOURCES = await loadSources();
+});
 import {
 	parseEarthAstronomyLectureKey,
 	parseLectureMetadata,
@@ -85,6 +102,16 @@ test("registry is derived: sections, plans, counts, hours", () => {
 	expect(EARTH_SECTIONS.map((s) => s.letter).join("")).toBe("ABCDEFGHIJ");
 	expect(ASTRONOMY_SECTIONS.map((s) => s.letter).join("")).toBe("ABCDEFGHI");
 	expect(SECTIONS.reduce((n, s) => n + s.units.length, 0)).toBe(UNITS.length);
+	// Externalized content pin agrees with derived counts/metadata.
+	expect(EARTH_ASTRONOMY_CONTENT_PIN.counts).toEqual({
+		sections: SECTIONS.length,
+		units: UNITS.length,
+		cards: UNITS.reduce((n, u) => n + u.cards.length, 0),
+		quiz: UNITS.reduce((n, u) => n + u.quiz.length, 0),
+	});
+	expect(EARTH_ASTRONOMY_UNIT_META.map((u) => u.id)).toEqual(
+		UNITS.map((u) => u.id),
+	);
 	expect(NORMAL_PLAN.units).toBe(UNITS.length);
 	expect(NORMAL_PLAN.hours).toBeCloseTo(
 		UNITS.reduce((n, u) => n + u.hours, 0),
@@ -108,7 +135,7 @@ test("registry is derived: sections, plans, counts, hours", () => {
 	for (const section of SECTIONS) {
 		expect(section.id).toMatch(/^(earth|astronomy)-[a-z]$/);
 		for (const unit of section.units) {
-			expect(unitBySlug(section.id, unit.slug)?.id).toBe(unit.id);
+			expect(unitMetaBySlug(section.id, unit.slug)?.id).toBe(unit.id);
 		}
 	}
 	// Unique ids/slugs; prereqs resolve.
@@ -127,7 +154,7 @@ test("every citation sourceId is in the vetted registry", () => {
 			value.forEach((v) => walk(v, where));
 		} else if (value && typeof value === "object") {
 			const record = value as Record<string, unknown>;
-			if (typeof record.sourceId === "string" && !hasSource(record.sourceId)) {
+			if (typeof record.sourceId === "string" && !hasSource(SOURCES, record.sourceId)) {
 				missing.push(`${where}: ${record.sourceId}`);
 			}
 			Object.values(record).forEach((v) => walk(v, where));
@@ -142,6 +169,7 @@ test("no review-status disclosure wording in content or components", () => {
 	const roots = [
 		join(process.cwd(), "src/lib/earth-astronomy"),
 		join(process.cwd(), "src/components/EarthAstronomy"),
+		join(process.cwd(), "public/earth-astronomy-content"),
 	];
 	const hits: string[] = [];
 	const scan = (dir: string) => {
@@ -271,6 +299,20 @@ test("host matrix: hub/section/unit on earth hosts, 404 elsewhere", async ({
 	]) {
 		const res = await request.get(`${ORIGIN}${path}`);
 		expect(res.status(), path).toBe(200);
+	}
+
+	// Raw externalized corpus JSON is never served publicly.
+	for (const host of EARTH_HOSTS) {
+		for (const path of [
+			"/earth-astronomy-content/earth-a.json",
+			"/earth-astronomy-content/sources.json",
+		]) {
+			const res = await request.get(`${ORIGIN}${path}`, {
+				headers: { host },
+				maxRedirects: 0,
+			});
+			expect(res.status(), `${host}${path}`).toBe(404);
+		}
 	}
 
 	// Sites Hub lists it domain-paired; footer/nav do not.

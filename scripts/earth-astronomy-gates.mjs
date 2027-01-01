@@ -4,6 +4,17 @@
  *   node scripts/earth-astronomy-gates.mjs [--self-test]
  *   node scripts/earth-astronomy-gates.mjs --lecture-metadata <dir|manifest.json>
  *   node scripts/earth-astronomy-gates.mjs --print-fingerprints
+ *   npm run earth-astronomy:gates
+ *
+ * The corpus ships as static assets in
+ * public/earth-astronomy-content/ loaded server-side via the
+ * ASSETS binding (src/lib/content-store.ts), never imported —
+ * bundling it broke the 65,536 KiB Worker upload limit
+ * (Physics #206 / Biology #215 pattern). The externalized-
+ * content pin in src/lib/earth-astronomy/meta.ts must describe
+ * exactly those files (sha256/bytes/counts); every unit sits
+ * in its normalized section file; no bundled content may creep
+ * back into src/lib/earth-astronomy; disclosure wording absent.
  *
  * Gates (label/body coherence + production-residue absence):
  * - id/slug/title uniqueness; id and slug shapes
@@ -37,9 +48,129 @@
  * --self-test proves every gate can fail on known-bad fixtures; it must
  * pass before trusting a green run.
  */
-import { readdirSync, readFileSync } from 'node:fs'
+import { createHash } from 'node:crypto'
+import { existsSync, readdirSync, readFileSync } from 'node:fs'
 import { dirname, join, resolve } from 'node:path'
 import { fileURLToPath, pathToFileURL } from 'node:url'
+import {
+  canonicalJson,
+  normalizeSectionId,
+} from './generate-earth-astronomy-content.mjs'
+
+const repoRoot = resolve(dirname(fileURLToPath(import.meta.url)), '..')
+const contentDir = join(repoRoot, 'public/earth-astronomy-content')
+const srcDir = join(repoRoot, 'src/lib/earth-astronomy')
+
+
+const DISCLOSURE =
+  /needs[- ]review|not[- ]human[- ]reviewed|awaiting[- ]review|AI[- ]generated|AI[- ]drafted/i
+
+export function pinVersion(pinSections) {
+  return createHash('sha256')
+    .update(canonicalJson(pinSections))
+    .digest('hex')
+    .slice(0, 16)
+}
+
+function readPin() {
+  const meta = readFileSync(join(srcDir, 'meta.ts'), 'utf8')
+  const match = meta.match(
+    /EARTH_ASTRONOMY_CONTENT_PIN: ContentPin = (\{[\s\S]*?\n\})\n/,
+  )
+  if (!match) {
+    throw new Error('EARTH_ASTRONOMY_CONTENT_PIN missing from meta.ts')
+  }
+  return JSON.parse(match[1])
+}
+
+export function runGates() {
+  const errors = []
+  for (const banned of ['units', 'units-index.ts', 'sources.json']) {
+    if (existsSync(join(srcDir, banned))) {
+      errors.push(
+        `externalize gate: bundled content ${banned} in src/lib/earth-astronomy — corpus belongs in public/earth-astronomy-content/`,
+      )
+    }
+  }
+  const pin = readPin()
+  if (pin.surface !== 'earth-astronomy') {
+    errors.push(`pin surface ${pin.surface} != earth-astronomy`)
+  }
+  if (pin.version !== pinVersion(pin.sections)) {
+    errors.push('content pin: version does not match section manifest')
+  }
+  const files = existsSync(contentDir)
+    ? readdirSync(contentDir).filter((f) => f.endsWith('.json'))
+    : []
+  const fileKeys = files.map((f) => f.slice(0, -5)).sort()
+  const pinKeys = Object.keys(pin.sections).sort()
+  if (JSON.stringify(fileKeys) !== JSON.stringify(pinKeys)) {
+    errors.push(
+      `content pin: sections ${pinKeys} != earth-astronomy-content files ${fileKeys}`,
+    )
+  }
+  let units = 0
+  let cards = 0
+  let quiz = 0
+  let sections = 0
+  const ids = new Set()
+  const slugs = new Set()
+  for (const key of pinKeys) {
+    const path = join(contentDir, `${key}.json`)
+    if (!existsSync(path)) continue
+    const body = readFileSync(path)
+    const pinned = pin.sections[key]
+    const sha256 = createHash('sha256').update(body).digest('hex')
+    if (pinned.sha256 !== sha256 || pinned.bytes !== body.length) {
+      errors.push(
+        `content pin: ${key} hash/bytes drift — rerun scripts/generate-earth-astronomy-content.mjs`,
+      )
+    }
+    const text = body.toString('utf8')
+    if (DISCLOSURE.test(text)) {
+      errors.push(`disclosure absence: wording present in ${key}.json`)
+    }
+    const parsed = JSON.parse(text)
+    if (key === 'sources') {
+      if (pinned.units !== parsed.sources.length) {
+        errors.push(
+          `content pin: sources count ${parsed.sources.length} != pinned ${pinned.units}`,
+        )
+      }
+      continue
+    }
+    sections += 1
+    if (parsed.sectionId !== key) {
+      errors.push(`${key}: file sectionId ${parsed.sectionId} != filename`)
+    }
+    if (pinned.units !== parsed.units.length) {
+      errors.push(
+        `content pin: ${key} count ${parsed.units.length} != pinned ${pinned.units}`,
+      )
+    }
+    for (const unit of parsed.units) {
+      units += 1
+      cards += unit.cards.length
+      quiz += unit.quiz.length
+      if (ids.has(unit.id)) errors.push(`duplicate unit id ${unit.id}`)
+      ids.add(unit.id)
+      if (slugs.has(unit.slug)) errors.push(`duplicate slug ${unit.slug}`)
+      slugs.add(unit.slug)
+      if (normalizeSectionId(unit.sectionId) !== key) {
+        errors.push(
+          `${unit.id}: sectionId ${unit.sectionId} does not belong in ${key}.json`,
+        )
+      }
+    }
+  }
+  const counts = { sections, units, cards, quiz }
+  if (JSON.stringify(counts) !== JSON.stringify(pin.counts)) {
+    errors.push(
+      `content pin: counts ${JSON.stringify(pin.counts)} != derived ${JSON.stringify(counts)}`,
+    )
+  }
+  return { errors, counts }
+}
 
 const RESIDUE_PATTERNS = [
   [/\bregistry\b/i, 'registry/production wording'],
@@ -230,8 +361,7 @@ export function diagramLabelErrors(units) {
 // deployed lectures must stamp the fingerprint (recompose owns
 // regeneration; --print-fingerprints emits the map to stamp).
 // ---------------------------------------------------------------------------
-import { createHash } from 'node:crypto'
-import { existsSync, statSync } from 'node:fs'
+import { statSync } from 'node:fs'
 
 function pythonFloatRepr(value) {
   if (value === 0) return Object.is(value, -0) ? '-0.0' : '0.0'
@@ -432,22 +562,73 @@ export function loadLectureMetadata(path) {
   return manifest.units ?? manifest.metadataByUnit ?? manifest
 }
 
-function loadContent(repoRoot) {
-  const unitsDir = join(repoRoot, 'src/lib/earth-astronomy/units')
-  const unitFiles = readdirSync(unitsDir).filter((f) => f.endsWith('.json')).sort()
-  const unitTexts = new Map(
-    unitFiles.map((f) => [f.replace(/\.json$/, ''), readFileSync(join(unitsDir, f), 'utf8')]),
-  )
-  const units = [...unitTexts.values()].map((t) => JSON.parse(t))
+function loadContent() {
+  const units = []
+  const unitTexts = new Map()
+  for (const f of readdirSync(contentDir).filter((f) => f.endsWith('.json') && f !== 'sources.json').sort()) {
+    const text = readFileSync(join(contentDir, f), 'utf8')
+    const parsed = JSON.parse(text)
+    units.push(...parsed.units)
+    // Preserve each unit's raw JSON text (int/float lexemes) for
+    // lecture fingerprinting: extract the top-level objects of
+    // the "units" array by brace balance, string-aware.
+    const arrStart = text.indexOf('[', text.indexOf('"units"'))
+    let i = arrStart + 1
+    for (const unit of parsed.units) {
+      while (i < text.length && text[i] !== '{') i++
+      const start = i
+      let depth = 0
+      let inStr = false
+      for (; i < text.length; i++) {
+        const c = text[i]
+        if (inStr) {
+          if (c === '\\') i++
+          else if (c === '"') inStr = false
+        } else if (c === '"') inStr = true
+        else if (c === '{') depth++
+        else if (c === '}' && --depth === 0) { i++; break }
+      }
+      unitTexts.set(unit.id, text.slice(start, i))
+    }
+  }
   const sources = JSON.parse(
-    readFileSync(join(repoRoot, 'src/lib/earth-astronomy/sources.json'), 'utf8'),
-  )
+    readFileSync(join(contentDir, 'sources.json'), 'utf8'),
+  ).sources
   const compDir = join(repoRoot, 'src/components/EarthAstronomy')
   const components = {}
   for (const f of readdirSync(compDir).filter((f) => f.endsWith('.tsx')))
     components[f] = readFileSync(join(compDir, f), 'utf8')
   return { units, sources, components, unitTexts }
 }
+
+function pinSelfTest() {
+  let failed = 0
+  const check = (name, ok) => {
+    console.log(`${ok ? 'PASS' : 'FAIL'} self-test: ${name}`)
+    if (!ok) failed += 1
+  }
+  const pin = readPin()
+  const first = Object.keys(pin.sections)[0]
+  const drifted = structuredClone(pin.sections)
+  drifted[first].sha256 = '0'.repeat(64)
+  check(
+    'pin version drift detectable',
+    pinVersion(drifted) !== pin.version &&
+      pinVersion(pin.sections) === pin.version,
+  )
+  check(
+    'disclosure wording detectable',
+    DISCLOSURE.test('AI-drafted, needs review') &&
+      !DISCLOSURE.test('coupled reservoirs and fluxes'),
+  )
+  check(
+    'section normalization',
+    normalizeSectionId('astro-d') === 'astronomy-d' &&
+      normalizeSectionId('earth-a') === 'earth-a',
+  )
+  return failed
+}
+
 
 function selfTest() {
   const base = {
@@ -506,15 +687,17 @@ function selfTest() {
     const ok = min === 0 ? errors.length === 0 : errors.length >= min
     if (!ok) { failed++; console.error(`self-test FAIL: ${name}: ${errors.join('; ') || 'no errors'}`) }
   }
-  if (failed) process.exit(1)
-  console.log(`earth-astronomy gates self-test: ${cases.length + 1 + extra.length} cases pass`)
+  if (!failed) console.log(`earth-astronomy gates self-test: ${cases.length + 1 + extra.length} cases pass`)
+  return failed
 }
 
 const isMain = process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href
 if (isMain) {
-  if (process.argv.includes('--self-test')) selfTest()
-  const repoRoot = resolve(dirname(fileURLToPath(import.meta.url)), '..')
-  const { units, sources, components, unitTexts } = loadContent(repoRoot)
+  if (process.argv.includes('--self-test')) {
+    if (pinSelfTest() + selfTest()) process.exit(1)
+  }
+  const { errors: pinErrors, counts } = runGates()
+  const { units, sources, components, unitTexts } = loadContent()
   const fingerprintByUnit = new Map(
     [...unitTexts].map(([unitId, text]) => [unitId, unitSourceFingerprint(text)]),
   )
@@ -524,6 +707,7 @@ if (isMain) {
   }
   const metaArg = process.argv.indexOf('--lecture-metadata')
   const errors = [
+    ...pinErrors,
     ...earthAstronomyGateErrors(units, sources),
     ...componentGateErrors(components),
     ...diagramLabelErrors(units),
@@ -538,7 +722,7 @@ if (isMain) {
   }
   const accelerated = units.filter((u) => u.accelerated)
   console.log(
-    `earth-astronomy gates: pass (${units.length} units, ${sources.length} sources, ` +
+    `earth-astronomy gates: pass (${counts.units} units / ${counts.sections} sections / ${counts.cards} cards / ${counts.quiz} quiz; ${units.length} units, ${sources.length} sources, ` +
     `${units.reduce((n, u) => n + u.diagrams.length, 0)} diagrams, ` +
     `accelerated ${accelerated.length} units / ${accelerated.reduce((n, u) => n + u.hours, 0)}h` +
     `${metaArg >= 0 ? ', lecture alignment checked' : ''})`,

@@ -29,7 +29,8 @@
     "faithtech:content": "node scripts/generate-faithtech-content.mjs",
     "art:gates": "node scripts/art-gates.mjs",
     "literature:gates": "node scripts/literature-gates.mjs",
-    "literature:content": "node scripts/generate-literature-content.mjs"
+    "literature:content": "node scripts/generate-literature-content.mjs",
+    "earth-astronomy:content": "node scripts/generate-earth-astronomy-content.mjs"
   },
   "dependencies": {
     "@amap/amap-jsapi-loader": "^1.0.1",

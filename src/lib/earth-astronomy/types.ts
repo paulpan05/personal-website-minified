@@ -125,13 +125,22 @@ export interface UnitSummary {
   quizCount: number
 }
 
+/** Metadata-index row (generated meta.ts): summary + section
+ * title + prereqs, no body text. Full units load server-side per
+ * section from public/earth-astronomy-content/ (static assets,
+ * never imported — Worker bundle limit). */
+export interface EarthAstronomyUnitMeta extends UnitSummary {
+  sectionTitle: string
+  prereqs: string[]
+}
+
 export interface SectionDef {
   /** Normalized id, e.g. `earth-a`, `astronomy-i`. Also the route segment. */
   id: string
   half: 'earth' | 'astronomy'
   letter: string
   title: string
-  units: EarthAstronomyUnit[]
+  units: EarthAstronomyUnitMeta[]
 }
 
 /** Slim unit shape crossing to the client interactive layer: practice,

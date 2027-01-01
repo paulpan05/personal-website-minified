@@ -607,9 +607,13 @@ Workers via OpenNext. Canonical origin:
   signed-out, noindex, sign-in only for progress. Progress reuses
   section-keyed state under key `earth-astronomy` (assessment section
   only — never in Study nav/hub/registry); `/api/state` is
-  surface-scoped. Content is typed JSON in
-  `src/lib/earth-astronomy/units/` + `sources.json` (generated index
-  via `scripts/gen-earth-astronomy-index.mjs`; sections/plans/counts/
+  surface-scoped. Content is typed JSON grouped by section in
+  `public/earth-astronomy-content/` + `sources.json` (static
+  assets loaded server-side via ASSETS through
+  `src/lib/content-store.ts` — never imported, bundle limit;
+  metadata + pin generated into `src/lib/earth-astronomy/meta.ts`
+  via `scripts/generate-earth-astronomy-content.mjs`; raw
+  `/earth-astronomy-content/*` 404s; sections/plans/counts/
   hours derived, canonical `sectionId`/`sectionTitle` and
   prerequisite-closed accelerated plan gate-enforced by
   `scripts/earth-astronomy-gates.mjs`; diagram `spec` is internal

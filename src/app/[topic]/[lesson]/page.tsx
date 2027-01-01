@@ -54,8 +54,8 @@ export async function generateMetadata({
     }
   }
   if (isEarthAstronomyHost(host)) {
-    const { unitBySlug } = await import('@/lib/earth-astronomy/content')
-    const unit = unitBySlug(topic, lessonId)
+    const { unitMetaBySlug } = await import('@/lib/earth-astronomy/content')
+    const unit = unitMetaBySlug(topic, lessonId)
     return {
       title: unit ? `${unit.title} · Earth & Astronomy` : 'Earth & Astronomy',
       description: unit?.summary,
@@ -106,8 +106,8 @@ export default async function Page({
     )
   }
   if (isEarthAstronomyHost(host)) {
-    const { unitBySlug } = await import('@/lib/earth-astronomy/content')
-    const unit = unitBySlug(topic, lessonId)
+    const { loadUnitBySlug } = await import('@/lib/earth-astronomy/content')
+    const unit = await loadUnitBySlug(topic, lessonId)
     if (!unit) notFound()
     const { EarthAstronomyUnitPage } =
       await import('@/components/EarthAstronomy/EarthAstronomyApp')

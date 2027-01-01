@@ -5,19 +5,22 @@ import {
   ASTRONOMY_SECTIONS,
   EARTH_SECTIONS,
   NORMAL_PLAN,
+  EARTH_ASTRONOMY_UNIT_META,
   SECTIONS,
-  UNITS,
   formatHours,
   halfTotals,
+  loadSources,
   nextUnit,
   sectionTotals,
   sourceCite,
   summarize,
-  unitById,
+  unitMetaById,
   unitSectionId,
 } from '@/lib/earth-astronomy/content'
 import type {
+  EarthAstronomySource,
   EarthAstronomyUnit,
+  EarthAstronomyUnitMeta,
   SectionDef,
   SourceRef,
 } from '@/lib/earth-astronomy/types'
@@ -38,14 +41,20 @@ function homeHref(basePath: string): string {
   return basePath || '/'
 }
 
-function CitationLine({ refs }: { refs: SourceRef[] }) {
+function CitationLine({
+  refs,
+  sources,
+}: {
+  refs: SourceRef[]
+  sources: EarthAstronomySource[]
+}) {
   if (refs.length === 0) return null
   return (
     <span className="ea-citation">
       {' '}
       [
       {refs
-        .map((r) => `${sourceCite(r.sourceId)} — ${r.locator}`)
+        .map((r) => `${sourceCite(sources, r.sourceId)} — ${r.locator}`)
         .join('; ')}
       ]
     </span>
@@ -142,7 +151,7 @@ export function EarthAstronomyHub({
         </div>
       </section>
 
-      <HubSearch summaries={UNITS.map(summarize)} basePath={basePath} />
+      <HubSearch summaries={EARTH_ASTRONOMY_UNIT_META.map(summarize)} basePath={basePath} />
 
       <h2 className="ea-section-title" id="earth">
         Earth ({earth.units} units · {formatHours(earth.hours)}h)
@@ -208,7 +217,7 @@ export function EarthAstronomySectionPage({
   )
 }
 
-export function EarthAstronomyUnitPage({
+export async function EarthAstronomyUnitPage({
   unit,
   basePath,
   sitesHubHref,
@@ -220,9 +229,10 @@ export function EarthAstronomyUnitPage({
   const sectionId = unitSectionId(unit)
   const section = SECTIONS.find((s) => s.id === sectionId)
   const next = nextUnit(unit)
+  const sources = await loadSources()
   const prereqs = unit.prereqs
-    .map((id) => unitById(id))
-    .filter((u): u is EarthAstronomyUnit => Boolean(u))
+    .map((id) => unitMetaById(id))
+    .filter((u): u is EarthAstronomyUnitMeta => Boolean(u))
   const entry = unit.entry
 
   return (
@@ -321,7 +331,7 @@ export function EarthAstronomyUnitPage({
                 {studySection.bullets.map((bullet, i) => (
                   <li key={i}>
                     <RichText text={bullet.text} />
-                    <CitationLine refs={bullet.sourceRefs} />
+                    <CitationLine refs={bullet.sourceRefs} sources={sources} />
                   </li>
                 ))}
               </ul>
@@ -363,7 +373,7 @@ export function EarthAstronomyUnitPage({
           <ul className="ea-sources">
             {unit.sources.map((source) => (
               <li key={source.sourceId}>
-                {sourceCite(source.sourceId)}{' '}
+                {sourceCite(sources, source.sourceId)}{' '}
                 <span className="ea-meta">— {source.note}</span>
               </li>
             ))}
@@ -376,7 +386,7 @@ export function EarthAstronomyUnitPage({
                   <li key={i}>
                     {fact.fact}{' '}
                     <span className="ea-meta">
-                      (as of {fact.asOf}; {sourceCite(fact.sourceId)})
+                      (as of {fact.asOf}; {sourceCite(sources, fact.sourceId)})
                     </span>
                   </li>
                 ))}

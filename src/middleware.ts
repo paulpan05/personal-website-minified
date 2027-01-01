@@ -2,7 +2,7 @@ import { NextResponse } from 'next/server'
 
 /**
  * Externalized section corpora (physics, biology, geography, history, art,
- * literature) ship as
+ * literature, earth-astronomy) ship as
  * static assets and are loaded server-side through the ASSETS
  * binding (see src/lib/content-store.ts). This matcher is
  * scoped to those content prefixes so the raw corpus JSON is
@@ -21,5 +21,6 @@ export const config = {
     '/history-content/:path*',
     '/art-content/:path*',
     '/literature-content/:path*',
+    '/earth-astronomy-content/:path*',
   ],
 }
