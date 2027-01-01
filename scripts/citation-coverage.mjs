@@ -10,6 +10,7 @@
  * Usage: npm run citations   (Node >= 22.6 for type-stripping imports)
  */
 import { register } from 'node:module'
+import { readFileSync } from 'node:fs'
 import { dirname, join } from 'node:path'
 import { fileURLToPath, pathToFileURL } from 'node:url'
 
@@ -22,7 +23,6 @@ register(
     encodeURIComponent(`
       import { existsSync } from 'node:fs'
       import { join } from 'node:path'
-import { readFileSync } from 'node:fs'
       import { pathToFileURL } from 'node:url'
       const ROOT = ${JSON.stringify(ROOT)}
       export async function resolve(specifier, context, next) {
