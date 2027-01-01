@@ -488,7 +488,7 @@ Workers via OpenNext. Canonical origin:
   hosts 404 those paths, math hosts 404 other apps' paths.
   Public signed-out, noindex, sign-in only for progress
   (assessment key `math`, surface-scoped `/api/state`). Content
-  is JSON in `src/lib/math/content/` merged by
+  is JSON in `public/math-content/` merged by
   `src/lib/math/registry.ts` (counts/plans/paths derived);
   `$...$`/`$$...$$` TeX renders server-side via KaTeX strict
   htmlAndMathml (unsupported command = gate failure, never raw

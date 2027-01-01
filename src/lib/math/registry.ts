@@ -1,3 +1,4 @@
+import type { ContentPin } from '../content-store'
 import type {
   MathSectionSummary,
   MathSource,
@@ -8,6 +9,7 @@ import type {
 // eslint-disable-next-line @typescript-eslint/no-require-imports
 const meta = require('./meta-data.json') as {
   sections: MathSectionSummary[]
+  pin: ContentPin
 }
 
 /**
@@ -19,6 +21,8 @@ const meta = require('./meta-data.json') as {
  * Every count shown in UI copy derives from here.
  */
 export const MATH_SECTIONS: MathSectionSummary[] = meta.sections
+/** Content pin for public/math-content/ (see content-store.ts). */
+export const MATH_CONTENT_PIN: ContentPin = meta.pin
 
 export const MATH_SECTION_IDS: string[] = MATH_SECTIONS.map((s) => s.id)
 
