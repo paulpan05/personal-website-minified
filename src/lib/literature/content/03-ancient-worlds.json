@@ -5,7 +5,7 @@
    "code": "AW1",
    "slug": "gilgamesh-mesopotamia",
    "title": "Gilgamesh and Mesopotamian Literature",
-   "question": "What does the oldest surviving epic think a human life is for?",
+   "question": "What does one of the oldest surviving epics think a human life is for?",
    "prereqs": [
     "LF3"
    ],
@@ -44,11 +44,15 @@
        "sourceRefs": [
         {
          "sourceId": "george-babylonian",
-         "locator": "Vol. I, Introduction"
+         "locator": "Vol. I, introduction, on the Standard Babylonian version, prologue, and walls"
         },
         {
          "sourceId": "etcsl",
          "locator": "'Gilgamesh and Huwawa' (ETCSL 1.8.1.5)"
+        },
+        {
+         "sourceId": "companion-ane",
+         "locator": "chapters on Mesopotamian literature and scribal culture"
         }
        ]
       },
@@ -147,7 +151,7 @@
        "sourceRefs": [
         {
          "sourceId": "george-babylonian",
-         "locator": "Vol. I, Introduction"
+         "locator": "Vol. I, introduction, on the Standard Babylonian version, prologue, and walls"
         }
        ]
       },
@@ -156,13 +160,17 @@
        "sourceRefs": [
         {
          "sourceId": "foster-muses",
-         "locator": "Introduction and table of contents"
+         "locator": "Introduction and table of contents (scope and contents of the anthology)"
         }
        ]
       },
       {
-       "text": "Comparative readers such as those surveyed in companion volumes stress both kinship and difference between Tablet XI and Genesis: a flood, a boat, and birds appear in each, with different divine motives and human outcomes.",
+       "text": "Andrew George and Benjamin Foster both stress kinship and difference between Tablet XI and Genesis: a flood, a boat, and birds appear in each, with different gods, motives, and endings, so parallel is not identity.",
        "sourceRefs": [
+        {
+         "sourceId": "george-babylonian",
+         "locator": "Vol. I, introduction, on the Standard Babylonian version, prologue, and walls"
+        },
         {
          "sourceId": "primary-gilgamesh",
          "locator": "Tablet XI (Utnapishtim's flood narrative)"
@@ -180,7 +188,7 @@
        "sourceRefs": [
         {
          "sourceId": "george-babylonian",
-         "locator": "Vol. I, Introduction"
+         "locator": "Vol. I, introduction, on the Standard Babylonian version, prologue, and walls"
         }
        ]
       },
@@ -323,7 +331,7 @@
      "sourceRefs": [
       {
        "sourceId": "primary-gilgamesh",
-       "locator": "Introduction (George's translator's introduction)"
+       "locator": "translator's introduction, on versions, tablets, and translation"
       }
      ]
     }
@@ -433,7 +441,7 @@
      "sourceRefs": [
       {
        "sourceId": "primary-gilgamesh",
-       "locator": "Introduction (George's translator's introduction)"
+       "locator": "translator's introduction, on versions, tablets, and translation"
       }
      ]
     }
@@ -482,7 +490,7 @@
     "modelAnswer": {
      "claim": "The ending supports Siduri more than the quest: value returns to ordinary civic life, though fame still matters.",
      "evidence": "The prologue and close direct attention to Uruk's walls; the plant is lost in Tablet XI and no eternal life is granted, while the city remains to be seen and praised. Siduri's Old Babylonian counsel points the same way, toward mortal goods.",
-     "counter": "Gilgamesh still seeks a name that survives, so acceptance is not simple contentment; the poem keeps heroic fame and mortal limits in tension."
+     "counter": "Andrew George's shaped-poem reading must still answer this: Gilgamesh still seeks a name that survives, so acceptance is not simple contentment; the poem keeps heroic fame and mortal limits in tension."
     },
     "sourceRefs": [
      {
@@ -535,7 +543,7 @@
        "sourceRefs": [
         {
          "sourceId": "parkinson",
-         "locator": "Introduction"
+         "locator": "introduction, on Middle Kingdom scribal culture and the surviving corpus"
         }
        ]
       },
@@ -544,7 +552,11 @@
        "sourceRefs": [
         {
          "sourceId": "parkinson",
-         "locator": "Introduction"
+         "locator": "introduction, on Middle Kingdom scribal culture and the surviving corpus"
+        },
+        {
+         "sourceId": "oxford-egypt",
+         "locator": "chapters on Middle Kingdom Egypt"
         }
        ]
       },
@@ -586,7 +598,7 @@
        "sourceRefs": [
         {
          "sourceId": "primary-egyptian",
-         "locator": "'Hymn to the Aten' (Lichtheim, Vol. II) and 'Hymns to Amun' (Lichtheim, Vol. III)"
+         "locator": "'Hymn to the Aten' and hymns to Amun (Lichtheim, Vols. II-III)"
         }
        ]
       }
@@ -601,7 +613,7 @@
        "sourceRefs": [
         {
          "sourceId": "lichtheim",
-         "locator": "Vol. I, Introduction"
+         "locator": "Vol. I, introduction, on genre, verse lineation, and translation"
         }
        ]
       },
@@ -634,25 +646,29 @@
        "sourceRefs": [
         {
          "sourceId": "parkinson",
-         "locator": "Introduction"
+         "locator": "introduction, on Middle Kingdom scribal culture and the surviving corpus"
         }
        ]
       },
       {
-       "text": "Lichtheim's anthology made genre and period visible to English readers; critics note that her selections also shape what counts as Egyptian literature for non-specialists.",
+       "text": "Lichtheim's anthology made genre and period visible to English readers; Parkinson's scribal-culture account is the check on taking her selection as the whole field, since selections shape what counts as Egyptian literature for non-specialists.",
        "sourceRefs": [
         {
          "sourceId": "lichtheim",
          "locator": "Vol. I, Introduction and table of contents"
+        },
+        {
+         "sourceId": "parkinson",
+         "locator": "introduction, on Middle Kingdom scribal culture and the surviving corpus"
         }
        ]
       },
       {
-       "text": "Readers of Sinuhe divide between exile-and-return readings and political readings tied to succession anxiety; the text's silence about motive keeps both in play.",
+       "text": "Parkinson's Sinuhe discussion keeps exile-and-return and political readings, tied to succession anxiety, in play together; the text's silence about motive settles neither.",
        "sourceRefs": [
         {
          "sourceId": "parkinson",
-         "locator": "Introduction"
+         "locator": "introduction, on Middle Kingdom scribal culture and the surviving corpus"
         }
        ]
       }
@@ -667,7 +683,7 @@
        "sourceRefs": [
         {
          "sourceId": "lichtheim",
-         "locator": "Vol. I, Introduction"
+         "locator": "Vol. I, introduction, on genre, verse lineation, and translation"
         }
        ]
       },
@@ -676,7 +692,7 @@
        "sourceRefs": [
         {
          "sourceId": "lichtheim",
-         "locator": "Vol. I, Introduction"
+         "locator": "Vol. I, introduction, on genre, verse lineation, and translation"
         }
        ]
       }
@@ -777,7 +793,7 @@
      "sourceRefs": [
       {
        "sourceId": "lichtheim",
-       "locator": "Vol. I, Introduction"
+       "locator": "Vol. I, introduction, on genre, verse lineation, and translation"
       }
      ]
     },
@@ -788,7 +804,7 @@
      "sourceRefs": [
       {
        "sourceId": "lichtheim",
-       "locator": "Vol. I, Introduction"
+       "locator": "Vol. I, introduction, on genre, verse lineation, and translation"
       }
      ]
     },
@@ -799,7 +815,7 @@
      "sourceRefs": [
       {
        "sourceId": "lichtheim",
-       "locator": "Vol. I, Introduction"
+       "locator": "Vol. I, introduction, on genre, verse lineation, and translation"
       }
      ]
     }
@@ -873,7 +889,7 @@
      "sourceRefs": [
       {
        "sourceId": "parkinson",
-       "locator": "Introduction"
+       "locator": "introduction, on Middle Kingdom scribal culture and the surviving corpus"
       }
      ]
     },
@@ -909,7 +925,7 @@
      "sourceRefs": [
       {
        "sourceId": "lichtheim",
-       "locator": "Vol. I, Introduction"
+       "locator": "Vol. I, introduction, on genre, verse lineation, and translation"
       }
      ]
     }
@@ -958,7 +974,7 @@
     "modelAnswer": {
      "claim": "Both tales make speech effective, but the Peasant's eloquence exposes injustice while court speech can also delay and display power.",
      "evidence": "The Peasant's petitions grow more ornate as officials prolong his case; Sinuhe's letters and speeches negotiate return and royal favour.",
-     "counter": "Eloquence can flatter hierarchy as well as challenge it, so effectiveness alone does not prove justice."
+     "counter": "Parkinson's scribal-culture caution applies: eloquence can flatter hierarchy as well as challenge it, so effectiveness alone does not prove justice."
     },
     "sourceRefs": [
      {
@@ -1024,7 +1040,7 @@
        "sourceRefs": [
         {
          "sourceId": "noab",
-         "locator": "General Introduction"
+         "locator": "General Introduction, on canon, book order, and genre"
         }
        ]
       },
@@ -1152,7 +1168,7 @@
        "sourceRefs": [
         {
          "sourceId": "noab",
-         "locator": "General Introduction"
+         "locator": "General Introduction, on canon, book order, and genre"
         }
        ]
       }
@@ -1176,7 +1192,7 @@
        "sourceRefs": [
         {
          "sourceId": "noab",
-         "locator": "General Introduction"
+         "locator": "General Introduction, on canon, book order, and genre"
         },
         {
          "sourceId": "primary-hebrew-bible",
@@ -1549,7 +1565,7 @@
        "sourceRefs": [
         {
          "sourceId": "companion-homer",
-         "locator": "Introduction"
+         "locator": "editor's introduction and chapters on oral tradition, date, and Homeric society"
         }
        ]
       },
@@ -1624,7 +1640,7 @@
        "sourceRefs": [
         {
          "sourceId": "griffin",
-         "locator": "Introduction"
+         "locator": "introduction, on honour, mortality, and simile in Homer"
         }
        ]
       },
@@ -1648,7 +1664,7 @@
        "sourceRefs": [
         {
          "sourceId": "griffin",
-         "locator": "Introduction"
+         "locator": "introduction, on honour, mortality, and simile in Homer"
         }
        ]
       },
@@ -1657,13 +1673,17 @@
        "sourceRefs": [
         {
          "sourceId": "companion-homer",
-         "locator": "Introduction"
+         "locator": "editor's introduction and chapters on oral tradition, date, and Homeric society"
         }
        ]
       },
       {
-       "text": "Readers divide over Achilles in Book 9 and Book 24: whether he rejects the heroic code, redefines it, or only pauses it for Priam.",
+       "text": "Griffin's honour-and-mortality reading frames the division over Achilles in Books 9 and 24: whether he rejects the heroic code, redefines it, or only pauses it for Priam.",
        "sourceRefs": [
+        {
+         "sourceId": "griffin",
+         "locator": "introduction, on honour, mortality, and simile in Homer"
+        },
         {
          "sourceId": "primary-iliad",
          "locator": "Books 9 and 24"
@@ -1681,7 +1701,7 @@
        "sourceRefs": [
         {
          "sourceId": "companion-homer",
-         "locator": "Introduction"
+         "locator": "editor's introduction and chapters on oral tradition, date, and Homeric society"
         }
        ]
       },
@@ -1790,8 +1810,8 @@
      "back": "A repeated phrase fitted to metre that aids oral composition.",
      "sourceRefs": [
       {
-       "sourceId": "primary-iliad",
-       "locator": "Book 1 (invocation) and Book 9"
+       "sourceId": "lord",
+       "locator": "Chapter 2, 'The Formula'"
       }
      ]
     },
@@ -1890,7 +1910,7 @@
      "options": [
       "Troy offers to surrender Helen",
       "Hector has killed Patroclus",
-      "Agamemnon returns Briseis with gifts",
+      "Agamemnon's gifts in Book 9 persuade him",
       "Thetis orders him to obey Agamemnon"
      ],
      "correct": 1,
@@ -1983,7 +2003,7 @@
     "modelAnswer": {
      "claim": "The poem affirms honour's reality while exposing its cost; Book 24 suspends, but does not abolish, the code.",
      "evidence": "Book 1 shows honour as zero-sum seizure; Book 24 shows ransom, weeping, and food between enemies who remain enemies.",
-     "counter": "Achilles still expects fame and Troy still falls, so pity coexists with the code rather than replacing it."
+     "counter": "Griffin's honour-and-mortality frame keeps the cost visible: Achilles still expects fame and Troy still falls, so pity coexists with the code rather than replacing it."
     },
     "sourceRefs": [
      {
@@ -2048,7 +2068,7 @@
        "sourceRefs": [
         {
          "sourceId": "murnaghan",
-         "locator": "Introduction"
+         "locator": "introduction, on disguise, recognition, and social identity"
         }
        ]
       },
@@ -2114,7 +2134,7 @@
        "sourceRefs": [
         {
          "sourceId": "pucci",
-         "locator": "Introduction"
+         "locator": "introduction, on Odysseus' language, lying, and self-presentation"
         }
        ]
       },
@@ -2138,7 +2158,7 @@
        "sourceRefs": [
         {
          "sourceId": "murnaghan",
-         "locator": "Introduction"
+         "locator": "introduction, on disguise, recognition, and social identity"
         }
        ]
       },
@@ -2147,16 +2167,16 @@
        "sourceRefs": [
         {
          "sourceId": "pucci",
-         "locator": "Introduction"
+         "locator": "introduction, on Odysseus' language, lying, and self-presentation"
         }
        ]
       },
       {
-       "text": "Emily Wilson's introduction and other critics debate the killing of the suitors and maids: restoration of order, excessive vengeance, or both readings held in uneasy sequence.",
+       "text": "Emily Wilson's introduction debates the killing of the suitors and maids: restoration of order, excessive vengeance, or both readings held in uneasy sequence.",
        "sourceRefs": [
         {
          "sourceId": "wilson-odyssey",
-         "locator": "Introduction"
+         "locator": "introduction, on the killing of the suitors and maids"
         }
        ]
       }
@@ -2171,7 +2191,7 @@
        "sourceRefs": [
         {
          "sourceId": "companion-homer",
-         "locator": "Introduction"
+         "locator": "editor's introduction, on date, authorship, and oral tradition"
         }
        ]
       },
@@ -2402,7 +2422,7 @@
      "sourceRefs": [
       {
        "sourceId": "murnaghan",
-       "locator": "Introduction"
+       "locator": "introduction, on disguise, recognition, and social identity"
       }
      ]
     },
@@ -2492,7 +2512,7 @@
    "entry": {
     "invitation": "Hesiod explains how gods and world came to be, then tells his brother how to farm and behave.",
     "whyItMatters": "After epic heroes, Greek poetry gains named speakers with grievances, desires, and local occasions. Lyric makes the first person a literary instrument rather than a confession booth.",
-    "shortAnswer": "Hesiod's Theogony tells how the cosmos and gods came into order through generations of birth, conflict, and Zeus's rule. Works and Days mixes farming advice, moral maxims, myth, and a dispute with his brother Perses over inheritance. Together they show didactic poetry: verse that teaches how the world works and how to live in it. Greek lyric then narrows the lens. Sappho sings desire and memory on Lesbos; Archilochus mocks heroic ideals and admits throwing away his shield; Pindar praises athletic victors before their cities. Lyric was performed with music at symposia, festivals, and cult, so the speaking I is shaped by occasion and audience. What survives is often fragmentary, quoted by later writers or recovered on papyrus, which makes editing part of reading.",
+    "shortAnswer": "Hesiod's Theogony tells how the cosmos and gods came into order through generations of birth, conflict, and Zeus's rule. Works and Days mixes farming advice, moral maxims, myth, and a dispute with his brother Perses over inheritance. Together they show didactic poetry: verse that teaches how the world works and how to live in it. Greek lyric then narrows the lens. Sappho sings desire and memory on Lesbos; Archilochus mocks heroic ideals and admits throwing away his shield; Pindar praises athletic victors before their cities. Lyric was performed with music at symposia (drinking parties), festivals, and cult, so the speaking I is shaped by occasion and audience. What survives is often fragmentary, quoted by later writers or recovered on papyrus, which makes editing part of reading.",
     "canSay": [
      "Theogony orders the divine world through genealogy and succession.",
      "Works and Days joins myth, farming calendar, and moral instruction.",
@@ -2505,12 +2525,12 @@
     "sixtySeconds": "Hesiod explains the world's making and the farmer's year. Sappho, Archilochus, and Pindar then speak as an I before particular audiences. Occasion, music, and fragmentary survival shape what that I can mean."
    },
    "primary": {
-    "work": "Hesiod, Theogony and Works and Days; Sappho, Archilochus, Pindar (excerpts)",
-    "edition": "Hugh G. Evelyn-White, Hesiod (Loeb, 1914, public domain); J. M. Edmonds lyric translations (public-domain era); Anne Carson for brief comparison",
-    "translator": "Hugh G. Evelyn-White; J. M. Edmonds; Anne Carson (brief comparison only)",
-    "rights": "public-domain",
+    "work": "Hesiod, Theogony and Works and Days; Sappho fr. 31; Archilochus fr. 5; Pindar, Olympian 1 (excerpts)",
+    "edition": "Hugh G. Evelyn-White, Hesiod (Loeb, 1914, public domain); J. M. Edmonds, Lyra Graeca (Loeb, 1922-27) for Sappho and Archilochus — public domain in the United States, but Edmonds died in 1958, so his text and translation remain protected through 2028 in life-plus-70 jurisdictions; Sir John Sandys, The Odes of Pindar (Loeb, 1915, public domain) for Olympian 1; Anne Carson for brief comparison (in copyright)",
+    "translator": "Hugh G. Evelyn-White (Hesiod); J. M. Edmonds (Sappho, Archilochus; conjectural restorations flagged); Sir John Sandys (Pindar, Olympian 1); Anne Carson (brief comparison only)",
+    "rights": "in-copyright-brief-quote",
     "excerpt": null,
-    "readingNote": "Read Evelyn-White excerpt-first for the Theogony succession myth and Works and Days maxims addressed to Perses, then Sappho fragment 31, Archilochus' shield fragment, and Pindar's Olympian 1 in a public-domain translation. Compare a brief Carson Sappho passage (in copyright, brief quotation only) to see modern choices; fragments should be read with their gaps visible."
+    "readingNote": "Read the Theogony succession myth and Works and Days maxims addressed to Perses in Evelyn-White (no excerpt is printed here), then Sappho fragment 31 and Archilochus' shield fragment (fr. 5) in Edmonds and Pindar's Olympian 1 in Sir John Sandys's 1915 Loeb translation. Edmonds is public domain in the United States only: he died in 1958, so life-plus-70 jurisdictions protect his work through 2028, and his restorations of fragmentary lyric are often conjectural — square brackets and 'e.g.' restorations in Lyra Graeca are Edmonds's approximations, not surviving Greek, so read gaps as gaps. Compare a brief Carson Sappho passage (in copyright, brief quotation only) to see modern choices."
    },
    "sections": [
     {
@@ -2518,11 +2538,11 @@
      "title": "Context and stakes",
      "bullets": [
       {
-       "text": "Hesiod names himself and places his work in Boeotian farming life, unlike the anonymous epic tradition. Authority now comes from Muses, experience, and argument together.",
+       "text": "Hesiod names himself at Theogony line 22, where the Muses teach 'Hesiod' song as he tends sheep under Helicon, and Works and Days places his family at Ascra in Boeotia. Authority now comes from Muses, experience, and argument together, unlike the anonymous epic tradition.",
        "sourceRefs": [
         {
          "sourceId": "primary-hesiod-lyric",
-         "locator": "Works and Days, lines 1-41 (invocation and address to Perses)"
+         "locator": "Theogony, lines 22-34 (the Muses teach Hesiod); Works and Days, lines 633-640 (Ascra)"
         }
        ]
       },
@@ -2531,16 +2551,16 @@
        "sourceRefs": [
         {
          "sourceId": "clay",
-         "locator": "Introduction"
+         "locator": "Introduction; ch. 1, 'Orientations: the Theogony'; ch. 2, 'Orientations: the Works and Days'"
         }
        ]
       },
       {
-       "text": "Lyric occasions — symposium, festival, cult, victory celebration — determine length, metre, and persona. A drinking song and a public ode do different social work.",
+       "text": "Lyric occasions — symposium (drinking party), festival, cult, victory celebration — determine length, metre, and persona. A drinking song and a public ode do different social work.",
        "sourceRefs": [
         {
          "sourceId": "companion-lyric",
-         "locator": "Introduction"
+         "locator": "Ch. 1, Chris Carey, 'Genre, occasion and performance'"
         }
        ]
       }
@@ -2569,11 +2589,15 @@
        ]
       },
       {
-       "text": "Sappho's fragmentary songs turn bodily symptoms and memory into images of desire; Archilochus' shield poem revises heroic shame with wit. Both depend on an audience that knows epic values.",
+       "text": "Sappho fragment 31, preserved nearly whole by quotation in Longinus, turns bodily symptoms into images of desire; Archilochus' shield poem revises heroic shame with wit. Both depend on an audience that knows epic values.",
        "sourceRefs": [
         {
          "sourceId": "primary-hesiod-lyric",
-         "locator": "Sappho fr. 31; Archilochus fr. 5 (shield fragment)"
+         "locator": "Sappho fr. 31 (quoted by Longinus, On the Sublime 10); Archilochus fr. 5 (shield fragment)"
+        },
+        {
+         "sourceId": "companion-lyric",
+         "locator": "Ch. 11, Dimitrios Yatromanolakis, 'Alcaeus and Sappho'; ch. 8, Chris Carey, 'Iambos'"
         }
        ]
       }
@@ -2597,16 +2621,24 @@
        "sourceRefs": [
         {
          "sourceId": "primary-hesiod-lyric",
-         "locator": "Sappho fr. 31 (Sapphic stanza in Edmonds)"
+         "locator": "Sappho fr. 31 (Sapphic stanza)"
+        },
+        {
+         "sourceId": "companion-lyric",
+         "locator": "Ch. 7, Luigi Battezzato, 'Metre and music'"
         }
        ]
       },
       {
-       "text": "Fragments arrive through quotation, papyrus, and editorial reconstruction. Brackets and gaps are evidence, and filling them silently invents a poem.",
+       "text": "Fragments arrive through quotation, papyrus, and editorial reconstruction. Brackets and gaps are evidence, and filling them silently invents a poem — a warning that applies to the assigned Edmonds himself, whose Lyra Graeca restorations, marked with brackets and 'e.g.', are conjectural approximations, not recovered text.",
        "sourceRefs": [
         {
          "sourceId": "primary-hesiod-lyric",
-         "locator": "Sappho fr. 31 (fragment as transmitted)"
+         "locator": "Sappho fr. 31 and Archilochus fr. 5 in Edmonds, Lyra Graeca, Preface (restorations 'only approximations to the truth')"
+        },
+        {
+         "sourceId": "carson-sappho",
+         "locator": "Sappho fr. 31 in Carson's translation, for comparison"
         }
        ]
       }
@@ -2621,7 +2653,7 @@
        "sourceRefs": [
         {
          "sourceId": "clay",
-         "locator": "Introduction"
+         "locator": "Introduction; ch. 6, 'Perspectives on gods and men'"
         }
        ]
       },
@@ -2630,16 +2662,20 @@
        "sourceRefs": [
         {
          "sourceId": "nagy",
-         "locator": "Introduction"
+         "locator": "introduction, on Pindar and the Homeric tradition"
+        },
+        {
+         "sourceId": "sandys-pindar",
+         "locator": "Olympian 1 (for Hieron; Pelops myth)"
         }
        ]
       },
       {
-       "text": "Companion scholarship stresses performance context and the constructed persona, resisting purely biographical readings of Sappho and Archilochus.",
+       "text": "Chris Carey on occasion and Dimitrios Yatromanolakis on Sappho stress performance context and the constructed persona, resisting purely biographical readings of Sappho and Archilochus.",
        "sourceRefs": [
         {
          "sourceId": "companion-lyric",
-         "locator": "Introduction"
+         "locator": "Ch. 1, Chris Carey, 'Genre, occasion and performance'; ch. 11, Dimitrios Yatromanolakis, 'Alcaeus and Sappho'"
         }
        ]
       }
@@ -2654,7 +2690,7 @@
        "sourceRefs": [
         {
          "sourceId": "companion-lyric",
-         "locator": "Introduction"
+         "locator": "Felix Budelmann, 'Introducing Greek lyric'; ch. 5, Barbara Graziosi and Johannes Haubold, 'Greek lyric and early Greek literary history'"
         }
        ]
       },
@@ -2663,7 +2699,7 @@
        "sourceRefs": [
         {
          "sourceId": "companion-lyric",
-         "locator": "Introduction"
+         "locator": "Ch. 11, Dimitrios Yatromanolakis, 'Alcaeus and Sappho' (transmission and survival)"
         }
        ]
       }
@@ -2717,9 +2753,9 @@
     },
     {
      "id": "primary-hesiod-lyric",
-     "title": "Hesiod, Theogony and Works and Days, trans. Hugh G. Evelyn-White (1914); Greek lyric, trans. J. M. Edmonds",
+     "title": "Hesiod, Theogony and Works and Days, trans. Hugh G. Evelyn-White (1914); Sappho and Archilochus, trans. J. M. Edmonds, Lyra Graeca (1922-27; US public domain, life-plus-70 protected through 2028; restorations conjectural)",
      "author": "Hugh G. Evelyn-White; J. M. Edmonds, trans.",
-     "publisher": "Loeb Classical Library (public-domain editions)",
+     "publisher": "Loeb Classical Library",
      "kind": "primary-text"
     },
     {
@@ -2727,6 +2763,13 @@
      "title": "If Not, Winter: Fragments of Sappho, translated by Anne Carson (2002)",
      "author": "Anne Carson, trans.",
      "publisher": "Knopf",
+     "kind": "primary-text"
+    },
+    {
+     "id": "sandys-pindar",
+     "title": "The Odes of Pindar, translated by Sir John Sandys (1915)",
+     "author": "Sir John Sandys, trans.",
+     "publisher": "Loeb Classical Library (public-domain edition)",
      "kind": "primary-text"
     }
    ],
@@ -2760,18 +2803,22 @@
      "sourceRefs": [
       {
        "sourceId": "primary-hesiod-lyric",
-       "locator": "Sappho fr. 31; Pindar, Olympian 1"
+       "locator": "Sappho fr. 31"
+      },
+      {
+       "sourceId": "sandys-pindar",
+       "locator": "Olympian 1"
       }
      ]
     },
     {
      "id": "AW6-C4",
      "front": "Why are gaps important?",
-     "back": "Fragments survive partially; brackets mark missing evidence.",
+     "back": "Fragments survive partially; brackets mark missing evidence, and Edmonds's bracketed restorations are conjecture, not text.",
      "sourceRefs": [
       {
        "sourceId": "primary-hesiod-lyric",
-       "locator": "Sappho fr. 31"
+       "locator": "Sappho fr. 31; Edmonds, Lyra Graeca, Preface on restorations"
       }
      ]
     },
@@ -2792,8 +2839,8 @@
      "back": "Athletic victors, their cities, and mythic exemplars.",
      "sourceRefs": [
       {
-       "sourceId": "primary-hesiod-lyric",
-       "locator": "Pindar, Olympian 1"
+       "sourceId": "sandys-pindar",
+       "locator": "Olympian 1, trans. Sir John Sandys (1915)"
       }
      ]
     }
@@ -2849,7 +2896,7 @@
      "sourceRefs": [
       {
        "sourceId": "companion-lyric",
-       "locator": "Introduction"
+       "locator": "Ch. 1, Chris Carey, 'Genre, occasion and performance'"
       }
      ]
     },
@@ -2867,7 +2914,7 @@
      "sourceRefs": [
       {
        "sourceId": "clay",
-       "locator": "Introduction"
+       "locator": "Introduction; ch. 6, 'Perspectives on gods and men'"
       }
      ]
     },
@@ -2881,11 +2928,15 @@
       "Fragments quoted by later authors or on papyrus"
      ],
      "correct": 3,
-     "explanation": "Gaps are part of the evidence.",
+     "explanation": "Fr. 31 survives by quotation in Longinus; most Sappho is fragments on papyrus or quoted by later authors, so gaps are part of the evidence.",
      "sourceRefs": [
       {
        "sourceId": "primary-hesiod-lyric",
-       "locator": "Sappho fr. 31"
+       "locator": "Sappho fr. 31 (via Longinus)"
+      },
+      {
+       "sourceId": "companion-lyric",
+       "locator": "Ch. 11, Dimitrios Yatromanolakis, 'Alcaeus and Sappho'"
       }
      ]
     },
@@ -2902,8 +2953,8 @@
      "explanation": "Praise joins victor, city, and myth.",
      "sourceRefs": [
       {
-       "sourceId": "primary-hesiod-lyric",
-       "locator": "Pindar, Olympian 1"
+       "sourceId": "sandys-pindar",
+       "locator": "Olympian 1, trans. Sir John Sandys (1915)"
       }
      ]
     }
@@ -2911,7 +2962,7 @@
    "practice": {
     "id": "AW6-P1",
     "title": "Persona and occasion",
-    "prompt": "Compare Archilochus' shield fragment (fr. 5) with Pindar's Olympian 1. How does audience change what the speaker can say?",
+    "prompt": "Compare Archilochus' shield fragment (fr. 5, trans. Edmonds) with Pindar's Olympian 1 (trans. Sandys). How does audience change what the speaker can say?",
     "answerSections": [
      {
       "id": "claim",
@@ -2952,12 +3003,20 @@
     "modelAnswer": {
      "claim": "Occasion licenses opposite selves: symposium wit can mock honour, while public praise in Olympian 1 must magnify victor and city.",
      "evidence": "Archilochus' shield fragment turns survival into a joke at heroic expense; Pindar's Olympian 1 binds Hieron's win to Pelops myth and communal fame.",
-     "counter": "Both speakers craft personae, so neither gives unmediated autobiography."
+     "counter": "Chris Carey's occasion-and-persona reading supplies the rival caution: both speakers craft personae for a setting, so neither gives unmediated autobiography, and the contrast is of licensed roles, not of sincerity."
     },
     "sourceRefs": [
      {
       "sourceId": "primary-hesiod-lyric",
-      "locator": "Archilochus fr. 5; Pindar, Olympian 1"
+      "locator": "Archilochus fr. 5, trans. Edmonds"
+     },
+     {
+      "sourceId": "sandys-pindar",
+      "locator": "Olympian 1, trans. Sandys"
+     },
+     {
+      "sourceId": "companion-lyric",
+      "locator": "Ch. 1, Chris Carey, 'Genre, occasion and performance'"
      }
     ]
    }
@@ -2990,11 +3049,11 @@
    },
    "primary": {
     "work": "Aeschylus, Agamemnon; Sophocles, Oedipus Rex and Antigone; Euripides, Medea and Bacchae (excerpts)",
-    "edition": "Sophocles trans. R. C. Jebb; Euripides and Agamemnon trans. Gilbert Murray (public-domain era translations, dated in diction)",
+    "edition": "Sophocles, Antigone and Oedipus Rex, trans. R. C. Jebb (public domain); Euripides and Aeschylus' Agamemnon trans. Gilbert Murray (early-1900s verse translations, dated in diction — public domain in the United States, but Murray died in 1957, so life-plus-70 jurisdictions protect his translations through 2027)",
     "translator": "R. C. Jebb; Gilbert Murray",
-    "rights": "public-domain",
+    "rights": "in-copyright-brief-quote",
     "excerpt": null,
-    "readingNote": "Read Antigone whole in Jebb's public-domain translation, then excerpt-first Agamemnon, Oedipus Rex, Medea, and Bacchae in Murray. Note where translation archaisms affect tone; these dated versions should not be quoted as the Greek."
+    "readingNote": "Read Antigone whole and Oedipus Rex excerpt-first in Jebb's public-domain translation, then excerpt-first Agamemnon, Medea, and Bacchae in Gilbert Murray. Murray is public domain in the United States only (he died in 1957; life-plus-70 protection runs through 2027), so quote briefly elsewhere. Note where translation archaisms affect tone; these dated versions should not be quoted as the Greek."
    },
    "sections": [
     {
@@ -3006,7 +3065,7 @@
        "sourceRefs": [
         {
          "sourceId": "hall",
-         "locator": "Introduction"
+         "locator": "introduction, on tragedy as civic festival performance"
         }
        ]
       },
@@ -3015,7 +3074,7 @@
        "sourceRefs": [
         {
          "sourceId": "companion-tragedy",
-         "locator": "Introduction"
+         "locator": "editor's introduction, on myth, performance, and survival of the plays"
         }
        ]
       },
@@ -3024,7 +3083,7 @@
        "sourceRefs": [
         {
          "sourceId": "goldhill",
-         "locator": "Introduction"
+         "locator": "introduction, on language, staging, and the audience"
         }
        ]
       }
@@ -3105,7 +3164,7 @@
        "sourceRefs": [
         {
          "sourceId": "hall",
-         "locator": "Introduction"
+         "locator": "introduction, on tragedy as civic festival performance"
         }
        ]
       },
@@ -3114,20 +3173,20 @@
        "sourceRefs": [
         {
          "sourceId": "goldhill",
-         "locator": "Introduction"
+         "locator": "introduction, on language, staging, and the audience"
         }
        ]
       },
       {
-       "text": "Hegel read Antigone and Creon as colliding rights, while later critics such as Martha Nussbaum stress contingency and vulnerability; readers also divide over Medea's sympathy and horror and whether Oedipus is culpable, fated, or both in different registers.",
+       "text": "Antigone and Creon are often read as colliding rights, while Martha Nussbaum stresses contingency and vulnerability; Edith Hall's civic reading frames the division over Medea's sympathy and horror.",
        "sourceRefs": [
         {
          "sourceId": "companion-tragedy",
-         "locator": "Introduction"
+         "locator": "editor's introduction, on myth, performance, and survival of the plays"
         },
         {
          "sourceId": "nussbaum-fragility",
-         "locator": "Introduction"
+         "locator": "chapters on Antigone, contingency, and vulnerability"
         }
        ]
       }
@@ -3142,7 +3201,7 @@
        "sourceRefs": [
         {
          "sourceId": "companion-tragedy",
-         "locator": "Introduction"
+         "locator": "editor's introduction, on myth, performance, and survival of the plays"
         }
        ]
       },
@@ -3151,7 +3210,7 @@
        "sourceRefs": [
         {
          "sourceId": "companion-tragedy",
-         "locator": "Introduction"
+         "locator": "editor's introduction, on myth, performance, and survival of the plays"
         }
        ]
       }
@@ -3211,7 +3270,7 @@
      "id": "primary-tragedy",
      "title": "Agamemnon, Oedipus Rex, Antigone, Medea, Bacchae in public-domain translations by R. C. Jebb and Gilbert Murray",
      "author": "R. C. Jebb; Gilbert Murray, trans.",
-     "publisher": "public-domain editions",
+     "publisher": "Public-domain editions in the United States (Murray life-plus-70 protected through 2027)",
      "kind": "primary-text"
     },
     {
@@ -3230,7 +3289,7 @@
      "sourceRefs": [
       {
        "sourceId": "hall",
-       "locator": "Introduction"
+       "locator": "introduction, on tragedy as civic festival performance"
       }
      ]
     },
@@ -3305,7 +3364,7 @@
      "sourceRefs": [
       {
        "sourceId": "hall",
-       "locator": "Introduction"
+       "locator": "introduction, on tragedy as civic festival performance"
       }
      ]
     },
@@ -3334,7 +3393,7 @@
       "Stayed in Thebes throughout his life",
       "Was innocent of the murder charge",
       "Killed his father and married his mother",
-      "Was adopted by a Corinthian king as his chosen heir"
+      "Was raised in Athens as a foundling"
      ],
      "correct": 2,
      "explanation": "Investigation becomes self-recognition.",
@@ -3377,7 +3436,7 @@
      "sourceRefs": [
       {
        "sourceId": "goldhill",
-       "locator": "Introduction"
+       "locator": "introduction, on language, staging, and the audience"
       }
      ]
     },
@@ -3444,7 +3503,7 @@
     "modelAnswer": {
      "claim": "The ending condemns Creon's rigidity through loss, yet the city's need for order is not shown as worthless.",
      "evidence": "Antigone invokes unwritten obligation and burial; Creon invokes civic decree after civil war; deaths follow his late reversal.",
-     "counter": "Antigone also dies and defies persuasion, so vindication is tragic rather than a clean policy lesson."
+     "counter": "The colliding-rights reading and Nussbaum's vulnerability account both resist a clean verdict: Antigone also dies and defies persuasion, so vindication is tragic rather than a clean policy lesson."
     },
     "sourceRefs": [
      {
@@ -3483,9 +3542,9 @@
     "work": "Aristophanes, Lysistrata and Frogs; Menander, Dyskolos and fragments (excerpts)",
     "edition": "Aristophanes trans. Benjamin Bickley Rogers (Loeb era, public domain but expurgated: obscenity is softened or omitted); Menander fragments trans. Francis G. Allinson (1921, public domain) and Dyskolos trans. W. Geoffrey Arnott (Loeb, in copyright, brief quotation only); Lysistrata trans. Jeffrey Henderson for brief unexpurgated comparison",
     "translator": "Benjamin Bickley Rogers; Francis G. Allinson; W. Geoffrey Arnott (Dyskolos excerpts); Jeffrey Henderson (brief comparison only)",
-    "rights": "public-domain",
+    "rights": "in-copyright-brief-quote",
     "excerpt": null,
-    "readingNote": "Read Lysistrata and Frogs excerpt-first in Rogers, marking parabasis, parody, and direct political references, but note that Rogers expurgates the obscenity this module studies: compare a brief passage in Jeffrey Henderson's modern translation to see what Rogers removes. Add Menander's Dyskolos excerpts in Arnott's translation and fragments in Allinson to contrast New Comedy's household focus; the near-complete Dyskolos was only recovered in 1957 and is not in Allinson."
+    "readingNote": "Read Lysistrata and Frogs excerpt-first in Rogers, marking parabasis, parody, and direct political references, but note that Rogers expurgates the obscenity this module studies: compare a brief passage in Jeffrey Henderson's modern translation to see what Rogers removes. Add Menander's Dyskolos excerpts in Arnott's translation and fragments in Allinson to contrast New Comedy's household focus; the near-complete Dyskolos was only published from papyrus in 1959 and is not in Allinson (1921)."
    },
    "sections": [
     {
@@ -3497,7 +3556,7 @@
        "sourceRefs": [
         {
          "sourceId": "companion-comedy",
-         "locator": "Introduction"
+         "locator": "editor's introduction, on Old Comedy, festival licence, and survival"
         }
        ]
       },
@@ -3506,7 +3565,7 @@
        "sourceRefs": [
         {
          "sourceId": "companion-comedy",
-         "locator": "Introduction"
+         "locator": "editor's introduction, on Old Comedy, festival licence, and survival"
         }
        ]
       },
@@ -3515,7 +3574,7 @@
        "sourceRefs": [
         {
          "sourceId": "segal",
-         "locator": "Introduction"
+         "locator": "introduction, on comedy's prestige and survival from Aristophanes onward"
         }
        ]
       }
@@ -3596,16 +3655,16 @@
        "sourceRefs": [
         {
          "sourceId": "henderson",
-         "locator": "Introduction"
+         "locator": "introduction, on obscenity as patterned comic vocabulary"
         }
        ]
       },
       {
-       "text": "Readers of Lysistrata divide between peace-play, gender-reversal, and male-fantasy readings; the text supports elements of each and settles none alone.",
+       "text": "Jeffrey Henderson's festival-licence reading and the Revermann Companion's contributors frame the division over Lysistrata — peace-play, gender-reversal, or male fantasy; the text supports elements of each and settles none alone.",
        "sourceRefs": [
         {
          "sourceId": "companion-comedy",
-         "locator": "Introduction"
+         "locator": "editor's introduction, on Old Comedy, festival licence, and survival"
         }
        ]
       },
@@ -3614,7 +3673,7 @@
        "sourceRefs": [
         {
          "sourceId": "segal",
-         "locator": "Introduction"
+         "locator": "introduction, on comedy's prestige and survival from Aristophanes onward"
         }
        ]
       }
@@ -3629,7 +3688,7 @@
        "sourceRefs": [
         {
          "sourceId": "henderson-lysistrata",
-         "locator": "Introduction"
+         "locator": "introduction, on topical reference and translating obscenity"
         }
        ]
       },
@@ -3638,7 +3697,7 @@
        "sourceRefs": [
         {
          "sourceId": "companion-comedy",
-         "locator": "Introduction"
+         "locator": "editor's introduction, on Old Comedy, festival licence, and survival"
         }
        ]
       }
@@ -3764,7 +3823,7 @@
      "sourceRefs": [
       {
        "sourceId": "henderson",
-       "locator": "Introduction"
+       "locator": "introduction, on obscenity as patterned comic vocabulary"
       }
      ]
     },
@@ -3839,7 +3898,7 @@
      "id": "AW8-Q4",
      "question": "Henderson treats obscenity as:",
      "options": [
-      "A patterned comic vocabulary of obscenity",
+      "A patterned comic vocabulary tied to festival licence",
       "Evidence of textual corruption in later copies",
       "A later Roman addition",
       "Unrelated to festival licence"
@@ -3849,7 +3908,7 @@
      "sourceRefs": [
       {
        "sourceId": "henderson",
-       "locator": "Introduction"
+       "locator": "introduction, on obscenity as patterned comic vocabulary"
       }
      ]
     },
@@ -3885,7 +3944,7 @@
      "sourceRefs": [
       {
        "sourceId": "companion-comedy",
-       "locator": "Introduction"
+       "locator": "editor's introduction, on Old Comedy, festival licence, and survival"
       }
      ]
     }
@@ -3934,7 +3993,7 @@
     "modelAnswer": {
      "claim": "In Frogs, parody and contest let comedy judge poetic taste and civic need while festival presentation marks the attack as play.",
      "evidence": "Dionysus weighing Aeschylus' and Euripides' verses literalises literary criticism that a lawcourt speech would have to argue abstractly, and the choice of Aeschylus turns taste into rescue of the city.",
-     "counter": "Named targets and possible hostility show licence had limits; laughter did not guarantee safety or persuasion."
+     "counter": "Henderson's licence account has the same limit: named targets and possible hostility show licence had limits; laughter did not guarantee safety or persuasion."
     },
     "sourceRefs": [
      {
@@ -3957,7 +4016,7 @@
    "accelerated": true,
    "entry": {
     "invitation": "Plato would banish most poets from his ideal city; Aristotle answers by analysing how plots work.",
-    "whyItMatters": "The quarrel is about knowledge and emotion: does imitation deceive and corrupt, or teach through form? Every later theory of literature inherits some version of it.",
+    "whyItMatters": "The quarrel is about knowledge and emotion: does imitation deceive and corrupt, or teach through form? Later European theories of literature repeatedly inherit some version of it; Sanskrit rasa theory and early Chinese poetics developed their own terms instead (see SA4).",
     "shortAnswer": "In Plato's Republic, Socrates argues that poetry imitates appearances rather than truth and feeds emotions that reason should govern, so most poets are excluded from the ideal city, though hymns and praise of good people may remain. In Ion, a rhapsode who performs Homer brilliantly cannot explain his skill, suggesting inspiration rather than knowledge. Aristotle's Poetics replies indirectly: tragedy imitates action through plot, and its effect, catharsis, has been debated ever since. For Aristotle, plot structure, recognition, and reversal make suffering intelligible; poetry can be more philosophical than history because it shows what kind of thing happens. Stephen Halliwell traces mimesis, usually translated imitation or representation, as a richer concept than copying. The stakes are education, censorship, emotion, and whether art knows anything.",
     "canSay": [
      "Plato's target is poetry's truth claim and emotional effect on citizens.",
@@ -3972,14 +4031,14 @@
    },
    "primary": {
     "work": "Plato, Republic Books 2-3 and 10, Ion; Aristotle, Poetics (excerpts and complete short text)",
-    "edition": "Benjamin Jowett Plato and S. H. Butcher Poetics (public domain)",
-    "translator": "Benjamin Jowett; S. H. Butcher",
+    "edition": "Benjamin Jowett Plato and Ingram Bywater Poetics (1909, public domain)",
+    "translator": "Benjamin Jowett; Ingram Bywater",
     "rights": "public-domain",
     "excerpt": {
      "text": "Epic poetry and Tragedy, as also Comedy, Dithyrambic poetry, and most flute-playing and lyre-playing, are all, viewed as a whole, modes of imitation.",
-     "attribution": "Aristotle, Poetics, chapter 1, translated by S. H. Butcher (1895, public domain)"
+     "attribution": "Aristotle, Poetics, chapter 1, translated by Ingram Bywater (1909, public domain)"
     },
-    "readingNote": "Read Jowett Republic 2-3 and 10 with Ion, then Butcher's Poetics complete. Track every use of imitation and ask what work the English word is doing."
+    "readingNote": "Read Jowett Republic 2-3 and 10 with Ion, then Bywater's Poetics (1909) complete. Track every use of imitation and ask what work the English word is doing."
    },
    "sections": [
     {
@@ -3991,7 +4050,7 @@
        "sourceRefs": [
         {
          "sourceId": "companion-republic",
-         "locator": "Introduction"
+         "locator": "editor's introduction, on dialogue form, education, and poetry in the Republic"
         }
        ]
       },
@@ -4000,7 +4059,7 @@
        "sourceRefs": [
         {
          "sourceId": "companion-republic",
-         "locator": "Introduction"
+         "locator": "editor's introduction, on dialogue form, education, and poetry in the Republic"
         }
        ]
       },
@@ -4009,7 +4068,7 @@
        "sourceRefs": [
         {
          "sourceId": "halliwell",
-         "locator": "Introduction"
+         "locator": "chapters on Aristotle's Poetics, its compressed form, and its transmission"
         }
        ]
       }
@@ -4057,7 +4116,7 @@
        "sourceRefs": [
         {
          "sourceId": "halliwell",
-         "locator": "Introduction"
+         "locator": "chapters on Plato and Aristotle, on mimesis as representation"
         }
        ]
       },
@@ -4090,7 +4149,7 @@
        "sourceRefs": [
         {
          "sourceId": "halliwell",
-         "locator": "Introduction"
+         "locator": "chapters on Plato and Aristotle, on mimesis as representation"
         }
        ]
       },
@@ -4099,7 +4158,7 @@
        "sourceRefs": [
         {
          "sourceId": "nehamas",
-         "locator": "Opening and concluding sections"
+         "locator": "the essay's argument on imitation, knowledge, and emotion in Republic 10"
         }
        ]
       },
@@ -4108,7 +4167,7 @@
        "sourceRefs": [
         {
          "sourceId": "halliwell",
-         "locator": "Introduction"
+         "locator": "chapters on Aristotle and the later reception of catharsis (Bernays, Lessing, Golden)"
         }
        ]
       }
@@ -4123,7 +4182,7 @@
        "sourceRefs": [
         {
          "sourceId": "companion-republic",
-         "locator": "Introduction"
+         "locator": "editor's introduction, on dialogue form, education, and poetry in the Republic"
         }
        ]
       },
@@ -4132,7 +4191,7 @@
        "sourceRefs": [
         {
          "sourceId": "halliwell",
-         "locator": "Introduction"
+         "locator": "chapters on Aristotle's Poetics, its compressed form, and its transmission"
         }
        ]
       }
@@ -4186,8 +4245,8 @@
     },
     {
      "id": "primary-plato-aristotle",
-     "title": "Plato, Republic and Ion, trans. Benjamin Jowett; Aristotle, Poetics, trans. S. H. Butcher (1895)",
-     "author": "Benjamin Jowett; S. H. Butcher, trans.",
+     "title": "Plato, Republic and Ion, trans. Benjamin Jowett; Aristotle, Poetics, trans. Ingram Bywater (1909)",
+     "author": "Benjamin Jowett; Ingram Bywater, trans.",
      "publisher": "public-domain editions",
      "kind": "primary-text"
     }
@@ -4329,7 +4388,7 @@
      "sourceRefs": [
       {
        "sourceId": "halliwell",
-       "locator": "Introduction"
+       "locator": "chapters on Plato and Aristotle, on mimesis as representation"
       }
      ]
     },
@@ -4413,7 +4472,7 @@
     ],
     "modelAnswer": {
      "claim": "Aristotle shows plot can order emotion into intelligible action, so imitation need not be mere deception.",
-     "evidence": "Recognition and reversal in Oedipus make suffering causally legible; audiences learn patterns, not only feelings.",
+     "evidence": "Aristotle's own example, Oedipus in Poetics chapter 11, makes recognition and reversal render suffering causally legible; audiences learn patterns, not only feelings.",
      "counter": "Plato replies that intelligibility still may train pity and fear wrongly, and pleasure can bypass reason."
     },
     "sourceRefs": [
@@ -4438,7 +4497,7 @@
    "entry": {
     "invitation": "In Alexandria, poets were also librarians, and a short polished poem could outrank a long epic.",
     "whyItMatters": "After Alexander, Greek culture spread through kingdoms and cities where books were collected and edited. Literature became learned, allusive, and self-conscious about tradition.",
-    "shortAnswer": "Hellenistic literature flourished after Alexander the Great in kingdoms such as Ptolemaic Egypt, centred on Alexandria's Library and Museum. Scholars edited Homer, catalogued books, and wrote commentaries; poets worked inside that archive. Callimachus championed refined, slender craft against bloated epic imitation in the Aetia prologue and wrote epigrams of compressed wit. Theocritus created pastoral idylls where herdsmen sing, compete, and desire in crafted dialect. Apollonius of Rhodes wrote the Argonautica, an epic of Jason and Medea that is learned, episodic, and psychologically inward. Peter Bing's well-read muse captures this bookish turn: allusion becomes a game for readers who know earlier texts. Empire made Greek a shared literary language across regions, while local identities and older forms were reworked rather than simply preserved.",
+    "shortAnswer": "Hellenistic literature flourished after Alexander the Great in kingdoms such as Ptolemaic Egypt, centred on Alexandria's Library and Museum (a research institute). Scholars edited Homer, catalogued books, and wrote commentaries; poets worked inside that archive. Callimachus championed refined, slender craft against bloated epic imitation in the Aetia prologue and wrote epigrams of compressed wit. Theocritus created pastoral idylls where herdsmen sing, compete, and desire in crafted dialect. Apollonius of Rhodes wrote the Argonautica, an epic of Jason and Medea that is learned, episodic, and psychologically inward. Peter Bing's well-read muse captures this bookish turn: allusion becomes a game for readers who know earlier texts. Empire made Greek a shared literary language across regions, while local identities and older forms were reworked rather than simply preserved.",
     "canSay": [
      "Alexandria joined library, scholarship, and court patronage.",
      "Callimachus made small, polished form an aesthetic programme.",
@@ -4452,9 +4511,9 @@
    },
    "primary": {
     "work": "Callimachus, Aetia prologue and epigrams; Theocritus, Idylls; Apollonius of Rhodes, Argonautica (excerpts)",
-    "edition": "Callimachus trans. A. W. Mair (Loeb, 1921, public domain); Theocritus trans. J. M. Edmonds (Loeb era, public domain); Apollonius trans. R. C. Seaton (Loeb era, public domain)",
+    "edition": "Callimachus trans. A. W. Mair (Loeb, 1921, public domain); Theocritus trans. J. M. Edmonds (Loeb, 1912 — public domain in the United States, but Edmonds died in 1958, so life-plus-70 jurisdictions protect his translation through 2028); Apollonius trans. R. C. Seaton (Loeb, 1912, public domain)",
     "translator": "A. W. Mair; J. M. Edmonds; R. C. Seaton",
-    "rights": "public-domain",
+    "rights": "in-copyright-brief-quote",
     "excerpt": null,
     "readingNote": "Read excerpt-first: Callimachus' Aetia prologue and epigrams, Theocritus Idylls 1 and 2, and Apollonius, Argonautica Book 3, the Medea episode. Keep a note of every allusion you can identify and every one you cannot."
    },
@@ -4468,7 +4527,7 @@
        "sourceRefs": [
         {
          "sourceId": "companion-alexander",
-         "locator": "Introduction"
+         "locator": "editor's introduction and chapters on Ptolemaic Alexandria, the Library, and Hellenistic courts"
         }
        ]
       },
@@ -4477,7 +4536,7 @@
        "sourceRefs": [
         {
          "sourceId": "companion-alexander",
-         "locator": "Introduction"
+         "locator": "editor's introduction and chapters on Ptolemaic Alexandria, the Library, and Hellenistic courts"
         }
        ]
       },
@@ -4486,7 +4545,7 @@
        "sourceRefs": [
         {
          "sourceId": "gutzwiller",
-         "locator": "Introduction"
+         "locator": "introduction, on Hellenistic genres and against decline narratives"
         }
        ]
       }
@@ -4543,7 +4602,7 @@
        "sourceRefs": [
         {
          "sourceId": "bing",
-         "locator": "Introduction"
+         "locator": "introduction, on the well-read, book-centred audience"
         }
        ]
       },
@@ -4567,7 +4626,7 @@
        "sourceRefs": [
         {
          "sourceId": "bing",
-         "locator": "Introduction"
+         "locator": "introduction, on the well-read, book-centred audience"
         }
        ]
       },
@@ -4576,16 +4635,20 @@
        "sourceRefs": [
         {
          "sourceId": "gutzwiller",
-         "locator": "Introduction"
+         "locator": "introduction, on Hellenistic genres and against decline narratives"
         }
        ]
       },
       {
-       "text": "Critics debate Callimachus and Apollonius as rivals: ancient anecdotes of feud may simplify a shared aesthetic field.",
+       "text": "Peter Bing's book-centred reading and Kathryn Gutzwiller's anti-decline account frame the Callimachus–Apollonius rivalry debate: ancient anecdotes of feud may simplify a shared aesthetic field.",
        "sourceRefs": [
         {
-         "sourceId": "companion-alexander",
-         "locator": "Introduction"
+         "sourceId": "bing",
+         "locator": "introduction, on the well-read, book-centred audience"
+        },
+        {
+         "sourceId": "gutzwiller",
+         "locator": "introduction, on Hellenistic genres and against decline narratives"
         }
        ]
       }
@@ -4599,8 +4662,8 @@
        "text": "Much Hellenistic literature survives in fragments and quotations, and Library history is partly legendary. Numbers of scrolls should be treated cautiously.",
        "sourceRefs": [
         {
-         "sourceId": "companion-alexander",
-         "locator": "Introduction"
+         "sourceId": "gutzwiller",
+         "locator": "introduction, on Hellenistic genres, survival, and against decline narratives"
         }
        ]
       },
@@ -4608,8 +4671,8 @@
        "text": "Public-domain translations can flatten dialect, metre, and wordplay. Formal claims need notes or comparison.",
        "sourceRefs": [
         {
-         "sourceId": "companion-alexander",
-         "locator": "Introduction"
+         "sourceId": "primary-hellenistic",
+         "locator": "Callimachus trans. Mair (1921); Theocritus trans. Edmonds (1912); Apollonius trans. Seaton (1912)"
         }
        ]
       }
@@ -4663,7 +4726,7 @@
     },
     {
      "id": "primary-hellenistic",
-     "title": "Callimachus, trans. A. W. Mair (1921); Theocritus, trans. J. M. Edmonds; Apollonius, Argonautica, trans. R. C. Seaton",
+     "title": "Callimachus, trans. A. W. Mair (1921); Theocritus, trans. J. M. Edmonds (1912); Apollonius, Argonautica, trans. R. C. Seaton",
      "author": "A. W. Mair; J. M. Edmonds; R. C. Seaton, trans.",
      "publisher": "Loeb Classical Library (public-domain editions)",
      "kind": "primary-text"
@@ -4677,7 +4740,7 @@
      "sourceRefs": [
       {
        "sourceId": "gutzwiller",
-       "locator": "Introduction"
+       "locator": "introduction, on Hellenistic genres and against decline narratives"
       }
      ]
     },
@@ -4721,7 +4784,7 @@
      "sourceRefs": [
       {
        "sourceId": "bing",
-       "locator": "Introduction"
+       "locator": "introduction, on the well-read, book-centred audience"
       }
      ]
     },
@@ -4732,7 +4795,7 @@
      "sourceRefs": [
       {
        "sourceId": "gutzwiller",
-       "locator": "Introduction"
+       "locator": "introduction, on Hellenistic genres and against decline narratives"
       }
      ]
     }
@@ -4752,7 +4815,7 @@
      "sourceRefs": [
       {
        "sourceId": "companion-alexander",
-       "locator": "Introduction"
+       "locator": "editor's introduction and chapters on Ptolemaic Alexandria, the Library, and Hellenistic courts"
       }
      ]
     },
@@ -4824,7 +4887,7 @@
      "sourceRefs": [
       {
        "sourceId": "bing",
-       "locator": "Introduction"
+       "locator": "introduction, on the well-read, book-centred audience"
       }
      ]
     },
@@ -4891,7 +4954,7 @@
     "modelAnswer": {
      "claim": "Callimachus’ Aetia prologue imagines a library reader who enjoys recognition and judges craft against predecessors.",
      "evidence": "Apollo advising a slender Muse, the rejection of the long road of imitation, and polemic against rival poets require readers who know Homeric epic and earlier elegy; missing those echoes changes, but does not erase, surface pleasure.",
-     "counter": "Performance and occasion still matter, so bookishness should not erase voice, music, and court setting."
+     "counter": "Bing's bookish reader still heard a voice: performance and occasion still matter, so bookishness should not erase voice, music, and court setting."
     },
     "sourceRefs": [
      {
@@ -4915,7 +4978,7 @@
    "entry": {
     "invitation": "Aeneas escapes burning Troy to found Rome, leaving love, home, and finally mercy behind.",
     "whyItMatters": "Virgil wrote under Augustus, turning Homeric epic into Rome's origin story. The poem celebrates destiny and keeps showing its human price.",
-    "shortAnswer": "The Aeneid follows Aeneas from Troy's fall to Italy, where his descendants will found Rome. Books 1-6 recall the Odyssey: storm, Carthage, Queen Dido's love and suicide when Aeneas leaves, and a descent to the underworld where Anchises shows Rome's future. Books 7-12 recall the Iliad: war in Italy against Turnus, ending when Aeneas kills the suppliant Turnus in anger over Pallas' belt. Aeneas' virtue is pietas, duty to gods, family, and mission, often against desire. Virgil rewrites Homer scene by scene, so Roman identity is made from Greek forms. Richard Thomas and other critics debate whether the poem endorses Augustan empire, mourns its costs, or does both in a way readers cannot finally separate. That doubleness is the poem's power and its problem.",
+    "shortAnswer": "The Aeneid follows Aeneas from Troy's fall to Italy, where his descendants will found Rome. Books 1-6 recall the Odyssey: storm, Carthage, Queen Dido's love and suicide when Aeneas leaves, and a descent to the underworld where Anchises shows Rome's future. Books 7-12 recall the Iliad: war in Italy against Turnus, ending when Aeneas kills the suppliant Turnus in anger over Pallas' belt. Aeneas' virtue is pietas, duty to gods, family, and mission, often against desire. Virgil rewrites Homer scene by scene, so Roman identity is made from Greek forms. Richard Thomas and Adam Parry debate whether the poem endorses Augustan empire, mourns its costs, or does both in a way readers cannot finally separate. That doubleness is the poem's power and its problem.",
     "canSay": [
      "Pietas is duty to gods, family, and mission, not private piety alone.",
      "The first half reworks Odyssey patterns, the second Iliad patterns.",
@@ -4929,14 +4992,14 @@
    },
    "primary": {
     "work": "Aeneid, Books 1, 2, 4, 6, 8, 9-10, 12 (core excerpts)",
-    "edition": "John Dryden translation (1697, public domain); Robert Fagles and Shadi Bartsch for brief comparison",
+    "edition": "John Dryden translation (1697, public domain); Shadi Bartsch for brief comparison",
     "translator": "John Dryden",
     "rights": "public-domain",
     "excerpt": {
-     "text": "Arms, and the man I sing, who, forc'd by fate, and haughty Juno's unrelenting hate, expell'd and exil'd, left the Trojan shore.",
+     "text": "Arms, and the man I sing, who, forc'd by fate, And haughty Juno's unrelenting hate, Expell'd and exil'd, left the Trojan shore.",
      "attribution": "Aeneid, Book 1, translated by John Dryden (1697, public domain)"
     },
-    "readingNote": "Read Dryden excerpt-first in Books 1, 2, 4, 6, 8 (shield), 9-10 (Nisus and Euryalus; Lausus), and 12, tracking Homeric parallels. Compare a brief Fagles or Bartsch passage (in copyright, brief quotation only) for modern diction. The full Aeneid is optional."
+    "readingNote": "Read Dryden excerpt-first in Books 1, 2, 4, 6, 8 (shield), 9-10 (Nisus and Euryalus; Lausus), and 12, tracking Homeric parallels. Compare a brief Bartsch passage (in copyright, brief quotation only) for modern diction. The full Aeneid is optional."
    },
    "sections": [
     {
@@ -4948,7 +5011,7 @@
        "sourceRefs": [
         {
          "sourceId": "companion-virgil",
-         "locator": "Introduction"
+         "locator": "editor's introduction, on Virgil, Augustus, and the poem's unfinished state"
         }
        ]
       },
@@ -4966,7 +5029,7 @@
        "sourceRefs": [
         {
          "sourceId": "hardie",
-         "locator": "Introduction"
+         "locator": "introduction, on Virgil's epic successors, imitation, and resistance"
         }
        ]
       }
@@ -5047,20 +5110,20 @@
        "sourceRefs": [
         {
          "sourceId": "thomas",
-         "locator": "Introduction"
+         "locator": "introduction, on Virgil and Augustan reception"
         }
        ]
       },
       {
-       "text": "Adam Parry's two-voices reading hears public celebration and private sorrow together; other critics, Richard Thomas among them, warn against making every triumph secretly subversive.",
+       "text": "Adam Parry's two-voices reading hears public celebration and private sorrow together; Richard Thomas warns against making every triumph secretly subversive.",
        "sourceRefs": [
         {
          "sourceId": "parry-two-voices",
-         "locator": "Opening and concluding sections"
+         "locator": "the article's argument for public celebration and private sorrow"
         },
         {
          "sourceId": "thomas",
-         "locator": "Introduction"
+         "locator": "introduction, on Virgil and Augustan reception"
         }
        ]
       },
@@ -5069,7 +5132,7 @@
        "sourceRefs": [
         {
          "sourceId": "hardie",
-         "locator": "Introduction"
+         "locator": "introduction, on Virgil's epic successors, imitation, and resistance"
         }
        ]
       }
@@ -5084,7 +5147,7 @@
        "sourceRefs": [
         {
          "sourceId": "companion-virgil",
-         "locator": "Introduction"
+         "locator": "editor's introduction, on Virgil, Augustus, and the poem's unfinished state"
         }
        ]
       },
@@ -5230,7 +5293,7 @@
      "sourceRefs": [
       {
        "sourceId": "thomas",
-       "locator": "Introduction"
+       "locator": "introduction, on Virgil and Augustan reception"
       }
      ]
     }
@@ -5322,7 +5385,7 @@
      "sourceRefs": [
       {
        "sourceId": "thomas",
-       "locator": "Introduction"
+       "locator": "introduction, on Virgil and Augustan reception"
       }
      ]
     },
@@ -5389,7 +5452,7 @@
     "modelAnswer": {
      "claim": "The poem refuses separation: destiny advances through a loss, Turnus’ death in Book 12, that the narration makes readers grieve.",
      "evidence": "Turnus' supplication receives full pathos and mercy is possible until Aeneas sees Pallas' belt, while Aeneas' mission remains narratively necessary.",
-     "counter": "Augustan celebration is real in prophecy and shield, so mourning alone does not explain the poem."
+     "counter": "Parry's two voices and Thomas's Augustan ambiguity both block a single-note reading: Augustan celebration is real in prophecy and shield, so mourning alone does not explain the poem."
     },
     "sourceRefs": [
      {
@@ -5443,7 +5506,7 @@
        "sourceRefs": [
         {
          "sourceId": "companion-ovid",
-         "locator": "Introduction"
+         "locator": "editor's introduction and chapters on Ovid's Augustan context and later reception"
         }
        ]
       },
@@ -5452,7 +5515,7 @@
        "sourceRefs": [
         {
          "sourceId": "companion-ovid",
-         "locator": "Introduction"
+         "locator": "editor's introduction and chapters on Ovid's Augustan context and later reception"
         }
        ]
       },
@@ -5461,7 +5524,7 @@
        "sourceRefs": [
         {
          "sourceId": "companion-ovid",
-         "locator": "Introduction"
+         "locator": "editor's introduction and chapters on Ovid's Augustan context and later reception"
         }
        ]
       }
@@ -5509,7 +5572,7 @@
        "sourceRefs": [
         {
          "sourceId": "wheeler",
-         "locator": "Introduction"
+         "locator": "introduction, on narrative transitions, focalisation, and embedded tellers"
         }
        ]
       },
@@ -5542,7 +5605,7 @@
        "sourceRefs": [
         {
          "sourceId": "wheeler",
-         "locator": "Introduction"
+         "locator": "introduction, on narrative transitions, focalisation, and embedded tellers"
         }
        ]
       },
@@ -5551,16 +5614,16 @@
        "sourceRefs": [
         {
          "sourceId": "barchiesi",
-         "locator": "Introduction"
+         "locator": "introduction, on voice, authority, and narrative in the Metamorphoses"
         }
        ]
       },
       {
-       "text": "Charles Martindale and other reception critics trace Ovid through medieval moralisation, Renaissance art, and Shakespeare, where episodes gain new meanings detached from context.",
+       "text": "The Companion's reception chapters trace Ovid through medieval moralisation, Renaissance art, and Shakespeare, where episodes gain new meanings detached from context.",
        "sourceRefs": [
         {
          "sourceId": "companion-ovid",
-         "locator": "Introduction"
+         "locator": "editor's introduction and chapters on Ovid's Augustan context and later reception"
         }
        ]
       }
@@ -5575,7 +5638,7 @@
        "sourceRefs": [
         {
          "sourceId": "companion-ovid",
-         "locator": "Introduction"
+         "locator": "editor's introduction and chapters on Ovid's Augustan context and later reception"
         }
        ]
       },
@@ -5583,8 +5646,12 @@
        "text": "Golding's Tudor English is reception, not transparent Ovid. Metre and diction choices change tone and theology.",
        "sourceRefs": [
         {
+         "sourceId": "primary-metamorphoses",
+         "locator": "Book 1 in Golding (1567) and in Brookes More (1922), compared"
+        },
+        {
          "sourceId": "humphries-metamorphoses",
-         "locator": "Introduction"
+         "locator": "Humphries translation (1955), for modern comparison"
         }
        ]
       }
@@ -5623,7 +5690,7 @@
      "id": "wheeler",
      "title": "Narrative Dynamics in Ovid's Metamorphoses",
      "author": "Stephen M. Wheeler",
-     "publisher": "Narr",
+     "publisher": "Gunter Narr Verlag",
      "kind": "academic-book"
     },
     {
@@ -5707,7 +5774,7 @@
      "sourceRefs": [
       {
        "sourceId": "wheeler",
-       "locator": "Introduction"
+       "locator": "introduction, on narrative transitions, focalisation, and embedded tellers"
       }
      ]
     },
@@ -5718,7 +5785,7 @@
      "sourceRefs": [
       {
        "sourceId": "companion-ovid",
-       "locator": "Introduction"
+       "locator": "editor's introduction and chapters on Ovid's Augustan context and later reception"
       }
      ]
     }
@@ -5792,7 +5859,7 @@
      "sourceRefs": [
       {
        "sourceId": "wheeler",
-       "locator": "Introduction"
+       "locator": "introduction, on narrative transitions, focalisation, and embedded tellers"
       }
      ]
     },
@@ -5810,7 +5877,7 @@
      "sourceRefs": [
       {
        "sourceId": "barchiesi",
-       "locator": "Introduction"
+       "locator": "introduction, on voice, authority, and narrative in the Metamorphoses"
       }
      ]
     },
@@ -5828,7 +5895,7 @@
      "sourceRefs": [
       {
        "sourceId": "companion-ovid",
-       "locator": "Introduction"
+       "locator": "editor's introduction and chapters on Ovid's Augustan context and later reception"
       }
      ]
     }
@@ -5877,7 +5944,7 @@
     "modelAnswer": {
      "claim": "Both changes end speech while preserving a sign: laurel and spider remain readable after voice is lost.",
      "evidence": "Apollo claims the laurel and speaks for it; Minerva destroys Arachne's tapestry before transformation.",
-     "counter": "Pygmalion's statue comes alive and responds to his touch, so transformation can also grant rather than remove personhood."
+     "counter": "Barchiesi's voice-and-authority reading sharpens the limit: Pygmalion's statue comes alive and responds to his touch, so transformation can also grant rather than remove personhood."
     },
     "sourceRefs": [
      {
@@ -5914,7 +5981,7 @@
    },
    "primary": {
     "work": "Horace, Satires; Juvenal, Satires 1, 3, 10; Martial, Epigrams (selection)",
-    "edition": "Horace trans. Christopher Smart; Juvenal trans. G. G. Ramsay (Loeb, 1918); Martial trans. Walter C. A. Ker (Loeb, 1919-20) — all public domain and dated, with obscenity softened",
+    "edition": "Horace trans. Christopher Smart (1767); Juvenal trans. G. G. Ramsay (Loeb, 1918); Martial trans. Walter C. A. Ker (Loeb, 1919-20) — all public domain and dated, with obscenity softened",
     "translator": "Christopher Smart; G. G. Ramsay; Walter C. A. Ker",
     "rights": "public-domain",
     "excerpt": null,
@@ -5930,7 +5997,7 @@
        "sourceRefs": [
         {
          "sourceId": "companion-satire",
-         "locator": "Introduction"
+         "locator": "editor's introduction and chapters on satire, patronage, and Martial"
         }
        ]
       },
@@ -5939,7 +6006,7 @@
        "sourceRefs": [
         {
          "sourceId": "companion-satire",
-         "locator": "Introduction"
+         "locator": "editor's introduction and chapters on satire, patronage, and Martial"
         }
        ]
       },
@@ -5948,7 +6015,7 @@
        "sourceRefs": [
         {
          "sourceId": "companion-satire",
-         "locator": "Introduction"
+         "locator": "editor's introduction and chapters on satire, patronage, and Martial"
         }
        ]
       }
@@ -6014,7 +6081,7 @@
        "sourceRefs": [
         {
          "sourceId": "braund",
-         "locator": "Introduction"
+         "locator": "introduction, on persona, target, and rhetoric in Roman verse satire"
         }
        ]
       }
@@ -6029,7 +6096,7 @@
        "sourceRefs": [
         {
          "sourceId": "freudenberg",
-         "locator": "Introduction"
+         "locator": "introduction, on Horace's Satires, walking, talk, and patronage"
         }
        ]
       },
@@ -6038,16 +6105,16 @@
        "sourceRefs": [
         {
          "sourceId": "braund",
-         "locator": "Introduction"
+         "locator": "introduction, on persona, target, and rhetoric in Roman verse satire"
         }
        ]
       },
       {
-       "text": "J. P. Sullivan and later critics debate Martial's obscenity and flattery: survival strategy, aesthetic play, and complicity with the patronage system he mocks.",
+       "text": "Kirk Freudenberg's Companion frames Martial's obscenity and flattery as survival strategy, aesthetic play, and complicity with the patronage system he mocks, rather than settling for one motive.",
        "sourceRefs": [
         {
          "sourceId": "companion-satire",
-         "locator": "Introduction"
+         "locator": "editor's introduction and chapters on satire, patronage, and Martial"
         }
        ]
       }
@@ -6062,7 +6129,7 @@
        "sourceRefs": [
         {
          "sourceId": "companion-satire",
-         "locator": "Introduction"
+         "locator": "editor's introduction and chapters on satire, patronage, and Martial"
         }
        ]
       },
@@ -6071,7 +6138,7 @@
        "sourceRefs": [
         {
          "sourceId": "companion-satire",
-         "locator": "Introduction"
+         "locator": "editor's introduction and chapters on satire, patronage, and Martial"
         }
        ]
       }
@@ -6139,7 +6206,7 @@
      "sourceRefs": [
       {
        "sourceId": "braund",
-       "locator": "Introduction"
+       "locator": "introduction, on persona, target, and rhetoric in Roman verse satire"
       }
      ]
     },
@@ -6183,7 +6250,7 @@
      "sourceRefs": [
       {
        "sourceId": "braund",
-       "locator": "Introduction"
+       "locator": "introduction, on persona, target, and rhetoric in Roman verse satire"
       }
      ]
     },
@@ -6194,7 +6261,7 @@
      "sourceRefs": [
       {
        "sourceId": "companion-satire",
-       "locator": "Introduction"
+       "locator": "editor's introduction and chapters on satire, patronage, and Martial"
       }
      ]
     }
@@ -6214,7 +6281,7 @@
      "sourceRefs": [
       {
        "sourceId": "braund",
-       "locator": "Introduction"
+       "locator": "introduction, on persona, target, and rhetoric in Roman verse satire"
       }
      ]
     },
@@ -6276,9 +6343,9 @@
      "id": "AW13-Q5",
      "question": "Braund warns against reading satire as:",
      "options": [
-      "Audience-dependent humour and rhetorical display",
-      "Rhetorical performance",
-      "Persona-driven critique",
+      "A census of Roman occupations",
+      "A law code in verse form",
+      "A diary of the poet's household accounts",
       "Straight social reportage"
      ],
      "correct": 3,
@@ -6286,7 +6353,7 @@
      "sourceRefs": [
       {
        "sourceId": "braund",
-       "locator": "Introduction"
+       "locator": "introduction, on persona, target, and rhetoric in Roman verse satire"
       }
      ]
     },
@@ -6304,7 +6371,7 @@
      "sourceRefs": [
       {
        "sourceId": "companion-satire",
-       "locator": "Introduction"
+       "locator": "editor's introduction and chapters on satire, patronage, and Martial"
       }
      ]
     }
@@ -6353,7 +6420,7 @@
     "modelAnswer": {
      "claim": "In Horace, Satires 1.9 the joke works only if readers share the norm that social climbing is vulgar and recognise the bore as a type, which makes audience complicity part of satire.",
      "evidence": "The persona presents himself as trapped and helpless rather than superior, the bore performs ambition in every speech, and the unstated standard is the ease of Horace’s circle, which the audience must supply.",
-     "counter": "Some readers may side with the outsider bore, turning the satire into evidence of patronage exclusiveness rather than shared judgment."
+     "counter": "Braund's persona warning cuts both ways: some readers may side with the outsider bore, turning the satire into evidence of patronage exclusiveness rather than shared judgment."
     },
     "sourceRefs": [
      {
@@ -6407,7 +6474,7 @@
        "sourceRefs": [
         {
          "sourceId": "hagg",
-         "locator": "Introduction"
+         "locator": "introduction, on the ancient novel's conventions, readership, and survival"
         }
        ]
       },
@@ -6416,7 +6483,7 @@
        "sourceRefs": [
         {
          "sourceId": "whitmarsh",
-         "locator": "Introduction"
+         "locator": "introduction, on identity, travel, and narrative in the Greek novel"
         }
        ]
       },
@@ -6425,7 +6492,7 @@
        "sourceRefs": [
         {
          "sourceId": "brown",
-         "locator": "Introduction"
+         "locator": "chapters on late antiquity as transformation of the Roman world"
         }
        ]
       }
@@ -6482,7 +6549,7 @@
        "sourceRefs": [
         {
          "sourceId": "whitmarsh",
-         "locator": "Introduction"
+         "locator": "introduction, on identity, travel, and narrative in the Greek novel"
         }
        ]
       },
@@ -6506,7 +6573,7 @@
        "sourceRefs": [
         {
          "sourceId": "hagg",
-         "locator": "Introduction"
+         "locator": "introduction, on the ancient novel's conventions, readership, and survival"
         }
        ]
       },
@@ -6515,7 +6582,7 @@
        "sourceRefs": [
         {
          "sourceId": "whitmarsh",
-         "locator": "Introduction"
+         "locator": "introduction, on identity, travel, and narrative in the Greek novel"
         }
        ]
       },
@@ -6524,7 +6591,7 @@
        "sourceRefs": [
         {
          "sourceId": "brown",
-         "locator": "Introduction"
+         "locator": "chapters on late antiquity as transformation of the Roman world"
         }
        ]
       }
@@ -6539,7 +6606,7 @@
        "sourceRefs": [
         {
          "sourceId": "hagg",
-         "locator": "Introduction"
+         "locator": "introduction, on the ancient novel's conventions, readership, and survival"
         }
        ]
       },
@@ -6547,8 +6614,8 @@
        "text": "Archaic public-domain translations can distort obscenity, religion, and tone. Compare notes or modern versions for key scenes.",
        "sourceRefs": [
         {
-         "sourceId": "whitmarsh",
-         "locator": "Introduction"
+         "sourceId": "primary-novel",
+         "locator": "Longus trans. Thornley (1657); Apuleius trans. Adlington (1566); Augustine trans. Pusey"
         }
        ]
       }
@@ -6616,7 +6683,7 @@
      "sourceRefs": [
       {
        "sourceId": "hagg",
-       "locator": "Introduction"
+       "locator": "introduction, on the ancient novel's conventions, readership, and survival"
       }
      ]
     },
@@ -6671,7 +6738,7 @@
      "sourceRefs": [
       {
        "sourceId": "brown",
-       "locator": "Introduction"
+       "locator": "chapters on late antiquity as transformation of the Roman world"
       }
      ]
     }
@@ -6763,7 +6830,7 @@
      "sourceRefs": [
       {
        "sourceId": "whitmarsh",
-       "locator": "Introduction"
+       "locator": "introduction, on identity, travel, and narrative in the Greek novel"
       }
      ]
     },
@@ -6781,7 +6848,7 @@
      "sourceRefs": [
       {
        "sourceId": "brown",
-       "locator": "Introduction"
+       "locator": "chapters on late antiquity as transformation of the Roman world"
       }
      ]
     }
@@ -6830,7 +6897,7 @@
     "modelAnswer": {
      "claim": "Longus restores lovers and family identity, while Apuleius restores a self reordered by divine rescue.",
      "evidence": "Recognition tokens and marriage close Daphnis and Chloe; Isis initiation after Lucius’ ass transformation closes The Golden Ass, so reunion is social in one and religious in the other.",
-     "counter": "Comic and erotic elements persist in Apuleius, so conversion does not erase earlier fiction's pleasures."
+     "counter": "Whitmarsh on identity and Brown on transformation both resist a simple before-and-after: comic and erotic elements persist in Apuleius, so conversion does not erase earlier fiction's pleasures."
     },
     "sourceRefs": [
      {
