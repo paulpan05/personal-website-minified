@@ -1424,7 +1424,7 @@
      "question": "Biersteker reads Kiswahili poetry chiefly as a field of what?",
      "options": [
       "Purely private lyric expression and feeling",
-      "Language, power, authority",
+      "Language as a field of power and authority",
       "Missionary language instruction",
       "Translation from European models"
      ],
@@ -1530,11 +1530,11 @@
    "hours": 7,
    "accelerated": false,
    "entry": {
-    "invitation": "Cheap pamphlets sold in Onitsha market taught a new reading public to buy stories about love, money, and city life.",
+    "invitation": "Cheap pamphlets sold in Onitsha market taught a new reading public to buy plays and stories about love, money, and city life.",
     "whyItMatters": "Print in Africa was not only a colonial import. African editors, pamphleteers, and readers built genres and publics that the later canonical novel inherited.",
-    "shortAnswer": "Olaudah Equiano published The Interesting Narrative in London in 1789, an autobiography by an African author addressing British readers during the campaign against the slave trade. In the nineteenth and early twentieth centuries, missionary presses printed scriptures, school readers, and newspapers in African languages, often standardising spelling as they did so. African-owned newspapers in places such as Lagos and the Gold Coast created editors, correspondents, and letter-writing readers. Thomas Mofolo's Chaka, written in Sesotho and published in 1925 by a mission press, retold the Zulu king's rise as a tragic novel. After the Second World War, Onitsha market pamphlets in Nigeria sold cheap stories and advice booklets, such as Ogali A. Ogali's Veronica My Daughter in 1956, to new urban readers. Together these forms made authors, audiences, and genres before the internationally famous African novel appeared.",
+    "shortAnswer": "Olaudah Equiano published The Interesting Narrative in London in 1789, an autobiography presenting its author as African-born and addressing British readers during the campaign against the slave trade; Equiano's birthplace is debated by scholars, as the limits section notes. In the nineteenth and early twentieth centuries, missionary presses printed scriptures, school readers, and newspapers in African languages, often standardising spelling as they did so. African-owned newspapers in places such as Lagos and the Gold Coast created editors, correspondents, and letter-writing readers. Thomas Mofolo's Chaka, written in Sesotho and published in 1925 by a mission press, retold the Zulu king's rise as a tragic novel. After the Second World War, Onitsha market pamphlets in Nigeria sold cheap plays, stories and advice booklets to new urban readers, among them Ogali A. Ogali's play Veronica My Daughter in 1956. Together these forms made authors, audiences, and genres before the internationally famous African novel appeared.",
     "canSay": [
-     "Equiano's 1789 narrative is early African-authored print in English.",
+     "Equiano's 1789 narrative presents an African birth, though his birthplace is debated.",
      "Mission presses, newspapers, and pamphlets each created distinct publics.",
      "Onitsha pamphlets are popular literature, not failed novels."
     ],
@@ -1542,15 +1542,15 @@
      "Do not treat print as a gift that arrived complete from Europe.",
      "Do not judge pamphlets only by later novel standards."
     ],
-    "sixtySeconds": "Equiano published in 1789; mission presses and African newspapers built reading publics in African and European languages; Mofolo wrote a Sesotho novel of Chaka. Onitsha pamphleteers then sold cheap stories to urban readers. The famous African novel inherited these publics and genres."
+    "sixtySeconds": "Equiano published in 1789; mission presses and African newspapers built reading publics in African and European languages; Mofolo wrote a Sesotho novel of Chaka. Onitsha pamphleteers then sold cheap plays and stories to urban readers. The famous African novel inherited these publics and genres."
    },
    "primary": {
-    "work": "Olaudah Equiano, The Interesting Narrative (1789), excerpts; Ogali A. Ogali, Veronica My Daughter (1956), discussed by Obiechina, with an Ogali pamphlet excerpt in his anthology; Thomas Mofolo, Chaka (1925), excerpt",
-    "edition": "1789 London edition (open reprints); Onitsha Market Literature, ed. Emmanuel Obiechina (Heinemann, 1972), pamphlet excerpt; Heinemann edition of Kunene translation",
+    "work": "Olaudah Equiano, The Interesting Narrative (1789), excerpts; Ogali A. Ogali, 'Veronica Makes Up Her Own Mind' (pp. 44-53), excerpted from his play Veronica My Daughter (1956), in Onitsha Market Literature, ed. Emmanuel N. Obiechina (1972); Thomas Mofolo, Chaka (1925), excerpt",
+    "edition": "1789 London edition (open reprints); Onitsha Market Literature, ed. Emmanuel N. Obiechina (Heinemann, 1972), 'Veronica Makes Up Her Own Mind', pp. 44-53; Heinemann edition of Kunene translation",
     "translator": "Daniel P. Kunene (Mofolo); Equiano and Ogali wrote in English",
     "rights": "in-copyright-brief-quote",
     "excerpt": null,
-    "readingNote": "Read the Equiano excerpt first (openly available in library and online editions; the 1789 text is public domain), then the Ogali pamphlet excerpt in Obiechina's Onitsha Market Literature anthology and the Mofolo excerpt in Kunene's translation. The pamphlet and Kunene translation are in copyright: quote briefly."
+    "readingNote": "Read the Equiano excerpt first (openly available in library and online editions; the 1789 text is public domain), then Ogali's 'Veronica Makes Up Her Own Mind' (pp. 44-53 of Obiechina's 1972 anthology Onitsha Market Literature), an excerpt from Veronica My Daughter, a play issued as a pamphlet, not a story or novel, and the Mofolo excerpt in Kunene's translation. The pamphlet play and Kunene translation are in copyright: quote briefly."
    },
    "sections": [
     {
@@ -1558,7 +1558,7 @@
      "title": "Context and stakes",
      "bullets": [
       {
-       "text": "Equiano's 1789 narrative entered British abolition debate, presenting an African author's life and judgement to metropolitan readers.",
+       "text": "Equiano's 1789 narrative entered British abolition debate, presenting its author as an African-born witness whose life and judgement addressed metropolitan readers; that origin is now debated.",
        "sourceRefs": [
         {
          "sourceId": "equiano-narrative",
@@ -1600,7 +1600,7 @@
        ]
       },
       {
-       "text": "Veronica My Daughter turns courtship, money, and parental authority into melodrama with direct moral address to young readers.",
+       "text": "Ogali's play Veronica My Daughter turns courtship, money, and parental authority into staged melodrama, its dialogue carrying direct moral address to young readers.",
        "sourceRefs": [
         {
          "sourceId": "obiechina-popular-literature",
@@ -1624,7 +1624,7 @@
      "title": "Form and structure",
      "bullets": [
       {
-       "text": "Pamphlets are short, cheap, and episodic, built for market sale and shared reading rather than library shelving.",
+       "text": "Pamphlet plays, stories and advice booklets are short, cheap, and episodic, built for market sale and shared reading rather than library shelving.",
        "sourceRefs": [
         {
          "sourceId": "obiechina-popular-literature",
@@ -1675,11 +1675,11 @@
        ]
       },
       {
-       "text": "Karin Barber's edited work on African print cultures stresses hidden histories: letters, newspapers, and pamphlets outside elite canons.",
+       "text": "Karin Barber's edited volume on everyday literacy stresses hidden innovators: letter-writers, diarists, newspaper readers and pamphleteers outside elite canons.",
        "sourceRefs": [
         {
          "sourceId": "barber-hidden-histories",
-         "locator": "introduction, 'Hidden histories of African print cultures'"
+         "locator": "introduction, 'Hidden Innovators in Africa'"
         }
        ]
       }
@@ -1726,7 +1726,7 @@
     "items": [
      {
       "label": "1789 Equiano",
-      "detail": "African-authored narrative in London print"
+      "detail": "Narrative presenting an African birth, in London print"
      },
      {
       "label": "Mission presses",
@@ -1742,16 +1742,16 @@
      },
      {
       "label": "Onitsha pamphlets",
-      "detail": "Cheap market stories for urban readers"
+      "detail": "Cheap market plays and stories for urban readers"
      }
     ]
    },
    "sources": [
     {
      "id": "obiechina-popular-literature",
-     "title": "An African Popular Literature: A Study of Onitsha Market Pamphlets",
+     "title": "An African Popular Literature: A Study of Onitsha Market Pamphlets; Onitsha Market Literature (anthology, ed. Obiechina, 1972)",
      "author": "Emmanuel N. Obiechina",
-     "publisher": "Cambridge University Press",
+     "publisher": "Cambridge University Press; Heinemann",
      "kind": "academic-book"
     },
     {
@@ -1816,7 +1816,7 @@
     {
      "id": "AF4-C3",
      "front": "Who wrote Veronica My Daughter, and when?",
-     "back": "Ogali A. Ogali, 1956, an Onitsha market pamphlet.",
+     "back": "Ogali A. Ogali, 1956: a play issued as an Onitsha market pamphlet.",
      "sourceRefs": [
       {
        "sourceId": "obiechina-popular-literature",
@@ -1883,7 +1883,7 @@
      "options": [
       "European missionaries returning home",
       "European colonial administrators",
-      "School leavers, urban readers",
+      "School leavers and other new urban readers",
       "University lecturers and academic librarians abroad"
      ],
      "correct": 2,
@@ -1935,7 +1935,7 @@
      "id": "AF4-Q5",
      "question": "Newell's Ghana study emphasises which literary institutions?",
      "options": [
-      "Newspapers, reading clubs, local publishing",
+      "Newspapers and reading clubs with local publishing",
       "Colonial school curricula and set textbooks",
       "London publishing houses and their agents",
       "Oral performance traditions in rural areas"
@@ -1951,7 +1951,7 @@
     },
     {
      "id": "AF4-Q6",
-     "question": "Obiechina reads pamphlet melodrama as evidence of what?",
+     "question": "Obiechina reads pamphlet-play melodrama as evidence of what?",
      "options": [
       "Decline of African storytelling",
       "Missionary doctrinal instruction",
@@ -1970,13 +1970,13 @@
    ],
    "practice": {
     "id": "AF4-P1",
-    "title": "Pamphlet or novel?",
-    "prompt": "Take the Ogali pamphlet excerpt in Obiechina's anthology, read beside his account of Veronica My Daughter. Argue how its length, address to readers, and moralising suit market sale, and why judging it as a failed novel misses its genre.",
+    "title": "Pamphlet play or novel?",
+    "prompt": "Take Ogali's 'Veronica Makes Up Her Own Mind' (pp. 44-53 of Obiechina's 1972 anthology Onitsha Market Literature), excerpted from Veronica My Daughter, a play in pamphlet form, read beside Obiechina's account of Onitsha pamphlets in An African Popular Literature. Argue how dialogue, entrances and staged confrontation, length, address to readers, and moralising suit market sale, and why judging such a pamphlet play as a failed novel misses its genre.",
     "answerSections": [
      {
       "id": "claim",
       "label": "Claim",
-      "placeholder": "State the pamphlet's genre logic."
+      "placeholder": "State the pamphlet play's genre logic."
      },
      {
       "id": "evidence",
@@ -2010,14 +2010,14 @@
      }
     ],
     "modelAnswer": {
-     "claim": "The Ogali pamphlet is built for quick sale and shared reading, so its direct moral address is a feature, not clumsiness.",
-     "evidence": "Short episodes, clear stakes in courtship and money, and advice addressed to young readers suit the school-leaver and urban market buyers Obiechina describes.",
+     "claim": "The Ogali pamphlet play is built for quick sale and shared reading, so its dialogue and direct moral address are features of the form, not clumsiness.",
+     "evidence": "The excerpt is built as theatre, not narration: named speakers and entrances stage Chief Jombo's confrontation with Paulina over Veronica's refusal to give up Michael, so courtship, parental authority and money are argued aloud in dialogue, including Jombo's Pidgin, rather than described by a narrator. Short, self-contained scenes with clear stakes and advice voiced between characters suit the school-leaver and urban market buyers Obiechina describes, and invite shared or performed reading; Veronica My Daughter works as a pamphlet play, not as a compressed novel.",
      "counter": "It still borrows courtship plotting from longer fiction, so genre boundaries stay porous."
     },
     "sourceRefs": [
      {
       "sourceId": "obiechina-popular-literature",
-      "locator": "the chapters on pamphlet themes: courtship, money and advice"
+      "locator": "'Veronica Makes Up Her Own Mind' (from Veronica My Daughter), pp. 44-53 in Onitsha Market Literature (1972); An African Popular Literature, the chapters on pamphlet themes: courtship, money and advice"
      }
     ]
    }
@@ -2940,7 +2940,7 @@
      "question": "The closing viewpoint shift goes to whom?",
      "options": [
       "Mr Brown, the missionary",
-      "The District Commissioner",
+      "The District Commissioner, who frames the closing viewpoint",
       "Obierika, Okonkwo's friend",
       "Nwoye, now a Christian convert"
      ],
@@ -2958,7 +2958,7 @@
      "question": "Achebe's 'An Image of Africa' charges Conrad with what?",
      "options": [
       "Praising Conrad's anti-imperialism without reservation",
-      "Racism: dehumanising Africans, as a thoroughgoing racist",
+      "Dehumanising Africans through thoroughgoing racism",
       "Objecting only to Conrad's prose style and length",
       "Copying the plot of Cary's Mister Johnson"
      ],
@@ -3964,7 +3964,7 @@
      "question": "Ngũgĩ's first acclaimed novels were written in which language?",
      "options": [
       "Portuguese, learned in exile in Mozambique",
-      "English, the colonial language",
+      "English, imposed through colonial schooling",
       "Swahili, the regional lingua franca",
       "Gikuyu, his mother tongue, learned at home in Limuru"
      ],
@@ -3999,10 +3999,10 @@
      "id": "AF8-Q3",
      "question": "Decolonising the Mind was published in which year?",
      "options": [
-      "1996, after his return to Kenya",
-      "1986, extending the farewell to all his writing",
-      "1977, with the Kamĩrĩĩthũ play",
-      "1967, with A Grain of Wheat"
+      "1996, after his return to Kenya from exile abroad",
+      "1986, his farewell to English as a literary medium",
+      "1977, the year of the Kamĩrĩĩthũ community play",
+      "1967, the year A Grain of Wheat was published"
      ],
      "correct": 1,
      "explanation": "The collection appeared in 1986; its preliminary 'A Statement' extends the 1977 creative-writing farewell to all his writing. He nevertheless went on publishing English essays after 1986, from Moving the Centre (1993) on.",
@@ -4586,7 +4586,7 @@
       "Colonial censorship of Mozambican poetry under the Estado Novo",
       "Publishing history of the Lisbon editions and their censors",
       "Classical Portuguese metre and rhyme in colonial school anthologies",
-      "Postcolonial criticism rethought from African systems"
+      "A rethinking of postcolonial reading from African systems of thought"
      ],
      "correct": 3,
      "explanation": "Her 2007 essays call for a reconversion of postcolonial criticism, not its importation unchanged.",
@@ -5058,10 +5058,10 @@
      "id": "AF10-Q3",
      "question": "Ndebele's essays argue against which literary habit?",
      "options": [
-      "Historical settings before 1948",
-      "Spectacular protest subjects and public events",
-      "Writing in African languages",
-      "Writing about township life at all"
+      "Historical settings from before apartheid began in 1948",
+      "Spectacular protest subjects over ordinary experience",
+      "Writing fiction in African languages for local readers",
+      "Writing about township life in any literary form"
      ],
      "correct": 1,
      "explanation": "He urges rediscovery of the ordinary.",
@@ -5543,7 +5543,7 @@
      "options": [
       "A colonial district report",
       "A praise poem for a husband",
-      "Letter from a widow",
+      "A long letter from a widow to her friend",
       "A courtroom testimony transcript"
      ],
      "correct": 2,
@@ -6148,7 +6148,7 @@
      "question": "Quayson's Oxford Street, Accra grounds reading in what?",
      "options": [
       "New York walking routes and memory",
-      "A specific Accra urban context",
+      "One named street, its commerce and neighbourhood life",
       "London publishing offices and prize lists",
       "Parisian salon culture and its journals"
      ],
