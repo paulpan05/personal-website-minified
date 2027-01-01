@@ -10,6 +10,7 @@ import {
   isMathHost,
   isLiteratureHost,
   isFaithTechHost,
+  isPhysicsHost,
   mainSiteForHost,
 } from '@/lib/study/hosts'
 
@@ -36,7 +37,8 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     isBiologyHost(host) ||
     isLiteratureHost(host) ||
     isArtHost(host) ||
-    isFaithTechHost(host)
+    isFaithTechHost(host) ||
+    isPhysicsHost(host)
   )
     return []
   const { domain } = mainSiteForHost(host)

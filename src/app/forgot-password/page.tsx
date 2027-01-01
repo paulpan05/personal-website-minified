@@ -25,7 +25,7 @@ export default async function Page() {
       title="Forgot password"
       intro={<p>We will email you a reset link.</p>}
       backHref="/"
-      backLabel={cooking ? 'Cooking' : surface === 'etch' ? 'Etch' : 'Study'}
+      backLabel={cooking ? 'Cooking' : surface === 'etch' ? 'Etch' : surface === 'apologetics' ? 'Apologetics' : surface === 'physics' ? 'Physics' : 'Study'}
       mergePrompt={!cooking}
     >
       <Suspense>

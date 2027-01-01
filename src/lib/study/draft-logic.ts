@@ -24,6 +24,10 @@ export type PracticeDraftKind =
   // (assessment section, not a StudySection).
   | 'apologetics-rubric'
   | 'history-rubric'
+  // Physics practice: rubric self-judging plus self-judged code
+  // exercises (assessment section, not a StudySection).
+  | 'physics-rubric'
+  | 'physics-code'
 
 export type DraftKind = PracticeDraftKind | 'unit-note' | 'lecture-progress'
 
@@ -35,6 +39,8 @@ export const DRAFT_KINDS: DraftKind[] = [
   ),
   'apologetics-rubric',
   'history-rubric',
+  'physics-rubric',
+  'physics-code',
   'unit-note',
   'lecture-progress',
 ]
@@ -46,12 +52,14 @@ export function isDraftKind(value: unknown): value is DraftKind {
 }
 
 export function rubricDraftKind(
-  section: StudySection | 'apologetics' | 'history' | 'literature',
+  section: StudySection | 'apologetics' | 'history' | 'literature' | 'physics',
 ): PracticeDraftKind {
   return `${section}-rubric` as PracticeDraftKind
 }
 
-export function codeDraftKind(section: StudySection): PracticeDraftKind {
+export function codeDraftKind(
+  section: StudySection | 'physics',
+): PracticeDraftKind {
   return `${section}-code`
 }
 
@@ -62,7 +70,10 @@ export function codeDraftKind(section: StudySection): PracticeDraftKind {
  */
 export function parsePracticeDraftKind(
   kind: string,
-): { section: StudySection | 'apologetics' | 'history'; practice: PracticeKind } | null {
+): {
+  section: StudySection | 'apologetics' | 'history' | 'physics'
+  practice: PracticeKind
+} | null {
   for (const practice of ['rubric', 'code'] as const) {
     const suffix = `-${practice}`
     if (kind.endsWith(suffix)) {
@@ -72,6 +83,9 @@ export function parsePracticeDraftKind(
         (section === 'apologetics' || section === 'history') &&
         practice === 'rubric'
       ) {
+        return { section, practice }
+      }
+      if (section === 'physics') {
         return { section, practice }
       }
     }

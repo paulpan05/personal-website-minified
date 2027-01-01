@@ -251,6 +251,7 @@ export function SignInForm({
     | 'art'
     | 'history'
     | 'faithtech'
+    | 'physics'
   /** Same-site path to land on after sign-in (validated server-side). */
   next?: string
 }) {
@@ -393,7 +394,9 @@ export function SignInForm({
                 ? 'No account needed to read literature — signing in only saves and syncs your progress.'
               : surface === 'art'
                 ? 'No account needed to study art — signing in only saves and syncs your progress.'
-                : 'No account needed to study — signing in only saves and syncs your progress.'}{' '}
+                : surface === 'physics'
+                  ? 'No account needed to study physics — progress saves in this browser signed out; signing in syncs it across devices and hosts.'
+                  : 'No account needed to study — signing in only saves and syncs your progress.'}{' '}
         <Link href="/privacy">Privacy Policy</Link>
       </p>
     </form>
@@ -420,6 +423,7 @@ export function SignUpForm({
     | 'art'
     | 'history'
     | 'faithtech'
+    | 'physics'
   next?: string
 }) {
   const [name, setName] = useState('')
@@ -463,8 +467,10 @@ export function SignUpForm({
               ? 'Keep browsing recipes signed out'
               : surface === 'etch'
                 ? 'Keep learning signed out'
-                : surface === 'apologetics' || surface === 'literature'
-                  ? 'Keep studying signed out'
+                : surface === 'physics'
+                  ? 'Keep studying physics signed out'
+                  : surface === 'apologetics' || surface === 'literature'
+                    ? 'Keep studying signed out'
                 : 'Keep studying signed out'}
           </Link>
         </p>
@@ -721,6 +727,7 @@ export function AccountPanel({
     | 'art'
     | 'history'
     | 'faithtech'
+    | 'physics'
 } = {}) {
   const router = useRouter()
   const [user, setUser] = useState<SessionUser | null | undefined>(undefined)
@@ -759,7 +766,9 @@ export function AccountPanel({
                   ? 'You are signed out. Geography units work without an account; progress is kept in this browser until you sign in.'
                 : surface === 'literature'
                   ? 'You are signed out. Literature modules work without an account; progress is kept in this browser until you sign in.'
-              : 'You are signed out. Studying works without an account; progress is kept in this browser until you sign in.'}
+                  : surface === 'physics'
+                    ? 'You are signed out. Physics units work without an account; progress is kept in this browser until you sign in.'
+                    : 'You are signed out. Studying works without an account; progress is kept in this browser until you sign in.'}
         </p>
         <p className="study-unit-meta">
           <Link href="/sign-in">Sign in</Link> ·{' '}

@@ -27,6 +27,7 @@ import {
   isMathHost,
   isLiteratureHost,
   isFaithTechHost,
+  isPhysicsHost,
   isStudyHost,
 } from '@/lib/study/hosts'
 
@@ -67,6 +68,7 @@ function surfaceSectionAllowed(
   if (isBiologyHost(host)) return section === 'biology'
   if (isLiteratureHost(host)) return section === 'literature'
   if (isFaithTechHost(host)) return section === 'faithtech'
+  if (isPhysicsHost(host)) return section === 'physics'
   if (isStudyHost(host)) {
     return (
       section !== 'big-ideas' &&
@@ -77,7 +79,8 @@ function surfaceSectionAllowed(
       section !== 'biology' &&
       section !== 'literature' &&
       section !== 'art' &&
-      section !== 'faithtech'
+      section !== 'faithtech' &&
+      section !== 'physics'
     )
   }
   if (isArtHost(host)) return section === 'art'
@@ -95,7 +98,8 @@ function rubricEnabled(section: AssessmentSection): boolean {
     ((section === 'apologetics' ||
       section === 'history' ||
       section === 'literature' ||
-      section === 'art') &&
+      section === 'art' ||
+      section === 'physics') &&
       sectionHasRubrics(section))
   )
 }

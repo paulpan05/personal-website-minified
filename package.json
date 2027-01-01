@@ -21,6 +21,7 @@
     "biology:registry": "node scripts/generate-biology-registry.mjs",
     "biology:gates": "node scripts/biology-gates.mjs",
     "faithtech:gates": "node scripts/faithtech-gates.mjs",
+    "physics:gates": "node scripts/physics-gates.mjs",
     "faithtech:content": "node scripts/generate-faithtech-content.mjs"
   },
   "dependencies": {

@@ -1,0 +1,3742 @@
+{
+ "sectionIndex": 6,
+ "units": [
+  {
+   "id": "pressure-hydrostatics-buoyancy-manometry",
+   "title": "Pressure, hydrostatics, buoyancy, manometry",
+   "entry": "Pressure is how hard a fluid pushes on each unit of area, and it explains why dams are thick at the base, why ears hurt when diving, and why ships float. This unit builds from force per area to the increase of pressure with depth, then to floating and sinking, and finally to simple instruments that measure pressure differences using liquid columns. The central skill is tracking absolute versus gauge pressure and choosing a reference level carefully before writing any equation.",
+   "study": [
+    {
+     "heading": "Pressure as force per area",
+     "body": "A fluid at rest cannot sustain a sideways shear force, so it pushes perpendicular to any surface it touches. Pressure is the normal force divided by area, measured in pascals, where one pascal is one newton per square metre. In a static fluid the pressure at a point is the same in all directions; otherwise a tiny fluid element would accelerate. This isotropy is why pressure is a scalar, not a vector, even though the force it produces has a direction set by the surface normal. Atmospheric pressure is the weight of the air column above unit area. Gauge pressure subtracts the local atmospheric value, which is convenient because most instruments and free surfaces are exposed to air, but gas laws and cavitation require absolute pressure.",
+     "equations": [
+      "p=\\frac{F_{\\perp}}{A}",
+      "p_{\\mathrm{gauge}}=p_{\\mathrm{abs}}-p_{\\mathrm{atm}}"
+     ]
+    },
+    {
+     "heading": "Hydrostatic variation with depth",
+     "body": "Consider a vertical column of fluid of cross-section A and height h, with density rho assumed constant. Equilibrium of the column requires the upward pressure force at its base to balance the downward pressure force at its top plus its weight. Cancelling A gives pressure increasing linearly with depth. The same result follows locally from balancing pressure gradient against gravity. Points at the same horizontal level in a connected static fluid of uniform density have equal pressure, a fact used constantly in manometers. If density varies, as in the atmosphere or a stratified ocean, the linear formula is replaced by an integral of rho g over depth, and compressibility can no longer be ignored over large height differences. A useful habit is to state the regime, estimate each term's magnitude, and verify that the neglected effects are genuinely small for the numbers actually being used in the problem.",
+     "equations": [
+      "p=p_0+\\rho g h",
+      "\\frac{dp}{dz}=-\\rho g"
+     ]
+    },
+    {
+     "heading": "Pascal principle and hydraulic force",
+     "body": "Because pressure in an enclosed static fluid is transmitted throughout, a small force on a small piston can support a large force on a large piston at the same pressure. This is the basis of hydraulic lifts and brakes. Energy is not created: the small piston moves through a proportionally larger distance, so work in equals work out in the ideal limit. Real systems lose energy to viscosity, seal friction, and hose expansion, and they must be bled of compressible air bubbles, which otherwise make the response spongy. The principle assumes quasi-static operation; rapid transients launch pressure waves whose speed is the speed of sound in the fluid, treated later in compressible flow. When applying these ideas, identify the control volume or material element first, write the balance explicitly, and only then insert numbers with consistent SI units throughout the calculation carefully.",
+     "equations": [
+      "\\frac{F_1}{A_1}=\\frac{F_2}{A_2}",
+      "F_1 d_1=F_2 d_2"
+     ]
+    },
+    {
+     "heading": "Buoyancy and floating equilibrium",
+     "body": "The pressure force on a submerged body is larger on its deeper parts than on its shallower parts, so the net force points upward. Integrating pressure over the closed surface shows the buoyant force equals the weight of displaced fluid, Archimedes' principle. A floating body displaces a weight of fluid equal to its own weight, which fixes the submerged fraction from the density ratio. Stability is a separate question: a floating body can satisfy force balance yet capsize if a small tilt moves the centre of buoyancy so that the resulting torque increases the tilt. Metacentric height quantifies this for ships. In accelerating containers or rotating fluids, effective gravity replaces g and free surfaces tilt or curve accordingly. Experimental checks should report geometry, fluid properties, temperature, and dimensionless groups, because results obtained in one regime cannot be transferred uncritically to another regime without that supporting information.",
+     "equations": [
+      "F_b=\\rho_f V_{\\mathrm{disp}} g",
+      "\\frac{V_{\\mathrm{sub}}}{V}=\\frac{\\rho_{\\mathrm{body}}}{\\rho_f}"
+     ]
+    },
+    {
+     "heading": "Manometers and pressure measurement",
+     "body": "A U-tube manometer converts a pressure difference into a height difference of a manometer liquid. Starting at one side, add rho g h when moving down a column and subtract when moving up, equating pressures at the lowest common level in the continuous manometer fluid. Choosing a dense immiscible liquid such as mercury keeps heights small for large differences; a light oil gives sensitivity for small differences. Inclined-tube manometers amplify displacement along the tube. Corrections include the density of the fluid above the manometer liquid, temperature dependence of density, and capillary rise in narrow tubes. Bourdon gauges, diaphragms, and piezoelectric sensors extend the range, but the hydrostatic column remains the calibration standard because it depends only on density, gravity, and length. The same equations also set the terms for computation: boundary conditions, resolution, and validation against a trusted limiting case matter as much as the solver or formula chosen for the task.",
+     "equations": [
+      "p_1-p_2=(\\rho_m-\\rho_f)g h"
+     ]
+    }
+   ],
+   "regime": "Valid for fluids at rest or moving as a rigid body, with density nearly constant over the depth considered. First corrections are compressibility and density stratification, capillary effects in narrow tubes, and dynamic pressure once the fluid flows. At very low pressure, cavitation and vapour pressure limit how far liquid pressure can fall.",
+   "workedExample": {
+    "prompt": "A tank open to air holds water (density 1000 kg/m^3) to depth 2.50 m. Find gauge and absolute pressure at the bottom, taking atmospheric pressure as 1.01e5 Pa and g = 9.81 m/s^2.",
+    "solution": "Gauge pressure = rho g h = 1000 x 9.81 x 2.50 = 2.45e4 Pa. Absolute pressure = 1.01e5 + 0.245e5 = 1.26e5 Pa (three significant figures).",
+    "answer": "Gauge 24.5 kPa; absolute 126 kPa."
+   },
+   "commonErrors": [
+    "Using gauge pressure in gas-law or cavitation calculations that require absolute pressure.",
+    "Assuming pressure depends on container shape or total volume rather than depth and density.",
+    "Equating pressures at the same height in disconnected or different-density fluids."
+   ],
+   "cards": [
+    {
+     "q": "Define pressure and its SI unit.",
+     "a": "Normal force per unit area; pascal, Pa = N/m^2.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up1",
+       "locator": "ch. 14"
+      },
+      {
+       "id": "kundu-fluid-mechanics",
+       "locator": "ch. 2"
+      }
+     ]
+    },
+    {
+     "q": "How does pressure vary with depth in a uniform static fluid?",
+     "a": "p = p0 + rho g h, increasing linearly with depth h.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up1",
+       "locator": "ch. 14"
+      },
+      {
+       "id": "kundu-fluid-mechanics",
+       "locator": "ch. 2"
+      }
+     ]
+    },
+    {
+     "q": "State Pascal's principle.",
+     "a": "Pressure applied to an enclosed static fluid is transmitted undiminished throughout.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up1",
+       "locator": "ch. 14"
+      },
+      {
+       "id": "kundu-fluid-mechanics",
+       "locator": "ch. 2"
+      }
+     ]
+    },
+    {
+     "q": "State Archimedes' principle.",
+     "a": "Buoyant force equals weight of displaced fluid, rho_f V_disp g upward.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up1",
+       "locator": "ch. 14"
+      },
+      {
+       "id": "kundu-fluid-mechanics",
+       "locator": "ch. 2"
+      }
+     ]
+    },
+    {
+     "q": "What submerged fraction does a uniform floating body have?",
+     "a": "V_sub/V = rho_body/rho_fluid.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up1",
+       "locator": "ch. 14"
+      },
+      {
+       "id": "kundu-fluid-mechanics",
+       "locator": "ch. 2"
+      }
+     ]
+    },
+    {
+     "q": "Gauge versus absolute pressure?",
+     "a": "Gauge subtracts local atmospheric pressure; absolute is measured from vacuum.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up1",
+       "locator": "ch. 14"
+      },
+      {
+       "id": "kundu-fluid-mechanics",
+       "locator": "ch. 2"
+      }
+     ]
+    },
+    {
+     "q": "Why is a hydraulic lift not an energy source?",
+     "a": "Force is amplified but displacement is reduced in inverse ratio; work is conserved ideally.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up1",
+       "locator": "ch. 14"
+      },
+      {
+       "id": "kundu-fluid-mechanics",
+       "locator": "ch. 2"
+      }
+     ]
+    },
+    {
+     "q": "In a manometer, what rule connects the two sides?",
+     "a": "Pressures are equal at the same horizontal level in a connected static fluid; add/subtract rho g h along the path.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up1",
+       "locator": "ch. 14"
+      },
+      {
+       "id": "kundu-fluid-mechanics",
+       "locator": "ch. 2"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Water depth doubles from 1.0 m to 2.0 m. Gauge pressure at the bottom:",
+     "options": [
+      "quadruples",
+      "halves",
+      "stays same",
+      "doubles"
+     ],
+     "answerIndex": 3,
+     "explanation": "Gauge pressure rho g h is proportional to depth.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up1",
+       "locator": "ch. 14"
+      },
+      {
+       "id": "kundu-fluid-mechanics",
+       "locator": "ch. 2"
+      }
+     ]
+    },
+    {
+     "q": "A block of density 600 kg/m^3 floats in water (1000 kg/m^3). Submerged fraction is:",
+     "options": [
+      "0.40",
+      "0.60",
+      "1.0",
+      "1.67"
+     ],
+     "answerIndex": 1,
+     "explanation": "Fraction equals density ratio 600/1000 = 0.60.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up1",
+       "locator": "ch. 14"
+      },
+      {
+       "id": "kundu-fluid-mechanics",
+       "locator": "ch. 2"
+      }
+     ]
+    },
+    {
+     "q": "Pressure at a point in a static fluid is:",
+     "options": [
+      "same all directions",
+      "zero sideways",
+      "largest downward direction",
+      "largest upward"
+     ],
+     "answerIndex": 0,
+     "explanation": "Static fluid pressure is isotropic; force direction follows surface normal.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up1",
+       "locator": "ch. 14"
+      },
+      {
+       "id": "kundu-fluid-mechanics",
+       "locator": "ch. 2"
+      }
+     ]
+    },
+    {
+     "q": "A hydraulic piston area ratio is 20. Ideal output force for 50 N input is:",
+     "options": [
+      "2.50e0 N",
+      "2.50e2 N",
+      "1.00e3 N",
+      "5.00e1 N"
+     ],
+     "answerIndex": 2,
+     "explanation": "Same pressure, force scales with area: 50 x 20 = 1000 N.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up1",
+       "locator": "ch. 14"
+      },
+      {
+       "id": "kundu-fluid-mechanics",
+       "locator": "ch. 2"
+      }
+     ]
+    },
+    {
+     "q": "Mercury density is about 13.6 times water. A 0.100 m mercury column balances a water column of about:",
+     "options": [
+      "13.6 m",
+      "0.100 m",
+      "1.36 m",
+      "0.736 m"
+     ],
+     "answerIndex": 2,
+     "explanation": "Equal rho h: h_water = 13.6 x 0.100 m = 1.36 m.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up1",
+       "locator": "ch. 14"
+      },
+      {
+       "id": "kundu-fluid-mechanics",
+       "locator": "ch. 2"
+      }
+     ]
+    },
+    {
+     "q": "A fully submerged neutrally buoyant object has average density:",
+     "options": [
+      "less than fluid",
+      "greater than fluid",
+      "zero",
+      "equal to fluid"
+     ],
+     "answerIndex": 3,
+     "explanation": "Buoyancy balances weight only when densities match.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up1",
+       "locator": "ch. 14"
+      },
+      {
+       "id": "kundu-fluid-mechanics",
+       "locator": "ch. 2"
+      }
+     ]
+    }
+   ],
+   "practice": [
+    {
+     "kind": "problem",
+     "title": "Dam force",
+     "prompt": "Estimate force per metre width on a vertical dam holding water 10.0 m deep (density 1000 kg/m^3).",
+     "solution": "Pressure grows linearly, average gauge pressure = rho g h/2 = 49.1 kPa. Area per metre width = 10.0 m^2, so F = 4.91e5 N per metre width, acting h/3 above base.",
+     "rubric": "Uses average pressure or integral, correct units and line of action.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "openstax-up1",
+       "locator": "ch. 14"
+      },
+      {
+       "id": "kundu-fluid-mechanics",
+       "locator": "ch. 2"
+      }
+     ]
+    },
+    {
+     "kind": "derivation",
+     "title": "Archimedes from pressure integral",
+     "prompt": "Derive buoyancy by integrating hydrostatic pressure over a submerged rectangular block, then state the general result.",
+     "solution": "Top/bottom pressure difference rho g H times area A gives rho g (A H)=rho g V upward; side forces cancel. General surface integral gives weight of displaced fluid.",
+     "rubric": "Clear cancellation, identifies displaced volume.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "openstax-up1",
+       "locator": "ch. 14"
+      },
+      {
+       "id": "kundu-fluid-mechanics",
+       "locator": "ch. 2"
+      }
+     ]
+    },
+    {
+     "kind": "problem",
+     "title": "Inclined manometer",
+     "prompt": "An oil manometer (density 850 kg/m^3) inclined at 30 degrees shows 0.200 m displacement. Find pressure difference, neglecting air density.",
+     "solution": "Vertical rise = 0.200 sin30 = 0.100 m. Delta p = 850 x 9.81 x 0.100 = 834 Pa.",
+     "rubric": "Converts displacement to vertical height before applying rho g h.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "openstax-up1",
+       "locator": "ch. 14"
+      },
+      {
+       "id": "kundu-fluid-mechanics",
+       "locator": "ch. 2"
+      }
+     ]
+    }
+   ],
+   "diagram": {
+    "kind": "geometry",
+    "title": "Hydrostatic pressure and buoyancy",
+    "description": "Pressure arrows growing with depth on a dam and a floating block with displaced volume shaded",
+    "spec": "Depth axis z downward; p=p0+rho g z; arrows proportional to gauge pressure"
+   },
+   "codeExercise": null,
+   "sources": [
+    {
+     "id": "openstax-up1",
+     "locator": "ch. 14"
+    },
+    {
+     "id": "kundu-fluid-mechanics",
+     "locator": "ch. 2"
+    }
+   ]
+  },
+  {
+   "id": "continuity-streamlines-bernoulli-equation-its-limits",
+   "title": "Continuity, streamlines, Bernoulli equation & its limits",
+   "entry": "Moving fluids are described by how velocity varies from place to place and time to time. This unit introduces streamlines, the conservation of mass in a tube of flow, and Bernoulli's relation linking pressure, speed, and height along a streamline. Used within its limits it explains venturi meters, Pitot tubes, and why a narrowing pipe speeds flow up. Used outside them it produces famous errors, so equal weight is given to when the equation fails: viscosity, unsteadiness, compressibility, and crossing between streamlines.",
+   "study": [
+    {
+     "heading": "Describing flow: streamlines and steadiness",
+     "body": "In the Eulerian picture we fix points in space and record velocity as a field u(x,t), rather than following individual parcels. A streamline is a curve everywhere tangent to the instantaneous velocity; in steady flow, where the field does not change with time, streamlines coincide with particle paths and streaklines. In unsteady flow they differ, and confusing them misleads interpretation of dye visualisations. Flow is called incompressible when density following a parcel is nearly constant, which holds for liquids and for gases at low Mach number. Rotational flow has nonzero curl of velocity, called vorticity; irrotational flow can be described by a velocity potential. These distinctions decide which simplified equations are legitimate. A useful habit is to state the regime, estimate each term's magnitude, and verify that the neglected effects are genuinely small for the numbers actually being used in the problem.",
+     "equations": [
+      "\\boldsymbol{\\omega}=\\nabla\\times\\mathbf{u}",
+      "\\frac{D}{Dt}=\\frac{\\partial}{\\partial t}+\\mathbf{u}\\cdot\\nabla"
+     ]
+    },
+    {
+     "heading": "Continuity: conservation of mass",
+     "body": "Mass cannot accumulate in a fixed control volume except by inflow minus outflow. In differential form this gives the continuity equation linking density change to divergence of mass flux. For steady incompressible flow in a tube, volume flux A v is constant along the tube, so speed rises where area falls. This is why a thumb over a hose speeds the jet. If density changes, mass flux rho A v is the conserved quantity instead. Continuity alone does not determine pressure; it is one equation that must be paired with momentum balance. It also forbids sources or sinks inside the flow unless mass is genuinely injected, which appears as a nonzero divergence. When applying these ideas, identify the control volume or material element first, write the balance explicitly, and only then insert numbers with consistent SI units throughout the calculation carefully.",
+     "equations": [
+      "\\frac{\\partial\\rho}{\\partial t}+\\nabla\\cdot(\\rho\\mathbf{u})=0",
+      "A_1 v_1=A_2 v_2"
+     ]
+    },
+    {
+     "heading": "Bernoulli equation along a streamline",
+     "body": "For steady, incompressible, inviscid flow, integrating Euler's momentum equation along a streamline gives a constant combining pressure, kinetic energy per unit volume, and gravitational potential per unit volume. Faster flow along the same streamline therefore accompanies lower pressure, provided height is accounted for. The constant may differ between streamlines; it is uniform everywhere only for irrotational flow. Bernoulli's equation is an energy statement per unit volume, not a new law of nature, and each assumption is load-bearing. In unsteady irrotational flow an extra term with the time derivative of the velocity potential appears. With viscosity, mechanical energy is dissipated into heat and the constant decays downstream, quantified by head-loss models in pipe engineering. Experimental checks should report geometry, fluid properties, temperature, and dimensionless groups, because results obtained in one regime cannot be transferred uncritically to another regime without that supporting information.",
+     "equations": [
+      "p+\\tfrac12\\rho v^2+\\rho g z=\\mathrm{const\\ along\\ streamline}"
+     ]
+    },
+    {
+     "heading": "Applications: venturi, Pitot, Torricelli",
+     "body": "A venturi meter narrows a pipe, measures the pressure drop, and infers flow rate from continuity plus Bernoulli. A Pitot tube faces the flow and brings fluid to rest at its mouth, so the pressure rise over static pressure measures dynamic pressure one-half rho v squared; aircraft airspeed indicators are calibrated versions, with compressibility corrections at high speed. Torricelli's law for efflux from a tank follows from Bernoulli between the surface and the exit jet, giving speed set by depth, like free fall through that height. Real orifices contract the jet and lose energy, so a discharge coefficient below one corrects the ideal prediction. Free jets and sprays also involve surface tension at small scales. The same equations also set the terms for computation: boundary conditions, resolution, and validation against a trusted limiting case matter as much as the solver or formula chosen for the task.",
+     "equations": [
+      "v=\\sqrt{2gh}",
+      "p_{\\mathrm{stag}}-p=\\tfrac12\\rho v^2"
+     ]
+    },
+    {
+     "heading": "Limits and classic misuses",
+     "body": "Bernoulli does not explain lift by equal transit time, does not apply across a viscous boundary layer or wake where energy is dissipated, and does not compare points on different streamlines with different constants. It fails in separated flow, in unsteady gusts without the unsteady term, and in compressible flow where density varies and an enthalpy form is needed. Cavitation occurs when Bernoulli predicts pressure below vapour pressure; in reality vapour bubbles form and collapse damagingly. The safe procedure is a checklist: steady, incompressible, inviscid or outside boundary layers, same streamline, no pumps or turbines between points. If any item fails, use the fuller momentum and energy equations with loss or work terms instead. Checking dimensions, limiting cases, and the size of neglected terms before trusting any numerical result is part of using this material responsibly in practice and in examinations alike.",
+     "equations": [
+      "H=\\frac{p}{\\rho g}+\\frac{v^2}{2g}+z"
+     ]
+    }
+   ],
+   "regime": "Bernoulli holds for steady, incompressible, effectively inviscid flow along one streamline, outside boundary layers and wakes. First corrections are viscous head loss, unsteadiness, and compressibility at Mach number approaching about 0.3. Separation, cavitation, or machinery between points invalidates the simple constant.",
+   "workedExample": {
+    "prompt": "Water flows at 2.00 m/s in a horizontal pipe of area 0.0200 m^2 that narrows to 0.0100 m^2. Find speed and pressure change in the narrow section (density 1000 kg/m^3).",
+    "solution": "Continuity: v2 = A1 v1/A2 = 4.00 m/s. Bernoulli at equal height: p2-p1 = 0.5 rho (v1^2-v2^2) = 500(4-16) = -6000 Pa. Pressure falls by 6.00 kPa.",
+    "answer": "v2 = 4.00 m/s; pressure drops 6.00 kPa."
+   },
+   "commonErrors": [
+    "Applying Bernoulli between points on different streamlines or across a wake.",
+    "Claiming faster flow always means lower pressure regardless of height or unsteadiness.",
+    "Using volume-flux continuity for a compressible gas with changing density."
+   ],
+   "cards": [
+    {
+     "q": "What is a streamline?",
+     "a": "Curve tangent everywhere to instantaneous velocity field.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up1",
+       "locator": "ch. 14"
+      },
+      {
+       "id": "kundu-fluid-mechanics",
+       "locator": "ch. 3-4"
+      }
+     ]
+    },
+    {
+     "q": "Steady incompressible tube flow conserves what?",
+     "a": "Volume flux A v along the tube.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up1",
+       "locator": "ch. 14"
+      },
+      {
+       "id": "kundu-fluid-mechanics",
+       "locator": "ch. 3-4"
+      }
+     ]
+    },
+    {
+     "q": "State Bernoulli's equation and its conditions.",
+     "a": "p + 1/2 rho v^2 + rho g z constant along a streamline for steady incompressible inviscid flow.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up1",
+       "locator": "ch. 14"
+      },
+      {
+       "id": "kundu-fluid-mechanics",
+       "locator": "ch. 3-4"
+      }
+     ]
+    },
+    {
+     "q": "What does a Pitot tube measure?",
+     "a": "Stagnation minus static pressure = 1/2 rho v^2, giving speed.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up1",
+       "locator": "ch. 14"
+      },
+      {
+       "id": "kundu-fluid-mechanics",
+       "locator": "ch. 3-4"
+      }
+     ]
+    },
+    {
+     "q": "Torricelli efflux speed from depth h?",
+     "a": "v = sqrt(2 g h), ideally.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up1",
+       "locator": "ch. 14"
+      },
+      {
+       "id": "kundu-fluid-mechanics",
+       "locator": "ch. 3-4"
+      }
+     ]
+    },
+    {
+     "q": "When is Bernoulli constant same on all streamlines?",
+     "a": "For irrotational flow (with the other assumptions).",
+     "sourceRefs": [
+      {
+       "id": "openstax-up1",
+       "locator": "ch. 14"
+      },
+      {
+       "id": "kundu-fluid-mechanics",
+       "locator": "ch. 3-4"
+      }
+     ]
+    },
+    {
+     "q": "What is cavitation?",
+     "a": "Formation and collapse of vapour bubbles where pressure falls near vapour pressure.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up1",
+       "locator": "ch. 14"
+      },
+      {
+       "id": "kundu-fluid-mechanics",
+       "locator": "ch. 3-4"
+      }
+     ]
+    },
+    {
+     "q": "Define vorticity.",
+     "a": "omega = curl u, local rotation rate measure of fluid elements.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up1",
+       "locator": "ch. 14"
+      },
+      {
+       "id": "kundu-fluid-mechanics",
+       "locator": "ch. 3-4"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Pipe area halves, incompressible steady flow. Speed:",
+     "options": [
+      "quadruples",
+      "doubles",
+      "unchanged",
+      "halves"
+     ],
+     "answerIndex": 1,
+     "explanation": "A v constant, so halving A doubles v.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up1",
+       "locator": "ch. 14"
+      },
+      {
+       "id": "kundu-fluid-mechanics",
+       "locator": "ch. 3-4"
+      }
+     ]
+    },
+    {
+     "q": "Dynamic pressure at v=10 m/s in water (1000 kg/m^3) is:",
+     "options": [
+      "100 kPa",
+      "10.0 kPa",
+      "5.00 kPa",
+      "50.0 kPa"
+     ],
+     "answerIndex": 3,
+     "explanation": "1/2 x 1000 x 100 = 50,000 Pa = 50.0 kPa.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up1",
+       "locator": "ch. 14"
+      },
+      {
+       "id": "kundu-fluid-mechanics",
+       "locator": "ch. 3-4"
+      }
+     ]
+    },
+    {
+     "q": "Bernoulli's equation is safest applied:",
+     "options": [
+      "across a wake",
+      "inside boundary layer",
+      "along one streamline",
+      "through a pump"
+     ],
+     "answerIndex": 2,
+     "explanation": "Constant is along a streamline under stated assumptions.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up1",
+       "locator": "ch. 14"
+      },
+      {
+       "id": "kundu-fluid-mechanics",
+       "locator": "ch. 3-4"
+      }
+     ]
+    },
+    {
+     "q": "Tank depth quadruples. Ideal efflux speed:",
+     "options": [
+      "quadruples",
+      "doubles",
+      "halves",
+      "unchanged"
+     ],
+     "answerIndex": 1,
+     "explanation": "v proportional to sqrt(h); sqrt(4)=2.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up1",
+       "locator": "ch. 14"
+      },
+      {
+       "id": "kundu-fluid-mechanics",
+       "locator": "ch. 3-4"
+      }
+     ]
+    },
+    {
+     "q": "In unsteady flow, streamlines and particle paths:",
+     "options": [
+      "generally differ",
+      "are perpendicular",
+      "do not exist",
+      "always coincide"
+     ],
+     "answerIndex": 0,
+     "explanation": "They coincide only in steady flow.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up1",
+       "locator": "ch. 14"
+      },
+      {
+       "id": "kundu-fluid-mechanics",
+       "locator": "ch. 3-4"
+      }
+     ]
+    },
+    {
+     "q": "Mach 0.8 airflow treated as incompressible is:",
+     "options": [
+      "unacceptable generally",
+      "a good approximation",
+      "required by continuity",
+      "exact"
+     ],
+     "answerIndex": 0,
+     "explanation": "Density changes are large at high Mach number.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up1",
+       "locator": "ch. 14"
+      },
+      {
+       "id": "kundu-fluid-mechanics",
+       "locator": "ch. 3-4"
+      }
+     ]
+    }
+   ],
+   "practice": [
+    {
+     "kind": "problem",
+     "title": "Venturi flow rate",
+     "prompt": "A venturi has areas 0.0300 and 0.0100 m^2, pressure drop 8.00 kPa, water density 1000 kg/m^3, horizontal. Find volume flow rate.",
+     "solution": "v2=3v1; delta p=500(9v1^2-v1^2)=4000 v1^2=8000 so v1=1.41 m/s, Q=A1 v1=0.0424 m^3/s.",
+     "rubric": "Combines continuity with Bernoulli, reports Q with units.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "openstax-up1",
+       "locator": "ch. 14"
+      },
+      {
+       "id": "kundu-fluid-mechanics",
+       "locator": "ch. 3-4"
+      }
+     ]
+    },
+    {
+     "kind": "derivation",
+     "title": "Bernoulli from energy",
+     "prompt": "Derive Bernoulli per unit volume from work-energy for a fluid element moving along a streamline, stating assumptions.",
+     "solution": "Pressure work (p1-p2)dV equals change in kinetic plus potential energy of mass rho dV; divide by dV. Requires steady, incompressible, inviscid, same streamline.",
+     "rubric": "Assumptions explicit; algebra leads to constant form.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "openstax-up1",
+       "locator": "ch. 14"
+      },
+      {
+       "id": "kundu-fluid-mechanics",
+       "locator": "ch. 3-4"
+      }
+     ]
+    },
+    {
+     "kind": "problem",
+     "title": "Siphon limit",
+     "prompt": "Explain why a water siphon over a crest 9.0 m above the reservoir surface is near failure at sea level.",
+     "solution": "Bernoulli to crest: pressure falls by about rho g (9.0 m)=88 kPa from atmospheric 101 kPa, leaving ~13 kPa before velocity terms; vapour pressure and losses cause cavitation near ~10 m crest.",
+     "rubric": "Uses absolute pressure and vapour-pressure limit.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "openstax-up1",
+       "locator": "ch. 14"
+      },
+      {
+       "id": "kundu-fluid-mechanics",
+       "locator": "ch. 3-4"
+      }
+     ]
+    }
+   ],
+   "diagram": {
+    "kind": "plot",
+    "title": "Venturi pressure and speed",
+    "description": "Speed rising and pressure falling through a constriction",
+    "spec": "x along pipe; v=A1 v1/A(x); p from Bernoulli at constant height"
+   },
+   "codeExercise": null,
+   "sources": [
+    {
+     "id": "openstax-up1",
+     "locator": "ch. 14"
+    },
+    {
+     "id": "kundu-fluid-mechanics",
+     "locator": "ch. 3-4"
+    }
+   ]
+  },
+  {
+   "id": "euler-navierstokes-equations-momentum-transport",
+   "title": "Euler & Navier–Stokes equations, momentum transport",
+   "entry": "Fluid motion is Newton's second law applied to a continuous material whose parts push and drag on each other. This unit writes that law in field form: the Euler equation for a frictionless fluid and the Navier-Stokes equations when viscosity is included. These few lines contain weather, blood flow, and aircraft wakes, which is why boundary conditions and scaling matter as much as the equations themselves. The aim is to read each term physically, recognise transport of momentum, and know what has been assumed about the fluid.",
+   "study": [
+    {
+     "heading": "Material derivative and parcel acceleration",
+     "body": "A fluid parcel moving through a velocity field accelerates both because the field changes in time and because the parcel moves to a place with different velocity. The material derivative combines these, giving a nonlinear convective term u dot grad u. This nonlinearity is the root of much fluid complexity: the flow transports its own momentum, so doubling the speed more than doubles inertial effects. In a steady converging nozzle the local time derivative vanishes yet parcels still accelerate. Following parcels (Lagrangian) and watching fixed points (Eulerian) are equivalent descriptions; field equations use the Eulerian form with the material derivative appearing wherever a parcel property changes. When applying these ideas, identify the control volume or material element first, write the balance explicitly, and only then insert numbers with consistent SI units throughout the calculation carefully.",
+     "equations": [
+      "\\frac{D\\mathbf{u}}{Dt}=\\frac{\\partial\\mathbf{u}}{\\partial t}+(\\mathbf{u}\\cdot\\nabla)\\mathbf{u}"
+     ]
+    },
+    {
+     "heading": "Euler equation: pressure and gravity",
+     "body": "For an inviscid fluid, parcel acceleration equals force per unit mass from pressure gradient and gravity. Pressure gradient points from high to low pressure with a minus sign, divided by density. Together with continuity this system describes sound waves, water waves in the irrotational limit, and the outer flow around wings. Euler flow allows slip at solid walls because there is no friction to enforce sticking, which is both its simplification and its fatal flaw near surfaces. Vorticity in Euler flow is carried with parcels in two dimensions and stretched in three, a mechanism central to turbulence. Energy is conserved along streamlines in steady Euler flow, recovering Bernoulli's result. Experimental checks should report geometry, fluid properties, temperature, and dimensionless groups, because results obtained in one regime cannot be transferred uncritically to another regime without that supporting information.",
+     "equations": [
+      "\\rho\\frac{D\\mathbf{u}}{Dt}=-\\nabla p+\\rho\\mathbf{g}"
+     ]
+    },
+    {
+     "heading": "Viscous stress and Navier-Stokes",
+     "body": "Real fluids resist shearing: adjacent layers moving at different speeds exert tangential stress proportional, for a Newtonian fluid, to the velocity gradient, with coefficient the dynamic viscosity mu. Adding the divergence of viscous stress to Euler's equation gives Navier-Stokes. For incompressible flow with constant viscosity the viscous term simplifies to mu times the Laplacian of velocity, which acts like diffusion of momentum from fast to slow regions. Boundary conditions change decisively: viscous fluid sticks to solid walls (no-slip), creating boundary layers. The equations are a model, not exact molecular truth; they assume a continuum and a linear stress-strain-rate relation, both excellent for water and air at ordinary scales. The same equations also set the terms for computation: boundary conditions, resolution, and validation against a trusted limiting case matter as much as the solver or formula chosen for the task.",
+     "equations": [
+      "\\rho\\frac{D\\mathbf{u}}{Dt}=-\\nabla p+\\mu\\nabla^2\\mathbf{u}+\\rho\\mathbf{g}",
+      "\\nabla\\cdot\\mathbf{u}=0"
+     ]
+    },
+    {
+     "heading": "Momentum transport and Reynolds stress idea",
+     "body": "Each term can be read as momentum bookkeeping: unsteady change, convective transport by the flow itself, pressure force, viscous diffusion, and body force. In turbulent flow, averaging the equations produces an extra apparent stress from velocity fluctuations, the Reynolds stress, which transports momentum far more effectively than molecular viscosity. Closing that term with a model is the central difficulty of practical turbulence computation. Even in laminar flow, the convective term transfers momentum between directions, as in a jet entraining surrounding fluid. Control-volume momentum balance, integrating these effects over a region, often yields forces on bends, nozzles, and propellers without solving the full field. Checking dimensions, limiting cases, and the size of neglected terms before trusting any numerical result is part of using this material responsibly in practice and in examinations alike.",
+     "equations": [
+      "\\frac{\\partial}{\\partial t}\\int\\rho\\mathbf{u}\\,dV+\\oint\\rho\\mathbf{u}(\\mathbf{u}\\cdot d\\mathbf{A})=\\sum\\mathbf{F}"
+     ]
+    },
+    {
+     "heading": "Scaling, similarity, and boundary conditions",
+     "body": "Non-dimensionalising Navier-Stokes with length L and speed U shows inertia versus viscosity is measured by the Reynolds number Re = rho U L / mu. Flows with the same geometry, Re, and boundary conditions are dynamically similar, which justifies wind-tunnel testing at model scale. Other groups appear as physics is added: Froude number for gravity waves, Mach number for compressibility, Strouhal number for oscillation. A well-posed problem needs initial conditions plus boundary conditions: no-slip at walls, specified inflow, outflow or far-field conditions, and free-surface conditions where relevant. Numerical solutions must resolve the thinnest active layers or model them, and a converged-looking simulation can still be physically wrong if those choices are poor. A useful habit is to state the regime, estimate each term's magnitude, and verify that the neglected effects are genuinely small for the numbers actually being used in the problem.",
+     "equations": [
+      "\\mathrm{Re}=\\frac{\\rho U L}{\\mu}=\\frac{UL}{\\nu}"
+     ]
+    }
+   ],
+   "regime": "Navier-Stokes assumes a continuum Newtonian fluid; it fails for rarefied gases, very small scales where molecular structure matters, and non-Newtonian materials without a modified stress law. Euler flow is valid only away from walls and wakes. First corrections are compressibility, variable viscosity, and turbulence closure in averaged models.",
+   "workedExample": {
+    "prompt": "Estimate Reynolds number for water (density 1000 kg/m^3, viscosity 1.00e-3 Pa s) flowing at 0.500 m/s past a 0.200 m cylinder.",
+    "solution": "Re = rho U L / mu = 1000 x 0.500 x 0.200 / 1.00e-3 = 1.00e5. Inertia dominates viscosity at the body scale; thin boundary layers and a wake are expected.",
+    "answer": "Re = 1.00e5."
+   },
+   "commonErrors": [
+    "Dropping the convective term and then expecting jets, wakes, or separation to appear.",
+    "Applying no-slip in Euler flow, or slip in viscous flow at a solid wall.",
+    "Treating a Reynolds-averaged model result as an exact solution of Navier-Stokes."
+   ],
+   "cards": [
+    {
+     "q": "What does the material derivative represent?",
+     "a": "Rate of change following a moving fluid parcel.",
+     "sourceRefs": [
+      {
+       "id": "kundu-fluid-mechanics",
+       "locator": "ch. 4-6"
+      },
+      {
+       "id": "thorne-blandford",
+       "locator": "fluids and elasticity chapters"
+      }
+     ]
+    },
+    {
+     "q": "Write incompressible Navier-Stokes in words.",
+     "a": "Density times parcel acceleration = pressure force + viscous diffusion + gravity, with divergence-free velocity.",
+     "sourceRefs": [
+      {
+       "id": "kundu-fluid-mechanics",
+       "locator": "ch. 4-6"
+      },
+      {
+       "id": "thorne-blandford",
+       "locator": "fluids and elasticity chapters"
+      }
+     ]
+    },
+    {
+     "q": "What is kinematic viscosity?",
+     "a": "nu = mu/rho, momentum diffusivity, units m^2/s.",
+     "sourceRefs": [
+      {
+       "id": "kundu-fluid-mechanics",
+       "locator": "ch. 4-6"
+      },
+      {
+       "id": "thorne-blandford",
+       "locator": "fluids and elasticity chapters"
+      }
+     ]
+    },
+    {
+     "q": "No-slip condition states what?",
+     "a": "Viscous fluid velocity equals wall velocity at a solid surface.",
+     "sourceRefs": [
+      {
+       "id": "kundu-fluid-mechanics",
+       "locator": "ch. 4-6"
+      },
+      {
+       "id": "thorne-blandford",
+       "locator": "fluids and elasticity chapters"
+      }
+     ]
+    },
+    {
+     "q": "Reynolds number compares which effects?",
+     "a": "Inertial to viscous effects, rho U L/mu.",
+     "sourceRefs": [
+      {
+       "id": "kundu-fluid-mechanics",
+       "locator": "ch. 4-6"
+      },
+      {
+       "id": "thorne-blandford",
+       "locator": "fluids and elasticity chapters"
+      }
+     ]
+    },
+    {
+     "q": "Why is convective term nonlinear?",
+     "a": "Velocity transports its own momentum, u dot grad u.",
+     "sourceRefs": [
+      {
+       "id": "kundu-fluid-mechanics",
+       "locator": "ch. 4-6"
+      },
+      {
+       "id": "thorne-blandford",
+       "locator": "fluids and elasticity chapters"
+      }
+     ]
+    },
+    {
+     "q": "Euler flow differs from Navier-Stokes how?",
+     "a": "Euler omits viscosity and permits slip at walls.",
+     "sourceRefs": [
+      {
+       "id": "kundu-fluid-mechanics",
+       "locator": "ch. 4-6"
+      },
+      {
+       "id": "thorne-blandford",
+       "locator": "fluids and elasticity chapters"
+      }
+     ]
+    },
+    {
+     "q": "What is Reynolds stress?",
+     "a": "Apparent momentum flux from turbulent velocity fluctuations in averaged equations.",
+     "sourceRefs": [
+      {
+       "id": "kundu-fluid-mechanics",
+       "locator": "ch. 4-6"
+      },
+      {
+       "id": "thorne-blandford",
+       "locator": "fluids and elasticity chapters"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Re for U=2.0 m/s, L=0.50 m, nu=1.0e-6 m^2/s is:",
+     "options": [
+      "1.0e6",
+      "2.0e6",
+      "1.0e5",
+      "5.0e5"
+     ],
+     "answerIndex": 0,
+     "explanation": "Re=UL/nu=2.0x0.50/1.0e-6=1.0e6.",
+     "sourceRefs": [
+      {
+       "id": "kundu-fluid-mechanics",
+       "locator": "ch. 4-6"
+      },
+      {
+       "id": "thorne-blandford",
+       "locator": "fluids and elasticity chapters"
+      }
+     ]
+    },
+    {
+     "q": "Viscous term mu Laplacian u acts like:",
+     "options": [
+      "gravity",
+      "momentum diffusion",
+      "mass source",
+      "pressure wave motion"
+     ],
+     "answerIndex": 1,
+     "explanation": "It spreads momentum from fast to slow fluid.",
+     "sourceRefs": [
+      {
+       "id": "kundu-fluid-mechanics",
+       "locator": "ch. 4-6"
+      },
+      {
+       "id": "thorne-blandford",
+       "locator": "fluids and elasticity chapters"
+      }
+     ]
+    },
+    {
+     "q": "In steady nozzle flow, parcel acceleration is nonzero mainly due to:",
+     "options": [
+      "convective term",
+      "viscosity only",
+      "time derivative",
+      "density change"
+     ],
+     "answerIndex": 0,
+     "explanation": "Parcels move into regions of different velocity.",
+     "sourceRefs": [
+      {
+       "id": "kundu-fluid-mechanics",
+       "locator": "ch. 4-6"
+      },
+      {
+       "id": "thorne-blandford",
+       "locator": "fluids and elasticity chapters"
+      }
+     ]
+    },
+    {
+     "q": "Dynamic similarity of model and full scale requires matching:",
+     "options": [
+      "temperature only",
+      "colour",
+      "mass",
+      "Reynolds number"
+     ],
+     "answerIndex": 3,
+     "explanation": "Same geometry and dimensionless groups, notably Re.",
+     "sourceRefs": [
+      {
+       "id": "kundu-fluid-mechanics",
+       "locator": "ch. 4-6"
+      },
+      {
+       "id": "thorne-blandford",
+       "locator": "fluids and elasticity chapters"
+      }
+     ]
+    },
+    {
+     "q": "Units of dynamic viscosity are:",
+     "options": [
+      "N/m",
+      "Pa s",
+      "kg/m^3",
+      "m^2/s"
+     ],
+     "answerIndex": 1,
+     "explanation": "mu has units pascal-seconds.",
+     "sourceRefs": [
+      {
+       "id": "kundu-fluid-mechanics",
+       "locator": "ch. 4-6"
+      },
+      {
+       "id": "thorne-blandford",
+       "locator": "fluids and elasticity chapters"
+      }
+     ]
+    },
+    {
+     "q": "Euler equation omits:",
+     "options": [
+      "pressure gradient",
+      "gravity",
+      "viscosity",
+      "acceleration"
+     ],
+     "answerIndex": 2,
+     "explanation": "Euler is the inviscid momentum equation.",
+     "sourceRefs": [
+      {
+       "id": "kundu-fluid-mechanics",
+       "locator": "ch. 4-6"
+      },
+      {
+       "id": "thorne-blandford",
+       "locator": "fluids and elasticity chapters"
+      }
+     ]
+    }
+   ],
+   "practice": [
+    {
+     "kind": "derivation",
+     "title": "Non-dimensionalise Navier-Stokes",
+     "prompt": "Scale x by L, u by U, t by L/U, p by rho U^2 and derive the dimensionless incompressible equation.",
+     "solution": "Result: Du*/Dt* = -grad* p* + (1/Re) Laplacian* u*, showing Re as sole parameter for fixed geometry/boundary conditions.",
+     "rubric": "Scaling stated; viscous coefficient 1/Re identified.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "kundu-fluid-mechanics",
+       "locator": "ch. 4-6"
+      },
+      {
+       "id": "thorne-blandford",
+       "locator": "fluids and elasticity chapters"
+      }
+     ]
+    },
+    {
+     "kind": "problem",
+     "title": "Momentum force on bend",
+     "prompt": "Water 1000 kg/m^3 flows 3.00 m/s through a 90-degree bend of area 0.0100 m^2, same speed out. Estimate magnitude of momentum-flux force the bend must provide, ignoring pressure.",
+     "solution": "Momentum flux magnitude rho A v^2=90.0 N each direction; vector change magnitude sqrt2 x 90.0=127 N.",
+     "rubric": "Treats momentum as vector; notes pressure forces add separately.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "kundu-fluid-mechanics",
+       "locator": "ch. 4-6"
+      },
+      {
+       "id": "thorne-blandford",
+       "locator": "fluids and elasticity chapters"
+      }
+     ]
+    },
+    {
+     "kind": "simulation",
+     "title": "Term balance estimate",
+     "prompt": "For U=1 m/s, L=0.1 m, nu=1e-6 m^2/s in water, compare inertial acceleration scale U^2/L with viscous scale nu U/L^2.",
+     "solution": "Inertia ~10 m/s^2; viscosity ~1e-4 m/s^2; ratio 1e5 = Re, so viscosity matters only in thin layers.",
+     "rubric": "Correct scales and interpretation.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "kundu-fluid-mechanics",
+       "locator": "ch. 4-6"
+      },
+      {
+       "id": "thorne-blandford",
+       "locator": "fluids and elasticity chapters"
+      }
+     ]
+    }
+   ],
+   "diagram": {
+    "kind": "field",
+    "title": "Momentum transport terms",
+    "description": "Velocity field around a cylinder with pressure and viscous regions marked",
+    "spec": "u field, Re labelled; boundary layer and wake indicated"
+   },
+   "codeExercise": null,
+   "sources": [
+    {
+     "id": "kundu-fluid-mechanics",
+     "locator": "ch. 4-6"
+    },
+    {
+     "id": "thorne-blandford",
+     "locator": "fluids and elasticity chapters"
+    }
+   ]
+  },
+  {
+   "id": "viscosity-poiseuille-flow-drag-regimes-reynolds-number",
+   "title": "Viscosity, Poiseuille flow, drag regimes, Reynolds number",
+   "entry": "Viscosity is internal friction in a fluid, and it decides whether flow creeps smoothly, rushes through pipes with a parabolic profile, or sheds a turbulent wake behind a moving body. This unit quantifies shear stress, derives pipe flow, and maps drag across Reynolds number from Stokes' law for tiny spheres to quadratic drag for fast bodies. These regimes govern blood vessels, oil pipelines, falling raindrops, and why streamlining matters only sometimes. Scaling arguments let one formula be chosen correctly instead of memorising disconnected cases.",
+   "study": [
+    {
+     "heading": "Shear stress and Newtonian fluids",
+     "body": "When fluid layers slide past each other, tangential stress tau is proportional to velocity gradient for a Newtonian fluid, with dynamic viscosity mu as constant of proportionality. Water and air are Newtonian over wide ranges; blood, paint, and polymer solutions often are not. Viscosity of liquids falls strongly with temperature, while gas viscosity rises slowly, reflecting different molecular mechanisms. Kinematic viscosity nu = mu/rho measures momentum diffusivity and sets how fast a velocity disturbance spreads, over distance sqrt(nu t). No-slip at walls means even a fast stream has zero velocity at the surface, so gradients, and therefore shear, concentrate near boundaries. Measuring mu uses capillary flow, rotating cylinders, or falling spheres in the Stokes regime. Experimental checks should report geometry, fluid properties, temperature, and dimensionless groups, because results obtained in one regime cannot be transferred uncritically to another regime without that supporting information.",
+     "equations": [
+      "\\tau=\\mu\\frac{du}{dy}",
+      "\\nu=\\frac{\\mu}{\\rho}"
+     ]
+    },
+    {
+     "heading": "Poiseuille flow in a pipe",
+     "body": "Steady laminar flow in a long circular pipe balances pressure gradient against viscous shear, giving a parabolic velocity profile, zero at the wall and maximum on the axis. Integrating gives volume flow rate proportional to pressure drop and to the fourth power of radius, divided by viscosity and length. That fourth power is unforgiving: halving radius cuts flow sixteenfold at fixed pressure drop, crucial in arteries and microfluidics. Mean speed is half the centreline speed. The result requires laminar, fully developed flow in a straight pipe; entrance regions, bends, roughness, and turbulence change the relation, after which pressure drop grows roughly with speed squared rather than linearly. The same equations also set the terms for computation: boundary conditions, resolution, and validation against a trusted limiting case matter as much as the solver or formula chosen for the task.",
+     "equations": [
+      "Q=\\frac{\\pi R^4}{8\\mu L}\\Delta p",
+      "u(r)=u_{\\max}\\left(1-\\frac{r^2}{R^2}\\right)"
+     ]
+    },
+    {
+     "heading": "Reynolds number and flow regimes",
+     "body": "The Reynolds number Re = rho U L/mu compares inertia with viscosity for a chosen length scale, which must be stated: pipe diameter, sphere diameter, or chord length give different values. Pipe flow is typically laminar below Re about 2300 based on diameter and turbulent above about 4000, with a sensitive transitional band. Around a sphere, creeping flow holds for Re much less than one, a separated wake develops at moderate Re, and the boundary layer itself becomes turbulent near Re of a few hundred thousand, causing drag crisis. Regime maps are empirical guides, not sharp laws; surface roughness, free-stream turbulence, and geometry shift transitions. Always report the length scale used. Checking dimensions, limiting cases, and the size of neglected terms before trusting any numerical result is part of using this material responsibly in practice and in examinations alike.",
+     "equations": [
+      "\\mathrm{Re}=\\frac{\\rho U L}{\\mu}"
+     ]
+    },
+    {
+     "heading": "Drag: Stokes, transitional, quadratic",
+     "body": "At very low Re, drag on a sphere is Stokes' law, proportional to mu, radius, and speed, with no dependence on density. At high Re, drag is dominated by pressure differences between front and separated wake and is written with a drag coefficient times dynamic pressure times area; for a smooth sphere the coefficient is roughly 0.47 over a broad range before drag crisis. Between these limits coefficients come from charts or computation. Terminal velocity follows by balancing drag with weight minus buoyancy, using the regime-appropriate law and checking Re afterwards for consistency. Streamlining mainly reduces pressure drag by delaying separation; at creeping-flow speeds shape matters far less and surface area dominates. A useful habit is to state the regime, estimate each term's magnitude, and verify that the neglected effects are genuinely small for the numbers actually being used in the problem.",
+     "equations": [
+      "F_D=6\\pi\\mu a v\\quad(\\mathrm{Re}\\ll1)",
+      "F_D=\\tfrac12 C_D\\rho v^2 A"
+     ]
+    },
+    {
+     "heading": "Friction factor and head loss",
+     "body": "Engineering pipe flow packages wall shear into a Darcy friction factor, with pressure drop proportional to factor, length over diameter, and dynamic pressure. In laminar flow the factor is 64/Re, recovering Poiseuille exactly. In turbulent flow it depends weakly on Re and strongly on relative roughness, summarised by the Moody chart or empirical correlations. Minor losses from valves, bends, and entrances add loss coefficients times dynamic pressure. Pumping power is flow rate times pressure drop divided by efficiency, so turbulent pressure losses make energy cost rise roughly as flow rate cubed. These models are calibrated empiricism layered on conservation laws; extrapolation outside tested roughness and Re ranges is a common design error. When applying these ideas, identify the control volume or material element first, write the balance explicitly, and only then insert numbers with consistent SI units throughout the calculation carefully.",
+     "equations": [
+      "\\Delta p=f\\frac{L}{D}\\tfrac12\\rho v^2",
+      "f=\\frac{64}{\\mathrm{Re}}\\ \\mathrm{(laminar)}"
+     ]
+    }
+   ],
+   "regime": "Poiseuille and Stokes results require laminar, Newtonian, continuum flow in their stated geometries and low Re for Stokes. First corrections are entrance effects, non-Newtonian rheology, wall slip in microchannels, and turbulence. Drag coefficients are regime- and roughness-dependent; a single constant across all Re is never valid.",
+   "workedExample": {
+    "prompt": "Water (mu = 1.00e-3 Pa s) flows through a pipe radius 5.00 mm, length 2.00 m, pressure drop 1.00 kPa. Find laminar flow rate and check mean speed.",
+    "solution": "Q = pi R^4 delta p/(8 mu L) = pi (5.00e-3)^4 (1000)/(8 x 1.00e-3 x 2.00) = 1.23e-4 m^3/s. Mean speed = Q/(pi R^2)=1.56 m/s. Re based on diameter = 1000x1.56x0.0100/1.00e-3=1.56e4, so laminar assumption is inconsistent; actual flow would be turbulent with lower Q.",
+    "answer": "Ideal laminar Q = 0.123 L/s, but Re check shows turbulence, so Poiseuille overpredicts."
+   },
+   "commonErrors": [
+    "Applying Poiseuille or Stokes formulas without checking Reynolds number afterwards.",
+    "Quoting Re without stating the length scale used.",
+    "Using a high-Re drag coefficient for creeping flow, or Stokes law for a fast ball."
+   ],
+   "cards": [
+    {
+     "q": "Newtonian fluid definition?",
+     "a": "Shear stress proportional to velocity gradient with constant mu.",
+     "sourceRefs": [
+      {
+       "id": "kundu-fluid-mechanics",
+       "locator": "ch. 6-8"
+      },
+      {
+       "id": "openstax-up1",
+       "locator": "ch. 14"
+      }
+     ]
+    },
+    {
+     "q": "Poiseuille flow rate scaling with radius?",
+     "a": "Q proportional to R^4 at fixed pressure drop.",
+     "sourceRefs": [
+      {
+       "id": "kundu-fluid-mechanics",
+       "locator": "ch. 6-8"
+      },
+      {
+       "id": "openstax-up1",
+       "locator": "ch. 14"
+      }
+     ]
+    },
+    {
+     "q": "Mean versus centreline speed in laminar pipe flow?",
+     "a": "Mean is half the maximum.",
+     "sourceRefs": [
+      {
+       "id": "kundu-fluid-mechanics",
+       "locator": "ch. 6-8"
+      },
+      {
+       "id": "openstax-up1",
+       "locator": "ch. 14"
+      }
+     ]
+    },
+    {
+     "q": "Stokes drag on sphere radius a?",
+     "a": "F = 6 pi mu a v for Re much less than 1.",
+     "sourceRefs": [
+      {
+       "id": "kundu-fluid-mechanics",
+       "locator": "ch. 6-8"
+      },
+      {
+       "id": "openstax-up1",
+       "locator": "ch. 14"
+      }
+     ]
+    },
+    {
+     "q": "Quadratic drag formula?",
+     "a": "F = 1/2 C_D rho v^2 A.",
+     "sourceRefs": [
+      {
+       "id": "kundu-fluid-mechanics",
+       "locator": "ch. 6-8"
+      },
+      {
+       "id": "openstax-up1",
+       "locator": "ch. 14"
+      }
+     ]
+    },
+    {
+     "q": "Pipe laminar-turbulent transition Re (diameter)?",
+     "a": "Laminar below about 2300, turbulent above about 4000.",
+     "sourceRefs": [
+      {
+       "id": "kundu-fluid-mechanics",
+       "locator": "ch. 6-8"
+      },
+      {
+       "id": "openstax-up1",
+       "locator": "ch. 14"
+      }
+     ]
+    },
+    {
+     "q": "Laminar Darcy friction factor?",
+     "a": "f = 64/Re.",
+     "sourceRefs": [
+      {
+       "id": "kundu-fluid-mechanics",
+       "locator": "ch. 6-8"
+      },
+      {
+       "id": "openstax-up1",
+       "locator": "ch. 14"
+      }
+     ]
+    },
+    {
+     "q": "Why does streamlining help at high Re?",
+     "a": "It delays separation, shrinking wake and pressure drag.",
+     "sourceRefs": [
+      {
+       "id": "kundu-fluid-mechanics",
+       "locator": "ch. 6-8"
+      },
+      {
+       "id": "openstax-up1",
+       "locator": "ch. 14"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Pipe radius halves at fixed pressure drop, laminar Q becomes:",
+     "options": [
+      "0.2500",
+      "0.1250",
+      "0.0625",
+      "0.5000"
+     ],
+     "answerIndex": 2,
+     "explanation": "Q scales as R^4; (1/2)^4=1/16.",
+     "sourceRefs": [
+      {
+       "id": "kundu-fluid-mechanics",
+       "locator": "ch. 6-8"
+      },
+      {
+       "id": "openstax-up1",
+       "locator": "ch. 14"
+      }
+     ]
+    },
+    {
+     "q": "Stokes drag doubles if speed:",
+     "options": [
+      "halves",
+      "unchanged",
+      "doubles",
+      "quadruples"
+     ],
+     "answerIndex": 2,
+     "explanation": "Stokes drag is linear in v.",
+     "sourceRefs": [
+      {
+       "id": "kundu-fluid-mechanics",
+       "locator": "ch. 6-8"
+      },
+      {
+       "id": "openstax-up1",
+       "locator": "ch. 14"
+      }
+     ]
+    },
+    {
+     "q": "Re = 0.01 around a sphere indicates:",
+     "options": [
+      "turbulent wake",
+      "drag crisis",
+      "shock waves",
+      "creeping flow"
+     ],
+     "answerIndex": 3,
+     "explanation": "Re much less than 1 is Stokes regime.",
+     "sourceRefs": [
+      {
+       "id": "kundu-fluid-mechanics",
+       "locator": "ch. 6-8"
+      },
+      {
+       "id": "openstax-up1",
+       "locator": "ch. 14"
+      }
+     ]
+    },
+    {
+     "q": "Quadratic drag quadruples when speed:",
+     "options": [
+      "quadruples",
+      "doubles",
+      "halves",
+      "triples"
+     ],
+     "answerIndex": 1,
+     "explanation": "Drag proportional to v^2.",
+     "sourceRefs": [
+      {
+       "id": "kundu-fluid-mechanics",
+       "locator": "ch. 6-8"
+      },
+      {
+       "id": "openstax-up1",
+       "locator": "ch. 14"
+      }
+     ]
+    },
+    {
+     "q": "Kinematic viscosity units are:",
+     "options": [
+      "N/m^2",
+      "Pa s",
+      "kg/m^3",
+      "m^2/s"
+     ],
+     "answerIndex": 3,
+     "explanation": "nu=mu/rho has units m^2/s.",
+     "sourceRefs": [
+      {
+       "id": "kundu-fluid-mechanics",
+       "locator": "ch. 6-8"
+      },
+      {
+       "id": "openstax-up1",
+       "locator": "ch. 14"
+      }
+     ]
+    },
+    {
+     "q": "Laminar pipe f at Re=1000 is:",
+     "options": [
+      "6.40e-2",
+      "6.40e-1",
+      "6.40e0",
+      "6.40e1"
+     ],
+     "answerIndex": 0,
+     "explanation": "64/1000=0.0640.",
+     "sourceRefs": [
+      {
+       "id": "kundu-fluid-mechanics",
+       "locator": "ch. 6-8"
+      },
+      {
+       "id": "openstax-up1",
+       "locator": "ch. 14"
+      }
+     ]
+    }
+   ],
+   "practice": [
+    {
+     "kind": "problem",
+     "title": "Terminal velocity check",
+     "prompt": "A sphere radius 1.00 mm, density 2500 kg/m^3, falls in oil mu=0.100 Pa s, density 900 kg/m^3. Estimate terminal speed with Stokes law and check Re.",
+     "solution": "Balance 6 pi mu a v = (4/3) pi a^3 (rho_s-rho_f) g gives v=2 a^2 delta rho g/(9 mu)=0.0349 m/s. Re=900x0.0349x0.00200/0.100=0.628, marginally Stokes.",
+     "rubric": "Balances buoyancy, checks regime.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "kundu-fluid-mechanics",
+       "locator": "ch. 6-8"
+      },
+      {
+       "id": "openstax-up1",
+       "locator": "ch. 14"
+      }
+     ]
+    },
+    {
+     "kind": "simulation",
+     "title": "Drag regime sweep",
+     "prompt": "Compute Stokes and quadratic (C_D=0.47) drag for a 0.0100 m radius sphere in water at speeds 0.001 to 1 m/s and find crossover order of magnitude.",
+     "solution": "Stokes F=1.88e-4 v N; quadratic F=0.0738 v^2 N; equal near v=0.00255 m/s, though neither model is accurate in transition.",
+     "rubric": "Code or algebra shows scaling and crossover caveat.",
+     "code": "import numpy as np\nv=np.logspace(-3,0,7)\nprint(6*np.pi*1e-3*0.01*v)\nprint(0.5*0.47*1000*v**2*np.pi*0.01**2)",
+     "sourceRefs": [
+      {
+       "id": "kundu-fluid-mechanics",
+       "locator": "ch. 6-8"
+      },
+      {
+       "id": "openstax-up1",
+       "locator": "ch. 14"
+      }
+     ]
+    },
+    {
+     "kind": "problem",
+     "title": "Pumping power",
+     "prompt": "Pipe flow Q=0.0200 m^3/s against pressure drop 50.0 kPa, pump efficiency 0.700. Find shaft power.",
+     "solution": "Hydraulic power Q delta p=1000 W; shaft power=1000/0.700=1.43 kW.",
+     "rubric": "Divides by efficiency, correct units.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "kundu-fluid-mechanics",
+       "locator": "ch. 6-8"
+      },
+      {
+       "id": "openstax-up1",
+       "locator": "ch. 14"
+      }
+     ]
+    }
+   ],
+   "diagram": {
+    "kind": "plot",
+    "title": "Drag coefficient versus Reynolds number",
+    "description": "Log-log C_D for sphere from Stokes regime through drag crisis",
+    "spec": "x=Re (diameter), y=C_D; C_D=24/Re at low Re, plateau near 0.47"
+   },
+   "codeExercise": {
+    "title": "Reynolds and Poiseuille calculator",
+    "prompt": "Write functions reynolds(rho,U,L,mu) and poiseuille_Q(R,L,dp,mu); print values for water U=1.0,L=0.1,mu=1e-3,rho=1000 and R=0.005,L=2,dp=1000.",
+    "starter": "def reynolds(rho,U,L,mu):\n    pass\ndef poiseuille_Q(R,L,dp,mu):\n    pass\nprint(reynolds(1000,1.0,0.1,1e-3))\nprint(poiseuille_Q(0.005,2,1000,1e-3))",
+    "expected": "100000.0 and approximately 0.000123 m^3/s"
+   },
+   "sources": [
+    {
+     "id": "kundu-fluid-mechanics",
+     "locator": "ch. 6-8"
+    },
+    {
+     "id": "openstax-up1",
+     "locator": "ch. 14"
+    }
+   ]
+  },
+  {
+   "id": "boundary-layers-separation-lift-circulation",
+   "title": "Boundary layers, separation, lift & circulation",
+   "entry": "Near a solid surface viscosity cannot be ignored, however fast the outer flow is. In a thin boundary layer velocity rises from zero at the wall to the free-stream value, and the fate of that layer decides drag, stall, and lift. This unit estimates layer thickness, explains separation under adverse pressure gradients, and connects circulation around a wing to lift through the Kutta-Joukowski relation. The picture reconciles inviscid theory with reality: viscosity is small in extent but decisive in effect, selecting the flow pattern the outer fluid follows.",
+   "study": [
+    {
+     "heading": "Boundary layer concept and thickness",
+     "body": "Prandtl's insight was that at high Reynolds number viscous effects confine themselves to a thin layer near walls and in wakes, leaving outer flow nearly inviscid. Balancing inertia U squared over x against viscous diffusion nu U over delta squared gives laminar thickness growing as sqrt(nu x/U), or delta/x of order Re_x to the minus one-half. The Blasius solution for a flat plate gives precise coefficients: thickness about 5x/sqrt(Re_x), displacement and momentum thicknesses smaller. Turbulent boundary layers grow faster, roughly x to the four-fifths power, have fuller velocity profiles, higher skin friction, but resist separation better because turbulent mixing brings fast fluid toward the wall. The same equations also set the terms for computation: boundary conditions, resolution, and validation against a trusted limiting case matter as much as the solver or formula chosen for the task.",
+     "equations": [
+      "\\frac{\\delta}{x}\\sim\\mathrm{Re}_x^{-1/2}",
+      "\\delta\\approx\\frac{5x}{\\sqrt{\\mathrm{Re}_x}}"
+     ]
+    },
+    {
+     "heading": "Pressure gradients and separation",
+     "body": "Outer flow imposes its pressure distribution on the boundary layer. Where pressure falls downstream (favourable gradient) the layer thins and stays attached; where pressure rises (adverse gradient), slow near-wall fluid is pushed backward, wall shear falls to zero, and the layer separates, leaving a recirculating wake. Separation on a cylinder or stalled wing causes large pressure drag and loss of lift. Streamlining, vortex generators, suction, and moving walls all aim to delay separation. The separation point moves with Reynolds number and roughness; a turbulent layer separating later explains the sphere drag crisis and why dimpled golf balls fly farther than smooth ones at suitable speeds. Checking dimensions, limiting cases, and the size of neglected terms before trusting any numerical result is part of using this material responsibly in practice and in examinations alike.",
+     "equations": [
+      "\\tau_w=\\mu\\left.\\frac{\\partial u}{\\partial y}\\right|_{y=0}=0\\ \\mathrm{at\\ separation}"
+     ]
+    },
+    {
+     "heading": "Circulation and lift",
+     "body": "Circulation Gamma is the line integral of velocity around a closed loop enclosing a wing. For steady incompressible flow, lift per unit span equals density times free-stream speed times circulation, the Kutta-Joukowski theorem. Viscosity, acting in the boundary layer and the sharp trailing edge, selects the circulation such that flow leaves the trailing edge smoothly, the Kutta condition; starting vortex shed downstream conserves total circulation as Kelvin's theorem requires. Lift is therefore not explained by equal transit time, nor by Bernoulli alone, though Bernoulli correctly relates the resulting pressure distribution to surface speeds. Downwash behind the wing is the momentum counterpart: lift upward on the wing means air deflected downward. A useful habit is to state the regime, estimate each term's magnitude, and verify that the neglected effects are genuinely small for the numbers actually being used in the problem.",
+     "equations": [
+      "\\Gamma=\\oint\\mathbf{u}\\cdot d\\mathbf{l}",
+      "L'=\\rho U\\Gamma"
+     ]
+    },
+    {
+     "heading": "Airfoils, stall, and induced drag",
+     "body": "Lift coefficient rises roughly linearly with angle of attack at small angles, with slope near 2 pi per radian for thin airfoils in two dimensions, until separation over the upper surface causes stall: lift falls and drag rises sharply. Finite wings shed trailing vortices from the tips, inducing downwash that tilts lift backward as induced drag, scaling inversely with aspect ratio. Winglets and high aspect ratio reduce this penalty, which dominates at low speed. Flaps increase camber and maximum lift for takeoff and landing at the cost of drag. Reynolds number, surface roughness, icing, and Mach number all shift stall behaviour, so wind-tunnel data must match regime to be trusted. When applying these ideas, identify the control volume or material element first, write the balance explicitly, and only then insert numbers with consistent SI units throughout the calculation carefully.",
+     "equations": [
+      "C_L=\\frac{L}{\\tfrac12\\rho U^2 S}",
+      "C_{D,i}=\\frac{C_L^2}{\\pi\\,\\mathrm{AR}\\,e}"
+     ]
+    },
+    {
+     "heading": "Control and measurement",
+     "body": "Flow control ranges from passive vortex generators and riblets to active blowing, suction, and plasma actuators, each trading energy or complexity against separation delay or skin-friction reduction. Measurement uses Pitot rakes, hot-wire anemometry, particle image velocimetry, and surface pressure taps; each has intrusiveness and calibration limits. Computation solves Reynolds-averaged equations with turbulence models for design, or large-eddy simulation where affordable. Safety framing matters in wind tunnels and flight testing: stall exploration, rotating machinery, and high-pressure air supplies require trained supervision and exclusion zones. The boundary-layer picture remains the organising idea linking these practical tools to the governing equations. Experimental checks should report geometry, fluid properties, temperature, and dimensionless groups, because results obtained in one regime cannot be transferred uncritically to another regime without that supporting information.",
+     "equations": [
+      "C_f=\\frac{\\tau_w}{\\tfrac12\\rho U^2}"
+     ]
+    }
+   ],
+   "regime": "Boundary-layer scaling needs high Re and a smooth surface; it breaks down at low Re, in massive separation, strong compressibility with shock interaction, and rough or iced surfaces. Lift relations assume steady incompressible attached flow; stall, unsteady manoeuvres, and three-dimensional tip effects are first corrections.",
+   "workedExample": {
+    "prompt": "Air (nu = 1.50e-5 m^2/s) flows at 20.0 m/s over a flat plate. Estimate laminar boundary-layer thickness 0.500 m from the leading edge.",
+    "solution": "Re_x = U x/nu = 20.0 x 0.500/1.50e-5 = 6.67e5, near transition. delta approx 5x/sqrt(Re_x)=2.50/816=3.06e-3 m, about 3.1 mm if laminar.",
+    "answer": "About 3.1 mm, with transition likely nearby."
+   },
+   "commonErrors": [
+    "Explaining lift by equal transit time of air parcels over and under a wing.",
+    "Assuming a thinner boundary layer always means less total drag; separation dominates pressure drag.",
+    "Applying two-dimensional lift slope to a low-aspect-ratio wing without induced-drag correction."
+   ],
+   "cards": [
+    {
+     "q": "Laminar boundary-layer thickness scaling?",
+     "a": "delta/x ~ Re_x^{-1/2}; delta ~ 5x/sqrt(Re_x) for Blasius plate.",
+     "sourceRefs": [
+      {
+       "id": "kundu-fluid-mechanics",
+       "locator": "ch. 9-10"
+      },
+      {
+       "id": "thorne-blandford",
+       "locator": "fluids and elasticity chapters"
+      }
+     ]
+    },
+    {
+     "q": "What marks separation?",
+     "a": "Wall shear stress falls to zero under adverse pressure gradient; near-wall flow reverses.",
+     "sourceRefs": [
+      {
+       "id": "kundu-fluid-mechanics",
+       "locator": "ch. 9-10"
+      },
+      {
+       "id": "thorne-blandford",
+       "locator": "fluids and elasticity chapters"
+      }
+     ]
+    },
+    {
+     "q": "Kutta-Joukowski lift per unit span?",
+     "a": "L' = rho U Gamma.",
+     "sourceRefs": [
+      {
+       "id": "kundu-fluid-mechanics",
+       "locator": "ch. 9-10"
+      },
+      {
+       "id": "thorne-blandford",
+       "locator": "fluids and elasticity chapters"
+      }
+     ]
+    },
+    {
+     "q": "Kutta condition states what?",
+     "a": "Flow leaves a sharp trailing edge smoothly, selecting circulation.",
+     "sourceRefs": [
+      {
+       "id": "kundu-fluid-mechanics",
+       "locator": "ch. 9-10"
+      },
+      {
+       "id": "thorne-blandford",
+       "locator": "fluids and elasticity chapters"
+      }
+     ]
+    },
+    {
+     "q": "Why do dimples help a golf ball?",
+     "a": "They trip a turbulent boundary layer that separates later, reducing wake drag.",
+     "sourceRefs": [
+      {
+       "id": "kundu-fluid-mechanics",
+       "locator": "ch. 9-10"
+      },
+      {
+       "id": "thorne-blandford",
+       "locator": "fluids and elasticity chapters"
+      }
+     ]
+    },
+    {
+     "q": "Stall is caused by what?",
+     "a": "Large-scale separation from the upper wing surface at high angle of attack.",
+     "sourceRefs": [
+      {
+       "id": "kundu-fluid-mechanics",
+       "locator": "ch. 9-10"
+      },
+      {
+       "id": "thorne-blandford",
+       "locator": "fluids and elasticity chapters"
+      }
+     ]
+    },
+    {
+     "q": "Induced drag scales how with aspect ratio?",
+     "a": "Inversely: C_Di = C_L^2/(pi AR e).",
+     "sourceRefs": [
+      {
+       "id": "kundu-fluid-mechanics",
+       "locator": "ch. 9-10"
+      },
+      {
+       "id": "thorne-blandford",
+       "locator": "fluids and elasticity chapters"
+      }
+     ]
+    },
+    {
+     "q": "Turbulent boundary layer versus laminar?",
+     "a": "Fuller profile, higher skin friction, more resistant to separation.",
+     "sourceRefs": [
+      {
+       "id": "kundu-fluid-mechanics",
+       "locator": "ch. 9-10"
+      },
+      {
+       "id": "thorne-blandford",
+       "locator": "fluids and elasticity chapters"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Re_x quadruples; laminar delta/x changes by factor:",
+     "options": [
+      "2",
+      "0.5000",
+      "4",
+      "0.2500"
+     ],
+     "answerIndex": 1,
+     "explanation": "delta/x proportional to Re^-1/2; sqrt(4)=2 in denominator.",
+     "sourceRefs": [
+      {
+       "id": "kundu-fluid-mechanics",
+       "locator": "ch. 9-10"
+      },
+      {
+       "id": "thorne-blandford",
+       "locator": "fluids and elasticity chapters"
+      }
+     ]
+    },
+    {
+     "q": "Lift per span rho=1.20, U=50.0, Gamma=10.0 (SI) is:",
+     "options": [
+      "60.0 N/m",
+      "60.0 kN/m",
+      "6.00 kN/m",
+      "600 N/m"
+     ],
+     "answerIndex": 3,
+     "explanation": "L'=1.20x50.0x10.0=600 N/m.",
+     "sourceRefs": [
+      {
+       "id": "kundu-fluid-mechanics",
+       "locator": "ch. 9-10"
+      },
+      {
+       "id": "thorne-blandford",
+       "locator": "fluids and elasticity chapters"
+      }
+     ]
+    },
+    {
+     "q": "Adverse pressure gradient means pressure downstream:",
+     "options": [
+      "falls",
+      "is zero",
+      "rises",
+      "oscillates"
+     ],
+     "answerIndex": 2,
+     "explanation": "Rising pressure decelerates near-wall fluid toward separation.",
+     "sourceRefs": [
+      {
+       "id": "kundu-fluid-mechanics",
+       "locator": "ch. 9-10"
+      },
+      {
+       "id": "thorne-blandford",
+       "locator": "fluids and elasticity chapters"
+      }
+     ]
+    },
+    {
+     "q": "Separation primarily increases:",
+     "options": [
+      "pressure drag",
+      "lift without limit",
+      "speed of sound",
+      "skin friction only"
+     ],
+     "answerIndex": 0,
+     "explanation": "Wide wake lowers rear pressure, raising pressure drag.",
+     "sourceRefs": [
+      {
+       "id": "kundu-fluid-mechanics",
+       "locator": "ch. 9-10"
+      },
+      {
+       "id": "thorne-blandford",
+       "locator": "fluids and elasticity chapters"
+      }
+     ]
+    },
+    {
+     "q": "Doubling aspect ratio at fixed C_L halves:",
+     "options": [
+      "lift",
+      "induced drag",
+      "stall angle limit",
+      "wing area"
+     ],
+     "answerIndex": 1,
+     "explanation": "C_Di inversely proportional to AR.",
+     "sourceRefs": [
+      {
+       "id": "kundu-fluid-mechanics",
+       "locator": "ch. 9-10"
+      },
+      {
+       "id": "thorne-blandford",
+       "locator": "fluids and elasticity chapters"
+      }
+     ]
+    },
+    {
+     "q": "Equal-transit-time lift explanation is:",
+     "options": [
+      "incorrect",
+      "required by Bernoulli",
+      "exact",
+      "valid at stall"
+     ],
+     "answerIndex": 0,
+     "explanation": "Parcels do not need to meet; circulation and downwash give lift.",
+     "sourceRefs": [
+      {
+       "id": "kundu-fluid-mechanics",
+       "locator": "ch. 9-10"
+      },
+      {
+       "id": "thorne-blandford",
+       "locator": "fluids and elasticity chapters"
+      }
+     ]
+    }
+   ],
+   "practice": [
+    {
+     "kind": "problem",
+     "title": "Wing lift coefficient",
+     "prompt": "Wing area 16.0 m^2, air density 1.20 kg/m^3, speed 60.0 m/s, lift 2.00e4 N. Find C_L.",
+     "solution": "Dynamic pressure=0.5x1.20x3600=2160 Pa. C_L=2.00e4/(2160x16.0)=0.579.",
+     "rubric": "Uses dynamic pressure times area.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "kundu-fluid-mechanics",
+       "locator": "ch. 9-10"
+      },
+      {
+       "id": "thorne-blandford",
+       "locator": "fluids and elasticity chapters"
+      }
+     ]
+    },
+    {
+     "kind": "simulation",
+     "title": "Blasius thickness sweep",
+     "prompt": "Compute delta=5x/sqrt(Ux/nu) for air U=10 m/s, nu=1.5e-5, x=0.1 to 1.0 m and comment on transition.",
+     "solution": "At x=1.0, Re=6.67e5, delta=6.12 mm; transition near Re_x~5e5 means laminar formula fails beyond about 0.75 m.",
+     "rubric": "Code tabulates delta and flags transition.",
+     "code": "import numpy as np\nx=np.linspace(0.1,1.0,10)\nRe=10*x/1.5e-5\nprint(x,5*x/np.sqrt(Re))",
+     "sourceRefs": [
+      {
+       "id": "kundu-fluid-mechanics",
+       "locator": "ch. 9-10"
+      },
+      {
+       "id": "thorne-blandford",
+       "locator": "fluids and elasticity chapters"
+      }
+     ]
+    },
+    {
+     "kind": "derivation",
+     "title": "Circulation from starting vortex",
+     "prompt": "Use Kelvin's theorem to explain why a starting vortex appears when a wing begins moving.",
+     "solution": "Total circulation around a large loop stays zero; bound circulation around wing is balanced by opposite starting vortex shed at trailing edge.",
+     "rubric": "Invokes conservation and Kutta condition.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "kundu-fluid-mechanics",
+       "locator": "ch. 9-10"
+      },
+      {
+       "id": "thorne-blandford",
+       "locator": "fluids and elasticity chapters"
+      }
+     ]
+    }
+   ],
+   "diagram": {
+    "kind": "field",
+    "title": "Boundary layer and separation",
+    "description": "Velocity profiles growing along a surface, separating under adverse pressure gradient",
+    "spec": "x downstream, y normal; u(y) profiles, tau_w=0 at separation point"
+   },
+   "codeExercise": {
+    "title": "Boundary layer thickness",
+    "prompt": "Compute delta(x)=5x/sqrt(Ux/nu) for U=20, nu=1.5e-5 at x=0.25,0.5,1.0 and print in mm.",
+    "starter": "import math\nU,nu=20.0,1.5e-5\nfor x in [0.25,0.5,1.0]:\n    pass",
+    "expected": "Approximately 2.17 mm, 3.06 mm, 4.33 mm"
+   },
+   "sources": [
+    {
+     "id": "kundu-fluid-mechanics",
+     "locator": "ch. 9-10"
+    },
+    {
+     "id": "thorne-blandford",
+     "locator": "fluids and elasticity chapters"
+    }
+   ]
+  },
+  {
+   "id": "turbulence-energy-cascade-spectra-scaling-laws",
+   "title": "Turbulence: energy cascade, spectra, scaling laws",
+   "entry": "Turbulence is chaotic, three-dimensional, rotational flow spanning a wide range of eddy sizes, and it is the normal state of rivers, atmospheres, and industrial flows. This unit describes how energy injected at large scales cascades to smaller eddies and is finally dissipated by viscosity, leading to Kolmogorov's spectrum and scaling laws. It also covers jets, wakes, and mixing, plus the practical hierarchy of simulation methods. Statistical description replaces exact prediction: means, fluctuations, spectra, and scaling exponents are the language of turbulent flow.",
+   "study": [
+    {
+     "heading": "Character of turbulent flow",
+     "body": "Turbulence is unsteady and three-dimensional even when mean flow is simple; vortex stretching, absent in two dimensions, transfers energy to smaller scales and sustains intense small-scale vorticity. Decomposing velocity into mean plus fluctuation, Reynolds averaging, reveals turbulent stresses that transport momentum and scalars far faster than molecular diffusion, which is why turbulent mixing is so effective. Intensity, integral length scale, and Taylor microscale characterise a given flow. Transition to turbulence depends on geometry and disturbance environment, not a universal Reynolds number, and laminar-turbulent intermittency appears in boundary layers and pipes. Two-dimensional turbulence behaves differently, with energy moving to larger scales, relevant to atmospheric and oceanic flows. Checking dimensions, limiting cases, and the size of neglected terms before trusting any numerical result is part of using this material responsibly in practice and in examinations alike.",
+     "equations": [
+      "\\mathbf{u}=\\bar{\\mathbf{u}}+\\mathbf{u}'",
+      "k=\\tfrac12\\langle u_i'u_i'\\rangle"
+     ]
+    },
+    {
+     "heading": "Energy cascade and Kolmogorov scales",
+     "body": "In high-Re turbulence, energy supplied at large scale L with velocity u0 passes through an inertial range of eddies too large for viscosity to affect directly and too small to feel the forcing geometry, until Kolmogorov scale eta where viscosity dissipates it as heat. Dimensional analysis with dissipation rate epsilon gives eta = (nu cubed/epsilon) to the one-quarter, and velocity increments over distance r scale as (epsilon r) to the one-third. The ratio of largest to smallest scale grows as Re to the three-quarters, which is why direct simulation cost explodes with Re. Intermittency corrections modify the simplest scaling for higher-order moments, an active research refinement of the 1941 theory. A useful habit is to state the regime, estimate each term's magnitude, and verify that the neglected effects are genuinely small for the numbers actually being used in the problem.",
+     "equations": [
+      "\\eta=\\left(\\frac{\\nu^3}{\\varepsilon}\\right)^{1/4}",
+      "\\delta u(r)\\sim(\\varepsilon r)^{1/3}"
+     ]
+    },
+    {
+     "heading": "Energy spectrum",
+     "body": "The energy spectrum E(k) distributes kinetic energy over wavenumber k. In the inertial range Kolmogorov's minus five-thirds law holds: E(k) proportional to epsilon to the two-thirds times k to the minus five-thirds, confirmed across laboratory, atmospheric, and oceanic measurements over many decades when Re is large enough. At low k the spectrum reflects forcing and geometry; at high k it falls steeply in the dissipation range. Spectra are measured with hot wires using Taylor's frozen-turbulence hypothesis, converting time series to spatial structure via mean convection speed, valid when fluctuation intensity is modest. Deviations from minus five-thirds signal anisotropy, stratification, rotation, or insufficient scale separation. When applying these ideas, identify the control volume or material element first, write the balance explicitly, and only then insert numbers with consistent SI units throughout the calculation carefully.",
+     "equations": [
+      "E(k)=C_K\\varepsilon^{2/3}k^{-5/3}"
+     ]
+    },
+    {
+     "heading": "Jets, wakes, mixing layers",
+     "body": "Free shear flows grow by entrainment of surrounding fluid. A round turbulent jet spreads linearly, centreline velocity decays inversely with distance, and volume flux grows downstream, all consequences of momentum conservation plus self-similar profiles. Wakes behind bodies show velocity deficit decaying as a power of distance, with drag setting the deficit integral. Mixing layers between streams roll up into large structures that dominate entrainment. These flows matter for combustion, exhaust dispersion, and propulsion. Scalar mixing is faster than molecular diffusion but leaves unmixed pockets at small scales; chemical reaction rates can be mixing-limited. Buoyancy and stratification suppress vertical mixing, important in oceans and the atmosphere. Experimental checks should report geometry, fluid properties, temperature, and dimensionless groups, because results obtained in one regime cannot be transferred uncritically to another regime without that supporting information.",
+     "equations": [
+      "U_c\\propto\\frac{1}{x}\\quad\\mathrm{(round\\ jet)}"
+     ]
+    },
+    {
+     "heading": "Modelling and simulation hierarchy",
+     "body": "Direct numerical simulation resolves all scales down to eta and is limited to modest Re. Large-eddy simulation resolves large eddies and models subgrid scales, reaching higher Re at substantial cost. Reynolds-averaged models solve only mean flow with closure models such as k-epsilon or k-omega, cheap enough for design but unreliable in separation, strong curvature, or anisotropy without calibration. Wall modelling bridges the near-wall layer that would otherwise demand extreme resolution. Validation against experiment in the same regime is essential; grid convergence alone does not validate a turbulence model. Reported results should state model, wall treatment, and sensitivity, because modelling error usually exceeds numerical error. The same equations also set the terms for computation: boundary conditions, resolution, and validation against a trusted limiting case matter as much as the solver or formula chosen for the task.",
+     "equations": [
+      "N_{\\mathrm{DNS}}\\sim\\mathrm{Re}^{9/4}"
+     ]
+    }
+   ],
+   "regime": "Kolmogorov scaling needs high Re with wide scale separation, near-isotropy at small scales, and statistical stationarity. First corrections are intermittency, anisotropy from walls, rotation or stratification, and low-Re effects where no inertial range exists. Averaged models are calibrated closures, not exact theory, outside their validation regime.",
+   "workedExample": {
+    "prompt": "Estimate Kolmogorov scale for air (nu = 1.50e-5 m^2/s) with dissipation rate epsilon = 0.100 m^2/s^3.",
+    "solution": "eta = (nu^3/epsilon)^{1/4} = ((1.50e-5)^3/0.100)^{1/4} = (3.38e-14)^{1/4} = 4.29e-4 m, about 0.43 mm.",
+    "answer": "eta approx 0.43 mm."
+   },
+   "commonErrors": [
+    "Expecting a minus five-thirds range in low-Re flow with no scale separation.",
+    "Treating Reynolds-averaged model output as exact, without validation in regime.",
+    "Describing turbulence as merely random noise; it has coherent structures and deterministic equations."
+   ],
+   "cards": [
+    {
+     "q": "What sustains small-scale vorticity in 3D turbulence?",
+     "a": "Vortex stretching by velocity gradients.",
+     "sourceRefs": [
+      {
+       "id": "kundu-fluid-mechanics",
+       "locator": "ch. 11-13"
+      },
+      {
+       "id": "thorne-blandford",
+       "locator": "fluids and elasticity chapters"
+      }
+     ]
+    },
+    {
+     "q": "Kolmogorov length scale formula?",
+     "a": "eta = (nu^3/epsilon)^{1/4}.",
+     "sourceRefs": [
+      {
+       "id": "kundu-fluid-mechanics",
+       "locator": "ch. 11-13"
+      },
+      {
+       "id": "thorne-blandford",
+       "locator": "fluids and elasticity chapters"
+      }
+     ]
+    },
+    {
+     "q": "Inertial-range spectrum law?",
+     "a": "E(k) proportional to epsilon^{2/3} k^{-5/3}.",
+     "sourceRefs": [
+      {
+       "id": "kundu-fluid-mechanics",
+       "locator": "ch. 11-13"
+      },
+      {
+       "id": "thorne-blandford",
+       "locator": "fluids and elasticity chapters"
+      }
+     ]
+    },
+    {
+     "q": "Velocity increment scaling in inertial range?",
+     "a": "delta u ~ (epsilon r)^{1/3}.",
+     "sourceRefs": [
+      {
+       "id": "kundu-fluid-mechanics",
+       "locator": "ch. 11-13"
+      },
+      {
+       "id": "thorne-blandford",
+       "locator": "fluids and elasticity chapters"
+      }
+     ]
+    },
+    {
+     "q": "Round jet centreline velocity decay?",
+     "a": "U_c proportional to 1/x downstream.",
+     "sourceRefs": [
+      {
+       "id": "kundu-fluid-mechanics",
+       "locator": "ch. 11-13"
+      },
+      {
+       "id": "thorne-blandford",
+       "locator": "fluids and elasticity chapters"
+      }
+     ]
+    },
+    {
+     "q": "DNS grid points scale roughly as?",
+     "a": "Re^{9/4} in three dimensions.",
+     "sourceRefs": [
+      {
+       "id": "kundu-fluid-mechanics",
+       "locator": "ch. 11-13"
+      },
+      {
+       "id": "thorne-blandford",
+       "locator": "fluids and elasticity chapters"
+      }
+     ]
+    },
+    {
+     "q": "Taylor frozen-turbulence hypothesis?",
+     "a": "Time fluctuations convect past probe at mean speed, mapping time to space.",
+     "sourceRefs": [
+      {
+       "id": "kundu-fluid-mechanics",
+       "locator": "ch. 11-13"
+      },
+      {
+       "id": "thorne-blandford",
+       "locator": "fluids and elasticity chapters"
+      }
+     ]
+    },
+    {
+     "q": "Reynolds stress role?",
+     "a": "Fluctuation correlations transport momentum in mean-flow equations.",
+     "sourceRefs": [
+      {
+       "id": "kundu-fluid-mechanics",
+       "locator": "ch. 11-13"
+      },
+      {
+       "id": "thorne-blandford",
+       "locator": "fluids and elasticity chapters"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "E(k) inertial-range exponent of k is:",
+     "options": [
+      "-7/3",
+      "-1",
+      "-3",
+      "-5/3"
+     ],
+     "answerIndex": 3,
+     "explanation": "Kolmogorov minus five-thirds law.",
+     "sourceRefs": [
+      {
+       "id": "kundu-fluid-mechanics",
+       "locator": "ch. 11-13"
+      },
+      {
+       "id": "thorne-blandford",
+       "locator": "fluids and elasticity chapters"
+      }
+     ]
+    },
+    {
+     "q": "Scale ratio L/eta grows as Re to power:",
+     "options": [
+      "3/2",
+      "3/4",
+      "1",
+      "0.5000"
+     ],
+     "answerIndex": 1,
+     "explanation": "L/eta ~ Re^{3/4}.",
+     "sourceRefs": [
+      {
+       "id": "kundu-fluid-mechanics",
+       "locator": "ch. 11-13"
+      },
+      {
+       "id": "thorne-blandford",
+       "locator": "fluids and elasticity chapters"
+      }
+     ]
+    },
+    {
+     "q": "epsilon increases 16-fold; eta changes by factor:",
+     "options": [
+      "0.2500",
+      "2",
+      "0.5000",
+      "4"
+     ],
+     "answerIndex": 2,
+     "explanation": "eta proportional epsilon^{-1/4}; 16^{1/4}=2.",
+     "sourceRefs": [
+      {
+       "id": "kundu-fluid-mechanics",
+       "locator": "ch. 11-13"
+      },
+      {
+       "id": "thorne-blandford",
+       "locator": "fluids and elasticity chapters"
+      }
+     ]
+    },
+    {
+     "q": "Turbulent mixing compared with molecular diffusion is:",
+     "options": [
+      "far faster",
+      "zero",
+      "exactly equal",
+      "slower"
+     ],
+     "answerIndex": 0,
+     "explanation": "Eddy transport dominates molecular diffusion.",
+     "sourceRefs": [
+      {
+       "id": "kundu-fluid-mechanics",
+       "locator": "ch. 11-13"
+      },
+      {
+       "id": "thorne-blandford",
+       "locator": "fluids and elasticity chapters"
+      }
+     ]
+    },
+    {
+     "q": "LES resolves which scales directly?",
+     "options": [
+      "no scales",
+      "mean only",
+      "large eddies",
+      "only dissipation"
+     ],
+     "answerIndex": 2,
+     "explanation": "Large-eddy simulation resolves large scales, models subgrid.",
+     "sourceRefs": [
+      {
+       "id": "kundu-fluid-mechanics",
+       "locator": "ch. 11-13"
+      },
+      {
+       "id": "thorne-blandford",
+       "locator": "fluids and elasticity chapters"
+      }
+     ]
+    },
+    {
+     "q": "Two-dimensional turbulence sends energy mainly to:",
+     "options": [
+      "sound",
+      "heat directly",
+      "smaller scales",
+      "larger scales"
+     ],
+     "answerIndex": 3,
+     "explanation": "Inverse energy cascade in 2D.",
+     "sourceRefs": [
+      {
+       "id": "kundu-fluid-mechanics",
+       "locator": "ch. 11-13"
+      },
+      {
+       "id": "thorne-blandford",
+       "locator": "fluids and elasticity chapters"
+      }
+     ]
+    }
+   ],
+   "practice": [
+    {
+     "kind": "problem",
+     "title": "Dissipation estimate",
+     "prompt": "Estimate epsilon ~ u0^3/L for u0=2.00 m/s, L=0.500 m, then eta in water nu=1.00e-6 m^2/s.",
+     "solution": "epsilon~16.0 m^2/s^3. eta=(1e-18/16)^{1/4}=1.58e-5 m, about 16 micrometres.",
+     "rubric": "Uses cascade estimate, correct powers.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "kundu-fluid-mechanics",
+       "locator": "ch. 11-13"
+      },
+      {
+       "id": "thorne-blandford",
+       "locator": "fluids and elasticity chapters"
+      }
+     ]
+    },
+    {
+     "kind": "simulation",
+     "title": "Synthetic spectrum",
+     "prompt": "Generate k from 1 to 1e4, plot E(k)=k^{-5/3} on log-log axes and fit slope in middle decade.",
+     "solution": "Fitted slope near -1.67 in inertial range; ends show forcing/dissipation departures if modelled.",
+     "rubric": "Code produces spectrum and slope check.",
+     "code": "import numpy as np\nk=np.logspace(0,4,200)\nE=k**(-5/3)\nprint(np.polyfit(np.log10(k[50:150]),np.log10(E[50:150]),1))",
+     "sourceRefs": [
+      {
+       "id": "kundu-fluid-mechanics",
+       "locator": "ch. 11-13"
+      },
+      {
+       "id": "thorne-blandford",
+       "locator": "fluids and elasticity chapters"
+      }
+     ]
+    },
+    {
+     "kind": "problem",
+     "title": "Jet decay",
+     "prompt": "A round jet centreline speed is 20.0 m/s at x=1.00 m. Estimate at x=4.00 m assuming U_c proportional 1/x.",
+     "solution": "U_c=20.0 x 1.00/4.00=5.00 m/s.",
+     "rubric": "Applies self-similar decay.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "kundu-fluid-mechanics",
+       "locator": "ch. 11-13"
+      },
+      {
+       "id": "thorne-blandford",
+       "locator": "fluids and elasticity chapters"
+      }
+     ]
+    }
+   ],
+   "diagram": {
+    "kind": "plot",
+    "title": "Turbulent energy spectrum",
+    "description": "Log-log E(k) with forcing, inertial minus five-thirds, and dissipation ranges",
+    "spec": "x=k, y=E(k); slope -5/3 in inertial range"
+   },
+   "codeExercise": {
+    "title": "Kolmogorov scales",
+    "prompt": "Compute eta=(nu^3/epsilon)^0.25 for nu=1.5e-5 and epsilon=0.01,0.1,1.0; print in mm.",
+    "starter": "nu=1.5e-5\nfor eps in [0.01,0.1,1.0]:\n    pass",
+    "expected": "Approximately 0.76 mm, 0.43 mm, 0.24 mm"
+   },
+   "sources": [
+    {
+     "id": "kundu-fluid-mechanics",
+     "locator": "ch. 11-13"
+    },
+    {
+     "id": "thorne-blandford",
+     "locator": "fluids and elasticity chapters"
+    }
+   ]
+  },
+  {
+   "id": "surface-tension-capillarity-wetting-contact-angles",
+   "title": "Surface tension, capillarity, wetting, contact angles",
+   "entry": "At small scales interfaces dominate: droplets bead, water climbs narrow tubes, and insects walk on ponds. Surface tension is energy per unit area of interface, equivalently force per unit length along it, arising because surface molecules have fewer neighbours. This unit derives pressure jumps across curved surfaces, capillary rise, and wetting through contact angles, then scales when gravity or capillarity wins. Applications run from inkjets and microfluidics to lungs, soils, and soldering, all controlled by interface energies and geometry.",
+   "study": [
+    {
+     "heading": "Surface tension as energy and force",
+     "body": "Creating new surface costs work because molecules moved to the interface lose attractive neighbours; surface tension gamma is that energy per unit area, numerically equal to force per unit length pulling along the surface. Values depend on the pair of phases and fall with temperature, vanishing at the critical point. Surfactants adsorb at interfaces and lower gamma, stabilising foams and emulsions and enabling detergents to wet oily surfaces. A liquid film on a frame pulls with force gamma times length on each side. Minimising surface area at fixed volume explains spherical droplets and the shapes of soap films spanning frames, which are minimal surfaces meeting at angles set by force balance. A useful habit is to state the regime, estimate each term's magnitude, and verify that the neglected effects are genuinely small for the numbers actually being used in the problem.",
+     "equations": [
+      "\\gamma=\\frac{dW}{dA}",
+      "F=\\gamma L"
+     ]
+    },
+    {
+     "heading": "Young-Laplace pressure jump",
+     "body": "A curved interface supports a pressure difference proportional to gamma and curvature. For a spherical droplet, pressure inside exceeds outside by 2 gamma over radius; for a soap bubble with two surfaces, twice that. General surfaces use sum of principal curvatures. Small droplets therefore have higher internal pressure and higher vapour pressure (Kelvin effect), so they evaporate and feed larger droplets in Ostwald ripening. Laplace pressure drives coalescence, bubble dissolution, and the rounding of liquid jets into droplets. Sign matters: pressure is higher on the concave side of the interface. In lungs, surfactant lowering gamma at small alveolar radius prevents collapse, a physiological use of the same law. When applying these ideas, identify the control volume or material element first, write the balance explicitly, and only then insert numbers with consistent SI units throughout the calculation carefully.",
+     "equations": [
+      "\\Delta p=\\gamma\\left(\\frac{1}{R_1}+\\frac{1}{R_2}\\right)",
+      "\\Delta p=\\frac{2\\gamma}{R}\\ \\mathrm{(droplet)}"
+     ]
+    },
+    {
+     "heading": "Capillary rise and Jurin law",
+     "body": "In a narrow tube, surface tension acting around the contact line lifts or depresses liquid until hydrostatic weight balances the vertical component. Rise height is inversely proportional to tube radius and proportional to gamma cos theta, where theta is contact angle. Water in clean glass rises; mercury, with obtuse contact angle, is depressed. Capillarity moves water in soils and plant xylem over modest heights, wicks fuel and ink, and traps fluids in porous rock, where capillary pressure controls oil recovery and groundwater. In microfluidic channels capillary forces can pump without moving parts, but surface contamination changes contact angle and ruins reproducibility, so surface preparation is part of the physics. Experimental checks should report geometry, fluid properties, temperature, and dimensionless groups, because results obtained in one regime cannot be transferred uncritically to another regime without that supporting information.",
+     "equations": [
+      "h=\\frac{2\\gamma\\cos\\theta}{\\rho g r}"
+     ]
+    },
+    {
+     "heading": "Wetting, Young equation, contact angle hysteresis",
+     "body": "A droplet on a solid adopts a contact angle set by balance of interfacial tensions among solid-vapour, solid-liquid, and liquid-vapour interfaces: Young's equation. Angles below 90 degrees indicate wetting; above, non-wetting, with superhydrophobic surfaces exceeding 150 degrees through roughness and trapped air (Cassie state) rather than chemistry alone. Real surfaces show hysteresis: advancing and receding angles differ due to roughness and heterogeneity, so droplets pin instead of sliding at the ideal angle. Wenzel state, liquid fully contacting rough surface, amplifies intrinsic wetting or non-wetting. Electrowetting uses voltage to change effective angle in displays and lenses. Reporting a single contact angle without hysteresis is incomplete characterisation. The same equations also set the terms for computation: boundary conditions, resolution, and validation against a trusted limiting case matter as much as the solver or formula chosen for the task.",
+     "equations": [
+      "\\gamma_{SV}=\\gamma_{SL}+\\gamma_{LV}\\cos\\theta"
+     ]
+    },
+    {
+     "heading": "Scaling: Bond and Weber numbers",
+     "body": "Whether gravity or capillarity shapes a drop is measured by Bond number, density difference times g times length squared over gamma; below about one, capillarity dominates and drops stay spherical. Capillary length sqrt(gamma/(delta rho g)) is a few millimetres for water in air, setting raindrop and meniscus scales. Weber number compares inertia with surface tension in droplet breakup, sprays, and splashing; high Weber number shatters drops. Capillary number compares viscous stress with gamma in coating and displacement flows. These groups tell which terms to keep before solving anything, and they explain why small devices behave unlike large ones: surface forces scale as length, weight as length cubed. Checking dimensions, limiting cases, and the size of neglected terms before trusting any numerical result is part of using this material responsibly in practice and in examinations alike.",
+     "equations": [
+      "\\mathrm{Bo}=\\frac{\\Delta\\rho g L^2}{\\gamma}",
+      "\\lambda_c=\\sqrt{\\frac{\\gamma}{\\Delta\\rho g}}"
+     ]
+    }
+   ],
+   "regime": "Continuum surface tension holds down to nanometre scales, then line tension, disjoining pressure, and molecular structure matter. Contact angles depend on roughness, contamination, and history, so ideal Young values are first estimates. Surfactant dynamics and evaporation make gamma time-dependent in many real systems.",
+   "workedExample": {
+    "prompt": "Water gamma = 0.0720 N/m in a glass tube radius 0.500 mm, contact angle near zero, density 1000 kg/m^3. Find capillary rise.",
+    "solution": "h = 2 gamma cos theta/(rho g r) = 2 x 0.0720/(1000 x 9.81 x 5.00e-4) = 0.0294 m, about 29.4 mm.",
+    "answer": "Rise about 29.4 mm."
+   },
+   "commonErrors": [
+    "Using droplet Laplace pressure 2 gamma/R for a soap bubble, which has two surfaces.",
+    "Quoting one contact angle while ignoring hysteresis and surface preparation.",
+    "Assuming gravity dominates at millimetre scales where Bond number is below one."
+   ],
+   "cards": [
+    {
+     "q": "Surface tension units and meaning?",
+     "a": "N/m or J/m^2; energy per unit area of interface.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up1",
+       "locator": "ch. 14"
+      },
+      {
+       "id": "kundu-fluid-mechanics",
+       "locator": "surface tension sections"
+      }
+     ]
+    },
+    {
+     "q": "Laplace pressure for spherical droplet?",
+     "a": "Delta p = 2 gamma/R, inside higher.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up1",
+       "locator": "ch. 14"
+      },
+      {
+       "id": "kundu-fluid-mechanics",
+       "locator": "surface tension sections"
+      }
+     ]
+    },
+    {
+     "q": "Soap bubble pressure jump?",
+     "a": "4 gamma/R, two surfaces.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up1",
+       "locator": "ch. 14"
+      },
+      {
+       "id": "kundu-fluid-mechanics",
+       "locator": "surface tension sections"
+      }
+     ]
+    },
+    {
+     "q": "Jurin capillary rise formula?",
+     "a": "h = 2 gamma cos theta/(rho g r).",
+     "sourceRefs": [
+      {
+       "id": "openstax-up1",
+       "locator": "ch. 14"
+      },
+      {
+       "id": "kundu-fluid-mechanics",
+       "locator": "surface tension sections"
+      }
+     ]
+    },
+    {
+     "q": "Young's equation?",
+     "a": "gamma_SV = gamma_SL + gamma_LV cos theta.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up1",
+       "locator": "ch. 14"
+      },
+      {
+       "id": "kundu-fluid-mechanics",
+       "locator": "surface tension sections"
+      }
+     ]
+    },
+    {
+     "q": "Contact angle above 90 degrees means?",
+     "a": "Non-wetting; liquid beads and capillary depression.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up1",
+       "locator": "ch. 14"
+      },
+      {
+       "id": "kundu-fluid-mechanics",
+       "locator": "surface tension sections"
+      }
+     ]
+    },
+    {
+     "q": "Bond number compares what?",
+     "a": "Gravity with surface tension, delta rho g L^2/gamma.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up1",
+       "locator": "ch. 14"
+      },
+      {
+       "id": "kundu-fluid-mechanics",
+       "locator": "surface tension sections"
+      }
+     ]
+    },
+    {
+     "q": "Capillary length for water-air is about?",
+     "a": "A few millimetres, sqrt(gamma/(rho g)).",
+     "sourceRefs": [
+      {
+       "id": "openstax-up1",
+       "locator": "ch. 14"
+      },
+      {
+       "id": "kundu-fluid-mechanics",
+       "locator": "surface tension sections"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Droplet radius halves; Laplace pressure:",
+     "options": [
+      "unchanged",
+      "quadruples",
+      "halves",
+      "doubles"
+     ],
+     "answerIndex": 3,
+     "explanation": "Delta p proportional 1/R.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up1",
+       "locator": "ch. 14"
+      },
+      {
+       "id": "kundu-fluid-mechanics",
+       "locator": "surface tension sections"
+      }
+     ]
+    },
+    {
+     "q": "Tube radius doubles; capillary rise:",
+     "options": [
+      "halves",
+      "unchanged",
+      "doubles",
+      "quadruples"
+     ],
+     "answerIndex": 0,
+     "explanation": "h proportional 1/r.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up1",
+       "locator": "ch. 14"
+      },
+      {
+       "id": "kundu-fluid-mechanics",
+       "locator": "surface tension sections"
+      }
+     ]
+    },
+    {
+     "q": "Contact angle 120 degrees in a tube gives:",
+     "options": [
+      "boiling",
+      "depression",
+      "rise",
+      "no meniscus"
+     ],
+     "answerIndex": 1,
+     "explanation": "cos theta negative, so h negative.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up1",
+       "locator": "ch. 14"
+      },
+      {
+       "id": "kundu-fluid-mechanics",
+       "locator": "surface tension sections"
+      }
+     ]
+    },
+    {
+     "q": "Bond number 0.01 means shape set mainly by:",
+     "options": [
+      "inertia",
+      "surface tension",
+      "gravity",
+      "viscous resistance"
+     ],
+     "answerIndex": 1,
+     "explanation": "Bo much less than 1, capillarity dominates.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up1",
+       "locator": "ch. 14"
+      },
+      {
+       "id": "kundu-fluid-mechanics",
+       "locator": "surface tension sections"
+      }
+     ]
+    },
+    {
+     "q": "Surfactants generally do what to gamma?",
+     "options": [
+      "lower it",
+      "make it zero",
+      "no effect",
+      "raise it always"
+     ],
+     "answerIndex": 0,
+     "explanation": "Adsorption lowers interfacial energy.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up1",
+       "locator": "ch. 14"
+      },
+      {
+       "id": "kundu-fluid-mechanics",
+       "locator": "surface tension sections"
+      }
+     ]
+    },
+    {
+     "q": "Soap bubble versus droplet same R and gamma, delta p is:",
+     "options": [
+      "exactly equal",
+      "half",
+      "double",
+      "four times"
+     ],
+     "answerIndex": 2,
+     "explanation": "Bubble has two interfaces: 4 gamma/R versus 2 gamma/R.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up1",
+       "locator": "ch. 14"
+      },
+      {
+       "id": "kundu-fluid-mechanics",
+       "locator": "surface tension sections"
+      }
+     ]
+    }
+   ],
+   "practice": [
+    {
+     "kind": "problem",
+     "title": "Droplet pressure",
+     "prompt": "Water droplet radius 10.0 micrometres, gamma=0.0720 N/m. Find excess pressure.",
+     "solution": "Delta p=2x0.0720/1.00e-5=1.44e4 Pa, about 0.14 atm.",
+     "rubric": "Applies Laplace law with SI conversion.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "openstax-up1",
+       "locator": "ch. 14"
+      },
+      {
+       "id": "kundu-fluid-mechanics",
+       "locator": "surface tension sections"
+      }
+     ]
+    },
+    {
+     "kind": "problem",
+     "title": "Capillary length",
+     "prompt": "Compute capillary length for water-air gamma=0.0720 N/m, delta rho=1000 kg/m^3.",
+     "solution": "lambda=sqrt(0.0720/(1000x9.81))=2.71e-3 m = 2.71 mm.",
+     "rubric": "Correct formula and units.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "openstax-up1",
+       "locator": "ch. 14"
+      },
+      {
+       "id": "kundu-fluid-mechanics",
+       "locator": "surface tension sections"
+      }
+     ]
+    },
+    {
+     "kind": "derivation",
+     "title": "Young equation from energy",
+     "prompt": "Derive Young's equation by minimising interfacial energy for a droplet spreading by dx on a solid.",
+     "solution": "Energy change (gamma_SL-gamma_SV)dx + gamma_LV cos theta dx=0 at equilibrium, giving Young equation.",
+     "rubric": "Energy bookkeeping with geometry factor cos theta.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "openstax-up1",
+       "locator": "ch. 14"
+      },
+      {
+       "id": "kundu-fluid-mechanics",
+       "locator": "surface tension sections"
+      }
+     ]
+    }
+   ],
+   "diagram": {
+    "kind": "geometry",
+    "title": "Capillary rise and contact angle",
+    "description": "Meniscus in tube and droplet contact angles for wetting and non-wetting",
+    "spec": "h=2 gamma cos theta/(rho g r); theta marked at contact line"
+   },
+   "codeExercise": null,
+   "sources": [
+    {
+     "id": "openstax-up1",
+     "locator": "ch. 14"
+    },
+    {
+     "id": "kundu-fluid-mechanics",
+     "locator": "surface tension sections"
+    }
+   ]
+  },
+  {
+   "id": "compressible-flow-sound-in-fluids-shock-structure",
+   "title": "Compressible flow, sound in fluids, shock structure",
+   "entry": "When flow speeds approach the speed of sound, density changes become central and new phenomena appear: choked nozzles, shock waves, and sonic booms. This unit derives sound speed from compressibility, introduces Mach number and isentropic relations, and applies conservation laws across shocks. It connects acoustics, aerodynamics, and thermodynamics in one framework. The key shift from earlier units is that pressure, density, and temperature vary together, so energy equation and equation of state join mass and momentum balance as essential equations.",
+   "study": [
+    {
+     "heading": "Sound speed and compressibility",
+     "body": "Sound is a small pressure disturbance propagating through a compressible fluid; its speed is set by stiffness over inertia, the square root of derivative of pressure with respect to density at constant entropy. For an ideal gas this gives sqrt(gamma R T) with gamma the heat-capacity ratio, so sound speed depends mainly on temperature, not pressure. In liquids bulk modulus is huge, giving speeds around 1500 m/s in water. Acoustic waves carry energy with particle velocity much smaller than wave speed at ordinary intensities, and impedance rho c governs reflection at interfaces. Nonlinear steepening at high amplitude forms shocks, linking acoustics to compressible aerodynamics. Temperature gradients refract sound, explaining shadow zones. When applying these ideas, identify the control volume or material element first, write the balance explicitly, and only then insert numbers with consistent SI units throughout the calculation carefully.",
+     "equations": [
+      "c^2=\\left(\\frac{\\partial p}{\\partial\\rho}\\right)_s",
+      "c=\\sqrt{\\gamma R T}\\ \\mathrm{(ideal\\ gas)}"
+     ]
+    },
+    {
+     "heading": "Mach number and regimes",
+     "body": "Mach number M = v/c classifies flow: incompressible approximations are good below about 0.3, subsonic compressible flow to 0.8, transonic with mixed regions and shocks near 1, supersonic above 1, hypersonic above about 5 where high-temperature chemistry matters. Information travels at sound speed relative to fluid, so in supersonic flow disturbances are confined within a Mach cone of half-angle arcsin(1/M), and upstream influence is impossible. This reverses nozzle behaviour: subsonic flow accelerates in a converging duct, supersonic flow accelerates in a diverging duct, with sonic condition at the throat. Area-Mach relation quantifies isentropic duct flow and underlies rocket nozzle design. Experimental checks should report geometry, fluid properties, temperature, and dimensionless groups, because results obtained in one regime cannot be transferred uncritically to another regime without that supporting information.",
+     "equations": [
+      "M=\\frac{v}{c}",
+      "\\sin\\mu=\\frac{1}{M}"
+     ]
+    },
+    {
+     "heading": "Isentropic relations and stagnation state",
+     "body": "For steady adiabatic reversible flow of ideal gas, stagnation temperature, pressure, and density, the values reached by bringing flow isentropically to rest, relate to static values through Mach number alone. Stagnation temperature is conserved in any adiabatic flow without work, even across shocks, while stagnation pressure falls across irreversible processes and measures loss. Choked flow occurs when throat Mach number reaches one; mass flux then depends only on upstream stagnation state and throat area, not downstream pressure, which limits valves, nozzles, and vacuum systems. Pitot tubes in compressible flow need Rayleigh supersonic correction when a shock stands ahead of the tube. These relations assume calorically perfect gas; variable specific heats correct them at high temperature. The same equations also set the terms for computation: boundary conditions, resolution, and validation against a trusted limiting case matter as much as the solver or formula chosen for the task.",
+     "equations": [
+      "\\frac{T_0}{T}=1+\\frac{\\gamma-1}{2}M^2",
+      "\\frac{p_0}{p}=\\left(1+\\frac{\\gamma-1}{2}M^2\\right)^{\\gamma/(\\gamma-1)}"
+     ]
+    },
+    {
+     "heading": "Normal shocks: Rankine-Hugoniot relations",
+     "body": "A normal shock is a near-discontinuity, a few mean free paths thick, across which mass, momentum, and energy conservation (Rankine-Hugoniot conditions) plus equation of state determine downstream state from upstream Mach number. Supersonic flow becomes subsonic, pressure, temperature, and density jump up, stagnation pressure drops, and entropy rises, so shocks are irreversible despite being adiabatic. Density ratio is bounded even for infinite Mach number in ideal gas, unlike pressure ratio. Weak shocks approach sound waves with entropy rise cubic in strength. Oblique shocks turn flow with smaller losses and are used in supersonic inlets; expansion fans, by contrast, are isentropic and spread out. Shock structure itself needs kinetic theory when continuum gradients become extreme. Checking dimensions, limiting cases, and the size of neglected terms before trusting any numerical result is part of using this material responsibly in practice and in examinations alike.",
+     "equations": [
+      "\\rho_1 u_1=\\rho_2 u_2",
+      "p_1+\\rho_1 u_1^2=p_2+\\rho_2 u_2^2",
+      "h_1+\\tfrac12u_1^2=h_2+\\tfrac12u_2^2"
+     ]
+    },
+    {
+     "heading": "Applications and limits",
+     "body": "Compressible flow governs jet engines, rocket nozzles, gas pipelines, steam turbines, and high-speed flight, plus transient water hammer in liquids where compressibility and pipe elasticity set pressure surges. Safety framing is essential: high-pressure gas systems, shock tubes, and supersonic facilities store large energy and require rated vessels, relief devices, and exclusion procedures. Real-gas effects, condensation in expanding steam or air, chemical reaction at hypersonic temperatures, and boundary-layer shock interaction all modify ideal predictions. Computational fluid dynamics with shock-capturing schemes is standard, validated against wind-tunnel and flight data. The ideal-gas isentropic and shock relations remain the first estimate and sanity check for any such calculation. A useful habit is to state the regime, estimate each term's magnitude, and verify that the neglected effects are genuinely small for the numbers actually being used in the problem.",
+     "equations": [
+      "\\dot m_{\\max}\\propto\\frac{p_0 A^*}{\\sqrt{T_0}}"
+     ]
+    }
+   ],
+   "regime": "Ideal-gas isentropic and shock relations assume calorically perfect gas, adiabatic flow, and continuum conditions. First corrections are variable specific heats, real-gas and chemical effects at high temperature, condensation, and viscous shock-boundary-layer interaction. Incompressible Bernoulli is invalid once Mach number exceeds about 0.3.",
+   "workedExample": {
+    "prompt": "Air at 300 K, gamma = 1.40, R = 287 J/(kg K). Find sound speed and Mach number of flow at 170 m/s.",
+    "solution": "c = sqrt(gamma R T)=sqrt(1.40x287x300)=347 m/s. M=170/347=0.490, subsonic compressible regime.",
+    "answer": "c = 347 m/s; M = 0.490."
+   },
+   "commonErrors": [
+    "Using incompressible Bernoulli at Mach 0.8 or through a shock.",
+    "Assuming stagnation pressure is conserved across a shock; stagnation temperature is, pressure is not.",
+    "Expecting density ratio across a strong normal shock to grow without bound in ideal gas."
+   ],
+   "cards": [
+    {
+     "q": "Sound speed in ideal gas formula?",
+     "a": "c = sqrt(gamma R T).",
+     "sourceRefs": [
+      {
+       "id": "kundu-fluid-mechanics",
+       "locator": "compressible flow chapters"
+      },
+      {
+       "id": "thorne-blandford",
+       "locator": "fluids and elasticity chapters"
+      }
+     ]
+    },
+    {
+     "q": "Mach number definition?",
+     "a": "M = v/c, flow speed over local sound speed.",
+     "sourceRefs": [
+      {
+       "id": "kundu-fluid-mechanics",
+       "locator": "compressible flow chapters"
+      },
+      {
+       "id": "thorne-blandford",
+       "locator": "fluids and elasticity chapters"
+      }
+     ]
+    },
+    {
+     "q": "Mach cone half-angle?",
+     "a": "sin mu = 1/M for M above 1.",
+     "sourceRefs": [
+      {
+       "id": "kundu-fluid-mechanics",
+       "locator": "compressible flow chapters"
+      },
+      {
+       "id": "thorne-blandford",
+       "locator": "fluids and elasticity chapters"
+      }
+     ]
+    },
+    {
+     "q": "Stagnation temperature ratio?",
+     "a": "T0/T = 1 + (gamma-1)M^2/2.",
+     "sourceRefs": [
+      {
+       "id": "kundu-fluid-mechanics",
+       "locator": "compressible flow chapters"
+      },
+      {
+       "id": "thorne-blandford",
+       "locator": "fluids and elasticity chapters"
+      }
+     ]
+    },
+    {
+     "q": "What is choked flow?",
+     "a": "Throat Mach 1; mass flux capped, independent of downstream pressure.",
+     "sourceRefs": [
+      {
+       "id": "kundu-fluid-mechanics",
+       "locator": "compressible flow chapters"
+      },
+      {
+       "id": "thorne-blandford",
+       "locator": "fluids and elasticity chapters"
+      }
+     ]
+    },
+    {
+     "q": "Across normal shock, Mach number goes from?",
+     "a": "Supersonic upstream to subsonic downstream.",
+     "sourceRefs": [
+      {
+       "id": "kundu-fluid-mechanics",
+       "locator": "compressible flow chapters"
+      },
+      {
+       "id": "thorne-blandford",
+       "locator": "fluids and elasticity chapters"
+      }
+     ]
+    },
+    {
+     "q": "Which stagnation quantity drops across shock?",
+     "a": "Stagnation pressure; stagnation temperature conserved adiabatically.",
+     "sourceRefs": [
+      {
+       "id": "kundu-fluid-mechanics",
+       "locator": "compressible flow chapters"
+      },
+      {
+       "id": "thorne-blandford",
+       "locator": "fluids and elasticity chapters"
+      }
+     ]
+    },
+    {
+     "q": "Supersonic flow accelerates in which duct shape?",
+     "a": "Diverging duct; subsonic accelerates in converging duct.",
+     "sourceRefs": [
+      {
+       "id": "kundu-fluid-mechanics",
+       "locator": "compressible flow chapters"
+      },
+      {
+       "id": "thorne-blandford",
+       "locator": "fluids and elasticity chapters"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Air temperature quadruples; sound speed:",
+     "options": [
+      "quadruples",
+      "halves",
+      "unchanged",
+      "doubles"
+     ],
+     "answerIndex": 3,
+     "explanation": "c proportional sqrt(T).",
+     "sourceRefs": [
+      {
+       "id": "kundu-fluid-mechanics",
+       "locator": "compressible flow chapters"
+      },
+      {
+       "id": "thorne-blandford",
+       "locator": "fluids and elasticity chapters"
+      }
+     ]
+    },
+    {
+     "q": "Mach cone half-angle (between flight direction and cone surface) at M=2.00 is:",
+     "options": [
+      "60.0 deg",
+      "15.0 deg",
+      "45.0 deg",
+      "30.0 deg"
+     ],
+     "answerIndex": 3,
+     "explanation": "Half-angle $\\mu=\\arcsin(1/M)=\\arcsin(1/2)=30.0$ degrees (the full cone angle is twice this, 60.0 degrees).",
+     "sourceRefs": [
+      {
+       "id": "kundu-fluid-mechanics",
+       "locator": "compressible flow chapters"
+      },
+      {
+       "id": "thorne-blandford",
+       "locator": "fluids and elasticity chapters"
+      }
+     ]
+    },
+    {
+     "q": "Incompressible approximation is usually acceptable below M about:",
+     "options": [
+      "2.00",
+      "0.800",
+      "0.300",
+      "1.00e0"
+     ],
+     "answerIndex": 2,
+     "explanation": "Density changes about M^2/2, small below 0.3.",
+     "sourceRefs": [
+      {
+       "id": "kundu-fluid-mechanics",
+       "locator": "compressible flow chapters"
+      },
+      {
+       "id": "thorne-blandford",
+       "locator": "fluids and elasticity chapters"
+      }
+     ]
+    },
+    {
+     "q": "Across a normal shock entropy:",
+     "options": [
+      "stays same",
+      "is zero",
+      "increases",
+      "decreases"
+     ],
+     "answerIndex": 2,
+     "explanation": "Shock is irreversible adiabatic compression.",
+     "sourceRefs": [
+      {
+       "id": "kundu-fluid-mechanics",
+       "locator": "compressible flow chapters"
+      },
+      {
+       "id": "thorne-blandford",
+       "locator": "fluids and elasticity chapters"
+      }
+     ]
+    },
+    {
+     "q": "T0/T at M=1.00, gamma=1.40 is:",
+     "options": [
+      "1.20",
+      "2.00",
+      "1.00e0",
+      "1.40"
+     ],
+     "answerIndex": 0,
+     "explanation": "1+0.20x1=1.20.",
+     "sourceRefs": [
+      {
+       "id": "kundu-fluid-mechanics",
+       "locator": "compressible flow chapters"
+      },
+      {
+       "id": "thorne-blandford",
+       "locator": "fluids and elasticity chapters"
+      }
+     ]
+    },
+    {
+     "q": "Choked mass flux increases with upstream:",
+     "options": [
+      "downstream pressure",
+      "p0",
+      "pipe length",
+      "viscosity only"
+     ],
+     "answerIndex": 1,
+     "explanation": "Proportional p0 A*/sqrt(T0).",
+     "sourceRefs": [
+      {
+       "id": "kundu-fluid-mechanics",
+       "locator": "compressible flow chapters"
+      },
+      {
+       "id": "thorne-blandford",
+       "locator": "fluids and elasticity chapters"
+      }
+     ]
+    }
+   ],
+   "practice": [
+    {
+     "kind": "problem",
+     "title": "Stagnation pressure",
+     "prompt": "Air M=0.500, static pressure 100 kPa, gamma=1.40. Find stagnation pressure isentropically.",
+     "solution": "p0/p=(1+0.20x0.250)^{3.50}=1.05^{3.50}=1.186, so p0=119 kPa.",
+     "rubric": "Uses isentropic relation, not incompressible Bernoulli.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "kundu-fluid-mechanics",
+       "locator": "compressible flow chapters"
+      },
+      {
+       "id": "thorne-blandford",
+       "locator": "fluids and elasticity chapters"
+      }
+     ]
+    },
+    {
+     "kind": "problem",
+     "title": "Shock jump estimate",
+     "prompt": "Use Rankine-Hugoniot density ratio formula for M1=2.00, gamma=1.40: rho2/rho1=(gamma+1)M^2/((gamma-1)M^2+2). Compute.",
+     "solution": "Numerator 2.40x4=9.60; denominator 0.40x4+2=3.60; ratio=2.67.",
+     "rubric": "Correct substitution; notes bounded ratio.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "kundu-fluid-mechanics",
+       "locator": "compressible flow chapters"
+      },
+      {
+       "id": "thorne-blandford",
+       "locator": "fluids and elasticity chapters"
+      }
+     ]
+    },
+    {
+     "kind": "derivation",
+     "title": "Sound speed from continuity and momentum",
+     "prompt": "Linearise continuity and Euler equations for small disturbances in still fluid and derive wave equation with c^2=(dp/drho)_s.",
+     "solution": "Perturbations give rho'_tt = c^2 Laplacian rho', identifying wave speed.",
+     "rubric": "Linearisation and adiabatic derivative stated.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "kundu-fluid-mechanics",
+       "locator": "compressible flow chapters"
+      },
+      {
+       "id": "thorne-blandford",
+       "locator": "fluids and elasticity chapters"
+      }
+     ]
+    }
+   ],
+   "diagram": {
+    "kind": "plot",
+    "title": "Mach regimes and shock jump",
+    "description": "Pressure ratio across normal shock versus upstream Mach number",
+    "spec": "x=M1 from 1 to 3, y=p2/p1 from Rankine-Hugoniot, gamma=1.40"
+   },
+   "codeExercise": null,
+   "sources": [
+    {
+     "id": "kundu-fluid-mechanics",
+     "locator": "compressible flow chapters"
+    },
+    {
+     "id": "thorne-blandford",
+     "locator": "fluids and elasticity chapters"
+    }
+   ]
+  },
+  {
+   "id": "elasticity-stress-strain-hooke-s-law-elastic-waves-in-solids",
+   "title": "Elasticity: stress, strain, Hooke's law, elastic waves in solids",
+   "entry": "Solids deform under load and, within limits, spring back. Elasticity quantifies that response with stress, strain, and material constants, predicting deflections of beams, pressure vessels, and the speed of seismic waves. This unit moves from one-dimensional Hooke's law to the stress and strain tensors, isotropic constants, and elastic waves. The same framework, with different constants, describes steel, rock, and bone, and its breakdown defines yielding, fracture, and failure. Knowing the linear regime and its limits is the foundation of structural and geophysical reasoning.",
+   "study": [
+    {
+     "heading": "Stress and strain in one dimension",
+     "body": "Tensile stress is force per unit original area; tensile strain is fractional length change, dimensionless. In the linear elastic region they are proportional through Young's modulus E, material stiffness independent of specimen size. Typical E is about 200 GPa for steel and a few GPa for polymers, while strength, the stress at yielding or fracture, is a separate property orders of magnitude smaller. A stiff material is not necessarily strong, and a strong material is not necessarily tough, which measures energy absorbed to fracture. Elastic strain energy density is one-half stress times strain, stored reversibly. Beyond yield, deformation becomes plastic and permanent, with strain hardening and eventually necking and fracture in ductile metals. Experimental checks should report geometry, fluid properties, temperature, and dimensionless groups, because results obtained in one regime cannot be transferred uncritically to another regime without that supporting information.",
+     "equations": [
+      "\\sigma=\\frac{F}{A}",
+      "\\varepsilon=\\frac{\\Delta L}{L}",
+      "\\sigma=E\\varepsilon"
+     ]
+    },
+    {
+     "heading": "Shear, bulk response, Poisson ratio",
+     "body": "Stretching a rod also contracts it sideways; Poisson ratio nu is minus transverse over axial strain, near 0.3 for many metals and near 0.5 for incompressible rubber. Shear stress produces shear strain through shear modulus G, and hydrostatic pressure produces volume change through bulk modulus K. For isotropic materials only two constants are independent, with relations linking E, G, K, and nu. Anisotropic materials such as wood, composites, and single crystals need more constants and direction-dependent moduli, essential in fibre-reinforced design. Thermal expansion adds strain without stress if unconstrained, or large stress if constrained, a common failure source in rails, pipelines, and electronics packaging. The same equations also set the terms for computation: boundary conditions, resolution, and validation against a trusted limiting case matter as much as the solver or formula chosen for the task.",
+     "equations": [
+      "\\tau=G\\gamma",
+      "K=-V\\frac{dp}{dV}",
+      "E=2G(1+\\nu)"
+     ]
+    },
+    {
+     "heading": "Stress and strain tensors, principal axes",
+     "body": "In three dimensions stress is a symmetric tensor: diagonal components are normal stresses, off-diagonal are shear stresses, and traction on any plane follows by contracting tensor with plane normal. Rotating axes finds principal directions where shear vanishes and normal stresses are extremal; maximum shear is half difference of extreme principal stresses. Strain tensor similarly describes small deformations, with compatibility conditions ensuring a continuous displacement field. Mohr's circle visualises stress transformation in two dimensions and failure criteria such as von Mises combine principal stresses into equivalent stress for yielding. Equilibrium equations, strain-displacement relations, and Hooke's law together form the boundary-value problem solved analytically in simple geometries and numerically by finite elements in general. Checking dimensions, limiting cases, and the size of neglected terms before trusting any numerical result is part of using this material responsibly in practice and in examinations alike.",
+     "equations": [
+      "t_i=\\sigma_{ij}n_j",
+      "\\varepsilon_{ij}=\\tfrac12(\\partial_i u_j+\\partial_j u_i)"
+     ]
+    },
+    {
+     "heading": "Beams, torsion, and structures preview",
+     "body": "Bending a beam stretches outer fibres and compresses inner ones, with neutral axis between; stress varies linearly through depth and deflection depends on E times second moment of area. Placing material far from neutral axis, as in I-beams and hollow tubes, gives stiffness efficiently. Torsion of a shaft produces shear stress proportional to radius, with angle of twist set by G and polar moment. Buckling is a geometric instability: slender columns fail by sideways deflection below material yield, governed by Euler load inversely proportional to length squared. These structural formulas assume linear elasticity, small deflections, and slender geometry; thick, short, or large-deflection members need fuller theory or computation. A useful habit is to state the regime, estimate each term's magnitude, and verify that the neglected effects are genuinely small for the numbers actually being used in the problem.",
+     "equations": [
+      "\\sigma=-\\frac{My}{I}",
+      "P_{\\mathrm{cr}}=\\frac{\\pi^2EI}{L^2}"
+     ]
+    },
+    {
+     "heading": "Elastic waves in solids",
+     "body": "Disturbances propagate as compressional (P) waves, particle motion along propagation, and shear (S) waves, particle motion transverse, with speeds set by moduli over density. P waves are faster; liquids support P but not S waves because they have no shear modulus, which is how seismology inferred Earth's liquid outer core from S-wave shadow zones. Surface Rayleigh waves travel slower and cause much earthquake damage. Wave reflection and refraction at interfaces follow impedance contrasts, basis of seismic exploration and ultrasonic testing. Safety framing applies to structural testing and seismic work: stored elastic energy and falling loads require exclusion and rated fixtures. Attenuation and dispersion in real materials modify ideal wave propagation. When applying these ideas, identify the control volume or material element first, write the balance explicitly, and only then insert numbers with consistent SI units throughout the calculation carefully.",
+     "equations": [
+      "c_P=\\sqrt{\\frac{K+\\tfrac43G}{\\rho}}",
+      "c_S=\\sqrt{\\frac{G}{\\rho}}"
+     ]
+    }
+   ],
+   "regime": "Linear elasticity needs small strains, stresses below yield, and homogeneous material at the scale considered. First corrections are plasticity, viscoelastic creep, anisotropy, large deformation, and fracture mechanics near cracks. Wave speeds assume isotropic continuum; layering and attenuation modify seismic and ultrasonic propagation.",
+   "workedExample": {
+    "prompt": "Steel rod E = 200 GPa, length 2.00 m, area 1.00e-4 m^2, tensile force 10.0 kN. Find stress, strain, extension.",
+    "solution": "Stress = 1.00e4/1.00e-4 = 1.00e8 Pa = 100 MPa. Strain = sigma/E = 1.00e8/2.00e11 = 5.00e-4. Extension = strain x L = 1.00e-3 m = 1.00 mm.",
+    "answer": "100 MPa, strain 5.00e-4, extension 1.00 mm."
+   },
+   "commonErrors": [
+    "Confusing stiffness (modulus) with strength (yield or fracture stress).",
+    "Using E where shear or bulk modulus is required, or ignoring Poisson contraction.",
+    "Applying Euler buckling or beam formulas outside slender, small-deflection regime."
+   ],
+   "cards": [
+    {
+     "q": "Young's modulus definition?",
+     "a": "E = stress/strain in linear uniaxial tension.",
+     "sourceRefs": [
+      {
+       "id": "thorne-blandford",
+       "locator": "fluids and elasticity chapters"
+      },
+      {
+       "id": "openstax-up1",
+       "locator": "ch. 12"
+      }
+     ]
+    },
+    {
+     "q": "Poisson ratio definition?",
+     "a": "nu = -transverse strain/axial strain.",
+     "sourceRefs": [
+      {
+       "id": "thorne-blandford",
+       "locator": "fluids and elasticity chapters"
+      },
+      {
+       "id": "openstax-up1",
+       "locator": "ch. 12"
+      }
+     ]
+    },
+    {
+     "q": "Relation E, G, nu for isotropic solid?",
+     "a": "E = 2G(1+nu).",
+     "sourceRefs": [
+      {
+       "id": "thorne-blandford",
+       "locator": "fluids and elasticity chapters"
+      },
+      {
+       "id": "openstax-up1",
+       "locator": "ch. 12"
+      }
+     ]
+    },
+    {
+     "q": "Principal stresses are what?",
+     "a": "Normal stresses on planes where shear stress vanishes; extremal values.",
+     "sourceRefs": [
+      {
+       "id": "thorne-blandford",
+       "locator": "fluids and elasticity chapters"
+      },
+      {
+       "id": "openstax-up1",
+       "locator": "ch. 12"
+      }
+     ]
+    },
+    {
+     "q": "Elastic strain energy density uniaxial?",
+     "a": "u = sigma^2/(2E) = E epsilon^2/2.",
+     "sourceRefs": [
+      {
+       "id": "thorne-blandford",
+       "locator": "fluids and elasticity chapters"
+      },
+      {
+       "id": "openstax-up1",
+       "locator": "ch. 12"
+      }
+     ]
+    },
+    {
+     "q": "Shear wave speed formula?",
+     "a": "c_S = sqrt(G/rho).",
+     "sourceRefs": [
+      {
+       "id": "thorne-blandford",
+       "locator": "fluids and elasticity chapters"
+      },
+      {
+       "id": "openstax-up1",
+       "locator": "ch. 12"
+      }
+     ]
+    },
+    {
+     "q": "Why no S waves through liquid core?",
+     "a": "Liquids have zero shear modulus.",
+     "sourceRefs": [
+      {
+       "id": "thorne-blandford",
+       "locator": "fluids and elasticity chapters"
+      },
+      {
+       "id": "openstax-up1",
+       "locator": "ch. 12"
+      }
+     ]
+    },
+    {
+     "q": "Euler buckling load scaling with length?",
+     "a": "P_cr proportional 1/L^2.",
+     "sourceRefs": [
+      {
+       "id": "thorne-blandford",
+       "locator": "fluids and elasticity chapters"
+      },
+      {
+       "id": "openstax-up1",
+       "locator": "ch. 12"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Stress 200 MPa, E=200 GPa. Strain is:",
+     "options": [
+      "1.00e-2",
+      "1.00e-1",
+      "1.00e0",
+      "1.00e-3"
+     ],
+     "answerIndex": 3,
+     "explanation": "200e6/200e9=0.00100.",
+     "sourceRefs": [
+      {
+       "id": "thorne-blandford",
+       "locator": "fluids and elasticity chapters"
+      },
+      {
+       "id": "openstax-up1",
+       "locator": "ch. 12"
+      }
+     ]
+    },
+    {
+     "q": "Doubling rod area at fixed force halves:",
+     "options": [
+      "stress",
+      "modulus",
+      "density",
+      "length"
+     ],
+     "answerIndex": 0,
+     "explanation": "Stress=F/A.",
+     "sourceRefs": [
+      {
+       "id": "thorne-blandford",
+       "locator": "fluids and elasticity chapters"
+      },
+      {
+       "id": "openstax-up1",
+       "locator": "ch. 12"
+      }
+     ]
+    },
+    {
+     "q": "Poisson ratio near 0.500 indicates nearly:",
+     "options": [
+      "plastic",
+      "strongly anisotropic",
+      "incompressible",
+      "rigid"
+     ],
+     "answerIndex": 2,
+     "explanation": "Volume nearly conserved in deformation.",
+     "sourceRefs": [
+      {
+       "id": "thorne-blandford",
+       "locator": "fluids and elasticity chapters"
+      },
+      {
+       "id": "openstax-up1",
+       "locator": "ch. 12"
+      }
+     ]
+    },
+    {
+     "q": "P waves compared with S waves in solid are:",
+     "options": [
+      "absent",
+      "faster",
+      "slower",
+      "exactly equal"
+     ],
+     "answerIndex": 1,
+     "explanation": "c_P exceeds c_S for positive moduli.",
+     "sourceRefs": [
+      {
+       "id": "thorne-blandford",
+       "locator": "fluids and elasticity chapters"
+      },
+      {
+       "id": "openstax-up1",
+       "locator": "ch. 12"
+      }
+     ]
+    },
+    {
+     "q": "Column length doubles; Euler critical load becomes:",
+     "options": [
+      "quarter",
+      "unchanged",
+      "double",
+      "half"
+     ],
+     "answerIndex": 0,
+     "explanation": "P_cr proportional 1/L^2.",
+     "sourceRefs": [
+      {
+       "id": "thorne-blandford",
+       "locator": "fluids and elasticity chapters"
+      },
+      {
+       "id": "openstax-up1",
+       "locator": "ch. 12"
+      }
+     ]
+    },
+    {
+     "q": "Units of Young's modulus are:",
+     "options": [
+      "N/m",
+      "Pa",
+      "J",
+      "dimensionless"
+     ],
+     "answerIndex": 1,
+     "explanation": "Modulus is stress over dimensionless strain, pascals.",
+     "sourceRefs": [
+      {
+       "id": "thorne-blandford",
+       "locator": "fluids and elasticity chapters"
+      },
+      {
+       "id": "openstax-up1",
+       "locator": "ch. 12"
+      }
+     ]
+    }
+   ],
+   "practice": [
+    {
+     "kind": "problem",
+     "title": "Thermal stress",
+     "prompt": "Steel bar E=200 GPa, expansion coefficient 12.0e-6 /K, fully constrained, heated 50.0 K. Estimate stress magnitude.",
+     "solution": "sigma=E alpha delta T=200e9x12.0e-6x50.0=1.20e8 Pa=120 MPa compressive.",
+     "rubric": "Recognises constrained expansion as strain prevented.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "thorne-blandford",
+       "locator": "fluids and elasticity chapters"
+      },
+      {
+       "id": "openstax-up1",
+       "locator": "ch. 12"
+      }
+     ]
+    },
+    {
+     "kind": "problem",
+     "title": "Seismic speeds",
+     "prompt": "Rock rho=2700 kg/m^3, G=30.0 GPa, K=50.0 GPa. Find c_S and c_P.",
+     "solution": "c_S=sqrt(30.0e9/2700)=3.33 km/s. c_P=sqrt((50.0+40.0)e9/2700)=5.77 km/s.",
+     "rubric": "Uses both moduli correctly.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "thorne-blandford",
+       "locator": "fluids and elasticity chapters"
+      },
+      {
+       "id": "openstax-up1",
+       "locator": "ch. 12"
+      }
+     ]
+    },
+    {
+     "kind": "derivation",
+     "title": "Bending stress linearity",
+     "prompt": "Explain from strain geometry why bending stress varies linearly through beam depth.",
+     "solution": "Arc lengths differ proportionally to distance y from neutral axis, so strain=-y/R curvature; Hooke gives sigma=E strain linear in y.",
+     "rubric": "Geometric strain argument plus Hooke.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "thorne-blandford",
+       "locator": "fluids and elasticity chapters"
+      },
+      {
+       "id": "openstax-up1",
+       "locator": "ch. 12"
+      }
+     ]
+    }
+   ],
+   "diagram": {
+    "kind": "geometry",
+    "title": "Stress-strain and elastic waves",
+    "description": "Stress-strain curve with elastic slope E, yield, and P/S wave particle motion",
+    "spec": "x=strain, y=stress; slope E; wave sketches labelled c_P, c_S"
+   },
+   "codeExercise": null,
+   "sources": [
+    {
+     "id": "thorne-blandford",
+     "locator": "fluids and elasticity chapters"
+    },
+    {
+     "id": "openstax-up1",
+     "locator": "ch. 12"
+    }
+   ]
+  },
+  {
+   "id": "rheology-soft-matter-introduction-viscoelasticity-polymers-previ",
+   "title": "Rheology & soft matter introduction: viscoelasticity, polymers preview",
+   "entry": "Many everyday materials are neither simple solids nor simple liquids: dough stretches and flows, paint thins under the brush, blood shear-thins in vessels. Rheology studies flow and deformation of such soft matter, where elasticity and viscosity coexist and response depends on timescale. This unit introduces viscoelastic models, relaxation times, shear-thinning and yield stress, and a preview of polymer physics. The organising idea is Deborah number: whether a material looks solid or liquid depends on how fast you probe it compared with its internal relaxation.",
+   "study": [
+    {
+     "heading": "Viscoelasticity and relaxation time",
+     "body": "A viscoelastic material stores part of deformation energy elastically and dissipates part viscously. In stress relaxation, imposed strain produces stress decaying over relaxation time tau; in creep, imposed stress produces strain growing then partly recovering. Maxwell model, spring and dashpot in series, captures relaxation; Kelvin-Voigt, in parallel, captures creep retardation; real materials need spectra of timescales. Deborah number De = tau over observation time decides appearance: large De looks solid, small De looks liquid, near one is the interesting viscoelastic regime. Silly putty bounces when struck fast and flows when left, a tabletop demonstration. Temperature shifts relaxation times strongly, basis of time-temperature superposition in polymer testing. The same equations also set the terms for computation: boundary conditions, resolution, and validation against a trusted limiting case matter as much as the solver or formula chosen for the task.",
+     "equations": [
+      "\\mathrm{De}=\\frac{\\tau}{t_{\\mathrm{obs}}}",
+      "\\sigma(t)=\\sigma_0 e^{-t/\\tau}\\ \\mathrm{(Maxwell)}"
+     ]
+    },
+    {
+     "heading": "Oscillatory rheometry: storage and loss moduli",
+     "body": "Applying sinusoidal strain and measuring stress amplitude and phase gives storage modulus G prime, elastic response in phase, and loss modulus G double-prime, viscous response out of phase. Their ratio tan delta measures damping; crossover frequency where they equal estimates inverse relaxation time. Frequency sweeps reveal plateaus from entanglements or networks and terminal flow at low frequency for uncrosslinked polymers. Rheometers must avoid wall slip, edge fracture, and instrument inertia, and samples need controlled temperature and loading history. Safety framing: rotating fixtures, hot melts, and pressurised capillaries require guards and thermal protection. Linear viscoelastic measurements use small strain; large-amplitude oscillatory shear probes nonlinear structure breakdown in gels and emulsions. Checking dimensions, limiting cases, and the size of neglected terms before trusting any numerical result is part of using this material responsibly in practice and in examinations alike.",
+     "equations": [
+      "G^*=G'+iG''",
+      "\\tan\\delta=\\frac{G''}{G'}"
+     ]
+    },
+    {
+     "heading": "Non-Newtonian flow: thinning, thickening, yield",
+     "body": "Apparent viscosity often depends on shear rate. Shear-thinning materials, paints, blood, polymer solutions, flow easier when sheared as structure aligns or breaks; power-law model captures viscosity falling as shear rate to negative exponent. Shear-thickening suspensions, cornstarch in water, jam under rapid deformation. Yield-stress materials, toothpaste, mayonnaise, mud, behave solid-like below yield stress and flow above, modelled by Bingham or Herschel-Bulkley equations. Thixotropy adds time dependence: structure breaks under shear and rebuilds at rest, important in drilling fluids and printing inks. Pipe-flow formulas from Newtonian theory must be re-derived with the constitutive law; using water-like viscosity for such fluids misestimates pressure drop badly. A useful habit is to state the regime, estimate each term's magnitude, and verify that the neglected effects are genuinely small for the numbers actually being used in the problem.",
+     "equations": [
+      "\\tau=K\\dot\\gamma^{\\,n}",
+      "\\tau=\\tau_y+K\\dot\\gamma^{\\,n}\\ \\mathrm{(Herschel\\!-\\!Bulkley)}"
+     ]
+    },
+    {
+     "heading": "Polymers: coils, entanglement, rubber elasticity",
+     "body": "A polymer chain in solution adopts a random coil whose size grows as square root of number of segments, modified by solvent quality. Above overlap concentration coils interpenetrate; entanglements act as temporary crosslinks giving plateau modulus and very long relaxation, with viscosity rising steeply with molecular weight. Crosslinked networks form rubber: elasticity is entropic, modulus proportional to crosslink density times kT, and heating a stretched rubber band increases tension, opposite to metals. Glass transition temperature separates glassy brittle response from rubbery behaviour and is rate-dependent. These ideas underpin plastics, adhesives, gels, and biological filaments, where molecular architecture is a design variable. When applying these ideas, identify the control volume or material element first, write the balance explicitly, and only then insert numbers with consistent SI units throughout the calculation carefully.",
+     "equations": [
+      "R\\sim aN^{1/2}",
+      "G\\sim\\nu_x k_B T"
+     ]
+    },
+    {
+     "heading": "Soft matter scope and scaling",
+     "body": "Soft matter includes colloids, emulsions, foams, gels, liquid crystals, and active matter, unified by large response to small stresses, thermal fluctuations mattering at particle scale, and structure spanning nanometres to millimetres. Brownian motion competes with gravity and shear, measured by Peclet number; self-assembly builds structure from weak interactions. Scaling laws and dimensionless groups, Deborah, Weissenberg, capillary, Peclet, organise behaviour across systems. Characterisation combines rheometry, microscopy, and scattering. Applications include food, cosmetics, drug delivery, coatings, and soft robotics. Models are constitutive approximations fitted in regime, not universal laws; extrapolation in shear rate, temperature, or concentration without validation is the standard error. Experimental checks should report geometry, fluid properties, temperature, and dimensionless groups, because results obtained in one regime cannot be transferred uncritically to another regime without that supporting information.",
+     "equations": [
+      "\\mathrm{Pe}=\\frac{\\dot\\gamma a^2}{D}",
+      "\\mathrm{Wi}=\\tau\\dot\\gamma"
+     ]
+    }
+   ],
+   "regime": "Linear viscoelastic models hold at small strain and fixed temperature and structure. First corrections are nonlinear strain response, thixotropic restructuring, wall slip, and broad relaxation spectra replacing single tau. Constitutive laws are fitted in regime; extrapolation in rate, temperature, or concentration needs validation.",
+   "workedExample": {
+    "prompt": "A Maxwell material has modulus G = 1.00e5 Pa and viscosity eta = 1.00e6 Pa s. Find relaxation time and stress after one relaxation time from initial 10.0 kPa at fixed strain.",
+    "solution": "tau = eta/G = 10.0 s. Stress decays exp(-t/tau); at t=tau, sigma=10.0/e=3.68 kPa.",
+    "answer": "tau = 10.0 s; stress 3.68 kPa."
+   },
+   "commonErrors": [
+    "Calling a material simply solid or liquid without stating timescale or Deborah number.",
+    "Using Newtonian pipe-flow viscosity for shear-thinning or yield-stress fluids.",
+    "Interpreting G prime alone without G double-prime and frequency."
+   ],
+   "cards": [
+    {
+     "q": "Deborah number definition?",
+     "a": "De = relaxation time/observation time.",
+     "sourceRefs": [
+      {
+       "id": "thorne-blandford",
+       "locator": "fluids and elasticity chapters"
+      },
+      {
+       "id": "kundu-fluid-mechanics",
+       "locator": "non-Newtonian sections"
+      }
+     ]
+    },
+    {
+     "q": "Maxwell model elements?",
+     "a": "Spring and dashpot in series; captures stress relaxation.",
+     "sourceRefs": [
+      {
+       "id": "thorne-blandford",
+       "locator": "fluids and elasticity chapters"
+      },
+      {
+       "id": "kundu-fluid-mechanics",
+       "locator": "non-Newtonian sections"
+      }
+     ]
+    },
+    {
+     "q": "Storage versus loss modulus?",
+     "a": "G' elastic in-phase response; G'' viscous out-of-phase response.",
+     "sourceRefs": [
+      {
+       "id": "thorne-blandford",
+       "locator": "fluids and elasticity chapters"
+      },
+      {
+       "id": "kundu-fluid-mechanics",
+       "locator": "non-Newtonian sections"
+      }
+     ]
+    },
+    {
+     "q": "Shear-thinning means what?",
+     "a": "Apparent viscosity falls as shear rate rises.",
+     "sourceRefs": [
+      {
+       "id": "thorne-blandford",
+       "locator": "fluids and elasticity chapters"
+      },
+      {
+       "id": "kundu-fluid-mechanics",
+       "locator": "non-Newtonian sections"
+      }
+     ]
+    },
+    {
+     "q": "Yield stress material behaviour?",
+     "a": "Solid-like below tau_y, flows above it.",
+     "sourceRefs": [
+      {
+       "id": "thorne-blandford",
+       "locator": "fluids and elasticity chapters"
+      },
+      {
+       "id": "kundu-fluid-mechanics",
+       "locator": "non-Newtonian sections"
+      }
+     ]
+    },
+    {
+     "q": "Rubber elasticity origin?",
+     "a": "Entropic; modulus about crosslink density times k_B T.",
+     "sourceRefs": [
+      {
+       "id": "thorne-blandford",
+       "locator": "fluids and elasticity chapters"
+      },
+      {
+       "id": "kundu-fluid-mechanics",
+       "locator": "non-Newtonian sections"
+      }
+     ]
+    },
+    {
+     "q": "Polymer coil size scaling ideal chain?",
+     "a": "R proportional sqrt(N).",
+     "sourceRefs": [
+      {
+       "id": "thorne-blandford",
+       "locator": "fluids and elasticity chapters"
+      },
+      {
+       "id": "kundu-fluid-mechanics",
+       "locator": "non-Newtonian sections"
+      }
+     ]
+    },
+    {
+     "q": "Weissenberg number?",
+     "a": "Wi = tau times shear rate; elastic versus flow timescale.",
+     "sourceRefs": [
+      {
+       "id": "thorne-blandford",
+       "locator": "fluids and elasticity chapters"
+      },
+      {
+       "id": "kundu-fluid-mechanics",
+       "locator": "non-Newtonian sections"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "tau=10 s, observation 0.1 s. Deborah number is:",
+     "options": [
+      "1",
+      "0.01",
+      "1000",
+      "100"
+     ],
+     "answerIndex": 3,
+     "explanation": "De=10/0.1=100, solid-like response.",
+     "sourceRefs": [
+      {
+       "id": "thorne-blandford",
+       "locator": "fluids and elasticity chapters"
+      },
+      {
+       "id": "kundu-fluid-mechanics",
+       "locator": "non-Newtonian sections"
+      }
+     ]
+    },
+    {
+     "q": "Maxwell stress after 2 tau is initial times:",
+     "options": [
+      "0.135",
+      "0.500",
+      "0.736",
+      "0.368"
+     ],
+     "answerIndex": 0,
+     "explanation": "exp(-2)=0.135.",
+     "sourceRefs": [
+      {
+       "id": "thorne-blandford",
+       "locator": "fluids and elasticity chapters"
+      },
+      {
+       "id": "kundu-fluid-mechanics",
+       "locator": "non-Newtonian sections"
+      }
+     ]
+    },
+    {
+     "q": "Power-law index n=0.5 indicates:",
+     "options": [
+      "Newtonian",
+      "yield only",
+      "shear-thickening",
+      "shear-thinning"
+     ],
+     "answerIndex": 3,
+     "explanation": "n below 1 is shear-thinning.",
+     "sourceRefs": [
+      {
+       "id": "thorne-blandford",
+       "locator": "fluids and elasticity chapters"
+      },
+      {
+       "id": "kundu-fluid-mechanics",
+       "locator": "non-Newtonian sections"
+      }
+     ]
+    },
+    {
+     "q": "tan delta above 1 means response mainly:",
+     "options": [
+      "elastic",
+      "viscous",
+      "incompressible",
+      "glassy"
+     ],
+     "answerIndex": 1,
+     "explanation": "G'' exceeds G'.",
+     "sourceRefs": [
+      {
+       "id": "thorne-blandford",
+       "locator": "fluids and elasticity chapters"
+      },
+      {
+       "id": "kundu-fluid-mechanics",
+       "locator": "non-Newtonian sections"
+      }
+     ]
+    },
+    {
+     "q": "Heating stretched rubber ideally:",
+     "options": [
+      "lowers tension",
+      "no change",
+      "raises tension",
+      "melts instantly"
+     ],
+     "answerIndex": 2,
+     "explanation": "Entropic elasticity, G proportional T.",
+     "sourceRefs": [
+      {
+       "id": "thorne-blandford",
+       "locator": "fluids and elasticity chapters"
+      },
+      {
+       "id": "kundu-fluid-mechanics",
+       "locator": "non-Newtonian sections"
+      }
+     ]
+    },
+    {
+     "q": "Entanglements in polymer melt cause:",
+     "options": [
+      "crystallisation always",
+      "no relaxation",
+      "plateau modulus",
+      "zero viscosity"
+     ],
+     "answerIndex": 2,
+     "explanation": "Temporary network gives elastic plateau.",
+     "sourceRefs": [
+      {
+       "id": "thorne-blandford",
+       "locator": "fluids and elasticity chapters"
+      },
+      {
+       "id": "kundu-fluid-mechanics",
+       "locator": "non-Newtonian sections"
+      }
+     ]
+    }
+   ],
+   "practice": [
+    {
+     "kind": "problem",
+     "title": "Creep estimate",
+     "prompt": "Kelvin-Voigt element G=2.00e4 Pa, eta=2.00e5 Pa s, stress 1.00 kPa. Find retardation time and long-time strain.",
+     "solution": "tau=eta/G=10.0 s. Long-time strain=sigma/G=0.0500, approached exponentially.",
+     "rubric": "Distinguishes creep from relaxation model.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "thorne-blandford",
+       "locator": "fluids and elasticity chapters"
+      },
+      {
+       "id": "kundu-fluid-mechanics",
+       "locator": "non-Newtonian sections"
+      }
+     ]
+    },
+    {
+     "kind": "simulation",
+     "title": "Relaxation spectrum",
+     "prompt": "Plot Maxwell stress decay for tau=1,10,100 s over 0-50 s and identify which appears solid on 1 s timescale.",
+     "solution": "tau=100 s barely decays in 1 s (solid-like); tau=1 s relaxes (liquid-like).",
+     "rubric": "Code plots or tabulates exp(-t/tau) with interpretation.",
+     "code": "import numpy as np\nt=np.linspace(0,50,6)\nfor tau in [1,10,100]:\n    print(tau,np.exp(-t/tau))",
+     "sourceRefs": [
+      {
+       "id": "thorne-blandford",
+       "locator": "fluids and elasticity chapters"
+      },
+      {
+       "id": "kundu-fluid-mechanics",
+       "locator": "non-Newtonian sections"
+      }
+     ]
+    },
+    {
+     "kind": "problem",
+     "title": "Yield stress pipe start",
+     "prompt": "Estimate pressure to start Bingham fluid tau_y=50.0 Pa in pipe radius 0.0200 m, length 5.00 m using wall shear balance delta p=2 L tau_y/R.",
+     "solution": "delta p=2x5.00x50.0/0.0200=2.50e4 Pa=25.0 kPa.",
+     "rubric": "Force balance at yield; flow above needs full model.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "thorne-blandford",
+       "locator": "fluids and elasticity chapters"
+      },
+      {
+       "id": "kundu-fluid-mechanics",
+       "locator": "non-Newtonian sections"
+      }
+     ]
+    }
+   ],
+   "diagram": {
+    "kind": "plot",
+    "title": "Storage and loss moduli",
+    "description": "G prime and G double-prime versus frequency with crossover",
+    "spec": "log-log x=frequency, y=modulus; crossover at omega tau about 1"
+   },
+   "codeExercise": {
+    "title": "Maxwell relaxation",
+    "prompt": "Compute sigma/sigma0=exp(-t/tau) for tau=10 at t=0,10,20,30 and print rounded to 3 decimals.",
+    "starter": "import math\ntau=10\nfor t in [0,10,20,30]:\n    pass",
+    "expected": "1.000, 0.368, 0.135, 0.050"
+   },
+   "sources": [
+    {
+     "id": "thorne-blandford",
+     "locator": "fluids and elasticity chapters"
+    },
+    {
+     "id": "kundu-fluid-mechanics",
+     "locator": "non-Newtonian sections"
+    }
+   ]
+  }
+ ]
+}

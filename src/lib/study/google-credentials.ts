@@ -10,6 +10,7 @@ import {
   isMathHost,
   isLiteratureHost,
   isFaithTechHost,
+  isPhysicsHost,
   isStudyHost,
 } from './hosts'
 
@@ -57,6 +58,9 @@ export interface GoogleCredentialsEnv {
   /** Faith Tech project (own Google Cloud project, inert until set). */
   FAITHTECH_GOOGLE_CLIENT_ID?: string
   FAITHTECH_GOOGLE_CLIENT_SECRET?: string
+  /** Physics project. */
+  PHYSICS_GOOGLE_CLIENT_ID?: string
+  PHYSICS_GOOGLE_CLIENT_SECRET?: string
 }
 
 export interface GoogleCredentials {
@@ -126,6 +130,9 @@ export function googleCredentialsForHost(
   }
   if (isFaithTechHost(host)) {
     return pair(env.FAITHTECH_GOOGLE_CLIENT_ID, env.FAITHTECH_GOOGLE_CLIENT_SECRET)
+  }
+  if (isPhysicsHost(host)) {
+    return pair(env.PHYSICS_GOOGLE_CLIENT_ID, env.PHYSICS_GOOGLE_CLIENT_SECRET)
   }
   if (isStudyHost(host) || isDevServingHost(host)) {
     return pair(env.GOOGLE_CLIENT_ID, env.GOOGLE_CLIENT_SECRET)

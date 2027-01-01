@@ -406,7 +406,7 @@ export function fetchVideoMetadata(): Promise<VideoMetadata> {
 
 /** Same-origin API URL for a lecture file (signed-token gated). */
 export function lectureFileUrl(
-  section: StudySection,
+  section: string,
   unitId: string,
   file: string,
 ): string {

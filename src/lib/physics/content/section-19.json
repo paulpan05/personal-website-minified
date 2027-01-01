@@ -1,0 +1,3091 @@
+{
+ "sectionIndex": 19,
+ "units": [
+  {
+   "id": "equivalence-principle-tidal-gravity-gravitational-redshift",
+   "title": "Equivalence principle, tidal gravity, gravitational redshift",
+   "entry": "Drop two different objects in a vacuum and, to extraordinary precision, they fall together. That simple fact suggests gravity is not an ordinary force pulling harder on heavier things, but a feature of the paths available through spacetime itself. A freely falling lift feels weightless inside, while a rocket accelerating in empty space mimics standing on Earth. The mimicry is not perfect over large regions: neighbouring falling objects drift toward or away from each other. Those tidal drifts, and the slowing of clocks deeper in gravity, are the measurable clues general relativity is built to explain.",
+   "study": [
+    {
+     "heading": "Free fall erases gravity locally",
+     "body": "The weak equivalence principle states that inertial mass, which resists acceleration, and gravitational mass, which responds to gravity, are proportional for every material, so all test bodies fall with the same acceleration in a given field. Einstein's stronger idea is local: in a sufficiently small freely falling laboratory, over a sufficiently short time, the laws of physics take their special-relativistic form and gravity disappears from local experiments. Conversely, a uniformly accelerating laboratory in flat spacetime is locally indistinguishable from one resting in a uniform gravitational field. This is why astronauts in orbit are weightless although Earth's gravity there is almost as strong as at the surface: station, crew, and loose objects all follow nearly the same free-fall trajectory together, so no support force is needed between them.",
+     "equations": [
+      "m_{\\mathrm{inertial}}\\,a=m_{\\mathrm{gravitational}}\\,g",
+      "a=g\\quad\\text{independent of composition}"
+     ]
+    },
+    {
+     "heading": "Tides are what cannot be transformed away",
+     "body": "A uniform field can be removed by falling with it, but a real field varies from place to place. Two particles separated vertically near Earth experience slightly different accelerations, so their separation grows; two separated horizontally fall along converging directions toward Earth's centre, so their separation shrinks. This relative acceleration is tidal gravity, and no choice of a single falling frame removes it for an extended laboratory. Tides are therefore the operational signature of curvature: they measure how nearby free-fall paths deviate from one another. Ocean tides are the familiar large-scale version, driven mainly by the Moon's differential pull across Earth, but the same idea applied to a one-metre laboratory gives a tiny, in-principle measurable relative acceleration that encodes the local curvature components.",
+     "equations": [
+      "\\Delta a_{\\mathrm{vertical}}\\approx\\frac{2GM}{r^{3}}\\,\\Delta r",
+      "\\Delta a_{\\mathrm{horizontal}}\\approx-\\frac{GM}{r^{3}}\\,\\Delta x"
+     ]
+    },
+    {
+     "heading": "Clocks run slower deeper in a potential",
+     "body": "Apply energy conservation to a photon climbing out of a gravitational field, or compare identical clocks at different heights, and a definite prediction follows: light emitted lower down arrives higher up shifted to lower frequency, a gravitational redshift, and a clock deeper in the potential ticks more slowly as judged from higher up. In the weak-field limit the fractional shift is the potential difference divided by c squared. The effect is minute on Earth, of order ten to the minus fifteen over a building height, yet it is routinely relevant for precision timekeeping and satellite navigation, where accumulated clock-rate differences would otherwise spoil positions. Crucially, it is not that the clock mechanism is disturbed; proper time itself, the time a clock measures along its own path, depends on where that path goes.",
+     "equations": [
+      "\\frac{\\Delta\\nu}{\\nu}\\approx-\\frac{\\Delta\\Phi}{c^{2}}=-\\frac{gh}{c^{2}}",
+      "d\\tau\\approx\\left(1+\\frac{\\Phi}{c^{2}}\\right)dt"
+     ]
+    },
+    {
+     "heading": "From equivalence to geometry",
+     "body": "The equivalence principle reframes the problem: if free fall is the natural, force-free state, and all bodies share it regardless of composition, then free-fall trajectories should be the straightest possible paths, geodesics, of a curved spacetime geometry. Mass and energy determine that geometry; geometry determines the geodesics. A planet is not pulled around the Sun by a force acting across space in this picture; it follows the straightest path available in spacetime curved by the Sun. What we call weight is the support force preventing us from following our geodesic through Earth's surface. This geometric reading also explains why light, having no rest mass, still bends near the Sun: it follows null geodesics, the paths of zero spacetime interval, which curvature deflects just as it deflects material trajectories.",
+     "equations": [
+      "\\text{mass-energy}\\;\\longrightarrow\\;\\text{curvature}\\;\\longrightarrow\\;\\text{geodesics}"
+     ]
+    },
+    {
+     "heading": "Tests and precision",
+     "body": "Equivalence has been tested by comparing accelerations of different materials toward Earth and the Sun, by lunar laser ranging, and by space experiments, with no composition-dependent difference found at levels around a part in ten to the fifteen in the best tests. Gravitational redshift has been measured with tower experiments using the Mossbauer effect, with hydrogen masers on rockets, and continuously in satellite clock comparisons. These tests matter because many alternative theories of gravity predict small violations: a fifth force coupling to composition, or clocks responding differently to potential than rods. So far the geometric theory survives. The remaining frontier is not whether equivalence holds at accessible precision, but whether quantum effects, where superposition and spacetime meet, force a revision of the principle itself.",
+     "equations": [
+      "\\eta=2\\frac{|a_{1}-a_{2}|}{|a_{1}+a_{2}|}\\approx0"
+     ]
+    }
+   ],
+   "regime": "The local equivalence picture holds in laboratories small enough, and for times short enough, that tidal relative accelerations are negligible for the precision sought. The first correction is exactly those tides, scaling as GM over r cubed times laboratory size. In strong fields the weak-field redshift formula also fails and the full metric must be used; near a horizon the redshift grows without bound for a distant observer.",
+   "workedExample": {
+    "prompt": "Estimate the fractional gravitational redshift of light climbing h = 22.5 m near Earth's surface, taking g = 9.81 m/s^2 and c = 2.998e8 m/s.",
+    "solution": "Fractional shift magnitude is gh/c^2. Numerator: 9.81 x 22.5 = 220.7 m^2/s^2. Denominator: c^2 = 8.988e16 m^2/s^2. Ratio = 220.7 / 8.988e16 = 2.46e-15. The received frequency is lower by this fraction; equivalently the lower clock runs slower by about 2.46 parts in 10^15 as judged from above.",
+    "answer": "Delta nu/nu approx -2.46e-15 (redshift)."
+   },
+   "commonErrors": [
+    "Saying astronauts are weightless because there is no gravity in orbit; they are in continuous free fall in a strong field.",
+    "Treating gravitational redshift as the photon losing energy to a force, rather than comparing proper-time rates at emission and reception.",
+    "Applying the equivalence principle to an extended region and concluding tides should vanish; only a sufficiently small local laboratory is gravity-free."
+   ],
+   "cards": [
+    {
+     "q": "What does the weak equivalence principle assert?",
+     "a": "Inertial and gravitational mass are proportional for all materials, so test bodies fall with the same acceleration.",
+     "sourceRefs": [
+      {
+       "id": "carroll-spacetime-and-geometry",
+       "locator": "equivalence principle and gravitational redshift"
+      }
+     ]
+    },
+    {
+     "q": "Why are orbiting astronauts weightless?",
+     "a": "They and their spacecraft are in free fall together, so no support force acts between them.",
+     "sourceRefs": [
+      {
+       "id": "hartle-gravity",
+       "locator": "equivalence principle"
+      }
+     ]
+    },
+    {
+     "q": "What is tidal gravity?",
+     "a": "The relative acceleration of neighbouring freely falling bodies caused by variation of the field across their separation.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up3",
+       "locator": "general relativity introduction"
+      }
+     ]
+    },
+    {
+     "q": "Which tidal direction stretches near Earth?",
+     "a": "The vertical (radial) separation grows; horizontal separations shrink as fall lines converge.",
+     "sourceRefs": [
+      {
+       "id": "carroll-spacetime-and-geometry",
+       "locator": "equivalence principle and gravitational redshift"
+      }
+     ]
+    },
+    {
+     "q": "Weak-field fractional redshift formula?",
+     "a": "Delta nu/nu is approximately -Delta Phi/c^2, or -gh/c^2 for height h near Earth.",
+     "sourceRefs": [
+      {
+       "id": "hartle-gravity",
+       "locator": "equivalence principle"
+      }
+     ]
+    },
+    {
+     "q": "Which clock ticks slower, higher or lower?",
+     "a": "The lower clock, deeper in the potential, ticks slower as judged from above.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up3",
+       "locator": "general relativity introduction"
+      }
+     ]
+    },
+    {
+     "q": "Why does light bend if it has no rest mass?",
+     "a": "It follows null geodesics of curved spacetime; curvature deflects all free paths, massive or not.",
+     "sourceRefs": [
+      {
+       "id": "carroll-spacetime-and-geometry",
+       "locator": "equivalence principle and gravitational redshift"
+      }
+     ]
+    },
+    {
+     "q": "What quantity do composition tests bound?",
+     "a": "The Eotvos parameter eta, the fractional difference in free-fall acceleration between materials, found consistent with zero.",
+     "sourceRefs": [
+      {
+       "id": "hartle-gravity",
+       "locator": "equivalence principle"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "A sealed lift accelerates upward at g in deep space. Inside, a released ball will:",
+     "options": [
+      "Fall toward the floor at g",
+      "Float without moving at all",
+      "Rise toward the ceiling at g",
+      "Move sideways at constant g"
+     ],
+     "answerIndex": 0,
+     "explanation": "Locally, uniform acceleration mimics a uniform gravitational field, so the ball appears to fall at g.",
+     "sourceRefs": [
+      {
+       "id": "carroll-spacetime-and-geometry",
+       "locator": "equivalence principle and gravitational redshift"
+      }
+     ]
+    },
+    {
+     "q": "Two balls separated vertically fall toward Earth. Their separation:",
+     "options": [
+      "Oscillates about a fixed size",
+      "Grows as tides stretch it",
+      "Shrinks at a steady rate",
+      "Stays exactly unchanged"
+     ],
+     "answerIndex": 1,
+     "explanation": "The lower ball is pulled more strongly, so radial separation grows.",
+     "sourceRefs": [
+      {
+       "id": "hartle-gravity",
+       "locator": "equivalence principle"
+      }
+     ]
+    },
+    {
+     "q": "Light climbing 10.0 m on Earth is redshifted by roughly:",
+     "options": [
+      "1.09e-15 in fractional terms",
+      "1.09e-12 in fractional terms",
+      "1.09e-06 in fractional terms",
+      "1.09e-09 in fractional terms"
+     ],
+     "answerIndex": 0,
+     "explanation": "gh/c^2 = 98.1/8.988e16, about 1.09e-15.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up3",
+       "locator": "general relativity introduction"
+      }
+     ]
+    },
+    {
+     "q": "Weight on the ground is best described in GR as:",
+     "options": [
+      "Inertia of the rotating Earth",
+      "Curvature pushing bodies down",
+      "A pull from Earth's centre",
+      "The support force from floor"
+     ],
+     "answerIndex": 3,
+     "explanation": "The floor prevents geodesic free fall; that support force is what is felt as weight.",
+     "sourceRefs": [
+      {
+       "id": "carroll-spacetime-and-geometry",
+       "locator": "equivalence principle and gravitational redshift"
+      }
+     ]
+    },
+    {
+     "q": "Equivalence tests compare fall of different materials to check:",
+     "options": [
+      "Whether light speed is constant",
+      "Whether mass creates curvature",
+      "Whether clocks measure time",
+      "Whether fall is composition-free"
+     ],
+     "answerIndex": 3,
+     "explanation": "A composition-dependent acceleration would violate the weak equivalence principle.",
+     "sourceRefs": [
+      {
+       "id": "hartle-gravity",
+       "locator": "equivalence principle"
+      }
+     ]
+    },
+    {
+     "q": "A clock on a mountain versus one in a valley, compared carefully:",
+     "options": [
+      "Both run at identical rates",
+      "Rates differ only if moving",
+      "The mountain clock runs faster",
+      "The mountain clock runs slower"
+     ],
+     "answerIndex": 2,
+     "explanation": "Higher in the potential, proper time passes faster relative to the lower clock.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up3",
+       "locator": "general relativity introduction"
+      }
+     ]
+    }
+   ],
+   "practice": [
+    {
+     "kind": "problem",
+     "title": "Tidal acceleration in a laboratory",
+     "prompt": "Estimate the vertical tidal relative acceleration across a 2.00 m tall apparatus at Earth's surface, using Delta a approx 2g Delta r/R_Earth with R_Earth = 6.37e6 m. Compare with g.",
+     "solution": "Delta a = 2 x 9.81 x 2.00 / 6.37e6 = 6.16e-6 m/s^2. As a fraction of g this is 6.28e-7, about six parts in ten million: negligible for ordinary mechanics, central for precision geodesy and gradiometry.",
+     "rubric": "Correct scaling, numeric value near 6.2e-6 m/s^2, and an explicit comparison with g.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "carroll-spacetime-and-geometry",
+       "locator": "equivalence principle and gravitational redshift"
+      }
+     ]
+    },
+    {
+     "kind": "derivation",
+     "title": "Redshift from energy conservation",
+     "prompt": "Derive the weak-field redshift heuristically: treat a photon of energy h nu climbing height h as losing effective mass-energy (h nu/c^2) g h. State where the heuristic stops being a proof.",
+     "solution": "Setting h Delta nu = -(h nu/c^2) g h gives Delta nu/nu = -gh/c^2. It assumes a photon effective mass and a Newtonian potential, so it motivates but does not prove the metric result, which follows from proper-time rates along emitter and receiver worldlines.",
+     "rubric": "Clean algebra, correct sign, and a clear statement of the heuristic's limits.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "hartle-gravity",
+       "locator": "equivalence principle"
+      }
+     ]
+    },
+    {
+     "kind": "data",
+     "title": "Satellite clock correction estimate",
+     "prompt": "A navigation satellite clock is higher in Earth's potential; take the potential difference to give a fractional rate gain of 5.3e-10. How much time error accumulates in one day if uncorrected, and what ranging error does c times that imply?",
+     "solution": "Time gain = 5.3e-10 x 86400 s = 4.58e-5 s per day. Ranging error = c x 4.58e-5 s = 1.37e4 m, about 14 km per day, which is why relativistic clock corrections are built into the system rather than treated as refinements.",
+     "rubric": "Both numbers with units and the conclusion that the correction is operationally essential.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "openstax-up3",
+       "locator": "general relativity introduction"
+      }
+     ]
+    }
+   ],
+   "diagram": {
+    "kind": "geometry",
+    "title": "Falling lift and tidal stretching",
+    "description": "Two nearby free-fall trajectories converge horizontally and diverge vertically, showing tides as geodesic deviation.",
+    "spec": "Axes: horizontal separation vs height; curves: neighbouring geodesics toward Earth; annotate Delta a vertical = 2GM Delta r/r^3, horizontal = -GM Delta x/r^3."
+   },
+   "codeExercise": null,
+   "sources": [
+    {
+     "id": "carroll-spacetime-and-geometry",
+     "locator": "equivalence principle and gravitational redshift"
+    },
+    {
+     "id": "hartle-gravity",
+     "locator": "equivalence principle"
+    },
+    {
+     "id": "openstax-up3",
+     "locator": "general relativity introduction"
+    }
+   ]
+  },
+  {
+   "id": "manifolds-metrics-tensors-geodesics-for-gr",
+   "title": "Manifolds, metrics, tensors & geodesics for GR",
+   "entry": "Curved spacetime cannot be described by one global set of flat coordinates, any more than Earth's surface can be flattened onto one map without distortion. The mathematical language that handles this is differential geometry: a manifold is a space that looks flat in small patches, a metric tells how distances and times are measured in each patch, and tensors are quantities whose components transform in a controlled way between patches. Free bodies follow geodesics, the straightest paths the geometry allows. This unit builds that toolkit at the level needed to read the Einstein equations and the Schwarzschild solution without treating them as magic symbols.",
+   "study": [
+    {
+     "heading": "Manifolds and coordinates",
+     "body": "A manifold is a set of points that can be covered by coordinate patches, each patch assigning numbers to points in a small region, with smooth rules for translating between overlapping patches. Latitude and longitude cover most of a sphere but fail at the poles, so several patches are needed; spacetime likewise may need several charts, and a coordinate singularity, where one chart fails, must not be confused with a physical singularity where geometry itself breaks down. Coordinates are labels, not measurements: a coordinate difference has no physical meaning until the metric converts it into a distance or a time. Much confusion in relativity comes from reading coordinate values as if they were ruler readings, especially near horizons where a perfectly regular geometry can wear singular-looking coordinates.",
+     "equations": [
+      "x^{\\mu}=(ct,x,y,z)\\quad\\text{labels, not measurements}"
+     ]
+    },
+    {
+     "heading": "The metric and the interval",
+     "body": "The metric tensor g with two lower indices encodes geometry: the spacetime interval between nearby events is the sum over index pairs of metric components times coordinate differences. In flat spacetime in inertial coordinates this reduces to the Minkowski form, minus c squared dt squared plus dx squared plus dy squared plus dz squared, with the sign convention used throughout this section. Timelike intervals correspond to paths a material clock can follow, and the proper time along such a path is the integral of the square root of minus ds squared over c. Null intervals, ds squared equals zero, are light paths. Spacelike intervals connect events no signal can join. Because the interval is a scalar, all observers agree on it even when they split it differently into space and time.",
+     "equations": [
+      "ds^{2}=g_{\\mu\\nu}\\,dx^{\\mu}dx^{\\nu}",
+      "ds^{2}=-c^{2}dt^{2}+dx^{2}+dy^{2}+dz^{2}\\quad\\text{(flat)}",
+      "d\\tau=\\frac{\\sqrt{-ds^{2}}}{c}\\quad\\text{(timelike)}"
+     ]
+    },
+    {
+     "heading": "Tensors and index rules",
+     "body": "A tensor is an object whose components transform linearly under coordinate changes, with one transformation matrix factor per index, so that equations written as tensor equalities hold in every coordinate system. Vectors carry one upper index, covectors one lower index, and the metric lowers indices while its inverse raises them. Repeated upper-lower index pairs are summed, the Einstein summation convention. The Kronecker delta, identity in any coordinates, is the simplest mixed tensor. These rules are not decoration: they are what let physical laws be stated without privileging a coordinate system, which is the mathematical form of the relativity principle. A quantity that does not transform as a tensor, such as the Christoffel symbols below, may vanish in one coordinate system and not another, and so cannot by itself represent a physical field.",
+     "equations": [
+      "V_{\\mu}=g_{\\mu\\nu}V^{\\nu}",
+      "A^{\\mu}B_{\\mu}=\\sum_{\\mu}A^{\\mu}B_{\\mu}"
+     ]
+    },
+    {
+     "heading": "Covariant derivatives and Christoffel symbols",
+     "body": "Ordinary partial derivatives of vector components do not form a tensor, because the basis vectors themselves change from point to point in curved space or curvilinear coordinates. The covariant derivative repairs this by adding Christoffel-symbol terms that account for basis change; it is the derivative that parallel transport defines. The Christoffel symbols are built from first derivatives of the metric and vanish at a point in locally inertial coordinates, which is the precise sense in which gravity can be transformed away locally but not over a region. Even in flat space, polar coordinates have nonzero Christoffel symbols, a warning that they encode coordinate effects as well as gravity. Curvature, by contrast, is a tensor and cannot be removed by any coordinate choice where it is nonzero.",
+     "equations": [
+      "\\Gamma^{\\lambda}_{\\mu\\nu}=\\tfrac12 g^{\\lambda\\sigma}(\\partial_{\\mu}g_{\\nu\\sigma}+\\partial_{\\nu}g_{\\mu\\sigma}-\\partial_{\\sigma}g_{\\mu\\nu})",
+      "\\nabla_{\\mu}V^{\\nu}=\\partial_{\\mu}V^{\\nu}+\\Gamma^{\\nu}_{\\mu\\lambda}V^{\\lambda}"
+     ]
+    },
+    {
+     "heading": "Geodesics: straightest paths",
+     "body": "A geodesic is a path that parallel-transports its own tangent vector, equivalently one that extremizes proper time between two events for timelike paths. Its equation is the curved-spacetime replacement for Newton's first law: a free test body follows a timelike geodesic, light a null geodesic. In flat spacetime geodesics are straight lines at constant velocity; near a mass they bend, and that bending is gravity in this theory. The geodesic equation contains the Christoffel symbols, so in a given coordinate system it looks like motion under position-dependent accelerations, but the invariant statement is that the four-acceleration vanishes. Solving geodesics in a given metric is how orbits, light bending, and clock rates are computed once the geometry is known. Checking coordinate invariance of a result, rather than trusting one chart, is the habit that prevents most geometric misreadings in practice.",
+     "equations": [
+      "\\frac{d^{2}x^{\\mu}}{d\\tau^{2}}+\\Gamma^{\\mu}_{\\alpha\\beta}\\frac{dx^{\\alpha}}{d\\tau}\\frac{dx^{\\beta}}{d\\tau}=0"
+     ]
+    }
+   ],
+   "regime": "The geometric description assumes a smooth classical spacetime with a well-defined metric at every event. It is expected to break down near the Planck length, about 1.6e-35 m, where quantum fluctuations of geometry should matter, and at classical singularities where curvature invariants diverge. Within those limits, coordinate choices are exact descriptions, not approximations; errors come only from approximating the metric itself.",
+   "workedExample": {
+    "prompt": "On a sphere of radius R = 6.37e6 m, two points differ by Delta theta = 1.00e-3 rad at fixed longitude. Using ds^2 = R^2(d theta^2 + sin^2 theta d phi^2), find the distance.",
+    "solution": "With d phi = 0, ds = R d theta = 6.37e6 x 1.00e-3 = 6.37e3 m. The coordinate difference 1.00e-3 rad becomes a physical distance only after the metric factor R is applied, illustrating why coordinates alone are not measurements.",
+    "answer": "6.37 km along the meridian."
+   },
+   "commonErrors": [
+    "Reading coordinate differences as physical distances without applying the metric.",
+    "Calling every coordinate singularity a physical singularity; the Schwarzschild horizon is the standard counterexample.",
+    "Treating Christoffel symbols as a tensor field; they can vanish at a point in locally inertial coordinates."
+   ],
+   "cards": [
+    {
+     "q": "What is a manifold, operationally?",
+     "a": "A space covered by coordinate patches that look flat locally, with smooth transition rules between patches.",
+     "sourceRefs": [
+      {
+       "id": "carroll-spacetime-and-geometry",
+       "locator": "manifolds, metrics and geodesics"
+      }
+     ]
+    },
+    {
+     "q": "What does the metric do?",
+     "a": "It converts coordinate differences into the invariant interval, hence into measured distances and proper times.",
+     "sourceRefs": [
+      {
+       "id": "hartle-gravity",
+       "locator": "geometry and geodesics"
+      }
+     ]
+    },
+    {
+     "q": "Sign of ds^2 for a material clock's path?",
+     "a": "Negative in the (-,+,+,+) convention; proper time is sqrt(-ds^2)/c integrated along the path.",
+     "sourceRefs": [
+      {
+       "id": "mit-ocw-8-962",
+       "locator": "differential geometry for general relativity"
+      }
+     ]
+    },
+    {
+     "q": "What paths does light follow?",
+     "a": "Null geodesics, paths with ds^2 = 0 everywhere.",
+     "sourceRefs": [
+      {
+       "id": "carroll-spacetime-and-geometry",
+       "locator": "manifolds, metrics and geodesics"
+      }
+     ]
+    },
+    {
+     "q": "How does the metric change index position?",
+     "a": "It lowers indices, V_mu = g_mu nu V^nu; its inverse raises them.",
+     "sourceRefs": [
+      {
+       "id": "hartle-gravity",
+       "locator": "geometry and geodesics"
+      }
+     ]
+    },
+    {
+     "q": "Why is the covariant derivative needed?",
+     "a": "Partial derivatives of components are not tensors when basis vectors vary; Christoffel terms repair this.",
+     "sourceRefs": [
+      {
+       "id": "mit-ocw-8-962",
+       "locator": "differential geometry for general relativity"
+      }
+     ]
+    },
+    {
+     "q": "Can curvature be removed by coordinates?",
+     "a": "No. Curvature is a tensor; if nonzero in one system it is nonzero in all, unlike Christoffel symbols.",
+     "sourceRefs": [
+      {
+       "id": "carroll-spacetime-and-geometry",
+       "locator": "manifolds, metrics and geodesics"
+      }
+     ]
+    },
+    {
+     "q": "What equation replaces Newton's first law?",
+     "a": "The geodesic equation: free bodies extremize proper time and have zero four-acceleration.",
+     "sourceRefs": [
+      {
+       "id": "hartle-gravity",
+       "locator": "geometry and geodesics"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "In polar coordinates on a flat plane, nonzero Christoffel symbols indicate:",
+     "options": [
+      "Failure of Euclidean geometry",
+      "Coordinate basis variation",
+      "Real curvature of the plane",
+      "A gravitational field present"
+     ],
+     "answerIndex": 1,
+     "explanation": "Flat space in curvilinear coordinates still has Christoffel symbols from rotating basis vectors.",
+     "sourceRefs": [
+      {
+       "id": "carroll-spacetime-and-geometry",
+       "locator": "manifolds, metrics and geodesics"
+      }
+     ]
+    },
+    {
+     "q": "The interval between two events is best described as:",
+     "options": [
+      "Defined only for light paths",
+      "Frame-dependent and arbitrary",
+      "Agreed by all observers",
+      "Purely a spatial distance"
+     ],
+     "answerIndex": 2,
+     "explanation": "ds^2 is a scalar; observers split it differently but agree on its value.",
+     "sourceRefs": [
+      {
+       "id": "hartle-gravity",
+       "locator": "geometry and geodesics"
+      }
+     ]
+    },
+    {
+     "q": "A path with ds^2 = 0 at every step can be followed by:",
+     "options": [
+      "No physical entity at all",
+      "A slow massive particle",
+      "A clock carried by hand",
+      "A photon in vacuum only"
+     ],
+     "answerIndex": 3,
+     "explanation": "Null paths are light paths; massive bodies follow timelike paths.",
+     "sourceRefs": [
+      {
+       "id": "mit-ocw-8-962",
+       "locator": "differential geometry for general relativity"
+      }
+     ]
+    },
+    {
+     "q": "Proper time is the time measured by:",
+     "options": [
+      "Any inertial observer far away",
+      "The coordinate t in the metric",
+      "A clock on the worldline",
+      "A distant coordinate clock"
+     ],
+     "answerIndex": 2,
+     "explanation": "Proper time is accumulated along the clock's own path through spacetime.",
+     "sourceRefs": [
+      {
+       "id": "carroll-spacetime-and-geometry",
+       "locator": "manifolds, metrics and geodesics"
+      }
+     ]
+    },
+    {
+     "q": "If a tensor vanishes in one coordinate system, then it:",
+     "options": [
+      "Vanishes in every system",
+      "Must be the metric tensor",
+      "Is nonzero in most systems",
+      "Cannot be a physical field"
+     ],
+     "answerIndex": 0,
+     "explanation": "Tensor transformation is linear and homogeneous, so zero stays zero.",
+     "sourceRefs": [
+      {
+       "id": "hartle-gravity",
+       "locator": "geometry and geodesics"
+      }
+     ]
+    },
+    {
+     "q": "Geodesics in flat spacetime, in inertial coordinates, are:",
+     "options": [
+      "Parabolas under gravity",
+      "Straight lines, constant velocity",
+      "Helices around the time axis",
+      "Circles at constant speed"
+     ],
+     "answerIndex": 1,
+     "explanation": "With zero Christoffel symbols the geodesic equation gives constant coordinate velocity.",
+     "sourceRefs": [
+      {
+       "id": "mit-ocw-8-962",
+       "locator": "differential geometry for general relativity"
+      }
+     ]
+    }
+   ],
+   "practice": [
+    {
+     "kind": "problem",
+     "title": "Interval classification",
+     "prompt": "Two events differ by c Delta t = 5.00 m and Delta x = 3.00 m, with Delta y = Delta z = 0, in flat spacetime. Compute ds^2, classify the separation, and give the proper time if a clock can travel between them.",
+     "solution": "ds^2 = -(5.00)^2 + (3.00)^2 = -16.0 m^2, timelike. Proper time = sqrt(16.0)/c = 4.00 m / 2.998e8 m/s = 1.33e-8 s. A clock moving at 0.600c between the events measures less than the coordinate time 1.67e-8 s.",
+     "rubric": "Correct sign, classification, and proper time with units.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "carroll-spacetime-and-geometry",
+       "locator": "manifolds, metrics and geodesics"
+      }
+     ]
+    },
+    {
+     "kind": "derivation",
+     "title": "Geodesic from extremal proper time",
+     "prompt": "Sketch how extremizing the proper-time integral between fixed endpoints yields the geodesic equation, identifying where the metric derivatives enter.",
+     "solution": "Vary tau = integral sqrt(-g_mu nu xdot^mu xdot^nu)/c d lambda; Euler-Lagrange equations give second-derivative terms plus products of first derivatives with coefficients built from metric derivatives, which assemble into Christoffel symbols. The result is zero four-acceleration along the path.",
+     "rubric": "Variational setup stated, Christoffel origin identified, final equation quoted correctly.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "hartle-gravity",
+       "locator": "geometry and geodesics"
+      }
+     ]
+    },
+    {
+     "kind": "simulation",
+     "title": "Geodesics on a sphere",
+     "prompt": "Numerically integrate a geodesic on a unit sphere from the equator heading north-east at 45 degrees, and verify the path is a great circle by checking that position dotted with a fixed normal stays near zero.",
+     "solution": "Integrating theta-dot, phi-dot with the sphere's Christoffel symbols, or equivalently rotating the initial position about the axis r cross v, keeps r dot n = 0 to integration accuracy and |r| = 1; the path closes after parameter 2 pi.",
+     "rubric": "Great-circle check quantified and closure demonstrated, not merely plotted.",
+     "code": "import math\n# rotate r0 about axis n by angle s (Rodrigues)\nr0=(1.0,0.0,0.0); v=(0.0,math.sqrt(.5),math.sqrt(.5))\nn=(0.0,-math.sqrt(.5),math.sqrt(.5))\nfor s in [0,1.0,3.0,6.283185307]:\n    r=tuple(r0[i]*math.cos(s)+ (n[(i+1)%3]*v[(i+2)%3]-n[(i+2)%3]*v[(i+1)%3])*0 + v[i]*math.sin(s) for i in range(3))\n    print(round(s,3), [round(x,4) for x in r], round(sum(r[i]*n[i] for i in range(3)),6))",
+     "sourceRefs": [
+      {
+       "id": "mit-ocw-8-962",
+       "locator": "differential geometry for general relativity"
+      }
+     ]
+    }
+   ],
+   "diagram": {
+    "kind": "geometry",
+    "title": "Coordinate patches on a curved surface",
+    "description": "Overlapping charts on a sphere illustrate why one coordinate system need not cover a manifold and why poles are chart failures, not physical singularities.",
+    "spec": "Sphere with two stereographic patches; annotate metric ds^2 = R^2(d theta^2 + sin^2 theta d phi^2) and a great-circle geodesic."
+   },
+   "codeExercise": null,
+   "sources": [
+    {
+     "id": "carroll-spacetime-and-geometry",
+     "locator": "manifolds, metrics and geodesics"
+    },
+    {
+     "id": "hartle-gravity",
+     "locator": "geometry and geodesics"
+    },
+    {
+     "id": "mit-ocw-8-962",
+     "locator": "differential geometry for general relativity"
+    }
+   ]
+  },
+  {
+   "id": "einstein-field-equations-curvature-stressenergy-newtonian-limit",
+   "title": "Einstein field equations: curvature, stress–energy, Newtonian limit",
+   "entry": "Newton's gravity says mass creates a potential whose Laplacian is proportional to density. Einstein's theory must say something similar, but with spacetime geometry on one side and every form of energy and momentum on the other, in a way that respects relativity and conserves energy-momentum locally. The Einstein field equations are that statement: a specific combination of curvature, built to be automatically conserved, equals the stress-energy tensor times a constant fixed by matching Newton in the weak-field limit. Ten coupled nonlinear equations replace one linear Poisson equation, which is why exact solutions are rare and prized, and why gravitational fields themselves gravitate.",
+   "study": [
+    {
+     "heading": "Curvature tensors",
+     "body": "Curvature is measured by how vectors change when parallel-transported around small loops, or equivalently by how nearby geodesics deviate. The Riemann tensor packages this information with four indices; contracting it gives the Ricci tensor, and contracting again the Ricci scalar. In four dimensions the Riemann tensor has twenty independent components: ten in the Ricci part, which the field equations tie directly to local matter, and ten in the Weyl part, which describes tidal fields that can exist in vacuum, such as the field outside a star or a passing gravitational wave. This split explains a key fact: empty space need not be flat. Outside Earth the Ricci tensor vanishes, yet tides remain because Weyl curvature, sourced by distant matter and boundary conditions, does not.",
+     "equations": [
+      "R^{\\rho}{}_{\\sigma\\mu\\nu}=\\partial_{\\mu}\\Gamma^{\\rho}_{\\nu\\sigma}-\\partial_{\\nu}\\Gamma^{\\rho}_{\\mu\\sigma}+\\Gamma\\Gamma-\\Gamma\\Gamma",
+      "R_{\\mu\\nu}=R^{\\lambda}{}_{\\mu\\lambda\\nu},\\quad R=g^{\\mu\\nu}R_{\\mu\\nu}"
+     ]
+    },
+    {
+     "heading": "Stress-energy: the source",
+     "body": "The stress-energy tensor T with two indices describes energy density, momentum density, pressure, and stress in a coordinate-independent way. Its time-time component is energy density divided by c squared in mass-density terms; spatial diagonal components are pressures; off-diagonal components are shear stresses and momentum fluxes. Every form of energy gravitates: rest mass, kinetic energy, radiation, pressure, and field energy all appear. For a perfect fluid the tensor is fixed by density, pressure, and four-velocity alone. Local conservation, the covariant divergence of T equals zero, is the relativistic energy-momentum conservation law, and it is not optional: whatever geometric tensor stands on the other side of the field equations must have identically zero divergence, or the equations would be inconsistent. Pressure and momentum flux are not small print in this tensor; in compact stars and radiation they are leading contributions to gravity.",
+     "equations": [
+      "T^{\\mu\\nu}=\\left(\\rho+\\frac{p}{c^{2}}\\right)u^{\\mu}u^{\\nu}+p\\,g^{\\mu\\nu}",
+      "\\nabla_{\\mu}T^{\\mu\\nu}=0"
+     ]
+    },
+    {
+     "heading": "The field equations",
+     "body": "Einstein's tensor G, the Ricci tensor minus half the metric times the Ricci scalar, has identically zero covariant divergence by a geometric identity, matching conservation of stress-energy. The field equations set G, plus optionally a cosmological-constant term proportional to the metric, equal to eight pi G over c to the fourth times T. The coupling constant is tiny in SI units, which is why spacetime is stiff: enormous energy densities are needed for large curvature over laboratory scales. The equations are ten in number, but coordinate freedom and the conservation identities reduce the independent dynamical content, ultimately to the two polarizations of gravitational waves. They are also nonlinear, because the metric appears in its own derivative terms, so superposition fails and gravitational energy itself contributes to the field.",
+     "equations": [
+      "G_{\\mu\\nu}+\\Lambda g_{\\mu\\nu}=\\frac{8\\pi G}{c^{4}}T_{\\mu\\nu}",
+      "G_{\\mu\\nu}=R_{\\mu\\nu}-\\tfrac12 R\\,g_{\\mu\\nu}"
+     ]
+    },
+    {
+     "heading": "Newtonian limit",
+     "body": "For weak fields, slow motion, and pressures negligible beside density times c squared, the metric differs slightly from flat, with the time-time component set by the Newtonian potential Phi. The time-time field equation then reduces to Poisson's equation, Laplacian of Phi equals four pi G rho, and the geodesic equation reduces to Newton's second law with acceleration minus gradient of Phi. This matching fixes the coupling constant eight pi G over c to the fourth and confirms the theory contains Newtonian gravity as a limiting case rather than contradicting its successes. The first corrections beyond Newton, of relative order Phi over c squared or v squared over c squared, are the post-Newtonian effects measured in the Solar System, from Mercury's perihelion advance to time delays of signals passing the Sun.",
+     "equations": [
+      "g_{00}\\approx-\\left(1+\\frac{2\\Phi}{c^{2}}\\right)",
+      "\\nabla^{2}\\Phi=4\\pi G\\rho",
+      "\\mathbf{a}=-\\nabla\\Phi"
+     ]
+    },
+    {
+     "heading": "Solving, and what counts as a solution",
+     "body": "A solution is a metric, together with matter fields, satisfying the equations everywhere with stated boundary conditions. Because the equations are hard, progress came through symmetry: spherical symmetry gives the Schwarzschild solution, homogeneity and isotropy give expanding-universe models, stationarity with rotation gives Kerr. Where symmetry fails, numerical relativity integrates the equations on computers, as required for merging black holes. The cosmological constant deserves separate mention: allowed by the geometry, it acts like a uniform energy density with negative pressure, and observations of cosmic acceleration are consistent with a small positive value, though its theoretical interpretation remains an open problem. A solution's physical acceptability also requires sensible matter and, usually, asymptotic flatness or specified cosmology at large distance. Symmetry, boundary conditions, and matter model together decide whether a formal solution describes an astrophysical object or only a mathematical possibility.",
+     "equations": [
+      "\\Lambda\\;\\text{term: uniform density, }p=-\\rho c^{2}"
+     ]
+    }
+   ],
+   "regime": "The field equations are classical: they treat geometry as smooth and matter by its expectation values at best. They are expected to fail where curvature approaches the Planck scale, inside black holes and at the cosmic beginning, and their semiclassical use with quantum matter is an approximation. In weak fields they reduce to Newton with post-Newtonian corrections; ignoring pressure as a source fails for radiation and compact stars.",
+   "workedExample": {
+    "prompt": "Estimate the coupling 8 pi G/c^4 in SI units and the curvature scale it implies for energy density u = 1.00e10 J/m^3, using G = 6.674e-11 SI and c = 2.998e8 m/s.",
+    "solution": "c^4 = (2.998e8)^4 = 8.08e33. 8 pi G = 25.13 x 6.674e-11 = 1.677e-9. Ratio = 2.08e-43 in SI units (s^2/(kg m)). Curvature components are of order coupling times u: 2.08e-43 x 1.00e10 = 2.08e-33 per m^2, a curvature radius near 1/sqrt(2.08e-33) = 2.2e16 m. Even this large energy density curves space only over astronomical scales.",
+    "answer": "Coupling approx 2.08e-43 SI; curvature radius approx 2e16 m."
+   },
+   "commonErrors": [
+    "Assuming vacuum means flat; Weyl curvature gives tides and waves where the Ricci tensor vanishes.",
+    "Sourcing gravity with mass density only and forgetting pressure, radiation, and field energy in T.",
+    "Superposing solutions as in Newtonian gravity; the equations are nonlinear, so fields do not simply add."
+   ],
+   "cards": [
+    {
+     "q": "What does the Riemann tensor measure?",
+     "a": "Failure of parallel transport around loops, equivalently geodesic deviation: the full local curvature.",
+     "sourceRefs": [
+      {
+       "id": "carroll-spacetime-and-geometry",
+       "locator": "Einstein field equations and Newtonian limit"
+      }
+     ]
+    },
+    {
+     "q": "Ricci versus Weyl curvature?",
+     "a": "Ricci (10 components) is tied locally to matter by the field equations; Weyl (10) is the free tidal field present even in vacuum.",
+     "sourceRefs": [
+      {
+       "id": "hartle-gravity",
+       "locator": "Einstein equation"
+      }
+     ]
+    },
+    {
+     "q": "What is in the stress-energy tensor?",
+     "a": "Energy density, momentum density, pressure, and stress, in coordinate-independent form.",
+     "sourceRefs": [
+      {
+       "id": "mit-ocw-8-962",
+       "locator": "Einstein field equations"
+      }
+     ]
+    },
+    {
+     "q": "Why must Einstein's tensor be divergence-free?",
+     "a": "To match local conservation, covariant divergence of T equals zero, identically.",
+     "sourceRefs": [
+      {
+       "id": "carroll-spacetime-and-geometry",
+       "locator": "Einstein field equations and Newtonian limit"
+      }
+     ]
+    },
+    {
+     "q": "Field equation coupling constant?",
+     "a": "8 pi G/c^4, fixed by matching the Newtonian limit.",
+     "sourceRefs": [
+      {
+       "id": "hartle-gravity",
+       "locator": "Einstein equation"
+      }
+     ]
+    },
+    {
+     "q": "Newtonian limit of the time-time equation?",
+     "a": "Poisson's equation, Laplacian of Phi equals 4 pi G rho.",
+     "sourceRefs": [
+      {
+       "id": "mit-ocw-8-962",
+       "locator": "Einstein field equations"
+      }
+     ]
+    },
+    {
+     "q": "How does pressure gravitate?",
+     "a": "It appears in T and contributes to curvature; for radiation p = u/3, and negative pressure drives cosmic acceleration.",
+     "sourceRefs": [
+      {
+       "id": "carroll-spacetime-and-geometry",
+       "locator": "Einstein field equations and Newtonian limit"
+      }
+     ]
+    },
+    {
+     "q": "Why are exact solutions rare?",
+     "a": "Ten coupled nonlinear partial differential equations; symmetry assumptions are usually needed.",
+     "sourceRefs": [
+      {
+       "id": "hartle-gravity",
+       "locator": "Einstein equation"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Outside a spherical star, in vacuum, the spacetime is:",
+     "options": [
+      "Flat except at the surface",
+      "Curved only inside the star",
+      "Curved, with Weyl tides",
+      "Flat, since no matter there"
+     ],
+     "answerIndex": 2,
+     "explanation": "Ricci vanishes in vacuum but Weyl curvature, hence tides, remains.",
+     "sourceRefs": [
+      {
+       "id": "carroll-spacetime-and-geometry",
+       "locator": "Einstein field equations and Newtonian limit"
+      }
+     ]
+    },
+    {
+     "q": "The coupling 8 pi G/c^4 being tiny in SI units means:",
+     "options": [
+      "Newtonian gravity is exact",
+      "Gravity is always negligible",
+      "Matter cannot curve space",
+      "Spacetime is very stiff"
+     ],
+     "answerIndex": 3,
+     "explanation": "Huge energy densities are needed for strong curvature on small scales.",
+     "sourceRefs": [
+      {
+       "id": "hartle-gravity",
+       "locator": "Einstein equation"
+      }
+     ]
+    },
+    {
+     "q": "Which quantity sources gravity in general relativity?",
+     "options": [
+      "All energy, momentum, stress",
+      "Electric charge and current",
+      "Rest mass density alone",
+      "Mass times velocity squared"
+     ],
+     "answerIndex": 0,
+     "explanation": "The full stress-energy tensor is the source.",
+     "sourceRefs": [
+      {
+       "id": "mit-ocw-8-962",
+       "locator": "Einstein field equations"
+      }
+     ]
+    },
+    {
+     "q": "In the weak-field slow-motion limit, GR must reproduce:",
+     "options": [
+      "Quantum mechanics of atoms",
+      "Special relativity exactly only",
+      "Newtonian gravity and Poisson",
+      "Maxwell's equations in vacuum"
+     ],
+     "answerIndex": 2,
+     "explanation": "Matching Poisson's equation fixes the coupling constant.",
+     "sourceRefs": [
+      {
+       "id": "carroll-spacetime-and-geometry",
+       "locator": "Einstein field equations and Newtonian limit"
+      }
+     ]
+    },
+    {
+     "q": "Nonlinearity of the field equations implies:",
+     "options": [
+      "Waves cannot propagate freely",
+      "No solutions exist at all",
+      "Gravity has no energy itself",
+      "Solutions cannot be superposed"
+     ],
+     "answerIndex": 3,
+     "explanation": "The metric appears in its own derivative terms, so superposition fails.",
+     "sourceRefs": [
+      {
+       "id": "hartle-gravity",
+       "locator": "Einstein equation"
+      }
+     ]
+    },
+    {
+     "q": "A cosmological constant acts like a component with:",
+     "options": [
+      "Positive pressure, clustering",
+      "Negative pressure, uniform",
+      "Zero energy density always",
+      "Pressure equal to density c^2"
+     ],
+     "answerIndex": 1,
+     "explanation": "It is equivalent to uniform density with p = -rho c^2.",
+     "sourceRefs": [
+      {
+       "id": "mit-ocw-8-962",
+       "locator": "Einstein field equations"
+      }
+     ]
+    }
+   ],
+   "practice": [
+    {
+     "kind": "problem",
+     "title": "Curvature from Earth's density",
+     "prompt": "Using curvature scale kappa ~ 8 pi G rho/c^2 with rho = 5.50e3 kg/m^3, estimate Earth's interior curvature radius and compare with Earth's radius 6.37e6 m.",
+     "solution": "8 pi G/c^2 = 1.677e-9/8.988e16 = 1.87e-26 SI. Times rho: 1.03e-22 per m^2. Radius = 1/sqrt(1.03e-22) = 9.9e10 m, far larger than Earth, quantifying how weak Earth's field is in geometric terms.",
+     "rubric": "Order-of-magnitude arithmetic correct and the comparison interpreted.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "carroll-spacetime-and-geometry",
+       "locator": "Einstein field equations and Newtonian limit"
+      }
+     ]
+    },
+    {
+     "kind": "derivation",
+     "title": "From g00 to Newtonian acceleration",
+     "prompt": "Given g00 approx -(1+2 Phi/c^2) for a static weak field, sketch why a slow particle's geodesic equation gives a = -grad Phi.",
+     "solution": "The relevant Christoffel symbols Gamma^i_00 approx (1/c^2) partial_i Phi; the geodesic equation for slow motion is dominated by the time-time term, giving d^2x^i/dt^2 approx -c^2 Gamma^i_00 = -partial_i Phi. Spatial metric corrections enter at higher order in v/c.",
+     "rubric": "Dominant term identified, sign correct, order of neglected terms stated.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "hartle-gravity",
+       "locator": "Einstein equation"
+      }
+     ]
+    },
+    {
+     "kind": "problem",
+     "title": "Radiation as a source",
+     "prompt": "For radiation, p = u/3 where u is energy density. Explain why a radiation-filled region gravitates more strongly, per unit energy density, than dust with the same u, and estimate the active gravitational density rho + 3p/c^2 in units of u/c^2.",
+     "solution": "The combination entering the acceleration equation is rho + 3p/c^2. For dust p=0 gives u/c^2; for radiation 3p/c^2 = u/c^2, doubling the total to 2u/c^2. Pressure is not a small correction when p is comparable to u.",
+     "rubric": "Factor of two derived and the general lesson about pressure stated.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "mit-ocw-8-962",
+       "locator": "Einstein field equations"
+      }
+     ]
+    }
+   ],
+   "diagram": {
+    "kind": "field",
+    "title": "Curvature sourced by stress-energy",
+    "description": "A mass distribution curves surrounding spacetime; grid distortion visualizes metric deviation while arrows show tidal stretching and squeezing.",
+    "spec": "2D grid embedding schematic with central mass; annotate G_mu nu = (8 pi G/c^4) T_mu nu and vacuum Weyl tides outside the source."
+   },
+   "codeExercise": null,
+   "sources": [
+    {
+     "id": "carroll-spacetime-and-geometry",
+     "locator": "Einstein field equations and Newtonian limit"
+    },
+    {
+     "id": "hartle-gravity",
+     "locator": "Einstein equation"
+    },
+    {
+     "id": "mit-ocw-8-962",
+     "locator": "Einstein field equations"
+    }
+   ]
+  },
+  {
+   "id": "schwarzschild-solution-black-holes-horizons-geodesic-motion",
+   "title": "Schwarzschild solution: black holes, horizons, geodesic motion",
+   "entry": "Squeeze a mass inside a small enough radius and its gravity becomes so strong that not even light can escape: a black hole, bounded by an event horizon. The Schwarzschild solution, found within months of Einstein's equations, describes the spacetime outside any spherical, non-rotating mass, from a planet to a black hole, with one parameter, the mass. It predicts a horizon at the Schwarzschild radius, an unstable orbit for light just outside it, and a closest stable orbit for matter. Real black holes rotate and accrete, but Schwarzschild geometry is the baseline every observation and every more complicated model is compared against.",
+   "study": [
+    {
+     "heading": "The Schwarzschild metric",
+     "body": "For a spherical mass M, in coordinates adapted to distant observers, the metric has a time part scaled by one minus r_s over r and a radial part scaled by its reciprocal, where r_s equals two G M over c squared. Far away the metric approaches flat spacetime and Newtonian gravity. The coordinate r is defined by circumference: circles around the mass have circumference two pi r, but radial ruler distance is not simply differences in r, because the radial metric factor stretches it. At r equals r_s the time component vanishes and the radial component diverges in these coordinates. That looks singular, but curvature invariants there are finite for every mass (the Kretschmann invariant is 12/r_s^4 at the horizon); large mass only makes them small, and it is a coordinate singularity, removable by better coordinates. The true singularity is at r equals zero, where curvature diverges and classical theory ends.",
+     "equations": [
+      "ds^{2}=-\\left(1-\\frac{r_{s}}{r}\\right)c^{2}dt^{2}+\\left(1-\\frac{r_{s}}{r}\\right)^{-1}dr^{2}+r^{2}d\\Omega^{2}",
+      "r_{s}=\\frac{2GM}{c^{2}}"
+     ]
+    },
+    {
+     "heading": "Horizons and what distant observers see",
+     "body": "The surface r equals r_s is a null surface, the event horizon: light emitted there never reaches distant observers, and everything inside moves inexorably to smaller r, because inside the horizon the r direction becomes timelike. A clock falling in crosses the horizon in finite proper time and, for a sufficiently massive black hole, notices nothing locally dramatic there, as equivalence demands. A distant observer, however, receives its signals ever more redshifted and delayed, never seeing the crossing itself; the infalling object appears to freeze and fade at the horizon. Both descriptions are correct; they use different time slicings. The horizon is a global, causal boundary, defined by which events can send signals to distant future observers, not a material surface that could be touched or stood upon.",
+     "equations": [
+      "1+z=\\left(1-\\frac{r_{s}}{r}\\right)^{-1/2}\\quad\\text{static emitter}"
+     ]
+    },
+    {
+     "heading": "Geodesic motion and effective potential",
+     "body": "Conservation of energy and angular momentum reduces orbital motion to one-dimensional motion in an effective potential. Unlike the Newtonian potential, the relativistic one has an extra attractive term proportional to angular momentum squared over r cubed, which dominates at small r and removes the centrifugal barrier. Consequences follow: light can orbit unstably at the photon sphere, r equals three G M over c squared, one and a half Schwarzschild radii; massive particles have a innermost stable circular orbit, the ISCO, at six G M over c squared, three Schwarzschild radii. Inside the ISCO no stable circles exist and matter plunges. These radii set the inner edge of accretion disks, the size of black-hole shadows, and the highest orbital frequencies observed from matter near compact objects.",
+     "equations": [
+      "V_{\\mathrm{eff}}(r)=-\\frac{GM}{r}+\\frac{L^{2}}{2r^{2}}-\\frac{GML^{2}}{c^{2}r^{3}}",
+      "r_{\\mathrm{ph}}=\\frac{3GM}{c^{2}},\\quad r_{\\mathrm{ISCO}}=\\frac{6GM}{c^{2}}"
+     ]
+    },
+    {
+     "heading": "Clocks, redshift, and tidal forces",
+     "body": "A static clock at radius r ticks slower than a distant clock by the square-root factor in the metric; at the photon sphere the factor is one over root three, and it tends to zero at the horizon, though no static clock can exist there. Tidal acceleration across an object of size Delta r scales as G M Delta r over r cubed; at the horizon of a stellar-mass black hole this is lethal, while at the horizon of a billion-solar-mass black hole the tidal gradient is about 1.0e-8 s^-2, far too weak for a person to feel (about 2e-8 m/s^2 across 2 m) and weaker than the gradient of Earth's own gravity at its surface (about 3e-6 s^-2), though still far stronger than lunar tides on Earth. Black-hole danger is therefore mass-dependent in a counterintuitive direction: bigger is locally gentler at the horizon, because the horizon radius grows with mass while tidal fields fall as one over mass squared there. The singularity, however, is unavoidable once inside, whatever the mass.",
+     "equations": [
+      "\\frac{d\\tau}{dt}=\\sqrt{1-\\frac{r_{s}}{r}}",
+      "\\Delta a\\sim\\frac{2GM}{r^{3}}\\Delta r\\;\\xrightarrow{r=r_{s}}\\;\\propto\\frac{1}{M^{2}}"
+     ]
+    },
+    {
+     "heading": "Formation and evidence",
+     "body": "A star whose core exceeds the maximum mass supportable by neutron degeneracy and nuclear forces, a few solar masses, has no known stable endpoint and collapses through its Schwarzschild radius, forming a black hole; mergers and accretion grow them further, and supermassive black holes of millions to billions of solar masses sit in galactic centres. Evidence is dynamical and geometric: stellar orbits around the Galactic centre require millions of solar masses in a tiny volume; gravitational-wave signals match merging horizons; and horizon-scale imaging shows a shadow whose size matches the photon-sphere prediction for the independently measured mass. No observation yet probes the singularity or the deep interior, which remain theory territory where quantum gravity is expected to matter. Each line of evidence probes a different mass scale, which is why their agreement is more persuasive than any single measurement alone.",
+     "equations": [
+      "r_{s}\\approx2.95\\ \\mathrm{km}\\times\\frac{M}{M_{\\odot}}"
+     ]
+    }
+   ],
+   "regime": "Schwarzschild geometry assumes exact spherical symmetry, no rotation, no charge, and vacuum outside the mass. Real black holes rotate, accrete, and sit in environments, so Kerr geometry and matter corrections are the first refinements. The classical description also fails at the singularity and, for quantum purposes, at the horizon over evaporation timescales; it is an excellent approximation for orbital dynamics outside astrophysical black holes.",
+   "workedExample": {
+    "prompt": "Compute the Schwarzschild radius of a 10.0 solar-mass black hole, taking r_s = 2.95 km per solar mass, and its photon sphere and ISCO radii.",
+    "solution": "r_s = 10.0 x 2.95 km = 29.5 km. Photon sphere r_ph = 1.5 r_s = 44.3 km. ISCO r = 3 r_s = 88.5 km. All scale linearly with mass, so a black hole a million times heavier has all these radii a million times larger.",
+    "answer": "r_s = 29.5 km, photon sphere 44.3 km, ISCO 88.5 km."
+   },
+   "commonErrors": [
+    "Calling the horizon a physical surface or the place where curvature is infinite; invariants are finite there for every mass (Kretschmann 12/r_s^4), merely small for large black holes.",
+    "Saying the infalling clock stops at the horizon; only distant-observer signal reception freezes, proper time continues.",
+    "Using Newtonian escape-velocity reasoning as a derivation; it gives the right r_s by coincidence of factors, not the geometry."
+   ],
+   "cards": [
+    {
+     "q": "Schwarzschild radius formula?",
+     "a": "r_s = 2GM/c^2, about 2.95 km per solar mass.",
+     "sourceRefs": [
+      {
+       "id": "carroll-spacetime-and-geometry",
+       "locator": "Schwarzschild solution and black holes"
+      }
+     ]
+    },
+    {
+     "q": "What is special about r = r_s?",
+     "a": "It is the event horizon, a null causal boundary; curvature invariants are finite there.",
+     "sourceRefs": [
+      {
+       "id": "hartle-gravity",
+       "locator": "Schwarzschild geometry"
+      }
+     ]
+    },
+    {
+     "q": "Photon sphere radius?",
+     "a": "r = 3GM/c^2 = 1.5 r_s, where light orbits unstably.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up3",
+       "locator": "black holes"
+      }
+     ]
+    },
+    {
+     "q": "ISCO radius for Schwarzschild?",
+     "a": "r = 6GM/c^2 = 3 r_s; inside it no stable circular orbits exist.",
+     "sourceRefs": [
+      {
+       "id": "carroll-spacetime-and-geometry",
+       "locator": "Schwarzschild solution and black holes"
+      }
+     ]
+    },
+    {
+     "q": "Why does the effective potential lose its barrier?",
+     "a": "The relativistic -GML^2/(c^2 r^3) term dominates at small r and overwhelms the centrifugal term.",
+     "sourceRefs": [
+      {
+       "id": "hartle-gravity",
+       "locator": "Schwarzschild geometry"
+      }
+     ]
+    },
+    {
+     "q": "Static clock rate at radius r?",
+     "a": "d tau/dt = sqrt(1 - r_s/r) relative to a distant clock.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up3",
+       "locator": "black holes"
+      }
+     ]
+    },
+    {
+     "q": "Tidal force at the horizon versus mass?",
+     "a": "It falls as 1/M^2, so supermassive horizons are locally gentle, stellar ones lethal.",
+     "sourceRefs": [
+      {
+       "id": "carroll-spacetime-and-geometry",
+       "locator": "Schwarzschild solution and black holes"
+      }
+     ]
+    },
+    {
+     "q": "What defines r in Schwarzschild coordinates?",
+     "a": "Circumference: circles around the mass have circumference 2 pi r; radial ruler distance differs.",
+     "sourceRefs": [
+      {
+       "id": "hartle-gravity",
+       "locator": "Schwarzschild geometry"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "A 5.00 solar-mass black hole has Schwarzschild radius about:",
+     "options": [
+      "5.90 km",
+      "29.5 km",
+      "59.0 km",
+      "14.8 km"
+     ],
+     "answerIndex": 3,
+     "explanation": "2.95 km per solar mass times 5.00 gives 14.8 km.",
+     "sourceRefs": [
+      {
+       "id": "carroll-spacetime-and-geometry",
+       "locator": "Schwarzschild solution and black holes"
+      }
+     ]
+    },
+    {
+     "q": "An astronaut crossing a supermassive horizon in finite proper time:",
+     "options": [
+      "Notices nothing locally special",
+      "Sees time stop completely",
+      "Hits a solid material surface",
+      "Is instantly torn apart there"
+     ],
+     "answerIndex": 0,
+     "explanation": "Equivalence and weak tides make crossing locally unremarkable for large mass.",
+     "sourceRefs": [
+      {
+       "id": "hartle-gravity",
+       "locator": "Schwarzschild geometry"
+      }
+     ]
+    },
+    {
+     "q": "Stable circular orbits around a Schwarzschild hole exist:",
+     "options": [
+      "Down to the horizon itself",
+      "Only inside photon sphere",
+      "Only outside the ISCO radius",
+      "At every radius whatsoever"
+     ],
+     "answerIndex": 2,
+     "explanation": "Inside 6GM/c^2 circular orbits are unstable or absent.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up3",
+       "locator": "black holes"
+      }
+     ]
+    },
+    {
+     "q": "Inside the horizon, decreasing r is:",
+     "options": [
+      "Possible only for light rays",
+      "As unavoidable as tomorrow",
+      "Prevented by tidal forces",
+      "Optional with enough thrust"
+     ],
+     "answerIndex": 1,
+     "explanation": "r becomes timelike inside; motion to smaller r is compulsory.",
+     "sourceRefs": [
+      {
+       "id": "carroll-spacetime-and-geometry",
+       "locator": "Schwarzschild solution and black holes"
+      }
+     ]
+    },
+    {
+     "q": "The distant observer watching infall sees the object:",
+     "options": [
+      "Freeze and fade at horizon",
+      "Accelerate beyond light speed",
+      "Bounce off the horizon edge",
+      "Cross and vanish instantly"
+     ],
+     "answerIndex": 0,
+     "explanation": "Signals are infinitely redshifted and delayed in distant-observer time.",
+     "sourceRefs": [
+      {
+       "id": "hartle-gravity",
+       "locator": "Schwarzschild geometry"
+      }
+     ]
+    },
+    {
+     "q": "Black-hole shadow size is set mainly by:",
+     "options": [
+      "Horizon surface temperature",
+      "Photon sphere capture cross-section",
+      "Accretion disk outer radius",
+      "The singularity at centre"
+     ],
+     "answerIndex": 1,
+     "explanation": "Light capture near the photon sphere sets the shadow, larger than the horizon.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up3",
+       "locator": "black holes"
+      }
+     ]
+    }
+   ],
+   "practice": [
+    {
+     "kind": "problem",
+     "title": "Earth as a black hole",
+     "prompt": "Compute Earth's Schwarzschild radius with M = 5.97e24 kg, G = 6.674e-11 SI, c = 2.998e8 m/s, and comment on the required compression.",
+     "solution": "r_s = 2 x 6.674e-11 x 5.97e24 / 8.988e16 = 8.87e-3 m, about 8.87 mm. Earth would need compression to marble size, far beyond any material strength, which is why only stellar collapse achieves it in nature.",
+     "rubric": "Value near 8.9 mm with a physical comment.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "carroll-spacetime-and-geometry",
+       "locator": "Schwarzschild solution and black holes"
+      }
+     ]
+    },
+    {
+     "kind": "simulation",
+     "title": "Effective potential and ISCO",
+     "prompt": "Plot the Schwarzschild effective potential for a chosen angular momentum and locate the ISCO by finding where stable minima disappear as L decreases.",
+     "solution": "With L above the critical value the potential has a minimum (stable orbit) and maximum (unstable); they merge at r = 6GM/c^2 for L = sqrt(12) GM/c per unit mass, below which no circular orbits exist (at L=3.4 the code finds neither minimum nor maximum; at L=3.5 the minimum is at r=7.0 and the maximum at r=5.25, closing toward r=6). The plot shows the -1/r^3 term destroying the barrier.",
+     "rubric": "Plot shown; minima and maxima located for L above sqrt(12), none at L=3.4, merger of extrema identified at the ISCO with correct L.",
+     "code": "import numpy as np\nimport matplotlib.pyplot as plt\nr=np.linspace(2.1,30,20000)  # units GM/c^2, V per unit mass /c^2; L in GM/c per unit mass\nfor L in [5.0,4.0,3.6,3.5,3.4]:  # critical L = sqrt(12) = 3.464\n    V=-1/r+L**2/(2*r**2)-L**2/r**3\n    mins=[i for i in range(1,len(r)-1) if V[i]<V[i-1] and V[i]<V[i+1]]\n    maxs=[i for i in range(1,len(r)-1) if V[i]>V[i-1] and V[i]>V[i+1]]\n    print(L, \"minima (stable)\", [round(float(r[i]),2) for i in mins],\n          \"maxima (unstable)\", [round(float(r[i]),2) for i in maxs])\n    plt.plot(r,V,label=f\"L={L}\")\nplt.ylim(-0.08,0.02); plt.xlabel(\"r / (GM/c^2)\"); plt.ylabel(\"V_eff / c^2\")\nplt.legend(); plt.show()  # at L=3.4 (< sqrt(12)) no extrema remain: no circular orbits",
+     "sourceRefs": [
+      {
+       "id": "hartle-gravity",
+       "locator": "Schwarzschild geometry"
+      }
+     ]
+    },
+    {
+     "kind": "derivation",
+     "title": "Photon sphere from null geodesics",
+     "prompt": "Using the null effective potential proportional to (1 - r_s/r)/r^2, find its maximum and hence the photon sphere radius.",
+     "solution": "Let f(r) = (1 - r_s/r)/r^2 = r^-2 - r_s r^-3. f' = -2r^-3 + 3 r_s r^-4 = 0 gives r = 1.5 r_s = 3GM/c^2. The second derivative is negative, so the orbit is unstable: perturbations send light to escape or capture.",
+     "rubric": "Maximum located correctly and instability stated.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "openstax-up3",
+       "locator": "black holes"
+      }
+     ]
+    }
+   ],
+   "diagram": {
+    "kind": "plot",
+    "title": "Effective potential and special radii",
+    "description": "Effective potential curves show the centrifugal barrier, its relativistic erosion, photon sphere, and ISCO.",
+    "spec": "Axes: r/(GM/c^2) horizontal, V_eff/c^2 vertical; curves for several L; mark r=2 horizon, r=3 photon sphere, r=6 ISCO."
+   },
+   "codeExercise": {
+    "title": "Schwarzschild radii calculator",
+    "prompt": "Write a program computing r_s, photon sphere, and ISCO radii in km for masses in solar masses, and tidal acceleration across 2 m at the horizon.",
+    "starter": "M_sun=1.9885e30; G=6.67430e-11; c=299792458\ndef radii(m_solar):\n    # return rs, r_ph, r_isco in km\n    pass\nfor m in [1,10,1e6]:\n    print(m, radii(m))",
+    "expected": "For 1 solar mass: r_s approx 2.95 km, photon sphere 4.43 km, ISCO 8.86 km; values scale linearly with mass; tidal acceleration at horizon falls as 1/M^2."
+   },
+   "sources": [
+    {
+     "id": "carroll-spacetime-and-geometry",
+     "locator": "Schwarzschild solution and black holes"
+    },
+    {
+     "id": "hartle-gravity",
+     "locator": "Schwarzschild geometry"
+    },
+    {
+     "id": "openstax-up3",
+     "locator": "black holes"
+    }
+   ]
+  },
+  {
+   "id": "classical-tests-perihelion-precession-light-bending-shapiro-dela",
+   "title": "Classical tests: perihelion precession, light bending, Shapiro delay, lensing",
+   "entry": "A theory that only reproduced Newton would be uninteresting; general relativity earns its place by predicting small deviations where Newton fails, and surviving measurement of them. Mercury's orbit rotates by an extra forty-three arcseconds per century that Newtonian perturbations cannot explain. Starlight grazing the Sun bends by about one and three-quarter arcseconds, twice the naive Newtonian value. Radio signals passing near the Sun arrive late by a calculable amount. And whole galaxies act as lenses, magnifying and multiplying images of distant sources. These classical tests, now precision measurements, probe the same weak-field geometry from independent directions.",
+   "study": [
+    {
+     "heading": "Mercury's perihelion advance",
+     "body": "Planetary orbits are ellipses whose orientation slowly rotates under perturbations from other planets. For Mercury, after accounting for all Newtonian perturbations and the reference-frame rotation, an unexplained advance of about forty-three arcseconds per century remained in the nineteenth century, a famous anomaly. In general relativity the effective potential's extra inverse-cube term makes orbits precess even around an isolated spherical mass, by an amount per orbit proportional to G M over c squared times the semi-latus rectum. For Mercury this gives the missing forty-three arcseconds per century. The effect is largest for Mercury because it is closest to the Sun and moves fastest, deepening both potential and velocity corrections. Modern ephemerides include the effect routinely, and similar precession is measured far more dramatically in binary pulsars.",
+     "equations": [
+      "\\Delta\\phi=\\frac{6\\pi GM}{c^{2}a(1-e^{2})}\\quad\\text{per orbit}"
+     ]
+    },
+    {
+     "heading": "Light bending by the Sun",
+     "body": "Light following null geodesics past a mass is deflected toward it. For a ray with impact parameter b, the weak-field deflection is four G M over c squared b, twice the value a Newtonian corpuscular calculation gives, because spatial curvature contributes as much as time curvature. Grazing the Sun's limb, the deflection is about 1.75 arcseconds, measured during eclipses historically and now continuously by radio interferometry of distant quasars whose apparent positions shift as the Sun moves across the sky. The factor of two is a clean discriminator: theories that curve only time, mimicking the equivalence principle alone, predict half the observed bending. Light bending is thus evidence that space itself, not only clock rates, is curved by mass. Modern measurements replace eclipse plates with interferometry, but the geometric prediction being tested is exactly the same deflection law.",
+     "equations": [
+      "\\hat\\alpha=\\frac{4GM}{c^{2}b}",
+      "\\hat\\alpha_{\\odot,\\mathrm{limb}}\\approx1.75^{\\prime\\prime}"
+     ]
+    },
+    {
+     "heading": "Shapiro time delay",
+     "body": "A signal passing near a massive body takes longer, as measured by distant clocks, than flat-space travel time predicts, because coordinate speed of light is reduced in the potential well and the path is geometrically longer in curved space. The excess delay for a round trip past the Sun is of order two hundred microseconds for favourable geometry, with a characteristic logarithmic dependence on impact parameter. Measured by radar ranging to planets and spacecraft, and by pulsar timing, the delay agrees with general relativity at high precision and constrains alternative theories through the parametrized post-Newtonian parameter gamma, which measures how much space curvature a unit mass produces. Together, bending and delay test the same gamma in complementary ways, one spatial and one temporal.",
+     "equations": [
+      "\\Delta t\\approx\\frac{2GM}{c^{3}}\\ln\\!\\left(\\frac{4r_{1}r_{2}}{b^{2}}\\right)\\quad\\text{(one-way form varies by geometry)}"
+     ]
+    },
+    {
+     "heading": "Gravitational lensing: galaxies as optics",
+     "body": "When a massive galaxy or cluster lies near the line of sight to a distant source, its deflection field can produce multiple images, arcs, and magnification, exactly as a lens does, except that the deflection is achromatic and the lens has no focal point in the optical sense. Perfect alignment gives an Einstein ring whose angular radius depends on lens mass and the distances to lens and source. Strong lensing maps dark-matter distributions in clusters, measures galaxy masses, and magnifies otherwise invisible early galaxies. Weak lensing, the small coherent distortion of many background galaxy shapes, statistically traces mass over cosmic scales. Lensing also yields time delays between images that, with a mass model, measure the cosmic expansion rate independently of distance ladders.",
+     "equations": [
+      "\\theta_{E}=\\sqrt{\\frac{4GM}{c^{2}}\\frac{D_{ls}}{D_{l}D_{s}}}"
+     ]
+    },
+    {
+     "heading": "What the tests collectively establish",
+     "body": "No single classical test proves general relativity; each could be mimicked by some modified theory, and historically each measurement had systematic difficulties, eclipse astrometry most notoriously. Their force is cumulative and quantitative: one framework, with no adjustable parameters beyond measured masses, predicts perihelion advance, bending, delay, redshift, and lensing geometry correctly across scales from the Solar System to galaxy clusters. Parametrized post-Newtonian analysis makes this precise by embedding GR in a family of theories with parameters that experiments bound ever closer to the GR values. Deviations, if they exist, must hide in regimes not yet probed: strong fields, high velocities, or cosmology, which is why pulsar, gravitational-wave, and horizon-scale tests complement the classical ones. That cumulative structure, many effects from one geometry, is the pattern later strong-field tests were designed to extend rather than replace.",
+     "equations": [
+      "\\gamma_{\\mathrm{PPN}}=1\\quad\\text{in general relativity}"
+     ]
+    }
+   ],
+   "regime": "Classical-test formulas assume weak fields and slow motion, the post-Newtonian regime of the Solar System and lensing galaxies. Near compact objects the full geodesic calculation replaces these expansions, and lensing by clusters needs the actual mass distribution rather than a point mass. The first corrections are higher post-Newtonian terms, negligible in the Solar System but central in binary pulsars.",
+   "workedExample": {
+    "prompt": "Estimate light deflection for a ray grazing the Sun: M = 1.99e30 kg, impact parameter b = 6.96e8 m, G = 6.674e-11 SI, c = 2.998e8 m/s. Give the result in arcseconds.",
+    "solution": "Deflection = 4GM/(c^2 b) = 4 x 6.674e-11 x 1.99e30 / (8.988e16 x 6.96e8) = 5.31e20 / 6.26e25 = 8.49e-6 rad. Convert: 8.49e-6 x 206265 arcsec/rad = 1.75 arcseconds, matching the classic prediction.",
+    "answer": "1.75 arcseconds at the solar limb."
+   },
+   "commonErrors": [
+    "Attributing Mercury's full observed precession to GR; most is Newtonian planetary perturbation, only the residual 43 arcseconds per century is relativistic.",
+    "Expecting Newtonian and relativistic light bending to agree; GR gives twice the corpuscular value because space curves too.",
+    "Treating lensing magnification as creating energy; it redirects light, conserving surface brightness."
+   ],
+   "cards": [
+    {
+     "q": "Mercury's anomalous precession size?",
+     "a": "About 43 arcseconds per century beyond Newtonian perturbations.",
+     "sourceRefs": [
+      {
+       "id": "carroll-spacetime-and-geometry",
+       "locator": "classical tests of general relativity"
+      }
+     ]
+    },
+    {
+     "q": "Perihelion advance per orbit formula?",
+     "a": "Delta phi = 6 pi GM/(c^2 a (1-e^2)).",
+     "sourceRefs": [
+      {
+       "id": "hartle-gravity",
+       "locator": "tests of general relativity"
+      }
+     ]
+    },
+    {
+     "q": "Weak-field light deflection formula?",
+     "a": "Alpha = 4GM/(c^2 b) for impact parameter b.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up3",
+       "locator": "tests of general relativity"
+      }
+     ]
+    },
+    {
+     "q": "Solar-limb deflection value?",
+     "a": "About 1.75 arcseconds, twice the naive Newtonian value.",
+     "sourceRefs": [
+      {
+       "id": "carroll-spacetime-and-geometry",
+       "locator": "classical tests of general relativity"
+      }
+     ]
+    },
+    {
+     "q": "What is Shapiro delay?",
+     "a": "Extra travel time for signals passing through a gravitational potential, measured by distant clocks.",
+     "sourceRefs": [
+      {
+       "id": "hartle-gravity",
+       "locator": "tests of general relativity"
+      }
+     ]
+    },
+    {
+     "q": "What does PPN gamma measure?",
+     "a": "How much spatial curvature unit mass produces; GR predicts gamma = 1.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up3",
+       "locator": "tests of general relativity"
+      }
+     ]
+    },
+    {
+     "q": "Einstein ring condition?",
+     "a": "Source, lens, and observer nearly perfectly aligned, giving a ring at theta_E.",
+     "sourceRefs": [
+      {
+       "id": "carroll-spacetime-and-geometry",
+       "locator": "classical tests of general relativity"
+      }
+     ]
+    },
+    {
+     "q": "Why is lensing achromatic?",
+     "a": "Deflection is geometric, independent of photon frequency in vacuum.",
+     "sourceRefs": [
+      {
+       "id": "hartle-gravity",
+       "locator": "tests of general relativity"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Mercury's relativistic precession is largest among planets mainly because it:",
+     "options": [
+      "Has no moon to perturb it",
+      "Has the most eccentric orbit",
+      "Orbits closest and fastest",
+      "Is the smallest rocky planet"
+     ],
+     "answerIndex": 2,
+     "explanation": "Depth in the Sun's potential and orbital speed maximize the correction.",
+     "sourceRefs": [
+      {
+       "id": "carroll-spacetime-and-geometry",
+       "locator": "classical tests of general relativity"
+      }
+     ]
+    },
+    {
+     "q": "A ray passing at twice the solar radius deflects by about:",
+     "options": [
+      "0.438 arcseconds",
+      "0.875 arcseconds",
+      "3.50 arcseconds",
+      "1.75 arcseconds"
+     ],
+     "answerIndex": 1,
+     "explanation": "Deflection scales as 1/b, so doubling b halves 1.75 to 0.875.",
+     "sourceRefs": [
+      {
+       "id": "hartle-gravity",
+       "locator": "tests of general relativity"
+      }
+     ]
+    },
+    {
+     "q": "Shapiro delay is largest when the signal path:",
+     "options": [
+      "Passes far from the Sun",
+      "Originates inside the Sun",
+      "Travels perpendicular to ecliptic",
+      "Grazes close to the Sun"
+     ],
+     "answerIndex": 3,
+     "explanation": "The logarithmic delay grows as impact parameter shrinks.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up3",
+       "locator": "tests of general relativity"
+      }
+     ]
+    },
+    {
+     "q": "Strong lensing multiple images directly reveal:",
+     "options": [
+      "Lens mass distribution shape",
+      "Dark energy equation of state",
+      "Source chemical composition",
+      "Expansion rate with no model"
+     ],
+     "answerIndex": 0,
+     "explanation": "Image positions and arcs constrain the projected mass distribution.",
+     "sourceRefs": [
+      {
+       "id": "carroll-spacetime-and-geometry",
+       "locator": "classical tests of general relativity"
+      }
+     ]
+    },
+    {
+     "q": "The factor of two in light bending shows that:",
+     "options": [
+      "Photons have small rest mass",
+      "Space as well as time curves",
+      "Light speeds up near the Sun",
+      "Newton's constant varies near Sun"
+     ],
+     "answerIndex": 1,
+     "explanation": "Spatial curvature contributes equally with time curvature.",
+     "sourceRefs": [
+      {
+       "id": "hartle-gravity",
+       "locator": "tests of general relativity"
+      }
+     ]
+    },
+    {
+     "q": "Classical tests are strongest collectively because:",
+     "options": [
+      "One framework fits all of them",
+      "Each alone excludes all rivals",
+      "Systematics cancel automatically",
+      "They need no measured masses"
+     ],
+     "answerIndex": 0,
+     "explanation": "A single parameter-free framework predicts all the effects quantitatively.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up3",
+       "locator": "tests of general relativity"
+      }
+     ]
+    }
+   ],
+   "practice": [
+    {
+     "kind": "problem",
+     "title": "Deflection by Jupiter",
+     "prompt": "Jupiter's mass is 1.90e27 kg and radius 6.99e7 m. Estimate the grazing light deflection in arcseconds and compare with the Sun's 1.75.",
+     "solution": "Alpha = 4 x 6.674e-11 x 1.90e27/(8.988e16 x 6.99e7) = 5.07e17/6.28e24 = 8.07e-8 rad = 0.0166 arcseconds, about a hundred times smaller than solar, yet within reach of precision astrometry.",
+     "rubric": "Value near 0.017 arcseconds with comparison.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "carroll-spacetime-and-geometry",
+       "locator": "classical tests of general relativity"
+      }
+     ]
+    },
+    {
+     "kind": "problem",
+     "title": "Einstein radius estimate",
+     "prompt": "A lens galaxy of mass 1.00e42 kg has D_l = D_s/2 and D_ls = D_s/2 with D_s = 3.00e25 m. Estimate theta_E in arcseconds.",
+     "solution": "theta_E^2 = (4GM/c^2)(D_ls/(D_l D_s)) = (4 x 6.674e-11 x 1.00e42/8.988e16) x (1.50e25/(1.50e25 x 3.00e25)) = 2.97e15 x 3.33e-26 = 9.90e-11. theta_E = 9.95e-6 rad = 2.05 arcseconds, typical of galaxy-scale lenses.",
+     "rubric": "About 2 arcseconds, with distance factors handled correctly.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "hartle-gravity",
+       "locator": "tests of general relativity"
+      }
+     ]
+    },
+    {
+     "kind": "derivation",
+     "title": "Precession scaling",
+     "prompt": "Show from Delta phi per orbit that precession per century grows for smaller, more eccentric orbits, and estimate Mercury's value given a = 5.79e10 m, e = 0.206, period 0.241 yr, M_sun = 1.99e30 kg.",
+     "solution": "Per orbit: 6 pi x 6.674e-11 x 1.99e30/(8.988e16 x 5.79e10 x 0.958) = 2.50e21/4.98e27 = 5.02e-7 rad = 0.104 arcseconds. Orbits per century: 100/0.241 = 415. Product: 43.0 arcseconds per century, the observed residual.",
+     "rubric": "43 arcseconds per century recovered with scaling explained.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "openstax-up3",
+       "locator": "tests of general relativity"
+      }
+     ]
+    }
+   ],
+   "diagram": {
+    "kind": "geometry",
+    "title": "Light bending and lens geometry",
+    "description": "A ray deflected by a mass, with impact parameter and Einstein-ring geometry for aligned source, lens, and observer.",
+    "spec": "Diagram: incoming ray, mass M, impact parameter b, deflection alpha = 4GM/(c^2 b); second panel Einstein ring theta_E."
+   },
+   "codeExercise": null,
+   "sources": [
+    {
+     "id": "carroll-spacetime-and-geometry",
+     "locator": "classical tests of general relativity"
+    },
+    {
+     "id": "hartle-gravity",
+     "locator": "tests of general relativity"
+    },
+    {
+     "id": "openstax-up3",
+     "locator": "tests of general relativity"
+    }
+   ]
+  },
+  {
+   "id": "gravitational-waves-sources-waveforms-detectors-data-basics",
+   "title": "Gravitational waves: sources, waveforms, detectors, data basics",
+   "entry": "Masses with a changing radiative multipole (at leading order, a changing quadrupole) should ripple spacetime itself, carrying energy away at the speed of light, but the ripples are extraordinarily faint: a merging pair of black holes changes distances on Earth by far less than the width of a proton across kilometres of detector. Yet laser interferometers now measure exactly that, opening an observational window that sees mergers, neutron-star collisions, and potentially the early universe directly, without light. The waves encode the masses, spins, and distance of their sources in their frequency and amplitude evolution. This unit covers how waves are generated, what their waveforms look like, and how detectors extract signals buried in noise.",
+   "study": [
+    {
+     "heading": "Waves from accelerating masses",
+     "body": "Linearizing the field equations for weak fields (the wave equation shown uses the Lorenz gauge) gives wave equations for metric perturbations travelling at c, with two transverse polarizations, plus and cross, that stretch space in one direction while squeezing the perpendicular direction. Unlike electromagnetic radiation, there is no dipole gravitational radiation: mass conservation forbids monopole radiation, and momentum conservation forbids mass-dipole radiation (the first derivative of the mass dipole is total momentum, so its second derivative vanishes; angular-momentum conservation likewise removes the current dipole), so the leading emission is quadrupole, from changing shape of the mass distribution. A perfectly spherical collapse emits nothing; a binary orbit, with its rotating quadrupole, emits continuously. The strain h, fractional length change, falls as one over distance, not distance squared, because amplitude rather than energy flux is measured. Sources must be compact, massive, and rapidly accelerating to produce detectable strain, which selects merging black holes and neutron stars.",
+     "equations": [
+      "h\\sim\\frac{G}{c^{4}D}\\,\\ddot{Q}",
+      "\\Box\\,\\bar{h}_{\\mu\\nu}=-\\frac{16\\pi G}{c^{4}}T_{\\mu\\nu}\\quad\\text{(linearized)}"
+     ]
+    },
+    {
+     "heading": "Binary inspiral waveforms",
+     "body": "Two compact objects in a shrinking orbit in a quasi-circular inspiral emit waves dominantly at twice the orbital frequency, because the quadrupole pattern repeats twice per revolution; eccentric binaries generate additional harmonics. As energy drains, the orbit tightens, for the dominant harmonic of a quasi-circular inspiral, frequency and amplitude rise together in a chirp whose rate of frequency increase measures the chirp mass, a specific combination of the component masses. This phase evolution is measured far more precisely than amplitude, so the (redshifted) chirp mass is pinned down exquisitely; component masses are less precise, limited by the degeneracy between mass ratio and spin. Thousands of cycles are tracked for neutron-star binaries, while heavy black-hole binaries show only a few to tens of cycles in band. Near merger the slow-motion approximation fails and numerical relativity supplies the waveform; afterwards the merged black hole rings down through damped quasi-normal modes whose frequencies and decay times depend only on final mass and spin, a direct test that the remnant is the Kerr black hole of general relativity.",
+     "equations": [
+      "\\mathcal{M}=\\frac{(m_{1}m_{2})^{3/5}}{(m_{1}+m_{2})^{1/5}}",
+      "\\dot{f}\\propto\\mathcal{M}^{5/3}f^{11/3}"
+     ]
+    },
+    {
+     "heading": "Detectors: interferometry at the limit",
+     "body": "Ground-based detectors are kilometre-scale Michelson interferometers: laser light splits into perpendicular arms, reflects from suspended mirrors, and recombines; a passing wave changes the arm-length difference by projected differential strain h times arm length L (individual arms change by about +/- hL/2 for an optimally aligned plus-polarized wave), shifting the interference. Sensitivity is a battle against noise on every side: seismic motion at low frequency, thermal noise in suspensions and mirror coatings at mid frequencies, and quantum shot noise in the laser light at high frequencies. Long arms, high laser power, optical cavities that fold the light path many times, and quantum squeezing of the light all push the noise floor down. A network of separated detectors confirms signals by coincidence, locates sources by arrival-time differences, and disentangles polarizations. Space interferometers would open lower frequencies where supermassive mergers and galactic binaries radiate.",
+     "equations": [
+      "\\Delta L=h\\,L",
+      "h\\sim10^{-21}\\ \\text{typical detected strain}"
+     ]
+    },
+    {
+     "heading": "Data basics: matched filtering",
+     "body": "Detector output is overwhelmingly noise; a signal is extracted by matched filtering, correlating the data with predicted waveform templates and weighting by the noise spectrum, so frequencies where the detector is quiet count most. The signal-to-noise ratio grows as the square root of the number of waveform cycles, which is why long inspirals are detectable even when instantaneously far below noise. Searches use template banks spanning masses and spins, estimate false-alarm rates from time-shifted data, and then perform Bayesian parameter estimation for masses, spins, distance, and sky position. Calibration, converting photodetector output to strain, and characterizing glitches, brief noise transients that mimic signals, are as central to credible detection as the interferometer hardware itself. Public data releases and open analysis tools let independent groups reproduce detections, an important safeguard for extraordinary sensitivity claims.",
+     "equations": [
+      "\\mathrm{SNR}^{2}=4\\int\\frac{|\\tilde{h}(f)|^{2}}{S_{n}(f)}\\,df"
+     ]
+    },
+    {
+     "heading": "What waves have taught, and open frontiers",
+     "body": "Detections since 2015 have established that stellar-mass black holes of tens of solar masses merge in the nearby universe, that neutron-star mergers produce heavy elements and gamma-ray bursts, and that wave speed equals light speed to extraordinary precision, constraining alternative theories. Standard-siren cosmology uses wave amplitude as a distance measure independent of the electromagnetic distance ladder. Frontiers include continuous waves from spinning neutron stars with slight asymmetries, stochastic backgrounds from unresolved sources and possibly the early universe, and intermediate-mass black holes in the gap between stellar and supermassive. Each requires sensitivity improvements rather than new principles, which is why detector upgrades and new observatories drive the field's roadmap. Every one of these programmes is sensitivity-limited, so detector improvement translates directly into new source populations and sharper theory tests.",
+     "equations": [
+      "v_{\\mathrm{GW}}=c\\quad\\text{to high precision}"
+     ]
+    }
+   ],
+   "regime": "Linearized wave theory assumes weak fields far from the source; near merger, full numerical relativity is required, and waveform models blend analytic approximations with simulations. Detectors are limited below tens of hertz by seismic and gravity-gradient noise on the ground. Leading-order relations here assume a changing radiative multipole and, for f_GW = 2 f_orb and the chirp law, the dominant harmonic of a quasi-circular inspiral; eccentric binaries add harmonics, and h in detector estimates is projected differential strain. Strain estimates assume known source orientation; unfavourable orientation or polarization reduces observed amplitude at fixed distance.",
+   "workedExample": {
+    "prompt": "A gravitational wave of projected differential strain h = 1.00e-21 passes a detector with arm length L = 4.00 km. What differential length change does it produce, and how does that compare with a proton diameter of about 1.7e-15 m?",
+    "solution": "Delta L = h L = 1.00e-21 x 4.00e3 m = 4.00e-18 m. Ratio to proton diameter: 4.00e-18/1.7e-15 = 2.4e-3, roughly one four-hundredth of a proton diameter, measured by interferometric phase over many photons rather than by any ruler.",
+    "answer": "Delta L = 4.00e-18 m, about 1/400 of a proton diameter."
+   },
+   "commonErrors": [
+    "Expecting dipole gravitational radiation as in electromagnetism; mass conservation forbids monopole radiation and momentum conservation forbids dipole radiation; quadrupole is leading.",
+    "Thinking strain falls as inverse square; amplitude falls as 1/D, energy flux as 1/D^2.",
+    "Imagining the signal stands above noise in raw data; it is recovered by matched filtering over many cycles."
+   ],
+   "cards": [
+    {
+     "q": "Why no dipole gravitational radiation?",
+     "a": "Mass conservation forbids monopole radiation and momentum conservation makes the mass dipole's second derivative vanish; quadrupole emission leads.",
+     "sourceRefs": [
+      {
+       "id": "carroll-spacetime-and-geometry",
+       "locator": "gravitational waves"
+      }
+     ]
+    },
+    {
+     "q": "How many polarizations, and their pattern?",
+     "a": "Two, plus and cross, stretching one transverse axis while squeezing the other.",
+     "sourceRefs": [
+      {
+       "id": "hartle-gravity",
+       "locator": "gravitational waves"
+      }
+     ]
+    },
+    {
+     "q": "Wave frequency versus orbital frequency?",
+     "a": "Twice the orbital frequency for the dominant harmonic of a quasi-circular inspiral, because the quadrupole pattern repeats twice per orbit; eccentric binaries add harmonics.",
+     "sourceRefs": [
+      {
+       "id": "thorne-blandford",
+       "locator": "gravitational radiation"
+      }
+     ]
+    },
+    {
+     "q": "What does chirp rate measure?",
+     "a": "The chirp mass, a specific combination of component masses, via df/dt proportional to M_chirp^(5/3) f^(11/3) for the dominant harmonic of a quasi-circular inspiral.",
+     "sourceRefs": [
+      {
+       "id": "carroll-spacetime-and-geometry",
+       "locator": "gravitational waves"
+      }
+     ]
+    },
+    {
+     "q": "Ringdown modes depend on what?",
+     "a": "Only the final black hole's mass and spin, testing the Kerr description.",
+     "sourceRefs": [
+      {
+       "id": "hartle-gravity",
+       "locator": "gravitational waves"
+      }
+     ]
+    },
+    {
+     "q": "Main ground-detector noise sources?",
+     "a": "Seismic at low frequency, thermal in the middle, quantum shot noise at high frequency.",
+     "sourceRefs": [
+      {
+       "id": "thorne-blandford",
+       "locator": "gravitational radiation"
+      }
+     ]
+    },
+    {
+     "q": "What is matched filtering?",
+     "a": "Correlating data with template waveforms weighted by the noise spectrum to maximize signal-to-noise.",
+     "sourceRefs": [
+      {
+       "id": "carroll-spacetime-and-geometry",
+       "locator": "gravitational waves"
+      }
+     ]
+    },
+    {
+     "q": "Why do networks of detectors matter?",
+     "a": "Coincidence confirmation, sky localization by timing, and polarization disentangling.",
+     "sourceRefs": [
+      {
+       "id": "hartle-gravity",
+       "locator": "gravitational waves"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "A binary's gravitational-wave frequency during inspiral:",
+     "options": [
+      "Equals the spin frequency",
+      "Stays at orbital frequency",
+      "Falls as the orbit shrinks",
+      "Rises as the orbit shrinks"
+     ],
+     "answerIndex": 3,
+     "explanation": "Energy loss tightens the orbit, raising orbital and wave frequency in a chirp.",
+     "sourceRefs": [
+      {
+       "id": "carroll-spacetime-and-geometry",
+       "locator": "gravitational waves"
+      }
+     ]
+    },
+    {
+     "q": "Strain from a source moved twice as far away becomes:",
+     "options": [
+      "Twice as large in amplitude",
+      "Unchanged in amplitude terms",
+      "One quarter as large overall",
+      "One half as large overall"
+     ],
+     "answerIndex": 3,
+     "explanation": "Amplitude falls as 1/D, not 1/D^2.",
+     "sourceRefs": [
+      {
+       "id": "hartle-gravity",
+       "locator": "gravitational waves"
+      }
+     ]
+    },
+    {
+     "q": "A perfectly spherical collapsing star emits gravitational waves:",
+     "options": [
+      "Strongly, in all directions",
+      "Not at all, by symmetry",
+      "Only after horizon formation",
+      "Only along its rotation axis"
+     ],
+     "answerIndex": 1,
+     "explanation": "No changing quadrupole moment means no quadrupole radiation.",
+     "sourceRefs": [
+      {
+       "id": "thorne-blandford",
+       "locator": "gravitational radiation"
+      }
+     ]
+    },
+    {
+     "q": "For projected differential strain h = 2.00e-21 (differential arm-length change hL; an optimally aligned plus-polarized wave changes each arm by about +/- hL/2) and L = 3.00 km, the differential change is:",
+     "options": [
+      "6.00e-21 m in differential length",
+      "6.00e-18 m in differential length",
+      "1.50e-18 m in differential length",
+      "6.00e-15 m in differential length"
+     ],
+     "answerIndex": 1,
+     "explanation": "Delta L = hL = 2.00e-21 x 3.00e3 = 6.00e-18 m.",
+     "sourceRefs": [
+      {
+       "id": "carroll-spacetime-and-geometry",
+       "locator": "gravitational waves"
+      }
+     ]
+    },
+    {
+     "q": "Matched filtering gains sensitivity mainly by:",
+     "options": [
+      "Amplifying the laser power",
+      "Removing all detector noise",
+      "Summing phase coherently over cycles",
+      "Shortening the detector arms"
+     ],
+     "answerIndex": 2,
+     "explanation": "Coherent correlation over many cycles builds signal-to-noise.",
+     "sourceRefs": [
+      {
+       "id": "hartle-gravity",
+       "locator": "gravitational waves"
+      }
+     ]
+    },
+    {
+     "q": "Wave speed measurements from multi-messenger events show:",
+     "options": [
+      "Speed depends on frequency strongly",
+      "Waves travel faster than light",
+      "Waves travel at light speed",
+      "Waves travel slower than light"
+     ],
+     "answerIndex": 2,
+     "explanation": "Near-simultaneous arrival constrains v_GW = c tightly.",
+     "sourceRefs": [
+      {
+       "id": "thorne-blandford",
+       "locator": "gravitational radiation"
+      }
+     ]
+    }
+   ],
+   "practice": [
+    {
+     "kind": "problem",
+     "title": "Wavelength and detector scale",
+     "prompt": "Compute the wavelength of a 100 Hz gravitational wave and explain why kilometre arms, far shorter than the wavelength, still work.",
+     "solution": "lambda = c/f = 2.998e8/100 = 3.00e6 m = 3000 km. The detector measures strain, fractional length change, not wave phase across a wavelength; long arms increase Delta L = hL for a given strain, and optical cavities multiply the effective path.",
+     "rubric": "3000 km with strain-based explanation.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "carroll-spacetime-and-geometry",
+       "locator": "gravitational waves"
+      }
+     ]
+    },
+    {
+     "kind": "simulation",
+     "title": "Chirp evolution",
+     "prompt": "Integrate df/dt proportional to M_chirp^(5/3) f^(11/3) for a chosen chirp mass and plot frequency versus time to merger, verifying the finite-time blow-up form f proportional to (t_c - t)^(-3/8).",
+     "solution": "For a chosen chirp mass of 10 solar masses, integrating df/dt = (96/5) pi^(8/3) (G M_chirp/c^3)^(5/3) f^(11/3) from 30 to 100 Hz takes about 1.54 s; fitting log f against log(t_c - t) gives slope -0.375, verifying f proportional to (t_c - t)^(-3/8) until the approximation breaks near merger, where numerical relativity takes over.",
+     "rubric": "Chosen chirp mass stated, frequency-versus-time plot shown, -3/8 exponent verified numerically and breakdown regime named.",
+     "code": "import numpy as np\nimport matplotlib.pyplot as plt\nG,c,Msun=6.67430e-11,299792458.0,1.9885e30\nMchirp=10.0*Msun  # chosen chirp mass\nK=(96/5)*np.pi**(8/3)*(G*Mchirp/c**3)**(5/3)  # df/dt = K f^(11/3)\nf,t=30.0,0.0; ts,fs=[t],[f]\nwhile f<100.0:\n    fdot=K*f**(11/3); dt=0.002/fdot\n    f+=fdot*dt; t+=dt; ts.append(t); fs.append(f)\nts,fs=np.array(ts),np.array(fs)\ntc=t+3*fs[-1]/(8*K*fs[-1]**(11/3))  # from df/dt=(3/8) f/(tc-t)\nmask=(fs>35)&(fs<90)\nslope=np.polyfit(np.log(tc-ts[mask]),np.log(fs[mask]),1)[0]\nprint(f\"t(30 to 100 Hz)={t:.2f} s, fitted slope={slope:.3f} (expect -3/8=-0.375)\")\nplt.plot(ts,fs); plt.xlabel(\"t (s)\"); plt.ylabel(\"f (Hz)\"); plt.show()",
+     "sourceRefs": [
+      {
+       "id": "hartle-gravity",
+       "locator": "gravitational waves"
+      }
+     ]
+    },
+    {
+     "kind": "data",
+     "title": "Signal-to-noise scaling",
+     "prompt": "A template matches 4000 cycles with per-cycle signal-to-noise 0.05. Estimate total SNR under coherent summation and state the assumption.",
+     "solution": "Coherent summation adds signal amplitudes while noise adds in quadrature, so SNR_total approx sqrt(N) x SNR_cycle = sqrt(4000) x 0.05 = 3.16. The assumption is phase-accurate templates and stationary Gaussian noise; glitches and template mismatch reduce the gain.",
+     "rubric": "sqrt(N) scaling applied with assumptions stated.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "thorne-blandford",
+       "locator": "gravitational radiation"
+      }
+     ]
+    }
+   ],
+   "diagram": {
+    "kind": "plot",
+    "title": "Chirp waveform and detector noise",
+    "description": "Rising frequency and amplitude of an inspiral chirp beside a schematic detector noise curve showing seismic, thermal, and shot-noise regimes.",
+    "spec": "Top: h(t) chirp to merger and ringdown; bottom: noise spectral density vs frequency, log-log, minima near 100 Hz."
+   },
+   "codeExercise": {
+    "title": "Chirp frequency evolution",
+    "prompt": "Integrate the chirp equation for chirp masses of 10 and 30 solar masses and report time from 30 Hz to 50 Hz for each.",
+    "starter": "import numpy as np\ndef chirp_time(mchirp_solar,f1=30.0,f2=50.0):\n    # use df/dt = (96/5)*pi^(8/3)*(G*Mchirp/c^3)^(5/3)*f^(11/3)\n    pass\nfor m in [10,30]:\n    print(m, chirp_time(m))",
+    "expected": "Heavier chirp mass evolves faster: the 30 solar-mass system takes roughly (10/30)^(5/3) = 0.16 times as long as the 10 solar-mass system over the same band. The band stops at 50 Hz because an equal-mass binary with a 30 solar-mass chirp mass has total mass near 69 solar masses and reaches ISCO at a wave frequency near 64 Hz, so the inspiral formula must not be extrapolated to 150 Hz for it."
+   },
+   "sources": [
+    {
+     "id": "carroll-spacetime-and-geometry",
+     "locator": "gravitational waves"
+    },
+    {
+     "id": "hartle-gravity",
+     "locator": "gravitational waves"
+    },
+    {
+     "id": "thorne-blandford",
+     "locator": "gravitational radiation"
+    }
+   ]
+  },
+  {
+   "id": "rotating-black-holes-kerr-geometry-accretion-physics-preview",
+   "title": "Rotating black holes, Kerr geometry, accretion physics preview",
+   "entry": "Real black holes spin, because the stars and gas that form them carry angular momentum, and mergers and accretion change that spin further. The Kerr solution describes a rotating black hole with just mass and angular momentum, yet its geometry is richer than Schwarzschild: the horizon shrinks, a region outside it drags space around with it, and stable orbits can approach much closer, releasing far more energy from infalling gas. That efficiency powers quasars, the most luminous persistent objects known. Accretion physics, how gas spirals in, heats, radiates, and launches jets, is where gravity meets plasma physics and observation.",
+   "study": [
+    {
+     "heading": "Kerr parameters and horizons",
+     "body": "A Kerr black hole is characterized by mass M and angular momentum J, combined into the dimensionless spin parameter a-star equals c J over G M squared, bounded between minus one and one for a horizon to exist. The outer horizon radius decreases from two G M over c squared at zero spin to G M over c squared at extremal spin, a-star equals one. An inner horizon also appears in the exact solution, though its physical relevance is doubtful because infalling radiation destabilizes it. Exceeding extremal spin would expose the singularity without a horizon, a naked singularity; cosmic censorship conjectures that nature prevents this, and accretion and merger calculations consistently respect the bound, though no general proof exists. Charge is astrophysically negligible because surrounding plasma neutralizes it quickly.",
+     "equations": [
+      "a_{*}=\\frac{cJ}{GM^{2}},\\quad |a_{*}|\\le1",
+      "r_{+}=\\frac{GM}{c^{2}}\\left(1+\\sqrt{1-a_{*}^{2}}\\right)"
+     ]
+    },
+    {
+     "heading": "Ergosphere and frame dragging",
+     "body": "Outside the horizon of a rotating hole lies the ergosphere, a region where spacetime is dragged around so strongly that no observer can remain static relative to distant stars; everything must co-rotate. Frame dragging, the Lense-Thirring effect, also twists the orbits of nearby bodies and gyroscopes, measured weakly around Earth by satellite experiments and strongly near black holes. Within the ergosphere, negative-energy orbits relative to infinity exist, enabling the Penrose process: a particle splitting there can send one fragment in with negative energy, reducing the hole's spin, while the other escapes with more energy than the original. Magnetic fields threading the horizon generalize this into the Blandford-Znajek mechanism, extracting spin energy to power relativistic jets. The ergosphere touches the horizon at the poles and bulges widest at the equator, a shape set entirely by mass and spin.",
+     "equations": [
+      "r_{\\mathrm{ergo}}(\\theta)=\\frac{GM}{c^{2}}\\left(1+\\sqrt{1-a_{*}^{2}\\cos^{2}\\theta}\\right)"
+     ]
+    },
+    {
+     "heading": "Orbits, ISCO, and efficiency",
+     "body": "Rotation splits prograde and retrograde orbits: gas orbiting with the spin can remain stable much closer than the Schwarzschild ISCO, reaching the horizon itself in the extremal limit, while counter-rotating gas is kept farther out. The binding energy at the ISCO sets accretion efficiency, the fraction of rest mass radiated as gas spirals in: about 5.7 percent for Schwarzschild, up to about 42 percent for extremal prograde Kerr, dwarfing nuclear fusion's 0.7 percent. This explains quasar luminosities from modest gas consumption and makes spin measurement possible in principle from disk spectra and iron-line profiles, which encode how deep in the potential the emitting gas orbits. It also means black-hole growth and spin evolution are coupled: prograde accretion spins holes up toward extremality, retrograde episodes spin them down efficiently.",
+     "equations": [
+      "\\eta_{\\mathrm{Schw}}\\approx0.057,\\quad \\eta_{\\mathrm{Kerr,max}}\\approx0.42",
+      "r_{\\mathrm{ISCO}}:6\\frac{GM}{c^{2}}\\;(a_{*}=0)\\;\\to\\;\\frac{GM}{c^{2}}\\;(a_{*}=1\\ \\text{prograde})"
+     ]
+    },
+    {
+     "heading": "Accretion disks and jets",
+     "body": "Gas with angular momentum cannot fall straight in; it forms a disk, and internal stresses, driven largely by magnetic turbulence, transport angular momentum outward so mass can move inward, converting gravitational energy to heat and radiation. Thin disks radiate roughly as blackbodies with temperature falling outward, producing the ultraviolet and X-ray spectra of active galactic nuclei and X-ray binaries. At low accretion rates disks become hot, thick, and radiatively inefficient, as in the Galactic centre's faint source; at high rates radiation pressure and photon trapping modify the flow. Some systems launch narrow relativistic jets along the spin axis, collimated by magnetic fields, carrying energy far into intergalactic space. Disk, corona, wind, and jet together form an ecosystem whose details remain active research.",
+     "equations": [
+      "L=\\eta\\,\\dot{M}c^{2}",
+      "L_{\\mathrm{Edd}}=\\frac{4\\pi GMm_{p}c}{\\sigma_{T}}"
+     ]
+    },
+    {
+     "heading": "Measuring spin",
+     "body": "Spin is harder to measure than mass because its effects are subtler and degenerate with disk modelling. Methods include fitting thermal disk spectra with the ISCO as inner edge, measuring relativistically broadened iron emission lines whose red wing traces the closest orbits, gravitational-wave ringdown and inspiral phasing, and jet power arguments. Each carries systematic uncertainties from disk physics, inclination, and calibration, so claimed spins are model-dependent in a way masses from orbital dynamics are not. Population-level conclusions, such as whether supermassive holes typically spin rapidly as prolonged prograde accretion predicts, require care. The honest summary is that Kerr geometry is well tested where gravitational waves probe it, while astrophysical spin values remain estimates with stated assumptions. Reporting spin without its modelling assumptions is therefore incomplete; the assumptions are part of the measurement result itself.",
+     "equations": [
+      "a_{*}\\ \\text{from ISCO-sensitive observables, model-dependent}"
+     ]
+    }
+   ],
+   "regime": "Kerr geometry assumes a stationary, axisymmetric vacuum black hole; accreting systems add disks, magnetic fields, and radiation that perturb the geometry negligibly in most cases but dominate the observed light. Disk models assume particular stress and cooling prescriptions, so spin and accretion-rate inferences inherit those assumptions. Extremal spin is an ideal limit; radiation capture and magnetic torques likely keep real holes below it.",
+   "workedExample": {
+    "prompt": "For a black hole with spin a-star = 0.900, compute the horizon radius in units of GM/c^2 and compare with the Schwarzschild value 2.00.",
+    "solution": "r+ = (GM/c^2)(1 + sqrt(1 - 0.810)) = (GM/c^2)(1 + sqrt(0.190)) = (GM/c^2)(1 + 0.436) = 1.44 GM/c^2. Rotation has shrunk the horizon from 2.00 to 1.44 in these units, on its way to 1.00 at extremal spin.",
+    "answer": "r+ = 1.44 GM/c^2, versus 2.00 for Schwarzschild."
+   },
+   "commonErrors": [
+    "Assuming spin can exceed extremal while keeping a horizon; |a-star| above 1 gives a naked singularity in the exact solution.",
+    "Treating the ergosphere as inside the horizon; it lies outside, and escape from it is possible with energy extraction.",
+    "Quoting accretion efficiency without spin direction; retrograde accretion is less efficient than Schwarzschild, prograde more."
+   ],
+   "cards": [
+    {
+     "q": "Dimensionless spin definition and bound?",
+     "a": "a-star = cJ/(GM^2), with |a-star| at most 1 for a Kerr horizon.",
+     "sourceRefs": [
+      {
+       "id": "carroll-spacetime-and-geometry",
+       "locator": "Kerr geometry and rotating black holes"
+      }
+     ]
+    },
+    {
+     "q": "Horizon radius at zero and extremal spin?",
+     "a": "2GM/c^2 at zero spin, falling to GM/c^2 at extremal spin.",
+     "sourceRefs": [
+      {
+       "id": "hartle-gravity",
+       "locator": "rotating black holes"
+      }
+     ]
+    },
+    {
+     "q": "What is the ergosphere?",
+     "a": "Region outside the horizon where frame dragging forces co-rotation; no static observers exist there.",
+     "sourceRefs": [
+      {
+       "id": "thorne-blandford",
+       "locator": "accretion and jets"
+      }
+     ]
+    },
+    {
+     "q": "Penrose process in one line?",
+     "a": "Split a particle in the ergosphere so one fragment falls in with negative energy and the other escapes with extra energy, spinning the hole down.",
+     "sourceRefs": [
+      {
+       "id": "carroll-spacetime-and-geometry",
+       "locator": "Kerr geometry and rotating black holes"
+      }
+     ]
+    },
+    {
+     "q": "Accretion efficiency range?",
+     "a": "About 5.7 percent for Schwarzschild up to about 42 percent for extremal prograde Kerr.",
+     "sourceRefs": [
+      {
+       "id": "hartle-gravity",
+       "locator": "rotating black holes"
+      }
+     ]
+    },
+    {
+     "q": "Eddington luminosity meaning?",
+     "a": "Where radiation pressure on electrons balances gravity on protons, capping steady spherical accretion luminosity.",
+     "sourceRefs": [
+      {
+       "id": "thorne-blandford",
+       "locator": "accretion and jets"
+      }
+     ]
+    },
+    {
+     "q": "Why does gas form a disk?",
+     "a": "Angular momentum prevents direct infall; stresses move angular momentum out so mass moves in.",
+     "sourceRefs": [
+      {
+       "id": "carroll-spacetime-and-geometry",
+       "locator": "Kerr geometry and rotating black holes"
+      }
+     ]
+    },
+    {
+     "q": "Why are spin measurements model-dependent?",
+     "a": "They infer the ISCO from disk emission, which depends on disk physics and inclination assumptions.",
+     "sourceRefs": [
+      {
+       "id": "hartle-gravity",
+       "locator": "rotating black holes"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Prograde gas around a rapidly spinning hole can orbit stably:",
+     "options": [
+      "Only inside the ergosphere",
+      "Closer than Schwarzschild ISCO",
+      "Only outside six GM/c^2",
+      "Nowhere near the black hole"
+     ],
+     "answerIndex": 1,
+     "explanation": "Co-rotation moves the ISCO inward, toward GM/c^2 at extremality.",
+     "sourceRefs": [
+      {
+       "id": "carroll-spacetime-and-geometry",
+       "locator": "Kerr geometry and rotating black holes"
+      }
+     ]
+    },
+    {
+     "q": "Horizon radius for a-star = 0.600, in GM/c^2 units, is:",
+     "options": [
+      "1.80 in these units overall",
+      "1.60 in these units overall",
+      "1.20 in these units overall",
+      "2.00 in these units overall"
+     ],
+     "answerIndex": 0,
+     "explanation": "1 + sqrt(1 - 0.36) = 1 + 0.80 = 1.80.",
+     "sourceRefs": [
+      {
+       "id": "hartle-gravity",
+       "locator": "rotating black holes"
+      }
+     ]
+    },
+    {
+     "q": "Frame dragging near a rotating hole causes nearby gyroscopes to:",
+     "options": [
+      "Precess in the spin sense",
+      "Stop rotating altogether",
+      "Align instantly with the disk",
+      "Fall straight into the hole"
+     ],
+     "answerIndex": 0,
+     "explanation": "Lense-Thirring precession twists inertial frames around the spin.",
+     "sourceRefs": [
+      {
+       "id": "thorne-blandford",
+       "locator": "accretion and jets"
+      }
+     ]
+    },
+    {
+     "q": "Quasar luminosity from modest gas inflow is explained by:",
+     "options": [
+      "Reflected starlight from disk",
+      "High Kerr accretion efficiency",
+      "Chemical burning of infalling gas",
+      "Nuclear fusion in the disk"
+     ],
+     "answerIndex": 1,
+     "explanation": "Up to about 42 percent of rest mass can be radiated.",
+     "sourceRefs": [
+      {
+       "id": "carroll-spacetime-and-geometry",
+       "locator": "Kerr geometry and rotating black holes"
+      }
+     ]
+    },
+    {
+     "q": "A naked singularity would be:",
+     "options": [
+      "A black hole with zero spin",
+      "An ergosphere without a hole",
+      "A horizon with no mass inside",
+      "Singularity with no horizon"
+     ],
+     "answerIndex": 3,
+     "explanation": "It would arise for |a-star| above 1; cosmic censorship conjectures nature forbids it.",
+     "sourceRefs": [
+      {
+       "id": "hartle-gravity",
+       "locator": "rotating black holes"
+      }
+     ]
+    },
+    {
+     "q": "Jets from accreting black holes are thought powered by:",
+     "options": [
+      "Fusion in the jet material",
+      "Tidal forces on the disk",
+      "Spin energy via magnetic fields",
+      "Disk gas pressure alone"
+     ],
+     "answerIndex": 2,
+     "explanation": "Blandford-Znajek extraction taps rotational energy magnetically.",
+     "sourceRefs": [
+      {
+       "id": "thorne-blandford",
+       "locator": "accretion and jets"
+      }
+     ]
+    }
+   ],
+   "practice": [
+    {
+     "kind": "problem",
+     "title": "Accretion luminosity",
+     "prompt": "Gas accretes at 1.00 solar mass per year onto a Schwarzschild hole with efficiency 0.057. Estimate luminosity in watts and compare with the Sun's 3.83e26 W.",
+     "solution": "Mdot = 1.99e30/3.16e7 = 6.30e22 kg/s. L = 0.057 x 6.30e22 x 8.988e16 = 3.23e38 W, about 8.4e11 solar luminosities: quasar scale from one solar mass per year.",
+     "rubric": "About 3e38 W, roughly a trillion Suns.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "carroll-spacetime-and-geometry",
+       "locator": "Kerr geometry and rotating black holes"
+      }
+     ]
+    },
+    {
+     "kind": "simulation",
+     "title": "ISCO versus spin",
+     "prompt": "Using the standard Kerr ISCO formula or tabulated values, plot prograde ISCO radius against a-star from 0 to 1 and verify endpoints 6 and 1 in GM/c^2 units.",
+     "solution": "The Bardeen formula gives r_ISCO falling monotonically from 6 at a-star 0 to 1 at a-star 1, with most of the drop at high spin; retrograde values rise toward 9. Endpoints check the implementation.",
+     "rubric": "Monotonic curve with correct endpoints and retrograde contrast.",
+     "code": "import numpy as np\ndef isco(a):\n    z1=1+(1-a*a)**(1/3)*((1+a)**(1/3)+(1-a)**(1/3))\n    z2=np.sqrt(3*a*a+z1*z1)\n    return 3+z2-np.sqrt((3-z1)*(3+z1+2*z2))\nfor a in [0,0.5,0.9,0.99,1.0]:\n    print(a, round(float(isco(a)),3))",
+     "sourceRefs": [
+      {
+       "id": "hartle-gravity",
+       "locator": "rotating black holes"
+      }
+     ]
+    },
+    {
+     "kind": "problem",
+     "title": "Eddington limit",
+     "prompt": "Estimate the Eddington luminosity for a 1.00e8 solar-mass hole using L_Edd approx 1.26e31 W per solar mass, and the accretion rate at efficiency 0.100 needed to reach it.",
+     "solution": "L_Edd = 1.26e31 x 1.00e8 = 1.26e39 W. Mdot = L/(eta c^2) = 1.26e39/(0.100 x 8.988e16) = 1.40e23 kg/s = 2.22 solar masses per year. Sustained growth at this rate doubles mass on a timescale of tens of millions of years.",
+     "rubric": "L_Edd near 1.3e39 W and Mdot near 2.2 solar masses per year.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "thorne-blandford",
+       "locator": "accretion and jets"
+      }
+     ]
+    }
+   ],
+   "diagram": {
+    "kind": "geometry",
+    "title": "Kerr horizon, ergosphere, and disk",
+    "description": "Cross-section showing horizon, ergosphere touching at poles, prograde disk reaching the ISCO, and jet along the spin axis.",
+    "spec": "Axes: cylindrical radius vs height in GM/c^2; surfaces r+ and r_ergo(theta); disk inner edge at ISCO; annotate a-star."
+   },
+   "codeExercise": {
+    "title": "Kerr radii explorer",
+    "prompt": "Compute horizon, equatorial ergosphere, and prograde ISCO radii in GM/c^2 units for a-star values 0, 0.5, 0.9, 0.99.",
+    "starter": "import numpy as np\ndef radii(a):\n    r_plus=1+np.sqrt(1-a*a)\n    r_ergo=2.0  # equatorial value\n    # add ISCO via Bardeen formula\n    pass\nfor a in [0,0.5,0.9,0.99]:\n    print(a, radii(a))",
+    "expected": "Horizon falls 2.00 to about 1.14, equatorial ergosphere stays 2.00, ISCO falls 6.00 to about 1.45 over the listed spins."
+   },
+   "sources": [
+    {
+     "id": "carroll-spacetime-and-geometry",
+     "locator": "Kerr geometry and rotating black holes"
+    },
+    {
+     "id": "hartle-gravity",
+     "locator": "rotating black holes"
+    },
+    {
+     "id": "thorne-blandford",
+     "locator": "accretion and jets"
+    }
+   ]
+  },
+  {
+   "id": "flrw-cosmology-friedmann-equations-expansion-history-interface",
+   "title": "FLRW cosmology: Friedmann equations, expansion history interface",
+   "entry": "On the largest scales the universe looks the same in every direction and, averaged over hundreds of millions of light years, the same from place to place. Imposing that homogeneity and isotropy on Einstein's equations gives the Friedmann-Lemaitre-Robertson-Walker models: space itself expands, described by one scale factor of time, and its history is governed by the Friedmann equations balancing expansion against the energy contents. Matter, radiation, curvature, and dark energy each dilute differently as space expands, so the universe passes through eras dominated by each in turn. This unit is the interface between gravitation and cosmology: geometry in, expansion history out.",
+   "study": [
+    {
+     "heading": "The FLRW metric and scale factor",
+     "body": "Homogeneity and isotropy force the spatial geometry at each cosmic time to be one of constant curvature: positive like a sphere, zero like a plane, or negative like a saddle, with all distances scaled by a single scale factor a of t. Galaxies with no peculiar motion keep fixed comoving coordinates while their physical separations grow in proportion to a. Light emitted when the scale factor was smaller arrives stretched by the ratio of scale factors, which defines cosmological redshift: one plus z equals a now over a then. Redshift here is not primarily a Doppler shift from motion through space but accumulated stretching during travel, though the two descriptions meet in careful limits. Cosmic time is the proper time of comoving observers, the natural clock of the model.",
+     "equations": [
+      "ds^{2}=-c^{2}dt^{2}+a(t)^{2}\\left[\\frac{dr^{2}}{1-kr^{2}}+r^{2}d\\Omega^{2}\\right]",
+      "1+z=\\frac{a_{\\mathrm{obs}}}{a_{\\mathrm{emit}}}"
+     ]
+    },
+    {
+     "heading": "Friedmann equations",
+     "body": "Inserting the FLRW metric and a homogeneous perfect fluid into the field equations gives two equations. The first relates the expansion rate H, defined as a-dot over a, to total energy density and curvature: H squared equals eight pi G over three times density, minus curvature term, plus cosmological constant term. The second, the acceleration equation, shows that pressure gravitates: a-double-dot over a is proportional to minus density plus three pressure over c squared, so ordinary matter and radiation decelerate expansion while sufficiently negative pressure accelerates it. Together with conservation, which encodes how each component dilutes, they determine the whole expansion history from present-day contents. Einstein's equations thus become a dynamical system for one function, a of t, sourced by cosmic inventory.",
+     "equations": [
+      "H^{2}=\\frac{8\\pi G}{3}\\rho-\\frac{kc^{2}}{a^{2}}+\\frac{\\Lambda c^{2}}{3}",
+      "\\frac{\\ddot{a}}{a}=-\\frac{4\\pi G}{3}\\left(\\rho+\\frac{3p}{c^{2}}\\right)+\\frac{\\Lambda c^{2}}{3}"
+     ]
+    },
+    {
+     "heading": "Components and their dilution",
+     "body": "Each component dilutes according to its equation of state, pressure equals w times density times c squared. Matter, w near zero, dilutes as volume: density proportional to a to the minus three. Radiation, w equals one third, dilutes faster, a to the minus four, because photon energies also redshift. Curvature behaves like a component with a to the minus two. A cosmological constant, w equals minus one, does not dilute at all. Running time backward, radiation inevitably dominates early; running forward, a constant eventually dominates and drives accelerated, near-exponential expansion. The critical density, the density giving flat space for a given H, is the natural yardstick: density parameters Omega give each component as a fraction of critical, summing with curvature to one.",
+     "equations": [
+      "\\rho\\propto a^{-3(1+w)}",
+      "\\rho_{c}=\\frac{3H^{2}}{8\\pi G},\\quad \\Omega_{i}=\\frac{\\rho_{i}}{\\rho_{c}}"
+     ]
+    },
+    {
+     "heading": "Expansion history and distances",
+     "body": "Integrating the Friedmann equation gives age, lookback time, and distances as functions of redshift, none of which follow naive Euclidean rules. Comoving distance integrates c dz over H of z; luminosity distance, defined by flux dimming, is comoving distance times one plus z; angular-diameter distance, defined by apparent size, is comoving distance divided by one plus z, so very distant objects can appear larger than nearer ones of the same physical size. The present expansion rate H nought sets the Hubble time, roughly the age scale, and the Hubble distance c over H nought the causal scale. Measured contents, roughly a third matter and two thirds dark energy with space near flat, give an age near fourteen billion years and late-time acceleration, consistent with supernova, microwave-background, and structure data.",
+     "equations": [
+      "D_{C}=c\\int_{0}^{z}\\frac{dz'}{H(z')}",
+      "D_{L}=(1+z)D_{C},\\quad D_{A}=\\frac{D_{C}}{1+z}"
+     ]
+    },
+    {
+     "heading": "Limits of the homogeneous model",
+     "body": "FLRW is a smoothed description. Real structure, galaxies, clusters, voids, grows from small early fluctuations by gravitational instability, and the homogeneous model is the background about which perturbations evolve. Locally, bound systems do not expand; the scale factor describes average separation of unbound comoving observers, not stretching of atoms or planetary orbits. The model also assumes general relativity and the inventory of components; dark matter and dark energy are inferred within that framework, and alternatives must reproduce the same expansion and growth history. Early enough, densities and temperatures reach regimes where particle physics, then quantum gravity, must supplement the classical equations, which is where the next unit begins. Perturbation theory on the FLRW background, not the background alone, is what connects the model to galaxies and microwave anisotropies.",
+     "equations": [
+      "\\text{background }a(t)\\ +\\ \\text{perturbations }\\delta\\rho/\\rho"
+     ]
+    }
+   ],
+   "regime": "FLRW assumes exact homogeneity and isotropy of the smoothed universe and classical general relativity. It fails as a local description inside bound structures and as a complete description where fluctuations matter, and it cannot be trusted to the Planck era. Component densities and H nought are measured quantities with uncertainties and some tension between methods, so derived ages and distances inherit those uncertainties.",
+   "workedExample": {
+    "prompt": "For H0 = 70.0 km/s/Mpc, compute the critical density rho_c = 3H0^2/(8 pi G). Use 1 Mpc = 3.086e22 m.",
+    "solution": "H0 = 7.00e4/3.086e22 = 2.27e-18 per s. H0^2 = 5.15e-36. 3H0^2 = 1.54e-35. 8 pi G = 1.677e-9. rho_c = 1.54e-35/1.677e-9 = 9.20e-27 kg/m^3, roughly five hydrogen atoms per cubic metre: the mean density that makes space flat at this expansion rate.",
+    "answer": "rho_c approx 9.20e-27 kg/m^3."
+   },
+   "commonErrors": [
+    "Picturing expansion as galaxies flying into pre-existing empty space from a central explosion; FLRW has no centre and space itself scales.",
+    "Applying the scale factor inside bound systems, as if atoms and orbits expand with a(t).",
+    "Treating redshift purely as ordinary Doppler shift at large z, where the scale-factor ratio is the correct description."
+   ],
+   "cards": [
+    {
+     "q": "What symmetries define FLRW models?",
+     "a": "Homogeneity and isotropy on large scales, giving constant-curvature spatial slices scaled by a(t).",
+     "sourceRefs": [
+      {
+       "id": "carroll-spacetime-and-geometry",
+       "locator": "FLRW cosmology and Friedmann equations"
+      }
+     ]
+    },
+    {
+     "q": "Redshift in terms of scale factor?",
+     "a": "1 + z = a_observed/a_emitted.",
+     "sourceRefs": [
+      {
+       "id": "hartle-gravity",
+       "locator": "expanding universe models"
+      }
+     ]
+    },
+    {
+     "q": "First Friedmann equation in words?",
+     "a": "Expansion rate squared is set by total density, curvature, and cosmological constant.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up3",
+       "locator": "cosmology"
+      }
+     ]
+    },
+    {
+     "q": "Why does pressure affect acceleration?",
+     "a": "The acceleration equation sources gravity with rho + 3p/c^2, so negative pressure accelerates.",
+     "sourceRefs": [
+      {
+       "id": "carroll-spacetime-and-geometry",
+       "locator": "FLRW cosmology and Friedmann equations"
+      }
+     ]
+    },
+    {
+     "q": "Dilution scalings for matter, radiation, Lambda?",
+     "a": "a^-3, a^-4, and constant respectively.",
+     "sourceRefs": [
+      {
+       "id": "hartle-gravity",
+       "locator": "expanding universe models"
+      }
+     ]
+    },
+    {
+     "q": "Critical density definition?",
+     "a": "rho_c = 3H^2/(8 pi G), the density giving spatially flat geometry.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up3",
+       "locator": "cosmology"
+      }
+     ]
+    },
+    {
+     "q": "Luminosity versus angular-diameter distance?",
+     "a": "D_L = (1+z)D_C and D_A = D_C/(1+z); they differ by (1+z)^2.",
+     "sourceRefs": [
+      {
+       "id": "carroll-spacetime-and-geometry",
+       "locator": "FLRW cosmology and Friedmann equations"
+      }
+     ]
+    },
+    {
+     "q": "Do bound systems expand with a(t)?",
+     "a": "No. The scale factor describes average comoving separations, not local bound structure.",
+     "sourceRefs": [
+      {
+       "id": "hartle-gravity",
+       "locator": "expanding universe models"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Radiation density as the universe doubles in scale factor falls by:",
+     "options": [
+      "A factor of four in density",
+      "A factor of two in density",
+      "A factor of eight in density",
+      "A factor of sixteen in density"
+     ],
+     "answerIndex": 3,
+     "explanation": "Radiation dilutes as a^-4: volume plus photon redshift.",
+     "sourceRefs": [
+      {
+       "id": "carroll-spacetime-and-geometry",
+       "locator": "FLRW cosmology and Friedmann equations"
+      }
+     ]
+    },
+    {
+     "q": "A component with w = -1 as expansion proceeds has density:",
+     "options": [
+      "Falling as a^-4 with time",
+      "Rising as a^3 with time",
+      "Falling as a^-3 with time",
+      "Staying constant in time"
+     ],
+     "answerIndex": 3,
+     "explanation": "A cosmological constant does not dilute.",
+     "sourceRefs": [
+      {
+       "id": "hartle-gravity",
+       "locator": "expanding universe models"
+      }
+     ]
+    },
+    {
+     "q": "Light emitted at z = 1.00 was emitted when a was:",
+     "options": [
+      "Half its present value",
+      "One quarter present value",
+      "Twice its present value",
+      "Equal to its present value"
+     ],
+     "answerIndex": 0,
+     "explanation": "1+z = a_now/a_then = 2, so a_then = a_now/2.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up3",
+       "locator": "cosmology"
+      }
+     ]
+    },
+    {
+     "q": "Acceleration of expansion requires a dominant component with:",
+     "options": [
+      "Exactly zero pressure always",
+      "Pressure above density c^2/3",
+      "Pressure below -density c^2/3",
+      "Positive pressure like radiation"
+     ],
+     "answerIndex": 2,
+     "explanation": "rho + 3p/c^2 must be negative, so w below -1/3.",
+     "sourceRefs": [
+      {
+       "id": "carroll-spacetime-and-geometry",
+       "locator": "FLRW cosmology and Friedmann equations"
+      }
+     ]
+    },
+    {
+     "q": "Spatial flatness in FLRW means density parameters:",
+     "options": [
+      "Each equal one separately",
+      "Are all measured to be zero",
+      "Sum to exactly one",
+      "Sum to zero"
+     ],
+     "answerIndex": 2,
+     "explanation": "Omega_total = 1 corresponds to k = 0.",
+     "sourceRefs": [
+      {
+       "id": "hartle-gravity",
+       "locator": "expanding universe models"
+      }
+     ]
+    },
+    {
+     "q": "Angular-diameter distance at very high redshift can:",
+     "options": [
+      "Become negative in value",
+      "Turn over and decrease",
+      "Grow without bound always",
+      "Equal luminosity distance"
+     ],
+     "answerIndex": 1,
+     "explanation": "D_A = D_C/(1+z) peaks and falls, so distant objects appear larger.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up3",
+       "locator": "cosmology"
+      }
+     ]
+    }
+   ],
+   "practice": [
+    {
+     "kind": "problem",
+     "title": "Hubble time and distance",
+     "prompt": "For H0 = 70.0 km/s/Mpc compute the Hubble time 1/H0 in years and Hubble distance c/H0 in Mpc.",
+     "solution": "1/H0 = 1/2.27e-18 s = 4.41e17 s = 1.40e10 yr. c/H0 = 2.998e8/2.27e-18 = 1.32e26 m = 4280 Mpc. The Hubble time approximates the age only for constant expansion; matter deceleration and dark-energy acceleration partly cancel in the real history.",
+     "rubric": "About 14.0 Gyr and 4280 Mpc, with the age caveat.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "carroll-spacetime-and-geometry",
+       "locator": "FLRW cosmology and Friedmann equations"
+      }
+     ]
+    },
+    {
+     "kind": "derivation",
+     "title": "Dilution from conservation",
+     "prompt": "Starting from energy conservation in an expanding comoving volume, d(rho c^2 a^3) = -p d(a^3), derive rho proportional to a^-3(1+w) for constant w.",
+     "solution": "Expanding: c^2 a^3 d rho + 3 rho c^2 a^2 da = -3 p a^2 da. With p = w rho c^2, d rho/rho = -3(1+w) da/a, integrating to rho proportional to a^-3(1+w). Matter, radiation, and Lambda follow from w = 0, 1/3, -1.",
+     "rubric": "Derivation clean and three cases identified.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "hartle-gravity",
+       "locator": "expanding universe models"
+      }
+     ]
+    },
+    {
+     "kind": "problem",
+     "title": "Matter-radiation equality scaling",
+     "prompt": "If today Omega_radiation/Omega_matter is about 1/3400, at what redshift were matter and radiation densities equal, neglecting other components?",
+     "solution": "Ratio rho_r/rho_m scales as a^-1 = 1+z. Today ratio 1/3400; equality needs ratio 1, so 1+z_eq = 3400, z_eq approx 3400. Before this the universe was radiation-dominated, with consequences for structure growth and nucleosynthesis timing.",
+     "rubric": "z_eq about 3400 from the a^-1 scaling.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "openstax-up3",
+       "locator": "cosmology"
+      }
+     ]
+    }
+   ],
+   "diagram": {
+    "kind": "plot",
+    "title": "Expansion history by component",
+    "description": "Scale factor versus time for radiation, matter, and Lambda-dominated eras, with density scalings annotated.",
+    "spec": "Axes: time (log) horizontal, a(t) vertical; curves a proportional t^1/2, t^2/3, exponential; mark equality and acceleration onset."
+   },
+   "codeExercise": null,
+   "sources": [
+    {
+     "id": "carroll-spacetime-and-geometry",
+     "locator": "FLRW cosmology and Friedmann equations"
+    },
+    {
+     "id": "hartle-gravity",
+     "locator": "expanding universe models"
+    },
+    {
+     "id": "openstax-up3",
+     "locator": "cosmology"
+    }
+   ]
+  },
+  {
+   "id": "early-universe-physics-interface-cmb-big-bang-nucleosynthesis-in",
+   "title": "Early-universe physics interface: CMB, Big Bang nucleosynthesis, inflation concepts",
+   "entry": "Run the expansion backward and the universe becomes hotter and denser, until atoms dissolve, then nuclei, then a plasma of elementary particles. Three relics let us test that extrapolation: the cosmic microwave background, light released when atoms first formed; the abundances of light elements forged in the first minutes; and the pattern of tiny temperature fluctuations that seeded galaxies. Inflation, a proposed burst of accelerated expansion before all of these, would explain why the universe is so smooth, flat, and seeded with the right fluctuations. This unit treats the interface carefully, separating measured relics from the theoretical proposals built to explain them.",
+   "study": [
+    {
+     "heading": "Hot Big Bang and thermal history",
+     "body": "In the FLRW model, temperature scales inversely with scale factor, so earlier means hotter. The universe passes through regimes set by particle physics thresholds: quark-gluon plasma, hadron formation, neutrino decoupling, electron-positron annihilation, nucleosynthesis, recombination. At each stage, expansion rate competes with interaction rates; when interactions fall behind expansion, species freeze out with relic abundances that can be calculated and compared with observation. This freeze-out logic, borrowed from statistical physics, is the engine of early-universe predictions. It works quantitatively where laboratory physics applies, roughly from nucleosynthesis onward, and becomes progressively more speculative at higher energies, where untested particle physics and quantum gravity may intervene. Each era leaves a different relic, so the observations interlock: abundances, background radiation, and fluctuation patterns must tell one consistent thermal story.",
+     "equations": [
+      "T\\propto\\frac{1}{a},\\quad T=T_{0}(1+z)"
+     ]
+    },
+    {
+     "heading": "Big Bang nucleosynthesis",
+     "body": "During the first minutes, at temperatures near ten billion kelvin, protons and neutrons fused into deuterium, helium, and traces of lithium, until expansion cooled the plasma below fusion thresholds. The predicted helium mass fraction, about one quarter, and the deuterium abundance, exquisitely sensitive to the baryon density, match observations in pristine gas. This agreement is strong evidence that the universe was once hot and dense enough for nuclear reactions everywhere, not only in stars, and it independently measures the cosmic baryon density, agreeing with the microwave-background value. Discrepancies remain for lithium, a reminder that stellar processing corrections and nuclear rates matter at precision levels. No heavier elements form appreciably, because expansion outruns the slow steps needed to bridge unstable mass gaps.",
+     "equations": [
+      "Y_{p}\\approx0.25\\quad\\text{helium mass fraction}",
+      "\\mathrm{D/H}\\ \\text{sets baryon density}"
+     ]
+    },
+    {
+     "heading": "Cosmic microwave background",
+     "body": "About 380,000 years after the hot beginning, at redshift near 1100, electrons combined with nuclei into neutral atoms, the plasma cleared, and photons began travelling freely. Those photons, redshifted by expansion from about 3000 kelvin to 2.725 kelvin today, form the cosmic microwave background, an almost perfect blackbody arriving from every direction. Its tiny temperature anisotropies, parts in a hundred thousand, encode acoustic oscillations of the photon-baryon plasma before recombination: compression peaks in the angular power spectrum whose positions measure spatial geometry and whose heights measure baryon and dark-matter densities. Polarization adds independent information, including gravitational-wave signatures sought at large angular scales. The CMB is thus both a baby picture and a precision instrument for cosmic parameters. Because the background is so uniform, subtracting our own motion and Galactic foregrounds is essential before interpreting the primordial pattern.",
+     "equations": [
+      "T_{0}=2.725\\ \\mathrm{K},\\quad z_{\\mathrm{rec}}\\approx1100",
+      "\\Delta T/T\\sim10^{-5}"
+     ]
+    },
+    {
+     "heading": "Horizon, flatness, and smoothness problems",
+     "body": "The standard hot model, extrapolated without addition, has puzzles. Regions of the CMB separated by more than about a degree were never in causal contact before recombination in that model, yet share the same temperature: the horizon problem. Spatial curvature, if present, grows in relative importance during matter and radiation eras, so today's near-flatness requires extreme early tuning: the flatness problem. And unwanted relics of high-energy physics, such as magnetic monopoles in some theories, would be overproduced. These are not contradictions with observation but indications that initial conditions are being assumed rather than explained. A satisfactory early-universe theory should produce smoothness, flatness, and the observed fluctuation spectrum from generic starting states, or show why those assumptions are natural. Inflation was proposed precisely to convert these assumed initial conditions into dynamical outcomes of an earlier accelerated phase.",
+     "equations": [
+      "\\Omega-1\\ \\text{grows during radiation/matter eras}"
+     ]
+    },
+    {
+     "heading": "Inflation: concept and status",
+     "body": "Inflation proposes a brief era of near-exponential expansion, driven by a field with large negative pressure, before the hot Big Bang phase. A tiny causally connected patch is stretched to encompass today's observable universe, smoothing temperature and diluting curvature and relics; quantum fluctuations of the field are stretched to cosmic scales, seeding structure with a nearly scale-invariant spectrum of adiabatic, Gaussian perturbations. Those generic predictions match CMB and galaxy data impressively. What remains unsettled is the specific model: the field, its potential, the energy scale, and how inflation began and ended, with many candidate models fitting current data. Inflation is therefore best described as a well-supported framework with unidentified microphysics, and primordial gravitational waves, via CMB B-mode polarization, are a key discriminating target.",
+     "equations": [
+      "a(t)\\propto e^{Ht}\\quad\\text{during inflation}",
+      "\\text{predictions: flat, adiabatic, near scale-invariant}"
+     ]
+    }
+   ],
+   "regime": "Thermal-history calculations assume FLRW expansion, known particle physics, and thermal equilibrium where stated; they are quantitatively reliable from nucleosynthesis onward and increasingly model-dependent earlier. Inflationary conclusions depend on the assumed field dynamics. CMB parameter values come from fitting the standard model, so apparent tensions between probes may indicate systematics or new physics rather than simple error.",
+   "workedExample": {
+    "prompt": "The CMB temperature today is 2.725 K. What was its temperature at recombination, z = 1100, and at nucleosynthesis if z was about 4.00e8?",
+    "solution": "Temperature scales as 1+z. At recombination: 2.725 x 1101 = 3000 K, hot enough to keep hydrogen ionized until slightly later. At nucleosynthesis: 2.725 x 4.00e8 = 1.09e9 K, of order a billion kelvin, matching the regime where light nuclei form and then freeze out.",
+    "answer": "About 3000 K at recombination and 1.09e9 K at nucleosynthesis."
+   },
+   "commonErrors": [
+    "Calling the Big Bang an explosion at a point in space; FLRW describes hot dense conditions everywhere, with no centre.",
+    "Treating inflation as directly observed fact rather than a framework whose generic predictions match data while microphysics is unidentified.",
+    "Saying the CMB photons were created at recombination; they existed earlier and began free-streaming then."
+   ],
+   "cards": [
+    {
+     "q": "Temperature-redshift relation?",
+     "a": "T = T0(1+z), since T scales as 1/a.",
+     "sourceRefs": [
+      {
+       "id": "carroll-spacetime-and-geometry",
+       "locator": "early universe and inflation"
+      }
+     ]
+    },
+    {
+     "q": "What does deuterium abundance measure?",
+     "a": "The cosmic baryon density, to which D/H is sensitively dependent.",
+     "sourceRefs": [
+      {
+       "id": "hartle-gravity",
+       "locator": "early universe"
+      }
+     ]
+    },
+    {
+     "q": "Helium mass fraction from BBN?",
+     "a": "About one quarter, Y_p approximately 0.25.",
+     "sourceRefs": [
+      {
+       "id": "pdg-review-of-particle-physics",
+       "locator": "cosmology and Big Bang nucleosynthesis"
+      }
+     ]
+    },
+    {
+     "q": "What happened at recombination?",
+     "a": "Electrons combined into neutral atoms near z = 1100, freeing CMB photons to travel.",
+     "sourceRefs": [
+      {
+       "id": "carroll-spacetime-and-geometry",
+       "locator": "early universe and inflation"
+      }
+     ]
+    },
+    {
+     "q": "CMB temperature and anisotropy size?",
+     "a": "2.725 K today, with Delta T/T of order 1e-5.",
+     "sourceRefs": [
+      {
+       "id": "hartle-gravity",
+       "locator": "early universe"
+      }
+     ]
+    },
+    {
+     "q": "Horizon problem in one line?",
+     "a": "Widely separated CMB regions share temperature despite no causal contact in the unaugmented model.",
+     "sourceRefs": [
+      {
+       "id": "pdg-review-of-particle-physics",
+       "locator": "cosmology and Big Bang nucleosynthesis"
+      }
+     ]
+    },
+    {
+     "q": "Flatness problem in one line?",
+     "a": "Curvature grows in relative importance, so today's near-flatness needs extreme early tuning without inflation.",
+     "sourceRefs": [
+      {
+       "id": "carroll-spacetime-and-geometry",
+       "locator": "early universe and inflation"
+      }
+     ]
+    },
+    {
+     "q": "Generic inflation predictions?",
+     "a": "Near-flat geometry, adiabatic Gaussian near-scale-invariant perturbations, diluted relics.",
+     "sourceRefs": [
+      {
+       "id": "hartle-gravity",
+       "locator": "early universe"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "At redshift z = 2.00, the CMB temperature was:",
+     "options": [
+      "8.18 K, three times today's",
+      "5.45 K, twice today's value",
+      "2.73 K, unchanged by expansion",
+      "10.9 K, four times today's"
+     ],
+     "answerIndex": 0,
+     "explanation": "T = 2.725 x (1+2) = 8.18 K.",
+     "sourceRefs": [
+      {
+       "id": "carroll-spacetime-and-geometry",
+       "locator": "early universe and inflation"
+      }
+     ]
+    },
+    {
+     "q": "Big Bang nucleosynthesis mainly produced:",
+     "options": [
+      "Only hydrogen, nothing else",
+      "Iron-peak elements in quantity",
+      "Carbon and oxygen in quantity",
+      "Helium and trace deuterium"
+     ],
+     "answerIndex": 3,
+     "explanation": "Expansion froze reactions after light elements, about 25 percent helium by mass.",
+     "sourceRefs": [
+      {
+       "id": "hartle-gravity",
+       "locator": "early universe"
+      }
+     ]
+    },
+    {
+     "q": "CMB acoustic peaks primarily measure:",
+     "options": [
+      "Local weather in the Milky Way",
+      "Geometry and cosmic densities",
+      "Stellar evolution in galaxies",
+      "Black-hole spins in clusters"
+     ],
+     "answerIndex": 1,
+     "explanation": "Peak positions give geometry; heights give baryon and dark-matter densities.",
+     "sourceRefs": [
+      {
+       "id": "pdg-review-of-particle-physics",
+       "locator": "cosmology and Big Bang nucleosynthesis"
+      }
+     ]
+    },
+    {
+     "q": "Freeze-out occurs when a species' interaction rate:",
+     "options": [
+      "Exceeds the expansion rate",
+      "Equals the speed of light",
+      "Falls below expansion rate",
+      "Becomes exactly zero forever"
+     ],
+     "answerIndex": 2,
+     "explanation": "Reactions can no longer keep up, leaving a relic abundance.",
+     "sourceRefs": [
+      {
+       "id": "carroll-spacetime-and-geometry",
+       "locator": "early universe and inflation"
+      }
+     ]
+    },
+    {
+     "q": "Inflation stretches quantum fluctuations to become:",
+     "options": [
+      "Present-day stellar winds",
+      "The CMB blackbody spectrum",
+      "Seeds of cosmic structure",
+      "Magnetic fields in galaxies only"
+     ],
+     "answerIndex": 2,
+     "explanation": "Stretched fluctuations seed temperature anisotropies and galaxies.",
+     "sourceRefs": [
+      {
+       "id": "hartle-gravity",
+       "locator": "early universe"
+      }
+     ]
+    },
+    {
+     "q": "The lithium discrepancy in BBN comparisons shows:",
+     "options": [
+      "Helium prediction also fails badly",
+      "BBN is entirely falsified",
+      "Baryon density is unconstrained",
+      "Precision limits and corrections matter"
+     ],
+     "answerIndex": 3,
+     "explanation": "Other abundances agree; lithium highlights systematics and rates.",
+     "sourceRefs": [
+      {
+       "id": "pdg-review-of-particle-physics",
+       "locator": "cosmology and Big Bang nucleosynthesis"
+      }
+     ]
+    }
+   ],
+   "practice": [
+    {
+     "kind": "problem",
+     "title": "Recombination temperature check",
+     "prompt": "Hydrogen ionization energy is 13.6 eV, yet recombination occurs near 3000 K, kT about 0.26 eV. Explain qualitatively why recombination happens so far below 13.6 eV/k.",
+     "solution": "Photons outnumber baryons by about a billion to one, so even the exponential tail of the blackbody above 13.6 eV contains enough ionizing photons until T falls to roughly 3000 K. Recombination is controlled by the photon-to-baryon ratio, not simply kT = 13.6 eV.",
+     "rubric": "Photon excess and blackbody tail invoked correctly.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "carroll-spacetime-and-geometry",
+       "locator": "early universe and inflation"
+      }
+     ]
+    },
+    {
+     "kind": "data",
+     "title": "Baryon density cross-check",
+     "prompt": "Explain how BBN deuterium and CMB acoustic peaks independently measure baryon density, and why their agreement matters.",
+     "solution": "D/H falls steeply as baryon density rises because deuterium burns more completely; CMB peak height ratios measure baryon loading of the plasma. Agreement between a minutes-old and 380,000-year-old probe, with different systematics, strongly supports the hot Big Bang framework.",
+     "rubric": "Both mechanisms and the independence argument stated.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "hartle-gravity",
+       "locator": "early universe"
+      }
+     ]
+    },
+    {
+     "kind": "derivation",
+     "title": "Flatness tuning estimate",
+     "prompt": "Curvature contribution scales as a^-2 while radiation scales as a^-4. Show that |Omega - 1| grows as a^2 during radiation domination and state the implication.",
+     "solution": "|Omega - 1| is proportional to curvature density over total density; during radiation domination that ratio scales as a^-2/a^-4 = a^2. Growing by enormous factors to today implies early |Omega - 1| was extraordinarily small unless a mechanism like inflation drove it toward zero.",
+     "rubric": "Scaling derived and tuning implication stated.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "pdg-review-of-particle-physics",
+       "locator": "cosmology and Big Bang nucleosynthesis"
+      }
+     ]
+    }
+   ],
+   "diagram": {
+    "kind": "plot",
+    "title": "Thermal history timeline",
+    "description": "Logarithmic timeline from inflation through nucleosynthesis and recombination to today, with temperature and key relics marked.",
+    "spec": "Axes: log time horizontal, log temperature vertical; mark BBN minutes, recombination 380 kyr, today; annotate CMB and light-element relics."
+   },
+   "codeExercise": null,
+   "sources": [
+    {
+     "id": "carroll-spacetime-and-geometry",
+     "locator": "early universe and inflation"
+    },
+    {
+     "id": "hartle-gravity",
+     "locator": "early universe"
+    },
+    {
+     "id": "pdg-review-of-particle-physics",
+     "locator": "cosmology and Big Bang nucleosynthesis"
+    }
+   ]
+  },
+  {
+   "id": "hawking-radiation-quantum-gravity-open-problems-survey",
+   "title": "Hawking radiation & quantum-gravity open problems survey",
+   "entry": "Black holes were supposed to be perfectly black, yet combining quantum theory with curved spacetime predicts they glow faintly, lose mass, and eventually evaporate. Hawking radiation is where general relativity, quantum mechanics, and thermodynamics collide, and the collision exposes deep open problems: what happens to information that falls in, what entropy a horizon carries, and what theory replaces smooth spacetime at the Planck scale. No complete quantum theory of gravity is experimentally established. This closing unit surveys what is calculated reliably, what is conjectured, and what observations could discriminate, keeping the boundary between established physics and speculation explicit.",
+   "study": [
+    {
+     "heading": "Black-hole thermodynamics",
+     "body": "Black holes obey laws strikingly parallel to thermodynamics: surface gravity plays the role of temperature, horizon area the role of entropy, and a generalized second law holds when matter entropy and horizon entropy are summed. The Bekenstein-Hawking entropy is proportional to horizon area in Planck units, area over four Planck lengths squared, not to volume. That area scaling is profound: the information capacity of a region seems bounded by its boundary, hinting at holographic descriptions where bulk physics is encoded on a surface. For a solar-mass hole the entropy is astronomically large, of order ten to the seventy-seven in Boltzmann units, dwarfing the entropy of the star that formed it and quantifying how much information the exterior description has lost.",
+     "equations": [
+      "S_{\\mathrm{BH}}=k_{B}\\frac{c^{3}A}{4G\\hbar}=k_{B}\\frac{A}{4\\ell_{P}^{2}}",
+      "\\ell_{P}=\\sqrt{\\frac{\\hbar G}{c^{3}}}\\approx1.62\\times10^{-35}\\ \\mathrm{m}"
+     ]
+    },
+    {
+     "heading": "Hawking radiation",
+     "body": "Quantum field theory in the curved spacetime of a collapsing star predicts thermal emission from the horizon with temperature inversely proportional to mass: about six times ten to the minus eight kelvin for a solar-mass hole, far below the microwave background, so astrophysical black holes currently absorb more than they emit. Smaller holes are hotter; a hole of about ten to the twelve kilograms would be evaporating appreciably today, and primordial black holes in that range are constrained by gamma-ray observations. Evaporation accelerates as mass falls, ending in a final burst whose details classical theory cannot describe. The calculation is semiclassical, quantum fields on a fixed classical geometry, trustworthy while curvature at the horizon is far below Planck scale and back-reaction is small.",
+     "equations": [
+      "T_{H}=\\frac{\\hbar c^{3}}{8\\pi GMk_{B}}",
+      "T_{H}\\approx6.17\\times10^{-8}\\ \\mathrm{K}\\times\\frac{M_{\\odot}}{M}"
+     ]
+    },
+    {
+     "heading": "The information problem",
+     "body": "If evaporation is exactly thermal and complete, a pure quantum state that formed the hole would evolve into a mixed thermal state, violating unitarity, the conservation of quantum information. Something in the semiclassical picture must therefore be incomplete. Proposed resolutions include information escaping in subtle correlations among Hawking quanta, remnants that store it, firewalls at the horizon, complementarity between interior and exterior descriptions, and holographic encoding suggested by string-theory dualities. Recent calculations using gravitational path integrals reproduce the expected entropy curve for radiation, suggesting unitarity can hold, but a full dynamical account of how information emerges, and what an infalling observer experiences, remains open. This is a theoretical problem sharpened by calculation, not yet an observational one. Whether firewalls, remnants, or smooth horizons with encoded information is correct remains a live theoretical dispute with no observational verdict.",
+     "equations": [
+      "\\text{pure state}\\ \\xrightarrow{\\text{thermal evaporation?}}\\ \\text{mixed state}"
+     ]
+    },
+    {
+     "heading": "Approaches to quantum gravity",
+     "body": "Several research programmes attack the problem from different directions. String theory replaces point particles with extended objects, requires extra dimensions, and has produced microscopic counting of black-hole entropy for special holes and exact holographic dualities in certain spacetimes, without yet yielding confirmed predictions for our universe. Loop quantum gravity quantizes geometry itself, giving discrete area and volume spectra and singularity resolution in simplified models. Asymptotic safety, causal set theory, and other approaches explore whether spacetime is fundamental or emergent. The common obstacles are background independence, the problem of time, recovering smooth spacetime and general relativity at large scales, and making contact with experiment at accessible energies, where quantum-gravity effects are suppressed by the Planck scale. Comparing approaches by their handling of these shared obstacles is more informative than comparing their slogans or mathematical machinery alone.",
+     "equations": [
+      "E_{P}=\\sqrt{\\frac{\\hbar c^{5}}{G}}\\approx1.22\\times10^{19}\\ \\mathrm{GeV}"
+     ]
+    },
+    {
+     "heading": "Observational frontiers and honest status",
+     "body": "Indirect probes may constrain quantum gravity before Planck energies are reachable: precision tests of Lorentz invariance, gravitational-wave propagation and ringdown spectra, black-hole shadow structure, primordial-black-hole evaporation searches, and CMB polarization from inflationary gravitational waves. Each tests specific models rather than quantum gravity in general. The honest status summary is threefold. Established: general relativity in tested regimes, quantum field theory in tested regimes, and semiclassical predictions such as Hawking temperature as calculations within their domain. Strongly indicated: horizon entropy scaling and the need for a unitary completion. Unknown: the fundamental degrees of freedom of spacetime, singularity resolution, and the origin of cosmic initial conditions. Progress will likely come from theory and observation meeting, as they have throughout this section. Keeping those categories separate protects both directions: speculation is not oversold, and established results are not undersold.",
+     "equations": [
+      "\\text{established / indicated / unknown: keep separate}"
+     ]
+    }
+   ],
+   "regime": "Semiclassical Hawking calculations assume quantum fields on a classical background with small back-reaction, valid for large holes far from the evaporation endpoint. Entropy and temperature formulas extrapolate thermodynamics into a regime without direct measurement. Quantum-gravity approaches are unconfirmed; claims about interiors, remnants, or pre-Big-Bang phases are model-dependent and should be labelled as such.",
+   "workedExample": {
+    "prompt": "Compute the Hawking temperature of a black hole of mass 1.00e12 kg, given T_H = 6.17e-8 K for one solar mass, 1.99e30 kg.",
+    "solution": "T scales as 1/M: T = 6.17e-8 x 1.99e30/1.00e12 = 6.17e-8 x 1.99e18 = 1.23e11 K. Such a primordial hole would be emitting energetic gamma rays today, which is why observations constrain their abundance; a solar-mass hole, by contrast, is far colder than the 2.725 K background.",
+    "answer": "T_H approx 1.23e11 K."
+   },
+   "commonErrors": [
+    "Presenting Hawking radiation from astrophysical black holes as observed; it is a semiclassical prediction, far too faint to detect for stellar masses.",
+    "Stating black-hole entropy scales with volume; the Bekenstein-Hawking result is proportional to horizon area.",
+    "Claiming the information problem is solved in full; entropy-curve calculations are progress, not a complete dynamical account."
+   ],
+   "cards": [
+    {
+     "q": "Bekenstein-Hawking entropy formula?",
+     "a": "S = k_B c^3 A/(4 G hbar), proportional to horizon area.",
+     "sourceRefs": [
+      {
+       "id": "carroll-spacetime-and-geometry",
+       "locator": "black hole thermodynamics and Hawking radiation"
+      }
+     ]
+    },
+    {
+     "q": "Hawking temperature scaling with mass?",
+     "a": "T_H proportional to 1/M; about 6.17e-8 K for a solar mass.",
+     "sourceRefs": [
+      {
+       "id": "hartle-gravity",
+       "locator": "black hole evaporation"
+      }
+     ]
+    },
+    {
+     "q": "Why do astrophysical holes not evaporate now?",
+     "a": "Their Hawking temperature is far below the 2.725 K microwave background, so they absorb more than emit.",
+     "sourceRefs": [
+      {
+       "id": "thorne-blandford",
+       "locator": "black hole thermodynamics"
+      }
+     ]
+    },
+    {
+     "q": "Information problem in one line?",
+     "a": "Exactly thermal complete evaporation would turn pure states into mixed states, violating unitarity.",
+     "sourceRefs": [
+      {
+       "id": "carroll-spacetime-and-geometry",
+       "locator": "black hole thermodynamics and Hawking radiation"
+      }
+     ]
+    },
+    {
+     "q": "Planck length value and meaning?",
+     "a": "About 1.62e-35 m, the scale where quantum gravity effects are expected to become unavoidable.",
+     "sourceRefs": [
+      {
+       "id": "hartle-gravity",
+       "locator": "black hole evaporation"
+      }
+     ]
+    },
+    {
+     "q": "What does holography suggest?",
+     "a": "Bulk information capacity scales with boundary area, hinting at a surface encoding of volume physics.",
+     "sourceRefs": [
+      {
+       "id": "thorne-blandford",
+       "locator": "black hole thermodynamics"
+      }
+     ]
+    },
+    {
+     "q": "Semiclassical approximation assumes what?",
+     "a": "Quantum fields on a fixed classical geometry with small back-reaction.",
+     "sourceRefs": [
+      {
+       "id": "carroll-spacetime-and-geometry",
+       "locator": "black hole thermodynamics and Hawking radiation"
+      }
+     ]
+    },
+    {
+     "q": "Name two quantum-gravity approaches.",
+     "a": "String theory and loop quantum gravity, among others including asymptotic safety and causal sets.",
+     "sourceRefs": [
+      {
+       "id": "hartle-gravity",
+       "locator": "black hole evaporation"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "A black hole of twice the mass has Hawking temperature:",
+     "options": [
+      "Four times as high as before",
+      "The same temperature as before",
+      "Twice as high as before",
+      "Half as high as before"
+     ],
+     "answerIndex": 3,
+     "explanation": "T_H is inversely proportional to mass.",
+     "sourceRefs": [
+      {
+       "id": "carroll-spacetime-and-geometry",
+       "locator": "black hole thermodynamics and Hawking radiation"
+      }
+     ]
+    },
+    {
+     "q": "Horizon entropy doubling the horizon area will:",
+     "options": [
+      "Double, since S scales with area",
+      "Fall by a factor of two",
+      "Quadruple, scaling with volume",
+      "Stay exactly the same value"
+     ],
+     "answerIndex": 0,
+     "explanation": "Bekenstein-Hawking entropy is proportional to area.",
+     "sourceRefs": [
+      {
+       "id": "hartle-gravity",
+       "locator": "black hole evaporation"
+      }
+     ]
+    },
+    {
+     "q": "Primordial holes near 1e12 kg are constrained because they would:",
+     "options": [
+      "Absorb the microwave background",
+      "Emit gamma rays by evaporation",
+      "Collapse into neutron stars",
+      "Be invisible at all wavelengths"
+     ],
+     "answerIndex": 1,
+     "explanation": "Their Hawking temperature is high enough for energetic emission today.",
+     "sourceRefs": [
+      {
+       "id": "thorne-blandford",
+       "locator": "black hole thermodynamics"
+      }
+     ]
+    },
+    {
+     "q": "The semiclassical calculation is most trustworthy when:",
+     "options": [
+      "Evaporation is nearly complete",
+      "Hole is large, back-reaction small",
+      "Curvature is near Planck scale",
+      "Interior singularity is probed"
+     ],
+     "answerIndex": 1,
+     "explanation": "Fixed-background quantum field theory needs small curvature and back-reaction.",
+     "sourceRefs": [
+      {
+       "id": "carroll-spacetime-and-geometry",
+       "locator": "black hole thermodynamics and Hawking radiation"
+      }
+     ]
+    },
+    {
+     "q": "Area scaling of entropy hints that information capacity is:",
+     "options": [
+      "Bounded by boundary area",
+      "Independent of horizon size",
+      "Set by volume of the region",
+      "Infinite for any black hole"
+     ],
+     "answerIndex": 0,
+     "explanation": "This motivates holographic descriptions.",
+     "sourceRefs": [
+      {
+       "id": "hartle-gravity",
+       "locator": "black hole evaporation"
+      }
+     ]
+    },
+    {
+     "q": "Quantum-gravity effects at accessible energies are suppressed mainly by:",
+     "options": [
+      "Absence of gravitational waves",
+      "The smallness of electric charge",
+      "The enormous Planck energy scale",
+      "Thermal noise in detectors"
+     ],
+     "answerIndex": 2,
+     "explanation": "E_P near 1e19 GeV is far beyond direct reach.",
+     "sourceRefs": [
+      {
+       "id": "thorne-blandford",
+       "locator": "black hole thermodynamics"
+      }
+     ]
+    }
+   ],
+   "practice": [
+    {
+     "kind": "problem",
+     "title": "Evaporation timescale scaling",
+     "prompt": "Evaporation lifetime scales as M^3, about 2e67 years for a solar mass. Estimate the lifetime of a 1.00e12 kg primordial hole.",
+     "solution": "Ratio (1.00e12/1.99e30)^3 = (5.03e-19)^3 = 1.27e-55. Lifetime = 2e67 x 1.27e-55 = 2.5e12 years, longer than the universe's age; holes somewhat lighter, near 5e11 kg, would be finishing evaporation today, matching gamma-ray constraint arguments.",
+     "rubric": "About 1e12-1e13 years with scaling shown.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "carroll-spacetime-and-geometry",
+       "locator": "black hole thermodynamics and Hawking radiation"
+      }
+     ]
+    },
+    {
+     "kind": "derivation",
+     "title": "Entropy from temperature",
+     "prompt": "Using d(Mc^2) = T_H dS with T_H proportional to 1/M, derive S proportional to M^2 and hence to horizon area.",
+     "solution": "dS = c^2 dM/T_H, and 1/T_H = 8 pi G M k_B/(hbar c^3), so dS = (8 pi G k_B/(hbar c)) M dM. Integrating gives S = 4 pi G k_B M^2/(hbar c). With A = 4 pi r_s^2 = 16 pi G^2 M^2/c^4, this equals k_B c^3 A/(4 G hbar), the area law.",
+     "rubric": "Integration correct and area identification explicit.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "hartle-gravity",
+       "locator": "black hole evaporation"
+      }
+     ]
+    },
+    {
+     "kind": "problem",
+     "title": "Established, indicated, unknown",
+     "prompt": "Classify three claims with justification: (a) Mercury precession matches GR; (b) horizon entropy is A/4 in Planck units; (c) spacetime is fundamentally discrete.",
+     "solution": "(a) Established by measurement. (b) Strongly indicated by semiclassical calculation and microscopic counting in special cases, not directly measured. (c) Unknown and model-dependent; some approaches predict discreteness, others do not, with no confirming observation. The classification, not just the verdict, is the point.",
+     "rubric": "Each claim placed with evidence-based justification.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "thorne-blandford",
+       "locator": "black hole thermodynamics"
+      }
+     ]
+    }
+   ],
+   "diagram": {
+    "kind": "plot",
+    "title": "Hawking temperature and lifetime versus mass",
+    "description": "Log-log plot of Hawking temperature and evaporation lifetime against black-hole mass, marking solar-mass and primordial scales.",
+    "spec": "Axes: log mass horizontal, log T_H and log lifetime vertical; mark M_sun, 1e12 kg, CMB temperature line."
+   },
+   "codeExercise": null,
+   "sources": [
+    {
+     "id": "carroll-spacetime-and-geometry",
+     "locator": "black hole thermodynamics and Hawking radiation"
+    },
+    {
+     "id": "hartle-gravity",
+     "locator": "black hole evaporation"
+    },
+    {
+     "id": "thorne-blandford",
+     "locator": "black hole thermodynamics"
+    }
+   ]
+  }
+ ]
+}

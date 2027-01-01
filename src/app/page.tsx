@@ -27,6 +27,7 @@ import {
   isMathHost,
   isLiteratureHost,
   isFaithTechHost,
+  isPhysicsHost,
   isStudyHost,
   isTravelHost,
   isWritingHost,
@@ -120,6 +121,22 @@ export async function generateMetadata(): Promise<Metadata> {
       robots: { index: false, follow: false },
     }
   }
+  if (isPhysicsHost(host)) {
+    return {
+      title: 'Physics',
+      description:
+        'College physics from foundations to advanced theory: plain-English entry, derivations, computed diagrams, flashcards, quiz, practice, and lectures.',
+      robots: { index: false, follow: false },
+      alternates: { canonical: '/' },
+      openGraph: {
+        title: 'Physics',
+        description:
+          'College physics from foundations to advanced theory: plain-English entry, derivations, computed diagrams, flashcards, quiz, practice, and lectures.',
+        type: 'website',
+      },
+      twitter: { card: 'summary', title: 'Physics' },
+    }
+  }
   if (isEtchHost(host)) {
     return {
       title: 'Etch',
@@ -209,6 +226,10 @@ export default async function Home() {
       <FaithTechHome homeHref="/" sections={FAITHTECH_SECTIONS} units={FAITHTECH_SUMMARIES}
         rolePaths={ROLE_PATHS.map((r) => ({ ...r, units: rolePathUnits(r.sections) }))} />
     )
+  }
+  if (isPhysicsHost(host)) {
+    const { PhysicsHome } = await import('@/components/Physics/PhysicsHome')
+    return <PhysicsHome homeHref="/" />
   }
   if (isEtchHost(host)) {
     const { EtchHome } = await import('@/components/Etch/EtchApp')
