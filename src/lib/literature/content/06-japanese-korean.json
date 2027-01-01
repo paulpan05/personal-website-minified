@@ -823,7 +823,7 @@
      "id": "JK2-Q1",
      "question": "Genji was written in which script?",
      "options": [
-      "Kana, the phonetic vernacular script",
+      "Kana, the phonetic vernacular syllabary",
       "Roman letters learned from foreign traders",
       "Chinese characters throughout, as kanbun",
       "Hangul, the Korean phonetic alphabet"
@@ -1357,7 +1357,7 @@
      "options": [
       "Puppet troupes in Edo theatres",
       "Merchant printers selling novels",
-      "Blind biwa players who sang the episodes",
+      "Blind biwa players who sang the tale",
       "Court women writing kana diaries"
      ],
      "correct": 2,
@@ -2853,7 +2853,7 @@
       "A bridge leading to a Noh stage",
       "A harbour in occupied Shanghai",
       "A ruined gate in medieval Kyoto",
-      "A long tunnel into the snow country"
+      "A long tunnel into the snows"
      ],
      "correct": 3,
      "explanation": "The tunnel crossing marks entry into Komako's snowbound world.",
@@ -4859,7 +4859,7 @@
      "options": [
       "Rank barriers at the Heian court",
       "Syllable counts in sijo lines",
-      "Foreign publishers' costs",
+      "The publishing cost borne by foreign houses",
       "Season references in haiku poems"
      ],
      "correct": 2,
@@ -5303,7 +5303,7 @@
      "question": "The gutter in manga does what?",
      "options": [
       "Counts syllables in a short poem",
-      "Lets readers infer time",
+      "Lets readers infer time and motion between panels",
       "Lists court ranks and offices",
       "Translates classical Chinese prose"
      ],
@@ -5468,41 +5468,40 @@
   {
    "code": "JK12",
    "slug": "translation-reception-east-asia",
-   "title": "Translation and Reception: East Asian Literatures in the World",
-   "question": "Who decides what \"Japanese/Korean/Chinese literature\" is abroad — translators, prizes, syllabi — and what is systematically left untranslated?",
+   "title": "Translation and Reception: Japanese and Korean Literatures in the World",
+   "question": "Who decides what \"Japanese literature\" and \"Korean literature\" are abroad — translators, prizes, syllabi — and what kinds of work are left untranslated, and how can that absence be counted?",
    "prereqs": [
     "JK7",
     "JK10",
-    "CN14",
     "LT2"
    ],
    "hours": 4,
    "accelerated": false,
    "entry": {
     "invitation": "Same chapter, three English Genjis: every translation is also a decision about what foreign readers can bear.",
-    "whyItMatters": "World literature is made by translators, publishers, prizes, reviewers, and teachers. Comparing Waley, Tyler, Washburn, and Deborah Smith shows selection and style shaping whole national images.",
-    "shortAnswer": "A work abroad is never only the work. Translators choose words, notes, and omissions; publishers choose which books to buy; prizes and reviewers concentrate attention; syllabi keep some titles alive for decades. Arthur Waley's Genji translation of the 1920s made Murasaki Shikibu famous in English, with elegant prose and some abridgement. Royall Tyler's 2001 version is complete, with notes on rank, poems, and allusion. Dennis Washburn's Norton version of 2015 aims at classroom readers. Each produces a different Genji: romance, annotated court world, or teachable classic. Deborah Smith's Han Kang translation sparked debate about additions, fluency, and who may judge fidelity. Lawrence Venuti calls fluent translation that hides the translator invisibility, and argues for foreignising choices that keep difference visible. Reception study follows these gates with evidence, not slogans.",
+    "whyItMatters": "World literature is made by translators, publishers, prizes, reviewers, and teachers. Comparing Waley, Tyler, Washburn, and Deborah Smith's The Vegetarian shows selection and style shaping whole national images.",
+    "shortAnswer": "A work abroad is never only the work. Translators choose words, notes, and omissions; publishers choose which books to buy; prizes and reviewers concentrate attention; syllabi keep some titles alive for decades. Arthur Waley's Genji translation of the 1920s made Murasaki Shikibu famous in English, with elegant prose and some abridgement. Royall Tyler's 2001 version is complete, with notes on rank, poems, and allusion. Dennis Washburn's complete Norton version of 2015 uses footnotes, italics for interior thought, and three-line poem renderings for contemporary readers. Each produces a different Genji: romance, annotated court world, or footnoted contemporary classic. Deborah Smith's translation of Han Kang's The Vegetarian (2015) sparked debate about additions, fluency, and who may judge fidelity. Lawrence Venuti calls this 'invisibility': a translation so fluent that readers forget a translator made it. He argues instead for 'foreignising' choices that keep the source's difference visible. What travels least — much poetry, premodern and regional writing, and work without a prize, agent, or state champion — leaves few traces abroad, so absence has to be counted against what was published at home, not guessed from foreign shelves. Reception study follows these gates with evidence, not slogans. The cases are Japanese and Korean writing from East Asia in translation.",
     "canSay": [
      "Translators, publishers, prizes, reviewers, and syllabi gate world literature.",
-     "Waley, Tyler, and Washburn produce measurably different English Genjis.",
+     "Waley, Tyler, and Washburn produce visibly different English Genjis, in notes, titles, and poem layout.",
      "Venuti's invisibility names fluent translation hiding the translator."
     ],
     "shouldNotClaim": [
      "Do not treat a translation as a transparent window onto the original.",
      "Do not explain canon abroad by merit alone without gates and evidence."
     ],
-    "sixtySeconds": "Translators, publishers, prizes, reviewers, and syllabi decide which East Asian books travel. Waley, Tyler, and Washburn make three different English Genjis. Venuti warns that fluent translation can hide the translator and smooth away difference."
+    "sixtySeconds": "Translators, publishers, prizes, reviewers, and syllabi decide which Japanese and Korean books travel. Waley, Tyler, and Washburn make three different English Genjis. Venuti warns that fluent translation can hide the translator and smooth away difference."
    },
    "primary": {
-    "work": "Genji chapter 1 in Arthur Waley, Royall Tyler, and Dennis Washburn translations; a Han Kang passage in Deborah Smith's translation, checked through Charse Yun's published comparison with the Korean",
-    "edition": "Waley translation (1925; public domain in the United States, still in copyright in life-plus-70 countries); Tyler translation (Viking/Penguin, 2001); Washburn translation (Norton, 2015); Smith translation of Han Kang (Portobello Books, 2015)",
+    "work": "Genji chapter 1 in Arthur Waley, Royall Tyler, and Dennis Washburn translations; a passage from Han Kang's The Vegetarian in Deborah Smith's translation, checked through Charse Yun's published comparison with the Korean",
+    "edition": "Waley translation, vol. 1 (1925; that volume is public domain in the United States, still in copyright in life-plus-70 countries, and later volumes appeared to 1933); Tyler translation (Viking/Penguin, 2001); Washburn translation (Norton, 2015); Smith translation of Han Kang's The Vegetarian (Portobello Books, 2015)",
     "translator": "Arthur Waley; Royall Tyler; Dennis Washburn; Deborah Smith",
     "rights": "in-copyright-brief-quote",
     "excerpt": {
-     "text": "At the Court of an Emperor (he lived it matters not when) there was among the many gentlewomen of the Wardrobe and Chamber one, who though she was not of very high rank was favoured far beyond all the rest.",
-     "attribution": "Murasaki Shikibu, The Tale of Genji, chapter 1, translated by Arthur Waley (1925). Public domain in the United States; still in copyright in life-plus-70 countries, so the quotation is kept brief."
+     "text": "At the Court of an Emperor (he lived it matters not when) there was among the many gentlewomen of the Wardrobe and Chamber one, who though she was not of very high rank was favoured far beyond all the rest;",
+     "attribution": "Murasaki Shikibu, The Tale of Genji, chapter 1, translated by Arthur Waley (1925, vol. 1; excerpt ends mid-sentence, as in the original). That volume is public domain in the United States; still in copyright in life-plus-70 countries, so the quotation is kept brief."
     },
-    "readingNote": "Read the same Genji passage in Waley, Tyler, and Washburn, marking names, titles, poems, and notes. Read the Han Kang comparison through published scholarship with brief quotation; modern translations are library or purchased copies."
+    "readingNote": "Read the same Genji passage in Waley, Tyler, and Washburn, marking names, titles, poems, and notes. Read The Vegetarian comparison through published scholarship with brief quotation; modern translations are library or purchased copies."
    },
    "sections": [
     {
@@ -5510,11 +5509,11 @@
      "title": "Context and stakes",
      "bullets": [
       {
-       "text": "Waley wrote for general English readers between the wars, when Japan was known through art, diplomacy, and empire.",
+       "text": "Waley's Genji (1925–33) addressed general English readers, presenting Murasaki Shikibu as a world novelist rather than a specialist's text.",
        "sourceRefs": [
         {
-         "sourceId": "walkowitz-born",
-         "locator": "Introduction, 'Theory of World Literature Now'"
+         "sourceId": "waley-genji",
+         "locator": "preface and ch. 1, Kiritsubo"
         }
        ]
       },
@@ -5528,7 +5527,7 @@
        ]
       },
       {
-       "text": "Prize translation after 2015 joined Korean state support to Anglophone review and bookselling systems, as the Smith Han Kang case and Charse Yun's critique of it show from opposite sides.",
+       "text": "Prize translation after 2015 joined Korean state support to Anglophone review and bookselling systems, as the Smith The Vegetarian case and Charse Yun's critique of it show from opposite sides.",
        "sourceRefs": [
         {
          "sourceId": "yun-vegetarian",
@@ -5556,16 +5555,16 @@
        ]
       },
       {
-       "text": "Poems inside Genji prose test translators: keep line breaks, rhyme, allusion, or sense, rarely all four.",
+       "text": "Poems (waka) inside Genji prose test translators: classical waka is unrhymed and built on syllable counts, so translators must choose how to handle line breaks, allusion, and sense — English rhyme, where it appears, is a translator's addition, not a feature preserved.",
        "sourceRefs": [
         {
-         "sourceId": "fowler-rendering",
-         "locator": "'Rendering Words, Traversing Cultures: On the Art and Politics of Translating Modern Japanese Fiction', Journal of Japanese Studies 18.1 (1992), pp. 1-44"
+         "sourceId": "tyler-genji",
+         "locator": "ch. 1, Kiritsubo, with notes on rank and poems"
         }
        ]
       },
       {
-       "text": "The Smith debate turned on specific passages: Charse Yun set Smith's English against Han Kang's Korean and questioned additions, while Smith's defenders stressed fluency and the author's approval, so fidelity claims need parallel evidence, not reputation.",
+       "text": "The Smith debate turned on specific passages: Charse Yun set Smith's English against the Korean of The Vegetarian and questioned additions, while Smith's defenders stressed fluency and the author's approval, so fidelity claims need parallel evidence, not reputation.",
        "sourceRefs": [
         {
          "sourceId": "yun-vegetarian",
@@ -5655,7 +5654,7 @@
        ]
       },
       {
-       "text": "Untranslated literatures leave few traces abroad, so reception history must count absence carefully.",
+       "text": "What is left untranslated is patterned, not random: much poetry, premodern and regional writing, and work without a prize, agent, or state champion travel least, so the foreign shelf over-represents prize-friendly contemporary fiction. Counting that absence means comparing translated titles against domestic publication, genre by genre, rather than inferring a national literature from what arrived.",
        "sourceRefs": [
         {
          "sourceId": "walkowitz-born",
@@ -5723,6 +5722,13 @@
      "title": "The Tale of Genji",
      "author": "Murasaki Shikibu, translated by Royall Tyler",
      "publisher": "Viking/Penguin, 2001",
+     "kind": "primary-text"
+    },
+    {
+     "id": "washburn-genji",
+     "title": "The Tale of Genji",
+     "author": "Murasaki Shikibu, translated by Dennis Washburn",
+     "publisher": "W. W. Norton, 2015 (complete translation)",
      "kind": "primary-text"
     },
     {
@@ -5810,9 +5816,9 @@
      "id": "JK12-Q1",
      "question": "Waley's Genji is best described how?",
      "options": [
-      "Serialised as manga in magazines",
+      "Translated from a Chinese intermediary version",
       "Elegant, partly abridged, widely read",
-      "Written directly in modern English",
+      "Complete, with poems in rhymed English verse",
       "Complete, with extensive scholarly notes"
      ],
      "correct": 1,
@@ -5828,9 +5834,9 @@
      "id": "JK12-Q2",
      "question": "Tyler's Genji chiefly adds what?",
      "options": [
-      "Sijo forms in three long lines",
-      "Completeness, notes, hierarchy",
-      "Vertical scrolling for phones and webtoons",
+      "Abridged romance with poems paraphrased as prose",
+      "Completeness, notes, and visible court hierarchy",
+      "A modernised setting in contemporary Kyoto",
       "A new ending written by the translator"
      ],
      "correct": 1,
@@ -5848,7 +5854,7 @@
      "options": [
       "Fluent English that hides the translator",
       "Prizes awarded for translated fiction",
-      "Reading poems inside prose tales",
+      "Reading foreign works only in translation",
       "Notes, glossaries, and prefaces in translations"
      ],
      "correct": 0,
@@ -5865,7 +5871,7 @@
      "question": "Foreignising translation does what?",
      "options": [
       "Writes the original directly in English",
-      "Translates prize-winning books for prizes",
+      "Markets foreign books to prize juries",
       "Keeps difference noticeable to readers",
       "Replaces foreign terms with familiar equivalents"
      ],
@@ -5883,9 +5889,9 @@
      "question": "Walkowitz's born translated means what?",
      "options": [
       "Fiction anticipating translation from the start",
-      "Ghosts returning in Noh plays at night",
-      "Poems recorded through Chinese characters",
-      "Books printed before their authors die"
+      "Fiction translated only after winning prizes at home",
+      "Fiction written in English by diaspora authors",
+      "Fiction whose translation is funded by the state"
      ],
      "correct": 0,
      "explanation": "Style and address already imagine global circulation.",
@@ -5901,9 +5907,9 @@
      "question": "Fowler's rendering argument stresses what?",
      "options": [
       "Word choices that remake social relations",
-      "Syllable counting in short poems",
-      "Puppet operation by three artists",
-      "Merchant prices in Saikaku's tales"
+      "Literal word-for-word rendering as the translator's duty",
+      "The translator's invisibility in fluent English prose",
+      "State funding as the main driver of translation choices"
      ],
      "correct": 0,
      "explanation": "Word choices traverse cultures and rebuild relations.",
@@ -5933,7 +5939,7 @@
      {
       "id": "counter",
       "label": "Counter-reading",
-      "placeholder": "A fidelity ranking without a stated standard, and your better standard."
+      "placeholder": "The strongest rival: that one version is simply most faithful — state its standard, test it on the passage, and say what it cannot capture."
      }
     ],
     "rubric": [
@@ -5957,9 +5963,9 @@
      }
     ],
     "modelAnswer": {
-     "claim": "Waley makes a fluent romance of favour and rank, Tyler an annotated court system readers must learn, and Washburn a classroom classic balancing story with guidance.",
-     "evidence": "Chapter 1's rank language, supplied names, poem layout, and notes differ measurably across Waley, Tyler, and Washburn; each choice imagines a reader with different patience and knowledge.",
-     "counter": "Ranking by fidelity alone fails until fidelity is defined: wording, register, allusion, and effect pull in different directions."
+     "claim": "Waley makes a fluent romance of favour and rank, Tyler an annotated court system readers must learn, and Washburn a contemporary-readers' classic, guiding with footnotes while keeping the prose flowing.",
+     "evidence": "In chapter 1, Waley's opening sentence (quoted in this module) smooths rank into 'not of very high rank' and 'favoured far beyond all the rest' with no notes; Tyler keeps court titles and annotates rank, names, and poems; Washburn (Norton, 2015) adds footnotes, italics for interior thought, and three-line poem renderings. Each choice imagines a reader with different patience and knowledge.",
+     "counter": "A rival ranks Tyler first for completeness and annotation and calls that fidelity; on a standard of scholarly information that ranking holds, but it does not settle readability or poetic effect, where Waley's fluency or Washburn's guidance may serve other readers better — fidelity alone fails until the standard and the reader are named."
     },
     "sourceRefs": [
      {
@@ -5969,6 +5975,10 @@
      {
       "sourceId": "tyler-genji",
       "locator": "ch. 1, Kiritsubo, with notes"
+     },
+     {
+      "sourceId": "washburn-genji",
+      "locator": "ch. 1, Kiritsubo, with footnotes and three-line poem renderings"
      },
      {
       "sourceId": "venuti-invisibility",
