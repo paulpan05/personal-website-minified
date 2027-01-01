@@ -8,7 +8,7 @@
   "hoursNormal": 21,
   "hoursAccelerated": 6.9,
   "description": "Disease diffusion and spatial patterns; environment, exposure, and environmental justice; health inequalities through place and composition; access to care and distance decay centred on rural sub-Saharan Africa and South Asia; global health programme geography from eradication to vaccine delivery; and mobility, ageing, and care geographies. Access is the through-line: who is exposed, who is reached, and who does the caring, with African, Asian, Latin American, and Middle Eastern cases as core material.",
-  "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill does not extend across it) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea and the four claimed oblasts take Ukraine's fill and highlight, never Russia's. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
+  "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
   "acceleratedUnitIds": [
    "geographies-of-disease-diffusion",
    "health-inequalities-place-composition",
@@ -55,8 +55,8 @@
     },
     {
      "heading": "Disease ecology: agent, host, vector, environment",
-     "body": "For vector-borne disease the map is an ecology. Bhatt and colleagues mapped Plasmodium falciparum malaria in Africa and showed transmission intensity varying sharply with climate suitability, intervention coverage, and local conditions rather than following national borders. Temperature limits parasite development inside the mosquito, rainfall creates breeding sites, housing quality changes exposure at night, and bed-net and treatment access change outcomes for the same exposure. Aedes mosquitoes carrying dengue and Zika thrive in urban water storage where piped supply is intermittent, from Dhaka to São Paulo, so infrastructure failure is part of the disease map. Exposure and vulnerability must be mapped as separate layers. Climate suitability is necessary but not sufficient. Highland areas of Ethiopia and Kenya experience epidemic malaria when warm, wet years extend mosquito habitat into populations with little acquired immunity, so the same rainfall anomaly has different effects depending on prior exposure. Urbanisation can reduce malaria where housing and drainage improve, yet increase dengue where water storage and dense housing favour Aedes. Disease ecology therefore predicts direction only when vector behaviour, housing, immunity, and services are specified together for the place in question.",
-     "text": "For vector-borne disease the map is an ecology. Bhatt and colleagues mapped Plasmodium falciparum malaria in Africa and showed transmission intensity varying sharply with climate suitability, intervention coverage, and local conditions rather than following national borders. Temperature limits parasite development inside the mosquito, rainfall creates breeding sites, housing quality changes exposure at night, and bed-net and treatment access change outcomes for the same exposure. Aedes mosquitoes carrying dengue and Zika thrive in urban water storage where piped supply is intermittent, from Dhaka to São Paulo, so infrastructure failure is part of the disease map. Exposure and vulnerability must be mapped as separate layers. Climate suitability is necessary but not sufficient. Highland areas of Ethiopia and Kenya experience epidemic malaria when warm, wet years extend mosquito habitat into populations with little acquired immunity, so the same rainfall anomaly has different effects depending on prior exposure. Urbanisation can reduce malaria where housing and drainage improve, yet increase dengue where water storage and dense housing favour Aedes. Disease ecology therefore predicts direction only when vector behaviour, housing, immunity, and services are specified together for the place in question.",
+     "body": "For vector-borne disease the map is an ecology. Bhatt and colleagues mapped Plasmodium falciparum malaria in Africa and showed transmission intensity varying sharply with climate suitability, intervention coverage, and local conditions rather than following national borders. Temperature limits parasite development inside the mosquito, rainfall creates breeding sites, housing quality changes exposure at night, and bed-net and treatment access change outcomes for the same exposure. Aedes mosquitoes transmit dengue and Zika in many tropical and subtropical cities, a vector ecology distinct from malaria transmission. Exposure and vulnerability must be mapped as separate layers. Climate suitability is necessary but not sufficient. Highland areas of Ethiopia and Kenya experience epidemic malaria when warm, wet years extend mosquito habitat into populations with little acquired immunity, so the same rainfall anomaly has different effects depending on prior exposure. Urbanisation can reduce malaria where housing and drainage improve, yet increase dengue where water storage and dense housing favour Aedes. Disease ecology therefore predicts direction only when vector behaviour, housing, immunity, and services are specified together for the place in question.",
+     "text": "For vector-borne disease the map is an ecology. Bhatt and colleagues mapped Plasmodium falciparum malaria in Africa and showed transmission intensity varying sharply with climate suitability, intervention coverage, and local conditions rather than following national borders. Temperature limits parasite development inside the mosquito, rainfall creates breeding sites, housing quality changes exposure at night, and bed-net and treatment access change outcomes for the same exposure. Aedes mosquitoes transmit dengue and Zika in many tropical and subtropical cities, a vector ecology distinct from malaria transmission. Exposure and vulnerability must be mapped as separate layers. Climate suitability is necessary but not sufficient. Highland areas of Ethiopia and Kenya experience epidemic malaria when warm, wet years extend mosquito habitat into populations with little acquired immunity, so the same rainfall anomaly has different effects depending on prior exposure. Urbanisation can reduce malaria where housing and drainage improve, yet increase dengue where water storage and dense housing favour Aedes. Disease ecology therefore predicts direction only when vector behaviour, housing, immunity, and services are specified together for the place in question.",
      "takeaway": "Transmission maps layer ecology, housing, and intervention coverage, not borders.",
      "sourceRefs": [
       "bhatt-2015",
@@ -158,16 +158,16 @@
      "id": "malaria-endemic-africa",
      "title": "Malaria case locator: Nigeria, Democratic Republic of the Congo, Uganda, Mozambique, Burkina Faso, Kenya, Ethiopia, Zambia and Rwanda (no endemicity shading drawn)",
      "kind": "locator",
-     "dataSource": "Natural Earth 1:110m base; WHO World Malaria Report 2024 country estimates",
-     "license": "Natural Earth public domain (base geometry); locator only — no WHO dataset values reproduced in this figure",
+     "dataSource": "Natural Earth 110m base; WHO World Malaria Report 2024 country estimates",
+     "license": "Natural Earth public domain (base geometry); locator only — no WHO dataset values reproduced in this figure; course-drawn schematic overlay (dashed claim/control lines, hatching and Crimea fill override) is original work for this course, not taken from a separate geometry dataset.",
      "attribution": "Base geometry: Natural Earth (public domain). Case selection: World Health Organization, World Malaria Report 2024. No WHO dataset values or artwork are reproduced in this locator.",
      "projection": "Equal Earth (equal-area), centred on 10°E",
      "normalization": "Locator only; no malaria burden measure is encoded.",
      "classBreaks": "No classes and no shading.",
-     "claim": "Highlighted countries are high-burden malaria countries in WHO World Malaria Report 2024 estimates, located here for the disease-ecology discussion; they are not each discussed individually in the text, and parasite prevalence, incidence and endemicity classes are not shaded. Highlighted countries are case locators; no thematic shading is drawn.",
+     "claim": "Highlighted countries are selected malaria examples located here for the disease-ecology discussion; no burden ranking or threshold is encoded in the highlight, they are not each discussed individually in the text, and parasite prevalence, incidence and endemicity classes are not shaded. Highlighted countries are case locators; no thematic shading is drawn.",
      "highlightRegions": [
       "Nigeria",
-      "Democratic Republic of the Congo",
+      "Dem. Rep. Congo",
       "Uganda",
       "Mozambique",
       "Burkina Faso",
@@ -180,24 +180,27 @@
       "who-malaria-2024",
       "natural-earth"
      ],
-     "boundaryNote": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill does not extend across it) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea and the four claimed oblasts take Ukraine's fill and highlight, never Russia's. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
+     "boundaryNote": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
      "altText": "Locator map highlighting Nigeria, Democratic Republic of the Congo, Uganda, Mozambique, Burkina Faso, Kenya, Ethiopia, Zambia and Rwanda. No malaria endemicity, prevalence or incidence shading is drawn.",
      "chartNote": "Malaria burden differs by parasite prevalence, clinical incidence, mortality and intervention coverage; this locator does not combine those measures into one fill.",
      "pointMarkers": [
       "Rwanda"
-     ]
+     ],
+     "displayNames": {
+      "Dem. Rep. Congo": "Democratic Republic of the Congo"
+     }
     },
     {
      "id": "diffusion-sequence-diagram",
      "title": "Diffusion model counts compared: contagious wave and hierarchical jump (teaching model)",
      "kind": "diagram",
      "dataSource": "Original teaching-model counts for contagious and hierarchical sequences; diffusion types after Cliff et al. (1993).",
-     "license": "Original diagram; teaching-model counts, no measured values plotted",
+     "license": "Original diagram; teaching-model counts, no measured values plotted; factual values are cited to their sources with attribution, and the illustration itself is original to this course (no source illustration is reproduced).",
      "attribution": "Original model counts illustrating diffusion types after Cliff, Haggett and Smallman-Raynor (1993); the counts are teaching-model values, not their measured case data, and no relocation sequence is plotted.",
      "projection": "Schematic diagram — no geographic projection",
      "normalization": "Schematic model counts for teaching sequence shape; not empirical case data",
      "classBreaks": "Not applicable: schematic diagram, no choropleth classes. Direct labels plus a colourblind-safe palette with non-colour encoding (labels/pattern) for highlighted categories; missing data labelled 'no data', never shown as zero.",
-     "claim": "Illustrative counts for one model sequence only: contagious spread reaches nearby places first in this example, while a hierarchical jump is represented by a single week-4 count. One count cannot show ranked hubs being reached early, and no hub, rank or settlement-size data are plotted.",
+     "claim": "Illustrative counts for one model sequence only: contagious spread is defined by contact between nearby places; no distances or arrival order are plotted, while a hierarchical jump is represented by a single week-4 count. One count cannot show ranked hubs being reached early, and no hub, rank or settlement-size data are plotted.",
      "highlightRegions": [],
      "sourceRefs": [
       "cliff-haggett-1993"
@@ -303,13 +306,13 @@
      "question": "A disease regularly present at high levels in a region is best called:",
      "options": [
       "Imported cases only",
-      "A pandemic spread",
       "An epidemic surge",
-      "Endemic transmission"
+      "Endemic transmission",
+      "A pandemic spread"
      ],
-     "answerIndex": 3,
+     "answerIndex": 2,
      "explanation": "Endemic describes usual presence, whatever the burden size.",
-     "claimRef": "endemic-epidemic-pandemic-levels-not-just-sizes",
+     "claimRef": "geographies-of-disease-diffusion:endemic-epidemic-pandemic-levels-not-just-sizes",
      "sourceRefs": [
       "gatrell-elliott-2015"
      ],
@@ -318,14 +321,14 @@
     {
      "question": "Cases rising sharply above the expected level define:",
      "options": [
-      "A seasonal cycle",
+      "Endemic transmission",
       "An epidemic",
       "Imported cases",
-      "Endemic transmission"
+      "A seasonal cycle"
      ],
      "answerIndex": 1,
      "explanation": "Epidemic is judged against expectation for place and period.",
-     "claimRef": "endemic-epidemic-pandemic-levels-not-just-sizes",
+     "claimRef": "geographies-of-disease-diffusion:endemic-epidemic-pandemic-levels-not-just-sizes",
      "sourceRefs": [
       "gatrell-elliott-2015"
      ],
@@ -334,14 +337,14 @@
     {
      "question": "Hub cities affected before small nearby towns suggests:",
      "options": [
-      "Barrier diffusion around obstacles",
       "Contagious person-to-person diffusion",
-      "Hierarchical diffusion through ranked places",
-      "Relocation diffusion by migrating people between settlements"
+      "Barrier diffusion around obstacles",
+      "Relocation diffusion by migrating people between settlements",
+      "Hierarchical diffusion through ranked places"
      ],
-     "answerIndex": 2,
+     "answerIndex": 3,
      "explanation": "Spread down a ranked, connected settlement system is hierarchical.",
-     "claimRef": "diffusion-contagious-hierarchical-and-network-spread",
+     "claimRef": "geographies-of-disease-diffusion:diffusion-contagious-hierarchical-and-network-spread",
      "sourceRefs": [
       "cliff-haggett-1993"
      ],
@@ -350,14 +353,14 @@
     {
      "question": "A choropleth of raw case counts mostly maps:",
      "options": [
-      "Population size by area",
+      "Severity per case by area",
       "Testing effort by area",
       "Risk per person by area",
-      "Severity per case by area"
+      "Population size by area"
      ],
-     "answerIndex": 0,
+     "answerIndex": 3,
      "explanation": "Without a denominator, counts track how many people live there.",
-     "claimRef": "reading-a-disease-map-without-being-misled",
+     "claimRef": "geographies-of-disease-diffusion:reading-a-disease-map-without-being-misled",
      "sourceRefs": [
       "who-gho"
      ],
@@ -366,14 +369,14 @@
     {
      "question": "Falciparum malaria intensity in Africa varies mainly with:",
      "options": [
+      "Distance from the coast and elevation",
       "Climate, housing and intervention coverage",
-      "Latitude band and season of measurement",
       "National income level of the country",
-      "Distance from the coast and elevation"
+      "Latitude band and season of measurement"
      ],
-     "answerIndex": 0,
+     "answerIndex": 1,
      "explanation": "Ecology and intervention coverage produce the pattern, per Bhatt et al.",
-     "claimRef": "disease-ecology-agent-host-vector-environment",
+     "claimRef": "geographies-of-disease-diffusion:disease-ecology-agent-host-vector-environment",
      "sourceRefs": [
       "bhatt-2015"
      ],
@@ -382,30 +385,30 @@
     {
      "question": "Intermittent piped water raises urban dengue risk by:",
      "options": [
-      "Cooling stored water daily",
-      "Flushing drains each day",
       "Creating storage breeding sites",
-      "Reducing mosquito predators"
+      "Flushing drains each day",
+      "Reducing mosquito predators",
+      "Cooling stored water daily"
      ],
-     "answerIndex": 2,
+     "answerIndex": 0,
      "explanation": "Household storage containers provide Aedes breeding habitat.",
-     "claimRef": "disease-ecology-agent-host-vector-environment",
+     "claimRef": "geographies-of-disease-diffusion:disease-ecology-agent-host-vector-environment",
      "sourceRefs": [
       "gatrell-elliott-2015"
      ],
      "mapRef": null
     },
     {
-     "question": "Comparing incidence between districts first requires checking:",
+     "question": "Which two quantities define an incidence rate and must match before districts are compared?",
      "options": [
-      "Testing effort and reporting completeness",
+      "Age structure and population size",
       "Denominators and case definitions",
-      "Hospital bed counts and referral patterns",
-      "Age structure of the population at risk"
+      "Hospital beds and referral patterns",
+      "Testing effort and reporting completeness"
      ],
      "answerIndex": 1,
-     "explanation": "Rates need comparable populations at risk and case definitions.",
-     "claimRef": "reading-a-disease-map-without-being-misled",
+     "explanation": "A rate is cases over a population at risk under a case definition. Testing effort and reporting completeness affect ascertainment separately and must also be assessed.",
+     "claimRef": "geographies-of-disease-diffusion:reading-a-disease-map-without-being-misled",
      "sourceRefs": [
       "who-gho"
      ],
@@ -414,14 +417,14 @@
     {
      "question": "Cholera epidemics after flooding commonly reflect:",
      "options": [
-      "Mosquito habitat expansion inland",
-      "Air pollution episodes rising",
+      "Water and sanitation breakdown",
       "Cold weather exposure rise",
-      "Water and sanitation breakdown"
+      "Air pollution episodes rising",
+      "Mosquito habitat expansion inland"
      ],
-     "answerIndex": 3,
+     "answerIndex": 0,
      "explanation": "Cholera is waterborne; system breakdown drives epidemic spread.",
-     "claimRef": "worked-cases-malaria-dengue-cholera",
+     "claimRef": "geographies-of-disease-diffusion:worked-cases-malaria-dengue-cholera",
      "sourceRefs": [
       "who-gho"
      ],
@@ -466,7 +469,7 @@
     {
      "id": "gatrell-elliott-2015",
      "citation": "Gatrell, A. C. and Elliott, S. J. Geographies of Health: An Introduction, 3rd ed., Wiley-Blackwell, 2015.",
-     "locator": "Background treatment of disease ecology, diffusion and reading disease maps; no chapter or page pinpoint is claimed for this background record, and dated figures rest on the data sources named with each figure.",
+     "locator": "General treatment of disease ecology, diffusion and reading disease maps; cited for general concepts and methods, while dated figures and named cases rest on the data sources named with each figure.",
      "vintage": "2015"
     },
     {
@@ -495,9 +498,9 @@
     },
     {
      "id": "natural-earth",
-     "citation": "Natural Earth, 1:110m Admin-0 countries and cultural/physical vectors, version 5.1.2 (public domain).",
+     "citation": "Natural Earth, 110m Admin 0 Countries (ne_110m_admin_0_countries), public domain; dataset version not recorded in the source record.",
      "locator": "Admin-0 country polygons and point-marker locations used as basemap geometry; display names and contested-status treatment follow the boundary note.",
-     "vintage": "Version 5.1.2"
+     "vintage": "Version not recorded"
     },
     {
      "id": "teaching-values",
@@ -659,7 +662,7 @@
     "Latin America",
     "Middle East"
    ],
-   "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill does not extend across it) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea and the four claimed oblasts take Ukraine's fill and highlight, never Russia's. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position."
+   "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position."
   },
   {
    "id": "environment-and-health-exposure",
@@ -671,7 +674,7 @@
    "accelerated": false,
    "hoursNormal": 3.5,
    "hoursAccelerated": 0,
-   "entry": "Where people live shapes what they breathe, drink, and touch. A household cooking over wood smoke in rural Malawi, a family beside a refinery in the Niger Delta, and workers recycling e-waste in Ghana face exposures that are placed, not random. Environmental health geography maps those exposures, asks who decided where polluting activities go, and tests whether burdens fall unevenly by income, ethnicity, caste, or political power. That last question is environmental justice. This unit separates hazard, exposure, and risk, follows air and water pollution from source to body, and uses cases from South Asia, West Africa, Latin America, and the Middle East as the core evidence. The cases are global by design, because exposure burdens and the politics of siting are heaviest where industrialisation, informal work, and weak infrastructure overlap, and those places are central cases for exposure geography, not exceptions.",
+   "entry": "Where people live shapes what they breathe, drink, and touch. A household cooking over wood smoke in rural Malawi, a family beside a refinery in the Niger Delta, and workers recycling e-waste in Ghana face exposures that are placed, not random. Environmental health geography maps those exposures, asks who decided where polluting activities go, and tests whether burdens fall unevenly by income, ethnicity, caste, or political power. That last question is environmental justice. This unit separates hazard, exposure, and risk, follows air and water pollution from source to body, and uses cases from South Asia, West Africa, Latin America, and the Middle East as the core evidence. The cases span several regions, because exposure burdens and the politics of siting are heaviest where industrialisation, informal work, and weak infrastructure overlap, and those places are central cases for exposure geography.",
    "entrySourceRefs": [
     "gatrell-elliott-2015",
     "landrigan-2018"
@@ -699,8 +702,8 @@
     },
     {
      "heading": "Water, waste, and the siting of unwanted land uses",
-     "body": "Unsafe water and inadequate sanitation remain concentrated where infrastructure investment lags settlement growth, from informal settlements in Nairobi and Dhaka to rural districts dependent on surface water. Siting decisions add a political layer. Research following Bullard's work on waste facility siting in the United States, and Mohai and colleagues' review of the environmental justice literature, asks whether unwanted facilities are placed where land is cheap and resistance is expected to be weak, or whether poor communities move toward existing facilities. Both mechanisms occur, and distinguishing them needs historical sequence data. The same questions apply to landfills serving Cairo, tanneries in Dhaka discharging into the Buriganga over decades, with relocation toward Savar ordered and enforced in stages, and mining waste in the Peruvian Andes. Historical sequence data are often recoverable: facility permits, land records, census waves, and oral histories can establish whether a tannery, landfill, or refinery preceded nearby settlement. Where records are weak, as in many rapidly growing cities of Africa and Asia, researchers triangulate satellite imagery of settlement growth with facility construction dates. The answer matters for remedy: siting into an existing community points to permitting reform and compensation, while settlement toward a hazard points additionally to housing policy that leaves poor households no safer land.",
-     "text": "Unsafe water and inadequate sanitation remain concentrated where infrastructure investment lags settlement growth, from informal settlements in Nairobi and Dhaka to rural districts dependent on surface water. Siting decisions add a political layer. Research following Bullard's work on waste facility siting in the United States, and Mohai and colleagues' review of the environmental justice literature, asks whether unwanted facilities are placed where land is cheap and resistance is expected to be weak, or whether poor communities move toward existing facilities. Both mechanisms occur, and distinguishing them needs historical sequence data. The same questions apply to landfills serving Cairo, tanneries in Dhaka discharging into the Buriganga over decades, with relocation toward Savar ordered and enforced in stages, and mining waste in the Peruvian Andes. Historical sequence data are often recoverable: facility permits, land records, census waves, and oral histories can establish whether a tannery, landfill, or refinery preceded nearby settlement. Where records are weak, as in many rapidly growing cities of Africa and Asia, researchers triangulate satellite imagery of settlement growth with facility construction dates. The answer matters for remedy: siting into an existing community points to permitting reform and compensation, while settlement toward a hazard points additionally to housing policy that leaves poor households no safer land.",
+     "body": "Unsafe water and inadequate sanitation remain concentrated where infrastructure investment lags settlement growth, from informal settlements in Nairobi and Dhaka to rural districts dependent on surface water. Siting decisions add a political layer. Research following Bullard's work on waste facility siting in the United States, and Mohai and colleagues' review of the environmental justice literature, asks whether unwanted facilities are placed where land is cheap and resistance is expected to be weak, or whether poor communities move toward existing facilities. Both mechanisms occur, and distinguishing them needs historical sequence data. The same questions apply to landfills serving Cairo, tanneries in Dhaka discharging into the Buriganga over decades, with relocation toward Savar ordered in stages, with enforcement contested, and mining waste in the Peruvian Andes. Historical sequence data are often recoverable: facility permits, land records, census waves, and oral histories can establish whether a tannery, landfill, or refinery preceded nearby settlement. Where records are weak, as in many rapidly growing cities of Africa and Asia, researchers triangulate satellite imagery of settlement growth with facility construction dates. The answer matters for remedy: siting into an existing community points to permitting reform and compensation, while settlement toward a hazard points additionally to housing policy that leaves poor households no safer land.",
+     "text": "Unsafe water and inadequate sanitation remain concentrated where infrastructure investment lags settlement growth, from informal settlements in Nairobi and Dhaka to rural districts dependent on surface water. Siting decisions add a political layer. Research following Bullard's work on waste facility siting in the United States, and Mohai and colleagues' review of the environmental justice literature, asks whether unwanted facilities are placed where land is cheap and resistance is expected to be weak, or whether poor communities move toward existing facilities. Both mechanisms occur, and distinguishing them needs historical sequence data. The same questions apply to landfills serving Cairo, tanneries in Dhaka discharging into the Buriganga over decades, with relocation toward Savar ordered in stages, with enforcement contested, and mining waste in the Peruvian Andes. Historical sequence data are often recoverable: facility permits, land records, census waves, and oral histories can establish whether a tannery, landfill, or refinery preceded nearby settlement. Where records are weak, as in many rapidly growing cities of Africa and Asia, researchers triangulate satellite imagery of settlement growth with facility construction dates. The answer matters for remedy: siting into an existing community points to permitting reform and compensation, while settlement toward a hazard points additionally to housing policy that leaves poor households no safer land.",
      "takeaway": "Siting sequence matters: who was there first distinguishes two justice mechanisms.",
      "sourceRefs": [
       "bullard-1990",
@@ -801,8 +804,8 @@
      "id": "household-fuel-exposure",
      "title": "Household-fuel and ambient-air case locator (two exposures, no combined shading drawn)",
      "kind": "locator",
-     "dataSource": "Natural Earth 1:110m base; WHO household energy and ambient air quality databases",
-     "license": "Natural Earth public domain (base geometry); locator only — no WHO dataset values reproduced in this figure",
+     "dataSource": "Natural Earth 110m base; WHO household energy and ambient air quality databases",
+     "license": "Natural Earth public domain (base geometry); locator only — no WHO dataset values reproduced in this figure; course-drawn schematic overlay (dashed claim/control lines, hatching and Crimea fill override) is original work for this course, not taken from a separate geometry dataset.",
      "attribution": "Base geometry: Natural Earth (public domain). Case selection: World Health Organization ambient air quality and household energy databases and fact sheets. No WHO dataset values or artwork are reproduced in this locator.",
      "projection": "Equal Earth (equal-area), centred on 10°E",
      "normalization": "Locator only. Household fuel use and ambient particulate exposure are different measures with different denominators and are not averaged.",
@@ -820,7 +823,7 @@
       "who-air-2024",
       "natural-earth"
      ],
-     "boundaryNote": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill does not extend across it) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea and the four claimed oblasts take Ukraine's fill and highlight, never Russia's. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
+     "boundaryNote": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
      "altText": "Locator map highlighting Malawi, Nigeria, Bangladesh, India, Egypt and Peru. No household-fuel or ambient-air exposure shading is drawn, and the two exposures are not combined.",
      "chartNote": "Household solid-fuel use is a household-energy measure; ambient PM2.5 is an outdoor concentration/exposure measure. They need separate panels, legends and denominators."
     },
@@ -828,8 +831,8 @@
      "id": "exposure-case-locators",
      "title": "Worked-case exposure sites: delta, e-waste, shipbreaking, mining frontier (case locator; no thematic shading drawn)",
      "kind": "locator",
-     "dataSource": "Natural Earth 1:110m base geometries (public domain)",
-     "license": "Natural Earth public domain (base geometry); case selection from the cited sources; no indicator values are plotted",
+     "dataSource": "Natural Earth 110m base geometries (public domain)",
+     "license": "Natural Earth public domain (base geometry); case selection from the cited sources; no indicator values are plotted; course-drawn schematic overlay (dashed claim/control lines, hatching and Crimea fill override) is original work for this course, not taken from a separate geometry dataset.",
      "attribution": "Base geometry: Natural Earth (public domain). Data: Landrigan, P. J. et al. The Lancet Commission on pollution and health. The Lancet 391, 2018, 462-512.",
      "projection": "Equal Earth (equal-area), centred on 10°E",
      "normalization": "Locator: symbols only, no areal shading of counts",
@@ -847,7 +850,7 @@
       "landrigan-2018",
       "natural-earth"
      ],
-     "boundaryNote": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill does not extend across it) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea and the four claimed oblasts take Ukraine's fill and highlight, never Russia's. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
+     "boundaryNote": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
      "altText": "Worked-case exposure sites: delta, e-waste, shipbreaking, mining frontier. Exposure follows livelihood and infrastructure, not only registered plants. Highlighted: Nigeria, Ghana, Bangladesh, Peru, Brazil, Kenya."
     }
    ],
@@ -927,14 +930,14 @@
     {
      "question": "A smelter emits a pollutant, and no person contacts it through air, water, soil, food or work. For health mapping this is:",
      "options": [
-      "A hazard without exposure",
-      "An exposure without hazard",
       "A risk without susceptibility",
-      "A dose without a hazard"
+      "An exposure without hazard",
+      "A dose without a hazard",
+      "A hazard without exposure"
      ],
-     "answerIndex": 0,
+     "answerIndex": 3,
      "explanation": "Hazard requires contact to become exposure.",
-     "claimRef": "hazard-exposure-dose-risk-four-different-maps",
+     "claimRef": "environment-and-health-exposure:hazard-exposure-dose-risk-four-different-maps",
      "sourceRefs": [
       "gatrell-elliott-2015"
      ],
@@ -943,14 +946,14 @@
     {
      "question": "Household smoke exposure is typically highest for:",
      "options": [
-      "Office workers in towers",
-      "Commuters in private cars",
       "Farmers in open fields",
-      "Women and children near stoves"
+      "Women and children near stoves",
+      "Office workers in towers",
+      "Commuters in private cars"
      ],
-     "answerIndex": 3,
+     "answerIndex": 1,
      "explanation": "Cooking proximity and duration concentrate exposure at the stove.",
-     "claimRef": "air-pollution-household-and-ambient-city-and-countryside",
+     "claimRef": "environment-and-health-exposure:air-pollution-household-and-ambient-city-and-countryside",
      "sourceRefs": [
       "who-air-2024"
      ],
@@ -966,7 +969,7 @@
      ],
      "answerIndex": 2,
      "explanation": "Who arrived first separates siting from move-in mechanisms.",
-     "claimRef": "water-waste-and-the-siting-of-unwanted-land-uses",
+     "claimRef": "environment-and-health-exposure:water-waste-and-the-siting-of-unwanted-land-uses",
      "sourceRefs": [
       "mohai-2009"
      ],
@@ -975,14 +978,14 @@
     {
      "question": "Unmapped settlements missing from cooling plans illustrate failure of:",
      "options": [
-      "Household fuel switching",
       "Recognition in planning",
-      "Ambient monitoring coverage",
-      "Distributional measurement"
+      "Distributional measurement",
+      "Household fuel switching",
+      "Ambient monitoring coverage"
      ],
-     "answerIndex": 1,
+     "answerIndex": 0,
      "explanation": "Absence from official maps removes communities from decisions.",
-     "claimRef": "environmental-justice-distribution-procedure-recognition",
+     "claimRef": "environment-and-health-exposure:environmental-justice-distribution-procedure-recognition",
      "sourceRefs": [
       "gatrell-elliott-2015"
      ],
@@ -992,13 +995,13 @@
      "question": "E-waste burning in Accra mainly shows exposure produced by:",
      "options": [
       "Household cooking fuel use",
-      "Livelihood and informal work",
+      "Long-distance dust transport",
       "Registered plant proximity",
-      "Long-distance dust transport"
+      "Livelihood and informal work"
      ],
-     "answerIndex": 1,
+     "answerIndex": 3,
      "explanation": "Contact comes through work, not only formal facility location.",
-     "claimRef": "hazard-exposure-dose-risk-four-different-maps",
+     "claimRef": "environment-and-health-exposure:hazard-exposure-dose-risk-four-different-maps",
      "sourceRefs": [
       "landrigan-2018"
      ],
@@ -1008,13 +1011,13 @@
      "question": "Cumulative exposure reasoning is required when:",
      "options": [
       "Exposure lasts one day",
-      "Pollution is only outdoors",
       "Sources stack in one district",
+      "Pollution is only outdoors",
       "One single source dominates clearly"
      ],
-     "answerIndex": 2,
+     "answerIndex": 1,
      "explanation": "Stacked sources defeat single-source attribution.",
-     "claimRef": "worked-cases-delta-megacity-mining-frontier",
+     "claimRef": "environment-and-health-exposure:worked-cases-delta-megacity-mining-frontier",
      "sourceRefs": [
       "landrigan-2018"
      ],
@@ -1023,14 +1026,14 @@
     {
      "question": "Ambient and household air pollution differ chiefly in:",
      "options": [
-      "Whether WHO measures them",
-      "Whether health effects occur",
-      "Whether particles exist",
-      "Where exposure concentrates"
+      "Whether rural homes are affected at all",
+      "Whether particles are present in the air",
+      "Where exposure concentrates and its source",
+      "Whether health effects occur from exposure"
      ],
-     "answerIndex": 3,
-     "explanation": "Household air pollution comes from domestic fuel use and concentrates indoors, in rural and urban homes alike; ambient pollution is outdoor concentration, also in both settings. Source and microenvironment, not rural versus urban, define the distinction.",
-     "claimRef": "air-pollution-household-and-ambient-city-and-countryside",
+     "answerIndex": 2,
+     "explanation": "Household air pollution comes from domestic fuel use and concentrates indoors; ambient pollution is outdoor concentration. Source and microenvironment define the distinction.",
+     "claimRef": "environment-and-health-exposure:air-pollution-household-and-ambient-city-and-countryside",
      "sourceRefs": [
       "who-air-2024"
      ],
@@ -1039,14 +1042,14 @@
     {
      "question": "Averaging pollution over a whole city chiefly hides:",
      "options": [
-      "Steep within-city gradients",
-      "The city's total population",
-      "The pollutant's chemical name",
-      "The season of measurement"
+      "Steep within-city exposure gradients",
+      "Seasonal variation in measured pollution",
+      "Differences between pollutants measured",
+      "The city’s total resident population"
      ],
      "answerIndex": 0,
-     "explanation": "Exposure varies sharply by neighbourhood and livelihood.",
-     "claimRef": "common-errors",
+     "explanation": "Exposure varies sharply by neighbourhood and livelihood within one city average.",
+     "claimRef": "environment-and-health-exposure:common-errors",
      "sourceRefs": [
       "gatrell-elliott-2015"
      ],
@@ -1091,7 +1094,7 @@
     {
      "id": "gatrell-elliott-2015",
      "citation": "Gatrell, A. C. and Elliott, S. J. Geographies of Health: An Introduction, 3rd ed., Wiley-Blackwell, 2015.",
-     "locator": "Background treatment of environmental exposure, air pollution and environmental justice; no chapter or page pinpoint is claimed for this background record, and dated figures rest on the data sources named with each figure.",
+     "locator": "General treatment of environmental exposure, air pollution and environmental justice; cited for general concepts and methods, while dated figures and named cases rest on the data sources named with each figure.",
      "vintage": "2015"
     },
     {
@@ -1120,9 +1123,9 @@
     },
     {
      "id": "natural-earth",
-     "citation": "Natural Earth, 1:110m Admin-0 countries and cultural/physical vectors, version 5.1.2 (public domain).",
+     "citation": "Natural Earth, 110m Admin 0 Countries (ne_110m_admin_0_countries), public domain; dataset version not recorded in the source record.",
      "locator": "Admin-0 country polygons and point-marker locations used as basemap geometry; display names and contested-status treatment follow the boundary note.",
-     "vintage": "Version 5.1.2"
+     "vintage": "Version not recorded"
     }
    ],
    "commonErrors": [
@@ -1278,7 +1281,7 @@
     "Middle East",
     "East Africa"
    ],
-   "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill does not extend across it) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea and the four claimed oblasts take Ukraine's fill and highlight, never Russia's. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position."
+   "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position."
   },
   {
    "id": "health-inequalities-place-composition",
@@ -1340,7 +1343,7 @@
      "heading": "Worked cases: Johannesburg, São Paulo, Dhaka",
      "body": "Johannesburg shows historical planning, income sorting, and infrastructure backlogs combining to produce steep gradients in infectious and chronic disease across short distances. São Paulo shows favela and formal neighbourhoods with sharply different homicide, respiratory, and maternal outcomes, where upgrading programmes that brought water, paving, and clinics changed several mechanisms at once. Dhaka shows slum and non-slum child health gaps driven by water, sanitation, crowding, and care access, documented in Demographic and Health Survey based research. In each case composition and place mechanisms both need measuring before either is said to explain more, and a residual invites better measurement rather than rhetoric. Policy follows the decomposition. Where composition dominates, income support, education, and occupational health travel with people. Where measured place mechanisms dominate, water, sanitation, housing, transport, and clinic investment change outcomes for whoever lives there. Most real gaps need both, sequenced: upgrading settlements while protecting residents from displacement, so that place improvement does not simply replace the population and export the gap to a new periphery, a pattern documented in several Latin American and Asian cities.",
      "text": "Johannesburg shows historical planning, income sorting, and infrastructure backlogs combining to produce steep gradients in infectious and chronic disease across short distances. São Paulo shows favela and formal neighbourhoods with sharply different homicide, respiratory, and maternal outcomes, where upgrading programmes that brought water, paving, and clinics changed several mechanisms at once. Dhaka shows slum and non-slum child health gaps driven by water, sanitation, crowding, and care access, documented in Demographic and Health Survey based research. In each case composition and place mechanisms both need measuring before either is said to explain more, and a residual invites better measurement rather than rhetoric. Policy follows the decomposition. Where composition dominates, income support, education, and occupational health travel with people. Where measured place mechanisms dominate, water, sanitation, housing, transport, and clinic investment change outcomes for whoever lives there. Most real gaps need both, sequenced: upgrading settlements while protecting residents from displacement, so that place improvement does not simply replace the population and export the gap to a new periphery, a pattern documented in several Latin American and Asian cities.",
-     "takeaway": "Composition explains part; measured mechanisms explain more of each gap.",
+     "takeaway": "Composition and place mechanisms both need measuring before either is said to explain more of a gap.",
      "sourceRefs": [
       "who-gho",
       "gatrell-elliott-2015"
@@ -1420,8 +1423,8 @@
      "id": "subnational-burden-gaps",
      "title": "Subnational-inequality case locator: South Africa, Brazil, Bangladesh and India (within-country gaps discussed in prose; no burden shading drawn)",
      "kind": "locator",
-     "dataSource": "Natural Earth 1:110m base; IHME Global Burden of Disease and WHO GHO subnational estimates",
-     "license": "Natural Earth public domain (base geometry); locator only — no GBD or WHO modelled values reproduced in this figure",
+     "dataSource": "Natural Earth 110m base; IHME Global Burden of Disease and WHO GHO subnational estimates",
+     "license": "Natural Earth public domain (base geometry); locator only — no GBD or WHO modelled values reproduced in this figure; course-drawn schematic overlay (dashed claim/control lines, hatching and Crimea fill override) is original work for this course, not taken from a separate geometry dataset.",
      "attribution": "Base geometry: Natural Earth (public domain). Case selection after GBD 2019 Collaborators, The Lancet 396, 2020, 1204–1222, and World Health Organization Global Health Observatory indicator metadata. No GBD or WHO modelled values or artwork are reproduced in this locator.",
      "projection": "Equal Earth (equal-area), centred on 10°E",
      "normalization": "Locator only; subnational gaps require subnational units and are not encoded by country fill.",
@@ -1438,7 +1441,7 @@
       "who-gho",
       "natural-earth"
      ],
-     "boundaryNote": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill does not extend across it) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea and the four claimed oblasts take Ukraine's fill and highlight, never Russia's. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
+     "boundaryNote": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
      "altText": "Locator map highlighting South Africa, Brazil, Bangladesh and India. Within-country health gaps are discussed in prose and are not shaded by national polygon.",
      "chartNote": "A country choropleth would hide the subnational variation that is the subject; district or small-area data are needed to map the gaps themselves."
     },
@@ -1446,8 +1449,8 @@
      "id": "inequality-case-locators",
      "title": "Case countries for Johannesburg, São Paulo and Dhaka (country locator; city points not drawn)",
      "kind": "locator",
-     "dataSource": "Natural Earth 1:110m base geometries (public domain)",
-     "license": "Natural Earth public domain (base geometry); case selection from the cited sources; no indicator values are plotted",
+     "dataSource": "Natural Earth 110m base geometries (public domain)",
+     "license": "Natural Earth public domain (base geometry); case selection from the cited sources; no indicator values are plotted; course-drawn schematic overlay (dashed claim/control lines, hatching and Crimea fill override) is original work for this course, not taken from a separate geometry dataset.",
      "attribution": "Base geometry: Natural Earth (public domain). Data: Gatrell, A. C. and Elliott, S. J. Geographies of Health: An Introduction, 3rd ed., Wiley-Blackwell, 2015.",
      "projection": "Equal Earth (equal-area), centred on 10°E",
      "normalization": "Locator: symbols only, no areal shading of counts",
@@ -1462,8 +1465,8 @@
       "gatrell-elliott-2015",
       "natural-earth"
      ],
-     "boundaryNote": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill does not extend across it) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea and the four claimed oblasts take Ukraine's fill and highlight, never Russia's. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
-     "altText": "Worked-case cities: Johannesburg, São Paulo, Dhaka. Short-distance gradients follow sorting plus infrastructure backlogs. Highlighted: South Africa, Brazil, Bangladesh."
+     "boundaryNote": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
+     "altText": "Worked-case countries for Johannesburg, São Paulo and Dhaka:. Short-distance gradients follow sorting plus infrastructure backlogs. Highlighted: South Africa, Brazil, Bangladesh."
     }
    ],
    "cards": [
@@ -1542,14 +1545,14 @@
     {
      "question": "A retirement district's high crude death rate mainly reflects:",
      "options": [
-      "Higher pollution exposure there",
-      "Lower income among residents",
       "Older age structure of residents",
+      "Lower income among residents",
+      "Higher pollution exposure there",
       "Worse care for older people locally"
      ],
-     "answerIndex": 2,
+     "answerIndex": 0,
      "explanation": "Crude rates confound risk with age composition.",
-     "claimRef": "small-areas-big-gaps-measuring-variation-honestly",
+     "claimRef": "health-inequalities-place-composition:small-areas-big-gaps-measuring-variation-honestly",
      "sourceRefs": [
       "who-gho"
      ],
@@ -1558,14 +1561,14 @@
     {
      "question": "Neighbourhood gaps shrinking after income adjustment show:",
      "options": [
+      "Boundaries were drawn wrongly",
       "Composition explains part of gaps",
       "Place cannot matter at all",
-      "Boundaries were drawn wrongly",
       "Rates were age-standardised"
      ],
-     "answerIndex": 0,
+     "answerIndex": 1,
      "explanation": "Adjustment attributes part of the gap to resident characteristics.",
-     "claimRef": "composition-effects-who-lives-there",
+     "claimRef": "health-inequalities-place-composition:composition-effects-who-lives-there",
      "sourceRefs": [
       "diez-roux-2001"
      ],
@@ -1574,14 +1577,14 @@
     {
      "question": "A residual area effect after adjustment is best treated as:",
      "options": [
-      "Evidence that social capital is the mechanism",
+      "Evidence that pollution is the mechanism",
       "Evidence that clinic access is the mechanism",
       "An invitation to measure mechanisms",
-      "Evidence that pollution is the mechanism"
+      "Evidence that social capital is the mechanism"
      ],
      "answerIndex": 2,
      "explanation": "Residuals do not identify which mechanism operates.",
-     "claimRef": "composition-effects-who-lives-there",
+     "claimRef": "health-inequalities-place-composition:place-effects-what-context-adds",
      "sourceRefs": [
       "diez-roux-2001"
      ],
@@ -1590,30 +1593,30 @@
     {
      "question": "Inferring richer individuals have diabetes from district averages is:",
      "options": [
-      "Distance decay reasoning",
-      "Age standardisation error",
       "Hierarchical diffusion logic",
-      "The ecological fallacy"
+      "The ecological fallacy",
+      "Distance decay reasoning",
+      "Age standardisation error"
      ],
-     "answerIndex": 3,
+     "answerIndex": 1,
      "explanation": "Area averages do not describe which individuals are ill.",
-     "claimRef": "multilevel-thinking-and-the-ecological-fallacy",
+     "claimRef": "health-inequalities-place-composition:multilevel-thinking-and-the-ecological-fallacy",
      "sourceRefs": [
       "gatrell-elliott-2015"
      ],
      "mapRef": null
     },
     {
-     "question": "Dhaka slum child-health gaps are driven substantially by:",
+     "question": "Which mechanisms are hypothesised for Dhaka slum child-health gaps, to be tested rather than assumed?",
      "options": [
-      "Water, sanitation, crowding, access",
+      "Household vehicle ownership and road access",
       "Coastal distance, elevation and river flooding",
-      "Altitude and cold exposure",
-      "Household vehicle ownership"
+      "Altitude, cold exposure and heating costs",
+      "Water, sanitation, crowding and care access"
      ],
-     "answerIndex": 0,
-     "explanation": "Material infrastructure and care access are the mechanisms discussed in the background texts; no Dhaka neighbourhood decomposition is estimated in the sources cited here, so no share of the gap is attributed.",
-     "claimRef": "worked-cases-johannesburg-s-o-paulo-dhaka",
+     "answerIndex": 3,
+     "explanation": "Material infrastructure and care access are the mechanisms to test; no share of the gap is attributed to any single mechanism without a decomposition.",
+     "claimRef": "health-inequalities-place-composition:worked-cases-johannesburg-sao-paulo-dhaka",
      "mapRef": null,
      "sourceRefs": [
       "gatrell-elliott-2015",
@@ -1630,7 +1633,7 @@
      ],
      "answerIndex": 0,
      "explanation": "Historical sorting plus infrastructure backlogs produce present gaps.",
-     "claimRef": "worked-cases-johannesburg-s-o-paulo-dhaka",
+     "claimRef": "health-inequalities-place-composition:worked-cases-johannesburg-sao-paulo-dhaka",
      "sourceRefs": [
       "gatrell-elliott-2015"
      ],
@@ -1639,14 +1642,14 @@
     {
      "question": "Village mortality rates swinging year to year usually indicate:",
      "options": [
+      "Small numbers and instability",
       "Boundary changes each year",
-      "Rapidly changing true underlying risk",
       "Migration of whole villages",
-      "Small numbers and instability"
+      "Rapidly changing true underlying risk"
      ],
-     "answerIndex": 3,
+     "answerIndex": 0,
      "explanation": "Few events make small-area rates statistically unstable.",
-     "claimRef": "small-areas-big-gaps-measuring-variation-honestly",
+     "claimRef": "health-inequalities-place-composition:small-areas-big-gaps-measuring-variation-honestly",
      "sourceRefs": [
       "gbd-2019"
      ],
@@ -1655,14 +1658,14 @@
     {
      "question": "Controlling for clinic access then declaring place irrelevant is:",
      "options": [
-      "Age standardisation done well",
       "Ecological inference done well",
-      "Sound multilevel practice",
-      "Over-adjustment of a pathway"
+      "Age standardisation done well",
+      "Over-adjustment of a pathway",
+      "Sound multilevel practice"
      ],
-     "answerIndex": 3,
+     "answerIndex": 2,
      "explanation": "Clinic access is one route by which place acts.",
-     "claimRef": "common-errors",
+     "claimRef": "health-inequalities-place-composition:common-errors",
      "sourceRefs": [
       "diez-roux-2001"
      ],
@@ -1706,7 +1709,7 @@
     {
      "id": "gatrell-elliott-2015",
      "citation": "Gatrell, A. C. and Elliott, S. J. Geographies of Health: An Introduction, 3rd ed., Wiley-Blackwell, 2015.",
-     "locator": "Background treatment of health inequalities, composition and place effects; no chapter or page pinpoint is claimed for this background record, and dated figures rest on the data sources named with each figure.",
+     "locator": "General treatment of health inequalities, composition and place effects; cited for general concepts and methods, while dated figures and named cases rest on the data sources named with each figure.",
      "vintage": "2015"
     },
     {
@@ -1735,9 +1738,9 @@
     },
     {
      "id": "natural-earth",
-     "citation": "Natural Earth, 1:110m Admin-0 countries and cultural/physical vectors, version 5.1.2 (public domain).",
+     "citation": "Natural Earth, 110m Admin 0 Countries (ne_110m_admin_0_countries), public domain; dataset version not recorded in the source record.",
      "locator": "Admin-0 country polygons and point-marker locations used as basemap geometry; display names and contested-status treatment follow the boundary note.",
-     "vintage": "Version 5.1.2"
+     "vintage": "Version not recorded"
     }
    ],
    "commonErrors": [
@@ -1804,7 +1807,7 @@
       {
        "heading": "Worked cases: Johannesburg, São Paulo, Dhaka",
        "bullets": [
-        "Composition explains part; measured mechanisms explain more of each gap."
+        "Composition and place mechanisms both need measuring before either is said to explain more of a gap."
        ],
        "mapRef": null,
        "sourceRefs": [
@@ -1864,7 +1867,7 @@
       {
        "heading": "Worked cases: Johannesburg, São Paulo, Dhaka",
        "bullets": [
-        "Composition explains part; measured mechanisms explain more of each gap."
+        "Composition and place mechanisms both need measuring before either is said to explain more of a gap."
        ],
        "mapRef": null,
        "sourceRefs": [
@@ -1892,7 +1895,7 @@
     "South Asia",
     "East Africa"
    ],
-   "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill does not extend across it) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea and the four claimed oblasts take Ukraine's fill and highlight, never Russia's. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position."
+   "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position."
   },
   {
    "id": "access-to-care-distance-decay",
@@ -2034,8 +2037,8 @@
      "id": "travel-time-to-care",
      "title": "Travel-time-to-care case locator: Malawi, Zambia, Nigeria, Ethiopia, India, Nepal and Bangladesh (modelled surface not drawn)",
      "kind": "locator",
-     "dataSource": "Natural Earth 1:110m base; case selection after Weiss et al. (2020) on modelled travel time. No modelled surface is reproduced.",
-     "license": "Natural Earth public domain (base geometry); case selection from the cited sources; no indicator values are plotted",
+     "dataSource": "Natural Earth 110m base; case selection after Weiss et al. (2020) on modelled travel time. No modelled surface is reproduced.",
+     "license": "Natural Earth public domain (base geometry); case selection from the cited sources; no indicator values are plotted; course-drawn schematic overlay (dashed claim/control lines, hatching and Crimea fill override) is original work for this course, not taken from a separate geometry dataset.",
      "attribution": "Base geometry: Natural Earth (public domain). Data: Weiss, D. J. et al. Global maps of travel time to healthcare facilities. Nature Medicine 26, 2020, 1835-1838.",
      "projection": "Equal Earth (equal-area), centred on 10°E",
      "normalization": "Locator only. Thresholds such as 30, 60 and 120 minutes are discussed in prose and are not mapped classes in this figure.",
@@ -2054,7 +2057,7 @@
       "weiss-2020",
       "natural-earth"
      ],
-     "boundaryNote": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill does not extend across it) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea and the four claimed oblasts take Ukraine's fill and highlight, never Russia's. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
+     "boundaryNote": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
      "altText": "Locator map highlighting Malawi, Zambia, Nigeria, Ethiopia, India, Nepal and Bangladesh. No modelled travel-time surface or threshold shading is drawn.",
      "chartNote": "Travel-time surfaces depend on roads, terrain, transport mode, season and facility readiness; this locator does not reproduce such a surface."
     },
@@ -2063,7 +2066,7 @@
      "title": "Distance decay of utilisation (model curve)",
      "kind": "diagram",
      "dataSource": "Model diagram; schematic values illustrating decay shape",
-     "license": "Original diagram of illustrative teaching values; method after Gatrell and Elliott (2015).",
+     "license": "Original diagram of illustrative teaching values; method after Gatrell and Elliott (2015); factual values are cited to their sources with attribution, and the illustration itself is original to this course (no source illustration is reproduced).",
      "attribution": "Original illustrative model curve showing distance-decay shape after Gatrell and Elliott (2015); index values are not measured utilisation in Malawi, India or anywhere else.",
      "projection": "Schematic diagram — no geographic projection",
      "normalization": "Schematic model index for teaching decay shape; not empirical utilisation data",
@@ -2187,7 +2190,7 @@
      ],
      "answerIndex": 1,
      "explanation": "Fees and transport costs block use despite physical presence.",
-     "claimRef": "five-dimensions-of-access",
+     "claimRef": "access-to-care-distance-decay:five-dimensions-of-access",
      "sourceRefs": [
       "penchansky-1981"
      ],
@@ -2196,14 +2199,14 @@
     {
      "question": "Utilisation falling as travel time rises is called:",
      "options": [
-      "Hierarchical diffusion",
       "Age standardisation",
       "Distance decay",
+      "Hierarchical diffusion",
       "The ecological fallacy"
      ],
-     "answerIndex": 2,
+     "answerIndex": 1,
      "explanation": "Distance decay describes declining use with distance.",
-     "claimRef": "distance-decay-and-travel-time-not-straight-lines",
+     "claimRef": "access-to-care-distance-decay:distance-decay-and-travel-time-not-straight-lines",
      "sourceRefs": [
       "gatrell-elliott-2015"
      ],
@@ -2212,14 +2215,14 @@
     {
      "question": "Travel-time surfaces beat straight-line buffers where:",
      "options": [
-      "Roads are dense and paved",
+      "Populations are very small",
       "Facilities are all urban",
-      "Rivers and seasons block routes",
-      "Populations are very small"
+      "Roads are dense and paved",
+      "Rivers and seasons block routes"
      ],
-     "answerIndex": 2,
+     "answerIndex": 3,
      "explanation": "Terrain, flooding, and road quality govern real journeys.",
-     "claimRef": "distance-decay-and-travel-time-not-straight-lines",
+     "claimRef": "access-to-care-distance-decay:distance-decay-and-travel-time-not-straight-lines",
      "sourceRefs": [
       "weiss-2020"
      ],
@@ -2228,14 +2231,14 @@
     {
      "question": "The two-step floating catchment method improves on district ratios by:",
      "options": [
-      "Counting buildings only",
       "Using travel-time catchments",
-      "Removing population denominators",
-      "Ignoring cross-boundary travel"
+      "Ignoring cross-boundary travel",
+      "Counting buildings only",
+      "Removing population denominators"
      ],
-     "answerIndex": 1,
+     "answerIndex": 0,
      "explanation": "Catchments around facilities and populations replace administrative ratios.",
-     "claimRef": "measuring-spatial-access-ratios-and-floating-catchments",
+     "claimRef": "access-to-care-distance-decay:measuring-spatial-access-ratios-and-floating-catchments",
      "sourceRefs": [
       "luo-wang-2003"
      ],
@@ -2244,14 +2247,14 @@
     {
      "question": "Equity-constrained facility siting typically:",
      "options": [
+      "Ignores remote populations",
       "Caps maximum travel time",
       "Minimises total travel time",
-      "Concentrates services in towns",
-      "Ignores remote populations"
+      "Concentrates services in towns"
      ],
-     "answerIndex": 0,
+     "answerIndex": 1,
      "explanation": "Equity constraints protect the worst-served tail.",
-     "claimRef": "facility-location-efficiency-equity-and-staffing-reality",
+     "claimRef": "access-to-care-distance-decay:facility-location-efficiency-equity-and-staffing-reality",
      "sourceRefs": [
       "gatrell-elliott-2015"
      ],
@@ -2260,14 +2263,14 @@
     {
      "question": "Rwanda and Ethiopia access gains illustrate:",
      "options": [
-      "Replacing workers with buildings",
       "Charging higher user fees",
-      "Building only urban hospitals",
-      "Bringing basic care to villages"
+      "Replacing workers with buildings",
+      "Bringing basic care to villages",
+      "Building only urban hospitals"
      ],
-     "answerIndex": 3,
+     "answerIndex": 2,
      "explanation": "Community-based workers extend the effective network.",
-     "claimRef": "facility-location-efficiency-equity-and-staffing-reality",
+     "claimRef": "access-to-care-distance-decay:facility-location-efficiency-equity-and-staffing-reality",
      "sourceRefs": [
       "who-uhc-2023"
      ],
@@ -2276,14 +2279,14 @@
     {
      "question": "Northern Nigeria shows road building alone may not equalise access because:",
      "options": [
-      "Travel is already free",
-      "Insecurity and gender norms bind",
       "Distances there are zero",
-      "Facilities are overstaffed relative to local demand there"
+      "Travel is already free",
+      "Facilities are overstaffed relative to local demand there",
+      "Insecurity and gender norms bind"
      ],
-     "answerIndex": 1,
+     "answerIndex": 3,
      "explanation": "Other access dimensions can bind harder than distance.",
-     "claimRef": "worked-cases-malawi-bihar-northern-nigeria",
+     "claimRef": "access-to-care-distance-decay:worked-cases-malawi-bihar-northern-nigeria",
      "sourceRefs": [
       "penchansky-1981"
      ],
@@ -2293,13 +2296,13 @@
      "question": "For emergency obstetric access, the key statistic is:",
      "options": [
       "Longest journeys and thresholds",
-      "Total facilities per district",
       "Median facility size",
+      "Total facilities per district",
       "Mean travel time to facilities"
      ],
      "answerIndex": 0,
      "explanation": "Emergencies depend on the worst-served tail.",
-     "claimRef": "common-errors",
+     "claimRef": "access-to-care-distance-decay:common-errors",
      "sourceRefs": [
       "weiss-2020"
      ],
@@ -2344,7 +2347,7 @@
     {
      "id": "gatrell-elliott-2015",
      "citation": "Gatrell, A. C. and Elliott, S. J. Geographies of Health: An Introduction, 3rd ed., Wiley-Blackwell, 2015.",
-     "locator": "Background treatment of access to care, distance decay and facility location; no chapter or page pinpoint is claimed for this background record, and dated figures rest on the data sources named with each figure.",
+     "locator": "General treatment of access to care, distance decay and facility location; cited for general concepts and methods, while dated figures and named cases rest on the data sources named with each figure.",
      "vintage": "2015"
     },
     {
@@ -2373,9 +2376,9 @@
     },
     {
      "id": "natural-earth",
-     "citation": "Natural Earth, 1:110m Admin-0 countries and cultural/physical vectors, version 5.1.2 (public domain).",
+     "citation": "Natural Earth, 110m Admin 0 Countries (ne_110m_admin_0_countries), public domain; dataset version not recorded in the source record.",
      "locator": "Admin-0 country polygons and point-marker locations used as basemap geometry; display names and contested-status treatment follow the boundary note.",
-     "vintage": "Version 5.1.2"
+     "vintage": "Version not recorded"
     },
     {
      "id": "teaching-values",
@@ -2536,7 +2539,7 @@
     "East Africa",
     "West Africa"
    ],
-   "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill does not extend across it) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea and the four claimed oblasts take Ukraine's fill and highlight, never Russia's. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position."
+   "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position."
   },
   {
    "id": "global-health-programme-geography",
@@ -2596,8 +2599,8 @@
     },
     {
      "heading": "Worked cases: polio endgame, measles, malaria stratification",
-     "body": "Polio in Afghanistan and Pakistan shows access negotiated around conflict and mistrust, with house-to-house campaigns repeatedly missing the same settlements. Measles outbreaks in under-vaccinated districts of the Philippines, Madagascar, and parts of Europe show elimination reversing when coverage slips below herd-immunity thresholds in clustered communities. Malaria programmes stratify spraying, nets and chemoprevention by subnational transmission rather than uniform national policy; named-country stratification plans need malaria programme sources, which are not cited here. In each case the operative map is subnational and current; national averages mislead programme managers as surely as they mislead students. The cases converge on a management lesson: stratify, verify locally, and plan for the tail. Stratification directs intensity by burden, local verification corrects maps with settlement knowledge, and tail planning budgets for the last, hardest-to-reach populations from the start rather than discovering them at the end. Programmes that report only national coverage cannot do any of the three, which is why WHO and UNICEF increasingly publish subnational estimates with uncertainty.",
-     "text": "Polio in Afghanistan and Pakistan shows access negotiated around conflict and mistrust, with house-to-house campaigns repeatedly missing the same settlements. Measles outbreaks in under-vaccinated districts of the Philippines, Madagascar, and parts of Europe show elimination reversing when coverage slips below herd-immunity thresholds in clustered communities. Malaria programmes stratify spraying, nets and chemoprevention by subnational transmission rather than uniform national policy; named-country stratification plans need malaria programme sources, which are not cited here. In each case the operative map is subnational and current; national averages mislead programme managers as surely as they mislead students. The cases converge on a management lesson: stratify, verify locally, and plan for the tail. Stratification directs intensity by burden, local verification corrects maps with settlement knowledge, and tail planning budgets for the last, hardest-to-reach populations from the start rather than discovering them at the end. Programmes that report only national coverage cannot do any of the three, which is why WHO and UNICEF increasingly publish subnational estimates with uncertainty.",
+     "body": "Polio in Afghanistan and Pakistan shows access negotiated around conflict and mistrust, with house-to-house campaigns repeatedly missing the same settlements. Measles outbreaks in under-vaccinated districts of the Philippines, Madagascar, and parts of Europe show clustered susceptibility when coverage slips below herd-immunity thresholds; an outbreak alone does not show that elimination status was previously achieved and then lost, which requires a prior verification decision and evidence of re-established sustained endemic transmission. Malaria programmes stratify spraying, nets and chemoprevention by subnational transmission rather than uniform national policy; stratification is set country by country from subnational transmission data. In each case the operative map is subnational and current; national averages mislead programme managers as surely as they mislead students. The cases converge on a management lesson: stratify, verify locally, and plan for the tail. Stratification directs intensity by burden, local verification corrects maps with settlement knowledge, and tail planning budgets for the last, hardest-to-reach populations from the start rather than discovering them at the end. Programmes that report only national coverage cannot do any of the three, which is why WHO and UNICEF increasingly publish subnational estimates with uncertainty.",
+     "text": "Polio in Afghanistan and Pakistan shows access negotiated around conflict and mistrust, with house-to-house campaigns repeatedly missing the same settlements. Measles outbreaks in under-vaccinated districts of the Philippines, Madagascar, and parts of Europe show clustered susceptibility when coverage slips below herd-immunity thresholds; an outbreak alone does not show that elimination status was previously achieved and then lost, which requires a prior verification decision and evidence of re-established sustained endemic transmission. Malaria programmes stratify spraying, nets and chemoprevention by subnational transmission rather than uniform national policy; stratification is set country by country from subnational transmission data. In each case the operative map is subnational and current; national averages mislead programme managers as surely as they mislead students. The cases converge on a management lesson: stratify, verify locally, and plan for the tail. Stratification directs intensity by burden, local verification corrects maps with settlement knowledge, and tail planning budgets for the last, hardest-to-reach populations from the start rather than discovering them at the end. Programmes that report only national coverage cannot do any of the three, which is why WHO and UNICEF increasingly publish subnational estimates with uncertainty.",
      "takeaway": "The operative programme map is subnational and current.",
      "sourceRefs": [
       "gpei-2024",
@@ -2678,8 +2681,8 @@
      "id": "zero-dose-concentration",
      "title": "Zero-dose share of surviving infants by country, 2023 (100 minus DTP1 coverage; highlighted countries shaded)",
      "kind": "choropleth",
-     "dataSource": "Natural Earth 1:110m base joined on ISO3 to WHO/UNICEF Estimates of National Immunization Coverage (WUENIC) DTP1 coverage among surviving infants, reference year 2023, fetched from the WHO Global Health Observatory OData API (indicator VACCINECOVERAGE_DTP1) on 2026-12-31; the API records are dated 2026-07-14, so 2023 values are as revised in that later WUENIC round, not the 2023 estimates first released in 2024. Zero-dose share is calculated here as 100 minus DTP1 coverage.",
-     "license": "Natural Earth public domain (base geometry); WHO/UNICEF WUENIC country estimates via the WHO Global Health Observatory, CC BY 4.0, cited with attribution; original chart of cited values",
+     "dataSource": "Natural Earth 110m base joined on ISO3 to WHO/UNICEF Estimates of National Immunization Coverage (WUENIC) DTP1 coverage among surviving infants, reference year 2023, fetched from the WHO Global Health Observatory OData API (indicator VACCINECOVERAGE_DTP1) on 2026-12-31; the API records are dated 2026-07-14, so 2023 values are as revised in that later WUENIC round, not the 2023 estimates first released in 2024. Zero-dose share is calculated here as 100 minus DTP1 coverage.",
+     "license": "Natural Earth public domain (base geometry); WHO/UNICEF WUENIC country estimates via the WHO Global Health Observatory, CC BY 4.0, cited with attribution; original chart of cited values; course-drawn schematic overlay (dashed claim/control lines, hatching and Crimea fill override) is original work for this course, not taken from a separate geometry dataset.",
      "attribution": "Base geometry: Natural Earth (public domain). Data: World Health Organization and UNICEF, WHO/UNICEF Estimates of National Immunization Coverage (WUENIC), DTP1 coverage 2023 via WHO Global Health Observatory, CC BY 4.0; zero-dose share derived as 100 minus DTP1.",
      "projection": "Equal Earth (equal-area), centred on 10°E",
      "normalization": "Zero-dose share = 100 minus DTP1 coverage (percent of surviving infants without a first DTP-containing dose in the first year of life), 2023; a rate, never a count fill. Absolute numbers concentrate in large birth cohorts and would need proportional symbols, which are not plotted here.",
@@ -2689,7 +2692,7 @@
       "Nigeria",
       "India",
       "Ethiopia",
-      "Democratic Republic of the Congo",
+      "Dem. Rep. Congo",
       "Pakistan",
       "Indonesia",
       "Philippines",
@@ -2700,7 +2703,7 @@
       "natural-earth",
       "who-unicef-wuenic-2026"
      ],
-     "boundaryNote": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill does not extend across it) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea and the four claimed oblasts take Ukraine's fill and highlight, never Russia's. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
+     "boundaryNote": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
      "altText": "Choropleth shading eight highlighted countries by zero-dose share of surviving infants in 2023, calculated as 100 minus WHO/UNICEF WUENIC DTP1 coverage: Nigeria 29 percent, Madagascar 26 percent, Ethiopia 21 percent, Democratic Republic of the Congo 20 percent, Indonesia 15 percent, Philippines 9 percent, India 7 percent, Pakistan 6 percent. Darker means a larger share. DTP1 absence is the operational proxy; affected children may have received other vaccines.",
      "chartData": [
       {
@@ -2752,14 +2755,17 @@
        "sourceRef": "who-unicef-wuenic-2026"
       }
      ],
-     "chartNote": "Values are 2023 DTP1-derived zero-dose estimates as revised in the WHO/UNICEF WUENIC 2026 round; quote the revision with the year because coverage series are revised."
+     "chartNote": "Values are 2023 DTP1-derived zero-dose estimates as revised in the WHO/UNICEF WUENIC 2026 round; quote the revision with the year because coverage series are revised.",
+     "displayNames": {
+      "Dem. Rep. Congo": "Democratic Republic of the Congo"
+     }
     },
     {
      "id": "polio-endgame-locators",
      "title": "Polio endgame geographies: remaining transmission and outbreak response (case locator; no thematic shading drawn)",
      "kind": "locator",
-     "dataSource": "Natural Earth 1:110m base; Global Polio Eradication Initiative reporting",
-     "license": "Natural Earth public domain (base geometry); case selection from the cited sources; no indicator values are plotted",
+     "dataSource": "Natural Earth 110m base; Global Polio Eradication Initiative reporting",
+     "license": "Natural Earth public domain (base geometry); case selection from the cited sources; no indicator values are plotted; course-drawn schematic overlay (dashed claim/control lines, hatching and Crimea fill override) is original work for this course, not taken from a separate geometry dataset.",
      "attribution": "Base geometry: Natural Earth (public domain). Data: Global Polio Eradication Initiative, programme reporting and country updates.",
      "projection": "Equal Earth (equal-area), centred on 10°E",
      "normalization": "Locator: symbols only, no areal shading of counts",
@@ -2774,7 +2780,7 @@
       "gpei-2024",
       "natural-earth"
      ],
-     "boundaryNote": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill does not extend across it) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea and the four claimed oblasts take Ukraine's fill and highlight, never Russia's. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
+     "boundaryNote": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
      "altText": "Polio endgame geographies: remaining transmission and outbreak response. Highlighted: Afghanistan, Pakistan, Nigeria. No thematic shading is drawn."
     }
    ],
@@ -2855,13 +2861,13 @@
      "question": "Permanent reduction of worldwide incidence to zero, after which routine control measures are no longer needed although surveillance may continue, defines:",
      "options": [
       "Suppression of a disease",
-      "Control of a disease",
+      "Elimination of a disease",
       "Eradication of a disease",
-      "Elimination of a disease"
+      "Control of a disease"
      ],
      "answerIndex": 2,
      "explanation": "Eradication is permanent global zero; containment, stockpiles and surveillance may still be required afterwards, as with smallpox.",
-     "claimRef": "eradication-elimination-control-goals-with-geographies",
+     "claimRef": "global-health-programme-geography:eradication-elimination-control-goals-with-geographies",
      "sourceRefs": [
       "dowdle-1998"
      ],
@@ -2870,14 +2876,14 @@
     {
      "question": "Smallpox eradication succeeded after shifting emphasis to:",
      "options": [
-      "Surveillance and containment",
       "Mass vaccination everywhere",
       "Border closure enforcement",
+      "Surveillance and containment",
       "Hospital treatment expansion"
      ],
-     "answerIndex": 0,
+     "answerIndex": 2,
      "explanation": "Finding cases and ring-vaccinating contacts interrupted transmission.",
-     "claimRef": "smallpox-and-polio-surveillance-containment-endgame-problems",
+     "claimRef": "global-health-programme-geography:smallpox-and-polio-surveillance-containment-endgame-problems",
      "sourceRefs": [
       "fenner-1988"
      ],
@@ -2886,14 +2892,14 @@
     {
      "question": "WHO/UNICEF operationally estimate zero-dose children as surviving infants who:",
      "options": [
-      "Missed a later booster dose",
       "Live in high-coverage districts",
-      "Received no DTP1 dose in infancy",
-      "Were vaccinated only in campaigns"
+      "Were vaccinated only in campaigns",
+      "Missed a later booster dose",
+      "Received no DTP1 dose in infancy"
      ],
-     "answerIndex": 2,
+     "answerIndex": 3,
      "explanation": "DTP1 absence in the first year of life is the operational proxy for never being reached by routine immunisation; such children may have received other vaccines.",
-     "claimRef": "routine-immunisation-the-cold-chain-and-the-last-mile",
+     "claimRef": "global-health-programme-geography:routine-immunisation-the-cold-chain-and-the-last-mile",
      "sourceRefs": [
       "who-immunization-2024",
       "who-unicef-wuenic-2026"
@@ -2904,13 +2910,13 @@
      "question": "Vaccine-derived poliovirus outbreaks occur mainly where:",
      "options": [
       "Wild virus is endemic",
-      "Routine coverage is low",
       "Cold chains are longest",
+      "Routine coverage is low",
       "Sewage surveillance is strong"
      ],
-     "answerIndex": 1,
+     "answerIndex": 2,
      "explanation": "Under-immunised populations allow vaccine virus to circulate and revert.",
-     "claimRef": "smallpox-and-polio-surveillance-containment-endgame-problems",
+     "claimRef": "global-health-programme-geography:smallpox-and-polio-surveillance-containment-endgame-problems",
      "sourceRefs": [
       "gpei-2024"
      ],
@@ -2920,13 +2926,13 @@
      "question": "Malaria stratification means interventions are:",
      "options": [
       "Varied by transmission intensity",
-      "Identical in every district",
       "Stopped in high-burden areas",
-      "Limited to capital cities"
+      "Limited to capital cities",
+      "Identical in every district"
      ],
      "answerIndex": 0,
      "explanation": "Subnational burden guides which interventions go where.",
-     "claimRef": "worked-cases-polio-endgame-measles-malaria-stratification",
+     "claimRef": "global-health-programme-geography:worked-cases-polio-endgame-measles-malaria-stratification",
      "sourceRefs": [
       "who-gho"
      ],
@@ -2942,7 +2948,7 @@
      ],
      "answerIndex": 1,
      "explanation": "Failure concentrates subnationally behind acceptable averages.",
-     "claimRef": "worked-cases-polio-endgame-measles-malaria-stratification",
+     "claimRef": "global-health-programme-geography:worked-cases-polio-endgame-measles-malaria-stratification",
      "sourceRefs": [
       "who-immunization-2024"
      ],
@@ -2951,30 +2957,30 @@
     {
      "question": "A vertical campaign meets its targets while routine clinic attendance falls during campaign weeks, with no staffing records available. The warranted conclusion is:",
      "options": [
-      "Staff diversion from routine clinics is established by the campaign timing",
       "A possible diversion mechanism needs staffing and attendance records",
-      "Routine coverage rose during the campaign because staff were redeployed",
-      "Surveillance can be reduced after the campaign because transmission has ended"
+      "Staff diversion from routine clinics is established by the campaign timing",
+      "Surveillance can be reduced after the campaign because transmission has ended",
+      "Routine coverage rose during the campaign because staff were redeployed"
      ],
-     "answerIndex": 1,
+     "answerIndex": 0,
      "explanation": "Falling attendance is consistent with staff or cold-chain diversion and with other causes, such as changed care-seeking during campaign weeks; staffing records are needed to identify the mechanism.",
-     "claimRef": "routine-immunisation-the-cold-chain-and-the-last-mile",
+     "claimRef": "global-health-programme-geography:routine-immunisation-the-cold-chain-and-the-last-mile",
      "sourceRefs": [
       "gatrell-elliott-2015"
      ],
      "mapRef": null
     },
     {
-     "question": "Measles outbreaks after elimination typically follow:",
+     "question": "Measles outbreaks in clustered under-vaccinated communities typically follow:",
      "options": [
       "Coverage slipping in clustered communities",
-      "Cold chain temperatures rising",
       "Campaigns reaching zero-dose children",
-      "Virus evolving new reservoirs"
+      "Cold-chain temperatures rising in storage",
+      "The virus evolving new animal reservoirs"
      ],
      "answerIndex": 0,
-     "explanation": "Clustered susceptibility below threshold allows outbreaks.",
-     "claimRef": "worked-cases-polio-endgame-measles-malaria-stratification",
+     "explanation": "Clustered susceptibility below threshold allows outbreaks; an outbreak alone does not establish loss of elimination status.",
+     "claimRef": "global-health-programme-geography:worked-cases-polio-endgame-measles-malaria-stratification",
      "sourceRefs": [
       "who-immunization-2024"
      ],
@@ -3018,7 +3024,7 @@
     {
      "id": "gatrell-elliott-2015",
      "citation": "Gatrell, A. C. and Elliott, S. J. Geographies of Health: An Introduction, 3rd ed., Wiley-Blackwell, 2015.",
-     "locator": "Background treatment of eradication, elimination, immunisation and programme geography; no chapter or page pinpoint is claimed for this background record, and dated figures rest on the data sources named with each figure.",
+     "locator": "General treatment of eradication, elimination, immunisation and programme geography; cited for general concepts and methods, while dated figures and named cases rest on the data sources named with each figure.",
      "vintage": "2015"
     },
     {
@@ -3053,9 +3059,9 @@
     },
     {
      "id": "natural-earth",
-     "citation": "Natural Earth, 1:110m Admin-0 countries and cultural/physical vectors, version 5.1.2 (public domain).",
+     "citation": "Natural Earth, 110m Admin 0 Countries (ne_110m_admin_0_countries), public domain; dataset version not recorded in the source record.",
      "locator": "Admin-0 country polygons and point-marker locations used as basemap geometry; display names and contested-status treatment follow the boundary note.",
-     "vintage": "Version 5.1.2"
+     "vintage": "Version not recorded"
     },
     {
      "id": "who-unicef-wuenic-2026",
@@ -3216,7 +3222,7 @@
     "Southeast Asia",
     "Southern Africa"
    ],
-   "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill does not extend across it) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea and the four claimed oblasts take Ukraine's fill and highlight, never Russia's. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position."
+   "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position."
   },
   {
    "id": "mobility-ageing-care-geographies",
@@ -3236,8 +3242,8 @@
    "study": [
     {
      "heading": "Ageing geographies: where older populations grow fastest",
-     "body": "Population ageing is global but uneven. Japan aged early and at high income; South Korea, China, Thailand and parts of Latin America are now ageing rapidly through compressed transitions, in several cases at lower income levels than Europe or Japan had when they reached similar older shares, compressing the time to build pension, health, and long-term care systems. Speed claims need a stated measure and period: a high older share today is not the same as the fastest current increase. UN population estimates show older shares rising everywhere, while many sub-Saharan African populations remain young, so care challenges differ: eldercare systems in Bangkok or Santiago, child and maternal care alongside emerging chronic disease in Lagos or Nairobi. Within countries, rural areas often age faster as younger people leave, leaving older residents with thinner services and longer journeys, the access problem of the previous units in age-specific form. Ageing also feminises: women live longer than men in most populations, so the oldest old are disproportionately women, often widowed, with lower pensions and higher disability rates. Care systems designed around a male breadwinner and a female family carer fail this population twice over. In East Asia, shrinking family size means fewer adult children per older parent, while migration removes those who exist. Formal long-term care insurance, as in Japan and South Korea, is one response; community-based models in Thailand and China are others, with different fiscal and workforce geographies.",
-     "text": "Population ageing is global but uneven. Japan aged early and at high income; South Korea, China, Thailand and parts of Latin America are now ageing rapidly through compressed transitions, in several cases at lower income levels than Europe or Japan had when they reached similar older shares, compressing the time to build pension, health, and long-term care systems. Speed claims need a stated measure and period: a high older share today is not the same as the fastest current increase. UN population estimates show older shares rising everywhere, while many sub-Saharan African populations remain young, so care challenges differ: eldercare systems in Bangkok or Santiago, child and maternal care alongside emerging chronic disease in Lagos or Nairobi. Within countries, rural areas often age faster as younger people leave, leaving older residents with thinner services and longer journeys, the access problem of the previous units in age-specific form. Ageing also feminises: women live longer than men in most populations, so the oldest old are disproportionately women, often widowed, with lower pensions and higher disability rates. Care systems designed around a male breadwinner and a female family carer fail this population twice over. In East Asia, shrinking family size means fewer adult children per older parent, while migration removes those who exist. Formal long-term care insurance, as in Japan and South Korea, is one response; community-based models in Thailand and China are others, with different fiscal and workforce geographies.",
+     "body": "Population ageing is global but uneven. Japan aged early and at high income; South Korea, China, Thailand and parts of Latin America are now ageing rapidly through compressed transitions, in several cases at lower income levels than Europe or Japan had when they reached similar older shares, compressing the time to build pension, health, and long-term care systems. Speed claims need a stated measure and period: a high older share today is not the same as the fastest current increase. UN population estimates for 2024 show older shares already high in some regions and still low in others; a speed claim needs two dated observations for the same place, while many sub-Saharan African populations remain young, so care challenges differ: eldercare systems in Bangkok or Santiago, child and maternal care alongside emerging chronic disease in Lagos or Nairobi. Within countries, rural areas often age faster as younger people leave, leaving older residents with thinner services and longer journeys, the access problem of the previous units in age-specific form. Ageing also feminises: women live longer than men in most populations, so the oldest old are disproportionately women, often widowed, with lower pensions and higher disability rates. Care systems designed around a male breadwinner and a female family carer fail this population twice over. In East Asia, shrinking family size means fewer adult children per older parent, while migration removes those who exist. Formal long-term care insurance, as in Japan and South Korea, is one response; community-based models in Thailand and China are others, with different fiscal and workforce geographies.",
+     "text": "Population ageing is global but uneven. Japan aged early and at high income; South Korea, China, Thailand and parts of Latin America are now ageing rapidly through compressed transitions, in several cases at lower income levels than Europe or Japan had when they reached similar older shares, compressing the time to build pension, health, and long-term care systems. Speed claims need a stated measure and period: a high older share today is not the same as the fastest current increase. UN population estimates for 2024 show older shares already high in some regions and still low in others; a speed claim needs two dated observations for the same place, while many sub-Saharan African populations remain young, so care challenges differ: eldercare systems in Bangkok or Santiago, child and maternal care alongside emerging chronic disease in Lagos or Nairobi. Within countries, rural areas often age faster as younger people leave, leaving older residents with thinner services and longer journeys, the access problem of the previous units in age-specific form. Ageing also feminises: women live longer than men in most populations, so the oldest old are disproportionately women, often widowed, with lower pensions and higher disability rates. Care systems designed around a male breadwinner and a female family carer fail this population twice over. In East Asia, shrinking family size means fewer adult children per older parent, while migration removes those who exist. Formal long-term care insurance, as in Japan and South Korea, is one response; community-based models in Thailand and China are others, with different fiscal and workforce geographies.",
      "takeaway": "Rapid ageing at lower incomes compresses system-building time.",
      "sourceRefs": [
       "un-wpp-2024",
@@ -3360,8 +3366,8 @@
      "id": "ageing-shares-regions",
      "title": "Population aged 65 and over as share of total population by country, 2024 (highlighted countries shaded)",
      "kind": "choropleth",
-     "dataSource": "Natural Earth 1:110m base joined on ISO3 to World Bank World Development Indicators series SP.POP.65UP.TO.ZS (population ages 65 and above, % of total population; underlying UN DESA World Population Prospects), reference year 2024, WDI vintage last updated 2026-12-16, fetched from the World Bank API 2026-12-31. Only the eight highlighted countries are shaded.",
-     "license": "Natural Earth public domain (base geometry); data values: World Bank, World Development Indicators, CC BY 4.0 (The World Bank: World Development Indicators: data source as named in attribution); original rendering",
+     "dataSource": "Natural Earth 110m base joined on ISO3 to World Bank World Development Indicators series SP.POP.65UP.TO.ZS (population ages 65 and above, % of total population; underlying UN DESA World Population Prospects), reference year 2024, WDI vintage last updated 2026-12-16, fetched from the World Bank API 2026-12-31. Only the eight highlighted countries are shaded.",
+     "license": "Natural Earth public domain (base geometry); data values: World Bank, World Development Indicators, CC BY 4.0 (The World Bank: World Development Indicators: data source as named in attribution); original rendering; course-drawn schematic overlay (dashed claim/control lines, hatching and Crimea fill override) is original work for this course, not taken from a separate geometry dataset.",
      "attribution": "Base geometry: Natural Earth (public domain). Data: The World Bank: World Development Indicators: United Nations Population Division, World Population Prospects (series SP.POP.65UP.TO.ZS), CC BY 4.0.",
      "projection": "Equal Earth (equal-area), centred on 10°E",
      "normalization": "Share of total population aged 65 and over, 2024 (percent); a single-year share shows level, not speed of ageing. Values rounded to one decimal place.",
@@ -3382,7 +3388,7 @@
       "wdi",
       "natural-earth"
      ],
-     "boundaryNote": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill does not extend across it) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea and the four claimed oblasts take Ukraine's fill and highlight, never Russia's. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
+     "boundaryNote": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
      "altText": "Choropleth shading eight highlighted countries by population aged 65 and over as a percentage of total population in 2024 (WDI series SP.POP.65UP.TO.ZS, underlying UN World Population Prospects): Japan 29.8 percent, South Korea 19.3 percent, Thailand 15.4 percent, China 14.7 percent, Chile 14.1 percent, Philippines 5.5 percent, Nigeria 3.0 percent, Kenya 3.0 percent. Darker means an older population share. It shows levels, not rates of change.",
      "chartData": [
       {
@@ -3440,8 +3446,8 @@
      "id": "care-chain-flows",
      "title": "Care-migration corridor schematic: Philippines, Indonesia and Sri Lanka to Gulf states and Malaysia (equal width)",
      "kind": "flow",
-     "dataSource": "Natural Earth 1:110m base; ILO care-work and migration reporting, flows redrawn schematically",
-     "license": "Original schematic diagram; categories after the cited source, no measured values plotted",
+     "dataSource": "Natural Earth 110m base; ILO care-work and migration reporting, flows redrawn schematically",
+     "license": "Original schematic diagram; categories after the cited source, no measured values plotted; Natural Earth 110m Admin 0 Countries base geometry is public domain (dataset version not recorded in the source record); route illustration is original to this course, equal-width directional edges encode direction only, not magnitude; course-drawn schematic overlay (dashed claim/control lines, hatching and Crimea fill override) is original work for this course, not taken from a separate geometry dataset.",
      "attribution": "Base geometry: Natural Earth (public domain). Data: International Labour Organization, Care Work and Care Jobs for the Future of Decent Work, 2018.; Yeates, N. Global care chains: critical reflections and lines of enquiry. International Feminist Journal of Politics 6, 2004, 369-391.",
      "projection": "Equal Earth (equal-area), centred on 10°E",
      "normalization": "Equal schematic widths for named routes only: Philippines to Saudi Arabia and United Arab Emirates; Indonesia to Malaysia, Saudi Arabia and United Arab Emirates; Sri Lanka to Saudi Arabia and United Arab Emirates. Widths do not encode migrant numbers; categories are nurses, domestic workers and other care workers as described in text; equal schematic boxes, box size encodes no magnitude.",
@@ -3463,8 +3469,8 @@
      "pointMarkers": [
       "Singapore"
      ],
-     "boundaryNote": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill does not extend across it) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea and the four claimed oblasts take Ukraine's fill and highlight, never Russia's. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
-     "altText": "Equal-width schematic flow diagram; width does not encode volume. Named pairs: Philippines → Saudi Arabia; Philippines → United Arab Emirates; Indonesia → Malaysia; Indonesia → Saudi Arabia; Indonesia → United Arab Emirates; Sri Lanka → Saudi Arabia; Sri Lanka → United Arab Emirates. Singapore is shown by a point marker as a destination discussed in the text; no arc is drawn to it. Equal schematic boxes: box size encodes no magnitude.",
+     "boundaryNote": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
+     "altText": "Equal-width schematic flow diagram; width does not encode volume. Named pairs: Philippines → Saudi Arabia; Philippines → United Arab Emirates; Indonesia → Malaysia; Indonesia → Saudi Arabia; Indonesia → United Arab Emirates; Sri Lanka → Saudi Arabia; Sri Lanka → United Arab Emirates. Singapore is shown by a point marker as a destination discussed in the text; no arc is drawn to it. Equal-width directional edges encode direction only, not magnitude.",
      "chartData": [
       {
        "label": "Philippines → Saudi Arabia",
@@ -3586,16 +3592,16 @@
    ],
    "quiz": [
     {
-     "question": "Rapid ageing at lower income levels is now characteristic of:",
+     "question": "Which pairing of region and ageing pattern is correct?",
      "options": [
-      "North America and Western Europe, ageing at high income",
-      "East and Southeast Asia, ageing rapidly at lower income",
-      "Sub-Saharan Africa, with the youngest age structures",
-      "Latin America and the Caribbean, ageing slowly at high income"
+      "Western Europe: ageing slowly at low income",
+      "East and Southeast Asia: ageing rapidly at lower income",
+      "North America: ageing rapidly at low income",
+      "Sub-Saharan Africa: oldest age structures worldwide"
      ],
      "answerIndex": 1,
-     "explanation": "Asia and Latin America age faster at lower incomes than Europe did.",
-     "claimRef": "ageing-geographies-where-older-populations-grow-fastest",
+     "explanation": "Parts of East and Southeast Asia are ageing rapidly at lower income levels than Europe did; regional averages conceal country variation.",
+     "claimRef": "mobility-ageing-care-geographies:ageing-geographies-where-older-populations-grow-fastest",
      "sourceRefs": [
       "un-wpp-2024"
      ],
@@ -3605,13 +3611,13 @@
      "question": "In a global care chain, the care deficit typically:",
      "options": [
       "Affects hospital patients and their families",
+      "Is offset through remittances",
       "Stays in rich destination countries",
-      "Cascades to carers' dependants",
-      "Is offset through remittances"
+      "Cascades to carers' dependants"
      ],
-     "answerIndex": 2,
+     "answerIndex": 3,
      "explanation": "Left-behind children and parents absorb the deficit.",
-     "claimRef": "care-migration-chains-who-cares-for-the-carers-families",
+     "claimRef": "mobility-ageing-care-geographies:care-migration-chains-who-cares-for-the-carers-families",
      "sourceRefs": [
       "yeates-2004"
      ],
@@ -3620,14 +3626,14 @@
     {
      "question": "A therapeutic landscape claim is strongest when it specifies:",
      "options": [
-      "Tourist numbers growing",
       "Attractive scenery nearby",
+      "Mechanisms such as activity and contact",
       "Property values rising",
-      "Mechanisms such as activity and contact"
+      "Tourist numbers growing"
      ],
-     "answerIndex": 3,
+     "answerIndex": 1,
      "explanation": "Mechanisms make healing-place claims testable.",
-     "claimRef": "therapeutic-landscapes-places-that-support-healing",
+     "claimRef": "mobility-ageing-care-geographies:therapeutic-landscapes-places-that-support-healing",
      "sourceRefs": [
       "gesler-1992"
      ],
@@ -3636,14 +3642,14 @@
     {
      "question": "Ageing in place fails most readily where:",
      "options": [
+      "Neighbours are close by",
       "Housing is dispersed and car-dependent",
       "Transit and services are dense",
-      "Neighbours are close by",
       "Primary care is walkable"
      ],
-     "answerIndex": 0,
+     "answerIndex": 1,
      "explanation": "Without reachable services and transport, homes isolate older residents.",
-     "claimRef": "mobility-disability-and-ageing-in-place",
+     "claimRef": "mobility-ageing-care-geographies:mobility-disability-and-ageing-in-place",
      "sourceRefs": [
       "gatrell-elliott-2015"
      ],
@@ -3652,14 +3658,14 @@
     {
      "question": "Rural areas often age faster than cities because:",
      "options": [
-      "Younger people migrate out",
+      "Older people move to farms",
       "Clinics attract older patients",
-      "Birth rates rise in villages",
-      "Older people move to farms"
+      "Younger people migrate out",
+      "Birth rates rise in villages"
      ],
-     "answerIndex": 0,
+     "answerIndex": 2,
      "explanation": "Out-migration of the young raises rural older shares.",
-     "claimRef": "ageing-geographies-where-older-populations-grow-fastest",
+     "claimRef": "mobility-ageing-care-geographies:ageing-geographies-where-older-populations-grow-fastest",
      "sourceRefs": [
       "un-wpp-2024"
      ],
@@ -3668,14 +3674,14 @@
     {
      "question": "Remittances from care migrants can fund schooling but cannot provide:",
      "options": [
-      "Housing repairs at home",
-      "Clinic fees for relatives",
       "Household food purchases",
+      "Clinic fees for relatives",
+      "Housing repairs at home",
       "Hands-on daily care"
      ],
      "answerIndex": 3,
      "explanation": "Money transfers do not replace physical presence and care.",
-     "claimRef": "care-migration-chains-who-cares-for-the-carers-families",
+     "claimRef": "mobility-ageing-care-geographies:care-migration-chains-who-cares-for-the-carers-families",
      "sourceRefs": [
       "yeates-2004"
      ],
@@ -3684,14 +3690,14 @@
     {
      "question": "Step-free access, shade, and seating are best classified as:",
      "options": [
-      "Tourism promotion measures",
+      "Decorative urban extras",
       "Property value enhancements",
       "Health-supporting infrastructure",
-      "Decorative urban extras"
+      "Tourism promotion measures"
      ],
      "answerIndex": 2,
      "explanation": "Enabling design supports mobility, activity, and participation.",
-     "claimRef": "mobility-disability-and-ageing-in-place",
+     "claimRef": "mobility-ageing-care-geographies:mobility-disability-and-ageing-in-place",
      "sourceRefs": [
       "gatrell-elliott-2015"
      ],
@@ -3700,14 +3706,14 @@
     {
      "question": "Thailand's care challenge combines rapid ageing with:",
      "options": [
-      "Universal institutional eldercare",
       "Family care strained by migration",
-      "Abundant rural care workforce",
-      "Falling older population shares"
+      "Falling older population shares",
+      "Universal institutional eldercare",
+      "Abundant rural care workforce"
      ],
-     "answerIndex": 1,
+     "answerIndex": 0,
      "explanation": "Rapid ageing (age-structure data) combined with family-based care strained by migration (care-work evidence); the two parts rest on different sources.",
-     "claimRef": "worked-cases-thailand-philippines-gulf-chain-medell-n",
+     "claimRef": "mobility-ageing-care-geographies:worked-cases-thailand-philippines-gulf-chain-medellin",
      "sourceRefs": [
       "ilo-care-2018",
       "yeates-2004",
@@ -3753,7 +3759,7 @@
     {
      "id": "gatrell-elliott-2015",
      "citation": "Gatrell, A. C. and Elliott, S. J. Geographies of Health: An Introduction, 3rd ed., Wiley-Blackwell, 2015.",
-     "locator": "Background treatment of ageing, mobility, therapeutic landscapes and care migration; no chapter or page pinpoint is claimed for this background record, and dated figures rest on the data sources named with each figure.",
+     "locator": "General treatment of ageing, mobility, therapeutic landscapes and care migration; cited for general concepts and methods, while dated figures and named cases rest on the data sources named with each figure.",
      "vintage": "2015"
     },
     {
@@ -3794,9 +3800,9 @@
     },
     {
      "id": "natural-earth",
-     "citation": "Natural Earth, 1:110m Admin-0 countries and cultural/physical vectors, version 5.1.2 (public domain).",
+     "citation": "Natural Earth, 110m Admin 0 Countries (ne_110m_admin_0_countries), public domain; dataset version not recorded in the source record.",
      "locator": "Admin-0 country polygons and point-marker locations used as basemap geometry; display names and contested-status treatment follow the boundary note.",
-     "vintage": "Version 5.1.2"
+     "vintage": "Version not recorded"
     }
    ],
    "commonErrors": [
@@ -3950,7 +3956,7 @@
     "Middle East",
     "sub-Saharan Africa"
    ],
-   "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill does not extend across it) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea and the four claimed oblasts take Ukraine's fill and highlight, never Russia's. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position."
+   "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position."
   }
  ]
 }

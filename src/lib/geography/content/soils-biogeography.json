@@ -13,7 +13,7 @@
    "world-soils-wrb",
    "biomes-vegetation-zones"
   ],
-  "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill does not extend across it) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea and the four claimed oblasts take Ukraine's fill and highlight, never Russia's. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
+  "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
   "exampleGeographyNote": "Worked cases span Africa (Sahel, Congo Basin, Ethiopian highlands, Madagascar, Serengeti, Cape), Asia (North China Plain, Mekong, Indus, Central Asia, Wallacea, Java), South America (Amazonia, Cerrado, Pampas, Andes, Galápagos), Oceania (Murray-Darling, New Zealand, Australian bush and interior), Europe (steppe, Mediterranean) and North America (prairies, boreal Canada, Great Lakes); North America plus Europe cases are a minority."
  },
  "units": [
@@ -147,12 +147,12 @@
      "kind": "locator",
      "claim": "Contrasting parent material, climate and age explain soil differences better than latitude alone.",
      "dataSource": "Natural Earth 110m basemap; case regions from Weil & Brady and FAO SWSR",
-     "license": "Public domain (Natural Earth); case selection and labels are original to this unit",
+     "license": "Public domain (Natural Earth); case selection and labels are original to this unit. Boundary overlay (dashed and hatched contested-status polygons, dashed schematic claim and control lines, and the Crimea fill override) is original schematic geometry drawn for this course, credited alongside the Natural Earth basemap.",
      "attribution": "Basemap: Natural Earth (public domain). Cases as cited in the unit sources.",
      "projection": "Natural Earth projection; categorical highlights only, no area comparison claimed",
-     "normalization": "No quantitative normalization: locator highlights only; no rates are encoded in colour. Country highlights are locators only; they do not encode the phenomenon's extent, rate or magnitude.",
+     "normalization": "No quantitative normalization: locator highlights only; no rates are encoded in colour. Country highlights are locators only; they do not encode the phenomenon's extent, rate or magnitude. Highlights join by exact string: an alias table first (for example United States to United States of America), then a basemap feature matching on name, long name, ISO code, continent, region or subregion, then a compiled point locator for places with no polygon; display names change labels only, never the join, and a name matching nothing fails rather than silently vanishing.",
      "classBreaks": "No class breaks; highlighted regions are named cases, not a measured variable.",
-     "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill does not extend across it) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea and the four claimed oblasts take Ukraine's fill and highlight, never Russia's. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
+     "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
      "sourceRefs": [
       "natural-earth",
       "weil-brady",
@@ -179,7 +179,7 @@
      "kind": "diagram",
      "claim": "Surface organic matter can rebuild in decades; deep profile development takes centuries to millennia.",
      "dataSource": "Synthesis diagram from Weil & Brady and Amundson et al. (2015); orders of magnitude, not site measurements",
-     "license": "Original diagram; no third-party figure copied",
+     "license": "Original diagram; no third-party figure copied. No redistribution licence for the original artwork is granted by this record.",
      "attribution": "Diagram: synthesis from cited sources; no third-party figure copied.",
      "projection": "Not applicable (chart/diagram; no map projection)",
      "normalization": "Logarithmic time axis in years; values are order-of-magnitude ranges, not normalized rates.",
@@ -306,9 +306,9 @@
     {
      "question": "Loess parent material on the North China Plain typically produces soils that are:",
      "options": [
-      "Salty at the surface through every season of the year",
+      "Salty at the surface under strong evaporation",
       "Deep, silty and comparatively easy to work",
-      "Waterlogged and grey in every horizon",
+      "Waterlogged and grey in the lower horizons",
       "Thin, stony and strongly acidic throughout"
      ],
      "answerIndex": 1,
@@ -703,7 +703,7 @@
      "kind": "diagram",
      "claim": "Horizon sequence records leaching, accumulation, grassland input or shrink-swell clay behaviour.",
      "dataSource": "Synthesis diagram from Weil & Brady and WRB 2022 diagnostic horizons; no copied figure",
-     "license": "Original diagram; no third-party figure copied",
+     "license": "Original diagram; no third-party figure copied. No redistribution licence for the original artwork is granted by this record.",
      "attribution": "Original diagram; method as cited.",
      "projection": "Not applicable (chart/diagram; no map projection)",
      "normalization": "Horizon thickness drawn schematically to a common depth scale in centimetres; not normalized by area.",
@@ -743,12 +743,12 @@
      "kind": "locator",
      "claim": "Clay-rich basalt and alluvial plains contrast with sandy desert and shield soils in water behaviour.",
      "dataSource": "Natural Earth 110m basemap; regions from Weil & Brady and SoilGrids 2.0 (modelled, Poggio et al. 2021)",
-     "license": "Public domain basemap; SoilGrids CC BY 4.0 with attribution",
+     "license": "Public domain basemap; SoilGrids CC BY 4.0 with attribution. Boundary overlay (dashed and hatched contested-status polygons, dashed schematic claim and control lines, and the Crimea fill override) is original schematic geometry drawn for this course, credited alongside the Natural Earth basemap.",
      "attribution": "Basemap: Natural Earth (public domain). Soil property context: ISRIC SoilGrids 2.0 (modelled prediction, not survey).",
      "projection": "Natural Earth projection; categorical highlights only, no area comparison claimed",
-     "normalization": "Locator only; clay-content values are not encoded. Country highlights are locators only; they do not encode the phenomenon's extent, rate or magnitude.",
+     "normalization": "Locator only; clay-content values are not encoded. Country highlights are locators only; they do not encode the phenomenon's extent, rate or magnitude. Highlights join by exact string: an alias table first (for example United States to United States of America), then a basemap feature matching on name, long name, ISO code, continent, region or subregion, then a compiled point locator for places with no polygon; display names change labels only, never the join, and a name matching nothing fails rather than silently vanishing.",
      "classBreaks": "No class breaks in locator; no modelled layer is coloured.",
-     "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill does not extend across it) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea and the four claimed oblasts take Ukraine's fill and highlight, never Russia's. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
+     "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
      "sourceRefs": [
       "natural-earth",
       "poggio-2021"
@@ -1249,12 +1249,12 @@
      "kind": "locator",
      "claim": "Highlighted countries locate regions discussed for the major Reference Soil Groups; soil geography follows climate, parent material, relief and age, complicated by human use. No soil polygons or country shading are drawn.",
      "dataSource": "Dominant Reference Soil Group generalisation: FAO Harmonized World Soil Database map units correlated to the WRB 2022 (4th edition) legend, shown as country locators on the Natural Earth basemap; map units are generalised and contain inclusions. Country highlights are locators, not soil polygons",
-     "license": "WRB manual CC BY 4.0 (IUSS Working Group WRB 2022) with attribution; source soil polygons remain under the FAO Harmonized World Soil Database terms, which must be checked before redistribution. Natural Earth basemap public domain",
+     "license": "WRB manual CC BY 4.0 (IUSS Working Group WRB 2022) with attribution; source soil polygons remain under the FAO Harmonized World Soil Database terms, which must be checked before redistribution. Natural Earth basemap public domain. Boundary overlay (dashed and hatched contested-status polygons, dashed schematic claim and control lines, and the Crimea fill override) is original schematic geometry drawn for this course, credited alongside the Natural Earth basemap.",
      "attribution": "Basemap: Natural Earth (public domain). Soil classification: IUSS Working Group WRB (2022), CC BY. Map units are generalised; inclusions occur.",
      "projection": "Equal Earth (EPSG:8857), an equal-area projection; area comparisons are valid, shapes are compromise",
-     "normalization": "Categorical dominant-group map: no numeric normalization; area shares, if quoted, computed on Equal Earth from source polygons, never from screen pixels.",
+     "normalization": "Categorical dominant-group map: no numeric normalization; area shares, if quoted, computed on Equal Earth from source polygons, never from screen pixels. Highlights join by exact string: an alias table first (for example United States to United States of America), then a basemap feature matching on name, long name, ISO code, continent, region or subregion, then a compiled point locator for places with no polygon; display names change labels only, never the join, and a name matching nothing fails rather than silently vanishing.",
      "classBreaks": "No class breaks and no soil shading. Locator examples by setting discussed in the text: humid-tropical Ferralsols and related groups — Brazil, Dem. Rep. Congo, Indonesia; steppe Chernozems and related groups — Ukraine, Kazakhstan, Mongolia, Argentina; shrink-swell Vertisols — India, Sudan; deep-sand Arenosols — Australia, Mali, Niger; boreal and temperate Podzols and related groups — Russia, Canada, China; volcanic-ash Andosols — Japan, Indonesia. A highlight locates an example region; most countries contain many Reference Soil Groups.",
-     "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill does not extend across it) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea and the four claimed oblasts take Ukraine's fill and highlight, never Russia's. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
+     "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
      "sourceRefs": [
       "wrb-2022",
       "fao-swsr",
@@ -1800,12 +1800,12 @@
      "kind": "locator",
      "claim": "Sahel, Central Asia and Murray-Darling show different dominant mechanisms, not one uniform process. Highlights are locators only; extents are not drawn.",
      "dataSource": "Natural Earth 110m basemap; case synthesis from IPBES 2018, UNCCD GLO2 and FAO SWSR",
-     "license": "Public domain (Natural Earth); case selection and labels are original to this unit",
+     "license": "Public domain (Natural Earth); case selection and labels are original to this unit. Boundary overlay (dashed and hatched contested-status polygons, dashed schematic claim and control lines, and the Crimea fill override) is original schematic geometry drawn for this course, credited alongside the Natural Earth basemap.",
      "attribution": "Basemap: Natural Earth (public domain). Cases: synthesis from IPBES, UNCCD and FAO assessments.",
      "projection": "Natural Earth projection; categorical highlights only, no area comparison claimed",
-     "normalization": "Locator only; no degraded-area totals encoded. Quantitative totals are not encoded. Country highlights are locators only; they do not encode the phenomenon's extent, rate or magnitude.",
+     "normalization": "Locator only; no degraded-area totals encoded. Quantitative totals are not encoded. Country highlights are locators only; they do not encode the phenomenon's extent, rate or magnitude. Highlights join by exact string: an alias table first (for example United States to United States of America), then a basemap feature matching on name, long name, ISO code, continent, region or subregion, then a compiled point locator for places with no polygon; display names change labels only, never the join, and a name matching nothing fails rather than silently vanishing.",
      "classBreaks": "No class breaks. Locator assignment: Sahel — Mali, Niger, Burkina Faso, Chad, Sudan; Central Asia — Uzbekistan, Turkmenistan, Kazakhstan; Murray-Darling — Australia; additional salinisation cases discussed in the text — Pakistan, Egypt. Highlights locate regions; degradation extent is not drawn.",
-     "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill does not extend across it) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea and the four claimed oblasts take Ukraine's fill and highlight, never Russia's. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
+     "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
      "sourceRefs": [
       "natural-earth",
       "ipbes-land-2018",
@@ -1833,7 +1833,7 @@
      "kind": "diagram",
      "claim": "Cover can recover in years; salts can be leached in seasons to decades; horizons rebuild over centuries.",
      "dataSource": "Synthesis from IPBES 2018 and Amundson et al. 2015; order-of-magnitude ranges",
-     "license": "Original diagram; no third-party figure copied",
+     "license": "Original diagram; no third-party figure copied. No redistribution licence for the original artwork is granted by this record.",
      "attribution": "Diagram: synthesis from cited assessments.",
      "projection": "Not applicable (chart/diagram; no map projection)",
      "normalization": "Logarithmic years axis; ranges are illustrative orders of magnitude, not site rates or area-normalized values.",
@@ -2410,12 +2410,12 @@
      ],
      "claim": "Vegetation form tracks energy and water balance, modified by soils, fire and people. The chart places each belt at a schematic latitude and the map highlights exemplar countries named in the study; no biome polygons are drawn, and a highlighted country is not a biome extent.",
      "dataSource": "Schematic latitude-band sequence and exemplar countries from the study text (MacDonald 2025), within the biome framework of Olson et al. (2001) and Dinerstein et al. (2017). RESOLVE Ecoregions 2017 polygons are cited as the mapped framework but are not drawn here; no biome polygons are drawn. Basemap: Natural Earth country polygons for the locator only. Belt-centre latitudes are schematic teaching values constructed for this unit (synthesis), not values published by MacDonald or Olson et al.; those sources support the biome framework only.",
-     "license": "Natural Earth public domain (base geometry); original schematic diagram of the cited biome framework — no RESOLVE polygon data or third-party figures reproduced",
+     "license": "Natural Earth public domain (base geometry); original schematic diagram of the cited biome framework — no RESOLVE polygon data or third-party figures reproduced. Boundary overlay (dashed and hatched contested-status polygons, dashed schematic claim and control lines, and the Crimea fill override) is original schematic geometry drawn for this course, credited alongside the Natural Earth basemap.",
      "attribution": "Basemap: Natural Earth (public domain). Biome framework: Olson et al. (2001); Dinerstein et al. (2017), Ecoregions 2017 © RESOLVE, CC BY 4.0 — cited, polygons not reproduced. Schematic belt sequence: original diagram after MacDonald (2025).",
      "projection": "Equal Earth (EPSG:8857), an equal-area projection; area comparisons are valid, shapes are compromise",
-     "normalization": "Schematic belt-centre latitudes in degrees from the equator, not area shares and not mapped boundaries; highlighted countries are whole-country exemplars named in the study, not biome extents, and no country aggregation is used.",
+     "normalization": "Schematic belt-centre latitudes in degrees from the equator, not area shares and not mapped boundaries; highlighted countries are whole-country exemplars named in the study, not biome extents, and no country aggregation is used. Highlights join by exact string: an alias table first (for example United States to United States of America), then a basemap feature matching on name, long name, ISO code, continent, region or subregion, then a compiled point locator for places with no polygon; display names change labels only, never the join, and a name matching nothing fails rather than silently vanishing.",
      "classBreaks": "No numeric class breaks and no biome polygons. Belt centres are charted as teaching values in the chart data. Exemplar-country assignment: moist tropical forest — Brazil, Dem. Rep. Congo; savanna and monsoon woodland — India; subtropical desert and Mediterranean shrubland — Australia, Chile; temperate forest and grassland — China; boreal forest and tundra — Canada. A highlighted country is an exemplar location, not a biome extent.",
-     "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill does not extend across it) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea and the four claimed oblasts take Ukraine's fill and highlight, never Russia's. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
+     "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
      "sourceRefs": [
       "olson-2001",
       "dinerstein-2017",
@@ -2441,7 +2441,7 @@
      "kind": "diagram",
      "claim": "Ecoregion counts show mapping resolution only; the historical differentiation they are designed to capture is argued in the text, not demonstrated by the counts.",
      "dataSource": "Olson et al. 2001; Dinerstein et al. 2017",
-     "license": "Original chart of published factual values from the cited paper/report; its text and figures are not reproduced.",
+     "license": "Original chart of published factual values from the cited paper/report; its text and figures are not reproduced. No redistribution licence for the original artwork is granted by this record.",
      "attribution": "Counts: Olson et al. (2001); Dinerstein et al. (2017).",
      "projection": "Not applicable (chart/diagram; no map projection)",
      "normalization": "Counts of mapped units; not area-normalized and not a diversity measure.",
@@ -2660,15 +2660,15 @@
      ]
     },
     {
-     "question": "Quoting a forest-area total defensibly requires stating:",
+     "question": "Quoting a forest-area total defensibly requires stating which combination?",
      "options": [
       "Canopy threshold, product and vintage",
-      "The mapping agency’s preferred colour ramp",
-      "Distance from the nearest coastline",
-      "The atlas publisher and page number"
+      "Canopy threshold and product, vintage unstated",
+      "Product and vintage, canopy threshold unstated",
+      "Canopy threshold and vintage, product unstated"
      ],
      "answerIndex": 0,
-     "explanation": "Forest area is definition- and product-specific.",
+     "explanation": "Forest area is definition- and product-specific: canopy threshold, product and vintage together determine what the total counts.",
      "claimRef": "biomes-vegetation-zones:reading-vegetation-maps-classification-scale-vintage",
      "sourceRefs": [
       "nasa-modis",
@@ -2875,7 +2875,7 @@
     },
     {
      "heading": "Wallacea and the geography of dispersal filters",
-     "body": "Between Borneo and New Guinea lies Wallacea — Sulawesi, the Lesser Sundas, Maluku — islands never connected to either the Asian or the Australian continental shelf, separated by deep-water straits that persisted through ice-age low sea levels. Alfred Russel Wallace noticed the faunal break: placental mammals and Asian birds to the west, marsupials and Australasian birds to the east, with a filtered mixture between. The line's exact placement varies by taxon because dispersal ability varies: bats and birds cross straits that frogs and flightless mammals cannot. Wallacea teaches that barriers are organism-relative and that sea-level history matters: Sunda shelf islands such as Borneo, Sumatra and Java were joined to mainland Asia at low stands and share its fauna, while Wallacean islands were always islands. The same logic reads the Caribbean, the Philippines and the Pacific archipelagos: reconstruct connections, then ask who could cross what remained.",
+     "body": "Between Borneo and New Guinea lies Wallacea — Sulawesi, the Lesser Sundas, Maluku — islands never connected to either the Asian or the Australian continental shelf, separated by deep-water straits that persisted through ice-age low sea levels. Alfred Russel Wallace noticed the faunal break: placental mammals and Asian birds to the west, marsupials and Australasian birds to the east, with a filtered mixture between. The line's exact placement varies by taxon because dispersal ability varies: bats and birds cross straits that frogs and flightless mammals cannot. Wallacea teaches that barriers are organism-relative and that sea-level history matters: Sunda shelf islands such as Borneo, Sumatra and Java were joined to mainland Asia at low stands and share its fauna, while the core Wallacean islands between the Sunda and Sahul shelves remained separated by deep water — a biogeographic boundary that does not coincide exactly with modern archipelago groupings such as Sulawesi, the Lesser Sundas and Maluku, whose shelf-edge members (Bali on the Sunda side, the Aru Islands on the Sahul side) had different connection histories. The same logic reads the Caribbean, the Philippines and the Pacific archipelagos: reconstruct connections, then ask who could cross what remained.",
      "sourceRefs": [
       "macdonald-2025",
       "kreft-jetz-2007"
@@ -2883,7 +2883,7 @@
     },
     {
      "heading": "Island syndromes: what isolation does to species",
-     "body": "Isolated populations evolve recognisable traits. Flightlessness evolves where predators are few and flight is costly — kiwi and takahe in New Zealand, rails across Pacific islands, the Galápagos flightless cormorant. Gigantism and dwarfism appear in tortoises, rodents and formerly in island elephants and hippos of the Mediterranean and Southeast Asia. Island plants evolve woodiness from herbaceous ancestors, as in Macaronesian and Hawaiian lineages, and lose dispersability they no longer need. These syndromes are also vulnerabilities: flightless, ground-nesting, slow-breeding species collapse when rats, cats, dogs or snakes arrive, as Pacific and New Zealand records show in detail. Island extinctions dominate the documented modern extinction record for birds and mammals, which is why biosecurity — keeping new predators and competitors out — is the highest-value intervention on many islands, ahead of habitat work.",
+     "body": "Isolated populations evolve recognisable traits. Flightlessness evolves where predators are few and flight is costly — kiwi and takahe in New Zealand, rails across Pacific islands, the Galápagos flightless cormorant. Gigantism and dwarfism appear in tortoises, rodents and formerly in island elephants and hippos of the Mediterranean and Southeast Asia. Island plants evolve woodiness from herbaceous ancestors, as in Macaronesian and Hawaiian lineages, and lose dispersal ability they no longer need. These syndromes are also vulnerabilities: flightless, ground-nesting, slow-breeding species collapse when rats, cats, dogs or snakes arrive, as Pacific and New Zealand records show in detail. Island extinctions dominate the documented modern extinction record for birds and mammals, which is why biosecurity — keeping new predators and competitors out — is the highest-value intervention on many islands, ahead of habitat work.",
      "sourceRefs": [
       "macdonald-2025",
       "kier-2009"
@@ -2971,12 +2971,12 @@
      "kind": "locator",
      "claim": "Area, isolation, age and connection history differ across island systems, and so do richness and endemism. Ecuador is highlighted to locate the Galápagos and Indonesia to locate Wallacea (Sulawesi, Maluku and the Lesser Sunda Islands); neither highlight means the whole country is that island system, and no Wallacea outline is drawn.",
      "dataSource": "Natural Earth 110m Admin 0 Countries basemap; island systems as described in MacDonald (2025) and Kier et al. (2009) in the unit sources. Ecuador locates the Galápagos and Indonesia locates Wallacea; no archipelago outline is drawn.",
-     "license": "Public domain (Natural Earth); case selection and labels are original to this unit",
+     "license": "Public domain (Natural Earth); case selection and labels are original to this unit. Boundary overlay (dashed and hatched contested-status polygons, dashed schematic claim and control lines, and the Crimea fill override) is original schematic geometry drawn for this course, credited alongside the Natural Earth basemap.",
      "attribution": "Basemap: Natural Earth (public domain). Cases as cited in the unit sources.",
      "projection": "Natural Earth projection; categorical highlights only, no area comparison claimed",
-     "normalization": "Locator only; no richness totals encoded. Richness comparisons must state taxon, area basis and survey effort. Country highlights are locators only; they do not encode the phenomenon's extent, rate or magnitude.",
+     "normalization": "Locator only; no richness totals encoded. Richness comparisons must state taxon, area basis and survey effort. Country highlights are locators only; they do not encode the phenomenon's extent, rate or magnitude. Highlights join by exact string: an alias table first (for example United States to United States of America), then a basemap feature matching on name, long name, ISO code, continent, region or subregion, then a compiled point locator for places with no polygon; display names change labels only, never the join, and a name matching nothing fails rather than silently vanishing.",
      "classBreaks": "No class breaks. Locator assignment: Galápagos — Ecuador (islands west of mainland Ecuador); Madagascar — Madagascar; New Zealand — New Zealand; Wallacea — Indonesia (Sulawesi, Maluku and Lesser Sunda Islands only, not Indonesia as a whole); other highlighted island systems — Philippines, Papua New Guinea, Japan, Cuba, Sri Lanka, United Kingdom.",
-     "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill does not extend across it) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea and the four claimed oblasts take Ukraine's fill and highlight, never Russia's. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
+     "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
      "sourceRefs": [
       "natural-earth",
       "kier-2009",
@@ -3003,10 +3003,10 @@
      "kind": "diagram",
      "claim": "Richness rises with island area following a power law S = cA^z (straight on log-log axes, diminishing on arithmetic axes); here z = 0.25 for both curves and isolation lowers the intercept c from 20 (near) to 12 (far), so the far curve is a constant 0.6 of the near curve at every area. Values are schematic teaching numbers, not measurements.",
      "dataSource": "Original schematic of the MacArthur & Wilson species-area power law S = cA^z: two straight log-log lines with the same slope, the far-island line at a lower intercept; illustrative index values, not fitted data",
-     "license": "Original diagram; no third-party figure copied",
+     "license": "Original diagram; no third-party figure copied. No redistribution licence for the original artwork is granted by this record.",
      "attribution": "Original diagram; method as cited.",
      "projection": "Not applicable (chart/diagram; no map projection)",
-     "normalization": "Log-log schematic; area index 1, 10, 100 on the horizontal axis, relative richness index on the vertical; not counts for any named archipelago",
+     "normalization": "Log-log schematic; area 1, 16 and 256 units on the horizontal axis, schematic species richness on the vertical axis; not counts for any named archipelago",
      "classBreaks": "No class breaks; two labelled curves (near, far) through the six plotted index points",
      "boundaryPolicy": "Not applicable: this is a diagram or chart with no map panel, so no geographic boundaries are drawn.",
      "sourceRefs": [
@@ -3211,13 +3211,13 @@
     {
      "question": "A habitat fragment differs from an oceanic island because:",
      "options": [
-      "Species never go extinct in fragments",
-      "Fragments always gain species over time",
+      "The matrix is as hostile to movement as open ocean",
+      "Isolation becomes permanent once fragmentation occurs",
       "The surrounding matrix is partly permeable",
-      "Edges have no ecological effect"
+      "Area alone predicts richness in habitat fragments"
      ],
      "answerIndex": 2,
-     "explanation": "Matrix permeability and edge effects break the simple analogy.",
+     "explanation": "Fragments sit in a partly permeable matrix; rescue effects, edge effects and area effects all follow from that setting.",
      "claimRef": "island-biogeography-endemism:islands-as-models-for-fragmented-landscapes",
      "sourceRefs": [
       "macdonald-2025",
@@ -3240,15 +3240,15 @@
      ]
     },
     {
-     "question": "Biosecurity is high-value on islands mainly because:",
+     "question": "Island species are especially vulnerable to introduced predators mainly because:",
      "options": [
-      "Islands have no native species to protect",
-      "Predators cannot survive island climates",
+      "Island climates favour predator reproduction over native prey",
+      "Island habitats offer predators more prey species than mainlands",
       "Island species evolved without many predators",
-      "Habitat work is impossible on islands"
+      "Island species migrate away when predators arrive"
      ],
      "answerIndex": 2,
-     "explanation": "Naive island faunas collapse when new predators arrive.",
+     "explanation": "Naive island faunas collapse when new predators arrive; small populations and feasible eradication raise the value of prevention further.",
      "claimRef": "island-biogeography-endemism:island-syndromes-what-isolation-does-to-species",
      "sourceRefs": [
       "macdonald-2025",
@@ -3544,12 +3544,12 @@
      "kind": "locator",
      "claim": "Poleward and upslope shifts, and pathway-driven invasions, occur on every inhabited continent. Highlights are locators only; extents are not drawn.",
      "dataSource": "Natural Earth 110m basemap; cases from Chen et al. 2011 and IPBES 2023",
-     "license": "Public domain (Natural Earth); case selection and labels are original to this unit",
+     "license": "Public domain (Natural Earth); case selection and labels are original to this unit. Boundary overlay (dashed and hatched contested-status polygons, dashed schematic claim and control lines, and the Crimea fill override) is original schematic geometry drawn for this course, credited alongside the Natural Earth basemap.",
      "attribution": "Basemap: Natural Earth (public domain). Cases: synthesis from cited assessments.",
      "projection": "Natural Earth projection; categorical highlights only, no area comparison claimed",
-     "normalization": "Locator only; shift rates quoted in text are meta-analytic medians, not per-country values encoded in colour. Country highlights are locators only; they do not encode the phenomenon's extent, rate or magnitude.",
-     "classBreaks": "No class breaks. Highlighted countries locate range-shift and invasion cases discussed in the text: United States of America, Canada, Brazil, Dem. Rep. Congo, Ethiopia, Australia, New Zealand, Japan, Spain, South Africa, Kenya, Russia. No range polygons are drawn.",
-     "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill does not extend across it) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea and the four claimed oblasts take Ukraine's fill and highlight, never Russia's. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
+     "normalization": "Locator only; shift rates quoted in text are meta-analytic medians, not per-country values encoded in colour. Country highlights are locators only; they do not encode the phenomenon's extent, rate or magnitude. Highlights join by exact string: an alias table first (for example United States to United States of America), then a basemap feature matching on name, long name, ISO code, continent, region or subregion, then a compiled point locator for places with no polygon; display names change labels only, never the join, and a name matching nothing fails rather than silently vanishing.",
+     "classBreaks": "No class breaks. Highlighted countries locate range-shift and invasion cases discussed in the text: United States of America, Canada, Brazil, Dem. Rep. Congo, Ethiopia, Australia, New Zealand, Japan, South Africa, Kenya, Russia. No range polygons are drawn.",
+     "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
      "sourceRefs": [
       "natural-earth",
       "chen-2011",
@@ -3577,7 +3577,7 @@
      "kind": "diagram",
      "claim": "Species have shifted poleward and upslope at rates roughly tracking warming, with wide variation.",
      "dataSource": "Chen et al. 2011 meta-analysis, Science",
-     "license": "Original chart of published factual values from the cited paper/report; its text and figures are not reproduced.",
+     "license": "Original chart of published factual values from the cited paper/report; its text and figures are not reproduced. No redistribution licence for the original artwork is granted by this record.",
      "attribution": "Data: Chen et al. (2011).",
      "projection": "Not applicable (chart/diagram; no map projection)",
      "normalization": "Medians across studies; latitudinal and elevational rates have different units and are not directly comparable as bar lengths without the axis labels.",
@@ -3694,15 +3694,15 @@
      ]
     },
     {
-     "question": "Chen et al. (2011) estimated median poleward shifts of about:",
+     "question": "Chen et al. (2011) estimated a median poleward shift of 16.9 km per decade across studies. A median across studies implies that:",
      "options": [
-      "1.7 kilometres per decade",
-      "169 kilometres per decade",
-      "16.9 metres per decade",
-      "16.9 kilometres per decade"
+      "Most species shifted close to 16.9 km per decade",
+      "Marine and terrestrial species shifted at the same median rate",
+      "Shifts accelerated by 16.9 km in each successive decade",
+      "Half of studied shifts were faster and half slower, with wide variation"
      ],
      "answerIndex": 3,
-     "explanation": "The meta-analytic median was 16.9 km per decade poleward.",
+     "explanation": "A meta-analytic median summarises a wide distribution of shift rates; it is not a rate every species followed.",
      "claimRef": "species-distributions-range-shifts-invasives:measured-range-shifts-under-warming",
      "sourceRefs": [
       "chen-2011"
@@ -4009,7 +4009,7 @@
     },
     {
      "heading": "Reading the satellite fire record",
-     "body": "Satellite fire products are not one record: MODIS active-fire detections run from 2000 and VIIRS active-fire detections from 2012, both at coarser-than-500 m detection footprints, while the MODIS burned-area product MCD64A1 maps burned area at 500 m from 2000; Landsat and Sentinel add detail for shorter periods. Active-fire counts, burned area and fire radiative power are different measurements and must not be interchanged. The record's geography is stark: most burned area is in African savannas, then Australian and Eurasian grasslands and boreal forests, with a long tail elsewhere. Its limits are equally important. Small, cool or short-lived fires under canopy are missed; burned-area algorithms confuse harvest, flooding and shadow in places; and eighteen years is short against boreal return intervals of a century, so trends need climate adjustment, as Andela et al. performed. Fire radiative power measures intensity at overpass time, not total energy. State product, period, and whether the figure is burned area, fire counts or emissions — Global Fire Emissions Database estimates combine burned area with fuel models, adding another uncertainty layer. As with soil and vegetation maps, the metadata are part of the result.\n\nDisturbance geography extends beyond fire, and the regime concept transfers. Windthrow in boreal and temperate forests, landslides in steep wet mountains such as the Himalaya, Andes and New Guinea highlands, flooding on the Mekong and Amazon floodplains, and insect outbreaks in Canadian and Siberian boreal forest each have frequency, intensity, season and patch size, and each selects for traits and resets succession. Interactions matter most: drought plus bark beetles plus fire in western North America, or cyclone damage plus invasive grasses plus fire in Pacific islands, produce compound disturbances outside any single regime's history. Mapping disturbance therefore means mapping combinations and their changing overlap under climate and land-use change, not only the historical pattern of each agent alone. Fire is the worked example because its record is longest and most global; the reasoning is general.",
+     "body": "Satellite fire products are not one record: MODIS active-fire detections run from 2000 at a nominal 1 km footprint, VIIRS active-fire detections from 2012 include a nominal 375 m product (with coarser VIIRS products also in use), and the MODIS burned-area product MCD64A1 maps burned area at 500 m from 2000, alongside the MODIS land-cover product MCD12Q1. Landsat's archive predates MODIS and adds finer detail over a longer record; Sentinel imagery is finer still but covers a shorter, later period. Product, nominal resolution and period must be stated before records are compared. Active-fire counts, burned area and fire radiative power are different measurements and must not be interchanged. The record's geography is stark: most burned area is in African savannas, then Australian and Eurasian grasslands and boreal forests, with a long tail elsewhere. Its limits are equally important. Small, cool or short-lived fires under canopy are missed; burned-area algorithms confuse harvest, flooding and shadow in places; and eighteen years is short against boreal return intervals of a century, so trends need climate adjustment, as Andela et al. performed. Fire radiative power measures intensity at overpass time, not total energy. State product, period, and whether the figure is burned area, fire counts or emissions — Global Fire Emissions Database estimates combine burned area with fuel models, adding another uncertainty layer. As with soil and vegetation maps, the metadata are part of the result.\n\nDisturbance geography extends beyond fire, and the regime concept transfers. Windthrow in boreal and temperate forests, landslides in steep wet mountains such as the Himalaya, Andes and New Guinea highlands, flooding on the Mekong and Amazon floodplains, and insect outbreaks in Canadian and Siberian boreal forest each have frequency, intensity, season and patch size, and each selects for traits and resets succession. Interactions matter most: drought plus bark beetles plus fire in western North America, or cyclone damage plus invasive grasses plus fire in Pacific islands, produce compound disturbances outside any single regime's history. Mapping disturbance therefore means mapping combinations and their changing overlap under climate and land-use change, not only the historical pattern of each agent alone. Fire is the worked example because its record is longest and most global; the reasoning is general.",
      "sourceRefs": [
       "andela-2017",
       "nasa-modis"
@@ -4017,7 +4017,7 @@
     },
     {
      "heading": "Common errors",
-     "body": "First, treating all fire as degradation: in savanna, boreal and Mediterranean systems, excluding fire degrades the regime. Second, quoting burned area without product, period or climate adjustment. Third, assuming warming raises burned area everywhere, when fuel and land-use change can dominate, as the global decline shows. Fourth, confusing fire counts with area or intensity. Fifth, reading a single extreme season — Australia 2019-20, Canada 2023, Mediterranean summers — as the regime rather than an event within it, while still asking whether such events are becoming the regime. Sixth, ignoring ignition source: lightning and human calendars produce different seasonality and policy levers. The discipline is regime thinking: frequency, intensity, season, patchiness, and who or what sets the fires.",
+     "body": "First, treating all fire as degradation: in savanna, boreal and Mediterranean systems, excluding fire degrades the regime. Second, quoting burned area without product, period or climate adjustment. Third, assuming warming raises burned area everywhere, when fuel and land-use change can dominate, as the global decline shows. Fourth, confusing fire counts with area or intensity. Fifth, reading a single extreme season — a severe Australian, Canadian or Mediterranean summer — as the regime rather than an event within it, while still asking whether such events are becoming the regime. Sixth, ignoring ignition source: lightning and human calendars produce different seasonality and policy levers. The discipline is regime thinking: frequency, intensity, season, patchiness, and who or what sets the fires.",
      "sourceRefs": [
       "bowman-2009",
       "andela-2017"
@@ -4089,12 +4089,12 @@
      "kind": "locator",
      "claim": "Highlighted countries locate frequent savanna fire, infrequent boreal crown fire and rare rainforest fire regimes, which are different regimes, not one hazard; no regime polygons or country shading are drawn.",
      "dataSource": "NASA MODIS MCD64A1 Collection 6.1 monthly burned area (500 m) used qualitatively by fire regime, with no burned-area period charted, with regime synthesis from Bowman et al. (2009); shown on the Natural Earth 110m Admin 0 basemap. Country highlights are locators; no burned-area totals are encoded",
-     "license": "NASA Earth science data (MCD64A1) with product citation, no restrictions on use; regime synthesis original. Natural Earth basemap public domain",
+     "license": "NASA Earth science data (MCD64A1) with product citation, no restrictions on use; regime synthesis original. Natural Earth basemap public domain. Boundary overlay (dashed and hatched contested-status polygons, dashed schematic claim and control lines, and the Crimea fill override) is original schematic geometry drawn for this course, credited alongside the Natural Earth basemap.",
      "attribution": "Basemap: Natural Earth (public domain). Fire data: NASA MODIS MCD64A1 via LP DAAC, cited by product. Regime synthesis from Bowman et al. (2009).",
      "projection": "Equal Earth (EPSG:8857), an equal-area projection; area comparisons are valid, shapes are compromise",
-     "normalization": "Categorical regime map; burned-area totals are not encoded.",
+     "normalization": "Categorical regime map; burned-area totals are not encoded. Highlights join by exact string: an alias table first (for example United States to United States of America), then a basemap feature matching on name, long name, ISO code, continent, region or subregion, then a compiled point locator for places with no polygon; display names change labels only, never the join, and a name matching nothing fails rather than silently vanishing.",
      "classBreaks": "No numeric class breaks and no regime shading. Regime by highlighted country or region: frequent savanna fire in Mali and Niger and in northern Australia; boreal crown fire in Russia and Canada; Mediterranean shrubland fire in Spain, Greece, Chile, the South African Cape, southwestern Australia and California in the United States; rare rainforest fire in the Brazilian Amazon, the Democratic Republic of the Congo and Indonesia. Australia, South Africa and the United States each contain several regimes; their whole-country highlights locate the named regime regions only, and no regime polygons or country shading are drawn.",
-     "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill does not extend across it) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea and the four claimed oblasts take Ukraine's fill and highlight, never Russia's. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
+     "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
      "sourceRefs": [
       "nasa-modis",
       "bowman-2009",
@@ -4125,24 +4125,30 @@
      "kind": "diagram",
      "claim": "Burned area declined about a quarter in 18 years, driven mainly by agricultural expansion in savannas.",
      "dataSource": "Andela et al. 2017, Science, using multiple satellite datasets",
-     "license": "Original chart of published factual values from the cited paper/report; its text and figures are not reproduced.",
+     "license": "Original chart of published factual values from the cited paper/report; its text and figures are not reproduced. No redistribution licence for the original artwork is granted by this record.",
      "attribution": "Data: Andela et al. (2017).",
      "projection": "Not applicable (chart/diagram; no map projection)",
      "normalization": "Percent change over the stated period with uncertainty; not an annual rate and not normalized by land area.",
-     "classBreaks": "No class breaks; single change bar with uncertainty stated in caption.",
+     "classBreaks": "No class breaks; two index bars (1998 = 100 by construction; 2015 derived from the published percent change), uncertainty stated in the unit label",
      "boundaryPolicy": "Not applicable: this is a diagram or chart with no map panel, so no geographic boundaries are drawn.",
      "sourceRefs": [
       "andela-2017"
      ],
      "chartData": [
       {
-       "label": "Global burned area change 1998-2015",
-       "value": -24.3,
-       "unit": "percent over 18 years (+/- 8.8)",
+       "label": "Global burned area index, 1998",
+       "value": 100,
+       "unit": "index (1998 = 100 by construction)",
+       "sourceRef": "andela-2017"
+      },
+      {
+       "label": "Global burned area index, 2015",
+       "value": 75.7,
+       "unit": "index, derived from the published change of -24.3 percent (+/- 8.8) over 1998-2015",
        "sourceRef": "andela-2017"
       }
      ],
-     "altText": "Global burned area change, 1998-2015. Burned area declined about a quarter in 18 years, driven mainly by agricultural expansion in savannas. Chart values: Global burned area change 1998-2015: -24.3 percent over 18 years (+/- 8.8).",
+     "altText": "Global burned area change, 1998-2015. Burned area declined about a quarter in 18 years, driven mainly by agricultural expansion in savannas. Chart values: Global burned area index, 1998: 100 (1998 = 100 by construction); Global burned area index, 2015: 75.7, derived from the published change of -24.3 percent (+/- 8.8).",
      "accessibility": "All chart values are labelled directly in the alt text; no information is carried by colour alone. Where units differ, values are shown in separate labelled panels and bar lengths are not comparable."
     }
    ],
@@ -4283,13 +4289,13 @@
     {
      "question": "The suppression paradox is that excluding fire can:",
      "options": [
-      "Stop lightning ignitions in the region",
-      "Remove all fuel from a forest forever",
-      "Convert forest directly into rainforest",
+      "Shift ignitions toward the wet season over time",
+      "Reduce fine-fuel continuity in the understorey",
+      "Convert forest gradually into open woodland",
       "Let fuel build until fires burn worse"
      ],
      "answerIndex": 3,
-     "explanation": "Accumulated fuel raises intensity when fire returns.",
+     "explanation": "Accumulated fuel raises intensity when fire returns; the paradox is about fuel build-up under exclusion, not about ignition timing.",
      "claimRef": "fire-disturbance-ecosystem-geography:people-suppression-prescribed-fire-and-indigenous-burning",
      "sourceRefs": [
       "bowman-2009",
@@ -4298,15 +4304,15 @@
      ]
     },
     {
-     "question": "Andela et al. (2017) found global burned area:",
+     "question": "Andela et al. (2017) found global burned area fell 24.3 percent over 1998-2015, mainly through savanna agricultural expansion. This decline implies that:",
      "options": [
-      "Fell by about a quarter to 2015",
-      "Fell only in boreal forest regions",
-      "Stayed exactly constant for 18 years",
-      "Rose by about a quarter to 2015"
+      "Global area can fall while extreme seasons intensify in some regions",
+      "Fire risk fell in boreal and Mediterranean regions as well",
+      "Ignition numbers fell by the same proportion worldwide",
+      "Burned-area products agree on the trend in every biome"
      ],
      "answerIndex": 0,
-     "explanation": "The decline was 24.3 percent, largest in savannas.",
+     "explanation": "The global decline was driven mainly by savanna land-use change; it does not imply falling risk or fewer ignitions everywhere.",
      "claimRef": "fire-disturbance-ecosystem-geography:people-suppression-prescribed-fire-and-indigenous-burning",
      "sourceRefs": [
       "andela-2017"
@@ -4390,7 +4396,7 @@
     },
     {
      "id": "nasa-modis",
-     "citation": "NASA Earth Science Division, MODIS/VIIRS land-cover and burned-area products (MCD12Q1, MCD64A1), distributed by LP DAAC.",
+     "citation": "NASA Earth Science Division, MODIS and VIIRS fire and land products: MODIS active fire (nominal 1 km, from 2000), VIIRS active fire including the nominal 375 m product (from 2012), MODIS burned area MCD64A1 (500 m) and MODIS land cover MCD12Q1.",
      "locator": "land cover and burned area at 500 m; MCD64A1 Collection 6.1 burned-area product",
      "vintage": "MCD64A1 Collection 6.1 burned-area product"
     },
