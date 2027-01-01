@@ -536,7 +536,13 @@ Workers via OpenNext. Canonical origin:
   plan Dec 31, 2026), NOT a Study section: progress under
   assessment key `literature`, absent from Study nav/hub; joins
   Sites Hub listing domain-paired, not main nav. Content typed
-  JSON per section in `src/lib/literature/content/` with per-item
+  JSON per section in `public/literature-content/` (static
+  assets loaded server-side via ASSETS through
+  `src/lib/content-store.ts` — never imported, bundle limit;
+  metadata + pin generated into `src/lib/literature/meta.ts` by
+  `scripts/generate-literature-content.mjs`; raw
+  `/literature-content/*` 404s; gates
+  `scripts/literature-gates.mjs`) with per-item
   citations into each module's source list, excerpt rights budget
   (PD/open ≤180 words, in-copyright ≤60, translator named),
   interpretations attributed, no claim-status labels/verdict
@@ -557,10 +563,15 @@ Workers via OpenNext. Canonical origin:
   for progress. 184 units / 13 sections, Normal + Accelerated
   plans, four paths; entry + cited study layers, visuals,
   cards/quiz/rubric practice, short+deep lecture beats. Content
-  packs import via `scripts/import-art-content.mjs` into generated
-  typed data (`src/lib/art/`: metadata index split from per-section
-  full units, deduped sources, rubrics); counts derived from the
-  index, never hardcoded. Progress reuses section-keyed state
+  packs import via `scripts/import-art-content.mjs` into a
+  metadata index + content pin (`src/lib/art/index-data.ts`) and
+  externalized payloads in `public/art-content/` (per-section
+  units, sources, rubrics, image records) loaded server-side via
+  the ASSETS binding through `src/lib/content-store.ts` — never
+  imported, bundle limit; raw `/art-content/*` 404s
+  (run_worker_first + middleware + route). Gates:
+  `scripts/art-gates.mjs`. Counts derived from the index, never
+  hardcoded. Progress reuses section-keyed state
   under key `art` (assessment section only — never in Study
   nav/hub/registry); `/api/state` is surface-scoped. Google SSO
   per-surface (`ART_GOOGLE_*`, own Google project, inert until
@@ -571,7 +582,7 @@ Workers via OpenNext. Canonical origin:
   needs a recorded resolution, describe-and-link hosts nothing),
   derivatives in private R2 `art/images/<id>/` via
   `/api/art-image` (WebP thumb/zoom, JPEG display; 119 records
-  in generated `image-records.ts`, uploaded+verified before
+  in `public/art-content/image-records.json`, uploaded+verified before
   landing), graceful fallback on missing objects; no hotlinks,
   no stand-in imagery for in-copyright works. Lectures: manifest
   (generated `lecture-manifest.ts`; 120 units short+deep,
@@ -596,9 +607,13 @@ Workers via OpenNext. Canonical origin:
   signed-out, noindex, sign-in only for progress. Progress reuses
   section-keyed state under key `earth-astronomy` (assessment section
   only — never in Study nav/hub/registry); `/api/state` is
-  surface-scoped. Content is typed JSON in
-  `src/lib/earth-astronomy/units/` + `sources.json` (generated index
-  via `scripts/gen-earth-astronomy-index.mjs`; sections/plans/counts/
+  surface-scoped. Content is typed JSON grouped by section in
+  `public/earth-astronomy-content/` + `sources.json` (static
+  assets loaded server-side via ASSETS through
+  `src/lib/content-store.ts` — never imported, bundle limit;
+  metadata + pin generated into `src/lib/earth-astronomy/meta.ts`
+  via `scripts/generate-earth-astronomy-content.mjs`; raw
+  `/earth-astronomy-content/*` 404s; sections/plans/counts/
   hours derived, canonical `sectionId`/`sectionTitle` and
   prerequisite-closed accelerated plan gate-enforced by
   `scripts/earth-astronomy-gates.mjs`; diagram `spec` is internal
