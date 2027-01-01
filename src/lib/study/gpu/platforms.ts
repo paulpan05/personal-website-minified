@@ -25,9 +25,12 @@
  * sidecar in R2, aggregated by GET /api/video-metadata (see
  * lectures.ts). A family×platform with no sidecar renders the
  * explicit "generating" state, never a placeholder player.
- * Reference tables are bundled in platform-tables.ts; assessment
- * (cards/quiz per family×platform, derived from the tables) is in
- * platform-assessment.ts, progress under section 'gpu-platforms'.
+ * Reference tables are authored in
+ * content/study/gpu/platform-*.ts; assessment (cards/quiz per
+ * family×platform, derived from the tables) is in
+ * content/study/gpu/platform-assessment.ts; both serve from the
+ * externalized gpu-platforms.json corpus (content-data.ts),
+ * progress under section 'gpu-platforms'.
  */
 
 export const GPU_PLATFORMS = [

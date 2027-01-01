@@ -119,7 +119,13 @@ Workers via OpenNext. Canonical origin:
   (`<section>-rubric`/`-code`), and attempt scoping derive from it;
   adding a section = registry entry + content + wiring records
   (`hub-sections`, `rubric-registry`, `exercise-registry`) + route
-  page, no platform-logic edits. Rubric prompts define their own
+  page, no platform-logic edits. Curriculum authoring lives under
+  `content/study/` + `content/dsa/` (never imported by runtime);
+  `npm run study:content` emits `public/study-content/*.json` +
+  pin/hub metadata (`src/lib/study/content-meta.ts`), pages load
+  per-section server-side via `src/lib/study/content-data.ts`
+  (static-assets binding, raw corpus 404ed). Hidden judge
+  exercises + rubric scoring stay server-only in the Worker. Rubric prompts define their own
   answer sections (SD keeps its default seven). Mixed code+rubric
   sections (GPU Systems concepts, `/gpu`) compose shared
   `CodePractice.tsx` / `RubricPractice.tsx` lists parameterized by
@@ -134,7 +140,7 @@ Workers via OpenNext. Canonical origin:
   platform API only, no slashes (owner standard Dec 24, 2026);
   language/IR/runtime/ML library named inside units only; not a registry section
   (`GPU_PLATFORMS_DEF`), assessment progress section `gpu-platforms`,
-  reference tables in `src/lib/study/gpu/platform-*.ts`, lectures
+  reference tables in `content/study/gpu/platform-*.ts`, lectures
   under R2 `gpu-platforms/<family>/<platform>/` via
   `/api/gpu-platform/[family]/[platform]/[file]`.
 - DSA Visualize tab (`extraTabs` seam in `DsaSection`, deep link
