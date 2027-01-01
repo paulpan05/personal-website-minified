@@ -357,7 +357,7 @@
      "id": "GM1-Q1",
      "question": "Woolf's gig-lamps image argues that fiction should primarily follow what?",
      "options": [
-      "Impressions as they register on consciousness",
+      "Impressions registering on consciousness",
       "The moral lessons a narrator draws at the end",
       "The documented facts of a character's career and income",
       "A symmetrical sequence of external incidents and scenes"
@@ -377,7 +377,7 @@
      "options": [
       "They share one style and one politics across Europe",
       "They reject experiment with literary form",
-      "Their programmes conflict, so no single checklist fits them all",
+      "Their programmes conflict, so no single checklist of style or politics fits them all",
       "They agree that museums and libraries should be preserved intact"
      ],
      "correct": 2,
@@ -404,7 +404,7 @@
       "Restricting it to London and Paris after 1910 in particular",
       "Removing politics and empire from the study of form",
       "Treating manifestos as neutral reports",
-      "Admitting multiple modernities across regions and periods"
+      "Multiple modernities across regions"
      ],
      "correct": 3,
      "explanation": "Planetary modernisms loosens the single European period frame.",
@@ -420,7 +420,7 @@
      "question": "A manifesto is best read as which kind of document?",
      "options": [
       "A private diary entry not meant for other readers",
-      "An argument and advertisement for a programme",
+      "A programme argued and advertised",
       "A legal contract binding its signatories",
       "A neutral census of current literary practice and taste"
      ],
@@ -869,7 +869,7 @@
       "Confirming Gabriel's superiority to his wife",
       "Resolving the party's political argument",
       "Introducing a new character at the close",
-      "Widening from one room to living and dead"
+      "From one room to living and dead"
      ],
      "correct": 3,
      "explanation": "The passage expands to all Ireland and dissolves Gabriel's separateness.",
@@ -922,7 +922,7 @@
      "options": [
       "The decline of newspaper publishing",
       "Memory replacing present action in large part",
-      "Simultaneity across a city at one hour",
+      "Simultaneity across one city hour",
       "A single hero's journey in straight lines"
      ],
      "correct": 2,
@@ -1417,7 +1417,7 @@
      "id": "GM3-Q4",
      "question": "Big Ben's striking functions in the novel mainly to do what?",
      "options": [
-      "Link separate minds to shared public time",
+      "Link minds to shared public time",
       "Signal that Clarissa is late for lunch with Peter",
       "Replace narration during party scenes",
       "End each chapter with a moral summary for readers"
@@ -1438,7 +1438,7 @@
       "Copies of scenes from earlier novels",
       "Neutral backdrops for private feeling and memory",
       "Symbols with little social content",
-      "Political spaces, public and private negotiated"
+      "Public-private political spaces"
      ],
      "correct": 3,
      "explanation": "Public and private spheres are negotiated, not separated.",
@@ -1873,7 +1873,7 @@
      "options": [
       "Pound's dedication to Eliot as the better craftsman",
       "A weather report from April 1922",
-      "Chaucer's spring opening of renewal",
+      "Chaucerian spring renewal",
       "A music-hall song about London rain and fog"
      ],
      "correct": 2,
@@ -1889,7 +1889,7 @@
      "id": "GM4-Q2",
      "question": "Eliot's notes to The Waste Land are best treated as what?",
      "options": [
-      "A guide that also performs and misleads",
+      "A performing, misleading guide",
       "A complete key decoding line after line and allusion",
       "A translation of foreign passages into English",
       "A later addition by his publishers"
@@ -1928,7 +1928,7 @@
       "A result of poor printing technology",
       "Invented by later university syllabuses and examinations",
       "Imposed by government censorship boards and courts",
-      "Produced and marketed by elites and editions"
+      "Produced and marketed by elites"
      ],
      "correct": 3,
      "explanation": "Patrons, magazines, and limited editions shaped difficulty.",
@@ -1963,7 +1963,7 @@
      "options": [
       "Skip the poem's difficult passages in large part",
       "Memorise several languages before reading",
-      "Experience cultural fragmentation directly",
+      "Feel cultural fragmentation",
       "Treat the poem as a scholarly edition"
      ],
      "correct": 2,
@@ -2375,7 +2375,7 @@
      "id": "GM5-Q1",
      "question": "The dread of The Metamorphosis comes chiefly from which contrast?",
      "options": [
-      "Calm procedural narration of the impossible",
+      "Calm narration of the impossible",
       "A narrator who constantly explains symbols to readers",
       "Gregor's speeches defending his new body",
       "Violent scenes described in graphic, sensational detail"
@@ -3586,12 +3586,12 @@
     "sixtySeconds": "Mayakovsky breaks lyric decorum, Shklovsky names defamiliarisation, Akhmatova mourns in memorised verse, Bulgakov satirises Moscow through a devil. Experiment meets revolution, then terror."
    },
    "primary": {
-    "work": "Vladimir Mayakovsky, A Cloud in Trousers (1915), prologue and Part 1; Anna Akhmatova, Requiem (1935–40), ‘Dedication’, ‘Introduction’, and prison-queue poems; Mikhail Bulgakov, The Master and Margarita, chapters 1–2; Viktor Shklovsky, Art as Technique (1917), complete essay",
+    "work": "Vladimir Mayakovsky, A Cloud in Trousers (1915), prologue and Part 1; Anna Akhmatova, Requiem (1935–40), ‘Instead of a Preface’ (prose, 1957), ‘Dedication’, and ‘Introduction’; Mikhail Bulgakov, The Master and Margarita, chapters 1–2; Viktor Shklovsky, Art as Technique (1917), complete essay",
     "edition": "Mayakovsky, Selected Poems, trans. James H. McGavran III (Northwestern University Press), as The Cloud in Pants; Requiem trans. Judith Hemschemeyer (Zephyr Press); Master and Margarita trans. Richard Pevear and Larissa Volokhonsky (Penguin); Shklovsky trans. Lee T. Lemon and Marion J. Reis (University of Nebraska Press)",
     "translator": "James H. McGavran III (Mayakovsky); Judith Hemschemeyer (Akhmatova); Richard Pevear and Larissa Volokhonsky (Bulgakov); Lee T. Lemon and Marion J. Reis (Shklovsky)",
     "rights": "in-copyright-brief-quote",
     "excerpt": null,
-    "readingNote": "Read the named parts in the named translations from library copies: Mayakovsky's prologue and Part 1, Akhmatova's ‘Dedication’, ‘Introduction’, and prison-queue poems, Bulgakov's chapters 1–2, and Shklovsky's essay complete. No excerpt is reproduced: translations are in copyright and wording is not quoted from memory. Mayakovsky's original is public domain in Russia, but that does not license a modern translation; Akhmatova and Bulgakov are quoted only briefly in class discussion."
+    "readingNote": "Read the named parts in the named translations from library copies: Mayakovsky's prologue and Part 1, Akhmatova's ‘Instead of a Preface’, ‘Dedication’, and ‘Introduction’, Bulgakov's chapters 1–2, and Shklovsky's essay complete. No excerpt is reproduced: translations are in copyright and wording is not quoted from memory. Mayakovsky's original is public domain in Russia, but that does not license a modern translation; Akhmatova and Bulgakov are quoted only briefly in class discussion."
    },
    "sections": [
     {
@@ -3641,11 +3641,11 @@
        ]
       },
       {
-       "text": "Requiem's prison-queue scenes name mothers and wives waiting for news, making witness a poetic duty.",
+       "text": "In ‘Instead of a Preface’ Akhmatova recalls seventeen months in Leningrad prison queues and a woman asking whether this could be described; the ‘Dedication’ then gathers the waiting women into collective witness.",
        "sourceRefs": [
         {
          "sourceId": "russian-primaries",
-         "locator": "Requiem, ‘Dedication’, ‘Introduction’, and prison-queue poems"
+         "locator": "Requiem, ‘Instead of a Preface’, ‘Dedication’, and ‘Introduction’"
         }
        ]
       },
@@ -3698,11 +3698,15 @@
      "title": "How it has been read",
      "bullets": [
       {
-       "text": "Victor Erlich's history of Russian Formalism traces its doctrines, debates, and suppression as a school.",
+       "text": "Victor Erlich's history of Russian Formalism traces its doctrines, debates, and suppression as a school, including the Marxist critics who named its limits: Leon Trotsky, in Literature and Revolution (1924), granted Formalist technique its use but treated form-analysis as partial and subsidiary to art's social function, and P. N. Medvedev's The Formal Method in Literary Scholarship (1928) argued that devices and words carry social evaluation, so literariness cannot be sealed off from social life.",
        "sourceRefs": [
         {
          "sourceId": "erlich-formalism",
-         "locator": "history and doctrine of Russian Formalism, its debates and suppression"
+         "locator": "history and doctrine of Russian Formalism, its debates with Marxist critics including Trotsky, and its suppression"
+        },
+        {
+         "sourceId": "medvedev-formal-method",
+         "locator": "critique of Formalism: literary devices as socially evaluated material, against sealing literariness off from social life"
         }
        ]
       },
@@ -3790,7 +3794,7 @@
    "sources": [
     {
      "id": "russian-primaries",
-     "title": "A Cloud in Trousers prologue and Part 1; Requiem ‘Dedication’, ‘Introduction’, and prison-queue poems; The Master and Margarita chapters 1–2; Art as Technique",
+     "title": "A Cloud in Trousers prologue and Part 1; Requiem ‘Instead of a Preface’, ‘Dedication’, and ‘Introduction’; The Master and Margarita chapters 1–2; Art as Technique",
      "author": "Mayakovsky, trans. James H. McGavran III; Akhmatova, trans. Judith Hemschemeyer; Bulgakov, trans. Richard Pevear and Larissa Volokhonsky; Shklovsky, trans. Lee T. Lemon and Marion J. Reis",
      "publisher": "Northwestern University Press; Zephyr Press; Penguin; University of Nebraska Press",
      "kind": "primary-text"
@@ -3799,7 +3803,14 @@
      "id": "erlich-formalism",
      "title": "Russian Formalism: History-Doctrine",
      "author": "Victor Erlich",
-     "publisher": "Yale University Press (1955, revised 1981)",
+     "publisher": "Mouton, The Hague (first edition 1955; revised editions followed, including Yale University Press, 1981)",
+     "kind": "academic-book"
+    },
+    {
+     "id": "medvedev-formal-method",
+     "title": "The Formal Method in Literary Scholarship: A Critical Introduction to Sociological Poetics",
+     "author": "P. N. Medvedev",
+     "publisher": "Johns Hopkins University Press (1978 English translation by Albert J. Wehrle; first published 1928)",
      "kind": "academic-book"
     },
     {
@@ -3813,7 +3824,7 @@
      "id": "janecek-look",
      "title": "The Look of Russian Literature: Avant-Garde Visual Experiments, 1900-1930",
      "author": "Gerald Janecek",
-     "publisher": "Princeton University Press (1996)",
+     "publisher": "Princeton University Press (1984)",
      "kind": "academic-book"
     },
     {
@@ -3850,7 +3861,7 @@
     {
      "id": "GM8-C3",
      "front": "What does Woland expose in Moscow?",
-     "back": "Literary officials first (Berlioz in chapter 1); housing and other bureaucracies in later chapters.",
+     "back": "Literary officials in the opening: Berlioz of MASSOLIT, in chapter 1.",
      "sourceRefs": [
       {
        "sourceId": "russian-primaries",
@@ -3913,7 +3924,7 @@
     },
     {
      "id": "GM8-Q2",
-     "question": "Requiem's prison-queue scenes make poetry perform which duty?",
+     "question": "‘Instead of a Preface’ and the ‘Dedication’ make poetry perform which duty?",
      "options": [
       "Witness for the arrested and their families",
       "Instruction in futurist typography",
@@ -3925,7 +3936,7 @@
      "sourceRefs": [
       {
        "sourceId": "russian-primaries",
-       "locator": "Requiem, ‘Dedication’, ‘Introduction’, and prison-queue poems"
+       "locator": "Requiem, ‘Instead of a Preface’, ‘Dedication’, and ‘Introduction’"
       }
      ]
     },
@@ -3985,10 +3996,10 @@
     },
     {
      "id": "GM8-Q6",
-     "question": "By the 1930s, official literary doctrine in the USSR was what?",
+     "question": "By the 1930s, which method were Soviet writers required to follow?",
      "options": [
       "Futurist performance in streets, cabarets, and factories",
-      "Socialist realism, enforced by the state as official doctrine",
+      "Socialist realism, prescribed for writers by the Writers' Union and the state",
       "Formalism taught in schools",
       "Free publication of Bulgakov's novel and Akhmatova's poems"
      ],
@@ -4045,13 +4056,13 @@
     ],
     "modelAnswer": {
      "claim": "In Requiem, defamiliarisation works by witness: the prison queue, made strange by plain naming, slows perception of a scene terror had normalised.",
-     "evidence": "One passage: the ‘Introduction’ to Requiem, with its prison-queue scene of mothers and wives waiting for news of the arrested. The queue is familiar; plain naming and repeated waiting slow perception until a scene terror had normalised becomes strange again. That is Shklovsky's device at work, applied to witness rather than to a stone or a chair.",
-     "counter": "Device analysis cannot explain censorship, arrest, or why Requiem was memorised and Bulgakov unpublished until the 1960s. Formalism explains the how of these texts, not the historical risk that shaped their survival."
+     "evidence": "One passage: ‘Instead of a Preface’ to Requiem (in Judith Hemschemeyer's translation), where Akhmatova recalls seventeen months in Leningrad prison queues and answers a fellow waiter's whispered question — could this be described? — with a promise that she can. The ‘Dedication’ then turns those waiting women into the poem's collective addressees. Plain naming slows perception until a scene terror had normalised becomes strange again: Shklovsky's device at work, applied to witness rather than to a stone or a chair.",
+     "counter": "Device analysis cannot explain censorship, arrest, or why Requiem was memorised and The Master and Margarita — unlike Bulgakov's earlier published work, such as parts of The White Guard in 1924–25 — waited until 1966–67 for censored publication. Formalism explains the how of these texts, not the historical risk that shaped their survival."
     },
     "sourceRefs": [
      {
       "sourceId": "russian-primaries",
-      "locator": "Requiem, ‘Dedication’, ‘Introduction’, and prison-queue poems"
+      "locator": "Requiem, ‘Instead of a Preface’, ‘Dedication’, and ‘Introduction’"
      },
      {
       "sourceId": "erlich-formalism",

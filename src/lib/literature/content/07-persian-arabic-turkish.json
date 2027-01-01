@@ -325,7 +325,7 @@
       "A closing boast about the poet's own martial courage",
       "A journey section describing the poet's camel in detail",
       "A praise section addressed to a generous tribal patron for protection",
-      "A halt at a ruined campsite recalling a departed beloved"
+      "A halt at a ruined campsite, recalling the departed beloved and her tribe's traces"
      ],
      "correct": 3,
      "explanation": "The nasib opens the ode at the abandoned encampment; journey and boast or praise follow.",
@@ -342,7 +342,7 @@
      "options": [
       "A single metre and rhyme sustained through the whole ode",
       "Short prose summaries placed between groups of performed verses",
-      "A change of narrator at the start of every new section",
+      "A change of narrator, setting and audience at every new section of the ode",
       "A different rhyme scheme chosen afresh for each line"
      ],
      "correct": 0,
@@ -359,7 +359,7 @@
      "question": "Tarafa's extended camel description chiefly demonstrates what?",
      "options": [
       "Knowledge of caravan tolls and market prices in Yemen",
-      "A rejection of the inherited structure of the early ode",
+      "A rejection of the inherited ode structure in favour of courtly praise poetry",
       "Exact knowledge of the animal on which survival depended",
       "A wish to abandon tribal life for city comfort and court patronage"
      ],
@@ -836,7 +836,7 @@
      "id": "PA2-Q1",
      "question": "The printed order of suras is best described as which of these?",
      "options": [
-      "Strictly chronological by date of first recitation",
+      "Strictly chronological, by the date each sura was first recited in Mecca or Medina",
       "Roughly longest to shortest after the opening chapter",
       "Alphabetical by the first word of each chapter heading",
       "Arranged by the city where each was first written"
@@ -874,7 +874,7 @@
      "options": [
       "It contains little direct speech or reported dialogue",
       "It avoids dreams, signs and acts of recognition",
-      "It is cast as a sequence of short prose couplets",
+      "It is cast as short rhymed couplets, each closing with a repeated refrain",
       "It sustains one continuous narrative with dialogue"
      ],
      "correct": 3,
@@ -1348,7 +1348,7 @@
      "question": "In a maqama, the main action is best described as what?",
      "options": [
       "A battle between rival tribes over desert wells and grazing land",
-      "A pilgrimage journey narrated day by day in prose",
+      "A pilgrimage journey narrated day by day, shrine by shrine, in plain prose",
       "A court trial recorded verbatim by a secretary",
       "A verbal performance that wins reward and admiration"
      ],
@@ -1402,7 +1402,7 @@
      "question": "Saj is best defined as which prose technique?",
      "options": [
       "Dialogue transcribed exactly as it was spoken in the marketplace",
-      "Verse in which every line shares one end-rhyme",
+      "Verse in which every line shares one end-rhyme and a repeated refrain",
       "Rhymed prose built from balanced, echoing clauses",
       "Unrhymed prose written in very short sentences"
      ],
@@ -1896,8 +1896,8 @@
      "id": "PA4-Q4",
      "question": "Dick Davis's reading of the epic emphasises what?",
      "options": [
-      "The poem as a manual of court etiquette and ceremony",
-      "Unbroken celebration of every king Ferdowsi names",
+      "A manual of court etiquette",
+      "Unbroken celebration of every king Ferdowsi names, from Kayumars to Yazdegerd",
       "Rostam as a comic figure in a satirical court epic of manners",
       "Kingship repeatedly failing and provoking resistance"
      ],
@@ -2351,10 +2351,10 @@
       "The opening couplet, rhyming in both lines, that names the beloved",
       "A prose anecdote inserted between verse passages",
       "The poet's pen name placed in the final couplet",
-      "A refrain repeated after the rhyme in each couplet"
+      "The refrain word or phrase repeated after the rhyme at each couplet's end"
      ],
      "correct": 3,
-     "explanation": "Rhyme plus refrain bind semi-independent couplets together.",
+     "explanation": "Where a radif is used, rhyme plus refrain bind the semi-independent couplets together.",
      "sourceRefs": [
       {
        "sourceId": "meisami-court-poetry",
@@ -2870,7 +2870,7 @@
      "question": "Shahrazad's cliffhangers function chiefly as which device?",
      "options": [
       "A survival strategy that also generates the frame",
-      "A legal argument presented to the king's judges",
+      "A legal argument presented to the king's judges in defence of the vizier's daughter",
       "A musical refrain marking the end of each song",
       "A mnemonic for reciting genealogies of kings and their ancestors"
      ],
@@ -3446,7 +3446,7 @@
      "question": "Claims that troubadour lyric derives from Andalusi forms are best treated how?",
      "options": [
       "As implausible, since Iberia and Provence had little contact",
-      "As debated: contact clear, direct descent unproven",
+      "Debated: contact clear, descent unproven",
       "As proven by the existence of love poetry alone",
       "As proven wherever love lyric appears in Provence"
      ],
@@ -3540,34 +3540,34 @@
    "code": "PA8",
    "slug": "ottoman-turkish-divan-folk",
    "title": "Ottoman Turkish Literature: Divan Poetry and Folk Tradition",
-   "question": "How did a trilingual (Turkish/Persian/Arabic) divan system of court poetry coexist with Turkish folk forms — âşık poetry, Yunus Emre's Sufi verse, Karagöz shadow theatre, and folk tale?",
+   "question": "How did a multilingual divan system of court poetry — Ottoman Turkish, with Persian and Arabic also in use as literary languages — coexist with Turkish folk forms: âşık poetry, Yunus Emre's Sufi verse, Karagöz shadow theatre, and folk tale?",
    "prereqs": [
     "PA5"
    ],
    "hours": 7,
    "accelerated": false,
    "entry": {
-    "invitation": "At court, poets wrote gazels in a Turkish woven with Persian and Arabic; in towns and villages, minstrels sang in syllabic Turkish to a saz, a long-necked lute.",
+    "invitation": "At court, poets wrote gazels — short lyric poems in couplets — in Ottoman Turkish woven with Persian and Arabic words; in towns and villages, âşık minstrels sang in syllabic Turkish to a saz, a long-necked lute.",
     "whyItMatters": "Ottoman literature is often reduced to court poetry alone. Seeing divan and folk systems together, in dialogue and tension, explains both classical Turkish and modern Turkish literature.",
-    "shortAnswer": "Divan poetry was the courtly system of the Ottoman Empire, named for the collected volume, or divan, in which a poet's works were arranged. Its gazel adapts the Persian ghazal, the short lyric of semi-independent couplets bound by rhyme and refrain: couplets in aruz, quantitative metre borrowed through Persian, in an Ottoman Turkish rich with Persian and Arabic vocabulary and imagery. Baki, Fuzuli, Nedim and Seyh Galib each bend the system: Fuzuli writes in Azerbaijani and Ottoman Turkish as well as Persian and Arabic, Nedim brings Istanbul pleasure and the tulip age into the gazel, Galib turns it toward Sufi allegory. Alongside the court ran other systems. Asik minstrels (wandering singer-poets) sang syllabic verse in forms such as kosma and semai, accompanying themselves and competing in improvised duels. Yunus Emre's Sufi poems in plain Turkish were sung for centuries outside court control. Karagoz shadow theatre satirised every estate in the empire, and tales such as Dede Korkut preserved older Turkic heroic worlds. These systems borrowed from each other constantly; the boundary was social as much as literary.",
+    "shortAnswer": "Divan poetry was the courtly system of the Ottoman Empire, named for the divan, a poet's collected volume. Its main lyric, the gazel, adapts the Persian ghazal: couplets that can stand fairly independently, linked by a single rhyme; a refrain after the rhyme is common but optional. Gazels use aruz, metre built from long and short syllables, borrowed through Persian, in Ottoman Turkish — Turkish in structure, rich in Persian and Arabic vocabulary, at a court where Persian and Arabic were themselves literary languages. Bâkî (1526–1600), Fuzûlî (c. 1483–1556), Nedim (c. 1681–1730) and Şeyh Gâlib (1757–1799) each bend the system: Fuzûlî also writes in Azerbaijani Turkish, Persian and Arabic; Nedim brings Istanbul pleasure into the gazel; Gâlib turns it toward Sufi allegory. Alongside the court, âşık minstrels sang syllabic forms such as koşma and semâî to the saz — the 17th-century Karacaoğlan is credited with the eleven-syllable koşma 'Ela gözlüm ben bu elden gidersem'. Yunus Emre (c. 1238–c. 1320) wrote Sufi poems in plain Turkish sung for centuries outside court control, but not in one folk form only: his attributed corpus includes couplet and gazel-form poems, some in aruz. Karagöz shadow theatre satirised every estate, and Dede Korkut preserved older Turkic heroic worlds. The systems borrowed constantly; the boundary was social as much as literary.",
     "canSay": [
-     "Divan gazels adapt the Persian ghazal in aruz metre and a trilingual Ottoman Turkish.",
-     "Asik minstrels, Yunus Emre, Karagoz and Dede Korkut form parallel folk and Sufi systems.",
+     "Divan gazels adapt the Persian ghazal in aruz metre, in Ottoman Turkish rich in Persian and Arabic vocabulary.",
+     "Âşık minstrels such as Karacaoğlan, Yunus Emre (in syllabic and also couplet/gazel forms, some aruz), Karagöz and Dede Korkut form parallel folk and Sufi systems.",
      "Court and folk traditions borrowed from each other; the boundary was social as much as literary."
     ],
     "shouldNotClaim": [
      "Do not call divan poetry mere imitation of Persian; Ottoman poets reworked the system for Istanbul and Turkish.",
      "Do not treat folk forms as untouched or purely oral; many were written down, printed and reshaped over centuries."
     ],
-    "sixtySeconds": "Ottoman court poets wrote gazels in aruz metre and trilingual Turkish, while asik minstrels sang syllabic verse and Yunus Emre's Sufi poems circulated in plain Turkish. Karagoz theatre and Dede Korkut complete the picture. The systems coexisted and borrowed constantly."
+    "sixtySeconds": "Ottoman court poets wrote gazels — short couplet lyrics in aruz metre, in Ottoman Turkish rich in Persian and Arabic words — while âşık minstrels such as the 17th-century Karacaoğlan sang syllabic verse — his koşma 'Ela gözlüm ben bu elden gidersem' is the named example here — and Yunus Emre's (c. 1238–c. 1320) Sufi poems, in syllabic quatrains but also couplet and gazel forms, some in aruz, circulated in plain Turkish. Karagöz theatre and Dede Korkut complete the picture. The systems coexisted and borrowed constantly."
    },
    "primary": {
-    "work": "Divan selections (Baki, Fuzuli, Nedim, Seyh Galib); Yunus Emre selections; The Book of Dede Korkut (excerpt)",
-    "edition": "Ottoman Lyric Poetry: An Anthology, ed. and trans. Walter G. Andrews, Najaat Black and Mehmet Kalpakli (University of Washington Press); Yunus Emre, trans. Talat Sait Halman; The Book of Dede Korkut, trans. Geoffrey Lewis (Penguin)",
-    "translator": "Walter G. Andrews, Najaat Black and Mehmet Kalpakli; Talat Sait Halman; Geoffrey Lewis",
+    "work": "Divan selections (Bâkî, Fuzûlî, Nedim, Şeyh Gâlib); Yunus Emre selections; The Book of Dede Korkut (excerpt)",
+    "edition": "Ottoman Lyric Poetry: An Anthology, ed. and trans. Walter G. Andrews, Najaat Black and Mehmet Kalpaklı (University of Washington Press); Yunus Emre, trans. Talat Sait Halman; The Book of Dede Korkut, trans. Geoffrey Lewis (Penguin)",
+    "translator": "Walter G. Andrews, Najaat Black and Mehmet Kalpaklı; Talat Sait Halman; Geoffrey Lewis",
     "rights": "in-copyright-brief-quote",
     "excerpt": null,
-    "readingNote": "Read divan selections in the Andrews anthology beside Yunus Emre in Halman and a Dede Korkut episode in Lewis, excerpt-first. Compare one gazel's imagery with a kosma stanza to hear the two systems side by side. All three translations are in copyright: quote briefly."
+    "readingNote": "Read divan selections in the Andrews anthology beside Yunus Emre in Halman and a Dede Korkut episode in Lewis, excerpt-first. Compare one gazel's imagery with a koşma stanza — Karacaoğlan's 'Ela gözlüm ben bu elden gidersem' is the example named in this module — to hear the two systems side by side, and check which form (syllabic quatrain, couplet or gazel, syllabic or aruz) the Yunus Emre poem you choose actually uses. All three translations are in copyright: quote briefly."
    },
    "sections": [
     {
@@ -3579,7 +3579,7 @@
        "sourceRefs": [
         {
          "sourceId": "andrews-poetrys-voice",
-         "locator": "the Baki, Nedim and Galib chapters, on the gazel and Ottoman social order"
+         "locator": "ch. 1, 'The Gazel: Meaning and Tradition', and ch. 7, 'Ecology of the Song' (the book is organised by theme and voice, not by poet)"
         }
        ]
       },
@@ -3593,11 +3593,11 @@
        ]
       },
       {
-       "text": "Nineteenth-century reforms and print began to shift prestige from divan forms toward new genres, setting up the modern Turkish novel.",
+       "text": "Nineteenth-century Tanzimat reforms (from 1839) and expanding print began to shift prestige from divan forms toward new genres, setting up the modern Turkish novel.",
        "sourceRefs": [
         {
          "sourceId": "cambridge-turkey",
-         "locator": "vol. 3, the Tanzimat reform and print chapters"
+         "locator": "vol. 4, Turkey in the Modern World, ch. 2, 'The Tanzimat' (Findley), and ch. 17, 'The Novel in Turkish' (Göknar) — vol. 3 (1603–1839) ends as the Tanzimat begins"
         }
        ]
       }
@@ -3617,7 +3617,7 @@
        ]
       },
       {
-       "text": "Yunus Emre addresses God and the soul in plain Turkish quatrains meant to be sung and remembered, not parsed at court.",
+       "text": "Yunus Emre (c. 1238–c. 1320) addresses God and the soul in plain Turkish meant to be sung and remembered, not parsed at court — in syllabic quatrains, but also in couplet and gazel-form poems, some of them in aruz, so form alone does not place him outside the courtly system.",
        "sourceRefs": [
         {
          "sourceId": "halman-yunus-emre",
@@ -3626,11 +3626,11 @@
        ]
       },
       {
-       "text": "Karagoz and Hacivat, the shadow-play pair, stage class, region and dialect as comedy, satirising officials and pretension.",
+       "text": "Karagöz and Hacivat, the shadow-play pair, stage class, region and dialect as comedy, satirising officials and pretension.",
        "sourceRefs": [
         {
          "sourceId": "cambridge-turkey",
-         "locator": "the Karagoz and popular-theatre discussions in vols. 2-3"
+         "locator": "vols. 2-3, popular-theatre sections on Karagöz (index: Karagöz, Hacivat)"
         }
        ]
       }
@@ -3645,21 +3645,21 @@
        "sourceRefs": [
         {
          "sourceId": "andrews-poetrys-voice",
-         "locator": "the chapters on aruz metre, rhyme and the gazel's couplets"
+         "locator": "ch. 1, 'The Gazel: Meaning and Tradition', on the gazel's form, rhyme and couplets"
         }
        ]
       },
       {
-       "text": "Folk kosma uses syllable counting, typically eleven syllables in quatrains, suited to Turkish stress and song.",
+       "text": "Folk koşma uses syllable counting, typically eleven syllables in quatrains, suited to Turkish stress and song: Karacaoğlan, the 17th-century âşık (exact dates uncertain), is credited with the koşma beginning 'Ela gözlüm ben bu elden gidersem', whose eleven-syllable lines address the beloved he is leaving.",
        "sourceRefs": [
         {
          "sourceId": "cambridge-turkey",
-         "locator": "the folk-literature and asik-poetry discussions in vols. 2-3"
+         "locator": "vols. 2-3, literary-culture chapters, sections on âşık poetry and koşma (index: âşık, koşma)"
         }
        ]
       },
       {
-       "text": "The gazel keeps couplet independence and the poet's pen name, as in the Persian ghazal.",
+       "text": "The gazel keeps semi-independent couplets, a single rhyme (with an optional repeated refrain after it), and the poet's pen name in the closing couplet, as in the Persian ghazal.",
        "sourceRefs": [
         {
          "sourceId": "andrews-anthology",
@@ -3678,16 +3678,16 @@
        "sourceRefs": [
         {
          "sourceId": "andrews-poetrys-voice",
-         "locator": "the Baki, Nedim and Galib chapters, on the gazel and Ottoman social order"
+         "locator": "ch. 5, 'The Voice of Power and Authority', and ch. 7, 'Ecology of the Song' (thematic chapters, not poet chapters)"
         }
        ]
       },
       {
-       "text": "Victoria Rowe Holbrook reads Seyh Galib and Turkish modernity through mystic romance and the unreadable shores of love.",
+       "text": "Victoria Rowe Holbrook argues that Şeyh Gâlib's Beauty and Love (1783), a mystic romance in verse, already stages Ottoman debates about where language comes from, how a poet makes imagery, and who may interpret when God's word is law — debates later buried when republican alphabet and language reform cut modern Turkish literature off from its Ottoman past and when revolutionary and Orientalist polemic de-aestheticised Ottoman poetry. Recovering that poetics, for her, is how Turkish modernity's supposed break with the East is itself put in question.",
        "sourceRefs": [
         {
          "sourceId": "holbrook-unreadable-shores",
-         "locator": "the Seyh Galib chapters, on Beauty and Love as mystic romance"
+         "locator": "on Beauty and Love (1783) as mystic romance, Ottoman debates on language and imagery, and the de-aestheticising of Ottoman poetry"
         }
        ]
       },
@@ -3711,7 +3711,7 @@
        "sourceRefs": [
         {
          "sourceId": "cambridge-turkey",
-         "locator": "the folk-literature and asik-poetry discussions in vols. 2-3"
+         "locator": "vols. 2-3, literary-culture chapters, sections on âşık poetry and koşma (index: âşık, koşma)"
         },
         {
          "sourceId": "lewis-dede-korkut",
@@ -3733,23 +3733,23 @@
    ],
    "diagram": {
     "kind": "compare",
-    "title": "Divan gazel beside folk kosma",
+    "title": "Divan gazel beside folk koşma",
     "caption": "Two metrical and social systems, in constant exchange.",
     "items": [
      {
       "label": "Gazel",
-      "detail": "Couplets in aruz metre; Persianate imagery; poet's pen name at the close."
+      "detail": "Couplets in aruz metre; one rhyme, optional refrain; Persianate imagery; pen name at the close."
      },
      {
-      "label": "Kosma",
-      "detail": "Syllabic quatrains, often eleven syllables; sung by asik minstrels."
+      "label": "Koşma",
+      "detail": "Syllabic quatrains, often eleven syllables; sung by âşık minstrels — e.g. Karacaoğlan's 'Ela gözlüm ben bu elden gidersem'."
      },
      {
       "label": "Yunus Emre",
-      "detail": "Plain Turkish Sufi quatrains, sung for centuries outside court."
+      "detail": "Plain Turkish Sufi verse (c. 1238–c. 1320): syllabic quatrains, and also couplet/gazel forms, some in aruz."
      },
      {
-      "label": "Karagoz",
+      "label": "Karagöz",
       "detail": "Shadow theatre satirising estates, dialects and officials."
      }
     ]
@@ -3771,15 +3771,15 @@
     },
     {
      "id": "cambridge-turkey",
-     "title": "The Cambridge History of Turkey, vols. 2-3",
-     "author": "Suraiya Faroqhi et al. (eds.)",
+     "title": "The Cambridge History of Turkey, vols. 2–4",
+     "author": "Suraiya Faroqhi, Kate Fleet and Reşat Kasaba (eds.)",
      "publisher": "Cambridge University Press",
      "kind": "academic-book"
     },
     {
      "id": "andrews-anthology",
      "title": "Ottoman Lyric Poetry: An Anthology",
-     "author": "Walter G. Andrews, Najaat Black and Mehmet Kalpakli (eds. and trans.)",
+     "author": "Walter G. Andrews, Najaat Black and Mehmet Kalpaklı (eds. and trans.)",
      "publisher": "University of Washington Press",
      "kind": "primary-text"
     },
@@ -3806,7 +3806,7 @@
      "sourceRefs": [
       {
        "sourceId": "andrews-poetrys-voice",
-       "locator": "the Baki, Nedim and Galib chapters, on the gazel and Ottoman social order"
+       "locator": "ch. 1, 'The Gazel: Meaning and Tradition'"
       }
      ]
     },
@@ -3817,25 +3817,25 @@
      "sourceRefs": [
       {
        "sourceId": "andrews-poetrys-voice",
-       "locator": "the chapters on aruz metre, rhyme and the gazel's couplets"
+       "locator": "ch. 1, 'The Gazel: Meaning and Tradition', on the gazel's form and metre"
       }
      ]
     },
     {
      "id": "PA8-C3",
-     "front": "How does kosma metre work?",
-     "back": "By counting syllables, typically eleven to a line in quatrains, suited to Turkish song.",
+     "front": "How does koşma metre work?",
+     "back": "By counting syllables, typically eleven to a line in quatrains, suited to Turkish song — as in Karacaoğlan's koşma 'Ela gözlüm ben bu elden gidersem'.",
      "sourceRefs": [
       {
        "sourceId": "cambridge-turkey",
-       "locator": "the folk-literature and asik-poetry discussions in vols. 2-3"
+       "locator": "vols. 2-3, literary-culture chapters, sections on âşık poetry and koşma (index: âşık, koşma)"
       }
      ]
     },
     {
      "id": "PA8-C4",
      "front": "Why does Yunus Emre matter beside the divan poets?",
-     "back": "His plain Turkish Sufi verse was sung for centuries outside court control.",
+     "back": "His plain Turkish Sufi verse (c. 1238–c. 1320) was sung for centuries outside court control, yet it uses couplet and gazel forms and sometimes aruz as well as syllabic quatrains, so he straddles the folk/court contrast.",
      "sourceRefs": [
       {
        "sourceId": "halman-yunus-emre",
@@ -3850,18 +3850,18 @@
      "sourceRefs": [
       {
        "sourceId": "andrews-poetrys-voice",
-       "locator": "the Baki, Nedim and Galib chapters, on the gazel and Ottoman social order"
+       "locator": "ch. 5, 'The Voice of Power and Authority', and ch. 7, 'Ecology of the Song'"
       }
      ]
     },
     {
      "id": "PA8-C6",
-     "front": "What is Karagoz?",
+     "front": "What is Karagöz?",
      "back": "Shadow theatre whose stock figures satirise estates, dialects and officials.",
      "sourceRefs": [
       {
        "sourceId": "cambridge-turkey",
-       "locator": "the Karagoz and popular-theatre discussions in vols. 2-3"
+       "locator": "vols. 2-3, popular-theatre sections on Karagöz (index: Karagöz, Hacivat)"
       }
      ]
     }
@@ -3881,7 +3881,7 @@
      "sourceRefs": [
       {
        "sourceId": "andrews-poetrys-voice",
-       "locator": "the Baki, Nedim and Galib chapters, on the gazel and Ottoman social order"
+       "locator": "ch. 1, 'The Gazel: Meaning and Tradition'"
       }
      ]
     },
@@ -3899,7 +3899,7 @@
      "sourceRefs": [
       {
        "sourceId": "andrews-poetrys-voice",
-       "locator": "the chapters on aruz metre, rhyme and the gazel's couplets"
+       "locator": "ch. 1, 'The Gazel: Meaning and Tradition', on the gazel's form and metre"
       }
      ]
     },
@@ -3931,7 +3931,7 @@
       "Printed in court divans for palace recitation"
      ],
      "correct": 1,
-     "explanation": "Plain diction and song carried it across centuries.",
+     "explanation": "Plain diction and song carried it across centuries — though the corpus also includes couplet and gazel-form poems, some in aruz, not syllabic quatrains alone.",
      "sourceRefs": [
       {
        "sourceId": "halman-yunus-emre",
@@ -3953,13 +3953,13 @@
      "sourceRefs": [
       {
        "sourceId": "andrews-poetrys-voice",
-       "locator": "the Baki, Nedim and Galib chapters, on the gazel and Ottoman social order"
+       "locator": "ch. 5, 'The Voice of Power and Authority', and ch. 7, 'Ecology of the Song'"
       }
      ]
     },
     {
      "id": "PA8-Q6",
-     "question": "Folk kosma typically uses which metrical basis?",
+     "question": "Folk koşma typically uses which metrical basis?",
      "options": [
       "No metre, since minstrels improvised freely",
       "Refrain patterns borrowed from the Arabic qasida",
@@ -3967,19 +3967,19 @@
       "Syllable counting, often eleven syllables a line"
      ],
      "correct": 3,
-     "explanation": "Syllabic quatrains suit Turkish song and the saz.",
+     "explanation": "Syllabic quatrains suit Turkish song and the saz, as in Karacaoğlan's eleven-syllable koşma 'Ela gözlüm ben bu elden gidersem'.",
      "sourceRefs": [
       {
        "sourceId": "cambridge-turkey",
-       "locator": "the folk-literature and asik-poetry discussions in vols. 2-3"
+       "locator": "vols. 2-3, literary-culture chapters, sections on âşık poetry and koşma (index: âşık, koşma)"
       }
      ]
     }
    ],
    "practice": {
     "id": "PA8-P1",
-    "title": "Two systems, one image",
-    "prompt": "Compare the Nedim gazel selection in the Andrews anthology with a Yunus Emre poem in Halman's translation. Show how metre, diction and audience differ between the two systems, using one shared image (rose, wine, beloved, separation) where the selections offer it.",
+    "title": "Two systems, two audiences",
+    "prompt": "Compare the Nedim gazel selection in the Andrews anthology with a Yunus Emre poem in Halman's translation. Show how metre, diction and audience differ between the two systems, grounding the comparison in one concrete image or form of address from each selection (the two need not be the same image) and naming each translator.",
     "answerSections": [
      {
       "id": "claim",
@@ -4018,9 +4018,9 @@
      }
     ],
     "modelAnswer": {
-     "claim": "The two systems make the same image do different social work: in the divan gazel it is parsed by initiates through Persianate convention, while in Yunus Emre's plain Turkish it becomes a sung, communal address.",
-     "evidence": "The gazel's aruz couplets, trilingual vocabulary and semi-independent couplets reward slow, learned reading in the Andrews anthology's translation; Yunus Emre's syllabic quatrains and direct address in Halman's translation reward memory and group singing. Where both selections use separation or the beloved, that formal contrast, not the image alone, carries the meaning.",
-     "counter": "One might call the folk poem simpler and therefore lesser. That mistakes a different social function, memorability and participation, for a failure of art."
+     "claim": "In these selections the court gazel and the Yunus Emre poem address their listeners differently: the gazel's Persianate imagery of the beloved and of Istanbul pleasure asks for learned recognition, while Yunus Emre's plain Turkish direct address to God and the soul asks for communal singing and remembrance.",
+     "evidence": "The Nedim selection, in Andrews, Black and Kalpaklı's translation, works in aruz couplets that stand semi-independently under one rhyme (with a refrain only where the poem chooses one), in Ottoman Turkish rich in Persian and Arabic vocabulary; the Yunus Emre selection, in Halman's translation, uses direct address in plain Turkish meant to be sung and remembered; its metre must be checked poem by poem, since the corpus attributed to Yunus Emre includes couplet and gazel-form poems, some in aruz, alongside syllabic quatrains, so 'syllabic quatrain versus aruz gazel' cannot be assumed as the contrast. The contrast that does hold for these selections is diction and address — not a shared image assumed in advance — and it is that which shows the different social work: slow parsing by initiates in one case, memorised group singing in the other.",
+     "counter": "A strong rival reading stresses that the boundary was porous, not a wall between two sealed worlds: divan poems were also performed and sung in gatherings, Yunus Emre himself wrote couplet and gazel-form poems, some in aruz, and drew on Sufi and Persianate conventions, and the traditions borrowed from each other constantly. That is right about exchange, and this module insists on it; it does not erase the contrast in diction and implied audience (and in metre, where the chosen Yunus poem is in fact syllabic) between these two selections, which is the scope of the claim."
     },
     "sourceRefs": [
      {
@@ -4464,7 +4464,7 @@
      "options": [
       "Each volume to follow a different family in a different city",
       "The narrator to avoid describing Cairo society",
-      "Private change measured against public history",
+      "Private change against public history",
       "Genealogies to replace narrative altogether"
      ],
      "correct": 2,

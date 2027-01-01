@@ -344,7 +344,7 @@
      "id": "CN1-Q2",
      "question": "A xing opening typically works by:",
      "options": [
-      "Presenting an evocative natural image",
+      "Presenting an evocative image from nature first",
       "Listing the ancestral tablets of the clan",
       "Stating a moral in plain prose",
       "Naming the reigning king first"
@@ -807,8 +807,8 @@
      "question": "Li Sao's speaker presents himself chiefly as:",
      "options": [
       "A loyal minister, slandered and exiled",
-      "A court jester mocking the king",
-      "A victorious general home from war",
+      "A court jester mocking the king before courtiers",
+      "A victorious general returning home from the war",
       "A travelling merchant seeking silk and credit"
      ],
      "correct": 0,
@@ -878,7 +878,7 @@
      "id": "CN2-Q5",
      "question": "Hawkes's introduction emphasises:",
      "options": [
-      "Later Buddhist monastic discipline",
+      "Later Buddhist monastic discipline and meditation practice",
       "Examination culture and the classics",
       "Southern shamanic religious background",
       "Printing technology and commercial book markets"
@@ -1321,8 +1321,8 @@
      "id": "CN3-Q1",
      "question": "The grand fu argues chiefly through:",
      "options": [
-      "Dialogue, confession, and apology",
-      "Letter, memoir, and travel record",
+      "Dialogue, confession, and apology to the throne",
+      "Letter, memoir, and travel record from the frontier",
       "Catalogue, accumulation, and abundance",
       "Chronicle, annals, tables, and genealogy"
      ],
@@ -1393,7 +1393,7 @@
      "id": "CN3-Q5",
      "question": "Grant Hardy's reading stresses Shiji as:",
      "options": [
-      "A constructed world with its own patterns",
+      "A constructed world with its own patterns and judgments",
       "A court entertainment for banquets",
       "A transparent window on the Han past itself",
       "A legal code for Han officials"
@@ -1882,7 +1882,7 @@
      "question": "Liu Xie's Wenxin Diaolong is:",
      "options": [
       "A song collection for banquets",
-      "A systematic treatise on literature",
+      "A systematic treatise on literature and its genres",
       "A long vernacular novel in many chapters",
       "A dynastic history of the Han"
      ],
@@ -2401,9 +2401,9 @@
      "question": "Owen warns that High Tang types are partly:",
      "options": [
       "Examination rules imposed by the Tang court on candidates",
-      "Inventions of modern English translators",
+      "Inventions of modern English translators and editors",
       "Retrospective constructions of later critics",
-      "Musical modes borrowed from court ritual"
+      "Musical modes borrowed from Tang court ritual practice"
      ],
      "correct": 2,
      "explanation": "Anthologists and critics hardened the types.",
@@ -2843,10 +2843,10 @@
      "id": "CN6-Q1",
      "question": "A cipai tune pattern determines a ci's:",
      "options": [
-      "Subject matter and speaking voice",
+      "Subject matter, speaking voice, and occasion",
       "Line lengths, stanza shape, and rhyme",
       "The author's biography, reputation, and exile",
-      "Historical period and dynasty"
+      "Historical period, dynasty, and reign title"
      ],
      "correct": 1,
      "explanation": "The tune pattern fixes form, not subject.",
@@ -2935,7 +2935,7 @@
      "options": [
       "A Tang military reform programme",
       "A Ming commercial printing boom in Jiangnan",
-      "A wider Song redefinition of culture",
+      "A wider Song redefinition of culture and learning",
       "A Yuan theatre revival in the north"
      ],
      "correct": 2,
@@ -3359,8 +3359,8 @@
      "options": [
       "A young widow framed for murder",
       "A travelling nun seeking alms and lodging",
-      "A palace concubine in disgrace",
-      "A frontier general in disguise"
+      "A palace concubine in disgrace at the capital",
+      "A frontier general in disguise among the troops"
      ],
      "correct": 0,
      "explanation": "Dou E is framed, executed, then vindicated.",
@@ -3413,7 +3413,7 @@
      "options": [
       "Song tune patterns for banquet ci",
       "Tang examination rules and syllabuses",
-      "Later editing, readers, and reproduction",
+      "Later editing, readers, and reproduction of the plays",
       "Mongol cavalry tactics in the conquest years"
      ],
      "correct": 2,
@@ -3848,7 +3848,7 @@
      "id": "CN8-Q1",
      "question": "Journey to the West is structured as:",
      "options": [
-      "A sequence of letters between monks",
+      "A sequence of letters exchanged between monks",
       "A pilgrimage told in chained episodes",
       "A single court trial in the capital",
       "One family chronicle across generations"
@@ -4417,7 +4417,7 @@
       "The imperial court and its officials",
       "Male candidates preparing for the examinations",
       "Frontier troops guarding the capital",
-      "Baoyu and the young women of the family"
+      "Baoyu and the young women of the Jia family household"
      ],
      "correct": 3,
      "explanation": "The garden is the women's and Baoyu's world.",
@@ -4562,8 +4562,8 @@
    "accelerated": true,
    "entry": {
     "invitation": "A madman reads history and finds cannibalism between the lines: modern Chinese literature begins in suspicion.",
-    "whyItMatters": "May Fourth vernacular writing remade who literature was for. Lu Xun remains its sharpest, most self-questioning voice.",
-    "shortAnswer": "Late Qing reformers and then the May Fourth movement of 1919 attacked wenyan, classical written Chinese, as a barrier between literature and the people. Baihua, vernacular writing close to speech, would educate citizens and save the nation. Lu Xun, trained in medicine in Japan, turned to fiction as a cure for spiritual sickness. Diary of a Madman (1918) lets a paranoid narrator read Confucian history as cannibalism. The True Story of Ah Q satirises a nobody who converts every defeat into spiritual victory, and with him a whole national habit. Medicine joins a revolutionary's execution to a family's hope in a folk cure. Yet Lu Xun's irony cuts his own camp too: enlighteners, crowds, and narrators all stand accused. Later writers inherited both the vernacular medium and the suspicion that reform language can become another orthodoxy.",
+    "whyItMatters": "May Fourth vernacular writing remade who literature was for. Lu Xun is a central, self-questioning voice within it, turning its suspicion back on the enlighteners themselves.",
+    "shortAnswer": "Late Qing reformers and then the May Fourth movement of 1919 attacked wenyan, classical written Chinese, as a barrier between literature and the people. Baihua, vernacular writing close to speech, would educate citizens and save the nation. Lu Xun, who studied medicine at Sendai in Japan but withdrew in 1906 without qualifying, turned to fiction as a cure for spiritual sickness. Diary of a Madman (1918) lets a paranoid narrator read Confucian history as cannibalism. The True Story of Ah Q satirises a nobody who converts every defeat into spiritual victory, and with him a whole national habit. Medicine joins a revolutionary's execution to a family's hope in a folk cure. Yet Lu Xun's irony cuts his own camp too: enlighteners, crowds, and narrators all stand accused. Later writers inherited both the vernacular medium and the suspicion that reform language can become another orthodoxy.",
     "canSay": [
      "Baihua challenged classical wenyan as literature's language.",
      "Diary of a Madman reads history as cannibalism.",
@@ -4581,7 +4581,7 @@
     "translator": "William A. Lyell; Julia Lovell",
     "rights": "in-copyright-brief-quote",
     "excerpt": null,
-    "readingNote": "Read the three stories in Lyell or Lovell, noting frame narrators. No excerpt is quoted here because assigned translations are in copyright and no original line is quoted with certainty; Chinese originals are openly available on Wikisource."
+    "readingNote": "Read Diary of a Madman, The True Story of Ah Q, and Medicine in Lyell or Lovell. In Diary, the classical-language preface reports the diarist recovered and gone to take an official post, so the vernacular diary arrives framed as past illness. Medicine has no frame narrator: track its shifts among the Hua family, the tea-shop crowd, and the two mothers at the graves. Chinese originals are openly available on Wikisource."
    },
    "sections": [
     {
@@ -4607,7 +4607,7 @@
        ]
       },
       {
-       "text": "Lu Xun studied medicine in Japan and turned to literature to treat what he saw as spiritual sickness.",
+       "text": "Lu Xun studied medicine at Sendai in Japan, withdrew in 1906 without qualifying as a doctor, and turned to literature to treat what he saw as spiritual sickness.",
        "sourceRefs": [
         {
          "sourceId": "lee-iron-house",
@@ -4622,7 +4622,7 @@
      "title": "Close reading",
      "bullets": [
       {
-       "text": "Diary of a Madman frames a classical-language preface around vernacular diary entries, staging the language war inside the story.",
+       "text": "Diary of a Madman frames vernacular diary entries with a classical-language preface reporting the diarist recovered and gone to take an official post: the appeal to save the children reaches us as a recovered man's past madness, staging the language war and its containment inside the story.",
        "sourceRefs": [
         {
          "sourceId": "lee-iron-house",
@@ -4655,11 +4655,15 @@
      "title": "Form and structure",
      "bullets": [
       {
-       "text": "Frame narrators distance and implicate the reader, refusing a single authoritative voice.",
+       "text": "Narration withholds a single authoritative voice differently in each story: Diary is framed by its classical preface, while Medicine, with no frame narrator, shifts among family, crowd, and graveside mothers.",
        "sourceRefs": [
         {
          "sourceId": "anderson-realism",
          "locator": "the discussion of Lu Xun, frame narration, and May Fourth fiction"
+        },
+        {
+         "sourceId": "lovell-lu-xun",
+         "locator": "'Diary of a Madman' and 'Medicine' in Julia Lovell's translation (Penguin, 2009)"
         }
        ]
       },
@@ -4706,11 +4710,15 @@
        ]
       },
       {
-       "text": "David Der-wei Wang recovers late Qing modernities that May Fourth narratives repressed; a rival emphasis, in Marston Anderson's account, keeps the revolutionary break itself at the centre.",
+       "text": "David Der-wei Wang recovers late Qing modernities that May Fourth narratives repressed; Marston Anderson, writing earlier, keeps the revolutionary period and its demands on fiction at the centre.",
        "sourceRefs": [
         {
          "sourceId": "wang-finde-siecle",
-         "locator": "Introduction and the discussion of late Qing fiction, 1849-1911"
+         "locator": "Introduction, on repressed late Qing modernities, 1849-1911"
+        },
+        {
+         "sourceId": "anderson-realism",
+         "locator": "introduction, on realism and Chinese fiction in the revolutionary period"
         }
        ]
       }
@@ -4930,15 +4938,15 @@
     },
     {
      "id": "CN10-Q4",
-     "question": "Lu Xun trained in Japan as a:",
+     "question": "Lu Xun's years in Japan were spent chiefly as a:",
      "options": [
-      "Doctor, before turning to literature",
+      "Medical student at Sendai, leaving in 1906",
       "Lawyer, before entering journalism",
       "Soldier, before joining the revolution",
       "Engineer, before building railways"
      ],
      "correct": 0,
-     "explanation": "Medicine preceded his literary turn.",
+     "explanation": "He studied medicine at Sendai and withdrew in 1906 without qualifying, then turned to literature.",
      "sourceRefs": [
       {
        "sourceId": "lee-iron-house",
@@ -4969,12 +4977,12 @@
      "question": "The May Fourth movement is dated to:",
      "options": [
       "1898, with the reform edicts",
-      "1919, after the Versailles settlement",
+      "1919, after the Shandong decision at Paris",
       "1911, with the fall of the Qing",
       "1949, with the founding of the PRC"
      ],
      "correct": 1,
-     "explanation": "The movement erupted in 1919.",
+     "explanation": "Students demonstrated on 4 May 1919 after the Paris conference decision on Shandong, before the Treaty of Versailles was signed on 28 June 1919; China's delegates refused to sign it.",
      "sourceRefs": [
       {
        "sourceId": "anderson-realism",
@@ -5027,9 +5035,13 @@
     "modelAnswer": {
      "claim": "Lu Xun's narrators and crowds share the sickness they diagnose, so enlightenment cannot stand outside the iron house it condemns.",
      "evidence": "In Lovell's Diary the madman's insight arrives as paranoia inside a classical-language frame, while in Medicine the Hua family buys a mantou dipped in an executed revolutionary's blood as a folk cure for their son, while onlookers treat the execution as spectacle — private hope and public spectatorship fail together.",
-     "counter": "A reformist reading keeps Lu Xun as national awakener; the stories support awakening only as self-accusation, not as a programme."
+     "counter": "A reformist reading points to real grounds for hope: the madman's closing appeal to save the children, and the wreath found on the executed revolutionary's grave in Medicine. The reply absorbs both without surrendering the claim — the appeal comes from a diarist the preface reports recovered and gone to take an official post, and the wreath's giver is never confirmed, so hope survives as fragile, unverified gesture rather than an enlightenment programme."
     },
     "sourceRefs": [
+     {
+      "sourceId": "lovell-lu-xun",
+      "locator": "'Diary of a Madman' and 'Medicine' in Julia Lovell's translation (Penguin, 2009)"
+     },
      {
       "sourceId": "lee-iron-house",
       "locator": "the discussion of Lu Xun, the iron house, and the stories"
@@ -5464,8 +5476,8 @@
      "options": [
       "Translators between cultures and languages",
       "Mere symbols of nation or modernity",
-      "Modernists engaged with new forms",
-      "Authors with styles of their own"
+      "Modernists engaged with new forms, media, and cities",
+      "Authors with distinctive styles entirely their own"
      ],
      "correct": 1,
      "explanation": "They exceed the frames placed on them.",
@@ -5878,9 +5890,9 @@
      "id": "CN12-Q2",
      "question": "Socialist realism typically required:",
      "options": [
-      "Private confession without politics",
+      "Private confession without politics or public purpose",
       "Ambiguous endings and unresolved open questions",
-      "Formal experiment for its own sake",
+      "Formal experiment pursued purely for its own sake",
       "Positive heroes and affirmative endings"
      ],
      "correct": 3,
@@ -6463,7 +6475,7 @@
      "options": [
       "Landscape poetry and reclusion",
       "Socialist realism and model works",
-      "Disappearance under the 1997 deadline",
+      "Hong Kong's disappearance under the 1997 deadline",
       "Examination culture and the Confucian classics"
      ],
      "correct": 2,
@@ -6919,9 +6931,9 @@
      "id": "CN14-Q3",
      "question": "Can Xue's fiction is best described as:",
      "options": [
-      "Classical pastiche in parallel prose",
+      "Classical pastiche written in parallel prose style",
       "Dreamlike, unsettling, and anti-realist",
-      "Socialist realist with positive heroes",
+      "Socialist realism with positive heroes throughout",
       "Straight journalistic reportage of events"
      ],
      "correct": 1,

@@ -353,7 +353,7 @@
       "A chorus commenting on the hero's fate",
       "A dreamlike uncertainty about place and time",
       "A romance plot of courtship and marriage",
-      "A documented, labour-centred reality effect"
+      "A documented, labour-centred reality effect of dates and stores"
      ],
      "correct": 3,
      "explanation": "Inventories imitate records and ground survival in work.",
@@ -387,7 +387,7 @@
      "question": "Shamela (1741) is Fielding's response to which book?",
      "options": [
       "Swift's Gulliver's Travels and its voyages",
-      "Richardson's Pamela and its rewarded virtue",
+      "Richardson's Pamela, whose rewarded virtue Fielding parodies",
       "Defoe's Robinson Crusoe and its island record",
       "Goethe's Werther and its suffering hero"
      ],
@@ -826,7 +826,7 @@
       "A satire of Dublin market traders and prices",
       "A recipe tradition from Irish cookery books",
       "A sincere plan Swift wanted enacted in Ireland",
-      "Policy language that treats people as numbers"
+      "Policy language that treats people as numbers to be priced"
      ],
      "correct": 3,
      "explanation": "The horror is the projector logic followed consistently.",
@@ -880,7 +880,7 @@
       "Tiny courtiers fighting over shoe heels",
       "Floating islanders devoted to abstract mathematics",
       "Giants who keep Gulliver as a pet",
-      "Rational horses set against brutish Yahoos"
+      "Rational horses set against brutish, human-like Yahoos"
      ],
      "correct": 3,
      "explanation": "The horse/Yahoo contrast drives Book IV's debate about reason and humanity.",
@@ -1379,7 +1379,7 @@
      "options": [
       "Lead Faust through the classical Walpurgisnacht",
       "Make striving answer for concrete human harm",
-      "Explain the wager's legal terms to Faust",
+      "Explain the wager's legal terms to Faust in his study",
       "Restore Faust to his university study desk"
      ],
      "correct": 1,
@@ -1396,7 +1396,7 @@
      "question": "Schiller's aesthetic education proposes art can:",
      "options": [
       "Mediate sense and reason toward human freedom",
-      "Replace politics with private entertainment",
+      "Replace politics with private entertainment for cultivated readers",
       "Teach drawing technique to schoolchildren",
       "Subordinate feeling to abstract rational rules"
      ],
@@ -1826,7 +1826,7 @@
      "options": [
       "A debate between two rival political parties",
       "A narrative of return after long exile abroad",
-      "A tourist guide to Welsh abbey architecture",
+      "A tourist guide to Welsh abbeys",
       "Memory layering present perception of place"
      ],
      "correct": 3,
@@ -1845,7 +1845,7 @@
       "Creates new wholes from dissolved materials anew",
       "Addresses the wind as a prophetic spirit",
       "Recombines given images without unifying them",
-      "Blesses creatures in unpremeditated love"
+      "Blesses creatures in unpremeditated love, like the Mariner"
      ],
      "correct": 2,
      "explanation": "Fancy is aggregative; imagination is unifying.",
@@ -2346,7 +2346,7 @@
      "options": [
       "A stage direction for actors to perform onstage",
       "Direct speech marked by quotation marks",
-      "Narrator irony and character thought together",
+      "Narrator irony with character thought",
       "A footnote explaining historical customs"
      ],
      "correct": 2,
@@ -2383,7 +2383,7 @@
       "A wish to enter a convent instead of marrying",
       "Obedience to her mother's marriage plans",
       "Indifference to money and its material costs",
-      "Judgment asserted against income and security"
+      "Judgment against income and security"
      ],
      "correct": 3,
      "explanation": "Refusal is principled and materially risky.",
@@ -2398,7 +2398,7 @@
      "id": "ER5-Q5",
      "question": "Entailment matters to the Bennets because:",
      "options": [
-      "Their estate passes to Mr Collins, not daughters",
+      "The estate passes to Mr Collins",
       "It forbids marriages without a settlement",
       "It guarantees each daughter a large independent fortune",
       "It requires Elizabeth to marry Mr Collins"
@@ -2835,7 +2835,7 @@
      "options": [
       "Banishing Slavonic words from literary Russian",
       "Copying French syntax into Russian prose",
-      "Fusing spoken, folk, and elevated registers",
+      "Fusing spoken and elevated registers",
       "Writing in dialect for peasant readers"
      ],
      "correct": 2,
@@ -2852,7 +2852,7 @@
      "question": "The Onegin stanza contains how many lines?",
      "options": [
       "Ten lines ending in an unrhymed refrain",
-      "Fourteen lines ending in a rhymed couplet",
+      "Fourteen lines, ending in a couplet",
       "Twelve lines of alternating prose rhythms",
       "Eight lines modelled on the Petrarchan octave"
      ],
@@ -2872,7 +2872,7 @@
       "Burning his letter unread before his eyes",
       "Accepting his proposal and leaving her husband",
       "Challenging him to a duel at dawn",
-      "Refusing him while affirming she still loves"
+      "Refusing him, still loving him"
      ],
      "correct": 3,
      "explanation": "She refuses: happiness was possible, now it is too late.",
@@ -2889,7 +2889,7 @@
      "options": [
       "A dispute over an inheritance from Lensky's father",
       "A political conspiracy against the Tsar himself",
-      "Jealousy after Onegin flirts with Olga at the ball",
+      "Jealousy over Olga at the ball",
       "Tatyana's secret plan to marry Onegin herself"
      ],
      "correct": 2,
@@ -2908,7 +2908,7 @@
       "Love for a woman who rejects his letter",
       "A duel with a jealous aristocratic husband",
       "Exile to Siberia for political conspiracy",
-      "Obsession with a secret system for winning"
+      "Obsession with a winning system"
      ],
      "correct": 3,
      "explanation": "Three cards become a system that unmakes him.",
@@ -2923,7 +2923,7 @@
      "id": "ER6-Q6",
      "question": "Nabokov's Onegin translation prioritises:",
      "options": [
-      "Literal sense supported by vast commentary",
+      "Literal sense with vast commentary",
       "Abridgement for younger school readers",
       "Rhymed stanzas recreating Pushkin's music fully",
       "Modern slang updating Petersburg society"
@@ -3346,7 +3346,7 @@
      "id": "ER7-Q2",
      "question": "Vautrin's lecture to Rastignac functions as:",
      "options": [
-      "The system's rules stated aloud by a criminal",
+      "A criminal stating the system's rules",
       "A history of French medieval romance heroes",
       "Advice on running a Paris boarding house",
       "A sermon urging Rastignac to enter a monastery"
@@ -3365,7 +3365,7 @@
      "question": "Julien Sorel's ambition is distinctive because he:",
      "options": [
       "Inherits a fortune before the novel begins",
-      "Analyses his own performance while performing it",
+      "Self-analysis while performing",
       "Refuses the ladders society offers to him",
       "Acts on impulse without examining his own motives"
      ],
@@ -3825,7 +3825,7 @@
       "States a moral at each chapter's end",
       "Praises Emma in the narrator's own voice",
       "Withdraws from scenes Emma does not witness",
-      "Withholds verdict while style still judges"
+      "No verdict, but style judges"
      ],
      "correct": 3,
      "explanation": "Selection, rhythm, and juxtaposition carry judgment.",
@@ -3841,7 +3841,7 @@
      "question": "Critics such as Jonathan Culler describe free indirect style in Madame Bovary as making many phrases:",
      "options": [
       "Quoted from Flaubert's letters to his friends",
-      "Hard to assign securely to Emma or narrator",
+      "Hard to assign to Emma or narrator",
       "Marked clearly as Emma's direct speech",
       "Written in verse during emotional scenes"
      ],
@@ -3861,7 +3861,7 @@
       "Medical textbooks borrowed from Charles",
       "Letters from Rodolphe before they meet",
       "Newspapers about Parisian stock prices",
-      "Romances and convent reading when young"
+      "Romances read in the convent"
      ],
      "correct": 3,
      "explanation": "Borrowed language forms her desires.",
@@ -3914,7 +3914,7 @@
      "options": [
       "Emma as a simple symbol of French nationhood",
       "Flaubert's indifference to sentence rhythm",
-      "Uncertainty that the novel refuses to settle",
+      "Uncertainty the novel won't settle",
       "A hidden moral code that explains the ending"
      ],
      "correct": 2,
@@ -4358,7 +4358,7 @@
      "options": [
       "Pip's punctuality as a London gentleman",
       "The railway timetable reaching the marshes",
-      "A life arrested at the moment of betrayal",
+      "A life arrested at betrayal",
       "Accurate timekeeping in a Victorian house"
      ],
      "correct": 2,
@@ -4375,7 +4375,7 @@
      "question": "Older Pip narrating younger Pip creates:",
      "options": [
       "Letters written before events are known",
-      "Judgment of his own snobbery from inside",
+      "Judging his own snobbery",
       "Ignorance of how the story will end",
       "A chorus of villagers commenting together"
      ],
@@ -4511,7 +4511,7 @@
    },
    "primary": {
     "work": "George Eliot, Middlemarch (Prelude, Books I-II, chapter 29, Finale); Tennyson, 'Ulysses'; Browning, 'My Last Duchess'; Christina Rossetti, 'Goblin Market' and 'Remember'; Matthew Arnold, 'Dover Beach'",
-    "edition": "Public-domain texts via Standard Ebooks and Project Gutenberg; Rossetti Archive (University of Virginia) for scholarly materials",
+    "edition": "Public-domain texts via Standard Ebooks and Project Gutenberg",
     "translator": null,
     "rights": "public-domain",
     "excerpt": {
@@ -4625,11 +4625,15 @@
      "title": "How it has been read",
      "bullets": [
       {
-       "text": "Henry James's 1873 review admired Eliot's sympathy and range while questioning her intrusive commentary; the Cambridge Companion to George Eliot keeps that tension between immersion and correction in view.",
+       "text": "Henry James's 1873 review praised Middlemarch as a treasure-house of details while faulting its composition as an indifferent whole, with episodes and Dorothea's part disproportionate to the design; his charge of excess analysis and reflection was aimed at Romola, not Middlemarch. The Cambridge Companion to George Eliot likewise keeps the tension between immersion in a mind and correction of partial sympathy in view.",
        "sourceRefs": [
         {
          "sourceId": "james-middlemarch-review",
          "locator": "Review of Middlemarch, Galaxy (March 1873)"
+        },
+        {
+         "sourceId": "cambridge-george-eliot",
+         "locator": "George Levine, 'Introduction: George Eliot and the art of realism'"
         }
        ]
       },
@@ -4892,7 +4896,7 @@
      "options": [
       "A love poem addressed to Penelope at home",
       "Evasive restlessness that abandons Ithaca",
-      "A simple travel advertisement for Greek islands",
+      "A confession that travel itself cures grief",
       "A sermon against sea voyages and their risks"
      ],
      "correct": 1,
@@ -4906,19 +4910,19 @@
     },
     {
      "id": "ER10-Q6",
-     "question": "Henry James's reservation about Eliot concerned:",
+     "question": "In James's 1873 review, his chief reservation about Middlemarch itself (as distinct from Romola) was:",
      "options": [
-      "Commentary that can feel intrusive over scene",
-      "Refusal to enter any character's mind",
+      "Its composition is disproportionate: rich detail, but an indifferent whole",
+      "Excess of analysis and reflection, with too little drama",
       "Excessive reliance on Gothic supernatural events",
       "Her inability to create provincial settings"
      ],
      "correct": 0,
-     "explanation": "Immersion versus essayistic correction is the debate.",
+     "explanation": "James called Middlemarch a treasure-house of details but an indifferent whole; excess analysis was his charge against Romola.",
      "sourceRefs": [
       {
        "sourceId": "james-middlemarch-review",
-       "locator": "Review of Middlemarch, Galaxy (March 1873)"
+       "locator": "Review of Middlemarch, Galaxy (March 1873), opening paragraphs on Romola and Middlemarch"
       }
      ]
     }

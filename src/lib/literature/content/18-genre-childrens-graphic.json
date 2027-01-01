@@ -321,12 +321,12 @@
      "id": "GE1-Q1",
      "question": "In family-resemblance accounts, members of a genre share what?",
      "options": [
-      "Overlapping clusters of traits",
+      "One identical trait across the works",
       "A fixed list of rules set by critics",
       "A common publisher and cover design",
-      "One identical trait across the works"
+      "Overlapping clusters of traits"
      ],
-     "correct": 0,
+     "correct": 3,
      "explanation": "Traits overlap across members without one essence defining all of them.",
      "sourceRefs": [
       {
@@ -411,7 +411,7 @@
      "id": "GE1-Q6",
      "question": "Which claim about popular and literary fiction is defensible?",
      "options": [
-      "Literary works may rely on popular plotting",
+      "Literary works may rely on popular plotting and devices",
       "Popular forms seldom use formal experiment",
       "Marketing sits outside genre categories",
       "Genre labels stay stable over historical time"
@@ -824,7 +824,7 @@
      "options": [
       "Childhood story and adult memoir combined",
       "Crime story and investigation story together",
-      "Journey story and homecoming story, told in parallel strands",
+      "Journey and homecoming stories in parallel",
       "Love story and war story told in parallel"
      ],
      "correct": 1,
@@ -840,12 +840,12 @@
      "id": "GE2-Q2",
      "question": "Fair play in golden-age detection means what?",
      "options": [
-      "Clues available before the solution",
+      "Violence is kept largely off the page",
       "The detective never makes a mistaken guess",
       "The culprit is the least likely person present",
-      "Violence is kept largely off the page"
+      "Clues available before the solution"
      ],
-     "correct": 0,
+     "correct": 3,
      "explanation": "Readers must in principle be able to solve from shown evidence.",
      "sourceRefs": [
       {
@@ -1351,12 +1351,12 @@
      "id": "GE3-Q3",
      "question": "Estrangement in SF works by doing what to the familiar?",
      "options": [
-      "Making it look strange and examinable again",
-      "Turning it into a joke at the reader's expense",
       "Proving it was scientifically correct all along",
+      "Turning it into a joke at the reader's expense",
+      "Making it look strange and examinable again",
       "Removing it so nothing can be recognised"
      ],
-     "correct": 0,
+     "correct": 2,
      "explanation": "A changed world throws present arrangements into relief.",
      "sourceRefs": [
       {
@@ -1408,7 +1408,7 @@
       "Richard Howard, of French critical theory",
       "Tiina Nunnally, of Scandinavian literature",
       "Howard Goldblatt, of Chinese fiction",
-      "Ken Liu, also a science-fiction writer"
+      "Ken Liu, the SF writer"
      ],
      "correct": 3,
      "explanation": "Ken Liu translated the Tor English edition.",
@@ -1823,12 +1823,12 @@
      "id": "GE4-Q2",
      "question": "Immersive fantasy differs from portal fantasy how?",
      "options": [
-      "The fantastic is normal inside its world",
-      "It must end with a return to Earth again",
-      "It is written chiefly for young children",
-      "It limits magic to a single system"
+      "It limits magic to a single system",
+      "It must end with a return to Earth",
+      "It is written for young children",
+      "The fantastic is normal inside its world"
      ],
-     "correct": 0,
+     "correct": 3,
      "explanation": "Immersive worlds naturalise their rules without an Earth guide.",
      "sourceRefs": [
       {
@@ -1842,7 +1842,7 @@
      "question": "Tolkien defends escape in fairy-stories as what?",
      "options": [
       "A marketing trick for selling paperback books",
-      "A prisoner's legitimate desire for freedom",
+      "A prisoner's legitimate desire for freedom and recovery",
       "A refusal to face any real difficulty",
       "A sign the author lacks serious purpose"
      ],
@@ -1977,7 +1977,7 @@
    "entry": {
     "invitation": "Horror asks what a culture fears enough to give a body: a creature, a double, a ritual, a cursed recording.",
     "whyItMatters": "From Gothic castles to modern folk and technological horror, the monster keeps changing address. Tracking it shows what each era cannot say directly.",
-    "shortAnswer": "The Gothic, emerging in the eighteenth century, staged forbidden knowledge, decaying houses, doubles, and persecuted heroines in a past that would not stay safely buried for long. Mary Shelley's Frankenstein turns creation into abandonment: the creature's eloquence indicts his maker. Dracula makes invasion, sexuality, and modern communications collide. Modern horror inherits these devices and relocates them. Shirley Jackson's “The Lottery” needs no castle; a village ritual in daylight does the work. Koji Suzuki's Ring, in translation, routes a curse through videotape and later media, so copying itself spreads dread. Noël Carroll argues horror monsters are impure, violating categories such as living and dead. The fear is therefore never only of the monster. It is of the boundary the monster proves was fragile.",
+    "shortAnswer": "The Gothic, emerging in the eighteenth century, staged forbidden knowledge, decaying houses, doubles, and persecuted heroines in a past that would not stay safely buried for long. Horace Walpole's The Castle of Otranto (1764), generally regarded as the first Gothic novel, founded the pattern of castle, buried secret, and threatened inheritance. Mary Shelley's Frankenstein turns creation into abandonment: the creature's eloquence indicts his maker. Dracula makes invasion, sexuality, and modern communications collide. Modern horror inherits these devices and relocates them. Shirley Jackson's “The Lottery” needs no castle; a village ritual in daylight does the work. Koji Suzuki's Ring, in translation, routes a curse through a videotape: watching it endangers the viewer, while copying it and showing the copy to someone else can spare the copier by passing the danger on. Noël Carroll argues horror monsters are impure, violating categories such as living and dead. The fear is therefore never only of the monster. It is of the boundary the monster proves was fragile.",
     "canSay": [
      "Gothic devices migrate into modern horror settings.",
      "Monsters violate categories a culture relies on.",
@@ -1987,18 +1987,18 @@
      "Horror works only through gore and jump scares.",
      "The monster always represents one fixed meaning."
     ],
-    "sixtySeconds": "Gothic horror buries forbidden knowledge in houses, doubles, and creatures, then watches it return. Frankenstein and Dracula set patterns that Jackson's village ritual and Suzuki's cursed tape relocate. The monster matters because it breaks a boundary."
+    "sixtySeconds": "Gothic horror buries forbidden knowledge in houses, doubles, and creatures, then watches it return. Frankenstein and Dracula set patterns that Jackson's village ritual and Suzuki's cursed tape — where survival means copying the tape for another viewer — relocate. The monster matters because it breaks a boundary."
    },
    "primary": {
     "work": "Mary Shelley, Frankenstein (1818); Bram Stoker, Dracula (1897); Shirley Jackson, “The Lottery” (1948), brief quotation only; Koji Suzuki, Ring, trans. Robert B. Rohmer and Glynne Walley, brief quotation only",
-    "edition": "Project Gutenberg for Shelley and Stoker; library copies for Jackson and Suzuki",
+    "edition": "Project Gutenberg eBook #41445 for Shelley's 1818 Frankenstein text (not eBook #84, which transmits the 1831 revision) and Project Gutenberg for Stoker; library copies for Jackson and Suzuki",
     "translator": "Robert B. Rohmer and Glynne Walley for Ring",
     "rights": "in-copyright-brief-quote",
     "excerpt": {
      "text": "You will rejoice to hear that no disaster has accompanied the commencement of an enterprise which you have regarded with such evil forebodings.",
-     "attribution": "Mary Shelley, Frankenstein (1818), Letter 1, Project Gutenberg text"
+     "attribution": "Mary Shelley, Frankenstein (1818 text, Project Gutenberg eBook #41445), Letter 1"
     },
-    "readingNote": "Read Frankenstein excerpts, including the creature's narration, from Project Gutenberg; the novel is excerpted, not implied whole. Jackson and Suzuki are excerpt-first from library copies."
+    "readingNote": "Read Frankenstein excerpts, including the creature's narration, in the 1818 text at Project Gutenberg eBook #41445 — the older eBook #84 is the 1831 revision, so do not cite it as 1818; the novel is excerpted, not implied whole. Jackson and Suzuki are excerpt-first from library copies."
    },
    "sections": [
     {
@@ -2006,11 +2006,11 @@
      "title": "Context and stakes",
      "bullets": [
       {
-       "text": "Gothic fiction flourished alongside Enlightenment claims about reason, staging what reason excluded.",
+       "text": "Gothic fiction flourished alongside Enlightenment claims about reason, staging what reason excluded; its founding novel is Horace Walpole's The Castle of Otranto (1764), with its castle, prophecy, and buried secret.",
        "sourceRefs": [
         {
          "sourceId": "botting",
-         "locator": "'Gothic Origins' chapter"
+         "locator": "ch. 2, 'Gothic Origins'"
         }
        ]
       },
@@ -2028,7 +2028,7 @@
        "sourceRefs": [
         {
          "sourceId": "botting",
-         "locator": "'Homely Gothic' chapter"
+         "locator": "ch. 6, 'Homely Gothic'"
         }
        ]
       }
@@ -2039,11 +2039,11 @@
      "title": "Close reading",
      "bullets": [
       {
-       "text": "Walton's letters frame Victor's tale as a warning he is structurally unable to heed.",
+       "text": "Walton does heed Victor's warning in action but not in judgement: pressed by his crew, he consents to turn south, yet records the return as hopes blasted by 'cowardice and indecision', so the frame tests a warning partly obeyed and still resented.",
        "sourceRefs": [
         {
          "sourceId": "shelley",
-         "locator": "Letter 1 and closing letters"
+         "locator": "Frankenstein (1818 text, Project Gutenberg eBook #41445), Walton's closing letters: the crew's demand, Walton's consent to return, and his resentment of it"
         }
        ]
       },
@@ -2057,11 +2057,11 @@
        ]
       },
       {
-       "text": "Jackson's flat, sunny narration withholds judgement, making the village ritual's normality the horror.",
+       "text": "In Suzuki's Ring (1991), set in contemporary Japan, reporter Asakawa investigates a resort-cabin videotape whose fragmentary images end with a warning and an overwritten 'charm'. He survives his deadline not because Sadako's remains are recovered, but because he had already copied the tape for Ryūji: viewing endangers, copying and showing the copy transfers the risk, so survival requires endangering another person.",
        "sourceRefs": [
         {
-         "sourceId": "jackson-lottery",
-         "locator": "'The Lottery', closing ritual scene"
+         "sourceId": "suzuki-ring",
+         "locator": "the videotape-viewing episodes; the closing revelation that copying and showing the tape is the charm"
         }
        ]
       }
@@ -2081,20 +2081,32 @@
        ]
       },
       {
-       "text": "Found documents, letters, diaries, and tapes make evidence itself a carrier of dread.",
+       "text": "Found documents make evidence itself a carrier of dread: Victor's tale, transcribed in Walton's letters to his sister Margaret Saville, warns Walton himself, who only partly heeds it, while Suzuki's tape must be watched to endanger and copied to spare — the document's handling, not just its contents, does the harm.",
        "sourceRefs": [
         {
          "sourceId": "botting",
-         "locator": "'Gothic Forms' chapter"
+         "locator": "ch. 3, 'Gothic Forms'"
+        },
+        {
+         "sourceId": "shelley",
+         "locator": "Frankenstein (1818 text, Project Gutenberg eBook #41445), Walton's letters and closing letters"
+        },
+        {
+         "sourceId": "suzuki-ring",
+         "locator": "the videotape-viewing episodes and the copying revelation"
         }
        ]
       },
       {
-       "text": "Folk horror locates menace in ritual, landscape, and community continuity rather than a lone monster.",
+       "text": "Folk horror locates menace in ritual, landscape, and community continuity rather than a lone monster: Jackson's flat, sunny narration withholds judgement, making the village ritual's normality the horror.",
        "sourceRefs": [
         {
+         "sourceId": "jackson-lottery",
+         "locator": "'The Lottery', closing ritual scene"
+        },
+        {
          "sourceId": "botting",
-         "locator": "'Twentieth-Century Gothic' chapter"
+         "locator": "ch. 9, 'Consuming Monsters' (2nd edition)"
         }
        ]
       }
@@ -2109,7 +2121,7 @@
        "sourceRefs": [
         {
          "sourceId": "botting",
-         "locator": "Introduction, 'Negative Aesthetics'; 'Gothic Origins' chapter"
+         "locator": "Introduction, 'Negative Aesthetics'; ch. 2, 'Gothic Origins'"
         }
        ]
       },
@@ -2147,11 +2159,15 @@
        ]
       },
       {
-       "text": "Exporting Gothic as a universal template can misname horror traditions with different cosmologies.",
+       "text": "Exporting Gothic as a universal template can misname horror traditions with different cosmologies: Ring is not a castle plot in Japanese dress, since its curse works through Sadako's projected images, a virus-like demand to reproduce, and domestic video copying in 1991 Japan.",
        "sourceRefs": [
         {
+         "sourceId": "suzuki-ring",
+         "locator": "the closing explanation of the tape's origin and the copying charm"
+        },
+        {
          "sourceId": "botting",
-         "locator": "Introduction, 'Negative Aesthetics'; 'Gothic Origins' chapter"
+         "locator": "Introduction, 'Negative Aesthetics'; ch. 2, 'Gothic Origins'"
         }
        ]
       }
@@ -2205,9 +2221,9 @@
     },
     {
      "id": "shelley",
-     "title": "Frankenstein (1818); Dracula (1897)",
+     "title": "Frankenstein (1818 text, Project Gutenberg eBook #41445); Dracula (1897)",
      "author": "Mary Shelley; Bram Stoker",
-     "publisher": "Project Gutenberg",
+     "publisher": "Project Gutenberg (Frankenstein eBook #41445, the 1818 text; Dracula)",
      "kind": "primary-text"
     },
     {
@@ -2262,11 +2278,11 @@
     {
      "id": "GE5-C4",
      "front": "How does Ring update the found document?",
-     "back": "A curse travels through copied videotape, so reproduction spreads dread.",
+     "back": "Watching the tape endangers the viewer; copying it and showing the copy to another person can spare the copier by passing the danger on.",
      "sourceRefs": [
       {
        "sourceId": "suzuki-ring",
-       "locator": "the videotape-viewing episodes (Ring)"
+       "locator": "the videotape-viewing episodes; the closing copying revelation"
       }
      ]
     },
@@ -2288,7 +2304,7 @@
      "sourceRefs": [
       {
        "sourceId": "botting",
-       "locator": "'Homely Gothic' chapter"
+       "locator": "ch. 6, 'Homely Gothic'"
       }
      ]
     }
@@ -2316,12 +2332,12 @@
      "id": "GE5-Q2",
      "question": "The creature in Frankenstein chiefly indicts Victor for what?",
      "options": [
-      "Abandoning the being he chose to create",
       "Sending him to live among Arctic explorers",
+      "Abandoning the being he chose to create",
       "Refusing to teach him languages",
       "Failing to make him sufficiently beautiful"
      ],
-     "correct": 0,
+     "correct": 1,
      "explanation": "The creature's eloquent demand is for responsibility and companionship.",
      "sourceRefs": [
       {
@@ -2352,13 +2368,13 @@
      "id": "GE5-Q4",
      "question": "In Suzuki's Ring, the curse spreads through what mechanism?",
      "options": [
-      "Copied media passed between viewers",
+      "Viewing the tape, then copying it for another viewer",
       "A hereditary curse passing to an heir",
       "A letter sealed inside a family archive",
       "A portrait hidden in a locked room"
      ],
      "correct": 0,
-     "explanation": "The videotape makes reproduction itself the vector.",
+     "explanation": "Watching endangers the viewer; copying the tape and showing it to someone else is the charm that spares the copier by passing the danger on.",
      "sourceRefs": [
       {
        "sourceId": "suzuki-ring",
@@ -2368,19 +2384,19 @@
     },
     {
      "id": "GE5-Q5",
-     "question": "Dracula's hunters oppose the Count using which modern tools?",
+     "question": "Mina and Dr Seward assemble their case against Dracula chiefly from which records?",
      "options": [
-      "Typewriters, phonographs, and timetables",
-      "Radio broadcasts and motor-car pursuits",
-      "Television broadcasts and computer networks",
-      "Aircraft and satellite tracking equipment"
+      "Typewriters, phonograph, timetables",
+      "Police photographs and fingerprint files",
+      "Parish registers and property title deeds",
+      "Court transcripts and prison visiting books"
      ],
      "correct": 0,
-     "explanation": "Stoker's epistolary novel runs on modern recording and transport.",
+     "explanation": "Stoker's epistolary novel runs on modern recording and transport: Mina's typewritten copies, Seward's phonograph diary, and railway timetables.",
      "sourceRefs": [
       {
        "sourceId": "botting",
-       "locator": "'Homely Gothic' chapter"
+       "locator": "ch. 6, 'Homely Gothic'"
       }
      ]
     },
@@ -2398,7 +2414,7 @@
      "sourceRefs": [
       {
        "sourceId": "botting",
-       "locator": "Introduction, 'Negative Aesthetics'; 'Gothic Origins' chapter"
+       "locator": "Introduction, 'Negative Aesthetics'; ch. 2, 'Gothic Origins'"
       }
      ]
     }
@@ -2445,14 +2461,22 @@
      }
     ],
     "modelAnswer": {
-     "claim": "The found document migrates from Walton's letters to Suzuki's tape, and copying replaces reading as the dangerous act.",
-     "evidence": "Walton's letters warn a sister who cannot intervene, while Suzuki's tape spreads dread through viewing and copying, so reproduction itself becomes the dangerous act.",
-     "counter": "A rival reading sees only a technology update; the change also shifts responsibility from author to reproducer."
+     "claim": "The found document migrates from Walton's letters to Suzuki's tape, and the danger shifts from reading a warning to handling a recording: viewing endangers the viewer, while copying and showing the copy can spare the copier.",
+     "evidence": "Victor's tale warns Walton, who transcribes it in letters to his sister Margaret Saville and only partly heeds it — his crew forces the turn south while he resents it as cowardice, so the document warns without converting its writer. In Ring, Asakawa watches the tape and is given a week; he survives because he had already copied it for Ryūji, who dies, and the closing revelation makes the ethics explicit: to live, Asakawa must copy the tape again and show it to someone else, endangering strangers to save his wife and daughter. Reading endangers no one in Shelley; in Suzuki, reproduction is both the curse's demand and the viewer's only escape.",
+     "counter": "A rival reading sees only a technology update, letters swapped for videotape. But the mechanism changes responsibility, not just medium: Walton can disobey a warning, whereas Asakawa can survive only by deliberately exposing another viewer, so the found document stops being evidence about a past act and becomes an act the handler must repeat."
     },
     "sourceRefs": [
      {
+      "sourceId": "shelley",
+      "locator": "Frankenstein (1818 text, Project Gutenberg eBook #41445), Walton's letters and closing letters"
+     },
+     {
+      "sourceId": "suzuki-ring",
+      "locator": "the videotape-viewing episodes; the closing revelation that copying and showing the tape is the charm"
+     },
+     {
       "sourceId": "botting",
-      "locator": "'Gothic Forms' chapter"
+      "locator": "ch. 3, 'Gothic Forms'"
      }
     ]
    }
@@ -2852,12 +2876,12 @@
      "id": "GE6-Q3",
      "question": "Brooks's moral occult refers to what in melodrama?",
      "options": [
-      "Hidden values made publicly legible at last",
+      "A supernatural order governing the plot",
       "A buried family secret revealed by a letter",
       "A secret society controlling the plot city",
-      "A supernatural order governing the plot"
+      "Hidden values made publicly legible at last"
      ],
-     "correct": 0,
+     "correct": 3,
      "explanation": "Melodrama stages signs that reveal an underlying moral order.",
      "sourceRefs": [
       {
@@ -2888,7 +2912,7 @@
      "id": "GE6-Q5",
      "question": "Austen's opening sentence is best read as what?",
      "options": [
-      "Ironised neighbourhood opinion, not plain fact",
+      "Ironised neighbourhood opinion, not plain narrated fact",
       "A legal statement about marriage settlement terms",
       "A quotation from an earlier conduct manual",
       "The narrator's sincere economic theory of love"
@@ -3345,12 +3369,12 @@
      "id": "GE7-Q3",
      "question": "In picture books, images characteristically do what?",
      "options": [
-      "Extend or contradict the words",
-      "Replace the need for page sequence",
       "Appear after the story has ended",
+      "Replace the need for page sequence",
+      "Extend or contradict the words",
       "Repeat the words with added emphasis"
      ],
-     "correct": 0,
+     "correct": 2,
      "explanation": "Meaning is made between verbal and visual narration.",
      "sourceRefs": [
       {
@@ -3839,12 +3863,12 @@
      "id": "GE8-Q3",
      "question": "The Outsiders is foundational to modern YA chiefly for what?",
      "options": [
-      "Realist first-person voice and loyalty",
+      "Its picture-book spreads and page turns",
       "Its portal journey into a secondary world",
       "Its verse form and seasonal imagery used",
-      "Its picture-book spreads and page turns"
+      "Realist first-person voice and loyalty"
      ],
-     "correct": 0,
+     "correct": 3,
      "explanation": "Hinton grants Ponyboy interiority adults denied delinquents.",
      "sourceRefs": [
       {
@@ -4314,8 +4338,8 @@
      "id": "GE9-Q1",
      "question": "Closure in comics names which reader activity?",
      "options": [
-      "Inferring action and time across gutters",
-      "Counting panels and gutters across a printed page",
+      "Inferring action and time across panel gutters",
+      "Counting panels across a printed page",
       "Identifying the artist from a signature",
       "Closing the book at the end of a chapter"
      ],
@@ -4404,12 +4428,12 @@
      "id": "GE9-Q6",
      "question": "Groensteen's systems approach studies comics as what?",
      "options": [
-      "Relations across panels, pages, and work",
-      "Panels treated apart from page relations",
+      "Sales categories used by bookshops",
+      "Panels apart from page relations",
       "Scripts written before drawing begins",
-      "Sales categories used by bookshops"
+      "Relations across panels, pages, and work"
      ],
-     "correct": 0,
+     "correct": 3,
      "explanation": "Meaning arises from the network of framed images.",
      "sourceRefs": [
       {
@@ -4819,7 +4843,7 @@
       "The author's unpublished first draft kept alone",
       "A legal ruling about copyright ownership",
       "The oldest surviving printed edition",
-      "Shared fan invention treated as continuity"
+      "Shared fan invention treated as story continuity"
      ],
      "correct": 3,
      "explanation": "Fanon is fan-made continuity circulating among readers.",
@@ -4852,12 +4876,12 @@
      "id": "GE10-Q4",
      "question": "Fan-fiction tags and summaries function chiefly as what?",
      "options": [
-      "Paratext signalling content and consent",
-      "Recaps summarising earlier instalments",
       "Chapter breaks controlling the pace of reading",
+      "Recaps summarising earlier instalments",
+      "Paratext signalling content and consent",
       "Serial cliffhangers delaying a resolution"
      ],
-     "correct": 0,
+     "correct": 2,
      "explanation": "Tags tell readers what kind of story they are entering.",
      "sourceRefs": [
       {

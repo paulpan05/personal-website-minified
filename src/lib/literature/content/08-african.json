@@ -431,7 +431,7 @@
      "options": [
       "Music, audience response, and improvisation",
       "The names and epithets of the main characters in the epic",
-      "The order of the great episodes",
+      "The order of the great episodes, from birth to the return to Mali",
       "References to genealogy and praise names"
      ],
      "correct": 0,
@@ -892,7 +892,7 @@
      "options": [
       "Cunning that exploits greed or vanity",
       "Help from a powerful king",
-      "Magic inherited from ancestors",
+      "Magic inherited from ancestors and shrine spirits of the forest",
       "Superior weapons and great physical strength"
      ],
      "correct": 0,
@@ -1387,7 +1387,7 @@
      "id": "AF3-Q3",
      "question": "The Kebra Nagast grounds Ethiopian kingship in descent from whom?",
      "options": [
-      "The kings of ancient Nubia",
+      "The kings of ancient Nubia, ruling from Napata and Meroë",
       "Prester John and his heirs",
       "Alexander the Great of Macedon and his successor generals",
       "Makeda and Solomon, through Menelik"
@@ -1424,7 +1424,7 @@
      "question": "Biersteker reads Kiswahili poetry chiefly as a field of what?",
      "options": [
       "Purely private lyric expression and feeling",
-      "Language, power, and challenged authority",
+      "Language, power, authority",
       "Missionary language instruction",
       "Translation from European models"
      ],
@@ -1881,9 +1881,9 @@
      "id": "AF4-Q2",
      "question": "Onitsha pamphlets were mainly sold to whom?",
      "options": [
-      "Missionaries returning to Europe",
+      "European missionaries returning home",
       "European colonial administrators",
-      "School leavers and urban market readers",
+      "School leavers, urban readers",
       "University lecturers and academic librarians abroad"
      ],
      "correct": 2,
@@ -2409,7 +2409,7 @@
      "options": [
       "Writing in African languages at home and in print",
       "Becoming culturally French to gain standing",
-      "Returning to precolonial kingdoms",
+      "Returning to precolonial kingdoms and their court languages",
       "Rejecting all European education"
      ],
      "correct": 1,
@@ -2461,10 +2461,10 @@
      "id": "AF5-Q6",
      "question": "Damas's Pigments characteristically uses what?",
      "options": [
-      "Irony, repetition, and musical rhythm",
+      "Irony and musical rhythm",
       "Allegorical journey narrative",
       "Classical alexandrines and strict formal decorum",
-      "Historical chronicle in prose"
+      "Historical chronicle in rhymed prose"
      ],
      "correct": 0,
      "explanation": "Damas mocks respectability through rhythm and irony.",
@@ -2982,7 +2982,7 @@
       "Decorate speech without argument or judgement",
       "Mark chapter endings for printers",
       "Translate Igbo for European readers",
-      "Persuade and judge by shared wisdom"
+      "Persuade by shared wisdom"
      ],
      "correct": 3,
      "explanation": "Speakers argue through proverbial precedent.",
@@ -3516,8 +3516,8 @@
      "id": "AF7-Q6",
      "question": "Jeyifo's reading joins which three concerns?",
      "options": [
-      "Politics, poetics, and postcolonialism",
-      "Myth, music, and dance alone",
+      "Politics, poetics, postcolonialism",
+      "Myth, music and dance alone, without politics",
       "Translation, editing, and publishing history in Nigeria",
       "Biography, bibliography, and staging"
      ],
@@ -3605,27 +3605,28 @@
    "hours": 8.5,
    "accelerated": true,
    "entry": {
-    "invitation": "A Kenyan novelist who had published acclaimed English novels announced he was saying farewell to English and would write in Gikuyu.",
-    "whyItMatters": "Ngũgĩ wa Thiong'o made language choice the central question of African literature. His argument, and the complications of his own self-translation, still organise debate.",
-    "shortAnswer": "Ngũgĩ wa Thiong'o of Kenya first wrote acclaimed novels in English, including A Grain of Wheat in 1967, set around the Mau Mau emergency and independence. In 1977 he co-wrote with Ngũgĩ wa Mirii a Gikuyu play, I Will Marry When I Want, performed by peasants and workers at Kamĩrĩĩthũ, and was detained without trial by the Kenyan government. In prison he began Devil on the Cross in Gikuyu, a satirical novel of corruption that he later translated into English himself. In Decolonising the Mind in 1986 he argued that colonial education and English-language publishing alienated African writers from their audiences, and he announced a farewell to English as his creative language. Critics replied that African writers could bend English, French, or Portuguese to African purposes, as Achebe had argued, and that African-language publishing faces small markets and many languages per country. Ngũgĩ's later practice, writing in Gikuyu and self-translating, keeps the question open in his own career.",
+    "invitation": "A Kenyan novelist who had published acclaimed English novels announced in 1977 that his plays, novels and short stories would henceforth be in Gikuyu, not English — and in 1986 extended that farewell to all his writing.",
+    "whyItMatters": "Ngũgĩ wa Thiong'o made language choice the central question of African literature. His argument, and the translation practice he himself anticipated, still organise debate.",
+    "shortAnswer": "Ngũgĩ wa Thiong'o of Kenya first wrote acclaimed novels in English, including A Grain of Wheat (1967), set around the Mau Mau emergency and independence. In 1977 — the year of Petals of Blood and of the Gikuyu play I Will Marry When I Want, performed by peasants and workers at Kamĩrĩĩthũ — he said farewell to English for his plays, novels and short stories; he was then detained without trial. In prison he began Caitaani mũtharaba-inĩ in Gikuyu (1980), reaching English readers as Devil on the Cross in his own translation in 1982. Decolonising the Mind (1986) collected his language argument; its preliminary 'A Statement' extended the farewell to any of his writings, in favour of Gikuyu and Kiswahili, while hoping translation would let dialogue continue. The 1982 self-translation is therefore no contradiction: it predates 1986, and the statement anticipates reaching readers through translation. Critics replied that African writers could bend English, French or Portuguese to African purposes, as Achebe argued, and that African-language publishing faces small markets. The farewell was not sustained for nonfiction: from Moving the Centre (1993) to Globalectics (2012) he published essays in English for the academy while fiction stayed Gikuyu-first — that, not the self-translation, is the genuine complication, about audience and institution as much as principle.",
     "canSay": [
-     "Ngũgĩ moved from English novels to Gikuyu writing after 1977.",
-     "Decolonising the Mind (1986) argues language carries culture and audience.",
-     "His self-translation complicates any simple farewell to English."
+     "Ngũgĩ's 1977 farewell covered plays, novels and short stories; his 1986 statement extended it to all his writing.",
+     "Decolonising the Mind (1986) argues language carries culture and audience, and anticipates dialogue through translation.",
+     "The English Devil on the Cross (1982), his self-translation, predates the 1986 statement.",
+     "After 1986 Ngũgĩ still published English essays and criticism (Moving the Centre, 1993; Penpoints, Gunpoints and Dreams, 1998; Globalectics, 2012), while his fiction stayed Gikuyu-first."
     ],
     "shouldNotClaim": [
      "Do not present language choice as politics without aesthetic stakes.",
      "Do not claim African-language writing reaches no readers; evidence varies."
     ],
-    "sixtySeconds": "Ngũgĩ wrote English novels, then Gikuyu theatre with Kamĩrĩĩthũ villagers, prison writing, and a farewell to English in Decolonising the Mind. Achebe's counter-argument, bending English to African use, remains the rival position. Ngũgĩ's self-translation keeps both in play."
+    "sixtySeconds": "Ngũgĩ wrote English novels, then in 1977 gave up English for plays, novels and short stories, writing Gikuyu theatre with Kamĩrĩĩthũ villagers and a Gikuyu novel in prison. Decolonising the Mind (1986) extended the farewell to all his writing, anticipating dialogue through translation — the route his 1982 self-translation of Devil on the Cross had already taken. Achebe's counter-argument, bending English to African use, remains the rival position. His later English essays, from Moving the Centre (1993) on, complicate the farewell in a way the anticipated self-translation does not."
    },
    "primary": {
     "work": "Ngũgĩ wa Thiong'o, Decolonising the Mind, excerpts; Devil on the Cross, excerpt; A Grain of Wheat, excerpt",
     "edition": "James Currey / Heinemann editions",
-    "translator": "Ngũgĩ wa Thiong'o (Devil on the Cross, self-translated from Gikuyu Caitaani mũtharaba-inĩ); A Grain of Wheat and Decolonising the Mind were written in English",
+    "translator": "Ngũgĩ wa Thiong'o (Devil on the Cross, self-translated from the Gikuyu Caitaani mũtharaba-inĩ, 1980; English version 1982); A Grain of Wheat and Decolonising the Mind were written in English",
     "rights": "in-copyright-brief-quote",
     "excerpt": null,
-    "readingNote": "Read the Decolonising the Mind excerpts first for the argument, then the two novel excerpts as before-and-after practice. Library copies; in copyright, so quote briefly."
+    "readingNote": "Read the preliminary 'A Statement' and chapter 1 of Decolonising the Mind first for the argument and its 1977/1986 distinction, then the two novel excerpts as before-and-after practice. Note the dates: Devil on the Cross in Gikuyu in 1980, in Ngũgĩ's English self-translation in 1982, before the 1986 statement. Library copies; in copyright, so quote briefly."
    },
    "sections": [
     {
@@ -3651,11 +3652,11 @@
        ]
       },
       {
-       "text": "Decolonising the Mind (1986) collected his language argument and farewell to English as a creative medium.",
+       "text": "Decolonising the Mind (1986) collected his language argument; its preliminary 'A Statement' distinguishes the 1977 farewell to English for plays, novels and short stories from the 1986 farewell to English as a vehicle for any of his writings, with translation as the continuing route to other readers.",
        "sourceRefs": [
         {
          "sourceId": "ngugi-decolonising",
-         "locator": "ch. 1, 'The Language of African Literature'"
+         "locator": "'A Statement' (preliminary statement); ch. 1, 'The Language of African Literature'"
         }
        ]
       }
@@ -3721,7 +3722,7 @@
        "sourceRefs": [
         {
          "sourceId": "ngugi-decolonising",
-         "locator": "ch. 1, 'The Language of African Literature'"
+         "locator": "'A Statement' (preliminary statement) and ch. 1, 'The Language of African Literature'"
         }
        ]
       }
@@ -3750,11 +3751,11 @@
        ]
       },
       {
-       "text": "Achebe’s rival position, in “The African Writer and the English Language”, holds that English can be bent to carry African experience, a view Ngũgĩ’s essays answer directly.",
+       "text": "Achebe's rival position, first published in Transition in 1965 as 'English and the African Writer' and later collected as 'The African Writer and the English Language', holds that English can be bent to carry African experience, a view Ngũgĩ's essays answer directly.",
        "sourceRefs": [
         {
          "sourceId": "achebe-english-language",
-         "locator": "'The African Writer and the English Language' (Transition, 1965), on bending English to African experience"
+         "locator": "'English and the African Writer' (Transition, 1965), later collected as 'The African Writer and the English Language', on bending English to African experience"
         }
        ]
       }
@@ -3783,11 +3784,28 @@
        ]
       },
       {
-       "text": "Most global readers meet Ngũgĩ in his English self-translations, which mediates the Gikuyu experiment being praised.",
+       "text": "English-language readers meet Ngũgĩ's Gikuyu fiction in translation, including his own Devil on the Cross (1982) — the route his 1986 statement anticipated for continuing dialogue, but still a mediation of the Gikuyu experiment being praised.",
        "sourceRefs": [
         {
          "sourceId": "gikandi-ngugi",
          "locator": "the language-turn chapters, on the move to Gikuyu"
+        },
+        {
+         "sourceId": "ngugi-decolonising",
+         "locator": "'A Statement' (preliminary statement), on translation and continuing dialogue"
+        }
+       ]
+      },
+      {
+       "text": "The 1986 farewell to English for any of his writings was not sustained for nonfiction: Moving the Centre (1993), Penpoints, Gunpoints and Dreams (1998) and Globalectics (2012) are English essays and criticism addressed largely to the academy, while the fiction remained Gikuyu-first. Students should weigh that institutional audience — exile, university posts, an Anglophone scholarly public — before calling it simple inconsistency, but it is a real qualification of the statement, unlike the 1982 self-translation it anticipated.",
+       "sourceRefs": [
+        {
+         "sourceId": "ngugi-moving-centre",
+         "locator": "Moving the Centre (1993), Penpoints, Gunpoints and Dreams (1998) and Globalectics (2012), English essay collections after the 1986 statement"
+        },
+        {
+         "sourceId": "ngugi-decolonising",
+         "locator": "'A Statement' (preliminary statement), the farewell the later essays qualify"
         }
        ]
       }
@@ -3809,7 +3827,7 @@
      },
      {
       "label": "Self-translate",
-      "detail": "Two versions, author-controlled, doubled labour"
+      "detail": "Devil on the Cross in English, 1982; translation anticipated in 1986"
      },
      {
       "label": "Community theatre",
@@ -3838,9 +3856,9 @@
     },
     {
      "id": "achebe-english-language",
-     "title": "The African Writer and the English Language",
+     "title": "English and the African Writer (later collected as 'The African Writer and the English Language')",
      "author": "Chinua Achebe",
-     "publisher": "Transition (1965)",
+     "publisher": "Transition (1965); collected in Morning Yet on Creation Day (1975)",
      "kind": "paper"
     },
     {
@@ -3863,6 +3881,13 @@
      "author": "Ngũgĩ wa Thiong’o",
      "publisher": "Heinemann",
      "kind": "primary-text"
+    },
+    {
+     "id": "ngugi-moving-centre",
+     "title": "Moving the Centre: The Struggle for Cultural Freedoms (1993); Penpoints, Gunpoints and Dreams (1998); Globalectics (2012)",
+     "author": "Ngũgĩ wa Thiong'o",
+     "publisher": "James Currey / Heinemann; Oxford University Press; Columbia University Press",
+     "kind": "primary-text"
     }
    ],
    "cards": [
@@ -3880,7 +3905,7 @@
     {
      "id": "AF8-C2",
      "front": "In what language was Devil on the Cross first written?",
-     "back": "Gikuyu, begun in prison; Ngũgĩ later self-translated it into English.",
+     "back": "Gikuyu, begun in prison and published as Caitaani mũtharaba-inĩ in 1980; Ngũgĩ's English self-translation followed in 1982.",
      "sourceRefs": [
       {
        "sourceId": "ngugi-devil-cross",
@@ -3890,12 +3915,12 @@
     },
     {
      "id": "AF8-C3",
-     "front": "What does Decolonising the Mind announce?",
-     "back": "A farewell to English as Ngũgĩ's creative writing language.",
+     "front": "What do Ngũgĩ's two farewells to English distinguish?",
+     "back": "1977: English given up for plays, novels and short stories. 1986, in 'A Statement': farewell to English for any of his writings, Gikuyu and Kiswahili henceforth, with dialogue continuing through translation. In practice he later returned to English for essays and criticism (Moving the Centre, 1993, and after), while fiction stayed Gikuyu-first.",
      "sourceRefs": [
       {
        "sourceId": "ngugi-decolonising",
-       "locator": "ch. 1, 'The Language of African Literature'"
+       "locator": "'A Statement' (preliminary statement); ch. 1, 'The Language of African Literature'"
       }
      ]
     },
@@ -3906,7 +3931,7 @@
      "sourceRefs": [
       {
        "sourceId": "achebe-english-language",
-       "locator": "'The African Writer and the English Language' (Transition, 1965), on bending English to African experience"
+       "locator": "'English and the African Writer' (Transition, 1965), later collected as 'The African Writer and the English Language'"
       }
      ]
     },
@@ -3938,10 +3963,10 @@
      "id": "AF8-Q1",
      "question": "Ngũgĩ's first acclaimed novels were written in which language?",
      "options": [
-      "Portuguese, learned in exile",
+      "Portuguese, learned in exile in Mozambique",
       "English, the colonial language",
       "Swahili, the regional lingua franca",
-      "Gikuyu, his mother tongue"
+      "Gikuyu, his mother tongue, learned at home in Limuru"
      ],
      "correct": 1,
      "explanation": "A Grain of Wheat and earlier novels are in English.",
@@ -3975,16 +4000,16 @@
      "question": "Decolonising the Mind was published in which year?",
      "options": [
       "1996, after his return to Kenya",
-      "1986, announcing farewell to English",
+      "1986, extending the farewell to all his writing",
       "1977, with the Kamĩrĩĩthũ play",
       "1967, with A Grain of Wheat"
      ],
      "correct": 1,
-     "explanation": "The essay collection appeared in 1986.",
+     "explanation": "The collection appeared in 1986; its preliminary 'A Statement' extends the 1977 creative-writing farewell to all his writing. He nevertheless went on publishing English essays after 1986, from Moving the Centre (1993) on.",
      "sourceRefs": [
       {
        "sourceId": "ngugi-decolonising",
-       "locator": "ch. 1, 'The Language of African Literature'"
+       "locator": "'A Statement' (preliminary statement); ch. 1, 'The Language of African Literature'"
       }
      ]
     },
@@ -3998,7 +4023,7 @@
       "Simultaneous bilingual publication"
      ],
      "correct": 2,
-     "explanation": "Ngũgĩ translated his Gikuyu novel himself.",
+     "explanation": "Ngũgĩ translated his Gikuyu novel himself; the English version appeared in 1982, before the 1986 statement.",
      "sourceRefs": [
       {
        "sourceId": "ngugi-devil-cross",
@@ -4020,7 +4045,7 @@
      "sourceRefs": [
       {
        "sourceId": "achebe-english-language",
-       "locator": "'The African Writer and the English Language' (Transition, 1965), on bending English to African experience"
+       "locator": "'English and the African Writer' (Transition, 1965), later collected as 'The African Writer and the English Language'"
       }
      ]
     },
@@ -4046,7 +4071,7 @@
    "practice": {
     "id": "AF8-P1",
     "title": "Two audiences, one author",
-    "prompt": "Compare the A Grain of Wheat excerpt with the Devil on the Cross excerpt. Argue what language choice changes aesthetically — idiom, satire, address — beyond the political claim, using Decolonising the Mind as Ngũgĩ's stated position.",
+    "prompt": "Compare the A Grain of Wheat excerpt with the Devil on the Cross excerpt. Argue what language choice changes aesthetically — idiom, satire, address — beyond the political claim, using Decolonising the Mind ('A Statement' and chapter 1) as Ngũgĩ's stated position and keeping the 1977 and 1986 farewells distinct.",
     "answerSections": [
      {
       "id": "claim",
@@ -4061,7 +4086,7 @@
      {
       "id": "counter",
       "label": "Counter-reading",
-      "placeholder": "Consider that you read Devil on the Cross in self-translation."
+      "placeholder": "Consider that you read Devil on the Cross in Ngũgĩ's 1982 self-translation, a route the 1986 statement anticipates rather than contradicts."
      }
     ],
     "rubric": [
@@ -4087,7 +4112,7 @@
     "modelAnswer": {
      "claim": "Gikuyu writing changes the implied listener: proverb, song, and satire address insiders who share the idiom.",
      "evidence": "Devil on the Cross's parody and song patterning presume Gikuyu oral resources, while A Grain of Wheat braids viewpoints for a wider English readership; Decolonising the Mind states that audience difference as Ngũgĩ's own position.",
-     "counter": "Self-translation mediates that insider address, so claims rest partly on Ngũgĩ's own account of the original."
+     "counter": "Self-translation mediates that insider address, so claims rest partly on Ngũgĩ's own account of the original; note the chronology, though — the English version (1982) predates the 1986 statement, which expressly hopes dialogue will continue through translation. The sharper complication is later: from Moving the Centre (1993) on, Ngũgĩ published essays and criticism in English for an academic audience while keeping fiction Gikuyu-first, so the 1986 farewell to English for any of his writings holds for the novels in a way it does not for the nonfiction."
     },
     "sourceRefs": [
      {
@@ -4100,7 +4125,7 @@
      },
      {
       "sourceId": "ngugi-decolonising",
-      "locator": "ch. 1, 'The Language of African Literature'"
+      "locator": "'A Statement' (preliminary statement); ch. 1, 'The Language of African Literature'"
      }
     ]
    }
@@ -4558,10 +4583,10 @@
      "id": "AF9-Q5",
      "question": "Inocência Mata's criticism chiefly argues what?",
      "options": [
-      "Colonial censorship of Mozambican poetry",
-      "Publishing history of the Lisbon editions",
-      "Classical Portuguese metre and rhyme schemes",
-      "Postcolonial criticism must be rethought from African literary systems"
+      "Colonial censorship of Mozambican poetry under the Estado Novo",
+      "Publishing history of the Lisbon editions and their censors",
+      "Classical Portuguese metre and rhyme in colonial school anthologies",
+      "Postcolonial criticism rethought from African systems"
      ],
      "correct": 3,
      "explanation": "Her 2007 essays call for a reconversion of postcolonial criticism, not its importation unchanged.",
@@ -5088,9 +5113,9 @@
      "question": "Disgrace was published in which period?",
      "options": [
       "During the Soweto uprising of 1976",
-      "Under banning, in 1963",
+      "Under banning orders, in 1963, during the state of emergency",
       "Before apartheid, in 1930",
-      "After the 1994 election, in 1999"
+      "After the 1994 election"
      ],
      "correct": 3,
      "explanation": "Coetzee's novel appeared in 1999.",
@@ -5518,7 +5543,7 @@
      "options": [
       "A colonial district report",
       "A praise poem for a husband",
-      "A widow's letter to her friend",
+      "Letter from a widow",
       "A courtroom testimony transcript"
      ],
      "correct": 2,

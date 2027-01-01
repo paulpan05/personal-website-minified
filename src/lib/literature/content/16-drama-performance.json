@@ -340,10 +340,10 @@
      "id": "DR1-Q1",
      "question": "At Athens, tragedies were chiefly performed as part of what occasion?",
      "options": [
-      "A winter market for travelling players",
-      "A school examination for young citizens",
+      "A winter market for itinerant players",
+      "A school contest for young citizens",
       "A spring festival honouring Dionysus",
-      "A private reading in a patron's house"
+      "A private reading for a patron"
      ],
      "correct": 2,
      "explanation": "The City Dionysia was a civic festival with competitions, judges, and a chorus funded by a choregos.",
@@ -394,7 +394,7 @@
      "id": "DR1-Q4",
      "question": "Who paid for the chorus in classical Athens?",
      "options": [
-      "The actors through a shared union fund",
+      "The actors through a union fund",
       "A wealthy citizen called the choregos",
       "A foreign king seeking Athenian favour",
       "The playwright from ticket receipts"
@@ -1398,7 +1398,7 @@
      "id": "DR3-Q4",
      "question": "Yugen in Zeami's writing points toward what?",
      "options": [
-      "Beauty through suggestion and depth",
+      "Beauty through suggestion, depth, and restraint",
       "Loud display of wealth and costume",
       "Faithful copying of everyday behaviour",
       "Improvised comedy between the serious scenes"
@@ -1897,7 +1897,7 @@
      "question": "Dou E's innocence is confirmed by which sign?",
      "options": [
       "A portrait weeping in the temple",
-      "Snow falling in midsummer heat",
+      "Snowfall in the heat of midsummer",
       "A river turning back to its source",
       "A bell ringing without a ringer"
      ],
@@ -2832,9 +2832,9 @@
      "id": "DR6-Q1",
      "question": "Commedia dialogue was typically produced how?",
      "options": [
-      "Memorised from a printed prompt book text",
+      "Memorised from a prompt book",
       "Improvised within a scenario outline",
-      "Sung throughout in rhymed Italian verse",
+      "Sung throughout in rhymed verse",
       "Narrated by a presenter between scenes"
      ],
      "correct": 1,
@@ -3368,7 +3368,7 @@
      "id": "DR7-Q2",
      "question": "Chekhov's subtext works by which means?",
      "options": [
-      "Meaning pressing beneath ordinary talk",
+      "Meaning pressing beneath ordinary talk and pauses",
       "A confidant announcing hidden thoughts",
       "Letters and documents read aloud onstage",
       "Speeches that explain hidden motives plainly"
@@ -3523,7 +3523,7 @@
    "entry": {
     "invitation": "A mother pulls a cart through a war, selling goods to soldiers, while songs stop the story and ask you to judge her choices.",
     "whyItMatters": "Bertolt Brecht wanted theatre that made audiences think about how society could be changed, not only feel for characters. His epic theatre still shapes political performance worldwide. Its devices are often copied without his purpose, so the purpose matters.",
-    "shortAnswer": "Verfremdungseffekt is usually translated as alienation or estrangement effect. Brecht wanted familiar things made strange enough to be examined. Instead of a plot that sweeps toward catharsis, epic theatre strings episodes together, interrupts action with songs, placards, and direct address, and shows characters making choices inside social conditions. In Mother Courage and Her Children, written in 1939, Anna Fierling profits from the Thirty Years' War while losing her children to it. In The Caucasian Chalk Circle, a servant girl's care for a child outweighs a governor's wife's claim of birth. Actors demonstrate a character's Gestus, the social attitude shown in gesture and stance, rather than disappearing into feeling. The spectator is invited to judge conditions, not merely weep at fate. That act of judgement is the point of the interruption.",
+    "shortAnswer": "Verfremdungseffekt is usually translated as alienation or estrangement effect. Brecht wanted familiar things made strange enough to be examined. Instead of a plot that sweeps toward catharsis, epic theatre strings episodes together, interrupts action with songs, placards, and direct address, and shows characters making choices inside social conditions. In Mother Courage and Her Children, written in 1939, Anna Fierling profits from the Thirty Years' War while losing her children to it. In The Caucasian Chalk Circle, a servant girl's care for a child outweighs a governor's wife's claim of birth. Both the estrangement essay and that plot have Chinese sources: Brecht's 1936 essay on estrangement responded to Mei Lanfang's acting, and the chalk-circle story reworks a Yuan-dynasty Chinese play. Actors demonstrate a character's Gestus, the social attitude shown in gesture and stance, rather than disappearing into feeling. The spectator is invited to judge conditions, not merely weep at fate. That act of judgement is the point of the interruption.",
     "canSay": [
      "The Verfremdungseffekt makes the familiar strange so it can be judged.",
      "Epic theatre uses episodes, songs, and placards to interrupt identification.",
@@ -3541,7 +3541,7 @@
     "translator": "Eric Bentley (Mother Courage, Caucasian Chalk Circle); John Willett (Short Organum and essays)",
     "rights": "in-copyright-brief-quote",
     "excerpt": null,
-    "readingNote": "Read Mother Courage in Bentley's translation and, in Willett's Brecht on Theatre, the Short Organum from paragraph 42 onward, where the alienation effect and the actor's technique are defined (paragraphs 1-25, on pleasure and the scientific age, do not define it), in library copies. The works are in copyright, so no excerpt is reproduced here. Quotation budget: at most about 60 words from any one in-copyright work in your own writing, always attributed, and never a whole short poem or scene."
+    "readingNote": "Read Mother Courage in Bentley's translation and, in Willett's Brecht on Theatre, the Short Organum from paragraph 42 onward, where the alienation effect and the actor's technique are defined (paragraphs 1-25, on pleasure and the scientific age, do not define it), in library copies. The works are in copyright, so no excerpt is reproduced here. Quotation budget for this module: at most about 60 words from any one in-copyright work in your own writing, always attributed, and never a whole short poem or scene; that is a house budget, not a legal safe harbour, so check your jurisdiction for anything longer."
    },
    "sections": [
     {
@@ -3574,6 +3574,15 @@
          "locator": "introduction, on the Berliner Ensemble founded with Helene Weigel in 1949"
         }
        ]
+      },
+      {
+       "text": "The estrangement essay itself has a Chinese source: after seeing Mei Lanfang's company perform in Moscow in spring 1935, Brecht wrote 'Alienation Effects in Chinese Acting' (1936), presenting traditional Chinese acting — the performer visibly demonstrating a role rather than disappearing into illusion — as corroboration for the Verfremdungseffekt he was developing.",
+       "sourceRefs": [
+        {
+         "sourceId": "willett-brecht-on-theatre",
+         "locator": "'Alienation Effects in Chinese Acting', on Mei Lanfang's Moscow performance and the alienation effect in traditional Chinese acting"
+        }
+       ]
       }
      ]
     },
@@ -3591,8 +3600,12 @@
        ]
       },
       {
-       "text": "Songs comment on action rather than expressing a character's inner feeling, breaking identification at moments of danger.",
+       "text": "Songs usually interrupt and comment on the action, but comment and feeling are not opposites: Courage's lullaby over Kattrin's body in scene 12 carries grief and denial, while its competitive boasting still exposes the war economy that produced the death.",
        "sourceRefs": [
+        {
+         "sourceId": "brecht-plays",
+         "locator": "Mother Courage, scene 12, Courage's lullaby over Kattrin (Bentley translation)"
+        },
         {
          "sourceId": "willett-brecht-on-theatre",
          "locator": "Short Organum and essays on song interrupting action"
@@ -3600,11 +3613,15 @@
        ]
       },
       {
-       "text": "In The Caucasian Chalk Circle, the singer-narrator frames the parable and the chalk test makes care, not birth, the measure of motherhood.",
+       "text": "The chalk-circle plot is also Chinese in origin: Brecht reworked The Chalk Circle (Huilan Ji), a Yuan-dynasty zaju attributed to Li Xingdao (Li Qianfu), in which a judge uses a chalk circle to test two women's claims to a child. Brecht keeps the singer-narrator's framing and the test but changes its verdict: where the Yuan play restores the child to his birth mother, Brecht awards him to Grusha, the servant who cared for him, so care, not birth, becomes the measure of motherhood.",
        "sourceRefs": [
         {
          "sourceId": "brecht-plays",
          "locator": "The Caucasian Chalk Circle, singer-narrator and chalk test, in Bentley's translation"
+        },
+        {
+         "sourceId": "liu-chalk-circle",
+         "locator": "pp. 133-136, on Li Xingdao's Hui Lan Ji as Brecht's Chinese source and his changed version"
         }
        ]
       }
@@ -3763,6 +3780,13 @@
      "title": "Brecht and Method",
      "publisher": "Verso, 1998",
      "kind": "academic-book"
+    },
+    {
+     "id": "liu-chalk-circle",
+     "author": "Xiaoqing Liu",
+     "title": "A Metonymic Translation: Bertolt Brecht's The Caucasian Chalk Circle (Translation: A Transdisciplinary Journal, 2013, pp. 133-158)",
+     "publisher": "Translation: A Transdisciplinary Journal",
+     "kind": "academic-article"
     }
    ],
    "cards": [
@@ -3802,11 +3826,11 @@
     {
      "id": "DR8-C4",
      "front": "What do songs do in epic theatre?",
-     "back": "They interrupt and comment on action instead of only expressing feeling.",
+     "back": "They interrupt and comment; even the lullaby over Kattrin joins grief to social exposure, rather than expressing feeling alone.",
      "sourceRefs": [
       {
        "sourceId": "brecht-plays",
-       "locator": "Mother Courage songs, commenting rather than expressing feeling"
+       "locator": "Mother Courage, scene 12, the lullaby over Kattrin; songs elsewhere commenting on action"
       }
      ]
     },
@@ -3877,7 +3901,7 @@
       "The theatre's commercial circumstances",
       "The author's own wartime experiences",
       "The actor's identification with the role",
-      "How and why the events happen"
+      "How and why events happen, and who benefits"
      ],
      "correct": 3,
      "explanation": "Announcing outcomes moves interest from suspense to causation.",
@@ -3987,7 +4011,7 @@
     "modelAnswer": {
      "claim": "Staging Mother Courage's first-scene haggling over a belt buckle while the recruiting officer takes Eilif should make spectators judge war as a business system, not only pity one mother.",
      "evidence": "A placard announces the price of the buckle and the recruiting terms before the scene, inviting judgement of the war economy rather than surprise at one enlistment. A song then lists prices while Courage calmly counts coins, her Gestus showing calculation as a social habit, inviting judgement of the role the war assigns her, not only of the woman.",
-     "counter": "If placard and song only look stylish, they fail; each must reveal a cause the dialogue hides."
+     "counter": "The strongest rival reading is that the scene is really about Courage's individual moral failure: she haggles while her son is taken, so the placard and song merely underline one mother's greed, and the audience's proper response is blame, not analysis of a system. That reading explains her coin-counting, but it cannot explain why the recruiting officer needs no force, why Eilif is eager, or why the price-list song generalises beyond this family to everyone the war feeds on. I concede the rival's cost: if the devices make Courage only an emblem, her choices stop hurting. Played so that her calculation is visibly a habit the war economy taught her, the scene keeps both — a blameworthy choice, made inside conditions that reward it."
     },
     "sourceRefs": [
      {

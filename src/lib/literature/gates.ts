@@ -53,8 +53,11 @@ export function moduleErrors(m: LitModule): string[] {
       at(`section ${s.id} bullets ${s.bullets.length} outside 2-4`)
   if (m.cards.length !== 6) at(`cards ${m.cards.length} != 6`)
   if (m.quiz.length !== 6) at(`quiz ${m.quiz.length} != 6`)
-  if (m.sources.length < 3 || m.sources.length > 6)
-    at(`sources ${m.sources.length} outside 3-6`)
+  // Cap raised 6 -> 12 after audit-6: comparative modules legitimately
+  // cite more primary/critical sources than the original schema allowed
+  // (LF8 cites 12); the floor still guards against thin sourcing.
+  if (m.sources.length < 3 || m.sources.length > 12)
+    at(`sources ${m.sources.length} outside 3-12`)
   if (m.diagram.items.length < 3 || m.diagram.items.length > 6)
     at(`diagram items ${m.diagram.items.length} outside 3-6`)
   for (const item of m.diagram.items)
@@ -115,21 +118,28 @@ export function moduleErrors(m: LitModule): string[] {
   return errors
 }
 
-/** Quiz cueing across the whole set: longest-correct + position rates. */
+/** Quiz cueing across the whole set: longest-correct, length-rank
+ * distribution of the correct option, and position rates. Rank gate
+ * added after audit-6 found second-longest correct on 41.3% of the
+ * bank (chance 25%) — checking only longest-correct missed it. */
 export function quizCueStats(modules: LitModule[]): {
   total: number; longestCorrect: number; positions: number[]
+  lengthRanks: number[]
 } {
   let total = 0
   let longestCorrect = 0
   const positions = [0, 0, 0, 0]
+  const lengthRanks = [0, 0, 0, 0]
   for (const m of modules)
     for (const q of m.quiz) {
       total++
       positions[q.correct]++
       const lens = q.options.map((o) => o.length)
       if (lens[q.correct] === Math.max(...lens)) longestCorrect++
+      const order = [0, 1, 2, 3].sort((a, b) => lens[b] - lens[a])
+      lengthRanks[order.indexOf(q.correct)]++
     }
-  return { total, longestCorrect, positions }
+  return { total, longestCorrect, positions, lengthRanks }
 }
 
 export function allContentErrors(modules: LitModule[]): string[] {
@@ -140,5 +150,12 @@ export function allContentErrors(modules: LitModule[]): string[] {
     errors.push(
       `quiz longest-correct ${cue.longestCorrect}/${cue.total} above 40% (chance 25%)`,
     )
+  cue.lengthRanks.forEach((n, i) => {
+    const rate = cue.total > 0 ? n / cue.total : 0
+    if (rate < 0.15 || rate > 0.35)
+      errors.push(
+        `quiz correct-answer length-rank ${i + 1} rate ${(rate * 100).toFixed(1)}% outside 15-35% (chance 25%)`,
+      )
+  })
   return errors
 }

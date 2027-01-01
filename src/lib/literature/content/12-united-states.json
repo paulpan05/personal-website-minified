@@ -341,7 +341,7 @@
      "options": [
       "Random accidents without providential meaning",
       "Private dreams recorded for the diarist",
-      "Echoes of biblical patterns in present events",
+      "Echoes of biblical patterns discerned in present events",
       "Proof that Scripture had become obsolete"
      ],
      "correct": 2,
@@ -375,7 +375,7 @@
      "id": "US1-Q3",
      "question": "Wheatley's heroic couplets matter critically because they...",
      "options": [
-      "Claim mastery of the forms denied to her",
+      "Claiming mastery of the very forms denied to her",
       "Reject rhyme and metre for free verse",
       "Address London patrons in prose prefaces",
       "Avoid classical reference and heroic couplets"
@@ -396,7 +396,7 @@
       "Abstract and distant from the listener",
       "A legal argument about church discipline",
       "Comic in its picture of divine anger",
-      "A felt physical danger held by a thread"
+      "A felt physical danger, held over fire by a thread"
      ],
      "correct": 3,
      "explanation": "The image turns theological peril into bodily sensation for the listener.",
@@ -882,7 +882,7 @@
      "question": "Hawthorne's repeated scaffold scenes chiefly let readers...",
      "options": [
       "Identify the narrator behind the Custom-House",
-      "Measure change in people and town over time",
+      "Measuring change over time",
       "Learn the geography of Puritan Boston",
       "Skip the middle chapters of the romance"
      ],
@@ -902,7 +902,7 @@
       "Focusing on poetry at the expense of prose",
       "Including more writers than the period sustained",
       "Ignoring Emerson's essays and lectures",
-      "Excluding women and Black writers of the period"
+      "Excluding women and Black writers"
      ],
      "correct": 3,
      "explanation": "Later scholars — Jane Tompkins's Sensational Designs (1985) is a landmark case — note the canon it built sidelined Fuller, Douglass, Stowe, and others.",
@@ -1345,7 +1345,7 @@
      "question": "Ahab reads the white whale chiefly as...",
      "options": [
       "An omen of good luck for the voyage",
-      "A single evil intention to strike through",
+      "A single evil to strike through",
       "A navigational hazard in Pacific waters",
       "A valuable commodity for the Pacific oil market"
      ],
@@ -1380,7 +1380,7 @@
      "id": "US3-Q3",
      "question": "Moby-Dick's reputation history is best described as...",
      "options": [
-      "Little read in 1851, revived after the 1919 centenary",
+      "Little read in 1851, revived from 1919",
       "An instant classic with reviewers on publication in 1851",
       "A banned book until the twentieth century",
       "Published only after Melville's death in 1891"
@@ -1399,7 +1399,7 @@
      "question": "The doubloon chapter models the novel's argument because...",
      "options": [
       "Ahab removes the coin from the mast",
-      "Each officer reads the coin differently",
+      "Each reads the coin differently",
       "The coin proves counterfeit under inspection",
       "Officers read the coin in the same way"
      ],
@@ -1434,7 +1434,7 @@
      "id": "US3-Q6",
      "question": "Ishmael's narration is formally unusual because he...",
      "options": [
-      "Reports scenes he could not have witnessed",
+      "Scenes he could not witness",
       "Writes the voyage as a sequence of poems",
       "Addresses Ahab directly throughout the chase",
       "Stays outside the scenes he reports"
@@ -1852,7 +1852,7 @@
      "question": "Whitman's catalogue form chiefly enacts...",
      "options": [
       "Aristocratic exclusiveness of subject matter",
-      "Democratic inclusion of workers and bodies",
+      "Democratic inclusion of bodies",
       "Narrative suspense across a plotted story",
       "Strict sonnet discipline and closed form"
      ],
@@ -1871,7 +1871,7 @@
      "options": [
       "Imitate the pauses of telegraph code",
       "Mark chapters omitted from the manuscript",
-      "Suspend and pivot the grammar mid-line",
+      "Suspending grammar mid-line",
       "End each thought with firm closure"
      ],
      "correct": 2,
@@ -2404,7 +2404,7 @@
      "question": "The episodic river structure lets Twain stage...",
      "options": [
       "A single love story between raft and shore",
-      "A tour of American institutions and towns",
+      "A tour of institutions and towns",
       "A detective investigation of Pap's death",
       "One continuous battle along the river"
      ],
@@ -2423,7 +2423,7 @@
      "options": [
       "Provide a glossary of Julius's dialect terms",
       "Hide the identity of the tales' author",
-      "Make listening part of the story's politics",
+      "Listening as part of the politics",
       "Speed up the plot between Julius's tales"
      ],
      "correct": 2,
@@ -2439,7 +2439,7 @@
      "id": "US5-Q6",
      "question": "Sylvia's refusal in 'A White Heron' values...",
      "options": [
-      "The heron's secret kept from the hunter",
+      "Keeping the heron's secret",
       "Leaving the farm for the wider world",
       "Marriage to the hunter who visits the farm",
       "The hunter's money for the heron's nest"
@@ -2857,7 +2857,7 @@
      "options": [
       "The factory floor and its labour discipline regimes",
       "The battlefield and its tests of courage",
-      "Consciousness, perception, and misperception",
+      "Consciousness and misperception",
       "The frontier trail and its physical dangers"
      ],
      "correct": 2,
@@ -2930,7 +2930,7 @@
       "Journalistic speed in reporting events",
       "Comic slapstick in drawing-room scenes",
       "Legal documentation of property and marriage",
-      "A mind revising its perception as it goes"
+      "A mind revising its perception"
      ],
      "correct": 3,
      "explanation": "Syntax performs consciousness correcting itself.",
@@ -3356,7 +3356,7 @@
      "options": [
       "A bilingual upbringing in two different languages",
       "Two narrators alternating in one novel",
-      "Seeing oneself through white eyes as well",
+      "Seeing oneself through white eyes",
       "Split publication between two cities"
      ],
      "correct": 2,
@@ -3530,8 +3530,8 @@
    "accelerated": false,
    "entry": {
     "invitation": "One Mississippi county, invented by a writer who stayed home, becomes a laboratory for how the past refuses to stay past.",
-    "whyItMatters": "Faulkner's Yoknapatawpha County is American fiction's fullest test of memory as form: chronology, voice, and sentence structure all enact a history that will not settle.",
-    "shortAnswer": "William Faulkner set most of his fiction in Yoknapatawpha County, a fictional Mississippi county modelled on his home ground, and populated it across generations of families — Compsons, Sartorises, Snopeses — whose stories interlock from book to book. The county's history includes slavery, Civil War defeat, and a racial order maintained by violence, and Faulkner's forms enact how that past persists: The Sound and the Fury scrambles chronology among narrators including Benjy, whose section orders time by sensation; As I Lay Dying rotates short chapters among a family hauling a coffin. Kate Chopin's earlier The Awakening is read beside Faulkner as an earlier Southern fiction of desire and constraint, not as a documented source for him. Memory here is not a theme added to plot; it is the syntax. A county map and a family tree, sketched by hand while reading, pay for themselves within a few chapters.",
+    "whyItMatters": "Faulkner's Yoknapatawpha County is a searching test of memory as form: chronology, voice, and sentence structure all enact a history that will not settle.",
+    "shortAnswer": "William Faulkner set most of his fiction in Yoknapatawpha County, a fictional Mississippi county modelled on his home ground, and populated it across generations of families — Compsons, Sartorises, Snopeses — whose stories interlock from book to book. The county's history includes slavery, Civil War defeat, and a racial order maintained by violence — fullest in Absalom, Absalom! (1936, not assigned here), where Sutpen's plantation dynasty is built by enslaved labour and destroyed by his refusal to acknowledge his mixed-race son, and Faulkner's forms enact how that past persists: The Sound and the Fury scrambles chronology among narrators including Benjy — an intellectually disabled man whose section orders time by sensation, not chronology; As I Lay Dying rotates short chapters among a family hauling a coffin. Kate Chopin's earlier The Awakening is read beside Faulkner as an earlier Southern fiction of desire and constraint, not as a documented source for him. Memory here is not only a theme added to plot; it is built into the ordering and the sentences — in Benjy's section a smell or a name can shift the scene across decades without a date heading, so the reader meets the past before reconstructing it. A county map and a family tree, sketched by hand while reading, pay for themselves within a few chapters.",
     "canSay": [
      "Yoknapatawpha's interlocking families carry county history.",
      "Scrambled chronology enacts memory, not just difficulty.",
@@ -3541,18 +3541,18 @@
      "Faulkner's difficulty is unrelated to his subject.",
      "The Southern novel speaks for the whole South."
     ],
-    "sixtySeconds": "Faulkner invented Yoknapatawpha County and told its families' stories out of order, because the past there refuses to stay past. Slavery and defeat structure every present scene. Chronology itself becomes the argument about memory."
+    "sixtySeconds": "Faulkner invented Yoknapatawpha County and told its families' stories out of order, because the past there refuses to stay past. Slavery and defeat recur through the county's present scenes. Chronology itself becomes the argument about memory."
    },
    "primary": {
     "work": "William Faulkner, The Sound and the Fury (Benjy and Quentin sections), As I Lay Dying (rotating chapters including the Addie chapter) and 'A Rose for Emily'; Kate Chopin, The Awakening, chapters 1-6 and 39",
-    "edition": "Public domain in the US: Faulkner's The Sound and the Fury (1929), As I Lay Dying (1930) and 'A Rose for Emily' (1930), published in 1930 or earlier, and Chopin's The Awakening (1899), via Standard Ebooks and Project Gutenberg. Faulkner's later works remain in copyright and are not assigned here except in brief quotation",
+    "edition": "Public domain in the US: Faulkner's The Sound and the Fury (1929), As I Lay Dying (1930) and 'A Rose for Emily' (1930), published in 1930 or earlier, and Chopin's The Awakening (1899), via Standard Ebooks and Project Gutenberg. Faulkner works first published after 1931 remain in copyright in the US and are not assigned here; Sanctuary (1931) entered the US public domain on 1 January 2027 but is not assigned in this module. The 'public-domain' rights tag is a US statement only: Faulkner died in 1962, so in life-plus-70 jurisdictions his work remains protected through the end of 2032",
     "translator": null,
     "rights": "public-domain",
     "excerpt": {
-     "text": "When Miss Emily Grierson died, our whole town went to her funeral: the men through a sort of respectful affection for a fallen monument, the women mostly out of curiosity to see the inside of her house.",
+     "text": "When Miss Emily Grierson died, our whole town went to her funeral: the men through a sort of respectful affection for a fallen monument, the women mostly out of curiosity to see the inside of her house, …",
      "attribution": "William Faulkner, 'A Rose for Emily' (1930), opening, public domain in the US"
     },
-    "readingNote": "Read the excerpt first, then the Benjy and Quentin sections of The Sound and the Fury, the opening rotating chapters and Addie chapter of As I Lay Dying, and 'A Rose for Emily' whole, all openly at Standard Ebooks or Project Gutenberg, with The Awakening chapters 1-6 and 39 beside them. The named Faulkner texts are public domain in the US; his later work is not."
+    "readingNote": "Read the excerpt first, then the Benjy and Quentin sections of The Sound and the Fury, the opening rotating chapters and Addie chapter of As I Lay Dying, and 'A Rose for Emily' whole, all openly at Standard Ebooks or Project Gutenberg, with The Awakening chapters 1-6 and 39 beside them. The named Faulkner texts are public domain in the US, as is Sanctuary (1931) from 1 January 2027, though it is not assigned here; Faulkner works first published after 1931 remain in copyright in the US. Rights are jurisdiction-specific: these Faulkner texts are public domain in the US, but Faulkner (died 1962) remains in copyright through the end of 2032 in life-plus-70 countries, so do not treat the tag as worldwide."
    },
    "sections": [
     {
@@ -3569,11 +3569,15 @@
        ]
       },
       {
-       "text": "His early novels sold poorly; the 1946 Portable Faulkner, edited by Malcolm Cowley, and the 1949 Nobel Prize remade his reputation.",
+       "text": "His early novels sold poorly; Malcolm Cowley's The Portable Faulkner (1946) began the revival of his reputation, and the Nobel Prize in Literature for 1949, announced in November 1950, consolidated it.",
        "sourceRefs": [
         {
          "sourceId": "cowley-portable-faulkner",
          "locator": "introduction to The Portable Faulkner (1946), on the Yoknapatawpha saga"
+        },
+        {
+         "sourceId": "cambridge-faulkner",
+         "locator": "chronology and essays on Faulkner's reception, the 1946 Portable Faulkner, and the Nobel Prize for 1949 announced in 1950"
         }
        ]
       },
@@ -3593,7 +3597,7 @@
      "title": "Close reading",
      "bullets": [
       {
-       "text": "Benjy's section in The Sound and the Fury moves by sensory association — a smell or sound shifts decades — so readers experience memory before they can reconstruct chronology.",
+       "text": "Benjy, an intellectually disabled man, narrates the opening section of The Sound and the Fury by sensory association — a smell or sound shifts decades — so readers experience memory before they can reconstruct chronology.",
        "sourceRefs": [
         {
          "sourceId": "us8-primary-texts",
@@ -3602,7 +3606,7 @@
        ]
       },
       {
-       "text": "'A Rose for Emily' is told by a collective town voice, 'we', whose gossip and complicity make the community, not Emily alone, the story's subject.",
+       "text": "'A Rose for Emily' is told by a collective town voice, 'we', whose gossip invites reading the community's complicity, not Emily alone, as the story's subject.",
        "sourceRefs": [
         {
          "sourceId": "us8-primary-texts",
@@ -3712,6 +3716,19 @@
          "locator": "essays on The Sound and the Fury's structure"
         }
        ]
+      },
+      {
+       "text": "The assigned texts only partly show the slavery argument the module's question raises: Absalom, Absalom! (1936), not assigned here, is where Faulkner reconstructs a slave-built plantation dynasty through conflicting narrators, so claims about slavery and scrambled narration should be tested there, not assumed from Benjy's section alone.",
+       "sourceRefs": [
+        {
+         "sourceId": "sundquist-faulkner",
+         "locator": "chapters on race, the plantation economy, and Faulkner's divided house"
+        },
+        {
+         "sourceId": "cambridge-faulkner",
+         "locator": "essays on Faulkner, race, and Black interiority"
+        }
+       ]
       }
      ]
     }
@@ -3819,12 +3836,16 @@
     },
     {
      "id": "US8-C4",
-     "front": "What revived Faulkner's reputation in the 1940s?",
-     "back": "Malcolm Cowley's Portable Faulkner (1946) and the Nobel Prize in Literature for 1949.",
+     "front": "What began the revival of Faulkner's reputation, and what consolidated it?",
+     "back": "Malcolm Cowley's The Portable Faulkner (1946) began it; the Nobel Prize in Literature for 1949, announced in November 1950, consolidated it.",
      "sourceRefs": [
       {
        "sourceId": "cowley-portable-faulkner",
        "locator": "introduction to The Portable Faulkner (1946), on the Yoknapatawpha saga"
+      },
+      {
+       "sourceId": "cambridge-faulkner",
+       "locator": "chronology and essays on Faulkner's reception and the Nobel Prize for 1949 announced in 1950"
       }
      ]
     },
@@ -3890,7 +3911,7 @@
     },
     {
      "id": "US8-Q3",
-     "question": "The 'we' narration of 'A Rose for Emily' makes the subject...",
+     "question": "The 'we' narration of 'A Rose for Emily' is best read as making the subject...",
      "options": [
       "Emily's father and his strict upbringing",
       "Emily alone, apart from her town",
@@ -3898,7 +3919,7 @@
       "The town's complicity in her story"
      ],
      "correct": 3,
-     "explanation": "Collective gossip implicates the community.",
+     "explanation": "The collective voice invites reading the town's gossip and complicity as part of the subject, not Emily alone.",
      "sourceRefs": [
       {
        "sourceId": "us8-primary-texts",
@@ -4005,7 +4026,7 @@
     "modelAnswer": {
      "claim": "Faulkner's ordering in the Benjy section is his history: when sensation replaces sequence, the past governs the present instead of explaining it.",
      "evidence": "Benjy cannot distinguish Caddy's presence from her absence, so a smell or a name shifts decades without warning and the Compson decline is felt as one continuous loss; a chronological summary would convert that condition into mere background.",
-     "counter": "A rival reading calls the difficulty modernist display; but the same scramble recurs wherever slavery and defeat press on a scene, tying technique to subject."
+     "counter": "A rival reading calls the difficulty modernist display. The shifts, though, are triggered by concrete cues — Benjy smelling Caddy, hearing her name, touching the fence — and each return to her absence measures the Compsons' decline, so the lost chronology does specific work a summary would flatten; that shows technique serving this subject, not that every scrambled scene carries the same historical weight."
     },
     "sourceRefs": [
      {
