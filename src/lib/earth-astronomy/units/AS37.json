@@ -297,14 +297,16 @@
    "title": "HR diagram with constant-radius lines",
    "kind": "hr",
    "spec": "Computed plot: x-axis effective temperature 2,500–40,000 K, logarithmic, decreasing left to right; y-axis luminosity 10⁻⁴–10⁶ L☉, logarithmic. Series: main-sequence band from (40,000 K, 10⁵ L☉) to (2,600 K, 10⁻⁴ L☉); giant branch near 3,500–5,000 K, 10²–10⁴ L☉; white-dwarf sequence 5,000–20,000 K, 10⁻⁴–10⁻² L☉; dashed constant-radius lines R = 0.01, 1, 10, 100 R☉ from L/L☉ = (R/R☉)²(T/5,772 K)⁴. Mark Sun at (5,772 K, 1 L☉).",
-   "alt": "Sequences are separated mainly by radius and mass: giants large and luminous, white dwarfs small and faint, main sequence a mass ladder."
+   "caption": "Sequences are separated mainly by radius and mass: giants large and luminous, white dwarfs small and faint, main sequence a mass ladder.",
+   "alt": "Schematic hr figure — HR diagram with constant-radius lines: Sequences are separated mainly by radius and mass: giants large and luminous, white dwarfs small and faint, main sequence a mass ladder."
   },
   {
    "id": "d2",
    "title": "Selection volume versus luminosity",
    "kind": "plot",
    "spec": "Computed plot: x-axis luminosity 10⁻³–10⁴ L☉, logarithmic; y-axis surveyed volume relative to a 1 L☉ star in a magnitude-limited survey, V ∝ L³ᐟ², logarithmic, normalised to 1 at 1 L☉. Annotate 100 L☉ → 1,000× volume. Second series: volume-limited sample, flat line at the stated completeness volume.",
-   "alt": "Magnitude-limited diagrams massively over-represent luminous stars; point density is not space density."
+   "caption": "Magnitude-limited diagrams massively over-represent luminous stars; point density is not space density.",
+   "alt": "Schematic plot figure — Selection volume versus luminosity: Magnitude-limited diagrams massively over-represent luminous stars; point density is not space density."
   }
  ],
  "practice": {

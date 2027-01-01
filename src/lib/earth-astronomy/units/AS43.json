@@ -8,7 +8,7 @@
  "prereqs": [
   "AS41"
  ],
- "accelerated": false,
+ "accelerated": true,
  "hours": 3.5,
  "question": "Why do cold molecular clouds collapse into stars in some places and hold themselves up in others?",
  "summary": "Star formation begins where gravity overcomes thermal, turbulent and magnetic support in cold molecular gas. The Jeans criterion sets the unstable mass and length scales; real clouds add turbulence, magnetic fields, chemistry and feedback that decide which cores actually collapse.",
@@ -296,14 +296,16 @@
    "title": "Jeans mass across cloud conditions",
    "kind": "plot",
    "spec": "Computed plot: x-axis number density 10²–10⁸ molecules/cm³ logarithmic; y-axis Jeans mass 10⁻²–10³ M☉ logarithmic. Series M_J ∝ T³ᐟ² n⁻¹ᐟ² for T=10, 20, 50 K with μ=2.3, normalised M_J≈2.9 M☉ at 10 K, 10⁴/cm³. Mark typical core (10 K, 10⁴/cm³) and diffuse cloud (15 K, 10²/cm³) points; horizontal line at 1 M☉.",
-   "alt": "Cold dense gas has Jeans masses of a few solar masses; warm diffuse gas cannot collapse."
+   "caption": "Cold dense gas has Jeans masses of a few solar masses; warm diffuse gas cannot collapse.",
+   "alt": "Schematic plot figure — Jeans mass across cloud conditions: Cold dense gas has Jeans masses of a few solar masses; warm diffuse gas cannot collapse."
   },
   {
    "id": "d2",
    "title": "Energy support versus scale in a cloud",
    "kind": "budget",
    "spec": "Computed budget diagram: x-axis scale 0.05–50 pc logarithmic; y-axis energy density or equivalent velocity dispersion km/s logarithmic. Series: thermal sound speed 0.19 km/s flat at 10 K; turbulent dispersion σ≈0.5 km/s (L/1 pc)⁰·⁵ Larson-like scaling; Alfvén speed (magnetic wave speed) schematic 0.5–1 km/s band; gravitational virial velocity σ_vir=√(GM/R) for stated mass-size relation M=1,000 M☉ (R/10 pc)². Annotate where gravity exceeds support.",
-   "alt": "Turbulence dominates support on cloud scales; thermal pressure matters inside cores."
+   "caption": "Turbulence dominates support on cloud scales; thermal pressure matters inside cores. Schematic figure with illustrative values, not a measured dataset.",
+   "alt": "Schematic budget figure — Energy support versus scale in a cloud: Turbulence dominates support on cloud scales; thermal pressure matters inside cores."
   }
  ],
  "practice": {

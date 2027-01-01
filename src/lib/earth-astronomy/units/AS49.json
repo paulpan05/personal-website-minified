@@ -3,8 +3,8 @@
  "slug": "variable-stars-pulsation-cepheids-rr-lyrae-as-tools",
  "title": "Variable stars: pulsation, Cepheids/RR Lyrae as tools",
  "half": "astronomy",
- "sectionId": "astro-d",
- "sectionTitle": "D Stars & stellar evolution",
+ "sectionId": "astronomy-d",
+ "sectionTitle": "Stars & stellar evolution",
  "prereqs": [
   "AS12",
   "AS46"
@@ -303,14 +303,16 @@
    "title": "Period-luminosity relations",
    "kind": "plot",
    "spec": "Scatter/line plot: x = log10(period in days) from -0.7 to 2.0, y = absolute visual magnitude from 1 to -7 (inverted). Series: classical Cepheid line M = -2.76 logP - 1.40 with shaded band of plus/minus 0.15 mag; RR Lyrae cluster near logP -0.3 to 0, M near 0.6 with 0.1 mag scatter; Type II Cepheid line offset 1.5 mag fainter. Mark a 10-day Cepheid at M = -4.16.",
-   "alt": "Longer period means brighter for Cepheids, while RR Lyrae cluster at one luminosity; the three families must not be mixed."
+   "caption": "Longer period means brighter for Cepheids, while RR Lyrae cluster at one luminosity; the three families must not be mixed.",
+   "alt": "Schematic plot figure \u2014 Period-luminosity relations: Longer period means brighter for Cepheids, while RR Lyrae cluster at one luminosity; the three families must not be mixed."
   },
   {
    "id": "d2",
    "title": "Instability strip on the HR diagram",
    "kind": "hr",
    "spec": "HR diagram: x = effective temperature 3000 to 10000 K decreasing rightward (log scale), y = luminosity 10 to 10^5 solar luminosities (log scale). Draw main sequence, red-giant branch, horizontal branch; shade instability strip as a near-vertical band near 5500-7500 K crossing both branches; annotate Cepheid and RR Lyrae locations.",
-   "alt": "Pulsators live where the helium ionisation zone sits at the right depth: one strip, two very different populations."
+   "caption": "Pulsators live where the helium ionisation zone sits at the right depth: one strip, two very different populations.",
+   "alt": "Schematic hr figure \u2014 Instability strip on the HR diagram: Pulsators live where the helium ionisation zone sits at the right depth: one strip, two very different populations."
   }
  ],
  "practice": {

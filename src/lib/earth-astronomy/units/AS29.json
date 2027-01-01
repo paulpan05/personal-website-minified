@@ -9,7 +9,7 @@
   "AS27",
   "AS28"
  ],
- "accelerated": false,
+ "accelerated": true,
  "hours": 3.5,
  "question": "How do detected planets become occurrence rates per star once geometry, sensitivity, and false positives are corrected?",
  "summary": "Demographics inverts a detected sample through completeness: geometric probability, detection efficiency, and reliability. Occurrence rates state planets per star in a defined period-radius or mass-separation box, with uncertainties dominated by small numbers and stellar samples.",
@@ -305,14 +305,16 @@
    "title": "Completeness versus period and radius",
    "kind": "plot",
    "spec": "Axes: x orbital period 1 to 1000 days, log scale; y planet radius 0.5 to 15 Earth radii, log scale. Computed total-completeness contours 0.001, 0.01, 0.1 (geometry alone caps completeness near 0.2 even at 1-day period) from geometric probability R_star/a, with a = (P/1 year)^(2/3) AU and R_star = 0.00465 AU, times pipeline efficiency 1/(1+exp(-(SNR-7.1))) where SNR = depth/100 ppm × sqrt(number of transits in a 4-year baseline) and depth = (Rp/109 Earth radii)^2 for a Sun-like star. Schematic noise model, not a named survey. Mark Earth analogue and hot Jupiter locations.",
-   "alt": "Completeness collapses toward small radius and long period, where extrapolation begins."
+   "caption": "Completeness collapses toward small radius and long period, where extrapolation begins. Schematic figure with illustrative values, not a measured dataset.",
+   "alt": "Schematic plot figure — Completeness versus period and radius: Completeness collapses toward small radius and long period, where extrapolation begins."
   },
   {
    "id": "d2",
    "title": "Occurrence weighting illustration",
    "kind": "budget",
    "spec": "Step budget for a defined box, each step labelled with its value: 40 detected candidates; × reliability 0.9 gives 36 expected real detections; ÷ mean completeness 0.08 gives 450 inferred planets in the surveyed sample; ÷ 2000 surveyed stars gives occurrence 0.225 planets per star. Poisson whisker on the final bar from sqrt(40)/40, about 16 percent, before completeness systematics.",
-   "alt": "Each correction multiplies the raw count; sparse detections dominate uncertainty."
+   "caption": "Each correction multiplies the raw count; sparse detections dominate uncertainty.",
+   "alt": "Schematic budget figure — Occurrence weighting illustration: Each correction multiplies the raw count; sparse detections dominate uncertainty."
   }
  ],
  "code": {

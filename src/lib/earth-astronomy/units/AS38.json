@@ -296,14 +296,16 @@
    "title": "Radial-velocity curves, circular and eccentric",
    "kind": "plot",
    "spec": "Computed plot: x-axis orbital phase 0-1; y-axis radial velocity -80 to +80 km/s; systemic velocity gamma = 0. Series: star 1 circular K1 = 50 km/s sine; star 2 circular K2 = 75 km/s anti-phase sine; star 1 eccentric e = 0.4, same K1, computed from the Kepler equation with v_r = K1 [cos(nu + omega) + e cos omega], argument of periastron omega = 0 degrees and periastron passage at phase 0.25, giving a sharp maximum near +70 km/s at periastron and a shallow minimum near -30 km/s at apastron. Declare e, omega and gamma on the plot; zero line marked.",
-   "alt": "Anti-phase amplitudes give the mass ratio; eccentricity visibly breaks the sine shape."
+   "caption": "Anti-phase amplitudes give the mass ratio; eccentricity visibly breaks the sine shape.",
+   "alt": "Schematic plot figure — Radial-velocity curves, circular and eccentric: Anti-phase amplitudes give the mass ratio; eccentricity visibly breaks the sine shape."
   },
   {
    "id": "d2",
    "title": "Eclipsing-binary light curve geometry",
    "kind": "plot",
    "spec": "Computed plot: x-axis phase 0–1; y-axis normalised flux 0.55–1.02. Toy model: R₁=1.5 R☉, R₂=1.0 R☉, surface-brightness ratio 0.5, inclination 89°, limb darkening neglected and declared; primary eclipse at phase 0 depth to flux ≈0.64 (blocked area πR₂² of total π(R₁²+0.5R₂²)), secondary at phase 0.5 to ≈0.82, durations from (R₁+R₂)/a with a=25 R☉. Annotate flat bottom if total.",
-   "alt": "Eclipse depths encode area and surface-brightness ratios; duration encodes radii over separation."
+   "caption": "Eclipse depths encode area and surface-brightness ratios; duration encodes radii over separation. Schematic figure with illustrative values, not a measured dataset.",
+   "alt": "Schematic plot figure — Eclipsing-binary light curve geometry: Eclipse depths encode area and surface-brightness ratios; duration encodes radii over separation."
   }
  ],
  "practice": {

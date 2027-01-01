@@ -3,8 +3,8 @@
  "slug": "stellar-populations-clusters-isochrone-fitting",
  "title": "Stellar populations, clusters, isochrone fitting",
  "half": "astronomy",
- "sectionId": "astro-d",
- "sectionTitle": "D Stars & stellar evolution",
+ "sectionId": "astronomy-d",
+ "sectionTitle": "Stars & stellar evolution",
  "prereqs": [
   "AS37",
   "AS42"
@@ -20,7 +20,7 @@
   "canSay": [
    "Turnoff mass decreases with cluster age roughly as age to the minus 0.4 power.",
    "An isochrone is a one-age, one-composition model curve across stellar masses.",
-   "Globular clusters are old, metal-poor, and tightly bound; open clusters are young and loosely bound.",
+   "Globular clusters are typically old, metal-poor, and tightly bound, and open clusters typically younger and loosely bound \u2014 with exceptions both ways: old open clusters and relatively metal-rich globular clusters exist.",
    "Age, metallicity, reddening, and distance are fitted jointly and are partly degenerate."
   ],
   "shouldNotClaim": [
@@ -49,7 +49,7 @@
   },
   {
    "id": "C05",
-   "claim": "Globular clusters have ages near 12 billion years and metallicities well below solar; open clusters are younger and richer."
+   "claim": "Globular clusters typically have ages near 12 billion years and metallicities well below solar, and open clusters are typically younger and richer; old open clusters and relatively metal-rich globular clusters are known exceptions."
   },
   {
    "id": "C06",
@@ -137,7 +137,7 @@
    "title": "Evidence",
    "bullets": [
     {
-     "text": "Open clusters are young, loosely bound groups of tens to thousands of stars, usually near solar metallicity, dissolving within a few hundred million years. The Pleiades, about 100 million years old, still shows a turnoff of several solar masses and blue stars that globular clusters lost long ago.",
+     "text": "Open clusters are typically young, loosely bound groups of tens to thousands of stars, usually near solar metallicity, dissolving within a few hundred million years \u2014 though a minority survive for billions of years as old open clusters. The Pleiades, about 100 million years old, still shows a turnoff of several solar masses and blue stars that globular clusters lost long ago.",
      "claimIds": [
       "C05"
      ],
@@ -149,7 +149,7 @@
      ]
     },
     {
-     "text": "Globular clusters are dense spheres of 10^5 to 10^6 stars, metal-poor by factors of 10 to 100 below solar, with ages clustered near 12 billion years. Their turnoffs, red-giant branches, and horizontal branches together constrain both stellar models and the early history of the Milky Way.",
+     "text": "Globular clusters are dense spheres of 10^5 to 10^6 stars, typically metal-poor by factors of 10 to 100 below solar (a metal-rich minority exists), with ages clustered near 12 billion years. Their turnoffs, red-giant branches, and horizontal branches together constrain both stellar models and the early history of the Milky Way.",
      "claimIds": [
       "C05"
      ],
@@ -191,7 +191,7 @@
    "title": "Quantitative reading",
    "bullets": [
     {
-     "text": "Unresolved binaries contaminate the diagram in a predictable place: an equal-mass pair is twice as luminous, 0.75 magnitudes above the single-star sequence, at nearly the same colour. The binary sequence's thickness measures the binary fraction, and ignoring it biases fits that weight the main sequence heavily.",
+     "text": "Unresolved binaries contaminate the diagram in a predictable place: an equal-mass pair is twice as luminous, 0.75 magnitudes above the single-star sequence, at nearly the same colour. The binary sequence's population and shape constrain the binary fraction only through population modelling, because the mass-ratio distribution, differential reddening, and photometric errors also broaden and populate the sequence; ignoring binaries biases fits that weight the main sequence heavily.",
      "claimIds": [
       "C07"
      ],
@@ -203,14 +203,14 @@
      ]
     },
     {
-     "text": "Most globular clusters are not chemically simple. Stars split into populations differing in helium by up to a few hundredths in mass fraction and in light elements such as sodium and oxygen. Split main sequences and multiple turnoffs follow, so a single isochrone is an approximation whose residuals carry information.",
+     "text": "Most globular clusters are not chemically simple. Stars split into populations differing in helium mass fraction by a few hundredths typically, and up to about 0.1 in extreme systems such as \u03c9 Centauri and NGC 2808 and in light elements such as sodium and oxygen. Split main sequences and multiple turnoffs follow, so a single isochrone is an approximation whose residuals carry information.",
      "claimIds": [
       "C06"
      ],
      "sourceRefs": [
       {
-       "sourceId": "carroll-ostlie-2e",
-       "locator": "ch. on star clusters and stellar populations"
+       "sourceId": "bastian-lardo-2018",
+       "locator": "ARA&A 56, 83\u2013136: multiple populations and helium spreads"
       }
      ]
     },
@@ -301,15 +301,17 @@
    "id": "d1",
    "title": "Colour-magnitude diagrams at three ages",
    "kind": "hr",
-   "spec": "Three panels sharing axes: x = B-V colour 0 to 1.6 mag, y = absolute visual magnitude 12 to -6 (inverted). Isochrones for ages 0.1, 1, and 12 Gyr at fixed metallicity computed from turnoff masses 3.5, 1.8, 0.85 solar masses; mark turnoff, red-giant branch, horizontal branch on the oldest panel; add binary sequence 0.75 mag above main sequence.",
-   "alt": "As a cluster ages its turnoff retreats to fainter, redder stars; that retreat is the clock."
+   "spec": "Three panels sharing axes: x = B-V colour -0.4 to 1.6 mag (extending below zero for hot young stars), y = absolute visual magnitude 12 to -6 (inverted). Isochrones for ages 0.1, 1, and 12 Gyr at fixed metallicity, consistent with the toy lifetime law t = 10 Gyr (M/Msun)^-2.5 taught in this unit, giving turnoff masses 6.31, 2.51, and 0.93 solar masses respectively (realistic stellar-evolution grids depart from this elementary power law); mark turnoff, red-giant branch, horizontal branch on the oldest panel; add binary sequence 0.75 mag above main sequence.",
+   "caption": "Colour\u2013magnitude diagrams at 0.1, 1, and 12 Gyr with the B\u2212V axis extending below zero for hot young stars. Turnoff masses 6.31, 2.51, and 0.93 solar masses follow the toy lifetime law t = 10 Gyr (M/M\u2609)^-2.5 used in this unit; realistic stellar models depart from that power law. As a cluster ages its turnoff retreats to fainter, redder stars; that retreat is the clock.",
+   "alt": "Schematic hr figure \u2014 Colour-magnitude diagrams at three ages: As a cluster ages its turnoff retreats to fainter, redder stars; that retreat is the clock."
   },
   {
    "id": "d2",
    "title": "Age-metallicity degeneracy",
    "kind": "plot",
-   "spec": "Plot: x = metallicity [Fe/H] from -2.5 to 0 dex, y = fitted age 3 to 30 Gyr. Contours of constant turnoff colour from a toy model age proportional to 10^(-0.4[Fe/H]) normalised to 12 Gyr at [Fe/H] = -1.5; mark a photometry-only error ellipse elongated along a contour and a smaller ellipse after adding spectroscopic [Fe/H] plus/minus 0.05 dex.",
-   "alt": "Photometry alone trades age against metallicity; spectroscopy and parallax shrink the allowed region."
+   "spec": "Plot: x = metallicity [Fe/H] from -2.5 to 0 dex, y = fitted age 3 to 30 Gyr, with the region above about 13.8 Gyr shaded and labelled physically excluded (older than the universe): contour values there are unconstrained mathematical solutions of the toy model, not candidate ages. Contours of constant turnoff colour from a toy model age proportional to 10^(-0.4[Fe/H]) normalised to 12 Gyr at [Fe/H] = -1.5; mark a photometry-only error ellipse elongated along a contour and a smaller ellipse after adding spectroscopic [Fe/H] plus/minus 0.05 dex.",
+   "caption": "Age\u2013metallicity degeneracy: photometry alone trades age against metallicity along a contour, while spectroscopy and parallax shrink the allowed region. Ages above about 13.8 Gyr are shaded as physically excluded \u2014 older than the universe \u2014 and contour values there are unconstrained mathematical solutions, not candidate ages.",
+   "alt": "Schematic plot figure \u2014 Age-metallicity degeneracy: Photometry alone trades age against metallicity; spectroscopy and parallax shrink the allowed region."
   }
  ],
  "practice": {
@@ -476,13 +478,13 @@
    "id": "q1",
    "question": "A cluster with turnoff mass 3 solar masses is roughly:",
    "options": [
-    "a few hundred million years old in age",
-    "10 billion years old, like globular clusters",
-    "older than the universe by a large factor",
-    "exactly the age of the Sun in years"
+    "about 0.6 billion years old",
+    "about 6 billion years old",
+    "about 30 billion years old",
+    "about 1.9 billion years old"
    ],
    "answerIndex": 0,
-   "explanation": "t = 10 x 3^-2.5 Gyr is about 0.64 Gyr, order a few hundred million years.",
+   "explanation": "t = 10 x 3^-2.5 Gyr = 10/15.6, about 0.64 Gyr. Dropping the exponent sign or using t proportional to 1/M gives the larger distractors.",
    "claimIds": [
     "C02"
    ],
@@ -600,7 +602,7 @@
   },
   {
    "id": "q7",
-   "question": "Open clusters differ from globular clusters mainly in being:",
+   "question": "Open clusters differ from globular clusters mainly, though not without exceptions, in being:",
    "options": [
     "older, denser, and far more metal-poor",
     "always found far outside the Galactic disk",
@@ -608,7 +610,7 @@
     "made entirely of white dwarfs and neutron stars"
    ],
    "answerIndex": 2,
-   "explanation": "Open clusters are young disk objects; globulars are old and metal-poor.",
+   "explanation": "Typically open clusters are young disk objects and globulars old and metal-poor; old open clusters and metal-rich globulars are exceptions.",
    "claimIds": [
     "C05"
    ],
@@ -749,19 +751,23 @@
   {
    "sourceId": "esa-gaia-dr3",
    "note": "Membership cleaning and parallax distances for Galactic clusters."
+  },
+  {
+   "sourceId": "bastian-lardo-2018",
+   "note": "Multiple populations in globular clusters, review (2018)"
   }
  ],
  "datedFacts": [
   {
    "fact": "Gaia DR3 astrometric membership and parallaxes for Galactic clusters",
-   "asOf": "2026-12-31",
+   "asOf": "Gaia DR3 (released 2022-06-13)",
    "sourceId": "esa-gaia-dr3"
   }
  ],
  "code": {
   "language": "python",
   "title": "Synthetic cluster colour-magnitude diagram",
-  "code": "import numpy as np\nrng=np.random.default_rng(3)\nN=800\nmass=rng.pareto(1.35,N)+0.3            # crude mass sampling, solar masses\nage_gyr=4.0\nt_ms=10*mass**-2.5                     # main-sequence lifetime, Gyr\non_ms=t_ms>age_gyr\nL=mass**3.5                            # solar luminosities\nM=4.83-2.5*np.log10(L)                 # absolute visual magnitude\ncolour=0.65-0.55*np.log10(mass)+rng.normal(0,0.02,N)  # toy colour-mass relation\nprint(f'turnoff mass {(10/age_gyr)**0.4:.2f} Msun at {age_gyr} Gyr')\nprint(f'{on_ms.sum()} of {N} stars still on main sequence')\nprint(f'brightest MS star M_V = {M[on_ms].min():.2f}, colour {colour[on_ms][np.argmin(M[on_ms])]:.2f}')",
+  "code": "import numpy as np\nrng=np.random.default_rng(3)\nN=800\nmass=0.3*(1+rng.pareto(1.35,N))       # Salpeter-like power law above 0.3 Msun\nage_gyr=4.0\nt_ms=10*mass**-2.5                     # main-sequence lifetime, Gyr\non_ms=t_ms>age_gyr\nL=mass**3.5                            # solar luminosities\nM=4.83-2.5*np.log10(L)                 # absolute visual magnitude\ncolour=0.65-0.55*np.log10(mass)+rng.normal(0,0.02,N)  # toy colour-mass relation\nprint(f'turnoff mass {(10/age_gyr)**0.4:.2f} Msun at {age_gyr} Gyr')\nprint(f'{on_ms.sum()} of {N} stars still on main sequence')\nprint(f'brightest MS star M_V = {M[on_ms].min():.2f}, colour {colour[on_ms][np.argmin(M[on_ms])]:.2f}')",
   "explanation": "A toy cluster shows the turnoff mass set by age through the lifetime-mass scaling."
  }
 }

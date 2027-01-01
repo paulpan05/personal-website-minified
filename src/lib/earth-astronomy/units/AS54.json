@@ -3,8 +3,8 @@
  "slug": "supernova-remnants-and-nucleosynthesis-yields",
  "title": "Supernova remnants and nucleosynthesis yields",
  "half": "astronomy",
- "sectionId": "astro-e",
- "sectionTitle": "E Compact objects & high-energy",
+ "sectionId": "astronomy-e",
+ "sectionTitle": "Compact objects & high-energy",
  "prereqs": [
   "AS53"
  ],
@@ -298,14 +298,16 @@
    "title": "Remnant expansion phases",
    "kind": "plot",
    "spec": "Log-log plot: x = age 10 to 10^6 years, y = radius 0.1 to 100 pc. Schematic segments joined continuously: free expansion R = 3.3 pc x (t/300 yr) to 300 yr; Sedov R = 5.3 pc x (t/1000 yr)^0.4 (E = 10^51 erg, n = 1 per cubic centimetre) to 3 x 10^4 yr, reaching about 21 pc; radiative R = 21 pc x (t/(3 x 10^4 yr))^0.25 thereafter; mark Crab, Tycho, Cygnus Loop ages.",
-   "alt": "Expansion law changes as swept-up mass grows and cooling takes over."
+   "caption": "Expansion law changes as swept-up mass grows and cooling takes over. Schematic figure with illustrative values, not a measured dataset.",
+   "alt": "Schematic plot figure \u2014 Remnant expansion phases: Expansion law changes as swept-up mass grows and cooling takes over."
   },
   {
    "id": "d2",
    "title": "Yield comparison",
    "kind": "budget",
    "spec": "Grouped bar chart: x = element (O, Si, S, Ca, Fe), y = yield in solar masses (log scale 0.001 to 3). Schematic typical yields in solar masses: Type Ia O 0.05, Si 0.15, S 0.08, Ca 0.02, Fe 0.7; core-collapse (15 solar-mass progenitor) O 1.0, Si 0.10, S 0.05, Ca 0.01, Fe 0.10; error bars of plus/minus 30 percent.",
-   "alt": "Iron-rich versus oxygen-rich yields fingerprint the explosion type."
+   "caption": "Iron-rich versus oxygen-rich yields fingerprint the explosion type. Schematic figure with illustrative values, not a measured dataset.",
+   "alt": "Schematic budget figure \u2014 Yield comparison: Iron-rich versus oxygen-rich yields fingerprint the explosion type."
   }
  ],
  "practice": {

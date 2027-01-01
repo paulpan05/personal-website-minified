@@ -3,8 +3,8 @@
  "slug": "black-holes-ii-x-ray-binaries-states-qpos",
  "title": "Black holes II: X-ray binaries, states, QPOs",
  "half": "astronomy",
- "sectionId": "astro-e",
- "sectionTitle": "E Compact objects & high-energy",
+ "sectionId": "astronomy-e",
+ "sectionTitle": "Compact objects & high-energy",
  "prereqs": [
   "AS38",
   "AS55"
@@ -297,14 +297,16 @@
    "title": "Hardness-intensity diagram",
    "kind": "plot",
    "spec": "Plot: x = hardness ratio 0.2 to 2 (log scale), y = X-ray intensity 0.01 to 1 Eddington (log scale). Loop path with arrows: rise along hard branch, transition to soft at high intensity, decay soft, return to hard at lower intensity; mark compact jet on hard branch, ejection at transition, jet off in soft state.",
-   "alt": "Outbursts loop through states; the same luminosity can be hard or soft depending on history."
+   "caption": "Outbursts loop through states; the same luminosity can be hard or soft depending on history.",
+   "alt": "Schematic plot figure \u2014 Hardness-intensity diagram: Outbursts loop through states; the same luminosity can be hard or soft depending on history."
   },
   {
    "id": "d2",
    "title": "Power spectrum with QPOs",
    "kind": "spectrum",
    "spec": "Plot: x = frequency 0.01 to 500 Hz (log), y = power density arbitrary units (log). Schematic broadband noise continuum proportional to f^-1, narrow Lorentzian Type-C QPO peak near 5 Hz (width 0.5 Hz) with harmonic at 10 Hz, weaker high-frequency pair near 200 and 300 Hz; annotate quality factor Q = f/width.",
-   "alt": "Timing peaks clock inner-flow motion against a broadband noise continuum."
+   "caption": "Timing peaks clock inner-flow motion against a broadband noise continuum. Schematic figure with illustrative values, not a measured dataset.",
+   "alt": "Schematic spectrum figure \u2014 Power spectrum with QPOs: Timing peaks clock inner-flow motion against a broadband noise continuum."
   }
  ],
  "practice": {

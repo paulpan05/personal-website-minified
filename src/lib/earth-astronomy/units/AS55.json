@@ -3,8 +3,8 @@
  "slug": "black-holes-i-schwarzschild-kerr-accretion-jets",
  "title": "Black holes I: Schwarzschild/Kerr, accretion, jets",
  "half": "astronomy",
- "sectionId": "astro-e",
- "sectionTitle": "E Compact objects & high-energy",
+ "sectionId": "astronomy-e",
+ "sectionTitle": "Compact objects & high-energy",
  "prereqs": [
   "AS53"
  ],
@@ -297,14 +297,16 @@
    "title": "Accretion disk temperature profile",
    "kind": "plot",
    "spec": "Log-log plot: x = radius 1 to 1000 gravitational radii, y = disk temperature normalised to inner-edge value. Two schematic series, each normalised at its inner edge: T/T_inner = (r/r_ISCO)^-3/4, with ISCO at 6 radii (Schwarzschild) and approaching 1 radius (ideal maximal Kerr); annotate that at fixed Eddington fraction inner temperature scales as M^-1/4, so stellar-mass disks peak in X-rays and supermassive disks in ultraviolet.",
-   "alt": "Smaller holes run hotter disks; spin moves the inner edge and raises efficiency."
+   "caption": "Smaller holes run hotter disks; spin moves the inner edge and raises efficiency. Schematic figure with illustrative values, not a measured dataset.",
+   "alt": "Schematic plot figure \u2014 Accretion disk temperature profile: Smaller holes run hotter disks; spin moves the inner edge and raises efficiency."
   },
   {
    "id": "d2",
    "title": "Efficiency comparison",
    "kind": "budget",
    "spec": "Bar chart: x = energy source (chemical, fusion, Schwarzschild accretion, maximal Kerr accretion), y = efficiency percent (log scale 0.00000001 to 100). Approximate values: chemical 0.0000001, fusion 0.7, Schwarzschild accretion 6, ideal maximal-Kerr accretion 42 percent, with labels.",
-   "alt": "Accretion onto a spinning hole converts mass to energy far more efficiently than fusion."
+   "caption": "Accretion onto a spinning hole converts mass to energy far more efficiently than fusion.",
+   "alt": "Schematic budget figure \u2014 Efficiency comparison: Accretion onto a spinning hole converts mass to energy far more efficiently than fusion."
   }
  ],
  "practice": {
@@ -749,5 +751,5 @@
   }
  ],
  "code": null,
- "codeNaReason": "Diagram-only unit in the registry (D): Eddington and efficiency calculations are worked examples; no runnable code is required for this tier."
+ "codeNaReason": "Eddington and efficiency calculations are worked by hand in the practice problem; the diagrams carry the geometry and scaling."
 }

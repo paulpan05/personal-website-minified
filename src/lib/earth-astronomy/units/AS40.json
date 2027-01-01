@@ -8,7 +8,7 @@
  "prereqs": [
   "AS39"
  ],
- "accelerated": false,
+ "accelerated": true,
  "hours": 3.5,
  "question": "How does hydrogen fusion actually proceed in stellar cores, and why does the dominant pathway switch with mass?",
  "summary": "Hydrogen burns to helium by the proton–proton chain in cooler cores and the carbon–nitrogen–oxygen cycle in hotter ones, both netting 26.7 MeV per helium nucleus minus neutrino losses. Their very different temperature sensitivities shape core convection, main-sequence structure and lifetimes.",
@@ -296,14 +296,16 @@
    "title": "pp versus CNO energy generation versus temperature",
    "kind": "plot",
    "spec": "Computed plot: x-axis central temperature 1.0–3.0×10⁷ K, logarithmic; y-axis energy generation rate normalised to equality at 1.7×10⁷ K, logarithmic. Series: pp ∝ (T/1.7×10⁷ K)⁴, CNO ∝ (T/1.7×10⁷ K)¹⁷, both at solar composition and fixed density, declared. Mark Sun at 1.57×10⁷ K on pp-dominated side; shade CNO-dominant region above crossover.",
-   "alt": "CNO's far steeper temperature dependence produces a sharp crossover near 1.7×10⁷ K."
+   "caption": "CNO's far steeper temperature dependence produces a sharp crossover near 1.7×10⁷ K.",
+   "alt": "Schematic plot figure — pp versus CNO energy generation versus temperature: CNO's far steeper temperature dependence produces a sharp crossover near 1.7×10⁷ K."
   },
   {
    "id": "d2",
    "title": "Gamow window",
    "kind": "plot",
    "spec": "Computed plot: x-axis particle energy 0–30 keV; y-axis relative probability, logarithmic. Series: Maxwell–Boltzmann tail exp(−E/kT) at T=1.5×10⁷ K (kT≈1.3 keV), tunnelling factor exp(−√(E_G/E)) for p+p with Gamow energy E_G≈493 keV, and their product peaking near 6 keV. Annotate Coulomb barrier scale far above the window.",
-   "alt": "Fusion samples a narrow Gamow window where thermal tail and tunnelling probability compromise."
+   "caption": "Fusion samples a narrow Gamow window where thermal tail and tunnelling probability compromise.",
+   "alt": "Schematic plot figure — Gamow window: Fusion samples a narrow Gamow window where thermal tail and tunnelling probability compromise."
   }
  ],
  "practice": {
@@ -745,5 +747,5 @@
   }
  ],
  "code": null,
- "codeNaReason": "Diagram-only unit: practice is a rate-scaling calculation; the temperature-scaling curves are specified as computed diagrams, and no runnable-code requirement applies to this unit."
+ "codeNaReason": "The quantitative work here is a rate-scaling calculation in the practice problem; the diagrams carry the temperature-scaling curves."
 }

@@ -295,14 +295,16 @@
    "title": "Solar interior profiles",
    "kind": "profile",
    "spec": "Computed plot: x-axis radius 0–1 R☉; twin series on logarithmic axes: density from 150 g/cm³ at centre to 2×10⁻⁷ g/cm³ at photosphere, temperature from 1.57×10⁷ K to 5,772 K, pressure from 2.5×10¹⁶ Pa downward. Use standard-model-like tabulated anchor points (r/R, T, rho): (0,1.57e7,150),(0.25,7e6,20),(0.5,3.4e6,1.5),(0.71,2.2e6,0.2),(0.9,5e5,0.005),(1,5772,2e-7); interpolate smoothly, log y-axes labelled with units.",
-   "alt": "Density, temperature and pressure all plunge outward; most mass sits in the inner half by radius."
+   "caption": "Density, temperature and pressure all plunge outward; most mass sits in the inner half by radius.",
+   "alt": "Schematic profile figure — Solar interior profiles: Density, temperature and pressure all plunge outward; most mass sits in the inner half by radius."
   },
   {
    "id": "d2",
    "title": "Lane–Emden polytrope profiles",
    "kind": "profile",
    "spec": "Computed plot: x-axis dimensionless radius ξ 0–7; y-axis θ(ξ), density proportional to θⁿ, 0–1. Series for n=0 (analytic parabola to ξ=√6), n=1 (sin ξ/ξ to ξ=π), n=1.5 (first zero ξ≈3.65), n=3 (first zero ξ≈6.90), integrated from Lane–Emden equation with θ(0)=1, θ′(0)=0. Mark first zeros.",
-   "alt": "Higher polytropic index means stronger central concentration and larger dimensionless radius."
+   "caption": "Higher polytropic index means stronger central concentration and larger dimensionless radius.",
+   "alt": "Schematic profile figure — Lane–Emden polytrope profiles: Higher polytropic index means stronger central concentration and larger dimensionless radius."
   }
  ],
  "practice": {

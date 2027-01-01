@@ -9,7 +9,7 @@
   "AS42",
   "AS46"
  ],
- "accelerated": false,
+ "accelerated": true,
  "hours": 3.5,
  "question": "How do the most massive stars live near their stability limits, and how do winds, eruptions and companions rewrite their fates?",
  "summary": "Massive stars approach the Eddington limit, drive line-driven winds that strip envelopes, erupt as luminous blue variables, and mostly expose helium-burning cores as Wolf–Rayet stars. Rotation and binary interaction, affecting most massive stars, decide final masses and supernova types.",
@@ -312,14 +312,16 @@
    "title": "Eddington ratio across massive-star masses",
    "kind": "plot",
    "spec": "Computed plot with illustrative anchors, not measured stars: x-axis mass 10–150 M☉ logarithmic; y-axis Eddington ratio Γ 0.01–1.5 logarithmic. Smooth log-log interpolation through illustrative (mass M☉, luminosity L☉) anchors (10, 1×10⁴), (20, 8×10⁴), (40, 5×10⁵), (80, 1.5×10⁶), (120, 2.5×10⁶), (150, 3.5×10⁶), giving Γ ≈ 0.03, 0.12, 0.38, 0.57, 0.63, 0.71 with L_Edd = 3.3×10⁴(M/M☉) L☉ on the pure-hydrogen electron-scattering scale; horizontal line Γ=1 labelled Eddington limit.",
-   "alt": "Massive stars climb toward the Eddington limit, where envelopes inflate and erupt."
+   "caption": "Massive stars climb toward the Eddington limit, where envelopes inflate and erupt. Schematic figure with illustrative values, not a measured dataset.",
+   "alt": "Schematic plot figure — Eddington ratio across massive-star masses: Massive stars climb toward the Eddington limit, where envelopes inflate and erupt."
   },
   {
    "id": "d2",
    "title": "Wind momentum versus photon momentum",
    "kind": "plot",
    "spec": "Computed plot: x-axis luminosity 10⁵–10⁶·⁵ L☉ logarithmic; y-axis wind momentum Ṁv∞ in units of L/c, logarithmic 0.01–10. Series: O-star winds Ṁ=10⁻⁶ M☉/yr, v∞=2,000 km/s; Wolf–Rayet winds Ṁ=10⁻⁵ M☉/yr, v∞=2,000 km/s; horizontal line at ratio 1, single-scattering limit. Each series plots ratio Ṁv∞c/L from stated fixed Ṁ and v∞, falling as 1/L, with c=3×10⁵ km/s; the Wolf–Rayet series crosses ratio 1 near 10⁶ L☉ and falls to about 0.31 at 10⁶·⁵ L☉.",
-   "alt": "In this fixed-rate illustration, dense Wolf–Rayet winds exceed single-scattering momentum below about a million solar luminosities, requiring multiple photon scattering there; the ratio falls below one at higher luminosity."
+   "caption": "In this fixed-rate illustration, dense Wolf–Rayet winds exceed single-scattering momentum below about a million solar luminosities, requiring multiple photon scattering there; the ratio falls below one at higher luminosity.",
+   "alt": "Schematic plot figure — Wind momentum versus photon momentum: In this fixed-rate illustration, dense Wolf–Rayet winds exceed single-scattering momentum below about a million solar luminosities, requiring multiple photon scattering there; the ratio falls below one at higher luminosity."
   }
  ],
  "practice": {

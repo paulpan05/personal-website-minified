@@ -3,8 +3,8 @@
  "slug": "cosmic-rays-and-high-energy-neutrinos-galactic",
  "title": "Cosmic rays and high-energy neutrinos (Galactic)",
  "half": "astronomy",
- "sectionId": "astro-e",
- "sectionTitle": "E Compact objects & high-energy",
+ "sectionId": "astronomy-e",
+ "sectionTitle": "Compact objects & high-energy",
  "prereqs": [
   "AS06",
   "AS54"
@@ -297,14 +297,16 @@
    "title": "Cosmic ray spectrum",
    "kind": "spectrum",
    "spec": "Log-log plot: x = energy 10^9 to 10^21 eV, y = flux times E^2.7 (arbitrary units) to flatten the power law. Schematic continuous broken power law in flux: index -2.7 below the knee at 3 x 10^15 eV, -3.1 from knee to ankle at 10^18.5 eV, -2.7 above the ankle; annotate solar modulation below 10^9 eV.",
-   "alt": "A power law with knee and ankle separates Galactic from extragalactic populations."
+   "caption": "A power law with knee and ankle separates Galactic from extragalactic populations. Schematic figure with illustrative values, not a measured dataset.",
+   "alt": "Schematic spectrum figure \u2014 Cosmic ray spectrum: A power law with knee and ankle separates Galactic from extragalactic populations."
   },
   {
    "id": "d2",
    "title": "Confinement diagnostics",
    "kind": "plot",
    "spec": "Plot: x = energy per nucleon 1 to 1000 GeV (log), y = boron-to-carbon ratio 0.01 to 0.5 (log). Falling curve proportional to E^-0.4 normalised to 0.3 at 1 GeV; annotate grammage 10 g/cm^2 at GeV and confinement 15 Myr from beryllium-10.",
-   "alt": "Secondary ratios show higher-energy cosmic rays escape the Galaxy faster."
+   "caption": "Secondary ratios show higher-energy cosmic rays escape the Galaxy faster.",
+   "alt": "Schematic plot figure \u2014 Confinement diagnostics: Secondary ratios show higher-energy cosmic rays escape the Galaxy faster."
   }
  ],
  "practice": {

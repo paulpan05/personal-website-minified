@@ -307,14 +307,16 @@
    "title": "Thermal phase curves by redistribution efficiency",
    "kind": "plot",
    "spec": "Axes: x orbital phase 0 to 1 with secondary eclipse at 0.5; y planet-to-star flux parts per million. Computed curves F(phi) = F_min + A [1 + cos(2 pi (phi - phi_max))]/2, phi = 0 at transit and 0.5 at secondary eclipse: efficient redistribution F_min = 700 ppm, A = 200 ppm, phi_max = 0.50; jet-shifted F_min = 300 ppm, A = 600 ppm, phi_max = 0.42; poor redistribution F_min = 20 ppm, A = 1000 ppm, phi_max = 0.50. A is peak-to-trough amplitude. Error bars 40 ppm per phase bin.",
-   "alt": "Amplitude measures day-night contrast; maximum before eclipse marks eastward hot-spot shift."
+   "caption": "Amplitude measures day-night contrast; maximum before eclipse marks eastward hot-spot shift.",
+   "alt": "Schematic plot figure — Thermal phase curves by redistribution efficiency: Amplitude measures day-night contrast; maximum before eclipse marks eastward hot-spot shift."
   },
   {
    "id": "d2",
    "title": "Timescale competition diagram",
    "kind": "plot",
    "spec": "Axes: x pressure 1e-4 to 10 bar, log scale; y timescale hours, log scale. Computed radiative timescale tau_hours = P c_p/(g 4 sigma T^3)/3600 with c_p = 1.3×10^4 J/kg/K, g = 25 m/s², for T = 1500 K (about 19 hours at 1 bar) and 800 K (about 120 hours at 1 bar), tau proportional to pressure over T cubed. Horizontal dynamical-time band 10-50 hours (planet radius 70000 km divided by wind 0.4-2 km/s). Crossing points marked.",
-   "alt": "Where radiative time is shorter than transport time, large day-night contrast survives."
+   "caption": "Where radiative time is shorter than transport time, large day-night contrast survives.",
+   "alt": "Schematic plot figure — Timescale competition diagram: Where radiative time is shorter than transport time, large day-night contrast survives."
   }
  ],
  "code": null,
