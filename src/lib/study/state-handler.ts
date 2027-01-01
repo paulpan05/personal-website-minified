@@ -21,6 +21,7 @@ import {
   isApologeticsHost,
   isBiologyHost,
   isArtHost,
+  isEarthAstronomyHost,
   isEtchHost,
   isGeographyHost,
   isHistoryHost,
@@ -50,8 +51,9 @@ export { getDb }
  * progress key, apologetics hosts only `apologetics`, geography
  * hosts only `geography`, history hosts only `history`, math
  * hosts only `math`, biology hosts only `biology`, literature
- * hosts only `literature`, art hosts only `art`, study hosts
- * everything except those. Localhost and Workers previews
+ * hosts only `literature`, art hosts only `art`, faithtech hosts
+ * only `faithtech`, earth-astronomy hosts only `earth-astronomy`,
+ * study hosts everything except those. Localhost and Workers previews
  * serve every app (existing convention), so they are unscoped.
  * Cross-surface section access is a 404, like cross-host routes.
  */
@@ -68,6 +70,7 @@ function surfaceSectionAllowed(
   if (isBiologyHost(host)) return section === 'biology'
   if (isLiteratureHost(host)) return section === 'literature'
   if (isFaithTechHost(host)) return section === 'faithtech'
+  if (isEarthAstronomyHost(host)) return section === 'earth-astronomy'
   if (isPhysicsHost(host)) return section === 'physics'
   if (isStudyHost(host)) {
     return (
@@ -80,6 +83,7 @@ function surfaceSectionAllowed(
       section !== 'literature' &&
       section !== 'art' &&
       section !== 'faithtech' &&
+      section !== 'earth-astronomy' &&
       section !== 'physics'
     )
   }

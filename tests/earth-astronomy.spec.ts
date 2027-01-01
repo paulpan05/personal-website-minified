@@ -1,0 +1,343 @@
+import { expect, test } from "@playwright/test";
+import { readdirSync, readFileSync, statSync } from "node:fs";
+import { join } from "node:path";
+import {
+	ACCELERATED_PLAN,
+	ASTRONOMY_SECTIONS,
+	EARTH_SECTIONS,
+	NORMAL_PLAN,
+	SECTIONS,
+	UNITS,
+	hasSource,
+	normalizeSectionId,
+	sectionById,
+	unitBySlug,
+} from "../src/lib/earth-astronomy/content";
+import {
+	parseEarthAstronomyLectureKey,
+	parseLectureMetadata,
+} from "../src/lib/earth-astronomy/lecture";
+import {
+	earthAstronomyHomeHref,
+	earthAstronomyHostForMainHost,
+	isAuthServingHost,
+	isEarthAstronomyHost,
+	isEarthAstronomyServingHost,
+	mainSiteForHost,
+	surfaceForHost,
+} from "../src/lib/study/hosts";
+import { googleCredentialsForHost } from "../src/lib/study/google-credentials";
+import { isAssessmentSection } from "../src/lib/study/sections";
+
+const ORIGIN = process.env.TEST_ORIGIN ?? "http://127.0.0.1:3100";
+const EARTH_HOSTS = [
+	"earth-astronomy.paulpan.net",
+	"earth-astronomy.panpaul.com",
+] as const;
+
+test("earth-astronomy host mapping and pairing", () => {
+	expect(earthAstronomyHostForMainHost("paulpan.net")).toBe(
+		"earth-astronomy.paulpan.net",
+	);
+	expect(earthAstronomyHostForMainHost("panpaul.com")).toBe(
+		"earth-astronomy.panpaul.com",
+	);
+	expect(earthAstronomyHostForMainHost("example.com")).toBeNull();
+	for (const host of EARTH_HOSTS) {
+		expect(isEarthAstronomyHost(host)).toBe(true);
+		expect(isEarthAstronomyServingHost(host)).toBe(true);
+		expect(isAuthServingHost(host)).toBe(true);
+		expect(surfaceForHost(host)).toBe("earth-astronomy");
+		expect(earthAstronomyHomeHref(host)).toBe("/");
+	}
+	expect(isEarthAstronomyServingHost("paulpan.net")).toBe(false);
+	expect(isEarthAstronomyServingHost("study.paulpan.net")).toBe(false);
+	expect(isEarthAstronomyServingHost("localhost:3100")).toBe(true);
+	expect(earthAstronomyHomeHref("localhost:3100")).toBe("/earth-astronomy");
+	expect(mainSiteForHost("panpaul.com").earthAstronomyHref).toBe(
+		"https://earth-astronomy.panpaul.com",
+	);
+	expect(mainSiteForHost("earth-astronomy.panpaul.com").domain).toBe(
+		"panpaul.com",
+	);
+	expect(isAssessmentSection("earth-astronomy")).toBe(true);
+});
+
+test("google credentials are per-surface and inert until both vars set", () => {
+	const env = {
+		GOOGLE_CLIENT_ID: "study-id",
+		GOOGLE_CLIENT_SECRET: "study-secret",
+		EARTH_ASTRONOMY_GOOGLE_CLIENT_ID: "",
+	};
+	// Placeholder client id + no secret: SSO off on earth hosts, and
+	// the study pair never leaks across surfaces.
+	expect(googleCredentialsForHost("earth-astronomy.paulpan.net", env)).toBeNull();
+	expect(
+		googleCredentialsForHost("earth-astronomy.paulpan.net", {
+			...env,
+			EARTH_ASTRONOMY_GOOGLE_CLIENT_ID: "ea-id",
+			EARTH_ASTRONOMY_GOOGLE_CLIENT_SECRET: "ea-secret",
+		}),
+	).toEqual({ clientId: "ea-id", clientSecret: "ea-secret" });
+});
+
+test("registry is derived: sections, plans, counts, hours", () => {
+	expect(EARTH_SECTIONS.map((s) => s.letter).join("")).toBe("ABCDEFGHIJ");
+	expect(ASTRONOMY_SECTIONS.map((s) => s.letter).join("")).toBe("ABCDEFGHI");
+	expect(SECTIONS.reduce((n, s) => n + s.units.length, 0)).toBe(UNITS.length);
+	expect(NORMAL_PLAN.units).toBe(UNITS.length);
+	expect(NORMAL_PLAN.hours).toBeCloseTo(
+		UNITS.reduce((n, u) => n + u.hours, 0),
+	);
+	expect(NORMAL_PLAN.cards).toBe(
+		UNITS.reduce((n, u) => n + u.cards.length, 0),
+	);
+	expect(NORMAL_PLAN.quiz).toBe(UNITS.reduce((n, u) => n + u.quiz.length, 0));
+	const accelerated = UNITS.filter((u) => u.accelerated);
+	expect(ACCELERATED_PLAN.units).toBe(accelerated.length);
+	expect(ACCELERATED_PLAN.hours).toBeCloseTo(
+		accelerated.reduce((n, u) => n + u.hours, 0),
+	);
+	// astro-* authoring ids normalize to astronomy-* routes.
+	expect(normalizeSectionId("astro-d")).toBe("astronomy-d");
+	expect(sectionById("astro-d")?.id).toBe("astronomy-d");
+	for (const section of SECTIONS) {
+		expect(section.id).toMatch(/^(earth|astronomy)-[a-z]$/);
+		for (const unit of section.units) {
+			expect(unitBySlug(section.id, unit.slug)?.id).toBe(unit.id);
+		}
+	}
+	// Unique ids/slugs; prereqs resolve.
+	expect(new Set(UNITS.map((u) => u.id)).size).toBe(UNITS.length);
+	expect(new Set(UNITS.map((u) => u.slug)).size).toBe(UNITS.length);
+	const ids = new Set(UNITS.map((u) => u.id));
+	for (const unit of UNITS) {
+		for (const pre of unit.prereqs) expect(ids.has(pre), unit.id).toBe(true);
+	}
+});
+
+test("every citation sourceId is in the vetted registry", () => {
+	const missing: string[] = [];
+	const walk = (value: unknown, where: string) => {
+		if (Array.isArray(value)) {
+			value.forEach((v) => walk(v, where));
+		} else if (value && typeof value === "object") {
+			const record = value as Record<string, unknown>;
+			if (typeof record.sourceId === "string" && !hasSource(record.sourceId)) {
+				missing.push(`${where}: ${record.sourceId}`);
+			}
+			Object.values(record).forEach((v) => walk(v, where));
+		}
+	};
+	for (const unit of UNITS) walk(unit, unit.id);
+	expect(missing).toEqual([]);
+});
+
+test("no review-status disclosure wording in content or components", () => {
+	const pattern = /needs[- ]review|AI-generated|not[- ]human[- ]reviewed/i;
+	const roots = [
+		join(process.cwd(), "src/lib/earth-astronomy"),
+		join(process.cwd(), "src/components/EarthAstronomy"),
+	];
+	const hits: string[] = [];
+	const scan = (dir: string) => {
+		for (const entry of readdirSync(dir)) {
+			const path = join(dir, entry);
+			if (statSync(path).isDirectory()) scan(path);
+			else if (pattern.test(readFileSync(path, "utf8"))) hits.push(path);
+		}
+	};
+	roots.forEach(scan);
+	expect(hits).toEqual([]);
+	// Known-bad mutation: the gate pattern itself must fire.
+	expect(pattern.test("this page needs review")).toBe(true);
+});
+
+test("lecture whitelist and metadata sidecar parsing", () => {
+	expect(parseEarthAstronomyLectureKey("E01", "short.mp4")?.key).toBe(
+		"earth-astronomy/E01/short.mp4",
+	);
+	expect(parseEarthAstronomyLectureKey("AS94", "metadata.json")).not.toBeNull();
+	expect(parseEarthAstronomyLectureKey("../E01", "short.mp4")).toBeNull();
+	expect(parseEarthAstronomyLectureKey("E01", "evil.mp4")).toBeNull();
+	expect(parseEarthAstronomyLectureKey("X01", "short.mp4")).toBeNull();
+	const meta = parseLectureMetadata({
+		tiers: {
+			short: {
+				durationSec: 600,
+				chapters: [{ title: "Intro", startSec: 0 }],
+			},
+		},
+	});
+	expect(Object.keys(meta.tiers)).toEqual(["short"]);
+	expect(meta.tiers.short?.chapters[0].title).toBe("Intro");
+	expect(parseLectureMetadata(null).tiers).toEqual({});
+	expect(parseLectureMetadata({ tiers: ["deep"] }).tiers.deep).toBeDefined();
+});
+
+test("host matrix: hub/section/unit on earth hosts, 404 elsewhere", async ({
+	request,
+}) => {
+	const first = UNITS[0];
+	const sectionId = "earth-a";
+	for (const host of EARTH_HOSTS) {
+		const hub = await request.get(`${ORIGIN}/`, { headers: { host } });
+		expect(hub.status(), host).toBe(200);
+		const hubHtml = await hub.text();
+		expect(hubHtml).toContain("Earth and Astronomy");
+		expect(hubHtml).toContain('content="noindex');
+		expect(hubHtml.replace(/<!-- -->/g, "")).toContain(
+			`${NORMAL_PLAN.units} units`,
+		);
+
+		const section = await request.get(`${ORIGIN}/${sectionId}`, {
+			headers: { host },
+		});
+		expect(section.status(), `${host}/${sectionId}`).toBe(200);
+		expect(await section.text()).toContain(first.title);
+
+		const unit = await request.get(`${ORIGIN}/${sectionId}/${first.slug}`, {
+			headers: { host },
+		});
+		expect(unit.status(), `${host} unit`).toBe(200);
+		const unitHtml = await unit.text();
+		expect(unitHtml).toContain(first.entry.invitation.slice(0, 40));
+		expect(unitHtml).toContain("Spec:");
+		expect(unitHtml).toContain("Flashcards");
+		expect(unitHtml).toContain("Quiz");
+
+		// Other surfaces' paths 404 on earth hosts; auth serves.
+		for (const path of [
+			"/dsa",
+			"/recipes",
+			"/apologetics",
+			"/etch",
+			"/writing",
+			"/sites",
+			"/earth-astronomy",
+			"/quiz",
+		]) {
+			const res = await request.get(`${ORIGIN}${path}`, {
+				headers: { host },
+				maxRedirects: 0,
+			});
+			expect(res.status(), `${host}${path}`).toBe(404);
+		}
+		const signIn = await request.get(`${ORIGIN}/sign-in`, {
+			headers: { host },
+		});
+		expect(signIn.status(), `${host}/sign-in`).toBe(200);
+		expect(await signIn.text()).toContain("Earth &amp; Astronomy");
+	}
+
+	// Earth paths 404 on main and sibling hosts.
+	for (const host of [
+		"paulpan.net",
+		"panpaul.com",
+		"study.paulpan.net",
+		"cooking.paulpan.net",
+		"etch.paulpan.net",
+		"apologetics.paulpan.net",
+		"writing.paulpan.net",
+	]) {
+		for (const path of [
+			"/earth-astronomy",
+			`/earth-astronomy/${sectionId}`,
+			`/earth-astronomy/${sectionId}/${first.slug}`,
+			"/api/earth-astronomy-lecture/E01/metadata.json",
+			"/api/state?section=earth-astronomy",
+		]) {
+			const res = await request.get(`${ORIGIN}${path}`, {
+				headers: { host },
+				maxRedirects: 0,
+			});
+			expect(res.status(), `${host}${path}`).toBe(404);
+		}
+	}
+
+	// Preview tree on dev hosts.
+	for (const path of [
+		"/earth-astronomy",
+		`/earth-astronomy/${sectionId}`,
+		`/earth-astronomy/${sectionId}/${first.slug}`,
+	]) {
+		const res = await request.get(`${ORIGIN}${path}`);
+		expect(res.status(), path).toBe(200);
+	}
+
+	// Sites Hub + footer list it domain-paired; main nav does not.
+	for (const domain of ["paulpan.net", "panpaul.com"]) {
+		const other = domain === "paulpan.net" ? "panpaul.com" : "paulpan.net";
+		const sites = await (
+			await request.get(`${ORIGIN}/sites`, { headers: { host: domain } })
+		).text();
+		expect(sites).toContain(`href="https://earth-astronomy.${domain}"`);
+		expect(sites).not.toContain(`href="https://earth-astronomy.${other}"`);
+		const home = await (
+			await request.get(`${ORIGIN}/`, { headers: { host: domain } })
+		).text();
+		const footer =
+			home.match(/<footer class="site-footer"[\s\S]*?<\/footer>/)?.[0] ?? "";
+		expect(footer).toContain(`href="https://earth-astronomy.${domain}"`);
+		const nav = home.match(/<nav class="site-nav"[\s\S]*?<\/nav>/)?.[0] ?? "";
+		expect(nav).not.toContain("earth-astronomy.");
+	}
+});
+
+test("hub search, quiz/cards/practice interaction and persistence", async ({
+	page,
+}) => {
+	const first = UNITS[0];
+	await page.goto(`${ORIGIN}/earth-astronomy`);
+	await page.getByLabel(/Search by title/).fill("plate tectonics");
+	await expect(page.getByRole("status").filter({ hasText: "match" })).toBeVisible();
+
+	await page.goto(`${ORIGIN}/earth-astronomy/earth-a/${first.slug}`);
+	// Lecture degrades gracefully with no media sidecar in tests.
+	await expect(page.getByText(/No lecture media/)).toBeVisible();
+
+	// Practice numeric checker (E01 residence time).
+	if (first.practice.checker.type === "numeric") {
+		await page
+			.getByLabel(/Your answer/)
+			.fill(String(first.practice.checker.expected));
+		await page.getByRole("button", { name: "Check answer" }).click();
+		await expect(page.getByText("Correct — within tolerance.")).toBeVisible();
+	}
+
+	// Flashcards: flip, grade known, position/known survive reload.
+	await page.getByRole("button", { name: "Flip card" }).click();
+	await page.getByRole("button", { name: "I knew this" }).click();
+	await expect(page.getByText(/marked known/)).toBeVisible();
+
+	// Quiz: answer first question correctly, feedback shows.
+	const q1 = first.quiz[0];
+	const article = page.locator(`article[data-quiz-id="${q1.id}"]`);
+	await article.locator("button").nth(q1.answerIndex).click();
+	await expect(article.getByText(/Correct\./)).toBeVisible();
+
+	await page.reload();
+	await expect(
+		page.locator(`article[data-quiz-id="${q1.id}"]`).getByText(/Correct\./),
+	).toBeVisible();
+	await expect(page.getByText(/1 marked known/)).toBeVisible();
+});
+
+test("phone width has no horizontal overflow (hub + unit sample)", async ({
+	page,
+}) => {
+	await page.setViewportSize({ width: 390, height: 844 });
+	const first = UNITS[0];
+	for (const path of [
+		"/earth-astronomy",
+		`/earth-astronomy/earth-a/${first.slug}`,
+	]) {
+		await page.goto(`${ORIGIN}${path}`);
+		const overflow = await page.evaluate(
+			() =>
+				document.documentElement.scrollWidth -
+				document.documentElement.clientWidth,
+		);
+		expect(overflow, path).toBeLessThanOrEqual(0);
+	}
+});

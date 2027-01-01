@@ -33,9 +33,19 @@
 		"BIOLOGY_GOOGLE_CLIENT_ID": "",
 		// Faith Tech own Google project: FAITHTECH_GOOGLE_CLIENT_ID/SECRET
 		// intentionally unset (inert) until its console setup exists.
-		// Physics own Google project: PHYSICS_GOOGLE_CLIENT_ID/SECRET
-		// intentionally unset (inert) until its console setup exists;
-		// never add physics URIs to another surface's project.
+		// Earth & Astronomy has its own Google Cloud project (not yet
+		// created): empty placeholder keeps Google SSO inert there
+		// until the real client ID lands here and the client secret
+		// is set as a dashboard-only Worker secret
+		// (EARTH_ASTRONOMY_GOOGLE_CLIENT_SECRET).
+		"EARTH_ASTRONOMY_GOOGLE_CLIENT_ID": "",
+		// Physics has its own Google Cloud project (not yet created):
+		// empty placeholder keeps Google SSO inert there until the
+		// real client ID lands here and the client secret is set as
+		// a dashboard-only Worker secret
+		// (PHYSICS_GOOGLE_CLIENT_SECRET); never add physics URIs to
+		// another surface's project.
+		"PHYSICS_GOOGLE_CLIENT_ID": "",
 		// Travel portal auth provider selector (src/lib/travel/auth.ts).
 		// Access team domain + AUD tag are not secret; pinned here
 		// (like the Google client IDs above) so deploys stay in sync

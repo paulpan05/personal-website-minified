@@ -44,6 +44,10 @@ export const FAITHTECH_HOSTS = [
 	"faithtech.paulpan.net",
 	"faithtech.panpaul.com",
 ] as const;
+export const EARTH_ASTRONOMY_HOSTS = [
+	"earth-astronomy.paulpan.net",
+	"earth-astronomy.panpaul.com",
+] as const;
 export const PHYSICS_HOSTS = [
 	"physics.paulpan.net",
 	"physics.panpaul.com",
@@ -70,6 +74,8 @@ export const CANONICAL_BIOLOGY_ORIGIN = "https://biology.paulpan.net";
 export const CANONICAL_LITERATURE_ORIGIN = "https://literature.paulpan.net";
 export const CANONICAL_ART_ORIGIN = "https://art.paulpan.net";
 export const CANONICAL_FAITHTECH_ORIGIN = "https://faithtech.paulpan.net";
+export const CANONICAL_EARTH_ASTRONOMY_ORIGIN =
+	"https://earth-astronomy.paulpan.net";
 export const CANONICAL_PHYSICS_ORIGIN = "https://physics.paulpan.net";
 
 /** Bare hostname: lowercase, port stripped. */
@@ -175,6 +181,16 @@ export function artHostForMainHost(host: string): string | null {
 	return null;
 }
 
+/** Earth/Astronomy subdomain paired with a main host. */
+export function earthAstronomyHostForMainHost(host: string): string | null {
+	const h = bareHost(host);
+	if (h === "paulpan.net" || h === "www.paulpan.net")
+		return "earth-astronomy.paulpan.net";
+	if (h === "panpaul.com" || h === "www.panpaul.com")
+		return "earth-astronomy.panpaul.com";
+	return null;
+}
+
 /** Cooking subdomain paired with a main host. */
 export function cookingHostForMainHost(host: string): string | null {
 	const h = bareHost(host);
@@ -232,6 +248,8 @@ export interface MainSite {
 	artHref: string;
 	/** Faith Tech origin paired with that domain. */
 	faithtechHref: string;
+	/** Earth/Astronomy origin paired with that domain. */
+	earthAstronomyHref: string;
 	/** Physics origin paired with that domain. */
 	physicsHref: string;
 	/** Sites Hub URL paired with that domain. */
@@ -255,6 +273,7 @@ export function mainSiteForHost(host: string): MainSite {
 		h === "etch.panpaul.com" ||
 		h === "writing.panpaul.com" ||
 		h === "apologetics.panpaul.com" ||
+		h === "earth-astronomy.panpaul.com" ||
 		h === "geography.panpaul.com" ||
 		h === "biology.panpaul.com" ||
 		h === "history.panpaul.com" ||
@@ -280,6 +299,7 @@ export function mainSiteForHost(host: string): MainSite {
 		literatureHref: `https://literature.${domain}`,
 		artHref: `https://art.${domain}`,
 		faithtechHref: `https://faithtech.${domain}`,
+		earthAstronomyHref: `https://earth-astronomy.${domain}`,
 		physicsHref: `https://physics.${domain}`,
 		sitesHubHref: `https://${domain}${SITES_HUB_ROUTE}`,
 	};
@@ -326,6 +346,10 @@ export function isArtHost(host: string): boolean {
 
 export function isFaithTechHost(host: string): boolean {
 	return (FAITHTECH_HOSTS as readonly string[]).includes(bareHost(host));
+}
+
+export function isEarthAstronomyHost(host: string): boolean {
+	return (EARTH_ASTRONOMY_HOSTS as readonly string[]).includes(bareHost(host));
 }
 
 export function isPhysicsHost(host: string): boolean {
@@ -488,10 +512,21 @@ export function isBiologyServingHost(host: string): boolean {
 }
 
 /**
+ * Hosts allowed to serve Earth/Astronomy pages/APIs: the
+ * earth-astronomy subdomains, plus local dev and Workers preview
+ * aliases (preview home at /earth-astronomy). Main, study, cooking,
+ * etch, writing, and apologetics hosts get 404.
+ */
+export function isEarthAstronomyServingHost(host: string): boolean {
+	const h = bareHost(host);
+	return isEarthAstronomyHost(h) || isDevServingHost(h);
+}
+
+/**
  * Hosts allowed to serve the shared auth surface (auth pages,
  * /account, /privacy, /api/auth): study, cooking, etch,
  * apologetics, geography, history, math, biology, literature,
- * art, faithtech, and physics subdomains, plus local
+ * art, faithtech, earth-astronomy, and physics subdomains, plus local
  * dev/previews. Main hosts 404.
  */
 export function isAuthServingHost(host: string): boolean {
@@ -508,6 +543,7 @@ export function isAuthServingHost(host: string): boolean {
 		isLiteratureHost(h) ||
 		isArtHost(h) ||
 		isFaithTechHost(h) ||
+		isEarthAstronomyHost(h) ||
 		isPhysicsHost(h) ||
 		isDevServingHost(h)
 	);
@@ -534,7 +570,7 @@ export function isFaithTechServingHost(host: string): boolean {
 /** Which app a host belongs to, for host-aware copy/metadata. */
 export function surfaceForHost(
 	host: string,
-): "study" | "cooking" | "etch" | "apologetics" | "geography" | "history" | "math" | "biology" | "literature" | "art" | "faithtech" | "physics" | null {
+): "study" | "cooking" | "etch" | "apologetics" | "geography" | "history" | "math" | "biology" | "literature" | "art" | "faithtech" | "earth-astronomy" | "physics" | null {
 	if (isMathHost(host)) return "math";
 	if (isCookingHost(host)) return "cooking";
 	if (isEtchHost(host)) return "etch";
@@ -545,6 +581,7 @@ export function surfaceForHost(
 	if (isLiteratureHost(host)) return "literature";
 	if (isArtHost(host)) return "art";
 	if (isFaithTechHost(host)) return "faithtech";
+	if (isEarthAstronomyHost(host)) return "earth-astronomy";
 	if (isPhysicsHost(host)) return "physics";
 	if (isStudyHost(host)) return "study";
 	return null;
@@ -669,6 +706,30 @@ export const ART_PREVIEW_HOME_ROUTE = "/art";
  */
 export function artHomeHref(host: string): string {
 	return isArtHost(host) ? "/" : ART_PREVIEW_HOME_ROUTE;
+}
+
+/**
+ * Earth/Astronomy home route on dev/preview hosts, where `/` is the
+ * personal homepage. Real hosts never serve it: earth-astronomy
+ * hosts have home at `/` (sections `/<section>`, units
+ * `/<section>/<slug>`), other real hosts 404 every earth-astronomy
+ * route. On dev/previews the whole tree lives under the preview
+ * prefix (`/earth-astronomy/<section>/<slug>`).
+ */
+export const EARTH_ASTRONOMY_PREVIEW_HOME_ROUTE = "/earth-astronomy";
+
+/** Base path for earth-astronomy links on a request host. */
+export function earthAstronomyBasePath(host: string): string {
+	return isEarthAstronomyHost(host)
+		? ""
+		: EARTH_ASTRONOMY_PREVIEW_HOME_ROUTE;
+}
+
+/** Where earth-astronomy home links point for a request host. */
+export function earthAstronomyHomeHref(host: string): string {
+	return isEarthAstronomyHost(host)
+		? "/"
+		: EARTH_ASTRONOMY_PREVIEW_HOME_ROUTE;
 }
 
 /**

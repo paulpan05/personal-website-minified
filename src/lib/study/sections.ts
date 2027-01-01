@@ -357,6 +357,27 @@ export const FAITHTECH_DEF = {
     'Technology in service of the church: theology, Bible software, AI ethics, media, missions, discipleship, privacy, and tentmaking.',
 } as const
 
+/**
+ * Earth/Astronomy: own product on earth-astronomy.* hosts with Study
+ * format, NOT a Study-hub section — like Etch/Apologetics it is not a
+ * StudySection and is deliberately absent from NAV_ENTRIES and the
+ * hub. Assessment membership below is what lets it reuse /api/state
+ * topics/cards/quiz/settings, activity, and local merge under the
+ * stable key `earth-astronomy`.
+ */
+export const EARTH_ASTRONOMY_DEF = {
+  id: 'earth-astronomy',
+  label: 'Earth & Astronomy',
+  navLabel: 'Earth & Astronomy',
+  // Earth/Astronomy home is the earth-astronomy.* root; section and
+  // unit routes live at /<section> and /<section>/<slug> there.
+  // No study-host route.
+  route: '/',
+  navGroup: 'Earth & Astronomy',
+  blurb:
+    'College-depth Earth-system science and astronomy/astrophysics: cited units with diagrams, quantitative practice, flashcards, quiz, and short/deep lectures.',
+} as const
+
 /** Sections with card/quiz progress in /api/state (library has no units/plans). */
 /** Math (Wave A, Dec 31 2026): own product on math.* hosts, NOT a
  * Study-hub section; assessment membership reuses /api/state
@@ -422,6 +443,7 @@ export type AssessmentSection =
   | typeof LITERATURE_DEF.id
   | typeof ART_DEF.id
   | typeof FAITHTECH_DEF.id
+  | typeof EARTH_ASTRONOMY_DEF.id
   | typeof PHYSICS_DEF.id
 
 export const ASSESSMENT_SECTIONS: AssessmentSection[] = [
@@ -437,6 +459,7 @@ export const ASSESSMENT_SECTIONS: AssessmentSection[] = [
   LITERATURE_DEF.id,
   ART_DEF.id,
   FAITHTECH_DEF.id,
+  EARTH_ASTRONOMY_DEF.id,
   PHYSICS_DEF.id,
 ]
 
@@ -456,6 +479,7 @@ export function isAssessmentSection(
     value === LITERATURE_DEF.id ||
     value === ART_DEF.id ||
     value === FAITHTECH_DEF.id ||
+    value === EARTH_ASTRONOMY_DEF.id ||
     value === PHYSICS_DEF.id
   )
 }

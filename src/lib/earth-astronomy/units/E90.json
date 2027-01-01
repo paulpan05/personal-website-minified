@@ -1,0 +1,770 @@
+{
+ "id": "E90",
+ "slug": "planetary-geology-earth-among-terrestrial-planets",
+ "title": "Planetary geology interface: Earth among terrestrial planets",
+ "half": "earth",
+ "sectionId": "earth-j",
+ "sectionTitle": "J. Geochemistry, resources, planetary interface, capstone",
+ "prereqs": [
+  "E06",
+  "E22",
+  "E69"
+ ],
+ "accelerated": false,
+ "hours": 3,
+ "question": "Which of Earth's geologic mechanisms operate on other terrestrial planets, and which are unique to Earth?",
+ "summary": "Reading outward from Earth, the same physics \u2014 melting, volcanism, impact cratering, weathering, tectonics \u2014 produces different planets depending on size, water, atmosphere, and internal heat. Earth is the only known world with plate tectonics and sustained surface liquid water; comparison explains why.",
+ "entry": {
+  "invitation": "Venus, Mars, Mercury, and the Moon are made of similar rock to Earth, yet none has plate tectonics, oceans, or a breathable atmosphere. Comparing them shows which of Earth's features are inevitable and which are contingent.",
+  "whyItMatters": "Comparative planetary geology tests Earth science itself: mechanisms inferred here must predict what spacecraft find elsewhere, and failures \u2014 Venus's young surface, Mars's ancient rivers \u2014 revise the theory. It also frames, without settling, the question of how special Earth's conditions are.",
+  "shortAnswer": "All terrestrial planets differentiated into core, mantle, and crust, and all were resurfaced by volcanism and impacts. Size controls cooling: small bodies like the Moon and Mercury lost internal heat quickly, their volcanism waned billions of years ago, and their surfaces preserve ancient craters. Mars, intermediate in size, built enormous shield volcanoes, carved channels by flowing water early in its history, then dried and froze as its atmosphere thinned. Venus, nearly Earth's size, kept its heat but lost its water; without water to weaken rock and lubricate subduction, it appears to operate in a stagnant-lid regime, resurfacing through widespread volcanism rather than plate recycling. Earth alone combines large size, surface water, and plate tectonics, which together recycle crust, regulate climate through weathering, and sustain a magnetic dynamo and long-lived atmosphere. Impact cratering, calibrated by lunar samples, dates surfaces across the inner solar system. The comparison is interpretation of remote data, so conclusions carry wider uncertainty than Earth geology and are revised by each mission.",
+  "canSay": [
+   "Planetary size strongly controls cooling rate, volcanic lifetime, and tectonic style.",
+   "Venus likely operates in a stagnant-lid regime rather than Earth-style plate tectonics.",
+   "Mars had surface liquid water early, recorded by channels, deltas, and hydrated minerals.",
+   "Crater counting, calibrated at the Moon, dates planetary surfaces remotely."
+  ],
+  "shouldNotClaim": [
+   "That Earth-like size guarantees plate tectonics, oceans, or habitability.",
+   "That crater-count ages are exact dates rather than model-dependent estimates.",
+   "That absence of detected life or water today proves absence in the past."
+  ],
+  "whereThisLands": "Earth's mechanisms generalise, but Earth's combination \u2014 size, water, tectonics, dynamo \u2014 does not appear elsewhere in the solar system. Formation, exoplanets, and habitability in general belong to the astronomy half; this unit reads the terrestrial planets through Earth's geology."
+ },
+ "claims": [
+  {
+   "id": "C01",
+   "claim": "All terrestrial planets differentiated into metallic cores, silicate mantles, and crusts, with core size fraction varying by body."
+  },
+  {
+   "id": "C02",
+   "claim": "Planetary size controls heat retention: smaller bodies cool faster, ending volcanism and tectonism earlier."
+  },
+  {
+   "id": "C03",
+   "claim": "Earth is the only known planet with active plate tectonics; other terrestrial bodies show stagnant-lid or episodic regimes."
+  },
+  {
+   "id": "C04",
+   "claim": "Venus's surface is mostly geologically young volcanic plains and coronae with few impact craters, though deformed tessera highlands may preserve older crust."
+  },
+  {
+   "id": "C05",
+   "claim": "Water weakens rock and enables subduction on Earth; Venus's dryness is a leading explanation for its lack of plate tectonics."
+  },
+  {
+   "id": "C06",
+   "claim": "Mars records early surface liquid water in valley networks, deltas, and hydrated minerals, followed by drying and freezing."
+  },
+  {
+   "id": "C07",
+   "claim": "Mars's Tharsis volcanoes grew enormous because a stationary crust let eruptions accumulate over mantle plumes."
+  },
+  {
+   "id": "C08",
+   "claim": "Mercury's contraction scarps record global shrinkage as its large core cooled, and its surface preserves ancient cratered terrain."
+  },
+  {
+   "id": "C09",
+   "claim": "The Moon's maria are basalt floods filling impact basins; lunar samples calibrate crater-count chronology for other bodies."
+  },
+  {
+   "id": "C10",
+   "claim": "Magnetic dynamos require convecting liquid cores; Earth and Mercury retain fields, Mars and the Moon record ancient ones."
+  },
+  {
+   "id": "C11",
+   "claim": "Atmospheric retention depends on gravity, temperature, and loss processes; Mars lost much of its early atmosphere to space."
+  }
+ ],
+ "sections": [
+  {
+   "id": "mechanism",
+   "title": "Shared physics, divergent outcomes",
+   "bullets": [
+    {
+     "text": "Accretion and differentiation gave every terrestrial planet a metallic core, silicate mantle, and crust, but proportions differ: Mercury is mostly core by radius, the Moon has a tiny core, and Earth and Venus sit between. Core fraction, set during formation, still shapes each planet's density, magnetic field, and thermal evolution today.",
+     "claimIds": [
+      "C01"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "depater-lissauer-2e",
+       "locator": "chapters on terrestrial planet interiors"
+      }
+     ]
+    },
+    {
+     "text": "Heat loss scales with surface area while heat content scales with volume, so small bodies cool fast. The Moon's volcanism largely ended about three billion years ago and Mercury's earlier still, freezing in ancient cratered surfaces. Earth and Venus, several times the Moon's radius and far more massive, retain enough internal heat for ongoing volcanism and tectonism.",
+     "claimIds": [
+      "C02"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "depater-lissauer-2e",
+       "locator": "chapters on planetary thermal evolution"
+      }
+     ]
+    },
+    {
+     "text": "Plate tectonics requires a lithosphere that can break into plates and sink. Water lowers rock strength and melting temperature and lubricates faults, helping Earth's slabs subduct. Venus, hot and dry at the surface, has strong, buoyant crust that resists subduction, favouring a stagnant lid punctuated by volcanic resurfacing \u2014 the leading, still debated, interpretation of its geology.",
+     "claimIds": [
+      "C03",
+      "C05"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "langmuir-broecker-habitable",
+       "locator": "chapters on comparative planetology"
+      }
+     ]
+    },
+    {
+     "text": "Impact cratering operates everywhere and its rate declined after early solar system bombardment. Crater density therefore dates surfaces: heavily cratered terrain is old, smooth plains are young. Lunar samples with radiometric ages calibrate the clock, but transferring it to Mars or Venus requires modelling impactor populations, so ages carry factor-level uncertainty.",
+     "claimIds": [
+      "C09"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "depater-lissauer-2e",
+       "locator": "chapters on impact cratering and surface ages"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "evidence",
+   "title": "Venus and Mars: the near-Earth experiments",
+   "bullets": [
+    {
+     "text": "Radar mapping shows Venus covered mostly by volcanic plains, shield volcanoes, and coronae \u2014 circular tectonic-volcanic structures hundreds of kilometres across \u2014 with only about a thousand impact craters, randomly distributed and few degraded. That pattern implies most of the surface is a few hundred million years old and was resurfaced, whether catastrophically or steadily remains argued. The deformed tessera highlands are an exception that may preserve older crust, so 'no ancient terrain' overstates the case.",
+     "claimIds": [
+      "C04"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "depater-lissauer-2e",
+       "locator": "chapters on Venus geology"
+      }
+     ]
+    },
+    {
+     "text": "Venus's atmosphere, about ninety-two bar of carbon dioxide with surface temperature near 464 \u00b0C, records runaway greenhouse evolution and water loss: its deuterium enrichment shows hydrogen escaped to space. Whether Venus ever had oceans, and for how long, is an open question that shapes how Earth-like starting conditions are judged.",
+     "claimIds": [
+      "C05",
+      "C11"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "langmuir-broecker-habitable",
+       "locator": "chapters on Venus and climate evolution"
+      }
+     ]
+    },
+    {
+     "text": "Mars preserves valley networks, outflow channels, lake deltas, and hydrated clays and sulfates from its first billion years, when a thicker atmosphere permitted surface liquid water at least episodically. Later, atmospheric loss to space \u2014 measured today by orbiters \u2014 thinned the air, freezing water into polar caps and subsurface ice and ending sustained rivers.",
+     "claimIds": [
+      "C06",
+      "C11"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "depater-lissauer-2e",
+       "locator": "chapters on Mars geology and climate"
+      }
+     ]
+    },
+    {
+     "text": "Olympus Mons rises about twenty-two kilometres with a footprint of roughly 300,000 square kilometres, about the area of Italy and well below France, because Mars lacks plate motion: a stationary lithosphere let one plume-fed volcano erupt in place for billions of years. Earth's Hawaiian chain, by contrast, is smeared into a track by plate movement \u2014 the same plume process, different tectonic frame, different landform.",
+     "claimIds": [
+      "C07"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "depater-lissauer-2e",
+       "locator": "chapters on Mars geology and volcanism"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "quantitative",
+   "title": "Mercury, the Moon, and dynamos",
+   "bullets": [
+    {
+     "text": "Mercury's lobate scarps \u2014 thrust-fault cliffs hundreds of kilometres long \u2014 record global contraction as its oversized core cooled and partly froze, shrinking the planet's radius by several kilometres. Earth-style extension and subduction are absent; a single plate wrinkling under contraction is the tectonic style of a cooling one-plate world.",
+     "claimIds": [
+      "C08"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "depater-lissauer-2e",
+       "locator": "chapters on Mercury geology"
+      }
+     ]
+    },
+    {
+     "text": "Lunar maria are basalt floods, mostly erupted between about 3.9 and 3.1 billion years ago, filling giant impact basins on the near side. Their smooth, sparsely cratered surfaces, dated by returned samples, anchor the crater chronology applied to Mars and Mercury, while the far side's thick crust and scarce maria record hemispheric asymmetry.",
+     "claimIds": [
+      "C09"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "depater-lissauer-2e",
+       "locator": "chapters on the Moon"
+      }
+     ]
+    },
+    {
+     "text": "A planetary dynamo needs a convecting, electrically conducting liquid core. Earth and Mercury have active fields today; Mars's crustal magnetic stripes record an ancient dynamo that died early; whether losing that magnetic shielding materially hastened atmospheric escape, or whether gravity and solar-wind processes dominated regardless, remains debated. Venus, despite Earth-like size, has no intrinsic field, possibly because its core is not convecting vigorously without plate-driven cooling.",
+     "claimIds": [
+      "C10"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "depater-lissauer-2e",
+       "locator": "chapters on planetary magnetic fields"
+      }
+     ]
+    },
+    {
+     "text": "Atmospheric escape sorts planets by gravity and temperature: hydrogen escapes Earth slowly, Mars lost much of its early atmosphere to solar-wind stripping and photochemistry, and the Moon retains essentially none. Retention is a boundary condition for surface water and climate, coupling interior, atmosphere, and star in ways Earth-only geology would miss.",
+     "claimIds": [
+      "C11"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "langmuir-broecker-habitable",
+       "locator": "chapters on atmospheres and habitability"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "limits",
+   "title": "Interpretation limits and boundaries",
+   "bullets": [
+    {
+     "text": "Planetary geology is remote interpretation: radar, spectra, gravity, and images, with ground truth at a handful of landing sites. Rock types are inferred from spectra, ages from crater models, interiors from gravity and moments of inertia. Conclusions are therefore stated with wider uncertainty and revised by each mission; returned Mars samples would be especially decisive, but sample-return programme status changes over time and must be checked as of the date of reading rather than assumed.",
+     "claimIds": [
+      "C04",
+      "C09"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "depater-lissauer-2e",
+       "locator": "chapters on planetary exploration methods"
+      }
+     ]
+    },
+    {
+     "text": "Whether stagnant-lid planets can sustain long-term climate regulation without plate tectonics is unresolved: weathering feedbacks may operate differently, and Venus's history warns that Earth-size alone does not ensure Earth-like outcomes. These questions inform, but do not settle, assessments of exoplanet habitability owned by the astronomy half.",
+     "claimIds": [
+      "C03",
+      "C05"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "langmuir-broecker-habitable",
+       "locator": "chapters on habitable planet conditions"
+      }
+     ]
+    },
+    {
+     "text": "Early Earth itself is read through this comparative lens: a hotter, more volcanic planet with different atmosphere, closer in some respects to early Mars or Venus than to modern Earth. The comparison disciplines speculation about Earth's first billion years, where the rock record is fragmentary.",
+     "claimIds": [
+      "C02",
+      "C06"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "marshak-earth-7e",
+       "locator": "chapters on early Earth"
+      }
+     ]
+    },
+    {
+     "text": "This unit deliberately stops at comparative geology of the solar system's terrestrial bodies. Solar-system formation, giant planets, exoplanets, and habitability assessment belong to the astronomy half; the Earth mechanisms \u2014 melting, tectonics, weathering, cratering \u2014 are the contribution carried across the boundary.",
+     "claimIds": [
+      "C03"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "depater-lissauer-2e",
+       "locator": "chapters on terrestrial planets overview"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "diagrams": [
+  {
+   "id": "d1",
+   "title": "Terrestrial planet interior profiles",
+   "kind": "cross-section",
+   "spec": "Five side-by-side radial cross-sections to common scale, radii labelled: Mercury 2440 km with core ~2000 km, Venus 6052 km core ~3200 km, Earth 6371 km core 3480 km, Mars 3390 km core ~1650-1700 km (2023 InSight reanalyses, revised down from earlier ~1830 km estimates), Moon 1737 km core ~330 km. Colour core, mantle, crust (crust exaggerated, noted). Annotate core fraction and presence or absence of active dynamo and plate tectonics.",
+   "alt": "Core fraction and size vary widely among terrestrial planets, shaping cooling, dynamos, and tectonic style."
+  },
+  {
+   "id": "d2",
+   "title": "Surface age and resurfacing comparison",
+   "kind": "timeline",
+   "spec": "Timeline chart, x-axis time from 4.5 billion years ago to present, one row per body (Moon, Mercury, Mars, Venus, Earth). Bars show main volcanic resurfacing intervals and crater-retention age of typical terrain: Moon maria 3.9-3.1 Ga, Mercury plains ~3.8 Ga, Mars highlands >3.7 Ga with young Tharsis flows, Venus surface ~0.3-0.8 Ga, Earth oceanic crust <0.2 Ga with continental nuclei to 4.0 Ga. Log or broken axis declared if used; linear preferred.",
+   "alt": "Small bodies preserve ancient surfaces, Venus was resurfaced within the last billion years, and Earth's ocean floor is younger than 200 million years."
+  }
+ ],
+ "code": null,
+ "codeNaReason": "Identification and interpretation unit: comparative planetary geology from remote-sensing evidence; computation is not the method, per registry code n/a for E90.",
+ "practice": {
+  "title": "Interpreting planetary surface evidence",
+  "prompt": "You are given these pinned observations. Body A: heavily cratered highlands, valley networks and a delta in an ancient crater lake, hydrated clays, thin carbon dioxide atmosphere near 0.006 bar, giant shield volcano. Body B: radar-smooth volcanic plains, about one thousand randomly distributed craters, coronae, atmosphere near 92 bar carbon dioxide, surface near 464 \u00b0C, no plate boundaries detected. Body C: basalt plains filling impact basins dated by samples at 3.9\u20133.1 billion years, no atmosphere, ancient cratered highlands. (a) Identify each body. (b) For each, state its tectonic regime and one line of evidence. (c) Order the three by typical surface age, oldest to youngest, allowing two to be judged comparable where their age ranges overlap, with reasoning. (d) State one major uncertainty in your interpretation.",
+  "checker": {
+   "type": "rubric"
+  },
+  "rubric": [
+   "Bodies identified as Mars, Venus, and the Moon respectively with matching evidence cited",
+   "Tectonic regimes stated: stagnant lid with plume volcanism, stagnant/episodic resurfacing, one-plate cooling body",
+   "Surface-age ordering justified by crater density and sample or model ages, with Moon and Mars allowed as comparable and Venus youngest",
+   "A genuine uncertainty named, such as crater-chronology transfer or Venus resurfacing style"
+  ],
+  "solution": "A is Mars: channels, delta, clays, thin CO2 air, Olympus Mons. B is Venus: radar plains, coronae, 92 bar CO2, 464 \u00b0C, young crater population. C is the Moon: dated maria basalts in impact basins, airless. Regimes: Mars stagnant lid with stationary plume volcanism; Venus stagnant lid with widespread volcanic resurfacing, no plate recycling; Moon one-plate body, volcanism ended billions of years ago. Typical surface age oldest to youngest: Moon highlands/maria and Mars highlands are ancient (over 3.5 Ga), Venus youngest at a few hundred million years; between Moon and Mars, lunar maria at 3.9\u20133.1 Ga versus Martian highlands older than about 3.7 Ga are comparable within uncertainty. Uncertainty: crater-count ages transferred between bodies depend on impactor-flux models, and Venus resurfacing may have been gradual rather than catastrophic."
+ },
+ "cards": [
+  {
+   "id": "k1",
+   "front": "What did differentiation produce on terrestrial planets, and why do small ones lose volcanism early?",
+   "back": "Differentiation gave each a metallic core, silicate mantle, and crust, with core fraction varying by body. Heat content scales with volume and loss with surface area, so small bodies cool faster and their mantles stop melting sooner.",
+   "claimIds": [
+    "C01",
+    "C02"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "depater-lissauer-2e",
+     "locator": "thermal evolution"
+    }
+   ]
+  },
+  {
+   "id": "k2",
+   "front": "Which planet has confirmed active plate tectonics?",
+   "back": "Earth only. Venus, Mars, Mercury, and the Moon show stagnant-lid, episodic, or contractional regimes instead.",
+   "claimIds": [
+    "C03"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "depater-lissauer-2e",
+     "locator": "terrestrial planets"
+    }
+   ]
+  },
+  {
+   "id": "k3",
+   "front": "What does Venus's crater population imply?",
+   "back": "About a thousand randomly distributed, little-degraded craters imply a young surface, a few hundred million years old, resurfaced by volcanism.",
+   "claimIds": [
+    "C04"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "depater-lissauer-2e",
+     "locator": "Venus geology"
+    }
+   ]
+  },
+  {
+   "id": "k4",
+   "front": "Why might Venus lack plate tectonics?",
+   "back": "A hot, dry surface makes crust strong and buoyant, resisting subduction; water on Earth weakens rock and enables plates.",
+   "claimIds": [
+    "C05"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "langmuir-broecker-habitable",
+     "locator": "comparative planetology"
+    }
+   ]
+  },
+  {
+   "id": "k5",
+   "front": "Evidence for early liquid water on Mars?",
+   "back": "Valley networks, outflow channels, lake deltas, and hydrated clays and sulfates from its first billion years.",
+   "claimIds": [
+    "C06"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "depater-lissauer-2e",
+     "locator": "Mars geology"
+    }
+   ]
+  },
+  {
+   "id": "k6",
+   "front": "Why is Olympus Mons so large?",
+   "back": "Mars's stationary lithosphere let plume-fed eruptions accumulate in one place for billions of years, unlike Hawaii's plate-smeared track.",
+   "claimIds": [
+    "C07"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "depater-lissauer-2e",
+     "locator": "Mars geology and volcanism"
+    }
+   ]
+  },
+  {
+   "id": "k7",
+   "front": "What do Mercury's lobate scarps record?",
+   "back": "Global contraction thrust faulting as its large core cooled, shrinking the planet's radius by several kilometres.",
+   "claimIds": [
+    "C08"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "depater-lissauer-2e",
+     "locator": "Mercury geology"
+    }
+   ]
+  },
+  {
+   "id": "k8",
+   "front": "How are planetary surface ages estimated remotely?",
+   "back": "Crater density counting, calibrated by radiometrically dated lunar samples and transferred with impactor-flux models.",
+   "claimIds": [
+    "C09"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "depater-lissauer-2e",
+     "locator": "cratering"
+    }
+   ]
+  },
+  {
+   "id": "k9",
+   "front": "Which terrestrial bodies have active dynamos today?",
+   "back": "Earth and Mercury. Mars and the Moon record ancient fields; Venus has no intrinsic field despite its size.",
+   "claimIds": [
+    "C10"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "depater-lissauer-2e",
+     "locator": "magnetic fields"
+    }
+   ]
+  },
+  {
+   "id": "k10",
+   "front": "Why did Mars lose much of its atmosphere?",
+   "back": "Low gravity plus solar-wind stripping and photochemical escape; whether loss of its early magnetic dynamo materially aided escape is debated.",
+   "claimIds": [
+    "C11"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "langmuir-broecker-habitable",
+     "locator": "atmospheres"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "q1",
+   "question": "The main control on how long a planet stays volcanically active is:",
+   "options": [
+    "Its distance from the Sun and surface temperature",
+    "Its size, through volume-to-surface cooling",
+    "The colour of its surface rocks",
+    "The number of moons orbiting it"
+   ],
+   "answerIndex": 1,
+   "explanation": "Larger bodies retain internal heat longer.",
+   "claimIds": [
+    "C02"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "depater-lissauer-2e",
+     "locator": "thermal evolution"
+    }
+   ]
+  },
+  {
+   "id": "q2",
+   "question": "Venus's surface is interpreted as:",
+   "options": [
+    "Ancient cratered terrain preserved since early bombardment",
+    "Active plate boundaries with spreading ridges",
+    "Young volcanic plains a few hundred million years old",
+    "Ocean-covered with sedimentary continents"
+   ],
+   "answerIndex": 2,
+   "explanation": "Few, undegraded craters imply recent resurfacing of most terrain; tessera highlands may be older.",
+   "claimIds": [
+    "C04"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "depater-lissauer-2e",
+     "locator": "Venus"
+    }
+   ]
+  },
+  {
+   "id": "q3",
+   "question": "A leading reason Earth has plate tectonics and Venus does not is:",
+   "options": [
+    "Surface water weakens Earth's lithosphere",
+    "Earth is much larger than Venus",
+    "Venus rotates in the opposite direction",
+    "Earth's core is entirely solid metal"
+   ],
+   "answerIndex": 0,
+   "explanation": "Water enables fault weakening and subduction.",
+   "claimIds": [
+    "C05"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "langmuir-broecker-habitable",
+     "locator": "comparative"
+    }
+   ]
+  },
+  {
+   "id": "q4",
+   "question": "Olympus Mons grew enormous mainly because Mars:",
+   "options": [
+    "Has much stronger gravity than Earth does",
+    "Erupts only rhyolitic lava compositions",
+    "Has no atmosphere to erode the volcano",
+    "Lacks plate motion over its mantle plume"
+   ],
+   "answerIndex": 3,
+   "explanation": "A stationary crust stacks eruptions in place.",
+   "claimIds": [
+    "C07"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "depater-lissauer-2e",
+     "locator": "Mars geology and volcanism"
+    }
+   ]
+  },
+  {
+   "id": "q5",
+   "question": "Mercury's lobate scarps are evidence of:",
+   "options": [
+    "Plate subduction consuming old crust",
+    "Ocean tides flexing the surface daily",
+    "Global contraction as the core cooled",
+    "Wind erosion of volcanic deposits"
+   ],
+   "answerIndex": 2,
+   "explanation": "Thrust faults record planetary shrinkage.",
+   "claimIds": [
+    "C08"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "depater-lissauer-2e",
+     "locator": "Mercury"
+    }
+   ]
+  },
+  {
+   "id": "q6",
+   "question": "Crater-count ages for Mars depend critically on:",
+   "options": [
+    "Calibration transferred from lunar samples",
+    "Direct radiometric dates from Mars samples",
+    "Counting craters smaller than one metre",
+    "Measuring present-day Martian weather"
+   ],
+   "answerIndex": 0,
+   "explanation": "Lunar sample ages anchor the chronology.",
+   "claimIds": [
+    "C09"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "depater-lissauer-2e",
+     "locator": "cratering"
+    }
+   ]
+  },
+  {
+   "id": "q7",
+   "question": "Mars's crustal magnetic stripes indicate:",
+   "options": [
+    "A presently active global dynamo field",
+    "No core ever formed inside the planet",
+    "Magnetic fields from solar wind only",
+    "An ancient dynamo that later died out"
+   ],
+   "answerIndex": 3,
+   "explanation": "Remanent magnetisation records an early field.",
+   "claimIds": [
+    "C10"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "depater-lissauer-2e",
+     "locator": "magnetic fields"
+    }
+   ]
+  },
+  {
+   "id": "q8",
+   "question": "Early Mars surface water is evidenced by:",
+   "options": [
+    "Present-day rainfall measured by landers",
+    "Valley networks, deltas, and hydrated minerals",
+    "Ocean tides recorded in coastal deposits",
+    "Glacial moraines at the equator today"
+   ],
+   "answerIndex": 1,
+   "explanation": "Geomorphology and mineralogy record ancient water.",
+   "claimIds": [
+    "C06"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "depater-lissauer-2e",
+     "locator": "Mars"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "sourceId": "depater-lissauer-2e",
+   "note": "Planetary interiors, surfaces, cratering, and magnetic fields."
+  },
+  {
+   "sourceId": "langmuir-broecker-habitable",
+   "note": "Comparative planetology, atmospheres, and habitability context."
+  },
+  {
+   "sourceId": "marshak-earth-7e",
+   "note": "Earth mechanisms \u2014 volcanism, tectonics \u2014 read outward."
+  }
+ ],
+ "datedFacts": [
+  {
+   "fact": "Venus has about a thousand randomly distributed impact craters, implying a surface age of a few hundred million years",
+   "asOf": "2015 (de Pater & Lissauer, updated 2nd ed.)",
+   "sourceId": "depater-lissauer-2e"
+  },
+  {
+   "fact": "Lunar maria basalts mostly erupted about 3.9-3.1 billion years ago and anchor crater-count chronology",
+   "asOf": "2015 (de Pater & Lissauer, updated 2nd ed.)",
+   "sourceId": "depater-lissauer-2e"
+  }
+ ],
+ "coverage": [
+  {
+   "claimId": "C01",
+   "cardIds": [
+    "k1"
+   ],
+   "quizIds": []
+  },
+  {
+   "claimId": "C02",
+   "cardIds": [
+    "k1"
+   ],
+   "quizIds": [
+    "q1"
+   ]
+  },
+  {
+   "claimId": "C03",
+   "cardIds": [
+    "k2"
+   ],
+   "quizIds": []
+  },
+  {
+   "claimId": "C04",
+   "cardIds": [
+    "k3"
+   ],
+   "quizIds": [
+    "q2"
+   ]
+  },
+  {
+   "claimId": "C05",
+   "cardIds": [
+    "k4"
+   ],
+   "quizIds": [
+    "q3"
+   ]
+  },
+  {
+   "claimId": "C06",
+   "cardIds": [
+    "k5"
+   ],
+   "quizIds": [
+    "q8"
+   ]
+  },
+  {
+   "claimId": "C07",
+   "cardIds": [
+    "k6"
+   ],
+   "quizIds": [
+    "q4"
+   ]
+  },
+  {
+   "claimId": "C08",
+   "cardIds": [
+    "k7"
+   ],
+   "quizIds": [
+    "q5"
+   ]
+  },
+  {
+   "claimId": "C09",
+   "cardIds": [
+    "k8"
+   ],
+   "quizIds": [
+    "q6"
+   ]
+  },
+  {
+   "claimId": "C10",
+   "cardIds": [
+    "k9"
+   ],
+   "quizIds": [
+    "q7"
+   ]
+  },
+  {
+   "claimId": "C11",
+   "cardIds": [
+    "k10"
+   ],
+   "quizIds": []
+  }
+ ]
+}

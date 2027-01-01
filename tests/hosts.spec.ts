@@ -69,6 +69,7 @@ test("host mapping", () => {
 		literatureHref: "https://literature.paulpan.net",
 		artHref: "https://art.paulpan.net",
 		faithtechHref: "https://faithtech.paulpan.net",
+		earthAstronomyHref: "https://earth-astronomy.paulpan.net",
 		physicsHref: "https://physics.paulpan.net",
 		sitesHubHref: "https://paulpan.net/sites",
 	});
@@ -86,6 +87,7 @@ test("host mapping", () => {
 		literatureHref: "https://literature.panpaul.com",
 		artHref: "https://art.panpaul.com",
 		faithtechHref: "https://faithtech.panpaul.com",
+		earthAstronomyHref: "https://earth-astronomy.panpaul.com",
 		physicsHref: "https://physics.panpaul.com",
 		sitesHubHref: "https://panpaul.com/sites",
 	});

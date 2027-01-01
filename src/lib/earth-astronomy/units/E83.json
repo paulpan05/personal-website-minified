@@ -1,0 +1,805 @@
+{
+ "id": "E83",
+ "slug": "abrupt-climate-change-tipping-elements",
+ "title": "Abrupt climate change, tipping elements: evidence",
+ "half": "earth",
+ "sectionId": "earth-i",
+ "sectionTitle": "I. Climate system, paleoclimate, modern change",
+ "prereqs": [
+  "E64",
+  "E81"
+ ],
+ "accelerated": false,
+ "hours": 3,
+ "question": "Can climate shift abruptly, which components might tip, and how strong is the evidence for each?",
+ "summary": "Ice cores and sediments record abrupt past shifts, especially around the North Atlantic, linked to ocean circulation and ice-sheet changes. Modern tipping elements vary in threshold evidence and timescale, and assessment distinguishes observed abrupt events from modelled future thresholds.",
+ "entry": {
+  "invitation": "Greenland ice shows temperatures jumping several degrees within decades during the last ice age, faster than ice sheets can grow or vanish.",
+  "whyItMatters": "Abrupt change challenges gradual planning assumptions. Knowing which systems have tipped before, which might tip under warming, and how uncertain thresholds are is central to risk assessment in physical climate science.",
+  "shortAnswer": "Abrupt climate change means shifts large relative to forcing and fast relative to affected systems, over years to decades. Greenland ice cores record Dansgaard–Oeschger events during the last glacial period: warming typically of 5 to 10 degrees Celsius, and up to about 16 degrees in the largest events, within decades, followed by slow cooling, repeated more than twenty times. Heinrich events discharged armadas of icebergs into the North Atlantic, freshening surface water and weakening overturning circulation. The Younger Dryas, about 12,900 to 11,700 years ago, returned the North Atlantic region to near-glacial cold during deglaciation, likely involving meltwater disruption of overturning. These events show ocean circulation and ice sheets can reorganise quickly when pushed. For the future, assessments identify tipping elements such as Greenland and West Antarctic ice sheets, warm-water coral reefs, and permafrost, with possible thresholds at low warming levels, wide uncertainty in where they lie, and timescales from decades to millennia. Evidence strength differs by element, and abrupt regional change can occur without a single global tipping point.",
+  "canSay": [
+   "Dansgaard–Oeschger warmings in Greenland were typically 5–10 °C within decades, up to about 16 °C for the largest events.",
+   "Heinrich iceberg discharge freshened the North Atlantic and weakened overturning.",
+   "Tipping thresholds carry wide uncertainty and element-specific timescales.",
+   "Abrupt regional change need not imply one global tipping point."
+  ],
+  "shouldNotClaim": [
+   "That past abrupt events prove a specific future threshold date.",
+   "That all tipping elements share one temperature threshold.",
+   "That slow forcing guarantees slow response in every component."
+  ],
+  "whereThisLands": "Past abrupt shifts prove fast reorganisation is possible; future risk depends on element, threshold, rate, and timescale, each assessed separately."
+ },
+ "claims": [
+  {
+   "id": "C01",
+   "claim": "Dansgaard–Oeschger events warmed Greenland typically by 5–10 °C, and up to about 16 °C in the largest events, within decades during glacial times."
+  },
+  {
+   "id": "C02",
+   "claim": "Heinrich events discharged icebergs that freshened North Atlantic surface water."
+  },
+  {
+   "id": "C03",
+   "claim": "Meltwater disruption of Atlantic overturning is implicated in Younger Dryas cooling."
+  },
+  {
+   "id": "C04",
+   "claim": "Atlantic overturning can exhibit multiple stability states under freshwater forcing in models."
+  },
+  {
+   "id": "C05",
+   "claim": "Tipping elements have element-specific thresholds, timescales, and evidence strength."
+  },
+  {
+   "id": "C06",
+   "claim": "Greenland and West Antarctic ice sheets could commit metres of sea-level rise over millennia."
+  },
+  {
+   "id": "C07",
+   "claim": "Warm-water coral reefs face a further 70–90 percent decline at 1.5 °C of warming, at warming levels already approached."
+  },
+  {
+   "id": "C08",
+   "claim": "Permafrost thaw releases carbon gradually rather than as one abrupt pulse in assessments."
+  },
+  {
+   "id": "C09",
+   "claim": "Early-warning signals from critical slowing down are suggestive but not yet reliable predictors."
+  },
+  {
+   "id": "C10",
+   "claim": "Rate of forcing matters: faster warming can trigger responses at lower total warming."
+  },
+  {
+   "id": "C11",
+   "claim": "IPCC AR6 assesses abrupt changes and tipping points cannot be ruled out at higher warming."
+  }
+ ],
+ "sections": [
+  {
+   "id": "mechanism",
+   "title": "Mechanism: thresholds, feedbacks, hysteresis",
+   "bullets": [
+    {
+     "text": "Tipping behaviour arises when feedbacks become self-sustaining beyond a threshold: ice-albedo loss, elevation feedback on ice sheets, or salinity feedback on overturning. After crossing, returning the forcing to earlier values may not restore the original state. That path-dependence is hysteresis, and it is what makes thresholds consequential.",
+     "claimIds": [
+      "C04",
+      "C05"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "ipcc-ar6",
+       "locator": "WG1 Ch.4 (future global climate, abrupt change) and Ch.9 (ocean, cryosphere, and sea level change)"
+      }
+     ]
+    },
+    {
+     "text": "Atlantic overturning carries salty warm water north, where cooling and sinking return deep water south. Freshwater input lightens surface water, weakening sinking and salt transport, which freshens further: the salt-advection feedback behind modelled multiple equilibria in simple and comprehensive models.",
+     "claimIds": [
+      "C04",
+      "C02"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "ruddiman-climate-3e",
+       "locator": "chapters on abrupt climate change and ocean circulation"
+      }
+     ]
+    },
+    {
+     "text": "Ice-sheet marine instability affects grounding lines, where grounded ice lifts off its bed and begins to float, when the bed is retrograde, sloping downward toward the ice interior, as in parts of West Antarctica. Retreat into deeper water thickens the ice at the grounding line, increasing discharge and driving further retreat unless buttressing (the back-stress from a floating ice shelf) or the bed geometry stabilises it.",
+     "claimIds": [
+      "C06"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "ipcc-ar6",
+       "locator": "WG1 Ch.4 (future global climate, abrupt change) and Ch.9 (ocean, cryosphere, and sea level change)"
+      }
+     ]
+    },
+    {
+     "text": "Rate-induced tipping occurs when forcing changes faster than a system can track, triggering transition even before a static threshold. Ecosystems and ice sheets with slow adjustment are vulnerable, so warming rate joins warming level in assessing overall abrupt-change risk levels.",
+     "claimIds": [
+      "C10",
+      "C05"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "ipcc-ar6",
+       "locator": "WG1 Ch.4 (future global climate, abrupt change) and Ch.9 (ocean, cryosphere, and sea level change)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "evidence",
+   "title": "Evidence: past abrupt events in archives",
+   "bullets": [
+    {
+     "text": "Greenland ice-core isotopes and gas records show more than twenty Dansgaard–Oeschger warmings during the last glacial period, typically of 5 to 10 degrees within decades and up to about 16 degrees for the largest events, with Antarctic temperature moving oppositely in a bipolar seesaw pattern linked to changes in ocean heat transport.",
+     "claimIds": [
+      "C01"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "bradley-paleoclimatology-3e",
+       "locator": "chapters on abrupt change and glacial records"
+      }
+     ]
+    },
+    {
+     "text": "North Atlantic sediment layers rich in ice-rafted debris mark Heinrich events, iceberg discharges mainly from the Laurentide ice sheet. Associated freshening and reduced-overturning proxies coincide with cold stadials (the cold intervals between Dansgaard–Oeschger warmings), showing ice-sheet and ocean coupling in a glacial climate.",
+     "claimIds": [
+      "C02",
+      "C04"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "bradley-paleoclimatology-3e",
+       "locator": "chapters on abrupt change and glacial records"
+      }
+     ]
+    },
+    {
+     "text": "The Younger Dryas cooling, about 12,900 to 11,700 years ago, interrupted deglacial warming with near-glacial conditions around the North Atlantic. Meltwater routing disrupting overturning is the leading explanation, though the trigger details and exact routing remain debated.",
+     "claimIds": [
+      "C03"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "bradley-paleoclimatology-3e",
+       "locator": "chapters on abrupt change and glacial records"
+      }
+     ]
+    },
+    {
+     "text": "Speleothem (cave carbonate deposit), lake, and marine records show abrupt monsoon and rainfall shifts synchronous with North Atlantic events, demonstrating teleconnections. Abrupt change was regionally expressed, with global reach through atmospheric circulation, rather than a uniform temperature jump in every region at once.",
+     "claimIds": [
+      "C01",
+      "C05"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "bradley-paleoclimatology-3e",
+       "locator": "chapters on abrupt change and glacial records"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "quantitative",
+   "title": "Quantitative treatment: thresholds and timescales",
+   "bullets": [
+    {
+     "text": "For Greenland, assessments find that sustained warming could commit the ice sheet to long-term loss of about 7 metres of sea-level equivalent over millennia, but they do not pin down a single threshold temperature: estimates of where self-sustaining loss begins span a wide range, reflecting model spread, feedback uncertainty, and differing definitions of threshold and response timescale. The robust statement is qualitative — the commitment grows with the level and duration of warming, and recovery would be far slower than the loss.",
+     "claimIds": [
+      "C06",
+      "C05"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "ipcc-ar6",
+       "locator": "WG1 Ch.4 (future global climate, abrupt change) and Ch.9 (ocean, cryosphere, and sea level change)"
+      }
+     ]
+    },
+    {
+     "text": "West Antarctic marine basins hold over 3 metres of sea-level equivalent, and assessments likewise give no single agreed collapse threshold: estimates span a wide range of warming levels, with response timescales of centuries to millennia. Grounding-line retreat observed in some sectors shows change underway there, without proving basin-wide irreversible collapse.",
+     "claimIds": [
+      "C06"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "ipcc-ar6",
+       "locator": "WG1 Ch.4 (future global climate, abrupt change) and Ch.9 (ocean, cryosphere, and sea level change)"
+      }
+     ]
+    },
+    {
+     "text": "Warm-water coral reefs face a further 70 to 90 percent decline at 1.5 degrees of warming in IPCC assessments, a near-term ecological tipping response on a decadal timescale. Permafrost carbon release, by contrast, proceeds over centuries as thaw deepens, adding forcing gradually rather than as one abrupt pulse.",
+     "claimIds": [
+      "C07",
+      "C08"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "ipcc-ar6",
+       "locator": "AR6 Synthesis Report (2023), warm-water coral reefs"
+      },
+      {
+       "sourceId": "ipcc-ar6",
+       "locator": "WG1 Ch. 5 (carbon cycle and permafrost carbon)"
+      }
+     ]
+    },
+    {
+     "text": "Change-point analysis of proxy series tests whether mean shifts exceed background variability, accounting for autocorrelation (the tendency of successive values to resemble each other) and age uncertainty. Greenland warming steps pass such tests decisively; claimed early-warning signals in modern overturning records remain debated because records are short and noisy.",
+     "claimIds": [
+      "C01",
+      "C09"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "bradley-paleoclimatology-3e",
+       "locator": "chapters on abrupt change and glacial records"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "limits",
+   "title": "Limits: prediction, early warning, assessment language",
+   "bullets": [
+    {
+     "text": "Critical slowing down theory predicts rising variance and autocorrelation before some tipping points. Applied to ocean and ice records, results are suggestive but sensitive to data processing and short series, so assessments do not treat them as reliable standalone predictors.",
+     "claimIds": [
+      "C09"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "ipcc-ar6",
+       "locator": "WG1 Ch.4 (future global climate, abrupt change) and Ch.9 (ocean, cryosphere, and sea level change)"
+      }
+     ]
+    },
+    {
+     "text": "Past abrupt events occurred in glacial climates with large ice sheets and different boundary conditions, so magnitudes do not transfer directly to the future. Their lesson is mechanistic: coupled ice-ocean-atmosphere feedbacks can reorganise quickly when external forcing pushes past thresholds.",
+     "claimIds": [
+      "C01",
+      "C05"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "bradley-paleoclimatology-3e",
+       "locator": "chapters on abrupt change and glacial records"
+      }
+     ]
+    },
+    {
+     "text": "The IPCC Sixth Assessment Report states abrupt responses and tipping points, such as strongly increased Antarctic ice loss and forest dieback, cannot be ruled out, with likelihood rising at higher warming. Physical science assesses risk; response choices belong to policy arenas beyond this unit.",
+     "claimIds": [
+      "C11",
+      "C05"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "ipcc-ar6",
+       "locator": "WG1 Ch.4 (future global climate, abrupt change) and Ch.9 (ocean, cryosphere, and sea level change)"
+      }
+     ]
+    },
+    {
+     "text": "Regional abrupt change, such as monsoon shifts or ecosystem collapse, can matter greatly without global-mean temperature jumping. Focusing only on a single global tipping point therefore understates the variety of fast, consequential changes that assessments describe.",
+     "claimIds": [
+      "C05",
+      "C07"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "ipcc-ar6",
+       "locator": "WG1 Ch.4 (future global climate, abrupt change) and Ch.9 (ocean, cryosphere, and sea level change)"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "diagrams": [
+  {
+   "id": "d1",
+   "title": "Dansgaard–Oeschger sawtooth pattern (illustrative)",
+   "kind": "plot",
+   "spec": "Illustrative synthetic sawtooth, not ice-core data: a schematic Greenland temperature-anomaly curve against age from 60 to 25 ka, drawn from the stated pattern of repeated abrupt warmings of about +8 C within decades followed by gradual cooling over 1-2 ka, with cold stadials marked and a schematic Younger Dryas inset from 13 to 11.5 ka. No measured dataset is plotted; label the figure 'illustrative pattern, not a record'. Linear axes.",
+   "alt": "Illustrative schematic, not measured ice-core data: glacial Greenland warmed abruptly many times in a sawtooth pattern, showing fast reorganisation under glacial conditions."
+  },
+  {
+   "id": "d2",
+   "title": "Hysteresis stability diagram (schematic)",
+   "kind": "feedback",
+   "spec": "Schematic hysteresis diagram with illustrative values: x-axis freshwater forcing from 0 to 1 in arbitrary units; y-axis overturning strength from 0 to 20 Sv (1 Sv, one sverdrup, is a flow of one million cubic metres per second). An upper strong branch near 15 Sv ends at an illustrative collapse fold at forcing 0.65; a lower weak branch near 3 Sv ends at an illustrative recovery fold at forcing 0.35; an unstable middle branch is dashed between the folds, with arrows tracing the hysteresis loop. Annotate the salt-advection feedback and label the figure 'schematic'.",
+   "alt": "Schematic hysteresis diagram with illustrative values: overturning can have two stable states, so recovery may require forcing to fall well below the collapse threshold."
+  }
+ ],
+ "code": {
+  "language": "python",
+  "title": "Change-point mean shift in an illustrative proxy series",
+  "code": "# Illustrative invented values, not measurements from any record\nimport numpy as np\nx=np.array([-8,-9,-8.5,-9.5,-1,-0.5,-1.5,0],dtype=float)\nbefore,after=x[:4],x[4:]\nprint(f'mean before={before.mean():.2f} after={after.mean():.2f}')\nprint(f'shift={after.mean()-before.mean():.2f} degC')",
+  "explanation": "A simple change-point check on invented illustrative values compares the means either side of a candidate shift; analysis of a real proxy record adds autocorrelation, dating uncertainty, and significance testing."
+ },
+ "practice": {
+  "title": "Mean shift calculation",
+  "prompt": "Given: proxy temperature anomalies before a shift are [-9,-8,-9,-8] °C and after are [-1,0,-1,0] °C. Compute each mean and the shift magnitude in °C, and state one reason a real record needs more than this test.",
+  "checker": {
+   "type": "numeric",
+   "expected": 8.0,
+   "tolerance": 0.1,
+   "unit": "degC"
+  },
+  "rubric": [
+   "Computes before mean -8.5 °C",
+   "Computes after mean -0.5 °C",
+   "Reports shift of 8.0 °C",
+   "Notes autocorrelation or dating uncertainty"
+  ],
+  "solution": "Before mean = -34/4 = -8.5 °C. After mean = -2/4 = -0.5 °C. Shift = 8.0 °C. Real records need autocorrelation, age uncertainty, and replication before claiming an abrupt event."
+ },
+ "cards": [
+  {
+   "id": "k1",
+   "front": "Dansgaard–Oeschger magnitude/speed?",
+   "back": "Greenland warming typically 5–10 °C, up to about 16 °C in the largest events, within decades in glacial times.",
+   "claimIds": [
+    "C01"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "bradley-paleoclimatology-3e",
+     "locator": "chapters on abrupt change and glacial records"
+    }
+   ]
+  },
+  {
+   "id": "k2",
+   "front": "Heinrich events evidence?",
+   "back": "Ice-rafted debris layers from iceberg armadas in North Atlantic sediments.",
+   "claimIds": [
+    "C02"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "bradley-paleoclimatology-3e",
+     "locator": "chapters on abrupt change and glacial records"
+    }
+   ]
+  },
+  {
+   "id": "k3",
+   "front": "Younger Dryas timing and cause?",
+   "back": "12,900–11,700 years ago; meltwater disruption of overturning implicated.",
+   "claimIds": [
+    "C03"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "bradley-paleoclimatology-3e",
+     "locator": "chapters on abrupt change and glacial records"
+    }
+   ]
+  },
+  {
+   "id": "k4",
+   "front": "Salt-advection feedback loop?",
+   "back": "Freshening weakens overturning, reducing salt transport, freshening further.",
+   "claimIds": [
+    "C04"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "ruddiman-climate-3e",
+     "locator": "chapters on abrupt climate change and ocean circulation"
+    }
+   ]
+  },
+  {
+   "id": "k5",
+   "front": "Tipping elements share thresholds?",
+   "back": "No; thresholds, timescales, evidence differ by element.",
+   "claimIds": [
+    "C05"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "ipcc-ar6",
+     "locator": "WG1 Ch.4 (future global climate, abrupt change) and Ch.9 (ocean, cryosphere, and sea level change)"
+    }
+   ]
+  },
+  {
+   "id": "k6",
+   "front": "Greenland commitment if tipped?",
+   "back": "About 7 m sea-level rise over millennia.",
+   "claimIds": [
+    "C06"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "ipcc-ar6",
+     "locator": "WG1 Ch.4 (future global climate, abrupt change) and Ch.9 (ocean, cryosphere, and sea level change)"
+    }
+   ]
+  },
+  {
+   "id": "k7",
+   "front": "Coral reef risk at 1.5 °C?",
+   "back": "A further 70–90 percent decline assessed for warm-water reefs.",
+   "claimIds": [
+    "C07"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "ipcc-ar6",
+     "locator": "AR6 Synthesis Report (2023), warm-water coral reefs"
+    }
+   ]
+  },
+  {
+   "id": "k8",
+   "front": "Permafrost release character?",
+   "back": "Gradual over centuries as thaw deepens, not one pulse.",
+   "claimIds": [
+    "C08"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "ipcc-ar6",
+     "locator": "WG1 Ch. 5 (carbon cycle and permafrost carbon)"
+    }
+   ]
+  },
+  {
+   "id": "k9",
+   "front": "Early-warning signal status?",
+   "back": "Critical-slowing indicators are suggestive, not reliable standalone predictors.",
+   "claimIds": [
+    "C09"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "ipcc-ar6",
+     "locator": "WG1 Ch.4 (future global climate, abrupt change) and Ch.9 (ocean, cryosphere, and sea level change)"
+    }
+   ]
+  },
+  {
+   "id": "k10",
+   "front": "Rate-induced tipping means?",
+   "back": "Fast forcing can trigger transition before static threshold reached.",
+   "claimIds": [
+    "C10"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "ipcc-ar6",
+     "locator": "WG1 Ch.4 (future global climate, abrupt change) and Ch.9 (ocean, cryosphere, and sea level change)"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "q1",
+   "question": "Dansgaard–Oeschger events in Greenland ice show warming of:",
+   "options": [
+    "0.1 degrees spread over several millennia",
+    "20 degrees within a single calendar year",
+    "2 to 3 degrees over several centuries",
+    "5 to 16 degrees within a few decades"
+   ],
+   "answerIndex": 3,
+   "explanation": "Isotope and gas records show abrupt glacial warmings, largest near 16 °C.",
+   "claimIds": [
+    "C01"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "bradley-paleoclimatology-3e",
+     "locator": "chapters on abrupt change and glacial records"
+    }
+   ]
+  },
+  {
+   "id": "q2",
+   "question": "Heinrich layers in ocean sediment consist mainly of:",
+   "options": [
+    "volcanic ash from Icelandic eruptions",
+    "ice-rafted debris from iceberg discharge",
+    "coral fragments from tropical reef flats",
+    "wind-blown dust from Asian deserts"
+   ],
+   "answerIndex": 1,
+   "explanation": "Icebergs dropped debris as they melted in the North Atlantic.",
+   "claimIds": [
+    "C02"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "bradley-paleoclimatology-3e",
+     "locator": "chapters on abrupt change and glacial records"
+    }
+   ]
+  },
+  {
+   "id": "q3",
+   "question": "Younger Dryas cooling is most often linked to:",
+   "options": [
+    "meltwater disrupting Atlantic overturning",
+    "orbital forcing reversing within a century",
+    "solar output falling sharply for decades",
+    "volcanic aerosols persisting for millennia"
+   ],
+   "answerIndex": 0,
+   "explanation": "Freshwater input weakening overturning is the leading explanation.",
+   "claimIds": [
+    "C03"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "bradley-paleoclimatology-3e",
+     "locator": "chapters on abrupt change and glacial records"
+    }
+   ]
+  },
+  {
+   "id": "q4",
+   "question": "Hysteresis in a tipping system means recovery requires:",
+   "options": [
+    "forcing returning exactly to the threshold",
+    "waiting longer at unchanged forcing levels",
+    "forcing moving well back beyond the threshold",
+    "faster forcing in the original direction"
+   ],
+   "answerIndex": 2,
+   "explanation": "Multiple stable states make the return path differ from the collapse path.",
+   "claimIds": [
+    "C04",
+    "C05"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "ipcc-ar6",
+     "locator": "WG1 Ch. 4 (future global climate, abrupt change) and Ch. 9 (ocean, cryosphere, and sea level change)"
+    }
+   ]
+  },
+  {
+   "id": "q5",
+   "question": "Marine ice-sheet instability is favoured by beds that:",
+   "options": [
+    "slope upward toward the ice interior",
+    "are flat and frozen to the bedrock",
+    "rise above sea level at the grounding line",
+    "slope downward toward the ice interior"
+   ],
+   "answerIndex": 3,
+   "explanation": "Retrograde beds deepen inland, thickening grounding-line ice.",
+   "claimIds": [
+    "C06"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "ipcc-ar6",
+     "locator": "WG1 Ch. 4 (future global climate, abrupt change) and Ch. 9 (ocean, cryosphere, and sea level change)"
+    }
+   ]
+  },
+  {
+   "id": "q6",
+   "question": "Warm-water coral decline at 1.5 °C warming is assessed as a further:",
+   "options": [
+    "5 to 10 percent loss of reef area",
+    "70 to 90 percent loss of reef area",
+    "20 to 40 percent loss of reef area",
+    "loss delayed until 4 degrees warming"
+   ],
+   "answerIndex": 1,
+   "explanation": "IPCC assessments project severe further reef loss at low warming.",
+   "claimIds": [
+    "C07"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "ipcc-ar6",
+     "locator": "AR6 Synthesis Report (2023), warm-water coral reefs"
+    }
+   ]
+  },
+  {
+   "id": "q7",
+   "question": "Permafrost carbon release differs from ice-sheet tipping by being:",
+   "options": [
+    "concentrated within a few warm seasons",
+    "driven mainly by ocean-floor sediments",
+    "gradual over centuries of thaw deepening",
+    "independent of surface temperature change"
+   ],
+   "answerIndex": 2,
+   "explanation": "Thaw progresses downward slowly, releasing carbon over centuries.",
+   "claimIds": [
+    "C08"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "ipcc-ar6",
+     "locator": "WG1 Ch. 5 (carbon cycle and permafrost carbon)"
+    }
+   ]
+  },
+  {
+   "id": "q8",
+   "question": "IPCC AR6 wording on future tipping points is that they:",
+   "options": [
+    "cannot be ruled out, likelier at higher warming",
+    "are ruled out below 4 degrees of warming",
+    "have largely already occurred since 2020",
+    "matter mainly for unpopulated polar regions"
+   ],
+   "answerIndex": 0,
+   "explanation": "The assessment states abrupt responses cannot be ruled out as warming rises.",
+   "claimIds": [
+    "C11"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "ipcc-ar6",
+     "locator": "WG1 Ch. 4 (future global climate, abrupt change) and Ch. 9 (ocean, cryosphere, and sea level change)"
+    }
+   ]
+  }
+ ],
+ "coverage": [
+  {
+   "claimId": "C01",
+   "cardIds": [
+    "k1"
+   ],
+   "quizIds": [
+    "q1"
+   ]
+  },
+  {
+   "claimId": "C02",
+   "cardIds": [
+    "k2"
+   ],
+   "quizIds": [
+    "q2"
+   ]
+  },
+  {
+   "claimId": "C03",
+   "cardIds": [
+    "k3"
+   ],
+   "quizIds": [
+    "q3"
+   ]
+  },
+  {
+   "claimId": "C04",
+   "cardIds": [
+    "k4"
+   ],
+   "quizIds": [
+    "q4"
+   ]
+  },
+  {
+   "claimId": "C05",
+   "cardIds": [
+    "k5"
+   ],
+   "quizIds": [
+    "q4"
+   ]
+  },
+  {
+   "claimId": "C06",
+   "cardIds": [
+    "k6"
+   ],
+   "quizIds": [
+    "q5"
+   ]
+  },
+  {
+   "claimId": "C07",
+   "cardIds": [
+    "k7"
+   ],
+   "quizIds": [
+    "q6"
+   ]
+  },
+  {
+   "claimId": "C08",
+   "cardIds": [
+    "k8"
+   ],
+   "quizIds": [
+    "q7"
+   ]
+  },
+  {
+   "claimId": "C09",
+   "cardIds": [
+    "k9"
+   ],
+   "quizIds": []
+  },
+  {
+   "claimId": "C10",
+   "cardIds": [
+    "k10"
+   ],
+   "quizIds": []
+  },
+  {
+   "claimId": "C11",
+   "cardIds": [],
+   "quizIds": [
+    "q8"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "sourceId": "bradley-paleoclimatology-3e",
+   "note": "Abrupt events in ice-core and sediment archives."
+  },
+  {
+   "sourceId": "ruddiman-climate-3e",
+   "note": "Ocean circulation and glacial abrupt change mechanisms."
+  },
+  {
+   "sourceId": "ipcc-ar6",
+   "note": "Tipping-element and abrupt-change assessment."
+  }
+ ],
+ "datedFacts": [
+  {
+   "fact": "IPCC AR6 statement that abrupt responses and tipping points cannot be ruled out, with likelihood rising at higher warming",
+   "asOf": "IPCC AR6 WG1 (2021), Ch. 4",
+   "sourceId": "ipcc-ar6"
+  },
+  {
+   "fact": "No single assessed threshold temperature for Greenland or West Antarctic ice-sheet loss; estimates span a wide range, with committed sea-level contributions of about 7 m and over 3 m respectively over centuries to millennia",
+   "asOf": "IPCC AR6 WG1 (2021), Ch. 9",
+   "sourceId": "ipcc-ar6"
+  },
+  {
+   "fact": "Grounding-line retreat observed in some West Antarctic sectors, without proof of basin-wide irreversible collapse",
+   "asOf": "IPCC AR6 WG1 (2021), Ch. 9",
+   "sourceId": "ipcc-ar6"
+  },
+  {
+   "fact": "Warm-water coral reefs face a further 70–90 percent decline at 1.5 °C of warming",
+   "asOf": "IPCC AR6 Synthesis Report (2023)",
+   "sourceId": "ipcc-ar6"
+  },
+  {
+   "fact": "Permafrost carbon release proceeds gradually over centuries as thaw deepens, rather than as one abrupt pulse",
+   "asOf": "IPCC AR6 WG1 (2021), Ch. 5",
+   "sourceId": "ipcc-ar6"
+  },
+  {
+   "fact": "Early-warning signals from critical slowing down are suggestive but not reliable standalone predictors of tipping",
+   "asOf": "IPCC AR6 WG1 (2021), Ch. 4",
+   "sourceId": "ipcc-ar6"
+  }
+ ]
+}
