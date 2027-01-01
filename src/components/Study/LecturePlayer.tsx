@@ -8,7 +8,6 @@ import {
   type UnitLectures,
 } from '@/lib/study/lectures'
 import type { LectureTier } from '@/lib/study/lecture-logic'
-import type { StudySection } from '@/lib/study/types'
 
 interface TierProgress {
   positionSec: number
@@ -62,7 +61,7 @@ export function LecturePlayer({
 }) {
   const baseUrlFor =
     fileUrl ??
-    ((file: string) => lectureFileUrl(section as StudySection, unitId, file))
+    ((file: string) => lectureFileUrl(section, unitId, file))
   const scope = mediaScope ?? `lecture:${section}:${unitId}`
   const progressId = progressItemId ?? `${section}:${unitId}`
   // Token is bound to its scope: switching language/platform/unit

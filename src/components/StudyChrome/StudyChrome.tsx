@@ -15,6 +15,10 @@ import {
   navLayout,
   type NavEntry,
 } from '@/lib/study/sections'
+import {
+  LIVE_ECONOMICS_SECTIONS,
+  economicsSectionRoute,
+} from '@/lib/economics/sections'
 
 /** Routes that only exist on cooking-serving hosts. */
 function isCookingRoute(pathname: string): boolean {
@@ -53,6 +57,7 @@ function isEtchRoute(pathname: string): boolean {
     'faithtech',
     'earth-astronomy',
     'physics',
+    'economics',
     'destinations',
     'knowledge',
     'source-packs',
@@ -117,6 +122,11 @@ function isFaithTechRoute(pathname: string): boolean {
 /** Routes that only exist on physics-serving hosts. */
 function isPhysicsRoute(pathname: string): boolean {
   return pathname === '/physics' || pathname.startsWith('/physics/')
+}
+
+/** Routes that only exist on economics-serving hosts. */
+function isEconomicsRoute(pathname: string): boolean {
+  return pathname === '/economics' || pathname.startsWith('/economics/')
 }
 
 /** Routes that only exist on travel hosts (+ localhost dev). */
@@ -1228,6 +1238,109 @@ function MathFooter({
   )
 }
 
+function EconomicsNav({
+  parentSite,
+  homeHref,
+}: {
+  parentSite: ParentSite
+  homeHref: string
+}) {
+  const pathname = usePathname()
+  const [menuOpen, setMenuOpen] = useState(false)
+  const [menuPathname, setMenuPathname] = useState(pathname)
+  if (pathname !== menuPathname) {
+    setMenuPathname(pathname)
+    setMenuOpen(false)
+  }
+  const homeActive = pathname === homeHref
+  return (
+    <nav
+      className="site-nav study-nav economics-nav"
+      aria-label="Economics & Finance"
+      onKeyDown={(event) => {
+        if (event.key === 'Escape') {
+          setMenuOpen(false)
+        }
+      }}
+    >
+      <Link
+        href={homeHref}
+        className={`site-wordmark${homeActive ? ' active' : ''}`}
+        aria-current={homeActive ? 'page' : undefined}
+      >
+        Economics &amp; Finance
+      </Link>
+      <span
+        id="economics-nav-menu"
+        className={`site-links${menuOpen ? ' open' : ''}`}
+        onClick={() => setMenuOpen(false)}
+      >
+        {LIVE_ECONOMICS_SECTIONS.map((section) => {
+          const href = economicsSectionRoute(section)
+          const active = pathname === href || pathname.startsWith(`${href}/`)
+          return (
+            <Link
+              key={section.id}
+              href={href}
+              aria-current={active ? 'page' : undefined}
+              className={[active ? 'active' : '', 'collapsible']
+                .join(' ')
+                .trim()}
+            >
+              {section.number}. {section.label}
+            </Link>
+          )
+        })}
+        <AccountLink />
+        <a className="study-external collapsible" href={parentSite.href}>
+          {parentSite.hubLabel} <span aria-hidden="true">↗</span>
+        </a>
+      </span>
+      <button
+        type="button"
+        className="nav-toggle"
+        aria-expanded={menuOpen}
+        aria-controls="economics-nav-menu"
+        onClick={() => setMenuOpen((open) => !open)}
+      >
+        Menu <span aria-hidden="true">▾</span>
+      </button>
+    </nav>
+  )
+}
+
+function EconomicsFooter({
+  parentSite,
+  homeHref,
+  mainSite,
+}: {
+  parentSite: ParentSite
+  homeHref: string
+  mainSite: MainSite
+}) {
+  return (
+    <footer className="site-footer study-footer economics-footer">
+      <Link
+        href={homeHref}
+        className="site-wordmark"
+        aria-label="Economics & Finance home"
+      >
+        Economics &amp; Finance
+      </Link>
+      <nav className="site-links" aria-label="Economics & Finance footer">
+        <Link href={homeHref}>Sections</Link>
+        <Link href="/privacy">Privacy</Link>
+        <a href={mainSite.studyHref}>Study</a>
+        <a href={mainSite.apologeticsHref}>Apologetics</a>
+        <a href={mainSite.etchHref}>Etch</a>
+        <a href={mainSite.cookingHref}>Cooking</a>
+        <a href={parentSite.href}>
+          {parentSite.hubLabel} <span aria-hidden="true">↗</span>
+        </a>
+      </nav>
+    </footer>
+  )
+}
 
 function LiteratureNav({
   parentSite,
@@ -1736,6 +1849,8 @@ export default function SiteChrome({
   faithtechHomeHref,
   physicsHost,
   physicsHomeHref,
+  economicsHost,
+  economicsHomeHref,
   travelHost,
   parentSite,
   mainSite,
@@ -1778,6 +1893,9 @@ export default function SiteChrome({
   physicsHost: boolean
   /** Physics home: `/` on its hosts, `/physics` on previews. */
   physicsHomeHref: string
+  economicsHost: boolean
+  /** Economics home: `/` on its hosts, `/economics` on previews. */
+  economicsHomeHref: string
   /** Travel portal host: private chrome, no main-site listing. */
   travelHost: boolean
   parentSite: ParentSite
@@ -1864,6 +1982,11 @@ export default function SiteChrome({
     !math &&
     !literature &&
     (artHost || isArtRoute(pathname))
+  const economics =
+    !cooking &&
+    !writing &&
+    !apologetics &&
+    (economicsHost || isEconomicsRoute(pathname))
   const etch =
     !cooking &&
     !writing &&
@@ -1877,7 +2000,8 @@ export default function SiteChrome({
     !biology &&
     !literature &&
     !art &&
-    (etchHost || isEtchRoute(pathname))
+    !economics &&
+    (etchHost ||isEtchRoute(pathname))
   const study =
     !cooking &&
     !writing &&
@@ -1891,6 +2015,7 @@ export default function SiteChrome({
     !biology &&
     !literature &&
     !art &&
+    !economics &&
     !etch &&
     (studyHost || isStudyRoute(pathname))
   return (
@@ -1924,6 +2049,8 @@ export default function SiteChrome({
         <LiteratureNav parentSite={parentSite} homeHref={literatureHomeHref} />
       ) : art ? (
         <ArtNav parentSite={parentSite} homeHref={artHomeHref} />
+      ) : economics ? (
+        <EconomicsNav parentSite={parentSite} homeHref={economicsHomeHref} />
       ) : etch ? (
         <EtchNav parentSite={parentSite} homeHref={etchHomeHref} />
       ) : study ? (
@@ -1993,6 +2120,12 @@ export default function SiteChrome({
           homeHref={artHomeHref}
           mainSite={mainSite}
         />
+      ) : economics ? (
+        <EconomicsFooter
+          parentSite={parentSite}
+          homeHref={economicsHomeHref}
+          mainSite={mainSite}
+        />
       ) : etch ? (
         <EtchFooter parentSite={parentSite} homeHref={etchHomeHref} />
       ) : study ? (
@@ -2013,6 +2146,7 @@ export default function SiteChrome({
           faithtechHref={mainSite.faithtechHref}
           literatureHref={mainSite.literatureHref}
           physicsHref={mainSite.physicsHref}
+          economicsHref={mainSite.economicsHref}
         />
       )}
     </>

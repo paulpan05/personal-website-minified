@@ -18,12 +18,20 @@
  * tests/bundle-rubrics.spec.ts fails when this file drifts from
  * the content modules.
  */
-import { register } from 'node:module'
+import { createRequire, register } from 'node:module'
 import { writeFileSync } from 'node:fs'
 import { dirname, join } from 'node:path'
 import { fileURLToPath, pathToFileURL } from 'node:url'
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..')
+
+// Some content modules use a require-cast for JSON metadata
+// (physics registry) to keep tsc from inferring literal types;
+// plain Node loads them as ESM where require is undefined, so
+// provide one anchored at that module.
+globalThis.require ??= createRequire(
+  join(ROOT, 'src/lib/physics/registry.ts'),
+)
 
 // Resolve the app's "@/..." alias and extensionless relative imports
 // to .ts files so plain Node can import the content modules (same
@@ -77,6 +85,10 @@ const SOURCES = {
   literature: ['literature/content.ts', 'LITERATURE_RUBRICS'],
   art: ['art/rubrics.ts', 'ART_RUBRICS'],
   physics: ['physics/rubrics.ts', 'loadPhysicsRubrics'],
+  'econ-micro-theory': ['economics/section-01-rubrics.ts', 'RUBRICS'],
+  'econ-macroeconomics': ['economics/section-02-rubrics.ts', 'RUBRICS'],
+  'econ-money-banking': ['economics/section-11-rubrics.ts', 'RUBRICS'],
+  'econ-personal-finance': ['economics/section-16-rubrics.ts', 'RUBRICS'],
 }
 
 const scoring = {}

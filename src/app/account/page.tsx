@@ -8,6 +8,7 @@ import {
   apologeticsHomeHref,
   biologyBaseHref,
   earthAstronomyHomeHref,
+  economicsHomeHref,
   etchHomeHref,
   geographyHomeHref,
   artHomeHref,
@@ -68,6 +69,8 @@ export default async function Page() {
                             ? physicsHomeHref(host)
                             : surface === 'earth-astronomy'
                               ? earthAstronomyHomeHref(host)
+                            : surface === 'economics'
+                              ? economicsHomeHref(host)
                               : '/'
       }
       backLabel={
@@ -95,6 +98,8 @@ export default async function Page() {
                               ? 'Physics'
                               : surface === 'earth-astronomy'
                                 ? 'Earth & Astronomy'
+                              : surface === 'economics'
+                                ? 'Economics & Finance'
                                 : 'Study'
       }
       mergePrompt={!cooking}

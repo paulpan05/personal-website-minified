@@ -253,6 +253,7 @@ export function SignInForm({
     | 'faithtech'
     | 'earth-astronomy'
     | 'physics'
+    | 'economics'
   /** Same-site path to land on after sign-in (validated server-side). */
   next?: string
 }) {
@@ -399,6 +400,8 @@ export function SignInForm({
                 ? 'No account needed for Earth & Astronomy units — signing in only saves and syncs your progress.'
               : surface === 'physics'
                 ? 'No account needed to study physics — progress saves in this browser signed out; signing in syncs it across devices and hosts.'
+              : surface === 'economics'
+                ? 'No account needed for Economics & Finance — progress saves in this browser signed out; signing in syncs it across devices and hosts.'
                 : 'No account needed to study — signing in only saves and syncs your progress.'}{' '}
         <Link href="/privacy">Privacy Policy</Link>
       </p>
@@ -428,6 +431,7 @@ export function SignUpForm({
     | 'faithtech'
     | 'earth-astronomy'
     | 'physics'
+    | 'economics'
   next?: string
 }) {
   const [name, setName] = useState('')
@@ -733,6 +737,7 @@ export function AccountPanel({
     | 'faithtech'
     | 'earth-astronomy'
     | 'physics'
+    | 'economics'
 } = {}) {
   const router = useRouter()
   const [user, setUser] = useState<SessionUser | null | undefined>(undefined)
@@ -775,6 +780,8 @@ export function AccountPanel({
                   ? 'You are signed out. Earth & Astronomy units work without an account; progress is kept in this browser until you sign in.'
                 : surface === 'physics'
                   ? 'You are signed out. Physics units work without an account; progress is kept in this browser until you sign in.'
+                : surface === 'economics'
+                  ? 'You are signed out. Economics & Finance sections work without an account; progress is kept in this browser until you sign in.'
                   : 'You are signed out. Studying works without an account; progress is kept in this browser until you sign in.'}
         </p>
         <p className="study-unit-meta">

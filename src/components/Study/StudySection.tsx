@@ -30,20 +30,19 @@ import {
   applyLocalAction,
   loadLocalState,
 } from '@/lib/study/local-state'
-import { recordVisit } from '@/lib/study/last-visit'
+import { isVisitSection, recordVisit } from '@/lib/study/last-visit'
 import { latestAttempt } from '@/lib/study/quiz-history'
 import { clearSectionSessions } from '@/lib/study/quiz-sessions'
 import { signedInProbe } from '@/lib/study/session-probe'
 import {
+  isStudySection,
   settingsPrefix as settingsPrefixFor,
   unitCode,
 } from '@/lib/study/sections'
 import { onTabListKeyDown } from '@/components/Study/tablist'
 import type {
-  AssessmentSection,
   Flashcard,
   QuizQuestion,
-  StudySection as SectionId,
   StudyUnit,
 } from '@/lib/study/types'
 
@@ -122,7 +121,9 @@ export interface ExtraTab {
 }
 
 export interface StudySectionProps {
-  section: SectionId
+  /** Progress/media section key: a Study section id, or another
+   * surface's section id reusing this engine (Economics & Finance). */
+  section: string
   units: StudyUnit[]
   cards: Flashcard[]
   quiz: QuizQuestion[]
@@ -136,6 +137,19 @@ export interface StudySectionProps {
   /** Next unaccepted/unattempted practice item for the Today queue. */
   nextPractice?: (state: SectionState) => { label: string; href: string } | null
   footerNote: string
+  /** Short citation labels by source id for surfaces whose source
+   * registry is not the shared Study registry. */
+  citationLabels?: Record<string, string>
+  /** Rich-text renderer for reading/card/quiz text (e.g. KaTeX
+   * inline math); identity when absent. Supplied by the wrapper so
+   * heavy renderers bundle only on surfaces that need them. */
+  richText?: (text: string) => ReactNode
+  /** Plain-language entry layer slot, rendered at the top of a
+   * unit's Learn detail before the lecture/reading layer. */
+  unitEntry?: (unit: StudyUnit) => ReactNode
+  /** Extra unit-detail slot (formulas/figure/worked example),
+   * rendered after the lecture slot, before key points. */
+  unitExtras?: (unit: StudyUnit) => ReactNode
 }
 
 export default function StudySection(props: StudySectionProps) {
@@ -233,6 +247,7 @@ export default function StudySection(props: StudySectionProps) {
     (u) => u.id === (tab === 'quiz' ? quizScopeParam : openUnitId),
   )?.title
   useEffect(() => {
+    if (!isVisitSection(section)) return
     recordVisit({
       section,
       tab,
@@ -678,7 +693,11 @@ export default function StudySection(props: StudySectionProps) {
                       onClick={() => setOpenUnitId(open ? null : u.id)}
                     >
                       {(() => {
-                        const code = unitCode(section, units.indexOf(u))
+                        const code =
+                          u.code ??
+                          (isStudySection(section)
+                            ? unitCode(section, units.indexOf(u))
+                            : null)
                         return code && !u.title.includes(`(${code})`)
                           ? `${code} · ${u.title}`
                           : u.title
@@ -693,6 +712,10 @@ export default function StudySection(props: StudySectionProps) {
                   </h3>
                   {open && (
                     <UnitDetail
+                      citationLabels={props.citationLabels}
+                      richText={props.richText}
+                      unitEntry={props.unitEntry}
+                      unitExtras={props.unitExtras}
                       unitLinks={props.unitLinks?.[u.id] ?? []}
                       section={section}
                       unit={u}
@@ -742,6 +765,8 @@ export default function StudySection(props: StudySectionProps) {
         <div className="study-tab-panel" role="tabpanel" id="study-panel-cards" aria-labelledby="study-tab-cards">
           <Cards
             key={resetEpoch}
+            citationLabels={props.citationLabels}
+            richText={props.richText}
             section={section}
             cards={cards}
             queue={cardQueue}
@@ -763,6 +788,8 @@ export default function StudySection(props: StudySectionProps) {
         <div className="study-tab-panel" role="tabpanel" id="study-panel-quiz" aria-labelledby="study-tab-quiz">
           <Quiz
             key={resetEpoch}
+            citationLabels={props.citationLabels}
+            richText={props.richText}
             section={section}
             units={units}
             quiz={quiz}
@@ -990,6 +1017,10 @@ function PlanBar({
 }
 
 function UnitDetail({
+  citationLabels,
+  richText,
+  unitEntry,
+  unitExtras,
   unitLinks = [],
   section,
   unit,
@@ -999,8 +1030,12 @@ function UnitDetail({
   onOpenUnit,
   onSave,
 }: {
+  citationLabels?: Record<string, string>
+  richText?: (text: string) => ReactNode
+  unitEntry?: (unit: StudyUnit) => ReactNode
+  unitExtras?: (unit: StudyUnit) => ReactNode
   unitLinks?: { label: string; href: string }[]
-  section: SectionId
+  section: string
   unit: StudyUnit
   row?: TopicRow
   prevUnit: StudyUnit | null
@@ -1047,6 +1082,7 @@ function UnitDetail({
   const lectures = lecturesFor(videoMetadata, section, unit.id)
   return (
     <div className="study-unit-detail" id={`study-unit-detail-${unit.id}`}>
+      {unitEntry?.(unit)}
       <p className="study-reading"><strong>Assigned reading:</strong> {unit.reading}</p>
       <div className="study-video-slot">
         <h4>
@@ -1122,12 +1158,50 @@ function UnitDetail({
           </ul>
         </div>
       )}
+      {unitExtras?.(unit)}
       <h4>Key points</h4>
-      <ul>{unit.notes.map((n) => <li key={n.text}>{n.text}<CitationLine item={n} /></li>)}</ul>
+      {unit.readingSections?.length ? (
+        unit.readingSections.map((readingSection) => (
+          <div key={readingSection.heading}>
+            <h5>{readingSection.heading}</h5>
+            <ul>
+              {readingSection.bullets.map((n) => (
+                <li key={n.text}>
+                  {richText ? richText(n.text) : n.text}
+                  <CitationLine item={n} labels={citationLabels} />
+                </li>
+              ))}
+            </ul>
+          </div>
+        ))
+      ) : (
+        <ul>
+          {unit.notes.map((n) => (
+            <li key={n.text}>
+              {richText ? richText(n.text) : n.text}
+              <CitationLine item={n} labels={citationLabels} />
+            </li>
+          ))}
+        </ul>
+      )}
       <h4>Trade-offs</h4>
-      <ul>{unit.tradeoffs.map((n) => <li key={n.text}>{n.text}<CitationLine item={n} /></li>)}</ul>
+      <ul>
+        {unit.tradeoffs.map((n) => (
+          <li key={n.text}>
+            {richText ? richText(n.text) : n.text}
+            <CitationLine item={n} labels={citationLabels} />
+          </li>
+        ))}
+      </ul>
       <h4>Pitfalls</h4>
-      <ul>{unit.pitfalls.map((n) => <li key={n.text}>{n.text}<CitationLine item={n} /></li>)}</ul>
+      <ul>
+        {unit.pitfalls.map((n) => (
+          <li key={n.text}>
+            {richText ? richText(n.text) : n.text}
+            <CitationLine item={n} labels={citationLabels} />
+          </li>
+        ))}
+      </ul>
       <h4>Sources / further reading</h4>
       <ul>
         {dedupeSources(unit.sources).map((s) => (
@@ -1205,6 +1279,8 @@ function UnitDetail({
 }
 
 function Cards({
+  citationLabels,
+  richText,
   section,
   cards,
   queue,
@@ -1214,7 +1290,9 @@ function Cards({
   newCardsPerDay,
   onNewCardsPerDay,
 }: {
-  section: SectionId
+  citationLabels?: Record<string, string>
+  richText?: (text: string) => ReactNode
+  section: string
   cards: Flashcard[]
   queue: ReturnType<typeof buildCardQueue>
   cardById: Map<string, CardRow>
@@ -1438,9 +1516,9 @@ function Cards({
       </span>
       {syncError && <p role="alert" className="study-alert">{syncError}</p>}
       <div className="study-flashcard">
-        <p className="study-card-front"><strong>{card.front}</strong></p>
+        <p className="study-card-front"><strong>{richText ? richText(card.front) : card.front}</strong></p>
         {revealed ? (
-          <p className="study-card-back">{card.back}<CitationLine item={card} /></p>
+          <p className="study-card-back">{richText ? richText(card.back) : card.back}<CitationLine item={card} labels={citationLabels} /></p>
         ) : (
           <>
             <button type="button" className="study-primary" onClick={reveal}>
@@ -1484,6 +1562,8 @@ interface QuizSession {
 }
 
 function Quiz({
+  citationLabels,
+  richText,
   section,
   units,
   quiz,
@@ -1492,7 +1572,9 @@ function Quiz({
   scope,
   onScopeChange,
 }: {
-  section: SectionId
+  citationLabels?: Record<string, string>
+  richText?: (text: string) => ReactNode
+  section: string
   units: StudyUnit[]
   quiz: QuizQuestion[]
   post: (
@@ -1629,9 +1711,9 @@ function Quiz({
               <ol className="study-queue">
                 {missed.map((item) => (
                   <li key={item.id} className="study-queue-item">
-                    <strong>{item.question}</strong>
+                    <strong>{richText ? richText(item.question) : item.question}</strong>
                     <br />
-                    Correct: {item.options[item.correct]}. {item.explanation}<CitationLine item={item} />
+                    Correct: {richText ? richText(item.options[item.correct]) : item.options[item.correct]}. {richText ? richText(item.explanation) : item.explanation}<CitationLine item={item} labels={citationLabels} />
                   </li>
                 ))}
               </ol>
@@ -1646,7 +1728,7 @@ function Quiz({
       ) : (
         <div className="study-quiz">
           <p className="study-quiz-question">
-            Question {index + 1}/{questions.length}: <strong>{q.question}</strong>
+            Question {index + 1}/{questions.length}: <strong>{richText ? richText(q.question) : q.question}</strong>
           </p>
           <div className="study-quiz-options">
             {q.options.map((option, i) => (
@@ -1666,7 +1748,7 @@ function Quiz({
                     ])
                   }}
                 >
-                  {option}
+                  {richText ? richText(option) : option}
                 </button>
               </div>
             ))}
@@ -1674,7 +1756,7 @@ function Quiz({
           {picked !== null && (
             <>
               <p className={picked === q.correct ? 'study-feedback study-feedback-correct' : 'study-feedback study-feedback-wrong'} role="status">
-                {picked === q.correct ? 'Correct.' : 'Not quite.'} {q.explanation}<CitationLine item={q} />
+                {picked === q.correct ? 'Correct.' : 'Not quite.'} {richText ? richText(q.explanation) : q.explanation}<CitationLine item={q} labels={citationLabels} />
               </p>
               <button
                 ref={nextButtonRef}
@@ -1714,7 +1796,7 @@ function Quiz({
  * State loader for standalone problem pages: same fetch/post contract
  * as the section view, without plan/tab chrome.
  */
-export function useSectionState(section: AssessmentSection): {
+export function useSectionState(section: string): {
   ctx: SectionContext | null
   error: string
 } {

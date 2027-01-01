@@ -5,6 +5,7 @@ import {
   isFaithTechServingHost,
   isPhysicsServingHost,
   isMathServingHost,
+  isEconomicsServingHost,
   isStudyServingHost,
 } from '@/lib/study/hosts'
 
@@ -12,20 +13,19 @@ export const dynamic = 'force-dynamic'
 
 /**
  * Draft autosave serves study, apologetics, history, math,
- * faithtech, and physics hosts (physics-rubric/-code +
+ * faithtech, physics, and economics hosts (rubric/code +
  * lecture-progress drafts); other hosts 404. Kind validation
  * and identity scoping live in the handler.
  */
 function hostBlock(request: Request): Response | null {
   const host = request.headers.get('host') ?? new URL(request.url).hostname
-  return (
-    isStudyServingHost(host) ||
+  return isStudyServingHost(host) ||
     isApologeticsServingHost(host) ||
     isHistoryServingHost(host) ||
     isMathServingHost(host) ||
     isFaithTechServingHost(host) ||
-    isPhysicsServingHost(host)
-  )
+    isPhysicsServingHost(host) ||
+    isEconomicsServingHost(host)
     ? null
     : Response.json({ error: 'not found' }, { status: 404 })
 }

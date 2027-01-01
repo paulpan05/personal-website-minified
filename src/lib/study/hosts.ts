@@ -57,6 +57,10 @@ export const TRAVEL_HOSTS = [
 	"travel.panpaul.com",
 ] as const;
 export const MATH_HOSTS = ["math.paulpan.net", "math.panpaul.com"] as const;
+export const ECONOMICS_HOSTS = [
+	"economics.paulpan.net",
+	"economics.panpaul.com",
+] as const;
 export const MAIN_HOSTS = ["paulpan.net", "panpaul.com"] as const;
 /** Sites Hub route on both apexes: the single listing of public surfaces. */
 export const SITES_HUB_ROUTE = "/sites";
@@ -77,6 +81,7 @@ export const CANONICAL_FAITHTECH_ORIGIN = "https://faithtech.paulpan.net";
 export const CANONICAL_EARTH_ASTRONOMY_ORIGIN =
 	"https://earth-astronomy.paulpan.net";
 export const CANONICAL_PHYSICS_ORIGIN = "https://physics.paulpan.net";
+export const CANONICAL_ECONOMICS_ORIGIN = "https://economics.paulpan.net";
 
 /** Bare hostname: lowercase, port stripped. */
 function bareHost(host: string): string {
@@ -191,6 +196,16 @@ export function earthAstronomyHostForMainHost(host: string): string | null {
 	return null;
 }
 
+/** Economics subdomain paired with a main host. */
+export function economicsHostForMainHost(host: string): string | null {
+	const h = bareHost(host);
+	if (h === "paulpan.net" || h === "www.paulpan.net")
+		return "economics.paulpan.net";
+	if (h === "panpaul.com" || h === "www.panpaul.com")
+		return "economics.panpaul.com";
+	return null;
+}
+
 /** Cooking subdomain paired with a main host. */
 export function cookingHostForMainHost(host: string): string | null {
 	const h = bareHost(host);
@@ -252,6 +267,8 @@ export interface MainSite {
 	earthAstronomyHref: string;
 	/** Physics origin paired with that domain. */
 	physicsHref: string;
+	/** Economics & Finance origin paired with that domain. */
+	economicsHref: string;
 	/** Sites Hub URL paired with that domain. */
 	sitesHubHref: string;
 }
@@ -282,7 +299,8 @@ export function mainSiteForHost(host: string): MainSite {
 		h === "literature.panpaul.com" ||
 		h === "art.panpaul.com" ||
 		h === "faithtech.panpaul.com" ||
-		h === "physics.panpaul.com"
+		h === "physics.panpaul.com" ||
+		h === "economics.panpaul.com"
 			? "panpaul.com"
 			: "paulpan.net";
 	return {
@@ -301,6 +319,7 @@ export function mainSiteForHost(host: string): MainSite {
 		faithtechHref: `https://faithtech.${domain}`,
 		earthAstronomyHref: `https://earth-astronomy.${domain}`,
 		physicsHref: `https://physics.${domain}`,
+		economicsHref: `https://economics.${domain}`,
 		sitesHubHref: `https://${domain}${SITES_HUB_ROUTE}`,
 	};
 }
@@ -354,6 +373,10 @@ export function isEarthAstronomyHost(host: string): boolean {
 
 export function isPhysicsHost(host: string): boolean {
 	return (PHYSICS_HOSTS as readonly string[]).includes(bareHost(host));
+}
+
+export function isEconomicsHost(host: string): boolean {
+	return (ECONOMICS_HOSTS as readonly string[]).includes(bareHost(host));
 }
 
 export function isTravelHost(host: string): boolean {
@@ -469,6 +492,18 @@ export function isGeographyServingHost(host: string): boolean {
 }
 
 /**
+ * Hosts allowed to serve economics pages/APIs: the economics
+ * subdomains, plus local dev and Workers preview aliases. Main,
+ * study, cooking, etch, and apologetics hosts get 404. Code is
+ * inert until the economics custom domains are added to the
+ * Worker at rollout.
+ */
+export function isEconomicsServingHost(host: string): boolean {
+	const h = bareHost(host);
+	return isEconomicsHost(h) || isDevServingHost(h);
+}
+
+/**
  * Hosts allowed to serve history pages/APIs: the history
  * subdomains, plus local dev and Workers preview aliases. Main,
  * study, cooking, etch, and apologetics hosts get 404. Code is
@@ -545,6 +580,7 @@ export function isAuthServingHost(host: string): boolean {
 		isFaithTechHost(h) ||
 		isEarthAstronomyHost(h) ||
 		isPhysicsHost(h) ||
+		isEconomicsHost(h) ||
 		isDevServingHost(h)
 	);
 }
@@ -570,8 +606,9 @@ export function isFaithTechServingHost(host: string): boolean {
 /** Which app a host belongs to, for host-aware copy/metadata. */
 export function surfaceForHost(
 	host: string,
-): "study" | "cooking" | "etch" | "apologetics" | "geography" | "history" | "math" | "biology" | "literature" | "art" | "faithtech" | "earth-astronomy" | "physics" | null {
+): "study" | "cooking" | "etch" | "apologetics" | "geography" | "history" | "math" | "biology" | "literature" | "art" | "faithtech" | "earth-astronomy" | "physics" | "economics" | null {
 	if (isMathHost(host)) return "math";
+	if (isEconomicsHost(host)) return "economics";
 	if (isCookingHost(host)) return "cooking";
 	if (isEtchHost(host)) return "etch";
 	if (isApologeticsHost(host)) return "apologetics";
@@ -829,4 +866,24 @@ export const BIOLOGY_PREVIEW_HOME_ROUTE = "/biology";
 /** Link base for biology pages: `/` on biology hosts, `/biology` on previews. */
 export function biologyBaseHref(host: string): string {
 	return isBiologyHost(host) ? "/" : BIOLOGY_PREVIEW_HOME_ROUTE;
+}
+
+/**
+ * Economics home route on dev/preview hosts, where `/` is the
+ * personal homepage. Real hosts never serve it as home: economics
+ * hosts have home at `/`, main/study/cooking/etch/apologetics 404
+ * it like every other economics route. Section routes live under
+ * /economics/<slug> on every serving host (static segment, so they
+ * never collide with Etch's /<topic>/<lesson> dynamic route on
+ * previews).
+ */
+export const ECONOMICS_PREVIEW_HOME_ROUTE = "/economics";
+
+/**
+ * Where economics home links point for a request host: `/` on
+ * economics hosts, the preview home route on localhost/Workers
+ * previews.
+ */
+export function economicsHomeHref(host: string): string {
+	return isEconomicsHost(host) ? "/" : ECONOMICS_PREVIEW_HOME_ROUTE;
 }

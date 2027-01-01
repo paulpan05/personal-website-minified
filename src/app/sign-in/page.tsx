@@ -12,6 +12,7 @@ import {
   apologeticsHomeHref,
   earthAstronomyHomeHref,
   biologyBaseHref,
+  economicsHomeHref,
   etchHomeHref,
   geographyHomeHref,
   historyHomeHref,
@@ -78,6 +79,8 @@ export default async function Page({
                   ? 'Sign in to save and sync your Earth & Astronomy progress. Units themselves need no account.'
                   : surface === 'physics'
                     ? 'Physics progress already saves in this browser signed out. Sign in to sync it across devices and hosts; you will be asked before this browser\'s progress is merged into your account. Units themselves need no account.'
+                  : surface === 'economics'
+                    ? 'Sign in to save and sync your economics progress. Sections and units themselves need no account.'
                     : 'Sign in to save and sync your progress. Studying itself needs no account.'}
         </p>
       }
@@ -104,6 +107,8 @@ export default async function Page({
                             ? physicsHomeHref(host)
                             : surface === 'earth-astronomy'
                               ? earthAstronomyHomeHref(host)
+                            : surface === 'economics'
+                              ? economicsHomeHref(host)
                               : '/'
       }
       backLabel={
@@ -131,6 +136,8 @@ export default async function Page({
                               ? 'Physics'
                               : surface === 'earth-astronomy'
                                 ? 'Earth & Astronomy'
+                              : surface === 'economics'
+                                ? 'Economics & Finance'
                                 : 'Study'
       }
       mergePrompt={!cooking}

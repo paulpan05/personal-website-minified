@@ -22,6 +22,7 @@ import {
   isBiologyHost,
   isArtHost,
   isEarthAstronomyHost,
+  isEconomicsHost,
   isEtchHost,
   isGeographyHost,
   isHistoryHost,
@@ -31,6 +32,7 @@ import {
   isPhysicsHost,
   isStudyHost,
 } from '@/lib/study/hosts'
+import { isEconomicsSection } from '@/lib/economics/sections'
 
 export { getDb }
 
@@ -72,6 +74,7 @@ function surfaceSectionAllowed(
   if (isFaithTechHost(host)) return section === 'faithtech'
   if (isEarthAstronomyHost(host)) return section === 'earth-astronomy'
   if (isPhysicsHost(host)) return section === 'physics'
+  if (isEconomicsHost(host)) return isEconomicsSection(section)
   if (isStudyHost(host)) {
     return (
       section !== 'big-ideas' &&
@@ -84,7 +87,8 @@ function surfaceSectionAllowed(
       section !== 'art' &&
       section !== 'faithtech' &&
       section !== 'earth-astronomy' &&
-      section !== 'physics'
+      section !== 'physics' &&
+      !isEconomicsSection(section)
     )
   }
   if (isArtHost(host)) return section === 'art'
@@ -104,7 +108,8 @@ function rubricEnabled(section: AssessmentSection): boolean {
       section === 'literature' ||
       section === 'art' ||
       section === 'physics') &&
-      sectionHasRubrics(section))
+      sectionHasRubrics(section)) ||
+    (isEconomicsSection(section) && sectionHasRubrics(section))
   )
 }
 

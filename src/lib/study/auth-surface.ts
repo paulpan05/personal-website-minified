@@ -15,6 +15,7 @@ export type AuthSurface =
   | 'faithtech'
   | 'earth-astronomy'
   | 'physics'
+  | 'economics'
 
 /**
  * Which app an auth page is serving, for host-aware copy/titles.
@@ -62,6 +63,9 @@ export async function authSurface(next?: string | null): Promise<AuthSurface> {
   if (next && (next === '/physics' || next.startsWith('/physics/'))) {
     return 'physics'
   }
+  if (next && (next === '/economics' ||next.startsWith('/economics/'))) {
+    return 'economics'
+  }
   const twoSegment = next?.match(/^\/([a-z0-9-]+)\/[a-z0-9-]+$/)
   if (
     next === '/quiz' ||
@@ -95,6 +99,7 @@ export async function authSurface(next?: string | null): Promise<AuthSurface> {
         'faithtech',
         'earth-astronomy',
         'physics',
+        'economics',
       ].includes(
         twoSegment[1],
       ))
@@ -131,6 +136,8 @@ export function authAppName(surface: AuthSurface): string {
               ? 'Earth & Astronomy'
             : surface === 'physics'
               ? 'Physics'
+            : surface === 'economics'
+              ? 'Economics & Finance'
               : 'Study Hub'
 }
 
