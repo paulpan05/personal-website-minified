@@ -8,7 +8,7 @@
   "hoursNormal": 28,
   "hoursAccelerated": 7.8,
   "description": "Place, space, and scale; cultural landscape reading; language and religion geographies with attributed counts; identity, ethnicity, and diaspora; heritage, memory, and contested landscapes; and everyday geographies of home, work, leisure, and digital place. Cases are global by construction, with African, Asian, Latin American, and Middle Eastern examples as core material.",
-  "boundaryPolicy": "Boundary policy A: United Nations cartographic presentation is the reference, with Natural Earth 1:110m Admin-0 geometry used as a de facto basemap depiction. Contested-status polygons named in this course—including Western Sahara, Kosovo, Taiwan, Palestine, Cyprus/Northern Cyprus and Somaliland—carry a dashed outline and hatching to mark disputed or incomplete recognition, not a settled status. Claim lines are dashed and labelled by claimant where a claim is the subject, including Russia's claimed annexations of Crimea, Donetsk, Luhansk, Kherson and Zaporizhzhia; the Kashmir Line of Control is shown separately as a control line, not as an international boundary or a claim line. Antarctic territorial claim sectors are not drawn. Small states too small to read as polygons are shown by labelled point markers. Display names generally follow UN usage, with join keys kept separate; 'Taiwan' is retained as a plain display label and is an exception to UN statistical naming. Competing positions are attributed in prose; boundaries and names shown imply no endorsement, acceptance, or opinion on legal status.",
+  "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill does not extend across it) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea and the four claimed oblasts take Ukraine's fill and highlight, never Russia's. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
   "acceleratedUnitIds": [
    "place-space-scale",
    "cultural-landscape-reading",
@@ -27,7 +27,7 @@
    "accelerated": true,
    "hoursNormal": 4,
    "hoursAccelerated": 2.6,
-   "entry": "Space is where things are; place is space that people have made meaningful. A street corner with coordinates is space, but the corner where a neighbourhood in Lagos, a market town in the Andes, or a fishing village in Kerala gathers, trades, and remembers is a place. Scale adds a second question: at what level — body, home, city, region, nation, globe — is a pattern being described, and who chose that level? This unit separates space, place, and scale, shows why places are open to flows rather than sealed containers, and gives you a way to test claims that quietly switch scale halfway through an argument. You will practise the distinction on a delta in Bangladesh, a border market in East Africa, and a pilgrimage town in India or Ethiopia, so the concepts are tested on places where flows, meanings, and boundaries visibly pull in different directions. This is the human-geography application of place, space and scale — how they operate in migration, housing, culture and territory — building on the foundations treatment of the same concepts rather than repeating it.",
+   "entry": "Space is where things are; place is space that people have made meaningful. A street corner with coordinates is space, but the corner where a neighbourhood in Lagos, a market town in the Andes, or a fishing village in Kerala gathers, trades, and remembers is a place. Scale adds a second question: at what level — body, home, city, region, nation, globe — is a pattern being described, and who chose that level? This unit separates space, place, and scale, shows why places are open to flows rather than sealed containers, and gives you a way to test claims that quietly switch scale halfway through an argument. You will practise the distinction on a delta in Bangladesh, a border market in East Africa, and a pilgrimage town in India or Ethiopia, so the concepts are tested on places where flows, meanings, and boundaries visibly pull in different directions. This is the human-geography application of place, space and scale — how they operate in migration, housing, culture and territory — treating locale, location and sense of place as distinct questions.",
    "study": [
     {
      "heading": "Space, place, and location are three different questions",
@@ -79,12 +79,13 @@
     },
     {
      "heading": "Place, mobility, and power: who may move, who must stay",
-     "body": "Place is also where mobility is judged. Cresswell argues that movement is given meaning: the commuter, tourist, pilgrim, and trader are read as legitimate movers, while the refugee, loiterer, or street vendor may be read as out of place, in cities from Johannesburg to Jakarta to Lima. Borders, checkpoints, gated estates, and transport fares sort movers before they arrive, and documents — passports, permits, proof of address — decide whose presence needs no explanation. Scale matters here too: a neighbourhood association, a city council, and a national border agency each claim authority over the same street at different levels, and their rules can conflict. A complete place analysis therefore asks not only what a place means, but who may enter, who may stay, who is moved on, and which scale of authority enforces each answer. Evidence is concrete: signage, fares, opening hours, policing patterns, and the accounts of movers themselves, attributed by group. Places that look open on a map may be tightly filtered in practice, and places that look bounded may be porous to money, media, and kin. Reading both the filters and the flows is the unit's core skill.",
-     "text": "Place is also where mobility is judged. Cresswell argues that movement is given meaning: the commuter, tourist, pilgrim, and trader are read as legitimate movers, while the refugee, loiterer, or street vendor may be read as out of place, in cities from Johannesburg to Jakarta to Lima. Borders, checkpoints, gated estates, and transport fares sort movers before they arrive, and documents — passports, permits, proof of address — decide whose presence needs no explanation. Scale matters here too: a neighbourhood association, a city council, and a national border agency each claim authority over the same street at different levels, and their rules can conflict. A complete place analysis therefore asks not only what a place means, but who may enter, who may stay, who is moved on, and which scale of authority enforces each answer. Evidence is concrete: signage, fares, opening hours, policing patterns, and the accounts of movers themselves, attributed by group. Places that look open on a map may be tightly filtered in practice, and places that look bounded may be porous to money, media, and kin. Reading both the filters and the flows is the unit's core skill.",
+     "body": "Place is also where mobility is judged. Cresswell argues that movement is given meaning: the commuter, tourist, pilgrim, and trader are read as legitimate movers, while the refugee, loiterer, or street vendor may be read as out of place, in cities from Johannesburg to Jakarta to Lima. Borders, checkpoints, gated estates, and transport fares sort movers before they arrive, and documents — passports, permits, proof of address — decide whose presence needs no explanation. Scale matters here too: a neighbourhood association, a city council, and a national border agency each claim authority over the same street at different levels, and their rules can conflict. A complete place analysis therefore asks not only what a place means, but who may enter, who may stay, who is moved on, and which scale of authority enforces each answer. Evidence is concrete: signage, fares, opening hours, policing patterns, and the accounts of movers themselves, attributed by group. Places that look open on a map may be tightly filtered in practice, and places that look bounded may be porous to money, media, and kin. Reading both the filters and the flows is the unit's core skill. Mitchell's cultural geography makes the same point from the side of culture: judgements about who belongs in a place are struggles over who may define its proper use and meaning.",
+     "text": "Place is also where mobility is judged. Cresswell argues that movement is given meaning: the commuter, tourist, pilgrim, and trader are read as legitimate movers, while the refugee, loiterer, or street vendor may be read as out of place, in cities from Johannesburg to Jakarta to Lima. Borders, checkpoints, gated estates, and transport fares sort movers before they arrive, and documents — passports, permits, proof of address — decide whose presence needs no explanation. Scale matters here too: a neighbourhood association, a city council, and a national border agency each claim authority over the same street at different levels, and their rules can conflict. A complete place analysis therefore asks not only what a place means, but who may enter, who may stay, who is moved on, and which scale of authority enforces each answer. Evidence is concrete: signage, fares, opening hours, policing patterns, and the accounts of movers themselves, attributed by group. Places that look open on a map may be tightly filtered in practice, and places that look bounded may be porous to money, media, and kin. Reading both the filters and the flows is the unit's core skill. Mitchell's cultural geography makes the same point from the side of culture: judgements about who belongs in a place are struggles over who may define its proper use and meaning.",
      "takeaway": "Ask who may enter, stay, and be moved on, and at what scale that is enforced.",
      "sourceRefs": [
       "cresswell-2015",
-      "marston-2000"
+      "marston-2000",
+      "mitchell-2000"
      ]
     },
     {
@@ -162,12 +163,12 @@
      "title": "Worked-case places: delta, border market, pilgrimage town (case locator; no thematic shading drawn)",
      "kind": "locator",
      "dataSource": "Natural Earth 1:110m base geometries (public domain)",
-     "license": "Natural Earth public domain; indicator values redrawn with attribution to the cited source",
+     "license": "Natural Earth public domain; case selection from the cited source; no indicator values are plotted",
      "attribution": "Base geometry: Natural Earth (public domain). Data: Cresswell, T. Place: An Introduction, 2nd ed., Wiley-Blackwell, 2015.",
      "projection": "Equal Earth (equal-area), centred on 10°E",
      "normalization": "Locator/diagram: no areal shading of counts; symbols and highlights only",
      "classBreaks": "Not applicable: no choropleth classes. Direct labels plus a colourblind-safe palette with non-colour encoding (labels/pattern) for highlighted categories; missing data labelled 'no data', never shown as zero.",
-     "claim": "The unit's cases sit in South Asia, East Africa, and Ethiopia, not only in North America and Europe. Highlighted countries are case locators; no thematic shading is drawn.",
+     "claim": "The unit's cases sit in South Asia and East Africa, including Ethiopia. Highlighted countries are case locators; no thematic shading is drawn.",
      "highlightRegions": [
       "Bangladesh",
       "India",
@@ -180,51 +181,46 @@
       "natural-earth"
      ],
      "sourceRef": "cresswell-2015",
-     "boundaryNote": "Boundary policy A: United Nations cartographic presentation is the reference, with Natural Earth 1:110m Admin-0 geometry used as a de facto basemap depiction. Contested-status polygons named in this course—including Western Sahara, Kosovo, Taiwan, Palestine, Cyprus/Northern Cyprus and Somaliland—carry a dashed outline and hatching to mark disputed or incomplete recognition, not a settled status. Claim lines are dashed and labelled by claimant where a claim is the subject, including Russia's claimed annexations of Crimea, Donetsk, Luhansk, Kherson and Zaporizhzhia; the Kashmir Line of Control is shown separately as a control line, not as an international boundary or a claim line. Antarctic territorial claim sectors are not drawn. Small states too small to read as polygons are shown by labelled point markers. Display names generally follow UN usage, with join keys kept separate; 'Taiwan' is retained as a plain display label and is an exception to UN statistical naming. Competing positions are attributed in prose; boundaries and names shown imply no endorsement, acceptance, or opinion on legal status.",
-     "altText": "Worked-case places: delta, border market, pilgrimage town. The unit's cases sit in South Asia, East Africa, and Ethiopia, not only in North America and Europe. Highlighted: Bangladesh, India, Kenya, Uganda, Ethiopia."
+     "boundaryNote": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill does not extend across it) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea and the four claimed oblasts take Ukraine's fill and highlight, never Russia's. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
+     "altText": "Worked-case places: delta, border market, pilgrimage town. The unit's cases sit in South Asia and East Africa, including Ethiopia. Highlighted: Bangladesh, India, Kenya, Uganda, Ethiopia."
     },
     {
      "id": "place-flows-diagram",
-     "title": "Place as flows diagram: locale, location and sense of place connected by movement",
+     "title": "Place as flows diagram: locale, location, sense of place and flows as labelled categories (no positions or edges drawn)",
      "kind": "diagram",
-     "dataSource": "Natural Earth base geometries (public domain)",
-     "license": "indicator values redrawn with attribution to the cited source",
-     "attribution": "Base geometry: Agnew, J. Place and Politics: The Geographical Mediation of State and Society, Allen & Unwin, 1987.",
+     "dataSource": "Category diagram after Agnew (1987) and Massey (1994), as cited",
+     "license": "Original schematic diagram; categories after the cited source, no measured values plotted",
+     "attribution": "Categories: Agnew, J. Place and Politics, Allen & Unwin, 1987 (locale, location, sense of place) and Massey, D. Space, Place and Gender, University of Minnesota Press, 1994 (flows); values are schematic categories, not measurements.",
      "projection": "Schematic diagram — no geographic projection",
-     "normalization": "Schematic category diagram; equal boxes show components and relationships, not measured magnitudes.",
+     "normalization": "Schematic category diagram; equal boxes show components and relationships, not measured magnitudes; equal schematic boxes, box size encodes no magnitude.",
      "classBreaks": "No classes; labelled categories only.",
-     "claim": "A place is shown as a locale where routines happen, a location in wider networks, and a sense of place formed through memory and attachment; flows connect all three.",
-     "highlightRegions": [
-      "Bangladesh",
-      "Kenya",
-      "Peru",
-      "Chile"
-     ],
+     "claim": "Four labelled categories from Agnew and Massey: locale, location, sense of place and flows. No positions, arrows or connecting edges are drawn, so the boxes do not show relationships between the categories.",
+     "highlightRegions": [],
      "sourceRefs": [
       "massey-1994",
       "agnew-1987"
      ],
      "sourceRef": "massey-1994",
-     "boundaryNote": "Boundary policy A: United Nations cartographic presentation is the reference, with Natural Earth 1:110m Admin-0 geometry used as a de facto basemap depiction. Contested-status polygons named in this course—including Western Sahara, Kosovo, Taiwan, Palestine, Cyprus/Northern Cyprus and Somaliland—carry a dashed outline and hatching to mark disputed or incomplete recognition, not a settled status. Claim lines are dashed and labelled by claimant where a claim is the subject, including Russia's claimed annexations of Crimea, Donetsk, Luhansk, Kherson and Zaporizhzhia; the Kashmir Line of Control is shown separately as a control line, not as an international boundary or a claim line. Antarctic territorial claim sectors are not drawn. Small states too small to read as polygons are shown by labelled point markers. Display names generally follow UN usage, with join keys kept separate; 'Taiwan' is retained as a plain display label and is an exception to UN statistical naming. Competing positions are attributed in prose; boundaries and names shown imply no endorsement, acceptance, or opinion on legal status.",
-     "altText": "Place as flows diagram: locale, location and sense of place connected by movement. Categories shown: Locale: settings of everyday routines; Location: position in wider networks; Sense of place: attachment and meaning; Flows: people, goods, money and media. Equal schematic boxes do not encode magnitude.",
+     "boundaryNote": "Not applicable: this is a diagram or chart with no map panel, so no geographic boundaries are drawn.",
+     "altText": "Four labelled boxes: locale (settings of everyday routines), location (position in wider networks), sense of place (attachment and meaning) and flows (people, goods, money and media). No arrows or connecting edges are drawn. Equal schematic boxes: box size encodes no magnitude.",
      "chartData": [
       {
        "label": "Locale: settings of everyday routines",
        "value": 1,
        "unit": "schematic category — presence only, no magnitude",
-       "sourceRef": "massey-1994"
+       "sourceRef": "agnew-1987"
       },
       {
        "label": "Location: position in wider networks",
        "value": 1,
        "unit": "schematic category — presence only, no magnitude",
-       "sourceRef": "massey-1994"
+       "sourceRef": "agnew-1987"
       },
       {
        "label": "Sense of place: attachment and meaning",
        "value": 1,
        "unit": "schematic category — presence only, no magnitude",
-       "sourceRef": "massey-1994"
+       "sourceRef": "agnew-1987"
       },
       {
        "label": "Flows: people, goods, money and media",
@@ -311,12 +307,12 @@
     {
      "question": "A coordinate pair for a plaza mainly establishes its:",
      "options": [
+      "Location within wider space",
       "Sense of place for residents",
       "Locale of social practice",
-      "Scale of organisation",
-      "Location within wider space"
+      "Scale of organisation"
      ],
-     "answerIndex": 3,
+     "answerIndex": 0,
      "explanation": "Coordinates fix position; meaning and practice require other evidence.",
      "claimRef": "space-place-and-location-are-three-different-questions",
      "sourceRefs": [
@@ -359,14 +355,14 @@
     {
      "question": "Marston's review argues that geographical scales are:",
      "options": [
-      "Identical in every country",
-      "Only a matter of map ratios",
       "Socially produced and contested",
+      "Similar in most countries",
+      "Mainly a matter of map ratios",
       "Fixed by physical geography"
      ],
-     "answerIndex": 2,
+     "answerIndex": 0,
      "explanation": "Scale levels are made and can be challenged, not natural containers.",
-     "claimRef": "common-errors-containers-authenticity-and-scale-jumps",
+     "claimRef": "scale-is-chosen-and-the-choice-does-work",
      "sourceRefs": [
       "marston-2000"
      ],
@@ -376,13 +372,13 @@
      "question": "Using a national average to describe one neighbourhood is:",
      "options": [
       "A neighbourhood-level description",
+      "A scale jump in reasoning",
       "A locale description of the district",
-      "A global-sense reading",
-      "A scale jump in reasoning"
+      "A global-sense reading"
      ],
-     "answerIndex": 3,
+     "answerIndex": 1,
      "explanation": "Evidence and conclusion sit at different levels.",
-     "claimRef": "space-place-and-location-are-three-different-questions",
+     "claimRef": "scale-is-chosen-and-the-choice-does-work",
      "sourceRefs": [
       "marston-2000"
      ],
@@ -398,23 +394,23 @@
      ],
      "answerIndex": 2,
      "explanation": "Money and people from elsewhere remake the locale and its meanings.",
-     "claimRef": "agnew-s-three-parts-locale-location-sense-of-place",
+     "claimRef": "massey-s-global-sense-of-place-places-are-open-not-sealed",
      "sourceRefs": [
       "massey-1994"
      ],
-     "mapRef": "place-case-locators"
+     "mapRef": null
     },
     {
      "question": "The authenticity error assumes a place has:",
      "options": [
       "No material setting at all",
-      "Several competing meanings over time",
-      "Several competing meanings",
-      "One true character in its past"
+      "No meanings attached by the people who live there",
+      "One true character in its past",
+      "Several competing meanings"
      ],
-     "answerIndex": 3,
+     "answerIndex": 2,
      "explanation": "It treats change and newcomers as loss against a single true character.",
-     "claimRef": "space-place-and-location-are-three-different-questions",
+     "claimRef": "common-errors-containers-authenticity-and-scale-jumps",
      "sourceRefs": [
       "cresswell-2015"
      ],
@@ -424,7 +420,7 @@
      "question": "Which pairing is correct in Agnew's scheme?",
      "options": [
       "Location means material setting",
-      "Locale means the material setting of practice",
+      "Locale means the attachment people feel",
       "Scale means sense of place",
       "Sense of place means attachment"
      ],
@@ -465,13 +461,13 @@
     {
      "id": "cresswell-2015",
      "citation": "Cresswell, T. Place: An Introduction, 2nd ed., Wiley-Blackwell, 2015.",
-     "locator": "Chapters on defining place, place and memory, place in a mobile world",
+     "locator": "Background treatment of space, place, locale, sense of place and scale; no chapter or page pinpoint is claimed for this background record, and dated figures rest on the data sources named with each figure.",
      "vintage": "2015"
     },
     {
      "id": "mitchell-2000",
      "citation": "Mitchell, D. Cultural Geography: A Critical Introduction, Blackwell, 2000.",
-     "locator": "Chapters on culture, landscape, and struggles over meaning; concepts only, cases refreshed from cited sources",
+     "locator": "Background treatment of space, place, locale, sense of place and scale; no chapter or page pinpoint is claimed for this background record, and dated figures rest on the data sources named with each figure.",
      "vintage": "2000"
     },
     {
@@ -704,7 +700,7 @@
       {
        "heading": "Reading the maps",
        "bullets": [
-        "The unit's cases sit in South Asia, East Africa, and Ethiopia, not only in North America and Europe.",
+        "The unit's cases sit in South Asia and East Africa, including Ethiopia.",
         "Locale, location, and sense of place are separable parts of one place."
        ],
        "mapRef": "place-flows-diagram",
@@ -874,7 +870,7 @@
      "title": "Agricultural landscape cases across regions (case locator; no thematic shading drawn)",
      "kind": "locator",
      "dataSource": "Natural Earth 1:110m base geometries (public domain)",
-     "license": "Natural Earth public domain; indicator values redrawn with attribution to the cited source",
+     "license": "Natural Earth public domain; case selection from the cited source; no indicator values are plotted",
      "attribution": "Base geometry: Natural Earth (public domain). Data: UNESCO World Heritage Centre, World Heritage List and cultural-landscape categories; 47th-session update WHC/25/47.COM/8C, 2025.",
      "projection": "Equal Earth (equal-area), centred on 10°E",
      "normalization": "Locator/diagram: no areal shading of counts; symbols and highlights only",
@@ -894,31 +890,27 @@
       "natural-earth"
      ],
      "sourceRef": "unesco-whl-2025",
-     "boundaryNote": "Boundary policy A: United Nations cartographic presentation is the reference, with Natural Earth 1:110m Admin-0 geometry used as a de facto basemap depiction. Contested-status polygons named in this course—including Western Sahara, Kosovo, Taiwan, Palestine, Cyprus/Northern Cyprus and Somaliland—carry a dashed outline and hatching to mark disputed or incomplete recognition, not a settled status. Claim lines are dashed and labelled by claimant where a claim is the subject, including Russia's claimed annexations of Crimea, Donetsk, Luhansk, Kherson and Zaporizhzhia; the Kashmir Line of Control is shown separately as a control line, not as an international boundary or a claim line. Antarctic territorial claim sectors are not drawn. Small states too small to read as polygons are shown by labelled point markers. Display names generally follow UN usage, with join keys kept separate; 'Taiwan' is retained as a plain display label and is an exception to UN statistical naming. Competing positions are attributed in prose; boundaries and names shown imply no endorsement, acceptance, or opinion on legal status.",
+     "boundaryNote": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill does not extend across it) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea and the four claimed oblasts take Ukraine's fill and highlight, never Russia's. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
      "altText": "Agricultural landscape cases across regions. Terraces, parklands, polders, and oases are core cases on four continents. Highlighted: Philippines, Peru, Senegal, Niger, Netherlands, Oman, Morocco."
     },
     {
      "id": "landscape-layers-diagram",
-     "title": "Cultural-landscape layers diagram: landform, work, settlement, memory and power",
+     "title": "Cultural-landscape layers diagram: landform, work, settlement, memory and power as labelled categories (no positions or edges drawn)",
      "kind": "diagram",
-     "dataSource": "Natural Earth base geometries (public domain)",
-     "license": "indicator values redrawn with attribution to the cited source",
-     "attribution": "Data: Mitchell, D. Cultural Geography: A Critical Introduction, Blackwell, 2000.",
+     "dataSource": "Original layered diagram; layer categories as labelled",
+     "license": "Original schematic diagram; categories after the cited source, no measured values plotted",
+     "attribution": "Categories after Mitchell, D. Cultural Geography: A Critical Introduction, Blackwell, 2000; values are schematic categories, not measurements.",
      "projection": "Schematic diagram — no geographic projection",
-     "normalization": "Schematic category diagram; equal boxes show components and relationships, not measured magnitudes.",
+     "normalization": "Schematic category diagram; equal boxes show components and relationships, not measured magnitudes; equal schematic boxes, box size encodes no magnitude.",
      "classBreaks": "No classes; labelled categories only.",
      "claim": "A cultural landscape is read in layers—physical setting, labour and land use, settlement form, memory and unequal power—rather than as scenery alone.",
-     "highlightRegions": [
-      "Kenya",
-      "Indonesia",
-      "Mexico"
-     ],
+     "highlightRegions": [],
      "sourceRefs": [
       "mitchell-2000"
      ],
      "sourceRef": "mitchell-2000",
-     "boundaryNote": "Boundary policy A: United Nations cartographic presentation is the reference, with Natural Earth 1:110m Admin-0 geometry used as a de facto basemap depiction. Contested-status polygons named in this course—including Western Sahara, Kosovo, Taiwan, Palestine, Cyprus/Northern Cyprus and Somaliland—carry a dashed outline and hatching to mark disputed or incomplete recognition, not a settled status. Claim lines are dashed and labelled by claimant where a claim is the subject, including Russia's claimed annexations of Crimea, Donetsk, Luhansk, Kherson and Zaporizhzhia; the Kashmir Line of Control is shown separately as a control line, not as an international boundary or a claim line. Antarctic territorial claim sectors are not drawn. Small states too small to read as polygons are shown by labelled point markers. Display names generally follow UN usage, with join keys kept separate; 'Taiwan' is retained as a plain display label and is an exception to UN statistical naming. Competing positions are attributed in prose; boundaries and names shown imply no endorsement, acceptance, or opinion on legal status.",
-     "altText": "Cultural-landscape layers diagram: landform, work, settlement, memory and power. Categories shown: Physical setting and ecology; Labour and land use; Settlement and built form; Memory and sacred meaning; Power, ownership and exclusion. Equal schematic boxes do not encode magnitude.",
+     "boundaryNote": "Not applicable: this is a diagram or chart with no map panel, so no geographic boundaries are drawn.",
+     "altText": "Cultural-landscape layers diagram: landform, work, settlement, memory and power. Categories shown: Physical setting and ecology; Labour and land use; Settlement and built form; Memory and sacred meaning; Power, ownership and exclusion. Equal schematic boxes do not encode magnitude. No positions or connecting edges are drawn. Equal schematic boxes: box size encodes no magnitude.",
      "chartData": [
       {
        "label": "Physical setting and ecology",
@@ -1052,11 +1044,11 @@
      ],
      "answerIndex": 1,
      "explanation": "Mitchell's reading asks whose labour the view crops out.",
-     "claimRef": "reading-a-landscape-in-the-field-a-repeatable-routine",
+     "claimRef": "landscape-as-work-and-as-doing-work",
      "sourceRefs": [
       "mitchell-2000"
      ],
-     "mapRef": "landscape-layers-diagram"
+     "mapRef": null
     },
     {
      "question": "Faidherbia parklands in Senegal and Niger combine:",
@@ -1072,7 +1064,7 @@
      "sourceRefs": [
       "mitchell-2000"
      ],
-     "mapRef": "landscape-cases-locator"
+     "mapRef": null
     },
     {
      "question": "A continuing cultural landscape, in UNESCO's categories, is:",
@@ -1093,14 +1085,14 @@
     {
      "question": "Courtyard houses in Morocco, Iran, and China show that:",
      "options": [
-      "Climate alone dictates house form",
-      "A single period frozen in form",
+      "Climate is the main determinant of house form",
+      "A single period is frozen in the form",
       "One form can carry different social rules",
-      "Privacy rules are the same everywhere"
+      "Privacy rules produce similar forms across regions"
      ],
      "answerIndex": 2,
      "explanation": "Similar forms need local documents before meaning is claimed.",
-     "claimRef": "common-errors-scenery-single-culture-form-equals-meaning",
+     "claimRef": "built-landscapes-courtyards-grids-and-sacred-skylines",
      "sourceRefs": [
       "mitchell-2000"
      ],
@@ -1132,11 +1124,11 @@
      ],
      "answerIndex": 0,
      "explanation": "Dikes and pumps must be maintained continuously.",
-     "claimRef": "sauer-s-cultural-landscape-and-its-limits",
+     "claimRef": "agricultural-landscapes-terraces-parklands-polders-oases",
      "sourceRefs": [
       "rubenstein-2023"
      ],
-     "mapRef": "landscape-cases-locator"
+     "mapRef": null
     },
     {
      "question": "Absence of a feature can be evidence when:",
@@ -1148,7 +1140,7 @@
      ],
      "answerIndex": 3,
      "explanation": "Erasure is legible against earlier maps and accounts.",
-     "claimRef": "sauer-s-cultural-landscape-and-its-limits",
+     "claimRef": "relict-continuing-and-erased-landscapes",
      "sourceRefs": [
       "mitchell-2000"
      ],
@@ -1182,7 +1174,7 @@
     {
      "id": "mitchell-2000",
      "citation": "Mitchell, D. Cultural Geography: A Critical Introduction, Blackwell, 2000.",
-     "locator": "Chapters on culture, landscape, and struggles over meaning; concepts only, cases refreshed from cited sources",
+     "locator": "Background treatment of cultural landscapes, landscape reading and heritage landscapes; no chapter or page pinpoint is claimed for this background record, and dated figures rest on the data sources named with each figure.",
      "vintage": "2000"
     },
     {
@@ -1593,7 +1585,7 @@
      "title": "Concentrations of linguistic diversity (case locator; no thematic shading drawn)",
      "kind": "locator",
      "dataSource": "Natural Earth 1:110m base geometries (public domain)",
-     "license": "Natural Earth public domain; indicator values redrawn with attribution to the cited source",
+     "license": "Natural Earth public domain; case selection from the cited source; no indicator values are plotted",
      "attribution": "Base geometry: Natural Earth (public domain). Data: Austin, P.K. and Sallabank, J. (eds) The Cambridge Handbook of Endangered Languages, Cambridge University Press, 2011.",
      "projection": "Equal Earth (equal-area), centred on 10°E",
      "normalization": "Locator/diagram: no areal shading of counts; symbols and highlights only",
@@ -1614,32 +1606,26 @@
       "natural-earth"
      ],
      "sourceRef": "austin-sallabank-2011",
-     "boundaryNote": "Boundary policy A: United Nations cartographic presentation is the reference, with Natural Earth 1:110m Admin-0 geometry used as a de facto basemap depiction. Contested-status polygons named in this course—including Western Sahara, Kosovo, Taiwan, Palestine, Cyprus/Northern Cyprus and Somaliland—carry a dashed outline and hatching to mark disputed or incomplete recognition, not a settled status. Claim lines are dashed and labelled by claimant where a claim is the subject, including Russia's claimed annexations of Crimea, Donetsk, Luhansk, Kherson and Zaporizhzhia; the Kashmir Line of Control is shown separately as a control line, not as an international boundary or a claim line. Antarctic territorial claim sectors are not drawn. Small states too small to read as polygons are shown by labelled point markers. Display names generally follow UN usage, with join keys kept separate; 'Taiwan' is retained as a plain display label and is an exception to UN statistical naming. Competing positions are attributed in prose; boundaries and names shown imply no endorsement, acceptance, or opinion on legal status.",
+     "boundaryNote": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill does not extend across it) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea and the four claimed oblasts take Ukraine's fill and highlight, never Russia's. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
      "altText": "Concentrations of linguistic diversity. Diversity concentrates in New Guinea, Amazonia, West/Central Africa, the Caucasus, and South/Southeast Asia; counts need a named catalogue. Highlighted: Papua New Guinea, Indonesia, Brazil, Peru, Nigeria, Cameroon, India, Georgia."
     },
     {
      "id": "language-endangerment-chart",
      "title": "Endangered languages by UNESCO grade, Atlas data (chart)",
      "kind": "diagram",
-     "dataSource": "UNESCO Atlas of the World's Languages in Danger, 3rd ed. 2010, interactive data as reported by UNESCO",
-     "license": "indicator values redrawn with attribution to the cited source",
-     "attribution": "Base geometry: interactive data as reported in UNESCO Courier 2009 no. 2.",
+     "dataSource": "UNESCO Atlas of the World's Languages in Danger, 3rd ed. 2010, listed grade counts",
+     "license": "Original diagram; values redrawn with attribution to the cited source",
+     "attribution": "Data: Moseley, C. (ed.) Atlas of the World's Languages in Danger, 3rd ed., UNESCO, 2010, grade counts as listed in the Atlas.",
      "projection": "Schematic diagram — no geographic projection",
      "normalization": "Counts of listed languages by grade; not a share of all languages, since the Atlas lists endangered languages only",
      "classBreaks": "Not applicable: no choropleth classes. Direct labels plus a colourblind-safe palette with non-colour encoding (labels/pattern) for highlighted categories; missing data labelled 'no data', never shown as zero.",
      "claim": "Four living endangerment grades in the UNESCO Atlas (2010) sum to 2,279 languages; with 200-plus extinct languages listed, the Atlas total is roughly 2,500.",
-     "highlightRegions": [
-      "India",
-      "Brazil",
-      "Indonesia",
-      "Mexico",
-      "United States"
-     ],
+     "highlightRegions": [],
      "sourceRefs": [
       "unesco-atlas-2010"
      ],
      "sourceRef": "unesco-atlas-2010",
-     "boundaryNote": "Boundary policy A: United Nations cartographic presentation is the reference, with Natural Earth 1:110m Admin-0 geometry used as a de facto basemap depiction. Contested-status polygons named in this course—including Western Sahara, Kosovo, Taiwan, Palestine, Cyprus/Northern Cyprus and Somaliland—carry a dashed outline and hatching to mark disputed or incomplete recognition, not a settled status. Claim lines are dashed and labelled by claimant where a claim is the subject, including Russia's claimed annexations of Crimea, Donetsk, Luhansk, Kherson and Zaporizhzhia; the Kashmir Line of Control is shown separately as a control line, not as an international boundary or a claim line. Antarctic territorial claim sectors are not drawn. Small states too small to read as polygons are shown by labelled point markers. Display names generally follow UN usage, with join keys kept separate; 'Taiwan' is retained as a plain display label and is an exception to UN statistical naming. Competing positions are attributed in prose; boundaries and names shown imply no endorsement, acceptance, or opinion on legal status.",
+     "boundaryNote": "Not applicable: this is a diagram or chart with no map panel, so no geographic boundaries are drawn.",
      "chartData": [
       {
        "label": "Vulnerable (unsafe)",
@@ -1666,13 +1652,13 @@
        "sourceRef": "unesco-atlas-2010"
       },
       {
-       "label": "Extinct since the 1950s (approx., for total)",
+       "label": "Extinct since the 1950s (approx. lower bound, for total)",
        "value": 200,
-       "unit": "languages, UNESCO Atlas 2010 approx.",
+       "unit": "languages, UNESCO Atlas 2010 approx. lower bound",
        "sourceRef": "unesco-atlas-2010"
       }
      ],
-     "altText": "Endangered languages by UNESCO grade, Atlas data (chart). Four living endangerment grades in the UNESCO Atlas (2010) sum to 2,279 languages; with 200-plus extinct languages listed, the Atlas total is roughly 2,500. Highlighted: India, Brazil, Indonesia, Mexico, United States. Chart values: Vulnerable (unsafe): 607 listed languages; Definitely endangered: 632 listed languages; Severely endangered: 502 listed languages; Critically endangered: 538 listed languages; Extinct since the 1950s (approx., for total): 200 languages, UNESCO Atlas 2010 approx."
+     "altText": "Endangered languages by UNESCO grade, Atlas data (chart). Four living endangerment grades in the UNESCO Atlas (2010) sum to 2,279 languages; with 200-plus extinct languages listed, the Atlas total is roughly 2,500. Chart values: Vulnerable (unsafe): 607 listed languages; Definitely endangered: 632 listed languages; Severely endangered: 502 listed languages; Critically endangered: 538 listed languages; Extinct since the 1950s (approx., for total): 200 languages, UNESCO Atlas 2010 approx."
     }
    ],
    "cards": [
@@ -1762,7 +1748,7 @@
      "sourceRefs": [
       "unesco-atlas-2010"
      ],
-     "mapRef": "language-endangerment-chart"
+     "mapRef": null
     },
     {
      "question": "Language totals differ between catalogues mainly because:",
@@ -1774,7 +1760,7 @@
      ],
      "answerIndex": 3,
      "explanation": "Counting rules and political status change the total.",
-     "claimRef": "language-policy-and-schooling-where-states-move-the-map",
+     "claimRef": "where-diversity-is-concentrated-and-why-counts-disagree",
      "sourceRefs": [
       "austin-sallabank-2011"
      ],
@@ -1785,10 +1771,10 @@
      "options": [
       "Colonial primary schooling",
       "Compulsory military service",
-      "National television broadcasts",
-      "Trade networks and ports"
+      "Trade networks and ports",
+      "National television broadcasts"
      ],
-     "answerIndex": 3,
+     "answerIndex": 2,
      "explanation": "Trade carried Swahili before colonial standardisation.",
      "claimRef": "diffusion-trade-empire-schooling-and-screens",
      "sourceRefs": [
@@ -1800,11 +1786,11 @@
      "question": "A lingua franca should be judged, geographically, by:",
      "options": [
       "Its total speaker count alone in the whole country",
+      "Who gains and loses by domain",
       "Its number of dialects listed",
-      "Its age as a written language",
-      "Who gains and loses by domain"
+      "Its age as a written language"
      ],
-     "answerIndex": 3,
+     "answerIndex": 1,
      "explanation": "Access gains and domain losses differ by sphere of use.",
      "claimRef": "lingua-francas-useful-and-never-neutral-in-effect",
      "sourceRefs": [
@@ -1816,17 +1802,17 @@
      "question": "Which region is a concentration of linguistic diversity?",
      "options": [
       "The Siberian Arctic coast",
-      "The Australian desert centre",
       "Highland New Guinea villages",
+      "The Australian desert centre",
       "The Sahara's empty interior in the far north"
      ],
-     "answerIndex": 2,
+     "answerIndex": 1,
      "explanation": "New Guinea holds a disproportionate share of languages.",
      "claimRef": "where-diversity-is-concentrated-and-why-counts-disagree",
      "sourceRefs": [
       "austin-sallabank-2011"
      ],
-     "mapRef": "language-diversity-locator"
+     "mapRef": null
     },
     {
      "question": "Māori-medium kōhanga reo preschools illustrate:",
@@ -1838,7 +1824,7 @@
      ],
      "answerIndex": 2,
      "explanation": "Immersion preschools restore child transmission deliberately.",
-     "claimRef": "endangerment-is-about-transmission-not-just-numbers",
+     "claimRef": "shift-maintenance-and-revitalisation-in-place",
      "sourceRefs": [
       "grenoble-whaley-2006"
      ],
@@ -1847,12 +1833,12 @@
     {
      "question": "Calling a variety a 'dialect' in linguistics means:",
      "options": [
-      "A variety of a language",
       "A language without speakers",
       "A purely written standard",
-      "An incorrect form of speech"
+      "An incorrect form of speech",
+      "A variety of a language"
      ],
-     "answerIndex": 0,
+     "answerIndex": 3,
      "explanation": "Dialect names a variety, not a lesser form.",
      "claimRef": "common-errors-dialect-as-lesser-maps-as-territories-counts-as-facts",
      "sourceRefs": [
@@ -1863,14 +1849,14 @@
     {
      "question": "A solid-colour language map misleads because most regions are:",
      "options": [
-      "Empty of any speakers in any settlement",
       "Multilingual across domains",
-      "Ruled by one language only",
-      "Impossible to survey at all"
+      "Sparsely settled with few speakers",
+      "Dominated by one language in public life",
+      "Hard to survey with standard instruments"
      ],
-     "answerIndex": 1,
+     "answerIndex": 0,
      "explanation": "Repertoires vary by domain, market, and household.",
-     "claimRef": "language-policy-and-schooling-where-states-move-the-map",
+     "claimRef": "common-errors-dialect-as-lesser-maps-as-territories-counts-as-facts",
      "sourceRefs": [
       "austin-sallabank-2011"
      ],
@@ -2241,8 +2227,8 @@
     },
     {
      "heading": "Religion, state, and territory: establishment, regulation, and conflict",
-     "body": "States regulate religion in space through establishment, recognition, building permits, procession routes, and school curricula, and the arrangements differ sharply: established churches in parts of Europe, state-recognised religions in Indonesia, secular constitutions with extensive regulation in France and Türkiye, and theocratic elements in Iran and Saudi Arabia, each described by its own legal texts. Regulation becomes geographic when it decides where buildings may rise, which routes processions may take, whose holidays close public offices, and which burial grounds are provided. Conflict over sacred sites must be written as dated, attributed positions, not as a generic 'dispute'. In Ayodhya, Hindu claimants (the Ram Lalla Virajman suit) held the Babri Masjid site to be Ram Janmabhoomi, Rama's birthplace, while the Sunni Central Waqf Board claimed title as a mosque and waqf property; the mosque was demolished on 6 December 1992. The Supreme Court of India, in its judgment of 9 November 2019, awarded the disputed 2.77 acres for a Ram temple through a trust, directed that 5 acres elsewhere in Ayodhya be allotted for a mosque, and held the 1949 idol placement and the 1992 demolition unlawful; the temple was consecrated in January 2024. In Jerusalem, Muslims regard the Haram al-Sharif (al-Aqsa Mosque compound) as Islam's third holiest site and Jews regard the Temple Mount as Judaism's holiest site, the site of the ancient Temples. Under the post-1967 status quo as described by the parties, the Jerusalem Islamic Waqf, linked to Jordan — whose Hashemite custodianship Jordan asserts — administers the compound and mosques, while Israel controls security and the access gates, asserts sovereignty over united Jerusalem, and permits non-Muslim visits but not non-Muslim prayer on the compound; Palestinian leadership claims East Jerusalem, including al-Haram al-Sharif, as occupied territory and a future capital; Israel's Chief Rabbinate restricts Jewish entry on ritual-purity grounds, while Temple Mount activists seek changed prayer and access arrangements. Procession routes in South Asian and Northern Irish cities need the same treatment: named claimants, dated decisions, enforcement on the ground. The same discipline applies to growth and decline: a new megachurch in Lagos, a converted chapel in Wales, or an expanding temple complex in Malaysia each records demography, money, and permission together. Religion's map is never only a map of belief; it is also a map of law, land, and state capacity. These arrangements also change: court rulings, elections, demographic shifts, and new movements alter recognition and building rights within a generation. Dating every claim about establishment, regulation, or sacred access is therefore essential, because last decade's settlement may no longer describe this decade's practice on the ground.",
-     "text": "States regulate religion in space through establishment, recognition, building permits, procession routes, and school curricula, and the arrangements differ sharply: established churches in parts of Europe, state-recognised religions in Indonesia, secular constitutions with extensive regulation in France and Türkiye, and theocratic elements in Iran and Saudi Arabia, each described by its own legal texts. Regulation becomes geographic when it decides where buildings may rise, which routes processions may take, whose holidays close public offices, and which burial grounds are provided. Conflict over sacred sites must be written as dated, attributed positions, not as a generic 'dispute'. In Ayodhya, Hindu claimants (the Ram Lalla Virajman suit) held the Babri Masjid site to be Ram Janmabhoomi, Rama's birthplace, while the Sunni Central Waqf Board claimed title as a mosque and waqf property; the mosque was demolished on 6 December 1992. The Supreme Court of India, in its judgment of 9 November 2019, awarded the disputed 2.77 acres for a Ram temple through a trust, directed that 5 acres elsewhere in Ayodhya be allotted for a mosque, and held the 1949 idol placement and the 1992 demolition unlawful; the temple was consecrated in January 2024. In Jerusalem, Muslims regard the Haram al-Sharif (al-Aqsa Mosque compound) as Islam's third holiest site and Jews regard the Temple Mount as Judaism's holiest site, the site of the ancient Temples. Under the post-1967 status quo as described by the parties, the Jerusalem Islamic Waqf, linked to Jordan — whose Hashemite custodianship Jordan asserts — administers the compound and mosques, while Israel controls security and the access gates, asserts sovereignty over united Jerusalem, and permits non-Muslim visits but not non-Muslim prayer on the compound; Palestinian leadership claims East Jerusalem, including al-Haram al-Sharif, as occupied territory and a future capital; Israel's Chief Rabbinate restricts Jewish entry on ritual-purity grounds, while Temple Mount activists seek changed prayer and access arrangements. Procession routes in South Asian and Northern Irish cities need the same treatment: named claimants, dated decisions, enforcement on the ground. The same discipline applies to growth and decline: a new megachurch in Lagos, a converted chapel in Wales, or an expanding temple complex in Malaysia each records demography, money, and permission together. Religion's map is never only a map of belief; it is also a map of law, land, and state capacity. These arrangements also change: court rulings, elections, demographic shifts, and new movements alter recognition and building rights within a generation. Dating every claim about establishment, regulation, or sacred access is therefore essential, because last decade's settlement may no longer describe this decade's practice on the ground.",
+     "body": "States regulate religion in space through establishment, recognition, building permits, procession routes, and school curricula, and the arrangements differ sharply: established churches in parts of Europe, state-recognised religions in Indonesia, secular constitutions with extensive regulation in France and Türkiye, and theocratic elements in Iran and Saudi Arabia, each described by its own legal texts. Regulation becomes geographic when it decides where buildings may rise, which routes processions may take, whose holidays close public offices, and which burial grounds are provided. Conflict over sacred sites must be written as dated, attributed positions, not as a generic 'dispute'. In Ayodhya, Hindu claimants (the Ram Lalla Virajman suit) held the Babri Masjid site to be Ram Janmabhoomi, Rama's birthplace, while the Sunni Central Waqf Board claimed title as a mosque and waqf property; the mosque was demolished on 6 December 1992.\n\nThe Supreme Court of India, in its judgment of 9 November 2019, awarded the disputed 2.77 acres for a Ram temple through a trust, directed that 5 acres elsewhere in Ayodhya be allotted for a mosque, and held the 1949 idol placement and the 1992 demolition unlawful; the temple was consecrated in January 2024. In Jerusalem, Muslims regard the Haram al-Sharif (al-Aqsa Mosque compound) as Islam's third holiest site and Jews regard the Temple Mount as Judaism's holiest site, the site of the ancient Temples. Under the post-1967 status quo as described by the parties, the Jerusalem Islamic Waqf, linked to Jordan — whose Hashemite custodianship Jordan asserts — administers the compound and mosques, while Israel controls security and the access gates, asserts sovereignty over united Jerusalem, and permits non-Muslim visits but not non-Muslim prayer on the compound; Palestinian leadership claims East Jerusalem, including al-Haram al-Sharif, as occupied territory and a future capital; Israel's Chief Rabbinate restricts Jewish entry on ritual-purity grounds, while Temple Mount activists seek changed prayer and access arrangements.\n\nProcession routes in South Asian and Northern Irish cities need the same treatment: named claimants, dated decisions, enforcement on the ground. The same discipline applies to growth and decline: a new megachurch in Lagos, a converted chapel in Wales, or an expanding temple complex in Malaysia each records demography, money, and permission together. Religion's map is never only a map of belief; it is also a map of law, land, and state capacity. These arrangements also change: court rulings, elections, demographic shifts, and new movements alter recognition and building rights within a generation. Dating every claim about establishment, regulation, or sacred access is therefore essential, because last decade's settlement may no longer describe this decade's practice on the ground.",
+     "text": "States regulate religion in space through establishment, recognition, building permits, procession routes, and school curricula, and the arrangements differ sharply: established churches in parts of Europe, state-recognised religions in Indonesia, secular constitutions with extensive regulation in France and Türkiye, and theocratic elements in Iran and Saudi Arabia, each described by its own legal texts. Regulation becomes geographic when it decides where buildings may rise, which routes processions may take, whose holidays close public offices, and which burial grounds are provided. Conflict over sacred sites must be written as dated, attributed positions, not as a generic 'dispute'. In Ayodhya, Hindu claimants (the Ram Lalla Virajman suit) held the Babri Masjid site to be Ram Janmabhoomi, Rama's birthplace, while the Sunni Central Waqf Board claimed title as a mosque and waqf property; the mosque was demolished on 6 December 1992.\n\nThe Supreme Court of India, in its judgment of 9 November 2019, awarded the disputed 2.77 acres for a Ram temple through a trust, directed that 5 acres elsewhere in Ayodhya be allotted for a mosque, and held the 1949 idol placement and the 1992 demolition unlawful; the temple was consecrated in January 2024. In Jerusalem, Muslims regard the Haram al-Sharif (al-Aqsa Mosque compound) as Islam's third holiest site and Jews regard the Temple Mount as Judaism's holiest site, the site of the ancient Temples. Under the post-1967 status quo as described by the parties, the Jerusalem Islamic Waqf, linked to Jordan — whose Hashemite custodianship Jordan asserts — administers the compound and mosques, while Israel controls security and the access gates, asserts sovereignty over united Jerusalem, and permits non-Muslim visits but not non-Muslim prayer on the compound; Palestinian leadership claims East Jerusalem, including al-Haram al-Sharif, as occupied territory and a future capital; Israel's Chief Rabbinate restricts Jewish entry on ritual-purity grounds, while Temple Mount activists seek changed prayer and access arrangements.\n\nProcession routes in South Asian and Northern Irish cities need the same treatment: named claimants, dated decisions, enforcement on the ground. The same discipline applies to growth and decline: a new megachurch in Lagos, a converted chapel in Wales, or an expanding temple complex in Malaysia each records demography, money, and permission together. Religion's map is never only a map of belief; it is also a map of law, land, and state capacity. These arrangements also change: court rulings, elections, demographic shifts, and new movements alter recognition and building rights within a generation. Dating every claim about establishment, regulation, or sacred access is therefore essential, because last decade's settlement may no longer describe this decade's practice on the ground.",
      "takeaway": "Religion's map is also a map of law, land, and state capacity.",
      "sourceRefs": [
       "kong-2001",
@@ -2326,24 +2312,18 @@
      "title": "World religious composition, 2020 estimates (chart)",
      "kind": "diagram",
      "dataSource": "Pew Research Center, How the Global Religious Landscape Changed From 2010 to 2020, 2025 (2020 estimates)",
-     "license": "indicator values redrawn with attribution to the cited source",
+     "license": "Original diagram; values redrawn with attribution to the cited source",
      "attribution": "Data: Pew Research Center, How the Global Religious Landscape Changed From 2010 to 2020, 9 June 2025.",
      "projection": "Schematic diagram — no geographic projection",
      "normalization": "Shares of world population by self-identified affiliation; proportions, not counts, and not winner-take-all territory",
      "classBreaks": "Not applicable: no choropleth classes. Direct labels plus a colourblind-safe palette with non-colour encoding (labels/pattern) for highlighted categories; missing data labelled 'no data', never shown as zero.",
-     "claim": "Christians and Muslims are the two largest groups in Pew's 2020 estimates; unaffiliated is a survey category.",
-     "highlightRegions": [
-      "Indonesia",
-      "India",
-      "Nigeria",
-      "Brazil",
-      "China"
-     ],
+     "claim": "Christians and Muslims are the two largest groups in Pew's 2020 estimates; unaffiliated is a survey category; listed groups do not sum to 100 percent because smaller groups are not charted.",
+     "highlightRegions": [],
      "sourceRefs": [
       "pew-2025"
      ],
      "sourceRef": "pew-2025",
-     "boundaryNote": "Boundary policy A: United Nations cartographic presentation is the reference, with Natural Earth 1:110m Admin-0 geometry used as a de facto basemap depiction. Contested-status polygons named in this course—including Western Sahara, Kosovo, Taiwan, Palestine, Cyprus/Northern Cyprus and Somaliland—carry a dashed outline and hatching to mark disputed or incomplete recognition, not a settled status. Claim lines are dashed and labelled by claimant where a claim is the subject, including Russia's claimed annexations of Crimea, Donetsk, Luhansk, Kherson and Zaporizhzhia; the Kashmir Line of Control is shown separately as a control line, not as an international boundary or a claim line. Antarctic territorial claim sectors are not drawn. Small states too small to read as polygons are shown by labelled point markers. Display names generally follow UN usage, with join keys kept separate; 'Taiwan' is retained as a plain display label and is an exception to UN statistical naming. Competing positions are attributed in prose; boundaries and names shown imply no endorsement, acceptance, or opinion on legal status.",
+     "boundaryNote": "Not applicable: this is a diagram or chart with no map panel, so no geographic boundaries are drawn.",
      "chartData": [
       {
        "label": "Christians",
@@ -2376,14 +2356,14 @@
        "sourceRef": "pew-2025"
       }
      ],
-     "altText": "World religious composition, 2020 estimates (chart). Christians and Muslims are the two largest groups in Pew's 2020 estimates; unaffiliated is a survey category. Highlighted: Indonesia, India, Nigeria, Brazil, China. Chart values: Christians: 28.8 percent of world population, 2020; Muslims: 25.6 percent of world population, 2020; Religiously unaffiliated: 24.2 percent of world population, 2020; Hindus: 14.9 percent of world population, 2020; Buddhists: 4.1 percent of world population, 2020."
+     "altText": "World religious composition, 2020 estimates (chart). Christians and Muslims are the two largest groups in Pew's 2020 estimates; unaffiliated is a survey category; listed groups do not sum to 100 percent because smaller groups are not charted. Chart values: Christians: 28.8 percent of world population, 2020; Muslims: 25.6 percent of world population, 2020; Religiously unaffiliated: 24.2 percent of world population, 2020; Hindus: 14.9 percent of world population, 2020; Buddhists: 4.1 percent of world population, 2020."
     },
     {
      "id": "pilgrimage-locators",
      "title": "Pilgrimage destinations across traditions (case locator; no thematic shading drawn)",
      "kind": "locator",
      "dataSource": "Natural Earth 1:110m base geometries (public domain)",
-     "license": "Natural Earth public domain; indicator values redrawn with attribution to the cited source",
+     "license": "Natural Earth public domain; case selection from the cited source; no indicator values are plotted",
      "attribution": "Base geometry: Natural Earth (public domain). Data: Kong, L. 'Mapping new geographies of religion: politics and poetics in modernity', Progress in Human Geography 25(2), 2001, pp. 211–233.",
      "projection": "Equal Earth (equal-area), centred on 10°E",
      "normalization": "Locator/diagram: no areal shading of counts; symbols and highlights only",
@@ -2401,7 +2381,7 @@
       "natural-earth"
      ],
      "sourceRef": "kong-2001",
-     "boundaryNote": "Boundary policy A: United Nations cartographic presentation is the reference, with Natural Earth 1:110m Admin-0 geometry used as a de facto basemap depiction. Contested-status polygons named in this course—including Western Sahara, Kosovo, Taiwan, Palestine, Cyprus/Northern Cyprus and Somaliland—carry a dashed outline and hatching to mark disputed or incomplete recognition, not a settled status. Claim lines are dashed and labelled by claimant where a claim is the subject, including Russia's claimed annexations of Crimea, Donetsk, Luhansk, Kherson and Zaporizhzhia; the Kashmir Line of Control is shown separately as a control line, not as an international boundary or a claim line. Antarctic territorial claim sectors are not drawn. Small states too small to read as polygons are shown by labelled point markers. Display names generally follow UN usage, with join keys kept separate; 'Taiwan' is retained as a plain display label and is an exception to UN statistical naming. Competing positions are attributed in prose; boundaries and names shown imply no endorsement, acceptance, or opinion on legal status.",
+     "boundaryNote": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill does not extend across it) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea and the four claimed oblasts take Ukraine's fill and highlight, never Russia's. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
      "altText": "Pilgrimage destinations across traditions. Pilgrimage converges on Mecca, Varanasi, Jerusalem, Santiago, Karbala, Bodh Gaya, and Amritsar, remaking host places seasonally. Highlighted: Saudi Arabia, India, Iraq, Spain, Nepal."
     }
    ],
@@ -2513,10 +2493,10 @@
     {
      "question": "Kong's review directs attention to sacred spaces that are:",
      "options": [
-      "Only sites on heritage lists",
+      "Sites inscribed on international heritage lists",
       "Homes, streets, and procession routes",
-      "Only officially consecrated buildings",
-      "Only ancient pilgrimage cities"
+      "Officially consecrated religious buildings and precincts",
+      "Ancient pilgrimage cities with historic shrines"
      ],
      "answerIndex": 1,
      "explanation": "Unofficial sacred space is a central theme of the review.",
@@ -2540,7 +2520,7 @@
      "sourceRefs": [
       "kong-2001"
      ],
-     "mapRef": "pilgrimage-locators"
+     "mapRef": null
     },
     {
      "question": "Hindu communities in Fiji and the Caribbean mainly map:",
@@ -2552,7 +2532,7 @@
      ],
      "answerIndex": 0,
      "explanation": "Diaspora distributions record migration history.",
-     "claimRef": "distribution-attributed-estimates-not-headcounts-of-belief",
+     "claimRef": "how-religions-spread-mission-trade-migration-and-state-power",
      "sourceRefs": [
       "rubenstein-2023"
      ],
@@ -2568,7 +2548,7 @@
      ],
      "answerIndex": 1,
      "explanation": "Winner-take-all colours hide mixture at every scale.",
-     "claimRef": "distribution-attributed-estimates-not-headcounts-of-belief",
+     "claimRef": "common-errors-labels-as-belief-blocs-as-uniform-maps-as-territories",
      "sourceRefs": [
       "pew-2025"
      ],
@@ -2641,7 +2621,7 @@
     {
      "id": "mitchell-2000",
      "citation": "Mitchell, D. Cultural Geography: A Critical Introduction, Blackwell, 2000.",
-     "locator": "Chapters on culture, landscape, and struggles over meaning; concepts only, cases refreshed from cited sources",
+     "locator": "Background treatment of religious distribution, landscapes, pilgrimage and state regulation; no chapter or page pinpoint is claimed for this background record, and dated figures rest on the data sources named with each figure.",
      "vintage": "2000"
     },
     {
@@ -2888,7 +2868,7 @@
       {
        "heading": "Reading the maps",
        "bullets": [
-        "Christians and Muslims are the two largest groups in Pew's 2020 estimates; unaffiliated is a survey category.",
+        "Christians and Muslims are the two largest groups in Pew's 2020 estimates; unaffiliated is a survey category; listed groups do not sum to 100 percent because smaller groups are not charted.",
         "Pilgrimage converges on Mecca, Varanasi, Jerusalem, Santiago, Karbala, Bodh Gaya, and Amritsar, remaking host places seasonally."
        ],
        "mapRef": "pilgrimage-locators",
@@ -3056,25 +3036,18 @@
      "title": "Largest remittance recipients, 2024 estimates (bar chart, not a flow map)",
      "kind": "diagram",
      "dataSource": "World Bank/KNOMAD Migration and Development Brief 41 (December 2024), Table 1 recipient estimates for 2024, recorded flows",
-     "license": "Natural Earth public domain; indicator values redrawn with attribution to the cited source",
-     "attribution": "Data: World Bank/KNOMAD, Migration and Development Brief 41, December 2024. Base geometry: Natural Earth (public domain).",
-     "projection": "Equal Earth (equal-area), centred on 10°E",
+     "license": "Data values redrawn with attribution to World Bank/KNOMAD Migration and Development Brief 41 (December 2024); original chart of the cited values.",
+     "attribution": "Data: World Bank/KNOMAD, Migration and Development Brief 41, December 2024.",
+     "projection": "Schematic bar chart — no geographic projection; recipient countries are labelled in the chart",
      "normalization": "Recorded flows in current US dollars; informal channels excluded, so totals are lower bounds",
      "classBreaks": "Not applicable: no choropleth classes. Direct labels plus a colourblind-safe palette with non-colour encoding (labels/pattern) for highlighted categories; missing data labelled 'no data', never shown as zero.",
      "claim": "Recorded remittances concentrate in a few large recipient countries; this chart shows recipient totals only and does not identify sending origins.",
-     "highlightRegions": [
-      "India",
-      "Mexico",
-      "China",
-      "Philippines",
-      "Pakistan"
-     ],
+     "highlightRegions": [],
      "sourceRefs": [
-      "world-bank-2024",
-      "natural-earth"
+      "world-bank-2024"
      ],
      "sourceRef": "world-bank-2024",
-     "boundaryNote": "Boundary policy A: United Nations cartographic presentation is the reference, with Natural Earth 1:110m Admin-0 geometry used as a de facto basemap depiction. Contested-status polygons named in this course—including Western Sahara, Kosovo, Taiwan, Palestine, Cyprus/Northern Cyprus and Somaliland—carry a dashed outline and hatching to mark disputed or incomplete recognition, not a settled status. Claim lines are dashed and labelled by claimant where a claim is the subject, including Russia's claimed annexations of Crimea, Donetsk, Luhansk, Kherson and Zaporizhzhia; the Kashmir Line of Control is shown separately as a control line, not as an international boundary or a claim line. Antarctic territorial claim sectors are not drawn. Small states too small to read as polygons are shown by labelled point markers. Display names generally follow UN usage, with join keys kept separate; 'Taiwan' is retained as a plain display label and is an exception to UN statistical naming. Competing positions are attributed in prose; boundaries and names shown imply no endorsement, acceptance, or opinion on legal status.",
+     "boundaryNote": "Not applicable: this is a diagram or chart with no map panel, so no geographic boundaries are drawn.",
      "chartData": [
       {
        "label": "India",
@@ -3114,7 +3087,7 @@
      "title": "Transnational corridors named in the unit (case locator; no thematic shading drawn)",
      "kind": "locator",
      "dataSource": "Natural Earth 1:110m base geometries (public domain)",
-     "license": "Natural Earth public domain; indicator values redrawn with attribution to the cited source",
+     "license": "Natural Earth public domain; case selection from the cited source; no indicator values are plotted",
      "attribution": "Base geometry: Natural Earth (public domain). Data: UN DESA Population Division, International Migrant Stock 2024. UN DESA population/urbanisation data: CC BY 3.0 IGO, with citation of edition and vintage.",
      "projection": "Equal Earth (equal-area), centred on 10°E",
      "normalization": "Locator only: highlighted countries locate the named corridors (Punjab-Toronto, Kerala-Gulf, Mexico-United States, Philippines-Gulf); no corridor lines, widths or bilateral volumes are plotted",
@@ -3126,7 +3099,7 @@
       "Saudi Arabia",
       "United Arab Emirates",
       "Mexico",
-      "United States of America",
+      "United States",
       "Philippines"
      ],
      "sourceRefs": [
@@ -3134,8 +3107,8 @@
       "natural-earth"
      ],
      "sourceRef": "un-desa-ims-2024",
-     "boundaryNote": "Boundary policy A: United Nations cartographic presentation is the reference, with Natural Earth 1:110m Admin-0 geometry used as a de facto basemap depiction. Contested-status polygons named in this course—including Western Sahara, Kosovo, Taiwan, Palestine, Cyprus/Northern Cyprus and Somaliland—carry a dashed outline and hatching to mark disputed or incomplete recognition, not a settled status. Claim lines are dashed and labelled by claimant where a claim is the subject, including Russia's claimed annexations of Crimea, Donetsk, Luhansk, Kherson and Zaporizhzhia; the Kashmir Line of Control is shown separately as a control line, not as an international boundary or a claim line. Antarctic territorial claim sectors are not drawn. Small states too small to read as polygons are shown by labelled point markers. Display names generally follow UN usage, with join keys kept separate; 'Taiwan' is retained as a plain display label and is an exception to UN statistical naming. Competing positions are attributed in prose; boundaries and names shown imply no endorsement, acceptance, or opinion on legal status.",
-     "altText": "Transnational corridors named in the unit. Punjab–Toronto, Kerala–Gulf, Mexico–United States, and Philippines–Gulf corridors bind specific places. Highlighted: India, Canada, Saudi Arabia, United Arab Emirates, Mexico, United States of America, Philippines."
+     "boundaryNote": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill does not extend across it) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea and the four claimed oblasts take Ukraine's fill and highlight, never Russia's. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
+     "altText": "Transnational corridors named in the unit. Punjab–Toronto, Kerala–Gulf, Mexico–United States, and Philippines–Gulf corridors bind specific places. Highlighted: India, Canada, Saudi Arabia, United Arab Emirates, Mexico, United States, Philippines."
     }
    ],
    "cards": [
@@ -3215,11 +3188,11 @@
      "question": "On Brubaker's test, a diaspora requires dispersion plus:",
      "options": [
       "Return within one generation",
+      "Homeland orientation and boundary maintenance",
       "Citizenship in the homeland state itself",
-      "A single shared religion only",
-      "Homeland orientation and boundary maintenance"
+      "A single shared religion only"
      ],
-     "answerIndex": 3,
+     "answerIndex": 1,
      "explanation": "The three elements together discipline the term.",
      "claimRef": "what-counts-as-a-diaspora-dispersion-orientation-boundaries",
      "sourceRefs": [
@@ -3228,62 +3201,63 @@
      "mapRef": null
     },
     {
-     "question": "UN DESA estimates international migrants in 2024 at about:",
+     "question": "About 304 million international migrants in 2024 is best read as:",
      "options": [
-      "104 million people worldwide",
-      "304 million people worldwide",
-      "204 million people worldwide",
-      "404 million people worldwide"
+      "Most of the world population now lives outside its country of birth",
+      "A majority of people in low-income countries live abroad as migrants",
+      "About 3.7 percent of world population were international migrants at that date",
+      "Roughly one in three people worldwide lives outside their birth country"
      ],
-     "answerIndex": 1,
-     "explanation": "About 304 million, 3.7 percent of world population.",
-     "claimRef": "what-counts-as-a-diaspora-dispersion-orientation-boundaries",
+     "answerIndex": 2,
+     "explanation": "About 304 million people, 3.7 percent of world population, were counted in the international migrant stock in mid-2024. A stock at a date does not measure how many people have ever migrated; return migrants are not in it.",
+     "claimRef": "transnational-communities-money-visits-and-dual-belonging",
      "sourceRefs": [
       "un-desa-ims-2024"
      ],
      "mapRef": null
     },
     {
-     "question": "Recorded remittances to low- and middle-income countries in 2024 were about:",
+     "question": "Recorded remittances of about 685 billion US dollars to low- and middle-income countries in 2024 show that:",
      "options": [
-      "485 billion US dollars",
-      "685 billion US dollars",
-      "285 billion US dollars",
-      "85 billion US dollars"
+      "Informal transfer channels are already included in the recorded total",
+      "Remittances have fallen below foreign aid to developing countries",
+      "Most remittances are sent to high-income countries in Europe and North America",
+      "Recorded flows are large, and the true total is higher because informal channels are excluded"
      ],
-     "answerIndex": 1,
+     "answerIndex": 3,
      "explanation": "World Bank recorded-flow estimate; informal channels excluded.",
-     "claimRef": "what-counts-as-a-diaspora-dispersion-orientation-boundaries",
+     "claimRef": "transnational-communities-money-visits-and-dual-belonging",
+     "mapRef": null,
      "sourceRefs": [
       "world-bank-2024"
-     ],
-     "mapRef": "diaspora-remittance-chart"
+     ]
     },
     {
      "question": "A hometown association typically funds projects in:",
      "options": [
-      "The migrants' host city only",
-      "Only the national capital of the host country",
-      "Any country needing aid",
-      "A specific village of origin"
+      "A specific village of origin",
+      "The migrants' host-city neighbourhood",
+      "The national capital of the host country",
+      "Any country needing aid"
      ],
-     "answerIndex": 3,
-     "explanation": "Associations bind a specific origin place to migrants abroad.",
-     "claimRef": "ethnicity-is-made-in-place-not-carried-as-a-trait",
+     "answerIndex": 0,
+     "explanation": "Associations bind a specific origin place to migrants abroad, funding projects there; the cited background texts describe transnational communities generally, not a measured share of association spending.",
+     "claimRef": "transnational-communities-money-visits-and-dual-belonging",
      "sourceRefs": [
-      "brubaker-2005"
+      "cresswell-2015",
+      "mitchell-2000"
      ],
      "mapRef": null
     },
     {
      "question": "Ethnic identity, geographically, is best mapped through:",
      "options": [
-      "Surnames in telephone books",
-      "Blood-group distributions only",
       "Institutions that sustain belonging",
-      "Ancestry percentages alone"
+      "Surnames in telephone books",
+      "Blood-group distributions in samples",
+      "Ancestry percentages from genetic tests"
      ],
-     "answerIndex": 2,
+     "answerIndex": 0,
      "explanation": "Worship, shops, associations, and festivals sustain identity in place.",
      "claimRef": "ethnicity-is-made-in-place-not-carried-as-a-trait",
      "sourceRefs": [
@@ -3302,38 +3276,38 @@
      "answerIndex": 3,
      "explanation": "Returnees can face status and language clashes.",
      "claimRef": "return-migration-going-back-to-a-changed-place",
+     "mapRef": null,
      "sourceRefs": [
       "brubaker-2005"
-     ],
-     "mapRef": "diaspora-corridors-locator"
+     ]
     },
     {
      "question": "Census ethnic counts are comparable only when:",
      "options": [
       "Ancestry is measured genetically",
       "One country asks the questions",
-      "Minorities are excluded first",
-      "Categories and dates are stated"
+      "Categories and dates are stated",
+      "Minorities are excluded first"
      ],
-     "answerIndex": 3,
+     "answerIndex": 2,
      "explanation": "State category lists change between census rounds.",
-     "claimRef": "what-counts-as-a-diaspora-dispersion-orientation-boundaries",
+     "claimRef": "ethnicity-is-made-in-place-not-carried-as-a-trait",
      "sourceRefs": [
       "mitchell-2000"
      ],
      "mapRef": null
     },
     {
-     "question": "The largest 2024 remittance recipient in World Bank estimates was:",
+     "question": "India received about US$129 billion in recorded remittances in 2024, ahead of Mexico and China in World Bank estimates. That ranking establishes:",
      "options": [
-      "Philippines, at 40 billion dollars",
-      "China, at 50 billion dollars",
-      "India, at 129 billion dollars",
-      "Mexico, at 68 billion dollars"
+      "That remittances were largest per person in India",
+      "That recorded receipts were largest for India that year",
+      "That informal transfers to India were fully counted",
+      "That migration from India was largest in the world"
      ],
-     "answerIndex": 2,
-     "explanation": "India led recorded receipts in 2024 estimates.",
-     "claimRef": "what-counts-as-a-diaspora-dispersion-orientation-boundaries",
+     "answerIndex": 1,
+     "explanation": "A total-receipts ranking for recorded flows in one year; it says nothing about per-person amounts, informal channels, or migrant-stock size.",
+     "claimRef": "transnational-communities-money-visits-and-dual-belonging",
      "sourceRefs": [
       "world-bank-2024"
      ],
@@ -3374,13 +3348,13 @@
     {
      "id": "cresswell-2015",
      "citation": "Cresswell, T. Place: An Introduction, 2nd ed., Wiley-Blackwell, 2015.",
-     "locator": "Chapters on defining place, place and memory, place in a mobile world",
+     "locator": "Background treatment of identity, ethnicity, diaspora and transnational communities; no chapter or page pinpoint is claimed for this background record, and dated figures rest on the data sources named with each figure.",
      "vintage": "2015"
     },
     {
      "id": "mitchell-2000",
      "citation": "Mitchell, D. Cultural Geography: A Critical Introduction, Blackwell, 2000.",
-     "locator": "Chapters on culture, landscape, and struggles over meaning; concepts only, cases refreshed from cited sources",
+     "locator": "Background treatment of identity, ethnicity, diaspora and transnational communities; no chapter or page pinpoint is claimed for this background record, and dated figures rest on the data sources named with each figure.",
      "vintage": "2000"
     },
     {
@@ -3661,18 +3635,19 @@
     },
     {
      "heading": "The World Heritage List: inscription is a political geography",
-     "body": "UNESCO inscription requires nomination by a state party, expert evaluation, and committee decision. After the 47th session in 2025 the List held 1,273 properties: 581 in Europe and North America, 305 in Asia-Pacific, 153 in Latin America and the Caribbean, 112 in Africa, and 97 in the Arab States, by UNESCO's regional breakdown. Researchers attribute the imbalance partly to nomination capacity, documentation traditions, and the List's early criteria favouring monumental architecture, alongside genuine differences in surviving fabric. Inscription brings tourism, funding, and planning controls, and can raise land values around sites from Stone Town to Cusco, benefiting some residents and displacing others. The map of listed heritage is therefore also a map of state capacity and tourism markets, not only of significance.",
-     "text": "UNESCO inscription requires nomination by a state party, expert evaluation, and committee decision. After the 47th session in 2025 the List held 1,273 properties: 581 in Europe and North America, 305 in Asia-Pacific, 153 in Latin America and the Caribbean, 112 in Africa, and 97 in the Arab States, by UNESCO's regional breakdown. Researchers attribute the imbalance partly to nomination capacity, documentation traditions, and the List's early criteria favouring monumental architecture, alongside genuine differences in surviving fabric. Inscription brings tourism, funding, and planning controls, and can raise land values around sites from Stone Town to Cusco, benefiting some residents and displacing others. The map of listed heritage is therefore also a map of state capacity and tourism markets, not only of significance.",
+     "body": "UNESCO inscription requires nomination by a state party, expert evaluation, and committee decision. After the 47th session in July 2025 the List held 1,248 properties: 581 in Europe and North America, 305 in Asia-Pacific, 153 in Latin America and the Caribbean, 112 in Africa, and 97 in the Arab States, by UNESCO's regional breakdown; after the 48th session in Busan in July 2026 it held 1,273 properties (991 cultural, 240 natural and 42 mixed). Researchers attribute the imbalance partly to nomination capacity, documentation traditions, and the List's early criteria favouring monumental architecture, alongside genuine differences in surviving fabric. Inscription brings tourism, funding, and planning controls, and can raise land values around sites from Stone Town to Cusco, benefiting some residents and displacing others. The map of listed heritage is therefore also a map of state capacity and tourism markets, not only of significance.",
+     "text": "UNESCO inscription requires nomination by a state party, expert evaluation, and committee decision. After the 47th session in July 2025 the List held 1,248 properties: 581 in Europe and North America, 305 in Asia-Pacific, 153 in Latin America and the Caribbean, 112 in Africa, and 97 in the Arab States, by UNESCO's regional breakdown; after the 48th session in Busan in July 2026 it held 1,273 properties (991 cultural, 240 natural and 42 mixed). Researchers attribute the imbalance partly to nomination capacity, documentation traditions, and the List's early criteria favouring monumental architecture, alongside genuine differences in surviving fabric. Inscription brings tourism, funding, and planning controls, and can raise land values around sites from Stone Town to Cusco, benefiting some residents and displacing others. The map of listed heritage is therefore also a map of state capacity and tourism markets, not only of significance.",
      "takeaway": "The heritage map records nomination capacity and markets as well as significance.",
      "sourceRefs": [
       "unesco-whl-2025",
-      "harvey-2001"
+      "harvey-2001",
+      "unesco-whl-2026"
      ]
     },
     {
      "heading": "Monuments and renaming: public memory in dispute",
-     "body": "Monuments and place names are arguments in durable form. Colonial statues in African and South Asian cities, Confederate monuments in the United States, and Soviet-era names across Eastern Europe and Central Asia have each been defended, removed, relocated to museums, or reinterpreted with new plaques, by different authorities at different moments. Renaming cities and streets — in post-apartheid South Africa, post-Soviet states, and India — similarly asserts whose history public space will carry. Geographers document the sequence with attribution: who erected, who protested, which body decided, what replaced it, and how residents actually use old and new names. Removal, retention, and reinterpretation are each decisions with evidence and opponents; the unit assesses how each is argued, not which side a reader should take.",
-     "text": "Monuments and place names are arguments in durable form. Colonial statues in African and South Asian cities, Confederate monuments in the United States, and Soviet-era names across Eastern Europe and Central Asia have each been defended, removed, relocated to museums, or reinterpreted with new plaques, by different authorities at different moments. Renaming cities and streets — in post-apartheid South Africa, post-Soviet states, and India — similarly asserts whose history public space will carry. Geographers document the sequence with attribution: who erected, who protested, which body decided, what replaced it, and how residents actually use old and new names. Removal, retention, and reinterpretation are each decisions with evidence and opponents; the unit assesses how each is argued, not which side a reader should take.",
+     "body": "Monuments and place names are arguments in durable form. Colonial statues in African and South Asian cities, Confederate monuments in the United States, and Soviet-era names across Eastern Europe and Central Asia have each been defended, removed, relocated to museums, or reinterpreted with new plaques, by different authorities at different moments. Renaming cities and streets — in post-apartheid South Africa, post-Soviet states, and India — similarly asserts whose history public space will carry. Geographers document the sequence with attribution: who erected, who protested, which body decided, what replaced it, and how residents actually use old and new names. Removal, retention, and reinterpretation are each decisions with evidence and opponents; each position needs its evidence and holders named, rather than a verdict supplied in advance.",
+     "text": "Monuments and place names are arguments in durable form. Colonial statues in African and South Asian cities, Confederate monuments in the United States, and Soviet-era names across Eastern Europe and Central Asia have each been defended, removed, relocated to museums, or reinterpreted with new plaques, by different authorities at different moments. Renaming cities and streets — in post-apartheid South Africa, post-Soviet states, and India — similarly asserts whose history public space will carry. Geographers document the sequence with attribution: who erected, who protested, which body decided, what replaced it, and how residents actually use old and new names. Removal, retention, and reinterpretation are each decisions with evidence and opponents; each position needs its evidence and holders named, rather than a verdict supplied in advance.",
      "takeaway": "Document who erected, protested, decided, and replaced — with attribution.",
      "sourceRefs": [
       "harvey-2001",
@@ -3701,7 +3676,7 @@
     },
     {
      "heading": "Heritage economies: who gains, who pays, who is displaced",
-     "body": "Designation moves money. World Heritage inscription, museum building, and memorial tourism can bring visitors, jobs, and conservation funding to places from Cusco and Stone Town to Siem Reap and Lalibela; whether designation raises rents or converts housing to visitor accommodation is an empirical question that varies by tenure system, tourism pressure and planning controls, and a list of inscribed sites cannot by itself establish displacement or rent effects in any particular town. Researchers therefore compare outcomes by tenure in specific places: where values rise, owners may gain while tenants and informal occupants face displacement, so claims need property- or city-specific evidence on rents, tenure and who left, not inference from inscription alone. Ticket and tour revenue distribution matters equally: whether fees fund site conservation and local employment, or leak to distant operators, is an empirical question with different answers at Robben Island, Angkor, and Machu Picchu. Heritage economies also employ memory workers — guides, performers, craftspeople — whose versions of the past are shaped by what visitors will pay to hear. A complete heritage analysis therefore follows the money and the housing as carefully as the meanings, and attributes claims about benefit to the groups receiving or losing it. Digital memory adds a further layer: online archives, virtual tours, and social media campaigns can mark pasts that physical plaques ignore, and can also detach images of sites from descendant control. Who holds the digital record, and who may reuse it, is now part of heritage governance alongside ownership of the fabric itself. That governance question applies in every region covered here.",
+     "body": "Designation moves money. World Heritage inscription, museum building, and memorial tourism can bring visitors, jobs, and conservation funding to places from Cusco and Stone Town to Siem Reap and Lalibela; whether designation raises rents or converts housing to visitor accommodation is an empirical question that varies by tenure system, tourism pressure and planning controls, and a list of inscribed sites cannot by itself establish displacement or rent effects in any particular town. Researchers therefore compare outcomes by tenure in specific places: where values rise, owners may gain while tenants and informal occupants face displacement, so claims need property- or city-specific evidence on rents, tenure and who left, not inference from inscription alone. Ticket and tour revenue distribution matters equally: whether fees fund site conservation and local employment, or leak to distant operators, is an empirical question with different answers at Robben Island, Angkor, and Machu Picchu.\n\nHeritage economies also employ memory workers — guides, performers, craftspeople — whose versions of the past are shaped by what visitors will pay to hear. A complete heritage analysis therefore follows the money and the housing as carefully as the meanings, and attributes claims about benefit to the groups receiving or losing it. Digital memory adds a further layer: online archives, virtual tours, and social media campaigns can mark pasts that physical plaques ignore, and can also detach images of sites from descendant control. Who holds the digital record, and who may reuse it, is now part of heritage governance alongside ownership of the fabric itself. That governance question applies in every region covered here.",
      "text": "Designation moves money. World Heritage inscription, museum building, and memorial tourism can bring visitors, jobs, and conservation funding to places from Cusco and Stone Town to Siem Reap and Lalibela; whether designation raises rents or converts housing to visitor accommodation is an empirical question that varies by tenure system, tourism pressure and planning controls, and a list of inscribed sites cannot by itself establish displacement or rent effects in any particular town. Researchers therefore compare outcomes by tenure in specific places: where values rise, owners may gain while tenants and informal occupants face displacement, so claims need property- or city-specific evidence on rents, tenure and who left, not inference from inscription alone. Ticket and tour revenue distribution matters equally: whether fees fund site conservation and local employment, or leak to distant operators, is an empirical question with different answers at Robben Island, Angkor, and Machu Picchu. Heritage economies also employ memory workers — guides, performers, craftspeople — whose versions of the past are shaped by what visitors will pay to hear. A complete heritage analysis therefore follows the money and the housing as carefully as the meanings, and attributes claims about benefit to the groups receiving or losing it. Digital memory adds a further layer: online archives, virtual tours, and social media campaigns can mark pasts that physical plaques ignore, and can also detach images of sites from descendant control. Who holds the digital record, and who may reuse it, is now part of heritage governance alongside ownership of the fabric itself. That governance question applies in every region covered here.",
      "takeaway": "Follow heritage money and housing, by tenure, not only meanings.",
      "sourceRefs": [
@@ -3785,24 +3760,18 @@
      "title": "World Heritage properties by UNESCO region, 2025 (chart)",
      "kind": "diagram",
      "dataSource": "UNESCO World Heritage Centre, 47th-session update WHC/25/47.COM/8C, 2025",
-     "license": "indicator values redrawn with attribution to the cited source",
+     "license": "Original chart; values redrawn with attribution to UNESCO World Heritage Centre (2025)",
      "attribution": "Data: UNESCO World Heritage Centre, 47th-session update WHC/25/47.COM/8C, 2025.",
      "projection": "Schematic diagram — no geographic projection",
      "normalization": "Counts of inscribed properties by UNESCO region; trans-regional properties counted in one region",
      "classBreaks": "Not applicable: no choropleth classes. Direct labels plus a colourblind-safe palette with non-colour encoding (labels/pattern) for highlighted categories; missing data labelled 'no data', never shown as zero.",
      "claim": "Europe and North America hold the largest share of listed properties, reflecting nomination capacity as well as fabric.",
-     "highlightRegions": [
-      "Italy",
-      "China",
-      "Mexico",
-      "South Africa",
-      "Egypt"
-     ],
+     "highlightRegions": [],
      "sourceRefs": [
       "unesco-whl-2025"
      ],
      "sourceRef": "unesco-whl-2025",
-     "boundaryNote": "Boundary policy A: United Nations cartographic presentation is the reference, with Natural Earth 1:110m Admin-0 geometry used as a de facto basemap depiction. Contested-status polygons named in this course—including Western Sahara, Kosovo, Taiwan, Palestine, Cyprus/Northern Cyprus and Somaliland—carry a dashed outline and hatching to mark disputed or incomplete recognition, not a settled status. Claim lines are dashed and labelled by claimant where a claim is the subject, including Russia's claimed annexations of Crimea, Donetsk, Luhansk, Kherson and Zaporizhzhia; the Kashmir Line of Control is shown separately as a control line, not as an international boundary or a claim line. Antarctic territorial claim sectors are not drawn. Small states too small to read as polygons are shown by labelled point markers. Display names generally follow UN usage, with join keys kept separate; 'Taiwan' is retained as a plain display label and is an exception to UN statistical naming. Competing positions are attributed in prose; boundaries and names shown imply no endorsement, acceptance, or opinion on legal status.",
+     "boundaryNote": "Not applicable: this is a diagram or chart with no map panel, so no geographic boundaries are drawn.",
      "chartData": [
       {
        "label": "Europe and North America",
@@ -3835,14 +3804,14 @@
        "sourceRef": "unesco-whl-2025"
       }
      ],
-     "altText": "World Heritage properties by UNESCO region, 2025 (chart). Europe and North America hold the largest share of listed properties, reflecting nomination capacity as well as fabric. Highlighted: Italy, China, Mexico, South Africa, Egypt. Chart values: Europe and North America: 581 inscribed properties, 2025; Asia-Pacific: 305 inscribed properties, 2025; Latin America and Caribbean: 153 inscribed properties, 2025; Africa: 112 inscribed properties, 2025; Arab States: 97 inscribed properties, 2025."
+     "altText": "World Heritage properties by UNESCO region, 2025 (chart). Europe and North America hold the largest share of listed properties, reflecting nomination capacity as well as fabric. Chart values: Europe and North America: 581 inscribed properties, 2025; Asia-Pacific: 305 inscribed properties, 2025; Latin America and Caribbean: 153 inscribed properties, 2025; Africa: 112 inscribed properties, 2025; Arab States: 97 inscribed properties, 2025."
     },
     {
      "id": "heritage-cases-locator",
      "title": "Monument, memorial, and renaming cases (case locator; no thematic shading drawn)",
      "kind": "locator",
      "dataSource": "Natural Earth 1:110m base geometries (public domain)",
-     "license": "Natural Earth public domain; indicator values redrawn with attribution to the cited source",
+     "license": "Natural Earth public domain; case selection from the cited source; no indicator values are plotted",
      "attribution": "Base geometry: Natural Earth (public domain). Data: Harvey, D.C. 'Heritage pasts and heritage presents: temporality, meaning and the scope of heritage studies', International Journal of Heritage Studies 7(4), 2001, pp. 319–338.",
      "projection": "Equal Earth (equal-area), centred on 10°E",
      "normalization": "Locator/diagram: no areal shading of counts; symbols and highlights only",
@@ -3861,8 +3830,11 @@
       "natural-earth"
      ],
      "sourceRef": "harvey-2001",
-     "boundaryNote": "Boundary policy A: United Nations cartographic presentation is the reference, with Natural Earth 1:110m Admin-0 geometry used as a de facto basemap depiction. Contested-status polygons named in this course—including Western Sahara, Kosovo, Taiwan, Palestine, Cyprus/Northern Cyprus and Somaliland—carry a dashed outline and hatching to mark disputed or incomplete recognition, not a settled status. Claim lines are dashed and labelled by claimant where a claim is the subject, including Russia's claimed annexations of Crimea, Donetsk, Luhansk, Kherson and Zaporizhzhia; the Kashmir Line of Control is shown separately as a control line, not as an international boundary or a claim line. Antarctic territorial claim sectors are not drawn. Small states too small to read as polygons are shown by labelled point markers. Display names generally follow UN usage, with join keys kept separate; 'Taiwan' is retained as a plain display label and is an exception to UN statistical naming. Competing positions are attributed in prose; boundaries and names shown imply no endorsement, acceptance, or opinion on legal status.",
-     "altText": "Monument, memorial, and renaming cases. Cases span Africa, Asia, Latin America, and Europe; no single region sets the pattern. Highlighted: South Africa, Rwanda, Cambodia, Peru, Germany, India."
+     "boundaryNote": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill does not extend across it) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea and the four claimed oblasts take Ukraine's fill and highlight, never Russia's. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
+     "altText": "Monument, memorial, and renaming cases. Cases span Africa, Asia, Latin America, and Europe; no single region sets the pattern. Highlighted: South Africa, Rwanda, Cambodia, Peru, Germany, India.",
+     "pointMarkers": [
+      "Rwanda"
+     ]
     }
    ],
    "cards": [
@@ -3955,30 +3927,30 @@
      "mapRef": null
     },
     {
-     "question": "After UNESCO’s 48th session in July 2026, the World Heritage List held:",
+     "question": "The July 2025 List held 1,248 properties. After the 48th session in July 2026 it held 1,273, a net change of:",
      "options": [
-      "1,248 inscribed properties",
-      "1,273 inscribed properties",
-      "1,048 inscribed properties",
-      "1,448 inscribed properties"
+      "25 fewer properties",
+      "No net change in properties",
+      "25 more properties",
+      "125 more properties"
      ],
-     "answerIndex": 1,
-     "explanation": "UNESCO reported 1,273 properties after the July 2026 session: 991 cultural, 240 natural and 42 mixed.",
+     "answerIndex": 2,
+     "explanation": "1,273 minus 1,248 is a net increase of 25 properties (991 cultural, 240 natural and 42 mixed after the 2026 session).",
      "claimRef": "the-world-heritage-list-inscription-is-a-political-geography",
+     "mapRef": null,
      "sourceRefs": [
-      "unesco-whl-2025"
-     ],
-     "mapRef": "heritage-list-chart"
+      "unesco-whl-2026"
+     ]
     },
     {
      "question": "The List's regional imbalance partly reflects:",
      "options": [
-      "Nomination capacity and early criteria",
       "A ban on African nominations",
+      "Nomination capacity and early criteria",
       "Absence of old fabric in other regions",
       "Equal tourism markets worldwide"
      ],
-     "answerIndex": 0,
+     "answerIndex": 1,
      "explanation": "State capacity and criteria shape the map.",
      "claimRef": "the-world-heritage-list-inscription-is-a-political-geography",
      "sourceRefs": [
@@ -3989,34 +3961,35 @@
     {
      "question": "Dark tourism research distinguishes visitor motives such as:",
      "options": [
-      "Education, commemoration, curiosity, entertainment",
       "Ticket price, site fame and tour availability",
-      "Only commemoration and grief",
-      "Only entertainment and curiosity"
+      "Commemoration and grief as the main motives",
+      "Entertainment and curiosity as the main motives",
+      "Education, commemoration, curiosity, entertainment"
      ],
-     "answerIndex": 0,
-     "explanation": "Visitor studies separate motives rather than assuming one.",
+     "answerIndex": 3,
+     "explanation": "Visitor-motive categories are separated in the background literature rather than assumed to be one motive; no motive shares are claimed here.",
      "claimRef": "dark-tourism-treated-academically",
      "sourceRefs": [
-      "smith-2006"
+      "mitchell-2000",
+      "harvey-2001"
      ],
      "mapRef": null
     },
     {
      "question": "A monument's removal should be assessed by examining:",
      "options": [
-      "Whether tourists liked the statue",
-      "The age of the plinth alone",
-      "The documented sequence and replacements",
-      "Only the statue's artistic quality in the city square"
+      "Visitor numbers in the year before removal",
+      "The age and condition of the plinth",
+      "The statue's artistic quality and materials",
+      "The documented sequence and replacements"
      ],
-     "answerIndex": 2,
+     "answerIndex": 3,
      "explanation": "Archives, plaques, and museums may preserve what a plinth asserted.",
-     "claimRef": "memory-landscapes-memorials-museums-and-unmarked-pasts",
+     "claimRef": "monuments-and-renaming-public-memory-in-dispute",
+     "mapRef": null,
      "sourceRefs": [
       "harvey-2001"
-     ],
-     "mapRef": "heritage-cases-locator"
+     ]
     },
     {
      "question": "Smith's authorised heritage discourse names:",
@@ -4024,7 +3997,7 @@
       "Visitor motives at dark sites",
       "Expert and state heritage frameworks",
       "Renaming campaigns by residents",
-      "Community archives and counter-maps in local communities"
+      "Community archives and counter-maps by descendant groups"
      ],
      "answerIndex": 1,
      "explanation": "It is the framework defining what counts as heritage.",
@@ -4038,11 +4011,11 @@
      "question": "Unmarked slave-trading sites in port cities illustrate:",
      "options": [
       "World Heritage inscription effects",
-      "Complete public commemoration in the public realm",
-      "Heritage selection without politics",
-      "Absence as part of memory landscapes"
+      "Complete public commemoration of the trade",
+      "Absence as part of memory landscapes",
+      "Heritage selection without politics"
      ],
-     "answerIndex": 3,
+     "answerIndex": 2,
      "explanation": "Absences record whose pasts were not selected.",
      "claimRef": "memory-landscapes-memorials-museums-and-unmarked-pasts",
      "sourceRefs": [
@@ -4051,16 +4024,16 @@
      "mapRef": null
     },
     {
-     "question": "Which region held 115 properties in UNESCO’s July 2026 breakdown?",
+     "question": "Africa held 112 of 1,248 properties in UNESCO’s July 2025 regional breakdown. That share, about 9 percent, mainly shows:",
      "options": [
-      "Asia-Pacific region",
-      "Arab States region",
-      "Africa region",
-      "Latin America region"
+      "Inscription is unevenly distributed across regions",
+      "Africa has the fewest heritage sites of any region",
+      "Properties were allocated equally by region",
+      "The List measures heritage significance directly"
      ],
-     "answerIndex": 2,
-     "explanation": "The Africa region held 115 of 1,273 properties in the July 2026 breakdown.",
-     "claimRef": "heritage-as-a-present-process-not-a-surviving-past",
+     "answerIndex": 0,
+     "explanation": "112 of 1,248 is about 9 percent, far below an equal regional share; inscription counts reflect nomination capacity and selection processes, not a direct measure of significance.",
+     "claimRef": "the-world-heritage-list-inscription-is-a-political-geography",
      "sourceRefs": [
       "unesco-whl-2025"
      ],
@@ -4101,7 +4074,7 @@
     {
      "id": "mitchell-2000",
      "citation": "Mitchell, D. Cultural Geography: A Critical Introduction, Blackwell, 2000.",
-     "locator": "Chapters on culture, landscape, and struggles over meaning; concepts only, cases refreshed from cited sources",
+     "locator": "Background treatment of heritage, memory landscapes, monuments and dark tourism; no chapter or page pinpoint is claimed for this background record, and dated figures rest on the data sources named with each figure.",
      "vintage": "2000"
     },
     {
@@ -4119,7 +4092,7 @@
     {
      "id": "unesco-whl-2025",
      "citation": "UNESCO World Heritage Centre, 47th-session update WHC/25/47.COM/8C, 2025.",
-     "locator": "1,273 properties; regional breakdown 581/305/153/112/97",
+     "locator": "After the 47th session in July 2025 the List held 1,248 properties; regional breakdown Europe and North America 581, Asia-Pacific 305, Latin America and Caribbean 153, Africa 112, Arab States 97.",
      "vintage": "2025"
     },
     {
@@ -4458,7 +4431,7 @@
      "term": "Time-use survey",
      "definition": "Diary-based measurement of how people allocate hours to paid work, care, travel, and leisure.",
      "sourceRefs": [
-      "mitchell-2000"
+      "cresswell-2015"
      ]
     },
     {
@@ -4510,7 +4483,7 @@
      "title": "Everyday-geography cases across regions (case locator; no thematic shading drawn)",
      "kind": "locator",
      "dataSource": "Natural Earth 1:110m base geometries (public domain)",
-     "license": "Natural Earth public domain; indicator values redrawn with attribution to the cited source",
+     "license": "Natural Earth public domain; case selection from the cited source; no indicator values are plotted",
      "attribution": "Base geometry: Natural Earth (public domain). Data: Mitchell, D. Cultural Geography: A Critical Introduction, Blackwell, 2000.",
      "projection": "Equal Earth (equal-area), centred on 10°E",
      "normalization": "Locator/diagram: no areal shading of counts; symbols and highlights only",
@@ -4531,65 +4504,58 @@
       "natural-earth"
      ],
      "sourceRef": "mitchell-2000",
-     "boundaryNote": "Boundary policy A: United Nations cartographic presentation is the reference, with Natural Earth 1:110m Admin-0 geometry used as a de facto basemap depiction. Contested-status polygons named in this course—including Western Sahara, Kosovo, Taiwan, Palestine, Cyprus/Northern Cyprus and Somaliland—carry a dashed outline and hatching to mark disputed or incomplete recognition, not a settled status. Claim lines are dashed and labelled by claimant where a claim is the subject, including Russia's claimed annexations of Crimea, Donetsk, Luhansk, Kherson and Zaporizhzhia; the Kashmir Line of Control is shown separately as a control line, not as an international boundary or a claim line. Antarctic territorial claim sectors are not drawn. Small states too small to read as polygons are shown by labelled point markers. Display names generally follow UN usage, with join keys kept separate; 'Taiwan' is retained as a plain display label and is an exception to UN statistical naming. Competing positions are attributed in prose; boundaries and names shown imply no endorsement, acceptance, or opinion on legal status.",
+     "boundaryNote": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill does not extend across it) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea and the four claimed oblasts take Ukraine's fill and highlight, never Russia's. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
      "altText": "Everyday-geography cases across regions. Vending, care, leisure, and platform work cases span Africa, Asia, and Latin America. Highlighted: Kenya, Thailand, Peru, Zambia, Bangladesh, Indonesia, Nigeria, Brazil."
     },
     {
      "id": "everyday-layers-diagram",
-     "title": "Everyday layers diagram: home, work, care, leisure and digital coordination",
+     "title": "Everyday layers diagram: home, work, care, leisure and digital coordination (labelled categories; no positions or edges drawn)",
      "kind": "diagram",
-     "dataSource": "Natural Earth base geometries (public domain)",
-     "license": "indicator values redrawn with attribution to the cited source",
-     "attribution": "Data: Wilson, M.W. 'Location-based services, conspicuous mobility, and the location-aware future', Geoforum 43(6), 2012, pp. 1266–1275.",
+     "dataSource": "Original diagram of everyday layers; categories as labelled",
+     "license": "Original schematic diagram; categories after the cited source, no measured values plotted",
+     "attribution": "Categories after Mitchell (2000) for home, work, care and leisure; digital coordination and platform services after ILO (2021) platform-work reporting. Equal schematic boxes, no magnitudes.",
      "projection": "Schematic diagram — no geographic projection",
-     "normalization": "Schematic category diagram; equal boxes show components and relationships, not measured magnitudes.",
+     "normalization": "Schematic category diagram; equal boxes show components and relationships, not measured magnitudes; equal schematic boxes, box size encodes no magnitude.",
      "classBreaks": "No classes; labelled categories only.",
      "claim": "Everyday geography is layered: home, paid work, unpaid care, leisure and digital coordination overlap in the same day and compete for time and space.",
-     "highlightRegions": [
-      "Kenya",
-      "Malaysia",
-      "South Africa",
-      "Turkey"
-     ],
+     "highlightRegions": [],
      "sourceRefs": [
-      "wilson-2012"
+      "mitchell-2000",
+      "ilo-platform-work-2021"
      ],
      "sourceRef": "wilson-2012",
-     "boundaryNote": "Boundary policy A: United Nations cartographic presentation is the reference, with Natural Earth 1:110m Admin-0 geometry used as a de facto basemap depiction. Contested-status polygons named in this course—including Western Sahara, Kosovo, Taiwan, Palestine, Cyprus/Northern Cyprus and Somaliland—carry a dashed outline and hatching to mark disputed or incomplete recognition, not a settled status. Claim lines are dashed and labelled by claimant where a claim is the subject, including Russia's claimed annexations of Crimea, Donetsk, Luhansk, Kherson and Zaporizhzhia; the Kashmir Line of Control is shown separately as a control line, not as an international boundary or a claim line. Antarctic territorial claim sectors are not drawn. Small states too small to read as polygons are shown by labelled point markers. Display names generally follow UN usage, with join keys kept separate; 'Taiwan' is retained as a plain display label and is an exception to UN statistical naming. Competing positions are attributed in prose; boundaries and names shown imply no endorsement, acceptance, or opinion on legal status.",
-     "displayNames": {
-      "Turkey": "Türkiye"
-     },
-     "altText": "Everyday layers diagram: home, work, care, leisure and digital coordination. Categories shown: Home and dwelling; Paid work and commuting; Unpaid care and household labour; Leisure and social life; Digital coordination and platform services. Equal schematic boxes do not encode magnitude.",
+     "boundaryNote": "Not applicable: this is a diagram or chart with no map panel, so no geographic boundaries are drawn.",
+     "altText": "Everyday layers diagram: home, work, care, leisure and digital coordination. Categories shown: Home and dwelling; Paid work and commuting; Unpaid care and household labour; Leisure and social life; Digital coordination and platform services. Equal schematic boxes do not encode magnitude. No positions or connecting edges are drawn. Equal schematic boxes: box size encodes no magnitude.",
      "chartData": [
       {
        "label": "Home and dwelling",
        "value": 1,
        "unit": "schematic category — presence only, no magnitude",
-       "sourceRef": "wilson-2012"
+       "sourceRef": "mitchell-2000"
       },
       {
        "label": "Paid work and commuting",
        "value": 1,
        "unit": "schematic category — presence only, no magnitude",
-       "sourceRef": "wilson-2012"
+       "sourceRef": "mitchell-2000"
       },
       {
        "label": "Unpaid care and household labour",
        "value": 1,
        "unit": "schematic category — presence only, no magnitude",
-       "sourceRef": "wilson-2012"
+       "sourceRef": "mitchell-2000"
       },
       {
        "label": "Leisure and social life",
        "value": 1,
        "unit": "schematic category — presence only, no magnitude",
-       "sourceRef": "wilson-2012"
+       "sourceRef": "mitchell-2000"
       },
       {
        "label": "Digital coordination and platform services",
        "value": 1,
        "unit": "schematic category — presence only, no magnitude",
-       "sourceRef": "wilson-2012"
+       "sourceRef": "ilo-platform-work-2021"
       }
      ]
     }
@@ -4684,17 +4650,18 @@
      "mapRef": null
     },
     {
-     "question": "Time-use surveys consistently show unpaid care work is:",
+     "question": "Time-use surveys in many countries show unpaid care work is:",
      "options": [
+      "Disproportionately done by women",
       "Counted fully in national accounts",
       "Done mostly by employers",
-      "Disproportionately done by women",
       "Absent from daily routines"
      ],
-     "answerIndex": 2,
-     "explanation": "Care anchors women's daily paths in survey after survey.",
+     "answerIndex": 0,
+     "explanation": "Time-use evidence summarised in the background texts shows unpaid care disproportionately done by women, anchoring daily paths; no single survey share is claimed here.",
      "claimRef": "home-dwelling-care-and-the-geography-of-unpaid-work",
      "sourceRefs": [
+      "cresswell-2015",
       "mitchell-2000"
      ],
      "mapRef": null
@@ -4703,29 +4670,29 @@
      "question": "Wilson's conspicuous mobility means movement becomes:",
      "options": [
       "Invisible to formal institutions and services",
-      "Free of physical constraint",
       "Visible data that sorts people",
+      "Free of physical constraint",
       "Identical across all cities"
      ],
-     "answerIndex": 2,
+     "answerIndex": 1,
      "explanation": "Location services make mobility legible and tradable.",
      "claimRef": "digital-place-location-aware-everyday-life",
      "sourceRefs": [
       "wilson-2012"
      ],
-     "mapRef": "everyday-layers-diagram"
+     "mapRef": null
     },
     {
-     "question": "A park on the map may still be inaccessible because of:",
+     "question": "A park is nearby and open, but entry requires a fee, closes before workers return, and rules exclude ball games and vendors. Access is limited mainly by:",
      "options": [
-      "Its heritage status, planting and landscape design",
-      "Its equal-area projection on the printed map",
-      "Cost, hours, safety, or rules",
-      "Its distance from the equator"
+      "Its heritage status and planting design",
+      "Distance from the nearest bus stop",
+      "The size of the surrounding district",
+      "Cost, hours, safety, and rules"
      ],
-     "answerIndex": 2,
+     "answerIndex": 3,
      "explanation": "Access is filtered beyond mere location.",
-     "claimRef": "digital-place-location-aware-everyday-life",
+     "claimRef": "common-errors-routines-as-natural-facilities-as-access-digital-as-placeless",
      "sourceRefs": [
       "mitchell-2000"
      ],
@@ -4741,7 +4708,7 @@
      ],
      "answerIndex": 1,
      "explanation": "Design deters lingering and sleeping.",
-     "claimRef": "the-everyday-as-a-spatial-system",
+     "claimRef": "belonging-and-exclusion-in-ordinary-places",
      "sourceRefs": [
       "cresswell-2015"
      ],
@@ -4757,12 +4724,12 @@
      ],
      "answerIndex": 3,
      "explanation": "Riders are routed and timed across real streets.",
-     "claimRef": "home-dwelling-care-and-the-geography-of-unpaid-work",
+     "claimRef": "work-and-leisure-where-the-week-is-spent",
      "sourceRefs": [
       "wilson-2012",
       "ilo-platform-work-2021"
      ],
-     "mapRef": "everyday-cases-locator"
+     "mapRef": null
     },
     {
      "question": "Cresswell's 'out of place' describes people judged:",
@@ -4784,13 +4751,13 @@
      "question": "A person's reachable city through the day is shaped by:",
      "options": [
       "Latitude and longitude alone",
-      "Income, car ownership and residential location",
+      "Heritage status of the buildings nearby",
       "Timetables, care duties, and headways",
       "Language family membership"
      ],
      "answerIndex": 2,
      "explanation": "Routines expand and shrink reachable space by hour.",
-     "claimRef": "common-errors-routines-as-natural-facilities-as-access-digital-as-placeless",
+     "claimRef": "the-everyday-as-a-spatial-system",
      "sourceRefs": [
       "decerteau-1984"
      ],
@@ -4824,13 +4791,13 @@
     {
      "id": "cresswell-2015",
      "citation": "Cresswell, T. Place: An Introduction, 2nd ed., Wiley-Blackwell, 2015.",
-     "locator": "Chapters on defining place, place and memory, place in a mobile world",
+     "locator": "Background treatment of everyday life, routines, belonging and digital place; no chapter or page pinpoint is claimed for this background record, and dated figures rest on the data sources named with each figure.",
      "vintage": "2015"
     },
     {
      "id": "mitchell-2000",
      "citation": "Mitchell, D. Cultural Geography: A Critical Introduction, Blackwell, 2000.",
-     "locator": "Chapters on culture, landscape, and struggles over meaning; concepts only, cases refreshed from cited sources",
+     "locator": "Background treatment of everyday life, routines, belonging and digital place; no chapter or page pinpoint is claimed for this background record, and dated figures rest on the data sources named with each figure.",
      "vintage": "2000"
     },
     {

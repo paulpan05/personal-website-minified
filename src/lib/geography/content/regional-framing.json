@@ -18,12 +18,13 @@
      "heading": "Regions are arguments, not containers",
      "body": "Every regional map makes an argument: these places belong together for this question, and those places do not. The United Nations geoscheme groups countries into five macro-regions and twenty-two subregions for statistical reporting, and the United Nations itself notes that the grouping is statistical rather than political. That honesty is the model. A region drawn for counting population need not match a region drawn for managing a river, selling electricity, or understanding a language. Trouble starts when one map is silently reused for a different question, so that a statistical convenience hardens into a claim about culture, loyalty, or destiny. The first habit of regional geography is therefore to name the criterion, the scale, and the purpose before interpreting any pattern inside the boundary. If the criterion changes, expect the region to change with it, and treat that as information rather than inconsistency.",
      "sourceRefs": [
-      "un-wup-2025"
+      "un-m49",
+      "paasi-2010"
      ]
     },
     {
      "heading": "Formal regions: shared traits, measured edges",
-     "body": "A formal, or uniform, region is defined by a trait that is present throughout it and weaker or absent outside it. The Köppen–Geiger climate classes, the French-speaking states of West Africa, and the wheat belt of the North China Plain are formal regions of different kinds. Their strength is comparability: because membership follows a stated rule, data can be aggregated and change can be tracked. Their weakness is the edge. Rainfall, language use, and cropping all grade into one another, so a sharp line on the map usually marks a threshold chosen by the analyst, not a cliff in the world. Two formal regions of the same phenomenon can both be defensible while disagreeing at the margins, for example where a savanna becomes a steppe. Reading a formal region well means asking what threshold was used, what happens just either side of it, and how much internal variation the single colour is hiding.",
+     "body": "A formal, or uniform, region is defined by a trait that is present throughout it and weaker or absent outside it. The Köppen–Geiger climate classes, the French-speaking states of West Africa, and the wheat belt of the North China Plain are formal regions of different kinds. Their strength is comparability: because membership follows a stated rule, data can be aggregated and change can be tracked. Their weakness is the edge. Rainfall, language use, and cropping all grade into one another, so a sharp line on the map usually marks a threshold chosen by the analyst, not a cliff in the world.\n\nTwo formal regions of the same phenomenon can both be defensible while disagreeing at the margins, for example where a savanna becomes a steppe. Reading a formal region well means asking what threshold was used, what happens just either side of it, and how much internal variation the single colour is hiding.",
      "sourceRefs": [
       "nijman-2020"
      ]
@@ -32,7 +33,8 @@
      "heading": "Functional regions: nodes, flows, and hinterlands",
      "body": "A functional, or nodal, region is defined by interaction rather than resemblance. A port city and the territory that ships through it, a hospital and its catchment, and a capital and the provinces that send it migrants and taxes are functional regions. Their boundaries lie where flows weaken or switch to a rival node: the point where farmers stop trucking produce to Mombasa (Mvita) and start trucking it to Dar es Salaam, or where mobile-money agents of one network give way to another. Functional regions overlap, nest, and change quickly when a road, bridge, or tariff changes, which makes them powerful for explaining urban systems and trade corridors. They are also the easiest to misread from a static map, because the lines summarise movement that varies by season, price, and politics. A flow map with magnitudes, dated and sourced, is the honest way to show one.",
      "sourceRefs": [
-      "world-bank-wdi"
+      "nijman-2020",
+      "paasi-2010"
      ]
     },
     {
@@ -44,9 +46,8 @@
     },
     {
      "heading": "One territory, several regionalisations",
-     "body": "The same territory supports many correct regionalisations at once. Kenya belongs to Eastern Africa in the United Nations geoscheme, to the East African Community for trade law, to the Nile Basin for water negotiation over Lake Victoria, to the Swahili-speaking world along its coast, and to a functional region centred on Nairobi for most formal-sector services. None of these memberships cancels the others, because each answers a different question. Textbooks differ for the same reason: one scheme may split Africa at the Sahara, another may follow colonial language blocs, and a third may follow river basins. Comparing schemes is therefore a research skill, not a memory test. When two sources disagree about whether a place is in a region, the productive response is to compare their criteria, scales, and dates before deciding that either is wrong. Disagreement at the edge often reveals what each scheme was built to do. Three deliberate departures from the geoscheme are used in these regional units and are stated rather than hidden. Iran, which M49 places in Southern Asia, is treated with Iraq because the Zagros–Mesopotamia mountain, river and energy system crosses that statistical line. The United Kingdom and Ireland, which M49 places in Northern Europe, are treated with France because the comparison taught is Atlantic capital regions, deindustrialisation and the Irish border. Zambia, Zimbabwe and Mozambique, which M49 places in Eastern Africa, are treated with the Zambezi–Kalahari unit because the basin and dryland system, not the statistical subregion, is the organising geography. M49 is cited only for geoscheme composition and codes; it is not evidence about boundaries, status, disputes or enclaves, and no claim of that kind rests on it. The eight East African Community partner states are Burundi, DR Congo, Kenya, Rwanda, Somalia, South Sudan, Uganda and Tanzania; Ethiopia is not a partner state, although it is in the Nile Basin and in M49 Eastern Africa, and DR Congo is a partner state although it is not in the Nile Basin. Boundary presentation follows the United Nations presentation with Natural Earth geometry specification in this unit, including the Taiwan display-name exception and the dated override list for Western Sahara, Somaliland, Palestine, Kosovo, Cyprus, Kashmir, Crimea and Donetsk, Luhansk, Kherson and Zaporizhzhia.",
+     "body": "The same territory supports many correct regionalisations at once. Kenya belongs to Eastern Africa in the United Nations geoscheme, to the East African Community for trade law, to the Nile Basin for water negotiation over Lake Victoria, to the Swahili-speaking world along its coast, and to a functional region centred on Nairobi for most formal-sector services. None of these memberships cancels the others, because each answers a different question. Textbooks differ for the same reason: one scheme may split Africa at the Sahara, another may follow colonial language blocs, and a third may follow river basins. Comparing schemes is therefore a research skill, not a memory test. When two sources disagree about whether a place is in a region, the productive response is to compare their criteria, scales, and dates before deciding that either is wrong. Disagreement at the edge often reveals what each scheme was built to do. Three departures from the geoscheme matter for reading the units that follow.\n\nIran, which M49 places in Southern Asia, is treated with Iraq because the Zagros–Mesopotamia mountain, river and energy system crosses that statistical line. The United Kingdom and Ireland, which M49 places in Northern Europe, are treated with France because the comparison taught is Atlantic capital regions, deindustrialisation and the Irish border. Zambia, Zimbabwe and Mozambique, which M49 places in Eastern Africa, are treated with the Zambezi–Kalahari unit because the basin and dryland system, not the statistical subregion, is the organising geography. M49 supplies geoscheme composition and codes; boundary and status positions are attributed separately. The eight East African Community partner states are Burundi, DR Congo, Kenya, Rwanda, Somalia, South Sudan, Uganda and Tanzania; Ethiopia is not a partner state, although it is in the Nile Basin and in M49 Eastern Africa, and Somalia is a partner state although it is not in the Nile Basin, while DR Congo is both a partner state and a Nile Basin country.",
      "sourceRefs": [
-      "world-bank-wdi",
       "eac-partner-states",
       "nile-basin-initiative",
       "un-m49",
@@ -62,7 +63,7 @@
     },
     {
      "heading": "Common errors: reifying the region",
-     "body": "The commonest error in regional work is reification: treating a drawn region as a real actor with a single character. Sentences such as the Sahel is drying or the Midwest thinks begin as shorthand and end as substitutes for evidence, hiding which places, which years, and which people are meant. A second error is the ecological fallacy, assuming that a regional average describes every place inside it, when a capital city and a remote district may share almost nothing but the label. A third is boundary fetishism, arguing about the exact line while ignoring the flows that cross it. The antidote is routine: state the criterion and date, show internal variation alongside any average, map flows as well as areas, and keep vernacular, formal, and functional regions labelled as what they are. A region should sharpen a question; if it ends the questioning, it has been misused. Boundaries follow United Nations presentation with Natural Earth geometry as implemented: United Nations cartographic presentation governs as the reference over the Natural Earth 5.2.0 1:10m Admin-0 de facto basemap; contested-status polygons in frame carry a dashed outline and hatching, dashed schematic claim lines (Kashmir Line of Control; Crimea and Donbas claims) are drawn where in frame, Antarctic claim sectors are not drawn, and competing positions are attributed in prose. Boundaries and names do not imply endorsement. Where the de facto basemap would misstate a contested status, the overlay specifies the presentation: Crimea and the Donetsk, Luhansk, Kherson and Zaporizhzhia oblasts claimed by Russia in 2022, with Crimea claimed in 2014 are shown inside Ukraine’s recognised boundary with dashed schematic claim lines; Kashmir is shown by administered areas with the Line of Control drawn as a dashed schematic line and each claim attributed; Western Sahara is shown as a separate non-self-governing territory with dashed outline and hatching, not coloured as part of Morocco; Kosovo, Taiwan and Palestine are shown as contested-status polygons with dashed outline and hatching and their status attributed in prose; Northern Cyprus is shown dashed and hatched within Cyprus’s recognised boundary (no buffer-zone geometry is drawn) and the positions of the Republic of Cyprus and the Turkish Cypriot administration attributed; Somaliland is shown dashed and hatched within Somalia’s recognised boundary with its de facto administration attributed in prose; Antarctic territorial claim sectors are not drawn. A dashed outline or dashed schematic claim line means a status or boundary is contested; it does not decide the claim, and no map colouring implies endorsement.",
+     "body": "The commonest error in regional work is reification: treating a drawn region as a real actor with a single character. Sentences such as the Sahel is drying or the Midwest thinks begin as shorthand and end as substitutes for evidence, hiding which places, which years, and which people are meant. A second error is the ecological fallacy, assuming that a regional average describes every place inside it, when a capital city and a remote district may share almost nothing but the label. A third is boundary fetishism, arguing about the exact line while ignoring the flows that cross it. The antidote is routine: state the criterion and date, show internal variation alongside any average, map flows as well as areas, and keep vernacular, formal, and functional regions labelled as what they are. A region should sharpen a question; if it ends the questioning, it has been misused.\n\nBoundary presentation on every map in these units follows one rule: the Natural Earth 110m Admin 0 basemap (public domain) is a de facto depiction presented following United Nations cartographic presentation as the reference. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) carry a dashed outline and hatching; Somaliland and Northern Cyprus highlights follow Somalia and Cyprus, and the other contested polygons do not inherit a highlight. Positions are attributed in prose; presentation implies no opinion on legal status. Takeaways: name the criterion, scale and purpose of every region; expect formal, functional and vernacular boundaries for the same territory to differ; and read a regional average as a summary to be unpacked, not as a description of every place inside it.",
      "sourceRefs": [
       "paasi-2010"
      ]
@@ -129,7 +130,7 @@
    "maps": [
     {
      "id": "framing-region-types",
-     "title": "Three region types on African examples: formal, functional, vernacular",
+     "title": "African example states: UN subregion counts (locator and chart)",
      "kind": "locator",
      "highlightRegions": [
       "Mali",
@@ -145,28 +146,30 @@
       {
        "label": "UN subregions in Africa",
        "value": 5,
-       "unit": "subregions"
+       "unit": "subregions",
+       "sourceRef": "un-m49"
       },
       {
        "label": "UN subregions worldwide",
        "value": 22,
-       "unit": "subregions"
+       "unit": "subregions",
+       "sourceRef": "un-m49"
       }
      ],
-     "claim": "Sahel and Maghreb are vernacular names, M49 subregions are statistical groupings, and port hinterlands are functional; one map cannot do all three jobs.",
+     "claim": "Highlighted states locate the places named in the title; charted values are UN subregions in Africa, UN subregions worldwide. Context from the text, not drawn: Sahel and Maghreb are vernacular names, M49 subregions are statistical groupings, and port hinterlands are functional; one map cannot do all three jobs.",
      "sourceRef": "un-m49",
-     "dataSource": "Natural Earth 5.2.0 1:10m Admin-0 (ISO/ADM0_A3 join, point markers for small states); United Nations presentation governs where it differs from the Natural Earth default; contested presentation in boundary note) for boundaries and highlight. Thematic/chart data: chart values as cited; highlight is locator only and implies no uniform value across highlighted countries. Render fallback: any highlightRegions name with no match in Natural Earth 5.2.0 1:10m Admin-0 (ISO/ADM0_A3 join, point markers for small states). Highlighted places whose polygons render under about 10 px across are drawn as a point marker with a direct label, plus an inset where markers would collide; the label, not colour alone, carries the identification.",
-     "license": "Geometry: Natural Earth 5.2.0 1:10m Admin-0, public domain; Data (un-m49): UN M49 code list cited for geoscheme composition only.",
-     "attribution": "Made with Natural Earth (public domain). Data: United Nations Statistics Division (n.d.) Standard Country or Area Codes for Statistical Use (M49). Boundaries and names do not imply endorsement.",
+     "dataSource": "Natural Earth 110m Admin 0 Countries (public domain) for boundaries and highlights. Plotted values: United Nations Statistics Division (2024) Standard Country or Area Codes for Statistical Use (M49).",
+     "license": "Geometry: Natural Earth 110m Admin 0 Countries, public domain; Data (un-m49): values cited as facts with attribution.",
+     "attribution": "Made with Natural Earth (public domain). Data: United Nations Statistics Division (2024) Standard Country or Area Codes for Statistical Use (M49).. Boundaries and names do not imply endorsement.",
      "projection": "Africa Albers Equal Area (equal-area)",
-     "normalization": "None — locator highlight only, no quantitative shading",
+     "normalization": "Locator highlight only, no quantitative shading. Highlighted places are locators only; no choropleth shading, flow arrows, elevation shading, proportional symbols or route lines are drawn, and the chart shows labelled values only.",
      "classBreaks": "None — no classified quantitative variable",
-     "boundaryNote": "United Nations presentation with Natural Earth geometry (version 5.2.0, 1:10m Admin-0, joined by ISO/ADM0_A3 code; small states by labelled point markers). Taiwan is labelled Taiwan as a stated exception to United Nations statistical naming. Dashed-plus-hatched means contested status, dash-dot means a line of control, and dotted means an attributed claim; none is a surveyed boundary. Overrides dated 31 December 2026 cover Western Sahara, Somaliland, Palestine, Kosovo, Cyprus, Kashmir, Crimea and the four 2022-claimed Ukrainian oblasts, and Antarctic claim sectors are not drawn. Positions are attributed in prose and imply no endorsement of legal status.",
+     "boundaryNote": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill does not extend across it) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea and the four claimed oblasts take Ukraine's fill and highlight, never Russia's. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
      "sourceRefs": [
       "un-m49",
       "natural-earth"
      ],
-     "renderFallback": "Highlighted areas are matched by ISO 3166-1 alpha-3 / Natural Earth ADM0_A3 code against Natural Earth 5.2.0 1:10m Admin-0 countries and map units; display names are labels only. States too small to read as polygons, and French Guiana as a department of France, are shown by labelled point markers so no highlighted place is silently dropped.",
+     "renderFallback": "Highlighted places resolve against the Natural Earth 110m Admin 0 basemap (small highlighted states are shown by labelled point markers, not country polygons); display names are labels only. A highlighted place too small to read as a polygon is shown by a labelled point marker so it is not silently dropped. Point markers are labels on the basemap, not a separate point dataset, and no separate point layer is used or licensed.",
      "highlightDisplayNames": {
       "Mali": "Mali",
       "Niger": "Niger",
@@ -177,11 +180,11 @@
       "Algeria": "Algeria",
       "Tunisia": "Tunisia"
      },
-     "altText": "Three region types on African examples: formal, functional, vernacular. Highlighted: Mali, Niger, Chad, Kenya, Tanzania, Morocco, Algeria, Tunisia. Chart values — UN subregions in Africa 5 subregions; UN subregions worldwide 22 subregions. Claim: Sahel and Maghreb are vernacular names, M49 subregions are statistical groupings, and port hinterlands are functional; one map cannot do all three jobs. Direct labels, not colour alone, identify highlighted places."
+     "altText": "African example states: UN subregion counts (locator and chart). Highlighted: Mali, Niger, Chad, Kenya, Tanzania, Morocco, Algeria, Tunisia. Chart values — UN subregions in Africa 5 subregions; UN subregions worldwide 22 subregions. Claim: Highlighted states locate the places named in the title; charted values are UN subregions in Africa, UN subregions worldwide. Context from the text, not drawn: Sahel and Maghreb are vernacular names, M49 subregions are statistical groupings, and port hinterlands are functional; one map cannot do all three jobs. Direct labels, not colour alone, identify highlighted places."
     },
     {
      "id": "framing-kenya-memberships",
-     "title": "One country, several regionalisations: Kenya in M49, the Nile Basin and the East African Community",
+     "title": "East African Community partner states and Nile Basin countries: counts (locator and chart)",
      "kind": "locator",
      "highlightRegions": [
       "Kenya",
@@ -197,26 +200,33 @@
       {
        "label": "East African Community partner states",
        "value": 8,
-       "unit": "states (2024)"
+       "unit": "states (2024)",
+       "sourceRef": "eac-partner-states"
+      },
+      {
+       "label": "Nile Basin countries",
+       "value": 11,
+       "unit": "countries",
+       "sourceRef": "nile-basin-initiative"
       }
      ],
      "claim": "Kenya sits in several overlapping regionalisations at once: the eight East African Community partner states are highlighted; Nile Basin membership (eleven basin countries) and the M49 Eastern Africa geoscheme are different sets and are not the highlighted set. Ethiopia is a Nile Basin and M49 Eastern Africa state but not an East African Community partner state; DR Congo is an East African Community partner state.",
      "sourceRef": "eac-partner-states",
-     "dataSource": "Natural Earth 5.2.0 1:10m Admin-0 (ISO/ADM0_A3 join, point markers for small states); United Nations presentation governs where it differs from the Natural Earth default; contested presentation in boundary note) for boundaries and highlight. Thematic/chart data: chart values as cited; highlight is locator only and implies no uniform value across highlighted countries. Render fallback: any highlightRegions name with no match in Natural Earth 5.2.0 1:10m Admin-0 (ISO/ADM0_A3 join, point markers for small states). Highlighted places whose polygons render under about 10 px across (Rwanda, Burundi) are drawn as a point marker with a direct label, plus an inset where markers would collide; the label, not colour alone, carries the identification.",
-     "license": "Geometry: Natural Earth 5.2.0 1:10m Admin-0, public domain; Data (un-m49): UN M49 code list cited for geoscheme composition only; Data (eac-secretariat): cited source values redrawn as facts with citation; no figure or text reproduced; no figure, text or geometry from this source is reproduced; cited values are redrawn as facts with attribution.",
-     "attribution": "Made with Natural Earth (public domain). Data: United Nations Statistics Division (n.d.) Standard Country or Area Codes for Statistical Use (M49). East African Community Secretariat, partner states list. Nile Basin Initiative, member countries. Boundaries and names do not imply endorsement.",
+     "dataSource": "Natural Earth 110m Admin 0 Countries (public domain) for boundaries and highlights. Plotted values: East African Community (2026) EAC Partner States.; Nile Basin Initiative, member countries.",
+     "license": "Geometry: Natural Earth 110m Admin 0 Countries, public domain; Data (eac-partner-states): values cited as facts with attribution; Data (nile-basin-initiative): values cited as facts with attribution; no figure, text or geometry reproduced.",
+     "attribution": "Made with Natural Earth (public domain). Data: East African Community (2026) EAC Partner States.; Nile Basin Initiative, member countries.. Boundaries and names do not imply endorsement.",
      "projection": "Africa Albers Equal Area (equal-area)",
-     "normalization": "Highlighted set is East African Community partner states only (Burundi, DR Congo, Kenya, Rwanda, Somalia, South Sudan, Uganda, Tanzania). Nile Basin and M49 memberships are stated in prose and chart note, not encoded by the highlight.",
+     "normalization": "Highlighted set is East African Community partner states only (Burundi, DR Congo, Kenya, Rwanda, Somalia, South Sudan, Uganda, Tanzania). Nile Basin and M49 memberships are stated in prose and chart note, not encoded by the highlight. Highlighted places are locators only; no choropleth shading, flow arrows, elevation shading, proportional symbols or route lines are drawn, and the chart shows labelled values only.",
      "classBreaks": "None — no classified quantitative variable",
-     "boundaryNote": "United Nations presentation with Natural Earth geometry (version 5.2.0, 1:10m Admin-0, joined by ISO/ADM0_A3 code; small states by labelled point markers). Taiwan is labelled Taiwan as a stated exception to United Nations statistical naming. Dashed-plus-hatched means contested status, dash-dot means a line of control, and dotted means an attributed claim; none is a surveyed boundary. Overrides dated 31 December 2026 cover Western Sahara, Somaliland, Palestine, Kosovo, Cyprus, Kashmir, Crimea and the four 2022-claimed Ukrainian oblasts, and Antarctic claim sectors are not drawn. Positions are attributed in prose and imply no endorsement of legal status.",
+     "boundaryNote": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill does not extend across it) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea and the four claimed oblasts take Ukraine's fill and highlight, never Russia's. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
      "sourceRefs": [
       "eac-partner-states",
       "nile-basin-initiative",
-      "un-m49",
       "natural-earth",
+      "un-m49",
       "eac-secretariat"
      ],
-     "renderFallback": "Highlighted areas are matched by ISO 3166-1 alpha-3 / Natural Earth ADM0_A3 code against Natural Earth 5.2.0 1:10m Admin-0 countries and map units; display names are labels only. States too small to read as polygons, and French Guiana as a department of France, are shown by labelled point markers so no highlighted place is silently dropped.",
+     "renderFallback": "Highlighted places resolve against the Natural Earth 110m Admin 0 basemap (small highlighted states are shown by labelled point markers, not country polygons); display names are labels only. A highlighted place too small to read as a polygon is shown by a labelled point marker so it is not silently dropped. Point markers are labels on the basemap, not a separate point dataset, and no separate point layer is used or licensed.",
      "highlightDisplayNames": {
       "Kenya": "Kenya",
       "Uganda": "Uganda",
@@ -227,8 +237,7 @@
       "Somalia": "Somalia",
       "Dem. Rep. Congo": "Democratic Republic of the Congo"
      },
-     "altText": "One country, several regionalisations: Kenya in M49, the Nile Basin and the East African Community. Highlighted: Kenya, Uganda, Tanzania, Rwanda, Burundi, South Sudan, Ethiopia, Somalia. Chart values — East African Community partner states 8 states (2024). Claim: Kenya's simultaneous memberships are compatible because each scheme answers a different question. Direct labels, not colour alone, identify highlighted places. Values in different units are stated in the chart note, not plotted on a common scale. Chart note values: Also stated (not plotted on the chart scale, different units): Nile Basin countries 11 countries.",
-     "chartNote": "Also stated (not plotted on the chart scale, different units): Nile Basin countries 11 countries."
+     "altText": "East African Community partner states and Nile Basin countries: counts (locator and chart). Highlighted: Kenya, Uganda, United Republic of Tanzania, Rwanda, Burundi, South Sudan, Somalia, Democratic Republic of the Congo. Chart values — East African Community partner states 8 states (2024); Nile Basin countries 11 countries. Claim: Kenya sits in several overlapping regionalisations at once: the eight East African Community partner states are highlighted; Nile Basin membership (eleven basin countries) and the M49 Eastern Africa geoscheme are different sets and are not the highlighted set. Ethiopia is a Nile Basin and M49 Eastern Africa state but not an East African Community partner state; DR Congo is an East African Community partner state. Direct labels, not colour alone, identify highlighted places."
     }
    ],
    "cards": [
@@ -308,16 +317,16 @@
      "question": "A map colours every district where French is an official language. Which region type is shown?",
      "options": [
       "A vernacular region defined by local identity",
-      "A formal region defined by a shared trait",
       "A nodal region defined by one central city",
+      "A formal region defined by a shared trait",
       "A functional region defined by daily flows"
      ],
-     "answerIndex": 1,
+     "answerIndex": 2,
      "explanation": "Membership follows a stated trait, official-language status, which is the definition of a formal region.",
-     "claimRef": "formal-region",
+     "claimRef": "formal-regions-shared-traits-measured-edges",
      "mapRef": null,
      "sourceRefs": [
-      "paasi-2010"
+      "nijman-2020"
      ]
     },
     {
@@ -330,8 +339,8 @@
      ],
      "answerIndex": 3,
      "explanation": "Functional boundaries lie where interaction weakens or transfers to a competing node.",
-     "claimRef": "functional-region",
-     "mapRef": "framing-kenya-memberships",
+     "claimRef": "functional-regions-nodes-flows-and-hinterlands",
+     "mapRef": null,
      "sourceRefs": [
       "nijman-2020"
      ]
@@ -339,14 +348,14 @@
     {
      "question": "Surveys show strong agreement that a town is in the Sahel, agreement fading further south. This gradient is:",
      "options": [
-      "Proof the survey method has failed entirely",
-      "A sign the name has no social force at all",
       "Expected evidence for a vernacular region",
+      "Proof the survey method has failed entirely",
+      "A sign the name has no social force",
       "Evidence the region is really a formal one"
      ],
-     "answerIndex": 2,
+     "answerIndex": 0,
      "explanation": "Vernacular regions have cores of agreement and fringes of disagreement; the gradient is the finding.",
-     "claimRef": "vernacular-region",
+     "claimRef": "vernacular-regions-names-people-live-by",
      "mapRef": null,
      "sourceRefs": [
       "paasi-2010"
@@ -356,45 +365,48 @@
      "question": "Kenya is in Eastern Africa, the Nile Basin, and Nairobi's service region at once. The best reading is:",
      "options": [
       "Regional schemes are useless for comparative research",
-      "Each membership answers a different question",
       "Only one membership can ever be correct",
-      "The statistical scheme must be abolished"
+      "The statistical scheme must be abolished",
+      "Each membership answers a different question"
      ],
-     "answerIndex": 1,
+     "answerIndex": 3,
      "explanation": "Different criteria and purposes legitimately produce different regionalisations of the same territory.",
-     "claimRef": "multiple-regionalisations",
+     "claimRef": "one-territory-several-regionalisations",
      "mapRef": null,
      "sourceRefs": [
-      "nile-basin-initiative"
+      "eac-partner-states",
+      "nile-basin-initiative",
+      "un-m49"
      ]
     },
     {
      "question": "A report says the Sahel is drying, with no places, years, or data named. The main error is:",
      "options": [
       "Reifying the region as a single actor",
-      "Reporting a regional average at all",
+      "Reporting a regional average",
       "Using a formal rather than functional map",
       "Choosing an equal-area map projection"
      ],
      "answerIndex": 0,
      "explanation": "The label substitutes for evidence about which places changed, when, and by how much.",
-     "claimRef": "reification",
+     "claimRef": "common-errors-reifying-the-region",
+     "mapRef": null,
      "sourceRefs": [
       "paasi-2010"
      ]
     },
     {
-     "question": "On the locator map, which pairing matches a functional region rather than a formal one?",
+     "question": "Which pairing matches a functional region rather than a formal one?",
      "options": [
-      "A port city together with its hinterland",
       "An income band together with its members",
+      "A port city together with its hinterland",
       "A climate class together with its threshold",
       "A language area together with its speakers"
      ],
-     "answerIndex": 0,
+     "answerIndex": 1,
      "explanation": "Ports and hinterlands are defined by flows, the hallmark of functional regions.",
-     "claimRef": "functional-region-map",
-     "mapRef": "framing-kenya-memberships",
+     "claimRef": "functional-regions-nodes-flows-and-hinterlands",
+     "mapRef": null,
      "sourceRefs": [
       "nijman-2020"
      ]
@@ -402,33 +414,33 @@
     {
      "question": "A regional average income is applied to every district inside the region. This commits:",
      "options": [
-      "The ecological fallacy about group averages",
       "A projection error about equal areas",
-      "The modifiable areal unit problem in its entirety",
+      "The ecological fallacy about group averages",
+      "The modifiable areal unit problem",
       "A vernacular naming error about identity"
      ],
-     "answerIndex": 0,
+     "answerIndex": 1,
      "explanation": "Group averages need not describe any particular place or person inside the group.",
-     "claimRef": "ecological-fallacy",
+     "claimRef": "common-errors-reifying-the-region",
      "mapRef": null,
      "sourceRefs": [
-      "world-bank-wdi"
+      "paasi-2010"
      ]
     },
     {
      "question": "The United Nations describes its geoscheme grouping as statistical rather than political. This means:",
      "options": [
       "It follows river basins and trade flows",
-      "It is a reporting convenience, not a claim",
       "It settles all boundary questions finally",
+      "It is a reporting convenience, not a claim",
       "It reflects how residents name their political home"
      ],
-     "answerIndex": 1,
+     "answerIndex": 2,
      "explanation": "M49 exists so statistics can be aggregated consistently; it does not adjudicate identity or sovereignty.",
-     "claimRef": "m49",
+     "claimRef": "regions-are-arguments-not-containers",
      "mapRef": null,
      "sourceRefs": [
-      "world-bank-wdi"
+      "un-m49"
      ]
     }
    ],
@@ -449,7 +461,8 @@
      "rubric": "Rubric: pattern described from the maps before explanation; mechanism named, not just correlation; at least two places compared; data limits and boundary or naming attribution stated where relevant; conclusion follows from evidence presented.",
      "modelAnswer": "For example Kenya: M49 Eastern Africa for statistics, East African Community for trade law, Nile Basin for water negotiation, Nairobi functional region for services; fitness follows from criterion and purpose.",
      "sourceRefs": [
-      "world-bank-wdi"
+      "paasi-2010",
+      "un-m49"
      ],
      "checkerSpec": null
     }
@@ -458,33 +471,21 @@
     {
      "id": "nijman-2020",
      "citation": "Nijman, J., Shin, M. and Muller, P. O. (2020) Geography: Realms, Regions, and Concepts, 18th ed. Wiley.",
-     "locator": "Realm and region framework; Africa realms chapters",
-     "vintage": "2020 edition; values as published for the stated year"
+     "locator": "Realm and region framework; Africa realms chapters; general regional context only, not post-2020 events or current statistics (no chapter or page locator is recorded)",
+     "vintage": "2020 edition"
     },
     {
      "id": "un-m49",
      "citation": "United Nations Statistics Division (2024) Standard Country or Area Codes for Statistical Use (M49).",
-     "locator": "Geoscheme composition and statistical codes only; not evidence about boundaries, status, disputes or enclaves. https://unstats.un.org/unsd/methodology/m49/",
+     "locator": "Geoscheme composition and country or area codes for statistical use.",
      "vintage": "M49 online revision accessed 2026"
     },
     {
-     "id": "un-wpp-2024",
-     "citation": "United Nations Department of Economic and Social Affairs, Population Division (2024) World Population Prospects 2024.",
-     "locator": "National population estimates only; city figures come from World Urbanization Prospects 2025. CC BY 3.0 IGO. https://population.un.org/wpp/",
-     "vintage": "2024 edition; 2024 national estimates as labelled"
-    },
-    {
-     "id": "world-bank-wdi",
-     "citation": "World Bank (2025) World Development Indicators.",
-     "locator": "Country series for population, GDP, trade, remittances, urban share and energy use, indicator and year as labelled; not a source for river length, mineral tonnage or crop output. https://databank.worldbank.org/source/world-development-indicators",
-     "vintage": "2025 release; observation years as labelled"
-    },
-    {
      "id": "natural-earth",
-     "citation": "Natural Earth (2022) Natural Earth vector data, version 5.2.0, 1:10m Admin-0 countries and map units, with 1:110m for small-scale context.",
-     "locator": "De facto country geometry joined by ISO 3166-1 alpha-3 / Natural Earth ADM0_A3 code, not display name; small states also shown by labelled point markers. Public domain. https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
-     "vintage": "Version 5.2.0 (2 June 2022); geometry is de facto and does not settle contested status",
-     "url": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/"
+     "citation": "Natural Earth. Natural Earth 110m Admin 0 Countries (public domain).",
+     "locator": "110m Admin 0 Countries country polygons; small states absent from the polygons are shown as labelled point markers. Boundaries and names do not imply endorsement. https://www.naturalearthdata.com/",
+     "vintage": "110m Admin 0 Countries; de facto geometry, not a settlement of contested status",
+     "url": "https://www.naturalearthdata.com/"
     },
     {
      "id": "paasi-2010",
@@ -509,13 +510,6 @@
      "citation": "East African Community (2026) EAC Partner States.",
      "locator": "Official list of eight partner states: Burundi, DR Congo, Kenya, Rwanda, Somalia, South Sudan, Uganda and Tanzania; Ethiopia is not listed. https://www.eac.int/eac-partner-states",
      "vintage": "Official page accessed 31 December 2026"
-    },
-    {
-     "id": "un-wup-2025",
-     "citation": "United Nations DESA, Population Division (2025) World Urbanization Prospects 2025.",
-     "locator": "File 21 city populations under the Degree of Urbanization: contiguous 1 km2 cells at at least 1,500 people/km2, total at least 50,000; 2025 city estimates as labelled, not municipal or metropolitan-region boundaries. CC BY 3.0 IGO. https://population.un.org/wup/downloads",
-     "vintage": "2025 revision, released 18 November 2025; 2025 estimates",
-     "url": "https://population.un.org/wup/downloads"
     }
    ],
    "lecture": {
@@ -645,7 +639,8 @@
    "codeReason": "Regional synthesis unit: assessment is map reading, comparison and rubric-judged explanation; code is taught in the GIS and spatial-data sections and applied here through rendered maps and chart data.",
    "entrySourceRefs": [
     "nijman-2020"
-   ]
+   ],
+   "_f": "/home/hatch/workspace/geography-site/content/22-regional-framing.json"
   },
   {
    "id": "reading-regional-data-density-hierarchies-flows",
@@ -656,9 +651,10 @@
    "study": [
     {
      "heading": "Density: the denominator decides the story",
-     "body": "Population density divides people by area, and the choice of area quietly decides the conclusion. Egypt (Miṣr) averages roughly one hundred people per square kilometre nationally, yet most Egyptians live in the Nile valley and delta at densities many times higher, while the Western Desert is nearly empty. A national choropleth therefore describes almost nowhere in Egypt. The same distortion appears wherever settlement is linear or clustered: along the Senegal River, around Lake Victoria, or in the Ethiopian highlands. Honest density mapping uses small units, or better, dasymetric methods that place people only where settlement is plausible, excluding water, steep slopes, and protected land. Whenever a density figure is quoted, ask three questions: people counted when, divided by what area, and averaged over how much empty land. A density without its denominator is an opinion wearing a number. The Egyptian figures are not one harmonised series: national density divides population by total land area, delta density by governorate land area, and inhabited-area density by the small inhabited fraction. They are shown together to expose the denominator choice, with CAPMAS governorate tables as the subnational source.",
+     "body": "Population density divides people by area, and the choice of area quietly decides the conclusion. Egypt (Miṣr) averages roughly one hundred people per square kilometre nationally, yet most Egyptians live in the Nile valley and delta at densities many times higher, while the Western Desert is nearly empty. A national choropleth therefore describes almost nowhere in Egypt. The same distortion appears wherever settlement is linear or clustered: along the Senegal River, around Lake Victoria, or in the Ethiopian highlands. Honest density mapping uses small units, or better, dasymetric methods that place people only where settlement is plausible, excluding water, steep slopes, and protected land. Whenever a density figure is quoted, ask three questions: people counted when, divided by what area, and averaged over how much empty land.\n\nA density without its denominator is an opinion wearing a number. Worked check: at the delta figure of about 1,500 people per km², 1,000 km² holds about 1.5 million people (1,500 × 1,000); at the national figure of about 115 per km² the same area would hold only about 115,000 — the thirteen-fold gap (1,500 ÷ 115 ≈ 13) is the denominator choice, not a counting error. The Egyptian figures are not one harmonised series: national density divides population by total land area, delta density by governorate land area, and inhabited-area density by the small inhabited fraction. National and delta densities are charted together to expose the denominator choice, with CAPMAS governorate tables as the subnational source; no inhabited-area density figure is charted.",
      "sourceRefs": [
-      "un-wpp-2024"
+      "un-wpp-2024",
+      "capmas-egypt"
      ]
     },
     {
@@ -670,7 +666,7 @@
     },
     {
      "heading": "Urban hierarchies and the boundary problem",
-     "body": "Ranking cities seems factual until boundaries are compared. A municipality may cover only a historic core, a metropolitan area the whole commuting field, and an urban agglomeration the continuous built-up fabric; the same city can rank first under one definition and third under another. Lagos (Èkó) illustrates the wider problem: published populations differ by millions depending on whether the count is the state, the metropolitan area, or a modelled built-up extent, and on which census or estimate is trusted. Rank-size regularities, primate-city ratios, and urbanisation rates all inherit these choices. Cross-country urban comparisons add another layer, because national definitions of urban range from population thresholds to administrative status to density cut-offs, so a country can become more urban by reclassifying settlements without anyone moving. State the definition, boundary, and year with every urban figure, and prefer harmonised series when comparing across borders. City figures here come from the World Urbanization Prospects, not the World Population Prospects: the latter estimates national totals and contains no city series. Accra is the warning case — about 5.5 million is close to the Greater Accra Region census count (5.46 million in 2021), while the Accra Metropolitan District enumerated only about 284,000 people; quoting either number as “Accra” without naming the boundary commits the error this section teaches. Accra shows why the boundary must be named: the Accra Metropolitan District held about 284,000 people in 2021, the Greater Accra Region about 5.46 million in 2021, and the Degree of Urbanization city about 5.6 million in 2025; these are three different geographies, not three estimates of one city. Flow maps need a stated unit (people, tonnes, dollars or vehicles), a direction and a period, and dasymetric mapping redistributes counts from reporting units to inhabited land using ancillary data rather than shading whole districts uniformly.",
+     "body": "Ranking cities seems factual until boundaries are compared. A municipality may cover only a historic core, a metropolitan area the whole commuting field, and an urban agglomeration the continuous built-up fabric; the same city can rank first under one definition and third under another. Lagos (Èkó) illustrates the wider problem: published populations differ by millions depending on whether the count is the state, the metropolitan area, or a modelled built-up extent, and on which census or estimate is trusted. Rank-size regularities, primate-city ratios, and urbanisation rates all inherit these choices. Cross-country urban comparisons add another layer, because national definitions of urban range from population thresholds to administrative status to density cut-offs, so a country can become more urban by reclassifying settlements without anyone moving. State the definition, boundary, and year with every urban figure, and prefer harmonised series when comparing across borders.\n\nCity figures here come from the World Urbanization Prospects, not the World Population Prospects: the latter estimates national totals and contains no city series. Accra shows why the boundary must be named: the Accra Metropolitan District held about 284,000 people in 2021, the Greater Accra Region about 5.46 million in 2021, and the Degree of Urbanization city about 5.6 million in 2025; these are three different geographies, not three estimates of one city. Flow maps need a stated unit (people, tonnes, dollars or vehicles), a direction and a period, and dasymetric mapping redistributes counts from reporting units to inhabited land using ancillary data rather than shading whole districts uniformly.",
      "sourceRefs": [
       "un-wup-2025",
       "nijman-2020"
@@ -680,21 +676,23 @@
      "heading": "Flow maps: arrows are arguments",
      "body": "Flow maps show movement: trade, migration, remittances, river discharge, or airline passengers. Their arrows encode quantity in width, but readers also read length, colour, and direction as importance, so design choices argue. Three checks matter most. First, what is flowing, in what units: tonnes of copper, dollars of exports, and numbers of migrants produce different geographies for the same corridor. Second, is the flow gross or net: remittances into Senegal and investment out of Senegal can both be large while the net figure looks small. Third, what is missing: informal cross-border trade, unrecorded migration, and smuggled fuel rarely appear, yet they structure borderland economies from the Ghana–Burkina Faso frontier to the Horn. A flow map without units, year, and a note on unrecorded flows should be read as a sketch of an argument, not as measurement.",
      "sourceRefs": [
-      "unowas-2025"
+      "nijman-2020",
+      "jerven-2013"
      ]
     },
     {
      "heading": "Where regional data come from, and what they miss",
      "body": "Every regional statistic was produced by an institution for its own purposes. Censuses count residents on a night, or try to; civil registration counts births and deaths that families report; household surveys sample and model; satellites observe roofs, lights, and vegetation, from which people and incomes are inferred. Each method has known blind spots. Censuses undercount mobile pastoralists, undocumented migrants, and residents of informal settlements who fear eviction. National accounts miss much informal production, which is a large share of work in most African economies, so measured output per person understates activity and misstates its location. Morten Jerven's work on African development statistics shows how political incentives and thin statistical budgets can move headline growth figures. The response is not cynicism but provenance: name the producer, method, year, and known exclusions, and triangulate before building an argument on one series.",
      "sourceRefs": [
-      "un-wpp-2024"
+      "jerven-2013"
      ]
     },
     {
      "heading": "Worked comparison: two cities, three rankings",
-     "body": "Consider Accra (Nkran) and Abidjan. By municipal population, rankings follow administrative boundaries that were drawn for governance, not urban extent. Accra and Abidjan differ by about 0.2 million in these estimates, and without published uncertainty that difference is not ranked. By port throughput, Abidjan's lagoon harbour and Accra's Tema port tell a story about trade geography rather than resident population. By flood exposure, the ranking changes again, depending on how many residents occupy low-lying districts along the Odaw River or the Ébrié Lagoon. None of these rankings is the true one; each answers a different question with a different denominator, boundary, and vintage. The skill is matching the figure to the decision, and refusing precision the underlying counts cannot support.",
+     "body": "Consider Accra (Nkran) and Abidjan. By municipal population, rankings follow administrative boundaries that were drawn for governance, not urban extent. On the harmonised Degree of Urbanization definition for 2025, Abidjan (about 6.6 million) exceeds Accra (about 5.6 million) by about 1.0 million — a worked check: 6.6 − 5.6 = 1.0, and the ratio 6.6 ÷ 5.6 ≈ 1.18, so Abidjan is roughly a fifth larger on that definition, not equal to Accra. A primacy ratio works the same way: divide the largest city by the second city on one definition and year before calling a system primate.\n\nBy port throughput, Abidjan's lagoon harbour and Accra's Tema port tell a story about trade geography rather than resident population. By flood exposure, the ranking changes again, depending on how many residents occupy low-lying districts along the Odaw River or the Ébrié Lagoon. None of these rankings is the true one; each answers a different question with a different denominator, boundary, and vintage. The skill is matching the figure to the decision, and refusing precision the underlying counts cannot support.",
      "sourceRefs": [
-      "un-wup-2025"
+      "un-wup-2025",
+      "ghana-census-2021"
      ]
     },
     {
@@ -710,21 +708,23 @@
      "term": "Population density",
      "definition": "People divided by area; the result depends critically on which area is used as the denominator and how much empty land it contains.",
      "sourceRefs": [
-      "un-wpp-2024"
+      "capmas-egypt",
+      "nijman-2020"
      ]
     },
     {
      "term": "Dasymetric mapping",
      "definition": "Refining density by placing population only where settlement is plausible, excluding water, steep or protected land.",
      "sourceRefs": [
-      "un-wpp-2024"
+      "nijman-2020"
      ]
     },
     {
      "term": "Rate",
      "definition": "A count divided by the population at risk, allowing comparison between places of different size; volatile in small populations.",
      "sourceRefs": [
-      "un-wpp-2024"
+      "ghana-census-2021",
+      "nijman-2020"
      ]
     },
     {
@@ -738,6 +738,7 @@
      "term": "Urban agglomeration",
      "definition": "The continuous built-up area of a city, regardless of administrative boundaries; one of several competing city definitions.",
      "sourceRefs": [
+      "un-wup-2025",
       "nijman-2020"
      ]
     },
@@ -759,14 +760,14 @@
      "term": "Informal economy",
      "definition": "Production and work outside formal registration and taxation, large in many regions and partly invisible to national accounts.",
      "sourceRefs": [
-      "world-bank-wdi"
+      "jerven-2013"
      ]
     }
    ],
    "maps": [
     {
      "id": "framing-density-egypt",
-     "title": "Density depends on the denominator: Egypt nationally and in the Nile valley and delta",
+     "title": "Egypt: national, delta-governorate and Western Desert densities (locator and chart)",
      "kind": "locator",
      "highlightRegions": [
       "Egypt",
@@ -777,90 +778,89 @@
       {
        "label": "Egypt, national density (approx.)",
        "value": 115,
-       "unit": "people per km2 (2024)"
+       "unit": "people per km2 (2024)",
+       "sourceRef": "capmas-egypt"
       },
       {
        "label": "Nile delta governorates (approx.)",
        "value": 1500,
-       "unit": "people per km2 (2024)"
+       "unit": "people per km2 (2024)",
+       "sourceRef": "capmas-egypt"
       },
       {
        "label": "Western Desert (approx.)",
        "value": 1,
-       "unit": "people per km2 (2024)"
+       "unit": "people per km2 (2024)",
+       "sourceRef": "capmas-egypt"
       }
      ],
-     "claim": "National density averages crowded valley and empty desert into a figure true of almost nowhere.",
+     "claim": "Highlighted states locate the places named in the title; charted values are Egypt, national density, Nile delta governorates, Western Desert. Context from the text, not drawn: National density averages crowded valley and empty desert into a figure true of almost nowhere.",
      "sourceRef": "capmas-egypt",
-     "dataSource": "Natural Earth 5.2.0 1:10m Admin-0 (ISO/ADM0_A3 join, point markers for small states); United Nations presentation governs where it differs from the Natural Earth default; contested presentation in boundary note) for boundaries and highlight. Thematic/chart data: CAPMAS governorate population and area tables (subnational density, governorate land-area denominator) and WPP 2024 national total (total-land-area denominator); the three values use different denominators and are not one series. Render fallback: any highlightRegions name with no match in Natural Earth 5.2.0 1:10m Admin-0 (ISO/ADM0_A3 join, point markers for small states). Highlighted places whose polygons render under about 10 px across are drawn as a point marker with a direct label, plus an inset where markers would collide; the label, not colour alone, carries the identification. If the thematic dataset or its geometry join is unavailable, render locator plus chart only: whole countries are never filled with a value measured for part of them, and unshaded states are labelled as no data. Rendered figure: locator highlight plus chart only — no country shading are drawn from these inputs; any thematic layer named here is a specification for a future joined dataset, not what the figure shows.",
-     "license": "Geometry: Natural Earth 5.2.0 1:10m Admin-0, public domain; governorate values cited from CAPMAS tables with acknowledgement, no governorate geometry reproduced; national density from UN World Population Prospects 2024, CC BY 3.0 IGO.",
-     "attribution": "Made with Natural Earth (public domain). Data: Central Agency for Public Mobilization and Statistics (CAPMAS), Egypt (governorate densities); United Nations Population Division (2024) World Population Prospects 2024 (national density). Boundaries and names do not imply endorsement.",
+     "dataSource": "Natural Earth 110m Admin 0 Countries (public domain) for boundaries and highlights. Plotted values: Central Agency for Public Mobilization and Statistics, Egypt (2024) Egypt in Figures and governorate population estimates.",
+     "license": "Geometry: Natural Earth 110m Admin 0 Countries, public domain; Data (capmas-egypt): values cited as facts with attribution.",
+     "attribution": "Made with Natural Earth (public domain). Data: Central Agency for Public Mobilization and Statistics, Egypt (2024) Egypt in Figures and governorate population estimates.. Boundaries and names do not imply endorsement.",
      "projection": "Africa Albers Equal Area (equal-area)",
-     "normalization": "People per square kilometre with denominators stated and not merged into one series: national density over total land area (WPP 2024), delta density over governorate land area (CAPMAS), desert density over total land area. Inhabited-area density would be far higher and is a different measure.",
-     "classBreaks": "None — locator plus chart; the three densities use different denominators and no governorate is shaded.",
-     "boundaryNote": "United Nations presentation with Natural Earth geometry (version 5.2.0, 1:10m Admin-0, joined by ISO/ADM0_A3 code; small states by labelled point markers). Taiwan is labelled Taiwan as a stated exception to United Nations statistical naming. Dashed-plus-hatched means contested status, dash-dot means a line of control, and dotted means an attributed claim; none is a surveyed boundary. Overrides dated 31 December 2026 cover Western Sahara, Somaliland, Palestine, Kosovo, Cyprus, Kashmir, Crimea and the four 2022-claimed Ukrainian oblasts, and Antarctic claim sectors are not drawn. Positions are attributed in prose and imply no endorsement of legal status.",
+     "normalization": "All densities are CAPMAS-based for 2024 with denominators stated: national population over total land area, delta governorates over governorate land area, and Western Desert over Western Desert land area. Values span three orders of magnitude, so read labels, not bar lengths. Highlighted places are locators only; no choropleth shading, flow arrows, elevation shading, proportional symbols or route lines are drawn, and the chart shows labelled values only.",
+     "classBreaks": "None — no classified quantitative variable",
+     "boundaryNote": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill does not extend across it) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea and the four claimed oblasts take Ukraine's fill and highlight, never Russia's. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
      "sourceRefs": [
       "capmas-egypt",
-      "un-wpp-2024",
       "natural-earth"
      ],
-     "renderFallback": "Highlighted areas are matched by ISO 3166-1 alpha-3 / Natural Earth ADM0_A3 code against Natural Earth 5.2.0 1:10m Admin-0 countries and map units; display names are labels only. States too small to read as polygons, and French Guiana as a department of France, are shown by labelled point markers so no highlighted place is silently dropped.",
+     "renderFallback": "Highlighted places resolve against the Natural Earth 110m Admin 0 basemap (small highlighted states are shown by labelled point markers, not country polygons); display names are labels only. A highlighted place too small to read as a polygon is shown by a labelled point marker so it is not silently dropped. Point markers are labels on the basemap, not a separate point dataset, and no separate point layer is used or licensed.",
      "highlightDisplayNames": {
       "Egypt": "Egypt",
       "Sudan": "Sudan",
       "Libya": "Libya"
      },
-     "altText": "Density depends on the denominator: Egypt nationally and in the Nile valley and delta. Highlighted: Egypt, Sudan, Libya. Chart values — Egypt, national density (approx.) 115 people per km2 (2024); Nile delta governorates (approx.) 1500 people per km2 (2024); Western Desert (approx.) 1 people per km2 (2024). Claim: National density averages crowded valley and empty desert into a figure true of almost nowhere. Direct labels, not colour alone, identify highlighted places."
+     "altText": "Egypt: national, delta-governorate and Western Desert densities (locator and chart). Highlighted: Egypt, Sudan, Libya. Chart values — Egypt, national density (approx.) 115 people per km2 (2024); Nile delta governorates (approx.) 1500 people per km2 (2024); Western Desert (approx.) 1 people per km2 (2024). Claim: Highlighted states locate the places named in the title; charted values are Egypt, national density, Nile delta governorates, Western Desert. Context from the text, not drawn: National density averages crowded valley and empty desert into a figure true of almost nowhere. Direct labels, not colour alone, identify highlighted places."
     },
     {
      "id": "framing-city-definitions",
-     "title": "City size depends on the boundary: Lagos, Accra and Abidjan agglomerations compared (locator and chart)",
-     "kind": "diagram",
+     "title": "Accra: population under three definitions (locator and chart)",
+     "kind": "locator",
      "highlightRegions": [
-      "Nigeria",
-      "Ghana",
-      "Ivory Coast"
+      "Ghana"
      ],
      "chartData": [
       {
-       "label": "Lagos city, Degree of Urbanization (approx.)",
-       "value": 12.8,
-       "unit": "million people, city (Degree of Urbanization, 2025)",
-       "sourceRef": "un-wup-2025"
+       "label": "Accra Metropolitan District",
+       "value": 0.284,
+       "unit": "million people (2021 census)",
+       "sourceRef": "ghana-census-2021"
+      },
+      {
+       "label": "Greater Accra Region",
+       "value": 5.46,
+       "unit": "million people (2021 census)",
+       "sourceRef": "ghana-census-2021"
       },
       {
        "label": "Accra city, Degree of Urbanization (approx.)",
        "value": 5.6,
        "unit": "million people, city (Degree of Urbanization, 2025)",
        "sourceRef": "un-wup-2025"
-      },
-      {
-       "label": "Abidjan city, Degree of Urbanization (approx.)",
-       "value": 6.6,
-       "unit": "million people, city (Degree of Urbanization, 2025)",
-       "sourceRef": "un-wup-2025"
       }
      ],
-     "claim": "Rankings change with boundary definition and vintage; one harmonised city definition is shown, and Accra’s region, district and urban-centre figures are kept apart.",
-     "sourceRef": "un-wup-2025",
-     "dataSource": "Natural Earth 5.2.0 1:10m Admin-0 (ISO/ADM0_A3 join, point markers for small states); United Nations presentation governs where it differs from the Natural Earth default; contested presentation in boundary note) for boundaries and highlight. Thematic/chart data: chart values as cited; highlight is locator only and implies no uniform value across highlighted countries. Render fallback: any highlightRegions name with no match in Natural Earth 5.2.0 1:10m Admin-0 (ISO/ADM0_A3 join, point markers for small states). Highlighted places whose polygons render under about 10 px across are drawn as a point marker with a direct label, plus an inset where markers would collide; the label, not colour alone, carries the identification.",
-     "license": "Geometry: Natural Earth 5.2.0 1:10m Admin-0, public domain; Data (un-wup-2025): UN population data CC BY 3.0 IGO.",
-     "attribution": "Made with Natural Earth (public domain). Data: United Nations DESA, Population Division (2025) World Urbanization Prospects 2025. Boundaries and names do not imply endorsement.",
-     "projection": "Diagram — no map projection (any locator inset uses the regional equal-area projection named in the figure note)",
-     "normalization": "World Urbanization Prospects 2025 Degree of Urbanization estimates for 2024 under one definition. Accra’s figure is an urban-centre estimate: it is not the Greater Accra Region census count (5.46 million, 2021) and not the Accra Metropolitan District (about 284,000, 2021); the three boundaries must not be interchanged; no uncertainty estimates are published with these figures here, so the Accra–Abidjan difference is not ranked. No thematic layer is drawn; the values named here are charted or stated in the chart note only.",
-     "classBreaks": "None - locator plus chart; no thematic classes, flow arrows, elevation shading or proportional symbols are drawn in this figure.",
-     "boundaryNote": "United Nations presentation with Natural Earth geometry (version 5.2.0, 1:10m Admin-0, joined by ISO/ADM0_A3 code; small states by labelled point markers). Taiwan is labelled Taiwan as a stated exception to United Nations statistical naming. Dashed-plus-hatched means contested status, dash-dot means a line of control, and dotted means an attributed claim; none is a surveyed boundary. Overrides dated 31 December 2026 cover Western Sahara, Somaliland, Palestine, Kosovo, Cyprus, Kashmir, Crimea and the four 2022-claimed Ukrainian oblasts, and Antarctic claim sectors are not drawn. Positions are attributed in prose and imply no endorsement of legal status.",
+     "claim": "Highlighted states locate the places named in the title; charted values are Accra Metropolitan District, Greater Accra Region, Accra city, Degree of Urbanization. Context from the text, not drawn: The same city name covers a metropolitan district, a region and a modelled urban centre; the figures are not interchangeable.",
+     "sourceRef": "ghana-census-2021",
+     "dataSource": "Natural Earth 110m Admin 0 Countries (public domain) for boundaries and highlights. Plotted values: Ghana Statistical Service (2021) Population and Housing Census.; United Nations DESA, Population Division (2025) World Urbanization Prospects 2025.",
+     "license": "Geometry: Natural Earth 110m Admin 0 Countries, public domain; Data (ghana-census-2021): values cited as facts with attribution; no figure, text or geometry reproduced; Data (un-wup-2025): CC BY 3.0 IGO..",
+     "attribution": "Made with Natural Earth (public domain). Data: Ghana Statistical Service (2021) Population and Housing Census.; United Nations DESA, Population Division (2025) World Urbanization Prospects 2025.. Boundaries and names do not imply endorsement.",
+     "projection": "Africa Albers Equal Area (equal-area)",
+     "normalization": "Each bar uses the definition and year in its label: 2021 census district and region, and 2025 Degree of Urbanization city. Read labels, not bar lengths alone. Highlighted places are locators only; no choropleth shading, flow arrows, elevation shading, proportional symbols or route lines are drawn, and the chart shows labelled values only.",
+     "classBreaks": "None — no classified quantitative variable",
+     "boundaryNote": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill does not extend across it) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea and the four claimed oblasts take Ukraine's fill and highlight, never Russia's. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
      "sourceRefs": [
+      "ghana-census-2021",
       "un-wup-2025",
       "natural-earth"
      ],
-     "renderFallback": "Highlighted areas are matched by ISO 3166-1 alpha-3 / Natural Earth ADM0_A3 code against Natural Earth 5.2.0 1:10m Admin-0 countries and map units; display names are labels only. States too small to read as polygons, and French Guiana as a department of France, are shown by labelled point markers so no highlighted place is silently dropped.",
+     "renderFallback": "Highlighted places resolve against the Natural Earth 110m Admin 0 basemap (small highlighted states are shown by labelled point markers, not country polygons); display names are labels only. A highlighted place too small to read as a polygon is shown by a labelled point marker so it is not silently dropped. Point markers are labels on the basemap, not a separate point dataset, and no separate point layer is used or licensed.",
      "highlightDisplayNames": {
-      "Nigeria": "Nigeria",
-      "Ghana": "Ghana",
-      "Ivory Coast": "Côte d’Ivoire"
+      "Ghana": "Ghana"
      },
-     "altText": "City size depends on the boundary: Lagos, Accra and Abidjan agglomerations compared. Highlighted: Nigeria, Ghana, Côte d’Ivoire. Chart values — Lagos city, Degree of Urbanization (approx.) 16 million people (2024); Accra city, Degree of Urbanization (approx.) 5.5 million people (2024); Abidjan city, Degree of Urbanization (approx.) 5.7 million people (2024). Claim: Rankings change with boundary definition and vintage; one harmonised city definition is shown, and Accra’s region, district and urban-centre figures are kept apart. Direct labels, not colour alone, identify highlighted places."
+     "altText": "Accra: population under three definitions (locator and chart). Highlighted: Ghana. Chart values — Accra Metropolitan District 0.284 million people (2021 census); Greater Accra Region 5.46 million people (2021 census); Accra city, Degree of Urbanization (approx.) 5.6 million people, city (Degree of Urbanization, 2025). Claim: Highlighted states locate the places named in the title; charted values are Accra Metropolitan District, Greater Accra Region, Accra city, Degree of Urbanization. Context from the text, not drawn: The same city name covers a metropolitan district, a region and a modelled urban centre; the figures are not interchangeable. Direct labels, not colour alone, identify highlighted places."
     }
    ],
    "cards": [
@@ -868,21 +868,21 @@
      "front": "What is meant by population density?",
      "back": "People divided by area; the result depends critically on which area is used as the denominator and how much empty land it contains.",
      "sourceRefs": [
-      "un-wpp-2024"
+      "nijman-2020"
      ]
     },
     {
      "front": "What is meant by dasymetric mapping?",
      "back": "Refining density by placing population only where settlement is plausible, excluding water, steep or protected land.",
      "sourceRefs": [
-      "un-wpp-2024"
+      "nijman-2020"
      ]
     },
     {
      "front": "What is meant by rate?",
      "back": "A count divided by the population at risk, allowing comparison between places of different size; volatile in small populations.",
      "sourceRefs": [
-      "un-wpp-2024"
+      "nijman-2020"
      ]
     },
     {
@@ -939,14 +939,14 @@
     {
      "question": "Egypt's national density is about one hundred per square kilometre, yet the delta is far denser. The lesson is:",
      "options": [
-      "The denominator hides where people actually live",
       "National density figures are always fabricated",
-      "Deserts should be excluded from every map",
-      "Delta populations should not be counted at all in any district"
+      "The denominator hides where people actually live",
+      "Deserts should be excluded from every density map",
+      "Delta populations should be excluded from national totals"
      ],
-     "answerIndex": 0,
+     "answerIndex": 1,
      "explanation": "Averaging over the empty Western Desert produces a figure describing almost nowhere in Egypt.",
-     "claimRef": "density-denominator",
+     "claimRef": "density-the-denominator-decides-the-story",
      "mapRef": null,
      "sourceRefs": [
       "un-wpp-2024"
@@ -958,11 +958,11 @@
       "The urban share of the two populations",
       "The accuracy of the two national censuses",
       "The very different sizes of the two populations",
-      "The The quality of care in the two health systems"
+      "The quality of care in the two health systems"
      ],
      "answerIndex": 2,
      "explanation": "Counts scale with population size; rates per population at risk are needed for comparison.",
-     "claimRef": "counts-rates",
+     "claimRef": "counts-rates-and-the-size-trap",
      "mapRef": null,
      "sourceRefs": [
       "un-wpp-2024"
@@ -971,14 +971,14 @@
     {
      "question": "A city's formal-employment share rises while formal jobs stay flat. A likely explanation is:",
      "options": [
-      "Informal work collapsed, shrinking the denominator",
       "The census boundary was redrawn that year",
       "Workers moved into the informal sector",
+      "Informal work collapsed, shrinking the denominator",
       "The rate was computed with equal areas"
      ],
-     "answerIndex": 0,
+     "answerIndex": 2,
      "explanation": "Shares move when either part moves; reporting count, rate and denominator together reveals which.",
-     "claimRef": "share-denominator",
+     "claimRef": "counts-rates-and-the-size-trap",
      "mapRef": null,
      "sourceRefs": [
       "jerven-2013"
@@ -989,12 +989,12 @@
      "options": [
       "Which boundary and year each figure uses",
       "Whether the city is a primate city",
-      "Which source uses the largest printed typeface",
-      "How many languages the source prints"
+      "Which source has the longest bibliography",
+      "Whether the city is a primate city in its system"
      ],
      "answerIndex": 0,
      "explanation": "Municipality, metropolitan area and built-up extent give different populations for the same city.",
-     "claimRef": "urban-boundary",
+     "claimRef": "urban-hierarchies-and-the-boundary-problem",
      "mapRef": null,
      "sourceRefs": [
       "un-wup-2025"
@@ -1004,16 +1004,16 @@
      "question": "On a trade flow map, arrow widths show export value. A reader who treats width as tonnage commits:",
      "options": [
       "A vernacular error about regional naming",
+      "A units error about what is actually flowing",
       "An ecological fallacy about group income averages",
-      "A projection error about equal areas",
-      "A units error about what is actually flowing"
+      "A projection error about equal areas"
      ],
-     "answerIndex": 3,
+     "answerIndex": 1,
      "explanation": "Value, weight and headcounts produce different geographies; units must be stated and read.",
-     "claimRef": "flow-units",
+     "claimRef": "flow-maps-arrows-are-arguments",
      "mapRef": null,
      "sourceRefs": [
-      "world-bank-wdi"
+      "nijman-2020"
      ]
     },
     {
@@ -1021,28 +1021,28 @@
      "options": [
       "The national figure should be quoted alone",
       "The delta figure must be a printing error",
-      "Small units or dasymetric methods are needed",
-      "Density mapping should be abandoned entirely"
+      "Density mapping should be abandoned entirely",
+      "Small units or dasymetric methods are needed"
      ],
-     "answerIndex": 2,
+     "answerIndex": 3,
      "explanation": "Where settlement is clustered, refined denominators reveal the pattern national averages hide.",
-     "claimRef": "density-map",
+     "claimRef": "density-the-denominator-decides-the-story",
      "mapRef": "framing-density-egypt",
      "sourceRefs": [
-      "capmas-2024"
+      "capmas-egypt"
      ]
     },
     {
      "question": "Censuses tend to undercount which groups most systematically?",
      "options": [
-      "Civil servants in the national capital",
       "Mobile pastoralists and undocumented migrants",
-      "Students enrolled in public regional universities",
+      "Civil servants in the national capital",
+      "Students in public universities in the capital",
       "Registered voters in formal suburbs"
      ],
-     "answerIndex": 1,
+     "answerIndex": 0,
      "explanation": "Mobility, fear of eviction and lack of documents all reduce census coverage for these groups.",
-     "claimRef": "census-blind-spots",
+     "claimRef": "where-regional-data-come-from-and-what-they-miss",
      "mapRef": null,
      "sourceRefs": [
       "jerven-2013"
@@ -1053,12 +1053,12 @@
      "options": [
       "Triangulation across independent sources",
       "Dasymetric refinement of the denominator",
-      "Precision theatre beyond the data's accuracy",
-      "Honest rounding of an uncertain urban estimate"
+      "Honest rounding of an uncertain urban estimate",
+      "Precision theatre beyond the data's accuracy"
      ],
-     "answerIndex": 2,
+     "answerIndex": 3,
      "explanation": "Digits beyond the error range perform certainty the underlying counts do not contain.",
-     "claimRef": "precision-theatre",
+     "claimRef": "common-errors-precision-theatre-and-stale-vintages",
      "mapRef": null,
      "sourceRefs": [
       "un-wup-2025"
@@ -1082,7 +1082,8 @@
      "rubric": "Rubric: pattern described from the maps before explanation; mechanism named, not just correlation; at least two places compared; data limits and boundary or naming attribution stated where relevant; conclusion follows from evidence presented.",
      "modelAnswer": "The design states what flows and in what units, shows gross flows or justifies netting, dates the data, and carries a visible note that informal and unrecorded movement is excluded.",
      "sourceRefs": [
-      "world-bank-wdi"
+      "nijman-2020",
+      "jerven-2013"
      ],
      "checkerSpec": null
     }
@@ -1091,8 +1092,8 @@
     {
      "id": "nijman-2020",
      "citation": "Nijman, J., Shin, M. and Muller, P. O. (2020) Geography: Realms, Regions, and Concepts, 18th ed. Wiley.",
-     "locator": "Realm and region framework; Africa realms chapters",
-     "vintage": "2020 edition; values as published for the stated year"
+     "locator": "Realm and region framework; Africa realms chapters; general regional context only, not post-2020 events or current statistics (no chapter or page locator is recorded)",
+     "vintage": "2020 edition"
     },
     {
      "id": "un-wpp-2024",
@@ -1103,15 +1104,15 @@
     {
      "id": "world-bank-wdi",
      "citation": "World Bank (2025) World Development Indicators.",
-     "locator": "Country series for population, GDP, trade, remittances, urban share and energy use, indicator and year as labelled; not a source for river length, mineral tonnage or crop output. https://databank.worldbank.org/source/world-development-indicators",
+     "locator": "Country series (population, GDP, trade, remittances, urban share, energy use and forest area), indicator and year as labelled. https://databank.worldbank.org/source/world-development-indicators",
      "vintage": "2025 release; observation years as labelled"
     },
     {
      "id": "natural-earth",
-     "citation": "Natural Earth (2022) Natural Earth vector data, version 5.2.0, 1:10m Admin-0 countries and map units, with 1:110m for small-scale context.",
-     "locator": "De facto country geometry joined by ISO 3166-1 alpha-3 / Natural Earth ADM0_A3 code, not display name; small states also shown by labelled point markers. Public domain. https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
-     "vintage": "Version 5.2.0 (2 June 2022); geometry is de facto and does not settle contested status",
-     "url": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/"
+     "citation": "Natural Earth. Natural Earth 110m Admin 0 Countries (public domain).",
+     "locator": "110m Admin 0 Countries country polygons; small states absent from the polygons are shown as labelled point markers. Boundaries and names do not imply endorsement. https://www.naturalearthdata.com/",
+     "vintage": "110m Admin 0 Countries; de facto geometry, not a settlement of contested status",
+     "url": "https://www.naturalearthdata.com/"
     },
     {
      "id": "jerven-2013",
@@ -1122,33 +1123,21 @@
     {
      "id": "un-wup-2025",
      "citation": "United Nations DESA, Population Division (2025) World Urbanization Prospects 2025.",
-     "locator": "File 21 city populations under the Degree of Urbanization: contiguous 1 km2 cells at at least 1,500 people/km2, total at least 50,000; 2025 city estimates as labelled, not municipal or metropolitan-region boundaries. CC BY 3.0 IGO. https://population.un.org/wup/downloads",
+     "locator": "File 21 city populations under the Degree of Urbanization: contiguous 1 km2 cells at least 1,500 people/km2, total at least 50,000; 2025 city estimates as labelled, not municipal or metropolitan-region boundaries. CC BY 3.0 IGO. https://population.un.org/wup/downloads",
      "vintage": "2025 revision, released 18 November 2025; 2025 estimates",
      "url": "https://population.un.org/wup/downloads"
     },
     {
      "id": "capmas-egypt",
-     "citation": "Central Agency for Public Mobilization and Statistics (CAPMAS), Egypt, governorate population and area tables.",
-     "locator": "Governorate populations and land areas used for subnational density; inhabited-area density uses inhabited area, not total land area, as denominator.",
-     "vintage": "Latest published CAPMAS estimates as cited"
+     "citation": "Central Agency for Public Mobilization and Statistics, Egypt (2024) Egypt in Figures and governorate population estimates.",
+     "locator": "National and governorate population estimates for 1 January 2024 and land areas used for national, delta-governorate and Western Desert densities, with denominators stated in the chart normalization; Governorate population estimates for 1 January 2024 used for Nile Delta density; national totals are not substituted for governorate density.",
+     "vintage": "2024 estimates, reference date 1 January 2024"
     },
     {
      "id": "ghana-census-2021",
      "citation": "Ghana Statistical Service (2021) Population and Housing Census.",
      "locator": "Greater Accra Region population 5.46 million; Accra Metropolitan District separately enumerated — region, district and agglomeration are different boundaries.",
      "vintage": "2021 census"
-    },
-    {
-     "id": "unowas-2025",
-     "citation": "United Nations Security Council (2025) Activities of the United Nations Office for West Africa and the Sahel, S/2025/771.",
-     "locator": "Security and humanitarian situation in the central Sahel and Lake Chad basin, 1 August to 28 November 2025. https://documents.un.org/doc/UNDOC/GEN/N25/319/15/PDF/N2531915.PDF",
-     "vintage": "28 November 2025 report"
-    },
-    {
-     "id": "capmas-2024",
-     "citation": "Central Agency for Public Mobilization and Statistics, Egypt (2024) Egypt in Figures and governorate population estimates.",
-     "locator": "Governorate population estimates for 1 January 2024 used for Nile Delta density; national totals are not substituted for governorate density. https://www.capmas.gov.eg/",
-     "vintage": "2024 estimates, reference date 1 January 2024"
     }
    ],
    "lecture": {
@@ -1280,7 +1269,8 @@
    "codeReason": "Regional synthesis unit: assessment is map reading, comparison and rubric-judged explanation; code is taught in the GIS and spatial-data sections and applied here through rendered maps and chart data.",
    "entrySourceRefs": [
     "un-wup-2025"
-   ]
+   ],
+   "_f": "/home/hatch/workspace/geography-site/content/22-regional-framing.json"
   }
  ]
 }

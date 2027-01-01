@@ -29,14 +29,14 @@
     },
     {
      "heading": "Ellipsoid, geoid, and why heights differ",
-     "body": "The ellipsoid is a mathematical convenience, not the surface anyone stands on. The geoid is the surface of equal gravity that mean sea level would follow if extended under the continents; it bulges and dips by tens of metres relative to the ellipsoid because rock density varies. Satellite positioning receivers report height above the ellipsoid by default, while flood engineers in the Ganges-Brahmaputra delta need height above a sea-level datum, because water flows downhill relative to gravity, not relative to an ellipsoid. The difference between the two heights, the geoid undulation, must be applied before the numbers mean anything for inundation. Horizontal positions have a parallel subtlety: a datum is realised through a reference frame, a set of precisely measured station coordinates at a stated epoch. Continents move centimetres per year, so a rigorous coordinate for a survey mark in Wellington or Reykjavik carries a date as well as a position.",
+     "body": "The ellipsoid is a mathematical convenience, not the surface anyone stands on. The geoid is an equipotential surface of Earth's gravity field — a surface of equal gravitational potential, including the rotational contribution — that mean sea level would follow if extended under the continents; gravitational acceleration need not have the same magnitude everywhere on it. It bulges and dips by tens of metres relative to the ellipsoid because rock density varies. With ellipsoidal height h, orthometric (sea-level) height H and geoid undulation N, the approximate relation is H = h − N, with the sign of N fixed by the stated convention. Satellite positioning receivers report height above the ellipsoid by default, while flood engineers in the Ganges-Brahmaputra delta need height above a sea-level datum, because water flows downhill relative to gravity, not relative to an ellipsoid. The difference between the two heights, the geoid undulation, must be applied before the numbers mean anything for inundation. Horizontal positions have a parallel subtlety: a datum is realised through a reference frame, a set of precisely measured station coordinates at a stated epoch. Continents move centimetres per year, so a rigorous coordinate for a survey mark in Wellington or Reykjavik carries a date as well as a position.",
      "sourceRefs": [
       "slocum2023"
      ]
     },
     {
      "heading": "Latitude, longitude, and the degree trap",
-     "body": "Latitude and longitude are angles, and angles are not distances. One degree of latitude is roughly 111 kilometres everywhere, but one degree of longitude shrinks with the cosine of latitude: about 111 kilometres at the equator, about 96 kilometres in Cairo near 30 degrees north, and about 57 kilometres in Stockholm near 59 degrees north. Treating degrees as if they were square units therefore stretches east-west distances at high latitudes and corrupts any area, buffer, or density computed directly from them. This is why analysis is done in a projected coordinate system with metre units chosen for the study area, while storage and exchange commonly stay in WGS84 latitude and longitude. The order of the pair also matters: most geographic data formats write longitude first, then latitude, matching x then y, while many human conventions say latitude first. Swapping them can move a point silently: Nairobi at 1.29 degrees south, 36.82 degrees east, read as latitude 36.82, longitude minus 1.29, plots in the western Mediterranean with no error message. Some swaps are caught because a longitude above 90 degrees cannot be a latitude — Jakarta's 106.85 degrees east, swapped, is invalid — which is why range checks catch only some axis-order errors.",
+     "body": "Latitude and longitude are angles, and angles are not distances. One degree of latitude is roughly 111 kilometres everywhere, but one degree of longitude shrinks with the cosine of latitude: about 111 kilometres at the equator, about 96 kilometres in Cairo near 30 degrees north, and about 57 kilometres in Stockholm near 59 degrees north. Treating degrees as if they were square units therefore stretches east-west distances at high latitudes and corrupts any area, buffer, or density computed directly from them. Analysis therefore needs either a projected coordinate system with metre units chosen for the study area or ellipsoidal/geodesic calculations that work correctly from geographic coordinates; storage and exchange commonly stay in WGS84 latitude and longitude. Treating degrees as square units is the error, not using geographic coordinates as such. The order of the pair also matters: most geographic data formats write longitude first, then latitude, matching x then y, while many human conventions say latitude first. Swapping them can move a point silently: Nairobi at 1.29 degrees south, 36.82 degrees east, read as latitude 36.82, longitude minus 1.29, plots in the western Mediterranean with no error message. Some swaps are caught because a longitude above 90 degrees cannot be a latitude — Jakarta's 106.85 degrees east, swapped, is invalid — which is why range checks catch only some axis-order errors.",
      "sourceRefs": [
       "slocum2023",
       "longley2015"
@@ -44,7 +44,7 @@
     },
     {
      "heading": "What a projection preserves, and what it sacrifices",
-     "body": "No flat map can preserve area, shape, distance, and direction everywhere at once; that is a theorem about curved surfaces, not a software limitation. Projections are classified by what they preserve. Equal-area projections keep relative areas correct, which matters when comparing the size of Brazil with Indonesia or shading countries by a rate. Conformal projections preserve local angles and shapes, which matters for navigation and for large-scale topographic mapping. Equidistant projections preserve distance from one or two chosen points or along chosen lines. Azimuthal projections preserve direction from a centre point. Every projection also has a geometry of construction, cylindrical, conic, or azimuthal, and parameters such as standard parallels where scale is true. Distortion grows away from those lines or points, so a projection that behaves well for Kenya, straddling the equator, may behave badly for Chile, stretching 39 degrees of latitude.",
+     "body": "No flat map can preserve area, shape, distance, and direction everywhere at once; that is a theorem about curved surfaces, not a software limitation. Projections are classified by what they preserve. Equal-area projections keep relative areas correct, which matters when comparing the size of Brazil with Indonesia or shading countries by a rate. Conformal projections preserve local angles and shapes, which matters for navigation and for large-scale topographic mapping. Equidistant projections preserve distance from one or two chosen points or along chosen lines. Azimuthal projections preserve direction from a centre point. Projections also have a geometry of construction. Common families are cylindrical, conic and azimuthal; others, such as the pseudocylindrical Equal Earth projection used for this course's locators, do not fit those three families. Parameters such as standard parallels mark where scale is true. Distortion grows away from those lines or points, so a projection that behaves well for Kenya, straddling the equator, may behave badly for Chile, stretching 39 degrees of latitude.",
      "sourceRefs": [
       "slocum2023",
       "savric2019"
@@ -52,7 +52,7 @@
     },
     {
      "heading": "Reading metadata before trusting coordinates",
-     "body": "A coordinate pair without metadata is only two numbers. Before using any dataset, read its coordinate reference system: datum, ellipsoid, projection and parameters if projected, units, axis order, and epoch if given. In practice this is recorded as an EPSG code, such as EPSG:4326 for WGS84 latitude-longitude, or as a well-known text string. The checks are cheap and decisive. Plot the data against a known coastline. Confirm that a known city falls where it should: Nairobi near 1.29 degrees south, 36.82 degrees east; Jakarta near 6.2 degrees south, 106.85 degrees east. Check the numeric ranges: projected metres are usually hundreds of thousands, while degrees are under 180. If a layer of Peruvian districts lands in the Atlantic, suspect swapped axes or coordinates read in the wrong units or projection before suspecting the data: a datum shift alone moves points by metres to hundreds of metres, not across an ocean. Reprojection, done explicitly with a tool such as PROJ through QGIS or Python, is a transformation with a stated source and target; merely relabelling a layer's coordinate system changes nothing but the label.",
+     "body": "A coordinate pair without metadata is only two numbers. Before using any dataset, read its coordinate reference system: datum, ellipsoid, projection and parameters if projected, units, axis order, and epoch if given. In practice this is recorded as an EPSG code, such as EPSG:4326 for WGS84 latitude-longitude, or as a well-known text string. The checks are cheap and decisive. Plot the data against a known coastline. Confirm that a known city falls where it should: Nairobi near 1.29 degrees south, 36.82 degrees east; Jakarta near 6.2 degrees south, 106.85 degrees east. Check the numeric ranges: projected metres are usually hundreds of thousands, while degrees are under 180. If a layer of Peruvian districts plots at far southern latitudes, suspect swapped latitude and longitude; if it collapses near 0 degrees, 0 degrees in the Atlantic, suspect coordinates read in the wrong units or projection. Either way, check the coordinate handling before suspecting the data: a datum shift alone moves points by metres to hundreds of metres, not across an ocean. Reprojection, done explicitly with a tool such as PROJ through QGIS or Python, is a transformation with a stated source and target; merely relabelling a layer's coordinate system changes nothing but the label.",
      "sourceRefs": [
       "longley2015",
       "slocum2023"
@@ -67,7 +67,7 @@
     },
     {
      "heading": "Common errors",
-     "body": "Common errors: computing areas or buffers in degrees; assuming every latitude-longitude dataset uses WGS84; relabelling a layer instead of reprojecting it; swapping latitude and longitude order; using satellite ellipsoidal heights as flood heights; and quoting coordinates to many decimal places as if precision implied accuracy. A coordinate given to seven decimal places in degrees claims centimetre precision, which most source data cannot support. State the datum, the units, and a realistic precision, and your map can be checked by someone else.",
+     "body": "Computing areas or buffers in degrees; assuming every latitude-longitude dataset uses WGS84; relabelling a layer instead of reprojecting it; swapping latitude and longitude order; using satellite ellipsoidal heights as flood heights; and quoting coordinates to many decimal places as if precision implied accuracy. A coordinate given to seven decimal places in degrees claims centimetre precision, which most source data cannot support. State the datum, the units, and a realistic precision, and your map can be checked by someone else.",
      "sourceRefs": [
       "slocum2023",
       "longley2015"
@@ -93,7 +93,7 @@
     },
     {
      "term": "Geoid",
-     "definition": "The equal-gravity surface approximating mean sea level, used as the reference for heights.",
+     "definition": "An equipotential surface of Earth's gravity field (equal gravitational potential, including rotation) approximating mean sea level; orthometric height H ≈ ellipsoidal height h minus geoid undulation N.",
      "sourceRefs": [
       "slocum2023"
      ]
@@ -151,15 +151,15 @@
       "Egypt"
      ],
      "chartData": [],
-     "dataSource": "Natural Earth 1:110m Admin-0 Countries, version 5.1.1 (public domain; de facto base geometry), with contested-status polygons and disputed boundary lines from Natural Earth 1:50m Admin-0 Breakaway and Disputed Areas / Boundary Lines (Disputed Areas), version 5.1.1, generalised to base scale and drawn dashed and hatched following UN-referenced boundary presentation (see boundary note). Locator only: highlighted countries locate the case settings; no city, corridor, territory, flow, or measured values are plotted unless chartData states them.",
+     "dataSource": "Natural Earth 110m Admin 0 Countries, public domain (version 5.1.1). Locator only: highlighted countries locate the case settings; no city, corridor, territory, flow or measured values are plotted.",
      "sourceRef": "natural-earth",
      "license": "Public domain (Natural Earth)",
      "attribution": "Made with Natural Earth. Boundaries and names shown do not imply official endorsement or acceptance.",
      "projection": "Equal Earth (equal-area)",
      "normalization": "Not applicable: locator symbols, no areal rate",
-     "classBreaks": "No class breaks: single symbol class",
+     "classBreaks": "No class breaks: highlighted countries form a single highlight class; other countries are unhighlighted basemap.",
      "claim": "Positions are comparable only after datum and axis order are stated. Locator only: highlighted countries locate the settings; the named places, features, and processes are not plotted.",
-     "boundaryPolicy": "Boundary presentation (UN-referenced): United Nations cartographic presentation is the reference for status and names. Base geometry is Natural Earth 1:110m Admin-0 Countries (version 5.1.1, public domain), which depicts de facto control; it is not by itself a UN depiction. Contested-status polygons are taken from Natural Earth 1:50m Admin-0 Breakaway and Disputed Areas (version 5.1.1) and boundary lines from Natural Earth 1:50m Admin-0 Boundary Lines (Disputed Areas), generalised to the base scale, and are drawn with a dashed outline and hatching rather than a solid country fill. Line meanings are kept distinct: a dashed line around a hatched polygon marks contested status; the Kashmir Line of Control is labelled as a line of control (administration), not a claim line or an international boundary; dashed claim lines show the extent of a claim attributed to its claimant (including Crimea and the Donetsk, Luhansk, Kherson and Zaporizhzhia oblasts claimed by Russia in 2022) and are schematic, not surveyed boundaries. The same treatment applies wherever they fall in frame, including Western Sahara, Kosovo, Taiwan, Palestine, Cyprus (including Northern Cyprus) and Somaliland: contested status is shown by hatching and labelling, positions are attributed in prose, and no fill, line or name implies endorsement, acceptance or an opinion on legal status. Antarctic territorial claim sectors are not drawn. States too small to read as 1:110m polygons (for example Singapore, Tuvalu, Kiribati, Nauru, Maldives and the Marshall Islands) are shown by a labelled point marker at their location, using 1:10m geometry for position, not by an enlarged country fill. Display names follow UN usage where a UN name exists; the Natural Earth name/ISO join key is recorded separately from the display name.",
+     "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill does not extend across it) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea and the four claimed oblasts take Ukraine's fill and highlight, never Russia's. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
      "sourceRefs": [
       "natural-earth"
      ],
@@ -193,16 +193,16 @@
        "unit": "km"
       }
      ],
-     "dataSource": "Original teaching values, computed from the stated inputs",
+     "dataSource": "Original teaching values; every plotted value is labelled in the chart",
      "sourceRef": "slocum2023",
-     "license": "Original teaching values/diagram — no third-party data reproduced; method after Slocum et al. (2023) (see sourceRefs)",
+     "license": "Original teaching values/diagram — no third-party data reproduced; method after Slocum et al. (2023); redistribution terms for the original diagram itself are not stated in this record.",
      "attribution": "Original worked example; method after Slocum et al. (2023).",
      "projection": "Not applicable: chart",
      "normalization": "Computed as 111.32 x cos(latitude) km",
      "classBreaks": "No class breaks: continuous computed values",
-     "claim": "Degrees are angles, not equal distances, so analysis needs projected metres.",
-     "boundaryPolicy": "Not applicable: this is a pure diagram or chart with no map panel, so no geographic boundaries are drawn.",
-     "altText": "Length of one degree of longitude by latitude. Degrees are angles, not equal distances, so analysis needs projected metres. Chart values: Equator 0 deg: 111.3 km; Cairo 30 deg N: 96.4 km; Stockholm 59 deg N: 57.3 km; 75 deg N: 28.8 km.",
+     "claim": "Degrees are angles, not equal distances: use a suitable projected system or geodesic calculation, not degree arithmetic.",
+     "boundaryPolicy": "Not applicable: this is a diagram or chart with no map panel, so no geographic boundaries are drawn.",
+     "altText": "Length of one degree of longitude by latitude. Degrees are angles, not equal distances: use a suitable projected system or geodesic calculation, not degree arithmetic. Chart values: Equator 0 deg: 111.3 km; Cairo 30 deg N: 96.4 km; Stockholm 59 deg N: 57.3 km; 75 deg N: 28.8 km.",
      "accessibility": "All chart values are labelled directly in the alt text; no information is carried by colour alone. Where units differ, values are shown in separate labelled panels and bar lengths are not comparable.",
      "sourceRefs": [
       "slocum2023"
@@ -490,9 +490,9 @@
     },
     {
      "id": "natural-earth",
-     "citation": "Natural Earth (version 5.1.1). Admin 0 – Countries (1:110m); Admin 0 – Breakaway, Disputed Areas and Admin 0 – Boundary Lines (Disputed Areas) (1:50m). naturalearthdata.com; terms at naturalearthdata.com/about/terms-of-use (public domain).",
-     "locator": "1:110m Admin-0 Countries (base polygons); 1:50m Admin-0 Breakaway and Disputed Areas and 1:50m Admin-0 Boundary Lines (Disputed Areas) (contested-status polygons and disputed lines, generalised to base scale; disputed-area themes are not published at 1:110m); 1:10m geometry for point-marker positions of small states. Natural Earth depicts de facto control by default; UN cartographic presentation is the reference for status and display names, with contested areas hatched and claims attributed (see boundary note). Join key: Natural Earth name/ISO fields, kept separate from display names.",
-     "vintage": "Version 5.1.1 (Admin-0 themes; disputed-area and boundary-line themes as listed in the locator)"
+     "citation": "Natural Earth (version 5.1.1). Admin 0 – Countries, 110m. naturalearthdata.com; terms at naturalearthdata.com/about/terms-of-use (public domain).",
+     "locator": "110m Admin 0 Countries (the basemap polygons), version 5.1.1.",
+     "vintage": "Version 5.1.1 (110m Admin 0 basemap)"
     }
    ],
    "lecture": {
@@ -517,7 +517,7 @@
        "heading": "Ellipsoid, geoid, and why heights differ",
        "bullets": [
         "The ellipsoid is a mathematical convenience, not the surface anyone stands on.",
-        "The geoid is the surface of equal gravity that mean sea level would follow if extended under the continents; it bulges and dips by tens of metres relative to the ellipsoid because rock density varies."
+        "The geoid is an equipotential surface of Earth's gravity field — a surface of equal gravitational potential, including the rotational contribution — that mean sea level would follow if extended under the continents; gravitational acceleration need not have the same magnitude everywhere on it. It bulges and dips by tens of metres relative to the ellipsoid because rock density varies. With ellipsoidal height h, orthometric (sea-level) height H and geoid undulation N, the approximate relation is H = h − N, with the sign of N fixed by the stated convention."
        ]
       },
       {
@@ -538,7 +538,7 @@
       {
        "heading": "Length of one degree of longitude by latitude",
        "bullets": [
-        "Degrees are angles, not equal distances, so analysis needs projected metres.",
+        "Degrees are angles, not equal distances: use a suitable projected system or geodesic calculation, not degree arithmetic.",
         "Projection: Not applicable: chart. Normalization: Computed as 111.32 x cos(latitude) km."
        ],
        "mapRef": "u1-lon-length"
@@ -548,7 +548,7 @@
        "bullets": [
         "Datum: A model of the Earth's shape and its fixed position, against which coordinates are measured.",
         "Ellipsoid: A smooth squashed sphere approximating the Earth, defined by its equatorial and polar radii.",
-        "Geoid: The equal-gravity surface approximating mean sea level, used as the reference for heights.",
+        "Geoid: An equipotential surface of Earth's gravity field approximating mean sea level, used as the reference for heights (H ≈ h − N).",
         "Geographic coordinates: Angular position as latitude and longitude measured from the equator and a prime meridian.",
         "Projected coordinates: Linear position, usually in metres, on a flat grid produced by a map projection."
        ]
@@ -576,7 +576,7 @@
        "heading": "Ellipsoid, geoid, and why heights differ",
        "bullets": [
         "The ellipsoid is a mathematical convenience, not the surface anyone stands on.",
-        "The geoid is the surface of equal gravity that mean sea level would follow if extended under the continents; it bulges and dips by tens of metres relative to the ellipsoid because rock density varies."
+        "The geoid is an equipotential surface of Earth's gravity field — a surface of equal gravitational potential, including the rotational contribution — that mean sea level would follow if extended under the continents; gravitational acceleration need not have the same magnitude everywhere on it. It bulges and dips by tens of metres relative to the ellipsoid because rock density varies. With ellipsoidal height h, orthometric (sea-level) height H and geoid undulation N, the approximate relation is H = h − N, with the sign of N fixed by the stated convention."
        ]
       },
       {
@@ -625,7 +625,7 @@
       {
        "heading": "Length of one degree of longitude by latitude",
        "bullets": [
-        "Degrees are angles, not equal distances, so analysis needs projected metres.",
+        "Degrees are angles, not equal distances: use a suitable projected system or geodesic calculation, not degree arithmetic.",
         "Projection: Not applicable: chart. Normalization: Computed as 111.32 x cos(latitude) km."
        ],
        "mapRef": "u1-lon-length"
@@ -635,7 +635,7 @@
        "bullets": [
         "Datum: A model of the Earth's shape and its fixed position, against which coordinates are measured.",
         "Ellipsoid: A smooth squashed sphere approximating the Earth, defined by its equatorial and polar radii.",
-        "Geoid: The equal-gravity surface approximating mean sea level, used as the reference for heights.",
+        "Geoid: An equipotential surface of Earth's gravity field approximating mean sea level, used as the reference for heights (H ≈ h − N).",
         "Geographic coordinates: Angular position as latitude and longitude measured from the equator and a prime meridian.",
         "Projected coordinates: Linear position, usually in metres, on a flat grid produced by a map projection."
        ]
@@ -657,7 +657,7 @@
     "Chile",
     "Japan"
    ],
-   "boundaryPolicy": "Boundary presentation (UN-referenced): United Nations cartographic presentation is the reference for status and names. Base geometry is Natural Earth 1:110m Admin-0 Countries (version 5.1.1, public domain), which depicts de facto control; it is not by itself a UN depiction. Contested-status polygons are taken from Natural Earth 1:50m Admin-0 Breakaway and Disputed Areas (version 5.1.1) and boundary lines from Natural Earth 1:50m Admin-0 Boundary Lines (Disputed Areas), generalised to the base scale, and are drawn with a dashed outline and hatching rather than a solid country fill. Line meanings are kept distinct: a dashed line around a hatched polygon marks contested status; the Kashmir Line of Control is labelled as a line of control (administration), not a claim line or an international boundary; dashed claim lines show the extent of a claim attributed to its claimant (including Crimea and the Donetsk, Luhansk, Kherson and Zaporizhzhia oblasts claimed by Russia in 2022) and are schematic, not surveyed boundaries. The same treatment applies wherever they fall in frame, including Western Sahara, Kosovo, Taiwan, Palestine, Cyprus (including Northern Cyprus) and Somaliland: contested status is shown by hatching and labelling, positions are attributed in prose, and no fill, line or name implies endorsement, acceptance or an opinion on legal status. Antarctic territorial claim sectors are not drawn. States too small to read as 1:110m polygons (for example Singapore, Tuvalu, Kiribati, Nauru, Maldives and the Marshall Islands) are shown by a labelled point marker at their location, using 1:10m geometry for position, not by an enlarged country fill. Display names follow UN usage where a UN name exists; the Natural Earth name/ISO join key is recorded separately from the display name."
+   "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill does not extend across it) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea and the four claimed oblasts take Ukraine's fill and highlight, never Russia's. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position."
   },
   {
    "id": "choosing-a-projection-and-web-mercators-limits",
@@ -716,7 +716,7 @@
     },
     {
      "heading": "Common errors",
-     "body": "Common errors: using Web Mercator for world thematic maps or area measurement; comparing country sizes on a compromise or conformal world map; choosing a projection because it is the software default; forgetting that a national grid from one country distorts a neighbour; recentring a map without noticing which ocean was split; and measuring distances with a ruler on a map whose scale varies across the sheet. The remedy is procedural: state the claim, state the extent, name the projection, and check distortion at the edges of the study area before drawing conclusions.",
+     "body": "Using Web Mercator for world thematic maps or area measurement; comparing country sizes on a compromise or conformal world map; choosing a projection because it is the software default; forgetting that a national grid from one country distorts a neighbour; recentring a map without noticing which ocean was split; and measuring distances with a ruler on a map whose scale varies across the sheet. The remedy is procedural: state the claim, state the extent, name the projection, and check distortion at the edges of the study area before drawing conclusions.",
      "sourceRefs": [
       "slocum2023"
      ]
@@ -796,15 +796,15 @@
       "Australia"
      ],
      "chartData": [],
-     "dataSource": "Natural Earth 1:110m Admin-0 Countries, version 5.1.1 (public domain; de facto base geometry), with contested-status polygons and disputed boundary lines from Natural Earth 1:50m Admin-0 Breakaway and Disputed Areas / Boundary Lines (Disputed Areas), version 5.1.1, generalised to base scale and drawn dashed and hatched following UN-referenced boundary presentation (see boundary note). Locator only: highlighted countries locate the case settings; no city, corridor, territory, flow, or measured values are plotted unless chartData states them.",
+     "dataSource": "Natural Earth 110m Admin 0 Countries, public domain (version 5.1.1). Locator only: highlighted countries locate the case settings; no city, corridor, territory, flow or measured values are plotted.",
      "sourceRef": "natural-earth",
      "license": "Public domain (Natural Earth)",
      "attribution": "Made with Natural Earth. Boundaries and names shown do not imply official endorsement or acceptance.",
      "projection": "Equal Earth (equal-area)",
      "normalization": "Not applicable: reference locator",
-     "classBreaks": "No class breaks: single class",
+     "classBreaks": "No class breaks: highlighted countries form a single highlight class; other countries are unhighlighted basemap.",
      "claim": "Equal area keeps regional sizes comparable across latitudes. Locator only: highlighted countries locate the settings; the named places, features, and processes are not plotted.",
-     "boundaryPolicy": "Boundary presentation (UN-referenced): United Nations cartographic presentation is the reference for status and names. Base geometry is Natural Earth 1:110m Admin-0 Countries (version 5.1.1, public domain), which depicts de facto control; it is not by itself a UN depiction. Contested-status polygons are taken from Natural Earth 1:50m Admin-0 Breakaway and Disputed Areas (version 5.1.1) and boundary lines from Natural Earth 1:50m Admin-0 Boundary Lines (Disputed Areas), generalised to the base scale, and are drawn with a dashed outline and hatching rather than a solid country fill. Line meanings are kept distinct: a dashed line around a hatched polygon marks contested status; the Kashmir Line of Control is labelled as a line of control (administration), not a claim line or an international boundary; dashed claim lines show the extent of a claim attributed to its claimant (including Crimea and the Donetsk, Luhansk, Kherson and Zaporizhzhia oblasts claimed by Russia in 2022) and are schematic, not surveyed boundaries. The same treatment applies wherever they fall in frame, including Western Sahara, Kosovo, Taiwan, Palestine, Cyprus (including Northern Cyprus) and Somaliland: contested status is shown by hatching and labelling, positions are attributed in prose, and no fill, line or name implies endorsement, acceptance or an opinion on legal status. Antarctic territorial claim sectors are not drawn. States too small to read as 1:110m polygons (for example Singapore, Tuvalu, Kiribati, Nauru, Maldives and the Marshall Islands) are shown by a labelled point marker at their location, using 1:10m geometry for position, not by an enlarged country fill. Display names follow UN usage where a UN name exists; the Natural Earth name/ISO join key is recorded separately from the display name.",
+     "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill does not extend across it) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea and the four claimed oblasts take Ukraine's fill and highlight, never Russia's. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
      "sourceRefs": [
       "natural-earth"
      ],
@@ -843,15 +843,15 @@
        "unit": "x true area"
       }
      ],
-     "dataSource": "Original teaching values, computed from the stated inputs",
+     "dataSource": "Original teaching values; every plotted value is labelled in the chart",
      "sourceRef": "slocum2023",
-     "license": "Original teaching values/diagram — no third-party data reproduced; method after Slocum et al. (2023) (see sourceRefs)",
+     "license": "Original teaching values/diagram — no third-party data reproduced; method after Slocum et al. (2023); redistribution terms for the original diagram itself are not stated in this record.",
      "attribution": "Original worked example; method after Slocum et al. (2023).",
      "projection": "Not applicable: chart",
      "normalization": "Computed as 1/cos^2(latitude)",
      "classBreaks": "No class breaks: continuous computed values",
      "claim": "Web Mercator inflates high-latitude areas, so it must not carry area claims.",
-     "boundaryPolicy": "Not applicable: this is a pure diagram or chart with no map panel, so no geographic boundaries are drawn.",
+     "boundaryPolicy": "Not applicable: this is a diagram or chart with no map panel, so no geographic boundaries are drawn.",
      "altText": "Web Mercator area inflation by latitude. Web Mercator inflates high-latitude areas, so it must not carry area claims. Chart values: 0 deg: 1.0 x true area; 30 deg: 1.33 x true area; 45 deg: 2.0 x true area; 60 deg: 4.0 x true area; 75 deg: 14.9 x true area.",
      "accessibility": "All chart values are labelled directly in the alt text; no information is carried by colour alone. Where units differ, values are shown in separate labelled panels and bar lengths are not comparable.",
      "sourceRefs": [
@@ -969,8 +969,7 @@
      "claimRef": "choosing-a-projection-and-web-mercators-limits:web-mercator-what-it-is-good-for",
      "sourceRefs": [
       "slocum2023"
-     ],
-     "mapRef": "u2-mercator-inflation"
+     ]
     },
     {
      "question": "Web Mercator is a sound choice for which task?",
@@ -1141,9 +1140,9 @@
     },
     {
      "id": "natural-earth",
-     "citation": "Natural Earth (version 5.1.1). Admin 0 – Countries (1:110m); Admin 0 – Breakaway, Disputed Areas and Admin 0 – Boundary Lines (Disputed Areas) (1:50m). naturalearthdata.com; terms at naturalearthdata.com/about/terms-of-use (public domain).",
-     "locator": "1:110m Admin-0 Countries (base polygons); 1:50m Admin-0 Breakaway and Disputed Areas and 1:50m Admin-0 Boundary Lines (Disputed Areas) (contested-status polygons and disputed lines, generalised to base scale; disputed-area themes are not published at 1:110m); 1:10m geometry for point-marker positions of small states. Natural Earth depicts de facto control by default; UN cartographic presentation is the reference for status and display names, with contested areas hatched and claims attributed (see boundary note). Join key: Natural Earth name/ISO fields, kept separate from display names.",
-     "vintage": "Version 5.1.1 (Admin-0 themes; disputed-area and boundary-line themes as listed in the locator)"
+     "citation": "Natural Earth (version 5.1.1). Admin 0 – Countries, 110m. naturalearthdata.com; terms at naturalearthdata.com/about/terms-of-use (public domain).",
+     "locator": "110m Admin 0 Countries (the basemap polygons), version 5.1.1.",
+     "vintage": "Version 5.1.1 (110m Admin 0 basemap)"
     }
    ],
    "lecture": {
@@ -1311,7 +1310,7 @@
     "Mongolia",
     "New Zealand"
    ],
-   "boundaryPolicy": "Boundary presentation (UN-referenced): United Nations cartographic presentation is the reference for status and names. Base geometry is Natural Earth 1:110m Admin-0 Countries (version 5.1.1, public domain), which depicts de facto control; it is not by itself a UN depiction. Contested-status polygons are taken from Natural Earth 1:50m Admin-0 Breakaway and Disputed Areas (version 5.1.1) and boundary lines from Natural Earth 1:50m Admin-0 Boundary Lines (Disputed Areas), generalised to the base scale, and are drawn with a dashed outline and hatching rather than a solid country fill. Line meanings are kept distinct: a dashed line around a hatched polygon marks contested status; the Kashmir Line of Control is labelled as a line of control (administration), not a claim line or an international boundary; dashed claim lines show the extent of a claim attributed to its claimant (including Crimea and the Donetsk, Luhansk, Kherson and Zaporizhzhia oblasts claimed by Russia in 2022) and are schematic, not surveyed boundaries. The same treatment applies wherever they fall in frame, including Western Sahara, Kosovo, Taiwan, Palestine, Cyprus (including Northern Cyprus) and Somaliland: contested status is shown by hatching and labelling, positions are attributed in prose, and no fill, line or name implies endorsement, acceptance or an opinion on legal status. Antarctic territorial claim sectors are not drawn. States too small to read as 1:110m polygons (for example Singapore, Tuvalu, Kiribati, Nauru, Maldives and the Marshall Islands) are shown by a labelled point marker at their location, using 1:10m geometry for position, not by an enlarged country fill. Display names follow UN usage where a UN name exists; the Natural Earth name/ISO join key is recorded separately from the display name."
+   "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill does not extend across it) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea and the four claimed oblasts take Ukraine's fill and highlight, never Russia's. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position."
   },
   {
    "id": "map-design-fundamentals",
@@ -1341,7 +1340,7 @@
     },
     {
      "heading": "Layout: title, legend, scale, source",
-     "body": "Layout elements each have a job. The title states what, where, and when: not 'Malaria' but 'Malaria incidence per 1,000 residents by district, 2023'. A subtitle can carry the denominator or method. The legend explains every symbol and class, in the order readers think, usually low to high, with units. A scale bar belongs on reference maps where distance might be measured; on world thematic maps a scale bar is misleading because scale varies, and a graticule or none is more honest. A north arrow is needed only where north is not up, as on some city or azimuthal maps. The source line, data vintage, projection name, and attribution belong on the map itself, because maps get copied away from their articles. White space is not emptiness to fill; it separates elements so each can be read. Align elements to a grid, keep margins consistent, and check the map at final size, including on a phone.",
+     "body": "Layout elements each have a job. The title states what, where, and when: not 'Malaria' but 'Malaria incidence per 1,000 residents by district, Zambia, 2023' — what, where and when. A subtitle can carry the denominator or method. The legend explains every symbol and class, in the order readers think, usually low to high, with units. A scale bar belongs on reference maps where distance might be measured; on world thematic maps a scale bar is misleading because scale varies, and a graticule or none is more honest. A north arrow is needed only where north is not up, as on some city or azimuthal maps. The source line, data vintage, projection name, and attribution belong on the map itself, because maps get copied away from their articles. White space is not emptiness to fill; it separates elements so each can be read. Align elements to a grid, keep margins consistent, and check the map at final size, including on a phone.",
      "sourceRefs": [
       "brewer2016",
       "slocum2023"
@@ -1349,7 +1348,7 @@
     },
     {
      "heading": "Basemaps: enough geography, no more",
-     "body": "A basemap orients: coastlines, major rivers, boundaries, a few cities, perhaps relief. The right amount depends on the audience. A map for readers who know Sri Lanka well needs little; a map introducing the Fergana Valley to distant readers needs neighbouring countries, the Syr Darya, and relief to explain why settlement clusters where it does. Basemap detail must match map scale: street-level detail under a national choropleth is noise, while a city map without streets is useless. Grey, desaturated basemaps are the workhorse under thematic data. Relief shading, done lightly, explains settlement and agriculture in places such as the Ethiopian highlands, but heavy hillshade fights with choropleth fills. Boundaries on the basemap follow the site policy (UN-referenced boundary presentation): United Nations cartographic presentation governs as the reference over the Natural Earth 1:110m de facto basemap, contested-status polygons are hatched with dashed outlines, the Kashmir Line of Control is labelled as a line of control, dashed claim lines are attributed to their claimant, and maps carry the standing note that boundaries and names shown do not imply official endorsement, acceptance, or an opinion on legal status.",
+     "body": "A basemap orients: coastlines, major rivers, boundaries, a few cities, perhaps relief. The right amount depends on the audience. A map for readers who know Sri Lanka well needs little; a map introducing the Fergana Valley to distant readers needs neighbouring countries, the Syr Darya, and relief to explain why settlement clusters where it does. Basemap detail must match map scale: street-level detail under a national choropleth is noise, while a city map without streets is useless. Grey, desaturated basemaps are the workhorse under thematic data. Relief shading, done lightly, explains settlement and agriculture in places such as the Ethiopian highlands, but heavy hillshade fights with choropleth fills. Boundaries on the basemap follow the presentation stated in the boundary note on each map.",
      "sourceRefs": [
       "brewer2016",
       "natural-earth"
@@ -1357,7 +1356,7 @@
     },
     {
      "heading": "Designing for the actual reader and medium",
-     "body": "Design decisions change with medium and audience. A printed atlas plate, a phone screen in bright sun in Mombasa, and a projected slide in a lecture hall impose different minimum type sizes and contrast needs. Colour that separates classes on a calibrated monitor may collapse on a cheap projector, so class differences should survive in lightness alone, not hue alone. Maps for readers with low vision need larger type, stronger contrast, and labels that do not rely on colour coding. Interactive maps add their own duties: the default view must already show the main pattern, hover details must not hide essential values from touch users, and zoom must not reveal basemap detail that contradicts the thematic scale. In every medium, the discipline is the same: decide what the reader must take away, then remove or quiet everything that does not serve that takeaway, and test the result on someone who did not make it.",
+     "body": "Design decisions change with medium and audience. A printed atlas plate, a phone screen in bright sun in Mombasa, and a projected slide in a lecture hall impose different minimum type sizes and contrast needs: as teaching minima, about 7 pt in a printed atlas, 11 px on a phone screen, and 18 pt on a projected slide. Colour that separates classes on a calibrated monitor may collapse on a cheap projector, so class differences should survive in lightness alone, not hue alone. Maps for readers with low vision need larger type, stronger contrast, and labels that do not rely on colour coding. Interactive maps add their own duties: the default view must already show the main pattern, hover details must not hide essential values from touch users, and zoom must not reveal basemap detail that contradicts the thematic scale. In every medium, the discipline is the same: decide what the reader must take away, then remove or quiet everything that does not serve that takeaway, and test the result on someone who did not make it.",
      "sourceRefs": [
       "brewer2016",
       "maceachren1995"
@@ -1373,7 +1372,7 @@
     },
     {
      "heading": "Common errors",
-     "body": "Common errors: titles that name a topic but not place, time, or denominator; legends without units or in scrambled order; basemaps louder than the data; auto-placed labels left colliding; scale bars on world maps where scale varies; north arrows decorating maps where north is obviously up; source and projection omitted because 'the article explains it'; and design checked only at full-screen size, never as the thumbnail or phone view most readers will see. Each error is cheap to catch with a squint test, a thumbnail test, and a cold reader.",
+     "body": "Titles that name a topic but not place, time, or denominator; legends without units or in scrambled order; basemaps louder than the data; auto-placed labels left colliding; scale bars on world maps where scale varies; north arrows decorating maps where north is obviously up; source and projection omitted because 'the article explains it'; and design checked only at full-screen size, never as the thumbnail or phone view most readers will see. Each error is cheap to catch with a squint test, a thumbnail test, and a cold reader.",
      "sourceRefs": [
       "brewer2016"
      ]
@@ -1475,20 +1474,20 @@
      ],
      "dataSource": "Original fictional teaching districts; no real place or disease data are shown",
      "sourceRef": "brewer2016",
-     "license": "Original teaching values/diagram — no third-party data reproduced; method after Brewer (2016) (see sourceRefs)",
+     "license": "Original teaching values/diagram — no third-party data reproduced; method after Brewer (2016); redistribution terms for the original diagram itself are not stated in this record.",
      "attribution": "Original fictional example; design method after Brewer (2016)",
      "projection": "Not applicable: schematic two-by-two grid diagram (no basemap, no projection)",
      "normalization": "Fictional cases per 1,000 residents per year (denominator in subtitle)",
-     "classBreaks": "Fictional class breaks per 1,000: 0-50, 50-150, 150-300, 300+",
+     "classBreaks": "Fictional class breaks per 1,000 (lower bound included, upper excluded except the top class): [0, 50), [50, 150), [150, 300), [300, and above)",
      "claim": "Hierarchy puts the fictional district values first: four invented districts in a two-by-two schematic grid (A top-left, B top-right, C bottom-left, D bottom-right) carry invented rates, with title, legend and source line as layout furniture; the districts and rates describe no real place and no basemap geography is drawn.",
-     "boundaryPolicy": "Not applicable: this is a pure diagram or chart with no map panel, so no geographic boundaries are drawn.",
+     "boundaryPolicy": "Not applicable: this is a diagram or chart with no map panel, so no geographic boundaries are drawn.",
      "sourceRefs": [
       "brewer2016",
       "slocum2023"
      ],
-     "altText": "Map layout: fictional districts in a schematic grid (no basemap). Four invented districts in a two-by-two grid: A top-left 25, B top-right 100, C bottom-left 225, D bottom-right 350 cases per 1,000 (fictional), shaded by class breaks 0-50, 50-150, 150-300, 300+. No real place or basemap geography is shown.",
+     "altText": "Map layout: fictional districts in a schematic grid (no basemap). Four invented districts in a two-by-two grid: A top-left 25, B top-right 100, C bottom-left 225, D bottom-right 350 cases per 1,000 (fictional), shaded by class breaks [0, 50), [50, 150), [150, 300), [300, and above), lower bound included and upper excluded except the top class. No real place or basemap geography is shown.",
      "accessibility": "All chart values are labelled directly in the alt text; no information is carried by colour alone. Where units differ, values are shown in separate labelled panels and bar lengths are not comparable.",
-     "chartNote": "Fictional values only, shown as a schematic two-by-two layout diagram (A top-left, B top-right, C bottom-left, D bottom-right), not as a map of any real country and with no basemap. Class breaks: 0-50, 50-150, 150-300, 300+ cases per 1,000 (fictional)."
+     "chartNote": "Fictional values only, shown as a schematic two-by-two layout diagram (A top-left, B top-right, C bottom-left, D bottom-right), not as a map of any real country and with no basemap. Class breaks (lower bound included, upper excluded except the top class): [0, 50), [50, 150), [150, 300), [300, and above) cases per 1,000 (fictional)."
     },
     {
      "id": "u3-type-sizes",
@@ -1499,34 +1498,34 @@
       {
        "label": "Print atlas",
        "value": 7,
-       "unit": "pt minimum"
+       "unit": "pt minimum (teaching guidance)"
       },
       {
        "label": "Phone screen",
        "value": 11,
-       "unit": "px minimum"
+       "unit": "px minimum (teaching guidance)"
       },
       {
        "label": "Projected slide",
        "value": 18,
-       "unit": "pt minimum"
+       "unit": "pt minimum (teaching guidance)"
       }
      ],
-     "dataSource": "Original teaching values, computed from the stated inputs",
+     "dataSource": "Original teaching guidance values (7 pt print, 11 px phone, 18 pt projected slide, stated in the unit text); not measured statistics",
      "sourceRef": "brewer2016",
-     "license": "Original teaching values/diagram — no third-party data reproduced; method after Brewer (2016) (see sourceRefs)",
+     "license": "Original teaching values/diagram — no third-party data reproduced; method after Brewer (2016); redistribution terms for the original diagram itself are not stated in this record.",
      "attribution": "Original worked example; method after Brewer (2016).",
      "projection": "Not applicable: chart",
      "normalization": "Teaching design minima, not measured statistics",
      "classBreaks": "No class breaks: design guidance values",
      "claim": "Type must be sized for the medium readers actually use.",
-     "boundaryPolicy": "Not applicable: this is a pure diagram or chart with no map panel, so no geographic boundaries are drawn.",
+     "boundaryPolicy": "Not applicable: this is a diagram or chart with no map panel, so no geographic boundaries are drawn.",
      "sourceRefs": [
       "brewer2016"
      ],
      "altText": "Minimum readable type by medium (teaching values). Type must be sized for the medium readers actually use. Chart values: Print atlas: 7 pt minimum; Phone screen: 11 px minimum; Projected slide: 18 pt minimum.",
      "accessibility": "All chart values are labelled directly in the alt text; no information is carried by colour alone. Where units differ, values are shown in separate labelled panels and bar lengths are not comparable.",
-     "chartNote": "Values use different units and are shown in separate labelled panels; bar lengths are not comparable across units."
+     "chartNote": "Course teaching minima, not values taken from a published standard. Values use different units and are shown in separate labelled panels; bar lengths are not comparable across units."
     }
    ],
    "cards": [
@@ -1629,13 +1628,13 @@
     {
      "question": "Which title best serves a district malaria map?",
      "options": [
-      "Malaria incidence per 1,000 residents by district, 2023",
+      "Malaria incidence per 1,000 residents by district, Zambia, 2023",
       "Map 4.2: results of the spatial analysis",
       "Disease patterns and public health challenges",
       "Malaria in Africa: a cartographic overview"
      ],
      "answerIndex": 0,
-     "explanation": "What, where, and when belong in the title.",
+     "explanation": "What, where and when belong in the title: incidence per 1,000 residents, by district in Zambia, in 2023. The other titles omit the denominator, the place, or both.",
      "claimRef": "map-design-fundamentals:layout-title-legend-scale-source",
      "sourceRefs": [
       "brewer2016",
@@ -1693,7 +1692,7 @@
     {
      "question": "When is a north arrow genuinely needed on a map?",
      "options": [
-      "Only on maps printed in colour ink editions",
+      "On maps whose extent crosses the equator",
       "On every map, as a standard decoration item",
       "When north is not toward the top of the map",
       "Whenever the map shows more than one country"
@@ -1709,13 +1708,13 @@
     {
      "question": "Why put source and projection on the map itself?",
      "options": [
-      "Sources look impressive in small grey type",
-      "Projections are required by printing presses",
+      "Sources are easier to check in small grey type",
+      "Projection names satisfy cartographic convention",
       "Legends cannot hold that much information",
       "Maps get copied away from their articles"
      ],
      "answerIndex": 3,
-     "explanation": "Attribution and projection must travel with the image.",
+     "explanation": "Attribution and projection must travel with the image, because maps are copied away from the text that explains them.",
      "claimRef": "map-design-fundamentals:layout-title-legend-scale-source",
      "sourceRefs": [
       "brewer2016",
@@ -1810,13 +1809,13 @@
     {
      "id": "maceachren1995",
      "citation": "MacEachren, A.M. How Maps Work: Representation, Visualization, and Design, Guilford Press, 1995.",
-     "locator": "Ch. 3 The Map as a Representation of Geographic Reality; chapters on visual variables, symbolization and uncertainty (How Maps Work)"
+     "locator": "Ch. 3 How Maps Are Seen; Ch. 6 A Functional Approach to Map Representation: The Semantics and Syntactics of Map Signs"
     },
     {
      "id": "natural-earth",
-     "citation": "Natural Earth (version 5.1.1). Admin 0 – Countries (1:110m); Admin 0 – Breakaway, Disputed Areas and Admin 0 – Boundary Lines (Disputed Areas) (1:50m). naturalearthdata.com; terms at naturalearthdata.com/about/terms-of-use (public domain).",
-     "locator": "1:110m Admin-0 Countries (base polygons); 1:50m Admin-0 Breakaway and Disputed Areas and 1:50m Admin-0 Boundary Lines (Disputed Areas) (contested-status polygons and disputed lines, generalised to base scale; disputed-area themes are not published at 1:110m); 1:10m geometry for point-marker positions of small states. Natural Earth depicts de facto control by default; UN cartographic presentation is the reference for status and display names, with contested areas hatched and claims attributed (see boundary note). Join key: Natural Earth name/ISO fields, kept separate from display names.",
-     "vintage": "Version 5.1.1 (Admin-0 themes; disputed-area and boundary-line themes as listed in the locator)"
+     "citation": "Natural Earth (version 5.1.1). Admin 0 – Countries, 110m. naturalearthdata.com; terms at naturalearthdata.com/about/terms-of-use (public domain).",
+     "locator": "110m Admin 0 Countries (the basemap polygons), version 5.1.1.",
+     "vintage": "Version 5.1.1 (110m Admin 0 basemap)"
     }
    ],
    "lecture": {
@@ -1848,7 +1847,7 @@
        "heading": "Layout: title, legend, scale, source",
        "bullets": [
         "Layout elements each have a job.",
-        "The title states what, where, and when: not 'Malaria' but 'Malaria incidence per 1,000 residents by district, 2023'."
+        "The title states what, where, and when: not 'Malaria' but 'Malaria incidence per 1,000 residents by district, Zambia, 2023' — what, where and when."
        ]
       },
       {
@@ -1907,7 +1906,7 @@
        "heading": "Layout: title, legend, scale, source",
        "bullets": [
         "Layout elements each have a job.",
-        "The title states what, where, and when: not 'Malaria' but 'Malaria incidence per 1,000 residents by district, 2023'."
+        "The title states what, where, and when: not 'Malaria' but 'Malaria incidence per 1,000 residents by district, Zambia, 2023' — what, where and when."
        ]
       },
       {
@@ -1984,7 +1983,7 @@
     "Ethiopia",
     "Mombasa"
    ],
-   "boundaryPolicy": "Boundary presentation (UN-referenced): United Nations cartographic presentation is the reference for status and names. Base geometry is Natural Earth 1:110m Admin-0 Countries (version 5.1.1, public domain), which depicts de facto control; it is not by itself a UN depiction. Contested-status polygons are taken from Natural Earth 1:50m Admin-0 Breakaway and Disputed Areas (version 5.1.1) and boundary lines from Natural Earth 1:50m Admin-0 Boundary Lines (Disputed Areas), generalised to the base scale, and are drawn with a dashed outline and hatching rather than a solid country fill. Line meanings are kept distinct: a dashed line around a hatched polygon marks contested status; the Kashmir Line of Control is labelled as a line of control (administration), not a claim line or an international boundary; dashed claim lines show the extent of a claim attributed to its claimant (including Crimea and the Donetsk, Luhansk, Kherson and Zaporizhzhia oblasts claimed by Russia in 2022) and are schematic, not surveyed boundaries. The same treatment applies wherever they fall in frame, including Western Sahara, Kosovo, Taiwan, Palestine, Cyprus (including Northern Cyprus) and Somaliland: contested status is shown by hatching and labelling, positions are attributed in prose, and no fill, line or name implies endorsement, acceptance or an opinion on legal status. Antarctic territorial claim sectors are not drawn. States too small to read as 1:110m polygons (for example Singapore, Tuvalu, Kiribati, Nauru, Maldives and the Marshall Islands) are shown by a labelled point marker at their location, using 1:10m geometry for position, not by an enlarged country fill. Display names follow UN usage where a UN name exists; the Natural Earth name/ISO join key is recorded separately from the display name."
+   "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill does not extend across it) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea and the four claimed oblasts take Ukraine's fill and highlight, never Russia's. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position."
   },
   {
    "id": "colour-and-symbolization",
@@ -2037,7 +2036,7 @@
     },
     {
      "heading": "Worked example: fixing a red-green drought map",
-     "body": "A drought map of Somalia shades districts from green for normal rainfall to red for severe deficit. For readers with red-green colour-vision deficiency the two ends of the scale collapse, and the districts most in need become indistinguishable from those coping. The fix keeps the data and changes the encoding: a blue-to-orange diverging scheme centred on normal rainfall, lightness stepping away from the centre in both directions, and direct labels on the worst-affected districts. A simulator check confirms the pattern survives simulated deuteranopia, and a greyscale print still separates deficit from surplus by lightness. The map now says the same thing to every reader, which is the minimum standard for public information. The same reasoning applies to print: a palette that separates classes on screen may merge under office lighting or on recycled paper, so proofing at final size and medium is part of the method, not a finishing touch. Where a category carries operational meaning, such as a district crossing a response threshold, a label or outline should mark it directly rather than leaving the distinction to colour alone.",
+     "body": "A drought map of Somalia shades districts from green for normal rainfall to red for severe deficit. For readers with red-green colour-vision deficiency the two ends of the scale collapse, and the districts most in need become indistinguishable from those coping. The fix keeps the data and changes the encoding: a blue-to-orange diverging scheme centred on normal rainfall, lightness stepping away from the centre in both directions, and direct labels on the worst-affected districts. The design must then be checked, not assumed: run a colour-vision simulator for deuteranopia and inspect a greyscale print, because a symmetric diverging palette can give opposite anomalies the same lightness, so deficit and surplus may not separate by lightness alone — the direct labels carry the direction if they do not. The map now says the same thing to every reader, which is the minimum standard for public information. The same reasoning applies to print: a palette that separates classes on screen may merge under office lighting or on recycled paper, so proofing at final size and medium is part of the method, not a finishing touch. Where a category carries operational meaning, such as a district crossing a response threshold, a label or outline should mark it directly rather than leaving the distinction to colour alone.",
      "sourceRefs": [
       "brewer2016",
       "slocum2023"
@@ -2045,7 +2044,7 @@
     },
     {
      "heading": "Common errors",
-     "body": "Common errors: rainbow scales for ordered data; red-green schemes that exclude colour-vision-deficient readers; diverging schemes with no meaningful midpoint; more classes than readers can match to the legend; class colours distinguishable in a swatch but not at map size; decorative gradients, shadows, or 3-D effects that imply false quantity; and colour as the only encoding for categories that could also carry labels. The checks are mechanical: name the data structure, verify lightness order, simulate colour vision, and count classes against legend-matching ability.",
+     "body": "Rainbow scales for ordered data; red-green schemes that exclude colour-vision-deficient readers; diverging schemes with no meaningful midpoint; more classes than readers can match to the legend; class colours distinguishable in a swatch but not at map size; decorative gradients, shadows, or 3-D effects that imply false quantity; and colour as the only encoding for categories that could also carry labels. The checks are mechanical: name the data structure, verify lightness order, simulate colour vision, and count classes against legend-matching ability.",
      "sourceRefs": [
       "brewer2016"
      ]
@@ -2145,13 +2144,13 @@
      ],
      "dataSource": "Original schematic north-to-south teaching gradient; not a gridded rainfall dataset and not country values",
      "sourceRef": "brewer2016",
-     "license": "Original teaching values/diagram — no third-party data reproduced; method after Brewer (2016) (see sourceRefs)",
+     "license": "Original teaching values/diagram — no third-party data reproduced; method after Brewer (2016); redistribution terms for the original diagram itself are not stated in this record.",
      "attribution": "Original schematic example; colour method after Brewer (2016)",
      "projection": "Not applicable: schematic diagram",
      "normalization": "Schematic annual rainfall in millimetres; no country is assigned a single value",
-     "classBreaks": "Schematic bands in mm: 0-400, 400-800, 800-1200, 1200+",
+     "classBreaks": "Schematic bands in mm per year (lower bound included, upper excluded except the top band): [0, 400) contains 200; [400, 800) contains 600; [800, 1200) contains 1000; [1200, and above) contains 1600",
      "claim": "A sequential scheme steps light to dark as schematic rainfall rises from the Sahel toward the Guinea coast; real rainfall varies within every country, so country fills would falsely imply uniformity.",
-     "boundaryPolicy": "Not applicable: this is a pure diagram or chart with no map panel, so no geographic boundaries are drawn.",
+     "boundaryPolicy": "Not applicable: this is a diagram or chart with no map panel, so no geographic boundaries are drawn.",
      "sourceRefs": [
       "brewer2016",
       "slocum2023"
@@ -2192,15 +2191,15 @@
        "unit": "degC anomaly"
       }
      ],
-     "dataSource": "Original teaching values, computed from the stated inputs",
+     "dataSource": "Original teaching anomaly values listed in the chart, relative to a stated 1991–2020 baseline",
      "sourceRef": "brewer2016",
-     "license": "Original teaching values/diagram — no third-party data reproduced; method after Brewer (2016) (see sourceRefs)",
+     "license": "Original teaching values/diagram — no third-party data reproduced; method after Brewer (2016); redistribution terms for the original diagram itself are not stated in this record.",
      "attribution": "Original worked example; method after Brewer (2016).",
      "projection": "Not applicable: chart",
      "normalization": "Anomaly in degrees Celsius relative to a stated 1991-2020 baseline period (teaching values)",
      "classBreaks": "Class breaks in degC (lower bound included, upper excluded except top class): [-1.25,-0.75), [-0.75,-0.25), [-0.25,+0.25) neutral centre containing zero, [+0.25,+0.75), [+0.75,+1.25]",
      "claim": "A neutral centre class containing zero marks the meaningful divide between cooler and warmer anomalies relative to the stated 1991-2020 baseline.",
-     "boundaryPolicy": "Not applicable: this is a pure diagram or chart with no map panel, so no geographic boundaries are drawn.",
+     "boundaryPolicy": "Not applicable: this is a diagram or chart with no map panel, so no geographic boundaries are drawn.",
      "altText": "Diverging scheme: temperature anomaly around a zero centre. A neutral centre marks the meaningful zero between cooler and warmer. Chart values: -1.0 degC: -1.0 degC anomaly; -0.5 degC: -0.5 degC anomaly; 0 degC: 0.0 degC anomaly; +0.5 degC: 0.5 degC anomaly; +1.0 degC: 1.0 degC anomaly. Anomalies are relative to a 1991-2020 baseline; the neutral centre class is -0.25 to +0.25 degC and contains zero.",
      "accessibility": "All chart values are labelled directly in the alt text; no information is carried by colour alone. Where units differ, values are shown in separate labelled panels and bar lengths are not comparable.",
      "sourceRefs": [
@@ -2304,8 +2303,7 @@
      "sourceRefs": [
       "brewer2016",
       "slocum2023"
-     ],
-     "mapRef": "u4-rainfall"
+     ]
     },
     {
      "question": "Temperature anomaly relative to a baseline needs which family?",
@@ -2321,8 +2319,7 @@
      "sourceRefs": [
       "brewer2016",
       "slocum2023"
-     ],
-     "mapRef": "u4-anomaly"
+     ]
     },
     {
      "question": "Dominant language by district needs which family?",
@@ -2357,12 +2354,12 @@
      ]
     },
     {
-     "question": "Which diverging pair is safer for colour-vision deficiency?",
+     "question": "Which diverging pair, from a pale neutral centre, is safer for colour-vision deficiency?",
      "options": [
-      "Brown and olive from a pale neutral centre",
-      "Pink and lime from a pale neutral centre",
-      "Blue and orange from a pale neutral centre",
-      "Red and green from a pale neutral centre"
+      "Brown and olive",
+      "Pink and lime",
+      "Blue and orange",
+      "Red and green"
      ],
      "answerIndex": 2,
      "explanation": "Red-green confusion is most common; blue-orange remains separable.",
@@ -2391,11 +2388,11 @@
      "question": "Roughly how many choropleth classes can readers match reliably?",
      "options": [
       "As many classes as the data values contain",
-      "About twelve to fifteen classes in most maps",
       "About four to six classes in most maps",
+      "About twelve to fifteen classes in most maps",
       "Exactly two classes, high and low only"
      ],
-     "answerIndex": 2,
+     "answerIndex": 1,
      "explanation": "Beyond roughly seven, legend matching becomes a memory test.",
      "claimRef": "colour-and-symbolization:lightness-does-the-ordering-work",
      "sourceRefs": [
@@ -2404,7 +2401,7 @@
      ]
     },
     {
-     "question": "A 3-D extrusion on a choropleth is a problem because it what?",
+     "question": "A 3-D extrusion on a choropleth is a problem mainly because it:",
      "options": [
       "Implies quantity or relief the data lack",
       "Forces the legend to list every district",
@@ -2413,7 +2410,7 @@
      ],
      "answerIndex": 0,
      "explanation": "Decorative effects that look like data will be read as data.",
-     "claimRef": "colour-and-symbolization:symbolization-choices-and-their-failure-modes",
+     "claimRef": "colour-and-symbolization:visual-variables-beyond-colour",
      "sourceRefs": [
       "slocum2023",
       "brewer2016"
@@ -2499,7 +2496,7 @@
     {
      "id": "maceachren1995",
      "citation": "MacEachren, A.M. How Maps Work: Representation, Visualization, and Design, Guilford Press, 1995.",
-     "locator": "Chapters on visual variables, colour symbolization and uncertainty (How Maps Work)"
+     "locator": "Ch. 3 How Maps Are Seen; Ch. 6 A Functional Approach to Map Representation: The Semantics and Syntactics of Map Signs (visual variables, including colour)"
     }
    ],
    "lecture": {
@@ -2667,7 +2664,7 @@
     "Peru",
     "Java"
    ],
-   "boundaryPolicy": "Boundary presentation (UN-referenced): United Nations cartographic presentation is the reference for status and names. Base geometry is Natural Earth 1:110m Admin-0 Countries (version 5.1.1, public domain), which depicts de facto control; it is not by itself a UN depiction. Contested-status polygons are taken from Natural Earth 1:50m Admin-0 Breakaway and Disputed Areas (version 5.1.1) and boundary lines from Natural Earth 1:50m Admin-0 Boundary Lines (Disputed Areas), generalised to the base scale, and are drawn with a dashed outline and hatching rather than a solid country fill. Line meanings are kept distinct: a dashed line around a hatched polygon marks contested status; the Kashmir Line of Control is labelled as a line of control (administration), not a claim line or an international boundary; dashed claim lines show the extent of a claim attributed to its claimant (including Crimea and the Donetsk, Luhansk, Kherson and Zaporizhzhia oblasts claimed by Russia in 2022) and are schematic, not surveyed boundaries. The same treatment applies wherever they fall in frame, including Western Sahara, Kosovo, Taiwan, Palestine, Cyprus (including Northern Cyprus) and Somaliland: contested status is shown by hatching and labelling, positions are attributed in prose, and no fill, line or name implies endorsement, acceptance or an opinion on legal status. Antarctic territorial claim sectors are not drawn. States too small to read as 1:110m polygons (for example Singapore, Tuvalu, Kiribati, Nauru, Maldives and the Marshall Islands) are shown by a labelled point marker at their location, using 1:10m geometry for position, not by an enlarged country fill. Display names follow UN usage where a UN name exists; the Natural Earth name/ISO join key is recorded separately from the display name."
+   "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill does not extend across it) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea and the four claimed oblasts take Ukraine's fill and highlight, never Russia's. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position."
   },
   {
    "id": "choropleths-done-honestly",
@@ -2677,7 +2674,7 @@
    "accelerated": true,
    "hoursNormal": 4,
    "hoursAccelerated": 2.6,
-   "entry": "A choropleth shades areas by a value, and it is the most used and most abused map in public life. Shade Indian states by total population and the map mostly shows which states are large. Shade them by population density and a different, more informative pattern appears. The difference is normalization: dividing by the right denominator so areas of different size and population can be compared fairly. Values are usually split into classes — or shaded continuously in an unclassed choropleth — and where any breaks fall can flatter or frighten. Finally, the boundaries themselves shape the result, a trap called the modifiable areal unit problem. This unit teaches the three decisions, normalization, classification, and areal units, that decide whether a choropleth informs or misleads. Every map in this unit states its denominator, breaks, and projection so the claim can be checked.",
+   "entry": "A choropleth shades areas by a value, and it is the most used and most abused map in public life. Shade Indian states by total population and the map mostly shows which states are populous. Shade them by population density and a different, more informative pattern appears. The difference is normalization: dividing by the right denominator so areas of different size and population can be compared fairly. Values are usually split into classes — or shaded continuously in an unclassed choropleth — and where any breaks fall can flatter or frighten. Finally, the boundaries themselves shape the result, a trap called the modifiable areal unit problem. This unit teaches the three decisions, normalization, classification, and areal units, that decide whether a choropleth informs or misleads. The figures in this unit are a locator with no density values plotted and a teaching-values diagram of class breaks; no geographic choropleth is plotted here. A choropleth you publish must state its denominator, breaks and projection so the claim can be checked.",
    "study": [
     {
      "heading": "Normalize: rates, densities, percentages",
@@ -2712,7 +2709,7 @@
     },
     {
      "heading": "Worked reading: one dataset, three maps",
-     "body": "Take a teaching dataset of clinic visits by district. Map one shades raw visit counts: the capital district and the largest rural district glow darkest, and the map mostly reports where people and land are. Map two shades visits per 1,000 residents with quantile breaks: a band of remote districts rises to the top class, but their rates rest on small populations and the top class spans a wide range. Map three shades the same rate with manual breaks at service-planning thresholds, pools three years to stabilise small districts, and notes the denominator in the subtitle. Map three is the better evidence of the three, but it is not sufficient on its own for deciding where to add clinics: allocation also needs unmet need, travel access, existing capacity, and staffing. Maps one and two use the same single-year data; map three pools three years, so the observation window and the estimate change as well as the normalization, breaks, and stability handling. Reading any published choropleth means asking the three questions in order: divided by what, broken where, and aggregated into which units. The five teaching districts in the accompanying chart (12, 18, 19, 41 and 44 per 1,000) show the mechanism numerically: equal-interval breaks at 12-20, 20-28, 28-36 and 36-44 put three districts in the palest class and two in the darkest, while quantile breaks spread the same five values across classes — same data, different visual story, which is why breaks are stated on the map.",
+     "body": "Take a teaching dataset of clinic visits by district. Map one shades raw visit counts: the capital district and the largest rural district glow darkest, and the map mostly reports where people and land are. Map two shades visits per 1,000 residents with quantile breaks: a band of remote districts rises to the top class, but their rates rest on small populations and the top class spans a wide range. Map three shades the same rate with manual breaks at service-planning thresholds, pools three years to stabilise small districts, and notes the denominator in the subtitle. Map three is the better evidence of the three, but it is not sufficient on its own for deciding where to add clinics: allocation also needs unmet need, travel access, existing capacity, and staffing. Maps one and two use the same single-year data; map three pools three years, so the observation window and the estimate change as well as the normalization, breaks, and stability handling. Reading any published choropleth means asking the three questions in order: divided by what, broken where, and aggregated into which units. The five teaching districts in the accompanying chart (12, 18, 19, 41 and 44 per 1,000) show the mechanism numerically: three equal-interval classes, [12, 22.67), [22.67, 33.33) and [33.33, 44] (lower bound included, upper excluded except the top class), put three districts in the palest class, none in the middle class and two in the darkest, while a rank grouping (low A and B, middle C, high D and E) spreads the same five values across all three classes — same data, different visual story, which is why breaks are stated on the map.",
      "sourceRefs": [
       "slocum2023",
       "brewer-pickle2002"
@@ -2727,7 +2724,7 @@
     },
     {
      "heading": "Common errors",
-     "body": "Common errors: shading raw counts over unequal populations; hiding the denominator; quantile breaks that split trivial differences while lumping large ones; changing breaks between years and then claiming change; ignoring small-denominator volatility; treating area rates as individual risk; and publishing on Web Mercator so high-latitude polygons steal visual weight. Each error has a mechanical check: state the denominator, print the breaks, fix breaks across comparisons, flag small populations, and use an equal-area projection.",
+     "body": "Shading raw counts over unequal populations; hiding the denominator; quantile breaks that split trivial differences while lumping large ones; changing breaks between years and then claiming change; ignoring small-denominator volatility; treating area rates as individual risk; and publishing on Web Mercator so high-latitude polygons steal visual weight. Each error has a mechanical check: state the denominator, print the breaks, fix breaks across comparisons, flag small populations, and use an equal-area projection.",
      "sourceRefs": [
       "slocum2023",
       "openshaw1984"
@@ -2803,7 +2800,7 @@
    "maps": [
     {
      "id": "u5-india-density",
-     "title": "Population density needs an equal-area base and a stated denominator (locator)",
+     "title": "India and neighbouring countries (locator; no density values plotted)",
      "kind": "locator",
      "highlightRegions": [
       "India",
@@ -2812,19 +2809,19 @@
       "Pakistan"
      ],
      "chartData": [],
-     "dataSource": "Natural Earth 1:110m Admin-0 Countries, version 5.1.1 (public domain; de facto base geometry), with contested-status polygons and disputed boundary lines from Natural Earth 1:50m Admin-0 Breakaway and Disputed Areas / Boundary Lines (Disputed Areas), version 5.1.1, generalised to base scale and drawn dashed and hatched following UN-referenced boundary presentation (see boundary note). Locator only: highlighted countries locate the case settings; no city, corridor, territory, flow, or measured values are plotted unless chartData states them.",
+     "dataSource": "Natural Earth 110m Admin 0 Countries, public domain (version 5.1.1). Locator only: highlighted countries locate the case settings; no city, corridor, territory, flow or measured values are plotted.",
      "sourceRef": "natural-earth",
      "license": "Public domain (Natural Earth)",
      "attribution": "Made with Natural Earth. Boundaries and names shown do not imply official endorsement or acceptance.",
      "projection": "South Asia-centred Albers Equal Area Conic (central meridian 82.5°E, standard parallels 12°N and 32°N, latitude of origin 22°N)",
      "normalization": "None plotted: a real density choropleth must state population per square kilometre, source, and year",
-     "classBreaks": "None: no density data are plotted in this locator",
+     "classBreaks": "No class breaks: highlighted countries form a single highlight class; other countries are unhighlighted basemap.",
      "claim": "Density comparisons need an equal-area base and a stated denominator; this locator shows the region only and plots no density values. Locator only: highlighted countries locate the settings; the named places, features, and processes are not plotted.",
-     "boundaryPolicy": "Boundary presentation (UN-referenced): United Nations cartographic presentation is the reference for status and names. Base geometry is Natural Earth 1:110m Admin-0 Countries (version 5.1.1, public domain), which depicts de facto control; it is not by itself a UN depiction. Contested-status polygons are taken from Natural Earth 1:50m Admin-0 Breakaway and Disputed Areas (version 5.1.1) and boundary lines from Natural Earth 1:50m Admin-0 Boundary Lines (Disputed Areas), generalised to the base scale, and are drawn with a dashed outline and hatching rather than a solid country fill. Line meanings are kept distinct: a dashed line around a hatched polygon marks contested status; the Kashmir Line of Control is labelled as a line of control (administration), not a claim line or an international boundary; dashed claim lines show the extent of a claim attributed to its claimant (including Crimea and the Donetsk, Luhansk, Kherson and Zaporizhzhia oblasts claimed by Russia in 2022) and are schematic, not surveyed boundaries. The same treatment applies wherever they fall in frame, including Western Sahara, Kosovo, Taiwan, Palestine, Cyprus (including Northern Cyprus) and Somaliland: contested status is shown by hatching and labelling, positions are attributed in prose, and no fill, line or name implies endorsement, acceptance or an opinion on legal status. Antarctic territorial claim sectors are not drawn. States too small to read as 1:110m polygons (for example Singapore, Tuvalu, Kiribati, Nauru, Maldives and the Marshall Islands) are shown by a labelled point marker at their location, using 1:10m geometry for position, not by an enlarged country fill. Display names follow UN usage where a UN name exists; the Natural Earth name/ISO join key is recorded separately from the display name.",
+     "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill does not extend across it) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea and the four claimed oblasts take Ukraine's fill and highlight, never Russia's. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
      "sourceRefs": [
       "natural-earth"
      ],
-     "altText": "Population density needs an equal-area base and a stated denominator (locator). Highlighted: India, Bangladesh, Nepal, Pakistan. Density comparisons need an equal-area base and a stated denominator; this locator shows the region only and plots no density values. Locator only: highlighted countries locate the settings; the named places, features, and processes are not plotted.",
+     "altText": "India and neighbouring countries (locator; no density values plotted). Highlighted: India, Bangladesh, Nepal, Pakistan. Density comparisons need an equal-area base and a stated denominator; this locator shows the region only and plots no density values. Locator only: highlighted countries locate the settings; the named places, features, and processes are not plotted.",
      "accessibility": "Highlighted countries are named in the alt text and caption and must not be identified by colour alone; small states use a point marker or inset where stated."
     },
     {
@@ -2859,15 +2856,15 @@
        "unit": "per 1,000 (teaching value)"
       }
      ],
-     "dataSource": "Original teaching values, computed from the stated inputs",
+     "dataSource": "Original teaching values; every plotted value is labelled in the chart",
      "sourceRef": "brewer-pickle2002",
-     "license": "Original teaching values/diagram — no third-party data reproduced; method after Brewer & Pickle (2002) (see sourceRefs)",
+     "license": "Original teaching values/diagram — no third-party data reproduced; method after Brewer & Pickle (2002); redistribution terms for the original diagram itself are not stated in this record.",
      "attribution": "Original worked example; method after Brewer & Pickle (2002).",
      "projection": "Not applicable: chart",
      "normalization": "Rate per 1,000 residents (teaching values)",
      "classBreaks": "Teaching values A=12, B=18, C=19, D=41, E=44 per 1,000. Equal-interval (width (44−12)/3 = 10.67, lower bound included, upper excluded except the top class): [12, 22.67) contains A, B, C; [22.67, 33.33) contains none; [33.33, 44] contains D, E. Rank/quantile-style grouping into three classes cannot give exact equal counts from five values; illustrative grouping by rank is low A, B; middle C; high D, E (counts 2/1/2), e.g. breaks [12, 18.5), [18.5, 30), [30, 44]. Identical values must not be split across classes without stating the tie rule.",
      "claim": "Break placement decides which districts share a colour: equal-interval classes group A, B, C together and leave the middle class empty, while rank grouping separates C from A and B.",
-     "boundaryPolicy": "Not applicable: this is a pure diagram or chart with no map panel, so no geographic boundaries are drawn.",
+     "boundaryPolicy": "Not applicable: this is a diagram or chart with no map panel, so no geographic boundaries are drawn.",
      "altText": "Same teaching values, different breaks, different story. Break placement decides which districts share a colour: equal-interval classes group A, B, C together and leave the middle class empty, while rank grouping separates C from A and B. Chart values: District A: 12 per 1,000 (teaching value); District B: 18 per 1,000 (teaching value); District C: 19 per 1,000 (teaching value); District D: 41 per 1,000 (teaching value); District E: 44 per 1,000 (teaching value).",
      "accessibility": "All chart values are labelled directly in the alt text; no information is carried by colour alone. Where units differ, values are shown in separate labelled panels and bar lengths are not comparable.",
      "sourceRefs": [
@@ -3176,9 +3173,9 @@
     },
     {
      "id": "natural-earth",
-     "citation": "Natural Earth (version 5.1.1). Admin 0 – Countries (1:110m); Admin 0 – Breakaway, Disputed Areas and Admin 0 – Boundary Lines (Disputed Areas) (1:50m). naturalearthdata.com; terms at naturalearthdata.com/about/terms-of-use (public domain).",
-     "locator": "1:110m Admin-0 Countries (base polygons); 1:50m Admin-0 Breakaway and Disputed Areas and 1:50m Admin-0 Boundary Lines (Disputed Areas) (contested-status polygons and disputed lines, generalised to base scale; disputed-area themes are not published at 1:110m); 1:10m geometry for point-marker positions of small states. Natural Earth depicts de facto control by default; UN cartographic presentation is the reference for status and display names, with contested areas hatched and claims attributed (see boundary note). Join key: Natural Earth name/ISO fields, kept separate from display names.",
-     "vintage": "Version 5.1.1 (Admin-0 themes; disputed-area and boundary-line themes as listed in the locator)"
+     "citation": "Natural Earth (version 5.1.1). Admin 0 – Countries, 110m. naturalearthdata.com; terms at naturalearthdata.com/about/terms-of-use (public domain).",
+     "locator": "110m Admin 0 Countries (the basemap polygons), version 5.1.1.",
+     "vintage": "Version 5.1.1 (110m Admin 0 basemap)"
     }
    ],
    "lecture": {
@@ -3346,7 +3343,7 @@
     "Istanbul",
     "Australia"
    ],
-   "boundaryPolicy": "Boundary presentation (UN-referenced): United Nations cartographic presentation is the reference for status and names. Base geometry is Natural Earth 1:110m Admin-0 Countries (version 5.1.1, public domain), which depicts de facto control; it is not by itself a UN depiction. Contested-status polygons are taken from Natural Earth 1:50m Admin-0 Breakaway and Disputed Areas (version 5.1.1) and boundary lines from Natural Earth 1:50m Admin-0 Boundary Lines (Disputed Areas), generalised to the base scale, and are drawn with a dashed outline and hatching rather than a solid country fill. Line meanings are kept distinct: a dashed line around a hatched polygon marks contested status; the Kashmir Line of Control is labelled as a line of control (administration), not a claim line or an international boundary; dashed claim lines show the extent of a claim attributed to its claimant (including Crimea and the Donetsk, Luhansk, Kherson and Zaporizhzhia oblasts claimed by Russia in 2022) and are schematic, not surveyed boundaries. The same treatment applies wherever they fall in frame, including Western Sahara, Kosovo, Taiwan, Palestine, Cyprus (including Northern Cyprus) and Somaliland: contested status is shown by hatching and labelling, positions are attributed in prose, and no fill, line or name implies endorsement, acceptance or an opinion on legal status. Antarctic territorial claim sectors are not drawn. States too small to read as 1:110m polygons (for example Singapore, Tuvalu, Kiribati, Nauru, Maldives and the Marshall Islands) are shown by a labelled point marker at their location, using 1:10m geometry for position, not by an enlarged country fill. Display names follow UN usage where a UN name exists; the Natural Earth name/ISO join key is recorded separately from the display name."
+   "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill does not extend across it) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea and the four claimed oblasts take Ukraine's fill and highlight, never Russia's. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position."
   },
   {
    "id": "proportional-symbols-dot-density-cartograms-flows",
@@ -3356,11 +3353,11 @@
    "accelerated": false,
    "hoursNormal": 4,
    "hoursAccelerated": 0,
-   "entry": "Choropleths shade land, but many geographic quantities live at points, spread across space, or move between places. City populations from Dhaka to Kinshasa suit proportional symbols sized by value. Livestock or crop distributions across the Ethiopian highlands suit dot density, one dot per stated number of animals or hectares. When land area itself misleads, a cartogram resizes each region by population or another variable so visual weight matches the argument. Migration, trade, and commuting suit flow maps, with line width carrying volume. Each form has a natural reading and a characteristic lie. This unit teaches when to choose each, how to scale symbols honestly, and what to state in the legend so readers can decode the map. Reference symbols and stated scaling rules are what turn these pictures into readable evidence.",
+   "entry": "Choropleths shade land, but many geographic quantities live at points, spread across space, or move between places. City populations from Dhaka to Kinshasa suit proportional symbols sized by value. Livestock or crop distributions across the Ethiopian highlands suit dot density, one dot per stated number of animals or hectares. When land area itself misleads, a cartogram resizes each region by population or another variable so visual weight matches the argument. Migration, trade, and commuting suit flow maps, with line width carrying volume. Each form has a natural reading and a characteristic lie. This unit teaches when to choose each, how to scale symbols honestly, and what to state in the legend so readers can decode the map. Reference symbols and stated scaling rules are what turn these pictures into readable evidence. The figures in this unit are a locator with no city symbols plotted and a symbol-scaling diagram; dot-density, cartogram and flow forms are taught in the text and legend rules, not plotted here.",
    "study": [
     {
      "heading": "Proportional symbols: area carries the value",
-     "body": "A proportional symbol, usually a circle, scales its area with the value it represents, so a city of four million gets a circle with four times the area, and twice the radius, of a city of one million. Scaling radius directly with value is the classic error: it squares the visual difference and makes large places grotesquely dominant. Readers judge symbol area imperfectly and tend to underestimate ratios, so legends must show reference circles for round values, and some cartographers apply a slight perceptual compensation, which must then be stated. Symbols overlap in dense regions, the cities of the Ganges plain or the Pearl River delta, so transparency, careful ordering with small symbols on top, or displacement with leader lines may be needed. Proportional symbols suit totals at places: port throughput at Mombasa and Dar es Salaam, earthquake energy, market sizes. They usually carry totals; sizing symbols by a rate is risky when denominators differ, because visual weight then follows the rate rather than the population at risk. Rates over areas usually belong on choropleths, or in symbol colour as a second variable; if symbol size ever encodes a rate, the denominator, support, and reason must be stated.",
+     "body": "A proportional symbol, usually a circle, scales its area with the value it represents, so a city of four million gets a circle with four times the area, and twice the radius, of a city of one million. Scaling radius directly with value is the classic error: it squares the visual difference and makes large places grotesquely dominant. Readers judge symbol area imperfectly and tend to underestimate ratios, so legends must show reference circles for round values, and some cartographers apply a slight perceptual compensation, which must then be stated. Symbols overlap in dense regions, the cities of the Ganges plain or the Pearl River delta, so transparency, careful ordering with small symbols on top, or displacement with leader lines may be needed. Proportional symbols suit totals at places: port throughput at Mombasa and Dar es Salaam, earthquake energy, market sizes. They usually carry totals; sizing symbols by a rate is risky when denominators differ, because visual weight then follows the rate rather than the population at risk. Rates over areas usually belong on choropleths, or in symbol colour as a second variable; if symbol size ever encodes a rate, the denominator, the support (the area or population each rate aggregates over), and the reason must be stated.",
      "sourceRefs": [
       "slocum2023",
       "brewer2016"
@@ -3407,7 +3404,7 @@
     },
     {
      "heading": "Common errors",
-     "body": "Common errors: scaling symbol radius instead of area with value; proportional symbols without reference circles in the legend; dot maps whose dots readers take for exact locations; cartograms that never state the resizing variable; flow lines mistaken for actual routes; one-way arrows hiding two-way movement; and combining two colour scales so neither can be read. Each error is prevented by stating the scaling rule in the legend and checking that a reader can recover a value from the map.",
+     "body": "Scaling symbol radius instead of area with value; proportional symbols without reference circles in the legend; dot maps whose dots readers take for exact locations; cartograms that never state the resizing variable; flow lines mistaken for actual routes; one-way arrows hiding two-way movement; and combining two colour scales so neither can be read. Each error is prevented by stating the scaling rule in the legend and checking that a reader can recover a value from the map.",
      "sourceRefs": [
       "slocum2023"
      ]
@@ -3481,29 +3478,28 @@
    "maps": [
     {
      "id": "u6-cities",
-     "title": "Countries containing the large-city cases in South and Southeast Asia (locator; no city symbols plotted)",
+     "title": "South and Southeast Asian locator countries (locator; no city symbols plotted)",
      "kind": "locator",
      "highlightRegions": [
       "Bangladesh",
       "India",
       "Indonesia",
-      "Philippines",
-      "Vietnam"
+      "Philippines"
      ],
      "chartData": [],
-     "dataSource": "Natural Earth 1:110m Admin-0 Countries, version 5.1.1 (public domain; de facto base geometry), with contested-status polygons and disputed boundary lines from Natural Earth 1:50m Admin-0 Breakaway and Disputed Areas / Boundary Lines (Disputed Areas), version 5.1.1, generalised to base scale and drawn dashed and hatched following UN-referenced boundary presentation (see boundary note). Locator only: highlighted countries locate the case settings; no city, corridor, territory, flow, or measured values are plotted unless chartData states them.",
+     "dataSource": "Natural Earth 110m Admin 0 Countries, public domain (version 5.1.1). Locator only: highlighted countries locate the case settings; no city, corridor, territory, flow or measured values are plotted.",
      "sourceRef": "natural-earth",
      "license": "Public domain (Natural Earth)",
      "attribution": "Made with Natural Earth. Boundaries and names shown do not imply official endorsement or acceptance.",
      "projection": "Asia South Albers Equal Area Conic",
      "normalization": "None plotted: a real proportional-symbol map must state the city total, year, source, and symbol-area scale; no rate is sized here",
-     "classBreaks": "None: no symbols are plotted in this locator",
-     "claim": "Totals at places belong in symbol area, not land shading; this locator plots no city populations or symbols — see the symbol-scaling diagram for the encoding.",
-     "boundaryPolicy": "Boundary presentation (UN-referenced): United Nations cartographic presentation is the reference for status and names. Base geometry is Natural Earth 1:110m Admin-0 Countries (version 5.1.1, public domain), which depicts de facto control; it is not by itself a UN depiction. Contested-status polygons are taken from Natural Earth 1:50m Admin-0 Breakaway and Disputed Areas (version 5.1.1) and boundary lines from Natural Earth 1:50m Admin-0 Boundary Lines (Disputed Areas), generalised to the base scale, and are drawn with a dashed outline and hatching rather than a solid country fill. Line meanings are kept distinct: a dashed line around a hatched polygon marks contested status; the Kashmir Line of Control is labelled as a line of control (administration), not a claim line or an international boundary; dashed claim lines show the extent of a claim attributed to its claimant (including Crimea and the Donetsk, Luhansk, Kherson and Zaporizhzhia oblasts claimed by Russia in 2022) and are schematic, not surveyed boundaries. The same treatment applies wherever they fall in frame, including Western Sahara, Kosovo, Taiwan, Palestine, Cyprus (including Northern Cyprus) and Somaliland: contested status is shown by hatching and labelling, positions are attributed in prose, and no fill, line or name implies endorsement, acceptance or an opinion on legal status. Antarctic territorial claim sectors are not drawn. States too small to read as 1:110m polygons (for example Singapore, Tuvalu, Kiribati, Nauru, Maldives and the Marshall Islands) are shown by a labelled point marker at their location, using 1:10m geometry for position, not by an enlarged country fill. Display names follow UN usage where a UN name exists; the Natural Earth name/ISO join key is recorded separately from the display name.",
+     "classBreaks": "No class breaks: highlighted countries form a single highlight class; other countries are unhighlighted basemap.",
+     "claim": "Totals at places belong in symbol area, not land shading; this locator plots no city populations or symbols — see the symbol-scaling diagram for the encoding, and the text for the Dhaka and Kinshasa cases, neither of which is plotted here. Locator only: highlighted countries locate the settings; the named places, features, and processes are not plotted.",
+     "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill does not extend across it) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea and the four claimed oblasts take Ukraine's fill and highlight, never Russia's. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
      "sourceRefs": [
       "natural-earth"
      ],
-     "altText": "Countries containing the large-city cases in South and Southeast Asia (locator; no city symbols plotted). Highlighted: Bangladesh, India, Indonesia, Philippines, Vietnam. Totals at places belong in symbol area, not land shading; this locator plots no city populations or symbols — see the symbol-scaling diagram for the encoding.",
+     "altText": "South and Southeast Asian locator countries (locator; no city symbols plotted). Highlighted: Bangladesh, India, Indonesia, Philippines. Totals at places belong in symbol area, not land shading; this locator plots no city populations or symbols — see the symbol-scaling diagram for the encoding, and the text for the Dhaka and Kinshasa cases, neither of which is plotted here. Locator only: highlighted countries locate the settings; the named places, features, and processes are not plotted.",
      "accessibility": "Highlighted countries are named in the alt text and caption and must not be identified by colour alone; small states use a point marker or inset where stated."
     },
     {
@@ -3533,15 +3529,15 @@
        "unit": "relative radius"
       }
      ],
-     "dataSource": "Original teaching values, computed from the stated inputs",
+     "dataSource": "Original teaching values; every plotted value is labelled in the chart",
      "sourceRef": "slocum2023",
-     "license": "Original teaching values/diagram — no third-party data reproduced; method after Slocum et al. (2023) (see sourceRefs)",
+     "license": "Original teaching values/diagram — no third-party data reproduced; method after Slocum et al. (2023); redistribution terms for the original diagram itself are not stated in this record.",
      "attribution": "Original worked example; method after Slocum et al. (2023).",
      "projection": "Not applicable: chart",
      "normalization": "Radius proportional to square root of value so area is proportional to value",
      "classBreaks": "No class breaks: continuous scaling",
      "claim": "Area, not radius, must carry the value.",
-     "boundaryPolicy": "Not applicable: this is a pure diagram or chart with no map panel, so no geographic boundaries are drawn.",
+     "boundaryPolicy": "Not applicable: this is a diagram or chart with no map panel, so no geographic boundaries are drawn.",
      "altText": "Symbol radius grows with the square root of value. Area, not radius, must carry the value. Chart values: 1 million: 1.0 relative radius; 4 million: 2.0 relative radius; 9 million: 3.0 relative radius; 16 million: 4.0 relative radius.",
      "accessibility": "All chart values are labelled directly in the alt text; no information is carried by colour alone. Where units differ, values are shown in separate labelled panels and bar lengths are not comparable.",
      "sourceRefs": [
@@ -3631,11 +3627,11 @@
    ],
    "quiz": [
     {
-     "question": "A city four times as populous gets a circle with what radius?",
+     "question": "A city twenty-five times as populous gets a circle with what radius?",
      "options": [
-      "Twice the radius, giving four times the area",
+      "Five times the radius, giving twenty-five times the area",
       "The same radius, with a darker fill colour",
-      "Four times the radius, giving sixteen times area",
+      "Twenty-five times the radius, giving far more area",
       "Half the radius, to avoid overlapping neighbours"
      ],
      "answerIndex": 0,
@@ -3653,7 +3649,7 @@
       "Dots are placed only where roads are present",
       "One dot equals a stated quantity, placed in areas",
       "Each dot marks the exact surveyed location of one animal",
-      "Dot size grows with the value being mapped"
+      "Dot size grows with each area's total"
      ],
      "answerIndex": 1,
      "explanation": "Dots show distribution, not exact locations; the rule prevents misreading.",
@@ -3679,7 +3675,7 @@
      ]
     },
     {
-     "question": "Straight flow lines between ports should not be read as what?",
+     "question": "Flow lines with arrowheads and width scaled by volume should not be read as what?",
      "options": [
       "Actual shipping routes taken by the vessels",
       "Relative volume compared with other flow lines",
@@ -3687,7 +3683,7 @@
       "Direction of movement between the two ports"
      ],
      "answerIndex": 0,
-     "explanation": "Flow lines encode volume and endpoints, not routes.",
+     "explanation": "Arrowheads encode direction and width encodes volume between endpoints; the straight line itself is not the route travelled.",
      "claimRef": "proportional-symbols-dot-density-cartograms-flows:flow-maps-volume-between-places",
      "sourceRefs": [
       "jenny2017",
@@ -3713,12 +3709,12 @@
     {
      "question": "Rates over areas belong primarily on which map form?",
      "options": [
-      "A choropleth with a stated denominator",
       "Dot density with one dot per rate point",
+      "A choropleth with a stated denominator",
       "Proportional symbols sized by the rate value",
       "Flow lines scaled by the rate magnitude"
      ],
-     "answerIndex": 0,
+     "answerIndex": 1,
      "explanation": "Rates over areas usually shade areas with a stated denominator; totals at places size symbols. Sizing by a rate needs explicit denominator and support justification.",
      "claimRef": "proportional-symbols-dot-density-cartograms-flows:choosing-among-forms-and-combining-them",
      "sourceRefs": [
@@ -3824,8 +3820,8 @@
     },
     {
      "id": "jenny2017",
-     "citation": "Jenny, B. et al. 'Design principles for origin-destination flow maps', Information Visualization, 2018 (online 2017).",
-     "locator": "whole article: flow-map design principles"
+     "citation": "Jenny, B., Stephen, D. M., Muehlenhaus, I., Marston, B. E., Sharma, R., Zhang, E. and Jenny, H. (2018). Design principles for origin-destination flow maps. Cartography and Geographic Information Science, 45(1), 62–75. doi:10.1080/15230406.2016.1262280",
+     "locator": "Whole article: flow-map design principles"
     },
     {
      "id": "brewer2016",
@@ -3834,9 +3830,9 @@
     },
     {
      "id": "natural-earth",
-     "citation": "Natural Earth (version 5.1.1). Admin 0 – Countries (1:110m); Admin 0 – Breakaway, Disputed Areas and Admin 0 – Boundary Lines (Disputed Areas) (1:50m). naturalearthdata.com; terms at naturalearthdata.com/about/terms-of-use (public domain).",
-     "locator": "1:110m Admin-0 Countries (base polygons); 1:50m Admin-0 Breakaway and Disputed Areas and 1:50m Admin-0 Boundary Lines (Disputed Areas) (contested-status polygons and disputed lines, generalised to base scale; disputed-area themes are not published at 1:110m); 1:10m geometry for point-marker positions of small states. Natural Earth depicts de facto control by default; UN cartographic presentation is the reference for status and display names, with contested areas hatched and claims attributed (see boundary note). Join key: Natural Earth name/ISO fields, kept separate from display names.",
-     "vintage": "Version 5.1.1 (Admin-0 themes; disputed-area and boundary-line themes as listed in the locator)"
+     "citation": "Natural Earth (version 5.1.1). Admin 0 – Countries, 110m. naturalearthdata.com; terms at naturalearthdata.com/about/terms-of-use (public domain).",
+     "locator": "110m Admin 0 Countries (the basemap polygons), version 5.1.1.",
+     "vintage": "Version 5.1.1 (110m Admin 0 basemap)"
     }
    ],
    "lecture": {
@@ -4005,7 +4001,7 @@
     "Pampas",
     "Bangladesh"
    ],
-   "boundaryPolicy": "Boundary presentation (UN-referenced): United Nations cartographic presentation is the reference for status and names. Base geometry is Natural Earth 1:110m Admin-0 Countries (version 5.1.1, public domain), which depicts de facto control; it is not by itself a UN depiction. Contested-status polygons are taken from Natural Earth 1:50m Admin-0 Breakaway and Disputed Areas (version 5.1.1) and boundary lines from Natural Earth 1:50m Admin-0 Boundary Lines (Disputed Areas), generalised to the base scale, and are drawn with a dashed outline and hatching rather than a solid country fill. Line meanings are kept distinct: a dashed line around a hatched polygon marks contested status; the Kashmir Line of Control is labelled as a line of control (administration), not a claim line or an international boundary; dashed claim lines show the extent of a claim attributed to its claimant (including Crimea and the Donetsk, Luhansk, Kherson and Zaporizhzhia oblasts claimed by Russia in 2022) and are schematic, not surveyed boundaries. The same treatment applies wherever they fall in frame, including Western Sahara, Kosovo, Taiwan, Palestine, Cyprus (including Northern Cyprus) and Somaliland: contested status is shown by hatching and labelling, positions are attributed in prose, and no fill, line or name implies endorsement, acceptance or an opinion on legal status. Antarctic territorial claim sectors are not drawn. States too small to read as 1:110m polygons (for example Singapore, Tuvalu, Kiribati, Nauru, Maldives and the Marshall Islands) are shown by a labelled point marker at their location, using 1:10m geometry for position, not by an enlarged country fill. Display names follow UN usage where a UN name exists; the Natural Earth name/ISO join key is recorded separately from the display name."
+   "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill does not extend across it) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea and the four claimed oblasts take Ukraine's fill and highlight, never Russia's. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position."
   },
   {
    "id": "uncertainty-generalization-and-scale",
@@ -4042,10 +4038,11 @@
     },
     {
      "heading": "Showing uncertainty without paralysing the reader",
-     "body": "Uncertainty can be drawn. Value-by-alpha mapping fades areas where estimates are unreliable, so a disease-rate map of small districts literally pales where numbers are thin. Hatching or stippling can flag low-confidence areas over a choropleth. Bivariate schemes pair the estimate with its reliability in a two-dimensional legend, powerful but demanding. Error bars and interval statements belong in accompanying charts where values are compared. For boundaries, dashed or blurred lines can signal claimed or unsurveyed status; under the site boundary policy (UN-referenced boundary presentation), contested-status polygons are hatched with dashed outlines, the Kashmir Line of Control is labelled as a line of control, dashed claim lines are attributed to their claimant, and maps carry the standing note that boundaries and names shown do not imply official endorsement, acceptance, or an opinion on legal status. The design goal is calibrated trust: strong patterns should still read strongly, while fragile details visibly ask for caution. Hiding uncertainty to make a map look authoritative is the one indefensible option.",
+     "body": "Uncertainty can be drawn. Value-by-alpha mapping fades areas where estimates are unreliable, so a disease-rate map of small districts literally pales where numbers are thin. Hatching or stippling can flag low-confidence areas over a choropleth. Bivariate schemes pair the estimate with its reliability in a two-dimensional legend, powerful but demanding. Error bars and interval statements belong in accompanying charts where values are compared. For boundaries, dashed outlines and hatching signal contested status, and a dashed line can mark a line of control; the presentation used on each map is stated in its boundary note. The design goal is calibrated trust: strong patterns should still read strongly, while fragile details visibly ask for caution. Hiding uncertainty to make a map look authoritative is the one indefensible option.",
      "sourceRefs": [
       "slocum2023",
-      "roth-woodruff-johnson-2010"
+      "roth-woodruff-johnson-2010",
+      "natural-earth"
      ]
     },
     {
@@ -4066,7 +4063,7 @@
     },
     {
      "heading": "Common errors",
-     "body": "Common errors: calling world maps large scale; zooming small-scale data to street level and trusting the lines; simplifying boundaries until they cross rivers or roads disconnect; joining data across boundary vintages without checking splits; mapping rates from tiny denominators with the same visual confidence as robust ones; crisp lines for unsurveyed or claimed boundaries; and omitting source scale, vintage, and definitions. The checks are documentary: state scale, vintage, definitions, and dominant uncertainty on the map itself.",
+     "body": "Calling world maps large scale; zooming small-scale data to street level and trusting the lines; simplifying boundaries until they cross rivers or roads disconnect; joining data across boundary vintages without checking splits; mapping rates from tiny denominators with the same visual confidence as robust ones; crisp lines for unsurveyed or claimed boundaries; and omitting source scale, vintage, and definitions. The checks are documentary: state scale, vintage, definitions, and dominant uncertainty on the map itself.",
      "sourceRefs": [
       "monmonier1996",
       "slocum2023"
@@ -4140,7 +4137,7 @@
    "maps": [
     {
      "id": "u7-indonesia",
-     "title": "Extent versus detail: an archipelago at small scale",
+     "title": "Indonesia and neighbouring archipelago countries (locator)",
      "kind": "locator",
      "highlightRegions": [
       "Indonesia",
@@ -4149,19 +4146,19 @@
       "Papua New Guinea"
      ],
      "chartData": [],
-     "dataSource": "Natural Earth 1:110m Admin-0 Countries, version 5.1.1 (public domain; de facto base geometry), with contested-status polygons and disputed boundary lines from Natural Earth 1:50m Admin-0 Breakaway and Disputed Areas / Boundary Lines (Disputed Areas), version 5.1.1, generalised to base scale and drawn dashed and hatched following UN-referenced boundary presentation (see boundary note). Locator only: highlighted countries locate the case settings; no city, corridor, territory, flow, or measured values are plotted unless chartData states them.",
+     "dataSource": "Natural Earth 110m Admin 0 Countries, public domain (version 5.1.1). Locator only: highlighted countries locate the case settings; no city, corridor, territory, flow or measured values are plotted.",
      "sourceRef": "natural-earth",
      "license": "Public domain (Natural Earth)",
      "attribution": "Made with Natural Earth. Boundaries and names shown do not imply official endorsement or acceptance.",
      "projection": "Equal Earth (equal-area)",
      "normalization": "Not applicable: locator",
-     "classBreaks": "No class breaks: single class",
-     "claim": "Small-scale extent forces generalization of coasts and settlements. Locator only: highlighted countries locate the settings; the named places, features, and processes are not plotted.",
-     "boundaryPolicy": "Boundary presentation (UN-referenced): United Nations cartographic presentation is the reference for status and names. Base geometry is Natural Earth 1:110m Admin-0 Countries (version 5.1.1, public domain), which depicts de facto control; it is not by itself a UN depiction. Contested-status polygons are taken from Natural Earth 1:50m Admin-0 Breakaway and Disputed Areas (version 5.1.1) and boundary lines from Natural Earth 1:50m Admin-0 Boundary Lines (Disputed Areas), generalised to the base scale, and are drawn with a dashed outline and hatching rather than a solid country fill. Line meanings are kept distinct: a dashed line around a hatched polygon marks contested status; the Kashmir Line of Control is labelled as a line of control (administration), not a claim line or an international boundary; dashed claim lines show the extent of a claim attributed to its claimant (including Crimea and the Donetsk, Luhansk, Kherson and Zaporizhzhia oblasts claimed by Russia in 2022) and are schematic, not surveyed boundaries. The same treatment applies wherever they fall in frame, including Western Sahara, Kosovo, Taiwan, Palestine, Cyprus (including Northern Cyprus) and Somaliland: contested status is shown by hatching and labelling, positions are attributed in prose, and no fill, line or name implies endorsement, acceptance or an opinion on legal status. Antarctic territorial claim sectors are not drawn. States too small to read as 1:110m polygons (for example Singapore, Tuvalu, Kiribati, Nauru, Maldives and the Marshall Islands) are shown by a labelled point marker at their location, using 1:10m geometry for position, not by an enlarged country fill. Display names follow UN usage where a UN name exists; the Natural Earth name/ISO join key is recorded separately from the display name.",
+     "classBreaks": "No class breaks: highlighted countries form a single highlight class; other countries are unhighlighted basemap.",
+     "claim": "Highlighted countries locate the archipelago case settings; coast and settlement detail are not plotted at this scale. Locator only: highlighted countries locate the settings; the named places, features, and processes are not plotted.",
+     "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill does not extend across it) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea and the four claimed oblasts take Ukraine's fill and highlight, never Russia's. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
      "sourceRefs": [
       "natural-earth"
      ],
-     "altText": "Extent versus detail: an archipelago at small scale. Highlighted: Indonesia, Malaysia, Philippines, Papua New Guinea. Small-scale extent forces generalization of coasts and settlements. Locator only: highlighted countries locate the settings; the named places, features, and processes are not plotted.",
+     "altText": "Indonesia and neighbouring archipelago countries (locator). Highlighted: Indonesia, Malaysia, Philippines, Papua New Guinea. Highlighted countries locate the archipelago case settings; coast and settlement detail are not plotted at this scale. Locator only: highlighted countries locate the settings; the named places, features, and processes are not plotted.",
      "accessibility": "Highlighted countries are named in the alt text and caption and must not be identified by colour alone; small states use a point marker or inset where stated."
     },
     {
@@ -4191,15 +4188,15 @@
        "unit": "metres per cm"
       }
      ],
-     "dataSource": "Original teaching values, computed from the stated inputs",
+     "dataSource": "Original teaching values; every plotted value is labelled in the chart",
      "sourceRef": "slocum2023",
-     "license": "Original teaching values/diagram — no third-party data reproduced; method after Slocum et al. (2023) (see sourceRefs)",
+     "license": "Original teaching values/diagram — no third-party data reproduced; method after Slocum et al. (2023); redistribution terms for the original diagram itself are not stated in this record.",
      "attribution": "Original worked example; method after Slocum et al. (2023).",
      "projection": "Not applicable: chart",
      "normalization": "Computed from the scale ratio",
      "classBreaks": "No class breaks: computed values",
      "claim": "Larger denominators mean smaller scale and less detail.",
-     "boundaryPolicy": "Not applicable: this is a pure diagram or chart with no map panel, so no geographic boundaries are drawn.",
+     "boundaryPolicy": "Not applicable: this is a diagram or chart with no map panel, so no geographic boundaries are drawn.",
      "altText": "Ground distance represented by one centimetre, by scale. Larger denominators mean smaller scale and less detail. Chart values: 1:10,000: 100 metres per cm; 1:50,000: 500 metres per cm; 1:250,000: 2500 metres per cm; 1:1,000,000: 10000 metres per cm.",
      "accessibility": "All chart values are labelled directly in the alt text; no information is carried by colour alone. Where units differ, values are shown in separate labelled panels and bar lengths are not comparable.",
      "sourceRefs": [
@@ -4289,15 +4286,15 @@
    ],
    "quiz": [
     {
-     "question": "At 1:50,000, one centimetre on the map represents what?",
+     "question": "At 1:25,000, one centimetre on the map represents what?",
      "options": [
-      "500 metres on the ground at true scale",
-      "50 kilometres on the ground at true scale",
-      "50 metres on the ground at true scale",
-      "5 kilometres on the ground at true scale"
+      "250 metres",
+      "25 kilometres",
+      "25 metres",
+      "2.5 kilometres"
      ],
      "answerIndex": 0,
-     "explanation": "50,000 centimetres is 500 metres.",
+     "explanation": "25,000 centimetres is 250 metres.",
      "claimRef": "uncertainty-generalization-and-scale:scale-ratio-extent-and-resolution",
      "sourceRefs": [
       "slocum2023",
@@ -4342,7 +4339,7 @@
       "Temporal mismatch where districts have split",
       "Colour-vision confusion among map readers",
       "Projection distortion at high latitudes",
-      "Symbol overlap in dense urban areas mapped"
+      "Symbol overlap in dense city centres"
      ],
      "answerIndex": 0,
      "explanation": "Boundaries and data from different dates may not correspond.",
@@ -4355,12 +4352,12 @@
     {
      "question": "Value-by-alpha mapping communicates uncertainty by doing what?",
      "options": [
-      "Fading areas where estimates are unreliable",
-      "Darkening areas where estimates are unreliable",
       "Replacing estimates with symbols of fixed size",
+      "Darkening areas where estimates are unreliable",
+      "Fading areas where estimates are unreliable",
       "Removing unreliable areas from the map frame"
      ],
-     "answerIndex": 0,
+     "answerIndex": 2,
      "explanation": "Pale areas visibly ask for caution where data are thin.",
      "claimRef": "uncertainty-generalization-and-scale:showing-uncertainty-without-paralysing-the-reader",
      "sourceRefs": [
@@ -4369,19 +4366,19 @@
      ]
     },
     {
-     "question": "A crisp solid line for an unsurveyed claimed boundary does what?",
+     "question": "What is the principal misleading implication of a crisp solid line for an unsurveyed claimed boundary?",
      "options": [
-      "Helps readers measure distances along it",
-      "Follows the standing boundary policy here",
-      "Overstates how certain that boundary is",
-      "Improves legibility at small map scales"
+      "That distances along it can be measured precisely",
+      "That it is as certain as a surveyed boundary",
+      "That it is more legible at small map scales",
+      "That it follows the line of control on the ground"
      ],
-     "answerIndex": 2,
-     "explanation": "Line style should signal status; in this course contested-status polygons are hatched with dashed outlines, a line of control is labelled as such, and a dashed claim line is attributed to its claimant (UN-referenced boundary presentation).",
+     "answerIndex": 1,
+     "explanation": "Line style should signal status: a crisp solid line implies surveyed certainty. Contested-status polygons are dashed and hatched, and the Kashmir Line of Control is dashed as a line of control, not a claim line.",
      "claimRef": "uncertainty-generalization-and-scale:showing-uncertainty-without-paralysing-the-reader",
      "sourceRefs": [
-      "monmonier1996",
-      "slocum2023"
+      "slocum2023",
+      "natural-earth"
      ]
     },
     {
@@ -4390,7 +4387,7 @@
       "The colour palette chosen for the classes",
       "The decision the map is being used for",
       "The size of paper the map is printed on",
-      "The software used to draw the map originally"
+      "The drawing software's default settings"
      ],
      "answerIndex": 1,
      "explanation": "Scale and vintage adequate for budgeting may fail for evacuation.",
@@ -4481,7 +4478,7 @@
     {
      "id": "monmonier1996",
      "citation": "Monmonier, M. How to Lie with Maps, 2nd ed., University of Chicago Press, 1996.",
-     "locator": "Ch. 2 Elements of the Map; Ch. 3 Map Generalization; Ch. 9 Data Maps (aggregation, classification and outliers) [2nd ed. chapter titles as in 1991 1st ed. listing]"
+     "locator": "Ch. 2 Elements of the Map; Ch. 3 Map Generalization; Ch. 9 Data Maps (aggregation, classification and outliers)"
     },
     {
      "id": "longley2015",
@@ -4500,9 +4497,9 @@
     },
     {
      "id": "natural-earth",
-     "citation": "Natural Earth (version 5.1.1). Admin 0 – Countries (1:110m); Admin 0 – Breakaway, Disputed Areas and Admin 0 – Boundary Lines (Disputed Areas) (1:50m). naturalearthdata.com; terms at naturalearthdata.com/about/terms-of-use (public domain).",
-     "locator": "1:110m Admin-0 Countries (base polygons); 1:50m Admin-0 Breakaway and Disputed Areas and 1:50m Admin-0 Boundary Lines (Disputed Areas) (contested-status polygons and disputed lines, generalised to base scale; disputed-area themes are not published at 1:110m); 1:10m geometry for point-marker positions of small states. Natural Earth depicts de facto control by default; UN cartographic presentation is the reference for status and display names, with contested areas hatched and claims attributed (see boundary note). Join key: Natural Earth name/ISO fields, kept separate from display names.",
-     "vintage": "Version 5.1.1 (Admin-0 themes; disputed-area and boundary-line themes as listed in the locator)"
+     "citation": "Natural Earth (version 5.1.1). Admin 0 – Countries, 110m. naturalearthdata.com; terms at naturalearthdata.com/about/terms-of-use (public domain).",
+     "locator": "110m Admin 0 Countries (the basemap polygons), version 5.1.1.",
+     "vintage": "Version 5.1.1 (110m Admin 0 basemap)"
     }
    ],
    "lecture": {
@@ -4669,7 +4666,7 @@
     "Malawi",
     "Beira"
    ],
-   "boundaryPolicy": "Boundary presentation (UN-referenced): United Nations cartographic presentation is the reference for status and names. Base geometry is Natural Earth 1:110m Admin-0 Countries (version 5.1.1, public domain), which depicts de facto control; it is not by itself a UN depiction. Contested-status polygons are taken from Natural Earth 1:50m Admin-0 Breakaway and Disputed Areas (version 5.1.1) and boundary lines from Natural Earth 1:50m Admin-0 Boundary Lines (Disputed Areas), generalised to the base scale, and are drawn with a dashed outline and hatching rather than a solid country fill. Line meanings are kept distinct: a dashed line around a hatched polygon marks contested status; the Kashmir Line of Control is labelled as a line of control (administration), not a claim line or an international boundary; dashed claim lines show the extent of a claim attributed to its claimant (including Crimea and the Donetsk, Luhansk, Kherson and Zaporizhzhia oblasts claimed by Russia in 2022) and are schematic, not surveyed boundaries. The same treatment applies wherever they fall in frame, including Western Sahara, Kosovo, Taiwan, Palestine, Cyprus (including Northern Cyprus) and Somaliland: contested status is shown by hatching and labelling, positions are attributed in prose, and no fill, line or name implies endorsement, acceptance or an opinion on legal status. Antarctic territorial claim sectors are not drawn. States too small to read as 1:110m polygons (for example Singapore, Tuvalu, Kiribati, Nauru, Maldives and the Marshall Islands) are shown by a labelled point marker at their location, using 1:10m geometry for position, not by an enlarged country fill. Display names follow UN usage where a UN name exists; the Natural Earth name/ISO join key is recorded separately from the display name."
+   "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill does not extend across it) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea and the four claimed oblasts take Ukraine's fill and highlight, never Russia's. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position."
   }
  ]
 }

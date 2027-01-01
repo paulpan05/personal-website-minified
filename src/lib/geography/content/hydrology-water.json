@@ -13,7 +13,7 @@
    "water-scarcity-access"
   ],
   "hoursAccelerated": 7.8,
-  "boundaryPolicy": "Boundary policy A: United Nations cartographic presentation governs as the reference. The basemap geometry is Natural Earth 1:110m Admin-0 (a de facto depiction) presented following that presentation; where a contested-status polygon is in frame (including Western Sahara, Kosovo, Taiwan, Palestine, Cyprus and Somaliland where in frame) it carries a dashed outline and hatching, and a dashed control line for the Kashmir Line of Control and dashed schematic claim lines for Crimea, Donetsk, Luhansk, Kherson and Zaporizhzhia are drawn where in frame, not as surveyed boundaries. Antarctic territorial claim sectors are not drawn. Small states too small to read as polygons are shown by labelled point markers. Display names follow UN usage, with join keys kept separate. Competing positions are attributed in prose; boundaries and names shown imply no endorsement, acceptance, or opinion on legal status.",
+  "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill does not extend across it) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea and the four claimed oblasts take Ukraine's fill and highlight, never Russia's. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
   "exampleGeographyNote": "Worked cases span Africa (Nile, Chad, Nubian, Sahel, Congo, Zambezi), Asia (Mekong, Ganges-Brahmaputra, Indus, North China Plain, Tonlé Sap), South America (Amazon, Paraná, São Paulo), Oceania (Murray-Darling, Great Artesian Basin), Europe (Danube), and North America (Ogallala, Colorado, Great Lakes); North America plus Europe cases are a minority."
  },
  "units": [
@@ -57,22 +57,23 @@
     },
     {
      "heading": "The water balance as an accounting tool",
-     "body": "For any defined area and period, inputs equal outputs plus change in storage: precipitation equals evapotranspiration plus runoff plus storage change. This simple identity is the workhorse of hydrology, and geography is mostly in how its terms vary. Apply it to the Ganges–Brahmaputra basin and the monsoon dominates: intense seasonal precipitation, high evapotranspiration, large runoff, and storage that fills in the wet season and drains through the dry. Apply it to the Murray–Darling in Australia and evapotranspiration claims most of the input, runoff is a small and highly variable residual, and a modest rainfall deficit can erase streamflow almost entirely. Apply it to a glacierised Himalayan headwater and storage change becomes a headline term, as shrinking ice temporarily adds meltwater that precipitation alone would not supply. The balance also disciplines argument. A city cannot sustainably withdraw more than precipitation minus the evapotranspiration and outflow needed to keep ecosystems and downstream users alive, unless it imports water or depletes storage. Claims that ignore one term — usually storage change or downstream outflow — are where water conflicts often begin.",
+     "body": "For any defined area and period, inputs equal outputs plus change in storage. The general balance is precipitation plus surface and groundwater inflow plus imports equals evapotranspiration plus runoff plus groundwater outflow plus exports plus storage change. The familiar short form, precipitation equals evapotranspiration plus runoff plus storage change, is the special case of a catchment with no net subsurface flow across its boundary and no transfers; it is not universal, and geography is mostly in how its terms vary. Apply it to the Ganges–Brahmaputra basin and the monsoon dominates: intense seasonal precipitation, high evapotranspiration, large runoff, and storage that fills in the wet season and drains through the dry. Apply it to the Murray–Darling in Australia and evapotranspiration claims most of the input, runoff is a small and highly variable residual, and a modest rainfall deficit can erase streamflow almost entirely. Apply it to a glacierised Himalayan headwater and storage change becomes a headline term, as shrinking ice temporarily adds meltwater that precipitation alone would not supply. The balance also disciplines argument. A city cannot sustainably withdraw more than precipitation minus the evapotranspiration and outflow needed to keep ecosystems and downstream users alive, unless it imports water or depletes storage. Claims that ignore one term — usually storage change or downstream outflow — are where water conflicts often begin.",
      "sourceRefs": [
       "davie-quinn-2019"
      ]
     },
     {
      "heading": "Human hands on the cycle",
-     "body": "People now move, store, and consume water at scales that register in the global budget. Reservoirs hold back a meaningful fraction of river flow and shift its timing from wet season to dry. Irrigation, which accounts for roughly 70 percent of global freshwater withdrawals, raises evapotranspiration over croplands from the Indus plain to the North China Plain and returns only part of the diverted water to rivers. Groundwater pumping has lowered water tables beneath major farming regions and, measured by the GRACE satellites, has contributed to terrestrial water-storage declines in places such as northwestern India and the Middle East, alongside storage gains in some wetter regions. Urbanisation seals soil, speeds runoff, and exports wastewater downstream. None of this breaks the cycle; water is conserved. What changes is where it is, when it arrives, how clean it is, and who can use it. That is precisely a geographic statement, and it sets up every later unit in this section: basins, aquifers, shared rivers, lakes, scarcity, and engineering are all ways of rearranging stores and fluxes in space.",
+     "body": "People now move, store, and consume water at scales that register in the global budget. Reservoirs hold back a meaningful fraction of river flow and shift its timing from wet season to dry. Agriculture, mostly irrigation, accounts for roughly 70 percent of global freshwater withdrawals in FAO AQUASTAT sector accounting (the share varies by reporting period and country coverage), raises evapotranspiration over croplands from the Indus plain to the North China Plain and returns only part of the diverted water to rivers. Groundwater pumping has lowered water tables beneath major farming regions and, measured by the GRACE satellites, has contributed to terrestrial water-storage declines in places such as northwestern India and the Middle East, alongside storage gains in some wetter regions. Urbanisation seals soil, speeds runoff, and exports wastewater downstream. None of this breaks the cycle; water is conserved. What changes is where it is, when it arrives, how clean it is, and who can use it. That is precisely a geographic statement, and it sets up every later unit in this section: basins, aquifers, shared rivers, lakes, scarcity, and engineering are all ways of rearranging stores and fluxes in space.",
      "sourceRefs": [
       "rodell-2018",
-      "usgs-water"
+      "usgs-water",
+      "fao-aquastat"
      ]
     },
     {
      "heading": "Common errors",
-     "body": "Three errors recur. First, treating the cycle diagram's arrows as equal: the diagram shows pathways, not magnitudes, and ocean evaporation dwarfs river flow. Second, confusing stock with supply — a large lake or aquifer is not a large renewable income, just as savings are not a salary; what matters for sustained use is the flux that refills the store. Third, assuming local rainfall equals local water availability: the Nile brings Ethiopian highland rain through the Sahara to Egypt, meltwater and groundwater cross surface divides, and food trade moves embedded water between continents. A related slip is to speak of water being 'used up' when it is usually degraded, displaced, or evaporated rather than destroyed. Keep stores, fluxes, and residence times separate, ask which term of the balance a claim is about, and most water arguments become clearer.",
+     "body": "Four errors recur. First, treating the cycle diagram's arrows as equal: the diagram shows pathways, not magnitudes, and ocean evaporation dwarfs river flow. Second, confusing stock with supply — a large lake or aquifer is not a large renewable income, just as savings are not a salary; what matters for sustained use is the flux that refills the store. Third, assuming local rainfall equals local water availability: the Nile brings Ethiopian highland rain through the Sahara to Egypt, meltwater and groundwater cross surface divides, and food trade moves embedded water between continents. A related slip is to speak of water being 'used up' when it is usually degraded, displaced, or evaporated rather than destroyed. Keep stores, fluxes, and residence times separate, ask which term of the balance a claim is about, and most water arguments become clearer.",
      "sourceRefs": [
       "usgs-water",
       "davie-quinn-2019"
@@ -142,14 +143,14 @@
      "id": "u1-stores-chart",
      "title": "Where Earth's water is stored",
      "kind": "diagram",
-     "dataSource": "Official statistics: USGS water-store table (vintage as published; see sources)",
+     "dataSource": "USGS water-store table, as cited in the unit sources (usgs-water).",
      "license": "U.S. Geological Survey water-store table (U.S. government work, public domain) with credit; original chart",
      "attribution": "Data: U.S. Geological Survey water-store table. Original chart; no basemap.",
      "projection": "Not applicable (chart/diagram; no map projection)",
      "normalization": "Share of total Earth water volume (percent); absolute volumes stated in caption, not per capita",
      "classBreaks": "No class breaks; four labelled bars. Because the ocean share dwarfs the rest, values are read from labels, not bar length alone",
-     "claim": "The ocean dominates storage (96.54 percent); ice caps, glaciers and permanent snow hold 1.74 percent, groundwater 1.69 percent, and ground ice and permafrost 0.022 percent, while lakes, rivers and other liquid surface fresh water together are a far smaller share.",
-     "boundaryPolicy": "Not applicable: this is a pure diagram or chart with no map panel, so no geographic boundaries are drawn and boundary policy A has no geometry to govern.",
+     "claim": "The ocean dominates storage (96.5 percent); ice caps, glaciers and permanent snow hold 1.74 percent, groundwater 1.69 percent, and ground ice and permafrost 0.022 percent, while lakes, rivers and other liquid surface fresh water together are a far smaller share.",
+     "boundaryPolicy": "Not applicable: this is a diagram or chart with no map panel, so no geographic boundaries are drawn.",
      "sourceRefs": [
       "usgs-water"
      ],
@@ -179,20 +180,21 @@
        "sourceRef": "usgs-water"
       }
      ],
-     "altText": "Where Earth's water is stored. The ocean dominates storage (96.54 percent); ice caps, glaciers and permanent snow hold 1.74 percent, groundwater 1.69 percent, and ground ice and permafrost 0.022 percent, while lakes, rivers and other liquid surface fresh water together are a far smaller share. Chart values: Oceans: 96.5 percent of all water; Ice caps, glaciers, snow: 1.74 percent of all water; Groundwater: 1.69 percent of all water; Ground ice and permafrost: 0.022 percent of all water. Lakes hold about 0.013 percent and rivers about 0.0002 percent in the same USGS table."
+     "altText": "Where Earth's water is stored. The ocean dominates storage (96.5 percent); ice caps, glaciers and permanent snow hold 1.74 percent, groundwater 1.69 percent, and ground ice and permafrost 0.022 percent, while lakes, rivers and other liquid surface fresh water together are a far smaller share. Chart values: Oceans: 96.5 percent of all water; Ice caps, glaciers, snow: 1.74 percent of all water; Groundwater: 1.69 percent of all water; Ground ice and permafrost: 0.022 percent of all water. Lakes hold about 0.013 percent and rivers about 0.0002 percent in the same USGS table.",
+     "accessibility": "All chart values are labelled directly in the alt text; no information is carried by colour alone. Where units differ, values are shown in separate labelled panels and bar lengths are not comparable."
     },
     {
      "id": "u1-runoff-regions",
      "title": "Runoff-rich and runoff-poor regions",
      "kind": "locator",
-     "dataSource": "Natural Earth 1:110m countries and rivers (version 5.1.1); regional characterisation from Oki and Kanae (2006)",
+     "dataSource": "Natural Earth 110m countries and rivers; regional characterisation from Oki and Kanae (2006)",
      "license": "Public domain (Natural Earth); case selection and labels are original to this unit",
      "attribution": "Basemap and hydrography: Natural Earth (public domain).",
      "projection": "Natural Earth projection; categorical highlights only, no area comparison claimed",
      "normalization": "Categorical highlight only; no rates are encoded by colour, so no normalization applies. Country highlights are locators only; they do not encode the phenomenon's extent, rate or magnitude.",
-     "classBreaks": "No class breaks; two highlight classes (major runoff-generating basins; large low-runoff drylands) named in the legend",
+     "classBreaks": "No class breaks. Locator assignment: major runoff-generating humid tropical and monsoon basins — Brazil, Dem. Rep. Congo, India, Bangladesh, Myanmar, Indonesia; large low-runoff drylands — Libya, Algeria, Saudi Arabia, Kazakhstan, Australia. Whole-country highlights locate the region; runoff is not shaded by country.",
      "claim": "Renewable freshwater flux is concentrated in humid tropical and monsoon basins and scarce across large drylands.",
-     "boundaryPolicy": "Boundary policy A: United Nations cartographic presentation governs as the reference. The basemap geometry is Natural Earth 1:110m Admin-0 (a de facto depiction) presented following that presentation; where a contested-status polygon is in frame (including Western Sahara, Kosovo, Taiwan, Palestine, Cyprus and Somaliland where in frame) it carries a dashed outline and hatching, and a dashed control line for the Kashmir Line of Control and dashed schematic claim lines for Crimea, Donetsk, Luhansk, Kherson and Zaporizhzhia are drawn where in frame, not as surveyed boundaries. Antarctic territorial claim sectors are not drawn. Small states too small to read as polygons are shown by labelled point markers. Display names follow UN usage, with join keys kept separate. Competing positions are attributed in prose; boundaries and names shown imply no endorsement, acceptance, or opinion on legal status.",
+     "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill does not extend across it) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea and the four claimed oblasts take Ukraine's fill and highlight, never Russia's. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
      "sourceRefs": [
       "natural-earth",
       "oki-kanae-2006"
@@ -210,7 +212,8 @@
       "Kazakhstan",
       "Australia"
      ],
-     "altText": "Runoff-rich and runoff-poor regions. Renewable freshwater flux is concentrated in humid tropical and monsoon basins and scarce across large drylands. Highlighted: Brazil, Dem. Rep. Congo, India, Bangladesh, Myanmar, Indonesia, Libya, Algeria, Saudi Arabia, Kazakhstan, Australia."
+     "altText": "Runoff-rich and runoff-poor regions. Renewable freshwater flux is concentrated in humid tropical and monsoon basins and scarce across large drylands. Runoff-generating examples: Brazil, Dem. Rep. Congo, India, Bangladesh, Myanmar, Indonesia. Low-runoff dryland examples: Libya, Algeria, Saudi Arabia, Kazakhstan, Australia.",
+     "accessibility": "Highlighted countries are named in the alt text and caption and must not be identified by colour alone; small states use a point marker or inset where stated."
     }
    ],
    "cards": [
@@ -297,8 +300,9 @@
      ],
      "answerIndex": 1,
      "explanation": "In hot, energy-rich settings potential evapotranspiration can claim most precipitation, leaving a tiny runoff residual.",
-     "claimRef": "Fluxes: the moves between stores",
+     "claimRef": "hydrologic-cycle-spatial-system:fluxes-the-moves-between-stores",
      "sourceRefs": [
+      "usgs-water",
       "davie-quinn-2019"
      ]
     },
@@ -312,24 +316,25 @@
      ],
      "answerIndex": 2,
      "explanation": "Atmospheric vapour turns over in about nine days, far faster than ice, deep groundwater, or ocean water.",
-     "claimRef": "Residence time",
+     "claimRef": "hydrologic-cycle-spatial-system:residence-time-how-long-water-stays",
      "sourceRefs": [
-      "usgs-water"
+      "usgs-water",
+      "davie-quinn-2019"
      ]
     },
     {
      "question": "Egypt's water availability mainly illustrates which principle?",
      "options": [
       "Rivers import water generated in distant wetter regions",
-      "Groundwater recharge matches withdrawals in arid zones",
+      "Groundwater recharge matching withdrawals in arid zones",
       "Desalination now supplies most Nile valley irrigation",
       "Local rainfall alone determines national water supply"
      ],
      "answerIndex": 0,
      "explanation": "The Nile carries Ethiopian and equatorial rainfall through desert to Egypt, decoupling supply from local rain.",
-     "claimRef": "Stores: where the water actually is",
+     "claimRef": "hydrologic-cycle-spatial-system:common-errors",
      "sourceRefs": [
-      "fao-aquastat"
+      "davie-quinn-2019"
      ]
     },
     {
@@ -342,9 +347,10 @@
      ],
      "answerIndex": 0,
      "explanation": "Fossil aquifers refill negligibly on human timescales, so abstraction mines storage rather than harvesting income.",
-     "claimRef": "Residence time: how long water stays",
+     "claimRef": "hydrologic-cycle-spatial-system:residence-time-how-long-water-stays",
      "sourceRefs": [
-      "usgs-water"
+      "usgs-water",
+      "davie-quinn-2019"
      ]
     },
     {
@@ -357,9 +363,9 @@
      ],
      "answerIndex": 3,
      "explanation": "Ice loss is negative ΔS, temporarily supplying meltwater beyond current precipitation.",
-     "claimRef": "The water balance as an accounting tool",
+     "claimRef": "hydrologic-cycle-spatial-system:the-water-balance-as-an-accounting-tool",
      "sourceRefs": [
-      "usgs-water"
+      "davie-quinn-2019"
      ]
     },
     {
@@ -372,25 +378,27 @@
      ],
      "answerIndex": 2,
      "explanation": "Ground ice and permafrost alone are about 0.022% of all water in the USGS table; lakes (about 0.013%) and rivers (about 0.0002%) are smaller still, while oceans, ice and groundwater dominate storage.",
-     "claimRef": "Fluxes: the moves between stores",
+     "claimRef": "hydrologic-cycle-spatial-system:stores-where-the-water-actually-is",
      "mapRef": "u1-stores-chart",
      "sourceRefs": [
-      "usgs-water"
+      "usgs-water",
+      "davie-quinn-2019"
      ]
     },
     {
      "question": "GRACE evidence of storage decline in northwestern India most directly indicates:",
      "options": [
-      "Rivers have reversed direction toward the mountains",
+      "River flow has increased enough to refill aquifers",
       "Ocean water is intruding into every inland aquifer",
-      "Withdrawals and losses exceed recharge and inflow there",
-      "Rainfall has stopped across the entire subcontinent for years"
+      "Withdrawals and losses exceed recharge and inflow",
+      "Rainfall has fallen to zero across the subcontinent"
      ],
      "answerIndex": 2,
      "explanation": "Sustained terrestrial storage decline means outputs, dominated by pumping, exceed inputs over the period.",
-     "claimRef": "Human hands on the cycle",
+     "claimRef": "hydrologic-cycle-spatial-system:human-hands-on-the-cycle",
      "sourceRefs": [
-      "rodell-2018"
+      "rodell-2018",
+      "usgs-water"
      ]
     },
     {
@@ -399,12 +407,13 @@
       "Cold air always carries more moisture than warm air can",
       "Lower energy demand leaves more water after evaporation",
       "Rivers flow faster where slopes are gentle and wide",
-      "Mountains create water through rock weathering alone"
+      "Rock weathering adds water to the basin balance"
      ],
      "answerIndex": 1,
      "explanation": "Lower potential evapotranspiration in cool highlands leaves a larger share of precipitation as runoff or recharge.",
-     "claimRef": "Human hands on the cycle",
+     "claimRef": "hydrologic-cycle-spatial-system:fluxes-the-moves-between-stores",
      "sourceRefs": [
+      "usgs-water",
       "davie-quinn-2019"
      ]
     }
@@ -442,7 +451,7 @@
    ],
    "code": {
     "language": "python",
-    "snippet": "def runoff_volume(precip_mm, et_mm, storage_change_mm, area_km2):\n    runoff_mm = precip_mm - et_mm - storage_change_mm\n    volume_m3 = (runoff_mm / 1000) * area_km2 * 1e6\n    return runoff_mm, volume_m3\n\nprint(runoff_volume(900, 650, 0, 500))  # (250, 125000000.0)",
+    "snippet": "def runoff_volume(precip_mm, et_mm, storage_change_mm, area_km2): runoff_mm = precip_mm - et_mm - storage_change_mm volume_m3 = (runoff_mm / 1000) * area_km2 * 1e6 return runoff_mm, volume_m3 print(runoff_volume(900, 650, 0, 500)) # (250, 125000000.0)",
     "sourceRefs": [
      "synthesis"
     ]
@@ -451,7 +460,7 @@
     {
      "id": "davie-quinn-2019",
      "citation": "Davie, T. and Quinn, N. W. T. (2019) Fundamentals of Hydrology, 3rd ed. Routledge.",
-     "locator": "Chapters on the hydrological cycle, catchment hydrology, groundwater, and water resources management",
+     "locator": "Ch. 1 (Hydrology as a Science), Ch. 2 (Precipitation), Ch. 3 (Evaporation) and Ch. 7 (Runoff), Fundamentals of Hydrology, 3rd edition",
      "vintage": "2019 edition"
     },
     {
@@ -492,14 +501,15 @@
     },
     {
      "id": "natural-earth",
-     "citation": "Natural Earth, 1:110m Cultural and Physical Vectors (countries, rivers, lakes).",
-     "locator": "Admin-0 countries, rivers and lake centerlines, lakes polygons",
-     "vintage": "Version 5.1.1"
+     "citation": "Natural Earth 110m Admin 0 Countries (public domain).",
+     "locator": "Admin 0 Countries basemap.",
+     "vintage": "Public domain terms; basemap edition not recorded in the source content, so no version number is cited."
     },
     {
      "id": "synthesis",
      "citation": "Original illustrative examples constructed for this unit (teaching data, not measured values).",
-     "locator": "Constructed material in this unit: exercises, the original code snippet and its illustrative input values, original illustrative wording; figures are illustrative teaching data, not measured values."
+     "locator": "Constructed material in this unit: exercises, the original code snippet and its illustrative input values, original illustrative wording; figures are illustrative teaching data, not measured values.",
+     "vintage": "Constructed for this unit; no external dataset vintage"
     }
    ],
    "lecture": {
@@ -656,8 +666,8 @@
      "heading": "Measuring streamflow and its limits",
      "body": "Discharge is rarely measured directly; gauges record water level (stage) and convert it through a rating curve built from periodic velocity measurements. Rating curves shift when floods scour or deposit the bed, vegetation grows, or ice forms, so published flows carry uncertainty that grows at the extremes people care most about. Gauge networks are also geographically uneven: dense and long-running in parts of Europe, North America, Japan, and Australia; sparse, interrupted, or withheld in parts of Africa and Central Asia. Satellite altimetry and the Landsat-derived global surface-water record now supplement gauges by tracking lake and river extent, and GRACE tracks basin storage change, but neither replaces a gauge for flood warning. Any comparison of basins must therefore ask: how long is the record, where is the gauge, what upstream abstractions and dams were operating, and is the 'natural' flow reconstructed or observed? A hydrograph without that metadata is a picture, not evidence.",
      "sourceRefs": [
-      "rodell-2018",
-      "davie-quinn-2019"
+      "davie-quinn-2019",
+      "pekel-2016"
      ]
     },
     {
@@ -739,14 +749,14 @@
      "id": "u2-basin-locator",
      "title": "Basins that teach contrasting hydrographs",
      "kind": "locator",
-     "dataSource": "Natural Earth 1:110m countries and rivers (version 5.1.1); basin characterisation from Davie and Quinn (2019)",
+     "dataSource": "Natural Earth 110m countries and rivers; basin characterisation from Davie and Quinn (2019)",
      "license": "Public domain (Natural Earth); case selection and labels are original to this unit",
      "attribution": "Basemap and hydrography: Natural Earth (public domain).",
      "projection": "Natural Earth projection; categorical highlights only, no area comparison claimed",
      "normalization": "Categorical highlight of named basin countries; no flow rates encoded by colour. Country highlights are locators only; they do not encode the phenomenon's extent, rate or magnitude.",
      "classBreaks": "No class breaks; each highlighted basin labelled by name",
      "claim": "Basin size, storage, and climate rhythm give each river a distinct hydrograph signature.",
-     "boundaryPolicy": "Boundary policy A: United Nations cartographic presentation governs as the reference. The basemap geometry is Natural Earth 1:110m Admin-0 (a de facto depiction) presented following that presentation; where a contested-status polygon is in frame (including Western Sahara, Kosovo, Taiwan, Palestine, Cyprus and Somaliland where in frame) it carries a dashed outline and hatching, and a dashed control line for the Kashmir Line of Control and dashed schematic claim lines for Crimea, Donetsk, Luhansk, Kherson and Zaporizhzhia are drawn where in frame, not as surveyed boundaries. Antarctic territorial claim sectors are not drawn. Small states too small to read as polygons are shown by labelled point markers. Display names follow UN usage, with join keys kept separate. Competing positions are attributed in prose; boundaries and names shown imply no endorsement, acceptance, or opinion on legal status.",
+     "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill does not extend across it) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea and the four claimed oblasts take Ukraine's fill and highlight, never Russia's. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
      "sourceRefs": [
       "natural-earth",
       "davie-quinn-2019"
@@ -759,7 +769,8 @@
       "Australia",
       "Kazakhstan"
      ],
-     "altText": "Basins that teach contrasting hydrographs. Basin size, storage, and climate rhythm give each river a distinct hydrograph signature. Highlighted: Brazil, Dem. Rep. Congo, Bangladesh, South Sudan, Australia, Kazakhstan."
+     "altText": "Basins that teach contrasting hydrographs. Basin size, storage, and climate rhythm give each river a distinct hydrograph signature. Highlighted: Brazil, Dem. Rep. Congo, Bangladesh, South Sudan, Australia, Kazakhstan.",
+     "accessibility": "Highlighted countries are named in the alt text and caption and must not be identified by colour alone; small states use a point marker or inset where stated."
     },
     {
      "id": "u2-hydrograph-chart",
@@ -772,7 +783,7 @@
      "normalization": "Discharge in cubic metres per second at hourly steps; illustrative absolute values, not normalized",
      "classBreaks": "No class breaks; two labelled series (flashy urban catchment; storage-rich lowland basin)",
      "claim": "Impermeable, compact basins peak higher and sooner; storage-rich basins peak lower and later.",
-     "boundaryPolicy": "Not applicable: this is a pure diagram or chart with no map panel, so no geographic boundaries are drawn and boundary policy A has no geometry to govern.",
+     "boundaryPolicy": "Not applicable: this is a diagram or chart with no map panel, so no geographic boundaries are drawn.",
      "sourceRefs": [
       "synthesis"
      ],
@@ -802,7 +813,8 @@
        "sourceRef": "synthesis"
       }
      ],
-     "altText": "Two illustrative storm hydrographs. Impermeable, compact basins peak higher and sooner; storage-rich basins peak lower and later. Chart values: Flashy basin peak (hour 3): 85 m3/s, illustrative; Flashy basin flow (hour 12): 12 m3/s, illustrative; Storage-rich basin peak (hour 10): 38 m3/s, illustrative; Storage-rich basin flow (hour 24): 20 m3/s, illustrative."
+     "altText": "Two illustrative storm hydrographs. Impermeable, compact basins peak higher and sooner; storage-rich basins peak lower and later. Chart values: Flashy basin peak (hour 3): 85 m3/s, illustrative; Flashy basin flow (hour 12): 12 m3/s, illustrative; Storage-rich basin peak (hour 10): 38 m3/s, illustrative; Storage-rich basin flow (hour 24): 20 m3/s, illustrative.",
+     "accessibility": "All chart values are labelled directly in the alt text; no information is carried by colour alone. Where units differ, values are shown in separate labelled panels and bar lengths are not comparable."
     }
    ],
    "cards": [
@@ -888,9 +900,10 @@
      ],
      "answerIndex": 0,
      "explanation": "Impermeable surfaces and short flow paths shorten lag time and sharpen the peak; storage does the opposite.",
-     "claimRef": "What makes a flood peak",
+     "claimRef": "drainage-basins-streamflow:what-makes-a-flood-peak",
      "mapRef": "u2-hydrograph-chart",
      "sourceRefs": [
+      "ipcc-ar6-wg2",
       "davie-quinn-2019"
      ]
     },
@@ -904,8 +917,9 @@
      ],
      "answerIndex": 0,
      "explanation": "Between storms, groundwater and storage release maintain discharge; that sustained component is baseflow.",
-     "claimRef": "Baseflow",
+     "claimRef": "drainage-basins-streamflow:reading-a-hydrograph",
      "sourceRefs": [
+      "ipcc-ar6-wg2",
       "davie-quinn-2019"
      ]
     },
@@ -919,8 +933,9 @@
      ],
      "answerIndex": 3,
      "explanation": "Antecedent moisture controls infiltration; saturated ground converts more rain to runoff.",
-     "claimRef": "Antecedent moisture",
+     "claimRef": "drainage-basins-streamflow:what-makes-a-flood-peak",
      "sourceRefs": [
+      "ipcc-ar6-wg2",
       "davie-quinn-2019"
      ]
     },
@@ -934,9 +949,10 @@
      ],
      "answerIndex": 3,
      "explanation": "Rating curves are calibrated over observed ranges and shift with scour, so extreme-flow estimates carry large uncertainty.",
-     "claimRef": "Measuring streamflow and its limits",
+     "claimRef": "drainage-basins-streamflow:measuring-streamflow-and-its-limits",
      "sourceRefs": [
-      "davie-quinn-2019"
+      "davie-quinn-2019",
+      "pekel-2016"
      ]
     },
     {
@@ -949,8 +965,9 @@
      ],
      "answerIndex": 2,
      "explanation": "Wetland storage, as in the Sudd, spreads inflow over weeks and attenuates the peak.",
-     "claimRef": "What makes a flood peak",
+     "claimRef": "drainage-basins-streamflow:what-makes-a-flood-peak",
      "sourceRefs": [
+      "ipcc-ar6-wg2",
       "davie-quinn-2019"
      ]
     },
@@ -964,7 +981,7 @@
      ],
      "answerIndex": 1,
      "explanation": "Land-cover effects on peaks are clearest in small basins and dilute within large-basin routing and storage.",
-     "claimRef": "The basin as the natural unit",
+     "claimRef": "drainage-basins-streamflow:the-basin-as-the-natural-unit",
      "sourceRefs": [
       "davie-quinn-2019"
      ]
@@ -979,8 +996,9 @@
      ],
      "answerIndex": 0,
      "explanation": "Ephemeral channels flow only after rain, so most days record zero discharge.",
-     "claimRef": "Ephemeral stream",
+     "claimRef": "drainage-basins-streamflow:reading-a-hydrograph",
      "sourceRefs": [
+      "ipcc-ar6-wg2",
       "davie-quinn-2019"
      ]
     },
@@ -994,8 +1012,9 @@
      ],
      "answerIndex": 2,
      "explanation": "Pumping captures groundwater discharge, lowering baseflow and sometimes inducing stream leakage.",
-     "claimRef": "Baseflow",
+     "claimRef": "drainage-basins-streamflow:baseflow-drought-flow-and-the-low-end",
      "sourceRefs": [
+      "ipcc-ar6-wg2",
       "davie-quinn-2019"
      ]
     }
@@ -1033,7 +1052,7 @@
    ],
    "code": {
     "language": "python",
-    "snippet": "def peak_and_recession(flows):\n    peak = max(flows)\n    hour = flows.index(peak)\n    later = peak * 0.5 ** 3  # 9 h later, halving every 3 h\n    return peak, hour, round(later, 1)\n\nprint(peak_and_recession([5, 8, 30, 85, 40, 18, 12]))  # (85, 3, 10.6)",
+    "snippet": "def peak_and_recession(flows): peak = max(flows) hour = flows.index(peak) later = peak * 0.5 ** 3 # 9 h later, halving every 3 h return peak, hour, round(later, 1) print(peak_and_recession([5, 8, 30, 85, 40, 18, 12])) # (85, 3, 10.6)",
     "sourceRefs": [
      "synthesis"
     ]
@@ -1042,7 +1061,7 @@
     {
      "id": "davie-quinn-2019",
      "citation": "Davie, T. and Quinn, N. W. T. (2019) Fundamentals of Hydrology, 3rd ed. Routledge.",
-     "locator": "Chapters on the hydrological cycle, catchment hydrology, groundwater, and water resources management",
+     "locator": "Ch. 7 (Runoff), Ch. 8 (Measuring Channel Flow) and Ch. 9 (Streamflow Analysis and Modelling), Fundamentals of Hydrology, 3rd edition",
      "vintage": "2019 edition"
     },
     {
@@ -1065,14 +1084,15 @@
     },
     {
      "id": "natural-earth",
-     "citation": "Natural Earth, 1:110m Cultural and Physical Vectors (countries, rivers, lakes).",
-     "locator": "Admin-0 countries, rivers and lake centerlines, lakes polygons",
-     "vintage": "Version 5.1.1"
+     "citation": "Natural Earth 110m Admin 0 Countries (public domain).",
+     "locator": "Admin 0 Countries basemap.",
+     "vintage": "Public domain terms; basemap edition not recorded in the source content, so no version number is cited."
     },
     {
      "id": "synthesis",
      "citation": "Original illustrative examples constructed for this unit (teaching data, not measured values).",
-     "locator": "Constructed material in this unit: exercises, chart/diagram values, the original code snippet and its illustrative input values; figures are illustrative teaching data, not measured values."
+     "locator": "Constructed material in this unit: exercises, chart/diagram values, the original code snippet and its illustrative input values; figures are illustrative teaching data, not measured values.",
+     "vintage": "Constructed for this unit; no external dataset vintage"
     }
    ],
    "lecture": {
@@ -1314,14 +1334,14 @@
      "id": "u3-aquifer-locator",
      "title": "Three aquifer systems, three recharge regimes",
      "kind": "locator",
-     "dataSource": "Natural Earth 1:110m countries (version 5.1.1); aquifer characterisation from Famiglietti (2014) and Rodell et al. (2018)",
+     "dataSource": "Natural Earth 110m countries; aquifer characterisation from Famiglietti (2014) and Rodell et al. (2018)",
      "license": "Public domain (Natural Earth); case selection and labels are original to this unit",
      "attribution": "Basemap and hydrography: Natural Earth (public domain).",
      "projection": "Natural Earth projection; categorical highlights only, no area comparison claimed",
      "normalization": "Categorical highlight by country group; no depletion rates encoded by colour. Country highlights are locators only; they do not encode the phenomenon's extent, rate or magnitude.",
-     "classBreaks": "No class breaks; three labelled systems (Ogallala, North China Plain, Nubian Sandstone)",
-     "claim": "Recharge regime — renewable, overdrawn, or fossil — decides whether pumping is harvest or mining.",
-     "boundaryPolicy": "Boundary policy A: United Nations cartographic presentation governs as the reference. The basemap geometry is Natural Earth 1:110m Admin-0 (a de facto depiction) presented following that presentation; where a contested-status polygon is in frame (including Western Sahara, Kosovo, Taiwan, Palestine, Cyprus and Somaliland where in frame) it carries a dashed outline and hatching, and a dashed control line for the Kashmir Line of Control and dashed schematic claim lines for Crimea, Donetsk, Luhansk, Kherson and Zaporizhzhia are drawn where in frame, not as surveyed boundaries. Antarctic territorial claim sectors are not drawn. Small states too small to read as polygons are shown by labelled point markers. Display names follow UN usage, with join keys kept separate. Competing positions are attributed in prose; boundaries and names shown imply no endorsement, acceptance, or opinion on legal status.",
+     "classBreaks": "No class breaks. Locator assignment: Ogallala — United States of America; North China Plain — China; Nubian Sandstone — Egypt, Libya, Sudan, Chad. Aquifer extents are not drawn; highlights locate the system by host country.",
+     "claim": "Recharge regime — renewable, overdrawn, or fossil — decides whether pumping is harvest or mining. Highlights are locators only; extents are not drawn.",
+     "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill does not extend across it) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea and the four claimed oblasts take Ukraine's fill and highlight, never Russia's. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
      "sourceRefs": [
       "natural-earth",
       "famiglietti-2014"
@@ -1334,7 +1354,8 @@
       "Sudan",
       "Chad"
      ],
-     "altText": "Three aquifer systems, three recharge regimes. Recharge regime — renewable, overdrawn, or fossil — decides whether pumping is harvest or mining. Highlighted: United States of America, China, Egypt, Libya, Sudan, Chad."
+     "altText": "Three aquifer systems, three recharge regimes. Recharge regime — renewable, overdrawn, or fossil — decides whether pumping is harvest or mining. Highlighted: United States of America, China, Egypt, Libya, Sudan, Chad.",
+     "accessibility": "Highlighted countries are named in the alt text and caption and must not be identified by colour alone; small states use a point marker or inset where stated."
     },
     {
      "id": "u3-storage-trends",
@@ -1347,7 +1368,7 @@
      "normalization": "Storage trend in equivalent water height per year (cm/yr), absolute rate per unit area; not per capita",
      "classBreaks": "Reference breaks at -2, -1, -0.5, 0, 0.5, 1, 2 cm/yr for the GRACE grid trend, read as intervals [-2,-1), [-1,-0.5), [-0.5,0), [0,0.5), [0.5,1), [1,2) cm/yr with values below -2 and at or above 2 in the end classes; diverging palette, colourblind-safe. These breaks describe the grid layer, which is not drawn as country shading here",
      "claim": "Highlighted countries locate major irrigated and arid aquifer regions where GRACE saw storage fall, and regions that gained, 2002-2016; no trend grid or country shading is drawn.",
-     "boundaryPolicy": "Boundary policy A: United Nations cartographic presentation governs as the reference. The basemap geometry is Natural Earth 1:110m Admin-0 (a de facto depiction) presented following that presentation; where a contested-status polygon is in frame (including Western Sahara, Kosovo, Taiwan, Palestine, Cyprus and Somaliland where in frame) it carries a dashed outline and hatching, and a dashed control line for the Kashmir Line of Control and dashed schematic claim lines for Crimea, Donetsk, Luhansk, Kherson and Zaporizhzhia are drawn where in frame, not as surveyed boundaries. Antarctic territorial claim sectors are not drawn. Small states too small to read as polygons are shown by labelled point markers. Display names follow UN usage, with join keys kept separate. Competing positions are attributed in prose; boundaries and names shown imply no endorsement, acceptance, or opinion on legal status.",
+     "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill does not extend across it) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea and the four claimed oblasts take Ukraine's fill and highlight, never Russia's. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
      "sourceRefs": [
       "rodell-2018",
       "natural-earth"
@@ -1360,8 +1381,9 @@
       "Brazil",
       "Australia"
      ],
-     "chartNote": "No country shading is drawn in this locator. The named dataset (GRACE terrestrial water storage trends 2002-2016, Rodell et al. 2018; NASA data openly shared with citation) is a gridded/mascon trend in cm/yr, and the depletion and gain regions are aquifer and basin regions, not countries; averaging the grid to highlighted countries would invent a country statistic the specification does not claim. Highlighted countries are locators for the named aquifer regions only.",
-     "altText": "GRACE storage-trend regions, 2002-2016: locator. Highlighted countries locate major irrigated and arid aquifer regions where GRACE saw storage fall, and regions that gained, 2002-2016; no trend grid or country shading is drawn."
+     "chartNote": "No country shading is drawn in this locator. The named dataset (GRACE terrestrial water storage trends 2002-2016, Rodell et al. 2018; NASA data openly shared with citation) is a gridded/mascon trend in cm/yr, and the depletion and gain regions are aquifer and basin regions, not countries; averaging the grid to highlighted countries would invent a country statistic. Highlighted countries are locators for the named aquifer regions only.",
+     "altText": "GRACE storage-trend regions, 2002-2016: locator. Highlighted countries locate major irrigated and arid aquifer regions where GRACE saw storage fall, and regions that gained, 2002-2016; no trend grid or country shading is drawn. Highlighted: India, China, Saudi Arabia, United States of America, Brazil, Australia.",
+     "accessibility": "Highlighted countries are named in the alt text and caption and must not be identified by colour alone; small states use a point marker or inset where stated."
     }
    ],
    "cards": [
@@ -1440,32 +1462,33 @@
     {
      "question": "Pumping in the southern Ogallala is best described as mining because:",
      "options": [
-      "Wells there pump seawater rather than fresh water",
       "Rainfall never reaches the ground in that region",
       "The aquifer contains no water below fifty metres",
-      "Recharge there is a small fraction of withdrawals"
+      "Recharge there is a small fraction of withdrawals",
+      "Wells there pump seawater rather than fresh water"
      ],
-     "answerIndex": 3,
+     "answerIndex": 2,
      "explanation": "Southern High Plains recharge is far below irrigation withdrawals, so storage itself is being spent.",
-     "claimRef": "How aquifers work",
-     "mapRef": "u3-aquifer-locator",
+     "claimRef": "groundwater-aquifers-depletion:the-ogallala-irrigation-mining-a-slow-store",
      "sourceRefs": [
-      "gleeson-2012"
+      "gleeson-2012",
+      "davie-quinn-2019"
      ]
     },
     {
      "question": "Land subsidence from groundwater pumping is especially serious because:",
      "options": [
-      "It makes groundwater flow from recharge areas toward discharge zones",
-      "Compacted clay storage does not recover when water returns",
+      "It diverts groundwater from recharge areas to discharge zones",
       "It converts fresh water directly into seawater",
-      "It raises flood peaks in every nearby river"
+      "It raises flood peaks in nearby rivers",
+      "Compacted clay storage does not recover when water returns"
      ],
-     "answerIndex": 1,
+     "answerIndex": 3,
      "explanation": "Clay compaction permanently reduces pore space, so part of the storage capacity is lost for good.",
-     "claimRef": "Land subsidence",
+     "claimRef": "groundwater-aquifers-depletion:the-north-china-plain-depletion-beneath-a-megaregion",
      "sourceRefs": [
-      "gleeson-2012"
+      "rodell-2018",
+      "famiglietti-2014"
      ]
     },
     {
@@ -1478,87 +1501,90 @@
      ],
      "answerIndex": 1,
      "explanation": "Fossil recharge occurred under late Pleistocene and early Holocene humid conditions; modern recharge is negligible.",
-     "claimRef": "The Nubian Sandstone: fossil water as a development wager",
+     "claimRef": "groundwater-aquifers-depletion:the-nubian-sandstone-fossil-water-as-a-development-wager",
      "sourceRefs": [
+      "gleeson-2012",
       "davie-quinn-2019"
      ]
     },
     {
      "question": "GRACE satellites detect aquifer depletion by measuring:",
      "options": [
-      "Water levels inside individual farm wells",
-      "The colour of irrigated crops from orbit",
       "Electricity used by pumping stations each year in the region",
-      "Changes in Earth's gravity from shifting water mass"
+      "Changes in Earth's gravity from shifting water mass",
+      "Water levels inside individual farm wells",
+      "The colour of irrigated crops from orbit"
      ],
-     "answerIndex": 3,
+     "answerIndex": 1,
      "explanation": "GRACE gravimetry senses total water-mass change, revealing regional storage trends including groundwater.",
-     "claimRef": "How aquifers work",
-     "mapRef": "u3-storage-trends",
+     "claimRef": "groundwater-aquifers-depletion:measuring-depletion-and-governing-the-invisible",
      "sourceRefs": [
       "rodell-2018",
-      "famiglietti-2014"
+      "gleeson-2012"
      ]
     },
     {
      "question": "A coastal city pumping hard near the shore risks saline intrusion because:",
      "options": [
+      "Rainfall becomes saline during dry seasons",
+      "Wells attract tides into the aquifer each day",
       "Lowered freshwater pressure lets seawater move inland",
-      "Salt water evaporates faster than fresh water does inland",
-      "Rainfall becomes saline during dry seasons there",
-      "Wells attract tides into the aquifer each day"
+      "Salt water evaporates faster than fresh water"
      ],
-     "answerIndex": 0,
+     "answerIndex": 2,
      "explanation": "Drawdown reverses the seaward freshwater gradient, drawing the saltwater wedge inland.",
-     "claimRef": "Saline intrusion",
+     "claimRef": "groundwater-aquifers-depletion:the-nubian-sandstone-fossil-water-as-a-development-wager",
      "sourceRefs": [
-      "gleeson-2012"
+      "gleeson-2012",
+      "davie-quinn-2019"
      ]
     },
     {
      "question": "Capping pumping at average recharge can still damage ecosystems because:",
      "options": [
+      "Natural discharge to springs and streams is also captured",
       "Recharge water is always too polluted to use",
       "Aquifers refill instantly after any pumping season",
-      "Ecosystems never depend on groundwater discharge to streams",
-      "Natural discharge to springs and streams is also captured"
+      "Ecosystems never depend on groundwater discharge to streams"
      ],
-     "answerIndex": 3,
+     "answerIndex": 0,
      "explanation": "Recharge formerly discharged to springs, wetlands, and baseflow; capturing it all removes that support.",
-     "claimRef": "Recharge",
+     "claimRef": "groundwater-aquifers-depletion:how-aquifers-work",
      "sourceRefs": [
-      "gleeson-2012"
+      "gleeson-2012",
+      "davie-quinn-2019"
      ]
     },
     {
      "question": "Unmetered, subsidised pumping electricity undermines aquifer governance mainly by:",
      "options": [
+      "Removing the cost signal that would limit withdrawals",
       "Preventing satellites from measuring storage change",
       "Raising recharge above natural rainfall amounts",
-      "Making wells physically impossible to drill deeper",
-      "Removing the cost signal that would limit withdrawals"
+      "Making wells physically impossible to drill deeper"
      ],
-     "answerIndex": 3,
+     "answerIndex": 0,
      "explanation": "When pumping energy is nearly free at the margin, farmers rationally pump more, defeating caps and efficiency gains.",
-     "claimRef": "How aquifers work",
+     "claimRef": "groundwater-aquifers-depletion:measuring-depletion-and-governing-the-invisible",
      "sourceRefs": [
-      "gleeson-2012",
-      "un-wwdr-2024"
+      "rodell-2018",
+      "gleeson-2012"
      ]
     },
     {
      "question": "A confined artesian aquifer differs from an unconfined one in that:",
      "options": [
-      "Rain recharges it uniformly across its whole extent",
-      "Well water rises above the aquifer top under pressure",
       "Its water table is always at the land surface",
-      "It contains no water until a well is drilled"
+      "Contains no water until a well is drilled",
+      "Rain recharges it uniformly across its whole extent",
+      "Well water rises above the aquifer top under pressure"
      ],
-     "answerIndex": 1,
+     "answerIndex": 3,
      "explanation": "Confining layers pressurise the water, so well levels stand above the top of the aquifer.",
-     "claimRef": "Confined aquifer",
+     "claimRef": "groundwater-aquifers-depletion:how-aquifers-work",
      "sourceRefs": [
-      "gleeson-2012"
+      "gleeson-2012",
+      "davie-quinn-2019"
      ]
     }
    ],
@@ -1595,7 +1621,7 @@
    ],
    "code": {
     "language": "python",
-    "snippet": "def storage_change(recharge, discharge, pumping):\n    return recharge - discharge - pumping\n\ndef storage_loss(area_km2, decline_m, specific_yield):\n    return area_km2 * 1e6 * decline_m * specific_yield / 1e6  # million m3\n\nprint(storage_change(40, 15, 55))        # -30 million m3/yr\nprint(storage_loss(200, 0.8, 0.12))      # 19.2 million m3/yr",
+    "snippet": "def storage_change(recharge, discharge, pumping): return recharge - discharge - pumping def storage_loss(area_km2, decline_m, specific_yield): return area_km2 * 1e6 * decline_m * specific_yield / 1e6 # million m3 print(storage_change(40, 15, 55)) # -30 million m3/yr\nprint(storage_loss(200, 0.8, 0.12)) # 19.2 million m3/yr",
     "sourceRefs": [
      "synthesis"
     ]
@@ -1604,7 +1630,7 @@
     {
      "id": "davie-quinn-2019",
      "citation": "Davie, T. and Quinn, N. W. T. (2019) Fundamentals of Hydrology, 3rd ed. Routledge.",
-     "locator": "Chapters on the hydrological cycle, catchment hydrology, groundwater, and water resources management",
+     "locator": "Ch. 5 (Groundwater) and Ch. 6 (Soil Water), Fundamentals of Hydrology, 3rd edition",
      "vintage": "2019 edition"
     },
     {
@@ -1628,7 +1654,7 @@
     {
      "id": "un-wwdr-2024",
      "citation": "UNESCO, on behalf of UN-Water (2024) United Nations World Water Development Report 2024: Water for Prosperity and Peace.",
-     "locator": "Chapters on water scarcity, transboundary cooperation, and water and peace",
+     "locator": "Ch. 7.4-7.5 (transboundary aquifers) and Ch. 8 (Regional perspectives), UN World Water Development Report 2024",
      "vintage": "2024 report"
     },
     {
@@ -1639,14 +1665,15 @@
     },
     {
      "id": "natural-earth",
-     "citation": "Natural Earth, 1:110m Cultural and Physical Vectors (countries, rivers, lakes).",
-     "locator": "Admin-0 countries, rivers and lake centerlines, lakes polygons",
-     "vintage": "Version 5.1.1"
+     "citation": "Natural Earth 110m Admin 0 Countries (public domain).",
+     "locator": "Admin 0 Countries basemap.",
+     "vintage": "Public domain terms; basemap edition not recorded in the source content, so no version number is cited."
     },
     {
      "id": "synthesis",
      "citation": "Original illustrative examples constructed for this unit (teaching data, not measured values).",
-     "locator": "Constructed material in this unit: the original code snippet and its illustrative input values; figures are illustrative teaching data, not measured values."
+     "locator": "Constructed material in this unit: the original code snippet and its illustrative input values; figures are illustrative teaching data, not measured values.",
+     "vintage": "Constructed for this unit; no external dataset vintage"
     }
    ],
    "lecture": {
@@ -1768,11 +1795,11 @@
    "accelerated": true,
    "hoursNormal": 4,
    "hoursAccelerated": 2.6,
-   "entry": "About 40 percent of the world's population lives in river basins shared by two or more countries, where upstream dams, diversions, and pollution become downstream facts of life. A transboundary river is therefore both a hydrological system and a political one: the water obeys divides and seasons, while rights, treaties, and power obey borders and history. This unit compares four shared rivers — the Nile, Mekong, Danube, and Colorado — to show how geography shapes bargaining: who contributes the flow, who depends on it, who can store it, and what institutions, if any, keep allocation disputes from hardening into crisis. Along the way you will meet the legal principles states invoke, the difference between consultation and control in river commissions, and why shared measurement usually precedes any durable allocation. Map boundaries follow boundary policy A: United Nations cartographic presentation governs over the Natural Earth 1:110m de facto basemap, with contested-status polygons dashed and hatched in frame. This is not a statement on legal status, with each state's position attributed in prose.",
+   "entry": "About 40 percent of the world's population lives in river basins shared by two or more countries, where upstream dams, diversions, and pollution become downstream facts of life. A transboundary river is therefore both a hydrological system and a political one: the water obeys divides and seasons, while rights, treaties, and power obey borders and history. This unit compares four shared rivers — the Nile, Mekong, Danube, and Colorado — to show how geography shapes bargaining: who contributes the flow, who depends on it, who can store it, and what institutions, if any, keep allocation disputes from hardening into crisis. Along the way you will meet the legal principles states invoke, the difference between consultation and control in river commissions, and why shared measurement usually precedes any durable allocation. Map boundaries follow boundary policy A: United Nations cartographic presentation governs over the Natural Earth 110m de facto basemap, with contested-status polygons dashed and hatched in frame. This is not a statement on legal status, with each state's position attributed in prose.",
    "study": [
     {
      "heading": "Why shared rivers are hard",
-     "body": "Three asymmetries drive transboundary tension. First, contribution versus dependence: Ethiopia contributes the majority of Nile flow through the Blue Nile and Atbara, while Egypt, contributing almost no runoff, depends on the Nile for nearly all its renewable water. Second, timing control: whoever builds storage upstream gains power over when water arrives, which can matter as much as how much — flood-season releases, dry-season withholding, and hydropower peaking all reshape downstream farming and fisheries. Third, data and trust: gauges, dam operating rules, and abstraction records are often withheld or disputed, so parties argue from different numbers. International water law offers principles rather than a formula — equitable and reasonable utilisation, the obligation not to cause significant harm, prior notification of planned measures — codified in the 1997 UN Watercourses Convention, which entered into force in 2014 but binds only its parties. Where those principles meet unequal power and existential dependence, outcomes range from durable commissions to frozen disputes, as the four cases show. Boundaries on these maps follow boundary policy A (United Nations cartographic presentation governing over the Natural Earth 1:110m de facto basemap, contested-status polygons dashed and hatched in frame), with positions attributed in prose rather than settled by the map.",
+     "body": "Three asymmetries drive transboundary tension. First, contribution versus dependence: Ethiopia contributes the majority of Nile flow through the Blue Nile and Atbara, while Egypt, contributing almost no runoff, depends on the Nile for nearly all its renewable water. Second, timing control: whoever builds storage upstream gains power over when water arrives, which can matter as much as how much — flood-season releases, dry-season withholding, and hydropower peaking all reshape downstream farming and fisheries. Third, data and trust: gauges, dam operating rules, and abstraction records are often withheld or disputed, so parties argue from different numbers. International water law offers principles rather than a formula — equitable and reasonable utilisation, the obligation not to cause significant harm, prior notification of planned measures — codified in the 1997 UN Watercourses Convention, which entered into force in 2014 but binds only its parties. Where those principles meet unequal power and existential dependence, outcomes range from durable commissions to frozen disputes, as the four cases show. Boundaries on these maps follow boundary policy A (United Nations cartographic presentation governing over the Natural Earth 110m de facto basemap, contested-status polygons dashed and hatched in frame), with positions attributed in prose rather than settled by the map.",
      "sourceRefs": [
       "fao-aquastat",
       "un-wwdr-2024"
@@ -1780,7 +1807,7 @@
     },
     {
      "heading": "The Nile: contribution, dependence, and the GERD",
-     "body": "The Nile system joins the White Nile from the equatorial lakes with the Blue Nile and Atbara from the Ethiopian highlands; the Ethiopian tributaries supply roughly 85 percent of the flow reaching Egypt, most of it in the summer flood. The 1929 exchange of notes was between Egypt and Britain, which signed for Sudan and other territories then under British control, recognising Egypt's acquired rights and a veto over upstream works that would reduce flow. The 1959 Agreement for the Full Utilisation of the Nile Waters, between Egypt and an independent Sudan, divided an estimated 84 billion cubic metres a year as 55.5 to Egypt and 18.5 to Sudan, with about 10 lost to evaporation and seepage; Ethiopia and the other upstream states were not parties to either instrument. Upstream states have long argued for equitable utilisation and against a downstream veto, while Egypt and Sudan have argued that existing uses and agreements must be protected and that upstream development must not cause significant harm. The Cooperative Framework Agreement entered into force on 13 October 2024 for its parties — Burundi, Ethiopia, Rwanda, Tanzania, Uganda and South Sudan — paving the way for a Nile River Basin Commission; Egypt and Sudan are not parties. Ethiopia's Grand Ethiopian Renaissance Dam on the Blue Nile, filled in stages from 2020 and inaugurated on 9 September 2025, embodies the dispute: Ethiopia presents it as sovereign development and regional electricity supply; Egypt presents uncoordinated filling and operation as a threat to its water security; Sudan's position has weighed flood control and power benefits against dam-safety and flow-regulation concerns. Hydrology sets the stakes — release and operating rules in dry sequences matter more than the dam's mere existence — and, as of December 2026, no basin-wide allocation or GERD operating agreement accepted by Egypt, Sudan and Ethiopia governs them.",
+     "body": "The Nile system joins the White Nile from the equatorial lakes with the Blue Nile and Atbara from the Ethiopian highlands; the Ethiopian tributaries supply roughly 85 percent of the flow reaching Egypt, most of it in the summer flood. The 1929 exchange of notes was between Egypt and Britain, which signed for Sudan and other territories then under British control, recognising Egypt's acquired rights and a veto over upstream works that would reduce flow. The 1959 Agreement for the Full Utilisation of the Nile Waters, between Egypt and an independent Sudan, divided an estimated 84 billion cubic metres a year as 55.5 to Egypt and 18.5 to Sudan, with about 10 lost to evaporation and seepage; Ethiopia and the other upstream states were not parties to either instrument.\n\nUpstream states have long argued for equitable utilisation and against a downstream veto, while Egypt and Sudan have argued that existing uses and agreements must be protected and that upstream development must not cause significant harm. The Cooperative Framework Agreement entered into force on 13 October 2024 for its parties — Burundi, Ethiopia, Rwanda, Tanzania, Uganda and South Sudan — paving the way for a Nile River Basin Commission; Egypt and Sudan are not parties. Ethiopia's Grand Ethiopian Renaissance Dam on the Blue Nile, filled in stages from 2020 and inaugurated on 9 September 2025, embodies the dispute: Ethiopia presents it as sovereign development and regional electricity supply; Egypt presents uncoordinated filling and operation as a threat to its water security; Sudan's position has weighed flood control and power benefits against dam-safety and flow-regulation concerns.\n\nHydrology sets the stakes — release and operating rules in dry sequences matter more than the dam's mere existence — and, as of December 2026, no basin-wide allocation or GERD operating agreement accepted by Egypt, Sudan and Ethiopia governs them.",
      "sourceRefs": [
       "nile-basin-cfa-2024",
       "vorosmarty-2010"
@@ -1788,18 +1815,18 @@
     },
     {
      "heading": "The Mekong: dams, fisheries, and a partial institution",
-     "body": "The Mekong flows from China through Myanmar, Laos, Thailand, Cambodia, and Vietnam, supporting one of the world's great inland fisheries and the Tonlé Sap flood-pulse system that feeds millions in Cambodia. China's cascade of mainstream dams in Yunnan, and Laos's mainstream dams at Xayaburi and Don Sahong with more planned, have altered the timing and sediment load of flows; downstream governments and fishing communities attribute dry-season level changes, bank erosion, and fishery declines partly to upstream operations, while dam proponents point to electricity, navigation, and flood moderation, and note climate variability as a confounder. The Mekong River Commission, created by the 1995 Mekong Agreement among the four lower-basin states, runs notification and consultation procedures for mainstream projects and shares data, but China and Myanmar are dialogue partners rather than members, and the commission cannot veto a member's dam. The case shows both the value and the ceiling of a technical institution without allocation authority: shared data and procedures lower surprise, yet cumulative impacts of many dams can proceed project by project.",
+     "body": "The Mekong flows from China through Myanmar, Laos, Thailand, Cambodia, and Vietnam, supporting one of the world's great inland fisheries and the Tonlé Sap flood-pulse system that feeds millions in Cambodia. China's cascade of mainstream dams in Yunnan, and Laos's mainstream dams at Xayaburi and Don Sahong with more planned, have altered the timing and sediment load of flows; downstream governments and fishing communities attribute dry-season level changes, bank erosion, and fishery declines partly to upstream operations, while the stated project benefits are electricity, navigation, and flood moderation, and climate variability is a confounder in attributing downstream change. The Mekong River Commission, created by the 1995 Mekong Agreement among the four lower-basin states, runs notification and consultation procedures for mainstream projects and shares data, but China and Myanmar are dialogue partners rather than members, and the commission cannot veto a member's dam. The case shows both the value and the ceiling of a technical institution without allocation authority: shared data and procedures lower surprise, yet cumulative impacts of many dams can proceed project by project.",
      "sourceRefs": [
-      "nile-basin-cfa-2024",
-      "un-wwdr-2024"
+      "un-wwdr-2024",
+      "davie-quinn-2019"
      ]
     },
     {
      "heading": "The Danube and the Colorado: institutions that bind",
      "body": "The Danube drains nineteen countries, more than any other river basin, yet is governed cooperatively through the International Commission for the Protection of the Danube River (established under the 1994 Danube River Protection Convention), which coordinates pollution control, flood management, and basin planning within and beyond the European Union's legal framework. Abundance relative to demand, dense monitoring, and overlapping institutions keep allocation conflict low; the hard problems are water quality, navigation, hydropower fragmentation, and flood risk. The Colorado River, shared by seven U.S. states and Mexico, shows the opposite hydrology — an arid basin allocated in the 1922 Colorado River Compact and the 1944 U.S.–Mexico treaty on the basis of an unusually wet early-twentieth-century record, so legal entitlements exceed the river's long-term average flow. Two decades of drought, warming-driven runoff decline, and growing demand have forced shortage-sharing agreements, reservoir operating rules for Lakes Mead and Powell, and binational minutes with Mexico on conservation and environmental flows. The lesson pairs with the Danube: institutions work when they can revise allocations against measured hydrology rather than defend paper water.",
      "sourceRefs": [
-      "nile-basin-cfa-2024",
-      "un-wwdr-2024"
+      "un-wwdr-2024",
+      "davie-quinn-2019"
      ]
     },
     {
@@ -1882,14 +1909,14 @@
      "id": "u4-four-basins",
      "title": "Four shared rivers compared",
      "kind": "locator",
-     "dataSource": "Natural Earth 1:110m countries and rivers (version 5.1.1); riparian counts from UN-Water (2024) and basin commissions",
+     "dataSource": "Natural Earth 110m countries and rivers; riparian counts from UN-Water (2024) and basin commissions",
      "license": "Original chart of published factual values from the cited paper/report; its text and figures are not reproduced. Natural Earth basemap public domain where a locator is shown",
      "attribution": "Basemap and hydrography: Natural Earth (public domain).",
      "projection": "Natural Earth projection; categorical highlights only, no area comparison claimed",
      "normalization": "Categorical highlight of riparian states; no allocation volumes encoded by colour. Country highlights are locators only; they do not encode the phenomenon's extent, rate or magnitude.",
-     "classBreaks": "No class breaks; four labelled basin groups",
-     "claim": "Contribution, dependence, and institutions — not river size — decide how hard sharing is.",
-     "boundaryPolicy": "Boundary policy A: United Nations cartographic presentation governs as the reference. The basemap geometry is Natural Earth 1:110m Admin-0 (a de facto depiction) presented following that presentation; where a contested-status polygon is in frame (including Western Sahara, Kosovo, Taiwan, Palestine, Cyprus and Somaliland where in frame) it carries a dashed outline and hatching, and a dashed control line for the Kashmir Line of Control and dashed schematic claim lines for Crimea, Donetsk, Luhansk, Kherson and Zaporizhzhia are drawn where in frame, not as surveyed boundaries. Antarctic territorial claim sectors are not drawn. Small states too small to read as polygons are shown by labelled point markers. Display names follow UN usage, with join keys kept separate. Competing positions are attributed in prose; boundaries and names shown imply no endorsement, acceptance, or opinion on legal status.",
+     "classBreaks": "No class breaks. Locator assignment: Nile — Ethiopia, Sudan, Egypt; Mekong — China, Myanmar, Laos, Thailand, Cambodia, Vietnam; Danube — Germany, Austria, Hungary, Romania, Ukraine; Colorado — United States of America, Mexico. The chart gives riparian counts; basin extents are not drawn and highlighted countries are a locator subset, not every riparian state.",
+     "claim": "Contribution, dependence, and institutions — not river size — decide how hard sharing is. Highlights are locators only; extents are not drawn.",
+     "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill does not extend across it) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea and the four claimed oblasts take Ukraine's fill and highlight, never Russia's. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
      "sourceRefs": [
       "natural-earth",
       "un-wwdr-2024"
@@ -1938,7 +1965,8 @@
        "sourceRef": "un-wwdr-2024"
       }
      ],
-     "altText": "Four shared rivers compared. Contribution, dependence, and institutions — not river size — decide how hard sharing is. Highlighted: Ethiopia, Sudan, Egypt, China, Myanmar, Laos, Thailand, Cambodia, Vietnam, Germany, Austria, Hungary, Romania, Ukraine, United States of America, Mexico. Chart values: Nile riparian states: 11 states; Mekong riparian states: 6 states; Danube basin countries: 19 countries; Colorado riparian countries: 2 countries (plus 7 U.S. states)."
+     "altText": "Four shared rivers compared. Contribution, dependence, and institutions — not river size — decide how hard sharing is. Highlighted: Ethiopia, Sudan, Egypt, China, Myanmar, Laos, Thailand, Cambodia, Vietnam, Germany, Austria, Hungary, Romania, Ukraine, United States of America, Mexico. Chart values: Nile riparian states: 11 states; Mekong riparian states: 6 states; Danube basin countries: 19 countries; Colorado riparian countries: 2 countries (plus 7 U.S. states).",
+     "accessibility": "Highlighted countries are named in the alt text and caption and must not be identified by colour alone; small states use a point marker or inset where stated."
     }
    ],
    "cards": [
@@ -2000,9 +2028,9 @@
     },
     {
      "front": "What boundary convention do these maps follow?",
-     "back": "Boundary policy A: United Nations cartographic presentation governs over the Natural Earth 1:110m de facto basemap; contested-status polygons in frame are dashed and hatched and dashed schematic claim lines are drawn where in frame. Not a statement on legal status; disputed positions are attributed in prose, and small states get labelled point markers.",
+     "back": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill does not extend across it) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea and the four claimed oblasts take Ukraine's fill and highlight, never Russia's. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
      "sourceRefs": [
-      "un-wwdr-2024"
+      "natural-earth"
      ]
     },
     {
@@ -2024,10 +2052,10 @@
      ],
      "answerIndex": 2,
      "explanation": "Ethiopian tributaries supply about 85% of flow reaching Egypt, while Egypt adds almost no runoff and depends on the river.",
-     "claimRef": "Why shared rivers are hard",
-     "mapRef": "u4-four-basins",
+     "claimRef": "transboundary-rivers:the-nile-contribution-dependence-and-the-gerd",
      "sourceRefs": [
-      "nile-basin-cfa-2024"
+      "nile-basin-cfa-2024",
+      "vorosmarty-2010"
      ]
     },
     {
@@ -2040,9 +2068,10 @@
      ],
      "answerIndex": 0,
      "explanation": "The 1995 agreement created notification and consultation among four lower-basin states, without veto power or Chinese membership.",
-     "claimRef": "The Mekong: dams, fisheries, and a partial institution",
+     "claimRef": "transboundary-rivers:the-mekong-dams-fisheries-and-a-partial-institution",
      "sourceRefs": [
-      "nile-basin-cfa-2024"
+      "un-wwdr-2024",
+      "davie-quinn-2019"
      ]
     },
     {
@@ -2055,9 +2084,10 @@
      ],
      "answerIndex": 1,
      "explanation": "The 1922 Compact divided flows estimated from a wet period, creating paper water against the long-term average.",
-     "claimRef": "Paper water",
+     "claimRef": "transboundary-rivers:the-danube-and-the-colorado-institutions-that-bind",
      "sourceRefs": [
-      "nile-basin-cfa-2024"
+      "un-wwdr-2024",
+      "davie-quinn-2019"
      ]
     },
     {
@@ -2070,9 +2100,10 @@
      ],
      "answerIndex": 3,
      "explanation": "Nineteen countries share the basin, but monitoring, institutions, and European law manage quality and floods without allocation crisis.",
-     "claimRef": "The Danube and the Colorado: institutions that bind",
+     "claimRef": "transboundary-rivers:the-danube-and-the-colorado-institutions-that-bind",
      "sourceRefs": [
-      "un-wwdr-2024"
+      "un-wwdr-2024",
+      "davie-quinn-2019"
      ]
     },
     {
@@ -2085,8 +2116,9 @@
      ],
      "answerIndex": 1,
      "explanation": "When flow falls below the allocated total, fixed shares cannot all be met; shortage-sharing rules are needed.",
-     "claimRef": "Why shared rivers are hard",
+     "claimRef": "transboundary-rivers:why-shared-rivers-are-hard",
      "sourceRefs": [
+      "fao-aquastat",
       "un-wwdr-2024"
      ]
     },
@@ -2100,9 +2132,10 @@
      ],
      "answerIndex": 0,
      "explanation": "UN-Water assessments find technical cooperation and negotiation dominate, despite real disputes.",
-     "claimRef": "What cooperation actually requires",
+     "claimRef": "transboundary-rivers:what-cooperation-actually-requires",
      "sourceRefs": [
-      "nile-basin-cfa-2024"
+      "fao-aquastat",
+      "un-wwdr-2024"
      ]
     },
     {
@@ -2115,24 +2148,26 @@
      ],
      "answerIndex": 2,
      "explanation": "The Danube's nineteen countries cooperate through strong institutions; counts alone do not predict conflict.",
-     "claimRef": "The Danube and the Colorado: institutions that bind",
-     "mapRef": "u4-four-basins",
+     "claimRef": "transboundary-rivers:the-danube-and-the-colorado-institutions-that-bind",
      "sourceRefs": [
-      "un-wwdr-2024"
-     ]
+      "un-wwdr-2024",
+      "davie-quinn-2019"
+     ],
+     "mapRef": "u4-four-basins"
     },
     {
      "question": "Benefit-sharing can unlock agreement where volume-sharing stalls because it:",
      "options": [
-      "It guarantees every riparian state an identical annual volume",
+      "Guarantees every riparian state an identical annual volume",
       "Transfers all upstream dams to downstream ownership",
       "Removes the need for any measurement or monitoring",
       "Lets parties gain from power, flood control, and trade jointly"
      ],
      "answerIndex": 3,
      "explanation": "Dividing benefits enlarges the gains available, so agreement need not be a zero-sum split of flow.",
-     "claimRef": "Benefit-sharing",
+     "claimRef": "transboundary-rivers:what-cooperation-actually-requires",
      "sourceRefs": [
+      "fao-aquastat",
       "un-wwdr-2024"
      ]
     }
@@ -2164,13 +2199,13 @@
     {
      "id": "un-wwdr-2024",
      "citation": "UNESCO, on behalf of UN-Water (2024) United Nations World Water Development Report 2024: Water for Prosperity and Peace.",
-     "locator": "Chapters on water scarcity, transboundary cooperation, and water and peace",
+     "locator": "Ch. 7 (transboundary cooperation), including 7.4-7.5 on transboundary aquifers and conclusions, UN World Water Development Report 2024",
      "vintage": "2024 report"
     },
     {
      "id": "davie-quinn-2019",
      "citation": "Davie, T. and Quinn, N. W. T. (2019) Fundamentals of Hydrology, 3rd ed. Routledge.",
-     "locator": "Chapters on the hydrological cycle, catchment hydrology, groundwater, and water resources management",
+     "locator": "Ch. 11 (Water Resources in a Changing World), Fundamentals of Hydrology, 3rd edition",
      "vintage": "2019 edition"
     },
     {
@@ -2187,9 +2222,9 @@
     },
     {
      "id": "natural-earth",
-     "citation": "Natural Earth, 1:110m Cultural and Physical Vectors (countries, rivers, lakes).",
-     "locator": "Admin-0 countries, rivers and lake centerlines, lakes polygons",
-     "vintage": "Version 5.1.1"
+     "citation": "Natural Earth 110m Admin 0 Countries (public domain).",
+     "locator": "Admin 0 Countries basemap.",
+     "vintage": "Public domain terms; basemap edition not recorded in the source content, so no version number is cited."
     },
     {
      "id": "nile-basin-cfa-2024",
@@ -2200,7 +2235,8 @@
     {
      "id": "synthesis",
      "citation": "Original illustrative examples constructed for this unit (teaching data, not measured values).",
-     "locator": "Constructed material in this unit: exercises, original illustrative wording; figures are illustrative teaching data, not measured values."
+     "locator": "Constructed material in this unit: exercises, original illustrative wording; figures are illustrative teaching data, not measured values.",
+     "vintage": "Constructed for this unit; no external dataset vintage"
     }
    ],
    "lecture": {
@@ -2323,32 +2359,34 @@
      "heading": "The lake balance: why shorelines move",
      "body": "A lake's level reflects inflow from rivers and groundwater, direct precipitation, evaporation from its surface, and outflow or seepage. Terminal lakes with no outlet — Chad, the Aral, the Caspian, Great Salt Lake — are exquisitely sensitive: their level is the running integral of everything upstream and overhead, and in arid climates evaporation from a large shallow surface can exceed river inflow. Shallow lakes amplify change: Lake Chad averages only a few metres deep, so a modest fall in level exposes enormous areas of bed, while the deep Great Lakes, holding about a fifth of the world's surface fresh water, change level slowly and within a narrow range. Wetlands — the Sudd, the Pantanal, the Okavango Delta, coastal mangroves and salt marshes — are the shallow, vegetated end of the same spectrum, storing floodwater, trapping sediment and nutrients, recharging groundwater, and supporting fisheries and grazing that depend on the timing of inundation as much as its extent. Satellite mapping of global surface water from Landsat, 1984–2015, shows both losses, concentrated where diversion and drought coincide, and gains where reservoirs and restored wetlands add water.",
      "sourceRefs": [
-      "pekel-2016",
-      "epa-great-lakes"
+      "davie-quinn-2019",
+      "pekel-2016"
      ]
     },
     {
      "heading": "Lake Chad: variability is the system",
      "body": "Lake Chad, shared by Chad, Niger, Nigeria, and Cameroon at the edge of the Sahara, shrank dramatically from the 1960s to the 1980s as Sahel rainfall fell and irrigation withdrawals from its tributaries, especially the Chari–Logone system, grew. The often-quoted loss of about 90 percent of its 1960s area describes the open-water surface at its low point; the lake has since partly recovered in wetter years, and its shallow southern pool, marshes, and seasonally flooded margins support fishing, recession farming, and pastoralism for millions. Attributing change requires care: rainfall variability over the basin explains much of the level record, withdrawals add a growing human term, and proposals to transfer water from the Congo basin raise cost, ecological, and political questions that a shoreline photograph cannot answer. For the Lake Chad Basin Commission's member states, the practical issues are managing variable fisheries and farmland on exposed bed, cross-border movement of people and herds as water shifts, and security in a region where livelihood stress and armed groups interact — hydrology as one strand, not a single-cause story.",
      "sourceRefs": [
-      "ijc-glwqa",
-      "davie-quinn-2019"
+      "davie-quinn-2019",
+      "un-wwdr-2024"
      ]
     },
     {
      "heading": "The Aral Sea: diversion made visible",
      "body": "The Aral Sea, once the world's fourth-largest lake, is the clearest modern case of a terminal lake destroyed by upstream diversion. From the 1960s, Soviet irrigation expansion diverted the Amu Darya and Syr Darya to cotton in Uzbekistan, Turkmenistan, and Kazakhstan; inflow collapsed, the lake split into northern and southern remnants, salinity rose beyond the tolerance of its fishery, and the exposed bed became a source of salt and dust storms affecting regional health and agriculture. The North Aral in Kazakhstan has partly recovered since the Kokaral dam (2005) retained Syr Darya inflow, with falling salinity and returning fish — evidence that partial restoration is possible where inflow is deliberately protected. The southern remnants in Uzbekistan continue to shrink and salinise, and the eastern basin has at times dried almost completely. The Aral teaches the arithmetic of terminal lakes without euphemism: evaporation continues at the old rate while inflow is cut, so the lake must shrink until its surface is small enough for evaporation to match the reduced supply. No shoreline management can repeal that balance; only inflow decisions can.",
      "sourceRefs": [
-      "epa-great-lakes",
-      "davie-quinn-2019"
+      "davie-quinn-2019",
+      "vorosmarty-2010"
      ]
     },
     {
      "heading": "Great Lakes and Tonlé Sap: stability and pulse",
-     "body": "The Laurentian Great Lakes — Superior, Michigan, Huron, Erie, Ontario — drain through the St. Lawrence. Water quantity is managed chiefly by the eight Great Lakes states and the provinces of Ontario and Québec under the Great Lakes–St. Lawrence River Basin Sustainable Water Resources Agreement, signed 13 December 2005, implemented in the United States through the companion interstate compact, effective 8 December 2008; together they generally prohibit new or increased diversions out of the basin, with limited exceptions. (The separate Canada–United States Great Lakes Water Quality Agreement, first signed in 1972 and amended in 2012, concerns water quality, not diversion quantity.) Their problems are less about quantity than quality and ecology: nutrient-driven algal blooms in Lake Erie from agricultural runoff, invasive species arriving through shipping and canals, legacy industrial contamination, and level fluctuations that alternately flood and strand shorelines. Tonlé Sap in Cambodia is the opposite regime: each monsoon, the Mekong rises so high that the Tonlé Sap River reverses, expanding the lake from roughly 2,500 km² in the dry season to well over 10,000 km², flooding forests that nurse one of the world's most productive inland fisheries. Upstream Mekong dams that flatten the flood pulse, plus local fishing pressure and floodplain conversion, threaten that productivity — a case where the valuable variable is not mean level but the seasonal amplitude and timing of inundation.",
+     "body": "The Laurentian Great Lakes — Superior, Michigan, Huron, Erie, Ontario — drain through the St. Lawrence. Water quantity is managed chiefly by the eight Great Lakes states and the provinces of Ontario and Québec under the Great Lakes–St. Lawrence River Basin Sustainable Water Resources Agreement, signed 13 December 2005, implemented in the United States through the companion interstate compact, effective 8 December 2008; together they generally prohibit new or increased diversions out of the basin, with limited exceptions. (The separate Canada–United States Great Lakes Water Quality Agreement, first signed in 1972 and amended in 2012, concerns water quality, not diversion quantity.) Their problems are less about quantity than quality and ecology: nutrient-driven algal blooms in Lake Erie from agricultural runoff, invasive species arriving through shipping and canals, legacy industrial contamination, and level fluctuations that alternately flood and strand shorelines.\n\nTonlé Sap in Cambodia is the opposite regime: each monsoon, the Mekong rises so high that the Tonlé Sap River reverses, expanding the lake from roughly 2,500 km² in the dry season to well over 10,000 km², flooding forests that nurse one of the world's most productive inland fisheries. Upstream Mekong dams that flatten the flood pulse, plus local fishing pressure and floodplain conversion, threaten that productivity — a case where the valuable variable is not mean level but the seasonal amplitude and timing of inundation.",
      "sourceRefs": [
-      "pekel-2016",
-      "ijc-glwqa"
+      "epa-great-lakes",
+      "ijc-glwqa",
+      "gsgp-2005",
+      "davie-quinn-2019"
      ]
     },
     {
@@ -2363,8 +2401,8 @@
      "heading": "Common errors",
      "body": "First, single-cause shoreline stories: Chad's shrinkage mixes rainfall variability with withdrawals, and honest attribution separates the terms instead of choosing a villain. Second, comparing lake areas across seasons or years without stating dates — Tonlé Sap legitimately changes several-fold within one year. Third, assuming a bigger lake is always a healthier one: reflooding can drown farmland and settlements, and some ecosystems depend on drawdown. Fourth, treating wetlands as wasteland awaiting drainage, ignoring flood storage, fisheries, and carbon. Fifth, believing restoration is simply reversing diversion: salinity, lost species, compacted soils, and new settlements on exposed beds mean the recovered system, as in the North Aral, is a new state, not the old lake returned. Levels, areas, salinity, and timing must be reported together, with dates.",
      "sourceRefs": [
-      "epa-great-lakes",
-      "davie-quinn-2019"
+      "davie-quinn-2019",
+      "pekel-2016"
      ]
     }
    ],
@@ -2373,14 +2411,14 @@
      "term": "Terminal lake",
      "definition": "Lake with no surface outlet, whose level balances inflow against evaporation and seepage.",
      "sourceRefs": [
-      "epa-great-lakes"
+      "davie-quinn-2019"
      ]
     },
     {
      "term": "Flood pulse",
      "definition": "Seasonal inundation cycle whose timing and amplitude drive wetland and floodplain productivity.",
      "sourceRefs": [
-      "pekel-2016"
+      "davie-quinn-2019"
      ]
     },
     {
@@ -2422,7 +2460,7 @@
      "term": "Lake-level regulation",
      "definition": "Management of outflows from regulated lakes — Superior and Ontario in the Great Lakes system — trading off navigation, hydropower, shoreline, and ecosystem needs.",
      "sourceRefs": [
-      "epa-great-lakes"
+      "ijc-glwqa"
      ]
     }
    ],
@@ -2431,14 +2469,14 @@
      "id": "u5-four-lakes",
      "title": "Four lake regimes on one map",
      "kind": "locator",
-     "dataSource": "Natural Earth 1:110m countries and lakes (version 5.1.1); regime characterisation from Pekel et al. (2016)",
+     "dataSource": "Natural Earth 110m countries and lakes; regime characterisation from Pekel et al. (2016)",
      "license": "Public domain (Natural Earth); case selection and labels are original to this unit",
      "attribution": "Basemap and hydrography: Natural Earth (public domain).",
      "projection": "Natural Earth projection; categorical highlights only, no area comparison claimed",
      "normalization": "Categorical highlight of host countries; lake areas not encoded by colour. Country highlights are locators only; they do not encode the phenomenon's extent, rate or magnitude.",
-     "classBreaks": "No class breaks; four labelled systems (Chad, Aral, Great Lakes, Tonlé Sap)",
-     "claim": "Terminal, regulated, and flood-pulse lakes respond to inflow decisions in opposite ways.",
-     "boundaryPolicy": "Boundary policy A: United Nations cartographic presentation governs as the reference. The basemap geometry is Natural Earth 1:110m Admin-0 (a de facto depiction) presented following that presentation; where a contested-status polygon is in frame (including Western Sahara, Kosovo, Taiwan, Palestine, Cyprus and Somaliland where in frame) it carries a dashed outline and hatching, and a dashed control line for the Kashmir Line of Control and dashed schematic claim lines for Crimea, Donetsk, Luhansk, Kherson and Zaporizhzhia are drawn where in frame, not as surveyed boundaries. Antarctic territorial claim sectors are not drawn. Small states too small to read as polygons are shown by labelled point markers. Display names follow UN usage, with join keys kept separate. Competing positions are attributed in prose; boundaries and names shown imply no endorsement, acceptance, or opinion on legal status.",
+     "classBreaks": "No class breaks. Locator assignment: Lake Chad — Chad, Niger, Nigeria, Cameroon; Aral Sea — Kazakhstan, Uzbekistan; Great Lakes — United States of America, Canada; Tonlé Sap — Cambodia. Lake extents are not drawn.",
+     "claim": "Terminal, regulated, and flood-pulse lakes respond to inflow decisions in opposite ways. Highlights are locators only; extents are not drawn.",
+     "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill does not extend across it) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea and the four claimed oblasts take Ukraine's fill and highlight, never Russia's. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
      "sourceRefs": [
       "natural-earth",
       "pekel-2016"
@@ -2454,7 +2492,8 @@
       "Canada",
       "Cambodia"
      ],
-     "altText": "Four lake regimes on one map. Terminal, regulated, and flood-pulse lakes respond to inflow decisions in opposite ways. Highlighted: Chad, Niger, Nigeria, Cameroon, Kazakhstan, Uzbekistan, United States of America, Canada, Cambodia."
+     "altText": "Four lake regimes on one map. Terminal, regulated, and flood-pulse lakes respond to inflow decisions in opposite ways. Highlighted: Chad, Niger, Nigeria, Cameroon, Kazakhstan, Uzbekistan, United States of America, Canada, Cambodia.",
+     "accessibility": "Highlighted countries are named in the alt text and caption and must not be identified by colour alone; small states use a point marker or inset where stated."
     },
     {
      "id": "u5-great-lakes-areas",
@@ -2466,8 +2505,8 @@
      "projection": "Not applicable (chart/diagram; no map projection)",
      "normalization": "Surface area in square kilometres, absolute; not normalized by population or volume",
      "classBreaks": "No class breaks; five labelled bars in descending order",
-     "claim": "The Great Lakes are individually sea-sized, buffering level change in a way shallow terminal lakes cannot.",
-     "boundaryPolicy": "Not applicable: this is a pure diagram or chart with no map panel, so no geographic boundaries are drawn and boundary policy A has no geometry to govern.",
+     "claim": "The Great Lakes are individually sea-sized; surface area alone does not demonstrate buffering, which also depends on depth, outlet regulation and inflow variability, treated in the text.",
+     "boundaryPolicy": "Not applicable: this is a diagram or chart with no map panel, so no geographic boundaries are drawn.",
      "sourceRefs": [
       "epa-great-lakes"
      ],
@@ -2503,7 +2542,8 @@
        "sourceRef": "epa-great-lakes"
       }
      ],
-     "altText": "Great Lakes surface areas. The Great Lakes are individually sea-sized, buffering level change in a way shallow terminal lakes cannot. Chart values: Superior: 82100 km2 surface area; Huron: 59600 km2 surface area; Michigan: 58000 km2 surface area; Erie: 25700 km2 surface area; Ontario: 19000 km2 surface area."
+     "altText": "Great Lakes surface areas. The Great Lakes are individually sea-sized; surface area alone does not demonstrate buffering, which also depends on depth, outlet regulation and inflow variability, treated in the text. Chart values: Superior: 82100 km2 surface area; Huron: 59600 km2 surface area; Michigan: 58000 km2 surface area; Erie: 25700 km2 surface area; Ontario: 19000 km2 surface area.",
+     "accessibility": "All chart values are labelled directly in the alt text; no information is carried by colour alone. Where units differ, values are shown in separate labelled panels and bar lengths are not comparable."
     }
    ],
    "cards": [
@@ -2583,16 +2623,17 @@
     {
      "question": "The Aral Sea shrank primarily because:",
      "options": [
-      "An earthquake opened a drain beneath the lake bed",
+      "Groundwater pumping emptied the lake basin",
       "Irrigation diversion cut inflow from its two feeder rivers",
-      "Sea water intruded and displaced the fresh water",
-      "Evaporation stopped across Central Asia entirely"
+      "Sea water intruded from the Caspian and displaced the fresh water",
+      "Rainfall over the basin ceased entirely"
      ],
      "answerIndex": 1,
      "explanation": "Amu Darya and Syr Darya diversions for cotton collapsed inflow while evaporation continued, forcing shrinkage.",
-     "claimRef": "The Aral Sea: diversion made visible",
+     "claimRef": "lakes-wetlands-inland-seas:the-aral-sea-diversion-made-visible",
      "sourceRefs": [
-      "davie-quinn-2019"
+      "davie-quinn-2019",
+      "vorosmarty-2010"
      ]
     },
     {
@@ -2600,14 +2641,15 @@
      "options": [
       "Rainfall variability plus growing tributary withdrawals",
       "Rainfall variability alone, with no human term in the balance",
-      "Tidal forces from the Atlantic Ocean each season",
+      "Ocean tides entering through the Chari river",
       "Irrigation alone, with rainfall playing no role"
      ],
      "answerIndex": 0,
      "explanation": "Sahel rainfall decline explains much of the record; withdrawals add a growing human contribution.",
-     "claimRef": "The lake balance: why shorelines move",
+     "claimRef": "lakes-wetlands-inland-seas:lake-chad-variability-is-the-system",
      "sourceRefs": [
-      "davie-quinn-2019"
+      "davie-quinn-2019",
+      "un-wwdr-2024"
      ]
     },
     {
@@ -2620,9 +2662,9 @@
      ],
      "answerIndex": 2,
      "explanation": "Monsoon reversal floods forests that nurse fish; flattening the pulse threatens productivity.",
-     "claimRef": "Flood pulse",
+     "claimRef": "lakes-wetlands-inland-seas:great-lakes-and-tonl-sap-stability-and-pulse",
      "sourceRefs": [
-      "vorosmarty-2010"
+      "davie-quinn-2019"
      ]
     },
     {
@@ -2635,9 +2677,10 @@
      ],
      "answerIndex": 1,
      "explanation": "Retaining Syr Darya water behind the Kokaral dam lowered salinity and revived fish — a new, partial state.",
-     "claimRef": "Wetlands: services, losses, and restoration",
+     "claimRef": "lakes-wetlands-inland-seas:the-aral-sea-diversion-made-visible",
      "sourceRefs": [
-      "ijc-glwqa"
+      "davie-quinn-2019",
+      "vorosmarty-2010"
      ]
     },
     {
@@ -2650,9 +2693,10 @@
      ],
      "answerIndex": 1,
      "explanation": "Gentle bed slopes mean modest level change converts to huge area change, as at Lake Chad.",
-     "claimRef": "The lake balance: why shorelines move",
+     "claimRef": "lakes-wetlands-inland-seas:the-lake-balance-why-shorelines-move",
      "sourceRefs": [
-      "epa-great-lakes"
+      "davie-quinn-2019",
+      "pekel-2016"
      ]
     },
     {
@@ -2665,9 +2709,10 @@
      ],
      "answerIndex": 3,
      "explanation": "Inundation timing and amplitude sustain the ecology; removing inflow preserves the name, not the system.",
-     "claimRef": "Environmental flow",
+     "claimRef": "lakes-wetlands-inland-seas:wetlands-services-losses-and-restoration",
      "sourceRefs": [
-      "pekel-2016"
+      "ipcc-wetlands-2014",
+      "davie-quinn-2019"
      ]
     },
     {
@@ -2680,25 +2725,29 @@
      ],
      "answerIndex": 0,
      "explanation": "Superior is about 82,100 km², against Erie plus Ontario at about 44,700 km².",
-     "claimRef": "Great Lakes and Tonlé Sap: stability and pulse",
+     "claimRef": "lakes-wetlands-inland-seas:great-lakes-and-tonl-sap-stability-and-pulse",
      "mapRef": "u5-great-lakes-areas",
      "sourceRefs": [
-      "epa-great-lakes"
+      "epa-great-lakes",
+      "ijc-glwqa",
+      "gsgp-2005",
+      "davie-quinn-2019"
      ]
     },
     {
      "question": "Peatland rewetting is promoted in climate policy mainly because it:",
      "options": [
-      "Converts peat directly into drinking water supplies",
+      "Converts peat into arable land within a decade",
       "Creates new land for intensive arable farming",
       "Raises evaporation enough to end regional drought",
       "Cuts carbon emissions and fire risk from drained peat"
      ],
      "answerIndex": 3,
      "explanation": "Drained peat oxidises and burns; rewetting protects large carbon stores and reduces fire risk.",
-     "claimRef": "Peatland",
+     "claimRef": "lakes-wetlands-inland-seas:wetlands-services-losses-and-restoration",
      "sourceRefs": [
-      "ipcc-wetlands-2014"
+      "ipcc-wetlands-2014",
+      "davie-quinn-2019"
      ]
     }
    ],
@@ -2735,13 +2784,13 @@
     {
      "id": "davie-quinn-2019",
      "citation": "Davie, T. and Quinn, N. W. T. (2019) Fundamentals of Hydrology, 3rd ed. Routledge.",
-     "locator": "Chapters on the hydrological cycle, catchment hydrology, groundwater, and water resources management",
+     "locator": "Ch. 4 (Interception and Surface Storage) and Ch. 11 (Water Resources in a Changing World), Fundamentals of Hydrology, 3rd edition",
      "vintage": "2019 edition"
     },
     {
      "id": "un-wwdr-2024",
      "citation": "UNESCO, on behalf of UN-Water (2024) United Nations World Water Development Report 2024: Water for Prosperity and Peace.",
-     "locator": "Chapters on water scarcity, transboundary cooperation, and water and peace",
+     "locator": "UN World Water Development Report 2024 (Water for Prosperity and Peace), executive summary and Ch. 8 (Regional perspectives)",
      "vintage": "2024 report"
     },
     {
@@ -2758,9 +2807,9 @@
     },
     {
      "id": "natural-earth",
-     "citation": "Natural Earth, 1:110m Cultural and Physical Vectors (countries, rivers, lakes).",
-     "locator": "Admin-0 countries, rivers and lake centerlines, lakes polygons",
-     "vintage": "Version 5.1.1"
+     "citation": "Natural Earth 110m Admin 0 Countries (public domain).",
+     "locator": "Admin 0 Countries basemap.",
+     "vintage": "Public domain terms; basemap edition not recorded in the source content, so no version number is cited."
     },
     {
      "id": "gsgp-2005",
@@ -2918,7 +2967,7 @@
     },
     {
      "heading": "Economic scarcity: water present, access absent",
-     "body": "Much of sub-Saharan Africa, and poor districts in water-rich countries, face economic scarcity: renewable water exists, but infrastructure, finance, maintenance, and institutions do not deliver safe supply. The symptoms are time and health rather than empty rivers — hours spent collecting water, disproportionately by women and girls; reliance on unprotected sources; intermittent piped supply that forces household storage and contamination. Global monitoring by the WHO/UNICEF Joint Monitoring Programme tracks safely managed drinking water and sanitation, and its maps show the sharpest deficits in rural sub-Saharan Africa and in informal settlements of otherwise water-abundant cities from Nairobi to Dhaka and Lima. Economic scarcity also has a quality dimension: arsenic in Bengal delta groundwater, fluoride in parts of the East African Rift, and industrial pollution in mining regions render present water unsafe. Remedies here are investment, maintenance systems, water-quality protection, and accountable utilities — building another dam does nothing for a broken handpump network or an unchlorinated supply.",
+     "body": "Much of sub-Saharan Africa, and poor districts in water-rich countries, face economic scarcity: renewable water exists, but infrastructure, finance, maintenance, and institutions do not deliver safe supply. The symptoms are time and health rather than empty rivers — hours spent collecting water, disproportionately by women and girls; reliance on unprotected sources; intermittent piped supply that forces household storage and contamination. Global monitoring by the WHO/UNICEF Joint Monitoring Programme tracks safely managed drinking water and sanitation, and its maps show the sharpest deficits in rural sub-Saharan Africa and in informal settlements of otherwise water-abundant cities (city-level cases are not sourced in this unit; the monitored pattern is national and rural/urban). Economic scarcity also has a quality dimension: arsenic in Bengal delta groundwater, fluoride in parts of the East African Rift, and industrial pollution in mining regions render present water unsafe. Remedies here are investment, maintenance systems, water-quality protection, and accountable utilities — building another dam does nothing for a broken handpump network or an unchlorinated supply.",
      "sourceRefs": [
       "who-jmp-2024",
       "mekonnen-hoekstra-2016"
@@ -2926,7 +2975,7 @@
     },
     {
      "heading": "Who gets water: allocation inside societies",
-     "body": "National scarcity statistics conceal allocation. Within a basin, irrigation typically commands the largest share, cities command political priority and ability to pay, industry commands growth arguments, and ecosystems and smallholders often hold the weakest claims. Cape Town's 2018 'Day Zero' crisis showed a wealthy city approaching tap shutoff after drought, demand growth, and delayed augmentation — and cutting consumption roughly in half under emergency restrictions, with the burden falling unevenly across neighbourhoods. Chennai's 2019 crisis, São Paulo's 2014–15 Cantareira emergency, and recurring Delhi summer shortages each mix physical variability with infrastructure and governance. Gender, caste, ethnicity, tenure, and income shape access at household scale: tenants in informal settlements pay vendors multiples of the piped tariff per litre, a poverty penalty documented across African and Asian cities. A scarcity map that stops at national per-capita availability therefore misses the operative geography, which is pipes, prices, rights, and power.",
+     "body": "National scarcity statistics conceal allocation. Within a basin, irrigation typically commands the largest share, cities command political priority and ability to pay, industry commands growth arguments, and ecosystems and smallholders often hold the weakest claims. Cape Town's 2018 'Day Zero' crisis (after the 2016 scarcity study cited here; named as an allocation case, with event detail not sourced in this unit) showed a wealthy city approaching tap shutoff after drought, demand growth, and delayed augmentation — and cutting consumption roughly in half under emergency restrictions, with the burden falling unevenly across neighbourhoods. Chennai's 2019 crisis (likewise post-dating the cited study), São Paulo's 2014–15 Cantareira emergency, and recurring Delhi summer shortages each mix physical variability with infrastructure and governance. Gender, caste, ethnicity, tenure, and income shape access at household scale: tenants in informal settlements pay vendors multiples of the piped tariff per litre, a poverty penalty documented across African and Asian cities. A scarcity map that stops at national per-capita availability therefore misses the operative geography, which is pipes, prices, rights, and power.",
      "sourceRefs": [
       "mekonnen-hoekstra-2016",
       "un-wwdr-2024"
@@ -2961,21 +3010,22 @@
      "term": "Economic water scarcity",
      "definition": "Water exists but infrastructure, finance, or institutions fail to deliver safe access.",
      "sourceRefs": [
-      "mekonnen-hoekstra-2016"
+      "un-wwdr-2024",
+      "who-jmp-2024"
      ]
     },
     {
      "term": "Falkenmark indicator",
      "definition": "Renewable water per person per year; stress below about 1,700 m³, scarcity below 1,000, absolute below 500.",
      "sourceRefs": [
-      "fao-sdg642"
+      "fao-aquastat"
      ]
     },
     {
      "term": "Blue-water scarcity",
      "definition": "Monthly consumptive use compared with availability after environmental flow requirements.",
      "sourceRefs": [
-      "fao-sdg642"
+      "mekonnen-hoekstra-2016"
      ]
     },
     {
@@ -2989,7 +3039,7 @@
      "term": "Virtual water",
      "definition": "Water embedded in traded goods, especially food, moving scarcity between regions through trade.",
      "sourceRefs": [
-      "mekonnen-hoekstra-2016"
+      "un-wwdr-2024"
      ]
     },
     {
@@ -3010,19 +3060,18 @@
    "maps": [
     {
      "id": "u6-scarcity-types",
-     "title": "Physical and economic scarcity are different maps",
+     "title": "Physical scarcity mapped; economic access listed for comparison",
      "kind": "choropleth",
-     "dataSource": "Two country-level panels joined by ISO country code to Natural Earth 1:110m polygons: (a) FAO AQUASTAT total renewable water resources per capita (m3/person/year), 2022 values for the eight highlighted countries (long-term average renewable resources divided by 2022 population; AQUASTAT 2024 reporting cycle as disseminated in the FAO AQUASTAT database, accessed December 2026); (b) WHO data.who.int indicator WSH_WATER_SAFELY_MANAGED (SDG 6.1.1, WHO/UNICEF Joint Monitoring Programme estimates as published by WHO): proportion of population using safely managed drinking-water services, percent, 2022 estimate year (JMP estimates via WHO Global Health Observatory, accessed December 2026); Saudi Arabia has no 2022 safely-managed estimate in that series and is shown as no data, not filled from another year. Only panel (a) is shaded on this single-layer rendering; panel (b) values are stated in the chart note and alt text and are never merged with panel (a)",
+     "dataSource": "Country values shown on Natural Earth 110m Admin 0 polygons: (a) FAO AQUASTAT total renewable water resources per capita (m3/person/year), 2022 values for the eight highlighted countries (long-term average renewable resources divided by 2022 population; AQUASTAT 2024 reporting cycle as disseminated in the FAO AQUASTAT database, accessed December 2026); (b) WHO data.who.int indicator WSH_WATER_SAFELY_MANAGED (SDG 6.1.1, WHO/UNICEF Joint Monitoring Programme estimates as published by WHO): proportion of population using safely managed drinking-water services, percent, 2022 estimate year (JMP estimates via WHO Global Health Observatory, accessed December 2026); Saudi Arabia has no 2022 safely-managed estimate in that series and is shown as no data, not filled from another year. Only the renewable-water values are shaded; the safely managed drinking-water values are listed in the chart note and alt text and are never merged with them",
      "license": "Panel (a) FAO AQUASTAT under the FAO Statistical Database Terms of Use: this dataset is CC BY 4.0 with the FAO citation format and access date; any third-party exceptions named in dataset metadata are excluded from reuse. Panel (b) WHO/UNICEF Joint Monitoring Programme via WHO data.who.int under CC BY 4.0 with WHO citation. Natural Earth basemap public domain",
      "attribution": "Basemap: Natural Earth (public domain). Panel (a) FAO AQUASTAT, CC BY 4.0, accessed December 2026. Panel (b) World Health Organization 2026, data.who.int, Proportion of population using safely managed drinking-water services (%) [Indicator], CC BY 4.0, accessed December 2026.",
      "projection": "Equal Earth (EPSG:8857), equal-area",
-     "normalization": "Two panels, never merged: (a) renewable m³ per person per year (per-capita normalization); (b) percent of population with safely managed drinking water (population share). Country polygons; subnational variation noted in caption.",
-     "classBreaks": "Panel (a) reference breaks at 500, 1,000, 1,700, 5,000 m³/person/yr (500/1,000/1,700 are the standard Falkenmark thresholds; 5,000 is an added cartographic subdivision, not a standard class), read as intervals below 500, [500,1,000), [1,000,1,700), [1,700,5,000), and 5,000 and above; shading is binned into the five intervals above; the exact joined value for each country is listed in the chart data and note. Panel (b) breaks at 50, 75, 90, 99 percent, read as below 50, [50,75), [75,90), [90,99), and 99 and above. Colourblind-safe sequential palettes; no-data shown distinctly.",
+     "normalization": "Renewable water per person per year (per-capita) is shaded for eight countries; the share of population with safely managed drinking water is listed separately and never merged with it. Country values hide subnational variation, noted in the caption. Country values join to the basemap by the country names listed in the chart data (Natural Earth Admin 0 names, e.g. Dem. Rep. Congo); countries outside the listed comparison are unshaded and are not the same as no-data countries, which must be shown with a distinct no-data pattern if the full dataset is plotted.",
+     "classBreaks": "Shaded values are binned at 500, 1,000, 1,700 and 5,000 m³/person/year (500, 1,000 and 1,700 are the standard Falkenmark thresholds; 5,000 is an added subdivision), read as below 500, [500,1,000), [1,000,1,700), [1,700,5,000), and 5,000 and above. The safely managed drinking-water percentages are listed in the chart note and alt text, not shaded, because the two quantities measure different things and must not be merged into one colour scale. No data are shown for other countries; absence of shading does not mean zero.",
      "claim": "Dry, populous, irrigated regions show physical scarcity; access deficits concentrate where infrastructure and finance fail, often in wetter regions.",
-     "boundaryPolicy": "Boundary policy A: United Nations cartographic presentation governs as the reference. The basemap geometry is Natural Earth 1:110m Admin-0 (a de facto depiction) presented following that presentation; where a contested-status polygon is in frame (including Western Sahara, Kosovo, Taiwan, Palestine, Cyprus and Somaliland where in frame) it carries a dashed outline and hatching, and a dashed control line for the Kashmir Line of Control and dashed schematic claim lines for Crimea, Donetsk, Luhansk, Kherson and Zaporizhzhia are drawn where in frame, not as surveyed boundaries. Antarctic territorial claim sectors are not drawn. Small states too small to read as polygons are shown by labelled point markers. Display names follow UN usage, with join keys kept separate. Competing positions are attributed in prose; boundaries and names shown imply no endorsement, acceptance, or opinion on legal status.",
+     "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill does not extend across it) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea and the four claimed oblasts take Ukraine's fill and highlight, never Russia's. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
      "sourceRefs": [
       "fao-aquastat",
-      "un-wwdr-2024",
       "natural-earth",
       "who-jmp-2024"
      ],
@@ -3040,57 +3089,58 @@
       {
        "label": "Saudi Arabia",
        "value": 75,
-       "unit": "m³/person/year, total renewable water resources per capita, 2022 (panel a)",
+       "unit": "m³/person/year, total renewable water resources per capita, 2022",
        "sourceRef": "fao-aquastat"
       },
       {
        "label": "Egypt",
        "value": 511,
-       "unit": "m³/person/year, total renewable water resources per capita, 2022 (panel a)",
+       "unit": "m³/person/year, total renewable water resources per capita, 2022",
        "sourceRef": "fao-aquastat"
       },
       {
        "label": "Pakistan",
        "value": 1013,
-       "unit": "m³/person/year, total renewable water resources per capita, 2022 (panel a)",
+       "unit": "m³/person/year, total renewable water resources per capita, 2022",
        "sourceRef": "fao-aquastat"
       },
       {
        "label": "India",
        "value": 1341,
-       "unit": "m³/person/year, total renewable water resources per capita, 2022 (panel a)",
+       "unit": "m³/person/year, total renewable water resources per capita, 2022",
        "sourceRef": "fao-aquastat"
       },
       {
        "label": "Nigeria",
        "value": 1283,
-       "unit": "m³/person/year, total renewable water resources per capita, 2022 (panel a)",
+       "unit": "m³/person/year, total renewable water resources per capita, 2022",
        "sourceRef": "fao-aquastat"
       },
       {
        "label": "Dem. Rep. Congo",
        "value": 12530,
-       "unit": "m³/person/year, total renewable water resources per capita, 2022 (panel a)",
+       "unit": "m³/person/year, total renewable water resources per capita, 2022",
        "sourceRef": "fao-aquastat"
       },
       {
        "label": "Ethiopia",
        "value": 973,
-       "unit": "m³/person/year, total renewable water resources per capita, 2022 (panel a)",
+       "unit": "m³/person/year, total renewable water resources per capita, 2022",
        "sourceRef": "fao-aquastat"
       },
       {
        "label": "Brazil",
        "value": 41116,
-       "unit": "m³/person/year, total renewable water resources per capita, 2022 (panel a)",
+       "unit": "m³/person/year, total renewable water resources per capita, 2022",
        "sourceRef": "fao-aquastat"
       }
      ],
-     "chartNote": "Panel (a) is shaded for the eight highlighted countries only; all other countries are unshaded for lack of a joined value, not because their value is zero. Panel (a) values, total renewable water resources per capita 2022 (FAO AQUASTAT, CC BY 4.0): Saudi Arabia 75, Egypt 511, Ethiopia 973, Pakistan 1,013, Nigeria 1,283, India 1,341, Democratic Republic of the Congo 12,530, Brazil 41,116 m³/person/year. Panel (b) values are listed here rather than shaded, because the two panels measure different quantities and must never be merged; its values, safely managed drinking water 2022 (WHO/UNICEF JMP via WHO, CC BY 4.0), are: Democratic Republic of the Congo 11.6%, Ethiopia 12.9%, Nigeria 28.9%, Pakistan 45.0%, India 73.0%, Egypt 77.7%, Brazil 87.1%; Saudi Arabia has no 2022 estimate in the series (no data, not zero). Read the panels separately: Egypt and Saudi Arabia are physically scarce on panel (a) yet Egypt reports high safely-managed coverage on panel (b), while the Democratic Republic of the Congo is water-rich per person (12,530 m³/person/year) yet low on safely managed access, and Ethiopia is below the 1,000 m³/person/year scarcity line (973) and also low on safely managed access.",
+     "chartNote": "The renewable-water values are shaded for the eight highlighted countries only; all other countries are unshaded because no value is shown for them, not because their value is zero. Shaded values, total renewable water resources per capita 2022 (FAO AQUASTAT, CC BY 4.0): Saudi Arabia 75, Egypt 511, Ethiopia 973, Pakistan 1,013, Nigeria 1,283, India 1,341, Democratic Republic of the Congo 12,530, Brazil 41,116 m³/person/year. Safely managed values are listed here rather than shaded, because the two quantities measure different things and must never be merged; those values, safely managed drinking water 2022 (WHO/UNICEF JMP via WHO, CC BY 4.0), are: Democratic Republic of the Congo 11.6%, Ethiopia 12.9%, Nigeria 28.9%, Pakistan 45.0%, India 73.0%, Egypt 77.7%, Brazil 87.1%; Saudi Arabia has no 2022 estimate in the series (no data, not zero). Read the two quantities separately: Egypt and Saudi Arabia are physically scarce on renewable water per person, yet Egypt reports high safely-managed coverage, while the Democratic Republic of the Congo is water-rich per person (12,530 m³/person/year) yet low on safely managed access, and Ethiopia is below the 1,000 m³/person/year scarcity line (973) and also low on safely managed access.",
      "displayNames": {
       "Dem. Rep. Congo": "Democratic Republic of the Congo"
      },
-     "altText": "Physical and economic scarcity are different maps. Dry, populous, irrigated regions show physical scarcity; access deficits concentrate where infrastructure and finance fail, often in wetter regions. The two panels must be read separately: one maps renewable water per person, the other the share of people with safely managed drinking water, and a country can rank very differently on the two. Panel (a), total renewable water resources per capita 2022 in m³/person/year (FAO AQUASTAT), is shaded for the eight highlighted countries: Saudi Arabia 75, Egypt 511, Ethiopia 973, Pakistan 1,013, Nigeria 1,283, India 1,341, Democratic Republic of the Congo 12,530, Brazil 41,116. Panel (b), safely managed drinking water 2022 (WHO/UNICEF JMP), is stated in text because only one layer is shaded: Democratic Republic of the Congo 11.6%, Ethiopia 12.9%, Nigeria 28.9%, Pakistan 45.0%, India 73.0%, Egypt 77.7%, Brazil 87.1%, Saudi Arabia no 2022 estimate. Other countries are unshaded for lack of a joined value, not zero."
+     "altText": "Physical scarcity is shaded; economic access is listed, not mapped. Dry, populous, irrigated regions show physical scarcity; access deficits concentrate where infrastructure and finance fail, often in wetter regions. The shaded values and the listed access values must be read separately: shading shows renewable water per person, the list gives the share of people with safely managed drinking water, and a country can rank very differently on the two. Panel (a), total renewable water resources per capita 2022 in m³/person/year (FAO AQUASTAT), is shaded for the eight highlighted countries: Saudi Arabia 75, Egypt 511, Ethiopia 973, Pakistan 1,013, Nigeria 1,283, India 1,341, Democratic Republic of the Congo 12,530, Brazil 41,116. Safely managed drinking water 2022 (WHO/UNICEF JMP) is stated in text as a list, not shaded: Democratic Republic of the Congo 11.6%, Ethiopia 12.9%, Nigeria 28.9%, Pakistan 45.0%, India 73.0%, Egypt 77.7%, Brazil 87.1%, Saudi Arabia no 2022 estimate. Other countries are unshaded because no value is shown for them, not because their value is zero. Chart values: Pakistan: 1013 m³/person/year, total renewable water resources per capita, 2022 (panel a); India: 1341 m³/person/year, total renewable water resources per capita, 2022 (panel a); Nigeria: 1283 m³/person/year, total renewable water resources per capita, 2022 (panel a); Dem. Rep. Congo: 12530 m³/person/year, total renewable water resources per capita, 2022 (panel a); Brazil: 41116 m³/person/year, total renewable water resources per capita, 2022 (panel a). Highlighted: Saudi Arabia, Egypt, Pakistan, India, Nigeria, Dem. Rep. Congo, Ethiopia, Brazil.",
+     "accessibility": "Highlighted countries are named in the alt text and caption and must not be identified by colour alone; small states use a point marker or inset where stated."
     },
     {
      "id": "u6-monthly-scarcity-chart",
@@ -3102,8 +3152,8 @@
      "projection": "Not applicable (chart/diagram; no map projection)",
      "normalization": "People affected, in billions, absolute counts; monthly versus year-round severe scarcity",
      "classBreaks": "No class breaks; two labelled bars",
-     "claim": "About four billion people face severe scarcity at least one month a year; about half a billion face it year-round.",
-     "boundaryPolicy": "Not applicable: this is a pure diagram or chart with no map panel, so no geographic boundaries are drawn and boundary policy A has no geometry to govern.",
+     "claim": "In Mekonnen and Hoekstra’s 1996-2005 model period, about four billion people faced severe scarcity at least one month a year and about half a billion year-round; these are modelled period values, not a current headcount.",
+     "boundaryPolicy": "Not applicable: this is a diagram or chart with no map panel, so no geographic boundaries are drawn.",
      "sourceRefs": [
       "mekonnen-hoekstra-2016"
      ],
@@ -3121,7 +3171,8 @@
        "sourceRef": "mekonnen-hoekstra-2016"
       }
      ],
-     "altText": "Scarcity is seasonal for most people affected. About four billion people face severe scarcity at least one month a year; about half a billion face it year-round. Chart values: Severe scarcity at least one month per year: 4.0 billion people; Severe scarcity year-round: 0.5 billion people."
+     "altText": "Scarcity is seasonal for most people affected. In Mekonnen and Hoekstra’s 1996-2005 model period, about four billion people faced severe scarcity at least one month a year and about half a billion year-round; these are modelled period values, not a current headcount. Chart values: Severe scarcity at least one month per year: 4.0 billion people; Severe scarcity year-round: 0.5 billion people.",
+     "accessibility": "All chart values are labelled directly in the alt text; no information is carried by colour alone. Where units differ, values are shown in separate labelled panels and bar lengths are not comparable."
     }
    ],
    "cards": [
@@ -3200,17 +3251,17 @@
     {
      "question": "A wet region where rural households walk hours to unprotected sources mainly faces:",
      "options": [
+      "Scarcity caused only by desalination shortages",
       "Absolute scarcity under the Falkenmark threshold",
       "Economic scarcity from failed delivery and finance",
-      "Physical scarcity from overdrawn renewable supply",
-      "Scarcity caused only by desalination shortages"
+      "Physical scarcity from overdrawn renewable supply"
      ],
-     "answerIndex": 1,
+     "answerIndex": 2,
      "explanation": "Water exists but infrastructure and institutions do not deliver safe access — the definition of economic scarcity.",
-     "claimRef": "Measuring scarcity without lying with averages",
-     "mapRef": "u6-scarcity-types",
+     "claimRef": "water-scarcity-access:economic-scarcity-water-present-access-absent",
      "sourceRefs": [
-      "fao-sdg642"
+      "who-jmp-2024",
+      "mekonnen-hoekstra-2016"
      ]
     },
     {
@@ -3223,100 +3274,106 @@
      ],
      "answerIndex": 2,
      "explanation": "800 is below the 1,000 scarcity threshold and above the 500 absolute-scarcity threshold.",
-     "claimRef": "Falkenmark indicator",
+     "claimRef": "water-scarcity-access:measuring-scarcity-without-lying-with-averages",
      "sourceRefs": [
-      "fao-aquastat"
+      "mekonnen-hoekstra-2016",
+      "un-wwdr-2024"
      ]
     },
     {
      "question": "Monthly scarcity assessment changed the picture mainly by showing that:",
      "options": [
-      "Annual averages overstate scarcity in monsoon regions of Asia",
-      "Seasonal scarcity affects far more people than year-round",
       "Scarcity exists only in the driest desert countries",
-      "No one faces scarcity for a full calendar year"
+      "No one faces scarcity for a full calendar year",
+      "Annual averages overstate scarcity in monsoon regions of Asia",
+      "Seasonal scarcity affects far more people than year-round"
      ],
-     "answerIndex": 1,
-     "explanation": "About four billion face severe scarcity at least one month yearly, versus about half a billion year-round.",
-     "claimRef": "Measuring scarcity without lying with averages",
+     "answerIndex": 3,
+     "explanation": "In the 1996-2005 model period, about four billion faced severe scarcity at least one month yearly, versus about half a billion year-round.",
+     "claimRef": "water-scarcity-access:measuring-scarcity-without-lying-with-averages",
      "mapRef": "u6-monthly-scarcity-chart",
      "sourceRefs": [
-      "mekonnen-hoekstra-2016"
+      "mekonnen-hoekstra-2016",
+      "un-wwdr-2024"
      ]
     },
     {
      "question": "Which problem can added dam storage not directly remedy?",
      "options": [
-      "Seasonal river flow arriving in the wrong months",
       "Dry-season shortages in a regulated irrigation scheme",
       "Broken rural water points and unmaintained networks",
-      "Flood peaks that exceed downstream channel capacity"
+      "Flood peaks that exceed downstream channel capacity",
+      "Seasonal river flow arriving in the wrong months"
      ],
-     "answerIndex": 2,
+     "answerIndex": 1,
      "explanation": "Broken distribution is economic/access scarcity: maintenance, finance and delivery systems are the remedy, and added storage does not fix broken water points. The other options are timing or capacity problems storage can directly address.",
-     "claimRef": "Responses matched to the diagnosis",
+     "claimRef": "water-scarcity-access:responses-matched-to-the-diagnosis",
      "sourceRefs": [
+      "who-jmp-2024",
       "mekonnen-hoekstra-2016"
      ]
     },
     {
      "question": "National per-capita availability maps mislead most when:",
      "options": [
-      "Population is evenly spread across the whole territory",
       "Renewable water data are reported every single year",
       "Internal contrasts and seasonality are large and hidden",
-      "Countries are small and climatically uniform inside"
+      "Countries are small and climatically uniform inside",
+      "Population is evenly spread across the whole territory"
      ],
-     "answerIndex": 2,
+     "answerIndex": 1,
      "explanation": "Averages bury dry interiors, wet coasts, and dry seasons inside one national number.",
-     "claimRef": "Measuring scarcity without lying with averages",
+     "claimRef": "water-scarcity-access:measuring-scarcity-without-lying-with-averages",
      "sourceRefs": [
+      "mekonnen-hoekstra-2016",
       "un-wwdr-2024"
      ]
     },
     {
      "question": "Cape Town's Day Zero crisis is instructive because it showed:",
      "options": [
-      "Desalination alone ended the emergency within weeks of drought",
-      "Wealthy cities cannot experience water scarcity",
+      "Desalination alone ended the emergency that summer",
+      "Wealthy cities with large reservoirs cannot experience water scarcity",
       "Drought had no role in the city's water emergency",
       "Demand cuts under restrictions can halve consumption quickly"
      ],
      "answerIndex": 3,
      "explanation": "Emergency restrictions roughly halved use, showing rapid demand reduction under restrictions — not, by itself, a price-elasticity estimate — with uneven burdens across neighbourhoods.",
-     "claimRef": "Measuring scarcity without lying with averages",
+     "claimRef": "water-scarcity-access:who-gets-water-allocation-inside-societies",
      "sourceRefs": [
-      "mekonnen-hoekstra-2016"
+      "mekonnen-hoekstra-2016",
+      "un-wwdr-2024"
      ]
     },
     {
      "question": "Importing grain to relieve domestic water stress works through:",
      "options": [
-      "Pumping fossil groundwater beneath foreign deserts",
       "Virtual water embedded in traded food products",
       "Desalinating seawater at the importing country's ports",
-      "Raising rainfall over domestic farmland each season"
+      "Raising rainfall over domestic farmland each season",
+      "Pumping fossil groundwater beneath foreign deserts"
      ],
-     "answerIndex": 1,
+     "answerIndex": 0,
      "explanation": "Food trade moves embedded water; importing grain spares domestic irrigation water while creating dependence.",
-     "claimRef": "Virtual water",
+     "claimRef": "water-scarcity-access:responses-matched-to-the-diagnosis",
      "sourceRefs": [
-      "fao-sdg642"
+      "un-wwdr-2024"
      ]
     },
     {
      "question": "Ecosystems usually lose first under physical scarcity where they:",
      "options": [
-      "Consume more water than irrigation in every basin",
-      "Are always located downstream of national borders",
       "Hold no protected environmental-flow allocation",
-      "Require desalinated water to survive dry seasons"
+      "Require desalinated water to survive dry seasons",
+      "Consume more water than irrigation in every basin",
+      "Are always located downstream of national borders"
      ],
-     "answerIndex": 2,
+     "answerIndex": 0,
      "explanation": "Without protected environmental-flow allocations, ecosystems receive the residual, which vanishes first in drought; legally specified environmental entitlements, where they exist, are the counterexample.",
-     "claimRef": "Who gets water: allocation inside societies",
+     "claimRef": "water-scarcity-access:physical-scarcity-when-the-account-is-overdrawn",
      "sourceRefs": [
-      "mekonnen-hoekstra-2016"
+      "mekonnen-hoekstra-2016",
+      "ipcc-ar6-wg2"
      ]
     }
    ],
@@ -3354,7 +3411,7 @@
    ],
    "code": {
     "language": "python",
-    "snippet": "def scarcity(renewable_km3, env_flow_km3, demand_km3, population):\n    per_capita = renewable_km3 * 1e9 / population\n    ratio = demand_km3 / (renewable_km3 - env_flow_km3)\n    return per_capita, round(ratio, 2)\n\nprint(scarcity(12, 3, 10, 8_000_000))  # (1500.0, 1.11)",
+    "snippet": "def scarcity(renewable_km3, env_flow_km3, demand_km3, population): per_capita = renewable_km3 * 1e9 / population ratio = demand_km3 / (renewable_km3 - env_flow_km3) return per_capita, round(ratio, 2) print(scarcity(12, 3, 10, 8_000_000)) # (1500.0, 1.11)",
     "sourceRefs": [
      "synthesis"
     ]
@@ -3375,7 +3432,7 @@
     {
      "id": "un-wwdr-2024",
      "citation": "UNESCO, on behalf of UN-Water (2024) United Nations World Water Development Report 2024: Water for Prosperity and Peace.",
-     "locator": "Chapters on water scarcity, transboundary cooperation, and water and peace",
+     "locator": "UN World Water Development Report 2024 (Water for Prosperity and Peace), executive summary and Ch. 8 (Regional perspectives)",
      "vintage": "2024 report"
     },
     {
@@ -3393,14 +3450,14 @@
     {
      "id": "davie-quinn-2019",
      "citation": "Davie, T. and Quinn, N. W. T. (2019) Fundamentals of Hydrology, 3rd ed. Routledge.",
-     "locator": "Chapters on the hydrological cycle, catchment hydrology, groundwater, and water resources management",
+     "locator": "Ch. 11 (Water Resources in a Changing World), Fundamentals of Hydrology, 3rd edition",
      "vintage": "2019 edition"
     },
     {
      "id": "natural-earth",
-     "citation": "Natural Earth, 1:110m Cultural and Physical Vectors (countries, rivers, lakes).",
-     "locator": "Admin-0 countries, rivers and lake centerlines, lakes polygons",
-     "vintage": "Version 5.1.1"
+     "citation": "Natural Earth 110m Admin 0 Countries (public domain).",
+     "locator": "Admin 0 Countries basemap.",
+     "vintage": "Public domain terms; basemap edition not recorded in the source content, so no version number is cited."
     },
     {
      "id": "fao-sdg642",
@@ -3410,14 +3467,15 @@
     },
     {
      "id": "who-jmp-2024",
-     "citation": "WHO/UNICEF Joint Monitoring Programme (2024) Progress on household drinking water, sanitation and hygiene 2000–2022; WHO data.who.int indicator WSH_WATER_SAFELY_MANAGED (SDG 6.1.1).",
+     "citation": "WHO/UNICEF Joint Monitoring Programme (2023) Progress on household drinking water, sanitation and hygiene 2000–2022: special focus on gender; WHO data.who.int indicator WSH_WATER_SAFELY_MANAGED (SDG 6.1.1).",
      "locator": "Proportion of population using safely managed drinking-water services, percent, 2022 estimate year",
-     "vintage": "2024 release; estimates to 2022"
+     "vintage": "2023 report (published 5 July 2023); estimates to 2022. Safely managed values in the figure are the 2022 estimates as published by WHO."
     },
     {
      "id": "synthesis",
      "citation": "Original illustrative examples constructed for this unit (teaching data, not measured values).",
-     "locator": "Constructed material in this unit: the original code snippet and its illustrative input values; figures are illustrative teaching data, not measured values."
+     "locator": "Constructed material in this unit: the original code snippet and its illustrative input values; figures are illustrative teaching data, not measured values.",
+     "vintage": "Constructed for this unit; no external dataset vintage"
     }
    ],
    "lecture": {
@@ -3558,18 +3616,18 @@
     },
     {
      "heading": "Flow regime, fisheries, and floodplains",
-     "body": "Ecosystems read the hydrograph's shape, not its annual total. Dams flatten flood peaks, raise dry-season flows for hydropower or irrigation, and can impose rapid daily fluctuations for peaking power — each change rewriting habitat. Floodplain fisheries of the Mekong, Amazon, Niger, and Zambezi depend on inundation timing; migratory fish need passage that most large dams block, from Mekong catfish to salmon on the Columbia and Mekong's tributary dams in Laos and Cambodia that sever spawning migrations. Grill and colleagues mapped the world's rivers and found only about 37 percent of rivers longer than 1,000 km remain free-flowing over their entire length, and only about 23 percent flow uninterrupted to the ocean, with fragmentation concentrated in densely populated, dammed regions and the last free-flowing giants in the Amazon, Congo, and Arctic basins. Environmental-flow releases — managed floods below dams on the Colorado, Zambezi, and Snowy rivers — partly restore cues and sediment movement, but they require giving up some storage or power, which is why they are negotiated, monitored, and argued over rather than automatic.",
+     "body": "Ecosystems read the hydrograph's shape, not its annual total. Dams flatten flood peaks, raise dry-season flows for hydropower or irrigation, and can impose rapid daily fluctuations for peaking power — each change rewriting habitat. Migratory fish are severed from spawning grounds: Mekong catfish by tributary dams in Laos and Cambodia, and salmon on the Columbia by mainstem dams. Grill and colleagues mapped the world's rivers and found only about 37 percent of rivers longer than 1,000 km remain free-flowing over their entire length, and only about 23 percent flow uninterrupted to the ocean, with fragmentation concentrated in densely populated, dammed regions and the last free-flowing giants in the Amazon, Congo, and Arctic basins. Environmental-flow releases — managed floods below dams on the Colorado, Zambezi, and Snowy rivers — partly restore cues and sediment movement, but they require giving up some storage or power, which is why they are negotiated, monitored, and argued over rather than automatic.",
      "sourceRefs": [
       "grill-2019",
-      "syvitski-2009"
+      "davie-quinn-2019"
      ]
     },
     {
      "heading": "People displaced, benefits uneven",
-     "body": "Reservoirs flood homes and farmland: large dams have displaced tens of millions of people worldwide, with resettlement outcomes ranging from planned towns with services to impoverishment where compensation, land, and livelihoods were not restored — the record of India's Narmada projects, China's Three Gorges resettlement of well over a million people, and Ghana's Akosombo dam each debated in those terms. Downstream, flood-recession farmers and fishers lose the pulse their livelihoods track, while upstream and urban beneficiaries gain power and water; within countries as between them, dams redistribute. Dam safety is the tail risk: ageing structures, extreme floods beyond design assumptions, and seismicity demand inspection and, in some cases, removal. The United States now removes more dams than it builds in many years, mostly small obsolete structures, with landmark removals on the Elwha and Klamath rivers restoring salmon habitat — evidence that decommissioning belongs in the same appraisal framework as construction, comparing services, costs, and river recovery over decades.",
+     "body": "Reservoirs flood homes and farmland: large dams have displaced tens of millions of people worldwide, with resettlement outcomes ranging from planned towns with services to impoverishment where compensation, land, and livelihoods were not restored — the record of India's Narmada projects, China's Three Gorges resettlement of well over a million people, and Ghana's Akosombo dam each debated in those terms. Downstream, flood-recession farmers and fishers lose the pulse their livelihoods track, while upstream and urban beneficiaries gain power and water; within countries as between them, dams redistribute. Dam safety is the tail risk: ageing structures, extreme floods beyond design assumptions, and seismicity demand inspection and, in some cases, removal. The United States now removes more dams than it builds in many years, mostly small obsolete structures, with the landmark removal of the four lower Klamath dams, completed in October 2024, restoring salmon habitat — evidence that decommissioning belongs in the same appraisal framework as construction, comparing services, costs, and river recovery over decades.",
      "sourceRefs": [
-      "klamath-renewal-2024",
-      "wcd-2000"
+      "wcd-2000",
+      "klamath-renewal-2024"
      ]
     },
     {
@@ -3601,14 +3659,14 @@
      "term": "Sediment trapping",
      "definition": "Deposition of river sediment in a reservoir, shortening its life and starving downstream reaches and deltas.",
      "sourceRefs": [
-      "syvitski-2009"
+      "davie-quinn-2019"
      ]
     },
     {
      "term": "Hungry water",
      "definition": "Sediment-depleted flow below a dam that erodes bed and banks to regain its load.",
      "sourceRefs": [
-      "syvitski-2009"
+      "davie-quinn-2019"
      ]
     },
     {
@@ -3634,7 +3692,7 @@
     },
     {
      "term": "Cumulative impact",
-     "definition": "Combined effect of many projects on one river system, exceeding the sum assessed project by project.",
+     "definition": "Combined effect of many projects on one river system; it can exceed the sum assessed project by project when projects interact, but need not.",
      "sourceRefs": [
       "davie-quinn-2019"
      ]
@@ -3652,14 +3710,14 @@
      "id": "u7-free-flowing",
      "title": "Remaining free-flowing long rivers: locator and global shares",
      "kind": "locator",
-     "dataSource": "Peer-reviewed assessment: Grill et al. (2019) river connectivity status; Natural Earth basemap (version 5.1.1)",
+     "dataSource": "Peer-reviewed assessment: Grill et al. (2019) river connectivity status; Natural Earth basemap",
      "license": "Original chart of published factual values from the cited paper/report; its text and figures are not reproduced. Natural Earth basemap public domain where a locator is shown",
      "attribution": "Basemap and hydrography: Natural Earth (public domain). Data: Grill et al. (2019).",
      "projection": "Equal Earth (EPSG:8857), equal-area",
      "normalization": "River reaches classified by connectivity status; no per-capita normalization — status is a property of the reach, stated in legend",
-     "classBreaks": "No numeric class breaks; categorical classes (free-flowing over full length; interrupted) with disclosed definition for rivers longer than 1,000 km. Categories have no numeric endpoints, so inclusivity does not apply",
+     "classBreaks": "No class breaks and no country classes. The chart gives two published global shares for rivers longer than 1,000 km; highlighted countries locate remnant and fragmented river regions only, and no river-reach layer is drawn.",
      "claim": "About 37% of rivers longer than 1,000 km remain free-flowing throughout (charted); highlighted countries locate the Amazon, Congo and Arctic remnants and fragmented Asian rivers; no river-reach layer is drawn.",
-     "boundaryPolicy": "Boundary policy A: United Nations cartographic presentation governs as the reference. The basemap geometry is Natural Earth 1:110m Admin-0 (a de facto depiction) presented following that presentation; where a contested-status polygon is in frame (including Western Sahara, Kosovo, Taiwan, Palestine, Cyprus and Somaliland where in frame) it carries a dashed outline and hatching, and a dashed control line for the Kashmir Line of Control and dashed schematic claim lines for Crimea, Donetsk, Luhansk, Kherson and Zaporizhzhia are drawn where in frame, not as surveyed boundaries. Antarctic territorial claim sectors are not drawn. Small states too small to read as polygons are shown by labelled point markers. Display names follow UN usage, with join keys kept separate. Competing positions are attributed in prose; boundaries and names shown imply no endorsement, acceptance, or opinion on legal status.",
+     "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill does not extend across it) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea and the four claimed oblasts take Ukraine's fill and highlight, never Russia's. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
      "sourceRefs": [
       "grill-2019",
       "natural-earth"
@@ -3688,21 +3746,22 @@
        "sourceRef": "grill-2019"
       }
      ],
-     "chartNote": "No country shading is drawn in this locator. The named dataset (Grill et al. 2019) classifies river reaches by connectivity status; status is a property of the reach, not of the country it crosses, so no country value is joined. The chart values are the published global shares only. Highlighted countries locate the Amazon, Congo and Arctic remnants and fragmented Asian river regions.",
-     "altText": "Remaining free-flowing long rivers: locator and global shares. About 37% of rivers longer than 1,000 km remain free-flowing throughout (charted); highlighted countries locate the Amazon, Congo and Arctic remnants and fragmented Asian rivers; no river-reach layer is drawn. Chart values: Long rivers free-flowing over entire length: 37 percent of rivers over 1,000 km; Long rivers uninterrupted to the ocean: 23 percent of rivers over 1,000 km."
+     "chartNote": "No country shading is drawn in this locator. Grill et al. (2019) classify river reaches by connectivity status; status is a property of the reach, not of the country it crosses. The chart values are the published global shares only. Highlighted countries locate the Amazon, Congo and Arctic remnants and fragmented Asian river regions: Brazil and Peru (Amazon), Dem. Rep. Congo (Congo), Russia and Canada (Arctic), China, Laos and Cambodia (fragmented Asian rivers).",
+     "altText": "Remaining free-flowing long rivers: locator and global shares. About 37% of rivers longer than 1,000 km remain free-flowing throughout (charted); highlighted countries locate the Amazon, Congo and Arctic remnants and fragmented Asian rivers; no river-reach layer is drawn. Chart values: Long rivers free-flowing over entire length: 37 percent of rivers over 1,000 km; Long rivers uninterrupted to the ocean: 23 percent of rivers over 1,000 km. Highlighted: Brazil, Peru, Dem. Rep. Congo, Russia, Canada, China, Laos, Cambodia.",
+     "accessibility": "Highlighted countries are named in the alt text and caption and must not be identified by colour alone; small states use a point marker or inset where stated."
     },
     {
      "id": "u7-delta-sediment",
      "title": "Deltas sinking under sediment starvation",
      "kind": "locator",
-     "dataSource": "Natural Earth 1:110m countries (version 5.1.1); delta assessment from Syvitski et al. (2009)",
+     "dataSource": "Natural Earth 110m countries; delta assessment from Syvitski et al. (2009)",
      "license": "Public domain (Natural Earth); case selection and labels are original to this unit",
      "attribution": "Basemap and hydrography: Natural Earth (public domain). Data: Syvitski et al. (2009).",
      "projection": "Natural Earth projection; categorical highlights only, no area comparison claimed",
      "normalization": "Categorical highlight of delta-hosting countries; subsidence rates not encoded by colour. Country highlights are locators only; they do not encode the phenomenon's extent, rate or magnitude.",
-     "classBreaks": "No class breaks; labelled deltas (Nile, Mekong, Ganges-Brahmaputra, Irrawaddy, Mississippi)",
-     "claim": "Trapped sediment, extraction, and compaction sink deltas that dams and diversions no longer rebuild.",
-     "boundaryPolicy": "Boundary policy A: United Nations cartographic presentation governs as the reference. The basemap geometry is Natural Earth 1:110m Admin-0 (a de facto depiction) presented following that presentation; where a contested-status polygon is in frame (including Western Sahara, Kosovo, Taiwan, Palestine, Cyprus and Somaliland where in frame) it carries a dashed outline and hatching, and a dashed control line for the Kashmir Line of Control and dashed schematic claim lines for Crimea, Donetsk, Luhansk, Kherson and Zaporizhzhia are drawn where in frame, not as surveyed boundaries. Antarctic territorial claim sectors are not drawn. Small states too small to read as polygons are shown by labelled point markers. Display names follow UN usage, with join keys kept separate. Competing positions are attributed in prose; boundaries and names shown imply no endorsement, acceptance, or opinion on legal status.",
+     "classBreaks": "No class breaks. Locator assignment: Nile Delta — Egypt; Mekong Delta — Vietnam; Ganges-Brahmaputra Delta — Bangladesh; Irrawaddy Delta — Myanmar; Mississippi Delta — United States of America. Delta extents are not drawn.",
+     "claim": "Trapped sediment, extraction, and compaction sink deltas that dams and diversions no longer rebuild. Highlights are locators only; extents are not drawn.",
+     "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill does not extend across it) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea and the four claimed oblasts take Ukraine's fill and highlight, never Russia's. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
      "sourceRefs": [
       "syvitski-2009",
       "natural-earth"
@@ -3714,7 +3773,8 @@
       "Myanmar",
       "United States of America"
      ],
-     "altText": "Deltas sinking under sediment starvation. Trapped sediment, extraction, and compaction sink deltas that dams and diversions no longer rebuild. Highlighted: Egypt, Vietnam, Bangladesh, Myanmar, United States of America."
+     "altText": "Deltas sinking under sediment starvation. Trapped sediment, extraction, and compaction sink deltas that dams and diversions no longer rebuild. Highlighted: Egypt, Vietnam, Bangladesh, Myanmar, United States of America.",
+     "accessibility": "Highlighted countries are named in the alt text and caption and must not be identified by colour alone; small states use a point marker or inset where stated."
     }
    ],
    "cards": [
@@ -3775,7 +3835,7 @@
      ]
     },
     {
-     "front": "What do Elwha and Klamath removals demonstrate?",
+     "front": "What do the Klamath dam removals demonstrate?",
      "back": "Decommissioning can restore habitat and river processes; removal belongs in appraisal alongside construction.",
      "sourceRefs": [
       "klamath-renewal-2024",
@@ -3795,16 +3855,16 @@
      "question": "A delta below a new mainstream dam is expected to shrink mainly because:",
      "options": [
       "Reservoir water is too cold for delta agriculture and fisheries",
-      "Tides immediately stop reaching the delta coast",
+      "Tides stop reaching the delta coast",
       "Fish migrations carry sediment away from the shore",
       "Trapped sediment no longer rebuilds it against subsidence"
      ],
      "answerIndex": 3,
      "explanation": "Sediment trapping starves deltas while compaction and sea-level rise continue, so land is lost.",
-     "claimRef": "Sediment trapping",
-     "mapRef": "u7-delta-sediment",
+     "claimRef": "dams-diversions-downstream-costs:sediment-the-downstream-cost-that-arrives-slowly",
      "sourceRefs": [
-      "syvitski-2009"
+      "syvitski-2009",
+      "davie-quinn-2019"
      ]
     },
     {
@@ -3817,10 +3877,11 @@
      ],
      "answerIndex": 3,
      "explanation": "About 37% of rivers over 1,000 km remain free-flowing throughout, with remnants in Amazon, Congo, and Arctic basins.",
-     "claimRef": "Free-flowing river",
+     "claimRef": "dams-diversions-downstream-costs:flow-regime-fisheries-and-floodplains",
      "mapRef": "u7-free-flowing",
      "sourceRefs": [
-      "grill-2019"
+      "grill-2019",
+      "davie-quinn-2019"
      ]
     },
     {
@@ -3833,24 +3894,25 @@
      ],
      "answerIndex": 0,
      "explanation": "Managed floods use water and timing that could otherwise serve irrigation or peaking power, hence negotiation.",
-     "claimRef": "Environmental flow release",
+     "claimRef": "dams-diversions-downstream-costs:flow-regime-fisheries-and-floodplains",
      "sourceRefs": [
+      "grill-2019",
       "davie-quinn-2019"
      ]
     },
     {
      "question": "Judging the tenth dam on a river by single-project assessment understates:",
      "options": [
-      "The number of countries sharing the river basin",
-      "Rainfall totals across the entire drainage basin",
-      "The electricity output of the first dam upstream in the cascade",
+      "The number of countries, languages and agencies sharing the basin",
+      "Rainfall totals, evaporation losses and seasonal timing across the basin",
+      "The electricity output, storage volume and flood capacity of the first dam",
       "Cumulative fragmentation, sediment, and fishery effects"
      ],
      "answerIndex": 3,
      "explanation": "Cascade effects compound; basin-scale cumulative assessment is required.",
-     "claimRef": "Cumulative impact",
+     "claimRef": "dams-diversions-downstream-costs:deciding-appraisal-beyond-the-dam-site",
      "sourceRefs": [
-      "syvitski-2009"
+      "wcd-2000"
      ]
     },
     {
@@ -3863,23 +3925,23 @@
      ],
      "answerIndex": 1,
      "explanation": "Trapped silt consumes storage; finite life and decommissioning belong in the economics.",
-     "claimRef": "Deciding: appraisal beyond the dam site",
+     "claimRef": "dams-diversions-downstream-costs:deciding-appraisal-beyond-the-dam-site",
      "sourceRefs": [
-      "klamath-renewal-2024",
-      "wcd-2000"
+      "wcd-2000",
+      "davie-quinn-2019"
      ]
     },
     {
-     "question": "A fair dam appraisal must place inside the ledger:",
+     "question": "Which addition to a dam appraisal brings in the downstream and social costs that a project-only ledger omits?",
      "options": [
-      "Construction cost, completion date and financing terms",
+      "Construction cost, completion date, financing terms and power sales",
       "Sediment, fisheries, resettlement, and alternatives",
-      "Benefits accruing to the dam-owning state and utility",
-      "Megawatts generated and hectares irrigated each year"
+      "Benefits to the dam-owning state, the utility and urban consumers",
+      "Megawatts generated, hectares irrigated and jobs created each year"
      ],
      "answerIndex": 1,
      "explanation": "Widened appraisal counts downstream and social costs and compares portfolios of alternatives.",
-     "claimRef": "Deciding: appraisal beyond the dam site",
+     "claimRef": "dams-diversions-downstream-costs:deciding-appraisal-beyond-the-dam-site",
      "sourceRefs": [
       "wcd-2000"
      ]
@@ -3894,22 +3956,22 @@
      ],
      "answerIndex": 1,
      "explanation": "Demand-following releases strand organisms and erode banks through unnatural daily cycles.",
-     "claimRef": "Hydropeaking",
+     "claimRef": "dams-diversions-downstream-costs:flow-regime-fisheries-and-floodplains",
      "sourceRefs": [
-      "syvitski-2009"
+      "davie-quinn-2019"
      ]
     },
     {
-     "question": "Dam removal on the Elwha and Klamath shows that:",
+     "question": "Dam removal on the Klamath shows that:",
      "options": [
-      "Every large dam worldwide should be removed at once now",
+      "Every large dam worldwide should be removed immediately",
       "Water supply never depends on existing reservoirs",
       "Decommissioning can restore habitat and river processes",
       "Stored sediment needs no management during removal"
      ],
      "answerIndex": 2,
-     "explanation": "The Elwha removals and the four lower Klamath dam removals, completed in October 2024, reopened salmon habitat and river processes; they argue for case-by-case appraisal, not universal removal.",
-     "claimRef": "Dam decommissioning",
+     "explanation": "The four lower Klamath dam removals, completed in October 2024, reopened salmon habitat and river processes; they argue for case-by-case appraisal, not universal removal.",
+     "claimRef": "dams-diversions-downstream-costs:people-displaced-benefits-uneven",
      "sourceRefs": [
       "klamath-renewal-2024"
      ]
@@ -3943,13 +4005,13 @@
     {
      "id": "davie-quinn-2019",
      "citation": "Davie, T. and Quinn, N. W. T. (2019) Fundamentals of Hydrology, 3rd ed. Routledge.",
-     "locator": "Chapters on the hydrological cycle, catchment hydrology, groundwater, and water resources management",
+     "locator": "Ch. 11 (Water Resources in a Changing World), Fundamentals of Hydrology, 3rd edition",
      "vintage": "2019 edition"
     },
     {
      "id": "un-wwdr-2024",
      "citation": "UNESCO, on behalf of UN-Water (2024) United Nations World Water Development Report 2024: Water for Prosperity and Peace.",
-     "locator": "Chapters on water scarcity, transboundary cooperation, and water and peace",
+     "locator": "UN World Water Development Report 2024 (Water for Prosperity and Peace), executive summary and Ch. 8 (Regional perspectives)",
      "vintage": "2024 report"
     },
     {
@@ -3972,9 +4034,9 @@
     },
     {
      "id": "natural-earth",
-     "citation": "Natural Earth, 1:110m Cultural and Physical Vectors (countries, rivers, lakes).",
-     "locator": "Admin-0 countries, rivers and lake centerlines, lakes polygons",
-     "vintage": "Version 5.1.1"
+     "citation": "Natural Earth 110m Admin 0 Countries (public domain).",
+     "locator": "Admin 0 Countries basemap.",
+     "vintage": "Public domain terms; basemap edition not recorded in the source content, so no version number is cited."
     },
     {
      "id": "klamath-renewal-2024",
@@ -3985,7 +4047,7 @@
     {
      "id": "wcd-2000",
      "citation": "World Commission on Dams (2000) Dams and Development: A New Framework for Decision-Making. Earthscan.",
-     "locator": "Appraisal framework: options assessment, downstream and social costs, resettlement and benefit sharing",
+     "locator": "Ch. 2 (Technical, Financial and Economic Performance), Ch. 3 (Ecosystems and Large Dams), Ch. 4 (People and Large Dams) and Ch. 6 (Decision-Making, Planning and Institutions), Dams and Development",
      "vintage": "2000 report"
     }
    ],
@@ -4063,7 +4125,7 @@
        "bullets": [
         "Tens of millions displaced worldwide",
         "Narmada, Three Gorges, Akosombo records",
-        "Ageing dams and removal: Elwha, Klamath"
+        "Ageing dams and removal: the Klamath"
        ]
       },
       {

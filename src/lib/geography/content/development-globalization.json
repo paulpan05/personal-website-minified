@@ -8,7 +8,7 @@
   "hoursNormal": 28,
   "hoursAccelerated": 7.8,
   "description": "Measuring development through GDP, HDI, and MPI construction; development theories from modernization to post-development; globalization flows and measured limits of flatness; aid, debt, and development finance including Chinese lending in Africa and Asia; poverty and inequality geographies; rural development and livelihoods; and the SDGs with indicator geographies and a causal-identification preview. Cases are global by construction, with African, Asian, Latin American, and Middle Eastern examples as core material.",
-  "boundaryPolicy": "Boundary policy A: United Nations cartographic presentation is the reference, with Natural Earth 1:110m Admin-0 geometry used as a de facto basemap depiction. Contested-status polygons named in this course—including Western Sahara, Kosovo, Taiwan, Palestine, Cyprus/Northern Cyprus and Somaliland—carry a dashed outline and hatching to mark disputed or incomplete recognition, not a settled status. Claim lines are dashed and labelled by claimant where a claim is the subject, including Russia's claimed annexations of Crimea, Donetsk, Luhansk, Kherson and Zaporizhzhia; the Kashmir Line of Control is shown separately as a control line, not as an international boundary or a claim line. Antarctic territorial claim sectors are not drawn. Small states too small to read as polygons are shown by labelled point markers. Display names generally follow UN usage, with join keys kept separate; 'Taiwan' is retained as a plain display label and is an exception to UN statistical naming. Competing positions are attributed in prose; boundaries and names shown imply no endorsement, acceptance, or opinion on legal status.",
+  "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill does not extend across it) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea and the four claimed oblasts take Ukraine's fill and highlight, never Russia's. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
   "acceleratedUnitIds": [
    "measuring-development",
    "globalization-flows-limits",
@@ -27,12 +27,12 @@
    "accelerated": true,
    "hoursNormal": 4,
    "hoursAccelerated": 2.6,
-   "entry": "Development is not directly observable, so geographers measure proxies and must know exactly how each proxy is built. Gross domestic product (GDP) per person summarises market output; the Human Development Index (HDI) combines health, schooling, and income; the Multidimensional Poverty Index (MPI) counts overlapping deprivations in health, education, and living standards. Each answers a different question, and each can move for reasons that have little to do with lives improving: a currency swing, a PPP revision, a changed goalpost, or a survey taken in a drought year. This unit takes the three measures apart, shows where their maps agree and disagree across Africa, Asia, and Latin America, and teaches you to read a ranking as an artifact of construction before treating it as a fact about places. By the end you will be able to defend a choice of measure for a stated question and to name what that choice leaves out.",
+   "entry": "Development is not directly observable, so geographers measure proxies and must know exactly how each proxy is built. Gross domestic product (GDP) per person summarises market output; the Human Development Index (HDI) combines health, schooling, and income; the Multidimensional Poverty Index (MPI) counts overlapping deprivations in health, education, and living standards. Each answers a different question, and each can move for reasons that have little to do with lives improving: a currency swing, a PPP revision, a changed goalpost, or a survey taken in a drought year. This unit takes the three measures apart, shows where the measures agree and disagree in the cases discussed, and teaches you to read a ranking as an artifact of construction before treating it as a fact about places. By the end you will be able to defend a choice of measure for a stated question and to name what that choice leaves out.",
    "study": [
     {
      "heading": "GDP per capita: output, conversion, and what markets miss",
-     "body": "GDP is the value added produced within a territory in a period; dividing by population gives GDP per capita. Two conversions then shape every map. Market exchange rates reflect traded goods and capital flows, so a depreciation can halve measured income in dollars without any local meal changing. Purchasing power parity (PPP) conversion instead prices a common basket locally, usually raising measured income in poorer economies where services and housing are cheap. The World Bank publishes both in the World Development Indicators, and the choice changes rankings materially. GDP also misses unpaid care and subsistence production, counts defensive spending after floods or illness as output, and says nothing about distribution: an oil enclave in Equatorial Guinea or a mining province in Zambia can lift the national mean while nearby households see little change. GDP per capita is therefore a measure of average market production, not of welfare, capability, or typical income.",
-     "text": "GDP is the value added produced within a territory in a period; dividing by population gives GDP per capita. Two conversions then shape every map. Market exchange rates reflect traded goods and capital flows, so a depreciation can halve measured income in dollars without any local meal changing. Purchasing power parity (PPP) conversion instead prices a common basket locally, usually raising measured income in poorer economies where services and housing are cheap. The World Bank publishes both in the World Development Indicators, and the choice changes rankings materially. GDP also misses unpaid care and subsistence production, counts defensive spending after floods or illness as output, and says nothing about distribution: an oil enclave in Equatorial Guinea or a mining province in Zambia can lift the national mean while nearby households see little change. GDP per capita is therefore a measure of average market production, not of welfare, capability, or typical income.",
+     "body": "GDP is the value added produced within a territory in a period; dividing by population gives GDP per capita. Two conversions then shape every map. Market exchange rates reflect traded goods and capital flows, so a depreciation can halve measured income in dollars without any local meal changing. Purchasing power parity (PPP) conversion instead prices a common basket locally, usually raising measured income in poorer economies where services and housing are cheap. The World Bank publishes both in the World Development Indicators, and the choice changes rankings materially. GDP excludes most unpaid household care and services from its production boundary, includes own-account production of goods such as subsistence crops in principle but often under-measures it where records are weak, and includes measured non-market government services, so it is not market output alone; counts defensive spending after floods or illness as output, and says nothing about distribution: an oil enclave in Equatorial Guinea or a mining province in Zambia can lift the national mean while nearby households see little change. GDP per capita is therefore a measure of average market production, not of welfare, capability, or typical income.",
+     "text": "GDP is the value added produced within a territory in a period; dividing by population gives GDP per capita. Two conversions then shape every map. Market exchange rates reflect traded goods and capital flows, so a depreciation can halve measured income in dollars without any local meal changing. Purchasing power parity (PPP) conversion instead prices a common basket locally, usually raising measured income in poorer economies where services and housing are cheap. The World Bank publishes both in the World Development Indicators, and the choice changes rankings materially. GDP excludes most unpaid household care and services from its production boundary, includes own-account production of goods such as subsistence crops in principle but often under-measures it where records are weak, and includes measured non-market government services, so it is not market output alone; counts defensive spending after floods or illness as output, and says nothing about distribution: an oil enclave in Equatorial Guinea or a mining province in Zambia can lift the national mean while nearby households see little change. GDP per capita is therefore a measure of average market production, not of welfare, capability, or typical income.",
      "takeaway": "GDP per capita measures average market output; conversion choice and distribution decide what its map means.",
      "sourceRefs": [
       "world-bank-wdi-2024",
@@ -41,7 +41,7 @@
     },
     {
      "heading": "HDI construction: three dimensions, goalposts, geometric mean",
-     "body": "The UNDP Human Development Index combines life expectancy at birth, mean and expected years of schooling, and gross national income per capita in PPP dollars. Each dimension is rescaled between fixed minimum and maximum goalposts, the education indicators are averaged, and the three dimension indices are combined as a geometric mean. The geometric mean matters: unlike an arithmetic mean, it penalises imbalance, so very low life expectancy cannot be fully bought off with income. Goalposts and data revisions also matter. When UNDP revises a country's life expectancy series or income conversion, its HDI and rank can shift even though nothing changed on the ground that year. Small rank differences between neighbours — say, two West African states a few thousandths apart — are well inside data uncertainty and should never be read as a meaningful league table. Read HDI as a coarse capability summary with known seams. Worked HDI logic: each dimension index is scaled between goalposts, then the three dimension indices are combined by geometric mean, so a very low health or education index cannot be fully offset by income.",
+     "body": "The UNDP Human Development Index combines life expectancy at birth, mean and expected years of schooling, and gross national income per capita in PPP dollars. Each dimension is rescaled between fixed minimum and maximum goalposts, the education indicators are averaged, and the three dimension indices are combined as a geometric mean. The geometric mean matters: unlike an arithmetic mean, it penalises imbalance, so very low life expectancy cannot be fully bought off with income. Goalposts and data revisions also matter. When UNDP revises a country's life expectancy series or income conversion, its HDI and rank can shift even though nothing changed on the ground that year. Small rank differences between neighbours — say, two West African states a few thousandths apart — are well inside data uncertainty and should never be read as a meaningful league table. Read HDI as a coarse capability summary with known seams. Worked HDI logic with illustrative dimension indices: suppose health scores 0.40, education 0.80 and income 0.80 after goalpost scaling. The geometric mean is (0.40 × 0.80 × 0.80)⅓ ≈ 0.635, below the arithmetic mean of 0.667, because the geometric mean penalises the weak health dimension; raising income to 0.90 lifts it only to about 0.660, so a geometric mean limits substitution: raising income offsets low health only partly for a given increase, although combinations with the same product give the same HDI, and a zero dimension index gives an HDI of zero. The indices here are illustrative, not a country's published values.",
      "text": "The UNDP Human Development Index combines life expectancy at birth, mean and expected years of schooling, and gross national income per capita in PPP dollars. Each dimension is rescaled between fixed minimum and maximum goalposts, the education indicators are averaged, and the three dimension indices are combined as a geometric mean. The geometric mean matters: unlike an arithmetic mean, it penalises imbalance, so very low life expectancy cannot be fully bought off with income. Goalposts and data revisions also matter. When UNDP revises a country's life expectancy series or income conversion, its HDI and rank can shift even though nothing changed on the ground that year. Small rank differences between neighbours — say, two West African states a few thousandths apart — are well inside data uncertainty and should never be read as a meaningful league table. Read HDI as a coarse capability summary with known seams.",
      "takeaway": "HDI's geometric mean penalises imbalance; small rank gaps are inside data uncertainty.",
      "sourceRefs": [
@@ -51,8 +51,8 @@
     },
     {
      "heading": "MPI construction: counting overlapping deprivations",
-     "body": "The global MPI, produced by UNDP and the Oxford Poverty and Human Development Initiative, starts from households rather than national averages. Ten indicators across health, education, and living standards carry weights summing to one, with each dimension weighted one third. A household is identified as multidimensionally poor if its weighted deprivations reach at least one third. The headline MPI multiplies incidence (the share of people poor) by intensity (the average share of deprivations among the poor), following the Alkire–Foster counting method. Because it is built from household surveys such as DHS and MICS, MPI can be mapped below national scale, revealing deprived districts inside otherwise better-off countries — northern Ghana, for example, against the south. Its limits are survey vintage, which varies by country, and indicator availability; comparing MPI values from surveys a decade apart confuses change with timing. Worked MPI example: health and education each carry one-third of total weight and living standards one-third. A person deprived in nutrition (1/6), years of schooling (1/6) and cooking fuel (1/18) has a deprivation score of 1/6+1/6+1/18=7/18≈0.389, above the one-third cutoff, so they count as multidimensionally poor; the MPI then multiplies incidence by average intensity among the poor.",
-     "text": "The global MPI, produced by UNDP and the Oxford Poverty and Human Development Initiative, starts from households rather than national averages. Ten indicators across health, education, and living standards carry weights summing to one, with each dimension weighted one third. A household is identified as multidimensionally poor if its weighted deprivations reach at least one third. The headline MPI multiplies incidence (the share of people poor) by intensity (the average share of deprivations among the poor), following the Alkire–Foster counting method. Because it is built from household surveys such as DHS and MICS, MPI can be mapped below national scale, revealing deprived districts inside otherwise better-off countries — northern Ghana, for example, against the south. Its limits are survey vintage, which varies by country, and indicator availability; comparing MPI values from surveys a decade apart confuses change with timing.",
+     "body": "The global MPI, produced by UNDP and the Oxford Poverty and Human Development Initiative, starts from households rather than national averages. Ten indicators across health, education, and living standards carry weights summing to one, with each dimension weighted one third. A household is identified as multidimensionally poor if its weighted deprivations reach at least one third. The headline MPI multiplies incidence (the share of people poor) by intensity (the average share of deprivations among the poor), following the Alkire–Foster counting method. Because it is built from household surveys such as Demographic and Health Surveys (DHS) and Multiple Indicator Cluster Surveys (MICS), MPI can be mapped below national scale, revealing deprived districts inside otherwise better-off countries — northern Ghana, for example, against the south. Its limits are survey vintage, which varies by country, and indicator availability; comparing MPI values from surveys a decade apart confuses change with timing. Worked MPI example: health and education each carry one-third of total weight and living standards one-third. A person deprived in nutrition (1/6), years of schooling (1/6) and cooking fuel (1/18) has a deprivation score of 1/6+1/6+1/18=7/18≈0.389, above the one-third cutoff, so they count as multidimensionally poor; the MPI then multiplies incidence by average intensity among the poor.",
+     "text": "The global MPI, produced by UNDP and the Oxford Poverty and Human Development Initiative, starts from households rather than national averages. Ten indicators across health, education, and living standards carry weights summing to one, with each dimension weighted one third. A household is identified as multidimensionally poor if its weighted deprivations reach at least one third. The headline MPI multiplies incidence (the share of people poor) by intensity (the average share of deprivations among the poor), following the Alkire–Foster counting method. Because it is built from household surveys such as Demographic and Health Surveys (DHS) and Multiple Indicator Cluster Surveys (MICS), MPI can be mapped below national scale, revealing deprived districts inside otherwise better-off countries — northern Ghana, for example, against the south. Its limits are survey vintage, which varies by country, and indicator availability; comparing MPI values from surveys a decade apart confuses change with timing.",
      "takeaway": "MPI counts overlapping household deprivations and can be mapped below national scale.",
      "sourceRefs": [
       "alkire-foster-2011",
@@ -97,8 +97,8 @@
     },
     {
      "heading": "Worked reading: one country, three measures",
-     "body": "Take a hypothetical lower-middle-income country whose dollar GDP per capita jumps after a currency appreciation, whose HDI is flat because life expectancy stagnated, and whose MPI fell between two surveys six years apart. The disciplined reading reports all three with vintages: market output in dollars rose for conversion reasons, capability summary did not move, and household deprivation fell over a longer window than the GDP jump. None of the three statements contradicts the others. Errors begin when one measure is silently substituted for the whole story, or when survey years are ignored to manufacture a trend. In your own work, build the small table first — measure, constructor, vintage, conversion, population — and only then write the interpretation.Ranking changes can be artifacts of revision, threshold choice or the areal unit, so a rank movement is not by itself evidence that lives changed.",
-     "text": "Take a hypothetical lower-middle-income country whose dollar GDP per capita jumps after a currency appreciation, whose HDI is flat because life expectancy stagnated, and whose MPI fell between two surveys six years apart. The disciplined reading reports all three with vintages: market output in dollars rose for conversion reasons, capability summary did not move, and household deprivation fell over a longer window than the GDP jump. None of the three statements contradicts the others. Errors begin when one measure is silently substituted for the whole story, or when survey years are ignored to manufacture a trend. In your own work, build the small table first — measure, constructor, vintage, conversion, population — and only then write the interpretation.Ranking artifacts should be checked before interpreting a rank change.",
+     "body": "Take a hypothetical lower-middle-income country whose dollar GDP per capita jumps after a currency appreciation, whose HDI is flat because life expectancy stagnated, and whose MPI fell between two surveys six years apart. The disciplined reading reports all three with vintages: measured output in dollars rose for conversion reasons, capability summary did not move, and household deprivation fell over a longer window than the GDP jump. None of the three statements contradicts the others. Errors begin when one measure is silently substituted for the whole story, or when survey years are ignored to manufacture a trend. In your own work, build the small table first — measure, constructor, vintage, conversion, population — and only then write the interpretation. Ranking changes can be artifacts of revision, threshold choice or the areal unit, so a rank movement is not by itself evidence that lives changed.",
+     "text": "Take a hypothetical lower-middle-income country whose dollar GDP per capita jumps after a currency appreciation, whose HDI is flat because life expectancy stagnated, and whose MPI fell between two surveys six years apart. The disciplined reading reports all three with vintages: measured output in dollars rose for conversion reasons, capability summary did not move, and household deprivation fell over a longer window than the GDP jump. None of the three statements contradicts the others. Errors begin when one measure is silently substituted for the whole story, or when survey years are ignored to manufacture a trend. In your own work, build the small table first — measure, constructor, vintage, conversion, population — and only then write the interpretation. Ranking artifacts should be checked before interpreting a rank change.",
      "takeaway": "Choose the measure for the question: income, HDI and MPI rank places differently because they count different deprivations and capabilities.",
      "sourceRefs": [
       "undp-hdr-2024",
@@ -112,14 +112,14 @@
      "term": "GDP per capita",
      "definition": "Value added produced in a territory divided by population; an average of market output, not typical welfare.",
      "sourceRefs": [
-      "world-bank-wdi-2024"
+      "potter-2018"
      ]
     },
     {
      "term": "Purchasing power parity (PPP)",
      "definition": "Conversion using prices of a common basket, adjusting for cheaper non-traded goods and services in poorer economies.",
      "sourceRefs": [
-      "world-bank-wdi-2024"
+      "potter-2018"
      ]
     },
     {
@@ -155,7 +155,7 @@
      "term": "Rebasing",
      "definition": "Updating national accounts to a newer base year and coverage, which can sharply revise measured GDP.",
      "sourceRefs": [
-      "world-bank-wdi-2024"
+      "potter-2018"
      ]
     },
     {
@@ -172,7 +172,7 @@
      "title": "Cases where income, health, and schooling rankings diverge (case locator; no thematic shading drawn)",
      "kind": "locator",
      "dataSource": "Natural Earth 1:110m base geometries (public domain); official statistics as cited",
-     "license": "Natural Earth public domain; indicator values redrawn with attribution to the cited source",
+     "license": "Natural Earth public domain; case selection from the cited source; no indicator values are plotted",
      "attribution": "Base geometry: Natural Earth (public domain). Data: UNDP. Human Development Report 2023–24 and HDI technical notes / global MPI release.; World Bank. World Development Indicators database.",
      "projection": "Equal Earth (equal-area), centred on 10°E",
      "normalization": "Locator/flow/diagram: no areal shading of raw counts; symbols, highlights, or labelled values only",
@@ -184,7 +184,7 @@
       "natural-earth"
      ],
      "sourceRef": "undp-hdr-2024",
-     "boundaryNote": "Boundary policy A: United Nations cartographic presentation is the reference, with Natural Earth 1:110m Admin-0 geometry used as a de facto basemap depiction. Contested-status polygons named in this course—including Western Sahara, Kosovo, Taiwan, Palestine, Cyprus/Northern Cyprus and Somaliland—carry a dashed outline and hatching to mark disputed or incomplete recognition, not a settled status. Claim lines are dashed and labelled by claimant where a claim is the subject, including Russia's claimed annexations of Crimea, Donetsk, Luhansk, Kherson and Zaporizhzhia; the Kashmir Line of Control is shown separately as a control line, not as an international boundary or a claim line. Antarctic territorial claim sectors are not drawn. Small states too small to read as polygons are shown by labelled point markers. Display names generally follow UN usage, with join keys kept separate; 'Taiwan' is retained as a plain display label and is an exception to UN statistical naming. Competing positions are attributed in prose; boundaries and names shown imply no endorsement, acceptance, or opinion on legal status.",
+     "boundaryNote": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill does not extend across it) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea and the four claimed oblasts take Ukraine's fill and highlight, never Russia's. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
      "highlightRegions": [
       "Sri Lanka",
       "Vietnam",
@@ -199,11 +199,11 @@
      "id": "mpi-dimension-weights",
      "title": "Global MPI dimension weights",
      "kind": "diagram",
-     "dataSource": "Framework documentation and official statistics from the sources cited for this figure (see attribution)",
-     "license": "indicator values redrawn with attribution to the cited source",
-     "attribution": "Base geometry: UNDP. Human Development Report 2023–24 and HDI technical notes / global MPI release.",
+     "dataSource": "UNDP/OPHI global MPI 2024 documentation for the dimension weights; Alkire–Foster (2011) for the counting method.",
+     "license": "Original diagram; values redrawn with attribution to the cited source",
+     "attribution": "Data: UNDP and Oxford Poverty and Human Development Initiative, global Multidimensional Poverty Index 2024 release (dimension weights); counting method after Alkire and Foster (2011). Weights are index construction, not measured country values.",
      "projection": "Schematic diagram — no geographic projection",
-     "normalization": "Schematic categories; no areal shading and no magnitude implied by category size",
+     "normalization": "Index construction weights: each of the three dimensions carries one third of total deprivation weight. These are design weights, not measured poverty in any country.",
      "classBreaks": "Not applicable: no choropleth classes. Direct labels plus a colourblind-safe palette with non-colour encoding (labels/pattern) for highlighted categories; missing data labelled 'no data', never shown as zero.",
      "claim": "Each MPI dimension carries one third of total weight; poverty cutoff is one third of weighted deprivations.",
      "sourceRefs": [
@@ -211,25 +211,25 @@
       "alkire-foster-2011"
      ],
      "sourceRef": "undp-ophi-mpi-2024",
-     "boundaryNote": "Not applicable: this is a pure diagram or chart with no map panel, so no geographic boundaries are drawn and boundary policy A has no geometry to govern.",
+     "boundaryNote": "Not applicable: this is a diagram or chart with no map panel, so no geographic boundaries are drawn.",
      "chartData": [
       {
        "label": "Health",
        "value": 33.3,
        "unit": "% of deprivation weight",
-       "sourceRef": "alkire-foster-2011"
+       "sourceRef": "undp-ophi-mpi-2024"
       },
       {
        "label": "Education",
        "value": 33.3,
        "unit": "% of deprivation weight",
-       "sourceRef": "alkire-foster-2011"
+       "sourceRef": "undp-ophi-mpi-2024"
       },
       {
        "label": "Living standards",
        "value": 33.3,
        "unit": "% of deprivation weight",
-       "sourceRef": "alkire-foster-2011"
+       "sourceRef": "undp-ophi-mpi-2024"
       }
      ],
      "highlightRegions": [],
@@ -295,7 +295,7 @@
      ]
     },
     {
-     "front": "Common error to avoid in this unit?",
+     "front": "Common error to avoid?",
      "back": "Reading a small HDI rank gap as a meaningful difference.",
      "sourceRefs": [
       "potter-2018"
@@ -314,16 +314,16 @@
     {
      "question": "A currency depreciation halves GDP per capita in dollars. The safest reading is:",
      "options": [
-      "Measured dollar income fell; local output may not have",
       "Population must have doubled that year",
       "PPP income must also have halved in local currency terms",
+      "Measured dollar income fell; local output may not have",
       "Local welfare has halved in a year"
      ],
-     "answerIndex": 0,
+     "answerIndex": 2,
      "explanation": "Exchange-rate conversion moves dollar GDP without necessarily changing local production or meals.",
      "claimRef": "gdp-per-capita-output-conversion-and-what-markets-miss",
      "sourceRefs": [
-      "world-bank-wdi-2024"
+      "potter-2018"
      ],
      "mapRef": null
     },
@@ -331,11 +331,11 @@
      "question": "Why does HDI use a geometric rather than arithmetic mean?",
      "options": [
       "It removes the need for goalposts",
-      "It penalises imbalance across dimensions",
       "It rewards specialising in one dimension",
-      "It is easier to compute by hand"
+      "It is easier to compute by hand",
+      "It penalises imbalance across dimensions"
      ],
-     "answerIndex": 1,
+     "answerIndex": 3,
      "explanation": "A geometric mean falls when one dimension is very low, limiting substitution by income.",
      "claimRef": "hdi-construction-three-dimensions-goalposts-geometric-mean",
      "sourceRefs": [
@@ -344,7 +344,7 @@
      "mapRef": null
     },
     {
-     "question": "A household deprived in indicators summing to 0.34 of MPI weight is:",
+     "question": "A household is deprived in MPI indicators with weights 1/6, 1/6 and 1/18, summing to 7/18 (about 0.389). It is:",
      "options": [
       "Counted as multidimensionally poor",
       "Excluded until deprivation reaches 0.5",
@@ -352,7 +352,7 @@
       "Counted only if income is also low"
      ],
      "answerIndex": 0,
-     "explanation": "The Alkire–Foster cutoff for the global MPI is one third of weighted deprivations.",
+     "explanation": "7/18 is above the one-third Alkire–Foster cutoff for the global MPI, so the household is counted as multidimensionally poor; its deprivation score also enters intensity.",
      "claimRef": "mpi-construction-counting-overlapping-deprivations",
      "sourceRefs": [
       "alkire-foster-2011",
@@ -369,8 +369,8 @@
       "Customs records at borders"
      ],
      "answerIndex": 0,
-     "explanation": "DHS/MICS-type household surveys carry location, enabling district-level deprivation maps.",
-     "claimRef": "where-the-maps-disagree-income-without-health-health-without-income",
+     "explanation": "Household survey microdata with location identifiers enable subnational MPI estimates where sample sizes and estimation domains support them; geographic identifiers alone do not guarantee representative district estimates, which may need small-area modelling.",
+     "claimRef": "mpi-construction-counting-overlapping-deprivations",
      "sourceRefs": [
       "alkire-foster-2011"
      ],
@@ -379,30 +379,30 @@
     {
      "question": "Nigeria-style GDP rebasing changes debt-to-GDP mainly by:",
      "options": [
-      "Raising measured GDP through wider coverage",
       "Changing the currency of the debt",
+      "Raising measured GDP through wider coverage",
       "Removing informal output from accounts",
       "Reducing the stock of public debt outstanding"
      ],
-     "answerIndex": 0,
+     "answerIndex": 1,
      "explanation": "Rebasing counts previously missed sectors, enlarging the denominator.",
-     "claimRef": "gdp-per-capita-output-conversion-and-what-markets-miss",
+     "claimRef": "ranking-artifacts-revisions-thresholds-and-the-modifiable-unit",
      "sourceRefs": [
-      "world-bank-wdi-2024"
+      "potter-2018"
      ],
      "mapRef": null
     },
     {
-     "question": "Two countries differ in HDI by 0.002. A geographer should:",
+     "question": "Two countries use the same HDI goalposts and vintage and differ by 0.002, with no uncertainty interval published. A geographer should:",
      "options": [
       "Average HDI with GDP to break the tie",
       "Treat the higher rank as proven to perform better",
-      "Report the gap as within data uncertainty",
-      "Check goalposts before any comparison"
+      "Report the gap without treating the rank difference as established",
+      "Recompute both countries with different goalposts"
      ],
      "answerIndex": 2,
      "explanation": "Tiny composite gaps are smaller than revision and measurement uncertainty.",
-     "claimRef": "choosing-a-measure-for-a-question-and-saying-what-it-hides",
+     "claimRef": "hdi-construction-three-dimensions-goalposts-geometric-mean",
      "sourceRefs": [
       "undp-hdr-2024"
      ],
@@ -418,9 +418,9 @@
      ],
      "answerIndex": 2,
      "explanation": "A common basket costs less where local services are cheap, so PPP income exceeds exchange-rate income.",
-     "claimRef": "where-the-maps-disagree-income-without-health-health-without-income",
+     "claimRef": "gdp-per-capita-output-conversion-and-what-markets-miss",
      "sourceRefs": [
-      "world-bank-wdi-2024"
+      "potter-2018"
      ],
      "mapRef": null
     },
@@ -471,7 +471,7 @@
     {
      "id": "potter-2018",
      "citation": "Potter, R. et al. Geographies of Development: An Introduction to Development Studies, 4th ed., Routledge, 2018.",
-     "locator": "Chapters on measuring development and development indicators",
+     "locator": "Background treatment of measuring development: GDP, HDI, MPI and ranking artifacts; no chapter or page pinpoint is claimed for this background record, and dated figures rest on the data sources named with each figure.",
      "vintage": "2018"
     },
     {
@@ -821,7 +821,7 @@
      "title": "Discriminating cases: East Asia, Latin America, southern Africa (case locator; no thematic shading drawn)",
      "kind": "locator",
      "dataSource": "Natural Earth 1:110m base geometries (public domain); official statistics as cited",
-     "license": "Natural Earth public domain; indicator values redrawn with attribution to the cited source",
+     "license": "Natural Earth public domain; case selection from the cited source; no indicator values are plotted",
      "attribution": "Base geometry: Natural Earth (public domain). Data: Potter, R. et al. Geographies of Development, 4th ed., Routledge, 2018.",
      "projection": "Equal Earth (equal-area), centred on 10°E",
      "normalization": "Locator/flow/diagram: no areal shading of raw counts; symbols, highlights, or labelled values only",
@@ -832,7 +832,7 @@
       "natural-earth"
      ],
      "sourceRef": "potter-2018",
-     "boundaryNote": "Boundary policy A: United Nations cartographic presentation is the reference, with Natural Earth 1:110m Admin-0 geometry used as a de facto basemap depiction. Contested-status polygons named in this course—including Western Sahara, Kosovo, Taiwan, Palestine, Cyprus/Northern Cyprus and Somaliland—carry a dashed outline and hatching to mark disputed or incomplete recognition, not a settled status. Claim lines are dashed and labelled by claimant where a claim is the subject, including Russia's claimed annexations of Crimea, Donetsk, Luhansk, Kherson and Zaporizhzhia; the Kashmir Line of Control is shown separately as a control line, not as an international boundary or a claim line. Antarctic territorial claim sectors are not drawn. Small states too small to read as polygons are shown by labelled point markers. Display names generally follow UN usage, with join keys kept separate; 'Taiwan' is retained as a plain display label and is an exception to UN statistical naming. Competing positions are attributed in prose; boundaries and names shown imply no endorsement, acceptance, or opinion on legal status.",
+     "boundaryNote": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill does not extend across it) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea and the four claimed oblasts take Ukraine's fill and highlight, never Russia's. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
      "highlightRegions": [
       "South Korea",
       "Taiwan",
@@ -841,24 +841,27 @@
       "Botswana",
       "Colombia"
      ],
-     "altText": "Discriminating cases: East Asia, Latin America, southern Africa. Cases used to test rival theories sit in East Asia, Latin America, and Africa. Highlighted: South Korea, Taiwan, Bolivia, Zambia, Botswana, Colombia."
+     "altText": "Discriminating cases: East Asia, Latin America, southern Africa. Cases used to test rival theories sit in East Asia, Latin America, and Africa. Highlighted: South Korea, Taiwan, Bolivia, Zambia, Botswana, Colombia.",
+     "pointMarkers": [
+      "Taiwan"
+     ]
     },
     {
      "id": "world-systems-schema",
      "title": "Core, semi-periphery, periphery as relational positions",
      "kind": "diagram",
-     "dataSource": "Framework documentation and official statistics from the sources cited for this figure (see attribution)",
-     "license": "indicator values redrawn with attribution to the cited source",
+     "dataSource": "Schematic categories after Wallerstein (1974); no country classification or measured values are plotted.",
+     "license": "Original schematic diagram; categories after the cited source, no measured values plotted",
      "attribution": "Data: Wallerstein, I. The Modern World-System I. Academic Press, 1974.",
      "projection": "Schematic diagram — no geographic projection",
-     "normalization": "Schematic categories; no areal shading and no magnitude implied by category size",
+     "normalization": "Schematic categories; no areal shading and no magnitude implied by category size; equal schematic boxes, box size encodes no magnitude.",
      "classBreaks": "Not applicable: no choropleth classes. Direct labels plus a colourblind-safe palette with non-colour encoding (labels/pattern) for highlighted categories; missing data labelled 'no data', never shown as zero.",
      "claim": "Schematic of Wallerstein's three positions; not a country classification or measured quantity.",
      "sourceRefs": [
       "wallerstein-1974"
      ],
      "sourceRef": "wallerstein-1974",
-     "boundaryNote": "Not applicable: this is a pure diagram or chart with no map panel, so no geographic boundaries are drawn and boundary policy A has no geometry to govern.",
+     "boundaryNote": "Not applicable: this is a diagram or chart with no map panel, so no geographic boundaries are drawn.",
      "chartData": [
       {
        "label": "Core positions",
@@ -880,7 +883,7 @@
       }
      ],
      "highlightRegions": [],
-     "altText": "Core, semi-periphery, periphery as relational positions. Schematic of Wallerstein's three positions; not a country classification or measured quantity. Chart values: Core positions: 1 schematic category — not a magnitude; Semi-periphery positions: 1 schematic category — not a magnitude; Periphery positions: 1 schematic category — not a magnitude."
+     "altText": "Core, semi-periphery, periphery as relational positions. Schematic of Wallerstein's three positions; not a country classification or measured quantity. Chart values: Core positions (schematic category, not a magnitude); Semi-periphery positions (schematic category, not a magnitude); Periphery positions (schematic category, not a magnitude). Equal schematic boxes: box size encodes no magnitude."
     }
    ],
    "cards": [
@@ -942,7 +945,7 @@
      ]
     },
     {
-     "front": "Common error to avoid in this unit?",
+     "front": "Common error to avoid?",
      "back": "Using a theory name as a conclusion instead of stating a mechanism.",
      "sourceRefs": [
       "potter-2018"
@@ -1026,13 +1029,13 @@
      "question": "South Korea's industrialisation is awkward for pure dependency theory because:",
      "options": [
       "Integration coincided with rapid upgrading",
-      "Land reform never took place there",
-      "It avoided exporting manufactured goods entirely",
-      "It received no foreign capital at all"
+      "Land reform was limited in scope there",
+      "It exported mainly primary products at first",
+      "It received limited foreign capital at first"
      ],
      "answerIndex": 0,
      "explanation": "Deep integration plus upgrading contradicts a simple extraction-only account.",
-     "claimRef": "dependency-development-of-underdevelopment",
+     "claimRef": "testing-theories-against-east-asia-latin-america-and-africa",
      "sourceRefs": [
       "frank-1967",
       "potter-2018"
@@ -1042,14 +1045,14 @@
     {
      "question": "Botswana versus other resource exporters most directly supports:",
      "options": [
-      "Stages proceeding identically everywhere",
-      "Discourse as the only cause of development outcomes",
+      "Stages proceeding in a similar sequence across regions",
+      "Discourse as the main cause of development outcomes",
       "Domestic institutions mediating structural position",
       "Delinking as a necessary condition"
      ],
      "answerIndex": 2,
      "explanation": "Similar resource structures with different institutions produced different outcomes.",
-     "claimRef": "modernization-stages-savings-and-internal-obstacles",
+     "claimRef": "testing-theories-against-east-asia-latin-america-and-africa",
      "sourceRefs": [
       "potter-2018"
      ],
@@ -1081,7 +1084,7 @@
      ],
      "answerIndex": 0,
      "explanation": "It is a price ratio, not a volume measure.",
-     "claimRef": "modernization-stages-savings-and-internal-obstacles",
+     "claimRef": "dependency-development-of-underdevelopment",
      "sourceRefs": [
       "frank-1967",
       "potter-2018"
@@ -1117,7 +1120,7 @@
     {
      "id": "potter-2018",
      "citation": "Potter, R. et al. Geographies of Development, 4th ed., Routledge, 2018.",
-     "locator": "Chapters on modernization, dependency, world-systems, post-development",
+     "locator": "Background treatment of development theories from modernization to post-development; no chapter or page pinpoint is claimed for this background record, and dated figures rest on the data sources named with each figure.",
      "vintage": "2018"
     },
     {
@@ -1328,7 +1331,7 @@
    "accelerated": true,
    "hoursNormal": 4,
    "hoursAccelerated": 2.6,
-   "entry": "Globalization names the intensifying flows of goods, capital, people, and ideas across borders, and the places those flows connect or bypass. Popular accounts once claimed the world was becoming flat: distance dead, location irrelevant, opportunity equalised. Measured flows tell a more uneven story. Trade, foreign investment, migration, and data traffic are heavily concentrated in particular corridors and hub cities; most people never migrate internationally; much investment stays within home regions, though the share varies sharply by flow and region. This unit maps the four flows with official data, tests flatness claims against concentration measures, and explains why place — ports, clusters, borders, language, law — still structures who connects to whom, from garment factories in Bangladesh to remittance corridors into Nepal and the Philippines. You will also learn to separate flow types that behave oppositely, because lumping them together produces confident claims that the data do not support.",
+   "entry": "Globalization names the intensifying flows of goods, capital, people, and ideas across borders, and the places those flows connect or bypass. Popular accounts once claimed the world was becoming flat: distance dead, location irrelevant, opportunity equalised. Measured flows tell a more uneven story. Trade, foreign investment, migration, and data traffic are heavily concentrated in particular corridors and hub cities; most people were not counted in the international migrant stock at the reference date; much investment stays within home regions, though the share varies sharply by flow and region. This unit examines goods, capital, people and data flows and tests flatness claims against concentration, and explains why place — ports, clusters, borders, language, law — still structures who connects to whom, from garment factories in Bangladesh to remittance corridors into Nepal and the Philippines. You will also learn to separate flow types that behave oppositely, because lumping them together produces confident claims that the data do not support.",
    "study": [
     {
      "heading": "Flows of goods: trade concentration and production networks",
@@ -1473,10 +1476,10 @@
      "title": "Migration corridor schematic: Nepal, Philippines and India to the United Arab Emirates (equal width, no volume encoded)",
      "kind": "flow",
      "dataSource": "Natural Earth 1:110m base geometries (public domain); official statistics as cited",
-     "license": "Natural Earth public domain; indicator values redrawn with attribution to the cited source",
+     "license": "Original schematic diagram; categories after the cited source, no measured values plotted",
      "attribution": "Base geometry: Natural Earth (public domain). Data: UN DESA Population Division. International Migrant Stock estimates.; World Bank. Migration and Development Brief series. UN DESA population/urbanisation data: CC BY 3.0 IGO, with citation of edition and vintage.",
      "projection": "Equal Earth (equal-area), centred on 10°E",
-     "normalization": "Equal schematic widths for the named Gulf labour routes only: Nepal, the Philippines and India each to the United Arab Emirates. Widths do not encode migrant numbers. Garment-export and remittance cases are located by their highlighted countries; their counterpart endpoints are not named in this spec, so no arcs are invented for them.",
+     "normalization": "Equal schematic widths for the named Gulf labour routes only: Nepal, the Philippines and India each to the United Arab Emirates. Widths do not encode migrant numbers; equal schematic boxes, box size encodes no magnitude.",
      "classBreaks": "Equal schematic widths; legend states routes are named corridors without volume scaling. Missing data is labelled 'no data', never shown as zero.",
      "claim": "Equal-width schematic pairs name three labour-migration corridors to the United Arab Emirates; width does not encode migrant numbers, remittances or ranking.",
      "sourceRefs": [
@@ -1485,14 +1488,14 @@
       "natural-earth"
      ],
      "sourceRef": "un-desa-migrant-2024",
-     "boundaryNote": "Boundary policy A: United Nations cartographic presentation is the reference, with Natural Earth 1:110m Admin-0 geometry used as a de facto basemap depiction. Contested-status polygons named in this course—including Western Sahara, Kosovo, Taiwan, Palestine, Cyprus/Northern Cyprus and Somaliland—carry a dashed outline and hatching to mark disputed or incomplete recognition, not a settled status. Claim lines are dashed and labelled by claimant where a claim is the subject, including Russia's claimed annexations of Crimea, Donetsk, Luhansk, Kherson and Zaporizhzhia; the Kashmir Line of Control is shown separately as a control line, not as an international boundary or a claim line. Antarctic territorial claim sectors are not drawn. Small states too small to read as polygons are shown by labelled point markers. Display names generally follow UN usage, with join keys kept separate; 'Taiwan' is retained as a plain display label and is an exception to UN statistical naming. Competing positions are attributed in prose; boundaries and names shown imply no endorsement, acceptance, or opinion on legal status.",
+     "boundaryNote": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill does not extend across it) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea and the four claimed oblasts take Ukraine's fill and highlight, never Russia's. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
      "highlightRegions": [
       "Nepal",
       "Philippines",
       "India",
       "United Arab Emirates"
      ],
-     "altText": "Equal-width schematic flow diagram; width does not encode volume. Named pairs: Nepal → United Arab Emirates; Philippines → United Arab Emirates; India → United Arab Emirates.",
+     "altText": "Equal-width schematic flow diagram; width does not encode volume. Named pairs: Nepal → United Arab Emirates; Philippines → United Arab Emirates; India → United Arab Emirates. Equal schematic boxes: box size encodes no magnitude.",
      "chartData": [
       {
        "label": "Nepal → United Arab Emirates",
@@ -1517,36 +1520,36 @@
     },
     {
      "id": "migrant-share-world",
-     "title": "International migrants as share of world population",
+     "title": "International migrants as share of world population, mid-2024",
      "kind": "diagram",
      "dataSource": "Framework documentation and official statistics from the sources cited for this figure (see attribution)",
-     "license": "indicator values redrawn with attribution to the cited source",
+     "license": "Original diagram; values redrawn with attribution to the cited source",
      "attribution": "Data: UN DESA Population Division. International Migrant Stock estimates. UN DESA population/urbanisation data: CC BY 3.0 IGO, with citation of edition and vintage.",
      "projection": "Schematic diagram — no geographic projection",
-     "normalization": "Schematic categories; no areal shading and no magnitude implied by category size",
-     "classBreaks": "Not applicable: no choropleth classes. Direct labels plus a colourblind-safe palette with non-colour encoding (labels/pattern) for highlighted categories; missing data labelled 'no data', never shown as zero.",
+     "normalization": "Labelled values as shown; bar or segment size encodes the stated value, and no country shading is drawn.",
+     "classBreaks": "No choropleth classes; direct labels carry the values.",
      "claim": "International migration is large in absolute terms but a small share of world population.",
      "sourceRefs": [
       "un-desa-migrant-2024"
      ],
      "sourceRef": "un-desa-migrant-2024",
-     "boundaryNote": "Not applicable: this is a pure diagram or chart with no map panel, so no geographic boundaries are drawn and boundary policy A has no geometry to govern.",
+     "boundaryNote": "Not applicable: this is a diagram or chart with no map panel, so no geographic boundaries are drawn.",
      "chartData": [
       {
        "label": "International migrants",
        "value": 3.7,
-       "unit": "% of world population, UN DESA estimate",
+       "unit": "% of world population, mid-2024",
        "sourceRef": "un-desa-migrant-2024"
       },
       {
-       "label": "Non-migrants",
+       "label": "People outside the international migrant stock",
        "value": 96.3,
-       "unit": "% of world population",
+       "unit": "% of world population, mid-2024",
        "sourceRef": "un-desa-migrant-2024"
       }
      ],
      "highlightRegions": [],
-     "altText": "International migrants as share of world population. International migration is large in absolute terms but a small share of world population. Chart values: International migrants: 3.7 % of world population, UN DESA estimate; Non-migrants: 96.3 % of world population."
+     "altText": "International migrants were about 3.7% of world population in mid-2024; about 96.3% were outside the international migrant stock at that date, which does not show that they had never migrated."
     }
    ],
    "cards": [
@@ -1609,7 +1612,7 @@
      ]
     },
     {
-     "front": "Common error to avoid in this unit?",
+     "front": "Common error to avoid?",
      "back": "Treating all capital flows as equally volatile.",
      "sourceRefs": [
       "dicken-2015"
@@ -1628,12 +1631,12 @@
     {
      "question": "Components crossing borders repeatedly is best described as:",
      "options": [
-      "Production within global value chains",
       "Trade in finished consumer goods only",
+      "Production within global value chains",
       "Remittance corridors at work",
       "Portfolio capital movement"
      ],
-     "answerIndex": 0,
+     "answerIndex": 1,
      "explanation": "Value chains split production stages across economies under lead-firm governance.",
      "claimRef": "flows-of-goods-trade-concentration-and-production-networks",
      "sourceRefs": [
@@ -1646,11 +1649,11 @@
      "question": "Which flow is usually most volatile and crisis-prone?",
      "options": [
       "Remittances sent to households by migrants",
-      "Portfolio bond and equity flows",
       "Foreign direct investment",
-      "Submarine cable traffic"
+      "Submarine cable traffic",
+      "Portfolio bond and equity flows"
      ],
-     "answerIndex": 1,
+     "answerIndex": 3,
      "explanation": "Portfolio flows reverse quickly in sudden stops.",
      "claimRef": "flows-of-capital-fdi-portfolio-money-and-remittances",
      "sourceRefs": [
@@ -1662,12 +1665,12 @@
     {
      "question": "In UN DESA's 2020 estimates, intraregional migration was:",
      "options": [
-      "Without regard to language, networks or law",
       "Nearly half globally; about 70 percent in Europe",
-      "Between continents at random, without corridors",
-      "From rich to poor countries mainly"
+      "Mostly between continents, following former colonial ties",
+      "Mainly from rich to poor countries",
+      "Spread evenly across world regions"
      ],
-     "answerIndex": 1,
+     "answerIndex": 0,
      "explanation": "Nearly half of international migrants lived in their region of origin in 2020, but the share varies: about 70 percent intraregional in Europe and 63 percent in sub-Saharan Africa, against large majorities living outside their region from Central and Southern Asia, Latin America and the Caribbean, and Northern America. 'Most migration is regional' is therefore region-dependent, not a global majority.",
      "claimRef": "flows-of-people-migration-is-large-selective-and-regionally-uneven",
      "sourceRefs": [
@@ -1685,7 +1688,7 @@
      ],
      "answerIndex": 2,
      "explanation": "Size attracts flows; distance and friction reduce them.",
-     "claimRef": "flows-of-goods-trade-concentration-and-production-networks",
+     "claimRef": "measuring-flatness-concentration-distance-and-home-bias",
      "sourceRefs": [
       "dicken-2015",
       "wto-2024"
@@ -1693,16 +1696,16 @@
      "mapRef": null
     },
     {
-     "question": "A submarine cable landing offshore does not by itself show:",
+     "question": "A submarine cable lands offshore near a village. What additional evidence would establish that households there are connected?",
      "options": [
-      "That hubs matter for routing",
-      "That data flows have geography",
-      "That nearby villages are connected",
-      "Where infrastructure concentrates geographically"
+      "The cable’s total design capacity offshore",
+      "The number of cables landing in the country",
+      "Terrestrial links, price, power and device access in the village",
+      "Hub status of the nearest landing city"
      ],
      "answerIndex": 2,
-     "explanation": "Access depends on terrestrial networks, price, power, and devices.",
-     "claimRef": "flows-of-goods-trade-concentration-and-production-networks",
+     "explanation": "A landing point alone establishes neither household connectivity nor the wider spatial distribution of access; last-mile networks, affordability, power and devices decide use.",
+     "claimRef": "flows-of-ideas-data-platforms-and-cultural-circulation",
      "sourceRefs": [
       "itu-2024"
      ],
@@ -1711,12 +1714,12 @@
     {
      "question": "Remittances differ from aid mainly because they:",
      "options": [
-      "Are always larger in every country",
+      "Flow to households from migrants",
+      "Are larger than aid in most recipient countries",
       "Require government conditionality",
-      "Move only between rich countries",
-      "Flow to households from migrants"
+      "Move mainly between rich countries"
      ],
-     "answerIndex": 3,
+     "answerIndex": 0,
      "explanation": "They are private household transfers, often resilient in downturns.",
      "claimRef": "flows-of-capital-fdi-portfolio-money-and-remittances",
      "sourceRefs": [
@@ -1727,14 +1730,14 @@
     {
      "question": "Friend-shoring is evidence that:",
      "options": [
-      "FDI has replaced all merchandise trade flows",
-      "Trade has ended between blocs",
-      "States selectively re-border supply chains",
-      "Distance no longer matters at all"
+      "FDI is replacing merchandise trade flows",
+      "Trade between blocs is contracting sharply",
+      "Distance matters less for digital services",
+      "States selectively re-border supply chains"
      ],
-     "answerIndex": 2,
+     "answerIndex": 3,
      "explanation": "Policy is restructuring some corridors by political alignment.",
-     "claimRef": "flows-of-goods-trade-concentration-and-production-networks",
+     "claimRef": "measuring-flatness-concentration-distance-and-home-bias",
      "sourceRefs": [
       "yellen-2022"
      ],
@@ -1743,10 +1746,10 @@
     {
      "question": "Home bias in investment means investors:",
      "options": [
-      "Avoid all foreign assets entirely",
+      "Avoid foreign assets in portfolios",
       "Overweight domestic assets relative to size",
       "Prefer the most distant markets",
-      "Hold only foreign government bonds abroad"
+      "Hold foreign government bonds in large reserves"
      ],
      "answerIndex": 1,
      "explanation": "Portfolios remain disproportionately domestic despite global markets.",
@@ -1788,7 +1791,7 @@
     {
      "id": "dicken-2015",
      "citation": "Dicken, P. Global Shift: Mapping the Changing Contours of the World Economy, 7th ed., Guilford Press, 2015.",
-     "locator": "Flows, production networks, concentration; magnitudes refreshed from official data",
+     "locator": "Flows, production networks, concentration",
      "vintage": "2015"
     },
     {
@@ -2035,11 +2038,11 @@
    "accelerated": false,
    "hoursNormal": 4,
    "hoursAccelerated": 0,
-   "entry": "Money for development arrives through very different channels: grants and concessional loans counted as official development assistance, multilateral lending, commercial borrowing, bond markets, and loans from Chinese policy and commercial banks. Each channel has its own geography, conditions, and risks. Aid follows donor strategy as well as need; debt sustainability depends on currency, interest rate, and maturity, not just the headline stock; and Chinese lending in Africa and Asia is documented by research compilations whose coverage limits must be stated. This unit maps where finance goes, explains conditionality and debt distress, and attributes competing claims about Chinese lending — including 'debt-trap' arguments and the peer-reviewed evidence that examines them — to their makers and methods. Throughout, one evidence standard applies to every lender and donor, Western, multilateral, commercial, or Chinese, and every magnitude carries its source and vintage.",
+   "entry": "Money for development arrives through very different channels: grants and concessional loans counted as official development assistance, multilateral lending, commercial borrowing, bond markets, and loans from Chinese policy and commercial banks. Each channel has its own geography, conditions, and risks. Aid follows donor strategy as well as need; debt sustainability depends on currency, interest rate, and maturity, not just the headline stock; and Chinese lending in Africa and Asia is documented by research compilations whose coverage limits must be stated. This unit maps where finance goes, explains conditionality and debt distress, and attributes competing claims about Chinese lending — including 'debt-trap' arguments and the peer-reviewed evidence that examines them — to their makers and methods. Throughout, one evidence standard applies to every lender and donor, Western, multilateral, commercial, or Chinese, and magnitudes need their source and vintage read with them.",
    "study": [
     {
      "heading": "Aid geography: who gives, who receives, and why allocation is political",
-     "body": "Official development assistance (ODA), as defined and reported by the OECD Development Assistance Committee from donor reporting, combines grants and concessional loans with a grant element. Its geography is only loosely needs-based: strategic partners, former colonies, and security priorities attract disproportionate flows, while some very poor states are aid orphans. Sector allocation also shifts with donor politics, from infrastructure to health to climate. Humanitarian aid follows crises but with large funding gaps and earmarking that limits flexibility. Multilateral channels such as World Bank IDA allocate by formula combining need and policy performance ratings, which themselves embed judgements critics contest. The geographic exercise is to compare aid per person against poverty incidence and ask what explains the mismatch, attributing donor-stated rationales and recipient-government critiques separately rather than treating allocation as a technical optimum. Final OECD data released in December 2026 put DAC ODA at USD 180.1 billion in 2025, down 20.5% in real terms from 2024, so 2025 aid should no longer be described as preliminary.",
+     "body": "Official development assistance (ODA), as defined and reported by the OECD Development Assistance Committee from donor reporting, combines grants and concessional loans with a grant element. Its geography is only loosely needs-based: strategic partners, former colonies, and security priorities attract disproportionate flows, while some very poor states are aid orphans. Sector allocation also shifts with donor politics, from infrastructure to health to climate. Humanitarian aid follows crises but with large funding gaps and earmarking that limits flexibility. Multilateral channels such as World Bank IDA allocate by formula combining need and policy performance ratings, which themselves embed judgements critics contest. The geographic exercise is to compare aid per person against poverty incidence and ask what explains the mismatch, attributing donor-stated rationales and recipient-government critiques separately rather than treating allocation as a technical optimum. Final OECD data released in December 2026 put DAC ODA at USD 180.1 billion in 2025, down 20.5% in real terms from 2024.",
      "text": "Official development assistance (ODA), as defined and reported by the OECD Development Assistance Committee from donor reporting, combines grants and concessional loans with a grant element. Its geography is only loosely needs-based: strategic partners, former colonies, and security priorities attract disproportionate flows, while some very poor states are aid orphans. Sector allocation also shifts with donor politics, from infrastructure to health to climate. Humanitarian aid follows crises but with large funding gaps and earmarking that limits flexibility. Multilateral channels such as World Bank IDA allocate by formula combining need and policy performance ratings, which themselves embed judgements critics contest. The geographic exercise is to compare aid per person against poverty incidence and ask what explains the mismatch, attributing donor-stated rationales and recipient-government critiques separately rather than treating allocation as a technical optimum.",
      "takeaway": "Aid allocation reflects strategy and history as well as need; compare it against poverty geography.",
      "sourceRefs": [
@@ -2080,8 +2083,8 @@
     },
     {
      "heading": "Attributing the 'debt-trap' claim and the evidence against its strong form",
-     "body": "The claim that Chinese lending deliberately traps borrowers into ceding strategic assets — often illustrated by Sri Lanka's Hambantota port lease — is made by some governments, commentators, and researchers. Peer-reviewed and specialist examinations, including Brautigam's analysis in Area Development and Policy and AidData's reporting, find the strong intentional-trap account poorly supported for Hambantota — but the reason is often misstated, so separate the two debts. The port itself was built mainly with China Exim Bank loans (about 85 percent of the first phase, a US$306 million loan at 6.3 percent in Brautigam's account), and those Exim loans remained payable after 2017: the 99-year lease/concession to China Merchants Port, for about US$1.12 billion, was not a debt-for-equity swap cancelling them, and the proceeds went to reserves and short-term foreign-debt repayment. Sri Lanka's wider debt distress, by contrast, was driven largely by non-Chinese commercial borrowing, especially sovereign bonds, whose service dwarfed Hambantota loan service. The lease was a Sri Lankan government decision amid a balance-of-payments crisis; that sequence supports neither 'the port debt was non-Chinese' nor, on Brautigam's and AidData's reading, a deliberate trap sprung to seize the asset. That finding does not settle weaker claims: opaque terms, collateral and escrow arrangements in some loans, and creditor coordination problems in restructuring are documented concerns raised by the IMF, World Bank, and borrowing governments themselves. Borrower agency also varies; governments sought infrastructure finance that other lenders were not offering at scale. The assessed skill is separating intent claims, contract-term evidence, and restructuring behaviour, each with its source.",
-     "text": "The claim that Chinese lending deliberately traps borrowers into ceding strategic assets — often illustrated by Sri Lanka's Hambantota port lease — is made by some governments, commentators, and researchers. Peer-reviewed and specialist examinations, including Brautigam's analysis in Area Development and Policy and AidData's reporting, find the strong intentional-trap account poorly supported for Hambantota — but the reason is often misstated, so separate the two debts. The port itself was built mainly with China Exim Bank loans (about 85 percent of the first phase, a US$306 million loan at 6.3 percent in Brautigam's account), and those Exim loans remained payable after 2017: the 99-year lease/concession to China Merchants Port, for about US$1.12 billion, was not a debt-for-equity swap cancelling them, and the proceeds went to reserves and short-term foreign-debt repayment. Sri Lanka's wider debt distress, by contrast, was driven largely by non-Chinese commercial borrowing, especially sovereign bonds, whose service dwarfed Hambantota loan service. The lease was a Sri Lankan government decision amid a balance-of-payments crisis; that sequence supports neither 'the port debt was non-Chinese' nor, on Brautigam's and AidData's reading, a deliberate trap sprung to seize the asset. That finding does not settle weaker claims: opaque terms, collateral and escrow arrangements in some loans, and creditor coordination problems in restructuring are documented concerns raised by the IMF, World Bank, and borrowing governments themselves. Borrower agency also varies; governments sought infrastructure finance that other lenders were not offering at scale. The assessed skill is separating intent claims, contract-term evidence, and restructuring behaviour, each with its source.",
+     "body": "The claim that Chinese lending deliberately traps borrowers into ceding strategic assets — often illustrated by Sri Lanka's Hambantota port lease — circulates without a single identified proponent in the sources cited here, so the claim is assessed through the Hambantota record rather than attributed to a named holder. Peer-reviewed and specialist examinations, including Brautigam's analysis in Area Development and Policy and AidData's reporting, find the strong intentional-trap account poorly supported for Hambantota — but the reason is often misstated, so separate the two debts. The port itself was built mainly with China Exim Bank loans (about 85 percent of the first phase, a US$306 million loan at 6.3 percent in Brautigam's account), and those Exim loans remained payable after 2017: the 99-year lease/concession to China Merchants Port, for about US$1.12 billion, was not a debt-for-equity swap cancelling them, and the proceeds went to reserves and short-term foreign-debt repayment.\n\nSri Lanka's wider debt distress, by contrast, was driven largely by non-Chinese commercial borrowing, especially sovereign bonds, whose service dwarfed Hambantota loan service. The lease was a Sri Lankan government decision amid a balance-of-payments crisis; that sequence supports neither 'the port debt was non-Chinese' nor, on Brautigam's and AidData's reading, a deliberate trap sprung to seize the asset. That finding does not settle weaker claims: opaque terms, collateral and escrow arrangements in some loans, and creditor coordination problems in restructuring are documented concerns raised by the IMF, World Bank, and borrowing governments themselves. Borrower agency also varies; governments sought infrastructure finance that other lenders were not offering at scale. The assessed skill is separating intent claims, contract-term evidence, and restructuring behaviour, each with its source.",
+     "text": "The claim that Chinese lending deliberately traps borrowers into ceding strategic assets — often illustrated by Sri Lanka's Hambantota port lease — circulates without a single identified proponent in the sources cited here, so the claim is assessed through the Hambantota record rather than attributed to a named holder. Peer-reviewed and specialist examinations, including Brautigam's analysis in Area Development and Policy and AidData's reporting, find the strong intentional-trap account poorly supported for Hambantota — but the reason is often misstated, so separate the two debts. The port itself was built mainly with China Exim Bank loans (about 85 percent of the first phase, a US$306 million loan at 6.3 percent in Brautigam's account), and those Exim loans remained payable after 2017: the 99-year lease/concession to China Merchants Port, for about US$1.12 billion, was not a debt-for-equity swap cancelling them, and the proceeds went to reserves and short-term foreign-debt repayment. Sri Lanka's wider debt distress, by contrast, was driven largely by non-Chinese commercial borrowing, especially sovereign bonds, whose service dwarfed Hambantota loan service. The lease was a Sri Lankan government decision amid a balance-of-payments crisis; that sequence supports neither 'the port debt was non-Chinese' nor, on Brautigam's and AidData's reading, a deliberate trap sprung to seize the asset. That finding does not settle weaker claims: opaque terms, collateral and escrow arrangements in some loans, and creditor coordination problems in restructuring are documented concerns raised by the IMF, World Bank, and borrowing governments themselves. Borrower agency also varies; governments sought infrastructure finance that other lenders were not offering at scale. The assessed skill is separating intent claims, contract-term evidence, and restructuring behaviour, each with its source.",
      "takeaway": "Separate intent claims, contract evidence, and restructuring behaviour, each attributed.",
      "sourceRefs": [
       "brautigam-2020",
@@ -2091,8 +2094,8 @@
     },
     {
      "heading": "Beyond aid: the wider finance map and what geographers add",
-     "body": "Aid is now smaller than remittances, FDI, and domestic revenue in most recipient economies, and blended finance, green bonds, and climate funds add further channels with their own geographies and conditionalities. Climate finance allocation raises parallel questions: adaptation money reaching least-developed countries and small island states versus mitigation money following bankable projects in middle-income economies. Geographers contribute the spatial audit: where finance lands within countries, which districts and groups it reaches, what infrastructure it locks in, and where debt service is paid from. A finance claim is incomplete without channel, terms, destination, and vintage. That discipline — applied equally to Western aid, multilateral loans, bond markets, and Chinese lending — is the unit's transferable skill and its standard for contested claims. Currency check: final OECD data released in December 2026 put DAC official development assistance at US$180.1 billion in 2025, down 20.5 percent in real terms from 2024; total net ODA from all providers was US$232 billion. Recipient budgets planned on earlier aid levels faced abrupt gaps, which is itself a geographic fact about dependence. Ecuador is the highlighted Latin American finance case: oil-linked borrowing, bond-market access and IMF-supported adjustment show how commodity revenue, creditor composition and domestic politics interact.",
-     "text": "Aid is now smaller than remittances, FDI, and domestic revenue in most recipient economies, and blended finance, green bonds, and climate funds add further channels with their own geographies and conditionalities. Climate finance allocation raises parallel questions: adaptation money reaching least-developed countries and small island states versus mitigation money following bankable projects in middle-income economies. Geographers contribute the spatial audit: where finance lands within countries, which districts and groups it reaches, what infrastructure it locks in, and where debt service is paid from. A finance claim is incomplete without channel, terms, destination, and vintage. That discipline — applied equally to Western aid, multilateral loans, bond markets, and Chinese lending — is the unit's transferable skill and its standard for contested claims. Currency check: final OECD data released in December 2026 put DAC official development assistance at US$180.1 billion in 2025, down 20.5 percent in real terms from 2024; total net ODA from all providers was US$232 billion. Recipient budgets planned on earlier aid levels faced abrupt gaps, which is itself a geographic fact about dependence.",
+     "body": "Aid is now smaller than remittances, FDI, and domestic revenue in most recipient economies, and blended finance, green bonds, and climate funds add further channels with their own geographies and conditionalities. Climate finance allocation raises parallel questions: adaptation money reaching least-developed countries and small island states versus mitigation money following bankable projects in middle-income economies. Geographers contribute the spatial audit: where finance lands within countries, which districts and groups it reaches, what infrastructure it locks in, and where debt service is paid from. A finance claim is incomplete without channel, terms, destination, and vintage. That discipline — applied equally to Western aid, multilateral loans, bond markets, and Chinese lending — is the unit's transferable skill and its standard for contested claims. Total net ODA from all providers was US$232 billion in 2025 (final OECD data, December 2026). Recipient budgets planned on earlier aid levels faced abrupt gaps, which is itself a geographic fact about dependence. Ecuador shows the Latin American version of these interactions: oil-linked borrowing, bond-market access and IMF-supported adjustment make commodity revenue, creditor composition and domestic politics collide in one budget.",
+     "text": "Aid is now smaller than remittances, FDI, and domestic revenue in most recipient economies, and blended finance, green bonds, and climate funds add further channels with their own geographies and conditionalities. Climate finance allocation raises parallel questions: adaptation money reaching least-developed countries and small island states versus mitigation money following bankable projects in middle-income economies. Geographers contribute the spatial audit: where finance lands within countries, which districts and groups it reaches, what infrastructure it locks in, and where debt service is paid from. A finance claim is incomplete without channel, terms, destination, and vintage. That discipline — applied equally to Western aid, multilateral loans, bond markets, and Chinese lending — is the unit's transferable skill and its standard for contested claims. Total net ODA from all providers was US$232 billion in 2025 (final OECD data, December 2026). Recipient budgets planned on earlier aid levels faced abrupt gaps, which is itself a geographic fact about dependence.",
      "takeaway": "Audit every channel by terms, destination, and vintage, under one evidence standard.",
      "sourceRefs": [
       "oecd-dac-2024",
@@ -2136,7 +2139,7 @@
     },
     {
      "term": "Eurobond",
-     "definition": "Foreign-currency bond sold to international investors, typically at commercial rates and bullet maturity.",
+     "definition": "Foreign-currency bond sold to international investors, typically at commercial rates and bullet maturity (principal repaid at maturity rather than amortised).",
      "sourceRefs": [
       "world-bank-debt-2024"
      ]
@@ -2177,19 +2180,19 @@
      "title": "Finance cases: adjustment, Eurobonds, Chinese-financed infrastructure (case locator; no thematic shading drawn)",
      "kind": "locator",
      "dataSource": "Natural Earth 1:110m base geometries (public domain); official statistics as cited",
-     "license": "Natural Earth public domain; indicator values redrawn with attribution to the cited source",
+     "license": "Natural Earth public domain; case selection from the cited source; no indicator values are plotted",
      "attribution": "Base geometry: Natural Earth (public domain). Data: World Bank. International Debt Report 2024.; Malik, A. et al. Banking on the Belt and Road. AidData, William & Mary, 2021.",
      "projection": "Equal Earth (equal-area), centred on 10°E",
      "normalization": "Locator/flow/diagram: no areal shading of raw counts; symbols, highlights, or labelled values only",
      "classBreaks": "Not applicable: no choropleth classes. Direct labels plus a colourblind-safe palette with non-colour encoding (labels/pattern) for highlighted categories; missing data labelled 'no data', never shown as zero.",
-     "claim": "Cases span West, southern, and East Africa and South Asia across finance channels. Highlighted countries are case locators; no thematic shading is drawn.",
+     "claim": "Cases span West, southern and East Africa, South Asia and Ecuador in Latin America across finance channels. Highlighted countries are case locators; no thematic shading is drawn.",
      "sourceRefs": [
       "world-bank-debt-2024",
       "aiddata-2021",
       "natural-earth"
      ],
      "sourceRef": "world-bank-debt-2024",
-     "boundaryNote": "Boundary policy A: United Nations cartographic presentation is the reference, with Natural Earth 1:110m Admin-0 geometry used as a de facto basemap depiction. Contested-status polygons named in this course—including Western Sahara, Kosovo, Taiwan, Palestine, Cyprus/Northern Cyprus and Somaliland—carry a dashed outline and hatching to mark disputed or incomplete recognition, not a settled status. Claim lines are dashed and labelled by claimant where a claim is the subject, including Russia's claimed annexations of Crimea, Donetsk, Luhansk, Kherson and Zaporizhzhia; the Kashmir Line of Control is shown separately as a control line, not as an international boundary or a claim line. Antarctic territorial claim sectors are not drawn. Small states too small to read as polygons are shown by labelled point markers. Display names generally follow UN usage, with join keys kept separate; 'Taiwan' is retained as a plain display label and is an exception to UN statistical naming. Competing positions are attributed in prose; boundaries and names shown imply no endorsement, acceptance, or opinion on legal status.",
+     "boundaryNote": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill does not extend across it) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea and the four claimed oblasts take Ukraine's fill and highlight, never Russia's. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
      "highlightRegions": [
       "Ghana",
       "Zambia",
@@ -2198,25 +2201,25 @@
       "Sri Lanka",
       "Ecuador"
      ],
-     "altText": "Finance cases: adjustment, Eurobonds, Chinese-financed infrastructure. Cases span West, southern, and East Africa and South Asia across finance channels. Highlighted: Ghana, Zambia, Kenya, Ethiopia, Sri Lanka, Ecuador."
+     "altText": "Finance cases: adjustment, Eurobonds, Chinese-financed infrastructure. Cases span West, southern and East Africa, South Asia and Ecuador in Latin America across finance channels. Highlighted: Ghana, Zambia, Kenya, Ethiopia, Sri Lanka, Ecuador."
     },
     {
      "id": "finance-channel-schema",
      "title": "Development finance channels by terms",
      "kind": "diagram",
-     "dataSource": "Framework documentation and official statistics from the sources cited for this figure (see attribution)",
-     "license": "indicator values redrawn with attribution to the cited source",
-     "attribution": "Base geometry: World Bank. International Debt Report 2024.",
+     "dataSource": "Channel categories after OECD DAC (2024) and World Bank International Debt Report 2024; no flow magnitudes are plotted.",
+     "license": "Original schematic diagram; categories after the cited source, no measured values plotted",
+     "attribution": "Original schematic of finance-channel categories distinguished by terms, after OECD DAC reporting categories and the World Bank International Debt Report 2024; category values are schematic, not measured flows.",
      "projection": "Schematic diagram — no geographic projection",
-     "normalization": "Schematic categories; no areal shading and no magnitude implied by category size",
+     "normalization": "Schematic categories; no areal shading and no magnitude implied by category size; equal schematic boxes, box size encodes no magnitude.",
      "classBreaks": "Not applicable: no choropleth classes. Direct labels plus a colourblind-safe palette with non-colour encoding (labels/pattern) for highlighted categories; missing data labelled 'no data', never shown as zero.",
-     "claim": "Schematic of channel types distinguished by terms; not a magnitude comparison.",
+     "claim": "Four finance channels distinguished by creditor and terms: grants (no repayment), concessional loans (below-market interest, long maturity), commercial and Eurobond debt (market interest, bullet maturity (principal repaid at maturity rather than amortised) for bonds), and bilateral policy-bank loans (state lender, terms set by loan agreement). Box size encodes no magnitude.",
      "sourceRefs": [
       "oecd-dac-2024",
       "world-bank-debt-2024"
      ],
      "sourceRef": "oecd-dac-2024",
-     "boundaryNote": "Not applicable: this is a pure diagram or chart with no map panel, so no geographic boundaries are drawn and boundary policy A has no geometry to govern.",
+     "boundaryNote": "Not applicable: this is a diagram or chart with no map panel, so no geographic boundaries are drawn.",
      "chartData": [
       {
        "label": "Grants",
@@ -2234,17 +2237,17 @@
        "label": "Commercial / Eurobond debt",
        "value": 1,
        "unit": "schematic category — not a magnitude",
-       "sourceRef": "oecd-dac-2024"
+       "sourceRef": "world-bank-debt-2024"
       },
       {
        "label": "Bilateral policy-bank loans",
        "value": 1,
        "unit": "schematic category — not a magnitude",
-       "sourceRef": "oecd-dac-2024"
+       "sourceRef": "world-bank-debt-2024"
       }
      ],
      "highlightRegions": [],
-     "altText": "Development finance channels by terms. Schematic of channel types distinguished by terms; not a magnitude comparison. Chart values: Grants: 1 schematic category — not a magnitude; Concessional loans: 1 schematic category — not a magnitude; Commercial / Eurobond debt: 1 schematic category — not a magnitude; Bilateral policy-bank loans: 1 schematic category — not a magnitude."
+     "altText": "Four finance channels: grants with no repayment; concessional loans at below-market interest with long maturity; commercial and Eurobond debt at market interest; bilateral policy-bank loans from a state lender on agreed terms. Equal schematic boxes: box size encodes no magnitude."
     }
    ],
    "cards": [
@@ -2271,7 +2274,7 @@
     },
     {
      "front": "Eurobond?",
-     "back": "Foreign-currency bond sold to international investors, typically at commercial rates and bullet maturity.",
+     "back": "Foreign-currency bond sold to international investors, typically at commercial rates and bullet maturity (principal repaid at maturity rather than amortised).",
      "sourceRefs": [
       "world-bank-debt-2024"
      ]
@@ -2306,7 +2309,7 @@
      ]
     },
     {
-     "front": "Common error to avoid in this unit?",
+     "front": "Common error to avoid?",
      "back": "Treating debt stock alone as distress risk without terms.",
      "sourceRefs": [
       "brautigam-2020"
@@ -2327,10 +2330,10 @@
      "options": [
       "Equal per person across poor countries",
       "Decided solely by recipient governments",
-      "Purely needs-based, by poverty headcount alone",
-      "Shaped by strategy and history as well as need"
+      "Shaped by strategy and history as well as need",
+      "Purely needs-based, by poverty headcount alone"
      ],
-     "answerIndex": 3,
+     "answerIndex": 2,
      "explanation": "Donor strategy, colonial ties, and security priorities skew allocation.",
      "claimRef": "aid-geography-who-gives-who-receives-and-why-allocation-is-political",
      "sourceRefs": [
@@ -2342,12 +2345,12 @@
     {
      "question": "Debt distress risk rises most directly with:",
      "options": [
+      "Foreign-currency, variable-rate, short debt",
       "Debt owed only to multilateral lenders",
       "Long maturities at fixed low interest rates",
-      "Grant share, aid volume and donor coordination",
-      "Foreign-currency, variable-rate, short debt"
+      "Grant share, aid volume and donor coordination"
      ],
-     "answerIndex": 3,
+     "answerIndex": 0,
      "explanation": "Currency depreciation and rate rises then inflate service burdens.",
      "claimRef": "debt-geography-stocks-terms-and-distress",
      "sourceRefs": [
@@ -2358,12 +2361,12 @@
     {
      "question": "Chinese lending magnitudes must cite dataset and vintage because:",
      "options": [
-      "Estimates come from research compilations with coverage limits",
-      "China reports fully to the OECD DAC as a donor member",
-      "AidData counts only grants",
-      "Loans are all publicly listed bonds"
+      "China reports to the OECD DAC as a donor member",
+      "AidData and the OECD DAC use identical coverage",
+      "Loans are listed as publicly traded bonds",
+      "Estimates come from research compilations with coverage limits"
      ],
-     "answerIndex": 0,
+     "answerIndex": 3,
      "explanation": "Non-DAC reporting means compiled estimates carry ranges and revisions.",
      "claimRef": "chinese-lending-in-africa-and-asia-scale-sectors-and-data-limits",
      "sourceRefs": [
@@ -2375,10 +2378,10 @@
     {
      "question": "Brautigam's Hambantota analysis found the strong debt-trap claim:",
      "options": [
-      "Accepted by the Sri Lankan government in its own statements",
-      "Poorly supported; port loans Chinese, wider distress bond-driven",
-      "Irrelevant to all other lending",
-      "Proven by the lease documents"
+      "Confirmed by the lease's debt-for-equity terms",
+      "Poorly supported by the Hambantota loan and lease record",
+      "Irrelevant to lending in other countries",
+      "Proven by the existence of the port lease"
      ],
      "answerIndex": 1,
      "explanation": "Brautigam's examination finds the strong intentional-trap account poorly supported: Hambantota was financed mainly by China Exim Bank loans that remained payable after the 2017 lease, while Sri Lanka's broader debt distress was driven largely by non-Chinese sovereign-bond borrowing. The lease was not a debt-for-equity swap cancelling the Exim loans.",
@@ -2423,14 +2426,14 @@
     {
      "question": "A weaker, documented concern about some Chinese loans is:",
      "options": [
-      "They never finance infrastructure",
-      "Borrowers never sought the finance",
-      "They are all interest-free grant transfers to borrowers",
-      "Opaque or collateralised terms complicate restructuring"
+      "Opaque or collateralised terms complicate restructuring",
+      "They finance infrastructure with long maturities",
+      "Borrowers sought the finance for projects",
+      "They are interest-free grant transfers to borrowers"
      ],
-     "answerIndex": 3,
+     "answerIndex": 0,
      "explanation": "Contract transparency and creditor coordination are documented issues.",
-     "claimRef": "chinese-lending-in-africa-and-asia-scale-sectors-and-data-limits",
+     "claimRef": "attributing-the-debt-trap-claim-and-the-evidence-against-its-strong-form",
      "sourceRefs": [
       "horn-2021",
       "aiddata-2021"
@@ -2441,11 +2444,11 @@
      "question": "IDA allocation formulas combine need with:",
      "options": [
       "Population size alone",
-      "Policy performance ratings",
       "Military alliance membership",
+      "Policy performance ratings",
       "Donor colonial history"
      ],
-     "answerIndex": 1,
+     "answerIndex": 2,
      "explanation": "Performance ratings embed judgements that critics contest.",
      "claimRef": "aid-geography-who-gives-who-receives-and-why-allocation-is-political",
      "sourceRefs": [
@@ -2714,8 +2717,8 @@
    "study": [
     {
      "heading": "Poverty lines: absolute, relative, and revised",
-     "body": "The World Bank's international poverty lines from its June 2025 update — $3.00 per person per day in 2021 PPP for extreme poverty, $4.20 for lower-middle-income and $8.30 for upper-middle-income contexts, replacing $2.15, $3.65 and $6.85 in 2017 PPP — are built from national poverty lines converted at PPP. It enables global comparison but inherits PPP revision risk: benchmark updates shift measured poverty without lives changing, so vintages must be stated and series not spliced carelessly. Relative poverty lines, such as 60 percent of median income used in European statistics, measure exclusion from ordinary living standards and can rise while absolute poverty falls. National lines reflect local costs and norms and govern domestic policy. Survey sparsity is the binding limit: many low-income states have household surveys only every several years, and estimates between surveys are modelled from growth assumptions. A poverty map is therefore a dated, modelled surface, not a census of the poor. As of the World Bank's June 2025 update, the lines are $3.00 (low-income), $4.20 (lower-middle-income) and $8.30 (upper-middle-income) per person per day in 2021 PPP, replacing $2.15, $3.65 and $6.85 in 2017 PPP; a revision reprices measured poverty without any household income changing.",
-     "text": "The World Bank's international poverty lines from its June 2025 update — $3.00 per person per day in 2021 PPP for extreme poverty, $4.20 for lower-middle-income and $8.30 for upper-middle-income contexts, replacing $2.15, $3.65 and $6.85 in 2017 PPP — are built from national poverty lines converted at PPP. It enables global comparison but inherits PPP revision risk: benchmark updates shift measured poverty without lives changing, so vintages must be stated and series not spliced carelessly. Relative poverty lines, such as 60 percent of median income used in European statistics, measure exclusion from ordinary living standards and can rise while absolute poverty falls. National lines reflect local costs and norms and govern domestic policy. Survey sparsity is the binding limit: many low-income states have household surveys only every several years, and estimates between surveys are modelled from growth assumptions. A poverty map is therefore a dated, modelled surface, not a census of the poor. As of the World Bank's June 2025 update, the lines are $3.00 (low-income), $4.20 (lower-middle-income) and $8.30 (upper-middle-income) per person per day in 2021 PPP, replacing $2.15, $3.65 and $6.85 in 2017 PPP; a revision reprices measured poverty without any household income changing.",
+     "body": "The World Bank's international poverty lines from its June 2025 update — $3.00 per person per day in 2021 PPP for extreme poverty, $4.20 for lower-middle-income and $8.30 for upper-middle-income contexts, replacing $2.15, $3.65 and $6.85 in 2017 PPP — are built from national poverty lines converted at PPP. They enable global comparison but inherit PPP revision risk: benchmark updates shift measured poverty without lives changing, so vintages must be stated and series not spliced carelessly. Relative poverty lines, such as 60 percent of median income used in European statistics, measure exclusion from ordinary living standards and can rise while absolute poverty falls. National lines reflect local costs and norms and govern domestic policy. Survey sparsity is the binding limit: many low-income states have household surveys only every several years, and estimates between surveys are modelled from growth assumptions. A poverty map is therefore a dated, modelled surface, not a census of the poor. A line revision reprices measured poverty without any household income changing, which is why the vintage belongs in every citation.",
+     "text": "The World Bank's international poverty lines from its June 2025 update — $3.00 per person per day in 2021 PPP for extreme poverty, $4.20 for lower-middle-income and $8.30 for upper-middle-income contexts, replacing $2.15, $3.65 and $6.85 in 2017 PPP — are built from national poverty lines converted at PPP. They enable global comparison but inherit PPP revision risk: benchmark updates shift measured poverty without lives changing, so vintages must be stated and series not spliced carelessly. Relative poverty lines, such as 60 percent of median income used in European statistics, measure exclusion from ordinary living standards and can rise while absolute poverty falls. National lines reflect local costs and norms and govern domestic policy. Survey sparsity is the binding limit: many low-income states have household surveys only every several years, and estimates between surveys are modelled from growth assumptions. A poverty map is therefore a dated, modelled surface, not a census of the poor. A line revision reprices measured poverty without any household income changing, which is why the vintage belongs in every citation.",
      "takeaway": "State line, PPP vintage, and survey year; between-survey poverty is modelled.",
      "sourceRefs": [
       "world-bank-pip-2025",
@@ -2745,8 +2748,8 @@
     },
     {
      "heading": "Spatial poverty traps: when place perpetuates deprivation",
-     "body": "A spatial poverty trap exists where location itself — remoteness, poor soils, disease burden, missing infrastructure, weak market access — keeps households poor beyond what their individual characteristics predict. Jalan and Ravallion's work on rural China found geographic capital effects on consumption growth, evidence that place-based disadvantage persists. Mechanisms include high transport costs cutting farm-gate prices, thin labour markets, covariate shocks such as drought hitting whole regions, and public services that never arrive. Traps imply policy beyond household transfers: roads, irrigation, disease control, and market integration targeted at places, evaluated for whether they raise returns for residents rather than merely subsidising staying. Critics warn place-based spending can be captured locally or miss poor people in better-off areas, where most poor households in some countries actually live. Target people and places jointly, with the mix argued from data.",
-     "text": "A spatial poverty trap exists where location itself — remoteness, poor soils, disease burden, missing infrastructure, weak market access — keeps households poor beyond what their individual characteristics predict. Jalan and Ravallion's work on rural China found geographic capital effects on consumption growth, evidence that place-based disadvantage persists. Mechanisms include high transport costs cutting farm-gate prices, thin labour markets, covariate shocks such as drought hitting whole regions, and public services that never arrive. Traps imply policy beyond household transfers: roads, irrigation, disease control, and market integration targeted at places, evaluated for whether they raise returns for residents rather than merely subsidising staying. Critics warn place-based spending can be captured locally or miss poor people in better-off areas, where most poor households in some countries actually live. Target people and places jointly, with the mix argued from data.",
+     "body": "A spatial poverty trap exists where location itself — remoteness, poor soils, disease burden, missing infrastructure, weak market access — keeps households poor beyond what their individual characteristics predict. Jalan and Ravallion's work on rural China found geographic capital effects on consumption growth, evidence that place-based disadvantage persists. Mechanisms include high transport costs cutting farm-gate prices, thin labour markets, covariate shocks such as drought hitting whole regions, and public services that never arrive. Traps imply policy beyond household transfers: roads, irrigation, disease control, and market integration targeted at places, evaluated for whether they raise returns for residents rather than merely subsidising staying. Place-based spending can be captured locally or miss poor people in better-off areas, where most poor households in some countries actually live. Target people and places jointly, with the mix argued from data.",
+     "text": "A spatial poverty trap exists where location itself — remoteness, poor soils, disease burden, missing infrastructure, weak market access — keeps households poor beyond what their individual characteristics predict. Jalan and Ravallion's work on rural China found geographic capital effects on consumption growth, evidence that place-based disadvantage persists. Mechanisms include high transport costs cutting farm-gate prices, thin labour markets, covariate shocks such as drought hitting whole regions, and public services that never arrive. Traps imply policy beyond household transfers: roads, irrigation, disease control, and market integration targeted at places, evaluated for whether they raise returns for residents rather than merely subsidising staying. Place-based spending can be captured locally or miss poor people in better-off areas, where most poor households in some countries actually live. Target people and places jointly, with the mix argued from data.",
      "takeaway": "Place can perpetuate poverty through access and covariate shocks; target people and places jointly.",
      "sourceRefs": [
       "jalan-ravallion-2002",
@@ -2848,7 +2851,7 @@
      "title": "Poverty concentration cases across regions and settlements (case locator; no thematic shading drawn)",
      "kind": "locator",
      "dataSource": "Natural Earth 1:110m base geometries (public domain); official statistics as cited",
-     "license": "Natural Earth public domain; indicator values redrawn with attribution to the cited source",
+     "license": "Natural Earth public domain; case selection from the cited source; no indicator values are plotted",
      "attribution": "Base geometry: Natural Earth (public domain). Data: World Bank. Poverty and Inequality Platform (PovcalNet successor) and Poverty, Prosperity, and Planet reporting.; UNDP. Human Development Report 2023–24; global MPI subnational tables.",
      "projection": "Equal Earth (equal-area), centred on 10°E",
      "normalization": "Locator/flow/diagram: no areal shading of raw counts; symbols, highlights, or labelled values only",
@@ -2860,7 +2863,7 @@
       "natural-earth"
      ],
      "sourceRef": "world-bank-pip-2024",
-     "boundaryNote": "Boundary policy A: United Nations cartographic presentation is the reference, with Natural Earth 1:110m Admin-0 geometry used as a de facto basemap depiction. Contested-status polygons named in this course—including Western Sahara, Kosovo, Taiwan, Palestine, Cyprus/Northern Cyprus and Somaliland—carry a dashed outline and hatching to mark disputed or incomplete recognition, not a settled status. Claim lines are dashed and labelled by claimant where a claim is the subject, including Russia's claimed annexations of Crimea, Donetsk, Luhansk, Kherson and Zaporizhzhia; the Kashmir Line of Control is shown separately as a control line, not as an international boundary or a claim line. Antarctic territorial claim sectors are not drawn. Small states too small to read as polygons are shown by labelled point markers. Display names generally follow UN usage, with join keys kept separate; 'Taiwan' is retained as a plain display label and is an exception to UN statistical naming. Competing positions are attributed in prose; boundaries and names shown imply no endorsement, acceptance, or opinion on legal status.",
+     "boundaryNote": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill does not extend across it) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea and the four claimed oblasts take Ukraine's fill and highlight, never Russia's. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
      "highlightRegions": [
       "Kenya",
       "Ethiopia",
@@ -2879,14 +2882,14 @@
      "license": "Original diagram of cited published values with attribution to the World Bank (CC BY 4.0 for World Bank data)",
      "attribution": "Data: World Bank, Poverty and Inequality Platform, June 2025 update. No base geometry is used in this diagram.",
      "projection": "Schematic diagram — no geographic projection",
-     "normalization": "Schematic categories; no areal shading and no magnitude implied by category size",
-     "classBreaks": "Not applicable: no choropleth classes. Direct labels plus a colourblind-safe palette with non-colour encoding (labels/pattern) for highlighted categories; missing data labelled 'no data', never shown as zero.",
+     "normalization": "Labelled values as shown; bar or segment size encodes the stated value, and no country shading is drawn.",
+     "classBreaks": "No choropleth classes; direct labels carry the values.",
      "claim": "Current lines are $3.00, $4.20 and $8.30 per person per day in 2021 PPP (June 2025), replacing $2.15, $3.65 and $6.85 in 2017 PPP; higher lines apply in richer contexts.",
      "sourceRefs": [
       "world-bank-pip-2025"
      ],
      "sourceRef": "world-bank-pip-2025",
-     "boundaryNote": "Not applicable: this is a pure diagram or chart with no map panel, so no geographic boundaries are drawn and boundary policy A has no geometry to govern.",
+     "boundaryNote": "Not applicable: this is a diagram or chart with no map panel, so no geographic boundaries are drawn.",
      "chartData": [
       {
        "label": "Extreme poverty line",
@@ -2969,7 +2972,7 @@
      ]
     },
     {
-     "front": "Common error to avoid in this unit?",
+     "front": "Common error to avoid?",
      "back": "Splicing poverty series across PPP vintages without noting revision.",
      "sourceRefs": [
       "world-bank-pip-2024"
@@ -3004,10 +3007,10 @@
     {
      "question": "Between-country inequality fell largely because:",
      "options": [
-      "Rich countries stopped growing entirely",
-      "All countries grew at exactly equal rates",
+      "Rich countries grew slowly in that period",
+      "Countries grew at similar rates in that period",
       "Large poor economies grew faster than rich ones",
-      "Within-country Gini values all fell"
+      "Within-country Gini values fell in most countries"
      ],
      "answerIndex": 2,
      "explanation": "China and India's growth drove population-weighted convergence.",
@@ -3038,14 +3041,14 @@
     {
      "question": "Jalan and Ravallion's geographic capital finding implies:",
      "options": [
-      "Roads never raise farm incomes",
-      "Place has no effect once household traits count",
-      "Migration always eliminates poverty",
+      "Roads raise farm incomes through market access",
+      "Place has little effect once household traits count",
+      "Migration reduces poverty in sending areas",
       "Location itself affects consumption growth"
      ],
      "answerIndex": 3,
      "explanation": "Geographic disadvantage persisted beyond household characteristics.",
-     "claimRef": "inequality-beyond-income-wealth-services-and-exposure",
+     "claimRef": "spatial-poverty-traps-when-place-perpetuates-deprivation",
      "sourceRefs": [
       "jalan-ravallion-2002"
      ],
@@ -3088,13 +3091,13 @@
      "question": "Urban poverty is often undercounted because:",
      "options": [
       "Survey frames miss settlements and urban costs",
-      "Urban lines are always higher",
-      "Cities have no informal settlements at all",
-      "Censuses exclude rural areas"
+      "Urban poverty lines are set higher than rural lines",
+      "Informal settlements are hard to enumerate",
+      "Censuses undercount rural areas"
      ],
      "answerIndex": 0,
      "explanation": "Frame coverage and cost differences bias urban estimates down.",
-     "claimRef": "poverty-lines-absolute-relative-and-revised",
+     "claimRef": "where-poverty-concentrates-regions-districts-settlements",
      "sourceRefs": [
       "world-bank-pip-2024"
      ],
@@ -3103,14 +3106,14 @@
     {
      "question": "The elephant curve pattern is sensitive to:",
      "options": [
-      "The colour scheme chosen for the chart",
+      "The income concept used for each country",
       "Choice of endpoints and data revisions",
-      "Whether Gini is reported",
-      "Number of countries in Europe"
+      "Whether a Gini coefficient is also reported",
+      "The population weights applied to countries"
      ],
      "answerIndex": 1,
      "explanation": "Growth incidence results shift with period and vintage.",
-     "claimRef": "poverty-lines-absolute-relative-and-revised",
+     "claimRef": "between-country-convergence-within-country-divergence",
      "sourceRefs": [
       "lakner-milanovic-2016",
       "milanovic-2016"
@@ -3363,7 +3366,7 @@
    "accelerated": false,
    "hoursNormal": 4,
    "hoursAccelerated": 0,
-   "entry": "Most of the world's poor people still live in rural areas, and their livelihoods combine farming, wage work, trade, migration, and remittances in portfolios that single-sector policies often miss. This unit examines agrarian change — farm sizes, land tenure, and who gains from commercialisation — the mixed record of land reform from East Asia to southern Africa, and the evidence on microfinance from randomised evaluations. Livelihoods frameworks associated with Ellis and Scoones organise the analysis around assets, vulnerability, and institutions. Cases centre on smallholder systems in East and West Africa, South and Southeast Asia, and the Andes, where land pressure, climate risk, and market integration are reshaping rural life fastest. The emphasis throughout is on terms and evidence: who gains, who bears risk, and what evaluated studies actually found in named places and periods.",
+   "entry": "Most of the world's poor people still live in rural areas, and their livelihoods combine farming, wage work, trade, migration, and remittances in portfolios that single-sector policies often miss. This unit examines agrarian change — farm sizes, land tenure, and who gains from commercialisation — the mixed record of land reform from East Asia to southern Africa, and the evidence on microfinance from randomised evaluations. Livelihoods frameworks associated with Ellis and Scoones organise the analysis around assets, vulnerability, and institutions. Cases centre on smallholder systems in East and West Africa, South and Southeast Asia, and Latin American cases, where land pressure, climate risk, and market integration are reshaping rural life fastest. The emphasis throughout is on terms and evidence: who gains, who bears risk, and what evaluated studies actually found in named places and periods.",
    "study": [
     {
      "heading": "Livelihoods portfolios: assets, vulnerability, institutions",
@@ -3503,7 +3506,7 @@
      "title": "Rural cases: smallholders, reform, microfinance, safety nets (case locator; no thematic shading drawn)",
      "kind": "locator",
      "dataSource": "Natural Earth 1:110m base geometries (public domain); official statistics as cited",
-     "license": "Natural Earth public domain; indicator values redrawn with attribution to the cited source",
+     "license": "Natural Earth public domain; case selection from the cited source; no indicator values are plotted",
      "attribution": "Base geometry: Natural Earth (public domain). Cases after Ellis (2000) and Banerjee, Karlan and Zinman (2015), as cited.",
      "projection": "Equal Earth (equal-area), centred on 10°E",
      "normalization": "Locator/flow/diagram: no areal shading of raw counts; symbols, highlights, or labelled values only",
@@ -3515,7 +3518,7 @@
       "natural-earth"
      ],
      "sourceRef": "ellis-2000",
-     "boundaryNote": "Boundary policy A: United Nations cartographic presentation is the reference, with Natural Earth 1:110m Admin-0 geometry used as a de facto basemap depiction. Contested-status polygons named in this course—including Western Sahara, Kosovo, Taiwan, Palestine, Cyprus/Northern Cyprus and Somaliland—carry a dashed outline and hatching to mark disputed or incomplete recognition, not a settled status. Claim lines are dashed and labelled by claimant where a claim is the subject, including Russia's claimed annexations of Crimea, Donetsk, Luhansk, Kherson and Zaporizhzhia; the Kashmir Line of Control is shown separately as a control line, not as an international boundary or a claim line. Antarctic territorial claim sectors are not drawn. Small states too small to read as polygons are shown by labelled point markers. Display names generally follow UN usage, with join keys kept separate; 'Taiwan' is retained as a plain display label and is an exception to UN statistical naming. Competing positions are attributed in prose; boundaries and names shown imply no endorsement, acceptance, or opinion on legal status.",
+     "boundaryNote": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill does not extend across it) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea and the four claimed oblasts take Ukraine's fill and highlight, never Russia's. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
      "highlightRegions": [
       "Malawi",
       "Kenya",
@@ -3532,11 +3535,11 @@
      "id": "livelihood-assets-schema",
      "title": "Five livelihood asset types",
      "kind": "diagram",
-     "dataSource": "Framework documentation and official statistics from the sources cited for this figure (see attribution)",
-     "license": "indicator values redrawn with attribution to the cited source",
-     "attribution": "Base geometry: Ellis, F. Rural Livelihoods and Diversity in Developing Countries. Oxford University Press, 2000.",
+     "dataSource": "Asset categories after Ellis (2000) and Scoones (2015); no measured quantities are plotted.",
+     "license": "Original schematic diagram; categories after the cited source, no measured values plotted",
+     "attribution": "Original schematic of the five livelihood asset categories in the sustainable-livelihoods framework (Ellis, 2000; Scoones, 2015); category values are schematic, not measured asset holdings.",
      "projection": "Schematic diagram — no geographic projection",
-     "normalization": "Schematic categories; no areal shading and no magnitude implied by category size",
+     "normalization": "Schematic categories; no areal shading and no magnitude implied by category size; equal schematic boxes, box size encodes no magnitude.",
      "classBreaks": "Not applicable: no choropleth classes. Direct labels plus a colourblind-safe palette with non-colour encoding (labels/pattern) for highlighted categories; missing data labelled 'no data', never shown as zero.",
      "claim": "Schematic of livelihood asset categories; not measured quantities.",
      "sourceRefs": [
@@ -3544,7 +3547,7 @@
       "ellis-2000"
      ],
      "sourceRef": "scoones-2015",
-     "boundaryNote": "Not applicable: this is a pure diagram or chart with no map panel, so no geographic boundaries are drawn and boundary policy A has no geometry to govern.",
+     "boundaryNote": "Not applicable: this is a diagram or chart with no map panel, so no geographic boundaries are drawn.",
      "chartData": [
       {
        "label": "Natural",
@@ -3578,7 +3581,7 @@
       }
      ],
      "highlightRegions": [],
-     "altText": "Five livelihood asset types. Schematic of livelihood asset categories; not measured quantities. Chart values: Natural: 1 schematic category — not a magnitude; Physical: 1 schematic category — not a magnitude; Human: 1 schematic category — not a magnitude; Financial: 1 schematic category — not a magnitude; Social: 1 schematic category — not a magnitude."
+     "altText": "Five livelihood asset types. Schematic of livelihood asset categories; not measured quantities. Chart values: Natural (schematic category, not a magnitude); Physical (schematic category, not a magnitude); Human (schematic category, not a magnitude); Financial (schematic category, not a magnitude); Social (schematic category, not a magnitude). Equal schematic boxes: box size encodes no magnitude."
     }
    ],
    "cards": [
@@ -3640,7 +3643,7 @@
      ]
     },
     {
-     "front": "Common error to avoid in this unit?",
+     "front": "Common error to avoid?",
      "back": "Equating rural livelihoods with farming alone.",
      "sourceRefs": [
       "banerjee-2015"
@@ -3666,7 +3669,7 @@
      ],
      "answerIndex": 1,
      "explanation": "Rural income combines farming, work, trade, and remittances.",
-     "claimRef": "rural-futures-youth-migration-and-the-non-farm-economy",
+     "claimRef": "livelihoods-portfolios-assets-vulnerability-institutions",
      "sourceRefs": [
       "ellis-2000"
      ],
@@ -3682,7 +3685,7 @@
      ],
      "answerIndex": 3,
      "explanation": "Effects were modest and heterogeneous, take-up limited.",
-     "claimRef": "livelihoods-portfolios-assets-vulnerability-institutions",
+     "claimRef": "microfinance-from-promise-to-evaluated-evidence",
      "sourceRefs": [
       "banerjee-2015"
      ],
@@ -3693,7 +3696,7 @@
      "options": [
       "No complementary support at all",
       "Instructions to grow export crops for buyers",
-      "Title, fencing, irrigation and cooperative membership",
+      "Fencing and export-crop contracts with buyers",
       "Credit, infrastructure, and market access"
      ],
      "answerIndex": 3,
@@ -3707,10 +3710,10 @@
     {
      "question": "Basis risk in index insurance means:",
      "options": [
-      "Insurers inspect every farm",
+      "Insurers inspect farms before paying claims",
       "Payouts arrive before planting",
       "The index may not match household loss",
-      "Premiums are always too high for farmers"
+      "Premiums are high relative to farm incomes"
      ],
      "answerIndex": 2,
      "explanation": "Index–loss mismatch undermines trust and uptake.",
@@ -3741,9 +3744,9 @@
      "question": "Contract farming outcomes depend mainly on:",
      "options": [
       "Contract terms and growers' alternatives",
-      "Farm size in hectares only",
+      "Farm size in hectares",
       "Distance to the capital city",
-      "Crop choice alone"
+      "Crop choice and export demand"
      ],
      "answerIndex": 0,
      "explanation": "Buyer power and exit options shape gains.",
@@ -3775,15 +3778,14 @@
      "options": [
       "Risk-sharing and consumption smoothing",
       "Replacing all farm credit",
-      "Eliminating rural poverty on its own",
+      "Eliminating rural poverty on its own within a few years",
       "Raising crop yields directly"
      ],
      "answerIndex": 0,
      "explanation": "Payments ease transfers and shock response.",
      "claimRef": "microfinance-from-promise-to-evaluated-evidence",
      "sourceRefs": [
-      "jack-suri-2014",
-      "ellis-2000"
+      "jack-suri-2014"
      ],
      "mapRef": null
     }
@@ -4029,8 +4031,8 @@
    "study": [
     {
      "heading": "Architecture: goals, targets, indicators, tiers",
-     "body": "The 2030 Agenda's 17 goals and 169 targets are monitored through a global indicator framework maintained by the UN Statistical Commission, with indicators tiered by methodological development and data availability. Tier I indicators have established methods and regular country data; lower tiers signal methods or coverage still developing. The UN Sustainable Development Goals Report compiles custodian-agency data with stated gaps: many indicators lack data for large shares of countries, and regional aggregates hide missing states. National statistical capacity is therefore itself a development geography — civil registration, household surveys, and geospatial data are strong in some states and fragmentary in fragile ones. Voluntary national reviews let governments report progress in their own framing, useful as political documents and weak as verification. Read any SDG scoreboard by tier, coverage, and vintage before ranking places.",
-     "text": "The 2030 Agenda's 17 goals and 169 targets are monitored through a global indicator framework maintained by the UN Statistical Commission, with indicators tiered by methodological development and data availability. Tier I indicators have established methods and regular country data; lower tiers signal methods or coverage still developing. The UN Sustainable Development Goals Report compiles custodian-agency data with stated gaps: many indicators lack data for large shares of countries, and regional aggregates hide missing states. National statistical capacity is therefore itself a development geography — civil registration, household surveys, and geospatial data are strong in some states and fragmentary in fragile ones. Voluntary national reviews let governments report progress in their own framing, useful as political documents and weak as verification. Read any SDG scoreboard by tier, coverage, and vintage before ranking places.",
+     "body": "The 2030 Agenda's 17 goals and 169 targets are monitored through a global indicator framework maintained by the UN Statistical Commission, with indicators tiered by methodological development and data availability. Tier I indicators are conceptually clear, with internationally established methodology and standards and data regularly produced by countries; Tier II indicators also have established methodology and standards, but countries do not regularly produce the data; no Tier III indicators remain in the current global framework. The UN Sustainable Development Goals Report compiles custodian-agency data with stated gaps: many indicators lack data for large shares of countries, and regional aggregates hide missing states. National statistical capacity is therefore itself a development geography — civil registration, household surveys, and geospatial data are strong in some states and fragmentary in fragile ones. Voluntary national reviews let governments report progress in their own framing, useful as political documents and weak as verification. Read any SDG scoreboard by tier, coverage, and vintage before ranking places.",
+     "text": "The 2030 Agenda's 17 goals and 169 targets are monitored through a global indicator framework maintained by the UN Statistical Commission, with indicators tiered by methodological development and data availability. Tier I indicators are conceptually clear, with internationally established methodology and standards and data regularly produced by countries; Tier II indicators also have established methodology and standards, but countries do not regularly produce the data; no Tier III indicators remain in the current global framework. The UN Sustainable Development Goals Report compiles custodian-agency data with stated gaps: many indicators lack data for large shares of countries, and regional aggregates hide missing states. National statistical capacity is therefore itself a development geography — civil registration, household surveys, and geospatial data are strong in some states and fragmentary in fragile ones. Voluntary national reviews let governments report progress in their own framing, useful as political documents and weak as verification. Read any SDG scoreboard by tier, coverage, and vintage before ranking places.",
      "takeaway": "Indicator tiers and coverage gaps decide what SDG scoreboards can show.",
      "sourceRefs": [
       "un-sdg-report-2024",
@@ -4055,8 +4057,7 @@
      "takeaway": "Trade-offs are place-specific: name the aquifer, frontier, and whose land.",
      "sourceRefs": [
       "un-sdg-report-2024",
-      "potter-2018",
-      "iaeg-sdgs-tiers"
+      "potter-2018"
      ]
     },
     {
@@ -4071,7 +4072,7 @@
     },
     {
      "heading": "Causal identification preview: effect versus everything else changing",
-     "body": "Knowing an indicator improved is not knowing a programme caused it. Causal identification asks what would have happened without the intervention — the counterfactual. Randomised evaluations create comparable groups by lottery, as in the microfinance trials; where randomisation is infeasible, designs exploit thresholds (regression discontinuity), phased rollouts (difference-in-differences), or matched comparisons, each with assumptions that must be stated and probed. Threats include selection into programmes, spillovers to neighbours, and simultaneous policies. Angrist and Pischke's Mostly Harmless Econometrics and the development-evaluation literature associated with Banerjee and Duflo supply the standard toolkit at preview level. For SDG monitoring, the implication is humility: scoreboards track outcomes; attribution to specific policies needs designed evaluation. Confusing the two overclaims credit and misallocates budgets.",
+     "body": "Knowing an indicator improved is not knowing a programme caused it. Causal identification asks what would have happened without the intervention — the counterfactual. Randomised evaluations create comparable groups by lottery, as in the microfinance trials; where randomisation is infeasible, designs exploit thresholds (regression discontinuity), phased rollouts (difference-in-differences), or matched comparisons, each with assumptions that must be stated and probed. Threats include selection into programmes, spillovers to neighbours, and simultaneous policies. Angrist and Pischke's Mostly Harmless Econometrics and the development-evaluation literature associated with Banerjee and Duflo supply the standard toolkit at preview level. For SDG monitoring, the implication is humility: scoreboards track outcomes; attribution to specific policies needs designed evaluation. Confusing the two overclaims credit and misallocates budgets. Worked contrast: if a treated district’s indicator rises from 40 to 55 while a comparison district rises from 38 to 45, the difference-in-differences estimate is (55−40)−(45−38)=8, and it rests on the parallel-trends assumption that, absent treatment, the treated district would have followed the comparison trend; different pre-trends or a shock hitting only one district breaks that reading. Regression discontinuity instead compares units just either side of an eligibility threshold and rests on continuity: outcomes would have evolved smoothly across the threshold absent treatment, with no precise manipulation of eligibility.",
      "text": "Knowing an indicator improved is not knowing a programme caused it. Causal identification asks what would have happened without the intervention — the counterfactual. Randomised evaluations create comparable groups by lottery, as in the microfinance trials; where randomisation is infeasible, designs exploit thresholds (regression discontinuity), phased rollouts (difference-in-differences), or matched comparisons, each with assumptions that must be stated and probed. Threats include selection into programmes, spillovers to neighbours, and simultaneous policies. Angrist and Pischke's Mostly Harmless Econometrics and the development-evaluation literature associated with Banerjee and Duflo supply the standard toolkit at preview level. For SDG monitoring, the implication is humility: scoreboards track outcomes; attribution to specific policies needs designed evaluation. Confusing the two overclaims credit and misallocates budgets.",
      "takeaway": "Outcomes are not attribution; causal claims need a counterfactual design.",
      "sourceRefs": [
@@ -4081,8 +4082,8 @@
     },
     {
      "heading": "Governing by indicators: incentives and blind spots",
-     "body": "Indicators govern behaviour. When funding or reputation follows a metric, systems optimise the metric: teaching to the test, connecting households counted as electrified at minimal service tiers, or reclassifying deprivation. Fukuda-Parr and colleagues analyse how indicator selection itself encodes priorities — what is counted becomes what counts, and unmeasured goals such as inequality within countries or policy coherence receive less attention. Data politics follow: governments dispute estimates, custodian agencies revise series, and missing data can be strategic. None of this makes measurement futile; it makes indicator literacy a geographic skill. State definition, tier, coverage, vintage, and incentive effects, triangulate with independent sources, and keep qualitative evidence about lived change beside the scoreboard. Sustainable development, assessed honestly, is a set of measured trajectories with named uncertainties — not a single grade.",
-     "text": "Indicators govern behaviour. When funding or reputation follows a metric, systems optimise the metric: teaching to the test, connecting households counted as electrified at minimal service tiers, or reclassifying deprivation. Fukuda-Parr and colleagues analyse how indicator selection itself encodes priorities — what is counted becomes what counts, and unmeasured goals such as inequality within countries or policy coherence receive less attention. Data politics follow: governments dispute estimates, custodian agencies revise series, and missing data can be strategic. None of this makes measurement futile; it makes indicator literacy a geographic skill. State definition, tier, coverage, vintage, and incentive effects, triangulate with independent sources, and keep qualitative evidence about lived change beside the scoreboard. Sustainable development, assessed honestly, is a set of measured trajectories with named uncertainties — not a single grade.",
+     "body": "Indicators govern behaviour. When funding or reputation follows a metric, systems optimise the metric: teaching to the test, connecting households counted as electrified at minimal service tiers, or reclassifying deprivation. Fukuda-Parr and colleagues analyse how indicator selection itself encodes priorities — what is counted becomes what counts, and topics with weaker coverage, such as within-country inequality (indicator 10.1.1) or policy coherence (17.14.1), receive less attention than topics with regular data; both have indicators, so the gap is coverage and quality, not absence from the framework. Data politics follow: governments dispute estimates, custodian agencies revise series, and missing data can be strategic. None of this makes measurement futile; it makes indicator literacy a geographic skill. State definition, tier, coverage, vintage, and incentive effects, triangulate with independent sources, and keep qualitative evidence about lived change beside the scoreboard. Sustainable development, assessed honestly, is a set of measured trajectories with named uncertainties — not a single grade.",
+     "text": "Indicators govern behaviour. When funding or reputation follows a metric, systems optimise the metric: teaching to the test, connecting households counted as electrified at minimal service tiers, or reclassifying deprivation. Fukuda-Parr and colleagues analyse how indicator selection itself encodes priorities — what is counted becomes what counts, and topics with weaker coverage, such as within-country inequality (indicator 10.1.1) or policy coherence (17.14.1), receive less attention than topics with regular data; both have indicators, so the gap is coverage and quality, not absence from the framework. Data politics follow: governments dispute estimates, custodian agencies revise series, and missing data can be strategic. None of this makes measurement futile; it makes indicator literacy a geographic skill. State definition, tier, coverage, vintage, and incentive effects, triangulate with independent sources, and keep qualitative evidence about lived change beside the scoreboard. Sustainable development, assessed honestly, is a set of measured trajectories with named uncertainties — not a single grade.",
      "takeaway": "Indicators create incentives; literacy about tiers and gaming is the safeguard.",
      "sourceRefs": [
       "fukuda-parr-2019",
@@ -4104,9 +4105,9 @@
    "concepts": [
     {
      "term": "SDG indicator tier",
-     "definition": "Classification by methodological maturity and data availability in the global framework.",
+     "definition": "IAEG-SDGs classification: Tier I has established methodology and regularly produced country data; Tier II has established methodology but data not regularly produced; no Tier III indicators remain in the current framework.",
      "sourceRefs": [
-      "un-sdg-report-2024"
+      "iaeg-sdgs-tiers"
      ]
     },
     {
@@ -4167,46 +4168,47 @@
      "title": "Trade-off cases: basins, forest frontiers, energy access (case locator; no thematic shading drawn)",
      "kind": "locator",
      "dataSource": "Natural Earth 1:110m base geometries (public domain); official statistics as cited",
-     "license": "Natural Earth public domain; indicator values redrawn with attribution to the cited source",
+     "license": "Natural Earth public domain; case selection from the cited source; no indicator values are plotted",
      "attribution": "Base geometry: Natural Earth (public domain). Data: United Nations. The Sustainable Development Goals Report 2024 and global indicator framework database.",
      "projection": "Equal Earth (equal-area), centred on 10°E",
      "normalization": "Locator/flow/diagram: no areal shading of raw counts; symbols, highlights, or labelled values only",
      "classBreaks": "Not applicable: no choropleth classes. Direct labels plus a colourblind-safe palette with non-colour encoding (labels/pattern) for highlighted categories; missing data labelled 'no data', never shown as zero.",
-     "claim": "Cases span South Asia, East and Central Africa, and Amazonia. Highlighted countries are case locators; no thematic shading is drawn.",
+     "claim": "Cases span South Asia, Central and East Africa, and Amazonia. Highlighted countries are case locators; no thematic shading is drawn.",
      "sourceRefs": [
       "un-sdg-report-2024",
       "natural-earth"
      ],
      "sourceRef": "un-sdg-report-2024",
-     "boundaryNote": "Boundary policy A: United Nations cartographic presentation is the reference, with Natural Earth 1:110m Admin-0 geometry used as a de facto basemap depiction. Contested-status polygons named in this course—including Western Sahara, Kosovo, Taiwan, Palestine, Cyprus/Northern Cyprus and Somaliland—carry a dashed outline and hatching to mark disputed or incomplete recognition, not a settled status. Claim lines are dashed and labelled by claimant where a claim is the subject, including Russia's claimed annexations of Crimea, Donetsk, Luhansk, Kherson and Zaporizhzhia; the Kashmir Line of Control is shown separately as a control line, not as an international boundary or a claim line. Antarctic territorial claim sectors are not drawn. Small states too small to read as polygons are shown by labelled point markers. Display names generally follow UN usage, with join keys kept separate; 'Taiwan' is retained as a plain display label and is an exception to UN statistical naming. Competing positions are attributed in prose; boundaries and names shown imply no endorsement, acceptance, or opinion on legal status.",
+     "boundaryNote": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill does not extend across it) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea and the four claimed oblasts take Ukraine's fill and highlight, never Russia's. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
      "highlightRegions": [
       "Pakistan",
       "India",
-      "Kenya",
-      "Tanzania",
       "Brazil",
       "Democratic Republic of the Congo",
       "Bangladesh",
       "Rwanda"
      ],
-     "altText": "Trade-off cases: basins, forest frontiers, energy access. Cases span South Asia, East and Central Africa, and Amazonia. Highlighted: Pakistan, India, Kenya, Tanzania, Brazil, Democratic Republic of the Congo, Bangladesh, Rwanda."
+     "altText": "Trade-off cases: basins, forest frontiers, energy access. Cases span South Asia and Amazonia, with the Democratic Republic of the Congo and Rwanda locating Central and East African cases discussed in the text. Highlighted: Pakistan, India, Brazil, Democratic Republic of the Congo, Bangladesh, Rwanda. No thematic shading is drawn.",
+     "pointMarkers": [
+      "Rwanda"
+     ]
     },
     {
      "id": "sdg-architecture-counts",
      "title": "SDG architecture counts",
      "kind": "diagram",
      "dataSource": "Framework documentation and official statistics from the sources cited for this figure (see attribution)",
-     "license": "indicator values redrawn with attribution to the cited source",
+     "license": "Original diagram; values redrawn with attribution to the cited source",
      "attribution": "Data: United Nations. The Sustainable Development Goals Report 2024 and global indicator framework database.",
      "projection": "Schematic diagram — no geographic projection",
-     "normalization": "Schematic categories; no areal shading and no magnitude implied by category size",
-     "classBreaks": "Not applicable: no choropleth classes. Direct labels plus a colourblind-safe palette with non-colour encoding (labels/pattern) for highlighted categories; missing data labelled 'no data', never shown as zero.",
+     "normalization": "Labelled values as shown; bar or segment size encodes the stated value, and no country shading is drawn.",
+     "classBreaks": "No choropleth classes; direct labels carry the values.",
      "claim": "The 2030 Agenda sets 17 goals and 169 targets tracked by a tiered indicator framework.",
      "sourceRefs": [
       "un-sdg-report-2024"
      ],
      "sourceRef": "un-sdg-report-2024",
-     "boundaryNote": "Not applicable: this is a pure diagram or chart with no map panel, so no geographic boundaries are drawn and boundary policy A has no geometry to govern.",
+     "boundaryNote": "Not applicable: this is a diagram or chart with no map panel, so no geographic boundaries are drawn.",
      "chartData": [
       {
        "label": "Goals",
@@ -4285,7 +4287,7 @@
      ]
     },
     {
-     "front": "Common error to avoid in this unit?",
+     "front": "Common error to avoid?",
      "back": "Ranking SDG progress without tier, coverage, or vintage.",
      "sourceRefs": [
       "fukuda-parr-2019"
@@ -4305,9 +4307,9 @@
      "question": "An SDG indicator in a lower tier signals:",
      "options": [
       "Methods are established, but country data are not regularly produced",
-      "Countries have met the target",
-      "The goal is unimportant to member states",
-      "The indicator is purely qualitative"
+      "Countries have already met the associated target",
+      "The goal is unimportant to UN member states",
+      "The indicator is purely qualitative, with no agreed method"
      ],
      "answerIndex": 0,
      "explanation": "Tier II indicators are conceptually clear and have internationally established methodology and standards, but countries do not regularly produce the data. Tier I also requires regular production for at least 50% of countries and population in every relevant region.",
@@ -4321,10 +4323,10 @@
     {
      "question": "National SDG progress can hide regional regression because:",
      "options": [
-      "Regions report identical values",
+      "Regions report similar values",
       "Averages conceal lagging districts",
-      "Indicators are never reported subnationally",
-      "Targets apply only to capitals"
+      "Regional values are reported with long lags",
+      "Targets apply mainly to capital cities"
      ],
      "answerIndex": 1,
      "explanation": "Subnational unevenness is the core geographic warning.",
@@ -4345,7 +4347,7 @@
      ],
      "answerIndex": 0,
      "explanation": "Food security gains can cost water and ecosystem goals.",
-     "claimRef": "architecture-goals-targets-indicators-tiers",
+     "claimRef": "trade-offs-mapped-land-water-energy-climate",
      "sourceRefs": [
       "un-sdg-report-2024",
       "potter-2018"
@@ -4379,7 +4381,7 @@
      ],
      "answerIndex": 2,
      "explanation": "Parallel-trends assumptions must be stated and probed.",
-     "claimRef": "architecture-goals-targets-indicators-tiers",
+     "claimRef": "causal-identification-preview-effect-versus-everything-else-changing",
      "sourceRefs": [
       "angrist-pischke-2009"
      ],
@@ -4395,7 +4397,7 @@
      ],
      "answerIndex": 3,
      "explanation": "Incentives attached to metrics distort behaviour toward the proxy.",
-     "claimRef": "indicator-geographies-subnational-unevenness",
+     "claimRef": "governing-by-indicators-incentives-and-blind-spots",
      "sourceRefs": [
       "fukuda-parr-2019"
      ],
@@ -4428,7 +4430,7 @@
      ],
      "answerIndex": 2,
      "explanation": "Co-benefits must be measured, not assumed.",
-     "claimRef": "architecture-goals-targets-indicators-tiers",
+     "claimRef": "synergies-and-sequencing-where-goals-reinforce",
      "sourceRefs": [
       "fukuda-parr-2019",
       "un-sdg-report-2024"

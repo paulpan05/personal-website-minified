@@ -13,7 +13,7 @@
    "world-soils-wrb",
    "biomes-vegetation-zones"
   ],
-  "boundaryPolicy": "Boundary policy A: United Nations cartographic presentation governs as the reference. The basemap geometry is Natural Earth 1:110m Admin-0 (a de facto depiction) presented following that presentation; where a contested-status polygon is in frame (including Western Sahara, Kosovo, Taiwan, Palestine, Cyprus and Somaliland where in frame) it carries a dashed outline and hatching, and a dashed control line for the Kashmir Line of Control and dashed schematic claim lines for Crimea, Donetsk, Luhansk, Kherson and Zaporizhzhia are drawn where in frame, not as surveyed boundaries. Antarctic territorial claim sectors are not drawn. Small states too small to read as polygons are shown by labelled point markers. Display names follow UN usage, with join keys kept separate. Competing positions are attributed in prose; boundaries and names shown imply no endorsement, acceptance, or opinion on legal status.",
+  "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill does not extend across it) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea and the four claimed oblasts take Ukraine's fill and highlight, never Russia's. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
   "exampleGeographyNote": "Worked cases span Africa (Sahel, Congo Basin, Ethiopian highlands, Madagascar, Serengeti, Cape), Asia (North China Plain, Mekong, Indus, Central Asia, Wallacea, Java), South America (Amazonia, Cerrado, Pampas, Andes, Galápagos), Oceania (Murray-Darling, New Zealand, Australian bush and interior), Europe (steppe, Mediterranean) and North America (prairies, boreal Canada, Great Lakes); North America plus Europe cases are a minority."
  },
  "units": [
@@ -69,6 +69,7 @@
      "heading": "Worked comparisons across continents",
      "body": "Put the framework to work on three contrasts. First, the North China Plain and the Guiana Shield: both warm, but loess parent material plus millennia of cultivation give the plain deep silty soils, while ancient granite under heavy rain gives thin, leached soils in Guyana and Suriname. Second, the Ethiopian highlands and the Australian interior: basalt in both, but highland rainfall and cooler temperatures produce clay-rich highland soils, while aridity and great age in Australia produce salt- and carbonate-accumulating profiles. Third, one hillslope in Rwanda or Nepal: shoulder, footslope and valley soils differ within a hundred metres because relief moves water and sediment. In each case naming the factor that changes explains the pattern; naming only the soil class does not. FAO's Status of the World's Soil Resources uses exactly this logic when it attributes regional soil threats — erosion on steep cultivated slopes, salinisation in dry irrigated lowlands, nutrient depletion on old tropical surfaces — to factor combinations rather than to soil names alone.",
      "sourceRefs": [
+      "weil-brady",
       "fao-swsr"
      ]
     },
@@ -76,7 +77,8 @@
      "heading": "Common errors",
      "body": "Four errors recur. First, treating the five factors as independent dials: in reality climate drives organisms, relief modifies climate locally, and people now act as a sixth, fast-acting factor through cultivation, irrigation and sealing. Second, assuming fertile vegetation means fertile soil: Amazonian and Congolese rainforest grows on some of the most leached soils on Earth, recycling nutrients in biomass rather than storing them in the ground. Third, reading bedrock maps as soil maps where loess, alluvium or till intervene. Fourth, equating age with quality: young alluvial and volcanic soils are often the most fertile, and very old surfaces the most depleted. Amundson and colleagues stress the consequence: soil forms over centuries to millennia but can be stripped in years, so the time factor is the one human action most easily outruns.",
      "sourceRefs": [
-      "amundson-2015"
+      "weil-brady",
+      "jenny-1941"
      ]
     }
    ],
@@ -144,13 +146,13 @@
      "title": "Soil-forming factor contrasts: case regions",
      "kind": "locator",
      "claim": "Contrasting parent material, climate and age explain soil differences better than latitude alone.",
-     "dataSource": "Natural Earth 1:110m basemap (version 5.1.1); case regions from Weil & Brady and FAO SWSR",
+     "dataSource": "Natural Earth 110m basemap; case regions from Weil & Brady and FAO SWSR",
      "license": "Public domain (Natural Earth); case selection and labels are original to this unit",
      "attribution": "Basemap: Natural Earth (public domain). Cases as cited in the unit sources.",
      "projection": "Natural Earth projection; categorical highlights only, no area comparison claimed",
      "normalization": "No quantitative normalization: locator highlights only; no rates are encoded in colour. Country highlights are locators only; they do not encode the phenomenon's extent, rate or magnitude.",
      "classBreaks": "No class breaks; highlighted regions are named cases, not a measured variable.",
-     "boundaryPolicy": "Boundary policy A: United Nations cartographic presentation governs as the reference. The basemap geometry is Natural Earth 1:110m Admin-0 (a de facto depiction) presented following that presentation; where a contested-status polygon is in frame (including Western Sahara, Kosovo, Taiwan, Palestine, Cyprus and Somaliland where in frame) it carries a dashed outline and hatching, and a dashed control line for the Kashmir Line of Control and dashed schematic claim lines for Crimea, Donetsk, Luhansk, Kherson and Zaporizhzhia are drawn where in frame, not as surveyed boundaries. Antarctic territorial claim sectors are not drawn. Small states too small to read as polygons are shown by labelled point markers. Display names follow UN usage, with join keys kept separate. Competing positions are attributed in prose; boundaries and names shown imply no endorsement, acceptance, or opinion on legal status.",
+     "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill does not extend across it) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea and the four claimed oblasts take Ukraine's fill and highlight, never Russia's. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
      "sourceRefs": [
       "natural-earth",
       "weil-brady",
@@ -168,7 +170,8 @@
       "Niger",
       "Kazakhstan"
      ],
-     "altText": "Soil-forming factor contrasts: case regions. Contrasting parent material, climate and age explain soil differences better than latitude alone. Highlighted: China, Guyana, Suriname, Ethiopia, Australia, Indonesia, Brazil, Mali, Niger, Kazakhstan."
+     "altText": "Soil-forming factor contrasts: case regions. Contrasting parent material, climate and age explain soil differences better than latitude alone. Highlighted: China, Guyana, Suriname, Ethiopia, Australia, Indonesia, Brazil, Mali, Niger, Kazakhstan.",
+     "accessibility": "Highlighted countries are named in the alt text and caption and must not be identified by colour alone; small states use a point marker or inset where stated."
     },
     {
      "id": "formation-timescales",
@@ -181,10 +184,11 @@
      "projection": "Not applicable (chart/diagram; no map projection)",
      "normalization": "Logarithmic time axis in years; values are order-of-magnitude ranges, not normalized rates.",
      "classBreaks": "No class breaks; ranges shown as labelled bars.",
-     "boundaryPolicy": "Not applicable: this is a pure diagram or chart with no map panel, so no geographic boundaries are drawn and boundary policy A has no geometry to govern.",
+     "boundaryPolicy": "Not applicable: this is a diagram or chart with no map panel, so no geographic boundaries are drawn.",
      "sourceRefs": [
       "weil-brady",
-      "amundson-2015"
+      "amundson-2015",
+      "synthesis"
      ],
      "chartData": [
       {
@@ -206,7 +210,8 @@
        "sourceRef": "synthesis"
       }
      ],
-     "altText": "How long soil formation takes, by process. Surface organic matter can rebuild in decades; deep profile development takes centuries to millennia. Chart values: Litter and surface organic matter: 30 years (order of magnitude); Recognisable horizon differentiation: 500 years (order of magnitude); Deep, strongly leached profile: 50000 years (order of magnitude)."
+     "altText": "How long soil formation takes, by process. Surface organic matter can rebuild in decades; deep profile development takes centuries to millennia. Chart values: Litter and surface organic matter: 30 years (order of magnitude); Recognisable horizon differentiation: 500 years (order of magnitude); Deep, strongly leached profile: 50000 years (order of magnitude).",
+     "accessibility": "All chart values are labelled directly in the alt text; no information is carried by colour alone. Where units differ, values are shown in separate labelled panels and bar lengths are not comparable."
     }
    ],
    "cards": [
@@ -285,30 +290,32 @@
     {
      "question": "Two nearby fields differ sharply in soil depth and colour. The framework's first move is to:",
      "options": [
-      "Assign both fields the same regional soil class name",
-      "Blame the difference on the mapping scale used there",
+      "Blame the difference on the mapping scale used",
       "Assume the darker field received more fertiliser input",
-      "Ask which of the five factors changes between them"
+      "Ask which of the five factors changes between them",
+      "Assign both fields the same regional soil class name"
      ],
-     "answerIndex": 3,
+     "answerIndex": 2,
      "explanation": "Jenny's framework is a comparison tool: identify the factor that varies.",
-     "claimRef": "The state-factor framework, and what it does not claim",
+     "claimRef": "soil-formation:the-state-factor-framework-and-what-it-does-not-claim",
      "sourceRefs": [
+      "weil-brady",
       "jenny-1941"
      ]
     },
     {
      "question": "Loess parent material on the North China Plain typically produces soils that are:",
      "options": [
-      "Waterlogged and grey in every horizon",
-      "Thin, stony and strongly acidic throughout",
       "Salty at the surface through every season of the year",
-      "Deep, silty and comparatively easy to work"
+      "Deep, silty and comparatively easy to work",
+      "Waterlogged and grey in every horizon",
+      "Thin, stony and strongly acidic throughout"
      ],
-     "answerIndex": 3,
+     "answerIndex": 1,
      "explanation": "Wind-blown silt gives deep, silty profiles; problems arise from erosion and management, not thinness.",
-     "claimRef": "Parent material",
+     "claimRef": "soil-formation:parent-material-the-starting-point-is-not-neutral",
      "sourceRefs": [
+      "weil-brady",
       "jenny-1941"
      ]
     },
@@ -322,22 +329,23 @@
      ],
      "answerIndex": 0,
      "explanation": "Net downward water movement removes bases and silica, leaving oxides and acidity.",
-     "claimRef": "Climate and organisms: water and life do the chemistry",
+     "claimRef": "soil-formation:climate-and-organisms-water-and-life-do-the-chemistry",
      "sourceRefs": [
+      "weil-brady",
       "jenny-1941"
      ]
     },
     {
      "question": "A footslope soil is deeper and darker than the shoulder soil above it mainly because:",
      "options": [
-      "Sediment and water accumulate downslope there",
+      "Sediment and water accumulate downslope",
       "The footslope receives more direct sunlight yearly",
       "Rain falls only on lower parts of hillslopes",
       "Bedrock changes exactly at the slope break"
      ],
      "answerIndex": 0,
      "explanation": "Relief redistributes water and colluvium; footslopes gain material and moisture.",
-     "claimRef": "Relief and time: position and age rearrange everything",
+     "claimRef": "soil-formation:relief-and-time-position-and-age-rearrange-everything",
      "sourceRefs": [
       "jenny-1941"
      ]
@@ -352,7 +360,7 @@
      ],
      "answerIndex": 3,
      "explanation": "Great age plus leaching depletes nutrients; age is not fertility.",
-     "claimRef": "Relief and time: position and age rearrange everything",
+     "claimRef": "soil-formation:relief-and-time-position-and-age-rearrange-everything",
      "sourceRefs": [
       "jenny-1941"
      ]
@@ -360,45 +368,48 @@
     {
      "question": "Grassland roots in the Eurasian steppe and Pampas help build topsoils that are:",
      "options": [
+      "Pale, bleached and strongly acidic",
       "Thin, salty and crusted at the surface",
       "Deep, dark and rich in organic matter",
-      "Grey, mottled and oxygen poor",
-      "Pale, bleached and strongly acidic"
+      "Grey, mottled and oxygen poor"
      ],
-     "answerIndex": 1,
+     "answerIndex": 2,
      "explanation": "Dense root turnover through a deep rooting zone builds organic-rich topsoil.",
-     "claimRef": "Climate and organisms: water and life do the chemistry",
+     "claimRef": "soil-formation:climate-and-organisms-water-and-life-do-the-chemistry",
      "sourceRefs": [
+      "weil-brady",
       "jenny-1941"
      ]
     },
     {
      "question": "A chronosequence on dated Icelandic lava flows is designed to isolate which factor?",
      "options": [
-      "Relief differences along one hillslope",
-      "Parent material differences between flows",
       "Organism differences between two forests",
-      "Time, with other factors near-constant"
+      "Time, with other factors near-constant",
+      "Relief differences along one hillslope",
+      "Parent material differences between flows"
      ],
-     "answerIndex": 3,
+     "answerIndex": 1,
      "explanation": "Dated surfaces of similar material and climate vary mainly in age.",
-     "claimRef": "The state-factor framework, and what it does not claim",
+     "claimRef": "soil-formation:the-state-factor-framework-and-what-it-does-not-claim",
      "sourceRefs": [
+      "weil-brady",
       "jenny-1941"
      ]
     },
     {
      "question": "Reading a bedrock map as a soil map fails most where the surface is covered by:",
      "options": [
-      "Thin soils closely matching the rock under present conditions",
-      "Loess, alluvium or glacial till deposits",
       "Steep slopes shedding material quickly",
-      "Exposed bedrock with no sediment cover"
+      "Exposed bedrock with no sediment cover",
+      "Thin soils closely matching the rock under present conditions",
+      "Loess, alluvium or glacial till deposits"
      ],
-     "answerIndex": 1,
+     "answerIndex": 3,
      "explanation": "Transported parent material decouples soil from underlying bedrock.",
-     "claimRef": "Parent material",
+     "claimRef": "soil-formation:parent-material-the-starting-point-is-not-neutral",
      "sourceRefs": [
+      "weil-brady",
       "jenny-1941"
      ]
     }
@@ -436,7 +447,7 @@
     {
      "id": "weil-brady",
      "citation": "Weil, R.R. and Brady, N.C. (2018) Elements of the Nature and Properties of Soils, 4th ed. Pearson.",
-     "locator": "soil formation, horizons, texture, structure, reaction and organic-matter chapters",
+     "locator": "Ch. 2 (Formation of Soils from Parent Materials), Elements of the Nature and Properties of Soils, 4th edition",
      "vintage": "2018 edition"
     },
     {
@@ -459,14 +470,15 @@
     },
     {
      "id": "natural-earth",
-     "citation": "Natural Earth, 1:110m Cultural and Physical Vectors (countries, coastline), version 5.1.1, public domain.",
-     "locator": "Admin-0 country polygons and coastline for locator basemaps; United Nations cartographic presentation governs (boundary policy A) over the Natural Earth 1:110m de facto basemap; contested-status polygons in frame (including Western Sahara, Kosovo, Taiwan, Palestine, Cyprus and Somaliland where in frame) dashed and hatched, a dashed Kashmir Line of Control control line and dashed schematic claim lines for Crimea, Donetsk, Luhansk, Kherson and Zaporizhzhia where in frame; small states shown with labelled point markers",
-     "vintage": "Version 5.1.1"
+     "citation": "Natural Earth 110m Admin 0 Countries (public domain).",
+     "locator": "Admin 0 Countries basemap.",
+     "vintage": "Public domain terms; basemap edition not recorded in the source content, so no version number is cited."
     },
     {
      "id": "synthesis",
      "citation": "Original illustrative examples constructed for this unit (teaching data, not measured values).",
-     "locator": "Constructed material in this unit: chart/diagram values; figures are illustrative teaching data, not measured values."
+     "locator": "Constructed material in this unit: chart/diagram values; figures are illustrative teaching data, not measured values.",
+     "vintage": "Constructed for this unit; no external dataset vintage"
     }
    ],
    "lecture": {
@@ -585,6 +597,7 @@
      "heading": "Horizons: the profile as a document",
      "body": "Soil scientists label master horizons O (organic litter), A (mineral topsoil enriched in organic matter), E (pale, leached), B (subsoil where clay, iron or humus accumulates), C (weathered parent material) and R (hard rock), with suffixes for features such as gleying, carbonate or clay illuviation. Not every soil has every horizon: a young alluvial soil on the Mekong delta may be A over C, while a boreal podzol in Canada or Russia shows O, E and B in sharp sequence, and a deep Amazonian profile may run several metres before parent material appears. Horizon sequence, thickness, colour and boundary sharpness record process: an E horizon means intense leaching under acidic litter; grey mottling means seasonal waterlogging; a carbonate-rich Bk horizon means evaporation has beaten leaching, as in the Sahel and Central Asia. WRB 2022 turns such observations into diagnostic horizons with measured thresholds, which is what makes profile description comparable between countries rather than impressionistic.",
      "sourceRefs": [
+      "weil-brady",
       "wrb-2022"
      ]
     },
@@ -599,7 +612,6 @@
      "heading": "Structure, porosity and why aggregates matter",
      "body": "Structure is the arrangement of particles into aggregates — granular in a good topsoil, blocky in many subsoils, prismatic in sodium-affected soils of the Murray-Darling and the Indo-Gangetic plain, platy where compaction or freezing has flattened pores. Aggregation, glued by organic matter, roots, fungal hyphae and clay, creates the pore network that lets water infiltrate, air reach roots and seedlings emerge. Lose structure through tillage, traffic on wet soil or organic-matter decline and the same texture behaves worse: rainfall runs off instead of entering, crusts seal the surface in the Sahel and on Australian duplex soils, and erosion accelerates. This is why two soils with identical texture percentages can perform oppositely, and why profile description records structure grade and type horizon by horizon. It is also why modelled texture maps, however good, do not by themselves predict field behaviour.",
      "sourceRefs": [
-      "poggio-2021",
       "weil-brady"
      ]
     },
@@ -612,7 +624,7 @@
     },
     {
      "heading": "Reading profiles and modelled maps together",
-     "body": "A profile pit is truth at a point; a map is an argument about everywhere else. Traditional soil surveys interpolate between pits using landform and geology. Digital soil mapping, exemplified by ISRIC's SoilGrids 2.0 (Poggio et al. 2021), predicts properties such as clay content, pH and organic carbon at 250 m resolution from profile databases and environmental covariates, publishing prediction intervals alongside the estimates. Used well, SoilGrids lets you compare regions — clay-rich Vertisol country in India and Sudan against sandy soils of the Kalahari — and target field checking. Used badly, its smooth surfaces imply a precision the underlying pits do not support, especially where profiles are sparse, as in parts of Central Africa, Central Asia and the Pacific islands. The geographic skill is to state, for any soil claim, whether it rests on an observed profile, a survey polygon or a modelled pixel, and what uncertainty attaches. A worked profile reading ties the properties together. Consider a pit on the Deccan plateau: a dark, clayey A horizon with granular structure, a B horizon with slickensides and wide dry-season cracks, pH near 8, and carbonate nodules below. Texture says clay; structure says shrink-swell; pH and carbonate say evaporation has beaten leaching; together they predict a Vertisol whose farming problem is timing — too hard when dry, too sticky when wet — rather than nutrient absence. Contrast a pit in the Congo Basin: thin dark topsoil over deep red, kaolinitic material, pH below 5, low organic matter below the surface. Texture may also be clayey, yet chemistry reverses the management conclusion. The profile, read whole, prevents the single-property inference that each measurement alone invites.",
+     "body": "A profile pit is truth at a point; a map is an argument about everywhere else. Traditional soil surveys interpolate between pits using landform and geology. Digital soil mapping, exemplified by ISRIC's SoilGrids 2.0 (Poggio et al. 2021), predicts properties such as clay content, pH and organic carbon at 250 m resolution from profile databases and environmental covariates, publishing prediction intervals alongside the estimates. Used well, SoilGrids lets you compare regions — clay-rich Vertisol country in India and Sudan against sandy soils of the Kalahari — and target field checking. Used badly, its smooth surfaces imply a precision the underlying pits do not support, especially where profiles are sparse, as in parts of Central Africa, Central Asia and the Pacific islands. The geographic skill is to state, for any soil claim, whether it rests on an observed profile, a survey polygon or a modelled pixel, and what uncertainty attaches.\n\nA worked profile reading ties the properties together. Consider a pit on the Deccan plateau: a dark, clayey A horizon with granular structure, a B horizon with slickensides and wide dry-season cracks, pH near 8, and carbonate nodules below. Texture says clay; structure says shrink-swell; pH and carbonate say evaporation has beaten leaching; together they predict a Vertisol whose farming problem is timing — too hard when dry, too sticky when wet — rather than nutrient absence. Contrast a pit in the Congo Basin: thin dark topsoil over deep red, kaolinitic material, pH below 5, low organic matter below the surface. Texture may also be clayey, yet chemistry reverses the management conclusion. The profile, read whole, prevents the single-property inference that each measurement alone invites.",
      "sourceRefs": [
       "poggio-2021"
      ]
@@ -621,6 +633,7 @@
      "heading": "Common errors",
      "body": "First, naming horizons by colour alone: a red B horizon may mean iron oxides in Brazil or a red parent material in Australia, and only the full profile separates them. Second, confusing texture with structure, or either with fertility. Third, quoting pH without the method, since water and calcium-chloride measurements differ systematically. Fourth, treating organic-matter percentage as carbon stock: stock needs bulk density, depth and coarse-fragment correction, and deep peat can hold more carbon than a richer-looking thin topsoil. Fifth, reading SoilGrids or any modelled layer as surveyed ground truth. Each error converts a careful description into a false certainty, and each is avoidable by reporting method, depth and uncertainty with the number.",
      "sourceRefs": [
+      "weil-brady",
       "poggio-2021"
      ]
     }
@@ -679,7 +692,7 @@
      "term": "Digital soil mapping",
      "definition": "Predicting soil properties from profile data and environmental covariates, with quantified uncertainty.",
      "sourceRefs": [
-      "poggio-2021"
+      "weil-brady"
      ]
     }
    ],
@@ -695,45 +708,47 @@
      "projection": "Not applicable (chart/diagram; no map projection)",
      "normalization": "Horizon thickness drawn schematically to a common depth scale in centimetres; not normalized by area.",
      "classBreaks": "No class breaks; horizons labelled by master symbol.",
-     "boundaryPolicy": "Not applicable: this is a pure diagram or chart with no map panel, so no geographic boundaries are drawn and boundary policy A has no geometry to govern.",
+     "boundaryPolicy": "Not applicable: this is a diagram or chart with no map panel, so no geographic boundaries are drawn.",
      "sourceRefs": [
       "weil-brady",
-      "wrb-2022"
+      "wrb-2022",
+      "synthesis"
      ],
      "chartData": [
       {
        "label": "Podzol E horizon (typical)",
        "value": 15,
-       "unit": "cm thickness, schematic",
+       "unit": "cm thickness, typical archetype, not a measured profile",
        "sourceRef": "synthesis"
       },
       {
        "label": "Chernozem dark A horizon (typical)",
        "value": 60,
-       "unit": "cm thickness, schematic",
+       "unit": "cm thickness, typical archetype, not a measured profile",
        "sourceRef": "synthesis"
       },
       {
        "label": "Ferralsol weathered profile (typical)",
        "value": 300,
-       "unit": "cm depth, schematic",
+       "unit": "cm depth, typical archetype, not a measured profile",
        "sourceRef": "synthesis"
       }
      ],
-     "altText": "Archetypal profiles: podzol, ferralsol, chernozem, vertisol. Horizon sequence records leaching, accumulation, grassland input or shrink-swell clay behaviour. Chart values: Podzol E horizon (typical): 15 cm thickness, schematic; Chernozem dark A horizon (typical): 60 cm thickness, schematic; Ferralsol weathered profile (typical): 300 cm depth, schematic."
+     "altText": "Archetypal profiles: podzol, ferralsol, chernozem, vertisol. Horizon sequence records leaching, accumulation, grassland input or shrink-swell clay behaviour. Chart values: Podzol E horizon (typical): 15 cm thickness, typical archetype, not a measured profile; Chernozem dark A horizon (typical): 60 cm thickness, typical archetype, not a measured profile; Ferralsol weathered profile (typical): 300 cm depth, typical archetype, not a measured profile.",
+     "accessibility": "All chart values are labelled directly in the alt text; no information is carried by colour alone. Where units differ, values are shown in separate labelled panels and bar lengths are not comparable."
     },
     {
      "id": "texture-contrast-regions",
      "title": "Texture contrasts: clay plains and sandy interiors",
      "kind": "locator",
      "claim": "Clay-rich basalt and alluvial plains contrast with sandy desert and shield soils in water behaviour.",
-     "dataSource": "Natural Earth 1:110m basemap (version 5.1.1); regions from Weil & Brady and SoilGrids 2.0 (modelled, Poggio et al. 2021)",
+     "dataSource": "Natural Earth 110m basemap; regions from Weil & Brady and SoilGrids 2.0 (modelled, Poggio et al. 2021)",
      "license": "Public domain basemap; SoilGrids CC BY 4.0 with attribution",
      "attribution": "Basemap: Natural Earth (public domain). Soil property context: ISRIC SoilGrids 2.0 (modelled prediction, not survey).",
      "projection": "Natural Earth projection; categorical highlights only, no area comparison claimed",
      "normalization": "Locator only; clay-content values are not encoded. Country highlights are locators only; they do not encode the phenomenon's extent, rate or magnitude.",
      "classBreaks": "No class breaks in locator; no modelled layer is coloured.",
-     "boundaryPolicy": "Boundary policy A: United Nations cartographic presentation governs as the reference. The basemap geometry is Natural Earth 1:110m Admin-0 (a de facto depiction) presented following that presentation; where a contested-status polygon is in frame (including Western Sahara, Kosovo, Taiwan, Palestine, Cyprus and Somaliland where in frame) it carries a dashed outline and hatching, and a dashed control line for the Kashmir Line of Control and dashed schematic claim lines for Crimea, Donetsk, Luhansk, Kherson and Zaporizhzhia are drawn where in frame, not as surveyed boundaries. Antarctic territorial claim sectors are not drawn. Small states too small to read as polygons are shown by labelled point markers. Display names follow UN usage, with join keys kept separate. Competing positions are attributed in prose; boundaries and names shown imply no endorsement, acceptance, or opinion on legal status.",
+     "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill does not extend across it) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea and the four claimed oblasts take Ukraine's fill and highlight, never Russia's. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
      "sourceRefs": [
       "natural-earth",
       "poggio-2021"
@@ -748,7 +763,8 @@
       "Argentina",
       "Brazil"
      ],
-     "altText": "Texture contrasts: clay plains and sandy interiors. Clay-rich basalt and alluvial plains contrast with sandy desert and shield soils in water behaviour. Highlighted: India, Sudan, Botswana, Namibia, Australia, China, Argentina, Brazil."
+     "altText": "Texture contrasts: clay plains and sandy interiors. Clay-rich basalt and alluvial plains contrast with sandy desert and shield soils in water behaviour. Highlighted: India, Sudan, Botswana, Namibia, Australia, China, Argentina, Brazil.",
+     "accessibility": "Highlighted countries are named in the alt text and caption and must not be identified by colour alone; small states use a point marker or inset where stated."
     }
    ],
    "cards": [
@@ -834,9 +850,10 @@
      ],
      "answerIndex": 3,
      "explanation": "The E horizon records intense leaching under acidic conifer litter.",
-     "claimRef": "Horizons: the profile as a document",
+     "claimRef": "soil-profiles-horizons-properties:horizons-the-profile-as-a-document",
      "sourceRefs": [
-      "weil-brady"
+      "weil-brady",
+      "wrb-2022"
      ]
     },
     {
@@ -849,7 +866,7 @@
      ],
      "answerIndex": 1,
      "explanation": "Texture is particle-size composition; structure and pH are separate properties.",
-     "claimRef": "Texture",
+     "claimRef": "soil-profiles-horizons-properties:texture-sand-silt-clay-and-the-feel-of-a-soil",
      "sourceRefs": [
       "weil-brady"
      ]
@@ -864,7 +881,7 @@
      ],
      "answerIndex": 0,
      "explanation": "Kaolinite has low cation-exchange capacity despite high clay content.",
-     "claimRef": "Texture",
+     "claimRef": "soil-profiles-horizons-properties:texture-sand-silt-clay-and-the-feel-of-a-soil",
      "sourceRefs": [
       "weil-brady"
      ]
@@ -879,9 +896,10 @@
      ],
      "answerIndex": 2,
      "explanation": "Gleying colours form under reducing, waterlogged conditions.",
-     "claimRef": "Horizons: the profile as a document",
+     "claimRef": "soil-profiles-horizons-properties:horizons-the-profile-as-a-document",
      "sourceRefs": [
-      "weil-brady"
+      "weil-brady",
+      "wrb-2022"
      ]
     },
     {
@@ -894,7 +912,7 @@
      ],
      "answerIndex": 3,
      "explanation": "High pH with sodium disperses clay and locks up micronutrients.",
-     "claimRef": "pH and organic matter: chemistry you can map",
+     "claimRef": "soil-profiles-horizons-properties:ph-and-organic-matter-chemistry-you-can-map",
      "sourceRefs": [
       "weil-brady"
      ]
@@ -904,12 +922,12 @@
      "options": [
       "Survey polygon averages for the district",
       "Satellite observations of the subsoil",
-      "Direct measurements from a pit there",
+      "Direct measurements from a pit",
       "Modelled predictions with uncertainty"
      ],
      "answerIndex": 3,
      "explanation": "Poggio et al. publish predictions with intervals from profile data and covariates.",
-     "claimRef": "Reading profiles and modelled maps together",
+     "claimRef": "soil-profiles-horizons-properties:reading-profiles-and-modelled-maps-together",
      "sourceRefs": [
       "poggio-2021"
      ]
@@ -924,7 +942,7 @@
      ],
      "answerIndex": 1,
      "explanation": "Aggregate breakdown seals pores, so rain runs off instead of entering.",
-     "claimRef": "Structure, porosity and why aggregates matter",
+     "claimRef": "soil-profiles-horizons-properties:structure-porosity-and-why-aggregates-matter",
      "sourceRefs": [
       "weil-brady"
      ]
@@ -939,7 +957,7 @@
      ],
      "answerIndex": 3,
      "explanation": "Stock is concentration times soil mass per area over a stated depth.",
-     "claimRef": "pH and organic matter: chemistry you can map",
+     "claimRef": "soil-profiles-horizons-properties:ph-and-organic-matter-chemistry-you-can-map",
      "sourceRefs": [
       "weil-brady"
      ]
@@ -972,7 +990,7 @@
     {
      "id": "weil-brady",
      "citation": "Weil, R.R. and Brady, N.C. (2018) Elements of the Nature and Properties of Soils, 4th ed. Pearson.",
-     "locator": "soil formation, horizons, texture, structure, reaction and organic-matter chapters",
+     "locator": "Ch. 3 (Soil Classification), Ch. 4 (Soil Architecture and Physical Properties) and Ch. 5 (Soil Water), Elements of the Nature and Properties of Soils, 4th edition",
      "vintage": "2018 edition"
     },
     {
@@ -995,14 +1013,15 @@
     },
     {
      "id": "natural-earth",
-     "citation": "Natural Earth, 1:110m Cultural and Physical Vectors (countries, coastline), version 5.1.1, public domain.",
-     "locator": "Admin-0 country polygons and coastline for locator basemaps; United Nations cartographic presentation governs (boundary policy A) over the Natural Earth 1:110m de facto basemap; contested-status polygons in frame (including Western Sahara, Kosovo, Taiwan, Palestine, Cyprus and Somaliland where in frame) dashed and hatched, a dashed Kashmir Line of Control control line and dashed schematic claim lines for Crimea, Donetsk, Luhansk, Kherson and Zaporizhzhia where in frame; small states shown with labelled point markers",
-     "vintage": "Version 5.1.1"
+     "citation": "Natural Earth 110m Admin 0 Countries (public domain).",
+     "locator": "Admin 0 Countries basemap.",
+     "vintage": "Public domain terms; basemap edition not recorded in the source content, so no version number is cited."
     },
     {
      "id": "synthesis",
      "citation": "Original illustrative examples constructed for this unit (teaching data, not measured values).",
-     "locator": "Constructed material in this unit: chart/diagram values; figures are illustrative teaching data, not measured values."
+     "locator": "Constructed material in this unit: chart/diagram values; figures are illustrative teaching data, not measured values.",
+     "vintage": "Constructed for this unit; no external dataset vintage"
     }
    ],
    "lecture": {
@@ -1144,14 +1163,14 @@
     },
     {
      "heading": "Temperate, boreal, wet, cold and human-made soils",
-     "body": "Gleysols and Stagnosols record groundwater and perched-water wetness in the Bengal delta, the West Siberian lowland, the Pampas depressions and countless valley floors. Histosols are peat soils of boreal Canada and Russia, Indonesia's coastal swamps and the Congo Basin's central peatlands — small in area, outsized in carbon storage, and rapidly oxidising when drained. Cryosols are permafrost-affected soils of Siberia, northern Canada and Alaska, whose thaw is a climate feedback. At the other extreme of agency, Anthrosols record long intensive cultivation — the plaggen soils of northwestern Europe, paddy soils of China and Japan, Amazonian dark earths — and Technosols contain artefacts in cities, mines and landfills from Lagos to Rotterdam. Including human-made soils in the same key as Ferralsols is a statement: people are now a soil-forming factor with mappable products. The temperate and boreal belts hold some of the most farmed and most extensive soils on Earth. Podzols — acidic, strongly leached soils with a pale eluvial horizon over an iron- and aluminium-rich spodic horizon — form under boreal and cool-temperate coniferous forest and heath across northern Eurasia and North America, and locally on quartz-rich tropical sands. Luvisols have a clay-enriched subsoil of high-activity clays and relatively high base status; they are widespread under temperate deciduous forest and forest-steppe in Europe, North America and elsewhere and are intensively farmed. Cambisols are moderately developed soils with a cambic horizon and only weak horizon differentiation; they are among the most widespread groups of all, in temperate regions, mountains and young surfaces. Vertisols, the shrink-swell clay soils that crack deeply when dry and become sticky and poorly drained when wet, occupy seasonally dry-wet plains such as the Deccan, parts of Sudan and Ethiopia, northern Australia and the Texas Gulf Coast, where their behaviour constrains tillage, foundations and drainage.",
+     "body": "Gleysols and Stagnosols record groundwater and perched-water wetness in the Bengal delta, the West Siberian lowland, the Pampas depressions and countless valley floors. Histosols are peat soils of boreal Canada and Russia, Indonesia's coastal swamps and the Congo Basin's central peatlands — small in area, outsized in carbon storage, and rapidly oxidising when drained. Cryosols are permafrost-affected soils of Siberia, northern Canada and Alaska, whose thaw is a climate feedback. At the other extreme of agency, Anthrosols record long intensive cultivation — the plaggen soils of northwestern Europe, paddy soils of China and Japan, Amazonian dark earths — and Technosols contain artefacts in cities, mines and landfills from Lagos to Rotterdam.\n\nIncluding human-made soils in the same key as Ferralsols is a statement: people are now a soil-forming factor with mappable products. The temperate and boreal belts hold some of the most farmed and most extensive soils on Earth. Podzols — acidic, strongly leached soils with a pale eluvial horizon over an iron- and aluminium-rich spodic horizon — form under boreal and cool-temperate coniferous forest and heath across northern Eurasia and North America, and locally on quartz-rich tropical sands. Luvisols have a clay-enriched subsoil of high-activity clays and relatively high base status; they are widespread under temperate deciduous forest and forest-steppe in Europe, North America and elsewhere and are intensively farmed.\n\nCambisols are moderately developed soils with a cambic horizon and only weak horizon differentiation; they are among the most widespread groups of all, in temperate regions, mountains and young surfaces. Vertisols, the shrink-swell clay soils that crack deeply when dry and become sticky and poorly drained when wet, occupy seasonally dry-wet plains such as the Deccan, parts of Sudan and Ethiopia, northern Australia and the Texas Gulf Coast, where their behaviour constrains tillage, foundations and drainage.",
      "sourceRefs": [
       "wrb-2022"
      ]
     },
     {
      "heading": "Reading the world soil map honestly",
-     "body": "Global soil maps descend from the FAO-UNESCO Soil Map of the World, harmonised into databases such as the Harmonized World Soil Database, and increasingly supplemented by modelled property grids such as SoilGrids. Three cautions govern their use. First, scale: a polygon labelled Ferralsols at 1:5 million contains inclusions of other soils, and its boundary is a cartographic decision, not a fence line. Second, vintage: survey density varies enormously, and parts of Central Africa, Central Asia and the Pacific were mapped sparsely; FAO's global assessment is explicit about uneven evidence. Third, class versus property: a WRB name summarises a profile type, while decisions need properties — depth, texture, pH, carbon — with uncertainty. Projection matters too: soil area shares must be computed on an equal-area projection such as Equal Earth, or high-latitude groups such as Cryosols and Histosols are visually inflated. State the map's source, scale, vintage and projection whenever you quote an area. Qualifiers deserve emphasis because they convert a name into usable information. A Ferralsol that is humic and deep behaves differently from one that is shallow over plinthite that hardens on exposure, a real hazard when forest is cleared in West Africa and Amazonia. A Solonchak that is gypsic differs from one that is sodic in reclamation cost. WRB map legends at regional scale list principal and supplementary qualifiers for exactly this reason, and digital products increasingly map the underlying properties directly. The mature reading of a world soil map therefore moves in three steps: group for the process story, qualifiers for the limiting properties, then property data with uncertainty for any quantitative claim. Skipping the middle step is how a correct name produces a wrong recommendation.",
+     "body": "Global soil maps descend from the FAO-UNESCO Soil Map of the World, harmonised into databases such as the Harmonized World Soil Database, and increasingly supplemented by modelled property grids such as SoilGrids. Three cautions govern their use. First, scale: a polygon labelled Ferralsols at 1:5 million contains inclusions of other soils, and its boundary is a cartographic decision, not a fence line. Second, vintage: survey density varies enormously, and parts of Central Africa, Central Asia and the Pacific were mapped sparsely; FAO's global assessment is explicit about uneven evidence. Third, class versus property: a WRB name summarises a profile type, while decisions need properties — depth, texture, pH, carbon — with uncertainty. Projection matters too: soil area shares must be computed on an equal-area projection such as Equal Earth, or high-latitude groups such as Cryosols and Histosols are visually inflated.\n\nState the map's source, scale, vintage and projection whenever you quote an area. Qualifiers deserve emphasis because they convert a name into usable information. A Ferralsol that is humic and deep behaves differently from one that is shallow over plinthite that hardens on exposure, a real hazard when forest is cleared in West Africa and Amazonia. A Solonchak that is gypsic differs from one that is sodic in reclamation cost. WRB map legends at regional scale list principal and supplementary qualifiers for exactly this reason, and digital products increasingly map the underlying properties directly. The mature reading of a world soil map therefore moves in three steps: group for the process story, qualifiers for the limiting properties, then property data with uncertainty for any quantitative claim. Skipping the middle step is how a correct name produces a wrong recommendation.",
      "sourceRefs": [
       "poggio-2021",
       "wrb-2022"
@@ -1229,13 +1248,13 @@
      "title": "Major WRB groups by world region: locator examples",
      "kind": "locator",
      "claim": "Highlighted countries locate regions discussed for the major Reference Soil Groups; soil geography follows climate, parent material, relief and age, complicated by human use. No soil polygons or country shading are drawn.",
-     "dataSource": "Dominant Reference Soil Group generalisation: FAO Harmonized World Soil Database map units correlated to the WRB 2022 (4th edition) legend, joined by polygon location to the Natural Earth basemap; map units are generalised and contain inclusions. Country highlights are locators, not soil polygons",
+     "dataSource": "Dominant Reference Soil Group generalisation: FAO Harmonized World Soil Database map units correlated to the WRB 2022 (4th edition) legend, shown as country locators on the Natural Earth basemap; map units are generalised and contain inclusions. Country highlights are locators, not soil polygons",
      "license": "WRB manual CC BY 4.0 (IUSS Working Group WRB 2022) with attribution; source soil polygons remain under the FAO Harmonized World Soil Database terms, which must be checked before redistribution. Natural Earth basemap public domain",
      "attribution": "Basemap: Natural Earth (public domain). Soil classification: IUSS Working Group WRB (2022), CC BY. Map units are generalised; inclusions occur.",
      "projection": "Equal Earth (EPSG:8857), an equal-area projection; area comparisons are valid, shapes are compromise",
      "normalization": "Categorical dominant-group map: no numeric normalization; area shares, if quoted, computed on Equal Earth from source polygons, never from screen pixels.",
-     "classBreaks": "Categorical legend of Reference Soil Groups; no numeric class breaks and no numeric endpoints, so inclusivity does not apply. Qualifiers shown in unit descriptions.",
-     "boundaryPolicy": "Boundary policy A: United Nations cartographic presentation governs as the reference. The basemap geometry is Natural Earth 1:110m Admin-0 (a de facto depiction) presented following that presentation; where a contested-status polygon is in frame (including Western Sahara, Kosovo, Taiwan, Palestine, Cyprus and Somaliland where in frame) it carries a dashed outline and hatching, and a dashed control line for the Kashmir Line of Control and dashed schematic claim lines for Crimea, Donetsk, Luhansk, Kherson and Zaporizhzhia are drawn where in frame, not as surveyed boundaries. Antarctic territorial claim sectors are not drawn. Small states too small to read as polygons are shown by labelled point markers. Display names follow UN usage, with join keys kept separate. Competing positions are attributed in prose; boundaries and names shown imply no endorsement, acceptance, or opinion on legal status.",
+     "classBreaks": "No class breaks and no soil shading. Locator examples by setting discussed in the text: humid-tropical Ferralsols and related groups — Brazil, Dem. Rep. Congo, Indonesia; steppe Chernozems and related groups — Ukraine, Kazakhstan, Mongolia, Argentina; shrink-swell Vertisols — India, Sudan; deep-sand Arenosols — Australia, Mali, Niger; boreal and temperate Podzols and related groups — Russia, Canada, China; volcanic-ash Andosols — Japan, Indonesia. A highlight locates an example region; most countries contain many Reference Soil Groups.",
+     "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill does not extend across it) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea and the four claimed oblasts take Ukraine's fill and highlight, never Russia's. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
      "sourceRefs": [
       "wrb-2022",
       "fao-swsr",
@@ -1259,8 +1278,9 @@
       "Mali",
       "Niger"
      ],
-     "chartNote": "No country shading is drawn in this locator. The named source is a dominant Reference Soil Group generalisation from FAO Harmonized World Soil Database map units correlated to the WRB 2022 legend (manual CC BY 4.0); soil polygons cross country borders and contain inclusions, and the unit states country highlights are locators, not soil polygons.",
-     "altText": "Major WRB groups by world region: locator examples. Highlighted countries locate regions discussed for the major Reference Soil Groups; soil geography follows climate, parent material, relief and age, complicated by human use. No soil polygons or country shading are drawn."
+     "chartNote": "No country shading is drawn in this locator. The named source is a dominant Reference Soil Group generalisation from FAO Harmonized World Soil Database map units correlated to the WRB 2022 legend; soil polygons cross country borders and contain inclusions, and country highlights here are locators, not soil polygons.",
+     "altText": "Major WRB groups by world region: locator examples. Highlighted countries locate regions discussed for the major Reference Soil Groups; soil geography follows climate, parent material, relief and age, complicated by human use. No soil polygons or country shading are drawn. Highlighted: Brazil, Dem. Rep. Congo, Indonesia, Ukraine, Kazakhstan, Mongolia, Argentina, India, Sudan, Australia, Russia, Canada, China, Japan, Mali, Niger.",
+     "accessibility": "Highlighted countries are named in the alt text and caption and must not be identified by colour alone; small states use a point marker or inset where stated."
     },
     {
      "id": "wrb-key-logic",
@@ -1273,7 +1293,7 @@
      "projection": "Not applicable (chart/diagram; no map projection)",
      "normalization": "Counts of groups per key section; not area-weighted and not normalized by land area.",
      "classBreaks": "No class breaks; sections shown in key order.",
-     "boundaryPolicy": "Not applicable: this is a pure diagram or chart with no map panel, so no geographic boundaries are drawn and boundary policy A has no geometry to govern.",
+     "boundaryPolicy": "Not applicable: this is a diagram or chart with no map panel, so no geographic boundaries are drawn.",
      "sourceRefs": [
       "wrb-2022"
      ],
@@ -1291,7 +1311,8 @@
        "sourceRef": "wrb-2022"
       }
      ],
-     "altText": "The WRB key in outline: 32 groups, checked in order. The key order separates organic, human-made, limited, chemistry-defined and weakly developed soils. Chart values: Reference Soil Groups in WRB 2022: 32 groups; Qualifiers defined in WRB 2022: 202 qualifiers."
+     "altText": "The WRB key in outline: 32 groups, checked in order. The key order separates organic, human-made, limited, chemistry-defined and weakly developed soils. Chart values: Reference Soil Groups in WRB 2022: 32 groups; Qualifiers defined in WRB 2022: 202 qualifiers.",
+     "accessibility": "All chart values are labelled directly in the alt text; no information is carried by colour alone. Where units differ, values are shown in separate labelled panels and bar lengths are not comparable."
     }
    ],
    "cards": [
@@ -1377,8 +1398,9 @@
      ],
      "answerIndex": 2,
      "explanation": "The key applies measured horizon and property criteria in fixed sequence.",
-     "claimRef": "What WRB is for, and how the key works",
+     "claimRef": "world-soils-wrb:what-wrb-is-for-and-how-the-key-works",
      "sourceRefs": [
+      "weil-brady",
       "wrb-2022"
      ]
     },
@@ -1392,7 +1414,7 @@
      ],
      "answerIndex": 0,
      "explanation": "Ferralsols record prolonged intense weathering under humid tropics.",
-     "claimRef": "Humid tropics and subtropics: Ferralsols, Acrisols, Lixisols",
+     "claimRef": "world-soils-wrb:humid-tropics-and-subtropics-ferralsols-acrisols-lixisols",
      "sourceRefs": [
       "wrb-2022"
      ]
@@ -1407,7 +1429,7 @@
      ],
      "answerIndex": 3,
      "explanation": "Dark organic-rich topsoils under steppe define Chernozems.",
-     "claimRef": "Drylands, steppes and salt-affected soils",
+     "claimRef": "world-soils-wrb:drylands-steppes-and-salt-affected-soils",
      "sourceRefs": [
       "wrb-2022"
      ]
@@ -1422,7 +1444,7 @@
      ],
      "answerIndex": 2,
      "explanation": "Solonetz is sodic; Solonchak is saline. Reclamation differs.",
-     "claimRef": "Drylands, steppes and salt-affected soils",
+     "claimRef": "world-soils-wrb:drylands-steppes-and-salt-affected-soils",
      "sourceRefs": [
       "wrb-2022"
      ]
@@ -1437,7 +1459,7 @@
      ],
      "answerIndex": 3,
      "explanation": "Peat carbon oxidises rapidly when Histosols are drained.",
-     "claimRef": "Temperate, boreal, wet, cold and human-made soils",
+     "claimRef": "world-soils-wrb:temperate-boreal-wet-cold-and-human-made-soils",
      "sourceRefs": [
       "wrb-2022"
      ]
@@ -1452,8 +1474,9 @@
      ],
      "answerIndex": 1,
      "explanation": "Area shares need an equal-area basis or high latitudes inflate.",
-     "claimRef": "Reading the world soil map honestly",
+     "claimRef": "world-soils-wrb:reading-the-world-soil-map-honestly",
      "sourceRefs": [
+      "poggio-2021",
       "wrb-2022"
      ]
     },
@@ -1467,9 +1490,9 @@
      ],
      "answerIndex": 2,
      "explanation": "WRB classifies human-made and human-modified soils explicitly.",
-     "claimRef": "Temperate, boreal, wet, cold and human-made soils",
+     "claimRef": "world-soils-wrb:temperate-boreal-wet-cold-and-human-made-soils",
      "sourceRefs": [
-      "weil-brady"
+      "wrb-2022"
      ]
     },
     {
@@ -1482,8 +1505,9 @@
      ],
      "answerIndex": 2,
      "explanation": "Generalised map units contain inclusions; boundaries are cartographic.",
-     "claimRef": "Reading the world soil map honestly",
+     "claimRef": "world-soils-wrb:reading-the-world-soil-map-honestly",
      "sourceRefs": [
+      "poggio-2021",
       "wrb-2022"
      ]
     }
@@ -1520,7 +1544,7 @@
     {
      "id": "weil-brady",
      "citation": "Weil, R.R. and Brady, N.C. (2018) Elements of the Nature and Properties of Soils, 4th ed. Pearson.",
-     "locator": "soil formation, horizons, texture, structure, reaction and organic-matter chapters",
+     "locator": "Ch. 3 (Soil Classification), Elements of the Nature and Properties of Soils, 4th edition",
      "vintage": "2018 edition"
     },
     {
@@ -1537,9 +1561,9 @@
     },
     {
      "id": "natural-earth",
-     "citation": "Natural Earth, 1:110m Cultural and Physical Vectors (countries, coastline), version 5.1.1, public domain.",
-     "locator": "Admin-0 country polygons and coastline for locator basemaps; United Nations cartographic presentation governs (boundary policy A) over the Natural Earth 1:110m de facto basemap; contested-status polygons in frame (including Western Sahara, Kosovo, Taiwan, Palestine, Cyprus and Somaliland where in frame) dashed and hatched, a dashed Kashmir Line of Control control line and dashed schematic claim lines for Crimea, Donetsk, Luhansk, Kherson and Zaporizhzhia where in frame; small states shown with labelled point markers",
-     "vintage": "Version 5.1.1"
+     "citation": "Natural Earth 110m Admin 0 Countries (public domain).",
+     "locator": "Admin 0 Countries basemap.",
+     "vintage": "Public domain terms; basemap edition not recorded in the source content, so no version number is cited."
     }
    ],
    "lecture": {
@@ -1680,7 +1704,8 @@
      "heading": "Central Asia: irrigation, salt and the Aral basin",
      "body": "Central Asia shows salinisation at basin scale. Soviet-era expansion of cotton irrigation in Uzbekistan, Turkmenistan and Kazakhstan diverted the Amu Darya and Syr Darya, shrinking the Aral Sea, while poorly drained fields accumulated salts that now require leaching water the system cannot spare. Drainage water returned to rivers raised salinity downstream, so one district's remedy became another's problem. Similar, smaller patterns occur in the Indus basin, Egypt's Nile Delta fringe and China's Yellow River irrigation districts. The mechanism is arithmetic: irrigation imports dissolved salt, evaporation exports pure water, and without drainage export the salt stays. Remedies — drainage, conjunctive groundwater use, salt-tolerant crops, retiring the worst land — are known but capital-hungry and institutionally hard across borders. FAO and IPBES assessments treat salinisation as among the most tractable degradations technically and among the least tractable politically where water allocation is contested.",
      "sourceRefs": [
-      "fao-swsr"
+      "fao-swsr",
+      "unccd-glo2"
      ]
     },
     {
@@ -1693,7 +1718,7 @@
     },
     {
      "heading": "Measuring degradation without fooling yourself",
-     "body": "Degradation statistics are notoriously sensitive to method. Expert-opinion maps such as the older GLASOD assessment, satellite greenness trends, soil-carbon models and national reports measure different things, and headline areas swing accordingly. Sound practice states the indicator (erosion rate, salt-affected area, carbon stock change, productivity trend), the baseline period, the rainfall adjustment where vegetation is the proxy, and whether the figure is observed, modelled or expert-judged. IPBES (2018) and UNCCD's Global Land Outlook converge on the direction — degradation is widespread, driven mainly by land-use change and management, with climate change amplifying — while differing in magnitudes for defensible methodological reasons. Restoration evidence needs the same care: exclosures in Tigray, regreening in Niger and Loess Plateau revegetation show real recovery of cover and some soil properties within decades, while deep profile rebuilding and peat re-formation take far longer. Match the claim to the indicator and the timescale. Restoration evidence, read mechanism by mechanism, is more encouraging than the global totals suggest and slower than project cycles prefer. Niger's farmer-managed regeneration and Burkina Faso's zai pits raised tree cover and yields on degraded Sahelian land within a decade, mainly by capturing water and protecting regrowth. Ethiopia's Tigray exclosures recovered vegetation and reduced erosion on hillsides within years to decades. China's Loess Plateau programme revegetated vast eroding slopes, cutting sediment delivery to the Yellow River, though at water cost downstream that remains debated. Salt-affected land in Central Asia and the Murray-Darling responds to drainage and leaching where water and institutions allow. In each case the binding input was rarely knowledge of the mechanism; it was tenure security, labour, capital and water allocation sustained long enough for slow soil processes to respond.",
+     "body": "Degradation statistics are notoriously sensitive to method. Expert-opinion maps such as the older GLASOD assessment, satellite greenness trends, soil-carbon models and national reports measure different things, and headline areas swing accordingly. Sound practice states the indicator (erosion rate, salt-affected area, carbon stock change, productivity trend), the baseline period, the rainfall adjustment where vegetation is the proxy, and whether the figure is observed, modelled or expert-judged. IPBES (2018) and UNCCD's Global Land Outlook converge on the direction — degradation is widespread, driven mainly by land-use change and management, with climate change amplifying — while differing in magnitudes for defensible methodological reasons.\n\nRestoration evidence needs the same care: exclosures in Tigray, regreening in Niger and Loess Plateau revegetation show real recovery of cover and some soil properties within decades, while deep profile rebuilding and peat re-formation take far longer. Match the claim to the indicator and the timescale. Restoration evidence, read mechanism by mechanism, is more encouraging than the global totals suggest and slower than project cycles prefer. Niger's farmer-managed regeneration and Burkina Faso's zai pits raised tree cover and yields on degraded Sahelian land within a decade, mainly by capturing water and protecting regrowth.\n\nEthiopia's Tigray exclosures recovered vegetation and reduced erosion on hillsides within years to decades. China's Loess Plateau programme revegetated vast eroding slopes, cutting sediment delivery to the Yellow River, though at water cost downstream that remains debated. Salt-affected land in Central Asia and the Murray-Darling responds to drainage and leaching where water and institutions allow. In each case the binding input was rarely knowledge of the mechanism; it was tenure security, labour, capital and water allocation sustained long enough for slow soil processes to respond.",
      "sourceRefs": [
       "unccd-glo2",
       "ipbes-land-2018"
@@ -1703,7 +1728,8 @@
      "heading": "Common errors",
      "body": "First, using desertification for any dryland change, including reversible drought response. Second, reading greenness as soil recovery without checking composition, carbon or erosion. Third, quoting a single global degraded area without indicator, baseline or method. Fourth, attributing Sahelian change to population or rainfall alone when evidence supports interaction and local variation. Fifth, assuming salinisation is only an irrigation problem: dryland salinity from vegetation clearing, as in the Murray-Darling, needs no irrigation. Sixth, promising restoration on formation timescales: cover can return in years, horizons in centuries. Each error flatters a simple story; the evidence supports a mechanism-by-mechanism account instead.",
      "sourceRefs": [
-      "unccd-glo2"
+      "fao-swsr",
+      "ipbes-land-2018"
      ]
     }
    ],
@@ -1772,14 +1798,14 @@
      "id": "degradation-cases",
      "title": "Degradation mechanisms in three named regions",
      "kind": "locator",
-     "claim": "Sahel, Central Asia and Murray-Darling show different dominant mechanisms, not one uniform process.",
-     "dataSource": "Natural Earth 1:110m basemap (version 5.1.1); case synthesis from IPBES 2018, UNCCD GLO2 and FAO SWSR",
+     "claim": "Sahel, Central Asia and Murray-Darling show different dominant mechanisms, not one uniform process. Highlights are locators only; extents are not drawn.",
+     "dataSource": "Natural Earth 110m basemap; case synthesis from IPBES 2018, UNCCD GLO2 and FAO SWSR",
      "license": "Public domain (Natural Earth); case selection and labels are original to this unit",
      "attribution": "Basemap: Natural Earth (public domain). Cases: synthesis from IPBES, UNCCD and FAO assessments.",
      "projection": "Natural Earth projection; categorical highlights only, no area comparison claimed",
      "normalization": "Locator only; no degraded-area totals encoded. Quantitative totals are not encoded. Country highlights are locators only; they do not encode the phenomenon's extent, rate or magnitude.",
-     "classBreaks": "No class breaks; regions labelled by dominant mechanism in caption.",
-     "boundaryPolicy": "Boundary policy A: United Nations cartographic presentation governs as the reference. The basemap geometry is Natural Earth 1:110m Admin-0 (a de facto depiction) presented following that presentation; where a contested-status polygon is in frame (including Western Sahara, Kosovo, Taiwan, Palestine, Cyprus and Somaliland where in frame) it carries a dashed outline and hatching, and a dashed control line for the Kashmir Line of Control and dashed schematic claim lines for Crimea, Donetsk, Luhansk, Kherson and Zaporizhzhia are drawn where in frame, not as surveyed boundaries. Antarctic territorial claim sectors are not drawn. Small states too small to read as polygons are shown by labelled point markers. Display names follow UN usage, with join keys kept separate. Competing positions are attributed in prose; boundaries and names shown imply no endorsement, acceptance, or opinion on legal status.",
+     "classBreaks": "No class breaks. Locator assignment: Sahel — Mali, Niger, Burkina Faso, Chad, Sudan; Central Asia — Uzbekistan, Turkmenistan, Kazakhstan; Murray-Darling — Australia; additional salinisation cases discussed in the text — Pakistan, Egypt. Highlights locate regions; degradation extent is not drawn.",
+     "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill does not extend across it) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea and the four claimed oblasts take Ukraine's fill and highlight, never Russia's. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
      "sourceRefs": [
       "natural-earth",
       "ipbes-land-2018",
@@ -1798,7 +1824,8 @@
       "Pakistan",
       "Egypt"
      ],
-     "altText": "Degradation mechanisms in three named regions. Sahel, Central Asia and Murray-Darling show different dominant mechanisms, not one uniform process. Highlighted: Mali, Niger, Burkina Faso, Chad, Sudan, Uzbekistan, Turkmenistan, Kazakhstan, Australia, Pakistan, Egypt."
+     "altText": "Degradation mechanisms in three named regions. Sahel, Central Asia and Murray-Darling show different dominant mechanisms, not one uniform process. Highlighted: Mali, Niger, Burkina Faso, Chad, Sudan, Uzbekistan, Turkmenistan, Kazakhstan, Australia, Pakistan, Egypt.",
+     "accessibility": "Highlighted countries are named in the alt text and caption and must not be identified by colour alone; small states use a point marker or inset where stated."
     },
     {
      "id": "degradation-timescales",
@@ -1811,10 +1838,11 @@
      "projection": "Not applicable (chart/diagram; no map projection)",
      "normalization": "Logarithmic years axis; ranges are illustrative orders of magnitude, not site rates or area-normalized values.",
      "classBreaks": "No class breaks; labelled range bars.",
-     "boundaryPolicy": "Not applicable: this is a pure diagram or chart with no map panel, so no geographic boundaries are drawn and boundary policy A has no geometry to govern.",
+     "boundaryPolicy": "Not applicable: this is a diagram or chart with no map panel, so no geographic boundaries are drawn.",
      "sourceRefs": [
       "ipbes-land-2018",
-      "amundson-2015"
+      "amundson-2015",
+      "synthesis"
      ],
      "chartData": [
       {
@@ -1836,7 +1864,8 @@
        "sourceRef": "synthesis"
       }
      ],
-     "altText": "Degradation and recovery timescales. Cover can recover in years; salts can be leached in seasons to decades; horizons rebuild over centuries. Chart values: Vegetation cover recovery: 10 years (order of magnitude); Salt leaching with drainage: 20 years (order of magnitude); Horizon rebuilding after erosion: 500 years (order of magnitude)."
+     "altText": "Degradation and recovery timescales. Cover can recover in years; salts can be leached in seasons to decades; horizons rebuild over centuries. Chart values: Vegetation cover recovery: 10 years (order of magnitude); Salt leaching with drainage: 20 years (order of magnitude); Horizon rebuilding after erosion: 500 years (order of magnitude).",
+     "accessibility": "All chart values are labelled directly in the alt text; no information is carried by colour alone. Where units differ, values are shown in separate labelled panels and bar lengths are not comparable."
     }
    ],
    "cards": [
@@ -1924,7 +1953,7 @@
      ],
      "answerIndex": 2,
      "explanation": "The definition is dryland land degradation with combined drivers.",
-     "claimRef": "The Sahel: desertification, variability and contested readings",
+     "claimRef": "soil-degradation:the-sahel-desertification-variability-and-contested-readings",
      "sourceRefs": [
       "unccd-glo2",
       "ipbes-land-2018"
@@ -1940,9 +1969,10 @@
      ],
      "answerIndex": 0,
      "explanation": "Salt arrives dissolved and stays when water evaporates without drainage.",
-     "claimRef": "Central Asia: irrigation, salt and the Aral basin",
+     "claimRef": "soil-degradation:central-asia-irrigation-salt-and-the-aral-basin",
      "sourceRefs": [
-      "fao-swsr"
+      "fao-swsr",
+      "unccd-glo2"
      ]
     },
     {
@@ -1955,8 +1985,9 @@
      ],
      "answerIndex": 2,
      "explanation": "Clearing raised water tables and mobilised stored salt.",
-     "claimRef": "Mechanisms first: five ways soil loses function",
+     "claimRef": "soil-degradation:murray-darling-dryland-salinity-and-sodicity-in-a-wealthy-basin",
      "sourceRefs": [
+      "unccd-glo2",
       "fao-swsr"
      ]
     },
@@ -1966,13 +1997,14 @@
       "A sensor error with no ground support where records are complete",
       "A mosaic of rainfall and management effects",
       "Proof that desertification never occurred",
-      "Evidence that soils fully recovered there"
+      "Evidence that soils fully recovered"
      ],
      "answerIndex": 1,
      "explanation": "Evidence supports interaction and local variation, not a single cause.",
-     "claimRef": "The Sahel: desertification, variability and contested readings",
+     "claimRef": "soil-degradation:the-sahel-desertification-variability-and-contested-readings",
      "sourceRefs": [
-      "unccd-glo2"
+      "unccd-glo2",
+      "ipbes-land-2018"
      ]
     },
     {
@@ -1985,8 +2017,9 @@
      ],
      "answerIndex": 0,
      "explanation": "Sodium disperses aggregates, sealing the surface against water.",
-     "claimRef": "Mechanisms first: five ways soil loses function",
+     "claimRef": "soil-degradation:mechanisms-first-five-ways-soil-loses-function",
      "sourceRefs": [
+      "weil-brady",
       "fao-swsr"
      ]
     },
@@ -2000,9 +2033,10 @@
      ],
      "answerIndex": 3,
      "explanation": "Magnitudes depend on indicator and method; both must be declared.",
-     "claimRef": "Measuring degradation without fooling yourself",
+     "claimRef": "soil-degradation:measuring-degradation-without-fooling-yourself",
      "sourceRefs": [
-      "fao-swsr"
+      "unccd-glo2",
+      "ipbes-land-2018"
      ]
     },
     {
@@ -2015,8 +2049,9 @@
      ],
      "answerIndex": 0,
      "explanation": "Mining fertility is removal exceeding input over time.",
-     "claimRef": "Mechanisms first: five ways soil loses function",
+     "claimRef": "soil-degradation:mechanisms-first-five-ways-soil-loses-function",
      "sourceRefs": [
+      "weil-brady",
       "fao-swsr"
      ]
     },
@@ -2030,9 +2065,10 @@
      ],
      "answerIndex": 2,
      "explanation": "Different properties recover at very different rates.",
-     "claimRef": "Measuring degradation without fooling yourself",
+     "claimRef": "soil-degradation:measuring-degradation-without-fooling-yourself",
      "sourceRefs": [
-      "weil-brady"
+      "unccd-glo2",
+      "ipbes-land-2018"
      ]
     }
    ],
@@ -2087,19 +2123,20 @@
     {
      "id": "weil-brady",
      "citation": "Weil, R.R. and Brady, N.C. (2018) Elements of the Nature and Properties of Soils, 4th ed. Pearson.",
-     "locator": "soil formation, horizons, texture, structure, reaction and organic-matter chapters",
+     "locator": "Ch. 14 (Soil Erosion and Its Control) and Ch. 15 (Soils and Chemical Pollution), Elements of the Nature and Properties of Soils, 4th edition",
      "vintage": "2018 edition"
     },
     {
      "id": "natural-earth",
-     "citation": "Natural Earth, 1:110m Cultural and Physical Vectors (countries, coastline), version 5.1.1, public domain.",
-     "locator": "Admin-0 country polygons and coastline for locator basemaps; United Nations cartographic presentation governs (boundary policy A) over the Natural Earth 1:110m de facto basemap; contested-status polygons in frame (including Western Sahara, Kosovo, Taiwan, Palestine, Cyprus and Somaliland where in frame) dashed and hatched, a dashed Kashmir Line of Control control line and dashed schematic claim lines for Crimea, Donetsk, Luhansk, Kherson and Zaporizhzhia where in frame; small states shown with labelled point markers",
-     "vintage": "Version 5.1.1"
+     "citation": "Natural Earth 110m Admin 0 Countries (public domain).",
+     "locator": "Admin 0 Countries basemap.",
+     "vintage": "Public domain terms; basemap edition not recorded in the source content, so no version number is cited."
     },
     {
      "id": "synthesis",
      "citation": "Original illustrative examples constructed for this unit (teaching data, not measured values).",
-     "locator": "Constructed material in this unit: chart/diagram values; figures are illustrative teaching data, not measured values."
+     "locator": "Constructed material in this unit: chart/diagram values; figures are illustrative teaching data, not measured values.",
+     "vintage": "Constructed for this unit; no external dataset vintage"
     }
    ],
    "lecture": {
@@ -2220,6 +2257,7 @@
      "heading": "The climate controls: energy, water, seasonality",
      "body": "Two axes organise world vegetation. Energy, expressed as temperature and growing-season length, separates tundra and boreal forest in Siberia and Canada from temperate forest and from frost-free tropics. Water balance — precipitation against evaporative demand — separates forest from savanna from desert along transects such as Congo Basin to Sahel to Sahara, or Amazonia to Cerrado to Caatinga. Seasonality then sorts within those bands: Mediterranean climates in the Mediterranean basin, California, central Chile, the Cape and southwestern Australia produce sclerophyll shrublands of strikingly similar form from unrelated floras; monsoon climates in India, West Africa and northern Australia produce deciduous forest and savanna that green and brown with the rains. Whittaker's classic diagram plots biomes in temperature-precipitation space; modern maps such as Beck et al.'s Köppen-Geiger classes let you test how far climate classes and vegetation boundaries coincide, and where they systematically part.",
      "sourceRefs": [
+      "macdonald-2025",
       "beck-2018"
      ]
     },
@@ -2242,21 +2280,23 @@
      "heading": "Where climate does not decide: soils, fire, people",
      "body": "Three overrides recur. Soils: the Brazilian Cerrado's deep, acidic, aluminium-rich soils and the white-sand forests of the Guiana Shield support savanna or stunted forest under rainfall that elsewhere carries tall forest; serpentine soils in New Caledonia and California hold specialised floras. Fire: much of the world's savanna, from the Serengeti to northern Australia, is maintained by burning that suppresses trees the climate could support, and Mediterranean shrublands resprout or reseed after fire as a life-history strategy. People: centuries of grazing, burning and clearing made and maintain many grasslands, from the Eurasian steppe margins to East African rangelands and Andean páramo edges, while plantation forestry and cropland now overwrite biome boundaries across the Pampas, the North China Plain and Southeast Asia. Potential natural vegetation maps therefore show a hypothesis about climate, not a description of the present land cover that MODIS and similar sensors record.",
      "sourceRefs": [
-      "nasa-modis"
+      "macdonald-2025",
+      "olson-2001",
+      "dinerstein-2017"
      ]
     },
     {
      "heading": "Reading vegetation maps: classification, scale, vintage",
-     "body": "Vegetation and land-cover maps differ in what they claim. Biome and ecoregion maps classify ecological units; land-cover products such as MODIS MCD12Q1 classify observed cover in a stated year at 500 m; potential-vegetation models simulate equilibrium with climate. Confusing them produces false change: comparing a potential-vegetation map with a current land-cover map measures human conversion plus model error, not climate shift. Class definitions also differ between products — forest thresholds for canopy cover and height vary — so area totals are product-specific. State the product, vintage, resolution and class definition with any figure, use equal-area computation for areas, and remember that boundaries on the ground are usually gradients: forest-savanna transitions in West Africa and Amazonia shift with fire and rainfall over years. The map is an argument with a date on it. A transect makes the logic concrete. From the Congo Basin northward, rainfall falls and dry-season length grows: evergreen rainforest yields to semi-deciduous forest, then to Guinean savanna woodland, Sudanian savanna, Sahelian thorn scrub and Sahara desert, with gallery forests persisting along rivers well into the dry zone where groundwater subsidises them. Fire frequency rises through the savanna belt and helps hold the forest boundary south of where climate alone would put it, a feedback visible in satellite fire maps. Soils change along the same transect from leached Ferralsols to nutrient-poor sandy Arenosols, reinforcing the vegetation shift. No single boundary on that transect is a line; each is a shifting mosaic whose position in any year records rainfall, fire and land use together. That is why biome maps carry a vintage and why boundary movement must be measured, not assumed from climate projections alone.",
+     "body": "Vegetation and land-cover maps differ in what they claim. Biome and ecoregion maps classify ecological units; land-cover products such as MODIS MCD12Q1 classify observed cover in a stated year at 500 m; potential-vegetation models simulate equilibrium with climate. Confusing them produces false change: comparing a potential-vegetation map with a current land-cover map measures human conversion plus model error, not climate shift. Class definitions also differ between products — forest thresholds for canopy cover and height vary — so area totals are product-specific. State the product, vintage, resolution and class definition with any figure, use equal-area computation for areas, and remember that boundaries on the ground are usually gradients: forest-savanna transitions in West Africa and Amazonia shift with fire and rainfall over years. The map is an argument with a date on it. A transect makes the logic concrete.\n\nFrom the Congo Basin northward, rainfall falls and dry-season length grows: evergreen rainforest yields to semi-deciduous forest, then to Guinean savanna woodland, Sudanian savanna, Sahelian thorn scrub and Sahara desert, with gallery forests persisting along rivers well into the dry zone where groundwater subsidises them. Fire frequency rises through the savanna belt and helps hold the forest boundary south of where climate alone would put it, a feedback visible in satellite fire maps. Soils change along the same transect from leached Ferralsols to nutrient-poor sandy Arenosols, reinforcing the vegetation shift. No single boundary on that transect is a line; each is a shifting mosaic whose position in any year records rainfall, fire and land use together. That is why biome maps carry a vintage and why boundary movement must be measured, not assumed from climate projections alone.",
      "sourceRefs": [
-      "nasa-modis"
+      "nasa-modis",
+      "macdonald-2025"
      ]
     },
     {
      "heading": "Common errors",
      "body": "First, treating biome boundaries as sharp lines rather than ecotones. Second, assuming similar form means similar flora: Mediterranean shrublands converge in form, diverge in lineage. Third, reading potential vegetation as current cover. Fourth, explaining every grassland by climate when fire, soils or grazing maintain many. Fifth, quoting forest area without the canopy threshold and product vintage. Sixth, forgetting the Southern Hemisphere's great temperate and arid zones — Patagonian steppe, Australian interior, Kalahari — when generalising from northern continents. Each error is a category slip between climate, form, flora and cover; naming which of the four a map shows prevents most of them.",
      "sourceRefs": [
-      "nasa-modis",
       "macdonald-2025"
      ]
     }
@@ -2315,7 +2355,7 @@
      "term": "Land cover",
      "definition": "Observed surface cover in a stated year, as recorded by sensors or survey.",
      "sourceRefs": [
-      "nasa-modis"
+      "macdonald-2025"
      ]
     }
    ],
@@ -2329,58 +2369,59 @@
        "label": "Moist tropical forest belt — Congo Basin, Amazonia",
        "value": 5,
        "unit": "degrees from equator (schematic belt centre)",
-       "sourceRef": "macdonald-2025"
+       "sourceRef": "synthesis"
       },
       {
        "label": "Savanna and seasonal tropical woodland belt — Serengeti, Cerrado, monsoon India",
        "value": 15,
        "unit": "degrees from equator (schematic belt centre)",
-       "sourceRef": "macdonald-2025"
+       "sourceRef": "synthesis"
       },
       {
        "label": "Subtropical desert belt — Sahara, Kalahari, Australian interior",
        "value": 25,
        "unit": "degrees from equator (schematic belt centre)",
-       "sourceRef": "macdonald-2025"
+       "sourceRef": "synthesis"
       },
       {
        "label": "Mediterranean shrubland belt — Mediterranean basin, central Chile, Cape, southwestern Australia",
        "value": 35,
        "unit": "degrees from equator (schematic belt centre)",
-       "sourceRef": "macdonald-2025"
+       "sourceRef": "synthesis"
       },
       {
-       "label": "Temperate forest and grassland belt — North China Plain (about 35-38 degrees), Pampas (about 35 degrees), Eurasian steppe",
+       "label": "Temperate forest and grassland belt — North China Plain (about 35-38 degrees), Pampas (about 35 degrees)",
        "value": 38,
        "unit": "degrees from equator (schematic belt centre; North China Plain and Pampas exemplars lie nearer 35-38 degrees)",
-       "sourceRef": "macdonald-2025"
+       "sourceRef": "synthesis"
       },
       {
        "label": "Boreal forest belt — Siberia, Canada",
        "value": 60,
        "unit": "degrees from equator (schematic belt centre)",
-       "sourceRef": "macdonald-2025"
+       "sourceRef": "synthesis"
       },
       {
        "label": "Tundra belt — Arctic Siberia and Canada",
        "value": 70,
        "unit": "degrees from equator (schematic belt centre)",
-       "sourceRef": "macdonald-2025"
+       "sourceRef": "synthesis"
       }
      ],
      "claim": "Vegetation form tracks energy and water balance, modified by soils, fire and people. The chart places each belt at a schematic latitude and the map highlights exemplar countries named in the study; no biome polygons are drawn, and a highlighted country is not a biome extent.",
-     "dataSource": "Schematic latitude-band sequence and exemplar countries from the study text (MacDonald 2025), within the biome framework of Olson et al. (2001) and Dinerstein et al. (2017). RESOLVE Ecoregions 2017 polygons are cited as the mapped framework but are not drawn here; no polygon geometry is rendered. Basemap: Natural Earth country polygons for the locator only.",
+     "dataSource": "Schematic latitude-band sequence and exemplar countries from the study text (MacDonald 2025), within the biome framework of Olson et al. (2001) and Dinerstein et al. (2017). RESOLVE Ecoregions 2017 polygons are cited as the mapped framework but are not drawn here; no biome polygons are drawn. Basemap: Natural Earth country polygons for the locator only. Belt-centre latitudes are schematic teaching values constructed for this unit (synthesis), not values published by MacDonald or Olson et al.; those sources support the biome framework only.",
      "license": "Natural Earth public domain (base geometry); original schematic diagram of the cited biome framework — no RESOLVE polygon data or third-party figures reproduced",
      "attribution": "Basemap: Natural Earth (public domain). Biome framework: Olson et al. (2001); Dinerstein et al. (2017), Ecoregions 2017 © RESOLVE, CC BY 4.0 — cited, polygons not reproduced. Schematic belt sequence: original diagram after MacDonald (2025).",
      "projection": "Equal Earth (EPSG:8857), an equal-area projection; area comparisons are valid, shapes are compromise",
      "normalization": "Schematic belt-centre latitudes in degrees from the equator, not area shares and not mapped boundaries; highlighted countries are whole-country exemplars named in the study, not biome extents, and no country aggregation is used.",
-     "classBreaks": "No numeric class breaks and no polygon legend is drawn: highlighted exemplar countries plus labelled schematic bars. The 14 biomes of the Olson/RESOLVE framework, listed for reference only, are: tropical & subtropical moist broadleaf forests; tropical & subtropical dry broadleaf forests; tropical & subtropical coniferous forests; temperate broadleaf & mixed forests; temperate coniferous forests; boreal forests/taiga; tropical & subtropical grasslands, savannas & shrublands; temperate grasslands, savannas & shrublands; flooded grasslands & savannas; montane grasslands & shrublands; tundra; Mediterranean forests, woodlands & scrub; deserts & xeric shrublands; mangroves.",
-     "boundaryPolicy": "Boundary policy A: United Nations cartographic presentation governs as the reference. The basemap geometry is Natural Earth 1:110m Admin-0 (a de facto depiction) presented following that presentation; where a contested-status polygon is in frame (including Western Sahara, Kosovo, Taiwan, Palestine, Cyprus and Somaliland where in frame) it carries a dashed outline and hatching, and a dashed control line for the Kashmir Line of Control and dashed schematic claim lines for Crimea, Donetsk, Luhansk, Kherson and Zaporizhzhia are drawn where in frame, not as surveyed boundaries. Antarctic territorial claim sectors are not drawn. Small states too small to read as polygons are shown by labelled point markers. Display names follow UN usage, with join keys kept separate. Competing positions are attributed in prose; boundaries and names shown imply no endorsement, acceptance, or opinion on legal status.",
+     "classBreaks": "No numeric class breaks and no biome polygons. Belt centres are charted as teaching values in the chart data. Exemplar-country assignment: moist tropical forest — Brazil, Dem. Rep. Congo; savanna and monsoon woodland — India; subtropical desert and Mediterranean shrubland — Australia, Chile; temperate forest and grassland — China; boreal forest and tundra — Canada. A highlighted country is an exemplar location, not a biome extent.",
+     "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill does not extend across it) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea and the four claimed oblasts take Ukraine's fill and highlight, never Russia's. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
      "sourceRefs": [
       "olson-2001",
       "dinerstein-2017",
       "natural-earth",
-      "macdonald-2025"
+      "macdonald-2025",
+      "synthesis"
      ],
      "highlightRegions": [
       "Brazil",
@@ -2391,20 +2432,21 @@
       "Canada",
       "Dem. Rep. Congo"
      ],
-     "altText": "Biome belts by latitude: exemplar countries and schematic belt centres. Vegetation form tracks energy and water balance, modified by soils, fire and people. The chart places each belt at a schematic latitude and the map highlights exemplar countries named in the study; no biome polygons are drawn, and a highlighted country is not a biome extent. Highlighted: Brazil, India, Australia, Chile, China, Canada, Dem. Rep. Congo. Chart values: Moist tropical forest belt — Congo Basin, Amazonia: 5 degrees from equator (schematic belt centre); Savanna and seasonal tropical woodland belt — Serengeti, Cerrado, monsoon India: 15 degrees from equator (schematic belt centre); Subtropical desert belt — Sahara, Kalahari, Australian interior: 25 degrees from equator (schematic belt centre); Mediterranean shrubland belt — Mediterranean basin, central Chile, Cape, southwestern Australia: 35 degrees from equator (schematic belt centre); Temperate forest and grassland belt — North China Plain (about 35-38 degrees), Pampas (about 35 degrees), Eurasian steppe: 38 degrees from equator (schematic belt centre; North China Plain and Pampas exemplars lie nearer 35-38 degrees); Boreal forest belt — Siberia, Canada: 60 degrees from equator (schematic belt centre); Tundra belt — Arctic Siberia and Canada: 70 degrees from equator (schematic belt centre)."
+     "altText": "Biome belts by latitude: exemplar countries and schematic belt centres. Vegetation form tracks energy and water balance, modified by soils, fire and people. The chart places each belt at a schematic latitude and the map highlights exemplar countries named in the study; no biome polygons are drawn, and a highlighted country is not a biome extent. Highlighted: Brazil, India, Australia, Chile, China, Canada, Dem. Rep. Congo. Chart values: Moist tropical forest belt — Congo Basin, Amazonia: 5 degrees from equator (schematic belt centre); Savanna and seasonal tropical woodland belt — Serengeti, Cerrado, monsoon India: 15 degrees from equator (schematic belt centre); Subtropical desert belt — Sahara, Kalahari, Australian interior: 25 degrees from equator (schematic belt centre); Mediterranean shrubland belt — Mediterranean basin, central Chile, Cape, southwestern Australia: 35 degrees from equator (schematic belt centre); Temperate forest and grassland belt — North China Plain (about 35-38 degrees), Pampas (about 35 degrees): 38 degrees from equator (schematic belt centre; North China Plain and Pampas exemplars lie nearer 35-38 degrees); Boreal forest belt — Siberia, Canada: 60 degrees from equator (schematic belt centre); Tundra belt — Arctic Siberia and Canada: 70 degrees from equator (schematic belt centre). The Eurasian steppe lies farther poleward, mostly about 45 to 55 degrees, and is not located by the temperate belt centre.",
+     "accessibility": "Highlighted countries are named in the alt text and caption and must not be identified by colour alone; small states use a point marker or inset where stated."
     },
     {
      "id": "ecoregion-counts",
      "title": "From biomes to ecoregions: mapping resolution",
      "kind": "diagram",
-     "claim": "Ecoregions add biogeographic history that climate classes alone cannot carry.",
+     "claim": "Ecoregion counts show mapping resolution only; the historical differentiation they are designed to capture is argued in the text, not demonstrated by the counts.",
      "dataSource": "Olson et al. 2001; Dinerstein et al. 2017",
      "license": "Original chart of published factual values from the cited paper/report; its text and figures are not reproduced.",
      "attribution": "Counts: Olson et al. (2001); Dinerstein et al. (2017).",
      "projection": "Not applicable (chart/diagram; no map projection)",
      "normalization": "Counts of mapped units; not area-normalized and not a diversity measure.",
      "classBreaks": "No class breaks; labelled bars.",
-     "boundaryPolicy": "Not applicable: this is a pure diagram or chart with no map panel, so no geographic boundaries are drawn and boundary policy A has no geometry to govern.",
+     "boundaryPolicy": "Not applicable: this is a diagram or chart with no map panel, so no geographic boundaries are drawn.",
      "sourceRefs": [
       "olson-2001",
       "dinerstein-2017"
@@ -2429,7 +2471,8 @@
        "sourceRef": "dinerstein-2017"
       }
      ],
-     "altText": "From biomes to ecoregions: mapping resolution. Ecoregions add biogeographic history that climate classes alone cannot carry. Chart values: Biomes (Olson et al. 2001): 14 biomes; Terrestrial ecoregions (Olson et al. 2001): 867 ecoregions; Ecoregions (Dinerstein et al. 2017): 846 ecoregions."
+     "altText": "From biomes to ecoregions: mapping resolution. Ecoregions add biogeographic history that climate classes alone cannot carry. Chart values: Biomes (Olson et al. 2001): 14 biomes; Terrestrial ecoregions (Olson et al. 2001): 867 ecoregions; Ecoregions (Dinerstein et al. 2017): 846 ecoregions.",
+     "accessibility": "All chart values are labelled directly in the alt text; no information is carried by colour alone. Where units differ, values are shown in separate labelled panels and bar lengths are not comparable."
     }
    ],
    "cards": [
@@ -2515,37 +2558,39 @@
      ],
      "answerIndex": 0,
      "explanation": "Precipitation against evaporative demand sorts forest, grassland and desert.",
-     "claimRef": "The climate controls: energy, water, seasonality",
+     "claimRef": "biomes-vegetation-zones:the-climate-controls-energy-water-seasonality",
      "sourceRefs": [
-      "macdonald-2025"
+      "macdonald-2025",
+      "beck-2018"
      ]
     },
     {
      "question": "Mediterranean shrublands on five land areas share form but not flora because:",
      "options": [
       "Soils there are identical in chemistry and depth",
-      "Climate converges form; lineages evolved apart",
+      "Similar climates converge on form; lineages evolved apart",
       "They were planted from one seed source",
       "Fire removes all shared species yearly"
      ],
      "answerIndex": 1,
      "explanation": "Convergent form under similar climate, separate evolutionary histories.",
-     "claimRef": "From biomes to ecoregions: mapping units with history",
+     "claimRef": "biomes-vegetation-zones:from-biomes-to-ecoregions-mapping-units-with-history",
      "sourceRefs": [
-      "macdonald-2025"
+      "dinerstein-2017",
+      "olson-2001"
      ]
     },
     {
      "question": "Climbing Kilimanjaro or an Andean slope, vegetation belts compress mainly because:",
      "options": [
       "Temperature falls with elevation rapidly",
-      "Day length changes with altitude there",
+      "Day length changes with altitude",
       "Rainfall stops above the cloud base",
       "Soils deepen toward the summit zone"
      ],
      "answerIndex": 0,
      "explanation": "The lapse rate replays latitudinal temperature change over short distance.",
-     "claimRef": "Altitudinal zonation",
+     "claimRef": "biomes-vegetation-zones:altitudinal-zonation-mountains-compress-the-map",
      "sourceRefs": [
       "macdonald-2025"
      ]
@@ -2555,14 +2600,16 @@
      "options": [
       "The region receives almost no rainfall",
       "Salt crusts cover the surface yearly",
-      "Winter frost regularly kills broadleaf trees there",
+      "Winter frost regularly kills broadleaf trees",
       "Its soils are deep, acidic and aluminium-rich"
      ],
      "answerIndex": 3,
      "explanation": "Soil chemistry and fire override the climate expectation.",
-     "claimRef": "Where climate does not decide: soils, fire, people",
+     "claimRef": "biomes-vegetation-zones:where-climate-does-not-decide-soils-fire-people",
      "sourceRefs": [
-      "macdonald-2025"
+      "macdonald-2025",
+      "olson-2001",
+      "dinerstein-2017"
      ]
     },
     {
@@ -2575,8 +2622,9 @@
      ],
      "answerIndex": 2,
      "explanation": "The two products claim different things; their difference is not pure change.",
-     "claimRef": "Reading vegetation maps: classification, scale, vintage",
+     "claimRef": "biomes-vegetation-zones:reading-vegetation-maps-classification-scale-vintage",
      "sourceRefs": [
+      "nasa-modis",
       "macdonald-2025"
      ]
     },
@@ -2590,7 +2638,7 @@
      ],
      "answerIndex": 1,
      "explanation": "Boundaries are usually gradients shifting with fire and rainfall.",
-     "claimRef": "Common errors",
+     "claimRef": "biomes-vegetation-zones:common-errors",
      "sourceRefs": [
       "macdonald-2025"
      ]
@@ -2605,24 +2653,26 @@
      ],
      "answerIndex": 2,
      "explanation": "Ecoregions encode which living world is present, not only its form.",
-     "claimRef": "From biomes to ecoregions: mapping units with history",
+     "claimRef": "biomes-vegetation-zones:from-biomes-to-ecoregions-mapping-units-with-history",
      "sourceRefs": [
-      "beck-2018"
+      "dinerstein-2017",
+      "olson-2001"
      ]
     },
     {
      "question": "Quoting a forest-area total defensibly requires stating:",
      "options": [
       "Canopy threshold, product and vintage",
-      "The biome name in two languages",
+      "The mapping agency’s preferred colour ramp",
       "Distance from the nearest coastline",
       "The atlas publisher and page number"
      ],
      "answerIndex": 0,
      "explanation": "Forest area is definition- and product-specific.",
-     "claimRef": "Reading vegetation maps: classification, scale, vintage",
+     "claimRef": "biomes-vegetation-zones:reading-vegetation-maps-classification-scale-vintage",
      "sourceRefs": [
-      "nasa-modis"
+      "nasa-modis",
+      "macdonald-2025"
      ]
     }
    ],
@@ -2665,7 +2715,7 @@
     {
      "id": "macdonald-2025",
      "citation": "MacDonald, G.M. (2025) Biogeography: Introduction to Space, Time, and Life, 2nd ed. Wiley-Blackwell. ISBN 9781119904588.",
-     "locator": "biomes, island biogeography, range dynamics, disturbance chapters",
+     "locator": "Ch. 3 (Physical Environment and Distribution of Life) and Ch. 6 (Communities, Formations, and Biomes), Biogeography, 2nd edition",
      "vintage": "2025 edition"
     },
     {
@@ -2677,14 +2727,20 @@
     {
      "id": "nasa-modis",
      "citation": "NASA Earth Science Division, MODIS/VIIRS land-cover and burned-area products (MCD12Q1, MCD64A1), distributed by LP DAAC.",
-     "locator": "land cover and burned area at 500 m; product vintage stated per map",
-     "vintage": "MCD64A1 Collection 6.1 burned-area product; period stated on each map"
+     "locator": "land cover and burned area at 500 m; MCD64A1 Collection 6.1 burned-area product",
+     "vintage": "MCD64A1 Collection 6.1 burned-area product"
     },
     {
      "id": "natural-earth",
-     "citation": "Natural Earth, 1:110m Cultural and Physical Vectors (countries, coastline), version 5.1.1, public domain.",
-     "locator": "Admin-0 country polygons and coastline for locator basemaps; United Nations cartographic presentation governs (boundary policy A) over the Natural Earth 1:110m de facto basemap; contested-status polygons in frame (including Western Sahara, Kosovo, Taiwan, Palestine, Cyprus and Somaliland where in frame) dashed and hatched, a dashed Kashmir Line of Control control line and dashed schematic claim lines for Crimea, Donetsk, Luhansk, Kherson and Zaporizhzhia where in frame; small states shown with labelled point markers",
-     "vintage": "Version 5.1.1"
+     "citation": "Natural Earth 110m Admin 0 Countries (public domain).",
+     "locator": "Admin 0 Countries basemap.",
+     "vintage": "Public domain terms; basemap edition not recorded in the source content, so no version number is cited."
+    },
+    {
+     "id": "synthesis",
+     "citation": "Original teaching material constructed for this unit.",
+     "locator": "Constructed material in this unit: chart/diagram values; figures are illustrative teaching data, not measured values.",
+     "vintage": "Constructed for this unit; no external dataset vintage"
     }
    ],
    "lecture": {
@@ -2821,23 +2877,24 @@
      "heading": "Wallacea and the geography of dispersal filters",
      "body": "Between Borneo and New Guinea lies Wallacea — Sulawesi, the Lesser Sundas, Maluku — islands never connected to either the Asian or the Australian continental shelf, separated by deep-water straits that persisted through ice-age low sea levels. Alfred Russel Wallace noticed the faunal break: placental mammals and Asian birds to the west, marsupials and Australasian birds to the east, with a filtered mixture between. The line's exact placement varies by taxon because dispersal ability varies: bats and birds cross straits that frogs and flightless mammals cannot. Wallacea teaches that barriers are organism-relative and that sea-level history matters: Sunda shelf islands such as Borneo, Sumatra and Java were joined to mainland Asia at low stands and share its fauna, while Wallacean islands were always islands. The same logic reads the Caribbean, the Philippines and the Pacific archipelagos: reconstruct connections, then ask who could cross what remained.",
      "sourceRefs": [
-      "macarthur-wilson"
+      "macdonald-2025",
+      "kreft-jetz-2007"
      ]
     },
     {
      "heading": "Island syndromes: what isolation does to species",
      "body": "Isolated populations evolve recognisable traits. Flightlessness evolves where predators are few and flight is costly — kiwi and takahe in New Zealand, rails across Pacific islands, the Galápagos flightless cormorant. Gigantism and dwarfism appear in tortoises, rodents and formerly in island elephants and hippos of the Mediterranean and Southeast Asia. Island plants evolve woodiness from herbaceous ancestors, as in Macaronesian and Hawaiian lineages, and lose dispersability they no longer need. These syndromes are also vulnerabilities: flightless, ground-nesting, slow-breeding species collapse when rats, cats, dogs or snakes arrive, as Pacific and New Zealand records show in detail. Island extinctions dominate the documented modern extinction record for birds and mammals, which is why biosecurity — keeping new predators and competitors out — is the highest-value intervention on many islands, ahead of habitat work.",
      "sourceRefs": [
-      "kier-2009",
-      "macarthur-wilson"
+      "macdonald-2025",
+      "kier-2009"
      ]
     },
     {
      "heading": "Islands as models for fragmented landscapes",
-     "body": "The equilibrium model migrated to mainland conservation as a metaphor for habitat fragments: a forest patch in farmland in Brazil, a reserve in East African savanna, a mountaintop in the Andes. The analogy guides real decisions — larger and better-connected reserves hold more species; corridors raise immigration — but its limits matter. Fragments are not oceanic islands: the surrounding matrix is permeable to some species, edges alter microclimate and predation, and fragments start supersaturated, losing species toward a lower equilibrium over decades, an extinction debt. Sky islands, such as the Madrean ranges of Mexico and the southwestern United States or the Eastern Arc Mountains of Tanzania, behave more like true islands for montane species. Use island theory to set expectations and design networks, then check matrix, edge and history before treating a fragment as an island. Conservation practice now applies island logic with the caveats built in. Eradication of rats, cats and goats from islands in New Zealand, the Galápagos, Seychelles and the Pacific has repeatedly allowed seabirds, land birds and vegetation to recover, sometimes within a few breeding seasons, and each success extends the size of island considered feasible. Mainland reserves use area and connectivity targets derived from species-area reasoning, then adjust for matrix quality: shade coffee and agroforestry around Central American reserves, for example, pass species that open pasture blocks. Corridor design between East African parks weighs elephant movement against disease and conflict. In every case the equilibrium model supplies the expectation — more area, more connection, more species retained — and local evidence supplies the correction. Reporting both, rather than the model alone, is the professional standard this unit is training.",
+     "body": "The equilibrium model migrated to mainland conservation as a metaphor for habitat fragments: a forest patch in farmland in Brazil, a reserve in East African savanna, a mountaintop in the Andes. The analogy guides real decisions — larger and better-connected reserves hold more species; corridors raise immigration — but its limits matter. Fragments are not oceanic islands: the surrounding matrix is permeable to some species, edges alter microclimate and predation, and fragments start supersaturated, losing species toward a lower equilibrium over decades, an extinction debt. Sky islands, such as the Madrean ranges of Mexico and the southwestern United States or the Eastern Arc Mountains of Tanzania, behave more like true islands for montane species. Use island theory to set expectations and design networks, then check matrix, edge and history before treating a fragment as an island. Conservation practice now applies island logic with the caveats built in.\n\nEradication of rats, cats and goats from islands in New Zealand, the Galápagos, Seychelles and the Pacific has repeatedly allowed seabirds, land birds and vegetation to recover, sometimes within a few breeding seasons, and each success extends the size of island considered feasible. Mainland reserves use area and connectivity targets derived from species-area reasoning, then adjust for matrix quality: shade coffee and agroforestry around Central American reserves, for example, pass species that open pasture blocks. Corridor design between East African parks weighs elephant movement against disease and conflict. In every case the equilibrium model supplies the expectation — more area, more connection, more species retained — and local evidence supplies the correction. Reporting both, rather than the model alone, is the professional standard this unit is training.",
      "sourceRefs": [
-      "kier-2009",
-      "macarthur-wilson"
+      "macdonald-2025",
+      "kier-2009"
      ]
     },
     {
@@ -2896,14 +2953,14 @@
      "term": "Extinction debt",
      "definition": "Future losses owed because a fragment starts with more species than it can hold.",
      "sourceRefs": [
-      "macarthur-wilson"
+      "macdonald-2025"
      ]
     },
     {
      "term": "Biosecurity",
      "definition": "Preventing arrival and establishment of predators, competitors and pathogens.",
      "sourceRefs": [
-      "macarthur-wilson"
+      "macdonald-2025"
      ]
     }
    ],
@@ -2912,14 +2969,14 @@
      "id": "island-systems",
      "title": "Great island systems: Galápagos, Madagascar, New Zealand, Wallacea",
      "kind": "locator",
-     "claim": "Area, isolation, age and connection history differ across systems, and so do richness and endemism.",
-     "dataSource": "Natural Earth 1:110m basemap (version 5.1.1) with explicit point marker for the Galápagos archipelago (about 0.7°S, 90.5°W, labelled separately from mainland Ecuador) and a labelled Wallacea region spanning Sulawesi, Maluku and the Lesser Sunda Islands between the Wallace and Lydekker lines (not an Indonesia-wide highlight); systems from MacDonald 2025 and Kier et al. 2009",
+     "claim": "Area, isolation, age and connection history differ across island systems, and so do richness and endemism. Ecuador is highlighted to locate the Galápagos and Indonesia to locate Wallacea (Sulawesi, Maluku and the Lesser Sunda Islands); neither highlight means the whole country is that island system, and no Wallacea outline is drawn.",
+     "dataSource": "Natural Earth 110m Admin 0 Countries basemap; island systems as described in MacDonald (2025) and Kier et al. (2009) in the unit sources. Ecuador locates the Galápagos and Indonesia locates Wallacea; no archipelago outline is drawn.",
      "license": "Public domain (Natural Earth); case selection and labels are original to this unit",
      "attribution": "Basemap: Natural Earth (public domain). Cases as cited in the unit sources.",
      "projection": "Natural Earth projection; categorical highlights only, no area comparison claimed",
      "normalization": "Locator only; no richness totals encoded. Richness comparisons must state taxon, area basis and survey effort. Country highlights are locators only; they do not encode the phenomenon's extent, rate or magnitude.",
-     "classBreaks": "No class breaks; archipelagos labelled, Galápagos shown with a point marker and direct label, Wallacea outlined and labelled as a region",
-     "boundaryPolicy": "Boundary policy A: United Nations cartographic presentation governs as the reference. The basemap geometry is Natural Earth 1:110m Admin-0 (a de facto depiction) presented following that presentation; where a contested-status polygon is in frame (including Western Sahara, Kosovo, Taiwan, Palestine, Cyprus and Somaliland where in frame) it carries a dashed outline and hatching, and a dashed control line for the Kashmir Line of Control and dashed schematic claim lines for Crimea, Donetsk, Luhansk, Kherson and Zaporizhzhia are drawn where in frame, not as surveyed boundaries. Antarctic territorial claim sectors are not drawn. Small states too small to read as polygons are shown by labelled point markers. Display names follow UN usage, with join keys kept separate. Competing positions are attributed in prose; boundaries and names shown imply no endorsement, acceptance, or opinion on legal status.",
+     "classBreaks": "No class breaks. Locator assignment: Galápagos — Ecuador (islands west of mainland Ecuador); Madagascar — Madagascar; New Zealand — New Zealand; Wallacea — Indonesia (Sulawesi, Maluku and Lesser Sunda Islands only, not Indonesia as a whole); other highlighted island systems — Philippines, Papua New Guinea, Japan, Cuba, Sri Lanka, United Kingdom.",
+     "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill does not extend across it) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea and the four claimed oblasts take Ukraine's fill and highlight, never Russia's. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
      "sourceRefs": [
       "natural-earth",
       "kier-2009",
@@ -2937,63 +2994,66 @@
       "Sri Lanka",
       "United Kingdom"
      ],
-     "altText": "Great island systems: Galápagos, Madagascar, New Zealand, Wallacea. Area, isolation, age and connection history differ across systems, and so do richness and endemism. Highlighted: Ecuador, Madagascar, New Zealand, Indonesia, Philippines, Papua New Guinea, Japan, Cuba, Sri Lanka, United Kingdom."
+     "altText": "Great island systems: Galápagos, Madagascar, New Zealand, Wallacea. Area, isolation, age and connection history differ across island systems, and so do richness and endemism. Ecuador is highlighted to locate the Galápagos and Indonesia to locate Wallacea (Sulawesi, Maluku and the Lesser Sunda Islands); neither highlight means the whole country is that island system, and no Wallacea outline is drawn. Highlighted: Ecuador, Madagascar, New Zealand, Indonesia, Philippines, Papua New Guinea, Japan, Cuba, Sri Lanka, United Kingdom.",
+     "accessibility": "Highlighted countries are named in the alt text and caption and must not be identified by colour alone; small states use a point marker or inset where stated."
     },
     {
      "id": "species-area-schematic",
      "title": "Species-area relationship, schematic",
      "kind": "diagram",
-     "claim": "Richness rises with island area following a power law (straight on log-log axes, diminishing on arithmetic axes); isolation shifts the curve down.",
+     "claim": "Richness rises with island area following a power law S = cA^z (straight on log-log axes, diminishing on arithmetic axes); here z = 0.25 for both curves and isolation lowers the intercept c from 20 (near) to 12 (far), so the far curve is a constant 0.6 of the near curve at every area. Values are schematic teaching numbers, not measurements.",
      "dataSource": "Original schematic of the MacArthur & Wilson species-area power law S = cA^z: two straight log-log lines with the same slope, the far-island line at a lower intercept; illustrative index values, not fitted data",
      "license": "Original diagram; no third-party figure copied",
      "attribution": "Original diagram; method as cited.",
      "projection": "Not applicable (chart/diagram; no map projection)",
      "normalization": "Log-log schematic; area index 1, 10, 100 on the horizontal axis, relative richness index on the vertical; not counts for any named archipelago",
      "classBreaks": "No class breaks; two labelled curves (near, far) through the six plotted index points",
-     "boundaryPolicy": "Not applicable: this is a pure diagram or chart with no map panel, so no geographic boundaries are drawn and boundary policy A has no geometry to govern.",
+     "boundaryPolicy": "Not applicable: this is a diagram or chart with no map panel, so no geographic boundaries are drawn.",
      "sourceRefs": [
       "macarthur-wilson",
-      "kreft-jetz-2007"
+      "kreft-jetz-2007",
+      "synthesis"
      ],
      "chartData": [
       {
-       "label": "Near island, area index 1",
+       "label": "Near islands, area 1 unit",
        "value": 20,
-       "unit": "relative richness index (schematic)",
-       "sourceRef": "macarthur-wilson"
+       "unit": "species (schematic, S = cA^0.25; c = 20 near, 12 far)",
+       "sourceRef": "synthesis"
       },
       {
-       "label": "Near island, area index 10",
-       "value": 35,
-       "unit": "relative richness index (schematic)",
-       "sourceRef": "macarthur-wilson"
+       "label": "Near islands, area 16 units",
+       "value": 40,
+       "unit": "species (schematic, S = cA^0.25; c = 20 near, 12 far)",
+       "sourceRef": "synthesis"
       },
       {
-       "label": "Near island, area index 100",
-       "value": 62,
-       "unit": "relative richness index (schematic)",
-       "sourceRef": "macarthur-wilson"
+       "label": "Near islands, area 256 units",
+       "value": 80,
+       "unit": "species (schematic, S = cA^0.25; c = 20 near, 12 far)",
+       "sourceRef": "synthesis"
       },
       {
-       "label": "Far island, area index 1",
+       "label": "Far islands, area 1 unit",
        "value": 12,
-       "unit": "relative richness index (schematic)",
-       "sourceRef": "macarthur-wilson"
+       "unit": "species (schematic, S = cA^0.25; c = 20 near, 12 far)",
+       "sourceRef": "synthesis"
       },
       {
-       "label": "Far island, area index 10",
-       "value": 21,
-       "unit": "relative richness index (schematic)",
-       "sourceRef": "macarthur-wilson"
+       "label": "Far islands, area 16 units",
+       "value": 24,
+       "unit": "species (schematic, S = cA^0.25; c = 20 near, 12 far)",
+       "sourceRef": "synthesis"
       },
       {
-       "label": "Far island, area index 100",
-       "value": 38,
-       "unit": "relative richness index (schematic)",
-       "sourceRef": "macarthur-wilson"
+       "label": "Far islands, area 256 units",
+       "value": 48,
+       "unit": "species (schematic, S = cA^0.25; c = 20 near, 12 far)",
+       "sourceRef": "synthesis"
       }
      ],
-     "altText": "Species-area relationship, schematic. Richness rises with island area following a power law (straight on log-log axes, diminishing on arithmetic axes); isolation shifts the curve down. Chart values: Near island, area index 1: 20 relative richness index (schematic); Near island, area index 10: 35 relative richness index (schematic); Near island, area index 100: 62 relative richness index (schematic); Far island, area index 1: 12 relative richness index (schematic); Far island, area index 10: 21 relative richness index (schematic); Far island, area index 100: 38 relative richness index (schematic)."
+     "altText": "Species-area relationship, schematic. Richness rises with island area following a power law S = cA^z (straight on log-log axes, diminishing on arithmetic axes); here z = 0.25 for both curves and isolation lowers the intercept c from 20 (near) to 12 (far), so the far curve is a constant 0.6 of the near curve at every area. Values are schematic teaching numbers, not measurements. Chart values: near islands 20, 40 and 80 species at areas 1, 16 and 256 units; far islands 12, 24 and 48 species at the same areas.",
+     "accessibility": "All chart values are labelled directly in the alt text; no information is carried by colour alone. Where units differ, values are shown in separate labelled panels and bar lengths are not comparable."
     }
    ],
    "cards": [
@@ -3079,7 +3139,7 @@
      ],
      "answerIndex": 2,
      "explanation": "The balance of the two rates sets richness; turnover continues.",
-     "claimRef": "The equilibrium model: area, isolation, turnover",
+     "claimRef": "island-biogeography-endemism:the-equilibrium-model-area-isolation-turnover",
      "sourceRefs": [
       "kreft-jetz-2007",
       "macarthur-wilson"
@@ -3089,14 +3149,15 @@
      "question": "Larger islands tend to hold more species chiefly because:",
      "options": [
       "Their climates are more tropical than mainlands",
-      "Populations and habitats are larger there",
+      "Populations and habitats are larger",
       "They sit closer to source mainlands",
       "Dispersal to them faces no filtering"
      ],
      "answerIndex": 1,
      "explanation": "Larger populations lower extinction; more habitats add niches.",
-     "claimRef": "The equilibrium model: area, isolation, turnover",
+     "claimRef": "island-biogeography-endemism:the-equilibrium-model-area-isolation-turnover",
      "sourceRefs": [
+      "kreft-jetz-2007",
       "macarthur-wilson"
      ]
     },
@@ -3110,7 +3171,7 @@
      ],
      "answerIndex": 0,
      "explanation": "Tens of millions of years of isolation generated unique lineages.",
-     "claimRef": "Endemism",
+     "claimRef": "island-biogeography-endemism:endemism-where-species-exist-nowhere-else",
      "sourceRefs": [
       "kier-2009"
      ]
@@ -3125,9 +3186,10 @@
      ],
      "answerIndex": 2,
      "explanation": "Deep straits persisted, filtering dispersal by taxon.",
-     "claimRef": "Wallacea and the geography of dispersal filters",
+     "claimRef": "island-biogeography-endemism:wallacea-and-the-geography-of-dispersal-filters",
      "sourceRefs": [
-      "macarthur-wilson"
+      "macdonald-2025",
+      "kreft-jetz-2007"
      ]
     },
     {
@@ -3135,14 +3197,15 @@
      "options": [
       "A universal island mutation in birds",
       "Human breeding for ground nesting",
-      "Persistent strong winds prevent colonists arriving by air",
+      "Strong winds preventing colonists arriving by air",
       "Predator-poor isolation making flight costly"
      ],
      "answerIndex": 3,
      "explanation": "Where predators are few, energy saved from flight is favoured.",
-     "claimRef": "Island syndromes: what isolation does to species",
+     "claimRef": "island-biogeography-endemism:island-syndromes-what-isolation-does-to-species",
      "sourceRefs": [
-      "macarthur-wilson"
+      "macdonald-2025",
+      "kier-2009"
      ]
     },
     {
@@ -3151,13 +3214,14 @@
       "Species never go extinct in fragments",
       "Fragments always gain species over time",
       "The surrounding matrix is partly permeable",
-      "Edges have no ecological effect there"
+      "Edges have no ecological effect"
      ],
      "answerIndex": 2,
      "explanation": "Matrix permeability and edge effects break the simple analogy.",
-     "claimRef": "The equilibrium model: area, isolation, turnover",
+     "claimRef": "island-biogeography-endemism:islands-as-models-for-fragmented-landscapes",
      "sourceRefs": [
-      "macarthur-wilson"
+      "macdonald-2025",
+      "kier-2009"
      ]
     },
     {
@@ -3165,12 +3229,12 @@
      "options": [
       "Occurs in one defined place only",
       "Arrived recently from a mainland",
-      "It is rare in every place where it occurs",
+      "Is rare wherever it occurs",
       "Cannot disperse across any water"
      ],
      "answerIndex": 0,
      "explanation": "Endemism is restriction of range, not scarcity.",
-     "claimRef": "Endemism",
+     "claimRef": "island-biogeography-endemism:endemism-where-species-exist-nowhere-else",
      "sourceRefs": [
       "kier-2009"
      ]
@@ -3185,8 +3249,9 @@
      ],
      "answerIndex": 2,
      "explanation": "Naive island faunas collapse when new predators arrive.",
-     "claimRef": "Island syndromes: what isolation does to species",
+     "claimRef": "island-biogeography-endemism:island-syndromes-what-isolation-does-to-species",
      "sourceRefs": [
+      "macdonald-2025",
       "kier-2009"
      ]
     }
@@ -3237,14 +3302,20 @@
     {
      "id": "macdonald-2025",
      "citation": "MacDonald, G.M. (2025) Biogeography: Introduction to Space, Time, and Life, 2nd ed. Wiley-Blackwell. ISBN 9781119904588.",
-     "locator": "biomes, island biogeography, range dynamics, disturbance chapters",
+     "locator": "Ch. 8 (Dispersal, Colonization, and Invasion), Ch. 9 (Evolution, Speciation, and Extinction) and Ch. 14 (Geography of Biological Diversity), Biogeography, 2nd edition",
      "vintage": "2025 edition"
     },
     {
      "id": "natural-earth",
-     "citation": "Natural Earth, 1:110m Cultural and Physical Vectors (countries, coastline), version 5.1.1, public domain.",
-     "locator": "Admin-0 country polygons and coastline for locator basemaps; United Nations cartographic presentation governs (boundary policy A) over the Natural Earth 1:110m de facto basemap; contested-status polygons in frame (including Western Sahara, Kosovo, Taiwan, Palestine, Cyprus and Somaliland where in frame) dashed and hatched, a dashed Kashmir Line of Control control line and dashed schematic claim lines for Crimea, Donetsk, Luhansk, Kherson and Zaporizhzhia where in frame; small states shown with labelled point markers",
-     "vintage": "Version 5.1.1"
+     "citation": "Natural Earth 110m Admin 0 Countries (public domain).",
+     "locator": "Admin 0 Countries basemap.",
+     "vintage": "Public domain terms; basemap edition not recorded in the source content, so no version number is cited."
+    },
+    {
+     "id": "synthesis",
+     "citation": "Original teaching material constructed for this unit.",
+     "locator": "Constructed material in this unit: chart/diagram values; figures are illustrative teaching data, not measured values.",
+     "vintage": "Constructed for this unit; no external dataset vintage"
     }
    ],
    "lecture": {
@@ -3365,15 +3436,16 @@
      "heading": "What sets a range edge",
      "body": "A range edge is where births and immigration stop outweighing deaths and emigration. Climate sets broad limits through frost, heat and water balance: mangroves stop where hard frost begins, as on the Gulf Coast and in southern Japan; many tropical insects stop at cool highlands. Biotic interactions sharpen edges: competitors, predators, parasites and missing mutualists can exclude a species from climatically suitable ground, as barnacle zonation on rocky shores shows in miniature. Dispersal limits lag behind suitability: a species may be absent from suitable habitat it has never reached, the reason oceanic islands lack whole groups. History overlays all three: refugia during glacial maxima in southern Europe, the Appalachians and East Asia shaped present ranges of trees whose seeds move slowly. Species distribution models fit occurrences to climate and project suitability, but they inherit every one of these caveats: presence data are biased toward roads and wealthy countries, absences are rarely recorded, and a fitted climate envelope is not a mechanism.",
      "sourceRefs": [
-      "chen-2011",
-      "macdonald-2025"
+      "macdonald-2025",
+      "kreft-jetz-2007"
      ]
     },
     {
      "heading": "Measured range shifts under warming",
      "body": "Parmesan and Yohe (2003) showed a globally coherent fingerprint: species shifting poleward and to higher elevations, and seasonal events advancing, in the direction warming predicts. Chen et al. (2011), meta-analysing terrestrial studies, estimated median shifts of 16.9 kilometres per decade toward higher latitudes and 11.0 metres per decade upward, faster where warming was fastest, and roughly sufficient on average to track temperature — with wide variation around the median. Marine species often shift faster, unconstrained by terrain. The geography of keeping up is uneven: flat lowlands such as the Amazon basin, Congo Basin and West Siberian plain require long horizontal moves per degree, while mountains offer short uphill escapes until summits run out, as for Andean and Ethiopian highland endemics. Fragmented landscapes in Europe, eastern North America and coastal China block movement that continuous habitat in Siberia or Canada permits. Trailing edges matter as much as leading edges: populations at the warm margin may persist in microrefugia or collapse, deciding whether a shift is a move or a contraction.",
      "sourceRefs": [
-      "chen-2011"
+      "chen-2011",
+      "parmesan-yohe-2003"
      ]
     },
     {
@@ -3392,10 +3464,10 @@
     },
     {
      "heading": "Corridors, refuges and assisted movement",
-     "body": "If ranges must move, landscape structure decides whether they can. Corridors and stepping stones — hedgerows in Europe, riparian strips in Australia, the Mesoamerican Biological Corridor — raise dispersal success for some taxa and also, critics note, can spread disease, fire and invaders. Climate refuges, places where local topography buffers regional warming, such as deep gorges in the Blue Mountains, cloud forests in the Andes and cold-air valleys in the Alps, may hold trailing-edge populations longest and deserve priority in reserve design. Assisted migration, deliberately moving species beyond their range, is practised for a few trees and debated widely: proponents cite dispersal lags, opponents cite invasion risk and the poor record of introductions. Geography contributes the spatial evidence — velocity of climate change across terrain, connectivity, refuge location — while the decision also weighs values and risk tolerance. State which part of a recommendation is evidence and which is judgement. Evidence standards differ by claim and should be stated with it. A range shift claim needs resurvey or repeated records at both edges, not a single vagrant individual, and must separate climate response from land-use change that opens or closes habitat. An invasion claim needs pathway and establishment evidence, not merely presence outside a mapped native range, since ranges are incompletely known for most invertebrates and fungi. Impact claims need comparison — invaded against uninvaded sites, before against after, or removal experiments such as island eradications — because correlation with native decline is not causation. IPBES grades such evidence explicitly, and its headline conclusions rest on the subset of studies meeting the stronger designs. Applying the same grading to a local claim, and saying which grade it meets, separates biogeographic argument from anecdote.",
+     "body": "If ranges must move, landscape structure decides whether they can. Corridors and stepping stones — hedgerows in Europe, riparian strips in Australia, the Mesoamerican Biological Corridor — raise dispersal success for some taxa and can also spread disease, fire and invaders, so corridor design has to weigh both effects. Climate refuges, places where local topography buffers regional warming, such as deep gorges in the Blue Mountains, cloud forests in the Andes and cold-air valleys in the Alps, may hold trailing-edge populations longest and deserve priority in reserve design. Assisted migration, deliberately moving species beyond their range, is practised for a few trees; the evidence questions are whether dispersal lags are large enough to justify it and whether invasion risk, given the poor record of introductions, can be contained.\n\nGeography contributes the spatial evidence — velocity of climate change across terrain, connectivity, refuge location — while the decision also weighs values and risk tolerance. State which part of a recommendation is evidence and which is judgement. Evidence standards differ by claim and should be stated with it. A range shift claim needs resurvey or repeated records at both edges, not a single vagrant individual, and must separate climate response from land-use change that opens or closes habitat.\n\nAn invasion claim needs pathway and establishment evidence, not merely presence outside a mapped native range, since ranges are incompletely known for most invertebrates and fungi. Impact claims need comparison — invaded against uninvaded sites, before against after, or removal experiments such as island eradications — because correlation with native decline is not causation. IPBES grades such evidence explicitly, and its headline conclusions rest on the subset of studies meeting the stronger designs. Applying the same grading to a local claim, and saying which grade it meets, separates biogeographic argument from anecdote.",
      "sourceRefs": [
-      "chen-2011",
-      "macdonald-2025"
+      "macdonald-2025",
+      "ipbes-ias-2023"
      ]
     },
     {
@@ -3470,14 +3542,14 @@
      "id": "range-shift-cases",
      "title": "Range shifts and invasion cases worldwide",
      "kind": "locator",
-     "claim": "Poleward and upslope shifts, and pathway-driven invasions, occur on every inhabited continent.",
-     "dataSource": "Natural Earth 1:110m basemap (version 5.1.1); cases from Chen et al. 2011 and IPBES 2023",
+     "claim": "Poleward and upslope shifts, and pathway-driven invasions, occur on every inhabited continent. Highlights are locators only; extents are not drawn.",
+     "dataSource": "Natural Earth 110m basemap; cases from Chen et al. 2011 and IPBES 2023",
      "license": "Public domain (Natural Earth); case selection and labels are original to this unit",
      "attribution": "Basemap: Natural Earth (public domain). Cases: synthesis from cited assessments.",
      "projection": "Natural Earth projection; categorical highlights only, no area comparison claimed",
      "normalization": "Locator only; shift rates quoted in text are meta-analytic medians, not per-country values encoded in colour. Country highlights are locators only; they do not encode the phenomenon's extent, rate or magnitude.",
-     "classBreaks": "No class breaks; case regions labelled.",
-     "boundaryPolicy": "Boundary policy A: United Nations cartographic presentation governs as the reference. The basemap geometry is Natural Earth 1:110m Admin-0 (a de facto depiction) presented following that presentation; where a contested-status polygon is in frame (including Western Sahara, Kosovo, Taiwan, Palestine, Cyprus and Somaliland where in frame) it carries a dashed outline and hatching, and a dashed control line for the Kashmir Line of Control and dashed schematic claim lines for Crimea, Donetsk, Luhansk, Kherson and Zaporizhzhia are drawn where in frame, not as surveyed boundaries. Antarctic territorial claim sectors are not drawn. Small states too small to read as polygons are shown by labelled point markers. Display names follow UN usage, with join keys kept separate. Competing positions are attributed in prose; boundaries and names shown imply no endorsement, acceptance, or opinion on legal status.",
+     "classBreaks": "No class breaks. Highlighted countries locate range-shift and invasion cases discussed in the text: United States of America, Canada, Brazil, Dem. Rep. Congo, Ethiopia, Australia, New Zealand, Japan, Spain, South Africa, Kenya, Russia. No range polygons are drawn.",
+     "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill does not extend across it) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea and the four claimed oblasts take Ukraine's fill and highlight, never Russia's. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
      "sourceRefs": [
       "natural-earth",
       "chen-2011",
@@ -3492,12 +3564,12 @@
       "Australia",
       "New Zealand",
       "Japan",
-      "Spain",
       "South Africa",
       "Kenya",
       "Russia"
      ],
-     "altText": "Range shifts and invasion cases worldwide. Poleward and upslope shifts, and pathway-driven invasions, occur on every inhabited continent. Highlighted: United States of America, Canada, Brazil, Dem. Rep. Congo, Ethiopia, Australia, New Zealand, Japan, Spain, South Africa, Kenya, Russia."
+     "altText": "Range shifts and invasion cases worldwide. Poleward and upslope shifts, and pathway-driven invasions, occur on every inhabited continent. Highlighted: United States of America, Canada, Brazil, Dem. Rep. Congo, Ethiopia, Australia, New Zealand, Japan, South Africa, Kenya, Russia.",
+     "accessibility": "Highlighted countries are named in the alt text and caption and must not be identified by colour alone; small states use a point marker or inset where stated."
     },
     {
      "id": "shift-rates-chart",
@@ -3510,7 +3582,7 @@
      "projection": "Not applicable (chart/diagram; no map projection)",
      "normalization": "Medians across studies; latitudinal and elevational rates have different units and are not directly comparable as bar lengths without the axis labels.",
      "classBreaks": "No class breaks; two labelled medians in different units, shown as separate panels — bar lengths are not comparable across the two units",
-     "boundaryPolicy": "Not applicable: this is a pure diagram or chart with no map panel, so no geographic boundaries are drawn and boundary policy A has no geometry to govern.",
+     "boundaryPolicy": "Not applicable: this is a diagram or chart with no map panel, so no geographic boundaries are drawn.",
      "sourceRefs": [
       "chen-2011"
      ],
@@ -3528,7 +3600,8 @@
        "sourceRef": "chen-2011"
       }
      ],
-     "altText": "Median range-shift rates (Chen et al. 2011). Species have shifted poleward and upslope at rates roughly tracking warming, with wide variation. Chart values: Poleward shift, median: 16.9 km per decade; Upslope shift, median: 11.0 m per decade."
+     "altText": "Median range-shift rates (Chen et al. 2011). Species have shifted poleward and upslope at rates roughly tracking warming, with wide variation. Chart values: Poleward shift, median: 16.9 km per decade; Upslope shift, median: 11.0 m per decade.",
+     "accessibility": "All chart values are labelled directly in the alt text; no information is carried by colour alone. Where units differ, values are shown in separate labelled panels and bar lengths are not comparable."
     }
    ],
    "cards": [
@@ -3607,29 +3680,30 @@
     {
      "question": "A species absent from climatically suitable habitat it never reached is limited by:",
      "options": [
-      "Soil texture",
       "Frost frequency at the range edge",
       "Competition from every resident species",
-      "Dispersal, not climate tolerance there"
+      "Dispersal, not climate tolerance",
+      "Soil texture at the site"
      ],
-     "answerIndex": 3,
+     "answerIndex": 2,
      "explanation": "Suitability without arrival is a dispersal limit, common on islands.",
-     "claimRef": "What sets a range edge",
+     "claimRef": "species-distributions-range-shifts-invasives:what-sets-a-range-edge",
      "sourceRefs": [
-      "chen-2011"
+      "macdonald-2025",
+      "kreft-jetz-2007"
      ]
     },
     {
      "question": "Chen et al. (2011) estimated median poleward shifts of about:",
      "options": [
-      "16.9 kilometres per decade",
       "1.7 kilometres per decade",
       "169 kilometres per decade",
-      "16.9 metres per decade"
+      "16.9 metres per decade",
+      "16.9 kilometres per decade"
      ],
-     "answerIndex": 0,
+     "answerIndex": 3,
      "explanation": "The meta-analytic median was 16.9 km per decade poleward.",
-     "claimRef": "Measured range shifts under warming",
+     "claimRef": "species-distributions-range-shifts-invasives:measured-range-shifts-under-warming",
      "sourceRefs": [
       "chen-2011"
      ]
@@ -3644,52 +3718,53 @@
      ],
      "answerIndex": 0,
      "explanation": "Flat terrain means isotherms move far horizontally per degree.",
-     "claimRef": "Measured range shifts under warming",
+     "claimRef": "species-distributions-range-shifts-invasives:measured-range-shifts-under-warming",
      "sourceRefs": [
-      "macdonald-2025"
+      "chen-2011",
+      "parmesan-yohe-2003"
      ]
     },
     {
      "question": "Zebra mussels reached the Great Lakes chiefly through:",
      "options": [
-      "Natural dispersal up the St Lawrence",
       "Horticultural plant shipments by air",
       "Ballast water discharged from ships",
-      "Deliberate release for fisheries there"
+      "Deliberate release for fisheries",
+      "Natural dispersal up the St Lawrence"
      ],
-     "answerIndex": 2,
+     "answerIndex": 1,
      "explanation": "Ballast water is the classic aquatic pathway in this case.",
-     "claimRef": "Invasive alien species",
+     "claimRef": "species-distributions-range-shifts-invasives:invasive-species-pathways-establishment-impact",
      "sourceRefs": [
-      "macdonald-2025"
+      "ipbes-ias-2023"
      ]
     },
     {
      "question": "Establishment chance rises with propagule pressure, meaning:",
      "options": [
+      "How large each arriving individual is",
       "How many arrive and how often they arrive",
       "How far the native range lies from the introduction site",
-      "How many predators wait at arrival",
-      "How large each arriving individual is"
+      "How many predators wait at arrival"
      ],
-     "answerIndex": 0,
+     "answerIndex": 1,
      "explanation": "Repeated, numerous arrivals overcome early losses.",
-     "claimRef": "Invasive alien species",
+     "claimRef": "species-distributions-range-shifts-invasives:invasive-species-pathways-establishment-impact",
      "sourceRefs": [
-      "macdonald-2025"
+      "ipbes-ias-2023"
      ]
     },
     {
      "question": "A butterfly expanding poleward by its own dispersal under warming is:",
      "options": [
-      "An assisted migration programme result",
       "Proof that climate is not changing",
       "An invasive alien species by definition",
-      "A native range shift, managed differently"
+      "A native species shifting its range, managed differently",
+      "An assisted migration programme result"
      ],
-     "answerIndex": 3,
+     "answerIndex": 2,
      "explanation": "Origin and transport separate native shifts from invasions.",
-     "claimRef": "Native, alien, invasive: categories with evidence attached",
+     "claimRef": "species-distributions-range-shifts-invasives:native-alien-invasive-categories-with-evidence-attached",
      "sourceRefs": [
       "ipbes-ias-2023"
      ]
@@ -3697,31 +3772,32 @@
     {
      "question": "Eradication is most feasible where an invader is:",
      "options": [
+      "Confined to an island or early focus",
       "Spread through ballast water yearly",
       "Widespread across a whole continent",
-      "Established in many countries already",
-      "Confined to an island or early focus"
+      "Established in many countries already"
      ],
-     "answerIndex": 3,
+     "answerIndex": 0,
      "explanation": "Islands and early foci are where eradication has repeatedly worked.",
-     "claimRef": "Native, alien, invasive: categories with evidence attached",
+     "claimRef": "species-distributions-range-shifts-invasives:native-alien-invasive-categories-with-evidence-attached",
      "sourceRefs": [
-      "macdonald-2025"
+      "ipbes-ias-2023"
      ]
     },
     {
      "question": "A species distribution model map shows:",
      "options": [
+      "Observed individuals at every pixel under present conditions",
       "Future range guaranteed under warming",
       "Absences surveyed across the region",
-      "Projected suitability from occurrence data",
-      "Observed individuals at every pixel under present conditions"
+      "Projected suitability from occurrence data"
      ],
-     "answerIndex": 2,
+     "answerIndex": 3,
      "explanation": "Models project suitability from biased presence records.",
-     "claimRef": "What sets a range edge",
+     "claimRef": "species-distributions-range-shifts-invasives:what-sets-a-range-edge",
      "sourceRefs": [
-      "chen-2011"
+      "macdonald-2025",
+      "kreft-jetz-2007"
      ]
     }
    ],
@@ -3770,7 +3846,7 @@
     {
      "id": "macdonald-2025",
      "citation": "MacDonald, G.M. (2025) Biogeography: Introduction to Space, Time, and Life, 2nd ed. Wiley-Blackwell. ISBN 9781119904588.",
-     "locator": "biomes, island biogeography, range dynamics, disturbance chapters",
+     "locator": "Ch. 8 (Dispersal, Colonization, and Invasion) and Ch. 13 (Description and Interpretation of Distributions), Biogeography, 2nd edition",
      "vintage": "2025 edition"
     },
     {
@@ -3781,9 +3857,9 @@
     },
     {
      "id": "natural-earth",
-     "citation": "Natural Earth, 1:110m Cultural and Physical Vectors (countries, coastline), version 5.1.1, public domain.",
-     "locator": "Admin-0 country polygons and coastline for locator basemaps; United Nations cartographic presentation governs (boundary policy A) over the Natural Earth 1:110m de facto basemap; contested-status polygons in frame (including Western Sahara, Kosovo, Taiwan, Palestine, Cyprus and Somaliland where in frame) dashed and hatched, a dashed Kashmir Line of Control control line and dashed schematic claim lines for Crimea, Donetsk, Luhansk, Kherson and Zaporizhzhia where in frame; small states shown with labelled point markers",
-     "vintage": "Version 5.1.1"
+     "citation": "Natural Earth 110m Admin 0 Countries (public domain).",
+     "locator": "Admin 0 Countries basemap.",
+     "vintage": "Public domain terms; basemap edition not recorded in the source content, so no version number is cited."
     }
    ],
    "lecture": {
@@ -3926,13 +4002,14 @@
      "heading": "People: suppression, prescribed fire and Indigenous burning",
      "body": "People have managed fire for millennia and mismanaged it for a century. Aboriginal burning in northern Australia, Indigenous burning in North American prairies and pine forests, and pastoral burning across Africa created fine-grained mosaics that limited large fires and maintained habitat variety. Twentieth-century suppression in the United States, Mediterranean Europe and Australia excluded fire from fire-adapted forests, letting fuels accumulate until fires escaped under extreme weather at higher intensity — the suppression paradox. Policy has partly reversed: prescribed burning, cultural burning partnerships in Australia and North America, and managed wildfire now aim to restore regime rather than exclude fire, within tight weather and liability constraints. Meanwhile agricultural expansion removes fire: Andela et al. (2017) found global burned area fell 24.3 percent over 18 years to 2015, largest in savannas, because farming and fragmentation broke fuel continuity — even as fire risk rose in some forests. Both trends are real; they operate in different regimes.",
      "sourceRefs": [
-      "andela-2017",
-      "nasa-modis"
+      "bowman-2009",
+      "macdonald-2025",
+      "andela-2017"
      ]
     },
     {
      "heading": "Reading the satellite fire record",
-     "body": "MODIS and VIIRS active-fire and burned-area products give a global, dated record since 2000 at 500 m, extended by Landsat and Sentinel for detail. The record's geography is stark: most burned area is in African savannas, then Australian and Eurasian grasslands and boreal forests, with a long tail elsewhere. Its limits are equally important. Small, cool or short-lived fires under canopy are missed; burned-area algorithms confuse harvest, flooding and shadow in places; and eighteen years is short against boreal return intervals of a century, so trends need climate adjustment, as Andela et al. performed. Fire radiative power measures intensity at overpass time, not total energy. State product, period, and whether the figure is burned area, fire counts or emissions — Global Fire Emissions Database estimates combine burned area with fuel models, adding another uncertainty layer. As with soil and vegetation maps, the metadata are part of the result. Disturbance geography extends beyond fire, and the regime concept transfers. Windthrow in boreal and temperate forests, landslides in steep wet mountains such as the Himalaya, Andes and New Guinea highlands, flooding on the Mekong and Amazon floodplains, and insect outbreaks in Canadian and Siberian boreal forest each have frequency, intensity, season and patch size, and each selects for traits and resets succession. Interactions matter most: drought plus bark beetles plus fire in western North America, or cyclone damage plus invasive grasses plus fire in Pacific islands, produce compound disturbances outside any single regime's history. Mapping disturbance therefore means mapping combinations and their changing overlap under climate and land-use change, not only the historical pattern of each agent alone. Fire is the worked example because its record is longest and most global; the reasoning is general.",
+     "body": "Satellite fire products are not one record: MODIS active-fire detections run from 2000 and VIIRS active-fire detections from 2012, both at coarser-than-500 m detection footprints, while the MODIS burned-area product MCD64A1 maps burned area at 500 m from 2000; Landsat and Sentinel add detail for shorter periods. Active-fire counts, burned area and fire radiative power are different measurements and must not be interchanged. The record's geography is stark: most burned area is in African savannas, then Australian and Eurasian grasslands and boreal forests, with a long tail elsewhere. Its limits are equally important. Small, cool or short-lived fires under canopy are missed; burned-area algorithms confuse harvest, flooding and shadow in places; and eighteen years is short against boreal return intervals of a century, so trends need climate adjustment, as Andela et al. performed. Fire radiative power measures intensity at overpass time, not total energy. State product, period, and whether the figure is burned area, fire counts or emissions — Global Fire Emissions Database estimates combine burned area with fuel models, adding another uncertainty layer. As with soil and vegetation maps, the metadata are part of the result.\n\nDisturbance geography extends beyond fire, and the regime concept transfers. Windthrow in boreal and temperate forests, landslides in steep wet mountains such as the Himalaya, Andes and New Guinea highlands, flooding on the Mekong and Amazon floodplains, and insect outbreaks in Canadian and Siberian boreal forest each have frequency, intensity, season and patch size, and each selects for traits and resets succession. Interactions matter most: drought plus bark beetles plus fire in western North America, or cyclone damage plus invasive grasses plus fire in Pacific islands, produce compound disturbances outside any single regime's history. Mapping disturbance therefore means mapping combinations and their changing overlap under climate and land-use change, not only the historical pattern of each agent alone. Fire is the worked example because its record is longest and most global; the reasoning is general.",
      "sourceRefs": [
       "andela-2017",
       "nasa-modis"
@@ -3942,8 +4019,8 @@
      "heading": "Common errors",
      "body": "First, treating all fire as degradation: in savanna, boreal and Mediterranean systems, excluding fire degrades the regime. Second, quoting burned area without product, period or climate adjustment. Third, assuming warming raises burned area everywhere, when fuel and land-use change can dominate, as the global decline shows. Fourth, confusing fire counts with area or intensity. Fifth, reading a single extreme season — Australia 2019-20, Canada 2023, Mediterranean summers — as the regime rather than an event within it, while still asking whether such events are becoming the regime. Sixth, ignoring ignition source: lightning and human calendars produce different seasonality and policy levers. The discipline is regime thinking: frequency, intensity, season, patchiness, and who or what sets the fires.",
      "sourceRefs": [
-      "andela-2017",
-      "nasa-modis"
+      "bowman-2009",
+      "andela-2017"
      ]
     }
    ],
@@ -4001,7 +4078,7 @@
      "term": "Burned area",
      "definition": "Area actually burned in a period, as mapped by satellite products with stated limits.",
      "sourceRefs": [
-      "nasa-modis"
+      "macdonald-2025"
      ]
     }
    ],
@@ -4011,13 +4088,13 @@
      "title": "World fire regimes by dominant pattern: locator examples",
      "kind": "locator",
      "claim": "Highlighted countries locate frequent savanna fire, infrequent boreal crown fire and rare rainforest fire regimes, which are different regimes, not one hazard; no regime polygons or country shading are drawn.",
-     "dataSource": "NASA MODIS MCD64A1 Collection 6.1 monthly burned area (500 m) summarised qualitatively by fire regime, with regime synthesis from Bowman et al. (2009); joined by location to the Natural Earth basemap. Country highlights are locators; no burned-area totals are encoded",
+     "dataSource": "NASA MODIS MCD64A1 Collection 6.1 monthly burned area (500 m) used qualitatively by fire regime, with no burned-area period charted, with regime synthesis from Bowman et al. (2009); shown on the Natural Earth 110m Admin 0 basemap. Country highlights are locators; no burned-area totals are encoded",
      "license": "NASA Earth science data (MCD64A1) with product citation, no restrictions on use; regime synthesis original. Natural Earth basemap public domain",
      "attribution": "Basemap: Natural Earth (public domain). Fire data: NASA MODIS MCD64A1 via LP DAAC, cited by product. Regime synthesis from Bowman et al. (2009).",
      "projection": "Equal Earth (EPSG:8857), an equal-area projection; area comparisons are valid, shapes are compromise",
      "normalization": "Categorical regime map; burned-area totals are not encoded.",
-     "classBreaks": "Categorical legend by regime type; no numeric class breaks in the regime layer and no numeric endpoints, so inclusivity does not apply.",
-     "boundaryPolicy": "Boundary policy A: United Nations cartographic presentation governs as the reference. The basemap geometry is Natural Earth 1:110m Admin-0 (a de facto depiction) presented following that presentation; where a contested-status polygon is in frame (including Western Sahara, Kosovo, Taiwan, Palestine, Cyprus and Somaliland where in frame) it carries a dashed outline and hatching, and a dashed control line for the Kashmir Line of Control and dashed schematic claim lines for Crimea, Donetsk, Luhansk, Kherson and Zaporizhzhia are drawn where in frame, not as surveyed boundaries. Antarctic territorial claim sectors are not drawn. Small states too small to read as polygons are shown by labelled point markers. Display names follow UN usage, with join keys kept separate. Competing positions are attributed in prose; boundaries and names shown imply no endorsement, acceptance, or opinion on legal status.",
+     "classBreaks": "No numeric class breaks and no regime shading. Regime by highlighted country or region: frequent savanna fire in Mali and Niger and in northern Australia; boreal crown fire in Russia and Canada; Mediterranean shrubland fire in Spain, Greece, Chile, the South African Cape, southwestern Australia and California in the United States; rare rainforest fire in the Brazilian Amazon, the Democratic Republic of the Congo and Indonesia. Australia, South Africa and the United States each contain several regimes; their whole-country highlights locate the named regime regions only, and no regime polygons or country shading are drawn.",
+     "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill does not extend across it) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea and the four claimed oblasts take Ukraine's fill and highlight, never Russia's. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
      "sourceRefs": [
       "nasa-modis",
       "bowman-2009",
@@ -4038,8 +4115,9 @@
       "Indonesia",
       "United States of America"
      ],
-     "chartNote": "No country shading is drawn in this locator. The named source (NASA MODIS MCD64A1 Collection 6.1 monthly burned area, 500 m, summarised qualitatively by fire regime with synthesis from Bowman et al. 2009) is a gridded burned-area product reduced to a qualitative regime synthesis; the unit states no burned-area totals are encoded and country highlights are locators. Inventing a dominant-regime code per country would shade by an arbitrary number.",
-     "altText": "World fire regimes by dominant pattern: locator examples. Highlighted countries locate frequent savanna fire, infrequent boreal crown fire and rare rainforest fire regimes, which are different regimes, not one hazard; no regime polygons or country shading are drawn."
+     "chartNote": "No country shading is drawn in this locator; highlighted countries locate the regime regions named in the text. Regime by highlighted country or region: frequent savanna fire in Mali and Niger and in northern Australia; boreal crown fire in Russia and Canada; Mediterranean shrubland fire in Spain, Greece, Chile, the South African Cape, southwestern Australia and California in the United States; rare rainforest fire in the Brazilian Amazon, the Democratic Republic of the Congo and Indonesia. Australia, South Africa and the United States each contain several regimes; their whole-country highlights locate the named regime regions only, and no regime polygons or country shading are drawn.",
+     "altText": "World fire regimes by dominant pattern: locator examples. Highlighted countries locate frequent savanna fire, infrequent boreal crown fire and rare rainforest fire regimes, which are different regimes, not one hazard; no regime polygons or country shading are drawn. Regime by highlighted country or region: frequent savanna fire in Mali and Niger and in northern Australia; boreal crown fire in Russia and Canada; Mediterranean shrubland fire in Spain, Greece, Chile, the South African Cape, southwestern Australia and California in the United States; rare rainforest fire in the Brazilian Amazon, the Democratic Republic of the Congo and Indonesia. Australia, South Africa and the United States each contain several regimes; their whole-country highlights locate the named regime regions only, and no regime polygons or country shading are drawn. Highlighted: Australia, Russia, Canada, Spain, Greece, Chile, South Africa, Brazil, Dem. Rep. Congo, Mali, Niger, Indonesia, United States of America.",
+     "accessibility": "Highlighted countries are named in the alt text and caption and must not be identified by colour alone; small states use a point marker or inset where stated."
     },
     {
      "id": "burned-area-decline",
@@ -4052,7 +4130,7 @@
      "projection": "Not applicable (chart/diagram; no map projection)",
      "normalization": "Percent change over the stated period with uncertainty; not an annual rate and not normalized by land area.",
      "classBreaks": "No class breaks; single change bar with uncertainty stated in caption.",
-     "boundaryPolicy": "Not applicable: this is a pure diagram or chart with no map panel, so no geographic boundaries are drawn and boundary policy A has no geometry to govern.",
+     "boundaryPolicy": "Not applicable: this is a diagram or chart with no map panel, so no geographic boundaries are drawn.",
      "sourceRefs": [
       "andela-2017"
      ],
@@ -4064,7 +4142,8 @@
        "sourceRef": "andela-2017"
       }
      ],
-     "altText": "Global burned area change, 1998-2015. Burned area declined about a quarter in 18 years, driven mainly by agricultural expansion in savannas. Chart values: Global burned area change 1998-2015: -24.3 percent over 18 years (+/- 8.8)."
+     "altText": "Global burned area change, 1998-2015. Burned area declined about a quarter in 18 years, driven mainly by agricultural expansion in savannas. Chart values: Global burned area change 1998-2015: -24.3 percent over 18 years (+/- 8.8).",
+     "accessibility": "All chart values are labelled directly in the alt text; no information is carried by colour alone. Where units differ, values are shown in separate labelled panels and bar lengths are not comparable."
     }
    ],
    "cards": [
@@ -4151,7 +4230,7 @@
      ],
      "answerIndex": 1,
      "explanation": "Regime is the characteristic pattern, not a single event.",
-     "claimRef": "Fire regimes: frequency, intensity, season, patchiness",
+     "claimRef": "fire-disturbance-ecosystem-geography:fire-regimes-frequency-intensity-season-patchiness",
      "sourceRefs": [
       "bowman-2009"
      ]
@@ -4162,26 +4241,26 @@
       "Every century as crown fires",
       "Never, because grass cannot carry fire",
       "Every one to three years, patchily",
-      "Only after volcanic eruptions there"
+      "Every fifteen to thirty years, patchily"
      ],
      "answerIndex": 2,
      "explanation": "Frequent, low-to-moderate dry-season fire maintains savanna.",
-     "claimRef": "Fire regimes: frequency, intensity, season, patchiness",
+     "claimRef": "fire-disturbance-ecosystem-geography:fire-regimes-frequency-intensity-season-patchiness",
      "sourceRefs": [
-      "macdonald-2025"
+      "bowman-2009"
      ]
     },
     {
      "question": "In arid Australia, fire is most often limited by:",
      "options": [
       "Ignition, since lightning is absent",
-      "Lack of any flammable species there",
+      "Lack of any flammable species",
       "Fuel amount and continuity after rain",
       "Excess humidity in every season"
      ],
      "answerIndex": 2,
      "explanation": "Wet years grow the grass that later carries fire.",
-     "claimRef": "Fire regimes: frequency, intensity, season, patchiness",
+     "claimRef": "fire-disturbance-ecosystem-geography:controls-fuel-weather-ignition-and-their-geography",
      "sourceRefs": [
       "macdonald-2025"
      ]
@@ -4196,9 +4275,9 @@
      ],
      "answerIndex": 0,
      "explanation": "Heat-cued seed release times regeneration to post-fire conditions.",
-     "claimRef": "Fire regimes: frequency, intensity, season, patchiness",
+     "claimRef": "fire-disturbance-ecosystem-geography:traits-how-species-live-with-fire",
      "sourceRefs": [
-      "macdonald-2025"
+      "bowman-2009"
      ]
     },
     {
@@ -4211,9 +4290,11 @@
      ],
      "answerIndex": 3,
      "explanation": "Accumulated fuel raises intensity when fire returns.",
-     "claimRef": "People: suppression, prescribed fire and Indigenous burning",
+     "claimRef": "fire-disturbance-ecosystem-geography:people-suppression-prescribed-fire-and-indigenous-burning",
      "sourceRefs": [
-      "macdonald-2025"
+      "bowman-2009",
+      "macdonald-2025",
+      "andela-2017"
      ]
     },
     {
@@ -4226,10 +4307,9 @@
      ],
      "answerIndex": 0,
      "explanation": "The decline was 24.3 percent, largest in savannas.",
-     "claimRef": "People: suppression, prescribed fire and Indigenous burning",
+     "claimRef": "fire-disturbance-ecosystem-geography:people-suppression-prescribed-fire-and-indigenous-burning",
      "sourceRefs": [
-      "andela-2017",
-      "nasa-modis"
+      "andela-2017"
      ]
     },
     {
@@ -4242,7 +4322,7 @@
      ],
      "answerIndex": 1,
      "explanation": "Savanna fire dominates area; boreal fire dominates some emissions years.",
-     "claimRef": "Reading the satellite fire record",
+     "claimRef": "fire-disturbance-ecosystem-geography:reading-the-satellite-fire-record",
      "sourceRefs": [
       "andela-2017",
       "nasa-modis"
@@ -4258,8 +4338,9 @@
      ],
      "answerIndex": 2,
      "explanation": "Area, counts and emissions are different measures with different limits.",
-     "claimRef": "Reading the satellite fire record",
+     "claimRef": "fire-disturbance-ecosystem-geography:reading-the-satellite-fire-record",
      "sourceRefs": [
+      "andela-2017",
       "nasa-modis"
      ]
     }
@@ -4304,14 +4385,14 @@
     {
      "id": "macdonald-2025",
      "citation": "MacDonald, G.M. (2025) Biogeography: Introduction to Space, Time, and Life, 2nd ed. Wiley-Blackwell. ISBN 9781119904588.",
-     "locator": "biomes, island biogeography, range dynamics, disturbance chapters",
+     "locator": "Ch. 5 (Disturbance), Biogeography, 2nd edition",
      "vintage": "2025 edition"
     },
     {
      "id": "nasa-modis",
      "citation": "NASA Earth Science Division, MODIS/VIIRS land-cover and burned-area products (MCD12Q1, MCD64A1), distributed by LP DAAC.",
-     "locator": "land cover and burned area at 500 m; product vintage stated per map",
-     "vintage": "MCD64A1 Collection 6.1 burned-area product; period stated on each map"
+     "locator": "land cover and burned area at 500 m; MCD64A1 Collection 6.1 burned-area product",
+     "vintage": "MCD64A1 Collection 6.1 burned-area product"
     },
     {
      "id": "ipbes-land-2018",
@@ -4321,9 +4402,9 @@
     },
     {
      "id": "natural-earth",
-     "citation": "Natural Earth, 1:110m Cultural and Physical Vectors (countries, coastline), version 5.1.1, public domain.",
-     "locator": "Admin-0 country polygons and coastline for locator basemaps; United Nations cartographic presentation governs (boundary policy A) over the Natural Earth 1:110m de facto basemap; contested-status polygons in frame (including Western Sahara, Kosovo, Taiwan, Palestine, Cyprus and Somaliland where in frame) dashed and hatched, a dashed Kashmir Line of Control control line and dashed schematic claim lines for Crimea, Donetsk, Luhansk, Kherson and Zaporizhzhia where in frame; small states shown with labelled point markers",
-     "vintage": "Version 5.1.1"
+     "citation": "Natural Earth 110m Admin 0 Countries (public domain).",
+     "locator": "Admin 0 Countries basemap.",
+     "vintage": "Public domain terms; basemap edition not recorded in the source content, so no version number is cited."
     }
    ],
    "lecture": {
