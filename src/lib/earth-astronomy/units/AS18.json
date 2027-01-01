@@ -297,14 +297,16 @@
    "title": "Earth-Moon angular momentum exchange",
    "kind": "budget",
    "spec": "Two-panel budget: left, spin angular momentum of Earth and orbital angular momentum of Moon in units of 10^34 kg m^2/s, computed with Earth's present moment of inertia and neglecting solar tides and lunar spin: early (Moon at 5 Earth radii, orbital 0.83, spin 2.64, day about 5.3 hours, total 3.47) and present (60 Earth radii, orbital 2.89, spin 0.59, 24-hour day, total 3.48), with total conserved line; right, schematic recession rate in cm/yr versus lunar distance in Earth radii (log-log) for constant dissipation parameters, marking present 3.8 cm/yr at 60 Earth radii and annotating that lower past ocean dissipation kept the real rate below this curve.",
-   "alt": "Tides move angular momentum from Earth's spin to the Moon's orbit; early evolution was far faster."
+   "caption": "Tides move angular momentum from Earth's spin to the Moon's orbit; early evolution was far faster. Schematic figure with illustrative values, not a measured dataset.",
+   "alt": "Schematic budget figure \u2014 Earth-Moon angular momentum exchange: Tides move angular momentum from Earth's spin to the Moon's orbit; early evolution was far faster."
   },
   {
    "id": "d2",
    "title": "Lunar surface ages: highlands versus maria",
    "kind": "map",
    "spec": "Schematic near-side map with crater density shading: highlands labelled about 4.4 Gyr anorthosite, maria 3.9-3.1 Gyr basalt, major basins outlined; side bar of crater density versus age calibration points from Apollo sample sites with error bars.",
-   "alt": "Crater density calibrated by samples dates lunar terrains and anchors inner Solar System chronology."
+   "caption": "Crater density calibrated by samples dates lunar terrains and anchors inner Solar System chronology. Schematic figure with illustrative values, not a measured dataset.",
+   "alt": "Schematic map figure \u2014 Lunar surface ages: highlands versus maria: Crater density calibrated by samples dates lunar terrains and anchors inner Solar System chronology."
   }
  ],
  "practice": {
@@ -754,5 +756,5 @@
   }
  ],
  "code": null,
- "codeNaReason": "Registry marks AS18 diagram-only (D); the practice is a hand angular-momentum and recession calculation with worked-calculation layout in place of runnable code."
+ "codeNaReason": "The quantitative work here is a hand hand angular-momentum and recession calculation in the practice problem; the diagrams carry the geometry and scaling."
 }

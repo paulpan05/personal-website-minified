@@ -296,14 +296,16 @@
    "title": "Disk temperature and condensation fronts",
    "kind": "profile",
    "spec": "Log-log plot: x radius 0.03-200 au (log), y midplane temperature 10-2000 K (log). Series T=280*(r/1au)^-0.5 K with shaded band for exponent -0.75 to -0.5. Horizontal markers at 1400 K (refractory), 170 K (water), 80 K (CO2), 25 K (CO); vertical dashed lines where each crosses the central curve, labelled with radius in au.",
-   "alt": "Temperature falls outward, so each compound freezes at its own radius; water ice appears only beyond a few au."
+   "caption": "Temperature falls outward, so each compound freezes at its own radius; water ice appears only beyond a few au.",
+   "alt": "Schematic profile figure — Disk temperature and condensation fronts: Temperature falls outward, so each compound freezes at its own radius; water ice appears only beyond a few au."
   },
   {
    "id": "d2",
    "title": "Solid surface density jump at the snow line",
    "kind": "budget",
    "spec": "Log-log plot: x radius 0.3-50 au, y solid surface density in g/cm^2. Series Sigma_solid=7*(r/1au)^-1.5 inside 2.7 au, multiplied by 3.5 beyond 2.7 au (water snow line, vertical dashed). Annotate rocky-only vs rocky+ice regimes and integrated solid mass from 0.3 to 30 au, about 48 Earth masses by the stated integral.",
-   "alt": "Freezing water multiplies solid feedstock several-fold beyond the snow line, favouring core growth there."
+   "caption": "Freezing water multiplies solid feedstock several-fold beyond the snow line, favouring core growth there.",
+   "alt": "Schematic budget figure — Solid surface density jump at the snow line: Freezing water multiplies solid feedstock several-fold beyond the snow line, favouring core growth there."
   }
  ],
  "practice": {
@@ -748,5 +750,5 @@
   }
  ],
  "code": null,
- "codeNaReason": "Registry marks AS13 diagram-only (D); the practice is a hand calculation of condensation ordering and disk solid mass, with worked-calculation layout in place of runnable code."
+ "codeNaReason": "The quantitative work here is a hand hand calculation of condensation ordering and disk solid mass, in the practice problem; the diagrams carry the geometry and scaling."
 }

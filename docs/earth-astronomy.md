@@ -32,14 +32,22 @@ Study-form surface (not a Study section, not a Sciences conglomerate).
   `node scripts/gen-earth-astronomy-index.mjs`.
 - Sections, Normal/Accelerated plans, counts, and hours are derived
   from the data in `src/lib/earth-astronomy/content.ts`, never
-  hardcoded. A few astronomy units were authored with `astro-*`
-  section ids; `normalizeSectionId` maps them to `astronomy-*`.
+  hardcoded. Source `sectionId`/`sectionTitle` are canonical
+  (`earth-*`/`astronomy-*`, no letter prefix) and the accelerated
+  plan is prerequisite-closed; `normalizeSectionId` only maps legacy
+  `astro-*` route segments. Gate: `npm run earth-astronomy:gates`
+  (label/body coherence, residue absence, caption/alt presence,
+  citation registry, lecture-metadata shape; `--self-test` mutations).
 - Server-rendered reading layer (plain entry, cited study sections,
-  generated schematic diagrams from kind+spec, code, sources);
+  generated schematic diagrams from kind+spec — spec is internal
+  compose data, never rendered; the finished `caption` field renders
+  and `alt` is the accessible description — code, sources);
   `$...$` math spans render server-side via KaTeX
   (`htmlAndMathml`, strict). Client islands handle search, progress,
-  lecture, practice (numeric checker + rubric self-check), flashcards,
-  and quiz. Only slim summaries / one unit cross to the client.
+  lecture, practice (numeric checker; rubric with expected values
+  hidden behind a staged reveal, worked solution separately revealed,
+  matching Study), flashcards, and quiz. Only slim summaries and the
+  interactive slice (practice/cards/quiz) cross to the client.
 
 ## Progress and auth
 

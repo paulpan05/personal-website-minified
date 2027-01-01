@@ -319,14 +319,16 @@
    "title": "Distance ladder rungs and reach",
    "kind": "timeline",
    "spec": "Horizontal log distance axis pc 1 to 1e9; bars parallax to 10 kpc, Cepheid/TRGB to 30 Mpc, SNe Ia to 1 Gpc, Hubble flow beyond; overlap calibration zones marked.",
-   "alt": "Each rung overlaps the next so calibration can transfer upward."
+   "caption": "Each rung overlaps the next so calibration can transfer upward.",
+   "alt": "Schematic timeline figure — Distance ladder rungs and reach: Each rung overlaps the next so calibration can transfer upward."
   },
   {
    "id": "d2",
    "title": "Malmquist bias in flux-limited sample",
    "kind": "plot",
    "spec": "x distance, y absolute magnitude; detection limit diagonal m_lim; population scatter band; detected points skewed bright at large distance; mean detected vs population lines.",
-   "alt": "Flux limits select brighter objects at larger distances, biasing means."
+   "caption": "Flux limits select brighter objects at larger distances, biasing means.",
+   "alt": "Schematic plot figure — Malmquist bias in flux-limited sample: Flux limits select brighter objects at larger distances, biasing means."
   }
  ],
  "practice": {

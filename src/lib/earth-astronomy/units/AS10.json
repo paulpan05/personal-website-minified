@@ -331,14 +331,16 @@
    "title": "Spectral sequence schematics",
    "kind": "spectrum",
    "spec": "Stacked normalized spectra 380-700 nm for O,B,A,F,G,K,M templates: He lines O, Balmer peak A, metal lines G, TiO bands M; annotate Teff each.",
-   "alt": "Line patterns march with temperature along O to M sequence."
+   "caption": "Line patterns march with temperature along O to M sequence.",
+   "alt": "Schematic spectrum figure \u2014 Spectral sequence schematics: Line patterns march with temperature along O to M sequence."
   },
   {
    "id": "d2",
    "title": "Resolving power and line profile",
    "kind": "spectrum",
    "spec": "One absorption line at R=1000, 10000, 50000 profiles normalized; x velocity km/s -300 to 300; mark FWHM c/R values.",
-   "alt": "Higher resolution resolves profile shape at cost of photons per element."
+   "caption": "Higher resolution resolves profile shape at cost of photons per element.",
+   "alt": "Schematic spectrum figure \u2014 Resolving power and line profile: Higher resolution resolves profile shape at cost of photons per element."
   }
  ],
  "practice": {

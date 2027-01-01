@@ -298,14 +298,16 @@
    "title": "Small-body reservoirs by semimajor axis and eccentricity",
    "kind": "plot",
    "spec": "Scatter spec: x semimajor axis 0.5-100 au (log), y eccentricity 0-1. Populations: main belt cluster 2.1-3.3 au low e, near-Earth high e low a, Trojans at 5.2 au, Plutinos at 39.4 au, cold classicals 42-47 au low e, scattered disk high e beyond 30 au; annotate Kirkwood gap locations.",
-   "alt": "Orbital-element space separates reservoirs sculpted by different planets and histories."
+   "caption": "Orbital-element space separates reservoirs sculpted by different planets and histories.",
+   "alt": "Schematic plot figure \u2014 Small-body reservoirs by semimajor axis and eccentricity: Orbital-element space separates reservoirs sculpted by different planets and histories."
   },
   {
    "id": "d2",
    "title": "Kuiper belt inclination distributions: cold versus hot",
    "kind": "plot",
    "spec": "Histogram spec: x inclination 0-40 degrees, y debiased population density. Cold classical narrow peak under 5 degrees, hot classical broad distribution to 30 degrees; annotate detection-bias correction and note raw counts overrepresent low inclinations.",
-   "alt": "Cold classicals formed quietly; hot populations were excited during instability."
+   "caption": "Cold classicals formed quietly; hot populations were excited during instability.",
+   "alt": "Schematic plot figure \u2014 Kuiper belt inclination distributions: cold versus hot: Cold classicals formed quietly; hot populations were excited during instability."
   }
  ],
  "practice": {

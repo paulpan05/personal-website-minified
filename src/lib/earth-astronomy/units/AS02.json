@@ -314,14 +314,16 @@
    "title": "Ellipse geometry and elements",
    "kind": "orbit",
    "spec": "Ellipse a=2 units, e=0.5, focus marked, periapsis a(1-e), apoapsis a(1+e), true anomaly arc, equal-area sectors for equal times near periapsis and apoapsis.",
-   "alt": "The primary sits at a focus; equal areas mean faster motion near periapsis."
+   "caption": "The primary sits at a focus; equal areas mean faster motion near periapsis.",
+   "alt": "Schematic orbit figure — Ellipse geometry and elements: The primary sits at a focus; equal areas mean faster motion near periapsis."
   },
   {
    "id": "d2",
    "title": "Period versus semi-major axis",
    "kind": "plot",
    "spec": "Log-log plot x a in AU 0.3-40, y period years from P=sqrt(a^3); mark Mercury, Earth, Jupiter, Saturn with values; slope 3/2 annotated.",
-   "alt": "Kepler's third law is a straight line of slope three-halves on log-log axes."
+   "caption": "Kepler's third law is a straight line of slope three-halves on log-log axes.",
+   "alt": "Schematic plot figure — Period versus semi-major axis: Kepler's third law is a straight line of slope three-halves on log-log axes."
   }
  ],
  "practice": {

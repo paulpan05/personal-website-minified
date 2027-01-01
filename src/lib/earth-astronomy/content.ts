@@ -29,8 +29,8 @@ export function hasSource(sourceId: string): boolean {
   return SOURCE_BY_ID.has(sourceId)
 }
 
-/** A few astronomy units were authored with `astro-*` section ids;
- * the canonical route/grouping form is `astronomy-*`. */
+/** Source data uses canonical `astronomy-*` section ids (gate-enforced);
+ * this maps legacy `astro-*` route segments to the canonical form. */
 export function normalizeSectionId(sectionId: string): string {
   return sectionId.replace(/^astro-/, 'astronomy-')
 }

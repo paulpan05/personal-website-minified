@@ -296,14 +296,16 @@
    "title": "Volatile cycles compared: Titan versus Pluto",
    "kind": "budget",
    "spec": "Two schematic cycles side by side: Titan methane evaporation, clouds, rain, lakes, channels at 94 K and 1.5 bar; Pluto nitrogen sublimation, atmosphere 10 microbar, condensation, glacier flow at 40 K. Annotate reservoir masses qualitatively and escape loss arrows for hydrogen (Titan) and nitrogen (Pluto).",
-   "alt": "Same cycle logic, different fluids: methane weather on Titan, nitrogen transport on Pluto."
+   "caption": "Same cycle logic, different fluids: methane weather on Titan, nitrogen transport on Pluto. Schematic figure with illustrative values, not a measured dataset.",
+   "alt": "Schematic budget figure — Volatile cycles compared: Titan versus Pluto: Same cycle logic, different fluids: methane weather on Titan, nitrogen transport on Pluto."
   },
   {
    "id": "d2",
    "title": "Atmospheric pressure and temperature of volatile worlds",
    "kind": "plot",
    "spec": "Plot: x surface temperature 30-300 K, y surface pressure bar (log 10^-6 to 10). Points Triton, Pluto near 40 K and 10^-5 bar, Titan 94 K 1.5 bar, Mars, Earth for reference; nitrogen vapour-pressure curve showing Pluto/Triton points lying on it.",
-   "alt": "Pluto and Triton pressures are set by nitrogen vapour pressure; Titan's thick air is a different regime."
+   "caption": "Pluto and Triton pressures are set by nitrogen vapour pressure; Titan's thick air is a different regime.",
+   "alt": "Schematic plot figure — Atmospheric pressure and temperature of volatile worlds: Pluto and Triton pressures are set by nitrogen vapour pressure; Titan's thick air is a different regime."
   }
  ],
  "practice": {
@@ -752,5 +754,5 @@
   }
  ],
  "code": null,
- "codeNaReason": "Registry marks AS23 diagram-only (D); the practice is a hand atmospheric-escape and volatile-budget calculation with worked-calculation layout in place of runnable code."
+ "codeNaReason": "The quantitative work here is a hand hand atmospheric-escape and volatile-budget calculation in the practice problem; the diagrams carry the geometry and scaling."
 }

@@ -36,7 +36,12 @@ export interface UnitDiagram {
   id: string
   title: string
   kind: string
+  /** Internal computed-data contract for figure/lecture composition
+   * (axes, series, values). Never rendered to students. */
   spec: string
+  /** Finished student-facing figure caption, incl. synthetic-data
+   * disclosure where the values are illustrative. */
+  caption: string
   alt: string
 }
 
@@ -82,8 +87,8 @@ export interface EarthAstronomyUnit {
   slug: string
   title: string
   half: 'earth' | 'astronomy'
-  /** As authored; a few astronomy units use `astro-*` — normalize via
-   * normalizeSectionId before routing/grouping. */
+  /** Canonical section id (`earth-a`…`earth-j`, `astronomy-a`…
+   * `astronomy-i`); gates enforce this form in the source data. */
   sectionId: string
   sectionTitle: string
   prereqs: string[]
@@ -128,3 +133,11 @@ export interface SectionDef {
   title: string
   units: EarthAstronomyUnit[]
 }
+
+/** Slim unit shape crossing to the client interactive layer: practice,
+ * cards, and quiz only. Reading/diagram/source content (including the
+ * internal diagram spec) stays server-rendered. */
+export type UnitInteractiveData = Pick<
+  EarthAstronomyUnit,
+  'id' | 'slug' | 'sectionId' | 'practice' | 'cards' | 'quiz'
+>

@@ -305,14 +305,16 @@
    "title": "Crater diameter versus impact energy",
    "kind": "plot",
    "spec": "Log-log axes: x impact energy 10^12 to 10^24 joules, y final crater diameter 0.1 to 300 kilometres. Series computed from D = 3.0 km × (E/10^18 J)^0.28 (schematic rocky-target scaling) for rocky target, with shaded band for exponent 0.25-0.33 and coefficient ±40 percent. Mark airburst regime below roughly 10^16 joules where no crater need form.",
-   "alt": "Crater size grows slowly with energy, so huge energy increases make only moderately larger craters."
+   "caption": "Crater size grows slowly with energy, so huge energy increases make only moderately larger craters. Schematic figure with illustrative values, not a measured dataset.",
+   "alt": "Schematic plot figure — Crater diameter versus impact energy: Crater size grows slowly with energy, so huge energy increases make only moderately larger craters."
   },
   {
    "id": "d2",
    "title": "Survey completeness versus diameter",
    "kind": "plot",
    "spec": "Axes: x diameter 10 metres to 2 kilometres, log scale; y catalogued fraction 0 to 1. Schematic model curves (not survey data): completeness = 1/(1+(D50/D)^2) with D50 = 120 metres for bright albedo 0.25 and D50 = 300 metres for dark albedo 0.05, giving roughly 0.6 and 0.2 at 140 metres and above 0.9 at 1 kilometre. Error band ±0.1 in fraction to show population-model uncertainty.",
-   "alt": "Schematic completeness is a diameter-and-albedo function, near complete at kilometre scale and partial at 140 metres."
+   "caption": "Schematic completeness is a diameter-and-albedo function, near complete at kilometre scale and partial at 140 metres. Values are illustrative, not a measured dataset.",
+   "alt": "Schematic plot figure — Survey completeness versus diameter: Schematic completeness is a diameter-and-albedo function, near complete at kilometre scale and partial at 140 metres."
   }
  ],
  "code": {

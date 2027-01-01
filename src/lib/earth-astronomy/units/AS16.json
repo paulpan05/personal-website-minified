@@ -298,14 +298,16 @@
    "title": "Terrestrial planet interiors to scale",
    "kind": "cross-section",
    "spec": "Cross-sections of Mercury, Venus, Earth, Mars and the Moon drawn to a common radius scale, radii labelled (2440, 6052, 6371, 3390 and 1737 km). Core radius fractions, approximate and labelled as such: Mercury 0.85, Venus about 0.5, Earth 0.55, Mars about 0.54, Moon 0.2. Annotate mean density in g/cm^3 (5.4, 5.2, 5.5, 3.9, 3.3) and present intrinsic dynamo: Mercury weak yes, Venus none detected, Earth yes, Mars no, Moon no.",
-   "alt": "Iron core fraction and size together set density, cooling, and magnetic history."
+   "caption": "Iron core fraction and size together set density, cooling, and magnetic history.",
+   "alt": "Schematic cross-section figure \u2014 Terrestrial planet interiors to scale: Iron core fraction and size together set density, cooling, and magnetic history."
   },
   {
    "id": "d2",
    "title": "Escape velocity versus thermal speed",
    "kind": "plot",
    "spec": "Computed plot: x molecular mass 1-44 amu (log), y speed km/s (log). Thermal rms speed curves at 300 K and 1000 K from sqrt(3 k T / m). Horizontal lines at escape velocities Moon 2.4, Mercury 4.3, Mars 5.0 and Earth 11.2 km/s, each with its own dashed line at one sixth of that world's escape velocity (0.40, 0.72, 0.83 and 1.87 km/s). For a given world, the rapid-loss zone is where the thermal-speed curve lies above that world's one-sixth line; shade and label the four zones separately by world, not as one common region. Mark H2, N2 and CO2 at 1000 K (3.5, 0.94 and 0.75 km/s).",
-   "alt": "Light gases escape small worlds; Earth retains nitrogen and oxygen but leaks hydrogen."
+   "caption": "Light gases escape small worlds; Earth retains nitrogen and oxygen but leaks hydrogen.",
+   "alt": "Schematic plot figure \u2014 Escape velocity versus thermal speed: Light gases escape small worlds; Earth retains nitrogen and oxygen but leaks hydrogen."
   }
  ],
  "practice": {

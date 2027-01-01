@@ -16,11 +16,11 @@
  "entry": {
   "invitation": "Hold a thumb up and blink each eye: it jumps against the background. Earth orbiting the Sun does the same for nearby stars.",
   "whyItMatters": "Geometric distance anchors every luminosity, size, and mass scale in astronomy. Parallax is the rung that needs no assumptions about the star itself.",
-  "shortAnswer": "As Earth moves across its orbit, a nearby star appears to shift against distant background by parallax angle p, half the total annual swing. Distance in parsecs is simply 1/p, with p in arcseconds, by definition of the parsec. Proxima Centauri, the nearest star, has parallax 0.77 arcseconds, distance 1.3 parsecs. Ground measurements reach milliarcseconds; space astrometry does far better. Gaia, as of its third data release in 2022, published positions, parallaxes, and proper motions for about 1.81 billion sources, with parallax precision near 20 microarcseconds for bright stars and about 0.5 milliarcseconds at magnitude 20. Proper motion, angular drift per year from real transverse motion, combined with distance gives transverse velocity; radial velocity from spectra completes space motion. Converting noisy parallax to distance needs care: inverting a noisy small parallax biases distances, so inference should model parallax likelihood with priors rather than blindly taking reciprocals.",
+  "shortAnswer": "As Earth moves across its orbit, a nearby star appears to shift against distant background by parallax angle p, half the total annual swing. Distance in parsecs is simply 1/p, with p in arcseconds, by definition of the parsec. Proxima Centauri, the nearest star beyond the Sun, has parallax 0.77 arcseconds, distance 1.3 parsecs. Ground measurements reach milliarcseconds; space astrometry does far better. Gaia, as of its third data release in 2022, published positions for about 1.81 billion sources, with parallaxes and proper motions for about 1.47 billion of them, with parallax precision near 20 microarcseconds for bright stars and about 0.5 milliarcseconds at magnitude 20. Proper motion, angular drift per year from real transverse motion, combined with distance gives transverse velocity; radial velocity from spectra completes space motion. Converting noisy parallax to distance needs care: inverting a noisy small parallax biases distances, so inference should model parallax likelihood with priors rather than blindly taking reciprocals.",
   "canSay": [
    "Parallax distance in parsecs equals 1/p, p in arcseconds.",
    "Proper motion plus distance gives transverse velocity.",
-   "Gaia DR3, released 2022, covers about 1.8 billion sources.",
+   "Gaia DR3, released 2022, gives positions for about 1.81 billion sources and parallaxes/proper motions for about 1.47 billion.",
    "Inverting noisy parallaxes biases distances; model the likelihood."
   ],
   "shouldNotClaim": [
@@ -41,7 +41,7 @@
   },
   {
    "id": "C03",
-   "claim": "Gaia DR3 released 2022-06-13 contains about 1.81 billion sources with astrometry for most."
+   "claim": "Gaia DR3 released 2022-06-13 contains positions for about 1.81 billion sources, with parallaxes and proper motions for about 1.47 billion."
   },
   {
    "id": "C04",
@@ -65,7 +65,7 @@
   },
   {
    "id": "C09",
-   "claim": "Astrometric binaries show wobble; excess noise RUWE flags poor single-star fits in Gaia."
+   "claim": "Astrometric binaries show wobble; astrometric excess noise and RUWE are distinct diagnostics of poor single-star fits in Gaia."
   },
   {
    "id": "C10",
@@ -88,7 +88,7 @@
      ],
      "sourceRefs": [
       {
-       "sourceId": "esa-gaia-dr3",
+       "sourceId": "gaia-dr3-summary-2023",
        "locator": "Gaia DR3 (2022-06-13): astrometric catalogue, precision and zero point"
       },
       {
@@ -104,13 +104,13 @@
      ],
      "sourceRefs": [
       {
-       "sourceId": "esa-gaia-dr3",
+       "sourceId": "gaia-dr3-summary-2023",
        "locator": "Gaia DR3 (2022-06-13): astrometric catalogue, precision and zero point"
       }
      ]
     },
     {
-     "text": "Transverse velocity conversion: one astronomical unit per year equals four point seven four kilometres per second, so v_t equals four point seven four mu d with mu arcseconds per year and d parsecs. Barnard's star mu near ten point three arcseconds per year at one point eight parsecs gives transverse speed near eighty-eight kilometres per second, a fast nearby dwarf.",
+     "text": "Transverse velocity conversion: 1 AU/yr = 4.74 km/s, so v_t = 4.74 μ d km/s with μ in arcsec/yr and d in pc. Barnard's star, μ ≈ 10.3 arcsec/yr at 1.8 pc, gives transverse speed near eighty-eight kilometres per second, a fast nearby dwarf.",
      "claimIds": [
       "C02"
      ],
@@ -132,7 +132,7 @@
        "locator": "measuring stellar distances: parallax"
       },
       {
-       "sourceId": "esa-gaia-dr3",
+       "sourceId": "gaia-dr3-summary-2023",
        "locator": "Gaia DR3 (2022-06-13): astrometric catalogue, precision and zero point"
       }
      ]
@@ -144,7 +144,7 @@
    "title": "Evidence: from Bessel to Gaia revolution",
    "bullets": [
     {
-     "text": "First stellar parallax, Bessel eighteen thirty-eight for sixty-one Cygni, about zero point three arcseconds, ended debate on stellar distances and scale of universe. Ground programmes reached milliarcsecond precision for thousands of stars; Hipparcos satellite nineteen eighty-nine to ninety-three measured one hundred eighteen thousand stars near one milliarcsecond, calibrating Cepheid and main-sequence distances.",
+     "text": "First stellar parallax — Bessel, 1838, for 61 Cygni, about 0.3 arcsec — ended the debate on stellar distances and the scale of the universe. Ground programmes reached milliarcsecond precision for thousands of stars; the Hipparcos satellite (1989–93) measured one hundred eighteen thousand stars near one milliarcsecond, calibrating Cepheid and main-sequence distances.",
      "claimIds": [
       "C01"
      ],
@@ -156,20 +156,20 @@
      ]
     },
     {
-     "text": "Gaia expanded sample by factor ten thousand with better precision, as of DR3 released thirteen June twenty twenty-two: about one point eight one billion sources, parallaxes and proper motions for about one point four seven billion. Colour-magnitude diagram of millions of stars with distances transformed stellar astrophysics, revealing sequences, gaps, and white dwarf cooling tracks cleanly.",
+     "text": "Gaia expanded the sample by a factor of about 10,000 with better precision: DR3, released 2022-06-13, gives positions for about 1.81 billion sources, with parallaxes and proper motions for about 1.47 billion. Colour-magnitude diagram of millions of stars with distances transformed stellar astrophysics, revealing sequences, gaps, and white dwarf cooling tracks cleanly.",
      "claimIds": [
       "C03",
       "C04"
      ],
      "sourceRefs": [
       {
-       "sourceId": "esa-gaia-dr3",
+       "sourceId": "gaia-dr3-summary-2023",
        "locator": "Gaia DR3 (2022-06-13): astrometric catalogue, precision and zero point"
       }
      ]
     },
     {
-     "text": "Gaia astrometry weighs and finds companions: astrometric wobble detects Jupiter-mass planets and dark companions around nearby stars, with orbital solutions in DR3 for thousands of binaries. Excess astrometric noise, renormalized unit weight error above about one point four, flags unresolved multiplicity that would corrupt single-star parallax if ignored.",
+     "text": "Gaia astrometry weighs and finds companions: astrometric wobble detects Jupiter-mass planets and dark companions around nearby stars, with orbital solutions in DR3 for thousands of binaries. Two distinct diagnostics flag poor single-star fits: astrometric excess noise, the extra scatter beyond the formal errors, and the renormalised unit weight error (RUWE), a goodness-of-fit statistic for the five-parameter solution. RUWE above about 1.4 is a useful screening heuristic for an inadequate single-star model — unresolved multiplicity is one possible cause, alongside crowding and calibration problems — and such sources can carry corrupted parallaxes if treated as clean single stars.",
      "claimIds": [
       "C09"
      ],
@@ -179,13 +179,13 @@
        "locator": "astrometry, parallax and proper motion"
       },
       {
-       "sourceId": "esa-gaia-dr3",
+       "sourceId": "gaia-dr3-summary-2023",
        "locator": "Gaia DR3 (2022-06-13): astrometric catalogue, precision and zero point"
       }
      ]
     },
     {
-     "text": "Very-long-baseline interferometry parallaxes of water masers in star-forming regions reach about ten microarcseconds precision; at 10 kiloparsecs the parallax itself is 100 microarcseconds, so that is roughly ten percent distance precision there, and percent-level only for nearer masers. These geometric anchors map spiral arms and Galactic rotation independently of photometric distances, cross-checking Gaia systematics in crowded, extincted plane fields.",
+     "text": "Very-long-baseline interferometry parallaxes of water masers in star-forming regions reach about 10 μas precision; at 10 kpc the parallax itself is 100 μas, so that is roughly 10% distance precision there, and percent-level only for nearer masers. These geometric anchors map spiral arms and Galactic rotation independently of photometric distances, cross-checking Gaia systematics in crowded, extincted plane fields.",
      "claimIds": [
       "C10"
      ],
@@ -203,13 +203,13 @@
    "title": "Quantitative reading: errors, bias, priors",
    "bullets": [
     {
-     "text": "Fractional distance error approximately equals fractional parallax error only when signal-to-noise high. Parallax one milliarcsecond plus or minus zero point one gives distance one kiloparsec with asymmetric range about nine hundred nine to one thousand one hundred eleven parsecs. Reporting symmetric plus-minus hides skew growing as SNR falls below about ten.",
+     "text": "Fractional distance error approximately equals fractional parallax error only when signal-to-noise high. A parallax of 1.0 ± 0.1 mas gives a distance of 1 kpc with an asymmetric range of about 909–1,111 pc. Reporting symmetric plus-minus hides skew growing as SNR falls below about ten.",
      "claimIds": [
       "C06"
      ],
      "sourceRefs": [
       {
-       "sourceId": "esa-gaia-dr3",
+       "sourceId": "gaia-dr3-summary-2023",
        "locator": "Gaia DR3 (2022-06-13): astrometric catalogue, precision and zero point"
       }
      ]
@@ -231,19 +231,19 @@
      ]
     },
     {
-     "text": "Zero-point systematics floor accuracy: Gaia DR3 parallax offset near minus seventeen microarcseconds average, varying with magnitude, colour, and position. For star at two kiloparsecs, parallax zero point five milliarcseconds, seventeen microarcseconds is three point four percent distance bias, exceeding random error for bright stars. Corrections published with release must be applied.",
+     "text": "Zero-point systematics floor accuracy: Gaia DR3 parallax offset near −17 μas on average, varying with magnitude, colour, and position. For a star at 2 kpc (parallax 0.5 mas), 17 μas is a 3.4% systematic parallax offset; a minus seventeen microarcsecond offset makes a naively inverted distance about three point five percent too large. For comparison the representative bright-star random uncertainty of twenty microarcseconds is about four percent at this distance, so the systematic is comparable to, not larger than, the random error there — but unlike random error it does not average down over a sample. Corrections published with release must be applied.",
      "claimIds": [
       "C05"
      ],
      "sourceRefs": [
       {
-       "sourceId": "esa-gaia-dr3",
+       "sourceId": "gaia-dr3-summary-2023",
        "locator": "Gaia DR3 (2022-06-13): astrometric catalogue, precision and zero point"
       }
      ]
     },
     {
-     "text": "Proper motion precision scales similarly, tens of microarcseconds per year bright end, translating to transverse velocity errors below one kilometre per second within kiloparsec. Galactic dynamics with six-dimensional phase space for millions of stars identifies streams, merger debris, and disc heating history, provided selection function of magnitude limits is modelled.",
+     "text": "Proper motion precision scales similarly, tens of μas/yr at the bright end, translating to transverse-velocity errors below 1 km/s within 1 kpc. Galactic dynamics with six-dimensional phase space for millions of stars identifies streams, merger debris, and disc heating history, provided selection function of magnitude limits is modelled.",
      "claimIds": [
       "C02",
       "C08"
@@ -254,7 +254,7 @@
        "locator": "measuring stellar distances: parallax"
       },
       {
-       "sourceId": "esa-gaia-dr3",
+       "sourceId": "gaia-dr3-summary-2023",
        "locator": "Gaia DR3 (2022-06-13): astrometric catalogue, precision and zero point"
       }
      ]
@@ -266,13 +266,13 @@
    "title": "Limits: selection, crowding, and frontier releases",
    "bullets": [
     {
-     "text": "Gaia is magnitude-limited, roughly G brighter than twenty-one, and incomplete in crowded Galactic plane and bright saturated end without special treatment. Samples drawn from catalogue inherit selection in magnitude, colour, and sky position; population conclusions need selection function, not raw counts, especially for rare objects near limits.",
+     "text": "Gaia is magnitude-limited, roughly G < 21, and incomplete in crowded Galactic plane and bright saturated end without special treatment. Samples drawn from catalogue inherit selection in magnitude, colour, and sky position; population conclusions need selection function, not raw counts, especially for rare objects near limits.",
      "claimIds": [
       "C03"
      ],
      "sourceRefs": [
       {
-       "sourceId": "esa-gaia-dr3",
+       "sourceId": "gaia-dr3-summary-2023",
        "locator": "Gaia DR3 (2022-06-13): astrometric catalogue, precision and zero point"
       },
       {
@@ -316,7 +316,7 @@
        "locator": "measuring stellar distances: parallax"
       },
       {
-       "sourceId": "esa-gaia-dr3",
+       "sourceId": "gaia-dr3-summary-2023",
        "locator": "Gaia DR3 (2022-06-13): astrometric catalogue, precision and zero point"
       }
      ]
@@ -330,14 +330,16 @@
    "title": "Parallax ellipse and proper motion",
    "kind": "orbit",
    "spec": "Sky path over 3 years: annual ellipse amplitude p=10 mas plus linear proper motion drift 50 mas/yr; axes mas; mark epoch positions.",
-   "alt": "Annual parallax wobble rides on linear proper-motion drift; fitting separates them."
+   "caption": "Annual parallax wobble rides on linear proper-motion drift; fitting separates them.",
+   "alt": "Schematic orbit figure — Parallax ellipse and proper motion: Annual parallax wobble rides on linear proper-motion drift; fitting separates them."
   },
   {
    "id": "d2",
    "title": "Parallax SNR and distance asymmetry",
    "kind": "plot",
    "spec": "x parallax SNR 2-20, y fractional distance upper/lower error percent from 1/(p-/+sigma); two curves diverging at low SNR; mark SNR=10 near symmetric.",
-   "alt": "Low parallax SNR gives asymmetric distance errors and prior dependence."
+   "caption": "Low parallax SNR gives asymmetric distance errors and prior dependence.",
+   "alt": "Schematic plot figure — Parallax SNR and distance asymmetry: Low parallax SNR gives asymmetric distance errors and prior dependence."
   }
  ],
  "practice": {
@@ -390,14 +392,14 @@
   {
    "id": "k3",
    "front": "Gaia DR3 scale, date and precision?",
-   "back": "Released 2022-06-13; about 1.81 billion sources. Parallax precision near 20 microarcsec bright, about 0.5 mas at G=20.",
+   "back": "Released 2022-06-13; positions for about 1.81 billion sources, parallaxes and proper motions for about 1.47 billion. Parallax precision near 20 microarcsec bright, about 0.5 mas at G=20.",
    "claimIds": [
     "C03",
     "C04"
    ],
    "sourceRefs": [
     {
-     "sourceId": "esa-gaia-dr3",
+     "sourceId": "gaia-dr3-summary-2023",
      "locator": "Gaia DR3 (2022-06-13): astrometric catalogue, precision and zero point"
     }
    ]
@@ -439,7 +441,7 @@
    ],
    "sourceRefs": [
     {
-     "sourceId": "esa-gaia-dr3",
+     "sourceId": "gaia-dr3-summary-2023",
      "locator": "Gaia DR3 (2022-06-13): astrometric catalogue, precision and zero point"
     }
    ]
@@ -447,13 +449,13 @@
   {
    "id": "k7",
    "front": "RUWE flag meaning?",
-   "back": "Renormalized unit weight error; above about 1.4 suggests unresolved binary or poor fit.",
+   "back": "Renormalised unit weight error, a five-parameter goodness-of-fit statistic distinct from astrometric excess noise; above about 1.4 it screens for an inadequate single-star model, with unresolved multiplicity one possible cause among crowding and calibration problems.",
    "claimIds": [
     "C09"
    ],
    "sourceRefs": [
     {
-     "sourceId": "esa-gaia-dr3",
+     "sourceId": "gaia-dr3-summary-2023",
      "locator": "Gaia DR3 (2022-06-13): astrometric catalogue, precision and zero point"
     }
    ]
@@ -554,13 +556,13 @@
     "1993"
    ],
    "answerIndex": 1,
-   "explanation": "13 June 2022, about 1.81 billion sources.",
+   "explanation": "13 June 2022; positions for about 1.81 billion sources, parallaxes/proper motions for about 1.47 billion.",
    "claimIds": [
     "C03"
    ],
    "sourceRefs": [
     {
-     "sourceId": "esa-gaia-dr3",
+     "sourceId": "gaia-dr3-summary-2023",
      "locator": "Gaia DR3 (2022-06-13): astrometric catalogue, precision and zero point"
     }
    ]
@@ -611,13 +613,13 @@
    "id": "q6",
    "question": "RUWE above about 1.4 suggests:",
    "options": [
-    "Unresolved binary contamination",
+    "An inadequate single-star fit, e.g. unresolved multiplicity",
     "Perfect single-star fit quality",
     "Quasar identification sure",
     "Zero parallax value"
    ],
    "answerIndex": 0,
-   "explanation": "Excess astrometric noise flag.",
+   "explanation": "RUWE is a screening heuristic for poor single-star fits; multiplicity, crowding, or calibration problems can all raise it.",
    "claimIds": [
     "C09"
    ],
@@ -666,7 +668,7 @@
    ],
    "sourceRefs": [
     {
-     "sourceId": "esa-gaia-dr3",
+     "sourceId": "gaia-dr3-summary-2023",
      "locator": "Gaia DR3 (2022-06-13): astrometric catalogue, precision and zero point"
     }
    ]
@@ -785,11 +787,15 @@
   {
    "sourceId": "openstax-astronomy-2e",
    "note": "Plain-entry parallax reading."
+  },
+  {
+   "sourceId": "gaia-dr3-summary-2023",
+   "note": "DR3 catalogue contents: 1.81 billion positions, 1.47 billion parallaxes/proper motions"
   }
  ],
  "datedFacts": [
   {
-   "fact": "Gaia DR3 released 2022-06-13 with about 1.81 billion sources; parallax precision and zero point quoted for DR3",
+   "fact": "Gaia DR3 released 2022-06-13 with positions for about 1.81 billion sources and parallaxes/proper motions for about 1.47 billion; parallax precision and zero point quoted for DR3",
    "asOf": "2022-06-13",
    "sourceId": "esa-gaia-dr3"
   },

@@ -8,7 +8,7 @@
  "prereqs": [
   "AS13"
  ],
- "accelerated": false,
+ "accelerated": true,
  "hours": 3.5,
  "question": "How do kilometre-scale planetesimals grow into cores massive enough to capture hydrogen envelopes before the disk gas disperses?",
  "summary": "Growth proceeds from planetesimals through runaway and oligarchic accretion to embryos, while pebble accretion can accelerate core growth. A core near ten Earth masses can trigger runaway gas capture, but it must do so within the few-million-year disk lifetime.",
@@ -296,14 +296,16 @@
    "title": "Growth regimes from planetesimal to embryo",
    "kind": "timeline",
    "spec": "Log-log plot: x time 10^3-10^7 yr (log), y largest-body mass 10^-6 to 10^2 Earth masses (log). Series: runaway segment steepening, oligarchic segment shallower, pebble-accretion track reaching 10 Earth masses by 10^6 yr, horizontal dashed line at 10 Earth masses labelled critical core, vertical band 3-10 Myr disk dispersal.",
-   "alt": "Growth accelerates, then slows into oligarchy; pebbles can reach the critical core mass before the disk disperses."
+   "caption": "Growth accelerates, then slows into oligarchy; pebbles can reach the critical core mass before the disk disperses.",
+   "alt": "Schematic timeline figure — Growth regimes from planetesimal to embryo: Growth accelerates, then slows into oligarchy; pebbles can reach the critical core mass before the disk disperses."
   },
   {
    "id": "d2",
    "title": "Isolation mass versus distance",
    "kind": "plot",
    "spec": "Log-log plot: x radius 0.5-30 au, y isolation mass in Earth masses. Compute M_iso proportional to Sigma_solid^1.5 * r^3 with Sigma_solid=7*(r/1au)^-1.5 g/cm^2, times 3.5 beyond 2.7 au; normalise so M_iso(1 au)=0.05 Earth masses. Mark Earth, Jupiter-core, and Neptune positions.",
-   "alt": "In-place feeding zones yield bigger embryos farther out, but still short of giant cores without pebbles or migration."
+   "caption": "In-place feeding zones yield bigger embryos farther out, but still short of giant cores without pebbles or migration.",
+   "alt": "Schematic plot figure — Isolation mass versus distance: In-place feeding zones yield bigger embryos farther out, but still short of giant cores without pebbles or migration."
   }
  ],
  "practice": {
