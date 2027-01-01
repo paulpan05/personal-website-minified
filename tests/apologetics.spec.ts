@@ -14,6 +14,7 @@ import {
 	argumentMapEdges,
 	argumentSectionAnchor,
 	entryQuizCueErrors,
+	modelAnswerErrors,
 	filterObjections,
 	objectionIndex,
 	objectionSettings,
@@ -1310,42 +1311,51 @@ test("derived entry quiz: key position and stem vary, no verbatim distractors", 
 	expect(stems.size).toBeGreaterThan(1);
 });
 
-test("derived entry quiz cues: no duplication/punctuation/length giveaway in any unit, gate fails on known-bad", () => {
-	// Final-audit regression: "that that" only in the correct
-	// option (23-31 units), correct uniquely shortest (45/70),
-	// and universal "That overclaims what the evidence shows"
-	// feedback. The gate scans every derived entry quiz.
+test("derived entry quiz cues: no duplication/filler/length-rank giveaway, feedback names the claim, gate fails on known-bad", () => {
+	// Re-audit regression: conversational filler adjuncts
+	// ("when speaking honestly…") marked the key (18/20), the
+	// key was middle-length in 56/70, and feedback ("That is
+	// the claim to avoid") read as endorsing a wrong pick.
 	expect(entryQuizCueErrors(APOLOGETICS_UNITS)).toEqual([]);
-	let uniquelyShortest = 0;
-	let uniquelyLongest = 0;
+	const ranks = [0, 0, 0];
 	for (const unit of APOLOGETICS_UNITS) {
 		const quiz = unit.quiz[0];
 		const lengths = quiz.options.map((option) => option.length);
 		const others = lengths.filter((_, i) => i !== quiz.correct);
-		if (others.every((length) => lengths[quiz.correct] < length)) {
-			uniquelyShortest++;
-		}
-		if (others.every((length) => lengths[quiz.correct] > length)) {
-			uniquelyLongest++;
-		}
+		const rank =
+			lengths[quiz.correct] < Math.min(...others)
+				? 0
+				: lengths[quiz.correct] > Math.max(...others)
+					? 2
+					: 1;
+		ranks[rank]++;
 		for (const option of quiz.options) {
 			expect(option, unit.id).not.toMatch(/\b([A-Za-z]{2,})[-\s]+\1\b/i);
 			expect(option.endsWith("."), unit.id).toBe(true);
+			expect(option, unit.id).not.toMatch(
+				/when speaking honestly|honest conversation|who asks you about it/i,
+			);
 		}
 		expect(quiz.explanation, unit.id).toMatch(
-			/^That is the claim to avoid\. Safer ground: /,
+			/^The claim to avoid is: “/,
+		);
+		expect(quiz.explanation, unit.id).toContain(
+			`“${quiz.options[quiz.correct].replace(/\.$/, "")}.”`,
 		);
 		expect(quiz.explanation, unit.id).not.toContain(
 			"overclaims what the evidence shows",
 		);
 	}
-	expect(uniquelyShortest).toBe(0);
-	expect(uniquelyLongest).toBe(0);
+	// Each length rank in roughly a third of units.
+	for (const count of ranks) {
+		expect(count).toBeGreaterThanOrEqual(APOLOGETICS_UNITS.length * 0.18);
+		expect(count).toBeLessThanOrEqual(APOLOGETICS_UNITS.length * 0.5);
+	}
 
 	// Known-bad mutations, one per cue class, prove the gate
-	// can fail: duplicated word in the key, uniquely shortest
-	// key, mixed terminal punctuation, overclaim stem, and
-	// the old universal feedback.
+	// can fail: duplicated word in the key, filler adjunct,
+	// mixed terminal punctuation, overclaim stem, feedback
+	// that does not name the claim, and the old feedback.
 	const entryQuiz = UNIT.quiz[0];
 	const mutatedQuiz = (patch: Partial<typeof entryQuiz>) => [
 		{ ...UNIT, quiz: [{ ...entryQuiz, ...patch }, ...UNIT.quiz.slice(1)] },
@@ -1365,9 +1375,13 @@ test("derived entry quiz cues: no duplication/punctuation/length giveaway in any
 	).toContain("duplicated word");
 	expect(
 		entryQuizCueErrors(
-			mutatedQuiz({ options: withCorrectOption("That it is so.") }),
+			mutatedQuiz({
+				options: withCorrectOption(
+					"That faith needs no reasons, when speaking honestly with a friend who asks you about it.",
+				),
+			}),
 		).join(" "),
-	).toContain("uniquely shortest");
+	).toContain("conversational filler");
 	expect(
 		entryQuizCueErrors(
 			mutatedQuiz({
@@ -1387,11 +1401,60 @@ test("derived entry quiz cues: no duplication/punctuation/length giveaway in any
 	expect(
 		entryQuizCueErrors(
 			mutatedQuiz({
+				explanation: "That is the claim to avoid. Safer ground: x.",
+			}),
+		).join(" "),
+	).toContain("does not name the claim to avoid");
+	expect(
+		entryQuizCueErrors(
+			mutatedQuiz({
 				explanation:
 					"That overclaims what the evidence shows. Safer ground: x.",
 			}),
 		).join(" "),
 	).toContain("feedback");
+});
+
+test("practice model answers: four distinct sections, limits states a limit, gate fails on known-bad", () => {
+	// Re-audit regression: all 140 model answers repeated the
+	// same text under different headings (answer identical to
+	// limits in 113, all four identical in 29).
+	expect(modelAnswerErrors(APOLOGETICS_UNITS)).toEqual([]);
+	const rubrics = APOLOGETICS_UNITS.flatMap((unit) => unit.rubrics);
+	expect(rubrics.length).toBe(140);
+	for (const rubric of rubrics) {
+		const sections = ["steelman", "answer", "limits", "tone"].map(
+			(id) => rubric.modelAnswer[id],
+		);
+		expect(new Set(sections).size, rubric.promptId).toBe(4);
+		expect(rubric.modelAnswer.limits, rubric.promptId).toMatch(
+			/cannot|does not|do not|not prove|leave[s]? open|limit|admit|concede|unknown|uncertain/i,
+		);
+	}
+	const rubric = UNIT.rubrics[0];
+	const mutated = (modelAnswer: Record<string, string>) => [
+		{
+			...UNIT,
+			rubrics: [{ ...rubric, modelAnswer }, ...UNIT.rubrics.slice(1)],
+		},
+	];
+	expect(
+		modelAnswerErrors(
+			mutated({
+				...rubric.modelAnswer,
+				limits: rubric.modelAnswer.answer,
+			}),
+		).join(" "),
+	).toContain("identical");
+	expect(
+		modelAnswerErrors(
+			mutated({
+				...rubric.modelAnswer,
+				limits:
+					"We confess Christ risen and reigning, and our hope rests on him personally and gladly today and always.",
+			}),
+		).join(" "),
+	).toContain("states no limit");
 });
 
 test("practice rubrics: guidance matches criterion, gentleness gate is its own criterion, no claim-category sorting", () => {
@@ -1619,12 +1682,9 @@ test("home: start here first, no aggregate verdict in hero", async ({ page }) =>
 	// verdict headline greets a cold reader.
 	const hero = page.locator(".apologetics-header");
 	await expect(hero.getByText(/verdict/i)).toHaveCount(0);
-	// Disclosure: AI-drafted under stated criteria, on home and
-	// on every unit page, with no review-status claim (owner
-	// approved all needs-review disclosures Dec 31, 2026).
-	await expect(
-		page.getByText(/Disclosure: AI-drafted under stated criteria/),
-	).toBeVisible();
+	// No AI-drafted disclaimer anywhere (owner correction
+	// Dec 31, 2026: gone everywhere, incl. home and unit pages).
+	await expect(page.getByText(/AI-drafted|AI-generated/i)).toHaveCount(0);
 	await expect(page.getByText(/owner-reviewed|owner review/)).toHaveCount(0);
 	await expect(page.getByText(/point to\s+Christ himself/)).toBeVisible();
 	await expect(
@@ -1641,10 +1701,6 @@ test("home: start here first, no aggregate verdict in hero", async ({ page }) =>
 	await expect(page.getByText(/Every claim underneath/)).toHaveCount(0);
 	await expect(page.getByText(/borrowed certainty/)).toHaveCount(0);
 	await page.goto(UNIT_PATH);
-	await expect(
-		page.getByText(
-			/AI-drafted under stated criteria/,
-		),
-	).toBeVisible();
+	await expect(page.getByText(/AI-drafted|AI-generated/i)).toHaveCount(0);
 	expect(await clippingFailures(page)).toEqual([]);
 });
