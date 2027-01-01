@@ -8,6 +8,7 @@ import {
   isCookingServingHost,
   isEarthAstronomyServingHost,
   isDevServingHost,
+  isEconomicsServingHost,
   isEtchServingHost,
   isGeographyServingHost,
   isHistoryServingHost,
@@ -171,6 +172,16 @@ export async function assertPhysicsHost(): Promise<void> {
 /** 404 response for Physics APIs on other hosts, else null. */
 export function physicsApiHostBlock(request: Request): Response | null {
   return apiHostBlock(request, isPhysicsServingHost)
+}
+
+/** 404 economics pages on non-economics hosts. */
+export async function assertEconomicsHost(): Promise<void> {
+  if (!isEconomicsServingHost(await requestHost())) notFound()
+}
+
+/** 404 response for economics APIs on other hosts, else null. */
+export function economicsApiHostBlock(request: Request): Response | null {
+  return apiHostBlock(request, isEconomicsServingHost)
 }
 
 /** 404 cooking pages on non-cooking hosts (main/study unaffected). */

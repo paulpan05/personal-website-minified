@@ -1,8 +1,5 @@
-import {
-  SECTION_REGISTRY,
-  STUDY_SECTIONS,
-  type StudySection,
-} from '@/lib/study/sections'
+import { SECTION_REGISTRY, STUDY_SECTIONS } from '@/lib/study/sections'
+import { ECONOMICS_SECTIONS } from '@/lib/economics/sections'
 import type { LectureTier } from '@/lib/study/lecture-logic'
 
 /**
@@ -61,15 +58,22 @@ export interface VideoMetadata {
   version: 1
   /** ISO time the aggregate was built server-side; null when empty/unavailable. */
   generatedAt: string | null
-  lectures: Record<StudySection, Record<string, UnitLectures>>
+  /** Keyed by section id (Study sections + other surfaces' sections
+   * reusing the player, e.g. Economics & Finance). */
+  lectures: Record<string, Record<string, UnitLectures>>
   library: Record<string, Partial<Record<string, UnitLectures>>>
   gpuPlatforms: Record<string, Partial<Record<string, UnitLectures>>>
 }
 
-function emptyLectures(): Record<StudySection, Record<string, UnitLectures>> {
+function emptyLectures(): Record<string, Record<string, UnitLectures>> {
   return Object.fromEntries(
-    STUDY_SECTIONS.map((section) => [section, {}]),
-  ) as Record<StudySection, Record<string, UnitLectures>>
+    [
+      ...STUDY_SECTIONS,
+      ...ECONOMICS_SECTIONS.filter((section) => section.live).map(
+        (section) => section.id,
+      ),
+    ].map((section) => [section, {}]),
+  )
 }
 
 export const EMPTY_VIDEO_METADATA: VideoMetadata = {
@@ -173,7 +177,7 @@ export function sanitizeUnitLectures(value: unknown): UnitLectures | null {
 }
 
 export type MetadataSidecarKey =
-  | { kind: 'lecture'; section: StudySection; unitId: string; key: string }
+  | { kind: 'lecture'; section: string; unitId: string; key: string }
   | { kind: 'library'; family: string; language: string; key: string }
   | { kind: 'gpu-platform'; family: string; platform: string; key: string }
 
@@ -189,7 +193,11 @@ export function parseMetadataKey(key: string): MetadataSidecarKey | null {
   if (root === 'lectures') {
     // R2 segment is the registry lectureSectionId, mapped back to
     // the section id the aggregate is keyed by.
-    const def = SECTION_REGISTRY.find((entry) => entry.lectureSectionId === a)
+    const def =
+      SECTION_REGISTRY.find((entry) => entry.lectureSectionId === a) ??
+      ECONOMICS_SECTIONS.find(
+        (entry) => entry.live && entry.lectureSectionId === a,
+      )
     if (!def || !ID_RE.test(b)) return null
     return { kind: 'lecture', section: def.id, unitId: b, key }
   }
@@ -215,6 +223,7 @@ export function addSidecarToMetadata(
   const unit = sanitizeUnitLectures(body.tiers)
   if (!unit) return false
   if (location.kind === 'lecture') {
+    metadata.lectures[location.section] ??= {}
     metadata.lectures[location.section][location.unitId] = unit
   } else if (location.kind === 'library') {
     metadata.library[location.family] ??= {}
@@ -244,7 +253,7 @@ export function normalizeVideoMetadata(value: unknown): VideoMetadata {
   }
   if (!isRecord(value)) return metadata
   if (isRecord(value.lectures)) {
-    for (const section of STUDY_SECTIONS) {
+    for (const section of Object.keys(metadata.lectures)) {
       const byUnit = value.lectures[section]
       if (!isRecord(byUnit)) continue
       for (const [unitId, tiers] of Object.entries(byUnit)) {
@@ -284,7 +293,7 @@ export function normalizeVideoMetadata(value: unknown): VideoMetadata {
 /** Lectures for one unit from fetched metadata, or null if absent. */
 export function lecturesFor(
   metadata: VideoMetadata | null | undefined,
-  section: StudySection,
+  section: string,
   unitId: string,
 ): UnitLectures | null {
   const unit = metadata?.lectures[section]?.[unitId]

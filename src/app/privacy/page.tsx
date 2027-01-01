@@ -7,6 +7,7 @@ import {
   apologeticsHomeHref,
   biologyBaseHref,
   earthAstronomyHomeHref,
+  economicsHomeHref,
   etchHomeHref,
   geographyHomeHref,
   historyHomeHref,
@@ -76,7 +77,16 @@ export default async function Page() {
   // Generic sections name the serving surface on Etch hosts; other
   // surfaces keep their existing "Study Hub" wording verbatim (the
   // account itself is shared and named Study Hub in the overview).
-  const app = etch ? 'Etch' : cooking ? 'Cooking' : physics ? 'Physics' : 'Study Hub'
+  const app =
+    surface === 'economics'
+      ? 'Economics & Finance'
+      : etch
+        ? 'Etch'
+        : cooking
+          ? 'Cooking'
+          : physics
+            ? 'Physics'
+            : 'Study Hub'
   // Cooking hosts: recipe/local-storage sections first (the
   // cooking-relevant content), Study Hub account detour after.
   const recipeDataSection = (
@@ -170,6 +180,8 @@ export default async function Page() {
                             ? physicsHomeHref(host)
                             : surface === 'earth-astronomy'
                               ? earthAstronomyHomeHref(host)
+                            : surface === 'economics'
+                              ? economicsHomeHref(host)
                               : '/'
       }
       backLabel={
@@ -197,6 +209,8 @@ export default async function Page() {
                               ? 'Physics'
                               : surface === 'earth-astronomy'
                                 ? 'Earth & Astronomy'
+                              : surface === 'economics'
+                                ? 'Economics & Finance'
                                 : 'Study'
       }
       mergePrompt={!cooking}
@@ -304,6 +318,16 @@ export default async function Page() {
               rubric attempts, and lecture viewing progress across
               devices and hosts.
             </p>
+          ) : surface === 'economics' ? (
+            <p>
+              Economics &amp; Finance is a study site for economics and
+              finance. You can browse sections and units without an
+              account, and progress saves in this browser signed out.
+              An account (shared with Study Hub) is only needed to
+              save and sync unit progress, flashcard state, quiz
+              attempts, practice answers and rubric attempts, notes,
+              and lecture viewing position across devices.
+            </p>
           ) : (
             <>
             <p>
@@ -319,9 +343,11 @@ export default async function Page() {
               microlearning lessons), Apologetics (apologetics
               training), Geography, History, Math, Biology,
               Literature, Art, Faith Tech, Physics (college
-              physics), and Earth &amp; Astronomy (Earth-system
-              science and astronomy). This policy covers all of
-              them; sections below say which site they apply to.
+              physics), Earth &amp; Astronomy (Earth-system
+              science and astronomy), and Economics &amp;
+              Finance (economics and finance study). This
+              policy covers all of them; sections below say
+              which site they apply to.
             </p>
             </>
           )}

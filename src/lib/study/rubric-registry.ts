@@ -23,6 +23,10 @@ export const RUBRICS_BY_SECTION: Record<StudySection, ScoringRubric[]> & {
   literature: ScoringRubric[]
   art: ScoringRubric[]
   physics: ScoringRubric[]
+  'econ-micro-theory': ScoringRubric[]
+  'econ-macroeconomics': ScoringRubric[]
+  'econ-money-banking': ScoringRubric[]
+  'econ-personal-finance': ScoringRubric[]
 } = {
   'system-design': RUBRIC_SCORING['system-design'],
   dsa: [],
@@ -39,6 +43,12 @@ export const RUBRICS_BY_SECTION: Record<StudySection, ScoringRubric[]> & {
   literature: RUBRIC_SCORING['literature'],
   art: RUBRIC_SCORING['art'],
   physics: RUBRIC_SCORING['physics'],
+  // Economics & Finance live sections (scoring-only
+  // projection, like every surface above).
+  'econ-micro-theory': RUBRIC_SCORING['econ-micro-theory'],
+  'econ-macroeconomics': RUBRIC_SCORING['econ-macroeconomics'],
+  'econ-money-banking': RUBRIC_SCORING['econ-money-banking'],
+  'econ-personal-finance': RUBRIC_SCORING['econ-personal-finance'],
 }
 
 /** Sections whose practice is rubric-judged (Study + apologetics). */

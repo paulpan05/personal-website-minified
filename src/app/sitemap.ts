@@ -5,6 +5,7 @@ import {
   isArtHost,
   isCookingHost,
   isEarthAstronomyHost,
+  isEconomicsHost,
   isEtchHost,
   isGeographyHost,
   isHistoryHost,
@@ -44,7 +45,8 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     isApologeticsHost(host) ||
     isTravelHost(host) ||
     isEarthAstronomyHost(host) ||
-    isPhysicsHost(host)
+    isPhysicsHost(host) ||
+    isEconomicsHost(host)
   )
     return []
   const { domain } = mainSiteForHost(host)

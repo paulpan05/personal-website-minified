@@ -24,6 +24,7 @@ function sectionLinks(
   faithtechHref: string,
   literatureHref: string,
   physicsHref: string,
+  economicsHref: string,
 ) {
   return [
     { label: 'About', href: '/#about' },
@@ -44,6 +45,7 @@ function sectionLinks(
     { label: 'Faith Tech', href: faithtechHref },
     { label: 'Literature', href: literatureHref },
     { label: 'Physics', href: physicsHref },
+    { label: 'Economics & Finance', href: economicsHref },
     { label: 'Contact', href: '/#contact' },
   ]
 }
@@ -63,6 +65,7 @@ export default function SiteFooter({
   faithtechHref,
   literatureHref,
   physicsHref,
+  economicsHref,
 }: {
   studyHref: string
   cookingHref: string
@@ -78,6 +81,7 @@ export default function SiteFooter({
   faithtechHref: string
   literatureHref: string
   physicsHref: string
+  economicsHref: string
 }) {
   return (
     <footer className="site-footer">
@@ -85,7 +89,7 @@ export default function SiteFooter({
         ~/paulpan
       </Link>
       <nav className="site-links" aria-label="Footer">
-        {sectionLinks(studyHref, cookingHref, etchHref, writingHref, apologeticsHref, earthAstronomyHref, geographyHref, historyHref, mathHref, biologyHref, artHref, faithtechHref, literatureHref, physicsHref).map((link) => (
+        {sectionLinks(studyHref, cookingHref, etchHref, writingHref, apologeticsHref, earthAstronomyHref, geographyHref, historyHref, mathHref, biologyHref, artHref, faithtechHref, literatureHref, physicsHref, economicsHref).map((link) => (
           <Link key={link.href} href={link.href}>
             {link.label}
           </Link>

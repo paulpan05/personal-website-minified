@@ -107,6 +107,13 @@ export function publicSurfacesForHost(host: string): PublicSurface[] {
 			audience: "For self-learners and engineers studying physics in depth.",
 		},
 		{
+			label: "Economics & Finance",
+			href: site.economicsHref,
+			blurb:
+				"Economics and finance from first principles — micro and macro theory, money and banking, personal finance — with plain-language entries, cited study layers, flashcards, quiz, and practice.",
+			audience: "For anyone learning how economies and finance actually work.",
+		},
+		{
 			label: "Apologetics",
 			href: site.apologeticsHref,
 			blurb:

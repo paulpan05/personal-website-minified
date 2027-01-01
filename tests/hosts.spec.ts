@@ -71,6 +71,7 @@ test("host mapping", () => {
 		faithtechHref: "https://faithtech.paulpan.net",
 		earthAstronomyHref: "https://earth-astronomy.paulpan.net",
 		physicsHref: "https://physics.paulpan.net",
+		economicsHref: "https://economics.paulpan.net",
 		sitesHubHref: "https://paulpan.net/sites",
 	});
 	expect(mainSiteForHost("panpaul.com")).toEqual({
@@ -89,6 +90,7 @@ test("host mapping", () => {
 		faithtechHref: "https://faithtech.panpaul.com",
 		earthAstronomyHref: "https://earth-astronomy.panpaul.com",
 		physicsHref: "https://physics.panpaul.com",
+		economicsHref: "https://economics.panpaul.com",
 		sitesHubHref: "https://panpaul.com/sites",
 	});
 	// Etch host pairing mirrors cooking.

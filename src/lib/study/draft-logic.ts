@@ -4,6 +4,10 @@ import {
   type PracticeKind,
   type StudySection,
 } from '@/lib/study/sections'
+import {
+  ECONOMICS_SECTION_IDS,
+  isEconomicsSection,
+} from '@/lib/economics/sections'
 
 /**
  * Pure draft logic shared by the client hook and tests.
@@ -28,6 +32,8 @@ export type PracticeDraftKind =
   // exercises (assessment section, not a StudySection).
   | 'physics-rubric'
   | 'physics-code'
+  // Economics & Finance sections reuse the rubric engine likewise.
+  | `${string}-rubric`
 
 export type DraftKind = PracticeDraftKind | 'unit-note' | 'lecture-progress'
 
@@ -41,6 +47,9 @@ export const DRAFT_KINDS: DraftKind[] = [
   'history-rubric',
   'physics-rubric',
   'physics-code',
+  ...ECONOMICS_SECTION_IDS.map(
+    (section) => `${section}-rubric` as PracticeDraftKind,
+  ),
   'unit-note',
   'lecture-progress',
 ]
@@ -51,9 +60,7 @@ export function isDraftKind(value: unknown): value is DraftKind {
   )
 }
 
-export function rubricDraftKind(
-  section: StudySection | 'apologetics' | 'history' | 'literature' | 'physics',
-): PracticeDraftKind {
+export function rubricDraftKind(section: string): PracticeDraftKind {
   return `${section}-rubric` as PracticeDraftKind
 }
 
@@ -70,10 +77,7 @@ export function codeDraftKind(
  */
 export function parsePracticeDraftKind(
   kind: string,
-): {
-  section: StudySection | 'apologetics' | 'history' | 'physics'
-  practice: PracticeKind
-} | null {
+): { section: string; practice: PracticeKind } | null {
   for (const practice of ['rubric', 'code'] as const) {
     const suffix = `-${practice}`
     if (kind.endsWith(suffix)) {
@@ -85,7 +89,10 @@ export function parsePracticeDraftKind(
       ) {
         return { section, practice }
       }
-      if (section === 'physics') {
+      if (
+        section === 'physics' ||
+        (isEconomicsSection(section) && practice === 'rubric')
+      ) {
         return { section, practice }
       }
     }

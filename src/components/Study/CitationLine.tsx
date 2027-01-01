@@ -10,7 +10,15 @@ import type { CitationFields } from '@/lib/study/types'
  * Renders nothing only for legacy
  * items without either (the content test fails those in study data).
  */
-export function CitationLine({ item }: { item: CitationFields }) {
+export function CitationLine({
+  item,
+  labels,
+}: {
+  item: CitationFields
+  /** Short labels by source id, for surfaces with their own source
+   * registry (Economics & Finance); falls back to the Study registry. */
+  labels?: Record<string, string>
+}) {
   if (item.synthesis) {
     return (
       <span className="study-citation">
@@ -22,7 +30,7 @@ export function CitationLine({ item }: { item: CitationFields }) {
   if (!item.sourceRefs?.length) return null
   const parts = item.sourceRefs.map((ref) => {
     const entry = SOURCE_BY_ID.get(ref.sourceId)
-    const label = entry?.shortLabel ?? ref.sourceId
+    const label = labels?.[ref.sourceId] ?? entry?.shortLabel ?? ref.sourceId
     return ref.locator.startsWith('whole') ? label : `${label}, ${ref.locator}`
   })
   return <span className="study-citation"> — {parts.join('; ')}</span>

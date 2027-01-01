@@ -1,6 +1,7 @@
 import { resolveStudyUser } from '@/lib/study/identity'
 import { getDb, unavailable } from '@/lib/study/state-handler'
-import { isStudySection, type StudySection } from '@/lib/study/sections'
+import { isStudySection } from '@/lib/study/sections'
+import { isEconomicsSection } from '@/lib/economics/sections'
 import {
   hasSectionColumn,
   LEGACY_RUBRIC_SECTION,
@@ -39,14 +40,15 @@ export async function handleHistoryGet(request: Request): Promise<Response> {
     const type = params.get('type')
     const id = parseHistoryId(params.get('id'))
     const sectionParam = params.get('section')
-    // Apologetics/History/Physics rubric attempts share this
-    // history surface (none has judge submissions).
+    // Apologetics/History/Physics/Economics rubric attempts
+    // share this history surface (none has judge submissions).
     const validSection =
       sectionParam === null ||
       isStudySection(sectionParam) ||
       sectionParam === 'apologetics' ||
       sectionParam === 'history' ||
-      sectionParam === 'physics'
+      sectionParam === 'physics' ||
+      isEconomicsSection(sectionParam)
     if (
       (type !== 'submission' && type !== 'rubric') ||
       id === null ||
@@ -58,16 +60,12 @@ export async function handleHistoryGet(request: Request): Promise<Response> {
     ) {
       return Response.json({ error: 'unknown history item' }, { status: 400 })
     }
-    const section:
-      | StudySection
-      | 'apologetics'
-      | 'history'
-      | 'physics'
-      | null =
+    const section: string | null =
       isStudySection(sectionParam) ||
       sectionParam === 'apologetics' ||
       sectionParam === 'history' ||
-      sectionParam === 'physics'
+      sectionParam === 'physics' ||
+      isEconomicsSection(sectionParam)
         ? sectionParam
         : null
     if (type === 'submission') {

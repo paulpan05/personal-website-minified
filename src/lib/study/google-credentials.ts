@@ -5,6 +5,7 @@ import {
   isCookingHost,
   isEarthAstronomyHost,
   isDevServingHost,
+  isEconomicsHost,
   isEtchHost,
   isGeographyHost,
   isHistoryHost,
@@ -66,6 +67,10 @@ export interface GoogleCredentialsEnv {
   /** Physics project. */
   PHYSICS_GOOGLE_CLIENT_ID?: string
   PHYSICS_GOOGLE_CLIENT_SECRET?: string
+  /** Economics & Finance project (separate Google Cloud project;
+   * inert until both are set by the owner). */
+  ECON_GOOGLE_CLIENT_ID?: string
+  ECON_GOOGLE_CLIENT_SECRET?: string
 }
 
 export interface GoogleCredentials {
@@ -146,6 +151,9 @@ export function googleCredentialsForHost(
   }
   if (isPhysicsHost(host)) {
     return pair(env.PHYSICS_GOOGLE_CLIENT_ID, env.PHYSICS_GOOGLE_CLIENT_SECRET)
+  }
+  if (isEconomicsHost(host)) {
+    return pair(env.ECON_GOOGLE_CLIENT_ID, env.ECON_GOOGLE_CLIENT_SECRET)
   }
   if (isStudyHost(host) || isDevServingHost(host)) {
     return pair(env.GOOGLE_CLIENT_ID, env.GOOGLE_CLIENT_SECRET)

@@ -16,6 +16,7 @@ import {
   faithtechHomeHref,
   physicsHomeHref,
   biologyBaseHref,
+  economicsHomeHref,
   etchHomeHref,
   geographyHomeHref,
   mathHomeHref,
@@ -25,6 +26,7 @@ import {
   isArtHost,
   isCookingHost,
   isEarthAstronomyHost,
+  isEconomicsHost,
   isEtchHost,
   isGeographyHost,
   isHistoryHost,
@@ -315,6 +317,27 @@ export async function generateMetadata(): Promise<Metadata> {
       twitter: { card: 'summary', title: 'Art' },
     }
   }
+  if (isEconomicsHost(host)) {
+    const bare = host.split(':')[0]
+    return {
+      ...PERSONAL_METADATA,
+      metadataBase: new URL(`https://${bare}`),
+      alternates: {},
+      manifest: '/manifest.webmanifest',
+      title: 'Economics & Finance',
+      description:
+        'Economics and finance from first principles: micro and macro theory, money and banking, and personal finance, with plain-language entries, cited study layers, flashcards, quiz, and practice.',
+      robots: { index: false, follow: false },
+      openGraph: {
+        title: 'Economics & Finance',
+        description:
+          'Economics and finance from first principles, with cited study layers, flashcards, quiz, and practice.',
+        type: 'website',
+        images: [SITE_OG_IMAGE],
+      },
+      twitter: { card: 'summary', title: 'Economics & Finance' },
+    }
+  }
   if (isFaithTechHost(host)) {
     const bare = host.split(':')[0]
     return {
@@ -436,6 +459,8 @@ export default async function RootLayout({
           faithtechHomeHref={faithtechHomeHref(host)}
           physicsHost={isPhysicsHost(host)}
           physicsHomeHref={physicsHomeHref(host)}
+          economicsHost={isEconomicsHost(host)}
+          economicsHomeHref={economicsHomeHref(host)}
           travelHost={isTravelHost(host)}
           parentSite={parentSiteForHost(host)}
           mainSite={mainSiteForHost(host)}

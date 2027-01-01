@@ -65,6 +65,10 @@ export const SOURCE_KINDS = [
   'official-statistics',
   'oer',
   'dataset',
+  // Economics & Finance (Dec 31, 2026): official statistical series
+  // (FRED/BLS/BEA/central-bank data) cited with series + vintage in
+  // the locator, distinct from official-doc policy/documentation.
+  'official-data',
 ] as const
 
 export type SourceKind = (typeof SOURCE_KINDS)[number]
@@ -113,6 +117,58 @@ export interface StudyUnit {
   pitfalls: CitedBullet[]
   sources: SourceLink[]
   videos?: UnitVideos
+  /** Display code from content (e.g. "1.1"); wins over the registry
+   * unit-code prefix when present. */
+  code?: string
+  /** Plain-language entry layer (Economics & Finance): why it
+   * matters, the plain answer, what the learner can say, what not
+   * to claim, and where it lands. Rendered before the study layer
+   * via the section wrapper's unit-entry slot. */
+  entry?: UnitEntry
+  /** Headed reading sections; `notes` is their flattened bullets
+   * (search/citation surface). Rendered with headings when present. */
+  readingSections?: Array<{ heading: string; bullets: CitedBullet[] }>
+  formulas?: UnitFormula[]
+  figure?: UnitFigure | null
+  workedExample?: { title: string; steps: string[]; result: string }
+  /** Dated facts carry value + source + vintage + jurisdiction so
+   * fast-staling numbers never render as timeless claims. */
+  datedFacts?: Array<{
+    value: string
+    source: string
+    vintage: string
+    jurisdiction: string
+  }>
+  /** Coverage rows: assessable claim -> assessing items or justified
+   * non-assessment. Data for gates; not rendered as labels. */
+  coverage?: Array<{ claim: string; assessedBy: string }>
+  prerequisites?: string[]
+  mathTier?: string
+  jel?: string[]
+}
+
+export interface UnitEntry {
+  why: string
+  plainAnswer: string
+  canSay: string[]
+  shouldNotClaim: string[]
+  whereItLands: string
+}
+
+export interface UnitFormula {
+  /** TeX source, rendered with KaTeX by the section wrapper. */
+  tex: string
+  /** Spoken form (accessibility + lecture narration). */
+  spoken: string
+  meaning: string
+}
+
+export interface UnitFigure {
+  kind: string
+  description: string
+  alt: string
+  /** First row is the header; cells are strings or numbers. */
+  dataTable: Array<Array<string | number>>
 }
 
 export interface Flashcard extends CitationFields {
@@ -160,6 +216,11 @@ export interface PracticePrompt extends CitationFields {
   sources: SourceLink[]
   /** Unit this prompt practices, when unit-linked. */
   unitId?: string
+  /** Starter code for code/calculation prompts, shown verbatim. */
+  starterCode?: string
+  /** Full prompt text when the title alone is not the prompt
+   * (Economics & Finance practice); rendered above the answer. */
+  promptText?: string
   /** Prompt-defined answer sections; absent = SD default set. */
   answerSections?: AnswerSectionDef[]
 }

@@ -19,6 +19,12 @@
  * lists via LIBRARY_DEF / GPU_PLATFORMS_DEF below.
  */
 
+import {
+  ECONOMICS_SECTION_IDS,
+  isEconomicsSection,
+  type EconomicsSection,
+} from '@/lib/economics/sections'
+
 export type PracticeKind = 'rubric' | 'code'
 
 export interface StudySectionDef {
@@ -445,6 +451,10 @@ export type AssessmentSection =
   | typeof FAITHTECH_DEF.id
   | typeof EARTH_ASTRONOMY_DEF.id
   | typeof PHYSICS_DEF.id
+  // Economics & Finance live sections (own hosts, own registry in
+  // src/lib/economics/sections.ts; never in Study nav/hub). Each
+  // live section is its own progress key, like a Study section.
+  | EconomicsSection
 
 export const ASSESSMENT_SECTIONS: AssessmentSection[] = [
   ...STUDY_SECTIONS,
@@ -461,6 +471,7 @@ export const ASSESSMENT_SECTIONS: AssessmentSection[] = [
   FAITHTECH_DEF.id,
   EARTH_ASTRONOMY_DEF.id,
   PHYSICS_DEF.id,
+  ...(ECONOMICS_SECTION_IDS as EconomicsSection[]),
 ]
 
 export function isAssessmentSection(
@@ -480,7 +491,8 @@ export function isAssessmentSection(
     value === ART_DEF.id ||
     value === FAITHTECH_DEF.id ||
     value === EARTH_ASTRONOMY_DEF.id ||
-    value === PHYSICS_DEF.id
+    value === PHYSICS_DEF.id ||
+    isEconomicsSection(value)
   )
 }
 

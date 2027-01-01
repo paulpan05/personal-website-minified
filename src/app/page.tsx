@@ -22,6 +22,7 @@ import {
   isArtHost,
   isCookingHost,
   isEarthAstronomyHost,
+  isEconomicsHost,
   isEtchHost,
   isGeographyHost,
   isHistoryHost,
@@ -172,6 +173,14 @@ export async function generateMetadata(): Promise<Metadata> {
     const { mathHubMetadata } = await import('@/lib/math/page-meta')
     return mathHubMetadata()
   }
+  if (isEconomicsHost(host)) {
+    return studyMetadata({
+      title: 'Economics & Finance',
+      description:
+        'Economics and finance from first principles: micro and macro theory, money and banking, and personal finance, with plain-language entries, cited study layers, flashcards, quiz, and practice.',
+      path: '/',
+    })
+  }
   if (isStudyHost(host)) {
     return studyMetadata({
       title: 'Study Hub',
@@ -275,6 +284,15 @@ export default async function Home() {
   if (isMathHost(host)) {
     const { MathHub } = await import('@/components/Math/MathApp')
     return <MathHub basePath="" />
+  }
+  if (isEconomicsHost(host)) {
+    const { default: EconomicsHub } =
+      await import('@/components/Economics/EconomicsHub')
+    return (
+      <StudyGate title="Economics & Finance" intro={null}>
+        <EconomicsHub />
+      </StudyGate>
+    )
   }
   if (isStudyHost(host)) {
     const { default: StudyHub, StudyHubIntro } =

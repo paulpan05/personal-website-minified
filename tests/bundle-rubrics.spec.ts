@@ -14,6 +14,10 @@ import { HISTORY_RUBRICS } from "../src/lib/history/content";
 import { LITERATURE_RUBRICS } from "../src/lib/literature/content";
 import { ART_RUBRICS } from "../src/lib/art/rubrics";
 import { loadPhysicsRubrics } from "../src/lib/physics/rubrics";
+import { RUBRICS as ECON_MICRO_RUBRICS } from "../src/lib/economics/section-01-rubrics";
+import { RUBRICS as ECON_MACRO_RUBRICS } from "../src/lib/economics/section-02-rubrics";
+import { RUBRICS as ECON_MONEY_RUBRICS } from "../src/lib/economics/section-11-rubrics";
+import { RUBRICS as ECON_PERSONAL_RUBRICS } from "../src/lib/economics/section-16-rubrics";
 import type { PromptRubric } from "../src/lib/study/types";
 
 /**
@@ -39,6 +43,10 @@ const FULL: Record<string, PromptRubric[] | (() => Promise<PromptRubric[]>)> = {
   literature: LITERATURE_RUBRICS,
   art: ART_RUBRICS,
   physics: loadPhysicsRubrics,
+  "econ-micro-theory": ECON_MICRO_RUBRICS,
+  "econ-macroeconomics": ECON_MACRO_RUBRICS,
+  "econ-money-banking": ECON_MONEY_RUBRICS,
+  "econ-personal-finance": ECON_PERSONAL_RUBRICS,
 };
 
 test("rubric scoring projection matches content rubrics", async () => {

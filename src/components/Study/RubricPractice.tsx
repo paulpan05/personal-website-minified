@@ -13,23 +13,22 @@ import { recordVisit } from '@/lib/study/last-visit'
 import { rubricGateStatus } from '@/lib/study/rubric-logic'
 import { draftStatusLabel, useDraft } from '@/lib/study/use-draft'
 import { rubricDraftKind } from '@/lib/study/draft-logic'
-import type { StudySection } from '@/lib/study/sections'
 
-/** Rubric sections: Study sections plus apologetics (own hosts). */
-export type RubricSectionId =
-  | StudySection
-  | 'apologetics'
-  | 'history'
-  | 'literature'
+/** Rubric sections: Study sections, apologetics, history, literature,
+ * and other surfaces' sections (economics) reusing the rubric engine. */
+export type RubricSectionId = string
 
 function defaultPromptHref(section: RubricSectionId, promptId: string): string {
-  return section === 'apologetics'
-    ? `/apologetics/practice/${promptId}`
-    : section === 'history'
-      ? `/history/practice/${promptId}`
-    : section === 'literature'
-      ? `/literature/practice/${promptId}`
-      : practiceRoute(section, promptId)
+  if (
+    section === 'apologetics' ||
+    section === 'history' ||
+    section === 'literature'
+  ) {
+    return `/${section}/practice/${promptId}`
+  }
+  if (isStudySection(section)) return practiceRoute(section, promptId)
+  // Other surfaces pass promptHref explicitly.
+  return '#'
 }
 import {
   promptAnswerSections,
@@ -300,8 +299,21 @@ export function RubricAttemptView({
         <span role="status">{draftStatusLabel(draft.status)}</span>
         {attempts.length > 0 && ` · ${trendLabel(attemptTrend(attempts))}`}
       </p>
-      <h2>Clarifying questions</h2>
-      <ul>{prompt.clarifying.map((c) => <li key={c}>{c}</li>)}</ul>
+      {prompt.promptText && (
+        <>
+          <h2>Prompt</h2>
+          <p>{prompt.promptText}</p>
+          {prompt.starterCode && (
+            <pre className="study-code-block">{prompt.starterCode}</pre>
+          )}
+        </>
+      )}
+      {prompt.clarifying.length > 0 && (
+        <>
+          <h2>Clarifying questions</h2>
+          <ul>{prompt.clarifying.map((c) => <li key={c}>{c}</li>)}</ul>
+        </>
+      )}
 
       <div className="study-rubric-stages" aria-label="Attempt stages">
         {(['write', 'rubric', 'model'] as RubricStage[]).map((s) => (

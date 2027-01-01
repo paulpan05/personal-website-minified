@@ -42,6 +42,7 @@ export interface CitationReport {
   synthesis: number
   /** Registry ids no item references (reported, not an error). */
   unusedSourceIds: string[]
+  registrySize: number
   /** Ref count per registry kind. */
   refsByKind: Record<string, number>
 }
@@ -56,8 +57,20 @@ const PLACEHOLDER_LOCATORS = new Set([
   'section',
 ])
 
+export interface CitationValidationOptions {
+  /** Source registry to resolve against (default: Study registry).
+   * Surfaces with per-section registries pass their own entries. */
+  registry?: readonly SourceEntry[]
+  /** Minimum synthesis justification length (default 30). */
+  minSynthesisLength?: number
+  /** Allow registry entries with no URL (source pool records none
+   * verified; URLs are never invented to satisfy the gate). */
+  allowMissingUrl?: boolean
+}
+
 export function validateRegistry(
   entries: readonly SourceEntry[] = SOURCE_REGISTRY,
+  options: CitationValidationOptions = {},
 ): string[] {
   const errors: string[] = []
   const seen = new Set<string>()
@@ -73,6 +86,7 @@ export function validateRegistry(
       )
     }
     if (!entry.title.trim()) errors.push(`registry: "${entry.id}" has no title`)
+    if (!entry.url && options.allowMissingUrl) continue
     if (!/^https?:\/\//.test(entry.url)) {
       errors.push(`registry: "${entry.id}" url is not http(s): ${entry.url}`)
     }
@@ -80,7 +94,13 @@ export function validateRegistry(
   return errors
 }
 
-export function validateCitationItem(item: CitationItem): string[] {
+export function validateCitationItem(
+  item: CitationItem,
+  options: CitationValidationOptions = {},
+): string[] {
+  const registryById = options.registry
+    ? new Map(options.registry.map((entry) => [entry.id, entry]))
+    : SOURCE_BY_ID
   const errors: string[] = []
   const refs = item.sourceRefs ?? []
   const hasRefs = refs.length > 0
@@ -98,7 +118,7 @@ export function validateCitationItem(item: CitationItem): string[] {
     const key = `${ref.sourceId}|${ref.locator}`
     if (seenRefs.has(key)) errors.push(`${item.label}: duplicate ref ${key}`)
     seenRefs.add(key)
-    const entry = SOURCE_BY_ID.get(ref.sourceId)
+    const entry = registryById.get(ref.sourceId)
     if (!entry) {
       errors.push(`${item.label}: unresolved sourceId "${ref.sourceId}" (not in source registry)`)
       continue
@@ -117,7 +137,7 @@ export function validateCitationItem(item: CitationItem): string[] {
   }
   if (hasSynthesis) {
     const justification = (item.synthesis?.justification ?? '').trim()
-    if (justification.length < 30) {
+    if (justification.length < (options.minSynthesisLength ?? 30)) {
       errors.push(
         `${item.label}: synthesis label needs a justification (why no vetted source states this directly)`,
       )
@@ -126,8 +146,13 @@ export function validateCitationItem(item: CitationItem): string[] {
   return errors
 }
 
-export function citationReport(groups: CitationGroup[]): CitationReport {
-  const errors = validateRegistry()
+export function citationReport(
+  groups: CitationGroup[],
+  options: CitationValidationOptions = {},
+): CitationReport {
+  const registry = options.registry ?? SOURCE_REGISTRY
+  const registryById = new Map(registry.map((entry) => [entry.id, entry]))
+  const errors = validateRegistry(registry, options)
   const groupCoverage: GroupCoverage[] = []
   const used = new Set<string>()
   const refsByKind: Record<string, number> = {}
@@ -138,12 +163,12 @@ export function citationReport(groups: CitationGroup[]): CitationReport {
     let groupCited = 0
     let groupSynthesis = 0
     for (const item of group.items) {
-      errors.push(...validateCitationItem(item))
+      errors.push(...validateCitationItem(item, options))
       if ((item.sourceRefs ?? []).length > 0) groupCited += 1
       if (item.synthesis) groupSynthesis += 1
       for (const ref of item.sourceRefs ?? []) {
         used.add(ref.sourceId)
-        const kind = SOURCE_BY_ID.get(ref.sourceId)?.kind ?? 'unresolved'
+        const kind = registryById.get(ref.sourceId)?.kind ?? 'unresolved'
         refsByKind[kind] = (refsByKind[kind] ?? 0) + 1
       }
     }
@@ -163,7 +188,8 @@ export function citationReport(groups: CitationGroup[]): CitationReport {
     total,
     cited,
     synthesis,
-    unusedSourceIds: SOURCE_REGISTRY.filter((e) => !used.has(e.id)).map((e) => e.id),
+    unusedSourceIds: registry.filter((e) => !used.has(e.id)).map((e) => e.id),
+    registrySize: registry.length,
     refsByKind,
   }
 }
@@ -180,7 +206,7 @@ export function formatCitationReport(report: CitationReport): string {
     `  TOTAL: ${report.total} items, ${report.cited} cited (${pct}%), ${report.synthesis} synthesis`,
   )
   lines.push(
-    `  registry: ${SOURCE_REGISTRY.length} sources; refs by kind: ${Object.entries(
+    `  registry: ${report.registrySize} sources; refs by kind: ${Object.entries(
       report.refsByKind,
     )
       .sort((a, b) => b[1] - a[1])

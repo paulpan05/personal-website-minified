@@ -7,11 +7,11 @@
  * identity is resolved before any of this runs.
  */
 
+import { isStudySection, sectionDef } from '@/lib/study/sections'
 import {
-  isStudySection,
-  sectionDef,
-  type StudySection,
-} from '@/lib/study/sections'
+  economicsSectionDef,
+  isEconomicsSection,
+} from '@/lib/economics/sections'
 
 export const LECTURE_FILES = [
   'short.mp4',
@@ -37,7 +37,7 @@ function lectureContentType(file: LectureFile): string {
 }
 
 export interface LectureKey {
-  section: StudySection
+  section: string
   unitId: string
   file: LectureFile
   /** R2 object key. */
@@ -56,7 +56,12 @@ export function parseLectureKey(
   unitId: string,
   file: string,
 ): LectureKey | null {
-  if (!isStudySection(section)) return null
+  const lectureSectionId = isStudySection(section)
+    ? sectionDef(section).lectureSectionId
+    : isEconomicsSection(section)
+      ? economicsSectionDef(section)?.lectureSectionId
+      : undefined
+  if (!lectureSectionId) return null
   if (!UNIT_ID_RE.test(unitId)) return null
   if (!(LECTURE_FILES as readonly string[]).includes(file)) return null
   const f = file as LectureFile
@@ -64,7 +69,7 @@ export function parseLectureKey(
     section,
     unitId,
     file: f,
-    key: `lectures/${sectionDef(section).lectureSectionId}/${unitId}/${f}`,
+    key: `lectures/${lectureSectionId}/${unitId}/${f}`,
     contentType: lectureContentType(f),
   }
 }

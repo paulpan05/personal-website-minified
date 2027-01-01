@@ -1,4 +1,5 @@
 import {
+  economicsApiHostBlock,
   mathApiHostBlock,
   studyApiHostBlock,
 } from '@/lib/study/host-guard'
@@ -25,8 +26,10 @@ function dispatch(request: Request): Promise<Response> {
     if (block) return Promise.resolve(block)
     return handleMathVideoMetadataGet(request)
   }
+  // Study and economics hosts share the aggregate (economics lecture
+  // sections are keys in it); 404 only when both guards block.
   const block = studyApiHostBlock(request)
-  if (block) return Promise.resolve(block)
+  if (block && economicsApiHostBlock(request)) return Promise.resolve(block)
   return handleVideoMetadataGet(request)
 }
 

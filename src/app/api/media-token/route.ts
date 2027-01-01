@@ -19,8 +19,10 @@ import {
   faithtechApiHostBlock,
   physicsApiHostBlock,
   mathApiHostBlock,
+  economicsApiHostBlock,
   studyApiHostBlock,
 } from '@/lib/study/host-guard'
+import { isEconomicsSection } from '@/lib/economics/sections'
 import {
   parseGpuPlatformKey,
   parseLectureKey,
@@ -146,8 +148,12 @@ export async function GET(request: Request): Promise<Response> {
   const scope = new URL(request.url).searchParams.get('scope') ?? ''
   // Apologetics lecture tokens issue only on apologetics hosts,
   // earth-astronomy tokens only on earth-astronomy hosts, and likewise
-  // for the other surfaces; study media tokens only on study hosts.
+  // for the other surfaces; economics lecture tokens only on
+  // economics hosts; study media tokens only on study hosts.
   // Dev/preview serves all.
+  const lectureSection = scope.startsWith('lecture:')
+    ? scope.split(':')[1]
+    : null
   const block = scope.startsWith('apologetics:')
     ? apologeticsApiHostBlock(request)
     : scope.startsWith('earth-astronomy:')
@@ -168,7 +174,9 @@ export async function GET(request: Request): Promise<Response> {
                     ? faithtechApiHostBlock(request)
                     : scope.startsWith('physics:')
                       ? physicsApiHostBlock(request)
-                      : studyApiHostBlock(request)
+                      : lectureSection && isEconomicsSection(lectureSection)
+                        ? economicsApiHostBlock(request)
+                        : studyApiHostBlock(request)
   if (block) return block
   if (rateLimited(request)) {
     return Response.json({ error: 'rate limited' }, { status: 429 })
